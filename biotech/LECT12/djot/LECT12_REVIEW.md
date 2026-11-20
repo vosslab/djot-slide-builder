@@ -77,6 +77,47 @@ The [Set 7 topic guide](SET7_TOPIC_GUIDE.md) has PDF page ranges for all 41 topi
 a short list of pages to pull up in class, and links to the data behind the figures.
 The Fall 2026 shared student deck holds presenter assignments and individual talks.
 
+### Teaching slides for the complete prompts
+
+- Audited the individual questions against the visible teaching content. Added 124
+  native slides across all 41 topics, with explanations, documented cases, and comparisons
+  students can use to evaluate the open ethics questions.
+- Added dated answers on Purdue's bankruptcy and the U.S. overdose toll, corrected the
+  premise about gene drive in the Mice Against Ticks proposal, and contextualized the
+  Down syndrome statistic from the assigned prompt. Added the NIH funding update and
+  a comparison of Oregon, California, and Illinois end-of-life safeguards.
+- The 41 full question slides match the 431-slide edition exactly. All teaching slides
+  from that edition are present. Topic 28 uses the name Jo Zayner, and Topic 21 explains
+  mitochondrial DNA carryover.
+- Rebuilt the editable ODP and classroom PDF with 555 slides. The exported prompts match
+  the Fall 2026 source. Checked the changed pages visually, page bounds and selectable
+  text throughout the PDF, and the images embedded in the ODP. The topic guide gives
+  the current page numbers. The subquestion audit and renders are in `_temp/set7_coverage/`.
+
+### Source fidelity repair
+
+- Replaced the shortened question text with the complete Fall 2026 prompts, including
+  their framing and subquestions. Each topic has one editable question slide after
+  its divider. Compared all 204 prompt paragraphs across the Fall 2026 PPTX, PDF,
+  and text export, then checked their text in the rebuilt ODP and PDF.
+- Moved the three Hwang Woo-suk and Snuppy slides from Topic 3 to Topic 15. Added the
+  egg-donation findings to the same case. The question is on PDF p. 156, and the
+  supporting case is on pp. 167-170 of the 431-slide edition.
+- Added 25 slides and restored ten source images. Examples include the chicken-label
+  comparison, original crop figures, the pet-cloning advertisement, the hybrid bear,
+  *Okja*, the PBS IVF documentary, and the Del-Zio experiment and court case. The
+  [topic guide](SET7_TOPIC_GUIDE.md) maps the original instructor pages and names the
+  historical material retained in the original deck.
+- Strict Djot lint passed. The editable ODP and classroom PDF each contained 431 slides.
+  Checked the changed pages in the exported PDF, selectable text and page bounds on
+  every page, original wording on all 41 question pages, and embedded image bytes in
+  the ODP. The 22 question-slide type advisories reflect the intentional density.
+  Review files are in `_temp/set7_repair/`.
+- The focused parser, slide lint, layout, and Djot link run passed 217 tests. The base
+  suite stopped during collection at an existing merge-conflict marker in
+  `tests/test_chromosome_render.py`. The wider link check found two existing issues in
+  unrelated planning documents.
+
 ### Drawn SVG canvas audit
 
 All 40 Set 7 `.drawn.svg` figures were cropped to their painted content with a small
@@ -98,7 +139,7 @@ drawing recipes in this lecture use the
 [shared normalizer](../../../docs/slide-specs/SVG_DIAGRAMS.md#normalize-a-drawn-svg)
 when regenerating their assets.
 
-## November 19 classroom edition
+## Earlier November 19 classroom edition
 
 - Expanded the 303-slide draft to 400 slides, then added six bonus slides after Topic 23.
   The 406-page PDF has 102 figure slides, including
@@ -128,7 +169,7 @@ when regenerating their assets.
 | --- | ---: | ---: | ---: |
 | 12A Announcements | 47 | 7 | 40 |
 | 12B Group Project Guide | 41 | 6 | 35 |
-| 12C Bioethics in Biotechnology | 406 | 0 | 406 |
+| 12C Bioethics in Biotechnology | 555 | 0 | 555 |
 
 - Strict Jotdown and repository slide lint passed for all three masters.
 - LibreOffice exported all three PDFs from the editable ODP artifacts. Reviewed contact

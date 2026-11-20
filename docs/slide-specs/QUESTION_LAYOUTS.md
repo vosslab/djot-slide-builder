@@ -16,7 +16,7 @@ The [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) layout catalog supplies the com
 Put each topic's complete assigned questions on one `bookend` slide immediately after its
 `subsection` divider, then show the content. This reuses the Key Takeaways frame. Preserve the
 questions verbatim; smaller text is acceptable on this setup page. The exception does not extend
-to explanatory slides. See [../TALKING_POINT_DECK_RECIPE.md](../TALKING_POINT_DECK_RECIPE.md).
+to explanatory slides. See [TALKING_POINT_DECK_GUIDE.md](TALKING_POINT_DECK_GUIDE.md).
 
 ## Questions to ponder
 

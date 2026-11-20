@@ -8,7 +8,8 @@
 
 @body
 
-- What counts as a cyborg in biotechnology? Are cochlear implants, pacemakers, and brain-computer interfaces part of this definition?
+- Summary: Cyborg biotechnology blends organic bodies with implanted devices that restore or enhance abilities, raising questions about identity, equity, and the definition of being human.
+- What counts as a cyborg in biotechnology? Are cochlear implants, pacemakers, and brain&#8211;computer interfaces part of this definition?
 - How does neural implant technology, such as Utah arrays or Neuralink devices, blur the line between therapy and enhancement?
 - What ethical issues arise when medical implants begin to provide abilities beyond normal human limits?
 - How do implanted technologies change ideas about personal identity, autonomy, and the ownership of digital or neural data?
@@ -108,6 +109,35 @@ Topic 30: 90 characters per minute, 94.1% raw online accuracy. What information 
 
 [Willett et al., High-performance brain-to-text communication via handwriting (2021)](https://pubmed.ncbi.nlm.nih.gov/33981047/)
 
+=== layout: one-panel
+
+# 30. Brain Implants for Treatment and Enhancement
+
+@body
+
+- An implanted BCI can be studied to restore communication or movement after paralysis or amputation.
+- A device that restores a lost ability can later be proposed for an ability a healthy person already has.
+- The same hardware does not settle the ethics. Intended use, risk, access, and benefit matter.
+
+@citation
+
+[FDA, Implanted BCI guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing)
+
+=== layout: one-panel
+
+# 30. Who Controls an Implant's Data?
+
+@body
+
+- An implant can produce health, movement, or neural-signal data.
+- A useful policy question is: who can read, copy, sell, or delete that data?
+- Safety updates and repairs can support autonomy. An unwanted update or loss of support can limit it.
+- Regulation should ask for evidence of safety and benefit before a high-risk device is marketed or used in a study.
+
+@citation
+
+[FDA, Regulatory overview for neurological devices](https://www.fda.gov/medical-devices/neurological-devices/regulatory-overview-neurological-devices)  |  [FDA, IDE approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)
+
 === layout: subsection
 
 # 31. Human Cloning for Spare Organs
@@ -118,6 +148,7 @@ Topic 30: 90 characters per minute, 94.1% raw online accuracy. What information 
 
 @body
 
+- Summary: This concept involves cloning a human or parts of a human for organ harvesting.
 - Could cloned embryos be used to generate patient matched organs without immunosuppression?
 - What moral status would a partially formed cloned body possess?
 - How does therapeutic cloning differ from reproductive cloning?
@@ -232,6 +263,36 @@ Topic 31: The count gives context for alternatives. It does not show that an exp
 
 [Kidney organoids after transplantation (2019)](https://pubmed.ncbi.nlm.nih.gov/31776328/)
 
+=== layout: one-panel
+
+# 31. An "Organ Source" Could Still Be a Moral Subject
+
+@body
+
+- A genetic match does not answer whether a developing human-like body deserves protection.
+- Moral questions become more urgent if a model has organized brain activity, sensation, or a capacity to suffer.
+- Scientists cannot assume that a useful tissue source has no moral status.
+- A clear limit and independent oversight are needed before research creates more complex models.
+
+@citation
+
+[National Academies, Human stem cell research guidelines](https://www.nationalacademies.org/our-work/guidelines-for-human-embryonic-stem-cell-research)  |  [ISSCR, Stem cell research guidelines](https://www.isscr.org/guidelines)
+
+=== layout: one-panel
+
+# 31. Organ Shortages and Patient Protections
+
+@body
+
+- An organ shortage can create pressure to promise a fast solution.
+- A black market would add risks of coercion, unsafe care, false claims, and exploitation of people with little power.
+- Organoids and xenotransplants are research paths, not proof that a replacement organ is ready.
+- Oversight should protect donors, research participants, animals, and future recipients.
+
+@citation
+
+[FDA, Xenotransplantation](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)  |  [WHO, Guiding principles on human cell, tissue and organ transplantation](https://www.who.int/publications/i/item/9789241500566)
+
 === layout: subsection
 
 # 32. Life Extension and Age-Reversal Biotechnology
@@ -242,6 +303,7 @@ Topic 31: The count gives context for alternatives. It does not show that an exp
 
 @body
 
+- Summary: Life extension research explores how biotechnology, therapies, and lifestyle interventions can slow aging and extend the healthy human lifespan.
 - What biological mechanisms are believed to drive aging (e.g., telomere shortening, cellular senescence, mitochondrial damage)?
 - What therapies or technologies, such as senolytics, gene therapy for longevity, or caloric restriction mimetics, are being studied to extend lifespan?
 - How do scientists measure meaningful life extension in humans rather than just in model organisms like mice or worms?
@@ -352,6 +414,51 @@ How many extra months of mobility did Group A have?
 
 [National Institute on Aging, Interventions Testing Program](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp)
 
+=== layout: one-panel
+
+# 32. Aging Has More Than One Proposed Mechanism
+
+@body
+
+- Telomeres can shorten as cells divide.
+- Senescent cells can stop dividing and change signals sent to nearby cells.
+- Mitochondria can lose function or produce damaging stress signals.
+- These mechanisms interact. A single biomarker is not a measure of a whole person's aging.
+
+@citation
+
+[National Institute on Aging, Biology of aging](https://www.nia.nih.gov/research/labs/biological-sciences/biology-aging)  |  [López-Otín et al., Hallmarks of aging (2023)](https://pubmed.ncbi.nlm.nih.gov/36599349/)
+
+=== layout: one-panel
+
+# 32. "Reversal" Is a Strong Claim
+
+@body
+
+- Senolytics, gene therapies, and calorie-restriction mimetics are research ideas with different risks and evidence.
+- A result in worms or mice can guide a hypothesis. It does not show that people will live longer or healthier lives.
+- Human evidence should include safety, daily function, illness, and long follow-up.
+- No one should treat an anti-aging product as proven from an animal result or a changed biomarker alone.
+
+@citation
+
+[National Institute on Aging, Interventions Testing Program](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp)  |  [FDA, How to study and market your device](https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/how-study-and-market-your-device)
+
+=== layout: one-panel
+
+# 32. Longer Lives Change Shared Systems
+
+@body
+
+- If a treatment adds healthy years, access should not depend only on wealth or country.
+- Longer working lives could change education, careers, pensions, caregiving, and retirement.
+- More years of life are not automatically more years of health or independence.
+- A fair policy asks who pays, who benefits, and whether health gaps become wider.
+
+@citation
+
+[World Health Organization, Decade of Healthy Ageing](https://www.who.int/initiatives/decade-of-healthy-ageing)
+
 === layout: subsection
 
 # 33. Cryonics and Long-Term Preservation
@@ -362,6 +469,7 @@ How many extra months of mobility did Group A have?
 
 @body
 
+- Summary: Cryonics attempts to preserve a legally dead person at very low temperatures with the hope that future biotechnology might restore biological function.
 - What is cryonics, and at what point is a person considered legally dead before preservation begins?
 - What biological changes occur in the brain and body after death that cryonics attempts to slow or prevent?
 - What technologies are used during cryopreservation, such as vitrification, and what cellular damage still occurs?
@@ -460,6 +568,50 @@ A cryonics provider can document cold storage. What could it show a family about
 
 [Han et al., Kidney preservation and transplantation in rats (2023)](https://pubmed.ncbi.nlm.nih.gov/37296144/)  |  [Society for Cryobiology, Position on cryonics](https://www.societyforcryobiology.org/assets/documents/Position_Statement_Cryonics_Nov_18.pdf)
 
+=== layout: one-panel
+
+# 33. Cryonics Begins After Legal Death
+
+@body
+
+- Cryonics organizations preserve people only after legal death has been declared under local law.
+- After circulation stops, cells lose oxygen and metabolism changes. Delay can add injury before cooling begins.
+- Cooling can slow damage. It cannot reverse death or demonstrate future recovery.
+
+@citation
+
+[Uniform Law Commission, Uniform Determination of Death Act](https://www.uniformlaws.org/committees/community-home?CommunityKey=015c2d42-0bf0-4f4f-bcdb-521b76a6cfd0)  |  [Society for Cryobiology, Position on cryonics](https://www.societyforcryobiology.org/assets/documents/Position_Statement_Cryonics_Nov_18.pdf)
+
+=== layout: one-panel
+
+# 33. Vitrification Limits One Kind of Damage
+
+@body
+
+- Vitrification aims to cool a solution into a glass-like state rather than form damaging ice crystals.
+- Cryoprotectant chemicals, uneven cooling, warming, and long-term storage can still damage cells and tissues.
+- Successful preservation of cells or an experimental organ is evidence about that system only.
+- It is not evidence that a legally dead person can be revived.
+
+@citation
+
+[Han et al., Kidney preservation and transplantation in rats (2023)](https://pubmed.ncbi.nlm.nih.gov/37296144/)  |  [Society for Cryobiology, Position on cryonics](https://www.societyforcryobiology.org/assets/documents/Position_Statement_Cryonics_Nov_18.pdf)
+
+=== layout: one-panel
+
+# 33. A Service Contract Cannot Guarantee a Future Technology
+
+@body
+
+- Cryonics providers can offer storage and record-keeping. They cannot show a proven way to revive a person.
+- A responsible discussion separates present services from future hopes.
+- Governance questions include custody, funding, records, equipment failure, company failure, and who can make later decisions.
+- Emergency hypothermia research aims at short-term care of living patients. It is not cryonics.
+
+@citation
+
+[Society for Cryobiology, Position on cryonics](https://www.societyforcryobiology.org/assets/documents/Position_Statement_Cryonics_Nov_18.pdf)  |  [NIH, Emergency preservation and resuscitation research](https://clinicaltrials.gov/study/NCT01042015)
+
 === layout: subsection
 
 # 34. Body-Part Transplants and Identity
@@ -470,11 +622,12 @@ A cryonics provider can document cold storage. What could it show a family about
 
 @body
 
+- Summary: New transplants such as faces, limbs, and mixed tissues raise ethical questions about identity, consent, and the limits of reconstructing the human body.
 - How do face and limb transplants work, and what makes them more complex than organ transplants such as kidneys?
 - How does the immune system respond to transplanted body parts that contain skin, nerves, and bone?
-- What ethical issues arise when body parts from one individual become part of another person's identity?
+- What ethical issues arise when body parts from one individual become part of another person&#8217;s identity?
 - Could future procedures mix neural tissue between individuals, and what questions would this raise about memory and self?
-- How do doctors obtain consent from donors and families for body parts that change a person's visible identity?
+- How do doctors obtain consent from donors and families for body parts that change a person&#8217;s visible identity?
 
 === layout: one-panel
 
@@ -568,6 +721,35 @@ One patient wants to hold a child's hand. Another wants to button a shirt. Would
 
 [OPTN, Vascularized composite allografts](https://www.hrsa.gov/sites/default/files/hrsa/optn/06_list_vca.pdf)
 
+=== layout: one-panel
+
+# 34. A Visible Graft Needs Specific Donor Consent
+
+@body
+
+- A face or hand is a vascularized composite allograft: living tissue supplied by connected blood vessels.
+- U.S. guidance says authorization for a vascularized composite allograft must be specific; general organ donation is not enough.
+- Families should understand what tissue is recovered, how the donor's appearance changes, and limits on anonymity.
+
+@citation
+
+[HRSA/OPTN, VCA deceased-donor authorization guidance](https://www.hrsa.gov/optn/professionals/resources/guidance/opo-guidance-on-vca-deceased-donor-authorization)
+
+=== layout: one-panel
+
+# 34. Neural Tissue Questions Are Still Speculative
+
+@body
+
+- A face or limb transplant reconnects nerves; it does not transfer another person's memories.
+- There is no clinical procedure that transfers a person's memory or self by moving neural tissue between people.
+- If a future proposal involved neural tissue, review would need to address consent, possible awareness or suffering, identity, and follow-up.
+- Do not let science-fiction language hide the difference between a question and demonstrated medicine.
+
+@citation
+
+[HRSA/OPTN, VCA deceased-donor authorization guidance](https://www.hrsa.gov/optn/professionals/resources/guidance/opo-guidance-on-vca-deceased-donor-authorization)  |  [NIH, BRAIN Initiative neuroethics](https://braininitiative.nih.gov/vision/neuroethics)
+
 === layout: subsection
 
 # 35. Brains Outside the Body
@@ -578,8 +760,9 @@ One patient wants to hold a child's hand. Another wants to button a shirt. Would
 
 @body
 
+- Summary: Scientists have explored whether a brain can remain alive outside the body, raising questions about consciousness, identity, and technological support systems.
 - What experiments have shown that some brain activity can be restored outside the body, such as pig brain perfusion studies, and what does this reveal about cellular survival?
-- Which cellular functions did BrainEx restore, and what signs of coordinated brain activity did researchers look for?
+- How do perfusion systems like BrainEx keep neurons alive, and what limits remain in restoring coordinated brain function?
 - What ethical issues arise when a brain is kept alive without a body, including awareness, suffering, and personal identity?
 - Could a bodiless brain receive artificial sensory input through electrodes or digital interfaces, and what does this imply about consciousness?
 - How would society classify a disembodied human brain in terms of personhood, rights, and medical decision making?
@@ -683,6 +866,58 @@ What can we conclude about the brains under those conditions? What question is s
 
 [Yale University, Nenad Sestan profile](https://wti.yale.edu/profile/nenad-sestan)  |  [Vrselja et al., BrainEx in isolated pig brains (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844189/)
 
+=== layout: one-panel
+
+# 35. What BrainEx Recovered in an Isolated Brain
+
+@body
+
+BrainEx supplied an isolated pig brain with a blood-substitute solution and monitored tissue-level outcomes.
+
+- The study found circulation in small vessels, metabolism, and some cell and synapse activity.
+- It did not find the organized, whole-brain electrical activity that would support a claim of awareness or perception.
+- A living cell, a functioning circuit, and a conscious organism are different endpoints.
+
+@citation
+
+[NIH, BrainEx study summary](https://www.nih.gov/news-events/news-releases/nih-brain-initiative-tool-may-transform-how-scientists-study-brain-structure-function)  |  [Vrselja et al., BrainEx in isolated pig brains (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844189/)
+
+=== layout: one-panel
+
+# 35. If an Isolated Brain Received a Signal
+
+@body
+
+Imagine an isolated human brain that receives a patterned signal from a device. Three questions stay separate:
+
+- Did the device produce a measurable neural response?
+- Did the response form coordinated activity across the brain?
+- Is there evidence of an experience, awareness, or suffering?
+
+The pig study did not test artificial sensory experience. It is a reason to plan oversight before drawing conclusions from future research.
+
+@citation
+
+[Vrselja et al., BrainEx in isolated pig brains (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844189/)  |  [Greely et al., Neuroethics of BrainEx (2019)](https://pubmed.ncbi.nlm.nih.gov/31548496/)
+
+=== layout: one-panel
+
+# 35. Who Would Speak for a Bodiless Brain?
+
+@body
+
+No current clinical category settles the status of a hypothetical disembodied human brain. Before any such research, an ethics review would need to ask:
+
+- Who may consent to research and who may stop it?
+- What evidence of possible awareness would require protection from harm?
+- Could a prior directive or a surrogate make decisions when the subject cannot communicate?
+
+These are governance questions, not evidence that current science can sustain a conscious human brain outside a body.
+
+@citation
+
+[Greely et al., Neuroethics of BrainEx (2019)](https://pubmed.ncbi.nlm.nih.gov/31548496/)  |  [Uniform Law Commission, Uniform Determination of Death Act](https://www.uniformlaws.org/committees/community-home?CommunityKey=02d3a60f-4f65-4e1a-85c8-19a4f4001430)
+
 === layout: subsection
 
 # 36. Digital Resurrection and Mind Uploading
@@ -693,6 +928,7 @@ What can we conclude about the brains under those conditions? What question is s
 
 @body
 
+- Summary: Digital resurrection seeks to simulate a person&#8217;s mind using neural data, artificial intelligence, or brain scanning.
 - What brain information would need to be recorded in order to simulate a human mind?
 - What experiments with whole brain emulation or connectome mapping exist today?
 - Would a simulated mind be the same person or only a copy?
@@ -826,6 +1062,42 @@ What would his answers tell you about his memories? Could they tell you whether 
 
 [Photo: John P. Johnson/HBO, via TV Guide](https://www.tvguide.com/news/westworld-james-delos-robert-ford-clones/)  |  Fall 2025 Set 7, p. 89.  |  [Consent and digital afterlives](https://link.springer.com/article/10.1007/s13347-024-00744-w)
 
+=== layout: one-panel
+
+# 36. What Would a Mind Simulation Need?
+
+@body
+
+A wiring map alone records which cells connect. A proposed mind simulation would also need information that a static map does not provide:
+
+- changing neural activity and chemical states;
+- how circuits change with learning and experience; and
+- a way to connect those measurements to memories, behavior, and reports from a person.
+
+No experiment has recorded all of that information from a human brain and shown that it recreates a human mind.
+
+@citation
+
+[Dorkenwald et al., Adult fruit fly wiring diagram (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11446842/)  |  [Hollanek and Nowaczyk-Basinska, Consent and digital afterlives (2024)](https://link.springer.com/article/10.1007/s13347-024-00744-w)
+
+=== layout: one-panel
+
+# 36. A Copy Is an Ethical Question Too
+
+@body
+
+Suppose a program convincingly speaks in a deceased person's style. That result does not settle identity or consciousness.
+
+- Is the program evidence about the person, a continuing person, or a new system trained from their data?
+- Who can control its name, recordings, and private relationships?
+- If family members disagree, whose grief and boundaries should matter?
+
+Rights for a hypothetical digital person are unsettled; consent and protection for living people are current concerns.
+
+@citation
+
+[Hollanek and Nowaczyk-Basinska, Consent and digital afterlives (2024)](https://link.springer.com/article/10.1007/s13347-024-00744-w)
+
 === layout: subsection
 
 # 37. Resurrection Biology and Death Reversal
@@ -836,8 +1108,9 @@ What would his answers tell you about his memories? Could they tell you whether 
 
 @body
 
+- Summary: Research on resuscitation and brain preservation challenges long held ideas about when death becomes irreversible.
 - When does biological death actually occur, and how do doctors decide when a person cannot be revived?
-- How does supporting circulation during resuscitation differ from recovering cellular activity in a research study?
+- How have technologies like ECMO and therapeutic hypothermia revived patients who had no heartbeat for long periods of time?
 - What did experiments like Yale BrainEx and OrganEx show about restoring cell activity in organs hours after death?
 - How long can human brain cells survive without oxygen, and what does this imply about possible future revival methods?
 - Could organ or whole body preservation ever allow a person to return from a long period after death, or are there scientific limits that cannot be crossed?
@@ -855,6 +1128,21 @@ What would his answers tell you about his memories? Could they tell you whether 
 @citation
 
 [Andrijevic et al., OrganEx in pigs (2022)](https://pubmed.ncbi.nlm.nih.gov/35922506/)
+
+=== layout: one-panel
+
+# 37. A Revival Headline Needs a Study Outcome
+
+@body
+
+In 2016, Bioquark and its partners announced the ReAnima project. They proposed testing whether any brain function could return in people declared brain-dead. The announcement reported a plan.
+
+- The later BrainEx and OrganEx studies measured selected cellular and tissue outcomes in pig material.
+- Which endpoint would a headline have to show before it could claim recovery of consciousness or reversal of death?
+
+@citation
+
+Instructor ethics deck, p. 62.  |  [Vrselja et al., BrainEx in isolated pig brains (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844189/)  |  [Andrijevic et al., OrganEx in pigs (2022)](https://pubmed.ncbi.nlm.nih.gov/35922506/)
 
 === layout: two-panels
 
@@ -939,6 +1227,57 @@ Topic 37: The intervention began one hour after cardiac arrest and ran for six h
 
 [Andrijevic et al., OrganEx in pigs (2022)](https://pubmed.ncbi.nlm.nih.gov/35922506/)
 
+=== layout: one-panel
+
+# 37. How Different Tissues Respond to Cardiac Arrest
+
+@body
+
+When circulation stops, oxygen delivery stops, but different cells and tissues fail on different time scales. Outcome depends on the cause, temperature, how quickly circulation is restored, and many patient-specific factors.
+
+- A stopped heartbeat is an emergency in which resuscitation may still be attempted.
+- Clinicians use repeated examination and multiple kinds of evidence when assessing severe brain injury; one observation is not a universal deadline.
+- A cellular measurement after death does not establish recovery of a person.
+
+@citation
+
+[2025 AHA Post-Cardiac Arrest Care Guideline](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care)  |  [AAN guideline, brain death/death by neurologic criteria](https://www.neurology.org/doi/10.1212/WNL.0000000000209320)
+
+=== layout: one-panel
+
+# 37. What ECMO and Temperature Control Can and Cannot Show
+
+@body
+
+ECMO can temporarily provide circulation and gas exchange in selected, closely supervised emergencies. Temperature control after circulation returns is used to protect injured patients while clinicians assess recovery.
+
+- These are supportive clinical technologies, not evidence that prolonged biological death can be reversed.
+- Current guidelines describe a range of temperature-control strategies; they do not promise neurological recovery.
+- This is a comparison of research claims, not advice for an emergency.
+
+@citation
+
+[2025 AHA Post-Cardiac Arrest Care Guideline](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care)  |  [ELSO, adult cardiac ECMO guidelines](https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx)
+
+=== layout: one-panel
+
+# 37. From Pig Tissue to a Future Claim
+
+@body
+
+BrainEx and OrganEx tested pig tissues and organs after a defined interval without circulation. They measured selected cellular and tissue outcomes.
+
+Before a claim about future human revival, ask four boundary questions:
+
+- Was the sample a whole patient, an isolated organ, or a tissue measurement?
+- Was coordinated brain function measured?
+- Was there evidence of a sustained, conscious recovery?
+- Does the result apply outside the study conditions?
+
+@citation
+
+[Vrselja et al., BrainEx in isolated pig brains (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844189/)  |  [Andrijevic et al., OrganEx in pigs (2022)](https://pubmed.ncbi.nlm.nih.gov/35922506/)
+
 === layout: subsection
 
 # 38. Zombie Biology and Neuroparasitology
@@ -949,8 +1288,11 @@ Topic 37: The intervention began one hour after cardiac arrest and ran for six h
 
 @body
 
-- How do parasites such as Ophiocordyceps change the behavior of their hosts?
-- How do cultural ideas about zombies shape public reactions to this research?
+- Summary: Some parasites naturally control animal behavior, raising questions about whether biotechnology could mimic these effects.
+- Briefly, tell use the history of zombie lore based on witch doctors from Haiti. How do cultural ideas about &#8220;zombies&#8221; shape public reactions to this research?
+- What biological mechanisms allow parasites like jewel wasps or fungi to control the behavior of their hosts? How do parasites such as Ophiocordyceps infect insects and change their actions? How might neural gene editing be used to study or alter behavior in model organisms?
+- How does neuroparasitology help scientists understand natural examples of &#8220;zombie-like&#8221; behavior?
+- Could biotechnology copy these natural mechanisms to alter animal behavior?  How would wildlife or ecosystems be affected if behavior-modifying organisms spread beyond intended areas?
 
 === layout: two-panels
 
@@ -1046,6 +1388,54 @@ How might that location affect where the fungal spores land?
 
 [Photo: David Hughes/Penn State](https://www.psu.edu/news/research/story/getting-bottom-zombie-ant-phenomenon)  |  [Andersen et al., The life of a dead ant (2009)](https://pubmed.ncbi.nlm.nih.gov/19627240/)
 
+=== layout: one-panel
+
+# 38. Zonbi in Haitian History and Culture
+
+@body
+
+The popular movie monster is not the same as Haitian *zonbi* traditions. Haitian Vodou is a living religion, and scholars connect zonbi stories with the history and trauma of enslavement, power, and social punishment.
+
+- Do not reduce Haitian culture to a story about "witch doctors."
+- Do not treat disputed popular claims about poisons as established biology.
+- Use "zombie-like" as a limited metaphor, then name the measured animal behavior precisely.
+
+@citation
+
+[Library of Congress, Haitian zombie traditions](https://blogs.loc.gov/law/2014/10/does-the-haitian-criminal-code-outlaw-making-zombies/)  |  [Derby, review of Haitian zombie history](https://academic.oup.com/DocumentLibrary/ALH/Online%20Review%20Series%208/Lauren%20Derby%20Online%20Review%20VIII.PDF)
+
+=== layout: one-panel
+
+# 38. Natural Behavior Change Is a Testable Claim
+
+@body
+
+Neuroparasitology asks how infection relates to a host's behavior. Researchers can compare infected and uninfected hosts, measure behavior in a defined habitat, and test whether a changed behavior benefits parasite transmission.
+
+- The ant-fungus studies show a host- and habitat-specific association, not a general recipe for control.
+- Different parasites may affect hosts through different biological routes.
+- A changed behavior does not by itself reveal the host's experience or a single mechanism.
+
+@citation
+
+[Hughes et al., Behavior of fungus-infected ants (2011)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224/)  |  [Andersen et al., The life of a dead ant (2009)](https://pubmed.ncbi.nlm.nih.gov/19627240/)
+
+=== layout: one-panel
+
+# 38. From a Natural Observation to a Safety Question
+
+@body
+
+Studies of animal behavior can ask whether a neural factor is associated with a behavior in an approved model organism. That is different from designing an organism to direct behavior in the world.
+
+- Any proposal that could alter animal behavior needs welfare review, containment planning, and ecological risk assessment.
+- A behavior change spreading beyond its intended setting could affect feeding, mating, predator-prey interactions, and non-target species.
+- The ethical question is not only "can it work?" but also "who bears the risk if it does?"
+
+@citation
+
+[National Academies, Gene Drives on the Horizon (2016)](https://nap.nationalacademies.org/catalog/23405/gene-drives-on-the-horizon-advancing-science-navigating-uncertainty-and)  |  [WHO, guidance framework for genetically modified mosquitoes (2021)](https://www.who.int/publications/i/item/9789240025233)
+
 === layout: subsection
 
 # 39. End-of-Life Ethics and Medical Aid in Dying
@@ -1056,7 +1446,12 @@ How might that location affect where the fungal spores land?
 
 @body
 
-- How do patient autonomy, relief of suffering, and safeguards enter end-of-life decisions?
+- Summary: Medical aid in dying laws allow some terminally ill patients to take physician-prescribed life-ending medicine, raising difficult questions about autonomy, suffering, and the role of doctors.
+- What is the difference between stopping life support, giving strong pain medicine that may shorten life, and medical aid in dying where a patient self-takes a lethal dose?
+- How do U.S. medical aid in dying laws usually work in practice, for example in Oregon or California, and what common safeguards (waiting periods, second opinions, mental capacity checks) are required?
+- If Illinois legalizes medical aid in dying, how might that change choices for terminally ill patients here, and what arguments do supporters and opponents give?
+- How do these laws try to protect people who are disabled, elderly, or financially vulnerable from being pressured into choosing death?
+- What ethical tensions exist between a physician&#8217;s role as a healer, respect for patient autonomy, and the risk of sending a social message that some lives are &#8220;less worth&#8221; living?
 
 === layout: one-panel
 
@@ -1149,3 +1544,95 @@ A patient says they want to stop a burdensome treatment. One family member hears
 @citation
 
 [AMA Code of Medical Ethics, Withdrawing life-sustaining treatment](https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-or-withdrawing-life-sustaining-treatment)
+
+=== layout: one-panel
+
+# 39. Similar Words, Different Decisions
+
+@body
+
+Near the end of life, these are distinct decisions:
+
+- A capable patient may decline or stop a burdensome treatment.
+- Symptom treatment aims to relieve suffering.
+- Where legal, medical aid in dying requires an eligible patient to make a voluntary request and self-administer the prescribed medication.
+
+Their legal and ethical questions differ.
+
+@citation
+
+[AMA, Treatment Withdrawal](https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-or-withdrawing-life-sustaining-treatment)  |  [IDPH, End-of-Life Options Act](https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/provider-partner-resources/end-of-life-options-for-terminally-ill/eol-options-act-overview.pdf)
+
+=== layout: two-panels
+
+# 39. Oregon and California Safeguards
+
+@left
+
+*Oregon*
+
+- The attending and consulting physicians confirm eligibility and capacity.
+- Two oral requests are usually at least 15 days apart, with exceptions for short prognosis. A witnessed written request is also required.
+- Counseling is required if impaired judgment is suspected.
+
+@right
+
+*California*
+
+- Adult with terminal disease who can make an informed decision.
+- Two oral requests at least 48 hours apart and a witnessed written request.
+- Attending and consulting physicians confirm eligibility. Mental-health assessment is required when indicated.
+
+@citation
+
+[Oregon Health Authority, Death with Dignity FAQ](https://www.oregon.gov/oha/ph/providerpartnerresources/evaluationresearch/deathwithdignityact/pages/faqs.aspx)  |  [California Department of Public Health, End of Life Option Act](https://portal.cdph.ca.gov/en-US/Services/eola-home/)
+
+=== layout: one-panel
+
+# 39. A Patient's Voluntary Request in Illinois
+
+@body
+
+Illinois' act took effect September 12, 2026. It applies to adult Illinois residents with a terminal illness and a prognosis of less than six months.
+
+- The patient must be able to make an informed decision and self-administer. Only the patient can request it.
+- A second physician confirms capacity and eligibility. The patient can withdraw the request.
+- Supporters and opponents may agree that pressure is unacceptable while disagreeing about whether the safeguards are sufficient.
+
+@citation
+
+[Illinois Department of Public Health, End-of-Life Options Act overview](https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/provider-partner-resources/end-of-life-options-for-terminally-ill/eol-options-act-overview.pdf)  |  [Illinois Department of Public Health, end-of-life options](https://dph.illinois.gov/topics-services/provider-partner-resources/end-of-life-options-for-terminally-ill.html)
+
+=== layout: one-panel
+
+# 39. What Can Make an End-of-Life Choice Harder?
+
+@body
+
+Safeguards focus on voluntary, informed decisions and eligibility. They do not automatically remove unequal access to pain relief, disability support, home care, interpreters, or family support.
+
+- What evidence would show that a request is voluntary rather than driven by a lack of support?
+- How should clinicians make room for a disabled person's own values without treating disability as a reason to die?
+- Why should good palliative and social support be available regardless of a patient's choice?
+
+@citation
+
+[Illinois Department of Public Health, End-of-Life Options Act overview](https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/provider-partner-resources/end-of-life-options-for-terminally-ill/eol-options-act-overview.pdf)  |  [Oregon Health Authority, Death with Dignity FAQ](https://www.oregon.gov/oha/ph/providerpartnerresources/evaluationresearch/deathwithdignityact/pages/faqs.aspx)
+
+=== layout: one-panel
+
+# 39. A Healer's Role Can Hold More Than One Value
+
+@body
+
+The debate cannot be settled by a single word such as autonomy or compassion.
+
+- Respect for autonomy asks whether a capable patient can make a voluntary, informed choice.
+- Professional care asks clinicians to relieve suffering and avoid abandonment.
+- Justice asks whether poverty, disability, age, or unequal care options are shaping the choice.
+
+Which value would you want a law, health system, and family conversation to protect most carefully?
+
+@citation
+
+[AMA Code of Medical Ethics, Physician-Assisted Suicide](https://code-medical-ethics.ama-assn.org/ethics-opinions/physician-assisted-suicide)  |  [Illinois Department of Public Health, End-of-Life Options Act overview](https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/provider-partner-resources/end-of-life-options-for-terminally-ill/eol-options-act-overview.pdf)

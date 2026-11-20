@@ -4,12 +4,10 @@ The instructor's Fall 2026 Set #7 list defines all 41 official topics. The
 study deck follows that order. Topics 39-41 have no assigned presenters,
 so the student deck's Primary Presenters roster ends at topic 38.
 
-This is an instructor synthesis for the requested 12C deck. The 2026 discussion
-prompts are the primary question source. Several question sets are adapted for
-focus, premise, fit, or safe ethics discussion. Older class material supplies
-examples, comparisons, and selected illustrations. Historical student names,
-placeholder slides, redundant slides, and dated statistics are absent from the
-study deck. Student slide timings and reveals belong to those source decks.
+Each topic opens with the complete Fall 2026 prompt on one slide. The prompt includes
+its original framing and all subquestions. The authored PPTX and its text export supply
+the wording. The original instructor ODP and PDF supply explanations, cases, and figures.
+Their examples follow the current topic that asks about them.
 
 ## Source inventory
 
@@ -38,35 +36,45 @@ and the BrainEx and OrganEx evidence questions (2025 pp. 86 and 90).
 
 ## Using the revised deck
 
-The classroom PDF has 406 pages. Each of the 41 topics opens with its numbered divider and
-the Fall 2026 discussion questions. The map below uses PDF page numbers. Sources are in the
-slide footers. The [original diagrams](assets/set7_drawings/build.py) and the new charts
-sit beside the Djot source. Photos and micrographs credit their creators on the slides.
+The classroom PDF has 555 pages. Each of the 41 topics opens with its numbered divider and
+the full Fall 2026 discussion questions. The map below gives current PDF page ranges and
+original PPTX slide numbers. Sources are in the slide footers. The
+[original diagrams](assets/set7_drawings/build.py) and the new charts sit beside the Djot
+source. Photos and micrographs credit their creators on the slides.
+Each topic includes explanations, evidence, or a comparison for the parts of its prompt.
+Open ethical questions use cases and tradeoffs students can evaluate.
 
 ### Pages to pull up in class
 
 | PDF pages | What students can do |
 | ---: | --- |
-| 48, 74 | Trace U.S. overdose deaths and herbicide-tolerant soybean acreage. Ask what each study counted before discussing why the line moved. |
-| 146, 151-152 | Identify Dolly's two sources of DNA, then calculate the success fraction twice. The study started with 277 reconstructed embryos and transferred 29. |
-| 216-219 | Read the U.S. trend in babies born after assisted reproductive technology. Compare a count of babies with a clinic's pregnancy rate per transfer. |
-| 237-242 | Use the Topic 23 bonus to follow Mei's case from hospital approval to public disclosure. The timeline on p. 240 shows the gap between her death and the first news report. |
-| 263, 268-269 | Find the nuclei in a HeLa micrograph, then trace who controls access to the genome data. |
-| 352, 355-357 | Find the optic lobes on a fly brain, zoom in on a synapse, then consider what a copy of James Delos could demonstrate in *Westworld*. |
-| 388-390 | Compare the two 2018 naloxone maps side by side. The numerator stays the same. What happened to the denominator? |
-| 402-403 | Show the drug ad and ask for a vote before revealing the arithmetic. A fall from 10 headaches per 100 people to 5 can be reported two ways. |
+| 64-68 | Compare the Purdue criminal case, the bankruptcy settlement, and the injury trust. Read the provisional 2025 overdose count alongside the earlier final-count series. |
+| 275 | Compare the Mice Against Ticks proposal with the gene-drive premise on the question slide. |
+| 314, 378 | Check the context for the Down syndrome statistic and for federal funding of embryonic stem cell research. |
+| 512-516 | Compare how different states handle end-of-life decisions and what the safeguards aim to protect. |
+| 62, 99 | Trace U.S. overdose deaths and herbicide-tolerant soybean acreage. Ask what each study counted before discussing why the line moved. |
+| 203, 208-209 | Identify Dolly's two sources of DNA, then calculate the success fraction twice. The study started with 277 reconstructed embryos and transferred 29. |
+| 299-302 | Read the U.S. trend in babies born after assisted reproductive technology. Compare a count of babies with a clinic's pregnancy rate per transfer. |
+| 327-332 | Use the Topic 23 bonus to follow Mei's case from hospital approval to public disclosure. The timeline on p. 330 shows the gap between her death and the first news report. |
+| 359, 366-367 | Find the nuclei in a HeLa micrograph, then trace who controls access to the genome data. |
+| 473, 476-478 | Find the optic lobes on a fly brain, zoom in on a synapse, then consider what a copy of James Delos could demonstrate in *Westworld*. |
+| 523-525 | Compare the two 2018 naloxone maps side by side. The numerator stays the same. What happened to the denominator? |
+| 544-545 | Show the drug ad and ask for a vote before revealing the arithmetic. A fall from 10 headaches per 100 people to 5 can be reported two ways. |
+| 211, 213-216 | Read the original pet-cloning advertisement, then compare the evidence for Snuppy with the findings about the stem-cell papers and egg donations. |
+| 236, 248-249 | Compare the hybrid bear with its parent species, then discuss selective breeding in turkeys and the fictional animal in *Okja*. |
+| 287-289 | Use the PBS documentary and the Del-Zio court case to discuss who should decide whether an experimental IVF attempt goes ahead. |
 
 ### People to meet on screen
 
 | PDF pages | People and cases |
 | ---: | --- |
-| 83, 87 | Meet plant pathologist Gary Strobel, then show the 1987 photograph of him preparing to cut down his experimental elms. |
-| 147 | Ian Wilmut stands beside Dolly. Ask what a cloned animal shares with its donor. |
-| 209-211 | The birth announcement for Louise Brown, Doris and John Del Zio outside court, and Jean Purdy and Robert Edwards at work tell three different IVF stories. |
-| 238 | Zilong Qiu at a Shanghai Jiao Tong University event, two years before the trial. |
-| 269, 391 | Meet Henrietta Lacks, then return to the case with a photograph of her family at her Virginia historical marker. |
-| 297, 312, 336 | Jesse Gelsinger, Richard Slayman, and Joe DiMeo each faced a different decision about an experimental treatment. |
-| 397 | President Kennedy presents an award to FDA reviewer Frances Kelsey. What evidence did she want before approving thalidomide? |
+| 114, 118 | Meet plant pathologist Gary Strobel, then show the 1987 photograph of him preparing to cut down his experimental elms. |
+| 204 | Ian Wilmut stands beside Dolly. Ask what a cloned animal shares with its donor. |
+| 286, 288, 290 | The birth announcement for Louise Brown, Doris and John Del Zio outside court, and Jean Purdy and Robert Edwards at work tell three different IVF stories. |
+| 328 | Zilong Qiu at a Shanghai Jiao Tong University event, two years before the trial. |
+| 367, 526 | Meet Henrietta Lacks, then return to the case with a photograph of her family at her Virginia historical marker. |
+| 403, 420, 452 | Jesse Gelsinger, Richard Slayman, and Joe DiMeo each faced a different decision about an experimental treatment. |
+| 539 | President Kennedy presents an award to FDA reviewer Frances Kelsey. What evidence did she want before approving thalidomide? |
 
 Photo records identify who appears in each image and where it came from.
 See the credits for [early cases](assets/set7_people_early/PROVENANCE.md),
@@ -104,68 +112,67 @@ historical records.
 
 ## Topic map
 
-| # | Official topic label | Slide topic title | PDF pages | Question wording | Instructor PDF pages |
+| # | Official topic label | Slide topic title | PDF pages | Fall 2026 PPTX slide | Instructor PDF pages |
 | --: | --- | --- | ---: | --- | --- |
-| 1 | Ethics and Morals | Ethics and Morals | 6-17 | Adapted | 2-5 |
-| 2 | Public Perception | Public Perception | 18-27 | 2026 source | 6-8 |
-| 3 | Scientific Misconduct | Scientific Misconduct | 28-39 | 2026 source | 33-34, 39 |
-| 4 | Purdue Pharma | Purdue Pharma | 41-49 | Adapted | 40-43 |
-| 5 | Andrew Wakefield | Andrew Wakefield and Public Harm | 50-58 | Adapted | 32 |
-| 6 | Antibiotic Overuse | Antibiotic Overuse | 59-69 | Adapted | 17-21 |
-| 7 | Plant Transgenics | Transgenic Plants | 70-78 | Adapted | 22-28 |
-| 8 | Dutch Elm Disease | Dutch Elm Disease | 79-89 | Adapted | 57-60 |
-| 9 | Invasive Species | Genetic Invasive Species Control | 90-98 | Adapted |  |
-| 10 | Bioweapons | Bioweapons | 99-107 | Adapted |  |
-| 11 | Superviruses | Gain-of-Function and Supervirus Research | 108-115 | Adapted | 63 |
-| 12 | Artificial Life | Artificial Life | 117-125 | Adapted |  |
-| 13 | Xeno: Non DNA | Xenobiology and Non-DNA Life | 126-134 | Adapted |  |
-| 14 | Xeno: Non Organic | Xenobiology and Non-Organic Life | 135-143 | Adapted |  |
-| 15 | Animal Cloning | Cloning Animals | 144-154 | 2026 source | 35-39 |
-| 16 | De Extinction | Animal De-Extinction | 155-165 | Adapted | 9-11 |
-| 17 | Animal Chimeras | Animal Chimeras | 166-174 | 2026 source |  |
-| 18 | Animal Redesign | Genetic Redesign of Animals | 175-185 | Adapted | 46-51 |
-| 19 | Trivial Transgenics | Consumer-Oriented or Trivial Transgenics | 186-196 | Adapted | 29-30 |
-| 20 | Esvelt and Lyme | Kevin Esvelt and Lyme Disease | 197-205 | Adapted |  |
-| 21 | ART and IVF | Assisted Reproductive Technology (ART) | 207-219 | Adapted | 12-16 |
-| 22 | Prenatal Testing | Prenatal Testing | 220-228 | Adapted |  |
-| 23 | CRISPR babies | He Jiankui and Genome Editing in Humans | 229-236 | Adapted |  |
-| 23 bonus | Optional news case | A child's death in a gene-editing trial | 237-242 | Instructor discussion |  |
-| 24 | Directed Evolution | Directed Human Evolution (GATTACA) | 243-251 | 2026 source |  |
-| 25 | Synthetic Wombs | Synthetic Wombs and Ectogenesis | 252-260 | Adapted |  |
-| 26 | Biological Materials | Ethical Sourcing of Biological Materials | 261-270 | 2026 source |  |
-| 27 | Embryonic Stem Cells | Embryonic Stem Cells | 271-281 | 2026 source | 52-56 |
-| 28 | Biohackers Zayner | Biohackers and Josette Zayner | 282-289 | Adapted | 31 (topic context) |
-| 29 | Rogue Biohackers | Aaron Traywick and Rogue Biohackers | 290-297 | Adapted |  |
-| 30 | Cyborgs | Cyborgs and Human Enhancement | 298-305 | 2026 source |  |
-| 31 | Cloning for Organs | Human Cloning for Spare Organs | 306-314 | 2026 source |  |
-| 32 | Life Extension | Life Extension and Age-Reversal Biotechnology | 315-323 | 2026 source |  |
-| 33 | Cryonics | Cryonics and Long-Term Preservation | 324-331 | 2026 source |  |
-| 34 | Body Part Transplants | Body-Part Transplants and Identity | 332-339 | 2026 source |  |
-| 35 | Brains Outside Body | Brains Outside the Body | 340-347 | Adapted |  |
-| 36 | Digital Resurrection | Digital Resurrection and Mind Uploading | 348-357 | 2026 source |  |
-| 37 | Death Reversal | Resurrection Biology and Death Reversal | 358-365 | Adapted | 61-62 (topic context) |
-| 38 | Zombie Biology | Zombie Biology and Neuroparasitology | 366-373 | Adapted |  |
-| 39 | Aid in Dying | End-of-Life Ethics and Medical Aid in Dying | 374-381 | Adapted |  |
-| 40 | Controversial Biotech | Controversial Biotechnology | 383-392 | Adapted | 64 |
-| 41 | Pharma Ethics | Other Pharmaceutical Ethics | 393-403 | 2026 source | 44-45 |
+| 1 | Ethics and Morals | Ethics and Morals | 6-23 | 13 | 2-5 |
+| 2 | Public Perception | Public Perception | 24-37 | 15 | 6-8 |
+| 3 | Scientific Misconduct | Scientific Misconduct | 38-51 | 17 | 33-34 |
+| 4 | Purdue Pharma | Purdue Pharma | 53-68 | 20 | 40-43 |
+| 5 | Andrew Wakefield | Andrew Wakefield and Public Harm | 69-80 | 22 | 32 |
+| 6 | Antibiotic Overuse | Antibiotic Overuse | 81-94 | 24 | 17-21 |
+| 7 | Plant Transgenics | Transgenic Plants | 95-109 | 26 | 22-26, 28 |
+| 8 | Dutch Elm Disease | Dutch Elm Disease | 110-123 | 28 | 57-60 |
+| 9 | Invasive Species | Genetic Invasive Species Control | 124-135 | 30 |  |
+| 10 | Bioweapons | Bioweapons | 136-148 | 32 |  |
+| 11 | Superviruses | Gain-of-Function and Supervirus Research | 149-160 | 34 | 63 |
+| 12 | Artificial Life | Artificial Life | 162-173 | 37 |  |
+| 13 | Xeno: Non DNA | Xenobiology and Non-DNA Life | 174-186 | 39 |  |
+| 14 | Xeno: Non Organic | Xenobiology and Non-Organic Life | 187-200 | 41 |  |
+| 15 | Animal Cloning | Cloning Animals | 201-218 | 43 | 35-39 |
+| 16 | De Extinction | Animal De-Extinction | 219-231 | 45 | 9-11 |
+| 17 | Animal Chimeras | Animal Chimeras | 232-244 | 47 | 47-50 |
+| 18 | Animal Redesign | Genetic Redesign of Animals | 245-258 | 49 | 27, 46-51 |
+| 19 | Trivial Transgenics | Consumer-Oriented or Trivial Transgenics | 259-271 | 52 | 29-30 |
+| 20 | Esvelt and Lyme | Kevin Esvelt and Lyme Disease | 272-282 | 54 |  |
+| 21 | ART and IVF | Assisted Reproductive Technology (ART) | 284-302 | 57 | 12-16 |
+| 22 | Prenatal Testing | Prenatal Testing | 303-314 | 60 |  |
+| 23 | CRISPR babies | He Jiankui and Genome Editing in Humans | 315-326 | 62 |  |
+| 23 bonus | Optional news case | A child's death in a gene-editing trial | 327-332 | Instructor discussion |  |
+| 24 | Directed Evolution | Directed Human Evolution (GATTACA) | 333-343 | 64 |  |
+| 25 | Synthetic Wombs | Synthetic Wombs and Ectogenesis | 344-356 | 66 |  |
+| 26 | Biological Materials | Ethical Sourcing of Biological Materials | 357-368 | 68 |  |
+| 27 | Embryonic Stem Cells | Embryonic Stem Cells | 369-383 | 70 | 52-56 |
+| 28 | Biohackers Zayner | Biohackers and Jo Zayner | 384-393 | 72 | 31 (historical context) |
+| 29 | Rogue Biohackers | Aaron Traywick and Rogue Biohackers | 394-403 | 74 |  |
+| 30 | Cyborgs | Cyborgs and Human Enhancement | 404-413 | 76 |  |
+| 31 | Cloning for Organs | Human Cloning for Spare Organs | 414-424 | 78 |  |
+| 32 | Life Extension | Life Extension and Age-Reversal Biotechnology | 425-436 | 80 |  |
+| 33 | Cryonics | Cryonics and Long-Term Preservation | 437-447 | 82 |  |
+| 34 | Body Part Transplants | Body-Part Transplants and Identity | 448-457 | 84 |  |
+| 35 | Brains Outside Body | Brains Outside the Body | 458-468 | 86 |  |
+| 36 | Digital Resurrection | Digital Resurrection and Mind Uploading | 469-480 | 90 |  |
+| 37 | Death Reversal | Resurrection Biology and Death Reversal | 481-492 | 92 | 61-62 (topic context) |
+| 38 | Zombie Biology | Zombie Biology and Neuroparasitology | 493-503 | 94 |  |
+| 39 | Aid in Dying | End-of-Life Ethics and Medical Aid in Dying | 504-516 | 96 |  |
+| 40 | Controversial Biotech | Controversial Biotechnology | 518-533 | 99 | 64 |
+| 41 | Pharma Ethics | Other Pharmaceutical Ethics | 534-552 | 101 | 44-45 |
 
 ## Instructor source disposition
 
-- Page 1 and page 65 are replaced by the current cover and closer.
-- Pages 2-28 are reorganized into ethics, public perception, de-extinction,
-  IVF, antibiotics, and plant breeding. The older usage numbers and brand
-  commitments are dated. The plant comparisons use editable text.
-- Pages 29-39 supply the GloFish example, topic context for biohacking, the
-  Wakefield and misconduct anchors, the pig-cloning figure, and the Hwang case.
-  The old kit advertisement and pet-cloning pricing are omitted.
-- Pages 40-51 supply the Purdue case, the pharma-ethics prompt, and the
-  distinction between a cross and a deliberately redesigned animal.
-  The Dopesick and mule images are retained. Other movie posters and the
-  extended animal-hybrid list are duplicate or supplementary examples.
-- Pages 52-60 supply embryonic stem cells, STAP retraction, Dutch elm disease,
-  and emerald ash borer. The retraction supports the updated case, while
-  the canopy and beetle source images illustrate different tree losses.
-- Pages 61-64 contribute the recovery, pathogen oversight, and extra
-  controversy themes. The new deck uses documented study outcomes for
-  BrainEx and OrganEx and keeps pathogen topics centered on governance,
-  public health, and responsible research.
+| PDF pages | Current placement and teaching material |
+| ---: | --- |
+| 1, 65 | Current cover and closer. |
+| 2-5 | Topic 1. Professional rules, personal values, and cultural viewpoints. |
+| 6-8 | Topic 2. Public trust, ownership, and who gets a say. |
+| 9-11 | Topic 16. DNA preservation, limits of de-extinction, and the mammoth proxy. |
+| 12-16 | Topic 21. IVF controversy, PBS documentary, Louise Brown, and the Del-Zio experiment and lawsuit. Current ART data accompany the case. |
+| 17-21 | Topic 6. Antibiotic use and resistance, U.S. and EU policy, and dated company claims checked against the brands' records. |
+| 22-28 | Topics 7 and 18. Crop terminology, original watermelon and corn comparisons, canola, introduced traits, and selection in commercial turkeys. |
+| 29-31 | Topics 19 and 28. GloFish consumer example and the ethics of DIY biology. The legacy kit ad remains in the original deck. |
+| 32-34 | Topics 5 and 3. Wakefield, misconduct definitions, publication pressure, and how a lab member can report a concern. |
+| 35-39 | Topic 15. Animal cloning, the original pet-service ad, and Hwang Woo-suk's Snuppy, stem-cell, and egg-donation findings. |
+| 40-45 | Topics 4 and 41. *The Crime of the Century*, *Dopesick*, *The Pharmacist*, *Pharma Bro*, and *DRUG$*. |
+| 46-51 | Topics 17 and 18. Mule and hinny, named hybrids, the original bear comparison, and *Okja*. |
+| 52-56 | Topic 27. Stem-cell potency and the Obokata STAP claim and retraction. The older timeline and blog screenshots remain in the original deck. |
+| 57-60 | Topic 8. Dutch elm disease and ash borer, Strobel's unauthorized trial, and what the reported short-term counts could show. |
+| 61-64 | Topics 37, 11, and 40. ReAnima's proposal and the outcomes measured by BrainEx and OrganEx, the avian-flu research pause and oversight debate, and other controversial biotechnology. |

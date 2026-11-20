@@ -12,11 +12,12 @@
 
 @body
 
-- How do personal morals and professional ethics differ? Give an example where they conflict.
-- Which historical case changed ethical expectations in science?
-- When has a discovery challenged a moral belief?
-- Compare duties in law, medicine, biotechnology, and information technology.
-- What can an ethics committee decide? What still depends on a scientist's personal judgment?
+- What is the difference between ethics and morals? Give an example of each. Give an example of ethics conflicting with morals.
+- What historical examples demonstrate the evolution of ethics and morals in science?
+- Can you provide a case where a scientific discovery challenged existing moral beliefs?
+- How do morals differ between professions, such as lawyers and medical doctors? How do ethics in biotechnology compare to those in other fields like information technology?
+- What role do ethics committees play in guiding moral decisions in biotech research?
+- In what ways might personal morals of a scientist influence their research choices?
 
 === layout: two-panels
 
@@ -51,6 +52,43 @@ Topic 1: A lab result can answer the evidence question without answering the con
 @citation
 
 [The Belmont Report (1979)](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
+
+=== layout: two-panels
+
+# 1. Rules and Personal Commitments
+
+@left
+
+*Professional ethics*
+
+- Rules for a role, institution, or profession.
+- Rules for handling client information differ between a hospital and a law practice. Both can change over time.
+
+@right
+
+*Personal morals*
+
+- An individual's commitments about right and wrong.
+- A clinician's personal beliefs about the end of life can differ from what the clinician may do in their professional role.
+
+@citation
+
+Instructor ethics deck, pp. 3-4.  |  [The Belmont Report (1979)](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
+
+=== layout: one-panel
+
+# 1. A Cultural Viewpoint Changes the Question
+
+@body
+
+People's experiences, community, and social position can shape which harms and benefits they notice first.
+
+- Ask whose experience is missing before treating one answer as universal.
+- The question still needs evidence. A different viewpoint can also show that the original evidence missed a relevant outcome.
+
+@citation
+
+Instructor ethics deck, p. 5.  |  [The Belmont Report (1979)](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
 
 === layout: one-panel
 
@@ -179,6 +217,81 @@ Once penicillin became available, what did the researchers owe them?
 
 [CDC, Tuskegee study timeline](https://www.cdc.gov/tuskegee/about/timeline.html)  |  [The Belmont Report (1979)](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
 
+=== layout: one-panel
+
+# 1. Why Did Research Ethics Change?
+
+@body
+
+Research rules changed because past studies harmed people or denied them choices.
+
+- The Nuremberg Code put voluntary consent at the center after the Nazi doctors' trial.
+- The Tuskegee study showed that a study must revisit its duties when effective treatment becomes available.
+- The Belmont Report later organized U.S. human-subjects ethics around respect for persons, beneficence, and justice.
+
+@citation
+
+[National Institutes of Health, Nuremberg Code](https://history.nih.gov/display/history/Nuremberg+Code)  |  [HHS, Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
+
+=== layout: two-panels
+
+# 1. IVF Changed a Moral Debate
+
+@left
+
+*A named case: Louise Brown, 1978*
+
+Louise Brown was the first person born after in vitro fertilization (IVF). The successful birth made a hypothetical question immediate: should conception outside the body be used to treat infertility?
+
+@right
+
+*The moral debate*
+
+Some critics objected that IVF separated conception from sexual reproduction or put embryos at risk. Others emphasized the opportunity for people with infertility to have a child.
+
+The scientific result did not settle the moral question. It made the question a real choice for patients, clinicians, and society.
+
+@citation
+
+[Nobel Prize, IVF history and ethical debate](https://www.nobelprize.org/prizes/medicine/2010/advanced-information/)
+
+=== layout: two-panels
+
+# 1. The Same Data Can Create Different Duties
+
+@left
+
+*Biotechnology team*
+
+Before using donated cells, the team must consider consent, physical risk, and whether benefits and burdens are shared fairly.
+
+@right
+
+*Information-technology team*
+
+Before reusing genomic data, the team must consider authorization, privacy, security, and whether a system makes an unfair decision.
+
+Both groups need reliable evidence. Their professional rules focus on different kinds of harm.
+
+@citation
+
+[HHS, Coded private information or biospecimens](https://www.hhs.gov/ohrp/coded-private-information-or-biospecimens-used-research.html)  |  [NIST, Privacy Framework](https://www.nist.gov/privacy-framework)
+
+=== layout: one-panel
+
+# 1. Personal Morals Shape a Research Choice
+
+@body
+
+A researcher is asked to join a project that uses animals to test a treatment. The researcher may support the goal but object to the proposed animal work.
+
+- Personal morals can lead the researcher to ask for a different model, improved welfare safeguards, or a different project.
+- An ethics committee evaluates the protocol against shared standards. It does not decide which personal belief everyone must hold.
+
+@citation
+
+[NIH, Institutional Animal Care and Use Committees](https://olaw.nih.gov/resources/documents/facts.htm)
+
 === layout: subsection
 
 # 2. Public Perception
@@ -189,8 +302,7 @@ Once penicillin became available, what did the researchers owe them?
 
 @body
 
-Two concerns raised in the original prompt are lack of trust and limited knowledge of the science.
-
+- There are two common things which often dominate the public&#8217;s perception of biotechnology: lack of trust and ignorance of science.
 - How do these two perceptions affect biotechnology? What can we do to improve the public's perception? What are some of the difficulties in predicting possible dangers of biotechnology?
 - How have historical events shaped public trust in biotechnology? How might the media's portrayal of biotech developments impact public perception? Can you provide examples of how misinformation has influenced public opinion on biotech? What role do educational initiatives play in bridging the gap between scientific knowledge and public understanding?
 - Can public perception influence funding and policy decisions in biotechnology?
@@ -223,6 +335,21 @@ Topic 2: A number from a poll needs the full question. These two questions also 
 @citation
 
 [Pew Research Center, *AI and Human Enhancement* (2022), p. 105](https://www.pewresearch.org/internet/wp-content/uploads/sites/9/2022/03/PS_2022.03.17_AI-HE_REPORT.pdf)
+
+=== layout: one-panel
+
+# 2. Public Concern Can Ask Two Different Questions
+
+@body
+
+- What evidence shows that the technology does what its advocates claim?
+- Who owns the product, the data, or the decision about its use?
+
+The original lecture also asks whether changing living things amounts to "playing God." People may agree about what the technology can do and disagree about whether anyone should use it. Whose values should enter a public decision?
+
+@citation
+
+Instructor ethics deck, p. 8.  |  [National Academies, Communicating Science Effectively](https://nap.nationalacademies.org/read/23674/chapter/4)
 
 === layout: two-panels
 
@@ -326,6 +453,62 @@ Imagine two teams publish the same crop result. One posts the comparison data. T
 
 [National Academies, Communicating Science Effectively](https://nap.nationalacademies.org/read/23674/chapter/4)
 
+=== layout: one-panel
+
+# 2. A False Claim Can Outlast Its Paper
+
+@body
+
+In 1998, a paper claimed a link between the MMR vaccine and autism. The Lancet retracted the paper in 2010. Later research did not support the claim.
+
+- The claim was repeated in news and online discussion after the paper was discredited.
+- A retraction corrects the research record, but it does not automatically remove a claim from public conversation.
+- An educational response can show people where to find the retraction, the comparison studies, and the limits of each source.
+
+This is a biotechnology and health example of why public trust depends on transparent evidence, not simply on repetition.
+
+@citation
+
+[The Lancet, 2010 retraction](https://pubmed.ncbi.nlm.nih.gov/20137807/)  |  [CDC, autism and vaccines](https://www.cdc.gov/vaccine-safety/about/autism.html)
+
+=== layout: two-panels
+
+# 2. Public Trust Can Change a Policy Decision
+
+@left
+
+*Public concern*
+
+People may ask whether the study population, outcome, or uncertainty was described honestly.
+
+@right
+
+*Public action*
+
+Comments, advisory-committee meetings, and patient testimony can affect what regulators ask applicants to study and explain.
+
+Public input does not replace evidence of safety or effectiveness. It can identify whose outcomes, access, or risks a decision should address.
+
+@citation
+
+[FDA, Advisory committees](https://www.fda.gov/advisory-committees/about-advisory-committees)  |  [FDA, Patient-focused drug development](https://www.fda.gov/industry/prescription-drug-user-fee-amendments/patient-focused-drug-development)
+
+=== layout: one-panel
+
+# 2. Funding Follows More Than a Headline
+
+@body
+
+Public interest can lead funders and elected officials to prioritize a disease, a technology, or a safety question.
+
+- A strong public demand does not establish that a biotechnology works.
+- A weak public response does not establish that a serious need is unimportant.
+- Funders should state the question, evidence standard, and population that a proposed project will serve.
+
+@citation
+
+[NIH, Public input and engagement](https://www.nih.gov/about-nih/who-we-are/public-engagement)
+
 === layout: subsection
 
 # 3. Scientific Misconduct
@@ -399,44 +582,6 @@ Topic 3: The published panel is only one part of the evidence available during r
 
 [COPE, Retraction guidelines](https://doi.org/10.24318/cope.2019.1.4)  |  [NSF, 45 CFR 689.1: Research misconduct](https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-689/section-689.1)
 
-=== layout: two-panels
-
-# 3. Hwang Woo-suk and Fabricated Stem-cell Results
-
-@left
-
-Hwang Woo-suk is holding Snuppy, the dog his team cloned. Investigators verified the dog's origin.
-
-The same investigation found that the team's reports of patient-matched human stem cells were fabricated. What did the evidence about Snuppy actually establish?
-
-@right
-
-![Hwang Woo-suk holding Snuppy](assets/set7_people_early/hwang_woo_suk_snuppy.jpg)
-
-@citation
-
-[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)  |  [Photo: Hwang with Snuppy](https://www.koinuno-heya.com/famous/snuppy.html)
-
-=== layout: two-panels
-
-# 3. What Would Another Lab Need?
-
-@left
-
-*Claim*
-
-Patient-matched stem-cell lines came from the reported donors.
-
-@right
-
-*Evidence to inspect*
-
-Cell-line identity, donor records and consent, laboratory notebooks, and independent genetic tests.
-
-@citation
-
-[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)
-
 === layout: one-panel
 
 # 3. The Duplicated Panel Was an Honest Mistake
@@ -451,26 +596,6 @@ The author finds both originals. The same file was pasted twice during layout.
 @citation
 
 [NSF, 45 CFR 689.1: Research misconduct](https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-689/section-689.1)  |  [COPE, Retraction guidelines](https://doi.org/10.24318/cope.2019.1.4)
-
-=== layout: two-panels
-
-# 3. The Dog and the Stem Cells
-
-@left
-
-*Snuppy*
-
-DNA tests supported the claim that the dog was a clone.
-
-@right
-
-*Stem cells*
-
-The investigation found no support for the claimed patient-matched stem cell lines. What would a match have looked like?
-
-@citation
-
-[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)
 
 === layout: one-panel
 
@@ -489,6 +614,21 @@ Two students measure the same sample. One result looks much higher than expected
 
 === layout: one-panel
 
+# 3. What Can Make Misconduct Hard to Report?
+
+@body
+
+The older lecture used "publish or perish" to describe the pressure to produce a result. A lab member may also depend on the person whose work they question for funding or a reference.
+
+- Pressure can help explain why someone takes a shortcut or hesitates to report it.
+- Who can receive a concern independently? How can the institution protect both people and records during a review?
+
+@citation
+
+Instructor ethics deck, p. 34.  |  [NSF Office of Inspector General, Research misconduct](https://oig.nsf.gov/investigations/research-misconduct)
+
+=== layout: one-panel
+
 # 3. The U.S. Oversight System Has a Workload
 
 @body
@@ -501,3 +641,87 @@ The HHS Office of Research Integrity reported 713 allegations received in calend
 @citation
 
 [HHS Office of Research Integrity, *Annual Report CY 2024*, p. 3](https://ori.hhs.gov/sites/default/files/2025-12/CY%202024%20ORI%20Annual%20Report_final.pdf)
+
+=== layout: one-panel
+
+# 3. Pressures That Can Lead to Misconduct
+
+@body
+
+Competition for funding, jobs, publications, or recognition can make a researcher feel pressure to produce a positive result.
+
+- Pressure can create a risk for misconduct when supervision, training, or recordkeeping are weak.
+- It does not make fabrication, falsification, or plagiarism acceptable.
+- The same pressure can be addressed by preregistering plans, retaining records, sharing oversight, and making it safe to report a concern.
+
+@citation
+
+[National Academies, Fostering Integrity in Research](https://nap.nationalacademies.org/catalog/21896/fostering-integrity-in-research)
+
+=== layout: two-panels
+
+# 3. Do Some Fields Have More Misconduct?
+
+@left
+
+*A misleading shortcut*
+
+Rank fields by a few public scandals.
+
+@right
+
+*A better question*
+
+Which incentives, data practices, reporting systems, and oversight conditions make questionable work easier to hide or harder to detect?
+
+Reported cases are influenced by how actively a field audits, investigates, and publishes corrections. Counts alone cannot measure the true rate across fields.
+
+@citation
+
+[National Academies, Fostering Integrity in Research](https://nap.nationalacademies.org/catalog/21896/fostering-integrity-in-research)
+
+=== layout: two-panels
+
+# 3. A Misconduct Case Has Several Possible Outcomes
+
+@left
+
+*The research record*
+
+A journal can correct or retract a paper.
+
+A misconduct finding requires a separate review of the evidence.
+
+@right
+
+*The researcher and institution*
+
+An investigation can find no misconduct, require training or supervision, impose discipline, or trigger federal action.
+
+Procedures vary. Fair review needs evidence, a chance to respond, and protection against retaliation.
+
+@citation
+
+[HHS Office of Research Integrity, findings and administrative actions](https://ori.hhs.gov/content/case_summary)  |  [NSF OIG, research misconduct](https://oig.nsf.gov/investigations/research-misconduct)
+
+=== layout: two-panels
+
+# 3. A Real Case Can Follow Different Procedures
+
+@left
+
+*RIKEN STAP-cell case, Japan (2014)*
+
+RIKEN appointed a committee, found two instances of misconduct, allowed an appeal, and considered discipline under its internal rules.
+
+@right
+
+*NSF-funded work, United States*
+
+The institution normally conducts the inquiry and investigation. NSF's Office of Inspector General reviews the matter and may recommend action.
+
+Both processes require evidence and a chance to respond. They must distinguish an honest error from an intentional change to the record.
+
+@citation
+
+[RIKEN, STAP-cell investigation report](https://www.riken.jp/en/news_pubs/research_news/pr/2014/20140401_2/)  |  [NSF OIG, research misconduct](https://oig.nsf.gov/investigations/research-misconduct)

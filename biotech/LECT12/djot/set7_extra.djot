@@ -12,7 +12,7 @@
 
 @body
 
-- Choose two biotechnology controversies the class has yet to discuss. What concerned people at the time? Whose views changed as evidence or experience accumulated?
+- Present the class with two (2) controversial biotechnology topics not discussed in class so far, either recent or historical? What were the concerns? What the public's perception, morally, ethically? If the novelty is over, have the technologies been accepted?
 
 === layout: one-panel
 
@@ -157,6 +157,111 @@ Suppose a rural clinic can join a tissue bank, but the community has no seat on 
 
 [UNESCO, Universal Declaration on Bioethics and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights)
 
+=== layout: one-panel
+
+# 40. Cultured Food and Home DNA Testing
+
+@body
+
+These examples are deliberately different from the cloning, embryo, gene-editing, tissue-bank, and drug-access cases in this deck.
+
+- *Cultured animal-cell food:* can food made from animal cells be safe, honestly labeled, and ethically acceptable?
+- *Direct-to-consumer DNA testing:* should a person be able to buy genetic information without entering a clinic, and who controls the resulting data?
+- For each case, separate a checkable claim about the technology from a moral disagreement about values.
+
+@citation
+
+[FDA, cultured animal-cell foods](https://www.fda.gov/food/human-food-made-cultured-animal-cells)  |  [FDA, direct-to-consumer tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests)
+
+=== layout: two-panels
+
+# 40. Cultured Chicken Reached a Regulated Market
+
+@left
+
+*What changed?*
+
+Animal cells can be grown in a controlled production system and made into food. In 2022, FDA completed its first consultation for such a food and said it had no further questions about the firm's safety conclusion.
+
+@right
+
+*What did that mean?*
+
+It was not a blanket FDA approval. The product still needed USDA-FSIS inspection and labeling steps before it could enter the U.S. market.
+
+@citation
+
+[FDA, first cultured-animal-cell-food consultation (2022)](https://www.fda.gov/food/hfp-constituent-updates/fda-completes-first-pre-market-consultation-human-food-made-using-animal-cell-culture-technology)  |  [FDA-USDA formal agreement](https://www.fda.gov/food/human-food-made-cultured-animal-cells/formal-agreement-between-fda-and-usda-regarding-oversight-human-food-produced-using-animal-cell)
+
+=== layout: one-panel
+
+# 40. How People Respond to Cultured Food
+
+@body
+
+- A *regulatory* question asks whether a particular producer supplied enough safety and production information for its product.
+- A *consumer* question asks whether the label is clear enough to make a meaningful choice.
+- An *ethical* question can ask about animal use, environmental claims, workers, price, religious food rules, and who can afford a new food.
+- Thus, entry into a regulated market shows limited institutional acceptance. It does not show that every consumer accepts it or that every ethical concern has disappeared.
+
+@citation
+
+[FDA, inventory of completed cultured-cell-food consultations](https://www.fda.gov/food/human-food-made-cultured-animal-cells/inventory-completed-pre-market-consultations-human-food-made-cultured-animal-cells)  |  [FDA-USDA formal agreement](https://www.fda.gov/food/human-food-made-cultured-animal-cells/formal-agreement-between-fda-and-usda-regarding-oversight-human-food-produced-using-animal-cell)
+
+=== layout: two-panels
+
+# 40. DNA Testing Outside the Clinic
+
+@left
+
+*What can the test claim?*
+
+Some direct-to-consumer health reports are reviewed by FDA. A genetic-health-risk report can describe selected variants, but it does not give a person's overall chance of developing a condition.
+
+@right
+
+*What is outside that claim?*
+
+FDA does not review ancestry tests. Different companies can test different variants. A result can also matter to biological relatives, not only to the customer who mailed the sample.
+
+@citation
+
+[FDA, direct-to-consumer tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests)  |  [NHGRI, privacy in genomics](https://www.genome.gov/about-genomics/policy-issues/Privacy)
+
+=== layout: one-panel
+
+# 40. What Still Makes Home DNA Testing Controversial?
+
+@body
+
+- Potential benefit: a person can learn selected genetic information without first arranging a clinical appointment.
+- Evidence concern: a negative result may miss variants, and a positive risk result is not a diagnosis.
+- Privacy and fairness concern: genetic data can reveal information about relatives; a company may have a separate policy for research or commercial use.
+- These tests are now familiar consumer products, but familiarity is not the same as agreement about data sharing, informed consent, or unequal accuracy across populations.
+
+@citation
+
+[FDA, direct-to-consumer tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests)  |  [NHGRI, direct-to-consumer testing FAQ](https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ)
+
+=== layout: one-panel
+
+# 40. Compare the Two Cases Before Taking a Position
+
+@body
+
+{table-style=standard}
+| Question | Cultured animal-cell food | Home DNA testing |
+| --- | --- | --- |
+| Benefit | A new way to produce food | Access to selected genetic information |
+| Shared stakes | Animals, workers, food systems | Relatives, research, and data users |
+| Evidence needed | Safety, labels, cost, environmental impact | Test limits, consent, privacy, equity |
+
+Choose one case. Name one value you prioritize and one factual claim to verify.
+
+@citation
+
+[FDA, cultured animal-cell foods](https://www.fda.gov/food/human-food-made-cultured-animal-cells)  |  [FDA, direct-to-consumer tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests)
+
 === layout: subsection
 
 # 41. Other Pharmaceutical Ethics
@@ -168,6 +273,7 @@ Suppose a rural clinic can join a tissue bank, but the community has no seat on 
 @body
 
 - Select two other topics in pharmaceutical regulation or ethics that have not been discussed before in class and present them.
+- Ideas include: drug safety, drug pricing, data disclosure, importation of drugs, clinical study design, drug marketing restrictions, accountability from deaths, complications related to drugs
 
 === layout: one-panel
 
@@ -201,6 +307,21 @@ Dots show median price ratios. Bars span the middle 50%. What would a patient pa
 @speaker-notes
 
 The FDA followed 181 products with initial generic entry in 2015-2017. With one producer, the median manufacturer price was about 61% of the earlier brand price. With four it was about 21%. Patients can pay a different amount at the pharmacy.
+
+=== layout: one-panel
+
+# 41. A Film Can Raise a Pricing Question
+
+@body
+
+Legacy course material listed the documentaries *Pharma Bro* and *DRUG$* as entry points to pharmaceutical pricing.
+
+- Use a film to identify a claim about pricing, access, or regulation.
+- Then check that claim against a primary regulatory record, a company record, or a defined price dataset.
+
+@citation
+
+Instructor ethics deck, p. 45.  |  [FDA, Generic competition and drug prices (2019)](https://www.fda.gov/media/133509/download)
 
 === layout: two-panels
 
@@ -330,3 +451,127 @@ Class example with invented counts.  |  [FDA, Communicating benefits and risks i
 @speaker-notes
 
 Ask for one more fact a patient would want before deciding: side effects, headache severity, or what happens after the first week.
+
+=== layout: one-panel
+
+# 41. Two More Pharmaceutical-Ethics Cases
+
+@body
+
+These cases add two topics beyond the deck's pricing, advertising, and selective-publication slides.
+
+- *Accelerated approval:* when is early access justified, and what must happen when later evidence disappoints?
+- *Drug shortages:* when supply is limited, what information and allocation rules are fair?
+
+Both cases ask about institutions and evidence. They are not advice about an individual's treatment.
+
+@citation
+
+[FDA, accelerated approval program](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program)  |  [FDA, drug-shortage FAQ](https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages)
+
+=== layout: one-panel
+
+# 41. How FDA Accelerated Approval Works
+
+@body
+
+- FDA can use accelerated approval for certain serious conditions when an effect on a surrogate or intermediate endpoint is reasonably likely to predict clinical benefit.
+- The sponsor must carry out a postmarketing study to verify that expected benefit.
+- This exchanges some early uncertainty for earlier access. The ethical question is not simply "approve" or "reject," but what evidence, disclosure, and follow-up are owed after approval.
+
+@citation
+
+[FDA, accelerated approval program](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program)
+
+=== layout: two-panels
+
+# 41. How Later Evidence Changed the Makena Decision
+
+@left
+
+*Sequence*
+
+- 2011: accelerated approval based on an intermediate endpoint; a confirmatory study was required.
+- 2020: that study did not verify benefit, so FDA proposed withdrawal.
+- 2023: after a hearing and review, FDA withdrew approval.
+
+@right
+
+*Ethics question*
+
+When later evidence fails, how should a regulator weigh early access against leaving an ineffective product labeled "FDA-approved"?
+
+@citation
+
+[FDA, final Makena withdrawal decision (2023)](https://www.fda.gov/news-events/press-announcements/fda-commissioner-and-chief-scientist-announce-decision-withdraw-approval-makena)
+
+=== layout: one-panel
+
+# 41. Make the Accelerated-Approval Contract Visible
+
+@body
+
+For a classroom discussion, write four commitments that could make the uncertainty understandable:
+
+1. State which endpoint supported the early approval.
+2. State the confirmatory question and when results are expected.
+3. Make later trial results public, including results that do not support benefit.
+4. State what will happen to approval and labeling if benefit is not verified.
+
+Which commitment protects autonomy? Which one protects scientific accountability? More than one can be true.
+
+@citation
+
+[FDA, accelerated approval program](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program)  |  [FDA, final Makena withdrawal decision (2023)](https://www.fda.gov/news-events/press-announcements/fda-commissioner-and-chief-scientist-announce-decision-withdraw-approval-makena)
+
+=== layout: one-panel
+
+# 41. Who Gets a Drug That Is in Short Supply?
+
+@body
+
+- A shortage can arise from limited production capacity, quality problems, supply interruptions, or a sudden change in demand.
+- Older sterile injectable drugs can be especially vulnerable because few manufacturers may have suitable capacity and production has long lead times.
+- FDA can require some manufacturer notifications, but it cannot require a company to make more drug or choose which purchasers receive it.
+
+@citation
+
+[FDA, drug-shortage FAQ](https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages)  |  [FDA, authority in drug shortages (2024)](https://www.fda.gov/media/184619/download)
+
+=== layout: two-panels
+
+# 41. Scarcity Forces an Allocation Rule Into the Open
+
+@left
+
+*Before the shortage*
+
+What supply interruptions must companies report? What information should be public early enough for hospitals and patients to prepare?
+
+@right
+
+*During the shortage*
+
+With too few doses, choose: urgency, likely benefit, lottery among equal claims, arrival time, or ability to pay. What burden does each rule create?
+
+@citation
+
+[FDA, supply-chain information for industry](https://www.fda.gov/emergency-preparedness-and-response/supply-chain/supply-chain-information-industry)  |  [FDA, drug-shortage FAQ](https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages)
+
+=== layout: one-panel
+
+# 41. Compare the Two Pharmaceutical-Ethics Cases
+
+@body
+
+{table-style=standard}
+| Case | What is limited? | Core accountability question |
+| --- | --- | --- |
+| Accelerated approval | Time before clinical benefit is known | Who must produce, disclose, and act on the later evidence? |
+| Drug shortage | Available doses and reliable supply | Who has duties to report, prepare, and allocate fairly? |
+
+For either case, identify one rule that improves transparency and one group whose perspective should be represented when the rule is designed.
+
+@citation
+
+[FDA, accelerated approval program](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program)  |  [FDA, drug-shortage FAQ](https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages)

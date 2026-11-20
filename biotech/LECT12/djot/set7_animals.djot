@@ -12,8 +12,11 @@
 
 @body
 
-- What makes a system qualify as artificial life?
-- How do artificial life simulations help scientists study evolution, complexity, and self-organization?
+- Summary: Artificial life involves creating systems that mimic living organisms, either through software, synthetic cells, or engineered biochemical systems.
+- What makes a system qualify as artificial life, and how does it differ from natural biological organisms? How do artificial life simulations help scientists study evolution, complexity, and self-organization?
+- Can artificial life evolve independently once created, and what would count as true novelty? Can artificial life forms possess traits like metabolism or reproduction in non-standard ways?
+- How does artificial life blur the boundary between biological and computational systems?
+- How similar would artificial life need to be to natural cells before it falls under existing biosafety rules?
 
 === layout: one-panel
 
@@ -140,6 +143,60 @@ In 23 of 50 populations, programs evolved a way to test whether two bits match.
 
 The software rewarded simpler operations too. The other 27 populations did not evolve this particular operation during the experiment. They could still evolve other abilities.
 
+=== layout: one-panel
+
+# 12. A Simulation Is an Abstract Model
+
+@body
+
+- A digital population can copy, vary, compete, and change over time.
+- The program makes those processes visible because its rules and environment are specified.
+- Self-organization means an ordered pattern can emerge from interactions among parts, without one part directing the whole pattern.
+- This can test a proposed mechanism. It does not show that every natural organism works by the same rules.
+
+@citation
+
+[Gershenson et al., Self-Organization and Artificial Life (2020)](https://pubmed.ncbi.nlm.nih.gov/32697161/)  |  [Lenski et al., The evolutionary origin of complex features (2003)](https://pubmed.ncbi.nlm.nih.gov/12736677/)
+
+=== layout: two-panels
+
+# 12. What Counts as Novelty in Artificial Life?
+
+@left
+
+*A useful test for novelty*
+
+- Did descendants show a feature not directly specified as an answer?
+- Did inheritance and selection help produce it?
+- Does the result appear again under changed conditions?
+
+@right
+
+*A separate question about life*
+
+- Digital evolution can establish evolutionary change in a program.
+- Whether the program is alive depends on the definition being used.
+- A cell also must maintain physical and chemical processes.
+
+@citation
+
+[Lenski et al., The evolutionary origin of complex features (2003)](https://pubmed.ncbi.nlm.nih.gov/12736677/)  |  [Ivanov et al., Bottom-Up Synthesis of Artificial Cells (2021)](https://pubmed.ncbi.nlm.nih.gov/34097845/)
+
+=== layout: one-panel
+
+# 12. How a Biosafety Review Assesses Risk
+
+@body
+
+- Calling something an artificial cell, a model, or an organism does not settle its biosafety review.
+- A review asks what material is used, what the system can do, who or what could be exposed, and what harms are plausible.
+- Synthetic nucleic acid research can fall within existing oversight even when the system does not look like a familiar natural cell.
+- The right question is not "Is it close enough to a cell?" It is "What evidence supports the risk assessment?"
+
+@citation
+
+[NIH Guidelines for Research Involving Recombinant or Synthetic Nucleic Acid Molecules (2024)](https://www.osp.od.nih.gov/wp-content/uploads/NIH_Guidelines.htm)
+
 === layout: subsection
 
 # 13. Xenobiology and Non-DNA Life
@@ -150,7 +207,12 @@ The software rewarded simpler operations too. The other 27 populations did not e
 
 @body
 
-- How do alternative information molecules challenge our definition of a gene?
+- Summary: Xenobiology explores organisms built with alternative genetic codes or chemical structures that do not rely on natural DNA, RNA, or proteins.
+- What does xenobiology attempt to redesign about living systems that traditional genetic engineering leaves unchanged?
+- How do artificial nucleotides such as XNA allow scientists to store information outside the natural genetic alphabet?
+- How might xenobiology create organisms that cannot exchange genes with natural life, and why is this desirable for safety?
+- What technical challenges exist in creating cells that can replicate an entirely synthetic genome?
+- What potential applications exist for xenobiological organisms in medicine or industry?
 - Could xenobiology help answer questions about possible alien life?
 
 === layout: one-panel
@@ -265,6 +327,83 @@ Trace the base sequence from DNA to XNA and back again.
 
 [Pinheiro et al., Synthetic genetic polymers (2012)](https://pubmed.ncbi.nlm.nih.gov/22517858/)
 
+=== layout: one-panel
+
+# 13. An Altered Alphabet Is an Information Question
+
+@body
+
+- Traditional genetic engineering usually changes the sequence carried by DNA in an existing cellular system.
+- Xenobiology asks whether the information material, the set of symbols, or the way information is read could also differ.
+- XNA is a family name for nucleic-acid-like polymers with a changed chemical backbone.
+- A changed backbone can still carry an ordered sequence. Whether a whole cell can use it is a separate question.
+
+@citation
+
+[Pinheiro et al., Synthetic genetic polymers capable of heredity and evolution (2012)](https://pubmed.ncbi.nlm.nih.gov/22517858/)
+
+=== layout: one-panel
+
+# 13. A Genetic Boundary Is a Safety Claim
+
+@body
+
+- If two information systems are chemically incompatible, ordinary exchange of useful genetic information may be less likely.
+- That possibility is one reason researchers discuss xenobiology and safety.
+- "Less likely" is not the same as "impossible." A safety claim needs evidence, risk assessment, and appropriate oversight.
+- Do not treat one molecular feature as a substitute for responsible laboratory practice.
+
+@citation
+
+[NIH, Recombinant or Synthetic Nucleic Acid Guidelines (2024)](https://www.osp.od.nih.gov/wp-content/uploads/NIH_Guidelines.htm)  |  [WHO, Responsible life-sciences guidance (2022)](https://www.who.int/publications/i/item/9789240056107)
+
+=== layout: two-panels
+
+# 13. From an XNA Molecule to a Cell
+
+@left
+
+*A molecule can show*
+
+- Information storage
+- Copying in a laboratory system
+- Selection among molecules
+
+@right
+
+*A self-maintaining cell would also need*
+
+- Reliable information use over generations
+- Cellular parts that can read and act on that information
+- Energy, materials, growth, and division working together
+
+@citation
+
+[Pinheiro et al., Synthetic genetic polymers (2012)](https://pubmed.ncbi.nlm.nih.gov/22517858/)  |  [Gómez-Tatay and Hernández-Andreu, Xenobiology and biocontainment (2024)](https://pubmed.ncbi.nlm.nih.gov/39202738/)
+
+=== layout: two-panels
+
+# 13. Why Study Alternative Information Molecules?
+
+@left
+
+*Possible uses to investigate*
+
+- Molecules that bind selected targets can be useful research tools.
+- New materials may have properties different from DNA or RNA.
+- Any medical or industrial use still needs evidence of benefit and safety.
+
+@right
+
+*A basic-science question*
+
+- If more than one polymer can store, copy, and evolve information, DNA and RNA may be one solution rather than the only solution.
+- That idea helps scientists frame questions about life elsewhere.
+
+@citation
+
+[Pinheiro et al., Synthetic genetic polymers capable of heredity and evolution (2012)](https://pubmed.ncbi.nlm.nih.gov/22517858/)
+
 === layout: subsection
 
 # 14. Xenobiology and Non-Organic Life
@@ -275,7 +414,13 @@ Trace the base sequence from DNA to XNA and back again.
 
 @body
 
-- What properties make carbon useful in living systems on Earth?
+- Summary: Xenobiology explores the possibility of life that uses chemical systems different from Earth&#8217;s carbon-and-water biology.
+- What makes carbon based life so successful on Earth, and why do scientists wonder if other chemistries could also support living systems?
+- Could silicon based life exist, given silicon&#8217;s similarity to carbon, and what limitations make it less stable than carbon for building complex molecules?
+- Which alternative solvents, such as ammonia, methane, or ethane, could support biochemical reactions, and where in the solar system might these solvents exist naturally?
+- How do scientists predict what &#8220;life&#8221; might look like if it used different molecular backbones, such as alternative nucleic acids or non carbon polymers?
+- How do space missions, such as those studying Titan or Europa, help guide scientific ideas about non terrestrial biochemistry?
+- How would metabolism work in an organism that used a solvent colder or hotter than liquid water?
 - What would be the challenges of identifying alien life if its chemistry does not match known Earth molecules?
 
 === layout: one-panel
@@ -396,6 +541,104 @@ What evidence would it take to go from a lake of hydrocarbons to a claim about l
 @citation
 
 [NASA/JPL, Cassini radar, October 2006](https://science.nasa.gov/resource/lakes-and-more-lakes/)  |  [NASA, Titan facts](https://science.nasa.gov/saturn/moons/titan/facts/)
+
+=== layout: two-panels
+
+# 14. Carbon and Silicon Form Different Structures
+
+@left
+
+*Why carbon works well on Earth*
+
+- Carbon can make four bonds and many stable chains and rings.
+- Carbon compounds are abundant and can take part in water-based chemistry.
+
+@right
+
+*Why silicon is a harder case*
+
+- Silicon can also make four bonds.
+- Under Earth-like conditions, much silicon is locked into very stable minerals.
+- A possible silicon chemistry would need a setting where useful silicon reactions can continue.
+
+@citation
+
+[NASA Astrobiology, Astrobiology (2024), chapter 9.2.2](https://ntrs.nasa.gov/api/citations/20250000844/downloads/grefenstette-2024_LAWDKI.pdf)
+
+=== layout: two-panels
+
+# 14. A Solvent Must Fit Its World
+
+@left
+
+*Observed Solar System examples*
+
+- Titan has lakes and rivers of liquid methane and ethane at its cold surface.
+- Evidence indicates that Europa has a water ocean beneath ice.
+
+@right
+
+*Candidate chemistry, not a discovery*
+
+- Ammonia mixed with water is one proposed alternative solvent system.
+- A candidate solvent must dissolve enough reactants and permit a continuing network of reactions.
+- No confirmed organism uses these alternatives.
+
+@citation
+
+[NASA, Titan facts](https://science.nasa.gov/saturn/moons/titan/facts/)  |  [NASA, Europa Clipper science](https://europa.nasa.gov/mission/science/)  |  [Benner et al., Other solvents than water (2004)](https://ntrs.nasa.gov/api/citations/20040015106/downloads/20040015106.pdf)
+
+=== layout: one-panel
+
+# 14. Metabolism Needs Both Change and Stability
+
+@body
+
+- Metabolism links reactions that obtain usable energy and make or repair cellular material.
+- In a colder solvent, reactions may proceed slowly. In a hotter solvent, important molecules may break down more easily.
+- A possible metabolism must therefore balance reaction speed, stable molecules, available ingredients, and an energy source.
+- Changing the solvent changes the constraints. It does not remove the need for chemistry that can persist and evolve.
+
+@citation
+
+[NASA, Life in the Lab](https://science.nasa.gov/universe/search-for-life/life-in-the-lab/)  |  [NASA Astrobiology, Habitable environments beyond Earth](https://science.nasa.gov/astrobiology/learning-resources/alp/environments-beyond-earth-habitable/)
+
+=== layout: two-panels
+
+# 14. Missions Test Habitability, Then Narrow the Hypotheses
+
+@left
+
+*Titan*
+
+- Cassini showed that methane and ethane move through Titan's surface environment.
+- That observation makes specific alternative-solvent questions testable.
+
+@right
+
+*Europa*
+
+- Europa Clipper is studying the ocean, ice, chemistry, and possible energy sources.
+- It is a habitability mission, not a mission designed to declare that it found life.
+
+@citation
+
+[NASA, Titan facts](https://science.nasa.gov/saturn/moons/titan/facts/)  |  [NASA, Europa Clipper science](https://europa.nasa.gov/mission/science/)
+
+=== layout: one-panel
+
+# 14. Search for Patterns That Could Indicate Life
+
+@body
+
+- An unfamiliar organism might not make DNA, proteins, or the same gases made by Earth life.
+- Stronger life-detection claims combine several observations, check contamination, and test nonliving explanations.
+- Persistent chemical imbalance, organized complexity, and changes over place or time can be useful clues.
+- The evidence must still rule out plausible geology and chemistry before it supports a life claim.
+
+@citation
+
+[NASA, Ladder of Life Detection](https://science.nasa.gov/astrobiology/researchers/life-detection-resources/ladder-of-life-detection/)
 
 === layout: subsection
 
@@ -554,6 +797,25 @@ Which role is missing if an ad says only "your pet's DNA"?
 
 [Evans et al., Mitochondrial DNA in cloned sheep (1999)](https://pubmed.ncbi.nlm.nih.gov/10471506/)
 
+=== layout: two-panels
+
+# 15. What Is the Pet Cloning Service Selling?
+
+@left
+
+![Archived ViaGen Pets advertisement](assets/set7_instructor/restored/cloning_service_ad.png)
+
+@right
+
+The ad offers genetic preservation and pet cloning. Saving cells and delivering a healthy animal are two different services.
+
+- What can the company promise about a puppy's DNA, appearance, or behavior?
+- What success rate and animal welfare records would you want to see before paying?
+
+@citation
+
+Course image: instructor ethics deck, p. 38.  |  [NHGRI, Cloning fact sheet](https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet)
+
 === layout: one-panel
 
 # 15. Similar Genome Does Not Mean Same Dog
@@ -568,6 +830,113 @@ Which role is missing if an ad says only "your pet's DNA"?
 
 [NHGRI, Cloning fact sheet](https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet)
 
+=== layout: two-panels
+
+# 15. Hwang Woo-suk and Fabricated Stem-cell Results
+
+@left
+
+Hwang Woo-suk is holding Snuppy, the dog his team cloned. Investigators verified the dog's origin.
+
+The same investigation found that the team's reports of patient-matched human stem cells were fabricated. What did the evidence about Snuppy actually establish?
+
+@right
+
+![Hwang Woo-suk holding Snuppy](assets/set7_people_early/hwang_woo_suk_snuppy.jpg)
+
+@citation
+
+[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)  |  [Photo: Hwang with Snuppy](https://www.koinuno-heya.com/famous/snuppy.html)
+
+=== layout: two-panels
+
+# 15. The Dog and the Stem Cells
+
+@left
+
+*Snuppy*
+
+DNA tests supported the claim that the dog was a clone.
+
+@right
+
+*Stem cells*
+
+The investigation found no support for the claimed patient-matched stem cell lines. What would a match have looked like?
+
+@citation
+
+[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)
+
+=== layout: two-panels
+
+# 15. What Would Another Lab Need?
+
+@left
+
+*Claim*
+
+Patient-matched stem-cell lines came from the reported donors.
+
+@right
+
+*Evidence to inspect*
+
+Cell-line identity, donor records and consent, laboratory notebooks, and independent genetic tests.
+
+@citation
+
+[Seoul National University, Hwang investigation (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)
+
+=== layout: one-panel
+
+# 15. A Confirmed Clone Did Not Validate the Stem-cell Claims
+
+@body
+
+The Seoul National University investigation found that Snuppy was a clone. It also found that the reported patient-matched human stem-cell lines had been fabricated.
+
+- The investigation reported that junior researchers had provided oocytes for the work. It found problems with consent and with payments connected to obtaining oocytes.
+- A successful result in one part of a laboratory's work does not confirm a different claim. What records would an independent review need to evaluate both the science and the donor protections?
+
+@citation
+
+[Seoul National University investigation report (2006)](https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=71497&md=v)
+
+=== layout: two-panels
+
+# 15. A Clone and a Competition Entry Are Different Questions
+
+@left
+
+*Pet cloning*
+
+A company may offer cell preservation and an attempt to produce a genetically similar animal. That does not recreate the original animal's memories or life history.
+
+@right
+
+*Thoroughbred racing*
+
+The Jockey Club says a foal produced by cloning is not eligible for registration in the American Stud Book. A person can ask whether cloning is allowed; a registry can separately decide whether the resulting animal is eligible to race as a Thoroughbred.
+
+@citation
+
+[NHGRI, Cloning fact sheet](https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet)  |  [The Jockey Club, American Stud Book registration rule](https://www.thejockeyclub.com/default.asp?archives=show&area=10&section=Resources&story=19)
+
+=== layout: one-panel
+
+# 15. How Cloning and Trait Modification Differ
+
+@body
+
+- Nuclear transfer starts with a donor nucleus. It does not by itself choose a new eye color or sex.
+- A deliberate trait change would be a separate intentional genomic alteration, with its own animal-health, welfare, and possible regulatory questions.
+- Ask two questions separately: *What DNA did the clone begin with?* and *What claim is being made about the animal?*
+
+@citation
+
+[NHGRI, Cloning fact sheet](https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet)  |  [FDA, Q&A on intentional genomic alterations in animals](https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/qa-consumers-intentional-genomic-alterations-animals)
+
 === layout: subsection
 
 # 16. Animal De-Extinction
@@ -579,8 +948,9 @@ Which role is missing if an ad says only "your pet's DNA"?
 @body
 
 - What specific technologies are used in the de-extinction of animals? How does the process work?
-- What endpoint did the Pyrenean ibex cloning study reach?
-- What are the limitations of current technology in reviving extinct species? What is the half-life of DNA? Which animals are we able to bring back? dinosaurs? mammoths? dodos? extinct plants?
+- Can you discuss a successful case study in animal de-extinction?
+- What are the limitations of current technology in reviving extinct species?\
+  What is the half-life of DNA? Which animals are we able to bring back? dinosaurs? mammoths? do-do birds? plants species?
 - How could de-extinction impact biodiversity conservation efforts?
 
 === layout: one-panel
@@ -727,6 +1097,48 @@ IUCN describes a proxy as an organism created to resemble an extinct species for
 
 [IUCN, Proxies of extinct species (2016)](https://iucn.org/resources/grey-literature/iucn-ssc-guiding-principles-creating-proxies-extinct-species-conservation)
 
+=== layout: two-panels
+
+# 16. Three Different Routes to a Proxy
+
+@left
+
+*Preserved cells*
+
+If viable cells were banked before extinction, cloning may be considered. The Pyrenean ibex is the relevant case in this deck.
+
+*Ancient remains*
+
+Ancient DNA can be read as fragments and compared with living relatives. A fragment is not an intact living cell.
+
+@right
+
+*Living relatives*
+
+Selective breeding or genome editing of a living relative could aim to produce selected extinct-species-like traits. IUCN calls the result a *proxy*, not the original species.
+
+Which route is even possible depends first on what biological material still exists.
+
+@citation
+
+[Folch et al., Pyrenean ibex (2009)](https://pubmed.ncbi.nlm.nih.gov/19167744/)  |  [Allentoft et al., DNA decay (2012)](https://pubmed.ncbi.nlm.nih.gov/23055061/)  |  [IUCN, Extinct-species proxies](https://iucn.org/resources/grey-literature/iucn-ssc-guiding-principles-creating-proxies-extinct-species-conservation)
+
+=== layout: one-panel
+
+# 16. Why Dinosaurs Are a Different Case
+
+@body
+
+The moa-bone study estimated a 521-year half-life for one DNA fragment in one setting. That result makes a useful contrast with dinosaurs, which disappeared about 66 million years ago.
+
+- DNA fragments and an intact donor cell are not the same thing.
+- A living relative and suitable habitat also matter for any proxy proposal.
+- Therefore, the ibex case does not show that a dinosaur, dodo, or mammoth can simply be cloned from a fossil or bone.
+
+@citation
+
+[Allentoft et al., DNA decay (2012)](https://pubmed.ncbi.nlm.nih.gov/23055061/)  |  [Folch et al., Pyrenean ibex (2009)](https://pubmed.ncbi.nlm.nih.gov/19167744/)  |  [IUCN, Extinct-species proxies](https://iucn.org/resources/grey-literature/iucn-ssc-guiding-principles-creating-proxies-extinct-species-conservation)
+
 === layout: subsection
 
 # 17. Animal Chimeras
@@ -737,6 +1149,7 @@ IUCN describes a proxy as an organism created to resemble an extinct species for
 
 @body
 
+- Summary: Animal chimeras combine cells or tissues from two different species, raising scientific and ethical questions about identity, usefulness, and limits.
 - What is an animal chimera, and how does it differ from a hybrid created by crossing two species?
 - What methods are used to create chimeras between different animals, and what scientific goals do these studies support?
 - Which real examples of animal chimeras have been made in research, and what traits did they show?
@@ -759,6 +1172,46 @@ IUCN describes a proxy as an organism created to resemble an extinct species for
 @citation
 
 [NHGRI, Mosaicism](https://www.genome.gov/genetics-glossary/Mosaicism)  |  [ISSCR, Guidelines for stem cell research and clinical translation](https://www.isscr.org/resources/guidelines-for-stem-cell-research)
+
+=== layout: two-panels
+
+# 17. A Cross Has a Direction and a Result
+
+@left
+
+*Horse x donkey*
+
+A male donkey and female horse can produce a mule. A female donkey and male horse can produce a hinny.
+
+@right
+
+*Other named crosses*
+
+The older lecture listed liger, tigon, zonkey, beefalo, geep, grolar bear, coywolf, and wholphin as examples students may encounter in media.
+
+These names do not establish that every reported cross is viable, fertile, healthy, or appropriate. Which observations would distinguish a documented cross from an online label?
+
+@citation
+
+Instructor ethics deck, pp. 47-50.  |  [Encyclopaedia Britannica, mule](https://www.britannica.com/animal/mule-mammal)  |  [San Diego Zoo Wildlife Alliance, hybridization](https://science.sandiegozoo.org/science-blog/what-happens-when-species-hybridize)
+
+=== layout: two-panels
+
+# 17. What Can a Bear's Appearance Tell You?
+
+@left
+
+![Course figure comparing grizzly, polar, and hybrid bear profiles](assets/set7_instructor/restored/grolar_bear.jpg)
+
+@right
+
+Top left, grizzly bear. Top right, polar bear. Bottom, hybrid. The original lecture compared their profiles.
+
+In the Canadian Arctic, researchers used genetic evidence to identify four first-generation hybrids and four offspring of a hybrid crossed with a grizzly. What could a photo alone establish?
+
+@citation
+
+Course image: instructor ethics deck, p. 49.  |  [Pongracz et al., Recent hybridization (2017)](https://journalhosting.ucalgary.ca/index.php/arctic/article/download/67681/51577/)
 
 === layout: one-panel
 
@@ -868,6 +1321,46 @@ Did the patient's skin cells also switch to B? What tissue did the lab actually 
 
 Invented marker labels.  |  [MedlinePlus, bone marrow transplant](https://medlineplus.gov/ency/article/003009.htm)
 
+=== layout: one-panel
+
+# 17. Cells from Sheep and Goats in One Animal
+
+@body
+
+In a classic experiment, researchers made live sheep-goat chimeras by combining cells from early sheep and goat embryos. Different tissues could contain cells from the two species.
+
+- This is not the same as a mule. A mule begins when a horse and donkey gamete join at fertilization.
+- Such research can ask how cells contribute during development.
+- It also makes animal welfare and limits on the tissues studied ethical questions, not afterthoughts.
+
+@citation
+
+[Fehilly et al., Sheep-goat chimeras (1984)](https://pubmed.ncbi.nlm.nih.gov/6461697/)  |  [ISSCR, Stem-cell guidelines](https://www.isscr.org/resources/guidelines-for-stem-cell-research)
+
+=== layout: two-panels
+
+# 17. Animal Chimeras Raise Different Ethical Questions
+
+@left
+
+*Possible research use*
+
+Study development, disease, or whether a particular cell population contributes to a tissue.
+
+@right
+
+*Questions that remain*
+
+- Does the animal experience harm or distress?
+- Which tissues receive donor cells?
+- Is there a clear scientific reason to use this animal rather than a less burdensome model?
+
+The proposed benefit is evidence to examine. It is not an automatic permission.
+
+@citation
+
+[ISSCR, Guidelines for stem cell research and clinical translation](https://www.isscr.org/resources/guidelines-for-stem-cell-research)  |  [NC3Rs, The three Rs](https://nc3rs.org.uk/sites/default/files/2022-02/The%20Three%20Rs%20-%20The%20International%20Encyclopedia%20of%20Primatology%20-%20Prescott%20-%20John%20Wiley%20%26%20Sons%2C%20Inc..pdf)
+
 === layout: subsection
 
 # 18. Genetic Redesign of Animals
@@ -878,11 +1371,13 @@ Invented marker labels.  |  [MedlinePlus, bone marrow transplant](https://medlin
 
 @body
 
-- How does a cross such as a mule differ from an animal with an engineered trait?
-- Would people accept a hypothetical animal engineered only for food production, such as a chicken with extra legs? What arguments support or challenge this idea?
-- What evidence would show an animal can function with a changed body plan?
+- Summary: Genetic redesign modifies animals to change their traits\
+  for food, research, or efficiency, including extreme ideas like increasing body parts or altering body shape.
+- How do natural hybrids like mules differ from genetically engineered hybrids created through modern biotechnology?
+- Would people accept an engineered hybrid made only for food production, such as a chicken with extra legs? What arguments support or challenge this idea?
+- How do scientists decide what level of body modification is biologically possible in livestock?
 - How do regulations differ for animals modified for food, for pets, and for research use?
-- What about a chickapede, a chicken with 10 legs? That way more people can eat more chicken legs, but only kill one organism.
+- How about a chickapede: a chicken with 10 legs? That way more people can eat more chicken legs, but only kill one organism.
 
 === layout: one-panel
 
@@ -897,6 +1392,42 @@ Invented marker labels.  |  [MedlinePlus, bone marrow transplant](https://medlin
 @citation
 
 [FDA, AquAdvantage Salmon fact sheet](https://www.fda.gov/animal-veterinary/aquadvantage-salmon/aquadvantage-salmon-fact-sheet)
+
+=== layout: two-panels
+
+# 18. Selection Can Change More Than One Trait
+
+@left
+
+![Course illustration of average turkey weights in 1930, 1960, and 2007](assets/set7_instructor/restored/commercial_turkey.png)
+
+@right
+
+Breeders selected commercial turkeys for larger breast muscles and higher market weights. Breeding operations use artificial insemination to maintain fertility in broad-breasted lines.
+
+What should producers measure about mobility, reproduction, and health when selecting for meat yield?
+
+@citation
+
+Course image: instructor ethics deck, p. 27.  |  [USDA Agricultural Research Service, Turkey research](https://www.ars.usda.gov/ARSUserFiles/80000000/Partnering/TurkeySuccess.pdf)
+
+=== layout: two-panels
+
+# 18. What Does Okja Ask Us to Notice?
+
+@left
+
+![Mija with Okja, the fictional animal in Bong Joon Ho's film](assets/set7_instructor/restored/okja_scene.png)
+
+@right
+
+The film follows Mija and the super pig she raises. A company views Okja as a food product. Mija knows her as an individual animal.
+
+Pick one claim about health, growth, or behavior that a company could make about a redesigned animal. How could you test it?
+
+@citation
+
+Course image: instructor ethics deck, p. 51.  |  [Netflix, Okja (2017)](https://www.netflix.com/title/80091936)
 
 === layout: one-panel
 
@@ -1028,6 +1559,30 @@ Apply these to the chickapede. Which question about a whole animal's ability to 
 
 [NC3Rs, The three Rs](https://nc3rs.org.uk/sites/default/files/2022-02/The%20Three%20Rs%20-%20The%20International%20Encyclopedia%20of%20Primatology%20-%20Prescott%20-%20John%20Wiley%20%26%20Sons%2C%20Inc..pdf)
 
+=== layout: two-panels
+
+# 18. The Intended Use Changes the Review Question
+
+@left
+
+*Food animal*
+
+Ask about animal health, food safety, and environmental effects as well as whether the claimed trait works.
+
+*Pet or display animal*
+
+Ask about the particular animal, welfare, and consequences of escape. A decorative purpose does not eliminate those questions.
+
+@right
+
+*Research animal*
+
+Scientific institutions use animal-care oversight. The study needs a justified question and steps to reduce pain or distress.
+
+@citation
+
+[FDA, Q&A on intentional genomic alterations in animals](https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/qa-consumers-intentional-genomic-alterations-animals)  |  [NC3Rs, The three Rs](https://nc3rs.org.uk/sites/default/files/2022-02/The%20Three%20Rs%20-%20The%20International%20Encyclopedia%20of%20Primatology%20-%20Prescott%20-%20John%20Wiley%20%26%20Sons%2C%20Inc..pdf)
+
 === layout: subsection
 
 # 19. Consumer-Oriented or Trivial Transgenics
@@ -1038,11 +1593,13 @@ Apply these to the chickapede. Which question about a whole animal's ability to 
 
 @body
 
-- Which transgenic animals are sold for their appearance? Use GloFish as one example.
-- What does a regulator need to know before a fluorescent pet goes on sale?
-- How did people respond to an artwork involving a live transgenic animal?
-- Are there uses you would allow for health or agriculture but limit in art or entertainment? Why?
-- What other traits might buyers want? Who would need to consider the animal's welfare?
+- Summary: Some genetically modified animals are created for decoration, entertainment, or art, raising questions about purpose, regulation, and ethical limits.
+- What are examples of genetically modified animals created mainly for appearance, decoration, or entertainment, such as GloFish?
+- How do regulatory agencies decide whether a &#8220;trivial&#8221; transgenic organism is safe to sell or display?
+- What artistic projects have used transgenic animals, and how were these projects received by the public?
+- Do designer organisms blur the boundary between art and biotechnology, and should there be limits on how far this can go?
+- Should genetic modification be restricted to health, agriculture, and research, or can nonessential uses be acceptable in society?
+- How might future consumer trends push companies to design even more unusual transgenic pets?
 
 === layout: two-panels
 
@@ -1198,6 +1755,44 @@ Look at the same part of this fish under the same light and camera settings. If 
 
 Class comparison adapted from [Chalfie et al., GFP as a marker for gene expression (1994)](https://pubmed.ncbi.nlm.nih.gov/8303295/)
 
+=== layout: one-panel
+
+# 19. A Decorative Product Still Gets a Product-Specific Review
+
+@body
+
+FDA's risk-based approach does not ask whether a fluorescent animal is merely "trivial." It asks about the specified animal and intended use.
+
+- The FDA lists particular GloFish lines that completed risk review.
+- The agency's consumer information says review can consider the animal's characteristics, environmental effects, and the claimed effect.
+- One favorable decision about one aquarium-fish line is not evidence about a different species, trait, or setting.
+
+@citation
+
+[FDA, Risk-reviewed intentional genomic alterations](https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/intentional-genomic-alterations-igas-animals-risk-reviewed-igas)  |  [FDA, Q&A on intentional genomic alterations in animals](https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/qa-consumers-intentional-genomic-alterations-animals)
+
+=== layout: two-panels
+
+# 19. Animal Welfare Applies to Bioart
+
+@left
+
+*Alba as bioart*
+
+Eduardo Kac presented the GFP Bunny project as art. The project invites discussion about authorship, visibility, and what people owe a living animal used in art.
+
+@right
+
+*A discussion test*
+
+Would the same project be acceptable if the animal had a chronic health problem, could escape, or had no continuing care plan?
+
+Aesthetic novelty may explain the purpose. It does not settle animal welfare or environmental responsibility.
+
+@citation
+
+[Eduardo Kac, GFP Bunny (2000)](https://www.ekac.org/gfpbunny_essay.html)  |  [FDA, Q&A on intentional genomic alterations in animals](https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/qa-consumers-intentional-genomic-alterations-animals)
+
 === layout: subsection
 
 # 20. Kevin Esvelt and Lyme Disease
@@ -1208,8 +1803,13 @@ Class comparison adapted from [Chalfie et al., GFP as a marker for gene expressi
 
 @body
 
-- How has Esvelt engaged the Nantucket and Martha's Vineyard communities in the decision-making process?
-- What evidence would support a reduction in Lyme disease risk?
+- Which particular gene editing techniques is Kevin Esvelt applying to combat Lyme disease in the Nantucket and Martha's Vineyard project?
+- How does the proposed gene drive in mice potentially reduce the incidence of Lyme disease?
+- What are the steps Esvelt's team has taken to ensure local ecological compatibility with the gene drive project?
+- Discuss the specific gene alterations proposed for mice and their expected outcomes in the context of Lyme disease vectors.
+- How has Esvelt engaged the Nantucket and Martha's Vineyard communities in the decision-making process for this gene drive project?
+- What measures are in place to monitor the long-term effects of the gene drive on the mouse population and local environment?
+- Can you detail the preventive strategies Esvelt has suggested to mitigate the risk of the gene drive spreading beyond intended areas?
 
 === layout: two-panels
 
@@ -1228,6 +1828,22 @@ The Mice Against Ticks proposal sought community input before an outdoor trial.
 @citation
 
 [Photo: Brookhaven National Laboratory, Kevin Esvelt](https://www.bnl.gov/newsroom/news.php?a=112257)  |  [CDC, How Lyme disease spreads](https://www.cdc.gov/lyme/causes/index.html)  |  [Buchthal et al., Mice Against Ticks (2019)](https://pubmed.ncbi.nlm.nih.gov/30905296/)
+
+=== layout: one-panel
+
+# 20. What Did Mice Against Ticks Propose?
+
+@body
+
+The 2019 Mice Against Ticks paper proposed heritable resistance in white-footed mice. The Nantucket and Martha's Vineyard proposal explicitly ruled out gene drive.
+
+- The public-health idea was to reduce how often ticks acquire Lyme bacteria from mice.
+- The team describes how residents helped shape which approaches it considered.
+- Evidence of public health benefit would require tracking infection in ticks as well as evaluating outcomes for people.
+
+@citation
+
+[Buchthal et al., Mice Against Ticks (2019)](https://pubmed.ncbi.nlm.nih.gov/30905296/)
 
 === layout: one-panel
 
@@ -1315,3 +1931,23 @@ The Mice Against Ticks team reported meetings with residents before a potential 
 @citation
 
 [Buchthal et al., Mice Against Ticks (2019)](https://pubmed.ncbi.nlm.nih.gov/30905296/)
+
+=== layout: two-panels
+
+# 20. What Community-Guided Oversight Can Actually Ask
+
+@left
+
+*Before a decision*
+
+Residents can identify local concerns, acceptable goals, and outcomes worth measuring. The Mice Against Ticks authors report that community input affected what resistance approaches the team considered.
+
+@right
+
+*After a decision*
+
+Track outcomes in mice, ticks, and people, along with unexpected ecological effects. Compare the results with the agreed goals before claiming a benefit.
+
+@citation
+
+[Buchthal et al., Mice Against Ticks (2019)](https://pubmed.ncbi.nlm.nih.gov/30905296/)  |  [CDC, How Lyme disease spreads](https://www.cdc.gov/lyme/causes/index.html)

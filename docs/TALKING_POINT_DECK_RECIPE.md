@@ -4,6 +4,8 @@ Use this recipe to build the next Biotechnology talking-point sets from annual s
 presentations and expanded instructor material. The result is an editable Djot study deck,
 an editable ODP, and a reviewed classroom PDF. It supports live discussion and later study;
 complete explanations belong on visible slides when students need them afterward.
+The [slide-specs/TALKING_POINT_DECK_GUIDE.md](slide-specs/TALKING_POINT_DECK_GUIDE.md) defines
+what students should see and what each topic must cover.
 
 The working examples are Set #4 in
 [SET4_TOPIC_GUIDE.md](../biotech/LECT06/djot/SET4_TOPIC_GUIDE.md) and Set #5 in
@@ -271,21 +273,9 @@ cannot use a stale PDF page number as permanent identity.
 
 ## Compose each topic
 
-A useful topic sequence is:
-
-1. A numbered `subsection` divider.
-2. All current questions for that topic on one `bookend` setup slide, using the Key Takeaways frame.
-3. An overview answering the central question.
-4. Mechanism, comparison, experiment, or worked interpretation.
-5. Useful instructor examples and figures, including enlarged views when needed.
-6. A limitation, misconception, or evidence question where the material calls for it.
-
-This is a teaching pattern, not a fixed slide quota. A short topic may need less; a mechanism
-with several useful source figures may need substantially more.
-
-Keep the sequence `subsection` divider, one complete questions slide, then content. Preserve
-the assigned questions verbatim; smaller text is acceptable on this setup slide. Do not split
-the question set across pages or apply this density exception to the explanatory slides.
+Follow the [slide-specs/TALKING_POINT_DECK_GUIDE.md](slide-specs/TALKING_POINT_DECK_GUIDE.md)
+for the divider, complete prompt, and teaching sequence. Use the subquestion map to place
+each explanation, comparison, or case under the topic whose prompt needs it.
 Use `multiple-choice` with `@question` and `@answer` for guessing games such as Discovery or
 Invention, retaining the native answer reveal.
 

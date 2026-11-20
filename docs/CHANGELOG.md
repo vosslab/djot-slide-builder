@@ -2,6 +2,11 @@
 
 ### Additions and New Features
 
+- Add the [talking-point deck guide](slide-specs/TALKING_POINT_DECK_GUIDE.md) for Fall 2027
+  refreshes, covering verbatim prompts, teaching for every subquestion, evidence-led layouts,
+  topic organization, and export review.
+- Add 124 teaching slides to Lecture 12C after auditing each source prompt against
+  its topic's supporting material. The 555-slide deck retains all 41 complete prompt slides.
 - Add `deck_tools.py stats` to count slides with images, tables, display equations, and
   plain text. The terminal and JSON reports include a combined panel-layout count,
   percentages with section headings excluded, and counts for each layout.
@@ -28,6 +33,9 @@
 
 ### Fixes and Maintenance
 
+- Restore all 41 complete Fall 2026 question prompts to Lecture 12C, one slide per topic.
+  Move Hwang Woo-suk and Snuppy to Topic 15 and add 25 teaching slides from the
+  original instructor material and the restored prompts. The rebuilt deck has 431 slides.
 - Show the shared course evaluation slides and Biotechnology Business Plan extension in
   Lecture 12A. Announce the Nov 29 opening in the next-class lookahead.
 - Use Purple Dark for the Biology and Ethics in Film accents in shared registration slides.
