@@ -35,6 +35,9 @@ def compile_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 	contract = slide_lib.layout_registry.contract_for(source.layout_class)
 	if source.layout_class == "multiple-choice":
 		return _multiple_choice(deck, source, theme, index, contract, session)
+	if source.layout_class == "talking-points":
+		slide_lib.layout_validation.validate_layout_source(source, contract)
+		return _talking_points_slide(source, theme, index, contract, session)
 	if source.layout_class in ("prompt", "movie-panel"):
 		# Validate specialized slots at direct compiler entry too.
 		slide_lib.layout_validation.validate_layout_source(source, contract)
@@ -118,6 +121,101 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 			slide_lib.layout_primitives.ObjectLayer.LAYOUT, order + 1, order, text, frame,
 			name, name, placeholder, location,
 			slide_lib.layout_object_builders.reveal_targets(name, blocks, order)))
+	return _slide(source, index, contract, slots, objects)
+
+
+#============================================
+def _talking_points_slide(source: slide_lib.native_model.Slide,
+		theme: slide_lib.presentation_theme.PresentationTheme, index: int,
+		contract: slide_lib.layout_primitives.LayoutContract,
+		session: slide_lib.layout_measurement.MeasurementSession) -> slide_lib.layout_model.LayoutSlide:
+	"""Place a topic summary, its full questions, and three student readings separately."""
+	title = _root_title(source)
+	title_theme = dataclasses.replace(theme, standard_title_size_pt=32.0)
+	content, title_object = _content_area(source, title, title_theme, contract, index, session)
+	summary = next(cell for cell in source.cells if cell.name == "summary")
+	questions = next(cell for cell in source.cells if cell.name == "questions")
+	wikipedia = next(cell for cell in source.cells if cell.name == "wikipedia")
+	width = content.width
+	summary_inset = 20.0
+	summary_text_width = width - 2 * summary_inset
+	summary_size = slide_lib.layout_size_selection.select_size(
+		slide_lib.layout_measurement.items_for(summary.blocks),
+		slide_lib.layout_measurement.TextFrameMeasurement(summary_text_width, content.height),
+		theme.body_floor_size_pt, theme.body_floor_size_pt, theme, summary.location,
+		contract.name, "summary", session)
+	summary_height = slide_lib.layout_measurement.text_height(
+		slide_lib.layout_measurement.items_for(summary.blocks), summary_size, summary_text_width,
+		theme, session) + 10
+	summary_card_height = max(summary_height + 24, 58)
+	wikipedia_size = 20.0
+	wikipedia_height = slide_lib.layout_measurement.text_height(
+		slide_lib.layout_measurement.items_for(wikipedia.blocks), wikipedia_size, width, theme, session) + 10
+	wikipedia_bottom = 757.0
+	if summary_card_height + wikipedia_height + 36 >= wikipedia_bottom - content.y:
+		raise slide_lib.capacity_report.PhysicalCapacityError(source.location, contract.name,
+			"questions", theme.body_floor_size_pt,
+			slide_lib.capacity_report.CapacityCause.PARAGRAPH_LIST,
+			slide_lib.layout_primitives.MIN_SERIALIZABLE_FONT_SIZE_PT)
+	summary_card_rectangle = slide_lib.layout_primitives.LogicalRectangle(
+		content.x, content.y, width, summary_card_height)
+	summary_rectangle = slide_lib.layout_primitives.LogicalRectangle(
+		content.x + summary_inset, content.y + 12, summary_text_width, summary_height)
+	wikipedia_rectangle = slide_lib.layout_primitives.LogicalRectangle(
+		content.x, wikipedia_bottom - wikipedia_height, width, wikipedia_height)
+	questions_rectangle = slide_lib.layout_primitives.LogicalRectangle(
+		content.x, summary_card_rectangle.y + summary_card_rectangle.height + 18, width,
+		wikipedia_rectangle.y - (summary_card_rectangle.y + summary_card_rectangle.height + 36))
+	frame = _frame_text()
+	slots: list[slide_lib.layout_model.LayoutSlot] = []
+	objects: list[slide_lib.layout_model.LayoutObject] = []
+	if title_object is not None:
+		slots.append(_slot("title", slide_lib.layout_primitives.PlaceholderKind.TITLE,
+			slide_lib.layout_primitives.PresentationRole.TITLE, title_object.rectangle, 0,
+			title_object.frame_text, slide_lib.layout_primitives.StyleRole.TITLE))
+		objects.append(title_object)
+	card = slide_lib.layout_content.ShapeContent(
+		slide_lib.layout_primitives.ShapeKind.ROUNDED_RECTANGLE,
+		slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT,
+			slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT, 1,
+			slide_lib.layout_primitives.LinePattern.NONE, 12),
+		slide_lib.layout_content.ObjectAccessibility(decorative=True))
+	objects.append(slide_lib.layout_model.LayoutObject("summary-card",
+		slide_lib.layout_primitives.PresentationRole.GRAPHIC,
+		slide_lib.layout_primitives.StyleRole.DECORATION, summary_card_rectangle,
+		slide_lib.layout_primitives.ObjectLayer.DECORATION, len(objects), len(objects), card,
+		origin=slide_lib.layout_primitives.LayoutObjectOrigin.THEME))
+	for name, cell, rectangle, size, floor in (
+			("summary", summary, summary_rectangle, summary_size, theme.body_floor_size_pt),
+			("questions", questions, questions_rectangle, theme.ordinary_body_size_pt, theme.body_floor_size_pt),
+			("wikipedia", wikipedia, wikipedia_rectangle, wikipedia_size, wikipedia_size)):
+		order = len(slots)
+		slots.append(_slot(name, slide_lib.layout_primitives.PlaceholderKind.OUTLINE,
+			slide_lib.layout_primitives.PresentationRole.OUTLINE, rectangle, order, frame,
+			slide_lib.layout_primitives.StyleRole.OUTLINE))
+		if name == "questions":
+			# Keep the last question clear when Impress wraps a line earlier.
+			measurement = slide_lib.layout_measurement.TextFrameMeasurement(
+				rectangle.width - 20, rectangle.height - 24)
+			size = slide_lib.layout_size_selection.select_size(
+				slide_lib.layout_measurement.items_for(cell.blocks), measurement,
+				size, floor, theme, cell.location, contract.name, name, session)
+		# Let Impress wrap these editable paragraphs using its own line metrics.
+		item = slide_lib.layout_object_builders.text_object(name, cell.blocks, rectangle,
+			size, floor, slide_lib.layout_primitives.StyleRole.OUTLINE, frame, name,
+			len(objects), slide_lib.layout_primitives.PlaceholderKind.OUTLINE, theme,
+			session=session, balance=False)
+		if name == "wikipedia":
+			text = dataclasses.replace(item.content, paragraphs=tuple(
+				dataclasses.replace(paragraph, inlines=tuple(
+					dataclasses.replace(run, style=dataclasses.replace(run.style, size_pt=wikipedia_size))
+					if isinstance(run, slide_lib.layout_content.TextRun) else run
+					for run in paragraph.inlines)) for paragraph in item.content.paragraphs))
+			item = dataclasses.replace(item, content=text)
+		objects.append(item)
+	decorations = slide_lib.layout_specialty_builders.teaching_decorations(theme, len(objects))
+	objects = [*decorations, *(dataclasses.replace(item, z_index=item.z_index + len(decorations))
+		for item in objects)]
 	return _slide(source, index, contract, slots, objects)
 
 

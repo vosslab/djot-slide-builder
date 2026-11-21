@@ -28,14 +28,15 @@ def text_object(object_id: str, block: object,
 		frame: slide_lib.layout_primitives.FrameTextProperties, slot: str | None, order: int,
 		placeholder: slide_lib.layout_primitives.PlaceholderKind,
 		theme: slide_lib.presentation_theme.PresentationTheme, bold: bool = False,
-		session: slide_lib.layout_measurement.MeasurementSession | None = None,
+		session: slide_lib.layout_measurement.MeasurementSession | None = None, *,
+		balance: bool = True,
 		) -> slide_lib.layout_model.LayoutObject:
 	"""Create one resolved editable text object with stable reveal identity."""
 	blocks = (block,) if isinstance(block, (slide_lib.native_model.Heading,
 		slide_lib.native_model.Paragraph, slide_lib.native_model.ListBlock)) else tuple(block)
 	measure = slide_lib.layout_measurement.text_frame_measurement(rectangle)
 	content = text_content(blocks, size, floor, role, FOREGROUND,
-		measure.wrapping_extent, theme, bold, session)
+		measure.wrapping_extent, theme, bold, session, balance=balance)
 	if frame.vertical_alignment is slide_lib.layout_primitives.VerticalAlignment.MIDDLE or \
 			role is slide_lib.layout_primitives.StyleRole.TITLE:
 		content = dataclasses.replace(content, paragraphs=tuple(dataclasses.replace(paragraph,
@@ -61,7 +62,8 @@ def text_content(blocks: tuple[slide_lib.native_model.Block, ...], size: float, 
 		role: slide_lib.layout_primitives.StyleRole, color: str, width: float,
 		theme: slide_lib.presentation_theme.PresentationTheme,
 		bold: bool = False,
-		session: slide_lib.layout_measurement.MeasurementSession | None = None,
+		session: slide_lib.layout_measurement.MeasurementSession | None = None, *,
+		balance: bool = True,
 		) -> slide_lib.layout_content.TextContent:
 	"""Project supported inline/list semantics into fully resolved text runs."""
 	typography = slide_lib.layout_primitives.Typography(
@@ -90,7 +92,7 @@ def text_content(blocks: tuple[slide_lib.native_model.Block, ...], size: float, 
 		paragraphs.append(slide_lib.layout_content.TextParagraph(
 			_fragment_runs(resolved_runs(inlines, paragraph_color, theme.accent_color, bold),
 				size, available, theme, session,
-				force_wrap=role is slide_lib.layout_primitives.StyleRole.ANSWER),
+				force_wrap=role is slide_lib.layout_primitives.StyleRole.ANSWER, balance=balance),
 			typography, properties, True, metadata,
 			slide_lib.layout_measurement.paragraph_height(
 				inlines, size, width, theme, level, listed, bold, session=session)))
@@ -179,10 +181,10 @@ def resolved_runs(inlines: tuple[slide_lib.native_model.Inline, ...], color: str
 def _fragment_runs(inlines: tuple[slide_lib.layout_content.InlineContent, ...], size: float,
 		width: float, theme: slide_lib.presentation_theme.PresentationTheme,
 		session: slide_lib.layout_measurement.MeasurementSession | None = None,
-		force_wrap: bool = False,
+		force_wrap: bool = False, *, balance: bool = True,
 		) -> tuple[slide_lib.layout_content.InlineContent, ...]:
 	"""Emit exact-width, grapheme-safe break markers retained by native adapters."""
-	if inlines and all(isinstance(run, slide_lib.layout_content.TextRun)
+	if (balance or force_wrap) and inlines and all(isinstance(run, slide_lib.layout_content.TextRun)
 			and not run.style.literal_url for run in inlines):
 		measure = session or slide_lib.layout_measurement.MeasurementSession(theme)
 		tokens = tuple((run.text, run.style.font_family, run.style.bold, run.style.italic, False)

@@ -34,6 +34,75 @@ def test_citation_preserves_layout_and_keeps_condensed_clickable_text(tmp_path: 
 
 
 #============================================
+def test_talking_points_keeps_summary_questions_and_wikipedia_readings_editable(
+		tmp_path: pathlib.Path) -> None:
+	"""Talking-point slides reserve separate native regions for all student-facing text."""
+	source = """=== layout: talking-points
+
+# Gene therapy
+
+@summary
+
+Summary: Gene therapy changes cells to prevent or treat disease.
+
+@questions
+
+- What evidence would show that the treatment reached its intended cells?
+- Which risks remain after a successful delivery experiment?
+
+@wikipedia
+
+Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [Genome](https://en.wikipedia.org/wiki/Genome#Human_genome) &middot; [Vector (molecular biology)](https://en.wikipedia.org/wiki/Vector_(molecular_biology))
+"""
+	slide = layout_test_helpers.compile_source(tmp_path, source).plan.slides[0]
+	assert [slot.slot_id for slot in slide.slots] == ["title", "summary", "questions", "wikipedia"]
+	assert any(item.object_id == "summary-card" for item in slide.objects)
+	wikipedia = next(item for item in slide.objects if item.object_id == "wikipedia")
+	assert wikipedia.content.paragraphs[0].typography.selected_size_pt == 20.0
+	urls = [run.style.link_url for paragraph in wikipedia.content.paragraphs
+		for run in paragraph.inlines if isinstance(run, slide_lib.layout_content.TextRun)]
+	assert {url for url in urls if url} == {
+		"https://en.wikipedia.org/wiki/Gene_therapy",
+		"https://en.wikipedia.org/wiki/Genome#Human_genome",
+		"https://en.wikipedia.org/wiki/Vector_(molecular_biology)",
+	}
+	assert {run.style.size_pt for paragraph in wikipedia.content.paragraphs
+		for run in paragraph.inlines if isinstance(run, slide_lib.layout_content.TextRun) and
+		run.style.link_url} == {20.0}
+
+
+#============================================
+@pytest.mark.parametrize("links, message", (
+	("[Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; "
+		"[Gene therapy again](https://en.wikipedia.org/wiki/Gene_therapy) &middot; "
+		"[Genome](https://en.wikipedia.org/wiki/Genome)", "three distinct"),
+	("[Gene therapy](http://en.wikipedia.org/wiki/Gene_therapy) &middot; "
+		"[Genome](https://en.wikipedia.org/wiki/Genome) &middot; "
+		"[Vector](https://en.wikipedia.org/wiki/Vector_(molecular_biology))", "English Wikipedia"),
+))
+def test_talking_points_requires_three_distinct_https_english_wikipedia_articles(
+		tmp_path: pathlib.Path, links: str, message: str) -> None:
+	"""The layout contract catches reading links that cannot meet the student-facing promise."""
+	source = """=== layout: talking-points
+
+# Topic
+
+@summary
+
+Summary: A concise preparation statement.
+
+@questions
+
+- What would you discuss?
+
+@wikipedia
+
+Wikipedia: """ + links + "\n"
+	with pytest.raises(ValueError, match=message):
+		layout_test_helpers.compile_source(tmp_path, source)
+
+
+#============================================
 
 
 #============================================

@@ -9,14 +9,34 @@ The [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) layout catalog supplies the com
 | `question-ask` | An occasional question to ponder during the lesson | One H1 question. |
 | `prompt` | An icebreaker with examples and suggestions | Optional H1, required `@prompt` and `@examples`. |
 | `multiple-choice` | A choice-based problem with a revealed answer | Required `@question` and `@answer`. |
-| `bookend` | A complete talking-point question set before its teaching content | H1 topic number/questions title and `@body`. |
+| `talking-points` | A complete talking-point question set with student readings | H1 with the numbered topic name, `@summary`, `@questions`, and `@wikipedia`. |
 
 ## Talking-point setup slides
 
-Put each topic's complete assigned questions on one `bookend` slide immediately after its
-`subsection` divider, then show the content. This reuses the Key Takeaways frame. Preserve the
-questions verbatim; smaller text is acceptable on this setup page. The exception does not extend
-to explanatory slides. See [TALKING_POINT_DECK_GUIDE.md](TALKING_POINT_DECK_GUIDE.md).
+Put each topic's complete assigned questions on one `talking-points` slide. In a lecture deck, place
+it after its `subsection` divider and before the teaching slides. Use the numbered topic name on
+the question slide. Start `@summary` with `Summary:` and put the full prompt verbatim in
+`@questions`. Use one paragraph in `@wikipedia` with three labeled English Wikipedia links.
+The reading links use 20 pt type. Dense question text can use smaller type on this slide.
+See [TALKING_POINT_DECK_GUIDE.md](TALKING_POINT_DECK_GUIDE.md).
+
+```djot
+=== layout: talking-points
+
+# 1. Ancient Biotechnology
+
+@summary
+
+Summary: People used living organisms to change food and drink long before they understood microbes.
+
+@questions
+
+- What were the earliest discoveries in biotechnology?
+
+@wikipedia
+
+Wikipedia: [History of biotechnology](https://en.wikipedia.org/wiki/History_of_biotechnology) &middot; [Food fermentation](https://en.wikipedia.org/wiki/Fermentation_in_food_processing) &middot; [History of beer](https://en.wikipedia.org/wiki/History_of_beer)
+```
 
 ## Questions to ponder
 

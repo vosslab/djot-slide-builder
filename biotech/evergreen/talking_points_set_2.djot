@@ -1,0 +1,478 @@
+{% Talking Points Set 2. Prompt source: biotech/LECT03/djot/lect03c-talking_points_set_2.djot %}
+
+color-theme: biotechnology
+
+
+=== layout: talking-points
+
+# 1. DNA Isolation
+
+@summary
+
+Summary: DNA isolation releases and purifies DNA while limiting damage and contamination from cellular components.
+
+@questions
+
+- What are the principal methodologies for isolating DNA from cells?
+- How do isolation processes differ between eukaryotic and prokaryotic cells, particularly cell lysis mechanisms?
+- How do mechanical methods differ from chemical methods?
+- Explain the roles of lysozyme and proteinase K in breaking down cellular and protein components.
+
+@wikipedia
+
+Wikipedia: [DNA extraction](https://en.wikipedia.org/wiki/DNA_extraction) &middot; [Cell lysis](https://en.wikipedia.org/wiki/Lysis) &middot; [Proteinase K](https://en.wikipedia.org/wiki/Proteinase_K)
+
+=== layout: talking-points
+
+# 2. Nucleotide Gels
+
+@summary
+
+Summary: Nucleic-acid gels separate DNA fragments by size and can be paired with stains or blotting to reveal selected sequences.
+
+@questions
+
+- What are the various gel types used in nucleotide electrophoresis, and what are their pros and cons?
+- Describe molecular interactions involved in staining with EtBr, GelRed, and SYBR Safe.
+- Explain the Southern blotting process, particularly transfer of DNA from a gel to a membrane.
+- Do not discuss protein gels; they are a later topic.
+
+@wikipedia
+
+Wikipedia: [Gel electrophoresis](https://en.wikipedia.org/wiki/Gel_electrophoresis) &middot; [Agarose gel electrophoresis](https://en.wikipedia.org/wiki/Agarose_gel_electrophoresis) &middot; [Southern blot](https://en.wikipedia.org/wiki/Southern_blot)
+
+=== layout: talking-points
+
+# 3. Detecting DNA
+
+@summary
+
+Summary: DNA can be measured by its ultraviolet absorbance and identified with sequence-specific probes or assays.
+
+@questions
+
+- How does the intrinsic nature of DNA make it suitable for UV spectroscopy?
+- Describe quantitative methods for DNA concentration measurement, including A260 and A260/A280.
+- What are three techniques used to detect specific DNA sequences?
+
+@wikipedia
+
+Wikipedia: [UV-visible spectroscopy](https://en.wikipedia.org/wiki/Ultraviolet%E2%80%93visible_spectroscopy) &middot; [Nucleic acid quantitation](https://en.wikipedia.org/wiki/Nucleic_acid_quantitation) &middot; [FISH](https://en.wikipedia.org/wiki/Fluorescence_in_situ_hybridization)
+
+=== layout: talking-points
+
+# 4. FISH
+
+@summary
+
+Summary: FISH uses fluorescent nucleic-acid probes to locate selected DNA or RNA sequences in cells and tissues.
+
+@questions
+
+- Explain fluorescence in situ hybridization (FISH).
+- What does the Latin phrase "in situ" mean in general and in this context?
+- Discuss molecular design strategies for fluorescent probes used in FISH.
+- What are specialized applications of FISH in genetic research and diagnostics?
+
+@wikipedia
+
+Wikipedia: [FISH](https://en.wikipedia.org/wiki/Fluorescence_in_situ_hybridization) &middot; [In situ](https://en.wikipedia.org/wiki/In_situ) &middot; [Fluorophore](https://en.wikipedia.org/wiki/Fluorophore)
+
+=== layout: talking-points
+
+# 5. SNP DNA Microarrays
+
+@summary
+
+Summary: SNP microarrays use allele-specific probes and fluorescent signals to measure many known genetic variants at once.
+
+@questions
+
+- What is a SNP, and why do scientists care about one-letter DNA changes?
+- How does a microarray distinguish one SNP allele from another?
+- How do fluorescent signals identify which SNP version is present?
+- What are the Illumina Infinium and Omni BeadChip platforms?
+
+@wikipedia
+
+Wikipedia: [SNP](https://en.wikipedia.org/wiki/Single-nucleotide_polymorphism) &middot; [DNA microarray](https://en.wikipedia.org/wiki/DNA_microarray) &middot; [Illumina](https://en.wikipedia.org/wiki/Illumina,_Inc.)
+
+=== layout: talking-points
+
+# 6. Direct-to-Consumer Genetic Testing
+
+@summary
+
+Summary: Direct-to-consumer tests report selected genetic variants, ancestry, or traits but have limits for medical decisions and privacy.
+
+@questions
+
+- What DNA analyses are commonly offered in direct-to-consumer genetic tests?
+- How does consumer-test reliability compare with clinical genetic tests?
+- What ethical dilemmas concern data privacy and potential misuse of genetic information?
+- Can these tests produce clinically actionable results, and what are their limitations?
+
+@wikipedia
+
+Wikipedia: [Consumer genetic testing](https://en.wikipedia.org/wiki/Genetic_testing#Direct-to-consumer_genetic_testing) &middot; [Genetic privacy](https://en.wikipedia.org/wiki/Genetic_privacy) &middot; [Genetic counseling](https://en.wikipedia.org/wiki/Genetic_counseling)
+
+=== layout: talking-points
+
+# 7. Mitochondrial DNA Analysis
+
+@summary
+
+Summary: Mitochondrial DNA is a small, usually maternally inherited genome whose mixed copies can complicate genetic interpretation.
+
+@questions
+
+- What makes mitochondrial DNA different from nuclear DNA in size, organization, and inheritance?
+- What is heteroplasmy, and when does it matter for mitochondrial disease diagnosis?
+- What are NUMTs, and why can they complicate mtDNA studies?
+- What is the significance of Mitochondrial Eve?
+
+@wikipedia
+
+Wikipedia: [Mitochondrial DNA](https://en.wikipedia.org/wiki/Mitochondrial_DNA) &middot; [Heteroplasmy](https://en.wikipedia.org/wiki/Heteroplasmy) &middot; [Mitochondrial Eve](https://en.wikipedia.org/wiki/Mitochondrial_Eve)
+
+=== layout: talking-points
+
+# 8. Plasmid Vectors
+
+@summary
+
+Summary: Plasmid vectors are engineered DNA circles that carry inserts into cells and provide ways to select successful clones.
+
+@questions
+
+- What features matter when selecting a plasmid vector for cloning?
+- How do plasmid vectors help identify cells carrying an inserted DNA fragment?
+- Compare low-copy-number and high-copy-number plasmids in applications and challenges.
+- Choose a commercial plasmid and describe its laboratory utility.
+
+@wikipedia
+
+Wikipedia: [Plasmid](https://en.wikipedia.org/wiki/Plasmid) &middot; [Cloning vector](https://en.wikipedia.org/wiki/Cloning_vector) &middot; [Molecular cloning](https://en.wikipedia.org/wiki/Molecular_cloning)
+
+=== layout: talking-points
+
+# 9. Gene Libraries
+
+@summary
+
+Summary: Genomic and cDNA libraries preserve many DNA fragments so researchers can find genes and compare expressed sequences.
+
+@questions
+
+- What is a genomic library, and why are DNA fragments used and stored in organisms?
+- What is a cDNA library, and what information is missing compared with a genomic library?
+- How can a cDNA library help in understanding gene function?
+- Contrast genomic and cDNA libraries and their uses.
+
+@wikipedia
+
+Wikipedia: [Genomic library](https://en.wikipedia.org/wiki/Genomic_library) &middot; [cDNA library](https://en.wikipedia.org/wiki/CDNA_library) &middot; [Complementary DNA](https://en.wikipedia.org/wiki/Complementary_DNA)
+
+=== layout: talking-points
+
+# 10. In Vitro DNA Synthesis
+
+@summary
+
+Summary: In vitro DNA synthesis builds DNA outside living cells with purified enzymes and defined reaction conditions.
+
+@questions
+
+- Define "in vitro" and "in vivo" in molecular biology.
+- Explain enzymatic in vitro DNA synthesis and how it differs from in vivo replication.
+- Discuss benefits and limitations of in vitro synthesis compared with in vivo methods.
+- How do DNA polymerases function differently under in vitro and in vivo conditions?
+
+@wikipedia
+
+Wikipedia: [In vitro](https://en.wikipedia.org/wiki/In_vitro) &middot; [DNA polymerase](https://en.wikipedia.org/wiki/DNA_polymerase) &middot; [DNA replication](https://en.wikipedia.org/wiki/DNA_replication)
+
+=== layout: talking-points
+
+# 11. Chemical DNA Synthesis
+
+@summary
+
+Summary: Chemical DNA synthesis assembles short DNA sequences by controlled chemistry and supports custom sequence design.
+
+@questions
+
+- Explain DNA synthesis without enzymes.
+- What are the advantages of chemically synthesizing DNA instead of using enzymatic methods?
+- Describe research where chemical DNA synthesis is particularly advantageous.
+- How has chemical DNA synthesis evolved over time?
+
+@wikipedia
+
+Wikipedia: [Oligonucleotide synthesis](https://en.wikipedia.org/wiki/Oligonucleotide_synthesis) &middot; [Phosphoramidite](https://en.wikipedia.org/wiki/Phosphoramidite) &middot; [Synthetic biology](https://en.wikipedia.org/wiki/Synthetic_biology)
+
+=== layout: talking-points
+
+# 12. Invention of PCR
+
+@summary
+
+Summary: PCR repeatedly copies selected DNA sequences through temperature cycles and a thermostable DNA polymerase.
+
+@questions
+
+- Briefly explain polymerase chain reaction.
+- How has PCR evolved since its inception? Do not cover RT-PCR or qPCR here.
+- Explain degenerate primers and their application in PCR.
+- Discuss temperature cycles and how thermally stable polymerases revolutionized PCR.
+
+@wikipedia
+
+Wikipedia: [PCR](https://en.wikipedia.org/wiki/Polymerase_chain_reaction) &middot; [Taq polymerase](https://en.wikipedia.org/wiki/Taq_polymerase) &middot; [Primer](https://en.wikipedia.org/wiki/Primer_(molecular_biology))
+
+=== layout: talking-points
+
+# 13. Sanger Sequencing
+
+@summary
+
+Summary: Sanger sequencing identifies DNA bases by using chain-terminating nucleotides during DNA synthesis.
+
+@questions
+
+- Explain the foundational principles of Sanger DNA sequencing.
+- How did Sanger sequencing evolve from gel electrophoresis to fluorescence-based techniques?
+- What is the chemical basis for chain termination?
+- How did fluorescence improve sequencing efficiency and output?
+
+@wikipedia
+
+Wikipedia: [Sanger sequencing](https://en.wikipedia.org/wiki/Sanger_sequencing) &middot; [Dideoxynucleotide](https://en.wikipedia.org/wiki/Dideoxynucleotide) &middot; [DNA sequencing](https://en.wikipedia.org/wiki/DNA_sequencing)
+
+=== layout: talking-points
+
+# 14. Next-Generation Sequencing
+
+@summary
+
+Summary: Next-generation sequencing reads many DNA fragments in parallel, trading off read length, speed, cost, and accuracy.
+
+@questions
+
+- Provide an overview of pyrosequencing, sequencing by synthesis, and ion semiconductor sequencing.
+- Compare these techniques in speed and cost-effectiveness.
+- How do they differ in read length and accuracy?
+- Do specific applications favor one next-generation technique over another?
+
+@wikipedia
+
+Wikipedia: [Next-gen sequencing](https://en.wikipedia.org/wiki/Massively_parallel_sequencing) &middot; [Pyrosequencing](https://en.wikipedia.org/wiki/Pyrosequencing) &middot; [Sequencing by synthesis](https://en.wikipedia.org/wiki/Illumina_dye_sequencing)
+
+=== layout: talking-points
+
+# 15. Third-Generation Sequencing
+
+@summary
+
+Summary: Third-generation sequencing measures individual DNA molecules and produces long reads with specialized instruments.
+
+@questions
+
+- Explain approaches used by PacBio and Oxford Nanopore for sequencing.
+- Differentiate SMRT sequencing and nanopore methods. What is a zero-mode waveguide?
+- Describe MinION nanopore technology in simple terms.
+- What are challenges of long reads, and what does portability enable?
+
+@wikipedia
+
+Wikipedia: [Third-generation sequencing](https://en.wikipedia.org/wiki/Third-generation_sequencing) &middot; [PacBio](https://en.wikipedia.org/wiki/Pacific_Biosciences) &middot; [Nanopore sequencing](https://en.wikipedia.org/wiki/Nanopore_sequencing)
+
+=== layout: talking-points
+
+# 16. RT-PCR, qPCR, and RT-qPCR
+
+@summary
+
+Summary: RT-PCR, qPCR, and RT-qPCR use reverse transcription and amplification to detect or measure RNA-derived sequences.
+
+@questions
+
+- What is reverse transcriptase, and what role does it play in retroviruses?
+- Explain real-time quantitative PCR and its utility in biological research.
+- Define RT-qPCR and how it combines reverse transcription and qPCR.
+- Differentiate RT-PCR, qPCR, and RT-qPCR and their uses.
+
+@wikipedia
+
+Wikipedia: [Reverse transcription PCR](https://en.wikipedia.org/wiki/Reverse_transcription_polymerase_chain_reaction) &middot; [Quantitative PCR](https://en.wikipedia.org/wiki/Real-time_polymerase_chain_reaction) &middot; [Reverse transcriptase](https://en.wikipedia.org/wiki/Reverse_transcriptase)
+
+=== layout: talking-points
+
+# 17. Gene Expression Microarrays
+
+@summary
+
+Summary: Gene-expression microarrays compare RNA abundance across many genes using hybridization and fluorescent signals.
+
+@questions
+
+- How can a gene-expression microarray show which genes are turned on or off?
+- How is RNA converted into labeled DNA that can hybridize to an array?
+- How do one-color and two-color arrays differ?
+- What controls and clustering patterns help evaluate an expression-array experiment?
+
+@wikipedia
+
+Wikipedia: [DNA microarray](https://en.wikipedia.org/wiki/DNA_microarray) &middot; [Gene expression](https://en.wikipedia.org/wiki/Gene_expression) &middot; [Cluster analysis](https://en.wikipedia.org/wiki/Cluster_analysis)
+
+=== layout: talking-points
+
+# 18. CRISPR Native Bacteria Function
+
+@summary
+
+Summary: In bacteria, CRISPR stores fragments of past infections and guides Cas proteins to recognize matching invader DNA.
+
+@questions
+
+- How was CRISPR discovered, and what does the acronym stand for?
+- What is the purpose of the repeated sequences and spacers in bacteria?
+- How does CRISPR function as a bacterial immune system?
+- What does the native Cas9 nuclease protein do in bacteria?
+
+@wikipedia
+
+Wikipedia: [CRISPR](https://en.wikipedia.org/wiki/CRISPR) &middot; [Cas9](https://en.wikipedia.org/wiki/Cas9) &middot; [Adaptive immune system](https://en.wikipedia.org/wiki/Adaptive_immune_system)
+
+=== layout: talking-points
+
+# 19. CRISPR/Cas9 Invention and Design
+
+@summary
+
+Summary: CRISPR-Cas9 gene editing repurposes a bacterial guide-RNA system to target selected DNA sequences.
+
+@questions
+
+- How did Charpentier and Doudna turn native Cas9 into a gene-editing technology?
+- What are crRNA and tracrRNA, and how do they form a guide RNA?
+- What is a PAM, and how does it restrict Cas9 targeting?
+- Why is Cas9 called molecular scissors, and can it edit DNA on its own?
+
+@wikipedia
+
+Wikipedia: [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing) &middot; [Cas9](https://en.wikipedia.org/wiki/Cas9) &middot; [Guide RNA](https://en.wikipedia.org/wiki/Guide_RNA)
+
+=== layout: talking-points
+
+# 20. Cellular RNA
+
+@summary
+
+Summary: Cells use many RNA types, from mRNA, rRNA, and tRNA to specialized RNAs that regulate gene expression.
+
+@questions
+
+- Identify and briefly describe the three major classes of RNA in cells.
+- What other specialized RNA classes exist, such as snoRNA?
+- Pick two lesser-known RNA types and explain their functions and significance.
+- What are emerging research areas focusing on specialized RNA types?
+
+@wikipedia
+
+Wikipedia: [RNA](https://en.wikipedia.org/wiki/RNA) &middot; [Non-coding RNA](https://en.wikipedia.org/wiki/Non-coding_RNA) &middot; [Small nucleolar RNA](https://en.wikipedia.org/wiki/Small_nucleolar_RNA)
+
+=== layout: talking-points
+
+# 21. RNA Interference
+
+@summary
+
+Summary: RNA interference uses small RNAs and protein complexes to reduce expression of matching RNA molecules.
+
+@questions
+
+- What is the role of antisense RNA in cellular regulation?
+- Describe the mechanisms of Dicer, dsRNA, RISC, and siRNA in RNA interference.
+- Are antisense RNA-based therapies approved for use? Describe their applications.
+- What are common side effects associated with antisense therapies?
+
+@wikipedia
+
+Wikipedia: [RNA interference](https://en.wikipedia.org/wiki/RNA_interference) &middot; [Small interfering RNA](https://en.wikipedia.org/wiki/Small_interfering_RNA) &middot; [Antisense therapy](https://en.wikipedia.org/wiki/Antisense_therapy)
+
+=== layout: talking-points
+
+# 22. Ribozymes
+
+@summary
+
+Summary: Ribozymes and riboswitches show that RNA can catalyze reactions and regulate genes.
+
+@questions
+
+- What are ribozymes, and what catalytic functions do they perform?
+- Describe riboswitches and their regulatory functions within a cell.
+- What are potential medical applications of riboswitches?
+- Explain synthetic ribozyme engineering and in vitro selection of desired ribozymes.
+
+@wikipedia
+
+Wikipedia: [Ribozyme](https://en.wikipedia.org/wiki/Ribozyme) &middot; [Riboswitch](https://en.wikipedia.org/wiki/Riboswitch) &middot; [RNA world](https://en.wikipedia.org/wiki/RNA_world)
+
+=== layout: talking-points
+
+# 23. Genome-wide Association Studies
+
+@summary
+
+Summary: GWAS tests many variants for statistical associations with traits, then requires follow-up to establish biological meaning.
+
+@questions
+
+- What do statistical models achieve in genome-wide association studies?
+- How do scientists control false positives from the multiple-testing problem?
+- How can machine learning help sort roles of numerous genes in complex traits?
+- After GWAS identifies an association, what are next steps in functional genomics or drug discovery?
+
+@wikipedia
+
+Wikipedia: [GWAS](https://en.wikipedia.org/wiki/Genome-wide_association_study) &middot; [Multiple comparisons problem](https://en.wikipedia.org/wiki/Multiple_comparisons_problem) &middot; [Functional genomics](https://en.wikipedia.org/wiki/Functional_genomics)
+
+=== layout: talking-points
+
+# 24. Machine Learning Transcriptomics
+
+@summary
+
+Summary: Machine learning can find patterns in large gene-expression datasets, but predictions need careful validation and interpretation.
+
+@questions
+
+- How can machine learning make transcriptomic analysis more efficient or insightful?
+- How do algorithms simplify data with many genes, conditions, and time points?
+- When might a decision tree or a neural network be more useful?
+- Can gene-expression profiles support predictions about cell behavior or disease risk?
+
+@wikipedia
+
+Wikipedia: [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) &middot; [Transcriptomics](https://en.wikipedia.org/wiki/Transcriptomics_technologies) &middot; [Neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning))
+
+=== layout: talking-points
+
+# 25. Synthetic Biology
+
+@summary
+
+Summary: Synthetic biology designs biological parts and circuits to produce useful, testable cellular behaviors.
+
+@questions
+
+- Explain core design principles of DNA-based logic gates.
+- How do DNA circuits interact with existing cellular machinery?
+- What challenges arise when scaling DNA circuits for broader applications?
+- What applications, limits, and future prospects exist for DNA circuits in biosensing or therapeutics?
+
+@wikipedia
+
+Wikipedia: [Synthetic biology](https://en.wikipedia.org/wiki/Synthetic_biology) &middot; [Systems biology](https://en.wikipedia.org/wiki/Systems_biology) &middot; [DNA computing](https://en.wikipedia.org/wiki/DNA_computing)

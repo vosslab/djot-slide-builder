@@ -1,0 +1,722 @@
+{% Talking Points Set 5. Prompt source: biotech/LECT10/Fall_2026_Talking_Points_Set_5-Medicinal_BioTech.odp %}
+
+color-theme: biotechnology
+
+=== layout: talking-points
+
+# 1. Defective Genes
+
+@summary
+
+Summary: A disease-causing gene variant (pathogenic variant) is a change in DNA that disrupts normal gene function and leads to illness. Variants can be inherited or arise new in an individual, and may be single-letter changes, small insertions/deletions, large copy changes, or repeat expansions.
+
+@questions
+
+- What are common mutations that lead to gene defects? What mutation types (missense, nonsense, frameshift, splice, copy-number, repeat expansion) most often create defective genes?
+- How do basic tools like PCR and Sanger sequencing detect point mutations and small insertions/deletions?
+- How do family studies and simple probability help decide if a DNA change is likely the cause of a disease in that family?
+- How are model organisms (mouse, zebrafish) used to test gene function, and what does a knockout experiment demonstrate biologically? When is &#8220;one working copy is not enough&#8221; (often called haploinsufficiency), and how is this different from &#8220;a changed protein blocks the normal one&#8221; (dominant-negative) or &#8220;the protein becomes overactive&#8221; (gain-of-function)?
+- How can DNA methylation and imprinting change gene activity without changing the DNA letters, and how can these patterns be measured?
+- How do SNP arrays assist in identifying gene defects? Are there databases or resources that catalogue known defective genes in humans? Which databases (e.g., ClinVar) catalog pathogenic variants, and what evidence supports a &#8220;pathogenic&#8221; classification? Where can machine learning assist in variant effect prediction or prioritization for follow-up experiments?
+
+@wikipedia
+
+Wikipedia: [Genetic disorder](https://en.wikipedia.org/wiki/Genetic_disorder) &middot; [Mutation](https://en.wikipedia.org/wiki/Mutation) &middot; [ClinVar](https://en.wikipedia.org/wiki/ClinVar)
+
+=== layout: talking-points
+
+# 2. What is Gene Therapy
+
+@summary
+
+Summary: Gene therapy delivers nucleic acids (DNA or RNA) to change gene expression and treat disease without necessarily altering DNA sequence.
+
+@questions
+
+- What kinds of changes can gene therapy make: add a working copy, reduce a harmful message, or turn gene activity up/down? How does gene therapy differ from genome editing at the DNA level?
+- Which body tissues are common targets (eye, liver, muscle), and what biological features make them suitable?  What outcomes show success (protein level, biomarker, function), and over what time should they last? What is the difference between local delivery (to one organ) and systemic delivery (into the bloodstream)?
+
+@wikipedia
+
+Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [Gene delivery](https://en.wikipedia.org/wiki/Gene_delivery) &middot; [Genome editing](https://en.wikipedia.org/wiki/Genome_editing)
+
+=== layout: talking-points
+
+# 3. Gene Preparation for Gene Therapy
+
+@summary
+
+Summary: A therapeutic gene &#8220;package&#8221; (expression cassette) includes a promoter to turn the gene on, the coding sequence for the protein, and RNA parts that help the message work well in cells. Design choices decide which cells make the protein, how much they make, and how long it lasts.
+
+@questions
+
+- What does each of the step five basic steps of gene preparation entail: (a) find and study the gene, (b) clone the gene, (c) choose a carrier (vector), (d) choose a delivery method, (e) confirm expression. What does each cassette part do: promoter, 5&#8242; untranslated region (5&#8242; UTR), coding sequence, 3&#8242; UTR, poly(A) signal?
+- Explain the significance of gene promoters in gene therapy. How does a tissue-specific promoter (for example, liver or retina) help focus expression in the right cells? How is gene dosage considered when preparing a gene for therapy? What makes a promoter specific to certain tissues, like what is difference between a liver promoter and a retina promoter?
+- What regulatory approvals are needed for gene therapy? How can UTR elements improve mRNA stability or translation without changing the protein? Which early SCID gene therapy examples are well known, and what basic lesson did they teach about safety and design?
+
+@wikipedia
+
+Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [Expression vector](https://en.wikipedia.org/wiki/Expression_vector) &middot; [Promoter (genetics)](https://en.wikipedia.org/wiki/Promoter_(genetics))
+
+=== layout: talking-points
+
+# 4. Adenovirus in Gene Therapy
+
+@summary
+
+Summary: Adenoviral vectors carry large double-stranded DNA and drive strong but usually short-term expression in vivo. Immune stimulation makes them useful for vaccines and some cancer settings.
+
+@questions
+
+- What are the key components of adenoviral vectors in gene therapy? What features define an adenoviral vector (deleted early genes; protein capsid)?
+- How is the payload capacity a limitation for adenovirus? How are adenoviral vectors engineered for maximum efficacy?
+- Can adenoviruses trigger immune responses? What innate and adaptive immune responses are common, and how do they shorten expression time? Which serotypes (e.g., Ad5, Ad26) differ in pre-existing immunity across people?
+- Describe how adenoviruses are purified before use. What are the storage and handling requirements for adenoviruses? Where has adenovirus been used in the clinic (vaccines, oncolytic therapy), and what biology made it fit?
+- Which of the COVID vaccines contained adenovirus? Why was it not as successful as the mRNA vaccines?
+
+@wikipedia
+
+Wikipedia: [Viral vectors](https://en.wikipedia.org/wiki/Viral_vector) &middot; [Adenoviridae](https://en.wikipedia.org/wiki/Adenoviridae#Gene_therapy) &middot; [Oncolytic virus](https://en.wikipedia.org/wiki/Oncolytic_virus)
+
+=== layout: talking-points
+
+# 5. Adeno-Associated Virus (AAV) in Gene Therapy
+
+@summary
+
+Summary: AAV vectors are small, mostly non-integrating ssDNA viruses (~4.7 kb payload) that can give long-lasting expression in non-dividing tissues
+
+@questions
+
+- What is the structure of AAV (capsid + ssDNA genome) and the maximum payload (~4.7 kb) for standard vectors?
+- How does AAV persist as episomes in non-dividing cells, and what happens in dividing tissues? What are neutralizing antibodies to AAV, how are they measured, and how do they affect dose?
+- Which promoters are often used for liver vs retina vs CNS with AAV vectors? How do single-stranded vs self-complementary AAV differ in speed of expression?
+- What design differences exist between single-stranded AAV and self-complementary AAV, and how do they change onset of expression?
+- What was the first FDA-approved AAV gene therapy in the U.S., and what tissue made it feasible? Name one approved AAV therapy and the tissue it targets.
+
+@wikipedia
+
+Wikipedia: [AAV](https://en.wikipedia.org/wiki/Adeno-associated_virus) &middot; [Self-complementary AAV](https://en.wikipedia.org/wiki/Self-complementary_adeno-associated_virus) &middot; [Gene delivery](https://en.wikipedia.org/wiki/Gene_delivery)
+
+=== layout: talking-points
+
+# 6. Retroviruses and Lentiviruses in Gene Therapy
+
+@summary
+
+Summary: Retroviral and lentiviral vectors integrate into the host genome, enabling durable expression in dividing cells such as blood stem cells and T cells.
+
+@questions
+
+- How are retroviruses, like HIV, used in gene therapy? How do retroviruses integrate their genetic information into the host genome? How is the HIV genome modified to carry a &#8220;good&#8221; genes instead of genes that cause AIDS?
+- What are the risks of insertional mutagenesis? What lessons came from early SCID trials about insertion risk, and what design changes followed?
+- Describe the concept of a suicide gene in the context of retroviral vectors. Which cells are commonly modified ex vivo (HSCs, T cells), and why is ex vivo use biologically helpful?
+- Explain how HIV was engineered to treat leukemia. Compare the efficiency of retroviruses and adenoviruses: How do retroviruses fare in terms of payload capacity?
+- Are there any commercial products based on retrovirus gene therapy?
+
+@wikipedia
+
+Wikipedia: [Lentiviral vector in gene therapy](https://en.wikipedia.org/wiki/Lentiviral_vector_in_gene_therapy) &middot; [Retrovirus](https://en.wikipedia.org/wiki/Retrovirus#Gene_therapy) &middot; [Insertional mutagenesis](https://en.wikipedia.org/wiki/Insertional_mutagenesis)
+
+=== layout: talking-points
+
+# 7. Liposomes and LNPs in Gene Delivery
+
+@summary
+
+Summary: Liposomes are phospholipid bilayer vesicles that can carry nucleic acids; Lipid nanoparticles, or LNPs are ionizable-lipid nanoparticles optimized for RNA delivery with efficient endosomal escape. Both are nonviral strategies with different biology.
+
+@questions
+
+- Define what a liposome is in the context of gene delivery. What is a liposome vs an LNP structurally, and which payloads do they carry best?
+- How are liposomes made? Discuss the challenges with making liposomes a consistent size. What particle size range is typical in vivo, and why does size affect liver uptake?
+- Discuss how liposomes evade immune detection. Describe how pH-sensitive liposomes work.
+- Compare the efficiency of liposomes with viral methods. What are the payload limitations for liposomes? How long do mRNA and siRNA act after LNP delivery, and what measurements show duration? How does PEGylation change circulation time and immune recognition?
+- What was the first FDA-approved LNP-siRNA therapy and its target? Describe any known adverse reactions to liposome-based gene therapy.
+
+@wikipedia
+
+Wikipedia: [Liposome](https://en.wikipedia.org/wiki/Liposome) &middot; [Lipid-based nanoparticle](https://en.wikipedia.org/wiki/Lipid-based_nanoparticle) &middot; [MRNA vaccine](https://en.wikipedia.org/wiki/MRNA_vaccine)
+
+=== layout: talking-points
+
+# 8. RNA Medicines in Therapy (siRNA and Antisense)
+
+@summary
+
+Summary: RNA medicines use short pieces of RNA (or DNA-like RNA) to lower a target RNA message or change how that message is processed. siRNA guides a cell&#8217;s own cutting machinery to break a chosen RNA, while antisense oligonucleotides (ASOs) bind a chosen RNA to block it or change its splicing.
+
+@questions
+
+- What is the basic role of mRNA in a cell, and why does lowering a specific mRNA often lower the matching protein?
+- What does siRNA do inside the cell (guide a cutter to the matching RNA), and what simple test shows the target RNA went down?
+- What does an antisense oligonucleotide (ASO) do (bind the RNA to block it or change splicing), and how can a splice change be measured? When would siRNA be chosen instead of an ASO, or the reverse, for the same gene?
+- How are these medicines brought to the right tissue (for example, GalNAc tags to the liver; intrathecal dosing to the spinal fluid for the brain and spinal cord)? How long do their effects usually last, and what follow-up tests can show that the protein level or clinical marker changed?
+- What safety checks are commonly watched (for example, liver tests for liver-targeted drugs; injection-site reactions for spinal dosing)? Name one approved medicine for each class (e.g., patisiran for siRNA; nusinersen for ASO) and the disease each treats.
+
+@wikipedia
+
+Wikipedia: [RNA interference](https://en.wikipedia.org/wiki/RNA_interference) &middot; [Small interfering RNA](https://en.wikipedia.org/wiki/Small_interfering_RNA) &middot; [Antisense therapy](https://en.wikipedia.org/wiki/Antisense_therapy)
+
+=== layout: talking-points
+
+# 9. Aptamers and Ribozymes in Gene Therapy
+
+@summary
+
+Summary: Aptamers are short DNA/RNA that bind specific proteins with high affinity; ribozymes are catalytic RNAs that cut RNA targets.
+
+@questions
+
+- What are aptamers and how do they work? How does SELEX isolate high-affinity binders (what data show affinity)? What is the significance of in vitro selection techniques for aptamers? Can aptamers serve as targeting ligands on other medicines?
+- How are ribozymes employed in gene therapy? How are aptamers and ribozymes selected or designed for a specific target? How are they different from traditional RNA therapies?
+- Describe their role in mRNA splicing. What simple cell assay confirms ribozyme cutting of a chosen RNA? Which simple chemical changes make aptamers or ribozymes more stable in blood?
+- Are there commercial therapies using aptamers or ribozymes?
+
+@wikipedia
+
+Wikipedia: [Aptamer](https://en.wikipedia.org/wiki/Aptamer) &middot; [SELEX](https://en.wikipedia.org/wiki/Systematic_evolution_of_ligands_by_exponential_enrichment) &middot; [Ribozyme](https://en.wikipedia.org/wiki/Ribozyme)
+
+=== layout: talking-points
+
+# 10. Gene Therapy for Cystic Fibrosis
+
+@summary
+
+Summary: Cystic fibrosis (CF) results from mutations in the CFTR gene, which disrupt chloride transport in airway cells and lead to thick, sticky mucus that damages the lungs and other organs. Gene therapy aims to replace or repair the defective CFTR gene so cells can restore normal ion flow and mucus balance
+
+@questions
+
+- What is the CFTR gene, and how does its normal function maintain ion balance and hydration in airway cells? How do mutations in CFTR disrupt chloride movement and cause the symptoms of cystic fibrosis?
+- What are the main strategies for CF gene therapy &#8211;&#160;gene addition, gene correction, or RNA-based replacement &#8211;&#160;and how does each work to restore CFTR function? What delivery systems have been tested for CF gene therapy, such as adenovirus, adeno-associated virus (AAV), lentivirus, and lipid nanoparticles (LNPs)? How do these vectors differ in their ability to target and persist in airway epithelial cells?
+- What physical and biological barriers make it difficult to deliver genes to the airway, including mucus thickness, immune responses, and limited access to basal stem cells? What methods have been developed to overcome these obstacles? How do researchers measure whether CF gene therapy is working in the lungs? What clinical endpoints or biomarkers are used, such as nasal potential difference, sweat chloride concentration, or CFTR mRNA levels?
+- What did early CF gene therapy trials teach about the importance of vector design and immune tolerance? What lessons were learned from adenoviral and AAV trials in the 1990s and 2000s? How are new gene-editing technologies like CRISPR-Cas9, base editing, or mRNA therapy being explored for CFTR correction? What challenges remain for editing stem cell populations that maintain airway tissue?
+- What are the current clinical and preclinical programs testing CF gene therapy today, and what safety and efficacy outcomes are being reported?
+
+@wikipedia
+
+Wikipedia: [Cystic fibrosis](https://en.wikipedia.org/wiki/Cystic_fibrosis) &middot; [CFTR](https://en.wikipedia.org/wiki/Cystic_fibrosis_transmembrane_conductance_regulator) &middot; [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy)
+
+=== layout: talking-points
+
+# 11. Next-Gen RNA Payloads: saRNA &amp; circRNA
+
+@summary
+
+Summary: Self-amplifying RNA (saRNA) is an RNA that carries both the protein instructions and an extra &#8220;copy-maker&#8221; protein so the cell makes many RNA copies from a small dose. Circular RNA (circRNA) is an RNA joined into a loop that can last longer in cells and can be designed to make protein using special start signals.
+
+@questions
+
+- What does regular mRNA do, and how do saRNA and circRNA aim to improve either dose (need less) or duration (last longer)?
+- What extra part does saRNA include (a copy-maker protein), and what simple measurements can show higher protein made from a lower dose? What simple ways can reduce unwanted double-stranded RNA byproducts in saRNA designs?
+- What makes circRNA more stable (looped shape), and how can it be built to make protein (for example, IRES start signals)? For which uses might saRNA be a better fit (very low dose vaccines) and for which might circRNA be better (protein needed for longer), and why? What are examples of IRES elements used to start translation on circRNA?
+- Name one early clinical or preclinical example for saRNA or circRNA and the protein it was designed to make.
+
+@wikipedia
+
+Wikipedia: [MRNA vaccine](https://en.wikipedia.org/wiki/MRNA_vaccine) &middot; [Self-amplifying RNA](https://en.wikipedia.org/wiki/Self-amplifying_RNA) &middot; [Circular RNA](https://en.wikipedia.org/wiki/Circular_RNA)
+
+=== layout: talking-points
+
+# 12. Quality and Safety in Gene Therapy
+
+@summary
+
+Summary: Quality and safety testing check what the product is (right identity and clean), how well it works (strength of effect), and where it goes in the body (right tissue, not the wrong places). These checks are based on simple measurements such as protein activity, blood tests, and DNA/RNA tests.
+
+@questions
+
+- What is a good works-as-intended test (potency) for this therapy, for example, enzyme activity restored, channel function restored, or a missing protein detected?
+- What tests confirm the product is the right thing and clean (for viral carriers: correct shell proteins and low leftover cell proteins/DNA; for RNA: message not broken)?
+- How can where it goes be checked? what simple DNA/RNA measurements or imaging can show the carrier reached the target tissue?
+- How can unwanted action in the wrong tissue be noticed (for example, measuring the added message or protein in a tissue that should not have it)?
+- What simple handling risks can weaken a product (for example, repeated freeze&#8211;thaw for viruses; water damage to RNA), and how can these be avoided?
+
+@wikipedia
+
+Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [Pharmacovigilance](https://en.wikipedia.org/wiki/Pharmacovigilance) &middot; [Good manufacturing practice](https://en.wikipedia.org/wiki/Good_manufacturing_practice)
+
+=== layout: talking-points
+
+# 13. Gene Editing vs. Gene Therapy
+
+@summary
+
+Summary: Gene editing changes the DNA letters in a genome at a chosen spot. Gene therapy changes gene activity without necessarily changing the DNA letters.
+
+@questions
+
+- How does gene editing differ from gene therapy in terms of their molecular mechanisms? What does gene editing do to DNA, and what does gene therapy do to gene activity? Can gene editing correct mutations permanently? How about gene therapy?
+- Which goals fit each approach (fix a single mutation vs add a missing protein, lower an overactive protein)? If you had a treatable disease, would you prefer gene editing or gene therapy? Justify your choice. Which tissues are good matches for each approach (blood stem cells vs eye, liver, muscle), and why? How do the costs compare between gene editing and gene therapy?
+- How do the side effects compare between gene editing and gene therapy? What are key risks for each (unwanted edits at similar DNA sites vs wrong-tissue expression or too much protein)?
+
+@wikipedia
+
+Wikipedia: [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing)
+
+=== layout: talking-points
+
+# 14. Zinc Finger Nuclease (ZFN) Gene Editing
+
+@summary
+
+Summary: Zinc finger nucleases are engineered proteins that bind a chosen DNA sequence and cut it, leading the cell to repair the cut and change the sequence. Each ZFN is built by joining a DNA-binding &#8220;zinc finger&#8221; array to a DNA-cutting enzyme.
+
+@questions
+
+- What parts make up a ZFN (DNA-binding zinc fingers + DNA-cutting enzyme), and how do they work together to cut DNA? How do TALENs differ from ZFNs?
+- How was gene specificity achieved in these early methods? What challenges are involved in designing a polypeptide sequence to bind to a specific DNA sequence? How reliable were these early techniques in targeting specific genes? What are common off-target risks (cutting at a similar DNA sequence), and how can they be checked simply? What were the limitations in delivering ZFNs into cells?
+- How does making the DNA-binding part longer change accuracy? Why are two ZFNs usually used as a pair on opposite DNA strands, and how does that improve accuracy? What simple tests confirm a ZFN worked at the right place (DNA sequencing of the target site; protein/function test)?
+- What kinds of DNA changes follow a cut (small insertions/deletions; sometimes template-guided fixes)? What was the first human study that used ZFNs, and what gene was targeted? What is one real use case (for example, CCR5 gene disruption) and how was success measured?
+
+@wikipedia
+
+Wikipedia: [Zinc finger nuclease](https://en.wikipedia.org/wiki/Zinc-finger_nuclease) &middot; [CCR5](https://en.wikipedia.org/wiki/CCR5) &middot; [Genome editing](https://en.wikipedia.org/wiki/Genome_editing)
+
+=== layout: talking-points
+
+# 15. Transcription Activator-Like Effector Nucleases (TALENs)
+
+@summary
+
+Summary: TALENs are engineered proteins that use TALE repeats to recognize a chosen DNA sequence and a joined cutting enzyme to make a break, which the cell then repairs with a change. They are built as a pair that binds sites on each side of the cut.
+
+@questions
+
+- What parts make up a TALEN (TALE DNA-binding repeats + DNA-cutting enzyme), and how do they cut DNA? How do TALENs differ from ZFNs? How do TALENs compare with ZFNs on ease of design and with CRISPR on retargeting speed?
+- How was gene specificity achieved in these early methods? What challenges are involved in designing a polypeptide sequence to bind to a specific DNA sequence? How reliable were these early techniques in targeting specific genes? What are common off-target risks (cutting at a similar DNA sequence), and how can they be checked simply? What delivery formats have been used (mRNA, plasmid)?
+- Why do TALENs work as pairs, and how does the gap between the two binding sites affect cutting? What DNA changes follow a TALEN cut, and how can a simple sequencing test confirm them? When could TALENs be preferred over CRISPR (no PAM need, special sequences)?
+- What is one well-known example (for example, edited T cells for cancer) and the basic result measured?
+
+@wikipedia
+
+Wikipedia: [TALEN](https://en.wikipedia.org/wiki/Transcription_activator-like_effector_nuclease) &middot; [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy)
+
+=== layout: talking-points
+
+# 16. Advantages and Limitations of CRISPR/Cas9
+
+@summary
+
+Summary: CRISPR/Cas9 uses a guide RNA to bring the Cas9 protein to matching DNA next to a short &#8220;PAM&#8221; sequence, where Cas9 makes a cut. It is fast to retarget but depends on PAM sites and can also cut at similar sequences.
+
+@questions
+
+- What are the core parts (Cas9 protein + guide RNA), and what is a PAM (protospacer-adjacent motif)? Explain how the CRISPR/Cas9 system can be programmed to target specific DNA sequences.
+- What is the protospacer adjacent motif (PAM)? How does PAM restrict the effectiveness of CRISPR/Cas9? Are there any limitations to the kinds of DNA sequences that CRISPR/Cas9 can target? Where does Cas9 cut relative to the PAM, and how do cells fix the cut (quick join that may add/delete letters vs template-guided fix)?
+- CRISPR/Cas9 is often referred to as  &#8220;molecular scissors&#8221;. Why? Can CRISPR/Cas9 edit DNA on its own, or does it just cut? How do delivery choices (Cas9 + guide as a complex; as mRNA; as DNA) change how long Cas9 stays and the chance of unwanted cuts? What are &#8220;nickase&#8221; strategies and when are they useful?
+
+@wikipedia
+
+Wikipedia: [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing) &middot; [Guide RNA](https://en.wikipedia.org/wiki/Guide_RNA) &middot; [Protospacer adjacent motif](https://en.wikipedia.org/wiki/Protospacer_adjacent_motif)
+
+@speaker-notes
+
+Resources: https://www.nobelprize.org/prizes/chemistry/2020/popular-information/
+
+=== layout: talking-points
+
+# 17. Delivery for Genome Editing
+
+@summary
+
+Summary: Genome editors can be brought into cells as a protein + guide RNA complex, as mRNA that makes the protein inside the cell, or by carriers such as lipid nanoparticles or AAV. Delivery choice affects which tissues are reached and how long the editor stays active.
+
+@questions
+
+- What are the main delivery forms: Cas9 protein + guide RNA (often called an RNP complex), mRNA for the editor, or DNA using a viral or non-viral carrier?
+- How does each form differ in how long the editor is present (minutes&#8211;hours vs days&#8211;weeks), and why does that matter?
+- What is local delivery (into one organ) versus systemic delivery (into the bloodstream), and when is each used?
+- What carriers are common (for example, lipid nanoparticles for mRNA; AAV for DNA), and which tissues do they reach well?
+- What simple ways can show that the editor reached the target tissue (marker protein, DNA test at the site)? When is a one-time dose enough, and when might repeated doses be needed?
+
+@wikipedia
+
+Wikipedia: [Gene delivery](https://en.wikipedia.org/wiki/Gene_delivery) &middot; [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Lipid nanoparticle](https://en.wikipedia.org/wiki/Lipid-based_nanoparticle)
+
+=== layout: talking-points
+
+# 18. Clinical Genome Editing: Ex Vivo vs In Vivo
+
+@summary
+
+Summary: Ex vivo editing changes cells outside the body and returns them to the person. In vivo editing delivers the editor directly into the body so cells are changed in place.
+
+@questions
+
+- What are the step-by-step workflows for ex vivo (collect cells &#8594; edit &#8594; test &#8594; return) and in vivo (dose &#8594; cells take up editor &#8594; edit happens)?
+- For ex vivo, which cells are often used (for example, blood stem cells), and what simple tests are done before return (DNA check at the target, basic safety checks)?
+- For in vivo, which organs are common targets (for example, liver), and what tests show success (drop in a disease protein in blood; symptom change)?
+- What pre-treatments can be needed for ex vivo (for example, conditioning before returning blood stem cells), and what is their purpose? How does time to effect differ (ex vivo cells must engraft; in vivo changes start after dosing), and how is each followed? How does cell turnover (how fast cells are replaced) change long-term effect for each route?
+- Name one program for each route and the main measured outcome (for example, exagamglogene autotemcel for sickle cell, crisis rate; NTLA-2001 for transthyretin amyloidosis, TTR protein drop).
+
+@wikipedia
+
+Wikipedia: [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Stem cell transplantation](https://en.wikipedia.org/wiki/Hematopoietic_stem_cell_transplantation) &middot; [Casgevy](https://en.wikipedia.org/wiki/Exagamglogene_autotemcel)
+
+=== layout: talking-points
+
+# 19. Off-Target Effects in Genome Editing
+
+@summary
+
+Summary: Off-target effects are changes made at DNA sites that are similar to, but not the same as, the intended target site. These unwanted changes can happen when an editor (for example, Cas9) also binds and cuts at close matches.
+
+@questions
+
+- What does &#8220;off-target&#8221; mean, and how is it different from the on-target site? How can a short computer-made list of likely off-target sites be created (based on sequence similarity), and how many sites are reasonable to test first?
+- What lab checks can confirm off-target cutting at those sites (targeted PCR + DNA sequencing)? What genome-wide methods can look for unexpected cuts anywhere (for example, GUIDE-seq adds a short tag at breaks; CIRCLE-seq tests purified DNA in a tube)?
+- How do dose and how long the editor stays in cells change the chance of off-target edits? What easy changes can reduce risk (shorter guides, high-specificity enzymes, protein+guide delivery instead of DNA)? What tests can look for large changes at the target (big deletions or joins between chromosomes), and when are these tests important?
+
+@wikipedia
+
+Wikipedia: [Off-target genome editing](https://en.wikipedia.org/wiki/Off-target_genome_editing) &middot; [Kevin M. Esvelt](https://en.wikipedia.org/wiki/Kevin_M._Esvelt) &middot; [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing)
+
+=== layout: talking-points
+
+# 20. CRISPR/Cas9 Implications
+
+@summary
+
+Summary: CRISPR/Cas9 is a programmable DNA-editing tool that can make targeted changes in living cells. Widespread use depends on accuracy, delivery to the right tissue, and clear paths for testing and approval.
+
+@questions
+
+- List three named breakthroughs that used CRISPR in humans or human cells (for example, sickle cell disease, transthyretin amyloidosis). For each, state the target tissue and the measured outcome.
+- What tools besides Cas9 are used for similar goals (for example, Cas12a/Cpf1, Cas13 for RNA, base editors, prime editors)? For each, give one reason it might be chosen.
+- How do off-target edits and large unintended changes affect real patients? Propose a simple test plan to check these before dosing (targeted sequencing list + one genome-wide method). ow is CRISPR brought to the body in current programs (ex vivo blood stem cells vs in vivo liver dosing)? Match each route to one disease and explain why it fits.
+- How do health agencies review CRISPR medicines? Name one agency (e.g., FDA, EMA) and outline two steps from first-in-human trial to approval.
+- What technical issues make germline (zygote/embryo) editing different from somatic editing (mosaicism, heritability, accuracy threshold)? List checks that would be required to show a correct change.
+- Beyond healthcare: name two uses in agriculture or environment (for example, disease-resistant crops, gene-edited livestock, mosquito control). For each, state the exact trait being changed.
+
+@wikipedia
+
+Wikipedia: [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing) &middot; [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Bioethics](https://en.wikipedia.org/wiki/Bioethics)
+
+=== layout: talking-points
+
+# 21. Zygote Cell Gene Editing in Embryos
+
+@summary
+
+Summary: Zygote editing places genome-editing tools into a fertilized egg so that changes may appear in all cells as the embryo grows.
+
+@questions
+
+- What is a zygote, and how is editing material introduced (for example, microinjection of protein+guide or mRNA)?
+- What kinds of unintended changes must be checked (off-target sites; large deletions at the target), and which tests can look for them? How can a small biopsy from an early embryo be tested (PCR + DNA sequencing) to check if the edit is present and correct?
+- What does mosaicism mean, and why can it happen when editing at the one-cell stage? How can using protein+guide, careful timing, or different guides reduce mosaic outcomes?
+- What makes embryo editing different from somatic editing in adults (heritable changes; high bar for accuracy)? How does the choice of target gene (for example, a recessive vs dominant condition) change the test plan? What was the first widely reported human embryo editing study, and what gene did it target?
+
+@wikipedia
+
+Wikipedia: [Human germline engineering](https://en.wikipedia.org/wiki/Human_germline_engineering) &middot; [Microinjection](https://en.wikipedia.org/wiki/Microinjection) &middot; [Embryo genetic testing](https://en.wikipedia.org/wiki/Preimplantation_genetic_diagnosis)
+
+=== layout: talking-points
+
+# 22. Somatic Cell Gene Editing in Adults
+
+@summary
+
+Summary: Somatic editing changes DNA in body tissues that do not pass changes to children. Choice of tissue, delivery route, and follow-up testing determine benefit, safety, and how long the effect lasts.
+
+@questions
+
+- Which adult tissues are practical targets today (for example, liver, eye, blood cells), and what traits make each reachable (access, ability to sample, slow turnover)?
+- How is success measured for each tissue, give one clear test for liver (blood protein), eye (vision test or imaging), and blood cells (lab marker and symptoms)? What delivery choices fit adults (lipid nanoparticles for liver; local injection for eye; ex vivo editing for blood cells), and how does each choice affect how long the editor is present?
+- What routine safety labs or checks are used after dosing (for example, liver tests for body-wide dosing; eye exam for local dosing; blood counts for edited blood cells)? When is re-treatment or redosing realistic, and when is a one-time dose expected to last (consider tissue turnover and immune memory)? How is it shown that offspring are not affected (somatic cells only; no change in sperm or eggs), and what simple documentation supports this?
+- Give one in vivo adult example (liver editing for transthyretin amyloidosis), and state the main result measured in each. How effective is this treatment?
+
+@wikipedia
+
+Wikipedia: [Genome editing](https://en.wikipedia.org/wiki/Genome_editing) &middot; [Cell therapy](https://en.wikipedia.org/wiki/Cell_therapy) &middot; [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy)
+
+=== layout: talking-points
+
+# 23. Genome Editing with Base and Prime Editors
+
+@summary
+
+Summary: Base editors change one DNA letter to another without cutting both DNA strands. Prime editors use a guide plus a "template" to write small edits (letter changes, short insertions or deletions) without making a full double-strand break.
+
+@questions
+
+- What does a base editor do in simple terms (C&#8594;T or A&#8594;G letter changes), and how is this different from standard Cas9 cutting?
+- What does a prime editor do (uses a guide with an extra template to write a small, planned change), and what kinds of changes can it make?
+- What basic tests confirm the exact intended change (PCR + DNA sequencing; no extra letters or deletions nearby)? What limits apply (which letters can be changed by base editors; edit size for prime editors), and how can guide design help stay within those limits? How do delivery choices (protein+guide vs mRNA vs DNA carrier) affect which tissues can be reached and editor size limits?
+- What is one disease example where a single-letter fix could help, and one example where a short planned insertion/deletion fits better?
+
+@wikipedia
+
+Wikipedia: [Base editing](https://en.wikipedia.org/wiki/Genome_editing#Base_editing) &middot; [Prime editing](https://en.wikipedia.org/wiki/Prime_editing) &middot; [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing)
+
+=== layout: talking-points
+
+# 24. Epigenome Editing
+
+@summary
+
+Summary: Epigenome editing changes gene activity without changing DNA letters by bringing "on" or "off" signals to a chosen gene. A common tool is a "dead" Cas protein (dCas) that can be guided to DNA and joined to an activator or repressor.
+
+@questions
+
+- What is dCas9, and how can it be joined to an activator (turns a gene up) or repressor (turns a gene down)?
+- What simple tests show a change in gene activity (RNA level change; protein level change; basic cell behavior change)? How long do these changes tend to last after the tool is removed, and what makes them fade or persist? ow can using more than one guide increase the effect at a gene's control region?
+- How is it shown that the DNA letters did not change (sequence the site before and after)? What are possible uses (turn up a missing protein; turn down a harmful one) where no DNA change is desired?
+- What early study showed stable turning down of a gene using CRISPR without cutting DNA?
+
+@wikipedia
+
+Wikipedia: [Epigenome editing](https://en.wikipedia.org/wiki/Epigenome_editing) &middot; [CRISPR interference](https://en.wikipedia.org/wiki/CRISPR_interference) &middot; [CRISPR activation](https://en.wikipedia.org/wiki/CRISPR_activation)
+
+=== layout: talking-points
+
+# 25. Characteristics of Stem Cells
+
+@summary
+
+Summary: A stem cell can make more copies of itself (self-renewal) and can also become specialized cell types (differentiation). Stem cells vary in potency: from all cell types to a few, or one, related fates.
+
+@questions
+
+- What makes a stem cell a stem cell? State the core features (self-renewal and differentiation potential).
+- What is the difference between totipotent, pluripotent, multipotent, oligopotent, and unipotent? give one example for each category.
+- Where are well-known adult stem cells found (bone marrow, intestine, skin), and what main cell types do they produce? How can pluripotent cells be made without embryos (iPSCs)? List the simple reprogramming idea (turn on &#8220;early&#8221; genes) and one basic check that it worked.
+- How do stem cells self-renew? Contrast symmetric versus asymmetric division with a quick sketch/description. What simple lab tests show stem cell behavior (colony growth over passages; marker proteins; making a chosen mature cell type in culture)?
+- What is a stem cell niche, and what signals help keep stem cells in that state (examples: Wnt, Notch, BMP, state the effect in one short phrase each)? What is quiescence (a resting state), and why can this protect some stem cells in tissues?
+
+@wikipedia
+
+Wikipedia: [Stem cell](https://en.wikipedia.org/wiki/Stem_cell) &middot; [Embryonic stem cell](https://en.wikipedia.org/wiki/Embryonic_stem_cell) &middot; [Adult stem cell](https://en.wikipedia.org/wiki/Adult_stem_cell)
+
+=== layout: talking-points
+
+# 26. Genomic Stability in iPSCs
+
+@summary
+
+Summary: Induced pluripotent stem cells (iPSCs) are adult cells &#8220;reset&#8221; to a stem-like state. Genomic stability asks whether their chromosomes and DNA stay normal during reprogramming and growth in culture.
+
+@questions
+
+- What is an iPSC, and how is it different from an embryonic stem cell? Why does genomic stability matter for iPSCs that may be used in therapy?
+- What is a karyotype and what common problems can it reveal?
+- What are copy-number changes, and how can microarrays or sequencing detect extra or missing DNA segments? How can small DNA changes (point mutations) be checked, and when do they tend to appear (donor age, long time in culture)?
+- What simple culture practices lower risk (limit passage number; avoid stress; bank early clones)? Give one example of a DNA change that can give cells a growth advantage in culture and why that is a warning sign.
+
+@wikipedia
+
+Wikipedia: [iPSC](https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell) &middot; [Genomic instability](https://en.wikipedia.org/wiki/Genome_instability) &middot; [Copy-number variation](https://en.wikipedia.org/wiki/Copy_number_variation)
+
+=== layout: talking-points
+
+# 27. iPSC-Derived Cell Therapies
+
+@summary
+
+Summary: iPSC-derived cell therapies are treatments made by turning iPSCs into a chosen cell type (for example, retinal cells or heart cells) and placing them where function is lost. The aim is to replace or support damaged tissue.
+
+@questions
+
+- Pick one disease area (eye, heart, Parkinson&#8217;s). Which cell type is the goal, and why that choice?
+- What are the basic steps: make iPSCs &#8594; guide them to the target cell type &#8594; check identity and function &#8594; deliver to the body?
+- How is identity of the final cells confirmed in simple terms (shape, marker proteins, basic function test)?
+- How is safety checked before use (test for leftover undifferentiated cells; test growth behavior in animals)?
+- What is the difference between autologous (patient-derived) and allogeneic (donor-derived) products, and how does this affect matching (HLA)? What is a clear success measure for one example therapy (for the eye: vision score or imaging; for heart: pumping function)?
+- Name one early human study or program using iPSC-derived cells and what was measured.
+
+@wikipedia
+
+Wikipedia: [iPSC](https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell) &middot; [Stem-cell therapy](https://en.wikipedia.org/wiki/Stem-cell_therapy) &middot; [Retinal pigment epithelium](https://en.wikipedia.org/wiki/Retinal_pigment_epithelium)
+
+=== layout: talking-points
+
+# 28. Stem Cell-Derived Immune Cells
+
+@summary
+
+Summary: Stem cell&#8211;derived immune cells are immune cells (such as natural killer cells, macrophages, or T cells) made from pluripotent stem cells for use in therapy. These cells can be designed to attack cancers or modulate inflammation.
+
+@questions
+
+- Which immune cell types are commonly made from stem cells (for example, NK cells, macrophages, T cells) and what does each do in the body?
+- What are the basic steps to make these cells: guide stem cells to the chosen immune cell type &#8594; expand &#8594; test function? What simple function tests show activity (for NK/T cells: killing of target cells in a dish; for macrophages: uptake of particles)?
+- What is a CAR (chimeric antigen receptor) in plain words, and how can adding a CAR change targeting?
+- What are the main safety concerns to watch (over-activation, fever-like reactions), and how are they monitored? How long do these cells usually last in the body, and when might repeat dosing be needed?
+- Give one early program using stem cell&#8211;derived immune cells and what main result was measured.
+
+@wikipedia
+
+Wikipedia: [Natural killer cell](https://en.wikipedia.org/wiki/Natural_killer_cell) &middot; [CAR T cell](https://en.wikipedia.org/wiki/CAR_T_cell) &middot; [Stem-cell therapy](https://en.wikipedia.org/wiki/Stem-cell_therapy)
+
+=== layout: talking-points
+
+# 29. Animal Cloning
+
+@summary
+
+Summary: Animal cloning creates a new animal with the same nuclear DNA as a donor by moving a donor cell&#8217;s nucleus into an egg cell that has had its own nucleus removed. This method is called somatic cell nuclear transfer (SCNT).
+
+@questions
+
+- How does animal cloning work? How does somatic cell nuclear transfer in cloning work? What are the step-by-step stages of SCNT (take donor cell &#8594; remove egg nucleus &#8594; insert donor nucleus &#8594; start embryo growth &#8594; implant into surrogate)?
+- Who was Dolly the sheep and why was she significant? What are the technical challenges in cloning animals? How efficient is cloning (about how many embryos per live birth), and what are typical hurdles? What is the role of the surrogate mother, and what steps support a healthy pregnancy?
+- What are the ethical problems that occur with cloned animals? True or False: Cloned animals live shorter lives than normal animals. What are imprinting problems in simple terms, and why can they cause developmental issues in clones?
+- Which animals have been cloned, and what are common uses (breeding of valuable animals, research models, conservation)? Are there any commercial applications for animal cloning?
+
+@wikipedia
+
+Wikipedia: [Cloning](https://en.wikipedia.org/wiki/Cloning#Artificial_cloning_of_organisms) &middot; [Somatic cell nuclear transfer](https://en.wikipedia.org/wiki/Somatic_cell_nuclear_transfer) &middot; [Dolly (sheep)](https://en.wikipedia.org/wiki/Dolly_(sheep))
+
+=== layout: talking-points
+
+# 30. Tumor Microenvironment and Immune Evasion
+
+@summary
+
+Summary: The tumor microenvironment (TME) is the &#8220;neighborhood&#8221; around cancer cells that shapes growth and response to therapy. Tumors can block or mislead immune cells to avoid being destroyed.
+
+@questions
+
+- What parts make up the TME (cancer cells, blood vessels, support cells like fibroblasts, immune cells, and matrix), and how can each influence growth? How do low oxygen and acidic conditions arise inside tumors, and how might these conditions reduce drug or immune activity?
+- What simple ways do tumors avoid immune attack (lowering antigen display, showing &#8220;don&#8217;t attack&#8221; signals like PD-L1, recruiting suppressor immune cells)?
+- What does &#8220;hot&#8221; (many T cells) vs &#8220;cold&#8221; (few T cells) tumor mean, and how could this change treatment choice? How can treatments change the TME to help immunity (normalize vessels, increase T-cell entry, block PD-1/PD-L1 signals)?
+- Name one tissue test from the TME (for example, PD-L1 staining or counting CD8 T cells) that can guide immunotherapy decisions. Identify one landmark trial showing that blocking PD-1/CTLA-4 improves survival and name the cancer type.
+
+@wikipedia
+
+Wikipedia: [Tumor microenvironment](https://en.wikipedia.org/wiki/Tumor_microenvironment) &middot; [Cancer immunotherapy](https://en.wikipedia.org/wiki/Cancer_immunotherapy) &middot; [PD-1](https://en.wikipedia.org/wiki/Programmed_cell_death_protein_1)
+
+=== layout: talking-points
+
+# 31. CAR-T and CAR-NK Cell Therapies
+
+@summary
+
+Summary: CAR-T and CAR-NK therapies use immune cells that are given a new receptor (CAR) to recognize a chosen marker on cancer cells. CAR-T is established in blood cancers; CAR-NK aims for similar targeting with different safety and persistence features.
+
+@questions
+
+- What is a CAR (an engineered &#8220;sensor&#8221; and &#8220;activator&#8221; on the cell surface), and how does it trigger a kill signal? What are the main steps to make a CAR-T therapy (collect T cells &#8594; add CAR gene &#8594; grow cells &#8594; test &#8594; infuse)?
+- How does CAR-NK differ from CAR-T (source of cells, lower graft-versus-host risk, shorter persistence)? Name two common targets and matched diseases (for example, CD19 for B-cell leukemias/lymphomas; BCMA for myeloma).
+- What is a simple success measure after infusion (tumor marker drop, bone marrow clearance, complete remission)? What are the two key side effects&#8212;describe in simple terms (cytokine release syndrome as fever/low blood pressure; neurotoxicity as confusion/seizures)&#8212;and list basic management ideas. What hurdles limit solid-tumor use (finding a good target, getting cells into the tumor, suppressive microenvironment)?
+
+@wikipedia
+
+Wikipedia: [CAR T cell](https://en.wikipedia.org/wiki/CAR_T_cell) &middot; [Natural killer cell](https://en.wikipedia.org/wiki/Natural_killer_cell) &middot; [Cytokine release syndrome](https://en.wikipedia.org/wiki/Cytokine_release_syndrome)
+
+=== layout: talking-points
+
+# 32. Liquid Biopsy and Minimal Residual Disease
+
+@summary
+
+Summary: Liquid biopsy analyzes blood for tumor material&#8212;circulating tumor DNA (ctDNA) or tumor cells&#8212;to guide treatment without a tissue biopsy. Minimal residual disease (MRD) testing looks for very small amounts of cancer left after treatment.
+
+@questions
+
+- What samples are used in liquid biopsy (plasma ctDNA, circulating tumor cells), and how are they collected? What tests read ctDNA, and what does a positive result mean? What blood volume and timing improve detection for a slow-growing tumor?
+- What is Minimal residual disease (MRD)? and where is it commonly used? How can liquid biopsy guide therapy choice (detecting a drug-targetable mutation) or show early relapse (rising ctDNA)?
+- What limits sensitivity (very low DNA levels, sampling time, assay depth), and how can a test be made more sensitive? What is clonal hematopoiesis and how can it cause false positives?
+- Compare strengths of ctDNA vs circulating tumor cells.
+- Name one FDA-cleared liquid biopsy and what it detects.
+
+@wikipedia
+
+Wikipedia: [Liquid biopsy](https://en.wikipedia.org/wiki/Liquid_biopsy) &middot; [Circulating tumor DNA](https://en.wikipedia.org/wiki/Circulating_tumor_DNA) &middot; [Circulating tumor cell](https://en.wikipedia.org/wiki/Circulating_tumor_cell)
+
+=== layout: talking-points
+
+# 33. Gene Therapy in Cancer
+
+@summary
+
+Summary: Cancer gene therapy delivers genetic material to tumors or immune cells to attack cancer. Approaches include oncolytic viruses, &#8220;suicide&#8221; genes, cytokine genes, and p53-like repair signals.
+
+@questions
+
+- Are there any gene therapy approaches for cancer? How does cancer gene therapy differ from gene therapy for inherited disorders, such as CF?
+- How do oncolytic viruses function in gene therapy? What are the biomarkers used to identify cancerous cells vs. normal cells?
+- What is the mechanism of suicide gene therapy? and how is success measured? What targeting ideas are used (tumor-specific promoters, local injection, antigens on tumor cells)? Where has p53 gene therapy been used (note: approved in China as Gendicine, not in the US/EU), and what is the biological idea? What delivery choices are common (local intratumoral injection, regional delivery) and when is each preferred?
+- What trials or treatments have shown promising results? Are there any FDA-approved gene therapy treatments for cancer?
+
+@wikipedia
+
+Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy#Cancer) &middot; [Oncolytic virus](https://en.wikipedia.org/wiki/Oncolytic_virus) &middot; [Talimogene laherparepvec](https://en.wikipedia.org/wiki/Talimogene_laherparepvec)
+
+=== layout: talking-points
+
+# 34. Mutagenicity vs. Carcinogenicity
+
+@summary
+
+Summary: A mutagen causes changes in DNA; a carcinogen increases cancer risk. Most carcinogens are mutagens, but others promote cancer by altering control signals without directly changing DNA letters.
+
+@questions
+
+- Define mutagen and carcinogen. How does the Ames test determine if chemicals are mutagenic? What are the limitations of Ames tests in predicting mutagenicity? What are the molecular mechanisms for a substance to induce mutations?
+- Ethidium Bromide is a strong mutagen in the Ames test, but showed little to no carcinogenic effects in mice. Why? Are there any common substances previously thought to be safe but are now considered mutagenic?
+- How do substances promote cancer without being mutagenic? Like Hormones. Give two examples of non-mutagenic carcinogens. How can an agent promote cancer without causing mutations?
+
+@wikipedia
+
+Wikipedia: [Mutagen](https://en.wikipedia.org/wiki/Mutagen) &middot; [Carcinogen](https://en.wikipedia.org/wiki/Carcinogen) &middot; [Ames test](https://en.wikipedia.org/wiki/Ames_test)
+
+=== layout: talking-points
+
+# 35. Oncogenes
+
+@summary
+
+Summary: An oncogene is a gene that, when altered or overactive, can drive cancer growth. Oncogenes often push cell division &#8220;on,&#8221; while tumor-suppressor genes (like p53) act as brakes.
+
+@questions
+
+- How are oncogenes identified? Which experiments led to the identification of oncogenes?
+- Name three classic oncogenes and the way each drives growth: RAS, MYC, and BCR-ABL.
+- How can oncogenes be targeted for treatment? What are the screening techniques available to identify oncogenes in cancer patients? Are there databases or resources that catalog known oncogenes?
+- How do oncogenes differ from tumor-suppressor genes, such as p53 and BRCA2? How do oncogenes interact with tumor suppressor genes? What resources list tumor variants and drug links (for example, COSMIC, OncoKB)?
+- What role does biotechnology play with inherited susceptibility to cancer?
+- How can we treat them? What role can biotech play with inherited susceptibility to cancer?
+
+@wikipedia
+
+Wikipedia: [Oncogene](https://en.wikipedia.org/wiki/Oncogene) &middot; [Tumor suppressor gene](https://en.wikipedia.org/wiki/Tumor_suppressor_gene) &middot; [COSMIC cancer database](https://en.wikipedia.org/wiki/COSMIC_cancer_database)
+
+=== layout: talking-points
+
+# 36. Oncogenic vs. Oncolytic Viruses
+
+@summary
+
+Summary: Oncogenic (cancer-causing) viruses can start or support cancers. Oncolytic (cancer-killing) viruses are designed or selected to infect and break cancer cells and can also alert the immune system.
+
+@questions
+
+- What is the difference between oncogenic and oncolytic viruses? How do oncogenic and oncolytic compare the to lytic and lysogenic bacteriophage replication cycles?
+- How do oncogenic viruses contribute to cancer? Provide some examples of oncogenic viruses? Are there any vaccines available that can prevent infection by oncogenic viruses?
+- Find one documented case (e.g., measles or varicella/chickenpox) where infection was followed by temporary tumor regression. Summarize the cancer type, the infection, the regression, and what happened later. What observations from these cases led to the idea of using oncolytic viruses as therapy rather than cause?
+- How do oncolytic viruses selectively kill cancer cells? Are there any safety concerns when using oncolytic viruses? What are the methods to enhance oncolytic virus specificity? How are oncolytic viruses administered to patients?
+
+@wikipedia
+
+Wikipedia: [Oncolytic virus](https://en.wikipedia.org/wiki/Oncolytic_virus) &middot; [Oncovirus](https://en.wikipedia.org/wiki/Oncovirus) &middot; [Spontaneous remission](https://en.wikipedia.org/wiki/Spontaneous_remission)
+
+=== layout: talking-points
+
+# 37. Oncolytic Virus Combinations
+
+@summary
+
+Summary: Oncolytic viruses can burst cancer cells and release tumor material that helps immune cells recognize the cancer. Combining these viruses with immune drugs (like PD-1/PD-L1 blockers) or local treatments (radiation) can boost effects.
+
+@questions
+
+- Give one reason oncolytic viruses and checkpoint inhibitors may work better together (more tumor pieces shown to T cells + removal of &#8220;stop&#8221; signals).
+- Name one combination example and the main patient outcome that is tracked. What timing and route choices matter (virus injected into the tumor before/after drug; repeat dosing)?
+- What genes are often added to the virus (for example, GM-CSF) and what is the simple purpose? What risks can increase when therapies are combined (fever, inflammation, organ toxicity), and what basic monitoring is used? What tissue or blood markers could predict benefit (T-cell presence in tumor, PD-L1 staining, drop in tumor markers)?
+- Where might combinations be less effective (very &#8220;cold&#8221; tumors with poor immune access), and what could be added to help?
+
+@wikipedia
+
+Wikipedia: [Oncolytic virus](https://en.wikipedia.org/wiki/Oncolytic_virus) &middot; [Cancer immunotherapy](https://en.wikipedia.org/wiki/Cancer_immunotherapy#Immune_checkpoint_blockade) &middot; [Talimogene laherparepvec](https://en.wikipedia.org/wiki/Talimogene_laherparepvec)

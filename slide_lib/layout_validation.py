@@ -1,5 +1,8 @@
 """Presentation-source semantic validation for native slide layouts."""
 
+# Standard Library
+import urllib.parse
+
 # Local Modules
 import slide_lib.native_model
 import slide_lib.math_render
@@ -35,6 +38,49 @@ def inline_text(inlines: tuple[slide_lib.native_model.Inline, ...]) -> str:
 		else:
 			parts.append(inline_text(inline.children))
 	return "".join(parts).strip()
+
+
+#============================================
+def links(inlines: tuple[slide_lib.native_model.Inline, ...]) -> tuple[str, ...]:
+	"""Return authored hyperlink targets, including links inside styled spans."""
+	result: list[str] = []
+	for inline in inlines:
+		if isinstance(inline, slide_lib.native_model.Link):
+			result.append(inline.url)
+			result.extend(links(inline.children))
+		elif hasattr(inline, "children"):
+			result.extend(links(inline.children))
+	return tuple(result)
+
+
+#============================================
+def validate_talking_points(source: slide_lib.native_model.Slide) -> None:
+	"""Keep each student-facing talking-point setup slide complete and readable."""
+	headings, items, images, tables = body_parts(source.blocks)
+	if len(headings) != 1 or headings[0].level != 1 or not inline_text(headings[0].inlines) or \
+			items or images or tables:
+		raise source_error(source, "talking-points slides require one level-one topic title")
+	summary = next(cell for cell in source.cells if cell.name == "summary")
+	if len(summary.blocks) != 1 or not isinstance(summary.blocks[0], slide_lib.native_model.Paragraph) or \
+			not inline_text(summary.blocks[0].inlines):
+		raise source_error(summary.location, "talking-points summary requires one visible paragraph")
+	questions = next(cell for cell in source.cells if cell.name == "questions")
+	if len(questions.blocks) != 1 or not isinstance(questions.blocks[0], slide_lib.native_model.ListBlock) or \
+			questions.blocks[0].ordered or not questions.blocks[0].items:
+		raise source_error(questions.location, "talking-points questions require one nonempty bullet list")
+	wikipedia = next(cell for cell in source.cells if cell.name == "wikipedia")
+	if len(wikipedia.blocks) != 1 or not isinstance(wikipedia.blocks[0], slide_lib.native_model.Paragraph) or \
+			not inline_text(wikipedia.blocks[0].inlines):
+		raise source_error(wikipedia.location, "talking-points wikipedia requires one paragraph")
+	urls = links(wikipedia.blocks[0].inlines)
+	if len(urls) != 3 or len(set(urls)) != 3:
+		raise source_error(wikipedia.location, "talking-points wikipedia requires three distinct Wikipedia links")
+	for url in urls:
+		parsed = urllib.parse.urlsplit(url)
+		if parsed.scheme != "https" or parsed.netloc != "en.wikipedia.org" or \
+				not parsed.path.startswith("/wiki/") or parsed.path == "/wiki/" or parsed.query:
+			raise source_error(wikipedia.location,
+				"talking-points wikipedia links must be English Wikipedia article URLs")
 
 
 #============================================
@@ -380,6 +426,9 @@ def validate_layout_source(source: slide_lib.native_model.Slide, spec: object) -
 		if len(source.blocks) != 1 or len(headings) != 1 or headings[0].level != 1 or \
 				not inline_text(headings[0].inlines):
 			raise source_error(source, "question-ask slides require one visible level-one question heading")
+		return
+	if spec.name == "talking-points":
+		validate_talking_points(source)
 		return
 	if spec.name == "prompt":
 		prompt = next(cell for cell in cells if cell.name == "prompt")

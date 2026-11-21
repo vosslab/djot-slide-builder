@@ -11,9 +11,12 @@ for source inventory, file organization, and build commands.
 - Use the current instructor-assigned source for topic numbers, names, order, and wording. Cross-check
   the authored PPTX or ODP against its PDF and text export where available. Use the authored source
   to resolve reading order, emphasis, and extraction errors.
-- Start each topic with a numbered `subsection`, then one `bookend` setup slide with the complete
-  prompt in `@body`. Use the Key Takeaways frame and a title such as `15. Questions`. Begin the
-  teaching slides immediately afterward. See [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md).
+- Start each topic with a numbered `subsection`, then use the same numbered topic name on one
+  `talking-points` slide, such as `15. Cloning Animals`. Put the complete prompt in `@questions`
+  and begin the teaching slides immediately afterward. See [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md).
+- Use `@summary` for a short plain-English paragraph beginning with `Summary:`. In `@wikipedia`,
+  provide three distinct English Wikipedia articles that help students prepare their slide. Use
+  short, clickable article labels and verify the destinations before sharing the deck.
 - Copy the assigned wording verbatim, including introductory framing, examples, named cases,
   caveats, and every subquestion. Keep their order and meaningful emphasis. Use smaller type on
   this one slide when necessary, with visible margins and every word on the page. Give explanations

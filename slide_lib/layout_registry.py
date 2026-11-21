@@ -151,6 +151,8 @@ LAYOUT_CONTRACTS = {
 			(LibreOfficePlaceholder.OUTLINE, "bottom-right"))),
 	"multiple-choice": _contract("multiple-choice", ("question", "answer")),
 	"prompt": _contract("prompt", ("prompt", "examples"), title=True),
+	"talking-points": _contract("talking-points", ("summary", "questions", "wikipedia"),
+		title=True),
 	"movie-panel": _contract("movie-panel", ("body", "poster"), title=True),
 	"image-comparison": _contract("image-comparison",
 		("top-left", "top-right", "bottom-left", "bottom-right"), title=True),

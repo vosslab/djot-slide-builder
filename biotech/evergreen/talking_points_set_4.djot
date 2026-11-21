@@ -1,0 +1,768 @@
+{% Talking Points Set 4. Prompt source: biotech/LECT06/old/Fall_2026_Talking_Points_Set_4-Environmental_and_Synthetic.pptx %}
+
+color-theme: biotechnology
+
+=== layout: talking-points
+
+# 1. Metagenomics and Gene Mining
+
+@summary
+
+Summary: Metagenomics finds genes and organisms by sequencing DNA directly from a mixed community.
+
+@questions
+
+- Metagenomics involves studying genetic material from environmental samples to identify novel genes and understand microbial diversity beyond what is possible with traditional culturing techniques.
+- What is the difference between metagenomics and regular genomics? How are novel genes identified using metagenomics? What are metagenome-assembled genomes (MAGs), and how are they constructed?
+- What have been some significant outcomes from metagenomics? Has metagenomics been effective at characterizing the human gut microbiome?
+- Explain the NIH Gene project and its relevance to metagenomics.
+
+@wikipedia
+
+Wikipedia: [Metagenomics](https://en.wikipedia.org/wiki/Metagenomics) &middot; [Microbiome](https://en.wikipedia.org/wiki/Microbiome) &middot; [Human microbiome](https://en.wikipedia.org/wiki/Human_microbiome)
+
+@speaker-notes
+
+https://www.genome.gov/news/news-release/nih-initiative-to-systematically-investigate-and-establish-function-of-every-human-gene
+
+=== layout: talking-points
+
+# 2. Microbial Community Profiling
+
+@summary
+
+Summary: Microbial community profiling uses sequence markers to describe which microbes are present and how communities differ.
+
+@questions
+
+- Microbial community profiling uses 16S rDNA sequencing to identify and compare bacterial and archaeal taxa in environmental or clinical samples, relying on reference databases to classify sequences and build community profiles without requiring culture.
+- What is the principle of 16S rDNA sequencing, and why is the 16S rRNA gene chosen for microbial community profiling? How do variable and conserved regions of the 16S rRNA gene allow both universal amplification and taxonomic discrimination?
+- What are the major reference databases used for 16S rDNA classification (e.g., SILVA, RDP, Greengenes, EzBioCloud), and how do they differ?
+- What are the limitations of 16S rDNA profiling compared to whole metagenome sequencing (e.g., resolution to species/strain level, functional prediction)?
+- How do researchers use alpha diversity and beta diversity metrics to interpret microbial community structure from 16S data?
+- How has 16S rDNA profiling been applied to study the human gut microbiome?
+
+
+
+@wikipedia
+
+Wikipedia: [Microbiome](https://en.wikipedia.org/wiki/Microbiome) &middot; [16S ribosomal RNA](https://en.wikipedia.org/wiki/16S_ribosomal_RNA) &middot; [Microbial ecology](https://en.wikipedia.org/wiki/Microbial_ecology)
+
+=== layout: talking-points
+
+# 3. Microbial Culture Enrichment Techniques
+
+@summary
+
+Summary: Culture enrichment changes growth conditions to favor microbes with a selected activity or trait.
+
+@questions
+
+- Culture enrichment is a set of laboratory methods designed to selectively grow specific microbial communities, enhancing the detection and study of target microorganisms in environmental samples.
+- Explain each of the four types of culture enrichment:
+- Stable Isotope Probing (SIP)
+- Bromodeoxyuridine (BrdU) Labeling
+- Small Subunit rRNA (SSU rRNA) Analysis
+- Suppressive Subtractive Hybridization (SSH)
+- These four approaches let researchers enrich for microbes by function (SIP, BrdU), by activity (SSU rRNA), or by unique genes (SSH). What are the advantages and disadvantages of each?
+- How might these enrichment methods alter the microbial communities they target (e.g., bias toward fast growers)?
+- What newer or emerging methods (e.g., metagenomics-guided enrichment, single-cell genomics, high-throughput microfluidics) improve on traditional enrichment approaches?
+
+
+
+@wikipedia
+
+Wikipedia: [Enrichment culture](https://en.wikipedia.org/wiki/Enrichment_culture) &middot; [Microbial culture](https://en.wikipedia.org/wiki/Microbiological_culture) &middot; [Stable isotope probing](https://en.wikipedia.org/wiki/Stable-isotope_probing)
+
+=== layout: talking-points
+
+# 4. Hydrocarbon Bioremediation (Oil Spills)
+
+@summary
+
+Summary: Hydrocarbon bioremediation uses organisms and enzymes that transform oil and related pollutants.
+
+@questions
+
+- Hydrocarbon bioremediation uses specialized microbes to break down petroleum and oil compounds, providing a biological cleanup strategy for oil spills and fuel contamination.
+- The Exxon Valdez oil spill in Alaska is one of the largest marine spills in U.S. history.  How was it treated with nutrient-stimulated native microbes? Which species (e.g., Rhodococcus, Pseudomonas) were most important, and what enzymes did they use to degrade hydrocarbons?
+- During the Deepwater Horizon spill (Gulf of Mexico, 2010), what role did naturally occurring hydrocarbon-degrading microbes play in breaking down crude oil plumes?
+- In coastal marshes, how do biosurfactant-producing microbes enhance the degradation of spilled oil compared to non-surfactant strains? What are the limits of microbial activity in cold or nutrient-poor waters during oil spill cleanup? How does nutrient supplementation (e.g., nitrogen, phosphorus) alter microbial degradation rates in large-scale marine oil spills?
+- What are the risks of incomplete breakdown of hydrocarbons, and what toxic intermediates may persist? What molecular techniques are used to monitor microbial community changes during hydrocarbon bioremediation at spill sites?
+
+
+
+@wikipedia
+
+Wikipedia: [Bioremediation](https://en.wikipedia.org/wiki/Bioremediation) &middot; [Oil spill](https://en.wikipedia.org/wiki/Oil_spill) &middot; [Hydrocarbon](https://en.wikipedia.org/wiki/Hydrocarbon)
+
+=== layout: talking-points
+
+# 5. Chemical Spill Bioremediation
+
+@summary
+
+Summary: Chemical-spill bioremediation uses biological processes to reduce the concentration or hazard of contaminants.
+
+@questions
+
+- Chemical spill bioremediation addresses synthetic industrial contaminants, such as chlorinated solvents, by using microbes that can transform or detoxify these persistent pollutants at contaminated sites.
+- At the Savannah River Site (South Carolina), trichloroethylene (TCE) contamination is widespread. How do microbes such as Dehalococcoides use reductive dehalogenase enzymes to dechlorinate TCE into less toxic compounds?
+- The Hudson River (New York) remains contaminated with PCBs. Which microbial pathways (anaerobic reductive dechlorination vs. aerobic degradation) are being studied for PCB breakdown, and which organisms carry them out?
+- The Love Canal (New York) site involved dioxins and chlorinated organics. What biological strategies have been tested there, and which microbes or enzymes show potential for degrading these complex mixtures?
+- What are the risks of incomplete degradation at these sites, and what toxic intermediates may persist? How are microbial consortia being designed or applied to tackle mixed chemical waste at Superfund sites? What molecular monitoring tools (e.g., qPCR, metagenomics) are used to track microbial activity during chemical spill remediation?
+
+
+
+@wikipedia
+
+Wikipedia: [Bioremediation](https://en.wikipedia.org/wiki/Bioremediation) &middot; [Environmental remediation](https://en.wikipedia.org/wiki/Environmental_remediation) &middot; [Pollution](https://en.wikipedia.org/wiki/Pollution)
+
+=== layout: talking-points
+
+# 6. Pesticides and Herbicides Bioremediation
+
+@summary
+
+Summary: Some microbes can transform pesticides and herbicides, which can affect how long these compounds remain in soil and water.
+
+@questions
+
+- Pesticide and herbicide bioremediation uses microbes to degrade persistent agricultural chemicals such as atrazine, organophosphates, and endosulfan, providing biological solutions to contamination events that have caused serious human and ecological health impacts.
+- The Bhopal disaster (India, 1984) released methyl isocyanate (MIC), a pesticide intermediate. Which microbial or enzymatic pathways are known to degrade carbamate pesticides related to MIC, and how effective are they in soil and water?
+- Atrazine has contaminated groundwater across the U.S. Midwest. How do Pseudomonas species use the atz gene cluster (atzA&#8211;atzF) to metabolize atrazine, and what intermediates are produced?
+- In Kerala, India, decades of aerial spraying of the pesticide endosulfan caused widespread neurological and reproductive health problems. What microbial enzymes or pathways can degrade endosulfan, and how successful are they under field conditions?
+- How do soil conditions (pH, oxygen availability, organic matter) influence microbial degradation rates of pesticides and herbicides? How are engineered microbes or consortia being tested to improve pesticide and herbicide bioremediation efficiency?
+
+
+
+@wikipedia
+
+Wikipedia: [Pesticide](https://en.wikipedia.org/wiki/Pesticide) &middot; [Herbicide](https://en.wikipedia.org/wiki/Herbicide) &middot; [Biodegradation](https://en.wikipedia.org/wiki/Biodegradation)
+
+=== layout: talking-points
+
+# 7. Nuclear Waste Bioremediation
+
+@summary
+
+Summary: Microbes can change the chemical form and mobility of radioactive contaminants, supporting cleanup strategies.
+
+@questions
+
+- Nuclear waste and nuclear spill bioremediation explores how microbes and plants can immobilize or transform radioactive isotopes such as uranium, cesium, strontium, or plutonium, reducing their mobility and environmental risk.
+- At Oak Ridge National Laboratory (Tennessee), uranium-contaminated groundwater has been treated with microbial bioremediation. How do Geobacter and Shewanella reduce soluble U(VI) to insoluble U(IV), and what metabolic pathways are involved?
+- At the Hanford Site (Washington), one of the largest U.S. nuclear waste cleanups, what role do microbial communities play in stabilizing radionuclides alongside chemical remediation efforts?
+- The Chernobyl Exclusion Zone (Ukraine) revealed fungi and microbes capable of surviving high radiation levels. How do melanin-containing fungi and extremophilic bacteria adapt to radiation, and can these traits be applied to remediation?
+- After the Fukushima Daiichi accident (Japan), what microbial and phytoremediation strategies have been explored for removing cesium and strontium from soils?
+- In uranium mine tailings sites, what processes (biosorption, bioaccumulation, redox reactions) are most effective in reducing the mobility of radionuclides? What biological limitations prevent microbes from fully remediating radioactive materials, and how do these challenges differ from heavy metal remediation? How are synthetic biology approaches being tested to engineer microbes with improved radionuclide resistance and remediation capabilities?
+
+
+
+@wikipedia
+
+Wikipedia: [Radioactive waste](https://en.wikipedia.org/wiki/Radioactive_waste) &middot; [Bioremediation](https://en.wikipedia.org/wiki/Bioremediation) &middot; [Uranium](https://en.wikipedia.org/wiki/Uranium)
+
+=== layout: talking-points
+
+# 8. Heavy Metal Bioremediation
+
+@summary
+
+Summary: Bioremediation can use microbial chemistry to immobilize, remove, or change heavy-metal contaminants.
+
+@questions
+
+- Microbial bioremediation of heavy metals involves organisms that bind, transform, or immobilize toxic metals such as mercury, arsenic, and cadmium, reducing their bioavailability and toxicity.
+- At the Berkeley Pit (Montana), acidic mine drainage contains high levels of arsenic and copper. How do acidophilic microbes contribute to metal transformation or tolerance in this environment?
+- In the Clark Fork River (Montana), historic copper mining led to widespread contamination. What microbial strategies are being tested to stabilize heavy metals in river sediments?
+- The Hinkley, California groundwater contamination, made famous by the film Erin Brockovich, involved hexavalent chromium (Cr(VI)) pollution from PG&amp;E. How do microbes mediate the reduction of toxic Cr(VI) to the less soluble and less toxic Cr(III), and what enzymes are involved in this process?
+- How does Ralstonia metallidurans tolerate high metal concentrations, and what role do efflux pumps and metallothioneins play in resistance?
+- What are the major pathways microbes use to immobilize mercury, and how effective are these under field conditions? How does biosorption differ from bioaccumulation, and which process dominates at heavy metal-contaminated sites? What are the biological limits of microbial remediation when metals are present at very high concentrations or mixed with organic toxins?
+
+
+
+@wikipedia
+
+Wikipedia: [Heavy metal (chemistry)](https://en.wikipedia.org/wiki/Heavy_metals) &middot; [Bioremediation](https://en.wikipedia.org/wiki/Bioremediation) &middot; [Bioleaching](https://en.wikipedia.org/wiki/Biomining)
+
+=== layout: talking-points
+
+# 9. Forever Chemicals (PFAS) Bioremediation
+
+@summary
+
+Summary: PFAS are persistent industrial chemicals, so removal and destruction approaches remain technically difficult.
+
+@questions
+
+- Per- and polyfluoroalkyl substances (PFAS), often called &#8220;forever chemicals,&#8221; are highly persistent industrial contaminants used in products like Teflon and firefighting foams; because of their strong carbon&#8211;fluorine bonds, they resist natural degradation, making biological cleanup an ongoing research challenge.
+- The film Dark Waters highlighted PFAS contamination in Parkersburg, West Virginia from DuPont&#8217;s Teflon production. What makes PFAS resistant to microbial degradation compared to hydrocarbons or chlorinated solvents?
+- The East Metro Twin Cities (Minnesota) has widespread PFAS contamination from 3M disposal practices. What microbial or engineered methods are being explored there (or in similar contexts) to degrade or sequester PFAS, and what challenges do local soil and hydrology pose?
+- At U.S. military bases where firefighting foams have contaminated groundwater, which microbes or enzymes have shown potential to defluorinate PFAS under laboratory conditions? How are researchers using engineered enzymes (e.g., oxygenases, reductive dehalogenases) to attempt PFAS breakdown? What strategies are being tested for PFAS removal from groundwater and drinking water, and how might microbes contribute to long-term treatment? How do regulatory agencies (EPA, DoD) view the potential for bioremediation in tackling PFAS contamination compared to physical or chemical methods?
+
+
+
+@wikipedia
+
+Wikipedia: [PFAS](https://en.wikipedia.org/wiki/PFAS) &middot; [Water pollution](https://en.wikipedia.org/wiki/Water_pollution) &middot; [Environmental remediation](https://en.wikipedia.org/wiki/Environmental_remediation)
+
+=== layout: talking-points
+
+# 10. Fuel Cells: Chemical and Microbial
+
+@summary
+
+Summary: Fuel cells convert chemical energy to electricity, and microbial fuel cells use microbial metabolism as part of that process.
+
+@questions
+
+- Fuel cells, including microbial fuel cells (MFCs), convert chemical energy into electricity, with MFCs harnessing the metabolic activities of microbes to generate power from organic substrates.
+- What are chemical fuel cells and how do they function? Do you think cars should use hydrogen fuel cells over batteries or gasoline?
+- How can organisms be used to make microbial fuel cells (MFC)? How do microbial fuel cells convert sugar into electricity? What metabolic pathways are exploited?
+- What limitations do microbial fuel cells have in comparison to chemical fuel cells?
+- Do you think microbial fuel cells will ever get better and be more commonly used?
+
+
+
+@wikipedia
+
+Wikipedia: [Fuel cell](https://en.wikipedia.org/wiki/Fuel_cell) &middot; [Microbial fuel cell](https://en.wikipedia.org/wiki/Microbial_fuel_cell) &middot; [Electrochemistry](https://en.wikipedia.org/wiki/Electrochemistry)
+
+=== layout: talking-points
+
+# 11. Greenhouse Gas Mitigation Using Microbes
+
+@summary
+
+Summary: Microbes can consume, produce, or transform greenhouse gases and may contribute to climate-mitigation strategies.
+
+@questions
+
+- Microbes can mitigate greenhouse gases by oxidizing methane, fixing or storing carbon dioxide, and in some cases even producing oxygen, offering biological tools to reduce climate impacts when combined with engineering strategies.
+- Methane oxidation: How do methanotrophs (e.g., Methylococcus, Methylosinus) use methane monooxygenases (pMMO and sMMO) to convert CH&#8324; to CO&#8322;?
+- CO&#8322; processing: Which microbial groups (cyanobacteria, algae, chemoautotrophs) fix CO&#8322; into biomass and release O&#8322; during photosynthesis, and what biochemical pathways (Calvin cycle, reverse TCA) do they use? How could these be paired with methanotrophs for dual CH&#8324; + CO&#8322; mitigation?
+- Carbon storage: What roles do microbes play in long-term carbon sequestration (e.g., carbonate precipitation, biochar production, soil carbon stabilization)?
+- Microbial fuel cells &amp; biofilters: How can engineered microbial systems capture both methane and CO&#8322; from waste streams while recovering energy or useful byproducts?
+- Synthetic biology approaches: How are engineered microbes being developed to enhance methane consumption, fix CO&#8322; more efficiently, or convert greenhouse gases into fuels and chemicals?
+
+
+
+@wikipedia
+
+Wikipedia: [Greenhouse gas](https://en.wikipedia.org/wiki/Greenhouse_gas) &middot; [Methanotroph](https://en.wikipedia.org/wiki/Methanotroph) &middot; [Carbon sequestration](https://en.wikipedia.org/wiki/Carbon_sequestration)
+
+=== layout: talking-points
+
+# 12. Plastic Degradation Enzymes
+
+@summary
+
+Summary: Plastic-degrading enzymes can break particular polymer bonds and may support recycling or waste treatment.
+
+@questions
+
+- Certain enzymes, such as PETase and MHETase, found in microorganisms like Ideonella sakaiensis, can break down plastics into smaller compounds, offering potential solutions for reducing plastic pollution.
+- What are PETase and MHETase, and what is the significance of the organism Ideonella sakaiensis in plastic degradation?
+- How do PETase and MHETase work together to degrade plastics? What specific chemical substrates do these enzymes target?
+- What genetic modifications were introduced in the 2018 mutant of PETase to enhance its plastic degradation rate? Discuss the benefits of chimeric proteins that covalently link MHETase and PETase, as opposed to mixtures of these free enzymes.
+- Describe the role of non-bacterial organisms, such as mealworms and Galleria mellonella caterpillars, in the degradation of plastics. What types of plastics are they capable of digesting, and how does their efficiency compare to microbial degradation methods?
+- What challenges exist in scaling up enzymatic degradation methods for more extensive, real-world applications in bioremediation? What types of microorganisms are commonly engineered to express these enzymes? Are there any potential ecological risks of releasing such engineered microorganisms into the environment?
+
+
+
+@wikipedia
+
+Wikipedia: [Plastic recycling](https://en.wikipedia.org/wiki/Plastic_recycling) &middot; [Polyethylene terephthalate](https://en.wikipedia.org/wiki/Polyethylene_terephthalate) &middot; [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
+
+=== layout: talking-points
+
+# 13. Mining and Recovery of Rare Earth Elements (REEs)
+
+@summary
+
+Summary: Bioleaching and related methods use organisms to recover valuable metals from ores, waste, or dilute materials.
+
+@questions
+
+- Bioleaching employs microorganisms to extract rare earth elements from minerals, providing a more environmentally sustainable alternative to traditional mining methods.
+- Which microorganisms are involved in the bioleaching process, and what makes them effective? How do certain microbes selectively adsorb rare earth elements from wastewater, even in the presence of competing metals like iron and manganese?
+- Can you use microbes to "mine" for gold?
+- What roles do eukaryotic organisms, such as fungi and algae, play in the recovery and adsorption of rare earth elements from wastewater? What advantages or disadvantages might eukaryotic organisms have over bacteria in REE recovery?
+- Do some microbes show a preference for adsorbing heavy REEs (HREEs) over light REEs (LREEs), and how might this affect the efficiency of REE recovery?
+
+
+
+@wikipedia
+
+Wikipedia: [Rare-earth element](https://en.wikipedia.org/wiki/Rare-earth_element) &middot; [Bioleaching](https://en.wikipedia.org/wiki/Biomining) &middot; [Mining](https://en.wikipedia.org/wiki/Mining)
+
+=== layout: talking-points
+
+# 14. Starch-based Biofuels
+
+@summary
+
+Summary: Starch-based biofuels use enzymes and fermentation to convert crop starch into ethanol.
+
+@questions
+
+- Starch-based biofuels are produced by converting the starch in crops into ethanol through enzymatic processes.
+- What are the primary sources of starch for biofuel production? What type of fuel is produced from this method? What is the product?
+- What are some current technological advancements in improving the efficiency of starch-based biofuel production?
+- Discuss the enzymatic processes involved in converting starch to biofuel. Which enzymes play a crucial role?
+- Do you think using food as fuel is a good idea? Do you think using food crops for fuel production is sustainable in the long term?
+- How do starch-based biofuels compare to fossil fuels in terms of energy output? Can you buy gasoline without ethanol in it in the state of Illinois?
+
+
+
+@wikipedia
+
+Wikipedia: [Biofuel](https://en.wikipedia.org/wiki/Biofuel) &middot; [Ethanol fuel](https://en.wikipedia.org/wiki/Ethanol_fuel) &middot; [Starch](https://en.wikipedia.org/wiki/Starch)
+
+=== layout: talking-points
+
+# 15. Cellulose-based Biofuels
+
+@summary
+
+Summary: Cellulosic biofuels use plant cell-wall material and require pretreatment and enzymes to release fermentable sugars.
+
+@questions
+
+- Cellulose-based biofuels are created by breaking down plant fibers into simpler sugars, which are then fermented into biofuel.
+- What are the primary sources of cellulose for biofuel production? What type of fuel is produced from this method? What is the product?
+- Explain the complexities in the chemical structure of cellulose that make it a challenging substrate for enzymatic breakdown.
+- How has pathway engineering been used in cellulose-based biofuel production?
+- What are the potential breakthroughs needed for cellulose-based biofuels to become more commercially viable?
+- Can cellulose-based biofuels be considered more sustainable than starch-based biofuels? What is cellulose used for if not for fuel? Are new crops grown specifically for biofuel production, or is it mostly agricultural waste?
+
+
+
+@wikipedia
+
+Wikipedia: [Cellulosic ethanol](https://en.wikipedia.org/wiki/Cellulosic_ethanol) &middot; [Cellulose](https://en.wikipedia.org/wiki/Cellulose) &middot; [Biofuel](https://en.wikipedia.org/wiki/Biofuel)
+
+=== layout: talking-points
+
+# 16. Conventional Biodiesel
+
+@summary
+
+Summary: Biodiesel is a diesel substitute made from oils or fats through chemical conversion.
+
+@questions
+
+- Biodiesel is a renewable fuel produced from oils or fats through a chemical process called transesterification.
+- Describe the process of producing biodiesel from vegetable oil or fat. How does biodiesel differ chemically and physically from petroleum diesel?
+- What is the main molecule in this type of biodiesel, known as FAME? Why is this molecule used? What chemical reaction occurs during transesterification, and what catalysts are used? How is biodiesel purified after transesterification to meet fuel standards?
+- Can existing diesel engines run on pure biodiesel (B100), or only on blends (e.g., B20)? How does biodiesel combustion affect emissions compared to petroleum diesel? How is glycerol, the main byproduct, used in industry?
+
+
+
+@wikipedia
+
+Wikipedia: [Biodiesel](https://en.wikipedia.org/wiki/Biodiesel) &middot; [Transesterification](https://en.wikipedia.org/wiki/Transesterification) &middot; [Vegetable oil](https://en.wikipedia.org/wiki/Vegetable_oil)
+
+=== layout: talking-points
+
+# 17. Algae-based Biodiesel
+
+@summary
+
+Summary: Algae can store oils and grow quickly, making them a possible feedstock for biodiesel and other products.
+
+@questions
+
+- Algae-based biodiesel refers broadly to renewable fuels made from algae oils or biomass, such as conventional FAME biodiesel or petroleum-like &#8220;green crude&#8221;
+- How do algae synthesize and store lipids within their cells? What genetic engineering approaches have been tested to increase algal lipid production? How do open ponds and photobioreactors differ in cultivation efficiency?
+- What methods are used to harvest and break open algal cells to access the oils? How is biodiesel or crude oil separated and purified from other algal cell components?
+- How does the production of &#8220;green crude&#8221; differ from conventional FAME biodiesel?
+- What role did companies like Sapphire Energy play in demonstrating commercial-scale algae-to-fuel? Can one purchase biodiesel today? Where? What factors led to the decline in popularity of algae-based biodiesel after 2010? What is the long-term viability of this fuel source?
+
+
+
+@wikipedia
+
+Wikipedia: [Algae fuel](https://en.wikipedia.org/wiki/Algae_fuel) &middot; [Algae](https://en.wikipedia.org/wiki/Algae) &middot; [Biodiesel](https://en.wikipedia.org/wiki/Biodiesel)
+
+=== layout: talking-points
+
+# 18. xDNA and XNA
+
+@summary
+
+Summary: XNA and xDNA are alternative nucleic-acid chemistries that test how genetic information might be stored and copied.
+
+@questions
+
+- xDNA and XNA are synthetic genetic materials with altered chemical backbones, designed to mimic the properties of natural DNA.
+- What is the chemical structure of benzo-homologated DNA (xDNA) as compared to natural DNA?
+- What are the chemical structures of xeno nucleic acid (XNA)?
+- Explain the base-pairing systems of xDNA and XNA. Can they form double helices like DNA? Can they base pair with natural DNA? Are xDNA and XNA toxic to cells?
+- What are some speculated or emerging applications for xDNA and XNA?
+- How might xDNA and XNA be employed in data storage technologies?
+
+
+
+@wikipedia
+
+Wikipedia: [Xeno nucleic acid](https://en.wikipedia.org/wiki/Xeno_nucleic_acid) &middot; [Nucleic acid](https://en.wikipedia.org/wiki/Nucleic_acid) &middot; [DNA](https://en.wikipedia.org/wiki/DNA)
+
+=== layout: talking-points
+
+# 19. Artificial Cells and Organelles
+
+@summary
+
+Summary: Artificial cells and organelles are simplified systems built to model or carry out selected cell functions.
+
+@questions
+
+- Artificial cells are engineered structures created to mimic the basic functions of living cells, using non-living materials to better understand life and explore potential applications.
+- What does the &#8220;bottom-up approach&#8221; involve when building artificial cells entirely from non-living materials, and why do scientists strive to build cells from these molecular components?
+- When can a synthetic system be considered a living cell, and what criteria do researchers use to define life in the context of synthetic cells? Why is it essential for artificial cells to mimic core functions of biological cells, such as metabolism, DNA processing, and division, to be considered fully functional?
+- What specific strategies and biomaterials have been employed to create a protocell from scratch (de novo) in the laboratory?
+- How does synthetic cell research contribute to our understanding of the origin of life and the search for extraterrestrial life?
+
+@wikipedia
+
+Wikipedia: [Synthetic biology](https://en.wikipedia.org/wiki/Synthetic_biology) &middot; [Artificial cell](https://en.wikipedia.org/wiki/Artificial_cell) &middot; [Organelle](https://en.wikipedia.org/wiki/Organelle)
+
+@speaker-notes
+
+Resources: (1) https://www.syntheticcell.eu (2) https://www.maxsynbio.mpg.de
+
+=== layout: talking-points
+
+# 20. Synthetic Chloroplasts and Artificial Photosynthesis
+
+@summary
+
+Summary: Artificial photosynthesis and synthetic chloroplast research aim to capture light energy and direct it into useful chemistry.
+
+@questions
+
+- Synthetic chloroplasts are engineered by combining components from different organisms to enable non-photosynthetic cells to capture sunlight and convert CO&#8322; into energy-rich compounds, offering a more efficient approach to biofuel production.
+- Why create synthetic chloroplasts? What are the reasons for creating synthetic chloroplasts instead of utilizing natural photosynthetic cells?
+- How do synthetic biologists combine light-harvesting enzymes from several organisms into non-photosynthetic organisms to produce energy-rich compounds?
+- What advantages do artificial chloroplasts offer over natural photosynthesis in terms of CO&#8322; capture and energy production?
+- What are the efforts to replace RuBisCO in the photosynthesis pathway, and how could this improve speed and efficiency?
+
+
+
+@wikipedia
+
+Wikipedia: [Artificial photosynthesis](https://en.wikipedia.org/wiki/Artificial_photosynthesis) &middot; [Chloroplast](https://en.wikipedia.org/wiki/Chloroplast) &middot; [Photosynthesis](https://en.wikipedia.org/wiki/Photosynthesis)
+
+=== layout: talking-points
+
+# 21. Minimal Genomes &amp; Synthetic Life
+
+@summary
+
+Summary: Minimal-genome projects ask which genes a cell needs to survive and reproduce under defined conditions.
+
+@questions
+
+- Minimal genomes are synthetic or reduced bacterial genomes that retain only essential genes for life under controlled conditions. These projects, pioneered by the J. Craig Venter Institute (JCVI), aim to define the smallest set of genes required for cellular life and to explore the many &#8220;unknown function&#8221; genes still essential in these minimal cells.
+- What was the first JCVI synthetic organism (syn1.0), and how was it constructed? How did researchers reduce syn1.0 to create syn3.0, and how many genes did this minimal cell contain? What is the difference between JCVI-syn3.0, syn3A, and syn3B, and why were these variants developed?
+- How many genes in syn3.0 remain annotated as &#8220;unknown function,&#8221; and why is this surprising in a minimal cell? What experimental approaches (transposon mutagenesis, knock-ins/outs, expression studies) are used to test the role of these unknown genes?
+- What phenotypes (e.g., cell shape, growth rate, attachment to mammalian cells) have been linked to reintroducing or deleting genes of unknown function in syn3B? What computational approaches (comparative genomics, protein structure modelling, AI prediction) are currently being used to infer functions of unknown genes in minimal cells?
+
+@wikipedia
+
+Wikipedia: [Minimal genome](https://en.wikipedia.org/wiki/Minimal_genome) &middot; [Synthetic genomics](https://en.wikipedia.org/wiki/Synthetic_genomics) &middot; [Mycoplasma laboratorium](https://en.wikipedia.org/wiki/Mycoplasma_laboratorium)
+
+@speaker-notes
+
+Resources: (1) https://www.sciencedirect.com/org/science/article/pii/S2161506324001360 (2) https://jcvi.com/publications/robust-and-highly-efficient-transformation-method-minimal-mycoplasma-cell (3) https://www.biorxiv.org/content/10.1101/381657v1
+
+=== layout: talking-points
+
+# 22. Bloodless Glucose Meters
+
+@summary
+
+Summary: Bloodless glucose meters measure glucose with a sample that avoids a conventional finger-stick blood draw.
+
+@questions
+
+- Devices that measure blood sugar levels non-invasively using technologies such as interstitial fluid analysis, infrared light, and other sensor-based methods.
+- How many Americans need to measure their glucose levels multiple times a day? Describe traditional methods of glucose measurement.
+- What are the advantages of continuous glucose monitoring (CGM)?
+- Compare the types of "bloodless" glucose sensors: interstitial fluid, tears, saliva, breath, infrared, light absorption, light refraction, microwaves.
+- How do their measurement methods affect their reliability and accuracy? How does the cost compare to traditional glucose monitoring methods?
+- Why has the Apple Watch not yet incorporated glucose monitoring, despite rumors? What might be the reasons?
+- What other advancements can we expect in the near future for glucose monitoring?
+
+
+
+@wikipedia
+
+Wikipedia: [Glucose meter](https://en.wikipedia.org/wiki/Glucose_meter) &middot; [Blood glucose monitoring](https://en.wikipedia.org/wiki/Blood_glucose_monitoring) &middot; [Diabetes mellitus](https://en.wikipedia.org/wiki/Diabetes)
+
+=== layout: talking-points
+
+# 23. Future of Biosensors
+
+@summary
+
+Summary: Biosensors turn a biological recognition event into a measurable signal for health, environmental, or industrial use.
+
+@questions
+
+- Advanced sensors integrated into smart devices designed to monitor various health metrics, with potential for remote healthcare and continuous health tracking.
+- What biosensors are currently integrated into smart devices like the Apple Watch? How have clinical monitors been modified for use with smart devices?
+- How can biosensors that analyze saliva, sweat, or other bodily fluids provide valuable health data, and what challenges do they face in ensuring accuracy and reliability?
+- What types of health metrics are not currently monitored by existing biosensors, and what technologies might be used to measure them in the future?
+- What is a &#8220;quantum dot-based bacterial detection system&#8221;? (page 448 in textbook).
+- Can medical professionals rely on data from smart biosensors? How valuable is collecting baseline data every day? Are there limitations to the usefulness of such data?
+- How might smart biosensors evolve in the next 5-10 years? What opportunities do smart biosensors offer for remote healthcare?
+
+
+
+@wikipedia
+
+Wikipedia: [Biosensor](https://en.wikipedia.org/wiki/Biosensor) &middot; [Medical device](https://en.wikipedia.org/wiki/Medical_device) &middot; [Lab-on-a-chip](https://en.wikipedia.org/wiki/Lab-on-a-chip)
+
+=== layout: talking-points
+
+# 24. Agrobacterium Gene Insertion
+
+@summary
+
+Summary: Agrobacterium can transfer DNA into plant cells, making it a widely used tool for plant transformation.
+
+@questions
+
+- Agrobacterium-mediated plant transformation is a genetic engineering method where the bacterium Agrobacterium tumefaciens uses its Ti plasmid to transfer genes into plant cells, enabling the introduction of new traits.
+- How does Agrobacterium recognize wounded plants? (page 466 in textbook). How does Agrobacterium use the Ti plasmid to infect the plant? How is T-DNA transferred from Agrobacterium to plant cells?
+- Explain the role of the Ti Plasmid in plant genetic engineering. How have molecular biologists modified Ti plasmids for genetic engineering? Explain the importance of a selectable marker in the T-DNA region. What are constitutive and inducible promoters and how are they used in transgene expression?
+- Describe the "floral dip method" and how it simplifies the process. How do you differentiate transformed plant cells from non-transformed ones after co-culturing with Agrobacterium?
+- What is the regulatory process for approving transgenic crops produced by Agrobacterium?
+
+
+
+@wikipedia
+
+Wikipedia: [Agrobacterium tumefaciens](https://en.wikipedia.org/wiki/Agrobacterium_tumefaciens) &middot; [Ti plasmid](https://en.wikipedia.org/wiki/Ti_plasmid) &middot; [Genetically modified plant](https://en.wikipedia.org/wiki/Genetically_modified_plant)
+
+=== layout: talking-points
+
+# 25. Particle Bombardment Gene Insertion
+
+@summary
+
+Summary: Particle bombardment delivers DNA into cells by accelerating DNA-coated microscopic particles.
+
+@questions
+
+- Particle bombardment gene insertion is a genetic modification method that uses microscopic metal particles coated with DNA to penetrate plant cells and introduce new genes.
+- How does particle bombardment differ from Agrobacterium transfer (page 468 in textbook)? How do the costs of implementing these two methods compare?
+- What are the steps involved in preparing the plant tissue for particle bombardment?
+- What materials are used to coat the microscopic gold beads in the particle gun?
+- What happens to the DNA after the beads penetrate the plant tissue? Are there risks of the DNA integrating at undesired locations within the plant genome?
+- What other organisms have been successfully transformed using particle guns?
+- Why are plants modified using gene gun technology not subject to USDA regulation, whereas those transformed via Agrobacterium are? Why is there a difference in USDA regulation between the two methods?
+
+
+
+@wikipedia
+
+Wikipedia: [Gene gun](https://en.wikipedia.org/wiki/Gene_gun) &middot; [Genetic engineering](https://en.wikipedia.org/wiki/Genetic_engineering) &middot; [Plant cell](https://en.wikipedia.org/wiki/Plant_cell)
+
+=== layout: talking-points
+
+# 26. Plant Enhancement Genes
+
+@summary
+
+Summary: Plant enhancement genes can increase resistance to pests or stress, but their value depends on crop, environment, and management.
+
+@questions
+
+- Plant enhancement genes introduced by biotechnology improve stress tolerance, pest resistance, and overall crop resilience, allowing plants to survive under drought, salinity, and pest pressure.
+- How do Cry and Bt genes protect plants from insects? How are these proteins processed inside insect midguts? Which crops have a Cry or Bt version in fields?
+- How does the transcription factor DREB1A increase drought tolerance in plants, and in which crops has it been tested?
+- What is the function of the AVP1 gene, and how does it improve salt tolerance and water use efficiency?
+- What roles do heat tolerance genes, heat-shock proteins (HSPs), and transcription factors (e.g., HsfA1) play in plant growth? How can they be used to grow plants in hotter conditions?
+- How are researchers attempting to engineer nitrogen fixation into cereals like rice or maize, and what microbial nif genes are being transferred? How many genes are needed for nitrogen fixation?
+
+@wikipedia
+
+Wikipedia: [Genetically modified crop](https://en.wikipedia.org/wiki/Genetically_modified_crops) &middot; [Bacillus thuringiensis](https://en.wikipedia.org/wiki/Bacillus_thuringiensis) &middot; [Drought tolerance](https://en.wikipedia.org/wiki/Drought_tolerance)
+
+@speaker-notes
+
+Resources: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1011985/full https://www.mdpi.com/2223-7747/13/5/717 https://psr.crcjournals.org/advancing-agricultural-productivity-and-sustainability-through-genetically-modified-crops-and-modern-biotechnology/
+
+=== layout: talking-points
+
+# 27. Monoculture in Modern Agriculture
+
+@summary
+
+Summary: Monoculture grows a single crop over a large area, which can simplify farming while increasing ecological and disease risks.
+
+@questions
+
+- Monoculture agriculture relies heavily on genetically uniform crops, which boosts short-term yield but increases vulnerability to pathogens, reduces genetic diversity, and raises risk of catastrophic loss from disease outbreaks.
+- What happened during the ringspot virus outbreak in Hawaii and what happened to the native papaya? Who created the Rainbow Papaya? How was Rainbow Papaya engineered to resist it? Who created the Rainbow Papaya?
+- What was the role of Gros Michel banana cultivar in global banana exports before the 1950s, and what traits made it so popular for trade? How did Panama disease (caused by Fusarium oxysporum f.sp. cubense) devastate the Gros Michel banana?
+- Why was Cavendish banana selected to replace Gros Michel, and what advantages did it offer? How does the clonal propagation (without sexual reproduction) of the Cavendish banana contribute to its genetic uniformity and vulnerability? What is Tropical Race 4 (TR4) of Panama disease, and how is it threatening the Cavendish banana industry today? Will we still have bananas in 50 years from now?
+- What agricultural practices (crop rotation, intercropping, use of resistant cultivars, genetic diversity) are currently being applied or researched to mitigate monoculture risk in crops like corn, wheat, rice, banana? What differences in yield, disease resistance, fruit quality, and genetic stability are observed between heirloom varieties, modern hybrids, and transgenic (GMO) plants? Under what circumstances might an heirloom variety outperform a transgenic or hybrid?
+
+@wikipedia
+
+Wikipedia: [Monoculture](https://en.wikipedia.org/wiki/Monoculture) &middot; [Crop rotation](https://en.wikipedia.org/wiki/Crop_rotation) &middot; [Agriculture](https://en.wikipedia.org/wiki/Agriculture)
+
+@speaker-notes
+
+Resources: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1397617/full
+
+=== layout: talking-points
+
+# 28. Transgenic Plants in Nature
+
+@summary
+
+Summary: Transgenic plants can spread genes through pollen or seed, so ecological effects depend on the crop and its relatives.
+
+@questions
+
+- Transgenic plants in nature refer to the interactions between genetically modified plants and natural ecosystems, including cross-breeding, resistance development, and ecological impacts.
+- Read &#8220;Box 15.2 Common Myths and Half-Truths about Transgenic Crops&#8221; on pages 472-473 in your textbook or this link: https://docs.google.com/document/d/1080o5OG8VGiUyG7iDkdy\_dXRBV9TCTXmyWBlU1gETic/edit
+- How has nature responded to the proliferation of transgenic plants? What preventive strategies are in place to restrict cross-breeding between transgenic and native plant species?
+- What is the impact of glyphosate-resistant weeds on agricultural yields? What specific mechanisms have enabled weed species like rigid ryegrass and horseweed to develop resistance to glyphosate? Are there cases where transgenic plants have led to the evolution of new weed species?
+- How are terminator genes designed and what is their mechanism of action? Do terminator genes prevent cross-breeding or are they more for protecting corporate intellectual property rights?
+- How are Cry and Bt proteins processed within insects that ingest them? How do plants expressing Cry and Bt genes impact non-target insects and the larger ecosystem? Is there evidence of field resistance to Cry and Bt proteins in target insect populations? Explain the &#8220;Monarch caterpillars killed by milkweed covered with Bt corn pollen&#8220; controversy.
+
+
+
+@wikipedia
+
+Wikipedia: [Transgenic plant](https://en.wikipedia.org/wiki/Genetically_modified_plant) &middot; [Gene flow](https://en.wikipedia.org/wiki/Gene_flow) &middot; [Genetically modified crop](https://en.wikipedia.org/wiki/Genetically_modified_crops)
+
+=== layout: talking-points
+
+# 29. Glyphosate
+
+@summary
+
+Summary: Glyphosate inhibits a plant enzyme, and resistant crops have changed how many farmers manage weeds.
+
+@questions
+
+- Glyphosate is a widely used herbicide that blocks a key plant enzyme, with crops often engineered for resistance.
+- Read &#8220;Box 15.2 Common Myths and Half-Truths about Transgenic Crops&#8221; on pages 472-473 in your textbook or this link: https://docs.google.com/document/d/1080o5OG8VGiUyG7iDkdy\_dXRBV9TCTXmyWBlU1gETic/edit
+- What is the mechanism of action for glyphosate in plants? What crops are have been engineered to be glyphosate-resistant? Glyphosate (Roundup) is the most widely used herbicide worldwide. What microbial enzymes (e.g., glyphosate oxidoreductase, C&#8211;P lyase) break it down?
+- Consider alternative herbicides such as dicamba, 2,4-D, glufosinate, or imazamox that could replace glyphosate? What are the pros and cons of using these alternatives compared to glyphosate?
+- Evaluate the claims for and against glyphosate. Is it as harmful as some claim or not? What quantitative data is available regarding the toxicity of glyphosate in human and environmental health? What level of consumption glyphosate is considered toxic? Do your research findings align with your initial opinion on glyphosate? Check your sources as this is a topic with extreme levels of disinformation.
+- What is the scientific consensus on the safety of glyphosate? Summarize the International Agency for Research on Cancer (IARC) report on glyphosate. What are the key takeaways? What does the European Food Safety Authority (EFSA) conclude about glyphosate? How do these reports compare and what do they suggest about the overall safety of glyphosate?
+- What are the main drivers behind the public&#8217;s often-negative perception of glyphosate? How do lobbying efforts and corporate influence contribute to the disinformation surrounding glyphosate? What role do organic food corporations play in shaping public opinion about glyphosate?
+
+@wikipedia
+
+Wikipedia: [Glyphosate](https://en.wikipedia.org/wiki/Glyphosate) &middot; [Herbicide resistance](https://en.wikipedia.org/wiki/Herbicide#Resistance) &middot; [Roundup (herbicide)](https://en.wikipedia.org/wiki/Roundup_(herbicide))
+
+@speaker-notes
+
+Resources: (1) https://www.factcheck.org/2017/08/glyphosate-cause-cancer/
+
+=== layout: talking-points
+
+# 30. Brainbow
+
+@summary
+
+Summary: Brainbow uses combinations of fluorescent proteins to label nearby cells with different colors.
+
+@questions
+
+- Brainbow is a genetic technique that uses fluorescent proteins and the Cre/loxP system to map and visualize individual neurons in the brain for studying neural circuits.
+- How was the Cre/loxP system discovered? What is the natural function of the Cre/loxP system? How does it work? (page 397 in textbook)
+- Brainbow is a process where neurons express random fluorescent proteins. How does Brainbow system use Cre/loxP? What is Brainbow used for? How has Brainbow improved over the years?
+- What has the Brainbow taught us about the brain? What methodologies are used to analyze Brainbow data?
+- Have the findings from Brainbow led to any significant advancements in neuroscience? How is Brainbow technology used in lineage studies for developmental biology?
+
+@wikipedia
+
+Wikipedia: [Brainbow](https://en.wikipedia.org/wiki/Brainbow) &middot; [Fluorescent protein](https://en.wikipedia.org/wiki/Fluorescent_protein) &middot; [Neuroscience](https://en.wikipedia.org/wiki/Neuroscience)
+
+@speaker-notes
+
+Resources: (1) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317644/ (2) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3713494/ (3) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4384809/
+
+=== layout: talking-points
+
+# 31. Transgenic Mosquitoes and Gene Drive
+
+@summary
+
+Summary: Engineered mosquito programs can lower disease transmission or population size, and they require ecological and community review.
+
+@questions
+
+- Transgenic mosquitoes are genetically engineered to reduce vector populations or block pathogen transmission, using self-limiting transgenes, Wolbachia infections, or CRISPR-based gene drives.
+- What traits make Anopheles and Aedes mosquitoes highly efficient vectors of malaria parasites and arboviruses?
+- During the 1950s&#8211;60s DDT campaigns, how effective was mosquito eradication at first, and what evidence shows resistance evolved in Anopheles and Aedes?
+- What quantitative studies exist on the ecological role of mosquitoes as pollinators or prey (e.g., for bats, swallows, fish, or nectar plants), and why is it difficult to test the consequences of mosquito removal?
+- How does the OX513A RIDL gene (tetracycline-repressible lethal) function, and what population reduction results were reported in Grand Cayman (2009)?
+- How does the OX5034 female-lethal gene work, and what outcomes were observed in Brazil (2015) and Florida (2021)?
+- How do Wolbachia-infected mosquitoes reduce vector populations or block dengue transmission, and why are Wolbachia releases not classified as GMO?
+- How does CRISPR-based gene drive bias inheritance in mosquitoes, and what strategies (split drives, threshold-dependent drives, reversal drives) are being tested to overcome resistance and control spread?
+- How do regulatory frameworks differ for Wolbachia, Oxitec, and gene drive releases in different countries? What approaches are used to obtain community consent before releasing genetically modified mosquitoes into the environment?
+
+@wikipedia
+
+Wikipedia: [Genetically modified mosquito](https://en.wikipedia.org/wiki/Genetically_modified_insect) &middot; [Wolbachia](https://en.wikipedia.org/wiki/Wolbachia) &middot; [Mosquito](https://en.wikipedia.org/wiki/Mosquito)
+
+@speaker-notes
+
+Resources: (1) https://www.factcheck.org/2016/02/gmos-didnt-cause-zika-outbreak/ (2) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592615/ (3) https://www.smithsonianmag.com/smart-news/x-180979960/
+
+=== layout: talking-points
+
+# 32. Genetically Engineered Mice
+
+@summary
+
+Summary: Genetically engineered mice are research models used to connect specific DNA changes with traits and disease processes.
+
+@questions
+
+- Genetically engineered mice are modified to exhibit specific traits or characteristics to study biological processes, disease mechanisms, and the effects of genetic modifications.
+- Describe the trendy transgenic mice from Box 16.1 in the textbook (page 496). Of the marathon mouse, mighty mouse, fierce mouse, and smart mouse described, which one is your favorite? What biological mechanisms underlie the special features of each of these transgenic mice?
+- Which trendy transgenic mice would best adapt to humans? When should we start testing athletes for edited genomes? When should we begin to regulate genetically modified humans in competitions?
+- If you were to modify your genome, what would you modify? What are the risks associated with attempting to enhance human capabilities through genetic modification? In films like "Gattaca," genetic engineering is used to create "designer babies." How close are we to this becoming a reality?
+
+
+
+@wikipedia
+
+Wikipedia: [Transgenic mouse](https://en.wikipedia.org/wiki/Genetically_modified_mouse) &middot; [Knockout mouse](https://en.wikipedia.org/wiki/Knockout_mouse) &middot; [Model organism](https://en.wikipedia.org/wiki/Model_organism)
+
+=== layout: talking-points
+
+# 33. Transgenic Animal Food
+
+@summary
+
+Summary: Transgenic animal foods and products raise questions about safety, regulation, animal welfare, and consumer choice.
+
+@questions
+
+- Transgenic animal food involves genetically modifying animals to enhance traits like growth rate, nutritional content, or environmental sustainability in food production.
+- Describe some specific applications of genetic engineering in animals. Are there any transgenic animal products available in USA grocery stores for purchase today?
+- What is the story of GM salmon? Do you think AquAdvantage Salmon will be available to buy soon? How long has it been in production?
+- How about non-food transgenic animal products? Look into GloFish, Enviropig, cows without horns, and spider silk goats.
+- Can you provide more examples of transgenic animal products on the horizon?
+
+@wikipedia
+
+Wikipedia: [Genetically modified animal](https://en.wikipedia.org/wiki/Genetically_modified_animal) &middot; [AquAdvantage salmon](https://en.wikipedia.org/wiki/AquAdvantage_salmon) &middot; [GloFish](https://en.wikipedia.org/wiki/GloFish)
+
+@speaker-notes
+
+Resources: (1) https://www.fda.gov/animal-veterinary/aquadvantage-salmon/qa-fdas-approval-aquadvantage-salmon  (2) https://futurism.com/you-can-now-buy-genetically-engineered-salmon-in-canada (3) https://www.popsci.com/science/article/2010-09/greener-bacon/ (4) https://www.popsci.com/gene-editing-makes-cows-without-horns/ (5) https://phys.org/news/2010-05-scientists-goats-spider-silk.html
