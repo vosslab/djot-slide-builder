@@ -7,6 +7,30 @@ Keep slides, prompt collections, and teaching graphics used across courses here.
 Course-specific reusable slides belong in the course's
 own `evergreen/` folder; single-lecture content and dated snapshots stay with the lecture.
 
+- [cool_days.csv](cool_days.csv) holds at least one lecture opener for each of the 366 dates.
+  Open it as a UTF-8, comma-separated spreadsheet. Each row has a `name`, a visual or discussion
+  `hook`, and a `source`. Add or delete whole rows to change the options for a date. Keep the
+  column headings when saving the CSV.
+
+  For Mac Geek Gab entries, `episode` gives the episode number, `observance_date` gives the date
+  associated with the observance, and `source` links to the show notes or feed. Additional archive
+  rows use the date as announced and `holiday=yes` for review and opt-in selection.
+
+  - For a date that repeats every year, fill in `month` and `day` as numbers.
+  - For a date specific to one year, fill in `month`, `day`, and `year`. Add new Diwali and
+    Mardi Gras rows as you confirm dates for future years.
+  - For a weekday-based holiday, fill in `month` and `rule`. Examples include `last Monday`,
+    `fourth Thursday`, and `Friday after Thanksgiving`.
+
+  Set `holiday` to `yes` for an idea that should appear only with `--include-holidays`.
+  The picker gives each matching row equal odds. Use a full date to match year-specific and
+  weekday-based entries. A month and day still works for recurring fixed-date ideas.
+
+  ```bash
+  source source_me.sh && python3 tools/pick_cool_day.py 11-23
+  source source_me.sh && python3 tools/pick_cool_day.py 2025-11-28 --include-holidays
+  ```
+
 - [icebreakers.yaml](icebreakers.yaml): reusable icebreaker prompts and concrete examples.
   Choose a fun connection to the week's content and use **Icebreaker** for face-to-face classes,
   including Genetics. Use `layout: prompt` and copy the entry's body fragment below the title;

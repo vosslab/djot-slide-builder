@@ -1,3 +1,11 @@
+## 2026-11-25
+
+### Additions and New Features
+
+- Add a spreadsheet-editable [cool day roster](../evergreen/cool_days.csv) for all 366 calendar
+  dates, with sources, slide hooks, a random picker, and optional civic and cultural holidays.
+- Record the Mac Geek Gab show-note observances with episode numbers, dates, and direct links.
+
 ## 2026-11-19
 
 ### Additions and New Features
