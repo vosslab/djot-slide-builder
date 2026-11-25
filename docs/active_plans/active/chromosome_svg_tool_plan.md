@@ -70,9 +70,9 @@ Use the smallest rendered comparison to settle sister geometry and label fit bef
 Observed: `chromosome_svg(name, genes, *, centromere_after=None, junctions=(), pitch=64,
 height=62, allele_labels=False)` returns `(fragment, width, boundaries)`. It draws equal-width
 straight single chromatids with neutral ends, optional pale constricted collars, sparse bands,
-live Atkinson Hyperlegible Next labels and white zigzag joins. Callers are
-[chromosome_examples.py](../../../svg_tools/chromosome_examples.py) and
-[test_svg_chromosomes.py](../../../tests/test_svg_chromosomes.py).
+live Atkinson Hyperlegible Next labels and white zigzag joins. The plan used
+[chromosome_examples.py](../../../svg_tools/chromosome_examples.py) as a caller.
+Current renderer regressions live in [test_chromosome_render.py](../../../tests/test_chromosome_render.py).
 
 Stability evidence: direct Python 3.12 focused baseline on 2026-11-12 passed four tests in 0.02s:
 `/opt/homebrew/bin/python3.12 -B -m pytest --noconftest -p no:cacheprovider
@@ -219,7 +219,7 @@ all nested IDs remain local to that prefix, including sister instances.
 | `svg_tools/chromosomes.py` | Model, core renderer, legacy entry and transformations | Authored Python |
 | `svg_tools/gene_tracks.py` | Separate exon/intron geometry | Authored Python |
 | `svg_tools/chromosome_examples.py` | Keep existing callers on shared engine; new capability specimen | Authored Python |
-| `tests/test_svg_chromosomes.py` | Extend meaningful compatibility and transformation tests | Inline test cases |
+| `tests/test_chromosome_render.py` | Extend meaningful compatibility and transformation tests | Inline test cases |
 | `tests/test_svg_gene_tracks.py` | Exon order, gaps and biological separation | Inline test cases |
 | `svg_tools/README.md` | Minimal usage and limitations | Implemented APIs |
 | `docs/slide-specs/GENETICS_ILLUSTRATION_GUIDE.md` | Link reviewed capability specimen | Actual review evidence |

@@ -13,8 +13,8 @@ own `evergreen/` folder; single-lecture content and dated snapshots stay with th
   column headings when saving the CSV.
 
   For Mac Geek Gab entries, `episode` gives the episode number, `observance_date` gives the date
-  associated with the observance, and `source` links to the show notes or feed. Additional archive
-  rows use the date as announced and `holiday=yes` for review and opt-in selection.
+  associated with the observance, and `source` links to the show notes, feed, or transcript.
+  Additional archive rows use `holiday=yes` for review and opt-in selection.
 
   - For a date that repeats every year, fill in `month` and `day` as numbers.
   - For a date specific to one year, fill in `month`, `day`, and `year`. Add new Diwali and

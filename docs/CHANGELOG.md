@@ -4,7 +4,16 @@
 
 - Add a spreadsheet-editable [cool day roster](../evergreen/cool_days.csv) for all 366 calendar
   dates, with sources, slide hooks, a random picker, and optional civic and cultural holidays.
-- Record the Mac Geek Gab show-note observances with episode numbers, dates, and direct links.
+- Record Mac Geek Gab observances from show notes, chapters, and transcripts with episode numbers,
+  dates, and direct links.
+
+### Fixes and Maintenance
+
+- Resolve the chromosome render test conflict by restoring the pruned regression tests for
+  recoloring, split ends, and ring closure. Pytest can collect the module again.
+- Check dated lecture covers separately from reusable evergreen material and accept the
+  existing agenda-only filenames. Fix stale documentation links, guidance formatting, and
+  the Set 7 drawing generator's Python annotations and executable permissions.
 
 ## 2026-11-19
 

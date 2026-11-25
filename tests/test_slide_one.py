@@ -63,7 +63,7 @@ def check_file(relative_path: str) -> list[str]:
 	if not deck.slides:
 		return ["Deck has no slide 1."]
 	first = deck.slides[0]
-	if path.name.endswith("-agenda.djot"):
+	if path.name.endswith(("-agenda.djot", "_agenda.djot")):
 		# ANNOUNCEMENT_DECK_GUIDE.md permits undated agenda-only topic maps.
 		problems = []
 		if len(deck.slides) != 1 or first.hidden:

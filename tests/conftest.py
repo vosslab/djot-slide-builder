@@ -49,8 +49,9 @@ collect_ignore = ["e2e", "playwright", "_temp"]
 #   }
 REPO_HYGIENE_FILTERS = {
 	"ascii_compliance": ["assets/fonts/licenses/**"],
-	# Galleries and review collections use their own introductions instead of lecture covers.
-	"slide_one": ["exemplars/**", "prototype/**", "docs/slide-specs/illustration_examples/**"],
+	# Reusable slides, galleries, and review collections are outside the lecture cover contract.
+	"slide_one": ["evergreen/**", "*/evergreen/**", "exemplars/**", "prototype/**",
+		"docs/slide-specs/illustration_examples/**"],
 	"whitespace": ["assets/fonts/licenses/**"],
 }
 

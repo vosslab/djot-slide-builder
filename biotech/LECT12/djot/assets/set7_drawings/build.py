@@ -19,23 +19,25 @@ PURPLE = '#694079'
 GREEN = '#247257'
 
 
-def label(x, y, words, size=32, anchor='middle', color=INK):
+def label(x: float, y: float, words: str, size: float = 32, anchor: str = 'middle',
+	color: str = INK) -> str:
 	return drawing.text(x, y, words, size=size, anchor=anchor, color=color)
 
 
-def line(x1, y1, x2, y2, width=4, color=INK, dash=''):
+def line(x1: float, y1: float, x2: float, y2: float, width: float = 4,
+	color: str = INK, dash: str = '') -> str:
 	return drawing.line(x1, y1, x2, y2, color=color, width=width, dash=dash)
 
 
-def arrow(x1, y1, x2, y2):
+def arrow(x1: float, y1: float, x2: float, y2: float) -> str:
 	return annotations.connector([(x1, y1), (x2, y2)], stroke_width=4, head_size=15).fragment
 
 
-def dot(x, y, radius, fill, stroke=INK):
+def dot(x: float, y: float, radius: float, fill: str, stroke: str = INK) -> str:
 	return f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="3"/>'
 
 
-def bar(x, y, w, h, fill):
+def bar(x: float, y: float, w: float, h: float, fill: str) -> str:
 	return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}"/>'
 
 
@@ -43,7 +45,7 @@ def write(name: str, h: int, title: str, desc: str, parts: list[str]) -> None:
 	drawing.write_svg(HERE / f'{name}.drawn.svg', 1000, h, title, desc, ''.join(parts), crop=True)
 
 
-def hazard():
+def hazard() -> None:
 	# A linear ratio axis includes the no-difference reference and both confidence limits.
 	x = lambda ratio: 100 + (ratio - 0.8) * 3200
 	items = [line(100, 230, 900, 230), line(x(1), 62, x(1), 225, 3, GREEN, '9 7'),
@@ -58,7 +60,7 @@ def hazard():
 	write('mmr_interval', 350, 'MMR cohort estimate', 'Topic 5. The interval 0.85 to 1.02 crosses 1.', items)
 
 
-def selection():
+def selection() -> None:
 	items = []
 	for stage, (x, states) in enumerate([(155, 'SSSRSSRS'), (500, 'RRS'), (845, 'RRSRRS')]):
 		items += [label(x, 46, ['Before exposure', 'Survivors', 'After reproduction'][stage], 29)]
@@ -75,7 +77,7 @@ def selection():
 		'Topic 6. The resistant fraction rises from two of eight to two of three survivors. Both types then double.', items)
 
 
-def backbone():
+def backbone() -> None:
 	items = []
 	for y, name, base_color, links in [(100, 'DNA', PALE, BLUE), (245, 'XNA', GOLD, PURPLE)]:
 		items.append(label(70, y+12, name))
@@ -89,7 +91,7 @@ def backbone():
 		'Topic 13. Each row encodes ACTGA. The two colored backbones represent different chemistries.', items)
 
 
-def mtdna():
+def mtdna() -> None:
 	items = []
 	for x, name, color in [(205, 'Body-cell donor', PALE), (795, 'Egg donor', GOLD)]:
 		items += [label(x, 42, name), f'<g transform="translate({x} 155)">'
@@ -104,7 +106,7 @@ def mtdna():
 		'Topic 15. Nuclear markers came from the body cell and mitochondrial markers from the egg.',items)
 
 
-def decay():
+def decay() -> None:
 	items = [line(130,260,895,260), line(130,46,130,260)]
 	for i, val in enumerate([100,50,25]):
 		x = 175+i*330
@@ -116,7 +118,7 @@ def decay():
 		'Topic 16. Applying the reported half-life twice leaves one quarter of the starting fragments.',items)
 
 
-def lineages():
+def lineages() -> None:
 	items = []
 	for panel, name in enumerate(['Chimera','Mosaic']):
 		x = 250+500*panel
@@ -135,7 +137,7 @@ def lineages():
 		'Topic 17. Schematic embryonic chimera has two origins. In the mosaic, B arises within one lineage.',items)
 
 
-def fluorescence():
+def fluorescence() -> None:
 	items = [dot(500,134,61,'#D6EBDD'),label(500,145,'GFP',37,color=GREEN),
 		label(220,45,'Excitation light'),label(775,45,'Emitted light')]
 	for x1,x2,period,color in [(65,415,42,BLUE),(590,935,71,GREEN)]:
@@ -147,7 +149,7 @@ def fluorescence():
 		'Topic 19. Wave spacing represents relative wavelengths, with no absolute scale.',items)
 
 
-def positive_screen():
+def positive_screen() -> None:
 	items = [label(500,45,'20 positive screens'),label(264,278,'10 condition present',30),
 		label(739,278,'10 condition absent',30)]
 	for group in range(2):
@@ -160,7 +162,7 @@ def positive_screen():
 		'Topic 22. Each circle is a positive screen. Ten have the condition, ten do not. Hypothetical.',items)
 
 
-def gestation():
+def gestation() -> None:
 	items = [label(280,74,'Pregnancy in ewe'),label(728,74,'Extra-uterine support'),
 		arrow(65,145,930,145),bar(555,129,323,31,BLUE),line(555,104,555,184),
 		label(555,233,'Transfer of fetal lamb',30),label(733,114,'Up to 4 weeks',26,color=BLUE),
@@ -169,7 +171,7 @@ def gestation():
 		'Topic 25. A fetus developed in a ewe before transfer. Only the later period was studied outside the uterus.',items)
 
 
-def healthspan():
+def healthspan() -> None:
 	items = [label(35,53,'Mobility in an invented mouse cohort',30,'start')]
 	for y,group,end in [(120,'Group A',26),(227,'Group B',20)]:
 		items += [label(35,y+12,group,29,'start'),bar(223,y-18,22*end,36,BLUE),
@@ -182,7 +184,7 @@ def healthspan():
 		'Topic 32. The two groups live 30 months. Mobility persists to 26 and 20 months in this example.',items)
 
 
-def wiring():
+def wiring() -> None:
 	items=[]
 	for p,title in enumerate(['Wiring map','Activity at one moment']):
 		base=500*p
@@ -198,7 +200,7 @@ def wiring():
 		'Topic 36. Invented four-neuron network. On the right only neurons A and C are active.',items)
 
 
-def trials():
+def trials() -> None:
 	items=[]
 	for i,(name,num) in enumerate([('Journal articles',94),('FDA records',51)]):
 		y=92+i*111
@@ -213,7 +215,7 @@ def trials():
 		'Topic 41. Turner et al. reported 94 percent appearing positive in publication versus 51 percent according to FDA.',items)
 
 
-def sample_code():
+def sample_code() -> None:
 	items = ['<g id="coded-tube"><path d="M132 55 H234 V214 Q183 292 132 214 Z" '
 		'fill="#E2EEF4" stroke="#344651" stroke-width="5"/>'
 		'<path d="M139 150 H227 V211 Q183 278 139 211 Z" fill="#A64949"/>'
@@ -229,7 +231,7 @@ def sample_code():
 		'Topic 1. The researcher sees tube A17. A hospital holds the separate file linking A17 to a donor.',items)
 
 
-def fertility():
+def fertility() -> None:
 	items = []
 	for y,name,left,right in [(100,'IUI','Sperm placed in uterus','Fertilization in the body'),
 		(258,'IVF','Fertilization in the lab','Embryo transfer to uterus')]:
@@ -240,7 +242,7 @@ def fertility():
 		'Topic 21. Sperm placement precedes possible fertilization in IUI. Fertilization precedes possible transfer in IVF.',items)
 
 
-def main():
+def main() -> None:
 	sample_code()
 	fertility()
 	hazard()
