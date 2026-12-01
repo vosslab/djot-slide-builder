@@ -12,6 +12,7 @@ FONT = 'Atkinson Hyperlegible Next'
 INK = '#344651'
 MAP_BODY = '#54798D'
 MISSING = '#CC0066'
+OVERVIEW_GENE_FILL = '#FFFFFF'
 
 
 #============================================
@@ -33,17 +34,18 @@ def deletion_overview(output_dir: Path) -> None:
 	topology.validate_conservation((intact,), (deleted, removed))
 	palette = {(intact.id, label): '#B48CDE' if label == 'D' else '#D9C9EF'
 		for label in labels}
+	gene_palette = dict.fromkeys(palette, OVERVIEW_GENE_FILL)
 	body = []
-	for name, model, y in (('before', intact, 94), ('after', deleted, 235)):
+	for name, model, y in (('before', intact, 94), ('after', deleted, 183)):
 		part = chromosomes.render_path(name, model, f'M218 {y} H{218+model.length:g}',
-			width=36, palette=palette, gene_palette=palette, marker_size=(20, 45))
+			width=36, palette=palette, gene_palette=gene_palette, marker_size=(20, 45))
 		body.extend((_label(48, y+10, name.capitalize(), 32, anchor='start'), part.fragment))
 		if model is intact:
 			for boundary in ('boundary_3', 'boundary_4'):
 				x, _ = part.anchors[boundary]
 				body.append(f'<path d="M{x:g} 37 V59" stroke="#BD2929" stroke-width="4"/>'
 					f'<path d="M{x-7:g} 55 L{x:g} 68 L{x+7:g} 55 Z" fill="#BD2929"/>')
-	drawing.write_svg(output_dir / 'deletion_overview.drawn.svg', 775, 300, 'Deletion',
+	drawing.write_svg(output_dir / 'deletion_overview.drawn.svg', 775, 248, 'Deletion',
 		'The intact chromatid has A through H and a centromere between E and F. '
 		'After D is removed, C and E join and the centromere remains between E and F.', ''.join(body))
 

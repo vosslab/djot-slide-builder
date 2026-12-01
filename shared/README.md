@@ -7,6 +7,15 @@ without a date-dependent selection in [../evergreen/README.md](../evergreen/READ
 - `assets/stump_the_vibe_coder/<YouTube ID>.webp` is that episode's thumbnail.
 - `assets/weather_story/chicago_<crc32>.webp` is a saved NWS Chicago graphic with an eight-digit
   hexadecimal checksum. The announcement deck holds the caption and dated citation.
+- `today_is/<month>_<day>.djot` is an editable observance slide. Use the full date in
+  the filename for a year-specific observance. Store its visual in `assets/today_is/`
+  and cite the observance, trivia, and image sources on the slide.
+
+Announcement masters include the selected observance after Today's Agenda:
+
+```djot
+=== include: repo:shared/today_is/december_01.djot
+```
 
 Announcement masters include their selected episode explicitly after the YouTube channel slide:
 

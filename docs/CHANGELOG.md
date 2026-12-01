@@ -1,7 +1,23 @@
 ## 2026-12-01
 
+### Additions and New Features
+
+- Add the December 1 Eat a Red Apple Day opener to Genetics Lecture 12A and document the
+  daily observance picker in the weekly announcement workflow.
+
 ### Fixes and Maintenance
 
+- Stack the workflow and supporting material on Genetics 12D's "Deletion Detection in Humans" slide.
+- Use white gene-label backgrounds and halve the gaps in the Genetics 12D rearrangement diagrams.
+- Use the big-image layout for Genetics 12C's "Larger Summary with ZW" table and link its source.
+- Give Genetics 12C questions 8.1 and 8.2 one editable question-and-answer slide each.
+- Derive the three Genetics 12C dosage-compensation diagrams from the summary artwork and show
+  how each mechanism balances X-linked output.
+- Move the Eat a Red Apple Day slide and photo into shared dated content and add sourced trivia.
+- Restore the BCHM 355 evaluation pair's visual hierarchy in Genetics: emphasize the evergreen
+  exam incentive and share an editable November 30 response dashboard across Lectures 12A and 13A.
+- Give all icebreakers one shared prompt style with a Red Dark question on white and a pale
+  course-color examples card. Let Genetics 11A and Biostatistics 12A inherit the prompt color.
 - Synchronized shared style guides, tests, and repository support files from the starter template.
 - Wrap overlong Python expressions and move embedded figure templates into editable SVG files.
   Generate the Lecture 12 Chrysanthemum sets from one shared table of nine chromosome types.

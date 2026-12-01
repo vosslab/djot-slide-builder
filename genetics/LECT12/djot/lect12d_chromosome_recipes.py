@@ -498,11 +498,14 @@ def render_rods() -> None:
 		root = svg_tools._xml.read(BACKDROP_PATHS[stem])
 		for name, _regions, _centromere, thickness, _joins in models:
 			model, palette = rods[name]
+			gene_palette = _gene_palette(model, palette)
+			if stem.endswith('_overview'):
+				gene_palette = dict.fromkeys(gene_palette, lect12d_topology_recipes.OVERVIEW_GENE_FILL)
 			# Keep the source's exact rod length and anchor positions, while leaving
 			# enough longitudinal space for locus cards between slim collars.
 			body_width = thickness * .65
 			part = chromosomes.render_path(name, model, f'M0 0 H{model.length}',
-				width=body_width, palette=palette, gene_palette=_gene_palette(model, palette),
+				width=body_width, palette=palette, gene_palette=gene_palette,
 				marker_size=(16, body_width * 1.3))
 			placeholder = root.find('.//' + NS + 'g[@data-chromosome="' + name + '"]')
 			placeholder.append(svg_tools._xml.parse('<g xmlns="http://www.w3.org/2000/svg">'

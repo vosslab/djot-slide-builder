@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="224" viewBox="0 0 980 224" role="img" aria-labelledby="title desc">
   <title id="title">Inversion</title>
   <desc id="desc">Before ABCDE, centromere, FGH; after ADCBE, centromere, FGH. The BCD region is emphasized; red arrows mark source cuts. Hollow purple markers are centromeres; white zigzags mark joins. Single chromatids; equal gene spacing and subtle bands are schematic.</desc>
-  <text x="48" y="103" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">Before</text>
-  <text x="48" y="263" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">After</text>
+  <text x="48" y="70" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">Before</text>
+  <text x="48" y="170" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">After</text>
   <g transform="translate(218 60)">
     <g data-chromosome="inversion-before"/>
     <path d="M 64 -32 V -12" stroke="#BD2929" stroke-width="4"/>
@@ -11,7 +11,7 @@
     <path d="M 256 -32 V -12" stroke="#BD2929" stroke-width="4"/>
     <path d="M 249 -15 L 256 -3 L 263 -15 Z" fill="#BD2929"/>
   </g>
-  <g transform="translate(218 220)">
+  <g transform="translate(218 160)">
     <g data-chromosome="inversion-after"/>
   </g>
 </svg>

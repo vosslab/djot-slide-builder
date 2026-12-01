@@ -175,20 +175,7 @@ hidden: true
 
 === include: repo:genetics/evergreen/course_evaluations.djot
 
-=== layout: one-panel
-
-# Course Evaluation Response Rate
-
-@body
-
-- Evaluations close Sunday, December 13.
-- As of November 30, 0 of 11 students had responded (0%).
-- If all 11 students respond, the final drops to 89 questions.
-- I can see only the overall response rate.
-
-@citation
-
-Course evaluation dashboard, November 30, 2026.
+=== include: repo:genetics/LECT12/djot/course_evaluation_status_20261130.djot
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

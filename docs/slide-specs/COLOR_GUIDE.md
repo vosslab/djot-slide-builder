@@ -69,8 +69,8 @@ colors illustrate the roles.
 - `subsection`: extra-light full-width center band, medium top/bottom regions, and black centered text.
 - `subsubsection`: dark rectangular center panel, light surrounding edges, and white centered text.
 - `question-ask`: ultra light hexagon across a dark background, with a centered dark red question.
-- `prompt`: rounded icebreaker card with a colored prompt and dark gray examples. Genetics
-  uses Red Dark `#D40000` on a white card with a blue outline for 5.53:1 prompt contrast.
+- `prompt`: Red Dark `#D40000` question on white for 5.53:1 contrast, with dark gray examples
+  in an ultra light course-color rounded card below.
 
 Preserve the course accent's hue and saturation, changing lightness. Keep every step in
 `black -> dark -> medium -> light -> white` at least 2:1, aiming near `21**(1/4)` (2.14:1).

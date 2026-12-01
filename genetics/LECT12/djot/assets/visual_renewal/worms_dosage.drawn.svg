@@ -1,106 +1,169 @@
-<?xml version='1.0' encoding='ascii'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="570" viewBox="0 0 800 570" role="img" aria-labelledby="title desc">
-  <title id="title">Worms dosage compensation</title>
-  <desc id="desc">Chromosome size is separate from expression. Blue bars show relative expression, not chromosome length. In mammals some genes escape X inactivation.</desc>
-  <g id="worms_dosage-drawn-chromosome-1" data-lect12c-chromosome="true" data-lect12c-input="97.5,85,40,165,#A1467E">
-    <defs>
-      <clipPath id="worms_dosage-drawn-chromosome-1-body-body-clip">
-        <path d="M 137.5000,93.0000 L 137.5000,242.0000 L 137.5000,242.0000 L 137.3463,243.5607 L 136.8910,245.0615 L 136.1518,246.4446 L 135.1569,247.6569 L 133.9446,248.6518 L 132.5615,249.3910 L 131.0607,249.8463 L 129.5000,250.0000 L 105.5000,250.0000 L 103.9393,249.8463 L 102.4385,249.3910 L 101.0554,248.6518 L 99.8431,247.6569 L 98.8482,246.4446 L 98.1090,245.0615 L 97.6537,243.5607 L 97.5000,242.0000 L 97.5000,93.0000 L 97.6537,91.4393 L 98.1090,89.9385 L 98.8482,88.5554 L 99.8431,87.3431 L 101.0554,86.3482 L 102.4385,85.6090 L 103.9393,85.1537 L 105.5000,85.0000 L 129.5000,85.0000 L 131.0607,85.1537 L 132.5615,85.6090 L 133.9446,86.3482 L 135.1569,87.3431 L 136.1518,88.5554 L 136.8910,89.9385 L 137.3463,91.4393 L 137.5000,93.0000 Z" clip-rule="evenodd"/>
-      </clipPath>
-    </defs>
-    <g clip-path="url(#worms_dosage-drawn-chromosome-1-body-body-clip)" data-layer="body">
-      <path d="M 117.5,85.0 L 117.5,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
-      <g id="worms_dosage-drawn-chromosome-1-body-region-0" data-source-label="worms_dosage-drawn-chromosome-1/body">
-        <path d="M 117.5,85.0 L 117.5,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="594" viewBox="0 0 684 594" role="img" aria-labelledby="title desc"><title id="title">Worms halve expression from both Xs</title><desc id="desc">XX hermaphrodite: 1 + 1 becomes &#189; + &#189;, matching XO male: 1.</desc><g id="worms" transform="translate(42 -30)" font-family="Atkinson Hyperlegible Next" fill="#243b4b">
+    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="424" y="295" font-size="66" text-anchor="middle">=</text>
+    <g id="worms-group-1">
+      <g data-chromosome="X">
+        <g id="dosage_compensation_summary-drawn-chromosome-1" data-lect12c-chromosome="true" data-lect12c-input="39,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-1-body-body-clip">
+              <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-1-body-body-clip)" data-layer="body">
+            <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-1-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-1/body">
+              <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            </g>
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-1-body-sheen" gradientUnits="userSpaceOnUse" x1="73.0" y1="110.0" x2="39.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 73.0000,110.0000 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-1-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 70.7333,110.0000 L 70.7333,430.0000 L 68.4667,430.0000 L 68.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 44.6667,110.0000 L 44.6667,430.0000 L 41.2667,430.0000 L 41.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 73.0000,110.0000 L 73.0000,119.0667 L 39.0000,119.0667 L 39.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,420.9333 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
+          </g>
+        </g>
       </g>
-      <g data-layer="sheen">
-        <linearGradient id="worms_dosage-drawn-chromosome-1-body-sheen" gradientUnits="userSpaceOnUse" x1="137.5" y1="85.0" x2="97.5" y2="85.0">
-          <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
-          <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
-          <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
-          <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
-        </linearGradient>
-        <path d="M 137.5000,85.0000 L 137.5000,250.0000 L 97.5000,250.0000 L 97.5000,85.0000 Z" fill="url(#worms_dosage-drawn-chromosome-1-body-sheen)"/>
+      <g data-chromosome="X">
+        <g id="dosage_compensation_summary-drawn-chromosome-2" data-lect12c-chromosome="true" data-lect12c-input="87,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-2-body-body-clip">
+              <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-2-body-body-clip)" data-layer="body">
+            <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-2-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-2/body">
+              <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            </g>
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-2-body-sheen" gradientUnits="userSpaceOnUse" x1="121.0" y1="110.0" x2="87.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 121.0000,110.0000 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-2-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 118.7333,110.0000 L 118.7333,430.0000 L 116.4667,430.0000 L 116.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 92.6667,110.0000 L 92.6667,430.0000 L 89.2667,430.0000 L 89.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 121.0000,110.0000 L 121.0000,119.0667 L 87.0000,119.0667 L 87.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,420.9333 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
+          </g>
+        </g>
       </g>
-      <g data-layer="inset-shadows">
-        <path d="M 134.8333,85.0000 L 134.8333,250.0000 L 132.1667,250.0000 L 132.1667,85.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
-        <path d="M 104.1667,85.0000 L 104.1667,250.0000 L 100.1667,250.0000 L 100.1667,85.0000 Z" fill="#000000" fill-opacity=".18"/>
-      </g>
-      <path d="M 137.5000,85.0000 L 137.5000,95.6667 L 97.5000,95.6667 L 97.5000,85.0000 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 137.5000,239.3333 L 137.5000,250.0000 L 97.5000,250.0000 L 97.5000,239.3333 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 137.5000,93.0000 L 137.5000,242.0000 L 137.5000,242.0000 L 137.3463,243.5607 L 136.8910,245.0615 L 136.1518,246.4446 L 135.1569,247.6569 L 133.9446,248.6518 L 132.5615,249.3910 L 131.0607,249.8463 L 129.5000,250.0000 L 105.5000,250.0000 L 103.9393,249.8463 L 102.4385,249.3910 L 101.0554,248.6518 L 99.8431,247.6569 L 98.8482,246.4446 L 98.1090,245.0615 L 97.6537,243.5607 L 97.5000,242.0000 L 97.5000,93.0000 L 97.6537,91.4393 L 98.1090,89.9385 L 98.8482,88.5554 L 99.8431,87.3431 L 101.0554,86.3482 L 102.4385,85.6090 L 103.9393,85.1537 L 105.5000,85.0000 L 129.5000,85.0000 L 131.0607,85.1537 L 132.5615,85.6090 L 133.9446,86.3482 L 135.1569,87.3431 L 136.1518,88.5554 L 136.8910,89.9385 L 137.3463,91.4393 L 137.5000,93.0000 Z" fill="none" stroke="#000000" stroke-width="5.333333333333333" stroke-linejoin="round" data-layer="outline"/>
+      <text x="80" y="489" font-size="34" font-weight="600" text-anchor="middle">XX</text>
     </g>
-  </g>
-  <text x="117.5" y="285" font-family="Atkinson Hyperlegible Next" font-size="24" text-anchor="middle" fill="#222">X</text>
-  <rect x="91.5" y="310" width="52" height="35.0" fill="#076DAD"/>
-  <text x="117.5" y="415" font-family="Atkinson Hyperlegible Next" font-size="23" text-anchor="middle" fill="#222">1/2</text>
-  <g id="worms_dosage-drawn-chromosome-2" data-lect12c-chromosome="true" data-lect12c-input="182.5,85,40,165,#A1467E">
-    <defs>
-      <clipPath id="worms_dosage-drawn-chromosome-2-body-body-clip">
-        <path d="M 222.5000,93.0000 L 222.5000,242.0000 L 222.5000,242.0000 L 222.3463,243.5607 L 221.8910,245.0615 L 221.1518,246.4446 L 220.1569,247.6569 L 218.9446,248.6518 L 217.5615,249.3910 L 216.0607,249.8463 L 214.5000,250.0000 L 190.5000,250.0000 L 188.9393,249.8463 L 187.4385,249.3910 L 186.0554,248.6518 L 184.8431,247.6569 L 183.8482,246.4446 L 183.1090,245.0615 L 182.6537,243.5607 L 182.5000,242.0000 L 182.5000,93.0000 L 182.6537,91.4393 L 183.1090,89.9385 L 183.8482,88.5554 L 184.8431,87.3431 L 186.0554,86.3482 L 187.4385,85.6090 L 188.9393,85.1537 L 190.5000,85.0000 L 214.5000,85.0000 L 216.0607,85.1537 L 217.5615,85.6090 L 218.9446,86.3482 L 220.1569,87.3431 L 221.1518,88.5554 L 221.8910,89.9385 L 222.3463,91.4393 L 222.5000,93.0000 Z" clip-rule="evenodd"/>
-      </clipPath>
-    </defs>
-    <g clip-path="url(#worms_dosage-drawn-chromosome-2-body-body-clip)" data-layer="body">
-      <path d="M 202.5,85.0 L 202.5,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
-      <g id="worms_dosage-drawn-chromosome-2-body-region-0" data-source-label="worms_dosage-drawn-chromosome-2/body">
-        <path d="M 202.5,85.0 L 202.5,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
+    <g id="worms-group-2">
+      <g data-chromosome="X">
+        <g id="dosage_compensation_summary-drawn-chromosome-3" data-lect12c-chromosome="true" data-lect12c-input="274,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-3-body-body-clip">
+              <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-3-body-body-clip)" data-layer="body">
+            <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-3-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-3/body">
+              <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            </g>
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-3-body-sheen" gradientUnits="userSpaceOnUse" x1="308.0" y1="110.0" x2="274.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 308.0000,110.0000 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-3-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 305.7333,110.0000 L 305.7333,430.0000 L 303.4667,430.0000 L 303.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 279.6667,110.0000 L 279.6667,430.0000 L 276.2667,430.0000 L 276.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 308.0000,110.0000 L 308.0000,119.0667 L 274.0000,119.0667 L 274.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,420.9333 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
+          </g>
+        </g>
       </g>
-      <g data-layer="sheen">
-        <linearGradient id="worms_dosage-drawn-chromosome-2-body-sheen" gradientUnits="userSpaceOnUse" x1="222.5" y1="85.0" x2="182.5" y2="85.0">
-          <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
-          <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
-          <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
-          <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
-        </linearGradient>
-        <path d="M 222.5000,85.0000 L 222.5000,250.0000 L 182.5000,250.0000 L 182.5000,85.0000 Z" fill="url(#worms_dosage-drawn-chromosome-2-body-sheen)"/>
+      <g data-chromosome="X">
+        <g id="dosage_compensation_summary-drawn-chromosome-4" data-lect12c-chromosome="true" data-lect12c-input="322,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-4-body-body-clip">
+              <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-4-body-body-clip)" data-layer="body">
+            <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-4-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-4/body">
+              <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            </g>
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-4-body-sheen" gradientUnits="userSpaceOnUse" x1="356.0" y1="110.0" x2="322.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 356.0000,110.0000 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-4-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 353.7333,110.0000 L 353.7333,430.0000 L 351.4667,430.0000 L 351.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 327.6667,110.0000 L 327.6667,430.0000 L 324.2667,430.0000 L 324.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 356.0000,110.0000 L 356.0000,119.0667 L 322.0000,119.0667 L 322.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,420.9333 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
+          </g>
+        </g>
       </g>
-      <g data-layer="inset-shadows">
-        <path d="M 219.8333,85.0000 L 219.8333,250.0000 L 217.1667,250.0000 L 217.1667,85.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
-        <path d="M 189.1667,85.0000 L 189.1667,250.0000 L 185.1667,250.0000 L 185.1667,85.0000 Z" fill="#000000" fill-opacity=".18"/>
-      </g>
-      <path d="M 222.5000,85.0000 L 222.5000,95.6667 L 182.5000,95.6667 L 182.5000,85.0000 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 222.5000,239.3333 L 222.5000,250.0000 L 182.5000,250.0000 L 182.5000,239.3333 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 222.5000,93.0000 L 222.5000,242.0000 L 222.5000,242.0000 L 222.3463,243.5607 L 221.8910,245.0615 L 221.1518,246.4446 L 220.1569,247.6569 L 218.9446,248.6518 L 217.5615,249.3910 L 216.0607,249.8463 L 214.5000,250.0000 L 190.5000,250.0000 L 188.9393,249.8463 L 187.4385,249.3910 L 186.0554,248.6518 L 184.8431,247.6569 L 183.8482,246.4446 L 183.1090,245.0615 L 182.6537,243.5607 L 182.5000,242.0000 L 182.5000,93.0000 L 182.6537,91.4393 L 183.1090,89.9385 L 183.8482,88.5554 L 184.8431,87.3431 L 186.0554,86.3482 L 187.4385,85.6090 L 188.9393,85.1537 L 190.5000,85.0000 L 214.5000,85.0000 L 216.0607,85.1537 L 217.5615,85.6090 L 218.9446,86.3482 L 220.1569,87.3431 L 221.1518,88.5554 L 221.8910,89.9385 L 222.3463,91.4393 L 222.5000,93.0000 Z" fill="none" stroke="#000000" stroke-width="5.333333333333333" stroke-linejoin="round" data-layer="outline"/>
+      <text x="315" y="489" font-size="34" font-weight="600" text-anchor="middle">XX</text>
     </g>
-  </g>
-  <text x="202.5" y="285" font-family="Atkinson Hyperlegible Next" font-size="24" text-anchor="middle" fill="#222">X</text>
-  <rect x="176.5" y="310" width="52" height="35.0" fill="#076DAD"/>
-  <text x="202.5" y="415" font-family="Atkinson Hyperlegible Next" font-size="23" text-anchor="middle" fill="#222">1/2</text>
-  <text x="160" y="500" font-family="Atkinson Hyperlegible Next" font-size="26" text-anchor="middle" fill="#222">1/2 + 1/2 = 1</text>
-  <g id="worms_dosage-drawn-chromosome-3" data-lect12c-chromosome="true" data-lect12c-input="560.0,85,40,165,#A1467E">
-    <defs>
-      <clipPath id="worms_dosage-drawn-chromosome-3-body-body-clip">
-        <path d="M 600.0000,93.0000 L 600.0000,242.0000 L 600.0000,242.0000 L 599.8463,243.5607 L 599.3910,245.0615 L 598.6518,246.4446 L 597.6569,247.6569 L 596.4446,248.6518 L 595.0615,249.3910 L 593.5607,249.8463 L 592.0000,250.0000 L 568.0000,250.0000 L 566.4393,249.8463 L 564.9385,249.3910 L 563.5554,248.6518 L 562.3431,247.6569 L 561.3482,246.4446 L 560.6090,245.0615 L 560.1537,243.5607 L 560.0000,242.0000 L 560.0000,93.0000 L 560.1537,91.4393 L 560.6090,89.9385 L 561.3482,88.5554 L 562.3431,87.3431 L 563.5554,86.3482 L 564.9385,85.6090 L 566.4393,85.1537 L 568.0000,85.0000 L 592.0000,85.0000 L 593.5607,85.1537 L 595.0615,85.6090 L 596.4446,86.3482 L 597.6569,87.3431 L 598.6518,88.5554 L 599.3910,89.9385 L 599.8463,91.4393 L 600.0000,93.0000 Z" clip-rule="evenodd"/>
-      </clipPath>
-    </defs>
-    <g clip-path="url(#worms_dosage-drawn-chromosome-3-body-body-clip)" data-layer="body">
-      <path d="M 580.0,85.0 L 580.0,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
-      <g id="worms_dosage-drawn-chromosome-3-body-region-0" data-source-label="worms_dosage-drawn-chromosome-3/body">
-        <path d="M 580.0,85.0 L 580.0,250.0" fill="none" stroke="#A1467E" stroke-width="40.0" stroke-linecap="butt" stroke-linejoin="round"/>
+    <g id="worms-group-3">
+      <g data-chromosome="X">
+        <g id="dosage_compensation_summary-drawn-chromosome-5" data-lect12c-chromosome="true" data-lect12c-input="501,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-5-body-body-clip">
+              <path d="M 535.0000,116.8000 L 535.0000,423.2000 L 535.0000,423.2000 L 534.8693,424.5266 L 534.4824,425.8022 L 533.8540,426.9779 L 533.0083,428.0083 L 531.9779,428.8540 L 530.8022,429.4824 L 529.5266,429.8693 L 528.2000,430.0000 L 507.8000,430.0000 L 506.4734,429.8693 L 505.1978,429.4824 L 504.0221,428.8540 L 502.9917,428.0083 L 502.1460,426.9779 L 501.5176,425.8022 L 501.1307,424.5266 L 501.0000,423.2000 L 501.0000,116.8000 L 501.1307,115.4734 L 501.5176,114.1978 L 502.1460,113.0221 L 502.9917,111.9917 L 504.0221,111.1460 L 505.1978,110.5176 L 506.4734,110.1307 L 507.8000,110.0000 L 528.2000,110.0000 L 529.5266,110.1307 L 530.8022,110.5176 L 531.9779,111.1460 L 533.0083,111.9917 L 533.8540,113.0221 L 534.4824,114.1978 L 534.8693,115.4734 L 535.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-5-body-body-clip)" data-layer="body">
+            <path d="M 518.0,110.0 L 518.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-5-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-5/body">
+              <path d="M 518.0,110.0 L 518.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            </g>
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-5-body-sheen" gradientUnits="userSpaceOnUse" x1="535.0" y1="110.0" x2="501.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 535.0000,110.0000 L 535.0000,430.0000 L 501.0000,430.0000 L 501.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-5-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 532.7333,110.0000 L 532.7333,430.0000 L 530.4667,430.0000 L 530.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 506.6667,110.0000 L 506.6667,430.0000 L 503.2667,430.0000 L 503.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 535.0000,110.0000 L 535.0000,119.0667 L 501.0000,119.0667 L 501.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 535.0000,420.9333 L 535.0000,430.0000 L 501.0000,430.0000 L 501.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 535.0000,116.8000 L 535.0000,423.2000 L 535.0000,423.2000 L 534.8693,424.5266 L 534.4824,425.8022 L 533.8540,426.9779 L 533.0083,428.0083 L 531.9779,428.8540 L 530.8022,429.4824 L 529.5266,429.8693 L 528.2000,430.0000 L 507.8000,430.0000 L 506.4734,429.8693 L 505.1978,429.4824 L 504.0221,428.8540 L 502.9917,428.0083 L 502.1460,426.9779 L 501.5176,425.8022 L 501.1307,424.5266 L 501.0000,423.2000 L 501.0000,116.8000 L 501.1307,115.4734 L 501.5176,114.1978 L 502.1460,113.0221 L 502.9917,111.9917 L 504.0221,111.1460 L 505.1978,110.5176 L 506.4734,110.1307 L 507.8000,110.0000 L 528.2000,110.0000 L 529.5266,110.1307 L 530.8022,110.5176 L 531.9779,111.1460 L 533.0083,111.9917 L 533.8540,113.0221 L 534.4824,114.1978 L 534.8693,115.4734 L 535.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
+          </g>
+        </g>
       </g>
-      <g data-layer="sheen">
-        <linearGradient id="worms_dosage-drawn-chromosome-3-body-sheen" gradientUnits="userSpaceOnUse" x1="600.0" y1="85.0" x2="560.0" y2="85.0">
-          <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
-          <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
-          <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
-          <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
-        </linearGradient>
-        <path d="M 600.0000,85.0000 L 600.0000,250.0000 L 560.0000,250.0000 L 560.0000,85.0000 Z" fill="url(#worms_dosage-drawn-chromosome-3-body-sheen)"/>
-      </g>
-      <g data-layer="inset-shadows">
-        <path d="M 597.3333,85.0000 L 597.3333,250.0000 L 594.6667,250.0000 L 594.6667,85.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
-        <path d="M 566.6667,85.0000 L 566.6667,250.0000 L 562.6667,250.0000 L 562.6667,85.0000 Z" fill="#000000" fill-opacity=".18"/>
-      </g>
-      <path d="M 600.0000,85.0000 L 600.0000,95.6667 L 560.0000,95.6667 L 560.0000,85.0000 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 600.0000,239.3333 L 600.0000,250.0000 L 560.0000,250.0000 L 560.0000,239.3333 Z" fill="#888888" data-layer="telomere"/>
-      <path d="M 600.0000,93.0000 L 600.0000,242.0000 L 600.0000,242.0000 L 599.8463,243.5607 L 599.3910,245.0615 L 598.6518,246.4446 L 597.6569,247.6569 L 596.4446,248.6518 L 595.0615,249.3910 L 593.5607,249.8463 L 592.0000,250.0000 L 568.0000,250.0000 L 566.4393,249.8463 L 564.9385,249.3910 L 563.5554,248.6518 L 562.3431,247.6569 L 561.3482,246.4446 L 560.6090,245.0615 L 560.1537,243.5607 L 560.0000,242.0000 L 560.0000,93.0000 L 560.1537,91.4393 L 560.6090,89.9385 L 561.3482,88.5554 L 562.3431,87.3431 L 563.5554,86.3482 L 564.9385,85.6090 L 566.4393,85.1537 L 568.0000,85.0000 L 592.0000,85.0000 L 593.5607,85.1537 L 595.0615,85.6090 L 596.4446,86.3482 L 597.6569,87.3431 L 598.6518,88.5554 L 599.3910,89.9385 L 599.8463,91.4393 L 600.0000,93.0000 Z" fill="none" stroke="#000000" stroke-width="5.333333333333333" stroke-linejoin="round" data-layer="outline"/>
+      <text x="518" y="489" font-size="34" font-weight="600" text-anchor="middle">XO</text>
     </g>
-  </g>
-  <text x="580.0" y="285" font-family="Atkinson Hyperlegible Next" font-size="24" text-anchor="middle" fill="#222">X</text>
-  <rect x="554.0" y="310" width="52" height="70" fill="#076DAD"/>
-  <text x="580.0" y="415" font-family="Atkinson Hyperlegible Next" font-size="23" text-anchor="middle" fill="#222">1</text>
-  <text x="580" y="500" font-family="Atkinson Hyperlegible Next" font-size="26" text-anchor="middle" fill="#222">1</text>
-  <text x="390" y="390" font-family="Atkinson Hyperlegible Next" font-size="54" text-anchor="middle" fill="#222">=</text>
-  <text x="400" y="35" font-family="Atkinson Hyperlegible Next" font-size="27" text-anchor="middle" fill="#222">Worms: equalize X-linked expression</text>
-  <text x="400" y="550" font-family="Atkinson Hyperlegible Next" font-size="25" text-anchor="middle" fill="#222">Blue bars: relative expression</text>
-</svg>
+    <text x="80.0" y="76" font-size="23" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">Without compensation</text><text x="80.0" y="519" font-size="25" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">hermaphrodite</text><text x="80.0" y="565" font-size="34" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">1 + 1</text><text x="315.0" y="76" font-size="23" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">Compensated</text><text x="315.0" y="519" font-size="25" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">hermaphrodite</text><text x="315.0" y="565" font-size="34" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">&#189; + &#189;</text><text x="518.0" y="76" font-size="23" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">Other sex</text><text x="518.0" y="519" font-size="25" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">male</text><text x="518.0" y="565" font-size="34" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">1</text><text x="200" y="247" font-size="22" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">Halve output</text></g>
+  <text x="342" y="582" font-size="20" fill="#233345" text-anchor="middle" font-family="Atkinson Hyperlegible Next">Relative X-linked expression</text></svg>

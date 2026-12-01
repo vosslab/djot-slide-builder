@@ -71,23 +71,16 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 	prompt_rectangle = slide_lib.layout_primitives.LogicalRectangle(
 		155, 190 if title else 155, 970, 165 if title else 200)
 	examples_rectangle = slide_lib.layout_primitives.LogicalRectangle(155, 390, 970, 315)
-	prompt_color = ANSWER
 	card_style = slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT,
 		slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT, 1,
 		slide_lib.layout_primitives.LinePattern.NONE, 22)
-	if theme.color_theme_name == "genetics":
-		# Palette Red Dark needs a white surface to meet the 5.5:1 house target.
-		prompt_color = "D40000"
-		card_style = slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.DECORATION,
-			slide_lib.layout_primitives.StyleRole.SUBSUBSECTION, 2,
-			slide_lib.layout_primitives.LinePattern.SOLID, 22)
 	panel = slide_lib.layout_content.ShapeContent(slide_lib.layout_primitives.ShapeKind.ROUNDED_RECTANGLE,
 		card_style,
 		slide_lib.layout_primitives.ObjectAccessibility(decorative=True))
 	objects = [slide_lib.layout_model.LayoutObject("prompt-card",
 		slide_lib.layout_primitives.PresentationRole.GRAPHIC,
 		slide_lib.layout_primitives.StyleRole.DECORATION,
-		slide_lib.layout_primitives.LogicalRectangle(105, 140, 1070, 605),
+		slide_lib.layout_primitives.LogicalRectangle(105, 365, 1070, 380),
 		slide_lib.layout_primitives.ObjectLayer.DECORATION, 0, 0, panel,
 		origin=slide_lib.layout_primitives.LayoutObjectOrigin.THEME)]
 	slots = []
@@ -96,7 +89,7 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 		regions.append(("title", (title,),
 			slide_lib.layout_primitives.LogicalRectangle(110, 55, 1060, 70), 36.0, "172033", True))
 	for name, rectangle, preferred, color, bold in (
-			("prompt", prompt_rectangle, 40.0, prompt_color, True),
+			("prompt", prompt_rectangle, 40.0, "D40000", True),
 			("examples", examples_rectangle, 26.0, "333333", False)):
 		cell = next(cell for cell in source.cells if cell.name == name)
 		regions.append((name, cell.blocks, rectangle, preferred, color, bold))
@@ -129,7 +122,10 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 			slide_lib.layout_primitives.ObjectLayer.LAYOUT, order + 1, order, text, frame,
 			name, name, placeholder, location,
 			slide_lib.layout_object_builders.reveal_targets(name, blocks, order)))
-	return _slide(source, index, contract, slots, objects)
+	# Red Dark meets the 5.5:1 contrast target on white.
+	surface = slide_lib.layout_primitives.SlideSurface(
+		background_role=slide_lib.layout_primitives.StyleRole.DECORATION)
+	return _slide(source, index, contract, slots, objects, surface)
 
 
 #============================================

@@ -2,8 +2,7 @@
 """Refresh LECT12C chromosomes while retaining authored labels and diagram geometry.
 
 Run with source source_me.sh && python3 genetics/LECT12/djot/lect12c_chromosome_recipes.py.
-Condensed Barr bodies,
-expression bars, and the source-backed gene distribution map retain their own forms.
+Condensed Barr bodies and the source-backed gene distribution map retain their own forms.
 """
 
 import pathlib
@@ -127,6 +126,45 @@ def _line(x1: float, y1: float, x2: float, y2: float) -> str:
 
 
 #============================================
+def _write_dosage_details(summary_path: pathlib.Path) -> None:
+	"""Use the summary's chromosome states to show each mechanism at teaching size."""
+	comparisons = {
+		'worms': ('Worms halve expression from both Xs', 'XX hermaphrodite', 'XO male', 'Halve output',
+			('1 + 1', '\u00bd + \u00bd', '1')),
+		'flies': ('Fruit flies double expression from the male X', 'XY male', 'XX female', 'Double output',
+			('1', '2', '1 + 1')),
+		'mammals': ('Mammals inactivate one X', 'XX female', 'XY male', 'Silence one X',
+			('2 active Xs', '1 active X', '1 active X')),
+	}
+	for panel in svg_tools._xml.read(summary_path).findall(f'{{{NS}}}g'):
+		organism = panel.attrib['id']
+		title, changing, reference, action, expression = comparisons[organism]
+		for child in list(panel):
+			if child.tag == f'{{{NS}}}rect' or (child.tag == f'{{{NS}}}text' and child.text != '='):
+				panel.remove(child)
+		panel.set('transform', 'translate(42 -30)')
+		for case, (stage, genotype, activity) in enumerate(zip(
+				('Without compensation', 'Compensated', 'Other sex'),
+				(changing, changing, reference), expression, strict=True), start=1):
+			group = panel.find(f'{{{NS}}}g[@id="{organism}-group-{case}"]')
+			label = group.find(f'{{{NS}}}text')
+			x = float(label.attrib['x'])
+			label.text, sex = genotype.split(' ', maxsplit=1)
+			label.set('font-size', '34')
+			panel.append(svg_tools._xml.parse(_label(x, 76, stage, 23)))
+			panel.append(svg_tools._xml.parse(_label(x, 519, sex, 25)))
+			panel.append(svg_tools._xml.parse(_label(x, 565, activity, 34)))
+		panel.append(svg_tools._xml.parse(_label(200, 247, action, 22)))
+		if organism == 'mammals':
+			panel.append(svg_tools._xml.parse(_label(207, 414, 'Barr body', 22)))
+			panel.append(svg_tools._xml.parse(_line(254, 405, 270, 405)))
+		description = f'{changing}: {expression[0]} becomes {expression[1]}, matching {reference}: {expression[2]}.'
+		key = 'Active X chromosomes' if organism == 'mammals' else 'Relative X-linked expression'
+		drawing.write_svg(ROOT / 'visual_renewal' / f'{organism}_dosage.drawn.svg', 684, 594, title,
+			description, lxml.etree.tostring(panel, encoding='unicode') + _label(342, 582, key, 20))
+
+
+#============================================
 def _x_glyph(name: str, model: topology.Chromatid, x: float, y: float,
 	palette: dict[tuple[str, str], str], *, expressed: bool) -> str:
 	"""Show the same X material as an open rod or a compact Barr body."""
@@ -236,13 +274,10 @@ def _write_par_crossover() -> None:
 #============================================
 def main() -> None:
 	"""Regenerate every live LECT12C chromosome schematic from stable source inputs."""
-	for name in ('worms_dosage', 'flies_dosage', 'mammals_dosage'):
-		output = ROOT / 'visual_renewal' / f'{name}.drawn.svg'
-		shutil.copyfile(SOURCE_ARTWORK / f'{name}.drawn.svg', output)
-		refresh(output)
 	output = ROOT / 'lect12c-sex_dosage/dosage_compensation_summary.drawn.svg'
 	shutil.copyfile(SOURCE_ARTWORK / output.name, output)
 	refresh(output)
+	_write_dosage_details(output)
 	_write_inactivation()
 	_write_calico()
 	_write_par_crossover()

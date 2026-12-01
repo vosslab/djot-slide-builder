@@ -27,11 +27,17 @@ Use `lect##a-<course>_agenda.djot` for agenda-only decks. ODP and PDF exports us
 
 1. Title page: lecture number/letter, Announcements, instructor, and lecture date.
 2. Today's Agenda: topics and activities in the current content decks.
-3. Weather: saved NWS Chicago stories, one slide per published option.
-4. Icebreaker: fun content-related prompt, with concrete examples and suggestions.
-5. Next Week: dated lookahead to the next week of class; use Next Class when a break intervenes.
+3. Today is ...: one observance selected for the lecture date, with a short hook.
+4. Weather: saved NWS Chicago stories, one slide per published option.
+5. Icebreaker: fun content-related prompt, with concrete examples and suggestions.
+6. Next Week: dated lookahead to the next week of class; use Next Class when a break intervenes.
 
-Keep this opening before the first section divider. Choose a fun question tangentially related
+Keep this opening before the first section divider. For each weekly `lect##a` announcement deck,
+run `source source_me.sh && python3 tools/pick_cool_day.py YYYY-MM-DD` with the lecture date.
+Reuse or save the selected slide under [../../shared/README.md](../../shared/README.md) and include
+it in the weekly master. Give it sourced trivia and a relevant image when available.
+
+Choose a fun icebreaker question tangentially related
 to some aspect of the week's content. Check all earlier icebreakers in the same course and semester, including source decks
 when Djot is unavailable. Never repeat a prompt or reword the same question. The manager
 is responsible for this check; recent-lecture checks alone are insufficient. Select or adapt a prompt from

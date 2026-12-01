@@ -106,17 +106,17 @@ One possible result of chromosomal breakage is for a fragment to join a non-homo
 
 # Deletions
 
-=== layout: two-panels
+=== layout: stacked-panels
 
 # *Deletion Detection in Humans*
 
-@left
+@top
 
 ![SNP arrays and comparative genomic hybridization workflows](assets/lect12d-chromo_alter_1-deletions/array_comparison_workflow_toolkit.drawn.svg)
 
 ![Original measured copy-number trace](assets/lect12d-chromo_alter_1-deletions/array_trace.evidence.png)
 
-@right
+@bottom
 
 - Deletions can be detected in humans with 23andMe like SNP microarray chips
 - If regions of SNPs are missing from the analysis, a deletion is likely present.

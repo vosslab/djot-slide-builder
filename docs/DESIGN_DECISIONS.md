@@ -10,9 +10,9 @@ the reasoning a later reader needs. Guidance Neil Voss states belongs in
 ### Open prompts own their emphasis
 
 **Decision.** Use the `prompt` layout's required question and examples slots for icebreakers and
-open discussions. Render the question prominently in dark red and its supporting paragraphs/lists
-in dark gray, inside an ultra light course-color rounded card. Keep both visible by
-default and brief participation cues with the examples.
+open discussions. Render the question prominently in Red Dark on white and its supporting
+paragraphs and lists in dark gray on an ultra light course-color rounded card. Keep both visible
+by default and brief participation cues with the examples.
 
 **Why.** A reusable layout preserves the question/examples hierarchy while authors write plain text.
 

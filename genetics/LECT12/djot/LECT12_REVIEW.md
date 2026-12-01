@@ -56,6 +56,12 @@ The chromosome SVG scope, placements, and source-backed corrections are in
   capacity advisories were checked in the PDF. The existing advisories range from 19.25
   to 19.75 pt against a 20 pt floor for contact, quiz format, biochemistry, and film course copy.
 
+## December 1 dosage slide review
+
+- LECT12C PDF page 66 (original page 64), "Larger Summary with ZW," uses `big-image`.
+  Compared the rendered table with the original and verified the editable caption and linked
+  source below it. Cleared the import review marker for this slide.
+
 ## Historical conversion review
 
 Historical review: this bundle became LECT12 on November 14, 2026. Original lecture

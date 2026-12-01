@@ -34,8 +34,8 @@ own `evergreen/` folder; single-lecture content and dated snapshots stay with th
 - [icebreakers.yaml](icebreakers.yaml): reusable icebreaker prompts and concrete examples.
   Choose a fun connection to the week's content and use **Icebreaker** for face-to-face classes,
   including Genetics. Use `layout: prompt` and copy the entry's body fragment below the title;
-  its `@prompt` and `@examples` slots inherit dark red question and dark gray supporting text inside
-  an ultra light course-color rounded card.
+  its `@prompt` slot inherits Red Dark on white and its `@examples` slot inherits dark gray on an
+  ultra light course-color rounded card.
   Check the whole course semester; never repeat a prompt or reword the same question.
   If freshness cannot be established, use a visible REPLACEME prompt and `@replaceme`. New options cover food classification, look-alike
   mix-ups, missing pairs, unhelpful directions, group traditions, and movie perspectives.

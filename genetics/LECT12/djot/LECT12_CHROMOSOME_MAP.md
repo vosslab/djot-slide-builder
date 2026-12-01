@@ -27,14 +27,14 @@ photographs, measured maps, and molecular tracks outside this table retain their
 | B | `lect12b-polyploidy/allopolyploid_single.drawn.svg` | 36 / 35 | `make_polyploidy_chromosomes.py` | - | Distinct parental genome identities |
 | B | `lect12b-polyploidy/auto_allopolyploid_comparison.drawn.svg` | 37 / 36 | `make_polyploidy_chromosomes.py` | C43 | Autopolyploid and allopolyploid parentage contrast |
 | B | `lect12b-polyploidy/colchicine_chromosome_doubling.drawn.svg` | 41 / 40 | `make_polyploidy_chromosomes.py` | - | Doubling state and labels |
-| C | `visual_renewal/worms_dosage.drawn.svg` | 10 / 10 | `lect12c_chromosome_recipes.py` | - | Source count, color, and inactive-X state |
-| C | `visual_renewal/flies_dosage.drawn.svg` | 11 / 11 | `lect12c_chromosome_recipes.py` | - | Source count, color, and inactive-X state |
-| C | `visual_renewal/mammals_dosage.drawn.svg` | 12 / 12 | `lect12c_chromosome_recipes.py` | - | Source count, color, and inactive-X state |
+| C | `visual_renewal/worms_dosage.drawn.svg` | 10 / 10 | `lect12c_chromosome_recipes.py` | - | Shared summary artwork; both Xs in an XX hermaphrodite contribute half |
+| C | `visual_renewal/flies_dosage.drawn.svg` | 11 / 11 | `lect12c_chromosome_recipes.py` | - | Shared summary artwork; the single male X doubles expression |
+| C | `visual_renewal/mammals_dosage.drawn.svg` | 12 / 12 | `lect12c_chromosome_recipes.py` | - | Shared summary artwork; the inactive X remains as a Barr body |
 | C | `visual_renewal/x_inactivation_lineages.drawn.svg` | 14 / 14 | `lect12c_chromosome_recipes.py` | C44 | Same X copies through lineage and Barr-body state |
 | C | `visual_renewal/calico_x_lineages.drawn.svg` | 19 / 19 | `lect12c_chromosome_recipes.py` | C45 | Allele identity and active/inactive X state |
 | C | `lect12c-sex_dosage/dosage_compensation_summary.drawn.svg` | 22 / 22 | `lect12c_chromosome_recipes.py` | - | Source count, color, and inactive-X state |
 | C | `visual_renewal/pseudoautosomal_crossover.drawn.svg` | 25 / 25 | `lect12c_chromosome_recipes.py` | C46 | Reciprocal tips exchanged inside PAR; X and Y length relation |
-| C | `visual_renewal/ploidy_sets_nomenclature.drawn.svg` | 50 / 50 | `make_polyploidy_chromosomes.py` | - | B-owned shared notation figure and source labels |
+| C | `visual_renewal/ploidy_sets_nomenclature.drawn.svg` | 49 / 49 | `make_polyploidy_chromosomes.py` | - | B-owned shared notation figure and source labels |
 | D | `lect12d-chromo_alter_1-deletions/deletion_overview.drawn.svg` | 5, 15 / 5, 15 | `lect12d_chromosome_recipes.py` | C47 | Deleted interval, shortened product, and cut positions |
 | D | `lect12d-chromo_alter_1-deletions/duplication_overview.drawn.svg` | 6 / 6 | `lect12d_chromosome_recipes.py` | - | Duplicated interval and product order |
 | D | `lect12d-chromo_alter_1-deletions/inversion_overview.drawn.svg` | 7 / 7 | `lect12d_chromosome_recipes.py` | - | Reversed interval and centromere relation |
