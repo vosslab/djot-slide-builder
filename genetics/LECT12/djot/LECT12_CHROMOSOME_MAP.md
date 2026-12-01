@@ -53,9 +53,9 @@ measured maps, and molecular tracks outside this table retain their current form
 | E | `lect12d-chromo_alter_1-deletions/duplication_overview.drawn.svg` | 6 / 6 | `lect12d_chromosome_recipes.py` | - | Shared 12D drawing with white gene labels and the duplicated B-C interval |
 | E | `lect12e-chromo_alter_2-duplications/unequal_tandem_crossover.drawn.svg` | 7, 26 / 7, 26 | `lect12e_chromosome_recipes.py` | C53 | Repeat labels across stages, 2, 1, 3, 2 copies, reciprocal ancestry, one centromere each |
 | E | `lect12e-chromo_alter_2-duplications/opsin_arrays.drawn.svg` | 10 / 10 | `lect12e_chromosome_recipes.py` | C54 | Whole-X bands and leader to r + 1-3 g arrays |
-| E | `lect12e-chromo_alter_2-duplications/opsin_unequal_crossover.drawn.svg` | 11 / 11 | `lect12e_opsin_recipes.py` | - | Exchange between genes gives r and r-g-g products |
-| E | `lect12e-chromo_alter_2-duplications/opsin_hybrid_vision_outcomes.drawn.svg` | 15 / 15 | `lect12e_opsin_recipes.py` | - | One gene card per intact gene or hybrid, with both hybrid directions and their associated phenotypes |
-| E | `lect12e-chromo_alter_2-duplications/copy_number_interval.drawn.svg` | 27 / 27 | `lect12e_chromosome_recipes.py` | - | Gene cards show ABCDE to ABCCDE, with the centromere between A and B |
+| E | `lect12e-chromo_alter_2-duplications/opsin_unequal_crossover.drawn.svg` | 11 / 11 | `lect12e_opsin_recipes.py` | - | Red and green gene cards show r and r-g-g products; body colors identify source DNA |
+| E | `lect12e-chromo_alter_2-duplications/opsin_hybrid_vision_outcomes.drawn.svg` | 15 / 15 | `lect12e_opsin_recipes.py` | - | Amber cards identify single hybrid genes; g/r and r/g distinguish their directions and associated phenotypes |
+| E | `lect12e-chromo_alter_2-duplications/copy_number_interval.drawn.svg` | 27 / 27 | `lect12e_chromosome_recipes.py` | - | Purple cards and arrows trace ABCDE to ABCCDE; the centromere remains between A and B |
 
 ## Source-backed corrections applied
 

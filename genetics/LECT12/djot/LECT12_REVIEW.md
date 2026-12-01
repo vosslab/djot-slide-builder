@@ -60,11 +60,13 @@ The chromosome SVG scope, placements, and source-backed corrections are in
 
 The four- and six-gene examples use `make_deletions` from BPQ's
 `deletion_mutant_random.py` with seeds 1203 and 1205, followed by one shuffle of the
-deletion rows. The numbered-band example, book problem 8.14, and the two challenge
-questions retain their source data. BPQ's `deletionlib` produced the HTML deletion
-maps and complementation tables. Playwright captured them as PNGs in
+deletion rows. The numbered-band example, the third deletion quiz question (from problem 8.14),
+and the two challenge questions retain their source data. BPQ's `deletionlib` produced the HTML
+deletion maps and complementation tables. Playwright captured them as PNGs in
 `assets/lect12d-chromo_alter_1-deletions/bpq/`. The slide source keeps the row
-memberships in the image descriptions and the reasoning in editable text.
+memberships in the image descriptions and the reasoning in editable text. Interim steps show
+only the rows they compare, with the original row numbers and column headers. The problem and
+final check slides show all rows.
 
 ## December 1 dosage slide review
 

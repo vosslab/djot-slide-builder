@@ -403,29 +403,37 @@ def test_dividers_preserve_course_color_and_background_contrast(
 
 #============================================
 @pytest.mark.parametrize("course", slide_lib.presentation_theme.color_theme_names())
-def test_icebreaker_prompt_red_meets_house_contrast(tmp_path: pathlib.Path, course: str) -> None:
-	"""Keep the shared red readable above the course-color examples card."""
+@pytest.mark.parametrize("title", ("# Icebreaker\n\n", ""))
+def test_icebreaker_prompt_uses_separate_readable_cards(
+		tmp_path: pathlib.Path, course: str, title: str) -> None:
+	"""Keep the prompt and examples in separate cards with readable text."""
 	source_path = tmp_path / "icebreaker.djot"
-	source_path.write_text(f"color-theme: {course}\n\n=== layout: prompt\n\n# Icebreaker\n\n"
+	source_path.write_text(f"color-theme: {course}\n\n=== layout: prompt\n\n{title}"
 		"@prompt\n\nWhat is your example?\n\n@examples\n\n- A sample answer.\n", encoding="utf-8")
 	theme = slide_lib.presentation_theme.default_theme(course)
 	plan = slide_lib.layout_engine.compile_layout_deck(
 		slide_lib.djot_parser.parse_deck(source_path), theme).plan
 	slide = plan.slides[0]
 	objects = {item.object_id: item for item in slide.objects}
-	card = objects["prompt-card"]
-	prompt = objects["prompt"]
-	assert isinstance(card.content, content.ShapeContent)
-	assert isinstance(prompt.content, content.TextContent)
-	assert card.content.style.fill_role is primitives.StyleRole.ULTRA_LIGHT
-	assert theme.top_band_height <= prompt.rectangle.y
-	assert prompt.rectangle.y + prompt.rectangle.height <= card.rectangle.y
-	assert slide.surface.background_role is not None
-	background = exporter._color_for(slide.surface.background_role, theme)
-	run = prompt.content.paragraphs[0].inlines[0]
-	assert isinstance(run, content.TextRun)
-	assert run.style.foreground == "D40000"
-	assert (relative_luminance(background) + 0.05) / (relative_luminance(run.style.foreground) + 0.05) >= 5.5
+	question_card = objects["question-card"].rectangle
+	examples_card = objects["examples-card"].rectangle
+	assert theme.top_band_height <= question_card.y
+	assert question_card.y + question_card.height < examples_card.y
+	for name, card_name, fill, foreground in (
+			("prompt", "question-card", primitives.StyleRole.DECORATION, "D40000"),
+			("examples", "examples-card", primitives.StyleRole.ULTRA_LIGHT, "333333")):
+		card = objects[card_name]
+		text = objects[name]
+		assert isinstance(card.content, content.ShapeContent)
+		assert card.content.style.fill_role is fill
+		assert card.rectangle.y < text.rectangle.y
+		assert text.rectangle.y + text.rectangle.height < card.rectangle.y + card.rectangle.height
+		assert isinstance(text.content, content.TextContent)
+		run = text.content.paragraphs[0].inlines[0]
+		assert isinstance(run, content.TextRun)
+		assert run.style.foreground == foreground
+		background = exporter._color_for(fill, theme)
+		assert (relative_luminance(background) + 0.05) / (relative_luminance(foreground) + 0.05) >= 5.5
 
 #============================================
 def test_cascade_reveal_targets_resolve_to_native_paragraph_ids(tmp_path: pathlib.Path) -> None:

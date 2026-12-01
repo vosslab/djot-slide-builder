@@ -10,7 +10,7 @@ from svg_tools import chromosomes
 
 FONT = 'Atkinson Hyperlegible Next'
 INK = '#344651'
-MAP_BODY = '#54798D'
+MAP_BODY = '#666666'
 MISSING = '#CC0066'
 
 
@@ -38,7 +38,7 @@ def deletion_overview(output_dir: Path) -> None:
 	removed, right = topology.split(remainder, 1/5)
 	deleted = topology.join(left, right)
 	topology.validate_conservation((intact,), (deleted, removed))
-	palette = {(intact.id, label): '#B48CDE' if label == 'D' else '#D9C9EF'
+	palette = {(intact.id, label): '#460a5c' if label == 'D' else '#b731e7'
 		for label in labels}
 	body = []
 	for name, model, y in (('before', intact, 94), ('after', deleted, 183)):
@@ -130,7 +130,7 @@ def _reference(name: str, left: float, right: float, starts: list[tuple[float, s
 def _evidence_row(reference: topology.Chromatid, name: str, y: float, left: float,
 		interval: tuple[float, float] | None = None, expected: tuple[str, ...] | None = None) -> str:
 	source = reference.spans[0].source
-	palette = {(source.id, region.id): '#B8C0C8' for region in source.regions}
+	palette = {(source.id, region.id): '#666666' for region in source.regions}
 	retained = (reference,)
 	marker = ''
 	if interval:

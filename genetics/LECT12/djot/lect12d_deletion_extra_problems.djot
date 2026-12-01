@@ -1,10 +1,10 @@
 === layout: section
 
-# Book Problem 8.14
+# Deletion Quiz Question #3 six genes
 
 === layout: two-panels
 
-# 8.14 &#8211; Find the gene order
+# Find the gene order
 
 @left
 
@@ -16,11 +16,11 @@ Find a gene order that fits all three deletions. Is it the only one?
 
 === layout: two-panels
 
-# 8.14 &#8211; Match the first two deletions
+# Match the first two deletions
 
 @left
 
-![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_anchor.png)
+![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E.](assets/lect12d-chromo_alter_1-deletions/bpq/book_anchor.png)
 
 @right
 
@@ -32,11 +32,11 @@ B borders the pair A and D. Either gene can come first within the pair.
 
 === layout: two-panels
 
-# 8.14 &#8211; Place E and F
+# Place E and F
 
 @left
 
-![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_finish.png)
+![Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_finish.png)
 
 @right
 
@@ -48,7 +48,7 @@ E and F go at the right end, leaving C next to E.
 
 === layout: two-panels
 
-# 8.14 &#8211; Check both orders
+# Check both orders
 
 @left
 

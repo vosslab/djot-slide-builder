@@ -142,21 +142,22 @@ One possible result of chromosomal breakage is for a fragment to join a non-homo
 
 # Deletions\: how do they happen?
 
-=== layout: two-panels
+=== layout: stacked-panels
 
 # *Deletions*
 
-@left
-
-- Deletions are generally harmful.
-  - the larger the deletion the greater the harm.
-- Formed in two ways\:
-  - chromosome breakage in two places and fused together with piece left out.
-  - ectopic recombination &#8211; recombination with repeated sequences on same chromosome.
-
-@right
+@top
 
 ![Deletion gene order](assets/lect12d-chromo_alter_1-deletions/deletion_overview.drawn.svg)
+
+@bottom
+
+Deletions are generally harmful.&#8195;_the larger the deletion the greater the harm._
+
+Formed in two ways\:
+
+- chromosome breakage in two places and fused together with piece left out.
+- ectopic recombination &#8211; recombination with repeated sequences on same chromosome.
 
 === layout: one-panel
 
@@ -170,26 +171,28 @@ One possible result of chromosomal breakage is for a fragment to join a non-homo
 
 # Deletion Detection in Drosophila
 
-=== layout: two-panels
+=== layout: stacked-panels
 
 # *Deletion Mutant with wildtype Phenotype*
 
-@left
+@top
 
 ![Slide image 9](assets/lect12d-chromo_alter_1-deletions/deletion_parent.drawn.svg)
 
-@right
+@bottom
 
 - In lab settings, deletions can be detected by missing _wildtype_ alleles in heterozygous organisms or by a test-cross.
 - Once a deletion is found, its size can be estimated by determining which genes were in the deleted region.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # *Test-cross*
 
-@body
+@top
 
 ![Slide image 9](assets/lect12d-chromo_alter_1-deletions/deletion_parent.drawn.svg)
+
+@bottom
 
 ![Slide image 10](assets/lect12d-chromo_alter_1-deletions/mutant_tester.drawn.svg)
 
@@ -300,7 +303,7 @@ A minus means the deletion uncovers that gene. Match each row to the numbered po
 
 @body
 
-![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_end.png)
+![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_end.png)
 
 Del 1 extends Del 2 to the left by B. Del 3 extends Del 2 to the right by E.
 
@@ -312,7 +315,7 @@ Del 1 extends Del 2 to the left by B. Del 3 extends Del 2 to the right by E.
 
 @body
 
-![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_middle.png)
+![Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_middle.png)
 
 From Del 3 to Del 4, A drops out at position 2 and D enters at position 5. C remains at position 3.
 
@@ -340,4 +343,4 @@ Check each row. The genes marked minus must fill exactly its colored span.
 
 - I don&#8217;t always give the nice gene deletion picture, so it takes a different skill to map the gene order.
 - I will go through a couple of examples, then you can try it yourself.
-- The worked answer to book problem 8.14 is at the end of the slides.
+- The worked answer to Deletion Quiz Question #3 is at the end of the slides.

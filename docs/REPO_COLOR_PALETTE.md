@@ -26,6 +26,10 @@ type and use the chromosome fills to identify the source material.
 | Inversion | Light orange Dark |
 | Translocation | Navy Dark |
 
+In Genetics 12D, use Purple Medium for the main chromosome material and Purple Extra dark for
+its affected interval. Use Sky blue Medium and Cyan Dark for the second chromosome in the
+translocation. Keep gene cards white and retained DNA gray in the deletion interval diagrams.
+
 ## Procedure sequences
 
 For four steps, use Red, Green, Blue, and Purple. For six, use Red, Dark orange, Dark yellow,

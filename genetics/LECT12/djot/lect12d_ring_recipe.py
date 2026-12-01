@@ -14,7 +14,7 @@ INK = '#344651'
 REGIONS = ((0, 'left-flank'), (.18, 'left-repeat'), (.30, 'intervening'),
 	(.70, 'right-repeat'), (.82, 'right-flank'))
 PALETTE = {('direct-repeat', region): color for (_, region), color in zip(REGIONS,
-	('#A6BAC7', '#C695D4', '#D8B98E', '#8DBCE0', '#A6BAC7'), strict=True)}
+	('#666666', '#a719db', '#ff6e1a', '#076dad', '#666666'), strict=True)}
 GENES = {'A': .329, 'B': .362, 'Y': .615, 'Z': .672}
 FOLDS = (
 	('M326 278 C400 278 450 325 450 420 C450 510 390 548 300 548 '

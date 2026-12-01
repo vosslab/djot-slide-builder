@@ -8,8 +8,7 @@ from svg_tools import chromosome_topology as topology
 
 INK = '#213547'
 MUTED = '#465C6F'
-RED = '#C8554D'
-GREEN = '#62A471'
+OPSIN_CARDS = {'r': '#D40000', 'g': '#007A00', 'g/r': '#FFAB1A', 'r/g': '#FFAB1A'}
 ARRAY_ONE = '#C3B5D7'
 ARRAY_TWO = '#A6BCCE'
 GENE_START = 44
@@ -48,11 +47,9 @@ def _array(name: str, *alleles: str) -> topology.Chromatid:
 #============================================
 def _draw_array(name: str, model: topology.Chromatid, x: float, y: float,
 	flanks: dict[str, str], width: float) -> str:
-	colors = {(region.source_id, region.region_id):
-		flanks[region.source_id] if region.region_id == 'flank'
-		else {'r': RED, 'g': GREEN}[region.region_id]
+	colors = {(region.source_id, region.region_id): flanks[region.source_id]
 		for region in topology.project_regions(model)}
-	cards = {(gene.source_id, gene.locus_id): '#FFFFFF'
+	cards = {(gene.source_id, gene.locus_id): OPSIN_CARDS[gene.allele]
 		for gene in topology.project_genes(model)}
 	return chromosomes.render_path(name, model, f'M{x} {y} h{model.length}',
 		width=width, palette=colors, gene_palette=cards, texture=False).fragment
@@ -98,7 +95,8 @@ def between_genes(output: Path) -> None:
 	drawing.write_svg(output, 662, 500, 'Unequal crossing over between opsin genes',
 		'Two X-chromosome locus windows each carry red and green opsin. The misaligned '
 		'windows exchange distal DNA between genes. One product has r alone and the '
-		'other has r, g, g. Colors outside the genes distinguish the source arrays.',
+		'other has r, g, g. Red and green cards mark the genes. The lavender and '
+		'blue-gray chromosome bodies distinguish the source arrays.',
 		''.join(body))
 
 
@@ -131,7 +129,8 @@ def hybrid_outcomes(output: Path) -> None:
 	drawing.write_svg(output, 918, 535, 'Opsin hybrid genes and impaired color vision',
 		'Example A has an intact red opsin and a green-to-red hybrid. The two examples '
 		'in B have a red-to-green hybrid followed by one or two intact green opsins. '
-		'Each split-color region with a slash label represents one hybrid gene.',
+		'Each amber card represents one hybrid gene. Its g/r or r/g label gives the '
+		'order of the green and red portions.',
 		''.join(body))
 
 

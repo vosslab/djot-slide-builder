@@ -180,8 +180,9 @@ def copy_number() -> None:
 		raise ValueError('Copy-number duplication must add exactly one C to ABCDE')
 	if len(topology.project_centromeres(after)) != 1:
 		raise ValueError('Copy-number duplication must retain one source centromere')
-	palette = {(before.id, gene): '#AE94D5' if gene == 'C' else '#A5B1BD' for gene in letters}
-	cards = dict.fromkeys(palette, '#FFFFFF')
+	copied_color = '#A719DB'
+	palette = {(before.id, gene): '#A5B1BD' for gene in letters}
+	cards = {(before.id, gene): copied_color if gene == 'C' else '#FFFFFF' for gene in letters}
 	width = 52
 	top = 103
 	before_x, after_x = 107, 373
@@ -198,13 +199,14 @@ def copy_number() -> None:
 		if gene.allele == 'C':
 			body.append(annotations.connector(
 				[(before_x+width/2+9, original_y), (after_x-width/2-9, top+gene.position)],
-				color=INK, stroke_width=2.5, head_size=14).fragment)
+				color=copied_color, stroke_width=2.5, head_size=14).fragment)
 	body.append(drawing.text((before_x+after_x)/2, original_y-19, 'Copied interval',
-		size=24, color=INK, font=FONT))
+		size=24, color=copied_color, font=FONT))
 	drawing.write_svg(ASSETS / 'copy_number_interval.drawn.svg', 480, 601,
 		'Copy number interval', 'The chromosome with loci A, B, C, D, E gains a second C '
-		'beside the first and retains its centromere between A and B. Both C copies are labeled '
-		'and shown in purple. Locus spacing and chromosome length are schematic.', ''.join(body))
+		'beside the first and retains its centromere between A and B. Purple gene cards and '
+		'arrows trace the original C to both copies. Locus spacing and chromosome length are schematic.',
+		''.join(body))
 
 
 OPSIN_TRACKS = REPO_ROOT / 'genetics/LECT12/djot/source_artwork/lect12e/opsin_tracks.drawn.svg'

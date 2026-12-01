@@ -8,6 +8,13 @@
 
 ### Fixes and Maintenance
 
+- Use purple gene cards and arrows to trace the copied C locus on Genetics 12E slide 27.
+- Put intact and hybrid opsin colors on the native gene cards in Genetics 12E slides 11 and 15.
+- Give the final Genetics 12D worked deletion example the same divider style as the first two.
+- Stack the figures and supporting material on Genetics 12D slides 16, 19, and 20.
+- Focus nine Genetics 12D deletion-mapping steps on the rows used in each deduction.
+- Deepen the chromosome fills in Genetics 12D's generated diagrams and keep white gene labels.
+- Give the shared icebreaker layout separate rounded cards for the question and examples.
 - Date the Genetics course evaluation tally December 1 and give the student portal link its own
   line on both the survey instructions and the response dashboard.
 - Use native chromosome gene cards to show the extra C copy on Genetics 12E's Gene Dosage slide.

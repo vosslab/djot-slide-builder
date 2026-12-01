@@ -58,9 +58,10 @@ Use `prompt` for an icebreaker supported by concrete examples or suggestions. Th
 editable paragraphs and lists. An optional H1 supplies the slide title. Both regions are visible
 by default. Put brief participation instructions before the example list.
 
-The layout puts the large, bold Red Dark (`#D40000`) prompt on white and gathers dark gray
-supporting text (`#333333`) in an ultra light course-color rounded card below it. The optional
-title sits above the prompt. Write ordinary text in the slots to inherit these styles.
+The layout puts the large, bold Red Dark (`#D40000`) prompt in a white rounded card with a
+course-color outline. A separate rounded card below it holds dark gray supporting text
+(`#333333`) on an ultra light course-color fill. The optional title sits above the cards.
+Write ordinary text in the slots to inherit these styles.
 
 ```djot
 === layout: prompt

@@ -66,23 +66,31 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 		theme: slide_lib.presentation_theme.PresentationTheme, index: int,
 		contract: slide_lib.layout_primitives.LayoutContract,
 		session: slide_lib.layout_measurement.MeasurementSession) -> slide_lib.layout_model.LayoutSlide:
-	"""Give an icebreaker a colored prompt and room for required examples."""
+	"""Place the question and its supporting examples in separate cards."""
 	title = _root_title(source)
+	question_top = 145 if title else 130
+	question_height = 350 - question_top
 	prompt_rectangle = slide_lib.layout_primitives.LogicalRectangle(
-		155, 190 if title else 155, 970, 165 if title else 200)
+		155, question_top + 15, 970, question_height - 30)
 	examples_rectangle = slide_lib.layout_primitives.LogicalRectangle(155, 390, 970, 315)
-	card_style = slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT,
+	question_style = slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.DECORATION,
+		slide_lib.layout_primitives.StyleRole.SUBSUBSECTION, 1.5,
+		slide_lib.layout_primitives.LinePattern.SOLID, 22)
+	examples_style = slide_lib.layout_content.ShapeStyle(slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT,
 		slide_lib.layout_primitives.StyleRole.ULTRA_LIGHT, 1,
 		slide_lib.layout_primitives.LinePattern.NONE, 22)
-	panel = slide_lib.layout_content.ShapeContent(slide_lib.layout_primitives.ShapeKind.ROUNDED_RECTANGLE,
-		card_style,
-		slide_lib.layout_primitives.ObjectAccessibility(decorative=True))
-	objects = [slide_lib.layout_model.LayoutObject("prompt-card",
-		slide_lib.layout_primitives.PresentationRole.GRAPHIC,
-		slide_lib.layout_primitives.StyleRole.DECORATION,
-		slide_lib.layout_primitives.LogicalRectangle(105, 365, 1070, 380),
-		slide_lib.layout_primitives.ObjectLayer.DECORATION, 0, 0, panel,
-		origin=slide_lib.layout_primitives.LayoutObjectOrigin.THEME)]
+	objects = []
+	for name, top, height, style in (
+			("question-card", question_top, question_height, question_style),
+			("examples-card", 370, 375, examples_style)):
+		panel = slide_lib.layout_content.ShapeContent(slide_lib.layout_primitives.ShapeKind.ROUNDED_RECTANGLE,
+			style, slide_lib.layout_primitives.ObjectAccessibility(decorative=True))
+		objects.append(slide_lib.layout_model.LayoutObject(name,
+			slide_lib.layout_primitives.PresentationRole.GRAPHIC,
+			slide_lib.layout_primitives.StyleRole.DECORATION,
+			slide_lib.layout_primitives.LogicalRectangle(105, top, 1070, height),
+			slide_lib.layout_primitives.ObjectLayer.DECORATION, 0, 0, panel,
+			origin=slide_lib.layout_primitives.LayoutObjectOrigin.THEME))
 	slots = []
 	regions = []
 	if title is not None:
@@ -122,7 +130,6 @@ def _prompt_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 			slide_lib.layout_primitives.ObjectLayer.LAYOUT, order + 1, order, text, frame,
 			name, name, placeholder, location,
 			slide_lib.layout_object_builders.reveal_targets(name, blocks, order)))
-	# Red Dark meets the 5.5:1 contrast target on white.
 	surface = slide_lib.layout_primitives.SlideSurface(
 		background_role=slide_lib.layout_primitives.StyleRole.DECORATION)
 	return _slide(source, index, contract, slots, objects, surface)
