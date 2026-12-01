@@ -453,6 +453,8 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 ## Slide authoring and conversion
 
+- I teach fast-paced, flip-book-style lectures, spending about 20 to 30 seconds per slide.
+  I tend to use lots of slides at that pace.
 - See [HUMAN_SLIDE_GUIDANCE.md](HUMAN_SLIDE_GUIDANCE.md) for slide-writing advice,
   conversion review, and teaching voice.
 
