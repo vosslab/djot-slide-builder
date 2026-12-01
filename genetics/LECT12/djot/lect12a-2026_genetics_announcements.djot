@@ -16,50 +16,57 @@ color-theme: genetics
 
 @body
 
-- Group Quiz 4
+- Group Quiz 4 (optional)
 - Icebreaker and Announcements
-- Chromosome Abnormalities, Part 2
+- [*Chapter 9: Chromosomal Disorders, Part 2*]{color=#24578F}
   - Polyploidy
   - Sex Dosage
   - Deletions and Duplications
-  - Translocations
+  - Meiosis with Translocations
 - Closing Remarks
 
 === layout: big-image
-hidden: true
 
 @image
 
-![Five Day Outlook](repo:genetics/LECT12/djot/assets/weather_story/chicago_ee7a2c11f0bfa7348b09269e6a83b71108e71472ebf1ed4017cd9c726c230186.png)
+![Five Day Outlook](repo:shared/assets/weather_story/chicago_4b788662.webp)
 
 @caption
 
-Dry and mild conditions will persist through Tuesday&#46; Areawide chances for rainfall return on Wednesday before cooler temperatures arrive for the latter half of the week and lake effect showers develop and move into portions of northwestern Indiana and possibly northeastern Illinois&#46;
+Quiet weather is expected through midweek before rain chances increase Thursday night through Friday&#46; Mild conditions will persist as we head into the beginning of December&#46;
 
 @citation
 
-NWS Chicago, retrieved Nov 09, 2026: https://www.weather.gov/lot/weatherstory
+NWS Chicago, retrieved Nov 30, 2026: https://www.weather.gov/lot/weatherstory
 
-=== layout: one-panel
+=== layout: prompt
 
 # Icebreaker
 
-@body
+@prompt
 
-- State your name, major, and post-grad plans
-- What piece of popular culture are you looking forward to? Movies, music, books, concerts, video games?
-  - Dr. Voss\:
+If your backpack could make a copy of one item, what would you pick and why?
+
+@examples
+
+State your name, major, and post-grad plans.
+
+- A charger so you can leave one at home.
+- A pen so you still have one after lending it out.
 
 === layout: one-panel
 
-# Next Week: Dec 08, 2026
+# Next Week: December 8, 2026
 
 @body
 
-- Quiz 5 is due before class. The group quiz is in person during class.
-- Population Genetics: allele frequencies, Hardy-Weinberg, and inbreeding.
-- Homework assignments 11 and 12 are due December 8.
-- The cumulative final exam is December 15.
+- [*Topics*]{color=#24578F}
+  - Population Genetics: allele frequencies, Hardy-Weinberg, and inbreeding
+- [*Quiz*]{color=#D40000}
+  - Quiz 5 individual attempt due before class
+  - Optional group attempt in person during class
+- *Homework*
+  - Assignments 11 and 12 due
 
 @citation
 
@@ -67,7 +74,7 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
 === include: repo:evergreen/youtube_channel.djot
 
-=== include: repo:shared/stump_the_vibe_coder/syP64X9YvmY.djot
+=== include: repo:shared/stump_the_vibe_coder/Iyz6WX2r8Rg.djot
 
 === include: repo:genetics/evergreen/course_information.djot
 
@@ -85,7 +92,7 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 - [Quiz 2: Oct 06]{color=#AAAAAA}
 - [Midterm: Oct 13]{color=#AAAAAA}
 - [Quiz 3: Nov 03]{color=#AAAAAA}
-- [Quiz 4: Dec 01]{color=#990000}
+- [Quiz 4: Dec 01]{color=#D40000}
 - [Quiz 5: Dec 08]{color=#990000}
 - [Final exam: Dec 15]{color=#000000}
 
@@ -188,8 +195,68 @@ hidden: true
 === include: repo:evergreen/spring_registration.djot
 hidden: false
 
-=== include: repo:genetics/evergreen/course_evaluations.djot
-hidden: true
+=== include: repo:evergreen/course_evaluations.djot
+
+=== layout: one-panel
+
+# Final Exam Question Reduction
+
+@body
+
+- Each completed course evaluation removes one question from the final exam for everyone.
+- If all 11 students respond, the exam drops from 100 questions to 89.
+- I can see only the overall completion percentage.
+
+=== layout: one-panel
+
+# Course Evaluation Response Rate
+
+@body
+
+- Evaluations close Sunday, December 13.
+- BIOL 351/451 (24A)\: 0 of 11 students responded (0%).
+- No final-exam questions removed yet.
+
+@citation
+
+Course evaluation dashboard, November 30, 2026.
+
+=== layout: one-panel
+
+# Final Exam With 0-5 Responses
+
+@body
+
+{table-style=working table-group=lect12-evaluation-questions}
+| Responses | Response rate | Questions removed | Questions on final |
+| --- | --- | --- | --- |
+| 0 | 0% | 0 | 100 |
+| 1 | 9% | 1 | 99 |
+| 2 | 18% | 2 | 98 |
+| 3 | 27% | 3 | 97 |
+| 4 | 36% | 4 | 96 |
+| 5 | 45% | 5 | 95 |
+
+@speaker-notes
+
+Apply the Spring 2026 BCHM 355 rule from Lecture 12A, page 39. Subtract one question
+from the entire exam for each completed course evaluation. Response rates are rounded for display.
+
+=== layout: one-panel
+
+# Final Exam With 6-11 Responses
+
+@body
+
+{table-style=working table-group=lect12-evaluation-questions}
+| Responses | Response rate | Questions removed | Questions on final |
+| --- | --- | --- | --- |
+| 6 | 55% | 6 | 94 |
+| 7 | 64% | 7 | 93 |
+| 8 | 73% | 8 | 92 |
+| 9 | 82% | 9 | 91 |
+| 10 | 91% | 10 | 90 |
+| *11* | *100%* | *11* | *89* |
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

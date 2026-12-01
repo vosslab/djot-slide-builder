@@ -2,13 +2,14 @@
 
 # Standard Library
 import argparse
+import binascii
 import datetime
 import difflib
-import hashlib
 import io
 import pathlib
 import random
 import re
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -18,9 +19,13 @@ import zoneinfo
 import lxml.html
 import PIL.Image
 
+# Local Modules
+import slide_lib.djot_sources
+
 
 PAGE_URL = "https://www.weather.gov/lot/weatherstory"
 WEATHER_ASSET_PATH = "assets/weather_story/"
+SHARED_WEATHER_ASSET_PATH = f"shared/{WEATHER_ASSET_PATH}"
 
 
 def validate_url(url: str) -> None:
@@ -101,7 +106,7 @@ def djot_text(value: str) -> str:
 def weather_slide(story: dict[str, str], image_name: str, retrieved_on: datetime.date) -> str:
 	"""Keep the forecast in the caption and its dated source in the citation footer."""
 	slide = "=== layout: big-image\n\n@image\n\n"
-	slide += f"![{djot_text(story['title'])}]({WEATHER_ASSET_PATH}{image_name})\n\n"
+	slide += f"![{djot_text(story['title'])}](repo:{SHARED_WEATHER_ASSET_PATH}{image_name})\n\n"
 	slide += f"@caption\n\n{djot_text(story['caption'])}\n\n"
 	date = retrieved_on.strftime("%b %d, %Y")
 	slide += f"@citation\n\nNWS Chicago, retrieved {date}: {PAGE_URL}\n\n"
@@ -153,9 +158,9 @@ def refresh(paths: list[pathlib.Path], write: bool, retrieved_on: datetime.date)
 			encoded = io.BytesIO()
 			image.save(encoded, format="WEBP", quality=90)
 		image_data = encoded.getvalue()
-		# Immutable asset names keep other decks' earlier snapshots intact.
-		image_name = f"chicago_{hashlib.sha256(image_data).hexdigest()}.webp"
-		images[image_name] = image_data
+		image_name = f"chicago_{binascii.crc32(image_data):08x}.webp"
+		if images.setdefault(image_name, image_data) != image_data:
+			raise ValueError(f"Weather snapshot name collision: {image_name}; decks unchanged")
 		slide += weather_slide(story, image_name, retrieved_on)
 	updates = []
 	for path in paths:
@@ -168,11 +173,21 @@ def refresh(paths: list[pathlib.Path], write: bool, retrieved_on: datetime.date)
 	if not write:
 		print("Preview only. Run again with --write to save the weather story and graphic.")
 		return
+	repository_roots = {slide_lib.djot_sources.repository_root(path) for path, _updated in updates}
+	for repository_root in repository_roots:
+		asset_dir = repository_root / SHARED_WEATHER_ASSET_PATH
+		asset_dir.mkdir(parents=True, exist_ok=True)
+		with tempfile.TemporaryDirectory(dir=asset_dir) as directory:
+			for image_name, image_data in images.items():
+				staged = pathlib.Path(directory) / image_name
+				staged.write_bytes(image_data)
+				destination = asset_dir / image_name
+				try:
+					destination.hardlink_to(staged)
+				except FileExistsError:
+					if destination.read_bytes() != image_data:
+						raise ValueError(f"Weather snapshot name collision: {destination}; decks unchanged")
 	for path, updated in updates:
-		for image_name, image_data in images.items():
-			image_path = path.parent / WEATHER_ASSET_PATH / image_name
-			image_path.parent.mkdir(parents=True, exist_ok=True)
-			image_path.write_bytes(image_data)
 		path.write_text(updated, encoding="utf-8")
 		print(f"Updated {path}")
 

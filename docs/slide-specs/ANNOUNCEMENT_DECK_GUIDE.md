@@ -13,6 +13,9 @@ A conversion usually starts with two announcement decks: the most recent current
 prior year. Use the current-year deck for current formatting and course information, and the
 prior-year deck for useful week-specific activities and reminders. Combine them into the target
 lecture's current-year announcements, checking dates and relevance against the current schedule.
+Use an existing dated master as the working draft. After a renumbering, check the cover, agenda,
+and lookahead against the teaching date, and find any scheduled topic whose deck still lives in
+a different numbered folder. Record that deck's location in the lecture review.
 
 Name weekly masters `lect##a-YYYY_<course>_announcements.djot`, using the course's short
 directory name, such as `biotech`, `biostats`, or `genetics`. For example, use
@@ -172,7 +175,8 @@ with the course format. Fall 2026 Genetics uses 20-point full quizzes and Biosta
 Check the course's current rules before reusing the guidance in a new semester.
 
 On the assessment schedule, keep one abbreviated `item: date` per line. Past assessments are
-light gray, assessments at the next class meeting dark red, and later assessments black.
+light gray, assessments at the current meeting red, assessments at the next class meeting
+dark red, and later assessments black.
 Use the next class meeting across breaks, rather than the next calendar week. Keep the list and
 positions stable; change status colors rather than adding completion labels.
 
@@ -185,7 +189,7 @@ this is a menu of relevant groups, not a list to display every week.
 | --- | --- |
 | Graduating Students | First two weeks of class only; refresh dates before showing. |
 | Spring registration and upcoming courses | Midsemester, roughly October 15 through December 1. |
-| Course evaluations | At the last meeting before the survey opens and during the evaluation period. Show the opening date in the weekly lookahead. |
+| Course evaluations | Start a week before the survey opens and keep them visible through the closing Sunday. Use the last class before opening if a break interrupts the schedule. |
 | Natural Science Club | Hidden for now; the instructor has not decided how to restart it after COVID. |
 | One-off announcements | Relevant campus seminars, events, and other timely notices. |
 
@@ -197,6 +201,12 @@ posters together. See [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md#movie-choices)
 Registration includes the reminder/links, a summary of upcoming teaching, and one slide per
 course. Keep tentative assignments visibly tentative. Evaluation incentives belong to the
 specific course; do not copy Genetics final-exam incentives into Biotechnology.
+
+Course evaluations close the Sunday before finals week and open two weeks earlier. Use the current
+term's finals-week start to determine both dates. Put the opening date in the advance lookahead and
+the closing date in the weekly evaluation reminder once the survey is open. For Fall 2026, finals
+week begins December 14, so evaluations run November 29 through December 13. The opening date is
+also recorded in [../CHANGELOG.md](../CHANGELOG.md#2026-11-19).
 
 The individual upcoming-course pages explain both what students will study and how the course
 works. Preserve useful instructor descriptions, activities, and assignments while refreshing
@@ -232,16 +242,19 @@ the graduation notice's first-two-weeks window for these assignments.
   `source source_me.sh && python3 -m slide_lib.refresh_weather PATH_TO_ANNOUNCEMENT_DECK.djot`,
   review the diff, then run the same command with `--write` to save it. Verify that every fetched
   story is visible immediately before the icebreaker and its citation records today's retrieval
-  date. Fetch the original PNGs and save quality-90 WebP snapshots at their original dimensions,
-  with full editable captions and a separate dated NWS citation.
+  date. The helper saves quality-90 WebP snapshots at the original PNG dimensions in
+  `shared/assets/weather_story/`. The weekly master pins the image and keeps the full editable
+  caption and separate dated NWS citation.
   Builds use saved files and never refresh weather.
 - Select the latest regular StVC episode published by the lecture date; skip special episodes
   such as #38. Unless the instructor selects another eligible episode, use publication time,
   not episode-number order. Verify its thumbnail, title, video, and game/tool destination. Preview
   the selected shared references first; use `--write` to save the WebP and create a missing fragment.
+  If a newer episode has no identifiable featured project, use the latest regular episode with a
+  verified project destination and record the reason in the lecture review.
 - Reuse shared fragments: root `evergreen/` for reusable cross-course groups, `shared/` for dated
-  cross-course StVC episodes, and the course's own `evergreen/` for course-specific material. Keep
-  dated agendas and weather with the weekly deck.
+  cross-course StVC episodes and weather graphics, and the course's own `evergreen/` for
+  course-specific material. Keep dated agendas and weather slide text in the weekly deck.
 - Edit reusable wording, formatting, and colors in the owning evergreen fragment. Use the
   weekly include to control visibility. Make a lecture-local slide only when its content needs
   to differ for that lecture, and record the reason in the lecture review.

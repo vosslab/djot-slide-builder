@@ -137,8 +137,8 @@ Established examples:
 - **Contact options:** preserve green Office hours, red Discord, blue Email, and purple
   Anonymous Google Form, with their nested details. See
   [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE.md).
-- **Assessment schedule:** past assessments are light gray, future assessments black, and next
-  week's assessments dark red. This is a progress cue, not a global red-means-wrong convention.
+- **Assessment schedule:** past assessments are light gray, current assessments red, assessments at
+  the next class meeting dark red, and later assessments black.
 
 Use the procedure sequence assignments in [../REPO_COLOR_PALETTE.md](../REPO_COLOR_PALETTE.md).
 Repeat roadmaps at useful problem and gene-pair transitions.

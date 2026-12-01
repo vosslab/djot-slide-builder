@@ -59,10 +59,10 @@ Brewfile             declared macOS command-line and desktop dependencies
 - [../evergreen/](../evergreen/) owns reusable announcement groups, the
   [icebreaker catalog](../evergreen/icebreakers.yaml), and their assets, including the recording
   reminder graphic. Fonts remain under `assets/fonts/`. Course-specific
-  reusable groups remain in folders such as `genetics/evergreen/`. Dated weather snapshots
-  remain with their lecture.
+  reusable groups remain in folders such as `genetics/evergreen/`.
 - [../shared/](../shared/) owns dated material used by multiple courses, including one
-  Stump the Vibe Coder slide and thumbnail per episode.
+  Stump the Vibe Coder slide and thumbnail per episode and new Chicago weather snapshots
+  in `assets/weather_story/`.
 - `genetics/xlect99-template_2023.otp` is the sole master-slide theme authority.
   `presentation_theme.py` validates and reads it; `odp_export.py` projects the compiled physical
   plan directly to editable ODP, and `odp_text.py` writes its editable text objects.

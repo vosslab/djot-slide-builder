@@ -353,7 +353,9 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 - Use root-level `evergreen/` for reusable slides used across courses, and `shared/` for
   dated material used across courses such as StVC episodes. Keep course-specific reusable
-  slides in that course's `evergreen/` folder. Keep dated weather snapshots with the lecture.
+  slides in that course's `evergreen/` folder.
+- Put weather story graphics in `shared/assets/weather_story/` and keep the caption and
+  citation in the lecture deck.
 - Keep `icebreakers.yaml` and similar reusable teaching content in `evergreen/`.
 
 - Spring registration slides are evergreen. Show them roughly October 15 through December 1,
@@ -407,8 +409,9 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 - The opening "Discord Server" slide is evergreen and stays in the deck. After the signup
   deadline, hide the Discord signup assignment; retain it for reuse rather than deleting it.
 - Carry the first weeks' assignments, including Student Profile and Discord signup credit,
-  forward as hidden slides after their deadlines. Retain eventual course-evaluation slides hidden until they are needed. Preserve this reusable inventory when preparing each new week; use separate included groups for convenient visibility
-  control. Refresh evaluation deadlines before displaying them; never copy an obsolete date forward as a current deadline.
+  forward as hidden slides after their deadlines. Keep separate includes for visibility control.
+- Student evaluations run for two weeks and close on the Sunday before finals week. Announce
+  them in lecture slides the week before they open.
 
 ## Robustness and simplicity
 

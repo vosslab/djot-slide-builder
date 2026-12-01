@@ -5,6 +5,8 @@ without a date-dependent selection in [../evergreen/README.md](../evergreen/READ
 
 - `stump_the_vibe_coder/<YouTube ID>.djot` is one editable Stump the Vibe Coder episode slide.
 - `assets/stump_the_vibe_coder/<YouTube ID>.webp` is that episode's thumbnail.
+- `assets/weather_story/chicago_<crc32>.webp` is a saved NWS Chicago graphic with an eight-digit
+  hexadecimal checksum. The announcement deck holds the caption and dated citation.
 
 Announcement masters include their selected episode explicitly after the YouTube channel slide:
 
