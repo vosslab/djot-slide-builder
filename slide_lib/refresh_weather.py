@@ -26,6 +26,7 @@ import slide_lib.djot_sources
 PAGE_URL = "https://www.weather.gov/lot/weatherstory"
 WEATHER_ASSET_PATH = "assets/weather_story/"
 SHARED_WEATHER_ASSET_PATH = f"shared/{WEATHER_ASSET_PATH}"
+STORY_CITATION = re.compile(rf"(?m)^@citation\n\nNWS Chicago, retrieved .*: {re.escape(PAGE_URL)}$")
 
 
 def validate_url(url: str) -> None:
@@ -119,7 +120,7 @@ def weather_slide(story: dict[str, str], image_name: str, retrieved_on: datetime
 def update_source(source: str, slide: str) -> str:
 	"""Replace managed weather slides immediately before the icebreaker."""
 	parts = re.split(r"(?m)(?=^===\s+(?:layout|include):)", source)
-	parts = [part for part in parts if WEATHER_ASSET_PATH not in part]
+	parts = [part for part in parts if WEATHER_ASSET_PATH not in part and not STORY_CITATION.search(part)]
 	anchors = [index for index, part in enumerate(parts) if re.search(
 		r"(?im)^# .*\b(?:breakout room chat|ice[ -]?breaker)\b",
 		re.split(r"(?m)^@speaker-notes\r?$", part, maxsplit=1)[0])]

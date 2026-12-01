@@ -29,8 +29,8 @@ worksheet was not changed or replaced. The methods comparison is intentionally b
 ## Sources and outputs
 
 Each output stem below has an editable `.odp` in `output/odp/` and a `.pdf` in `output/pdf/`.
-All ten decks were exported with LibreOffice outside the sandbox. Current sources and historical
-source maps are linked from the two reviews.
+The original exports were built with LibreOffice outside the sandbox. The table lists the
+current sources and output paths after the chromosome decks were resequenced.
 
 | Deck | Canonical master | Local ODP and PDF paths |
 | --- | --- | --- |
@@ -43,10 +43,10 @@ source maps are linked from the two reviews.
 | 11G | [lect11g-upgma_extension_activity.djot](../genetics/LECT11/djot/lect11g-upgma_extension_activity.djot) | `output/odp/lect11g-upgma_extension_activity.odp`, `output/pdf/lect11g-upgma_extension_activity.pdf` |
 | 11H | [lect11h-molecular_clocks.djot](../genetics/LECT11/djot/lect11h-molecular_clocks.djot) | `output/odp/lect11h-molecular_clocks.odp`, `output/pdf/lect11h-molecular_clocks.pdf` |
 | 12A | [lect12a-2026_genetics_announcements.djot](../genetics/LECT12/djot/lect12a-2026_genetics_announcements.djot) | `output/odp/lect12a-2026_genetics_announcements.odp`, `output/pdf/lect12a-2026_genetics_announcements.pdf` |
-| 12B | [lect12b-polyploidy.djot](../genetics/LECT12/djot/lect12b-polyploidy.djot) | `output/odp/lect12b-polyploidy.odp`, `output/pdf/lect12b-polyploidy.pdf` |
-| 12C | [lect12c-sex_dosage.djot](../genetics/LECT12/djot/lect12c-sex_dosage.djot) | `output/odp/lect12c-sex_dosage.odp`, `output/pdf/lect12c-sex_dosage.pdf` |
-| 12D | [lect12d-chromo_alter_1-deletions.djot](../genetics/LECT12/djot/lect12d-chromo_alter_1-deletions.djot) | `output/odp/lect12d-chromo_alter_1-deletions.odp`, `output/pdf/lect12d-chromo_alter_1-deletions.pdf` |
-| 12E | [lect12e-chromo_alter_2-duplications.djot](../genetics/LECT12/djot/lect12e-chromo_alter_2-duplications.djot) | `output/odp/lect12e-chromo_alter_2-duplications.odp`, `output/pdf/lect12e-chromo_alter_2-duplications.pdf` |
+| 12B | [lect12b-sex_dosage.djot](../genetics/LECT12/djot/lect12b-sex_dosage.djot) | `output/odp/lect12b-sex_dosage.odp`, `output/pdf/lect12b-sex_dosage.pdf` |
+| 12C | [lect12c-chromo_alter_1-deletions.djot](../genetics/LECT12/djot/lect12c-chromo_alter_1-deletions.djot) | `output/odp/lect12c-chromo_alter_1-deletions.odp`, `output/pdf/lect12c-chromo_alter_1-deletions.pdf` |
+| 12D | [lect12d-chromo_alter_2-duplications.djot](../genetics/LECT12/djot/lect12d-chromo_alter_2-duplications.djot) | `output/odp/lect12d-chromo_alter_2-duplications.odp`, `output/pdf/lect12d-chromo_alter_2-duplications.pdf` |
+| 12E | [lect12e-chromo_alter_3-inversion.djot](../genetics/LECT12/djot/lect12e-chromo_alter_3-inversion.djot) | `output/odp/lect12e-chromo_alter_3-inversion.odp`, `output/pdf/lect12e-chromo_alter_3-inversion.pdf` |
 
 The generated [gene_tree_four_steps.djot](../genetics/LECT11/djot/gene_tree_four_steps.djot),
 [gene_tree_five_steps.djot](../genetics/LECT11/djot/gene_tree_five_steps.djot), and

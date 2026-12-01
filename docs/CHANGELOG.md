@@ -6,8 +6,19 @@
   daily observance picker in the weekly announcement workflow.
 - Add the Cri du Chat Syndrome Documentary video slide to Genetics Lecture 12D.
 
+### Behavior or Interface Changes
+
+- Teach Genetics polyploidy in 10D and aneuploidy in 10E. Move sex dosage, deletions,
+  duplications, and inversions into 12B through 12E in that order.
+
 ### Fixes and Maintenance
 
+- Refresh the Genetics 12A weather story for December 1. Use an editable forecast table and
+  preserve the NWS citation so subsequent refreshes can replace the slide in place.
+- Add clearance around the Gametes label on Genetics 12D slide 21, and use stacked panels for
+  the three remaining marked layout repairs on Genetics 12E.
+- Restore native click reveals in Genetics 12B and 12C and arrange the six 12C X/A ratio examples
+  in an editable comparison table.
 - Use purple gene cards and arrows to trace the copied C locus on Genetics 12E slide 27.
 - Put intact and hybrid opsin colors on the native gene cards in Genetics 12E slides 11 and 15.
 - Give the final Genetics 12D worked deletion example the same divider style as the first two.

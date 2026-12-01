@@ -125,7 +125,7 @@ top to bottom:
 The first three figures are referenced by
 [lect06b-intro_cells.djot](../../genetics/LECT06/djot/lect06b-intro_cells.djot),
 [lect14c_hardy_weinberg_1_part_01.djot](../../genetics/LECT14/djot/lect14c_hardy_weinberg_1_part_01.djot),
-and [lect12d_deletion_mechanisms.djot](../../genetics/LECT12/djot/lect12d_deletion_mechanisms.djot),
+and [lect12c_deletion_mechanisms.djot](../../genetics/LECT12/djot/lect12c_deletion_mechanisms.djot),
 respectively. The overview is an index; fine print in the full figures may not be readable there.
 
 #### Inventory: what exists

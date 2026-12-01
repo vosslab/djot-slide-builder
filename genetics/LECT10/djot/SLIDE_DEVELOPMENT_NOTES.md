@@ -2,7 +2,7 @@
 
 Sources and design decisions for the decks in this directory.
 
-## [lect10d-chromo_aneuploid.djot](lect10d-chromo_aneuploid.djot)
+## [lect10e-chromo_aneuploid.djot](lect10e-chromo_aneuploid.djot)
 
 - **Why Is Age a Factor?** [Tsutsumi et al. (2014)](https://doi.org/10.1371/journal.pone.0096710)
   measured age-related loss of meiosis-specific cohesin subunits in human and mouse oocytes.

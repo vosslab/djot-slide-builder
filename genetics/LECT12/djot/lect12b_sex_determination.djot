@@ -1,6 +1,6 @@
 === layout: title-slide
 
-# Lecture 12C
+# Lecture 12B
 
 ## Sex Dosage
 
@@ -36,26 +36,27 @@
 - Same as humans...
 
 === layout: two-panels
-@replaceme
 
 # *Drosophila Sex determination*
 
 @left
 
+=> cascade appear
+- Humans
+- [XX = normal fertile female]{color=red}
+- [XY = normal fertile male]{color=blue}
+- [XXY = male with female features]{color=blue}
+- [X0 = sterile female]{color=red}
+
+@right
+
+=> cascade appear
 - Drosophila
 - [XX = normal fertile female]{color=red}
 - [XY = normal fertile male]{color=blue}
 - [XXY = normal fertile female]{color=red}
 - [X0 = normal sterile male]{color=blue}
 - So Y does not factor into maleness.
-
-@right
-
-- Humans
-- [XX = normal fertile female]{color=red}
-- [XY = normal fertile male]{color=blue}
-- [XXY = male with female features]{color=blue}
-- [X0 = sterile female]{color=red}
 
 === layout: one-panel
 @replaceme
@@ -74,7 +75,6 @@
 - activity of the Sex-lethal gene _Sxl_.
 
 === layout: two-panels
-@replaceme
 
 # *Sex determination*
 

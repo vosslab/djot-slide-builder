@@ -19,23 +19,32 @@ color-theme: genetics
 - Quiz 4
 - Icebreaker and Announcements
 - [*Chapter 9: Chromosomal Disorders, Part 2*]{color=#24578F}
-  - Polyploidy
   - Sex Dosage
-  - Deletions and Duplications
+  - Deletions, Duplications, and Inversions
   - Meiosis with Translocations
 - Closing Remarks
 
 === include: repo:shared/today_is/december_01.djot
 
-=== layout: big-image
+=== layout: stacked-panels
 
-@image
+# Chicago Weather Outlook
 
-![Outlook Through The Upcoming Weekend](repo:shared/assets/weather_story/chicago_5a7b872d.webp)
+@top
 
-@caption
+| &#176;F | Tue | Wed | Thu | Fri | Sat | Sun |
+| --- | --- | --- | --- | --- | --- | --- |
+| High | 46&#8211;50 | 53&#8211;57 | 56&#8211;60 | 53&#8211;61 | 48&#8211;53 | 48&#8211;52 |
+| Night low | 30&#8211;37 | 43&#8211;47 | 46&#8211;50 | 42&#8211;46 | 41&#8211;45 | |
 
-It&#39;ll be mild today and even milder tomorrow through the rest of the week&#46; High cloudiness will filter the sunshine some today and tomorrow&#44; with thicker cloudiness expected Thursday through the weekend&#46; Rain is likely late Thu night and especially early Friday&#46; Most of the weekend looks dry&#44; though some rain is possible by Sun afternoon&#46;
+@bottom
+
+It'll be mild today and even milder tomorrow through the rest of the week.
+High cloudiness will filter the sunshine some today and tomorrow, with thicker cloudiness
+expected Thursday through the weekend.
+
+Rain is likely late Thu night and especially early Friday. Most of the weekend looks dry,
+though some rain is possible by Sun afternoon.
 
 @citation
 

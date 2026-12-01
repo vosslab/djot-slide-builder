@@ -5,13 +5,13 @@
 | Master | Current content |
 | --- | --- |
 | [lect12a-2026_genetics_announcements.djot](lect12a-2026_genetics_announcements.djot) | December 1 agenda, Quiz 4 and upcoming dates |
-| [lect12b-polyploidy.djot](lect12b-polyploidy.djot) | Polyploidy |
-| [lect12c-sex_dosage.djot](lect12c-sex_dosage.djot) | Sex dosage and determination |
-| [lect12d-chromo_alter_1-deletions.djot](lect12d-chromo_alter_1-deletions.djot) | Chromosome deletions |
-| [lect12e-chromo_alter_2-duplications.djot](lect12e-chromo_alter_2-duplications.djot) | Chromosome duplications |
+| [lect12b-sex_dosage.djot](lect12b-sex_dosage.djot) | Sex dosage and determination |
+| [lect12c-chromo_alter_1-deletions.djot](lect12c-chromo_alter_1-deletions.djot) | Chromosome deletions |
+| [lect12d-chromo_alter_2-duplications.djot](lect12d-chromo_alter_2-duplications.djot) | Chromosome duplications |
+| [lect12e-chromo_alter_3-inversion.djot](lect12e-chromo_alter_3-inversion.djot) | Chromosome inversions, formerly 13B |
 
-The rows below preserve historical conversion anchors and refer to earlier deck names, slide
-numbers, and announcements. Current content B-E is renumbered, not a new conversion.
+Polyploidy moved to [Lecture 10D](../../LECT10/djot/lect10d-polyploidy.djot).
+The rows below preserve historical conversion anchors, deck names, and slide numbers.
 See [LECT12_REVIEW.md](LECT12_REVIEW.md) for limitations and status.
 
 ## Historical conversion map

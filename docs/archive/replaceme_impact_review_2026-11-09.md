@@ -345,7 +345,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect11b-polyploidy
 
-[lect12b-polyploidy.djot](../../genetics/LECT12/djot/lect12b-polyploidy.djot)
+[lect10d-polyploidy.djot](../../genetics/LECT10/djot/lect10d-polyploidy.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -365,7 +365,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect11c-sex_dosage
 
-[lect12c-sex_dosage.djot](../../genetics/LECT12/djot/lect12c-sex_dosage.djot)
+[lect12b-sex_dosage.djot](../../genetics/LECT12/djot/lect12b-sex_dosage.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -398,7 +398,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect11d-chromo_alter_1-deletions
 
-[lect12d-chromo_alter_1-deletions.djot](../../genetics/LECT12/djot/lect12d-chromo_alter_1-deletions.djot)
+[lect12c-chromo_alter_1-deletions.djot](../../genetics/LECT12/djot/lect12c-chromo_alter_1-deletions.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -425,7 +425,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect11e-chromo_alter_2-duplications
 
-[lect12e-chromo_alter_2-duplications.djot](../../genetics/LECT12/djot/lect12e-chromo_alter_2-duplications.djot)
+[lect12d-chromo_alter_2-duplications.djot](../../genetics/LECT12/djot/lect12d-chromo_alter_2-duplications.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -564,7 +564,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect13b-chromo_alter_3-inversion
 
-[lect13b-chromo_alter_3-inversion.djot](../../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
+[lect12e-chromo_alter_3-inversion.djot](../../genetics/LECT12/djot/lect12e-chromo_alter_3-inversion.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |

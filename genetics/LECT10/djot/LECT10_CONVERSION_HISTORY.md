@@ -351,7 +351,9 @@ and unresolved-slide lists predate the approved revision above.
 | [lect10a-2026_genetics_announcements.djot](lect10a-2026_genetics_announcements.djot) | 43 | 29 | 14 | 0 |
 | [lect10b-karyotypes.djot](lect10b-karyotypes.djot) | 52 | 52 | 0 | 20 |
 | [lect10c-chromo_nomenclature.djot](lect10c-chromo_nomenclature.djot) | 22 | 22 | 0 | 10 |
-| [lect10d-chromo_aneuploid.djot](lect10d-chromo_aneuploid.djot) | 58 | 58 | 0 | 19 |
+| `lect10d-chromo_aneuploid.djot` | 58 | 58 | 0 | 19 |
+
+The [current deck map](LECT10_SOURCE_MAP.md#current-chromosome-number-decks) records the later split.
 
 The [LECT10_SOURCE_MAP.md](LECT10_SOURCE_MAP.md) accounts for every source content slide,
 all additions, the PDF page correspondence, and announcement include ownership.

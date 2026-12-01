@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Regenerate LECT12B schematic chromosomes with the shared topology renderer.
+"""Regenerate LECT10B schematic chromosomes with the shared topology renderer.
 
-Run with source source_me.sh && python3 genetics/LECT12/djot/make_polyploidy_chromosomes.py.
+Run with source source_me.sh && python3 genetics/LECT10/djot/make_polyploidy_chromosomes.py.
 Source cell outlines, connectors and labels are fixed local composition data.
 Counts and reveal states follow the source-correct ploidy notation.
 """
@@ -22,7 +22,7 @@ NS = "{http://www.w3.org/2000/svg}"
 
 REPO_ROOT = Path(subprocess.check_output(
 	['git', 'rev-parse', '--show-toplevel'], text=True).strip())
-BASE = REPO_ROOT / 'genetics/LECT12/djot'
+BASE = REPO_ROOT / 'genetics/LECT10/djot'
 
 
 def render_chromosome(spec: dict) -> str:

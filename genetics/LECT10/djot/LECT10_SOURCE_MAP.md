@@ -1,6 +1,13 @@
 # Lecture 10 source map
 
-## November 10 current artifacts
+## Current chromosome-number decks
+
+| Deck | Focus |
+| --- | --- |
+| [10D Polyploidy](lect10d-polyploidy.djot) | Complete chromosome sets, counting practice, and plant and animal examples from former 12B |
+| [10E Chromosome Aneuploidy](lect10e-chromo_aneuploid.djot) | Nondisjunction, individual chromosome gains and losses, and prenatal testing |
+
+## November 10 artifacts before the split
 
 The full original/current comparison, local repairs, and restored agenda are recorded in
 [LECT10_REVIEW.md](LECT10_REVIEW.md#november-10-whole-lecture-comparison).

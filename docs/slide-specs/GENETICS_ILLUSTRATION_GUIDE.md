@@ -80,7 +80,7 @@ Cell depth supports recognition while chromosome ancestry and pairings remain th
 focus. Fine anatomy labels need the large lecture view. This example passes actual-source
 contextual and canonical ODP/PDF review; delivery evidence remains in the progress ledger.
 
-[colchicine_chromosome_doubling.drawn.svg](../../genetics/LECT12/djot/assets/lect12b-polyploidy/colchicine_chromosome_doubling.drawn.svg)
+[colchicine_chromosome_doubling.drawn.svg](../../genetics/LECT10/djot/assets/lect12b-polyploidy/colchicine_chromosome_doubling.drawn.svg)
 uses four rounded cells and two clear branches to compare three replicated chromosomes with
 3 + 3 untreated singles and six treated singles. Joined sisters in the parent and separate
 single chromosomes in the outcomes make counts visible. Color, length and shape preserve
@@ -149,7 +149,7 @@ Canonical full-root delivery status remains in the progress ledger.
 
 ## Botanical stage construction
 
-[strawberry_polyploid.drawn.svg](../../genetics/LECT12/djot/assets/lect12b-polyploidy/strawberry_polyploid.drawn.svg)
+[strawberry_polyploid.drawn.svg](../../genetics/LECT10/djot/assets/lect12b-polyploidy/strawberry_polyploid.drawn.svg)
 uses organic plant, root and fruit contours with a glass culture vessel to explain the source
 stage process. Open branch/merge routes retain the two `2n` circles, A-D stages and fruit
 comparison without letting surface detail compete with their relationships. Source labels

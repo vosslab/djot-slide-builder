@@ -1,5 +1,8 @@
 # LECT13 source map
 
+Inversions now appear in [Lecture 12E](../../LECT12/djot/lect12e-chromo_alter_3-inversion.djot).
+The 13B entries below retain the original conversion numbering.
+
 Reviewed November 9, 2026. Original numbers include hidden slides. Djot numbers refer to
 the expanded master including additions and hidden slides. PDF pages omit hidden slides.
 All content slides remain one-to-one and in their original order; none was split.

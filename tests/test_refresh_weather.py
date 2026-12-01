@@ -149,6 +149,17 @@ def test_refresh_writes_one_shared_snapshot_for_two_courses(
 	assert all(refresh_weather.SHARED_WEATHER_ASSET_PATH in path.read_text() for path in paths)
 
 
+def test_refresh_replaces_text_and_table_weather_snapshot() -> None:
+	"""A story with a dated citation is managed even without an image asset."""
+	agenda = "=== layout: one-panel\n# Agenda\n@body\nRead the forecast online.\n\n"
+	weather = ("=== layout: stacked-panels\n# Chicago Weather Outlook\n"
+		f"@citation\n\nNWS Chicago, retrieved Dec 01, 2026: {refresh_weather.PAGE_URL}\n\n")
+	icebreaker = "=== layout: one-panel\n# Icebreaker\n@body\nTalk.\n"
+	replacement = "=== layout: big-image\n# New forecast\n\n"
+	assert refresh_weather.update_source(agenda + weather + icebreaker, replacement) == (
+		agenda + replacement + icebreaker)
+
+
 @pytest.mark.parametrize("failure", ["network", "image", "caption", "anchor"])
 def test_failed_refresh_preserves_every_selected_deck_and_saved_image(
 		tmp_path: object, monkeypatch: object, failure: str) -> None:

@@ -138,14 +138,17 @@ What would be the sex of an XXY human? And why?
 
 ![Slide image 19](assets/lect12c-sex_dosage/image_019.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: stacked-panels
 
+# *Barr Bodies*
 
-@body
+@top
 
 ![Slide image 19](assets/lect12c-sex_dosage/image_019.png)
 
+@bottom
+
+=> cascade appear
 - (a) 47, XXY &#8594; 1 Barr body
 - (b) 45, X &#8594; 0 Barr bodies
 - (c) 47, +21 &#8594; depends on sex
@@ -170,7 +173,6 @@ What would be the sex of an XXY human? And why?
 - Because half of their gametes would have two sex chromosomes.
 
 === layout: two-panels
-@replaceme
 
 # *Summary of Sex Determination in Fruit Flies*
 
@@ -185,7 +187,6 @@ What would be the sex of an XXY human? And why?
 - [intersex]{color=#800080} are are individuals born that do not fit the typical definitions for male or female bodies [(&#189; < X\:A ratio < 1)]{color=#800080}
 
 === layout: two-panels
-@replaceme
 
 # *Sex determination*
 
@@ -214,12 +215,11 @@ What would be the sex of an XXY human? And why?
   - Haploid with 1 X
   - [initially female then dies]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Sex determination*
 
-@body
+@left
 
 - Nomenclature\:
   - X = female sex chromosome
@@ -231,27 +231,18 @@ What would be the sex of an XXY human? And why?
   - ratio > 1 is [metafemale]{color=orange} or super female
   - ratio < 0.5 is [metamale]{color=green} or super male
 
-- X\:AAA, ratio of 0.33
-  - Triploid with 1 X
-  - [metamale]{color=green}, low viability
-- X\:AA, ratio of 0.5
-  - Diploid with 1 X
-  - [normal male]{color=blue}
-- XX\:AAA, ratio of 0.67
-  - Triploid with 2 X
-  - [intersex]{color=#800080}
-- X\:A, ratio of 1.0
-  - Haploid with 1 X
-  - [initially female then dies]{color=red}
-- XX\:AA, ratio of 1.0
-  - Diploid with 2 X
-  - [normal female]{color=red}
-- XXX\:AA, ratio of 1.5
-  - Diploid with 3 X
-  - [metafemale]{color=orange}, low viability
+@right
 
-- [*more female*]{color=red}
-- [*higher X/A ratio*]{color=red}
+{padding="1.5pt 4pt" column-widths="1,1.1,1.3"}
+| X/A ratio | Chromosome sets | Outcome |
+| --- | --- | --- |
+| X\:AAA (0.33) | Triploid with 1 X | [metamale]{color=green}, low viability |
+| X\:AA (0.5) | Diploid with 1 X | [normal male]{color=blue} |
+| XX\:AAA (0.67) | Triploid with 2 X | [intersex]{color=#800080} |
+| X\:A (1.0) | Haploid with 1 X | [initially female then dies]{color=red} |
+| XX\:AA (1.0) | Diploid with 2 X | [normal female]{color=red} |
+| XXX\:AA (1.5) | Diploid with 3 X | [metafemale]{color=orange}, low viability |
+| [[*higher X/A ratio* &#8595;]{color=red}]{colspan=2} | [*more female* &#8595;]{color=red} |
 
 === layout: two-panels
 
@@ -263,7 +254,7 @@ normal drosophila females are 8,XX: 8 chromosomes total and 2 X chromosomes: 2,2
 
 @right
 
-![Slide image 22](assets/visual_renewal/ploidy_sets_nomenclature.drawn.svg)
+![Slide image 22](repo:genetics/LECT10/djot/assets/visual_renewal/ploidy_sets_nomenclature.drawn.svg)
 
 - but they would only have two X chromosomes
 

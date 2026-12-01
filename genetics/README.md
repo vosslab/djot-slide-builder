@@ -200,11 +200,10 @@ Djot/SVG inputs without BPW or Chromium. The updated in-class handout remains se
 The two-gene working-table SVGs can still be rebuilt with `slide_lib.render_tetrad_tables`
 and the adjacent saved problem data; the utility retains its original two-gene scope.
 
-Twelve canonical decks now live in `LECT09/djot/` and `LECT10/djot/`, with current 2026
-announcements, source-grounded objectives/takeaways, and unchanged original ODP/PDF inputs.
-The updated 09B-H and 10B-D decks have no replacement markers. Lecture 10 keeps its disease
-focus, with worked Topic 09 notation/counting practice; deletion mapping and translocation
-segregation belong to Lecture 11. See
+Lectures 09 and 10 have current 2026 announcements and source-grounded objectives and takeaways.
+Lecture 10 teaches whole-set changes in 10D Polyploidy, then individual chromosome gains and
+losses in 10E Chromosome Aneuploidy. Lecture 12 covers sex dosage, deletions, duplications, and
+inversions in 12B through 12E. See
 [LECT09_REVIEW.md](LECT09/djot/LECT09_REVIEW.md) and
 [LECT10_REVIEW.md](LECT10/djot/LECT10_REVIEW.md) for findings and validation, and their adjacent
 source maps for source-to-PDF page correspondence. Build with `./build_slides.sh genetics/LECT09/`

@@ -1,9 +1,9 @@
 # Lecture 12 chromosome schematic map
 
-This map defines the LECT12 B-E chromosome-tool upgrade boundary. It covers 43 authored
-schematics across 51 current placements. Slide and PDF numbers are one-based and come from the
-expanded Djot masters. A repeated placement shares the same generated SVG and must be reviewed
-at every listed PDF page.
+This map records the chromosome-tool upgrade before the decks were resequenced.
+The listed deck letters and page numbers refer to that review. Figures and the
+polyploidy recipe from former 12B now live under `genetics/LECT10/djot/`.
+The [current deck map](LECT12_SOURCE_MAP.md#current-deck-map) gives the revised sequence.
 
 The source ODP/PDF records the teaching sequence and the facts each drawing needs to convey.
 Redraws may improve layout, labeling, and emphasis with the shared tools. Existing photographs,

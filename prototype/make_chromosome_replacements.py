@@ -5,8 +5,8 @@ import pathlib
 import shutil
 import subprocess
 
+from genetics.LECT10.djot import make_polyploidy_chromosomes
 from genetics.LECT12.djot import lect12c_chromosome_recipes
-from genetics.LECT12.djot import make_polyploidy_chromosomes
 from genetics.LECT12.djot import lect12d_chromosome_recipes
 from genetics.LECT12.djot import lect12e_chromosome_recipes
 

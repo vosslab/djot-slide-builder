@@ -1,8 +1,8 @@
 # LECT13 conversion review
 
-Reviewed draft, November 9, 2026. 4 canonical Djot decks produce editable ODP
-and LibreOffice-derived PDF. 70 explicit `@replaceme` slides retain difficult conversions.
-Those slides need reconstruction before classroom use.
+The November 9, 2026 review covered four Djot decks. Inversions now appear in
+[Lecture 12E](../../LECT12/djot/lect12e-chromo_alter_3-inversion.djot).
+The 13B entries below retain the original conversion numbering.
 
 ## December 8 announcements
 

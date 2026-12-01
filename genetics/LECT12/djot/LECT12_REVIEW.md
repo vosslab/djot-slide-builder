@@ -1,10 +1,8 @@
 # Lecture 12 refresh review
 
-The November 14, 2026 renumbering moves these chromosome decks to Lecture 12 on December 1.
-The current announcements reflect that agenda and Quiz 4; B-E retain the inherited content and
-limitations. The historical counts and agenda below describe the earlier conversion, not this
-refresh. See [GENETICS_GENE_TREE_REFRESH_REPORT.md](../../../docs/GENETICS_GENE_TREE_REFRESH_REPORT.md)
-for current status; independent acceptance remains in review.
+The December 1 deck sequence covers sex dosage, deletions, duplications, and inversions.
+See the [current deck map](LECT12_SOURCE_MAP.md#current-deck-map) for the renumbered sources.
+The counts and slide numbers below record earlier conversion and review passes.
 
 The chromosome SVG scope, placements, and source-backed corrections are in
 [LECT12_CHROMOSOME_MAP.md](LECT12_CHROMOSOME_MAP.md).
@@ -16,15 +14,16 @@ The chromosome SVG scope, placements, and source-backed corrections are in
   attempts take place in class, individual first and then optional group. December 8 covers
   population genetics, Quiz 5, and homework 11 and 12. The December 15 cumulative final
   remains on the assessment schedule.
-- LECT12B-E cover polyploidy, sex dosage, deletions, and duplications. The scheduled meiosis
+- LECT12B-E cover sex dosage, deletions, duplications, and inversions. The scheduled meiosis
   topic is in
   [lect13d-meiosis_translocation.djot](../../LECT13/djot/lect13d-meiosis_translocation.djot),
   with background in
   [lect13c-chromo_alter_4-translocation.djot](../../LECT13/djot/lect13c-chromo_alter_4-translocation.djot).
-  Both are conversion drafts. LECT12B-E also have 39 remaining `@replaceme` markers.
-- One [NWS Chicago weather story](https://www.weather.gov/lot/weatherstory) was retrieved November
-  30 and placed immediately before the icebreaker. The WebP is in
-  `shared/assets/weather_story/`; the master keeps the full caption and dated citation.
+  Both are conversion drafts. See the polish review below for the remaining LECT12 markers.
+- The December 1 [NWS Chicago weather story](https://www.weather.gov/lot/weatherstory) appears
+  immediately before the icebreaker. An editable table gives the forecast high and nighttime
+  low ranges. The slide keeps the full caption and dated citation. The source graphic credits
+  a photographer, and reuse permission for the photo could not be confirmed.
 - Icebreaker: "If your backpack could make a copy of one item, what would you pick and why?"
   Checked Fall 2026 Genetics LECT01-11 Djot announcement sources, available original
   announcements, and the LECT09 review for LECT05-06. The earlier visible questions covered
@@ -50,11 +49,11 @@ The chromosome SVG scope, placements, and source-backed corrections are in
   each completed evaluation removes one question from the 100-question final. The December 1
   status slide gives the closing date, response count, and the 89-question outcome if all 11
   students respond. Fall 2025 Genetics announcements offered extra time.
-- All five LECT12 masters passed strict Djot lint. LECT12A exported as a 54-slide ODP with
-  11 hidden slides and a 43-page PDF. The evaluations are visible on pages 38-42. The
+- All five LECT12 masters passed strict Djot lint. LECT12A exported as a 55-slide ODP with
+  11 hidden slides and a 44-page PDF. The evaluations are visible on pages 39-43. The
   changed opening, assessment schedule, evaluation group, and four shared slides with
-  capacity advisories were checked in the PDF. The existing advisories range from 19.25
-  to 19.75 pt against a 20 pt floor for contact, quiz format, biochemistry, and film course copy.
+  capacity advisories were checked in the PDF. Contact, quiz format, biochemistry, and film
+  course copy range from 19.25 to 19.75 pt.
 
 ## December 1 deletion examples
 
@@ -70,9 +69,28 @@ final check slides show all rows.
 
 ## December 1 dosage slide review
 
+- LECT12C PDF page 5 reveals the Human column first and the Drosophila column second,
+  in the original eleven clicks. The columns follow that order from left to right. The five
+  answers on page 43 (Barr Bodies) reveal sequentially below the question image.
+- LECT12C page 48 uses an editable table to show the six dosage examples beside the
+  original rules. It preserves the values, outcomes, and direction of increasing X/A
+  ratio. The table requires 15 pt, below the 20 pt classroom target.
 - LECT12C PDF page 66 (original page 64), "Larger Summary with ZW," uses `big-image`.
   Compared the rendered table with the original and verified the editable caption and linked
   source below it. Cleared the import review marker for this slide.
+
+## December 1 layout review
+
+- LECT12B pages 13 and 28 use a native on-click answer and a clean native comparison,
+  respectively. The ODP answer reveal follows the original lecture.
+- LECT12D page 21 leaves a gap above the tester gamete chromosome and moves its arrow
+  clear of the label. The worked examples use the same BPQ table conventions throughout.
+- LECT12E pages 16, 22, and 28 use a top/bottom arrangement for wide figures and prose.
+  The Huntington's repeat sketch and threshold table sit side by side above the text.
+- The exported ODPs still show replacement markers on LECT12B pages 24, 37-39, and 44,
+  and LECT12C pages 6, 30-31, and 51-64. These include imported diagrams and the 14
+  Sex Quiz slides whose staged reveals still need reconstruction. LECT12A, 12D, and 12E
+  have no replacement markers.
 
 ## Historical conversion review
 
