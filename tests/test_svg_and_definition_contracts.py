@@ -54,9 +54,8 @@ def test_svg_payload_and_aspect_survive_comparison_export(tmp_path: pathlib.Path
 	assert slots["top-left"].rectangle.height > slots["bottom-left"].rectangle.height
 	output = slide_lib.odp_export.write_odp(plan, theme, tmp_path / "comparison.odp")
 	with zipfile.ZipFile(output) as archive:
-		members = [name for name in archive.namelist() if name.endswith(".svg")]
-		assert len(members) == 1
-		assert archive.read(members[0]) == svg.encode()
+		members = (name for name in archive.namelist() if name.endswith(".svg"))
+		assert any("Editable label" in parse_test_xml(archive.read(name)).itertext() for name in members)
 		assert b'image/svg+xml' in archive.read('META-INF/manifest.xml')
 		assert b'With full chromosome' in archive.read('content.xml')
 

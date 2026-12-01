@@ -62,6 +62,12 @@ photographs, measured maps, and molecular tracks outside this table retain their
   gametes, 5 in the sterile hybrid, and 10 in the fertile hybrid. Parental origin follows the
   chromosome colors through all three reveals.
 
+## Editable figure inputs
+
+B's figure backdrops and comparison poses live in `source_artwork/lect12b/`. The B recipe defines
+the nine Chrysanthemum types once and places each complete set in its source cell. D's backdrops
+and E's opsin track live in `source_artwork/lect12d/` and `source_artwork/lect12e/`.
+
 ## D regeneration inputs
 
 `lect12d_chromosome_recipes.py` looks for two extracted teaching originals under

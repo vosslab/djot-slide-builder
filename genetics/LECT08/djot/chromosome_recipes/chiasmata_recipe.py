@@ -37,9 +37,13 @@ def main() -> None:
 				continue
 			index = int(child.get('data-shared-part'))
 			item = source['parts'][index]
-			segments = (svg_tools.chromosomes.Segment('', item['color'], item['before']), svg_tools.chromosomes.Segment('', item['color'], item['after']))
+			segments = (
+				svg_tools.chromosomes.Segment('', item['color'], item['before']),
+				svg_tools.chromosomes.Segment('', item['color'], item['after']),
+			)
 			model = svg_tools.chromosomes.Chromosome(segments, 1 if item['marker'] else None)
-			part = svg_tools.chromosomes.chromosome_path_part(f'chromatid-{index}', model, item['path'], thickness=23, labels=False)
+			part = svg_tools.chromosomes.chromosome_path_part(
+				f'chromatid-{index}', model, item['path'], thickness=23, labels=False)
 			fragment = svg_tools._xml.parse(part.fragment)
 			for node in list(fragment):
 				if node.tag == 'ellipse' and node.get('id', '').endswith('-centromere'):
@@ -53,7 +57,11 @@ def main() -> None:
 			node.append(markers[0])
 		if node.get('id') == 'blue-centromere':
 			node.append(markers[1])
-	output = (OUTPUT / 'two_chiasmata.drawn.svg' if OUTPUT is not None else HERE.parent / 'assets' / DESTINATIONS['two_chiasmata.drawn.svg'])
+	output = (
+		OUTPUT / 'two_chiasmata.drawn.svg'
+		if OUTPUT is not None
+		else HERE.parent / 'assets' / DESTINATIONS['two_chiasmata.drawn.svg']
+	)
 	output.parent.mkdir(parents=True, exist_ok=True)
 	output.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='utf-8', xml_declaration=True))
 

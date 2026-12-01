@@ -45,7 +45,9 @@ def parse_args() -> argparse.Namespace:
 #============================================
 def main() -> None:
 	"""Regenerate the source compositions."""
-	HERE = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT08/djot/chromosome_recipes'
+	root_directory = subprocess.check_output(
+		["git", "rev-parse", "--show-toplevel"], text=True).strip()
+	HERE = pathlib.Path(root_directory) / 'genetics/LECT08/djot/chromosome_recipes'
 	args = parse_args()
 	OUTPUT = args.output_root
 	DESTINATIONS = json.loads((HERE / 'destinations.json').read_text())
@@ -58,8 +60,14 @@ def main() -> None:
 				continue
 			i=int(child.get('data-shared-part'))
 			item=source['parts'][i]
-			model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',color,length) for color,length in item['regions']))
-			part=svg_tools.chromosomes.chromosome_path_part(f'chromatid-{i}',model,item['path'],thickness=item['width'],labels=False)
+			segments = tuple(
+				svg_tools.chromosomes.Segment('', color, length)
+				for color, length in item['regions']
+			)
+			model = svg_tools.chromosomes.Chromosome(segments)
+			part = svg_tools.chromosomes.chromosome_path_part(
+				f'chromatid-{i}', model, item['path'], thickness=item['width'],
+				labels=False)
 			parent.insert(list(parent).index(child),svg_tools._xml.parse(part.fragment))
 			parent.remove(child)
 	out=(OUTPUT if OUTPUT is not None else HERE.parent / 'assets') / DESTINATIONS['two_exchanges.drawn.svg']

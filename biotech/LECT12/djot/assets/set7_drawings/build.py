@@ -212,7 +212,8 @@ def trials() -> None:
 		items += [line(x,269,x,282,2),label(x,314,f'{val}%',24)]
 	items += [label(545,368,'Share of trials that appeared positive in each record',28)]
 	write('publication_bias',392,'The same research program seen through two records',
-		'Topic 41. Turner et al. reported 94 percent appearing positive in publication versus 51 percent according to FDA.',items)
+		'Topic 41. Turner et al. reported 94 percent appearing positive in publication '
+		'versus 51 percent according to FDA.',items)
 
 
 def sample_code() -> None:
@@ -239,7 +240,8 @@ def fertility() -> None:
 			arrow(548,y,626,y),label(810,y+12,right,29)]
 	items += [line(55,179,940,179,2,'#A4ACB0')]
 	write('fertilization_site',327,'Where fertilization can occur in IUI and IVF',
-		'Topic 21. Sperm placement precedes possible fertilization in IUI. Fertilization precedes possible transfer in IVF.',items)
+		'Topic 21. Sperm placement precedes possible fertilization in IUI. '
+		'Fertilization precedes possible transfer in IVF.',items)
 
 
 def main() -> None:

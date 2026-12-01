@@ -84,7 +84,9 @@ def validate_talking_points(source: slide_lib.native_model.Slide) -> None:
 
 
 #============================================
-def flatten_list(block: slide_lib.native_model.ListBlock, level: int = 0) -> list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]]:
+def flatten_list(
+		block: slide_lib.native_model.ListBlock, level: int = 0,
+	) -> list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]]:
 	"""Flatten nested list items for visible-choice validation."""
 	items: list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]] = []
 	for offset, item in enumerate(block.items):
@@ -95,7 +97,14 @@ def flatten_list(block: slide_lib.native_model.ListBlock, level: int = 0) -> lis
 
 
 #============================================
-def body_parts(blocks: tuple[slide_lib.native_model.Block, ...]) -> tuple[list[slide_lib.native_model.Heading], list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]], list[Component], list[slide_lib.native_model.Table]]:
+def body_parts(
+		blocks: tuple[slide_lib.native_model.Block, ...],
+	) -> tuple[
+		list[slide_lib.native_model.Heading],
+		list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]],
+		list[Component],
+		list[slide_lib.native_model.Table],
+	]:
 	"""Classify supported semantic blocks for layout-contract checks."""
 	headings: list[slide_lib.native_model.Heading] = []
 	items: list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]] = []
@@ -170,7 +179,9 @@ def validate_source_attributes(source: slide_lib.native_model.Slide, layout_name
 
 
 #============================================
-def revealed_list_item(item: slide_lib.native_model.ListItem) -> slide_lib.native_model.ListItem | slide_lib.native_model.ListBlock | None:
+def revealed_list_item(
+		item: slide_lib.native_model.ListItem,
+	) -> slide_lib.native_model.ListItem | slide_lib.native_model.ListBlock | None:
 	"""Return the first reveal attached to a list item or nested list."""
 	if item.reveal is not None:
 		return item
@@ -182,7 +193,9 @@ def revealed_list_item(item: slide_lib.native_model.ListItem) -> slide_lib.nativ
 
 
 #============================================
-def revealed_block(block: slide_lib.native_model.Block) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
+def revealed_block(
+		block: slide_lib.native_model.Block,
+	) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
 	"""Return the first reveal-bearing source block in reading order."""
 	if block.reveal is not None:
 		return block
@@ -195,7 +208,9 @@ def revealed_block(block: slide_lib.native_model.Block) -> slide_lib.native_mode
 
 
 #============================================
-def revealed_source(blocks: tuple[slide_lib.native_model.Block, ...]) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
+def revealed_source(
+		blocks: tuple[slide_lib.native_model.Block, ...],
+	) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
 	"""Return the first reveal-bearing block in a source region."""
 	for block in blocks:
 		revealed = revealed_block(block)
@@ -205,7 +220,9 @@ def revealed_source(blocks: tuple[slide_lib.native_model.Block, ...]) -> slide_l
 
 
 #============================================
-def invalid_cascade(blocks: tuple[slide_lib.native_model.Block, ...]) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
+def invalid_cascade(
+		blocks: tuple[slide_lib.native_model.Block, ...],
+	) -> slide_lib.native_model.ListItem | slide_lib.native_model.Block | None:
 	"""Return a reveal whose paragraph sequence cannot map to editable text."""
 	for block in blocks:
 		if isinstance(block, (slide_lib.native_model.Heading, slide_lib.native_model.Paragraph,
@@ -515,7 +532,11 @@ def validate_layout_source(source: slide_lib.native_model.Slide, spec: object) -
 	if spec.name == "gallery":
 		gallery = next(cell for cell in cells if cell.name == "gallery")
 		_, gallery_items, gallery_images, gallery_tables = body_parts(gallery.blocks)
-		if len(headings) > 1 or any(heading.level != 1 for heading in headings) or items or images or root_tables or gallery_items or gallery_tables or not 2 <= len(gallery_images) <= 6:
+		if (
+			len(headings) > 1 or any(heading.level != 1 for heading in headings)
+			or items or images or root_tables or gallery_items or gallery_tables
+			or not 2 <= len(gallery_images) <= 6
+		):
 			raise source_error(source, "gallery slides support an optional title and two through six component images")
 		return
 	if not spec.allows_title and headings:
@@ -558,7 +579,11 @@ def validate_citation(source: slide_lib.native_model.Slide) -> None:
 	"""Share the citation text contract between lint and native compilation."""
 	for block in source.citation:
 		if not isinstance(block, slide_lib.native_model.Paragraph) or block.reveal is not None:
-			raise source_error(block.location, "@citation supports plain or formatted text paragraphs and links, without reveals")
+			raise source_error(
+				block.location,
+				"@citation supports plain or formatted text paragraphs and links, without reveals")
 		validate_text_attributes(block, source.layout_class)
 		if citation_has_math(block.inlines):
-			raise source_error(block.location, "@citation uses native text; write mathematical names with native sub/superscripts")
+			raise source_error(
+				block.location,
+				"@citation uses native text; write mathematical names with native sub/superscripts")

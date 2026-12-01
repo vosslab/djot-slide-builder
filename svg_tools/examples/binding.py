@@ -10,7 +10,8 @@ import svg_tools.text
 
 
 #============================================
-def dock(part: svg_tools.parts.SvgPart, anchor: str, point: tuple[float, float], rotation: float = 0) -> svg_tools.parts.SvgPart:
+def dock(part: svg_tools.parts.SvgPart, anchor: str, point: tuple[float, float],
+	rotation: float = 0) -> svg_tools.parts.SvgPart:
 	"""Place the named point on the caller-specified contact."""
 	rotated = svg_tools.parts.transform(part, rotation=rotation)
 	x, y = rotated.anchors[anchor]
@@ -41,7 +42,9 @@ def examples() -> tuple[svg_tools.parts.SvgPart, svg_tools.parts.SvgPart]:
 #============================================
 def main() -> None:
 	western, sandwich = examples()
-	labels = [svg_tools.text.label(250, 40, 'Detection in Western Blots', size=22, color='#344651', bold=True),
+	labels = [
+		svg_tools.text.label(250, 40, 'Detection in Western Blots', size=22,
+			color='#344651', bold=True),
 		svg_tools.text.label(680, 40, 'Sandwich binding', size=22, color='#344651', bold=True),
 		svg_tools.text.label(385, 112, 'Enzyme', size=16, color='#344651'),
 		svg_tools.text.label(385, 180, 'Secondary Antibody', size=16, color='#344651'),
@@ -49,7 +52,8 @@ def main() -> None:
 		svg_tools.text.label(250, 432, 'Target Protein', size=16, color='#344651'),
 		svg_tools.text.label(805, 152, 'Detection antibody', size=16, color='#344651'),
 		svg_tools.text.label(805, 245, 'Antigen', size=16, color='#344651'),
-		svg_tools.text.label(805, 340, 'Capture antibody', size=16, color='#344651')]
+		svg_tools.text.label(805, 340, 'Capture antibody', size=16, color='#344651'),
+	]
 	output = pathlib.Path('_temp/svg_toolkit/binding/binding.svg')
 	output.parent.mkdir(parents=True, exist_ok=True)
 	svg_tools.drawing.write_svg(output, 940, 460, 'Binding examples',

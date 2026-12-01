@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340" role="img" aria-labelledby="title desc">
+  <title id="title">Deletion</title>
+  <desc id="desc">Before ABCDE, centromere, FGH; after ABCE, centromere, FGH. The D region is emphasized; red arrows mark source cuts. Hollow purple markers are centromeres; white zigzags mark joins. Single chromatids; equal gene spacing and subtle bands are schematic.</desc>
+  <text x="48" y="103" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">Before</text>
+  <text x="48" y="263" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">After</text>
+  <g transform="translate(218 60)">
+    <g data-chromosome="deletion-before"/>
+    <path d="M 206.88 -32 V -12" stroke="#BD2929" stroke-width="4"/>
+    <path d="M 199.88 -15 L 206.88 -3 L 213.88 -15 Z" fill="#BD2929"/>
+    <path d="M 270.88 -32 V -12" stroke="#BD2929" stroke-width="4"/>
+    <path d="M 263.88 -15 L 270.88 -3 L 277.88 -15 Z" fill="#BD2929"/>
+  </g>
+  <g transform="translate(218 220)">
+    <g data-chromosome="deletion-after"/>
+  </g>
+</svg>

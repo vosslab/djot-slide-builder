@@ -165,7 +165,10 @@ def _table_cell_widths(inlines: tuple[slide_lib.native_model.Inline, ...], size_
 	if slide_lib.math_layout.has_math(inlines):
 		run = slide_lib.math_layout.equation_run(
 			slide_lib.math_layout.semantic_runs(inlines, bold))
-		width = session.equations[(run.text, run.display)].width * slide_lib.layout_measurement.point_height(size_pt, session.theme)
+		width = (
+			session.equations[(run.text, run.display)].width
+			* slide_lib.layout_measurement.point_height(size_pt, session.theme)
+		)
 		return width, width
 	minimum = 0.0
 	line_width = 0.0

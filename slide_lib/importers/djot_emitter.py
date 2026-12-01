@@ -345,7 +345,9 @@ def emit_components(
 			source_ordinals=(table.table_id,),
 			source_order=min((item.z_order for item in table.text_regions if item.z_order), default=()),
 		))
-	return sorted(emission_flow.coalesce_text_flows(emission_flow.coalesce_bottom_footer(components)), key=emission_flow.component_read_key), reasons
+	components = emission_flow.coalesce_bottom_footer(components)
+	components = emission_flow.coalesce_text_flows(components)
+	return sorted(components, key=emission_flow.component_read_key), reasons
 
 
 #============================================
@@ -421,9 +423,15 @@ def _render_planned_slide(planned: PlannedSlide, is_first: bool) -> tuple[list[s
 		return ["=== layout: blank"], "blank", reasons
 	emitted_image_ids = [image_id for component in components for image_id in component.source_image_ids]
 	emitted_ids = set(emitted_image_ids)
-	required_regions = tuple(image for slot in plan.slots for image in slot.image_regions) + (() if plan.content_region is None else plan.content_region.image_regions)
+	required_regions = tuple(
+		image for slot in plan.slots for image in slot.image_regions
+	) + (() if plan.content_region is None else plan.content_region.image_regions)
 	available_references = {image.asset_path for image in data.images}
-	required_ids = {(image.source_ordinal, image.asset_reference) for image in required_regions if image.asset_reference in available_references}
+	required_ids = {
+		(image.source_ordinal, image.asset_reference)
+		for image in required_regions
+		if image.asset_reference in available_references
+	}
 	if emitted_ids != required_ids or len(emitted_image_ids) != len(required_ids):
 		raise ValueError("did not preserve every outside picture exactly once")
 	if emission_topology.components_overlap(components):
@@ -433,10 +441,17 @@ def _render_planned_slide(planned: PlannedSlide, is_first: bool) -> tuple[list[s
 			return lines, layout, reasons
 		reasons.append("normalized overlapping legacy components into one native source-order panel")
 		return native_normalization.one_panel_lines(heading, components), "one-panel", reasons
-	if is_first and heading and len(components) == 1 and components[0].kind == "text" and all(line.startswith("## ") for line in components[0].lines):
+	if (
+		is_first and heading and len(components) == 1 and components[0].kind == "text"
+		and all(line.startswith("## ") for line in components[0].lines)
+	):
 		return ["=== layout: title-slide", "", *heading, "", *components[0].lines], "title-slide", reasons
 	if emission_topology.gallery_eligible(components):
-		return ["=== layout: gallery", "", *heading, "", "@gallery", "", *(line for component in components for line in component.lines)], "gallery", reasons
+		lines = [
+			"=== layout: gallery", "", *heading, "", "@gallery", "",
+			*(line for component in components for line in component.lines),
+		]
+		return lines, "gallery", reasons
 	try:
 		layout, slots, order = emission_topology.component_layout(components)
 	except ValueError as error:

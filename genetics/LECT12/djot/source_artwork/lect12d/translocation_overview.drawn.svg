@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="580" viewBox="0 0 980 580" role="img" aria-labelledby="title desc">
+  <title id="title">Reciprocal translocation</title>
+  <desc id="desc">ABCDE, centromere, FGH and MNOPQ, centromere, R exchange terminal AB and MNO. Products: MNOCDE, centromere, FGH and ABPQ, centromere, R. Color follows segment identity; red arrows mark B/C and O/P cuts; white zigzags mark joins, distinct from pale centromere collars. Single chromatids; spacing and decorative bands are schematic.</desc>
+  <text x="48" y="124" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">Before</text>
+  <text x="48" y="424" font-size="32" fill="#344651" text-anchor="start" font-family="Atkinson Hyperlegible Next">After</text>
+  <g transform="translate(218 50)">
+    <g data-chromosome="translocation-before-1"/>
+    <path d="M 128 -32 V -12" stroke="#BD2929" stroke-width="4"/>
+    <path d="M 121 -15 L 128 -3 L 135 -15 Z" fill="#BD2929"/>
+  </g>
+  <g transform="translate(218 160)">
+    <g data-chromosome="translocation-before-2"/>
+    <path d="M 192 -32 V -12" stroke="#BD2929" stroke-width="4"/>
+    <path d="M 185 -15 L 192 -3 L 199 -15 Z" fill="#BD2929"/>
+  </g>
+  <g transform="translate(218 350)">
+    <g data-chromosome="translocation-after-1"/>
+  </g>
+  <g transform="translate(218 460)">
+    <g data-chromosome="translocation-after-2"/>
+  </g>
+</svg>

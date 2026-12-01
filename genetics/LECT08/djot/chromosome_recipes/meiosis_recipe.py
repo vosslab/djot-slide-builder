@@ -36,13 +36,27 @@ def main() -> None:
 			index = int(child.get('data-shared-part'))
 			colors = source['parts'][index]
 			if len(colors) == 1:
-				regions = (svg_tools.chromosomes.Segment('', colors[0], 86), svg_tools.chromosomes.Segment('', colors[0], 86))
+				regions = (
+					svg_tools.chromosomes.Segment('', colors[0], 86),
+					svg_tools.chromosomes.Segment('', colors[0], 86),
+				)
 			else:
-				regions = (svg_tools.chromosomes.Segment('', colors[0], 86), svg_tools.chromosomes.Segment('', colors[0], 50.22), svg_tools.chromosomes.Segment('', colors[1], 35.78))
-			part = svg_tools.chromosomes.chromosome_path_part(f'chromosome-{index}', svg_tools.chromosomes.Chromosome(regions, centromeres=(svg_tools.chromosomes.Centromere(1),)), 'M-86 0 H86', thickness=12, labels=False)
+				regions = (
+					svg_tools.chromosomes.Segment('', colors[0], 86),
+					svg_tools.chromosomes.Segment('', colors[0], 50.22),
+					svg_tools.chromosomes.Segment('', colors[1], 35.78),
+				)
+			model = svg_tools.chromosomes.Chromosome(
+				regions, centromeres=(svg_tools.chromosomes.Centromere(1),))
+			part = svg_tools.chromosomes.chromosome_path_part(
+				f'chromosome-{index}', model, 'M-86 0 H86', thickness=12, labels=False)
 			parent.insert(list(parent).index(child), svg_tools._xml.parse(part.fragment))
 			parent.remove(child)
-	output = (OUTPUT / 'morgan_meiosis_testcross.drawn.svg' if OUTPUT is not None else HERE.parent / 'assets' / DESTINATIONS['morgan_meiosis_testcross.drawn.svg'])
+	output = (
+		OUTPUT / 'morgan_meiosis_testcross.drawn.svg'
+		if OUTPUT is not None
+		else HERE.parent / 'assets' / DESTINATIONS['morgan_meiosis_testcross.drawn.svg']
+	)
 	output.parent.mkdir(parents=True, exist_ok=True)
 	output.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='utf-8', xml_declaration=True))
 

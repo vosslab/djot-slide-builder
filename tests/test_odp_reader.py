@@ -649,7 +649,7 @@ def test_reader_rejects_entity_and_control_character_archive_input(tmp_path: pat
 			'<draw:text-box><text:p>&xxe;</text:p></draw:text-box>')) + CONTENT_SUFFIX)
 		archive.writestr("styles.xml", STYLES_XML)
 		archive.writestr("META-INF/manifest.xml", manifest_xml())
-	with pytest.raises(Exception):
+	with pytest.raises(ValueError, match="DTD is not allowed"):
 		odp_reader.validate_odp(entity_package)
 
 	control_package = tmp_path / "control.odp"

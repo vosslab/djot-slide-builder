@@ -36,8 +36,14 @@ def main() -> None:
 					continue
 				index = int(child.get('data-shared-part'))
 				item = source['parts'][index]
-				model = svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('', c, n) for c, n in zip(item['colors'], item['lengths'])))
-				part = svg_tools.chromosomes.chromosome_path_part(f'chromosome-{index}', model, item['path'], thickness=item['width'], labels=False)
+				segments = tuple(
+					svg_tools.chromosomes.Segment('', color, length)
+					for color, length in zip(item['colors'], item['lengths'])
+				)
+				model = svg_tools.chromosomes.Chromosome(segments)
+				part = svg_tools.chromosomes.chromosome_path_part(
+					f'chromosome-{index}', model, item['path'],
+					thickness=item['width'], labels=False)
 				parent.insert(list(parent).index(child), svg_tools._xml.parse(part.fragment))
 				parent.remove(child)
 		output = (OUTPUT / name if OUTPUT is not None else HERE.parent / 'assets' / DESTINATIONS[name])

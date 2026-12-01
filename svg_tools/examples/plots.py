@@ -28,7 +28,8 @@ def main(output: pathlib.Path = pathlib.Path('_temp/plots.svg')) -> None:
 			x=(i % 2) * 330, y=(i // 2) * 250) for i, figure in enumerate(figures)}
 	combined = svg_tools.parts.group(parts)
 	output.parent.mkdir(parents=True, exist_ok=True)
-	svg_tools.drawing.write_svg(output, 650, 490, 'Plot gallery', 'Line, bar, error bars, and histogram.', combined.fragment)
+	svg_tools.drawing.write_svg(output, 650, 490, 'Plot gallery',
+		'Line, bar, error bars, and histogram.', combined.fragment)
 	print(output)
 
 

@@ -18,13 +18,18 @@ import svg_tools.drawing
 import svg_tools.parts
 
 
-HERE = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT13/djot'
+REPO_ROOT = pathlib.Path(
+	subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+)
+HERE = REPO_ROOT / 'genetics/LECT13/djot'
 NS = 'http://www.w3.org/2000/svg'
 
 
 
 #============================================
-def replace_markers(root: lxml.etree._Element, name: str) -> dict[str, tuple[lxml.etree._Element, lxml.etree._Element, float, float, float]]:
+def replace_markers(
+	root: lxml.etree._Element, name: str,
+) -> dict[str, tuple[lxml.etree._Element, lxml.etree._Element, float, float, float]]:
 	"""Replace source centromere symbols at their recorded positions."""
 	count = 0
 	markers = {}
@@ -60,8 +65,11 @@ def replace_markers(root: lxml.etree._Element, name: str) -> dict[str, tuple[lxm
 
 
 #============================================
-def replace_sister_markers(name: str,
-	markers: dict[str, tuple[lxml.etree._Element, lxml.etree._Element, float, float, float]], pairs: tuple[tuple[str, str], ...]) -> None:
+def replace_sister_markers(
+	name: str,
+	markers: dict[str, tuple[lxml.etree._Element, lxml.etree._Element, float, float, float]],
+	pairs: tuple[tuple[str, str], ...],
+) -> None:
 	"""Replace two source collars with one foreground belt for each known sister pair."""
 	for number, (first_name, second_name) in enumerate(pairs):
 		first = markers[first_name]
@@ -213,7 +221,11 @@ def main() -> None:
 		if name == 'inversion_loop_without_crossover':
 			loop = root
 		svg_tools.drawing.remove_canvas_background(root)
-		(out / (name + '.drawn.svg')).write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='ascii', xml_declaration=True))
+		(out / (name + '.drawn.svg')).write_bytes(
+			lxml.etree.tostring(
+				svg_tools.drawing.svg_root(root), encoding='ascii', xml_declaration=True,
+			)
+		)
 	if loop is None:
 		raise ValueError('Missing inversion loop source')
 	root = image_006(loop, sources['image_006'])

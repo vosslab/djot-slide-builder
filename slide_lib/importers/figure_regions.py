@@ -254,8 +254,14 @@ def mixed_visual_region(
 	if len(candidates) != 1:
 		return None
 	member_indexes = candidates[0]
-	text_members = tuple(nodes[index] for index in member_indexes if isinstance(nodes[index], source_regions.SourceTextRegion))
-	anchor_members = tuple(nodes[index] for index in member_indexes if isinstance(nodes[index], source_regions.SourceImageRegion))
+	text_members = tuple(
+		nodes[index] for index in member_indexes
+		if isinstance(nodes[index], source_regions.SourceTextRegion)
+	)
+	anchor_members = tuple(
+		nodes[index] for index in member_indexes
+		if isinstance(nodes[index], source_regions.SourceImageRegion)
+	)
 	bounds = nodes[next(iter(member_indexes))].bounds
 	for index in member_indexes:
 		node = nodes[index]
@@ -323,10 +329,14 @@ def repeated_labeled_figure_region(
 	"""Reserve two same-band figures only when their side labels are mutual."""
 	pictures = tuple(item for item in image_regions if item.source_kind == "picture")
 	available = tuple(item for item in text_regions if item is not title_region)
-	if len(image_regions) != 2 or len(pictures) != 2 or len(available) != 2 or any(geometry.overlaps_or_contains(first.bounds, second.bounds)
+	if len(image_regions) != 2 or len(pictures) != 2 or len(available) != 2 or any(
+		geometry.overlaps_or_contains(first.bounds, second.bounds)
 		for first, second in ((pictures[0], pictures[1]),)):
 		return None
-	if abs((pictures[0].bounds.top + pictures[0].bounds.bottom - pictures[1].bounds.top - pictures[1].bounds.bottom) / 2) > SHARED_FIGURE_ROW_ALIGNMENT_RATIO:
+	if abs(
+		(pictures[0].bounds.top + pictures[0].bounds.bottom
+		- pictures[1].bounds.top - pictures[1].bounds.bottom) / 2
+	) > SHARED_FIGURE_ROW_ALIGNMENT_RATIO:
 		return None
 	labels = tuple(item for item in available if item.source_kind == "auto-shape"
 		and item.placeholder_confidence == 0.0 and len(item.paragraphs) <= 2)
@@ -340,12 +350,19 @@ def repeated_labeled_figure_region(
 	bounds = union_bounds((*tuple(item.bounds for item in pictures), *(label.bounds for _picture, label in pairs)))
 	return ContentRegionPlan("repeated-labeled-figure-1", bounds, tuple(label for _picture, label in pairs),
 		pictures, "repeated-labeled-figure", "mutual same-band side labels")
-def nearest_side_label(picture: source_regions.SourceImageRegion, labels: tuple[source_regions.SourceTextRegion, ...]) -> source_regions.SourceTextRegion | None:
+def nearest_side_label(
+		picture: source_regions.SourceImageRegion,
+		labels: tuple[source_regions.SourceTextRegion, ...],
+	) -> source_regions.SourceTextRegion | None:
 	"""Return one unique, vertically aligned neighboring auto-shape label."""
 	candidates = tuple((side_gap(label.bounds, picture.bounds), label) for label in labels
 		if is_side_label(label.bounds, picture.bounds)
 		and side_gap(label.bounds, picture.bounds) <= REPEATED_LABEL_SIDE_GAP_RATIO
-		and abs((label.bounds.top + label.bounds.bottom - picture.bounds.top - picture.bounds.bottom) / 2) <= REPEATED_LABEL_CENTER_TOLERANCE_RATIO)
+		and abs(
+			(label.bounds.top + label.bounds.bottom
+			- picture.bounds.top - picture.bounds.bottom) / 2
+		) <= REPEATED_LABEL_CENTER_TOLERANCE_RATIO
+	)
 	if not candidates:
 		return None
 	minimum = min(distance for distance, _label in candidates)
@@ -355,7 +372,10 @@ def side_gap(label: geometry.NormalizedBounds,
 		picture: geometry.NormalizedBounds) -> float:
 	"""Return horizontal separation for a disjoint side label."""
 	return max(picture.left - label.right, label.left - picture.right, 0.0)
-def nearest_side_picture(label: source_regions.SourceTextRegion, pictures: tuple[source_regions.SourceImageRegion, ...]) -> source_regions.SourceImageRegion | None:
+def nearest_side_picture(
+		label: source_regions.SourceTextRegion,
+		pictures: tuple[source_regions.SourceImageRegion, ...],
+	) -> source_regions.SourceImageRegion | None:
 	"""Confirm a label also has one unique neighboring picture."""
 	candidates = tuple((side_gap(label.bounds, picture.bounds), picture) for picture in pictures
 		if is_side_label(label.bounds, picture.bounds)

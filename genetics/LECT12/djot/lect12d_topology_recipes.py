@@ -134,7 +134,10 @@ def _evidence_row(reference: topology.Chromatid, name: str, y: float, left: floa
 		if expected and tuple(region.region_id for region in topology.project_regions(missing)) != expected:
 			raise ValueError(f'{name} does not delete {expected}')
 		retained = left_arm, right_arm
-		marker = f'<rect data-layer="deleted-interval" x="{start:g}" y="{y-5.5:g}" width="{stop-start:g}" height="11" fill="{MISSING}"/>'
+		marker = (
+			f'<rect data-layer="deleted-interval" x="{start:g}" y="{y-5.5:g}" '
+			f'width="{stop-start:g}" height="11" fill="{MISSING}"/>'
+		)
 	parts = []
 	for index, piece in enumerate(retained):
 		span, = piece.spans
@@ -156,7 +159,10 @@ def cytological_intervals(output_dir: Path) -> None:
 	for index, (label, interval) in enumerate(zip(('I', 'II', 'III', 'IV', 'V', 'VI'),
 		((150, 784), (214, 816), (246, 816), (246, 835), (484, 540), (511, 650)))):
 		y = 80+index*45
-		body.extend((_label(70, y+8, label, 27, anchor='start'), _evidence_row(reference, f'deletion-{label}', y, 125, interval)))
+		body.extend((
+			_label(70, y + 8, label, 27, anchor='start'),
+			_evidence_row(reference, f'deletion-{label}', y, 125, interval),
+		))
 	body.append(_label(465, 520, 'Gray rods = retained DNA; magenta = deleted interval', 25))
 	drawing.write_svg(output_dir / 'cytological_deletion_intervals.drawn.svg', 930, 540,
 		'Cytological deletion intervals', 'V and VI have distinct source endpoints and widths.', ''.join(body))

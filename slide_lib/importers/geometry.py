@@ -134,22 +134,34 @@ def normalized_bounds(left: int | float, top: int | float, width: int | float, h
 
 def overlaps_or_contains(first: NormalizedBounds, second: NormalizedBounds) -> bool:
 	"""Return whether two source rectangles physically overlap."""
-	return first.left < second.right and second.left < first.right and first.top < second.bottom and second.top < first.bottom
+	return (
+		first.left < second.right and second.left < first.right
+		and first.top < second.bottom and second.top < first.bottom
+	)
 
 
 def center_is_within(inner: NormalizedBounds, outer: NormalizedBounds) -> bool:
 	"""Return whether a source region center lies within another region."""
-	return outer.left <= (inner.left + inner.right) / 2 <= outer.right and outer.top <= (inner.top + inner.bottom) / 2 <= outer.bottom
+	return (
+		outer.left <= (inner.left + inner.right) / 2 <= outer.right
+		and outer.top <= (inner.top + inner.bottom) / 2 <= outer.bottom
+	)
 
 
 def substantially_overlaps(first: NormalizedBounds, second: NormalizedBounds) -> bool:
 	"""Treat only nontrivial two-axis overlap as a direct-component collision."""
-	return overlap_width(first, second) > FLOW_BORDER_CONTACT_RATIO and overlap_height(first, second) > FLOW_BORDER_CONTACT_RATIO
+	return (
+		overlap_width(first, second) > FLOW_BORDER_CONTACT_RATIO
+		and overlap_height(first, second) > FLOW_BORDER_CONTACT_RATIO
+	)
 
 
 def strictly_overlaps(first: NormalizedBounds, second: NormalizedBounds) -> bool:
 	"""Require stronger two-axis overlap before a mixed visual needs raster ownership."""
-	return overlap_width(first, second) >= MIXED_VISUAL_OVERLAP_RATIO and overlap_height(first, second) >= MIXED_VISUAL_OVERLAP_RATIO
+	return (
+		overlap_width(first, second) >= MIXED_VISUAL_OVERLAP_RATIO
+		and overlap_height(first, second) >= MIXED_VISUAL_OVERLAP_RATIO
+	)
 
 
 def overlap_width(first: NormalizedBounds, second: NormalizedBounds) -> float:

@@ -23,9 +23,11 @@ def tree(
 	ys = {t: 55 + i * 75 for i, t in enumerate(tips)}
 	hs = {t: 0 for t in tips}
 	out = [
-		'<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" viewBox="0 0 860 570" role="img" aria-labelledby="title desc">',
+		'<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" '
+		'viewBox="0 0 860 570" role="img" aria-labelledby="title desc">',
 		f'<title id="title">{escape(name)}</title>',
-		f'<desc id="desc">Metric tree. Horizontal branch lengths are proportional to distance. Source: {escape(source)}. Stage {stage}.</desc>',
+		f'<desc id="desc">Metric tree. Horizontal branch lengths are proportional '
+		f'to distance. Source: {escape(source)}. Stage {stage}.</desc>',
 		'<rect width="860" height="570" fill="white"/>',
 		'<g font-family="Arial" font-size="27" fill="#172B3A">',
 	]
@@ -46,7 +48,9 @@ def tree(
 				f'<text x="{(x(h) + x(hs[t])) / 2}" y="{ys[t] - 12}" text-anchor="middle">{h - hs[t]:g}</text>'
 			)
 		out.append(
-			f'<circle cx="{x(h)}" cy="{ys[node]}" r="5" fill="#006A69"/><text x="{x(h) - 12}" y="{ys[node] + 9}" text-anchor="end">{escape(node)}</text></g>'
+			f'<circle cx="{x(h)}" cy="{ys[node]}" r="5" fill="#006A69"/>'
+			f'<text x="{x(h) - 12}" y="{ys[node] + 9}" text-anchor="end">'
+			f'{escape(node)}</text></g>'
 		)
 	visible = set()
 	for _, a, b, _ in merges[:stage]:

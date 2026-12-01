@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="460" viewBox="0 0 750 460" role="img" aria-labelledby="title desc">
+  <title id="title">Two progeny genotypes and phenotypes</title>
+  <desc id="desc">Upper group: complete mutant homolog paired with complete wildtype homolog; all genes wildtype phenotype. Lower group: complete mutant homolog paired with a+ b+ f+ deletion homolog; wildtype a,b,f and mutant c,d,e. Deletion uncovers recessive c-,d-,e- alleles, which are hemizygous, not homozygous. Each rod is one unreplicated chromosome; blue unlabeled arms precede centromeres. Spacing and bands are schematic.</desc>
+  <text x="40" y="34" font-size="30" fill="#172B3A" text-anchor="start" font-family="Atkinson Hyperlegible Next">Wildtype phenotype for all genes</text>
+  <g transform="translate(40 56)">
+    <g data-chromosome="progeny-wildtype-mutant"/>
+  </g>
+  <g transform="translate(40 122)">
+    <g data-chromosome="progeny-wildtype-intact"/>
+  </g>
+  <text x="40" y="233" font-size="30" fill="#172B3A" text-anchor="start" font-family="Atkinson Hyperlegible Next">Wildtype a, b, f; mutant c, d, e</text>
+  <g transform="translate(40 255)">
+    <g data-chromosome="progeny-deletion-mutant"/>
+  </g>
+  <g transform="translate(40 321)">
+    <g data-chromosome="progeny-deletion-deleted"/>
+  </g>
+  <text x="40" y="425" font-size="27" fill="#172B3A" text-anchor="start" font-family="Atkinson Hyperlegible Next">Deletion uncovers recessive c, d, e alleles.</text>
+</svg>

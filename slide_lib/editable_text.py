@@ -101,7 +101,9 @@ def has_reveal(block: slide_lib.native_model.Paragraph | slide_lib.native_model.
 
 
 #============================================
-def flow_items(block: slide_lib.native_model.Paragraph | slide_lib.native_model.ListBlock) -> list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]]:
+def flow_items(
+		block: slide_lib.native_model.Paragraph | slide_lib.native_model.ListBlock,
+	) -> list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool, bool, int]]:
 	"""Return a renderer-neutral tuple form for one editable flow block."""
 	return [(paragraph.inlines, paragraph.level, paragraph.ordered, paragraph.paragraph_only,
 		paragraph.start) for paragraph in project_block(block).paragraphs]

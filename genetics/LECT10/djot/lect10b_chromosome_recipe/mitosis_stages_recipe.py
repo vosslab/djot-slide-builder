@@ -46,8 +46,12 @@ def main(destination: pathlib.Path) -> None:
 		curve = svg_tools.chromosome_surface.smooth_centerline(svgpathtools.parse_path(path))
 		center = svg_tools.chromosome_surface.nearest_distance(curve, 0j)
 		lengths = (center, curve.length()-center)
-		model=svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('',color,lengths[0]),svg_tools.chromosomes.Segment('',color,lengths[1])),
-			(svg_tools.chromosomes.Centromere(1),))
+		segments = (
+			svg_tools.chromosomes.Segment('', color, lengths[0]),
+			svg_tools.chromosomes.Segment('', color, lengths[1]),
+		)
+		model = svg_tools.chromosomes.Chromosome(
+			segments, (svg_tools.chromosomes.Centromere(1),))
 		part=svg_tools.chromosomes.chromosome_path_part(name+'-v2',model,curve.d(),thickness=thickness,labels=False)
 		slot.append(svg_tools._xml.parse(part.fragment))
 	svg_tools.drawing.remove_canvas_background(root)

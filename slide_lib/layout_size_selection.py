@@ -111,7 +111,11 @@ def select_centered_heading_sizes(title: slide_lib.native_model.Heading,
 	for title_size in _quarter_sizes(theme.standard_title_size_pt, minimum):
 		title_height = slide_lib.layout_measurement.text_height(
 			title_items, title_size, rectangle.width, theme, session, bold=True)
-		gap = slide_lib.layout_measurement.point_height(title_size * slide_lib.layout_measurement.ITEM_SPACE, theme) if subtitle_items else 0.0
+		gap = (
+			slide_lib.layout_measurement.point_height(
+				title_size * slide_lib.layout_measurement.ITEM_SPACE, theme)
+			if subtitle_items else 0.0
+		)
 		available = rectangle.height - slide_lib.layout_measurement.point_height(
 			slide_lib.layout_measurement.TEXT_FRAME_CLEARANCE_PT, theme) - title_height - gap
 		if available <= 0:

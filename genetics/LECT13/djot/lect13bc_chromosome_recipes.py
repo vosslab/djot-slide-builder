@@ -56,7 +56,8 @@ def generate(source_path: pathlib.Path, output_root: pathlib.Path) -> None:
 	image_uri = 'data:image/png;base64,' + base64.b64encode(
 		(source_path.parent / image_name).read_bytes()).decode('ascii')
 	for relative, source in sources.items():
-		root = svg_tools._xml.parse((source_path.parent / source['artwork']).read_text().replace('local-image:' + image_name, image_uri))
+		artwork = (source_path.parent / source['artwork']).read_text()
+		root = svg_tools._xml.parse(artwork.replace('local-image:' + image_name, image_uri))
 		if relative.endswith('inversion-double-crossover-problem.drawn.svg'):
 			integrate_loci(root, source)
 		position_effect_loci = ()
@@ -128,7 +129,10 @@ def generate(source_path: pathlib.Path, output_root: pathlib.Path) -> None:
 
 #============================================
 def main() -> None:
-	here = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT13/djot'
+	repo_root = pathlib.Path(
+		subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+	)
+	here = repo_root / 'genetics/LECT13/djot'
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument('--output-root', type=pathlib.Path, default=here)
 	args = parser.parse_args()

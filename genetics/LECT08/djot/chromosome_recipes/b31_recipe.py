@@ -45,9 +45,20 @@ def main() -> None:
 	red='#e93b38'
 	# Centerlines follow the source's stage, homolog order and reciprocal products.
 	paths=[
-		('M464 43 V135',[blue],False),('M472 43 V135',[blue],False),('M482 43 V135',[red],False),('M489 43 V135',[red],False),
-		('M459 240 C475 255 454 315 445 343',[blue],True),('M469 240 C485 250 484 260 472 275 C470 290 462 325 457 343',[blue],False),
-		('M491 240 C475 250 476 260 488 275 C490 290 498 325 504 343',[red],True),('M500 240 C486 260 503 316 512 343',[red],False),
+		('M464 43 V135', [blue], False),
+		('M472 43 V135', [blue], False),
+		('M482 43 V135', [red], False),
+		('M489 43 V135', [red], False),
+		('M459 240 C475 255 454 315 445 343', [blue], True),
+		(
+			'M469 240 C485 250 484 260 472 275 C470 290 462 325 457 343',
+			[blue], False,
+		),
+		(
+			'M491 240 C475 250 476 260 488 275 C490 290 498 325 504 343',
+			[red], True,
+		),
+		('M500 240 C486 260 503 316 512 343', [red], False),
 		('M433 456 C435 474 455 507 460 524',[blue],True),('M457 456 C455 474 437 507 434 524',[red,blue,red],False),
 		('M495 456 C497 474 514 507 518 524',[blue,red,blue],True),('M518 456 C515 474 496 507 492 524',[red],False),
 		('M333 632 C330 646 320 659 329 674 S338 693 333 700',[blue],True),
@@ -69,7 +80,9 @@ def main() -> None:
 			center=2 if marker else None
 		sites = () if center is None else (svg_tools.chromosomes.Centromere(center),)
 		model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',c,n) for c,n in regions),sites)
-		part=svg_tools.chromosomes.chromosome_path_part(f'b31-chromatid-{i}',model,d,thickness=7 if i<4 else 9 if i<12 else 12,labels=False)
+		thickness = 7 if i < 4 else 9 if i < 12 else 12
+		part = svg_tools.chromosomes.chromosome_path_part(
+			f'b31-chromatid-{i}', model, d, thickness=thickness, labels=False)
 		fragment=svg_tools._xml.parse(part.fragment)
 		for node in list(fragment):
 			if node.get('id','').startswith(f'b31-chromatid-{i}-centromere-'):

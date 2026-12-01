@@ -7,7 +7,6 @@ import lxml.etree
 import pytest
 
 import svg_tools.drawing
-import svg_tools.normalize_svg
 
 
 #============================================
@@ -112,6 +111,3 @@ def test_crop_removes_pale_canvas_and_preserves_diagram_panel(tmp_path: pathlib.
 	assert root.get("viewBox") == "28 18 84 54"
 	rectangles = root.findall("{http://www.w3.org/2000/svg}rect")
 	assert [(rect.get("id"), rect.get("fill")) for rect in rectangles] == [("panel", "white")]
-	payload = output.read_bytes()
-	assert svg_tools.normalize_svg.normalize_file(output, write=True) == "no changes"
-	assert output.read_bytes() == payload

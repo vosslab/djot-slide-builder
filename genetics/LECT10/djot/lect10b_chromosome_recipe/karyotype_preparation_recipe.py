@@ -59,8 +59,12 @@ def main(destination: pathlib.Path) -> None:
 		ys=[BANDS[0][0]]+[b[1] for b in BANDS]
 		distances = [distance_at_y(path, y) for y in ys]
 		lengths = [b-a for a, b in zip(distances, distances[1:])]
-		model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',band[2],length) for band,length in zip(BANDS,lengths)),
-			(svg_tools.chromosomes.Centromere(6),))
+		segments = tuple(
+			svg_tools.chromosomes.Segment('', band[2], length)
+			for band, length in zip(BANDS, lengths)
+		)
+		model = svg_tools.chromosomes.Chromosome(
+			segments, (svg_tools.chromosomes.Centromere(6),))
 		part=svg_tools.chromosomes.chromosome_path_part('schematic-sister-'+str(i),model,path.d(),thickness=8,labels=False)
 		overlay.append(svg_tools._xml.parse(part.fragment))
 	parent.insert(list(parent).index(image)+1,overlay)

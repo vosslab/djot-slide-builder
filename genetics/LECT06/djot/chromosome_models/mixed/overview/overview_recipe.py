@@ -104,22 +104,32 @@ def geometry() -> tuple[list, list]:
 				((None, None), (None, other)) if n == 1 else
 				((other, other), (None, None)) if dy == 0 else
 				((None, None), (other, other)))
-			rod(prefix+f'-left-{n}', f'M {1263+width} {y-8+dy} L 1263 {y+dy} L {1263+width} {y+8+dy}', color, left[1], 5.6, left[0])
-			rod(prefix+f'-right-{n}', f'M {1327-width} {y-8+dy} L 1327 {y+dy} L {1327-width} {y+8+dy}', color, right[1], 5.6, right[0])
+			left_path = f'M {1263+width} {y-8+dy} L 1263 {y+dy} L {1263+width} {y+8+dy}'
+			right_path = f'M {1327-width} {y-8+dy} L 1327 {y+dy} L {1327-width} {y+8+dy}'
+			rod(prefix+f'-left-{n}', left_path, color, left[1], 5.6, left[0])
+			rod(prefix+f'-right-{n}', right_path, color, right[1], 5.6, right[0])
 	# Telophase II retains the source's curved long chromosomes, not three equal rods.
 	for name,d,color,tip,start_tip in (
 		('top-left-long-red','M 1473 397 C 1470 410 1484 414 1482 430',RED,None,None),
 		('top-left-short','M 1464 410 L 1464 424 L 1468 442',RED,BLUE,None),
-		('top-left-long-blue','M 1457 401 C 1455 416 1464 421 1468 427 C 1475 443 1484 461 1473 462 C 1452 472 1448 449 1457 432',BLUE,RED,RED),
+		('top-left-long-blue',
+			'M 1457 401 C 1455 416 1464 421 1468 427 C 1475 443 1484 461 1473 462 C 1452 472 1448 449 1457 432',
+			BLUE,RED,RED),
 		('top-right-long-red','M 1521 398 C 1524 414 1517 414 1521 427 L 1526 440',RED,None,None),
 		('top-right-short','M 1512 408 C 1506 417 1512 424 1512 439',RED,BLUE,None),
-		('top-right-long-blue','M 1502 412 C 1497 430 1506 438 1502 454 C 1502 465 1513 467 1519 452 L 1518 428',BLUE,None,None),
+		('top-right-long-blue',
+			'M 1502 412 C 1497 430 1506 438 1502 454 C 1502 465 1513 467 1519 452 L 1518 428',
+			BLUE,None,None),
 		('bottom-left-long-blue','M 1474 608 C 1472 625 1481 629 1480 648',BLUE,None,None),
 		('bottom-left-short','M 1456 620 C 1454 633 1463 638 1459 650',BLUE,RED,None),
-		('bottom-left-long-red','M 1464 613 C 1463 631 1472 643 1477 660 C 1478 677 1446 669 1450 649 L 1451 634',RED,None,None),
+		('bottom-left-long-red',
+			'M 1464 613 C 1463 631 1472 643 1477 660 C 1478 677 1446 669 1450 649 L 1451 634',
+			RED,None,None),
 		('bottom-right-long-blue','M 1520 608 C 1523 619 1513 623 1517 633 L 1523 648',BLUE,RED,None),
 		('bottom-right-short','M 1509 619 C 1499 626 1505 637 1508 649',BLUE,RED,None),
-		('bottom-right-long-red','M 1499 619 C 1490 630 1501 641 1498 650 C 1494 668 1507 671 1516 653 L 1514 633',RED,BLUE,BLUE),
+		('bottom-right-long-red',
+			'M 1499 619 C 1490 630 1501 641 1498 650 C 1494 668 1507 671 1516 653 L 1514 633',
+			RED,BLUE,BLUE),
 	):
 		rod('t2-'+name,d,color,tip,5.5,start_tip)
 	return paths, xs
@@ -152,6 +162,8 @@ def build(output_dir: pathlib.Path) -> None:
 	for fragment in fragments:
 		overlay.append(svg_tools._xml.parse(fragment))
 	group.insert(1,overlay)
-	root.find(f'{{{SVG}}}desc').text += ' Original artwork, stage tree, native labels and callouts are retained. Only schematic chromosome body pixels are locally masked; replacement rods and sisters use the shared chromosome tools.'
+	root.find(f'{{{SVG}}}desc').text += (
+		' Original artwork, stage tree, native labels and callouts are retained. Only schematic '
+		'chromosome body pixels are locally masked; replacement rods and sisters use the shared chromosome tools.')
 	result = output_dir/'meiosis_overview.svg'
 	lxml.etree.ElementTree(svg_tools.drawing.svg_root(root)).write(result,encoding='utf-8',xml_declaration=True)

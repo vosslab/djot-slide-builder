@@ -74,12 +74,19 @@ def drawing_package(blob: bytes, suffix: str, width: float, height: float,
 	content += '</draw:frame></draw:page></office:drawing></office:body></office:document-content>'
 	styles = f'<office:document-styles {declarations} office:version="1.2">'
 	styles += '<office:styles/><office:automatic-styles><style:page-layout style:name="figure">'
-	styles += f'<style:page-layout-properties fo:page-width="{width * 2.54 / 72}cm" fo:page-height="{height * 2.54 / 72}cm" fo:margin="0cm" style:print-orientation="landscape"/>'
+	styles += (
+		f'<style:page-layout-properties fo:page-width="{width * 2.54 / 72}cm" '
+		f'fo:page-height="{height * 2.54 / 72}cm" fo:margin="0cm" '
+		f'style:print-orientation="landscape"/>'
+	)
 	styles += '</style:page-layout></office:automatic-styles><office:master-styles>'
 	styles += '<style:master-page style:name="FigureMaster" style:page-layout-name="figure"/>'
 	styles += '</office:master-styles></office:document-styles>'
 	mimetype = "application/vnd.oasis.opendocument.graphics"
-	manifest = '<manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0" manifest:version="1.2">'
+	manifest = (
+		'<manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:'
+		'xmlns:manifest:1.0" manifest:version="1.2">'
+	)
 	for name, media_type in (("/", mimetype), ("content.xml", "text/xml"),
 			("styles.xml", "text/xml"), (member, "")):
 		manifest += f'<manifest:file-entry manifest:full-path="{name}" manifest:media-type="{media_type}"/>'

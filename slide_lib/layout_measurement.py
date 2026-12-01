@@ -454,7 +454,9 @@ def text_height(items: tuple[tuple[tuple[slide_lib.native_model.Inline, ...], in
 	return result
 
 
-def items_for(blocks: tuple[slide_lib.native_model.Block, ...]) -> tuple[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool], ...]:
+def items_for(
+		blocks: tuple[slide_lib.native_model.Block, ...],
+	) -> tuple[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool], ...]:
 	"""Flatten only supported editable paragraphs and lists."""
 	items: list[tuple[tuple[slide_lib.native_model.Inline, ...], int, bool]] = []
 	for block in blocks:
@@ -466,7 +468,9 @@ def items_for(blocks: tuple[slide_lib.native_model.Block, ...]) -> tuple[tuple[t
 	return tuple(items)
 
 
-def grid(left: float, top: float, width: float, height: float, columns: int, rows: int) -> tuple[slide_lib.layout_primitives.LogicalRectangle, ...]:
+def grid(
+		left: float, top: float, width: float, height: float, columns: int, rows: int,
+	) -> tuple[slide_lib.layout_primitives.LogicalRectangle, ...]:
 	"""Allocate a reading-order grid without output-format geometry."""
 	cell_width = (width - CELL_GUTTER * (columns - 1)) / columns
 	cell_height = (height - GRID_GUTTER * (rows - 1)) / rows
@@ -477,7 +481,9 @@ def grid(left: float, top: float, width: float, height: float, columns: int, row
 	return result
 
 
-def slot_rectangles(name: str, content: slide_lib.layout_primitives.LogicalRectangle) -> tuple[slide_lib.layout_primitives.LogicalRectangle, ...]:
+def slot_rectangles(
+		name: str, content: slide_lib.layout_primitives.LogicalRectangle,
+	) -> tuple[slide_lib.layout_primitives.LogicalRectangle, ...]:
 	"""Return all standard named-cell allocations from a contract name."""
 	left, top, width, height = content.x, content.y, content.width, content.height
 	if name in ("one-panel", "reference", "bookend", "definitions"):
@@ -495,7 +501,9 @@ def slot_rectangles(name: str, content: slide_lib.layout_primitives.LogicalRecta
 		half = (height - GRID_GUTTER) / 2
 		return (slide_lib.layout_primitives.LogicalRectangle(left, top, cell_width, height),
 			slide_lib.layout_primitives.LogicalRectangle(left + cell_width + CELL_GUTTER, top, cell_width, half),
-			slide_lib.layout_primitives.LogicalRectangle(left + cell_width + CELL_GUTTER, top + half + GRID_GUTTER, cell_width, half))
+			slide_lib.layout_primitives.LogicalRectangle(
+				left + cell_width + CELL_GUTTER, top + half + GRID_GUTTER,
+				cell_width, half))
 	if name == "two-plus-one-panels":
 		cell_width = (width - CELL_GUTTER) / 2
 		half = (height - GRID_GUTTER) / 2

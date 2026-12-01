@@ -37,14 +37,21 @@ def main() -> None:
 					continue
 				index = int(child.get('data-shared-part'))
 				item = source['parts'][index]
-				model = svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('', item['color'], item['center']-item['top']),
-									svg_tools.chromosomes.Segment('', item['color'], item['bottom']-item['center'])),
-									centromeres=(svg_tools.chromosomes.Centromere(1),))
+				segments = (
+					svg_tools.chromosomes.Segment(
+						'', item['color'], item['center'] - item['top']),
+					svg_tools.chromosomes.Segment(
+						'', item['color'], item['bottom'] - item['center']),
+				)
+				model = svg_tools.chromosomes.Chromosome(
+					segments, centromeres=(svg_tools.chromosomes.Centromere(1),))
 				width = 7
 				part = svg_tools.chromosomes.chromosome_part(f'chromosome-{index}', model,
 					length=item['bottom']-item['top'], thickness=width,
 					orientation='vertical', sisters=item['paired'], texture=False, labels=False)
-				group = lxml.etree.Element('g', {'transform': f"translate({item['x']-width*(1.1 if item['paired'] else .5)} {item['top']})"})
+				x = item['x'] - width * (1.1 if item['paired'] else .5)
+				group = lxml.etree.Element(
+					'g', {'transform': f"translate({x} {item['top']})"})
 				group.append(svg_tools._xml.parse(part.fragment))
 				parent.insert(list(parent).index(child), group)
 				parent.remove(child)

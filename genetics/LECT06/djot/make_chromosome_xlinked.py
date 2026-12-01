@@ -36,7 +36,8 @@ def _write_figure(root: lxml.etree._Element, target: str, repository_root: pathl
 	svg_tools.drawing.remove_canvas_background(root)
 
 	# ASVS 1.2.1: Serialize SVG attributes through the XML writer.
-	output.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='ascii', xml_declaration=False) + b'\n')
+	output.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root),
+		encoding='ascii', xml_declaration=False) + b'\n')
 
 
 #============================================

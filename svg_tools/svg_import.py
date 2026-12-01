@@ -43,7 +43,8 @@ def import_svg(markup: str | bytes, *, name: str, size: float | None = None) -> 
 		root.insert(0, lxml.etree.Comment(comment.text))
 	try:
 		viewbox = [float(value) for value in re.split(r'[\s,]+', root.attrib['viewBox'].strip())]
-		if len(viewbox) != 4 or not all(math.isfinite(v) for v in viewbox) or min(viewbox[2:]) <= 0:
+		if (len(viewbox) != 4 or not all(math.isfinite(v) for v in viewbox)
+				or min(viewbox[2:]) <= 0):
 			raise ValueError
 	except (KeyError, ValueError) as exc:
 		raise ValueError('SVG needs a finite positive viewBox') from exc
@@ -59,10 +60,13 @@ def import_svg(markup: str | bytes, *, name: str, size: float | None = None) -> 
 		for child in list(parent):
 			if child.tag in (f'{{{svg}}}style', 'style'):
 				match = re.fullmatch(r'\s*\*\s*\{\s*(.*?)\s*\}\s*', child.text or '', re.S)
-				if set(child.attrib) - {'type'} or child.get('type', 'text/css') != 'text/css' or not match or len(child):
+				if (set(child.attrib) - {'type'} or child.get('type', 'text/css') != 'text/css'
+						or not match or len(child)):
 					raise ValueError('Unsupported SVG stylesheet')
 				declarations = match.group(1)
-				if not re.fullmatch(r'(?:\s*stroke-line(?:join|cap)\s*:\s*(?:round|butt|square|miter|bevel)\s*;?\s*)+', declarations):
+				if not re.fullmatch(
+						r'(?:\s*stroke-line(?:join|cap)\s*:\s*'
+						r'(?:round|butt|square|miter|bevel)\s*;?\s*)+', declarations):
 					raise ValueError('Unsupported SVG stylesheet')
 				styles.append(declarations.rstrip('; ') + ';')
 				parent.remove(child)
@@ -81,7 +85,8 @@ def import_svg(markup: str | bytes, *, name: str, size: float | None = None) -> 
 		metadata = metadata or local == 'metadata'
 		for key, value in element.attrib.items():
 			attr = key.split('}')[-1]
-			if key == '{http://www.w3.org/XML/1998/namespace}base' or attr.lower().startswith('on') or '\\' in value or '/*' in value:
+			if (key == '{http://www.w3.org/XML/1998/namespace}base'
+					or attr.lower().startswith('on') or '\\' in value or '/*' in value):
 				raise ValueError('Unsafe SVG attribute')
 			if attr == 'id':
 				if not re.fullmatch(r'[A-Za-z_][\w.:-]*', value) or value in ids:
@@ -95,7 +100,10 @@ def import_svg(markup: str | bytes, *, name: str, size: float | None = None) -> 
 				references.extend(value.split())
 			if not metadata:
 				refs = _URL.findall(value)
-				if re.search(r'url\s*\(', _URL.sub('', value), re.I) or re.search(r'(?:https?:|data:|javascript:|@import|expression\s*\()', value, re.I):
+				if (re.search(r'url\s*\(', _URL.sub('', value), re.I)
+						or re.search(
+							r'(?:https?:|data:|javascript:|@import|expression\s*\()',
+							value, re.I)):
 					raise ValueError('External or unsafe SVG resource')
 				references.extend(refs)
 		if styles and not metadata:

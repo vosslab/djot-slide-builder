@@ -85,7 +85,8 @@ def gene_track_part(name: str,
 	bounds = (-margin, -margin, track_width+margin, height+margin)
 	bounds = svg_tools.parts.include_text_bounds(fragment, bounds)
 	anchors = {f'boundary_{index}': (x, height/2) for index, x in enumerate(boundaries)}
-	anchors['start'], anchors['end'] = anchors['boundary_0'], anchors[f'boundary_{len(boundaries)-1}']
+	anchors['start'], anchors['end'] = (
+		anchors['boundary_0'], anchors[f'boundary_{len(boundaries)-1}'])
 	anchors['center'] = (track_width/2, height/2)
 	part = svg_tools.parts.SvgPart(fragment, bounds, anchors)
 	return part
@@ -146,11 +147,16 @@ def landmark_part(kind: str, label: str, *, direction: str, width: float = 40,
 		lxml.etree.SubElement(shape, 'rect', {'x': '0', 'y': str(height*.25),
 			'width': str(width), 'height': str(height*.5), 'rx': '3'})
 	elif kind == 'terminator':
-		lxml.etree.SubElement(shape, 'path', {'d': f'M {width/2} {height} V {height*.2} M {width*.15} {height*.2} H {width*.85}', 'fill': 'none'})
+		lxml.etree.SubElement(shape, 'path', {
+			'd': f'M {width/2} {height} V {height*.2} M {width*.15} {height*.2} H {width*.85}',
+			'fill': 'none'})
 	else:
 		x = width if direction == 'forward' else 0
 		back = width*.68 if direction == 'forward' else width*.32
-		lxml.etree.SubElement(shape, 'path', {'d': f'M {width/2} {height} V {height*.3} H {x} M {back} {height*.1} L {x} {height*.3} L {back} {height*.5}', 'fill': 'none'})
+		lxml.etree.SubElement(shape, 'path', {
+			'd': f'M {width/2} {height} V {height*.3} H {x} M {back} {height*.1} '
+				f'L {x} {height*.3} L {back} {height*.5}',
+			'fill': 'none'})
 	return _labeled_feature(shape, label, width, height, {'landmark': (width/2, height/2)})
 
 

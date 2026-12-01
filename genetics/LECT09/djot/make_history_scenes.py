@@ -9,7 +9,9 @@ import svg_tools.chromosomes
 import svgpathtools
 import svg_tools.drawing
 
-BASE = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT09/djot'
+BASE = pathlib.Path(
+	subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+) / 'genetics/LECT09/djot'
 TEMPLATES = BASE / 'assets/lect09_history_scene_templates'
 OUTPUT = BASE / 'assets/lect09e-tetrad_visuals'
 NS = 'http://www.w3.org/2000/svg'
@@ -25,10 +27,14 @@ paths = {
 	('M 95 150 C 160 150 175 110 210 110 C 270 110 300 150 350 185 C 400 220 430 220 590 220', BROWN, OCHRE),
 	('M 95 220 C 160 220 175 250 210 250 C 270 250 300 220 350 185 C 400 150 430 150 590 150', OCHRE, BROWN),
 	('M 95 310 C 160 310 175 270 210 270 C 255 270 270 310 320 310 L 590 310', OCHRE, OCHRE)],
-	'four_strand_dco_to_npd': [('M 95 60 C 160 60 175 90 210 90 C 255 90 270 60 320 60 C 410 60 410 185 455 185 C 500 185 500 310 590 310', BROWN, OCHRE),
+	'four_strand_dco_to_npd': [(
+		'M 95 60 C 160 60 175 90 210 90 C 255 90 270 60 320 60 C 410 60 '
+		'410 185 455 185 C 500 185 500 310 590 310', BROWN, OCHRE),
 	('M 95 150 C 160 150 175 110 210 110 C 270 110 300 150 350 185 C 400 220 430 220 590 220', BROWN, OCHRE),
 	('M 95 220 C 160 220 175 250 210 250 C 270 250 300 220 350 185 C 400 150 430 150 590 150', OCHRE, BROWN),
-	('M 95 310 C 160 310 175 270 210 270 C 255 270 270 310 320 310 C 410 310 410 185 455 185 C 500 185 500 60 590 60', OCHRE, BROWN)],
+	(
+		'M 95 310 C 160 310 175 270 210 270 C 255 270 270 310 320 310 C 410 '
+		'310 410 185 455 185 C 500 185 500 60 590 60', OCHRE, BROWN)],
 }
 
 
@@ -85,14 +91,32 @@ def main() -> None:
 			part = svg_tools.chromosomes.chromosome_path_part(
 				f'chromatid-{i+1}', model, path, thickness=34, labels=True,
 				junctions=(3,) if name == 'four_strand_dco_to_npd' else ())
-			group = lxml.etree.SubElement(scene, 'g', {'id': f'strand-{i+1}', 'data-chromatid':'true', 'data-product': ('AB','Ab','aB','ab')[i] if name == 'sco_to_tt' else (('AB','AB','ab','ab')[i] if name == 'nco_to_pd' else ('Ab','Ab','aB','aB')[i])})
+			products = {
+				'sco_to_tt': ('AB', 'Ab', 'aB', 'ab'),
+				'nco_to_pd': ('AB', 'AB', 'ab', 'ab'),
+				'four_strand_dco_to_npd': ('Ab', 'Ab', 'aB', 'aB'),
+			}
+			group = lxml.etree.SubElement(
+				scene, 'g', {
+					'id': f'strand-{i+1}', 'data-chromatid': 'true',
+					'data-product': products[name][i],
+				}
+			)
 			group.append(svg_tools._xml.parse(part.fragment))
 		for i, y in enumerate((100, 260), start=1):
-			marker = svg_tools._xml.parse(svg_tools.chromosomes.centromere_part(f'marker-{i}', thickness=34, across=20+34*1.3).fragment)
+			marker = svg_tools._xml.parse(
+				svg_tools.chromosomes.centromere_part(
+					f'marker-{i}', thickness=34, across=20+34*1.3).fragment
+			)
 			marker.set('transform', f'translate(210 {y})')
 			scene.append(marker)
 		if name == 'four_strand_dco_to_npd':
-			title = lxml.etree.SubElement(scene, f'{{{NS}}}text', {'x':'50', 'y':'28', 'font-family':'Atkinson Hyperlegible Next', 'font-size':'25', 'fill':'#172B3A'})
+			title = lxml.etree.SubElement(
+				scene, f'{{{NS}}}text', {
+					'x': '50', 'y': '28', 'font-family': 'Atkinson Hyperlegible Next',
+					'font-size': '25', 'fill': '#172B3A',
+				}
+			)
 			title.text = '4-strand double crossing over'
 		output.mkdir(parents=True, exist_ok=True)
 		out = output / (name + '.svg')

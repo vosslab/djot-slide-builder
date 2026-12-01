@@ -70,7 +70,9 @@ def build(output_dir: pathlib.Path) -> None:
 				preview.thumbnail((260, 160), PIL.Image.Resampling.LANCZOS)
 				previews.append((title, preview.copy()))
 		png.unlink()
-		font = PIL.ImageFont.truetype(str(ROOT / 'assets/fonts/atkinson_hyperlegible_next/AtkinsonHyperlegibleNext-Bold.ttf'), 18)
+		font_path = ROOT / ('assets/fonts/atkinson_hyperlegible_next/'
+			'AtkinsonHyperlegibleNext-Bold.ttf')
+		font = PIL.ImageFont.truetype(str(font_path), 18)
 		columns = 4
 		rows = (len(previews) + columns - 1) // columns
 		index = PIL.Image.new('RGB', (columns * 290, rows * 205), 'white')

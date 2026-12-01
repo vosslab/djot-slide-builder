@@ -36,7 +36,8 @@ def plot_style(course: str = 'genetics') -> collections.abc.Iterator[None]:
 
 
 #============================================
-def figure_to_part(figure: matplotlib.figure.Figure, *, name: str, size: float | None = None) -> svg_tools.parts.SvgPart:
+def figure_to_part(figure: matplotlib.figure.Figure, *, name: str,
+	size: float | None = None) -> svg_tools.parts.SvgPart:
 	"""Convert a figure to a vector part without closing or changing its data.
 
 	Raster artists are rejected by the SVG importer. The caller owns the figure.
@@ -47,7 +48,9 @@ def figure_to_part(figure: matplotlib.figure.Figure, *, name: str, size: float |
 	try:
 		for text in figure.findobj(match=matplotlib.text.Text):
 			properties = text.get_fontproperties()
-			face = ('Bold' if properties.get_weight() in ('bold', 'heavy', 'semibold', 'demibold', 'black', 600, 700, 800, 900) else '')
+			face = ('Bold' if properties.get_weight() in (
+					'bold', 'heavy', 'semibold', 'demibold', 'black', 600, 700, 800, 900)
+				else '')
 			face += 'Italic' if properties.get_style() in ('italic', 'oblique') else ''
 			face = face or 'Regular'
 			original.append((text, properties))

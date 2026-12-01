@@ -409,7 +409,9 @@ def _heading_slide(source: slide_lib.native_model.Slide,
 		objects = list(slide_lib.layout_specialty_builders.title_slide_decorations(theme)) + objects
 	return _slide(source, index, contract, slots, objects)
 
-def _title_only_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_model.Slide, theme: slide_lib.presentation_theme.PresentationTheme, index: int,
+def _title_only_slide(
+		deck: slide_lib.native_model.Deck, source: slide_lib.native_model.Slide,
+		theme: slide_lib.presentation_theme.PresentationTheme, index: int,
 		contract: slide_lib.layout_primitives.LayoutContract,
 		session: slide_lib.layout_measurement.MeasurementSession) -> slide_lib.layout_model.LayoutSlide:
 	"""Place ordinary root body objects below Title Only's native title member."""
@@ -419,11 +421,15 @@ def _title_only_slide(deck: slide_lib.native_model.Deck, source: slide_lib.nativ
 	title_rectangle = slide_lib.layout_primitives.LogicalRectangle(110, 180, 1060, 250)
 	frame = _frame_text()
 	title_size = slide_lib.layout_size_selection.select_fixed_heading_size((title,), title_rectangle,
-		theme.standard_title_size_pt, theme.title_floor_size_pt, theme, contract.name, "title", slide_lib.capacity_report.CapacityCause.TITLE, True, session)
+		theme.standard_title_size_pt, theme.title_floor_size_pt, theme, contract.name,
+		"title", slide_lib.capacity_report.CapacityCause.TITLE, True, session)
 	slots = [_slot("title", slide_lib.layout_primitives.PlaceholderKind.TITLE,
-		slide_lib.layout_primitives.PresentationRole.TITLE, title_rectangle, 0, frame, slide_lib.layout_primitives.StyleRole.TITLE)]
-	objects = [slide_lib.layout_object_builders.text_object("title", title, title_rectangle, title_size, theme.title_floor_size_pt,
-		slide_lib.layout_primitives.StyleRole.TITLE, frame, "title", 0, slide_lib.layout_primitives.PlaceholderKind.TITLE, theme, bold=True, session=session)]
+		slide_lib.layout_primitives.PresentationRole.TITLE, title_rectangle, 0, frame,
+		slide_lib.layout_primitives.StyleRole.TITLE)]
+	objects = [slide_lib.layout_object_builders.text_object(
+		"title", title, title_rectangle, title_size, theme.title_floor_size_pt,
+		slide_lib.layout_primitives.StyleRole.TITLE, frame, "title", 0,
+		slide_lib.layout_primitives.PlaceholderKind.TITLE, theme, bold=True, session=session)]
 	body = tuple(block for block in source.blocks if block is not title)
 	if body:
 		content = slide_lib.layout_primitives.LogicalRectangle(60, 454, 1160,
@@ -446,7 +452,8 @@ def _master_rectangle(frame: slide_lib.presentation_theme.FrameGeometry,
 
 def _content_area(source: slide_lib.native_model.Slide, title: slide_lib.native_model.Heading | None,
 		theme: slide_lib.presentation_theme.PresentationTheme, contract: slide_lib.layout_primitives.LayoutContract,
-		index: int, session: slide_lib.layout_measurement.MeasurementSession) -> tuple[slide_lib.layout_primitives.LogicalRectangle, slide_lib.layout_model.LayoutObject | None]:
+		index: int, session: slide_lib.layout_measurement.MeasurementSession,
+	) -> tuple[slide_lib.layout_primitives.LogicalRectangle, slide_lib.layout_model.LayoutObject | None]:
 	"""Reserve a title at a bounded point size and return remaining body area."""
 	if title is None:
 		top = 52 if contract.name == "one-panel" else 82
@@ -483,7 +490,9 @@ def _cell_objects(deck: slide_lib.native_model.Deck, cell: slide_lib.native_mode
 		rectangle: slide_lib.layout_primitives.LogicalRectangle,
 		theme: slide_lib.presentation_theme.PresentationTheme, contract: slide_lib.layout_primitives.LayoutContract,
 		slot_name: str, order: int, frame: slide_lib.layout_primitives.FrameTextProperties,
-		session: slide_lib.layout_measurement.MeasurementSession, occupy_placeholder: bool = True) -> list[slide_lib.layout_model.LayoutObject]:
+		session: slide_lib.layout_measurement.MeasurementSession,
+		occupy_placeholder: bool = True,
+	) -> list[slide_lib.layout_model.LayoutObject]:
 	"""Build source-ordered content inside one named layout slot."""
 	objects: list[slide_lib.layout_model.LayoutObject] = []
 	blocks = cell.blocks
@@ -503,7 +512,9 @@ def _cell_objects(deck: slide_lib.native_model.Deck, cell: slide_lib.native_mode
 	if images:
 		width = (rectangle.width - 12 * (len(images) - 1)) / len(images)
 		for image_index, image in enumerate(images):
-			allocation = slide_lib.layout_primitives.LogicalRectangle(rectangle.x + image_index * (width + 12), rectangle.y, width, rectangle.height)
+			allocation = slide_lib.layout_primitives.LogicalRectangle(
+				rectangle.x + image_index * (width + 12), rectangle.y, width,
+				rectangle.height)
 			objects.append(slide_lib.layout_object_builders.picture_object(
 				f"{slot_name}-image-{image_index}", deck, image, allocation, slot_name,
 				order + len(objects)))
@@ -520,7 +531,9 @@ def _cell_objects(deck: slide_lib.native_model.Deck, cell: slide_lib.native_mode
 				placeholder_kind=slide_lib.layout_primitives.PlaceholderKind.OUTLINE)
 			return objects + flow
 		items = slide_lib.layout_measurement.items_for(text_blocks)
-		size = slide_lib.layout_size_selection.select_size(items, slide_lib.layout_measurement.text_frame_measurement(rectangle), theme.ordinary_body_size_pt,
+		size = slide_lib.layout_size_selection.select_size(
+			items, slide_lib.layout_measurement.text_frame_measurement(rectangle),
+			theme.ordinary_body_size_pt,
 			theme.body_floor_size_pt, theme, text_blocks[0].location, contract.name, slot_name, session,
 			slide_lib.capacity_report.CapacityCause.PARAGRAPH_LIST)
 		objects.append(slide_lib.layout_object_builders.text_object(
@@ -545,7 +558,10 @@ def _ordered_flow(deck: slide_lib.native_model.Deck, blocks: tuple[slide_lib.nat
 	for block, height in zip(selected.blocks, heights):
 		allocation = slide_lib.layout_primitives.LogicalRectangle(rectangle.x, y, rectangle.width, height)
 		object_id = f"{slot}-{len(objects)}"
-		if isinstance(block, (slide_lib.native_model.Heading, slide_lib.native_model.Paragraph, slide_lib.native_model.ListBlock)):
+		if isinstance(block, (
+				slide_lib.native_model.Heading, slide_lib.native_model.Paragraph,
+				slide_lib.native_model.ListBlock,
+		)):
 			is_heading = isinstance(block, slide_lib.native_model.Heading)
 			role = (slide_lib.layout_primitives.StyleRole.LOCAL_HEADING if is_heading
 				else slide_lib.layout_primitives.StyleRole.OUTLINE)
@@ -620,7 +636,8 @@ def _gallery(deck: slide_lib.native_model.Deck, source: slide_lib.native_model.S
 	pictures: list[slide_lib.layout_model.LayoutObject] = []
 	width = (content.width - 18 * (len(images) - 1)) / len(images)
 	for image_index, image in enumerate(images):
-		allocation = slide_lib.layout_primitives.LogicalRectangle(content.x + image_index * (width + 18), content.y, width, content.height)
+		allocation = slide_lib.layout_primitives.LogicalRectangle(
+			content.x + image_index * (width + 18), content.y, width, content.height)
 		pictures.append(slide_lib.layout_object_builders.picture_object(
 			f"gallery-image-{image_index}", deck, image, allocation,
 			"gallery", len(objects) + len(pictures)))
@@ -646,7 +663,7 @@ def _multiple_choice(deck: slide_lib.native_model.Deck, source: slide_lib.native
 		padding=slide_lib.layout_primitives.Insets(18, 10, 18, 10),
 		vertical_alignment=slide_lib.layout_primitives.VerticalAlignment.MIDDLE)
 	objects, popup_column, left_width, answer_size, answer_height, answer_y = \
-		_multiple_choice_question(deck, question, answer, question_rect,
+		slide_lib.multiple_choice_layout.question_objects(deck, question, answer, question_rect,
 			theme, frame, session)
 	right_width = question_rect.width - column_gap - left_width
 	popup_width = left_width if popup_column == 0 else right_width
@@ -675,143 +692,6 @@ def _multiple_choice(deck: slide_lib.native_model.Deck, source: slide_lib.native
 		slide_lib.layout_object_builders.reveal_targets("answer", answer.blocks, len(objects))))
 	return _slide(source, index, contract, slots, objects)
 
-def _multiple_choice_question(deck: slide_lib.native_model.Deck,
-		question: slide_lib.native_model.Cell,
-		answer: slide_lib.native_model.Cell,
-		rectangle: slide_lib.layout_primitives.LogicalRectangle,
-		theme: slide_lib.presentation_theme.PresentationTheme,
-		frame: slide_lib.layout_primitives.FrameTextProperties,
-		session: slide_lib.layout_measurement.MeasurementSession
-		) -> tuple[list[slide_lib.layout_model.LayoutObject], int, float, float, float, float]:
-	"""Keep all final-state question text outside the adaptive answer popup."""
-	answer_items = slide_lib.layout_measurement.items_for(answer.blocks)
-	content_gap = 12.0
-	parts = slide_lib.multiple_choice_layout.question_parts(question)
-	image_height = 0.0
-	if parts.image is not None:
-		# ASVS 5.3.2: image_size retains the existing repository-containment check.
-		width, height = slide_lib.layout_flow_measurement.image_size(deck, parts.image)
-		image_height = min(rectangle.width * height / width, rectangle.height * .30)
-	column_gap = 42.0
-	adaptive_result = slide_lib.multiple_choice_layout.select_adaptive_choice_geometry(parts,
-		answer_items, answer, rectangle, image_height, content_gap, column_gap, theme, session)
-	if parts.image is not None:
-		# Enlarge the figure when the question and answer still meet the body-size floor.
-		larger_height = min(rectangle.width * height / width, rectangle.height * .50)
-		larger_result = slide_lib.multiple_choice_layout.select_adaptive_choice_geometry(parts,
-			answer_items, answer, rectangle, larger_height, content_gap, column_gap, theme, session)
-		if larger_result.selection is not None and min(larger_result.selection.question_size_pt,
-				larger_result.selection.answer_size_pt) >= theme.body_floor_size_pt:
-			image_height, adaptive_result = larger_height, larger_result
-	if adaptive_result.selection is None:
-		raise slide_lib.multiple_choice_layout.physical_capacity_error(question, answer,
-			adaptive_result.answer_has_serializer_fit, theme)
-	selected = adaptive_result.selection
-	size, left_height, right_height, split, popup_column, left_width, \
-		answer_size, answer_height = (selected.question_size_pt, selected.left_height,
-			selected.right_height, selected.split, selected.popup_column, selected.left_width,
-			selected.answer_size_pt, selected.answer_height)
-	slide_lib.multiple_choice_layout.record_final_capacity(question, answer, size, answer_size,
-		theme, session)
-	right_width = rectangle.width - column_gap - left_width
-	prompt = slide_lib.multiple_choice_layout.prompt_metrics(
-		parts, size, rectangle.width, theme, session)
-	objects: list[slide_lib.layout_model.LayoutObject] = []
-	y = rectangle.y
-	if parts.image is not None:
-		allocation = slide_lib.layout_primitives.LogicalRectangle(
-			rectangle.x, y, rectangle.width, image_height)
-		objects.append(slide_lib.layout_object_builders.picture_object(
-			"question-image", deck, parts.image, allocation,
-			"question", len(objects)))
-		y += image_height + content_gap
-	if parts.context_labels:
-		leading_gap = 30.0
-		leading_width = (rectangle.width - leading_gap) / 2
-		context_gap = 12.0
-		context_width = (leading_width - context_gap * (prompt.label_columns - 1)) / \
-			prompt.label_columns
-		label_y = y
-		for start in range(0, len(parts.context_labels), prompt.label_columns):
-			row = parts.context_labels[start:start + prompt.label_columns]
-			row_heights = prompt.label_item_heights[start:start + len(row)]
-			for column, (block, height) in enumerate(zip(row, row_heights)):
-				allocation = slide_lib.layout_primitives.LogicalRectangle(
-					rectangle.x + column * (context_width + context_gap), label_y,
-					context_width, height)
-				objects.append(slide_lib.layout_object_builders.text_object(
-					f"question-context-{start + column + 1}",
-					block, allocation, size, theme.body_floor_size_pt,
-					slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question",
-					len(objects), slide_lib.layout_primitives.PlaceholderKind.NONE,
-					theme, session=session))
-			label_y += max(row_heights) + context_gap
-		if parts.context_prose:
-			allocation = slide_lib.layout_primitives.LogicalRectangle(
-				rectangle.x, label_y,
-				leading_width, prompt.prose_height)
-			objects.append(slide_lib.layout_object_builders.text_object(
-				"question-context-prose", parts.context_prose,
-				allocation, size, theme.body_floor_size_pt,
-				slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question",
-				len(objects), slide_lib.layout_primitives.PlaceholderKind.NONE,
-				theme, session=session))
-		if parts.stem:
-			allocation = slide_lib.layout_primitives.LogicalRectangle(
-				rectangle.x + leading_width + leading_gap, y,
-				leading_width, prompt.stem_height)
-			objects.append(slide_lib.layout_object_builders.text_object(
-				"question-stem", parts.stem, allocation, size,
-				theme.body_floor_size_pt,
-				slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
-				slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
-		y += prompt.height
-	elif parts.context_prose:
-		allocation = slide_lib.layout_primitives.LogicalRectangle(
-			rectangle.x, y, rectangle.width, prompt.prose_height)
-		objects.append(slide_lib.layout_object_builders.text_object(
-			"question-context-prose", parts.context_prose,
-			allocation, size,
-			theme.body_floor_size_pt,
-			slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
-			slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
-		y += prompt.leading_height
-	if not parts.context_labels and prompt.leading_height and prompt.stem_height:
-		y += content_gap
-	if not parts.context_labels and parts.stem:
-		allocation = slide_lib.layout_primitives.LogicalRectangle(
-			rectangle.x, y, rectangle.width, prompt.stem_height)
-		objects.append(slide_lib.layout_object_builders.text_object(
-			"question-stem", parts.stem, allocation, size,
-			theme.body_floor_size_pt,
-			slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
-			slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
-		y += prompt.stem_height
-	if prompt.height:
-		y += content_gap
-	if split == len(parts.choices):
-		columns = ((parts.choices, left_height, rectangle.x, left_width),)
-	else:
-		columns = ((parts.choices[:split], left_height, rectangle.x, left_width),
-			(parts.choices[split:], right_height, rectangle.x + left_width + column_gap,
-				right_width))
-	for column, (blocks, height, x, width) in enumerate(columns):
-		allocation = slide_lib.layout_primitives.LogicalRectangle(
-			x, y, width, height)
-		objects.append(slide_lib.layout_object_builders.text_object(
-			f"question-choices-{column + 1}", blocks, allocation,
-			size, theme.body_floor_size_pt,
-			slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
-			slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
-	text_index = next(index for index, item in enumerate(objects)
-		if isinstance(item.content, slide_lib.layout_content.TextContent))
-	objects[text_index] = dataclasses.replace(objects[text_index],
-		layer=slide_lib.layout_primitives.ObjectLayer.LAYOUT,
-		presentation_member_id="question",
-		placeholder_kind=slide_lib.layout_primitives.PlaceholderKind.OUTLINE)
-	answer_y = rectangle.y + rectangle.height - answer_height
-	return objects, popup_column, left_width, answer_size, answer_height, answer_y
-
 def _slot(name: str, kind: slide_lib.layout_primitives.PlaceholderKind,
 		role: slide_lib.layout_primitives.PresentationRole, rectangle: slide_lib.layout_primitives.LogicalRectangle,
 		order: int, frame: slide_lib.layout_primitives.FrameTextProperties | None,
@@ -828,7 +708,10 @@ def _occupy_primary_slot(name: str, rectangle: slide_lib.layout_primitives.Logic
 		if item.style_role is not slide_lib.layout_primitives.StyleRole.LOCAL_HEADING), 0)
 	item = objects[index]
 	text = isinstance(item.content, slide_lib.layout_content.TextContent)
-	kind = slide_lib.layout_primitives.PlaceholderKind.OUTLINE if text else slide_lib.layout_primitives.PlaceholderKind.OBJECT
+	kind = (
+		slide_lib.layout_primitives.PlaceholderKind.OUTLINE if text
+		else slide_lib.layout_primitives.PlaceholderKind.OBJECT
+	)
 	role = slide_lib.layout_primitives.PresentationRole.OUTLINE if text else (
 		slide_lib.layout_primitives.PresentationRole.GRAPHIC if isinstance(item.content,
 			slide_lib.layout_content.PictureContent) else slide_lib.layout_primitives.PresentationRole.OBJECT)
@@ -845,7 +728,10 @@ def _frame_text() -> slide_lib.layout_primitives.FrameTextProperties:
 
 def _root_title(source: slide_lib.native_model.Slide) -> slide_lib.native_model.Heading | None:
 	"""Return the canonical H1 title if present."""
-	result = next((block for block in source.blocks if isinstance(block, slide_lib.native_model.Heading) and block.level == 1), None)
+	result = next(
+		(block for block in source.blocks
+		if isinstance(block, slide_lib.native_model.Heading) and block.level == 1),
+		None)
 	return result
 
 def _paragraph_block(blocks: tuple[slide_lib.native_model.Block, ...]) -> tuple[slide_lib.native_model.Block, ...]:

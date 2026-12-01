@@ -316,7 +316,9 @@ def validate_global_titles(path: pathlib.Path, layout: slide_lib.layout_primitiv
 
 
 #============================================
-def implicit_multiple_choice_answer(path: pathlib.Path, cell: slide_lib.native_model.Cell) -> slide_lib.native_model.Cell:
+def implicit_multiple_choice_answer(
+		path: pathlib.Path, cell: slide_lib.native_model.Cell,
+	) -> slide_lib.native_model.Cell:
 	"""Add one implicit popup reveal to a one- or two-paragraph answer."""
 	# ASVS 2.2.1: accept only the bounded answer structure with a native destination.
 	if not 1 <= len(cell.blocks) <= 2:

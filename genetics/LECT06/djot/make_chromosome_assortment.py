@@ -29,9 +29,12 @@ def generate(data_directory: pathlib.Path, output_directory: pathlib.Path) -> No
 			markers=[]
 			for i,body in enumerate(item['parts']):
 				segments=body.get('segments') or [[body['color'],1],[body['color'],1]]
-				model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',color,length) for color,length in segments),
+				model=svg_tools.chromosomes.Chromosome(
+					tuple(svg_tools.chromosomes.Segment('',color,length) for color,length in segments),
 					centromeres=(svg_tools.chromosomes.Centromere(1),) if item['centromere'] else ())
-				part=svg_tools.chromosomes.chromosome_path_part(item['group']+'-shared-'+str(i),model,body['path'],thickness=body['width'],labels=False)
+				part=svg_tools.chromosomes.chromosome_path_part(
+					item['group']+'-shared-'+str(i),model,body['path'],
+					thickness=body['width'],labels=False)
 				fragment=svg_tools._xml.parse(part.fragment)
 				marker=next((e for e in fragment.iter() if '-centromere-' in e.get('id','')),None)
 				if marker is not None:
@@ -60,7 +63,8 @@ def generate(data_directory: pathlib.Path, output_directory: pathlib.Path) -> No
 					thickness=width, across=span)
 				group.append(svg_tools._xml.parse(svg_tools.parts.transform(marker,x=cx,y=cy,rotation=angle).fragment))
 		svg_tools.drawing.remove_canvas_background(root)
-		output=output_directory/(data_file.stem+'.drawn.svg'); output.write_text(lxml.etree.tostring(svg_tools.drawing.svg_root(root),encoding='unicode')+'\n')
+		output=output_directory/(data_file.stem+'.drawn.svg')
+		output.write_text(lxml.etree.tostring(svg_tools.drawing.svg_root(root),encoding='unicode')+'\n')
 
 		print(output.name)
 

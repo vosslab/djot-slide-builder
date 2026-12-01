@@ -29,7 +29,10 @@ def image_size(deck: slide_lib.native_model.Deck,
 	"""Return the intrinsic dimensions of one ordinary image."""
 	path = slide_lib.djot_sources.image_path(deck, image)
 	if not path.is_relative_to(deck.repo_root) or not path.is_file():
-		raise ValueError(f"{image.location.path}:{image.location.line}: component image is missing or outside the repository: {image.source}")
+		raise ValueError(
+			f"{image.location.path}:{image.location.line}: component image is missing "
+			f"or outside the repository: {image.source}"
+		)
 	if path.suffix.lower() == ".svg":
 		return slide_lib.svg_images.dimensions(path)
 	with PIL.Image.open(path) as opened:
@@ -101,7 +104,11 @@ def mixed_flow_allocation(deck: slide_lib.native_model.Deck,
 	allocated = {id(image): height for image, height in zip(images, image_heights)}
 	heights = tuple(allocated[id(block)] if isinstance(block, slide_lib.native_model.Image)
 		else text_heights[id(block)] for block in blocks)
-	if sum(heights) + 12 * (len(blocks) - 1) + measure.point_height(measure.TEXT_FRAME_CLEARANCE_PT, theme) > rectangle.height + 1e-9:
+	if (
+		sum(heights) + 12 * (len(blocks) - 1)
+		+ measure.point_height(measure.TEXT_FRAME_CLEARANCE_PT, theme)
+		> rectangle.height + 1e-9
+	):
 		return None
 	score = len(text_blocks) * measure.point_height(size_pt, theme) + rectangle.width * sum(
 		height / full for height, full in zip(image_heights, natural))

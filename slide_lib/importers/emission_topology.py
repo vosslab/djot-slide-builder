@@ -67,7 +67,10 @@ def overlap_permissions(components: list[emission_flow.EmissionComponent]) -> tu
 		if record is not None:
 			records.append(record)
 	if len(components) == 3:
-		footer_indexes = [index for index, item in enumerate(components) if item.kind == "flow" and item.source_kind == "text-box"]
+		footer_indexes = [
+			index for index, item in enumerate(components)
+			if item.kind == "flow" and item.source_kind == "text-box"
+		]
 		if len(footer_indexes) == 1 and bottom_footer_structure(components, footer_indexes[0]):
 			footer_index = footer_indexes[0]
 			try:
@@ -78,21 +81,30 @@ def overlap_permissions(components: list[emission_flow.EmissionComponent]) -> tu
 				for peer_index in range(len(components)):
 					if peer_index == footer_index:
 						continue
-					overlap = max(vertical_overlap(left, right) for left in emission_flow.component_footprints(components[footer_index])
+					overlap = max(
+						vertical_overlap(left, right)
+						for left in emission_flow.component_footprints(components[footer_index])
 						for right in emission_flow.component_footprints(components[peer_index]))
 					if 0.0 < overlap <= emission_flow.FOOTER_IMAGE_PADDING_RATIO:
 						record = pair_permission(components, peer_index, footer_index, "bottom-footer-padding", selected)
 						if record is not None:
 							records.append(record)
-		caption_footer_indexes = [index for index, item in enumerate(components) if item.kind == "text" and item.source_kind == "text-box"]
+		caption_footer_indexes = [
+			index for index, item in enumerate(components)
+			if item.kind == "text" and item.source_kind == "text-box"
+		]
 		caption_indexes = [index for index, item in enumerate(components) if item.kind == "image" and
 			item.source_kind == "picture" and len(emission_flow.component_footprints(item)) == 2]
 		if len(caption_footer_indexes) == 1 and len(caption_indexes) == 1:
 			footer_index, image_index = caption_footer_indexes[0], caption_indexes[0]
 			footer, image = components[footer_index], components[image_index]
 			overlap = vertical_overlap(emission_flow.component_footprints(image)[-1], footer.bounds)
-			if emission_flow.shallow_broad_footer(components, footer) and 0.0 < overlap <= emission_flow.FOOTER_IMAGE_PADDING_RATIO and \
-				not geometry.substantially_overlaps(emission_flow.component_footprints(image)[0], footer.bounds):
+			if (
+				emission_flow.shallow_broad_footer(components, footer)
+				and 0.0 < overlap <= emission_flow.FOOTER_IMAGE_PADDING_RATIO
+				and not geometry.substantially_overlaps(
+					emission_flow.component_footprints(image)[0], footer.bounds)
+			):
 				record = pair_permission(components, footer_index, image_index, "caption-footer-padding", "two-plus-one-panels")
 				if record is not None:
 					records.append(record)
@@ -113,7 +125,8 @@ def pair_permission(components: list[emission_flow.EmissionComponent], first_ind
 		first_index, second_index = second_index, first_index
 	first, second = components[first_index], components[second_index]
 	return OverlapPermission(first_index, second_index, relation, emission_flow.component_footprints(first),
-		emission_flow.component_footprints(second), max(vertical_overlap(left, right) for left in emission_flow.component_footprints(first)
+		emission_flow.component_footprints(second), max(
+			vertical_overlap(left, right) for left in emission_flow.component_footprints(first)
 		for right in emission_flow.component_footprints(second)), selected, order)
 
 
@@ -128,9 +141,14 @@ def bottom_footer_structure(components: list[emission_flow.EmissionComponent], f
 	"""Validate one merged footer against exactly two disjoint top peers."""
 	footer = components[footer_index]
 	peers = [item for index, item in enumerate(components) if index != footer_index]
-	return len(peers) == 2 and not emission_flow.raw_components_overlap(peers) and emission_flow.shallow_broad_footer(components, footer) and \
-		all(footprint.top >= peer.bounds.bottom - emission_flow.column_footer_padding(peer)
-			for footprint in emission_flow.component_footprints(footer) for peer in peers)
+	return (
+		len(peers) == 2 and not emission_flow.raw_components_overlap(peers)
+		and emission_flow.shallow_broad_footer(components, footer)
+		and all(
+			footprint.top >= peer.bounds.bottom - emission_flow.column_footer_padding(peer)
+			for footprint in emission_flow.component_footprints(footer) for peer in peers
+		)
+	)
 
 
 #============================================
@@ -140,14 +158,22 @@ def coarse_image_geometry(components: list[emission_flow.EmissionComponent]) -> 
 		return False
 	coarse = next((item for item in components if item.kind == "text" and item.coarse_text_container), None)
 	image = next((item for item in components if item.kind == "image" and item.source_kind == "picture"), None)
-	if coarse is None or image is None or len(emission_flow.component_footprints(coarse)) != 1 or len(emission_flow.component_footprints(image)) != 1:
+	if (
+		coarse is None or image is None
+		or len(emission_flow.component_footprints(coarse)) != 1
+		or len(emission_flow.component_footprints(image)) != 1
+	):
 		return False
 	coarse_center_y = (coarse.bounds.top + coarse.bounds.bottom) / 2
 	image_center_y = (image.bounds.top + image.bounds.bottom) / 2
 	coarse_center_x = (coarse.bounds.left + coarse.bounds.right) / 2
 	image_center_x = (image.bounds.left + image.bounds.right) / 2
-	if abs(coarse_center_y - image_center_y) > min(coarse.bounds.height, image.bounds.height) * COARSE_IMAGE_ROW_CENTER_RATIO or \
-		abs(coarse_center_x - image_center_x) < min(coarse.bounds.width, image.bounds.width) * COARSE_IMAGE_SIDE_BY_SIDE_RATIO:
+	if (
+		abs(coarse_center_y - image_center_y)
+		> min(coarse.bounds.height, image.bounds.height) * COARSE_IMAGE_ROW_CENTER_RATIO
+		or abs(coarse_center_x - image_center_x)
+		< min(coarse.bounds.width, image.bounds.width) * COARSE_IMAGE_SIDE_BY_SIDE_RATIO
+	):
 		return False
 	return True
 
@@ -230,7 +256,10 @@ def coarse_inset_key_layout(components: list[emission_flow.EmissionComponent]) -
 #============================================
 def coarse_picture_inset_layout(components: list[emission_flow.EmissionComponent]) -> bool:
 	"""Assign one proven coarse body and direct picture inset to opposite panels."""
-	if len(components) != 2 or any(not item.classification_reason.startswith("coarse-body-picture-inset:") for item in components):
+	if len(components) != 2 or any(
+		not item.classification_reason.startswith("coarse-body-picture-inset:")
+		for item in components
+	):
 		return False
 	return sum(item.kind == "text" and item.coarse_text_container for item in components) == 1 and \
 		sum(item.kind == "image" and item.source_kind == "picture" for item in components) == 1 and \
@@ -261,7 +290,9 @@ def bottom_footer_layout(components: list[emission_flow.EmissionComponent]) -> t
 
 
 #============================================
-def asymmetric_explanatory_pair_layout(components: list[emission_flow.EmissionComponent]) -> tuple[float, tuple[int, ...]] | None:
+def asymmetric_explanatory_pair_layout(
+		components: list[emission_flow.EmissionComponent],
+	) -> tuple[float, tuple[int, ...]] | None:
 	"""Accept one aligned, disjoint coarse-plus-compact text pair at a local ceiling."""
 	if not asymmetric_explanatory_pair(components):
 		return None

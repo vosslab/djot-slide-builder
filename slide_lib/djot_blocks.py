@@ -241,7 +241,8 @@ def replace_last_list_item(parsed: ParsedBlocks,
 
 #============================================
 def replace_deepest_last_list_item(list_block: slide_lib.native_model.ListBlock,
-		transform: Callable[[slide_lib.native_model.ListItem], slide_lib.native_model.ListItem]) -> slide_lib.native_model.ListBlock:
+		transform: Callable[[slide_lib.native_model.ListItem], slide_lib.native_model.ListItem],
+	) -> slide_lib.native_model.ListBlock:
 	"""Replace the final logical item, descending through its final child list."""
 	items = list(list_block.items)
 	item = items[-1]

@@ -53,12 +53,18 @@ def text(x: float, y: float, lines: list[str], size: float = 24, anchor: str = '
 
 
 def box(x: float, y: float, w: float, h: float, lines: list[str], size: float = 24) -> str:
-	return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#DFE7F3" stroke="#638DB6"/>'+text(x+12,y+size+9,lines,size)
+	rectangle = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#DFE7F3" stroke="#638DB6"/>'
+	return rectangle + text(x+12, y+size+9, lines, size)
 
 
 def main(path: pathlib.Path) -> None:
 	body=''
-	body+='<defs><marker id="process-head" markerUnits="userSpaceOnUse" markerWidth="17" markerHeight="13" refX="16" refY="6.5" orient="auto"><path d="M1 1L16 6.5L1 12" fill="none" stroke="#344651" stroke-width="2"/></marker></defs>'
+	body += (
+		'<defs><marker id="process-head" markerUnits="userSpaceOnUse" markerWidth="17" '
+		'markerHeight="13" refX="16" refY="6.5" orient="auto"><path '
+		'd="M1 1L16 6.5L1 12" fill="none" stroke="#344651" '
+		'stroke-width="2"/></marker></defs>'
+	)
 	body+=rod('ancestor-top',242,114,model(RUNS[0],(260,)))
 	body+=rod('ancestor-bottom',291,270,model(RUNS[1],(295,)))
 	# Concatenate the ancestral material; internal telomeres become part of one body.
@@ -83,15 +89,35 @@ def main(path: pathlib.Path) -> None:
 	body+=text(574,559,['Dicentric','chromosome'],25,'middle')
 	body+=text(978,559,['Human','chromosome 2'],25,'middle')
 	body+=box(285,24,211,195,['A chromosome','with two','functional','centromeres','cannot persist','for very long.'],24)
-	body+='<path d="M 496 136 L552 245" fill="none" stroke="#287A9F" stroke-width="2.5"/><circle cx="552" cy="245" r="4" fill="#287A9F"/>'
+	body += (
+		'<path d="M 496 136 L552 245" fill="none" stroke="#287A9F" '
+		'stroke-width="2.5"/><circle cx="552" cy="245" r="4" fill="#287A9F"/>'
+	)
 	body+=box(615,357,195,159,['The','centromere in','the long arm','became','inactivated.'],24)
-	body+='<path d="M 800 357 L822 294" fill="none" stroke="#287A9F" stroke-width="2.5"/><circle cx="822" cy="294" r="4" fill="#287A9F"/>'
+	body += (
+		'<path d="M 800 357 L822 294" fill="none" stroke="#287A9F" '
+		'stroke-width="2.5"/><circle cx="822" cy="294" r="4" fill="#287A9F"/>'
+	)
 	body+=box(678,23,418,74,['No obvious indication of the','inactivated centromere remains.'],24)
-	body+='<path d="M 881 97 L960 295" fill="none" stroke="#287A9F" stroke-width="2.5"/><circle cx="960" cy="295" r="4" fill="#287A9F"/>'
-	body+='<path d="M 1000 100 Q1010 102 1010 115 V154 Q1010 166 1018 172 Q1010 178 1010 190 V215 Q1010 229 1000 230 M1000 260 Q1010 263 1010 277 V376 Q1010 391 1018 394 Q1010 397 1010 413 V513 Q1010 530 1000 533" fill="none" stroke="#344651" stroke-width="2"/>'
+	body += (
+		'<path d="M 881 97 L960 295" fill="none" stroke="#287A9F" '
+		'stroke-width="2.5"/><circle cx="960" cy="295" r="4" fill="#287A9F"/>'
+	)
+	body += (
+		'<path d="M 1000 100 Q1010 102 1010 115 V154 Q1010 166 1018 172 '
+		'Q1010 178 1010 190 V215 Q1010 229 1000 230 M1000 260 Q1010 263 1010 277 '
+		'V376 Q1010 391 1018 394 Q1010 397 1010 413 V513 Q1010 530 1000 533" '
+		'fill="none" stroke="#344651" stroke-width="2"/>'
+	)
 	body+=text(1032,166,['Short','arm'],25)+text(1032,386,['Long','arm'],25)
 	drawing.write_svg(path,1125,613,'Chromosome 2 fusion schematic',
-		'Two ancestral acrocentric chromosomes fuse at their short-arm telomeres. Their banded material is concatenated into one continuous dicentric body with only two outer telomere caps. All three fused stages retain the same material, length and band positions. The lower centromere becomes inactive, shown by a dashed rectangular collar; the final stage replaces that collar with continuing chromosome material. Solid rectangular collars mark active centromeres. Band lengths are illustration coordinates, not a measured cytogenetic map.',body)
+		'Two ancestral acrocentric chromosomes fuse at their short-arm telomeres. Their '
+		'banded material is concatenated into one continuous dicentric body with only two '
+		'outer telomere caps. All three fused stages retain the same material, length and '
+		'band positions. The lower centromere becomes inactive, shown by a dashed '
+		'rectangular collar. The final stage replaces that collar with continuing chromosome '
+		'material. Solid rectangular collars mark active centromeres. Band lengths are '
+		'illustration coordinates, not a measured cytogenetic map.', body)
 
 
 if __name__=='__main__':

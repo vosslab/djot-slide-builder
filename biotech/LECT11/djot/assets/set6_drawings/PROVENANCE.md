@@ -4,6 +4,14 @@ Ten original editable SVG schematics, authored for this lecture; no embedded ras
 external resources, or scripts. All drawings are simplified and not to scale. Labels remain
 SVG text; slide titles and explanatory captions remain native Djot.
 
+To regenerate the figures, run this from the repository root:
+
+```bash
+source source_me.sh && python3 biotech/LECT11/djot/assets/set6_drawings/build.py
+```
+
+The script writes the figures beside itself.
+
 The lot, Bt, containment, agency, trial, exposure-ratio, PFAS, DNA/cDNA, rights, and seed diagrams
 illustrate the corresponding numbered explanations and their primary references in
 [../../SET6_TOPIC_GUIDE.md](../../SET6_TOPIC_GUIDE.md). Bioequivalence intervals are explicitly

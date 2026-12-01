@@ -72,7 +72,9 @@ def parse_args() -> argparse.Namespace:
 #============================================
 def main() -> None:
 	"""Regenerate the source compositions."""
-	HERE = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT08/djot/chromosome_recipes'
+	root_directory = subprocess.check_output(
+		["git", "rev-parse", "--show-toplevel"], text=True).strip()
+	HERE = pathlib.Path(root_directory) / 'genetics/LECT08/djot/chromosome_recipes'
 	args = parse_args()
 	OUTPUT = args.output_root
 	DESTINATIONS = json.loads((HERE / 'destinations.json').read_text())
@@ -86,8 +88,15 @@ def main() -> None:
 			for child in list(parent):
 				if child.get('data-source-centromere') == 'true':
 					x, y = float(child.get('cx')), float(child.get('cy'))
-					marker_model = svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('', '#777777', 10), svg_tools.chromosomes.Segment('', '#777777', 10)), centromeres=(svg_tools.chromosomes.Centromere(1),))
-					marker_part = svg_tools.chromosomes.chromosome_path_part(f'marker-{parent.get("id")}-{int(y)}', marker_model, f'M{x-10} {y} H{x+10}', thickness=14, labels=False)
+					segments = (
+						svg_tools.chromosomes.Segment('', '#777777', 10),
+						svg_tools.chromosomes.Segment('', '#777777', 10),
+					)
+					marker_model = svg_tools.chromosomes.Chromosome(
+						segments, centromeres=(svg_tools.chromosomes.Centromere(1),))
+					marker_part = svg_tools.chromosomes.chromosome_path_part(
+						f'marker-{parent.get("id")}-{int(y)}', marker_model,
+						f'M{x-10} {y} H{x+10}', thickness=14, labels=False)
 					marker = next(n for n in svg_tools._xml.parse(marker_part.fragment).iter()
 						if '-centromere-' in n.get('id', ''))
 					parent.insert(list(parent).index(child), marker)

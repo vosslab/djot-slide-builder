@@ -57,7 +57,9 @@ def trend(name: str, title: str,
 def decision_map() -> None:
 	parts = []
 	for x, label in [(180, 'Question'), (500, 'Evidence'), (820, 'Decision')]:
-		parts += [f'<rect x="{x-105}" y="175" width="210" height="100" rx="18" fill="#E8F2F4" stroke="{INK}" stroke-width="3"/>',
+		parts += [
+			f'<rect x="{x-105}" y="175" width="210" height="100" rx="18" '
+			f'fill="#E8F2F4" stroke="{INK}" stroke-width="3"/>',
 			text(x, 233, label, 34)]
 	parts += [line(285, 225, 395, 225, 5, GREEN), line(605, 225, 715, 225, 5, GREEN),
 		text(180, 330, 'What public-health action', 24), text(180, 360, 'could change?', 24),

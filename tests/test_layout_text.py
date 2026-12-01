@@ -52,8 +52,12 @@ Summary: Gene therapy changes cells to prevent or treat disease.
 
 @wikipedia
 
-Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; [Genome](https://en.wikipedia.org/wiki/Genome#Human_genome) &middot; [Vector (molecular biology)](https://en.wikipedia.org/wiki/Vector_(molecular_biology))
 """
+	source += (
+		"Wikipedia: [Gene therapy](https://en.wikipedia.org/wiki/Gene_therapy) &middot; "
+		"[Genome](https://en.wikipedia.org/wiki/Genome#Human_genome) &middot; "
+		"[Vector (molecular biology)](https://en.wikipedia.org/wiki/Vector_(molecular_biology))\n"
+	)
 	slide = layout_test_helpers.compile_source(tmp_path, source).plan.slides[0]
 	assert [slot.slot_id for slot in slide.slots] == ["title", "summary", "questions", "wikipedia"]
 	assert any(item.object_id == "summary-card" for item in slide.objects)

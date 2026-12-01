@@ -64,7 +64,8 @@ PANELS = [
 def node(parent: lxml.etree._Element, tag: str, **attrs: str) -> lxml.etree._Element:
 	return lxml.etree.SubElement(parent, tag, {key.replace('_','-'):str(value) for key,value in attrs.items()})
 
-def text(parent: lxml.etree._Element, x: float, y: float, label: str, size: float = 11, **attrs: str) -> lxml.etree._Element:
+def text(parent: lxml.etree._Element, x: float, y: float, label: str,
+		size: float = 11, **attrs: str) -> lxml.etree._Element:
 	element=node(parent,'text',x=x,y=y,font_size=size,**attrs)
 	element.text=label
 	return element
@@ -79,16 +80,25 @@ def build() -> bytes:
 	root=lxml.etree.Element('svg',{'xmlns':NS[1:-1], 'width':source.get('width'), 'height':source.get('height'),
 		'viewBox':source.get('viewBox'), 'role':'img','aria-labelledby':'figure-title figure-description'})
 	node(root,'title',id='figure-title').text='Six Crossover Histories and Their Tetrad Outcomes'
-	node(root,'desc',id='figure-description').text=('Six source panels reconstructed as native vector artwork. Four continuous chromatids per panel, with zero, one, or two exchanges. Brown and gold identify parental regions; allele combinations in each ascus give PD, TT, or NPD.')
+	node(root, 'desc', id='figure-description').text = (
+		'Six source panels reconstructed as native vector artwork. Four continuous chromatids '
+		'per panel, with zero, one, or two exchanges. Brown and gold identify parental '
+		'regions; allele combinations in each ascus give PD, TT, or NPD.'
+	)
 	defs=node(root,'defs'); clip=node(defs,'clipPath',id='figure-viewport')
 	node(clip,'rect',width=726.23629,height=367.0866)
-	scene=node(root,'g',clip_path='url(#figure-viewport)',font_family='Atkinson Hyperlegible Next, sans-serif',fill='#171717')
+	scene = node(
+		root, 'g', clip_path='url(#figure-viewport)',
+		font_family='Atkinson Hyperlegible Next, sans-serif', fill='#171717'
+	)
 	node(scene,'rect',width=726.23629,height=367.0866,fill='#FFFFFF')
 	expected=[]; records=[]
 	for panel in PANELS:
 		pid=panel['id']; group=node(scene,'g',id=f'panel-{pid}')
 		text(group,*panel['title_xy'],panel['title'],10.6,font_weight='600');expected.append(panel['title'])
-		x,y=panel['xy']; geometry=node(group,'g',id=f'{pid}-chromatids',transform=f'translate({x} {y})'+(' scale(1 1.23)' if pid=='A' else ''))
+		x, y = panel['xy']
+		transform = f'translate({x} {y})' + (' scale(1 1.23)' if pid == 'A' else '')
+		geometry = node(group, 'g', id=f'{pid}-chromatids', transform=transform)
 		rec=copy.deepcopy(panel); rec['chromatids']=[]
 		rec['exchange_points']=([[70,31]] if panel['pairs'] else [])
 		if len(panel['pairs'])==2:rec['exchange_points'].append({'C':[114,31],'D':[104,19],'E':[104,39],'F':[104,31]}[pid])
@@ -108,7 +118,13 @@ def build() -> bytes:
 			if len(regions)>1:
 				regions[0]=(regions[0][0]+1e-7,regions[0][1])
 				regions[-1]=(regions[-1][0]-1e-7,regions[-1][1])
-			model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('brown' if color==0 else 'gold',(BROWN,GOLD)[color],length) for length,color in regions))
+			segments = tuple(
+				svg_tools.chromosomes.Segment(
+					'brown' if color == 0 else 'gold', (BROWN, GOLD)[color], length
+				)
+				for length, color in regions
+			)
+			model = svg_tools.chromosomes.Chromosome(segments)
 			part=svg_tools.chromosomes.chromosome_path_part(f'{pid}-chromatid-{index}',model,whole,thickness=9,labels=False)
 			element=svg_tools._xml.parse(part.fragment)
 			element.set('data-role','chromatid');element.set('data-source-index',str(index))

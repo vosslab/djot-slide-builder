@@ -57,7 +57,9 @@ def block_inlines(block: slide_lib.native_model.Block) -> tuple[slide_lib.native
 	return ()
 
 
-def _unsupported_attributes(item: slide_lib.native_model.Block | slide_lib.native_model.ListItem) -> tuple[slide_lib.native_model.Attribute, ...]:
+def _unsupported_attributes(
+		item: slide_lib.native_model.Block | slide_lib.native_model.ListItem,
+	) -> tuple[slide_lib.native_model.Attribute, ...]:
 	attributes = getattr(item, "attributes", ())
 	if isinstance(item, (slide_lib.native_model.Heading, slide_lib.native_model.Paragraph,
 			slide_lib.native_model.ListBlock, slide_lib.native_model.ListItem,

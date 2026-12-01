@@ -116,7 +116,8 @@ def punnett_table(values: tuple[tuple[str, ...], ...], highlight: str | None = N
 			parts.append(f"<td class='{cell_class}'>{esc(value) if value else '&nbsp;'}</td>")
 		parts.append("</tr>")
 	if ratios:
-		parts.append("<tr><td colspan='5' class='ratio'>Genotype ratio: 1:2:1:2:4:2:1:2:1 &nbsp;&nbsp; Phenotype ratio: 9:3:3:1</td></tr>")
+		ratio = "Genotype ratio: 1:2:1:2:4:2:1:2:1 &nbsp;&nbsp; Phenotype ratio: 9:3:3:1"
+		parts.append(f"<tr><td colspan='5' class='ratio'>{ratio}</td></tr>")
 	parts.append("</table>")
 	return "".join(parts)
 

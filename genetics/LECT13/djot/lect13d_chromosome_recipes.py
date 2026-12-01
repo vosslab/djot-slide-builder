@@ -126,7 +126,12 @@ def ruby() -> None:
 		parents = {child: parent for parent in root.iter() for child in parent}
 		for group in list(root.iter()):
 			gid = group.get('id', '')
-			if not (gid.endswith('-rod') or (name.startswith('reciprocal_') and gid.startswith('chromosome-') and group.tag == NS + 'g')):
+			is_reciprocal_chromosome = (
+				name.startswith('reciprocal_')
+				and gid.startswith('chromosome-')
+				and group.tag == NS + 'g'
+			)
+			if not (gid.endswith('-rod') or is_reciprocal_chromosome):
 				continue
 			body = group.find(NS + 'rect')
 			center = group.find(NS + 'circle')

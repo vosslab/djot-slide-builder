@@ -141,7 +141,9 @@ def make_tool_specimen(path: pathlib.Path) -> None:
 	"""Draw all tool modes without rewriting the historical language specimen.
 
 	From the repository root, call just this recipe:
-	python3 -c 'import pathlib; import svg_tools.chromosome_examples as examples; examples.make_tool_specimen(pathlib.Path("docs/slide-specs/illustration_examples/chromosome_tool.drawn.svg"))'
+		python3 -c 'import pathlib; import svg_tools.chromosome_examples as examples; \
+			examples.make_tool_specimen(pathlib.Path("docs/slide-specs/illustration_examples/\
+			chromosome_tool.drawn.svg"))'
 	"""
 	body = '<rect width="1440" height="1510" fill="#F8F7F3"/>'
 
@@ -326,8 +328,12 @@ def make_tool_v2_specimen(path: pathlib.Path) -> None:
 			body += (f'<rect x="{zoom_x-5}" y="{ya}" width="{zoom_width+10}" '
 				f'height="{yb-ya}" fill="none" stroke="{accent}" stroke-width="3"/>')
 	body += label(1010, 310, "CFTR lies in 7q31.2", 28, accent)
-	body += label(92, 779, "44 UCSC hg38 cytobands; approximate intervals. CFTR highlight marks a band, not its precise gene interval.", 24)
-	body += label(92, 817, "Rounded ends mark whole chromatids; cut ends mark a crop. Caps, necks and markers are schematic.", 24)
+	body += label(92, 779,
+		"44 UCSC hg38 cytobands; approximate intervals. CFTR highlight marks a band, "
+		"not its precise gene interval.", 24)
+	body += label(92, 817,
+		"Rounded ends mark whole chromatids; cut ends mark a crop. Caps, necks and "
+		"markers are schematic.", 24)
 	svg_tools.drawing.write_svg(path, 1600, 860, "Chromosome 7 in three matching views",
 		"Original editable vector artwork. One chromatid and two sister chromatids use the same "
 		"44 UCSC hg38 source intervals, stain values, per-chromatid widths and rounded outlines. "
@@ -388,7 +394,9 @@ def make_banded_chromosomes_1_3(path: pathlib.Path) -> None:
 					label_edge = x + direction * 29
 					text_x = x + direction * 34
 					align = 'end' if side == 0 else 'start'
-					svg.append(f'<path d="M {rod_edge} {anchor:.2f} L {label_edge} {y:.2f}" fill="none" stroke="#52636d" stroke-width="1.3"/>')
+					svg.append(
+						f'<path d="M {rod_edge} {anchor:.2f} L {label_edge} {y:.2f}" '
+						f'fill="none" stroke="#52636d" stroke-width="1.3"/>')
 					svg.append(f'<text x="{text_x}" y="{y+10:.2f}" text-anchor="{align}" class="band">{word}</text>')
 			arm_rows = [(r, a) for r, a in zip(records, layout.segments) if r.segment.label.startswith(arm)]
 			regions = sorted(set(r.segment.label[1] for r, _ in arm_rows), reverse=arm == 'p')
@@ -397,14 +405,19 @@ def make_banded_chromosomes_1_3(path: pathlib.Path) -> None:
 				a = top+anchors[0].start[1]
 				b = top+anchors[-1].end[1]
 				rx = x-108
-				svg.append(f'<path d="M {rx+5} {a:.2f} H {rx} V {b:.2f} H {rx+5}" fill="none" stroke="#667781" stroke-width="1.4"/>')
+				svg.append(
+					f'<path d="M {rx+5} {a:.2f} H {rx} V {b:.2f} H {rx+5}" '
+					f'fill="none" stroke="#667781" stroke-width="1.4"/>')
 				svg.append(f'<text x="{rx+6}" y="{(a+b)/2+9:.2f}" class="region">{region}</text>')
 			a, b = (top, center-10) if arm == 'p' else (center+10, 565)
 			ax = x+112
 			svg.append(f'<path d="M {ax-5} {a:.2f} H {ax} V {b:.2f} H {ax-5}" fill="none" stroke="#667781" stroke-width="1.4"/>')
 			svg.append(f'<text x="{ax-10}" y="{(a+b)/2+10:.2f}" text-anchor="end" class="arm">{arm}</text>')
 		svg.append(f'<text x="{x}" y="610" text-anchor="middle" class="group">{number} (A)</text>')
-	svg.insert(0, '<style>text{font-family:Atkinson Hyperlegible Next;fill:#172B3A}.band{font-size:33px}.region{font-size:29px}.arm{font-size:32px}.group{font-size:33px}</style>')
+	svg.insert(0,
+		'<style>text{font-family:Atkinson Hyperlegible Next;fill:#172B3A}'
+		'.band{font-size:33px}.region{font-size:29px}.arm{font-size:32px}'
+		'.group{font-size:33px}</style>')
 	svg_tools.drawing.write_svg(path, 700, 650,
 		'Chromosome bands on chromosomes 1, 2 and 3',
 		'Schematic chromosomes with hg38 cytobands, region numbers, p and q arms and group A labels. '

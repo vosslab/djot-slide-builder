@@ -31,12 +31,20 @@ def main(kind: str, destination: pathlib.Path) -> None:
 	path = svg_tools.chromosome_surface.smooth_centerline(source_path)
 	long_len = svg_tools.chromosome_surface.nearest_distance(path, source_join)
 	short_len = path.length() - long_len
-	daughter = svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('', '#4c9ec7', long_len), svg_tools.chromosomes.Segment('', '#4c9ec7', short_len)),
-		(svg_tools.chromosomes.Centromere(1),))
+	daughter_segments = (
+		svg_tools.chromosomes.Segment('', '#4c9ec7', long_len),
+		svg_tools.chromosomes.Segment('', '#4c9ec7', short_len),
+	)
+	daughter = svg_tools.chromosomes.Chromosome(
+		daughter_segments, (svg_tools.chromosomes.Centromere(1),))
 	length = bottom-top
 	fraction = (220-top)/length
-	metaphase = svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('', '#4c9ec7', fraction), svg_tools.chromosomes.Segment('', '#4c9ec7', 1-fraction)),
-		(svg_tools.chromosomes.Centromere(1),))
+	metaphase_segments = (
+		svg_tools.chromosomes.Segment('', '#4c9ec7', fraction),
+		svg_tools.chromosomes.Segment('', '#4c9ec7', 1-fraction),
+	)
+	metaphase = svg_tools.chromosomes.Chromosome(
+		metaphase_segments, (svg_tools.chromosomes.Centromere(1),))
 	rendered = svg_tools.chromosomes.render_chromosome_layout('metaphase-v2', metaphase, length=bottom-top,
 		thickness=26, orientation='vertical', sisters=True, texture=False, labels=False)
 	body = svg_tools._xml.parse(f'<g xmlns="{NS}" transform="translate(271.4 {top})">{rendered.svg}</g>')
@@ -44,7 +52,11 @@ def main(kind: str, destination: pathlib.Path) -> None:
 		thickness=26, labels=False)
 	right = svg_tools.chromosomes.chromosome_path_part('right-daughter-v2', daughter, first + ' ' + second,
 		thickness=26, labels=False)
-	daughters = svg_tools._xml.parse(f'<g xmlns="{NS}">{left.fragment}<g transform="translate(2200 0) scale(-1 1)">{right.fragment}</g></g>')
+	daughter_svg = (
+		f'<g xmlns="{NS}">{left.fragment}'
+		f'<g transform="translate(2200 0) scale(-1 1)">{right.fragment}</g></g>'
+	)
+	daughters = svg_tools._xml.parse(daughter_svg)
 	replacements = {'replicated-chromosome': body, 'daughter-chromosomes': daughters}
 	remove = {'sister-join', 'paired-centromeric-units', 'daughter-centromeres'}
 	for parent in list(root.iter()):

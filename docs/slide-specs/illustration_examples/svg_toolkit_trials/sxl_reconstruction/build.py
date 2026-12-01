@@ -59,7 +59,9 @@ box('high_protein', 695, 112, 190, 80, 'SXL protein\nproduced')
 box('mid_protein', 695, 296, 190, 130, 'SXL protein\nproduced in\nsome cells,\nnot in others')
 box('low_protein', 695, 500, 190, 80, 'SXL protein\nnot produced')
 box('high_transcript', 960, 112, 220, 80, 'Female-specific\ntranscripts')
-box('mid_transcript', 960, 296, 220, 155, 'Female-specific\ntranscripts in some\ncells, male-specific\ntranscripts in other\ncells', size=20)
+box('mid_transcript', 960, 296, 220, 155,
+	'Female-specific\ntranscripts in some\ncells, male-specific\ntranscripts in other\ncells',
+	size=20)
 box('low_transcript', 960, 500, 220, 80, 'Male-specific\ntranscripts')
 
 # The shared input fans out, and the middle branch splits and rejoins.
@@ -84,5 +86,7 @@ body = parts.group(items)
 assert body.bounds[0] >= 0 and body.bounds[1] >= 0
 assert body.bounds[2] <= 1330 and body.bounds[3] <= 550
 OUT.parent.mkdir(parents=True, exist_ok=True)
-drawing.write_svg(OUT, 1330, 550, 'X-linked signal and Sxl activity',
-	'High, intermediate, and low X-linked signal branches show Sxl states, protein, transcripts, and sex symbols.', body.fragment)
+drawing.write_svg(
+	OUT, 1330, 550, 'X-linked signal and Sxl activity',
+	'High, intermediate, and low X-linked signal branches show Sxl states, protein, '
+	'transcripts, and sex symbols.', body.fragment)

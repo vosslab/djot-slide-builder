@@ -53,7 +53,8 @@ def main() -> None:
 				parent.remove(node)
 				parent.insert(index, build_body(by_id[body_id]))
 	OUTPUT.mkdir(parents=True, exist_ok=True)
-	lxml.etree.ElementTree(svg_tools.drawing.svg_root(root)).write(OUTPUT / 'ordered_half.svg', encoding='utf-8', xml_declaration=True)
+	lxml.etree.ElementTree(svg_tools.drawing.svg_root(root)).write(
+		OUTPUT / 'ordered_half.svg', encoding='utf-8', xml_declaration=True)
 
 
 if __name__ == '__main__':

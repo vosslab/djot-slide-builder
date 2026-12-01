@@ -103,7 +103,10 @@ def slot_plans(
 	"""Keep ordinary prose editable in a live native topology where possible."""
 	if picture_inset is not None:
 		body_slot = "right" if picture_inset.picture_slot == "left" else "left"
-		identifier = f"coarse-body-picture-inset:{picture_inset.body.source_ordinal}:{picture_inset.picture.source_ordinal}:{picture_inset.picture_slot}"
+		identifier = (
+			f"coarse-body-picture-inset:{picture_inset.body.source_ordinal}:"
+			f"{picture_inset.picture.source_ordinal}:{picture_inset.picture_slot}"
+		)
 		return (SlotPlan(picture_inset.picture_slot, (), (picture_inset.picture,), False, identifier),
 			SlotPlan(body_slot, (picture_inset.body,), (), False, identifier))
 	excluded = {title.region}
@@ -178,10 +181,15 @@ def plan_slide(
 		review_reason = "regular text lattice requires border and span reconstruction"
 	omitted_vectors = figure_regions.decorative_vectors(text_regions, image_regions)
 	planning_images = tuple(item for item in image_regions if item not in omitted_vectors)
-	repeated = None if tables else figure_regions.repeated_labeled_figure_region(text_regions, planning_images, title.region)
-	shared = None if tables or repeated is not None else figure_regions.shared_figure_row_region(text_regions, planning_images, title.region)
+	repeated = None if tables else figure_regions.repeated_labeled_figure_region(
+		text_regions, planning_images, title.region)
+	shared = None if tables or repeated is not None else figure_regions.shared_figure_row_region(
+		text_regions, planning_images, title.region)
 	interior = None if tables else visual_relations.single_interior_overlay_label(text_regions, image_regions, title,
-		lambda members: topology.ordinary_layout_viable(tuple(item.bounds for item in (*members.text_regions, *members.image_regions))))
+		lambda members: topology.ordinary_layout_viable(
+			tuple(item.bounds for item in (*members.text_regions, *members.image_regions))
+		)
+	)
 	potential_content = None
 	if repeated is not None:
 		potential_content = repeated
@@ -196,7 +204,9 @@ def plan_slide(
 	try:
 		content = repeated if repeated is not None else shared
 		if content is None and interior is not None:
-			content = figure_regions.ContentRegionPlan("single-interior-overlay-label-1", interior.bounds, interior.text_regions, interior.image_regions,
+			content = figure_regions.ContentRegionPlan(
+				"single-interior-overlay-label-1", interior.bounds,
+				interior.text_regions, interior.image_regions,
 				"single-interior-overlay-label", "sole material interior overlay label")
 		if content is None:
 			content = None if tables else figure_regions.content_region(text_regions, planning_images, title.region)
@@ -209,7 +219,9 @@ def plan_slide(
 				relation = visual_relations.coupled_visual_sequence(text_regions, planning_images, title,
 					lambda members: topology.ordinary_layout_viable(tuple(item.bounds for item in members.image_regions)))
 				if relation is not None:
-					content = figure_regions.ContentRegionPlan("coupled-visual-sequence-1", relation.bounds, relation.text_regions, relation.image_regions,
+					content = figure_regions.ContentRegionPlan(
+						"coupled-visual-sequence-1", relation.bounds,
+						relation.text_regions, relation.image_regions,
 						"coupled-visual-sequence", "unique bounded visual composition")
 		content = figure_regions.absorb_connected_connectors(content, planning_images)
 		extension = visual_relations.styled_callout_extension(content, text_regions, title)

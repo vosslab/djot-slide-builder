@@ -41,7 +41,10 @@ def validate_url(url: str) -> None:
 class WeatherRedirectHandler(urllib.request.HTTPRedirectHandler):
 	"""Keep redirect requests on the same approved public resources."""
 
-	def redirect_request(self, request: object, response: object, code: int, message: str, headers: object, new_url: str) -> object:
+	def redirect_request(
+			self, request: object, response: object, code: int, message: str,
+			headers: object, new_url: str,
+		) -> object:
 		validate_url(new_url)
 		return super().redirect_request(request, response, code, message, headers, new_url)
 

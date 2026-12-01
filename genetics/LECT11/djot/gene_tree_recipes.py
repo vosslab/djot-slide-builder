@@ -108,7 +108,9 @@ def tree(data: dict, history: list[dict], count: int, path: pathlib.Path) -> Non
 	body = '<g id="tips">'
 	for label in order:
 		x, y = positions[label]
-		body += svg_tools.text.label(x + 12, y + 8, label, size=30, color=tip_colors.get(label, '#17202A'), anchor='start').fragment
+		body += svg_tools.text.label(
+			x + 12, y + 8, label, size=30,
+			color=tip_colors.get(label, '#17202A'), anchor='start').fragment
 	body += '</g>'
 	for index, step in enumerate(history[:count]):
 		left, right = step['left'], step['right']
@@ -198,7 +200,9 @@ def generate(name: str, data: dict, stem: str) -> None:
 				result += 'The unweighted cluster average gives 20.5.\n\n'
 	last_image = f'assets/lect11_gene_tree_examples/{stem}_{len(history)}.svg'
 	tree(data, history, len(history), HERE / last_image)
-	question = f'Find the path length from the root to a and from the root to {data["tip_order"][-1]}. How do the lengths compare?\n'
+	question = (
+		f'Find the path length from the root to a and from the root to '
+		f'{data["tip_order"][-1]}. How do the lengths compare?\n')
 	result += '=== layout: subsection\n\n# Check the Finished Tree\n\n'
 	result += slide('Compare the Two Paths', question, last_image)
 	result += '=== layout: big-image\n\n@image\n\n![Completed metric gene tree]('

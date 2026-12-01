@@ -33,8 +33,15 @@ def main() -> None:
 		for child in list(parent):
 			if child.get('data-source-centromere') == 'true':
 				x,y=float(child.get('cx')),float(child.get('cy'))
-				model=svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('','#777777',10),svg_tools.chromosomes.Segment('','#777777',10)),centromeres=(svg_tools.chromosomes.Centromere(1),))
-				part=svg_tools.chromosomes.chromosome_path_part(f'marker-{parent.get("id")}-{int(y)}',model,f'M{x-10} {y} H{x+10}',thickness=12,labels=False)
+				segments = (
+					svg_tools.chromosomes.Segment('', '#777777', 10),
+					svg_tools.chromosomes.Segment('', '#777777', 10),
+				)
+				model = svg_tools.chromosomes.Chromosome(
+					segments, centromeres=(svg_tools.chromosomes.Centromere(1),))
+				part = svg_tools.chromosomes.chromosome_path_part(
+					f'marker-{parent.get("id")}-{int(y)}', model,
+					f'M{x-10} {y} H{x+10}', thickness=12, labels=False)
 				marker=next(n for n in svg_tools._xml.parse(part.fragment) if n.tag=='ellipse')
 				parent.insert(list(parent).index(child),marker)
 				parent.remove(child)
@@ -43,11 +50,20 @@ def main() -> None:
 				continue
 			i=int(child.get('data-shared-part'))
 			item=source['parts'][i]
-			model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',color,length) for color,length in item['regions']))
-			part=svg_tools.chromosomes.chromosome_path_part(f'chromatid-{i}',model,item['path'],thickness=12,labels=False)
+			segments = tuple(
+				svg_tools.chromosomes.Segment('', color, length)
+				for color, length in item['regions']
+			)
+			model = svg_tools.chromosomes.Chromosome(segments)
+			part = svg_tools.chromosomes.chromosome_path_part(
+				f'chromatid-{i}', model, item['path'], thickness=12, labels=False)
 			parent.insert(list(parent).index(child),svg_tools._xml.parse(part.fragment))
 			parent.remove(child)
-	out=(OUTPUT / 'one_map_unit.drawn.svg' if OUTPUT is not None else HERE.parent / 'assets' / DESTINATIONS['one_map_unit.drawn.svg'])
+	out = (
+		OUTPUT / 'one_map_unit.drawn.svg'
+		if OUTPUT is not None
+		else HERE.parent / 'assets' / DESTINATIONS['one_map_unit.drawn.svg']
+	)
 	out.parent.mkdir(parents=True, exist_ok=True)
 	out.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root),encoding='utf-8',xml_declaration=True))
 

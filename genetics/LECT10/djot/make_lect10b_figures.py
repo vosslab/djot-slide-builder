@@ -25,7 +25,8 @@ def main(deck: pathlib.Path) -> None:
 		(lect10b_chromosome_recipe.sky_probe_mixture_recipe.main, folder / 'sky_probe_mixture_workflow.drawn.svg'),
 		(lect10b_chromosome_recipe.centromere_positions_recipe.main, folder / 'centromere_positions.drawn.svg'),
 		(lect10b_chromosome_recipe.mitosis_stages_recipe.main, folder / 'mitosis_karyotype_stages.drawn.svg'),
-		(lect10b_chromosome_recipe.karyotype_preparation_recipe.main, deck / 'assets' / 'lect10_repaired_figures' / 'karyotype_preparation.svg'),
+		(lect10b_chromosome_recipe.karyotype_preparation_recipe.main,
+			deck / 'assets' / 'lect10_repaired_figures' / 'karyotype_preparation.svg'),
 	]
 	for make, destination in jobs:
 		destination.parent.mkdir(parents=True, exist_ok=True)

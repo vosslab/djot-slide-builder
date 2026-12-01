@@ -17,10 +17,10 @@ images, caches, and test fixtures. You do not need to sort 11,000 loose files ma
   scratch-only SVG variants**, plus four downloaded reference PDFs. This preserves the long tail
   without leaving another loose-file tree. The archive stays in the existing ignored
   `LOCAL_ONLY/` directory because historical sources can contain protected artwork.
-- [Biotechnology drawing generator](biotech_set6_drawings.py): a useful script that otherwise
-  existed only in scratch. An isolated run reproduced all ten current Set 6 SVG figures
-  byte-for-byte. It writes `biotech/LECT11/djot/assets/set6_drawings/` relative to its working
-  directory. The untouched historical script is also inside the archive.
+- The Biotechnology Set 6 drawing generator was recovered from scratch and now lives beside the
+  ten SVGs it generates. See the
+  [regeneration instructions](../../biotech/LECT11/djot/assets/set6_drawings/PROVENANCE.md).
+  The original script is also inside the archive.
 - [Small evidence folder](evidence/): final chromosome acceptance/integration/grouping receipts,
   protected-input notes, and Biotechnology validation/recovery receipts.
 

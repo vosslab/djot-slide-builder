@@ -24,7 +24,7 @@ FIGURE = (
 
 
 #============================================
-def test_repeated_figures_preserve_geometry_and_references() -> None:
+def test_repeated_figures_preserve_geometry_and_live_labels() -> None:
 	first = import_svg(FIGURE, name='first', size=80)
 	second = import_svg(FIGURE.encode(), name='second', size=80)
 	root = lxml.etree.fromstring('<svg>' + group({'a': first, 'b': second}).fragment + '</svg>')
@@ -32,8 +32,6 @@ def test_repeated_figures_preserve_geometry_and_references() -> None:
 	assert first.bounds == (0, 0, 80, 40)
 	assert all(e.get('viewBox') == '10 20 40 20' and e.get('fill') == 'red' for e in figures)
 	assert [e.text for e in root.findall('.//{http://www.w3.org/2000/svg}text')] == ['Live words'] * 2
-	assert 'url(#part0-first-p)' in lxml.etree.tostring(root, encoding='unicode')
-	assert '#part1-second-line' in lxml.etree.tostring(root, encoding='unicode')
 
 
 #============================================

@@ -4,7 +4,11 @@ import dataclasses
 
 import slide_lib.layout_size_selection
 import slide_lib.capacity_report
+import slide_lib.layout_content
+import slide_lib.layout_flow_measurement
 import slide_lib.layout_measurement
+import slide_lib.layout_model
+import slide_lib.layout_object_builders
 import slide_lib.layout_primitives
 import slide_lib.native_model
 import slide_lib.presentation_theme
@@ -278,3 +282,119 @@ def record_final_capacity(question: slide_lib.native_model.Cell, answer: slide_l
 		session.record_capacity(answer.blocks[0].location, "multiple-choice", "answer",
 			answer_size, theme.body_floor_size_pt,
 			slide_lib.capacity_report.CapacityCause.PARAGRAPH_LIST)
+
+
+def question_objects(deck: slide_lib.native_model.Deck,
+		question: slide_lib.native_model.Cell, answer: slide_lib.native_model.Cell,
+		rectangle: slide_lib.layout_primitives.LogicalRectangle,
+		theme: slide_lib.presentation_theme.PresentationTheme,
+		frame: slide_lib.layout_primitives.FrameTextProperties,
+		session: slide_lib.layout_measurement.MeasurementSession
+		) -> tuple[list[slide_lib.layout_model.LayoutObject], int, float, float, float, float]:
+	"""Build the visible question objects and locate its answer popup."""
+	answer_items = slide_lib.layout_measurement.items_for(answer.blocks)
+	content_gap = 12.0
+	parts = question_parts(question)
+	image_height = 0.0
+	if parts.image is not None:
+		# ASVS 5.3.2: image_size retains the existing repository-containment check.
+		width, height = slide_lib.layout_flow_measurement.image_size(deck, parts.image)
+		image_height = min(rectangle.width * height / width, rectangle.height * .30)
+	column_gap = 42.0
+	adaptive_result = select_adaptive_choice_geometry(parts, answer_items, answer, rectangle,
+		image_height, content_gap, column_gap, theme, session)
+	if parts.image is not None:
+		# Enlarge the figure when the question and answer still meet the body-size floor.
+		larger_height = min(rectangle.width * height / width, rectangle.height * .50)
+		larger_result = select_adaptive_choice_geometry(parts, answer_items, answer, rectangle,
+			larger_height, content_gap, column_gap, theme, session)
+		if larger_result.selection is not None and min(larger_result.selection.question_size_pt,
+				larger_result.selection.answer_size_pt) >= theme.body_floor_size_pt:
+			image_height, adaptive_result = larger_height, larger_result
+	if adaptive_result.selection is None:
+		raise physical_capacity_error(question, answer, adaptive_result.answer_has_serializer_fit, theme)
+	selected = adaptive_result.selection
+	size, left_height, right_height, split, popup_column, left_width, answer_size, answer_height = (
+		selected.question_size_pt, selected.left_height, selected.right_height, selected.split,
+		selected.popup_column, selected.left_width, selected.answer_size_pt, selected.answer_height)
+	record_final_capacity(question, answer, size, answer_size, theme, session)
+	right_width = rectangle.width - column_gap - left_width
+	prompt = prompt_metrics(parts, size, rectangle.width, theme, session)
+	objects: list[slide_lib.layout_model.LayoutObject] = []
+	y = rectangle.y
+	if parts.image is not None:
+		allocation = slide_lib.layout_primitives.LogicalRectangle(rectangle.x, y, rectangle.width, image_height)
+		objects.append(slide_lib.layout_object_builders.picture_object(
+			"question-image", deck, parts.image, allocation, "question", len(objects)))
+		y += image_height + content_gap
+	if parts.context_labels:
+		leading_gap = 30.0
+		leading_width = (rectangle.width - leading_gap) / 2
+		context_gap = 12.0
+		context_width = (leading_width - context_gap * (prompt.label_columns - 1)) / prompt.label_columns
+		label_y = y
+		for start in range(0, len(parts.context_labels), prompt.label_columns):
+			row = parts.context_labels[start:start + prompt.label_columns]
+			row_heights = prompt.label_item_heights[start:start + len(row)]
+			for column, (block, height) in enumerate(zip(row, row_heights)):
+				allocation = slide_lib.layout_primitives.LogicalRectangle(
+					rectangle.x + column * (context_width + context_gap), label_y, context_width, height)
+				objects.append(slide_lib.layout_object_builders.text_object(
+					f"question-context-{start + column + 1}", block, allocation, size,
+					theme.body_floor_size_pt, slide_lib.layout_primitives.StyleRole.OUTLINE,
+					frame, "question", len(objects), slide_lib.layout_primitives.PlaceholderKind.NONE,
+					theme, session=session))
+			label_y += max(row_heights) + context_gap
+		if parts.context_prose:
+			allocation = slide_lib.layout_primitives.LogicalRectangle(
+				rectangle.x, label_y, leading_width, prompt.prose_height)
+			objects.append(slide_lib.layout_object_builders.text_object(
+				"question-context-prose", parts.context_prose, allocation, size,
+				theme.body_floor_size_pt, slide_lib.layout_primitives.StyleRole.OUTLINE,
+				frame, "question", len(objects), slide_lib.layout_primitives.PlaceholderKind.NONE,
+				theme, session=session))
+		if parts.stem:
+			allocation = slide_lib.layout_primitives.LogicalRectangle(
+				rectangle.x + leading_width + leading_gap, y, leading_width, prompt.stem_height)
+			objects.append(slide_lib.layout_object_builders.text_object(
+				"question-stem", parts.stem, allocation, size, theme.body_floor_size_pt,
+				slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
+				slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
+		y += prompt.height
+	elif parts.context_prose:
+		allocation = slide_lib.layout_primitives.LogicalRectangle(
+			rectangle.x, y, rectangle.width, prompt.prose_height)
+		objects.append(slide_lib.layout_object_builders.text_object(
+			"question-context-prose", parts.context_prose, allocation, size,
+			theme.body_floor_size_pt, slide_lib.layout_primitives.StyleRole.OUTLINE,
+			frame, "question", len(objects), slide_lib.layout_primitives.PlaceholderKind.NONE,
+			theme, session=session))
+		y += prompt.leading_height
+	if not parts.context_labels and prompt.leading_height and prompt.stem_height:
+		y += content_gap
+	if not parts.context_labels and parts.stem:
+		allocation = slide_lib.layout_primitives.LogicalRectangle(
+			rectangle.x, y, rectangle.width, prompt.stem_height)
+		objects.append(slide_lib.layout_object_builders.text_object(
+			"question-stem", parts.stem, allocation, size, theme.body_floor_size_pt,
+			slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
+			slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
+		y += prompt.stem_height
+	if prompt.height:
+		y += content_gap
+	columns = ((parts.choices, left_height, rectangle.x, left_width),) if split == len(parts.choices) else (
+		(parts.choices[:split], left_height, rectangle.x, left_width),
+		(parts.choices[split:], right_height, rectangle.x + left_width + column_gap, right_width))
+	for column, (blocks, height, x, width) in enumerate(columns):
+		allocation = slide_lib.layout_primitives.LogicalRectangle(x, y, width, height)
+		objects.append(slide_lib.layout_object_builders.text_object(
+			f"question-choices-{column + 1}", blocks, allocation, size, theme.body_floor_size_pt,
+			slide_lib.layout_primitives.StyleRole.OUTLINE, frame, "question", len(objects),
+			slide_lib.layout_primitives.PlaceholderKind.NONE, theme, session=session))
+	text_index = next(index for index, item in enumerate(objects)
+		if isinstance(item.content, slide_lib.layout_content.TextContent))
+	objects[text_index] = dataclasses.replace(objects[text_index],
+		layer=slide_lib.layout_primitives.ObjectLayer.LAYOUT, presentation_member_id="question",
+		placeholder_kind=slide_lib.layout_primitives.PlaceholderKind.OUTLINE)
+	answer_y = rectangle.y + rectangle.height - answer_height
+	return objects, popup_column, left_width, answer_size, answer_height, answer_y

@@ -64,11 +64,19 @@ def caption_pairings(texts: tuple[object, ...], images: tuple[object, ...]) -> d
 			gap = text.bounds.top - image.bounds.bottom
 			center = abs((text.bounds.left + text.bounds.right - image.bounds.left - image.bounds.right) / 2)
 			overlap = min(text.bounds.right, image.bounds.right) - max(text.bounds.left, image.bounds.left)
-			if getattr(image, "source_kind", None) == "picture" and getattr(text, "placeholder_confidence", 1.0) == 0.0 and \
-				getattr(text, "source_kind", None) != "text" and len(text.paragraphs) <= CAPTION_MAX_PARAGRAPHS and \
-				text.bounds.width <= image.bounds.width * CAPTION_MAX_WIDTH_TO_IMAGE_RATIO and \
-				-CAPTION_BORDER_CONTACT_RATIO <= gap <= CAPTION_MAX_VERTICAL_GAP_RATIO and \
-				(overlap / min(text.bounds.width, image.bounds.width) >= CAPTION_MIN_HORIZONTAL_OVERLAP_RATIO or center <= image.bounds.width * CAPTION_CENTER_ALIGNMENT_RATIO):
+			if (
+				getattr(image, "source_kind", None) == "picture"
+				and getattr(text, "placeholder_confidence", 1.0) == 0.0
+				and getattr(text, "source_kind", None) != "text"
+				and len(text.paragraphs) <= CAPTION_MAX_PARAGRAPHS
+				and text.bounds.width <= image.bounds.width * CAPTION_MAX_WIDTH_TO_IMAGE_RATIO
+				and -CAPTION_BORDER_CONTACT_RATIO <= gap <= CAPTION_MAX_VERTICAL_GAP_RATIO
+				and (
+					overlap / min(text.bounds.width, image.bounds.width)
+					>= CAPTION_MIN_HORIZONTAL_OVERLAP_RATIO
+					or center <= image.bounds.width * CAPTION_CENTER_ALIGNMENT_RATIO
+				)
+			):
 				candidates.append((gap + center, image, text))
 	pairs: dict[object, object] = {}
 	for _distance, image, text in candidates:
@@ -134,7 +142,9 @@ def safe_callout_relation(
 	return relation if relation_is_safe(relation, title) else None
 
 
-def coarse_body_styled_inset(texts: tuple[object, ...], images: tuple[object, ...], title: object) -> CoarseInsetMembers | None:
+def coarse_body_styled_inset(
+		texts: tuple[object, ...], images: tuple[object, ...], title: object,
+	) -> CoarseInsetMembers | None:
 	"""Recognize one transparent object body with one later styled inset key."""
 	eligible = tuple(region for region in texts if region is not getattr(title, "region", None))
 	if images or len(eligible) != 2:
@@ -365,4 +375,7 @@ def union_bounds(
 
 def contains(outer: geometry.NormalizedBounds, inner: geometry.NormalizedBounds) -> bool:
 	"""Require every inset edge to remain within its body container."""
-	return outer.left <= inner.left and inner.right <= outer.right and outer.top <= inner.top and inner.bottom <= outer.bottom
+	return (
+		outer.left <= inner.left and inner.right <= outer.right
+		and outer.top <= inner.top and inner.bottom <= outer.bottom
+	)

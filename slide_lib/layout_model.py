@@ -151,7 +151,10 @@ class LayoutObject:
 			slide_lib.layout_primitives.require_nonempty(self.slot_id, "layout object allocation slot identity")
 		if self.presentation_member_id is not None:
 			slide_lib.layout_primitives.require_nonempty(self.presentation_member_id, "presentation member identity")
-		if self.placeholder_kind is not slide_lib.layout_primitives.PlaceholderKind.NONE and self.presentation_member_id is None:
+		if (
+			self.placeholder_kind is not slide_lib.layout_primitives.PlaceholderKind.NONE
+			and self.presentation_member_id is None
+		):
 			raise ValueError("placeholder layout objects require a presentation member identity")
 		slide_lib.layout_primitives.validate_placeholder_role(self.placeholder_kind, self.role)
 		if slide_lib.layout_content.text_capable_content(self.content) and self.frame_text is None:

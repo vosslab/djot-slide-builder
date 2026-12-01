@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 280" role="img" aria-labelledby="title1 desc1">
+<title id="title1">Nondisjunction during meiosis, stage 1</title><desc id="desc1">Two pathways compare nondisjunction of homologs in meiosis I with nondisjunction of sister chromatids in meiosis II; a second shorter chromosome pair separates normally.</desc>
+<defs><marker id="arrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#445866" /></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<text x="700" y="34" text-anchor="middle" font-size="30" font-weight="bold" fill="#172B3A">Meiosis I</text>
+<ellipse cx="365" cy="142" rx="135" ry="92" fill="#F9F4E9" stroke="#B19070" stroke-width="3" />
+<path d="M 242 142 Q 365 55 488 142 M 242 142 Q 365 229 488 142" fill="none" stroke="#D6C7B3" stroke-width="2" />
+<circle cx="242" cy="142" r="4" fill="#9D826B" />
+<circle cx="488" cy="142" r="4" fill="#9D826B" />
+<g transform="translate(277.0 87.0)">@@s1-c1@@</g>
+<g transform="translate(427.0 87.0)">@@s1-c2@@</g>
+<g transform="translate(277.0 141.5)">@@s1-c3@@</g>
+<g transform="translate(314.0 141.5)">@@s1-c4@@</g>
+<ellipse cx="1035" cy="142" rx="135" ry="92" fill="#F9F4E9" stroke="#B19070" stroke-width="3" />
+<path d="M 912 142 Q 1035 55 1158 142 M 912 142 Q 1035 229 1158 142" fill="none" stroke="#D6C7B3" stroke-width="2" />
+<circle cx="912" cy="142" r="4" fill="#9D826B" />
+<circle cx="1158" cy="142" r="4" fill="#9D826B" />
+<g transform="translate(947.0 87.0)">@@s1-c5@@</g>
+<g transform="translate(1097.0 87.0)">@@s1-c6@@</g>
+<g transform="translate(947.0 141.5)">@@s1-c7@@</g>
+<g transform="translate(1097.0 141.5)">@@s1-c8@@</g>
+<text x="160" y="246" text-anchor="middle" font-size="24" font-weight="bold" fill="#9A3927">Nondisjunction</text>
+<path d="M 230 236 L 275 196" fill="none" stroke="#9A3927" stroke-width="2" />
+</g></svg>

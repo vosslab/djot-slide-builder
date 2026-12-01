@@ -139,7 +139,11 @@ def coalesce_text_flows(components: list[EmissionComponent]) -> list[EmissionCom
 		result.append(EmissionComponent(union_bounds(tuple(member.bounds for member in members)), lines, "flow",
 			source_ordinals=tuple(ordinal for member in members for ordinal in member.source_ordinals),
 			member_footprints=tuple(footprint for member in members for footprint in component_footprints(member)),
-			source_kind=members[0].source_kind if all(member.source_kind == members[0].source_kind for member in members) else "",
+			source_kind=(
+				members[0].source_kind
+				if all(member.source_kind == members[0].source_kind for member in members)
+				else ""
+			),
 			source_order=min((member.source_order for member in members if member.source_order), default=())))
 	return result
 
@@ -159,9 +163,14 @@ def shallow_overlap_text_lane(first: EmissionComponent, second: EmissionComponen
 		len(component_footprints(item)) != 1 for item in (first, second)):
 		return False
 	overlap = min(first.bounds.bottom, second.bounds.bottom) - second.bounds.top
-	return abs(first.bounds.left - second.bounds.left) <= .01 and \
-		abs(first.bounds.width - second.bounds.width) <= max(first.bounds.width, second.bounds.width) * .02 and \
-		0.0 < overlap <= SHALLOW_FLOW_MAX_VERTICAL_OVERLAP and overlap <= min(first.bounds.height, second.bounds.height) * SHALLOW_FLOW_MAX_SMALLER_HEIGHT_RATIO
+	return (
+		abs(first.bounds.left - second.bounds.left) <= .01
+		and abs(first.bounds.width - second.bounds.width)
+		<= max(first.bounds.width, second.bounds.width) * .02
+		and 0.0 < overlap <= SHALLOW_FLOW_MAX_VERTICAL_OVERLAP
+		and overlap <= min(first.bounds.height, second.bounds.height)
+		* SHALLOW_FLOW_MAX_SMALLER_HEIGHT_RATIO
+	)
 
 
 #============================================
@@ -169,8 +178,11 @@ def shallow_overlap_lane_competes(components: list[EmissionComponent], first: Em
 		second: EmissionComponent) -> bool:
 	"""Leave independent overlapping text lanes unmerged for manual topology review."""
 	for candidate_first, candidate_second in itertools.permutations(components, 2):
-		if (candidate_first, candidate_second) != (first, second) and shallow_overlap_text_lane(candidate_first, candidate_second) and \
-			abs(candidate_first.bounds.left - first.bounds.left) > .01:
+		if (
+			(candidate_first, candidate_second) != (first, second)
+			and shallow_overlap_text_lane(candidate_first, candidate_second)
+			and abs(candidate_first.bounds.left - first.bounds.left) > .01
+		):
 			return True
 	return False
 
@@ -190,9 +202,13 @@ def follows_same_lane(first: EmissionComponent, second: EmissionComponent) -> bo
 	overlap = min(first.bounds.right, second.bounds.right) - max(first.bounds.left, second.bounds.left)
 	overlap_ratio = overlap / min(first.bounds.width, second.bounds.width)
 	center_offset = abs((first.bounds.left + first.bounds.right - second.bounds.left - second.bounds.right) / 2)
-	return overlap_ratio >= FLOW_MIN_HORIZONTAL_OVERLAP_RATIO and \
-		max(first.bounds.width, second.bounds.width) <= min(first.bounds.width, second.bounds.width) * FLOW_LANE_SPAN_VARIATION_RATIO and \
-		center_offset <= min(first.bounds.width, second.bounds.width) * FLOW_LANE_CENTER_OFFSET_RATIO
+	return (
+		overlap_ratio >= FLOW_MIN_HORIZONTAL_OVERLAP_RATIO
+		and max(first.bounds.width, second.bounds.width)
+		<= min(first.bounds.width, second.bounds.width) * FLOW_LANE_SPAN_VARIATION_RATIO
+		and center_offset <= min(first.bounds.width, second.bounds.width)
+		* FLOW_LANE_CENTER_OFFSET_RATIO
+	)
 
 
 #============================================
@@ -202,7 +218,10 @@ def image_interleaves_lane(components: list[EmissionComponent], first: EmissionC
 	for component in components:
 		if component.kind != "image" or not first.bounds.top <= component.bounds.top <= second.bounds.bottom:
 			continue
-		overlap = min(component.bounds.right, max(first.bounds.right, second.bounds.right)) - max(component.bounds.left, min(first.bounds.left, second.bounds.left))
+		overlap = (
+			min(component.bounds.right, max(first.bounds.right, second.bounds.right))
+			- max(component.bounds.left, min(first.bounds.left, second.bounds.left))
+		)
 		if overlap > 0:
 			return True
 	return False

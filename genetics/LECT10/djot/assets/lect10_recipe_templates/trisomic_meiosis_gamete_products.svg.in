@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="969.5" height="421" viewBox="0 0 969.5 421" role="img" aria-labelledby="title desc">
+<title id="title">Final gamete products from trisomic meiosis</title>
+<desc id="desc">Two source outcome blocks each contain two single-chromosome gametes and two two-chromosome gametes, preserving distinct red and blue ancestry patterns.</desc>
+<defs><radialGradient id="cell-fill" cx="28%" cy="20%" r="90%"><stop stop-color="#f7e9bf" /><stop offset="1" stop-color="#e4c887" /></radialGradient>
+</defs>
+<g id="block-1"><text id="heading-1" x="241" y="37" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="25" font-weight="700">Final products of meiosis</text>
+<g id="block-1-cell-1" transform="translate(128 119)"><ellipse id="block-1-cell-1-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-1-cell-1-rod-1@@</g>
+<g id="block-1-cell-2" transform="translate(354 119)"><ellipse id="block-1-cell-2-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-1-cell-2-rod-1@@</g>
+<g id="block-1-cell-3" transform="translate(128 251)"><ellipse id="block-1-cell-3-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-1-cell-3-rod-1@@@@block-1-cell-3-rod-2@@</g>
+<g id="block-1-cell-4" transform="translate(354 251)"><ellipse id="block-1-cell-4-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-1-cell-4-rod-1@@@@block-1-cell-4-rod-2@@</g>
+</g>
+<g id="block-2"><text id="heading-2" x="728" y="37" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="25" font-weight="700">Final products of meiosis</text>
+<g id="block-2-cell-1" transform="translate(615 119)"><ellipse id="block-2-cell-1-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-2-cell-1-rod-1@@</g>
+<g id="block-2-cell-2" transform="translate(841 119)"><ellipse id="block-2-cell-2-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-2-cell-2-rod-1@@</g>
+<g id="block-2-cell-3" transform="translate(615 251)"><ellipse id="block-2-cell-3-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-2-cell-3-rod-1@@@@block-2-cell-3-rod-2@@</g>
+<g id="block-2-cell-4" transform="translate(841 251)"><ellipse id="block-2-cell-4-body" rx="98" ry="52" fill="url(#cell-fill)" stroke="#b58435" stroke-width="1.6" />
+@@block-2-cell-4-rod-1@@@@block-2-cell-4-rod-2@@</g>
+</g>
+<g id="result-callout"><rect x="90" y="332" width="789.5" height="77" fill="#c9d9ee" stroke="#326795" stroke-width="1.5" /><text font-family="Atkinson Hyperlegible Next" font-size="24" fill="#17191d" x="105" y="361" xml:space="preserve"><tspan font-weight="700">Result:</tspan><tspan> Two gametes with two copies of chromosome, </tspan><tspan x="105" y="391">two gametes with one copy of chromosome.</tspan></text></g>
+</svg>

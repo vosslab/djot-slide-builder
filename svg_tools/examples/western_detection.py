@@ -11,7 +11,8 @@ import svg_tools.text
 
 
 #============================================
-def dock(part: svg_tools.parts.SvgPart, anchor: str, point: tuple[float, float], rotation: float = 0) -> svg_tools.parts.SvgPart:
+def dock(part: svg_tools.parts.SvgPart, anchor: str, point: tuple[float, float],
+	rotation: float = 0) -> svg_tools.parts.SvgPart:
 	"""Place an anchor at the requested contact point."""
 	rotated = svg_tools.parts.transform(part, rotation=rotation)
 	x, y = rotated.anchors[anchor]
@@ -44,18 +45,38 @@ def main() -> None:
 			svg_tools.text.TextRun(' Illustration of detection in Western Blots.', italic=True)],
 			size=24, color=color),
 	]
-	background = '''<defs><marker id="arrow" viewBox="0 0 12 10" markerWidth="23" markerHeight="21" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#bd2942"/></marker></defs>
-	<rect width="1200" height="732.743363" fill="white"/>
-	<g stroke-linejoin="round"><path d="M217 535H867L1055 614H66Z" fill="#f5f4df" stroke="#92a0a5" stroke-width="2.5"/><path d="M66 614H1055V628H66Z" fill="#dce1d4" stroke="#526879" stroke-width="2.7"/><path d="M217 535H867" fill="none" stroke="#b0bab7" stroke-width="1.5"/><path d="M238 550L153 595M340 550L285 595M744 550L789 595M846 550L926 595" fill="none" stroke="#c6cec1" stroke-width="1.5"/></g>'''
-	details = '''<g fill="#c4cbd0" stroke="#6b7d89" stroke-width="2"><circle cx="802" cy="238" r="10"/><circle cx="830" cy="246" r="10"/><circle cx="813" cy="269" r="10"/><circle cx="786" cy="263" r="10"/></g>
-	<g fill="#ffd64e" stroke="#ad800e" stroke-width="2"><circle cx="795" cy="105" r="10"/><circle cx="822" cy="114" r="10"/><circle cx="806" cy="138" r="10"/><circle cx="779" cy="130" r="10"/></g>
-	<g fill="none" stroke="#bd2942" stroke-width="5" stroke-linecap="round"><path d="M766 251Q650 250 554 155" marker-end="url(#arrow)"/><path d="M551 120Q650 80 756 115" marker-end="url(#arrow)"/></g>
-	<g fill="none" stroke="#526879" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M392 212H440L493 246"/><path d="M324 378H429"/><path d="M784 494H658L600 520"/><path d="M858 254H849"/><path d="M852 123H842"/><path d="M66 643V655H332M1055 643V655H906"/></g>'''
+	background = (
+		'<defs><marker id="arrow" viewBox="0 0 12 10" markerWidth="23" markerHeight="21" '
+		'refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">'
+		'<path d="M0 0L12 5L0 10Z" fill="#bd2942"/></marker></defs>'
+		'<rect width="1200" height="732.743363" fill="white"/>'
+		'<g stroke-linejoin="round"><path d="M217 535H867L1055 614H66Z" fill="#f5f4df" '
+		'stroke="#92a0a5" stroke-width="2.5"/><path d="M66 614H1055V628H66Z" '
+		'fill="#dce1d4" stroke="#526879" stroke-width="2.7"/><path d="M217 535H867" '
+		'fill="none" stroke="#b0bab7" stroke-width="1.5"/><path '
+		'd="M238 550L153 595M340 550L285 595M744 550L789 595M846 550L926 595" '
+		'fill="none" stroke="#c6cec1" stroke-width="1.5"/></g>')
+	details = (
+		'<g fill="#c4cbd0" stroke="#6b7d89" stroke-width="2"><circle cx="802" cy="238" '
+		'r="10"/><circle cx="830" cy="246" r="10"/><circle cx="813" cy="269" r="10"/>'
+		'<circle cx="786" cy="263" r="10"/></g>'
+		'<g fill="#ffd64e" stroke="#ad800e" stroke-width="2"><circle cx="795" cy="105" '
+		'r="10"/><circle cx="822" cy="114" r="10"/><circle cx="806" cy="138" r="10"/>'
+		'<circle cx="779" cy="130" r="10"/></g>'
+		'<g fill="none" stroke="#bd2942" stroke-width="5" stroke-linecap="round">'
+		'<path d="M766 251Q650 250 554 155" marker-end="url(#arrow)"/>'
+		'<path d="M551 120Q650 80 756 115" marker-end="url(#arrow)"/></g>'
+		'<g fill="none" stroke="#526879" stroke-width="2" stroke-linecap="round" '
+		'stroke-linejoin="round"><path d="M392 212H440L493 246"/><path d="M324 378H429"/>'
+		'<path d="M784 494H658L600 520"/><path d="M858 254H849"/>'
+		'<path d="M852 123H842"/><path d="M66 643V655H332M1055 643V655H906"/></g>')
 	output = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(
 		'biotech/LECT04/djot/assets/lect04c-talking_points_set_3/western_detection_detail_toolkit.drawn.svg')
 	output.parent.mkdir(parents=True, exist_ok=True)
 	svg_tools.drawing.write_svg(output, 1200, 732.743363, 'Detection in Western Blots',
-		'A target protein rests on a membrane and binds a primary antibody. A secondary antibody binds the primary antibody and carries an enzyme; substrate enters and detection signal leaves.',
+		'A target protein rests on a membrane and binds a primary antibody. A secondary '
+		'antibody binds the primary antibody and carries an enzyme; substrate enters and '
+		'detection signal leaves.',
 		background + molecules.fragment + details + ''.join(label.fragment for label in labels))
 
 

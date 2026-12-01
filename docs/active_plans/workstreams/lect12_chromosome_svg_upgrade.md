@@ -17,7 +17,7 @@ Plan [lect12_chromosome_svg_upgrade_plan.md](../../archive/lect12_chromosome_svg
 
 | ID | Decision | Evidence | Affected workstreams |
 | --- | --- | --- | --- |
-| D1 | Use the current `chromosome_topology` and rendering APIs without changing shared tools. | The prototype C40-C54 recipes exercise the necessary operations. | M2B, M2C, M2D, M2E |
+| D1 | Use the current `chromosome_topology` and rendering APIs for the initial figure migration. | The prototype C40-C54 recipes exercise the necessary operations. | M2B, M2C, M2D, M2E |
 | D2 | Correct a rebuilt figure only when the lecture source establishes the result. Record ambiguous discrepancies. | Instructor direction during planning. | M2B, M2C, M2D, M2E |
 | D3 | Keep existing `@replaceme` markers unless the actual export proves the underlying source issue resolved. | Marker audit found no omitted chromosome-body target. | M2B, M2C, M2D, M2E, M3 |
 
@@ -40,3 +40,7 @@ Plan [lect12_chromosome_svg_upgrade_plan.md](../../archive/lect12_chromosome_svg
   [figure map](../../../genetics/LECT12/djot/LECT12_CHROMOSOME_MAP.md).
 - B's dense Chrysanthemum grids use flat vector shading to keep all chromosome shapes and
   type colors clear in the PDF.
+- The December 1 source-size cleanup moved shared chromosome models and rearrangement operations
+  into `svg_tools/chromosome_models.py` and multiple-choice assembly into
+  `slide_lib/multiple_choice_layout.py`. The existing chromosome API and layout entry point still
+  serve their callers. Pyflakes, isolated figure regeneration, and the full pytest suite passed.

@@ -22,8 +22,11 @@ def main(destination: pathlib.Path) -> None:
 	root = svg_tools._xml.read(HERE / 'templates' / 'sky_probe_mixture_workflow.drawn.svg')
 	slots = {node.get('id'): node for node in root.iter()}
 	for name, x, y, length, width, angle, color in MARKS:
-		layout = svg_tools.chromosomes.render_chromosome_layout('sky-' + name, svg_tools.chromosomes.Chromosome((svg_tools.chromosomes.Segment('',color),)),
-			length=length, thickness=width, texture=False, labels=False)
+		model = svg_tools.chromosomes.Chromosome(
+			(svg_tools.chromosomes.Segment('', color),))
+		layout = svg_tools.chromosomes.render_chromosome_layout(
+			'sky-' + name, model, length=length, thickness=width,
+			texture=False, labels=False)
 		node = slots['slide-mark-' + name]
 		node.set('transform', f'translate({x} {y}) rotate({angle}) translate({-length/2} {-width/2})')
 		node.append(svg_tools._xml.parse(layout.svg))

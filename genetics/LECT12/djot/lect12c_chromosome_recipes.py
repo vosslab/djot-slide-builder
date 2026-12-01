@@ -198,7 +198,8 @@ def _write_calico() -> None:
 		_label(300, 524, 'Two cell populations in the adult cat', 28)]
 	drawing.write_svg(ROOT / 'visual_renewal/calico_x_lineages.drawn.svg', 600, 549,
 		'Orange and black fur alleles in X-inactivation lineages',
-		'Each adult patch has two X chromosomes. The active orange allele gives orange fur and the active black allele gives black fur.',
+		'Each adult patch has two X chromosomes. The active orange allele gives orange fur '
+		'and the active black allele gives black fur.',
 		''.join(body))
 
 
@@ -227,7 +228,8 @@ def _write_par_crossover() -> None:
 		_label(325, 565, 'Crossover between pseudoautosomal regions', 25)))
 	drawing.write_svg(ROOT / 'visual_renewal/pseudoautosomal_crossover.drawn.svg', 650, 600,
 		'X and Y exchange tips within a pseudoautosomal region',
-		'X and Y pair at homologous tips on their short arms. The crossed lines mark a reciprocal crossover within the pseudoautosomal region.',
+		'X and Y pair at homologous tips on their short arms. The crossed lines mark a '
+		'reciprocal crossover within the pseudoautosomal region.',
 		''.join(body))
 
 

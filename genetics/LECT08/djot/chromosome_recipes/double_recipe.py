@@ -35,11 +35,24 @@ def main() -> None:
 				continue
 			i=int(child.get('data-shared-part'))
 			item=source['parts'][i]
-			model=svg_tools.chromosomes.Chromosome(tuple(svg_tools.chromosomes.Segment('',color,length) for color,length in item['regions']),centromeres=(() if item['center'] is None else (svg_tools.chromosomes.Centromere(item['center']),)))
+			segments = tuple(
+				svg_tools.chromosomes.Segment('', color, length)
+				for color, length in item['regions']
+			)
+			centromeres = (
+				() if item['center'] is None
+				else (svg_tools.chromosomes.Centromere(item['center']),)
+			)
+			model = svg_tools.chromosomes.Chromosome(
+				segments, centromeres=centromeres)
 			part=svg_tools.chromosomes.chromosome_path_part(f'chromatid-{i}',model,item['path'],thickness=9.5,labels=False)
 			parent.insert(list(parent).index(child),svg_tools._xml.parse(part.fragment))
 			parent.remove(child)
-	out=(OUTPUT / 'double_crossover_meiosis.drawn.svg' if OUTPUT is not None else HERE.parent / 'assets' / DESTINATIONS['double_crossover_meiosis.drawn.svg'])
+	out = (
+		OUTPUT / 'double_crossover_meiosis.drawn.svg'
+		if OUTPUT is not None
+		else HERE.parent / 'assets' / DESTINATIONS['double_crossover_meiosis.drawn.svg']
+	)
 	out.parent.mkdir(parents=True, exist_ok=True)
 	out.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root),encoding='utf-8',xml_declaration=True))
 

@@ -220,7 +220,7 @@ def copy_number() -> None:
 		'chromosomes. Source body lengths 538 and 679 pixels are represented at half scale.', ''.join(body))
 
 
-OPSIN_TRACKS = '<g font-family="Atkinson Hyperlegible Next" fill="#242334"><g id="array-1"><text x="30" y="82" font-size="25">X chromosome: r + 1 g</text><path d="M35 135 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="110" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="145" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="110" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="145" text-anchor="middle" font-size="29" fill="white">g</text></g><g id="array-2"><text x="30" y="217" font-size="25">X chromosome: r + 2 g</text><path d="M35 270 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="245" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="280" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="245" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="280" text-anchor="middle" font-size="29" fill="white">g</text><rect x="460" y="245" width="140" height="50" rx="10" fill="#007A00"/><text x="530" y="280" text-anchor="middle" font-size="29" fill="white">g</text></g><g id="array-3"><text x="30" y="352" font-size="25">X chromosome: r + 3 g</text><path d="M35 405 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="380" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="415" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="415" text-anchor="middle" font-size="29" fill="white">g</text><rect x="460" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="530" y="415" text-anchor="middle" font-size="29" fill="white">g</text><rect x="640" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="710" y="415" text-anchor="middle" font-size="29" fill="white">g</text></g></g>'
+OPSIN_TRACKS = REPO_ROOT / 'genetics/LECT12/djot/source_artwork/lect12e/opsin_tracks.drawn.svg'
 
 
 #============================================
@@ -259,7 +259,9 @@ def opsin_arrays() -> None:
 			or len({gene.copy_id for gene in genes}) != count+1):
 			raise ValueError('Expected one red opsin followed by distinct green opsin copies')
 	# The molecular arrays are source-authored teaching material; retain their geometry.
-	body.append(f'<g transform="translate(0 180)">{OPSIN_TRACKS}</g>')
+	body.append(
+		f'<g transform="translate(0 180)">{OPSIN_TRACKS.read_text()}</g>'
+	)
 	drawing.write_svg(ASSETS / 'opsin_arrays.drawn.svg', 1000, 680,
 		'Red and green pigment gene arrays on the X chromosome',
 		'Source image004: banded whole X chromosome with source neck and left-tip locus '

@@ -41,7 +41,9 @@ def main() -> None:
 			(660, 961, 'Ratio of phenotypes in the', 32, False),
 			(660, 1039, 'cross is 9 : 3 : 3 : 1.', 32, False)):
 		items.append(svg_tools.text.label(x, y, value, size=size, color='#263844', bold=bold).fragment)
-	items.insert(-2, '<rect x="354" y="920" width="612" height="142" rx="10" fill="#e8f0f5" stroke="#7996a7" stroke-width="2"/>')
+	items.insert(-2,
+		'<rect x="354" y="920" width="612" height="142" rx="10" fill="#e8f0f5" '
+		'stroke="#7996a7" stroke-width="2"/>')
 	run = svg_tools.text.TextRun
 	items.append(svg_tools.text.styled_label(660, 1000,
 		[run('F'), run('2', script='sub'), run(' progeny of a dihybrid')],

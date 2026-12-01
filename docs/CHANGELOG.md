@@ -3,6 +3,14 @@
 ### Fixes and Maintenance
 
 - Synchronized shared style guides, tests, and repository support files from the starter template.
+- Wrap overlong Python expressions and move embedded figure templates into editable SVG files.
+  Generate the Lecture 12 Chrysanthemum sets from one shared table of nine chromosome types.
+- Move multiple-choice slide assembly into the multiple-choice layout module and chromosome
+  models and rearrangement operations into their own module.
+- Prune duplicate ODF parser coverage and assertions tied to SVG serialization or generated IDs.
+  Keep DTD rejection at the ODP input boundary and check for editable SVG text after export.
+- Move the Biotechnology Set 6 drawing generator beside its SVGs so it writes to the correct
+  directory from any working directory.
 
 ## 2026-11-30
 

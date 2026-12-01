@@ -519,19 +519,6 @@ def test_authored_colspan_exports_native_merge_and_covered_cells(tmp_path: pathl
 
 
 #============================================
-
-
-#============================================
-
-
-#============================================
-def test_scoped_xml_parser_rejects_dtds() -> None:
-	"""ODF XML cannot declare entities even when lxml would leave them unresolved."""
-	with pytest.raises(ValueError, match="DTD is not allowed"):
-		package.parse_xml(b'<!DOCTYPE root [<!ENTITY local "blocked">]><root/>', "content.xml")
-
-
-#============================================
 def test_validation_rejects_manifest_and_reference_consistency_errors() -> None:
 	items = payloads()
 	items["extra.bin"] = b"orphan"

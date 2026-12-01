@@ -25,8 +25,11 @@ def arrow(x1: float, y1: float, x2: float, y2: float) -> str:
 	return annotations.connector([(x1, y1), (x2, y2)], stroke_width=4, head_size=15).fragment
 
 
-def box(x: float, y: float, width: float, height: int, fill: str, words: str, detail: str) -> list[str]:
-	return [f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="20" fill="{fill}" stroke="{INK}" stroke-width="3"/>',
+def box(x: float, y: float, width: float, height: int, fill: str, words: str,
+		detail: str) -> list[str]:
+	return [
+		f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="20" '
+		f'fill="{fill}" stroke="{INK}" stroke-width="3"/>',
 		label(x + width / 2, y + 53, words, 31), label(x + width / 2, y + 99, detail, 23)]
 
 
