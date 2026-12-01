@@ -520,7 +520,7 @@ def _paint_chromatid(name: str, segments: collections.abc.Sequence[Segment],
 	surface: svg_tools.chromosome_surface.Surface, distances: list[float],
 	sites: list[tuple[float, bool, CentromereStyle | None]], *, closed: bool = False,
 	terminal_ends: tuple[bool, bool] = (True, True), labels: bool = False,
-	texture: bool = True, junctions: tuple[int, ...] = (),
+	texture: bool = True, shading: bool = True, junctions: tuple[int, ...] = (),
 	marker_size: tuple[float, float] | None = None,
 	loci: tuple[svg_tools.parts.SvgPart, ...] = (),
 	draw_centromeres: bool = True) -> svg_tools.parts.SvgPart:
@@ -580,7 +580,8 @@ def _paint_chromatid(name: str, segments: collections.abc.Sequence[Segment],
 			left += collar_half
 		if right > left:
 			texture_spans.append((left, right))
-	surface.paint(paint, name, texture=texture and bool(texture_spans), texture_spans=texture_spans)
+	if shading:
+		surface.paint(paint, name, texture=texture and bool(texture_spans), texture_spans=texture_spans)
 	for terminal, (left, right) in zip(terminal_ends, ((0, cap_length), (length-cap_length, length))):
 		if terminal:
 			lxml.etree.SubElement(paint, 'path', {
@@ -655,7 +656,7 @@ def _render_topology_chromatid(name: str, model: svg_tools.chromosome_topology.C
 	centromere_styles: dict[tuple[str, str], CentromereStyle], texture: bool,
 	gene_palette: dict[tuple[str, str], str], allow_external_genes: bool,
 	outward: complex = 0j, closed: bool = False, draw_centromeres: bool = True,
-	marker_size: tuple[float, float] | None = None,
+	marker_size: tuple[float, float] | None = None, shading: bool = True,
 	) -> tuple[svg_tools.parts.SvgPart, list[svg_tools.parts.SvgPart]]:
 	"""Project source features once into the existing BPQ paint and label inputs."""
 	topology = svg_tools.chromosome_topology
@@ -737,7 +738,7 @@ def _render_topology_chromatid(name: str, model: svg_tools.chromosome_topology.C
 	draw_centromeres = draw_centromeres and not outward
 	part = _paint_chromatid(name, segments, surface, distances, paint_sites, closed=closed,
 		terminal_ends=terminal_ends, texture=texture, junctions=junctions, loci=tuple(loci),
-		draw_centromeres=draw_centromeres, marker_size=marker_size)
+		draw_centromeres=draw_centromeres, marker_size=marker_size, shading=shading)
 	bounds = part.bounds
 	if draw_centromeres:
 		# The rounded rectangle is an inset rectangle plus the corner and stroke radii.
@@ -896,12 +897,15 @@ def _render_pose(name: str,
 #============================================
 def render_path(name: str, model: svg_tools.chromosome_topology.Chromatid,
 	path_d: str, *, width: float = 20, palette: dict[tuple[str, str], str],
-	texture: bool = True,
+	texture: bool = True, shading: bool = True,
 	centromere_styles: dict[tuple[str, str], CentromereStyle] | None = None,
 	gene_palette: dict[tuple[str, str], str] | None = None,
 	allow_external_genes: bool = False, draw_centromeres: bool = True,
 	marker_size: tuple[float, float] | None = None) -> svg_tools.parts.SvgPart:
-	"""Render one chromatid on an authored open path without rescaling the pose."""
+	"""Render one chromatid on an authored open path without rescaling the pose.
+
+	Set shading=False to omit decorative surface layers, including texture.
+	"""
 	if not isinstance(name, str) or not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_.-]*', name):
 		raise ValueError('Use an XML-safe unique namespace')
 	topology = svg_tools.chromosome_topology
@@ -913,7 +917,7 @@ def render_path(name: str, model: svg_tools.chromosome_topology.Chromatid,
 	surface = svg_tools.chromosome_surface.Surface(path, width)
 	sites = tuple(site for site in topology.project_centromeres(model) if site.active)
 	part, external = _render_topology_chromatid(name, model, surface, palette,
-		sites=sites, centromere_styles=centromere_styles or {}, texture=texture,
+		sites=sites, centromere_styles=centromere_styles or {}, texture=texture, shading=shading,
 		gene_palette=gene_palette or {}, allow_external_genes=allow_external_genes,
 		draw_centromeres=draw_centromeres, marker_size=marker_size)
 	return _with_external_loci(part, external)

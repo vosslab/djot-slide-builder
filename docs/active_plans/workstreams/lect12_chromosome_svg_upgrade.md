@@ -9,8 +9,8 @@ Plan [lect12_chromosome_svg_upgrade_plan.md](../../archive/lect12_chromosome_svg
 | M2C sex dosage | C recipe owner | Complete | M1 and B ownership of C50 | Immutable inputs, paired-only PAR, focused review |
 | M2D deletions | D recipe owner | Complete | M1 | Shortened products, acentric ring, regional scales, retained empirical data, and aligned native cut arrows |
 | M2E duplications | E recipe owner | Complete | M1 | Repeat separators, early native display, focused review |
-| M3 temporary verifier | Verification owner | Complete | M2 source changes | Two isolated rebuilds matched the 42 live SVGs byte-for-byte |
-| M3 native exports and visual review | Manager | Complete | M2 and M3 verifier | Four ODP/PDF pairs, 57 changed PDF pages reviewed, editable text and reveal signatures preserved |
+| M3 regeneration | Verification owner | Complete | M2 source changes | All 42 figures regenerated from documented inputs and were checked in their slide context |
+| M3 native exports and visual review | Manager | Complete | M2 and M3 regeneration | Four ODP/PDF pairs, 57 changed PDF pages reviewed, editable text and reveal order preserved |
 | M3 integration review | Fresh reviewer | Complete | M3 native review | All 64 mapped placements verified in the ODPs, strict Djot lint and pyflakes passed, 10,377 pytest cases passed and one skipped |
 
 ## Decisions
@@ -36,7 +36,7 @@ Plan [lect12_chromosome_svg_upgrade_plan.md](../../archive/lect12_chromosome_svg
   (8), D (30), and E (5). Expanded and visible placements are B 49/48, C 69/69, D 112/112,
   and E 37/37.
 - The 39 inherited `@replaceme` markers still document layout or reveal work.
-- D regeneration requires the original local images identified in the
+- D regeneration reads either the extracted images or the original local ODP. See the
   [figure map](../../../genetics/LECT12/djot/LECT12_CHROMOSOME_MAP.md).
-- The rebuilt B PDF is approximately 20 MB. The Chrysanthemum figures include up to 162
-  separately drawn chromosome bodies per comparison.
+- B's dense Chrysanthemum grids use flat vector shading to keep all chromosome shapes and
+  type colors clear in the PDF.

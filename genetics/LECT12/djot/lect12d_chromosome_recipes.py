@@ -7,6 +7,7 @@ retained where its chromosome bands cannot be reconstructed. Use the repository 
 # Standard Library
 import base64
 import subprocess
+import zipfile
 from pathlib import Path
 
 # Local repo modules
@@ -20,7 +21,13 @@ from svg_tools import chromosomes
 
 NS = '{http://www.w3.org/2000/svg}'
 
-ASSETS = Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()) / 'genetics/LECT12/djot/assets/lect12d-chromo_alter_1-deletions'
+REPO_ROOT = Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+ASSETS = REPO_ROOT / 'genetics/LECT12/djot/assets/lect12d-chromo_alter_1-deletions'
+SOURCE_ODP = REPO_ROOT / 'genetics/LECT12/lect12d-chromo_alter_1-deletions.odp'
+SOURCE_IMAGES = {
+	'image_015.png': 'Pictures/1000000100000297000001F40FF1B515.png',
+	'image_006.png': 'Pictures/10000001000000F20000009DE3468877.png',
+}
 
 MODELS = {'deletion_overview': [('deletion-before',
 																								[('A', '#D9C9EF', 64.0),
@@ -574,26 +581,47 @@ def scene(width: float, height: float, title: str, desc: str) -> lxml.etree._Ele
 	lxml.etree.SubElement(root,NS+'desc',{'id':'desc'}).text=desc
 	return root
 
-def photo(root: lxml.etree._Element, name: str, width: float, height: float) -> None:
+def photo(root: lxml.etree._Element, payload: bytes, width: float, height: float) -> None:
 	# Embed the original source bytes, including any panel covered by an overlay.
-	payload=base64.b64encode((ASSETS/name).read_bytes()).decode('ascii')
-	lxml.etree.SubElement(root,NS+'image',{'href':'data:image/png;base64,'+payload,
+	encoded = base64.b64encode(payload).decode('ascii')
+	lxml.etree.SubElement(root,NS+'image',{'href':'data:image/png;base64,'+encoded,
 		'width':str(width),'height':str(height)})
+
+
+def source_image(name: str) -> bytes:
+	"""Read a retained teaching image locally or from its recorded original ODP member."""
+	member = SOURCE_IMAGES[name]
+	path = ASSETS / name
+	if path.is_file():
+		payload = path.read_bytes()
+	else:
+		try:
+			with zipfile.ZipFile(SOURCE_ODP) as archive:
+				payload = archive.read(member)
+		except (FileNotFoundError, KeyError, zipfile.BadZipFile) as error:
+			raise FileNotFoundError(
+				f'Could not find retained {name}: expected local {path} or {member} in source {SOURCE_ODP}.'
+			) from error
+	if payload[:8] != b'\x89PNG\r\n\x1a\n':
+		raise ValueError(f'{name} must be a PNG teaching image')
+	return payload
 
 
 
 def main() -> None:
 	"""Regenerate all D assets; conserved-material scenes are written last."""
+	polytene_image = source_image('image_015.png')
+	chromosome5_image = source_image('image_006.png')
 	render_rods()
 	render_complements()
 	# C47, C49-C52 have their own conservation-backed writer; C48's ring scene is separate.
-	lect12d_topology_recipes.build(ASSETS, ASSETS / 'image_015.png')
+	lect12d_topology_recipes.build(ASSETS, polytene_image)
 	lect12d_ring_recipe.build(ASSETS / 'direct_repeat_loop.drawn.svg')
-	# Empirical chromosome 5 remains byte-faithful to the course source.
+	# Keep the empirical chromosome 5 micrograph from the course source.
 	root = scene(968, 628, 'Cri-du-chat chromosome 5 pair',
 		'The original chromosome 5 micrograph and adjacent banded schematic are retained, '
 		'including the deleted-region label and comparison line.')
-	photo(root, 'image_006.png', 968, 628)
+	photo(root, chromosome5_image, 968, 628)
 	write_svg(root, ASSETS / 'chromosome5_mixed.svg')
 
 

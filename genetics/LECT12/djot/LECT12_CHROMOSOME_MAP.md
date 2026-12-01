@@ -64,14 +64,15 @@ photographs, measured maps, and molecular tracks outside this table retain their
 
 ## D regeneration inputs
 
-`lect12d_chromosome_recipes.py` retains two ignored teaching originals under
+`lect12d_chromosome_recipes.py` looks for two extracted teaching originals under
 `genetics/LECT12/djot/assets/lect12d-chromo_alter_1-deletions/`:
 
 - `image_015.png` is the polytene image.
 - `image_006.png` is the empirical chromosome 5 image.
 
-These files are present locally for this run. If a fresh checkout lacks either one, reload it
-from the preserved teaching files before regenerating D; do not reconstruct it from the SVG.
+If an extracted image is missing, the recipe reads it from the original
+`genetics/LECT12/lect12d-chromo_alter_1-deletions.odp`. A checkout needs either the original ODP
+or both extracted images to regenerate the mixed figures. These teaching media stay local.
 
 ## Acceptance boundaries
 

@@ -47,6 +47,21 @@ def test_recolor_keeps_geometry_and_source_positioned_features() -> None:
 
 
 #============================================
+def test_flat_path_keeps_chromosome_body_and_anchors() -> None:
+	model = topology.chromosome('flat', length=100, centromere=.5)
+	part = chromosomes.render_path('flat', model, 'M0 0 Q50 30 100 0', width=12,
+		palette={('flat', 'body'): '#3479A8'}, texture=False, shading=False)
+	root = lxml.etree.fromstring(part.fragment)
+	body = root.find('./g[@data-layer="body"]')
+	assert body.find('./path[@data-layer="outline"]') is not None
+	assert body.find('./path[@data-layer="telomere"]') is not None
+	assert root.find('./g[@data-layer="centromere"]') is not None
+	assert root.find('./g[@data-layer="sheen"]') is None
+	assert part.anchors['start'] == pytest.approx((0, 0))
+	assert part.anchors['end'] == pytest.approx((100, 0))
+
+
+#============================================
 def test_split_fragment_has_only_its_native_end_cap() -> None:
 	model = topology.chromosome('A', length=100)
 	pieces = topology.split(model, .4)

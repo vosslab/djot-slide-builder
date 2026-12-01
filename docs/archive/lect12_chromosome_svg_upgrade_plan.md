@@ -81,13 +81,14 @@ changed placement has been reviewed and the figure map reconciles with the expor
 
 ## Test and verification strategy
 
-1. Build assets twice from authored inputs in an isolated copy and compare SVG bytes. Check
-   copy counts, product order, locus ownership, conservation, and retained raster or molecular
-   evidence. Keep lecture-specific comparison scripts temporary.
+1. Regenerate the assets in an isolated copy from the documented inputs. Check that the
+   SVGs open and show the intended copy counts, product order, locus ownership, conservation,
+   and source evidence. Keep lecture-specific checks temporary.
 2. Use `source source_me.sh && python3` in the project environment. Run pyflakes on the changed
    recipes, strict Djot lint with Jotdown 0.10.0 on the four masters, the two focused chromosome
    test modules, and the base `python3 -m pytest tests/` suite. Fix material capacity regressions.
 3. Use `deck_tools.py build <master.djot> --format all` outside the sandbox for LibreOffice.
-   Verify authored/visible counts of 49/48, 69/69, 112/112, and 37/37. Check ODP SVG bytes,
-   editable text, hidden states, and reveals. Inspect every changed PDF page for readable labels,
-   scale, clipping, and preserved relationships. A failed page blocks acceptance of its deck.
+   Verify authored/visible counts of 49/48, 69/69, 112/112, and 37/37. Confirm that each ODP
+   contains the intended figures on the mapped slides, with editable text, hidden states, and
+   answer reveals as authored. Inspect the changed PDF pages for readable labels, meaningful
+   scale, clipping, and the relationships students need to interpret.

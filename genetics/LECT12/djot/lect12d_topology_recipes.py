@@ -84,9 +84,9 @@ def quantitative_map(output_dir: Path) -> None:
 
 
 #============================================
-def polytene_mixed(output_dir: Path, source_image: Path) -> None:
+def polytene_mixed(output_dir: Path, source_image: bytes) -> None:
 	"""Keep the empirical source image and redraw only its schematic inset."""
-	payload = base64.b64encode(source_image.read_bytes()).decode('ascii')
+	payload = base64.b64encode(source_image).decode('ascii')
 	body = [f'<image href="data:image/png;base64,{payload}" '
 		'width="663" height="500"/>', '<rect x="183" y="42" width="151" height="133" fill="white"/>']
 	for side in range(2):
@@ -184,7 +184,7 @@ def deletion_intervals(output_dir: Path) -> None:
 
 
 #============================================
-def build(output_dir: Path, source_image: Path) -> None:
+def build(output_dir: Path, source_image: bytes) -> None:
 	output_dir.mkdir(parents=True, exist_ok=True)
 	deletion_overview(output_dir)
 	quantitative_map(output_dir)

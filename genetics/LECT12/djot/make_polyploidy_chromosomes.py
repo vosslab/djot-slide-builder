@@ -42,7 +42,7 @@ def render_chromosome(spec: dict) -> str:
 		for span in chromatid.spans})
 	if 'curve' in spec:
 		part = svg_tools.chromosomes.render_path(name, model, spec['curve'],
-			width=spec['thickness'], palette=palette, texture=False)
+			width=spec['thickness'], palette=palette, texture=False, shading=False)
 	elif spec.get('sisters', False):
 		width = spec['thickness'] / 2.2
 		pair = model if isinstance(model, topology.SisterPair) else topology.replicate(model)
