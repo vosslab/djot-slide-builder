@@ -4,6 +4,26 @@ Reviewed draft, November 9, 2026. 4 canonical Djot decks produce editable ODP
 and LibreOffice-derived PDF. 70 explicit `@replaceme` slides retain difficult conversions.
 Those slides need reconstruction before classroom use.
 
+## December 8 announcements
+
+- The [published schedule](https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/)
+  lists Chapter 10 population genetics, Quiz 5, and homework 11 and 12 for December 8. The
+  Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The agenda follows the
+  schedule. The December 15 lookahead gives the in-class cumulative final and homework 13.
+- The deck uses the shared in-class quiz format, assessment policies, and prompt layout. It
+  retains the cooking icebreaker from `evergreen/icebreakers.yaml`. No repeat was found in
+  earlier Fall 2026 Genetics Djot or the available original announcements, including Lecture 2.
+- Course evaluations are visible through the December 13 close. The Genetics evergreen slide
+  gives the one-question-per-evaluation rule, and the weekly slide shows the November 30
+  tally of 0 of 11 and the 89-question outcome at full participation. Spring registration and
+  Natural Science Club are hidden.
+- The old November 9 weather slide was removed. The shared StVC #40 slide is the current
+  recorded episode as of November 30. Episode 41 is scheduled for December 2. Before class,
+  refresh weather and verify the available episode and dashboard tally.
+- Strict native lint passed for all four LECT13 masters. The announcements export has 53 authored
+  slides and 41 visible PDF pages. The build reported the existing contact and quiz font-size
+  advisories plus two on hidden registration slides.
+
 ## November 10 agenda wording
 
 Use short Chapter 9 labels from the original agenda and deck titles: Inversions, Translocations,
@@ -23,12 +43,12 @@ Editable sources are in this directory. Generated artifacts use the same stem un
 
 | Deck | Authored ODP | Hidden | PDF pages | Replacements |
 | --- | --- | --- | --- | --- |
-| lect13a-2026_genetics_announcements | 55 | 18 | 37 | 0 |
+| lect13a-2026_genetics_announcements | 53 | 12 | 41 | 0 |
 | lect13b-chromo_alter_3-inversion | 48 | 0 | 48 | 11 |
 | lect13c-chromo_alter_4-translocation | 31 | 0 | 31 | 14 |
 | lect13d-meiosis_translocation | 62 | 0 | 62 | 45 |
 
-Total: 196 authored, 18 hidden, 178 PDF pages.
+Total: 194 authored, 12 hidden, 182 PDF pages.
 Content decks preserve 132 original slides and add 9 opening/closing slides.
 Sibling Djot includes keep long source files below the repository size limit without splitting slides.
 Original THE END slides and following appendices retain their order; repeated closing bookends
@@ -53,7 +73,10 @@ Source section order, `lect13c-chromo_alter_4-translocation`: 3 Translocations -
 
 Source section order, `lect13d-meiosis_translocation`: 6 Separation of Translocated Chromosomes During Cell Division -> 26 Spindle Binding during Cell Division -> 31 Determine the Possible Gametes -> 51 Robertsonian Translocations -> 59 THE END.
 
-## Dates, announcements, and conversion findings
+## November conversion findings
+
+The announcement details in this section describe the November conversion. See the
+December 8 announcements section for current dates, sources, and visibility.
 
 The current-year Lecture 11A Djot is the newest shared course-information and formatting
 source. The matching prior-year announcement deck supplies useful week-specific cues. This is

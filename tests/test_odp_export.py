@@ -402,7 +402,27 @@ def test_dividers_preserve_course_color_and_background_contrast(
 
 
 #============================================
-
+@pytest.mark.parametrize("course", slide_lib.presentation_theme.color_theme_names())
+def test_icebreaker_prompt_red_meets_house_contrast(tmp_path: pathlib.Path, course: str) -> None:
+	"""Keep the course's chosen red readable against its actual card fill."""
+	source_path = tmp_path / "icebreaker.djot"
+	source_path.write_text(f"color-theme: {course}\n\n=== layout: prompt\n\n# Icebreaker\n\n"
+		"@prompt\n\nWhat is your example?\n\n@examples\n\n- A sample answer.\n", encoding="utf-8")
+	theme = slide_lib.presentation_theme.default_theme(course)
+	plan = slide_lib.layout_engine.compile_layout_deck(
+		slide_lib.djot_parser.parse_deck(source_path), theme).plan
+	objects = {item.object_id: item.content for item in plan.slides[0].objects}
+	card = objects["prompt-card"]
+	prompt = objects["prompt"]
+	assert isinstance(card, content.ShapeContent)
+	assert isinstance(prompt, content.TextContent)
+	assert card.style.fill_role is not None
+	background = exporter._color_for(card.style.fill_role, theme)
+	run = prompt.paragraphs[0].inlines[0]
+	assert isinstance(run, content.TextRun)
+	red = "D40000" if course == "genetics" else "7B1E2B"
+	assert run.style.foreground == red
+	assert (relative_luminance(background) + 0.05) / (relative_luminance(red) + 0.05) >= 5.5
 
 #============================================
 def test_cascade_reveal_targets_resolve_to_native_paragraph_ids(tmp_path: pathlib.Path) -> None:

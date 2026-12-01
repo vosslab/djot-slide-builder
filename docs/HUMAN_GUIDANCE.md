@@ -256,12 +256,13 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 ## Exam and quiz schedule
 
-- On the quiz/exam dates slide, show past assessments in light gray, future assessments in
-  black, and assessments at the next class meeting in dark red.
+- On the quiz/exam dates slide, show past assessments in light gray and later assessments in
+  black. Use the same Red Dark `#D40000` for current and next-class assessments in Genetics,
+  and for the icebreaker question and other red highlights in the announcements.
 - Exam and quiz schedule text is fixed: one "item: date" per line, using abbreviated month and
   day, such as "Quiz 1: Sept 22". Change only status colors; do not add "completed", descriptions, combined assessments, or mixed bolding. Put a long schedule URL in `@citation`; reserve `@speaker-notes` for presentation note cards used while lecturing.
-- Think of the exam and quizzes page as a progress bar: keep the list and positions stable,
-  with colors showing completed, next-class, and future assessments.
+- Keep the exam and quizzes list and positions stable. Use color to distinguish past dates,
+  current and next-class assessments, and later assessments.
 
 - Show the quiz-guidance slides when a quiz falls in the current lecture week or the following
   week; hide the group otherwise. Use the current lecture date and course schedule to decide.
@@ -399,7 +400,10 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   slide with the shared recording reminder.
 - Show the full clickable join URL, meeting ID, password, and phone QR on Class Zoom.
 - Fall 2026 Genetics meets in person. Keep event and office-hours Zoom details where they apply.
-- All Fall 2026 Genetics group quizzes are in person. Use Blackboard for assignments.
+- Fall 2026 Genetics students take the individual quiz in class, followed by the optional group
+  attempt in class. The pre-class individual attempt is for remote Zoom courses.
+- Use assessment-recovery rules based on questions viewed only in remote Zoom courses.
+- Use Blackboard for Genetics assignments.
 - Any URL for the course should be in the slides. The slides are generally available only to
   students, and we already give them QR codes. Keep the URLs visible and clickable alongside the QR codes; do not substitute "The sign-up link is available on Blackboard."
 - Store private Discord and Zoom URLs in ignored root `course_links.local.yaml` and import

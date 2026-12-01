@@ -6,12 +6,16 @@ limitations. The historical counts and agenda below describe the earlier convers
 refresh. See [GENETICS_GENE_TREE_REFRESH_REPORT.md](../../../docs/GENETICS_GENE_TREE_REFRESH_REPORT.md)
 for current status; independent acceptance remains in review.
 
+The chromosome SVG scope, placements, and source-backed corrections are in
+[LECT12_CHROMOSOME_MAP.md](LECT12_CHROMOSOME_MAP.md).
+
 ## December 1 announcements
 
 - The [published Genetics schedule](https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/)
-  gives Chapter 9, part 2 and Quiz 4 for December 1. The group attempt is optional and meets
-  in person. December 8 covers population genetics, Quiz 5, and homework 11 and 12. The
-  December 15 cumulative final remains on the assessment schedule.
+  gives Chapter 9, part 2 and Quiz 4 for December 1. The instructor confirmed that both quiz
+  attempts take place in class, individual first and then optional group. December 8 covers
+  population genetics, Quiz 5, and homework 11 and 12. The December 15 cumulative final
+  remains on the assessment schedule.
 - LECT12B-E cover polyploidy, sex dosage, deletions, and duplications. The scheduled meiosis
   topic is in
   [lect13d-meiosis_translocation.djot](../../LECT13/djot/lect13d-meiosis_translocation.djot),
@@ -26,27 +30,28 @@ for current status; independent acceptance remains in review.
   announcements, and the LECT09 review for LECT05-06. The earlier visible questions covered
   outdoor activities, pets, modifying an animal, robot chores, food categories, and animal
   roommates. LECT02 has no A-deck source.
-- StVC uses the verified
-  [Episode 39 shared slide](../../../shared/stump_the_vibe_coder/Iyz6WX2r8Rg.djot),
-  Red Dead Cell Counter. The public playlist lists newer Episodes 40 and 41. Episode 40 has
-  no new featured project and lists two tools, and Episode 41 supplies no project link.
-  The automatic refresh could not resolve a destination. Episode 39 names the featured tool
-  explicitly, and both its video and project URLs returned HTTP 200.
+- The instructor selected
+  [Episode 40](../../../shared/stump_the_vibe_coder/vZEFFYfcQMs.djot),
+  AI Road Trip - We Made Songs Instead. The slide uses its YouTube thumbnail and links both
+  demos from the episode description, Red Dead Cell Counter and Plaque Attack.
 - Group quiz guidance, spring registration, and the Genetics course evaluations are visible.
   The November 19 entry in [../../../docs/CHANGELOG.md](../../../docs/CHANGELOG.md#2026-11-19)
   records the November 29 opening. The instructor confirmed finals week starts December 14,
   so the survey closes Sunday, December 13. The evaluation group includes the campus survey
   link and the Genetics final-exam question-reduction policy. The midterm, early assignments, and
   club stay hidden.
+- LECT12A uses the [shared registration slides](../../../evergreen/spring_registration.djot).
+  The reminder now describes October 30, 2026 as the past start of Spring 2027 priority
+  registration, as listed by the [Registrar](https://www.roosevelt.edu/current-students/academics/register-classes).
 - The instructor's November 30 dashboard tally for BIOL 351/451 (24A) is 0 of 11 responses
   (0%). The lecture-local slide reports that no final-exam questions have been removed yet.
 - The instructor adopted the class-wide rule from Spring 2026 BCHM 355
-  `lect12a-s2026_announcements.pdf`, page 39. Each completed evaluation removes one question
-  from the 100-question final. The December 1 tables cover all 12 counts for 11 students,
-  ending at 89 questions for full participation. Fall 2025 Genetics announcements offered
-  extra time.
-- All five LECT12 masters passed strict Djot lint. LECT12A exported as a 56-slide ODP with
-  11 hidden slides and a 45-page PDF. The evaluations are visible on pages 38-44. The
+  `lect12a-s2026_announcements.pdf`, pages 39-40. The Genetics evergreen slide gives the rule:
+  each completed evaluation removes one question from the 100-question final. The December 1
+  status slide gives the closing date, response count, and the 89-question outcome if all 11
+  students respond. Fall 2025 Genetics announcements offered extra time.
+- All five LECT12 masters passed strict Djot lint. LECT12A exported as a 54-slide ODP with
+  11 hidden slides and a 43-page PDF. The evaluations are visible on pages 38-42. The
   changed opening, assessment schedule, evaluation group, and four shared slides with
   capacity advisories were checked in the PDF. The existing advisories range from 19.25
   to 19.75 pt against a 20 pt floor for contact, quiz format, biochemistry, and film course copy.

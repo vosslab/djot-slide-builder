@@ -69,7 +69,8 @@ colors illustrate the roles.
 - `subsection`: extra-light full-width center band, medium top/bottom regions, and black centered text.
 - `subsubsection`: dark rectangular center panel, light surrounding edges, and white centered text.
 - `question-ask`: ultra light hexagon across a dark background, with a centered dark red question.
-- `prompt`: pale rounded icebreaker card, with a colored prompt and dark gray examples.
+- `prompt`: rounded icebreaker card with a colored prompt and dark gray examples. Genetics
+  uses Red Dark `#D40000` on a white card with a blue outline for 5.53:1 prompt contrast.
 
 Preserve the course accent's hue and saturation, changing lightness. Keep every step in
 `black -> dark -> medium -> light -> white` at least 2:1, aiming near `21**(1/4)` (2.14:1).
@@ -137,8 +138,9 @@ Established examples:
 - **Contact options:** preserve green Office hours, red Discord, blue Email, and purple
   Anonymous Google Form, with their nested details. See
   [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE.md).
-- **Assessment schedule:** past assessments are light gray, current assessments red, assessments at
-  the next class meeting dark red, and later assessments black.
+- **Assessment schedule** uses light gray for past assessments, red for current assessments, dark
+  red for the next class meeting, and black for later assessments. In Genetics, use the same Red
+  Dark `#D40000` for current and next-class assessments.
 
 Use the procedure sequence assignments in [../REPO_COLOR_PALETTE.md](../REPO_COLOR_PALETTE.md).
 Repeat roadmaps at useful problem and gene-pair transitions.

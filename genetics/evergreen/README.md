@@ -19,7 +19,8 @@ Each weekly master controls visibility with its include's `hidden: true` or `hid
   guidance. Show when a quiz is this week or next week.
 - `exam_guidance.djot`: exam rules, what to bring, and reviewing old quiz answers.
 - `first_week_assignments.djot`: Student Profile and Discord signup credit; show through September 21 in fall or February 14 in spring, then hide.
-- `course_evaluations.djot`: evaluation instructions and final-exam extra-time information; hide until needed.
+- `course_evaluations.djot`: evaluation instructions and the final-exam question-reduction rule.
+  Keep the deadline and response count in the weekly deck.
 
 Use three main sections: Informational Slides, Course Content, and General Announcements.
 Title, agenda, a dated Next Week lookahead, weather, and icebreaker precede them. The shared course-information group starts

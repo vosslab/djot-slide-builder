@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Regenerate LECT12B schematic chromosomes with the shared v2 renderer.
+"""Regenerate LECT12B schematic chromosomes with the shared topology renderer.
 
 Run with source source_me.sh && python3 genetics/LECT12/djot/make_polyploidy_chromosomes.py.
 Source cell outlines, connectors and labels are fixed local composition data.
-Counts and reveal states follow the source, including illustrative body counts
-that differ from adjacent native ploidy notation; no extra bodies are inferred.
+Counts and reveal states follow the source-correct ploidy notation.
 """
 
 from pathlib import Path
+import re
 import subprocess
 
-from svg_tools.chromosomes import Centromere, Chromosome, Segment, chromosome_part, chromosome_path_part
 import lxml.etree
 import svg_tools._xml
+import svg_tools.chromosome_topology as topology
+import svg_tools.chromosomes
 import svg_tools.drawing
 
 NS = "{http://www.w3.org/2000/svg}"
@@ -23,20 +24,44 @@ REPO_ROOT = Path(subprocess.check_output(
 BASE = REPO_ROOT / 'genetics/LECT12/djot'
 
 
-def chromosome(spec: dict) -> str:
-	name, color = spec['name'] + '-v2', spec['color']
+def render_chromosome(spec: dict) -> str:
+	"""Render one source-defined chromosome with traceable material and copy identity."""
+	name, color = spec['name'] + '-v3', spec['color']
+	model = spec.get('model')
+	length = spec.get('length', (model.first if isinstance(model, topology.SisterPair) else model).length if model else 1)
+	type_match = re.search(r'type-(\d+)', spec['name'])
+	source_id = f'chrysanthemum-type-{type_match.group(1)}' if type_match else name
+	model = model or topology.chromosome(source_id, length=length, centromere=spec.get('fraction'))
+	if 'model' not in spec and source_id != name:
+		model = topology.copy(model, name)
+	palette = {(source_id, 'body'): color}
+	material = model.first if isinstance(model, topology.SisterPair) else model
+	display_scale = spec.get('display_scale', length / material.length)
+	palette.update({(span.source.id, 'body'): color for chromatid in
+		((model.first, model.second) if isinstance(model, topology.SisterPair) else (model,))
+		for span in chromatid.spans})
 	if 'curve' in spec:
-		part = chromosome_path_part(name, Chromosome((Segment('', color),)),
-			spec['curve'], thickness=spec['thickness'], labels=False)
+		part = svg_tools.chromosomes.render_path(name, model, spec['curve'],
+			width=spec['thickness'], palette=palette, texture=False)
+	elif spec.get('sisters', False):
+		width = spec['thickness'] / 2.2
+		pair = model if isinstance(model, topology.SisterPair) else topology.replicate(model)
+		start, end = _endpoints(length, width, spec.get('orientation', 'vertical'))
+		part = svg_tools.chromosomes.render_sisters(name, pair, start=start, end=end,
+			width=width, scale=display_scale, palette=palette, texture=False)
 	else:
-		fraction = spec.get('fraction', .5)
-		model = Chromosome((Segment('', color, fraction), Segment('', color, 1-fraction)),
-			centromeres=(Centromere(1),))
-		thickness = spec['thickness'] / (2.2 if spec.get('sisters', False) else 1)
-		part = chromosome_part(name, model, length=spec['length'], thickness=thickness,
-			orientation=spec.get('orientation', 'vertical'), texture=False,
-			sisters=spec.get('sisters', False), labels=False)
-	return '<g data-chromosome="' + name + '" data-sisters="' + str(spec.get('sisters', False)).lower() + '" transform="' + spec.get('transform', '') + '">' + part.fragment + '</g>'
+		start, end = _endpoints(length, spec['thickness'], spec.get('orientation', 'vertical'))
+		part = svg_tools.chromosomes.render(name, model, points=(start, end),
+			width=spec['thickness'], scale=display_scale, palette=palette, texture=False)
+	return ('<g data-chromosome="' + name + '" data-sisters="' +
+		str(spec.get('sisters', False)).lower() + '" transform="' +
+		spec.get('transform', '') + '">' + part.fragment + '</g>')
+
+
+def _endpoints(length: float, thickness: float, orientation: str) -> tuple[tuple[float, float], tuple[float, float]]:
+	if orientation == 'horizontal':
+		return (0, thickness/2), (length, thickness/2)
+	return (thickness/2, 0), (thickness/2, length)
 
 
 FIGURES = [
@@ -668,10 +693,12 @@ def main(*, exclude: tuple[str, ...] = ()) -> None:
 		if relative in exclude:
 			continue
 		root = svg_tools._xml.parse(template)
+		models = _figure_models(relative)
 		for element in root.iter():
 			if "data-recipe-slot" in element.attrib:
 				index = int(element.attrib.pop("data-recipe-slot"))
-				element.append(svg_tools._xml.parse(chromosome(specs[index])))
+				spec = specs[index] if models is None else {**specs[index], 'model': models[index]}
+				element.append(svg_tools._xml.parse(render_chromosome(spec)))
 		svg_tools.drawing.remove_canvas_background(root)
 		data = lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding="ascii", xml_declaration=True)
 		(BASE / relative).write_bytes(data)
@@ -700,10 +727,11 @@ INK = '#344651'
 
 def body(name: str, x: float, y: float, length: float, color: str, *,
 	sisters: bool = False, angle: float = 0, horizontal: bool = False,
-	fraction: float = .5) -> str:
+	fraction: float = .5, model: topology.Chromatid | topology.SisterPair | None = None) -> str:
 	thickness = length*.36 if sisters else length*.14
-	return chromosome(dict(name=name, color=color, length=length, thickness=thickness,
+	return render_chromosome(dict(name=name, color=color, length=length, thickness=thickness,
 		fraction=fraction, sisters=sisters, orientation='horizontal' if horizontal else 'vertical',
+		model=model,
 		transform=f'translate({x} {y}) rotate({angle}) translate({-length/2 if horizontal else -thickness/2} {-thickness/2 if horizontal else -length/2})'))
 
 
@@ -729,54 +757,192 @@ def scene(relative: str, width: float, height: float, title: str, description: s
 
 
 def three_types(name: str, x: float, y: float, scale: float = 1, copies: int = 1,
-	sisters: bool = False) -> str:
+	sisters: bool = False, models: tuple | None = None) -> str:
 	result = ''
 	if copies == 2:
 		placements = [(-32,-60,94,65),(-40,-13,94,65),(57,-20,66,-40),(47,23,66,-40),(-36,75,42,-45),(5,70,42,-45)]
-		return ''.join(body(f'{name}-{kind}',x+dx*scale,y+dy*scale,length*scale,BLUE,sisters=sisters,angle=angle) for kind,(dx,dy,length,angle) in enumerate(placements))
+		return ''.join(body(f'{name}-{kind}',x+dx*scale,y+dy*scale,length*scale,BLUE,sisters=sisters,angle=angle,
+			model=models[kind] if models else None) for kind,(dx,dy,length,angle) in enumerate(placements))
 	for copy in range(copies):
 		for kind, (dx,dy,length,angle) in enumerate([(-28,-35,94,48),(48,0,66,-40),(-25,58,42,-45)]):
-			result += body(f'{name}-{copy}-{kind}',x+(dx+copy*38)*scale,y+(dy+copy*13)*scale,length*scale,BLUE,sisters=sisters,angle=angle)
+			index = copy * 3 + kind
+			result += body(f'{name}-{copy}-{kind}',x+(dx+copy*38)*scale,y+(dy+copy*13)*scale,length*scale,BLUE,sisters=sisters,angle=angle,model=models[index] if models else None)
 	return result
 
 
+def chromosome_group(name: str, x: float, y: float, models: tuple, *, color: str,
+	sisters: bool, scale: float = 1) -> str:
+	"""Draw a compact, counted complement of three distinguishable chromosome types."""
+	rows = 2 if len(models) <= 6 else 4
+	spacing_x, spacing_y = 54, 62 if rows == 2 else 42
+	positions = tuple(((column - 1) * spacing_x, (row - (rows - 1) / 2) * spacing_y)
+		for row in range(rows) for column in range(3))
+	lengths = (72, 53, 36)
+	if len(models) > len(positions):
+		raise ValueError(f'{name} cannot display {len(models)} chromosomes')
+	return ''.join(body(f'{name}-{index + 1}', x + dx*scale, y + dy*scale,
+		lengths[index % len(lengths)]*scale, color, sisters=sisters, model=model,
+		angle=(-28, 12, 36)[index % 3])
+		for index, ((dx, dy), model) in enumerate(zip(positions, models)))
+
+
+def hybrid_grid(name: str, x: float, y: float, models: tuple, colors: tuple[str, ...], *,
+	sisters: bool, scale: float, columns: int) -> str:
+	"""Draw a countable hybrid complement with source-ordered horizontal rods."""
+	if len(models) != len(colors):
+		raise ValueError('each hybrid model needs a source-genome color')
+	rows = (len(models) + columns - 1) // columns
+	spacing_x = {1: 0, 2: 60, 3: 42}[columns]
+	spacing_y = 25 if rows >= 4 else 42 if rows > 1 else 0
+	placements = tuple(((column - (columns - 1) / 2) * spacing_x,
+		(row - (rows - 1) / 2) * spacing_y)
+		for row in range(rows) for column in range(columns))
+	return ''.join(body(f'{name}-{index + 1}', x + dx, y + dy,
+		(model.first if isinstance(model, topology.SisterPair) else model).length * scale,
+		color, sisters=sisters, horizontal=True, angle=0, model=model)
+		for index, ((dx, dy), model, color) in enumerate(zip(placements, models, colors)))
+
+
+def autopolyploid_grid(name: str, x: float, y: float, models: tuple, *, sisters: bool,
+	scale: float, columns: int) -> str:
+	"""Center a C42 complement as separated horizontal rods inside its cell."""
+	rows = (len(models) + columns - 1) // columns
+	spacing_x = 76 if columns == 2 else 56
+	spacing_y = 48 if rows <= 3 else 35
+	lengths = (72, 53, 36)
+	return ''.join(body(
+		f'{name}-{index + 1}',
+		x + (column - (columns - 1) / 2) * spacing_x,
+		y + (row - (rows - 1) / 2) * spacing_y,
+		lengths[index % 3] * scale, BLUE, sisters=sisters, horizontal=True,
+		angle=0, model=model)
+		for index, model in enumerate(models)
+		for row, column in (divmod(index, columns),))
+
+
+def _c41_models() -> tuple:
+	"""Return the exact C41 models in source-layout slot order."""
+	c41_types = tuple(topology.chromosome(f'c41-type-{index}', length=length)
+		for index, length in enumerate((61, 76, 43), 1))
+	c41_parent = tuple(model for pair in ((model, topology.homolog(model, f'{model.id}-homolog'))
+		for model in c41_types) for model in pair)
+	c41_replicated = tuple(chromatid for model in c41_parent
+		for pair in (topology.replicate(model),) for chromatid in (pair.first, pair.second))
+	c41_gamete_a, c41_gamete_b = c41_replicated[::2], c41_replicated[1::2]
+	c41_zygote = c41_gamete_a + c41_gamete_b
+	if (len(c41_parent), len(c41_gamete_a), len(c41_gamete_b), len(c41_zygote)) != (6, 6, 6, 12):
+		raise ValueError('C41 must show parent/gamete/zygote counts of 6/6/6/12')
+	topology.validate_conservation(c41_replicated, c41_zygote)
+	# The native layout intentionally orders its upper gamete by type 2 then type 1.
+	upper = c41_gamete_a[2:4] + c41_gamete_a[0:2] + c41_gamete_a[4:6]
+	lower = c41_gamete_b[0:2] + c41_gamete_b[2:4] + c41_gamete_b[4:6]
+	zygote = upper[:2] + lower[2:4] + upper[2:4] + lower[:2] + upper[4:] + lower[4:]
+	return c41_parent + upper + lower + zygote
+
+def _c43_models() -> tuple:
+	"""Return C43 source and product models while preserving A/B identity."""
+	a_source = tuple(topology.chromosome(f'c43-a-{kind}', length=length, centromere=.5)
+		for kind, length in (('long', 112), ('short', 72)))
+	b_source = tuple(topology.chromosome(f'c43-b-{kind}', length=length, centromere=.5)
+		for kind, length in (('long', 112), ('short', 72)))
+	a_diploid = tuple(model for pair in ((model, topology.homolog(model, f'{model.id}-homolog'))
+		for model in a_source) for model in pair)
+	b_diploid = tuple(model for pair in ((model, topology.homolog(model, f'{model.id}-homolog'))
+		for model in b_source) for model in pair)
+	a_pairs = tuple(topology.replicate(model) for model in a_diploid)
+	b_pairs = tuple(topology.replicate(model) for model in b_diploid)
+	a_product = tuple(pair.first for pair in a_pairs) + tuple(pair.second for pair in a_pairs)
+	b_product = tuple(pair.first for pair in b_pairs) + tuple(pair.second for pair in b_pairs)
+	if (len(a_diploid), len(b_diploid), len(a_product), len(b_product)) != (4, 4, 8, 8):
+		raise ValueError('C43 must retain two complete, distinguishable diploid genomes')
+	topology.validate_conservation(
+		tuple(chromatid for pair in a_pairs + b_pairs for chromatid in (pair.first, pair.second)),
+		a_product + b_product)
+	return a_diploid + a_diploid + b_diploid + a_product + a_diploid + b_diploid
+
+
+def _figure_models(relative: str) -> tuple[topology.Chromatid, ...] | None:
+	"""Supply conserved topology objects to the C41/C43 source-layout slots."""
+	if relative == 'assets/lect12b-polyploidy/unreduced_gamete_tetraploidy.drawn.svg':
+		return _c41_models()
+	if relative == 'assets/lect12b-polyploidy/auto_allopolyploid_comparison.drawn.svg':
+		return _c43_models()
+	return None
+
+
+def _diploid_models(prefix: str, lengths: tuple[int, ...]) -> tuple:
+	types = tuple(topology.chromosome(f'{prefix}-{index}', length=length, centromere=.5)
+		for index, length in enumerate(lengths, 1))
+	return types + tuple(topology.homolog(model, f'{model.id}-homolog') for model in types)
+
+
+def _autopolyploid_stages() -> tuple:
+	"""Build C42 source, replicated, meiotic, and zygote states once."""
+	parent = _diploid_models('autopoly-type', (72, 53, 36))
+	doubled = parent + tuple(topology.copy(model, f'{model.id}-doubled') for model in parent)
+	gamete_a, gamete_b = parent, doubled[6:]
+	zygote = gamete_a + gamete_b
+	if tuple(map(len, (parent, doubled, gamete_a, gamete_b, zygote))) != (6, 12, 6, 6, 12):
+		raise ValueError('C42 must show 6/12/6/6/12 chromosomes')
+	topology.validate_conservation(doubled, zygote)
+	return (tuple(map(topology.replicate, parent)), tuple(map(topology.replicate, doubled)),
+		gamete_a, gamete_b, zygote)
+
+
+def _hybridization_stages() -> tuple:
+	"""Build the A/B parents, gametes, hybrid, and doubled hybrid from one lineage."""
+	a_parent = _diploid_models('hybrid-a', (72, 53, 36))
+	b_parent = _diploid_models('hybrid-b', (72, 45))
+	a_gamete, b_gamete = a_parent[:3], b_parent[:2]
+	hybrid = a_gamete + b_gamete
+	doubled = hybrid + tuple(topology.copy(model, f'{model.id}-doubled') for model in hybrid)
+	if tuple(map(len, (a_parent, b_parent, a_gamete, b_gamete, hybrid, doubled))) != (6, 4, 3, 2, 5, 10):
+		raise ValueError('hybridization must show 6/4, 3/2, 5, and 10 chromosomes')
+	return (tuple(map(topology.replicate, a_parent)), tuple(map(topology.replicate, b_parent)),
+		a_gamete, b_gamete, hybrid, tuple(map(topology.replicate, doubled)))
+
+
 def hybrid_scene(stage: int) -> None:
+	a_parent, b_parent, a_gamete, b_gamete, hybrid, doubled = _hybridization_stages()
 	content = label(120,65,'Species A',34)+label(120,105,'2<tspan font-style="italic">n</tspan> = 6',34)+label(745,65,'Species B',34)+label(745,105,'2<tspan font-style="italic">n</tspan> = 4',34)
 	content += label(140,338,'Normal gamete',32)+label(140,377,'<tspan font-style="italic">n</tspan> = 3',32)+label(730,338,'Normal gamete',32)+label(730,377,'<tspan font-style="italic">n</tspan> = 2',32)
-	content += cell('species-a',295,88,80,80,three_types('a',295,88,.75,sisters=True))
-	b = body('b-long',550,75,78,GREEN,sisters=True,angle=25)+body('b-short',595,108,46,GREEN,sisters=True,angle=48)
+	content += cell('species-a',295,88,80,80,hybrid_grid('a-parent',295,88,a_parent,(BLUE,) * 6,sisters=True,scale=.48,columns=2))
+	b = hybrid_grid('b-parent',570,88,b_parent,(GREEN,) * 4,sisters=True,scale=.48,columns=2)
 	content += cell('species-b',570,88,80,80,b)
 	content += arrow('M298 170 Q305 240 329 296')+arrow('M563 170 Q560 245 539 296')
-	content += cell('a-gamete',346,352,51,51,three_types('a-gamete',346,352,.51))
-	content += cell('b-gamete',512,352,51,51,body('bg-long',497,341,58,GREEN,angle=22)+body('bg-short',530,369,37,GREEN,angle=45))
+	content += cell('a-gamete',346,352,51,51,hybrid_grid('a-gamete',346,352,a_gamete,(BLUE,) * 3,sisters=False,scale=.42,columns=1))
+	content += cell('b-gamete',512,352,51,51,hybrid_grid('b-gamete',512,352,b_gamete,(GREEN,) * 2,sisters=False,scale=.48,columns=1))
 	if stage >= 23:
 		content += label(686,590,'Sterile hybrid with',32)+label(686,630,'5 chromosomes',32)
 		content += arrow('M363 402 L411 522')+arrow('M498 403 L450 522')
-		chrom = three_types('hybrid',430,606,.66)+body('hybrid-b-long',401,576,65,GREEN,angle=35)+body('hybrid-b-short',463,568,45,GREEN,angle=-12)
+		chrom = hybrid_grid('sterile-hybrid',430,606,hybrid,(BLUE, BLUE, BLUE, GREEN, GREEN),sisters=False,scale=.55,columns=3)
 		content += cell('sterile-hybrid',430,606,80,80,chrom)
 	if stage >= 24:
 		content += label(690,744,'Mitotic or meiotic error',30)+label(690,780,'doubles the chromosome',30)+label(690,816,'number.',30)
 		content += label(690,913,'New species:',30)+label(690,949,'viable, fertile hybrid',30)+label(690,985,'(allopolyploid)',30)+label(690,1021,'2<tspan font-style="italic">n</tspan> = 10',30)
 		content += arrow('M430 689 L430 872')
-		chrom = body('doubled-a-long',392,921,75,BLUE,sisters=True,angle=45)+body('doubled-a-medium',424,947,54,BLUE,sisters=True,angle=-12)+body('doubled-a-short',389,993,35,BLUE,sisters=True,angle=-35)+body('doubled-b-long',465,980,78,GREEN,sisters=True,angle=50)+body('doubled-b-short',473,917,48,GREEN,sisters=True,angle=-28)
+		display_doubled = tuple(item for pair in zip(doubled[:5], doubled[5:]) for item in pair)
+		chrom = hybrid_grid('doubled-hybrid',430,958,display_doubled,
+			(BLUE,) * 6 + (GREEN,) * 4,sisters=True,scale=.42,columns=2)
 		content += cell('fertile-hybrid',430,958,80,80,chrom)
 	scene(f'hybridization_{stage}.drawn.svg',915,1056,'Hybridization between species',
-		'Source reveal preserved. Species A: three replicated purple bodies; species B: two replicated green bodies. Their gametes contain three and two single bodies.' + (' The sterile hybrid contains five single bodies.' if stage>=23 else '') + (' The final source cell contains five replicated bodies; adjacent native source label is 2n = 10. This schematic preserves that preexisting discrepancy.' if stage>=24 else ''),content)
+		'Source reveal preserved. Species A contains six replicated purple chromosomes and species B contains four replicated green chromosomes. Their gametes contain three and two single chromosomes.' + (' The sterile hybrid contains five single chromosomes.' if stage>=23 else '') + (' The final allopolyploid contains ten replicated chromosomes.' if stage>=24 else ''),content)
 
 
 def autopolyploid_division() -> None:
+	parent, doubled, gamete_a, gamete_b, zygote = _autopolyploid_stages()
 	content = label(320,70,'Cell division error',29)+label(138,319,'2<tspan font-style="italic">n</tspan> = 6',32)+label(510,319,'Tetraploid cell',30)+label(510,356,'4<tspan font-style="italic">n</tspan>',32)
 	content += label(180,435,'Meiosis',36)+label(150,668,'2<tspan font-style="italic">n</tspan>',30)+label(150,889,'2<tspan font-style="italic">n</tspan>',30)
 	content += label(460,460,'Gametes produced',32)+label(460,500,'by tetraploids',32)+label(510,854,'New species',30)+label(510,890,'(4<tspan font-style="italic">n</tspan>)',30)+label(330,1015,'Autopolyploid speciation',32)
-	content += cell('parent',138,168,117,117,three_types('parent',138,168,sisters=True))
-	content += cell('doubled',510,168,117,117,three_types('doubled',485,168,.9,2,True))
+	content += cell('parent',138,168,117,117,autopolyploid_grid('parent',138,168,parent,sisters=True,scale=.65,columns=2))
+	content += cell('doubled',510,168,117,117,autopolyploid_grid('doubled',510,168,doubled,sisters=True,scale=.42,columns=3))
 	content += arrow('M260 168 L382 168')+arrow('M422 351 L211 503')
-	content += cell('gamete-a',150,566,75,75,three_types('gamete-a',150,566,.66,sisters=True))
-	content += cell('gamete-b',150,787,75,75,three_types('gamete-b',150,787,.66,sisters=True))
+	content += cell('gamete-a',150,566,75,75,autopolyploid_grid('gamete-a',150,566,gamete_a,sisters=False,scale=.55,columns=2))
+	content += cell('gamete-b',150,787,75,75,autopolyploid_grid('gamete-b',150,787,gamete_b,sisters=False,scale=.55,columns=2))
 	content += '<path d="M223 600 L280 669 L223 751" fill="none" stroke="#344651" stroke-width="3"/>'+arrow('M280 669 L383 669')
-	content += cell('zygote',510,679,117,117,three_types('zygote',485,679,.9,2,True))
+	content += cell('zygote',510,679,117,117,autopolyploid_grid('zygote',510,679,zygote,sisters=False,scale=.46,columns=3))
 	scene('autopolyploid_division.drawn.svg',659,1056,'Autopolyploid division error',
-		'Source schematic has three replicated purple bodies, then six, two gametes with three replicated bodies each, and a final cell with six replicated bodies. Native labels retain the source ploidy notation; visible source body counts are preserved without inference.',content)
+		'Six replicated chromosomes become twelve after the division error. The tetraploid produces two gametes with six chromosomes each, which unite in an unreplicated zygote with twelve.',content)
 
 
 def genome(name: str, x: float, y: float, color_long: str, color_short: str,

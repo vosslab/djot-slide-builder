@@ -58,9 +58,10 @@ Use `prompt` for an icebreaker supported by concrete examples or suggestions. Th
 editable paragraphs and lists. An optional H1 supplies the slide title. Both regions are visible
 by default. Put brief participation instructions before the example list.
 
-The layout supplies a large, bold dark red prompt (`#7B1E2B`) and dark gray supporting text
-(`#333333`) inside an ultra light course-color rounded card on the ordinary slide background.
-The optional title sits above the card. Write ordinary text in the slots to inherit these styles.
+The layout supplies a large, bold prompt and dark gray supporting text (`#333333`) in a rounded
+card. Genetics uses Red Dark `#D40000` on white with a blue outline. Other course themes use
+`#7B1E2B` on an ultra light course-color card. The optional title sits above the card.
+Write ordinary text in the slots to inherit these styles.
 
 ```djot
 === layout: prompt

@@ -8,67 +8,64 @@ See [LECT13_REVIEW.md](LECT13_REVIEW.md) for source roles, repairs, and limitati
 
 ## lect13a-2026_genetics_announcements
 
-Weekly announcement update: current-year Lecture 11A supplies shared course material;
-prior-year lect13A supplies useful week-specific cues. One-to-one annual mapping is inapplicable.
-The review records changed visibility and dated replacements. Complete current inventory:
+December 8 announcement inventory after the November 30 refresh. The lecture review records
+sources, visibility, and updates still dependent on the lecture date.
 
 | Djot | PDF | Hidden | Title or layout |
 | --- | --- | --- | --- |
 | 1 | 1 | no | Lecture 13A / Announcements / Dr. Neil Voss / December 8, 2026 |
-| 2 | 2 | no | Group Quiz 5 (if retained) |
-| 3 | 3 | no | Today's Agenda |
-| 4 | 4 | no | Next Week: Dec 15, 2026 |
-| 5 | - | yes | big-image |
-| 6 | 5 | no | Breakout Room Chat |
-| 7 | 6 | no | Informational Slides |
-| 8 | 7 | no | big-image |
-| 9 | 8 | no | big-image |
-| 10 | 9 | no | Discord Server |
-| 11 | 10 | no | Office Hours |
-| 12 | 11 | no | Ways to Contact Dr. Voss |
-| 13 | 12 | no | Message the Instructor Anonymously |
-| 14 | 13 | no | Course Content |
-| 15 | 14 | no | New, Free OER Textbook |
-| 16 | 15 | no | Syllabus Links |
-| 17 | 16 | no | PREVIEW Slides |
-| 18 | 17 | no | Grading and Assessment |
-| 19 | 18 | no | Assignments, Quizzes, and Exams |
-| 20 | 19 | no | Graded vs Total Percentage |
-| 21 | 20 | no | Exam/Quiz |
-| 22 | 21 | no | Exam and Quiz Schedule |
-| 23 | 22 | no | Don't Panic |
-| 24 | 23 | no | Illness Policy |
-| 25 | 24 | no | Exam |
-| 26 | 25 | no | Final Exam: December 15 |
-| 27 | 26 | no | In-Person Exam Rules |
-| 28 | 27 | no | What to Bring to the Exam |
-| 29 | 28 | no | Reviewing Old Quiz Questions |
-| 30 | 29 | no | Assignments Before the Final Exam |
-| 31 | 30 | no | Quiz |
-| 32 | 31 | no | Quiz System Information |
-| 33 | 32 | no | Missing Group Quizzes |
-| 34 | 33 | no | Low Quiz Grades |
-| 35 | 34 | no | Weekly Assignments |
-| 36 | - | yes | Student Profile |
-| 37 | - | yes | Discord Server |
-| 38 | - | yes | Homework Due Dates (Part 1) |
-| 39 | 35 | no | Homework Due Dates (Part 2) |
-| 40 | 36 | no | General Announcements |
-| 41 | - | yes | Spring Registration |
-| 42 | - | yes | Spring 2027 Registration |
-| 43 | - | yes | Dr. Voss Upcoming Courses |
-| 44 | - | yes | Biochemistry Lecture |
-| 45 | - | yes | Biochemistry Lab |
-| 46 | - | yes | Cellular and Molecular Biology |
-| 47 | - | yes | Biology and Ethics in Film |
-| 48 | - | yes | Course Evaluations |
-| 49 | - | yes | Course Evaluations |
-| 50 | - | yes | Course Evaluations |
-| 51 | - | yes | Final Exam Extra Time |
-| 52 | - | yes | Final Exam Extra Time |
-| 53 | - | yes | Schaumburg Natural Science Club |
-| 54 | - | yes | Schaumburg Natural Science Club |
-| 55 | 37 | no | THE END |
+| 2 | 2 | no | Today's Agenda |
+| 3 | 3 | no | Icebreaker |
+| 4 | 4 | no | Next Week: December 15, 2026 |
+| 5 | 5 | no | Informational Slides |
+| 6 | 6 | no | YouTube channel |
+| 7 | 7 | no | Stump the Vibe Coder #40 |
+| 8 | 8 | no | Discord Server |
+| 9 | 9 | no | Office Hours |
+| 10 | 10 | no | Ways to Contact Dr. Voss |
+| 11 | 11 | no | Message the Instructor Anonymously |
+| 12 | 12 | no | Course Content |
+| 13 | 13 | no | New, Free OER Textbook |
+| 14 | 14 | no | Syllabus Links |
+| 15 | 15 | no | PREVIEW Slides |
+| 16 | 16 | no | Grading and Assessment |
+| 17 | 17 | no | Assignments, Quizzes, and Exams |
+| 18 | 18 | no | Graded vs Total Percentage |
+| 19 | 19 | no | Exam/Quiz |
+| 20 | 20 | no | Exam and Quiz Schedule |
+| 21 | 21 | no | Don't Panic |
+| 22 | 22 | no | Illness Policy |
+| 23 | 23 | no | Exam |
+| 24 | 24 | no | Final Exam: December 15 |
+| 25 | 25 | no | In-Person Exam Rules |
+| 26 | 26 | no | What to Bring to the Exam |
+| 27 | 27 | no | Reviewing Old Quiz Questions |
+| 28 | 28 | no | Assignments Before the Final Exam |
+| 29 | 29 | no | Quiz |
+| 30 | 30 | no | Quiz System Information |
+| 31 | 31 | no | Optional Group Quizzes |
+| 32 | 32 | no | Low Quiz Grades |
+| 33 | 33 | no | Weekly Assignments |
+| 34 | - | yes | Student Profile |
+| 35 | - | yes | Discord Signup |
+| 36 | - | yes | Homework Due Dates (Part 1) |
+| 37 | 34 | no | Homework Due Dates (Part 2) |
+| 38 | 35 | no | General Announcements |
+| 39 | - | yes | Spring Registration |
+| 40 | - | yes | Spring 2027 Registration |
+| 41 | - | yes | Dr. Voss Upcoming Courses |
+| 42 | - | yes | Biochemistry Lecture |
+| 43 | - | yes | Biochemistry Lab |
+| 44 | - | yes | Cellular and Molecular Biology |
+| 45 | - | yes | Biology and Ethics in Film |
+| 46 | 36 | no | Course Evaluations |
+| 47 | 37 | no | Course Evaluations |
+| 48 | 38 | no | Course Evaluations |
+| 49 | 39 | no | Final Exam Question Reduction |
+| 50 | 40 | no | Course Evaluation Response Rate |
+| 51 | - | yes | Schaumburg Natural Science Club |
+| 52 | - | yes | Schaumburg Natural Science Club |
+| 53 | 41 | no | THE END |
 
 ## lect13b-chromo_alter_3-inversion
 

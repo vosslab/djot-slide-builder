@@ -8,8 +8,9 @@ For slide layout, emphasis, and reveal timing, see
 
 ## Announcement emphasis
 
-Use Red Dark for assessment reminders, the icebreaker, policy emphasis, contact labels, and
-Biochemistry Lab promotions in Genetics 11A and equivalent emphasis in Biostatistics 12A.
+Use Red Dark `#D40000` for red emphasis in Genetics announcements, including current and next-class
+assessment reminders, the icebreaker, policy emphasis, contact labels, and Biochemistry Lab
+promotions. Use Red Dark for equivalent emphasis in Biostatistics 12A.
 Use the shared contact and registration fragments for these slides across courses.
 Preserve the icebreaker's typeface and size.
 

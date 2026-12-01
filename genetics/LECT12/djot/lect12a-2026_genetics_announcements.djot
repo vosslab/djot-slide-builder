@@ -16,7 +16,7 @@ color-theme: genetics
 
 @body
 
-- Group Quiz 4 (optional)
+- Quiz 4
 - Icebreaker and Announcements
 - [*Chapter 9: Chromosomal Disorders, Part 2*]{color=#24578F}
   - Polyploidy
@@ -63,8 +63,7 @@ State your name, major, and post-grad plans.
 - [*Topics*]{color=#24578F}
   - Population Genetics: allele frequencies, Hardy-Weinberg, and inbreeding
 - [*Quiz*]{color=#D40000}
-  - Quiz 5 individual attempt due before class
-  - Optional group attempt in person during class
+  - Quiz 5 in class
 - *Homework*
   - Assignments 11 and 12 due
 
@@ -74,7 +73,7 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
 === include: repo:evergreen/youtube_channel.djot
 
-=== include: repo:shared/stump_the_vibe_coder/Iyz6WX2r8Rg.djot
+=== include: repo:shared/stump_the_vibe_coder/vZEFFYfcQMs.djot
 
 === include: repo:genetics/evergreen/course_information.djot
 
@@ -93,7 +92,7 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 - [Midterm: Oct 13]{color=#AAAAAA}
 - [Quiz 3: Nov 03]{color=#AAAAAA}
 - [Quiz 4: Dec 01]{color=#D40000}
-- [Quiz 5: Dec 08]{color=#990000}
+- [Quiz 5: Dec 08]{color=#D40000}
 - [Final exam: Dec 15]{color=#000000}
 
 === include: repo:genetics/evergreen/assessment_policies.djot
@@ -179,8 +178,8 @@ hidden: true
 | [Week 08]{color=#686868} | [Nov 03]{color=#686868} |
 | [Week 09]{color=#686868} | [Nov 17]{color=#686868} |
 | [Week 10]{color=#686868} | [Nov 17]{color=#686868} |
-| [Week 11]{color=#990000} | [Dec 08]{color=#990000} |
-| [Week 12]{color=#990000} | [Dec 08]{color=#990000} |
+| [Week 11]{color=#D40000} | [Dec 08]{color=#D40000} |
+| [Week 12]{color=#D40000} | [Dec 08]{color=#D40000} |
 | [Week 13]{color=#000000} | [Dec 15]{color=#000000} |
 
 @right
@@ -195,17 +194,7 @@ hidden: true
 === include: repo:evergreen/spring_registration.djot
 hidden: false
 
-=== include: repo:evergreen/course_evaluations.djot
-
-=== layout: one-panel
-
-# Final Exam Question Reduction
-
-@body
-
-- Each completed course evaluation removes one question from the final exam for everyone.
-- If all 11 students respond, the exam drops from 100 questions to 89.
-- I can see only the overall completion percentage.
+=== include: repo:genetics/evergreen/course_evaluations.djot
 
 === layout: one-panel
 
@@ -214,49 +203,13 @@ hidden: false
 @body
 
 - Evaluations close Sunday, December 13.
-- BIOL 351/451 (24A)\: 0 of 11 students responded (0%).
-- No final-exam questions removed yet.
+- BIOL 351/451 (24A)\: 0 of 11 students responded (0%). No questions removed yet.
+- If all 11 students respond, the final drops to 89 questions.
+- I can see only the overall response rate.
 
 @citation
 
 Course evaluation dashboard, November 30, 2026.
-
-=== layout: one-panel
-
-# Final Exam With 0-5 Responses
-
-@body
-
-{table-style=working table-group=lect12-evaluation-questions}
-| Responses | Response rate | Questions removed | Questions on final |
-| --- | --- | --- | --- |
-| 0 | 0% | 0 | 100 |
-| 1 | 9% | 1 | 99 |
-| 2 | 18% | 2 | 98 |
-| 3 | 27% | 3 | 97 |
-| 4 | 36% | 4 | 96 |
-| 5 | 45% | 5 | 95 |
-
-@speaker-notes
-
-Apply the Spring 2026 BCHM 355 rule from Lecture 12A, page 39. Subtract one question
-from the entire exam for each completed course evaluation. Response rates are rounded for display.
-
-=== layout: one-panel
-
-# Final Exam With 6-11 Responses
-
-@body
-
-{table-style=working table-group=lect12-evaluation-questions}
-| Responses | Response rate | Questions removed | Questions on final |
-| --- | --- | --- | --- |
-| 6 | 55% | 6 | 94 |
-| 7 | 64% | 7 | 93 |
-| 8 | 73% | 8 | 92 |
-| 9 | 82% | 9 | 91 |
-| 10 | 91% | 10 | 90 |
-| *11* | *100%* | *11* | *89* |
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

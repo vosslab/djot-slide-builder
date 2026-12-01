@@ -45,8 +45,8 @@ evidence of classroom use; resolve uncertain use conservatively with the placeho
 Record the chosen prompt and the semester sources checked in the lecture review.
 Use **Icebreaker** as the title for face-to-face classes, including Genetics.
 Use `layout: prompt` with `@prompt` for the main question and `@examples` for participation cues,
-concrete examples, and suggestions. The layout supplies a dark red question and dark gray supporting
-text inside an ultra light course-color rounded card; write plain text in both slots.
+concrete examples, and suggestions. Write plain text in both slots to inherit the course theme's
+icebreaker colors and typography.
 Present examples as sample responses, and use
 instructor answers when supplied. The catalog's body fragments contain both required slots.
 See [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md#open-prompts-and-icebreakers) for the format.
@@ -66,6 +66,7 @@ Put mechanisms, comparisons, and worked details on the teaching slides.
 - Group content topics and their activities under the appropriate chapter or unit.
   Keep chapter labels as parent bullets and brief topic labels as nested bullets.
 - Include the day's group activity, quiz, vote, or movie selection when scheduled.
+  Name the quiz on the agenda and keep attempt instructions on the quiz-format slide.
 - Keep homework deadlines on their dedicated slides, off the agenda. Retain a quiz-status
   reminder when the quiz has moved from the previous schedule.
 - Follow the current content and teaching order when topics move between lectures. Use the course
@@ -123,8 +124,10 @@ and a visible clickable form URL.
 
 BIOL 480 Biotechnology has a classroom Zoom link in Fall 2026. Include the full group when
 class meets on Zoom. In-person Fall 2026 Genetics uses the shared instructor-contact group
-for office hours and omits classroom Zoom and recording slides. Genetics group quizzes take
-place in person, and assignments are on Blackboard. Keep Zoom details for guest events as needed.
+for office hours and omits classroom Zoom and recording slides. Genetics students take both quiz
+attempts in class, individual first and then optional group. The pre-class individual attempt
+applies to remote Zoom courses. Genetics assignments are on Blackboard. Keep Zoom details for
+guest events as needed.
 
 For Zoom breakout activities, title the selected icebreaker **Breakout Room Chat**.
 
@@ -173,6 +176,9 @@ the individual and optional group attempts. Keep points, examples, timing, and s
 with the course format. Fall 2026 Genetics uses 20-point full quizzes and Biostatistics uses
 10-point half quizzes.
 Check the course's current rules before reusing the guidance in a new semester.
+Use recovery instructions based on how many questions students viewed only for remote Zoom
+courses. For in-person Genetics, ask students to tell the instructor about an interruption
+during class.
 
 On the assessment schedule, keep one abbreviated `item: date` per line. Past assessments are
 light gray, assessments at the current meeting red, assessments at the next class meeting
@@ -250,8 +256,8 @@ the graduation notice's first-two-weeks window for these assignments.
   such as #38. Unless the instructor selects another eligible episode, use publication time,
   not episode-number order. Verify its thumbnail, title, video, and game/tool destination. Preview
   the selected shared references first; use `--write` to save the WebP and create a missing fragment.
-  If a newer episode has no identifiable featured project, use the latest regular episode with a
-  verified project destination and record the reason in the lecture review.
+  If the selected episode has multiple demos or no new project, use a curated shared fragment
+  with its watch link and any verified demo links from the episode description.
 - Reuse shared fragments: root `evergreen/` for reusable cross-course groups, `shared/` for dated
   cross-course StVC episodes and weather graphics, and the course's own `evergreen/` for
   course-specific material. Keep dated agendas and weather slide text in the weekly deck.

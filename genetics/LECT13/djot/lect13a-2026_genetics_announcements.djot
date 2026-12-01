@@ -10,27 +10,37 @@ color-theme: genetics
 
 ## December 8, 2026
 
-=== layout: section
-
-# Group Quiz 5 (if retained)
-
 === layout: one-panel
 
 # Today's Agenda
 
 @body
 
-- Group Quiz 5 (if retained)
+- Quiz 5
 - Icebreaker and Announcements
-- Chapter 9:
-  - Inversions
-  - Translocations
-  - Meiosis Translocations
+- [*Chapter 10: Evolution and Population Genetics*]{color=#24578F}
+  - Allele Frequencies
+  - Hardy-Weinberg
+  - Inbreeding
 - Closing Remarks
+
+=== layout: prompt
+
+# Icebreaker
+
+@prompt
+
+What is the best dish you can cook?
+
+@examples
+
+State your name, major, and post-grad plans.
+
+- Dr. Voss\: Lasagne, waffles, teriyaki chicken.
 
 === layout: one-panel
 
-# Next Week: Dec 15, 2026
+# Next Week: December 15, 2026
 
 @body
 
@@ -42,34 +52,9 @@ color-theme: genetics
 
 https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
-=== layout: big-image
-hidden: true
-
-@image
-
-![Five Day Outlook](repo:genetics/LECT12/djot/assets/weather_story/chicago_ee7a2c11f0bfa7348b09269e6a83b71108e71472ebf1ed4017cd9c726c230186.png)
-
-@caption
-
-Dry and mild conditions will persist through Tuesday&#46; Areawide chances for rainfall return on Wednesday before cooler temperatures arrive for the latter half of the week and lake effect showers develop and move into portions of northwestern Indiana and possibly northeastern Illinois&#46;
-
-@citation
-
-NWS Chicago, retrieved Nov 09, 2026: https://www.weather.gov/lot/weatherstory
-
-=== layout: one-panel
-
-# Icebreaker
-
-@body
-
-- State your name, major, and post-grad plans
-- [What is the best dish you can cook?]{color=red}
-  - Dr. Voss\: Lasagne, Waffles, Teriyaki Chicken
-
 === include: repo:evergreen/youtube_channel.djot
 
-=== include: repo:shared/stump_the_vibe_coder/syP64X9YvmY.djot
+=== include: repo:shared/stump_the_vibe_coder/vZEFFYfcQMs.djot
 
 === include: repo:genetics/evergreen/course_information.djot
 
@@ -88,8 +73,8 @@ NWS Chicago, retrieved Nov 09, 2026: https://www.weather.gov/lot/weatherstory
 - [Midterm: Oct 13]{color=#AAAAAA}
 - [Quiz 3: Nov 03]{color=#AAAAAA}
 - [Quiz 4: Dec 01]{color=#AAAAAA}
-- [Quiz 5: Dec 08]{color=red}
-- [Final exam: Dec 15]{color=#990000}
+- [Quiz 5: Dec 08]{color=#D40000}
+- [Final exam: Dec 15]{color=#D40000}
 
 === include: repo:genetics/evergreen/assessment_policies.djot
 
@@ -142,14 +127,15 @@ hidden: true
 
 @left
 
+{table-style=comparison table-group=lect13-homework-dates}
 | Assignment | Due date |
 | --- | --- |
-| [Week 01]{color=#AAAAAA} | [Sept 22]{color=#AAAAAA} |
-| [Week 02]{color=#AAAAAA} | [Sept 22]{color=#AAAAAA} |
-| [Week 03]{color=#AAAAAA} | [Sept 22]{color=#AAAAAA} |
-| [Week 04]{color=#AAAAAA} | [Oct 06]{color=#AAAAAA} |
-| [Week 05]{color=#AAAAAA} | [Oct 06]{color=#AAAAAA} |
-| [Week 06]{color=#AAAAAA} | [Oct 13]{color=#AAAAAA} |
+| [Week 01]{color=#686868} | [Sept 22]{color=#686868} |
+| [Week 02]{color=#686868} | [Sept 22]{color=#686868} |
+| [Week 03]{color=#686868} | [Sept 22]{color=#686868} |
+| [Week 04]{color=#686868} | [Oct 06]{color=#686868} |
+| [Week 05]{color=#686868} | [Oct 06]{color=#686868} |
+| [Week 06]{color=#686868} | [Oct 13]{color=#686868} |
 
 @right
 
@@ -164,15 +150,16 @@ hidden: true
 
 @left
 
+{table-style=comparison table-group=lect13-homework-dates}
 | Assignment | Due date |
 | --- | --- |
-| [Week 07]{color=#AAAAAA} | [Nov 03]{color=#AAAAAA} |
-| [Week 08]{color=#AAAAAA} | [Nov 03]{color=#AAAAAA} |
-| [Week 09]{color=#AAAAAA} | [Nov 17]{color=#AAAAAA} |
-| [Week 10]{color=#AAAAAA} | [Nov 17]{color=#AAAAAA} |
-| [Week 11]{color=red} | [Dec 08]{color=red} |
-| [Week 12]{color=red} | [Dec 08]{color=red} |
-| [Week 13]{color=#990000} | [Dec 15]{color=#990000} |
+| [Week 07]{color=#686868} | [Nov 03]{color=#686868} |
+| [Week 08]{color=#686868} | [Nov 03]{color=#686868} |
+| [Week 09]{color=#686868} | [Nov 17]{color=#686868} |
+| [Week 10]{color=#686868} | [Nov 17]{color=#686868} |
+| [Week 11]{color=#D40000} | [Dec 08]{color=#D40000} |
+| [Week 12]{color=#D40000} | [Dec 08]{color=#D40000} |
+| [Week 13]{color=#D40000} | [Dec 15]{color=#D40000} |
 
 @right
 
@@ -187,7 +174,21 @@ hidden: true
 hidden: true
 
 === include: repo:genetics/evergreen/course_evaluations.djot
-hidden: true
+
+=== layout: one-panel
+
+# Course Evaluation Response Rate
+
+@body
+
+- Evaluations close Sunday, December 13.
+- As of November 30, 0 of 11 students had responded (0%).
+- If all 11 students respond, the final drops to 89 questions.
+- I can see only the overall response rate.
+
+@citation
+
+Course evaluation dashboard, November 30, 2026.
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

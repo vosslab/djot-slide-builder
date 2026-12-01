@@ -2,48 +2,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="650" viewBox="0 0 1800 650" role="img" aria-labelledby="title desc">
   <title id="title">Dosage compensation in worms, flies and mammals</title>
   <desc id="desc">Schematic comparison. Worms reduce expression from both X chromosomes, flies increase expression from the single male X, and mammals inactivate one female X. Dark and light purple indicate expression states; gray indicates Y. The condensed inactive mammalian X remains present.</desc>
-  <rect width="1800" height="650" fill="#ffffff" />
   <g id="worms" transform="translate(0 0)" font-family="Atkinson Hyperlegible Next" fill="#243b4b">
-    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2" />
+    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2"/>
     <text x="300" y="66" font-size="48" font-weight="600" text-anchor="middle">worms</text>
-    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="424" y="295" font-size="66" text-anchor="middle">=</text>
     <g id="worms-group-1">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(39.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-1" data-lect12c-input="39,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-1-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-1-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-1-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-1-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-1" data-lect12c-chromosome="true" data-lect12c-input="39,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-1-body-body-clip">
+              <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-1-body-body-clip)" data-layer="body">
+            <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-1-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-1/body">
+              <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-1-body-sheen" gradientUnits="userSpaceOnUse" x1="73.0" y1="110.0" x2="39.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 73.0000,110.0000 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-1-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 70.7333,110.0000 L 70.7333,430.0000 L 68.4667,430.0000 L 68.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 44.6667,110.0000 L 44.6667,430.0000 L 41.2667,430.0000 L 41.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 73.0000,110.0000 L 73.0000,119.0667 L 39.0000,119.0667 L 39.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,420.9333 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(87.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-2" data-lect12c-input="87,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-2-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-2-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-2-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-2-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-2" data-lect12c-chromosome="true" data-lect12c-input="87,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-2-body-body-clip">
+              <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-2-body-body-clip)" data-layer="body">
+            <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-2-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-2/body">
+              <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-2-body-sheen" gradientUnits="userSpaceOnUse" x1="121.0" y1="110.0" x2="87.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 121.0000,110.0000 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-2-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 118.7333,110.0000 L 118.7333,430.0000 L 116.4667,430.0000 L 116.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 92.6667,110.0000 L 92.6667,430.0000 L 89.2667,430.0000 L 89.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 121.0000,110.0000 L 121.0000,119.0667 L 87.0000,119.0667 L 87.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,420.9333 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -51,40 +74,64 @@
     </g>
     <g id="worms-group-2">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(274.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-3" data-lect12c-input="274,110,34,320,#bd86c9">
-          <g id="dosage_compensation_summary-drawn-chromosome-3-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-3-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-3-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-3-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-3" data-lect12c-chromosome="true" data-lect12c-input="274,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-3-body-body-clip">
+              <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-3-body-body-clip)" data-layer="body">
+            <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-3-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-3/body">
+              <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-3-body-sheen" gradientUnits="userSpaceOnUse" x1="308.0" y1="110.0" x2="274.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 308.0000,110.0000 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-3-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 305.7333,110.0000 L 305.7333,430.0000 L 303.4667,430.0000 L 303.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 279.6667,110.0000 L 279.6667,430.0000 L 276.2667,430.0000 L 276.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 308.0000,110.0000 L 308.0000,119.0667 L 274.0000,119.0667 L 274.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,420.9333 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(322.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-4" data-lect12c-input="322,110,34,320,#bd86c9">
-          <g id="dosage_compensation_summary-drawn-chromosome-4-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-4-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-4-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-4-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-4" data-lect12c-chromosome="true" data-lect12c-input="322,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-4-body-body-clip">
+              <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-4-body-body-clip)" data-layer="body">
+            <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-4-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-4/body">
+              <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-4-body-sheen" gradientUnits="userSpaceOnUse" x1="356.0" y1="110.0" x2="322.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 356.0000,110.0000 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-4-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 353.7333,110.0000 L 353.7333,430.0000 L 351.4667,430.0000 L 351.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 327.6667,110.0000 L 327.6667,430.0000 L 324.2667,430.0000 L 324.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 356.0000,110.0000 L 356.0000,119.0667 L 322.0000,119.0667 L 322.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,420.9333 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -92,21 +139,33 @@
     </g>
     <g id="worms-group-3">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(501.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-5" data-lect12c-input="501,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-5-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-5-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-5-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-5-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-5" data-lect12c-chromosome="true" data-lect12c-input="501,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-5-body-body-clip">
+              <path d="M 535.0000,116.8000 L 535.0000,423.2000 L 535.0000,423.2000 L 534.8693,424.5266 L 534.4824,425.8022 L 533.8540,426.9779 L 533.0083,428.0083 L 531.9779,428.8540 L 530.8022,429.4824 L 529.5266,429.8693 L 528.2000,430.0000 L 507.8000,430.0000 L 506.4734,429.8693 L 505.1978,429.4824 L 504.0221,428.8540 L 502.9917,428.0083 L 502.1460,426.9779 L 501.5176,425.8022 L 501.1307,424.5266 L 501.0000,423.2000 L 501.0000,116.8000 L 501.1307,115.4734 L 501.5176,114.1978 L 502.1460,113.0221 L 502.9917,111.9917 L 504.0221,111.1460 L 505.1978,110.5176 L 506.4734,110.1307 L 507.8000,110.0000 L 528.2000,110.0000 L 529.5266,110.1307 L 530.8022,110.5176 L 531.9779,111.1460 L 533.0083,111.9917 L 533.8540,113.0221 L 534.4824,114.1978 L 534.8693,115.4734 L 535.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-5-body-body-clip)" data-layer="body">
+            <path d="M 518.0,110.0 L 518.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-5-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-5/body">
+              <path d="M 518.0,110.0 L 518.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-5-body-sheen" gradientUnits="userSpaceOnUse" x1="535.0" y1="110.0" x2="501.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 535.0000,110.0000 L 535.0000,430.0000 L 501.0000,430.0000 L 501.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-5-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 532.7333,110.0000 L 532.7333,430.0000 L 530.4667,430.0000 L 530.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 506.6667,110.0000 L 506.6667,430.0000 L 503.2667,430.0000 L 503.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 535.0000,110.0000 L 535.0000,119.0667 L 501.0000,119.0667 L 501.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 535.0000,420.9333 L 535.0000,430.0000 L 501.0000,430.0000 L 501.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 535.0000,116.8000 L 535.0000,423.2000 L 535.0000,423.2000 L 534.8693,424.5266 L 534.4824,425.8022 L 533.8540,426.9779 L 533.0083,428.0083 L 531.9779,428.8540 L 530.8022,429.4824 L 529.5266,429.8693 L 528.2000,430.0000 L 507.8000,430.0000 L 506.4734,429.8693 L 505.1978,429.4824 L 504.0221,428.8540 L 502.9917,428.0083 L 502.1460,426.9779 L 501.5176,425.8022 L 501.1307,424.5266 L 501.0000,423.2000 L 501.0000,116.8000 L 501.1307,115.4734 L 501.5176,114.1978 L 502.1460,113.0221 L 502.9917,111.9917 L 504.0221,111.1460 L 505.1978,110.5176 L 506.4734,110.1307 L 507.8000,110.0000 L 528.2000,110.0000 L 529.5266,110.1307 L 530.8022,110.5176 L 531.9779,111.1460 L 533.0083,111.9917 L 533.8540,113.0221 L 534.4824,114.1978 L 534.8693,115.4734 L 535.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -116,46 +175,70 @@
     <text x="300" y="602" font-size="34" text-anchor="middle">by half</text>
   </g>
   <g id="flies" transform="translate(600 0)" font-family="Atkinson Hyperlegible Next" fill="#243b4b">
-    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2" />
+    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2"/>
     <text x="300" y="66" font-size="48" font-weight="600" text-anchor="middle">flies</text>
-    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="424" y="295" font-size="66" text-anchor="middle">=</text>
     <g id="flies-group-1">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(39.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-6" data-lect12c-input="39,110,34,320,#bd86c9">
-          <g id="dosage_compensation_summary-drawn-chromosome-6-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-6-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-6-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-6-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-6" data-lect12c-chromosome="true" data-lect12c-input="39,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-6-body-body-clip">
+              <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-6-body-body-clip)" data-layer="body">
+            <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-6-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-6/body">
+              <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-6-body-sheen" gradientUnits="userSpaceOnUse" x1="73.0" y1="110.0" x2="39.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 73.0000,110.0000 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-6-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 70.7333,110.0000 L 70.7333,430.0000 L 68.4667,430.0000 L 68.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 44.6667,110.0000 L 44.6667,430.0000 L 41.2667,430.0000 L 41.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 73.0000,110.0000 L 73.0000,119.0667 L 39.0000,119.0667 L 39.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,420.9333 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="Y">
-        <g data-lect12c-chromosome="true" transform="translate(87.0 262.0)" id="dosage_compensation_summary-drawn-chromosome-7" data-lect12c-input="87,262,34,168,#b6bcc1">
-          <g id="dosage_compensation_summary-drawn-chromosome-7-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-7-body-clip">
-                <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-7-body-clip)">
-              <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="13.44" y="0" width="154.56" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-7-body-region-0">
-                <rect x="13.44" y="0" width="141.12" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-7" data-lect12c-chromosome="true" data-lect12c-input="87,262,34,168,#b6bcc1">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-7-body-body-clip">
+              <path d="M 121.0000,268.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,268.8000 L 87.1307,267.4734 L 87.5176,266.1978 L 88.1460,265.0221 L 88.9917,263.9917 L 90.0221,263.1460 L 91.1978,262.5176 L 92.4734,262.1307 L 93.8000,262.0000 L 114.2000,262.0000 L 115.5266,262.1307 L 116.8022,262.5176 L 117.9779,263.1460 L 119.0083,263.9917 L 119.8540,265.0221 L 120.4824,266.1978 L 120.8693,267.4734 L 121.0000,268.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-7-body-body-clip)" data-layer="body">
+            <path d="M 104.0,262.0 L 104.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-7-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-7/body">
+              <path d="M 104.0,262.0 L 104.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-7-body-sheen" gradientUnits="userSpaceOnUse" x1="121.0" y1="262.0" x2="87.0" y2="262.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 121.0000,262.0000 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,262.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-7-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 118.7333,262.0000 L 118.7333,430.0000 L 116.4667,430.0000 L 116.4667,262.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 92.6667,262.0000 L 92.6667,430.0000 L 89.2667,430.0000 L 89.2667,262.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 121.0000,262.0000 L 121.0000,271.0667 L 87.0000,271.0667 L 87.0000,262.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,420.9333 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,268.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,268.8000 L 87.1307,267.4734 L 87.5176,266.1978 L 88.1460,265.0221 L 88.9917,263.9917 L 90.0221,263.1460 L 91.1978,262.5176 L 92.4734,262.1307 L 93.8000,262.0000 L 114.2000,262.0000 L 115.5266,262.1307 L 116.8022,262.5176 L 117.9779,263.1460 L 119.0083,263.9917 L 119.8540,265.0221 L 120.4824,266.1978 L 120.8693,267.4734 L 121.0000,268.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -163,40 +246,64 @@
     </g>
     <g id="flies-group-2">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(274.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-8" data-lect12c-input="274,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-8-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-8-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-8-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-8-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-8" data-lect12c-chromosome="true" data-lect12c-input="274,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-8-body-body-clip">
+              <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-8-body-body-clip)" data-layer="body">
+            <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-8-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-8/body">
+              <path d="M 291.0,110.0 L 291.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-8-body-sheen" gradientUnits="userSpaceOnUse" x1="308.0" y1="110.0" x2="274.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 308.0000,110.0000 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-8-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 305.7333,110.0000 L 305.7333,430.0000 L 303.4667,430.0000 L 303.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 279.6667,110.0000 L 279.6667,430.0000 L 276.2667,430.0000 L 276.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 308.0000,110.0000 L 308.0000,119.0667 L 274.0000,119.0667 L 274.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,420.9333 L 308.0000,430.0000 L 274.0000,430.0000 L 274.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 308.0000,116.8000 L 308.0000,423.2000 L 308.0000,423.2000 L 307.8693,424.5266 L 307.4824,425.8022 L 306.8540,426.9779 L 306.0083,428.0083 L 304.9779,428.8540 L 303.8022,429.4824 L 302.5266,429.8693 L 301.2000,430.0000 L 280.8000,430.0000 L 279.4734,429.8693 L 278.1978,429.4824 L 277.0221,428.8540 L 275.9917,428.0083 L 275.1460,426.9779 L 274.5176,425.8022 L 274.1307,424.5266 L 274.0000,423.2000 L 274.0000,116.8000 L 274.1307,115.4734 L 274.5176,114.1978 L 275.1460,113.0221 L 275.9917,111.9917 L 277.0221,111.1460 L 278.1978,110.5176 L 279.4734,110.1307 L 280.8000,110.0000 L 301.2000,110.0000 L 302.5266,110.1307 L 303.8022,110.5176 L 304.9779,111.1460 L 306.0083,111.9917 L 306.8540,113.0221 L 307.4824,114.1978 L 307.8693,115.4734 L 308.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="Y">
-        <g data-lect12c-chromosome="true" transform="translate(322.0 262.0)" id="dosage_compensation_summary-drawn-chromosome-9" data-lect12c-input="322,262,34,168,#b6bcc1">
-          <g id="dosage_compensation_summary-drawn-chromosome-9-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-9-body-clip">
-                <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-9-body-clip)">
-              <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="13.44" y="0" width="154.56" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-9-body-region-0">
-                <rect x="13.44" y="0" width="141.12" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-9" data-lect12c-chromosome="true" data-lect12c-input="322,262,34,168,#b6bcc1">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-9-body-body-clip">
+              <path d="M 356.0000,268.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,268.8000 L 322.1307,267.4734 L 322.5176,266.1978 L 323.1460,265.0221 L 323.9917,263.9917 L 325.0221,263.1460 L 326.1978,262.5176 L 327.4734,262.1307 L 328.8000,262.0000 L 349.2000,262.0000 L 350.5266,262.1307 L 351.8022,262.5176 L 352.9779,263.1460 L 354.0083,263.9917 L 354.8540,265.0221 L 355.4824,266.1978 L 355.8693,267.4734 L 356.0000,268.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-9-body-body-clip)" data-layer="body">
+            <path d="M 339.0,262.0 L 339.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-9-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-9/body">
+              <path d="M 339.0,262.0 L 339.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-9-body-sheen" gradientUnits="userSpaceOnUse" x1="356.0" y1="262.0" x2="322.0" y2="262.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 356.0000,262.0000 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,262.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-9-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 353.7333,262.0000 L 353.7333,430.0000 L 351.4667,430.0000 L 351.4667,262.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 327.6667,262.0000 L 327.6667,430.0000 L 324.2667,430.0000 L 324.2667,262.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 356.0000,262.0000 L 356.0000,271.0667 L 322.0000,271.0667 L 322.0000,262.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,420.9333 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,268.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,268.8000 L 322.1307,267.4734 L 322.5176,266.1978 L 323.1460,265.0221 L 323.9917,263.9917 L 325.0221,263.1460 L 326.1978,262.5176 L 327.4734,262.1307 L 328.8000,262.0000 L 349.2000,262.0000 L 350.5266,262.1307 L 351.8022,262.5176 L 352.9779,263.1460 L 354.0083,263.9917 L 354.8540,265.0221 L 355.4824,266.1978 L 355.8693,267.4734 L 356.0000,268.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -204,40 +311,64 @@
     </g>
     <g id="flies-group-3">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(477.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-10" data-lect12c-input="477,110,34,320,#bd86c9">
-          <g id="dosage_compensation_summary-drawn-chromosome-10-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-10-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-10-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-10-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-10" data-lect12c-chromosome="true" data-lect12c-input="477,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-10-body-body-clip">
+              <path d="M 511.0000,116.8000 L 511.0000,423.2000 L 511.0000,423.2000 L 510.8693,424.5266 L 510.4824,425.8022 L 509.8540,426.9779 L 509.0083,428.0083 L 507.9779,428.8540 L 506.8022,429.4824 L 505.5266,429.8693 L 504.2000,430.0000 L 483.8000,430.0000 L 482.4734,429.8693 L 481.1978,429.4824 L 480.0221,428.8540 L 478.9917,428.0083 L 478.1460,426.9779 L 477.5176,425.8022 L 477.1307,424.5266 L 477.0000,423.2000 L 477.0000,116.8000 L 477.1307,115.4734 L 477.5176,114.1978 L 478.1460,113.0221 L 478.9917,111.9917 L 480.0221,111.1460 L 481.1978,110.5176 L 482.4734,110.1307 L 483.8000,110.0000 L 504.2000,110.0000 L 505.5266,110.1307 L 506.8022,110.5176 L 507.9779,111.1460 L 509.0083,111.9917 L 509.8540,113.0221 L 510.4824,114.1978 L 510.8693,115.4734 L 511.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-10-body-body-clip)" data-layer="body">
+            <path d="M 494.0,110.0 L 494.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-10-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-10/body">
+              <path d="M 494.0,110.0 L 494.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-10-body-sheen" gradientUnits="userSpaceOnUse" x1="511.0" y1="110.0" x2="477.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 511.0000,110.0000 L 511.0000,430.0000 L 477.0000,430.0000 L 477.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-10-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 508.7333,110.0000 L 508.7333,430.0000 L 506.4667,430.0000 L 506.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 482.6667,110.0000 L 482.6667,430.0000 L 479.2667,430.0000 L 479.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 511.0000,110.0000 L 511.0000,119.0667 L 477.0000,119.0667 L 477.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 511.0000,420.9333 L 511.0000,430.0000 L 477.0000,430.0000 L 477.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 511.0000,116.8000 L 511.0000,423.2000 L 511.0000,423.2000 L 510.8693,424.5266 L 510.4824,425.8022 L 509.8540,426.9779 L 509.0083,428.0083 L 507.9779,428.8540 L 506.8022,429.4824 L 505.5266,429.8693 L 504.2000,430.0000 L 483.8000,430.0000 L 482.4734,429.8693 L 481.1978,429.4824 L 480.0221,428.8540 L 478.9917,428.0083 L 478.1460,426.9779 L 477.5176,425.8022 L 477.1307,424.5266 L 477.0000,423.2000 L 477.0000,116.8000 L 477.1307,115.4734 L 477.5176,114.1978 L 478.1460,113.0221 L 478.9917,111.9917 L 480.0221,111.1460 L 481.1978,110.5176 L 482.4734,110.1307 L 483.8000,110.0000 L 504.2000,110.0000 L 505.5266,110.1307 L 506.8022,110.5176 L 507.9779,111.1460 L 509.0083,111.9917 L 509.8540,113.0221 L 510.4824,114.1978 L 510.8693,115.4734 L 511.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(525.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-11" data-lect12c-input="525,110,34,320,#bd86c9">
-          <g id="dosage_compensation_summary-drawn-chromosome-11-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-11-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-11-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-11-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#bd86c9" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-11" data-lect12c-chromosome="true" data-lect12c-input="525,110,34,320,#bd86c9">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-11-body-body-clip">
+              <path d="M 559.0000,116.8000 L 559.0000,423.2000 L 559.0000,423.2000 L 558.8693,424.5266 L 558.4824,425.8022 L 557.8540,426.9779 L 557.0083,428.0083 L 555.9779,428.8540 L 554.8022,429.4824 L 553.5266,429.8693 L 552.2000,430.0000 L 531.8000,430.0000 L 530.4734,429.8693 L 529.1978,429.4824 L 528.0221,428.8540 L 526.9917,428.0083 L 526.1460,426.9779 L 525.5176,425.8022 L 525.1307,424.5266 L 525.0000,423.2000 L 525.0000,116.8000 L 525.1307,115.4734 L 525.5176,114.1978 L 526.1460,113.0221 L 526.9917,111.9917 L 528.0221,111.1460 L 529.1978,110.5176 L 530.4734,110.1307 L 531.8000,110.0000 L 552.2000,110.0000 L 553.5266,110.1307 L 554.8022,110.5176 L 555.9779,111.1460 L 557.0083,111.9917 L 557.8540,113.0221 L 558.4824,114.1978 L 558.8693,115.4734 L 559.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-11-body-body-clip)" data-layer="body">
+            <path d="M 542.0,110.0 L 542.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-11-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-11/body">
+              <path d="M 542.0,110.0 L 542.0,430.0" fill="none" stroke="#bd86c9" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-11-body-sheen" gradientUnits="userSpaceOnUse" x1="559.0" y1="110.0" x2="525.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 559.0000,110.0000 L 559.0000,430.0000 L 525.0000,430.0000 L 525.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-11-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 556.7333,110.0000 L 556.7333,430.0000 L 554.4667,430.0000 L 554.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 530.6667,110.0000 L 530.6667,430.0000 L 527.2667,430.0000 L 527.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 559.0000,110.0000 L 559.0000,119.0667 L 525.0000,119.0667 L 525.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 559.0000,420.9333 L 559.0000,430.0000 L 525.0000,430.0000 L 525.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 559.0000,116.8000 L 559.0000,423.2000 L 559.0000,423.2000 L 558.8693,424.5266 L 558.4824,425.8022 L 557.8540,426.9779 L 557.0083,428.0083 L 555.9779,428.8540 L 554.8022,429.4824 L 553.5266,429.8693 L 552.2000,430.0000 L 531.8000,430.0000 L 530.4734,429.8693 L 529.1978,429.4824 L 528.0221,428.8540 L 526.9917,428.0083 L 526.1460,426.9779 L 525.5176,425.8022 L 525.1307,424.5266 L 525.0000,423.2000 L 525.0000,116.8000 L 525.1307,115.4734 L 525.5176,114.1978 L 526.1460,113.0221 L 526.9917,111.9917 L 528.0221,111.1460 L 529.1978,110.5176 L 530.4734,110.1307 L 531.8000,110.0000 L 552.2000,110.0000 L 553.5266,110.1307 L 554.8022,110.5176 L 555.9779,111.1460 L 557.0083,111.9917 L 557.8540,113.0221 L 558.4824,114.1978 L 558.8693,115.4734 L 559.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -247,70 +378,106 @@
     <text x="300" y="602" font-size="34" text-anchor="middle">of single &#9794; X</text>
   </g>
   <g id="mammals" transform="translate(1200 0)" font-family="Atkinson Hyperlegible Next" fill="#243b4b">
-    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2" />
+    <rect x="9" y="9" width="582" height="632" rx="6" fill="none" stroke="#b7c1c8" stroke-width="2"/>
     <text x="300" y="66" font-size="48" font-weight="600" text-anchor="middle">mammals</text>
-    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 158 275 H 239 M 224 262 L 242 275 L 224 288" fill="none" stroke="#243b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="424" y="295" font-size="66" text-anchor="middle">=</text>
     <g id="mammals-group-1">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(39.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-12" data-lect12c-input="39,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-12-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-12-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-12-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-12-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-12" data-lect12c-chromosome="true" data-lect12c-input="39,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-12-body-body-clip">
+              <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-12-body-body-clip)" data-layer="body">
+            <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-12-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-12/body">
+              <path d="M 56.0,110.0 L 56.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-12-body-sheen" gradientUnits="userSpaceOnUse" x1="73.0" y1="110.0" x2="39.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 73.0000,110.0000 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-12-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 70.7333,110.0000 L 70.7333,430.0000 L 68.4667,430.0000 L 68.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 44.6667,110.0000 L 44.6667,430.0000 L 41.2667,430.0000 L 41.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 73.0000,110.0000 L 73.0000,119.0667 L 39.0000,119.0667 L 39.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,420.9333 L 73.0000,430.0000 L 39.0000,430.0000 L 39.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 73.0000,116.8000 L 73.0000,423.2000 L 73.0000,423.2000 L 72.8693,424.5266 L 72.4824,425.8022 L 71.8540,426.9779 L 71.0083,428.0083 L 69.9779,428.8540 L 68.8022,429.4824 L 67.5266,429.8693 L 66.2000,430.0000 L 45.8000,430.0000 L 44.4734,429.8693 L 43.1978,429.4824 L 42.0221,428.8540 L 40.9917,428.0083 L 40.1460,426.9779 L 39.5176,425.8022 L 39.1307,424.5266 L 39.0000,423.2000 L 39.0000,116.8000 L 39.1307,115.4734 L 39.5176,114.1978 L 40.1460,113.0221 L 40.9917,111.9917 L 42.0221,111.1460 L 43.1978,110.5176 L 44.4734,110.1307 L 45.8000,110.0000 L 66.2000,110.0000 L 67.5266,110.1307 L 68.8022,110.5176 L 69.9779,111.1460 L 71.0083,111.9917 L 71.8540,113.0221 L 72.4824,114.1978 L 72.8693,115.4734 L 73.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(87.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-13" data-lect12c-input="87,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-13-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-13-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-13-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-13-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-13" data-lect12c-chromosome="true" data-lect12c-input="87,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-13-body-body-clip">
+              <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-13-body-body-clip)" data-layer="body">
+            <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-13-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-13/body">
+              <path d="M 104.0,110.0 L 104.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-13-body-sheen" gradientUnits="userSpaceOnUse" x1="121.0" y1="110.0" x2="87.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 121.0000,110.0000 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-13-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 118.7333,110.0000 L 118.7333,430.0000 L 116.4667,430.0000 L 116.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 92.6667,110.0000 L 92.6667,430.0000 L 89.2667,430.0000 L 89.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 121.0000,110.0000 L 121.0000,119.0667 L 87.0000,119.0667 L 87.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,420.9333 L 121.0000,430.0000 L 87.0000,430.0000 L 87.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 121.0000,116.8000 L 121.0000,423.2000 L 121.0000,423.2000 L 120.8693,424.5266 L 120.4824,425.8022 L 119.8540,426.9779 L 119.0083,428.0083 L 117.9779,428.8540 L 116.8022,429.4824 L 115.5266,429.8693 L 114.2000,430.0000 L 93.8000,430.0000 L 92.4734,429.8693 L 91.1978,429.4824 L 90.0221,428.8540 L 88.9917,428.0083 L 88.1460,426.9779 L 87.5176,425.8022 L 87.1307,424.5266 L 87.0000,423.2000 L 87.0000,116.8000 L 87.1307,115.4734 L 87.5176,114.1978 L 88.1460,113.0221 L 88.9917,111.9917 L 90.0221,111.1460 L 91.1978,110.5176 L 92.4734,110.1307 L 93.8000,110.0000 L 114.2000,110.0000 L 115.5266,110.1307 L 116.8022,110.5176 L 117.9779,111.1460 L 119.0083,111.9917 L 119.8540,113.0221 L 120.4824,114.1978 L 120.8693,115.4734 L 121.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <text x="80" y="489" font-size="47" font-weight="600" text-anchor="middle">XX</text>
     </g>
     <g id="mammals-group-2">
-      <ellipse cx="291" cy="405" rx="19" ry="25" fill="#e1cfe6" stroke="#9e80aa" stroke-width="2.5" data-chromosome="Xi" />
-      <path d="M 282 400 Q 300 389 300 404 Q 282 419 284 408" fill="none" stroke="#b99cc3" stroke-width="2" />
+      <ellipse cx="291" cy="405" rx="19" ry="25" fill="#e1cfe6" stroke="#9e80aa" stroke-width="2.5" data-chromosome="Xi"/>
+      <path d="M 282 400 Q 300 389 300 404 Q 282 419 284 408" fill="none" stroke="#b99cc3" stroke-width="2"/>
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(322.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-14" data-lect12c-input="322,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-14-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-14-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-14-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-14-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-14" data-lect12c-chromosome="true" data-lect12c-input="322,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-14-body-body-clip">
+              <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-14-body-body-clip)" data-layer="body">
+            <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-14-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-14/body">
+              <path d="M 339.0,110.0 L 339.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-14-body-sheen" gradientUnits="userSpaceOnUse" x1="356.0" y1="110.0" x2="322.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 356.0000,110.0000 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-14-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 353.7333,110.0000 L 353.7333,430.0000 L 351.4667,430.0000 L 351.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 327.6667,110.0000 L 327.6667,430.0000 L 324.2667,430.0000 L 324.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 356.0000,110.0000 L 356.0000,119.0667 L 322.0000,119.0667 L 322.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,420.9333 L 356.0000,430.0000 L 322.0000,430.0000 L 322.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 356.0000,116.8000 L 356.0000,423.2000 L 356.0000,423.2000 L 355.8693,424.5266 L 355.4824,425.8022 L 354.8540,426.9779 L 354.0083,428.0083 L 352.9779,428.8540 L 351.8022,429.4824 L 350.5266,429.8693 L 349.2000,430.0000 L 328.8000,430.0000 L 327.4734,429.8693 L 326.1978,429.4824 L 325.0221,428.8540 L 323.9917,428.0083 L 323.1460,426.9779 L 322.5176,425.8022 L 322.1307,424.5266 L 322.0000,423.2000 L 322.0000,116.8000 L 322.1307,115.4734 L 322.5176,114.1978 L 323.1460,113.0221 L 323.9917,111.9917 L 325.0221,111.1460 L 326.1978,110.5176 L 327.4734,110.1307 L 328.8000,110.0000 L 349.2000,110.0000 L 350.5266,110.1307 L 351.8022,110.5176 L 352.9779,111.1460 L 354.0083,111.9917 L 354.8540,113.0221 L 355.4824,114.1978 L 355.8693,115.4734 L 356.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
@@ -318,40 +485,64 @@
     </g>
     <g id="mammals-group-3">
       <g data-chromosome="X">
-        <g data-lect12c-chromosome="true" transform="translate(477.0 110.0)" id="dosage_compensation_summary-drawn-chromosome-15" data-lect12c-input="477,110,34,320,#8a238f">
-          <g id="dosage_compensation_summary-drawn-chromosome-15-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-15-body-clip">
-                <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-15-body-clip)">
-              <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="17.0" y="0" width="303.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-15-body-region-0">
-                <rect x="17.0" y="0" width="286.0" height="34.0" fill="#8a238f" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-15" data-lect12c-chromosome="true" data-lect12c-input="477,110,34,320,#8a238f">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-15-body-body-clip">
+              <path d="M 511.0000,116.8000 L 511.0000,423.2000 L 511.0000,423.2000 L 510.8693,424.5266 L 510.4824,425.8022 L 509.8540,426.9779 L 509.0083,428.0083 L 507.9779,428.8540 L 506.8022,429.4824 L 505.5266,429.8693 L 504.2000,430.0000 L 483.8000,430.0000 L 482.4734,429.8693 L 481.1978,429.4824 L 480.0221,428.8540 L 478.9917,428.0083 L 478.1460,426.9779 L 477.5176,425.8022 L 477.1307,424.5266 L 477.0000,423.2000 L 477.0000,116.8000 L 477.1307,115.4734 L 477.5176,114.1978 L 478.1460,113.0221 L 478.9917,111.9917 L 480.0221,111.1460 L 481.1978,110.5176 L 482.4734,110.1307 L 483.8000,110.0000 L 504.2000,110.0000 L 505.5266,110.1307 L 506.8022,110.5176 L 507.9779,111.1460 L 509.0083,111.9917 L 509.8540,113.0221 L 510.4824,114.1978 L 510.8693,115.4734 L 511.0000,116.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-15-body-body-clip)" data-layer="body">
+            <path d="M 494.0,110.0 L 494.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-15-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-15/body">
+              <path d="M 494.0,110.0 L 494.0,430.0" fill="none" stroke="#8a238f" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 17.0 0 H 303.0 Q 320.0 0 320.0 17.0 Q 320.0 34.0 303.0 34.0L 303.0 34.0 H 17.0 Q 0 34.0 0 17.0 Q 0 0 17.0 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-15-body-sheen" gradientUnits="userSpaceOnUse" x1="511.0" y1="110.0" x2="477.0" y2="110.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 511.0000,110.0000 L 511.0000,430.0000 L 477.0000,430.0000 L 477.0000,110.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-15-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 508.7333,110.0000 L 508.7333,430.0000 L 506.4667,430.0000 L 506.4667,110.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 482.6667,110.0000 L 482.6667,430.0000 L 479.2667,430.0000 L 479.2667,110.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 511.0000,110.0000 L 511.0000,119.0667 L 477.0000,119.0667 L 477.0000,110.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 511.0000,420.9333 L 511.0000,430.0000 L 477.0000,430.0000 L 477.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 511.0000,116.8000 L 511.0000,423.2000 L 511.0000,423.2000 L 510.8693,424.5266 L 510.4824,425.8022 L 509.8540,426.9779 L 509.0083,428.0083 L 507.9779,428.8540 L 506.8022,429.4824 L 505.5266,429.8693 L 504.2000,430.0000 L 483.8000,430.0000 L 482.4734,429.8693 L 481.1978,429.4824 L 480.0221,428.8540 L 478.9917,428.0083 L 478.1460,426.9779 L 477.5176,425.8022 L 477.1307,424.5266 L 477.0000,423.2000 L 477.0000,116.8000 L 477.1307,115.4734 L 477.5176,114.1978 L 478.1460,113.0221 L 478.9917,111.9917 L 480.0221,111.1460 L 481.1978,110.5176 L 482.4734,110.1307 L 483.8000,110.0000 L 504.2000,110.0000 L 505.5266,110.1307 L 506.8022,110.5176 L 507.9779,111.1460 L 509.0083,111.9917 L 509.8540,113.0221 L 510.4824,114.1978 L 510.8693,115.4734 L 511.0000,116.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>
       <g data-chromosome="Y">
-        <g data-lect12c-chromosome="true" transform="translate(525.0 262.0)" id="dosage_compensation_summary-drawn-chromosome-16" data-lect12c-input="525,262,34,168,#b6bcc1">
-          <g id="dosage_compensation_summary-drawn-chromosome-16-body">
-            <defs>
-              <clipPath id="dosage_compensation_summary-drawn-chromosome-16-body-clip">
-                <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" transform="matrix(0 1 1 0 0 0) " />
-              </clipPath>
-            </defs>
-            <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-16-body-clip)">
-              <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <rect x="13.44" y="0" width="154.56" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              <g id="dosage_compensation_summary-drawn-chromosome-16-body-region-0">
-                <rect x="13.44" y="0" width="141.12" height="34.0" fill="#b6bcc1" transform="matrix(0 1 1 0 0 0) " />
-              </g>
+        <g id="dosage_compensation_summary-drawn-chromosome-16" data-lect12c-chromosome="true" data-lect12c-input="525,262,34,168,#b6bcc1">
+          <defs>
+            <clipPath id="dosage_compensation_summary-drawn-chromosome-16-body-body-clip">
+              <path d="M 559.0000,268.8000 L 559.0000,423.2000 L 559.0000,423.2000 L 558.8693,424.5266 L 558.4824,425.8022 L 557.8540,426.9779 L 557.0083,428.0083 L 555.9779,428.8540 L 554.8022,429.4824 L 553.5266,429.8693 L 552.2000,430.0000 L 531.8000,430.0000 L 530.4734,429.8693 L 529.1978,429.4824 L 528.0221,428.8540 L 526.9917,428.0083 L 526.1460,426.9779 L 525.5176,425.8022 L 525.1307,424.5266 L 525.0000,423.2000 L 525.0000,268.8000 L 525.1307,267.4734 L 525.5176,266.1978 L 526.1460,265.0221 L 526.9917,263.9917 L 528.0221,263.1460 L 529.1978,262.5176 L 530.4734,262.1307 L 531.8000,262.0000 L 552.2000,262.0000 L 553.5266,262.1307 L 554.8022,262.5176 L 555.9779,263.1460 L 557.0083,263.9917 L 557.8540,265.0221 L 558.4824,266.1978 L 558.8693,267.4734 L 559.0000,268.8000 Z" clip-rule="evenodd"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#dosage_compensation_summary-drawn-chromosome-16-body-body-clip)" data-layer="body">
+            <path d="M 542.0,262.0 L 542.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
+            <g id="dosage_compensation_summary-drawn-chromosome-16-body-region-0" data-source-label="dosage_compensation_summary-drawn-chromosome-16/body">
+              <path d="M 542.0,262.0 L 542.0,430.0" fill="none" stroke="#b6bcc1" stroke-width="34.0" stroke-linecap="butt" stroke-linejoin="round"/>
             </g>
-            <path d="M 13.44 0 H 154.56 Q 168.0 0 168.0 17.0 Q 168.0 34.0 154.56 34.0L 154.56 34.0 H 13.44 Q 0 34.0 0 17.0 Q 0 0 13.44 0 Z" fill="none" stroke="#344651" stroke-width="1.1900000000000002" transform="matrix(0 1 1 0 0 0) " />
+            <g data-layer="sheen">
+              <linearGradient id="dosage_compensation_summary-drawn-chromosome-16-body-sheen" gradientUnits="userSpaceOnUse" x1="559.0" y1="262.0" x2="525.0" y2="262.0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/>
+                <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+                <stop offset=".45" stop-color="#000000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+              <path d="M 559.0000,262.0000 L 559.0000,430.0000 L 525.0000,430.0000 L 525.0000,262.0000 Z" fill="url(#dosage_compensation_summary-drawn-chromosome-16-body-sheen)"/>
+            </g>
+            <g data-layer="inset-shadows">
+              <path d="M 556.7333,262.0000 L 556.7333,430.0000 L 554.4667,430.0000 L 554.4667,262.0000 Z" fill="#FFFFFF" fill-opacity=".55"/>
+              <path d="M 530.6667,262.0000 L 530.6667,430.0000 L 527.2667,430.0000 L 527.2667,262.0000 Z" fill="#000000" fill-opacity=".18"/>
+            </g>
+            <path d="M 559.0000,262.0000 L 559.0000,271.0667 L 525.0000,271.0667 L 525.0000,262.0000 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 559.0000,420.9333 L 559.0000,430.0000 L 525.0000,430.0000 L 525.0000,420.9333 Z" fill="#888888" data-layer="telomere"/>
+            <path d="M 559.0000,268.8000 L 559.0000,423.2000 L 559.0000,423.2000 L 558.8693,424.5266 L 558.4824,425.8022 L 557.8540,426.9779 L 557.0083,428.0083 L 555.9779,428.8540 L 554.8022,429.4824 L 553.5266,429.8693 L 552.2000,430.0000 L 531.8000,430.0000 L 530.4734,429.8693 L 529.1978,429.4824 L 528.0221,428.8540 L 526.9917,428.0083 L 526.1460,426.9779 L 525.5176,425.8022 L 525.1307,424.5266 L 525.0000,423.2000 L 525.0000,268.8000 L 525.1307,267.4734 L 525.5176,266.1978 L 526.1460,265.0221 L 526.9917,263.9917 L 528.0221,263.1460 L 529.1978,262.5176 L 530.4734,262.1307 L 531.8000,262.0000 L 552.2000,262.0000 L 553.5266,262.1307 L 554.8022,262.5176 L 555.9779,263.1460 L 557.0083,263.9917 L 557.8540,265.0221 L 558.4824,266.1978 L 558.8693,267.4734 L 559.0000,268.8000 Z" fill="none" stroke="#000000" stroke-width="4.533333333333333" stroke-linejoin="round" data-layer="outline"/>
           </g>
         </g>
       </g>

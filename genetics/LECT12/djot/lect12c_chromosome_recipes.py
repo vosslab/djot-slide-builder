@@ -6,28 +6,24 @@ Condensed Barr bodies,
 expression bars, and the source-backed gene distribution map retain their own forms.
 """
 
-import re
 import pathlib
+import shutil
 import subprocess
 
 import lxml.etree
 import svg_tools._xml
-import svg_tools.chromosomes
-import svg_tools.drawing
+from svg_tools import chromosome_topology as topology
+from svg_tools import chromosomes
+from svg_tools import drawing
+from svg_tools import parts
 
 
 REPO_ROOT = pathlib.Path(subprocess.check_output(
 	['git', 'rev-parse', '--show-toplevel'], text=True).strip())
 ROOT = REPO_ROOT / 'genetics/LECT12/djot/assets'
+SOURCE_ARTWORK = REPO_ROOT / 'genetics/LECT12/djot/source_artwork/lect12c'
 NS = 'http://www.w3.org/2000/svg'
 
-
-# C44-C46 keep a measured 12-unit clear edge around the visible teaching content.
-CANVAS_CROPS = {
-	'x_inactivation_lineages.drawn.svg': ('44 9 1067 644', '1067', '644'),
-	'calico_x_lineages.drawn.svg': ('80 1 455 541', '455', '541'),
-	'pseudoautosomal_crossover.drawn.svg': ('59 29 532 554', '532', '554'),
-}
 
 #============================================
 def rod(name: str, x: float, y: float, width: float, length: float,
@@ -35,25 +31,15 @@ def rod(name: str, x: float, y: float, width: float, length: float,
 	"""Place a shared chromatid with only source-depicted centromere anatomy."""
 	if color == '#888':
 		color = '#888888'
-	if centromere is None:
-		model = svg_tools.chromosomes.Chromosome((
-			svg_tools.chromosomes.Segment('', color, length),))
-	else:
-		upper = length * centromere
-		segments = (svg_tools.chromosomes.Segment('', color, upper),
-			svg_tools.chromosomes.Segment('', color, length - upper))
-		boundary = 1
-		if tip is not None:
-			segments = (svg_tools.chromosomes.Segment('', tip, 70),
-				svg_tools.chromosomes.Segment('', color, upper - 70), segments[-1])
-			boundary = 2
-		model = svg_tools.chromosomes.Chromosome(segments,
-			centromeres=(svg_tools.chromosomes.Centromere(boundary),))
-	part = svg_tools.chromosomes.chromosome_part(f'{name}-body', model, length=length,
-		thickness=width, orientation='vertical', texture=False, labels=False)
-	group = lxml.etree.Element(f'{{{NS}}}g', {'data-lect12c-chromosome': 'true',
-		'transform': f'translate({x} {y})'})
-	group.append(svg_tools._xml.parse(part.fragment))
+	regions = ((0, 'tip'), (70 / length, 'body')) if tip is not None else ((0, 'body'),)
+	model = topology.chromosome(name, length=length, centromere=centromere, regions=regions)
+	palette = {(name, 'body'): color}
+	if tip is not None:
+		palette[name, 'tip'] = tip
+	part = chromosomes.render_path(f'{name}-body', model,
+		f'M{x + width / 2} {y} V{y + length}', width=width, palette=palette, texture=False)
+	group = svg_tools._xml.parse(part.fragment)
+	group.set('data-lect12c-chromosome', 'true')
 	return group
 
 
@@ -73,39 +59,12 @@ def replace_rect(parent: lxml.etree._Element, element: lxml.etree._Element, name
 
 
 #============================================
-def replace_barr_bodies(root: lxml.etree._Element, name: str) -> None:
-	"""Render the source's inactive X circles from retained chromosome content."""
-	serial = 0
-	for parent in list(root.iter()):
-		for child in list(parent):
-			if (child.tag != f'{{{NS}}}circle' or child.attrib.get('r') != '12'
-					or child.attrib.get('fill') not in ('#B74300', '#076DAD')):
-				continue
-			serial += 1
-			model = svg_tools.chromosomes.Chromosome((
-				svg_tools.chromosomes.Segment('', child.attrib['fill']),))
-			part = svg_tools.chromosomes.condensed_chromosome_part(
-				f'{name}-barr-{serial}', model, radius=12)
-			replacement = svg_tools._xml.parse(part.fragment)
-			replacement.set('transform', f'translate({child.attrib["cx"]} {child.attrib["cy"]})')
-			index = list(parent).index(child)
-			parent.remove(child)
-			parent.insert(index, replacement)
-
-
-#============================================
 def refresh(path: pathlib.Path) -> None:
-	"""Migrate old primitives or refresh renderer-owned groups idempotently."""
+	"""Render a stable visual template's chromosome placeholders."""
 	root = svg_tools._xml.read(path)
 	name = path.stem.replace('.', '-')
 	serial = 0
-	# image_005 necks: 70..241 with center 119 (~28%); image_009: central.
-	centromere = {
-		'worms_dosage': None, 'flies_dosage': None, 'mammals_dosage': None,
-		'dosage_compensation_summary': None, 'x_activity': None,
-		'x_inactivation_lineages': .28, 'calico_x_lineages': .5,
-		'pseudoautosomal_crossover': None,  # X and Y positions are set separately below.
-	}[path.name.removesuffix('.drawn.svg')]
+	centromere = None
 	for parent in list(root.iter()):
 		for child in list(parent):
 			# Renderer-owned groups record their input to regenerate from the shared core.
@@ -114,16 +73,22 @@ def refresh(path: pathlib.Path) -> None:
 				x, y, width, length = map(float, values[:4])
 				tip = values[5] if len(values) == 6 else None
 				updated = rod(child.attrib['id'], x, y, width, length, values[4], tip, centromere)
-				updated.attrib.update(child.attrib)
+				attributes = dict(child.attrib)
+				# The placeholder's historical translation belonged to the old, local
+				# renderer.  The shared renderer uses the absolute source coordinates.
+				attributes.pop('transform', None)
+				updated.attrib.update(attributes)
 				index = list(parent).index(child)
 				parent.remove(child)
 				parent.insert(index, updated)
 				continue
+			if parent.attrib.get('data-lect12c-chromosome') == 'true':
+				continue
+			if parent is not root:
+				continue
 			if child.tag == f'{{{NS}}}rect' and 'rx' in child.attrib:
 				# Panel borders and expression bars have no chromosome fill/radius pairing.
-				if child.attrib['fill'] in ('none', 'white', '#ffffff'):
-					continue
-				if path.name == 'pseudoautosomal_crossover.drawn.svg':
+				if child.attrib.get('fill') in (None, 'none', 'white', '#ffffff'):
 					continue
 				serial += 1
 				index = list(parent).index(child)
@@ -132,17 +97,6 @@ def refresh(path: pathlib.Path) -> None:
 				group.attrib['id'] = f'{name}-chromosome-{serial}'
 				group.attrib['data-lect12c-input'] = ','.join(child.attrib[k]
 					for k in ('x', 'y', 'width', 'height', 'fill'))
-			elif (child.tag == f'{{{NS}}}path' and child.attrib.get('stroke-width') == '9'
-				and re.fullmatch(r'M[0-9.]+ [0-9.]+ V[0-9.]+', child.attrib['d'])):
-				serial += 1
-				x, y, end = map(float, re.findall(r'[0-9.]+', child.attrib['d']))
-				identifier = f'{name}-chromosome-{serial}'
-				group = rod(identifier, x-5, y, 10, end-y, child.attrib['stroke'], centromere=centromere)
-				group.attrib['id'] = identifier
-				group.attrib['data-lect12c-input'] = f'{x-5},{y},10,{end-y},{child.attrib["stroke"]}'
-				index = list(parent).index(child)
-				parent.remove(child)
-				parent.insert(index, group)
 	# Summary highlight strokes belong to the replaced old rectangle silhouettes.
 	if path.name == 'dosage_compensation_summary.drawn.svg':
 		for parent in list(root.iter()):
@@ -150,59 +104,146 @@ def refresh(path: pathlib.Path) -> None:
 				for child in list(parent):
 					if child.tag == f'{{{NS}}}path':
 						parent.remove(child)
-	if path.name == 'pseudoautosomal_crossover.drawn.svg':
-		group = root.find(f'{{{NS}}}g[@id="chromosomes"]')
-		if not any(element.attrib.get('id') in (
-			'par-chromosome-0-body', 'par-chromosome-1-body')
-			for element in group.iter()):
-			# Only these four exact rectangles belong to the original PAR body drawing.
-			for child in list(group):
-				if child.tag == f'{{{NS}}}rect' and child.attrib in (
-					{'x': '145', 'y': '100', 'width': '65', 'height': '415',
-						'rx': '25', 'fill': '#CFE9BB'},
-					{'x': '385', 'y': '100', 'width': '65', 'height': '275',
-						'rx': '25', 'fill': '#CFE9BB'},
-					{'x': '145', 'y': '100', 'width': '65', 'height': '70',
-						'rx': '25', 'fill': '#E8D8EC'},
-					{'x': '385', 'y': '100', 'width': '65', 'height': '70',
-						'rx': '25', 'fill': '#E8D8EC'},
-				):
-					group.remove(child)
-		# image_012: X spans y39..240, neck y122; Y spans y39..178, neck y90.
-		for serial, (x, length, position) in enumerate(((145, 415, .41), (385, 275, .37))):
-			identifier = f'par-chromosome-{serial}-body'
-			replacement = rod(f'par-chromosome-{serial}', x, 100, 65, length,
-				'#CFE9BB', '#E8D8EC', position)
-			for parent in group:
-				body = parent.find(f'{{{NS}}}g[@id="{identifier}"]')
-				if body is not None:
-					index = list(parent).index(body)
-					parent.remove(body)
-					parent.insert(index, replacement[0])
-					break
-			else:
-				group.append(replacement)
-	if path.name == 'x_inactivation_lineages.drawn.svg':
-		replace_barr_bodies(root, name)
-	svg_tools.drawing.remove_canvas_background(root)
-	crop = CANVAS_CROPS.get(path.name)
-	if crop is not None:
-		root.set('viewBox', crop[0])
-		root.set('width', crop[1])
-		root.set('height', crop[2])
+	drawing.remove_canvas_background(root)
 	lxml.etree.indent(root, space='  ')
-	path.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root),
+	path.write_bytes(lxml.etree.tostring(drawing.svg_root(root),
 		encoding='ascii', xml_declaration=True))
+
+
+# C44--C46 are local implementations of the reviewed topology prototypes.  They
+# deliberately do not import `prototype/`: lecture assets must build from this source tree.
+INK = '#233345'
+CONNECTOR = '#647681'
+
+
+#============================================
+def _label(x: float, y: float, value: str, size: float = 26, *, color: str = INK) -> str:
+	return drawing.text(x, y, value, size=size, color=color)
+
+
+#============================================
+def _line(x1: float, y1: float, x2: float, y2: float) -> str:
+	return drawing.line(x1, y1, x2, y2, color=CONNECTOR, width=2.8)
+
+
+#============================================
+def _x_glyph(name: str, model: topology.Chromatid, x: float, y: float,
+	palette: dict[tuple[str, str], str], *, expressed: bool) -> str:
+	"""Show the same X material as an open rod or a compact Barr body."""
+	if expressed:
+		return chromosomes.render_path(name, model, f'M{x} {y - 24} V{y + 24}', width=13,
+			palette=palette, texture=False, marker_size=(9, 15)).fragment
+	segments = tuple(chromosomes.Segment('', palette[region.source_id, region.region_id],
+		region.stop - region.start) for region in topology.project_regions(model))
+	compact = chromosomes.condensed_chromosome_part(name, chromosomes.Chromosome(segments), radius=12)
+	return parts.transform(compact, x=x, y=y).fragment
+
+
+#============================================
+def _cell(name: str, x: float, y: float, homologs: tuple[topology.Chromatid, topology.Chromatid],
+	palette: dict[tuple[str, str], str], *, silent: str | None = None) -> str:
+	"""Keep both copies and their identities through each cell lineage."""
+	body = [f'<ellipse cx="{x}" cy="{y}" rx="48" ry="43" fill="#F3F6F8" '
+		f'stroke="{CONNECTOR}" stroke-width="2.4"/>']
+	for model, offset in zip(homologs, (-18, 18), strict=True):
+		copy = topology.copy(model, f'{name}-{model.id}')
+		body.append(_x_glyph(copy.id, copy, x + offset, y, palette, expressed=model.id != silent))
+	return f'<g id="{name}">{"".join(body)}</g>'
+
+
+#============================================
+def _state_key(model: topology.Chromatid, palette: dict[tuple[str, str], str]) -> tuple[str, ...]:
+	return (_x_glyph('active-key', model, 345, 604, palette, expressed=True),
+		_label(415, 612, 'Active X', 23), _x_glyph('inactive-key', model, 505, 604, palette, expressed=False),
+		_label(635, 612, 'Inactive X (Barr body)', 23))
+
+
+#============================================
+def _write_inactivation() -> None:
+	first = topology.chromosome('X1', length=48, centromere=.28)
+	second = topology.homolog(first, 'X2')
+	homologs = (first, second)
+	palette = {('X1', 'body'): '#B74300', ('X2', 'body'): '#076DAD'}
+	body = [_label(135, 72, 'Zygote'), _label(135, 207, 'Early cleavage'),
+		_label(135, 235, 'Both X chromosomes active', 20), _label(129, 366, 'Random X inactivation', 24),
+		_label(121, 514, 'Somatic descendants', 21), _cell('zygote', 636, 64, homologs, palette)]
+	for index, (x, silent) in enumerate(zip((336, 536, 736, 936), ('X1', 'X2', 'X1', 'X2'), strict=True)):
+		body.extend((_line(636, 108, x, 169), _cell(f'cleavage-{index}', x, 212, homologs, palette),
+			_line(x, 256, x, 315), _cell(f'inactivation-{index}', x, 358, homologs, palette, silent=silent)))
+		for offset in (-50, 50):
+			body.extend((_line(x, 402, x + offset, 463),
+				_cell(f'descendant-{index}-{offset}', x + offset, 506, homologs, palette, silent=silent)))
+	body.extend(_state_key(first, palette))
+	body.extend((_label(190, 613, 'X\u2081', color=palette['X1', 'body']),
+		_label(253, 613, 'X\u2082', color=palette['X2', 'body'])))
+	drawing.write_svg(ROOT / 'visual_renewal/x_inactivation_lineages.drawn.svg', 1050, 648,
+		'Random X inactivation is inherited within cell lineages',
+		'Both X chromosomes are active at early cleavage. Each somatic descendant retains the inactive X of its lineage.',
+		''.join(body))
+
+
+#============================================
+def _write_calico() -> None:
+	orange = topology.chromosome('X-orange', length=48, centromere=.5, genes={'O': .78})
+	black = topology.homolog(orange, 'X-black', alleles={'O': 'o'})
+	palette = {('X-orange', 'body'): '#DA8A35', ('X-black', 'body'): '#29292D'}
+	body = [_label(300, 37, 'Early embryo'), _label(300, 68, 'Both X-linked fur-color alleles active', 23),
+		_cell('embryo', 300, 129, (orange, black), palette), _line(279, 169, 145, 280),
+		_line(321, 169, 455, 280), _label(300, 258, 'Random X inactivation', 22),
+		_cell('black-fur', 145, 324, (orange, black), palette, silent='X-orange'),
+		_cell('orange-fur', 455, 324, (orange, black), palette, silent='X-black'),
+		_label(145, 407, 'Black fur', 33), _label(455, 407, 'Orange fur', 33, color='#A84400'),
+		_label(145, 443, 'Black-allele X active', 23), _label(145, 472, 'Orange-allele X inactive', 23),
+		_label(455, 443, 'Orange-allele X active', 23), _label(455, 472, 'Black-allele X inactive', 23),
+		_label(300, 524, 'Two cell populations in the adult cat', 28)]
+	drawing.write_svg(ROOT / 'visual_renewal/calico_x_lineages.drawn.svg', 600, 549,
+		'Orange and black fur alleles in X-inactivation lineages',
+		'Each adult patch has two X chromosomes. The active orange allele gives orange fur and the active black allele gives black fur.',
+		''.join(body))
+
+
+#============================================
+def _write_par_crossover() -> None:
+	"""Draw the paired X and Y tips while validating their reciprocal exchange."""
+	par_length, exchanged = 68, 43
+	first = topology.chromosome('X', length=326, centromere=.41, regions=((0, 'PAR'), (par_length / 326, 'body')))
+	second = topology.chromosome('Y', length=216, centromere=.44, regions=((0, 'PAR'), (par_length / 216, 'body')))
+	x_tip, x_body = topology.split(first, exchanged / first.length)
+	y_tip, y_body = topology.split(second, exchanged / second.length)
+	products = (topology.join(y_tip, x_body), topology.join(x_tip, y_body))
+	topology.validate_conservation((first, second), products)
+	for product, tip_origin in zip(products, ('Y', 'X'), strict=True):
+		if product.spans[0].source.id != tip_origin or len(product.junctions) != 1:
+			raise ValueError('PAR crossover must exchange exactly the paired short-arm tips')
+	palette = {('X', 'PAR'): '#E8D8EC', ('Y', 'PAR'): '#E8D8EC',
+		('X', 'body'): '#CFE9BB', ('Y', 'body'): '#CFE9BB'}
+	body = []
+	for model, x, label in zip((first, second), (177.5, 417.5), ('X', 'Y'), strict=True):
+		body.extend((chromosomes.render_path(f'paired-{label}', model, f'M{x} 100 v{model.length}', width=65,
+			palette=palette, texture=False, marker_size=(29, 54)).fragment, _label(x, 65, label, 32)))
+	body.extend(('<path d="M175 127 C265 127 325 155 420 155 M175 155 C265 155 325 127 420 127" '
+		'fill="none" stroke="#823A70" stroke-width="4"/>',
+		f'<path d="M131 100 H120 v{par_length} H131" fill="none" stroke="#823A70" stroke-width="2.6"/>',
+		_label(325, 565, 'Crossover between pseudoautosomal regions', 25)))
+	drawing.write_svg(ROOT / 'visual_renewal/pseudoautosomal_crossover.drawn.svg', 650, 600,
+		'X and Y exchange tips within a pseudoautosomal region',
+		'X and Y pair at homologous tips on their short arms. The crossed lines mark a reciprocal crossover within the pseudoautosomal region.',
+		''.join(body))
 
 
 #============================================
 def main() -> None:
-	"""Update only the eight chromosome-bearing LECT12C vector drawings."""
-	names = ('worms_dosage', 'flies_dosage', 'mammals_dosage',
-		'x_inactivation_lineages', 'calico_x_lineages', 'pseudoautosomal_crossover', 'x_activity')
-	for name in names:
-		refresh(ROOT / 'visual_renewal' / f'{name}.drawn.svg')
-	refresh(ROOT / 'lect12c-sex_dosage' / 'dosage_compensation_summary.drawn.svg')
+	"""Regenerate every live LECT12C chromosome schematic from stable source inputs."""
+	for name in ('worms_dosage', 'flies_dosage', 'mammals_dosage'):
+		output = ROOT / 'visual_renewal' / f'{name}.drawn.svg'
+		shutil.copyfile(SOURCE_ARTWORK / f'{name}.drawn.svg', output)
+		refresh(output)
+	output = ROOT / 'lect12c-sex_dosage/dosage_compensation_summary.drawn.svg'
+	shutil.copyfile(SOURCE_ARTWORK / output.name, output)
+	refresh(output)
+	_write_inactivation()
+	_write_calico()
+	_write_par_crossover()
 
 
 if __name__ == '__main__':

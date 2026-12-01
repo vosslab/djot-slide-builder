@@ -7,221 +7,217 @@ reciprocal ancestry tails are retained from the original instructor schematic.
 Unmeasured chromosome lengths; molecular gene tracks and empirical assets stay separate.
 """
 
+import math
 import pathlib
-import string
 import subprocess
 
 import svgpathtools
-import lxml.etree
-import svg_tools._xml
-import svg_tools.chromosomes
-import svg_tools.drawing
+from svg_tools import chromosome_topology as topology
+from svg_tools import chromosomes, drawing, parts
 
 REPO_ROOT = pathlib.Path(subprocess.check_output(
 	['git', 'rev-parse', '--show-toplevel'], text=True).strip())
 ASSETS = REPO_ROOT / 'genetics/LECT12/djot/assets/lect12e-chromo_alter_2-duplications'
+FONT = 'Atkinson Hyperlegible Next'
+INK = '#213547'
+LEADER = '#526879'
+REPEAT_COLOR = '#995819'
+REPEAT_LENGTH = 40
+CHROMATID_WIDTH = 25
 
 
-CROSSOVER_PATHS = [('M32 130 C85 130 84 165 108 165 S150 130 185 130 L295 130', '#287caf', 108),
-	('M32 200 C85 200 84 165 108 165 S150 200 185 200 L295 200', '#287caf', 108),
-	('M32 285 C85 285 84 320 108 320 S150 285 185 285 L295 285', '#6076b2', 108),
-	('M32 355 C85 355 84 320 108 320 S150 355 185 355 L295 355', '#6076b2', 108),
-	('M442 130 C495 130 494 165 518 165 S560 130 595 130 L705 130', '#287caf', 518),
-	('M442 200 C495 200 494 165 518 165 S560 200 595 200 L705 200', '#287caf', 518),
-	('M404 285 C457 285 456 320 480 320 S522 285 557 285 L667 285', '#6076b2', 480),
-	('M404 355 C457 355 456 320 480 320 S522 355 557 355 L667 355', '#6076b2', 480),
-	('M817 130 C858 130 858 165 884 165 S928 130 963 130 L1100 130', '#287caf', 884),
-	('M817 355 C858 355 858 320 884 320 S928 355 963 355 L1100 355', '#6076b2', 884),
-	('M817 200 C858 200 858 165 884 165 C930 165 948 213 976 213 C1005 213 1010 285 1040 285 L1100 '
-		'285',
-		'#287caf',
-		884),
-	('M975 213 C1005 213 1010 285 1040 285', '#ae702c', None),
-	('M817 285 C858 285 858 320 884 320 C929 320 939 282 962 282 C996 282 1005 213 1030 213 L1100 213',
-		'#6076b2',
-		884),
-	('M942 298 C951 286 955 282 962 282 C996 282 1005 213 1030 213 L1055 213', '#ae702c', None),
-	('M1058 285 L1100 285', '#6076b2', None),
-	('M1068 213 L1100 213', '#287caf', None),
-	('M1245 100 Q1280 97 1315 100 L1481 100', '#287caf', 1300),
-	('M1245 190 Q1280 187 1315 190 L1443 190', '#287caf', 1300),
-	('M1413 190 L1443 190', '#6076b2', None),
-	('M1245 280 Q1280 277 1315 280 L1519 280', '#6076b2', 1300),
-	('M1489 280 L1519 280', '#287caf', None),
-	('M1245 370 Q1280 367 1315 370 L1481 370', '#6076b2', 1300)]
-
-CROSSOVER_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
-<title id="title">Unequal crossing over expands or contracts a tandem duplication</title>
-<desc id="description">Four chromatids pass through normal pairing, mispairing and an exchange between nonsister chromatids. Products retain two, one, three and two repeat copies in source order. Hollow purple markers identify the source centromeres. Shared v2 bodies retain the original source centerlines and repeat overlays. L and R identify the left and right copies. The two inner chromatids exchange within misaligned repeats; white interruptions distinguish overlap from fusion.</desc>
-<metadata id="provenance">Original editable schematic constructed from instructor asset genetics/LECT11/djot/assets/lect11e-chromo_alter_2-duplications/image_002.png; source meaning and labels retained, geometry recomposed. Unmeasured chromosome lengths. 2026-11-09. Shared v2 chromosome-body migration 2026-11-15.</metadata>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#213547" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="1600" height="460" fill="white"/>
-<g font-family="Atkinson Hyperlegible Next">
-<text x="22" y="38" font-size="25" text-anchor="start" fill="#213547" font-weight="bold" >(A)  Normal pairing</text>
-<text x="410" y="38" font-size="25" text-anchor="start" fill="#213547" font-weight="bold" >(B)  Mispairing</text>
-<text x="800" y="38" font-size="25" text-anchor="start" fill="#213547" font-weight="bold" >(C)  Unequal crossing over</text>
-<text x="1230" y="38" font-size="25" text-anchor="start" fill="#213547" font-weight="bold" >(D)  Result of crossover</text>
-<g id="normal-pairing">
-<path d="M32 130 C85 130 84 165 108 165 S150 130 185 130 L295 130" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_0<rect x="187" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><rect x="225" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><path d="M32 200 C85 200 84 165 108 165 S150 200 185 200 L295 200" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_1<rect x="187" y="187" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><rect x="225" y="187" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<path d="M32 285 C85 285 84 320 108 320 S150 285 185 285 L295 285" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_2<rect x="187" y="272" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><rect x="225" y="272" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><path d="M32 355 C85 355 84 320 108 320 S150 355 185 355 L295 355" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_3<rect x="187" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><rect x="225" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<text x="180" y="430" font-size="25" text-anchor="middle" fill="#213547" font-weight="normal" >Tandem duplication</text>
-<path d="M165 402 L205 365 M165 402 L245 365" fill="none" stroke="#526879" stroke-width="2"/>
-</g>
-<g id="mispaired-four-chromatids">
-<path d="M442 130 C495 130 494 165 518 165 S560 130 595 130 L705 130" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_4<rect x="597" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="615.5" y="138" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">L</text><rect x="635" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="653.5" y="138" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">R</text><path d="M442 200 C495 200 494 165 518 165 S560 200 595 200 L705 200" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_5<rect x="597" y="187" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="615.5" y="208" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">L</text><rect x="635" y="187" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="653.5" y="208" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">R</text>
-<path d="M404 285 C457 285 456 320 480 320 S522 285 557 285 L667 285" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_6<rect x="559" y="272" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="577.5" y="293" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">L</text><rect x="597" y="272" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="615.5" y="293" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">R</text><path d="M404 355 C457 355 456 320 480 320 S522 355 557 355 L667 355" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_7<rect x="559" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="577.5" y="363" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">L</text><rect x="597" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/><text x="615.5" y="363" font-size="24" text-anchor="middle" fill="white" font-weight="normal" font-style="italic">R</text>
-</g>
-<path d="M742 245 L790 245" fill="none" stroke="#213547" stroke-width="2.8" marker-end="url(#arrow)"/>
-<g id="unequal-nonsister-exchange">
-<path d="M817 130 C858 130 858 165 884 165 S928 130 963 130 L1100 130" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_8
-<path d="M817 355 C858 355 858 320 884 320 S928 355 963 355 L1100 355" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_9
-<rect x="980" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="1018" y="117" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="942" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="980" y="342" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<path d="M817 200 C858 200 858 165 884 165 C930 165 948 213 976 213 C1005 213 1010 285 1040 285 L1100 285" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_10
-$chromatid_11
-<path d="M817 285 C858 285 858 320 884 320 C929 320 939 282 962 282 C996 282 1005 213 1030 213 L1100 213" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_12
-$chromatid_13
-$chromatid_14
-$chromatid_15
-<path d="M978 266 L999 277 M1020 201 L1029 225" fill="none" stroke="#f5dcb9" stroke-width="1.5"/>
-
-
-</g>
-<path d="M1150 245 L1210 245" fill="none" stroke="#213547" stroke-width="2.8" marker-end="url(#arrow)"/>
-<g id="four-products">
-<g id="product-1-2-copies">
-<path d="M1245 100 Q1280 97 1315 100 L1481 100" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_16
-
-<rect x="1375" y="87" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="1413" y="87" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<text x="1388" y="143" font-size="25" text-anchor="middle" fill="#213547" font-weight="normal" >Duplication</text>
-</g>
-<g id="product-2-1-copies">
-<path d="M1245 190 Q1280 187 1315 190 L1443 190" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_17
-
-$chromatid_18
-<rect x="1375" y="177" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<text x="1388" y="233" font-size="25" text-anchor="middle" fill="#213547" font-weight="normal" >Single copy</text>
-</g>
-<g id="product-3-3-copies">
-<path d="M1245 280 Q1280 277 1315 280 L1519 280" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_19
-
-$chromatid_20
-<rect x="1375" y="267" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="1413" y="267" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="1451" y="267" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<text x="1388" y="323" font-size="25" text-anchor="middle" fill="#213547" font-weight="normal" >Triplication</text>
-</g>
-<g id="product-4-2-copies">
-<path d="M1245 370 Q1280 367 1315 370 L1481 370" fill="none" stroke="white" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>$chromatid_21
-
-<rect x="1375" y="357" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<rect x="1413" y="357" width="37" height="26" rx="3" fill="#ae702c" stroke="#344651" stroke-width="0.9"/>
-<text x="1388" y="413" font-size="25" text-anchor="middle" fill="#213547" font-weight="normal" >Duplication</text>
-</g>
-</g>
-</g></svg>'''
+#============================================
+def _shoulder(x: float, y: float, neck: float) -> str:
+	"""Give each sister an authored path into and out of the shared centromere."""
+	return (f'M{x} {y} C{x+30} {y} {x+52} {neck} {x+80} {neck} '
+		f'S{x+130} {y} {x+160} {y}')
 
 
 #============================================
 def crossover() -> None:
-	"""Replace chromosome bodies while preserving every source arrangement."""
-	replacements = {}
-	for index, (path_d, color, centromere_x) in enumerate(CROSSOVER_PATHS):
+	"""Show the source's tandem-repeat products from conserved chromatids."""
+	upper_end = _shoulder(40, 180, 160) + ' C221 180 230 200 251 220'
+	lower_end = _shoulder(0, 260, 280) + ' H200 C221 260 230 240 251 220'
+	first_cut = svgpathtools.parse_path(upper_end).length()
+	second_cut = first_cut + REPEAT_LENGTH
+	length = first_cut + 120
+	half_repeat = REPEAT_LENGTH / 2
+	centromere = svgpathtools.parse_path(_shoulder(0, 180, 160))[0].length()
+	regions = ((0, 'proximal'), ((first_cut-half_repeat)/length, 'L'),
+		((first_cut+half_repeat)/length, 'R'), ((second_cut+half_repeat)/length, 'distal'))
+	blue = topology.chromosome('blue', length=length, centromere=centromere/length,
+		regions=regions)
+	violet = topology.homolog(blue, 'violet')
+	blue_pair, violet_pair = topology.replicate(blue), topology.replicate(violet)
+	inputs = (blue_pair.first, blue_pair.second, violet_pair.first, violet_pair.second)
+	blue_left, blue_right = topology.split(inputs[1], first_cut/length)
+	violet_left, violet_right = topology.split(inputs[2], second_cut/length)
+	single = topology.join(blue_left, violet_right)
+	triple = topology.join(violet_left, blue_right)
+	products = (inputs[0], single, triple, inputs[3])
+	topology.validate_conservation(inputs, products)
+	copy_lengths = tuple(sum(region.stop-region.start for region in topology.project_regions(model)
+		if region.region_id in ('L', 'R')) for model in products)
+	if any(not math.isclose(observed, count*REPEAT_LENGTH)
+		for observed, count in zip(copy_lengths, (2, 1, 3, 2))) or any(
+		len(topology.project_centromeres(model)) != 1 for model in products):
+		raise ValueError('Expected 2, 1, 3, and 2 copies with one centromere per product')
+	palette = {(source, region): REPEAT_COLOR if region in ('L', 'R') else color
+		for source, color in (('blue', '#287caf'), ('violet', '#6076b2'))
+		for _, region in regions}
+	body: list[str] = []
+
+	def pose(name: str, model: topology.Chromatid, path_d: str, *, attached: bool = False,
+		label_repeats: bool = False) -> parts.SvgPart:
 		curve = svgpathtools.parse_path(path_d)
-		length = curve.length()
-		regions = (svg_tools.chromosomes.Segment('', color, length),)
-		centromere_after = None
-		if centromere_x is not None:
-			# Source centerlines run left-to-right; retain their original joint x.
-			lower, upper = 0., 1.
-			for unused in range(48):
-				middle = (lower+upper)/2
-				if curve.point(middle).real < centromere_x:
-					lower = middle
-				else:
-					upper = middle
-			first_length = curve.cropped(0, (lower+upper)/2).length()
-			regions = (svg_tools.chromosomes.Segment('', color, first_length),
-				svg_tools.chromosomes.Segment('', color, length-first_length))
-			centromere_after = 1
-		centromeres = () if centromere_after is None else (svg_tools.chromosomes.Centromere(centromere_after),)
-		model = svg_tools.chromosomes.Chromosome(regions, centromeres=centromeres)
-		part = svg_tools.chromosomes.chromosome_path_part(f'crossover-{index}', model,
-			path_d, thickness=25, labels=False)
-		replacements[f'chromatid_{index}'] = part.fragment
-	result = string.Template(CROSSOVER_TEMPLATE).substitute(replacements)
-	root = svg_tools._xml.parse(result)
-	svg_tools.drawing.remove_canvas_background(root)
-	(ASSETS / 'unequal_tandem_crossover.drawn.svg').write_bytes(
-		lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='ascii', xml_declaration=True))
+		part = chromosomes.render_path(f'c53-{name}', model,
+			f'{path_d} H{curve.end.real + model.length-curve.length():.9f}',
+			width=CHROMATID_WIDTH, palette=palette, texture=False,
+			draw_centromeres=not attached)
+		body.append(part.fragment)
+		for index, (left, right) in enumerate(zip(topology.project_regions(model),
+			topology.project_regions(model)[1:]), start=1):
+			if (left.region_id, right.region_id) != ('L', 'R') or left.source_id != right.source_id:
+				continue
+			x, y = part.anchors[f'boundary_{index}']
+			tangent = curve.unit_tangent(curve.ilength(left.stop)) if left.stop < curve.length() else 1
+			delta = 1j * tangent * (CHROMATID_WIDTH/2 - 1)
+			body.append(drawing.line(x-delta.real, y-delta.imag, x+delta.real, y+delta.imag,
+				color='#56330f', width=1.7))
+		if label_repeats:
+			for index, region in enumerate(topology.project_regions(model)):
+				if region.region_id in ('L', 'R'):
+					x, y = part.anchors[f'segment_{index}']
+					body.append(drawing.text(x, y+8, region.region_id, size=22,
+						color='#ffffff', font=FONT))
+		return part
+
+	def belt(name: str, first: parts.SvgPart, second: parts.SvgPart) -> None:
+		first_x, first_y = first.anchors['centromere']
+		second_x, second_y = second.anchors['centromere']
+		if not math.isclose(first_x, second_x, abs_tol=.01):
+			raise ValueError('Sister poses must share one centromere belt')
+		part = chromosomes.centromere_part(f'c53-{name}', thickness=CHROMATID_WIDTH,
+			across=abs(first_y-second_y)+CHROMATID_WIDTH*1.3)
+		body.append(parts.transform(part, x=(first_x+second_x)/2, y=(first_y+second_y)/2).fragment)
+
+	def pairing(stage: str, upper_x: float, lower_x: float, *, label_repeats: bool = False) -> None:
+		paths = (_shoulder(upper_x, 110, 130), _shoulder(upper_x, 180, 160),
+			_shoulder(lower_x, 260, 280), _shoulder(lower_x, 330, 310))
+		chromatids = [pose(f'{stage}-{index}', model, centerline, attached=True,
+			label_repeats=label_repeats) for index, (model, centerline)
+			in enumerate(zip(inputs, paths))]
+		belt(f'{stage}-blue', *chromatids[:2])
+		belt(f'{stage}-violet', *chromatids[2:])
+		return chromatids
+
+	for x, value in ((20, '(A) Normal pairing'), (394, '(B) Mispairing'),
+		(790, '(C) Unequal crossing over'), (1210, '(D) Result of crossover')):
+		body.append(f'<text x="{x}" y="38" font-size="27" text-anchor="start" '
+			f'fill="{INK}" font-family="{FONT}" font-weight="bold">{value}</text>')
+	normal = pairing('normal', 24, 24)
+	body.append(drawing.text(198, 402, 'Tandem duplication', size=25, color=INK, font=FONT))
+	for index in (1, 2):
+		x, y = normal[-1].anchors[f'segment_{index}']
+		body.append(drawing.line(178, 374, x, y+CHROMATID_WIDTH/2, color=LEADER, width=2))
+	pairing('mispaired', 437, 397, label_repeats=True)
+	exchange_start = len(body)
+	upper_outer = pose('exchange-upper-outer', inputs[0], _shoulder(40, 110, 130), attached=True)
+	lower_outer = pose('exchange-lower-outer', inputs[3], _shoulder(0, 330, 310), attached=True)
+	upper_inner = pose('exchange-single', single, upper_end+' C272 240 281 260 302 260', attached=True)
+	lower_inner = pose('exchange-triple', triple, lower_end+' C272 200 281 180 302 180', attached=True)
+	belt('exchange-blue', upper_outer, upper_inner)
+	belt('exchange-violet', lower_inner, lower_outer)
+	body[exchange_start:] = [f'<g transform="translate(795 0)">{"".join(body[exchange_start:])}</g>']
+	for x in (740, 1147):
+		body.append(f'<path d="M{x} 220 h37 m-12 -9 l12 9 -12 9" fill="none" '
+			f'stroke="{INK}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>')
+	for index, (model, label) in enumerate(zip(products,
+		('Duplication', 'Single copy', 'Triplication', 'Duplication'))):
+		y = 95+90*index
+		pose(f'product-{index}', model, f'M1215 {y} h1')
+		body.append(drawing.text(1375, y+42, label, size=25, color=INK, font=FONT))
+	drawing.write_svg(ASSETS / 'unequal_tandem_crossover.drawn.svg', 1635, 430,
+		'Unequal crossing over expands or contracts a tandem duplication',
+		'Two homologs each have two sister chromatids. The inner nonsister chromatids cross '
+		'over inside misaligned repeats. From top to bottom, products have two, one, three, '
+		'and two repeat copies.', ''.join(body))
 
 
 #============================================
 def overview() -> None:
 	"""Retain ABCDE|FGH to ABCBCDE|FGH, BC emphasis, and source cut arrows."""
-	body = ''
-	for stage, sequence, y, joins, cuts in (
-		('Before', 'ABCDE|FGH', 60, (), (1, 3)),
-		('After', 'ABCBCDE|FGH', 220, (3, 5), ())):
-		body += svg_tools.drawing.text(48, y+43, stage, size=32,
-			color='#344651', anchor='start', font='Atkinson Hyperlegible Next')
-		regions = tuple(svg_tools.chromosomes.Segment(label,
-			'#B48CDE' if label in 'BC' else '#D9C9EF', 64)
-			for label in sequence.replace('|', ''))
-		model = svg_tools.chromosomes.Chromosome(regions,
-			centromeres=(svg_tools.chromosomes.Centromere(sequence.index('|')),))
-		layout = svg_tools.chromosomes.render_chromosome_layout('duplication-'+stage.lower(),
-			model, thickness=62, junctions=joins)
-		body += f'<g transform="translate(218 {y})">{layout.svg}'
+	base = topology.chromosome('overview-source', length=8, centromere=5/8,
+		regions=tuple((index/8, label) for index, label in enumerate('ABCDEFGH')))
+	left, rest = topology.split(base, 1/8)
+	bc, tail = topology.split(rest, 2/7)
+	after = topology.join(left, bc, topology.copy(bc, 'duplicated-bc'), tail)
+	if ''.join(region.region_id for region in topology.project_regions(after)) != 'ABCBCDEFGH':
+		raise ValueError('Duplication overview must insert one B/C copy')
+	body: list[str] = []
+	for stage, model, y, cuts in (
+		('Before', base, 60, (1, 3)), ('After', after, 220, ())):
+		body.append(drawing.text(48, y+43, stage, size=32, color='#344651',
+			anchor='start', font=FONT))
+		palette = {(span.source_id, span.region_id): '#B48CDE' if span.region_id in 'BC'
+			else '#D9C9EF' for span in topology.project_regions(model)}
+		part = chromosomes.render(f'duplication-{stage.lower()}', model,
+			points=((218, y+31), (858, y+31)), width=62, scale=64,
+			palette=palette, texture=False)
+		body.append(part.fragment)
+		for index, region in enumerate(topology.project_regions(model)):
+			x, label_y = part.anchors[f'segment_{index}']
+			body.append(drawing.text(x, label_y+9, region.region_id, size=25, color=INK, font=FONT))
 		for cut in cuts:
-			x = layout.boundaries[cut][0]
-			body += f'<path d="M {x} -32 V -12" stroke="#BD2929" stroke-width="4"/>'
-			body += f'<path d="M {x-7} -15 L {x} -3 L {x+7} -15 Z" fill="#BD2929"/>'
-		body += '</g>'
-	svg_tools.drawing.write_svg(ASSETS / 'duplication_overview.drawn.svg', 980, 340,
+			x, _ = part.anchors[f'boundary_{cut}']
+			body.append(f'<path d="M {x} {y-32} V {y-12}" stroke="#BD2929" stroke-width="4"/>')
+			body.append(f'<path d="M {x-7} {y-15} L {x} {y-3} L {x+7} {y-15} Z" fill="#BD2929"/>')
+	drawing.write_svg(ASSETS / 'duplication_overview.drawn.svg', 980, 340,
 		'Duplication', 'Source image001: ABCDE, centromere, FGH becomes ABCBCDE, '
 		'centromere, FGH. BC remains emphasized; source red cuts at A/B and C/D. '
 		'Hollow purple centromere markers and white joins are distinct. '
-		'Single chromatids; gene spacing and decorative bands are schematic.', body)
+		'Single chromatids; gene spacing and decorative bands are schematic.', ''.join(body))
 
 
 #============================================
 def copy_number() -> None:
 	"""Retain source image020 neck, interval position and length increase."""
-	body = ''
-	for stage, sequence, x in (('Before duplication', 'ABCDE', 160),
-		('After duplication', 'ABCCDE', 610)):
-		body += svg_tools.drawing.text(x-80, 40, stage, size=27,
-			color='#344651', anchor='start', font='Atkinson Hyperlegible Next')
-		# Source y: body 11..549, neck 150, interval 182..323; added copy 141 px.
-		# Half-scale source distances; letters remain an unmeasured teaching abstraction.
-		regions = [svg_tools.chromosomes.Segment('A', '#E2E2E2', 20.25),
-			svg_tools.chromosomes.Segment('', '#E2E2E2', 26.75),
-			svg_tools.chromosomes.Segment('', '#E2E2E2', 16)]
-		regions.extend(svg_tools.chromosomes.Segment(letter,
-			'#D6C9F0' if letter == 'C' else '#E2E2E2', 70.5 if letter == 'C' else 56.5)
-			for letter in sequence[2:])
-		regions[-1] = svg_tools.chromosomes.Segment('E', '#E2E2E2', 34)
-		model = svg_tools.chromosomes.Chromosome(tuple(regions),
-			centromeres=(svg_tools.chromosomes.Centromere(2),))
-		length = sum(region.length for region in regions)
-		part = svg_tools.chromosomes.chromosome_path_part('cnv-'+sequence, model,
-			f'M45 22.5 V{22.5+length}', thickness=45)
-		body += f'<g transform="translate({x} 75)">{part.fragment}</g>'
-		body += svg_tools.drawing.text(x+3, 75+62, 'B', size=25,
-			color='#344651', anchor='end', font='Atkinson Hyperlegible Next')
-	body += '<path d="M275 215 L575 215" stroke="#007A00" stroke-width="3" fill="none"/>'
-	body += svg_tools.drawing.text(300, 195, 'Copied interval', size=22,
-		color='#344651', anchor='start', font='Atkinson Hyperlegible Next')
-	svg_tools.drawing.write_svg(ASSETS / 'copy_number_interval.drawn.svg', 900, 460,
+	before = topology.chromosome('cnv-source', length=260, centromere=35/260,
+		regions=((0, 'A'), (20.25/260, 'B'), (47/260, 'C'), (117.5/260, 'D'), (174/260, 'E')))
+	left, c_and_tail = topology.split(before, 47/260)
+	c, tail = topology.split(c_and_tail, 70.5/(260-47))
+	after = topology.join(left, c, topology.copy(c, 'duplicated-c'), tail)
+	if [span.region_id for span in topology.project_regions(after)].count('C') != 2:
+		raise ValueError('Copy-number interval must contain two C copies after duplication')
+	if len(topology.project_centromeres(after)) != 1:
+		raise ValueError('Copy-number duplication must retain one source centromere')
+	body: list[str] = []
+	for name, stage, model, x in (('before', 'Before duplication', before, 160),
+		('after', 'After duplication', after, 610)):
+		body.append(drawing.text(x-80, 40, stage, size=27, color='#344651',
+			anchor='start', font=FONT))
+		palette = {(span.source_id, span.region_id): '#D6C9F0' if span.region_id == 'C'
+			else '#E2E2E2' for span in topology.project_regions(model)}
+		part = chromosomes.render(f'cnv-{name}', model,
+			points=((x+45, 98), (x+45, 98+model.length)), width=45,
+			palette=palette, texture=False)
+		body.append(part.fragment)
+		for index, region in enumerate(topology.project_regions(model)):
+			label_x, label_y = part.anchors[f'segment_{index}']
+			label_x += 55 if region.region_id == 'B' else 42
+			body.append(drawing.line(part.anchors[f'segment_{index}'][0]+CHROMATID_WIDTH/2,
+				label_y, label_x-8, label_y, color=LEADER, width=1.5))
+			body.append(drawing.text(label_x, label_y+8, region.region_id, size=25,
+				color='#344651', anchor='start', font=FONT))
+	body.append('<path d="M275 215 L575 215" stroke="#007A00" stroke-width="3" fill="none"/>')
+	body.append(drawing.text(300, 195, 'Copied interval', size=22, color='#344651',
+		anchor='start', font=FONT))
+	drawing.write_svg(ASSETS / 'copy_number_interval.drawn.svg', 900, 460,
 		'Copy number interval', 'Source image020: duplicated chromosome interval C; '
 		'ABCDE becomes ABCCDE. This preserves the existing lettered teaching abstraction; '
 		'letters and lengths are schematic, not measured cytological bands. '
-		'The original source neck is retained above C at the same proximal distance in both '
-		'chromosomes. Source body lengths 538 and 679 pixels are represented at half scale.', body)
+		'The original source neck is retained above B at the same proximal distance in both '
+		'chromosomes. Source body lengths 538 and 679 pixels are represented at half scale.', ''.join(body))
 
 
 OPSIN_TRACKS = '<g font-family="Atkinson Hyperlegible Next" fill="#242334"><g id="array-1"><text x="30" y="82" font-size="25">X chromosome: r + 1 g</text><path d="M35 135 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="110" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="145" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="110" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="145" text-anchor="middle" font-size="29" fill="white">g</text></g><g id="array-2"><text x="30" y="217" font-size="25">X chromosome: r + 2 g</text><path d="M35 270 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="245" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="280" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="245" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="280" text-anchor="middle" font-size="29" fill="white">g</text><rect x="460" y="245" width="140" height="50" rx="10" fill="#007A00"/><text x="530" y="280" text-anchor="middle" font-size="29" fill="white">g</text></g><g id="array-3"><text x="30" y="352" font-size="25">X chromosome: r + 3 g</text><path d="M35 405 H920" stroke="#655A85" stroke-width="9"/><rect x="100" y="380" width="140" height="50" rx="10" fill="#D40000"/><text x="170" y="415" text-anchor="middle" font-size="29" fill="white">r</text><rect x="280" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="350" y="415" text-anchor="middle" font-size="29" fill="white">g</text><rect x="460" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="530" y="415" text-anchor="middle" font-size="29" fill="white">g</text><rect x="640" y="380" width="140" height="50" rx="10" fill="#007A00"/><text x="710" y="415" text-anchor="middle" font-size="29" fill="white">g</text></g></g>'
@@ -237,25 +233,39 @@ def opsin_arrays() -> None:
 		710, 713, 733, 757, 765, 809)
 	purple_starts = (333, 351, 409, 449, 470, 487, 527, 581, 637, 663,
 		688, 713, 757)
-	regions = tuple(svg_tools.chromosomes.Segment('',
-		'#776098' if start in purple_starts else '#EDCF90', end-start)
-		for start, end in zip(boundaries, boundaries[1:]))
-	model = svg_tools.chromosomes.Chromosome(regions,
-		centromeres=(svg_tools.chromosomes.Centromere(boundaries.index(619)),))
-	part = svg_tools.chromosomes.chromosome_part('opsin-source-x', model,
-		thickness=42, texture=False, labels=False)
-	body = f'<g transform="translate(280 30)">{part.fragment}</g>'
-	body += svg_tools.drawing.text(250, 61, 'X', size=29,
-		color='#242334', anchor='middle', font='Atkinson Hyperlegible Next')
-	body += '<path d="M280 78 V95 L15 220 V280 H35 M280 95 L950 220 V280 H920" '
-	body += 'fill="none" stroke="#526879" stroke-width="2"/>'
-	body += f'<g transform="translate(0 180)">{OPSIN_TRACKS}</g>'
-	svg_tools.drawing.write_svg(ASSETS / 'opsin_arrays.drawn.svg', 1000, 680,
+	length = boundaries[-1]-boundaries[0]
+	regions = tuple(((start-boundaries[0])/length, f'band-{start}')
+		for start in boundaries[:-1])
+	model = topology.chromosome('X', length=length,
+		centromere=(619-boundaries[0])/length, regions=regions)
+	palette = {('X', f'band-{start}'): '#776098' if start in purple_starts else '#EDCF90'
+		for start in boundaries[:-1]}
+	part = chromosomes.render_path('opsin-source-x', model, f'M280 54 h{length}',
+		width=42, palette=palette, texture=False)
+	chromosome_x, chromosome_y = part.anchors['start']
+	body = [part.fragment,
+		drawing.text(247, 65, 'X', size=32, color=INK, font=FONT),
+		f'<path d="M{chromosome_x} {chromosome_y+24} V96 L32 172 V249 H20 '
+		f'M{chromosome_x} 96 L968 172 V249 H947" fill="none" stroke="{LEADER}" '
+		'stroke-width="2" stroke-linejoin="round"/>']
+	unit = 180
+	red = topology.chromosome('red-opsin', length=unit, genes={'r': 70/unit})
+	green = topology.chromosome('green-opsin', length=unit, genes={'g': 70/unit})
+	for count in (1, 2, 3):
+		array = topology.join(topology.copy(red, f'array-{count}-red'),
+			*(topology.copy(green, f'array-{count}-green-{index+1}') for index in range(count)))
+		genes = topology.project_genes(array)
+		if (tuple(gene.allele for gene in genes) != ('r',)+('g',)*count
+			or len({gene.copy_id for gene in genes}) != count+1):
+			raise ValueError('Expected one red opsin followed by distinct green opsin copies')
+	# The molecular arrays are source-authored teaching material; retain their geometry.
+	body.append(f'<g transform="translate(0 180)">{OPSIN_TRACKS}</g>')
+	drawing.write_svg(ASSETS / 'opsin_arrays.drawn.svg', 1000, 680,
 		'Red and green pigment gene arrays on the X chromosome',
 		'Source image004: banded whole X chromosome with source neck and left-tip locus '
 		'leaders to an expanded molecular region. One r gene followed by one, two, or three '
 		'g genes; original molecular gene tracks unchanged. Whole chromosome source bands '
-		'are illustration identities, not measured cytoband data. Expansion is not to scale.', body)
+		'are illustration identities, not measured cytoband data. Expansion is not to scale.', ''.join(body))
 
 
 #============================================

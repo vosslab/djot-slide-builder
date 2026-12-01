@@ -1,3 +1,16 @@
+## 2026-11-30
+
+### Fixes and Maintenance
+
+- Rebuild Genetics Lecture 12B-E chromosome schematics with the shared topology and SVG tools.
+  Correct source-backed polyploidy counts and hybrid genome states, preserve chromosome material
+  through sex-dosage and structural-variation figures, and map all 42 authored figures across
+  64 placements for regeneration and review.
+
+- Restore Red Dark `#D40000` throughout Genetics 12A and 13A for red highlights, including
+  next-class dates and the icebreaker. The shared prompt layout uses a white card with a blue
+  outline in Genetics so that text meets the 5.5:1 contrast target.
+
 ## 2026-11-25
 
 ### Additions and New Features
