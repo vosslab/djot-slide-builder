@@ -12,8 +12,9 @@ import pathlib
 import subprocess
 
 import svgpathtools
+from genetics.LECT12.djot import lect12e_opsin_recipes
 from svg_tools import chromosome_topology as topology
-from svg_tools import chromosomes, drawing, parts
+from svg_tools import annotations, chromosomes, drawing, parts
 
 REPO_ROOT = pathlib.Path(subprocess.check_output(
 	['git', 'rev-parse', '--show-toplevel'], text=True).strip())
@@ -68,15 +69,15 @@ def crossover() -> None:
 	body: list[str] = []
 
 	def pose(name: str, model: topology.Chromatid, path_d: str, *, attached: bool = False,
-		label_repeats: bool = False) -> parts.SvgPart:
+		hybrid_callout: tuple[float, float] | None = None) -> parts.SvgPart:
 		curve = svgpathtools.parse_path(path_d)
 		part = chromosomes.render_path(f'c53-{name}', model,
 			f'{path_d} H{curve.end.real + model.length-curve.length():.9f}',
 			width=CHROMATID_WIDTH, palette=palette, texture=False,
 			draw_centromeres=not attached)
 		body.append(part.fragment)
-		for index, (left, right) in enumerate(zip(topology.project_regions(model),
-			topology.project_regions(model)[1:]), start=1):
+		regions = topology.project_regions(model)
+		for index, (left, right) in enumerate(zip(regions, regions[1:]), start=1):
 			if (left.region_id, right.region_id) != ('L', 'R') or left.source_id != right.source_id:
 				continue
 			x, y = part.anchors[f'boundary_{index}']
@@ -84,12 +85,26 @@ def crossover() -> None:
 			delta = 1j * tangent * (CHROMATID_WIDTH/2 - 1)
 			body.append(drawing.line(x-delta.real, y-delta.imag, x+delta.real, y+delta.imag,
 				color='#56330f', width=1.7))
-		if label_repeats:
-			for index, region in enumerate(topology.project_regions(model)):
-				if region.region_id in ('L', 'R'):
-					x, y = part.anchors[f'segment_{index}']
-					body.append(drawing.text(x, y+8, region.region_id, size=22,
-						color='#ffffff', font=FONT))
+		hybrid = []
+		for index, region in enumerate(regions):
+			if region.region_id not in ('L', 'R'):
+				continue
+			if math.isclose(region.stop-region.start, REPEAT_LENGTH):
+				x, y = part.anchors[f'segment_{index}']
+				body.append(drawing.text(x, y+8, region.region_id, size=22,
+					color='#ffffff', font=FONT))
+			else:
+				hybrid.append((index, region.region_id))
+		if hybrid:
+			(_, first), (second_index, second) = hybrid
+			x, y = part.anchors[f'boundary_{second_index}']
+			label_x, label_y = (x, y-19) if hybrid_callout is None else hybrid_callout
+			if hybrid_callout is not None:
+				target_x, target_y = part.anchors[f'segment_{second_index}']
+				leader_y = label_y+4 if label_y < y else label_y-20
+				body.append(drawing.line(label_x, leader_y, target_x, target_y,
+					color=LEADER, width=1.8))
+			body.append(drawing.text(label_x, label_y, f'{first}/{second}', size=22, color=INK, font=FONT))
 		return part
 
 	def belt(name: str, first: parts.SvgPart, second: parts.SvgPart) -> None:
@@ -101,11 +116,11 @@ def crossover() -> None:
 			across=abs(first_y-second_y)+CHROMATID_WIDTH*1.3)
 		body.append(parts.transform(part, x=(first_x+second_x)/2, y=(first_y+second_y)/2).fragment)
 
-	def pairing(stage: str, upper_x: float, lower_x: float, *, label_repeats: bool = False) -> None:
+	def pairing(stage: str, upper_x: float, lower_x: float) -> list[parts.SvgPart]:
 		paths = (_shoulder(upper_x, 110, 130), _shoulder(upper_x, 180, 160),
 			_shoulder(lower_x, 260, 280), _shoulder(lower_x, 330, 310))
-		chromatids = [pose(f'{stage}-{index}', model, centerline, attached=True,
-			label_repeats=label_repeats) for index, (model, centerline)
+		chromatids = [pose(f'{stage}-{index}', model, centerline, attached=True)
+			for index, (model, centerline)
 			in enumerate(zip(inputs, paths))]
 		belt(f'{stage}-blue', *chromatids[:2])
 		belt(f'{stage}-violet', *chromatids[2:])
@@ -120,12 +135,14 @@ def crossover() -> None:
 	for index in (1, 2):
 		x, y = normal[-1].anchors[f'segment_{index}']
 		body.append(drawing.line(178, 374, x, y+CHROMATID_WIDTH/2, color=LEADER, width=2))
-	pairing('mispaired', 437, 397, label_repeats=True)
+	pairing('mispaired', 437, 397)
 	exchange_start = len(body)
 	upper_outer = pose('exchange-upper-outer', inputs[0], _shoulder(40, 110, 130), attached=True)
 	lower_outer = pose('exchange-lower-outer', inputs[3], _shoulder(0, 330, 310), attached=True)
-	upper_inner = pose('exchange-single', single, upper_end+' C272 240 281 260 302 260', attached=True)
-	lower_inner = pose('exchange-triple', triple, lower_end+' C272 200 281 180 302 180', attached=True)
+	upper_inner = pose('exchange-single', single, upper_end+' C272 240 281 260 302 260',
+		attached=True, hybrid_callout=(274, 297))
+	lower_inner = pose('exchange-triple', triple, lower_end+' C272 200 281 180 302 180',
+		attached=True, hybrid_callout=(246, 151))
 	belt('exchange-blue', upper_outer, upper_inner)
 	belt('exchange-violet', lower_inner, lower_outer)
 	body[exchange_start:] = [f'<g transform="translate(795 0)">{"".join(body[exchange_start:])}</g>']
@@ -140,84 +157,54 @@ def crossover() -> None:
 	drawing.write_svg(ASSETS / 'unequal_tandem_crossover.drawn.svg', 1635, 430,
 		'Unequal crossing over expands or contracts a tandem duplication',
 		'Two homologs each have two sister chromatids. The inner nonsister chromatids cross '
-		'over inside misaligned repeats. From top to bottom, products have two, one, three, '
-		'and two repeat copies.', ''.join(body))
-
-
-#============================================
-def overview() -> None:
-	"""Retain ABCDE|FGH to ABCBCDE|FGH, BC emphasis, and source cut arrows."""
-	base = topology.chromosome('overview-source', length=8, centromere=5/8,
-		regions=tuple((index/8, label) for index, label in enumerate('ABCDEFGH')))
-	left, rest = topology.split(base, 1/8)
-	bc, tail = topology.split(rest, 2/7)
-	after = topology.join(left, bc, topology.copy(bc, 'duplicated-bc'), tail)
-	if ''.join(region.region_id for region in topology.project_regions(after)) != 'ABCBCDEFGH':
-		raise ValueError('Duplication overview must insert one B/C copy')
-	body: list[str] = []
-	for stage, model, y, cuts in (
-		('Before', base, 60, (1, 3)), ('After', after, 220, ())):
-		body.append(drawing.text(48, y+43, stage, size=32, color='#344651',
-			anchor='start', font=FONT))
-		palette = {(span.source_id, span.region_id): '#B48CDE' if span.region_id in 'BC'
-			else '#D9C9EF' for span in topology.project_regions(model)}
-		part = chromosomes.render(f'duplication-{stage.lower()}', model,
-			points=((218, y+31), (858, y+31)), width=62, scale=64,
-			palette=palette, texture=False)
-		body.append(part.fragment)
-		for index, region in enumerate(topology.project_regions(model)):
-			x, label_y = part.anchors[f'segment_{index}']
-			body.append(drawing.text(x, label_y+9, region.region_id, size=25, color=INK, font=FONT))
-		for cut in cuts:
-			x, _ = part.anchors[f'boundary_{cut}']
-			body.append(f'<path d="M {x} {y-32} V {y-12}" stroke="#BD2929" stroke-width="4"/>')
-			body.append(f'<path d="M {x-7} {y-15} L {x} {y-3} L {x+7} {y-15} Z" fill="#BD2929"/>')
-	drawing.write_svg(ASSETS / 'duplication_overview.drawn.svg', 980, 340,
-		'Duplication', 'Source image001: ABCDE, centromere, FGH becomes ABCBCDE, '
-		'centromere, FGH. BC remains emphasized; source red cuts at A/B and C/D. '
-		'Hollow purple centromere markers and white joins are distinct. '
-		'Single chromatids; gene spacing and decorative bands are schematic.', ''.join(body))
+		'over inside misaligned repeats. L and R label intact repeats; L/R and R/L each label '
+		'one recombinant repeat. From top to bottom, products have two, one, three, and two '
+		'repeat copies.', ''.join(body))
 
 
 #============================================
 def copy_number() -> None:
-	"""Retain source image020 neck, interval position and length increase."""
-	before = topology.chromosome('cnv-source', length=260, centromere=35/260,
-		regions=((0, 'A'), (20.25/260, 'B'), (47/260, 'C'), (117.5/260, 'D'), (174/260, 'E')))
-	left, c_and_tail = topology.split(before, 47/260)
-	c, tail = topology.split(c_and_tail, 70.5/(260-47))
-	after = topology.join(left, c, topology.copy(c, 'duplicated-c'), tail)
-	if [span.region_id for span in topology.project_regions(after)].count('C') != 2:
-		raise ValueError('Copy-number interval must contain two C copies after duplication')
+	"""Duplicate a labeled locus and render both copies with native gene cards."""
+	letters = 'ABCDE'
+	edges = (0, 86, 172, 246, 316, 402)
+	length = edges[-1]
+	c_start, c_end = edges[2:4]
+	before = topology.chromosome('cnv-source', length=length, centromere=edges[1]/length,
+		regions=tuple((start/length, gene) for start, gene in zip(edges[:-1], letters, strict=True)),
+		genes={gene: (start+stop)/(2*length)
+			for gene, start, stop in zip(letters, edges[:-1], edges[1:], strict=True)})
+	prefix, tail = topology.split(before, c_end/length)
+	_, c = topology.split(prefix, c_start/c_end)
+	after = topology.join(prefix, topology.copy(c, 'duplicated-c'), tail)
+	if ''.join(gene.allele for gene in topology.project_genes(after)) != 'ABCCDE':
+		raise ValueError('Copy-number duplication must add exactly one C to ABCDE')
 	if len(topology.project_centromeres(after)) != 1:
 		raise ValueError('Copy-number duplication must retain one source centromere')
+	palette = {(before.id, gene): '#AE94D5' if gene == 'C' else '#A5B1BD' for gene in letters}
+	cards = dict.fromkeys(palette, '#FFFFFF')
+	width = 52
+	top = 103
+	before_x, after_x = 107, 373
 	body: list[str] = []
-	for name, stage, model, x in (('before', 'Before duplication', before, 160),
-		('after', 'After duplication', after, 610)):
-		body.append(drawing.text(x-80, 40, stage, size=27, color='#344651',
-			anchor='start', font=FONT))
-		palette = {(span.source_id, span.region_id): '#D6C9F0' if span.region_id == 'C'
-			else '#E2E2E2' for span in topology.project_regions(model)}
-		part = chromosomes.render(f'cnv-{name}', model,
-			points=((x+45, 98), (x+45, 98+model.length)), width=45,
-			palette=palette, texture=False)
+	for stage, model, x in (('Before', before, before_x), ('After', after, after_x)):
+		body.append(drawing.text(x, 41, stage, size=30, color=INK, font=FONT))
+		body.append(drawing.text(x, 74, 'duplication', size=30, color=INK, font=FONT))
+		part = chromosomes.render_path(f'cnv-{stage.lower()}', model,
+			f'M{x} {top} v{model.length}', width=width, palette=palette, gene_palette=cards,
+			marker_size=(24, 75), texture=False)
 		body.append(part.fragment)
-		for index, region in enumerate(topology.project_regions(model)):
-			label_x, label_y = part.anchors[f'segment_{index}']
-			label_x += 55 if region.region_id == 'B' else 42
-			body.append(drawing.line(part.anchors[f'segment_{index}'][0]+CHROMATID_WIDTH/2,
-				label_y, label_x-8, label_y, color=LEADER, width=1.5))
-			body.append(drawing.text(label_x, label_y+8, region.region_id, size=25,
-				color='#344651', anchor='start', font=FONT))
-	body.append('<path d="M275 215 L575 215" stroke="#007A00" stroke-width="3" fill="none"/>')
-	body.append(drawing.text(300, 195, 'Copied interval', size=22, color='#344651',
-		anchor='start', font=FONT))
-	drawing.write_svg(ASSETS / 'copy_number_interval.drawn.svg', 900, 460,
-		'Copy number interval', 'Source image020: duplicated chromosome interval C; '
-		'ABCDE becomes ABCCDE. This preserves the existing lettered teaching abstraction; '
-		'letters and lengths are schematic, not measured cytological bands. '
-		'The original source neck is retained above B at the same proximal distance in both '
-		'chromosomes. Source body lengths 538 and 679 pixels are represented at half scale.', ''.join(body))
+	original_y = top + (c_start+c_end)/2
+	for gene in topology.project_genes(after):
+		if gene.allele == 'C':
+			body.append(annotations.connector(
+				[(before_x+width/2+9, original_y), (after_x-width/2-9, top+gene.position)],
+				color=INK, stroke_width=2.5, head_size=14).fragment)
+	body.append(drawing.text((before_x+after_x)/2, original_y-19, 'Copied interval',
+		size=24, color=INK, font=FONT))
+	drawing.write_svg(ASSETS / 'copy_number_interval.drawn.svg', 480, 601,
+		'Copy number interval', 'The chromosome with loci A, B, C, D, E gains a second C '
+		'beside the first and retains its centromere between A and B. Both C copies are labeled '
+		'and shown in purple. Locus spacing and chromosome length are schematic.', ''.join(body))
 
 
 OPSIN_TRACKS = REPO_ROOT / 'genetics/LECT12/djot/source_artwork/lect12e/opsin_tracks.drawn.svg'
@@ -272,11 +259,11 @@ def opsin_arrays() -> None:
 
 #============================================
 def main() -> None:
-	"""Regenerate only whole-chromosome schematic consumers."""
-	overview()
+	"""Regenerate the whole-chromosome figures and opsin locus schematics."""
 	copy_number()
 	crossover()
 	opsin_arrays()
+	lect12e_opsin_recipes.build(ASSETS)
 
 
 if __name__ == '__main__':

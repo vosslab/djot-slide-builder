@@ -136,6 +136,8 @@ One possible result of chromosomal breakage is for a fragment to join a non-homo
 
 ![Slide image 7](assets/lect12d-chromo_alter_1-deletions/image_007.png)
 
+=== include: youtube_cri_du_chat.djot
+
 === layout: section
 
 # Deletions\: how do they happen?
@@ -282,424 +284,53 @@ When the deletions are heterozygous with each allele, the results on the next sl
 
 Infer the gene order.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Deletion Mapping*
+# Deletion Mapping
 
-@left
+@body
 
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
+![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_prompt.png)
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | \_ | \_ | \_ | \_ | \_ | \_ |
+A minus means the deletion uncovers that gene. Match each row to the numbered positions.
 
-@right
+=== layout: one-panel
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
+# Place B and E
 
-- + = wildtype phenotype; the wildtype allele is present.
-- - = mutant phenotype; the wildtype allele is missing.
+@body
 
-=== layout: two-panels
+![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_end.png)
 
-# *Deletion Mapping*
+Del 1 extends Del 2 to the left by B. Del 3 extends Del 2 to the right by E.
 
-@left
+*B \_ \_ E \_ \_*
 
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
+=== layout: one-panel
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | ? | \_ | \_ | \_ | \_ | \_ |
+# Place A, C, and D
 
-@right
+@body
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 1 and Del 2]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
+![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_middle.png)
 
+From Del 3 to Del 4, A drops out at position 2 and D enters at position 5. C remains at position 3.
 
-=== layout: two-panels
+*B A C E D \_*
 
-# *Deletion Mapping*
+=== layout: one-panel
 
-@left
+# Place F and check the order
 
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
+@body
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | \_ | \_ | \_ | \_ | \_ |
+![Del 1 uncovers A, B, C at positions 1-3. Del 2 uncovers A, C at positions 2-3. Del 3 uncovers A, C, E at positions 2-4. Del 4 uncovers C, D, E at positions 3-5. Del 5 uncovers D, E, F at positions 4-6.](assets/lect12d-chromo_alter_1-deletions/bpq/bands_finish.png)
 
-@right
+Del 5 covers positions 4-6 and uncovers E, D, and F. F goes at position 6.
 
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 1 and Del 2]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
+*B A C E D F*
 
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | \_ | \_ | ? | \_ | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 2 and Del 3]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | \_ | \_ | [_e_]{color=#D40000} | \_ | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 2 and Del 3]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | ? | \_ | [_e_]{color=#D40000} | ? | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 3 and Del 4]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | ? | \_ | [_e_]{color=#D40000} | ? | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 3 and Del 4]{color=#D40000}]{colspan=7 border=none} |
-| [[missing in Del 3]{color=#007A00}]{colspan=7 border=none} |
-| [[present in Del 4]{color=#007A00}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | \_ | [_e_]{color=#D40000} | ? | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 3 and Del 4]{color=#D40000}]{colspan=7 border=none} |
-| [[missing in Del 3]{color=#007A00}]{colspan=7 border=none} |
-| [[present in Del 4]{color=#007A00}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | \_ | [_e_]{color=#D40000} | ? | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 3 and Del 4]{color=#D40000}]{colspan=7 border=none} |
-| [[present in Del 3]{color=#B74300}]{colspan=7 border=none} |
-| [[missing in Del 4]{color=#B74300}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | \_ | [_e_]{color=#D40000} | [_d_]{color=#D40000} | \_ |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 3 and Del 4]{color=#D40000}]{colspan=7 border=none} |
-| [[present in Del 3]{color=#B74300}]{colspan=7 border=none} |
-| [[missing in Del 4]{color=#B74300}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | ? | [_e_]{color=#D40000} | [_d_]{color=#D40000} | ? |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 4 and Del 5]{color=#D40000}]{colspan=7 border=none} |
-| [[missing in Del 4]{color=#007A00}]{colspan=7 border=none} |
-| [[present in Del 5]{color=#007A00}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | [_c_]{color=#D40000} | [_e_]{color=#D40000} | [_d_]{color=#D40000} | ? |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 4 and Del 5]{color=#D40000}]{colspan=7 border=none} |
-| [[missing in Del 4]{color=#007A00}]{colspan=7 border=none} |
-| [[present in Del 5]{color=#007A00}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | [_c_]{color=#D40000} | [_e_]{color=#D40000} | [_d_]{color=#D40000} | ? |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 4 and Del 5]{color=#D40000}]{colspan=7 border=none} |
-| [[present in Del 4]{color=#B74300}]{colspan=7 border=none} |
-| [[missing in Del 5]{color=#B74300}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | [_c_]{color=#D40000} | [_e_]{color=#D40000} | [_d_]{color=#D40000} | [_f_]{color=#D40000} |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[compare Del 4 and Del 5]{color=#D40000}]{colspan=7 border=none} |
-| [[present in Del 4]{color=#B74300}]{colspan=7 border=none} |
-| [[missing in Del 5]{color=#B74300}]{colspan=7 border=none} |
-
-
-=== layout: two-panels
-
-# *Deletion Mapping*
-
-@left
-
-![Five deleted intervals aligned to chromosome positions 1 through 6](assets/lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg)
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Position | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gene | [_b_]{color=#D40000} | [_a_]{color=#D40000} | [_c_]{color=#D40000} | [_e_]{color=#D40000} | [_d_]{color=#D40000} | [_f_]{color=#D40000} |
-
-@right
-
-{table-style=working column-widths="4,1,1,1,1,1,1" padding="0pt 4pt"}
-| Deletion | _a_ | _b_ | _c_ | _d_ | _e_ | _f_ |
-| --- | --- | --- | --- | --- | --- | --- |
-| Del 1 | - | - | - | + | + | + |
-| Del 2 | - | + | - | + | + | + |
-| Del 3 | - | + | - | + | - | + |
-| Del 4 | + | + | - | - | - | + |
-| Del 5 | + | + | + | - | - | - |
-| [[final answer!]{color=#D40000}]{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-| []{colspan=7 border=none} |
-
+Check each row. The genes marked minus must fill exactly its colored span.
 
 === layout: one-panel
 
@@ -708,7 +339,5 @@ Infer the gene order.
 @body
 
 - I don&#8217;t always give the nice gene deletion picture, so it takes a different skill to map the gene order.
-- Some older questions 6.14, 6.15, and 6.16 in the book.
-  - answers to book questions, are at the end of the slides
 - I will go through a couple of examples, then you can try it yourself.
-
+- The worked answer to book problem 8.14 is at the end of the slides.

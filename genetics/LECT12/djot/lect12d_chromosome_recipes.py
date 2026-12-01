@@ -375,18 +375,6 @@ def _palette(model: topology.Chromatid,
 		for span in model.spans for region in span.source.regions}
 
 
-def _gene_palette(model: topology.Chromatid,
-	palette: dict[tuple[str, str], str]) -> dict[tuple[str, str], str]:
-	"""Fill each allele card from the authored source region that carries it."""
-	gene_colors = {}
-	for source in {span.source.id: span.source for span in model.spans}.values():
-		for gene in source.genes:
-			region = next(region for region in source.regions
-				if region.start <= gene.position <= region.stop)
-			gene_colors[(source.id, gene.locus_id)] = palette[(source.id, region.id)]
-	return gene_colors
-
-
 def _derived_rods() -> dict[str, tuple[topology.Chromatid, dict[tuple[str, str], str]]]:
 	"""Build every displayed rearrangement from the source rod it depicts."""
 	def source(stem: str, index: int) -> tuple[topology.Chromatid, dict[str, dict[str, str]]]:
@@ -498,14 +486,12 @@ def render_rods() -> None:
 		root = svg_tools._xml.read(BACKDROP_PATHS[stem])
 		for name, _regions, _centromere, thickness, _joins in models:
 			model, palette = rods[name]
-			gene_palette = _gene_palette(model, palette)
-			if stem.endswith('_overview'):
-				gene_palette = dict.fromkeys(gene_palette, lect12d_topology_recipes.OVERVIEW_GENE_FILL)
 			# Keep the source's exact rod length and anchor positions, while leaving
 			# enough longitudinal space for locus cards between slim collars.
 			body_width = thickness * .65
 			part = chromosomes.render_path(name, model, f'M0 0 H{model.length}',
-				width=body_width, palette=palette, gene_palette=gene_palette,
+				width=body_width, palette=palette,
+				gene_palette=lect12d_topology_recipes.gene_card_palette(model),
 				marker_size=(16, body_width * 1.3))
 			placeholder = root.find('.//' + NS + 'g[@data-chromosome="' + name + '"]')
 			placeholder.append(svg_tools._xml.parse('<g xmlns="http://www.w3.org/2000/svg">'

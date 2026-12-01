@@ -4,387 +4,65 @@
 
 === layout: one-panel
 
-# *Deletion Quiz Question*
+# Find the order of six genes
 
 @body
 
-- A total of six genes A, B, C, D, E, and F are closely linked in a single chromosome, but their order is unknown.
-- A total of five deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, C, D, E, and F;
-  - Deletion #2 uncovers the five genes A, B, C, D, and E;
-  - Deletion #3 uncovers the three genes A, D, and F;
-  - Deletion #4 uncovers the four genes A, C, D, and F;
-  - Deletion #5 uncovers the four genes A, B, C, and E;
-- What the correct order for the six genes?
-  - Hint\: the first gene on the end is gene B.
+![Del 1 uncovers E, F, M, Z at positions 2-5. Del 2 uncovers G, Z at positions 5-6. Del 3 uncovers D, F, M at positions 1-3. Del 4 uncovers D, E, F, M, Z at positions 1-5. Del 5 uncovers E, F, Z at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/six_prompt.png)
+
+Which gene goes in each numbered position?
 
 === layout: one-panel
 
-# *Deletion Quiz Question*
+# Find the left two genes
 
 @body
 
-- [Step 1\: Simplify the Information]{color=red}
-- A total of six genes A, B, C, D, E, and F are closely linked in a single chromosome, but their order is unknown.
-- A total of five deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, C, D, E, and F;
-  - Deletion #2 uncovers the five genes A, B, C, D, and E;
-  - Deletion #3 uncovers the three genes A, D, and F;
-  - Deletion #4 uncovers the four genes A, C, D, and F;
-  - Deletion #5 uncovers the four genes A, B, C, and E;
-- What the correct order for the six genes?
-  - Hint\: the first gene on the end is gene B.
+![Del 1 uncovers E, F, M, Z at positions 2-5. Del 2 uncovers G, Z at positions 5-6. Del 3 uncovers D, F, M at positions 1-3. Del 4 uncovers D, E, F, M, Z at positions 1-5. Del 5 uncovers E, F, Z at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/six_left.png)
+
+Del 4 extends Del 1 to the left by D. Del 1 extends Del 5 to the left by M.
+
+*D M \_ \_ \_ \_*
 
 === layout: one-panel
 
-# *Deletion Quiz Question*
+# Fill position 3
 
 @body
 
-- [Step 1\: Simplify the Information]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - Del#2\: A, B, C, D, E;
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-  - Hint\: the first gene on the end is gene B.
+![Del 1 uncovers E, F, M, Z at positions 2-5. Del 2 uncovers G, Z at positions 5-6. Del 3 uncovers D, F, M at positions 1-3. Del 4 uncovers D, E, F, M, Z at positions 1-5. Del 5 uncovers E, F, Z at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/six_third.png)
+
+Del 3 uncovers D, F, and M at positions 1-3. With D and M placed, F goes in position 3.
+
+*D M F \_ \_ \_*
 
 === layout: one-panel
 
-# *Deletion Quiz Question*
+# Use the overlap at position 5
 
 @body
 
-- [Step 2\: Create a template]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - Del#2\: A, B, C, D, E;
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-  - Hint\: the first gene on the end is gene B.
+![Del 1 uncovers E, F, M, Z at positions 2-5. Del 2 uncovers G, Z at positions 5-6. Del 3 uncovers D, F, M at positions 1-3. Del 4 uncovers D, E, F, M, Z at positions 1-5. Del 5 uncovers E, F, Z at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/six_finish.png)
+
+Del 2 and Del 5 share only Z. Their spans meet at position 5.
+
+G fills position 6 in Del 2. E fills position 4 in Del 5.
+
+*D M F E Z G*
 
 === layout: one-panel
 
-# *Deletion Quiz Question*
+# Check the six-gene order
 
 @body
 
-- [Step 2\: Create a template]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - Del#2\: A, B, C, D, E;
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-  - Hint\: the first gene on the end is gene B.
-- Six genes, starts with B
-- B \_ \_ \_ \_ \_
+![Del 1 uncovers E, F, M, Z at positions 2-5. Del 2 uncovers G, Z at positions 5-6. Del 3 uncovers D, F, M at positions 1-3. Del 4 uncovers D, E, F, M, Z at positions 1-5. Del 5 uncovers E, F, Z at positions 3-5.](assets/lect12d-chromo_alter_1-deletions/bpq/six_prompt.png)
 
-=== layout: one-panel
+*D M F E Z G*
 
-# *Deletion Quiz Question*
+Del 1 covers M-F-E-Z, Del 2 covers Z-G, and Del 3 covers D-M-F.
 
-@body
-
-- [Step 3\: Note the deletions that contain the first gene]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#800080}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - [Del#5\: A, B, C, E;]{color=#800080}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- B \_ \_ \_ \_ \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 4\: Analyze the deletions that contain the first gene]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#800080}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - [Del#5\: A, B, C, E;]{color=#800080}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Well B is next to (ACE) with #5 and (ACDE) with #2 &#8594; B (ACE) D is the start
-- B \_ \_ \_ \_ \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 4\: Analyze the deletions that contain the first gene]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#800080}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - [Del#5\: A, B, C, E;]{color=#800080}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- For Deletion #5, we can have any of the following BACE, BAEC, BEAC, BECA, BCAE, BCEA, so I just write B (ACE)
-- B \_ \_ \_ \_ \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 4\: Analyze the deletions that contain the first gene]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#800080}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - [Del#5\: A, B, C, E;]{color=#800080}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- For Deletion #5, we can have any of the following BACE, BAEC, BEAC, BECA, BCAE, BCEA, so I just write B (ACE)
-- B (ACE)  \_ \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 4\: Analyze the deletions that contain the first gene]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#800080}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - [Del#5\: A, B, C, E;]{color=#800080}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Del#2 is Del#5 with extra gene D. Therefore the D has to come after the B(ACE) part and we know gene 5.
-- B (ACE) D \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 5\: Analyze the deletions that contain only two of the three unordered genes (ACE)]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - Del#3\: A, D, F;
-  - [Del#4\: A, C, D, F;]{color=#800080}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- B (ACE) D \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 5\: Analyze the deletions that contain only two of the three unordered genes (ACE)]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - Del#3\: A, D, F;
-  - [Del#4\: A, C, D, F;]{color=#800080}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Del#4 tells us the A,C are next to D (and F). If A,C are next to D, then
-  - &#8594; E is next to B
-- B (ACE) D \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 5\: Analyze the deletions that contain only two of the three unordered genes (ACE)]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - Del#3\: A, D, F;
-  - [Del#4\: A, C, D, F;]{color=#800080}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Del#4 tells us the A,C are next to D (and F). If A,C are next to D, then
-  - &#8594; E is next to B
-- B E (AC) D \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 6\: Note the only unassigned gene is F and there is only one blank]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - Del#3\: A, D, F;
-  - [Del#4\: A, C, D, F;]{color=#800080}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- F is the only gene unassigned and we only have one open blank, so fill it in
-- B E (AC) D \_
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 6\: Note the only unassigned gene is F and there is only one blank]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - Del#3\: A, D, F;
-  - [Del#4\: A, C, D, F;]{color=#800080}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- F is the only gene unassigned and we only have one open blank, so fill it in
-- B E (AC) D F
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 7\: Analyze the deletions that contain only one of the two unordered genes (AC)]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - [Del#3\: A, D, F;]{color=#800080}
-  - [Del#4\: A, C, D, F;]{color=#B2B2B2}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Del#3 tells us that D is next to A not C
-- B E (AC) D F
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 7\: Analyze the deletions that contain only one of the two unordered genes (AC)]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - [Del#2\: A, B, C, D, E;]{color=#B2B2B2}
-  - [Del#3\: A, D, F;]{color=#800080}
-  - [Del#4\: A, C, D, F;]{color=#B2B2B2}
-  - [Del#5\: A, B, C, E;]{color=#B2B2B2}
-  - [Hint\: the first gene on the end is gene B.]{color=#B2B2B2}
-- Del#3 tells us that D is next to A not C
-- B E C A D F
-
-=== layout: one-panel
-
-# *Check Your Answer*
-
-@body
-
-- Deletion question can be hard to find the answer.
-- But once you have an answer, it is [really easy to check if it is correct]{color=red}!
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - Del#1\: A, C, D, E, F;
-  - Del#2\: A, B, C, D, E;
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-- Answer\:
-- B E C A D F
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; [Del#1\: A, C, D, E, F;]{color=orange}
-  - Del#2\: A, B, C, D, E;
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-- Answer\:
-- B [E C A D F]{color=orange}
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; Del#1\: A, C, D, E, F;
-  - &#10004; [Del#2\: A, B, C, D, E;]{color=#00A933}
-  - Del#3\: A, D, F;
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-- Answer\:
-- [B E C A D]{color=#00A933} F
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; Del#1\: A, C, D, E, F;
-  - &#10004; Del#2\: A, B, C, D, E;
-  - &#10004; [Del#3\: A, D, F;]{color=orange}
-  - Del#4\: A, C, D, F;
-  - Del#5\: A, B, C, E;
-- Answer\:
-- B E C [A D F]{color=orange}
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; Del#1\: A, C, D, E, F;
-  - &#10004; Del#2\: A, B, C, D, E;
-  - &#10004; Del#3\: A, D, F;
-  - &#10004; [Del#4\: A, C, D, F;]{color=#00A933}
-  - Del#5\: A, B, C, E;
-- Answer\:
-- B E [C A D F]{color=#00A933}
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; Del#1\: A, C, D, E, F;
-  - &#10004; Del#2\: A, B, C, D, E;
-  - &#10004; Del#3\: A, D, F;
-  - &#10004; Del#4\: A, C, D, F;
-  - &#10004; [Del#5\: A, B, C, E;]{color=orange}
-- Answer\:
-- [B E C A]{color=orange} D F
-
-=== layout: one-panel
-
-# *Deletion Quiz Question*
-
-@body
-
-- [Step 8\: Double check the deletions]{color=red}
-  - &#10004; Del#1\: A, C, D, E, F;
-  - &#10004; Del#2\: A, B, C, D, E;
-  - &#10004; Del#3\: A, D, F;
-  - &#10004; Del#4\: A, C, D, F;
-  - &#10004; Del#5\: A, B, C, E;
-  - all of them work!
-- Answer\:
-- B E C A D F
+Del 4 covers D-M-F-E-Z, and Del 5 covers F-E-Z.
 
 === layout: one-panel
 
@@ -396,112 +74,41 @@
   - and a translocation meiosis question, if we get that far today.
 
 === layout: one-panel
-@replaceme
 
-# *Challenge Yourself*
-
-@body
-
-- A total of nine genes A, B, C, D, E, F, G, H, and J are closely linked in a single chromosome, but their order is unknown.
-- A total of six deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, D, E, F, and H;
-  - Deletion #2 uncovers the four genes B, D, G, and J;
-  - Deletion #3 uncovers the five genes B, D, E, F, and H;
-  - Deletion #4 uncovers the four genes A, C, E, and H;
-  - Deletion #5 uncovers the two genes B and G;
-  - Deletion #6 uncovers the five genes B, D, E, F, and G;
-- What the correct order for the nine genes?
-  - Hint\: the first gene on the end is gene C.
-
-=== layout: one-panel
-@replaceme
-
-# *Really Challenge Yourself*
+# Challenge Yourself
 
 @body
 
-- A total of twenty genes A, B, C, D, E, F, G, H, J, K, M, P, Q, R, S, T, W, X, Y, and Z are closely linked in a single chromosome, but their order is unknown.
-- A total of seventeen deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, D, F, M, and Z;
-  - Deletion #2 uncovers the three genes B, J, and S;
-  - Deletion #3 uncovers the five genes E, F, H, M, and Y;
-  - Deletion #4 uncovers the five genes B, C, J, P, and S;
-  - Deletion #5 uncovers the two genes K and R;
-  - Deletion #6 uncovers the four genes C, J, P, and S;
-  - Deletion #7 uncovers the four genes A, D, R, and W;
-  - Deletion #8 uncovers the four genes E, F, M, and Z;
-  - Deletion #9 uncovers the five genes A, K, Q, R, and W;
-  - Deletion #10 uncovers the five genes C, G, P, S, and T;
-  - Deletion #11 uncovers the five genes E, F, M, Y, and Z;
-  - Deletion #12 uncovers the four genes C, G, P, and S;
-  - Deletion #13 uncovers the four genes C, G, P, and T;
-  - Deletion #14 uncovers the four genes B, J, P, and S;
-  - Deletion #15 uncovers the four genes E, H, M, and Y;
-  - Deletion #16 uncovers the four genes B, J, Q, and S;
-  - Deletion #17 uncovers the five genes C, G, P, T, and X;
-- What the correct order for the twenty genes?
-  - Hint\: the first gene on the end is gene H.
+![Del 1 uncovers A, D, E, F, H. Del 2 uncovers B, D, G, J. Del 3 uncovers B, D, E, F, H. Del 4 uncovers A, C, E, H. Del 5 uncovers B, G. Del 6 uncovers B, D, E, F, G.](assets/lect12d-chromo_alter_1-deletions/bpq/nine_prompt.png)
+
+Find the order of the nine genes. Start with C.
 
 === layout: one-panel
 
-# *Answer to Challenge Yourself*
+# Really Challenge Yourself
 
 @body
 
-- A total of nine genes A, B, C, D, E, F, G, H, and J are closely linked in a single chromosome, but their order is unknown.
-- A total of six deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, D, E, F, and H;
-  - Deletion #2 uncovers the four genes B, D, G, and J;
-  - Deletion #3 uncovers the five genes B, D, E, F, and H;
-  - Deletion #4 uncovers the four genes A, C, E, and H;
-  - Deletion #5 uncovers the two genes B and G;
-  - Deletion #6 uncovers the five genes B, D, E, F, and G;
-- What the correct order for the nine genes?
-  - Hint\: the first gene on the end is gene C.
-- [Answer\: CAHEFDBGJ]{color=#B7B3CA}
+![Del 1 uncovers A, D, F, M, Z. Del 2 uncovers B, J, S. Del 3 uncovers E, F, H, M, Y. Del 4 uncovers B, C, J, P, S. Del 5 uncovers K, R. Del 6 uncovers C, J, P, S. Del 7 uncovers A, D, R, W. Del 8 uncovers E, F, M, Z. Del 9 uncovers A, K, Q, R, W.](assets/lect12d-chromo_alter_1-deletions/bpq/twenty_first.png)
+
+Find the order of the twenty genes. Start with H. Deletions 10-17 are on the next slide.
 
 === layout: one-panel
-@replaceme
 
-# *Answer to Really Challenge Yourself*
-
-@body
-
-- A total of twenty genes A, B, C, D, E, F, G, H, J, K, M, P, Q, R, S, T, W, X, Y, and Z are closely linked in a single chromosome, but their order is unknown.
-- A total of seventeen deletions in the region are found to uncover recessive alleles of the genes as follows\:
-  - Deletion #1 uncovers the five genes A, D, F, M, and Z;
-  - Deletion #2 uncovers the three genes B, J, and S;
-  - Deletion #3 uncovers the five genes E, F, H, M, and Y;
-  - Deletion #4 uncovers the five genes B, C, J, P, and S;
-  - Deletion #5 uncovers the two genes K and R;
-  - Deletion #6 uncovers the four genes C, J, P, and S;
-  - Deletion #7 uncovers the four genes A, D, R, and W;
-  - Deletion #8 uncovers the four genes E, F, M, and Z;
-  - Deletion #9 uncovers the five genes A, K, Q, R, and W;
-  - Deletion #10 uncovers the five genes C, G, P, S, and T;
-  - Deletion #11 uncovers the five genes E, F, M, Y, and Z;
-  - Deletion #12 uncovers the four genes C, G, P, and S;
-  - Deletion #13 uncovers the four genes C, G, P, and T;
-  - Deletion #14 uncovers the four genes B, J, P, and S;
-  - Deletion #15 uncovers the four genes E, H, M, and Y;
-  - Deletion #16 uncovers the four genes B, J, Q, and S;
-  - Deletion #17 uncovers the five genes C, G, P, T, and X;
-- What the correct order for the twenty genes?
-- Hint\: the first gene on the end is gene H.
-- [Answer\: HYEMFZDAWRKQBJSPCGTX]{color=#B7B3CA}
-
-=== layout: bookend
-
-# Key Takeaways
+# Really Challenge Yourself
 
 @body
 
-- Deletions remove chromosome segments and their genes.
-- A deletion can uncover a recessive allele on its homolog.
-- Overlapping deletions constrain neighboring gene order.
-- Check every deletion against the proposed final order.
+![Del 10 uncovers C, G, P, S, T. Del 11 uncovers E, F, M, Y, Z. Del 12 uncovers C, G, P, S. Del 13 uncovers C, G, P, T. Del 14 uncovers B, J, P, S. Del 15 uncovers E, H, M, Y. Del 16 uncovers B, J, Q, S. Del 17 uncovers C, G, P, T, X.](assets/lect12d-chromo_alter_1-deletions/bpq/twenty_last.png)
 
-=== layout: theend
+Use these rows together with deletions 1-9 on the previous slide.
 
-# THE END
+=== layout: one-panel
 
+# Check the Challenge Answers
+
+@body
+
+- *Nine genes* CAHEFDBGJ
+- *Twenty genes* HYEMFZDAWRKQBJSPCGTX
+- For each deletion, trace one continuous run containing exactly the genes marked minus.

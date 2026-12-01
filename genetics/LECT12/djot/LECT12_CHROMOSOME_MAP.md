@@ -1,12 +1,13 @@
 # Lecture 12 chromosome schematic map
 
-This map defines the LECT12 B-E chromosome-tool upgrade boundary. It covers 42 authored
-schematics across 64 current placements. Slide and PDF numbers are one-based and come from the
+This map defines the LECT12 B-E chromosome-tool upgrade boundary. It covers 43 authored
+schematics across 51 current placements. Slide and PDF numbers are one-based and come from the
 expanded Djot masters. A repeated placement shares the same generated SVG and must be reviewed
 at every listed PDF page.
 
-The source ODP/PDF remains authority for biological facts and teaching sequence. Existing
-photographs, measured maps, and molecular tracks outside this table retain their current form.
+The source ODP/PDF records the teaching sequence and the facts each drawing needs to convey.
+Redraws may improve layout, labeling, and emphasis with the shared tools. Existing photographs,
+measured maps, and molecular tracks outside this table retain their current form.
 `chromosome5_mixed.svg` is excluded because its chromosome 5 panel is empirical evidence.
 
 | Deck | Asset | Current slides and PDF pages | Recipe | Prototype | Required evidence |
@@ -35,24 +36,26 @@ photographs, measured maps, and molecular tracks outside this table retain their
 | C | `lect12c-sex_dosage/dosage_compensation_summary.drawn.svg` | 22 / 22 | `lect12c_chromosome_recipes.py` | - | Source count, color, and inactive-X state |
 | C | `visual_renewal/pseudoautosomal_crossover.drawn.svg` | 25 / 25 | `lect12c_chromosome_recipes.py` | C46 | Reciprocal tips exchanged inside PAR; X and Y length relation |
 | C | `visual_renewal/ploidy_sets_nomenclature.drawn.svg` | 49 / 49 | `make_polyploidy_chromosomes.py` | - | B-owned shared notation figure and source labels |
-| D | `lect12d-chromo_alter_1-deletions/deletion_overview.drawn.svg` | 5, 15 / 5, 15 | `lect12d_chromosome_recipes.py` | C47 | Deleted interval, shortened product, and cut positions |
+| D | `lect12d-chromo_alter_1-deletions/deletion_overview.drawn.svg` | 5, 16 / 5, 16 | `lect12d_chromosome_recipes.py` | C47 | Deleted interval, shortened product, and cut positions |
 | D | `lect12d-chromo_alter_1-deletions/duplication_overview.drawn.svg` | 6 / 6 | `lect12d_chromosome_recipes.py` | - | Duplicated interval and product order |
 | D | `lect12d-chromo_alter_1-deletions/inversion_overview.drawn.svg` | 7 / 7 | `lect12d_chromosome_recipes.py` | - | Reversed interval and centromere relation |
 | D | `lect12d-chromo_alter_1-deletions/translocation_overview.drawn.svg` | 8 / 8 | `lect12d_chromosome_recipes.py` | - | Reciprocal product material and colors |
-| D | `lect12d-chromo_alter_1-deletions/direct_repeat_loop.drawn.svg` | 16 / 16 | `lect12d_chromosome_recipes.py` | C48 | Deleted linear product and conserved acentric ring |
-| D | `lect12d-chromo_alter_1-deletions/deletion_parent.drawn.svg` | 18, 19 / 18, 19 | `lect12d_chromosome_recipes.py` | - | Intact and deleted homologs, alleles, and phenotype |
-| D | `lect12d-chromo_alter_1-deletions/mutant_tester.drawn.svg` | 19 / 19 | `lect12d_chromosome_recipes.py` | - | Tester genotype and cross relationship |
-| D | `lect12d-chromo_alter_1-deletions/deletion_testcross_outcomes.drawn.svg` | 20 / 20 | `lect12d_chromosome_recipes.py` | - | Outcome alleles and revealed phenotype relation |
-| D | `lect12d-chromo_alter_1-deletions/deletion_progeny.drawn.svg` | 21 / 21 | `lect12d_chromosome_recipes.py` | - | Progeny alleles and uncovering relation |
-| D | `lect12d-chromo_alter_1-deletions/drosophila_quantitative_map.drawn.svg` | 23 / 23 | `lect12d_chromosome_recipes.py` | C49 | Separate Mbp and cM scales and source units |
-| D | `lect12d-chromo_alter_1-deletions/chromosome_complements.drawn.svg` | 23 / 23 | `lect12d_chromosome_recipes.py` | - | Source complement identities and labels |
-| D | `lect12d-chromo_alter_1-deletions/polytene_mixed.svg` | 24, 25 / 24, 25 | `lect12d_chromosome_recipes.py` | C50 | Original micrograph and exact schematic inset relation |
-| D | `lect12d-chromo_alter_1-deletions/cytological_deletion_intervals.drawn.svg` | 27 / 27 | `lect12d_chromosome_recipes.py` | C51 | Unequal gene spacing and distinct V and VI endpoints |
-| D | `lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg` | 28-43 / 28-43 | `lect12d_chromosome_recipes.py` | C52 | Del 1-5 memberships and all 16 reveal placements |
-| E | `lect12e-chromo_alter_2-duplications/duplication_overview.drawn.svg` | 6 / 6 | `lect12e_chromosome_recipes.py` | - | Duplicated interval, labels, and source centromere |
-| E | `lect12e-chromo_alter_2-duplications/unequal_tandem_crossover.drawn.svg` | 7, 26 / 7, 26 | `lect12e_chromosome_recipes.py` | C53 | 2, 1, 3, 2 repeat copies, reciprocal ancestry, one centromere each |
+| D | `lect12d-chromo_alter_1-deletions/direct_repeat_loop.drawn.svg` | 17 / 17 | `lect12d_chromosome_recipes.py` | C48 | Deleted linear product and conserved acentric ring |
+| D | `lect12d-chromo_alter_1-deletions/deletion_parent.drawn.svg` | 19, 20 / 19, 20 | `lect12d_chromosome_recipes.py` | - | Intact and deleted homologs, alleles, and phenotype |
+| D | `lect12d-chromo_alter_1-deletions/mutant_tester.drawn.svg` | 20 / 20 | `lect12d_chromosome_recipes.py` | - | Tester genotype and cross relationship |
+| D | `lect12d-chromo_alter_1-deletions/deletion_testcross_outcomes.drawn.svg` | 21 / 21 | `lect12d_chromosome_recipes.py` | - | Outcome alleles and revealed phenotype relation |
+| D | `lect12d-chromo_alter_1-deletions/deletion_progeny.drawn.svg` | 22 / 22 | `lect12d_chromosome_recipes.py` | - | Progeny alleles and uncovering relation |
+| D | `lect12d-chromo_alter_1-deletions/drosophila_quantitative_map.drawn.svg` | 24 / 24 | `lect12d_chromosome_recipes.py` | C49 | Separate Mbp and cM scales and source units |
+| D | `lect12d-chromo_alter_1-deletions/chromosome_complements.drawn.svg` | 24 / 24 | `lect12d_chromosome_recipes.py` | - | Source complement identities and labels |
+| D | `lect12d-chromo_alter_1-deletions/polytene_mixed.svg` | 25, 26 / 25, 26 | `lect12d_chromosome_recipes.py` | C50 | Original micrograph and exact schematic inset relation |
+| D | `lect12d-chromo_alter_1-deletions/cytological_deletion_intervals.drawn.svg` | 28 / 28 | `lect12d_chromosome_recipes.py` | C51 | Unequal gene spacing and distinct V and VI endpoints |
+| D | `lect12d-chromo_alter_1-deletions/deletion_intervals.drawn.svg` | 29 / 29 | `lect12d_chromosome_recipes.py` | C52 | Del 1-5 intervals in the original problem setup |
+| E | `lect12d-chromo_alter_1-deletions/duplication_overview.drawn.svg` | 6 / 6 | `lect12d_chromosome_recipes.py` | - | Shared 12D drawing with white gene labels and the duplicated B-C interval |
+| E | `lect12e-chromo_alter_2-duplications/unequal_tandem_crossover.drawn.svg` | 7, 26 / 7, 26 | `lect12e_chromosome_recipes.py` | C53 | Repeat labels across stages, 2, 1, 3, 2 copies, reciprocal ancestry, one centromere each |
 | E | `lect12e-chromo_alter_2-duplications/opsin_arrays.drawn.svg` | 10 / 10 | `lect12e_chromosome_recipes.py` | C54 | Whole-X bands and leader to r + 1-3 g arrays |
-| E | `lect12e-chromo_alter_2-duplications/copy_number_interval.drawn.svg` | 27 / 27 | `lect12e_chromosome_recipes.py` | - | Copied interval, source neck, and schematic letter order |
+| E | `lect12e-chromo_alter_2-duplications/opsin_unequal_crossover.drawn.svg` | 11 / 11 | `lect12e_opsin_recipes.py` | - | Exchange between genes gives r and r-g-g products |
+| E | `lect12e-chromo_alter_2-duplications/opsin_hybrid_vision_outcomes.drawn.svg` | 15 / 15 | `lect12e_opsin_recipes.py` | - | One gene card per intact gene or hybrid, with both hybrid directions and their associated phenotypes |
+| E | `lect12e-chromo_alter_2-duplications/copy_number_interval.drawn.svg` | 27 / 27 | `lect12e_chromosome_recipes.py` | - | Gene cards show ABCDE to ABCCDE, with the centromere between A and B |
 
 ## Source-backed corrections applied
 
@@ -84,8 +87,8 @@ or both extracted images to regenerate the mixed figures. These teaching media s
 
 - `@replaceme` markers remain source-layout or source-reveal work until an output review proves
   their underlying issue is resolved. The current markers do not identify an omitted target figure.
-- `sxl_signals`, `calico_crosses`, the source-traced polyploidization scenes, E molecular tracks,
+- `sxl_signals`, `calico_crosses`, the source-traced polyploidization scenes, unlisted E molecular tracks,
   empirical images, measured arrays, and course problem graphics remain outside the chromosome
   upgrade unless their owner identifies a source-backed defect in a shared chromosome body.
-- Figure acceptance requires successful regeneration, source-fact checks, strict Djot lint,
-  native ODP/PDF inspection, and review of every listed placement.
+- Check the biological claims in each redraw, such as gene order, copy number, and hybrid
+  direction, then inspect labels and relationships at the actual slide size.

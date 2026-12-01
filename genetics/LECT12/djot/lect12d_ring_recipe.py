@@ -4,6 +4,7 @@ import math
 import pathlib
 
 import svg_tools.annotations
+from genetics.LECT12.djot.lect12d_topology_recipes import gene_card_palette
 from svg_tools import chromosome_topology as topology
 from svg_tools import chromosomes, drawing, parts
 
@@ -15,7 +16,6 @@ REGIONS = ((0, 'left-flank'), (.18, 'left-repeat'), (.30, 'intervening'),
 PALETTE = {('direct-repeat', region): color for (_, region), color in zip(REGIONS,
 	('#A6BAC7', '#C695D4', '#D8B98E', '#8DBCE0', '#A6BAC7'), strict=True)}
 GENES = {'A': .329, 'B': .362, 'Y': .615, 'Z': .672}
-GENE_PALETTE = {('direct-repeat', gene): '#F5E4CA' for gene in GENES}
 FOLDS = (
 	('M326 278 C400 278 450 325 450 420 C450 510 390 548 300 548 '
 		'C200 548 175 520 175 475 C175 420 200 385 244 385'),
@@ -42,7 +42,7 @@ def label(x: float, y: float, value: str, size: float = 25) -> str:
 def rendered_path(name: str, model: topology.Chromatid, geometry: str) -> parts.SvgPart:
 	"""Paint a source-material model along its authored path."""
 	return chromosomes.render_path(name, model, geometry, width=WIDTH,
-		palette=PALETTE, gene_palette=GENE_PALETTE, texture=False)
+		palette=PALETTE, gene_palette=gene_card_palette(model), texture=False)
 
 
 #============================================
@@ -108,7 +108,7 @@ def build(output_path: pathlib.Path) -> None:
 
 		radius = 108-offset
 		closed = chromosomes.render_ring(f'ring-{index}', ring, center=(810, 453), width=WIDTH,
-			scale=math.tau*radius/ring.length, palette=PALETTE, gene_palette=GENE_PALETTE,
+			scale=math.tau*radius/ring.length, palette=PALETTE, gene_palette=gene_card_palette(ring),
 			texture=False)
 		rings.extend((closed.fragment, label(810, 453+radius+5, '...', 22)))
 

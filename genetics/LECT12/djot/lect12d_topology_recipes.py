@@ -12,7 +12,13 @@ FONT = 'Atkinson Hyperlegible Next'
 INK = '#344651'
 MAP_BODY = '#54798D'
 MISSING = '#CC0066'
-OVERVIEW_GENE_FILL = '#FFFFFF'
+
+
+#============================================
+def gene_card_palette(model: topology.Chromatid) -> dict[tuple[str, str], str]:
+	"""Keep gene cards white throughout LECT12D."""
+	return {(gene.source_id, gene.locus_id): '#FFFFFF'
+		for gene in topology.project_genes(model)}
 
 
 #============================================
@@ -34,11 +40,10 @@ def deletion_overview(output_dir: Path) -> None:
 	topology.validate_conservation((intact,), (deleted, removed))
 	palette = {(intact.id, label): '#B48CDE' if label == 'D' else '#D9C9EF'
 		for label in labels}
-	gene_palette = dict.fromkeys(palette, OVERVIEW_GENE_FILL)
 	body = []
 	for name, model, y in (('before', intact, 94), ('after', deleted, 183)):
 		part = chromosomes.render_path(name, model, f'M218 {y} H{218+model.length:g}',
-			width=36, palette=palette, gene_palette=gene_palette, marker_size=(20, 45))
+			width=36, palette=palette, gene_palette=gene_card_palette(model), marker_size=(20, 45))
 		body.extend((_label(48, y+10, name.capitalize(), 32, anchor='start'), part.fragment))
 		if model is intact:
 			for boundary in ('boundary_3', 'boundary_4'):

@@ -1,118 +1,67 @@
 === layout: section
 
-# Extra Book Problems
+# Book Problem 8.14
 
-=== layout: section
+=== layout: two-panels
 
-# 8.14
+# 8.14 &#8211; Find the gene order
 
-=== layout: one-panel
+@left
 
+![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_prompt.png)
 
-@body
+@right
 
-![Slide image 21](assets/lect12d-chromo_alter_1-deletions/image_021.png)
+Find a gene order that fits all three deletions. Is it the only one?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# 8.14 &#8211; Match the first two deletions
 
-@body
+@left
 
-![Slide image 21](assets/lect12d-chromo_alter_1-deletions/image_021.png)
+![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_anchor.png)
 
-- links\:
-- a b d
-- a d c e
-- e f
-- b (a/d) (c/e) &#8211;&#160;first two
-- b (a/d) c e f
+@right
 
-=== layout: one-panel
+Del 1 and Del 2 share A and D. Put the B end on the left.
 
+B borders the pair A and D. Either gene can come first within the pair.
 
-@body
+*B (A/D) (C/E) \_*
 
-![Slide image 21](assets/lect12d-chromo_alter_1-deletions/image_021.png)
+=== layout: two-panels
 
-- b (a/d) c e f
+# 8.14 &#8211; Place E and F
 
-=== layout: one-panel
+@left
 
+![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_finish.png)
 
-@body
+@right
 
-![Slide image 21](assets/lect12d-chromo_alter_1-deletions/image_021.png)
+Del 3 puts E next to F. E is inside Del 2 and F is outside it.
 
-- b (a/d) c e f
-- test-cross between genes b, a, and d or between a, d, and c.
+E and F go at the right end, leaving C next to E.
 
-=== layout: section
+*B (A/D) C E F*
 
-# 8.15
+=== layout: two-panels
 
-=== layout: one-panel
+# 8.14 &#8211; Check both orders
 
+@left
 
-@body
+![Del 1 uncovers A, B, D. Del 2 uncovers A, C, D, E. Del 3 uncovers E, F.](assets/lect12d-chromo_alter_1-deletions/bpq/book_prompt.png)
 
-![Slide image 22](assets/lect12d-chromo_alter_1-deletions/image_022.png)
+@right
 
-=== layout: one-panel
+*BADCEF* or *BDACEF*. Both reverses also fit.
 
+Del 1 spans positions 1-3, Del 2 spans 2-5, and Del 3 spans 5-6.
 
-@body
+A three-point test cross with B, A, and D can identify the middle gene.
 
-![Slide image 22](assets/lect12d-chromo_alter_1-deletions/image_022.png)
-
-- b and c are neighbors
-- d and f are neighbors
-- using a c and f are neighbors
-- put c and f on the ends and link others
-- c a f
-- b c a f d
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 22](assets/lect12d-chromo_alter_1-deletions/image_022.png)
-
-- b c a f d
-- d e f are linked, so answer\:
-- b c a f d e
-- or (flipped)
-- e d f a c b
-
-=== layout: section
-
-# 8.16
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 23](assets/lect12d-chromo_alter_1-deletions/image_023.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 23](assets/lect12d-chromo_alter_1-deletions/image_023.png)
-
-- links\:
-- a d e
-- c d f
-- b c
-- (a/e) d (c/f)
-- (a/e) d f c b
-- or
-- b c f d (a/e)
-- we do not know order of a and e
 === layout: bookend
 
 # Key Takeaways
@@ -127,4 +76,3 @@
 === layout: theend
 
 # THE END
-

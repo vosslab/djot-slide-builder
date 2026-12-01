@@ -37,14 +37,14 @@ The chromosome SVG scope, placements, and source-backed corrections are in
 - Group quiz guidance, spring registration, and the Genetics course evaluations are visible.
   The November 19 entry in [../../../docs/CHANGELOG.md](../../../docs/CHANGELOG.md#2026-11-19)
   records the November 29 opening. The instructor confirmed finals week starts December 14,
-  so the survey closes Sunday, December 13. The evaluation group includes the campus survey
-  link and the Genetics final-exam question-reduction policy. The midterm, early assignments, and
-  club stay hidden.
+  so the survey closes Sunday, December 13. The campus survey link appears on the instructions
+  and the response-rate slide. The group also includes the Genetics final-exam question-reduction
+  policy. The midterm, early assignments, and club stay hidden.
 - LECT12A uses the [shared registration slides](../../../evergreen/spring_registration.djot).
   The reminder now describes October 30, 2026 as the past start of Spring 2027 priority
   registration, as listed by the [Registrar](https://www.roosevelt.edu/current-students/academics/register-classes).
-- The instructor's November 30 dashboard tally for BIOL 351/451 (24A) is 0 of 11 responses
-  (0%). The lecture-local slide reports that no final-exam questions have been removed yet.
+- The instructor confirmed 0 of 11 responses (0%) on December 1. The lecture-local slide reports
+  that no final-exam questions have been removed yet.
 - The instructor adopted the class-wide rule from Spring 2026 BCHM 355
   `lect12a-s2026_announcements.pdf`, pages 39-40. The Genetics evergreen slide gives the rule:
   each completed evaluation removes one question from the 100-question final. The December 1
@@ -55,6 +55,16 @@ The chromosome SVG scope, placements, and source-backed corrections are in
   changed opening, assessment schedule, evaluation group, and four shared slides with
   capacity advisories were checked in the PDF. The existing advisories range from 19.25
   to 19.75 pt against a 20 pt floor for contact, quiz format, biochemistry, and film course copy.
+
+## December 1 deletion examples
+
+The four- and six-gene examples use `make_deletions` from BPQ's
+`deletion_mutant_random.py` with seeds 1203 and 1205, followed by one shuffle of the
+deletion rows. The numbered-band example, book problem 8.14, and the two challenge
+questions retain their source data. BPQ's `deletionlib` produced the HTML deletion
+maps and complementation tables. Playwright captured them as PNGs in
+`assets/lect12d-chromo_alter_1-deletions/bpq/`. The slide source keeps the row
+memberships in the image descriptions and the reasoning in editable text.
 
 ## December 1 dosage slide review
 

@@ -4,11 +4,21 @@
 
 - Add the December 1 Eat a Red Apple Day opener to Genetics Lecture 12A and document the
   daily observance picker in the weekly announcement workflow.
+- Add the Cri du Chat Syndrome Documentary video slide to Genetics Lecture 12D.
 
 ### Fixes and Maintenance
 
+- Date the Genetics course evaluation tally December 1 and give the student portal link its own
+  line on both the survey instructions and the response dashboard.
+- Use native chromosome gene cards to show the extra C copy on Genetics 12E's Gene Dosage slide.
+- Label intact and recombinant repeats through all four stages of Genetics 12E's tandem crossover diagram.
+- Redraw the Genetics 12E opsin crossover and hybrid examples with native chromosome gene cards.
+- Share the gene-labeled duplication overview between Genetics 12D and 12E.
+- Rework Genetics 12D's deletion exercises with BPQ tables and step-by-step solutions. Keep
+  book problem 8.14 and remove 8.15 and 8.16 from the deck.
 - Stack the workflow and supporting material on Genetics 12D's "Deletion Detection in Humans" slide.
-- Use white gene-label backgrounds and halve the gaps in the Genetics 12D rearrangement diagrams.
+- Use white gene-label backgrounds throughout Genetics 12D's chromosome drawings and halve the
+  gaps in its rearrangement overview diagrams.
 - Use the big-image layout for Genetics 12C's "Larger Summary with ZW" table and link its source.
 - Give Genetics 12C questions 8.1 and 8.2 one editable question-and-answer slide each.
 - Derive the three Genetics 12C dosage-compensation diagrams from the summary artwork and show
