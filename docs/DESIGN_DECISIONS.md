@@ -71,8 +71,10 @@ the separate `@citation` footer, as requested by the instructor.
 **Why.** The forecasters choose a useful conversation starter. A local snapshot preserves that
 choice for the lecture and keeps normal builds offline. The story's image filename can change.
 
-**Consequence.** Store immutable, content-addressed WebP snapshots beside each selected deck and replace
-the managed weather slides. Validate matching tab titles/panels, official HTTPS URLs, images, and every
+**Consequence.** Store immutable WebP snapshots in `shared/assets/weather_story/` and replace the
+managed weather slides. Name each new graphic by Chicago retrieval date and the next free letter,
+such as `20261201a.webp`. Reuse identical graphics saved for that date. Validate matching tab
+titles/panels, official HTTPS URLs, images, and every
 insertion point before writing. Long captions may grow down into the unused lower margin,
 with image geometry fixed and citation clearance preserved. Keep existing font fitting and
 accept roughly 15 pt for this use. Include all published tabs; historical forecast lookup remains outside this workflow.

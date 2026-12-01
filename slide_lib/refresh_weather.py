@@ -2,13 +2,13 @@
 
 # Standard Library
 import argparse
-import binascii
 import datetime
 import difflib
 import io
 import pathlib
 import random
 import re
+import string
 import tempfile
 import time
 import urllib.parse
@@ -146,11 +146,35 @@ def announcement_paths(selectors: list[str]) -> list[pathlib.Path]:
 	return sorted(paths)
 
 
+def snapshot_names(asset_dir: pathlib.Path, images: list[bytes],
+		retrieved_on: datetime.date) -> dict[bytes, str]:
+	"""Reuse identical snapshots for the date and assign free letters in story order."""
+	names = {}
+	free_names = []
+	for suffix in string.ascii_lowercase:
+		path = asset_dir / f"{retrieved_on:%Y%m%d}{suffix}.webp"
+		try:
+			existing = path.read_bytes()
+		except FileNotFoundError:
+			free_names.append(path.name)
+		else:
+			if existing in images:
+				names.setdefault(existing, path.name)
+	available_names = iter(free_names)
+	for image_data in images:
+		if image_data in names:
+			continue
+		name = next(available_names, None)
+		if name is None:
+			raise ValueError(f"All weather snapshot names for {retrieved_on} are in use; decks unchanged")
+		names[image_data] = name
+	return names
+
+
 def refresh(paths: list[pathlib.Path], write: bool, retrieved_on: datetime.date) -> None:
 	"""Validate the forecast and every insertion point before saving any selected deck."""
 	stories = weather_stories(download(PAGE_URL, 2_000_000))
-	images = {}
-	slide = ""
+	images = []
 	for story in stories:
 		image_data = download(story["image_url"], 10_000_000)
 		with PIL.Image.open(io.BytesIO(image_data)) as image:
@@ -161,28 +185,32 @@ def refresh(paths: list[pathlib.Path], write: bool, retrieved_on: datetime.date)
 		with PIL.Image.open(io.BytesIO(image_data)) as image:
 			encoded = io.BytesIO()
 			image.save(encoded, format="WEBP", quality=90)
-		image_data = encoded.getvalue()
-		image_name = f"chicago_{binascii.crc32(image_data):08x}.webp"
-		if images.setdefault(image_name, image_data) != image_data:
-			raise ValueError(f"Weather snapshot name collision: {image_name}; decks unchanged")
-		slide += weather_slide(story, image_name, retrieved_on)
-	updates = []
+		images.append(encoded.getvalue())
+	decks_by_asset_dir = {}
 	for path in paths:
-		source = path.read_text(encoding="utf-8")
-		updated = update_source(source, slide)
-		updates.append((path, updated))
-		print(f"{path.name}: {len(stories)} weather stories (retrieved {retrieved_on})")
-		print("".join(difflib.unified_diff(source.splitlines(keepends=True),
-			updated.splitlines(keepends=True), fromfile=str(path), tofile=str(path))), end="")
+		asset_dir = slide_lib.djot_sources.repository_root(path) / SHARED_WEATHER_ASSET_PATH
+		decks_by_asset_dir.setdefault(asset_dir, []).append(path)
+	snapshots = {}
+	updates = []
+	for asset_dir, decks in decks_by_asset_dir.items():
+		names = snapshot_names(asset_dir, images, retrieved_on)
+		snapshots[asset_dir] = names
+		slide = "".join(weather_slide(story, names[image_data], retrieved_on)
+			for story, image_data in zip(stories, images))
+		for path in decks:
+			source = path.read_text(encoding="utf-8")
+			updated = update_source(source, slide)
+			updates.append((path, updated))
+			print(f"{path.name}: {len(stories)} weather stories (retrieved {retrieved_on})")
+			print("".join(difflib.unified_diff(source.splitlines(keepends=True),
+				updated.splitlines(keepends=True), fromfile=str(path), tofile=str(path))), end="")
 	if not write:
 		print("Preview only. Run again with --write to save the weather story and graphic.")
 		return
-	repository_roots = {slide_lib.djot_sources.repository_root(path) for path, _updated in updates}
-	for repository_root in repository_roots:
-		asset_dir = repository_root / SHARED_WEATHER_ASSET_PATH
+	for asset_dir, names in snapshots.items():
 		asset_dir.mkdir(parents=True, exist_ok=True)
 		with tempfile.TemporaryDirectory(dir=asset_dir) as directory:
-			for image_name, image_data in images.items():
+			for image_data, image_name in names.items():
 				staged = pathlib.Path(directory) / image_name
 				staged.write_bytes(image_data)
 				destination = asset_dir / image_name

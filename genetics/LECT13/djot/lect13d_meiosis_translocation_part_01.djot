@@ -249,46 +249,34 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 # Spindle Binding during Cell Division
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Three Forms of Meiosis for Translocation Heterozygote*
+# *Four chromosomes pair at metaphase I*
 
-@left
+@body
 
-- chromosomes\:
-  - [1\: transl.]{color=#FF00FF} with [red]{color=red} [centromere]{color=red}
-  - 2\: normal with [blue centromere]{color=#0066FF}
-  - 3\: normal with [red centromere]{color=red}
-  - [4\: transl.]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-- Is this scenario 1 is pairing with both 2 and 3, but during cell division it can only go with one of the two.
+![The four numbered Drosophila chromosomes form a quadrivalent of eight chromatids.](assets/translocation_chromosomes/numbered_quadrivalent.drawn.svg)
 
-@right
-
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_numbered_complement_spindle.drawn.svg)
+- Chromosome 1 pairs with both 2 and 3 where they share homologous regions. The spindle in this orientation pulls 1 and 4 toward the same pole.
 
 === layout: two-panels
 
-# *Three Forms of Meiosis for Translocation Heterozygote*
+# *Three ways to segregate the quadrivalent*
 
 @left
 
-chromosomes\:
+{column-widths="1,1.2"}
+| Pattern | Pairs at opposite poles |
+| --- | --- |
+| Adjacent-1 | 1 + 2 &#8596; 3 + 4 |
+| Adjacent-2 | 1 + 3 &#8596; 2 + 4 |
+| Alternate | 1 + 4 &#8596; 2 + 3 |
 
-[1\: transl.]{color=#FF00FF} with [red]{color=red} [centromere]{color=red}
-
-2\: normal with [blue centromere]{color=#0066FF}
-
-3\: normal with [red centromere]{color=red}
-
-[4\: transl.]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-
-| Adjacent-1 | [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF} |
-| Adjacent-2 | [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF} |
-| Alternate | [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3 |
+The spindle at right shows alternate segregation.
 
 @right
 
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_numbered_complement_spindle.drawn.svg)
+![In the alternate orientation, one pole receives 1 and 4 and the other receives 2 and 3.](assets/translocation_chromosomes/numbered_quadrivalent.drawn.svg)
 
 === layout: one-panel
 
@@ -464,64 +452,49 @@ Pairing\: 1 pairs with 2 and 3; 2 pairs with 1 and 4; 3 pairs with 1 and 4; 4 pa
 
 === layout: one-panel
 
+# *Six possible gametes in Drosophila*
+
 @body
 
-Possible gametes
+![Two gamete types for each of the three segregation patterns.](assets/translocation_chromosomes/drosophila_gametes.drawn.svg)
 
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_parent_reference.drawn.svg)
-
-| Adjacent-1 (25%) | Adjacent-2 (25%) | Alternate (50%) |
-| --- | --- | --- |
-| [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3 |
-
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_gametes.drawn.svg)
+- This exercise assumes 25% Adjacent-1, 25% Adjacent-2, and 50% Alternate.
 
 === layout: one-panel
 
+# *Adjacent gametes are unbalanced*
+
 @body
 
-Possible gametes
+![Adjacent-1 gives 1 + 2 or 3 + 4. Adjacent-2 gives 1 + 3 or 2 + 4.](assets/translocation_chromosomes/drosophila_adjacent_gametes.drawn.svg)
 
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_parent_reference.drawn.svg)
+- Each product has extra material from one region and is missing material from another.
 
-| Adjacent-1 (25%) | Adjacent-2 (25%) | Alternate (50%) |
-| --- | --- | --- |
-| [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3 |
-| missing genetic info | missing genetic info | |
+=== layout: two-panels
 
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_gametes_missing.drawn.svg)
+# *Alternate gametes are balanced*
+
+@left
+
+![Alternate segregation gives both derivative chromosomes, 1 + 4, or both normal chromosomes, 2 + 3.](assets/translocation_chromosomes/drosophila_alternate_gametes.drawn.svg)
+
+@right
+
+- Both gamete types carry a full set of chromosome material.
+- In this cross, the adjacent products lead to aborted zygotes.
 
 === layout: one-panel
 
+# *Drosophila offspring from alternate segregation*
+
 @body
 
-Possible gametes
+![Normal Y chromosome with its centromere marked Y.](assets/translocation_chromosomes/normal_y_chromosome.drawn.svg)
 
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_parent_reference.drawn.svg)
-
-| Adjacent-1 (25%) | Adjacent-2 (25%) | Alternate (50%) |
+| Sperm pair | Paternal alleles | Surviving offspring |
 | --- | --- | --- |
-| [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF} | [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3 |
-| aborted zygotes | aborted zygotes | |
-
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_surviving_gametes.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/normal_chromosome_2_strip.drawn.svg)
-
-![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/normal_y_chromosome_strip.drawn.svg)
-
-- 50% wildtype non-ruby, non-dumpy females
-
-- 50% ruby, dumpy males
-
-![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocated_x_chromosome_strip.drawn.svg)
-
-![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocated_2_chromosome_strip.drawn.svg)
+| 2 + 3 (normal 2 and Y) | dp | 50% ruby, dumpy males |
+| 1 + 4 (derivative X and 2) | rb+, dp+ | 50% wild-type females |
 
 === layout: two-panels
 @replaceme

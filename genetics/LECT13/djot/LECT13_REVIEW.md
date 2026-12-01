@@ -1,15 +1,19 @@
 # LECT13 conversion review
 
-The November 9, 2026 review covered four Djot decks. Inversions now appear in
-[Lecture 12E](../../LECT12/djot/lect12e-chromo_alter_3-inversion.djot).
-The 13B entries below retain the original conversion numbering.
+The instructor deferred inversions from December 1 to December 8. The Chapter 9 continuation
+uses [13B Inversions](lect13b-chromo_alter_3-inversion.djot),
+[13C Translocations](lect13c-chromo_alter_4-translocation.djot), and
+[13D Meiosis with Translocated Chromosomes](lect13d-meiosis_translocation.djot).
+The [current deck map](LECT13_SOURCE_MAP.md#current-deck-map) records the reviewed drawings and
+page placements. Historical entries below describe the November 9 conversion.
 
 ## December 8 announcements
 
 - The [published schedule](https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/)
   lists Chapter 10 population genetics, Quiz 5, and homework 11 and 12 for December 8. The
-  Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The agenda follows the
-  schedule. The December 15 lookahead gives the in-class cumulative final and homework 13.
+  December 8 agenda starts the content with the Chapter 9 continuation and also lists population
+  genetics. The Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The December 15
+  lookahead gives the in-class cumulative final and homework 13.
 - The deck uses the shared in-class quiz format, assessment policies, and prompt layout. It
   retains the cooking icebreaker from `evergreen/icebreakers.yaml`. No repeat was found in
   earlier Fall 2026 Genetics Djot or the available original announcements, including Lecture 2.

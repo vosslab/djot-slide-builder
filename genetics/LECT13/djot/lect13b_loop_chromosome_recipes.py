@@ -21,7 +21,7 @@ import svg_tools.parts
 REPO_ROOT = pathlib.Path(
 	subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
 )
-HERE = REPO_ROOT / 'genetics/LECT12/djot'
+HERE = REPO_ROOT / 'genetics/LECT13/djot'
 NS = 'http://www.w3.org/2000/svg'
 
 

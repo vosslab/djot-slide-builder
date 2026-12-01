@@ -252,12 +252,12 @@ the graduation notice's first-two-weeks window for these assignments.
 - When the lecture date is today or tomorrow in America/Chicago, run the weather refresh script
   as a required preparation step. Preview with
   `source source_me.sh && python3 -m slide_lib.refresh_weather PATH_TO_ANNOUNCEMENT_DECK.djot`,
-  review the diff, then run the same command with `--write` to save it. Verify that every fetched
-  story is visible immediately before the icebreaker and its citation records today's retrieval
-  date. The helper saves quality-90 WebP snapshots at the original PNG dimensions in
-  `shared/assets/weather_story/`. The weekly master pins the image and keeps the full editable
-  caption and separate dated NWS citation.
-  Builds use saved files and never refresh weather.
+  review the diff, then run the same command with `--write` to save it. Use the generated
+  `big-image` slides as written, with one published NWS graphic and its complete description as
+  the editable caption on each slide. Verify that the slides are visible immediately before the
+  icebreaker and that each separate NWS citation records today's retrieval date. The helper saves
+  quality-90 WebP snapshots at the original PNG dimensions in `shared/assets/weather_story/`.
+  The weekly master pins those snapshots and builds use the saved files offline.
 - Select the latest regular StVC episode published by the lecture date; skip special episodes
   such as #38. Unless the instructor selects another eligible episode, use publication time,
   not episode-number order. Verify its thumbnail, title, video, and game/tool destination. Preview

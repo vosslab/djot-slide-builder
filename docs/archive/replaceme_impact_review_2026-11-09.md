@@ -564,7 +564,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect13b-chromo_alter_3-inversion
 
-[lect12e-chromo_alter_3-inversion.djot](../../genetics/LECT12/djot/lect12e-chromo_alter_3-inversion.djot)
+[lect13b-chromo_alter_3-inversion.djot](../../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -582,7 +582,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect13c-chromo_alter_4-translocation
 
-[lect13c-chromo_alter_4-translocation.djot](../../genetics/LECT13/djot/lect13c-chromo_alter_4-translocation.djot)
+[Current translocations deck](../../genetics/LECT13/djot/lect13c-chromo_alter_4-translocation.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |
@@ -603,7 +603,7 @@ import warning. Figures already repaired are identified in the relevant finding.
 
 ### lect13d-meiosis_translocation
 
-[lect13d-meiosis_translocation.djot](../../genetics/LECT13/djot/lect13d-meiosis_translocation.djot)
+[Current meiosis translocation deck](../../genetics/LECT13/djot/lect13d-meiosis_translocation.djot)
 
 | Source | Djot | Primary repair | Finding |
 | ---: | ---: | --- | --- |

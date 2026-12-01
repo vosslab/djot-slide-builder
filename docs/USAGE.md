@@ -158,7 +158,9 @@ source source_me.sh && python3 -m slide_lib.refresh_podcast genetics/LECT07 --by
 
 Both module commands accept lecture folders or `lect##a` Djot files. The weather helper fetches the
 current Chicago NWS PNG graphics and saves quality-90 WebP snapshots at their original dimensions
-in `shared/assets/weather_story/`. Each deck keeps the complete caption and dated citation.
+in `shared/assets/weather_story/`, using names such as `20261201a.webp`. An unchanged graphic
+reuses its filename on the same date, while new graphics take the next free letter. Each deck
+keeps the complete caption and dated citation.
 The podcast helper skips episodes marked special and uses publication time
 to select the latest regular episode. Use `--by-lecture-date` to limit selection to episodes published
 by each lecture date.

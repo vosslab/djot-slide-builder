@@ -5476,7 +5476,7 @@ The dated evidence remains intact; it does not authorize reuse of those drawings
   identical parsed XML. Fresh compatibility and contextual reviews accept those final copies.
   Failed proofs, the diagnostic probe and original candidates remain historical evidence.
 - Inversion target proof slides 2/6/8/10/12 map to root slides 8/12/14/16/18 in
-  [lect12e-chromo_alter_3-inversion.djot](../../../genetics/LECT12/djot/lect12e-chromo_alter_3-inversion.djot).
+  [lect13b-chromo_alter_3-inversion.djot](../../../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot).
   Fuel proof slides 3/4 map to root slides 59/60; physical URLs are in
   [set4_chapter_12.djot](../../../biotech/LECT06/djot/set4_chapter_12.djot), included by
   [lect06c-set_4_tp_chapter_12_16_material.djot](../../../biotech/LECT06/djot/lect06c-set_4_tp_chapter_12_16_material.djot).

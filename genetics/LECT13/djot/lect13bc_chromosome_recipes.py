@@ -49,8 +49,7 @@ def integrate_loci(root: lxml.etree._Element, source: dict) -> None:
 
 
 #============================================
-def generate(source_path: pathlib.Path, output_root: pathlib.Path, *,
-		inversion_output_root: pathlib.Path | None = None) -> None:
+def generate(source_path: pathlib.Path, output_root: pathlib.Path) -> None:
 	"""Keep authored text/composition and replace source-data chromosome placeholders."""
 	sources = json.loads(source_path.read_text())
 	image_name = 'lect13bc_inversion_exercise_source.png'
@@ -122,10 +121,7 @@ def generate(source_path: pathlib.Path, output_root: pathlib.Path, *,
 				root.append(svg_tools._xml.parse(svg_tools.parts.transform(belt,
 					x=(x1+x2)/2, y=(y1+y2)/2,
 					rotation=math.degrees(math.atan2(y2-y1, x2-x1))-90).fragment))
-		root_dir = output_root
-		if inversion_output_root is not None and relative.startswith('assets/lect13b-chromo_alter_3-inversion/'):
-			root_dir = inversion_output_root
-		path = root_dir / relative
+		path = output_root / relative
 		path.parent.mkdir(parents=True, exist_ok=True)
 		svg_tools.drawing.remove_canvas_background(root)
 		path.write_bytes(lxml.etree.tostring(svg_tools.drawing.svg_root(root), encoding='ascii', xml_declaration=True))
@@ -139,10 +135,9 @@ def main() -> None:
 	here = repo_root / 'genetics/LECT13/djot'
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument('--output-root', type=pathlib.Path,
-		help='Write both sets of figures under this root instead of their lecture folders.')
+		help='Write both sets of figures under this root instead of the lecture folder.')
 	args = parser.parse_args()
-	generate(here / 'lect13bc_chromosome_sources.json', args.output_root or here,
-		inversion_output_root=repo_root / 'genetics/LECT12/djot' if args.output_root is None else None)
+	generate(here / 'lect13bc_chromosome_sources.json', args.output_root or here)
 
 
 if __name__ == '__main__':

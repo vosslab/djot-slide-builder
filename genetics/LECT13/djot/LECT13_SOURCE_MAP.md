@@ -1,11 +1,42 @@
 # LECT13 source map
 
-Inversions now appear in [Lecture 12E](../../LECT12/djot/lect12e-chromo_alter_3-inversion.djot).
-The 13B entries below retain the original conversion numbering.
+## Current deck map
+
+| Master | Current content |
+| --- | --- |
+| [LECT13A](lect13a-2026_genetics_announcements.djot) | December 8 announcements |
+| [LECT13B](lect13b-chromo_alter_3-inversion.djot) | Inversions |
+| [LECT13C](lect13c-chromo_alter_4-translocation.djot) | Translocations |
+| [LECT13D](lect13d-meiosis_translocation.djot) | Meiosis with translocated chromosomes |
+
+The Chapter 9 masters use the reviewed drawings in `assets/inversion_chromosomes/` and
+`assets/translocation_chromosomes/`. Prototype identifiers follow the
+[chromosome review](../../../prototype/chromosome_review_part_02.djot). The synapsis overview
+comes from `make_chromosome_engine_mini2.py` through `review_api_mini_views.py`, and C56-C60
+come from `review_api_inversion.py`, all under `prototype/`.
+
+| Current PDF pages | Prototype | Teaching check |
+| --- | --- | --- |
+| 13B / 8 | C55 overview | Standard ABCDE and inverted ADCBE pair at matching loci across the loop. |
+| 13B / 14 | C56 | A dicentric bridge spans the poles, and the acentric fragment stays unattached to the spindle. |
+| 13B / 16 | C57 | Both homologs place their centromeres inside the inversion loop. |
+| 13B / 18 | C58 | Each recombinant has one centromere, with reciprocal duplication and deletion. |
+| 13B / 22-24 | C59 | The first crossover between B/b and C/c is followed by a second exchange between C/c and D/d. |
+| 13B / 35 | C60 | The inversion places w+ next to heterochromatin. |
+| 13C / 10 | C61 | Chromosomes 9 and 22 exchange tips. The shorter derivative 22 is the Philadelphia chromosome. |
+| 13D / 29-30 | C62 | Four replicated chromosomes form the quadrivalent. The illustrated spindle sends 1 + 4 and 2 + 3 to opposite poles. |
+| 13D / 41-43 | C63 overview and two detail views | The numbered Drosophila pairs show which gametes carry all the chromosome material. |
+| 13D / 44 | C64 | The normal Y belongs to the normal 2 + 3 pair. |
+| 13D / 50 | C65 | The human 4;12 exercise shows two balanced and four unbalanced gamete types. |
+| 13D / 54 | C66 | The long arms fuse near their centromeres. The short-arm product is usually lost. |
+| 13D / 58 | C67 | Three spindle orientations segregate the same replicated chromosome 14, chromosome 21, and fusion. |
+| 13D / 59-60 | C68 | The adjacent products are unbalanced. A gamete with both the fusion and a normal 21 can contribute to trisomy 21. |
+
+## Historical conversion map
 
 Reviewed November 9, 2026. Original numbers include hidden slides. Djot numbers refer to
 the expanded master including additions and hidden slides. PDF pages omit hidden slides.
-All content slides remain one-to-one and in their original order; none was split.
+The deck names and slide numbers below describe the original conversion.
 
 See [LECT13_REVIEW.md](LECT13_REVIEW.md) for source roles, repairs, and limitations.
 

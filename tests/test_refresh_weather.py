@@ -75,56 +75,60 @@ def test_refresh_previews_then_replaces_snapshots_without_changing_other_slides(
 	path.write_text(source)
 	(tmp_path / "lect09c-topic.djot").write_text("Not an announcement.")
 	assert refresh_weather.announcement_paths([str(tmp_path), str(path)]) == [path.resolve()]
-	image = png_bytes()
+	images = {"Tab4FileL.png": png_bytes(), "Tab1FileL.png": png_bytes("gold")}
 	monkeypatch.setattr(refresh_weather, "download",
-		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else image)
+		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else images[url.rsplit("/", 1)[-1]])
 	date = datetime.date(2026, 11, 2)
 	refresh_weather.refresh([path], False, date)
 	assert path.read_text() == source and not (tmp_path / "shared").exists()
 	refresh_weather.refresh([path], True, date)
 	first = path.read_text()
-	assert first.count(refresh_weather.SHARED_WEATHER_ASSET_PATH) == 2
-	assert first.index("Today's Agenda") < first.index("shared/assets/weather_story/") < first.index("Breakout Room Chat")
+	assert (first.index("Today's Agenda") < first.index("20261102a.webp")
+		< first.index("20261102b.webp") < first.index("Breakout Room Chat"))
 	assert first.endswith(source[source.index("=== layout: one-panel\n# [Breakout"):])
 	refresh_weather.refresh([path], True, date)
 	assert path.read_text() == first
 	assets = tmp_path / "shared/assets/weather_story"
-	old_image = next(assets.glob("*.webp"))
-	assert old_image.name.startswith("chicago_")
-	assert len(old_image.stem.rsplit("_", 1)[1]) == 8
+	old_image = assets / "20261102a.webp"
 	old_bytes = old_image.read_bytes()
 	with PIL.Image.open(old_image) as saved:
 		assert saved.format == "WEBP" and saved.size == (32, 18)
 		red, green, blue = saved.getpixel((16, 9))
 		assert blue > red and blue > green
 	assert not list(assets.glob("*.png"))
-	image = png_bytes("red")
+	images["Tab4FileL.png"] = png_bytes("red")
 	refresh_weather.refresh([path], True, date)
-	assert path.read_text().count(refresh_weather.SHARED_WEATHER_ASSET_PATH) == 2
+	updated = path.read_text()
+	assert "20261102a.webp" not in updated
+	assert updated.index("20261102c.webp") < updated.index("20261102b.webp")
 	assert old_image.read_bytes() == old_bytes
-	assert len(list(assets.glob("*.webp"))) == 2
+	refresh_weather.refresh([path], True, date)
+	assert path.read_text() == updated
+	assert len(list(assets.glob("*.webp"))) == 3
+	refresh_weather.refresh([path], True, date + datetime.timedelta(days=1))
+	assert "20261103a.webp" in path.read_text() and "20261103b.webp" in path.read_text()
 
 
-def test_crc32_collision_preserves_existing_weather_snapshot(
+def test_full_date_preserves_deck_and_existing_weather_snapshots(
 		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	(tmp_path / "deck_tools.py").touch()
 	(tmp_path / "slide_lib").mkdir()
 	path = tmp_path / "lect01a-announcements.djot"
 	path.write_text("=== layout: one-panel\n# Icebreaker\n@body\nTalk.\n")
 	date = datetime.date(2026, 11, 2)
-	image = png_bytes("blue")
+	image = png_bytes("red")
 	monkeypatch.setattr(refresh_weather, "download",
 		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else image)
-	monkeypatch.setattr(refresh_weather.binascii, "crc32", lambda data: 0x1234)
-	refresh_weather.refresh([path], True, date)
-	asset = tmp_path / refresh_weather.SHARED_WEATHER_ASSET_PATH / "chicago_00001234.webp"
+	asset_dir = tmp_path / refresh_weather.SHARED_WEATHER_ASSET_PATH
+	asset_dir.mkdir(parents=True)
+	for suffix in "abcdefghijklmnopqrstuvwxyz":
+		PIL.Image.new("RGB", (32, 18), "blue").save(asset_dir / f"20261102{suffix}.webp")
 	original_deck = path.read_bytes()
-	original_image = asset.read_bytes()
-	image = png_bytes("red")
-	with pytest.raises(ValueError, match="snapshot name collision"):
+	original_images = {asset.name: asset.read_bytes() for asset in asset_dir.iterdir()}
+	with pytest.raises(ValueError, match="All weather snapshot names for 2026-11-02 are in use"):
 		refresh_weather.refresh([path], True, date)
 	assert path.read_bytes() == original_deck
-	assert asset.read_bytes() == original_image
+	assert {asset.name: asset.read_bytes() for asset in asset_dir.iterdir()} == original_images
 
 
 def test_refresh_writes_one_shared_snapshot_for_two_courses(

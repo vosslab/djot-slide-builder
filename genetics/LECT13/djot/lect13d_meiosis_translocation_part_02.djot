@@ -16,11 +16,11 @@
 
 === layout: one-panel
 
-# Possible gametes
+# *Gametes from a 4;12 translocation*
 
 @body
 
-![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p2_gametes_48.drawn.svg)
+![Six sperm types. Alternate segregation yields a normal pair or both derivative chromosomes. Adjacent segregation yields four unbalanced pairs.](assets/translocation_chromosomes/human_4_12_gametes.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -109,18 +109,17 @@
 
 === layout: two-panels
 
-# *Robertsonian Translocations*
+# *How a Robertsonian translocation forms*
 
 @left
 
-![Slide image 18](assets/lect13d-meiosis_translocation/robertsonian_centromeric_fusion.drawn.svg)
+![Two acrocentric chromosomes fuse near their centromeres and leave a short-arm product.](assets/translocation_chromosomes/robertsonian_fusion.drawn.svg)
 
 @right
 
-- The long arms of two non-homologous acrocentric chromosomes fuse near their centromeres.
+- Long arms of two acrocentric chromosomes fuse near their centromeres.
 - The short arms form a small product that is usually lost.
-- Important in human genetics
-  - risk factor in Down syndrome when chromosome 21 is involved.
+- A fusion involving chromosome 21 can lead to Down syndrome in offspring.
 
 === layout: two-panels
 
@@ -163,31 +162,33 @@
 
 === layout: one-panel
 
+# *Three spindle orientations for rob(14;21)*
 
 @body
 
-- A Robertsonian translocation can join chromosome 21 to any other acrocentric chromosome
+![Three metaphase-I spindles orient the same chromosomes toward different poles.](assets/translocation_chromosomes/robertsonian_metaphase.drawn.svg)
 
-![Slide image 21](assets/lect13d-meiosis_translocation/robertsonian_metaphase_orientations.drawn.svg)
+- Follow the fused chromosome. Which normal chromosome, if any, goes to the same pole?
 
 === layout: one-panel
 
+# *Robertsonian gametes after meiosis II*
 
 @body
 
-![Slide image 22](assets/lect13d-meiosis_translocation/robertsonian_gamete_products.drawn.svg)
+![Adjacent segregation yields unbalanced gametes. Alternate segregation yields gametes with the fusion or with both normal chromosomes.](assets/translocation_chromosomes/robertsonian_gametes.drawn.svg)
 
-=== layout: two-panels
+- Each column shows the four products of one spindle orientation. The fractions are the assumptions for this example.
 
+=== layout: one-panel
 
-@left
+# *How rob(14;21) can lead to trisomy 21*
 
-![Slide image 22](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p2_robertsonian_footer.drawn.svg)
+@body
 
-@right
+![Adjacent-1 can place the fusion chromosome and a normal chromosome 21 in the same gamete.](assets/translocation_chromosomes/robertsonian_gametes.drawn.svg)
 
-- [Adjacent gametes]{color=blue} have missing portions and duplicate portions of the chromosomes
-- [Alternate gametes]{color=#800080} have exactly 100% of the genome; but the chromosomes might be scrambled
+- The fusion and a separate chromosome 21 already carry two copies of the chromosome 21 long arm. Fertilization by a normal gamete can add a third.
 
 === layout: bookend
 

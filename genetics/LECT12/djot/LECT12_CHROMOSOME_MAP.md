@@ -1,9 +1,13 @@
 # Lecture 12 chromosome schematic map
 
-This map records the chromosome-tool upgrade before the decks were resequenced.
-The listed deck letters and page numbers refer to that review. Figures and the
-polyploidy recipe from former 12B now live under `genetics/LECT10/djot/`.
 The [current deck map](LECT12_SOURCE_MAP.md#current-deck-map) gives the revised sequence.
+
+The inversion drawings are in the [LECT13 source map](../../LECT13/djot/LECT13_SOURCE_MAP.md#current-deck-map).
+
+## Chromosome-tool upgrade before resequencing
+
+The deck letters and page numbers in this section refer to the earlier review. Figures and the
+polyploidy recipe from former 12B now live under `genetics/LECT10/djot/`.
 
 The source ODP/PDF records the teaching sequence and the facts each drawing needs to convey.
 Redraws may improve layout, labeling, and emphasis with the shared tools. Existing photographs,

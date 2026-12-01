@@ -1,6 +1,6 @@
 # Lecture 12 refresh review
 
-The December 1 deck sequence covers sex dosage, deletions, duplications, and inversions.
+The December 1 deck sequence covers sex dosage, deletions, and duplications.
 See the [current deck map](LECT12_SOURCE_MAP.md#current-deck-map) for the renumbered sources.
 The counts and slide numbers below record earlier conversion and review passes.
 
@@ -14,16 +14,15 @@ The chromosome SVG scope, placements, and source-backed corrections are in
   attempts take place in class, individual first and then optional group. December 8 covers
   population genetics, Quiz 5, and homework 11 and 12. The December 15 cumulative final
   remains on the assessment schedule.
-- LECT12B-E cover sex dosage, deletions, duplications, and inversions. The scheduled meiosis
-  topic is in
-  [lect13d-meiosis_translocation.djot](../../LECT13/djot/lect13d-meiosis_translocation.djot),
-  with background in
-  [lect13c-chromo_alter_4-translocation.djot](../../LECT13/djot/lect13c-chromo_alter_4-translocation.djot).
-  Both are conversion drafts. See the polish review below for the remaining LECT12 markers.
+- The instructor deferred inversions to December 8. The continuation starts with
+  [13B Inversions](../../LECT13/djot/lect13b-chromo_alter_3-inversion.djot), followed by
+  [13C Translocations](../../LECT13/djot/lect13c-chromo_alter_4-translocation.djot) and
+  [13D Meiosis with Translocated Chromosomes](../../LECT13/djot/lect13d-meiosis_translocation.djot).
 - The December 1 [NWS Chicago weather story](https://www.weather.gov/lot/weatherstory) appears
-  immediately before the icebreaker. An editable table gives the forecast high and nighttime
-  low ranges. The slide keeps the full caption and dated citation. The source graphic credits
-  a photographer, and reuse permission for the photo could not be confirmed.
+  immediately before the icebreaker. The weather refresh helper generated a `big-image` slide
+  with the saved NWS graphic, its full editable caption, and a dated citation. The graphic
+  retains its photo credit to Robert Skurski. Reuse permission for the background photo is
+  unverified.
 - Icebreaker: "If your backpack could make a copy of one item, what would you pick and why?"
   Checked Fall 2026 Genetics LECT01-11 Djot announcement sources, available original
   announcements, and the LECT09 review for LECT05-06. The earlier visible questions covered

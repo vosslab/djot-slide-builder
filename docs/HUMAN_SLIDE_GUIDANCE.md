@@ -4,9 +4,10 @@ These instructor preferences continue [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 
 ## Slide-writing advice
 
-- For original Genetics artwork, use source images for scientific facts and teaching purpose, not
-  as visual templates. Develop a shared visual language from representative equipment, organism
-  and scientific-diagram examples; allow different compositions and drawing techniques by subject.
+- Build each revised slide around the concept students need to learn. Use source images for
+  scientific facts, evidence, and teaching purpose. Develop a shared visual language from
+  representative equipment, organism, and scientific-diagram examples, with compositions and
+  drawing techniques that suit each subject.
 
 - Use plain, concrete language. Prefer familiar words and direct sentences. Technical terms
   should add precision; vocabulary and jargon add cognitive load. When in doubt, use the simpler word.

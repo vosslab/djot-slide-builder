@@ -8,13 +8,20 @@
 
 ### Behavior or Interface Changes
 
-- Teach Genetics polyploidy in 10D and aneuploidy in 10E. Move sex dosage, deletions,
-  duplications, and inversions into 12B through 12E in that order.
+- Name new NWS Chicago weather snapshots by retrieval date and letter, such as `20261201a.webp`.
+- Teach Genetics polyploidy in 10D and aneuploidy in 10E. Use 12B through 12D for sex dosage,
+  deletions, and duplications.
+- Continue Chapter 9 on December 8 with Inversions in 13B, Translocations in 13C, and Meiosis
+  with Translocated Chromosomes in 13D. Add the continuation to the 13A agenda.
 
 ### Fixes and Maintenance
 
-- Refresh the Genetics 12A weather story for December 1. Use an editable forecast table and
-  preserve the NWS citation so subsequent refreshes can replace the slide in place.
+- Bring the reviewed reciprocal and Robertsonian translocation drawings into Genetics 13C and 13D.
+- Bring the reviewed chromosome drawings into Genetics 13B and use them to teach inversion
+  pairing, crossover products, and position-effect variegation.
+- Refresh the Genetics 12A weather story for December 1 with the NWS graphic, full caption, and
+  dated citation in the generated `big-image` slide. Use the refresh helper's output as written
+  for weekly announcements.
 - Add clearance around the Gametes label on Genetics 12D slide 21, and use stacked panels for
   the three remaining marked layout repairs on Genetics 12E.
 - Restore native click reveals in Genetics 12B and 12C and arrange the six 12C X/A ratio examples

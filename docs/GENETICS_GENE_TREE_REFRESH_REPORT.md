@@ -46,7 +46,7 @@ current sources and output paths after the chromosome decks were resequenced.
 | 12B | [lect12b-sex_dosage.djot](../genetics/LECT12/djot/lect12b-sex_dosage.djot) | `output/odp/lect12b-sex_dosage.odp`, `output/pdf/lect12b-sex_dosage.pdf` |
 | 12C | [lect12c-chromo_alter_1-deletions.djot](../genetics/LECT12/djot/lect12c-chromo_alter_1-deletions.djot) | `output/odp/lect12c-chromo_alter_1-deletions.odp`, `output/pdf/lect12c-chromo_alter_1-deletions.pdf` |
 | 12D | [lect12d-chromo_alter_2-duplications.djot](../genetics/LECT12/djot/lect12d-chromo_alter_2-duplications.djot) | `output/odp/lect12d-chromo_alter_2-duplications.odp`, `output/pdf/lect12d-chromo_alter_2-duplications.pdf` |
-| 12E | [lect12e-chromo_alter_3-inversion.djot](../genetics/LECT12/djot/lect12e-chromo_alter_3-inversion.djot) | `output/odp/lect12e-chromo_alter_3-inversion.odp`, `output/pdf/lect12e-chromo_alter_3-inversion.pdf` |
+| 13B | [lect13b-chromo_alter_3-inversion.djot](../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot) | `output/odp/lect13b-chromo_alter_3-inversion.odp`, `output/pdf/lect13b-chromo_alter_3-inversion.pdf` |
 
 The generated [gene_tree_four_steps.djot](../genetics/LECT11/djot/gene_tree_four_steps.djot),
 [gene_tree_five_steps.djot](../genetics/LECT11/djot/gene_tree_five_steps.djot), and

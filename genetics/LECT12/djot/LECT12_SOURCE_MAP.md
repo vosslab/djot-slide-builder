@@ -8,8 +8,9 @@
 | [lect12b-sex_dosage.djot](lect12b-sex_dosage.djot) | Sex dosage and determination |
 | [lect12c-chromo_alter_1-deletions.djot](lect12c-chromo_alter_1-deletions.djot) | Chromosome deletions |
 | [lect12d-chromo_alter_2-duplications.djot](lect12d-chromo_alter_2-duplications.djot) | Chromosome duplications |
-| [lect12e-chromo_alter_3-inversion.djot](lect12e-chromo_alter_3-inversion.djot) | Chromosome inversions, formerly 13B |
 
+Chromosome inversions moved to [Lecture 13B](../../LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
+for December 8.
 Polyploidy moved to [Lecture 10D](../../LECT10/djot/lect10d-polyploidy.djot).
 The rows below preserve historical conversion anchors, deck names, and slide numbers.
 See [LECT12_REVIEW.md](LECT12_REVIEW.md) for limitations and status.

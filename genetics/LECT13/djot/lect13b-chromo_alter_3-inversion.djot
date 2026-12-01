@@ -2,7 +2,7 @@ color-theme: genetics
 
 === layout: title-slide
 
-# Lecture 12E
+# Lecture 13B
 
 ## Chromosome Abnormalities: Inversions
 
@@ -10,7 +10,7 @@ color-theme: genetics
 
 ## Dr. Neil Voss
 
-## December 1, 2026
+## December 8, 2026
 
 === layout: bookend
 
@@ -69,19 +69,15 @@ color-theme: genetics
   - A B &#8230; Y Z
   - &#8594; Z Y &#8230; B A
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Homologous chromosome pairing with an inversion*
+# *Why an inversion loop forms*
 
-@left
+@body
 
-![Slide image 3](assets/lect13b-chromo_alter_3-inversion/inversion-synapsis.drawn.svg)
+![Standard ABCDE and inverted ADCBE homologs form a loop to pair matching loci.](assets/inversion_chromosomes/synapsis.drawn.svg)
 
-@right
-
-- In an organism that carries a wildtype chromosome some and a inverted chromosome
-- the gene-for-gene attraction during synapsis causes
-- one of the chromosomes to form into a loop in the region in which the gene order is inverted.
+- During synapsis, a loop lets matching loci pair across the reversed B-D interval.
 
 === layout: two-over-one-panels
 
@@ -129,14 +125,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Paracentric (*_beside_*) Inversion*
+# *Paracentric crossover products*
 
 @body
 
-![Slide image 9](assets/lect13b-chromo_alter_3-inversion/paracentric-anaphase.drawn.svg)
+![One recombinant chromatid forms a bridge between the spindle poles and the other is an acentric fragment.](assets/inversion_chromosomes/paracentric_anaphase.drawn.svg)
 
-- Anaphase I configuration resulting from the crossover.
-- Acentric and Dicentric chromosomes are formed
+- Spindle fibers pull the two centromeres toward opposite poles, forming a dicentric bridge.
+- The acentric fragment has no centromere to attach to the spindle.
 
 === layout: section
 
@@ -148,9 +144,9 @@ color-theme: genetics
 
 @body
 
-![Slide image 10](assets/lect13b-chromo_alter_3-inversion/pericentric-pairing.drawn.svg)
+![Both homologs place their centromeres inside the inversion loop.](assets/inversion_chromosomes/pericentric_pairing.drawn.svg)
 
-- DOES include the centromere
+- The reversed interval includes the centromere.
 
 === layout: one-panel
 
@@ -161,14 +157,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Pericentric (*_around_*) Inversion*
+# *Pericentric crossover products*
 
 @body
 
-![Slide image 12](assets/lect13b-chromo_alter_3-inversion/pericentric-anaphase.drawn.svg)
+![The two recombinant chromatids each retain one centromere after crossing over.](assets/inversion_chromosomes/pericentric_anaphase.drawn.svg)
 
-- Anaphase I configuration resulting from the crossover.
-- Count the duplications and deletions
+- Each recombinant retains one centromere.
+- Which gene is duplicated, and which is missing, in each recombinant?
 
 === layout: one-panel
 
@@ -199,40 +195,38 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Single-crossover products*
 
 @body
 
-![Slide image 16](assets/lect13b-chromo_alter_3-inversion/inversion-double-crossover-problem.drawn.svg)
+![The middle two chromatids cross between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
 
-- single crossover\:
+- Single crossover between B/b and C/c
 - \[cen\] A B c d a \[cen\] - dicentric
 - e b C D E - acentric
 
-=== layout: stacked-panels
+=== layout: one-panel
 
+# *Predict the double-crossover products*
 
-@top
+@body
 
-![Slide image 16](assets/lect13b-chromo_alter_3-inversion/inversion-double-crossover-problem.drawn.svg)
+![The first crossover is between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
 
-@bottom
+- The same two chromatids cross again *between C/c and D/d*.
+- What are the two recombinant chromatids?
 
-![Slide image 17](assets/lect13b-chromo_alter_3-inversion/image_017.png)
+=== layout: one-panel
 
-=== layout: two-panels
+# *Double-crossover products*
 
+@body
 
-@left
-
-![Slide image 17](assets/lect13b-chromo_alter_3-inversion/inversion-double-crossover-problem.drawn.svg)
-
-![Slide image 17](assets/lect13b-chromo_alter_3-inversion/image_017.png)
-
-@right
+![The first crossover is between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
 
 - \[cen\] A B c D E
-- e b C d a \[cen\] or \[cen\] a d C b e
-- both monocentric!
+- \[cen\] a d C b e
+- Each recombinant has one centromere.
 
 === layout: one-panel
 
@@ -335,19 +329,19 @@ color-theme: genetics
 
 @body
 
-- Expression of a gene can be affected by its position on the chromosome.
-  - most often whether a gene is in or near heterochromatin.
+- The inversion moves the w+ allele next to heterochromatin, where it can be silenced in some cells.
 
-![Slide image 21](assets/lect13b-chromo_alter_3-inversion/position-effect-chromosomes.drawn.svg)
+![The inverted X chromosome places w+ beside heterochromatin.](assets/inversion_chromosomes/position_effect.drawn.svg)
 
 === layout: one-panel
 
+# *Position-effect variegation in fly eyes*
 
 @body
 
-![Slide image 22](assets/lect13b-chromo_alter_3-inversion/position_effect_fly_eyes.drawn.svg)
+![Fly eyes with red and pale patches from cell lineages that differ in w+ expression.](assets/lect13b-chromo_alter_3-inversion/position_effect_fly_eyes.drawn.svg)
 
-![Slide image 22](assets/lect13b-chromo_alter_3-inversion/position-effect-chromosomes.drawn.svg)
+- Pale patches form in cell lineages where w+ is silenced.
 
 === layout: section
 
