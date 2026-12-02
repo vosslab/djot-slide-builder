@@ -77,30 +77,37 @@ color-theme: genetics
 
 ![Standard ABCDE and inverted ADCBE homologs form a loop to pair matching loci.](assets/inversion_chromosomes/synapsis.drawn.svg)
 
-- During synapsis, a loop lets matching loci pair across the reversed B-D interval.
+- During prophase I, a loop lets matching loci pair across the reversed B-D interval.
 
 === layout: two-over-one-panels
 
-# *No crossing over in an inversion loop = good*
+# *Segregation without a crossover*
 
 @top-left
 
-![Slide image 4](assets/lect13b-chromo_alter_3-inversion/inversion_loop_without_crossover.drawn.svg)
+*Paired in prophase I*
+
+![Two nonsister chromatids pair at matching loci in an inversion loop.](assets/inversion_chromosomes/pairing_without_crossover.drawn.svg)
 
 @top-right
 
-![Slide image 5](assets/lect13b-chromo_alter_3-inversion/inversion_without_crossover_products.drawn.svg)
+*After segregation*
+
+![After segregation, the standard and inverted chromatids retain their original gene orders.](assets/inversion_chromosomes/separation_without_crossover.drawn.svg)
 
 @bottom
 
-- If there is no crossing over within the inversion loop, then the homologous chromosomes disjoin without problems.
+- Without an exchange inside the loop, each homolog can segregate with its original gene order.
 
 === layout: one-panel
 
+# *Two kinds of alignment in meiosis I*
 
 @body
 
-![Slide image 6](assets/lect13b-chromo_alter_3-inversion/image_006_replacement.svg)
+- *Prophase I.* Matching loci pair. A crossover can exchange DNA between two nonsister chromatids.
+- *Metaphase I.* The spindle orients the homologs toward opposite poles.
+- Each homolog has two sister chromatids. The next diagrams trace one participant from each homolog.
 
 === layout: section
 
@@ -108,13 +115,13 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Paracentric Inversion*
+# *Paracentric pairing*
 
 @body
 
-![Slide image 7](assets/lect13b-chromo_alter_3-inversion/paracentric-pairing.drawn.svg)
+![A pairs with A and D with D on the flanks. B and C pair in the loop. Both centromeres sit outside the loop.](assets/inversion_chromosomes/paracentric_alignment.drawn.svg)
 
-- does NOT include the centromere
+- In prophase I, B and C pair inside the loop. The centromeres stay *outside* the loop.
 
 === layout: one-panel
 
@@ -125,14 +132,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Paracentric crossover products*
+# *Paracentric products at metaphase I*
 
 @body
 
-![One recombinant chromatid forms a bridge between the spindle poles and the other is an acentric fragment.](assets/inversion_chromosomes/paracentric_anaphase.drawn.svg)
+![At metaphase I, the two centromeres of the dicentric chromatid face opposite spindle poles. The acentric product has zero centromeres.](assets/inversion_chromosomes/paracentric_spindle.drawn.svg)
 
-- Spindle fibers pull the two centromeres toward opposite poles, forming a dicentric bridge.
-- The acentric fragment has no centromere to attach to the spindle.
+- At metaphase I, fibers from both spindle poles attach to the dicentric chromatid. The acentric fragment has zero attachments.
+- As the centromeres move toward opposite poles in anaphase I, the dicentric chromatid forms a bridge.
 
 === layout: section
 
@@ -140,30 +147,39 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Pericentric (*_around_*) Inversion*
+# *Pericentric pairing*
 
 @body
 
-![Both homologs place their centromeres inside the inversion loop.](assets/inversion_chromosomes/pericentric_pairing.drawn.svg)
+![A pairs with A and D with D on the flanks. B and C pair in the loop. Both centromeres sit inside the loop.](assets/inversion_chromosomes/pericentric_alignment.drawn.svg)
 
-- The reversed interval includes the centromere.
+- In prophase I, B and C pair inside the loop. The centromeres sit *inside* the loop, between B and C.
+
+=== layout: two-panels
+
+# *Find the centromeres*
+
+@left
+
+![Paracentric example with both centromeres outside the loop.](assets/inversion_chromosomes/paracentric_alignment.drawn.svg)
+
+*Paracentric.* Both centromeres are outside.
+
+@right
+
+![Pericentric example with both centromeres inside the loop.](assets/inversion_chromosomes/pericentric_alignment.drawn.svg)
+
+*Pericentric.* Both centromeres are inside.
 
 === layout: one-panel
 
+# *Pericentric products at metaphase I*
 
 @body
 
-![Slide image 11](assets/lect13b-chromo_alter_3-inversion/pericentric_inversion_loop_comparison.drawn.svg)
+![At metaphase I, each recombinant chromatid has one centromere and attaches toward its own spindle pole.](assets/inversion_chromosomes/pericentric_spindle.drawn.svg)
 
-=== layout: one-panel
-
-# *Pericentric crossover products*
-
-@body
-
-![The two recombinant chromatids each retain one centromere after crossing over.](assets/inversion_chromosomes/pericentric_anaphase.drawn.svg)
-
-- Each recombinant retains one centromere.
+- At metaphase I, the two recombinants each attach to one pole through their centromere.
 - Which gene is duplicated, and which is missing, in each recombinant?
 
 === layout: one-panel
@@ -175,12 +191,12 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Summary*
+# *One crossover inside the loop*
 
 @body
 
-- [*Paracentric Inversion*]{color=red} &#8211; results in one dicentric chromosome and one acentric chromosome
-- [*Pericentric Inversion*]{color=red} &#8211; results in two monocentric chromosomes with deletions and duplications of genes
+- [*Paracentric*]{color=red}. The centromeres are outside the loop. One recombinant gets both centromeres and the other gets none.
+- [*Pericentric*]{color=red}. The centromeres are inside the loop. Each recombinant gets one centromere and carries a duplication and a deletion.
 
 === layout: stacked-panels
 
@@ -199,7 +215,7 @@ color-theme: genetics
 
 @body
 
-![The middle two chromatids cross between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
+![The two participating chromatids align at B/b, C/c, and D/d. The first exchange is between B/b and C/c.](assets/inversion_chromosomes/aligned_single_crossover.drawn.svg)
 
 - Single crossover between B/b and C/c
 - \[cen\] A B c d a \[cen\] - dicentric
@@ -211,7 +227,7 @@ color-theme: genetics
 
 @body
 
-![The first crossover is between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
+![B/b, C/c, and D/d align. The first crossover is between B/b and C/c.](assets/inversion_chromosomes/aligned_single_crossover.drawn.svg)
 
 - The same two chromatids cross again *between C/c and D/d*.
 - What are the two recombinant chromatids?
@@ -222,7 +238,7 @@ color-theme: genetics
 
 @body
 
-![The first crossover is between B/b and C/c.](assets/inversion_chromosomes/double_crossover_problem.drawn.svg)
+![The aligned chromatids cross first between B/b and C/c and again between C/c and D/d.](assets/inversion_chromosomes/aligned_double_crossover.drawn.svg)
 
 - \[cen\] A B c D E
 - \[cen\] a d C b e

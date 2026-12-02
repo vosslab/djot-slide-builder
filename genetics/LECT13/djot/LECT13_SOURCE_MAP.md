@@ -12,16 +12,18 @@
 The Chapter 9 masters use the reviewed drawings in `assets/inversion_chromosomes/` and
 `assets/translocation_chromosomes/`. Prototype identifiers follow the
 [chromosome review](../../../prototype/chromosome_review_part_02.djot). The synapsis overview
-comes from `make_chromosome_engine_mini2.py` through `review_api_mini_views.py`, and C56-C60
-come from `review_api_inversion.py`, all under `prototype/`.
+comes from `make_chromosome_engine_mini2.py` through `review_api_mini_views.py`. C60 comes from
+`review_api_inversion.py`. The two-chromatid classroom views regenerate with
+[lect13b_inversion_diagrams.py](lect13b_inversion_diagrams.py).
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |
 | 13B / 8 | C55 overview | Standard ABCDE and inverted ADCBE pair at matching loci across the loop. |
-| 13B / 14 | C56 | A dicentric bridge spans the poles, and the acentric fragment stays unattached to the spindle. |
-| 13B / 16 | C57 | Both homologs place their centromeres inside the inversion loop. |
-| 13B / 18 | C58 | Each recombinant has one centromere, with reciprocal duplication and deletion. |
-| 13B / 22-24 | C59 | The first crossover between B/b and C/c is followed by a second exchange between C/c and D/d. |
+| 13B / 9-10 | Two-chromatid schematic | The gene orders survive segregation without an exchange in the loop. Prophase I pairing precedes metaphase I spindle alignment. |
+| 13B / 12, 16-17 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |
+| 13B / 14 | Two-chromatid schematic after C56 | At metaphase I, spindle fibers from both poles attach to the dicentric product. The acentric product has zero attachments. |
+| 13B / 18 | Two-chromatid schematic after C58 | Each recombinant attaches to its own pole through one centromere and carries a duplication and deletion. |
+| 13B / 22-24 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
 | 13B / 35 | C60 | The inversion places w+ next to heterochromatin. |
 | 13C / 10 | C61 | Chromosomes 9 and 22 exchange tips. The shorter derivative 22 is the Philadelphia chromosome. |
 | 13D / 29-30 | C62 | Four replicated chromosomes form the quadrivalent. The illustrated spindle sends 1 + 4 and 2 + 3 to opposite poles. |

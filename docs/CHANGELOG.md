@@ -16,6 +16,8 @@
 
 ### Fixes and Maintenance
 
+- Show the two participating chromatids in Genetics 13B's inversion loops, spindle alignments,
+  and crossover exercise. Contrast centromere positions in the prophase I pairing views.
 - Bring the reviewed reciprocal and Robertsonian translocation drawings into Genetics 13C and 13D.
 - Bring the reviewed chromosome drawings into Genetics 13B and use them to teach inversion
   pairing, crossover products, and position-effect variegation.
