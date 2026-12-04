@@ -1,3 +1,10 @@
+## 2026-12-03
+
+### Additions and New Features
+
+- Add Biotechnology 13A and 13B for the December 3 news discussion and group presentation rehearsal.
+- Add a NILTC show refresh command and feature the Glenside Library LEGO train show in 13A.
+
 ## 2026-12-01
 
 ### Additions and New Features

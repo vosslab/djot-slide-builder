@@ -204,6 +204,7 @@ this is a menu of relevant groups, not a list to display every week.
 | Course evaluations | Start a week before the survey opens and keep them visible through the closing Sunday. Use the last class before opening if a break interrupts the schedule. |
 | Natural Science Club | Hidden for now; the instructor has not decided how to restart it after COVID. |
 | One-off announcements | Relevant campus seminars, events, and other timely notices. |
+| Next NILTC show | Refresh from the club schedule and place the invitation at the end of General Announcements. See [USAGE.md](../USAGE.md#advertise-the-next-niltc-show). |
 
 For movie selection, use a Movie Night subsection within General Announcements. Bring the supplied
 `movie-slide-maker` ODP choices into the deck using `movie-panel`. Preserve the movie wording,

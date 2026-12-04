@@ -174,6 +174,23 @@ curated fragment, then updates each selected master to use the explicit
 can be converted during that update. Each master pins its historical episode choice. For Episode 39,
 use its explicitly labeled `Project:` destination, Red Dead Cell Counter, rather than Plaque Attack.
 
+### Advertise the next NILTC show
+
+Preview the show from the [club schedule](https://niltc.org/upcoming-shows) for a selected
+announcement deck. The refresh places the show at the end of General Announcements.
+
+```bash
+source source_me.sh && python3 -m slide_lib.refresh_niltc_show biotech/LECT13
+```
+
+Add `--write` to save the slide, then rebuild the deck. To use a specific show flyer from the
+[club's Facebook page](https://www.facebook.com/NILTC/), save the image locally and pass
+`--flyer path/to/flyer.jpg`. The automatic lookup checks public Facebook images for the venue and opening date. If Facebook
+provides no match, the command reuses a saved flyer for that event or produces a text slide.
+Subsequent deck builds use the saved slide and image offline. To add a venue-specific visitor
+note, save its Djot paragraph in `shared/assets/niltc_shows/YYYY-MM-DD-venue-slug.txt`, using
+the event key shown in the flyer filename.
+
 Rebuild the saved two-gene tetrad working-table SVGs from their adjacent data and ascus drawings:
 
 ```bash
