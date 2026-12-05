@@ -1,19 +1,21 @@
 """Behavior checks for the NILTC announcement refresh."""
 
 import datetime
+import pathlib
 
 import PIL.Image
+import pytest
 
 import slide_lib.refresh_niltc_show as refresh
 
 
 SCHEDULE = b"""<article><h2>Glenside Library</h2>
-<p>December 12, 2026 - 9:00a - 5:00p<br>December 13, 2026 - 1:00p - 5:00p</p>
+<p>December 12, 2026 - 9:00a - 5:00p<br>December 13, 2026 &mdash; 1:00p &ndash; 5:00p</p>
 <p>25 E Fullerton Ave<br>Glendale Heights, IL 60139</p>
 <h2>Glenside Library</h2><p>December 12, 2027</p><p>25 E Fullerton Ave<br>Glendale Heights, IL 60139</p></article>"""
 
 
-def test_same_venue_rollover_preserves_older_flyer(tmp_path, monkeypatch):
+def test_same_venue_rollover_preserves_older_flyer(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	(tmp_path / "deck_tools.py").touch()
 	(tmp_path / "slide_lib").mkdir()
 	deck = tmp_path / "lect13a-announcements.djot"
@@ -30,7 +32,7 @@ def test_same_venue_rollover_preserves_older_flyer(tmp_path, monkeypatch):
 	refresh.refresh([deck], True, flyer, last_day)
 	first = deck.read_text()
 	snapshot, = (tmp_path / refresh.ASSETS).glob("*.webp")
-	assert "*Dec 13&#44; 2026*  ·  1pm to 5pm" in first
+	assert "*Dec 13&#44; 2026*  &#183;  1pm to 5pm" in first
 	assert snapshot.name in first
 	assert first.index("General Announcements") < first.index(refresh.TITLE) < first.index("THE END")
 	refresh.refresh([deck], True, None, last_day)
@@ -41,7 +43,7 @@ def test_same_venue_rollover_preserves_older_flyer(tmp_path, monkeypatch):
 	assert "2027" in deck.read_text()
 
 
-def test_public_flyer_requires_venue_and_date_for_one_image():
+def test_public_flyer_requires_venue_and_date_for_one_image() -> None:
 	show = refresh.next_show(SCHEDULE, datetime.date(2026, 12, 12))
 	url = "https://scontent.xx.fbcdn.net/show.jpg"
 	page = f'<div><img alt="Glenside Library 12/12 LEGO show" src="{url}"></div>'

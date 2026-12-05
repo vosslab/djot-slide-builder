@@ -4,6 +4,7 @@ import argparse
 import datetime
 import difflib
 import hashlib
+import http.client
 import io
 import pathlib
 import random
@@ -39,7 +40,8 @@ def allowed_url(url: str) -> bool:
 
 
 class PublisherRedirect(urllib.request.HTTPRedirectHandler):
-	def redirect_request(self, req, fp, code, msg, headers, newurl):
+	def redirect_request(self, req: urllib.request.Request, fp: http.client.HTTPResponse,
+			code: int, msg: str, headers: http.client.HTTPMessage, newurl: str) -> urllib.request.Request | None:
 		if not allowed_url(newurl):
 			raise ValueError("Show resource redirected outside the publisher's sites")
 		return super().redirect_request(req, fp, code, msg, headers, newurl)
@@ -147,14 +149,14 @@ def show_slide(show: dict[str, str], image: str, visitor_note: str) -> str:
 	for day in show["days"].splitlines():
 		match = MONTH_DATE.match(day)
 		date = datetime.datetime.strptime(match[0], "%B %d, %Y")
-		times = day[match.end():].strip(" ---")
+		times = day[match.end():].strip(" -\u2013\u2014")
 		times = re.sub(r"\b(\d{1,2})(:\d{2})?\s*([ap])m?\b",
 			lambda m: m[1] + (m[2] if m[2] and m[2] != ":00" else "") + m[3].lower() + "m",
 			times, flags=re.I)
-		times = re.sub(r"(?<=m)\s*[---]\s*(?=\d)", " to ", times)
+		times = re.sub(r"(?<=m)\s*[-\u2013\u2014]\s*(?=\d)", " to ", times)
 		row = f"*{literal(date.strftime('%b %-d, %Y'))}*"
 		if times:
-			row += f"  *  {literal(times)}"
+			row += f"  &#183;  {literal(times)}"
 		rows.append(row)
 	hours = "\n\n".join(rows)
 	visual = (f"![NILTC show flyer](repo:{ASSETS}/{image})" if image else

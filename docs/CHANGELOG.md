@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Preserve the middle dot between NILTC show dates and hours in generated slides, including when
+  the publisher uses an en dash or em dash in the schedule.
 - Move reusable SVG drawing tools, authoring recipes, and their documentation to
   [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools). Regenerate artwork in
   its Genetics or Biotechnology collection and copy the finished assets into the slide checkout.
