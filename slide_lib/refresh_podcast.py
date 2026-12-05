@@ -108,7 +108,7 @@ def lecture_date(source: str) -> datetime.date:
 def djot_text(text: str) -> str:
 	"""Encode title punctuation and Unicode as literal Djot character references."""
 	# Encode at the output boundary so feed text cannot introduce Djot structure.
-	encoded = "".join(char if char.isascii() and (char.isalnum() or char == " ")
+	encoded = "".join(char if char.isascii() and (char.isalnum() or char in " ,")
 		else f"&#{ord(char)};" for char in text)
 	return encoded
 

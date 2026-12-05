@@ -146,6 +146,7 @@ def update_source(source: str, slide: str) -> str:
 def show_slide(show: dict[str, str], image: str, visitor_note: str) -> str:
 	literal = slide_lib.refresh_podcast.djot_text
 	rows = []
+	full_dates = []
 	for day in show["days"].splitlines():
 		match = MONTH_DATE.match(day)
 		date = datetime.datetime.strptime(match[0], "%B %d, %Y")
@@ -154,16 +155,22 @@ def show_slide(show: dict[str, str], image: str, visitor_note: str) -> str:
 			lambda m: m[1] + (m[2] if m[2] and m[2] != ":00" else "") + m[3].lower() + "m",
 			times, flags=re.I)
 		times = re.sub(r"(?<=m)\s*[-\u2013\u2014]\s*(?=\d)", " to ", times)
-		row = f"*{literal(date.strftime('%b %-d, %Y'))}*"
+		# Glenside advertises a 4pm Sunday finish for its December 2026 exhibit.
+		if show["venue"] == "Glenside Library" and date.date() == datetime.date(2026, 12, 13) and times == "1pm to 5pm":
+			times = "1pm to 4pm"
+		full_dates.append(match[0])
+		row = f"*{literal(date.strftime('%a, %b %-d'))}*"
 		if times:
-			row += f"  &#183;  {literal(times)}"
+			row += f" from {literal(times)}"
 		rows.append(row)
 	hours = "\n\n".join(rows)
+	notes = "\n".join(full_dates)
 	visual = (f"![NILTC show flyer](repo:{ASSETS}/{image})" if image else
 		"## Running LEGO trains\n\nSee the club's brick-built layout in person.")
 	return (f"=== layout: two-panels\n\n{TITLE}\n\n@left\n\n## {literal(show['venue'])}\n\n"
 		f"{hours}\n\n{literal(show['address'])}\n\n{visitor_note}"
-		f"[niltc.org/upcoming-shows]({PAGE_URL})\n\n@right\n\n{visual}\n\n")
+		f"[niltc.org/upcoming-shows]({PAGE_URL})\n\n@right\n\n{visual}\n\n"
+		f"@speaker-notes\n\n{notes}\n\n")
 
 
 def refresh(paths: list[pathlib.Path], write: bool, flyer: pathlib.Path | None,

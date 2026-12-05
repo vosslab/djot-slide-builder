@@ -2,8 +2,8 @@
 
 ### Behavior or Interface Changes
 
-- Preserve the middle dot between NILTC show dates and hours in generated slides, including when
-  the publisher uses an en dash or em dash in the schedule.
+- Show weekdays on NILTC schedules and keep full dates in speaker notes.
+  Use Glenside Library's Sunday exhibit hours of 1pm to 4pm.
 - Move reusable SVG drawing tools, authoring recipes, and their documentation to
   [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools). Regenerate artwork in
   its Genetics or Biotechnology collection and copy the finished assets into the slide checkout.

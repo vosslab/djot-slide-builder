@@ -23,8 +23,8 @@ Teaching date: Thursday, December 3, 2026.
 
 - The last general announcement features the [club's November 29 flyer](https://www.facebook.com/NILTC/photos/1451914727134970/).
   The [NILTC schedule](https://niltc.org/upcoming-shows) lists Sunday through 5 p.m.
-  The slide links the [library listing](https://glenside.librarycalendar.com/index.php/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69348)
-  alongside its earlier 4 p.m. closing time.
+  The slide uses the library's advertised Sunday exhibit hours of 1 to 4 p.m.
+  [Glenside Library event details](https://glensidepld.org/events/holiday-display-lego-train-wonderland/)
 
 ## 13B group project and export checks
 
