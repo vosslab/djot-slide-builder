@@ -323,7 +323,7 @@ specification, rendered quality and integration reviews PASS; root accepted all 
 Ten focused tests pass; all three README Python examples run and the actual recipe reproduces
 the shipped SVG byte for byte. Legacy callers, historical artwork and 13 fixed evidence members
 are preserved. Actual-font proof identifies Next Regular and 14 matched semibold glyphs.
-Usage: [README.md](../../../svg_tools/README.md#chromosome-drawing-tool).
+Usage: [README.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/README.md#chromosome-drawing-tool).
 Evidence: closure.md (`_temp/chromosome_svg_tool/closure.md`; scratch evidence removed 2026-11-13).
 
 Tool priority is complete; broader artwork goal remains ACTIVE with its existing objective.

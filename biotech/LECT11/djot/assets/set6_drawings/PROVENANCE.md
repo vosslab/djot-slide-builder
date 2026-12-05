@@ -4,13 +4,7 @@ Ten original editable SVG schematics, authored for this lecture; no embedded ras
 external resources, or scripts. All drawings are simplified and not to scale. Labels remain
 SVG text; slide titles and explanatory captions remain native Djot.
 
-To regenerate the figures, run this from the repository root:
-
-```bash
-source source_me.sh && python3 biotech/LECT11/djot/assets/set6_drawings/build.py
-```
-
-The script writes the figures beside itself.
+The [biotechnology regulation recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/biotechnology_regulation/PROVENANCE.md) rebuilds the figures.
 
 The lot, Bt, containment, agency, trial, exposure-ratio, PFAS, DNA/cDNA, rights, and seed diagrams
 illustrate the corresponding numbered explanations and their primary references in

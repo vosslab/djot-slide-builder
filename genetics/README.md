@@ -197,8 +197,8 @@ The obsolete mixed masters and earlier conversion/activity sources were removed 
 Existing asset directories and original ODP/PDF inputs are unchanged. Ordinary builds use saved
 Djot/SVG inputs without BPW or Chromium. The updated in-class handout remains separate;
 09G shows a complete second-page preview beside its activity instructions.
-The two-gene working-table SVGs can still be rebuilt with `slide_lib.render_tetrad_tables`
-and the adjacent saved problem data; the utility retains its original two-gene scope.
+Regenerate the two-gene working-table SVGs with the SVG Creative Tools recipe and its
+bundled problem data. [Tetrad figure regeneration](../docs/USAGE.md#regenerate-two-gene-tetrad-figures)
 
 Lectures 09 and 10 have current 2026 announcements and source-grounded objectives and takeaways.
 Lecture 10 teaches whole-set changes in 10D Polyploidy, then individual chromosome gains and

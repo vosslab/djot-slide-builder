@@ -5,7 +5,7 @@ gene-order labels as references. The revised artwork remains in the review proto
 Original lecture artwork is preserved.
 
 The official convention and shared rendering pipeline are in
-[CHROMOSOME_GENE_LABELS.md](../docs/CHROMOSOME_GENE_LABELS.md).
+[CHROMOSOME_GENE_LABELS.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/CHROMOSOME_GENE_LABELS.md).
 
 ## Shared construction
 

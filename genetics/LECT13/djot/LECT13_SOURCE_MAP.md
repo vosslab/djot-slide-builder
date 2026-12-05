@@ -12,9 +12,10 @@
 The Chapter 9 masters use the reviewed drawings in `assets/inversion_chromosomes/` and
 `assets/translocation_chromosomes/`. Prototype identifiers follow the
 [chromosome review](../../../prototype/chromosome_review_part_02.djot). The synapsis overview
-comes from `make_chromosome_engine_mini2.py` through `review_api_mini_views.py`. C60 comes from
-`review_api_inversion.py`. The two-chromatid classroom views regenerate with
-[lect13b_inversion_diagrams.py](lect13b_inversion_diagrams.py).
+and C60 come from the companion repository's
+[chromosome review renderers](https://github.com/vosslab/svg-creative-tools/tree/main/illustrations/genetics/chromosome_review).
+Regenerate the two-chromatid classroom views with
+[inversion_alignments.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/inversions/inversion_alignments.py).
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |

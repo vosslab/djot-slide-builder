@@ -1,7 +1,7 @@
 # Completed TODO and roadmap items
 
 Archived on 2026-11-14 from [TODO.md](../TODO.md), [ROADMAP.md](../ROADMAP.md), and
-[SVG_TOOL_ROADMAP.md](../SVG_TOOL_ROADMAP.md). This preserves the completed work and its
+[SVG_TOOL_ROADMAP.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOL_ROADMAP.md). This preserves the completed work and its
 original evidence boundaries. Open tasks remain in those active documents.
 
 ## Completed TODO items
@@ -97,7 +97,7 @@ playback and the remaining formatter/editor compatibility lanes stay open in
 
 The following is the dated 2026-11-13 survey, preserved as written. Its proposed cells,
 flowchart, gene-track, font, and later binding/phenotype work has since shipped in the
-[SVG_TOOLKIT.md](../SVG_TOOLKIT.md). Words such as "future" below describe that original
+[SVG_TOOLKIT.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT.md). Words such as "future" below describe that original
 survey, not the current backlog. Inventory counts and paths are a historical snapshot.
 Delivery evidence is recorded in [SVG_TOOLKIT_IMPLEMENTATION_REPORT.md](../SVG_TOOLKIT_IMPLEMENTATION_REPORT.md)
 and [SVG_AESTHETIC_UPGRADE_REPORT.md](../SVG_AESTHETIC_UPGRADE_REPORT.md).
@@ -105,8 +105,8 @@ and [SVG_AESTHETIC_UPGRADE_REPORT.md](../SVG_AESTHETIC_UPGRADE_REPORT.md).
 ### Reusable SVG drawing-tool roadmap
 
 This dated roadmap records the 2026-11-13 SVG inventory and its original priorities. The
-implemented toolkit is documented in the [capability catalogue](../SVG_TOOLKIT.md),
-[cookbook](../SVG_TOOLKIT_COOKBOOK.md), and [gallery](../slide-specs/illustration_examples/svg_toolkit/index.webp).
+implemented toolkit is documented in the [capability catalogue](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT.md),
+[cookbook](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT_COOKBOOK.md), and [gallery](../slide-specs/illustration_examples/svg_toolkit/index.webp).
 The inventory is a historical baseline, not a current resurvey of later files or `OTHER_REPOS`.
 
 ![Existing cell and workflow illustrations and an existing gene-track demonstration](../slide-specs/illustration_examples/svg_tool_candidates.webp)
@@ -117,7 +117,7 @@ top to bottom:
 1. [Mitosis: interphase and prophase](../../genetics/LECT06/djot/assets/lect06b-intro_cells/mitosis_interphase_prophase.drawn.svg), whole source.
 2. [Tay-Sachs lysosome comparison](../../genetics/LECT14/djot/assets/lect14c-hardy_weinberg_1/tay_sachs_lysosome_comparison.drawn.svg), detail cropped from rendered coordinates (0, 0) to (1200, 560); the source remains whole.
 3. [Array comparison workflow](../../genetics/LECT12/djot/assets/lect12d-chromo_alter_1-deletions/array_comparison_workflow.drawn.svg), whole source.
-4. Existing [gene-track helper](../../svg_tools/gene_tracks.py) demonstration: segments
+4. Existing [gene-track helper](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/gene_tracks.py) demonstration: segments
    `('1', '#8056A5', 60)`, `('2', '#25877F', 100)`, `('3', '#D6A62E', 80)`;
    separated introns `(40, 80)`, width 600, height 60; joined introns `(0, 0)`, width 400,
    height 60. Exon widths remain the same. This is not an operon demonstration.
@@ -192,7 +192,7 @@ Do not import an entire slide converter or browser scene engine to draw a few pa
 
 ##### 3. Extend DNA gene tracks
 
-[gene_tracks.py](../../svg_tools/gene_tracks.py) already provides exon blocks and intron spans,
+[gene_tracks.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/gene_tracks.py) already provides exon blocks and intron spans,
 including zero gaps, with width, height and returned exon offsets. Extend this existing helper
 rather than create a parallel DNA tool. Future oriented features, promoter and operator
 landmarks, and composition of an operon from supplied parts address the unmet teaching target.
@@ -211,10 +211,10 @@ not a new subject gap.
 
 #### Reuse before building
 
-Local [chromosomes.py](../../svg_tools/chromosomes.py), [gene_tracks.py](../../svg_tools/gene_tracks.py),
-and `project`, `cuboid`, and `cylinder` in [drawing.py](../../svg_tools/drawing.py) provide existing
-building blocks. [render_tetrad_tables.py](../../slide_lib/render_tetrad_tables.py) already reuses
-BPQ tetrad work. Paths below are relative to the `biology-problems` repository (BPQ).
+Local [chromosomes.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/chromosomes.py), [gene_tracks.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/gene_tracks.py),
+and `project`, `cuboid`, and `cylinder` in [drawing.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/drawing.py) provide existing
+building blocks. [render_tetrad_tables.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/tetrads/render_tetrad_tables.py)
+reuses BPQ tetrad work. Paths below are relative to the `biology-problems` repository (BPQ).
 
 | Subject | Existing BPQ work |
 | --- | --- |

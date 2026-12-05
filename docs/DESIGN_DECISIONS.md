@@ -127,6 +127,21 @@ automatic insertion, or permanent slide-count test is needed.
 **Owner.** Lecture 09 sources and
 [LECT09_SECTIONS_REVIEW.md](../genetics/LECT09/djot/LECT09_SECTIONS_REVIEW.md).
 
+### Hand off finished SVG artwork
+
+**Decision.** Author and regenerate scientific SVGs in
+[SVG Creative Tools](https://github.com/vosslab/svg-creative-tools). Copy the finished files
+into this repository at the asset paths used by the decks.
+
+**Why.** A complete, self-contained SVG can be reviewed, versioned, and built into slides
+with the Djot source that references it.
+
+**Consequence.** A deck build reads the local SVG. The slide builder owns validation, placement,
+equation rendering, and conversion of imported media.
+
+**Owner.** [slide-specs/SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md) and
+[SVG Creative Tools usage](https://github.com/vosslab/svg-creative-tools/blob/main/docs/USAGE.md).
+
 ### Distinguish drawings from SVG image wrappers
 
 **Decision.** Track reviewed SVG assets by filename suffix. Use `.drawn.svg` for image-free
@@ -199,7 +214,8 @@ Restore original bitmap proportions. Use ordinary layouts for already-taught rec
 later unlinked TT slide, preserving reference treatment for additional material.
 No shared layout or equation renderer changes.
 
-**Owner.** Lecture 09 E/F/G sources, local figures, `slide_lib.render_tetrad_tables`, and
+**Owner.** Lecture 09 E/F/G sources, local figures,
+[render_tetrad_tables.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/tetrads/render_tetrad_tables.py), and
 [LECT09EFG_REVIEW.md](../genetics/LECT09/djot/LECT09EFG_REVIEW.md).
 
 ### Undistorted 09D mating and asci

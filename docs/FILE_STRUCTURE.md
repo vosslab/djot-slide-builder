@@ -5,7 +5,6 @@
 ```text
 deck_tools.py        application CLI for build, capacity, import, lint, and visibility
 slide_lib/           reusable Djot, native-export, and importer package
-svg_tools/           reusable SVG figure authoring tools and examples
 genetics/            example and lecture Djot corpus
 biotech/             lecture-organized Biotechnology Djot corpus
 evergreen/           reusable slides, prompt collections, and assets across courses
@@ -22,8 +21,8 @@ Brewfile             declared macOS command-line and desktop dependencies
 
 ## Key subtrees
 
-- [../svg_tools/](../svg_tools/) creates SVG assets for Djot decks; the
-  [SVG toolkit catalogue](SVG_TOOLKIT.md) covers its authoring tools.
+- Scientific SVG generators live in [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools).
+  This checkout stores finished figures referenced by Djot decks.
 
 - [../slide_lib/](../slide_lib/) contains the application package. Its top-level modules cover the
   command interface, Djot syntax and semantic validation, typed native model, layouts, export,
@@ -47,8 +46,7 @@ Brewfile             declared macOS command-line and desktop dependencies
   table styles for the document.
 - [../slide_lib/make_youtube_slide.py](../slide_lib/make_youtube_slide.py),
   [../slide_lib/refresh_weather.py](../slide_lib/refresh_weather.py),
-  [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py), and
-  [../slide_lib/render_tetrad_tables.py](../slide_lib/render_tetrad_tables.py) are reusable
+  and [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py) are reusable
   instructor utility implementations and their supported module command-line interfaces.
 - [../genetics/](../genetics/) contains lecture-organized Djot sources. Each `LECT##/` folder owns
   `djot/` canonical sources and adjacent assets plus `old/` original ODP/PDF/ODS evidence. The

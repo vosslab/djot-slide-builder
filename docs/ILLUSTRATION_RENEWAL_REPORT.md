@@ -35,7 +35,7 @@ The associated assets and consumers passed the recorded checks.
 
 ## Chromosome drawings
 
-The reusable [chromosome drawing tool](../svg_tools/README.md#chromosome-drawing-tool) supports
+The reusable [chromosome drawing tool](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/README.md#chromosome-drawing-tool) supports
 schematic segments, rounded sister chromatids and named source-backed cytobands. Its v2 revision
 includes source-backed chromosome 7 hg38 bands, a larger generic centromere marker and a rounded
 continuous open-X form. The corrected map retains all 44 source stains, including both acen
@@ -47,7 +47,7 @@ labels. Caps and physical arm ratios are schematic. The original left raster and
 chromosome 21-22 panel remain. The CFTR figure uses 44 chromosome 7 bands and a linked q31 crop;
 the gene span, band lengths and caps are approximate teaching schematics. Decorative bands in
 ordinary tool segments are also schematic, not measured cytological maps. Consult the tool
-[README.md](../svg_tools/README.md) and its production recipes and source tables for usage and
+[README.md](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/README.md) and its production recipes and source tables for usage and
 specific provenance.
 
 ## Retains and deferrals

@@ -14,7 +14,7 @@ I read [svg_aesthetic_native_spec.md](svg_aesthetic_native_spec.md),
 [svg_aesthetic_native.json](svg_aesthetic_native.json),
 [svg_aesthetic_final_art_quality.md](svg_aesthetic_final_art_quality.md),
 [svg_aesthetic_plan.md](../active/svg_aesthetic_plan.md), and
-[SVG_VISUAL_STYLE.md](../../SVG_VISUAL_STYLE.md). The PDF review skill and SVG
+[SVG_VISUAL_STYLE.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/docs/SVG_VISUAL_STYLE.md). The PDF review skill and SVG
 testing-oracles reference informed the visual inspection method.
 
 I opened **every one of the 32 current 1600 x 1000 native page WebPs individually**

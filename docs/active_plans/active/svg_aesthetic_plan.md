@@ -3,7 +3,7 @@
 ## Outcome and authority
 
 Upgrade the existing SVG toolkit into one cohesive, locally authored scientific illustration
-family following [SVG_VISUAL_STYLE.md](../../SVG_VISUAL_STYLE.md). Preserve editable geometry,
+family following [SVG_VISUAL_STYLE.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/docs/SVG_VISUAL_STYLE.md). Preserve editable geometry,
 live Atkinson text, semantic colors, biological relationships, public APIs, anchors, and
 accurate bounds. Use Servier semi-flat 2.5D drawing as a style reference only; import, tracing,
 and adaptation of its geometry or images are outside this approved work.

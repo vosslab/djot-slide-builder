@@ -71,18 +71,18 @@ change, and why; C55 and C63 cover each of their companion detail views.
 [chromosome_review.djot](chromosome_review.djot) is the one build target. Its two included source
 parts keep the source files manageable; they export as a single presentation.
 
-Regenerate the 68 prototype-owned review SVGs and their inventory before building when shared
-chromosome geometry changes. The generator stages the recipes and checks their output paths
-against the inventory before publishing the SVGs and updating their hashes.
+Build the deck with the supplied review SVGs. When incorporating revised artwork from
+`svg-creative-tools`, run the chromosome specimen recipe from that checkout:
 
 ```bash
-source source_me.sh && python3 prototype/make_chromosome_review.py
+source source_me.sh && python3 -m illustrations.genetics.chromosome_review.make_chromosome_review \
+  --output-dir _temp/chromosome-review
 ```
 
-Use `--output-root _temp/chromosome-review` to write the SVGs and inventory to a separate
-prototype directory for reproducibility checks. The recipes use tracked models and poses,
-along with ten frozen image and blank template inputs in `assets/chromosome_review_sources/`.
-A full deck export also needs the C04 JPEG at its original local path.
+Use the filename in each `replacement_asset` entry of
+[chromosome_replacements.csv](chromosome_replacements.csv) to identify the generated SVG.
+Place approved replacements at those paths and update their SHA-256 entries. A full deck
+export also needs the C04 JPEG at its original local path.
 
 ```bash
 source source_me.sh && python3 deck_tools.py build prototype/chromosome_review.djot --format all
@@ -96,7 +96,7 @@ The BPQ layer revision follows the requests archived in
 [human_chromosome_requests.md](../docs/archive/human_chromosome_requests.md). Numerical BPQ
 values establish a reference scale, not fixed dimensions for every illustration. Curved surfaces
 use the same layer colors and alpha values mapped around the authored centerline. The review
-prototype is the evaluation environment; the implementation lives in the shared SVG tools.
+prototype is the evaluation environment. The figures are authored with `svg-creative-tools`.
 Uncondensed chromatin, including stringy DNA in early prophase, retains simple paths.
 BPQ surface layers apply to condensed chromosome bodies; redundant curved-surface coordinates
 are removed to keep the SVGs compact without splitting them into dependent files.
@@ -107,8 +107,11 @@ The transparent WebPs show the steps for
 [C01 insertional translocation](assets/chromosome_animations/c01_insertional_translocation.webp),
 [C22 single crossover](assets/chromosome_animations/c22_single_crossover.webp), and
 [C66 Robertsonian fusion](assets/chromosome_animations/c66_robertsonian_fusion.webp).
-Regenerate them from the repository root with `rsvg-convert` and Pillow installed.
+Regenerate them from the `svg-creative-tools` checkout with `rsvg-convert` and Pillow installed.
 
 ```bash
-source source_me.sh && python3 prototype/make_chromosome_animations.py
+source source_me.sh && python3 -m illustrations.genetics.chromosome_review.make_chromosome_animations \
+  --output-dir _temp/chromosome-animations
 ```
+
+Place the approved WebPs in `prototype/assets/chromosome_animations/`.

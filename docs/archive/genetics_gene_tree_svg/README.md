@@ -38,20 +38,17 @@ unchanged.
 
 ## Run the preserved example
 
-From the repository root with Python 3.12:
+From the `svg-creative-tools` checkout with Python 3.12:
 
 ```bash
-source source_me.sh
-python3 docs/archive/genetics_gene_tree_svg/draw_cd_examples.py
+source source_me.sh && python3 -m illustrations.genetics.phylogenetics.metric_tree_examples \
+  --output-dir _temp/gene_tree_archive_replay
 ```
 
-[draw_cd_examples.py](draw_cd_examples.py) is a small adaptation of the historical C/D generator,
-using the existing `defusedxml` dependency for XML checks. It writes fourteen SVGs only beneath
-`_temp/gene_tree_archive_replay/`.
-It does not read or rewrite course files, and imports have no drawing side effects. It reproduces
-all fourteen archived C/D SVGs byte-for-byte: seven-species reveals, the five-taxon example,
-Hartl question/answer, and five activity stages. The models are fixed examples, not a general
-phylogenetic inference engine.
+The recipe adapts the historical C/D generator and validates the SVGs with the shared XML parser.
+It reproduces the fourteen archived C/D SVGs byte-for-byte, including the seven-species stages,
+the five-taxon example, the Hartl question and answer, and the five activity stages. Each uses
+fixed merge data and branch scales.
 
 Optional preview uses the existing `rsvg-convert` command; no LibreOffice is required:
 

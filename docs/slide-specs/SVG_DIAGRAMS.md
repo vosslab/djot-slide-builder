@@ -57,20 +57,10 @@ are editable text. Review both at presentation scale, particularly after changin
 
 ### Normalize a drawn SVG
 
-Run the normalizer from the repository root with `rsvg-convert` installed:
-
-```bash
-source source_me.sh
-python3 -m svg_tools.normalize_svg path/to/*.drawn.svg
-python3 -m svg_tools.normalize_svg --write path/to/*.drawn.svg
-```
-
-The first command reports the proposed edits. With `--write`, the tool removes a plain
-canvas-sized rectangle behind the artwork and fits the viewport to the painted content with
-10 SVG units of clearance where available. `--padding` sets that clearance. Text, shapes,
-and internal fills stay editable. The tool measures static drawings with absolute viewports.
-Review other background constructions by hand, and inspect the exported slide after cropping.
-Recipes that use `svg_tools.drawing.write_svg` can set `crop=True` to normalize before saving.
+Use the drawing repository's [normalizer](https://github.com/vosslab/svg-creative-tools/blob/main/docs/USAGE.md#normalize-a-viewport)
+to fit the viewport and remove a plain canvas-sized background. Copy the finished artwork
+into the deck's assets directory. Inspect the exported slide for label legibility, clipping,
+and internal white fills after a crop.
 
 ## Comparison layout
 

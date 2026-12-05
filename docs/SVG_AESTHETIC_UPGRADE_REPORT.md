@@ -10,7 +10,7 @@ The subsequent pruning and six-pass review are recorded in
 
 See [index.webp](slide-specs/illustration_examples/svg_toolkit/index.webp) for the gallery,
 [before_after_details.webp](slide-specs/illustration_examples/svg_toolkit/before_after_details.webp)
-for comparisons, [SVG_VISUAL_STYLE.md](SVG_VISUAL_STYLE.md) for the visual contract, and
+for comparisons, [SVG_VISUAL_STYLE.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_VISUAL_STYLE.md) for the visual contract, and
 [native_proof_index.webp](slide-specs/illustration_examples/svg_toolkit_native/native_proof_index.webp)
 for the 32 native proof pages. The earlier toolkit delivery and its historical checks are in
 [SVG_TOOLKIT_IMPLEMENTATION_REPORT.md](SVG_TOOLKIT_IMPLEMENTATION_REPORT.md).

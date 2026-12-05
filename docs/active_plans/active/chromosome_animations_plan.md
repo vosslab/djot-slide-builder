@@ -26,8 +26,8 @@ and short step captions. Target 6 to 9 seconds per loop with a two-second final 
 
 | Path | Change |
 | --- | --- |
-| `prototype/make_chromosome_animations.py` | Generate all three clips from chromosome models. Base C66 on the existing LECT13D fusion recipe. |
-| `prototype/make_chromosome_engine_mini2.py` | Share C01's model and cut definitions and C22's crossover pose. Preserve the static SVGs byte for byte. |
+| [make_chromosome_animations.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/chromosome_review/make_chromosome_animations.py) | Generate all three clips from chromosome models. Base C66 on the existing LECT13D fusion recipe. |
+| [make_chromosome_engine_mini2.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/chromosome_review/make_chromosome_engine_mini2.py) | Share C01's model and cut definitions and C22's crossover pose. Preserve the static SVGs byte for byte. |
 | `prototype/assets/chromosome_animations/` | Keep the generated `c01_insertional_translocation.webp`, `c22_single_crossover.webp`, and `c66_robertsonian_fusion.webp` with the prototype assets. |
 
 ## Milestones
@@ -37,8 +37,7 @@ and short step captions. Target 6 to 9 seconds per loop with a two-second final 
 | 1 | Render the steps | Use the existing topology operations and renderer. Check the final gene orders in C01 and C22. Verify that C66 conserves the input material before the fade and that the fused chromosome retains two centromere sites with one active. | Make each operation traceable without adding a public animation API. |
 | 2 | Export and review | Rasterize SVG frames with `rsvg-convert` and encode with Pillow. Decode each WebP to verify frame timing, alpha, and loops, then watch all three in headless Playwright Chromium on light and dark backgrounds. Run focused chromosome tests and compare regenerated static SVGs with their originals. | Deliver three reproducible clips with readable labels and clear results. |
 
-```bash
-source source_me.sh && python3 prototype/make_chromosome_animations.py
-```
+See [prototype/README.md](../../../prototype/README.md#chromosome-animations) for
+the standalone regeneration command and finished-asset handoff.
 
 *Plan created with `vosslab-skills:modest-plan-drafter`.*

@@ -142,8 +142,8 @@ The figures retain live SVG text and consistent geometry; slide headings, prompt
 equations remain native Djot. Allele labels are enlarged to remain readable within each ascus.
 The 21 three-gene working tables and two compact ordered working tables remain native.
 
-Rebuild these figures with `slide_lib/render_tetrad_tables.py`
-and the saved unordered problem data. The utility checks counts and given-parent
+Rebuild these figures with the companion [tetrad table recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/tetrads/render_tetrad_tables.py)
+and its bundled unordered problem data. The utility checks counts and given-parent
 classification, verifies each reused drawing's genotypes, and renders all states before
 writing outputs. It uses no BPW import or new dependency. Normal deck builds use the saved SVGs.
 

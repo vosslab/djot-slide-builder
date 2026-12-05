@@ -49,7 +49,7 @@ The current chromosome review exports are `output/odp/chromosome_review.odp` and
 | Page renders, crops, contact sheets, and old export snapshots | These are derived review material. Keep the selected final receipts and recovered PDFs above; discard the bulk renders and superseded exports. |
 | Test trees, font caches, generated math SVGs, and temporary symlinks | Disposable. Math and font caches are recreated as needed. Remove symlinks as links, without following them. |
 
-Existing maintained samples are in the [SVG toolkit guide](../../svg_tools/README.md) and
+Existing maintained samples are in the [SVG toolkit guide](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/README.md) and
 `docs/slide-specs/illustration_examples/svg_toolkit/`. The temporary curve-placement demo was
 already an exact copy of its maintained counterpart; it did not need another rescued copy.
 

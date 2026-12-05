@@ -193,8 +193,9 @@ Seven figure crops restore original artwork with positioned labels: karyotype pr
 gene density, amniocentesis, CVS, and three nondisjunction stages. Preserve arrows, scale bars,
 image proportions, and copyright credits. Remove only the old master gradient and figure-number
 chrome. They contain original image artwork and stay ignored as ordinary SVGs; no tracking
-exceptions or drawn-SVG suffixes were added. Their crop/source/hash ledger is
-[figure_sources.json](assets/lect10_repaired_figures/figure_sources.json).
+exceptions or drawn-SVG suffixes were added. The crop, source and hash ledger
+travels with the `illustrations.genetics.aneuploidy` recipes as `figure_sources.json` in
+svg-creative-tools.
 The construction follows the local scientific-illustration guide's Labels passage and
 *Mastering SVG*'s viewBox discussion: keep labels beside structures and scale the complete figure.
 

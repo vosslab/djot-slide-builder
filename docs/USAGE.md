@@ -21,21 +21,14 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
 to edit it. Run the build outside an agent sandbox because PDF output invokes LibreOffice.
 
-## Author an SVG figure
+## Use SVG figures
 
-Use the [toolkit catalogue](SVG_TOOLKIT.md), [cookbook](SVG_TOOLKIT_COOKBOOK.md), and
-[gallery](slide-specs/illustration_examples/svg_toolkit/index.webp) to choose and compose parts.
-For SVG work, use the repository bootstrap and a local plot cache:
-
-```bash
-source source_me.sh && MPLCONFIGDIR="$PWD/_temp/mplconfig" python3 -m \
-  svg_tools.examples.allele_frequencies _temp/allele_frequencies.svg
-```
-
-The cookbook explains adding the SVG to a native slide. Check example output paths before running
-them: some recipes default to lecture assets.
-
-For source-addressed chromosome figures, see [CHROMOSOME_ENGINE.md](CHROMOSOME_ENGINE.md).
+Author and regenerate scientific illustrations in SVG Creative Tools.
+[Genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md) and
+[Biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md)
+Copy the finished SVG into the deck's assets directory and reference it with an image link
+that supplies meaningful alt text. See [SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md)
+for asset placement, provenance, and rendered checks.
 
 ## Core commands
 
@@ -191,15 +184,18 @@ Subsequent deck builds use the saved slide and image offline. To add a venue-spe
 note, save its Djot paragraph in `shared/assets/niltc_shows/YYYY-MM-DD-venue-slug.txt`, using
 the event key shown in the flyer filename.
 
-Rebuild the saved two-gene tetrad working-table SVGs from their adjacent data and ascus drawings:
+### Regenerate two-gene tetrad figures
+
+From the SVG Creative Tools root, rebuild the two-gene working tables from the bundled
+problem data and ascus drawings:
 
 ```bash
-source source_me.sh && python3 -m slide_lib.render_tetrad_tables \
-  genetics/LECT09/djot/assets/lect09c-tetrad_worked_examples_bpw/problem_data.json
+source source_me.sh && python3 -m illustrations.genetics.tetrads.render_tetrad_tables \
+  --output-dir _temp/tetrad_tables
 ```
 
-The utility writes four SVGs beside its input. It does not rebuild the separate saved three-gene
-homework snapshots.
+The utility writes four two-gene SVGs to the chosen directory. Copy reviewed replacements into
+`genetics/LECT09/djot/assets/lect09c-tetrad_worked_examples_bpw/` in the slide checkout.
 
 ## More authoring guidance
 

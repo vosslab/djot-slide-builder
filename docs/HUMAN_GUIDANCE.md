@@ -496,6 +496,7 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   I am considering a differentiability requirement because C18, C30, and C57 have awkward corners.
 - Use consistent recipe names for slide-specific SVG illustration scripts.
 - Keep lecture-specific artwork code with its lecture; keep shared drawing tools in `svg_tools/`
+  (guidance from before SVG authoring moved to [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools)).
   and repository development utilities in `devel/`.
 
 ## General icons

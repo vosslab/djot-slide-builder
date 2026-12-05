@@ -595,11 +595,6 @@
   ],
   "derived_files": [
     {
-      "archive": "draw_cd_examples.py",
-      "sha256": "cb794d5cb5246603bba9d3234fb986e48d042709d16276de7b00b2f0a1f130ad",
-      "derivation": "Historical cd generator adapted to fixed _temp output only; defusedxml checks replay XML"
-    },
-    {
       "archive": "evidence/archive_smoke.json",
       "sha256": "0acbcb04b153487124f7fccd7d3a797fa9f80231cac56f215459756d0dae2211",
       "derivation": "Archive-specific verification results"

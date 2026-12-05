@@ -106,7 +106,7 @@ Use the standard title color for Biology and Ethics in Film so Purple Dark appea
 
 ## Existing figure tools
 
-The SVG shade helper [../svg_tools/palette.py](../svg_tools/palette.py) derives figure lightness
+The SVG shade helper [../svg_tools/palette.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/palette.py) derives figure lightness
 at 90%, 75%, 55%, 35.3%, and 20% in its existing output. Use the shared hex table for new
 authored assignments. The QPM color wheel is available for exploring hue spacing and for
 reproducing existing outputs that use its CAM16 dark, light, or extra-light variants.

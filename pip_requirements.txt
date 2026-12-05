@@ -1,8 +1,6 @@
-lxml  # SVG XML construction and safe parsing for SVG and ODP
+lxml  # Safe parsing and XML generation for slide SVGs and ODP
 Pillow>=10.0  # Raster validation and fractional-size font measurements
 fonttools  # Read metrics from bundled, hash-verified layout fonts
 rich  # Concise presentation-build progress, summaries, and error panels
 PyYAML  # Safe loading of untracked course URL configuration
 yt-dlp  # Fetch YouTube titles and thumbnails for explicitly generated slides
-svgpathtools  # Distance and tangent calculations for SVG curves
-matplotlib>=3.11.2  # Scientific plots for SVG illustrations

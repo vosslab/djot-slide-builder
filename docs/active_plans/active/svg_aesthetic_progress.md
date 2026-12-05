@@ -2,7 +2,7 @@
 
 This ledger records current evidence for
 [svg_aesthetic_plan.md](svg_aesthetic_plan.md). The visual contract is
-[SVG_VISUAL_STYLE.md](../../SVG_VISUAL_STYLE.md). Status changes require an owner's result
+[SVG_VISUAL_STYLE.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/docs/SVG_VISUAL_STYLE.md). Status changes require an owner's result
 and observable evidence; an assignment or promising render is not completion.
 
 ## Milestone ledger

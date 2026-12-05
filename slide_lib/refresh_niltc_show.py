@@ -147,14 +147,14 @@ def show_slide(show: dict[str, str], image: str, visitor_note: str) -> str:
 	for day in show["days"].splitlines():
 		match = MONTH_DATE.match(day)
 		date = datetime.datetime.strptime(match[0], "%B %d, %Y")
-		times = day[match.end():].strip(" -–—")
+		times = day[match.end():].strip(" ---")
 		times = re.sub(r"\b(\d{1,2})(:\d{2})?\s*([ap])m?\b",
 			lambda m: m[1] + (m[2] if m[2] and m[2] != ":00" else "") + m[3].lower() + "m",
 			times, flags=re.I)
-		times = re.sub(r"(?<=m)\s*[-–—]\s*(?=\d)", " to ", times)
+		times = re.sub(r"(?<=m)\s*[---]\s*(?=\d)", " to ", times)
 		row = f"*{literal(date.strftime('%b %-d, %Y'))}*"
 		if times:
-			row += f"  ·  {literal(times)}"
+			row += f"  *  {literal(times)}"
 		rows.append(row)
 	hours = "\n\n".join(rows)
 	visual = (f"![NILTC show flyer](repo:{ASSETS}/{image})" if image else

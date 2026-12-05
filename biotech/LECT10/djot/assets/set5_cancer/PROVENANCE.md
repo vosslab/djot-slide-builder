@@ -25,3 +25,5 @@ Rejected during rendered review: 2025 image158 is a grocery-aisle stock photo, i
 whole student slide with unsupported performance percentages, and image136 is a generic
 filamentous-virus image. Their copied draft assets were removed. Native workflows replace
 inappropriate MRD/combination pictures; the original annual source remains unchanged.
+
+The [somatic activation diagram recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/inherited_cancer/PROVENANCE.md) uses the inherited cancer raster as a visual reference.

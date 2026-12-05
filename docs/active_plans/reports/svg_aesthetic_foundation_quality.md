@@ -15,8 +15,8 @@ The border dominates the cell and makes the contents look insubstantial. This is
 in the complete 1200-pixel gallery image, not just in a magnified detail.
 
 The cause is the uncapped `0.02 * min(width, height)` in
-[svg_tools/_style.py](../../../svg_tools/_style.py), used by the cell envelope in
-[svg_tools/examples/organelles.py](../../../svg_tools/examples/organelles.py).
+[svg_tools/_style.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/_style.py), used by the cell envelope in
+[svg_tools/examples/organelles.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/examples/organelles.py).
 Cap the shared outer contour at 3 drawing units while retaining the proportional behavior
 for smaller parts. Keep the existing baked geometry, colors, anchors and internal anatomy.
 Re-render the composed cell and representative large/small users of the helper. Update the

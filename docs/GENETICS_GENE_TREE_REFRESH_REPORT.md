@@ -51,13 +51,21 @@ current sources and output paths after the chromosome decks were resequenced.
 The generated [gene_tree_four_steps.djot](../genetics/LECT11/djot/gene_tree_four_steps.djot),
 [gene_tree_five_steps.djot](../genetics/LECT11/djot/gene_tree_five_steps.djot), and
 [gene_tree_six_steps.djot](../genetics/LECT11/djot/gene_tree_six_steps.djot) step fragments supply native matrices
-and SVG trees. Regenerate them and their assets from the repository root with:
+and SVG trees. Regenerate the Djot fragments from the slide builder root:
 
 ```sh
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT11/djot/gene_tree_recipes.py
+source source_me.sh && python3 genetics/LECT11/djot/make_gene_tree_lessons.py
 ```
 
-The fixed input is [gene_tree_example_data.json](../genetics/LECT11/djot/gene_tree_example_data.json).
+Generate replacement SVG trees from the SVG Creative Tools root:
+
+```sh
+source source_me.sh && python3 -m illustrations.genetics.gene_trees.gene_tree_recipes --output-dir _temp/gene_trees
+```
+
+Review the new SVGs and copy them to the existing course asset paths. See
+[gene_tree_recipes.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/gene_trees/gene_tree_recipes.py) for the drawing entry point.
+
 The former disconnected B and C include files were removed after comparison with their archived
 originals. Original presentations, PDFs, worksheet artwork, and other input media remain preserved.
 The [migration manifest](active_plans/reports/genetics_lecture_11_12_renumber.json) records 323

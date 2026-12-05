@@ -27,6 +27,11 @@ decks and their course-local assets live beside the lectures that use them, whil
 PDF files remain delivery artifacts. The [Genetics corpus record](genetics/README.md) preserves the
 import inventory and validation evidence for its migrated decks.
 
+Create or regenerate scientific illustrations in SVG Creative Tools. Copy the finished
+SVG files to the asset directory of the deck that uses them.
+[Genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md) and
+[Biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md)
+
 Browse [exemplars/README.md](exemplars/README.md) for seven short teaching-purpose
 decks drawn from instructor coursework. The visual index connects each example to its source,
 explains when to reuse the pattern, and includes local artwork credits and build instructions. The

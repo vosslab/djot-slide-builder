@@ -8,8 +8,8 @@ enters only through the one-time import workflow.
 
 ## Major components
 
-- [../svg_tools/](../svg_tools/) helps authors create reusable SVG figure assets referenced by
-  Djot decks. See the [SVG toolkit catalogue](SVG_TOOLKIT.md).
+- The builder reads finished SVGs as local assets. Authors generate scientific figures in
+  [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools).
 
 - Physical text and font metrics remain in
   [../slide_lib/layout_measurement.py](../slide_lib/layout_measurement.py).
@@ -124,9 +124,8 @@ enters only through the one-time import workflow.
 - Reusable instructor utilities live in [../slide_lib/](../slide_lib/):
   [../slide_lib/make_youtube_slide.py](../slide_lib/make_youtube_slide.py),
   [../slide_lib/refresh_weather.py](../slide_lib/refresh_weather.py),
-  [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py), and
-  [../slide_lib/render_tetrad_tables.py](../slide_lib/render_tetrad_tables.py). Each module owns
-  its command-line interface as well as its reusable implementation.
+  and [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py). Each module owns
+  its command-line interface and reusable implementation.
 
 ## Data flow
 

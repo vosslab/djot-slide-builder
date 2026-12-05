@@ -72,7 +72,7 @@ worth keeping. Group entries under the deck filename and identify each relevant 
 or stable identifier. Link to existing import reports, slide maps, and detailed source records.
 The Markdown file is maintained by authors and stays outside the build.
 
-Record figure-specific reasoning in the [Python recipe](../SVG_TOOLKIT.md#name-and-place-recipes)
+Record figure-specific reasoning in the [Python recipe](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT.md#name-and-place-recipes)
 where it can guide the next change.
 
 ## Cover and layout conventions

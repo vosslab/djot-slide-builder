@@ -17,8 +17,8 @@ The expected use is an authored teaching illustration, not an inferred biologica
 ## Scientific and visual evidence
 
 - **M12:** Viewed `_temp/svg_toolkit/signaling/signaling.webp` at 900 by 595 pixels and read
-  [signaling.py](../../../svg_tools/signaling.py), its
-  [example](../../../svg_tools/examples/signaling.py), and focused state tests. The receptor
+  [signaling.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/signaling.py), its
+  [example](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/examples/signaling.py), and focused state tests. The receptor
   crosses the membrane opening. The active kinase inhibits the upper inactive response protein
   and activates the lower active response protein; arrowheads, inhibition bar, and branch labels
   agree. The independent phosphorylated kinase is spatially separate and unconnected. Its P badge
@@ -30,8 +30,8 @@ The expected use is an authored teaching illustration, not an inferred biologica
   no clipping or label collisions are visible.
 - **M16:** Rendered `_temp/gene_features.svg` onto white and inspected
   `_temp/svg_toolkit/biology_quality/gene_features.webp` at 1020 by 570 pixels. Read
-  [gene_tracks.py](../../../svg_tools/gene_tracks.py) and the
-  [example](../../../svg_tools/examples/gene_features.py). Promoter, operator, genes A/B/C, and
+  [gene_tracks.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/gene_tracks.py) and the
+  [example](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/examples/gene_features.py). Promoter, operator, genes A/B/C, and
   terminator appear in the authored order. The three gene tips and promoter arrow point right;
   the separate reverse gene points left. Genomic and joined tracks both retain exon lengths
   90/120/75, colors, order, and labels; only intron lengths change from 60/90 to 0/0. The joined
@@ -39,7 +39,7 @@ The expected use is an authored teaching illustration, not an inferred biologica
   exon blocks. All labels fit. The operon and exon tracks are separate schematic examples; the
   figure makes no explicit claim that these introns belong to the illustrated bacterial operon.
 - **M20:** Viewed `_temp/svg_toolkit/genome_pilot.webp` at 700 by 700 pixels and read the
-  [generator](../../../svg_tools/examples/genome_composition.py), current Djot source, and
+  [generator](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/examples/genome_composition.py), current Djot source, and
   [svg_toolkit_pilot_baseline.json](svg_toolkit_pilot_baseline.json). All six category labels and
   the source values 1.5, 5, about 20, 15, 44, and 14 percent remain. Bar endpoints use the raw
   values, not a normalized total. The horizontal scale retains 0%, 10%, 20%, 30%, 40%, and 50%.

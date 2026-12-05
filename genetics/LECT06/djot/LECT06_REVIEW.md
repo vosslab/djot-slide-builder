@@ -116,3 +116,10 @@ classroom PDFs in `output/pdf/`. Review contact sheets and the generated accepta
 in `output/genetics_lect06_review/`. The review covers source/output page counts, warning presence,
 exam visibility, current announcement text, and rendered page inspection. Interactive click
 playback has not been tested; native multiple-choice answer reveals are retained.
+
+## Regenerate the mixed chromosome artwork
+
+The [mixed chromosome recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/cell_division/mixed/README.md)
+rebuilds the seven SVGs from the frozen artwork inputs. Choose a scratch output directory
+in the SVG checkout and review the resulting figures before copying any updated file to
+the existing asset path in this lecture.

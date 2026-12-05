@@ -39,8 +39,7 @@ and the BrainEx and OrganEx evidence questions (2025 pp. 86 and 90).
 The classroom PDF has 555 pages. Each of the 41 topics opens with its numbered divider and
 the full Fall 2026 discussion questions. The map below gives current PDF page ranges and
 original PPTX slide numbers. Sources are in the slide footers. The
-[original diagrams](assets/set7_drawings/build.py) and the new charts sit beside the Djot
-source. Photos and micrographs credit their creators on the slides.
+original diagrams and charts sit beside the Djot source. Recipes reproduce the [evidence diagrams](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/biotechnology_evidence/PROVENANCE.md), [research ethics figures](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/research_ethics/PROVENANCE.md), and [public health and environment charts](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/public_health_and_environment/PROVENANCE.md). Photos and micrographs credit their creators on the slides.
 Each topic includes explanations, evidence, or a comparison for the parts of its prompt.
 Open ethical questions use cases and tradeoffs students can evaluate.
 
@@ -96,8 +95,8 @@ For the November update, use the Shanghai investigation's November 13 findings a
 ### Data behind the figures
 
 The CSVs contain the published counts, estimates, or summary statistics used in the charts.
-The [overdose series](assets/set7_environment_evidence/overdose_deaths.csv) covers 2014-2024.
-The [soybean acreage series](assets/set7_environment_evidence/ge_soybean_adoption.csv) covers
+The [overdose series](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/public_health_and_environment/overdose_deaths.csv) covers 2014-2024.
+The [soybean acreage series](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/public_health_and_environment/ge_soybean_adoption.csv) covers
 1996-2024. The [CDC ART series](assets/set7_reproduction_evidence/art_infants_2010_2021.csv)
 groups births by the year the treatment cycle started. Topic 21 also includes the
 2024 SART member-clinic report. The [naloxone data](assets/set7_pharma_evidence/naloxone.csv)

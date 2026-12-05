@@ -1,24 +1,22 @@
 # New signaling trial
 
-This independent trial builds a student-facing receptor/kinase signaling slide using the public toolkit. The source is [build.py](build.py); the generated illustration is [new_signaling_trial.drawn.svg](new_signaling_trial.drawn.svg); the native slide source is [new_signaling_trial.djot](new_signaling_trial.djot); local `output/odp/new_signaling_trial.odp` is the generated native deck; and [new_signaling_trial.webp](new_signaling_trial.webp) is a white-background, quality-90 preview of the illustration; [new_signaling_trial_native.webp](new_signaling_trial_native.webp) previews the PDF page at 1600 pixels wide.
+This independent trial uses the public toolkit to illustrate receptor and kinase signaling. The [SVG recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/receptor_signaling/PROVENANCE.md) generates [new_signaling_trial.drawn.svg](new_signaling_trial.drawn.svg). The [native slide source](new_signaling_trial.djot) references that figure. See the [illustration preview](new_signaling_trial.webp) and the [PDF page preview](new_signaling_trial_native.webp).
 
 ## References and APIs
 
-Consulted `docs/SVG_TOOLKIT.md`, `docs/SVG_TOOLKIT_COOKBOOK.md`, their linked runnable examples `svg_tools/examples/signaling.py`, `membranes.py`, and `proteins.py`, and `docs/slide-specs/VOICE_GUIDE.md`. The cookbook provides the native one-panel Djot and ODP build route. Used `signaling.membrane`, `receptor`, `ligand`, `protein`, and `phosphate`; `parts.transform`; `annotations.connector`; `text.label`; and `drawing.write_svg`. No custom geometry was necessary. Activity and phosphate were explicitly specified independently. No library or API changes and no maintainer hints.
+The trial used `signaling.membrane`, `receptor`, `ligand`, `protein`, and `phosphate` along with `parts.transform`, `annotations.connector`, `text.label`, and `drawing.write_svg`. The figure specifies activity and phosphate independently. The author consulted the [toolkit guide](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT.md), [cookbook](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT_COOKBOOK.md), signaling examples, and [slide voice guide](../../../VOICE_GUIDE.md).
 
 ## Commands and results
 
-Run from repository root:
+From the slide builder repository root, run this command outside the sandbox to regenerate the native proof.
 
 ```sh
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/build.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B deck_tools.py build docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/new_signaling_trial.djot --format odp
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B deck_tools.py build docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/new_signaling_trial.djot --format pdf
-cp output/odp/new_signaling_trial.odp docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/new_signaling_trial.odp
-cp output/pdf/new_signaling_trial.pdf docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/new_signaling_trial.pdf
+source source_me.sh && python3 deck_tools.py build \
+    docs/slide-specs/illustration_examples/svg_toolkit_trials/new_signaling/new_signaling_trial.djot \
+    --format all
 ```
 
-Both deck builds succeeded; PDF export ran outside the sandbox. The rendered slide preview was inspected after rebuilding. PDF is at `output/pdf/new_signaling_trial.pdf` and the original ODP at `output/odp/new_signaling_trial.odp`. The native preview is a rasterization of that PDF; it does not establish behavior in other LibreOffice installations.
+The trial's original builds produced `output/pdf/new_signaling_trial.pdf` and `output/odp/new_signaling_trial.odp`. The reviewed slide preview is a rasterization of the PDF.
 
 ## Observations
 

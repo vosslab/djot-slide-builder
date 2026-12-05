@@ -23,11 +23,11 @@ The 480-pixel gallery is overview-only; review uses the 1440-pixel gallery and s
 including sisters at 1150 pixels wide with approximately 19-pixel smallest C labels. Label fitting
 is approximate; other placements require inspection. No full-suite, native slide/export,
 classroom/Zoom or print acceptance is claimed. No course migration is part of this delivery.
-See [README.md](../../../svg_tools/README.md#chromosome-drawing-tool) for usage and
+See [README.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/README.md#chromosome-drawing-tool) for usage and
 closure.md (`_temp/chromosome_svg_tool/closure.md`; scratch evidence removed 2026-11-13) for the bounded evidence receipt.
 The remaining sections preserve the approved design and milestone criteria as historical scope.
 
-The existing [chromosomes.py](../../../svg_tools/chromosomes.py) is the starting point. The named
+The existing [chromosomes.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/chromosomes.py) is the starting point. The named
 DNA reference establishes a separate exon/intron representation, not an intron-shaped chromosome.
 
 ## Objectives
@@ -71,8 +71,8 @@ Observed: `chromosome_svg(name, genes, *, centromere_after=None, junctions=(), p
 height=62, allele_labels=False)` returns `(fragment, width, boundaries)`. It draws equal-width
 straight single chromatids with neutral ends, optional pale constricted collars, sparse bands,
 live Atkinson Hyperlegible Next labels and white zigzag joins. The plan used
-[chromosome_examples.py](../../../svg_tools/chromosome_examples.py) as a caller.
-Current renderer regressions live in [test_chromosome_render.py](../../../tests/test_chromosome_render.py).
+[chromosome_examples.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/chromosome_examples.py) as a caller.
+Current renderer regressions live in [test_chromosome_render.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/tests/test_chromosome_render.py).
 
 Stability evidence: direct Python 3.12 focused baseline on 2026-11-12 passed four tests in 0.02s:
 `/opt/homebrew/bin/python3.12 -B -m pytest --noconftest -p no:cacheprovider
@@ -108,7 +108,7 @@ Architecture below is approved by `chromosome_architecture_resume` in
 `_temp/chromosome_svg_tool/architecture_review.md`; its required corrections are incorporated.
 No further architecture round is required for this bounded scope. One owner controls the shared
 library and its tests. The recipe owner follows the approved contract.
-Existing [drawing.py](../../../svg_tools/drawing.py) remains the document writer; use its
+Existing [drawing.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/drawing.py) remains the document writer; use its
 `write_svg()` for title/description, namespace and ASCII serialization.
 
 ### Shared contract

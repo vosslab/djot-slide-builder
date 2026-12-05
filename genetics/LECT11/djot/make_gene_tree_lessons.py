@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
-"""Rebuild the illustrative UPGMA slides and their metric trees."""
+"""Regenerate the editable Djot UPGMA walkthroughs."""
 
+import argparse
 import json
 import pathlib
 import itertools
 import fractions
 
-import svg_tools.text
-import svg_tools.drawing
-
 HERE = pathlib.Path(__file__).resolve().parent
-ASSETS = HERE / 'assets' / 'lect11_gene_tree_examples'
 
 # Five evenly spaced entries from the documented 14-color procedure palette.
 JOIN_COLORS = ('#D40000', '#6C6C00', '#00775F', '#0067CC', '#CC0066')
@@ -93,48 +90,12 @@ def matrix(clusters: list[str], pairs: dict, group: str, selected: tuple[str, st
 	return line
 
 
-def tree(data: dict, history: list[dict], count: int, path: pathlib.Path) -> None:
-	"""Draw completed branches with x proportional to height; keep all tips visible."""
-	order = data['tip_order']
-	root_height = float(history[-1]['height'])
-	scale = 300 / root_height
-	positions = {label: (330.0, 30 + i * 55.0) for i, label in enumerate(order)}
-	stage_colors = JOIN_COLORS if len(data['labels']) == 6 else ()
-	if len(data['labels']) == 4:
-		stage_colors = ('#A719DB', '#00775F', '#45405C')
-	colored_steps = history if len(data['labels']) == 4 else history[:count]
-	tip_colors = {child: stage_colors[index] for index, step in enumerate(colored_steps)
-		for child in (step['left'], step['right']) if len(child) == 1} if stage_colors else {}
-	body = '<g id="tips">'
-	for label in order:
-		x, y = positions[label]
-		body += svg_tools.text.label(
-			x + 12, y + 8, label, size=30,
-			color=tip_colors.get(label, '#17202A'), anchor='start').fragment
-	body += '</g>'
-	for index, step in enumerate(history[:count]):
-		left, right = step['left'], step['right']
-		x1, y1 = positions[left]
-		x2, y2 = positions[right]
-		x = 330 - float(step['height']) * scale
-		y = (y1 + y2) / 2
-		color = stage_colors[index] if stage_colors else '#254B68'
-		weight = 4 if stage_colors else 3
-		body += f'<g id="merge-{index + 1}" stroke="{color}" stroke-width="{weight}" fill="none">'
-		body += f'<path d="M {x1} {y1} H {x} V {y2} H {x2}"/></g>'
-		body += svg_tools.text.label(x + 7, y + 12, 'h=' + number(step['height']), size=23,
-			color=color if len(data['labels']) == 6 else '#17202A', anchor='start').fragment
-		positions[step['merged']] = (x, y)
-	description = f'{count} completed merges; branch length is proportional to height.'
-	svg_tools.drawing.write_svg(path, 375, 60 + (len(order) - 1) * 55, 'Gene tree', description, body)
-
-
 def slide(title: str, left: str, image: str) -> str:
 	return (f'=== layout: two-panels\n\n# {title}\n\n@left\n\n{left}\n'
 		f'@right\n\n![Gene tree]({image})\n\n')
 
 
-def generate(name: str, data: dict, stem: str) -> None:
+def generate(data: dict, stem: str, output_dir: pathlib.Path) -> None:
 	history = steps(data)
 	cluster_colors = {step['merged']: JOIN_COLORS[index] for index, step in enumerate(history)} \
 		if len(data['labels']) == 6 else None
@@ -149,9 +110,7 @@ def generate(name: str, data: dict, stem: str) -> None:
 		if index in dividers:
 			result += f'=== layout: subsection\n\n# {dividers[index]}\n\n'
 		image = f'assets/lect11_gene_tree_examples/{stem}_{index}.svg'
-		tree(data, history, index, HERE / image)
 		next_image = f'assets/lect11_gene_tree_examples/{stem}_{index + 1}.svg'
-		tree(data, history, index + 1, HERE / next_image)
 		group = f'gene-tree-{stem}-{len(step["clusters"])}'
 		plain = matrix(step['clusters'], data['pairs'], group, None, cluster_colors)
 		choice = (step['left'], step['right'])
@@ -199,7 +158,6 @@ def generate(name: str, data: dict, stem: str) -> None:
 				result += 'Weight each gene equally: (2 x 19 + 1 x 22) / 3 = 20. '
 				result += 'The unweighted cluster average gives 20.5.\n\n'
 	last_image = f'assets/lect11_gene_tree_examples/{stem}_{len(history)}.svg'
-	tree(data, history, len(history), HERE / last_image)
 	question = (
 		f'Find the path length from the root to a and from the root to '
 		f'{data["tip_order"][-1]}. How do the lengths compare?\n')
@@ -227,16 +185,18 @@ def generate(name: str, data: dict, stem: str) -> None:
 	result += 'Equal path lengths follow the constant-rate model used to build the tree.\n\n'
 	if stem == 'five':
 		result += 'The original a-to-e distance is 6; the tree distance is 8.\n'
-	(HERE / f'gene_tree_{stem}_steps.djot').write_text(result)
+	(output_dir / f'gene_tree_{stem}_steps.djot').write_text(result)
 
 
-def main() -> None:
+def main(output_dir: pathlib.Path) -> None:
 	data = json.loads((HERE / 'gene_tree_example_data.json').read_text())
-	ASSETS.mkdir(parents=True, exist_ok=True)
+	output_dir.mkdir(parents=True, exist_ok=True)
 	for name, stem in [('four_gene_intro', 'four'), ('five_gene_weighted', 'five'),
 		('six_gene_worksheet', 'six'), ('six_gene_extension', 'six_extension')]:
-		generate(name, data[name], stem)
+		generate(data[name], stem, output_dir)
 
 
 if __name__ == '__main__':
-	main()
+	parser = argparse.ArgumentParser(description=__doc__)
+	parser.add_argument('--output-dir', default=HERE, type=pathlib.Path)
+	main(parser.parse_args().output_dir)

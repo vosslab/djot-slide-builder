@@ -1,3 +1,11 @@
+## 2026-12-05
+
+### Behavior or Interface Changes
+
+- Move reusable SVG drawing tools, authoring recipes, and their documentation to
+  [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools). Regenerate artwork in
+  its Genetics or Biotechnology collection and copy the finished assets into the slide checkout.
+
 ## 2026-12-03
 
 ### Additions and New Features
@@ -305,9 +313,9 @@
   source genes, copy-specific centromere activity, and operations for cutting, reversing,
   copying, joining, and making homologs or sisters. The renderer uses numeric pose points
   and a separate color palette to map material along an open spline. It returns composable
-  parts with feature anchors and ink bounds. See [CHROMOSOME_ENGINE.md](CHROMOSOME_ENGINE.md).
+  parts with feature anchors and ink bounds. See [CHROMOSOME_ENGINE.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/CHROMOSOME_ENGINE.md).
 
-- Establish [CHROMOSOME_GENE_LABELS.md](CHROMOSOME_GENE_LABELS.md) as the chromosome
+- Establish [CHROMOSOME_GENE_LABELS.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/CHROMOSOME_GENE_LABELS.md) as the chromosome
   gene-label convention and pipeline. Add one shared source-locus adapter using existing
   Segment data and final chromosome geometry.
 

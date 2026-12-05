@@ -28,9 +28,9 @@ External biology-problems code is a read-only model reference, with no runtime
 dependency or migration claim.
 
 Shared rods, replicated sisters and authored curved chromatids use the v2 geometry in
-[chromosomes.py](../svg_tools/chromosomes.py). Source-known centromere positions, loci, ancestry,
+[chromosomes.py](https://github.com/vosslab/svg-creative-tools/blob/main/svg_tools/chromosomes.py). Source-known centromere positions, loci, ancestry,
 counts, replication, loops, pairing and reciprocal products remain authoritative. See
-[SVG_VISUAL_STYLE.md](SVG_VISUAL_STYLE.md#chromosome-family-authority) and
+[SVG_VISUAL_STYLE.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_VISUAL_STYLE.md#chromosome-family-authority) and
 [GENETICS_ILLUSTRATION_GUIDE.md](slide-specs/GENETICS_ILLUSTRATION_GUIDE.md#chromosome-language)
 for the canonical scientific and visual rules.
 
@@ -97,40 +97,28 @@ its manifests. Include these private inputs when copying the local regeneration 
 
 ## Regeneration and continued authoring
 
-Run from the repository root with `PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B`.
-Production recipes and their sibling authored inputs are the regeneration sources; `_temp/`
-proofs are evidence, not runtime dependencies. Current recipe commands include:
+Run figure generators from the [SVG Creative Tools checkout](https://github.com/vosslab/svg-creative-tools).
+Use an explicit scratch output directory. For example:
 
 ```bash
-source source_me.sh && python3 genetics/LECT12/djot/make_polyploidy_chromosomes.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT12/djot/lect12c_chromosome_recipes.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT12/djot/lect12d_chromosome_recipes.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT12/djot/lect12e_chromosome_recipes.py
+source source_me.sh && python3 -m illustrations.genetics.karyotypes.karyotype_figures --output-dir _temp/karyotypes
+source source_me.sh && python3 -m illustrations.genetics.linkage.b31_recipe --output-dir _temp/linkage
+source source_me.sh && python3 -m illustrations.genetics.inversions.inversion_loops --output-dir _temp/inversion_loops
 ```
 
-Other production entry points include the LECT06 `make_chromosome_*.py` scripts, LECT08
-`chromosome_recipes/*_recipe.py`, LECT10 `make_lect10b_figures.py` and `lect10_chromosome_recipes.py`,
-and LECT13 `lect13bc_chromosome_recipes.py`, `lect13b_loop_chromosome_recipes.py` and
-`lect13d_chromosome_recipes.py`. For example:
+| Figure family | Recipe source |
+| --- | --- |
+| Cell division and linkage | [cell_division/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/cell_division/), [linkage/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/linkage/) |
+| Yeast tetrads | [tetrads/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/tetrads/) |
+| Karyotypes, aneuploidy, and polyploidy | [karyotypes/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/karyotypes/), [aneuploidy/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/aneuploidy/), [polyploidy/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/polyploidy/) |
+| Sex dosage, deletions, and duplications | [dosage_compensation/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/dosage_compensation/), [deletions/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/deletions/), [duplications/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/duplications/) |
+| Inversions and translocations | [inversions/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/inversions/), [inversions_and_translocations/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/inversions_and_translocations/), [translocation_meiosis/](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/) |
 
-```bash
-source source_me.sh && python3 genetics/LECT08/djot/chromosome_recipes/b31_recipe.py
-source source_me.sh && python3 genetics/LECT10/djot/make_lect10b_figures.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT13/djot/lect13bc_chromosome_recipes.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT13/djot/lect13b_loop_chromosome_recipes.py
-PYTHONPATH="$PWD" /opt/homebrew/bin/python3.12 -B genetics/LECT13/djot/lect13d_chromosome_recipes.py
-```
-
-LECT09's nine canonical `make_*.py` entry points are listed in
-`_temp/chromosome_migration/lect0910/lect09_promotion.json`. Their sibling templates and JSON
-are production inputs. Additional recipes are recorded by each promoted
-source package and the inventory `current_recipe` column. Preserve sibling private raster inputs and
-source maps. Use `chromosome_part()`/`render_chromosome_layout()` for straight forms,
-`chromosome_path_part()` for authored paths and `centromere_part()` only at a source-known
-terminal locus. Finish SVGs with `drawing.write_svg()` so normal SVG/xlink namespaces survive XML
-composition and native import. Check regenerated bytes and view the actual placement after
-any meaningful change. Native builds use `deck_tools.py build <master.djot> --format all`
-through unsandboxed execution, as required by repository instructions.
+Copy reviewed SVGs to their existing asset paths in the course checkout. The deletion
+figure recipe accepts `--polytene` and `--chromosome-5` for the two protected PNG inputs.
+Review labels, topology, and final placement after changes. Native builds use
+`deck_tools.py build <master.djot> --format all` from the slide checkout and run outside
+the sandbox.
 
 ## Verification limits
 

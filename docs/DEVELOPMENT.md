@@ -20,10 +20,9 @@ pytest rules rather than repeating them.
   Put human requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and settled technical choices in
   [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md).
 
-Use `lxml.etree` for Python XML objects and document-local namespace maps. Read SVG inputs through
-`svg_tools._xml` and OpenDocument package XML through `slide_lib.odf_package.parse_xml`. Write
-complete SVGs with the shared drawing writer or normalize source-derived artwork with
-`svg_tools.drawing.svg_root` before serialization.
+Use `lxml.etree` for Python XML objects and document-local namespace maps. Validate SVG assets
+through `slide_lib.svg_images` and parse OpenDocument package XML through
+`slide_lib.odf_package.parse_xml`.
 The [XML import check](../tests/test_xml_imports.py) flags `defusedxml` and `xml.etree` imports in
 tracked Python. Replace flagged imports with `lxml.etree` and use the shared parser for the format.
 

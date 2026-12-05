@@ -21,7 +21,7 @@ and [chromosome_samples.csv](../../../prototype/chromosome_samples.csv) record s
 Follow **Keep it simple (KISS)** in [REPO_STYLE.md](../../REPO_STYLE.md). Use source topology to
 describe material and its changes, use the shared renderer for bodies, and keep figure poses and
 composition in the recipes. Extend the shared painter only where faithful source geometry needs
-an API capability. Follow the chromosome conventions in [SVG_VISUAL_STYLE.md](../../SVG_VISUAL_STYLE.md).
+an API capability. Follow the chromosome conventions in [SVG_VISUAL_STYLE.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_VISUAL_STYLE.md).
 
 ## Scope
 
@@ -71,8 +71,8 @@ records earlier checks. The fresh review covers the final exports produced by th
 | Path | Responsibility |
 | --- | --- |
 | `svg_tools/chromosomes.py`, `svg_tools/chromosome_surface.py`, and the existing topology modules | Provide shared painting and source-material behavior for authored paths, C48 ring closure, and C57 sister poses. Preserve existing callers. |
-| [CHROMOSOME_ENGINE.md](../../CHROMOSOME_ENGINE.md) and focused chromosome tests | Record and exercise any new shared contracts needed by the recipes. |
-| `prototype/` recipe modules and [make_chromosome_review.py](../../../prototype/make_chromosome_review.py) | Generate the review schematics. Import the approved Mini2 models where needed. Write all generated review artwork under `prototype/`. |
+| [CHROMOSOME_ENGINE.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/CHROMOSOME_ENGINE.md) and focused chromosome tests | Record and exercise any new shared contracts needed by the recipes. |
+| `prototype/` recipe modules and [make_chromosome_review.py](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/prototype/make_chromosome_review.py) | Generate the review schematics. Import the approved Mini2 models where needed. Write all generated review artwork under `prototype/`. |
 | `prototype/assets/` and `prototype/chromosome_assets/` | Store generated figures and retained source-image components, addressed through the canonical recipes. |
 | `prototype/chromosome_review*.djot` and [chromosome_replacements.csv](../../../prototype/chromosome_replacements.csv) | Reference canonical assets and record replacement provenance. Keep the original source map as provenance. |
 | `output/odp/chromosome_review.odp` and `output/pdf/chromosome_review.pdf` | Native deliverables built from the canonical Djot entry point. |

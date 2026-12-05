@@ -163,7 +163,7 @@ Separate DNA/exon/intron behavior is unchanged. Deletion and tail exchange retai
 Segment identity; source address/stain/coordinates do not become destination identities.
 Source maps disable decorative texture and dense internal labels with `bands=False, labels=False`.
 All supported stain conventions and generic color mode remain documented in
-[README.md](../../../svg_tools/README.md#chromosome-drawing-tool).
+[README.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/svg_tools/README.md#chromosome-drawing-tool).
 
 The same original segments drive the map, q/q3/q31/q31.2 groups and five-band CFTR zoom;
 separated rearranged runs stay separate. Positions are approximate cytoband intervals, not

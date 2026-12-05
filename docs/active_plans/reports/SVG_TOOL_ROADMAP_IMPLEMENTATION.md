@@ -22,7 +22,7 @@ assets. Existing projects supply other coverage in SVG, HTML, Pillow, PGML, or c
 | --- | --- | --- |
 | Inventory and category survey | Inventory team | Complete; [CSV](svg_inventory_2026_11_13.csv) is the path-level record. |
 | Overview of existing artwork and existing gene-track helper | Visual owner and lead | Complete; lead accepted the preview. |
-| [Roadmap](../../SVG_TOOL_ROADMAP.md), helper README, changelog, and this record | Documentation owner | Complete; ready for review. |
+| [Roadmap](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/docs/SVG_TOOL_ROADMAP.md), helper README, changelog, and this record | Documentation owner | Complete; ready for review. |
 | Specification and quality review | `svg_full_survey_spec` and `svg_full_survey_quality` | Passed. |
 | Integration and closure | Integration reviewer and lead | Passed; lead accepted the preview. |
 
