@@ -6,6 +6,22 @@
   problems, 13C reciprocal exchanges, and 13D reciprocal and Robertsonian segregation problems.
 - Replace the 13C text-only quiz questions with the BPQ chromosome-diagram version. Show the
   four cut pieces and compare the misplaced telomere with the valid join made from the same pieces.
+- Replace the 13B inverted-repeat textbook figure with a full-width animation. Longer arms,
+  shared chromosome surfaces, and chevrons identify the repeats and the inverted segment.
+- Replace the 13D pairing sequence with a smooth quadrivalent animation and retain the original
+  finished junction as the following still. Show both animations in WebP and GIF on consecutive
+  slides for viewer compatibility.
+- Make the 13D pairing animation turn chromosomes 1 and 3 together, followed by 2 and 4.
+  Keep the camera, chromatid lengths and thicknesses, and centromere collars fixed in size.
+- Walk through the 13D spindle attachments one pattern at a time. Show both routes to alternate
+  segregation and count them explicitly in the 25%, 25%, 50% exercise model.
+- Add Genetics 13D dividers for quadrivalent pairing, each worked example, and the summary.
+- Compare openly licensed normal and chronic myeloid leukemia blood smears in Genetics 13C.
+- Expand Genetics 13C on semisterility, chronic myelogenous leukemia, and the Philadelphia
+  chromosome. Add section and subsection dividers through the explanations and worked problems.
+- Match monospace gene notation to the chromosome region colors in the Genetics 13C walkthroughs.
+- Distinguish the four fragments in the Genetics 13C visual problem with saturated colors
+  and tint gene cards by their source region in both exercises.
 
 ### Behavior or Interface Changes
 
@@ -13,11 +29,17 @@
 
 ### Fixes and Maintenance
 
+- Record the Lecture 13 animation export checks and Brownie Day photo provenance.
 - Show separate edge and center brownies in the National Brownie Day poll. Trim the images and
   remove the backgrounds from the center brownie and pan photos.
+- Restore the National Brownie Day introduction before the poll, with the Palmer House recipe
+  and an archival photo of Chicago's 1893 World's Fair.
 - Give the December 8 Genetics icebreaker sample responses about life after finals.
 - Refresh the Genetics 13A weather slide with the December 8 NWS Chicago Weather Story.
-- Clarify in Genetics 13A that homework assignments 1 through 13 will all be open and due December 15.
+- Mark December 8 as Week 14 in Genetics 13A and clarify that all homework from Weeks 1 through 13
+  will be open and due December 15.
+- Match the Genetics 13B sparrow supergene and inheritance diagrams to the source's tan and gray
+  chromosome colors.
 
 ### Developer Tests and Notes
 

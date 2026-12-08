@@ -23,7 +23,7 @@
 
 === layout: section
 
-# Meiosis with Translocated Chromosomes
+# Reciprocal Translocations in Meiosis
 
 === layout: one-panel
 
@@ -73,9 +73,9 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 Follow the two translocated chromosomes through meiosis.
 
-=== layout: section
+=== layout: subsection
 
-# Separation of Translocated Chromosomes During Cell Division
+# The Reciprocal Exchange
 
 === layout: one-panel
 
@@ -119,6 +119,10 @@ Each color identifies a homologous pair.
 
 ![Pairing stage 11](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-11.drawn.svg)
 
+=== layout: subsection
+
+# Pairing into a Quadrivalent
+
 === layout: one-panel
 
 # *Time for Cell Division*
@@ -137,93 +141,29 @@ Each color identifies a homologous pair.
 
 - Several homologous pairing combinations are possible
 
-=== layout: one-panel
+=== layout: big-image
 
-# *Time for Cell Division*
+@image
 
-@body
+![Chromosomes 1 and 3 turn together, then 2 and 4 close the cross. Matching red and blue regions line up along all four arms.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/quadrivalent_pairing.webp)
 
-![Pairing stage 14](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-14.drawn.svg)
+@caption
 
-=== layout: one-panel
+*How the Quadrivalent Forms (WebP)*
 
-# *Time for Cell Division*
+Watch 1 and 3 turn, then 2 and 4. Matching segments line up on all four arms.
 
-@body
+=== layout: big-image
 
-![Pairing stage 15](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-15.drawn.svg)
+@image
 
-=== layout: one-panel
+![Chromosomes 1 and 3 turn together, then 2 and 4 close the cross. Matching red and blue regions line up along all four arms.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/quadrivalent_pairing.gif)
 
-# *Time for Cell Division*
+@caption
 
-@body
+*How the Quadrivalent Forms (GIF)*
 
-![Pairing stage 16](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-16.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-17.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 18](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-18.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 19](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-19.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 20](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-20.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 21](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-21.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 22](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-22.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 23](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-23.drawn.svg)
-
-=== layout: one-panel
-
-# *Time for Cell Division*
-
-@body
-
-![Pairing stage 24](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-24.drawn.svg)
+Watch 1 and 3 turn, then 2 and 4. Matching segments line up on all four arms.
 
 === layout: big-image
 
@@ -237,60 +177,84 @@ Each color identifies a homologous pair.
 
 Homologous regions line up along each arm. The spindle can orient the four chromosomes in three ways.
 
-=== layout: section
+=== layout: subsection
 
 # Spindle Binding during Cell Division
 
-=== layout: one-panel
-
-# *Four chromosomes pair at metaphase I*
-
-@body
-
-![The four numbered Drosophila chromosomes form a quadrivalent of eight chromatids.](assets/translocation_chromosomes/numbered_quadrivalent.drawn.svg)
-
-- Chromosome 1 pairs with both 2 and 3 where they share homologous regions. The spindle in this orientation pulls 1 and 4 toward the same pole.
-
 === layout: two-panels
 
-# *Three ways to segregate the quadrivalent*
+# Follow the Spindle from Each Centromere
 
 @left
 
-{column-widths="1,1.2"}
-| Pattern | Pairs at opposite poles |
-| --- | --- |
-| Adjacent-1 | 1 + 2 &#8596; 3 + 4 |
-| Adjacent-2 | 1 + 3 &#8596; 2 + 4 |
-| Alternate | 1 + 4 &#8596; 2 + 3 |
-
-The spindle at right shows alternate segregation.
+![A quadrivalent with four centromere collars, one per replicated chromosome. Chromosomes 1 and 3 have red centromere-bearing arms. Chromosomes 2 and 4 have blue centromere-bearing arms.](assets/lect13d-meiosis_translocation/pairing-stage-25.drawn.svg)
 
 @right
 
-![In the alternate orientation, one pole receives 1 and 4 and the other receives 2 and 3.](assets/translocation_chromosomes/numbered_quadrivalent.drawn.svg)
+1. Find each centromere collar. Chromosomes 1 and 4 are derivatives. Chromosomes 2 and 3 are normal.
+2. At metaphase I, trace the spindle fibers from the kinetochores at each collar to a pole.
+3. Record the two chromosomes at each pole. Sister chromatids travel together at anaphase I.
+
+=== layout: big-image
+
+@image
+
+![Adjacent-1. Spindle fibers pull chromosomes 1 and 2 toward pole A and chromosomes 3 and 4 toward pole B.](assets/lect13d-meiosis_translocation/spindle_adjacent_1.drawn.svg)
+
+@caption
+
+*Adjacent-1 Segregation*
+
+Homologous centromeres go to opposite poles. Each pole gets one normal chromosome and one derivative, with extra DNA from one tip and missing DNA from the other.
+
+=== layout: big-image
+
+@image
+
+![Adjacent-2. Spindle fibers pull chromosomes 1 and 3 toward pole A and chromosomes 2 and 4 toward pole B.](assets/lect13d-meiosis_translocation/spindle_adjacent_2.drawn.svg)
+
+@caption
+
+*Adjacent-2 Segregation*
+
+Homologous centromeres go to the same pole. Each pole gets two copies of one centromere-bearing region and none of the other.
+
+=== layout: big-image
+
+@image
+
+![Two schematic views show the model's alternate routes. In both, spindle fibers pull derivative chromosomes 1 and 4 toward pole A and normal chromosomes 2 and 3 toward pole B.](assets/lect13d-meiosis_translocation/spindle_alternate.drawn.svg)
+
+@caption
+
+*Alternate Segregation*
+
+Either starting axis can lead to alternate segregation in this model. Both derivatives go to one pole, and both normal chromosomes go to the other.
 
 === layout: one-panel
 
-# *Three Forms of Meiosis for Translocation Heterozygote*
+# Why Alternate Counts Twice in This Model
 
 @body
 
-![Adjacent-1, adjacent-2, and alternate group the numbered chromosomes differently at opposite poles.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
+Count one alternate route from each starting axis. Assume the four routes in the table are equally likely.
 
-=== layout: one-panel
+{column-widths="1.3,0.75,1.6" text-align=center}
+| Segregation | Routes | Expected fraction |
+| --- | --- | --- |
+| Adjacent-1 | 1 | 1 / 4 = 25% |
+| Adjacent-2 | 1 | 1 / 4 = 25% |
+| Alternate | 2 | 2 / 4 = 50% |
 
-# *Which Centromeres Go to the Same Pole?*
+Use these fractions in the worked example. Actual frequencies vary among translocations.
 
-@body
+@citation
 
-![The three orientations send chromosome 1 to the same pole as 2, 3, or 4, respectively.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
-
-- In alternate segregation, one pole receives 1 + 4 and the other receives 2 + 3.
+[Two-route model discussed by Boussy (1982)](https://doi.org/10.1093/genetics/100.3.505)
 
 === layout: section
 
-# Determine the Possible Gametes
+# Predicting Gametes and Offspring
 
 === layout: two-panels
 
@@ -350,6 +314,10 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 - [*Balanced translocation*]{underline=true}. Nonhomologous chromosomes exchange material, and all regions are still present in their original copy numbers.
 - [*Unbalanced translocation*]{underline=true}. Some regions are duplicated or missing.
 - These imbalances may prevent normal development after fertilization.
+
+=== layout: subsection
+
+# Drosophila X;2 Worked Example
 
 === layout: two-panels
 
@@ -453,6 +421,10 @@ Every egg carries _rb_ on the X and _dp_ on chromosome 2. Each alternate meiosis
 | 1 + 4 (derivative X and 2) | rb+, dp+ | 50% wild-type females |
 
 Each balanced type accounts for 25% of all sperm and produces 50% of the surviving offspring.
+
+=== layout: subsection
+
+# Human 4;12 Worked Example
 
 === layout: two-panels
 

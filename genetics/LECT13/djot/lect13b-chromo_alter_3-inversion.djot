@@ -53,21 +53,37 @@ color-theme: genetics
 
 - An inversion reverses a segment within a chromosome. The lighter fill marks the reversed segment.
 
-=== layout: two-panels
+=== layout: big-image
 
-# *Ectopic Recombination resulting in inversion*
+@image
 
-@left
+![Two inverted repeats flank A, B, Y, and Z. One chromatid folds to align the repeats. Recombination changes the order to Z, Y, B, A and leaves the outer arms and centromere in place.](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.webp)
 
-![Ectopic recombination between inverted repeats reverses the intervening DNA. The pale segment reads Z through A.](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.drawn.svg)
+@caption
 
-@right
+*Inversion by ectopic recombination (WebP)*
 
-- Blue and pink are inverted repeats
-- They couple in reverse orientation
-- Resulting in an inverted gene sequence
-  - A B &#8230; Y Z
-  - &#8594; Z Y &#8230; B A
+A B Y Z becomes Z Y B A when the inverted repeats on one chromatid align and recombine.
+
+@citation
+
+[Kuzminov, Homologous Recombination, Figure 6A](https://journals.asm.org/doi/reader/figures/10.1128/ecosalplus.7.2.6)
+
+=== layout: big-image
+
+@image
+
+![Two inverted repeats flank A, B, Y, and Z. One chromatid folds to align the repeats. Recombination changes the order to Z, Y, B, A and leaves the outer arms and centromere in place.](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.gif)
+
+@caption
+
+*Inversion by ectopic recombination (GIF)*
+
+A B Y Z becomes Z Y B A when the inverted repeats on one chromatid align and recombine.
+
+@citation
+
+[Kuzminov, Homologous Recombination, Figure 6A](https://journals.asm.org/doi/reader/figures/10.1128/ecosalplus.7.2.6)
 
 === layout: one-panel
 

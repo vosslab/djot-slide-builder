@@ -16,47 +16,90 @@ page placements. Historical entries below describe the November 9 conversion.
   products. Locus cards match between homologs, and the recombinant centromeres determine
   their spindle attachments. The ancestry exercise retains the source band orders. The
   sparrow cross uses the same long-arm drawings as the chromosome 2 inversion comparison.
-  Pages 13 and 19 use the shared locus cards and centromeres for their gene-order comparisons.
-  Page 13 shows one chromatid per gene order and explains pairing in the heterozygote and
+  Both match the morph comparison's tan chromosome 2 and gray chromosome 2m. A lighter gray
+  interval and reversed chevrons mark the inversion.
+  Pages 14 and 20 use the shared locus cards and centromeres for their gene-order comparisons.
+  Page 14 shows one chromatid per gene order and explains pairing in the heterozygote and
   homozygote below the figure.
   Inverted segments use a lighter shade through pairing, end-for-end views, and recombinant
-  products. Page 8 uses the broad pairing pose from page 9 with five matched loci and long flanks.
+  products. Page 9 uses the broad pairing pose from page 10 with five matched loci and long flanks.
+- Slides 7-8 show the same big-image inversion animation in WebP and GIF. One chromatid folds
+  to bring two repeat bands with opposing chevrons into alignment. The flanks are longer, and the
+  caption outside the animation gives the change in gene order. Slide 8 carries the GIF playback
+  fallback. LibreOffice 26.8.3 left the WebP image blank and displayed the GIF opening frame on PDF
+  export. Playback of both formats in a live Impress slideshow remains unverified.
+  [Editable overview](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_animation_poster.drawn.svg)
+  * [Mechanism and Figure 6A](https://journals.asm.org/doi/reader/figures/10.1128/ecosalplus.7.2.6)
 - 13C shows four cut pieces at the same scale as the joined products. Using E as the fixed
   break makes the two possible exchanges visible. Pair 2 shows the pieces before and after
   turning. The centromere cases place each collar on a cut piece before following it into
-  the products. The semisterility slide groups identical balanced gametes and stacks the
-  chromosome diagrams beside the ear-of-corn example.
+  the products. The semisterility sequence compares segment dosage in alternate and adjacent
+  gametes, then uses the maize ear to show the consequence of losing unbalanced ovules. The
+  50-of-100 count is a model with an explicit survival assumption.
+  The existing maize photo is from Hartwell et al., _Genetics: From Genes to Genomes_, 4th ed.,
+  Fig. 13.21d. The [publisher's companion slides](https://studyres.com/doc/8307830/genes---mcgraw-hill-higher-education?page=12)
+  identify McGraw-Hill as the copyright holder and mark reuse as permission required.
 - 13D extends each end of the pairing-stage chromatids by 70 drawing units. The straight
-  centerlines measure 410 units, up from 338 in the first refresh. The centromeres and exchange
-  points stay in place through the pairing and segregation figures. Page 27 gives the finished
-  four-way junction the main slide area. The Drosophila and human 4;12 examples carry the same
-  chromosome identifiers through pairing and segregation. The chromosome 2 fusion sequence
-  uses the shared banded drawing and marks the inactive centromere with a dashed collar.
+  centerlines measure 410 units, up from 338 in the first refresh. Slides 17-18 animate the
+  pairing in WebP and GIF. Chromosomes 1 and 3 turn together first, then 2 and 4. Each
+  animated chromosome starts with the dimensions of its finished pose, so the frame scale,
+  centromere collars, and lengths along the chromatids stay constant. LibreOffice 26.8.3 left
+  slide 17's WebP image blank and displayed slide 18's GIF opening frame on PDF export. Playback
+  in a live Impress slideshow remains unverified. Slide 19 retains the finished four-way junction
+  from the original slide 27 as an editable static SVG. The Drosophila and human 4;12 examples
+  carry the same chromosome identifiers through pairing and segregation. The chromosome 2
+  fusion sequence uses the shared banded drawing and marks the inactive centromere with a dashed
+  collar.
+  [Editable opening frame](assets/lect13d-meiosis_translocation/quadrivalent_pairing.drawn.svg)
+- The 13D spindle section traces each centromere to its pole, then shows adjacent-1,
+  adjacent-2, and alternate separately. The two alternate drawings use different starting
+  axes and deliver the same balanced chromosome pairs. The count assumes the four routes
+  are equally likely and gives 25%, 25%, and 50% for the exercise.
+  [Two-route model discussed by Boussy](https://doi.org/10.1093/genetics/100.3.505)
 - 13C and 13D use white zigzags outlined in black at cuts and translocation junctions. The
   marks follow exchanged tips through pairing, segregation, and the gamete diagrams.
 - 13D page 7 gives the four chromosomes the full content width. The straight pairing stages
   use closer rows and a shared viewport. The 13C worksheet keeps one chromosome scale with
-  less space between its rows, and 13D pages 48-49 use more of the slide width for the gametes.
+  less space between its rows, and 13D pages 43-44 use more of the slide width for the gametes.
 - The generic 13D quadrivalent lines up four parallel chromatids along each arm. Short turns
   at the center connect each sister pair to the next arm of the cross.
 - Strict native Djot lint and both repositories' base test suites passed for the figure refresh.
   All 19 pairing-stage SVGs were checked for canvas clearance, and the changed figures were
   inspected in the PDF exports.
 
+## December 8 blood smear comparison
+
+- 13C slide 13 shows [Keith Chambers's normal blood smear](https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG)
+  and [Paulo Henrique Orlandi Mourao's CML smear](https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG),
+  both under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The slide includes
+  both credits. The WebP copies preserve the full fields of view and omit camera metadata.
+  The [National Cancer Institute's CML overview](https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq)
+  supports the explanation of the acquired 9;22 translocation and BCR::ABL1 on slides 14-17.
+- The older deck's slide 7 embeds a 320 x 235 color illustration in
+  `Pictures/1000000100000140000000EB987E157A.png`. Its credit and reuse terms are unverified.
+  The [public-domain NCI illustration sometimes used for this comparison](https://commons.wikimedia.org/wiki/File:Blood_cells_(normal_and_leukemia).jpg)
+  is a separate image.
+
 ## December 8 BPQ walkthroughs
 
 - [BPQ practice](https://biologyproblems.org/genetics/topic09/#chapter-section-inversions) uses
   an end-for-end view of the lower chromatid to align the inverted loci. The 13B examples use
   E-H as the inverted segment and F-G as the crossover site in both cases.
-- Pages 22-25 work through the paracentric case with the centromere between B and C. Pages 26-29
+- Pages 23-26 work through the paracentric case with the centromere between B and C. Pages 27-30
   repeat the method with the centromere between E and F in the pericentric case. The drawn
   parental and product orders, including centromere positions, match the question generator.
 
 ## December 8 solution steps
 
+- 13D has distinct section dividers for reciprocal meiosis, gamete and offspring predictions,
+  Robertsonian translocations, and the summary. Subsections mark the reciprocal exchange,
+  quadrivalent pairing, spindle binding, and the start of each worked example.
 - Numbered checklists follow the format of Genetics 07D. In 13B, they introduce the BPQ crossover
   examples, the testcross, and the inversion ancestry exercise. [Chi-square deck](../../LECT07/djot/lect07d-chi_square.djot)
-- In 13C, the main worksheet follows cut, join, and count. Pages 27-29 use BPQ visual item
+- 13C has section dividers for chromosome structure, translocations in cancer, worked problems,
+  and the summary. Subsections distinguish reciprocal exchanges, semisterility, the Philadelphia
+  chromosome, centromere checks, and BPQ practice.
+- In 13C, the main worksheet follows cut, join, and count. Pages 38-40 use BPQ visual item
   `ffd1_6f73` from the `2a2708f7` website snapshot. They locate the breaks and compare choices
   A and D, which use the same fragments in different orientations.
 - In 13D, the fly and human 4;12 examples use the same four steps, ending with an explicit
@@ -68,22 +111,38 @@ page placements. Historical entries below describe the November 9 conversion.
 - The [published schedule](https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/)
   lists Chapter 10 population genetics, Quiz 5, and homework 11 and 12 for December 8. The
   December 8 classroom agenda covers the Chapter 9 continuation in 13B, 13C, and 13D. The
-  Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The December 15 lookahead
-  gives the in-class cumulative final and states that homework assignments 1 through 13 will
-  all be open and due December 15.
+  Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). December 8 is Week 14.
+  The December 15 lookahead gives the in-class cumulative final and the December 15 deadline for
+  all homework from Weeks 1 through 13. Blackboard names assignments by week, and some weeks
+  have multiple assignments. The homework table shows the original due dates.
 - The deck uses the shared in-class quiz format and assessment policies. The brownie poll opens
   the class discussion. The icebreaker asks what students plan to do first after finals are over.
 - Course evaluations are visible through the December 13 close. The Genetics evergreen slide
   gives the one-question-per-evaluation rule. On December 7 the instructor reported 55%,
   corresponding to 6 of 11 responses and 94 questions. Full participation gives 89 questions.
   Spring registration and Natural Science Club are hidden.
-- National Brownie Day pairs a generated edge brownie with Renee Comet's center brownie photo.
+- National Brownie Day opens with the Palmer House brownie and a photograph of Chicago's 1893
+  World's Fair. The poll pairs a generated edge brownie with Renee Comet's center brownie photo.
   The cropped overhead photo of the Baker's Edge pan follows the poll. The December 8 NWS Chicago
-  Four Day Forecast follows the reveal. StVC #41 was the latest regular episode in the YouTube
+  Weather Outlook follows the reveal. StVC #41 was the latest regular episode in the YouTube
   playlist feed and uses the existing shared slide.
-- Strict native lint passed for all four LECT13 masters. The announcements export has 56 authored
-  slides and 44 visible PDF pages. Both Brownie Day slides were checked in the PDF. The build
+- Strict native lint passed for all four LECT13 masters. The announcements export has 57 authored
+  slides and 45 visible PDF pages. The three Brownie Day slides were checked in the PDF. The build
   reported the existing contact and quiz font-size advisories plus two on hidden registration slides.
+- The December 8 audit rebuilt all four masters with
+  `deck_tools.py build genetics/LECT13/djot --format all`. The PDFs have 45, 61, 43, and 63 pages
+  respectively. The ODPs embed both animation formats for 13B and 13D.
+
+### Brownie Day image sources
+
+Source records checked December 8, 2026.
+
+| Asset | Source and reuse status | Preparation |
+| --- | --- | --- |
+| `columbian_exposition_1893.webp` | [World's Columbian Exposition, 1893, Library of Congress](https://www.loc.gov/pictures/item/2021636196/), Frances Benjamin Johnston Collection. The catalog lists no known publication restrictions. | Cropped the view of the Grand Basin and converted it to WebP. |
+| `brownie_edge.webp` | Generated for this slide on December 8, 2026. | Removed the background and trimmed the image. |
+| `chocolate_brownie.webp` | [Renee Comet, National Cancer Institute, image 2603](https://commons.wikimedia.org/wiki/File:Brownie_%281%29.jpg), identified as public domain. | Removed the background and trimmed the image. |
+| `bakers_edge_brownie_pan.webp` | [Production Partners product case study](https://www.production-partners.com/bakers-edge), retrieved December 7, 2026. Reuse permission is unverified. | Cropped the overhead photo and removed the background. |
 
 ## November 10 agenda wording
 
@@ -104,12 +163,12 @@ Editable sources are in this directory. Generated artifacts use the same stem un
 
 | Deck | Authored ODP | Hidden | PDF pages | Replacements |
 | --- | --- | --- | --- | --- |
-| lect13a-2026_genetics_announcements | 56 | 12 | 44 | 0 |
-| lect13b-chromo_alter_3-inversion | 60 | 0 | 60 | 11 |
-| lect13c-chromo_alter_4-translocation | 31 | 0 | 31 | 14 |
-| lect13d-meiosis_translocation | 66 | 0 | 66 | 45 |
+| lect13a-2026_genetics_announcements | 57 | 12 | 45 | 0 |
+| lect13b-chromo_alter_3-inversion | 61 | 0 | 61 | 11 |
+| lect13c-chromo_alter_4-translocation | 43 | 0 | 43 | 14 |
+| lect13d-meiosis_translocation | 63 | 0 | 63 | 45 |
 
-Total: 213 authored, 12 hidden, 201 PDF pages.
+Total: 224 authored, 12 hidden, 212 PDF pages.
 The November conversion mapped 132 original content slides. The current decks also include the
 December 8 walkthroughs.
 Sibling Djot includes keep long source files below the repository size limit without splitting slides.

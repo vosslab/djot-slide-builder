@@ -39,9 +39,9 @@ color-theme: genetics
   - [*Inversion*]{underline=true} reverses orientation of a segment within a chromosome
   - [*Translocation*]{color=red underline=true} [moves a segment from one chromosome to another]{color=red}
 
-=== layout: section
+=== layout: subsection
 
-# Translocations
+# Reciprocal Translocations
 
 === layout: one-panel
 
@@ -65,37 +65,117 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 - (B) Heterozygous reciprocal translocation, in which two non-homologous chromosomes (the two at the top) have interchanged terminal segments.
 - (C) Homozygous reciprocal translocation.
 
-=== layout: one-plus-two-panels
+=== layout: subsection
 
-# *Semisterility*
+# Semisterility
 
-@left
+=== layout: two-over-one-panels
 
-*Translocation heterozygote*
+# Alternate Segregation Keeps a Full Set
+
+@top-left
+
+*Chromosomes in the carrier*
 
 ![Two rearranged and two normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation-heterozygote.drawn.svg)
 
-*Balanced gametes*
+@top-right
+
+*Gametes after alternate segregation*
 
 ![Gametes containing either both derivative chromosomes or both normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
 
+@bottom
+
+Each gamete gets both normal chromosomes or both derivatives. Either pair gives the gamete one copy of every segment.
+
+=== layout: big-image
+
+@image
+
+![Gametes from the two adjacent patterns have extra and missing segments. Gametes from the alternate pattern have a full set of segments.](assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
+
+@caption
+
+*Adjacent Segregation Changes Copy Number*
+
+The first adjacent-1 gamete has two blue tips and no red tip. The other type has two red tips and no blue tip. Both are *unbalanced*.
+
+=== layout: two-panels
+
+# Semisterility in Maize
+
+@left
+
+![Maize ear showing irregular gaps between developed kernels.](assets/lect13c-chromo_alter_4-translocation/image_005.png)
+
+@right
+
+Each kernel starts from one fertilized ovule.
+
+Suppose 50 of 100 ovules are balanced and only those form kernels. About half the usual number develop. This is *semisterility*.
+
+The fraction varies with the translocation.
+
+@citation
+
+Maize photo from Hartwell et al., [_Genetics: From Genes to Genomes_](https://vufind.juniv.edu/Record/131920), 4th ed., Fig. 13.21d. © McGraw-Hill.
+
+@speaker-notes
+
+An unbalanced gamete can fail to develop, or development can fail after fertilization. In the model, the missing kernels are the outcomes we never see among the offspring.
+
+=== layout: section
+
+# Translocations and Cancer
+
+=== layout: image-comparison
+
+# *Disorders Caused by Translocations*
+
+@top-left
+
+![A normal blood smear with many red blood cells and a few dark purple white blood cells.](assets/lect13c-chromo_alter_4-translocation/normal_blood_smear.webp)
+
 @top-right
 
-![An ear of corn with gaps between kernels.](assets/lect13c-chromo_alter_4-translocation/image_005.png)
+![A chronic myeloid leukemia blood smear with many purple white blood cells at different stages of maturation.](assets/lect13c-chromo_alter_4-translocation/cml_blood_smear.webp)
+
+@bottom-left
+
+*Normal blood*
 
 @bottom-right
 
-- If half the gametes are unbalanced and contribute no offspring, the result is *semisterility*.
-- Unbalanced products may abort as gametes or fail after fertilization.
+*Chronic myeloid leukemia*
+
+@citation
+
+Micrographs by [Keith Chambers](https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG) (left) and [Paulo Henrique Orlandi Mourao](https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG) (right), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 === layout: one-panel
-# *Disorders Caused by Translocations*
+
+# CML Begins in a Blood-Forming Cell
 
 @body
 
-![Schematic blood-cell mixtures for normal blood and leukemia.](assets/lect13c-chromo_alter_4-translocation/blood-cell-comparison.drawn.svg)
+1. A cell in the bone marrow acquires a reciprocal translocation between chromosomes 9 and 22. The notation *t(9;22)* identifies the two chromosomes involved.
+2. When that cell divides by mitosis, its daughter cells inherit the rearranged chromosomes.
+3. As the affected cells multiply, their descendants build up in the marrow and blood.
 
-- Certain cancers, including chronic myelogenous leukemia (CML), are caused by translocations of chromosomes
+This is a *somatic* change. It arises during a person's lifetime and passes from cell to cell by mitosis.
+
+@citation
+
+[National Cancer Institute overview of CML](https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq).
+
+@speaker-notes
+
+CML stands for chronic myeloid leukemia, also called chronic myelogenous leukemia. Point out how much more prominent the purple white blood cells are in the CML smear.
+
+=== layout: subsection
+
+# The Philadelphia Chromosome
 
 === layout: big-image
 
@@ -105,7 +185,28 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @caption
 
-The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chronic myelogenous leukemia (CML). Descendants of the blood cell precursor inherit both rearranged chromosomes.
+Follow the centromeres through the exchange. The shorter product keeps the chromosome 22 centromere. That product is *derivative 22*, the Philadelphia chromosome.
+
+=== layout: one-panel
+
+# The BCR::ABL1 Fusion Drives CML
+
+@body
+
+| Before the exchange | After the exchange |
+| --- | --- |
+| _ABL1_ is on chromosome 9. | Part of _ABL1_ moves to chromosome 22. |
+| _BCR_ is on chromosome 22. | Part of _BCR_ joins the incoming _ABL1_ segment. |
+
+The Philadelphia chromosome carries the new fusion gene, *BCR::ABL1*. Its protein is a tyrosine kinase that stays active and keeps sending growth signals. The marrow makes too many white blood cells.
+
+@citation
+
+[National Cancer Institute on BCR::ABL1 and the Philadelphia chromosome](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq).
+
+=== layout: section
+
+# Solving Reciprocal Translocation Problems
 
 === layout: one-panel
 
@@ -115,21 +216,25 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
 
 ![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
 
-- What happens to the blue chromosome if C through E is inverted or deleted?
-- Start again with both original chromosomes. What exchanges can they make after breaks between E and F and between S and T?
+- What happens to the blue chromosome if [`C`]{color=#194F86} through [`E`]{color=#194F86} is inverted or deleted?
+- Start again with both original chromosomes. What exchanges can they make after breaks between [`E`]{color=#194F86} and [`F`]{color=#194F86} and between [`S`]{color=#91262E} and [`T`]{color=#91262E}?
 
 === layout: one-panel
 
-# *Invert or Delete C Through E*
+# *Invert or Delete [`C`]{color=#194F86} Through [`E`]{color=#194F86}*
 
 @body
 
-Both changes start with A B *C D E* F G.
+Both changes start with [`A B` *`C D E`* `F G`]{color=#194F86}.
 
-| Change | What happens to C D E | Result |
+| Change | What happens to [`C D E`]{color=#194F86} | Result |
 | --- | --- | --- |
-| Inversion | Reverse the segment | A B *E D C* F G |
-| Deletion | Remove the segment | A B F G |
+| Inversion | Reverse the segment | [`A B` *`E D C`* `F G`]{color=#194F86} |
+| Deletion | Remove the segment | [`A B F G`]{color=#194F86} |
+
+=== layout: subsection
+
+# Building the Two Exchanges
 
 === layout: one-panel
 
@@ -137,46 +242,46 @@ Both changes start with A B *C D E* F G.
 
 @body
 
-1. [Cut]{color=#D40000} both chromosomes at the stated breaks. Mark the broken ends and the original telomeres.
+1. [Cut]{color=#D40000} both chromosomes at the stated breaks, here [`E-F`]{color=#194F86} and [`S-T`]{color=#91262E}. Mark the broken ends and the original telomeres.
 2. [Join]{color=#003FFF} broken ends from different chromosomes. Turn pieces as needed, then join the two remaining ends. Try both possible exchanges.
 3. [Count]{color=#007A00} centromeres if their positions are given. Each product needs one centromere for normal segregation.
 
 === layout: one-panel
 
-# Step 1. Cut at E-F and S-T
+# Step 1. Cut at [`E-F`]{color=#194F86} and [`S-T`]{color=#91262E}
 
 @body
 
 ![The blue chromosome separates into ABCDE and FG. The red chromosome separates into MNOPQRS and TUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pieces.drawn.svg)
 
-- Cut blue between E and F and red between S and T. White zigzags mark the four broken ends.
-- The gray caps mark the original telomeres next to A, G, M, and V.
+- Cut blue between [`E`]{color=#194F86} and [`F`]{color=#194F86} and red between [`S`]{color=#91262E} and [`T`]{color=#91262E}. White zigzags mark the four broken ends.
+- The gray caps mark the original telomeres next to [`A`]{color=#194F86}, [`G`]{color=#194F86}, [`M`]{color=#91262E}, and [`V`]{color=#91262E}.
 
 === layout: one-panel
 
-# Step 2. Which Broken End Can Meet E?
+# Step 2. Which Broken End Can Meet [`E`]{color=#194F86}?
 
 @body
 
-Hold the blue piece ABCDE in place and choose a partner for its broken E end.
+Hold the blue piece [`ABCDE`]{color=#194F86} in place and choose a partner for its broken [`E`]{color=#194F86} end.
 
-| Partner for E | What happens |
+| Partner for [`E`]{color=#194F86} | What happens |
 | --- | --- |
-| F | The two original chromosomes re-form. |
-| T | Pair 1 starts with an E-T join. |
-| S | Pair 2 starts with an E-S join. |
+| [`F`]{color=#194F86} | The two original chromosomes re-form. |
+| [`T`]{color=#91262E} | Pair 1 starts with an [`E`]{color=#194F86}-[`T`]{color=#91262E} join. |
+| [`S`]{color=#91262E} | Pair 2 starts with an [`E`]{color=#194F86}-[`S`]{color=#91262E} join. |
 
 The two broken ends left over make the other product.
 
 === layout: one-panel
 
-# Step 2. Line Up E with T
+# Step 2. Line Up [`E`]{color=#194F86} with [`T`]{color=#91262E}
 
 @body
 
 ![ABCDE faces TUV in the top row. MNOPQRS faces FG in the bottom row. The broken ends face the gaps.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_1_joins.drawn.svg)
 
-- E faces T in the top row. The two remaining broken ends, S and F, face each other below.
+- [`E`]{color=#194F86} faces [`T`]{color=#91262E} in the top row. The two remaining broken ends, [`S`]{color=#91262E} and [`F`]{color=#194F86}, face each other below.
 - Both gray caps are on the outside of each row.
 
 === layout: one-panel
@@ -187,22 +292,22 @@ The two broken ends left over make the other product.
 
 ![Pair 1 joins ABCDE to TUV and MNOPQRS to FG.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_1.drawn.svg)
 
-The white zigzags mark the new joins between E and T and between S and F.
+The white zigzags mark the new joins between [`E`]{color=#194F86} and [`T`]{color=#91262E} and between [`S`]{color=#91262E} and [`F`]{color=#194F86}.
 
 === layout: one-panel
 
-# Step 2. Try E with S
+# Step 2. Try [`E`]{color=#194F86} with [`S`]{color=#91262E}
 
 @body
 
 ![ABCDE faces the M telomere of MNOPQRS in the top row. The G telomere of FG faces TUV in the bottom row.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_2_unturned.drawn.svg)
 
-- A gray telomere faces each gap. Find it next to M in the top row and G in the bottom row.
-- Keep ABCDE and TUV in place. Which piece in each row needs to turn so the broken ends can meet?
+- A gray telomere faces each gap. Find it next to [`M`]{color=#91262E} in the top row and [`G`]{color=#194F86} in the bottom row.
+- Keep [`ABCDE`]{color=#194F86} and [`TUV`]{color=#91262E} in place. Which piece in each row needs to turn so the broken ends can meet?
 
 @speaker-notes
 
-Another way to test the rule is to write TUV-FG. That join brings the V telomere to the broken F end.
+Another way to test the rule is to write [`TUV`]{color=#91262E}-[`FG`]{color=#194F86}. That join brings the [`V`]{color=#91262E} telomere to the broken [`F`]{color=#194F86} end.
 
 === layout: one-panel
 
@@ -212,8 +317,8 @@ Another way to test the rule is to write TUV-FG. That join brings the V telomere
 
 ![Turning MNOPQRS moves its broken S end beside E. Turning FG moves its broken F end beside T.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_2_joins.drawn.svg)
 
-- Turn MNOPQRS end for end to read *SRQPONM*. Now E faces S.
-- Turn FG end for end to read *GF*. Now F faces T.
+- Turn [`MNOPQRS`]{color=#91262E} end for end to read [*`SRQPONM`*]{color=#91262E}. Now [`E`]{color=#194F86} faces [`S`]{color=#91262E}.
+- Turn [`FG`]{color=#194F86} end for end to read [*`GF`*]{color=#194F86}. Now [`F`]{color=#194F86} faces [`T`]{color=#91262E}.
 
 === layout: one-panel
 
@@ -223,7 +328,7 @@ Another way to test the rule is to write TUV-FG. That join brings the V telomere
 
 ![Pair 2 joins ABCDE to SRQPONM and GF to TUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_2.drawn.svg)
 
-The white zigzags mark the new joins between E and S and between F and T.
+The white zigzags mark the new joins between [`E`]{color=#194F86} and [`S`]{color=#91262E} and between [`F`]{color=#194F86} and [`T`]{color=#91262E}.
 
 === layout: one-panel
 
@@ -233,10 +338,14 @@ The white zigzags mark the new joins between E and S and between F and T.
 
 | Pair | New joins | Product 1 | Product 2 |
 | --- | --- | --- | --- |
-| 1 | E-T and S-F | ABCDE-TUV | MNOPQRS-FG |
-| 2 | E-S and F-T | ABCDE-SRQPONM | GF-TUV |
+| 1 | [`E`]{color=#194F86}-[`T`]{color=#91262E} and [`S`]{color=#91262E}-[`F`]{color=#194F86} | [`ABCDE`]{color=#194F86}-[`TUV`]{color=#91262E} | [`MNOPQRS`]{color=#91262E}-[`FG`]{color=#194F86} |
+| 2 | [`E`]{color=#194F86}-[`S`]{color=#91262E} and [`F`]{color=#194F86}-[`T`]{color=#91262E} | [`ABCDE`]{color=#194F86}-[`SRQPONM`]{color=#91262E} | [`GF`]{color=#194F86}-[`TUV`]{color=#91262E} |
 
-Both pairs retain telomeres next to A, G, M, and V.
+Both pairs retain telomeres next to [`A`]{color=#194F86}, [`G`]{color=#194F86}, [`M`]{color=#91262E}, and [`V`]{color=#91262E}.
+
+=== layout: subsection
+
+# Counting Centromeres
 
 === layout: one-panel
 
@@ -246,7 +355,7 @@ Both pairs retain telomeres next to A, G, M, and V.
 
 ![The blue centromere is on ABCDE between C and D. The red centromere is on MNOPQRS between P and Q.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_pq_pieces.drawn.svg)
 
-- Assume the blue centromere is at C-D and the red one is at P-Q.
+- Assume the blue centromere is at [`C-D`]{color=#194F86} and the red one is at [`P-Q`]{color=#91262E}.
 - Both collars are on the left pieces. Follow those pieces through each join.
 
 === layout: one-panel
@@ -271,13 +380,13 @@ Pair 1 separates the two left pieces. Pair 2 joins them, giving one product two 
 
 === layout: one-panel
 
-# Step 3. Move the Red Centromere to T-U
+# Step 3. Move the Red Centromere to [`T-U`]{color=#91262E}
 
 @body
 
 ![The blue centromere stays on ABCDE. The red centromere now lies on TUV between T and U.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_tu_pieces.drawn.svg)
 
-The red collar is now on TUV. Which pair keeps TUV and ABCDE in separate products?
+The red collar is now on [`TUV`]{color=#91262E}. Which pair keeps [`TUV`]{color=#91262E} and [`ABCDE`]{color=#194F86} in separate products?
 
 === layout: one-panel
 
@@ -287,7 +396,11 @@ The red collar is now on TUV. Which pair keeps TUV and ABCDE in separate product
 
 ![With centromeres at C-D and T-U, pair 2 has one per product. Pair 1 has two on one product and zero on the other.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_tu.drawn.svg)
 
-In Pair 2, ABCDE and TUV go into separate products. In Pair 1, they join to make a dicentric chromosome.
+In Pair 2, [`ABCDE`]{color=#194F86} and [`TUV`]{color=#91262E} go into separate products. In Pair 1, they join to make a dicentric chromosome.
+
+=== layout: subsection
+
+# Practice with Chromosome Diagrams
 
 === layout: one-panel
 
@@ -307,7 +420,7 @@ The arrows mark the two breaks in this reciprocal translocation. The gray caps m
 
 ![The first row shows DEF and GHIJKL as separate pieces. The second shows RST and UVWX. White zigzags mark the four cut ends.](assets/lect13c-chromo_alter_4-translocation/reciprocal_bpq_pieces.drawn.svg)
 
-- The exposed ends are F and G in the first row and T and U in the second. The caps stay with D, L, R, and X.
+- The exposed ends are [`F`]{color=#91262E} and [`G`]{color=#705000} in the first row and [`T`]{color=#194F86} and [`U`]{color=#005347} in the second. The caps stay with [`D`]{color=#91262E}, [`L`]{color=#705000}, [`R`]{color=#194F86}, and [`X`]{color=#005347}.
 - Choose one broken end from each row. Which candidate puts a gray cap where the broken ends should meet?
 
 === layout: one-panel
@@ -318,13 +431,17 @@ The arrows mark the two breaks in this reciprocal translocation. The gray caps m
 
 ![Choice A puts the gray cap next to L at the join with the T break. Choice D turns the gold fragment so the G and T breaks meet and both caps face outward.](assets/lect13c-chromo_alter_4-translocation/reciprocal_bpq_answer.drawn.svg)
 
-- *A is impossible.* It puts the telomere next to L against the broken T end.
-- D turns the same gold piece end for end. The G and T breaks meet and both caps face outward.
+- *A is impossible.* It puts the telomere next to [`L`]{color=#705000} against the broken [`T`]{color=#194F86} end.
+- D turns the same gold piece end for end. The [`G`]{color=#705000} and [`T`]{color=#194F86} breaks meet and both caps face outward.
 - B and D are one reciprocal pair. C and E are the other.
 
 @citation
 
 [Practice the BPQ chromosome-diagram question](https://biologyproblems.org/genetics/topic09/#chromosomal-translocation-outcomes-chromosome-diagrams).
+
+=== layout: section
+
+# Summary
 
 === layout: bookend
 
@@ -332,10 +449,9 @@ The arrows mark the two breaks in this reciprocal translocation. The gray caps m
 
 @body
 
-- Translocations move DNA between chromosomes.
 - Reciprocal translocations exchange chromosome segments.
-- Unbalanced products have missing or extra DNA.
-- Translocations can affect fertility and gene function.
+- Unbalanced gametes gain or lose segments. When many fail to contribute offspring, fertility drops.
+- The Philadelphia chromosome is the derivative 22 that carries the _BCR::ABL1_ fusion gene.
 
 === layout: theend
 
