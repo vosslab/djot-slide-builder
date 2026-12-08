@@ -14,13 +14,29 @@
 
 ![Slide image 17](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p2_gametes_47.drawn.svg)
 
-=== layout: one-panel
+=== layout: big-image
 
-# Step 2. List the Six 4;12 Gamete Types
+@image
 
-@body
+![Three groups of 4;12 gametes. A shows 1 + 4 and 2 + 3. B shows 1 + 2 and 3 + 4. C shows 1 + 3 and 2 + 4.](assets/translocation_chromosomes/human_4_12_gametes_matching.drawn.svg)
 
-![Six sperm types. Alternate segregation yields a normal pair or both derivative chromosomes. Adjacent segregation yields four unbalanced pairs.](assets/translocation_chromosomes/human_4_12_gametes.drawn.svg)
+@caption
+
+*Match the 4;12 Gametes to the Segregation Pattern*
+
+Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Use the chromosome numbers on the centromere collars.
+
+=== layout: big-image
+
+@image
+
+![The 4;12 matching groups in the same order as on the prompt.](assets/translocation_chromosomes/human_4_12_gametes_matching.drawn.svg)
+
+@caption
+
+*4;12 Match. A = Alternate · B = Adjacent-1 · C = Adjacent-2*
+
+A pairs both derivatives or both normal chromosomes. B has one centromere of each type per gamete. C has two centromeres of the same type per gamete.
 
 === layout: one-panel
 
@@ -157,26 +173,65 @@ A balanced rob(14;21) carrier has a child with someone who has normal chromosome
 | Normal chromosome 21 | 21q |
 | rob(14;21) fusion | 14q and 21q |
 
-=== layout: one-panel
+=== layout: big-image
 
-# Step 2. Follow the Fusion to a Pole
+@image
 
-@body
+![The rob(14;21) fusion and normal chromosome 21 attach to one pole. Normal chromosome 14 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_1.drawn.svg)
 
-![Three metaphase-I spindles orient the same chromosomes toward different poles.](assets/translocation_chromosomes/robertsonian_metaphase.drawn.svg)
+@caption
 
-- In adjacent-1 the fusion and normal 21 go together. Normal 14 goes to the opposite pole.
-- What does each pole receive in adjacent-2 and alternate segregation?
+*Step 2. Adjacent-1 Segregation*
 
-=== layout: one-panel
+Follow the two-color fusion. It goes to the same pole as normal 21. Normal 14 goes to the other pole.
 
-# Step 2. List the Robertsonian Gametes
+=== layout: big-image
 
-@body
+@image
 
-![Adjacent segregation yields unbalanced gametes. Alternate segregation yields gametes with the fusion or with both normal chromosomes.](assets/translocation_chromosomes/robertsonian_gametes.drawn.svg)
+![The rob(14;21) fusion and normal chromosome 14 attach to one pole. Normal chromosome 21 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_2.drawn.svg)
 
-- Each pole from step 2 gives two gametes of the same type. The fractions above the columns are the assumed frequencies for this example.
+@caption
+
+*Step 2. Adjacent-2 Segregation*
+
+The fusion goes to the same pole as normal 14. Normal 21 goes to the other pole.
+
+=== layout: big-image
+
+@image
+
+![The rob(14;21) fusion attaches to one pole. Normal chromosomes 14 and 21 both attach to the other.](assets/translocation_chromosomes/robertsonian_metaphase_alternate.drawn.svg)
+
+@caption
+
+*Step 2. Alternate Segregation*
+
+The fusion goes to one pole. Normal 14 and 21 go to the other. Assume [*50% of meioses*]{color=#007A00} use alternate segregation in this example.
+
+=== layout: big-image
+
+@image
+
+![Three groups of rob(14;21) gametes. A shows the fusion with normal 14, and normal 21 alone. B shows the fusion alone, and both normal chromosomes together. C shows the fusion with normal 21, and normal 14 alone.](assets/translocation_chromosomes/robertsonian_gametes_matching.drawn.svg)
+
+@caption
+
+*Match the Robertsonian Gametes to the Segregation Pattern*
+
+Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Which normal chromosome travels with the two-color fusion, if any?
+
+=== layout: big-image
+
+@image
+
+![The Robertsonian matching groups in the same order as on the prompt.](assets/translocation_chromosomes/robertsonian_gametes_matching.drawn.svg)
+
+@caption
+
+*Robertsonian Match. A = Adjacent-2 · B = Alternate · C = Adjacent-1*
+
+A pairs the fusion with normal 14. In B, the fusion travels alone. C pairs the fusion with normal 21. Each pictured gamete type occurs twice per meiosis of that pattern.
 
 === layout: one-panel
 

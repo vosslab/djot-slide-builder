@@ -77,10 +77,10 @@ What is the first thing you plan to do after finals are over?
 @body
 
 - [*Final exam*]{color=#D40000}
-  - Cumulative, in person during class
-- *Homework*
-  - All homework from Weeks 1&ndash;13 will be open in Blackboard.
-  - Submit any outstanding homework by December 15.
+  - Cumulative. In person from 1:30pm to 4:30pm.
+- [*Homework*]{color=#935D00}
+  - I reopened Weeks 1&ndash;13 in Blackboard.
+  - Turn in any remaining homework by [*Dec 15*]{color=#D40000}.
 
 @citation
 
@@ -116,38 +116,53 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
 # Exam
 
+=== layout: two-panels
+
+# Final Exam: Dec 15
+
+@left
+
+- The exam starts right at [*1:30pm*]{color=#D40000} and ends at *4:30pm*.
+- In person, on your own. Worth [*100 points*]{color=#24578F}.
+- Same format as the midterm. About 100 multiple-choice and matching questions.
+- Each completed course evaluation lets everyone skip one question. [*Leave those rows blank.*]{color=#D40000}
+- If something goes wrong during the exam, let me know right away.
+
+@right
+
+![ZipGrade 100-question answer sheet with numbered rows and answer bubbles A through E.](repo:genetics/evergreen/assets/zipgrade-100-answer-sheet.webp)
+
 === layout: one-panel
 
-# Final Exam: December 15
+# What to Study for the Final
 
 @body
 
-- Cumulative, in-person written exam during class.
-- Completed individually; worth 100 points.
-- Check the syllabus for final instructions.
+- The final is [*cumulative*]{color=#24578F}. Any lecture we covered can appear on the exam.
+- I'll group the questions by lecture. You'll see the same kinds of questions you saw in the homework and quizzes.
+- Use the slides we went through in class to check what we covered.
+- Redo the [*Blackboard homework*]{color=#935D00} to practice different versions of those questions.
+- Look over your [*paper quizzes*]{color=#24578F}.
 
-=== include: repo:genetics/evergreen/exam_guidance.djot
-hidden: false
+=== include: repo:genetics/evergreen/exam_help_sheets.djot
 
 === layout: one-panel
 
-# Assignments Before the Final Exam
+# [Blackboard Homework Reopened]{color=#935D00}
 
 @body
 
-- All homework from Weeks 1&ndash;13 will be open through December 15.
-- In Blackboard, look for the assignment titles by week. For example:
-  - Week11b - Cytogenetic Nomenclature
-  - Week13 - Deletion Mutants
-- Retake available assignments to check your understanding.
-- Unlimited homework attempts; only your highest score counts.
+- I reopened all the homework from Weeks 1&ndash;13 so you can practice for the final.
+- All homework is due [*Tue, Dec 15*]{color=#D40000}.
+- Start with the topics you still find hard. Try the problems on your own and go back over the ones you miss.
+- Retake the assignments as many times as you need. [*Only your highest score counts!*]{color=#007A00}
 
 @citation
 
 https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
 === include: repo:genetics/evergreen/quiz_format.djot
-hidden: false
+hidden: true
 
 === layout: subsection
 
@@ -210,28 +225,28 @@ hidden: true
 === include: repo:evergreen/spring_registration.djot
 hidden: true
 
-=== include: repo:genetics/evergreen/course_evaluations.djot
+=== include: repo:evergreen/course_evaluations.djot
 
 === layout: one-panel
 
-# Course Evaluation Response Rate
+# [Course Evaluation Response Rate]{color=#B74300}
 
 @body
 
-## Genetics as of December 7
+## [https://roosevelt.campuslabs.com/eval-home/](https://roosevelt.campuslabs.com/eval-home/)
+
+*Genetics as of December 7*
 
 {column-widths="1,1,1" border=none text-align=center background-color=#D6E5F5 padding="7pt 10pt"}
-| Response rate | Responses | Final questions |
+| Response rate | Responses | Questions to answer |
 | --- | --- | --- |
 | [*55%*]{font-size=42pt color=#24578F} | [*6 of 11*]{font-size=42pt color=#24578F} | [*94*]{font-size=42pt color=#24578F} |
 
-If all 11 students respond, the final drops to [*89 questions*]{color=#24578F}.
+[*Each completed evaluation lets everyone skip one*]{color=#D40000} of the 100 questions. If all 11 of you fill it out, everyone answers [*89 questions*]{color=#B74300}.
 
 [*Closes Sunday, December 13.*]{color=#D40000}
 
-[*roosevelt.campuslabs.com/eval-home/*](https://roosevelt.campuslabs.com/eval-home/)
-
-I can see only the overall response rate.
+I can see the total number of responses. I can't see who filled it out.
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

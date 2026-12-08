@@ -211,13 +211,13 @@ Homologous centromeres go to opposite poles. Each pole gets one normal chromosom
 
 @image
 
-![Adjacent-2. Spindle fibers pull chromosomes 1 and 3 toward pole A and chromosomes 2 and 4 toward pole B.](assets/lect13d-meiosis_translocation/spindle_adjacent_2.drawn.svg)
+![The quadrivalent keeps its orientation. Spindle fibers pull chromosomes 1 and 3 to pole A above it and chromosomes 2 and 4 to pole B below.](assets/lect13d-meiosis_translocation/spindle_adjacent_2.drawn.svg)
 
 @caption
 
 *Adjacent-2 Segregation*
 
-Homologous centromeres go to the same pole. Each pole gets two copies of one centromere-bearing region and none of the other.
+With the poles above and below the cross, homologous centromeres go to the same pole. Each pole gets two copies of one centromere-bearing region and none of the other.
 
 === layout: big-image
 
@@ -244,7 +244,7 @@ Count one alternate route from each starting axis. Assume the four routes in the
 | --- | --- | --- |
 | Adjacent-1 | 1 | 1 / 4 = 25% |
 | Adjacent-2 | 1 | 1 / 4 = 25% |
-| Alternate | 2 | 2 / 4 = 50% |
+| [*Alternate*]{color=#007A00} | 2 | 2 / 4 = [*50%*]{color=#007A00} |
 
 Use these fractions in the worked example. Actual frequencies vary among translocations.
 
@@ -274,23 +274,27 @@ Use these fractions in the worked example. Actual frequencies vary among translo
 | Adjacent-2 | 1 + 3 and 2 + 4 |
 | Alternate | 1 + 4 and 2 + 3 |
 
-=== layout: image-comparison
+=== layout: big-image
 
-# *Two Gamete Types from Each Form*
-
-@top-left
+@image
 
 ![Three orientations of the four chromosomes at meiosis I.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
 
-@top-right
+@caption
 
-![The four gametes produced by each orientation, with two of each type.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
+*Chromosome Pairs at the Spindle Poles*
 
-@bottom-left
+Each spindle orientation sends two chromosomes to each pole. Which pair goes to each pole?
 
-Each spindle orientation sends two chromosomes to each pole.
+=== layout: big-image
 
-@bottom-right
+@image
+
+![Three columns show the four gametes produced by each spindle orientation, with two of each type.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
+
+@caption
+
+*Two Gamete Types from Each Form*
 
 Each meiosis produces two gametes of each type. Assume 50% of meioses use alternate segregation in this example.
 
@@ -319,19 +323,43 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 # Drosophila X;2 Worked Example
 
+=== layout: image-comparison
+
+# Two Recessive Fly Traits
+
+@top-left
+
+![BPQ's nerdy fly wears green rectangular glasses and a bow tie.](assets/lect13d-meiosis_translocation/bpq-fly-nerdy.drawn.svg)
+
+@top-right
+
+![BPQ's prickly fly has long blue spines around its body.](assets/lect13d-meiosis_translocation/bpq-fly-prickly.drawn.svg)
+
+@bottom-left
+
+*Nerdy* (_n_) is X-linked.
+
+@bottom-right
+
+*Prickly* (_p_) is on chromosome 2.
+
+@citation
+
+Hypothetical traits illustrated with [BPQ gene-mapping artwork](https://github.com/vosslab/biology-problems/tree/main/problems/inheritance-problems/gene_mapping/genemap_art) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+
 === layout: two-panels
 
-# *Ruby Eyes and Dumpy Wings in Drosophila*
+# *Cross a Carrier with a Nerdy, Prickly Female*
 
 @left
 
-- Ruby eyes (_rb_) and dumpy wings (_dp_) are recessive. _rb_ is X-linked and _dp_ is on chromosome 2.
-- Cross this balanced X;2 carrier with a ruby, dumpy female. Assume no crossing over in the male.
+- The father carries a balanced X;2 translocation. All eggs carry _n_ on the X and _p_ on chromosome 2.
+- Assume no crossing over in the male.
 - Assume 50% alternate segregation. Predict the phenotypes and proportions among surviving offspring.
 
 @right
 
-![The four paternal chromosomes include der(X), der(2), normal 2, and normal Y. Locus cards mark their ruby and dumpy alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
+![The four paternal chromosomes include der(X), der(2), normal 2, and normal Y. Locus cards mark the nerdy and prickly alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
 
 === layout: one-panel
 
@@ -411,16 +439,38 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 @body
 
-![Normal Y chromosome with its centromere marked Y.](assets/translocation_chromosomes/normal_y_chromosome.drawn.svg)
-
-Every egg carries _rb_ on the X and _dp_ on chromosome 2. Each alternate meiosis makes two sperm of each balanced type.
+Every egg carries _n_ on the X and _p_ on chromosome 2. Each alternate meiosis makes two sperm of each balanced type.
 
 | Sperm pair | Paternal alleles | Surviving offspring |
 | --- | --- | --- |
-| 2 + 3 (normal 2 and Y) | dp | 50% ruby, dumpy males |
-| 1 + 4 (derivative X and 2) | rb+, dp+ | 50% wild-type females |
+| 2 + 3 (normal 2 and Y) | _p_ | 50% nerdy, prickly males |
+| 1 + 4 (derivative X and 2) | _n+_, _p+_ | 50% wild-type females |
 
 Each balanced type accounts for 25% of all sperm and produces 50% of the surviving offspring.
+
+=== layout: image-comparison
+
+# Phenotypes of the Surviving Offspring
+
+@top-left
+
+![A fly with glasses, a bow tie, and long spines represents the nerdy, prickly males.](assets/lect13d-meiosis_translocation/bpq-fly-nerdy-prickly.drawn.svg)
+
+@top-right
+
+![A fly with neither glasses nor spines represents the wild-type females.](assets/lect13d-meiosis_translocation/bpq-fly-wild-type.drawn.svg)
+
+@bottom-left
+
+*50% nerdy, prickly males*
+
+@bottom-right
+
+*50% wild-type females*
+
+@citation
+
+Fly illustrations from [BPQ gene-mapping artwork](https://github.com/vosslab/biology-problems/tree/main/problems/inheritance-problems/gene_mapping/genemap_art) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
 
 === layout: subsection
 

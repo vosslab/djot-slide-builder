@@ -25,7 +25,7 @@ color-theme: genetics
 
 === layout: section
 
-# Chromosome Abnormalities: Inversions
+# Inversion Basics
 
 === layout: one-panel
 
@@ -39,9 +39,9 @@ color-theme: genetics
   - [*Inversion*]{color=red underline=true} [reverses orientation of a segment within a chromosome]{color=red}
   - [*Translocation*]{underline=true} moves a segment from one chromosome to another
 
-=== layout: section
+=== layout: subsection
 
-# Inversions
+# How Inversions Form
 
 === layout: one-panel
 
@@ -85,6 +85,14 @@ The gold repeats align and recombine. A B C X Y Z becomes Z Y X C B A.
 
 [Kuzminov, Homologous Recombination, Figure 6A](https://journals.asm.org/doi/reader/figures/10.1128/ecosalplus.7.2.6)
 
+=== layout: section
+
+# Inversions in Meiosis
+
+=== layout: subsection
+
+# Pairing and Segregation
+
 === layout: one-panel
 
 # *Why an inversion loop forms*
@@ -115,41 +123,7 @@ The gold repeats align and recombine. A B C X Y Z becomes Z Y X C B A.
 
 - Without an exchange inside the loop, each homolog can segregate with its original gene order.
 
-=== layout: one-panel
-
-# *Two kinds of alignment in meiosis I*
-
-@body
-
-- *Prophase I.* Matching loci pair. A crossover can exchange DNA between two nonsister chromatids.
-- *Metaphase I.* The spindle orients the homologs toward opposite poles.
-- Each homolog has two sister chromatids. The inversion diagrams trace one chromatid from each homolog.
-
-=== layout: big-image
-
-@image
-
-![Two nonsister chromatids cross and exchange tips. The two outer chromatids keep their original allele combinations.](repo:prototype/assets/chromosome_animations/c22_single_crossover.animated.webp)
-
-@caption
-
-*Single Crossover in Normally Aligned Homologs (WebP)*
-
-Two nonsister chromatids exchange tips, producing two parental and two recombinant chromatids.
-
-=== layout: big-image
-
-@image
-
-![Two nonsister chromatids cross and exchange tips. The two outer chromatids keep their original allele combinations.](repo:prototype/assets/chromosome_animations/c22_single_crossover.animated.gif)
-
-@caption
-
-*Single Crossover in Normally Aligned Homologs (GIF)*
-
-Two nonsister chromatids exchange tips, producing two parental and two recombinant chromatids.
-
-=== layout: section
+=== layout: subsection
 
 # Paracentric Inversion
 
@@ -185,7 +159,7 @@ Two nonsister chromatids exchange tips, producing two parental and two recombina
 - At metaphase I, fibers from both spindle poles attach to the dicentric chromatid. The acentric fragment has zero attachments.
 - As the centromeres move toward opposite poles in anaphase I, the dicentric chromatid forms a bridge.
 
-=== layout: section
+=== layout: subsection
 
 # Pericentric Inversion
 
@@ -240,6 +214,10 @@ Two nonsister chromatids exchange tips, producing two parental and two recombina
 
 The *pericentric* inversion spans the centromere. The *paracentric* inversion stays on one arm.
 
+=== layout: subsection
+
+# Worked Crossover Examples
+
 === layout: one-panel
 
 # *One crossover inside the loop*
@@ -251,16 +229,20 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === include: lect13b_inversion_meiosis_walkthroughs.djot
 
-=== layout: stacked-panels
+=== layout: subsection
 
+# Single and Double Crossovers
 
-@top
+=== layout: one-panel
 
-![Slide image 14](assets/lect13b-chromo_alter_3-inversion/image_014.png)
+# Start with One Crossover
 
-@bottom
+@body
 
-![Slide image 15](assets/lect13b-chromo_alter_3-inversion/image_015.png)
+![The two chromatids align at B/b, C/c, and D/d. The marked crossover lies between B/b and C/c.](assets/inversion_chromosomes/aligned_single_crossover.drawn.svg)
+
+- The diagram straightens the paracentric inversion loop to show the paired region and puts the centromeres at opposite ends.
+- What two chromatids does the marked crossover produce?
 
 === layout: one-panel
 
@@ -296,6 +278,14 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 - \[cen\] A B c D E
 - \[cen\] a d C b e
 - Each recombinant has one centromere.
+
+=== layout: section
+
+# Inversion Problem Solving
+
+=== layout: subsection
+
+# Inversion Testcross Practice
 
 === layout: one-panel
 
@@ -352,6 +342,10 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 The offspring inherited _A D c B E_. The genotype lists the alleles as _A B c D E_, in standard locus order.
 
+=== layout: subsection
+
+# Tracing Inversion Ancestry
+
 === layout: one-panel
 
 # *Inversion Ancestry Exercise*
@@ -390,10 +384,10 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
 
 | Sequence | Band order |
 | --- | --- |
-| (c) | a b f e h g [*i d c*]{color=#24578F} j |
-| (d) | a b f e h g [*c d i*]{color=#24578F} j |
+| (c) | a b f e h g [*i d c* &#8594;]{color=#24578F} j |
+| (d) | a b f e h g [&#8592; *c d i*]{color=#24578F} j |
 
-- The same three bands run in reverse order.
+- The arrows trace the same three bands in opposite directions.
 
 === layout: one-panel
 
@@ -417,8 +411,8 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
 
 | Sequence | Band order |
 | --- | --- |
-| (d) | a b f e [*h g c d*]{color=#24578F} i j |
-| (a) | a b f e [*d c g h*]{color=#24578F} i j |
+| (d) | a b f e [*h g c d* &#8594;]{color=#24578F} i j |
+| (a) | a b f e [&#8592; *d c g h*]{color=#24578F} i j |
 
 - Reverse these four bands to get sequence (a).
 
@@ -430,12 +424,16 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
 
 | Sequence | Band order |
 | --- | --- |
-| (a) | a b [*f e d c*]{color=#24578F} g h i j |
-| (b) | a b [*c d e f*]{color=#24578F} g h i j |
+| (a) | a b [*f e d c* &#8594;]{color=#24578F} g h i j |
+| (b) | a b [&#8592; *c d e f*]{color=#24578F} g h i j |
 
 - The order of descent is (c) &#8594; (d) &#8594; (a) &#8594; (b).
 
 === layout: section
+
+# Effects of Inversions
+
+=== layout: subsection
 
 # Position-effect Variegation (PEV)
 
@@ -459,9 +457,9 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
 
 - Pale patches form in cell lineages where w+ is silenced.
 
-=== layout: section
+=== layout: subsection
 
-# The Sparrow with Four Sexes
+# White-Striped and Tan-Striped Sparrows
 
 === layout: one-panel
 
@@ -497,6 +495,10 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
 
 ![Slide image 25](assets/lect13b-chromo_alter_3-inversion/image_025.png)
 
+=== layout: subsection
+
+# Mating and Reproductive Behavior
+
 === layout: one-panel
 
 
@@ -518,15 +520,19 @@ Sequence (c) is ancestral. Use one inversion at a time to connect all four seque
   - [White males]{color=gray} are aggressive, provide little parental care, and are promiscuous, whereas [tan males]{color=#E8A202} are monogamous and invest highly in rearing their nestlings
   - [White females]{color=gray} are more aggressive and solicit more copulations from their mates than do [tan females]{color=#E8A202}
 
-=== layout: two-panels
+=== layout: subsection
+
+# The Sparrow Supergene and Its Inheritance
+
+=== layout: stacked-panels
 
 # *How Four Sexes*
 
-@left
+@top
 
 ![The standard and inverted forms of chromosome 2 have reversed chevrons in the same interval of the long arm.](assets/lect13b-chromo_alter_3-inversion/sparrow-supergene.drawn.svg)
 
-@right
+@bottom
 
 - An ancient mutation inverted a large section of chromosome 2, creating a supergene.
 - Reduced effective genetic exchange lets the two versions diverge and accumulate mutations.

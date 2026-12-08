@@ -39,30 +39,6 @@ color-theme: genetics
   - [*Inversion*]{underline=true} reverses orientation of a segment within a chromosome
   - [*Translocation*]{color=red underline=true} [moves a segment from one chromosome to another]{color=red}
 
-=== layout: big-image
-
-@image
-
-![Two breaks release genes E and F from the donor. The segment moves into a break between L and M on the recipient chromosome.](repo:prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp)
-
-@caption
-
-*Insertional Translocation (WebP)*
-
-Follow `E` and `F` as a segment moves one way from the donor into the recipient chromosome.
-
-=== layout: big-image
-
-@image
-
-![Two breaks release genes E and F from the donor. The segment moves into a break between L and M on the recipient chromosome.](repo:prototype/assets/chromosome_animations/c01_insertional_translocation.animated.gif)
-
-@caption
-
-*Insertional Translocation (GIF)*
-
-Follow `E` and `F` as a segment moves one way from the donor into the recipient chromosome.
-
 === layout: subsection
 
 # Reciprocal Translocations
@@ -95,7 +71,7 @@ In a reciprocal translocation, two nonhomologous chromosomes each give a segment
 
 === layout: two-over-one-panels
 
-# Alternate Segregation Keeps a Full Set
+# Some Gametes Get a Full Set
 
 @top-left
 
@@ -105,7 +81,7 @@ In a reciprocal translocation, two nonhomologous chromosomes each give a segment
 
 @top-right
 
-*Gametes after alternate segregation*
+*Balanced gametes*
 
 ![Gametes containing either both derivative chromosomes or both normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
 
@@ -113,17 +89,15 @@ In a reciprocal translocation, two nonhomologous chromosomes each give a segment
 
 Each gamete gets both normal chromosomes or both derivatives. Either pair gives the gamete one copy of every segment.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# A Balanced Carrier Can Have Reduced Fertility
 
-![Gametes from the two adjacent patterns have extra and missing segments. Gametes from the alternate pattern have a full set of segments.](assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
+@body
 
-@caption
-
-*Adjacent Segregation Changes Copy Number*
-
-The first adjacent-1 gamete has two blue tips and no red tip. The other type has two red tips and no blue tip. Both are *unbalanced*.
+- A carrier can have a full set of chromosome material even after two chromosomes exchange segments.
+- Some of the carrier's gametes can have extra or missing chromosome segments. These gametes are *unbalanced*.
+- A pregnancy or seed may fail to develop if it starts with an unbalanced set of chromosomes.
 
 === layout: two-panels
 
@@ -152,50 +126,6 @@ An unbalanced gamete can fail to develop, or development can fail after fertiliz
 === layout: section
 
 # Translocations and Cancer
-
-=== layout: image-comparison
-
-# *Disorders Caused by Translocations*
-
-@top-left
-
-![A normal blood smear with many red blood cells and a few dark purple white blood cells.](assets/lect13c-chromo_alter_4-translocation/normal_blood_smear.webp)
-
-@top-right
-
-![A chronic myeloid leukemia blood smear with many purple white blood cells at different stages of maturation.](assets/lect13c-chromo_alter_4-translocation/cml_blood_smear.webp)
-
-@bottom-left
-
-*Normal blood*
-
-@bottom-right
-
-*Chronic myeloid leukemia*
-
-@citation
-
-Micrographs by [Keith Chambers](https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG) (left) and [Paulo Henrique Orlandi Mourao](https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG) (right), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-
-=== layout: one-panel
-
-# CML Begins in a Blood-Forming Cell
-
-@body
-
-1. A cell in the bone marrow acquires a reciprocal translocation between chromosomes 9 and 22. The notation *t(9;22)* identifies the two chromosomes involved.
-2. When that cell divides by mitosis, its daughter cells inherit the rearranged chromosomes.
-3. As the affected cells multiply, their descendants build up in the marrow and blood.
-
-This is a *somatic* change. It arises during a person's lifetime and passes from cell to cell by mitosis.
-
-@citation
-
-[National Cancer Institute overview of CML](https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq).
-
-@speaker-notes
-
-CML stands for chronic myeloid leukemia, also called chronic myelogenous leukemia. Point out how much more prominent the purple white blood cells are in the CML smear.
 
 === layout: subsection
 
@@ -233,11 +163,11 @@ Chromosomes 9 and 22 exchange tips. The shorter product retains the chromosome 2
 
 @caption
 
-Follow the centromeres through the exchange. The shorter product keeps the chromosome 22 centromere. That product is *derivative 22*, the Philadelphia chromosome.
+The classic exchange is written *t(9;22)*. Follow the centromeres. The shorter product keeps the chromosome 22 centromere and is called the *Philadelphia chromosome*.
 
 === layout: one-panel
 
-# The BCR::ABL1 Fusion Drives CML
+# The Philadelphia Chromosome Carries BCR::ABL1
 
 @body
 
@@ -246,11 +176,57 @@ Follow the centromeres through the exchange. The shorter product keeps the chrom
 | _ABL1_ is on chromosome 9. | Part of _ABL1_ moves to chromosome 22. |
 | _BCR_ is on chromosome 22. | Part of _BCR_ joins the incoming _ABL1_ segment. |
 
-The Philadelphia chromosome carries the new fusion gene, *BCR::ABL1*. Its protein is a tyrosine kinase that stays active and keeps sending growth signals. The marrow makes too many white blood cells.
+The protein made from the fusion gene *BCR::ABL1* keeps sending growth signals.
 
 @citation
 
 [National Cancer Institute on BCR::ABL1 and the Philadelphia chromosome](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq).
+
+@speaker-notes
+
+The classic t(9;22) is the usual route to BCR::ABL1 in CML. Variant or cryptic rearrangements can also create the fusion, sometimes without a visible Philadelphia chromosome on a routine karyotype. See the [European LeukemiaNet laboratory recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC10624636/).
+
+=== layout: image-comparison
+
+# What Does Leukemia Change in the Blood?
+
+@top-left
+
+![A normal blood smear with many red blood cells and a few dark purple white blood cells.](assets/lect13c-chromo_alter_4-translocation/normal_blood_smear.webp)
+
+@top-right
+
+![A chronic myeloid leukemia blood smear with many purple white blood cells at different stages of maturation.](assets/lect13c-chromo_alter_4-translocation/cml_blood_smear.webp)
+
+@bottom-left
+
+*Normal blood*
+
+@bottom-right
+
+*Chronic myeloid leukemia*
+
+@citation
+
+Micrographs by [Keith Chambers](https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG) (left) and [Paulo Henrique Orlandi Mourao](https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG) (right), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+=== layout: one-panel
+
+# How CML Starts
+
+@body
+
+- In chronic myeloid leukemia (CML), a blood-forming cell in the bone marrow acquires the *BCR::ABL1* fusion.
+- As that cell and its descendants multiply, too many white blood cells build up in the marrow and blood.
+- Finding the fusion gave doctors a target for treatment. Medicines can block the abnormal growth signal.
+
+@citation
+
+[National Cancer Institute overview of CML](https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq).
+
+@speaker-notes
+
+Point out how much more prominent the purple white blood cells are in the CML smear. The chromosome change is somatic. It arises during a person's lifetime and passes from cell to cell by mitosis.
 
 === layout: section
 
