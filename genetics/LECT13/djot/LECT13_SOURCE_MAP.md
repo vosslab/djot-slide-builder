@@ -28,13 +28,18 @@ in SVG Creative Tools to redraw the bank item and its intermediate steps.
 The 13D quadrivalent animation uses `illustrations/genetics/translocation_meiosis/pairing_animation.py` in SVG Creative Tools.
 The spindle orientation diagrams use `illustrations/genetics/translocation_meiosis/spindle_orientations.py` in SVG Creative Tools.
 The 13B normal-crossover refresher, 13C insertional comparison, and 13D Robertsonian lead-in use
-`illustrations/genetics/chromosome_review/make_chromosome_animations.py` in SVG Creative Tools.
+`c22_single_crossover.py`, `c01_insertional_translocation.py`, and `c66_robertsonian_fusion.py`
+respectively in the SVG Creative Tools `illustrations/genetics/chromosome_review/` directory.
+The 13C Philadelphia chromosome animation uses
+`illustrations/genetics/chromosome_review/c61_philadelphia_chromosome.py` in SVG Creative Tools.
+The [regeneration instructions](../../../prototype/README.md#chromosome-animations) explain how to
+preview each recipe and update the WebPs used by the lecture slides.
 The translocation stages, generic gametes, and chromosome 2 fusion build through
 [meiosis_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/meiosis_figures.py).
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |
-| 13B / 7-8 | Inverted-repeat recombination | Two gold repeats on the same chromatid align. The loop opens after exchange to show A, B, C, X, Y, Z in reverse order. |
+| 13B / 7-8 | Inverted-repeat recombination | Two gold repeats on the same chromatid align. The folded interval turns continuously through the schematic exchange, then the loop opens to show A, B, C, X, Y, Z in reverse order. |
 | 13B / 9 | Five-locus pairing loop | Standard ABCDE and inverted ADCBE pair across the broad loop. The pale B-D span follows the inverted chromatid. |
 | 13B / 10-11 | Two-chromatid schematic | The gene orders survive segregation without an exchange in the loop. Prophase I pairing precedes metaphase I spindle alignment. |
 | 13B / 12-13 | C22 normal crossover refresher | Two nonsister chromatids exchange tips to make two parental and two recombinant chromatids. Compare this ordinary outcome with a crossover inside an inversion loop. |
@@ -53,11 +58,12 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13C / 5-6 | C01 insertional translocation comparison | E and F move from a donor into a recipient between L and M. This is a one-way insertion, before the lecture turns to reciprocal exchange. |
 | 13C / 11-13 | Semisterility | Compare intact segment sets after alternate segregation with duplications and deletions after adjacent segregation. Work through the half-fertility model using maize ovules. |
 | 13C / 15-16 | Disorders caused by translocations | Compare a normal smear with a CML smear. Trace how an acquired translocation in a blood-forming cell spreads to its descendants. See the [photo credits](LECT13_REVIEW.md#december-8-blood-smear-comparison). |
-| 13C / 18-19 | C61 and BCR::ABL1 | Follow the chromosome 22 centromere to the Philadelphia chromosome, then follow the two genes into their fusion and explain its effect on cell growth. |
-| 13C / 21-22 | Rearrangement worksheet | Invert or delete C-E as separate changes to the original blue chromosome. |
-| 13C / 24-32 | Reciprocal exchanges | Use the cut, join, and count checklist. Follow the four pieces through both exchanges. Turn MNOPQRS and FG before joining Pair 2. |
-| 13C / 34-38 | Centromere placements | Mark the centromeres on the cut pieces and carry them through each join. Moving the red centromere to T-U switches the pair with one per product. |
-| 13C / 40-42 | BPQ visual quiz item ffd1_6f73 | Cut at F-G and T-U. Compare choice A's internal cap with choice D's valid G-T join. |
+| 13C / 18-19 | Philadelphia chromosome animation | Chromosomes 9 and 22 exchange tips. The BCR-side and ABL1-side bands join on the shorter derivative 22, making BCR::ABL1. |
+| 13C / 20-21 | C61 and BCR::ABL1 | Follow the chromosome 22 centromere to the Philadelphia chromosome, then follow the two genes into their fusion and explain its effect on cell growth. |
+| 13C / 23-24 | Rearrangement worksheet | Invert or delete C-E as separate changes to the original blue chromosome. |
+| 13C / 26-34 | Reciprocal exchanges | Use the cut, join, and count checklist. Follow the four pieces through both exchanges. Turn MNOPQRS and FG before joining Pair 2. |
+| 13C / 36-40 | Centromere placements | Mark the centromeres on the cut pieces and carry them through each join. Moving the red centromere to T-U switches the pair with one per product. |
+| 13C / 42-44 | BPQ visual quiz item ffd1_6f73 | Cut at F-G and T-U. Compare choice A's internal cap with choice D's valid G-T join. |
 | 13D / 9-13, 15-16 | Translocation pairing sequence | The sequence introduces the exchanged segments and centers the two sets of replicated chromosomes. The pairing divider is on slide 14. |
 | 13D / 17-18 | Quadrivalent animation | Chromosomes 1 and 3 turn together, then 2 and 4 close the cross. Both formats use the same fixed view and chromosome dimensions. |
 | 13D / 19 | Four-way junction | The original slide 27 remains as a static view of the final pairing. |
@@ -65,8 +71,8 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13D / 27-28 | Spindle pairs to gametes | Use the chromosome pairs at opposite poles to infer the two gamete types from each segregation pattern. The gamete section begins on slide 26. |
 | 13D / 32-39 | C63 and C64 | Use the reciprocal segregation checklist to trace the six fly gamete types and predict the surviving offspring. The normal Y belongs to the normal 2 + 3 pair. |
 | 13D / 41-48 | C65 and 4;12 worked problem | Count two balanced and four unbalanced gamete types and calculate their proportions under the given assumptions. |
-| 13D / 50-51 | C66 Robertsonian fusion animation | The long arms fuse near their centromeres. The short-arm product is usually lost. The following static diagram holds the completed result for discussion. |
-| 13D / 52 | C66 | The long arms fuse near their centromeres. The short-arm product is usually lost. |
+| 13D / 50-51 | C66 Robertsonian fusion animation | Intact acrocentric chromosomes align near their centromeres. A crossover-like exchange forms the fused long-arm chromosome and short-arm product together, then the short-arm product is usually lost. The following static diagram holds the completed result for discussion. |
+| 13D / 52 | C66 | The long arms fuse near their centromeres, leaving a short-arm product that is usually lost. |
 | 13D / 53 | Human chromosome 2 fusion | Two ancestral chromosomes join at their telomeres, and one ancestral centromere becomes inactive. |
 | 13D / 57-59 | Robertsonian checklist and C67 | Identify the three chromosomes and follow the fusion through the three spindle orientations. |
 | 13D / 60-62 | C68 and long-arm counts | Count the long arms in each gamete. The fusion with normal 21 gives the zygote a third 21q after fertilization. |

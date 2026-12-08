@@ -3,6 +3,8 @@
 ### Additions and New Features
 
 - Add an animation gallery linked from the main README.
+- Animate the exchange between chromosomes 9 and 22 in Genetics 13C. Follow the BCR and ABL1
+  bands to the shorter derivative 22 and include an Impress GIF fallback.
 - Add animations for ordinary crossing over in Genetics 13B, insertional translocation in 13C,
   and Robertsonian fusion in 13D, with GIF fallbacks for Impress.
 - Add numbered solution checklists and matching worked steps for the Genetics 13B inversion
@@ -32,8 +34,13 @@
 
 ### Fixes and Maintenance
 
+- Revise the 13D Robertsonian animation to align the centromere regions, form both products,
+  and then show the loss of the short-arm product.
+- Regenerate the three Lecture 13 prototype WebPs from their individual animation recipes.
+- Use the editable slide captions as titles for the three prototype chromosome animations.
 - Use the `.animated.webp` suffix for the Lecture 13 and prototype animations.
-- Pause the 13B inversion animation at the exchange to compare gene order on the two folded views.
+- Turn the folded interval continuously through the 13B inversion exchange before opening the
+  chromosome with reversed gene order.
 - Generate missing GIF fallbacks from the matching animated WebP during ODP builds.
 - Highlight the matching 13B repeats in gold, lengthen the inverted interval to six loci,
   and unfold the chromosome gradually after the exchange.

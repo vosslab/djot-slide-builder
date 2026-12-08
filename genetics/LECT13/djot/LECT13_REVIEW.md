@@ -25,9 +25,9 @@ page placements. Historical entries below describe the November 9 conversion.
   products. Page 9 uses the broad pairing pose from page 10 with five matched loci and long flanks.
 - Slides 7-8 show the same big-image inversion animation in WebP and GIF. One chromatid folds
   to bring two gold repeat bands with opposing chevrons into alignment. The shorter flanks
-  leave room for a six-gene inverted interval. A held comparison at the exchange shows both
-  folded states with arrows for reading A to Z. The chromosome then opens gradually to show
-  the reversed order. Slide 8 carries the GIF playback
+  leave room for a six-gene inverted interval. The folded interval turns continuously through the
+  exchange as a schematic motion, then the chromosome opens gradually to show the reversed order.
+  Slide 8 carries the GIF playback
   fallback, built from the tracked WebP. On December 8 the instructor confirmed that the animated
   WebP did not play in Impress 26.8.3. On PDF export the WebP image was blank and the GIF showed its
   opening frame.

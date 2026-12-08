@@ -106,12 +106,27 @@ are removed to keep the SVGs compact without splitting them into dependent files
 The transparent WebPs show the steps for
 [C01 insertional translocation](assets/chromosome_animations/c01_insertional_translocation.animated.webp),
 [C22 single crossover](assets/chromosome_animations/c22_single_crossover.animated.webp), and
-[C66 Robertsonian fusion](assets/chromosome_animations/c66_robertsonian_fusion.animated.webp).
-Regenerate them from the `svg-creative-tools` checkout with `rsvg-convert` and Pillow installed.
+[C66 Robertsonian fusion](assets/chromosome_animations/c66_robertsonian_fusion.animated.webp). Slide captions
+provide the editable titles. The animations retain labels and step text that help students follow the
+material.
+
+Regenerate the selected clip in the `svg-creative-tools` checkout, then review its three-frame
+contact sheet before generating the complete WebP:
+
+```bash
+source source_me.sh && python3 -m illustrations.genetics.chromosome_review.c66_robertsonian_fusion \
+  --preview --output-dir _temp/chromosome-animations
+```
+
+Run the same command without `--preview` to make the complete clip. The three recipe modules are
+`c01_insertional_translocation`, `c22_single_crossover`, and `c66_robertsonian_fusion`.
+Use the batch command to regenerate all three together.
 
 ```bash
 source source_me.sh && python3 -m illustrations.genetics.chromosome_review.make_chromosome_animations \
   --output-dir _temp/chromosome-animations
 ```
 
-Place the approved WebPs in `prototype/assets/chromosome_animations/`.
+Place the approved `.animated.webp` file in `prototype/assets/chromosome_animations/`. The slide
+build detects its matching GIF reference and encodes the fallback into the ODP. Check the ODP's
+WebP and GIF slides after building. The exported PDF is static.

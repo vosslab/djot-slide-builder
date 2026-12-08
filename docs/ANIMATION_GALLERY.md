@@ -8,10 +8,10 @@ shows a still.
 
 ### Inversion by ectopic recombination
 
-Two gold repeats align as the chromatid folds. A pause compares the loop before and after the
-exchange, then the loop opens to show the reversed gene order.
+Two gold repeats align as the chromatid folds. The folded interval makes one continuous schematic
+turn through the exchange, then the loop opens to show the reversed gene order.
 
-![One chromatid folds to align two gold repeats. A side-by-side comparison shows the reversed gene order before the chromatid opens.](../genetics/LECT13/djot/assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.animated.webp)
+![One chromatid folds to align two gold repeats. The folded interval turns continuously through the exchange before the chromatid opens with reversed gene order.](../genetics/LECT13/djot/assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.animated.webp)
 
 [Open the inversion WebP](../genetics/LECT13/djot/assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.animated.webp) |
 [Genetics 13B slide source](../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
@@ -38,6 +38,16 @@ chromosome.
 [Open the insertional translocation WebP](../prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp) |
 [Genetics 13C slide source](../genetics/LECT13/djot/lect13c-chromo_alter_4-translocation.djot)
 
+### The Philadelphia chromosome
+
+Chromosomes 9 and 22 exchange tips. The BCR-side band and the ABL1-side band join on the shorter
+derivative chromosome 22, making the BCR::ABL1 fusion of the Philadelphia chromosome.
+
+![Chromosomes 9 and 22 exchange tips; the BCR-side and ABL1-side bands join on the shorter derivative chromosome 22 to make BCR::ABL1.](../genetics/LECT13/djot/assets/lect13c-chromo_alter_4-translocation/philadelphia_chromosome.animated.webp)
+
+[Open the Philadelphia chromosome WebP](../genetics/LECT13/djot/assets/lect13c-chromo_alter_4-translocation/philadelphia_chromosome.animated.webp) |
+[Genetics 13C slide source](../genetics/LECT13/djot/lect13c-chromo_alter_4-translocation.djot)
+
 ### C22 Single crossover
 
 The 13B refresher shows normal crossover products before the inversion-loop examples. Two nonsister
@@ -50,10 +60,11 @@ chromatids exchange tips, leaving two parental chromatids and two recombinants.
 
 ### C66 Robertsonian fusion
 
-The 13D lead-in shows two acrocentric chromosomes join their long arms near the centromeres. The
-short-arm product usually disappears.
+The 13D lead-in first aligns two intact acrocentric chromosomes near their centromeres. A
+crossover-like exchange then forms the fused long-arm chromosome and short-arm product together.
+The short-arm product is usually lost.
 
-![The long arms join into one chromosome, and the small product formed from the short arms fades out.](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp)
+![Two intact acrocentric chromosomes align near their centromeres. A crossover-like exchange forms a fused long-arm chromosome and a short-arm product together. The short-arm product fades out.](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp)
 
 [Open the Robertsonian fusion WebP](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp) |
 [Genetics 13D slide source](../genetics/LECT13/djot/lect13d_meiosis_translocation_part_02.djot)
