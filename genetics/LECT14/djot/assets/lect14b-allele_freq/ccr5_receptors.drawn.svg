@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="ccr5-title ccr5-desc">
 <title id="ccr5-title">CCR5 genotypes and entry of R5 HIV-1 into human CD4 T cells</title>
-<desc id="ccr5-desc">Three schematic membrane cutaways compare CCR5/CCR5, CCR5/CCR5-Delta32, and Delta32/Delta32. Spiked enveloped HIV virions contain a conical core. Blue CD4 is present in all three. Green functional surface CCR5 is present in the first two, allowing R5 entry, and absent in the third, blocking R5 entry. The first genotype has infection with normal progression; the heterozygote has infection with delayed progression; the Delta32 homozygote is resistant to R5 HIV-1. Receptor abundance, spike number, and molecular sizes are illustrative. Resistance does not extend to every HIV strain.</desc>
+<desc id="ccr5-desc">Three schematic membrane cutaways compare CCR5/CCR5, CCR5/CCR5-Delta32, and Delta32/Delta32. Spiked enveloped HIV virions contain a conical core. Blue CD4 is present in all three. Green functional surface CCR5 is present in the first two, allowing R5 entry, and absent in the third, blocking R5 entry. The first genotype has infection with typical progression; the heterozygote has infection with delayed progression; the Delta32 homozygote is resistant to R5 HIV-1. Receptor abundance, spike number, and molecular sizes are illustrative. Resistance does not extend to every HIV strain.</desc>
 <defs>
  <g id="ccr5-env-spike" stroke="#79462e" stroke-width="2.4" stroke-linejoin="round">
   <path d="M-3 -66 L-4 -78 Q-14 -82 -10 -89 Q-7 -94 -1 -91 Q3 -97 9 -91 Q16 -85 8 -80 L4 -66Z" fill="#bb7450"/>
@@ -98,7 +98,7 @@
  <path d="M295 255 V364 M280 349 L295 365 L310 349" fill="none" stroke="#176b45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
  <text x="295" y="391" font-size="25" fill="#176b45">Entry</text>
  <text x="200" y="451" font-size="30" font-weight="bold">CCR5 / CCR5</text>
- <text x="200" y="493" font-size="31">Infection</text><text x="200" y="532" font-size="29">Normal progression</text>
+ <text x="200" y="493" font-size="31">Infection</text><text x="200" y="532" font-size="29">Typical progression</text>
 </g>
 <g id="ccr5-genotype-1" transform="translate(400 0)">
  <use xlink:href="#ccr5-virion" transform="translate(190 145)"/>

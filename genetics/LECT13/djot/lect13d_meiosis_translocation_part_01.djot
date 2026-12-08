@@ -41,9 +41,9 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![The normal, heterozygous, and homozygous complements carry zero, two, and four chromosomes with exchanged tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-complements.drawn.svg)
+![The wildtype, heterozygous, and homozygous complements carry zero, two, and four chromosomes with exchanged tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-complements.drawn.svg)
 
-- (A) Two pairs of non-homologous chromosomes in a diploid organism.
+- (A) Wildtype arrangement: neither chromosome pair carries the translocation.
 - (B) Heterozygous reciprocal translocation, in which two non-homologous chromosomes (the two at the top) have interchanged terminal segments.
 - (C) Homozygous reciprocal translocation.
 
@@ -59,7 +59,7 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @right
 
-![The top two blue and red chromosomes carry exchanged tips. The two below are normal.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
+![The top two blue and red chromosomes carry exchanged tips. The two below are wildtype.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
 
 - Is this section, we want to look at the strange meiosis patterns of two non-homologous chromosomes
 
@@ -69,7 +69,7 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![The top two blue and red chromosomes carry exchanged tips. The two below are normal.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
+![The top two blue and red chromosomes carry exchanged tips. The two below are wildtype.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
 
 Follow the two translocated chromosomes through meiosis.
 
@@ -85,7 +85,7 @@ Follow the two translocated chromosomes through meiosis.
 
 ![Two blue homologs above two red homologs.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-07.drawn.svg)
 
-Each color identifies a homologous pair.
+Each color identifies a homologous pair. The blue chromosomes are longer than the red ones.
 
 === layout: one-panel
 
@@ -102,6 +102,8 @@ Each color identifies a homologous pair.
 @body
 
 ![White zigzags mark the two breaks where the blue and red chromosomes will exchange tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-09.drawn.svg)
+
+The red chromosome gives up a longer tip than the blue chromosome.
 
 === layout: one-panel
 
@@ -191,7 +193,7 @@ Homologous regions line up along each arm. The spindle can orient the four chrom
 
 @right
 
-1. Find each centromere collar. Chromosomes 1 and 4 are derivatives. Chromosomes 2 and 3 are normal.
+1. Find each centromere collar. Chromosomes 1 and 4 are derivatives. Chromosomes 2 and 3 are wildtype.
 2. At metaphase I, trace the spindle fibers from the kinetochores at each collar to a pole.
 3. Record the two chromosomes at each pole. Sister chromatids travel together at anaphase I.
 
@@ -205,31 +207,31 @@ Homologous regions line up along each arm. The spindle can orient the four chrom
 
 *Adjacent-1 Segregation*
 
-Homologous centromeres go to opposite poles. Each pole gets one normal chromosome and one derivative, with extra DNA from one tip and missing DNA from the other.
+Homologous centromeres go to opposite poles. Each pole gets one wildtype chromosome and one derivative, with extra DNA from one tip and missing DNA from the other.
 
 === layout: big-image
 
 @image
 
-![The quadrivalent keeps its orientation. Spindle fibers pull chromosomes 1 and 3 to pole A above it and chromosomes 2 and 4 to pole B below.](assets/lect13d-meiosis_translocation/spindle_adjacent_2.drawn.svg)
+![The quadrivalent is turned to bring the second spindle axis into view. Spindle fibers pull chromosomes 1 and 3 to pole A on the left and chromosomes 2 and 4 to pole B on the right.](assets/lect13d-meiosis_translocation/spindle_adjacent_2.drawn.svg)
 
 @caption
 
 *Adjacent-2 Segregation*
 
-With the poles above and below the cross, homologous centromeres go to the same pole. Each pole gets two copies of one centromere-bearing region and none of the other.
+This spindle follows the second axis of the quadrivalent. Homologous centromeres go to the same pole, so each pole gets two copies of one centromere-bearing region and none of the other.
 
 === layout: big-image
 
 @image
 
-![Two schematic views show the model's alternate routes. In both, spindle fibers pull derivative chromosomes 1 and 4 toward pole A and normal chromosomes 2 and 3 toward pole B.](assets/lect13d-meiosis_translocation/spindle_alternate.drawn.svg)
+![Two schematic views show the model's alternate routes. In both, spindle fibers pull derivative chromosomes 1 and 4 toward pole A and wildtype chromosomes 2 and 3 toward pole B.](assets/lect13d-meiosis_translocation/spindle_alternate.drawn.svg)
 
 @caption
 
 *Alternate Segregation*
 
-Either starting axis can lead to alternate segregation in this model. Both derivatives go to one pole, and both normal chromosomes go to the other.
+Either starting axis can lead to alternate segregation in this model. Both derivatives go to one pole, and both wildtype chromosomes go to the other.
 
 === layout: one-panel
 
@@ -266,7 +268,7 @@ Use these fractions in the worked example. Actual frequencies vary among translo
 
 @right
 
-- 1 and 4 carry the exchanged pieces. 2 and 3 are normal.
+- 1 and 4 carry the exchanged pieces. 2 and 3 are wildtype.
 
 | Segregation | Opposite poles receive |
 | --- | --- |
@@ -306,7 +308,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 ![Each adjacent and alternate column contains two gamete types.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
 
-- Alternate gametes contain both derivatives or both normal chromosomes.
+- Alternate gametes contain both derivatives or both wildtype chromosomes.
 - Each adjacent gamete has too much material from one region and too little from another.
 
 === layout: one-panel
@@ -317,7 +319,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 - [*Balanced translocation*]{underline=true}. Nonhomologous chromosomes exchange material, and all regions are still present in their original copy numbers.
 - [*Unbalanced translocation*]{underline=true}. Some regions are duplicated or missing.
-- These imbalances may prevent normal development after fertilization.
+- These imbalances may disrupt development after fertilization.
 
 === layout: subsection
 
@@ -359,7 +361,7 @@ Hypothetical traits illustrated with [BPQ gene-mapping artwork](https://github.c
 
 @right
 
-![The four paternal chromosomes include der(X), der(2), normal 2, and normal Y. Locus cards mark the nerdy and prickly alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
+![The four paternal chromosomes include der(X), der(2), wildtype 2, and wildtype Y. Locus cards mark the nerdy and prickly alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
 
 === layout: one-panel
 
@@ -367,7 +369,7 @@ Hypothetical traits illustrated with [BPQ gene-mapping artwork](https://github.c
 
 @body
 
-1. [Label]{color=#D40000} the two normal and two derivative chromosomes.
+1. [Label]{color=#D40000} the two wildtype and two derivative chromosomes.
 2. [List]{color=#003FFF} the pairs that go to opposite poles in each segregation pattern. Each pole gives one gamete type.
 3. [Check]{color=#007A00} each pair for a full set of chromosome material. Look for duplicated and missing segments.
 4. [Use]{color=#C80085} the given segregation frequencies. If there is a cross, combine the gametes to predict the offspring.
@@ -378,7 +380,7 @@ Hypothetical traits illustrated with [BPQ gene-mapping artwork](https://github.c
 
 @left
 
-![The Drosophila complement labels derivative X as 1, normal chromosome 2 as 2, normal Y as 3, and derivative chromosome 2 as 4.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
+![The Drosophila complement labels derivative X as 1, wildtype chromosome 2 as 2, wildtype Y as 3, and derivative chromosome 2 as 4.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
 
 @right
 
@@ -426,7 +428,7 @@ Hypothetical traits illustrated with [BPQ gene-mapping artwork](https://github.c
 
 @left
 
-![Alternate segregation gives both derivative chromosomes, 1 + 4, or both normal chromosomes, 2 + 3.](assets/translocation_chromosomes/drosophila_alternate_gametes.drawn.svg)
+![Alternate segregation gives both derivative chromosomes, 1 + 4, or both wildtype chromosomes, 2 + 3.](assets/translocation_chromosomes/drosophila_alternate_gametes.drawn.svg)
 
 @right
 
@@ -443,7 +445,7 @@ Every egg carries _n_ on the X and _p_ on chromosome 2. Each alternate meiosis m
 
 | Sperm pair | Paternal alleles | Surviving offspring |
 | --- | --- | --- |
-| 2 + 3 (normal 2 and Y) | _p_ | 50% nerdy, prickly males |
+| 2 + 3 (wildtype 2 and Y) | _p_ | 50% nerdy, prickly males |
 | 1 + 4 (derivative X and 2) | _n+_, _p+_ | 50% wild-type females |
 
 Each balanced type accounts for 25% of all sperm and produces 50% of the surviving offspring.
@@ -489,8 +491,8 @@ Fly illustrations from [BPQ gene-mapping artwork](https://github.com/vosslab/bio
 @right
 
 - A. No sperm carry a derivative.
-- B. One quarter normal, one quarter balanced translocation, and one half unbalanced.
-- C. One half normal and one half balanced translocation.
+- B. One quarter wildtype, one quarter balanced translocation, and one half unbalanced.
+- C. One half wildtype and one half balanced translocation.
 - D. All sperm carry the same translocation as the father.
 
 === layout: two-panels
@@ -499,12 +501,12 @@ Fly illustrations from [BPQ gene-mapping artwork](https://github.com/vosslab/bio
 
 @left
 
-![Chromosomes 1 and 4 are derivative 4 and derivative 12. Chromosomes 2 and 3 are normal 12 and normal 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
+![Chromosomes 1 and 4 are derivative 4 and derivative 12. Chromosomes 2 and 3 are wildtype 12 and wildtype 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
 
 @right
 
-- Derivative 4 (1) pairs with normal 12 (2) and normal 4 (3) along matching regions.
-- Derivative 12 (4) also pairs with both normal chromosomes.
+- Derivative 4 (1) pairs with wildtype 12 (2) and wildtype 4 (3) along matching regions.
+- Derivative 12 (4) also pairs with both wildtype chromosomes.
 - 1 and 4 lack matching regions. So do 2 and 3.
 
 === layout: two-panels
@@ -513,7 +515,7 @@ Fly illustrations from [BPQ gene-mapping artwork](https://github.com/vosslab/bio
 
 @left
 
-![The two normal and two derivative chromosomes of the 4;12 carrier, numbered 1 through 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
+![The two wildtype and two derivative chromosomes of the 4;12 carrier, numbered 1 through 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
 
 @right
 

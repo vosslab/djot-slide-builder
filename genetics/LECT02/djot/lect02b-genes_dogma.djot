@@ -55,7 +55,7 @@ color-theme: genetics
 - Biochemistry is the study of the chemical substances and vital processes occurring in living organisms.
   - Biochemists focus heavily on the role, function, and structure of biomolecules. The study of the chemistry behind biological processes and the synthesis of biologically active molecules.
 - Genetics is the study of the effect of genetic differences on organisms.
-  - Often this can be inferred by the absence of a normal component (e.g., one gene). It is the study of mutants with respect to the normal phenotype. Genetic interactions can often confound simple interpretations of such "knock-out" studies.
+  - Often this can be inferred by the absence of a gene or its product. It is the study of mutants with respect to the wildtype phenotype. Genetic interactions can often confound simple interpretations of such "knock-out" studies.
 - Molecular biology is the study of molecular underpinnings of the processes of replication, transcription, translation, and cell function.
   - The central dogma of molecular biology where genetic material is transcribed into RNA and then translated into protein.
 - Cell biology is the study of cells, organelles, cell cycle, and cell division
@@ -506,7 +506,7 @@ The molecular basis of sickle-cell disease: a point mutation.
 
 @left
 
-![Schematic normal and clumped hemoglobin tetramers](assets/lect02b-genes_dogma/hemoglobin_assembly.drawn.svg)
+![Schematic wildtype and clumped sickle hemoglobin tetramers](assets/lect02b-genes_dogma/hemoglobin_assembly.drawn.svg)
 
 @right
 
@@ -523,7 +523,7 @@ The molecular basis of sickle-cell disease: a point mutation.
 
 @image
 
-![DNA-to-product analogy: normal](assets/lect02b-genes_dogma/analogy_normal.drawn.svg)
+![DNA-to-product analogy: wildtype](assets/lect02b-genes_dogma/analogy_normal.drawn.svg)
 
 @caption
 

@@ -59,9 +59,9 @@ In a reciprocal translocation, two nonhomologous chromosomes each give a segment
 
 @body
 
-![The normal, heterozygous, and homozygous complements carry zero, two, and four chromosomes with exchanged tips.](assets/lect13c-chromo_alter_4-translocation/translocation-complements.drawn.svg)
+![The wildtype, heterozygous, and homozygous complements carry zero, two, and four chromosomes with exchanged tips.](assets/lect13c-chromo_alter_4-translocation/translocation-complements.drawn.svg)
 
-- (A) Two pairs of non-homologous chromosomes in a diploid organism.
+- (A) Wildtype arrangement: neither chromosome pair carries the translocation.
 - (B) Heterozygous reciprocal translocation, in which two non-homologous chromosomes (the two at the top) have interchanged terminal segments.
 - (C) Homozygous reciprocal translocation.
 
@@ -77,17 +77,17 @@ In a reciprocal translocation, two nonhomologous chromosomes each give a segment
 
 *Chromosomes in the carrier*
 
-![Two rearranged and two normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation-heterozygote.drawn.svg)
+![Two rearranged and two wildtype chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation-heterozygote.drawn.svg)
 
 @top-right
 
 *Balanced gametes*
 
-![Gametes containing either both derivative chromosomes or both normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
+![Gametes containing either both derivative chromosomes or both wildtype chromosomes.](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
 
 @bottom
 
-Each gamete gets both normal chromosomes or both derivatives. Either pair gives the gamete one copy of every segment.
+Each gamete gets both wildtype chromosomes or both derivatives. Either pair gives the gamete one copy of every segment.
 
 === layout: one-panel
 
@@ -192,7 +192,7 @@ The classic t(9;22) is the usual route to BCR::ABL1 in CML. Variant or cryptic r
 
 @top-left
 
-![A normal blood smear with many red blood cells and a few dark purple white blood cells.](assets/lect13c-chromo_alter_4-translocation/normal_blood_smear.webp)
+![A blood smear without CML with many red blood cells and a few dark purple white blood cells.](assets/lect13c-chromo_alter_4-translocation/normal_blood_smear.webp)
 
 @top-right
 
@@ -200,7 +200,7 @@ The classic t(9;22) is the usual route to BCR::ABL1 in CML. Variant or cryptic r
 
 @bottom-left
 
-*Normal blood*
+*Blood smear without CML*
 
 @bottom-right
 
@@ -268,7 +268,7 @@ Both changes start with [`A B` *`C D E`* `F G`]{color=#194F86}.
 
 1. [Cut]{color=#D40000} both chromosomes at the stated breaks, here [`E-F`]{color=#194F86} and [`S-T`]{color=#91262E}. Mark the broken ends and the original telomeres.
 2. [Join]{color=#003FFF} broken ends from different chromosomes. Turn pieces as needed, then join the two remaining ends. Try both possible exchanges.
-3. [Count]{color=#007A00} centromeres if their positions are given. Each product needs one centromere for normal segregation.
+3. [Count]{color=#007A00} centromeres if their positions are given. Each product needs one centromere for proper segregation.
 
 === layout: one-panel
 

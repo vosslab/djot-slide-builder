@@ -5,19 +5,19 @@
 <circle cx="42" cy="40" r="12"/>
 </g>
 <text id="legend-label-1" fill="#243645" font-family="Atkinson Hyperlegible Next" font-size="19" text-anchor="start">
-<tspan x="80" y="46">Normal female</tspan>
+<tspan x="80" y="46">Unaffected female</tspan>
 </text>
 <g id="legend-symbol-2" fill="#FFF8E7" stroke="#243645" stroke-width="2">
 <rect x="30" y="77" width="24" height="24"/>
 </g>
 <text id="legend-label-2" fill="#243645" font-family="Atkinson Hyperlegible Next" font-size="19" text-anchor="start">
-<tspan x="80" y="95">Normal male</tspan>
+<tspan x="80" y="95">Unaffected male</tspan>
 </text>
 <g id="legend-symbol-3" fill="#FFF8E7" stroke="#243645" stroke-width="2">
 <polygon points="42,123 57,138 42,153 27,138"/>
 </g>
 <text id="legend-label-3" fill="#243645" font-family="Atkinson Hyperlegible Next" font-size="19" text-anchor="start">
-<tspan x="80" y="144">Normal, gender unspecified</tspan>
+<tspan x="80" y="144">Unaffected, gender unspecified</tspan>
 </text>
 <g id="legend-symbol-4" fill="#DF2444" stroke="#243645" stroke-width="2">
 <circle cx="42" cy="187" r="12"/>

@@ -36,6 +36,9 @@ The [regeneration instructions](../../../prototype/README.md#chromosome-animatio
 preview each recipe and update the WebPs used by the lecture slides.
 The translocation stages, generic gametes, and chromosome 2 fusion build through
 [meiosis_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/meiosis_figures.py).
+The generic 13D sequence uses the chromosome proportions from slide 4. The longer blue
+chromosome gives up the shorter A-B tip, and the shorter red chromosome gives up the
+longer M-N-O tip. Follow both pieces through pairing, segregation, and the gamete summary.
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |
@@ -64,7 +67,7 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13C / 40-42 | BPQ visual quiz item ffd1_6f73 | Cut at F-G and T-U. Compare choice A's internal cap with choice D's valid G-T join. |
 | 13D / 9-13, 15-16 | Translocation pairing sequence | The sequence introduces the exchanged segments and centers the two sets of replicated chromosomes. The pairing divider is on slide 14. |
 | 13D / 17-18 | Quadrivalent animation | Chromosomes 1 and 3 turn together, then 2 and 4 close the cross. Both formats use the same fixed view and chromosome dimensions. |
-| 13D / 19 | Four-way junction | The original slide 27 remains as a static view of the final pairing. |
+| 13D / 19 | Four-way junction | The static view matches the final pairing pose in the animation. |
 | 13D / 21-25 | Spindle attachments | Trace the centromeres, compare one pattern per slide, then count both alternate routes in the exercise model. |
 | 13D / 27-29 | Spindle pairs to gametes | Use the chromosome pairs at opposite poles to infer the two gamete types from each segregation pattern. The orientations and resulting gametes each have a full slide. |
 | 13D / 33-42 | C63 and C64 with BPQ fly portraits | The lecture figures use hypothetical nerdy (n, X-linked) and prickly (p, chromosome 2) in place of rb and dp. Trace the six gamete types and predict the illustrated offspring. The normal Y belongs to the normal 2 + 3 pair. |

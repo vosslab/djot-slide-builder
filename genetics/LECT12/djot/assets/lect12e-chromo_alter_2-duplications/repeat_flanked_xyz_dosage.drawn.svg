@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title description">
 <title id="title">Repeated DNA can produce a duplication or deletion of genes X, Y, Z</title>
-<desc id="description">A: two normal chromosomes have genes X, Y, Z between red repeat sequences. B: offset repeats mispair and cross over in meiosis. C: reciprocal products have two copies or no copies of the gene region. D: fertilization with normal gametes gives three copies or one copy of each gene. Source Figure 8.19 caption is retained.</desc>
+<desc id="description">A: two wildtype chromosomes have genes X, Y, Z between red repeat sequences. B: offset repeats mispair and cross over in meiosis. C: reciprocal products have two copies or no copies of the gene region. D: fertilization with gametes with one copy gives three copies or one copy of each gene. Source Figure 8.19 caption is retained.</desc>
 <metadata id="provenance">Original editable schematic constructed from instructor asset genetics/LECT11/djot/assets/lect11e-chromo_alter_2-duplications/image_003.png; source meaning and labels retained, geometry recomposed. Unmeasured chromosome lengths. 2026-11-09.</metadata>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#213547" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect width="1200" height="1000" fill="white"/>
@@ -36,10 +36,10 @@
 </g>
 <path d="M365 633 L365 722" fill="none" stroke="#213547" stroke-width="2.8" marker-end="url(#arrow)"/>
 <text x="391" y="655" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >Fertilization with</text>
-<text x="391" y="683" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >normal gametes</text>
+<text x="391" y="683" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >gametes with one copy</text>
 <path d="M967 633 L967 722" fill="none" stroke="#213547" stroke-width="2.8" marker-end="url(#arrow)"/>
 <text x="993" y="655" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >Fertilization with</text>
-<text x="993" y="683" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >normal gametes</text>
+<text x="993" y="683" font-size="22" text-anchor="start" fill="#213547" font-weight="normal" >gametes with one copy</text>
 <g id="D-fertilization-with-normal-gametes">
 <text x="35" y="755" font-size="26" text-anchor="start" fill="#213547" font-weight="bold" >(D)</text>
 <path d="M88 776 L662 776" fill="none" stroke="white" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 776 L662 776" fill="none" stroke="#a9a1bc" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/><rect x="106" y="758.5" width="26" height="35" rx="2" fill="#b92b36"/><rect x="132" y="758.5" width="230" height="35" fill="#728da3"/><text x="247.0" y="784" font-size="23" text-anchor="middle" fill="white" font-weight="normal" >X, Y, Z</text><rect x="362" y="758.5" width="26" height="35" rx="2" fill="#b92b36"/><rect x="388" y="758.5" width="230" height="35" fill="#728da3"/><text x="503.0" y="784" font-size="23" text-anchor="middle" fill="white" font-weight="normal" >X, Y, Z</text><rect x="618" y="758.5" width="26" height="35" rx="2" fill="#b92b36"/><path d="M88 764 L662 764" stroke="white" stroke-opacity=".26" stroke-width="3" fill="none"/>

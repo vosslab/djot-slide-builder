@@ -36,7 +36,7 @@ Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Use the chromosome n
 
 *4;12 Match. A = Alternate · B = Adjacent-1 · C = Adjacent-2*
 
-A pairs both derivatives or both normal chromosomes. B has one centromere of each type per gamete. C has two centromeres of the same type per gamete.
+A pairs both derivatives or both wildtype chromosomes. B has one centromere of each type per gamete. C has two centromeres of the same type per gamete.
 
 === layout: one-panel
 
@@ -45,7 +45,7 @@ A pairs both derivatives or both normal chromosomes. B has one centromere of eac
 @body
 
 - *Adjacent-1* pair 1 + 2 has two copies of the chromosome 12 tip and zero copies of the chromosome 4 tip. Each adjacent product has a duplicated region and a missing region.
-- *Alternate* gives 1 + 4 (both derivatives) or 2 + 3 (both normal). Both products have one copy of each region.
+- *Alternate* gives 1 + 4 (both derivatives) or 2 + 3 (both wildtype chromosomes). Both products have one copy of each region.
 
 === layout: one-panel
 
@@ -55,7 +55,7 @@ A pairs both derivatives or both normal chromosomes. B has one centromere of eac
 
 | Segregation | Sperm type | Share of all sperm |
 | --- | --- | --- |
-| Alternate | Normal 4 and 12 | 50% / 2 = 25% |
+| Alternate | Wildtype 4 and 12 | 50% / 2 = 25% |
 | Alternate | Both derivatives | 50% / 2 = 25% |
 | Adjacent-1 and adjacent-2 | Extra and missing DNA | 50% combined |
 
@@ -152,9 +152,9 @@ This motion is schematic. A model for common human Robertsonian translocations b
 
 @body
 
-A balanced rob(14;21) carrier has a child with someone who has normal chromosomes 14 and 21. Which gametes can the carrier make? Which one can lead to trisomy 21?
+A balanced rob(14;21) carrier has a child with someone who does not carry the 14;21 translocation. Which gametes can the carrier make? Which one can lead to trisomy 21?
 
-1. [List]{color=#D40000} the carrier's normal and fused chromosomes.
+1. [List]{color=#D40000} the carrier's wildtype and fused chromosomes.
 2. [Follow]{color=#003FFF} the fusion to a pole in each spindle orientation. Record what each pole gets.
 3. [Count]{color=#007A00} the copies of each long arm in each gamete.
 4. [Add]{color=#C80085} the long arms from the other parent's gamete to predict the zygote.
@@ -169,57 +169,57 @@ A balanced rob(14;21) carrier has a child with someone who has normal chromosome
 
 | Carrier chromosome | Long arms it carries |
 | --- | --- |
-| Normal chromosome 14 | 14q |
-| Normal chromosome 21 | 21q |
+| Wildtype chromosome 14 | 14q |
+| Wildtype chromosome 21 | 21q |
 | rob(14;21) fusion | 14q and 21q |
 
 === layout: big-image
 
 @image
 
-![The rob(14;21) fusion and normal chromosome 21 attach to one pole. Normal chromosome 14 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_1.drawn.svg)
+![The rob(14;21) fusion and wildtype chromosome 21 attach to one pole. Wildtype chromosome 14 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_1.drawn.svg)
 
 @caption
 
 *Step 2. Adjacent-1 Segregation*
 
-Follow the two-color fusion. It goes to the same pole as normal 21. Normal 14 goes to the other pole.
+Follow the two-color fusion. It goes to the same pole as wildtype 21. Wildtype 14 goes to the other pole.
 
 === layout: big-image
 
 @image
 
-![The rob(14;21) fusion and normal chromosome 14 attach to one pole. Normal chromosome 21 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_2.drawn.svg)
+![The rob(14;21) fusion and wildtype chromosome 14 attach to one pole. Wildtype chromosome 21 attaches to the other.](assets/translocation_chromosomes/robertsonian_metaphase_adjacent_2.drawn.svg)
 
 @caption
 
 *Step 2. Adjacent-2 Segregation*
 
-The fusion goes to the same pole as normal 14. Normal 21 goes to the other pole.
+The fusion goes to the same pole as wildtype 14. Wildtype 21 goes to the other pole.
 
 === layout: big-image
 
 @image
 
-![The rob(14;21) fusion attaches to one pole. Normal chromosomes 14 and 21 both attach to the other.](assets/translocation_chromosomes/robertsonian_metaphase_alternate.drawn.svg)
+![The rob(14;21) fusion attaches to one pole. Wildtype chromosomes 14 and 21 both attach to the other.](assets/translocation_chromosomes/robertsonian_metaphase_alternate.drawn.svg)
 
 @caption
 
 *Step 2. Alternate Segregation*
 
-The fusion goes to one pole. Normal 14 and 21 go to the other. Assume [*50% of meioses*]{color=#007A00} use alternate segregation in this example.
+The fusion goes to one pole. Wildtype 14 and 21 go to the other. Assume [*50% of meioses*]{color=#007A00} use alternate segregation in this example.
 
 === layout: big-image
 
 @image
 
-![Three groups of rob(14;21) gametes. A shows the fusion with normal 14, and normal 21 alone. B shows the fusion alone, and both normal chromosomes together. C shows the fusion with normal 21, and normal 14 alone.](assets/translocation_chromosomes/robertsonian_gametes_matching.drawn.svg)
+![Three groups of rob(14;21) gametes. A shows the fusion with wildtype 14, and wildtype 21 alone. B shows the fusion alone, and both wildtype chromosomes together. C shows the fusion with wildtype 21, and wildtype 14 alone.](assets/translocation_chromosomes/robertsonian_gametes_matching.drawn.svg)
 
 @caption
 
 *Match the Robertsonian Gametes to the Segregation Pattern*
 
-Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Which normal chromosome travels with the two-color fusion, if any?
+Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Which wildtype chromosome travels with the two-color fusion, if any?
 
 === layout: big-image
 
@@ -231,7 +231,7 @@ Match A, B, and C to Adjacent-1, Adjacent-2, and Alternate. Which normal chromos
 
 *Robertsonian Match. A = Adjacent-2 · B = Alternate · C = Adjacent-1*
 
-A pairs the fusion with normal 14. In B, the fusion travels alone. C pairs the fusion with normal 21. Each pictured gamete type occurs twice per meiosis of that pattern.
+A pairs the fusion with wildtype 14. In B, the fusion travels alone. C pairs the fusion with wildtype 21. Each pictured gamete type occurs twice per meiosis of that pattern.
 
 === layout: one-panel
 
@@ -241,12 +241,12 @@ A pairs the fusion with normal 14. In B, the fusion travels alone. C pairs the f
 
 | Segregation | Gamete | 14q | 21q |
 | --- | --- | --- | --- |
-| Adjacent-1 | Fusion + normal 21 | 1 | 2 |
-| Adjacent-1 | Normal 14 alone | 1 | 0 |
-| Adjacent-2 | Fusion + normal 14 | 2 | 1 |
-| Adjacent-2 | Normal 21 alone | 0 | 1 |
+| Adjacent-1 | Fusion + wildtype 21 | 1 | 2 |
+| Adjacent-1 | Wildtype 14 alone | 1 | 0 |
+| Adjacent-2 | Fusion + wildtype 14 | 2 | 1 |
+| Adjacent-2 | Wildtype 21 alone | 0 | 1 |
 | Alternate | Fusion alone | 1 | 1 |
-| Alternate | Normal 14 + normal 21 | 1 | 1 |
+| Alternate | Wildtype 14 + wildtype 21 | 1 | 1 |
 
 Both alternate gametes are balanced. Each has one copy of each long arm.
 
@@ -256,12 +256,12 @@ Both alternate gametes are balanced. Each has one copy of each long arm.
 
 @body
 
-Trace the adjacent-1 gamete that contains the fusion and a normal 21.
+Trace the adjacent-1 gamete that contains the fusion and a wildtype 21.
 
 | Source | Copies of 14q | Copies of 21q |
 | --- | --- | --- |
-| Fusion + normal 21 | 1 | 2 |
-| Other parent's normal gamete | 1 | 1 |
+| Fusion + wildtype 21 | 1 | 2 |
+| Other parent's gamete | 1 | 1 |
 | Zygote | 2 | 3 |
 
 The zygote has three copies of 21q. One is on the fusion and two are on separate chromosomes 21. This is trisomy 21.

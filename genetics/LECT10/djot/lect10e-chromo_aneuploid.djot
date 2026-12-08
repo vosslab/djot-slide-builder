@@ -108,12 +108,12 @@ DNA replication: more chromatids, *same chromosome count*
 @body
 
 {table-style=comparison column-widths="1.5,2,2"}
-| Division | Normal Separation | Nondisjunction |
+| Division | Expected Separation | Nondisjunction |
 | --- | --- | --- |
 | [*Meiosis I*]{color=#24578F} | Homologous chromosomes | Homologs together in one cell |
 | [*Meiosis II*]{color=#935D00} | Sister chromatids | Sisters together in one cell |
 
-[*One chromosome pair*]{color=#24578F}; other chromosomes separating normally
+[*One chromosome pair*]{color=#24578F}; other chromosomes separate as expected
 
 === layout: one-panel
 
@@ -148,8 +148,8 @@ DNA replication: more chromatids, *same chromosome count*
 {table-style=comparison column-widths="1.6,2.6,2.3"}
 | Error | Gametes | What Changed? |
 | --- | --- | --- |
-| [*Meiosis I*]{color=#24578F} | n + 1, n + 1, n - 1, n - 1 | All four abnormal |
-| [*Meiosis II*]{color=#935D00} in one cell | n + 1, n - 1, n, n | Two normal |
+| [*Meiosis I*]{color=#24578F} | n + 1, n + 1, n - 1, n - 1 | Four aneuploid |
+| [*Meiosis II*]{color=#935D00} in one cell | n + 1, n - 1, n, n | Two with n chromosomes |
 
 Count [*all four products*]{color=#24578F} before choosing an answer
 
@@ -173,7 +173,7 @@ Count [*all four products*]{color=#24578F} before choosing an answer
 
 @question
 
-Meiosis I is normal. Nondisjunction of one chromosome occurs in [*one daughter cell*]{color=#24578F} during *meiosis II*. What chromosome counts will the four gametes have?
+Homologs separate in meiosis I. Nondisjunction of one chromosome occurs in [*one daughter cell*]{color=#24578F} during *meiosis II*. What chromosome counts will the four gametes have?
 
 - A) Four diploid gametes (2n).
 - B) Two n + 1 and two n - 1.

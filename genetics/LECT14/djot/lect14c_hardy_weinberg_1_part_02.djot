@@ -19,10 +19,10 @@
 @body
 
 - [*Sex*]{underline=true}		[*Genotype*]{underline=true}	[*Frequency*]{underline=true}		[*Phenotype*]{underline=true}
-- Males	_C_		_p_ = 0.95		Normal vision
+- Males	_C_		_p_ = 0.95		Wildtype color vision
 - 		_c_		_q_ = 0.05		Color blind
-- Females	_CC_		_p^2^_ = 0.90		Normal vision
-- 		_Cc_		2_pq_ = 0.10	Normal vision
+- Females	_CC_		_p^2^_ = 0.90		Wildtype color vision
+- 		_Cc_		2_pq_ = 0.10	Wildtype color vision
 - 		_cc_		_q^2^_ = 0.003		Color blind
 
 === layout: one-panel
@@ -33,10 +33,10 @@
 @body
 
 - [*Sex*]{underline=true}		[*Genotype*]{underline=true}	[*Frequency*]{underline=true}		[*Phenotype*]{underline=true}
-- Males	_C_		_p_ = 0.88		Normal vision
+- Males	_C_		_p_ = 0.88		Wildtype color vision
 - 		_c_		_q_ = 0.12		Color blind
-- Females	_CC_		_p^2^_ = 0.77		Normal vision
-- 		_Cc_		2_pq_ = 0.21	Normal vision
+- Females	_CC_		_p^2^_ = 0.77		Wildtype color vision
+- 		_Cc_		2_pq_ = 0.21	Wildtype color vision
 - 		_cc_		_q^2^_ = 0.02		Color blind
 
 === layout: one-panel

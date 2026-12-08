@@ -234,7 +234,7 @@ color-theme: genetics
 | F (general formulas) | [p^2^ (1-F) + pF]{text-align=center} | [2pq (1-F)]{text-align=center} | [q^2^ (1-F) + qF]{text-align=center} |
 | Calculation | [0.43^2^ (1-0.66) + 0.43&#215;0.66]{text-align=center} | [2&#215;0.43&#215;0.57 (1-0.66)]{text-align=center} | [0.57^2^ (1-0.66) + 0.57&#215;0.66]{text-align=center} |
 | Expected frequency with F=0.66 | [[*0.346*]{color=#990099}]{text-align=center} | [[*0.167*]{color=#990099}]{text-align=center} | [[*0.487*]{color=#990099}]{text-align=center} |
-| Normal H-W | [[*0.43*]{color=#990099}[*^2^*]{color=#990099} [*= 0.185*]{color=#990099}]{text-align=center} | [[*2(0.43)0.57*]{color=#990099} [*= 0.490*]{color=#990099}]{text-align=center} | [[*0.57*]{color=#990099}[*^2^*]{color=#990099} [*= 0.324*]{color=#990099}]{text-align=center} |
+| Expected H-W | [[*0.43*]{color=#990099}[*^2^*]{color=#990099} [*= 0.185*]{color=#990099}]{text-align=center} | [[*2(0.43)0.57*]{color=#990099} [*= 0.490*]{color=#990099}]{text-align=center} | [[*0.57*]{color=#990099}[*^2^*]{color=#990099} [*= 0.324*]{color=#990099}]{text-align=center} |
 
 ![Slide image 9](assets/lect15e-inbreeding/image_008.png)
 
@@ -249,7 +249,7 @@ color-theme: genetics
 | F (general formulas) | [p^2^ (1-F) + pF]{text-align=center} | [2pq (1-F)]{text-align=center} | [q^2^ (1-F) + qF]{text-align=center} |
 | Calculation | [0.43^2^ (1-0.66) + 0.43&#215;0.66]{text-align=center} | [2&#215;0.43&#215;0.57 (1-0.66)]{text-align=center} | [0.57^2^ (1-0.66) + 0.57&#215;0.66]{text-align=center} |
 | Expected frequency with F=0.66 | [[*0.346*]{color=#990099}]{text-align=center} | [[*0.167*]{color=#990099}]{text-align=center background-color=#FFCCCC border="0.75pt solid #333333"} | [[*0.487*]{color=#990099}]{text-align=center} |
-| Normal H-W | [[*0.43*]{color=#990099}[*^2^*]{color=#990099} [*= 0.185*]{color=#990099}]{text-align=center} | [[*2(0.43)0.57*]{color=#990099} [*= 0.490*]{color=#990099}]{text-align=center} | [[*0.57*]{color=#990099}[*^2^*]{color=#990099} [*= 0.324*]{color=#990099}]{text-align=center} |
+| Expected H-W | [[*0.43*]{color=#990099}[*^2^*]{color=#990099} [*= 0.185*]{color=#990099}]{text-align=center} | [[*2(0.43)0.57*]{color=#990099} [*= 0.490*]{color=#990099}]{text-align=center} | [[*0.57*]{color=#990099}[*^2^*]{color=#990099} [*= 0.324*]{color=#990099}]{text-align=center} |
 
 ![Slide image 9](assets/lect15e-inbreeding/image_008.png)
 

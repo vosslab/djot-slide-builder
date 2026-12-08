@@ -34,6 +34,9 @@
 
 ### Fixes and Maintenance
 
+- Keep the centromere collars perpendicular to the chromosome axes as the chromatids turn in Genetics 13D.
+- Carry the unequal chromosome and tip lengths from slide 4 through the 13D reciprocal
+  exchange, quadrivalent animation, spindle diagrams, and gamete summary.
 - Revise the 13D Robertsonian animation to align the centromere regions, form both products,
   and then show the loss of the short-arm product.
 - Regenerate the three Lecture 13 prototype WebPs from their individual animation recipes.

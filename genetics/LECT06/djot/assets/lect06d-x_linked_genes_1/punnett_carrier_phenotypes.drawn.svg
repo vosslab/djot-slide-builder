@@ -16,10 +16,10 @@
       <tspan dy="-13.68" font-size="25.080000000000002">c</tspan>
     </text>
     <text id="male-label" x="150" y="78" font-size="25" font-weight="600">
-      <tspan x="150" dy="0">Normal male</tspan>
+      <tspan x="150" dy="0">Unaffected male</tspan>
     </text>
     <text id="female-label" x="455" y="78" font-size="23" font-weight="600">
-      <tspan x="455" dy="0">Normal female who</tspan>
+      <tspan x="455" dy="0">Unaffected female who</tspan>
       <tspan x="455" dy="25.99">carries recessive gene</tspan>
     </text>
     <text id="meiosis-label" x="305" y="160" font-size="22" font-weight="600">
@@ -138,7 +138,7 @@
     </text>
     <path id="phenotype-brace-1" d="M98 485 Q98 493 107 493 H139 Q150 493 150 501 Q150 493 161 493 H193 Q202 493 202 485" fill="none" stroke="#35434a" stroke-width="1.8" stroke-linecap="round" />
     <text id="outcome-label-1" x="150" y="529" font-size="22" font-weight="500">
-      <tspan x="150" dy="0">Normal female</tspan>
+      <tspan x="150" dy="0">Unaffected female</tspan>
     </text>
     <text id="outcome-genotype-2" x="435" y="479" font-size="34" font-style="italic" font-weight="500">
       <tspan dy="0">X</tspan>
@@ -148,7 +148,7 @@
     </text>
     <path id="phenotype-brace-2" d="M383 485 Q383 493 392 493 H424 Q435 493 435 501 Q435 493 446 493 H478 Q487 493 487 485" fill="none" stroke="#35434a" stroke-width="1.8" stroke-linecap="round" />
     <text id="outcome-label-2" x="435" y="529" font-size="22" font-weight="500">
-      <tspan x="435" dy="0">Normal female (carrier)</tspan>
+      <tspan x="435" dy="0">Unaffected female (carrier)</tspan>
     </text>
     <text id="outcome-genotype-3" x="720" y="479" font-size="34" font-style="italic" font-weight="500">
       <tspan dy="0">X</tspan>
@@ -157,7 +157,7 @@
     </text>
     <path id="phenotype-brace-3" d="M668 485 Q668 493 677 493 H709 Q720 493 720 501 Q720 493 731 493 H763 Q772 493 772 485" fill="none" stroke="#35434a" stroke-width="1.8" stroke-linecap="round" />
     <text id="outcome-label-3" x="720" y="529" font-size="22" font-weight="500">
-      <tspan x="720" dy="0">Normal male</tspan>
+      <tspan x="720" dy="0">Unaffected male</tspan>
     </text>
     <text id="outcome-genotype-4" x="1005" y="479" font-size="34" font-style="italic" font-weight="500">
       <tspan dy="0">X</tspan>

@@ -43,8 +43,8 @@
 
 => cascade appear
 - Humans
-- [XX = normal fertile female]{color=red}
-- [XY = normal fertile male]{color=blue}
+- [XX = fertile female]{color=red}
+- [XY = fertile male]{color=blue}
 - [XXY = male with female features]{color=blue}
 - [X0 = sterile female]{color=red}
 
@@ -52,10 +52,10 @@
 
 => cascade appear
 - Drosophila
-- [XX = normal fertile female]{color=red}
-- [XY = normal fertile male]{color=blue}
-- [XXY = normal fertile female]{color=red}
-- [X0 = normal sterile male]{color=blue}
+- [XX = fertile female]{color=red}
+- [XY = fertile male]{color=blue}
+- [XXY = fertile female]{color=red}
+- [X0 = sterile male]{color=blue}
 - So Y does not factor into maleness.
 
 === layout: one-panel
@@ -84,10 +84,10 @@
 - A = autosomes
 - XXAA ratio of 1
   - Diploid with 2 X
-  - normal female
+  - female
 - XAA ratio of &#189;
   - Diploid with 1 X and 1 Y
-  - normal male
+  - male
 - XXAAA ratio of 2/3
   - Triploid with 2 X
   - intersex
@@ -204,7 +204,7 @@ Once a particular X chromosome is inactivated, it remains the inactive X in all 
 
 @body
 
-- Males have only one X chromosome, a normal male has either the orange or the black allele.
+- A male cat with one X chromosome has either the orange or the black allele.
 - A female can be heterozygous for orange and black will be &#8220;calico&#8221;
   - a mosaic of orange and black patches mixed with patches of white.
 
