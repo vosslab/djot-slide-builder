@@ -20,11 +20,8 @@ color-theme: genetics
 - Icebreaker and Announcements
 - [*Chapter 9: Chromosome Abnormalities, Continued*]{color=#24578F}
   - Inversions
-  - Translocations and Meiosis
-- [*Chapter 10: Evolution and Population Genetics*]{color=#24578F}
-  - Allele Frequencies
-  - Hardy-Weinberg
-  - Inbreeding
+  - Translocations
+  - Meiosis with Translocated Chromosomes
 - Closing Remarks
 
 === include: repo:shared/today_is/december_08.djot
@@ -47,15 +44,15 @@ My Baker's Edge Original All Edges Brownie Pan
 
 @image
 
-![Four Day Forecast](repo:shared/assets/weather_story/20261207a.webp)
+![Weather Outlook](repo:shared/assets/weather_story/20261208a.webp)
 
 @caption
 
-Seasonable conditions will continue through the week with highs in the 40s and overnight lows in the 20s to lower 30s&#46; A few sprinkles or snowflakes cannot be ruled out on Thursday&#46; Otherwise&#44; this week will be dry&#46;
+Seasonably mild conditions are expected to prevail through the week with highs in the 40s and overnight lows in the 20s to lower 30s&#46; Thursday has a chance for a few sprinkles or snowflakes&#44; but otherwise dry conditions are expected&#46;
 
 @citation
 
-NWS Chicago, retrieved Dec 07, 2026: https://www.weather.gov/lot/weatherstory
+NWS Chicago, retrieved Dec 08, 2026: https://www.weather.gov/lot/weatherstory
 
 === layout: prompt
 
@@ -67,7 +64,9 @@ What is the first thing you plan to do after finals are over?
 
 @examples
 
-State your name, major, and post-grad plans.
+- I'll sleep in.
+- I'm getting dinner with friends.
+- I'm finally starting that game.
 
 === layout: one-panel
 
@@ -78,7 +77,8 @@ State your name, major, and post-grad plans.
 - [*Final exam*]{color=#D40000}
   - Cumulative, in person during class
 - *Homework*
-  - Assignment 13 due
+  - Assignments 1&ndash;13 will all be open.
+  - All 13 assignments are due December 15.
 
 @citation
 

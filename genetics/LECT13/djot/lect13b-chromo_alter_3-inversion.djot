@@ -51,7 +51,7 @@ color-theme: genetics
 
 ![The sequence ABCDEFGH becomes ADCBEFGH. The centromere stays between E and F.](assets/lect13b-chromo_alter_3-inversion/inversion_overview.drawn.svg)
 
-- An inversion reverses a segment within a chromosome.
+- An inversion reverses a segment within a chromosome. The lighter fill marks the reversed segment.
 
 === layout: two-panels
 
@@ -59,7 +59,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 2](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.drawn.svg)
+![Ectopic recombination between inverted repeats reverses the intervening DNA. The pale segment reads Z through A.](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.drawn.svg)
 
 @right
 
@@ -77,7 +77,7 @@ color-theme: genetics
 
 ![Standard ABCDE and inverted ADCBE homologs form a loop to pair matching loci.](assets/inversion_chromosomes/synapsis.drawn.svg)
 
-- During prophase I, a loop lets matching loci pair across the reversed B-D interval.
+- During prophase I, a loop aligns matching loci across B-D in *ABCDE* and *ADCBE*.
 
 === layout: two-over-one-panels
 
@@ -125,13 +125,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Paracentric Inversion in Homologs*
+# *When Does an Inversion Loop Form?*
 
 @body
 
-![The first pair has one standard and one inverted homolog. In the second pair, both homologs share the inverted gene order.](assets/lect13b-chromo_alter_3-inversion/paracentric_inversion_homozygote.drawn.svg)
+![One chromatid shows the standard order ABCDEFG, and one shows the inverted order ABEDCFG. The centromere lies just after B in both.](assets/lect13b-chromo_alter_3-inversion/paracentric_inversion_homozygote.drawn.svg)
 
-Two inverted homologs have the same gene order and can pair without forming an inversion loop.
+- *Heterozygote.* One standard and one inverted homolog form a loop as matching loci pair.
+- *Homozygote for the inversion.* Both homologs have the same gene order, so their loci line up directly.
 
 === layout: one-panel
 
@@ -269,26 +270,47 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === layout: one-panel
 
+# Steps to Solve an Inversion Testcross
+
+@body
+
+1. [Compare]{color=#D40000} the offspring's alleles with the two parental chromatids.
+2. [Place]{color=#003FFF} a crossover wherever the inherited alleles switch from one chromatid to the other.
+3. [Write]{color=#007A00} the actual gene order of each recombinant.
+
+=== layout: one-panel
+
+# Step 1. Compare the Offspring's Alleles
 
 @body
 
 ![The standard and inverted homologs retain the same color at each matching locus.](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
 
-- [How can we get the genotype\: A B c D E?]{color=red}
+- In _A B c D E_, the uppercase alleles come from the inverted homolog. Only _c_ comes from the standard homolog.
 
 === layout: one-panel
 
+# Step 2. Place the Crossovers
 
 @body
 
 ![The shared locus colors trace the B-D interval between the standard and inverted homologs.](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
 
-- [How can we get the genotype\: A B c D E?]{color=red}
+- One crossover on each side of C switches to the other chromatid and back again.
+- The same two chromatids cross over in the B-C and C-D intervals, exchanging only _C_ and _c_.
 
-- Double crossover in the B-C and C-D regions
-- produces\:
-- a b C d e and A D c B E
-- genotyping would hide the inverted gene order.
+=== layout: one-panel
+
+# Step 3. Write the Actual Gene Orders
+
+@body
+
+| Starting order | After exchanging C/c |
+| --- | --- |
+| _a b c d e_ | _a b C d e_ |
+| _A D C B E_ | _A D c B E_ |
+
+The offspring inherited _A D c B E_. The genotype lists the alleles as _A B c D E_, in standard locus order.
 
 === layout: one-panel
 
@@ -298,9 +320,21 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 ![Four Drosophila strains have different band orders for the same region of chromosome 2.](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
 
+Sequence (c) is ancestral. Use one inversion at a time to connect all four sequences.
+
 === layout: one-panel
 
-# *Find the First Inversion*
+# Steps to Solve Inversion Ancestry
+
+@body
+
+1. [Start]{color=#D40000} with the ancestor. Read the band orders from the same end.
+2. [Reverse]{color=#003FFF} one continuous block. Find a sequence with that order and the same bands outside the block.
+3. [Repeat]{color=#007A00} from the matching sequence until all the orders are connected.
+
+=== layout: one-panel
+
+# Step 1. Start with Sequence (c)
 
 @body
 
@@ -310,7 +344,7 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === layout: one-panel
 
-# *First Inversion: From (c) to (d)*
+# Step 2. Reverse One Block in (c)
 
 @body
 
@@ -323,7 +357,7 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === layout: one-panel
 
-# *What Follows Sequence (d)?*
+# Step 3. Repeat from Sequence (d)
 
 @body
 
@@ -337,7 +371,7 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === layout: one-panel
 
-# *Second Inversion: From (d) to (a)*
+# Step 3. Reverse One Block in (d)
 
 @body
 
@@ -350,7 +384,7 @@ The *pericentric* inversion spans the centromere. The *paracentric* inversion st
 
 === layout: one-panel
 
-# *Third Inversion: From (a) to (b)*
+# Step 3. Reverse One Block in (a)
 
 @body
 

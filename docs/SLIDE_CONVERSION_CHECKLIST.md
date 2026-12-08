@@ -165,7 +165,8 @@ section hierarchy, seasonal groups, and signup/profile deadlines.
   Use derived assets or cropped views so the original remains recoverable. Compare against
   the source to preserve labels, arrows, scale bars, legends, and meaningful spacing; update
   overlapping label coordinates when cropping labeled images. Image splitting is authorized;
-  splitting slides still requires human approval.
+  splitting slides still requires human approval. For photo handling and raster editing tools,
+  see [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md).
 - [ ] Run the [image-area audit](USAGE.md#audit-image-shrinkage) for matching source/conversion
   slides. Inspect flagged shrinkage and record the chosen repair or retained review reason;
   after slide insertions, use the source map rather than assuming page numbers still align.

@@ -16,48 +16,71 @@ page placements. Historical entries below describe the November 9 conversion.
   products. Locus cards match between homologs, and the recombinant centromeres determine
   their spindle attachments. The ancestry exercise retains the source band orders. The
   sparrow cross uses the same long-arm drawings as the chromosome 2 inversion comparison.
-  Pages 13 and 19 use the shared locus cards and centromere belts for their gene-order
-  comparisons. Page 13 uses one belt across each sister pair and shows all four chromosomes
-  at the same scale.
-- 13C uses a common scale for each exchange. The worksheet keeps all four telomeres at the
-  ends of the two products. Moving the second centromere from P-Q to T-U switches which
-  product pair has one centromere on each chromosome. The semisterility slide groups identical
-  balanced gametes and stacks the chromosome diagrams beside the ear-of-corn example.
+  Pages 13 and 19 use the shared locus cards and centromeres for their gene-order comparisons.
+  Page 13 shows one chromatid per gene order and explains pairing in the heterozygote and
+  homozygote below the figure.
+  Inverted segments use a lighter shade through pairing, end-for-end views, and recombinant
+  products. Page 8 uses the broad pairing pose from page 9 with five matched loci and long flanks.
+- 13C shows four cut pieces at the same scale as the joined products. Using E as the fixed
+  break makes the two possible exchanges visible. Pair 2 shows the pieces before and after
+  turning. The centromere cases place each collar on a cut piece before following it into
+  the products. The semisterility slide groups identical balanced gametes and stacks the
+  chromosome diagrams beside the ear-of-corn example.
 - 13D extends each end of the pairing-stage chromatids by 70 drawing units. The straight
   centerlines measure 410 units, up from 338 in the first refresh. The centromeres and exchange
   points stay in place through the pairing and segregation figures. Page 27 gives the finished
   four-way junction the main slide area. The Drosophila and human 4;12 examples carry the same
   chromosome identifiers through pairing and segregation. The chromosome 2 fusion sequence
   uses the shared banded drawing and marks the inactive centromere with a dashed collar.
-- Strict native Djot lint and both repositories' base test suites passed. The current PDF exports
-  have 56, 31, and 62 pages. All 19 pairing-stage SVGs were checked for canvas clearance, and the
-  changed chromosome figures were inspected in the PDF exports.
+- 13C and 13D use white zigzags outlined in black at cuts and translocation junctions. The
+  marks follow exchanged tips through pairing, segregation, and the gamete diagrams.
+- 13D page 7 gives the four chromosomes the full content width. The straight pairing stages
+  use closer rows and a shared viewport. The 13C worksheet keeps one chromosome scale with
+  less space between its rows, and 13D pages 48-49 use more of the slide width for the gametes.
+- The generic 13D quadrivalent lines up four parallel chromatids along each arm. Short turns
+  at the center connect each sister pair to the next arm of the cross.
+- Strict native Djot lint and both repositories' base test suites passed for the figure refresh.
+  All 19 pairing-stage SVGs were checked for canvas clearance, and the changed figures were
+  inspected in the PDF exports.
 
 ## December 8 BPQ walkthroughs
 
 - [BPQ practice](https://biologyproblems.org/genetics/topic09/#chapter-section-inversions) uses
   an end-for-end view of the lower chromatid to align the inverted loci. The 13B examples use
   E-H as the inverted segment and F-G as the crossover site in both cases.
-- Pages 21-24 work through the paracentric case with the centromere between B and C. Pages 25-28
+- Pages 22-25 work through the paracentric case with the centromere between B and C. Pages 26-29
   repeat the method with the centromere between E and F in the pericentric case. The drawn
   parental and product orders, including centromere positions, match the question generator.
+
+## December 8 solution steps
+
+- Numbered checklists follow the format of Genetics 07D. In 13B, they introduce the BPQ crossover
+  examples, the testcross, and the inversion ancestry exercise. [Chi-square deck](../../LECT07/djot/lect07d-chi_square.djot)
+- In 13C, the main worksheet follows cut, join, and count. Pages 27-29 use BPQ visual item
+  `ffd1_6f73` from the `2a2708f7` website snapshot. They locate the breaks and compare choices
+  A and D, which use the same fragments in different orientations.
+- In 13D, the fly and human 4;12 examples use the same four steps, ending with an explicit
+  denominator for each proportion. The Robertsonian example counts 14q and 21q in all six
+  gamete types and adds the other parent's copies to show why the zygote has three 21q copies.
 
 ## December 8 announcements
 
 - The [published schedule](https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/)
   lists Chapter 10 population genetics, Quiz 5, and homework 11 and 12 for December 8. The
-  December 8 agenda starts the content with the Chapter 9 continuation and also lists population
-  genetics. The Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The December 15
-  lookahead gives the in-class cumulative final and homework 13.
+  December 8 classroom agenda covers the Chapter 9 continuation in 13B, 13C, and 13D. The
+  Chapter 10 teaching decks are in [LECT14/djot](../../LECT14/djot). The December 15 lookahead
+  gives the in-class cumulative final and states that homework assignments 1 through 13 will
+  all be open and due December 15.
 - The deck uses the shared in-class quiz format and assessment policies. The brownie poll opens
   the class discussion. The icebreaker asks what students plan to do first after finals are over.
 - Course evaluations are visible through the December 13 close. The Genetics evergreen slide
   gives the one-question-per-evaluation rule. On December 7 the instructor reported 55%,
   corresponding to 6 of 11 responses and 94 questions. Full participation gives 89 questions.
   Spring registration and Natural Science Club are hidden.
-- National Brownie Day opens with an edge-or-center poll and an overhead photo of the Baker's Edge
-  pan on the next slide. The December 7 NWS Chicago Four Day Forecast follows the reveal. StVC #41
-  was the latest regular episode in the YouTube playlist feed and uses the existing shared slide.
+- National Brownie Day pairs a generated edge brownie with Renee Comet's center brownie photo.
+  The cropped overhead photo of the Baker's Edge pan follows the poll. The December 8 NWS Chicago
+  Four Day Forecast follows the reveal. StVC #41 was the latest regular episode in the YouTube
+  playlist feed and uses the existing shared slide.
 - Strict native lint passed for all four LECT13 masters. The announcements export has 56 authored
   slides and 44 visible PDF pages. Both Brownie Day slides were checked in the PDF. The build
   reported the existing contact and quiz font-size advisories plus two on hidden registration slides.
@@ -82,12 +105,13 @@ Editable sources are in this directory. Generated artifacts use the same stem un
 | Deck | Authored ODP | Hidden | PDF pages | Replacements |
 | --- | --- | --- | --- | --- |
 | lect13a-2026_genetics_announcements | 56 | 12 | 44 | 0 |
-| lect13b-chromo_alter_3-inversion | 56 | 0 | 56 | 11 |
+| lect13b-chromo_alter_3-inversion | 60 | 0 | 60 | 11 |
 | lect13c-chromo_alter_4-translocation | 31 | 0 | 31 | 14 |
-| lect13d-meiosis_translocation | 62 | 0 | 62 | 45 |
+| lect13d-meiosis_translocation | 66 | 0 | 66 | 45 |
 
-Total: 205 authored, 12 hidden, 193 PDF pages.
-Content decks preserve 132 original slides. They add 9 opening/closing slides and 8 worked-example slides.
+Total: 213 authored, 12 hidden, 201 PDF pages.
+The November conversion mapped 132 original content slides. The current decks also include the
+December 8 walkthroughs.
 Sibling Djot includes keep long source files below the repository size limit without splitting slides.
 Original THE END slides and following appendices retain their order; repeated closing bookends
 close appendices where necessary. Existing definition slides serve the introduced vocabulary.

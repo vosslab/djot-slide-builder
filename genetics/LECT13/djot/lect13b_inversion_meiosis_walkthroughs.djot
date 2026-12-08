@@ -1,5 +1,18 @@
 === layout: one-panel
 
+# Steps to Solve an Inversion Crossover
+
+@body
+
+Predict the two recombinant chromatids made by one crossover inside the inversion.
+
+1. [Compare]{color=#D40000} the gene orders. Find the inversion and see whether it includes the centromere.
+2. [Align]{color=#003FFF} matching loci in the inverted region and mark the crossover site.
+3. [Trace]{color=#007A00} both joins. At the crossover, follow each piece onto the other chromatid.
+4. [Check]{color=#C80085} each product for centromeres and for duplicated or missing genes.
+
+=== layout: one-panel
+
 # Paracentric 1. Compare the Gene Orders
 
 @body

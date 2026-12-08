@@ -61,6 +61,8 @@ Content-deck bookends and their teaching purpose are specified in
 [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md#give-each-deck-a-structure).
 Weekly announcements follow [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE.md).
 
+For raster sourcing, editing, and review, see [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md).
+
 ### Slide development notes
 
 Use `@speaker-notes` in Djot for oral explanations, questions, transitions, and delivery cues.

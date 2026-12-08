@@ -56,7 +56,8 @@ slides supply the explanation. Genetics Lecture 04H slide 5 and Lecture 06D slid
 Use `prompt` for an icebreaker supported by concrete examples or suggestions. The required
 `@prompt` slot holds one nonempty paragraph; the required `@examples` slot accepts nonempty
 editable paragraphs and lists. An optional H1 supplies the slide title. Both regions are visible
-by default. Put brief participation instructions before the example list.
+by default. Use sample answers to help students get started. Reserve name, major, and post-grad
+introductions for the first third of the semester.
 
 The layout puts the large, bold Red Dark (`#D40000`) prompt in a white rounded card with a
 course-color outline. A separate rounded card below it holds dark gray supporting text
@@ -74,8 +75,6 @@ Is a hot dog a sandwich?\
 Is ice cream a soup?
 
 @examples
-
-State your name, major, and post-grad plans.
 
 - Pick one and defend your rule: ingredients, shape, temperature, or how it is eaten.
 - Examples: "A sandwich needs two slices." "Ice cream becomes soup when it melts!"

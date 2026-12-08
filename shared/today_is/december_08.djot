@@ -1,19 +1,25 @@
-=== layout: two-panels
+=== layout: image-comparison
 
-# Today is National Brownie Day
+# Which Brownie Would You Grab First?
 
-@left
+@top-left
 
-## Which brownie would you grab first?
+![A brownie with a smooth baked crust along its right side](repo:shared/assets/today_is/brownie_edge.webp)
 
-- The chewy edge
-- The fudgy center
+@top-right
 
-@right
+![A center brownie with two cut sides showing the chocolate crumb](repo:shared/assets/today_is/chocolate_brownie.webp)
 
-![A square chocolate brownie](repo:shared/assets/today_is/chocolate_brownie.webp)
+@bottom-left
+
+*The chewy edge*
+
+@bottom-right
+
+*The fudgy center*
 
 @citation
 
 [National Brownie Day](https://nationaldaycalendar.com/celebrations/national-brownie-day-december-8).
-[Photo by Renee Comet, National Cancer Institute](https://commons.wikimedia.org/wiki/File:Brownie_%281%29.jpg).
+[Center photo by Renee Comet, National Cancer Institute](https://commons.wikimedia.org/wiki/File:Brownie_%281%29.jpg).
+Edge image generated for this poll.

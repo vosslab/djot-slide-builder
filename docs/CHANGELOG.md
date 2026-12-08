@@ -1,3 +1,30 @@
+## 2026-12-08
+
+### Additions and New Features
+
+- Add numbered solution checklists and matching worked steps for the Genetics 13B inversion
+  problems, 13C reciprocal exchanges, and 13D reciprocal and Robertsonian segregation problems.
+- Replace the 13C text-only quiz questions with the BPQ chromosome-diagram version. Show the
+  four cut pieces and compare the misplaced telomere with the valid join made from the same pieces.
+
+### Behavior or Interface Changes
+
+- Limit the December 8 Genetics 13A agenda to the Chapter 9 content in 13B, 13C, and 13D.
+
+### Fixes and Maintenance
+
+- Show separate edge and center brownies in the National Brownie Day poll. Trim the images and
+  remove the backgrounds from the center brownie and pan photos.
+- Give the December 8 Genetics icebreaker sample responses about life after finals.
+- Refresh the Genetics 13A weather slide with the December 8 NWS Chicago Weather Story.
+- Clarify in Genetics 13A that homework assignments 1 through 13 will all be open and due December 15.
+
+### Developer Tests and Notes
+
+- Document raster photo reuse, source preservation, resolution, and local image editing commands.
+  Explain how trimming wasted white space makes slide images easier to see.
+  [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md)
+
 ## 2026-12-07
 
 ### Additions and New Features
@@ -15,6 +42,18 @@
   numbering through the Drosophila and human 4;12 pairing and gamete exercises.
 - Redraw the 13B inversion comparisons with shared locus cards and centromere belts, enlarge
   the 13C semisterility diagrams, and extend the 13D pairing and segregation chromosome arms.
+- Shade inverted spans more lightly throughout Genetics 13B and give the five-locus pairing
+  example a broad loop with longer flanking arms.
+- Show each gene order once on Genetics 13B's paracentric pairing comparison and state when
+  an inversion loop forms.
+- Walk through the Genetics 13C translocation problem with separate cut pieces, a visible
+  turn before the second exchange, and centromeres marked before assembly.
+- Mark chromosome breaks and translocation junctions in Genetics 13C and 13D with the BPQ
+  white zigzag and black outline, including the intermediate cuts and gamete products.
+- Give the chromosome diagrams more slide width in Genetics 13C and 13D with longer
+  complements, closer worksheet and pairing rows, and tighter figure viewports.
+- Draw the Genetics 13D quadrivalent with parallel homologous arms and short turns at the
+  center in the pairing stages and segregation comparisons.
 
 ## 2026-12-05
 

@@ -41,7 +41,7 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![Slide image 2](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-complements.drawn.svg)
+![The normal, heterozygous, and homozygous complements carry zero, two, and four chromosomes with exchanged tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-complements.drawn.svg)
 
 - (A) Two pairs of non-homologous chromosomes in a diploid organism.
 - (B) Heterozygous reciprocal translocation, in which two non-homologous chromosomes (the two at the top) have interchanged terminal segments.
@@ -59,7 +59,7 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @right
 
-![Slide image 3](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
+![The top two blue and red chromosomes carry exchanged tips. The two below are normal.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
 
 - Is this section, we want to look at the strange meiosis patterns of two non-homologous chromosomes
 
@@ -69,9 +69,9 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![Slide image 3](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
+![The top two blue and red chromosomes carry exchanged tips. The two below are normal.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation-heterozygote.drawn.svg)
 
-- Is this section, we want to look at the strange meiosis patterns of two non-homologous chromosomes
+Follow the two translocated chromosomes through meiosis.
 
 === layout: section
 
@@ -83,11 +83,9 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![Pairing stage 7](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-07.drawn.svg)
+![Two blue homologs above two red homologs.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-07.drawn.svg)
 
-- original blue homologous chromosomes
-
-- original red homologous chromosomes
+Each color identifies a homologous pair.
 
 === layout: one-panel
 
@@ -103,7 +101,7 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @body
 
-![Pairing stage 9](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-09.drawn.svg)
+![White zigzags mark the two breaks where the blue and red chromosomes will exchange tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-09.drawn.svg)
 
 === layout: one-panel
 
@@ -231,13 +229,13 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 @image
 
-![Four replicated chromosomes pair at the regions they share, with one centromere belt on each sister pair.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-25.drawn.svg)
+![Four replicated chromosomes form a cross. Four parallel chromatids line up along each arm, and white zigzags mark the exchanged tips.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-25.drawn.svg)
 
 @caption
 
 *The Four-Way Junction*
 
-The spindle can pull the four chromosomes toward opposite poles in three different arrangements.
+Homologous regions line up along each arm. The spindle can orient the four chromosomes in three ways.
 
 === layout: section
 
@@ -286,7 +284,7 @@ The spindle at right shows alternate segregation.
 
 @body
 
-![The three orientations pair 1 with 2, 3, or 4, respectively.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
+![The three orientations send chromosome 1 to the same pole as 2, 3, or 4, respectively.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
 
 - In alternate segregation, one pole receives 1 + 4 and the other receives 2 + 3.
 
@@ -300,7 +298,7 @@ The spindle at right shows alternate segregation.
 
 @left
 
-![Four paired chromosomes numbered 1 to 4. The blue and red regions align at the junction.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-flat.drawn.svg)
+![Four chromosomes numbered 1 to 4 form a cross. Like-colored homologous regions line up along each arm.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-flat.drawn.svg)
 
 @right
 
@@ -361,15 +359,26 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 - Ruby eyes (_rb_) and dumpy wings (_dp_) are recessive. _rb_ is X-linked and _dp_ is on chromosome 2.
 - Cross this balanced X;2 carrier with a ruby, dumpy female. Assume no crossing over in the male.
-- Predict the offspring phenotypes and proportions.
+- Assume 50% alternate segregation. Predict the phenotypes and proportions among surviving offspring.
 
 @right
 
 ![The four paternal chromosomes include der(X), der(2), normal 2, and normal Y. Locus cards mark their ruby and dumpy alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
 
+=== layout: one-panel
+
+# Steps to Predict Translocation Gametes
+
+@body
+
+1. [Label]{color=#D40000} the two normal and two derivative chromosomes.
+2. [List]{color=#003FFF} the pairs that go to opposite poles in each segregation pattern. Each pole gives one gamete type.
+3. [Check]{color=#007A00} each pair for a full set of chromosome material. Look for duplicated and missing segments.
+4. [Use]{color=#C80085} the given segregation frequencies. If there is a cross, combine the gametes to predict the offspring.
+
 === layout: two-panels
 
-# *Pairing the Numbered Drosophila Chromosomes*
+# Step 1. Label the Fly Chromosomes
 
 @left
 
@@ -383,7 +392,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 === layout: two-panels
 
-# *Predict the Drosophila Gametes*
+# Step 2. Predict the Pairs at Each Pole
 
 @left
 
@@ -391,12 +400,12 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 @right
 
-- What chromosome pairs can a sperm receive after each of the three segregation patterns?
-- Which pairs contain a full set of chromosome material?
+- Start with adjacent-1. If 1 and 2 go to one pole, 3 and 4 go to the other.
+- What pairs form in adjacent-2 and alternate segregation?
 
 === layout: one-panel
 
-# *Six possible gametes in Drosophila*
+# Step 2. List the Six Sperm Types
 
 @body
 
@@ -406,17 +415,18 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 === layout: one-panel
 
-# *Adjacent gametes are unbalanced*
+# Step 3. Check the Adjacent Gametes
 
 @body
 
 ![Adjacent-1 gives 1 + 2 or 3 + 4. Adjacent-2 gives 1 + 3 or 2 + 4.](assets/translocation_chromosomes/drosophila_adjacent_gametes.drawn.svg)
 
-- Each product has extra material from one region and is missing material from another.
+- Pair 1 + 2 has two copies of the chromosome 2 tip and zero copies of the X tip.
+- Each adjacent pair has a duplicated segment and a missing segment.
 
 === layout: two-panels
 
-# *Alternate gametes are balanced*
+# Step 3. Check the Alternate Gametes
 
 @left
 
@@ -429,16 +439,20 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 === layout: one-panel
 
-# *Drosophila offspring from alternate segregation*
+# Step 4. Predict the Drosophila Offspring
 
 @body
 
 ![Normal Y chromosome with its centromere marked Y.](assets/translocation_chromosomes/normal_y_chromosome.drawn.svg)
 
+Every egg carries _rb_ on the X and _dp_ on chromosome 2. Each alternate meiosis makes two sperm of each balanced type.
+
 | Sperm pair | Paternal alleles | Surviving offspring |
 | --- | --- | --- |
 | 2 + 3 (normal 2 and Y) | dp | 50% ruby, dumpy males |
 | 1 + 4 (derivative X and 2) | rb+, dp+ | 50% wild-type females |
+
+Each balanced type accounts for 25% of all sperm and produces 50% of the surviving offspring.
 
 === layout: two-panels
 
@@ -447,7 +461,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 @left
 
 - A man with a balanced reciprocal translocation between chromosomes 4 and 12 has no symptoms.
-- Suppose all meiotic products can become viable sperm, even when they have extra or missing DNA.
+- Assume 50% alternate segregation and that all meiotic products can become sperm.
 - What kinds of sperm would you predict?
 
 @right
@@ -459,7 +473,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 === layout: two-panels
 
-# *Pairing in the 4;12 Translocation*
+# Step 1. Label the Four 4;12 Chromosomes
 
 @left
 
@@ -473,7 +487,7 @@ Each meiosis produces two gametes of each type. Assume 50% of meioses use altern
 
 === layout: two-panels
 
-# *Predict the 4;12 Gametes*
+# Step 2. Predict the 4;12 Gametes
 
 @left
 

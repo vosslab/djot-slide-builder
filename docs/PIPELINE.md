@@ -239,6 +239,12 @@ run direct headless `soffice` conversions one ODP at a time in source order. Eac
 The converter waits two seconds between files. Only after the complete staged result set succeeds
 does publication replace final PDFs.
 
+## Prepare raster images
+
+Prepare raster assets before building. Use `mogrify -trim` for empty borders and the local
+`rmimgbg1.sh` or `rmimgbg2.sh` scripts for optional background removal. Builds use the saved asset.
+See [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md) for commands and review.
+
 ## Verification lanes
 
 | Lane | Establishes |

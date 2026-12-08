@@ -1,6 +1,6 @@
 === layout: one-panel
 
-# Possible Gametes
+# Step 2. Write the Pairs at Opposite Poles
 
 @body
 
@@ -8,7 +8,7 @@
 
 === layout: one-panel
 
-# Possible Gametes
+# Step 2. Draw Each 4;12 Gamete Pair
 
 @body
 
@@ -16,7 +16,7 @@
 
 === layout: one-panel
 
-# *Gametes from a 4;12 translocation*
+# Step 2. List the Six 4;12 Gamete Types
 
 @body
 
@@ -24,22 +24,26 @@
 
 === layout: one-panel
 
-# *Adjacent and Alternate Gametes*
+# Step 3. Check the 4;12 Gametes
 
 @body
 
-- *Adjacent-1* gives 1 + 2 or 3 + 4. *Adjacent-2* gives 1 + 3 or 2 + 4.
-- Each adjacent product has a duplicated region and a missing region.
+- *Adjacent-1* pair 1 + 2 has two copies of the chromosome 12 tip and zero copies of the chromosome 4 tip. Each adjacent product has a duplicated region and a missing region.
 - *Alternate* gives 1 + 4 (both derivatives) or 2 + 3 (both normal). Both products have one copy of each region.
 
 === layout: one-panel
 
-# *Answer to the 4;12 Sperm Question*
+# Step 4. Calculate Sperm Proportions
 
 @body
 
-- *B.* With the assumed segregation frequencies, 25% of sperm are normal, 25% carry both derivatives, and 50% are unbalanced.
-- A balanced sperm carrying both derivatives has one copy of every region of chromosomes 4 and 12.
+| Segregation | Sperm type | Share of all sperm |
+| --- | --- | --- |
+| Alternate | Normal 4 and 12 | 50% / 2 = 25% |
+| Alternate | Both derivatives | 50% / 2 = 25% |
+| Adjacent-1 and adjacent-2 | Extra and missing DNA | 50% combined |
+
+*Answer B.* Alternate divides its products equally between the two balanced types. The adjacent patterns account for all the unbalanced sperm in this example.
 
 === layout: section
 
@@ -92,33 +96,84 @@
 
 === layout: one-panel
 
-# *Three spindle orientations for rob(14;21)*
+# Steps to Solve a Robertsonian Problem
+
+@body
+
+A balanced rob(14;21) carrier has a child with someone who has normal chromosomes 14 and 21. Which gametes can the carrier make? Which one can lead to trisomy 21?
+
+1. [List]{color=#D40000} the carrier's normal and fused chromosomes.
+2. [Follow]{color=#003FFF} the fusion to a pole in each spindle orientation. Record what each pole gets.
+3. [Count]{color=#007A00} the copies of each long arm in each gamete.
+4. [Add]{color=#C80085} the long arms from the other parent's gamete to predict the zygote.
+
+=== layout: one-panel
+
+# Step 1. List the Carrier's Chromosomes
+
+@body
+
+14q and 21q are the long arms of chromosomes 14 and 21. The carrier has two copies of each long arm across these three chromosomes.
+
+| Carrier chromosome | Long arms it carries |
+| --- | --- |
+| Normal chromosome 14 | 14q |
+| Normal chromosome 21 | 21q |
+| rob(14;21) fusion | 14q and 21q |
+
+=== layout: one-panel
+
+# Step 2. Follow the Fusion to a Pole
 
 @body
 
 ![Three metaphase-I spindles orient the same chromosomes toward different poles.](assets/translocation_chromosomes/robertsonian_metaphase.drawn.svg)
 
-- Follow the fused chromosome. Which normal chromosome, if any, goes to the same pole?
+- In adjacent-1 the fusion and normal 21 go together. Normal 14 goes to the opposite pole.
+- What does each pole receive in adjacent-2 and alternate segregation?
 
 === layout: one-panel
 
-# *Robertsonian gametes after meiosis II*
+# Step 2. List the Robertsonian Gametes
 
 @body
 
 ![Adjacent segregation yields unbalanced gametes. Alternate segregation yields gametes with the fusion or with both normal chromosomes.](assets/translocation_chromosomes/robertsonian_gametes.drawn.svg)
 
-- Each column shows the four products of one spindle orientation. The fractions are the assumptions for this example.
+- Each pole from step 2 gives two gametes of the same type. The fractions above the columns are the assumed frequencies for this example.
 
 === layout: one-panel
 
-# *How rob(14;21) can lead to trisomy 21*
+# Step 3. Count the Long Arms
 
 @body
 
-![Adjacent-1 can place the fusion chromosome and a normal chromosome 21 in the same gamete.](assets/translocation_chromosomes/robertsonian_gametes.drawn.svg)
+| Segregation | Gamete | 14q | 21q |
+| --- | --- | --- | --- |
+| Adjacent-1 | Fusion + normal 21 | 1 | 2 |
+| Adjacent-1 | Normal 14 alone | 1 | 0 |
+| Adjacent-2 | Fusion + normal 14 | 2 | 1 |
+| Adjacent-2 | Normal 21 alone | 0 | 1 |
+| Alternate | Fusion alone | 1 | 1 |
+| Alternate | Normal 14 + normal 21 | 1 | 1 |
 
-- The fusion and a separate chromosome 21 already carry two copies of the chromosome 21 long arm. Fertilization by a normal gamete can add a third.
+Both alternate gametes are balanced. Each has one copy of each long arm.
+
+=== layout: one-panel
+
+# Step 4. Add the Other Parent's Gamete
+
+@body
+
+Trace the adjacent-1 gamete that contains the fusion and a normal 21.
+
+| Source | Copies of 14q | Copies of 21q |
+| --- | --- | --- |
+| Fusion + normal 21 | 1 | 2 |
+| Other parent's normal gamete | 1 | 1 |
+| Zygote | 2 | 3 |
+
+The zygote has three copies of 21q. One is on the fusion and two are on separate chromosomes 21. This is trisomy 21.
 
 === layout: bookend
 
