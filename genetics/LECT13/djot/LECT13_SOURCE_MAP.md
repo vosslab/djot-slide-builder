@@ -27,6 +27,8 @@ The 13C BPQ visual problem uses `illustrations/genetics/inversions_and_transloca
 in SVG Creative Tools to redraw the bank item and its intermediate steps.
 The 13D quadrivalent animation uses `illustrations/genetics/translocation_meiosis/pairing_animation.py` in SVG Creative Tools.
 The spindle orientation diagrams use `illustrations/genetics/translocation_meiosis/spindle_orientations.py` in SVG Creative Tools.
+The 13B normal-crossover refresher, 13C insertional comparison, and 13D Robertsonian lead-in use
+`illustrations/genetics/chromosome_review/make_chromosome_animations.py` in SVG Creative Tools.
 The translocation stages, generic gametes, and chromosome 2 fusion build through
 [meiosis_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/meiosis_figures.py).
 
@@ -35,25 +37,27 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13B / 7-8 | Inverted-repeat recombination | Two gold repeats on the same chromatid align. The loop opens after exchange to show A, B, C, X, Y, Z in reverse order. |
 | 13B / 9 | Five-locus pairing loop | Standard ABCDE and inverted ADCBE pair across the broad loop. The pale B-D span follows the inverted chromatid. |
 | 13B / 10-11 | Two-chromatid schematic | The gene orders survive segregation without an exchange in the loop. Prophase I pairing precedes metaphase I spindle alignment. |
-| 13B / 13, 17-18 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |
-| 13B / 14 | Standard and inverted gene orders | The C-E interval reverses outside the centromere. A heterozygote forms a loop. Two homologs with the same inversion line up directly. |
-| 13B / 15 | Two-chromatid schematic after C56 | At metaphase I, spindle fibers from both poles attach to the dicentric product. The acentric product has zero attachments. |
-| 13B / 19 | Two-chromatid schematic after C58 | Each recombinant attaches to its own pole through one centromere and carries a duplication and deletion. |
-| 13B / 20 | Inversion gene-order comparison | Reversing C through D includes the centromere. Reversing E through F stays within one arm. |
-| 13B / 22-26 | BPQ paracentric worked example | Use the crossover checklist. Turn the lower chromatid, trace both joins at F-G, then count two and zero centromeres. |
-| 13B / 27-30 | BPQ pericentric worked example | Make the same F-G joins. Both products get one centromere and carry reciprocal duplications and deletions. |
-| 13B / 32-34 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
-| 13B / 35-39 | Inversion testcross | Find two crossovers flanking C and read the recombinant in its physical gene order. |
-| 13B / 40-46 | Inversion ancestry exercise | Reverse one block at a time to connect sequences (c), (d), (a), and (b). |
-| 13B / 48 | C60 | The inversion places w+ next to heterochromatin. |
-| 13B / 57-58 | Sparrow chromosome 2 | The white-striped parent carries 2m. Half the offspring inherit it. |
-| 13C / 9-11 | Semisterility | Compare intact segment sets after alternate segregation with duplications and deletions after adjacent segregation. Work through the half-fertility model using maize ovules. |
-| 13C / 13-14 | Disorders caused by translocations | Compare a normal smear with a CML smear. Trace how an acquired translocation in a blood-forming cell spreads to its descendants. See the [photo credits](LECT13_REVIEW.md#december-8-blood-smear-comparison). |
-| 13C / 16-17 | C61 and BCR::ABL1 | Follow the chromosome 22 centromere to the Philadelphia chromosome, then follow the two genes into their fusion and explain its effect on cell growth. |
-| 13C / 19-20 | Rearrangement worksheet | Invert or delete C-E as separate changes to the original blue chromosome. |
-| 13C / 22-30 | Reciprocal exchanges | Use the cut, join, and count checklist. Follow the four pieces through both exchanges. Turn MNOPQRS and FG before joining Pair 2. |
-| 13C / 32-36 | Centromere placements | Mark the centromeres on the cut pieces and carry them through each join. Moving the red centromere to T-U switches the pair with one per product. |
-| 13C / 38-40 | BPQ visual quiz item ffd1_6f73 | Cut at F-G and T-U. Compare choice A's internal cap with choice D's valid G-T join. |
+| 13B / 12-13 | C22 normal crossover refresher | Two nonsister chromatids exchange tips to make two parental and two recombinant chromatids. Compare this ordinary outcome with a crossover inside an inversion loop. |
+| 13B / 15, 19-20 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |
+| 13B / 16 | Standard and inverted gene orders | The C-E interval reverses outside the centromere. A heterozygote forms a loop. Two homologs with the same inversion line up directly. |
+| 13B / 17 | Two-chromatid schematic after C56 | At metaphase I, spindle fibers from both poles attach to the dicentric product. The acentric product has zero attachments. |
+| 13B / 21 | Two-chromatid schematic after C58 | Each recombinant attaches to its own pole through one centromere and carries a duplication and deletion. |
+| 13B / 22 | Inversion gene-order comparison | Reversing C through D includes the centromere. Reversing E through F stays within one arm. |
+| 13B / 24-28 | BPQ paracentric worked example | Use the crossover checklist. Turn the lower chromatid, trace both joins at F-G, then count two and zero centromeres. |
+| 13B / 29-32 | BPQ pericentric worked example | Make the same F-G joins. Both products get one centromere and carry reciprocal duplications and deletions. |
+| 13B / 34-36 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
+| 13B / 37-41 | Inversion testcross | Find two crossovers flanking C and read the recombinant in its physical gene order. |
+| 13B / 42-48 | Inversion ancestry exercise | Reverse one block at a time to connect sequences (c), (d), (a), and (b). |
+| 13B / 50 | C60 | The inversion places w+ next to heterochromatin. |
+| 13B / 59-60 | Sparrow chromosome 2 | The white-striped parent carries 2m. Half the offspring inherit it. |
+| 13C / 5-6 | C01 insertional translocation comparison | E and F move from a donor into a recipient between L and M. This is a one-way insertion, before the lecture turns to reciprocal exchange. |
+| 13C / 11-13 | Semisterility | Compare intact segment sets after alternate segregation with duplications and deletions after adjacent segregation. Work through the half-fertility model using maize ovules. |
+| 13C / 15-16 | Disorders caused by translocations | Compare a normal smear with a CML smear. Trace how an acquired translocation in a blood-forming cell spreads to its descendants. See the [photo credits](LECT13_REVIEW.md#december-8-blood-smear-comparison). |
+| 13C / 18-19 | C61 and BCR::ABL1 | Follow the chromosome 22 centromere to the Philadelphia chromosome, then follow the two genes into their fusion and explain its effect on cell growth. |
+| 13C / 21-22 | Rearrangement worksheet | Invert or delete C-E as separate changes to the original blue chromosome. |
+| 13C / 24-32 | Reciprocal exchanges | Use the cut, join, and count checklist. Follow the four pieces through both exchanges. Turn MNOPQRS and FG before joining Pair 2. |
+| 13C / 34-38 | Centromere placements | Mark the centromeres on the cut pieces and carry them through each join. Moving the red centromere to T-U switches the pair with one per product. |
+| 13C / 40-42 | BPQ visual quiz item ffd1_6f73 | Cut at F-G and T-U. Compare choice A's internal cap with choice D's valid G-T join. |
 | 13D / 9-13, 15-16 | Translocation pairing sequence | The sequence introduces the exchanged segments and centers the two sets of replicated chromosomes. The pairing divider is on slide 14. |
 | 13D / 17-18 | Quadrivalent animation | Chromosomes 1 and 3 turn together, then 2 and 4 close the cross. Both formats use the same fixed view and chromosome dimensions. |
 | 13D / 19 | Four-way junction | The original slide 27 remains as a static view of the final pairing. |
@@ -61,10 +65,11 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13D / 27-28 | Spindle pairs to gametes | Use the chromosome pairs at opposite poles to infer the two gamete types from each segregation pattern. The gamete section begins on slide 26. |
 | 13D / 32-39 | C63 and C64 | Use the reciprocal segregation checklist to trace the six fly gamete types and predict the surviving offspring. The normal Y belongs to the normal 2 + 3 pair. |
 | 13D / 41-48 | C65 and 4;12 worked problem | Count two balanced and four unbalanced gamete types and calculate their proportions under the given assumptions. |
-| 13D / 50 | C66 | The long arms fuse near their centromeres. The short-arm product is usually lost. |
-| 13D / 51 | Human chromosome 2 fusion | Two ancestral chromosomes join at their telomeres, and one ancestral centromere becomes inactive. |
-| 13D / 55-57 | Robertsonian checklist and C67 | Identify the three chromosomes and follow the fusion through the three spindle orientations. |
-| 13D / 58-60 | C68 and long-arm counts | Count the long arms in each gamete. The fusion with normal 21 gives the zygote a third 21q after fertilization. |
+| 13D / 50-51 | C66 Robertsonian fusion animation | The long arms fuse near their centromeres. The short-arm product is usually lost. The following static diagram holds the completed result for discussion. |
+| 13D / 52 | C66 | The long arms fuse near their centromeres. The short-arm product is usually lost. |
+| 13D / 53 | Human chromosome 2 fusion | Two ancestral chromosomes join at their telomeres, and one ancestral centromere becomes inactive. |
+| 13D / 57-59 | Robertsonian checklist and C67 | Identify the three chromosomes and follow the fusion through the three spindle orientations. |
+| 13D / 60-62 | C68 and long-arm counts | Count the long arms in each gamete. The fusion with normal 21 gives the zygote a third 21q after fertilization. |
 
 ## Historical conversion map
 

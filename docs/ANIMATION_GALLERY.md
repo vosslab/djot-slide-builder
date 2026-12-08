@@ -26,36 +26,38 @@ arms of the cross.
 [Open the quadrivalent WebP](../genetics/LECT13/djot/assets/lect13d-meiosis_translocation/quadrivalent_pairing.animated.webp) |
 [Genetics 13D slide source](../genetics/LECT13/djot/lect13d-meiosis_translocation.djot)
 
-## Chromosome review prototypes
-
-The [chromosome review](../prototype/README.md#chromosome-animations) has the regeneration command
-for these clips.
-
 ### C01 Insertional translocation
 
-Follow E and F as they leave the donor chromosome and are inserted between L and M on the
-recipient chromosome.
+An early 13C comparison distinguishes a one-way insertion from the reciprocal exchange that follows.
+
+Follow E and F as they leave the donor chromosome and are inserted between L and M on the recipient
+chromosome.
 
 ![Genes E and F move from the donor chromosome into a break between L and M on the recipient.](../prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp)
 
-[Open the insertional translocation WebP](../prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp)
+[Open the insertional translocation WebP](../prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp) |
+[Genetics 13C slide source](../genetics/LECT13/djot/lect13c-chromo_alter_4-translocation.djot)
 
 ### C22 Single crossover
 
-Two nonsister chromatids exchange tips, leaving two parental chromatids and two recombinants.
+The 13B refresher shows normal crossover products before the inversion-loop examples. Two nonsister
+chromatids exchange tips, leaving two parental chromatids and two recombinants.
 
 ![The inner nonsister chromatids of two homologs cross and exchange tips. The two outer chromatids keep their original gene combinations.](../prototype/assets/chromosome_animations/c22_single_crossover.animated.webp)
 
-[Open the single crossover WebP](../prototype/assets/chromosome_animations/c22_single_crossover.animated.webp)
+[Open the single crossover WebP](../prototype/assets/chromosome_animations/c22_single_crossover.animated.webp) |
+[Genetics 13B slide source](../genetics/LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
 
 ### C66 Robertsonian fusion
 
-Two acrocentric chromosomes join their long arms near the centromeres. The short-arm product
-usually disappears.
+The 13D lead-in shows two acrocentric chromosomes join their long arms near the centromeres. The
+short-arm product usually disappears.
 
 ![The long arms join into one chromosome, and the small product formed from the short arms fades out.](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp)
 
-[Open the Robertsonian fusion WebP](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp)
+[Open the Robertsonian fusion WebP](../prototype/assets/chromosome_animations/c66_robertsonian_fusion.animated.webp) |
+[Genetics 13D slide source](../genetics/LECT13/djot/lect13d_meiosis_translocation_part_02.djot)
 
-For slide placement and generated GIF fallbacks, see the
+The [chromosome review](../prototype/README.md#chromosome-animations) has the regeneration command
+for these clips. For slide placement and generated GIF fallbacks, see the
 [raster image guide](slide-specs/RASTER_IMAGE_GUIDE.md).

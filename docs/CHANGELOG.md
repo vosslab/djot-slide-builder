@@ -3,6 +3,8 @@
 ### Additions and New Features
 
 - Add an animation gallery linked from the main README.
+- Add animations for ordinary crossing over in Genetics 13B, insertional translocation in 13C,
+  and Robertsonian fusion in 13D, with GIF fallbacks for Impress.
 - Add numbered solution checklists and matching worked steps for the Genetics 13B inversion
   problems, 13C reciprocal exchanges, and 13D reciprocal and Robertsonian segregation problems.
 - Replace the 13C text-only quiz questions with the BPQ chromosome-diagram version. Show the

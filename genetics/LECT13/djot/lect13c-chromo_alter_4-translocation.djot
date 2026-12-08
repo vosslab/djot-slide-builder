@@ -39,19 +39,43 @@ color-theme: genetics
   - [*Inversion*]{underline=true} reverses orientation of a segment within a chromosome
   - [*Translocation*]{color=red underline=true} [moves a segment from one chromosome to another]{color=red}
 
+=== layout: big-image
+
+@image
+
+![Two breaks release genes E and F from the donor. The segment moves into a break between L and M on the recipient chromosome.](repo:prototype/assets/chromosome_animations/c01_insertional_translocation.animated.webp)
+
+@caption
+
+*Insertional Translocation (WebP)*
+
+Follow `E` and `F` as a segment moves one way from the donor into the recipient chromosome.
+
+=== layout: big-image
+
+@image
+
+![Two breaks release genes E and F from the donor. The segment moves into a break between L and M on the recipient chromosome.](repo:prototype/assets/chromosome_animations/c01_insertional_translocation.animated.gif)
+
+@caption
+
+*Insertional Translocation (GIF)*
+
+Follow `E` and `F` as a segment moves one way from the donor into the recipient chromosome.
+
 === layout: subsection
 
 # Reciprocal Translocations
 
 === layout: one-panel
 
-# *Translocation*
+# *A Reciprocal Translocation*
 
 @body
 
 ![The blue and red chromosomes exchange tips. Each product keeps a centromere and contains material from both chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation_overview.drawn.svg)
 
-A translocation moves a segment from one chromosome to a nonhomologous chromosome.
+In a reciprocal translocation, two nonhomologous chromosomes each give a segment to the other.
 
 === layout: one-panel
 

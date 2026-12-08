@@ -123,7 +123,31 @@ The gold repeats align and recombine. A B C X Y Z becomes Z Y X C B A.
 
 - *Prophase I.* Matching loci pair. A crossover can exchange DNA between two nonsister chromatids.
 - *Metaphase I.* The spindle orients the homologs toward opposite poles.
-- Each homolog has two sister chromatids. The next diagrams trace one participant from each homolog.
+- Each homolog has two sister chromatids. The inversion diagrams trace one chromatid from each homolog.
+
+=== layout: big-image
+
+@image
+
+![Two nonsister chromatids cross and exchange tips. The two outer chromatids keep their original allele combinations.](repo:prototype/assets/chromosome_animations/c22_single_crossover.animated.webp)
+
+@caption
+
+*Single Crossover in Normally Aligned Homologs (WebP)*
+
+Two nonsister chromatids exchange tips, producing two parental and two recombinant chromatids.
+
+=== layout: big-image
+
+@image
+
+![Two nonsister chromatids cross and exchange tips. The two outer chromatids keep their original allele combinations.](repo:prototype/assets/chromosome_animations/c22_single_crossover.animated.gif)
+
+@caption
+
+*Single Crossover in Normally Aligned Homologs (GIF)*
+
+Two nonsister chromatids exchange tips, producing two parental and two recombinant chromatids.
 
 === layout: section
 
