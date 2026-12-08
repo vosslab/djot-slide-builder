@@ -5,7 +5,9 @@ import itertools
 
 import PIL.Image
 
+import slide_lib.animated_webp
 import slide_lib.layout_table_measurement
+import slide_lib.djot_errors
 import slide_lib.djot_sources
 import slide_lib.layout_measurement
 import slide_lib.layout_primitives
@@ -27,7 +29,7 @@ class MixedFlowAllocation:
 def image_size(deck: slide_lib.native_model.Deck,
 		image: slide_lib.native_model.Image) -> tuple[float, float]:
 	"""Return the intrinsic dimensions of one ordinary image."""
-	path = slide_lib.djot_sources.image_path(deck, image)
+	path, gif_fallback = slide_lib.djot_sources.image_asset(deck, image)
 	if not path.is_relative_to(deck.repo_root) or not path.is_file():
 		raise ValueError(
 			f"{image.location.path}:{image.location.line}: component image is missing "
@@ -35,8 +37,15 @@ def image_size(deck: slide_lib.native_model.Deck,
 		)
 	if path.suffix.lower() == ".svg":
 		return slide_lib.svg_images.dimensions(path)
-	with PIL.Image.open(path) as opened:
-		return opened.size
+	try:
+		with PIL.Image.open(path) as opened:
+			if gif_fallback:
+				slide_lib.animated_webp.validate(opened)
+			return opened.size
+	except (OSError, ValueError, PIL.Image.DecompressionBombError) as error:
+		if not gif_fallback:
+			raise
+		raise slide_lib.djot_errors.source_error(image.location, str(error)) from error
 
 
 def _image_width_heights(natural: tuple[float, ...], maximum: tuple[float, ...],

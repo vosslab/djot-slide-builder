@@ -245,3 +245,18 @@ def image_path(deck: slide_lib.native_model.Deck,
 	base = deck.repo_root if shared else deck.asset_root
 	path = (base / name).resolve()
 	return path
+
+
+#============================================
+def image_asset(deck: slide_lib.native_model.Deck,
+		image: slide_lib.native_model.Image) -> tuple[pathlib.Path, bool]:
+	"""Resolve a direct image or the WebP source for a missing sibling GIF."""
+	path = image_path(deck, image)
+	if path.suffix.lower() != ".gif" or path.is_file() or not path.is_relative_to(deck.repo_root):
+		return path, False
+	source = path.with_suffix(".webp").resolve()
+	if not source.is_relative_to(deck.repo_root):
+		fail(image.location.path, image.location.line, f"GIF fallback must be inside the repository: {image.source}")
+	if source.is_file():
+		return source, True
+	return path, False

@@ -317,10 +317,12 @@ def picture_object(object_id: str, deck: slide_lib.native_model.Deck,
 		slide_lib.layout_primitives.CropInsets(0, 0, 0, 0))
 	accessibility = slide_lib.layout_primitives.ObjectAccessibility(
 		image.title or "Component image", image.alt_text)
+	path, gif_fallback = slide_lib.djot_sources.image_asset(deck, image)
 	source_path = image.source
-	if image.source.startswith("repo:"):
-		source_path = str(slide_lib.djot_sources.image_path(deck, image))
-	content = slide_lib.layout_content.PictureContent(source_path, placement, accessibility)
+	if image.source.startswith("repo:") or gif_fallback:
+		source_path = str(path)
+	content = slide_lib.layout_content.PictureContent(source_path, placement, accessibility,
+		gif_fallback=gif_fallback)
 	return slide_lib.layout_model.LayoutObject(object_id,
 		slide_lib.layout_primitives.PresentationRole.COMPONENT,
 		slide_lib.layout_primitives.StyleRole.BODY, allocation,

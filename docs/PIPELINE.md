@@ -242,8 +242,9 @@ does publication replace final PDFs.
 ## Prepare raster images
 
 Prepare raster assets before building. Use `mogrify -trim` for empty borders and the local
-`rmimgbg1.sh` or `rmimgbg2.sh` scripts for optional background removal. Builds use the saved asset.
-See [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md) for commands and review.
+`rmimgbg1.sh` or `rmimgbg2.sh` scripts for optional background removal. When an authored
+GIF link has no file, the build can encode it from a same-name animated WebP in the same
+directory. See [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md) for commands and review.
 
 ## Verification lanes
 

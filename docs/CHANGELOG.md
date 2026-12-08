@@ -2,6 +2,7 @@
 
 ### Additions and New Features
 
+- Add an animation gallery linked from the main README.
 - Add numbered solution checklists and matching worked steps for the Genetics 13B inversion
   problems, 13C reciprocal exchanges, and 13D reciprocal and Robertsonian segregation problems.
 - Replace the 13C text-only quiz questions with the BPQ chromosome-diagram version. Show the
@@ -29,6 +30,11 @@
 
 ### Fixes and Maintenance
 
+- Use the `.animated.webp` suffix for the Lecture 13 and prototype animations.
+- Pause the 13B inversion animation at the exchange to compare gene order on the two folded views.
+- Generate missing GIF fallbacks from the matching animated WebP during ODP builds.
+- Highlight the matching 13B repeats in gold, lengthen the inverted interval to six loci,
+  and unfold the chromosome gradually after the exchange.
 - Record the Lecture 13 animation export checks and Brownie Day photo provenance.
 - Show separate edge and center brownies in the National Brownie Day poll. Trim the images and
   remove the backgrounds from the center brownie and pan photos.

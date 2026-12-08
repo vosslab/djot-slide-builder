@@ -28,7 +28,7 @@ and short step captions. Target 6 to 9 seconds per loop with a two-second final 
 | --- | --- |
 | [make_chromosome_animations.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/chromosome_review/make_chromosome_animations.py) | Generate all three clips from chromosome models. Base C66 on the existing LECT13D fusion recipe. |
 | [make_chromosome_engine_mini2.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/chromosome_review/make_chromosome_engine_mini2.py) | Share C01's model and cut definitions and C22's crossover pose. Preserve the static SVGs byte for byte. |
-| `prototype/assets/chromosome_animations/` | Keep the generated `c01_insertional_translocation.webp`, `c22_single_crossover.webp`, and `c66_robertsonian_fusion.webp` with the prototype assets. |
+| `prototype/assets/chromosome_animations/` | Keep the generated `c01_insertional_translocation.animated.webp`, `c22_single_crossover.animated.webp`, and `c66_robertsonian_fusion.animated.webp` with the prototype assets. |
 
 ## Milestones
 

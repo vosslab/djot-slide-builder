@@ -33,9 +33,6 @@ site/
 *.pdf
 *.pptx
 *.gif
-# Keep the GIF fallbacks with the animated chromosome slides.
-!/genetics/LECT13/djot/assets/lect13b-chromo_alter_3-inversion/inverted_repeat_recombination.gif
-!/genetics/LECT13/djot/assets/lect13d-meiosis_translocation/quadrivalent_pairing.gif
 *.png
 !/biotech/LECT12/djot/assets/presentation_rubric_1.png
 !/biotech/LECT12/djot/assets/presentation_rubric_2.png

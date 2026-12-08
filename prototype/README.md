@@ -104,9 +104,9 @@ are removed to keep the SVGs compact without splitting them into dependent files
 ## Chromosome animations
 
 The transparent WebPs show the steps for
-[C01 insertional translocation](assets/chromosome_animations/c01_insertional_translocation.webp),
-[C22 single crossover](assets/chromosome_animations/c22_single_crossover.webp), and
-[C66 Robertsonian fusion](assets/chromosome_animations/c66_robertsonian_fusion.webp).
+[C01 insertional translocation](assets/chromosome_animations/c01_insertional_translocation.animated.webp),
+[C22 single crossover](assets/chromosome_animations/c22_single_crossover.animated.webp), and
+[C66 Robertsonian fusion](assets/chromosome_animations/c66_robertsonian_fusion.animated.webp).
 Regenerate them from the `svg-creative-tools` checkout with `rsvg-convert` and Pillow installed.
 
 ```bash

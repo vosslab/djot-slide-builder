@@ -1,11 +1,13 @@
 """Public-boundary tests for direct sibling presentation export."""
 
 # Standard Library
+import io
 import pathlib
 import zipfile
 from unittest import mock
 
 # PIP3 Modules
+import PIL.Image
 import pytest
 
 # Local Modules
@@ -54,6 +56,38 @@ def test_native_odp_renderer_writes_editable_objects(tmp_path: pathlib.Path) -> 
 	assert "Course website" in "".join(root.itertext())
 	assert f"#{theme.accent_color}".encode() in content_xml
 	assert f"#{theme.gradient_start_color}".encode() in styles_xml
+
+
+#============================================
+def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: pathlib.Path) -> None:
+	"""Both slides build from one asset, and the fallback preserves motion and alpha."""
+	start = PIL.Image.new("RGBA", (24, 16), (0, 0, 0, 0))
+	end = start.copy()
+	start.paste("blue", (2, 2, 8, 8))
+	end.paste("red", (14, 2, 20, 8))
+	start.putpixel((3, 3), (0, 0, 0, 0))
+	end.putpixel((15, 3), (0, 0, 0, 0))
+	webp = tmp_path / "motion.animated.webp"
+	start.save(webp, save_all=True, append_images=[end], duration=[90, 170], loop=2, lossless=True)
+	source = write_deck(tmp_path, "=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.webp)\n\n"
+		"=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.gif)\n")
+	deck = slide_lib.native_export.parse_deck(source)
+	odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "deck.odp")
+	with zipfile.ZipFile(odp) as archive:
+		root = slide_lib.odf_package.parse_xml(archive.read("content.xml"), "content.xml")
+		first, fallback = root.findall(".//draw:page//draw:image", ODF_NAMESPACES)
+		href = f"{{{slide_lib.odp_export.XLINK_NS}}}href"
+		assert archive.read(first.attrib[href]) == webp.read_bytes()
+		gif = archive.read(fallback.attrib[href])
+	with PIL.Image.open(io.BytesIO(gif)) as animation:
+		assert animation.format == "GIF" and animation.n_frames == 2
+		assert animation.info["loop"] == 2
+		for index, (image, delay) in enumerate(((start, 90), (end, 170))):
+			animation.seek(index)
+			frame = animation.convert("RGBA")
+			assert frame.getbbox() == image.getbbox()
+			assert frame.getpixel((4 + 12*index, 4)) == image.getpixel((4 + 12*index, 4))
+			assert animation.info["duration"] == delay
 
 
 #============================================

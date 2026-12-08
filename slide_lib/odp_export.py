@@ -11,6 +11,8 @@ import zipfile
 import lxml.etree
 
 # Local Modules
+import slide_lib.animated_webp
+import slide_lib.djot_errors
 import slide_lib.layout_content
 import slide_lib.layout_model
 import slide_lib.layout_primitives
@@ -647,20 +649,25 @@ def _picture_payloads(deck: slide_lib.layout_model.LayoutDeck) -> tuple[dict[str
 	members: dict[tuple[str, str], str] = {}
 	for slide in deck.slides:
 		for item in slide.objects:
-			sources = [(item.object_id, item.content.source_path)] if isinstance(
-				item.content, slide_lib.layout_content.PictureContent) else []
-			sources.extend((f"{item.object_id}-math-{index}", placed.image_path)
+			sources = [(item.object_id, item.content.source_path, item.content.gif_fallback)] \
+				if isinstance(item.content, slide_lib.layout_content.PictureContent) else []
+			sources.extend((f"{item.object_id}-math-{index}", placed.image_path, False)
 				for index, placed in enumerate(slide_lib.odp_math.positioned_runs(item.content))
 				if placed.image_path is not None)
-			for object_id, source_path in sources:
-				_package_picture(deck, slide.identity.slide_id, object_id, source_path,
-					payloads, members)
+			for object_id, source_path, gif_fallback in sources:
+				try:
+					_package_picture(deck, slide.identity.slide_id, object_id, source_path,
+						payloads, members, gif_fallback=gif_fallback)
+				except (OSError, ValueError) as error:
+					if not gif_fallback or item.source is None:
+						raise
+					raise slide_lib.djot_errors.source_error(item.source, str(error)) from error
 	return payloads, members
 
 
 def _package_picture(deck: slide_lib.layout_model.LayoutDeck, slide_id: str,
 		object_id: str, source_path: str, payloads: dict[str, bytes],
-		members: dict[tuple[str, str], str]) -> None:
+		members: dict[tuple[str, str], str], *, gif_fallback: bool = False) -> None:
 	"""Package ordinary component images and generated equations identically."""
 	path = pathlib.Path(source_path)
 	if not path.is_absolute():
@@ -671,10 +678,13 @@ def _package_picture(deck: slide_lib.layout_model.LayoutDeck, slide_id: str,
 	if path.stat().st_size > slide_lib.odf_package.MAX_MEMBER_BYTES:
 		raise ValueError(f"planned picture exceeds package member limit: {source_path}")
 	content = path.read_bytes()
-	digest = hashlib.sha256(content).hexdigest()
 	suffix = path.suffix.lower()
 	if not suffix or mimetypes.guess_type(path.name)[0] is None:
 		raise ValueError(f"planned picture has an unsupported file type: {source_path}")
+	if gif_fallback:
+		content = slide_lib.animated_webp.to_gif(content)
+		suffix = ".gif"
+	digest = hashlib.sha256(content).hexdigest()
 	member_name = f"Pictures/{digest[:24]}{suffix}"
 	payloads[member_name] = content
 	members[(slide_id, object_id)] = member_name

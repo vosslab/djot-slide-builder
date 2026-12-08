@@ -38,6 +38,15 @@ mogrify -trim +repage _temp/bordered_image.webp
 
 Both scripts save transparent WebP at quality 95.
 
+## Animated images
+
+Name and track animated WebP sources with the `.animated.webp` suffix. To include an Impress
+fallback, place two consecutive slides with image links such as `assets/motion.animated.webp`
+and `assets/motion.animated.gif`. When the GIF is absent, the
+build detects the matching animated WebP and encodes the GIF directly into the ODP. The PDF
+export is static. LibreOffice 26.8.3 renders the GIF opening frame and leaves the animated
+WebP image blank.
+
 ## Review on the slide
 
 Compare the edited image with its original. Check that fine edges, labels, arrows, legends, and

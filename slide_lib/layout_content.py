@@ -219,6 +219,7 @@ class PictureContent:
 	placement: PicturePlacement
 	accessibility: ObjectAccessibility
 	link_url: str | None = None
+	gif_fallback: bool = False
 
 	def __post_init__(self) -> None:
 		require_nonempty(self.source_path, "picture source path")

@@ -12,6 +12,7 @@ import urllib.parse
 # Local Modules
 import slide_lib.djot_parser
 import slide_lib.djot_sources
+import slide_lib.layout_flow_measurement
 import slide_lib.layout_registry
 import slide_lib.layout_validation
 import slide_lib.native_model
@@ -45,7 +46,7 @@ def image_problem(path: pathlib.Path, deck: slide_lib.native_model.Deck,
 	"""Return one safe-local-image failure for a parsed component image."""
 	path = image.location.path
 	try:
-		image_path = slide_lib.djot_sources.image_path(deck, image)
+		image_path, gif_fallback = slide_lib.djot_sources.image_asset(deck, image)
 	except ValueError as error:
 		return LintProblem(path, image.location.line, str(error))
 	if not image_path.is_relative_to(deck.repo_root):
@@ -54,6 +55,11 @@ def image_problem(path: pathlib.Path, deck: slide_lib.native_model.Deck,
 	if not image_path.is_file():
 		return LintProblem(path, image.location.line,
 			f"component image is missing: {image.source}")
+	if gif_fallback:
+		try:
+			slide_lib.layout_flow_measurement.image_size(deck, image)
+		except ValueError as error:
+			return source_problem(path, error)
 	return None
 
 

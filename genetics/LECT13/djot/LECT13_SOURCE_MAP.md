@@ -32,7 +32,7 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |
-| 13B / 7-8 | Inverted-repeat recombination | Two repeats on the same chromatid align. Exchange within them reverses A, B, Y, Z to Z, Y, B, A. |
+| 13B / 7-8 | Inverted-repeat recombination | Two gold repeats on the same chromatid align. The loop opens after exchange to show A, B, C, X, Y, Z in reverse order. |
 | 13B / 9 | Five-locus pairing loop | Standard ABCDE and inverted ADCBE pair across the broad loop. The pale B-D span follows the inverted chromatid. |
 | 13B / 10-11 | Two-chromatid schematic | The gene orders survive segregation without an exchange in the loop. Prophase I pairing precedes metaphase I spindle alignment. |
 | 13B / 13, 17-18 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |

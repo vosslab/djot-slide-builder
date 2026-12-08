@@ -150,6 +150,8 @@ boundary and import constraints are in [docs/INSTALL.md](docs/INSTALL.md) and
 
 Start here:
 
+- [docs/ANIMATION_GALLERY.md](docs/ANIMATION_GALLERY.md) - animated chromosome diagrams from the
+  Genetics decks and review prototypes.
 - [docs/slide-specs/README.md](docs/slide-specs/README.md) - authoritative slide authoring and review guides.
 - [docs/INSTALL.md](docs/INSTALL.md) - macOS tools, Python environment, and conversion boundary.
 - [docs/USAGE.md](docs/USAGE.md) - build, import, lint, and authoring commands.

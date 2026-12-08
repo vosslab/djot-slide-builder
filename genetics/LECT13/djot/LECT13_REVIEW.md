@@ -24,10 +24,13 @@ page placements. Historical entries below describe the November 9 conversion.
   Inverted segments use a lighter shade through pairing, end-for-end views, and recombinant
   products. Page 9 uses the broad pairing pose from page 10 with five matched loci and long flanks.
 - Slides 7-8 show the same big-image inversion animation in WebP and GIF. One chromatid folds
-  to bring two repeat bands with opposing chevrons into alignment. The flanks are longer, and the
-  caption outside the animation gives the change in gene order. Slide 8 carries the GIF playback
-  fallback. LibreOffice 26.8.3 left the WebP image blank and displayed the GIF opening frame on PDF
-  export. Playback of both formats in a live Impress slideshow remains unverified.
+  to bring two gold repeat bands with opposing chevrons into alignment. The shorter flanks
+  leave room for a six-gene inverted interval. A held comparison at the exchange shows both
+  folded states with arrows for reading A to Z. The chromosome then opens gradually to show
+  the reversed order. Slide 8 carries the GIF playback
+  fallback, built from the tracked WebP. On December 8 the instructor confirmed that the animated
+  WebP did not play in Impress 26.8.3. On PDF export the WebP image was blank and the GIF showed its
+  opening frame.
   [Editable overview](assets/lect13b-chromo_alter_3-inversion/inverted_repeat_animation_poster.drawn.svg)
   * [Mechanism and Figure 6A](https://journals.asm.org/doi/reader/figures/10.1128/ecosalplus.7.2.6)
 - 13C shows four cut pieces at the same scale as the joined products. Using E as the fixed
@@ -41,7 +44,8 @@ page placements. Historical entries below describe the November 9 conversion.
   identify McGraw-Hill as the copyright holder and mark reuse as permission required.
 - 13D extends each end of the pairing-stage chromatids by 70 drawing units. The straight
   centerlines measure 410 units, up from 338 in the first refresh. Slides 17-18 animate the
-  pairing in WebP and GIF. Chromosomes 1 and 3 turn together first, then 2 and 4. Each
+  pairing in WebP and GIF. The build encodes the GIF from the tracked WebP.
+  Chromosomes 1 and 3 turn together first, then 2 and 4. Each
   animated chromosome starts with the dimensions of its finished pose, so the frame scale,
   centromere collars, and lengths along the chromatids stay constant. LibreOffice 26.8.3 left
   slide 17's WebP image blank and displayed slide 18's GIF opening frame on PDF export. Playback
