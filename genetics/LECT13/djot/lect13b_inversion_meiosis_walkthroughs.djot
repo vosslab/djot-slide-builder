@@ -1,0 +1,105 @@
+=== layout: one-panel
+
+# Paracentric 1. Compare the Gene Orders
+
+@body
+
+![Both centromeres lie between B and C. The lower chromatid reads A B C D H G F E I J K L.](assets/inversion_chromosomes/paracentric_bpq_orders.drawn.svg)
+
+- The white zigzags mark the ends of the inverted segment. E F G H becomes H G F E.
+- The centromere lies *outside* that segment.
+
+=== layout: one-panel
+
+# Paracentric 2. Line Up the Crossover Site
+
+@body
+
+![The lower chromatid is turned end for end so E, F, G, and H align. An X marks the crossover between F and G.](assets/inversion_chromosomes/paracentric_bpq_aligned.drawn.svg)
+
+- Turn the lower chromatid end for end so E through H line up.
+- A crossover occurs between F and G. Which two chromatids form directly?
+
+@speaker-notes
+
+Only the two nonsister chromatids that cross over are shown. The other two chromatids keep their parental gene orders.
+
+=== layout: one-panel
+
+# Paracentric 3. Follow the Two Joins
+
+@body
+
+![Join 1 connects the upper left to the lower right. Join 2 connects the lower left to the upper right.](assets/inversion_chromosomes/paracentric_bpq_joins.drawn.svg)
+
+- Join 1 connects the blue left piece to the rust right piece and carries both centromeres.
+- Trace join 2 along the dashed line. How many centromeres does it carry?
+
+=== layout: one-panel
+
+# Paracentric 4. Check the Two Products
+
+@body
+
+![Product 1 reads A B, centromere, C D E F G H D C, centromere, B A. Product 2 reads L K J I H G F E I J K L and has no centromere.](assets/inversion_chromosomes/paracentric_bpq_products.drawn.svg)
+
+- *Dicentric.* The two centromeres can be pulled toward opposite poles, forming an anaphase I bridge.
+- *Acentric.* The fragment has no centromere for spindle attachment.
+
+@speaker-notes
+
+The answer diagrams start at the blue ends. Read join 2 from right to left to get the order shown here.
+
+@citation
+
+[Practice the paracentric question](https://biologyproblems.org/genetics/topic09/#intact-gamete-chromosomes-after-crossing-over-in-a-paracentric-inversion).
+
+=== layout: one-panel
+
+# Pericentric 1. Compare the Gene Orders
+
+@body
+
+![The centromere is between E and F in the standard order and between F and E in the inverted order.](assets/inversion_chromosomes/pericentric_bpq_orders.drawn.svg)
+
+- E through H is inverted again. The centromere now lies *inside* that segment and reverses with it.
+
+=== layout: one-panel
+
+# Pericentric 2. Line Up the Crossover Site
+
+@body
+
+![E through H align after the lower chromatid is turned end for end. Both centromeres sit between E and F. The X is between F and G.](assets/inversion_chromosomes/pericentric_bpq_aligned.drawn.svg)
+
+- Turn the lower chromatid end for end. E through H and the two centromeres line up.
+- Which two chromatids form directly from one crossover between F and G?
+
+=== layout: one-panel
+
+# Pericentric 3. Follow the Two Joins
+
+@body
+
+![The solid line connects blue left to rust right. The dashed line connects rust left to blue right.](assets/inversion_chromosomes/pericentric_bpq_joins.drawn.svg)
+
+- Join 1 keeps one centromere. Follow the dashed line of join 2 and count its centromeres.
+- Check both products for segments that appear twice or are missing.
+
+=== layout: one-panel
+
+# Pericentric 4. Check the Two Products
+
+@body
+
+![Product 1 reads A B C D E, centromere, F G H D C B A. Product 2 reads L K J I H G F, centromere, E I J K L.](assets/inversion_chromosomes/pericentric_bpq_products.drawn.svg)
+
+- Each product has one centromere. Product 1 duplicates A–D and lacks I–L. Product 2 duplicates I–L and lacks A–D.
+
+@speaker-notes
+
+Both products are read from their blue ends. Each still carries one copy of E through H.
+
+@citation
+
+[Practice the pericentric question](https://biologyproblems.org/genetics/topic09/#crossover-products-and-intact-gamete-chromosomes-in-pericentric-inversions).

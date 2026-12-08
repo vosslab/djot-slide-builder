@@ -1,3 +1,19 @@
+## 2026-12-07
+
+### Additions and New Features
+
+- Add paracentric and pericentric BPQ walkthroughs to Genetics 13B, from aligning the inverted
+  loci to tracing both direct crossover products.
+- Add a BPQ walkthrough to Genetics 12D that traces the two direct products of unequal crossing
+  over between tandem repeats.
+
+### Fixes and Maintenance
+
+- Refresh the Genetics 13B-13D diagrams from SVG Creative Tools. Use longer chromosome arms,
+  matching marker cards and centromeres, and larger chromosome diagrams in the worked examples.
+- Restore the chromosome products in the reciprocal-translocation exercise and use consistent
+  numbering through the Drosophila and human 4;12 pairing and gamete exercises.
+
 ## 2026-12-05
 
 ### Behavior or Interface Changes

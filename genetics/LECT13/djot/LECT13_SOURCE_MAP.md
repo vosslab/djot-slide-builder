@@ -11,11 +11,18 @@
 
 The Chapter 9 masters use the reviewed drawings in `assets/inversion_chromosomes/` and
 `assets/translocation_chromosomes/`. Prototype identifiers follow the
-[chromosome review](../../../prototype/chromosome_review_part_02.djot). The synapsis overview
-and C60 come from the companion repository's
+[chromosome review](../../../prototype/chromosome_review_part_02.djot). The synapsis overview,
+position effect, Philadelphia chromosome, numbered complements, and segregation outcomes come
+from the companion repository's
 [chromosome review renderers](https://github.com/vosslab/svg-creative-tools/tree/main/illustrations/genetics/chromosome_review).
 Regenerate the two-chromatid classroom views with
 [inversion_alignments.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/inversions/inversion_alignments.py).
+The [BPQ walkthroughs](lect13b_inversion_meiosis_walkthroughs.djot) use
+`illustrations/genetics/inversions/inversion_meiosis_walkthrough.py` in SVG Creative Tools.
+The gene-order overviews, sparrow cross, balanced gametes, and 13C worked exercise come from
+[rearrangement_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/inversions_and_translocations/rearrangement_figures.py).
+The translocation stages, generic gametes, and chromosome 2 fusion build through
+[meiosis_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/meiosis_figures.py).
 
 | Current PDF pages | Prototype | Teaching check |
 | --- | --- | --- |
@@ -24,14 +31,22 @@ Regenerate the two-chromatid classroom views with
 | 13B / 12, 16-17 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |
 | 13B / 14 | Two-chromatid schematic after C56 | At metaphase I, spindle fibers from both poles attach to the dicentric product. The acentric product has zero attachments. |
 | 13B / 18 | Two-chromatid schematic after C58 | Each recombinant attaches to its own pole through one centromere and carries a duplication and deletion. |
-| 13B / 22-24 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
-| 13B / 35 | C60 | The inversion places w+ next to heterochromatin. |
+| 13B / 21-24 | BPQ paracentric worked example | Turn the lower chromatid, trace both joins at F-G, then count two and zero centromeres. |
+| 13B / 25-28 | BPQ pericentric worked example | Make the same F-G joins. Both products get one centromere and carry reciprocal duplications and deletions. |
+| 13B / 30-32 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
+| 13B / 43 | C60 | The inversion places w+ next to heterochromatin. |
+| 13B / 52-53 | Sparrow chromosome 2 | The white-striped parent carries 2m. Half the offspring inherit it. |
+| 13C / 8 | Balanced gametes | Alternate segregation produces two gametes of each balanced type. |
 | 13C / 10 | C61 | Chromosomes 9 and 22 exchange tips. The shorter derivative 22 is the Philadelphia chromosome. |
+| 13C / 11-25 | Rearrangement worksheet | Follow the two joins, then move the second centromere and count the centromeres in each product. |
+| 13D / 9-27 | Translocation pairing sequence | Colors trace the exchanged segments through the stages into the numbered quadrivalent. |
 | 13D / 29-30 | C62 | Four replicated chromosomes form the quadrivalent. The illustrated spindle sends 1 + 4 and 2 + 3 to opposite poles. |
+| 13D / 31-35 | Three segregation patterns | Follow the numbered chromosomes to the opposite poles for adjacent-1, adjacent-2, and alternate segregation. |
 | 13D / 41-43 | C63 overview and two detail views | The numbered Drosophila pairs show which gametes carry all the chromosome material. |
 | 13D / 44 | C64 | The normal Y belongs to the normal 2 + 3 pair. |
 | 13D / 50 | C65 | The human 4;12 exercise shows two balanced and four unbalanced gamete types. |
 | 13D / 54 | C66 | The long arms fuse near their centromeres. The short-arm product is usually lost. |
+| 13D / 55 | Human chromosome 2 fusion | Two ancestral chromosomes join at their telomeres, and one ancestral centromere becomes inactive. |
 | 13D / 58 | C67 | Three spindle orientations segregate the same replicated chromosome 14, chromosome 21, and fusion. |
 | 13D / 59-60 | C68 | The adjacent products are unbalanced. A gamete with both the fusion and a normal 21 can contribute to trisomy 21. |
 

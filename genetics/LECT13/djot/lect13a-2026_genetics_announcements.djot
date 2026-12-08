@@ -16,16 +16,46 @@ color-theme: genetics
 
 @body
 
-- Quiz 5
+- Group Quiz 5
 - Icebreaker and Announcements
 - [*Chapter 9: Chromosome Abnormalities, Continued*]{color=#24578F}
   - Inversions
-  - Translocations and Meiosis with Translocated Chromosomes
+  - Translocations and Meiosis
 - [*Chapter 10: Evolution and Population Genetics*]{color=#24578F}
   - Allele Frequencies
   - Hardy-Weinberg
   - Inbreeding
 - Closing Remarks
+
+=== include: repo:shared/today_is/december_08.djot
+
+=== layout: big-image
+
+@image
+
+![The Baker's Edge pan full of brownies, seen from above to show the zigzag walls.](assets/lect13a-2026_genetics_announcements/bakers_edge_brownie_pan.webp)
+
+@caption
+
+My Baker's Edge Original All Edges Brownie Pan
+
+@citation
+
+[Photo from Production Partners](https://www.production-partners.com/bakers-edge). [Product listing](https://www.amazon.com/dp/B07F1YQW72/).
+
+=== layout: big-image
+
+@image
+
+![Four Day Forecast](repo:shared/assets/weather_story/20261207a.webp)
+
+@caption
+
+Seasonable conditions will continue through the week with highs in the 40s and overnight lows in the 20s to lower 30s&#46; A few sprinkles or snowflakes cannot be ruled out on Thursday&#46; Otherwise&#44; this week will be dry&#46;
+
+@citation
+
+NWS Chicago, retrieved Dec 07, 2026: https://www.weather.gov/lot/weatherstory
 
 === layout: prompt
 
@@ -33,13 +63,11 @@ color-theme: genetics
 
 @prompt
 
-What is the best dish you can cook?
+What is the first thing you plan to do after finals are over?
 
 @examples
 
 State your name, major, and post-grad plans.
-
-- Dr. Voss\: Lasagne, waffles, teriyaki chicken.
 
 === layout: one-panel
 
@@ -47,9 +75,10 @@ State your name, major, and post-grad plans.
 
 @body
 
-- Cumulative final exam: December 15, during class.
-- Homework assignment 13 is due December 15.
-- Review your assignments and old quizzes before the exam.
+- [*Final exam*]{color=#D40000}
+  - Cumulative, in person during class
+- *Homework*
+  - Assignment 13 due
 
 @citation
 
@@ -57,7 +86,7 @@ https://vosslab.github.io/syllabus/fall_2026/genetics/SCHEDULE/
 
 === include: repo:evergreen/youtube_channel.djot
 
-=== include: repo:shared/stump_the_vibe_coder/vZEFFYfcQMs.djot
+=== include: repo:shared/stump_the_vibe_coder/GKElmuJe0DQ.djot
 
 === include: repo:genetics/evergreen/course_information.djot
 
@@ -178,7 +207,26 @@ hidden: true
 
 === include: repo:genetics/evergreen/course_evaluations.djot
 
-=== include: repo:genetics/LECT12/djot/course_evaluation_status_20261201.djot
+=== layout: one-panel
+
+# Course Evaluation Response Rate
+
+@body
+
+## Genetics as of December 7
+
+{column-widths="1,1,1" border=none text-align=center background-color=#D6E5F5 padding="7pt 10pt"}
+| Response rate | Responses | Final questions |
+| --- | --- | --- |
+| [*55%*]{font-size=42pt color=#24578F} | [*6 of 11*]{font-size=42pt color=#24578F} | [*94*]{font-size=42pt color=#24578F} |
+
+If all 11 students respond, the final drops to [*89 questions*]{color=#24578F}.
+
+[*Closes Sunday, December 13.*]{color=#D40000}
+
+[*roosevelt.campuslabs.com/eval-home/*](https://roosevelt.campuslabs.com/eval-home/)
+
+I can see only the overall response rate.
 
 === include: repo:evergreen/natural_science_club.djot
 hidden: true

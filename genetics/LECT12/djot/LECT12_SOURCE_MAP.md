@@ -9,6 +9,11 @@
 | [lect12c-chromo_alter_1-deletions.djot](lect12c-chromo_alter_1-deletions.djot) | Chromosome deletions |
 | [lect12d-chromo_alter_2-duplications.djot](lect12d-chromo_alter_2-duplications.djot) | Chromosome duplications |
 
+12D has 42 slides. Pages 8-11 follow the
+[BPQ unequal crossing-over example](https://biologyproblems.org/genetics/topic09/#chromatid-products-of-unequal-crossing-over-in-tandem-repeats)
+from the three-copy parents to the two-copy and four-copy products. SVG Creative Tools generates
+the four figures with `illustrations/genetics/duplications/duplication_meiosis_walkthrough.py`.
+
 Chromosome inversions moved to [Lecture 13B](../../LECT13/djot/lect13b-chromo_alter_3-inversion.djot)
 for December 8.
 Polyploidy moved to [Lecture 10D](../../LECT10/djot/lect10d-polyploidy.djot).

@@ -66,6 +66,58 @@ A duplication repeats a chromosomal segment.
 
 === layout: one-panel
 
+# 1. Find the Tandem Repeat
+
+@body
+
+![The upper chromatid reads A B, centromere, C DE DE DE F G H. The lower chromatid has the same order in lowercase.](assets/lect12d-chromo_alter_2-duplications/duplication_bpq_orders.drawn.svg)
+
+- Both chromatids start with three copies of the same two-locus repeat. White zigzags mark each copy's boundaries.
+- Uppercase DE comes from the blue chromatid. Lowercase de comes from the rust chromatid.
+
+=== layout: one-panel
+
+# 2. Locate the Unequal Crossover
+
+@body
+
+![The lower chromatid is shifted left by one repeat. The X marks the gap after the first upper copy and the gap after the second lower copy.](assets/lect12d-chromo_alter_2-duplications/duplication_bpq_aligned.drawn.svg)
+
+- Shift the lower chromatid left by one repeat. The gap after upper copy 1 lines up with the gap after lower copy 2.
+- Which two chromatids form directly from the crossover at the X?
+
+@speaker-notes
+
+Pause here for students to predict the two gene orders. Only the participating nonsister chromatids are shown.
+
+=== layout: one-panel
+
+# 3. Trace the Reciprocal Joins
+
+@body
+
+![The solid line joins upper left to lower right. The dashed line joins lower left to upper right.](assets/lect12d-chromo_alter_2-duplications/duplication_bpq_joins.drawn.svg)
+
+- Join 1 connects the blue left piece with one DE to the rust right piece with one de.
+- Follow join 2 along the dashed line. How many repeat copies does it carry?
+
+=== layout: one-panel
+
+# 4. Count the Repeat Copies
+
+@body
+
+![Product 1 reads A B, centromere, C DE de f g h. Product 2 reads a b, centromere, c de de DE DE F G H.](assets/lect12d-chromo_alter_2-duplications/duplication_bpq_products.drawn.svg)
+
+- Join 1 gives *two copies* (1 + 1). Join 2 gives *four copies* (2 + 2).
+- Each product retains one centromere. The two chromatids outside the crossover still have three copies each.
+
+@citation
+
+[Practice the BPQ unequal crossing-over question](https://biologyproblems.org/genetics/topic09/#chromatid-products-of-unequal-crossing-over-in-tandem-repeats).
+
+=== layout: one-panel
+
 
 @body
 

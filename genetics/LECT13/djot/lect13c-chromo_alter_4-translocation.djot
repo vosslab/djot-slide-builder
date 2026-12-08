@@ -49,7 +49,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect13c-chromo_alter_4-translocation/translocation_overview.drawn.svg)
+![The blue and red chromosomes exchange tips. Each product keeps a centromere and contains material from both chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation_overview.drawn.svg)
 
 A translocation moves a segment from one chromosome to a nonhomologous chromosome.
 
@@ -65,32 +65,37 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 - (B) Heterozygous reciprocal translocation, in which two non-homologous chromosomes (the two at the top) have interchanged terminal segments.
 - (C) Homozygous reciprocal translocation.
 
-=== layout: two-panels
+=== layout: four-panels
 
-# *Semi-sterility*
+# *Semisterility*
 
-@left
+@top-left
 
-![Slide image 3](assets/lect13c-chromo_alter_4-translocation/translocation-heterozygote.drawn.svg)
+*Translocation heterozygote*
 
-![Slide image 4](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
+![Two rearranged and two normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/translocation-heterozygote.drawn.svg)
 
-![Slide image 5](assets/lect13c-chromo_alter_4-translocation/image_005.png)
+@top-right
 
-@right
+*Balanced gametes*
 
-- half the gametes will be incapable of contributing to the next generation, a condition known as semisterility or &#8220;half sterility.&#8221;
-  - In plants, the 50 percent unbalanced meiotic products from segregation generally abort at the gametic stage.
-  - In animals, however, the duplication&#8211;deletion products are viable as gametes but lethal to the zygote.
+![Gametes containing either both derivative chromosomes or both normal chromosomes.](assets/lect13c-chromo_alter_4-translocation/balanced-four-gametes.drawn.svg)
+
+@bottom-left
+
+![An ear of corn with gaps between kernels.](assets/lect13c-chromo_alter_4-translocation/image_005.png)
+
+@bottom-right
+
+- If half the gametes are unbalanced and contribute no offspring, the result is *semisterility*.
+- Unbalanced products may abort as gametes or fail after fertilization.
 
 === layout: one-panel
-@replaceme
-
 # *Disorders Caused by Translocations*
 
 @body
 
-![Slide image 6](assets/lect13c-chromo_alter_4-translocation/blood-cell-comparison.drawn.svg)
+![Schematic blood-cell mixtures for normal blood and leukemia.](assets/lect13c-chromo_alter_4-translocation/blood-cell-comparison.drawn.svg)
 
 - Certain cancers, including chronic myelogenous leukemia (CML), are caused by translocations of chromosomes
 
@@ -106,207 +111,159 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
 
 === layout: one-panel
 
+# *Chromosome Rearrangement Exercise*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
+![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Really five questions\:
-- (a) C-E inversion\: A B E D C F G
-- (b) C-E deletion\: A B F G
+- What is the new gene order after an inversion from C through E?
+- What is the new gene order if C through E is deleted instead?
+- What products can form after breaks at E|F and S|T?
 
 === layout: one-panel
 
+# *Inversion and Deletion Products*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- My technique is add telomeres (\*\*) to the ends of the chromosomes, because telomeres (\*\*) cannot link up to the center of another chromosome.
-- \*\*ABCDE|FG\*\* and
-- \*\*MNOPQRS|TUV\*\*
+- Original order\: A B C D E F G
+- Invert C through E\: A B E D C F G
+- Delete C through E\: A B F G
 
 === layout: one-panel
 
+# *Mark the Breaks and Telomeres*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
+![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
 
-- Reciprocal translocation of two chromosomes.
-- There are two possible ways for the translocation to happen
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- There are two possible ways for the translocation to happen
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-
-- #1
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- There are two possible ways for the translocation to happen
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-- [\*\*ABCDE-SRQPONM\*\*]{color=red}
-- [\*\*GF-TUV\*\*]{color=#355269}
-
-- #1
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- There are two possible ways for the translocation to happen
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-
-- #2
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- There are two possible ways for the translocation to happen
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-- [\*\*ABCDE-TUV\*\*]{color=orange}
-- [\*\*MNOPQRS-FG\*\*]{color=#1E6A39}
-
-- #2
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- For the reciprocal translocation of two chromosomes.
-- One product solution is...
-- [\*\*ABCDE-TUV\*\*]{color=orange}  and [\*\*MNOPQRS-FG\*\*]{color=#1E6A39}
-- Another product solution is...
-- [\*\*ABCDE-SRQPONM\*\*]{color=red}  and [\*\*GF-TUV\*\*]{color=#355269}
-- The telomeres are always attached to A, G, M, and V.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Reciprocal translocation of two chromosomes.
-- 	\*\*ABCDE &#8211;  &#8211; FG\*\*
-- \*\*MNOPQRS &#8211; &#8211; TUV\*\*
-- TUV[\*\*]{color=red} &#8211; FG\*\*
-- Cannot happen because the telomeres would be in the center of the chromosome.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- Last question\: which product pairs are genetically stable?
-- Pair 1\: [\*\*ABCDE-TUV\*\*]{color=orange}  and [\*\*MNOPQRS-FG\*\*]{color=#1E6A39}
-- Pair 2\: [\*\*ABCDE-SRQPONM\*\*]{color=red}  and [\*\*GF-TUV\*\*]{color=#355269}
-- [It depends on the location of the centromeres!]{color=red}
-- [The problem does not tell us]{color=purple} the centromere locations&#8230; so let&#8217;s [pretend]{color=red} the centromeres are between C#D and P#Q
+- First cut\: A B C D E | F G
+- Second cut\: M N O P Q R S | T U V
+- The telomere caps stay next to A, G, M, and V. Join the broken ends.
 
 === layout: one-panel
 
+# *Two Possible Exchanges*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
+![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
 
-- [The problem does not tell us]{color=purple} the centromere locations&#8230; so let&#8217;s [pretend]{color=red} the centromeres are between C#D and P#Q
-- Pair 1\: [\*\*ABC]{color=orange}#[DE-TUV\*\*]{color=orange}  and [\*\*MNOP]{color=#1E6A39}#[QRS-FG\*\*]{color=#1E6A39}
-- Pair 2\: [\*\*ABC]{color=red}#[DE-SRQ]{color=red}#[PONM\*\*]{color=red}  and [\*\*GF-TUV\*\*]{color=#355269}
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
-
-- [The problem does not tell us]{color=purple} the centromere locations&#8230; so let&#8217;s [pretend]{color=red} the centromeres are between C#D and P#Q
-- Pair 1\: [\*\*ABC]{color=orange}#[DE-TUV\*\*]{color=orange}  and [\*\*MNOP]{color=#1E6A39}#[QRS-FG\*\*]{color=#1E6A39}
-- Pair 2\: [\*\*ABC]{color=red}#[DE-SRQ]{color=red}#[PONM\*\*]{color=red}  and [\*\*GF-TUV\*\*]{color=#355269}
-- Pair 1 has both monocentric chromosomes, this is good.
-- Pair 2 has one dicentric and one acentric, this is genetically unstable
+- The four broken ends must rejoin to make two products.
+- How can you make two different pairs while keeping the telomeres at the outer ends?
 
 === layout: one-panel
 
+# *Predict Pair 1*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
+![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
 
-- [Another one]{color=purple}&#8230; so let&#8217;s [pretend]{color=red} the centromeres are between C#D and T#U
-- Pair 1\: [\*\*ABC]{color=orange}#[DE-T]{color=orange}#[UV\*\*]{color=orange}  and [\*\*MNOPQRS-FG\*\*]{color=#1E6A39}
-- Pair 2\: [\*\*ABC]{color=red}#[DE-SRQPONM\*\*]{color=red}  and [\*\*GF-T]{color=#355269}#[UV\*\*]{color=#355269}
-- Pair 1 has one dicentric and one acentric, this is genetically unstable
-- Pair 2 has both monocentric chromosomes, this is good.
-- It switched!
+Join the left piece of each chromosome to the right piece of the other.
 
 === layout: one-panel
 
+# *Pair 1 Products*
 
 @body
 
-![Slide image 8](assets/lect13c-chromo_alter_4-translocation/image_008.png)
+![Pair 1 joins ABCDE to TUV and MNOPQRS to FG.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_1.drawn.svg)
 
-- Summary
-- (a) C-E inversion\: A B E D C F G
-- (b) C-E deletion\: A B F G
-- (c) A B C D E / T U V and M N O P Q R S / F G
-- or A B C D E / S R Q P O M N and  V U T / F G
-- (d) two monocentric -OR- dicentric and acentric pair
-- (e) only monocentric chromosomes are stable
+Each product contains one left piece and one right piece.
+
+=== layout: one-panel
+
+# *Predict Pair 2*
+
+@body
+
+![Two original chromosomes with gene orders ABCDEFG and MNOPQRSTUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_parents.drawn.svg)
+
+Try joining the two left pieces. Which piece needs to turn around so the broken ends can meet?
+
+=== layout: one-panel
+
+# *Pair 2 Products*
+
+@body
+
+![Pair 2 joins ABCDE to SRQPONM and GF to TUV.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_pair_2.drawn.svg)
+
+One product joins the two left pieces. The other joins the two right pieces.
+
+=== layout: one-panel
+
+# *Compare Both Product Pairs*
+
+@body
+
+| Pair | Product 1 | Product 2 |
+| --- | --- | --- |
+| 1 | ABCDE-TUV | MNOPQRS-FG |
+| 2 | ABCDE-SRQPONM | GF-TUV |
+
+Both pairs retain telomeres next to A, G, M, and V.
+
+=== layout: one-panel
+
+# *An Invalid Join*
+
+@body
+
+- The cut end of TUV is next to T. The cut end of FG is next to F.
+- In TUV-FG, V would meet F, placing V's telomere inside the chromosome.
+
+=== layout: one-panel
+
+# *Which Pair Can Segregate Normally?*
+
+@body
+
+- The original exercise gives the break locations. Predicting segregation also requires the centromere locations.
+- Start by putting one centromere between C and D and the other between P and Q.
+
+=== layout: one-panel
+
+# *Count the Centromeres at C-D and P-Q*
+
+@body
+
+![With centromeres at C-D and P-Q, pair 1 has one per product. Pair 2 has two on one product and zero on the other.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_pq.drawn.svg)
+
+Which pair has one centromere on each product?
+
+=== layout: one-panel
+
+# *Pair 1 Has One Centromere per Product*
+
+@body
+
+![With centromeres at C-D and P-Q, pair 1 has one per product. Pair 2 has two on one product and zero on the other.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_pq.drawn.svg)
+
+Pair 2 has a dicentric chromosome and an acentric fragment.
+
+=== layout: one-panel
+
+# *Move the Second Centromere to T-U*
+
+@body
+
+![With centromeres at C-D and T-U, pair 2 has one per product. Pair 1 has two on one product and zero on the other.](assets/lect13c-chromo_alter_4-translocation/translocation_exercise_site_tu.drawn.svg)
+
+Pair 2 now has one centromere per product. Pair 1 has the dicentric and acentric products.
+
+=== layout: one-panel
+
+# *Breaks, Telomeres, and Centromeres*
+
+@body
+
+- Reversing or deleting C through E gives ABEDCFG or ABFG, respectively.
+- Exchanging the broken ends can produce two different reciprocal pairs.
+- Track the telomeres and count the centromeres to predict which pair can segregate normally.
 
 === layout: one-panel
 
@@ -323,8 +280,6 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
   - E. ABWXYZ
 
 === layout: one-panel
-@replaceme
-
 # *Typical Quiz Question*
 
 @body
@@ -338,7 +293,7 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
   - D. [BA\*]{color=purple}&#8211;[\*ZYXW]{color=orange}
   - E. [\*AB]{color=purple}&#8211;[WXYZ\*]{color=orange}
 
-- [Answer\: D]{color=red}
+- [Answer\: D]{color=red}. BA and ZYXW would join at the A and Z telomeres.
 
 === layout: one-panel
 
@@ -355,8 +310,6 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
   - E. HJKYX
 
 === layout: one-panel
-@replaceme
-
 # *Typical Quiz Question*
 
 @body
@@ -369,7 +322,7 @@ The shorter derivative 22 is the *Philadelphia chromosome*, a hallmark of chroni
   - D. [\*KJH]{color=blue}&#8211;[WTSRQ\*]{color=#B47804}
   - E. [HJK\*]{color=blue}&#8211;[\*YX]{color=#B47804}
 
-- [Answer\: E]{color=red}
+- [Answer\: E]{color=red}. HJK and YX would join at the K and Y telomeres.
 
 === layout: bookend
 

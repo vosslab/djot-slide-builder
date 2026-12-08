@@ -31,7 +31,7 @@
 
 @body
 
-![Slide image 1](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation_overview.drawn.svg)
+![A blue chromosome and a red chromosome exchange tips. Each derivative keeps a centromere.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/translocation_overview.drawn.svg)
 
 A translocation moves a segment from one chromosome to a nonhomologous chromosome.
 
@@ -227,23 +227,15 @@ A translocation moves a segment from one chromosome to a nonhomologous chromosom
 
 ![Pairing stage 24](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-24.drawn.svg)
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Time for Cell Division*
+# *The Four-Way Junction*
 
-@left
+@body
 
-![Pairing stage 25](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-25.drawn.svg)
+![Four replicated chromosomes pair at the regions they share, with one centromere belt on each sister pair.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-stage-25.drawn.svg)
 
-@right
-
-- All homologous regions are paired creating a complex four-way chromosome junction
-
-- The resulting gametes will be determined by how the spindles pull apart the centromeres
-
-
-
-
+- The spindle can pull the four chromosomes toward opposite poles in three different arrangements.
 
 === layout: section
 
@@ -284,171 +276,121 @@ The spindle at right shows alternate segregation.
 
 @body
 
-![Slide image 6](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
+![Adjacent-1, adjacent-2, and alternate group the numbered chromosomes differently at opposite poles.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Three Forms of Meiosis for Translocation Heterozygote*
+# *Which Centromeres Go to the Same Pole?*
 
-@left
+@body
 
-![Slide image 6](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
+![The three orientations pair 1 with 2, 3, or 4, respectively.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
 
-- Spindles bind to closest centromeres
-- 1+2 and 3+4 stay together
-
-@right
-
-- Alternate
-  - left binds to 1+4
-  - right binds to 2+3
-- Spindles have two possible choices
-
-- Spindles bind to closest centromeres
-- 1+3 and 2+4 stay together
+- In alternate segregation, one pole receives 1 + 4 and the other receives 2 + 3.
 
 === layout: section
 
 # Determine the Possible Gametes
 
-=== layout: four-panels
+=== layout: two-panels
+
+# *Rules of the Three Forms*
+
+@left
+
+![Four paired chromosomes numbered 1 to 4. The blue and red regions align at the junction.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-flat.drawn.svg)
+
+@right
+
+- 1 and 4 carry the exchanged pieces. 2 and 3 are normal.
+
+| Segregation | Opposite poles receive |
+| --- | --- |
+| Adjacent-1 | 1 + 2 and 3 + 4 |
+| Adjacent-2 | 1 + 3 and 2 + 4 |
+| Alternate | 1 + 4 and 2 + 3 |
+
+=== layout: image-comparison
+
+# *Two Gamete Types from Each Form*
 
 @top-left
 
-*Rules of the Three Forms*
-
-Setup\: [1\: transl.]{color=#FF00FF} with [red]{color=red} [centromere]{color=red}
-
-2\: normal with [blue centromere]{color=#0066FF}
-
-3\: normal with [red centromere]{color=red}
-
-[4\: transl.]{color=#FF00FF} with [blue centromere]{color=#0066FF}
+![Three orientations of the four chromosomes at meiosis I.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
 
 @top-right
 
-Non-pairing\: 1 does not share DNA with 4; 2 does not share DNA with 3
-
-Pairing\: 1 pairs with 2 and 3; 2 pairs with 1 and 4; 3 pairs with 1 and 4; 4 pairs with 2 and 3
+![The four gametes produced by each orientation, with two of each type.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
 
 @bottom-left
 
-Numbers are arbitrary, but we'll stick with them to avoid confusion.
-
-| Adjacent-1 | [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF} |
-| Adjacent-2 | [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF} |
-| Alternate | [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3 |
+Each spindle orientation sends two chromosomes to each pole.
 
 @bottom-right
 
-![Slide image 7](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/pairing-flat.drawn.svg)
-
-=== layout: two-panels
-
-# *Each Form produces only two different gametes*
-
-@left
-
-![Slide image 8](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
-
-@right
-
-![Slide image 8](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
-
-- 50% are alternate
-
-=== layout: two-panels
-
-# *Each Form produces only two different gametes*
-
-@left
-
-![Slide image 8](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
-
-@right
-
-![Slide image 8](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/segregation-three-forms.drawn.svg)
-
-- unbalanced
-
-- balanced
-
-- 50% are alternate
+Each meiosis produces two gametes of each type. Assume 50% of meioses use alternate segregation in this example.
 
 === layout: one-panel
 
-# *Balancing Translocation*
+# *Balanced and Unbalanced Gametes*
 
 @body
 
-- [*balanced translocation*]{underline=true} &#8211; non-homologous chromosomes interchange parts, but all parts are present
-- [*unbalanced translocation*]{underline=true} &#8211; some or part of the genome is missing.
-  - unbalanced gametes tend to lead to  arrested embryos, failed implantation or spontaneous abortion.
+![Each adjacent and alternate column contains two gamete types.](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
 
-=== layout: stacked-panels
+- Alternate gametes contain both derivatives or both normal chromosomes.
+- Each adjacent gamete has too much material from one region and too little from another.
 
+=== layout: one-panel
 
-@top
+# *Balanced and Unbalanced Translocations*
 
-![Slide image 9](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/image_009.png)
+@body
 
-@bottom
-
-![Slide image 10](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/ruby-male.drawn.svg)
-
-=== layout: four-panels
-
-@top-left
-
-*Rules of the Three Forms*
-
-Old Setup\: [1\: transl.]{color=#FF00FF} with [red]{color=red} [centromere]{color=red}
-
-2\: normal with [blue centromere]{color=#0066FF}
-
-3\: normal with [red centromere]{color=red}
-
-[4\: transl.]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-
-@top-right
-
-New Setup\: [1\: X-2]{color=#FF00FF} with [red-like centromere]{color=red}
-
-2\: 2 with [blue centromere]{color=#0066FF}
-
-3\: Y with [red centromere]{color=red}
-
-[4\: 2-X]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-
-@bottom-left
-
-Double check pairing system &#8594;
-
-Non-pairing\: 1 does not share DNA with 4; 2 does not share DNA with 3
-
-Pairing\: 1 pairs with 2 and 3; 2 pairs with 1 and 4; 3 pairs with 1 and 4; 4 pairs with 2 and 3
-
-@bottom-right
-
-![Source-associated chromosome components](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/lect13d_p1_numbered_ruby.drawn.svg)
+- [*Balanced translocation*]{underline=true}. Nonhomologous chromosomes exchange material, and all regions are still present in their original copy numbers.
+- [*Unbalanced translocation*]{underline=true}. Some regions are duplicated or missing.
+- These imbalances may prevent normal development after fertilization.
 
 === layout: two-panels
 
+# *Ruby Eyes and Dumpy Wings in Drosophila*
 
 @left
 
-![Slide image 10](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/ruby-male.drawn.svg)
+- Ruby eyes (_rb_) and dumpy wings (_dp_) are recessive. _rb_ is X-linked and _dp_ is on chromosome 2.
+- Cross this balanced X;2 carrier with a ruby, dumpy female. Assume no crossing over in the male.
+- Predict the offspring phenotypes and proportions.
 
 @right
 
-![Slide image 10](repo:genetics/LECT13/djot/assets/lect13d-meiosis_translocation/gamete-products.drawn.svg)
+![The four paternal chromosomes include der(X), der(2), normal 2, and normal Y. Locus cards mark their ruby and dumpy alleles.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
 
-- [1]{color=#FF00FF}
-- 3
-- [4]{color=#FF00FF}
-- 2
+=== layout: two-panels
 
-- 50% are alternate
+# *Pairing the Numbered Drosophila Chromosomes*
+
+@left
+
+![The Drosophila complement labels derivative X as 1, normal chromosome 2 as 2, normal Y as 3, and derivative chromosome 2 as 4.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
+
+@right
+
+- 1 pairs with 2 and 3 where regions match.
+- 4 also pairs with 2 and 3.
+- 1 and 4 lack matching regions in this model. So do 2 and 3.
+
+=== layout: two-panels
+
+# *Predict the Drosophila Gametes*
+
+@left
+
+![Drosophila chromosomes 1 through 4 with the exchanged tips visible.](assets/translocation_chromosomes/drosophila_complement.drawn.svg)
+
+@right
+
+- What chromosome pairs can a sperm receive after each of the three segregation patterns?
+- Which pairs contain a full set of chromosome material?
 
 === layout: one-panel
 
@@ -497,109 +439,45 @@ Pairing\: 1 pairs with 2 and 3; 2 pairs with 1 and 4; 3 pairs with 1 and 4; 4 pa
 | 1 + 4 (derivative X and 2) | rb+, dp+ | 50% wild-type females |
 
 === layout: two-panels
-@replaceme
 
+# *Sperm from a Balanced 4;12 Translocation*
 
 @left
 
-- A phenotypically normal prospective couple seeks genetic counseling because the man knows that he has a translocation of a portion of his chromosome 4 that has been exchanged with a portion of his chromosome 12.
-- Although his translocation is balanced, he and his wife want to know the probability that his sperm will be abnormal.
-  - Assume that all gametes produce viable sperm, even if genetic material is missing
+- A man with a balanced reciprocal translocation between chromosomes 4 and 12 has no symptoms.
+- Suppose all meiotic products can become viable sperm, even when they have extra or missing DNA.
+- What kinds of sperm would you predict?
+
 @right
 
-- What is your prognosis regarding his sperm?
-  - A. None will carry the translocation.
-  - B. 1/4 will be wildtype, 1/4 will have translocated chromosomes, and 1/2 will have both wildtype and translocated chromosomes.
-  - C. 1/2 will be wildtype and 1/2 will have the translocation.
-  - D. All will carry the same translocation as the father.
-
-- [Answer\: B]{color=red}
-
-- 4
-
-- 12
-
-- 4
-
-- 4
-
-- 12
+- A. No sperm carry a derivative.
+- B. One quarter normal, one quarter balanced translocation, and one half unbalanced.
+- C. One half normal and one half balanced translocation.
+- D. All sperm carry the same translocation as the father.
 
 === layout: two-panels
-@replaceme
 
-# *Rules of the Three Forms*
+# *Pairing in the 4;12 Translocation*
 
 @left
 
-- Situation\:
-  - translocation of a portion of his chromosome 4 that has been exchanged with a portion of his chromosome 12.
-  - translocation is balanced
-- Setup\:
-  - [1\: transl.]{color=#FF00FF} with [red centromere]{color=red}
-  - 2\: normal with [blue centromere]{color=#0066FF}
-  - 3\: normal with [red centromere]{color=red}
-  - [4\: transl.]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-- Double check pairing system &#8594;
+![Chromosomes 1 and 4 are derivative 4 and derivative 12. Chromosomes 2 and 3 are normal 12 and normal 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
 
 @right
 
-- Non-pairing\:
-  - 1 does not share DNA with 4
-  - 2 does not share DNA with 3
-- Pairing\:
-  - 1 pairs with 2 and 3
-  - 2 pairs with 1 and 4
-  - 3 pairs with 1 and 4
-  - 4 pairs with 2 and 3
-
-- 4
-
-- 12
-
-- 4
-
-- 12
-
-- 4
+- Derivative 4 (1) pairs with normal 12 (2) and normal 4 (3) along matching regions.
+- Derivative 12 (4) also pairs with both normal chromosomes.
+- 1 and 4 lack matching regions. So do 2 and 3.
 
 === layout: two-panels
-@replaceme
 
-# *Rules of the Three Forms*
+# *Predict the 4;12 Gametes*
 
 @left
 
-- Setup\:
-  - [1\: 4-12]{color=#FF00FF} with [red centromere]{color=red}
-  - 2\: normal 4 with [blue centromere]{color=#0066FF}
-  - 3\: normal 12 with [red centromere]{color=red}
-  - [4\: 12-4]{color=#FF00FF} with [blue centromere]{color=#0066FF}
-- Double check pairing system &#8594;
+![The two normal and two derivative chromosomes of the 4;12 carrier, numbered 1 through 4.](assets/translocation_chromosomes/human_4_12_complement.drawn.svg)
 
 @right
 
-- Non-pairing\:
-  - 1 does not share DNA with 4
-  - 2 does not share DNA with 3
-- Pairing\:
-  - 1 pairs with 2 and 3
-  - 2 pairs with 1 and 4
-  - 3 pairs with 1 and 4
-  - 4 pairs with 2 and 3
-
-- [1]{color=#FF00FF}
-- 2
-- 3
-- [4]{color=#FF00FF}
-
-- 4
-
-- 12
-
-- 4
-
-- 4
-
-- 12
-
+- Which chromosome pairs go to opposite poles during adjacent-1, adjacent-2, and alternate segregation?
+- Which gametes have one copy of every region of both chromosomes?

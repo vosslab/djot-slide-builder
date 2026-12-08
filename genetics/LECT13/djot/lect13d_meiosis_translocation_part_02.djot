@@ -1,6 +1,6 @@
 === layout: one-panel
 
-# Possible gametes
+# Possible Gametes
 
 @body
 
@@ -8,7 +8,7 @@
 
 === layout: one-panel
 
-# Possible gametes
+# Possible Gametes
 
 @body
 
@@ -23,85 +23,23 @@
 ![Six sperm types. Alternate segregation yields a normal pair or both derivative chromosomes. Adjacent segregation yields four unbalanced pairs.](assets/translocation_chromosomes/human_4_12_gametes.drawn.svg)
 
 === layout: one-panel
-@replaceme
 
+# *Adjacent and Alternate Gametes*
 
 @body
 
-- [Adjacent-1 (25%)]{color=blue}
-  - [1]{color=#FF00FF} + 2 &#8596; 3 + [4]{color=#FF00FF}
-
-- [Adjacent-2 (25%)]{color=blue}
-  - [1]{color=#FF00FF} + 3 &#8596; 2 + [4]{color=#FF00FF}
-
-- [Alternate (50%)]{color=#800080}
-  - [1]{color=#FF00FF} + [4]{color=#FF00FF} &#8596; 2 + 3
-
-- 12
-
-- 4
-
-- 4
-
-- 4
-
-- [25% normal]{color=#00CC00}
-
-- 12
-
-- 12
-
-- 4
-
-- 12
-
-- 4
-
-- 4
-
-- 12
-
-- 4
-
-- 4
-
-- 4
-
-- 12
-
-- [25% translocated]{color=#CC00CC}
-
-- [Adjacent gametes]{color=blue} have both missing portions and duplicate portions of the chromosomes
-- [Alternate gametes]{color=#800080} have exactly 100% of the genome; but the chromosomes might be scrambled
+- *Adjacent-1* gives 1 + 2 or 3 + 4. *Adjacent-2* gives 1 + 3 or 2 + 4.
+- Each adjacent product has a duplicated region and a missing region.
+- *Alternate* gives 1 + 4 (both derivatives) or 2 + 3 (both normal). Both products have one copy of each region.
 
 === layout: one-panel
-@replaceme
 
+# *Answer to the 4;12 Sperm Question*
 
 @body
 
-- A phenotypically normal prospective couple seeks genetic counseling because the man knows that he has a translocation of a portion of his chromosome 4 that has been exchanged with a portion of his chromosome 12.
-- Although his translocation is balanced, he and his wife want to know the probability that his sperm will be abnormal.
-  - Assume that all gametes produce viable sperm, even if genetic material is missing
-- What is your prognosis regarding his sperm?
-  - [A. None will carry the translocation.]{color=#DDDDDD}
-  - B. 1/4 will be normal,
-    - 1/4 will have translocated chromosomes, and
-    - 1/2 will have both normal and translocated chromosomes
-  - [C. 1/2 will be normal and 1/2 will have the translocation.]{color=#DDDDDD}
-  - [D. All will carry the same translocation as the father.]{color=#DDDDDD}
-
-- [Answer\: B]{color=red}
-
-- 4
-
-- 12
-
-- 4
-
-- 4
-
-- 12
+- *B.* With the assumed segregation frequencies, 25% of sperm are normal, 25% carry both derivatives, and 50% are unbalanced.
+- A balanced sperm carrying both derivatives has one copy of every region of chromosomes 4 and 12.
 
 === layout: section
 
@@ -121,44 +59,36 @@
 - The short arms form a small product that is usually lost.
 - A fusion involving chromosome 21 can lead to Down syndrome in offspring.
 
-=== layout: two-panels
-
-@left
-
-- Chimpanzee
-- Gorilla &#8211; have
-- 48 chromosomes
-
-![Slide image 19](assets/lect13d-meiosis_translocation/human_chromosome_2_fusion.drawn.svg)
-
-@right
-
-*The proposed mechanism for the creation of the long human chromosome 2 by fusion of two shorter chromosomes*
-
-- A chromosome with two functional centromeres cannot persist for very long.
-  - Genetically unstable
-- The centromere in the long arm became inactivated.
-- No obvious indication of the inactivated centromere remains.
-
 === layout: one-panel
-@replaceme
 
+# *How Human Chromosome 2 Formed*
 
 @body
 
-![Slide image 20](assets/lect13d-meiosis_translocation/image_020.png)
+![Two ancestral chromosomes fuse at their telomeres. One centromere becomes inactive and is marked by a dashed collar.](assets/lect13d-meiosis_translocation/human_chromosome_2_fusion.drawn.svg)
 
-- Which human chromosomes have the potential for a Robertsonian translocation?
+- Chimpanzees and gorillas have 48 chromosomes. In the human lineage, these two ancestral chromosomes joined end to end.
+- One ancestral centromere became inactive after the fusion.
 
 === layout: one-panel
-@replaceme
 
+# *Find the Acrocentric Chromosomes*
 
 @body
 
-![Slide image 20](assets/lect13d-meiosis_translocation/image_020.png)
+![Banded human chromosome chart showing the positions of the centromeres and the relative p- and q-arm lengths.](assets/lect13d-meiosis_translocation/image_020.png)
 
-- 13, 14, 15, 21 and 22 are the most acrocentic human chromosomes with potential for Robertsonian translocations
+- Which autosomes have a very short p arm and can participate in a Robertsonian translocation?
+
+=== layout: one-panel
+
+# *Human Acrocentric Autosomes*
+
+@body
+
+![Banded human chromosome chart for identifying 13, 14, 15, 21, and 22.](assets/lect13d-meiosis_translocation/image_020.png)
+
+- Chromosomes *13, 14, 15, 21, and 22* can participate. Look for the very short p arms above the centromeres.
 
 === layout: one-panel
 

@@ -49,7 +49,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect13b-chromo_alter_3-inversion/inversion_overview.drawn.svg)
+![The sequence ABCDEFGH becomes ADCBEFGH. The centromere stays between E and F.](assets/lect13b-chromo_alter_3-inversion/inversion_overview.drawn.svg)
 
 - An inversion reverses a segment within a chromosome.
 
@@ -153,21 +153,25 @@ color-theme: genetics
 
 ![A pairs with A and D with D on the flanks. B and C pair in the loop. Both centromeres sit inside the loop.](assets/inversion_chromosomes/pericentric_alignment.drawn.svg)
 
-- In prophase I, B and C pair inside the loop. The centromeres sit *inside* the loop, between B and C.
+- In prophase I, B and C pair inside the loop. The centromeres sit *inside* the inverted interval.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # *Find the centromeres*
 
-@left
+@top-left
 
 ![Paracentric example with both centromeres outside the loop.](assets/inversion_chromosomes/paracentric_alignment.drawn.svg)
 
-*Paracentric.* Both centromeres are outside.
-
-@right
+@top-right
 
 ![Pericentric example with both centromeres inside the loop.](assets/inversion_chromosomes/pericentric_alignment.drawn.svg)
+
+@bottom-left
+
+*Paracentric.* Both centromeres are outside.
+
+@bottom-right
 
 *Pericentric.* Both centromeres are inside.
 
@@ -197,6 +201,8 @@ color-theme: genetics
 
 - [*Paracentric*]{color=red}. The centromeres are outside the loop. One recombinant gets both centromeres and the other gets none.
 - [*Pericentric*]{color=red}. The centromeres are inside the loop. Each recombinant gets one centromere and carries a duplication and a deletion.
+
+=== include: lect13b_inversion_meiosis_walkthroughs.djot
 
 === layout: stacked-panels
 
@@ -246,17 +252,21 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Inversion Testcross*
 
 @body
 
-![Slide image 18](assets/lect13b-chromo_alter_3-inversion/inversion_problem_829_exercise.svg)
+![The standard homolog reads a b c d e and the inverted homolog reads A D C B E.](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
+
+- Cross the inversion heterozygote with an _a b c d e_ homozygote. A rare offspring inherits an *A B c D E* allele combination.
+- Which crossover events could produce that combination? What is the actual gene order in that chromosome?
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
+![The standard and inverted homologs retain the same color at each matching locus.](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
 
 - [How can we get the genotype\: A B c D E?]{color=red}
 
@@ -265,7 +275,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 19](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
+![The shared locus colors trace the B-D interval between the standard and inverted homologs.](assets/lect13b-chromo_alter_3-inversion/inversion-problem-829.drawn.svg)
 
 - [How can we get the genotype\: A B c D E?]{color=red}
 
@@ -276,64 +286,74 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Inversion Ancestry Exercise*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+![Four Drosophila strains have different band orders for the same region of chromosome 2.](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
 
 === layout: one-panel
 
+# *Find the First Inversion*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+![The same four band orders for comparison.](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
 
-- Hint\: start with ancestral sequence (c); compare chromosomes pairwise to find those that differ by a single inversion.
+- Start with ancestral sequence (c). Which other sequence differs from it by just one inversion?
 
 === layout: one-panel
-@replaceme
 
+# *First Inversion: From (c) to (d)*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+| Sequence | Band order |
+| --- | --- |
+| (c) | a b f e h g [*i d c*]{color=#24578F} j |
+| (d) | a b f e h g [*c d i*]{color=#24578F} j |
 
-- comparing (c) to (d) we see an inversion in the I-d-c to c-d-i.
+- The same three bands run in reverse order.
 
 === layout: one-panel
-@replaceme
 
+# *What Follows Sequence (d)?*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+| Sequence | Band order |
+| --- | --- |
+| (d) | a b f e h g c d i j |
+| (a) | a b f e d c g h i j |
+| (b) | a b c d e f g h i j |
 
-- comparing (c) to (d) we see an inversion in the I-d-c to c-d-i.
-- Now compare (d) to (a) and (b) to find a match with only one inversion
+- Which sequence differs from (d) by one inversion?
 
 === layout: one-panel
-@replaceme
 
+# *Second Inversion: From (d) to (a)*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+| Sequence | Band order |
+| --- | --- |
+| (d) | a b f e [*h g c d*]{color=#24578F} i j |
+| (a) | a b f e [*d c g h*]{color=#24578F} i j |
 
-- comparing (c) to (d) we see an inversion in the I-d-c to c-d-i.
-- comparing (d) to (a) we see an inversion of the h-g-c-d to d-c-g-h
+- Reverse these four bands to get sequence (a).
 
 === layout: one-panel
-@replaceme
 
+# *Third Inversion: From (a) to (b)*
 
 @body
 
-![Slide image 20](assets/lect13b-chromo_alter_3-inversion/inversion_ancestry_exercise.quote.svg)
+| Sequence | Band order |
+| --- | --- |
+| (a) | a b [*f e d c*]{color=#24578F} g h i j |
+| (b) | a b [*c d e f*]{color=#24578F} g h i j |
 
-- comparing (c) to (d) inversion in the I-d-c to c-d-i.
-- comparing (d) to (a) inversion of the h-g-c-d to d-c-g-h
-- comparing (a) to (b) inversion of f-e-d-c to c-d-e-f
-- from this the evolutionary history is c &#8594; d &#8594; a &#8594; b
+- The order of descent is (c) &#8594; (d) &#8594; (a) &#8594; (b).
 
 === layout: section
 
@@ -424,7 +444,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 28](assets/lect13b-chromo_alter_3-inversion/sparrow-supergene.drawn.svg)
+![The standard and inverted forms of chromosome 2 have reversed chevrons in the same interval of the long arm.](assets/lect13b-chromo_alter_3-inversion/sparrow-supergene.drawn.svg)
 
 @right
 
@@ -432,17 +452,15 @@ color-theme: genetics
 - Reduced effective genetic exchange lets the two versions diverge and accumulate mutations.
 - Their divergence is thought to resemble the evolution of mammalian XY and bird ZW sex chromosomes.
 
-=== layout: two-panels
+=== layout: one-panel
 
+# *How the Sparrow Inversion Is Inherited*
 
-@left
+@body
 
-![Slide image 29](assets/lect13b-chromo_alter_3-inversion/sparrow-offspring.drawn.svg)
+![A cross between 2/2m and 2/2 produces 50% white-striped 2/2m and 50% tan-striped 2/2 offspring.](assets/lect13b-chromo_alter_3-inversion/sparrow-offspring.drawn.svg)
 
-@right
-
-- Males mate with females; white-stripes almost always mate with tan-stripes (disassortative mating).
-- On average, half the offspring inherit the inverted chromosome 2: half tan-striped and half white-striped.
+White-striped birds usually mate with tan-striped birds of the opposite sex, an example of *disassortative mating*.
 
 === layout: one-panel
 
