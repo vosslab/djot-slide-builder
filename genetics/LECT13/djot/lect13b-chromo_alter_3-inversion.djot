@@ -125,10 +125,13 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Paracentric Inversion in Homologs*
 
 @body
 
-![Slide image 8](assets/lect13b-chromo_alter_3-inversion/paracentric_inversion_homozygote.drawn.svg)
+![The first pair has one standard and one inverted homolog. In the second pair, both homologs share the inverted gene order.](assets/lect13b-chromo_alter_3-inversion/paracentric_inversion_homozygote.drawn.svg)
+
+Two inverted homologs have the same gene order and can pair without forming an inversion loop.
 
 === layout: one-panel
 
@@ -188,10 +191,13 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Compare the Two Inversion Types*
 
 @body
 
-![Slide image 13](assets/lect13b-chromo_alter_3-inversion/inversion_gene_order_comparison.drawn.svg)
+![Three equal-length chromosomes show the standard gene order and an example of each inversion type.](assets/lect13b-chromo_alter_3-inversion/inversion_gene_order_comparison.drawn.svg)
+
+The *pericentric* inversion spans the centromere. The *paracentric* inversion stays on one arm.
 
 === layout: one-panel
 

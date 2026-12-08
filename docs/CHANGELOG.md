@@ -13,6 +13,8 @@
   matching marker cards and centromeres, and larger chromosome diagrams in the worked examples.
 - Restore the chromosome products in the reciprocal-translocation exercise and use consistent
   numbering through the Drosophila and human 4;12 pairing and gamete exercises.
+- Redraw the 13B inversion comparisons with shared locus cards and centromere belts, enlarge
+  the 13C semisterility diagrams, and extend the 13D pairing and segregation chromosome arms.
 
 ## 2026-12-05
 

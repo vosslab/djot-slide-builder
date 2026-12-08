@@ -16,18 +16,22 @@ page placements. Historical entries below describe the November 9 conversion.
   products. Locus cards match between homologs, and the recombinant centromeres determine
   their spindle attachments. The ancestry exercise retains the source band orders. The
   sparrow cross uses the same long-arm drawings as the chromosome 2 inversion comparison.
+  Pages 13 and 19 use the shared locus cards and centromere belts for their gene-order
+  comparisons. Page 13 uses one belt across each sister pair and shows all four chromosomes
+  at the same scale.
 - 13C uses a common scale for each exchange. The worksheet keeps all four telomeres at the
   ends of the two products. Moving the second centromere from P-Q to T-U switches which
   product pair has one centromere on each chromosome. The semisterility slide groups identical
-  balanced gametes to leave room for the chromosome pairs.
-- 13D extends each end of the pairing-stage chromatids by 34 drawing units. This increases the
-  straight 270-unit centerlines to 338 units while leaving the centromeres and exchange points
-  where the source positions them. The Drosophila and human 4;12 examples carry the same
+  balanced gametes and stacks the chromosome diagrams beside the ear-of-corn example.
+- 13D extends each end of the pairing-stage chromatids by 70 drawing units. The straight
+  centerlines measure 410 units, up from 338 in the first refresh. The centromeres and exchange
+  points stay in place through the pairing and segregation figures. Page 27 gives the finished
+  four-way junction the main slide area. The Drosophila and human 4;12 examples carry the same
   chromosome identifiers through pairing and segregation. The chromosome 2 fusion sequence
   uses the shared banded drawing and marks the inactive centromere with a dashed collar.
-- Strict native Djot lint and both repositories' base test suites passed. The PDF exports
-  had 48, 31, and 62 pages at the artwork refresh. All 19 pairing-stage SVGs were checked for canvas
-  clearance, and the changed chromosome figures were inspected in the PDF exports.
+- Strict native Djot lint and both repositories' base test suites passed. The current PDF exports
+  have 56, 31, and 62 pages. All 19 pairing-stage SVGs were checked for canvas clearance, and the
+  changed chromosome figures were inspected in the PDF exports.
 
 ## December 8 BPQ walkthroughs
 

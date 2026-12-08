@@ -29,17 +29,19 @@ The translocation stages, generic gametes, and chromosome 2 fusion build through
 | 13B / 8 | C55 overview | Standard ABCDE and inverted ADCBE pair at matching loci across the loop. |
 | 13B / 9-10 | Two-chromatid schematic | The gene orders survive segregation without an exchange in the loop. Prophase I pairing precedes metaphase I spindle alignment. |
 | 13B / 12, 16-17 | Two-chromatid schematic | Matching loci align in both loops. The centromeres lie outside for paracentric and inside for pericentric. |
+| 13B / 13 | Replicated paracentric homologs | The C-E interval reverses outside the centromere. Both inverted homologs keep the same gene order. |
 | 13B / 14 | Two-chromatid schematic after C56 | At metaphase I, spindle fibers from both poles attach to the dicentric product. The acentric product has zero attachments. |
 | 13B / 18 | Two-chromatid schematic after C58 | Each recombinant attaches to its own pole through one centromere and carries a duplication and deletion. |
+| 13B / 19 | Inversion gene-order comparison | Reversing C through D includes the centromere. Reversing E through F stays within one arm. |
 | 13B / 21-24 | BPQ paracentric worked example | Turn the lower chromatid, trace both joins at F-G, then count two and zero centromeres. |
 | 13B / 25-28 | BPQ pericentric worked example | Make the same F-G joins. Both products get one centromere and carry reciprocal duplications and deletions. |
 | 13B / 30-32 | Two-chromatid schematic after C59 | B/b, C/c, and D/d line up. The first crossover is between B/b and C/c, and the second is between C/c and D/d. |
 | 13B / 43 | C60 | The inversion places w+ next to heterochromatin. |
 | 13B / 52-53 | Sparrow chromosome 2 | The white-striped parent carries 2m. Half the offspring inherit it. |
-| 13C / 8 | Balanced gametes | Alternate segregation produces two gametes of each balanced type. |
+| 13C / 8 | Heterozygote and balanced gametes | Larger chromosome figures share a column. Alternate segregation produces two gametes of each balanced type. |
 | 13C / 10 | C61 | Chromosomes 9 and 22 exchange tips. The shorter derivative 22 is the Philadelphia chromosome. |
 | 13C / 11-25 | Rearrangement worksheet | Follow the two joins, then move the second centromere and count the centromeres in each product. |
-| 13D / 9-27 | Translocation pairing sequence | Colors trace the exchanged segments through the stages into the numbered quadrivalent. |
+| 13D / 9-27 | Translocation pairing sequence | Longer telomere ends leave the exchange sites and centromeres in place. Colors trace the exchanged segments into the numbered quadrivalent. |
 | 13D / 29-30 | C62 | Four replicated chromosomes form the quadrivalent. The illustrated spindle sends 1 + 4 and 2 + 3 to opposite poles. |
 | 13D / 31-35 | Three segregation patterns | Follow the numbered chromosomes to the opposite poles for adjacent-1, adjacent-2, and alternate segregation. |
 | 13D / 41-43 | C63 overview and two detail views | The numbered Drosophila pairs show which gametes carry all the chromosome material. |
