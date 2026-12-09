@@ -70,20 +70,26 @@ def test_movie_odp_includes_native_pages_in_source_order(tmp_path: pathlib.Path)
 		"=== layout: movie-odp\n\n[Avengers](movies.odp#1)\n", encoding="utf-8")
 	(tmp_path / "vote.djot").write_text(
 		"=== layout: title-only\n\n# Vote\n", encoding="utf-8")
-	source = write_deck(tmp_path, "include: movies.djot\ninclude: vote.djot\n")
+	source = write_deck(tmp_path, "color-theme: biostatistics\n\ninclude: movies.djot\ninclude: vote.djot\n")
 	deck = slide_lib.native_export.parse_deck(source)
 	odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "deck.odp")
 	package = slide_lib.odf_package.admit_package(odp, ".odp", slide_lib.odf_package.ODP_MIMETYPE,
 		slide_lib.odf_package.REQUIRED_ODP_MEMBERS)
 	pages = package.content_root.findall(".//draw:page", ODF_NAMESPACES)
 	assert len(pages) == 3
+	theme = slide_lib.presentation_theme.default_theme("biostatistics")
+	namespaces = slide_lib.presentation_theme.NS
+	draw = ODF_NAMESPACES["draw"]
+	course_band = slide_lib.presentation_theme.course_band_shape(package.styles_root, theme)
+	style_name = slide_lib.presentation_theme.qname("presentation", "style-name")
 	for page, title in zip(pages, ("Dune: Part Three", "Avengers: Doomsday"), strict=False):
 		assert title in "".join(page.itertext())
 		assert page.find(".//draw:image", ODF_NAMESPACES) is not None
-		master = page.get(f"{{{ODF_NAMESPACES['draw']}}}master-page-name")
-		assert master.startswith("DjotMovie1_")
-		assert master in package.styles_root.xpath("//*[local-name()='master-page']/@style:name",
-			namespaces={"style": slide_lib.odp_export.STYLE_NS})
+		master = page.get(f"{{{draw}}}master-page-name")
+		band_style, = package.styles_root.xpath(
+			"//style:master-page[@style:name=$master]/draw:custom-shape/@presentation:style-name",
+			master=master, namespaces=namespaces)
+		assert band_style == course_band.attrib[style_name]
 	assert "Vote" in "".join(pages[2].itertext())
 
 

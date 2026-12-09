@@ -12,15 +12,25 @@ color-theme: biostatistics
 
 === layout: one-panel
 
-# The First 10 Minutes
+# How We'll Test the Tutorials
 
 @body
 
-- I have all four tutorials and their spreadsheets. I'll assign each of you a tutorial from another group.
+1. [Test]{color=#D40000} your assigned tutorial on your own for 10 minutes.
+2. [Join]{color=#003FFF} the other students testing the same tutorial.
+3. [Submit]{color=#007A00} your own response in the Google Form.
+4. [Return]{color=#C80085} to your original tutorial group to plan revisions.
+
+=== layout: one-panel
+
+# Step 1. Test the Tutorial on Your Own
+
+@body
+
+- I'll assign you a tutorial from another group. Open its Google Doc and Sheet.
 - In Google Sheets, choose [*File > Make a copy*]{color=#007A00}. Tell me if you can't make a copy.
-- [*Start on your own.*]{color=#007A00} Work through the tutorial in your copy for 10 minutes.
+- Work through the tutorial on your own for [*10 minutes*]{color=#007A00} in your copy of the Sheet.
 - If you get stuck or have to guess, write down the step and what happened before asking for help.
-- That's useful feedback even if you don't finish.
 
 === layout: movie-panel
 
@@ -28,7 +38,9 @@ color-theme: biostatistics
 
 @body
 
-## Cohen's d
+## How Big Is the Score Gap?
+
+Compare early birds and night owls with Cohen's _d_.
 
 ![An early bird and a night owl shown side by side at their desks](assets/tutorials/brain_rot_trial_preview.webp)
 
@@ -106,23 +118,33 @@ The P-Value Posse (Jada, Joanna, Sara, Tania)
 
 === layout: one-panel
 
-# Testing Together and Giving Feedback
+# Step 2. Join Others Testing the Same Tutorial
 
 @body
 
-- After 10 minutes, [*join the other students trying the same tutorial*]{color=#007A00}. Compare notes and see how far you can get together.
-- [*Submit your own feedback before you leave.*]{color=#007A00} I'll give you a Google Form for your assigned tutorial at the start of class.
-- In the form, tell the authors where you got stuck, what you tried, and what they could change.
+- After 10 minutes, [*join the other students testing the same tutorial*]{color=#007A00}.
+- Compare where you got stuck or had to guess.
+- Keep testing the tutorial together. Note what helped you get past those steps.
 
 === layout: one-panel
 
-# Back With Your Tutorial Group
+# Step 3. Submit Your Own Google Form Response
 
 @body
 
-- For the last part of class, return to your original tutorial group.
-- I'll send the feedback to your group. Read it together and [*decide what to fix first*]{color=#007A00}.
-- Agree on who will try the revised steps in a fresh copy of the Sheet.
+- Fill out the Google Form I give you for the tutorial you tested. [*Submit your own response before you leave.*]{color=#007A00}
+- Say where you got stuck, what you tried, and what would make the step clearer.
+- If a step was easy to follow, say what made it clear. Give feedback even if you didn't finish.
+
+=== layout: one-panel
+
+# Step 4. Return to Your Original Group
+
+@body
+
+- [*Return to your original tutorial group*]{color=#007A00} for the last part of class.
+- Read the feedback I send your group and decide what to fix first.
+- Choose who will test the revisions in a fresh copy of the Sheet.
 
 === layout: one-panel
 

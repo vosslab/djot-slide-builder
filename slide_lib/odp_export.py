@@ -783,7 +783,7 @@ def write_odp(deck: slide_lib.layout_model.LayoutDeck,
 	movie_pages = {index: page.movie_page for index, page in enumerate(deck.slides)
 		if page.movie_page is not None}
 	if movie_pages:
-		slide_lib.movie_odp.include_pages(payloads, movie_pages)
+		slide_lib.movie_odp.include_pages(payloads, movie_pages, theme)
 	payloads[slide_lib.odf_package.MANIFEST_NAME] = _manifest_xml(payloads,
 		font_media_types | license_media_types)
 	return slide_lib.odf_package.publish_odp(destination, payloads,

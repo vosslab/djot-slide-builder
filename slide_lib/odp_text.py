@@ -115,7 +115,8 @@ def add_list_styles(automatic: lxml.etree._Element,
 					_qname(TEXT_NS, "list-level-style-number"), {
 						_qname(TEXT_NS, "level"): str(level),
 						_qname(STYLE_NS, "num-format"): "1",
-						_qname(STYLE_NS, "num-suffix"): ".",
+						# Keep a gap when a full-size number fills the label width.
+						_qname(STYLE_NS, "num-suffix"): ".\u202f",
 					})
 			else:
 				level_style = lxml.etree.SubElement(list_style,
@@ -132,13 +133,16 @@ def add_list_styles(automatic: lxml.etree._Element,
 				})
 			properties.set(_qname(TEXT_NS, "min-label-distance"), "0cm")
 			# Markers stay dark over pale panels even when the page background is dark.
-			lxml.etree.SubElement(level_style, _qname(STYLE_NS, "text-properties"), {
+			marker_properties = lxml.etree.SubElement(level_style, _qname(STYLE_NS, "text-properties"), {
 				_qname(FO_NS, "color"): f"#{_FOREGROUND}",
 				_qname(STYLE_NS, "font-name"): slide_lib.presentation_theme.odf_font_face_name(
 					slide_lib.presentation_theme.ORDINARY_FONT_FAMILY, False, False),
 				_qname(FO_NS, "font-family"): slide_lib.presentation_theme.odf_font_family(
 					slide_lib.presentation_theme.ORDINARY_FONT_FAMILY, False, False),
 			})
+			if kind is slide_lib.layout_primitives.ListKind.ORDERED:
+				# Impress defaults to a reduced marker size when this is omitted.
+				marker_properties.set(_qname(FO_NS, "font-size"), "100%")
 
 
 #============================================

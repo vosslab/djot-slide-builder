@@ -26,9 +26,9 @@ together. Include the Djot file in a lecture manifest, or use the same syntax in
 [Movie slide](movie_2026.odp#1)
 ```
 
-The page number counts visible slides in the movie ODP, starting at 1. The page brings its own
-template, images, and editable text into the lecture. The relative ODP path is resolved from the
-Djot file containing the link.
+The page number counts visible slides in the movie ODP, starting at 1. The page keeps its movie
+layout, images, and editable text, and uses the lecture's course color for the top band. The
+relative ODP path is resolved from the Djot file containing the link.
 
 ## Automatic runt handling
 

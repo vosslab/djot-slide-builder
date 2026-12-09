@@ -64,12 +64,19 @@ def inspect_odp(odp_path: pathlib.Path) -> None:
 
 #============================================
 def inspect_pdf(pdf_path: pathlib.Path) -> None:
-	"""Catch missing or clipped captions at the rendered PDF boundary."""
+	"""Check rendered list numbers and catch missing or clipped captions."""
 	result = subprocess.run(["pdftotext", "-bbox", str(pdf_path), "-"], check=True, capture_output=True)
 	root = lxml.etree.fromstring(result.stdout)
 	namespace = "{http://www.w3.org/1999/xhtml}"
 	pages = root.findall(f".//{namespace}page")
 	require(len(pages) == 3, "Expected three rendered PDF pages.")
+	list_words = {word.text: word for word in pages[0].findall(f".//{namespace}word")}
+	for number, first_word in (("9.", "Read"), ("10.", "Respond")):
+		marker, body = list_words[number], list_words[first_word]
+		require((marker.get("yMin"), marker.get("yMax")) == (body.get("yMin"), body.get("yMax")),
+			f"List marker {number} must match its body text size and baseline.")
+		require(float(marker.get("xMax")) < float(body.get("xMin")),
+			f"List marker {number} needs space before the text.")
 	page = pages[-1]
 	words = page.findall(f".//{namespace}word")
 	require(" ".join(word.text for word in words) == CAPTION, "The PDF lost selectable caption text.")
@@ -91,7 +98,8 @@ def run() -> None:
 	pdf = root / "output" / "pdf" / f"{deck.stem}.pdf"
 	PIL.Image.new("RGB", (320, 180), "blue").save(workspace / "forecast.png")
 	deck.write_text("=== layout: one-panel\n@body\n- Native parent item\n"
-		"  - A nested item\n- Native sibling item\n\n"
+		"  - A nested item\n- Native sibling item\n\n9. Read the instructions.\n"
+		"10. Respond to the prompt.\n\n"
 		f"=== layout: multiple-choice\n@question\n{QUESTION}\n\n"
 		f"- Choice A\n- Choice B\n\n@answer\n{ANSWER}\n\n"
 		"=== layout: big-image\n@image\n![Forecast](forecast.png)\n"

@@ -754,9 +754,9 @@ def load_theme(template_path: pathlib.Path) -> PresentationTheme:
 
 
 #============================================
-def apply_color_theme(styles_root: lxml.etree._Element,
-		theme: PresentationTheme) -> None:
-	"""Apply the selected course band colors to retained master-page styles."""
+def course_band_shape(styles_root: lxml.etree._Element,
+		theme: PresentationTheme) -> lxml.etree._Element:
+	"""Find the main course master's full-width top band."""
 	master = named_element(styles_root, ".//style:master-page",
 		qname("style", "name"), theme.master_name)
 	bands = [shape for shape in master.findall("draw:custom-shape", NS)
@@ -766,8 +766,16 @@ def apply_color_theme(styles_root: lxml.etree._Element,
 			shape.attrib[qname("svg", "y")] == "0cm"]
 	if len(bands) != 1:
 		raise ThemeError("theme master requires one full-width top-band shape")
+	return bands[0]
+
+
+#============================================
+def apply_color_theme(styles_root: lxml.etree._Element,
+		theme: PresentationTheme) -> None:
+	"""Apply the selected course band colors to retained master-page styles."""
+	band = course_band_shape(styles_root, theme)
 	band_style = presentation_style(styles_root,
-		bands[0].attrib[qname("presentation", "style-name")])
+		band.attrib[qname("presentation", "style-name")])
 	properties = band_style.find("style:graphic-properties", NS)
 	if properties is None:
 		raise ThemeError("theme top band style is missing graphic properties")

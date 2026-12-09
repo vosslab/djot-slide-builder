@@ -17,6 +17,17 @@
   usual class time on December 16 after the final in-person meeting.
 - Give the four Biostats tutorial slides wider previews, larger QR codes, and a single row
   for the Doc and Sheet links.
+- Give Biostats 14B a four-step activity checklist and a separate slide for each step.
+- Introduce Cohen's d on the Brain-Rot Trial slide with the early bird and night owl score comparison.
+- Match imported movie bands to the course palette and add verified runtimes, cast, and ratings
+  to the Doomsday vs. Dune 3 previews.
+- Regenerate the four Biostats tutorial QR codes with rounded modules and centered Google Docs icons.
+
+### Fixes and Maintenance
+
+- Clarify the Biostats 14A agenda and tutorial deadline, and display the full course evaluation URL.
+- Match ordered-list numbers to the body font size and keep a visible gap before each item.
+- State who to join and what to do at each step of Biostats tutorial peer testing.
 
 ## 2026-12-08
 

@@ -11,6 +11,7 @@ import lxml.etree
 import slide_lib.djot_sources
 import slide_lib.native_model
 import slide_lib.odf_package
+import slide_lib.presentation_theme
 
 
 OFFICE = "{urn:oasis:names:tc:opendocument:xmlns:office:1.0}"
@@ -18,6 +19,7 @@ DRAW = "{urn:oasis:names:tc:opendocument:xmlns:drawing:1.0}"
 STYLE = "{urn:oasis:names:tc:opendocument:xmlns:style:1.0}"
 PRESENTATION = "{urn:oasis:names:tc:opendocument:xmlns:presentation:1.0}"
 TEXT = "{urn:oasis:names:tc:opendocument:xmlns:text:1.0}"
+SVG = "{urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0}"
 HREF = "{http://www.w3.org/1999/xlink}href"
 PAGE_PATH = f"{OFFICE}body/{OFFICE}presentation"
 DEFINITION_NAMES = (STYLE + "name", DRAW + "name")
@@ -133,14 +135,40 @@ def _import_donor(path: pathlib.Path, prefix: str, content: lxml.etree._Element,
 
 
 #============================================
+def _apply_course_bands(styles: lxml.etree._Element, masters: set[str],
+		theme: slide_lib.presentation_theme.PresentationTheme) -> None:
+	"""Replace the imported strip with the course band at the same size and position."""
+	course_band = slide_lib.presentation_theme.course_band_shape(styles, theme)
+	for name in masters:
+		master = slide_lib.presentation_theme.named_element(styles, ".//style:master-page",
+			STYLE + "name", name)
+		for shape in master.findall(DRAW + "custom-shape"):
+			origin = (shape.get(SVG + "x", "0cm"), shape.get(SVG + "y", "0cm"))
+			if any(not coordinate.endswith("cm") or abs(float(coordinate[:-2])) > 0.1
+					for coordinate in origin):
+				continue
+			width = slide_lib.presentation_theme.length_value(shape.attrib[SVG + "width"], "cm")
+			if width < theme.slide_width_cm - 0.1:
+				continue
+			band = copy.deepcopy(course_band)
+			for attribute in ("width", "height", "x", "y"):
+				key = SVG + attribute
+				band.set(key, shape.get(key, "0cm"))
+			master.replace(shape, band)
+			break
+
+
+#============================================
 def include_pages(payloads: dict[str, bytes],
-		references: dict[int, tuple[pathlib.Path, int]]) -> None:
+		references: dict[int, tuple[pathlib.Path, int]],
+		theme: slide_lib.presentation_theme.PresentationTheme) -> None:
 	"""Replace the compiler's empty movie pages before manifest publication."""
 	content = slide_lib.odf_package.parse_xml(payloads["content.xml"], "content.xml")
 	styles = slide_lib.odf_package.parse_xml(payloads["styles.xml"], "styles.xml")
 	presentation = content.find(PAGE_PATH)
 	pages = presentation.findall(DRAW + "page")
 	donors: dict[pathlib.Path, list[lxml.etree._Element]] = {}
+	masters: set[str] = set()
 	for index, (path, page_number) in references.items():
 		if path not in donors:
 			donors[path] = _import_donor(path, f"DjotMovie{len(donors) + 1}_", content, styles, payloads)
@@ -149,5 +177,7 @@ def include_pages(payloads: dict[str, bytes],
 		page = copy.deepcopy(donors[path][page_number - 1])
 		page.set(DRAW + "name", pages[index].get(DRAW + "name"))
 		presentation.replace(pages[index], page)
+		masters.add(page.attrib[DRAW + "master-page-name"])
+	_apply_course_bands(styles, masters, theme)
 	payloads["content.xml"] = lxml.etree.tostring(content, encoding="UTF-8", xml_declaration=True)
 	payloads["styles.xml"] = lxml.etree.tostring(styles, encoding="UTF-8", xml_declaration=True)
