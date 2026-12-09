@@ -45,6 +45,7 @@ slide_*source.png
 # Authoritative native-layout template and minimal ODP semantic fixtures.
 !genetics/xlect99-template_2023.otp
 !tests/fixtures/odp_native_layouts/*.odp
+!shared/movie_votes/*.odp
 # Licensed layout-measurement assets are source inputs, not generated OpenType output.
 !assets/fonts/**/*.otf
 !assets/fonts/**/*.ttf

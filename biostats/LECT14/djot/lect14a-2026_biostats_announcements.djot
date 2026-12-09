@@ -1,0 +1,124 @@
+color-theme: biostatistics
+
+=== layout: title-slide
+
+# Lecture 14A
+
+## Announcements
+
+## Dr. Neil Voss
+
+## December 9, 2026
+
+=== layout: one-panel
+
+# Today's Agenda
+
+@body
+
+- _Announcements_
+- Doomsday vs. Dune 3 Movie Vote
+- Try Each Other's Tutorials
+  - 10 Minutes on Your Own
+  - Compare Notes and Keep Going Together
+  - Give Your Own Feedback in the Google Form
+- *Group Work Time*
+  - Read Your Feedback and Decide What to Fix First
+
+=== include: repo:shared/today_is/december_09.djot
+
+=== include: repo:shared/movie_votes/doomsday_vs_dune_3.djot
+
+=== layout: big-image
+
+@image
+
+![Weather Outlook](repo:shared/assets/weather_story/20261209a.webp)
+
+@caption
+
+Seasonably mild temperatures are expected this week with a little warm up on Saturday&#46; There is a chance for a rain&#47;snow mix Thursday morning and additional chances for precip this weekend&#46;
+
+@citation
+
+NWS Chicago, retrieved Dec 09, 2026: https://www.weather.gov/lot/weatherstory
+
+=== layout: one-panel
+
+# Next Week
+
+@body
+
+- [*Today is our last class meeting.*]{color=#D40000} Class does not meet on Wed, Dec 16 because it's finals week.
+- Dr. Voss will hold [*Zoom office hours*]{color=#D40000} during our usual class time on Dec 16. Drop in with your group if you have questions or want help.
+- Your [*final project*]{color=#D40000} is due Dec 16.
+- I'll confirm the separate deadline for your [*polished group tutorial*]{color=#D40000} after course evaluations close.
+
+@citation
+
+https://vosslab.github.io/syllabus/fall_2026/biostats/SCHEDULE/
+
+=== include: repo:evergreen/youtube_channel.djot
+
+=== include: repo:shared/stump_the_vibe_coder/GKElmuJe0DQ.djot
+
+=== include: repo:evergreen/instructor_contact.djot
+
+=== layout: section
+
+# General Announcements
+
+=== layout: big-image
+
+@image
+
+![QR code for the Roosevelt University course evaluation portal](repo:evergreen/assets/course-evaluations-qr.webp)
+
+@caption
+
+[*Complete your course evaluation by Sun, Dec 13.*](https://roosevelt.campuslabs.com/eval-home/)
+
+=== layout: one-panel
+
+# Extra Time for Your Tutorial
+
+@body
+
+- The original group tutorial deadline was [*Wed, Dec 16 at 11:59 p.m.*]{color=#D40000}
+- The more of you who complete the course evaluation, the more time everyone gets to revise. Your responses are anonymous.
+- At last check, [*4 of 15*]{color=#003FFF} had filled it out. That puts the projected deadline at [*Thu, Dec 17 at 10:13 a.m.*]{color=#D40000}
+- With all 15, you get [*six extra days*]{color=#D40000}. That's Tue, Dec 22 at 11:59 p.m.
+
+I'll confirm the deadline after evaluations close.
+
+=== layout: one-panel
+
+# Example Tutorial Deadlines
+
+@body
+
+{table-style=working padding="1pt 4pt"}
+| Responses | Complete | Time added | Projected deadline |
+| --- | --- | --- | --- |
+| 0 | 0% | 0 min | Dec 16, 11:59 p.m. |
+| *4 (last check)* | *27%* | *10 hr 14 min* | *Dec 17, 10:13 a.m.* |
+| *5 (+1)* | *33%* | *16 hr* | *Dec 17, 3:59 p.m.* |
+| 8 | 53% | 1 d 16 hr 58 min | Dec 18, 4:57 p.m. |
+| 10 | 67% | 2 d 16 hr | Dec 19, 3:59 p.m. |
+| 12 | 80% | 3 d 20 hr 10 min | Dec 20, 8:09 p.m. |
+| 14 | 93% | 5 d 5 hr 26 min | Dec 22, 5:25 a.m. |
+| *15* | *100%* | *6 days* | *Tue, Dec 22, 11:59 p.m.* |
+
+@citation
+
+Times are Central. [Course evaluations close Sunday, Dec 13.](https://roosevelt.campuslabs.com/eval-home/)
+
+@speaker-notes
+
+Use the same quadratic curve as BioTech with 15 students and a six-day maximum.
+Multiply six days by the square of the exact completion fraction and round the result
+to the nearest minute. Add that time to Wed, Dec 16 at 11:59 p.m.
+
+=== layout: theend
+
+# THE END

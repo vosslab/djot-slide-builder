@@ -21,6 +21,9 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
 to edit it. Run the build outside an agent sandbox because PDF output invokes LibreOffice.
 
+The PDF table of contents uses the titles of visible `section` and `subsection` slides.
+Subsections appear under the preceding visible section when there is one.
+
 ## Use SVG figures
 
 Author and regenerate scientific illustrations in SVG Creative Tools.

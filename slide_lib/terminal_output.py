@@ -202,7 +202,8 @@ def run_build(input_value: str, output_format: str, allow_folder: bool = True,
 			pdf_paths = tuple(repo_root / f"output/pdf/{deck_path.stem}.pdf" for deck_path, _result in results)
 			try:
 				slide_lib.native_export.convert_odps_to_pdfs(
-					tuple(result.output_paths()["odp"] for _deck_path, result in results), pdf_paths, repo_root)
+					tuple(result.output_paths()["odp"] for _deck_path, result in results), pdf_paths, repo_root,
+					plans=tuple(result.compilation.plan for _deck_path, result in results))
 			except libreoffice.LibreOfficeError as exc:
 				failure = (decks[-1], current_stage[0], exc)
 			else:

@@ -190,6 +190,8 @@ class LayoutSlide:
 	notes: tuple[SpeakerNote, ...]
 	surface: slide_lib.layout_primitives.SlideSurface = slide_lib.layout_primitives.SlideSurface()
 	hidden: bool = False
+	movie_page: tuple[pathlib.Path, int] | None = None
+	title: str = ""
 
 	def __post_init__(self) -> None:
 		for name in ("slots", "objects", "notes"):

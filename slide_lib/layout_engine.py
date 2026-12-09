@@ -64,7 +64,8 @@ def compile_layout_deck(deck: slide_lib.native_model.Deck,
 		notes = tuple(slide_lib.layout_model.SpeakerNote(
 			f"slide-{index + 1}-note-{note_index}", note_index and note.text or note.text)
 			for note_index, note in enumerate(page.notes))
-		slides.append(dataclasses.replace(page, identity=identity, notes=notes, hidden=source.hidden))
+		slides.append(dataclasses.replace(page, identity=identity, notes=notes, hidden=source.hidden,
+			title=title))
 	if rendered_on is not None:
 		last_end = next((index for index in reversed(range(len(slides)))
 			if slides[index].layout.layout_name == "theend" and not slides[index].hidden), None)

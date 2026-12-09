@@ -3,11 +3,13 @@
 # Standard Library
 import io
 import pathlib
+import shutil
 import zipfile
 from unittest import mock
 
 # PIP3 Modules
 import PIL.Image
+import pypdf
 import pytest
 
 # Local Modules
@@ -56,6 +58,33 @@ def test_native_odp_renderer_writes_editable_objects(tmp_path: pathlib.Path) -> 
 	assert "Course website" in "".join(root.itertext())
 	assert f"#{theme.accent_color}".encode() in content_xml
 	assert f"#{theme.gradient_start_color}".encode() in styles_xml
+
+
+#============================================
+def test_movie_odp_includes_native_pages_in_source_order(tmp_path: pathlib.Path) -> None:
+	"""A shared fragment can use visible movie pages without importing the hidden template."""
+	donor = pathlib.Path(__file__).resolve().parents[1] / "shared/movie_votes/doomsday_vs_dune_3.odp"
+	shutil.copyfile(donor, tmp_path / "movies.odp")
+	(tmp_path / "movies.djot").write_text(
+		"=== layout: movie-odp\n\n[Dune](movies.odp#2)\n\n"
+		"=== layout: movie-odp\n\n[Avengers](movies.odp#1)\n", encoding="utf-8")
+	(tmp_path / "vote.djot").write_text(
+		"=== layout: title-only\n\n# Vote\n", encoding="utf-8")
+	source = write_deck(tmp_path, "include: movies.djot\ninclude: vote.djot\n")
+	deck = slide_lib.native_export.parse_deck(source)
+	odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "deck.odp")
+	package = slide_lib.odf_package.admit_package(odp, ".odp", slide_lib.odf_package.ODP_MIMETYPE,
+		slide_lib.odf_package.REQUIRED_ODP_MEMBERS)
+	pages = package.content_root.findall(".//draw:page", ODF_NAMESPACES)
+	assert len(pages) == 3
+	for page, title in zip(pages, ("Dune: Part Three", "Avengers: Doomsday"), strict=False):
+		assert title in "".join(page.itertext())
+		assert page.find(".//draw:image", ODF_NAMESPACES) is not None
+		master = page.get(f"{{{ODF_NAMESPACES['draw']}}}master-page-name")
+		assert master.startswith("DjotMovie1_")
+		assert master in package.styles_root.xpath("//*[local-name()='master-page']/@style:name",
+			namespaces={"style": slide_lib.odp_export.STYLE_NS})
+	assert "Vote" in "".join(pages[2].itertext())
 
 
 #============================================
@@ -111,14 +140,23 @@ def test_authored_notes_export_only_to_native_note_objects(tmp_path: pathlib.Pat
 
 #============================================
 def test_public_pdf_export_passes_the_generated_odp_to_libreoffice(tmp_path: pathlib.Path) -> None:
-	"""The classroom PDF path derives only from the native ODP emitted in this build."""
-	source = write_deck(tmp_path, "=== layout: one-panel\n\n@body\n\nText.\n")
+	"""The exported PDF replaces slide names with bookmarks to visible dividers."""
+	source = write_deck(tmp_path, "=== layout: title-only\n\n# Overview\n\n"
+		"=== layout: section\n\n# *Main Section*\n\n"
+		"=== layout: subsection\n\nhidden: true\n\n# Hidden Divider\n\n"
+		"=== layout: subsection\n\n# Group Work\n\n"
+		"=== layout: subsubsection\n\n# Extra Detail\n\n"
+		"=== layout: section\n\n# Next Section\n")
 	def convert_files(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
 			output_format: str) -> tuple[pathlib.Path, ...]:
 		assert len(input_paths) == 1 and input_paths[0].suffix == ".odp" and input_paths[0].is_file()
 		assert output_format == "pdf"
 		converted = output_directory / f"{input_paths[0].stem}.pdf"
-		converted.write_bytes(b"%PDF-1.4\n")
+		writer = pypdf.PdfWriter()
+		for index in range(5):
+			writer.add_blank_page(width=800, height=500)
+			writer.add_outline_item(title=f"slide-{index + 1}", page_number=index)
+		writer.write(converted)
 		return (converted,)
 	with mock.patch.object(slide_lib.native_export, "find_repo_root", return_value=tmp_path), \
 			mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",
@@ -127,6 +165,14 @@ def test_public_pdf_export_passes_the_generated_odp_to_libreoffice(tmp_path: pat
 	outputs = result.output_paths()
 	assert outputs["odp"].is_file() and outputs["pdf"].is_file()
 	assert converted.call_args.args[0] == (outputs["odp"],)
+	with outputs["pdf"].open("rb") as stream:
+		pdf = pypdf.PdfReader(stream)
+		section, children, next_section = pdf.outline
+		subsection, = children
+		assert len(pdf.pages) == 5
+		assert [(entry.title, pdf.get_destination_page_number(entry))
+			for entry in (section, subsection, next_section)] == [
+				("Main Section", 1), ("Group Work", 2), ("Next Section", 4)]
 
 
 #============================================

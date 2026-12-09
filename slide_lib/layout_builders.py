@@ -18,6 +18,7 @@ import slide_lib.layout_object_builders
 import slide_lib.layout_primitives
 import slide_lib.layout_specialty_builders
 import slide_lib.multiple_choice_layout
+import slide_lib.movie_odp
 import slide_lib.native_model
 import slide_lib.presentation_theme
 import slide_lib.comparison_layout
@@ -33,6 +34,9 @@ def compile_slide(deck: slide_lib.native_model.Deck, source: slide_lib.native_mo
 		slide_lib.layout_source_facts.unsupported_facts(source))
 	session = session or slide_lib.layout_measurement.MeasurementSession(theme)
 	contract = slide_lib.layout_registry.contract_for(source.layout_class)
+	if source.layout_class == "movie-odp":
+		page = _slide(source, index, contract, [], [])
+		return dataclasses.replace(page, movie_page=slide_lib.movie_odp.source_reference(source))
 	if source.layout_class == "multiple-choice":
 		return _multiple_choice(deck, source, theme, index, contract, session)
 	if source.layout_class == "talking-points":

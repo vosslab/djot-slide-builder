@@ -14,9 +14,11 @@ import slide_lib.djot_sources
 import slide_lib.djot_errors
 import slide_lib.compilation_result
 import slide_lib.layout_engine
+import slide_lib.layout_model
 import slide_lib.libreoffice
 import slide_lib.native_model
 import slide_lib.odp_export
+import slide_lib.pdf_outline
 import slide_lib.presentation_theme
 
 
@@ -107,12 +109,15 @@ def compile_deck(deck: slide_lib.native_model.Deck) -> tuple[slide_lib.compilati
 
 #============================================
 def convert_odps_to_pdfs(input_paths: collections.abc.Sequence[pathlib.Path],
-		output_paths: collections.abc.Sequence[pathlib.Path], repo_root: pathlib.Path) -> None:
+		output_paths: collections.abc.Sequence[pathlib.Path], repo_root: pathlib.Path, *,
+		plans: collections.abc.Sequence[slide_lib.layout_model.LayoutDeck] | None = None) -> None:
 	"""Stage a complete ODP-to-PDF batch before publishing its classroom artifacts."""
 	inputs = tuple(input_paths)
 	outputs = tuple(output_paths)
 	if not inputs or len(inputs) != len(outputs):
 		raise ValueError("LibreOffice PDF conversion needs matching nonempty ODP and PDF paths")
+	if plans is not None and len(plans) != len(inputs):
+		raise ValueError("PDF bookmark plans must match the input presentations")
 	if any(input_path.suffix.lower() != ".odp" for input_path in inputs):
 		raise ValueError("LibreOffice PDF inputs must be ODP files")
 	if any(output_path.suffix.lower() != ".pdf" for output_path in outputs):
@@ -129,6 +134,13 @@ def convert_odps_to_pdfs(input_paths: collections.abc.Sequence[pathlib.Path],
 		conversion_path = temporary_root / "converted"
 		conversion_path.mkdir()
 		converted_paths = slide_lib.libreoffice.convert_files(inputs, conversion_path, "pdf")
+		if plans is not None:
+			outlined_path = temporary_root / "outlined"
+			outlined_path.mkdir()
+			for converted_path, plan in zip(converted_paths, plans, strict=True):
+				slide_lib.pdf_outline.write_outline(
+					converted_path, outlined_path / converted_path.name, plan)
+			converted_paths = tuple(outlined_path / path.name for path in converted_paths)
 		# ASVS 2.3.3: conversion completes for the whole batch before any final PDF changes.
 		for converted_path, output_path in zip(converted_paths, outputs, strict=True):
 			os.replace(converted_path, output_path)
@@ -136,13 +148,14 @@ def convert_odps_to_pdfs(input_paths: collections.abc.Sequence[pathlib.Path],
 
 #============================================
 def convert_odp_to_pdf(input_path: pathlib.Path, output_path: pathlib.Path,
-		repo_root: pathlib.Path) -> None:
+		repo_root: pathlib.Path, *, plan: slide_lib.layout_model.LayoutDeck | None = None) -> None:
 	"""Use LibreOffice to derive one classroom PDF from its generated ODP."""
 	if input_path.suffix.lower() != ".odp":
 		raise ValueError(f"LibreOffice PDF input must be an ODP: {input_path}")
 	if output_path.suffix.lower() != ".pdf":
 		raise ValueError(f"LibreOffice PDF output must use .pdf: {output_path}")
-	convert_odps_to_pdfs((input_path,), (output_path,), repo_root)
+	convert_odps_to_pdfs((input_path,), (output_path,), repo_root,
+		plans=None if plan is None else (plan,))
 
 
 #============================================
@@ -181,6 +194,6 @@ def export_deck(input_value: str, output_format: str,
 		generated["odp"] = slide_lib.odp_export.write_odp(compilation.plan, theme, outputs["odp"])
 	if output_format in ("all", "pdf"):
 		report_progress(progress_callback, "pdf")
-		convert_odp_to_pdf(outputs["odp"], outputs["pdf"], repo_root)
+		convert_odp_to_pdf(outputs["odp"], outputs["pdf"], repo_root, plan=compilation.plan)
 		generated["pdf"] = outputs["pdf"]
 	return ExportResult(compilation, tuple(generated.items()))

@@ -1,3 +1,23 @@
+## 2026-12-09
+
+### Additions and New Features
+
+- Add Biostats 14A announcements and 14B tutorial peer testing for the December 9 class.
+  Include the six-day course-evaluation extension, four tutorial previews, Google Doc and Sheet
+  links, QR codes, and group credits.
+- Add a shared smallpox eradication anniversary slide and a Doomsday vs. Dune 3 movie vote.
+- Include editable Movie Slide Maker pages in Djot decks through `movie-odp`, preserving
+  their original template.
+
+### Behavior or Interface Changes
+
+- Use visible section and subsection titles for PDF bookmarks, with subsections nested under
+  their section.
+- List classroom activities on the Biostats agenda. Announce Zoom office hours during the
+  usual class time on December 16 after the final in-person meeting.
+- Give the four Biostats tutorial slides wider previews, larger QR codes, and a single row
+  for the Doc and Sheet links.
+
 ## 2026-12-08
 
 ### Additions and New Features

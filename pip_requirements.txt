@@ -3,4 +3,5 @@ Pillow>=10.0  # Raster validation and fractional-size font measurements
 fonttools  # Read metrics from bundled, hash-verified layout fonts
 rich  # Concise presentation-build progress, summaries, and error panels
 PyYAML  # Safe loading of untracked course URL configuration
+pypdf>=5.0  # Add section bookmarks to generated classroom PDFs
 yt-dlp  # Fetch YouTube titles and thumbnails for explicitly generated slides
