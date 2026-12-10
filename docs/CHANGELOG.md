@@ -1,3 +1,10 @@
+## 2026-12-10
+
+### Fixes and Maintenance
+
+- Add the December 20 deadline and availability for Talking Point Assignments 1-6 to the
+  Biotechnology Lecture 14 checklist. Include the instructor's assignment policy in Lecture 14A.
+
 ## 2026-12-09
 
 ### Additions and New Features
