@@ -25,15 +25,16 @@ color-theme: biotechnology
 
 @image
 
-![Four Day Outlook](repo:shared/assets/weather_story/20261209b.webp)
+![Four Day Outlook](repo:shared/assets/weather_story/20261210a.webp)
 
 @caption
 
-Seasonably mild temperatures will continue the rest of the workweek with a brief warm up to well above average expected on Saturday&#46; There is a chance for a rain&#47;wet snow mix in spots on Thursday &#40;mainly AM&#41; with additional chances for precipitation this weekend&#44; especially Saturday night&#46;
+Dry Friday with highs in the 40s. Warmer and breezy Saturday, with rain Saturday night. Snow is
+possible Sunday night into Monday, especially in east-central Illinois and northwest Indiana.
 
 @citation
 
-NWS Chicago, retrieved Dec 09, 2026: https://www.weather.gov/lot/weatherstory
+NWS Chicago, retrieved Dec 10, 2026: https://www.weather.gov/lot/weatherstory
 
 === layout: prompt
 
@@ -62,8 +63,8 @@ What biotech idea from this semester would you bring up at dinner, and why?
 @body
 
 - [*Today is our last regular class meeting.*]{color=#D40000}
-- *Group Business Plan* is on track for *Sun, Dec 20 at 5:19 a.m. CST*. I'll confirm after evaluations close.
-- *Thu, Dec 17, 6-9 p.m. CST:* Zoom Watch Party for _You Can See Everything_ (optional).
+- I'll confirm the *Group Full Business Plan* deadline after course evaluations close.
+- The optional Zoom watch party for _You Can See Everything_ is *Thu, Dec 17 from 6 to 9pm CST*.
 
 === include: repo:evergreen/youtube_channel.djot
 
@@ -90,7 +91,7 @@ What biotech idea from this semester would you bring up at dinner, and why?
 @body
 
 - Present one connected story about the problem, the science, and your product.
-- Complete the *Presentation Evaluations* assignment.
+- Complete the *Group Presentation Eval Forms*.
 
 === layout: section
 
@@ -100,12 +101,13 @@ What biotech idea from this semester would you bring up at dinner, and why?
 
 === layout: one-panel
 
-# Course Evaluations Close December 13
+# Course Evaluations Close Sun, Dec 13
 
 @body
 
-- [*62% response rate*]{color=#D40000} (13 enrolled students).
-- Complete the survey by Sunday, Dec 13 at 11:59 p.m. CST.\
+- [*62% response rate*]{color=#D40000} on the course evaluation dashboard (13 students).
+- For the business plan extension, *8 of 12 eligible students* have responded.
+- Complete the survey by Sun, Dec 13 at 11:59pm CST.\
   https://roosevelt.campuslabs.com/eval-home/
 - Your responses are anonymous.
 
@@ -124,19 +126,19 @@ What biotech idea from this semester would you bring up at dinner, and why?
 {table-style=working padding="1pt 4pt"}
 | Responses | Estimated deadline |
 | --- | --- |
-| *8 (current estimate)* | *Sun, Dec 20 at 5:19 a.m.* |
-| 9 (one more response) | Sun, Dec 20 at 7:30 p.m. |
-| 10 | Mon, Dec 21 at 11:19 a.m. |
-| 11 | Tue, Dec 22 at 4:48 a.m. |
-| 12 (full participation) | Tue, Dec 22 at 11:59 p.m. |
+| *8 (current count)* | *Sun, Dec 20 at 5:19am* |
+| 9 (one more response) | Sun, Dec 20 at 7:30pm |
+| 10 | Mon, Dec 21 at 11:19am |
+| 11 | Tue, Dec 22 at 4:48am |
+| 12 (full participation) | Tue, Dec 22 at 11:59pm |
 
 I'll confirm the deadline after evaluations close. All times are CST.
 
 @speaker-notes
 
-The 62% dashboard rate with 13 enrolled implies about eight responses. As in the Dec 3 deck,
-use 12 participating students to calculate the earned extension. Round 5 x (responses / 12)&sup2;
-to three decimal places and add that many days to the original Dec 17 deadline at 11:59 p.m. CST.
+The dashboard shows a 62% response rate across 13 students. Eight responses count toward the
+extension, out of 12 eligible students. Round 5 x (responses / 12)&sup2; to three decimal places
+and add that many days to the original deadline of Thu, Dec 17 at 11:59pm CST.
 
 === layout: subsection
 
@@ -151,7 +153,7 @@ to three decimal places and add that many days to the original Dec 17 deadline a
 - _You Can See Everything_ (https://www.imdb.com/title/tt45368240/)
 - No. 1 on CriticsTop10's Best Movies of 2026 list\
   https://criticstop10.com/best-movies-of-2026/
-- [*Thursday, Dec 17, 6-9 p.m. CST*]{color=#D40000} on our usual class Zoom.\
+- [*Thu, Dec 17 from 6 to 9pm CST*]{color=#D40000} on our usual class Zoom.\
   {{course_url:zoom}}
 - We covered Theranos this semester. Let's watch together and roast the wild moments in the chat.
 - The watch party is optional. Drop in if you can.
@@ -170,9 +172,9 @@ to three decimal places and add that many days to the original Dec 17 deadline a
 
 ## Glenside Library
 
-*Sat, Dec 12* 9 a.m.-5 p.m.
+*Sat, Dec 12*, 9am&ndash;5pm
 
-*Sun, Dec 13* 1-4 p.m.
+*Sun, Dec 13* from 1 to 4pm
 
 25 E Fullerton Ave, Glendale Heights, IL 60139
 
@@ -194,7 +196,7 @@ Glenside Library event details (https://glensidepld.org/events/holiday-display-l
 @left
 
 *Jan 9&ndash;10, 2027*\
-10 a.m.&ndash;3 p.m. both days
+10am to 3pm both days
 
 1354 N. 2nd St., Rockford, IL 61107
 
@@ -253,6 +255,8 @@ Play 15-Veridian_Dynamics-s02e09-Right_and_Wrong.mkv (30 seconds).
 @speaker-notes
 
 Play 16-Veridian_Dynamics-s02e11-Helping_the_World.mkv (13 seconds).
+
+=== include: remaining_due_dates.djot
 
 === layout: theend
 
