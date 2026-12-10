@@ -1,0 +1,180 @@
+color-theme: biotechnology
+
+=== layout: title-slide
+
+# Lecture 14A
+
+## Announcements
+## Dr. Neil Voss
+## Dec 10, 2026
+
+=== layout: one-panel
+
+# Today's Agenda
+
+@body
+
+- _Announcements_
+- Group Presentations
+- Peer Evaluations
+
+=== include: repo:shared/today_is/december_10.djot
+
+=== layout: big-image
+
+@image
+
+![Four Day Outlook](repo:shared/assets/weather_story/20261209b.webp)
+
+@caption
+
+Seasonably mild temperatures will continue the rest of the workweek with a brief warm up to well above average expected on Saturday&#46; There is a chance for a rain&#47;wet snow mix in spots on Thursday &#40;mainly AM&#41; with additional chances for precipitation this weekend&#44; especially Saturday night&#46;
+
+@citation
+
+NWS Chicago, retrieved Dec 09, 2026: https://www.weather.gov/lot/weatherstory
+
+=== layout: prompt
+
+# Icebreaker
+
+@prompt
+
+What biotech idea from this semester would you bring up at dinner, and why?
+
+@examples
+
+- How CRISPR finds a specific spot in DNA.
+- What the Theranos story taught me about trusting a blood test.
+
+If you'd like, share a word or two in the chat.
+
+=== layout: one-panel
+
+# Next Week
+
+@body
+
+- [*Today is our last regular class meeting.*]{color=#D40000}
+- *Thu, Dec 17:* Group Business Plan due. Use the deadline posted in Blackboard until I confirm any extension.
+- *Thu, Dec 17, 6-9 p.m. CST:* Optional Theranos documentary watch party on our usual Zoom.
+
+=== include: repo:evergreen/youtube_channel.djot
+
+=== include: repo:shared/stump_the_vibe_coder/GKElmuJe0DQ.djot
+
+=== include: repo:evergreen/instructor_contact.djot
+
+=== include: repo:biotech/evergreen/class_zoom.local.djot
+
+=== include: repo:evergreen/zoom_guidance.djot
+
+=== layout: section
+
+# Course Content
+
+=== layout: one-panel
+
+# Group Presentations Tonight
+
+@body
+
+- Present one connected story about the problem, the science, and your product.
+- Complete the presentation peer evaluation for the other groups.
+- Check [project requirements](https://vosslab.github.io/syllabus/fall_2026/biotech/PROJECTS/) and [the course schedule](https://vosslab.github.io/syllabus/fall_2026/biotech/SCHEDULE/).
+
+=== layout: section
+
+# General Announcements
+
+=== include: repo:evergreen/course_evaluations.djot
+
+=== layout: one-panel
+
+# Course Evaluations Close December 13
+
+@body
+
+- [*62% response rate*]{color=#D40000} (13 enrolled students).
+- [Complete the survey by Sunday, Dec 13 at 11:59 p.m. CST.](https://roosevelt.campuslabs.com/eval-home/)
+- Your responses are anonymous.
+
+=== include: repo:biotech/evergreen/business_plan_extension.djot
+
+=== layout: one-panel
+
+# Example Business Plan Deadlines
+
+@body
+
+{table-style=working padding="1pt 4pt"}
+| Responses | Example deadline |
+| --- | --- |
+| 0 (posted deadline) | Thu, Dec 17 at 11:59 p.m. |
+| *8 (current estimate)* | *Sun, Dec 20 at 1:20 p.m.* |
+| 9 (one more response) | Sun, Dec 20 at 7:30 p.m. |
+| 12 (full participation) | Tue, Dec 22 at 11:59 p.m. |
+
+I'll confirm the deadline after evaluations close. All times are CST.
+
+@speaker-notes
+
+The 62% dashboard rate with 13 enrolled implies about eight responses. The extension examples
+still use the 12 participating students and the same workbook schedule as the Dec 3 deck.
+
+=== layout: one-panel
+
+# Optional Finals Week Watch Party
+
+@body
+
+- [_You Can See Everything_](https://www.imdb.com/title/tt45368240/)
+- [*Thursday, Dec 17, 6-9 p.m. CST*]{color=#D40000} on [our usual class Zoom]({{course_url:zoom}}).
+- We covered Theranos this semester. Let's watch together and roast the wild moments in the chat.
+- Drop in if you can.
+
+=== include: assets/you_can_see_everything_2026.djot
+
+=== layout: two-panels
+
+# Northern Illinois LEGO Train Club
+
+@left
+
+## Glenside Library
+
+*Sat, Dec 12* from 9am to 5pm
+
+*Sun, Dec 13* from 1pm to 4pm
+
+25 E Fullerton Ave, Glendale Heights, IL 60139
+
+[Glenside Library event details](https://glensidepld.org/events/holiday-display-lego-train-wonderland/)
+
+[niltc.org/upcoming-shows](https://niltc.org/upcoming-shows)
+
+@right
+
+![NILTC show flyer](repo:shared/assets/niltc_shows/2026-12-12-glenside-library-7a952e42dc6ef592.webp)
+
+=== layout: subsection
+
+# Veridian Dynamics
+
+=== layout: two-panels
+
+# Veridian Dynamics
+
+@left
+
+![Veridian Dynamics](repo:biotech/LECT07/djot/assets/lect05a-2026_biotech_announcements/image_010.png)
+
+@right
+
+## #13: Love
+
+"Viridian Dynamics. Don't cross us. Ever. Seriously, just don't."
+
+=== layout: theend
+
+# THE END

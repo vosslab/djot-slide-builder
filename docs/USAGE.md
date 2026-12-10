@@ -101,7 +101,7 @@ Open `output/odp/table_styles.odp` for native table editing and `output/pdf/tabl
 the distribution copy. Run outside the sandbox because PDF export invokes LibreOffice. See
 [slide-specs/TABLE_AUTHORING_GUIDE.md](slide-specs/TABLE_AUTHORING_GUIDE.md) for authoring recipes.
 
-## Import an existing deck
+## Convert an existing deck to Djot
 
 ```bash
 # Report resolved source-slide visibility first.
@@ -112,10 +112,9 @@ source source_me.sh && python3 deck_tools.py import genetics/lecture.odp \
   --output genetics/lecture.djot
 ```
 
-The importer accepts trusted ODP only. Save a legacy PPTX as ODP in LibreOffice first. It refuses
-an existing output target or asset directory, so use a new destination. Imported Djot becomes the
-canonical editable source after review; the original presentation is migration evidence, not a
-second authoring source.
+Save a legacy PPTX as ODP in LibreOffice first. Use a trusted ODP and a new destination for the
+Djot and asset directory. Review the generated Djot before including it in a build. Keep the
+original presentation as migration evidence.
 
 ## Audit image shrinkage
 

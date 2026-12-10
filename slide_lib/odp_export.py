@@ -16,7 +16,6 @@ import slide_lib.djot_errors
 import slide_lib.layout_content
 import slide_lib.layout_model
 import slide_lib.layout_primitives
-import slide_lib.movie_odp
 import slide_lib.odp_animation
 import slide_lib.odp_math
 import slide_lib.odp_text
@@ -780,10 +779,6 @@ def write_odp(deck: slide_lib.layout_model.LayoutDeck,
 	payloads.update(font_payloads)
 	payloads.update(license_payloads)
 	payloads["content.xml"] = _content_xml(deck, theme, layout_names, picture_members, font_faces)
-	movie_pages = {index: page.movie_page for index, page in enumerate(deck.slides)
-		if page.movie_page is not None}
-	if movie_pages:
-		slide_lib.movie_odp.include_pages(payloads, movie_pages, theme)
 	payloads[slide_lib.odf_package.MANIFEST_NAME] = _manifest_xml(payloads,
 		font_media_types | license_media_types)
 	return slide_lib.odf_package.publish_odp(destination, payloads,

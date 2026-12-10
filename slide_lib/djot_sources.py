@@ -108,6 +108,8 @@ def include_target(path: pathlib.Path, line: int, value: str,
 	if shared:
 		name = name.removeprefix("repo:")
 	candidate = pathlib.PurePosixPath(name)
+	if candidate.suffix.lower() in (".odp", ".pptx"):
+		fail(path, line, "Djot builds do not import ODP or PPTX files; convert them to Djot first")
 	# ASVS 2.2.1, 5.3.2: only local Djot paths; resolve symlinks before containment checks.
 	if (not name or name != name.strip() or candidate.is_absolute() or
 			".." in candidate.parts or "\\" in name or candidate.suffix != ".djot"):
@@ -240,6 +242,8 @@ def image_path(deck: slide_lib.native_model.Deck,
 	shared = image.source.startswith("repo:")
 	name = image.source.removeprefix("repo:") if shared else image.source
 	candidate = pathlib.PurePosixPath(name)
+	if candidate.suffix.lower() in (".odp", ".pptx"):
+		raise ValueError("component images cannot be ODP or PPTX files; use a raster image or SVG")
 	if candidate.is_absolute() or ".." in candidate.parts or "\\" in name:
 		raise ValueError("image path must be a local relative path without traversal")
 	base = deck.repo_root if shared else deck.asset_root

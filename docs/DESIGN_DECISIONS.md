@@ -127,6 +127,34 @@ automatic insertion, or permanent slide-count test is needed.
 **Owner.** Lecture 09 sources and
 [LECT09_SECTIONS_REVIEW.md](../genetics/LECT09/djot/LECT09_SECTIONS_REVIEW.md).
 
+### Hand off finished movie slides and QR codes
+
+**Decision.** Generate every new film-profile slide in `~/nsh/SLIDES/movie-slide-maker` and every
+new QR code in `~/nsh/qr-code-generator`. Include the generated Djot beside its poster and use
+the finished QR image as a slide asset.
+
+**Why.** Each tool owns its input, generation, and validation. The lecture build assembles the
+finished assets with the course's announcements and content.
+
+**Consequence.** Generate film summaries, posters, and ratings through Movie Slide Maker. Use
+Djot for the surrounding watch-party logistics, discussion prompts, and voting instructions.
+
+**Owner.** [Movie Slide Maker pages](slide-specs/DJOT_SLIDE_SYNTAX.md#movie-slide-maker-pages)
+and the QR Code Generator repository.
+
+### Keep presentations out of deck includes
+
+**Decision.** Djot builds assemble authored Djot and its supported assets. Use the
+[legacy conversion workflow](USAGE.md#convert-an-existing-deck-to-djot) to turn existing
+presentation pages into Djot before reuse.
+
+**Why.** Editable Djot keeps the text, layout, and asset dependencies reviewable in the source tree.
+
+**Consequence.** Builds reject ODP and PPTX as slide inputs. The compiler lays out each native
+slide with the deck's course theme and writes the presentation as an output.
+
+**Owner.** [Djot slide syntax](slide-specs/DJOT_SLIDE_SYNTAX.md) and the Djot source loader.
+
 ### Hand off finished SVG artwork
 
 **Decision.** Author and regenerate scientific SVGs in

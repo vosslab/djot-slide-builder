@@ -265,7 +265,8 @@ def parse_image(path: pathlib.Path, line: int, source: str) -> slide_lib.native_
 	image_source = match.group("source")
 	if image_source.startswith(("http://", "https://", "data:")):
 		fail(path, line, "component images must use a repository-relative source")
-	image = slide_lib.native_model.Image(location(path, line), match.group("alt"), image_source,
+	alt_text = slide_lib.djot_grammar.project_text(match.group("alt"))
+	image = slide_lib.native_model.Image(location(path, line), alt_text, image_source,
 		match.group("title"))
 	return image
 

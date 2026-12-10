@@ -102,6 +102,24 @@ def test_includes_reject_nonlocal_or_wrong_format_paths(tmp_path: pathlib.Path, 
 
 
 #============================================
+@pytest.mark.parametrize(("directive", "target"), (
+	("include:", "legacy.odp"),
+	("include:", "legacy.pptx"),
+	("=== include:", "legacy.odp"),
+	("=== include:", "legacy.pptx"),
+))
+def test_includes_reject_presentation_imports(tmp_path: pathlib.Path, directive: str,
+		target: str) -> None:
+	"""Djot sources stay native instead of embedding presentation packages."""
+	master = tmp_path / "lecture.djot"
+	master.write_text(f"{directive} {target}\n")
+	with pytest.raises(slide_lib.djot_errors.DjotParseError,
+			match="do not import ODP or PPTX files") as error:
+		slide_lib.djot_parser.parse_deck(master)
+	assert f"{master}:1:" in str(error.value)
+
+
+#============================================
 def test_symlink_escape_and_missing_include_report_directive(tmp_path: pathlib.Path) -> None:
 	"""Containment applies after symlink resolution, and missing files identify the include."""
 	folder = tmp_path / "lecture"

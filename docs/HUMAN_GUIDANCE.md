@@ -321,8 +321,10 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   my established prose and first-person wording as the baseline.
 - Use color for meaningful distinctions. Keep announcement explanations in regular dark type;
   use spacing and hierarchy to make them readable, with the original contact-method colors.
-- Use a `movie-panel` layout for movie-slide-maker output: editable text fills the left, with a
-  designated portrait-poster area on the right that preserves the poster's consistent aspect ratio.
+- Generate every new movie slide in Movie Slide Maker and include its native Djot and poster. Follow the
+  [Movie Slide Maker workflow](slide-specs/DJOT_SLIDE_SYNTAX.md#movie-slide-maker-pages).
+- Keep Djot as the authored slide source. Convert legacy ODP and PPTX decks to Djot before reusing
+  their slides in a build.
 - Textbook placement can be informational/syllabus or course-content/logistics; neither is a
   correctness failure. The current shared Genetics group places it under Course Content.
 - There is no fixed historical Exam/Quiz order. Prefer assessment overview, Exam, Quiz,

@@ -3,6 +3,9 @@
 # Standard Library
 import pathlib
 
+# Third-Party Modules
+import pytest
+
 # Local modules
 import slide_lib.djot_lint
 import slide_lib.djot_parser
@@ -30,6 +33,29 @@ def test_hidden_slide_still_checks_its_assets(tmp_path: pathlib.Path) -> None:
 		"=== layout: one-panel\nhidden: true\n@body\n![Figure](assets/missing.png)\n")
 	problems, _summary = slide_lib.djot_lint.lint_paths([path])
 	assert problems[0].message == "component image is missing: assets/missing.png"
+
+
+#============================================
+@pytest.mark.parametrize("suffix", (".odp", ".pptx"))
+def test_linter_rejects_presentation_files_as_images_but_allows_links(
+		tmp_path: pathlib.Path, suffix: str) -> None:
+	"""Presentation files cannot act as component images, but remain linkable resources."""
+	path = write_source(tmp_path, f"=== layout: one-panel\n@body\n![Movie](assets/movie{suffix})\n")
+	(path.parent / "assets" / f"movie{suffix}").write_bytes(b"presentation")
+	problems, _summary = slide_lib.djot_lint.lint_paths([path])
+	assert problems[0].line == 3
+	assert problems[0].message == "component images cannot be ODP or PPTX files; use a raster image or SVG"
+	path.write_text(f"=== layout: one-panel\n@body\n[Movie](assets/movie{suffix})\n", encoding="utf-8")
+	assert slide_lib.djot_lint.hyperlink_problems(path) == []
+
+
+#============================================
+def test_image_alt_decodes_literal_character_references(tmp_path: pathlib.Path) -> None:
+	"""Encoded brackets and Unicode in generated posters stay accessible as plain text."""
+	path = write_source(tmp_path,
+		"=== layout: one-panel\n@body\n![Cin&#233;ma &#91;2026&#93;](assets/gene.png)\n")
+	deck = slide_lib.djot_parser.parse_deck(path)
+	assert deck.slides[0].cells[0].blocks[0].alt_text == "Cin\u00e9ma [2026]"
 
 
 #============================================

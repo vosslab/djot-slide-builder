@@ -10,8 +10,8 @@ Teaching date is Wednesday, December 9, 2026.
 - The announcements open with the December 9 anniversary of smallpox eradication certification and the
   December 9 NWS Chicago forecast. It omits the icebreaker at the instructor's request.
   The three shared Doomsday vs. Dune 3 slides follow the smallpox slide, with a show-of-hands
-  vote after the two editable Movie Slide Maker pages. They use the Biostats top band and
-  retain the generator's original layout. The BBFC cinema cuts round to 151 minutes for
+  vote after the two native movie panels. They use the Biostats theme and shared WebP posters.
+  The BBFC cinema cuts round to 151 minutes for
   [Avengers: Doomsday](https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1)
   and 150 for [Dune: Part Three](https://www.bbfc.co.uk/release/dune-part-three-q29sbgvjdglvbjpwwc0xmteyntq4).
   Cast, U.S. ratings, and release dates appear in the

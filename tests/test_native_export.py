@@ -3,7 +3,6 @@
 # Standard Library
 import io
 import pathlib
-import shutil
 import zipfile
 from unittest import mock
 
@@ -14,6 +13,7 @@ import pytest
 
 # Local Modules
 import slide_lib.capacity_report
+import slide_lib.djot_errors
 import slide_lib.layout_content
 import slide_lib.native_export
 import slide_lib.odf_package
@@ -61,36 +61,15 @@ def test_native_odp_renderer_writes_editable_objects(tmp_path: pathlib.Path) -> 
 
 
 #============================================
-def test_movie_odp_includes_native_pages_in_source_order(tmp_path: pathlib.Path) -> None:
-	"""A shared fragment can use visible movie pages without importing the hidden template."""
-	donor = pathlib.Path(__file__).resolve().parents[1] / "shared/movie_votes/doomsday_vs_dune_3.odp"
-	shutil.copyfile(donor, tmp_path / "movies.odp")
-	(tmp_path / "movies.djot").write_text(
-		"=== layout: movie-odp\n\n[Dune](movies.odp#2)\n\n"
-		"=== layout: movie-odp\n\n[Avengers](movies.odp#1)\n", encoding="utf-8")
-	(tmp_path / "vote.djot").write_text(
-		"=== layout: title-only\n\n# Vote\n", encoding="utf-8")
-	source = write_deck(tmp_path, "color-theme: biostatistics\n\ninclude: movies.djot\ninclude: vote.djot\n")
-	deck = slide_lib.native_export.parse_deck(source)
-	odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "deck.odp")
-	package = slide_lib.odf_package.admit_package(odp, ".odp", slide_lib.odf_package.ODP_MIMETYPE,
-		slide_lib.odf_package.REQUIRED_ODP_MEMBERS)
-	pages = package.content_root.findall(".//draw:page", ODF_NAMESPACES)
-	assert len(pages) == 3
-	theme = slide_lib.presentation_theme.default_theme("biostatistics")
-	namespaces = slide_lib.presentation_theme.NS
-	draw = ODF_NAMESPACES["draw"]
-	course_band = slide_lib.presentation_theme.course_band_shape(package.styles_root, theme)
-	style_name = slide_lib.presentation_theme.qname("presentation", "style-name")
-	for page, title in zip(pages, ("Dune: Part Three", "Avengers: Doomsday"), strict=False):
-		assert title in "".join(page.itertext())
-		assert page.find(".//draw:image", ODF_NAMESPACES) is not None
-		master = page.get(f"{{{draw}}}master-page-name")
-		band_style, = package.styles_root.xpath(
-			"//style:master-page[@style:name=$master]/draw:custom-shape/@presentation:style-name",
-			master=master, namespaces=namespaces)
-		assert band_style == course_band.attrib[style_name]
-	assert "Vote" in "".join(pages[2].itertext())
+def test_movie_odp_layout_is_rejected_without_blocking_ordinary_links(tmp_path: pathlib.Path) -> None:
+	"""The retired embedded-page layout cannot return through an ordinary hyperlink."""
+	source = write_deck(tmp_path, "=== layout: movie-odp\n\n[Dune](movies.odp#2)\n")
+	with pytest.raises(slide_lib.djot_errors.DjotParseError, match="unknown Djot layout: movie-odp") as error:
+		slide_lib.native_export.parse_deck(source)
+	assert f"{source}:1:" in str(error.value)
+	source.write_text("=== layout: one-panel\n\n# Archive\n\n@body\n\n"
+		"[Legacy ODP](https://example.org/legacy.odp)\n", encoding="utf-8")
+	assert slide_lib.native_export.parse_deck(source).slides[0].layout_class == "one-panel"
 
 
 #============================================

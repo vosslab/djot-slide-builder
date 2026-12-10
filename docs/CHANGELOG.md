@@ -6,8 +6,9 @@
   Include the six-day course-evaluation extension, four tutorial previews, Google Doc and Sheet
   links, QR codes, and group credits.
 - Add a shared smallpox eradication anniversary slide and a Doomsday vs. Dune 3 movie vote.
-- Include editable Movie Slide Maker pages in Djot decks through `movie-odp`, preserving
-  their original template.
+- Include Movie Slide Maker's native `movie-panel` Djot and WebP posters in lecture decks.
+- Prepare Biotechnology Lecture 14 for group presentations, including the updated evaluation
+  response rate and an optional finals-week Zoom watch party for *You Can See Everything*.
 
 ### Behavior or Interface Changes
 
@@ -19,8 +20,8 @@
   for the Doc and Sheet links.
 - Give Biostats 14B a four-step activity checklist and a separate slide for each step.
 - Introduce Cohen's d on the Brain-Rot Trial slide with the early bird and night owl score comparison.
-- Match imported movie bands to the course palette and add verified runtimes, cast, and ratings
-  to the Doomsday vs. Dune 3 previews.
+- Use the course palette and verified runtimes, cast, and ratings for the Doomsday vs. Dune 3 previews.
+- Reject ODP and PPTX as slide inputs in Djot builds. Convert legacy presentations to Djot before reuse.
 - Regenerate the four Biostats tutorial QR codes with rounded modules and centered Google Docs icons.
 
 ### Fixes and Maintenance
@@ -28,6 +29,7 @@
 - Clarify the Biostats 14A agenda and tutorial deadline, and display the full course evaluation URL.
 - Match ordered-list numbers to the body font size and keep a visible gap before each item.
 - State who to join and what to do at each step of Biostats tutorial peer testing.
+- Record the dedicated authoring workflows for movie slides, QR codes, and scientific SVGs.
 
 ## 2026-12-08
 

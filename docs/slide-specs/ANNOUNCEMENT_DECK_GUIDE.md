@@ -206,9 +206,10 @@ this is a menu of relevant groups, not a list to display every week.
 | One-off announcements | Relevant campus seminars, events, and other timely notices. |
 | Next NILTC show | Refresh from the club schedule and place the invitation at the end of General Announcements. See [USAGE.md](../USAGE.md#advertise-the-next-niltc-show). |
 
-For movie selection, bring the supplied `movie-slide-maker` ODP choices into the deck using
-[`movie-odp`](DJOT_SLIDE_SYNTAX.md#movie-slide-maker-pages). Follow the individual choices with a
-vote showing their titles and posters together.
+Generate new film profiles in [Movie Slide Maker](DJOT_SLIDE_SYNTAX.md#movie-slide-maker-pages)
+and include the native Djot and poster. Put watch-party logistics on an announcement
+slide. For a movie vote, follow the generated film pages with a vote showing their titles and
+posters together.
 
 Registration includes the reminder/links, a summary of upcoming teaching, and one slide per
 course. Keep tentative assignments visibly tentative. Evaluation incentives belong to the

@@ -7,7 +7,6 @@ import urllib.parse
 import slide_lib.native_model
 import slide_lib.math_render
 import slide_lib.image_covers
-import slide_lib.movie_odp
 
 
 Component = slide_lib.native_model.Image
@@ -372,9 +371,6 @@ def validate_flow_region(blocks: tuple[slide_lib.native_model.Block, ...],
 #============================================
 def validate_layout_source(source: slide_lib.native_model.Slide, spec: object) -> None:
 	"""Prove every supported source block has a native destination in ``spec``."""
-	if spec.name == "movie-odp":
-		slide_lib.movie_odp.source_reference(source)
-		return
 	source, _covers = slide_lib.image_covers.extract(source)
 	validate_citation(source)
 	source = slide_lib.math_render.lower_display_math(source)

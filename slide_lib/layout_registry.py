@@ -154,7 +154,6 @@ LAYOUT_CONTRACTS = {
 	"talking-points": _contract("talking-points", ("summary", "questions", "wikipedia"),
 		title=True),
 	"movie-panel": _contract("movie-panel", ("body", "poster"), title=True),
-	"movie-odp": _contract("movie-odp", root=True),
 	"image-comparison": _contract("image-comparison",
 		("top-left", "top-right", "bottom-left", "bottom-right"), title=True),
 	"gallery": _contract("gallery", ("gallery",), title=True),
