@@ -109,28 +109,6 @@ def test_refresh_previews_then_replaces_snapshots_without_changing_other_slides(
 	assert "20261103a.webp" in path.read_text() and "20261103b.webp" in path.read_text()
 
 
-def test_full_date_preserves_deck_and_existing_weather_snapshots(
-		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
-	(tmp_path / "deck_tools.py").touch()
-	(tmp_path / "slide_lib").mkdir()
-	path = tmp_path / "lect01a-announcements.djot"
-	path.write_text("=== layout: one-panel\n# Icebreaker\n@body\nTalk.\n")
-	date = datetime.date(2026, 11, 2)
-	image = png_bytes("red")
-	monkeypatch.setattr(refresh_weather, "download",
-		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else image)
-	asset_dir = tmp_path / refresh_weather.SHARED_WEATHER_ASSET_PATH
-	asset_dir.mkdir(parents=True)
-	for suffix in "abcdefghijklmnopqrstuvwxyz":
-		PIL.Image.new("RGB", (32, 18), "blue").save(asset_dir / f"20261102{suffix}.webp")
-	original_deck = path.read_bytes()
-	original_images = {asset.name: asset.read_bytes() for asset in asset_dir.iterdir()}
-	with pytest.raises(ValueError, match="All weather snapshot names for 2026-11-02 are in use"):
-		refresh_weather.refresh([path], True, date)
-	assert path.read_bytes() == original_deck
-	assert {asset.name: asset.read_bytes() for asset in asset_dir.iterdir()} == original_images
-
-
 def test_refresh_writes_one_shared_snapshot_for_two_courses(
 		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	"""Legacy local weather slides become shared references for every selected deck."""

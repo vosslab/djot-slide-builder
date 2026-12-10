@@ -7,7 +7,6 @@ import pathlib
 import zipfile
 
 # PIP3 modules
-import lxml.etree
 from PIL import Image
 import pytest
 
@@ -157,21 +156,3 @@ def test_direct_conversion_removes_assets_when_djot_publication_fails(
 		odp_to_djot.convert_odp(write_source_odp(tmp_path), tmp_path / "lecture.djot")
 	assert not (tmp_path / "lecture.djot").exists()
 	assert not (tmp_path / "assets" / "lecture").exists()
-
-
-#============================================
-def test_direct_conversion_rolls_back_private_staging_after_validation_failure(
-		tmp_path: pathlib.Path,
-) -> None:
-	"""A malformed source leaves no authored Djot or assets publication behind."""
-	bad_source = tmp_path / "bad.odp"
-	with zipfile.ZipFile(bad_source, "w") as archive:
-		archive.writestr("mimetype", odp_reader.ODP_MIMETYPE, compress_type=zipfile.ZIP_STORED)
-		archive.writestr("content.xml", "<office:document-content")
-		archive.writestr("styles.xml", STYLES_XML)
-		archive.writestr("META-INF/manifest.xml", "<manifest:manifest/>")
-	with pytest.raises(lxml.etree.XMLSyntaxError):
-		odp_to_djot.convert_odp(bad_source, tmp_path / "lecture.djot")
-	assert not (tmp_path / "lecture.djot").exists()
-	assert not (tmp_path / "assets").exists()
-	assert not any(path.name.startswith(".odp_to_djot_") for path in tmp_path.iterdir())

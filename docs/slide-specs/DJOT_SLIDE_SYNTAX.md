@@ -26,7 +26,8 @@ cd ~/nsh/SLIDES/movie-slide-maker
 source source_me.sh && python3 make_movie_slide.py --djot
 ```
 
-Copy the generated Djot and WebP poster beside the lecture master, then include the Djot file.
+Use the generated Djot as the source for film profiles. Copy it and the WebP poster beside the
+lecture master, then include the Djot file.
 If the pair lives in an assets subdirectory, give the poster link an explicit `repo:` path.
 Keep event details and activities on their own Djot slides. The generated slide has this form.
 
@@ -485,8 +486,9 @@ heading. A single component image may follow the heading; the closer keeps its t
 ultra light text lines on a dark background and places the image on the right side of its framed
 surface.
 
-Bare `http://` and `https://` URLs become editable native hyperlinks automatically. Use a labeled
-Markdown link only when the displayed text should differ from the destination URL.
+Bare `http://` and `https://` URLs become editable native hyperlinks automatically. Show the
+complete web address on student slides with descriptive text beside it. Use explicit Markdown
+link syntax if the displayed address and its click destination differ.
 The scheme colon does not need escaping. Imported spellings such as `https\://example.com`
 also become hyperlinks, with the backslash removed from the destination.
 

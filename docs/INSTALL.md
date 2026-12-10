@@ -7,7 +7,7 @@ presentations and ODP-derived PDFs. Run commands from the repository root.
 
 - macOS with Homebrew.
 - Python 3.12. Use `source source_me.sh && python3`, including SVG work.
-- LibreOffice Impress for ODP import, ODP output, and PDF export.
+- LibreOffice Impress for ODP output, PDF export, and one-time legacy deck conversion.
 - Poppler for PDF inspection tools such as `pdfinfo`.
 - Node.js and the locked npm dependencies for MathJax rendering.
 - Packages declared in `pip_requirements.txt`, including Pillow, fonttools, and yt-dlp for the
@@ -82,8 +82,8 @@ Biotechnology's Class Zoom slide is in the ignored
 `biotech/evergreen/class_zoom.local.djot`. It displays the full clickable
 `{{course_url:zoom}}` with the matching meeting ID and password. Build its phone QR
 with `qr_generate.py` in `~/nsh/qr-code-generator`, using the same full join URL,
-`--foreground '#0B5CFF' --background transparent --style rounded`, and `--logo`
-with the official wordmark.
+`--foreground '#0B5CFF' --background transparent --style rounded`, and
+`--logo /path/to/zoom-wordmark.png` with the official wordmark.
 Use the PNG from the [Zoom media kit](https://www.zoom.com/en/about/media-kit/).
 Verify that the image scans to the configured join URL, then save it as
 `biotech/evergreen/assets/class_zoom_qr.png`. Update the credentials and QR together
@@ -94,10 +94,10 @@ the built ODP and PDF to students through the course's usual channel.
 
 ## LibreOffice boundary
 
-Import only trusted, instructor-owned ODP files. Save legacy PPTX as ODP in LibreOffice before
-importing it. LibreOffice runs external to an agent sandbox on this macOS host; run any command
-that can invoke it outside the sandbox. A successful conversion does not make an untrusted
-presentation safe to open.
+Build from Djot sources and supported image assets. For one-time migration, convert trusted,
+instructor-owned presentations through the [legacy conversion workflow](USAGE.md#convert-an-existing-deck-to-djot).
+Review the resulting Djot before using it in a build. Run any command that can invoke LibreOffice
+outside the sandbox on this macOS host. Open only trusted presentations.
 
 See [USAGE.md](USAGE.md) for build, lint, import, and helper commands.
 

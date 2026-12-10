@@ -103,6 +103,9 @@ the distribution copy. Run outside the sandbox because PDF export invokes LibreO
 
 ## Convert an existing deck to Djot
 
+Run this one-time migration separately from deck builds. The build accepts reviewed Djot as slide
+source, and the source loader rejects ODP and PPTX files in deck includes.
+
 ```bash
 # Report resolved source-slide visibility first.
 source source_me.sh && python3 deck_tools.py visibility genetics/lecture.odp

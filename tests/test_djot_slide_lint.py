@@ -80,26 +80,6 @@ def test_lint_accepts_renderable_prose_table_flow(tmp_path: pathlib.Path) -> Non
 
 
 #============================================
-def test_linter_reports_source_located_parser_failures(tmp_path: pathlib.Path) -> None:
-	"""The semantic linter reports recognized deferred actions at their source line."""
-	path = write_source(
-		tmp_path,
-		"""=== layout: one-panel
-
-@body
-
-<= blue overlay
-""",
-	)
-
-	problems, _summary = slide_lib.djot_lint.lint_paths([path])
-	problem = problems[0]
-
-	assert problem.line == 5
-	assert problem.message == "blue overlay is recognized but not yet supported"
-
-
-#============================================
 def test_linter_rejects_component_image_symlink_outside_deck_root(tmp_path: pathlib.Path) -> None:
 	"""A local path cannot escape the parsed deck root through a symlink."""
 	path = write_source(

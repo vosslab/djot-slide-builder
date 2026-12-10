@@ -40,6 +40,15 @@
 - Record the dedicated authoring workflows for movie slides, QR codes, and scientific SVGs.
 - Show full clickable URLs in weekly announcements and shared episode slides. Add a pytest check
   that identifies links whose labels hide their destinations.
+- Clarify the Movie Slide Maker workflow, visible URL syntax, and the boundary between legacy
+  deck conversion and Djot builds. Specify the Zoom logo file argument in the QR instructions.
+- Remove the unused Garden of Ada image after switching to the Claudet portrait.
+
+### Developer Tests and Notes
+
+- Prune low-value cases for unused prompt slots, deferred parser actions, malformed ODP staging,
+  and weather snapshot suffix exhaustion. Keep the source, publication, and date preservation
+  tests that cover ordinary lecture workflows.
 
 ## 2026-12-08
 

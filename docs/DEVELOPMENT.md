@@ -76,8 +76,7 @@ Layout regressions are grouped by responsibility:
 - [../tests/test_layout_tables.py](../tests/test_layout_tables.py): table sizing, grouped reveals,
   spans, and native cell formatting.
 - [../tests/test_layout_text.py](../tests/test_layout_text.py): links, citations, and text wrapping.
-- [../tests/test_layout_media.py](../tests/test_layout_media.py): images, captions, mixed content,
-  and question/answer separation.
+- [../tests/test_odp_export.py](../tests/test_odp_export.py): editable image, text, and answer objects.
 
 Use `tests/_temp/` for temporary pytest checks, then promote or delete them before handoff.
 Lecture-specific counts, rebuild comparisons, and rendered acceptance checks stay task evidence;
