@@ -15,14 +15,14 @@ Teaching date: Thursday, December 10, 2026.
   the instructor confirmed eight responses out of 12 eligible students. The deadline estimate at
   eight responses is December 20 at 5:19 a.m.. The official deadline is TBD until evaluations
   close on December 13.
-- Both decks close with the same assignment checklist. The Group Presentation Eval Forms are
+- Both decks close with the same "What's Due After Today" slide. The Talking Point deadline
+  sits above the group project checklist. The Group Presentation Eval Forms are
   due December 17 at 11:59 p.m.. The Group Member Contribution Form opens December 13 at
-  1 p.m. and is due December 20 at 11:59 p.m.. The checklist shows the current Group Full
-  Business Plan deadline estimate and says it will be confirmed after course evaluations close.
-- Talking Point Assignments 1-4 reopened in Blackboard and 5-6 are posted. The checklist shows
-  the shared deadline of December 20 at 11:59 p.m.
-  Lecture 14A follows the checklist with the instructor's policy on unlimited retakes, working
-  with classmates, and asking questions on Discord.
+  1 p.m. and is due December 20 at 11:59 p.m.. Confirmed deadlines appear in red and the current
+  Group Full Business Plan estimate in amber.
+- Under Course Content, Lecture 14A has a Talking Point Assignments subsection with the Blackboard
+  availability, the December 20 deadline at 11:59 p.m., and the instructor's policy on unlimited
+  retakes, working with classmates, and asking questions on Discord.
 - Lecture 14A uses subsection dividers for Contact and Office Hours, Group Business Plan,
   Zoom Watch Party, and Upcoming LEGO Shows. The Course Evaluations, classroom Zoom,
   and Veridian Dynamics groups keep their existing dividers.
@@ -56,6 +56,6 @@ Teaching date: Thursday, December 10, 2026.
   the two shared feedback prompts, and the self-evaluation instructions. The business-plan slides
   use the Lecture 12 rubric and say the deadline will be confirmed after course evaluations close.
 - Both decks passed strict Djot lint with Jotdown 0.10.0 and exported to editable ODP and PDF.
-  The PDFs have 45 announcement pages and 28 group-presentation pages. The layouts and links
+  The PDFs have 47 announcement pages and 28 group-presentation pages. The layouts and links
   on the new announcement pages were checked in the final PDF. The shared logistics and older
   rubric slides still produce font-size advisories.

@@ -4,6 +4,9 @@
 
 - Add the December 20 deadline and availability for Talking Point Assignments 1-6 to the
   Biotechnology Lecture 14 checklist. Include the instructor's assignment policy in Lecture 14A.
+- Put the Talking Point Assignment deadline and policy under Course Content in Biotechnology 14A.
+  In both decks, summarize group project and Talking Point deadlines on "What's Due After Today."
+  Use red for confirmed deadlines and amber for the business plan estimate.
 
 ## 2026-12-09
 
