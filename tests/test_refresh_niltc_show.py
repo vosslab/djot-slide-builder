@@ -34,6 +34,7 @@ def test_same_venue_rollover_preserves_older_flyer(tmp_path: pathlib.Path, monke
 	snapshot, = (tmp_path / refresh.ASSETS).glob("*.webp")
 	assert "*Sat, Dec 12* from 9am to 5pm" in first
 	assert "*Sun, Dec 13* from 1pm to 4pm" in first
+	assert refresh.PAGE_URL in first.splitlines()
 	assert "@speaker-notes\n\nDecember 12, 2026\nDecember 13, 2026" in first
 	assert snapshot.name in first
 	assert first.index("General Announcements") < first.index(refresh.TITLE) < first.index("THE END")

@@ -169,7 +169,7 @@ def show_slide(show: dict[str, str], image: str, visitor_note: str) -> str:
 		"## Running LEGO trains\n\nSee the club's brick-built layout in person.")
 	return (f"=== layout: two-panels\n\n{TITLE}\n\n@left\n\n## {literal(show['venue'])}\n\n"
 		f"{hours}\n\n{literal(show['address'])}\n\n{visitor_note}"
-		f"[niltc.org/upcoming-shows]({PAGE_URL})\n\n@right\n\n{visual}\n\n"
+		f"{PAGE_URL}\n\n@right\n\n{visual}\n\n"
 		f"@speaker-notes\n\n{notes}\n\n")
 
 

@@ -1,14 +1,20 @@
-=== layout: one-panel
+=== layout: two-panels
 
 # Today Is Ada Lovelace's Birthday
 
-@body
+@left
 
-- Ada Lovelace was born on December 10, 1815.
+- Born December 10, 1815.
 - In 1843, she published step-by-step instructions for Charles Babbage's proposed Analytical Engine.
-- Today, bioinformatics uses computers to compare DNA sequences and find patterns.
+- In bioinformatics, computers compare DNA sequences to find patterns.
+
+[https://www.computerhistory.org/tdih/december/10/](https://www.computerhistory.org/tdih/december/10/)\
+https://hsm.ox.ac.uk/node/2750441
+
+@right
+
+![Early photograph of Ada Lovelace seated with her hands folded](repo:shared/assets/today_is/ada_lovelace_claudet_1843.webp)
 
 @citation
 
-[Computer History Museum](https://www.computerhistory.org/tdih/december/10/).
-[History of Science Museum](https://hsm.ox.ac.uk/node/2750441).
+Daguerreotype by Antoine Claudet, c. 1843 (public domain) · https://commons.wikimedia.org/?curid=166285599

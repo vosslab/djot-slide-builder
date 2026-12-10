@@ -275,7 +275,9 @@ the graduation notice's first-two-weeks window for these assignments.
   Biostatistics tutorials, projects, graduate milestones, and meeting format. Biostatistics has
   no exams; do not import Genetics assessment rules into it.
 - Keep private Discord/Zoom values in ignored `course_links.local.yaml`, referenced through
-  `{{course_url:key}}`. Keep student-visible URLs intact and clickable.
+  `{{course_url:key}}`. Show the complete clickable URL on the slide and place any explanatory
+  label beside it. Run `source source_me.sh && python3 -m pytest tests/test_djot_visible_urls.py`
+  to catch links that hide their destinations in weekly announcements and shared episode slides.
 - Lint, build editable ODP and PDF, inspect changed slides, and verify order and hidden groups.
   Record the source schedule, changed visibility, build warnings, and verification in the
   lecture review. Run Python with `source source_me.sh && python3`; run every LibreOffice build

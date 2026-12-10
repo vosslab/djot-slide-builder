@@ -15,8 +15,9 @@ color-theme: biotechnology
 @body
 
 - _Announcements_
+- Group Project Overview
 - Group Presentations
-- Peer Evaluations
+  - FreshSense, InsuNova, and REGENX (order TBD)
 
 === include: repo:shared/today_is/december_10.djot
 
@@ -44,10 +45,15 @@ What biotech idea from this semester would you bring up at dinner, and why?
 
 @examples
 
-- How CRISPR finds a specific spot in DNA.
-- What the Theranos story taught me about trusting a blood test.
+*Intro to Biotech* - ancient biotech, gene expression\
+*DNA Biotech* - recombinant DNA, PCR, sequencing\
+*Protein Biotech* - proteomics, recombinant insulin\
+*Environmental and Synthetic Biotech* - biosensors, biofuels\
+*Medicinal Biotech* - gene therapy, stem cells, cancer\
+*Regulation of Biotech* - clinical trials, drug approval, patents\
+*Bioethics* - scientific misconduct, animal de-extinction
 
-If you'd like, share a word or two in the chat.
+=== include: repo:shared/movie_votes/doomsday_vs_dune_3.djot
 
 === layout: one-panel
 
@@ -56,12 +62,16 @@ If you'd like, share a word or two in the chat.
 @body
 
 - [*Today is our last regular class meeting.*]{color=#D40000}
-- *Thu, Dec 17:* Group Business Plan due. Use the deadline posted in Blackboard until I confirm any extension.
-- *Thu, Dec 17, 6-9 p.m. CST:* Optional Theranos documentary watch party on our usual Zoom.
+- *Group Business Plan* is on track for *Sun, Dec 20 at 5:19 a.m. CST*. I'll confirm after evaluations close.
+- *Thu, Dec 17, 6-9 p.m. CST:* Zoom Watch Party for _You Can See Everything_ (optional).
 
 === include: repo:evergreen/youtube_channel.djot
 
 === include: repo:shared/stump_the_vibe_coder/GKElmuJe0DQ.djot
+
+=== layout: subsection
+
+# Contact and Office Hours
 
 === include: repo:evergreen/instructor_contact.djot
 
@@ -80,8 +90,7 @@ If you'd like, share a word or two in the chat.
 @body
 
 - Present one connected story about the problem, the science, and your product.
-- Complete the presentation peer evaluation for the other groups.
-- Check [project requirements](https://vosslab.github.io/syllabus/fall_2026/biotech/PROJECTS/) and [the course schedule](https://vosslab.github.io/syllabus/fall_2026/biotech/SCHEDULE/).
+- Complete the *Presentation Evaluations* assignment.
 
 === layout: section
 
@@ -96,44 +105,62 @@ If you'd like, share a word or two in the chat.
 @body
 
 - [*62% response rate*]{color=#D40000} (13 enrolled students).
-- [Complete the survey by Sunday, Dec 13 at 11:59 p.m. CST.](https://roosevelt.campuslabs.com/eval-home/)
+- Complete the survey by Sunday, Dec 13 at 11:59 p.m. CST.\
+  https://roosevelt.campuslabs.com/eval-home/
 - Your responses are anonymous.
+
+=== layout: subsection
+
+# Group Business Plan
 
 === include: repo:biotech/evergreen/business_plan_extension.djot
 
 === layout: one-panel
 
-# Example Business Plan Deadlines
+# Business Plan Deadline Estimates
 
 @body
 
 {table-style=working padding="1pt 4pt"}
-| Responses | Example deadline |
+| Responses | Estimated deadline |
 | --- | --- |
-| 0 (posted deadline) | Thu, Dec 17 at 11:59 p.m. |
-| *8 (current estimate)* | *Sun, Dec 20 at 1:20 p.m.* |
+| *8 (current estimate)* | *Sun, Dec 20 at 5:19 a.m.* |
 | 9 (one more response) | Sun, Dec 20 at 7:30 p.m. |
+| 10 | Mon, Dec 21 at 11:19 a.m. |
+| 11 | Tue, Dec 22 at 4:48 a.m. |
 | 12 (full participation) | Tue, Dec 22 at 11:59 p.m. |
 
 I'll confirm the deadline after evaluations close. All times are CST.
 
 @speaker-notes
 
-The 62% dashboard rate with 13 enrolled implies about eight responses. The extension examples
-still use the 12 participating students and the same workbook schedule as the Dec 3 deck.
+The 62% dashboard rate with 13 enrolled implies about eight responses. As in the Dec 3 deck,
+use 12 participating students to calculate the earned extension. Round 5 x (responses / 12)&sup2;
+to three decimal places and add that many days to the original Dec 17 deadline at 11:59 p.m. CST.
+
+=== layout: subsection
+
+# Zoom Watch Party
 
 === layout: one-panel
 
-# Optional Finals Week Watch Party
+# Join the Zoom Watch Party
 
 @body
 
-- [_You Can See Everything_](https://www.imdb.com/title/tt45368240/)
-- [*Thursday, Dec 17, 6-9 p.m. CST*]{color=#D40000} on [our usual class Zoom]({{course_url:zoom}}).
+- _You Can See Everything_ (https://www.imdb.com/title/tt45368240/)
+- No. 1 on CriticsTop10's Best Movies of 2026 list\
+  https://criticstop10.com/best-movies-of-2026/
+- [*Thursday, Dec 17, 6-9 p.m. CST*]{color=#D40000} on our usual class Zoom.\
+  {{course_url:zoom}}
 - We covered Theranos this semester. Let's watch together and roast the wild moments in the chat.
-- Drop in if you can.
+- The watch party is optional. Drop in if you can.
 
 === include: assets/you_can_see_everything_2026.djot
+
+=== layout: subsection
+
+# Upcoming LEGO Shows
 
 === layout: two-panels
 
@@ -143,19 +170,49 @@ still use the 12 participating students and the same workbook schedule as the De
 
 ## Glenside Library
 
-*Sat, Dec 12* from 9am to 5pm
+*Sat, Dec 12* 9 a.m.-5 p.m.
 
-*Sun, Dec 13* from 1pm to 4pm
+*Sun, Dec 13* 1-4 p.m.
 
 25 E Fullerton Ave, Glendale Heights, IL 60139
 
-[Glenside Library event details](https://glensidepld.org/events/holiday-display-lego-train-wonderland/)
-
-[niltc.org/upcoming-shows](https://niltc.org/upcoming-shows)
+Upcoming club shows\
+https://niltc.org/upcoming-shows
 
 @right
 
 ![NILTC show flyer](repo:shared/assets/niltc_shows/2026-12-12-glenside-library-7a952e42dc6ef592.webp)
+
+@citation
+
+Glenside Library event details (https://glensidepld.org/events/holiday-display-lego-train-wonderland/)
+
+=== layout: two-panels
+
+# Nicholas Conservatory & Gardens
+
+@left
+
+*Jan 9&ndash;10, 2027*\
+10 a.m.&ndash;3 p.m. both days
+
+1354 N. 2nd St., Rockford, IL 61107
+
+LEGO train displays are included with regular conservatory admission.
+
+Show details\
+https://nicholasconservatory.com/sinnissippi-station
+
+@right
+
+![The conservatory exterior across Sinnissippi Lagoon, with fountains in the foreground](repo:shared/assets/niltc_shows/nicholas_conservatory_gardens.webp)
+
+Alexbaumgarner (cropped)\
+CC BY-SA 3.0
+
+@citation
+
+https://commons.wikimedia.org/wiki/File:Nicholas_Conservatory.jpg * https://creativecommons.org/licenses/by-sa/3.0/
 
 === layout: subsection
 
@@ -171,9 +228,31 @@ still use the 12 participating students and the same workbook schedule as the De
 
 @right
 
-## #13: Love
+## #15: Right and Wrong
 
-"Viridian Dynamics. Don't cross us. Ever. Seriously, just don't."
+"Right and wrong. It means something. We just don't know what."
+
+@speaker-notes
+
+Play 15-Veridian_Dynamics-s02e09-Right_and_Wrong.mkv (30 seconds).
+
+=== layout: two-panels
+
+# Veridian Dynamics
+
+@left
+
+![Veridian Dynamics](repo:biotech/LECT07/djot/assets/lect05a-2026_biotech_announcements/image_010.png)
+
+@right
+
+## #16: Helping the World
+
+"Helping the world, by telling people we're helping the world."
+
+@speaker-notes
+
+Play 16-Veridian_Dynamics-s02e11-Helping_the_World.mkv (13 seconds).
 
 === layout: theend
 

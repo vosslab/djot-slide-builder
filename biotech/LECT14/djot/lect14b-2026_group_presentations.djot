@@ -4,7 +4,7 @@ color-theme: biotechnology
 
 # Lecture 14B
 
-## Group Presentations
+## Group Project Overview
 ## Dr. Neil Voss
 ## Dec 10, 2026
 
@@ -14,20 +14,41 @@ color-theme: biotechnology
 
 @body
 
-- Aim for *20-30 minutes*. The 10% timing allowance gives a range of 18-33 minutes.
-- Every member speaks for at least *3 minutes*.
-- Explain the problem, how the biotechnology works, and what evidence supports it.
-- Show how the product compares with the competition. End with your next milestone.
+- Aim for *20-30 minutes*. With the 10% allowance, you have 18-33 minutes.
+- Speak for at least *3 minutes* each.
+- Tell us a story with a beginning, middle, and end. Explain technical terms as you go.
+- Keep video clips under *2 minutes*. Narrate them yourself if you can.
+
+=== layout: big-image
+
+@image
+
+![Group presentation timing, slide formatting bonus, and key aspects](repo:biotech/LECT12/djot/assets/presentation_rubric_1.png)
+
+@caption
+
+Presentation Rubric: Timing, slide formatting, and key aspects
+
+=== layout: big-image
+
+@image
+
+![Scoring levels for slide quality, content depth, and presentation delivery](repo:biotech/LECT12/djot/assets/presentation_rubric_2.png)
+
+@caption
+
+Presentation Rubric: Slide quality, content depth, and delivery
 
 === layout: one-panel
 
-# Peer Evaluation
+# Presentation Evaluations Assignment
 
 @body
 
-- Complete the presentation peer-evaluation form for the other groups.
-- Look for a clear scientific mechanism, evidence that supports it, and a connected story.
-- Give specific feedback. Name one strength and one point you wanted explained more clearly.
+- For each talk, name the main product and write a summary of at least *10 words*.
+- Rate the idea, its market niche, the science, and how well the group presented it.
+- What worked? What could the group improve? The presenters will see both answers.
+- Fill out the section for your own group, too. Only your scores for other groups count.
 
 === layout: one-panel
 
@@ -35,15 +56,48 @@ color-theme: biotechnology
 
 @body
 
-- Submit the *Group Business Plan* in Blackboard by the posted Dec 17 deadline. I'll confirm any extension after course evaluations close.
-- Check that the uploaded plan still has the right page breaks, figures, and tables.
-- Complete the *Group Member Contribution Form* after your group submits the plan.
-
-@citation
-
-[Group project requirements](https://vosslab.github.io/syllabus/fall_2026/biotech/PROJECTS/#group-company-project).
+- Submit your *Group Business Plan* in Blackboard. The estimated deadline is *Sun, Dec 20 at
+  5:19 a.m. CST*. I'll confirm it after course evaluations close.
+- Open the uploaded file and check the page breaks, figures, and tables.
+- Once your group submits the plan, use the *Group Member Contribution Form* to describe what
+  you and your teammates contributed.
 
 === include: repo:biotech/LECT12/djot/group_project_details.djot
+
+=== layout: section
+
+# Group Presentations
+
+=== layout: one-panel
+
+# FreshSense
+
+@body
+
+## FreshSense Sticker
+
+A proposed sticker that senses ethylene and changes color as fruit ripens.
+Designed for grocery stores.
+
+*Team*\
+Janice, Kingston, Ryan, and Yashasvi
+
+=== include: youtube_insunova.djot
+
+=== layout: one-panel
+
+# REGENX
+
+@body
+
+## REGENX Living Patch
+
+A proposed implant made with a patient's own cells. The goal is to support kidney function
+and reduce reliance on dialysis for people with end-stage kidney disease.
+
+*Team*\
+Bella Georgiev · Shivani Patel\
+Ayesha Mehnoor · Fiza Mirza
 
 === layout: theend
 

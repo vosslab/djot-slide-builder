@@ -26,6 +26,8 @@ Use `_temp/` at the repository root for temporary scripts, renders, and review a
 - docs/HUMAN_GUIDANCE.md
 - docs/DESIGN_DECISIONS.md
 - [docs/slide-specs/README.md](docs/slide-specs/README.md)
+- Show complete, clickable URLs on slides with helpful labels beside them. See
+  [Typography and visible URLs](docs/slide-specs/AUTHORING_GUIDE.md#typography-and-visible-urls).
 - [docs/slide-specs/COLOR_GUIDE.md](docs/slide-specs/COLOR_GUIDE.md)
 - [docs/slide-specs/VOICE_GUIDE.md](docs/slide-specs/VOICE_GUIDE.md)
 - [docs/slide-specs/PEDAGOGY_GUIDE.md](docs/slide-specs/PEDAGOGY_GUIDE.md)

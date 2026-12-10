@@ -81,10 +81,13 @@ biotechnology:
 Biotechnology's Class Zoom slide is in the ignored
 `biotech/evergreen/class_zoom.local.djot`. It displays the full clickable
 `{{course_url:zoom}}` with the matching meeting ID and password. Build its phone QR
-with `~/nsh/junk-drawer/QRCODE/qrcode2.py` using the same full join URL, square
-modules, and a four-module border. Save it as
-`biotech/evergreen/assets/class_zoom_qr.png`. Update the credentials and QR
-together whenever the class meeting changes.
+with `qr_generate.py` in `~/nsh/qr-code-generator`, using the same full join URL,
+`--foreground '#0B5CFF' --background transparent --style rounded`, and `--logo`
+with the official wordmark.
+Use the PNG from the [Zoom media kit](https://www.zoom.com/en/about/media-kit/).
+Verify that the image scans to the configured join URL, then save it as
+`biotech/evergreen/assets/class_zoom_qr.png`. Update the credentials and QR together
+whenever the class meeting changes.
 
 Copy the local YAML, Djot fragment, and QR image separately when setting up another checkout. Distribute
 the built ODP and PDF to students through the course's usual channel.
