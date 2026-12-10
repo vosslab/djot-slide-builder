@@ -53,7 +53,8 @@ Maintain canonical Djot with reachable local assets. ODP and PDF are generated d
 Keep large lectures divided into their established decks and cohesive chapter files; use includes
 instead of duplicate shared slides. Do not merge decks solely for tidiness.
 Keep visible slide-number footers off the slides, following the instructor's recorded preference.
-[DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) owns includes, layouts, slots, tables, and speaker notes.
+[DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) covers includes, layouts, slots, and speaker notes.
+[DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md) covers blocks, formatting, tables, equations, and reveals.
 Use [TABLE_AUTHORING_GUIDE.md](TABLE_AUTHORING_GUIDE.md) for native table selection, worked examples,
 and the maintained demonstration deck.
 

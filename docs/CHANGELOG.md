@@ -49,6 +49,8 @@
 - Prune low-value cases for unused prompt slots, deferred parser actions, malformed ODP staging,
   and weather snapshot suffix exhaustion. Keep the source, publication, and date preservation
   tests that cover ordinary lecture workflows.
+- Split the Djot authoring reference into deck structure and layout syntax, and a separate guide
+  for content blocks, formatting, tables, equations, and reveals.
 
 ## 2026-12-08
 

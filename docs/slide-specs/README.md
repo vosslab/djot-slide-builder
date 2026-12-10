@@ -10,7 +10,9 @@ Current instructor instructions and [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md)
 - [VOICE_SOURCE_EVIDENCE.md](VOICE_SOURCE_EVIDENCE.md): original-slide quotations and limits behind the voice guide.
 - [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md): teaching sequences, worked examples, questions, and study use.
 - [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md): questions to ponder, icebreakers, and choice/answer layouts.
-- [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md): supported Djot syntax and layout contracts.
+- [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md): deck structure, includes, layouts, slots, and notes.
+- [DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md): content blocks, text formatting, tables, equations,
+  and reveals.
 - [TABLE_AUTHORING_GUIDE.md](TABLE_AUTHORING_GUIDE.md): native table presets, local formatting, and recipes.
 - [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md): source handling, resolution, trimming, and background removal.
 - [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md): diagram composition, editable labels, and asset requirements.

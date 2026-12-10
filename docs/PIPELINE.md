@@ -215,11 +215,11 @@ documented source-order normalization rather than inventing a legacy layout matc
 
 ## Authoring contract
 
-[slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md) is the single normative authoring reference. It owns
-legal layouts and slots, root content, supported blocks, component images, tables, and reveal
-spellings. `layout_registry` remains the implementation authority for the catalog, while
-`layout_engine` compiles its contracts into a `CompilationResult` and `odp_export` writes native
-LibreOffice page-layout references and editable frames.
+[slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md) defines layouts, slots, and root
+content. [slide-specs/DJOT_SLIDE_CONTENT.md](slide-specs/DJOT_SLIDE_CONTENT.md) defines content blocks,
+component images, tables, and reveal syntax. `layout_registry` defines the catalog. `layout_engine`
+compiles its contracts into a `CompilationResult`, and `odp_export` writes native LibreOffice
+page-layout references and editable frames.
 
 The compiler keeps each built-in identity distinct from its editable frames. LibreOffice's ODF
 importer uses classifier-only `title`, `subtitle`, `outline`, `object`, and `graphic` tokens with

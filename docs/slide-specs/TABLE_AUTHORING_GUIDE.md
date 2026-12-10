@@ -177,7 +177,7 @@ matrices.
 
 Use native Djot scripts (`H~0~`, `x^2^`) for ordinary scientific text. A dollar-delimited equation
 must occupy its whole cell; it renders as a vector equation while surrounding cell text remains
-native. See [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md#equations).
+native. See [DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md#equations).
 
 ## Understand local overrides
 
@@ -187,7 +187,7 @@ override changes the selected cell. Within either scope, a side-specific propert
 shorthand regardless of attribute order.
 
 The exact supported properties, units, border rules, and structural restrictions are in
-[DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md#cell-formatting-and-spans). These are a small authoring
+[DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md#cell-formatting-and-spans). These are a small authoring
 vocabulary, not arbitrary CSS. Inline emphasis and scientific text colors remain independent.
 
 ## Add a shared preset

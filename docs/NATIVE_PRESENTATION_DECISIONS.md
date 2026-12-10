@@ -160,7 +160,7 @@ colliding with ordinary teaching content.
 **Consequence.** This reserves ordinary component images only, not extra image modifiers for
 backgrounds, sizing, position, or filters. The implemented grammar owns slide starts and named slots;
 `%%` and generic overlay geometry outside `multiple-choice` remain open. MathJax renders whole
-equation SVGs under the constraints in [slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md#equations).
+equation SVGs under the constraints in [slide-specs/DJOT_SLIDE_CONTENT.md](slide-specs/DJOT_SLIDE_CONTENT.md#equations).
 
 **Owner.** [djot_slide_extension_exploration.md](archive/djot_slide_extension_exploration.md)
 and [slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md).
