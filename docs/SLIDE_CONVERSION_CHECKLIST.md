@@ -148,6 +148,7 @@ section hierarchy, seasonal groups, and signup/profile deadlines.
   where suitable. Keep third-party artwork in its original local JPEG or PNG format. Keep titles,
   captions, surrounding prose, and native tables outside the asset. Verify the LibreOffice render
   and review any source reveals separately; a static figure does not certify animation fidelity.
+  See [Fair use in classroom slides](CLASSROOM_SLIDE_FAIR_USE.md) for classroom asset and export handling.
 - [ ] Preserve source vector figures as vectors with live labels. Restore static diagram highlights
   and masks within their figure, and preserve paint order so hidden answers do not reappear above
   opaque masks. Verify both masked and unmasked regions against the source.

@@ -71,6 +71,10 @@ Bands encode size, abundance, presence, or binding depending on the method.
 
 Rows and columns organize values. Identify units and which entries you will compare.
 
+=== layout: question-ask
+
+# What Did the Researchers Actually Record?
+
 === layout: one-panel
 
 # What Kind of Data Were Recorded?
@@ -214,6 +218,10 @@ Simulated field observations, separate from the randomized seedling experiment.
 
 Ask what else might differ between these collection sites, such as soil, moisture, or seedling age. The table shows a pattern at those sites. Its design leaves the cause open.
 
+=== layout: question-ask
+
+# Which Groups Would You Compare to Test the Prediction?
+
 === layout: two-over-one-panels
 
 # Find the Comparison That Tests the Question
@@ -293,6 +301,26 @@ A blot has a darker band after treatment. What information do you need before de
 - How many independent samples were measured?
 - Was band intensity quantified?
 - Which lanes are the comparison groups?
+
+=== layout: section
+
+# Work Through the Original Analysis Template
+
+## From labels and comparisons to a defensible conclusion
+
+=== layout: gallery
+
+# The W5 Analysis Template
+
+@gallery
+
+![Original W5 analysis template, page 1](assets/source_w5/w5_hoskins_template-1.png)
+
+![Original W5 analysis template, page 2](assets/source_w5/w5_hoskins_template-2.png)
+
+@speaker-notes
+
+Use the worksheet as a reasoning sequence, not as a fill-in-the-blank race. Students should point to a figure panel whenever they name a comparison, control, experimental group, or conclusion.
 
 === layout: section
 

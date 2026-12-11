@@ -4,8 +4,7 @@ Build the series from the repository root with `./build_slides.sh biol301/WRITIN
 The editable presentations are in `output/odp/` and the classroom PDFs are in `output/pdf/`.
 The sequence uses `writing_assignment-2024.odt` for W1-W6.
 Add the current term's dates, points, and assignment links when preparing the class delivery.
-The research-paper deck uses six local `assets/phd_*.png` files extracted from
-`awrite03b-research_papers.odp`. Git ignores the comic files. Local builds read them directly.
+Local builds read the original visuals from ignored JPEG and PNG files in `assets/`.
 Use section and subsection dividers at topic or activity changes. About six slides is a
 reference for the median gap, and more frequent dividers are welcome.
 
@@ -22,9 +21,20 @@ reference for the median gap, and more frequent dividers are welcome.
 | [writing_09_w9_data_visualization.djot](writing_09_w9_data_visualization.djot) | Peter Tennant and Per Engzell's Advent Calendar examples on [scale](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3w55ufotk26) and [error bars](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z). The local Markdown copies of _Storytelling with Data_, _Learning Data Science_, and _The Visual Display of Quantitative Information_ inform the figure choices. The germination counts and shoot lengths are simulated for this deck. |
 | [writing_10_w10_paper_retractions.djot](writing_10_w10_paper_retractions.djot) | [Blacklight's random-number report](https://blacklight.science/posts/papers-report-rng-data/) introduces a possible data problem. The [Retraction Watch Database guide](https://retractionwatch.com/retraction-watch-database-user-guide/) and its [reporting on the S&#233;ralini republication](https://retractionwatch.com/2014/06/24/retracted-seralini-gmo-rat-study-republished/) guide the status lookup. Biotech Lecture 12 Set 7 supplies the STAP and S&#233;ralini cases. The publisher notices and later studies support claims about each case. |
 
-W9 and W10 use the original third-party raster images for local classroom builds.
-Keep the two `assets/w9_advent_*.jpg` files and `assets/w10_blacklight_rng_report.png` local.
-The W9 biology examples use editable data tables for classroom sketching.
+## Original classroom visuals
+
+The restored raster assets stay local. Repeated source images can share a JPEG or PNG.
+The legacy metafiles and one GIF are represented by PNGs. Four CREATE figures come from
+the source PDF so the original scale bars and labels are visible. The teaching slides
+keep the visuals next to prompts, captions, or speaker notes that explain how to use them.
+
+| Deck | Visual sources |
+| --- | --- |
+| CREATE and W1/W3 | `CREATE_METHOD.pptx`, the `discuss01*` and `lect01b*` presentations, the `awrite02b*` and `lect02b-writing_assign` presentations, and `write02c-document_scanning.odp`. Examples include the biology scale sequence, annotated micrographs, concept maps, and original handouts. Historical logistics are grouped under their own divider. |
+| Research-paper sections and W2 | `awrite03b-research_papers.odp`, `awrite05b-W2-find_a_research_paper.odp`, and the `discuss02*`, `lect03c`, `lect05c`, `lect06b`, `lect16b`, and `lecture02a` research-paper presentations. Examples include the PHD Comics panels, article headers, figure and caption examples, citation tables, and original search screenshots. |
+| W4-W6 | `awrite11c-W4-drawings.odp`, `write11c-writing_assign_4.odp`, `lect11b-writing_assign_4.odp`, `lect12b-writing_assign_4.odp`, the Hoskins worksheet PDF, and `Combined_W4.5.6.docx`. Examples include student drawings, the scanning illustrations, and the original worksheet. |
+| W8 | `lab_report_guide.odt`, the two Lab 3 sample Results documents, and supplied sample lab reports. Source figures include the original photos, plots, tables, and formulas. Sample graphs stored as drawing instructions in PDFs are cropped from the original pages. |
+| W9 and W10 | The Advent Calendar JPEGs, the archived Pearson process diagram, the Blacklight PNG, and the STAP photograph from the instructor's Biotech ethics slides. W9 biology practice uses editable data tables. |
 
 The randomized bean seedling example is simulated. Each light condition has six seedlings.
 Shoot lengths in centimeters are `3, 4, 4, 4, 4, 5` in light and `6, 7, 7, 7, 7, 8` in darkness.

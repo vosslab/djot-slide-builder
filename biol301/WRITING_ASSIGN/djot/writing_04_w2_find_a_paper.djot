@@ -27,22 +27,13 @@ color-theme: genetics
 
 # Recall the Parts of a Paper
 
-=== layout: prompt
+=== layout: question-ask
 
-# What Are the Sections of a Research Paper?
-
-@prompt
-
-From memory, name the five main sections you expect to see in a research paper.
-
-@examples
-
-- What five other parts might you find?
-- Compare your list with a partner.
+# Can You Name Five Main Sections and Five Other Parts of a Research Paper?
 
 @speaker-notes
 
-Ask students to write their own list before comparing. Collect answers from the room before advancing or opening the sample paper. Ask what each section helps a reader find.
+Ask students to list the parts from memory, then compare with a partner. Collect answers from the room before advancing or opening the sample paper. Ask what each section helps a reader find.
 
 === layout: two-panels
 
@@ -71,6 +62,117 @@ Ask students to write their own list before comparing. Collect answers from the 
 @speaker-notes
 
 Compare both lists with the students' answers. Ask which section they would check for what the authors did and which one reports what the authors found. A journal may use labels such as Experimental Procedures, combine sections, or link supplemental material separately. Students will look for these parts in a real paper during the walkthrough.
+
+=== layout: subsection
+
+# Anatomy in Real Paper Examples
+
+=== layout: big-image
+
+@image
+
+![Jorge Cham's PHD Comics strip Your Thesis Title.](assets/source_originals/original_9d04dc12c566eac4.png)
+
+@caption
+
+A useful title tells a reader what the authors studied. What does this comic leave the reader having to guess?
+
+@citation
+
+Jorge Cham, PHD Comics. Original W2 slide 5.
+
+=== layout: gallery
+
+# Read the Numbers and Symbols
+
+@gallery
+
+![Example author list with affiliations](assets/source_originals/original_cc7cdfc8b59a713c.png)
+![Example author list and equal-contribution marker](assets/source_originals/original_24805204f67c5c82.png)
+
+@citation
+
+Original W2 slides 7-8.
+
+@speaker-notes
+
+Ask students to connect an author to an affiliation using the superscripts. Have them look for the icons or notes that identify whom to contact.
+
+=== layout: gallery
+
+# Find the Author Notes
+
+@gallery
+
+![Example author list from a research paper](assets/source_originals/original_f3f529879cd19452.png)
+![Additional author-list example](assets/source_originals/original_e2981b5a68659759.png)
+
+@citation
+
+Original W2 slide 9.
+
+@speaker-notes
+
+Ask which details the reader can find in the author list and which details require a separate note. Look for contribution information if provided.
+
+=== layout: big-image
+
+@image
+
+![Jorge Cham's PHD Comics strip The Author List.](assets/source_originals/original_14e28d9b60cccd96.png)
+
+@caption
+
+The comic jokes about what authors did. Which parts of the paper identify who contributed and whom to contact?
+
+@citation
+
+Jorge Cham, PHD Comics. Original W2 slide 10.
+
+=== layout: big-image
+
+@image
+
+![PhD Comics abstract mad-libs example](assets/source_originals/original_c4a6f7f957a3204c.png)
+
+@caption
+
+The abstract is the paper's compact map: question, approach, key result, and why it matters.
+
+@citation
+
+Original W2 source slide 12; PhD Comics image retained locally for this course deck.
+
+=== layout: gallery
+
+# Methods Translate Into Actions
+
+@gallery
+
+![PhD Comics methodology-section translator](assets/source_originals/original_f931c8b01aa1fd49.png)
+![PhD Comics methods-section quotations](assets/source_originals/original_daf64f7842678b83.png)
+
+@citation
+
+Original W2 source slides 15-16; PhD Comics images retained locally for this course deck.
+
+@speaker-notes
+
+The jokes make a serious point: a Methods section records what was done, but its specialized vocabulary can slow a new reader. In W4, students will turn one figure's methods into a step-by-step experimental drawing.
+
+=== layout: big-image
+
+@image
+
+![PhD Comics references workflow](assets/source_originals/original_2716b959171fc295.png)
+
+@caption
+
+References let a reader trace claims, background, and methods back to their sources.
+
+@citation
+
+Original W2 source slide 20; PhD Comics image retained locally for this course deck.
 
 === layout: two-panels
 
@@ -259,7 +361,78 @@ PubMed article-type filters: https://pubmed.ncbi.nlm.nih.gov/help/#filters
 
 === layout: subsection
 
+# Read Figures and Metrics With Care
+
+=== layout: big-image
+
+@image
+
+![Example h-index citation table](assets/source_originals/original_d24b7f5009213160.png)
+
+@caption
+
+An h-index is a citation summary, not evidence that a particular paper fits W2 or answers its question well.
+
+@citation
+
+Original W2 source slide 23.
+
+@speaker-notes
+
+Do not use a journal name, an impact measure, or a famous author as a shortcut for evaluating a paper. W2 is about whether students can find the methods, results, figures, and a usable biological question.
+
+=== layout: big-image
+
+@image
+
+![Chart showing monthly low and high temperatures in degrees Fahrenheit.](assets/source_originals/original_11bc39498c00a402.png)
+
+@caption
+
+The labels identify what's plotted. What would you add to the caption so a reader could tell where the temperatures came from?
+
+@citation
+
+Original W2 source slide 28.
+
+=== layout: big-image
+
+@image
+
+![Archived BIOL 301 lab-report checklist with items for figures, abstracts, results, and discussion.](assets/source_originals/original_d15bccefa7a72013.png)
+
+@caption
+
+Find one checklist item about a figure and one about the Results. This example comes from a previous lab course.
+
+@citation
+
+Original W2 source slide 29.
+
+=== layout: gallery
+
+# PubMed Central: What Full Text Looks Like
+
+@gallery
+
+![Historic PubMed Central page](assets/source_originals/original_d2ad959338e07db4.png)
+![PubMed Central free archive graphic](assets/source_originals/original_ec0544507fb443b7.jpg)
+
+@citation
+
+Original W2 source slide 32; current resources are https://pubmed.ncbi.nlm.nih.gov/ and https://pmc.ncbi.nlm.nih.gov/.
+
+@speaker-notes
+
+Use the current sites named earlier in the deck; this historic screenshot is here as a visual reminder of the distinction between a citation database and a full-text archive.
+
+=== layout: subsection
+
 # Recognize Primary Research
+
+=== layout: question-ask
+
+# How Can You Tell Whether the Authors Did a Study of Their Own?
 
 === layout: two-panels
 

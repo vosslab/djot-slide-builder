@@ -87,6 +87,10 @@ Ask students which source would be needed for each sentence in the left panel. E
 
 # A Quick Evidence Check
 
+=== layout: question-ask
+
+# What Can a Journal Retraction Notice Tell You?
+
 === layout: one-panel
 
 # Practice: Which Sentence Can You Support?
@@ -196,6 +200,10 @@ Blacklight report. https://blacklight.science/posts/papers-report-rng-data/
 
 Explain that using the same generator, settings, and seed can reproduce a sequence. Simulation is a legitimate method when reported accurately. Have students say which source they would consult for a journal action and which source they would need to attribute a conduct finding.
 
+=== layout: question-ask
+
+# What Would You Check Before You Cite a Flagged Paper?
+
 === layout: two-panels
 
 # Worked Evidence Check: A Reported Pattern
@@ -229,19 +237,23 @@ Have pairs revise the online claim into one sentence that clearly separates the 
 
 ## Compare the original claim, the notice, and later evidence
 
-=== layout: one-panel
+=== layout: two-panels
 
 # What Was the Original Claim?
 
-@body
+@left
 
 One 2014 Nature article reported that a strong external stimulus could reprogram mammalian somatic cells into pluripotent cells, a proposed phenomenon called stimulus-triggered acquisition of pluripotency (STAP).
 
 As you read, record what cells the study started with and what cell identity the authors claimed afterward.
 
+@right
+
+![Haruko Obokata, first author of the 2014 STAP paper, in the photograph used in the instructor's Biotech ethics deck.](assets/w10_stap_obokata.jpg)
+
 @citation
 
-Original article. https://doi.org/10.1038/nature12968
+Original article. https://doi.org/10.1038/nature12968  Photo from the Biotech ethics deck, p. 55.
 
 === layout: subsection
 

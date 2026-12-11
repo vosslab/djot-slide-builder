@@ -8,6 +8,7 @@
 
 ## Repository guidance
 
+- docs/CLASSROOM_SLIDE_FAIR_USE.md
 - docs/HUMAN_GUIDANCE.md
 - docs/REPO_STYLE.md
 - docs/PYTHON_STYLE.md

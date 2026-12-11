@@ -60,6 +60,10 @@ Working specifications: [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md)
   Keep third-party JPEG and PNG files local in their original format. For images I own,
   I prefer quality-90 WebP for its smaller size and similar quality.
 
+- For my classroom lecture slides, keep the supplied third-party visuals in local builds.
+  I consider the teaching purpose and keeping copies untracked and unpublished part of my
+  fair-use rationale. See [Fair use in classroom slides](CLASSROOM_SLIDE_FAIR_USE.md).
+
 - Use 90% HSL lightness for the ultra light course color, retaining its hue and saturation.
 
 - Keep an extensive, reusable recipe in `docs/` for future talking-point slide builds,

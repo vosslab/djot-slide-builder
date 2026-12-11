@@ -17,6 +17,10 @@
   and use the seedling study to model lab-report drafting, figure legends, interpretation, and revision.
 - Restore W2's opening recall activity on paper sections. Give students a slide for answering
   before the list appears on the following slide.
+- Restore original BIOL 301 writing-assignment images as local JPEGs and PNGs. Place the
+  legacy diagrams, screenshots, comics, and student examples alongside reading and drawing prompts.
+- Use dedicated question slides across the BIOL 301 writing series so students can respond
+  before seeing the example or explanation.
 
 ### Behavior or Interface Changes
 
@@ -29,6 +33,7 @@
 - Record the manager scope and asset ownership rules. Managers build directly from local files
   and leave Git and GitHub operations to the repository owner. Keep PNGs and third-party assets
   local and reserve WebP for instructor-owned images.
+- Record the instructor's classroom fair-use rationale and document local image and export handling.
 
 ## 2026-12-10
 

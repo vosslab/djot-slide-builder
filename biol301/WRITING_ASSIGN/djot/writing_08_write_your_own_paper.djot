@@ -42,6 +42,24 @@ For a Results-only assignment, use the sections requested in that lab's rubric.
 
 BIOL 301 Lab Report Guide and full-report rubric.
 
+=== layout: gallery
+
+# Original Guide Visuals: A Report Is Read by Someone Else
+
+@gallery
+
+![Roosevelt University Department of Biological, Chemical, and Physical Sciences logo from the supplied lab-report guide.](assets/source_originals/original_d0ed35f3a85d53ed.png)
+
+![A comic from the supplied lab-report guide: a relationship graph is unconvincing because its axes are not labeled.](assets/source_originals/original_a277b70f50d25405.png)
+
+@citation
+
+Original embedded visuals from the local BIOL 301 Lab Report Guide.
+
+@speaker-notes
+
+The comic sets up a practical rule for the whole deck: a reader should never have to guess what a graph measures. The source visual remains a local PNG while the guide is being revised.
+
 === layout: subsection
 
 # Plan the Report
@@ -109,6 +127,28 @@ Adapted from the BIOL 301 GAPDH final lab report guide.
 
 The archived GAPDH assignment grouped Methods and Results. Use the structure specified in the current assignment. Ask students to choose one result from an early stage and explain how it affects their interpretation of a later stage. Include an unexpected or unsuccessful stage when it matters for the overall conclusion.
 
+=== layout: gallery
+
+# A Photograph Needs an Experimental Story
+
+@gallery
+
+![Supplied student-report photograph of labeled colored tubes in a rack.](assets/source_lab/jabali-000.jpg)
+
+![Supplied student-report photograph of a tube-rack setup.](assets/source_lab/jabali-001.jpg)
+
+![Supplied student-report photograph of a dilution series in clear tubes.](assets/source_lab/jabali-002.jpg)
+
+![Supplied student-report photograph of a labeled assay setup.](assets/source_lab/jabali-003.jpg)
+
+@citation
+
+Local BIOL 301 sample-report photographs, used in class only.
+
+@speaker-notes
+
+Ask students what a reader would need to know to interpret one photograph: sample identity, treatment or concentration, control, timing, and what the visible color or material means. A photograph can document a setup, but it does not replace the quantitative result that answers the question.
+
 === layout: subsection
 
 # Question and Methods
@@ -166,6 +206,10 @@ This miniature introduction models the order. A full lab introduction gives enou
 @speaker-notes
 
 The experimental unit is the smallest unit independently assigned to a condition. In the model, each separately grown seedling is an experimental unit. Multiple readings from one seedling are repeated measurements of that individual. Describe the actual procedure in the past tense. Use the lab manual as a source and record relevant departures in your own words.
+
+=== layout: question-ask
+
+# Could a Classmate Repeat Your Experiment From Your Methods?
 
 === layout: one-panel
 
@@ -227,6 +271,10 @@ Have a partner point to a reported number and find the sentence explaining how i
 
 Simulated bean seedling study.
 
+=== layout: question-ask
+
+# What Should a Reader Learn From the Figure and Legend Alone?
+
 === layout: two-panels
 
 # Figures and Tables in Your Lab Paper
@@ -253,6 +301,89 @@ Simulated bean seedling study.
 
 Number figures and tables separately in order of their first mention. The figure legend tells the reader how to read the panel. The Results text points out the pattern. Ask what would be redundant if you printed the same data as both a figure and a table.
 
+=== layout: gallery
+
+# Three Pieces of Evidence From a Protein Assay
+
+@gallery
+
+![Table of absorbance readings from the supplied Lab 3 protein-concentration sample.](assets/source_originals/original_c65529cdf75790d6.png)
+
+![Standard curve of BSA concentration versus absorbance from the supplied Lab 3 protein-concentration sample.](assets/source_originals/original_d8a25d326d1e24c2.png)
+
+![Table of calculated unknown protein concentrations from the supplied Lab 3 protein-concentration sample.](assets/source_originals/original_be2eca0979441a2c.png)
+
+@citation
+
+Original embedded visuals from the local BIOL 301 Lab 3 sample Results.
+
+@speaker-notes
+
+Have students trace the evidence chain: known standards make the standard curve; an unknown absorbance is converted using that curve; only values in the stated linear range support the final estimate. Ask which panel belongs in a Results section and which details must appear in Methods.
+
+=== layout: two-panels
+
+# Copy the Information, Not the Decorative Format
+
+@left
+
+![Temperature plot with labeled axes, colors, and legend from the supplied lab-report guide.](assets/source_originals/original_535a6b573f957c44.png)
+
+@right
+
+*Before you reuse a graph style, check that it tells your reader:*
+
+- what each axis measures and its units;
+- what each color, point, or line represents;
+- the time, condition, or comparison; and
+- the uncertainty or variation, when it matters.
+
+@citation
+
+Original vector figure rendered locally as PNG from the supplied BIOL 301 Lab Report Guide.
+
+@speaker-notes
+
+The goal is not to reproduce this temperature chart. It is to use it as a quick diagnostic: remove the legend or units and ask what interpretation becomes impossible. Students then apply the same test to their own figure.
+
+=== layout: big-image
+
+@image
+
+![Temperature table with a grouped column heading and row labels from the supplied lab-report guide.](assets/source_originals/original_a7735e086b8e75dc.png)
+
+@caption
+
+*Table model from the original guide.* A reader can identify the measurement, unit, groups, and rows without reading the surrounding paragraph.
+
+@citation
+
+Original vector table rendered locally as PNG from the supplied BIOL 301 Lab Report Guide.
+
+@speaker-notes
+
+Before reading the caption, ask students to say what is being measured, in what unit, and across what time span. Then ask what information would be missing if "Low" and "High" were left as unexplained column labels.
+
+=== layout: gallery
+
+# The Same Evidence Can Be Shown in Complementary Views
+
+@gallery
+
+![BSA dilution table from the supplied alternative Lab 3 sample Results.](assets/source_originals/original_b919aef7e9fa37d0.png)
+
+![BSA standard curve from the supplied alternative Lab 3 sample Results.](assets/source_originals/original_86bc564556cb81ab.png)
+
+![Unknown-sample calculation table from the supplied alternative Lab 3 sample Results.](assets/source_originals/original_f9f2184b8e47c259.png)
+
+@citation
+
+Original embedded visuals from the local alternative Lab 3 sample Results.
+
+@speaker-notes
+
+Ask pairs to choose one view for the main result and one supporting view. A table preserves exact values; the curve makes the relationship visible. The Results text should explain the pattern and selection rule rather than repeat every number.
+
 === layout: two-panels
 
 # Can a Partner Read the Figure on Its Own?
@@ -276,6 +407,26 @@ Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 8.
 === layout: subsection
 
 # From Figure to Interpretation
+
+=== layout: gallery
+
+# Read the Claim the Graph Can Actually Support
+
+@gallery
+
+![ONP standard curve from a supplied BIOL 301 Lab 4 Results sample.](assets/source_lab/jennifer_op_standard_curve.png)
+
+![Initial reaction rate versus ONPG concentration from a supplied BIOL 301 Lab 4 Results sample.](assets/source_lab/jennifer_rate_vs_concentration.png)
+
+![Inverse reaction rate versus inverse ONPG concentration from a supplied BIOL 301 Lab 4 Results sample.](assets/source_lab/jennifer_inverse_rate_plot.png)
+
+@citation
+
+Local BIOL 301 Lab 4 Results sample, rendered from original PDF vector figures for class use.
+
+@speaker-notes
+
+Work in threes. For each graph, identify the variables, the range actually covered by observations, and one claim the data support. Then identify one label, unit, legend, or design choice that a reader would need before accepting a stronger claim. The inverse plot is a useful reminder that a transformed graph changes the question a reader is looking at.
 
 === layout: one-panel
 
@@ -383,6 +534,46 @@ For a growth-rate question, ask students to specify the time points they would m
 === layout: section
 
 # Worked Example: Protein Concentration
+
+=== layout: gallery
+
+# Show the Calculation Rule You Actually Used
+
+@gallery
+
+![Concentration calculation from the supplied Lab 3 sample Results.](assets/source_originals/original_5c351d23abe70716.png)
+
+![Concentration calculation from the supplied alternative Lab 3 sample Results.](assets/source_originals/original_9cbdff4df90c8c3b.png)
+
+@citation
+
+Original equation objects rendered locally as PNG from the supplied BIOL 301 Lab 3 sample Results.
+
+@speaker-notes
+
+The slope differs slightly between the two samples because the fitted standard curve differs. Students should report the equation tied to their own curve, identify what absorbance is substituted, and state how dilution is handled. A result is reproducible only when the reader can follow this calculation.
+
+=== layout: big-image
+
+@image
+
+![BSA concentration standard curve from a supplied BIOL 301 Lab 3 student-report sample.](assets/source_lab/jon_bsa_standard_curve.png)
+
+@caption
+
+*Standard curve before calculation.* A Results section should make visible which plotted points support the fitted relationship used for an unknown sample.
+
+@citation
+
+Local BIOL 301 Lab 3 sample report, rendered from its original PDF vector figure for class use.
+
+@speaker-notes
+
+Ask students to identify the axes, the usable range, and the connection between this curve and the equation on the preceding slide. The curve is not merely decoration: it is evidence for whether interpolation is appropriate.
+
+=== layout: question-ask
+
+# Which Number Gives the Concentration of the Original Sample?
 
 === layout: one-panel
 

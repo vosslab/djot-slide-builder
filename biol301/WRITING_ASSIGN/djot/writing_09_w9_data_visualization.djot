@@ -48,6 +48,10 @@ Ask for the numerical difference before discussing why it looks larger. The orig
 
 # What the Scale Says
 
+=== layout: question-ask
+
+# How Would You Redraw the Bars to Show the Size of the Difference?
+
 === layout: one-panel
 
 # Sketch the Same Data on Two Scales
@@ -131,6 +135,10 @@ Lau, Gonzalez, and Nolan, _Learning Data Science_, ch. 11. https://learningds.or
 === layout: subsection
 
 # The Mean Can Hide Variation
+
+=== layout: question-ask
+
+# What Can Two Identical Means Hide?
 
 === layout: one-panel
 
@@ -220,6 +228,28 @@ Tennant and Engzell, Advent Calendar, Dec. 3. https://bsky.app/profile/pwgtennan
 @speaker-notes
 
 Look closely at the serifs at both ends of each mark. Ask students to describe what they see, then say what they would need to verify what the mark represents. The post links to the paper, which also lets students practice the W10 status check.
+
+=== layout: two-panels
+
+# Follow the Arrows in a Process Diagram
+
+@left
+
+- Where do you start reading?
+- What do the black and red arrows appear to show?
+- Where would you put a key so a new reader can tell them apart?
+
+@right
+
+![An archived Pearson textbook diagram with two event columns and two types of arrows.](assets/source_originals/original_b3668d596b5e25da0.jpg)
+
+@citation
+
+Pearson Education, 2008. Archived textbook figure supplied with the course materials.
+
+@speaker-notes
+
+Use this as a design critique of reading order and arrow meaning. The labels are from a 2008 textbook illustration.
 
 === layout: section
 
