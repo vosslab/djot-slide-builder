@@ -26,7 +26,7 @@ color-theme: genetics
 
 === layout: one-panel
 
-# What does a retraction mean?
+# What Does a Retraction Mean?
 
 @body
 
@@ -48,68 +48,40 @@ COPE retraction guidelines. https://doi.org/10.24318/cope.2019.1.4
 
 @body
 
-| Record Label | What It Changes | What to Verify |
+| What You Found | What It Tells You | What to Ask Next |
 | --- | --- | --- |
-| Correction | A published detail | Does it change the conclusion? |
-| Expression of concern | An unresolved issue | Has a later notice appeared? |
-| Retraction | The item as published | What reason and scope does the notice state? |
-| Misconduct finding | A conduct conclusion | Who made it, and what did it find? |
+| Correction | A detail has changed | Does it change the conclusion? |
+| Expression of concern | The journal flagged an issue | Has a later notice appeared? |
+| Retraction | The journal withdrew the paper | Why? Does the notice cover the whole paper? |
+| Misconduct finding | What investigators concluded about conduct | Who investigated? What did they find? |
 
 @citation
 
 COPE retraction guidelines. https://doi.org/10.24318/cope.2019.1.4
 
-=== layout: two-panels
-
-# What can you say from the evidence?
-
-@left
-
-[*Claims you can check*]{underline=true}
-
-- "The journal retracted the article."
-- "The notice says the results could not be supported."
-- "The committee's report identified errors in the analysis."
-
-@right
-
-[*Too broad without more evidence*]{underline=true}
-
-- "Everything in this area is false."
-- "All authors committed fraud."
-- "The retraction proves the opposite claim."
-
-@speaker-notes
-
-Ask which document could support each sentence on the left. What else would you need to make
-one of the claims on the right?
-
 === layout: subsection
 
-# A Quick Evidence Check
-
-=== layout: question-ask
-
-# What does a retraction notice tell you?
+# What Can You Say From a Notice?
 
 === layout: one-panel
 
-# Which sentence can you support?
+# Which Sentence Can You Support?
 
 @body
 
-You locate a journal retraction notice but no institutional investigation.
+Suppose the notice says only, "This paper has been retracted." That's all you have.
 
-1. "The paper has been retracted by the journal."
+1. "The journal retracted the paper."
 2. "The authors intentionally fabricated the data."
 3. "The field has disproved the underlying hypothesis."
 
-Which sentence is supported by the notice alone? For the other two, name the additional kind of evidence you would need.
+Which of those sentences can you back up? For the other two, what else would you need to read?
 
 @speaker-notes
 
-The notice supports sentence 1. Look for a documented finding on intent to support sentence 2.
-For sentence 3, look for later studies that tested the hypothesis.
+Let pairs choose and explain a sentence before you discuss the answers. The notice supports
+sentence 1. For sentence 2, look for a documented finding on intent. For sentence 3, look for
+later studies that tested the hypothesis.
 
 === layout: section
 
@@ -180,7 +152,7 @@ Retraction Watch Database search. https://retractiondatabase.org/
 
 === layout: two-panels
 
-# Blacklight Found Matches to Generated Numbers
+# Matches to Generated Numbers
 
 @left
 
@@ -190,7 +162,7 @@ Blacklight found no disclosure of simulation in those papers and no editorial no
 
 @right
 
-![Original Blacklight article artwork showing a sequence of pseudorandom numbers and the article headline.](assets/w10_blacklight_rng_report.png)
+![Two line plots compare a generated sequence and values published in a sports-science figure.](assets/w10_blacklight_rng_report.png)
 
 @citation
 
@@ -200,27 +172,23 @@ Blacklight report. https://blacklight.science/posts/papers-report-rng-data/
 
 Explain that using the same generator, settings, and seed can reproduce a sequence. Simulation is a legitimate method when reported accurately. Have students say which source they would consult for a journal action and which source they would need to attribute a conduct finding.
 
-=== layout: question-ask
-
-# The numbers match. What would you check next?
-
 === layout: two-panels
 
-# Check the Claim About Matching Numbers
+# Can a Match Establish Intent?
 
 @left
 
-*Claim you see online*
+*Draft claim*
 
 "The values match a common random-number-generator sequence, so this article is fraudulent."
 
-*What the claim gives you*
+*What can you check?*
 
-You can check which values match and how Blacklight compared them.
+Find the matching values. How did Blacklight compare them?
 
 @right
 
-*Questions before you write*
+*Where did "fraudulent" come from?*
 
 - Is the pattern reproducible from the described analysis?
 - Are raw data and code available?
@@ -229,8 +197,8 @@ You can check which values match and how Blacklight compared them.
 
 @speaker-notes
 
-Ask pairs to rewrite the claim in one sentence. Keep what Blacklight found and say what they
-would need to know before making a claim about intent.
+Give pairs a minute to rewrite the claim in one sentence. Ask them to name the source
+for the numerical match and the kind of source they would need for a finding about intent.
 
 === layout: section
 
@@ -238,23 +206,40 @@ would need to know before making a claim about intent.
 
 ## Compare the original claim, the notice, and later evidence
 
-=== layout: two-panels
+=== layout: one-panel
 
-# What did the STAP paper claim?
+# What Did the STAP Paper Claim?
 
-@left
+@body
 
-One 2014 Nature article reported that a strong external stimulus could reprogram mammalian somatic cells into pluripotent cells, a proposed phenomenon called stimulus-triggered acquisition of pluripotency (STAP).
+One 2014 Nature article reported that a strong external stimulus could reprogram mammalian somatic cells into pluripotent cells. The authors called the proposed phenomenon stimulus-triggered acquisition of pluripotency (STAP).
 
-As you read, record what cells the study started with and what cell identity the authors claimed afterward.
-
-@right
-
-![Haruko Obokata, first author of the 2014 STAP paper, in the photograph used in the instructor's Biotech ethics deck.](assets/w10_stap_obokata.jpg)
+Write one sentence stating what the authors claimed and attributing it to the original paper.
 
 @citation
 
-Original article. https://doi.org/10.1038/nature12968  Photo from the Biotech ethics deck, p. 55.
+Obokata et al., original article. https://doi.org/10.1038/nature12968
+
+@speaker-notes
+
+Give students time to draft their sentence. Listen for a reporting verb such as "reported"
+that makes clear whose claim this is. Then show how the publication record changed.
+
+=== layout: big-image
+@replaceme
+hidden: true
+
+@image
+
+![Portrait of Haruko Obokata, first author of the 2014 STAP paper.](assets/w10_stap_obokata.jpg)
+
+@caption
+
+Haruko Obokata, first author of the 2014 STAP article.
+
+@citation
+
+Biotech Lecture 12 Set 7, p. 55.
 
 === layout: subsection
 
@@ -284,42 +269,21 @@ To assess the original biological claim, look for later work examining the ident
 
 Nature retraction notice. https://doi.org/10.1038/nature13598
 
-=== layout: one-panel
-
-# Source Roles in the STAP Case
-
-@body
-
-| Source | Appropriate Claim |
-| --- | --- |
-| Original Nature article | What the authors reported and claimed in 2014 |
-| Nature retraction note | The article's retracted status and the journal notice's stated rationale |
-| RIKEN committee report | The committee's findings about issues it investigated |
-| Later independent work | Whether later evidence supports the original biological claim |
-
-@citation
-
-RIKEN committee report. https://www.riken.jp/en/news_pubs/news/2014/20141226_1/index.html
-
-=== layout: subsection
-
-# What Later Studies Can Tell Us
-
 === layout: two-panels
 
-# Two Ways to Describe the STAP Retraction
+# Describe the STAP Retraction
 
 @left
 
-*Overclaim*
+*A draft sentence*
 
 "The STAP papers were retracted, proving that stress can never change cell identity."
 
-A notice can tell us why the paper was withdrawn. A claim about cell identity needs evidence from experiments.
+Never? Where did the paper test what happens to every kind of cell under every kind of stress?
 
 @right
 
-*Defensible assessment*
+*What you can say*
 
 "Nature retracted the 2014 STAP report after multiple errors impaired its credibility. The retracted article should not be used as evidence that the reported STAP phenomenon is established. Any broader claim needs independent evidence."
 
@@ -327,13 +291,17 @@ A notice can tell us why the paper was withdrawn. A claim about cell identity ne
 
 Nature retraction notice. https://doi.org/10.1038/nature13598
 
+=== layout: subsection
+
+# What Later Studies Can Tell Us
+
 === layout: one-panel
 
-# Where did the cells come from?
+# Where Did the Cells Come From?
 
 @body
 
-A 2015 analysis traced the purported STAP stem-cell lines to embryonic stem cells. The analysis also found contributions from embryonic stem cells in the mice and tumors reported as having come from STAP cells.
+Konno and colleagues analyzed the samples as part of the RIKEN investigation. They reported that the purported STAP stem-cell lines came from embryonic stem cells and found contributions from embryonic stem cells in the mice and tumors attributed to STAP cells.
 
 This gave an alternative explanation for the results. Cite the analysis when discussing the cells' origin.
 
@@ -345,29 +313,33 @@ Konno et al., follow-up analysis. https://doi.org/10.1038/nature15366
 
 # Match Claims to Sources
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Which source supports each statement?
+# Which Source Supports Each Claim?
 
-@body
-
-For the STAP case, match each statement to the source that should support it.
+@left
 
 1. The original article is retracted.
 2. The authors reported that a strong stimulus could reprogram cells.
 3. A committee made a finding about research conduct.
-4. A later paper tested whether the proposed cell lines had the reported origin.
+4. A follow-up analysis traced the origin of the proposed STAP cell lines.
 
-Then underline the words in each statement that keep the claim limited to what the source can show.
+@right
+
+- [RIKEN committee report](https://www.riken.jp/en/news_pubs/news/2014/20141226_1/index.html)
+- [2015 Nature paper](https://doi.org/10.1038/nature15366)
+- [2014 Nature article](https://doi.org/10.1038/nature12968)
+- [Nature retraction note](https://doi.org/10.1038/nature13598)
 
 @speaker-notes
 
-1. Nature's retraction notice. 2. The original article. 3. The RIKEN report. 4. Konno et al.
-Ask students to point to the passage that supports each statement.
+Give pairs time to match each statement to a source. Ask them to open one source and point to
+the heading or passage that supports the match. 1. Retraction note. 2. Original article.
+3. Committee report. 4. Konno and colleagues' analysis.
 
-=== layout: subsection
+=== layout: section
 
-# Compare a Second Biotech Case
+# A Second Case: Which Version of the S&#233;ralini Paper?
 
 === layout: two-panels
 
@@ -390,25 +362,33 @@ _Environmental Sciences Europe_ republished the study in 2014 under a different 
 Retraction notice. https://doi.org/10.1016/j.fct.2013.11.047
 Republication. https://doi.org/10.1186/s12302-014-0014-5
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Find the DOI Behind the Headline
+# Which DOI Goes With Which Version?
 
-@body
+@left
 
-Read Retraction Watch's coverage of the republication. Then open the two records from the previous slide.
+Same study, two journals. Which DOI goes with which statement? Check all three records.
 
-1. Which DOI belongs to the retraction notice?
-2. Which DOI belongs to the republished study?
-3. What reason did the original editor give for retracting the study?
+1. The study first appeared in 2012.
+2. The original editor retracted the study.
+3. A different journal published the study in 2014.
+
+@right
+
+- [Food and Chemical Toxicology article](https://doi.org/10.1016/j.fct.2012.08.005)
+- [Food and Chemical Toxicology notice](https://doi.org/10.1016/j.fct.2013.11.047)
+- [Environmental Sciences Europe article](https://doi.org/10.1186/s12302-014-0014-5)
 
 @citation
 
-Retraction Watch, S&#233;ralini republication. https://retractionwatch.com/2014/06/24/retracted-seralini-gmo-rat-study-republished/
+Retraction Watch's coverage. https://retractionwatch.com/2014/06/24/retracted-seralini-gmo-rat-study-republished/
 
 @speaker-notes
 
-The original article has its own DOI, https://doi.org/10.1016/j.fct.2012.08.005. Ask students to distinguish that DOI from the two linked on the preceding slide. The notice also reports that the review found no evidence of fraud or intentional misrepresentation. Keep that statement scoped to what the editor's review found.
+Give students time to open the records and check dates and publication status. Ask how they
+would identify the retracted version in a reference list. The notice reports that the editor's
+review found no evidence of fraud or intentional misrepresentation.
 
 === layout: section
 
@@ -422,12 +402,12 @@ The original article has its own DOI, https://doi.org/10.1016/j.fct.2012.08.005.
 
 @body
 
-Choose one research article with a published retraction notice. In your write-up, include the following.
+Pick one research article with a published retraction notice. Open the two side by side as you write.
 
 1. The full citation and DOI for the original article.
 2. A link to the official journal notice and its status label.
-3. A 1-2 sentence description of the original claim in your own words.
-4. A 2-3 sentence account of what the notice says, using careful attribution.
+3. A short description of the original claim in your own words.
+4. The stated reason for the retraction, attributed to the official notice.
 5. One source that helps assess what the status change means for the broader research question.
 6. A final paragraph explaining how you would use and cite the original paper now.
 
@@ -435,9 +415,32 @@ Choose one research article with a published retraction notice. In your write-up
 
 Students can use the Retraction Watch Database to locate a case. Have them include the publisher's notice and one independent source that bears on the original question. If they cannot find follow-up research, have them identify a credible source about the study's specific design limitation.
 
+=== layout: one-panel
+
+# How to Say What the Notice Found
+
+@body
+
+Read this with a partner. What did the notice establish? What took another study?
+
+Nature retracted its 2014 STAP report after multiple errors impaired the study's credibility. The notice says the authors could not conclude without doubt that the reported phenomenon was real.
+
+Konno and colleagues traced the supposed STAP cell lines to embryonic stem cells.
+
+@citation
+
+Nature retraction notice. https://doi.org/10.1038/nature13598
+Konno et al., follow-up analysis. https://doi.org/10.1038/nature15366
+
+@speaker-notes
+
+Ask a partner to circle the source names and underline exactly what each one establishes.
+The original article documents what the authors claimed. Identify it as retracted whenever
+you cite it.
+
 === layout: subsection
 
-# Drafting Checklist
+# Check Your Draft Against the Sources
 
 === layout: two-panels
 
@@ -460,18 +463,6 @@ Students can use the Retraction Watch Database to locate a case. Have them inclu
 - "Retraction" not used as a synonym for "misconduct"
 - No conclusion exceeds the cited evidence
 - Reader can follow your links
-
-=== layout: one-panel
-
-# How to Say What the Notice Found
-
-@body
-
-"The journal retracted the article on (date). According to the notice, (reason). I would cite the article to document (past claim or publication history), with its retracted status clear to the reader. To address the original research question, (independent source) contributes (specific evidence)."
-
-@speaker-notes
-
-Ask a partner to circle the source names and underline exactly what each one establishes.
 
 === layout: section
 

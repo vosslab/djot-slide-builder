@@ -91,6 +91,13 @@ image reference, including repeated uses. **Text only** includes inline math. **
 also includes blank slides. Theme artwork and speaker notes do not contribute to coverage.
 Use `lint` to check that the referenced image files exist.
 
+`stats` also lists stretches of four or more text slides by classroom PDF page number.
+Headings, covers, closers, blanks and hidden slides neither add to a stretch nor interrupt it.
+Authored visuals and dedicated classroom question layouts interrupt a stretch. Review the
+listed pages for activities on ordinary layouts, such as asking students to sketch an
+experiment before you show the result. JSON output uses `text_runs_for_review` for these
+lists of page numbers. See the [pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#choose-a-visual-that-does-work).
+
 ## Build the table demonstration
 
 The maintained [../exemplars/table_styles.djot](../exemplars/table_styles.djot) demonstrates the

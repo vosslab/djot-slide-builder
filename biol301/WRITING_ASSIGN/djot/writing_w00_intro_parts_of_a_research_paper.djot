@@ -14,6 +14,7 @@ color-theme: genetics
 @body
 
 - Find the main sections of a research paper.
+- Use the byline and author notes to find who contributed and whom to contact.
 - Use each section to answer a different question.
 - Trace a claim back to its figure and methods.
 
@@ -41,7 +42,7 @@ The four sections after the abstract are often called IMRaD. Open a sample PDF a
 
 === layout: subsection
 
-# Titles and Authors
+# The Title and Byline
 
 === layout: big-image
 
@@ -51,11 +52,16 @@ The four sections after the abstract are often called IMRaD. Open a sample PDF a
 
 @caption
 
-Find the subject and the main question or finding.
+After all that, can you tell what the thesis is about?
 
 @citation
 
 Jorge Cham, PHD Comics, _Your Thesis Title_. [https://phdcomics.com/comics/archive.php?comicid=718](https://phdcomics.com/comics/archive.php?comicid=718)
+
+@speaker-notes
+
+The title should give you some idea of the main finding. Software programs are always given
+a stupid name. Wait until you see what we called ours.
 
 === layout: big-image
 
@@ -65,7 +71,7 @@ Jorge Cham, PHD Comics, _Your Thesis Title_. [https://phdcomics.com/comics/archi
 
 @caption
 
-Check the author notes for equal contributions and correspondence.
+What can you learn from the order of the authors?
 
 @citation
 
@@ -73,17 +79,38 @@ Jorge Cham, PHD Comics, _Author List_. [https://phdcomics.com/comics/archive.php
 
 @speaker-notes
 
-The comic exaggerates conventions. In many biology labs the first author leads the work and a senior author appears last. Practices vary. Use contribution statements to see who did what.
+In many biology labs the first author leads the work and a senior author appears last.
+Practices vary. Open a paper's author notes or contributions statement to see who did what.
+
+=== layout: stacked-panels
+
+@top
+
+![The journal header for DoG Picker and TiltPicker shows the full paper title, five authors, lettered affiliations, and an envelope after B. Carragher.](assets/source_originals/original_f3f529879cd19452.png)
+
+@bottom
+
+![The first three names enlarged from the byline. Voss and Yoshioka each have an a and a 1. Radermacher has a b.](assets/source_originals/dog_picker_three_authors.png)
+
+Here's one of my papers. I have a little 1 after my name. Who else has one? What do you think it means?
+
+@speaker-notes
+
+Start with the title, then find the 1 by C.K. Yoshioka. Give the class a moment to suggest
+what it means before showing the footnote. For the full byline, ask "Who's at Vermont?"
+and "Who gets the email?" The b belongs to M. Radermacher and the envelope to B. Carragher.
+
+=== include: originals/dog_picker_author_note.djot
 
 === layout: subsection
 
 # Abstract and Introduction
 
-=== layout: two-panels
+=== layout: one-panel
 
-# What goes in an abstract?
+# What Goes in an Abstract?
 
-@left
+@body
 
 - The question or purpose
 - The approach
@@ -92,9 +119,15 @@ The comic exaggerates conventions. In many biology labs the first author leads t
 
 For W1 and W3, map the abstract.
 
-@right
+=== layout: big-image
+
+@image
 
 ![PHD Comics turns an abstract into a fill-in-the-blank game about jargon and broad claims.](assets/phd_abstract_mad_libs.png)
+
+@caption
+
+Which blanks would you fill to report the main result?
 
 @citation
 
@@ -102,7 +135,7 @@ Jorge Cham, PHD Comics, _Abstract Mad Libs_. [https://phdcomics.com/comics/archi
 
 === layout: one-panel
 
-# Why did the authors ask this question?
+# Why Did the Authors Ask This Question?
 
 @body
 
@@ -118,11 +151,11 @@ Look for the study's aim near the end of the introduction.
 
 === layout: question-ask
 
-# Where do the authors describe the experiment?
+# Could You Repeat the Experiment From the Methods?
 
 === layout: one-panel
 
-# Could you repeat the experiment from the Methods?
+# What to Find in the Methods
 
 @body
 
@@ -140,7 +173,7 @@ Methods may be called *Materials and Methods* or *Experimental Procedures*.
 
 @caption
 
-Which details would you need to repeat the work?
+Pick a row. Could you actually repeat what they did?
 
 @citation
 
@@ -154,11 +187,16 @@ Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/com
 
 @caption
 
-Look for the actual settings and analysis steps.
+Suppose you're the next person to use that equipment. What settings do you dial in?
 
 @citation
 
 Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/comics/archive.php?comicid=1476](https://phdcomics.com/comics/archive.php?comicid=1476)
+
+@speaker-notes
+
+The filter and gain row leaves out the settings. The software row leaves out the program,
+version, and analysis steps. Students can choose a different row if they can name a missing detail.
 
 === layout: subsection
 
@@ -190,11 +228,9 @@ Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/com
 
 @body
 
-- Find the Results text that refers to the figure or table by number.
-- Read the Results sentence for the key pattern.
-- Figures have a number and legend below them.
-- Tables have a number and concise title above them.
-- Axes, rows, and columns state the variables and units.
+- Find the sentence in Results that mentions Figure 1. What do the authors say happened?
+- Now look at Figure 1. Which dots, bars, or bands tell you that?
+- Read the legend and axis labels. For a table, check the title, row and column headings, and units.
 
 @speaker-notes
 
@@ -223,19 +259,15 @@ it? What does the figure legend tell them about what was measured?
 
 @caption
 
-Which source supports the statement you are reading?
+Where did the scientist in the comic find the two papers marked in red?
 
 @citation
 
 Jorge Cham, PHD Comics, _References_. [https://phdcomics.com/comics/archive.php?comicid=286](https://phdcomics.com/comics/archive.php?comicid=286)
 
-=== layout: subsection
+=== layout: section
 
-# Trace a Published Claim
-
-=== layout: question-ask
-
-# Which data support the claim?
+# Trace a Published Claim Back to the Data
 
 === layout: two-panels
 
@@ -243,33 +275,33 @@ Jorge Cham, PHD Comics, _References_. [https://phdcomics.com/comics/archive.php?
 
 @left
 
-Read *Huang et al.*, Figure 2a.
+![Figure 2a time course from Huang et al. Paired bars show insulin release at 3.3 mM and 16.7 mM glucose after 7, 10, and 16 days.](assets/huang_figure_2a_time_course.jpg)
 
-*Claim.* By day 10, the organoids released more insulin when exposed to higher glucose.
-
-*Find the evidence*
-
-1. Find the comparison in the panel.
-2. Use its legend to identify the samples.
+Within each pair, the left bar shows 3.3 mM glucose and the right bar shows 16.7 mM.
 
 @right
 
-*Trace the experiment*
+*Claim.* By day 10, the organoids released more insulin under higher glucose.
 
-3. Find where the Results describe the pattern.
-4. Find how the Methods say insulin was measured.
-
-Then repeat with a figure from your own paper.
+1. Point to the two bars that support the claim.
+2. Find the sentence about this result in the article.
+3. Find the Methods subsection that explains how the authors measured insulin release.
 
 @citation
 
-Huang et al. (2023), Figure 2a. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/)
+Huang et al. (2023), Figure 2a (time course). [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
 
 @speaker-notes
 
-An organoid is a small group of cultured cells that models aspects of a tissue. The relevant part of Figure 2a compares insulin secretion under low and high glucose at several times. Find the Results passage before the Figure 2 caption and the Methods subsection for the static insulin-secretion assay. Ask pairs to point to each place in the article. The full figure also compares other batches and donors.
+An organoid is a small group of cultured cells that models aspects of a tissue. Have pairs
+point to day 10 and use the color key to compare the two glucose levels. The Results passage
+before the Figure 2 caption describes the onset of glucose-stimulated insulin secretion at
+8-10 days. In Methods, look for the static glucose-stimulated insulin secretion assay. Allow
+students time to find both places using the link. The full figure also compares other batches
+and donors.
 
 === include: originals/original_research_legacy_visuals.djot
+hidden: true
 
 === layout: section
 
@@ -282,6 +314,7 @@ An organoid is a small group of cultured cells that models aspects of a tissue. 
 @body
 
 - Start with the abstract for a quick overview.
+- Use the byline and author notes to find affiliations and contributions.
 - Use the introduction to locate the question.
 - Read a figure with its caption, Methods, and Results.
 - Check the Discussion for the authors' explanation and its limits.

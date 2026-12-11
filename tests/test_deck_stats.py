@@ -162,3 +162,28 @@ One statement.
 	assert "All visible slides" in output
 	assert "Dedicated image layouts" in output
 	assert "n/a" in output
+
+
+#============================================
+def test_text_stretches_follow_visible_teaching_order(tmp_path: pathlib.Path,
+		capsys: pytest.CaptureFixture[str]) -> None:
+	"""Skip dividers and hidden pages, and report each maximal stretch with its PDF pages."""
+	text = "=== layout: one-panel\n\n# Why?\n\n@body\n\nA statement to read.\n"
+	divider = "=== layout: subsection\n\n# Next topic\n"
+	heading_only = "=== layout: title-only\n\n# One more heading\n"
+	image_slide = "=== layout: one-panel\n\n# Diagram\n\n@body\n\n![Diagram](assets/diagram.png)\n"
+	question = "=== layout: question-ask\n\n# Which group grew more?\n"
+	table = "=== layout: one-panel\n\n# Compare\n\n@body\n\n| A | B |\n| --- | --- |\n| 1 | 2 |\n"
+	(tmp_path / "hidden.djot").write_text(image_slide, encoding="utf-8")
+	hidden = "=== include: hidden.djot\nhidden: true\n"
+	deck = tmp_path / "stretches.djot"
+	deck.write_text("\n".join([text, text, divider, hidden, text, text, question,
+		text, text, text, image_slide, text, text, text, table, text, heading_only,
+		text, text, text, text]), encoding="utf-8")
+	assert slide_lib.cli.main(["stats", str(deck), "--json"]) == 0
+	report = json.loads(capsys.readouterr().out)
+	assert report["text_runs_for_review"] == [[1, 2, 4, 5], [15, 17, 18, 19, 20]]
+	assert slide_lib.cli.main(["stats", str(deck)]) == 0
+	output = capsys.readouterr().out
+	assert "1, 2, 4, 5" in output
+	assert "15, 17, 18, 19, 20" in output

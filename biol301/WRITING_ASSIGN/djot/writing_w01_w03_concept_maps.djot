@@ -13,446 +13,329 @@ color-theme: genetics
 
 @body
 
-- Put concepts in bubbles and relationships on arrows.
-- Use an abstract to decide which concepts to connect.
-- Check a concept map against the W1 or W3 requirements.
+- Turn a statement from an abstract into two concepts and a labeled arrow.
+- Diagnose what is missing from a concept map.
+- Check your W1 or W3 map against the assignment requirements.
 
 === layout: section
 
-# From an Abstract to a Map
+# How to Read a Concept Map
 
 === layout: one-panel
 
-# What a Concept Map Shows
+# Which Abstract Do You Map?
 
 @body
 
-- A concept map shows relationships among concepts.
-- Concepts usually appear as circles or boxes.
-- Arrows show direction.
-- Linking phrases tell the reader what the relationship means.
+- For *W1*, choose one of the abstracts supplied for W1.
+- For *W3*, use the abstract from your approved paper.
+
+Make a concept map of ONLY the abstract. Use the paper for assistance.
+
+=== layout: two-panels
+
+# What Makes a Concept Map?
+
+@left
+
+![Three blue bubbles labeled concept maps, ideas, and understanding, joined by arrows labeled organize and to promote.](assets/source_originals/original_e60a7950cee70069.png)
+
+@right
+
+A concept map shows how ideas are related.
+
+- Put one concept in each bubble.
+- Label each arrow with a verb phrase.
+- Use the arrowhead to show which way to read.
+
+@speaker-notes
+
+Read the first link aloud: Concept maps organize ideas. Then follow the second arrow to finish
+the thought. This small example shows the parts of a map. The assignment calls for at least
+30 concepts.
 
 === layout: subsection
 
-# Turn Sentences Into Links
+# Read the Arrows
 
 === layout: two-panels
 
-# What Can We Put on the Map?
+# Read a Link Out Loud
 
 @left
 
-*Practice abstract (simulated)*
-
-We randomly assigned bean seedlings to light or darkness. After seven days, we measured shoot length. The seedlings grown in darkness had longer shoots than the seedlings grown in light.
+![Honeybee castes concept map with labeled arrows from honeybees to castes and to workers, drones, and the queen.](assets/source_originals/original_d89ad1098f143d30.png)
 
 @right
 
-- Underline terms you could put in bubbles.
-- Circle words that say how the terms are related.
-- Put each concept in its own bubble.
+What does the arrow from *castes* to *workers* say?
 
-=== layout: big-image
+=> appear
+Castes include workers.
 
-@image
+@speaker-notes
 
-![Map of bean seedlings that grew shoots. The shoots were measured for shoot length. Darkness increased shoot length.](assets/concept_map_progression.drawn.svg)
-
-@caption
-
-Read each arrow as a short statement supported by the abstract.
-
-=== layout: subsection
-
-# Original Map Examples
-
-=== layout: two-panels
-
-# Read One Link in the Map
-
-@left
-
-![Original simple concept-map example from the CREATE course materials.](assets/source_originals/original_7bfd7dbdccb6d599.jpg)
-
-@right
-
-- Pick two terms joined by a line.
-- Which way should the arrow point?
-- What words would you put on the arrow?
-
-@citation
-
-Original classroom visual from CREATE_METHOD.pptx. Local course copy.
-
-=== layout: big-image
-
-@image
-
-![Original detailed concept-map example from the CREATE course materials.](assets/source_originals/original_7cb680cf2e014929.png)
-
-@caption
-
-Pick any two connected bubbles. Can you read the link as a sentence?
-
-@citation
-
-Original classroom visual from CREATE_METHOD.pptx. Local course copy.
-
-=== layout: subsection
-
-# Concepts, Arrows, and Definitions
-
-=== layout: two-panels
-
-# A Bubble Contains One Concept
-
-@left
-
-![A sentence in one red bubble is corrected by two blue concept bubbles joined by a labeled directed arrow.](assets/concept_map_fix.drawn.svg)
-
-@right
-
-- Use a noun or short noun phrase in each bubble.
-- Put the action or relationship on the arrow.
-- Read a complete proposition by following the arrow.
-
-=== layout: two-panels
-
-# Separate Bubble Text From Arrow Text
-
-@left
-
-*In a bubble*
-
-The thing or idea
-
-Examples: *darkness*, *shoot length*, *bean seedlings*
-
-@right
-
-*On an arrow*
-
-The relationship
-
-Examples: *increased*, *was measured for*, *grew*
+Have a student point to the starting bubble and track the arrow with a finger. Try the lower
+link from workers to female next. "Gender" names the topic of the link. Ask which verb
+would let them read it as a sentence. "Workers are female" is one option.
 
 === layout: one-panel
 
-# Definitions Are Separate From the Map
+# Which Links Show Where to Start?
+
+@body
+
+![Trees map with arrows from trees to oxygen and wood, and plain lines to humans, plants, animals, houses, paper, and furniture.](assets/source_originals/original_7d6773a41fee564e.png)
+
+
+=> appear
+The arrows from trees do. The lower links have words, but no arrowheads.
+
+@speaker-notes
+
+Read "Trees give wood." Ask someone to add the missing arrowhead so the next statement
+reads "Wood is used to make paper."
+
+=== layout: subsection
+
+# What Is Wrong With This?
+
+=== layout: big-image
+
+@image
+
+![Handwritten climate change map. Near the bottom, warming oceans and animal habitat are joined by a line labeled impacts.](assets/source_originals/original_e68057a40ade41fe.png)
+
+@caption
+
+What would you add to the link between *warming oceans* and *animal habitat*?
+
+@speaker-notes
+
+Give students time to find both bubbles and point to where they would make a change.
+
+=== layout: big-image
+
+@image
+
+![Close-up with warming oceans on the left and animal habitat on the right. An arrowhead now points toward animal habitat.](assets/source_originals/w1_map_climate_detail.png)
+
+{color=red}
+arrow: 55 35 59 36
+
+@caption
+
+Point the arrow toward *animal habitat*. Read it as "Warming oceans impact animal habitat."
+
+=== layout: big-image
+
+@image
+
+![Map with Pathogens at the center and blue arrows pointing outward. Bacteria is above and to the left.](assets/source_originals/original_bfa82dac5ecca88a.png)
+
+@caption
+
+What would you write on the blue arrow from *pathogens* to *bacteria*?
+
+@citation
+
+K. Gibbie, Year 11, St Aloysius College, 2008.
+
+=== layout: big-image
+
+@image
+
+![Close-up of the blue arrow from Pathogens to Bacteria. Its arrowhead points toward Bacteria.](assets/source_originals/w1_map_pathogens_detail.png)
+
+@caption
+
+Write *include* on the blue arrow. Now you can read "Pathogens include bacteria."
+
+@citation
+
+K. Gibbie, Year 11, St Aloysius College, 2008.
+
+=== layout: big-image
+
+@image
+
+![Biology map with oval bubbles. Plants and Photosynthesis are connected in the upper right.](assets/source_originals/original_7930ec7ed02212c4.png)
+
+@caption
+
+How would you read the link between *plants* and *photosynthesis*?
+
+=== layout: big-image
+
+@image
+
+![Close-up of the Plants and Photosynthesis bubbles. An arrowhead now points down toward Photosynthesis.](assets/source_originals/w1_map_plants_detail.png)
+
+{color=red}
+arrow: 35.5 41 42 60
+
+@caption
+
+Write *carry out* and point the arrow toward *photosynthesis*. Read "Plants carry out photosynthesis."
+
+@speaker-notes
+
+Ask students to find another link elsewhere on the full map that has a label but needs an arrowhead.
+
+=== layout: subsection
+
+# Follow a Path Across the Map
+
+=== layout: one-panel
+
+# How Does Pollen Lead to Hybrid Plants?
+
+@body
+
+![Detail of a pollen map. Starting at Pollen on the right, the left branch leads to a tool for plant breeding and then to hybrid plants.](assets/source_originals/w1_map_pollen_detail.png)
+
+=> appear
+Pollen is used as a tool for plant breeding to produce hybrid plants.
+
+@speaker-notes
+
+Have students keep a finger on the route on the slide or a copy while they read. The label
+"is used as" shows the route to "a tool for plant breeding." The next arrow says "to produce."
+
+=== layout: one-panel
+
+# Where Does the Map Put ADH?
+
+@body
+
+![Detail of a homeostasis map showing the Pituitary and Kidney boxes and the words releases ADH to act on between them.](assets/source_originals/w1_map_homeostasis_detail.png)
+
+=> appear
+Inside the linking phrase. ADH could be its own bubble.
+
+@speaker-notes
+
+Ask students to rewrite this one link. For example, "Pituitary releases ADH" and
+"ADH acts on the kidney." The original map shows how a long arrow label can hide a concept.
+
+=== layout: section
+
+# Build Your Map
+
+=== layout: two-panels
+
+# Find Concepts in the Abstract
+
+@left
+
+*Huang et al. abstract*
+
+GINS organoids acquired glucose-stimulated insulin secretion in 10 days and restored glucose
+homeostasis for over 100 days in diabetic mice after transplantation.
+
+@right
+
+What would you put in the bubbles?
+
+=> appear
+Start with *GINS organoids*, *insulin secretion*, *glucose homeostasis*, and *diabetic mice*.
+
+@citation
+
+Huang et al. (2023). https://doi.org/10.1038/s41556-023-01130-y
+
+@speaker-notes
+
+This is one sentence from the W1 abstract choice. Have students point to the words in the
+abstract before they say what belongs in a bubble. The goal is to start a map, not to finish it.
+
+=== layout: two-panels
+
+# Where Does the Verb Go?
+
+@left
+
+![The sentence Pituitary releases ADH in one bubble is split into Pituitary and ADH bubbles with a releases arrow between them.](assets/concept_map_fix.drawn.svg)
+
+@right
+
+One concept per bubble. Just a single noun is fine.
+
+Put the verb on the arrow so you can read a sentence across two bubbles.
+
+ADH is the hormone between the pituitary and kidney in the earlier map.
+
+=== layout: subsection
+
+# Does Your Link Hold Up?
+
+## Suppose your map says, "Every living thing must be able to reproduce." Would you keep that link?
+
+=== layout: one-panel
+
+# What About Grandmothers?
+
+@body
+
+Does an individual stop being alive when it can no longer reproduce? Which bubble or linking phrase would you change?
+
+@speaker-notes
+
+Let the class try a different link. For example, populations continue across generations
+through reproduction. Individual organisms can be alive without reproducing.
+
+=== layout: one-panel
+
+# Turn This Sentence Into a Link
+
+@body
+
+GINS organoids acquired glucose-stimulated insulin secretion.
+
+Which words go in the two bubbles? What goes on the arrow?
+
+=> appear
+*GINS organoids* -> *glucose-stimulated insulin secretion*. Label the arrow *acquired*.
+
+The glucose challenge is part of the measurement. It is not the thing doing the secreting.
+
+=== layout: one-panel
+
+# Make a First Pass
+
+@body
+
+1. Read the abstract for the question and the main result.
+2. List the concepts. Look for organisms, treatments, measurements, and outcomes.
+3. Connect the concepts with labeled arrows.
+4. Read each link aloud and find the words in the abstract that support it.
+
+=== layout: subsection
+
+# Check Before You Submit
+
+=== layout: one-panel
+
+# Define Ten Terms Separately
 
 @body
 
 Choose ten difficult terms from the abstract and define them in a separate list.
 
-- Keep the bubble short.
-- Use the definition to explain the term to a reader.
-- Check the full paper or a reliable source when the abstract does not explain a term.
-
-=== layout: subsection
-
-# Check Each Link
-
-=== layout: question-ask
-
-# Can you read this arrow as a sentence?
+Use the paper to help you understand the words. Keep each concept short when it appears in a bubble.
 
 === layout: one-panel
 
-# Test Each Proposition
+# W1 and W3 Map Checklist
 
 @body
 
-Read the first bubble, the arrow label, and the second bubble out loud.
-
-- Does that make a complete statement?
-- Which sentence in the abstract supports it?
-
-=== layout: four-panels
-
-# Common Problems to Fix
-
-@top-left
-
-**Sentence bubble**
-
-Split it into concepts.
-
-@top-right
-
-**Unlabeled line**
-
-Add a linking phrase.
-
-@bottom-left
-
-**No arrowhead**
-
-Add direction.
-
-@bottom-right
-
-**Extra paper details**
-
-Use only the abstract for the map.
-
-=== layout: subsection
-
-# Find One Thing to Fix
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_d89ad1098f143d30.png)
-
-@caption
-
-Start by finding one readable proposition. Then inspect the next arrow.
-
-@citation
-
-Original classroom visual from awrite02b-W1-concept_maps.odp, slide 21. Local course copy.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example for critique.](assets/source_originals/original_7d6773a41fee564e.png)
-
-@caption
-
-Point to an arrow whose label or direction you would revise.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example for critique.](assets/source_originals/original_e68057a40ade41fe.png)
-
-@caption
-
-Replace a sentence bubble with short concepts and move the relationship onto an arrow.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example for critique.](assets/source_originals/original_bfa82dac5ecca88a.png)
-
-@caption
-
-Start at the bubble where the arrow begins. Read through to the bubble it points to.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example for critique.](assets/source_originals/original_7930ec7ed02212c4.png)
-
-@caption
-
-Choose one change that would make the map easier for another student to read.
-
-=== layout: big-image
-
-@image
-
-![Original detailed concept-map example.](assets/source_originals/original_2552b75eec045542.png)
-
-@caption
-
-Follow a path from the question to the main result.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_ed5d77a1261555b0.png)
-
-@caption
-
-Ask whether the visible claims can be supported from the abstract alone.
-
-=== layout: subsection
-
-# A Second Set of Original Examples
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_c7598c85a11ea410.png)
-
-@caption
-
-Compare this map with the first example. Which arrow is easier to read?
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_65a1d7cafe331590.png)
-
-@caption
-
-Find a label that tells you how two bubbles are related.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_ba720e254f330d73.png)
-
-@caption
-
-Turn one long bubble into two concepts and a labeled arrow.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_9de9e57ac71d08ce.png)
-
-@caption
-
-Choose an arrow and explain why it points in that direction.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_29934c5c0c8312c1.png)
-
-@caption
-
-Name the exact bubble, arrow, or label you would revise.
-
-=== layout: big-image
-
-@image
-
-![Original detailed concept-map example.](assets/source_originals/original_6de21e32e3d6879d.png)
-
-@caption
-
-Follow a path across the map. Read each link aloud.
-
-=== layout: big-image
-
-@image
-
-![Original concept-map example.](assets/source_originals/original_9a5b059b5172d499.png)
-
-@caption
-
-Before submitting, check concept bubbles, labels, arrowheads, scope, and definitions.
-
-=== layout: section
-
-# Build the Map in Passes
-
-=== layout: stacked-panels
-
-# Pass 1: Collect Concepts
-
-@top
-
-Read the abstract once for the question and the main result.
-
-@bottom
-
-- List organisms, cells, molecules, treatments, measurements, and outcomes.
-- Keep each item short.
-- Mark terms you need to define.
-
-=== layout: stacked-panels
-
-# Pass 2: Add Relationships
-
-@top
-
-Connect concepts with arrows and linking phrases.
-
-@bottom
-
-- Try phrases such as *results in*, *is required by*, *contributes to*, or *is caused by*.
-- Group related ideas, then look for connections between groups.
-- Check that you can follow the main result through the map.
-
-=== layout: subsection
-
-# Try a Proposition
-
-=== layout: prompt
-
-# Practice
-
-@prompt
-
-Turn this statement into two concepts and one labeled arrow.
-
-@examples
-
-"Glucose stimulates insulin secretion."
-
-@speaker-notes
-
-Put glucose and insulin secretion in separate bubbles. Label the arrow stimulates and point it
-toward insulin secretion.
-
-=== layout: subsection
-
-# Prepare W1 and W3
-
-=== layout: big-image
-
-@image
-
-![Original W1 concept-map requirements visual.](assets/source_originals/original_e60a7950cee70069.png)
-
-@caption
-
-This example shows one concept per bubble and a verb phrase on each arrow. Check the current rubric for grading details.
-
-@citation
-
-Original classroom visual from awrite02b-W1-concept_maps.odp, slide 20. Local course copy.
-
-=== layout: one-panel
-
-# W1 and W3 Use the Same Map Rules
-
-@body
-
-{table-style=standard}
-| Assignment | Source for the map |
-| --- | --- |
-| W1 | The assigned abstract |
-| W3 | The abstract from your approved primary research paper |
-
-Use the full paper to clarify terms or context. Build the map from the abstract.
-
-=== layout: one-panel
-
-# Check Your Map Before You Submit
-
-@body
-
-| Check | What to look for |
-| --- | --- |
-| Concepts | One short concept in each bubble |
-| Linking phrases | A verb phrase on every arrow |
-| Direction | An arrowhead shows how to read each proposition |
-| Scope | The map's claims come from the abstract |
-| Completeness | At least 30 bubbles and ten defined difficult terms |
-
-@speaker-notes
-
-The historical W1 and W3 scoring sheets separately emphasized single-concept bubbles, arrow verb phrases, arrow direction, at least 30 bubbles, and ten definitions. Use the current course rubric for point values.
-
-=== layout: section
-
-# Summary
+Swap maps. Read one arrow aloud. Can your partner point to the words in the abstract that support it?
+
+- I mapped only the abstract.
+- I have at least 30 bubbles, with one concept in each.
+- Every arrow has an arrowhead and a verb phrase.
+- I defined ten difficult terms from the abstract in a separate list.
 
 === layout: bookend
 
@@ -460,9 +343,9 @@ The historical W1 and W3 scoring sheets separately emphasized single-concept bub
 
 @body
 
-- A concept map turns an abstract into connected propositions.
-- Concepts belong in bubbles. Relationships belong on labeled arrows.
-- Read each arrow aloud to check that it says what the abstract says.
+- Start with the abstract and pull out its concepts.
+- Read each arrow as a statement you can check against the abstract.
+- Count the concept bubbles and check your ten definitions before submitting.
 
 === layout: theend
 

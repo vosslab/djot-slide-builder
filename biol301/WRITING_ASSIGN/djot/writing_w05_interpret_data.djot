@@ -13,337 +13,323 @@ color-theme: genetics
 
 @body
 
-- Name the kind of data and how the figure shows them.
-- Describe a result before interpreting it.
-- Distinguish descriptive comparisons from experimental tests.
-- Use the control and treatment groups to explain what the data support.
+- Use your W4 cartoon and annotations to fill in the W5 worksheet.
+- Choose which panels, groups, or columns to compare.
+- Explain what the evidence supports and what you still want to know.
 
 === layout: section
 
-# W5: Analyze and Interpret
+# Items 1-3: Identify the Figure and Its Question
 
-## Use your W4 work to read the evidence
-
-=== layout: one-panel
-
-# Start with Your W4 Materials
-
-@body
-
-For each selected figure or table, bring your:
-
-- cartoon of the experiment
-- annotated figure or table
-- decoded title
-- specific hypothesis or question
-
-Use those notes to explain what the groups have in common and what differs.
-
-=== layout: subsection
-
-# Read the Data and Their Display
-
-=== layout: four-panels
-
-# Graphs, Images, Blots, and Tables
-
-@top-left
-
-[*Graph*]{underline=true}
-
-Check what each point, bar, or line shows.
-
-@top-right
-
-[*Image*]{underline=true}
-
-Microscopy or photograph. Identify stains, colors, scale, and quantified features.
-
-@bottom-left
-
-[*Gel or blot*]{underline=true}
-
-Depending on the method, a band can show size, abundance, presence, or binding.
-
-@bottom-right
-
-[*Table*]{underline=true}
-
-Rows and columns organize values. Identify units and which entries you will compare.
-
-=== layout: question-ask
-
-# What did the researchers record?
+## Use the same paper and the two experiments you drew for W4.
 
 === layout: one-panel
 
-# Types of Data
+# Start with Your W4 Work
 
 @body
 
-| Data Type | What to Look For | Example |
-| --- | --- | --- |
-| Categorical | Group labels | Light or dark |
-| Counts | Whole numbers | Number of leaves |
-| Continuous measurements | Values on a scale with units | Shoot length in cm |
+Open the W5 worksheet on Blackboard. Fill in one copy for each W4 figure or table.
 
-In our dot plot, the light condition defines the group. Shoot length is the measured outcome.
+- Put your cartoon next to the annotated figure or table.
+- Have your decoded title and your specific question or hypothesis ready.
+- Check the caption for the official title and the Methods for how the data were collected.
+- If both experiments share a figure, label each experiment's question in item 3 and its comparison in item 4.
 
 === layout: two-panels
 
-# How to Read the Seedling Plot
+# Items 1-3: Title and Question
 
 @left
 
-![Synthetic bean-seedling dot plot](assets/seedling_plot.drawn.svg)
+Write the *figure or table number* first.
+
+1. *Official title.* Copy the title from the caption.
+2. *Decoded title.* Now say it in regular language. What did they compare or measure?
+3. *Specific hypothesis or question.* Use what you wrote in W4 for this experiment.
 
 @right
 
-- Unit: centimeters of shoot length.
-- Each dot: one independent seedling.
-- X-axis: light or dark condition.
-- Y-axis: shoot length after 7 days.
-- Red line: group mean.
-- Sample size: 6 seedlings per condition.
+![Worksheet heading and fields for the figure or table number, official title, decoded title, and specific hypothesis or question.](assets/source_w5/w5_hoskins_items_1_to_3.png)
 
 @citation
 
-Simulated bean seedling study.
-
-=== layout: stacked-panels
-
-# Describe, Compare, Then Interpret
-
-@top
-
-[*Describe*]{underline=true}
-
-The light group has values from 3 to 5 cm. The dark group has values from 6 to 8 cm.
-
-@bottom
-
-[*Compare and interpret*]{underline=true}
-
-The seedlings grown in darkness had longer shoots. The researchers assigned seedlings to light or
-dark and kept the other growing conditions similar. This comparison supports an effect of light
-on shoot length under those conditions.
-
-=== layout: subsection
-
-# Measurements and Estimates
-
-=== layout: two-panels
-
-# Which number came from the instrument?
-
-@left
-
-*Lab 3 result*
-
-A 32-fold dilution gave an absorbance of 0.310 at 595 nm. The calibration curve gave a concentration estimate of 499 &mu;g/mL for that dilution.
-
-@right
-
-1. Which number came from the spectrophotometer?
-2. Which number came from calibration?
-3. Are multiple dilutions of the same unknown independent samples?
-
-@citation
-
-BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
+Hoskins, Stevens, and Nehm (2007), Figure S1.
 
 @speaker-notes
 
-The spectrophotometer measured absorbance at 595 nm. The calibration curve gave the concentration
-estimate. Several dilutions can tell us how consistent the estimate is, and they still come from
-one sample. Ask if anyone has repeated readings from one sample in their figure.
-
-=== layout: one-panel
-
-# Explain Which Readings Support the Estimate
-
-@body
-
-- Find the calibration or measurement range used in the study.
-- Check how the authors selected values for analysis.
-- Separate the values they measured from the values they calculated.
-- Note unexpected readings and why they were included or excluded.
-
-@speaker-notes
-
-Ask students to point to the range covered by the standards. If a reading falls outside it,
-have them record that reading and explain whether they used it in their estimate.
+Use the student's own W4 cartoon and figure here. Ask them to circle the words in the caption
+that name the groups, measurement, and time or treatment. Do not supply a new question for
+their paper. The Huang figure later in class is only a shared practice figure.
 
 === layout: section
 
-# What the Comparison Can Tell You
+# Item 4: Choose the Comparison
+
+## Use 4a for a descriptive comparison. Use 4b for an experimental test.
 
 === layout: two-panels
 
-# Descriptive Study or Experimental Test?
+# Item 4a: Descriptive Studies
 
 @left
 
-[*Descriptive study*]{underline=true}
-
-Compare what you observe in each group.
-
-Example: Compare shoot lengths at sunny and shaded sites. Light, soil, and moisture may all differ between sites.
+![Item 4a of the worksheet, with three lines for pairs of panels or columns and what each comparison tells us.](assets/source_w5/w5_hoskins_item_4a.png)
 
 @right
 
-[*Experimental test*]{underline=true}
+Use 4a when the authors compare observations from existing groups or conditions.
 
-Change or assign a factor and compare groups.
-
-Example: Randomly assign seedlings to light or dark while holding water, soil, and duration comparable. This design tests the effect of light condition on shoot length.
-
-=== layout: subsection
-
-# Patterns and Controls
-
-=== layout: one-panel
-
-# Descriptive Comparison: What Varies by Site?
-
-@body
-
-| Collection Site | Seedlings Measured | Mean Shoot Length |
-| --- | --- | --- |
-| Sunny edge | 6 | 4 cm |
-| Shaded edge | 6 | 7 cm |
-
-Compare the two entries in the last column. Seedlings sampled at the shaded edge averaged 3 cm longer.
+- Which two panels or columns are you looking at?
+- Try saying it aloud. "If we compare ... and ..., we learn ..."
+- Add a line for each comparison you need.
 
 @citation
 
-Simulated field observations, separate from the randomized seedling experiment.
+Hoskins, Stevens, and Nehm (2007), Figure S1, item 4a.
 
 @speaker-notes
 
-Ask what else might differ between the sites. Could soil, moisture, or seedling age explain the
-pattern? The field data cannot tell us which difference caused it.
-
-=== layout: question-ask
-
-# Which groups let you test the effect of light?
-
-=== layout: two-over-one-panels
-
-# Compare Light With Dark
-
-@top-left
-
-[*Control or reference*]{underline=true}
-
-Light-grown seedlings
-
-Shown by the left set of dots.
-
-@top-right
-
-[*Experimental condition*]{underline=true}
-
-Dark-grown seedlings
-
-Shown by the right set of dots.
-
-@bottom
-
-Compare light with dark to ask whether light condition affects shoot length after 7 days. The observed difference is 3 cm between the group means.
-
-=== layout: subsection
-
-# Apply the W5 Worksheet
+Have students find a descriptive comparison in one of their own figures or tables. If the paper
+does not contain one, they leave 4a blank and use 4b for the experimental test.
 
 === layout: one-panel
 
-# What to Put on the W5 Worksheet
+# Practice 4a With a Published Figure
 
 @body
 
-Complete the course worksheet using your W4 cartoons and annotated figures.
+Huang and colleagues stained cells in 21-day-old organoids. Here are two markers from Figure 1d.
 
-1. Copy the official figure or table title.
-2. Write a decoded title in ordinary language.
-3. State the specific question or hypothesis.
-4. Decide whether the study is descriptive or experimental.
-5. Name the panels or columns to compare. For a test, identify the control and treatment.
-6. State what the figure shows and what still concerns you.
+| Marker | Cells staining positive (mean &plusmn; s.d.) |
+| --- | --- |
+| C-peptide (CPPT) | 65.4 &plusmn; 5.2% |
+| Somatostatin (SST) | 6.1 &plusmn; 2.7% |
+
+Read the Figure 1 legend. What does `CPPT+` mean? Compare CPPT+ and SST+.
+
+=> appear
+
+CPPT+ means a cell stained positive for C-peptide. CPPT+ cells were more common. This describes
+markers in the organoids. It does not test why the proportions differ.
 
 @citation
 
-Hoskins, Stevens, and Nehm (2007), Figure S1. [https://doi.org/10.1534/genetics.107.071183](https://doi.org/10.1534/genetics.107.071183)
+Huang et al. (2023), Figure 1c-d. [Open the figure and legend.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F1)
+
+@speaker-notes
+
+Give students time to locate the legend and say what the plus sign means before revealing the
+answer. This is a descriptive comparison of marker-positive cells in the same organoids. It
+does not assign treatments or establish a cause.
+
+=== layout: one-panel
+
+# Practice 4a With Your Paper
+
+@body
+
+Find a figure or table that reports observations without assigning a treatment.
+
+Write one line from the worksheet.
+
+*If we compare panel(s) ___ and ___, or columns ___ and ___, we learn about ___.*
+
+@speaker-notes
+
+Students can use several 4a lines when the figure contains several observations worth
+comparing. Ask what the comparison tells them and what it cannot establish about cause.
 
 === layout: two-panels
 
-# Where the Evidence Stops
+# Item 4b: Find the Controls
 
 @left
 
-- The only outcome measured here is shoot length.
-- Each seedling was measured on day 7.
-- The mechanism is an open question.
-- The result applies to the seedlings and conditions studied.
+Use 4b when the authors change a condition to test its effect.
+
+- Which group is the control?
+- Put your finger on it. Which panel, lane, bar, or column is it?
+- If you see several controls, say what each one helps you check.
 
 @right
 
-These data can tell us about shoot length. To compare shoot mass, we'd need to measure it.
+![First page of item 4b, asking for the controls and where their data appear.](assets/source_w5/w5_hoskins_item_4b_controls.png)
 
-For your own paper, write down unclear labels, missing information, limits of the method, alternative explanations, and questions for the authors.
+@citation
 
-=== layout: prompt
+Hoskins, Stevens, and Nehm (2007), Figure S1, item 4b, first page.
 
-# What does a darker band tell you?
+=== layout: two-panels
 
-@prompt
+# Item 4b: Make the Comparison
 
-A blot has a darker band after treatment. What information do you need before deciding that the treatment increased protein abundance?
+@left
 
-@examples
+![Continuation of item 4b, asking for the experimental groups, their locations, the needed comparisons, and what the comparisons show.](assets/source_w5/w5_hoskins_item_4b_comparisons.png)
 
-- What does the antibody recognize?
-- What is the loading control?
-- How many independent samples were measured?
-- Was band intensity quantified?
-- Which lanes are the comparison groups?
+@right
 
-=== layout: section
+- Name the experimental groups and where their data appear.
+- For each test, write which control you would compare with which experimental group.
+- Say what the comparison tests and what you found. Include any other comparison you need.
 
-# Work Through the Original Analysis Template
+@citation
 
-## Find the question, the groups, and the data that support your answer.
-
-=== layout: gallery
-
-# The W5 Analysis Template
-
-@gallery
-
-![Original W5 analysis template, page 1](assets/source_w5/w5_hoskins_template-1.png)
-
-![Original W5 analysis template, page 2](assets/source_w5/w5_hoskins_template-2.png)
+Hoskins, Stevens, and Nehm (2007), Figure S1, item 4b, second page.
 
 @speaker-notes
 
-As students work through the sheet, ask them to point to the figure panel that shows each
-control, treatment, and comparison. Which panel supports their conclusion?
+Read the sentence stem with a specific pair: "Compare the controls in ___ with the experimentals
+in ___ to find out ___." Then point to "When we do this, we learn that" for the finding.
+
+=== layout: two-panels
+
+# Worked Example 4b: Huang et al.
+
+@left
+
+![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
+
+@right
+
+At day 10, which two bars would you compare? What does that comparison test?
+
+Before answering, find the caption phrase *glucose-stimulated insulin secretion* and the Methods
+phrase *static glucose-stimulated insulin secretion assay*. What did the authors actually measure?
+
+@citation
+
+Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
+
+@speaker-notes
+
+Give pairs time to locate both phrases before discussing the bars. Students should point to the
+paired day-10 bars, state each glucose concentration, and translate the y-axis units into a
+measurement of insulin release per 1,000 cells per hour.
+
+=== layout: two-panels
+
+# 4b Worked Answer: Day 10
+
+@left
+
+Compare insulin release at 3.3 mM glucose with insulin release at 16.7 mM glucose on day 10.
+
+This tests whether the organoids released more insulin under higher glucose at that time.
+
+@right
+
+![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
+
+@citation
+
+Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
+
+@speaker-notes
+
+The assay measures insulin release after glucose exposure. The higher-glucose bars are greater
+at day 10. Ask students to keep the conclusion tied to that comparison, then return them to
+their own W2-approved paper. The figure alone does not identify the molecular change that
+produced it.
 
 === layout: section
 
-# Summary
+# Items 5-6: What Did You Learn? What's Still Open?
+
+=== layout: one-panel
+
+# Item 5: Write the Overall Finding
+
+@body
+
+*What did you learn from the figure overall?* Answer your question from item 3 using the result you wrote in item 4.
+
+*In the Huang practice figure:* By day 10, the organoids released more insulin under 16.7 mM
+glucose than under 3.3 mM glucose.
+
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Figure S1, item 5. Huang et al. (2023), Figure 2a.
+
+@speaker-notes
+
+Ask students to name the outcome and keep the conclusion within what the authors measured.
+For a figure with several comparisons, ask which of those comparisons are needed to answer item 3.
+
+=== layout: one-panel
+
+# Item 6: Write Your Concerns
+
+@body
+
+*If the authors were here, what would you ask them?* Maybe you couldn't follow a panel. Maybe a control is missing. Write down what still bothers you.
+
+*In the Huang practice paper:* The Discussion says glucose responsiveness weakened during
+prolonged culture. Did fewer insulin-producing cells remain, or did the remaining cells release
+less insulin after glucose exposure?
+
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Figure S1, item 6. Huang et al. (2023), Discussion.
+
+=== layout: one-panel
+
+# Bring One Question to W6
+
+@body
+
+Choose one question from item 6 that you could answer with a realistic follow-up experiment.
+
+Bring the figure or table and your finding from item 5. What did you see there that made you ask this question?
+
+@speaker-notes
+
+The assay term is a vocabulary question. Its answer belongs in the Methods and caption, not in
+a new experiment. The practice concern about weakening responsiveness is a research question
+because the Discussion identifies the result without explaining its cause. In W6, students will
+bring a research question from their own W5 figure. If a student suggests more samples or more
+controls, ask what new question the experiment will answer.
 
 === layout: bookend
 
-# Key Takeaways
+# Before You Put the Worksheet Away
 
 @body
 
-- Say what the researchers measured, in what units, and which groups they compared.
-- Descriptive studies show patterns. Experimental tests evaluate planned changes.
-- Use your W4 drawings to find the control and treatment groups in each figure.
-- State what the data support, then state the limits and remaining questions.
-- Save one question the paper leaves open for W6.
+- Read your question in item 3. Does your finding in item 5 answer it?
+- Point to the two places in the figure you compared for item 4.
+- Read item 6. Which question would you actually like to test in W6?
+
+=== layout: big-image
+hidden: true
+
+@image
+
+![First page of the original CREATE analysis template, with fields for items 1-3, all of 4a, and the first part of 4b.](assets/source_w5/w5_hoskins_template-1.png)
+
+@caption
+
+CREATE Analysis Template, first page
+
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Figure S1, first worksheet page.
+
+=== layout: big-image
+hidden: true
+
+@image
+
+![Second page of the original CREATE analysis template, with the rest of item 4b and fields for items 5 and 6.](assets/source_w5/w5_hoskins_template-2.png)
+
+@caption
+
+CREATE Analysis Template, second page
+
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Figure S1, second worksheet page.
 
 === layout: theend
 

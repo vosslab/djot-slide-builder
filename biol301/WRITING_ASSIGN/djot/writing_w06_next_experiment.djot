@@ -13,152 +13,229 @@ color-theme: genetics
 
 @body
 
-- Find a question that one result leaves unanswered.
-- Design a realistic experiment to answer that question.
-- Predict what different results would tell you.
+- Use a W5 result to find an unanswered question.
+- Design an experiment that connects the question to the paper's overall hypothesis.
+- Explain what two possible results would tell you.
 
 === layout: section
 
 # From a Result to a New Question
 
-=== layout: big-image
+=== layout: two-panels
 
-@image
+# Read the Figure and Paper
 
-![Dot plot of bean seedling shoot length after seven days. Six seedlings in light average four centimeters and six seedlings in darkness average seven centimeters.](assets/seedling_plot.drawn.svg)
+@left
 
-@caption
+![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
 
-Figure 1. After seven days, dark-grown shoots averaged 3 cm longer.
+@right
+
+*Figure result:* At day 10, organoids released more insulin at 16.7 mM glucose than at 3.3 mM.
+
+*Reader question:* What does *static glucose-stimulated insulin secretion assay* measure?
+
+Find the caption and Methods sentence that answer it.
 
 @citation
 
-Simulated bean seedling study.
-
-=== layout: subsection
-
-# What the Evidence Leaves Open
-
-=== layout: question-ask
-
-# What else would you measure?
-
-=== layout: two-panels
-
-# Shoot Length and Shoot Mass
-
-@left
-
-*What we measured*
-
-- Shoot length after seven days
-- Mean of 7 cm in darkness
-- Mean of 4 cm in light
-
-@right
-
-*What we still want to know*
-
-Do the longer shoots also have more dry mass?
+Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
 
 @speaker-notes
 
-Ask students for another trait they could measure. If they suggest something besides mass,
-ask what that measurement would tell them about the shoots.
+Give pairs time to locate the caption and Methods sentence before discussing the answer. The
+paper reports that the organoids acquired glucose-stimulated insulin secretion 8-10 days after
+differentiation. A gap between bars is a reason to read the paper, not automatically a W6 question.
+
+=== layout: one-panel
+
+# Vocabulary First, Then W6
+
+@body
+
+The assay tells the reader how insulin release was measured after glucose exposure. That is a
+Methods question. Reading it makes the figure usable.
+
+W6 starts after that work. A W6 question asks what result, limitation, or unexplained pattern
+still matters after you have read the caption, Methods, Results, and Discussion.
+
+Write the unfamiliar term or abbreviation in the margin. Then find the sentence that defines
+the measurement before you decide whether the paper leaves an actual research question open.
+
+=== layout: two-panels
+
+# Turn a W5 Concern Into a Question
+
+@left
+
+*Reader question*
+
+What does this label, assay, or unit mean?
+
+Find its definition in the caption, Methods, or a cited reference. This is work you need before
+you can interpret the data.
+
+@right
+
+*W6 question*
+
+After you understand the measurement, what result still needs an explanation or a test?
+
+Name the specific result from your W5 worksheet that makes you ask it.
+
+@speaker-notes
+
+Ask students to show a partner the exact figure, table, or paragraph that generated their
+W6 question. A vocabulary question can become part of an experiment only when the paper's
+answer reveals a real limitation or unresolved result.
+
+=== layout: prompt
+
+# Why Did the Response Weaken?
+
+@prompt
+
+Huang and colleagues report that glucose responsiveness weakened with prolonged culture.
+Which explanation would you test first?
+
+@examples
+
+- Fewer insulin-producing cells remain.
+- The remaining insulin-producing cells release less insulin after glucose exposure.
+
+What would you measure in each case? Take a guess before the next slide. This is a classroom
+proposal, not an experiment the paper reports.
+
+@citation
+
+Huang et al. (2023), Discussion. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/)
+
+=== layout: two-panels
+
+# Which Measurement Would Tell Us?
+
+@left
+
+*Count the cells that can produce insulin*
+
+At an early and a prolonged-culture time point, measure how many cells carry an
+insulin-producing-cell marker.
+
+@right
+
+*Then test insulin release from comparable cell numbers*
+
+Expose matched cultures to low and high glucose. Compare insulin release per insulin-producing
+cell, rather than only the total released from each culture.
+
+@citation
+
+Classroom proposal based on Huang et al. (2023), Discussion.
+
+@speaker-notes
+
+This is deliberately a proposed follow-up, not a description of the paper's experiments.
+Students need enough of the comparison to decide what each result would mean. The marker choice
+would require reading the paper and the relevant methods before a real study could begin.
+
+=== layout: two-panels
+
+# Two Results, Two Different Next Steps
+
+@left
+
+*Fewer insulin-producing cells, similar release per cell*
+
+The waning response could come from losing those cells during prolonged culture.
+
+@right
+
+*Similar cell numbers, lower release per cell*
+
+The waning response could come from weaker glucose-responsive function in the cells that remain.
+
+Which outcome would make you investigate the cells' response to glucose more closely?
+
+@speaker-notes
+
+Ask students which result each measurement supports. A real study could find a combination of
+both patterns. The point is to choose measurements that distinguish explanations before claiming
+one explanation is correct.
 
 === layout: section
 
-# Plan the Follow-Up
-
-=== layout: question-ask
-
-# How could you compare the shoots' dry mass?
-
-=== layout: one-panel
-
-# Measure Length and Dry Mass
-
-@body
-
-*Shoot Length and Dry Mass Under Light or Darkness*
-
-1. Randomly assign new bean seedlings to light or darkness.
-2. Keep water, temperature, and other growing conditions comparable.
-3. After seven days, measure each shoot's length and dry mass.
-4. Compare both measures between the light and dark groups.
-
-@speaker-notes
-
-Use the light group as the reference. Drying the shoots takes water out of the mass comparison.
-Ask how students would dry and weigh the shoots and how long it would take.
+# Does This Student's Experiment Answer Their Question?
 
 === layout: two-panels
 
-# What would each result tell you?
+# The Student's W4 Cartoon
 
 @left
 
-*Longer and heavier*
-
-- Dark-grown shoots are longer and have higher dry mass.
-- That pattern supports an increase in both traits.
+![Student cartoon showing a coronavirus genome comparison, with drawings of people and animals and a box reporting sequence similarities.](assets/source_originals/original_9982d7a733b53167.jpg)
 
 @right
 
-*Longer with similar or lower mass*
+*Testing box.* The researchers compared the sequence of the virus from a patient with sequences from related coronaviruses.
 
-- Dark-grown shoots are longer and have similar or lower dry mass.
-- That pattern supports elongation without an increase in shoot dry mass.
+*Conclusion box.* The student reported a greater share of matching letters in the comparison with the bat coronavirus than in the comparison with human SARS-CoV.
+
+*What can you tell from those matches?*
+
+@citation
+
+BIOL 301 student example, W4 drawing.
 
 @speaker-notes
 
-If the measurements vary a lot, we may still be unsure whether average shoot mass differs.
-Ask what would give us better evidence about the mass on day seven.
-
-=== layout: subsection
-
-# Compare Three Plans
+Ask what the arrows among the drawings suggest and which parts of that story the comparison can support.
 
 === layout: one-panel
 
-# Which plan would answer the question?
+# The Same Comparison With More Patients
 
 @body
 
-The open question is whether longer shoots also have more dry mass.
+*W5 finding.* Parts of the patient's virus, including part of its spike protein, were more similar to those of a bat coronavirus in the study than to those of human SARS-CoV.
 
-1. Measure shoot length again with more seedlings.
-2. Measure shoot length and dry mass in both light conditions.
-3. Measure dry mass in dark-grown seedlings only.
+*W6 proposal.* The student wanted to know how the virus reached people. They proposed repeating the same sequence comparison with viruses from more patients.
 
-Explain what your chosen comparison would show.
+*Would repeating the same comparison tell us how the virus reached people?*
+
+@citation
+
+BIOL 301 student example, W5 analysis and W6 proposal.
+
+=== layout: one-panel
+
+# What the Comparison Could Show
+
+@body
+
+Comparing more patients' virus sequences could show how often the same pattern of similarity appears.
+
+The comparison still measures how closely the sequences match. The route the virus took to reach people remains an open question.
+
+=== layout: section
+
+# Propose an Experiment for Your Paper
+
+=== layout: one-panel
+
+# Bring One Result From W5
+
+@body
+
+1. Show your partner one result from W5. Use your W4 drawing to explain how the authors got it.
+2. Write the paper's overall hypothesis. What question does your result leave open about that hypothesis?
+3. Tell a partner what groups you would compare and what you would measure.
+4. In class, try two possible results. What would each tell you about your question?
 
 @speaker-notes
 
-Plan 2 measures the missing trait and retains a baseline. Plan 1 improves the precision of the original measurement. Plan 3 measures dry mass with no light-grown group for comparison. Ask pairs to diagnose each plan before sharing the answer.
-
-=== layout: subsection
-
-# Start With Your W4 Drawing
-
-=== layout: big-image
-
-@image
-
-![Original combined W4-W6 classroom example: experimental cartoon](assets/source_originals/original_9982d7a733b53167.jpg)
-
-@caption
-
-Look at the drawing. What question could you answer with one more comparison?
-
-@speaker-notes
-
-Ask students to point to the comparison already shown. What could they compare next, and
-what would they measure?
-
-=== layout: subsection
-
-# From Practice to Your Paper
+Ask the partner to repeat the unanswered question in their own words. Can the proposed
+groups and measurement answer it? If the question is too broad for one experiment,
+ask the student to narrow it before writing.
 
 === layout: one-panel
 
@@ -166,23 +243,13 @@ what would they measure?
 
 @body
 
-Use the same approved paper. Write about half a page.
+Use the same approved article. Write about *half a page*.
 
-1. Name a result and an unanswered question it raises.
-2. Give your proposed experiment a descriptive name.
-3. Describe the groups, measurement, and comparison.
-4. Explain how the experiment tests a prediction tied to the paper's hypothesis.
-5. Say what two plausible outcomes would tell you.
+- Say which question remains open.
+- Name and describe a realistic next experiment.
+- Explain how the experiment fits the paper's overall hypothesis.
 
-@speaker-notes
-
-The handout asks for a follow-up experiment. Increasing sample size or adding controls alone
-won't meet that requirement. Ask partners to find the measurement and explain how it answers
-the question.
-
-=== layout: section
-
-# Summary
+"I'd collect more samples." Fine, now you have more samples. What unanswered question can your experiment answer? The same goes for adding more controls.
 
 === layout: bookend
 
@@ -190,10 +257,9 @@ the question.
 
 @body
 
-- Start with evidence from the paper.
-- Ask a focused question the evidence leaves open.
-- Name a comparison and a measurement that can answer it.
-- Connect each predicted outcome back to the question.
+- Start with a result from your paper and ask what it leaves open.
+- Name the experiment and explain how the comparison answers your question.
+- Use possible results to check whether your experiment can answer the question.
 
 === layout: theend
 

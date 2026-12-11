@@ -1,0 +1,981 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301 Lab
+
+## W7: Write Your Own Research Paper
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Turn lab records and data into a research report.
+- Write a figure legend, a Results paragraph, and a Discussion paragraph.
+- Draft an abstract that matches the report.
+- Revise so a reader can trace each claim to evidence.
+
+=== layout: section
+
+# From Lab Records to a Draft
+
+=== layout: one-panel
+
+# What Goes in a Full Lab Report?
+
+@body
+
+| Section | What Goes Here? |
+| --- | --- |
+| Abstract | The whole experiment in one paragraph |
+| Introduction | What did you test? Why do we care? |
+| Methods | What did you actually do? |
+| Results | What did you find? Show us the data. |
+| Discussion | What do the results mean? How far can you take that conclusion? |
+
+For a Results-only assignment, use the sections requested in that lab's rubric.
+
+@citation
+
+BIOL 301 Lab Report Guide and full-report rubric.
+
+=== layout: big-image
+@replaceme
+hidden: true
+
+@image
+
+![Roosevelt University Department of Biological, Chemical, and Physical Sciences logo.](assets/source_originals/original_d0ed35f3a85d53ed.png)
+
+@caption
+
+Roosevelt University Department of Biological, Chemical, and Physical Sciences.
+
+@citation
+
+BIOL 301 Lab Report Guide.
+
+=== layout: subsection
+
+# Plan the Report
+
+=== layout: one-panel
+
+# Start With a Question and a Figure
+
+@body
+
+1. Write the question your experiment tested.
+2. Choose the figure or table that best answers it.
+3. Draft Methods and Results from your records.
+4. Draft the Introduction and Discussion.
+5. Revise the title. Write the abstract last.
+
+@speaker-notes
+
+Have students open their lab notebooks and pick a figure. Ask what question that figure answers.
+They'll write the abstract after they've drafted the report.
+
+=== layout: two-panels
+
+# Three Lines to Start Your Draft
+
+@left
+
+*Write three lines*
+
+1. What did you test?
+2. Which measurement answers the question?
+3. What can you tell from that measurement?
+
+@right
+
+*Your lab records*
+
+1. What question did this lab ask?
+2. Which reading, measurement, or observation answers it?
+3. What can that observation tell you, and what does it leave open?
+
+@citation
+
+Paradis and Zimmerman (2002), _The MIT Guide to Science and Engineering Communication_, ch. 4.
+
+@speaker-notes
+
+Give students time to write their three lines. If more than one measurement answers the question,
+give each one a line. Ask them to check each answer against their notebook.
+
+=== layout: subsection
+
+# Make the Methods Reproducible
+
+=== layout: one-panel
+
+# What Did You Actually Do?
+
+@body
+
+- What did you use? What counted as one sample?
+- Which groups did you compare? How many samples per group?
+- What did you measure, when, and in what units? How did you analyze it?
+
+If your balance broke and you borrowed the next group's, say so. The reader needs to know what happened in _your_ lab.
+
+@citation
+
+Adapted from the BIOL 301 Lab Report Guide, p. 2.
+
+@speaker-notes
+
+Write in the past tense. Use the manual as a source, and explain in your own words what you
+did and what you changed. A planned procedure is not a record of what happened in your lab.
+
+=== layout: two-panels
+
+# Rebuild the Methods From the Notebook
+
+@left
+
+*Protein concentration assay notes*
+
+- Prepare BSA standards and serial dilutions of the unknown.
+- Read absorbance at 595 nm.
+- Build a standard curve using readings in the linear range.
+- Use the curve and dilution factor to estimate the original concentration.
+
+@right
+
+*Draft:* "We measured protein."
+
+Measured how? Use the notebook to fill in the details. What would a classmate still need to know?
+
+Circle the lab words that need translating for the reader. For example, explain what a BSA
+standard, an absorbance reading, a dilution factor, or a linear range contributes to the estimate.
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay. Goldbort (2006), _Writing for Science_, ch. 2.
+
+@speaker-notes
+
+Give pairs time to write. Ask them to separate details they can recover from this entry from details that would require another record. A lab manual describes the planned procedure. A notebook records what happened.
+
+=== layout: one-panel
+
+# Methods: A Model Paragraph
+
+@body
+
+We prepared BSA standards and serial dilutions of an unknown protein sample. Absorbance was
+measured at 595 nm. We used the readings within the standard curve's linear range to estimate
+the protein concentration in each dilution, then corrected each estimate for its dilution factor.
+
+*Still to check in the notebook:* Which dilutions were retained, and what rule excluded the others?
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay. In your paper, use the details recorded in your lab notebook.
+
+@speaker-notes
+
+Ask what a classmate still needs to know to repeat the experiment. Which standards did the
+class use, how were dilutions prepared, and which absorbance range was usable? Where is that
+in the lab notebook?
+
+=== layout: one-panel
+
+# How Did You Get That Number?
+
+@body
+
+| A Reader Sees This in Results | Find This in Methods |
+| --- | --- |
+| An absorbance at 595 nm | How the sample was prepared and read |
+| A diluted protein concentration | How the standard curve was used |
+| An original protein concentration | How the dilution correction was calculated |
+
+If a sample was missing or excluded, account for it and explain the rule used.
+
+@citation
+
+Peat et al. (2002), _Scientific Writing: Easy When You Know How_, ch. 3.
+
+@speaker-notes
+
+Have a partner point to a reported number and find the sentence explaining how it was obtained. For the class's own report, use the actual records and current rubric to decide what belongs in the description.
+
+=== layout: section
+
+# Present the Evidence in Results
+
+=== layout: subsection
+
+# Write a Figure Legend
+
+=== layout: big-image
+
+@image
+
+![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/source_lab/jon_bsa_standard_curve.png)
+
+@caption
+
+Draft the legend for Figure 1. Name both variables, give their units, and explain what the
+points and fitted line represent.
+
+@citation
+
+Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report. Zeiger (2000), ch. 8.
+
+@speaker-notes
+
+Let each pair write before advancing. Have one pair read their legend aloud. Ask another pair
+which readings were used to create the line.
+
+=== layout: big-image
+
+@image
+
+![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/source_lab/jon_bsa_standard_curve.png)
+
+@caption
+
+*Figure 1. BSA concentration versus absorbance at 595 nm.* Points show BSA standards. The
+line is the fitted relationship used to estimate protein concentration from absorbance.
+
+@citation
+
+Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report.
+
+=== layout: two-panels
+
+# Figures and Tables in Your Lab Paper
+
+@left
+
+*Figures*
+
+- Number each figure.
+- Put its title and legend BELOW the figure.
+- Label axes, units, and symbols.
+- Explain what the marks represent.
+
+@right
+
+*Tables*
+
+- Number each table.
+- Put a one-sentence title ABOVE the table.
+- Label rows and columns.
+- Give units in the headings.
+
+@speaker-notes
+
+As a scientist, I take figures and tables very seriously.
+Number figures and tables separately, in the order you cite them. Use the legend to explain the
+marks and the Results to describe the pattern. Ask what a table would add if it repeated the data
+in the figure.
+
+=== layout: big-image
+
+@image
+
+![An xkcd comic in which someone presents a graph labeled "Our Relationship." The graph slopes down, but neither axis has a label.](assets/source_originals/original_a277b70f50d25405.png)
+
+@caption
+
+What exactly is going down?
+
+@citation
+
+Randall Munroe, xkcd, "Convincing." https://xkcd.com/833/ (BIOL 301 Lab Report Guide, Fig. 2).
+
+@speaker-notes
+
+Let them read the last panel. Ask for two possible labels for the vertical axis. Would those two graphs tell the same story? Now have students look at the axes on their own figures.
+
+=== layout: subsection
+
+# Write the Results
+
+=== layout: big-image
+
+@image
+
+![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/source_originals/original_d8a25d326d1e24c2.png)
+
+@caption
+
+Which variable is estimated from the curve? Write one Results sentence that identifies the
+measured absorbance, the estimated concentration, and the figure.
+
+@citation
+
+BIOL 301 Lab 3 sample Results, standard curve.
+
+@speaker-notes
+
+The Results section CANNOT be just a collection of figures and tables. You MUST describe the
+data. Let students draft the sentence. If someone writes "significant," ask which statistical
+test they used.
+
+=== layout: one-panel
+
+# Put the Finding First
+
+@body
+
+*Model Results paragraph*
+
+The 32-fold dilution had an absorbance of 0.310 at 595 nm. The standard curve estimated a
+diluted protein concentration of 499 &mu;g/mL, corresponding to 16.0 mg/mL in the original
+sample (Figure 1; Table 2).
+
+You can state the obvious. Your reader still needs to know which measurement led to the final
+estimate and what units belong with it.
+
+@citation
+
+BIOL 301 Lab 3 sample Results. BIOL 301, How to Write the Results Section, p. 1. Zeiger (2000),
+chs. 3 and 6.
+
+@speaker-notes
+
+Ask what we learn from the actual numbers that we miss in "Figure 1 shows the standard curve."
+The example gives the reading, estimate, and final concentration. Use the calculation and
+summary your lab requires.
+
+=== layout: section
+
+# Explain Why the Experiment Matters
+
+=== layout: subsection
+
+# Write the Introduction
+
+=== layout: two-panels
+
+# Build an Introduction From Your Lab
+
+@left
+
+*Background has a job*
+
+The Bradford assay uses a known protein standard to estimate an unknown protein concentration.
+The reader needs that before your Results make sense.
+
+@right
+
+- What organism or system did you study?
+- What does the target molecule, structure, or process do?
+- What question led to this experiment?
+
+Then end with the purpose of *your* experiment.
+
+@citation
+
+BIOL 301 Lab Report Guide, p. 2. Zeiger (2000), ch. 4.
+
+@speaker-notes
+
+For the GAPDH report, the guide asks for background on the plant and GAPDH before the purpose
+of the lab sequence. Other labs need the background that lets a reader understand the question.
+
+=== layout: one-panel
+
+# What Do I Need to Know?
+
+@body
+
+Tell me what I need to know before reading about the experiment. Keep it SHORT.
+
+*Background.* The GAPDH report needs background on the plant and the GAPDH gene.
+
+*Purpose.* The report needs the purpose of the lab sequence.
+
+*Your turn.* Write the bridge from background to the question your experiment addressed.
+
+@citation
+
+BIOL 301 GAPDH final lab report guide. Zeiger (2000), ch. 4.
+
+@speaker-notes
+
+Zeiger narrows the Introduction from established knowledge to the question. Ask where the
+writer moves from the background source to the experiment. A source supports the finding or
+idea beside it. Do not use a citation as decoration.
+
+=== layout: subsection
+
+# Write the Discussion
+
+=== layout: one-panel
+
+# Write the Discussion
+
+@body
+
+*Answer the question.* State the result that addresses your question and point to its figure or table.
+
+*Interpret carefully.* Say what that result means within the limits of your experiment.
+
+*Troubleshoot honestly.* If a step failed, say what you observed and give a logical explanation
+to investigate.
+
+@citation
+
+BIOL 301 GAPDH final lab report guide. Zeiger (2000), ch. 7.
+
+@speaker-notes
+
+Read the three moves in sequence. Ask students which observation supports their answer and
+which claim needs a source. The archived full-report rubric asks for one outside citation in
+Discussion.
+
+=== layout: one-panel
+
+# What Question Is Still Open?
+
+@body
+
+| What We Did | What Remains Open |
+| --- | --- |
+| Observed one assay or measurement | Whether it would repeat in a new trial |
+| Reached one stage of a multi-step protocol | Why a later stage succeeded or failed |
+| Used the conditions in one BIOL 301 lab | How the result applies beyond those conditions |
+
+Pick one question. What would you have to measure to answer it?
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 7.
+
+@speaker-notes
+
+The lab guide puts it plainly: "Do not use the word prove in your conclusions." Ask what
+students actually measured or observed, and what an additional experiment would need to test.
+
+=== layout: subsection
+
+# Cite Sources as You Draft
+
+=== layout: one-panel
+
+# Cite Sources as You Draft
+
+@body
+
+- Cite a source where you use its finding, method, or idea.
+- Cite the published paper you actually read.
+- Write the explanation in your own words.
+- Match each in-text citation to a reference entry.
+- Follow the lab's required citation style.
+
+=== layout: two-panels
+
+# Keep the Citation Beside the Finding
+
+@left
+
+*In your notes*
+
+Bradford (1976), p. 249
+
+- Free dye peaks at 465 nm.
+- Protein-bound dye peaks at 595 nm.
+
+Read the draft. Which sentence reports what *we* did?
+
+@right
+
+*In your draft*
+
+Protein binding shifts the dye's peak from 465 to 595 nm (Bradford, 1976).
+
+We used BSA standards to estimate the protein concentration in our unknown.
+
+@citation
+
+Bradford (1976), _Analytical Biochemistry_ 72, 248-254.
+https://doi.org/10.1016/0003-2697(76)90527-3
+
+@speaker-notes
+
+Ask students to mark which words come from the paper and which record their own work. Keep the
+source beside the claim it supports, then verify the page or section before citing it.
+
+=== layout: section
+
+# Choose Evidence From Your BIOL 301 Lab
+
+=== layout: big-image
+
+@image
+
+![Four test tubes containing orange, blue, orange-red, and yellow-orange liquids.](assets/source_lab/jabali-000.jpg)
+
+@caption
+
+*Benedict's test.* Left to right are the positive control, negative control, unknown 3, and unknown 4. Write a Results sentence comparing the unknowns with the controls.
+
+@citation
+
+Jenna Jabali, BIOL 301 Lab 2 report, Fig. 1.
+
+@speaker-notes
+
+Give pairs time to compare the colors and cite what in the photo supports their answer.
+The report says this photograph was taken after the initial observations. When pointing to
+evidence for the result, ask students what the photo can show and what they should check
+against the recorded observations.
+
+=== layout: gallery
+@replaceme
+hidden: true
+
+# Additional Lab 2 Photographs
+
+@gallery
+
+![Lugol's iodine test.](assets/source_lab/jabali-001.jpg)
+
+![Biuret test.](assets/source_lab/jabali-002.jpg)
+
+![Sudan IV test.](assets/source_lab/jabali-003.jpg)
+
+@citation
+
+Jenna Jabali, BIOL 301 Lab 2 report, Figs. 2-4.
+
+=== layout: two-panels
+@replaceme
+hidden: true
+
+# The Same Data in a Graph and Table
+
+@left
+
+![Average monthly high and low temperatures shown as a graph.](assets/source_originals/original_535a6b573f957c44.png)
+
+@right
+
+![Average monthly high and low temperatures listed by month with units in the heading.](assets/source_originals/original_a7735e086b8e75dc.png)
+
+@citation
+
+Average monthly high and low temperatures at Chicago Midway Airport. BIOL 301 Lab Report Guide, Fig. 1 and Table 2.
+
+@speaker-notes
+
+Ask students to find the month with the highest average daily high, then find the exact
+January high. Give them time to try both displays. Ask which display helped for each task
+and which labels they used to find the answer.
+
+=== layout: two-panels
+
+# Which Plot Shows Rate Directly?
+
+@left
+
+![Initial reaction rate versus ONPG concentration.](assets/source_lab/jennifer_rate_vs_concentration.png)
+
+@right
+
+![Inverse reaction rate versus inverse ONPG concentration.](assets/source_lab/jennifer_inverse_rate_plot.png)
+
+@citation
+
+Jennifer Fill, BIOL 301 Lab 4 Results.
+
+@speaker-notes
+
+Give students time to read the axes. Have them point to the graph they would use to
+describe how the measured rate changed as ONPG concentration increased. Ask what units
+would go in their sentence and what the inverse axes show.
+
+=== layout: big-image
+
+@image
+
+![Standard curve of absorbance against micromoles of ONP.](assets/source_lab/jennifer_op_standard_curve.png)
+
+@caption
+
+Where would you cite the standard curve when explaining how you obtained the rates?
+
+@citation
+
+Jennifer Fill, BIOL 301 Lab 4 Results.
+
+@speaker-notes
+
+Give students time to look at the axis labels and compare them with the previous slides.
+In Methods, describe how absorbance was converted to an amount of product and then to a
+rate. In Results, show the curve if readers need it to check the calculation, and cite the
+rate plot when reporting how rates varied with substrate concentration.
+
+=== layout: subsection
+
+# From a Standard Curve to a Results Paragraph
+
+=== layout: big-image
+
+@image
+
+![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/source_originals/original_d8a25d326d1e24c2.png)
+
+@caption
+
+The diluted sample had an absorbance of 0.310. Use the fitted line to estimate its protein concentration. What units belong with your estimate?
+
+@citation
+
+BIOL 301 Lab 3 sample Results, standard curve.
+
+@speaker-notes
+
+Leave the curve up while students estimate the concentration. Ask whether 0.310 falls within
+the range covered by the calibration points. Move to the table to check their estimates.
+
+=== layout: big-image
+
+@image
+
+![Table listing dilution factors, absorbances, diluted concentrations, and estimated original concentrations.](assets/source_originals/original_be2eca0979441a2c.png)
+
+@caption
+
+In the 32-fold row, which column matches the estimate from the curve?
+
+@citation
+
+BIOL 301 Lab 3 sample Results, Table 2.
+
+@speaker-notes
+
+Ask students to identify the two concentration columns before showing the calculation.
+The 32-fold dilution illustrates one estimate. Use the lab's current directions to choose
+which readings to summarize for the final result.
+
+The highlighted 8-fold reading (1.142) is above the sample report's stated usable range,
+which ends at 0.950. Use the 32-fold example (0.310) to model a reading within that range;
+the highlighted selection is not the example to follow.
+
+=== layout: gallery
+@replaceme
+hidden: true
+
+# Additional Lab 3 Tables and Curves
+
+@gallery
+
+![Absorbances of BSA standards.](assets/source_originals/original_c65529cdf75790d6.png)
+
+![Alternative sample report table of BSA standards.](assets/source_originals/original_b919aef7e9fa37d0.png)
+
+![Alternative sample report standard curve.](assets/source_originals/original_86bc564556cb81ab.png)
+
+![Alternative sample report calculation table.](assets/source_originals/original_f9f2184b8e47c259.png)
+
+@citation
+
+BIOL 301 Lab 3 sample Results and alternate sample Results.
+
+=== layout: gallery
+@replaceme
+hidden: true
+
+# Additional Lab 3 Calculations
+
+@gallery
+
+![Equation relating absorbance to concentration from the sample Results.](assets/source_originals/original_5c351d23abe70716.png)
+
+![Equation relating absorbance to concentration from the alternate sample Results.](assets/source_originals/original_9cbdff4df90c8c3b.png)
+
+![Student report BSA concentration standard curve.](assets/source_lab/jon_bsa_standard_curve.png)
+
+@citation
+
+BIOL 301 Lab 3 sample Results and alternate sample Results. Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report.
+
+=== layout: one-panel
+
+# From Absorbance to Concentration
+
+@body
+
+*Lab question.* What is the protein concentration of the original sample?
+
+| Stage | Value for the Worked Dilution |
+| --- | --- |
+| Reading from the instrument | Absorbance of 0.310 at 595 nm |
+| Estimate from the standard curve | 499 &mu;g/mL in the diluted sample |
+| Estimate after a 32-fold dilution correction | 16.0 mg/mL in the original sample |
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
+
+@speaker-notes
+
+The standard curve relates absorbance to known protein concentrations. The worked line is the sample report's 32-fold dilution, rounded for display. Using the unrounded table entry of 499.3 micrograms per milliliter gives 499.3 times 32 divided by 1000, or 15.98 milligrams per milliliter. This is a single-dilution estimate. Use the current lab's directions to select and summarize eligible dilutions.
+
+=== layout: stacked-panels
+
+# Report the Original Concentration
+
+@top
+
+*Model Results paragraph*
+
+The 32-fold dilution had an absorbance of 0.310 at 595 nm (Table 2). The standard curve gave an estimated 499 &mu;g/mL for the diluted sample, corresponding to 16.0 mg/mL in the original sample.
+
+@bottom
+
+In a full report, identify the readings used and explain the selection rule. Report the final concentration using those readings.
+
+@citation
+
+Adapted from the BIOL 301 Lab 3 sample Results.
+
+=== layout: two-panels
+
+# Which Sentence Goes in Results?
+
+@left
+
+*Sentence A*
+
+The 32-fold dilution gave an estimated original concentration of 16.0 mg/mL.
+
+@right
+
+*Sentence B*
+
+Repeating the dilutions could help test whether variation in pipetting accounts for differences among the estimates.
+
+@speaker-notes
+
+Let students place each sentence. A belongs in Results because it reports a calculated concentration. B belongs in Discussion because it proposes an explanation and a way to test it. Ask students what evidence would establish that pipetting actually caused variation in this lab.
+
+=== layout: section
+
+# Complete and Review the Report
+
+=== layout: one-panel
+
+# Did Your GAPDH Experiment Work?
+
+@body
+
+- Introduce the plant, the GAPDH gene, and the goal of the lab sequence.
+- For each major stage, pair what you did with the result you obtained.
+- Use labeled evidence, such as a gel with lane labels and a size marker.
+- Where did the experiment work? If a step failed, what did you see that tells you where it went wrong?
+
+*Acknowledgments.* Thank the people who helped. Your lab partner, TA, and your Mom, if necessary.
+
+@citation
+
+Adapted from the BIOL 301 GAPDH final lab report guide.
+
+@speaker-notes
+
+Ask which early result students needed to interpret a later one. If a step failed and
+that affects the conclusion, include it. Use the section headings from the current assignment.
+Before drafting the abstract, ask for one sentence saying how far the experiment got and
+which result shows it.
+
+=== layout: subsection
+
+# Write the Abstract and Title
+
+=== layout: two-panels
+
+# What Is Missing From This Abstract?
+
+@left
+
+![Four jobs of the abstract: give the question, what the researchers did, what they found, and why it matters.](assets/w07_mensh_fig1_abstract.png)
+
+@right
+
+"We used a BSA standard curve to estimate protein concentration in an unknown sample."
+
+What did the calculation produce? Finish the abstract using the recorded result from your lab.
+
+@citation
+
+Mensh and Kording (2017), Fig. 1, cropped. CC BY 4.0. doi:10.1371/journal.pcbi.1005619
+
+@speaker-notes
+
+The student draft gives a purpose and a method. Ask pairs to supply the result and say what it
+means. The BIOL 301 guide asks for a single paragraph without citations, tables, or figures.
+Use the current rubric for the word limit.
+
+=== layout: one-panel
+
+# Read a Sample Abstract on Its Own
+
+@body
+
+What is the protein concentration of an unknown sample? We prepared BSA standards and serial
+dilutions of an unknown protein sample, then measured absorbance at 595 nm. Readings within the
+linear range of the standard curve were used to estimate the diluted concentrations and correct
+for dilution. The sample report calculated an average original protein concentration of
+15.06 &plusmn; 4.87 mg/mL. The estimate depends on the eligible dilutions and the standard curve.
+
+For BIOL 301, write one paragraph. Leave out citations and figures unless the current rubric says
+otherwise.
+
+@citation
+
+BIOL 301 Lab 3 sample Results. BIOL 301 Lab Report Guide, p. 1 and checklist. Lebrun (2007),
+ch. 11.
+
+=== layout: one-panel
+
+# What Does Your Title Promise?
+
+@body
+
+*Draft title.* Protein Experiment
+
+What did the experiment estimate, and how? Give the reader a title that says what the report covers.
+
+@speaker-notes
+
+Wait for students to suggest edits. Ask what the title leaves out. Show the following slide after
+they have a title.
+
+=== layout: one-panel
+
+# A Title the Data Can Support
+
+@body
+
+*Estimating Unknown Protein Concentration With a BSA Standard Curve*
+
+Specific? Yes. Does it overclaim what one set of readings established? No.
+
+Read your title to a partner. What would they expect to see in your Results?
+
+@citation
+
+Lebrun (2007), _Scientific Writing: A Reader and Writer's Guide_, ch. 10.
+
+=== layout: subsection
+
+# Read Each Other's Drafts
+
+=== layout: one-panel
+
+# Can Your Partner Read Your Figure?
+
+@body
+
+1. Choose one figure from your lab.
+2. Write the legend and one Results sentence.
+3. Hand your partner the figure and legend. Let them read it before you explain it.
+4. Ask what each mark means, which groups they compared, and what they found. Does that match your Results sentence?
+5. Write one Discussion sentence that answers your research question.
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 8.
+
+@speaker-notes
+
+Give students time to read each other's figure without hearing the explanation first. Ask partners to mark any unsupported claim and suggest what evidence would support it.
+
+=== layout: one-panel
+
+# Review a Classmate's Results
+
+@body
+
+1. Find the final result in the text. Write it down, units and all.
+2. Follow the figure or table reference. Can you find the evidence?
+3. Check that the figure and its legend can be read together.
+4. If you had to guess at a number or a label, tell the author exactly where.
+
+@citation
+
+Adapted from the BIOL 301 Results-only peer-review rubric.
+
+@speaker-notes
+
+For Lab 3, can the reviewer locate the original sample concentration rather than a diluted concentration or an absorbance? For another lab, substitute its requested outcome. If a table is split across pages, check that the entries and headings can still be read together.
+
+=== layout: subsection
+
+# Revise the Argument and the Sentences
+
+=== layout: one-panel
+
+# Give Each Paragraph a One-Line Summary
+
+@body
+
+1. Give each paragraph a one-sentence label in the margin.
+2. Read the labels in order. Do they lead from the question to the answer?
+3. Move evidence beside the claim it supports. Split paragraphs doing two jobs.
+4. Then edit the sentences and check names, units, and figure numbers.
+
+@citation
+
+Paradis and Zimmerman (2002), _The MIT Guide to Science and Engineering Communication_, ch. 5.
+
+@speaker-notes
+
+Model this with two paragraphs from a lab draft. Ask a partner to write their own labels, then compare them with what the author meant each paragraph to do.
+
+=== layout: two-panels
+
+# Connect One Sentence to the Next
+
+@left
+
+*Draft*
+
+"The unknown protein concentration was 15.06 mg/mL. This varied among dilutions."
+
+Which calculation produced that concentration? How much variation? Which dilutions were eligible?
+
+@right
+
+*Revision*
+
+"Eligible dilutions gave an average original protein concentration of 15.06 &plusmn; 4.87 mg/mL
+(Table 2)."
+
+Name the calculated quantity and point to the evidence that supports it.
+
+@citation
+
+Lebrun (2007), chs. 1 and 7. Zeiger (2000), ch. 2.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Before You Submit
+
+@body
+
+- Did you answer the question you asked?
+- Cite each numbered figure and table in the Results.
+- Can you point to the data behind each conclusion?
+- Do the numbers in your abstract match the ones in Results?
+- Check your references and the lab's formatting rules. Give the report one last proofread.
+
+=== layout: theend
+
+# THE END

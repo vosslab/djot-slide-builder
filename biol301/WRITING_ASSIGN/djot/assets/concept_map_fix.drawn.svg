@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
-  <title>Correcting a concept map proposition</title>
-  <desc>A red incorrect sentence in one bubble is replaced by two blue concept bubbles connected by a directed, labeled arrow.</desc>
-  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#24578F"/></marker></defs>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle">
-    <text x="600" y="60" font-size="36" font-weight="700" fill="#A22D28">A sentence inside one circle hides the relationship</text>
-    <ellipse cx="600" cy="175" rx="430" ry="70" fill="#FBE9E7" stroke="#A22D28" stroke-width="5"/>
-    <text x="600" y="188" font-size="32" font-weight="700" fill="#5A211E">Darkness increased shoot length</text>
-    <text x="600" y="324" font-size="36" font-weight="700" fill="#24578F">Separate the concepts and label the arrow</text>
-    <ellipse cx="270" cy="500" rx="160" ry="75" fill="#E6F1FA" stroke="#24578F" stroke-width="5"/>
-    <ellipse cx="930" cy="500" rx="180" ry="75" fill="#E6F1FA" stroke="#24578F" stroke-width="5"/>
-    <path d="M435 500 L740 500" stroke="#24578F" stroke-width="7" marker-end="url(#arrow)"/>
-    <text x="590" y="458" font-size="30" font-weight="700" fill="#12263F">increased</text>
-    <text x="270" y="513" font-size="38" font-weight="700" fill="#12263F">darkness</text>
-    <text x="930" y="513" font-size="38" font-weight="700" fill="#12263F">shoot length</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500">
+  <title>Two ways to map pituitary hormone release</title>
+  <desc>The first map puts the entire statement in one oval. The second map connects the pituitary to ADH with an arrow labeled releases.</desc>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="45" font-weight="700" text-anchor="middle">
+    <ellipse cx="320" cy="115" rx="235" ry="94" fill="#FBE9E7" stroke="#A22D28" stroke-width="6"/>
+    <g fill="#5A211E">
+      <text x="320" y="105">Pituitary</text>
+      <text x="320" y="161">releases ADH</text>
+    </g>
+    <ellipse cx="133" cy="365" rx="124" ry="62" fill="#E6F1FA" stroke="#24578F" stroke-width="6"/>
+    <ellipse cx="540" cy="365" rx="91" ry="62" fill="#E6F1FA" stroke="#24578F" stroke-width="6"/>
+    <path d="M260 365 H430" fill="none" stroke="#24578F" stroke-width="7"/>
+    <path d="M426 352 L448 365 L426 378 Z" fill="#24578F"/>
+    <g fill="#12263F">
+      <text x="133" y="381">Pituitary</text>
+      <text x="540" y="381">ADH</text>
+      <text x="353" y="332" font-size="39">releases</text>
+    </g>
   </g>
 </svg>

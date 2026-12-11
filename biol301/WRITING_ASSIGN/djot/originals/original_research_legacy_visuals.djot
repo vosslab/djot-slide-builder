@@ -1,110 +1,62 @@
-{% Local classroom copies of visuals extracted from the listed legacy BIOL 301 research-paper decks. %}
+{% Optional instructor pages. The master includes this file as hidden. %}
 
-=== layout: section
+=== layout: image-comparison
+@replaceme
 
-# Original Research-Paper Examples
+# Finding a Paper in PubMed
 
-=== layout: gallery
+@top-left
 
-# Reading an Author List
+![PubMed home page.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_ca8c46ba101b08fc.png)
 
-@gallery
+@top-right
 
-![Author list from a research-paper title page, showing author order and affiliations.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_cc7cdfc8b59a713c.png)
+![PubMed search box.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_cd27169458360b16.jpg)
 
-![Author list from a research-paper title page with institutional affiliations.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_24805204f67c5c82.png)
+@bottom-left
 
-![Author list from a research-paper title page with contribution notation.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_f3f529879cd19452.png)
+Open PubMed.
 
-![Author list from a research-paper title page with author affiliations.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_e2981b5a68659759.png)
+@bottom-right
 
-![Author list from a research-paper title page with multiple authors and affiliations.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_6adaf9e0e2e4080f.png)
+Enter the topic in the search box.
 
 @citation
 
-Original BIOL 301 article examples. See the development notes.
+National Library of Medicine. https://pubmed.ncbi.nlm.nih.gov/
 
 @speaker-notes
 
-Ask students to point to the first and last authors. Can they find where the authors work,
-who to contact, or a note about equal contributions? Compare the examples for differences.
+Use the live site for the W2 demonstration.
 
 === layout: big-image
+@replaceme
 
 @image
 
-![Legacy BIOL 301 lab-report checklist covering figure captions, axis labels, abstract expectations, results, and discussion.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_d15bccefa7a72013.png)
+![Stacked chart showing monthly average low and high temperatures at Chicago Midway Airport.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_405ab8a3369ced0c.png)
 
 @caption
 
-Find one item for the Abstract, Results, Discussion, and figure captions.
-
-@citation
-
-Original BIOL 301 lab-report checklist.
-
-=== layout: gallery
-
-# Earlier PubMed and PubMed Central Screenshots
-
-@gallery
-
-![Legacy PubMed Central web-page screenshot.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_d2ad959338e07db4.png)
-
-![Legacy PubMed Central search-page screenshot.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_ec0544507fb443b7.jpg)
-
-![Legacy PubMed web-page screenshot.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_ca8c46ba101b08fc.png)
-
-![Legacy PubMed search-page screenshot.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_cd27169458360b16.jpg)
-
-@citation
-
-Archived PubMed and PMC screenshots from the BIOL 301 source slides.
+Which boundary shows the average high temperature?
 
 @speaker-notes
 
-For the search activity, open the current PubMed and PubMed Central sites listed in W2.
+The top boundary indicates the high. The orange band's height indicates the gap between the
+high and low, which the legend makes easy to mistake for the high by itself.
 
-=== layout: subsection
+=== layout: big-image
+@replaceme
 
-# Legacy Figure and Citation-Metric Examples
+@image
 
-=== layout: gallery
+![Table of papers and citation counts, ordered by how often the papers were cited.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_16d1107d3d2bf979.png)
 
-# What do the axes and colors show?
+@caption
 
-@gallery
-
-![Legacy BIOL 301 temperature figure with axes, units, monthly labels, and low and high legend.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_405ab8a3369ced0c.png)
-
-![Legacy BIOL 301 temperature figure with axes, units, monthly labels, and low and high legend.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_5d847c4539b89f5e.png)
-
-![Legacy BIOL 301 temperature figure with axes, units, monthly labels, and low and high legend.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_ebbe119756d24f78.png)
-
-@citation
-
-Original BIOL 301 teaching chart in three presentations.
+How many papers have each been cited at least that many times?
 
 @speaker-notes
 
-Ask students to name the variables and units, then explain what each color shows. What
-comparison can they make from the figure?
-
-=== layout: gallery
-
-# How do you find the h-index?
-
-@gallery
-
-![Legacy BIOL 301 h-index table listing papers and citation counts, with the h-index threshold marked.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_16d1107d3d2bf979.png)
-
-![Legacy BIOL 301 h-index table listing papers and citation counts, with the h-index threshold marked.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_1d5f458136b59a9f.png)
-
-@citation
-
-Citation-metric examples from the original BIOL 301 slides.
-
-@speaker-notes
-
-Have students find the citation count at the marked row. For W2, open the paper and find its
-question, methods, and results.
+The h-index is 11. Paper 11 has 12 citations and paper 12 has 9. Ask how the count would have to
+change for the h-index to reach 12.

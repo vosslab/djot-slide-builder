@@ -468,6 +468,9 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 - I teach fast-paced, flip-book-style lectures, spending about 20 to 30 seconds per slide.
   I tend to use lots of slides at that pace.
+- I want a visual, table, interactive question, or something students can do at least every
+  four content slides. Skip headings when counting. Two text slides, a heading, and two more
+  text slides count as four. [Pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#choose-a-visual-that-does-work)
 - See [HUMAN_SLIDE_GUIDANCE.md](HUMAN_SLIDE_GUIDANCE.md) for slide-writing advice,
   conversion review, and teaching voice.
 

@@ -13,6 +13,7 @@ import slide_lib.native_model
 SECTION_HEADINGS = {"section", "subsection", "subsubsection"}
 STRUCTURAL_LAYOUTS = SECTION_HEADINGS | {"title-slide", "theend", "blank"}
 DEDICATED_IMAGE_LAYOUTS = {"big-image", "gallery", "image-comparison", "movie-panel"}
+QUESTION_LAYOUTS = {"multiple-choice", "prompt", "question-ask", "talking-points"}
 
 GROUP_LABELS = {
 	"all_visible": "All visible slides",
@@ -33,9 +34,11 @@ def slide_counts(slide: slide_lib.native_model.Slide) -> collections.Counter[str
 	table = any(isinstance(block, slide_lib.native_model.Table) for block in blocks)
 	equation = any(isinstance(block, slide_lib.native_model.DisplayMath) for block in blocks)
 	visual = bool(images or table or equation)
+	headings_only = all(isinstance(block, slide_lib.native_model.Heading) for block in blocks)
 	counts = collections.Counter(slides=1, image_placements=images, image_slides=int(images > 0),
 		table_slides=int(table), display_math_slides=int(equation), visual_slides=int(visual),
-		no_visual_slides=int(not visual), text_only_slides=int(bool(blocks) and not visual))
+		no_visual_slides=int(not visual), text_only_slides=int(bool(blocks) and not visual),
+		headings_only=int(headings_only))
 	return counts
 
 
@@ -59,9 +62,22 @@ def deck_statistics(path: pathlib.Path) -> dict:
 	# ASVS 5.3.2: the Djot loader resolves and bounds chapter includes. Asset bytes are unnecessary.
 	deck = slide_lib.djot_parser.parse_deck(path.expanduser(), expand_course_links=False)
 	layouts: dict[str, collections.Counter[str]] = {}
-	for slide in deck.slides:
-		if not slide.hidden:
-			layouts.setdefault(slide.layout_class, collections.Counter()).update(slide_counts(slide))
+	visible_slides = [slide for slide in deck.slides if not slide.hidden]
+	text_runs: list[list[int]] = []
+	run: list[int] = []
+	for page, slide in enumerate(visible_slides, start=1):
+		counts = slide_counts(slide)
+		layouts.setdefault(slide.layout_class, collections.Counter()).update(counts)
+		if slide.layout_class in STRUCTURAL_LAYOUTS:
+			continue
+		if counts["visual_slides"] or slide.layout_class in QUESTION_LAYOUTS:
+			if len(run) >= 4:
+				text_runs.append(run)
+			run = []
+		elif not counts["headings_only"]:
+			run.append(page)
+	if len(run) >= 4:
+		text_runs.append(run)
 
 	all_layouts = set(layouts)
 	content = all_layouts - STRUCTURAL_LAYOUTS
@@ -83,6 +99,7 @@ def deck_statistics(path: pathlib.Path) -> dict:
 	report = {
 		"authored_slides": len(deck.slides), "hidden_slides": len(deck.slides) - visible,
 		"image_placements": sum(counts["image_placements"] for counts in layouts.values()),
+		"text_runs_for_review": text_runs,
 		"groups": groups, "layouts": {name: coverage(layouts[name]) for name in sorted(layouts)},
 	}
 	return report
@@ -109,5 +126,12 @@ def format_report(report: dict) -> str:
 				row["display_math_slides"], formatted["visual"], row["no_visual_slides"], formatted["text_only"]))
 	lines.extend(("", "Visual = authored image, native table, or display equation. A slide counts once.",
 		"Content excludes section headings, covers, closers, and blank slides."))
+	lines.extend(("", "Text stretches to review (4+ content slides, classroom PDF page numbers):"))
+	for pages in report["text_runs_for_review"]:
+		lines.append("  " + ", ".join(str(page) for page in pages))
+	if report["text_runs_for_review"]:
+		lines.append("  Check these pages for student activities taught in ordinary text layouts.")
+	else:
+		lines.append("  None.")
 	result = "\n".join(lines)
 	return result

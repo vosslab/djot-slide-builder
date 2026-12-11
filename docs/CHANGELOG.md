@@ -2,9 +2,13 @@
 
 ### Additions and New Features
 
+- Revise BIOL 301 W07 around drafting a lab report from records. Students trace a Lab 3
+  absorbance reading through the standard curve and dilution correction into a Results paragraph.
+  Use a published abstract diagram to practice summarizing the result. Restore the lab guide's
+  xkcd axis-label comic and the GAPDH handout's acknowledgments aside.
 - Add eight BIOL 301 writing assignment decks on CREATE, research paper sections, W1-W6, and
-  writing a lab research paper. Carry over the original PHD Comics panels and use a simulated
-  seedling study to connect experimental design, data interpretation, and follow-up experiments.
+  writing a lab research paper. Carry over the original PHD Comics panels. The first draft
+  used a simulated seedling study across the lessons on design, interpretation, and follow-up.
 - Expand seven BIOL 301 writing decks with the course's reading exercises, concept-map checks,
   figure-reading guidance, protein assay example, and lab report peer-review rubric.
 - Add section and subsection dividers throughout the eight BIOL 301 writing decks, with nested PDF
@@ -13,8 +17,9 @@
   reference for the median gap, with shorter gaps welcome.
 - Add BIOL 301 W9 on figure redesign and W10 on checking a paper's retraction status. Use local
   copies of the original source images and editable tables for the W9 sketching exercises.
-- Expand BIOL 301 W2 and W8 from the science communication bookshelf. Add guided paper screening
-  and use the seedling study to model lab-report drafting, figure legends, interpretation, and revision.
+- Expand BIOL 301 W2 and the lab-report lesson (now W07) using the science communication
+  readings. Add guided paper screening in W2 and practice drafting and revising figure legends
+  and Results paragraphs in W07.
 - Restore W2's opening recall activity on paper sections. Give students a slide for answering
   before the list appears on the following slide.
 - Restore original BIOL 301 writing-assignment images as local JPEGs and PNGs. Place the
@@ -24,18 +29,55 @@
 
 ### Behavior or Interface Changes
 
+- Add a four-content-slide pacing check to `stats` and the pedagogy guide. Headings neither
+  count toward a text stretch nor reset it. The report gives PDF page numbers for review.
+  CREATE students decode a sentence from the W1 abstract packet. W2 students compare the two
+  search databases. The map and retraction partner exercises appear on screen.
 - Validate standalone Djot covers using the fields on slide 1. Use the same ordered cover
   format for numbered lectures and reusable course decks, with dates required on numbered lectures
   and announcements.
 - Convert embedded StarView Metafiles to PNG during ODP import and require the converted
   PNG for Djot image references to these assets.
 
+### Fixes and Maintenance
+
+- Replace the simulated bean-seedling thread across the BIOL 301 writing series with original
+  maps, student drawings, Lab 3 records, and published figures. In W4, students use the Methods
+  to explain one point on a BSA standard curve. In W9, they read the individual observations
+  behind a bar chart in Weissgerber et al. before redesigning a figure from their own paper.
+- Align the BIOL 301 writing-deck outlines with the classroom activities. In W07, draft
+  Methods and Results before the Introduction and Discussion. In W10, give the STAP and
+  Séralini cases separate sections. The W5 worksheet stages and the W6 proposal critique
+  now appear as sections in the classroom PDFs.
+- Restore the three original paper headers to the W2 lesson. Enlarge the affiliation and
+  byline details from the journal images. In W00 and W2, keep the DoG Picker title and authors
+  on screen when the journal's separate equal-contribution footnote appears. Omit a duplicate
+  citation when the image itself supplies it.
+- Restore Dr. Voss's classroom questions and asides across the BIOL 301 writing series,
+  including the concept-map challenge about grandmothers, the W2 math aside, and the W4
+  reminder to open the drawing before turning it in.
+- Label the BIOL 301 introductions W00 and the lab-paper deck W07. Teach the original journal
+  byline in W00, focus W2 on screening a primary paper, and restore W3's map diagnosis tasks.
+- Give selected W4 student drawings full slides. In W5, students use Huang et al. to practice
+  worksheet item 4a (describe the marker counts) and 4b (compare glucose conditions). In W6,
+  they decide what the Methods can answer and which remaining question needs a new experiment.
+  Document the original sources and the differences between archived W2 grading rules.
+- Enlarge the pituitary and ADH labels in the W1/W3 map repair. In W07, use the Bradford
+  citation beside the published finding and ask students which sentence describes their own assay.
+
 ### Decisions and Failures
 
+- Retire the seedling plot and photographs. Their familiar labels let students skip the work of
+  decoding an unfamiliar assay, axis label, or abbreviation in a research paper.
 - Record the manager scope and asset ownership rules. Managers build directly from local files
   and leave Git and GitHub operations to the repository owner. Keep PNGs and third-party assets
   local and reserve WebP for instructor-owned images.
 - Record the instructor's classroom fair-use rationale and document local image and export handling.
+
+### Developer Tests and Notes
+
+- Rebuild all ten BIOL 301 classroom PDFs and editable ODPs. Across 283 visible slides, the
+  longest stretch without a visual, table, or student activity is three content slides.
 
 ## 2026-12-10
 

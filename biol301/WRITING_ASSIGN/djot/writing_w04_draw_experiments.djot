@@ -15,14 +15,14 @@ color-theme: genetics
 
 - Work backward from a figure or table to the experiment that produced it.
 - Draw and label the steps in an experiment.
-- Write a specific hypothesis or question for one experiment.
+- Write out the hypothesis tested in each experiment.
 - Replace a technical figure title with a clear descriptive title.
 
 === layout: section
 
-# W4: Elucidate the Hypothesis
+# Work Back From a Figure to Its Hypothesis
 
-## Figure -> method -> question
+## Start with a figure. Work backwards. What did they actually do?
 
 === layout: one-panel
 
@@ -35,7 +35,9 @@ color-theme: genetics
 - Draw two labeled cartoons showing what the researchers did.
 - Annotate the matching figures or tables with clarifying labels.
 - Write your own descriptive title for every cartoon and selected figure or table.
-- Put the specific hypothesis or question near each selected figure or table.
+- Above each figure or table, write out the hypothesis the experiment tested. For a descriptive study, write the specific question the researchers addressed.
+
+You will use this work to complete the W5 worksheet.
 
 @speaker-notes
 
@@ -46,47 +48,65 @@ the steps and comparison match the figure you chose.
 
 # Read and Annotate the Figure
 
-=== layout: question-ask
-
-# How did the authors get their data?
-
 === layout: two-panels
 
-# What did the authors measure?
+# Start With the Readout
 
 @left
 
-- Identify what each mark, band, bar, point, image, or table entry represents.
-- Find the groups or samples being compared.
-- Read the axes, labels, units, legend, and caption.
-- Ask what was measured and when it was measured.
+Read the figure before you chase the Methods.
+
+- What is on each axis?
+- What does one dot represent?
+- What does the fitted line summarize?
+- What experiment would make data like this?
 
 @right
 
-![Synthetic bean-seedling dot plot](assets/seedling_plot.drawn.svg)
+![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/source_lab/jon_bsa_standard_curve.png)
 
 @citation
 
-Simulated bean seedling study.
-
-=== layout: two-panels
-
-# Label the Groups and Measurement
-
-@left
-
-![Dot plot with one set of points for seedlings grown in light and another set for seedlings grown in darkness.](assets/seedling_plot.drawn.svg)
-
-@right
-
-- Mark the left group *light reference*.
-- Mark the right group *dark treatment*.
-- Connect the groups with a bracket labeled *compare shoot length at day 7*.
-- Point to a dot and label it *one seedling*.
+Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Figure 1.
 
 @speaker-notes
 
-Draw the annotations on a copy as students follow along. Put the comparison bracket above the groups and keep the marks and axes visible. For a multipanel figure, label which panels belong to the experiment before annotating the data.
+Give students time to read the axes, dots, and fitted line before adding annotations on the next
+slide. Ask what the graph tells them directly and what they still need to find in Methods.
+
+=== layout: two-panels
+
+# Read the Methods Words
+
+@left
+
+*From the sample report's Methods, paraphrased*
+
+The authors made serial dilutions of bovine serum albumin, then assayed each dilution for
+absorbance at 595 nm.
+
+What gets diluted? What number does the instrument give the researchers?
+
+@right
+
+Sketch what produces one point on the graph.
+
+=> appear
+
+- *BSA* is bovine serum albumin, the known protein standard.
+- *Abs @ 595 nm* measures how much the sample attenuated light at 595 nm.
+- One dot pairs a known concentration with its absorbance.
+
+@speaker-notes
+
+Let students underline the material, action, and measurement before showing the answer. The
+report says the standards were serially diluted, mixed with dye reagent, and measured after five
+minutes. Keep the question on the graph's actual readout. For a multipanel figure, label which
+panels belong to one experiment before annotating the data.
+
+@citation
+
+Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods, p. 2.
 
 === layout: subsection
 
@@ -98,87 +118,70 @@ Draw the annotations on a copy as students follow along. Put the comparison brac
 
 @left
 
-![Cartoon of the light and dark seedling experiment](assets/w4_experiment_cartoon.drawn.svg)
+![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/source_lab/jon_bsa_standard_curve.png)
 
 @right
 
-- Start with 12 independent bean seedlings.
-- Randomly assign 6 to light and 6 to dark.
-- Keep water and soil similar. Give both groups 7 days to grow.
-- Measure shoot length in cm for each seedling.
-- Compare the two conditions.
+- Start with BSA standards of known concentration.
+- Make a set of serial dilutions.
+- Assay the dilutions and read absorbance at 595 nm.
+- Plot concentration against absorbance and fit the standard curve.
+- Use the curve to estimate an unknown sample only within its usable range.
+
+@citation
+
+Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods and Figure 1.
 
 === layout: subsection
 
-# Titles and Hypotheses
+# Name the Experiment Clearly
 
 === layout: two-panels
 
-# Write Your Own Figure Title
+# Turn the Graph Title Into a Finding
 
 @left
 
-[*Official-style title*]{underline=true}
+[*Figure title*]{underline=true}
 
-Effect of light condition on bean seedling shoot length after 7 days.
+BSA Concentration vs. Absorbance
 
-[*Decoded title*]{underline=true}
+[*What the graph says*]{underline=true}
 
-Bean seedlings grown in the dark were taller after 7 days.
+Within the usable range, higher BSA concentrations gave higher absorbance readings at 595 nm.
 
 @right
 
-- Name the groups and what was measured.
-- Use everyday words to say what changed.
-- Keep the conclusion limited to the measurement.
-- "Dark increases biomass" goes beyond these data.
+- Name what was measured and its units.
+- Describe the relationship that the graph actually shows.
+- "This proves the unknown has more protein." Did anyone measure the unknown on this graph?
 
 === layout: one-panel
 
-# Write the Specific Question
+# Write the Question Above the Figure
 
 @body
 
-*Does light affect bean seedling shoot length after 7 days?*
+*Question.* Within the usable range of the assay, how does BSA concentration relate to absorbance at 595 nm?
 
-Ask students to point to the two groups and the measurement in this question. They should be
-able to state the question before they see the result.
+*Prediction.* BSA standards with higher concentrations will produce higher absorbance readings.
+
+For a figure that compares treatments, write the hypothesis it tests. For a calibration curve or
+descriptive figure, write the specific question it answers.
+
+@speaker-notes
+
+Ask students to point out the measurement, range, and expected direction in the prediction. Then
+have them read the text around a figure or table in their own paper and write out the hypothesis
+the experiment tested. For descriptive work, have them state what the researchers set out to find out.
 
 === layout: section
 
 # Draw the Steps Behind Each Result
 
-=== layout: two-panels
-
-# How did the lab estimate protein concentration?
-
-@left
-
-*What the lab measured*
-
-- Absorbance at 595 nm for known protein standards.
-- Absorbance at the same wavelength for a diluted unknown sample.
-
-@right
-
-*How the lab got its answer*
-
-1. Use the standards to build a calibration curve.
-2. Use the curve to estimate the diluted concentration.
-3. Account for dilution to estimate the original concentration.
-
-@citation
-
-BIOL 301 Lab 3, Protein Concentration Assay, sample Results.
-
-@speaker-notes
-
-Ask students to draw two paths, one for the standards and one for the unknown sample. Where do
-they meet? Which number came from the instrument, and which came from the calculation?
-
 === layout: question-ask
 
-# Could a classmate follow your drawing?
+# Could a Classmate Follow Your Drawing?
 
 === layout: one-plus-two-panels
 
@@ -187,16 +190,16 @@ they meet? Which number came from the instrument, and which came from the calcul
 @left
 
 - Show the starting material or organism.
-- Label the intervention or comparison.
+- What did the researchers change? Label it.
 - Include the control or reference condition.
 - Show the measurement and its units.
-- Use arrows to make the time order visible.
+- Use arrows so we know what happened first.
 
 @top-right
 
 [*Useful labels*]{underline=true}
 
-Light, dark, 7 days, same water, shoot length, cm, n = 6 per group.
+Starting concentration, dilution factor, BSA standard, unknown sample, 595 nm, absorbance.
 
 @bottom-right
 
@@ -206,161 +209,177 @@ Can someone follow how the experiment produced the figure?
 
 === layout: subsection
 
-# The Second Experiment
+# Start Your Two W4 Cartoons
 
 === layout: two-panels
 
-# Draw the Second Experiment Separately
+# Use Two Separate Figures
 
 @left
 
-[*Example question*]{underline=true}
+[*First figure*]{underline=true}
 
-Does the duration of darkness change bean seedling shoot length?
+Work backward from a result to the experiment that produced it. Mark the inputs, steps, and measurement.
 
-[*Different design*]{underline=true}
+[*Second figure*]{underline=true}
 
-Measure separate groups after 1, 3, 5, and 7 days in darkness. Keep the light condition fixed.
+Pick a different experiment. A repeated method can still support a distinct comparison or question.
 
 @right
 
-- Here the researchers vary the number of days in darkness.
-- It needs its own figure, labels, and hypothesis or question.
-- Check the Methods for the design of each selected experiment.
+1. Read the caption and Results paragraph.
+2. Use Methods to fill in the steps the figure leaves out.
+3. Draw the cartoon and add labels a classmate can follow.
+4. Rewrite the figure title and put the hypothesis or question above it.
 
-=== layout: prompt
+@speaker-notes
 
-# Practice: Label the Missing Pieces
+Give students time to identify two figures from their own paper. A second cartoon must be a
+separate experiment, not the same picture with different colors. Ask what evidence connects
+each cartoon to its figure.
 
-@prompt
+=== layout: one-panel
 
-Your paper shows fluorescent cells before and after drug treatment. What must your cartoon label so a classmate can understand the experiment?
+# Try One Figure From Your Paper
 
-@examples
+@body
 
-- Cell type and sample source
-- Drug dose and treatment time
-- Untreated comparison
-- Fluorescence marker and what it measures
-- Image scale bar or quantified readout
+Open one figure or table from your approved paper. Sketch the experiment. Which details would
+you look up in Methods so a classmate could follow the steps and understand the measurement?
+Circle one field-specific word. Find it in the caption or Methods and write a plain-language
+label beside it before you draw.
+
+@speaker-notes
+
+Give pairs time to sketch and mark where they need more information. Ask them to locate the
+starting material, comparison, treatment or condition, timing, measurement, units, and data
+analysis. If a detail is missing, write the question beside the sketch.
 
 === layout: section
 
-# Classroom Examples and Submission
+# How Students Drew Their Experiments
 
-## Look at how these students showed the steps and comparisons.
+=== layout: big-image
 
-=== layout: gallery
+@image
 
-# Follow the Arrows From Start to Finish
+![Student drawing of an experiment from left to right, using numbered steps and purple arrows.](assets/source_originals/original_4165690cfec70440.jpg)
 
-@gallery
+@caption
 
-![Original classroom example: experimental cartoon](assets/source_originals/original_730054d50ad079c7.png)
+Follow the arrows. Where does the drawing say how much time passes between steps?
 
-![Original classroom example: 2013 cartoon](assets/source_originals/original_3cb14d993f934e69.png)
+@citation
 
-@speaker-notes
-
-Ask students where each experiment starts, what changes, and what the researchers measure.
-
-=== layout: gallery
-
-# Compare Numbered Steps and Arrows
-
-@gallery
-
-![Original classroom example: 2015 cartoon](assets/source_originals/original_7a0eb51a352f67fb.jpg)
-
-![Original classroom example: 2018 cartoon](assets/source_originals/original_4165690cfec70440.jpg)
+Jazlyn Quijije, W4 cartoon, 2018.
 
 @speaker-notes
 
-Ask which labels tell readers what changed from one panel to the next.
+Give students time to find the timing labels. Ask them to add timing at one point in their own
+drawing where a reader might otherwise assume the steps happened right away.
 
-=== layout: gallery
+=== layout: big-image
 
-# Draw the Comparison the Reader Needs
+@image
 
-@gallery
+![Two rows contrast the groups of mice and connect the experiment to a survival plot.](assets/source_originals/original_bdd09645c91d324b.png)
 
-![Original classroom example: 2019 cartoon](assets/source_originals/original_461b26b63dfac54a.png)
+@caption
 
-![Original classroom example: 2020 cartoon](assets/source_originals/original_4ca11285a8ce3306.jpg)
+Follow one row, then the other. Which group does each row show, and where do the two groups come together in the data?
 
-@speaker-notes
+@citation
 
-Have pairs find the comparison in each drawing. Ask them to add a short label if the comparison is hard to locate.
-
-=== layout: subsection
-
-# Showing the Measurement
-
-=== layout: gallery
-
-# Show How the Data Were Collected
-
-@gallery
-
-![Original classroom example: 2021 cartoon](assets/source_originals/original_858dc23530f9187a.png)
-
-![Original classroom example: 2021 experimental cartoon](assets/source_originals/original_bdd09645c91d324b.png)
+Abdullah Albaldawi, W4 cartoon, 2021.
 
 @speaker-notes
 
-Point to the measurement step. Ask what the researchers would write down.
+Give students time to identify both groups and find the survival plot at the bottom. Ask how
+they could connect each group to its plotted line more directly.
 
 === layout: gallery
+@replaceme
+hidden: true
 
-# Draw the Steps in Order
+# Additional W4 Cartoon Examples
 
 @gallery
 
-![Original classroom example: 2022 experimental cartoon](assets/source_originals/original_6739519f16d98314.png)
+![Student cartoon published in the CREATE paper.](assets/source_originals/original_730054d50ad079c7.png)
 
-![Original classroom example: Spring 2022 cartoon](assets/source_originals/original_c13bde0be034f63a.png)
+![Janelle Gabriel, W4 cartoon, 2013.](assets/source_originals/original_3cb14d993f934e69.png)
 
-@speaker-notes
+![Aisha Shajee, W4 cartoon, 2015.](assets/source_originals/original_7a0eb51a352f67fb.jpg)
 
-Have students follow one path through the drawing. Where do the two groups get compared?
-Where is the measurement shown?
+![Emily Lindquist, W4 cartoon, 2019.](assets/source_originals/original_461b26b63dfac54a.png)
 
-=== layout: subsection
+![W4 cartoon from the earlier lecture deck.](assets/source_originals/original_4ca11285a8ce3306.jpg)
 
-# Submitting Your Drawings
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Fig. 1. https://doi.org/10.1534/genetics.107.071183
+BIOL 301 W4 classroom examples.
 
 === layout: gallery
+@replaceme
+hidden: true
 
-# Scan and Submit a Legible Cartoon
+# Additional W4 Cartoon Examples
 
 @gallery
 
-![Original classroom example: a difficult-to-grade submission](assets/source_originals/original_8dfb4da39b9cd659.png)
+![Nairuti Parikh, W4 cartoon, Spring 2020.](assets/source_originals/original_858dc23530f9187a.png)
 
-![Original classroom example: scan app](assets/source_originals/original_caaed237695167a7.png)
+![Akankshya Mohanty, W4 cartoon, Spring 2022.](assets/source_originals/original_6739519f16d98314.png)
 
-![Original classroom example: scanned submission](assets/source_originals/original_5c5a24c137800a63.png)
+![Danny Patino, W4 cartoon, Spring 2022.](assets/source_originals/original_c13bde0be034f63a.png)
 
-@speaker-notes
+@citation
 
-Open your scan before you submit it. Can you read every label? A scan app or a well-lit photo
-is fine. Lay the page flat and turn the image upright.
+BIOL 301 W4 classroom examples.
 
 === layout: section
 
 # Summary
 
-=== layout: bookend
+## Before you turn in the drawings, open the file. Can you read it?
 
-# Key Takeaways
+=== layout: one-panel
+
+# Can You Read Every Label?
 
 @body
 
-- Find the experiment behind each figure.
-- Use Methods and Results together to reconstruct what was done.
-- Make two cartoons that show the actual experimental steps and comparisons.
-- Give each cartoon and figure or table a clear title and a specific question or hypothesis.
-- Bring your W4 cartoons and annotated figures to W5.
+Dark photo? Bottom of the page cut off? This is very hard to grade.
+
+Lay the page flat. Scan it or take a well-lit photo.
+
+Open the file you're about to send. Is it upright? Can you read your smallest label?
+
+=== layout: gallery
+@replaceme
+hidden: true
+
+# Document Scanning Examples
+
+@gallery
+
+![Photo of a handwritten page.](assets/source_originals/original_8dfb4da39b9cd659.png)
+
+![Demonstration of a mobile scanning app.](assets/source_originals/original_caaed237695167a7.png)
+
+![Scanned rebate form.](assets/source_originals/original_5c5a24c137800a63.png)
+
+=== layout: bookend
+
+# Before You Turn In Your Drawings
+
+@body
+
+- Two experiments, two labeled cartoons. Can a classmate follow both?
+- Did you annotate each figure or table? Give each one and each cartoon a title in your own words.
+- What hypothesis did that experiment test? Write it above the figure. For descriptive work, give the question.
+- Save your cartoons and figures. You'll need them again in W5.
 
 === layout: theend
 

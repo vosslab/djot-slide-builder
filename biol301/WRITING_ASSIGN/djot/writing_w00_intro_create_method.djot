@@ -1,0 +1,264 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## The CREATE Method
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Name the five steps of the CREATE method.
+- Match W1-W6 to the CREATE steps.
+- Use CREATE to connect one result to the experiment that produced it.
+
+=== layout: section
+
+# How Do W1 Through W6 Fit Together?
+
+## In one of my graduate classes, students read two hard articles a week. Here you'll stick with one paper from W2 through W6.
+
+=== layout: six-panels
+
+# W1 Through W6
+
+@top-left
+
+*W1*
+
+Choose and map one of the supplied abstracts.
+
+@top-center
+
+*W2*
+
+Choose a primary research paper for W3-W6.
+
+@top-right
+
+*W3*
+
+Map the abstract from your approved paper.
+
+@bottom-left
+
+*W4*
+
+Draw and explain two experiments.
+
+@bottom-center
+
+*W5*
+
+Compare the data in each W4 figure.
+
+@bottom-right
+
+*W6*
+
+Propose a follow-up experiment.
+
+=== layout: section
+
+# CREATE: Consider and Read
+
+=== layout: two-panels
+
+# Consider (C)
+
+@left
+
+- Construct concept maps.
+- Note topics for review.
+- Define variables.
+- Begin to sort out their relationships.
+
+@right
+
+In *W1*, make a concept map from one supplied abstract.
+
+In *W3*, make a concept map from the abstract of your approved paper.
+
+=== layout: prompt
+
+# Pull Apart a Real Abstract Sentence
+
+@prompt
+
+Which words name the model system, the response, and the outcome?
+
+@examples
+
+*Huang et al. abstract*
+
+GINS organoids acquired glucose-stimulated insulin secretion in 10 days and restored glucose
+homeostasis for over 100 days in diabetic mice after transplantation.
+
+Circle words first. Do not try to understand the whole sentence before you can find its parts.
+
+@citation
+
+Huang et al. (2023). https://doi.org/10.1038/s41556-023-01130-y
+
+@speaker-notes
+
+Give students a moment to mark the sentence. GINS organoids are lab-grown cell clusters that
+contain gastric insulin-secreting cells. Glucose-stimulated insulin secretion is the response.
+Glucose homeostasis is an outcome. The point is not to decode every term yet. In W1, they turn
+these terms into bubbles and define difficult ones separately.
+
+=== layout: big-image
+hidden: true
+@replaceme
+
+@image
+
+![Archived word web with AIDS at the center and six terms connected by unlabeled lines.](assets/source_originals/original_7bfd7dbdccb6d599.jpg)
+
+@caption
+
+Class concept-map example
+
+@speaker-notes
+
+The archived visual has misleading labels. Keep it hidden until it is replaced with a useful
+example.
+
+=== layout: two-panels
+
+# Read (R)
+
+@left
+
+- Look up unfamiliar terms.
+- Draw a cartoon of what the researchers did.
+- If the paper gives you numbers in a paragraph, try sketching the graph.
+
+@right
+
+In *W4*, draw the experiments that produced the figures you chose.
+
+=== layout: two-panels
+
+# Read the Paper in Two Directions
+
+@left
+
+_From the question forward_
+
+Introduction &rarr; Methods &rarr; Results &rarr; Discussion
+
+Start here to find out why the authors did the study.
+
+@right
+
+_From the figure backward_
+
+Figure &rarr; caption &rarr; Results &rarr; Methods
+
+Use this route to work out what was measured and how the authors got the data.
+
+=== layout: two-panels
+
+# Read One Link as a Sentence
+
+@left
+
+![Three blue bubbles labeled concept maps, ideas, and understanding, joined by arrows labeled organize and to promote.](assets/source_originals/original_e60a7950cee70069.png)
+
+@right
+
+Read the arrows from left to right. What does the whole link say?
+
+The bubbles name things. The arrow labels do the work of making a claim about them.
+
+@speaker-notes
+
+Read the full statement aloud. Concept maps organize ideas to promote understanding. Use this
+small original classroom example to show why the arrow labels matter before students meet the
+much more technical vocabulary in the abstracts.
+
+=== layout: section
+
+# CREATE: Hypothesis, Data, and Next Experiment
+
+=== layout: two-panels
+
+# Elucidate the Hypothesis (E)
+
+@left
+
+- A paper often contains several experiments.
+- Ask what question each experiment addresses.
+- State the hypothesis each experiment tests.
+
+@right
+
+In *W4*, draw two experiments and write the hypothesis for each.
+
+=== layout: two-panels
+
+# Analyze and Interpret the Data (A)
+
+@left
+
+- Examine the cartoons, diagrams, hypotheses, questions, charts, and graphs.
+- Determine what the data mean.
+
+@right
+
+In *W5*, use the figures or tables from your W4 experiments to support a finding.
+
+=== layout: two-panels
+
+# Think of the Next Experiment (T/E)
+
+@left
+
+- What experiment or study should be done next?
+- What could you change or measure to answer it?
+- What result would help you decide?
+
+@right
+
+In *W6*, outline a follow-up study.
+
+=== layout: prompt
+
+# What Does This Assay Name Tell You?
+
+@prompt
+
+*Glucose-stimulated insulin secretion*. Write one plain-language sentence from this phrase.
+What is being tested, and what does the phrase leave out?
+
+@examples
+
+=> appear
+
+The authors assessed insulin release in response to a change in glucose. The phrase does not
+give the assay conditions or the exact comparison. Find those in Methods.
+
+@speaker-notes
+
+Ask students to unpack the phrase from the Huang abstract shown earlier before revealing the
+answer. The point is the distinction between what a phrase establishes and what students still
+need to find in the paper's Methods section.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Choose one abstract from the W1 handout and map the relationships it describes.
+- When you read a claim, find the experiment and the data behind it.
+
+=== layout: theend
+
+# THE END

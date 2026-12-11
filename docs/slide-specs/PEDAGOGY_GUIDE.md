@@ -173,6 +173,17 @@ on every slide. Galleries, time series, and alternate views can justify more. A 
 also justifies a text-only question, roadmap, definition, announcement, or study reference.
 Choose images for their instructional contribution rather than filling an image quota.
 
+In every four visible content slides, give students something to inspect or do. Show the
+data behind a claim, compare two examples in a table, or pause while students predict a
+result, sketch a process, or defend an answer. Choose an activity that advances the lesson.
+
+Count consecutive slides that only ask students to read or listen. Skip headings, dividers,
+and hidden slides without changing the count. Two text slides, a section heading, and two
+more text slides make a run of four. A rhetorical title or a reminder about next week's
+homework still counts as text. A question students answer before the explanation resets the
+count, even on a plain text slide. The `stats` command lists stretches to review in teaching
+order. Read the prompts and notes to check what students actually do.
+
 Inherited layout sketches remain useful examples:
 
 ```text

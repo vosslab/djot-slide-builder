@@ -2,65 +2,209 @@
 
 Build the series from the repository root with `./build_slides.sh biol301/WRITING_ASSIGN/djot`.
 The editable presentations are in `output/odp/` and the classroom PDFs are in `output/pdf/`.
-The sequence uses `writing_assignment-2024.odt` for W1-W6.
+The W1-W6 assignment source is `../old/writing_assignment-2024.odt`.
 Add the current term's dates, points, and assignment links before class.
-The filenames use the assignment label alone, with two digits so W09 sorts before W10.
-Local builds read the original visuals from ignored JPEG and PNG files in `assets/`.
+The filenames use two-digit labels so W09 sorts before W10. W00 marks the two introductions.
+Local builds read original visuals from ignored JPEG and PNG files under `assets/`.
+The archived presentations and assignment handouts are in the sibling `old/` folder.
 Use section and subsection dividers at topic or activity changes. About six slides is a
 reference for the median gap, and more frequent dividers are welcome.
 
+The current source series contains 303 authored slides, 283 visible slides, and 20 hidden
+slides. W07 has 57 visible slides and five hidden slides. Rebuild the ten ODPs and PDFs after
+editing, then check the exported totals before class.
+
 | Deck | Source material and editorial choices |
 | --- | --- |
-| [writing_intro_create_method.djot](writing_intro_create_method.djot) | `CREATE_METHOD.pptx`, `awrite02b-writing_assign.odp`, and [Hoskins, Stevens, and Nehm (2007)](https://doi.org/10.1534/genetics.107.071183). The first-pass and reading slides draw on `discuss01b-create_method.odp` and `lect01b-create_method.odp`. The deck follows the five CREATE moves and W1–W6. The general course introduction stays in the original `discuss01-intro_create.odp`. |
-| [writing_intro_parts_of_a_research_paper.djot](writing_intro_parts_of_a_research_paper.djot) | `awrite03b-research_papers.odp`, slides 2-20, supplies the original Jorge Cham PNGs. Figure-reading conventions draw on `discuss02-research_paper.odp` and `lect03c-research_papers.odp`. The evidence-tracing task uses Figure 2a from [Huang et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/). |
-| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` and `writing_assign1-abstracts_2024.odt`. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. The short seedling abstract is a practice example. Assign the current W1 abstract separately. |
-| [writing_w02_find_a_paper.djot](writing_w02_find_a_paper.djot) | `awrite05b-W2-find_a_research_paper.odp` and the 2024 handout give the selection criteria. `lecture02a-science_paper_2.odp`, `lect05c-science_paper.odp`, and `review_article.pdf` inform the article-type and DOI slides. Uses [Huang et al. (2023)](https://pubmed.ncbi.nlm.nih.gov/37106062/) from the 2024 abstract packet. Confirm the archived five-page minimum and review-article deduction before applying them. See the science communication readings below for the screening activities. |
-| [writing_w04_draw_experiments.djot](writing_w04_draw_experiments.djot) | `awrite11c-W4-drawings.odp` shows how to work back from a figure to the experiment. The calibration example comes from `lab03-sample_results.pdf`. |
-| [writing_w05_interpret_data.djot](writing_w05_interpret_data.djot) | `w5-writing_assign_5_template-hoskins_figure_s1.pdf` supplies the interpretation questions. `lab03-sample_results.pdf`, Table 2, supplies the absorbance and concentration example. Provide the current course worksheet separately. |
-| [writing_w06_next_experiment.djot](writing_w06_next_experiment.djot) | The requirements come from W6 in the 2024 handout. The example follows up on the seedling experiment in W4 and W5. |
-| [writing_lab_write_your_own_paper.djot](writing_lab_write_your_own_paper.djot) | `lab_report_guide.pdf`, `lab_report_checklist.pdf`, `how_to_write-results.pdf`, and `rubric-full_lab_report.pdf` guide the report structure. `GAPDH_lab_report_requirements.pdf` supplies the multi-week reporting example. The worked result uses the 32-fold dilution from `lab03-sample_results.pdf`, Table 2. The peer-review activity adapts `rubric-student_results_only.pdf`. See the science communication readings below for the writing models and revision activities. |
-| [writing_w09_data_visualization.djot](writing_w09_data_visualization.djot) | Peter Tennant and Per Engzell's Advent Calendar examples on [scale](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3w55ufotk26) and [error bars](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z). The local Markdown copies of _Storytelling with Data_, _Learning Data Science_, and _The Visual Display of Quantitative Information_ inform the figure choices. The germination counts and shoot lengths are simulated for this deck. |
+| [writing_w00_intro_create_method.djot](writing_w00_intro_create_method.djot) | `CREATE_METHOD.pptx`, `awrite02b-writing_assign.odp`, `discuss01b-create_method.odp`, and `lect01b-create_method.odp` inform the first reading and the W1-W6 sequence. The five moves follow [Hoskins, Stevens, and Nehm (2007)](https://doi.org/10.1534/genetics.107.071183). |
+| [writing_w00_intro_parts_of_a_research_paper.djot](writing_w00_intro_parts_of_a_research_paper.djot) | `awrite03b-research_papers.odp` supplies the Jorge Cham panels and byline example. `discuss02-research_paper.odp` and `lect03c-research_papers.odp` inform figure reading. The evidence-tracing task uses [Huang et al. (2023), Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2). |
+| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` supplies the original maps. In W1, students choose one abstract from the supplied packet. The archived packet is `writing_assign1-abstracts_2024.odt`. W3 uses the W2-approved paper's abstract. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. |
+| [writing_w02_find_a_paper.djot](writing_w02_find_a_paper.djot) | `awrite05b-W2-find_a_research_paper.odp` supplies the opening recall question. The 2024 handout supplies the paper-selection and submission criteria. Students screen the full paper in W2 and use its abstract in W3 after approval. |
+| [writing_w04_draw_experiments.djot](writing_w04_draw_experiments.djot) | `awrite11c-W4-drawings.odp` models working back from a figure to the experiment. Maleksetian and Huettel's Lab 3 report supplies the active BSA standard curve in Figure 1 and the Methods wording students decode. |
+| [writing_w05_interpret_data.djot](writing_w05_interpret_data.djot) | The CREATE analysis template supplies the worksheet order and distinguishes descriptive and experimental comparisons. Huang et al. Figure 1c-d supplies the descriptive marker-count practice and Figure 2a supplies the experimental comparison. Provide the current course worksheet separately. |
+| [writing_w06_next_experiment.djot](writing_w06_next_experiment.djot) | W6 in the 2024 handout supplies the proposal requirements. Students read the discussion of Huang et al. Figure 2a, turn its remaining question into a proposed comparison, and then work from their own paper. |
+| [writing_w07_lab_write_your_own_paper.djot](writing_w07_lab_write_your_own_paper.djot) | `lab_report_guide.pdf`, `lab_report_checklist.pdf`, `how_to_write-results.pdf`, and `rubric-full_lab_report.pdf` guide report structure. Lab 3 Protein Concentration Assay sample Results supplies the active methods, figure, calculation, and peer-review examples. `GAPDH_lab_report_requirements.pdf` supplies the multi-week example. |
+| [writing_w09_data_visualization.djot](writing_w09_data_visualization.djot) | Peter Tennant and Per Engzell's Advent Calendar examples on [scale](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3w55ufotk26) and [error bars](https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z) remain active. Weissgerber et al. (2015), Figure 1, supplies the dots-versus-bars reconstruction. The local Markdown copies of _Storytelling with Data_, _Learning Data Science_, and _The Visual Display of Quantitative Information_ inform the figure choices. |
 | [writing_w10_paper_retractions.djot](writing_w10_paper_retractions.djot) | [Blacklight's random-number report](https://blacklight.science/posts/papers-report-rng-data/) introduces a possible data problem. The [Retraction Watch Database guide](https://retractionwatch.com/retraction-watch-database-user-guide/) and its [reporting on the S&#233;ralini republication](https://retractionwatch.com/2014/06/24/retracted-seralini-gmo-rat-study-republished/) guide the status lookup. Biotech Lecture 12 Set 7 supplies the STAP and S&#233;ralini cases. The publisher notices and later studies support claims about each case. |
+
+## Teaching sequence
+
+W2 opens with the research-paper recall question and answer, then moves from the search hit
+to its byline, the full paper, and the approval decision. Students return to that paper's
+abstract in W3. The W1/W3 map exercises keep each incomplete map ahead of its repair.
+
+W4 follows the Lab 3 standard curve through its labels, the experiment that produced it, and
+the question or hypothesis that fits it. Students then sketch two distinct experiments from
+their approved paper. W5 follows worksheet items 1-3, the choice between 4a and 4b, and items
+5-6. It uses Huang et al. Figure 2a only as a published practice figure. W6 reads the paper's
+Discussion for a remaining question, turns that question into a proposed comparison, and then
+turns to each student's half-page proposal for their approved paper.
+
+W07 follows its own drafting advice. Methods and Results come from records, a standard curve,
+and sample Lab 3 reporting. Students may already understand the scientific method but still
+need practice translating an assay and legend into a Methods sentence, finding the supporting
+Methods language, and returning to their own figure. GAPDH opens the full-report review because
+students must connect evidence from several stages.
+
+W9 carries a weather chart, ambiguous error bars, and the Weissgerber et al. Figure 1 display
+through reading, reconstruction, redesign, and peer review. In W10 the STAP and Seralini cases
+are separate sections. The first distinguishes the original claim,
+the journal notice, and later evidence. The second asks which version of a paper a student is citing.
+
+## Classroom wording
+
+The CREATE opener's graduate-class comparison and W2's advice about math come from
+`writing_assignment-2024.odt`. The software-name aside in the W00 speaker notes comes from
+slide 4 of `awrite03b-research_papers.odp`. The byline example is Dr. Voss's own paper.
+W1/W3 uses "What about grandmothers?" from slide 32 of `awrite02b-W1-concept_maps.odp`
+after a proposed link about reproduction. The follow-up asks students to repair the link.
+W4's "This is very hard to grade" comes from slide 15 of `awrite11c-W4-drawings.odp`.
+
+W5 keeps the questions in worksheet order. W6's "more samples" warning illustrates the
+2024 handout's instruction to define an experiment that answers an open question. In W9, students
+inspect the marks before seeing Tennant and Engzell's explanation. W10 asks students which
+document supports each claim about a paper. These newer prompts were written for the activities.
 
 ## Original classroom visuals
 
 The JPEG and PNG copies stay local. Repeated images can share one file. The legacy metafiles
 and one GIF were converted to PNG.
 
-| Deck | Visual sources |
+- W7 uses photos, plots, tables, and formulas from `lab_report_guide.odt`, the Lab 3 Results
+  documents, and sample lab reports. Plots stored as drawing instructions in PDFs are
+  cropped from the original pages.
+- W9 uses the Advent Calendar JPEGs and editable practice data. W10 uses the Blacklight
+  PNG and the STAP image from the Biotech ethics slides.
+
+## Original concept-map tasks
+
+Slides 20-27 of `awrite02b-W1-concept_maps.odp` supply these examples. Ask students to identify
+the direction, verb phrase, or concept. The three original diagnosis questions from slides
+23-25 each have a separate answer page with a close-up. The pollen and ADH examples also
+enlarge the relevant links.
+
+| Original slide | Current task |
 | --- | --- |
-| CREATE and W1/W3 | The original map from `CREATE_METHOD.pptx` prompts students to explain what the links between terms mean. The W1/W3 deck uses additional concept-map examples from the earlier CREATE and concept-mapping lessons. |
-| Research-paper sections and W2 | `awrite03b-research_papers.odp`, `awrite05b-W2-find_a_research_paper.odp`, and the `discuss02*`, `lect03c`, `lect05c`, `lect06b`, `lect16b`, and `lecture02a` research-paper presentations. Examples include the PHD Comics panels, article headers, figure and caption examples, citation tables, and original search screenshots. |
-| W4-W6 | `awrite11c-W4-drawings.odp`, `write11c-writing_assign_4.odp`, `lect11b-writing_assign_4.odp`, `lect12b-writing_assign_4.odp`, the Hoskins worksheet PDF, and `Combined_W4.5.6.docx`. Examples include student drawings, the scanning illustrations, and the original worksheet. |
-| W8 | `lab_report_guide.odt`, the two Lab 3 sample Results documents, and supplied sample lab reports. Source figures include the original photos, plots, tables, and formulas. Sample graphs stored as drawing instructions in PDFs are cropped from the original pages. |
-| W9 and W10 | The Advent Calendar JPEGs, the archived Pearson process diagram, the Blacklight PNG, and the STAP photograph from the instructor's Biotech ethics slides. W9 biology practice uses editable data tables. |
+| 20 | Use the three-bubble diagram to identify a concept and read a linking phrase. |
+| 21 | Read the honeybee map's link from castes to workers. |
+| 22 | Find where the trees map needs arrowheads. |
+| 23 | Add direction to the climate-change map's labeled lines. |
+| 24 | Add verbs to the blue arrows in the pathogens map. |
+| 25 | Connect plants to photosynthesis with both a verb phrase and direction. |
+| 26 | Follow two arrows from pollen to hybrid plants. |
+| 27 | Move ADH from a linking phrase into its own concept bubble. |
 
-The randomized bean seedling example is simulated. Each light condition has six seedlings.
-Shoot lengths in centimeters are `3, 4, 4, 4, 4, 5` in light and `6, 7, 7, 7, 7, 8` in darkness.
-The field observation in W5 is a separate simulated example. The W6 dry-mass experiment is a proposal.
+## Byline and paper screening
 
-The Lab 3 example carries over one archived reading. The estimate of 16.0 mg/mL comes from
-499.3 &micro;g/mL multiplied by 32 and converted to mg/mL. It represents that dilution.
-Use the current lab's criteria to decide which readings support the final result.
+W2 uses all three journal headers from slides 7-9 of `awrite05b-W2-find_a_research_paper.odp`.
+They also appear in `awrite03b-research_papers.odp`. Students follow Zhao's two affiliation
+letters on the TMaCS header, then identify the corresponding author on FASTDEF. The detail
+views are crops of those same screenshots. [TMaCS](https://doi.org/10.1016/j.jsb.2012.12.010)
+and [FASTDEF](https://doi.org/10.1016/j.jsb.2012.12.006)
+
+W00 introduces the DoG Picker header. In W2, compare its envelope beside the last author
+with the envelope beside the first author on FASTDEF. Both decks enlarge the first three
+names, then hold the full header in place while showing the journal's separate Footnote 1
+image beside the two credited names. The original headers show the title, authors and DOI,
+so the slides omit a second citation footer. [DoG Picker and TiltPicker](https://doi.org/10.1016/j.jsb.2009.01.004)
+
+W2 compares a primary study from the 2024 abstract packet with a review on the same topic.
+Students use the full texts to distinguish the authors' own data from a synthesis of published
+studies. [Huang et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/) and
+[Beydag-Tas&ouml;z et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9857923/)
+
+Slides 36-37 of `awrite05b-W2-find_a_research_paper.odp` specify five pages of text and
+timing-dependent deductions of half a point for an early rejected review and one point the day
+before the deadline. The 2024 handout has no page minimum and states a one-point deduction for
+each rejected review. Check the current term's handout for the applicable policy.
+
+## From W4 drawings to W6 proposals
+
+- W4's full-slide classroom examples come from `awrite11c-W4-drawings.odp`. Slide 7 shows Jazlyn
+  Quijije's 2018 cartoon for reading timing and sequence. Slide 10 shows Abdullah Albaldawi's
+  2021 cartoon for matching experimental groups to the plotted data.
+- In W5, `w5-writing_assign_5_template-hoskins_figure_s1.pdf` (Hoskins et al., Figure S1)
+  supplies four displayed PNG crops under `assets/source_w5/`. The first PDF page supplies
+  the crops for items 1-3, 4a, and the control prompts at the start of 4b. The second supplies
+  the crop for the remaining 4b comparisons. Items 5 and 6 appear as editable prompts for
+  the overall finding and concerns. Both complete pages are hidden references.
+- W5 uses Huang et al. (2023), Figure 1c-d for the descriptive marker-count comparison and
+  the local crop of Figure 2a for the experimental glucose comparison. W6 uses Figure 2a's
+  caption and Methods language to separate a vocabulary lookup from a research question, then
+  uses the paper's Discussion to identify a remaining question. These figures are reading
+  models, not stand-ins for a BIOL 301 experiment or a submitted W5 result.
+- W6's archived student example comes from `Combined_W4.5.6.docx`. The W4 cartoon is the
+  document's embedded `word/media/image1.jpeg`. The W5 write-up reads amino acid identities
+  from Table 3. The W6 write-up proposes repeating the comparison with more patients. Ask
+  whether that would test how common the pattern is across patients, and what evidence could
+  answer the separate question of how the virus reached people.
+
+## Hidden replacement pages
+
+- W00 CREATE keeps the `CREATE_METHOD.pptx` word web in a hidden `@replaceme` slide. It has
+  misleading labels. The visible sequence returns to the original Consider, Read, Elucidate,
+  Analyze, and Think of the next Experiment actions.
+- The W00 research-paper appendix has three `@replaceme` pages for the Midway temperature chart and h-index table
+  (slides 28 and 23), plus the old PubMed interface from `discuss02-research_papers.odp`,
+  slide 34. The main decks teach the live search and use figures from the primary study.
+  [original_research_legacy_visuals.djot](originals/original_research_legacy_visuals.djot)
+- W2 keeps the legacy PubMed Central screenshots, h-index table, Midway temperature chart, and
+  lab checklist from the original slides 32, 23, 28, and 29, respectively. These are hidden
+  `@replaceme` pages. The lesson uses the live database and compares two full articles.
+- W4's two hidden `@replaceme` cartoon galleries retain Hoskins et al., Figure 1, and student
+  examples from `awrite11c-W4-drawings.odp`, slides 4-12, and `lect11b-writing_assign_4.odp`,
+  slide 6. The hidden scanning gallery preserves the handwritten page, app, and rebate form
+  from slides 15-17 of `awrite11c-W4-drawings.odp`. The visible slides focus on two drawings
+  and an image legibility check.
+- W9 keeps the 2008 Pearson process diagram on a hidden `@replaceme` slide. Its arrow
+  placement can be misleading about where contraception acts. Live examples use quantitative
+  displays.
+
+## Lab-paper examples
+
+W07 uses active BIOL 301 Lab 3 Protein Concentration Assay materials. The standard curve,
+dilution table, sample calculation, and student-report figures let students practice moving
+between what the assay measured, the legend, the result, and the prose. Lab 3 is a classroom
+example. Students write their own report from their own records.
+
+The Introduction prompt "Keep it SHORT" and the borrowed-equipment example come from
+`lab_report_guide.pdf`, p. 2. Its xkcd breakup graph (p. 4, Fig. 2) appears directly
+after the labeling rules. The Chicago temperature example remains on a hidden slide.
+The GAPDH acknowledgment about "your Mom, if necessary" comes from
+`GAPDH_lab_report_requirements.pdf`, p. 2. The title and abstract activities use the Lab 3
+measurement and distinguish a concentration estimate from a claim the data do not support.
+
+The W7 example carries over one reading from Table 2 of `lab03-sample_results.pdf`.
+The estimate of 16.0 mg/mL comes from 499.3 &micro;g/mL multiplied by 32 and converted to
+mg/mL. Use the current lab's criteria to decide which readings support the final result.
+Bradford (1976) supports the 595 nm dye-binding statement. The slide separates that published
+method claim from the BIOL 301 record of how the assay was used.
+
+### Published figure used in W07
+
+- Brett Mensh and Konrad Kording (2017), "Ten simple rules for structuring papers."
+  `assets/w07_mensh_fig1_abstract.png` is the abstract box from the upper right of Figure 1.
+  Students use the four cues to diagnose a half-written abstract and supply its ending.
+  [Published figure and legend](https://doi.org/10.1371/journal.pcbi.1005619.g001).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Science communication readings
 
-The books are in `~/MARKDOWN_BOOKS/science_communication/`. The seedling examples,
-prompts, and model prose were written for the course.
+The books are in `~/MARKDOWN_BOOKS/science_communication/`. The classroom prompts and model
+prose connect the readings to the active course artifacts identified above.
 
 W2 uses Lebrun's _Scientific Writing: A Reader and Writer's Guide_ (2007), chs. 5
 and 11-12, to screen abstracts and headings and record questions during a first pass.
 Zeiger's _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), chs. 9-10,
 informs the practice of tracing references to primary papers and identifying the main result.
-The first slide after the W2 cover asks “What are the parts of a research paper?” Give students
+The first slide after the W2 cover asks "What are the parts of a research paper?" Give students
 time to answer from memory before showing the list or sharing the sample paper. The recall and
-answer sequence comes from slides 2–3 of `awrite05b-W2-find_a_research_paper.odp`.
+answer sequence comes from slides 2-3 of `awrite05b-W2-find_a_research_paper.odp`.
 
-| Reading | Application in the lab-paper deck |
+| Reading | Application in W7 |
 | --- | --- |
-| Mimi Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), chs. 2-4 and 6-8 | Build a measurable question, write comparisons and Results paragraphs, explain limitations, and make figure legends readable on their own. |
+| Mimi Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), chs. 2-4 and 6-8 | Draft a legend and Results paragraph from Lab 3 data. Return to the opening question and the cited finding in Discussion. |
+| Robert Goldbort, _Writing for Science_ (2006), ch. 2 | Reconstruct a Methods paragraph from a notebook entry and identify a condition the writer still needs to look up. |
 | Jennifer Peat, Elizabeth Elliott, Louise Baur, and Victoria Keena, _Scientific Writing: Easy When You Know How_ (2002), ch. 3 | Match each reported measurement and summary with the method used to obtain it. |
 | James G. Paradis and Muriel L. Zimmerman, _The MIT Guide to Science and Engineering Communication_, 2nd ed. (2002), chs. 4-5 | Outline the claim and evidence before drafting, then check paragraph order before editing sentences. |
-| Jean-Luc Lebrun, _Scientific Writing: A Reader and Writer's Guide_ (2007), ch. 11 | Write a standalone abstract that gives the question, approach, result, and conclusion. |
-
-The original presentations and assignment handouts remain alongside the Djot folder.
+| Jean-Luc Lebrun, _Scientific Writing: A Reader and Writer's Guide_ (2007), chs. 1, 7, and 10-11 | Repair an ambiguous pronoun by repeating the measured trait. Test whether a title promises a rate that was never measured. Finish an abstract that can stand alone. |
