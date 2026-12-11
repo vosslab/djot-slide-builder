@@ -34,16 +34,20 @@ Run from the Djot repository root with the local Concept Map Maker checkout inst
 
 ```bash
 ./deck_tools.py concept-maps
+./deck_tools.py concept-maps --format both
 ```
 
-The command reads the [worked CSVs](../biol301/WRITING_ASSIGN/old/abstracts/concept_maps/maps),
-starts CMM's preview and render API, and stops both after the batch. CMM defaults to
-`~/nsh/TYPESCRIPT/concept-map-maker`. Use `--cmm PATH` for a different checkout. Install
-CMM's Node dependencies and Playwright Chromium there before the first build.
+Djot passes the [worked CSV directory](../biol301/WRITING_ASSIGN/old/abstracts/concept_maps/maps),
+output path and format to Concept Map Maker (CMM). CMM defaults to
+`~/nsh/TYPESCRIPT/concept-map-maker`. Use `--cmm PATH` for a different checkout.
+Follow CMM's install guide for Node, Playwright Chromium and pypdf.
 
-Each CSV produces a single Letter page in `output/concept_maps/pdf/`. CMM chooses the
-orientation, layout, shape and palette. The batch checks for selectable text before it
-replaces the previous PDFs. If validation fails, fix the named CSV and run the command again.
+The default produces one Letter PDF per CSV in `output/concept_maps/pdf/`. Use
+`--format svg` for SVGs in `output/concept_maps/svg/` or `--format both` for matching
+copies. CMM starts its local preview for the batch and closes it afterward. It checks
+the worked examples, chooses the orientation, layout, shape and palette, and verifies
+selectable text in each requested PDF before replacing previous exports. If a check
+fails, fix the named CSV and run the command again.
 
 `output/concept_maps/depth_report.csv` counts bubbles at each distance from the origin.
 For example, `1 4 8 12 6` means one main concept, four bubbles one arrow away, eight two

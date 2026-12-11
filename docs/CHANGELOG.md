@@ -2,6 +2,18 @@
 
 ### Additions and New Features
 
+- Regenerate the 24 BIOL 301 PDFs and matching SVGs with Concept Map Maker's new
+  branch placement and arrow refinement. Record the print checks in
+  `output/concept_maps/layout_report.csv`, the comparison in `routing_report.csv`
+  and three examples in `arrow_comparison.pdf`.
+  Combine this batch in `output/concept_maps/BIOL301_W1_concept_maps.pdf`
+  with one bookmark per abstract for review.
+- Resolve the conflicting batch instructions in this log and the usage guide.
+  Document CMM's local preview, selectable PDF text checks and SVG output.
+
+- Delegate the worked-example checks, rendering and depth report to Concept Map Maker.
+  Keep PDF as the default for `./deck_tools.py concept-maps` and add `--format svg`
+  and `--format both`. Move the graph tests to Concept Map Maker with the checks.
 - Regenerate 24 BIOL 301 Letter PDFs with Concept Map Maker's refinement pass.
   Save the print measurements and a one-time before-and-after comparison in
   `output/concept_maps/layout_report.csv` and `output/concept_maps/refinement_report.csv`.
