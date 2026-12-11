@@ -23,6 +23,55 @@ color-theme: genetics
 
 ## Choose one paper that you can return to for W3, W4, W5, and W6.
 
+=== layout: subsection
+
+# Recall the Parts of a Paper
+
+=== layout: prompt
+
+# What Are the Sections of a Research Paper?
+
+@prompt
+
+From memory, name the five main sections you expect to see in a research paper.
+
+@examples
+
+- What five other parts might you find?
+- Compare your list with a partner.
+
+@speaker-notes
+
+Ask students to write their own list before comparing. Collect answers from the room before advancing or opening the sample paper. Ask what each section helps a reader find.
+
+=== layout: two-panels
+
+# Sections and Other Parts of a Research Paper
+
+@left
+
+*Five main sections*
+
+- Abstract
+- Introduction
+- Methods
+- Results
+- Discussion
+
+@right
+
+*Five other parts*
+
+- Title
+- Author list
+- References
+- Acknowledgments
+- Supplemental material
+
+@speaker-notes
+
+Compare both lists with the students' answers. Ask which section they would check for what the authors did and which one reports what the authors found. A journal may use labels such as Experimental Procedures, combine sections, or link supplemental material separately. Students will look for these parts in a real paper during the walkthrough.
+
 === layout: two-panels
 
 # What W2 Requires
@@ -103,6 +152,80 @@ Then open the abstract. Do not select a paper only because its title sounds inte
 @speaker-notes
 
 Use quotation marks around an exact phrase only when that phrase matters. Add or remove one term at a time so you can see what it changes.
+
+=== layout: subsection
+
+# Read Candidates With a Purpose
+
+=== layout: one-panel
+
+# Make a First-Pass Reading Map
+
+@body
+
+Before committing to a full reading, locate four things:
+
+1. The biological question in the title, abstract, or introduction
+2. The system and comparison in the Methods or figure legend
+3. One result in a figure or table
+4. The authors' answer in the abstract or discussion
+
+Write one short note for each. Open the full paper to check anything you could not find in the abstract.
+
+@citation
+
+Lebrun (2007), chs. 11-12. Zeiger (2000), ch. 10.
+
+@speaker-notes
+
+This is a screening pass, not a substitute for reading the complete paper. The map helps students decide whether the paper supplies usable material for later assignments. Remind them that a question may be implicit in an abstract, so they can look to the introduction when needed.
+
+=== layout: two-panels
+
+# Keep Notes That Let You Return to the Paper
+
+@left
+
+*Record the evidence*
+
+- Exact article title, authors, year, and DOI
+- Search terms that found the paper
+- One figure number and its one-sentence result
+
+@right
+
+*Record your questions*
+
+- A word or method to define
+- A result you want to understand
+- A related paper to inspect later
+
+@citation
+
+Lebrun, _Scientific Writing: A Reader and Writer's Guide_ (2007), ch. 5.
+
+@speaker-notes
+
+Students can use a document, reference manager, or notebook. The important feature is that their notes distinguish what the paper says from what they need to learn. A complete citation and DOI prevent a useful source from becoming a lost browser tab.
+
+=== layout: one-panel
+
+# Use References to Improve the Search
+
+@body
+
+- Read a review article to learn vocabulary, then locate a primary study it cites.
+- Follow a useful primary paper's references for background or methods.
+- Use a database's related-article or cited-by links to find another candidate.
+- Screen every new result again. A citation link does not prove that the linked paper fits W2.
+
+@citation
+
+Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), ch. 9.
+
+@speaker-notes
+
+This gives students a route when a topic search produces too many broad results. A review can be a productive starting point even though it cannot be the W2 submission.
 
 === layout: section
 
@@ -232,6 +355,25 @@ Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/
 
 # Make Your Choice and Submit It
 
+=== layout: one-panel
+
+# Test Whether the Paper Can Carry W3 Through W6
+
+@body
+
+| Later Assignment | Evidence to Find Now |
+| --- | --- |
+| W3 concept map | A clear question and linked ideas |
+| W4 experimental drawing | A figure with a traceable method |
+| W5 data interpretation | A graph or table with labeled variables |
+| W6 next experiment | A conclusion or limitation that raises a question |
+
+Use the table to compare candidates that meet the W2 requirements.
+
+@speaker-notes
+
+Students do not need to understand every detail at this stage. They need enough evidence to know that the paper offers an experimental path and data they can revisit. A short paper can work if it still has enough experimental detail and figure evidence.
+
 === layout: prompt
 
 # Candidate Comparison
@@ -242,11 +384,11 @@ With a partner, compare two papers you found. For each paper, point to evidence 
 
 @examples
 
-- Where is the Methods section?
-- What figure would you want to understand by W4?
+- Where are the Methods and Results?
 - What cellular or molecular biology question does it address?
 - Can you obtain a complete PDF?
-- Which one would you be willing to work on for the rest of the semester?
+- Can it supply a W4/W5 figure and a W6 question?
+- Would you use it for the rest of the semester?
 
 === layout: one-panel
 

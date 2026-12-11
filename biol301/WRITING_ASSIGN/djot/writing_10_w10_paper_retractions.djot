@@ -1,0 +1,479 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W10: Paper Retractions
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Find an article's publication status and its linked notice.
+- Separate a retraction, a correction, and a misconduct finding.
+- Use the source closest to a claim when describing why a paper changed status.
+- Write a short, defensible assessment of how the paper should be used now.
+
+=== layout: section
+
+# Retractions Are Part of the Research Record
+
+## Check what the journal published
+
+=== layout: one-panel
+
+# What Does a Retraction Mean?
+
+@body
+
+A retraction is a journal's action on a published item. It tells readers that the article should no longer serve as part of the reliable published record in its original form.
+
+Questions about responsibility and the underlying science require evidence from an investigation or later research.
+
+@citation
+
+COPE retraction guidelines. https://doi.org/10.24318/cope.2019.1.4
+
+=== layout: subsection
+
+# Four Labels, Four Different Questions
+
+=== layout: one-panel
+
+# Read the Status Label
+
+@body
+
+| Record Label | What It Changes | What to Verify |
+| --- | --- | --- |
+| Correction | A published detail | Does it change the conclusion? |
+| Expression of concern | An unresolved issue | Has a later notice appeared? |
+| Retraction | The item as published | What reason and scope does the notice state? |
+| Misconduct finding | A conduct conclusion | Who made it, and what did it find? |
+
+@citation
+
+COPE retraction guidelines. https://doi.org/10.24318/cope.2019.1.4
+
+=== layout: two-panels
+
+# Precise Language Protects Your Reader
+
+@left
+
+[*Evidence-supported*]{underline=true}
+
+- "The journal retracted the article."
+- "The notice says the results could not be supported."
+- "An institutional report found a specific finding."
+
+@right
+
+[*Too broad without more evidence*]{underline=true}
+
+- "Everything in this area is false."
+- "All authors committed fraud."
+- "The retraction proves the opposite claim."
+
+@speaker-notes
+
+Ask students which source would be needed for each sentence in the left panel. Emphasize that careful wording is not evasive; it tells the reader exactly what the source establishes.
+
+=== layout: subsection
+
+# A Quick Evidence Check
+
+=== layout: one-panel
+
+# Practice: Which Sentence Can You Support?
+
+@body
+
+You locate a journal retraction notice but no institutional investigation.
+
+1. "The paper has been retracted by the journal."
+2. "The authors intentionally fabricated the data."
+3. "The field has disproved the underlying hypothesis."
+
+Which sentence is supported by the notice alone? For the other two, name the additional kind of evidence you would need.
+
+@speaker-notes
+
+Sentence 1 is supportable. Sentence 2 requires a reliable conduct finding, not an inference from status. Sentence 3 requires relevant follow-up evidence, not merely a withdrawal notice.
+
+=== layout: section
+
+# Find the Best Source for Each Claim
+
+## A status check is a small research workflow
+
+=== layout: one-panel
+
+# Follow the Links in This Order
+
+@body
+
+1. Record the paper's title, authors, journal, year, and DOI.
+2. Open the publisher's article page and linked correction, concern, or retraction notice.
+3. Check an indexing record such as PubMed for linked notices and status labels.
+4. Use a database or reporting source to locate leads, then verify the key claim in the original notice or investigation.
+5. Read later independent evidence before making a claim about the broader scientific question.
+
+@speaker-notes
+
+The DOI is useful because titles can change punctuation and author names can be ambiguous. Model opening the original article and the notice as separate records.
+
+=== layout: subsection
+
+# What Each Source Is For
+
+=== layout: two-panels
+
+# Use a Source for Its Proper Job
+
+@left
+
+[*Primary record*]{underline=true}
+
+- Publisher notice: official status and stated reason
+- Original paper: claim and methods as published
+- Investigation report: a specific conduct finding
+- Later study: evidence about the question after the paper changed status
+
+@right
+
+[*Discovery and context*]{underline=true}
+
+- PubMed: links among article and notices
+- Retraction Watch Database: search lead and structured record
+- Reporting or a blog: context, questions, and leads to inspect
+
+@citation
+
+Retraction Watch Database User Guide. https://retractionwatch.com/retraction-watch-database-user-guide/
+
+=== layout: one-panel
+
+# Find a Notice With Retraction Watch
+
+@body
+
+Search by DOI when you have it. You can also search by author, title, journal, or PMID. The database covers retractions more thoroughly than corrections and expressions of concern.
+
+For your paper, use the database to find the record, then cite the journal's official notice for the status and stated reason.
+
+@citation
+
+Retraction Watch Database search. https://retractiondatabase.org/
+
+=== layout: subsection
+
+# A Blog Post Can Raise a Testable Question
+
+=== layout: two-panels
+
+# Blacklight Found Matches to Generated Numbers
+
+@left
+
+In December 2026, Blacklight reported 500 papers with published values matching the output of pseudorandom-number generators.
+
+Blacklight found no disclosure of simulation in those papers and no editorial notices in Crossref at the time of the report.
+
+@right
+
+![Original Blacklight article artwork showing a sequence of pseudorandom numbers and the article headline.](assets/w10_blacklight_rng_report.png)
+
+@citation
+
+Blacklight report. https://blacklight.science/posts/papers-report-rng-data/
+
+@speaker-notes
+
+Explain that using the same generator, settings, and seed can reproduce a sequence. Simulation is a legitimate method when reported accurately. Have students say which source they would consult for a journal action and which source they would need to attribute a conduct finding.
+
+=== layout: two-panels
+
+# Worked Evidence Check: A Reported Pattern
+
+@left
+
+*Claim you see online*
+
+"The values match a common random-number-generator sequence, so this article is fraudulent."
+
+*What the claim gives you*
+
+A lead: inspect the reported values and how the comparison was made.
+
+@right
+
+*Questions before you write*
+
+- Is the pattern reproducible from the described analysis?
+- Are raw data and code available?
+- Has the journal issued a notice?
+- Is there a formal finding that supports a claim about intent?
+
+@speaker-notes
+
+Have pairs revise the online claim into one sentence that clearly separates the reported observation from a conclusion about intent.
+
+=== layout: section
+
+# Worked Case: The Retracted STAP Papers
+
+## Compare the original claim, the notice, and later evidence
+
+=== layout: one-panel
+
+# What Was the Original Claim?
+
+@body
+
+One 2014 Nature article reported that a strong external stimulus could reprogram mammalian somatic cells into pluripotent cells, a proposed phenomenon called stimulus-triggered acquisition of pluripotency (STAP).
+
+As you read, record what cells the study started with and what cell identity the authors claimed afterward.
+
+@citation
+
+Original article. https://doi.org/10.1038/nature12968
+
+=== layout: subsection
+
+# Read the Official Notice Closely
+
+=== layout: two-panels
+
+# What the Retraction Notice Establishes
+
+@left
+
+*Status*
+
+Nature published a retraction note for the original STAP article in July 2014.
+
+*Stated basis*
+
+The notice describes multiple errors, says they impaired the study's credibility as a whole, and says the authors could not say without doubt that the reported phenomenon was real.
+
+@right
+
+*Evidence to follow up*
+
+To assess the original biological claim, look for later work examining the identity of the purported STAP cells.
+
+@citation
+
+Nature retraction notice. https://doi.org/10.1038/nature13598
+
+=== layout: one-panel
+
+# Source Roles in the STAP Case
+
+@body
+
+| Source | Appropriate Claim |
+| --- | --- |
+| Original Nature article | What the authors reported and claimed in 2014 |
+| Nature retraction note | The article's retracted status and the journal notice's stated rationale |
+| RIKEN committee report | The committee's findings about issues it investigated |
+| Later independent work | Whether later evidence supports the original biological claim |
+
+@citation
+
+RIKEN committee report. https://www.riken.jp/en/news_pubs/news/2014/20141226_1/index.html
+
+=== layout: subsection
+
+# Move From Status to Scientific Assessment
+
+=== layout: two-panels
+
+# A Defensible Paragraph Has Boundaries
+
+@left
+
+*Overclaim*
+
+"The STAP papers were retracted, proving that stress can never change cell identity."
+
+This substitutes a publication-status fact for a broad biological conclusion.
+
+@right
+
+*Defensible assessment*
+
+"Nature retracted the 2014 STAP report after multiple errors impaired its credibility. The retracted article should not be used as evidence that the reported STAP phenomenon is established. Any broader claim needs independent evidence."
+
+@citation
+
+Nature retraction notice. https://doi.org/10.1038/nature13598
+
+=== layout: one-panel
+
+# Add Later Evidence Carefully
+
+@body
+
+A 2015 analysis traced the purported STAP stem-cell lines to embryonic stem cells. The analysis also found contributions from embryonic stem cells in the mice and tumors reported as having come from STAP cells.
+
+This gave an alternative explanation for the results. Cite the analysis when discussing the cells' origin.
+
+@citation
+
+Konno et al., follow-up analysis. https://doi.org/10.1038/nature15366
+
+=== layout: subsection
+
+# Your Turn: Trace, Then Write
+
+=== layout: one-panel
+
+# Evidence Exercise: Build a Claim Map
+
+@body
+
+For the STAP case, match each statement to the source that should support it.
+
+1. The original article is retracted.
+2. The published authors claimed a particular reprogramming phenomenon.
+3. A committee made a finding about research conduct.
+4. A later paper tested whether the proposed cell lines had the reported origin.
+
+Then underline the words in each statement that keep the claim limited to what the source can show.
+
+@speaker-notes
+
+Suggested map: 1, Nature retraction notice; 2, original article; 3, RIKEN report; 4, Konno et al. Ask students to point to the evidence for each verb they choose.
+
+=== layout: subsection
+
+# Compare a Second Biotech Case
+
+=== layout: two-panels
+
+# The S&#233;ralini Study Was Republished
+
+@left
+
+*Original journal*
+
+_Food and Chemical Toxicology_ retracted the rat feeding study. The editor judged the tumor and mortality findings inconclusive given the group sizes and the rat strain.
+
+@right
+
+*Republication*
+
+_Environmental Sciences Europe_ republished the study in 2014 under a different DOI. Check the status of the version you cite.
+
+@citation
+
+Retraction notice. https://doi.org/10.1016/j.fct.2013.11.047
+Republication. https://doi.org/10.1186/s12302-014-0014-5
+
+=== layout: one-panel
+
+# Find the DOI Behind the Headline
+
+@body
+
+Read Retraction Watch's coverage of the republication. Then open the two records from the previous slide.
+
+1. Which DOI belongs to the retraction notice?
+2. Which DOI belongs to the republished study?
+3. What reason did the original editor give for retracting the study?
+
+@citation
+
+Retraction Watch, S&#233;ralini republication. https://retractionwatch.com/2014/06/24/retracted-seralini-gmo-rat-study-republished/
+
+@speaker-notes
+
+The original article has its own DOI, https://doi.org/10.1016/j.fct.2012.08.005. Ask students to distinguish that DOI from the two linked on the preceding slide. The notice also reports that the review found no evidence of fraud or intentional misrepresentation. Keep that statement scoped to what the editor's review found.
+
+=== layout: section
+
+# W10 Writing Assignment
+
+## Write a concise status-and-evidence assessment
+
+=== layout: one-panel
+
+# Your W10 Deliverable
+
+@body
+
+Choose one research article with a published retraction notice. Prepare a short assessment that includes:
+
+1. The full citation and DOI for the original article.
+2. A link to the official journal notice and its status label.
+3. A 1-2 sentence description of the original claim in your own words.
+4. A 2-3 sentence account of what the notice says, using careful attribution.
+5. One source that helps assess what the status change means for the broader research question.
+6. A final paragraph explaining how you would use and cite the original paper now.
+
+@speaker-notes
+
+Students can use the Retraction Watch Database to locate a case. Have them include the publisher's notice and one independent source that bears on the original question. If they cannot find follow-up research, have them identify a credible source about the study's specific design limitation.
+
+=== layout: subsection
+
+# Drafting Checklist
+
+=== layout: two-panels
+
+# Before You Submit, Check the Evidence Chain
+
+@left
+
+[*Record check*]{underline=true}
+
+- Original article and DOI identified
+- Official notice linked
+- Notice date and status checked
+- Each source has a distinct role
+
+@right
+
+[*Writing check*]{underline=true}
+
+- Original claim separated from later evidence
+- "Retraction" not used as a synonym for "misconduct"
+- No conclusion exceeds the cited evidence
+- Reader can follow your links
+
+=== layout: one-panel
+
+# Sentence Frame for a Defensible Assessment
+
+@body
+
+"The journal retracted the article on (date). According to the notice, (reason). I would cite the article to document (past claim or publication history), with its retracted status clear to the reader. To address the original research question, (independent source) contributes (specific evidence)."
+
+@speaker-notes
+
+Ask a partner to circle the source names and underline exactly what each one establishes.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Find the original paper, official notice, and later evidence as separate records.
+- Let each source support the claim it is qualified to support.
+- If you cite a retracted paper for its history, tell the reader it was retracted.
+- Careful attribution is the core of a credible scientific assessment.
+
+=== layout: theend
+
+# THE END

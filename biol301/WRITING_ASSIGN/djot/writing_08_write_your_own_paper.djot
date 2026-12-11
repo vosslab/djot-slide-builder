@@ -15,7 +15,8 @@ color-theme: genetics
 
 - Turn lab records and data into a research report.
 - Write a figure legend, a Results paragraph, and a Discussion paragraph.
-- Check that every claim is supported by evidence.
+- Draft an abstract that matches the report.
+- Revise so a reader can trace each claim to evidence.
 
 === layout: section
 
@@ -61,6 +62,34 @@ BIOL 301 Lab Report Guide and full-report rubric.
 
 Ask students to open the original data and lab notebook. Show how a draft can start with a figure even though the report opens with an abstract.
 
+=== layout: two-panels
+
+# Outline the Answer Before You Draft
+
+@left
+
+*Write three lines*
+
+1. What did you test?
+2. Which measurement answers the question?
+3. How far does the answer apply?
+
+@right
+
+*Example from the seedling study*
+
+1. Compare shoot length in light and darkness.
+2. Use shoot length on day seven.
+3. Draw a conclusion for the seedlings under the tested conditions.
+
+@citation
+
+Paradis and Zimmerman (2002), _The MIT Guide to Science and Engineering Communication_, ch. 4.
+
+@speaker-notes
+
+Have students write three lines for their own lab before writing full paragraphs. In a lab with several outcomes, add a line for each outcome that bears on the question. Match the scope of the answer to what the records contain.
+
 === layout: one-panel
 
 # Organize a Report That Spans Several Labs
@@ -99,6 +128,32 @@ The archived GAPDH assignment grouped Methods and Results. Use the structure spe
 
 === layout: one-panel
 
+# Take the Reader From Background to Prediction
+
+@body
+
+| Job | Example From the Seedling Study |
+| --- | --- |
+| Introduce the measurement | Shoot length describes one aspect of seedling development. |
+| State the question | How does growing in light or darkness affect shoot length by day seven? |
+| Give the prediction | Dark-grown seedlings will have longer shoots than light-grown seedlings. |
+
+In your report, cite the prior finding that gives you a reason to expect your prediction.
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 4.
+
+@speaker-notes
+
+This miniature introduction models the order. A full lab introduction gives enough background to explain the prediction. Ask students which background sentence they would need to look up and which sentence states their own question.
+
+=== layout: subsection
+
+# Make the Methods Reproducible
+
+=== layout: one-panel
+
 # Methods: Write What You Actually Did
 
 @body
@@ -128,9 +183,35 @@ Simulated bean seedling study. In your paper, use the details recorded in your l
 
 Ask what the paragraph leaves unspecified for a real replication, such as the growth environment, light conditions, watering schedule or starting stage. Have students point to those details in their own records.
 
+=== layout: one-panel
+
+# Give Each Result a Matching Method
+
+@body
+
+| A Reader Sees This in Results | Find This in Methods |
+| --- | --- |
+| Six seedlings per condition | How units were assigned to conditions |
+| Shoot length in cm at day seven | When and how shoot length was measured |
+| A group mean | How that summary was calculated |
+
+If a sample was missing or excluded, account for it and explain the rule used.
+
+@citation
+
+Peat et al. (2002), _Scientific Writing: Easy When You Know How_, ch. 3.
+
+@speaker-notes
+
+Have a partner point to a reported number and find the sentence explaining how it was obtained. For the class's own report, use the actual records and current rubric to decide what belongs in the description.
+
 === layout: section
 
 # Present and Interpret the Evidence
+
+=== layout: subsection
+
+# Write a Standalone Figure Legend
 
 === layout: big-image
 
@@ -172,6 +253,26 @@ Simulated bean seedling study.
 
 Number figures and tables separately in order of their first mention. The figure legend tells the reader how to read the panel. The Results text points out the pattern. Ask what would be redundant if you printed the same data as both a figure and a table.
 
+=== layout: two-panels
+
+# Can a Partner Read the Figure on Its Own?
+
+@left
+
+*Cover the Results text*
+
+Hand your partner the figure and legend. Ask them to identify the groups, measurement, units, and time point.
+
+@right
+
+*Ask about the marks*
+
+Can they explain what each dot, line, or error bar represents? Can they tell how many independent samples contributed?
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 8.
+
 === layout: subsection
 
 # From Figure to Interpretation
@@ -196,6 +297,30 @@ Simulated bean seedling study.
 
 === layout: one-panel
 
+# Put the Finding First
+
+@body
+
+*Model Results paragraph*
+
+After seven days, shoots averaged 7 cm in darkness and 4 cm in light (Figure 1). Individual lengths ranged from 6 to 8 cm in darkness and from 3 to 5 cm in light, with six seedlings in each group.
+
+The first sentence gives the main comparison. The second tells the reader how much the measured values varied.
+
+@citation
+
+Simulated seedling data. Zeiger (2000), chs. 3 and 6.
+
+@speaker-notes
+
+Ask students what the direct comparison adds beyond "Figure 1 shows the effect of light." In their own reports, they can use the summary of variation appropriate to the data and required analysis. This model describes the sample and reports no inferential test.
+
+=== layout: subsection
+
+# Explain What the Evidence Can Support
+
+=== layout: one-panel
+
 # Discussion: Explain What the Result Supports
 
 @body
@@ -211,6 +336,49 @@ Simulated bean seedling study.
 @speaker-notes
 
 For the full Discussion, connect findings to earlier studies with citations and describe a specific limitation that affects interpretation. Here only one time point was measured. Ask students what kind of claim about growth rate, biomass, or other plant species would need different evidence.
+
+=== layout: one-panel
+
+# Connect Your Finding to a Prior Study
+
+@body
+
+1. State the answer your own results support.
+2. Find a published result using a related measurement and cite it.
+3. Compare the organism, conditions, and measurement in both studies.
+4. Explain how one of those details could affect the comparison.
+
+*Try it.* A paper reports seedling dry mass. Which part of our shoot-length result can you compare directly?
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 7.
+
+@speaker-notes
+
+The two outcomes describe different aspects of development. A student can connect the research questions and explain the difference in measurement. Ask students to locate the figure or table supporting the published result they cite.
+
+=== layout: one-panel
+
+# Explain How a Limitation Changes the Conclusion
+
+@body
+
+| What We Did | What Remains Open |
+| --- | --- |
+| Measured at day seven | When the groups began to differ |
+| Measured shoot length | Whether dry mass also differed |
+| Used bean seedlings | Whether other species respond similarly |
+
+Choose one limit that matters to your conclusion. Name a follow-up that would address it.
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 7.
+
+@speaker-notes
+
+For a growth-rate question, ask students to specify the time points they would measure. For an unexpected result in their own experiment, have them report what they observed, then give a plausible explanation and the evidence needed to test it.
 
 === layout: section
 
@@ -288,6 +456,10 @@ Ask students to give a direction where justified. For example, a dilution made w
 
 # Complete and Review the Report
 
+=== layout: subsection
+
+# Write the Abstract and Title
+
 === layout: one-panel
 
 # Write the Abstract Last
@@ -302,6 +474,20 @@ In one short paragraph, tell the reader:
 4. What conclusion that result supports.
 
 Use the current rubric's word limit. In the BIOL 301 guide, the abstract is a single paragraph without citations, tables, or figures.
+
+=== layout: one-panel
+
+# Read the Abstract as a Standalone Paragraph
+
+@body
+
+We tested whether growing in darkness affects bean seedling shoot length. Twelve seedlings were assigned at random to light or darkness, and shoot length was measured after seven days. Mean shoot length was 7 cm in darkness and 4 cm in light. These results support greater shoot elongation in darkness under the tested conditions.
+
+Find the question, approach, result, and conclusion. Check the numbers against Figure 1 and the Results.
+
+@citation
+
+Simulated seedling study. Lebrun (2007), _Scientific Writing: A Reader and Writer's Guide_, ch. 11.
 
 === layout: one-panel
 
@@ -330,6 +516,28 @@ Use the current rubric's word limit. In the BIOL 301 guide, the abstract is a si
 - Write the explanation in your own words.
 - Match each in-text citation to a reference entry.
 - Follow the lab's required citation style.
+
+=== layout: two-panels
+
+# Cite the Specific Finding You Compare
+
+@left
+
+*In your notes*
+
+- Record the figure, table, or passage supporting the finding.
+- Write what was measured and under which conditions.
+
+@right
+
+*In your draft*
+
+- Paraphrase the finding and place the citation beside it.
+- Explain separately how it relates to your own result.
+
+@speaker-notes
+
+Ask students to mark which words describe the published study and which describe their own. If the source was a starting point for finding a paper, have students open and verify the relevant result before citing the paper itself.
 
 === layout: subsection
 
@@ -368,6 +576,51 @@ Adapted from the BIOL 301 Results-only peer-review rubric.
 @speaker-notes
 
 For Lab 3, can the reviewer locate the original sample concentration rather than a diluted concentration or an absorbance? For another lab, substitute its requested outcome. If a table is split across pages, check that the entries and headings can still be read together.
+
+=== layout: subsection
+
+# Revise the Argument and the Sentences
+
+=== layout: one-panel
+
+# Outline the Draft You Actually Wrote
+
+@body
+
+1. Give each paragraph a one-sentence label in the margin.
+2. Read the labels in order. Do they lead from the question to the answer?
+3. Move evidence beside the claim it supports. Split paragraphs doing two jobs.
+4. Then edit the sentences and check names, units, and figure numbers.
+
+@citation
+
+Paradis and Zimmerman (2002), _The MIT Guide to Science and Engineering Communication_, ch. 5.
+
+@speaker-notes
+
+Model this with two paragraphs from a lab draft. Ask a partner to write their own labels, then compare them with what the author meant each paragraph to do.
+
+=== layout: two-panels
+
+# Make the Comparison Easy to Find
+
+@left
+
+*Draft*
+
+"A difference in the length of the shoots between the two groups was observed at the end of the study."
+
+@right
+
+*Revision*
+
+"On day seven, shoots in darkness averaged 3 cm longer than shoots in light (Figure 1)."
+
+Name the groups, place them next to the comparison, and give its size.
+
+@citation
+
+Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 2.
 
 === layout: section
 

@@ -1,0 +1,315 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W9: Data Visualization
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Identify a figure's question, measurements, and visual encodings.
+- Find design choices that obscure or exaggerate a result.
+- Redesign a figure and explain what changed in a short paragraph.
+
+=== layout: section
+
+# Read the Display
+
+=== layout: two-panels
+
+# Why Do Two Degrees Look So Big?
+
+@left
+
+In the December 5 Advent Calendar example, five days reach 92&nbsp;&deg;F and two reach 94&nbsp;&deg;F. The taller bars make the warmer days look dramatically different.
+
+- How large is the actual temperature difference?
+- How does the axis affect what you see?
+
+@right
+
+![FOX 8 weather broadcast with five 92-degree days shown as short bars and two 94-degree days shown as tall bars.](assets/w9_advent_dec05_temperature.jpg)
+
+@citation
+
+FOX 8 via Tennant and Engzell, Dec. 5. https://bsky.app/profile/pwgtennant.bsky.social/post/3n3w55ufotk26
+
+@speaker-notes
+
+Ask for the numerical difference before discussing why it looks larger. The original image is low resolution, so read the printed highs aloud. Use the next slides to practice with a simulated biology example.
+
+=== layout: subsection
+
+# What the Scale Says
+
+=== layout: one-panel
+
+# Sketch the Same Data on Two Scales
+
+@body
+
+| Condition | Seeds Germinated by Day 7 |
+| --- | --- |
+| A | 92 of 100 |
+| B | 94 of 100 |
+
+Sketch bars for A and B on a 90% to 96% axis. Then sketch the bars on a 0% to 100% axis. Compare how tall B looks relative to A.
+
+@speaker-notes
+
+Keep the plot height and bar width the same in both sketches. Ask students to predict which comparison looks larger before they draw it.
+
+@citation
+
+Simulated seed counts. One hundred seeds per condition.
+
+=== layout: one-panel
+
+# Read the Numbers and the Marks
+
+@body
+
+- Condition A had 92 of 100 seeds germinate.
+- Condition B had 94 of 100 seeds germinate.
+- The difference was *2 percentage points* in this sample.
+- Starting the bars at 90% makes their visible lengths 2 and 4 units.
+
+@speaker-notes
+
+Ask which property carries the values. In a bar chart, viewers read bar length against a baseline. With the truncated scale, 4 divided by 2 is twice as long on screen. The underlying proportions, 94 and 92 percent, are close. This example is descriptive and gives no test of a treatment effect.
+
+@citation
+
+Tufte, ch. 2. https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/
+
+=== layout: one-panel
+
+# When a Zoomed Scale Helps
+
+@body
+
+- Use zero as the baseline when bar length represents the value.
+- Use labeled dots or a line when the position or change is what matters.
+- Show the ticks and limits clearly on an enlarged view.
+- Use the same scale across panels when readers need to compare magnitudes.
+
+@citation
+
+Knaflic, ch. 2. https://doi.org/10.1002/9781119055259
+
+@speaker-notes
+
+A small change may be scientifically important. Ask students when a dot plot with a narrow scale or a clearly labeled inset would make sense. Comparable panels can also have separate scales for separate questions if readers are told what they can compare.
+
+=== layout: section
+
+# Show What Was Measured
+
+=== layout: one-panel
+
+# Choose the Display for the Question
+
+@body
+
+| Question | Display to Try |
+| --- | --- |
+| How many are in each category? | Bars from zero |
+| How do measurements vary within groups? | Individual dots |
+| How did a measure change over time? | A time-series line |
+| How are two measurements related? | A scatter plot |
+
+@citation
+
+Lau, Gonzalez, and Nolan, _Learning Data Science_, ch. 11. https://learningds.org/ch/11/viz_intro.html
+
+=== layout: subsection
+
+# The Mean Can Hide Variation
+
+=== layout: one-panel
+
+# Which Group Has More Variable Shoots?
+
+@body
+
+| Group | Mean (cm) | Individual Shoot Lengths (cm) |
+| --- | --- | --- |
+| A | 5 | 4, 4, 5, 5, 6, 6 |
+| B | 5 | 1, 2, 4, 6, 8, 9 |
+
+Compare the mean column with the individual lengths. Which difference would two mean bars hide?
+
+@speaker-notes
+
+Ask pairs to sketch the means as two bars, then sketch the six observations per group as dots on the same vertical scale. Ask how they can show repeated values without hiding dots. This slide supplies the values for both sketches.
+
+@citation
+
+Simulated data, six seedlings per group. See Weissgerber et al. (2015). https://doi.org/10.1371/journal.pbio.1002128
+
+=== layout: two-panels
+
+# Write What the Figure Can Show
+
+@left
+
+*Caption*
+
+Shoot lengths from six seedlings in each group. Each dot represents one seedling. Horizontal lines show group means.
+
+@right
+
+*Results sentence*
+
+Both groups averaged 5 cm. Lengths spanned 4 to 6 cm in Group A and 1 to 9 cm in Group B.
+
+@speaker-notes
+
+Ask how much would be lost if an article supplied only the means. Ask students what makes a seedling an independent sample. In a paired study, identify which points were measured on the same individual and consider connecting those points.
+
+=== layout: subsection
+
+# Label What the Marks Mean
+
+=== layout: two-panels
+
+# Explain Any Error Bars
+
+@left
+
+*Spread of the observations*
+
+A standard deviation (SD) describes how spread out the individual values are.
+
+@right
+
+*Precision of an estimate*
+
+A standard error (SE) or confidence interval can summarize uncertainty in an estimated mean.
+
+@speaker-notes
+
+Ask students to find the actual definition in a legend and state the sample size. If the caption says confidence interval, record the level and how it was constructed when that is available. Overlap of unlabeled bars alone cannot settle whether a difference is statistically meaningful.
+
+=== layout: two-panels
+
+# What Would You Check Before Interpreting the Marks?
+
+@left
+
+In the December 3 Advent Calendar example, the marks above the columns resemble error bars.
+
+- Does the caption define the marks?
+- Does it give a sample size and say what was counted?
+- Where would you look for the calculation or original data?
+
+@right
+
+![Bar chart of electrical current with a serif T resting above each of five bars.](assets/w9_advent_dec03_error_bars.jpg)
+
+@citation
+
+Tennant and Engzell, Advent Calendar, Dec. 3. https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z
+
+@speaker-notes
+
+Look closely at the serifs at both ends of each mark. Ask students to describe what they see, then say what they would need to verify what the mark represents. The post links to the paper, which also lets students practice the W10 status check.
+
+=== layout: section
+
+# Redesign a Figure
+
+=== layout: one-panel
+
+# Start From the Underlying Data
+
+@body
+
+1. Choose a figure from your W5 paper or use the W9 practice data.
+2. Identify the scientific question, comparison, and values available.
+3. Choose marks, scales, and labels that make that comparison clear.
+4. Write a caption that defines the values, groups, and marks.
+
+@speaker-notes
+
+Students may reconstruct a published panel from an accessible table or supplement. If the paper gives only summary values, students can redesign the summary and explain what remains unknown. If they read approximate values off a graph, ask them to label the values as approximations.
+
+=== layout: one-panel
+
+# Practice Data for a Redesign
+
+@body
+
+| Group | Six Shoot Lengths (cm) |
+| --- | --- |
+| A | 4, 4, 5, 5, 6, 6 |
+| B | 1, 2, 4, 6, 8, 9 |
+
+Make a figure that lets a reader compare both the typical length and how much the seedlings vary.
+
+@citation
+
+Simulated measurements for W9.
+
+=== layout: subsection
+
+# Check What Your Reader Sees
+
+=== layout: two-panels
+
+# Trade Figures With a Partner
+
+@left
+
+*For the reader*
+
+- Name the comparison.
+- Say what each mark represents.
+- State one finding with numbers and units.
+
+@right
+
+*For the author*
+
+- Check that text and marks are readable.
+- Add a group label if color carries the distinction.
+- State what the reader cannot infer from the available data.
+
+=== layout: one-panel
+
+# What to Submit for W9
+
+@body
+
+1. *Original display.* Give the source and figure number or identify the practice example.
+2. *Redesign.* Show your figure with labeled units, sample sizes when known, and a caption.
+3. *One paragraph.* Explain the problem you addressed, how the new display addresses it, and what conclusion the data support.
+
+@speaker-notes
+
+Ask students to be specific about the design choice, such as moving from an aggregate bar to individual dots, adding the comparison group, or restoring a zero baseline. A well-explained limitation is useful when the original data are unavailable.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Let the question guide the kind of display.
+- Make the scale, units, and marks easy to read.
+- Show individual measurements when they answer the question.
+- Keep the redesign faithful to the available evidence.
+
+=== layout: theend
+
+# THE END

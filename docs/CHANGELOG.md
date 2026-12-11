@@ -11,6 +11,12 @@
   bookmarks. Keep the original comic PNGs as local build inputs ignored by Git.
 - Add more BIOL 301 subsection slides at teaching transitions. Record about six slides as a
   reference for the median gap, with shorter gaps welcome.
+- Add BIOL 301 W9 on figure redesign and W10 on checking a paper's retraction status. Use local
+  copies of the original source images and editable tables for the W9 sketching exercises.
+- Expand BIOL 301 W2 and W8 from the science communication bookshelf. Add guided paper screening
+  and use the seedling study to model lab-report drafting, figure legends, interpretation, and revision.
+- Restore W2's opening recall activity on paper sections. Give students a slide for answering
+  before the list appears on the following slide.
 
 ### Behavior or Interface Changes
 
