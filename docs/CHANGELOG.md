@@ -64,6 +64,25 @@
   Document the original sources and the differences between archived W2 grading rules.
 - Enlarge the pituitary and ADH labels in the W1/W3 map repair. In W07, use the Bradford
   citation beside the published finding and ask students which sentence describes their own assay.
+- In W00 CREATE, put the assay name on its own line above the student questions. Give the
+  model answer its own slide so students can attempt the translation before the class discusses it.
+- In the W00 research-paper introduction, ask students to recall the parts of a paper before
+  showing the table of main sections.
+- In W1, put the question about the missing arrowhead on the slide with the climate change
+  map. Label the subsection "Repair the Links."
+- Thicken editable image-overlay arrows and enlarge their arrowheads for projection. In W1,
+  extend the climate-map arrow under the handwritten link label so students can see its direction.
+- Restore the full pollen and homeostasis maps in W1 so students can see the branches around
+  the links they are asked to read.
+- Restore the repeated W1/W3 Concept Map Requirements slide before and after the map examples.
+  Use the same criteria in the partner check and submission checklist.
+- Restore W2's advice to start in PubMed Central for a free article. Run the same search in
+  PubMed to compare what opens, then follow one PubMed record to the full paper in PMC.
+- Replace W2's submission prompt with a partner check. Students show the paper's date, topic,
+  original data, and complete PDF before deciding whether to send it for approval.
+- Use Genetics LECT14's worked-example pacing in W2, W4, W5, W6, and W07. Show the steps
+  up front and mark them as students screen a paper, reconstruct an experiment, fill in the
+  worksheet, plan a follow-up, or turn a lab reading into a Results paragraph.
 
 ### Decisions and Failures
 
@@ -76,7 +95,7 @@
 
 ### Developer Tests and Notes
 
-- Rebuild all ten BIOL 301 classroom PDFs and editable ODPs. Across 283 visible slides, the
+- Rebuild all ten BIOL 301 classroom PDFs and editable ODPs. Across 294 visible slides, the
   longest stretch without a visual, table, or student activity is three content slides.
 
 ## 2026-12-10

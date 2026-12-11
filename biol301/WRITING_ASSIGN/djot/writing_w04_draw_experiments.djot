@@ -44,6 +44,8 @@ You will use this work to complete the W5 worksheet.
 The authors may use the same method in several experiments. For each cartoon, check that
 the steps and comparison match the figure you chose.
 
+=== include: originals/w4_work_through_one_figure.djot
+
 === layout: subsection
 
 # Read and Annotate the Figure
@@ -53,6 +55,8 @@ the steps and comparison match the figure you chose.
 # Start With the Readout
 
 @left
+
+[*Step 1: Read the figure and caption*]{color=#D40000}
 
 Read the figure before you chase the Methods.
 
@@ -79,6 +83,8 @@ slide. Ask what the graph tells them directly and what they still need to find i
 # Read the Methods Words
 
 @left
+
+[*Step 2: Trace unfamiliar words to Methods*]{color=#B74300}
 
 *From the sample report's Methods, paraphrased*
 
@@ -122,11 +128,13 @@ Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods, p
 
 @right
 
-- Start with BSA standards of known concentration.
-- Make a set of serial dilutions.
-- Assay the dilutions and read absorbance at 595 nm.
-- Plot concentration against absorbance and fit the standard curve.
-- Use the curve to estimate an unknown sample only within its usable range.
+[*Step 3: Sketch the steps*]{color=#007A00}
+
+- Start with known BSA standards.
+- Make serial dilutions.
+- Assay each dilution at 595 nm.
+- Plot concentration against absorbance.
+- Use the usable part of the curve to estimate an unknown.
 
 @citation
 
@@ -141,6 +149,8 @@ Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods an
 # Turn the Graph Title Into a Finding
 
 @left
+
+[*Step 4: Write what the figure tests*]{color=#003FFF}
 
 [*Figure title*]{underline=true}
 
@@ -162,6 +172,8 @@ Within the usable range, higher BSA concentrations gave higher absorbance readin
 
 @body
 
+[*Step 4: Write what the figure tests*]{color=#003FFF}
+
 *Question.* Within the usable range of the assay, how does BSA concentration relate to absorbance at 595 nm?
 
 *Prediction.* BSA standards with higher concentrations will produce higher absorbance readings.
@@ -182,6 +194,8 @@ the experiment tested. For descriptive work, have them state what the researcher
 === layout: question-ask
 
 # Could a Classmate Follow Your Drawing?
+
+=== include: originals/w4_work_through_one_figure.djot
 
 === layout: one-plus-two-panels
 
@@ -227,10 +241,13 @@ Pick a different experiment. A repeated method can still support a distinct comp
 
 @right
 
-1. Read the caption and Results paragraph.
-2. Use Methods to fill in the steps the figure leaves out.
-3. Draw the cartoon and add labels a classmate can follow.
-4. Rewrite the figure title and put the hypothesis or question above it.
+[*1. Read the figure and caption*]{color=#D40000}
+
+[*2. Trace it to Methods*]{color=#B74300}
+
+[*3. Draw and annotate*]{color=#007A00}
+
+[*4. Write what it tests*]{color=#003FFF}
 
 @speaker-notes
 

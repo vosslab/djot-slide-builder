@@ -6,19 +6,22 @@ The W1-W6 assignment source is `../old/writing_assignment-2024.odt`.
 Add the current term's dates, points, and assignment links before class.
 The filenames use two-digit labels so W09 sorts before W10. W00 marks the two introductions.
 Local builds read original visuals from ignored JPEG and PNG files under `assets/`.
-The archived presentations and assignment handouts are in the sibling `old/` folder.
+The assignment handout, 2024 presentation files, and lab handouts are in `../old/`.
+The dated W1 packets are in `../old/abstracts/`. The teaching examples and scoring files are in
+`../old/sources/`. [VERSION_REVIEW.md](../old/VERSION_REVIEW.md) lists these files and the course
+archive locations for the earlier decks cited below.
 Use section and subsection dividers at topic or activity changes. About six slides is a
 reference for the median gap, and more frequent dividers are welcome.
 
-The current source series contains 303 authored slides, 283 visible slides, and 20 hidden
-slides. W07 has 57 visible slides and five hidden slides. Rebuild the ten ODPs and PDFs after
+The current source series contains 314 authored slides, 294 visible slides, and 20 hidden
+slides. W07 has 58 visible slides and five hidden slides. Rebuild the ten ODPs and PDFs after
 editing, then check the exported totals before class.
 
 | Deck | Source material and editorial choices |
 | --- | --- |
 | [writing_w00_intro_create_method.djot](writing_w00_intro_create_method.djot) | `CREATE_METHOD.pptx`, `awrite02b-writing_assign.odp`, `discuss01b-create_method.odp`, and `lect01b-create_method.odp` inform the first reading and the W1-W6 sequence. The five moves follow [Hoskins, Stevens, and Nehm (2007)](https://doi.org/10.1534/genetics.107.071183). |
 | [writing_w00_intro_parts_of_a_research_paper.djot](writing_w00_intro_parts_of_a_research_paper.djot) | `awrite03b-research_papers.odp` supplies the Jorge Cham panels and byline example. `discuss02-research_paper.odp` and `lect03c-research_papers.odp` inform figure reading. The evidence-tracing task uses [Huang et al. (2023), Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2). |
-| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` supplies the original maps. In W1, students choose one abstract from the supplied packet. The archived packet is `writing_assign1-abstracts_2024.odt`. W3 uses the W2-approved paper's abstract. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. |
+| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` supplies the original maps. In W1, students choose one abstract from the supplied packet. The packet is `../old/abstracts/writing_assign1-abstracts_2024.odt`. W3 uses the W2-approved paper's abstract. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. |
 | [writing_w02_find_a_paper.djot](writing_w02_find_a_paper.djot) | `awrite05b-W2-find_a_research_paper.odp` supplies the opening recall question. The 2024 handout supplies the paper-selection and submission criteria. Students screen the full paper in W2 and use its abstract in W3 after approval. |
 | [writing_w04_draw_experiments.djot](writing_w04_draw_experiments.djot) | `awrite11c-W4-drawings.odp` models working back from a figure to the experiment. Maleksetian and Huettel's Lab 3 report supplies the active BSA standard curve in Figure 1 and the Methods wording students decode. |
 | [writing_w05_interpret_data.djot](writing_w05_interpret_data.djot) | The CREATE analysis template supplies the worksheet order and distinguishes descriptive and experimental comparisons. Huang et al. Figure 1c-d supplies the descriptive marker-count practice and Figure 2a supplies the experimental comparison. Provide the current course worksheet separately. |
@@ -29,9 +32,18 @@ editing, then check the exported totals before class.
 
 ## Teaching sequence
 
+W00 asks students to name the parts of a research paper from memory before showing the table
+of main sections and the questions each section answers.
+
 W2 opens with the research-paper recall question and answer, then moves from the search hit
-to its byline, the full paper, and the approval decision. Students return to that paper's
+to the full paper, its byline, and the approval decision. Students return to that paper's
 abstract in W3. The W1/W3 map exercises keep each incomplete map ahead of its repair.
+
+The worked sequences take their pacing from Genetics LECT14. In W2 the table for one paper
+starts with the publication year and fills in the evidence before students screen their own
+candidate. W4 repeats the same steps when students move from the worked figure to their own
+cartoons. W5 uses the worksheet's item numbers, and W6 and W07 mark the steps through their
+proposal and lab-results examples.
 
 W4 follows the Lab 3 standard curve through its labels, the experiment that produced it, and
 the question or hypothesis that fits it. Students then sketch two distinct experiments from
@@ -80,8 +92,12 @@ and one GIF were converted to PNG.
 
 Slides 20-27 of `awrite02b-W1-concept_maps.odp` supply these examples. Ask students to identify
 the direction, verb phrase, or concept. The three original diagnosis questions from slides
-23-25 each have a separate answer page with a close-up. The pollen and ADH examples also
-enlarge the relevant links.
+23-25 each have a separate answer page with a close-up. The pollen and homeostasis examples
+show the full maps so students can see the branches around the links they read.
+
+The original deck repeats its full requirements on slides 20 and 28. The Djot deck shares
+[concept_map_requirements.djot](originals/concept_map_requirements.djot) between the slides
+before and after the map examples. The submission checklist applies those requirements again.
 
 | Original slide | Current task |
 | --- | --- |
@@ -95,6 +111,11 @@ enlarge the relevant links.
 | 27 | Move ADH from a linking phrase into its own concept bubble. |
 
 ## Byline and paper screening
+
+Original W2 slides 31-33 and the 2024 handout send students to PubMed Central first when
+they need a free full article. The current lesson runs the same search in PubMed and PubMed
+Central, then follows the Huang PubMed record to the full article in PMC.
+[National Library of Medicine comparison](https://support.nlm.nih.gov/knowledgebase/article/KA-03247/enus)
 
 W2 uses all three journal headers from slides 7-9 of `awrite05b-W2-find_a_research_paper.odp`.
 They also appear in `awrite03b-research_papers.odp`. Students follow Zhao's two affiliation

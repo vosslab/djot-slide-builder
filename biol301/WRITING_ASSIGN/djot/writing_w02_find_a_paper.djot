@@ -50,61 +50,54 @@ Ask where students would look to find what the authors did and what they found.
 
 @body
 
-- Find candidate papers in PubMed or PubMed Central.
+- Use PubMed Central for free full text and PubMed to broaden your search.
 - Use an article header to match authors to their labs and read an author note.
 - Check that a paper reports original research and fits W2.
 - Download and submit one complete PDF for approval.
 
+=== include: originals/w2_paper_search_steps.djot
+
 === layout: section
 
-# Find a Candidate
+# 1. Find a Candidate
 
 === layout: one-panel
 
-# What Paper Can You Choose?
+# PubMed vs. PubMed Central
 
 @body
 
-- Choose one *primary research article* published within the last 10 years. No review articles!!!
-- Look for a connection to cellular or molecular biology.
-- Make sure you can open the full paper and find Methods and Results.
-- Email me the complete PDF for approval.
+Both are free to search.
 
-@speaker-notes
-
-You'll use this one paper through W6. Look for a topic you want to understand even if the
-paper feels hard to read at first.
-
-=== layout: one-panel
-
-# Where Can You Search?
-
-@body
-
-{column-widths="1,2"}
-| Database | What You Can Open |
+| [PubMed Central (PMC)](https://pmc.ncbi.nlm.nih.gov/) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/) |
 | --- | --- |
-| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Article records and abstracts. Follow the full-text link when there is one. |
-| [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) | The full paper, free to read. |
-
-You found the abstract. Which database could you search for a free copy of the paper?
-
-=== layout: one-panel
-
-# Turn a Topic Into Search Terms
-
-@body
-
-Suppose you want to know whether cells grown from the stomach can produce insulin.
-
-1. Start with `organoids insulin`.
-2. Add `gastric` to find studies about the stomach.
-3. Open titles that look relevant and check what the authors studied.
+| Search a free archive of full articles. | Search a broader index of citations and abstracts. |
+| Start here for W2. Open the full paper and check its figures and Methods. | Try this when you need more candidates. Follow the full-text links. Some articles require library access. |
 
 @speaker-notes
 
-Try the search before adding gastric, and compare the results. If a search is too narrow,
-drop one term. A review can give you more terms and references to original studies to check.
+Both sites are free to search. Ask which one you would start with if you need a free article
+for W2. PubMed Central also includes reviews, so check the paper before you choose it.
+
+@citation
+
+[National Library of Medicine on PubMed and PubMed Central](https://support.nlm.nih.gov/knowledgebase/article/KA-03247/enus)
+
+=== layout: one-panel
+
+# Try the Same Search in Both
+
+@body
+
+1. Search for `organoids insulin` in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/). Open a result and find a figure.
+2. Run the same search in [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Open a result and look for *Full Text Links*.
+3. What did each search result open?
+
+@speaker-notes
+
+Do the same search live in both databases. Add gastric to narrow it to studies about the
+stomach. Show students the difference between landing on the full article in PMC and opening
+the record in PubMed. In the PubMed record, follow the "Free in PMC" link when it appears.
 
 @citation
 
@@ -112,12 +105,13 @@ drop one term. A review can give you more terms and references to original studi
 
 === layout: one-panel
 
-# When a Results List Is Too Long
+# Narrow a PubMed Search
 
 @body
 
 - Add a word for the cell type, tissue, or molecule you want to study.
 - Use a publication-date filter to focus on papers within the last 10 years.
+- Use *Free full text* to find papers with a free copy.
 - Try a title search, such as `organoids[ti] AND stomach[ti]`.
 - If you find a good review, check its references for original studies.
 
@@ -130,6 +124,32 @@ suggests it fits.
 @citation
 
 [PubMed Search Fields and Filters](https://pubmed.ncbi.nlm.nih.gov/help/)
+
+=== layout: section
+
+# 2. Open the Full Paper
+
+=== layout: one-panel
+
+# From PubMed to the Full Paper
+
+@body
+
+1. Open [Huang et al. in PubMed](https://pubmed.ncbi.nlm.nih.gov/37106062/) and check the year.
+2. Under *Full Text Links*, choose [Free in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/).
+3. In the full text, find *Results*, *Figure 2*, and *Methods*.
+4. Find and save the journal PDF. Check its title and DOI against the PubMed record.
+
+@citation
+
+[Huang et al., Nature Cell Biology (2023)](https://doi.org/10.1038/s41556-023-01130-y)
+
+@speaker-notes
+
+Open Figure 2 and point to a panel with measured data. The PMC PDF is an author manuscript
+with a different title. Use the DOI to find the published journal version for this example.
+If the journal asks you to pay, check the library for access. When students choose their own
+paper, have them confirm that they can save a complete PDF and match it to their citation.
 
 === layout: subsection
 
@@ -206,7 +226,7 @@ the end. Have someone point out both 1s. Ask what they would want to open to che
 
 === layout: section
 
-# Screen the Full Paper
+# 3. Check That It Fits W2
 
 === layout: two-panels
 
@@ -235,6 +255,52 @@ The authors describe organoid models across several studies and discuss what eac
 @speaker-notes
 
 Have students choose one and point to the words that helped them decide.
+
+=== layout: one-panel
+
+# Check Huang et al. Against the W2 Rules
+
+@body
+
+{table-style=working table-group=w2-paper-screening}
+| W2 Check | Evidence in Huang et al. |
+| --- | --- |
+| Last 10 years | 2023 (PubMed record). |
+| Fits BIOL 301 | |
+| Original data | |
+| Complete PDF | |
+
+We found the year. Use the paper to fill in the next row.
+
+@citation
+
+[Huang et al. in PubMed](https://pubmed.ncbi.nlm.nih.gov/37106062/) and [the full article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/)
+
+@speaker-notes
+
+Ask students to point to words in the paper that connect it to BIOL 301. Once they have filled
+that row, ask where they would look for the authors' own measurements. Advance when they
+can point to an example.
+
+=== layout: one-panel
+
+# Check Huang et al. Against the W2 Rules
+
+@body
+
+{table-style=working table-group=w2-paper-screening}
+| W2 Check | Evidence in Huang et al. |
+| --- | --- |
+| Last 10 years | 2023 (PubMed record). |
+| Fits BIOL 301 | Insulin release from gastric organoids. |
+| Original data | The authors measured insulin (Figure 2). |
+| Complete PDF | Methods and Results in the saved PDF. |
+
+Find the Methods behind Figure 2. Then check what you saved.
+
+@citation
+
+[Huang et al. in PubMed](https://pubmed.ncbi.nlm.nih.gov/37106062/) and [the full article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/)
 
 === layout: two-panels
 
@@ -268,27 +334,6 @@ call its experimental section Materials and Methods or Experimental Procedures.
 
 === layout: one-panel
 
-# Open the Article and Find the Data
-
-@body
-
-1. Open [the Huang et al. record in PubMed](https://pubmed.ncbi.nlm.nih.gov/37106062/) and check the publication year.
-2. In [the full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/), find *Results*, *Figure 2*, and *Methods*.
-3. Find the article PDF through the journal or library. Check its title and DOI against the publication record.
-4. Save the PDF and DOI so you can find the paper again.
-
-@citation
-
-[Huang et al., Nature Cell Biology (2023)](https://doi.org/10.1038/s41556-023-01130-y)
-
-@speaker-notes
-
-Open Figure 2 and point to a panel with measured data. The PMC HTML carries the 2023 citation,
-and its PDF can open a December 2022 preprint with an earlier title. Use the DOI to find the
-journal version. If the journal asks you to pay, check the library for access.
-
-=== layout: one-panel
-
 # Can You Work With This Paper?
 
 @body
@@ -306,24 +351,35 @@ Nice figures help. So do fewer equations, unless you really love math like Dr. V
 Reviews often read like textbooks. That's part of the appeal! The point of this assignment
 is to learn how to read the harder research articles.
 
+=== include: originals/w2_paper_search_steps.djot
+
+=== layout: one-panel
+
+# Screen One Paper With a Partner
+
+@body
+
+Open one paper from your search. Show your partner the evidence.
+
+{column-widths="1,2.6"}
+| W2 Check | What to Show |
+| --- | --- |
+| Published in the last 10 years | The publication year on the article. |
+| Fits BIOL 301 | A cell or molecule the authors studied. |
+| Primary research | A result from the authors' own study and how they got it. |
+| Complete PDF | Open the PDF and find its Methods and Results. |
+
+Passes all four? Keep the paper for approval. If a check fails, try another paper.
+
+@speaker-notes
+
+Partners take turns. If students are still searching, they can practice with the Huang paper
+we just opened. If a promising paper meets the first three checks but the PDF is missing,
+try the full-text links or the library before ruling it out.
+
 === layout: section
 
-# Submit for Approval
-
-=== layout: prompt
-
-# Would You Submit This Paper?
-
-@prompt
-
-Pick a paper from your own search. Show a partner what you found.
-
-@examples
-
-- Where did you find the publication year?
-- What cell or molecule connects the study to BIOL 301?
-- Where are the paper's Methods and its original data?
-- Can you open the complete PDF?
+# 4. Send One PDF
 
 === layout: one-panel
 
@@ -403,7 +459,8 @@ Find one checklist item about a figure and one about the Results.
 
 @body
 
-- Start with a topic about cells or molecules.
+- Start in PubMed Central with a topic about cells or molecules.
+- Use PubMed to look for more candidates.
 - Open the full article and check the date, methods, and original data.
 - Choose one paper and email its complete PDF for approval.
 

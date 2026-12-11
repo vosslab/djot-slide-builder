@@ -32,27 +32,7 @@ color-theme: genetics
 
 Make a concept map of ONLY the abstract. Use the paper for assistance.
 
-=== layout: two-panels
-
-# What Makes a Concept Map?
-
-@left
-
-![Three blue bubbles labeled concept maps, ideas, and understanding, joined by arrows labeled organize and to promote.](assets/source_originals/original_e60a7950cee70069.png)
-
-@right
-
-A concept map shows how ideas are related.
-
-- Put one concept in each bubble.
-- Label each arrow with a verb phrase.
-- Use the arrowhead to show which way to read.
-
-@speaker-notes
-
-Read the first link aloud: Concept maps organize ideas. Then follow the second arrow to finish
-the thought. This small example shows the parts of a map. The assignment calls for at least
-30 concepts.
+=== include: originals/concept_map_requirements.djot
 
 === layout: subsection
 
@@ -98,7 +78,7 @@ reads "Wood is used to make paper."
 
 === layout: subsection
 
-# What Is Wrong With This?
+# Repair the Links
 
 === layout: big-image
 
@@ -108,7 +88,7 @@ reads "Wood is used to make paper."
 
 @caption
 
-What would you add to the link between *warming oceans* and *animal habitat*?
+What's missing from the link between *warming oceans* and *animal habitat* near the bottom?
 
 @speaker-notes
 
@@ -121,7 +101,7 @@ Give students time to find both bubbles and point to where they would make a cha
 ![Close-up with warming oceans on the left and animal habitat on the right. An arrowhead now points toward animal habitat.](assets/source_originals/w1_map_climate_detail.png)
 
 {color=red}
-arrow: 55 35 59 36
+arrow: 35 50.5 55.5 50.5
 
 @caption
 
@@ -192,15 +172,16 @@ Ask students to find another link elsewhere on the full map that has a label but
 
 @body
 
-![Detail of a pollen map. Starting at Pollen on the right, the left branch leads to a tool for plant breeding and then to hybrid plants.](assets/source_originals/w1_map_pollen_detail.png)
+![Full pollen concept map. The yellow Pollen node branches into how pollen is used, how it can be investigated, what it is, and what characterizes it.](assets/source_originals/original_2552b75eec045542.png)
 
 => appear
 Pollen is used as a tool for plant breeding to produce hybrid plants.
 
 @speaker-notes
 
-Have students keep a finger on the route on the slide or a copy while they read. The label
-"is used as" shows the route to "a tool for plant breeding." The next arrow says "to produce."
+Start at the yellow Pollen box and look at how the branches spread out from it. Then have
+students follow the branch to the left. The label "is used as" leads to "a tool for plant
+breeding." The next link says "to produce" and leads to "hybrid plants."
 
 === layout: one-panel
 
@@ -208,15 +189,18 @@ Have students keep a finger on the route on the slide or a copy while they read.
 
 @body
 
-![Detail of a homeostasis map showing the Pituitary and Kidney boxes and the words releases ADH to act on between them.](assets/source_originals/w1_map_homeostasis_detail.png)
+![Full homeostasis concept map. The branches connect systems, organs, hormones, and responses. The Pituitary and Kidney boxes lie along the bottom.](assets/source_originals/original_ed5d77a1261555b0.png)
 
 => appear
 Inside the linking phrase. ADH could be its own bubble.
 
 @speaker-notes
 
-Ask students to rewrite this one link. For example, "Pituitary releases ADH" and
-"ADH acts on the kidney." The original map shows how a long arrow label can hide a concept.
+Have students find Pituitary and Kidney along the bottom of the map. Ask them to rewrite
+that link. For example, "Pituitary releases ADH" and "ADH acts on the kidney." A long arrow
+label can hide a concept.
+
+=== include: originals/concept_map_requirements.djot
 
 === layout: section
 
@@ -324,18 +308,26 @@ Choose ten difficult terms from the abstract and define them in a separate list.
 
 Use the paper to help you understand the words. Keep each concept short when it appears in a bubble.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # W1 and W3 Map Checklist
 
-@body
+@left
 
-Swap maps. Read one arrow aloud. Can your partner point to the words in the abstract that support it?
+*Check the map with a partner*
 
-- I mapped only the abstract.
-- I have at least 30 bubbles, with one concept in each.
-- Every arrow has an arrowhead and a verb phrase.
-- I defined ten difficult terms from the abstract in a separate list.
+- One concept per bubble.
+- An arrowhead and a verb phrase on every link.
+
+Read one link aloud. Where does the abstract support it?
+
+@right
+
+*Check what you hand in*
+
+- Map of ONLY the abstract.
+- At least 30 concept bubbles.
+- Ten difficult terms from the abstract defined in a separate list.
 
 === layout: bookend
 

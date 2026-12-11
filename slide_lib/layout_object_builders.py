@@ -18,8 +18,9 @@ import slide_lib.table_formatting
 
 FOREGROUND = "172033"
 WHITE = "FFFFFF"
-OVERLAY_LINE_WIDTH_PT = 3.0
-OVERLAY_ARROW_WIDTH_PT = 12.0
+OVERLAY_OUTLINE_WIDTH_PT = 3.0
+OVERLAY_ARROW_STROKE_PT = 6.0
+OVERLAY_ARROWHEAD_WIDTH_PT = 30.0
 
 
 def text_object(object_id: str, block: object,
@@ -351,9 +352,9 @@ def image_overlay_object(object_id: str,
 			slide_lib.layout_content.LineGeometry(start, end),
 			slide_lib.layout_content.LineStyle(
 				slide_lib.layout_primitives.StyleRole.ACCENT,
-				OVERLAY_LINE_WIDTH_PT, slide_lib.layout_primitives.LinePattern.SOLID,
+				OVERLAY_ARROW_STROKE_PT, slide_lib.layout_primitives.LinePattern.SOLID,
 				slide_lib.layout_primitives.LineEndMarker.ARROW,
-				OVERLAY_ARROW_WIDTH_PT, line_color), accessibility)
+				OVERLAY_ARROWHEAD_WIDTH_PT, line_color), accessibility)
 		rectangle = displayed_image
 	else:
 		is_cover = isinstance(overlay, slide_lib.native_model.ImageCover)
@@ -367,7 +368,7 @@ def image_overlay_object(object_id: str,
 			slide_lib.layout_content.ShapeStyle(
 				slide_lib.layout_primitives.StyleRole.DECORATION if is_cover else None,
 				slide_lib.layout_primitives.StyleRole.ACCENT,
-				OVERLAY_LINE_WIDTH_PT, slide_lib.layout_primitives.LinePattern.NONE if is_cover
+				OVERLAY_OUTLINE_WIDTH_PT, slide_lib.layout_primitives.LinePattern.NONE if is_cover
 				else slide_lib.layout_primitives.LinePattern.SOLID,
 				line_color=line_color), accessibility)
 	return slide_lib.layout_model.LayoutObject(object_id,

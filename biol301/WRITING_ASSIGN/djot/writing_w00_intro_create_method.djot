@@ -228,27 +228,38 @@ In *W5*, use the figures or tables from your W4 experiments to support a finding
 
 In *W6*, outline a follow-up study.
 
-=== layout: prompt
+=== layout: one-panel
 
 # What Does This Assay Name Tell You?
 
-@prompt
+@body
 
-*Glucose-stimulated insulin secretion*. Write one plain-language sentence from this phrase.
-What is being tested, and what does the phrase leave out?
+*Glucose-stimulated insulin secretion*
 
-@examples
-
-=> appear
-
-The authors assessed insulin release in response to a change in glucose. The phrase does not
-give the assay conditions or the exact comparison. Find those in Methods.
+- In your own words, write one sentence that says what the researchers measured.
+- What would you need to look up in Methods to explain how they measured it?
 
 @speaker-notes
 
-Ask students to unpack the phrase from the Huang abstract shown earlier before revealing the
-answer. The point is the distinction between what a phrase establishes and what students still
-need to find in the paper's Methods section.
+This phrase is from the Huang abstract we marked up earlier. Give students time to write
+a sentence and name one thing they would look up. Hear a few answers before advancing.
+
+=== layout: two-panels
+
+# From the Assay Name to the Methods
+
+@left
+
+*What the name tells you*
+
+They measured how much insulin the organoids released in response to glucose.
+
+@right
+
+*Check the Methods*
+
+- What glucose levels did they compare?
+- When did they measure insulin release?
 
 === layout: bookend
 

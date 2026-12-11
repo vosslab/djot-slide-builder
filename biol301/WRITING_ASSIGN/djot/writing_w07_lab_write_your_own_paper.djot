@@ -621,6 +621,25 @@ rate plot when reporting how rates varied with substrate concentration.
 
 # From a Standard Curve to a Results Paragraph
 
+=== layout: one-panel
+
+# Work One Reading Into Results
+
+@body
+
+Use one eligible dilution from the Lab 3 records. Keep the same row in view as you work.
+
+1. [*Read the standard curve.*]{color=#D40000} Turn the instrument reading into a diluted concentration.
+2. [*Check the dilution table.*]{color=#B74300} Match that estimate to the correct row.
+3. [*Correct for dilution.*]{color=#007A00} Convert the diluted estimate to the original sample.
+4. [*Write the result.*]{color=#003FFF} Report the reading, estimate, and units without explaining why they varied.
+
+@speaker-notes
+
+This is one worked line, not the whole class result. Students will use the current lab directions
+to select eligible readings and calculate the reported summary. Keep these four actions visible
+as the class moves through the curve, table, calculation, and sentence.
+
 === layout: big-image
 
 @image
@@ -629,7 +648,8 @@ rate plot when reporting how rates varied with substrate concentration.
 
 @caption
 
-The diluted sample had an absorbance of 0.310. Use the fitted line to estimate its protein concentration. What units belong with your estimate?
+*Step 1: Read the standard curve.* The diluted sample had an absorbance of 0.310. Use the fitted
+line to estimate its protein concentration. What units belong with your estimate?
 
 @citation
 
@@ -648,7 +668,8 @@ the range covered by the calibration points. Move to the table to check their es
 
 @caption
 
-In the 32-fold row, which column matches the estimate from the curve?
+*Step 2: Check the dilution table.* In the 32-fold row, which column matches the estimate from
+the curve?
 
 @citation
 
@@ -704,7 +725,7 @@ BIOL 301 Lab 3 sample Results and alternate sample Results. Romella Maleksetian 
 
 === layout: one-panel
 
-# From Absorbance to Concentration
+# Step 3: Correct for Dilution
 
 @body
 
@@ -716,6 +737,8 @@ BIOL 301 Lab 3 sample Results and alternate sample Results. Romella Maleksetian 
 | Estimate from the standard curve | 499 &mu;g/mL in the diluted sample |
 | Estimate after a 32-fold dilution correction | 16.0 mg/mL in the original sample |
 
+499.3 &mu;g/mL &times; 32 = 15,977.6 &mu;g/mL &asymp; 16.0 mg/mL.
+
 @citation
 
 BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
@@ -726,7 +749,7 @@ The standard curve relates absorbance to known protein concentrations. The worke
 
 === layout: stacked-panels
 
-# Report the Original Concentration
+# Step 4: Write the Result
 
 @top
 
