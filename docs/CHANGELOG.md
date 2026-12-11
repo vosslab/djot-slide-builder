@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Add 24 worked BIOL 301 abstract maps as importable Concept Map Maker CSVs. Each completed
+  map has at least 30 concept bubbles and a separate glossary of ten difficult, abstract-specific
+  terms. The index links to the source abstracts and records four entries without maps.
 - Add two past W1 abstract excerpts to the BIOL 301 concept-map lesson. Work through tomato
   genetics as a class, then have pairs map what two blood markers predict. Show each answer
   on its own diagram slide.
@@ -44,6 +47,14 @@
 
 ### Fixes and Maintenance
 
+- Define the vocabulary threshold in the BIOL 301 W1/W3 lesson and worked-map guide. Use
+  acellular pertussis and transfect in the 2019 and demo glossaries.
+- Replace long descriptions in the W1 worked-map glossaries with focused source terms such as
+  person-years, core positions, and molecular hallmarks.
+- Point the W1 Markdown transcriptions to their course archive source index and update the
+  index to list the files available in the slide-builder checkout.
+- Give each blood marker its own bubble in the BIOL 301 W1/W3 worked example. Use two
+  labeled branches and clarify where the full assignment's bubble count and definitions apply.
 - Replace the simulated bean-seedling thread across the BIOL 301 writing series with original
   maps, student drawings, Lab 3 records, and published figures. In W4, students use the Methods
   to explain one point on a BSA standard curve. In W9, they read the individual observations

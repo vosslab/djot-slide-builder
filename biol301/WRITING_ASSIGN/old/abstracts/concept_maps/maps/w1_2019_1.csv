@@ -1,0 +1,36 @@
+this concept,verb phrase,points to this concept
+Diprovocim study,screens,synthetic library
+synthetic library,contains,"100,000 compounds"
+Diprovocim study,uses,TNF production
+TNF production,is a readout in,THP-1 cells
+synthetic library,yields,Diprovocim
+Diprovocim,is a,TLR1/TLR2 agonist
+Diprovocim,activates,innate immune receptors
+Diprovocim,is tested in,human THP-1 cells
+human THP-1 cells,show EC50 of,110 pM
+Diprovocim,is tested in,mouse macrophages
+mouse macrophages,show EC50 of,1.3 nM
+innate immune receptors,promote,dendritic-cell maturation
+dendritic-cell maturation,promotes,antigen presentation
+innate immune receptors,up-regulate,costimulatory molecules
+innate immune receptors,promote,cytokine secretion
+antigen presentation,activates,antigen-specific CTLs
+Diprovocim study,tests,mouse immunization
+mouse immunization,uses,ovalbumin
+mouse immunization,uses,Diprovocim adjuvant
+Diprovocim adjuvant,promotes,humoral responses
+Diprovocim adjuvant,promotes,CTL responses
+Diprovocim study,tests,anti-PD-L1 treatment
+Diprovocim adjuvant,synergizes with,anti-PD-L1 treatment
+Diprovocim adjuvant,forms,combined treatment
+anti-PD-L1 treatment,is part of,combined treatment
+combined treatment,inhibits,tumor growth
+combined treatment,generates,antitumor memory
+combined treatment,is tested in,B16-OVA melanoma
+B16-OVA melanoma,is engrafted in,mice
+combined treatment,cured or prolonged survival of,mice
+Diprovocim,induces,tumor-infiltrating leukocytes
+tumor-infiltrating leukocytes,have greater frequencies with Diprovocim than with,alum
+tumor-infiltrating leukocytes,include,CD8 T cells
+CD8 T cells,are necessary for,antitumor effect
+antitumor effect,comes from,immunization plus anti-PD-L1

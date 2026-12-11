@@ -1,0 +1,39 @@
+this concept,verb phrase,points to this concept
+protein concentrations,depend on,mRNA level
+protein concentrations,depend on,translation rate
+protein concentrations,depend on,degradation rate
+translation rate model,predicts,translation rate
+translation rate,is predicted by,translation rate model
+translation rate,helps determine,protein concentrations
+translation rate,describes,mRNA translation
+translation rate model,integrates,sequence features
+translation rate model,integrates,functional features
+translation rate model,uses,feature selection
+feature selection,optimizes,prediction model
+prediction model,uses,maximum relevance
+prediction model,uses,minimum redundancy
+prediction model,uses,incremental selection
+translation rate model,classifies,high rate
+translation rate model,classifies,low rate
+rich condition,gave,68.8 percent accuracy
+translation rate model,was tested under,rich condition
+starvation condition,gave,70.0 percent accuracy
+translation rate model,was tested under,starvation condition
+prediction accuracy,was evaluated by,jackknife validation
+translation rate model,had,prediction accuracy
+translation rate,correlates with,codon usage
+translation rate,correlates with,gene ontology scores
+translation rate,correlates with,RNA-binding proteins
+translation rate,correlates with,coding length
+translation rate,correlates with,protein abundance
+translation rate,correlates with,5-prime UTR energy
+codon usage,is a,sequence feature
+coding length,is a,sequence feature
+5-prime UTR energy,is a,sequence feature
+gene ontology scores,are,functional features
+RNA-binding proteins,are,functional features
+protein abundance,is a,functional feature
+translation rate model,could support,translation mechanisms
+translation rate model,could support,dynamic proteome
+translation rate model,could annotate,large-scale mRNAs
+translation rate model,could become,high-throughput tool

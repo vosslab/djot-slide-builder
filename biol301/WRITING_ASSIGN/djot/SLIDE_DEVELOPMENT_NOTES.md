@@ -22,7 +22,7 @@ editing, then check the exported totals before class.
 | --- | --- |
 | [writing_w00_intro_create_method.djot](writing_w00_intro_create_method.djot) | `CREATE_METHOD.pptx`, `awrite02b-writing_assign.odp`, `discuss01b-create_method.odp`, and `lect01b-create_method.odp` inform the first reading and the W1-W6 sequence. The five moves follow [Hoskins, Stevens, and Nehm (2007)](https://doi.org/10.1534/genetics.107.071183). |
 | [writing_w00_intro_parts_of_a_research_paper.djot](writing_w00_intro_parts_of_a_research_paper.djot) | `awrite03b-research_papers.odp` supplies the Jorge Cham panels and byline example. `discuss02-research_paper.odp` and `lect03c-research_papers.odp` inform figure reading. The evidence-tracing task uses [Huang et al. (2023), Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2). |
-| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` supplies the original maps. In W1, students choose one abstract from the supplied packet. The packet is `../old/abstracts/writing_assign1-abstracts_2024.odt`. W3 uses the W2-approved paper's abstract. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. |
+| [writing_w01_w03_concept_maps.djot](writing_w01_w03_concept_maps.djot) | `awrite02b-W1-concept_maps.odp` supplies the original maps. In W1, students choose one abstract from the supplied packet. See [W1_ABSTRACTS_2024.md](../old/abstracts/W1_ABSTRACTS_2024.md). W3 uses the W2-approved paper's abstract. The self-check draws on `w1_scoring.ods` and `w3_scoring.ods`. |
 | [writing_w02_find_a_paper.djot](writing_w02_find_a_paper.djot) | `awrite05b-W2-find_a_research_paper.odp` supplies the opening recall question. The 2024 handout supplies the paper-selection and submission criteria. Students screen the full paper in W2 and use its abstract in W3 after approval. |
 | [writing_w04_draw_experiments.djot](writing_w04_draw_experiments.djot) | `awrite11c-W4-drawings.odp` models working back from a figure to the experiment. Maleksetian and Huettel's Lab 3 report supplies the active BSA standard curve in Figure 1 and the Methods wording students decode. |
 | [writing_w05_interpret_data.djot](writing_w05_interpret_data.djot) | The CREATE analysis template supplies the worksheet order and distinguishes descriptive and experimental comparisons. Huang et al. Figure 1c-d supplies the descriptive marker-count practice and Figure 2a supplies the experimental comparison. Provide the current course worksheet separately. |
@@ -125,16 +125,17 @@ abstracts in the 2024 packet. W3 uses the abstract of the paper approved for W2.
 - [Gao et al. (2019)](https://doi.org/10.1038/s41588-019-0410-2), Abstract 1 on p. 1 of the 2020
   packet. Trace the finding through two labeled arrows and resolve what "which" refers to.
   The authors' method names stay visible in the question.
-  [W1_ABSTRACTS_2020.md](../old/abstracts/markdown/W1_ABSTRACTS_2020.md#abstract-1)
+  [W1_ABSTRACTS_2020.md](../old/abstracts/W1_ABSTRACTS_2020.md#abstract-1)
 - [Beyer et al. (2022)](https://doi.org/10.1002/alz.12745), Abstract 2 on pp. 1-2 of the 2023
-  packet. Give pairs a measurement excerpt and the prediction result, then ask them to draw
-  and defend one link. Use "help predict" on the answer diagram. Students try the same check
-  on their own abstract.
-  [W1_ABSTRACTS_2023.md](../old/abstracts/markdown/W1_ABSTRACTS_2023.md#abstract-2)
+  packet. Give pairs the individual prediction results. Ask them to draw and defend one link
+  per marker. The answer branches from clinical AD risk with a "can be predicted by" arrow to
+  each marker. Students try the same check on their own abstract.
+  [W1_ABSTRACTS_2023.md](../old/abstracts/W1_ABSTRACTS_2023.md#abstract-2)
 
 The PDF keeps each question on the page before its answer. Students should be able to point
-to the clause behind an arrow and read the link aloud. The two answer drawings go with the
-excerpts and re-express the relationships in map form.
+to the clause behind an arrow and read the link aloud. The answer drawings practice a few
+directed links with one short concept per bubble. The submission checklist also calls for
+at least 30 bubbles and ten definitions in a separate list.
 
 ## Byline and paper screening
 

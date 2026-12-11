@@ -1,6 +1,6 @@
 # W1 abstract demo
 
-From [abstract_demo.odt](../abstract_demo.odt).
+The [course archive source index](../VERSION_REVIEW.md#w1-abstract-selections) lists the original files.
 
 ## Lipid Nanoparticle Delivery Systems to Enable mRNA-Based Therapeutics
 

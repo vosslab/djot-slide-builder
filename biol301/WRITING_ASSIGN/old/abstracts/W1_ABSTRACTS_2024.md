@@ -1,6 +1,6 @@
 # W1 abstracts (Spring 2024)
 
-From [writing_assign1-abstracts_2024.odt](../writing_assign1-abstracts_2024.odt).
+The [course archive source index](../VERSION_REVIEW.md#w1-abstract-selections) lists the original files.
 
 See [W1_GUIDELINES_2024.md](W1_GUIDELINES_2024.md).
 

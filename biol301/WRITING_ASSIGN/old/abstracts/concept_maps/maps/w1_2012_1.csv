@@ -1,0 +1,48 @@
+this concept,verb phrase,points to this concept
+human genome,contains,miRNA genes
+miRNA biogenesis,uses,miRNA genes
+miRNA biogenesis,includes,Drosha
+miRNA biogenesis,includes,Dicer
+miRNA biogenesis,includes,pre-miRNAs
+miRNA biogenesis,starts from,miRNA genes
+miRNA genes,are transcribed by,RNA polymerase II
+miRNA genes,occur in,human genome
+miRNA biogenesis,starts with,primary transcripts
+primary transcripts,are also called,pri-miRNAs
+pri-miRNAs,are processed in,nucleus
+Drosha,processes,pri-miRNAs
+Drosha,performs,Drosha cleavage
+Drosha,is a,ribonuclease
+Drosha processing,produces,pre-miRNAs
+pre-miRNAs,are processed in,cytoplasm
+Dicer,processes,pre-miRNAs
+Dicer,performs,Dicer cleavage
+Dicer,has,Dicer partners
+Dicer,is a,ribonuclease
+Dicer processing,produces,miRNAs
+Drosha cleavage,generates,end heterogeneity
+Dicer cleavage,generates,end heterogeneity
+miRNA precursors,have,predicted structures
+pre-miRNAs,are,miRNA precursors
+pre-miRNAs,have,pre-miRNA structure
+miRNA precursors,have,determined structures
+pre-miRNA motifs,can disturb,structural regularity
+pre-miRNA structure,can contain,pre-miRNA motifs
+pre-miRNA structure,can contain,asymmetrical motifs
+structural regularity,affects,Dicer specificity
+asymmetrical motifs,affect,miRNA length diversity
+Dicer,generates,miRNA length diversity
+Dicer partners,affect,cleavage efficiency
+Dicer partners,affect,cleavage specificity
+pre-miRNA plasticity,contributes to,dicing dynamics
+pre-miRNA structure,can have,pre-miRNA plasticity
+dicing complex,has,dicing dynamics
+dicing dynamics,describe,dicing complex
+pre-miRNA structure,affects,Dicer cleavage
+Dicer cleavage,has,cleavage specificity
+Dicer partners,affect,Dicer cleavage
+miRNA biogenesis,includes,Drosha processing
+miRNA biogenesis,includes,Dicer processing
+miRNA biogenesis,includes,miRNA precursors
+miRNA genes,number more than,"1,000 genes"
+end heterogeneity,occurs in,miRNAs

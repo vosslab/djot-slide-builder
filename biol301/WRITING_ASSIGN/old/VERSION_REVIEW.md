@@ -12,7 +12,8 @@ page minimum and the penalty for rejected review articles.
 | Material | Editable file | Classroom copy |
 | --- | --- | --- |
 | W1-W6 assignment handout | `writing_assignment-2024.odt` | `writing_assignment-2024.pdf` |
-| W1 abstract packet | `abstracts/writing_assign1-abstracts_2024.odt` | `abstracts/writing_assign1-abstracts_2024.pdf` |
+| W1 abstract packet | [Spring 2024 abstract text](abstracts/W1_ABSTRACTS_2024.md) | Original packet in the course archive |
+| W1 worked concept maps | `README.md` | Importable CSVs and vocabulary lists |
 | W1 concept maps | `awrite02b-W1-concept_maps.odp` | `awrite02b-W1-concept_maps.pdf` |
 | W2 find a research paper | `awrite05b-W2-find_a_research_paper.odp` | `awrite05b-W2-find_a_research_paper.pdf` |
 | W4 experiment drawings | `awrite11c-W4-drawings.odp` | `awrite11c-W4-drawings.pdf` |
@@ -51,34 +52,33 @@ The Djot build reads the separately authored slides and image assets.
 
 ## W1 abstract selections
 
-The folder contains **14 distinct selections** from Fall 2010 through Spring 2024.
-Fall 2010 has a PDF only. The demo is a standalone ODT. The 2014 and 2015 packets
-contain the same two abstracts and instructions. Their ODTs match byte for byte,
-and their PDFs have the same text.
-The undated `writing_assign1-abstracts.odt` originally collected here is from
-2012, and the same-stem PDF is from 2013.
+The Markdown transcriptions cover **14 distinct packets** from Fall 2010 through
+Spring 2024, plus a standalone demo. The 2014 and 2015 packets contain the same
+two abstracts and instructions. Their ODTs match byte for byte, and their PDFs
+have the same text. The undated `writing_assign1-abstracts.odt` first collected
+here comes from 2012. The same-stem PDF comes from 2013.
 
 Source locations starting with `biol_301-lecture/` or `biol_301-lab/` refer
 to the separate course archives. Where only a source directory appears, it
 contains the original `writing_assign1-abstracts.odt` and PDF.
 
-| Term | Reading identifiers | Files in abstracts/ | Source lineage |
+| Term | Reading identifiers | Transcription | Source lineage |
 | --- | --- | --- | --- |
-| Fall 2010 | Angiopoietin-2 and tumor angiogenesis | `abstracts/writing_assign1-abstracts_2010-fall.pdf` | Originally `W1.pdf`. |
-| Spring 2011 | Predicting mRNA translation rates and how kinesin-13 acts on microtubules | `abstracts/writing_assign1-abstracts_2011.odt`, `abstracts/writing_assign1-abstracts_2011.pdf` | Originally `writing_abstract.odt`. The PDF is an export of that ODT. |
-| Spring 2012 | MicroRNA processing and non-enveloped virus entry | `abstracts/writing_assign1-abstracts_2012.odt`, `abstracts/writing_assign1-abstracts_2012.pdf` | Originally `writing_assign1-abstracts.odt`. The PDF is an export of that ODT. |
-| Spring 2013 | CRISPR Cascade and the eukaryotic 60S ribosomal subunit | `abstracts/writing_assign1-abstracts_2013.odt`, `abstracts/writing_assign1-abstracts_2013.pdf` | Originally `writing_assign1-abstracts.pdf`. The matching editable file is `biol_301-lecture/2013-1spring/writing_assign/writing_assign1-abstracts.odt`. |
-| Spring 2014 and 2015 | Eukaryotic ribosome assembly and silk coiled-coil proteins | `abstracts/writing_assign1-abstracts_2014-2015.odt`, `abstracts/writing_assign1-abstracts_2014-2015.pdf` | `biol_301-lecture/2015-1spring/writing_assign/` |
-| Spring 2016 | Malaria parasite cell cycle and rRNA phylogenetics | `abstracts/writing_assign1-abstracts_2016.odt`, `abstracts/writing_assign1-abstracts_2016.pdf` | `biol_301-lecture/2016-1spring/SYLLABUS/` |
-| Spring 2017 | Mitochondrial DNA inheritance and limits to human lifespan | `abstracts/writing_assign1-abstracts_2017.odt`, `abstracts/writing_assign1-abstracts_2017.pdf` | `biol_301-lecture/2017-1spring/SYLLABUS/` |
-| Spring 2018 | Kallert et al. on viral infection and immune signaling, and Collins et al. on *C. difficile* | `abstracts/writing_assign1-abstracts_2018.odt`, `abstracts/writing_assign1-abstracts_2018.pdf` | `biol_301-lecture/2018-1spring/SYLLABUS/` |
-| Spring 2019 | Wang et al. on cancer immunotherapy and Becerra-Culqui et al. on maternal vaccination | `abstracts/writing_assign1-abstracts_2019.odt`, `abstracts/writing_assign1-abstracts_2019.pdf` | `biol_301-lecture/2019-1spring/SYLLABUS/` |
-| Spring 2020 | Gao et al. on tomato genetics and Habib et al. on pain insensitivity | `abstracts/writing_assign1-abstracts_2020.odt`, `abstracts/writing_assign1-abstracts_2020.pdf` | `biol_301-lecture/2020-1spring/SYLLABUS/` |
-| Spring 2021 | Nachbagauer et al. on influenza vaccination and Rosenblum et al. on CRISPR-Cas9 | `abstracts/writing_assign1-abstracts_2021.odt`, `abstracts/writing_assign1-abstracts_2021.pdf` | `biol_301-lab/2021-1spring-301LAB/WRITING_ASSIGN/` |
-| Spring 2022 | Beck et al. on synthetic mRNA and Furuhashi et al. on a food science study | `abstracts/writing_assign1-abstracts_2022.odt`, `abstracts/writing_assign1-abstracts_2022.pdf` | `biol_301-lab/2022-1spring-301LAB/WRITING_ASSIGN/` |
-| Spring 2023 | Wang et al. and Beyer et al. | `abstracts/writing_assign1-abstracts_2023.odt`, `abstracts/writing_assign1-abstracts_2023.pdf` | The collected ODT adds both paper titles. The PDF is an export of that ODT. |
-| Spring 2024 | Xu et al. and Huang et al. | `abstracts/writing_assign1-abstracts_2024.odt`, `abstracts/writing_assign1-abstracts_2024.pdf` | Collected 2024 pair. |
-| Demo | Lipid nanoparticles for retinal mRNA delivery and a vocabulary list | `abstracts/abstract_demo.odt` | Identical in the 2023 and 2024 archives. |
+| Fall 2010 | Angiopoietin-2 and tumor angiogenesis | [W1_ABSTRACTS_2010.md](abstracts/W1_ABSTRACTS_2010.md) | `biol_301-lecture/wentzhunter/writing_assignment/W1.pdf` |
+| Spring 2011 | Predicting mRNA translation rates and how kinesin-13 acts on microtubules | [W1_ABSTRACTS_2011.md](abstracts/W1_ABSTRACTS_2011.md) | `biol_301-lecture/2011-1spring/writing_abstract.odt` |
+| Spring 2012 | MicroRNA processing and non-enveloped virus entry | [W1_ABSTRACTS_2012.md](abstracts/W1_ABSTRACTS_2012.md) | `biol_301-lecture/2012-1spring/writing_assign1-abstracts.odt` |
+| Spring 2013 | CRISPR Cascade and the eukaryotic 60S ribosomal subunit | [W1_ABSTRACTS_2013.md](abstracts/W1_ABSTRACTS_2013.md) | `biol_301-lecture/2013-1spring/writing_assign/writing_assign1-abstracts.odt` |
+| Spring 2014 and 2015 | Eukaryotic ribosome assembly and silk coiled-coil proteins | [W1_ABSTRACTS_2014_2015.md](abstracts/W1_ABSTRACTS_2014_2015.md) | `biol_301-lecture/2015-1spring/writing_assign/` |
+| Spring 2016 | Malaria parasite cell cycle and rRNA phylogenetics | [W1_ABSTRACTS_2016.md](abstracts/W1_ABSTRACTS_2016.md) | `biol_301-lecture/2016-1spring/SYLLABUS/` |
+| Spring 2017 | Mitochondrial DNA inheritance and limits to human lifespan | [W1_ABSTRACTS_2017.md](abstracts/W1_ABSTRACTS_2017.md) | `biol_301-lecture/2017-1spring/SYLLABUS/` |
+| Spring 2018 | Kallert et al. on viral infection and immune signaling, and Collins et al. on *C. difficile* | [W1_ABSTRACTS_2018.md](abstracts/W1_ABSTRACTS_2018.md) | `biol_301-lecture/2018-1spring/SYLLABUS/` |
+| Spring 2019 | Wang et al. on cancer immunotherapy and Becerra-Culqui et al. on maternal vaccination | [W1_ABSTRACTS_2019.md](abstracts/W1_ABSTRACTS_2019.md) | `biol_301-lecture/2019-1spring/SYLLABUS/` |
+| Spring 2020 | Gao et al. on tomato genetics and Habib et al. on pain insensitivity | [W1_ABSTRACTS_2020.md](abstracts/W1_ABSTRACTS_2020.md) | `biol_301-lecture/2020-1spring/SYLLABUS/` |
+| Spring 2021 | Nachbagauer et al. on influenza vaccination and Rosenblum et al. on CRISPR-Cas9 | [W1_ABSTRACTS_2021.md](abstracts/W1_ABSTRACTS_2021.md) | `biol_301-lab/2021-1spring-301LAB/WRITING_ASSIGN/` |
+| Spring 2022 | Beck et al. on synthetic mRNA and Furuhashi et al. on a food science study | [W1_ABSTRACTS_2022.md](abstracts/W1_ABSTRACTS_2022.md) | `biol_301-lab/2022-1spring-301LAB/WRITING_ASSIGN/` |
+| Spring 2023 | Wang et al. and Beyer et al. | [W1_ABSTRACTS_2023.md](abstracts/W1_ABSTRACTS_2023.md) | `biol_301-lecture/2023-1spring-301lecture/WRITING_ASSIGN/writing_assign1-abstracts_2023.odt` |
+| Spring 2024 | Xu et al. and Huang et al. | [W1_ABSTRACTS_2024.md](abstracts/W1_ABSTRACTS_2024.md), [W1_GUIDELINES_2024.md](abstracts/W1_GUIDELINES_2024.md) | `biol_301-lecture/2024-1spring-301lecture/WRITING_ASSIGN/writing_assign1-abstracts_2024.odt` |
+| Demo | Lipid nanoparticles for retinal mRNA delivery and a vocabulary list | [W1_ABSTRACT_DEMO.md](abstracts/W1_ABSTRACT_DEMO.md) | `abstract_demo.odt` is identical in the 2023 and 2024 lecture archives. |
 
 ## Earlier sources cited in the decks
 

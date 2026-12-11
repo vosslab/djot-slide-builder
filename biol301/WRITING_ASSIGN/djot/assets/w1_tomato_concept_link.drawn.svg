@@ -1,26 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492">
   <title>From TomLoxC to tomato flavor</title>
   <desc>Three concept bubbles read TomLoxC plays a role in apocarotenoid production, which contributes to tomato flavor. Drawn for the W1/W3 answer slide using Gao et al. (2019).</desc>
   <g id="bubbles" fill="#E6F1FA" stroke="#24578F" stroke-width="5">
-    <ellipse cx="112" cy="136" rx="102" ry="74"/>
-    <ellipse cx="598" cy="136" rx="166" ry="88"/>
-    <ellipse cx="1072" cy="136" rx="118" ry="74"/>
+    <ellipse cx="230" cy="60" rx="140" ry="48"/>
+    <ellipse cx="230" cy="248" rx="210" ry="65"/>
+    <ellipse cx="230" cy="430" rx="176" ry="48"/>
   </g>
   <g id="arrows" fill="#24578F">
-    <path d="M214 136 H421 M764 136 H943" fill="none" stroke="#24578F" stroke-width="6"/>
-    <path d="M414 125 L432 136 L414 147 Z M936 125 L954 136 L936 147 Z"/>
+    <path d="M230 108 V167 M230 313 V366" fill="none" stroke="#24578F" stroke-width="6"/>
+    <path d="M218 163 L230 183 L242 163 Z M218 362 L230 382 L242 362 Z"/>
   </g>
   <g id="labels" fill="#12263F" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700">
-    <g font-size="40">
-      <text x="112" y="150">TomLoxC</text>
-      <text x="598" y="128">apocarotenoid</text>
-      <text x="598" y="171">production</text>
-      <text x="1072" y="128">tomato</text>
-      <text x="1072" y="172">flavor</text>
+    <g font-size="48">
+      <text x="230" y="76">TomLoxC</text>
+      <text x="230" y="245">apocarotenoid</text>
+      <text x="230" y="286">production</text>
+      <text x="230" y="446">tomato flavor</text>
     </g>
-    <g font-size="30">
-      <text x="320" y="108">plays a role in</text>
-      <text x="859" y="108">contributes to</text>
+    <g font-size="41" text-anchor="start">
+      <text x="254" y="154">plays a role in</text>
+      <text x="254" y="355">contributes to</text>
     </g>
   </g>
 </svg>

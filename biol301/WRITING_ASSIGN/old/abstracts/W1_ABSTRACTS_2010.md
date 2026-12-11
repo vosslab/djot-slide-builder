@@ -1,6 +1,6 @@
 # W1 abstracts (Fall 2010)
 
-From [writing_assign1-abstracts_2010-fall.pdf](../writing_assign1-abstracts_2010-fall.pdf).
+The [course archive source index](../VERSION_REVIEW.md#w1-abstract-selections) lists the original files.
 
 ## Abstract
 
