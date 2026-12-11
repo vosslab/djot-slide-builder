@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Shoot length of bean seedlings after seven days in light or dark</title>
+  <desc id="desc">A dot plot of six independent bean seedlings in each condition. Light values are 3, 4, 4, 4, 4, and 5 cm. Dark values are 6, 7, 7, 7, 7, and 8 cm.</desc>
+  <defs><style>.label{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#17202a}.axis{stroke:#17202a;stroke-width:5}.grid{stroke:#cbd5df;stroke-width:2}.dot{fill:#24578f;stroke:#ffffff;stroke-width:4}.mean{stroke:#b34222;stroke-width:7}</style></defs>
+  <text x="600" y="55" text-anchor="middle" class="label" font-size="36" font-weight="700">Synthetic practice data: bean seedling shoot length</text>
+  <text x="600" y="96" text-anchor="middle" class="label" font-size="24">Six independent seedlings per condition after 7 days</text>
+  <line x1="165" y1="570" x2="1080" y2="570" class="axis"/>
+  <line x1="165" y1="145" x2="165" y2="570" class="axis"/>
+  <g class="grid"><line x1="165" y1="570" x2="1080" y2="570"/><line x1="165" y1="464" x2="1080" y2="464"/><line x1="165" y1="358" x2="1080" y2="358"/><line x1="165" y1="251" x2="1080" y2="251"/><line x1="165" y1="145" x2="1080" y2="145"/></g>
+  <g class="label" font-size="26" text-anchor="end"><text x="145" y="579">0</text><text x="145" y="473">2</text><text x="145" y="367">4</text><text x="145" y="260">6</text><text x="145" y="154">8</text></g>
+  <text x="55" y="370" transform="rotate(-90 55 370)" class="label" font-size="30" text-anchor="middle">Shoot length (cm)</text>
+  <g class="dot"><circle cx="430" cy="411" r="20"/><circle cx="377" cy="358" r="20"/><circle cx="412" cy="358" r="20"/><circle cx="448" cy="358" r="20"/><circle cx="483" cy="358" r="20"/><circle cx="430" cy="304" r="20"/><circle cx="820" cy="251" r="20"/><circle cx="767" cy="198" r="20"/><circle cx="802" cy="198" r="20"/><circle cx="838" cy="198" r="20"/><circle cx="873" cy="198" r="20"/><circle cx="820" cy="145" r="20"/></g>
+  <g class="mean"><line x1="340" y1="358" x2="520" y2="358"/><line x1="730" y1="198" x2="910" y2="198"/></g>
+  <g class="label" font-size="30" text-anchor="middle"><text x="430" y="625">Light</text><text x="820" y="625">Dark</text><text x="430" y="662">mean = 4 cm</text><text x="820" y="662">mean = 7 cm</text></g>
+  <circle cx="750" cy="430" r="16" class="dot"/>
+  <text x="780" y="439" class="label" font-size="27">One seedling</text>
+  <line x1="730" y1="479" x2="770" y2="479" class="mean"/>
+  <text x="780" y="488" class="label" font-size="27">Group mean</text>
+</svg>

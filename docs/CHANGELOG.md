@@ -1,3 +1,29 @@
+## 2026-12-11
+
+### Additions and New Features
+
+- Add eight BIOL 301 writing assignment decks on CREATE, research paper sections, W1-W6, and
+  writing a lab research paper. Carry over the original PHD Comics panels and use a simulated
+  seedling study to connect experimental design, data interpretation, and follow-up experiments.
+- Expand seven BIOL 301 writing decks with the course's reading exercises, concept-map checks,
+  figure-reading guidance, protein assay example, and lab report peer-review rubric.
+- Add section and subsection dividers throughout the eight BIOL 301 writing decks, with nested PDF
+  bookmarks. Keep the original comic PNGs as local build inputs ignored by Git.
+- Add more BIOL 301 subsection slides at teaching transitions. Record about six slides as a
+  reference for the median gap, with shorter gaps welcome.
+
+### Behavior or Interface Changes
+
+- Validate standalone Djot covers using the fields on slide 1. Use the same ordered cover
+  format for numbered lectures and reusable course decks, with dates required on numbered lectures
+  and announcements.
+
+### Decisions and Failures
+
+- Record the manager scope and asset ownership rules. Managers build directly from local files
+  and leave Git and GitHub operations to the repository owner. Keep PNGs and third-party assets
+  local and reserve WebP for instructor-owned images.
+
 ## 2026-12-10
 
 ### Fixes and Maintenance

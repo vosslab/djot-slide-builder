@@ -1,0 +1,390 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301 Lab
+
+## Write Your Own Research Paper
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Turn lab records and data into a research report.
+- Write a figure legend, a Results paragraph, and a Discussion paragraph.
+- Check that every claim is supported by evidence.
+
+=== layout: section
+
+# From Lab Records to a Draft
+
+=== layout: one-panel
+
+# What Goes in a Full Lab Report?
+
+@body
+
+| Section | What the Reader Needs |
+| --- | --- |
+| Abstract | A short, self-contained summary |
+| Introduction | Background, purpose, and prediction |
+| Methods | What you did and how you analyzed the data |
+| Results | Findings supported by figures or tables |
+| Discussion | What the findings mean and what limits them |
+
+For a Results-only assignment, use the sections requested in that lab's rubric.
+
+@citation
+
+BIOL 301 Lab Report Guide and full-report rubric.
+
+=== layout: subsection
+
+# Plan the Report
+
+=== layout: one-panel
+
+# Start With a Question and a Figure
+
+@body
+
+1. Write the question your experiment tested.
+2. Choose the figure or table that best answers it.
+3. Draft Methods and Results from your records.
+4. Draft the Introduction and Discussion.
+5. Revise the title. Write the abstract last.
+
+@speaker-notes
+
+Ask students to open the original data and lab notebook. Show how a draft can start with a figure even though the report opens with an abstract.
+
+=== layout: one-panel
+
+# Organize a Report That Spans Several Labs
+
+@body
+
+- Introduce the plant, the GAPDH gene, and the goal of the lab sequence.
+- For each major stage, pair what you did with the result you obtained.
+- Use labeled evidence, such as a gel with lane labels and a size marker.
+- In the Discussion, explain which stages worked and where the evidence became uncertain.
+
+@citation
+
+Adapted from the BIOL 301 GAPDH final lab report guide.
+
+@speaker-notes
+
+The archived GAPDH assignment grouped Methods and Results. Use the structure specified in the current assignment. Ask students to choose one result from an early stage and explain how it affects their interpretation of a later stage. Include an unexpected or unsuccessful stage when it matters for the overall conclusion.
+
+=== layout: subsection
+
+# Question and Methods
+
+=== layout: one-panel
+
+# Introduction: Set Up the Test
+
+@body
+
+- Explain the background needed to understand the question.
+- Cite sources for the background.
+- Identify the gap and state your question.
+- Give a hypothesis and a prediction you can measure.
+
+*Example prediction.* If darkness promotes shoot elongation, dark-grown bean seedlings will have longer shoots after seven days.
+
+=== layout: one-panel
+
+# Methods: Write What You Actually Did
+
+@body
+
+- Name the organism or material and the experimental unit.
+- Describe the conditions, comparison groups, and sample size.
+- Record what you measured, when, and in what units.
+- Explain the analysis. Include changes from the lab instructions.
+
+@speaker-notes
+
+The experimental unit is the smallest unit independently assigned to a condition. In the model, each separately grown seedling is an experimental unit. Multiple readings from one seedling are repeated measurements of that individual. Describe the actual procedure in the past tense. Use the lab manual as a source and record relevant departures in your own words.
+
+=== layout: one-panel
+
+# Methods: A Model Paragraph
+
+@body
+
+We randomly assigned 12 bean seedlings to light or darkness, with six seedlings per group. We grew the seedlings individually and kept water and temperature comparable. After seven days, we measured shoot length in centimeters. We calculated the mean shoot length for each group and plotted each seedling separately.
+
+@citation
+
+Simulated bean seedling study. In your paper, use the details recorded in your lab notebook.
+
+@speaker-notes
+
+Ask what the paragraph leaves unspecified for a real replication, such as the growth environment, light conditions, watering schedule or starting stage. Have students point to those details in their own records.
+
+=== layout: section
+
+# Present and Interpret the Evidence
+
+=== layout: big-image
+
+@image
+
+![Dot plot of shoot length after seven days in light and darkness, with six bean seedlings per group.](assets/seedling_plot.drawn.svg)
+
+@caption
+
+*Figure 1. Shoot length after seven days in light or darkness.* Dots show individual seedlings (six per group). Red lines show group means.
+
+@citation
+
+Simulated bean seedling study.
+
+=== layout: two-panels
+
+# Figures and Tables in Your Lab Paper
+
+@left
+
+*Figures*
+
+- Number each figure.
+- Put its title and legend below it.
+- Label axes, units, and symbols.
+- Explain what the marks represent.
+
+@right
+
+*Tables*
+
+- Number each table.
+- Put a one-sentence title above it.
+- Label rows and columns.
+- Give units in the headings.
+
+@speaker-notes
+
+Number figures and tables separately in order of their first mention. The figure legend tells the reader how to read the panel. The Results text points out the pattern. Ask what would be redundant if you printed the same data as both a figure and a table.
+
+=== layout: subsection
+
+# From Figure to Interpretation
+
+=== layout: one-panel
+
+# Results: Report the Comparison
+
+@body
+
+*Model Results sentence*
+
+After seven days, mean shoot length was 7 cm in darkness and 4 cm in light, a difference of 3 cm (Figure 1).
+
+- Report the direction and size of the difference with units.
+- Point to the figure or table showing the result.
+- Report variation and statistical results when your analysis includes them.
+
+@citation
+
+Simulated bean seedling study.
+
+=== layout: one-panel
+
+# Discussion: Explain What the Result Supports
+
+@body
+
+*Model Discussion*
+
+Longer shoots in darkness support the prediction that darkness promotes shoot elongation under these conditions. Shoot length captures one aspect of growth. Measuring dry mass would help determine whether the longer shoots also contain more material.
+
+@citation
+
+Simulated bean seedling study.
+
+@speaker-notes
+
+For the full Discussion, connect findings to earlier studies with citations and describe a specific limitation that affects interpretation. Here only one time point was measured. Ask students what kind of claim about growth rate, biomass, or other plant species would need different evidence.
+
+=== layout: section
+
+# Worked Example: Protein Concentration
+
+=== layout: one-panel
+
+# Which Number Answers the Lab Question?
+
+@body
+
+*Lab question.* What is the protein concentration of the original sample?
+
+| Stage | Value for the Worked Dilution |
+| --- | --- |
+| Reading from the instrument | Absorbance of 0.310 at 595 nm |
+| Estimate from the standard curve | 499 &mu;g/mL in the diluted sample |
+| Estimate after a 32-fold dilution correction | 16.0 mg/mL in the original sample |
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
+
+@speaker-notes
+
+The standard curve relates absorbance to known protein concentrations. The worked line is the archived table's 32-fold dilution, rounded for display. Using the unrounded table entry of 499.3 micrograms per milliliter gives 499.3 times 32 divided by 1000, or 15.98 milligrams per milliliter. This is a single-dilution estimate. Use the current lab's directions to select and summarize eligible dilutions.
+
+=== layout: subsection
+
+# Report the Estimate
+
+=== layout: stacked-panels
+
+# Write the Results Around the Answer
+
+@top
+
+*Model Results paragraph*
+
+The 32-fold dilution had an absorbance of 0.310 at 595 nm (Table 2). The standard curve gave an estimated 499 &mu;g/mL for the diluted sample, corresponding to 16.0 mg/mL in the original sample.
+
+@bottom
+
+In a full report, identify the readings used and explain the selection rule. Report the final concentration using those readings.
+
+@citation
+
+Adapted from the BIOL 301 Lab 3 sample Results.
+
+=== layout: two-panels
+
+# Place Each Sentence Where It Belongs
+
+@left
+
+*Results*
+
+The 32-fold dilution gave an estimated original concentration of 16.0 mg/mL.
+
+*Job.* Report the measured or calculated outcome.
+
+@right
+
+*Discussion*
+
+If estimates differ among usable dilutions, variation in pipetting could contribute. Repeat dilutions would help assess it.
+
+*Job.* Explain a plausible source of variation and a way to check it.
+
+@speaker-notes
+
+Ask students to give a direction where justified. For example, a dilution made with too much solvent would have lower concentration than the intended dilution. Multiplying by the intended factor would give an underestimate of the original concentration. Ask students to distinguish a plausible error from an error documented in their records.
+
+=== layout: section
+
+# Complete and Review the Report
+
+=== layout: one-panel
+
+# Write the Abstract Last
+
+@body
+
+In one short paragraph, tell the reader:
+
+1. What you asked.
+2. What comparison you made.
+3. What you found, with the main numbers.
+4. What conclusion that result supports.
+
+Use the current rubric's word limit. In the BIOL 301 guide, the abstract is a single paragraph without citations, tables, or figures.
+
+=== layout: one-panel
+
+# Give the Report a Specific Title
+
+@body
+
+*Example: Darkness Increases Bean Seedling Shoot Length Over Seven Days*
+
+- Name the organism and the measured trait.
+- State the main finding if the study design and evidence support it.
+- Use the exact same names and units throughout the report.
+
+=== layout: subsection
+
+# Sources and Citations
+
+=== layout: one-panel
+
+# Cite Sources as You Draft
+
+@body
+
+- Cite a source where you use its finding, method, or idea.
+- Cite the published paper you actually read.
+- Write the explanation in your own words.
+- Match each in-text citation to a reference entry.
+- Follow the lab's required citation style.
+
+=== layout: subsection
+
+# Revise With a Reader
+
+=== layout: one-panel
+
+# Draft With Your Own Data
+
+@body
+
+1. Choose one figure from your lab.
+2. Write the legend and one Results sentence.
+3. Ask a partner to identify the groups, measurement, units, and main result.
+4. Write one Discussion sentence that answers your research question.
+
+@speaker-notes
+
+Give students time to read each other's figure without hearing the explanation first. Ask partners to mark any unsupported claim and suggest what evidence would support it.
+
+=== layout: one-panel
+
+# Review a Classmate's Results
+
+@body
+
+1. Find the final result in the text. Write it down with its units.
+2. Follow the figure or table reference. Can you find the evidence?
+3. Check that the figure and its legend can be read together.
+4. Give one specific revision that would help the reader check the result.
+
+@citation
+
+Adapted from the BIOL 301 Results-only peer-review rubric.
+
+@speaker-notes
+
+For Lab 3, can the reviewer locate the original sample concentration rather than a diluted concentration or an absorbance? For another lab, substitute its requested outcome. If a table is split across pages, check that the entries and headings can still be read together.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Before You Submit
+
+@body
+
+- Check that the question, prediction, and analysis match.
+- Cite each numbered figure and table in the Results.
+- Link each main conclusion to the evidence and its limits.
+- Check the abstract against the final report.
+- Match in-text citations to your reference list and check the current formatting rubric.
+
+=== layout: theend
+
+# THE END

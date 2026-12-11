@@ -1,0 +1,280 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## Parts of a Research Paper
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Find the main sections of a research paper.
+- Use each section to answer a different question.
+- Trace a claim back to its figure and methods.
+
+=== layout: section
+
+# Where to Look in a Paper
+
+=== layout: one-panel
+
+# Five Stops in a Research Paper
+
+@body
+
+| Section | Question It Answers |
+| --- | --- |
+| Abstract | What is the paper about? |
+| Introduction | Why did they ask this question? |
+| Methods | What did they do? |
+| Results | What did they find? |
+| Discussion | What do the results mean? |
+
+@speaker-notes
+
+The four sections after the abstract are often called IMRaD. Open a sample PDF and locate each section. Some journals combine Results and Discussion, place Methods near the end, or put details in the supplement.
+
+=== layout: subsection
+
+# Titles and Authors
+
+=== layout: big-image
+
+@image
+
+![PHD Comics satire divides a thesis title into a catchy opener, a colon, academic language, and an obscure topic.](assets/phd_thesis_title.png)
+
+@caption
+
+Find the subject and the main question or finding.
+
+@citation
+
+Jorge Cham, PHD Comics, _Your Thesis Title_. [https://phdcomics.com/comics/archive.php?comicid=718](https://phdcomics.com/comics/archive.php?comicid=718)
+
+=== layout: big-image
+
+@image
+
+![PHD Comics invents a backstory for each position in a paper's author list.](assets/phd_author_list.png)
+
+@caption
+
+Check the author notes for equal contributions and correspondence.
+
+@citation
+
+Jorge Cham, PHD Comics, _Author List_. [https://phdcomics.com/comics/archive.php?comicid=562](https://phdcomics.com/comics/archive.php?comicid=562)
+
+@speaker-notes
+
+The comic exaggerates conventions. In many biology labs the first author leads the work and a senior author appears last. Practices vary. Use contribution statements to see who did what.
+
+=== layout: subsection
+
+# Abstract and Introduction
+
+=== layout: two-panels
+
+# What Goes in an Abstract?
+
+@left
+
+- The question or purpose
+- The approach
+- The main result
+- What the result means
+
+For W1 and W3, map the abstract.
+
+@right
+
+![PHD Comics turns an abstract into a fill-in-the-blank game about jargon and broad claims.](assets/phd_abstract_mad_libs.png)
+
+@citation
+
+Jorge Cham, PHD Comics, _Abstract Mad Libs_. [https://phdcomics.com/comics/archive.php?comicid=1121](https://phdcomics.com/comics/archive.php?comicid=1121)
+
+=== layout: one-panel
+
+# Introduction: Why Ask This Question?
+
+@body
+
+1. What did researchers already know?
+2. What was still unclear?
+3. What question or hypothesis did this study address?
+
+Look for the study's aim near the end of the introduction.
+
+=== layout: subsection
+
+# How the Study Was Done
+
+=== layout: one-panel
+
+# Methods: Could You Reconstruct the Study?
+
+@body
+
+- What did they study?
+- What groups, conditions, or controls did they use?
+- What did they measure? How did they analyze it?
+
+Methods may be called *Materials and Methods* or *Experimental Procedures*.
+
+=== layout: big-image
+
+@image
+
+![The first half of the PHD Comics Methods parody pairs formal descriptions with irreverent interpretations.](assets/phd_methods1.png)
+
+@caption
+
+Which details would you need to repeat the work?
+
+@citation
+
+Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/comics/archive.php?comicid=1476](https://phdcomics.com/comics/archive.php?comicid=1476)
+
+=== layout: big-image
+
+@image
+
+![The second half of the Methods parody jokes about unspecified settings and analysis software.](assets/phd_methods2.png)
+
+@caption
+
+Look for the actual settings and analysis steps.
+
+@citation
+
+Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/comics/archive.php?comicid=1476](https://phdcomics.com/comics/archive.php?comicid=1476)
+
+=== layout: subsection
+
+# Findings and Interpretation
+
+=== layout: two-panels
+
+# Results and Discussion Do Different Jobs
+
+@left
+
+*Results*
+
+- Report the measurements and comparisons.
+- Point readers to the figures and tables.
+- Find the pattern and its size.
+
+@right
+
+*Discussion*
+
+- Explain how the findings answer the question.
+- Relate the findings to earlier work.
+- Discuss limitations and open questions.
+
+=== layout: one-panel
+
+# Read a Figure or Table With Its Text
+
+@body
+
+- Find the Results text that refers to the figure or table by number.
+- Read the Results sentence for the key pattern.
+- Figures have a number and legend below them.
+- Tables have a number and concise title above them.
+- Axes, rows, and columns state the variables and units.
+
+@speaker-notes
+
+The title and legend supply the information needed to identify what is shown. The Results paragraph states the pattern in the data. Ask students to find the first in-text reference to Figure 1 in their paper.
+
+=== layout: subsection
+
+# References and Supporting Material
+
+=== layout: one-panel
+
+# The Rest of the Paper
+
+@body
+
+- *References* identify the sources cited in the text.
+- *Acknowledgments* recognize help and support. A separate funding statement may name the funders.
+- *Supplementary material* can contain extra methods, figures, tables, or data.
+
+=== layout: big-image
+
+@image
+
+![PHD Comics follows a pile of references through a narrowing funnel, with only a few relevant to the thesis.](assets/phd_references.png)
+
+@caption
+
+Which source supports the statement you are reading?
+
+@citation
+
+Jorge Cham, PHD Comics, _References_. [https://phdcomics.com/comics/archive.php?comicid=286](https://phdcomics.com/comics/archive.php?comicid=286)
+
+=== layout: subsection
+
+# Trace a Published Claim
+
+=== layout: two-panels
+
+# One Claim, Four Places to Check
+
+@left
+
+Read *Huang et al.*, Figure 2a.
+
+*Claim.* By day 10, the organoids released more insulin when exposed to higher glucose.
+
+*Find the evidence*
+
+1. Find the comparison in the panel.
+2. Use its legend to identify the samples.
+
+@right
+
+*Trace the experiment*
+
+3. Find where the Results describe the pattern.
+4. Find how the Methods say insulin was measured.
+
+Then repeat with a figure from your own paper.
+
+@citation
+
+Huang et al. (2023), Figure 2a. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/)
+
+@speaker-notes
+
+An organoid is a small group of cultured cells that models aspects of a tissue. The relevant part of Figure 2a compares insulin secretion under low and high glucose at several times. Find the Results passage before the Figure 2 caption and the Methods subsection for the static insulin-secretion assay. Ask pairs to point to each place in the article. The full figure also compares other batches and donors.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Start with the abstract for a quick overview.
+- Use the introduction to locate the question.
+- Read a figure with its caption, Methods, and Results.
+- Check the Discussion for the authors' explanation and its limits.
+
+=== layout: theend
+
+# THE END

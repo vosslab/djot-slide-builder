@@ -53,8 +53,12 @@ Working specifications: [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md)
 - Ground my voice guide in evidence from my established slides, with exact examples and sources.
   Distinguish what the slides demonstrate from my stated preferences and editorial suggestions.
 
-- I consider quality-90 WebP a permanent replacement for PNG: smaller, with similar quality.
-  For weather stories, fetch the PNG and save it as WebP.
+- Git and GitHub are always outside manager scope. I handle all version-control operations,
+  including staging and unstaging. Managers build slides directly from the working tree.
+
+- I only track content I own. Reserve WebP for images I own and keep PNG files out of Git.
+  Keep third-party JPEG and PNG files local in their original format. For images I own,
+  I prefer quality-90 WebP for its smaller size and similar quality.
 
 - Use 90% HSL lightness for the ultra light course color, retaining its hue and saturation.
 
@@ -168,6 +172,8 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 - Subsection backgrounds should be a variation of the course-dependent section color.
 - Keep divider backgrounds recognizably course-colored, with the original course hue and saturation.
+- Use section and subsection dividers often in the BIOL 301 writing decks. About six slides is
+  a reference for the median gap. Shorter gaps are welcome where the topic or activity changes.
 - Define dark, medium, light, and ultra light course colors. Keep the steps from black through
   dark, medium, and light to white at least 2:1, aiming near `21**(1/4)` (2.14:1).
 - Use my November 10 `section_headers.odp` / `section_headers.pdf` as the appearance reference.
@@ -238,12 +244,13 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 ## Slide 1: title slide
 
-- Across every course and lecture, keep the lecture number and letter above the title metadata.
-  Use the same universal format, with no taglines. Vertical bars are never acceptable.
-- Unknown chapter: three metadata lines, "Slide Deck Topic", "Dr. Neil Voss", lecture date.
-  Do not invent a chapter number to fill the field.
-- Known, canonical chapter: either three lines, "Chapter ##: Slide Deck Topic", "Dr. Neil Voss",
-  lecture date; or four lines, "Slide Deck Topic", "Chapter ##", "Dr. Neil Voss", lecture date.
+- Use one cover format across courses. Put the lecture number and letter or the course code
+  above the topic, optional chapter, instructor, and date when applicable. Keep taglines
+  and vertical bars off covers.
+- Use the lecture date with the year on numbered lecture decks. Reusable course decks use
+  the course code and may omit the date.
+- Include a chapter when it is known. Write "Chapter ##: Slide Deck Topic" on one line, or
+  put the topic and chapter on separate lines. Follow the topic and chapter with "Dr. Neil Voss".
 - Announcements slides NEVER have chapters. The topic is exactly "Announcements"; follow it
   with "Dr. Neil Voss" and the lecture date.
 - Verify known chapter numbers against the relevant BPW course index, rather than deriving them

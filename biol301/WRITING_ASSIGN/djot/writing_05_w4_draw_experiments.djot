@@ -1,0 +1,260 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W4: Draw the Experiments
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Work backward from a figure or table to the experiment that produced it.
+- Draw a labeled cartoon that makes an experiment understandable.
+- Write a specific hypothesis or question for one experiment.
+- Replace a technical figure title with a clear descriptive title.
+
+=== layout: section
+
+# W4: Elucidate the Hypothesis
+
+## Figure -> method -> question
+
+=== layout: one-panel
+
+# Your W4 Deliverables
+
+@body
+
+- Read the Methods and Results sections of your approved paper.
+- Choose two important experiments.
+- Draw two labeled cartoons showing what the researchers did.
+- Annotate the matching figures or tables with clarifying labels.
+- Write your own descriptive title for every cartoon and selected figure or table.
+- Put the specific hypothesis or question near each selected figure or table.
+
+@speaker-notes
+
+The paper may describe a method once but use it in several experiments. Each cartoon should match one result and the specific comparison that result supports.
+
+=== layout: subsection
+
+# Read and Annotate the Figure
+
+=== layout: question-ask
+
+# A figure shows the result. What happened before those data existed?
+
+=== layout: two-panels
+
+# Start with the Readout
+
+@left
+
+- Identify what each mark, band, bar, point, image, or table entry represents.
+- Find the groups or samples being compared.
+- Read the axes, labels, units, legend, and caption.
+- Ask what was measured and when it was measured.
+
+@right
+
+![Synthetic bean-seedling dot plot](assets/seedling_plot.drawn.svg)
+
+@citation
+
+Simulated bean seedling study.
+
+=== layout: two-panels
+
+# Annotate the Comparison You Need
+
+@left
+
+![Dot plot with one set of points for seedlings grown in light and another set for seedlings grown in darkness.](assets/seedling_plot.drawn.svg)
+
+@right
+
+- Mark the left group *light reference*.
+- Mark the right group *dark treatment*.
+- Connect the groups with a bracket labeled *compare shoot length at day 7*.
+- Point to a dot and label it *one seedling*.
+
+@speaker-notes
+
+Draw the annotations on a copy as students follow along. Put the comparison bracket above the groups and keep the marks and axes visible. For a multipanel figure, label which panels belong to the experiment before annotating the data.
+
+=== layout: subsection
+
+# Match the Figure to the Experiment
+
+=== layout: two-panels
+
+# Reconstruct the Experiment
+
+@left
+
+![Cartoon of the light and dark seedling experiment](assets/w4_experiment_cartoon.drawn.svg)
+
+@right
+
+- Start with 12 independent bean seedlings.
+- Randomly assign 6 to light and 6 to dark.
+- Hold water, soil, and duration comparable for 7 days.
+- Measure shoot length in cm for each seedling.
+- Compare the two conditions.
+
+=== layout: subsection
+
+# Titles and Hypotheses
+
+=== layout: two-panels
+
+# Give the Figure a Student-Written Title
+
+@left
+
+[*Official-style title*]{underline=true}
+
+Effect of light condition on bean seedling shoot length after 7 days.
+
+[*Decoded title*]{underline=true}
+
+Bean seedlings grown in the dark were taller after 7 days.
+
+@right
+
+- A title names the comparison and readout.
+- A decoded title states the main pattern in ordinary language.
+- Keep the conclusion limited to the measurement.
+- "Dark increases biomass" goes beyond these data.
+
+=== layout: one-panel
+
+# Write the Specific Question
+
+@body
+
+For this experiment, a useful question is:
+
+*Does light condition affect bean seedling shoot length after 7 days?*
+
+The comparison is light versus dark. The readout is shoot length in cm. The question does not claim an answer before you inspect the data.
+
+=== layout: section
+
+# Draw the Steps Behind Each Result
+
+=== layout: two-panels
+
+# Trace a Calculated Result Back to the Measurement
+
+@left
+
+*What the lab measured*
+
+- Absorbance at 595 nm for known protein standards.
+- Absorbance at the same wavelength for a diluted unknown sample.
+
+@right
+
+*How the lab got its answer*
+
+1. Use the standards to build a calibration curve.
+2. Use the curve to estimate the diluted concentration.
+3. Account for dilution to estimate the original concentration.
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay, sample Results.
+
+@speaker-notes
+
+Have students sketch two paths that meet at the calibration step. One path begins with known standards, the other with an unknown sample. Label the instrument readout on both paths. Ask students which step produces the quantity the lab wanted to report.
+
+=== layout: one-plus-two-panels
+
+# Make a Cartoon That a Reader Can Follow
+
+@left
+
+- Show the starting material or organism.
+- Label the intervention or comparison.
+- Include the control or reference condition.
+- Show the measurement and its units.
+- Use arrows to make the time order visible.
+
+@top-right
+
+[*Useful labels*]{underline=true}
+
+Light, dark, 7 days, same water, shoot length, cm, n = 6 per group.
+
+@bottom-right
+
+[*Check your cartoon*]{underline=true}
+
+Can someone follow how the experiment produced the figure?
+
+=== layout: subsection
+
+# The Second Experiment
+
+=== layout: two-panels
+
+# A Second Experiment Needs Its Own Cartoon
+
+@left
+
+[*Example question*]{underline=true}
+
+Does the duration of darkness change bean seedling shoot length?
+
+[*Different design*]{underline=true}
+
+Measure separate groups after 1, 3, 5, and 7 days in darkness. Keep the light condition fixed.
+
+@right
+
+- This is a different experiment because its independent variable is duration.
+- It needs its own figure, labels, and hypothesis or question.
+- Check the Methods for the design of each selected experiment.
+
+=== layout: prompt
+
+# Practice: Label the Missing Pieces
+
+@prompt
+
+Your paper shows fluorescent cells before and after drug treatment. What must your cartoon label so a classmate can understand the experiment?
+
+@examples
+
+- Cell type and sample source
+- Drug dose and treatment time
+- Untreated comparison
+- Fluorescence marker and what it measures
+- Image scale bar or quantified readout
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Read every figure as evidence of an experiment.
+- Use Methods and Results together to reconstruct what was done.
+- Make two cartoons that show the actual experimental steps and comparisons.
+- Give each cartoon and figure or table a clear title and a specific question or hypothesis.
+- Bring your W4 cartoons and annotated figures to W5.
+
+=== layout: theend
+
+# THE END

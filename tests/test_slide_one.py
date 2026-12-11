@@ -16,42 +16,49 @@ FILES = [str(path) for path in slide_lib.djot_sources.root_sources([
 	pathlib.Path(path) for path in file_utils.discover_files(
 		extensions=(".djot",), test_key="slide_one")])]
 VIOLATIONS_BY_FILE: dict[str, list[str]] = {}
+LECTURE = r"Lecture \d+[A-Za-z]\d*"
+COURSE = r"[A-Z]{2,5} \d{3,4}(?: Lab)?"
 CHAPTER = r"Chapters? [1-9][0-9]*(?:\s*(?:-|,|and)\s*[1-9][0-9]*)*"
+DATE = (r"(?:(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
+	r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+	r"\.? \d{1,2}, \d{4}|\d{4}-\d{2}-\d{2})")
+INSTRUCTOR = "Dr. Neil Voss"
 
 
-def cover_violations(slide: slide_lib.native_model.Slide, announcements: bool) -> list[str]:
-	"""Check semantic headings, allowing an omitted or combined chapter line."""
+def cover_violations(slide: slide_lib.native_model.Slide, headings: list[str]) -> list[str]:
+	"""Check one ordered set of cover fields regardless of the source path."""
 	problems = []
-	headings = [block for block in slide.blocks
-		if isinstance(block, slide_lib.native_model.Heading)]
-	lines = [slide_lib.djot_parser.visible_text(block.inlines).strip() for block in headings]
 	if slide.layout_class != "title-slide" or slide.hidden:
 		problems.append("Slide 1 must be a visible title-slide.")
 	if slide.cells or len(headings) != len(slide.blocks):
 		problems.append("Cover content must be headings; move teaching content to slide 2.")
-	if not lines or not re.fullmatch(r"Lecture \d+[A-Za-z]\d*", lines[0]):
-		problems.append("Put the lecture number and letter in the leading heading.")
-	if any("|" in line or "\n" in line for line in lines):
+	if any("|" in heading or "\n" in heading for heading in headings):
 		problems.append("Use separate metadata headings; vertical bars are never acceptable.")
-	metadata = lines[1:]
-	if len(metadata) not in (3, 4) or any(not line for line in metadata):
-		problems.append("Use topic, optional chapter, Dr. Neil Voss, and lecture date; no taglines.")
+	if not 3 <= len(headings) <= 5 or not all(headings):
+		problems.append("Use an identifier, topic, optional chapter, instructor, and date when applicable.")
 		return problems
-	if metadata[-2] != "Dr. Neil Voss":
-		problems.append("The penultimate metadata line must be Dr. Neil Voss.")
-	# Check a date-shaped line without coupling historical decks to today's date.
-	date_pattern = (r"(?:(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
-		r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
-		r"\.? \d{1,2}, \d{4}|\d{4}-\d{2}-\d{2})")
-	if not re.fullmatch(date_pattern, metadata[-1]):
+
+	identifier, topic, *metadata = headings
+	numbered_lecture = bool(re.fullmatch(LECTURE, identifier))
+	if not numbered_lecture and not re.fullmatch(COURSE, identifier):
+		problems.append("Start with a lecture number and letter or a course code.")
+	announcements = bool(re.search(r"\bannouncements\b", topic, flags=re.IGNORECASE))
+	if re.fullmatch(DATE, metadata[-1]):
+		metadata.pop()
+	elif numbered_lecture or announcements:
 		problems.append("End the cover with a lecture date including the year.")
+	if len(metadata) not in (1, 2) or metadata[-1] != INSTRUCTOR:
+		problems.append("Follow the topic and optional chapter with Dr. Neil Voss, then any date.")
+		return problems
+
+	chapter = metadata[0] if len(metadata) == 2 else None
 	if announcements:
-		if len(metadata) != 3 or metadata[0] != "Announcements":
+		if chapter or topic != "Announcements":
 			problems.append("Announcements require topic exactly 'Announcements' and no chapter.")
-	elif len(metadata) == 4:
-		if not re.fullmatch(CHAPTER, metadata[1]) or metadata[0].startswith("Chapter"):
+	elif chapter:
+		if not re.fullmatch(CHAPTER, chapter) or topic.startswith("Chapter"):
 			problems.append("Use topic then Chapter N (or a chapter range) on separate lines.")
-	elif metadata[0].startswith("Chapter") and not re.fullmatch(CHAPTER + r": \S.*", metadata[0]):
+	elif topic.startswith("Chapter") and not re.fullmatch(CHAPTER + r": \S.*", topic):
 		problems.append("A combined chapter/topic line must read Chapter N: Slide Deck Topic.")
 	return problems
 
@@ -63,25 +70,18 @@ def check_file(relative_path: str) -> list[str]:
 	if not deck.slides:
 		return ["Deck has no slide 1."]
 	first = deck.slides[0]
-	if path.name.endswith(("-agenda.djot", "_agenda.djot")):
-		# ANNOUNCEMENT_DECK_GUIDE.md permits undated agenda-only topic maps.
+	headings = [slide_lib.djot_parser.visible_text(block.inlines).strip()
+		for block in first.blocks if isinstance(block, slide_lib.native_model.Heading)]
+	if headings == ["Today's Agenda"]:
 		problems = []
 		if len(deck.slides) != 1 or first.hidden:
 			problems.append("An agenda-only source must contain exactly one visible slide.")
-		headings = [slide_lib.djot_parser.visible_text(block.inlines).strip()
-			for block in first.blocks if isinstance(block, slide_lib.native_model.Heading)]
-		if headings != ["Today's Agenda"]:
-			problems.append("An agenda-only source must have the heading Today's Agenda.")
 		if not any(slide_lib.djot_parser.visible_text(item.inlines).strip()
 				for cell in first.cells for block in cell.blocks
 				if isinstance(block, slide_lib.native_model.ListBlock) for item in block.items):
 			problems.append("An agenda-only source must contain nonempty topic bullets.")
 	else:
-		is_announcement = "announcements" in path.stem.lower() or any(
-			isinstance(block, slide_lib.native_model.Heading)
-			and "announcements" in slide_lib.djot_parser.visible_text(block.inlines).lower()
-			for block in first.blocks)
-		problems = cover_violations(first, is_announcement)
+		problems = cover_violations(first, headings)
 	return [f"{first.location.path}:{first.location.line}: {problem}" for problem in problems]
 
 
@@ -103,3 +103,11 @@ def test_slide_one(path: str) -> None:
 	message = file_utils.format_violation_assert_message(
 		relative_path, VIOLATIONS_BY_FILE.get(relative_path, []), REPORT_NAME)
 	assert relative_path not in VIOLATIONS_BY_FILE, message
+
+
+def test_reusable_cover_needs_no_special_directory(tmp_path: pathlib.Path) -> None:
+	"""Recognize an undated course cover using only the slide fields."""
+	source = tmp_path / "workshop.djot"
+	source.write_text("=== layout: title-slide\n\n# BIOL 301 Lab\n\n"
+		"## Write Your Own Research Paper\n## Dr. Neil Voss\n", encoding="utf-8")
+	assert check_file(str(source)) == []

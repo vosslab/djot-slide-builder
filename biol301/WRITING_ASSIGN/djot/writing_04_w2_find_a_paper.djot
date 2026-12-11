@@ -1,0 +1,284 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W2: Find and Choose a Research Paper
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Distinguish a primary research paper from a review article.
+- Use PubMed and PubMed Central to find a paper you can read.
+- Check a candidate against the W2 requirements before submitting it.
+
+=== layout: section
+
+# Your Paper Will Carry the Whole Assignment
+
+## Choose one paper that you can return to for W3, W4, W5, and W6.
+
+=== layout: two-panels
+
+# What W2 Requires
+
+@left
+
+- One *primary research article*.
+- Published within the last 10 years.
+- Related to cellular or molecular biology.
+- Send one complete PDF by email for instructor approval.
+
+@right
+
+## Good signs
+
+- A question the authors tested
+- A Methods or Experimental Procedures section
+- Figures or tables with data
+- Results and Discussion sections
+
+@speaker-notes
+
+This paper becomes the source for later writing assignments. It can be challenging. You have the semester to understand it.
+
+=== layout: subsection
+
+# Search for Candidates
+
+=== layout: four-panels
+
+# PubMed and PubMed Central Do Different Jobs
+
+@top-left
+
+## PubMed
+
+Search citations, abstracts, and article links. A record can point to a publisher page or full-text copy.
+
+@top-right
+
+## PubMed Central
+
+An archive of full-text biomedical articles. It is a good place to look when you need a free, complete paper.
+
+@bottom-left
+
+Start a search here:
+
+https://pubmed.ncbi.nlm.nih.gov/
+
+@bottom-right
+
+Search full text here:
+
+https://pmc.ncbi.nlm.nih.gov/
+
+@citation
+
+NCBI PubMed Help: https://pubmed.ncbi.nlm.nih.gov/help/
+
+=== layout: one-panel
+
+# Build a Search You Can Explain
+
+@body
+
+Start with a biology topic, then add the system or method.
+
+{table-style=standard}
+| Question | Search terms to try |
+| --- | --- |
+| How are human stomach cells made insulin-producing? | `gastric stem cells insulin organoids` |
+| How do cells repair damaged DNA? | `DNA repair cells CRISPR` |
+| How do root cells respond to salt? | `plant root cells salt stress` |
+
+Then open the abstract. Do not select a paper only because its title sounds interesting.
+
+@speaker-notes
+
+Use quotation marks around an exact phrase only when that phrase matters. Add or remove one term at a time so you can see what it changes.
+
+=== layout: section
+
+# Choose a Primary Research Paper
+
+=== layout: two-panels
+
+# Screen Every Candidate
+
+@left
+
+## 1. Is it primary research?
+
+- Read the abstract.
+- Find Methods.
+- Find Results with figures or tables.
+- Reject reviews, editorials, perspectives, and letters.
+
+@right
+
+## 2. Can you use it all semester?
+
+- Check publication year.
+- Check that it connects to cells or molecules.
+- Open the full PDF.
+- Look through the figures.
+
+@citation
+
+PubMed article-type filters: https://pubmed.ncbi.nlm.nih.gov/help/#filters
+
+=== layout: subsection
+
+# Recognize Primary Research
+
+=== layout: two-panels
+
+# Primary Paper or Review Article?
+
+@left
+
+*Primary research paper*
+
+- Reports a study the authors conducted.
+- Explains the methods.
+- Presents its own results, figures, or tables.
+- Use this for W2.
+
+@right
+
+*Review article*
+
+- Synthesizes findings from many studies.
+- Uses many citations to tell the field's story.
+- Often has no experimental methods or original results.
+- Use this for background.
+
+@speaker-notes
+
+Searching for the word review can flag a candidate, but it is not enough by itself. Open the paper and look for the study's methods, results, figures, and tables. Some articles use a nonstandard section order.
+
+=== layout: one-panel
+
+# Save the Paper's Identifiers
+
+@body
+
+As you choose a candidate, save:
+
+- the complete citation
+- the DOI link, such as https://doi.org/10.1038/s41556-023-01130-y
+- the PubMed or PubMed Central record
+- the complete PDF you will send for approval
+
+@speaker-notes
+
+The DOI identifies the article. The PDF is the submitted assignment item. Saving both lets you return to the record, verify the article, and keep the PDF with the same paper through W3-W6.
+
+=== layout: subsection
+
+# From Search Result to Full PDF
+
+=== layout: two-panels
+
+# Walkthrough: One Strong Candidate
+
+@left
+
+## Search
+
+`gastric stem cells insulin organoids`
+
+Huang et al. (2023) asks whether cultured human gastric stem cells can be converted into insulin-secreting organoids.
+
+@right
+
+## Screen
+
+- Journal Article
+- Published in 2023
+- Methods and results with figures
+- Human cells, organoids, differentiation, and insulin secretion
+- Full text is available in PubMed Central
+
+@citation
+
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/37106062/
+
+=== layout: one-panel
+
+# Follow the Candidate to the Full Paper
+
+@body
+
+Huang et al. report a primary research study, *Stomach-derived human insulin-secreting organoids restore glucose homeostasis*.
+
+- Read the abstract in the database record.
+- Open the full text and scroll to the Methods and figures.
+- Download the complete PDF only after you decide that it fits W2.
+- Record the stable identifier for your notes.
+
+DOI: https://doi.org/10.1038/s41556-023-01130-y
+
+Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/
+
+=== layout: subsection
+
+# Make Your Choice and Submit It
+
+=== layout: prompt
+
+# Candidate Comparison
+
+@prompt
+
+With a partner, compare two papers you found. For each paper, point to evidence for every answer.
+
+@examples
+
+- Where is the Methods section?
+- What figure would you want to understand by W4?
+- What cellular or molecular biology question does it address?
+- Can you obtain a complete PDF?
+- Which one would you be willing to work on for the rest of the semester?
+
+=== layout: one-panel
+
+# Before You Submit W2
+
+@body
+
+- I selected *one* primary research article.
+- It was published within the last 10 years.
+- It connects to cellular or molecular biology.
+- I verified that it contains Methods and Results.
+- I opened the complete PDF and looked at the figures.
+- I emailed the PDF to Dr. Voss for approval.
+
+@speaker-notes
+
+Send the PDF, not a web link and not a printed copy. Follow the current course instructions for the email address and deadline.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A research paper reports methods, data, and results from a study.
+- PubMed helps you discover papers. PubMed Central can provide a complete free paper.
+- Choose one paper you can analyze again in W3 through W6.
+
+=== layout: theend
+
+# THE END

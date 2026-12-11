@@ -21,6 +21,10 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
 to edit it. Run the build outside an agent sandbox because PDF output invokes LibreOffice.
 
+Builds read Djot and assets directly from the working tree, including ignored local files.
+Staging is never required. Keep third-party images and all PNGs local as described in
+[slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md).
+
 The PDF table of contents uses the titles of visible `section` and `subsection` slides.
 Subsections appear under the preceding visible section when there is one.
 

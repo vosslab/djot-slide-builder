@@ -144,7 +144,8 @@ section hierarchy, seasonal groups, and signup/profile deadlines.
 - [ ] For textbook diagrams assembled from artwork and positioned labels, compare label placement,
   arrows, and diagram relationships with the source. Record whether a labeled image reconstruction
   is a suitable repair; retain the replacement marker until the rendered result is verified.
-- [ ] Where suitable, use one quality-90 WebP inside SVG with live overlapping labels. Keep titles,
+- [ ] For instructor-owned artwork, use one quality-90 WebP inside SVG with live overlapping labels
+  where suitable. Keep third-party artwork in its original local JPEG or PNG format. Keep titles,
   captions, surrounding prose, and native tables outside the asset. Verify the LibreOffice render
   and review any source reveals separately; a static figure does not certify animation fidelity.
 - [ ] Preserve source vector figures as vectors with live labels. Restore static diagram highlights

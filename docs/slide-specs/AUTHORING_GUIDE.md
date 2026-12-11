@@ -80,15 +80,15 @@ where it can guide the next change.
 
 ## Cover and layout conventions
 
-Keep the lecture number and letter above the title metadata. Use the intended teaching date and
-the current course's chapter sequence; verify a known chapter rather than deriving it from the
-lecture number. Do not invent a chapter to fill the field.
+Use the leading heading for the lecture number and letter or the course code. Follow it with a
+topic, an optional chapter, Dr. Neil Voss, and the teaching date when applicable. Cover
+validation reads these fields from the slide itself.
 
-- Unknown chapter: topic, instructor, and date on separate metadata lines.
-- Known chapter: topic and chapter on separate lines, or `Chapter ##: Topic` on one metadata line,
-  then instructor and date.
-- Announcements: the topic is exactly `Announcements`, followed by instructor and date;
-  announcements never have chapters.
+- Numbered lectures use the teaching date including the year.
+- Reusable materials use the course code, such as `BIOL 301` or `BIOL 301 Lab`, and may omit the date.
+- For a known chapter, put the topic and chapter on separate lines or use `Chapter ##: Topic`.
+  Verify the chapter in the course sequence.
+- Use `Announcements` as the topic of a dated announcements cover. Omit the chapter.
 - Keep taglines and vertical-bar separators off covers.
 
 For example, a known-chapter cover can have these separate lines: Lecture 05D, Probability

@@ -11,6 +11,9 @@ see [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md).
 
 - Prepare each image from the best authorized original and keep that original recoverable.
   Preserve the proportions, orientation, color, and details students need to see.
+- Reserve WebP for instructor-owned images. Keep all PNG files and all third-party assets local
+  and ignored by Git. Reference third-party JPEG or PNG files in their original format from
+  Djot so local builds can read them directly.
 - Reuse one prepared asset when slides differ only in display size. Save separate crops when
   they help students inspect different details.
 - Choose resolution for the largest intended slide placement. Keep small originals at their
@@ -36,11 +39,11 @@ mogrify -trim +repage _temp/bordered_image.webp
 "$HOME/nsh/junk-drawer/rmimgbg2.sh" _temp/varied_background.jpg
 ```
 
-Both scripts save transparent WebP at quality 95.
+Both scripts save transparent WebP at quality 95. Use them on instructor-owned assets.
 
 ## Animated images
 
-Name and track animated WebP sources with the `.animated.webp` suffix. To include an Impress
+Name instructor-owned animated WebP sources with the `.animated.webp` suffix. To include an Impress
 fallback, place two consecutive slides with image links such as `assets/motion.animated.webp`
 and `assets/motion.animated.gif`. When the GIF is absent, the
 build detects the matching animated WebP and encodes the GIF directly into the ODP. The PDF

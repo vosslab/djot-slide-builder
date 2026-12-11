@@ -1,0 +1,168 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W6: Think of the Next Experiment
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Turn a result into a question the paper leaves open.
+- Design a realistic experiment to answer that question.
+- Predict what different results would tell you.
+
+=== layout: section
+
+# From a Result to a New Question
+
+=== layout: big-image
+
+@image
+
+![Dot plot of bean seedling shoot length after seven days. Six seedlings in light average four centimeters and six seedlings in darkness average seven centimeters.](assets/seedling_plot.drawn.svg)
+
+@caption
+
+Figure 1. After seven days, dark-grown shoots averaged 3 cm longer.
+
+@citation
+
+Simulated bean seedling study.
+
+=== layout: subsection
+
+# What the Evidence Leaves Open
+
+=== layout: two-panels
+
+# What Question Does That Result Leave Open?
+
+@left
+
+*What we measured*
+
+- Shoot length after seven days
+- Mean of 7 cm in darkness
+- Mean of 4 cm in light
+
+@right
+
+*What we still want to know*
+
+Do the longer shoots also have more dry mass?
+
+@speaker-notes
+
+Ask students what other seedling traits could vary. Shoot mass is only one candidate. Keep the follow-up tied to the original result and make it possible to say what each outcome would mean.
+
+=== layout: section
+
+# Plan the Follow-Up
+
+=== layout: one-panel
+
+# Turn the Gap Into a Test
+
+@body
+
+*Shoot Length and Dry Mass Under Light or Darkness*
+
+1. Randomly assign new bean seedlings to light or darkness.
+2. Keep water, temperature, and other growing conditions comparable.
+3. After seven days, measure each shoot's length and dry mass.
+4. Compare both measures between the light and dark groups.
+
+@speaker-notes
+
+The light group is the baseline comparison. Dry mass measures shoot material without variation in water content. Discuss what equipment and time would make the test feasible.
+
+=== layout: two-panels
+
+# What Would Each Outcome Tell You?
+
+@left
+
+*Longer and heavier*
+
+- Dark-grown shoots are longer and have higher dry mass.
+- That pattern supports an increase in both traits.
+
+@right
+
+*Longer with similar or lower mass*
+
+- Dark-grown shoots are longer and have similar or lower dry mass.
+- That pattern supports elongation without an increase in shoot dry mass.
+
+@speaker-notes
+
+Show the distinction between an imprecise estimate and evidence of similar mass. A small noisy study can leave the mass question unresolved. Restrict conclusions to shoot traits after seven days.
+
+=== layout: subsection
+
+# Test Your Plan Before You Write
+
+=== layout: one-panel
+
+# Which Plan Answers the Question?
+
+@body
+
+The open question is whether longer shoots also have more dry mass.
+
+1. Measure shoot length again with more seedlings.
+2. Measure shoot length and dry mass in both light conditions.
+3. Measure dry mass in dark-grown seedlings only.
+
+Explain what your chosen comparison would show.
+
+@speaker-notes
+
+Plan 2 measures the missing trait and retains a baseline. Plan 1 improves the precision of the original measurement. Plan 3 measures dry mass with no light-grown group for comparison. Ask pairs to diagnose each plan before sharing the answer.
+
+=== layout: subsection
+
+# From Practice to Your Paper
+
+=== layout: one-panel
+
+# Write Your W6 Proposal
+
+@body
+
+Use the same approved paper. Write about half a page.
+
+1. Name a result and an unanswered question it raises.
+2. Give your proposed experiment a descriptive name.
+3. Describe the groups, measurement, and comparison.
+4. Explain how the experiment tests a prediction tied to the paper's hypothesis.
+5. Say what two plausible outcomes would tell you.
+
+@speaker-notes
+
+The course handout asks for a realistic experiment that goes beyond increasing sample size or adding controls. Have students test their draft with a partner: Can the partner identify exactly what will be measured and how it addresses the question?
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Start with evidence from the paper.
+- Ask a focused question the evidence leaves open.
+- Name a comparison and a measurement that can answer it.
+- Connect each predicted outcome back to the question.
+
+=== layout: theend
+
+# THE END

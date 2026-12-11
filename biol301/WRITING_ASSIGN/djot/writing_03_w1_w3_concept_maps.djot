@@ -1,0 +1,263 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W1 and W3: Concept Maps From an Abstract
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Separate concepts from the phrases that connect them.
+- Build directed, labeled propositions from an abstract.
+- Check a concept map against the W1 or W3 requirements.
+
+=== layout: section
+
+# From an Abstract to a Map
+
+=== layout: one-panel
+
+# What a Concept Map Shows
+
+@body
+
+- A concept map shows relationships among concepts.
+- Concepts usually appear as circles or boxes.
+- Arrows show direction.
+- Linking phrases tell the reader what the relationship means.
+
+=== layout: subsection
+
+# Turn Sentences Into Links
+
+=== layout: two-panels
+
+# Read the Abstract for Relationships
+
+@left
+
+*Synthetic practice abstract*
+
+We randomly assigned bean seedlings to light or darkness. After seven days, we measured shoot length. The seedlings grown in darkness had longer shoots than the seedlings grown in light.
+
+@right
+
+- Underline potential concepts.
+- Circle relationship words.
+- Put each concept in its own bubble.
+
+=== layout: big-image
+
+@image
+
+![Map of bean seedlings that grew shoots. The shoots were measured for shoot length. Darkness increased shoot length.](assets/concept_map_progression.drawn.svg)
+
+@caption
+
+Read each arrow as a short statement supported by the abstract.
+
+=== layout: subsection
+
+# Concepts, Arrows, and Definitions
+
+=== layout: two-panels
+
+# A Bubble Contains One Concept
+
+@left
+
+![A sentence in one red bubble is corrected by two blue concept bubbles joined by a labeled directed arrow.](assets/concept_map_fix.drawn.svg)
+
+@right
+
+- Use a noun or short noun phrase in each bubble.
+- Put the action or relationship on the arrow.
+- Read a complete proposition by following the arrow.
+
+=== layout: two-panels
+
+# Separate Bubble Text From Arrow Text
+
+@left
+
+*In a bubble*
+
+The thing or idea
+
+Examples: *darkness*, *shoot length*, *bean seedlings*
+
+@right
+
+*On an arrow*
+
+The relationship
+
+Examples: *increased*, *was measured for*, *grew*
+
+=== layout: one-panel
+
+# Definitions Are Separate From the Map
+
+@body
+
+Choose ten difficult terms from the abstract and define them in a separate list.
+
+- Keep the bubble short.
+- Use the definition to explain the term to a reader.
+- Check the full paper or a reliable source when the abstract does not explain a term.
+
+=== layout: subsection
+
+# Check Each Link
+
+=== layout: one-panel
+
+# Test Each Proposition
+
+@body
+
+Ask these questions for every arrow.
+
+- Can I read it from the first concept through the arrow label to the second concept?
+- Does it say something the abstract supports?
+- Does the direction still make sense if I read it aloud?
+
+=== layout: four-panels
+
+# Common Problems to Fix
+
+@top-left
+
+**Sentence bubble**
+
+Split it into concepts.
+
+@top-right
+
+**Unlabeled line**
+
+Add a linking phrase.
+
+@bottom-left
+
+**No arrowhead**
+
+Add direction.
+
+@bottom-right
+
+**Extra paper details**
+
+Use only the abstract for the map.
+
+=== layout: section
+
+# Build the Map in Passes
+
+=== layout: stacked-panels
+
+# Pass 1: Collect Concepts
+
+@top
+
+Read the abstract once for the big story.
+
+@bottom
+
+- List organisms, cells, molecules, treatments, measurements, and outcomes.
+- Keep each item short.
+- Mark terms you need to define.
+
+=== layout: stacked-panels
+
+# Pass 2: Add Relationships
+
+@top
+
+Connect concepts with arrows and linking phrases.
+
+@bottom
+
+- Try phrases such as *results in*, *is required by*, *contributes to*, or *is caused by*.
+- Group related ideas, then look for connections between groups.
+- Revise until the map tells the abstract's story.
+
+=== layout: subsection
+
+# Try a Proposition
+
+=== layout: prompt
+
+# Practice
+
+@prompt
+
+Turn this statement into two concepts and one labeled arrow.
+
+@examples
+
+"Glucose stimulates insulin secretion."
+
+@speaker-notes
+
+Glucose is the source concept, stimulates is the arrow label, and insulin secretion is the target concept.
+
+=== layout: subsection
+
+# Prepare W1 and W3
+
+=== layout: one-panel
+
+# W1 and W3 Use the Same Map Rules
+
+@body
+
+{table-style=standard}
+| Assignment | Source for the map |
+| --- | --- |
+| W1 | The assigned abstract |
+| W3 | The abstract from your approved primary research paper |
+
+Use the full paper to clarify terms or context. Build the map from the abstract.
+
+=== layout: one-panel
+
+# Check Your Map Before You Submit
+
+@body
+
+| Check | What to look for |
+| --- | --- |
+| Concepts | One short concept in each bubble |
+| Linking phrases | A verb phrase on every arrow |
+| Direction | An arrowhead shows how to read each proposition |
+| Scope | The map's claims come from the abstract |
+| Completeness | At least 30 bubbles and ten defined difficult terms |
+
+@speaker-notes
+
+The historical W1 and W3 scoring sheets separately emphasized single-concept bubbles, arrow verb phrases, arrow direction, at least 30 bubbles, and ten definitions. Use the current course rubric for point values.
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A concept map turns an abstract into connected propositions.
+- Concepts belong in bubbles. Relationships belong on labeled arrows.
+- Build the map in passes, then revise it until a reader can follow the story.
+
+=== layout: theend
+
+# THE END

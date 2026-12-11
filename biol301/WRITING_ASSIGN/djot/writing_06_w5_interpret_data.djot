@@ -1,0 +1,315 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# BIOL 301
+
+## W5: Interpret the Data
+## Dr. Neil Voss
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Identify the data type and visual encoding in a figure or table.
+- Describe a result before interpreting it.
+- Distinguish descriptive comparisons from experimental tests.
+- Use controls and experimentals to make a limited evidence-based claim.
+
+=== layout: section
+
+# W5: Analyze and Interpret
+
+## Use your W4 work to read the evidence
+
+=== layout: one-panel
+
+# Start with Your W4 Materials
+
+@body
+
+For each selected figure or table, bring your:
+
+- cartoon of the experiment
+- annotated figure or table
+- decoded title
+- specific hypothesis or question
+
+W5 asks you to connect those pieces to the data and explain what the comparison tells you.
+
+=== layout: subsection
+
+# Read the Data and Their Display
+
+=== layout: four-panels
+
+# How Is the Evidence Displayed?
+
+@top-left
+
+[*Graph*]{underline=true}
+
+Points, bars, lines, or distributions encode measurements.
+
+@top-right
+
+[*Image*]{underline=true}
+
+Microscopy or photograph. Identify stains, colors, scale, and quantified features.
+
+@bottom-left
+
+[*Gel or blot*]{underline=true}
+
+Bands encode size, abundance, presence, or binding depending on the method.
+
+@bottom-right
+
+[*Table*]{underline=true}
+
+Rows and columns organize values. Identify units and which entries you will compare.
+
+=== layout: one-panel
+
+# What Kind of Data Were Recorded?
+
+@body
+
+| Data Type | What to Look For | Example |
+| --- | --- | --- |
+| Categorical | Group labels | Light or dark |
+| Counts | Whole numbers | Number of leaves |
+| Continuous measurements | Values on a scale with units | Shoot length in cm |
+
+In our dot plot, the light condition defines the group. Shoot length is the measured outcome.
+
+=== layout: two-panels
+
+# Read the Figure Before Explaining It
+
+@left
+
+![Synthetic bean-seedling dot plot](assets/seedling_plot.drawn.svg)
+
+@right
+
+- Unit: centimeters of shoot length.
+- Each dot: one independent seedling.
+- X-axis: light or dark condition.
+- Y-axis: shoot length after 7 days.
+- Red line: group mean.
+- Sample size: 6 seedlings per condition.
+
+@citation
+
+Simulated bean seedling study.
+
+=== layout: stacked-panels
+
+# Describe, Compare, Then Interpret
+
+@top
+
+[*Describe*]{underline=true}
+
+The light group has values from 3 to 5 cm. The dark group has values from 6 to 8 cm.
+
+@bottom
+
+[*Compare and interpret*]{underline=true}
+
+The dark group is taller in this sample. Because light versus dark was the planned comparison with other conditions held comparable, the data support the conclusion that light condition affected shoot length under these experimental conditions.
+
+=== layout: subsection
+
+# Measurements and Estimates
+
+=== layout: two-panels
+
+# Which Value Was Measured?
+
+@left
+
+*Lab 3 result*
+
+A 32-fold dilution gave an absorbance of 0.310 at 595 nm. The calibration curve gave a concentration estimate of 499 &mu;g/mL for that dilution.
+
+@right
+
+1. Which number came from the spectrophotometer?
+2. Which number came from calibration?
+3. Are multiple dilutions of the same unknown independent samples?
+
+@citation
+
+BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
+
+@speaker-notes
+
+Absorbance was measured at 595 nm. The concentration was estimated from the calibration curve. Multiple dilutions of one unknown sample can check the consistency of the estimate, while the original sample count is still one. Connect this to repeated readings or derived quantities in the students' figures.
+
+=== layout: one-panel
+
+# Explain Which Readings Support the Estimate
+
+@body
+
+- Find the calibration or measurement range used in the study.
+- Check how the authors selected values for analysis.
+- Separate the values they measured from the values they calculated.
+- Note unexpected readings and why they were included or excluded.
+
+@speaker-notes
+
+Ask students how they would spot a reading outside the range supported by the standards. Keep the original readings visible in their records and explain the selection rule before interpreting a concentration estimate.
+
+=== layout: section
+
+# What the Comparison Can Tell You
+
+=== layout: two-panels
+
+# Descriptive Study or Experimental Test?
+
+@left
+
+[*Descriptive study*]{underline=true}
+
+Compare observations to learn what varies together.
+
+Example: A table lists shoot lengths of seedlings collected from sunny and shaded locations. It can show an association, while location includes many differences.
+
+@right
+
+[*Experimental test*]{underline=true}
+
+Change or assign a factor and compare groups.
+
+Example: Randomly assign seedlings to light or dark while holding water, soil, and duration comparable. This design tests the effect of light condition on shoot length.
+
+=== layout: subsection
+
+# Patterns and Controls
+
+=== layout: one-panel
+
+# Descriptive Comparison: What Varies by Site?
+
+@body
+
+| Collection Site | Seedlings Measured | Mean Shoot Length |
+| --- | --- | --- |
+| Sunny edge | 6 | 4 cm |
+| Shaded edge | 6 | 7 cm |
+
+Compare the two entries in the last column. Seedlings sampled at the shaded edge averaged 3 cm longer.
+
+@citation
+
+Simulated field observations, separate from the randomized seedling experiment.
+
+@speaker-notes
+
+Ask what else might differ between these collection sites, such as soil, moisture, or seedling age. The table shows a pattern at those sites. Its design leaves the cause open.
+
+=== layout: two-over-one-panels
+
+# Find the Comparison That Tests the Question
+
+@top-left
+
+[*Control or reference*]{underline=true}
+
+Light-grown seedlings
+
+Shown by the left set of dots.
+
+@top-right
+
+[*Experimental condition*]{underline=true}
+
+Dark-grown seedlings
+
+Shown by the right set of dots.
+
+@bottom
+
+Compare light with dark to ask whether light condition affects shoot length after 7 days. The observed difference is 3 cm between the group means.
+
+=== layout: subsection
+
+# Apply the W5 Worksheet
+
+=== layout: one-panel
+
+# Use the W5 Worksheet as a Reasoning Path
+
+@body
+
+Complete the course worksheet using your W4 cartoons and annotated figures.
+
+1. Copy the official figure or table title.
+2. Write a decoded title in ordinary language.
+3. State the specific question or hypothesis.
+4. Choose the descriptive or experimental path.
+5. Name the panels or columns to compare. For a test, identify the control and treatment.
+6. State what the figure shows and what still concerns you.
+
+@citation
+
+Hoskins, Stevens, and Nehm (2007), Figure S1. [https://doi.org/10.1534/genetics.107.071183](https://doi.org/10.1534/genetics.107.071183)
+
+=== layout: two-panels
+
+# Where the Evidence Stops
+
+@left
+
+- The only outcome measured here is shoot length.
+- Each seedling was measured on day 7.
+- The mechanism is an open question.
+- The result applies to the seedlings and conditions studied.
+
+@right
+
+Interpretation stays strong when it matches the measurement, comparison, and design.
+
+For your own paper, write down unclear labels, missing information, limits of the method, alternative explanations, and questions for the authors.
+
+=== layout: prompt
+
+# Discuss: What Would You Need to Know?
+
+@prompt
+
+A blot has a darker band after treatment. What information do you need before deciding that the treatment increased protein abundance?
+
+@examples
+
+- What does the antibody recognize?
+- What is the loading control?
+- How many independent samples were measured?
+- Was band intensity quantified?
+- Which lanes are the comparison groups?
+
+=== layout: section
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Name the data type, encoding, units, and comparison before making a claim.
+- Descriptive studies show patterns. Experimental tests evaluate planned changes.
+- Connect your W4 cartoon to the controls, experimentals, and comparisons in W5.
+- State what the data support, then state the limits and remaining questions.
+- Your unresolved question can become the starting point for W6.
+
+=== layout: theend
+
+# THE END
