@@ -28,6 +28,29 @@ Staging is never required. Keep third-party images and all PNGs local as describ
 The PDF table of contents uses the titles of visible `section` and `subsection` slides.
 Subsections appear under the preceding visible section when there is one.
 
+## Rebuild BIOL 301 concept maps
+
+Run from the Djot repository root with the local Concept Map Maker checkout installed.
+
+```bash
+./deck_tools.py concept-maps
+```
+
+The command reads the [worked CSVs](../biol301/WRITING_ASSIGN/old/abstracts/concept_maps/maps),
+starts CMM's preview and render API, and stops both after the batch. CMM defaults to
+`~/nsh/TYPESCRIPT/concept-map-maker`. Use `--cmm PATH` for a different checkout. Install
+CMM's Node dependencies and Playwright Chromium there before the first build.
+
+Each CSV produces a single Letter page in `output/concept_maps/pdf/`. CMM chooses the
+orientation, layout, shape and palette. The batch checks for selectable text before it
+replaces the previous PDFs. If validation fails, fix the named CSV and run the command again.
+
+`output/concept_maps/depth_report.csv` counts bubbles at each distance from the origin.
+For example, `1 4 8 12 6` means one main concept, four bubbles one arrow away, eight two
+arrows away and so on. A bubble with two paths counts once at the shorter distance.
+Sort by **Single-bubble levels at end** to find long chains. Check whether the abstract
+supports a connection closer to the main concept before moving a branch.
+
 ## Use SVG figures
 
 Author and regenerate scientific illustrations in SVG Creative Tools.

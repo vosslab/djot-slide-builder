@@ -2,6 +2,12 @@
 
 ### Additions and New Features
 
+- Regenerate 24 BIOL 301 Letter PDFs with Concept Map Maker's refinement pass.
+  Save the print measurements and a one-time before-and-after comparison in
+  `output/concept_maps/layout_report.csv` and `output/concept_maps/refinement_report.csv`.
+- Add `./deck_tools.py concept-maps` to check the worked CSVs, run local Concept Map Maker
+  and regenerate the BIOL 301 Letter PDFs and a report of bubble counts by depth.
+
 - Add 24 worked BIOL 301 abstract maps as importable Concept Map Maker CSVs. Each completed
   map has at least 30 concept bubbles and a separate glossary of ten difficult, abstract-specific
   terms. The index links to the source abstracts and records four entries without maps.
@@ -9,6 +15,9 @@
   SVGs and one-page vector PDFs and check the SVG arrows and PDF text bounds.
 - Reflow the 24 BIOL 301 maps for US Letter PDFs with 0.6-inch margins. Choose portrait or
   landscape per map and assign a repeatable combination of built-in CMM shape and palette.
+- Regenerate the 24 W1 PDFs with Concept Map Maker's comparison of layered, center-out and
+  spring layouts. Check bubble spacing, connecting phrases and both ends of the arrows at
+  print scale. Keep the original connections in the CSVs.
 - Add two past W1 abstract excerpts to the BIOL 301 concept-map lesson. Work through tomato
   genetics as a class, then have pairs map what two blood markers predict. Show each answer
   on its own diagram slide.
@@ -50,6 +59,10 @@
   PNG for Djot image references to these assets.
 
 ### Fixes and Maintenance
+
+- Revise the worked W1 maps against their abstracts. Remove repeated arrows, reciprocal
+  pairs and three-arrow loops. Shorten deep branches and update the bubble counts.
+  Test repeated endpoints, shared descendants and cycle reporting.
 
 - Organize the W1 peanut allergy map around the treatment, with separate branches for allergic
   responses and signs of immune tolerance. Organize the cancer-therapeutics map by its major

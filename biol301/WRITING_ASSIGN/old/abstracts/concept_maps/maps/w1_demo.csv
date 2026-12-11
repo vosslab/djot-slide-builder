@@ -2,9 +2,10 @@ this concept,verb phrase,points to this concept
 LNP-mRNA delivery,holds promise for,inherited retinal degenerations
 inherited retinal degenerations,are a target for,mRNA therapies
 inherited retinal degenerations,can lead to,inherited blindness
-current LNP-mRNA delivery,reaches,retinal pigment epithelium
-current LNP-mRNA delivery,reaches,Müller glia
-LNP-mRNA delivery,must overcome,ocular barriers
+current limitations,restrict delivery to,retinal pigment epithelium
+current limitations,restrict delivery to,Müller glia
+LNP-mRNA delivery,faces,ocular barriers
+LNP-mRNA delivery,has,current limitations
 ocular barriers,limit access to,neuronal cells
 neuronal cells,include,photoreceptors
 photoreceptors,are critical for,visual phototransduction
@@ -19,7 +20,7 @@ peptide candidates,include,dye-conjugated peptides
 top-performing ligands,decorate,LNPs
 peptide-conjugated LNPs,contain,mRNA
 LNP-mRNA delivery,includes,peptide-conjugated LNPs
-top-performing ligands,produce,peptide-conjugated LNPs
+peptide-conjugated LNPs,carry,top-performing ligands
 peptide-conjugated LNPs,deliver mRNA to,photoreceptors
 peptide-conjugated LNPs,deliver mRNA to,retinal pigment epithelium
 peptide-conjugated LNPs,deliver mRNA to,Müller glia
@@ -27,6 +28,7 @@ peptide-conjugated LNPs,are tested in,mice
 distribution in mice,translates to,nonhuman primate eye
 mice,show,distribution in mice
 nonhuman primate eye,shows,robust protein expression
+LNP-mRNA delivery,was observed in,nonhuman primate eye
 robust protein expression,occurs in,neural retina
 neural retina,includes,photoreceptors
 neural retina,includes,Müller glia

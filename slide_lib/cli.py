@@ -19,6 +19,7 @@ import slide_lib.terminal_output
 import slide_lib.importers.odp_to_djot
 import slide_lib.importers.odp_visibility
 import slide_lib.image_area_audit
+import slide_lib.concept_maps
 
 
 ImportOperation = collections.abc.Callable[[pathlib.Path, pathlib.Path | None], None]
@@ -44,6 +45,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 	"""Parse one presentation application command."""
 	parser = argparse.ArgumentParser(description=__doc__)
 	subparsers = parser.add_subparsers(dest="command", required=True)
+
+	maps_parser = subparsers.add_parser("concept-maps",
+		help="render BIOL 301 abstract CSVs with Concept Map Maker")
+	maps_parser.add_argument("-f", "--format", dest="output_format",
+		choices=("pdf", "svg", "both"), default="pdf")
+	maps_parser.add_argument("--cmm", type=pathlib.Path,
+		default=pathlib.Path.home() / "nsh/TYPESCRIPT/concept-map-maker",
+		help="local Concept Map Maker checkout (default: %(default)s)")
 
 	build_parser = subparsers.add_parser("build", help="build one deck or a deck folder")
 	build_parser.add_argument("input_path", help="source deck or folder tree")
@@ -90,6 +99,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def main(argv: list[str] | None = None) -> int:
 	"""Dispatch one parsed command to its reusable application operation."""
 	args = parse_args(argv)
+	if args.command == "concept-maps":
+		try:
+			return slide_lib.concept_maps.build_maps(args.cmm.expanduser().resolve(), args.output_format)
+		except (OSError, ValueError, RuntimeError) as error:
+			print(f"Concept map build failed: {error}", file=sys.stderr)
+			return 1
 	if args.command == "stats":
 		try:
 			report = slide_lib.deck_stats.deck_statistics(args.input_file)

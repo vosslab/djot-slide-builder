@@ -1,19 +1,20 @@
 this concept,verb phrase,points to this concept
 influenza vaccination,was tested in,phase I trial
 influenza vaccination,includes,conventional vaccines
-phase I trial,"was observer blind, randomized, and placebo controlled",study design
-phase I trial,tested,safety
-phase I trial,tested,immunogenicity
+influenza vaccination,targets,influenza viruses
+phase I trial,used a,randomized design
+randomized design,included,observer blinding
+randomized design,included,placebo controls
+phase I trial,found evidence of,safety
+phase I trial,assessed,immunogenicity
 phase I trial,enrolled,healthy adults
 healthy adults,were,ages 18-39
-healthy adults,were,US adults
-phase I trial,enrolled,five groups
-phase I trial,administered,vaccination
-five groups,received,vaccination
-five groups,included,placebo groups
-vaccination,was,3 months apart
-vaccination,was found,safe
-vaccination,induced,immune response
+healthy adults,lived in the,United States
+healthy adults,participated in,five groups
+phase I trial,tested,chimeric hemagglutinin vaccines
+five groups,received,vaccinations or placebo
+vaccinations or placebo,were given,3 months apart
+chimeric hemagglutinin vaccines,induced an,immune response
 immune response,was,broad
 immune response,was,strong
 immune response,was,durable
@@ -21,10 +22,10 @@ immune response,was,functional
 immune response,targeted,hemagglutinin stalk
 hemagglutinin stalk,was,conserved
 hemagglutinin stalk,was,immunosubdominant
-vaccination,aimed to elicit,cross reactive antibodies
-cross reactive antibodies,targeted,hemagglutinin stalk
-conventional vaccines,induce,strain specific antibodies
-strain specific antibodies,target,globular head domain
+chimeric hemagglutinin vaccines,aimed to elicit,cross-reactive antibodies
+cross-reactive antibodies,targeted the,hemagglutinin stalk
+conventional vaccines,induce,strain-specific antibodies
+strain-specific antibodies,target the,globular head domain
 globular head domain,is,variable
 conventional vaccines,require,frequent reformulation
 frequent reformulation,handicaps,pandemic preparedness
@@ -33,6 +34,6 @@ influenza viruses,include,seasonal viruses
 influenza viruses,include,pandemic viruses
 pandemic viruses,emerge through,antigenic shift
 antigenic shift,is,unpredictable
-trial results,suggest potential for,universal vaccines
-universal vaccines,could protect broadly against,influenza viruses
+trial results,support further study of,universal vaccines
+universal vaccines,could offer,broad protection
 phase I trial,produced,trial results

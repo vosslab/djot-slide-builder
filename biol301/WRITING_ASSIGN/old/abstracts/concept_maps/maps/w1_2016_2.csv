@@ -8,7 +8,8 @@ FLORA database,compares,phylogenetic domains
 phylogenetic domains,include,Eukarya
 phylogenetic domains,include,Bacteria
 phylogenetic domains,include,Archaea
-FLORA database,identifies,CNEs
+rRNA function study,identified,CNEs
+FLORA database,helped identify,CNEs
 CNEs,are,conserved sequences
 CNEs,correspond with,functional importance
 CNEs,include,universal CNEs
@@ -26,7 +27,7 @@ domain-specific CNEs,have,eukaryotic locations
 eukaryotic locations,occur in,ribosome structure
 eukaryotic locations,suggest roles in,polypeptide transit
 eukaryotic locations,suggest roles in,tRNA exit
-polypeptide transit,passes through,ribosome tunnel
+polypeptide transit,occurs through the,ribosome tunnel
 tRNA exit,occurs from,ribosome
 rRNA sequence analysis,has clarified,phylogenetic relationships
 rRNA sequence analysis,can address,ribosome function

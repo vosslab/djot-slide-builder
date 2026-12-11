@@ -1,44 +1,33 @@
 this concept,verb phrase,points to this concept
-Ang2 inhibition,can slow,tumor growth
-Ang2 inhibition,was delivered by,L1-7(N)
-Ang2 inhibition,was studied in,Colo205 carcinomas
-Ang2 inhibition,can be combined with,anti-VEGF antibody
-Ang2 inhibition,is part of,combined inhibition
-Ang2 inhibition,is complemented by,concurrent VEGF inhibition
-Ang2 inhibition,results in,limited angiogenesis
-Ang2 inhibition,produced,reduced tumor growth
-Ang2,is expressed in,growing vessels
+Ang2 inhibition,targets,Ang2
+Ang2,stands for,angiopoietin-2
+Ang2,is expressed in,growing blood vessels
 Ang2,promotes,angiogenesis
-VEGF,drives,angiogenesis
-L1-7(N),selectively inhibits,Ang2
-L1-7(N),produces,Ang2 inhibition
-L1-7(N),was tested in,Colo205 carcinomas
-Colo205 carcinomas,were modeled in,nude mice
-Ang2 inhibition,reduced,vascular sprouts
-vascular sprouts,fell by,46 percent
-Ang2 inhibition,reduced,tumor growth
-tumor growth,fell by,62 percent
-Ang2 inhibition,was measured over,treatment period
-treatment period,lasted,26 days
+Ang2 inhibition,was paired with,VEGF inhibition
+VEGF inhibition,used an,anti-VEGF antibody
 anti-VEGF antibody,blocks,VEGF
-combined inhibition,combines,Ang2 inhibition
-combined inhibition,combines,anti-VEGF antibody
-combined inhibition,reduced,vascular sprouts
-combined inhibition,produced,combined sprouts
-combined sprouts,describes,vascular sprouts
-combined sprouts,fell by,82 percent
-combined inhibition,reduced,tumor vascularity
-tumor vascularity,fell by,67 percent
-combined inhibition,slowed,tumor growth
-combined inhibition,produced,combined growth
-combined growth,describes,tumor growth
-combined growth,fell by,91 percent
-combined inhibition,was compared with,controls
-reduced tumor growth,was accompanied by,less proliferation
-reduced tumor growth,was accompanied by,more apoptosis
-sprouting angiogenesis,expands,tumor vasculature
+VEGF,drives,angiogenesis
+VEGF,stands for,vascular endothelial growth factor
+Ang2 inhibition,was part of,combined treatment
+combined treatment,included,VEGF inhibition
+combined treatment,was compared with,controls
+combined treatment,reduced,vascular sprout count
+vascular sprout count,dropped by,82 percent
+combined treatment,reduced,tumor vascularity
+tumor vascularity,dropped by,67 percent
+combined treatment,slowed,tumor growth
+tumor growth,slowed by,91 percent
+Ang2 inhibition,was tested as,monotherapy
+monotherapy,lasted,26 days
+monotherapy,reduced vascular sprouts by,46 percent
+monotherapy,slowed tumor growth by,62 percent
+Ang2 inhibition,was studied in,Colo205 carcinomas
+Colo205 carcinomas,are a model of,human colon cancer
+Colo205 carcinomas,grew in,nude mice
+Ang2 inhibition,used,L1-7(N)
+L1-7(N),is a,peptide-Fc fusion protein
 Ang2 inhibition,limits,sprouting angiogenesis
-limited angiogenesis,limits,tumor vasculature
-concurrent VEGF inhibition,complements,Ang2 inhibition
-less proliferation,occurs in,tumor cells
-more apoptosis,occurs in,tumor cells
+sprouting angiogenesis,expands,tumor vasculature
+Ang2 inhibition,affected,tumor cells
+tumor cells,showed,less proliferation
+tumor cells,showed,more apoptosis
