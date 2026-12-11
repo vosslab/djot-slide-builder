@@ -1,44 +1,32 @@
 this concept,verb phrase,points to this concept
-Gao study,constructed,tomato pan-genome
-tomato pan-genome,was constructed from,genome sequences
-genome sequences,came from,accessions
-accessions,numbered,725
-accessions,were phylogenetically and geographically,representative
-tomato pan-genome,revealed,"4,873 genes"
-"4,873 genes",were absent from,reference genome
-Gao study,used,presence absence variation
-presence absence variation,revealed,gene loss
-presence absence variation,revealed,negative selection
-gene loss,occurred during,tomato domestication
-presence absence variation,revealed,lost genes
-negative selection,occurred during,tomato improvement
-presence absence variation,revealed,negatively selected genes
+Gao study,constructed,a tomato pan-genome
+a tomato pan-genome,combined,genome sequences
+genome sequences,came from,725 accessions
+725 accessions,represented,diverse lineages
+725 accessions,represented,different regions
+a tomato pan-genome,revealed,"4,873 genes"
+"4,873 genes",were absent from,the reference genome
+a tomato pan-genome,can support,biological discovery
+a tomato pan-genome,can support,breeding
+Gao study,analyzed,presence/absence variation
+presence/absence variation,revealed,gene loss
+presence/absence variation,also revealed,negative selection
+gene loss,occurred during,tomato improvement
+gene loss,affected genes for,disease resistance
 negative selection,affected,genes
-negative selection,affected,promoters
-lost genes,were enriched for,important traits
-negatively selected genes,were enriched for,important traits
-important traits,included,disease resistance
-Gao study,identified,rare allele
-rare allele,occurred in,TomLoxC promoter
-rare allele,was selected against during,tomato domestication
-Gao study,used,quantitative trait locus mapping
-Gao study,used,transgenic plant analysis
-quantitative trait locus mapping,identified a role for,TomLoxC
-transgenic plant analysis,identified a role for,TomLoxC
+negative selection,also affected,promoters
+Gao study,examined,TomLoxC
+TomLoxC,was studied with,quantitative trait locus mapping
+TomLoxC,was also studied in,transgenic plants
 TomLoxC,plays a role in,apocarotenoid production
 apocarotenoid production,contributes to,tomato flavor
-tomato flavor,is,desirable flavor
-orange stage fruit,included,heterozygotes
-Gao study,examined,orange stage fruit
-heterozygotes,harbored,rare allele
-heterozygotes,harbored,common allele
-heterozygotes,had higher,TomLoxC expression
-TomLoxC expression,exceeded expression in,homozygotes
-homozygotes,carried,either allele
-heterozygotes,are resurgent in,modern tomatoes
-modern tomatoes,have,narrow diversity
-Gao study,examined,modern tomatoes
-narrow diversity,limits,improvement potential
-tomato pan-genome,adds depth and completeness to,reference genome
-tomato pan-genome,is useful for,biological discovery
-tomato pan-genome,is useful for,breeding
+TomLoxC,has,the TomLoxC promoter
+the TomLoxC promoter,harbored,a rare allele
+a rare allele,was selected against during,tomato domestication
+Gao study,examined,heterozygous tomatoes
+heterozygous tomatoes,carried,both TomLoxC alleles
+heterozygous tomatoes,showed higher,TomLoxC expression
+TomLoxC expression,was measured in,orange-stage fruit
+heterozygous tomatoes,are making a comeback in,modern tomatoes
+modern tomatoes,have,narrow genetic diversity
+narrow genetic diversity,limits,improvement potential

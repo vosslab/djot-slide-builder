@@ -1,35 +1,31 @@
 this concept,verb phrase,points to this concept
-peanut allergy study,tested,mRNA/LNP treatment
-peanut allergy study,used,C3H/HeJ mice
 mRNA/LNP treatment,aimed to induce,long-term immune tolerance
-long-term immune tolerance,is sought for,peanut allergen anaphylaxis
-oral desensitization,can alleviate,peanut allergen anaphylaxis
-mRNA/LNP treatment,is evaluated in,C3H/HeJ mice
-C3H/HeJ mice,are sensitized to,peanut allergen
-C3H/HeJ mice,are challenged with,crude peanut extract
-mRNA/LNP treatment,was tested as,prophylactic administration
-mRNA/LNP treatment,was also tested as,postsensitization administration
-mRNA/LNP treatment,shows,liver biodistribution
-mRNA/LNP treatment,is assessed by,in vivo imaging
-mRNA/LNP treatment,is assessed by,ELISpot assays
-mRNA/LNP treatment,is compared with,nondecorated particles
-mRNA/LNP treatment,is compared with,PolyA/LNP-Man
-in vivo imaging,confirms,liver biodistribution
-liver biodistribution,involves,LSECs
+long-term immune tolerance,was sought for,peanut anaphylaxis
+peanut anaphylaxis,can be alleviated by,oral desensitization
+mRNA/LNP treatment,was designed for,liver delivery
+liver delivery,was confirmed by,in vivo imaging
+liver delivery,targeted,LSECs
 LSECs,function as,tolerogenic antigen-presenting cells
 tolerogenic antigen-presenting cells,induce,FoxP3+ Tregs
-ELISpot assays,show an increase in,IL-10-producing Tregs
-IL-10-producing Tregs,are measured in,spleen
-C3H/HeJ mice,after treatment showed fewer,physical anaphylaxis manifestations
-C3H/HeJ mice,after treatment showed lower,Th2 cytokine production
-C3H/HeJ mice,after treatment showed lower,IgE synthesis
-C3H/HeJ mice,after treatment showed less,mast cell release
-C3H/HeJ mice,after treatment showed higher,IL-10 production
-C3H/HeJ mice,after treatment showed higher,TGF-beta production
-IL-10 production,is measured in,peritoneum
-TGF-beta production,is measured in,peritoneum
-postsensitization administration,shows,similar efficacy
-nondecorated particles,had smaller but significant,protective effects
-PolyA/LNP-Man,has,no protective effects
-mRNA/LNP treatment,shows,tolerogenic effects
-tolerogenic effects,suggest an application for,food allergen anaphylaxis
+mRNA/LNP treatment,reduced,allergic responses
+allergic responses,included,anaphylaxis signs
+allergic responses,included,Th2 cytokine production
+allergic responses,included,IgE synthesis
+allergic responses,included,mast cell release
+mRNA/LNP treatment,increased,tolerance indicators
+tolerance indicators,included increases in,peritoneal cytokines
+peritoneal cytokines,included,IL-10
+peritoneal cytokines,included,TGF-beta
+tolerance indicators,included more,IL-10-producing Tregs
+IL-10-producing Tregs,were detected in,the spleen
+IL-10-producing Tregs,were counted using,ELISpot assays
+mRNA/LNP treatment,was tested in,C3H/HeJ mice
+C3H/HeJ mice,were challenged with,crude peanut extract
+mRNA/LNP treatment,showed protection at,different treatment times
+different treatment times,included,prophylactic administration
+different treatment times,also included,postsensitization administration
+mRNA/LNP treatment,was compared against,control particles
+control particles,included,nondecorated particles
+nondecorated particles,showed,weaker protection
+control particles,also included,PolyA/LNP-Man
+PolyA/LNP-Man,showed,no protection

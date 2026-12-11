@@ -5,6 +5,10 @@
 - Add 24 worked BIOL 301 abstract maps as importable Concept Map Maker CSVs. Each completed
   map has at least 30 concept bubbles and a separate glossary of ten difficult, abstract-specific
   terms. The index links to the source abstracts and records four entries without maps.
+- Render the 24 worked BIOL 301 abstract maps through the local Concept Map Maker API. Save
+  SVGs and one-page vector PDFs and check the SVG arrows and PDF text bounds.
+- Reflow the 24 BIOL 301 maps for US Letter PDFs with 0.6-inch margins. Choose portrait or
+  landscape per map and assign a repeatable combination of built-in CMM shape and palette.
 - Add two past W1 abstract excerpts to the BIOL 301 concept-map lesson. Work through tomato
   genetics as a class, then have pairs map what two blood markers predict. Show each answer
   on its own diagram slide.
@@ -47,6 +51,16 @@
 
 ### Fixes and Maintenance
 
+- Organize the W1 peanut allergy map around the treatment, with separate branches for allergic
+  responses and signs of immune tolerance. Organize the cancer-therapeutics map by its major
+  applications. The maps have 31 and 32 concepts, respectively, with separate glossaries.
+- Clarify the tomato pan-genome example by grouping how the genome was assembled, what the genetic
+  comparisons showed, and how TomLoxC relates to flavor. Keep the 32-concept map and glossary.
+- Remove repeated links around crRNA in the 2013 worked map while keeping all 31 concepts.
+- Group the concentration markers in the 2023 Alzheimer's example. Keep separate predictor
+  arrows for amyloid beta misfolding and GFAP, as in the W1/W3 classroom example.
+- Render the W1 Letter PDFs with Concept Map Maker's adaptive layout. Check the printed labels
+  and bubble separation, including the center-out peanut allergy map.
 - Define the vocabulary threshold in the BIOL 301 W1/W3 lesson and worked-map guide. Use
   acellular pertussis and transfect in the 2019 and demo glossaries.
 - Replace long descriptions in the W1 worked-map glossaries with focused source terms such as

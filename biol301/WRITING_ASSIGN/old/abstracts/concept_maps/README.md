@@ -1,7 +1,7 @@
 # W1 abstract concept maps
 
-Worked maps for BIOL 301. Start at the top bubble and read each arrow out loud as a
-sentence. Then point to the part of the abstract that backs it up.
+Worked maps for BIOL 301. Find the main concept, pick a branch, and read each arrow out loud
+as a sentence. Then point to the part of the abstract that backs it up.
 
 Start with a blank map in Concept Map Maker, then choose **Import triples CSV**.
 The app draws the bubbles and arrows. Each abstract has its own ten definitions.
@@ -31,14 +31,14 @@ explain how the study's concepts fit together.
 | 2017 | [Proposed limits on human lifespan](../W1_ABSTRACTS_2017.md#abstract-2) | 30 | [CSV](maps/w1_2017_2.csv) | [Ten definitions](GLOSSARIES.md#2017-2-proposed-limits-on-human-lifespan) |
 | 2019 | [Diprovocim cancer-immunotherapy study](../W1_ABSTRACTS_2019.md#abstract-1) | 33 | [CSV](maps/w1_2019_1.csv) | [Ten definitions](GLOSSARIES.md#2019-1-diprovocim-cancer-immunotherapy-study) |
 | 2019 | [Prenatal Tdap and ASD cohort study](../W1_ABSTRACTS_2019.md#abstract-2) | 33 | [CSV](maps/w1_2019_2.csv) | [Ten definitions](GLOSSARIES.md#2019-2-prenatal-tdap-and-asd-cohort-study) |
-| 2020 | [Tomato pan-genome and flavor](../W1_ABSTRACTS_2020.md#abstract-1) | 38 | [CSV](maps/w1_2020_1.csv) | [Ten definitions](GLOSSARIES.md#2020-1-tomato-pan-genome-and-flavor) |
+| 2020 | [Tomato pan-genome and flavor](../W1_ABSTRACTS_2020.md#abstract-1) | 32 | [CSV](maps/w1_2020_1.csv) | [Ten definitions](GLOSSARIES.md#2020-1-tomato-pan-genome-and-flavor) |
 | 2020 | [Inherited pain insensitivity](../W1_ABSTRACTS_2020.md#abstract-2) | 38 | [CSV](maps/w1_2020_2.csv) | [Ten definitions](GLOSSARIES.md#2020-2-inherited-pain-insensitivity) |
 | 2021 | [Broad influenza immune response](../W1_ABSTRACTS_2021.md#abstract-1) | 36 | [CSV](maps/w1_2021_1.csv) | [Ten definitions](GLOSSARIES.md#2021-1-broad-influenza-immune-response) |
 | 2021 | [Gene editing and tumor outcomes](../W1_ABSTRACTS_2021.md#abstract-2) | 30 | [CSV](maps/w1_2021_2.csv) | [Ten definitions](GLOSSARIES.md#2021-2-gene-editing-and-tumor-outcomes) |
-| 2022 | [mRNA-based cancer therapeutics](../W1_ABSTRACTS_2022.md#abstract-1) | 35 | [CSV](maps/w1_2022_1.csv) | [Ten definitions](GLOSSARIES.md#2022-1-mrna-based-cancer-therapeutics) |
+| 2022 | [mRNA-based cancer therapeutics](../W1_ABSTRACTS_2022.md#abstract-1) | 32 | [CSV](maps/w1_2022_1.csv) | [Ten definitions](GLOSSARIES.md#2022-1-mrna-based-cancer-therapeutics) |
 | 2022 | [Cultured bovine muscle tissue](../W1_ABSTRACTS_2022.md#abstract-2) | 30 | [CSV](maps/w1_2022_2.csv) | [Ten definitions](GLOSSARIES.md#2022-2-cultured-bovine-muscle-tissue) |
-| 2023 | [Blood markers and clinical Alzheimer's disease risk](../W1_ABSTRACTS_2023.md#abstract-2) | 33 | [CSV](maps/w1_2023_2.csv) | [Ten definitions](GLOSSARIES.md#2023-2-blood-markers-and-clinical-alzheimers-disease-risk) |
-| 2024 | [mRNA nanoparticles in a peanut-allergy model](../W1_ABSTRACTS_2024.md#abstract-1) | 32 | [CSV](maps/w1_2024_1.csv) | [Ten definitions](GLOSSARIES.md#2024-1-mrna-nanoparticles-in-a-peanut-allergy-model) |
+| 2023 | [Blood markers and clinical Alzheimer's disease risk](../W1_ABSTRACTS_2023.md#abstract-2) | 30 | [CSV](maps/w1_2023_2.csv) | [Ten definitions](GLOSSARIES.md#2023-2-blood-markers-and-clinical-alzheimers-disease-risk) |
+| 2024 | [mRNA nanoparticles in a peanut-allergy model](../W1_ABSTRACTS_2024.md#abstract-1) | 31 | [CSV](maps/w1_2024_1.csv) | [Ten definitions](GLOSSARIES.md#2024-1-mrna-nanoparticles-in-a-peanut-allergy-model) |
 | 2024 | [Stomach-derived insulin-secreting organoids](../W1_ABSTRACTS_2024.md#abstract-2) | 31 | [CSV](maps/w1_2024_2.csv) | [Ten definitions](GLOSSARIES.md#2024-2-stomach-derived-insulin-secreting-organoids) |
 | Demo | [LNP-mRNA delivery for inherited retinal disease](../W1_ABSTRACT_DEMO.md#lipid-nanoparticle-delivery-systems-to-enable-mrna-based-therapeutics) | 30 | [CSV](maps/w1_demo.csv) | [Ten definitions](GLOSSARIES.md#demo-lnp-mrna-delivery-for-inherited-retinal-disease) |
 
