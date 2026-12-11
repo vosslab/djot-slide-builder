@@ -2,22 +2,23 @@
 
 Build the series from the repository root with `./build_slides.sh biol301/WRITING_ASSIGN/djot`.
 The editable presentations are in `output/odp/` and the classroom PDFs are in `output/pdf/`.
-The W1-W6 assignment source is `../old/writing_assignment-2024.odt`.
+The Spring 2024 assignment handout is `../old/writing_assignment-2024.odt`.
 Add the current term's dates, points, and assignment links before class.
 The filenames use two-digit labels so W09 sorts before W10. W00 marks the two introductions.
-Local builds read original visuals from ignored JPEG and PNG files under `assets/`.
-The assignment handout, 2024 presentation files, and lab handouts are in `../old/`.
-The dated W1 packets are in `../old/abstracts/`. The teaching examples and scoring files are in
-`../old/sources/`. [VERSION_REVIEW.md](../old/VERSION_REVIEW.md) lists these files and the course
-archive locations for the earlier decks cited below.
+The build reads Djot slides and chapters and the local image assets they reference.
+The assignment handout, 2024 presentations, and lab handouts under `../old/` serve
+as classroom and editorial references.
+The dated W1 packets are in `../old/abstracts/`. [VERSION_REVIEW.md](../old/VERSION_REVIEW.md)
+lists the retained files and the course archive locations for the scoring workbooks, student
+examples, and earlier decks cited below.
 Use section and subsection dividers at topic or activity changes. About six slides is a
 reference for the median gap, and more frequent dividers are welcome.
 
-The current source series contains 314 authored slides, 294 visible slides, and 20 hidden
+The current source series contains 324 authored slides, 305 visible slides, and 19 hidden
 slides. W07 has 58 visible slides and five hidden slides. Rebuild the ten ODPs and PDFs after
 editing, then check the exported totals before class.
 
-| Deck | Source material and editorial choices |
+| Deck | Editorial references and teaching choices |
 | --- | --- |
 | [writing_w00_intro_create_method.djot](writing_w00_intro_create_method.djot) | `CREATE_METHOD.pptx`, `awrite02b-writing_assign.odp`, `discuss01b-create_method.odp`, and `lect01b-create_method.odp` inform the first reading and the W1-W6 sequence. The five moves follow [Hoskins, Stevens, and Nehm (2007)](https://doi.org/10.1534/genetics.107.071183). |
 | [writing_w00_intro_parts_of_a_research_paper.djot](writing_w00_intro_parts_of_a_research_paper.djot) | `awrite03b-research_papers.odp` supplies the Jorge Cham panels and byline example. `discuss02-research_paper.odp` and `lect03c-research_papers.odp` inform figure reading. The evidence-tracing task uses [Huang et al. (2023), Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2). |
@@ -32,12 +33,19 @@ editing, then check the exported totals before class.
 
 ## Teaching sequence
 
+The Spring 2024 handout governs the W1-W6 requirements described here. The 2024 W1, W2, and W4
+presentations supply the original exercises and figures. W07 uses the Spring 2024 lab guides and
+rubrics alongside the 2019 Lab 3 sample. W09 and W10 are supplemental lessons with the sources
+listed in their slides.
+
 W00 asks students to name the parts of a research paper from memory before showing the table
 of main sections and the questions each section answers.
 
 W2 opens with the research-paper recall question and answer, then moves from the search hit
 to the full paper, its byline, and the approval decision. Students return to that paper's
 abstract in W3. The W1/W3 map exercises keep each incomplete map ahead of its repair.
+The abstract exercises follow the same pattern. After the first pass through the current Huang
+excerpt, the class works a tomato example together and tries a blood-marker example in pairs.
 
 The worked sequences take their pacing from Genetics LECT14. In W2 the table for one paper
 starts with the publication year and fills in the evidence before students screen their own
@@ -95,9 +103,11 @@ the direction, verb phrase, or concept. The three original diagnosis questions f
 23-25 each have a separate answer page with a close-up. The pollen and homeostasis examples
 show the full maps so students can see the branches around the links they read.
 
-The original deck repeats its full requirements on slides 20 and 28. The Djot deck shares
+The 2024 deck repeats its full requirements on slides 20 and 28. The Djot deck shares
 [concept_map_requirements.djot](originals/concept_map_requirements.djot) between the slides
-before and after the map examples. The submission checklist applies those requirements again.
+before and after the map examples. The submission checklist applies the same rules on the
+length of the concepts, directed arrows, and verb-phrase labels. W1 uses one of the two
+abstracts in the 2024 packet. W3 uses the abstract of the paper approved for W2.
 
 | Original slide | Current task |
 | --- | --- |
@@ -109,6 +119,22 @@ before and after the map examples. The submission checklist applies those requir
 | 25 | Connect plants to photosynthesis with both a verb phrase and direction. |
 | 26 | Follow two arrows from pollen to hybrid plants. |
 | 27 | Move ADH from a linking phrase into its own concept bubble. |
+
+### Practice with older W1 abstracts
+
+- [Gao et al. (2019)](https://doi.org/10.1038/s41588-019-0410-2), Abstract 1 on p. 1 of the 2020
+  packet. Trace the finding through two labeled arrows and resolve what "which" refers to.
+  The authors' method names stay visible in the question.
+  [W1_ABSTRACTS_2020.md](../old/abstracts/markdown/W1_ABSTRACTS_2020.md#abstract-1)
+- [Beyer et al. (2022)](https://doi.org/10.1002/alz.12745), Abstract 2 on pp. 1-2 of the 2023
+  packet. Give pairs a measurement excerpt and the prediction result, then ask them to draw
+  and defend one link. Use "help predict" on the answer diagram. Students try the same check
+  on their own abstract.
+  [W1_ABSTRACTS_2023.md](../old/abstracts/markdown/W1_ABSTRACTS_2023.md#abstract-2)
+
+The PDF keeps each question on the page before its answer. Students should be able to point
+to the clause behind an arrow and read the link aloud. The two answer drawings go with the
+excerpts and re-express the relationships in map form.
 
 ## Byline and paper screening
 
@@ -131,7 +157,8 @@ so the slides omit a second citation footer. [DoG Picker and TiltPicker](https:/
 
 W2 compares a primary study from the 2024 abstract packet with a review on the same topic.
 Students use the full texts to distinguish the authors' own data from a synthesis of published
-studies. [Huang et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/) and
+studies. A systematic review may have its own Methods section for selecting studies. Students
+check the kind of work the authors did. [Huang et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/) and
 [Beydag-Tas&ouml;z et al. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9857923/)
 
 Slides 36-37 of `awrite05b-W2-find_a_research_paper.odp` specify five pages of text and
@@ -141,9 +168,10 @@ each rejected review. Check the current term's handout for the applicable policy
 
 ## From W4 drawings to W6 proposals
 
-- W4's full-slide classroom examples come from `awrite11c-W4-drawings.odp`. Slide 7 shows Jazlyn
-  Quijije's 2018 cartoon for reading timing and sequence. Slide 10 shows Abdullah Albaldawi's
-  2021 cartoon for matching experimental groups to the plotted data.
+- W4 keeps the nine examples from slides 4-12 of the 2024 `awrite11c-W4-drawings.odp` at full
+  size. The lead examples ask students to trace timing in Jazlyn Quijije's 2018 cartoon and
+  connect groups to plotted data in Abdullah Albaldawi's 2021 cartoon. The remaining drawings
+  give students practice checking labels, comparisons, and measurements.
 - In W5, `w5-writing_assign_5_template-hoskins_figure_s1.pdf` (Hoskins et al., Figure S1)
   supplies four displayed PNG crops under `assets/source_w5/`. The first PDF page supplies
   the crops for items 1-3, 4a, and the control prompts at the start of 4b. The second supplies
@@ -172,11 +200,9 @@ each rejected review. Check the current term's handout for the applicable policy
 - W2 keeps the legacy PubMed Central screenshots, h-index table, Midway temperature chart, and
   lab checklist from the original slides 32, 23, 28, and 29, respectively. These are hidden
   `@replaceme` pages. The lesson uses the live database and compares two full articles.
-- W4's two hidden `@replaceme` cartoon galleries retain Hoskins et al., Figure 1, and student
-  examples from `awrite11c-W4-drawings.odp`, slides 4-12, and `lect11b-writing_assign_4.odp`,
-  slide 6. The hidden scanning gallery preserves the handwritten page, app, and rebate form
-  from slides 15-17 of `awrite11c-W4-drawings.odp`. The visible slides focus on two drawings
-  and an image legibility check.
+- W4 keeps the earlier cartoon from `lect11b-writing_assign_4.odp`, slide 6, on a hidden
+  `@replaceme` slide. The hidden scanning gallery preserves the handwritten page, app, and
+  rebate form from slides 15-17 of `awrite11c-W4-drawings.odp`.
 - W9 keeps the 2008 Pearson process diagram on a hidden `@replaceme` slide. Its arrow
   placement can be misleading about where contraception acts. Live examples use quantitative
   displays.
@@ -187,6 +213,10 @@ W07 uses active BIOL 301 Lab 3 Protein Concentration Assay materials. The standa
 dilution table, sample calculation, and student-report figures let students practice moving
 between what the assay measured, the legend, the result, and the prose. Lab 3 is a classroom
 example. Students write their own report from their own records.
+
+The full-report rubric governs the GAPDH report exercise. The Results-only instructor and
+peer-review rubrics govern their own assignments. The peer exercise checks layout, writing,
+figures or tables, Results text, and the final result using the supplied review sheet.
 
 The Introduction prompt "Keep it SHORT" and the borrowed-equipment example come from
 `lab_report_guide.pdf`, p. 2. Its xkcd breakup graph (p. 4, Fig. 2) appears directly

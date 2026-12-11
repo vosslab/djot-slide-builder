@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Add two past W1 abstract excerpts to the BIOL 301 concept-map lesson. Work through tomato
+  genetics as a class, then have pairs map what two blood markers predict. Show each answer
+  on its own diagram slide.
 - Revise BIOL 301 W07 around drafting a lab report from records. Students trace a Lab 3
   absorbance reading through the standard curve and dilution correction into a Results paragraph.
   Use a published abstract diagram to practice summarizing the result. Restore the lab guide's
@@ -83,6 +86,11 @@
 - Use Genetics LECT14's worked-example pacing in W2, W4, W5, W6, and W07. Show the steps
   up front and mark them as students screen a paper, reconstruct an experiment, fill in the
   worksheet, plan a follow-up, or turn a lab reading into a Results paragraph.
+- Reconcile the BIOL 301 decks with the curated Spring 2024 handout, lecture slides, lab guides,
+  and rubrics. Clarify W1/W3 links and W2 review screening, restore the nine current W4
+  cartoons, and align W5 and W6 with the worksheet and proposal requirements.
+- Use the Spring 2024 full-report and Results-only rubrics for their respective W07 assignments.
+  Point the version index to the student examples and scoring workbooks in the course archives.
 
 ### Decisions and Failures
 
@@ -95,7 +103,7 @@
 
 ### Developer Tests and Notes
 
-- Rebuild all ten BIOL 301 classroom PDFs and editable ODPs. Across 294 visible slides, the
+- Rebuild all ten BIOL 301 classroom PDFs and editable ODPs. Across 301 visible slides, the
   longest stretch without a visual, table, or student activity is three content slides.
 
 ## 2026-12-10

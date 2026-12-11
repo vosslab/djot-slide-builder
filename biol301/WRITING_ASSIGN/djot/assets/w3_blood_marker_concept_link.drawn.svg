@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <title>Combined blood markers and clinical Alzheimer’s disease risk</title>
+  <desc>The left bubble, combined markers, has an arrow labeled help predict pointing to clinical AD risk. Drawn for the W1/W3 answer slide using Beyer et al. (2022).</desc>
+  <g id="bubbles" fill="#E6F1FA" stroke="#24578F" stroke-width="5">
+    <ellipse cx="166" cy="136" rx="156" ry="88"/>
+    <ellipse cx="734" cy="136" rx="156" ry="88"/>
+  </g>
+  <g id="arrow" fill="#24578F">
+    <path d="M322 136 H562" fill="none" stroke="#24578F" stroke-width="6"/>
+    <path d="M558 125 L578 136 L558 147 Z"/>
+  </g>
+  <g id="labels" fill="#12263F" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700">
+    <g font-size="40">
+      <text x="166" y="128">combined</text>
+      <text x="166" y="172">markers</text>
+      <text x="734" y="128">clinical</text>
+      <text x="734" y="172">AD risk</text>
+    </g>
+    <text x="450" y="115" font-size="32">help predict</text>
+  </g>
+</svg>

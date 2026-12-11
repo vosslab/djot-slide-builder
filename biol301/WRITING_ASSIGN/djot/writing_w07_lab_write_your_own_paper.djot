@@ -17,6 +17,7 @@ color-theme: genetics
 - Write a figure legend, a Results paragraph, and a Discussion paragraph.
 - Draft an abstract that matches the report.
 - Revise so a reader can trace each claim to evidence.
+- Use the rubric for the assignment track you were given.
 
 === layout: section
 
@@ -36,7 +37,8 @@ color-theme: genetics
 | Results | What did you find? Show us the data. |
 | Discussion | What do the results mean? How far can you take that conclusion? |
 
-For a Results-only assignment, use the sections requested in that lab's rubric.
+For a Results-only assignment, use its rubric to check your figures and tables, Results text,
+and final result.
 
 @citation
 
@@ -73,6 +75,8 @@ BIOL 301 Lab Report Guide.
 3. Draft Methods and Results from your records.
 4. Draft the Introduction and Discussion.
 5. Revise the title. Write the abstract last.
+
+*Results-only assignment?* Start with Steps 1-2, then draft Results from your records.
 
 @speaker-notes
 
@@ -759,7 +763,9 @@ The 32-fold dilution had an absorbance of 0.310 at 595 nm (Table 2). The standar
 
 @bottom
 
-In a full report, identify the readings used and explain the selection rule. Report the final concentration using those readings.
+*Full report:* identify the readings used and explain the selection rule. Report the final
+concentration using those readings. *Results-only assignment:* use the current rubric to make
+the final result and its supporting evidence easy to find.
 
 @citation
 
@@ -902,10 +908,15 @@ Lebrun (2007), _Scientific Writing: A Reader and Writer's Guide_, ch. 10.
 
 @body
 
+*For either assignment track*
+
 1. Choose one figure from your lab.
 2. Write the legend and one Results sentence.
 3. Hand your partner the figure and legend. Let them read it before you explain it.
 4. Ask what each mark means, which groups they compared, and what they found. Does that match your Results sentence?
+
+*For a full report*
+
 5. Write one Discussion sentence that answers your research question.
 
 @citation
@@ -916,16 +927,26 @@ Zeiger (2000), _Essentials of Writing Biomedical Research Papers_, ch. 8.
 
 Give students time to read each other's figure without hearing the explanation first. Ask partners to mark any unsupported claim and suggest what evidence would support it.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Review a Classmate's Results
 
-@body
+@left
 
-1. Find the final result in the text. Write it down, units and all.
-2. Follow the figure or table reference. Can you find the evidence?
-3. Check that the figure and its legend can be read together.
-4. If you had to guess at a number or a label, tell the author exactly where.
+*Trace the result*
+
+1. Write down the final result and its units.
+2. Find the figure or table that supports it.
+3. Flag any label or number you had to guess.
+
+@right
+
+*Score it as a group*
+
+1. Use the Results-only sheet. Check layout, writing, figures and tables, Results text,
+   and final result.
+2. Score each category out of 2 in whole or half points.
+3. Total the scores and give specific feedback.
 
 @citation
 
@@ -933,7 +954,9 @@ Adapted from the BIOL 301 Results-only peer-review rubric.
 
 @speaker-notes
 
-For Lab 3, can the reviewer locate the original sample concentration rather than a diluted concentration or an absorbance? For another lab, substitute its requested outcome. If a table is split across pages, check that the entries and headings can still be read together.
+For Lab 3, can the reviewer locate the original sample concentration? Ask which readings
+support it. For another lab, use the requested outcome. If a table is split across pages,
+check that the entries and headings can still be read together.
 
 === layout: subsection
 
@@ -994,9 +1017,10 @@ Lebrun (2007), chs. 1 and 7. Zeiger (2000), ch. 2.
 @body
 
 - Did you answer the question you asked?
+- Does the assignment call for a full report or Results-only submission? Use that rubric.
 - Cite each numbered figure and table in the Results.
 - Can you point to the data behind each conclusion?
-- Do the numbers in your abstract match the ones in Results?
+- If you wrote an abstract, check its numbers against Results.
 - Check your references and the lab's formatting rules. Give the report one last proofread.
 
 === layout: theend

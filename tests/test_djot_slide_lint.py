@@ -7,6 +7,7 @@ import pathlib
 import pytest
 
 # Local modules
+import slide_lib.djot_errors
 import slide_lib.djot_lint
 import slide_lib.djot_parser
 import slide_lib.layout_content
@@ -37,8 +38,15 @@ def test_hidden_slide_still_checks_its_assets(tmp_path: pathlib.Path) -> None:
 
 #============================================
 @pytest.mark.parametrize("suffix,message", (
-	(".odp", "component images cannot be ODP or PPTX files; use a raster image or SVG"),
-	(".pptx", "component images cannot be ODP or PPTX files; use a raster image or SVG"),
+	(".odp", "component images require a raster image or SVG"),
+	(".pptx", "component images require a raster image or SVG"),
+	(".odt", "component images require a raster image or SVG"),
+	(".ods", "component images require a raster image or SVG"),
+	(".docx", "component images require a raster image or SVG"),
+	(".PDF", "component images require a raster image or SVG"),
+	(".doc", "component images require a raster image or SVG"),
+	(".xlsx", "component images require a raster image or SVG"),
+	(".odg", "component images require a raster image or SVG"),
 	(".SVM", "convert the StarView Metafile (.svm) to PNG before using it in Djot"),
 ))
 def test_linter_rejects_unsupported_image_files_but_allows_links(
@@ -51,6 +59,24 @@ def test_linter_rejects_unsupported_image_files_but_allows_links(
 	assert problems[0].message == message
 	path.write_text(f"=== layout: one-panel\n@body\n[Movie](assets/movie{suffix})\n", encoding="utf-8")
 	assert slide_lib.djot_lint.hyperlink_problems(path) == []
+
+
+#============================================
+def test_build_and_lint_reject_document_image_alias(tmp_path: pathlib.Path) -> None:
+	"""Both consumers reject a document behind an image filename."""
+	path = write_source(tmp_path, "=== layout: one-panel\n@body\n![Figure](assets/alias.png)\n")
+	assets = path.parent / "assets"
+	document = assets / "reference.pdf"
+	document.write_bytes(b"document")
+	(assets / "alias.png").symlink_to(document)
+	problems, _summary = slide_lib.djot_lint.lint_paths([path])
+	assert problems[0].line == 3
+	assert problems[0].message == "component images require a raster image or SVG"
+	deck = slide_lib.djot_parser.parse_deck(path)
+	with pytest.raises(slide_lib.djot_errors.DjotParseError,
+			match=r"lecture.djot:3: component images require a raster image or SVG"):
+		slide_lib.layout_engine.compile_layout_deck(
+			deck, slide_lib.presentation_theme.default_theme())
 
 
 #============================================

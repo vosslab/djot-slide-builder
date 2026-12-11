@@ -102,21 +102,34 @@ def test_includes_reject_nonlocal_or_wrong_format_paths(tmp_path: pathlib.Path, 
 
 
 #============================================
-@pytest.mark.parametrize(("directive", "target"), (
-	("include:", "legacy.odp"),
-	("include:", "legacy.pptx"),
-	("=== include:", "legacy.odp"),
-	("=== include:", "legacy.pptx"),
-))
-def test_includes_reject_presentation_imports(tmp_path: pathlib.Path, directive: str,
-		target: str) -> None:
-	"""Djot sources stay native instead of embedding presentation packages."""
+@pytest.mark.parametrize("directive", ("include:", "=== include:"))
+@pytest.mark.parametrize("suffix", (".odp", ".pptx", ".odt", ".ods", ".docx", ".xlsx", ".PDF"))
+def test_includes_require_djot_sources(tmp_path: pathlib.Path, directive: str,
+		suffix: str) -> None:
+	"""Both include forms require a native Djot chapter."""
 	master = tmp_path / "lecture.djot"
-	master.write_text(f"{directive} {target}\n")
+	master.write_text(f"{directive} legacy{suffix}\n")
 	with pytest.raises(slide_lib.djot_errors.DjotParseError,
-			match="do not import ODP or PPTX files") as error:
+			match=r"include needs a relative \.djot path") as error:
 		slide_lib.djot_parser.parse_deck(master)
 	assert f"{master}:1:" in str(error.value)
+
+
+#============================================
+def test_djot_source_alias_must_point_to_djot(tmp_path: pathlib.Path) -> None:
+	"""A Djot filename cannot disguise a document target."""
+	master = tmp_path / "lecture.djot"
+	master.write_text("include: chapter.djot\n")
+	document = tmp_path / "reference.pdf"
+	document.write_text("=== layout: blank\n")
+	alias = tmp_path / "chapter.djot"
+	alias.symlink_to(document)
+	with pytest.raises(slide_lib.djot_errors.DjotParseError,
+			match=r"lecture.djot:1: slide includes must resolve to a \.djot source file"):
+		slide_lib.djot_parser.parse_deck(master)
+	with pytest.raises(slide_lib.djot_errors.DjotParseError,
+			match=r"chapter.djot:1: slide source must resolve to a \.djot file"):
+		slide_lib.djot_sources.read_source(alias)
 
 
 #============================================

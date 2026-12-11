@@ -196,6 +196,8 @@ from PDF when hidden. Include blocks contain only the path and optional visibili
   chapter theme is an error. Keeping a matching theme on a chapter also supports standalone builds.
 - Shared images use a repository-relative asset path under `repo:evergreen/`, `repo:shared/`,
   or the course's evergreen directory.
+  Use raster images or SVGs for components. Author slide text in Djot and save document visuals
+  as image assets before building. Use ordinary reading links for Office files and PDFs.
   Lint, measurement, and ODP packaging use the same resolver. Ordinary image paths remain relative
   to the master file's directory. Keep sibling
   chapter files beside the master when they share its `assets/` directory. Moving slides between

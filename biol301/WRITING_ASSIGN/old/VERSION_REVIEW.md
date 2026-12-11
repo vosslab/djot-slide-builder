@@ -36,14 +36,18 @@ Its dates agree with the editable file. The lab report guide and full
 report rubric retain the distributed PDFs and the editable sources
 supplied in the Spring 2024 lab archive.
 
-## Sources used in the current decks
+## Instructor references in the course archives
 
-| File | Use |
+These examples and scoring workbooks document the teaching material. The paths
+are relative to the directory containing `biol_301-lecture/` and `biol_301-lab/`.
+The Djot build reads the separately authored slides and image assets.
+
+| Archive file | Reference |
 | --- | --- |
-| `sources/Combined_W4.5.6.docx` | W6 student example of a drawing, interpretation, and proposed experiment. |
-| `sources/Jon_Huettel-Lab_3_Writeup_Romella_Jon.pdf` | W4 and W07 source for the original student report's Methods and standard curve. |
-| `sources/w1_scoring.ods` | Instructor scoring workbook behind the W1 concept-map self-check. |
-| `sources/w3_scoring.ods` | Instructor scoring workbook behind the W3 concept-map self-check. |
+| `biol_301-lecture/2020-1spring/Writing_Assignments/Combined_W4.5.6.docx` | W6 student example of a drawing, interpretation, and proposed experiment. |
+| `biol_301-lab/2016-1spring/complete_lab3s/turnitin_original_bulk_download/Jon_Huettel-Lab_3_Writeup_Romella_Jon.pdf` | W4 and W07 source for the original student report's Methods and standard curve. |
+| `biol_301-lecture/2024-1spring-301lecture/WRITING_ASSIGN/w1_scoring.ods` | Instructor scoring workbook behind the W1 concept-map self-check. |
+| `biol_301-lecture/2024-1spring-301lecture/WRITING_ASSIGN/w3_scoring.ods` | Instructor scoring workbook behind the W3 concept-map self-check. |
 
 ## W1 abstract selections
 

@@ -4,6 +4,7 @@
 import re
 import pathlib
 import dataclasses
+import mimetypes
 
 # Local Modules
 import slide_lib.djot_errors
@@ -39,7 +40,10 @@ def fail(path: pathlib.Path, line: int, message: str) -> None:
 def read_source(path: pathlib.Path) -> str:
 	"""Read UTF-8 source with an actionable diagnostic for unreadable input."""
 	try:
-		data = path.read_bytes()
+		source = path.resolve()
+		if source.suffix != ".djot":
+			fail(path, 1, "slide source must resolve to a .djot file")
+		data = source.read_bytes()
 	except OSError as error:
 		fail(path, 1, f"cannot read UTF-8 Djot source: {error}")
 	try:
@@ -108,8 +112,6 @@ def include_target(path: pathlib.Path, line: int, value: str,
 	if shared:
 		name = name.removeprefix("repo:")
 	candidate = pathlib.PurePosixPath(name)
-	if candidate.suffix.lower() in (".odp", ".pptx"):
-		fail(path, line, "Djot builds do not import ODP or PPTX files; convert them to Djot first")
 	# ASVS 2.2.1, 5.3.2: only local Djot paths; resolve symlinks before containment checks.
 	if (not name or name != name.strip() or candidate.is_absolute() or
 			".." in candidate.parts or "\\" in name or candidate.suffix != ".djot"):
@@ -120,6 +122,8 @@ def include_target(path: pathlib.Path, line: int, value: str,
 	if not target.is_relative_to(allowed_root):
 		boundary = "repository" if shared else "master deck directory"
 		fail(path, line, f"included source must stay inside the {boundary}")
+	if target.suffix != ".djot":
+		fail(path, line, "slide includes must resolve to a .djot source file")
 	if not target.is_file():
 		fail(path, line, f"included source is missing: {name}")
 	return target
@@ -236,6 +240,16 @@ def root_sources(candidates: list[pathlib.Path]) -> list[pathlib.Path]:
 
 
 #============================================
+def is_image_path(path: pathlib.PurePath) -> bool:
+	"""Classify image paths consistently with the ODP media manifest."""
+	# Some platform MIME tables classify legacy vector metafiles as application types.
+	if path.suffix.lower() in (".emf", ".wmf"):
+		return True
+	media_type, _encoding = mimetypes.guess_type(path.name)
+	return media_type is not None and media_type.startswith("image/")
+
+
+#============================================
 def image_path(deck: slide_lib.native_model.Deck,
 		image: slide_lib.native_model.Image) -> pathlib.Path:
 	"""Resolve explicit repository assets or ordinary master-relative component images."""
@@ -243,14 +257,14 @@ def image_path(deck: slide_lib.native_model.Deck,
 	name = image.source.removeprefix("repo:") if shared else image.source
 	candidate = pathlib.PurePosixPath(name)
 	suffix = candidate.suffix.lower()
-	if suffix in (".odp", ".pptx"):
-		raise ValueError("component images cannot be ODP or PPTX files; use a raster image or SVG")
 	if suffix == ".svm":
 		raise ValueError("convert the StarView Metafile (.svm) to PNG before using it in Djot")
 	if candidate.is_absolute() or ".." in candidate.parts or "\\" in name:
 		raise ValueError("image path must be a local relative path without traversal")
 	base = deck.repo_root if shared else deck.asset_root
 	path = (base / name).resolve()
+	if not is_image_path(candidate) or not is_image_path(path):
+		raise ValueError("component images require a raster image or SVG")
 	return path
 
 

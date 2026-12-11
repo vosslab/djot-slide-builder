@@ -27,7 +27,7 @@ color-theme: genetics
 
 @body
 
-- For *W1*, choose one of the abstracts supplied for W1.
+- For *W1*, choose one of the two abstracts supplied for W1.
 - For *W3*, use the abstract from your approved paper.
 
 Make a concept map of ONLY the abstract. Use the paper for assistance.
@@ -206,6 +206,17 @@ label can hide a concept.
 
 # Build Your Map
 
+=== layout: one-panel
+
+# Make a First Pass
+
+@body
+
+1. Read the abstract for the question and the main result.
+2. Circle the concepts. Look for organisms, treatments, measurements, and outcomes.
+3. Connect two concepts. Add an arrowhead and a verb phrase.
+4. Read the link aloud. Which words in the abstract support it?
+
 === layout: two-panels
 
 # Find Concepts in the Abstract
@@ -231,7 +242,9 @@ Huang et al. (2023). https://doi.org/10.1038/s41556-023-01130-y
 @speaker-notes
 
 This is one sentence from the W1 abstract choice. Have students point to the words in the
-abstract before they say what belongs in a bubble. The goal is to start a map, not to finish it.
+abstract before they say what belongs in a bubble. Try one arrow from GINS organoids to
+glucose-stimulated insulin secretion and label it "acquired." Ask what did the secreting.
+Glucose was the stimulus.
 
 === layout: two-panels
 
@@ -268,31 +281,99 @@ Does an individual stop being alive when it can no longer reproduce? Which bubbl
 Let the class try a different link. For example, populations continue across generations
 through reproduction. Individual organisms can be alive without reproducing.
 
-=== layout: one-panel
+=== layout: subsection
 
-# Turn This Sentence Into a Link
-
-@body
-
-GINS organoids acquired glucose-stimulated insulin secretion.
-
-Which words go in the two bubbles? What goes on the arrow?
-
-=> appear
-*GINS organoids* -> *glucose-stimulated insulin secretion*. Label the arrow *acquired*.
-
-The glucose challenge is part of the measurement. It is not the thing doing the secreting.
+# Try It on Two Abstracts
 
 === layout: one-panel
 
-# Make a First Pass
+# What Links TomLoxC to Flavor?
 
 @body
 
-1. Read the abstract for the question and the main result.
-2. List the concepts. Look for organisms, treatments, measurements, and outcomes.
-3. Connect the concepts with labeled arrows.
-4. Read each link aloud and find the words in the abstract that support it.
+"Quantitative trait locus mapping and analysis of transgenic plants reveal a role for
+TomLoxC in apocarotenoid production, which contributes to desirable tomato flavor."
+
+Circle three concepts you could put in bubbles. Which words tell you how they're connected?
+
+@citation
+
+[Gao et al. (2019)](https://doi.org/10.1038/s41588-019-0410-2) (2020 W1 packet)
+
+@speaker-notes
+
+Read the sentence once through. Have students underline the words that follow "reveal."
+If the methods terms stop them, ask what the authors found. Quantitative trait locus mapping
+is a way to find regions of the genome associated with differences in a trait. The methods can
+have a place elsewhere on a larger map. Start with the finding here.
+
+=== layout: one-panel
+
+# Two Arrows From TomLoxC to Flavor
+
+@body
+
+![Three bubbles read TomLoxC plays a role in apocarotenoid production, which contributes to tomato flavor.](assets/w1_tomato_concept_link.drawn.svg)
+
+Read both arrows aloud. The word *which* refers to apocarotenoid production.
+
+@citation
+
+[Gao et al. (2019)](https://doi.org/10.1038/s41588-019-0410-2)
+
+@speaker-notes
+
+Ask who put "quantitative trait locus mapping" in a bubble. That's a method. Ask whether their
+proposed arrow describes what the method did or what the authors found.
+
+=== layout: one-panel
+
+# What Did the Blood Markers Predict?
+
+@body
+
+"Amyloid beta (A&beta;) misfolding status as a structure-based biomarker as well as
+phosphorylated tau 181 (P-tau181), glial fibrillary acidic protein (GFAP), and neurofilament light
+(NfL) concentration levels were determined at baseline in heparin plasma ..."
+
+"A&beta; misfolding and GFAP showed a strong ability to predict clinical AD risk and may be important early AD risk markers."
+
+AD means Alzheimer's disease. With a partner, draw one arrow to *clinical AD risk*. What goes on the arrow?
+
+@citation
+
+[Beyer et al. (2022)](https://doi.org/10.1002/alz.12745) (2023 W1 packet)
+
+@speaker-notes
+
+Give pairs time to draw the link and point to the sentence that supports it. If they get stuck
+in the list of markers or at "heparin plasma," ask which sentence tells them what the authors
+found. Have them note one unfamiliar term they would look up on a second pass.
+
+=== layout: one-panel
+
+# What Can You Write on That Arrow?
+
+@body
+
+![Two bubbles read combined markers help predict clinical AD risk.](assets/w3_blood_marker_concept_link.drawn.svg)
+
+The combined markers are A&beta; misfolding and GFAP.
+
+The authors use *predict*. What would they have to show to use *cause*?
+
+Try the same check on one link in your own map.
+
+@citation
+
+[Beyer et al. (2022)](https://doi.org/10.1002/alz.12745)
+
+@speaker-notes
+
+Have one pair read its link aloud and point to "predict" in the source sentence. Predicting
+risk tells us who was more likely to receive a diagnosis in the study. A causal arrow would
+need different evidence. For W3, have students try this same check on a sentence from their
+own approved paper.
 
 === layout: subsection
 
@@ -316,7 +397,7 @@ Use the paper to help you understand the words. Keep each concept short when it 
 
 *Check the map with a partner*
 
-- One concept per bubble.
+- One concept per bubble, usually 1-3 words.
 - An arrowhead and a verb phrase on every link.
 
 Read one link aloud. Where does the abstract support it?

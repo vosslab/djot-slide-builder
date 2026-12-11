@@ -29,7 +29,10 @@ class MixedFlowAllocation:
 def image_size(deck: slide_lib.native_model.Deck,
 		image: slide_lib.native_model.Image) -> tuple[float, float]:
 	"""Return the intrinsic dimensions of one ordinary image."""
-	path, gif_fallback = slide_lib.djot_sources.image_asset(deck, image)
+	try:
+		path, gif_fallback = slide_lib.djot_sources.image_asset(deck, image)
+	except ValueError as error:
+		raise slide_lib.djot_errors.source_error(image.location, str(error)) from error
 	if not path.is_relative_to(deck.repo_root) or not path.is_file():
 		raise ValueError(
 			f"{image.location.path}:{image.location.line}: component image is missing "
