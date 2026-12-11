@@ -13,10 +13,10 @@ color-theme: genetics
 
 @body
 
-- Identify the data type and visual encoding in a figure or table.
+- Name the kind of data and how the figure shows them.
 - Describe a result before interpreting it.
 - Distinguish descriptive comparisons from experimental tests.
-- Use controls and experimentals to make a limited evidence-based claim.
+- Use the control and treatment groups to explain what the data support.
 
 === layout: section
 
@@ -37,7 +37,7 @@ For each selected figure or table, bring your:
 - decoded title
 - specific hypothesis or question
 
-W5 asks you to connect those pieces to the data and explain what the comparison tells you.
+Use those notes to explain what the groups have in common and what differs.
 
 === layout: subsection
 
@@ -45,13 +45,13 @@ W5 asks you to connect those pieces to the data and explain what the comparison 
 
 === layout: four-panels
 
-# How Is the Evidence Displayed?
+# Graphs, Images, Blots, and Tables
 
 @top-left
 
 [*Graph*]{underline=true}
 
-Points, bars, lines, or distributions encode measurements.
+Check what each point, bar, or line shows.
 
 @top-right
 
@@ -63,7 +63,7 @@ Microscopy or photograph. Identify stains, colors, scale, and quantified feature
 
 [*Gel or blot*]{underline=true}
 
-Bands encode size, abundance, presence, or binding depending on the method.
+Depending on the method, a band can show size, abundance, presence, or binding.
 
 @bottom-right
 
@@ -73,11 +73,11 @@ Rows and columns organize values. Identify units and which entries you will comp
 
 === layout: question-ask
 
-# What Did the Researchers Actually Record?
+# What did the researchers record?
 
 === layout: one-panel
 
-# What Kind of Data Were Recorded?
+# Types of Data
 
 @body
 
@@ -91,7 +91,7 @@ In our dot plot, the light condition defines the group. Shoot length is the meas
 
 === layout: two-panels
 
-# Read the Figure Before Explaining It
+# How to Read the Seedling Plot
 
 @left
 
@@ -124,7 +124,9 @@ The light group has values from 3 to 5 cm. The dark group has values from 6 to 8
 
 [*Compare and interpret*]{underline=true}
 
-The dark group is taller in this sample. Because light versus dark was the planned comparison with other conditions held comparable, the data support the conclusion that light condition affected shoot length under these experimental conditions.
+The seedlings grown in darkness had longer shoots. The researchers assigned seedlings to light or
+dark and kept the other growing conditions similar. This comparison supports an effect of light
+on shoot length under those conditions.
 
 === layout: subsection
 
@@ -132,7 +134,7 @@ The dark group is taller in this sample. Because light versus dark was the plann
 
 === layout: two-panels
 
-# Which Value Was Measured?
+# Which number came from the instrument?
 
 @left
 
@@ -152,7 +154,9 @@ BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
 
 @speaker-notes
 
-Absorbance was measured at 595 nm. The concentration was estimated from the calibration curve. Multiple dilutions of one unknown sample can check the consistency of the estimate, while the original sample count is still one. Connect this to repeated readings or derived quantities in the students' figures.
+The spectrophotometer measured absorbance at 595 nm. The calibration curve gave the concentration
+estimate. Several dilutions can tell us how consistent the estimate is, and they still come from
+one sample. Ask if anyone has repeated readings from one sample in their figure.
 
 === layout: one-panel
 
@@ -167,7 +171,8 @@ Absorbance was measured at 595 nm. The concentration was estimated from the cali
 
 @speaker-notes
 
-Ask students how they would spot a reading outside the range supported by the standards. Keep the original readings visible in their records and explain the selection rule before interpreting a concentration estimate.
+Ask students to point to the range covered by the standards. If a reading falls outside it,
+have them record that reading and explain whether they used it in their estimate.
 
 === layout: section
 
@@ -181,9 +186,9 @@ Ask students how they would spot a reading outside the range supported by the st
 
 [*Descriptive study*]{underline=true}
 
-Compare observations to learn what varies together.
+Compare what you observe in each group.
 
-Example: A table lists shoot lengths of seedlings collected from sunny and shaded locations. It can show an association, while location includes many differences.
+Example: Compare shoot lengths at sunny and shaded sites. Light, soil, and moisture may all differ between sites.
 
 @right
 
@@ -216,15 +221,16 @@ Simulated field observations, separate from the randomized seedling experiment.
 
 @speaker-notes
 
-Ask what else might differ between these collection sites, such as soil, moisture, or seedling age. The table shows a pattern at those sites. Its design leaves the cause open.
+Ask what else might differ between the sites. Could soil, moisture, or seedling age explain the
+pattern? The field data cannot tell us which difference caused it.
 
 === layout: question-ask
 
-# Which Groups Would You Compare to Test the Prediction?
+# Which groups let you test the effect of light?
 
 === layout: two-over-one-panels
 
-# Find the Comparison That Tests the Question
+# Compare Light With Dark
 
 @top-left
 
@@ -252,7 +258,7 @@ Compare light with dark to ask whether light condition affects shoot length afte
 
 === layout: one-panel
 
-# Use the W5 Worksheet as a Reasoning Path
+# What to Put on the W5 Worksheet
 
 @body
 
@@ -261,7 +267,7 @@ Complete the course worksheet using your W4 cartoons and annotated figures.
 1. Copy the official figure or table title.
 2. Write a decoded title in ordinary language.
 3. State the specific question or hypothesis.
-4. Choose the descriptive or experimental path.
+4. Decide whether the study is descriptive or experimental.
 5. Name the panels or columns to compare. For a test, identify the control and treatment.
 6. State what the figure shows and what still concerns you.
 
@@ -282,13 +288,13 @@ Hoskins, Stevens, and Nehm (2007), Figure S1. [https://doi.org/10.1534/genetics.
 
 @right
 
-Interpretation stays strong when it matches the measurement, comparison, and design.
+These data can tell us about shoot length. To compare shoot mass, we'd need to measure it.
 
 For your own paper, write down unclear labels, missing information, limits of the method, alternative explanations, and questions for the authors.
 
 === layout: prompt
 
-# Discuss: What Would You Need to Know?
+# What does a darker band tell you?
 
 @prompt
 
@@ -306,7 +312,7 @@ A blot has a darker band after treatment. What information do you need before de
 
 # Work Through the Original Analysis Template
 
-## From labels and comparisons to a defensible conclusion
+## Find the question, the groups, and the data that support your answer.
 
 === layout: gallery
 
@@ -320,7 +326,8 @@ A blot has a darker band after treatment. What information do you need before de
 
 @speaker-notes
 
-Use the worksheet as a reasoning sequence, not as a fill-in-the-blank race. Students should point to a figure panel whenever they name a comparison, control, experimental group, or conclusion.
+As students work through the sheet, ask them to point to the figure panel that shows each
+control, treatment, and comparison. Which panel supports their conclusion?
 
 === layout: section
 
@@ -332,11 +339,11 @@ Use the worksheet as a reasoning sequence, not as a fill-in-the-blank race. Stud
 
 @body
 
-- Name the data type, encoding, units, and comparison before making a claim.
+- Say what the researchers measured, in what units, and which groups they compared.
 - Descriptive studies show patterns. Experimental tests evaluate planned changes.
-- Connect your W4 cartoon to the controls, experimentals, and comparisons in W5.
+- Use your W4 drawings to find the control and treatment groups in each figure.
 - State what the data support, then state the limits and remaining questions.
-- Your unresolved question can become the starting point for W6.
+- Save one question the paper leaves open for W6.
 
 === layout: theend
 

@@ -13,7 +13,7 @@ color-theme: genetics
 
 @body
 
-- Identify a figure's question, measurements, and visual encodings.
+- Say what question a figure answers and what its marks show.
 - Find design choices that obscure or exaggerate a result.
 - Redesign a figure and explain what changed in a short paragraph.
 
@@ -23,7 +23,7 @@ color-theme: genetics
 
 === layout: two-panels
 
-# Why Do Two Degrees Look So Big?
+# Why do two degrees look so big?
 
 @left
 
@@ -46,11 +46,11 @@ Ask for the numerical difference before discussing why it looks larger. The orig
 
 === layout: subsection
 
-# What the Scale Says
+# Axis Scales
 
 === layout: question-ask
 
-# How Would You Redraw the Bars to Show the Size of the Difference?
+# How would you redraw these bars?
 
 === layout: one-panel
 
@@ -75,7 +75,7 @@ Simulated seed counts. One hundred seeds per condition.
 
 === layout: one-panel
 
-# Read the Numbers and the Marks
+# Two Scales, the Same Counts
 
 @body
 
@@ -86,7 +86,8 @@ Simulated seed counts. One hundred seeds per condition.
 
 @speaker-notes
 
-Ask which property carries the values. In a bar chart, viewers read bar length against a baseline. With the truncated scale, 4 divided by 2 is twice as long on screen. The underlying proportions, 94 and 92 percent, are close. This example is descriptive and gives no test of a treatment effect.
+On the scale starting at 90%, one bar is four units high and the other is two. Ask what would
+happen to that ratio if the bars started at zero. We're comparing the counts in this sample.
 
 @citation
 
@@ -109,7 +110,8 @@ Knaflic, ch. 2. https://doi.org/10.1002/9781119055259
 
 @speaker-notes
 
-A small change may be scientifically important. Ask students when a dot plot with a narrow scale or a clearly labeled inset would make sense. Comparable panels can also have separate scales for separate questions if readers are told what they can compare.
+A small change can matter. Ask when it would help to show a narrower range with dots or a
+labeled inset. If two panels use different scales, tell the reader which comparisons to make.
 
 === layout: section
 
@@ -117,7 +119,7 @@ A small change may be scientifically important. Ask students when a dot plot wit
 
 === layout: one-panel
 
-# Choose the Display for the Question
+# Which plot would you use?
 
 @body
 
@@ -138,11 +140,11 @@ Lau, Gonzalez, and Nolan, _Learning Data Science_, ch. 11. https://learningds.or
 
 === layout: question-ask
 
-# What Can Two Identical Means Hide?
+# What can two identical means hide?
 
 === layout: one-panel
 
-# Which Group Has More Variable Shoots?
+# Which group's shoot lengths vary more?
 
 @body
 
@@ -155,7 +157,8 @@ Compare the mean column with the individual lengths. Which difference would two 
 
 @speaker-notes
 
-Ask pairs to sketch the means as two bars, then sketch the six observations per group as dots on the same vertical scale. Ask how they can show repeated values without hiding dots. This slide supplies the values for both sketches.
+Have pairs sketch the two means as bars. Then plot each seedling as a dot on the same scale.
+How could they keep two dots at the same value visible?
 
 @citation
 
@@ -163,7 +166,7 @@ Simulated data, six seedlings per group. See Weissgerber et al. (2015). https://
 
 === layout: two-panels
 
-# Write What the Figure Can Show
+# A Caption and a Results Sentence
 
 @left
 
@@ -207,7 +210,7 @@ Ask students to find the actual definition in a legend and state the sample size
 
 === layout: two-panels
 
-# What Would You Check Before Interpreting the Marks?
+# What are the marks above these bars?
 
 @left
 
@@ -249,7 +252,8 @@ Pearson Education, 2008. Archived textbook figure supplied with the course mater
 
 @speaker-notes
 
-Use this as a design critique of reading order and arrow meaning. The labels are from a 2008 textbook illustration.
+Ask everyone to put a finger where they started reading. Compare where they started and what
+they think the two arrow colors mean.
 
 === layout: section
 
@@ -268,7 +272,8 @@ Use this as a design critique of reading order and arrow meaning. The labels are
 
 @speaker-notes
 
-Students may reconstruct a published panel from an accessible table or supplement. If the paper gives only summary values, students can redesign the summary and explain what remains unknown. If they read approximate values off a graph, ask them to label the values as approximations.
+Use a table or supplement if it gives the original values. If the paper gives only summaries,
+redraw those and say what is missing. Label any values estimated from the graph as approximate.
 
 === layout: one-panel
 
@@ -281,7 +286,7 @@ Students may reconstruct a published panel from an accessible table or supplemen
 | A | 4, 4, 5, 5, 6, 6 |
 | B | 1, 2, 4, 6, 8, 9 |
 
-Make a figure that lets a reader compare both the typical length and how much the seedlings vary.
+Draw a figure that compares typical shoot length and how much it varies in each group.
 
 @citation
 
@@ -289,7 +294,7 @@ Simulated measurements for W9.
 
 === layout: subsection
 
-# Check What Your Reader Sees
+# Check the Redesign With a Partner
 
 === layout: two-panels
 
@@ -319,11 +324,12 @@ Simulated measurements for W9.
 
 1. *Original display.* Give the source and figure number or identify the practice example.
 2. *Redesign.* Show your figure with labeled units, sample sizes when known, and a caption.
-3. *One paragraph.* Explain the problem you addressed, how the new display addresses it, and what conclusion the data support.
+3. *One paragraph.* Say what was hard to see in the original, what you changed, and what the data show.
 
 @speaker-notes
 
-Ask students to be specific about the design choice, such as moving from an aggregate bar to individual dots, adding the comparison group, or restoring a zero baseline. A well-explained limitation is useful when the original data are unavailable.
+Ask students to name what they changed. Did they plot each measurement, add a comparison group,
+or start the bars at zero? If the paper leaves out the original measurements, have them say so.
 
 === layout: section
 
@@ -335,10 +341,10 @@ Ask students to be specific about the design choice, such as moving from an aggr
 
 @body
 
-- Let the question guide the kind of display.
+- Choose a figure that shows the comparison you want the reader to make.
 - Make the scale, units, and marks easy to read.
 - Show individual measurements when they answer the question.
-- Keep the redesign faithful to the available evidence.
+- If you can only get summary values, label them as summaries.
 
 === layout: theend
 

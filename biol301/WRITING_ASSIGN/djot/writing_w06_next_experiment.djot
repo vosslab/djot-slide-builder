@@ -13,7 +13,7 @@ color-theme: genetics
 
 @body
 
-- Turn a result into a question the paper leaves open.
+- Find a question that one result leaves unanswered.
 - Design a realistic experiment to answer that question.
 - Predict what different results would tell you.
 
@@ -41,11 +41,11 @@ Simulated bean seedling study.
 
 === layout: question-ask
 
-# What Question Is Still Open After You Measure Shoot Length?
+# What else would you measure?
 
 === layout: two-panels
 
-# What Question Does That Result Leave Open?
+# Shoot Length and Shoot Mass
 
 @left
 
@@ -63,7 +63,8 @@ Do the longer shoots also have more dry mass?
 
 @speaker-notes
 
-Ask students what other seedling traits could vary. Shoot mass is only one candidate. Keep the follow-up tied to the original result and make it possible to say what each outcome would mean.
+Ask students for another trait they could measure. If they suggest something besides mass,
+ask what that measurement would tell them about the shoots.
 
 === layout: section
 
@@ -71,11 +72,11 @@ Ask students what other seedling traits could vary. Shoot mass is only one candi
 
 === layout: question-ask
 
-# What Would You Measure Next, and What Would You Compare?
+# How could you compare the shoots' dry mass?
 
 === layout: one-panel
 
-# Turn the Gap Into a Test
+# Measure Length and Dry Mass
 
 @body
 
@@ -88,11 +89,12 @@ Ask students what other seedling traits could vary. Shoot mass is only one candi
 
 @speaker-notes
 
-The light group is the baseline comparison. Dry mass measures shoot material without variation in water content. Discuss what equipment and time would make the test feasible.
+Use the light group as the reference. Drying the shoots takes water out of the mass comparison.
+Ask how students would dry and weigh the shoots and how long it would take.
 
 === layout: two-panels
 
-# What Would Each Outcome Tell You?
+# What would each result tell you?
 
 @left
 
@@ -110,15 +112,16 @@ The light group is the baseline comparison. Dry mass measures shoot material wit
 
 @speaker-notes
 
-Show the distinction between an imprecise estimate and evidence of similar mass. A small noisy study can leave the mass question unresolved. Restrict conclusions to shoot traits after seven days.
+If the measurements vary a lot, we may still be unsure whether average shoot mass differs.
+Ask what would give us better evidence about the mass on day seven.
 
 === layout: subsection
 
-# Test Your Plan Before You Write
+# Compare Three Plans
 
 === layout: one-panel
 
-# Which Plan Answers the Question?
+# Which plan would answer the question?
 
 @body
 
@@ -136,7 +139,7 @@ Plan 2 measures the missing trait and retains a baseline. Plan 1 improves the pr
 
 === layout: subsection
 
-# A Visual Record Can Lead to a New Test
+# Start With Your W4 Drawing
 
 === layout: big-image
 
@@ -146,11 +149,12 @@ Plan 2 measures the missing trait and retains a baseline. Plan 1 improves the pr
 
 @caption
 
-An experimental cartoon makes the next question easier to see: which comparison would resolve the uncertainty that remains?
+Look at the drawing. What question could you answer with one more comparison?
 
 @speaker-notes
 
-This original classroom example connects W4's drawn procedure with W6's follow-up proposal. Ask students to identify one remaining uncertainty, then name a new comparison that could address it.
+Ask students to point to the comparison already shown. What could they compare next, and
+what would they measure?
 
 === layout: subsection
 
@@ -172,7 +176,9 @@ Use the same approved paper. Write about half a page.
 
 @speaker-notes
 
-The course handout asks for a realistic experiment that goes beyond increasing sample size or adding controls. Have students test their draft with a partner: Can the partner identify exactly what will be measured and how it addresses the question?
+The handout asks for a follow-up experiment. Increasing sample size or adding controls alone
+won't meet that requirement. Ask partners to find the measurement and explain how it answers
+the question.
 
 === layout: section
 

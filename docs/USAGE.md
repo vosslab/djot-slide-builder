@@ -123,6 +123,9 @@ Save a legacy PPTX as ODP in LibreOffice first. Use a trusted ODP and a new dest
 Djot and asset directory. Review the generated Djot before including it in a build. Keep the
 original presentation as migration evidence.
 
+The ODP importer converts embedded StarView Metafiles (SVM) to PNG. Reference the converted PNG
+in Djot. For third-party figures in local decks, follow [classroom image handling](CLASSROOM_SLIDE_FAIR_USE.md).
+
 ## Audit image shrinkage
 
 Compare artwork in a source ODP and its corresponding Djot conversion:

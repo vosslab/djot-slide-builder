@@ -147,7 +147,7 @@ def add_picture(
 	except (OSError, ValueError) as error:
 		accumulator.review_reasons.append(f"source image requires review: {error}")
 		return True
-	if is_metafile:
+	if is_metafile and suffix == ".svg":
 		root = slide_lib.odf_package.parse_xml(blob, "converted metafile")
 		if not any("".join(node.itertext()).strip()
 				for node in root.iter("{http://www.w3.org/2000/svg}text")):

@@ -22,7 +22,8 @@ def test_svg_export_keeps_text_and_repairs_only_ltr_figures(tmp_path: pathlib.Pa
 			f'<text direction="rtl" x="40" y="60">{label}</text></svg>')
 		return output
 	monkeypatch.setattr(metafile.slide_lib.libreoffice, "convert_file", convert)
-	blob, suffix = metafile.component_image(b"VCLMTF\x01\x00source-data", ".svm", (0, 0, 200, 100))
+	emf = b"\x01\x00\x00\x00" + bytes(36) + b" EMF" + bytes(44)
+	blob, suffix = metafile.component_image(emf, ".emf", (0, 0, 200, 100))
 	assert suffix == ".svg"
 	root = slide_lib.odf_package.parse_xml(blob, "result")
 	text = root.find("{http://www.w3.org/2000/svg}text")

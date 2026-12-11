@@ -75,8 +75,8 @@ These instructor preferences continue [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 - Treat mixed text/image flow within one panel as a powerful conversion strategy: several
   objects can share a region, rather than receiving one panel each. LECT07B slide 24's PNG, sentence, and SVG work better together in one panel than split across stacked panels.  Document this strategy and teach it to the converter;
   consider it before marking a sequential-content layout for replacement, while preserving meaningful spatial relationships.
-- Keep text as glyphs rather than pixels when converting GDI/metafile figures. Prefer a
-  vector-preserving route such as SVG over a low-resolution raster preview.
+- Preserve glyphs when converting EMF and WMF figures to SVG. Convert StarView Metafiles (SVM)
+  to PNG and check label readability at slide size.
 
 - For labeled diagrams, build SVG files containing embedded images and editable labels.  - Put the two M-checkpoint diagrams in separate SVG files, with their explanatory sentences in
   regular text boxes beneath them in a 2 by 2 layout. Give the diagrams the larger row.

@@ -36,15 +36,19 @@ def test_hidden_slide_still_checks_its_assets(tmp_path: pathlib.Path) -> None:
 
 
 #============================================
-@pytest.mark.parametrize("suffix", (".odp", ".pptx"))
-def test_linter_rejects_presentation_files_as_images_but_allows_links(
-		tmp_path: pathlib.Path, suffix: str) -> None:
-	"""Presentation files cannot act as component images, but remain linkable resources."""
+@pytest.mark.parametrize("suffix,message", (
+	(".odp", "component images cannot be ODP or PPTX files; use a raster image or SVG"),
+	(".pptx", "component images cannot be ODP or PPTX files; use a raster image or SVG"),
+	(".SVM", "convert the StarView Metafile (.svm) to PNG before using it in Djot"),
+))
+def test_linter_rejects_unsupported_image_files_but_allows_links(
+		tmp_path: pathlib.Path, suffix: str, message: str) -> None:
+	"""Files outside the component workflow remain linkable resources."""
 	path = write_source(tmp_path, f"=== layout: one-panel\n@body\n![Movie](assets/movie{suffix})\n")
 	(path.parent / "assets" / f"movie{suffix}").write_bytes(b"presentation")
 	problems, _summary = slide_lib.djot_lint.lint_paths([path])
 	assert problems[0].line == 3
-	assert problems[0].message == "component images cannot be ODP or PPTX files; use a raster image or SVG"
+	assert problems[0].message == message
 	path.write_text(f"=== layout: one-panel\n@body\n[Movie](assets/movie{suffix})\n", encoding="utf-8")
 	assert slide_lib.djot_lint.hyperlink_problems(path) == []
 

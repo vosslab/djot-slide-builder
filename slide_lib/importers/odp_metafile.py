@@ -1,4 +1,4 @@
-"""Preserve embedded GDI figures as component images during ODP import."""
+"""Convert embedded metafiles to component images during ODP import."""
 
 # Standard Library
 import pathlib
@@ -102,22 +102,25 @@ def drawing_package(blob: bytes, suffix: str, width: float, height: float,
 #============================================
 def component_image(blob: bytes, suffix: str,
 		geometry: tuple[float, float, float, float]) -> tuple[bytes, str]:
-	"""Convert original metafiles to SVG using the shared LibreOffice workflow."""
+	"""Render SVM to PNG and export EMF and WMF as SVG."""
 	if suffix not in METAFILE_SUFFIXES:
 		return blob, suffix
 	validate_metafile(blob, suffix)
+	output_format = "png" if suffix == ".svm" else "svg"
 	_left, _top, width, height = geometry
 	with tempfile.TemporaryDirectory(prefix="odp_metafile_") as temp_dir:
 		root = pathlib.Path(temp_dir)
 		input_path = root / "figure.odg"
 		drawing_package(blob, suffix, width, height, input_path)
 		try:
-			output_path = slide_lib.libreoffice.convert_file(input_path, root, "svg")
+			output_path = slide_lib.libreoffice.convert_file(input_path, root, output_format)
 		except slide_lib.libreoffice.LibreOfficeError as error:
-			raise ValueError(f"metafile SVG conversion failed: {error}") from error
+			raise ValueError(f"metafile {output_format.upper()} conversion failed: {error}") from error
 		if output_path.stat().st_size > slide_lib.odf_package.MAX_MEMBER_BYTES:
 			raise ValueError("converted ODP metafile exceeds the per-image size limit")
 		converted = output_path.read_bytes()
+	if output_format == "png":
+		return converted, ".png"
 	# LibreOffice emits this unused external SVG DTD. Remove only that exact declaration;
 	# the shared parser still rejects other DTDs/entities and never fetches resources.
 	converted = converted.replace(
@@ -125,7 +128,7 @@ def component_image(blob: bytes, suffix: str,
 		b'"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">', b'')
 	slide_lib.svg_images.dimensions_blob(converted, "converted metafile")
 	root = slide_lib.odf_package.parse_xml(converted, "converted metafile")
-	# The SVM exporter can emit RTL positioning for Latin runs whose coordinates are
+	# The SVG exporter can emit RTL positioning for Latin runs whose coordinates are
 	# left-edge positions. Preserve genuinely RTL content; repair only all-LTR figures.
 	text_nodes = tuple(root.iter("{http://www.w3.org/2000/svg}text"))
 	characters = "".join("".join(node.itertext()) for node in text_nodes)

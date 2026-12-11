@@ -17,8 +17,9 @@ trusted ODP -> bounded ODF archive/XML/manifest facts
   -> accepted canonical Djot, with unresolved @replaceme markers retained
 
 The imported presentation supplies structured text, list, table, image, and geometry facts only.
-Ordinary source images remain assets. Embedded SVM/EMF/WMF figures convert through LibreOffice
-to validated SVG components; conversion failures or absent live text require review.
+Ordinary source images remain assets. LibreOffice renders embedded SVM figures to validated PNG
+and converts EMF and WMF to validated SVG. Conversion failures and missing live text in converted
+SVG require review.
 Difficult spatial compositions normalize into standard native
 source-order layouts with review reasons; no source slide or composite region is rendered and
 inserted as substitute content.

@@ -27,6 +27,8 @@
 - Validate standalone Djot covers using the fields on slide 1. Use the same ordered cover
   format for numbered lectures and reusable course decks, with dates required on numbered lectures
   and announcements.
+- Convert embedded StarView Metafiles to PNG during ODP import and require the converted
+  PNG for Djot image references to these assets.
 
 ### Decisions and Failures
 

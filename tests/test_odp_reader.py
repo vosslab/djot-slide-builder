@@ -114,10 +114,10 @@ STYLES_XML = """<?xml version="1.0" encoding="UTF-8"?>
 
 
 #============================================
-def png_bytes() -> bytes:
+def png_bytes(size: tuple[int, int] = (8, 6)) -> bytes:
 	"""Return one validated inline source image."""
 	buffer = io.BytesIO()
-	Image.new("RGB", (8, 6), (40, 120, 180)).save(buffer, format="PNG")
+	Image.new("RGB", size, (40, 120, 180)).save(buffer, format="PNG")
 	return buffer.getvalue()
 
 
@@ -478,24 +478,24 @@ def test_reader_reports_unvalidated_vector_media_and_extension_mismatch(
 
 
 #============================================
-def test_reader_prefers_metafile_over_preview(tmp_path: pathlib.Path,
+def test_reader_renders_svm_over_preview(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""The original metafile wins over a low-resolution preview at unchanged geometry."""
-	svg = b'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100"><text x="5" y="30">Gene</text></svg>'
+	"""Render the original SVM and retain its frame geometry."""
+	png = png_bytes()
 	def convert(input_path: pathlib.Path, output_dir: pathlib.Path,
 			output_format: str) -> pathlib.Path:
-		assert output_format == "svg"
-		output = output_dir / "figure.svg"
-		output.write_bytes(svg)
+		assert output_format == "png"
+		output = output_dir / "figure.png"
+		output.write_bytes(png)
 		return output
 	monkeypatch.setattr(odp_metafile.slide_lib.libreoffice, "convert_file", convert)
 	content = CONTENT_PREFIX + page("figure", frame(
-		'<draw:image xlink:href="Pictures/legacy.svm"/>'
-		'<draw:image xlink:href="Pictures/preview.png"/>',
+		'<draw:image xlink:href="Pictures/preview.png"/>'
+		'<draw:image xlink:href="Pictures/legacy.svm"/>',
 	)) + CONTENT_SUFFIX
 	input_path = write_odp(tmp_path, content, media={
 		"Pictures/legacy.svm": b"VCLMTF\x01\x00unused-preview-source",
-		"Pictures/preview.png": png_bytes(),
+		"Pictures/preview.png": png_bytes((2, 2)),
 	})
 	assets_dir = tmp_path / "assets"
 	assets_dir.mkdir()
@@ -504,20 +504,21 @@ def test_reader_prefers_metafile_over_preview(tmp_path: pathlib.Path,
 	slide = presentation.slides[0]
 	assert len(slide.data.images) == 1
 	asset = slide.data.images[0]
-	assert asset.asset_path.endswith(".svg")
-	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes().endswith(svg)
+	assert asset.asset_path.endswith(".png")
+	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes() == png
 	source_frame = parse_test_xml(content).find(".//draw:frame", odp_geometry.NS)
 	assert (asset.left, asset.top, asset.width, asset.height) == \
 		odp_geometry.frame_geometry(source_frame, 1)
-	assert not any("source image requires review" in reason for reason in slide.data.review_reasons)
+	assert not any("source image requires review" in reason or "no live text" in reason
+		for reason in slide.data.review_reasons)
 
 
 #============================================
 @pytest.mark.parametrize("member", ["Pictures/legacy.svm", "ObjectReplacements/Object 1"])
-def test_reader_converts_metafile_without_preview(tmp_path: pathlib.Path,
+def test_reader_converts_svm_without_preview(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch, member: str) -> None:
-	"""Preview-less GDI content publishes validated SVG with live text."""
-	svg = b'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100"><text x="5" y="30">Gene</text></svg>'
+	"""An SVM, including an extensionless ODP replacement, stages a validated PNG."""
+	png = png_bytes()
 	def convert(input_path: pathlib.Path, output_dir: pathlib.Path,
 			output_format: str) -> pathlib.Path:
 		with zipfile.ZipFile(input_path) as archive:
@@ -525,9 +526,9 @@ def test_reader_converts_metafile_without_preview(tmp_path: pathlib.Path,
 			root = parse_test_xml(archive.read("content.xml"))
 			image = root.find(".//draw:image", odp_geometry.NS)
 			assert image.get(odp_geometry.qname("xlink", "href")) == "Pictures/figure.svm"
-		assert output_format == "svg"
-		output_path = output_dir / "figure.svg"
-		output_path.write_bytes(svg)
+		assert output_format == "png"
+		output_path = output_dir / "figure.png"
+		output_path.write_bytes(png)
 		return output_path
 
 	monkeypatch.setattr(odp_metafile.slide_lib.libreoffice, "convert_file", convert)
@@ -542,14 +543,14 @@ def test_reader_converts_metafile_without_preview(tmp_path: pathlib.Path,
 	presentation = odp_reader.read_presentation(input_path, assets_dir,
 		pathlib.PurePosixPath("assets/deck"))
 	asset = presentation.slides[0].data.images[0]
-	assert asset.asset_path.endswith(".svg")
-	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes().endswith(svg)
+	assert asset.asset_path.endswith(".png")
+	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes() == png
 
 
 #============================================
 def test_metafile_failure_requires_review_instead_of_raster_fallback(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""A failed vector conversion cannot silently publish the low-resolution preview."""
+	"""A failed SVM conversion requires review even when a preview exists."""
 	def fail(input_path: pathlib.Path, output_dir: pathlib.Path,
 			output_format: str) -> pathlib.Path:
 		raise odp_metafile.slide_lib.libreoffice.LibreOfficeError("conversion unavailable")
@@ -567,7 +568,7 @@ def test_metafile_failure_requires_review_instead_of_raster_fallback(tmp_path: p
 	slide = odp_reader.read_presentation(input_path, assets_dir,
 		pathlib.PurePosixPath("assets/deck")).slides[0]
 	assert not slide.data.images
-	assert any("metafile SVG conversion failed" in reason for reason in slide.data.review_reasons)
+	assert any("metafile PNG conversion failed" in reason for reason in slide.data.review_reasons)
 	assert not list(assets_dir.iterdir())
 
 

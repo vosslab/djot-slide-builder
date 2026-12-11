@@ -398,15 +398,18 @@ Centered Text classifier.
 
 ## Current operational boundary
 
-### Preserve metafile vectors during import
+### Convert metafiles during import
 
-**Decision.** Export original metafiles through the existing component ODG wrapper to SVG instead
-of selecting raster previews. Reuse static SVG validation and native SVG packaging. Report failed
-conversion or missing live text for review.
+**Decision.** Render SVM as PNG and export EMF and WMF as SVG through the component ODG wrapper.
+Use the original embedded figure when a source frame supplies both an original and a raster
+preview. Validate the resulting asset and report failed conversion or missing live text in
+converted SVG for review.
 
-**Why.** Native vectors retain editable labels and sharp diagrams at presentation scale.
+**Why.** Djot can build from common component formats, and SVG retains editable labels and
+sharp diagrams from EMF and WMF at presentation scale.
 
-**Evidence.** The genotype table retains 56 text elements and 34 paths with no bitmap images.
+**Evidence.** An earlier SVG conversion of the genotype table retained 56 text elements and
+34 paths with no bitmap images.
 Actual PDF review exposed spurious RTL flags on Latin runs; a narrow correction restores positions
 while preserving genuine RTL text. Details:
 [metafile_vector_followup.md](archive/metafile_vector_followup.md).

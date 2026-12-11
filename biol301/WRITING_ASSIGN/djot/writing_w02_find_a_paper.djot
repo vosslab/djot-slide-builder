@@ -7,33 +7,14 @@ color-theme: genetics
 ## W2: Find and Choose a Research Paper
 ## Dr. Neil Voss
 
-=== layout: bookend
-
-# Learning Objectives
-
-@body
-
-- Distinguish a primary research paper from a review article.
-- Use PubMed and PubMed Central to find a paper you can read.
-- Check a candidate against the W2 requirements before submitting it.
-
-=== layout: section
-
-# Your Paper Will Carry the Whole Assignment
-
-## Choose one paper that you can return to for W3, W4, W5, and W6.
-
-=== layout: subsection
-
-# Recall the Parts of a Paper
-
 === layout: question-ask
 
-# Can You Name Five Main Sections and Five Other Parts of a Research Paper?
+# What are the parts of a research paper?
 
 @speaker-notes
 
-Ask students to list the parts from memory, then compare with a partner. Collect answers from the room before advancing or opening the sample paper. Ask what each section helps a reader find.
+Ask everyone to write down the parts they remember. Have them compare with a partner, then call
+out what they came up with. Leave the question up and keep the sample paper closed.
 
 === layout: two-panels
 
@@ -61,11 +42,29 @@ Ask students to list the parts from memory, then compare with a partner. Collect
 
 @speaker-notes
 
-Compare both lists with the students' answers. Ask which section they would check for what the authors did and which one reports what the authors found. A journal may use labels such as Experimental Procedures, combine sections, or link supplemental material separately. Students will look for these parts in a real paper during the walkthrough.
+Compare both lists with the students' answers. Then give them the sample paper. Ask where they
+would look to find what the authors did and what they found. Point out that journals can use
+different labels, combine sections, or link supplemental material separately.
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Distinguish a primary research paper from a review article.
+- Use PubMed and PubMed Central to find a paper you can read.
+- Check a candidate against the W2 requirements before submitting it.
+
+=== layout: section
+
+# One Paper for W3–W6
+
+## Choose one paper that you can return to for W3, W4, W5, and W6.
 
 === layout: subsection
 
-# Anatomy in Real Paper Examples
+# Find the Parts in a Paper
 
 === layout: big-image
 
@@ -75,7 +74,7 @@ Compare both lists with the students' answers. Ask which section they would chec
 
 @caption
 
-A useful title tells a reader what the authors studied. What does this comic leave the reader having to guess?
+From the title in the comic, can you tell what the author studied?
 
 @citation
 
@@ -83,7 +82,7 @@ Jorge Cham, PHD Comics. Original W2 slide 5.
 
 === layout: gallery
 
-# Read the Numbers and Symbols
+# What do the numbers next to the names mean?
 
 @gallery
 
@@ -123,7 +122,7 @@ Ask which details the reader can find in the author list and which details requi
 
 @caption
 
-The comic jokes about what authors did. Which parts of the paper identify who contributed and whom to contact?
+Where in the paper can you find who did the work and who to contact?
 
 @citation
 
@@ -137,15 +136,15 @@ Jorge Cham, PHD Comics. Original W2 slide 10.
 
 @caption
 
-The abstract is the paper's compact map: question, approach, key result, and why it matters.
+Look for the question, what the authors did, what they found, and what it means.
 
 @citation
 
-Original W2 source slide 12; PhD Comics image retained locally for this course deck.
+Jorge Cham, PHD Comics. Original W2 slide 12.
 
 === layout: gallery
 
-# Methods Translate Into Actions
+# What did the authors do?
 
 @gallery
 
@@ -154,11 +153,12 @@ Original W2 source slide 12; PhD Comics image retained locally for this course d
 
 @citation
 
-Original W2 source slides 15-16; PhD Comics images retained locally for this course deck.
+Jorge Cham, PHD Comics. Original W2 slides 15–16.
 
 @speaker-notes
 
-The jokes make a serious point: a Methods section records what was done, but its specialized vocabulary can slow a new reader. In W4, students will turn one figure's methods into a step-by-step experimental drawing.
+Pick one line from the comic. What would you need to know to draw that step? In W4, students
+will draw the steps behind one figure.
 
 === layout: big-image
 
@@ -172,7 +172,7 @@ References let a reader trace claims, background, and methods back to their sour
 
 @citation
 
-Original W2 source slide 20; PhD Comics image retained locally for this course deck.
+Jorge Cham, PHD Comics. Original W2 slide 20.
 
 === layout: two-panels
 
@@ -196,7 +196,8 @@ Original W2 source slide 20; PhD Comics image retained locally for this course d
 
 @speaker-notes
 
-This paper becomes the source for later writing assignments. It can be challenging. You have the semester to understand it.
+You have the semester to work through this paper. For W2, make sure you can open it and find
+the Methods, Results, and figures.
 
 === layout: subsection
 
@@ -204,7 +205,7 @@ This paper becomes the source for later writing assignments. It can be challengi
 
 === layout: four-panels
 
-# PubMed and PubMed Central Do Different Jobs
+# PubMed and PubMed Central
 
 @top-left
 
@@ -216,7 +217,7 @@ Search citations, abstracts, and article links. A record can point to a publishe
 
 ## PubMed Central
 
-An archive of full-text biomedical articles. It is a good place to look when you need a free, complete paper.
+An archive where you can read full-text biomedical articles for free.
 
 @bottom-left
 
@@ -236,7 +237,7 @@ NCBI PubMed Help: https://pubmed.ncbi.nlm.nih.gov/help/
 
 === layout: one-panel
 
-# Build a Search You Can Explain
+# What would you type into PubMed?
 
 @body
 
@@ -249,7 +250,7 @@ Start with a biology topic, then add the system or method.
 | How do cells repair damaged DNA? | `DNA repair cells CRISPR` |
 | How do root cells respond to salt? | `plant root cells salt stress` |
 
-Then open the abstract. Do not select a paper only because its title sounds interesting.
+If a title interests you, open the abstract to see what the authors studied.
 
 @speaker-notes
 
@@ -257,15 +258,15 @@ Use quotation marks around an exact phrase only when that phrase matters. Add or
 
 === layout: subsection
 
-# Read Candidates With a Purpose
+# A First Look at the Paper
 
 === layout: one-panel
 
-# Make a First-Pass Reading Map
+# Four Things to Find Before You Choose
 
 @body
 
-Before committing to a full reading, locate four things:
+Skim the abstract and figures. Look for these four things.
 
 1. The biological question in the title, abstract, or introduction
 2. The system and comparison in the Methods or figure legend
@@ -280,15 +281,16 @@ Lebrun (2007), chs. 11-12. Zeiger (2000), ch. 10.
 
 @speaker-notes
 
-This is a screening pass, not a substitute for reading the complete paper. The map helps students decide whether the paper supplies usable material for later assignments. Remind them that a question may be implicit in an abstract, so they can look to the introduction when needed.
+If the abstract leaves the research question unclear, check the last paragraph of the Introduction.
+Ask students to point to a figure they could come back to for W4 and W5.
 
 === layout: two-panels
 
-# Keep Notes That Let You Return to the Paper
+# What to Write Down
 
 @left
 
-*Record the evidence*
+*Save with the PDF*
 
 - Exact article title, authors, year, and DOI
 - Search terms that found the paper
@@ -308,7 +310,8 @@ Lebrun, _Scientific Writing: A Reader and Writer's Guide_ (2007), ch. 5.
 
 @speaker-notes
 
-Students can use a document, reference manager, or notebook. The important feature is that their notes distinguish what the paper says from what they need to learn. A complete citation and DOI prevent a useful source from becoming a lost browser tab.
+A document, reference manager, or notebook will do. Keep the result you found and your questions
+in separate places. Save the DOI so you can find the same paper again.
 
 === layout: one-panel
 
@@ -327,7 +330,8 @@ Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), ch. 
 
 @speaker-notes
 
-This gives students a route when a topic search produces too many broad results. A review can be a productive starting point even though it cannot be the W2 submission.
+If your search brings up too many papers, open a review and pick one of the original studies
+it cites. Check that study against the W2 requirements.
 
 === layout: section
 
@@ -371,7 +375,7 @@ PubMed article-type filters: https://pubmed.ncbi.nlm.nih.gov/help/#filters
 
 @caption
 
-An h-index is a citation summary, not evidence that a particular paper fits W2 or answers its question well.
+The h-index summarizes citations. To decide if a paper fits W2, open it and check its question, methods, and figures.
 
 @citation
 
@@ -379,7 +383,7 @@ Original W2 source slide 23.
 
 @speaker-notes
 
-Do not use a journal name, an impact measure, or a famous author as a shortcut for evaluating a paper. W2 is about whether students can find the methods, results, figures, and a usable biological question.
+Ask where students would look to find the experiment before they choose the paper.
 
 === layout: big-image
 
@@ -424,7 +428,7 @@ Original W2 source slide 32; current resources are https://pubmed.ncbi.nlm.nih.g
 
 @speaker-notes
 
-Use the current sites named earlier in the deck; this historic screenshot is here as a visual reminder of the distinction between a citation database and a full-text archive.
+Open the current sites and show how a PubMed record can link to the full paper in PubMed Central.
 
 === layout: subsection
 
@@ -432,7 +436,7 @@ Use the current sites named earlier in the deck; this historic screenshot is her
 
 === layout: question-ask
 
-# How Can You Tell Whether the Authors Did a Study of Their Own?
+# How can you spot a primary research paper?
 
 === layout: two-panels
 
@@ -451,8 +455,8 @@ Use the current sites named earlier in the deck; this historic screenshot is her
 
 *Review article*
 
-- Synthesizes findings from many studies.
-- Uses many citations to tell the field's story.
+- Summarizes what several studies found.
+- Cites the original studies.
 - Often has no experimental methods or original results.
 - Use this for background.
 
@@ -462,7 +466,7 @@ Searching for the word review can flag a candidate, but it is not enough by itse
 
 === layout: one-panel
 
-# Save the Paper's Identifiers
+# Save the PDF and Citation
 
 @body
 
@@ -475,7 +479,7 @@ As you choose a candidate, save:
 
 @speaker-notes
 
-The DOI identifies the article. The PDF is the submitted assignment item. Saving both lets you return to the record, verify the article, and keep the PDF with the same paper through W3-W6.
+Send the PDF for approval. Keep the DOI with your notes so you can find the record again for W3–W6.
 
 === layout: subsection
 
@@ -483,7 +487,7 @@ The DOI identifies the article. The PDF is the submitted assignment item. Saving
 
 === layout: two-panels
 
-# Walkthrough: One Strong Candidate
+# Search Example: Insulin-Secreting Organoids
 
 @left
 
@@ -509,7 +513,7 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/37106062/
 
 === layout: one-panel
 
-# Follow the Candidate to the Full Paper
+# Open the Full Paper
 
 @body
 
@@ -518,7 +522,7 @@ Huang et al. report a primary research study, *Stomach-derived human insulin-sec
 - Read the abstract in the database record.
 - Open the full text and scroll to the Methods and figures.
 - Download the complete PDF only after you decide that it fits W2.
-- Record the stable identifier for your notes.
+- Save the DOI with your notes.
 
 DOI: https://doi.org/10.1038/s41556-023-01130-y
 
@@ -530,7 +534,7 @@ Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/
 
 === layout: one-panel
 
-# Test Whether the Paper Can Carry W3 Through W6
+# Can you use this paper for W3–W6?
 
 @body
 
@@ -545,22 +549,23 @@ Use the table to compare candidates that meet the W2 requirements.
 
 @speaker-notes
 
-Students do not need to understand every detail at this stage. They need enough evidence to know that the paper offers an experimental path and data they can revisit. A short paper can work if it still has enough experimental detail and figure evidence.
+Ask students to point to one figure and find its methods. A short paper can work if it gives
+them enough detail to draw the experiment and interpret the data.
 
 === layout: prompt
 
-# Candidate Comparison
+# Which paper would you choose?
 
 @prompt
 
-With a partner, compare two papers you found. For each paper, point to evidence for every answer.
+With a partner, compare two papers you found. Show each other where you found your answers.
 
 @examples
 
 - Where are the Methods and Results?
 - What cellular or molecular biology question does it address?
 - Can you obtain a complete PDF?
-- Can it supply a W4/W5 figure and a W6 question?
+- Which figure could you use for W4 and W5? What question could you follow up in W6?
 - Would you use it for the rest of the semester?
 
 === layout: one-panel
@@ -578,7 +583,7 @@ With a partner, compare two papers you found. For each paper, point to evidence 
 
 @speaker-notes
 
-Send the PDF, not a web link and not a printed copy. Follow the current course instructions for the email address and deadline.
+Attach the full PDF to your email. Check the current course instructions for the address and deadline.
 
 === layout: section
 
