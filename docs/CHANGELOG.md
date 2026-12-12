@@ -2,6 +2,18 @@
 
 ### Additions and New Features
 
+- Regenerate the 24 BIOL 301 PDFs, SVGs and bookmarked packet with larger
+  arrowheads matched to each map's palette. Compare the four styles in
+  `output/concept_maps/arrowhead_styles.png`. Add the arrowhead name to
+  `typography_report.csv`. Check all 818 rendered arrowheads against the
+  target bubbles and connecting words.
+
+- Rebuild all 24 BIOL 301 maps and the bookmarked review packet with Atkinson
+  Hyperlegible Next and IBM Plex Sans Condensed from Concept Map Maker. Verify
+  embedded fonts, selectable words, margins and spacing. Save the before and
+  after print sizes in `output/concept_maps/typography_report.csv`. The earlier
+  layout and routing comparisons describe the previous font set.
+
 - Regenerate the 24 BIOL 301 PDFs and matching SVGs with Concept Map Maker's new
   branch placement and arrow refinement. Record the print checks in
   `output/concept_maps/layout_report.csv`, the comparison in `routing_report.csv`
