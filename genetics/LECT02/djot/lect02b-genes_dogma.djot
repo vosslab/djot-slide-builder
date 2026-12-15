@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 2, 2025
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Define genetics, genomics, and a gene.
+- Explain how DNA information becomes a protein.
+- Predict how a mutation can change a protein.
+
 === layout: section
 
 # Define Genetics?
@@ -568,6 +578,16 @@ In the case of a "nonsense" (or chain-termination) mutation, the translation int
 @caption
 
 But a "frameshift" mutation turns the rest of the information into a completely different sequence, resulting in the creation of an entirely different protein.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Genes are DNA sequences that can affect traits through their products.
+- The genetic code connects RNA codons to amino acids.
+- A mutation can change a protein's sequence, amount, or function.
 
 === layout: theend
 

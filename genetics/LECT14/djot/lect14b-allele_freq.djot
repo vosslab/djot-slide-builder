@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Distinguish allele, genotype, and phenotype frequencies.
+- Tell allele, genotype, and phenotype frequencies apart.
 - Count alleles from diploid genotype data.
 - Calculate allele frequencies from population counts.
-- Apply allele counting to the CCR5 and blood-group examples.
+- Use allele counting in the CCR5 and blood-group examples.
 
 === layout: section
 
@@ -362,7 +362,7 @@ color-theme: genetics
 - Diploid individuals contribute two alleles at a locus.
 - Count both alleles in each heterozygote.
 - Allele frequencies sum to one.
-- Genotype frequency and allele frequency are different.
+- Genotype and allele frequencies are different.
 
 === layout: theend
 

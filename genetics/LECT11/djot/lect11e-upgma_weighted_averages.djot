@@ -19,9 +19,9 @@ color-theme: genetics
 @body
 
 - Build a UPGMA tree from a distance matrix.
-- Update distances using every gene in each cluster.
+- Use every gene in each cluster to update distances.
 - Calculate node heights and branch lengths.
-- Explain what the completed tree does and does not preserve.
+- Explain what the completed tree preserves and what it does not.
 
 === layout: section
 
@@ -125,18 +125,6 @@ color-theme: genetics
 - Maximum likelihood and Bayesian methods evaluate trees using models of sequence evolution.
 - The method and its assumptions affect how we read the tree.
 
-=== layout: bookend
-
-# Summary
-
-@body
-
-- Join the closest clusters. New node height = distance / 2.
-- Average all original gene pairs between the two clusters.
-- Branch length = parent height - child height.
-- All root-to-tip paths are equal. Some tree distances differ from the original matrix.
-- UPGMA assumes the same rate of change across lineages.
-
 === layout: one-panel
 
 # References
@@ -145,6 +133,19 @@ color-theme: genetics
 
 - Sokal RR and Michener CD (1958). A statistical method for evaluating systematic relationships. University of Kansas Science Bulletin 38: 1409-1438.
 - Felsenstein J (2004). Inferring Phylogenies. Sinauer Associates.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Join the closest clusters. New node height = distance / 2.
+- Average the original distances for all gene pairs across the two clusters.
+- Branch length = parent height - child height.
+- UPGMA gives all root-to-tip paths the same length.
+- Some tree distances differ from the original matrix.
+- UPGMA assumes a constant rate across lineages.
 
 === layout: theend
 

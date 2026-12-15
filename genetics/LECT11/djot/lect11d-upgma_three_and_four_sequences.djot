@@ -21,7 +21,7 @@ color-theme: genetics
 - Read one half of a symmetric distance matrix.
 - Build a UPGMA tree from sequence distances.
 - Calculate cluster distances, node heights, and branch lengths.
-- Check fitted tree distances against the original matrix.
+- Compare distances in a fitted tree with the original matrix.
 
 === layout: section
 
@@ -86,9 +86,9 @@ color-theme: genetics
 
 @body
 
-- A symmetric distance matrix lists each pair twice; read one half.
+- A symmetric distance matrix repeats every pair. Read one half.
 - UPGMA joins the closest clusters using average distances.
-- A new node height is half the join distance; subtract child height for each branch.
+- A new node height is half the join distance. Subtract child height for each branch.
 - UPGMA assumes a constant rate across lineages. Its tree summarizes the original distances.
 
 === layout: theend

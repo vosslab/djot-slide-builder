@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 22, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Break a multi-gene cross into one-gene questions.
+- Count possible gametes and offspring genotypes.
+- Use independent assortment to calculate complex cross outcomes.
+
 === layout: one-panel
 
 
@@ -262,6 +272,16 @@ Example seven-gene group-work table: Larry and Marge.
 @caption
 
 Example seven-gene group-work table: Jerry and Karla.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Start with one gene at a time.
+- Multiply the possibilities for unlinked genes.
+- A large cross is manageable when you organize the steps.
 
 === layout: theend
 

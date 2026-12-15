@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 15, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Find genotype information in a raw SNP-data file.
+- Use SNP combinations to infer an ABO blood type.
+- Explain why genetic data can reveal information about relatives.
+
 === layout: one-panel
 
 # Chapter 2 Outline
@@ -293,6 +303,16 @@ color-theme: genetics
 @body
 
 ![Slide image 15](assets/lect03e-genotyping_2/image_015.png)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Direct-to-consumer tests provide selected SNP results, not every genetic answer.
+- Several SNPs together can help predict ABO blood type.
+- Genetic data can reveal information about you and your relatives.
 
 === layout: theend
 

@@ -12,6 +12,16 @@ color-theme: genetics
 
 ## October 20, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare observed offspring counts with counts predicted by a hypothesis.
+- Calculate a chi-square statistic and degrees of freedom.
+- Use a p-value to decide whether to reject the null hypothesis.
+
 === layout: one-panel
 
 # *Chi-Square (&chi;^2^) Test*
@@ -725,6 +735,16 @@ Number of observations: 4 rows
 Degree of Freedom: 4 - 1 = 3
 
 === include: youtube_chi_squared_test.djot
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Chi-square measures the difference between observed and expected counts.
+- The null hypothesis supplies the expected counts.
+- Reject the null hypothesis only when the result is unlikely under that hypothesis.
 
 === layout: theend
 

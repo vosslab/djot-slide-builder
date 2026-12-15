@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 22, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain the paired-factor principle and the principle of dominance.
+- Distinguish genotype from phenotype.
+- Use allele notation to identify homozygotes and heterozygotes.
+
 === layout: one-panel
 
 # Mendel's Four Principles of Heredity
@@ -571,6 +581,16 @@ hidden: true
 - the dominant allele
 - completely masks
 - the recessive allele
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Each genotype has two alleles for a character.
+- Under complete dominance, a heterozygote has the dominant phenotype.
+- Genotype names the allele pair. Phenotype names what you observe.
 
 === layout: theend
 

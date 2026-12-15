@@ -20,16 +20,16 @@ is a short extension about an unknown parental genotype. Keep the same four-alle
 through the addition and multiplication sections. The large squares are discussion surfaces.
 Skip the gray-bordered study references during class unless needed.
 
-=== layout: one-panel
+=== layout: bookend
 
 # Learning Objectives
 
 @body
 
 - Explain when probabilities can be [added]{color=blue} without counting an outcome twice
-- Use [multiplication]{color=orange} to calculate a gamete combination
+- Use [multiplication]{color=orange} for a gamete combination
 - Combine both rules to predict an F&#x2082; genotype ratio
-- Explain how known information changes a probability
+- Update a probability when you know more
 
 @speaker-notes
 
@@ -975,16 +975,16 @@ The denominator must be greater than zero.
 Before observing the child, the child's probability remains one-quarter.
 Skip during class unless students ask about this extension.
 
-=== layout: one-panel
+=== layout: bookend
 
-# Summary: context before calculation
+# Key Takeaways
 
 @body
 
 - Define the event and the population
-- [OR: add; subtract shared outcomes]{color=blue}
-- [AND: multiply; check independence]{color=orange}
-- Given: restrict to the known group
+- [OR: add, then subtract shared outcomes]{color=blue}
+- [AND: multiply. For dependent events, use a conditional probability.]{color=orange}
+- Given: use only the known group
 - Check totals against the biology
 
 @speaker-notes

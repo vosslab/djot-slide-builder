@@ -485,9 +485,9 @@ d = 6 map units
 
 @body
 
-- Genetic maps use recombination in offspring; physical maps use sequence distances in base pairs.
-- Parental types are the most frequent classes in the linkage examples.
-- A recombination frequency of 1% corresponds to one map unit, or one centimorgan.
+- Genetic maps use recombination rates in offspring. Physical maps use DNA sequence distance in base pairs.
+- In these linkage examples, parental types are the most frequent classes.
+- A recombination frequency of 1% equals one map unit, or one centimorgan.
 - Multiple crossovers can make recombination frequencies underestimate map distances.
 
 === layout: theend

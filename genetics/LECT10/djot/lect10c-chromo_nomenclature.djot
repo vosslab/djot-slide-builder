@@ -338,10 +338,10 @@ Homework notation: *47,+21,XY* -- same example, different order
 
 @body
 
-- [*p*]{color=#B74300}: short arm; [*q*]{color=#B74300}: long arm
-- [*Address*]{color=#24578F}: [*chromosome*]{color=#D40000}, [*arm*]{color=#B74300}, [*region*]{color=#007A00}, [*band*]{color=#003FFF}, [*subband*]{color=#A719DB}
-- Same [*arm*]{color=#B74300}: higher [*band*]{color=#003FFF} numbers farther from the centromere
-- [*Karyotype*]{color=#24578F}: total, sex chromosomes, chromosome change
+- [*p*]{color=#B74300} is the short arm. [*q*]{color=#B74300} is the long arm.
+- A chromosome [*address*]{color=#24578F} lists the [*chromosome*]{color=#D40000}, [*arm*]{color=#B74300}, [*region*]{color=#007A00}, [*band*]{color=#003FFF}, and [*subband*]{color=#A719DB}.
+- On the same [*arm*]{color=#B74300}, higher [*band*]{color=#003FFF} numbers are farther from the centromere.
+- *Karyotype notation* records the total, sex chromosomes, and chromosome changes.
 
 === layout: theend
 

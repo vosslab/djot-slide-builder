@@ -10,14 +10,14 @@
 
 ## Sept 29, 2026
 
-=== layout: one-panel
+=== layout: bookend
 
 # Learning Objectives
 
 @body
 
-- Combine alternative genotype routes
-- Calculate probabilities given a phenotype
+- Add alternative genotype routes
+- Calculate probabilities within a phenotype group
 - Adjust gamete frequencies for unequal success
 - Predict offspring from selected parents
 
@@ -437,14 +437,14 @@ Connect the objectives to mixed parental genotypes, selected round seeds, and un
 
 ![Slide image 9](assets/lect05e-probability_problems/image_008.png)
 
-=== layout: one-panel
+=== layout: bookend
 
-# Summary: choose the reference group
+# Key Takeaways
 
 @body
 
 - [Multiply within a route]{color=orange}; [add exclusive routes]{color=blue}
-- Given a phenotype: restrict the reference group
+- Given a phenotype, use only that group
 - Use successful-pollen frequencies
 - Weight each parental genotype by its probability
 

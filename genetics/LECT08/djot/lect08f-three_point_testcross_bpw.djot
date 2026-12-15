@@ -19,7 +19,7 @@ color-theme: genetics
 
 @body
 
-- Identify parental genotypes from offspring counts.
+- Identify parental types from offspring counts.
 - Classify recombinants one gene pair at a time.
 - Calculate all three pairwise recombination frequencies.
 - Determine gene order and place map intervals.
@@ -1114,7 +1114,7 @@ Pairwise answer fields use recombinant percentages. The 50 cM map length is not 
 - Start with the two most frequent offspring classes.
 - Cover one gene and classify each remaining pair separately.
 - Sum recombinants, divide by total offspring, and multiply by 100.
-- Use all three results to place the genes.
+- Use all three results to place the genes in order.
 - Double crossovers can make outer-pair recombination smaller than the mapped interval sum.
 
 

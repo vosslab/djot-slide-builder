@@ -15,8 +15,8 @@ color-theme: genetics
 
 @body
 
-- Distinguish overlap from independence
-- Choose [addition]{color=blue} or [multiplication]{color=#9f5600}
+- Tell whether two events can happen together and whether they are independent.
+- Choose the [addition]{color=blue} or [multiplication]{color=#9f5600} rule for a problem.
 
 === layout: definitions
 
@@ -110,9 +110,9 @@ independence lets us replace P(C|B) with P(C).
 
 @body
 
-- [OR: add probabilities; subtract any overlap]{color=blue}
-- [AND: multiply; account for dependence]{color=#9f5600}
-- Read "given" as a restriction on possible outcomes
+- [For OR, add the probabilities and subtract any overlap.]{color=blue}
+- [For AND, multiply. If the events depend on each other, use the conditional probability.]{color=#9f5600}
+- "Given" tells you which outcomes you can still count.
 
 === layout: theend
 

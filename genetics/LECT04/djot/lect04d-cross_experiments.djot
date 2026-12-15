@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 22, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Identify the P, F1, and F2 generations in a cross.
+- Distinguish true-breeding, hybrid, and heterozygous organisms.
+- Explain what a testcross can reveal.
+
 === layout: one-panel
 
 # Terminology for Cross Experiments
@@ -203,6 +213,16 @@ color-theme: genetics
   - Three characters is a trihybrid cross, etc.
 - Backcross\: hybrid organisms (F1) are crossed with one of the parental (P) genotypes
 - Reciprocal cross\: swapping the traits of the male and female in a cross.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A cross can follow alleles through generations.
+- A testcross pairs an unknown genotype with a homozygous recessive individual.
+- Use the offspring's traits to infer which alleles the unknown parent passed on.
 
 === layout: theend
 

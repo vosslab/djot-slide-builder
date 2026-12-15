@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Distinguish nonrandom mating and inbreeding.
-- Relate inbreeding to homozygous genotype frequencies.
+- Explain how inbreeding changes homozygous genotype frequencies.
 - Trace common ancestors through a pedigree.
 - Calculate an inbreeding coefficient using closed loops.
 
@@ -648,9 +648,9 @@ The [Closed Loop Method]{color=red} for Calculating the [Coefficient of Inbreedi
 
 @body
 
-- Related parents can transmit alleles from a common ancestor.
+- Related parents can carry alleles from the same common ancestor.
 - Inbreeding increases homozygosity.
-- Pedigree loops identify common ancestral paths.
+- Pedigree loops trace paths to common ancestors.
 - Count each valid path when calculating the coefficient.
 
 === layout: theend

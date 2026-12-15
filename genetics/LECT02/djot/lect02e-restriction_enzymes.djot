@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 2, 2025
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Recognize a DNA palindrome.
+- Explain how a restriction enzyme recognizes and cuts a DNA sequence.
+- Predict the DNA fragments made when an enzyme cuts a sequence.
+
 === layout: one-panel
 
 # Chapter 2 Outline
@@ -902,6 +912,16 @@ Native reconstruction needed: 33 positioned diagram labels.
 @body
 
 ![Slide image 18](assets/lect02e-restriction_enzymes/image_018.png)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Restriction enzymes recognize specific DNA sequences.
+- Many recognition sequences are palindromes.
+- A restriction map shows where an enzyme cuts DNA.
 
 === layout: theend
 

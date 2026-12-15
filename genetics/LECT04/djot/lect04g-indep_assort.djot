@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 22, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain Mendel's law of independent assortment.
+- List the gametes a multi-gene genotype can make.
+- Predict offspring ratios for unlinked genes.
+
 === layout: one-panel
 hidden: true
 
@@ -535,6 +545,16 @@ Native reconstruction needed: 83 positioned diagram labels.
 @right
 
 - With independent assortment, the expected ratio of phenotypes in a trihybrid cross is obtained by multiplying the three independent 3 \: 1 ratios of the dominant and recessive phenotypes.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Unlinked genes can assort independently into gametes.
+- Count the heterozygous genes to find the number of possible gametes.
+- Multiply the separate ratios to predict a multi-gene cross.
 
 === layout: theend
 

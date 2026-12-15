@@ -12,6 +12,17 @@ color-theme: biotechnology
 
 Sample company claims are historical student proposals, not validated scientific results.
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Connect a specific problem, biological mechanism, and product.
+- Separate published evidence from your proposed results.
+- Identify the customer, alternatives, and next milestone.
+- Write a readable executive summary and complete business plan.
+
 === layout: six-panels
 
 # Nice logo. What does the company do?
@@ -45,17 +56,6 @@ Sample company claims are historical student proposals, not validated scientific
 Opening prompt: pick one logo. What product do you expect? What biology would have to work?
 These are logos from the supplied student plans. Use the company names throughout the lecture; omit student identities.
 Historical student proposals are used to discuss writing and design; their claims are not presented as verified outcomes.
-
-=== layout: one-panel
-
-# Learning Objectives
-
-@body
-
-- Connect a specific problem, biological mechanism, and product.
-- Distinguish published evidence from a proposed result.
-- Identify the customer, alternatives, and next milestone.
-- Build a readable executive summary and a complete business plan.
 
 === layout: two-panels
 

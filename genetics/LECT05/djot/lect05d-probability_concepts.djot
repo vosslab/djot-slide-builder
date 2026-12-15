@@ -10,13 +10,13 @@
 
 ## Sept 29, 2026
 
-=== layout: one-panel
+=== layout: bookend
 
 # Learning Objectives
 
 @body
 
-- Distinguish overlap from independence
+- Distinguish overlapping events from independent events
 - Choose [addition]{color=blue} or [multiplication]{color=orange}
 - Predict offspring probabilities from gamete frequencies
 - Interpret a conditional probability
@@ -446,16 +446,16 @@ Introduce the opening challenge before defining the rules used to solve it.
 - [General Addition Rule]{color=blue}\: if two events, A and B, are NOT mutually exclusive, then\:
   - [P(A or B) = P(A) + P(B) &ndash; P(A and B)]{color=blue}
 
-=== layout: one-panel
+=== layout: bookend
 
-# Summary: check the rule's condition
+# Key Takeaways
 
 @body
 
-- [OR: add probabilities; subtract any overlap]{color=blue}
-- [AND: multiply; account for dependence]{color=orange}
+- [OR: add probabilities, then subtract any overlap]{color=blue}
+- [AND: multiply. For dependent events, use a conditional probability.]{color=orange}
 - Use frequencies among successful gametes
-- Read "given" as a restriction on possible outcomes
+- "Given" tells you which outcomes you can still count
 
 @speaker-notes
 

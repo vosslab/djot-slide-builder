@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 15, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Define a SNP and explain how SNP chips read genotypes.
+- Compare what genome, exome, and SNP-chip tests cover.
+- Explain why genetic ancestry results depend on the comparison data.
+
 === layout: one-panel
 
 # Chapter 2 Outline
@@ -568,6 +578,16 @@ Updated results. East Asian & Native American at 99.2%.
 @right
 
 ![Slide image 46](assets/lect03d-genotyping_1/image_046.png)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A SNP is a one-base difference at a specific genomic position.
+- SNP chips test selected positions. They do not sequence a whole genome.
+- Ancestry estimates depend on the people and populations used for comparison.
 
 === layout: theend
 

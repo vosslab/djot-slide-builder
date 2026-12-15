@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Choose gene copies that address a species comparison.
+- Choose gene copies that can answer a species-comparison question.
 - Explain why sequence regions change at different rates.
 - Use a calibrated rate to estimate time since divergence.
 - Explain why a gene history may differ from a species history.
@@ -683,10 +683,10 @@ This slide is the reusable calculation reference. Gene ancestry and species ance
 @body
 
 - Sequence differences need a calibrated rate to become a time estimate.
-- Compare gene copies with the history you want to study.
+- Choose gene copies that fit the history you want to study.
 - Different sequences and lineages can change at different rates.
 - Two branches contribute to a present-day pairwise distance.
-- A gene common ancestor and a species split can have different dates.
+- A gene common ancestor can predate a species split.
 
 === layout: theend
 

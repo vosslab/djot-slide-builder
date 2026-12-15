@@ -23,6 +23,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Add the rendering date/time, including seconds and time zone, to slide 1 and the final THE END.
   Use small IBM Plex Sans Condensed type that blends into the background and stays clear of
   the ending outline so I can tell whether the deck has been updated (November 17, 2026).
+- End every complete deck with a visible `THE END` slide. Slide fragments use the assembled
+  deck's closer.
 
 - By "fully formed" I mean condensed chromosomes. Uncondensed, stringy DNA in early
   prophase should use simple paths without the full BPQ polish. Keep SVG files smaller

@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Classify tetrads using the given parental cross.
+- Classify tetrads from the parental allele combinations.
 - Test linkage before calculating map distance.
 - Work through linked and unlinked examples.
 
@@ -47,7 +47,7 @@ $$
 
 @body
 
-- Use parental allele combinations to classify tetrads, not the size of a set.
+- Classify each tetrad by parental allele combinations before looking at the counts.
 - The linked A-B example gives 20 cM; its observed RF is 18%.
 - The D-E example is unlinked: [PD]{color=#935D00} and [NPD]{color=#007A00} are approximately equal.
 - Do not apply the linked-gene map correction to the unlinked example.

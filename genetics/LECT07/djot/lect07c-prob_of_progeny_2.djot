@@ -12,6 +12,16 @@ color-theme: genetics
 
 ## October 20, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Use the binomial distribution for exact offspring counts.
+- Calculate outcomes from monohybrid and dihybrid crosses.
+- Separate the probability of one outcome from the number of ways it can occur.
+
 === layout: section
 
 # Challenge Problem #2
@@ -457,6 +467,16 @@ $$
     - [https\://youtu.be/v9Evg2tBdRk](https://youtu.be/v9Evg2tBdRk)
   - Probability\:
     - [https\://youtu.be/xSc4oLA9e8o](https://youtu.be/xSc4oLA9e8o)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Start with the probability of one offspring outcome.
+- Count the arrangements that give the same outcome.
+- Multiply the two values to find the probability of the exact result.
 
 === layout: theend
 

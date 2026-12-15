@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 2, 2025
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how agarose gel electrophoresis separates DNA fragments.
+- Predict which DNA fragments move farther through a gel.
+- Use fragment sizes to interpret a restriction map.
+
 === layout: one-panel
 
 # Chapter 2 Outline
@@ -361,6 +371,16 @@ Negatively charged DNA moves toward the positive pole. Bands become visible afte
 @bottom
 
 ![Slide image 20](assets/lect02f-dna_electrophoresis/afeI_nheI_mapping_gel.drawn.svg)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- DNA fragments move through a gel because DNA is negatively charged.
+- Smaller fragments usually move farther than larger fragments.
+- Fragment sizes can reveal where restriction enzymes cut DNA.
 
 === layout: theend
 

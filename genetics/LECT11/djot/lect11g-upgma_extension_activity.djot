@@ -18,8 +18,8 @@ color-theme: genetics
 
 @body
 
-- Build a second six-gene UPGMA tree independently.
-- Update distances using all original pairs across clusters.
+- Independently build a second six-gene UPGMA tree.
+- Use all original pairs across clusters to update distances.
 - Keep fractional cluster averages until the final calculation.
 - Check node heights and every branch length.
 
@@ -90,8 +90,8 @@ New branches use the current join color. Earlier branches keep their colors.
 
 - Join the closest clusters and update the matrix after each merge.
 - Use half the join distance for the new node height.
-- Subtract child height from parent height for each branch.
-- Compare distances along tree paths with the original distances.
+- For each branch, subtract child height from parent height.
+- Compare tree-path distances with the original distances.
 
 === layout: theend
 

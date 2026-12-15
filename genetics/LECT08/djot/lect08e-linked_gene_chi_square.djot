@@ -20,7 +20,7 @@ color-theme: genetics
 
 - Predict the testcross ratio for two unlinked genes.
 - Calculate expected counts and chi-square statistics.
-- Use df and a critical value to test the null.
+- Use degrees of freedom and a critical value to test the null hypothesis.
 - Compare linkage evidence across sample sizes.
 
 === layout: section
@@ -321,7 +321,7 @@ Under unlinked conditions we would expect the numbers to come closer to the 2250
 
 - For two unlinked genes, a dihybrid testcross has an expected offspring ratio of 1:1:1:1.
 - Chi-square compares observed and expected counts across the four offspring classes.
-- Four classes give three degrees of freedom; compare the statistic with the critical value.
+- Four classes give three degrees of freedom. Compare the statistic with the critical value.
 - The same proportional differences can provide stronger evidence against the null hypothesis with more offspring.
 
 === layout: theend

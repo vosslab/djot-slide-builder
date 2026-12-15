@@ -1,3 +1,12 @@
+## 2026-12-15
+
+### Fixes and Maintenance
+
+- Use plain language for Learning Objectives and Key Takeaways. Fill in missing objectives and
+  takeaways in numbered content decks, with objectives on slide 2 and takeaways one slide before
+  the end.
+- Show THE END in Biotechnology 04B and add the missing closer to Genetics 07A2.
+
 ## 2026-12-11
 
 ### Additions and New Features

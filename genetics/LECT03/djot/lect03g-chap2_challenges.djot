@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 15, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Use DNA bands at two loci to test possible parent pairs.
+- Trace which parent could supply each allele.
+- Rule out a pair that cannot account for both alleles in the child.
+
 === layout: section
 
 # Review Challenge Problems
@@ -91,6 +101,16 @@ If each locus is a single gene, the father in A would have to supply both allele
 *Answer: C.*
 
 ![DNA profiles for parent pairs A-E and victim X at two loci](assets/lect03g-chap2_challenges/parent-pair-profiles.drawn.svg)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A child inherits one allele at each locus from each parent.
+- Test each locus before choosing a possible parent pair.
+- Exclude a pair when it cannot account for the child's alleles.
 
 === layout: theend
 

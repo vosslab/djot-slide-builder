@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Build a gene tree from the worksheet distance matrix.
+- Build a gene tree using the worksheet distance matrix.
 - Update cluster distances after each merge.
 - Calculate node heights and branch lengths.
 - Explain how the tree summarizes the distances.
@@ -116,8 +116,8 @@ New branches use the current join color. Earlier branches keep their colors.
 
 - Join the closest clusters and update the matrix after each merge.
 - Use half the join distance for the new node height.
-- Subtract child height from parent height for each branch.
-- Compare distances along tree paths with the original distances.
+- For each branch, subtract child height from parent height.
+- Compare tree-path distances with the original distances.
 
 === layout: theend
 

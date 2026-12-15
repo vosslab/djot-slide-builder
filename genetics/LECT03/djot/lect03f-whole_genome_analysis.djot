@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 15, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how whole-genome shotgun sequencing assembles a genome.
+- Compare genome sequencing, exome sequencing, and SNP-chip testing.
+- Describe why genome size and gene number are different measures.
+
 === layout: one-panel
 
 # Chapter 2 Outline
@@ -270,6 +280,16 @@ color-theme: genetics
 - [Family Tree DNA](https://www.familytreedna.com/)
 - [AncestryDNA](https://www.ancestry.com/)
 - [SNPedia](https://www.snpedia.com/)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A genome sequence includes coding and noncoding DNA.
+- Exome sequencing focuses on protein-coding regions.
+- Different tests cover different amounts of the genome at different costs.
 
 === layout: theend
 

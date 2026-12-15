@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Calculate expected genotype counts from allele frequencies.
+- Calculate expected genotype counts using allele frequencies.
 - Complete a chi-square calculation for population data.
 - Choose degrees of freedom for the worked examples.
 - Interpret observed differences from Hardy-Weinberg expectations.
@@ -475,10 +475,10 @@ color-theme: genetics
 
 @body
 
-- Expected counts equal genotype frequency times sample size.
-- Chi-square compares observed counts with expected counts.
+- Expected count = genotype frequency x sample size.
+- Use chi-square to compare observed and expected counts.
 - Degrees of freedom depend on the model being tested.
-- Interpret the result in the context of the population.
+- Interpret the result in the population's context.
 
 === layout: theend
 

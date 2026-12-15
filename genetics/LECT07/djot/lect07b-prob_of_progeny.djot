@@ -12,6 +12,16 @@ color-theme: genetics
 
 ## October 20, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Use probability to predict progeny outcomes.
+- Calculate combinations with factorials and binomial coefficients.
+- Apply the binomial distribution to genetic crosses.
+
 === layout: one-panel
 
 # *Probability in predictions of progeny distribution*
@@ -571,6 +581,16 @@ Assume that each child has an equal likelihood of being a boy or a girl.
     - [https\://youtu.be/v9Evg2tBdRk](https://youtu.be/v9Evg2tBdRk)
   - Probability\:
     - [https\://youtu.be/xSc4oLA9e8o](https://youtu.be/xSc4oLA9e8o)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Chance affects which gametes combine and which offspring appear.
+- Use factorials and binomial coefficients to count possible arrangements.
+- The binomial distribution predicts the chance of an exact outcome.
 
 === layout: theend
 

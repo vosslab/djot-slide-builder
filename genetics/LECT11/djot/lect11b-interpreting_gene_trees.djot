@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Identify which sequences are most closely related.
-- Recognize the same relationships when branches are rotated.
-- Add branch lengths to find the distance between two tips.
-- Recognize when a tree leaves the branching order uncertain.
+- Identify the most closely related sequences.
+- Recognize the same relationships after rotating branches.
+- Use branch lengths to find the distance between two tips.
+- Identify when a tree does not resolve the branching order.
 
 === layout: two-panels
 
@@ -338,11 +338,11 @@ https://en.wikipedia.org/wiki/Polytomy
 
 @body
 
-- Find shared ancestors by following branches from the tips toward the root.
-- More recent shared ancestors indicate closer relationships.
-- Rotating branches keeps the same relationships.
+- Follow branches from the tips toward the root to find shared ancestors.
+- A more recent shared ancestor means a closer relationship.
+- Rotating a branch leaves the relationships unchanged.
 - A polytomy can leave the order of splits uncertain.
-- Add branch lengths along a path to find the distance between two tips.
+- Add branch lengths along the path to find the distance between two tips.
 
 === layout: theend
 

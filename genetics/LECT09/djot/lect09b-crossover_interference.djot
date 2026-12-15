@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Identify reciprocal double-crossover types in a test cross.
-- Calculate expected doubles, coincidence, and interference.
+- Calculate the expected number of double crossovers, coincidence, and interference.
 - Explain why outer-pair recombination differs from map length.
 
 === layout: section
@@ -130,9 +130,9 @@ Here: 25% physical length; 3/107 = 2.8% map length. A cM is not a fixed DNA leng
 
 @body
 
-- Use adjacent interval probabilities to predict independent doubles.
-- Multiply by all offspring to turn the expected fraction into a count.
-- Coincidence is observed / expected; interference is one minus coincidence.
+- If crossovers are independent, multiply the two interval probabilities to get the expected fraction of double crossovers.
+- Expected double-crossover count = expected fraction &times; total offspring.
+- Coincidence is the observed double-crossover count divided by the expected count. Interference is one minus coincidence.
 - Positive interference means fewer doubles than independence predicts.
 
 === layout: theend

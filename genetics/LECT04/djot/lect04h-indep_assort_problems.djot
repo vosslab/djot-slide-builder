@@ -9,6 +9,16 @@ color-theme: genetics
 ## Dr. Neil Voss
 ## Sept 22, 2026
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- List gametes from genotypes with several unlinked genes.
+- Use the multiplication rule for multi-gene crosses.
+- Solve genotype and phenotype-ratio problems without a huge Punnett square.
+
 === layout: section
 
 # A Problem of Two Genes
@@ -390,6 +400,16 @@ color-theme: genetics
   - AbCDeFg
   - AbcDEFg
   - AbcDeFg
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Homozygous gene pairs make one kind of gamete. Heterozygous pairs make two.
+- Multiply the choices for each gene to count possible gametes.
+- The forked-line method keeps a multi-gene cross manageable.
 
 === layout: theend
 

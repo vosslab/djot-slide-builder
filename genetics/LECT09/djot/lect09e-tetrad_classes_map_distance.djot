@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Distinguish crossover histories from observed tetrad classes.
+- Distinguish crossover histories from tetrad classes.
 - Use [PD]{color=#935D00} and [NPD]{color=#007A00} counts to recognize linkage.
-- Explain the different weights in recombination frequency and map distance.
+- Explain why recombination frequency and map distance weight tetrad classes differently.
 
 === layout: definitions
 
@@ -461,10 +461,10 @@ Unlinked genes can also give [TT]{color=#A719DB}. Test linkage by comparing [PD]
 
 @body
 
-- [PD]{color=#935D00}, [NPD]{color=#007A00}, and [TT]{color=#A719DB} describe the four observed spores; NCO, SCO, and DCO describe exchanges.
-- Double crossovers can give [PD]{color=#935D00}, [TT]{color=#A719DB}, or [NPD]{color=#007A00}.
-- Observed RF counts recombinant spores; corrected map distance estimates exchanges.
-- Use counts throughout: half [TT]{color=#A719DB} plus three [NPD]{color=#007A00}, divided by total tetrads, times 100.
+- [PD]{color=#935D00}, [NPD]{color=#007A00}, and [TT]{color=#A719DB} name tetrad classes. NCO, SCO, and DCO name crossover histories.
+- A double crossover can produce [PD]{color=#935D00}, [TT]{color=#A719DB}, or [NPD]{color=#007A00}.
+- Observed RF counts recombinant spores. Corrected map distance estimates crossover events.
+- For map distance, calculate one-half [TT]{color=#A719DB} plus three [NPD]{color=#007A00}, divide by total tetrads, then multiply by 100.
 
 === layout: theend
 

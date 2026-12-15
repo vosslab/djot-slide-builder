@@ -21,7 +21,7 @@ color-theme: genetics
 - Identify parental offspring in a three-point testcross.
 - Classify parental and recombinant progeny.
 - Calculate distances from non-parental progeny.
-- Determine gene order from pairwise distances.
+- Use pairwise distances to determine gene order.
 
 === layout: section
 
@@ -621,10 +621,10 @@ d = 18.0 map units
 
 @body
 
-- Start with the parental genotype and examine one pair of genes at a time.
+- Start with the parental genotypes and examine one pair of genes at a time.
 - Cover the third gene while classifying parental and non-parental combinations.
 - Sum non-parental progeny, divide by total progeny, and multiply by 100% for map distance.
-- Use pairwise distances to determine gene order.
+- Use pairwise distances to find gene order.
 
 === layout: theend
 

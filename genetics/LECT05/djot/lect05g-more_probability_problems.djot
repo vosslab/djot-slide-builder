@@ -10,16 +10,16 @@
 
 ## Sept 29, 2026
 
-=== layout: one-panel
+=== layout: bookend
 
 # Learning Objectives
 
 @body
 
-- Normalize unequal pollen contributions
+- Adjust for unequal pollen contributions
 - Build a weighted Punnett square
 - Infer genotypes among selected offspring
-- Predict outcomes of their testcrosses
+- Predict testcross outcomes for selected offspring
 
 @speaker-notes
 
@@ -215,15 +215,15 @@ This practice deck revisits weighted pollen and selection of round seeds. The bo
 
 ![Slide image 5](assets/lect05g-more_probability_problems/image_004.png)
 
-=== layout: one-panel
+=== layout: bookend
 
-# Summary: use the relevant group
+# Key Takeaways
 
 @body
 
 - Unequal pollen success changes gamete frequencies
 - [Multiply cell probabilities]{color=orange}; [add matching outcomes]{color=blue}
-- Selected round offspring: &#x2153; RR, &#x2154; Rr
+- Among selected round offspring: &#x2153; RR, &#x2154; Rr
 - Testcross predictions depend on the selected mix
 
 @speaker-notes
