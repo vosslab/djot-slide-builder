@@ -40,8 +40,10 @@ working base that still needs course-topic and slide-by-slide instructor review 
 - Keep existing `biol301/WRITING_ASSIGN/` material and all other course trees unchanged.
 - Each course has three exams: two during the semester and one in finals week. Spring 2024 BIOL
   301 announcements place exams Thu Feb 15 between lectures 9 (Tue Feb 13) and 10 (Tue Feb 20),
-  and Thu Mar 21 between lectures 16 (Tue Mar 19) and 17 (Tue Mar 26). Follow that pattern in 2027:
-  the inferred exam Thursdays are Feb 18 and Mar 25, with no deck or lecture number for either exam.
+  and Thu Mar 21 between lectures 16 (Tue Mar 19) and 17 (Tue Mar 26). The second exam card has
+  stale February text in its heading and finish date, but explicitly gives Thu Mar 21 as the opening
+  date. Follow that placement in 2027: the inferred exam Thursdays are Feb 18 and Mar 25, with no
+  deck or lecture number for either exam.
   Spring 2026 Biochemistry announcements list exams Thu Feb 19 between lectures 4 (Feb 12) and 5
   (Feb 26), and Thu Apr 2 between lectures 8 (Mar 26) and 9 (Apr 9). Follow that weekly pattern in
   2027: full exam weeks containing Thu Feb 18 and Thu Apr 1, with no deck or lecture number for
@@ -91,6 +93,10 @@ slide-by-slide conversion checklist, map all lecture topics to class dates, sele
 content, confirm the inferred semester exam dates, clear importer review markers, or claim
 classroom-ready ODP/PDF output. Future course-topic and visual review can complete those items
 against the Spring 2027 teaching schedule.
+
+Current import coverage is 58/63 BIOL 301 and 45/49 Biochemistry lecture ODPs. The five BIOL 301
+and four Biochemistry blockers are listed in the course review notes, so acceptance criterion 1 is
+not met yet.
 
 ## Execution and verification
 
