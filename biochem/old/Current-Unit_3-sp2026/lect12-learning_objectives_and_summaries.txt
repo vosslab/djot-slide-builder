@@ -1,0 +1,81 @@
+============================================================
+Lecture 12 - Learning Objectives and Summary Bullet Points
+============================================================
+
+------------------------------------------------------------
+lect12b - Sensory Systems 1: Intro and Smell
+------------------------------------------------------------
+
+Learning Objectives:
+- List the five major senses and classify their receptors as photo-, mechano-, or chemoreceptors.
+- Describe the GPCR signaling cycle and its role in sensory transduction.
+- Outline the olfactory signal-transduction cascade from odorant binding to neural signal.
+- Explain how combinatorial activation of odorant receptors encodes a smell's chemical identity.
+
+Summary Points:
+- Touch, taste, sight, smell, and hearing are the five senses, and many use GPCR-based signal transduction.
+- A GPCR is a 7-transmembrane receptor that activates a heterotrimeric G protein, switching it from GDP-bound (off) to GTP-bound (on).
+- Active G protein stimulates effectors such as adenylyl cyclase to generate second messengers like cAMP, amplifying the signal through a kinase cascade.
+- Olfaction occurs in the olfactory epithelium where ~1 million sensory neurons project cilia into mucus and connect to the olfactory bulb and limbic system.
+- Odorant binding activates G(olf), raising cAMP, opening cAMP-gated cation channels, and triggering an action potential to the brain.
+- Humans have ~30% functional odorant receptor genes vs ~100% in some primates; dogs smell better due to more receptors and ~30x larger olfactory epithelium surface area.
+- Each odorant activates a unique combinatorial pattern of receptors that the brain reads as the molecule's chemical identity, enabling electronic noses and AI-based smell prediction.
+
+------------------------------------------------------------
+lect12c - Sensory Systems 2: Taste and Touch
+------------------------------------------------------------
+
+Learning Objectives:
+- Identify the five basic taste qualities and the receptor type used by each.
+- Contrast the discriminatory power of olfaction with the indiscriminate nature of bitter taste.
+- Explain why salty and sour tastes use ion channels rather than GPCRs.
+- Describe how capsaicin and thermoreceptors link the touch system to pain and temperature sensation.
+
+Summary Points:
+- Taste (gustation) is detected by ~10,000 taste buds in tongue papillae that distinguish sweet, sour, salty, bitter, and umami.
+- Bitter and sweet tastes use 7TM GPCRs; bitter receptors are highly diverse to detect a wide range of potential poisons.
+- Salty taste is sensed by direct Na+ entry through ion channels, and sour taste is sensed by H+ entry through ion channels.
+- Umami taste is mediated by a metabotropic glutamate GPCR that detects glutamate (e.g., MSG) at ~1 mM.
+- Unlike olfaction, each taste neuron expresses many bitter receptors so the identity of the bitter compound is lost — all bitter tastes "feel" the same.
+- Sodium lauryl sulfate in toothpaste blocks sweet receptors and disrupts phospholipids that mask bitter receptors, explaining the bad taste of orange juice after brushing.
+- Touch in the skin uses Merkel cells (light touch), Meissner's corpuscles (texture), and Pacinian corpuscles (pressure/vibration); two-point discrimination is highest at fingertips and lips.
+- Capsaicin activates nociceptors that also respond to temperatures above 40 C and acid (pH ~5.4), linking spicy "taste" to pain and heat sensation.
+- Spiciness (Scoville scale) is a touch/pain sensation, not a true taste.
+
+------------------------------------------------------------
+lect12d - Sensory Systems 3: Sight
+------------------------------------------------------------
+
+Learning Objectives:
+- Identify the major structures of the eye and trace the path of light to the retina.
+- Distinguish the functions of rods and cones and the basis of color vision.
+- Explain how rhodopsin and 11-cis-retinal convert light into a neural signal via transducin.
+- Describe the genetic basis of color blindness and the concept of trichromatic and tetrachromatic vision.
+
+Summary Points:
+- Light enters through the cornea and pupil, is focused by the lens via accommodation, and forms an image on the retina; the lens stiffens with age.
+- Rods detect low-light black-and-white images; cones provide color vision and high acuity, concentrated near the fovea.
+- Rhodopsin is a 7TM GPCR consisting of opsin plus 11-cis-retinal (a vitamin A derivative) attached via a protonated Schiff base to lysine.
+- Light isomerizes 11-cis-retinal to all-trans-retinal, activating metarhodopsin II, which activates transducin and phosphodiesterase, lowering cGMP and closing Na+/Ca2+ channels to hyperpolarize the cell.
+- Three cone pigments (S-blue ~426 nm, M-green ~530 nm, L-red ~560 nm) make humans trichromats; rhodopsin peaks at ~500 nm (blue-green).
+- Red and green pigment genes lie adjacent on the X chromosome and are >98% identical, making them prone to unequal recombination that causes color blindness.
+- Color blindness types include protanopia (red), deuteranopia (green), and tritanopia (blue); some women are tetrachromats with a second green-shifted cone.
+
+------------------------------------------------------------
+lect12e - Sensory Systems 4: Hearing
+------------------------------------------------------------
+
+Learning Objectives:
+- Describe the three regions of the ear and how sound is converted from air pressure to fluid motion.
+- Explain how stereocilia on hair cells transduce mechanical motion into an electrical signal.
+- Compare conduction deafness with nerve deafness and their treatments.
+- Relate frequency range, age-related hearing loss, and species differences in auditory perception.
+
+Summary Points:
+- Humans hear 20-20,000 Hz and must resolve ~0.7 ms time differences between ears to localize sound.
+- The outer ear (pinna, auditory canal) funnels sound to the tympanic membrane, the middle ear ossicles (malleus, incus, stapes) amplify vibrations, and the inner ear cochlea converts them to fluid motion.
+- Hair cells in the cochlea bear stereocilia connected by tip links; deflection toward the longest cilium opens MET ion channels in microseconds, allowing direct mechanotransduction.
+- Fast and slow adaptation involving Ca2+ and motor proteins resets tip-link tension after stimulation.
+- Common speech frequencies are ~250-8000 Hz; middle C is 261.6 Hz and each octave doubles frequency.
+- Conduction deafness is mechanical (treatable by hearing aids), while nerve deafness is neurological and may require cochlear implants.
+- High-frequency hearing declines with age (presbycusis), exploited by 17 kHz "Mosquito" devices audible only to teenagers.
