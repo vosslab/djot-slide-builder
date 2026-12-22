@@ -51,42 +51,45 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 2](assets/lect06e-inhbitors/image_002.jpg)
+![Substrate seated in a complementary pocket on the enzyme](assets/lect06e-inhbitors/inhibitor_art/substrate.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 3](assets/lect06e-inhbitors/image_003.jpg)
+![Pink competitive inhibitor occupies the substrate pocket while a differently shaped green substrate remains free](assets/lect06e-inhbitors/inhibitor_art/competitive.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 4](assets/lect06e-inhbitors/image_004.jpg)
+![Blue uncompetitive inhibitor binds the shoulder of the enzyme-substrate complex beside the fitted substrate](assets/lect06e-inhbitors/inhibitor_art/uncompetitive.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 5](assets/lect06e-inhbitors/image_005.jpg)
+![Noncompetitive inhibitor occupies a side pocket, changing the active site and leaving a gap around the substrate](assets/lect06e-inhbitors/inhibitor_art/noncompetitive.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 6](assets/lect06e-inhbitors/image_006.jpg)
+
+@top-right
 
 - [*Competitive*]{color=#990066}
 - [*K*]{color=#990066}[*~M~*]{color=#990066} [*increased*]{color=#990066}
 - [*V*]{color=#990066}[*~max~*]{color=#990066} [*unchanged*]{color=#990066}
 
-![Slide image 7](assets/lect06e-inhbitors/image_007.jpg)
+@bottom-right
+
+![Pink competitive inhibitor occupies the substrate pocket while a differently shaped green substrate remains free](assets/lect06e-inhbitors/inhibitor_art/competitive.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -103,19 +106,22 @@ color-theme: biochemistry
 
 ![Slide image 8](assets/lect06e-inhbitors/image_008.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 9](assets/lect06e-inhbitors/image_009.jpg)
+
+@top-right
 
 - [*Un-Competitive*]{color=#000080}
 - [*K*]{color=#000080}[*~M~*]{color=#000080} [*reduced*]{color=#000080}
 - [*V*]{color=#000080}[*~max~*]{color=#000080} [*reduced*]{color=#000080}
 
-![Slide image 10](assets/lect06e-inhbitors/image_010.jpg)
+@bottom-right
+
+![Blue uncompetitive inhibitor binds the shoulder of the enzyme-substrate complex beside the fitted substrate](assets/lect06e-inhbitors/inhibitor_art/uncompetitive.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -129,19 +135,22 @@ color-theme: biochemistry
   - The K~M~ is also lower.
 - Uncompetitive inhibition cannot be overcome by the addition of excess substrate.
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 11](assets/lect06e-inhbitors/image_011.jpg)
+
+@top-right
 
 - [*Non-Competitive*]{color=#801900}
 - [*K*]{color=#801900}[*~M~*]{color=#801900} [*unchanged*]{color=#801900}
 - [*V*]{color=#801900}[*~max~*]{color=#801900} [*reduced*]{color=#801900}
 
-![Slide image 12](assets/lect06e-inhbitors/image_012.jpg)
+@bottom-right
+
+![Noncompetitive inhibitor occupies a side pocket, changing the active site and leaving a gap around the substrate](assets/lect06e-inhbitors/inhibitor_art/noncompetitive.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -226,47 +235,56 @@ color-theme: biochemistry
 
 # Summary
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 19](assets/lect06e-inhbitors/image_006.jpg)
+
+@top-right
 
 - [*Competitive*]{color=#990066}
 - [*K*]{color=#990066}[*~M~*]{color=#990066} [*increased*]{color=#990066}
 - [*V*]{color=#990066}[*~max~*]{color=#990066} [*unchanged*]{color=#990066}
 
-![Slide image 19](assets/lect06e-inhbitors/image_007.jpg)
+@bottom-right
 
-=== layout: one-panel
-@replaceme
+![Pink competitive inhibitor occupies the substrate pocket while a differently shaped green substrate remains free](assets/lect06e-inhbitors/inhibitor_art/competitive.drawn.svg)
+
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 19](assets/lect06e-inhbitors/image_009.jpg)
+
+@top-right
 
 - [*Un-Competitive*]{color=#000080}
 - [*K*]{color=#000080}[*~M~*]{color=#000080} [*reduced*]{color=#000080}
 - [*V*]{color=#000080}[*~max~*]{color=#000080} [*reduced*]{color=#000080}
 
-![Slide image 19](assets/lect06e-inhbitors/image_010.jpg)
+@bottom-right
 
-=== layout: one-panel
-@replaceme
+![Blue uncompetitive inhibitor binds the shoulder of the enzyme-substrate complex beside the fitted substrate](assets/lect06e-inhbitors/inhibitor_art/uncompetitive.drawn.svg)
+
+=== layout: one-plus-two-panels
 
 
-@body
+@left
 
 ![Slide image 19](assets/lect06e-inhbitors/image_011.jpg)
+
+@top-right
 
 - [*Non-Competitive*]{color=#801900}
 - [*K*]{color=#801900}[*~M~*]{color=#801900} [*unchanged*]{color=#801900}
 - [*V*]{color=#801900}[*~max~*]{color=#801900} [*reduced*]{color=#801900}
 
-![Slide image 19](assets/lect06e-inhbitors/image_012.jpg)
+@bottom-right
+
+![Noncompetitive inhibitor occupies a side pocket, changing the active site and leaving a gap around the substrate](assets/lect06e-inhbitors/inhibitor_art/noncompetitive.drawn.svg)
 
 === layout: four-panels
 

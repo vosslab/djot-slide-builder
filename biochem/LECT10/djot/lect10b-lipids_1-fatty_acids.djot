@@ -274,42 +274,45 @@ hidden: true
 
 ![Slide image 9](assets/lect10b-lipids_1-fatty_acids/image_009.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
 
 # *Smallest of the Fatty Acids*
 
-@body
+@top-left
 
-![Slide image 10](assets/lect10b-lipids_1-fatty_acids/image_010.svg)
+![Slide image 10](assets/lect10b-lipids_1-fatty_acids/butyric_acid.drawn.svg)
 
-- They have a carboxylic acid at one end and a methyl group at the other end.
+@top-right
 
 ![Slide image 11](assets/lect10b-lipids_1-fatty_acids/image_011.png)
 
+@bottom-left
+
 ![Slide image 12](assets/lect10b-lipids_1-fatty_acids/image_012.png)
 
-=== layout: one-panel
-@replaceme
+@bottom-right
 
+They have a carboxylic acid at one end and a methyl group at the other end.
 
-@body
+=== layout: two-over-one-panels
 
-- Fatty Acids have a low pKa,
-- typically just less than 5.0
-- Slightly weaker than
-- acetic acid (pKa=4.76)
-- [*_So, at pH=7, what is the form of a fatty acid?_*]{underline=true}
+# At pH 7, Which Form Predominates?
 
-![Slide image 12](assets/lect10b-lipids_1-fatty_acids/image_010.svg)
+@top-right
 
-- [???]{color=#ED1C24}
+![Slide image 12](assets/lect10b-lipids_1-fatty_acids/butyric_acid.drawn.svg)
 
 - [B]{color=red}
 
-![Slide image 13](assets/lect10b-lipids_1-fatty_acids/image_013.png)
+@top-left
+
+![Slide image 13](assets/lect10b-lipids_1-fatty_acids/butyrate.drawn.svg)
 
 - [A]{color=red}
+
+@bottom
+
+- Fatty acids have a low pK~a~, typically just less than 5.0, slightly weaker than acetic acid (pK~a~=4.76).
 
 === layout: four-panels
 
@@ -317,11 +320,11 @@ hidden: true
 
 @top-left
 
-![Slide image 13](assets/lect10b-lipids_1-fatty_acids/image_013.png)
+![Slide image 13](assets/lect10b-lipids_1-fatty_acids/butyrate.drawn.svg)
 
 @top-right
 
-![Slide image 13](assets/lect10b-lipids_1-fatty_acids/image_010.svg)
+![Slide image 13](assets/lect10b-lipids_1-fatty_acids/butyric_acid.drawn.svg)
 
 @bottom-left
 
@@ -413,13 +416,12 @@ hidden: true
 ![Slide image 20](assets/lect10b-lipids_1-fatty_acids/image_020.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Natural double bonds are most commonly in the cis configuration.*
 
 @body
 
-![Slide image 21](assets/lect10b-lipids_1-fatty_acids/image_021.png)
+![Slide image 21](assets/lect10b-lipids_1-fatty_acids/stearate_trans_cis_oleate.drawn.svg)
 
 - _trans_-oleate = elaidate
 

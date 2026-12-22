@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800">
+  <title>Collect fractions through a hole in the tube bottom</title>
+  <desc>A gradient tube empties from its outward bottom into seven numbered vials. Clear buffer appears in vials one, two, four, and six; green-blue, magenta, and yellow bands appear in vials three, five, and seven. Source figure: 04E image 21.</desc>
+  <metadata>biochem/LECT04/djot/assets/lect04e-centrifugation/image_021.jpg</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 9 5 L 0 10 Z" fill="#161616"/>
+    </marker>
+    <linearGradient id="sucrose-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+    <linearGradient id="sucrose-horizontal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+  </defs>
+  <path d="M 513 67 L 513 280.0 Q 513 368 600.0 368 Q 687 368 687 280.0 L 687 67 Z" fill="url(#sucrose-vertical)"/>
+  <path d="M 500 50 L 500 280.0 Q 500 380 600.0 380 Q 700 380 700 280.0 L 700 50" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 511 52 L 511 280.0 Q 511 370 600.0 370 Q 689 370 689 280.0 L 689 52" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 496 52 L 514 52 M 686 52 L 704 52" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+  <rect x="515" y="165" width="170" height="14" rx="7" fill="#FFE51A" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="515" y="240" width="170" height="14" rx="7" fill="#E72D88" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="515" y="315" width="170" height="14" rx="7" fill="#6FC79A" stroke="#FFFFFF" stroke-width="2"/>
+  <ellipse cx="600.0" cy="380" rx="11" ry="6" fill="#FFFFFF" stroke="#161616" stroke-width="3"/>
+  <path d="M 600 386 C 588 403 588 413 600 418 C 612 413 612 403 600 386 Z" fill="#6FC79A"/>
+  <path d="M 600 421 C 588 438 588 448 600 453 C 612 448 612 438 600 421 Z" fill="#6FC79A"/>
+  <path d="M 600 456 C 588 473 588 483 600 488 C 612 483 612 473 600 456 Z" fill="#6FC79A"/>
+  <path d="M 600 491 C 588 508 588 518 600 523 C 612 518 612 508 600 491 Z" fill="#6FC79A"/>
+  <text x="460" y="101" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" font-weight="normal" text-anchor="end">Inward</text>
+  <text x="460" y="350" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" font-weight="bold" text-anchor="end">Outward</text>
+  <path d="M 478 118 L 478 330" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="910" y="102" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="start">Collect fractions</text>
+  <text x="910" y="142" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="start">through a hole in</text>
+  <text x="910" y="182" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="start">the tube bottom</text>
+  <path d="M 865 216 C 835 267 734 329 612 369" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 328.0 623 L 392.0 623 L 392.0 631.0 Q 392.0 663 360 663 Q 328.0 663 328.0 631.0 Z" fill="#D9F2FB"/>
+  <path d="M 316.0 525 L 316.0 631.0 Q 316.0 675 360 675 Q 404.0 675 404.0 631.0 L 404.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <path d="M 313.0 525 L 330.0 525 M 390.0 525 L 407.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 448.0 623 L 512.0 623 L 512.0 631.0 Q 512.0 663 480 663 Q 448.0 663 448.0 631.0 Z" fill="#D9F2FB"/>
+  <path d="M 436.0 525 L 436.0 631.0 Q 436.0 675 480 675 Q 524.0 675 524.0 631.0 L 524.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">2</text>
+  <path d="M 433.0 525 L 450.0 525 M 510.0 525 L 527.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 568.0 623 L 632.0 623 L 632.0 631.0 Q 632.0 663 600 663 Q 568.0 663 568.0 631.0 Z" fill="#6FC79A"/>
+  <path d="M 556.0 525 L 556.0 631.0 Q 556.0 675 600 675 Q 644.0 675 644.0 631.0 L 644.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">3</text>
+  <path d="M 553.0 525 L 570.0 525 M 630.0 525 L 647.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 688.0 623 L 752.0 623 L 752.0 631.0 Q 752.0 663 720 663 Q 688.0 663 688.0 631.0 Z" fill="#D9F2FB"/>
+  <path d="M 676.0 525 L 676.0 631.0 Q 676.0 675 720 675 Q 764.0 675 764.0 631.0 L 764.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="720" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">4</text>
+  <path d="M 673.0 525 L 690.0 525 M 750.0 525 L 767.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 808.0 623 L 872.0 623 L 872.0 631.0 Q 872.0 663 840 663 Q 808.0 663 808.0 631.0 Z" fill="#E72D88"/>
+  <path d="M 796.0 525 L 796.0 631.0 Q 796.0 675 840 675 Q 884.0 675 884.0 631.0 L 884.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="840" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">5</text>
+  <path d="M 793.0 525 L 810.0 525 M 870.0 525 L 887.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 928.0 623 L 992.0 623 L 992.0 631.0 Q 992.0 663 960 663 Q 928.0 663 928.0 631.0 Z" fill="#D9F2FB"/>
+  <path d="M 916.0 525 L 916.0 631.0 Q 916.0 675 960 675 Q 1004.0 675 1004.0 631.0 L 1004.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="960" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">6</text>
+  <path d="M 913.0 525 L 930.0 525 M 990.0 525 L 1007.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 1048.0 623 L 1112.0 623 L 1112.0 631.0 Q 1112.0 663 1080 663 Q 1048.0 663 1048.0 631.0 Z" fill="#FFE51A"/>
+  <path d="M 1036.0 525 L 1036.0 631.0 Q 1036.0 675 1080 675 Q 1124.0 675 1124.0 631.0 L 1124.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1080" y="711" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">7</text>
+  <path d="M 1033.0 525 L 1050.0 525 M 1110.0 525 L 1127.0 525" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -545,14 +545,15 @@ color-theme: biochemistry
 
 # *Two theories for how a substrate can bind to enzyme* _Lock and key_ _Induced fit_ Only one (1) can be correct...
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Lock and Key Model*
 
-@body
+@left
 
-![Slide image 16](assets/lect05b-enzymes/image_016.jpg)
+![Rigid active site: substrate fits the complementary pocket at sites a, b, and c](assets/lect05b-enzymes/lock_key.drawn.svg)
+
+@right
 
 - [active site has a rigid shape and only substrates with matching shape can fit]{color=red}
 - [Initial interaction is strong with NO conformational change of enzyme]{color=red}
@@ -590,13 +591,12 @@ color-theme: biochemistry
 - [bring on the induced fit model]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Induced Fit Model*
 
 @body
 
-![Slide image 20](assets/lect05b-enzymes/image_020.jpg)
+![Induced fit: weak contact is followed by an enzyme shape adjustment around the substrate at sites a, b, and c](assets/lect05b-enzymes/induced_fit.drawn.svg)
 
 - [Preferred model, because initial interaction is weak and a conformational change is induced]{color=red}
 

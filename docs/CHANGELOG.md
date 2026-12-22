@@ -1,3 +1,9 @@
+## 2026-12-22
+
+### Additions and New Features
+
+- Refresh Spring 2027 BCHM artwork across 36 content decks with 134 placements on 122 slides: add four PDB-based WebPs, 34 CDML/SVG pairs, and 64 toolkit SVGs. Deliver GroEL as a separate aid and record source and keep decisions for all 45 decks.
+
 ## 2026-12-15
 
 ### Fixes and Maintenance

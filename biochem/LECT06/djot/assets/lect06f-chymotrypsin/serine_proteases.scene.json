@@ -1,0 +1,910 @@
+{
+  "width": 1200,
+  "height": 3200,
+  "dpi": 300,
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "background": [
+    0.99,
+    0.995,
+    0.99
+  ],
+  "framing": {
+    "scale": 20.413095,
+    "margin": 30
+  },
+  "fog": {
+    "color": [
+      0.99,
+      0.995,
+      0.99
+    ],
+    "front": 0.9,
+    "back": 0.9
+  },
+  "shadows": {
+    "enabled": true,
+    "decrement": 0.0023,
+    "slope": 2,
+    "threshold": 1,
+    "brightness_floor": 0.3
+  },
+  "outlines": {
+    "contour_enabled": true,
+    "subunit_enabled": false,
+    "residue_enabled": true,
+    "contour": {
+      "low": 3,
+      "high": 10
+    },
+    "subunit": {
+      "low": 3,
+      "high": 10
+    },
+    "residue": {
+      "low": 3,
+      "high": 8
+    },
+    "kernel": 3,
+    "depth_min": 0,
+    "depth_max": 5,
+    "residue_difference": 6000
+  },
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "CD2"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "CE1"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "ND1"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 40,
+          "end": 40
+        },
+        "atom_name": "NE2"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 84,
+          "end": 84
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 84,
+          "end": 84
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 84,
+          "end": 84
+        },
+        "atom_name": "OD1"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 84,
+          "end": 84
+        },
+        "atom_name": "OD2"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 177,
+          "end": 177
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "A"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 177,
+          "end": 177
+        },
+        "atom_name": "OG"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "CD2"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "CE1"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "ND1"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 53,
+          "end": 53
+        },
+        "atom_name": "NE2"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 98,
+          "end": 98
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 98,
+          "end": 98
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 98,
+          "end": 98
+        },
+        "atom_name": "OD1"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 98,
+          "end": 98
+        },
+        "atom_name": "OD2"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 189,
+          "end": 189
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "B"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 189,
+          "end": 189
+        },
+        "atom_name": "OG"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "CD2"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "CE1"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "ND1"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "HIS",
+        "residue_range": {
+          "namespace": "label",
+          "start": 45,
+          "end": 45
+        },
+        "atom_name": "NE2"
+      },
+      "color": [
+        0.18,
+        0.38,
+        0.98
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 93,
+          "end": 93
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 93,
+          "end": 93
+        },
+        "atom_name": "CG"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 93,
+          "end": 93
+        },
+        "atom_name": "OD1"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "ASP",
+        "residue_range": {
+          "namespace": "label",
+          "start": 93,
+          "end": 93
+        },
+        "atom_name": "OD2"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 188,
+          "end": 188
+        },
+        "atom_name": "CB"
+      },
+      "color": [
+        0.98,
+        0.98,
+        0.95
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "namespace": "label",
+          "id": "C"
+        },
+        "residue_name": "SER",
+        "residue_range": {
+          "namespace": "label",
+          "start": 188,
+          "end": 188
+        },
+        "atom_name": "OG"
+      },
+      "color": [
+        0.93,
+        0.14,
+        0.12
+      ],
+      "radius": 1.85
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A"
+        }
+      },
+      "color": [
+        0.34,
+        0.72,
+        0.91
+      ],
+      "radius": 1.75
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "B"
+        }
+      },
+      "color": [
+        0.42,
+        0.53,
+        0.88
+      ],
+      "radius": 1.75
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C"
+        }
+      },
+      "color": [
+        0.66,
+        0.49,
+        0.83
+      ],
+      "radius": 1.75
+    },
+    {
+      "selector": {
+        "kind": "water"
+      },
+      "omit": true
+    },
+    {
+      "selector": {
+        "element": "H"
+      },
+      "omit": true
+    },
+    {
+      "selector": {
+        "element": "D"
+      },
+      "omit": true
+    }
+  ]
+}

@@ -196,7 +196,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 13](assets/lect12c-sensory_systems_2-taste_touch/image_013.png)
+![Slide image 13](assets/lect12c-sensory_systems_2-taste_touch/image_013.drawn.svg)
 
 @right
 
@@ -493,19 +493,20 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 - [https\://www.healthline.com/nutrition/msg-good-or-bad](https://www.healthline.com/nutrition/msg-good-or-bad)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Umani = GPCR*
+# *Umami = GPCR*
 
-@body
+@left
 
-![Slide image 40](assets/lect12c-sensory_systems_2-taste_touch/image_040.png)
+![Slide image 40](assets/lect12c-sensory_systems_2-taste_touch/image_040.drawn.svg)
 
-- Schematic Structure of a Metabotrophic Glutamate Receptor
+- Schematic Structure of a Metabotropic Glutamate Receptor
+
+@right
 
 - [*Glutamate*]{underline=true} is an abundant amino acid that is present in protein-rich foods as well as in the widely used flavor enhancer monosodium glutamate.
-- This amino acid has a taste, termed umami, that is distinct from the other four basic tastes
+- This amino acid has a taste, termed Umami, that is distinct from the other four basic tastes
   - Adults can detect glutamate at a concentration of approximately 1 mM.
 
 === layout: one-panel
@@ -842,17 +843,18 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 ![Slide image 54](assets/lect12c-sensory_systems_2-taste_touch/image_054.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: stacked-panels
 
+# *Capsaicin and Pain*
 
-@body
+@top
 
-![Slide image 55](assets/lect12c-sensory_systems_2-taste_touch/image_055.jpg)
+![Capsaicin, a molecule that activates pain-sensing neurons](assets/lect12c-sensory_systems_2-taste_touch/capsaicin.drawn.svg)
 
-- [*Capsaicin*]{underline=true}, the chemical responsible for the &#8220;hot&#8221; taste of spicy food, activates specialized neurons, termed _nociceptors_, that transmit signals to pain-processing centers in response to the onset of tissue damage.
+@bottom
 
-- These [*capsaicin receptors*]{underline=true} are also induced by temperatures above 40&#176;C and by exposure to dilute acid, with a midpoint for activation at pH 5.4
+- [*Capsaicin*]{underline=true}, the chemical behind spicy food&#8217;s &#8220;hot&#8221; taste, activates _nociceptors_, which signal pain-processing centers when tissue damage begins.
+- The same [*capsaicin receptors*]{underline=true} respond to temperatures above 40&#176;C and dilute acid (midpoint pH 5.4).
 
 === layout: one-panel
 @replaceme

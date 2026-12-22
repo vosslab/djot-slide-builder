@@ -15,7 +15,7 @@ Current instructor instructions and [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md)
   and reveals.
 - [TABLE_AUTHORING_GUIDE.md](TABLE_AUTHORING_GUIDE.md): native table presets, local formatting, and recipes.
 - [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md): source handling, resolution, trimming, and background removal.
-- [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md): diagram composition, editable labels, and asset requirements.
+- [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md): diagram composition, label options, and asset requirements.
 - [../SVG_REPAIR_BACKLOG.md](../SVG_REPAIR_BACKLOG.md): rejected LLM drawings, replacements, and repair targets.
 - [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE.md): weekly structure and course exceptions.
 - [TALKING_POINT_DECK_GUIDE.md](TALKING_POINT_DECK_GUIDE.md): complete prompts, teaching coverage, and evidence-led layouts.

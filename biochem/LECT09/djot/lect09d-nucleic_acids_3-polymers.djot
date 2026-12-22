@@ -57,20 +57,22 @@ color-theme: biochemistry
 
 ![Slide image 3](assets/lect09d-nucleic_acids_3-polymers/image_003.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
-# *Nucleic Acids*
+# Nucleic Acid Primary Structure
 
-@body
+@top-left
 
-- Primary Structure
-  - Phosphodiester bonds
-  - 3&prime; vs. 5&prime; end
+- Phosphodiester bonds
+- 3&prime; and 5&prime; ends
 
-![Slide image 4](assets/lect09d-nucleic_acids_3-polymers/image_004.png)
+@bottom
 
-![Slide image 5](assets/lect09d-nucleic_acids_3-polymers/image_005.jpg)
+![Nucleic acid backbone: repeating sugar and phosphate groups with bases attached to the sugars.](assets/lect09d-nucleic_acids_3-polymers/image_004.png)
+
+@top-right
+
+![Sugar-phosphate backbone repeated with bases on the sugars.](assets/lect09d-nucleic_acids_3-polymers/sugar-phosphate-backbone.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -97,7 +99,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 8](assets/lect09d-nucleic_acids_3-polymers/image_008.jpg)
+![Sugar-phosphate backbone repeated with bases on the sugars](assets/lect09d-nucleic_acids_3-polymers/sugar-phosphate-backbone.drawn.svg)
 
 === layout: one-panel
 
@@ -496,7 +498,7 @@ Which of the following best describes the [structural backbone]{color=red} of DN
 
 @body
 
-![Slide image 49](assets/lect09d-nucleic_acids_3-polymers/image_008.jpg)
+![Slide image 49](assets/lect09d-nucleic_acids_3-polymers/sugar-phosphate-backbone.drawn.svg)
 
 === layout: multiple-choice
 @replaceme

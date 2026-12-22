@@ -73,16 +73,14 @@ hidden: true
   - Covalently bonding to the substrate
 
 === layout: one-panel
-@replaceme
 
 # *Induced Fit\: Strain or Distortion*
 
 @body
 
-![Slide image 3](assets/lect06c-catalytic_strategies/image_003.png)
+![An enzyme binds a straight substrate, bends it into a transition-state shape, then releases two product fragments](assets/lect06c-catalytic_strategies/induced_fit_strain.drawn.svg)
 
-- Enzymes can bind to the substrate molecules and distort them in a way that makes it easier for the reaction to occur.
-- By distorting the substrate, the enzyme can help bring the molecules closer to each other, making it easier for them to interact and react.
+Enzyme binding distorts the substrate toward its transition-state shape, making the reaction easier.
 
 === layout: two-panels
 
@@ -90,7 +88,7 @@ hidden: true
 
 @left
 
-![Slide image 4](assets/lect06c-catalytic_strategies/image_004.png)
+![Separated A and B reactants align in an enzyme active site, increasing their effective local concentration and forming product](assets/lect06c-catalytic_strategies/proximity_orientation.drawn.svg)
 
 @right
 

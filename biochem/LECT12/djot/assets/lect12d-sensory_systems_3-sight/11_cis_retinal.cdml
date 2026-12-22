@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" xmlns:ferrum-object="urn:ferrum:document-object:v1" version="26.07">
+  <paper type="A4" orientation="portrait" crop_svg="1" crop_margin="12" />
+  <molecule id="ferrum-molecule-v1-0" ferrum-object:id="ferrum-document-object-v1/d1bd530142df0946af29d1c5583de98e">
+    <atom id="ferrum-atom-v1-0" name="C" ferrum-object:id="ferrum-document-object-v1/2b0336e34d943a1e9006f1a4ab151840" show="yes">
+      <point x="401.7853973508264" y="243.4780651507441" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-1" name="C" ferrum-object:id="ferrum-document-object-v1/ed69043e911179a72b26c041d597ee00" show="yes">
+      <point x="440.0282563166933" y="231.75271918071758" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-2" name="C" ferrum-object:id="ferrum-document-object-v1/cf76a76fdb04e943a9056113e4244968" show="yes">
+      <point x="448.9952383214223" y="192.7707588179181" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-3" name="C" ferrum-object:id="ferrum-document-object-v1/962c23e3979c2b098ddd80d154b4847c" show="yes">
+      <point x="419.7193613602844" y="165.51414442514513" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-4" name="C" ferrum-object:id="ferrum-document-object-v1/1c7ed7b53daa03a1a9899bb89da7fa28" show="yes">
+      <point x="381.47650239441754" y="177.23949039517166" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-5" name="C" ferrum-object:id="ferrum-document-object-v1/188c85a1879f57082c6e5ade71687d46" show="yes">
+      <point x="352.20062543327964" y="149.98287600239877" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-6" name="C" ferrum-object:id="ferrum-document-object-v1/f697d6d50b1ce9a89f09a0349bbfffc9" show="yes">
+      <point x="361.1676074380086" y="111.00091563959931" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-7" name="C" ferrum-object:id="ferrum-document-object-v1/cdc0d599e14c71b811f3c4d2e163fad1" show="yes">
+      <point x="313.9577664674128" y="161.70822197242526" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-8" name="C" ferrum-object:id="ferrum-document-object-v1/556f89e1e9433bed031d97b743d703a8" show="yes">
+      <point x="284.68188950627496" y="134.45160757965235" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-9" name="C" ferrum-object:id="ferrum-document-object-v1/af9d02021542b1126196895536a9278d" show="yes">
+      <point x="246.43903054040806" y="146.1769535496787" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-10" name="C" ferrum-object:id="ferrum-document-object-v1/4a8df1495b8b7b685ecf8ccec6f06208" show="yes">
+      <point x="237.47204853567902" y="185.1589139124781" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-11" name="C" ferrum-object:id="ferrum-document-object-v1/e26eecd0f6a9e5b6a43074ef8d61ec4b" show="yes">
+      <point x="266.74792549681683" y="212.41552830525114" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-12" name="C" ferrum-object:id="ferrum-document-object-v1/e1a9d52fe5afa09c2e23a816a6a39f22" show="yes">
+      <point x="199.2291895698122" y="196.88425988250464" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-13" name="C" ferrum-object:id="ferrum-document-object-v1/a3740138ab1cd75282401a6ae16bd416" show="yes" hydrogens="off">
+      <point x="190.2622075650832" y="235.86622024530408" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-14" name="O" ferrum-object:id="ferrum-document-object-v1/6d0db6da0861befd9e52e76f3300142a" hydrogens="on">
+      <point x="152.01934859921636" y="247.59156621533057" z="0" />
+    </atom>
+    <atom id="ferrum-atom-v1-15" name="C" ferrum-object:id="ferrum-document-object-v1/373e85b7a05e14fae130ae23af6f54f2" show="yes">
+      <point x="487.2380972872891" y="181.0454128478916" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-16" name="C" ferrum-object:id="ferrum-document-object-v1/1ec13b1cbb98329322d56b382b3d5ab5" show="yes">
+      <point x="469.0500829010604" y="145.4196338011629" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-17" name="C" ferrum-object:id="ferrum-document-object-v1/c22fd84898f1ec6b059c047d4a8af382" show="yes">
+      <point x="519.1643251460589" y="156.94736365900684" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-18" name="C" ferrum-object:id="ferrum-document-object-v1/b0f79e2defb58a699adfc4bcf0cd3200" show="yes">
+      <point x="516.513974248427" y="208.3020272406646" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-19" name="C" ferrum-object:id="ferrum-document-object-v1/a2eb5c3f0fed4e99b58a9892bfeb880e" show="yes">
+      <point x="507.546992243698" y="247.28398760346403" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-20" name="C" ferrum-object:id="ferrum-document-object-v1/1076aabd923f57376b03d115b53f5fda" show="yes">
+      <point x="469.3041332778311" y="259.00933357349055" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <bond id="ferrum-bond-v1-0" type="n1" start="ferrum-atom-v1-0" end="ferrum-atom-v1-1" ferrum-object:id="ferrum-document-object-v1/baf4738b194ddc15acaef89659a4527a" />
+    <bond id="ferrum-bond-v1-1" type="n2" start="ferrum-atom-v1-1" end="ferrum-atom-v1-2" ferrum-object:id="ferrum-document-object-v1/fa374a5be26dc84c0522500f0490f7aa" />
+    <bond id="ferrum-bond-v1-2" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-3" ferrum-object:id="ferrum-document-object-v1/d74bd2ec37258f9fe95cf1dd553a9235" />
+    <bond id="ferrum-bond-v1-3" type="n2" start="ferrum-atom-v1-3" end="ferrum-atom-v1-4" ferrum-object:id="ferrum-document-object-v1/2d671a32d091b79b1dd47efc52da715d" />
+    <bond id="ferrum-bond-v1-4" type="n1" start="ferrum-atom-v1-4" end="ferrum-atom-v1-5" ferrum-object:id="ferrum-document-object-v1/ba37240993a831c1b9974d472ff3bad9" />
+    <bond id="ferrum-bond-v1-5" type="n1" start="ferrum-atom-v1-5" end="ferrum-atom-v1-6" ferrum-object:id="ferrum-document-object-v1/a92654a2733b5b926ac09ed990383121" />
+    <bond id="ferrum-bond-v1-6" type="n2" start="ferrum-atom-v1-5" end="ferrum-atom-v1-7" ferrum-object:id="ferrum-document-object-v1/a3206dd23a5e7de5242f523f90c26036" />
+    <bond id="ferrum-bond-v1-7" type="n1" start="ferrum-atom-v1-7" end="ferrum-atom-v1-8" ferrum-object:id="ferrum-document-object-v1/2e27ddac0580851ff0a9397397e80a46" />
+    <bond id="ferrum-bond-v1-8" type="n2" start="ferrum-atom-v1-8" end="ferrum-atom-v1-9" ferrum-object:id="ferrum-document-object-v1/072cb2dc4b179bfb51e07e0a47010b86" />
+    <bond id="ferrum-bond-v1-9" type="n1" start="ferrum-atom-v1-9" end="ferrum-atom-v1-10" ferrum-object:id="ferrum-document-object-v1/6eefba3b37b1045b4711096492503518" />
+    <bond id="ferrum-bond-v1-10" type="n1" start="ferrum-atom-v1-10" end="ferrum-atom-v1-11" ferrum-object:id="ferrum-document-object-v1/b45857c4d0d84bd30cecc2f098923ec9" />
+    <bond id="ferrum-bond-v1-11" type="n2" start="ferrum-atom-v1-10" end="ferrum-atom-v1-12" ferrum-object:id="ferrum-document-object-v1/567c27bd667cd82ce216e681ba5c9b99" />
+    <bond id="ferrum-bond-v1-12" type="n1" start="ferrum-atom-v1-12" end="ferrum-atom-v1-13" ferrum-object:id="ferrum-document-object-v1/f083ffd9dcbeb81a355791ee3fe9bc23" />
+    <bond id="ferrum-bond-v1-13" type="n2" start="ferrum-atom-v1-13" end="ferrum-atom-v1-14" ferrum-object:id="ferrum-document-object-v1/20c526366ad74d144c41af149c091ddc" />
+    <bond id="ferrum-bond-v1-14" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-15" ferrum-object:id="ferrum-document-object-v1/a13a216e1f2b275c65adc60e208f0bd6" />
+    <bond id="ferrum-bond-v1-15" type="n1" start="ferrum-atom-v1-15" end="ferrum-atom-v1-16" ferrum-object:id="ferrum-document-object-v1/8274c2406e7a82fd5b458c94810b7b96" />
+    <bond id="ferrum-bond-v1-16" type="n1" start="ferrum-atom-v1-15" end="ferrum-atom-v1-17" ferrum-object:id="ferrum-document-object-v1/524fbdd6586f95a0b164c5822dbedb83" />
+    <bond id="ferrum-bond-v1-17" type="n1" start="ferrum-atom-v1-15" end="ferrum-atom-v1-18" ferrum-object:id="ferrum-document-object-v1/ab6fdea3f19b0f4d13c0ead16fce7375" />
+    <bond id="ferrum-bond-v1-18" type="n1" start="ferrum-atom-v1-18" end="ferrum-atom-v1-19" ferrum-object:id="ferrum-document-object-v1/b747715bfc9ccd8ade6855a889f6e85e" />
+    <bond id="ferrum-bond-v1-19" type="n1" start="ferrum-atom-v1-19" end="ferrum-atom-v1-20" ferrum-object:id="ferrum-document-object-v1/82db61bfd5115bcfad4a85a06fbaf2d1" />
+    <bond id="ferrum-bond-v1-20" type="n1" start="ferrum-atom-v1-20" end="ferrum-atom-v1-1" ferrum-object:id="ferrum-document-object-v1/e02b494ae8b2f58179771dd61295b839" />
+    <stereoSemantics>
+      <doubleBond bondIndex="3" startLigand="2" endLigand="5" configuration="E" />
+      <doubleBond bondIndex="6" startLigand="4" endLigand="8" configuration="E" />
+      <doubleBond bondIndex="8" startLigand="7" endLigand="10" configuration="Z" />
+      <doubleBond bondIndex="11" startLigand="9" endLigand="13" configuration="E" />
+    </stereoSemantics>
+    <stereoDepictions>
+      <doubleBondCarrierMark doubleBondIndex="3" carrierBondIndex="2" mark="up" />
+      <doubleBondCarrierMark doubleBondIndex="3" carrierBondIndex="4" mark="up" />
+      <doubleBondCarrierMark doubleBondIndex="6" carrierBondIndex="4" mark="up" />
+      <doubleBondCarrierMark doubleBondIndex="6" carrierBondIndex="7" mark="up" />
+      <doubleBondCarrierMark doubleBondIndex="8" carrierBondIndex="7" mark="up" />
+      <doubleBondCarrierMark doubleBondIndex="8" carrierBondIndex="9" mark="down" />
+      <doubleBondCarrierMark doubleBondIndex="11" carrierBondIndex="9" mark="down" />
+      <doubleBondCarrierMark doubleBondIndex="11" carrierBondIndex="12" mark="down" />
+    </stereoDepictions>
+    <atom id="ferrum-atom-explicit-aldehyde-h" name="H">
+      <point x="219.538085" y="263.122835" z="0" />
+      <font size="18" />
+    </atom>
+    <bond id="ferrum-bond-explicit-aldehyde-h" type="n1" start="ferrum-atom-v1-13" end="ferrum-atom-explicit-aldehyde-h" />
+  </molecule>
+  <text id="label-11-cis-retinal">
+    <point x="290" y="310" />
+    <font size="28" color="#000000" />
+    <ftext>11-cis-Retinal</ftext>
+  </text>
+</cdml>

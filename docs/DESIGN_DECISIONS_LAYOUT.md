@@ -435,7 +435,7 @@ two diagrams. Preserve bold and underline through ODF import, Djot spans, and na
 **Why.** Labels must remain positioned with their artwork while explanations retain native text
 editing and readable sizing. Definition terms need the visual hierarchy of the original slides.
 
-**Consequence.** SVG labels are editable in the SVG source; the figure is one Impress object.
+**Consequence.** The figure is one Impress object. Its labels can stay in the form the drawing tool produces.
 Keep replacement markers for unresolved relationships. Existing four-panel layouts are unchanged.
 
 **Owner.** [slide-specs/SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md), `slide_lib/svg_images.py`,

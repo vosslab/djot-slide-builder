@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:cdml xmlns:ns0="urn:ferrum:cdml" xmlns:ns1="urn:ferrum:document-object:v1" version="26.07">
+	<ns0:paper type="A4" orientation="portrait" crop_svg="1" crop_margin="20" />
+	<ns0:standard font_size="18" line_width="1.5px" line_color="#000000" />
+	<ns0:molecule id="ferrum-molecule-v1-0" ns1:id="ferrum-document-object-v1/3030314b2f4c7b05c3711f067bcb6d7a">
+		<ns0:atom id="ferrum-atom-v1-0" name="C" ns1:id="ferrum-document-object-v1/6e7dc9aed0b59d4d6d6d19de51531597">
+			<ns0:point x="375.0111290256438" y="302.5814444854677" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-1" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/28fea0fd884d235aea8f4484374e60e8">
+			<ns0:point x="335.1172874499252" y="299.669159415035" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-2" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f84f6c0dbcbf6f75be09a2358840de0e">
+			<ns0:point x="312.648253808009" y="332.76209713894275" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-3" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/4bc1ecba79c046bcfa8c085c3299d483">
+			<ns0:point x="272.75441223229035" y="329.84981206851" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-4" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f2ef125359b35960faeb8e84a7807822">
+			<ns0:point x="255.329604298488" y="293.8445892741695" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-5" name="C" ns1:id="ferrum-document-object-v1/3bf8e71202c59583cad175673fe16a3a">
+			<ns0:point x="277.7986379404042" y="260.7516515502617" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-6" name="O" ns1:id="ferrum-document-object-v1/1044850eaca83622a961655c4f373a60">
+			<ns0:point x="317.69247951612283" y="263.66393662069447" z="0" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-7" name="O" ns1:id="ferrum-document-object-v1/02dc89fcc249ea9d1551907d4899b6fa" hydrogens="on" explicit_hydrogens="1">
+			<ns0:point x="260.3738300066018" y="224.74642875592122" z="0" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-8" name="O" ns1:id="ferrum-document-object-v1/be2443f60fb010e1af092619038dbe61" hydrogens="on" explicit_hydrogens="1">
+			<ns0:point x="215.43576272276937" y="290.9323042037367" z="0" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-9" name="O" ns1:id="ferrum-document-object-v1/9e6b7d8f7dab0460aaea19259621e2b4" hydrogens="on" explicit_hydrogens="1">
+			<ns0:point x="250.28537859037414" y="362.9427497924177" z="0" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-10" name="O" ns1:id="ferrum-document-object-v1/c26f248a443185f77609f9154aedb77e" hydrogens="on" explicit_hydrogens="1">
+			<ns0:point x="330.07306174181133" y="368.76731993328326" z="0" />
+		</ns0:atom>
+		<ns0:atom id="ferrum-atom-v1-11" name="O" ns1:id="ferrum-document-object-v1/c2bc9998cbc3a36f9986a36144263fa5" hydrogens="on" explicit_hydrogens="1">
+			<ns0:point x="397.48016266756" y="269.48850676155996" z="0" />
+		</ns0:atom>
+		<ns0:bond id="ferrum-bond-v1-0" type="h1" start="ferrum-atom-v1-1" end="ferrum-atom-v1-0" ns1:id="ferrum-document-object-v1/82bdafb7871a2f28c6d66b6a164b766c" />
+		<ns0:bond id="ferrum-bond-v1-1" type="n1" start="ferrum-atom-v1-1" end="ferrum-atom-v1-2" ns1:id="ferrum-document-object-v1/5c31f9775c585f82bddc5afc3ab0e625" />
+		<ns0:bond id="ferrum-bond-v1-2" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-3" ns1:id="ferrum-document-object-v1/3bad504cdb448a401b68e77d7eed3bb9" />
+		<ns0:bond id="ferrum-bond-v1-3" type="n1" start="ferrum-atom-v1-3" end="ferrum-atom-v1-4" ns1:id="ferrum-document-object-v1/0d47f09febf10f5a622d9938a88095f7" />
+		<ns0:bond id="ferrum-bond-v1-4" type="n1" start="ferrum-atom-v1-4" end="ferrum-atom-v1-5" ns1:id="ferrum-document-object-v1/d6687d0e2c482e9360b0a6fb3b30a4bc" />
+		<ns0:bond id="ferrum-bond-v1-5" type="n1" start="ferrum-atom-v1-5" end="ferrum-atom-v1-6" ns1:id="ferrum-document-object-v1/6cd1b3e9fcdeef9a33094d03810e3219" />
+		<ns0:bond id="ferrum-bond-v1-6" type="s1" start="ferrum-atom-v1-5" end="ferrum-atom-v1-7" ns1:id="ferrum-document-object-v1/0baab0facf268a1daef89ba38af15abf" />
+		<ns0:bond id="ferrum-bond-v1-7" type="w1" start="ferrum-atom-v1-4" end="ferrum-atom-v1-8" ns1:id="ferrum-document-object-v1/9d1926656f11c31e880fac8e3da8127e" />
+		<ns0:bond id="ferrum-bond-v1-8" type="h1" start="ferrum-atom-v1-3" end="ferrum-atom-v1-9" ns1:id="ferrum-document-object-v1/a3dfa1a2acf49668d4b8deb301729670" />
+		<ns0:bond id="ferrum-bond-v1-9" type="w1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-10" ns1:id="ferrum-document-object-v1/db7e80276266f1f418587b2e2d30fd44" />
+		<ns0:bond id="ferrum-bond-v1-10" type="n1" start="ferrum-atom-v1-0" end="ferrum-atom-v1-11" ns1:id="ferrum-document-object-v1/b36c3bdff48b8d1796bd0611d5867629" />
+		<ns0:bond id="ferrum-bond-v1-11" type="n1" start="ferrum-atom-v1-6" end="ferrum-atom-v1-1" ns1:id="ferrum-document-object-v1/d7fe30160495e558bf1bf1f8de0a167c" />
+	</ns0:molecule>
+</ns0:cdml>

@@ -1,0 +1,341 @@
+{
+  "width": 1500,
+  "height": 1200,
+  "orientation": [
+    45,
+    90,
+    90
+  ],
+  "framing": {
+    "scale": 12,
+    "margin": 30
+  },
+  "fog": {
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "front": 1,
+    "back": 1
+  },
+  "shadows": {
+    "enabled": true,
+    "decrement": 0.0023,
+    "slope": 2,
+    "threshold": 1,
+    "brightness_floor": 0.2
+  },
+  "outlines": {
+    "contour_enabled": true,
+    "subunit_enabled": true,
+    "residue_enabled": true,
+    "contour": {
+      "low": 3,
+      "high": 10
+    },
+    "subunit": {
+      "low": 3,
+      "high": 10
+    },
+    "residue": {
+      "low": 3,
+      "high": 8
+    },
+    "kernel": 4,
+    "depth_min": 0,
+    "depth_max": 5,
+    "residue_difference": 6000
+  },
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "D"
+        },
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.7,
+        0.4,
+        0.06
+      ],
+      "radius": 1.5
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "D"
+        },
+        "element": "S",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.7,
+        0.4,
+        0.06
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "D"
+        },
+        "element": "C",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.7,
+        0.4,
+        0.06
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "B"
+        },
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        1,
+        0.72,
+        0.18
+      ],
+      "radius": 1.5
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "B"
+        },
+        "element": "S",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        1,
+        0.72,
+        0.18
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "B"
+        },
+        "element": "C",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        1,
+        0.72,
+        0.18
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C"
+        },
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.08,
+        0.32,
+        0.62
+      ],
+      "radius": 1.5
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C"
+        },
+        "element": "S",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.08,
+        0.32,
+        0.62
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C"
+        },
+        "element": "C",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.08,
+        0.32,
+        0.62
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A"
+        },
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.28,
+        0.68,
+        0.9
+      ],
+      "radius": 1.5
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A"
+        },
+        "element": "S",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.28,
+        0.68,
+        0.9
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A"
+        },
+        "element": "C",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.28,
+        0.68,
+        0.9
+      ],
+      "radius": 1.7
+    },
+    {
+      "selector": {
+        "kind": "water",
+        "residue_name": "HOH",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "omit": true
+    },
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "HEM",
+        "element": "FE",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        1,
+        0.8,
+        0
+      ],
+      "radius": 1.8
+    },
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "HEM",
+        "element": "C",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.68,
+        0.16,
+        0.24
+      ],
+      "radius": 1.6
+    },
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "HEM",
+        "residue_range": {
+          "start": 0,
+          "end": 9999
+        }
+      },
+      "color": [
+        0.68,
+        0.16,
+        0.24
+      ],
+      "radius": 1.5
+    },
+    {
+      "selector": {},
+      "omit": true
+    }
+  ]
+}

@@ -78,7 +78,7 @@ These instructor preferences continue [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 - Preserve glyphs when converting EMF and WMF figures to SVG. Convert StarView Metafiles (SVM)
   to PNG and check label readability at slide size.
 
-- For labeled diagrams, build SVG files containing embedded images and editable labels.  - Put the two M-checkpoint diagrams in separate SVG files, with their explanatory sentences in
+- For labeled diagrams, build SVG files containing embedded images and legible labels.  - Put the two M-checkpoint diagrams in separate SVG files, with their explanatory sentences in
   regular text boxes beneath them in a 2 by 2 layout. Give the diagrams the larger row.
 - Make defined words stand out with bold and underline; some selective color is welcome.  - Embed SVG directly in ODP. Apply suitable diagram repairs throughout Lecture 06 and retain
   `@replaceme` wherever conversion cannot preserve the pedagogical intent.
@@ -241,7 +241,7 @@ These instructor preferences continue [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
   other slide content and directives. The master scope is
   [active_plans/active/genetics_visual_renewal_plan.md](active_plans/active/genetics_visual_renewal_plan.md).
 
-- For a pure-text image, faithful OCR becomes an editable SVG card styled like a blockquote,
+- For a pure-text image, faithful OCR becomes an SVG card styled like a blockquote,
   with only the image URL changed in Djot. Preserve wording, errors and voice, retain the source
   image, and do not convert it to native Djot prose or a native blockquote.
 

@@ -272,20 +272,21 @@ color-theme: biochemistry
 - D. A chain of nucleic acids
 - E. All of the above
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Terms*
+# Terms
 
-@body
+@left
 
-- Nucleobase &#8211; Purine or Pyrimidine
-- Nucleoside &#8211; Base + Sugar
-- Nucleotide &#8211; Base + Sugar + Phosphate
-- Polynucleotide &#8211; A chain of nucleotides
-- Nucleic acids &#8211; All of the above
+- Nucleobase: purine or pyrimidine
+- Nucleoside: base + sugar
+- Nucleotide: base + sugar + phosphate
+- Polynucleotide: a chain of nucleotides
+- Nucleic acids: all of the above
 
-![Slide image 17](assets/lect09b-nucleic_acids_1-nucleotides/image_017.png)
+@right
+
+![Nucleoside is a nitrogenous base attached to pentose sugar; nucleotide adds a phosphate group.](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
 
 === layout: one-panel
 
@@ -293,7 +294,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 17](assets/lect09b-nucleic_acids_1-nucleotides/image_017.png)
+![Nucleoside and nucleotide components](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
 
 === layout: one-panel
 
@@ -436,19 +437,21 @@ color-theme: biochemistry
 
 # Name the Nucleotide Game
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 33](assets/lect09b-nucleic_acids_1-nucleotides/image_033.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_033.drawn.svg)
 
-- [Thymine]{color=red}
+=> appear
+[Answer: Thymine]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine
@@ -456,19 +459,21 @@ color-theme: biochemistry
 - (E) uracil
 - (F) other
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 34](assets/lect09b-nucleic_acids_1-nucleotides/image_034.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_034.drawn.svg)
 
-- [Uracil]{color=red}
+=> appear
+[Answer: Uracil]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine
@@ -476,19 +481,21 @@ color-theme: biochemistry
 - (E) uracil
 - (F) other
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 35](assets/lect09b-nucleic_acids_1-nucleotides/image_035.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_035.drawn.svg)
 
-- [Cytosine]{color=red}
+=> appear
+[Answer: Cytosine]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine
@@ -496,19 +503,21 @@ color-theme: biochemistry
 - (E) uracil
 - (F) other
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 36](assets/lect09b-nucleic_acids_1-nucleotides/image_036.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_036.drawn.svg)
 
-- [Adenine]{color=red}
+=> appear
+[Answer: Adenine]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine
@@ -516,19 +525,21 @@ color-theme: biochemistry
 - (E) uracil
 - (F) other
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 37](assets/lect09b-nucleic_acids_1-nucleotides/image_037.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_037.drawn.svg)
 
-- [Inosine]{color=red}
+=> appear
+[Answer: Hypoxanthine (the base in inosine)]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine
@@ -536,19 +547,21 @@ color-theme: biochemistry
 - (E) uracil
 - (F) other
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Identify the Nucleobase
 
-@body
+@left
 
-![Slide image 38](assets/lect09b-nucleic_acids_1-nucleotides/image_038.png)
+![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_038.drawn.svg)
 
-- [Guanine]{color=red}
+=> appear
+[Answer: Guanine]{color=red}
 
-- Which
-- nucleotide
-- is this?
+@right
+
+Which nucleobase is shown?
+
 - (A) adenine
 - (B) cytosine
 - (C) guanine

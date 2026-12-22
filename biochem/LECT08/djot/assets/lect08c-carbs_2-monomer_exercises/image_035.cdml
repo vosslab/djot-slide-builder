@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:cdml xmlns:ns0="urn:ferrum:cdml" version="26.07">
+	<ns0:paper type="A4" orientation="portrait" crop_svg="1" crop_margin="12" />
+	<ns0:molecule id="ring-template">
+		<ns0:atom id="ring-atom-0" name="O">
+			<ns0:point x="200.000" y="100.000" z="0" />
+			<ns0:font size="47" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ring-atom-1" name="C">
+			<ns0:point x="80.000" y="170.000" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ring-atom-2" name="C">
+			<ns0:point x="80.000" y="330.000" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ring-atom-3" name="C">
+			<ns0:point x="200.000" y="400.000" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ring-atom-4" name="C">
+			<ns0:point x="320.000" y="330.000" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:atom id="ring-atom-5" name="C">
+			<ns0:point x="320.000" y="170.000" z="0" />
+			<ns0:font size="0.01" color="#000000" />
+		</ns0:atom>
+		<ns0:bond id="ring-bond-0" type="n1" start="ring-atom-0" end="ring-atom-1" line_width="3.0" bond_width="8.0" />
+		<ns0:bond id="ring-bond-1" type="n2" start="ring-atom-1" end="ring-atom-2" line_width="3.0" bond_width="8.0" />
+		<ns0:bond id="ring-bond-2" type="n1" start="ring-atom-2" end="ring-atom-3" line_width="3.0" bond_width="8.0" />
+		<ns0:bond id="ring-bond-3" type="n1" start="ring-atom-3" end="ring-atom-4" line_width="3.0" bond_width="8.0" />
+		<ns0:bond id="ring-bond-4" type="n2" start="ring-atom-4" end="ring-atom-5" line_width="3.0" bond_width="8.0" />
+		<ns0:bond id="ring-bond-5" type="n1" start="ring-atom-5" end="ring-atom-0" line_width="3.0" bond_width="8.0" />
+	</ns0:molecule>
+	<ns0:text id="ring-label">
+		<ns0:font family="Atkinson Hyperlegible Next" size="64" color="#000000" />
+		<ns0:point x="126" y="407.000" z="0" />
+		<ns0:ftext>Pyran</ns0:ftext>
+	</ns0:text>
+</ns0:cdml>

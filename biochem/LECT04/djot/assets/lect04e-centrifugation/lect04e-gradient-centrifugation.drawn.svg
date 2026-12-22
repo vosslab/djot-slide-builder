@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="720" viewBox="0 0 1320 720">
+  <title>Separation by sedimentation coefficient in a swinging-bucket rotor</title>
+  <desc>A horizontal sucrose gradient shows yellow, magenta, and green-blue bands from the inner end toward the tube bottom at the outward end. Source figure: 04E image 17.</desc>
+  <metadata>biochem/LECT04/djot/assets/lect04e-centrifugation/image_017.jpg</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 9 5 L 0 10 Z" fill="#161616"/>
+    </marker>
+    <linearGradient id="sucrose-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+    <linearGradient id="sucrose-horizontal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="245" cy="352" r="106" fill="#DCE4E8" stroke="#161616" stroke-width="5"/>
+  <circle cx="245" cy="352" r="22" fill="#AAB9C1" stroke="#161616" stroke-width="4"/>
+  <path d="M 329 323 L 444 323 L 444 381 L 329 381 Z" fill="#B8C5CB" stroke="#161616" stroke-width="4"/>
+  <rect x="424" y="236" width="716" height="232" rx="50" fill="#D9E2E6" stroke="#161616" stroke-width="5"/>
+  <circle cx="440" cy="352" r="29" fill="#B8C5CB" stroke="#161616" stroke-width="5"/>
+  <circle cx="440" cy="352" r="8" fill="#161616"/>
+  <path d="M 487 287 L 1050 287 Q 1095 287 1095 352 Q 1095 417 1050 417 L 487 417 Z" fill="url(#sucrose-horizontal)" stroke="#161616" stroke-width="4"/>
+  <path d="M 499 298 L 499 406 M 511 298 L 511 406" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/>
+  <rect x="623" y="303" width="20" height="98" rx="6" fill="#FFE51A" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="770" y="303" width="20" height="98" rx="6" fill="#E72D88" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="917" y="303" width="20" height="98" rx="6" fill="#6FC79A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M 149 264 C 164 216 205 198 244 205" fill="none" stroke="#161616" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="820" y="75" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Separation by</text>
+  <text x="820" y="111" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">sedimentation coefficient</text>
+  <path d="M 920 131 C 900 190 844 251 780 297" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="96" y="551" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Rotor</text>
+  <path d="M 172 542 C 198 496 218 453 230 422" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="91" y="627" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="normal" text-anchor="start">Axis of rotation</text>
+  <path d="M 222 614 L 245 354" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="780" y="512" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Swinging bucket</text>
+  <path d="M 780 496 L 780 468" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="1162" y="541" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Outward</text>
+  <path d="M 1050 510 L 1242 510" fill="none" stroke="#161616" stroke-width="4" marker-end="url(#arrow)"/>
+</svg>

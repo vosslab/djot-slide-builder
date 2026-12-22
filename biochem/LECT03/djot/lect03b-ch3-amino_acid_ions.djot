@@ -20,20 +20,20 @@ color-theme: biochemistry
 
 # Alanine
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Alanine has two pK**~a~* *values*
 
-@body
+@left
 
-![Slide image 1](assets/lect03b-ch3-amino_acid_ions/image_001.png)
+![L-alanine in its neutral form, with red COOH oxygens, blue NH2, and methyl on the hashed stereobond.](assets/lect03b-ch3-amino_acid_ions/image_001.drawn.svg)
 
-- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 2.34]{color=#8D1D75}
+@right
+
+- [*COOH*]{color=red} — pK~a~ = 2.34
 - [remove H]{color=#1E6A39}
-
-- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 9.69]{color=#8D1D75}
-- [add H]{color=#EA7500}[^+^]{color=#EA7500}
+- [*NH~2~*]{color=blue} — pK~a~ = 9.69
+- [add H^+^]{color=#EA7500}
 
 === layout: one-panel
 
@@ -41,7 +41,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 2](assets/lect03b-ch3-amino_acid_ions/image_002.png)
+![L-alanine at pH 2 with NH3+ and COOH groups; methyl on the hashed stereobond.](assets/lect03b-ch3-amino_acid_ions/image_002.drawn.svg)
 
 === layout: one-panel
 
@@ -49,7 +49,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 3](assets/lect03b-ch3-amino_acid_ions/image_003.png)
+![L-alanine at pH 7 with NH3+ and COO- groups; dashed arc marks carboxylate delocalization.](assets/lect03b-ch3-amino_acid_ions/image_003.drawn.svg)
 
 === layout: one-panel
 
@@ -57,7 +57,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 4](assets/lect03b-ch3-amino_acid_ions/image_004.png)
+![L-alanine at pH 11 with NH2 and COO- groups; dashed arc marks carboxylate delocalization.](assets/lect03b-ch3-amino_acid_ions/image_004.drawn.svg)
 
 === layout: section
 
@@ -214,24 +214,21 @@ color-theme: biochemistry
 
 ![Slide image 14](assets/lect03b-ch3-amino_acid_ions/image_014.jpg)
 
-=== layout: stacked-panels
-@replaceme
+=== layout: two-panels
 
 # *Histidine has three pKa values*
 
-@top
+@left
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.png)
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
 
-- [pK]{color=#990099}[~a~]{color=#990099} [= 6.0]{color=#990099}
+@right
 
-- [pK]{color=#990099}[~a~]{color=#990099} [= 9.2]{color=#990099}
+- Histidine has three pK~a~ values:
+  - Imidazole ring N — pK~a~ = 6.0
+  - Amino group — pK~a~ = 9.2
+  - Carboxyl group — pK~a~ = 1.8
 
-- [pK]{color=#990099}[~a~]{color=#990099} [= 1.8]{color=#990099}
-
-@bottom
-
-- Histidine has three pK~a~ values (above)
 - [Get together in groups of 3-4 and determine the most common protonation state of histidine at each of the four following pH values\:]{color=red}
   - pH = 0, 4, 8, and 12
 
@@ -239,20 +236,20 @@ color-theme: biochemistry
 
 # Reminder of Alanine Ion States
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Alanine has two pK**~a~* *values*
 
-@body
+@left
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_001.png)
+![L-alanine in its neutral form, with red COOH oxygens, blue NH2, and methyl on the hashed stereobond.](assets/lect03b-ch3-amino_acid_ions/image_001.drawn.svg)
 
-- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 2.34]{color=#8D1D75}
+@right
+
+- [*COOH*]{color=red} — pK~a~ = 2.34
 - [remove H]{color=#1E6A39}
-
-- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 9.69]{color=#8D1D75}
-- [add H]{color=#EA7500}[^+^]{color=#EA7500}
+- [*NH~2~*]{color=blue} — pK~a~ = 9.69
+- [add H^+^]{color=#EA7500}
 
 === layout: one-panel
 
@@ -260,7 +257,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_002.png)
+![L-alanine at pH 2 with NH3+ and COOH groups; methyl on the hashed stereobond.](assets/lect03b-ch3-amino_acid_ions/image_002.drawn.svg)
 
 === layout: one-panel
 
@@ -268,7 +265,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_003.png)
+![L-alanine at pH 7 with NH3+ and COO- groups; dashed arc marks carboxylate delocalization.](assets/lect03b-ch3-amino_acid_ions/image_003.drawn.svg)
 
 === layout: one-panel
 
@@ -276,34 +273,27 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_004.png)
+![L-alanine at pH 11 with NH2 and COO- groups; dashed arc marks carboxylate delocalization.](assets/lect03b-ch3-amino_acid_ions/image_004.drawn.svg)
 
 === layout: section
 
 # Histidine
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Histidine has three pK**~a~* *values*
 
-@body
+@left
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.png)
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
 
-- [pK]{color=#990099}[~a~]{color=#990099} [= 6.0]{color=#990099}
-- [add H]{color=orange}[^+^]{color=orange}
+@right
 
-- [pK]{color=#990099}[~a~]{color=#990099} [= 9.2]{color=#990099}
-- [add H]{color=orange}[^+^]{color=orange}
-
-- [pK]{color=#990099}[~a~]{color=#990099} [= 1.8]{color=#990099}
-- [remove H]{color=#1E6A39}
-
-- As shown all chemical groups are neutral
-  - The above diagram represents an extremely rare species
-- Determine the most common protonation state of histidine at each of the four following pH values\:
-  - pH = 1, 4, 8, and 11
+- Imidazole N, pK~a~ 6.0 [add H^+^]{color=orange}
+- Amino group, pK~a~ 9.2 [add H^+^]{color=orange}
+- Carboxyl, pK~a~ 1.8 [remove H]{color=#1E6A39}
+- This all-neutral form is extremely rare.
+- Which form predominates at pH 1, 4, 8 and 11?
 
 === layout: one-panel
 @replaceme
@@ -382,7 +372,7 @@ hidden: true
 
 @body
 
-![Slide image 16](assets/lect03b-ch3-amino_acid_ions/image_016.png)
+![Slide image 16](assets/lect03b-ch3-amino_acid_ions/image_016.drawn.svg)
 
 === layout: one-panel
 
@@ -390,7 +380,7 @@ hidden: true
 
 @body
 
-![Slide image 17](assets/lect03b-ch3-amino_acid_ions/image_017.png)
+![Slide image 17](assets/lect03b-ch3-amino_acid_ions/image_017.drawn.svg)
 
 === layout: one-panel
 
@@ -398,7 +388,7 @@ hidden: true
 
 @body
 
-![Slide image 18](assets/lect03b-ch3-amino_acid_ions/image_018.png)
+![Slide image 18](assets/lect03b-ch3-amino_acid_ions/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -406,7 +396,7 @@ hidden: true
 
 @body
 
-![Slide image 19](assets/lect03b-ch3-amino_acid_ions/image_019.png)
+![Slide image 19](assets/lect03b-ch3-amino_acid_ions/image_019.drawn.svg)
 
 === layout: one-panel
 

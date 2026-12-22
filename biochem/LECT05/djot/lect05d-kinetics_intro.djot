@@ -56,27 +56,24 @@ color-theme: biochemistry
 
 ![Slide image 2](assets/lect05d-kinetics_intro/image_002.jpg)
 
-=== layout: two-panels
-@replaceme
+=== layout: one-plus-two-panels
 
 # *Enzymes*
 
 @left
 
-- cannot alter the equilibrium (K'~eq~) of the reaction
-  - the equilibrium is only dependent on the free energy difference between reactants and products
-- enzyme facilitate the formation of the transition state
-  - catalysis is all about the transition state
+- Enzymes change reaction rate but cannot alter equilibrium (K'~eq~), which depends only on the free-energy difference between reactants and products
+- Enzymes facilitate transition-state formation; catalysis is all about the transition state
 - Virtually every cellular reaction is catalyzed
 
-@right
+@top-right
 
 ![Slide image 3](assets/lect05d-kinetics_intro/image_003.jpg)
 
-![Slide image 4](assets/lect05d-kinetics_intro/image_004.png)
 
-- *does not*
-- *change*
+@bottom-right
+
+![Catalyzed and uncatalyzed reaction energy profile](assets/energetics/energy_profile.drawn.svg)
 
 === layout: two-panels
 
@@ -119,13 +116,12 @@ color-theme: biochemistry
 # Enzymes speed up reactions
 
 === layout: one-panel
-@replaceme
 
 # *Enzymes speed up reactions*
 
 @body
 
-![Slide image 7](assets/lect05d-kinetics_intro/image_007.png)
+![Product formation with and without enzyme](assets/energetics/progress_vs_time.drawn.svg)
 
 - Even if &#916;G is a very large negative value,
 - it can take a long time to occur
@@ -138,19 +134,21 @@ color-theme: biochemistry
 
 ![Slide image 8](assets/lect05d-kinetics_intro/image_008.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 # *How does enzyme lower activation barrier?*
 
-@body
+@top-right
 
-- Enzymes catalyze reactions by lowering activation barrier
-- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- Enzymes lower the activation barrier by stabilizing the [transition state]{underline=true}, a short-lived, high-energy intermediate before product forms
+
+@bottom-right
 
 ![Slide image 8](assets/lect05d-kinetics_intro/image_001.jpg)
 
-![Slide image 8](assets/lect05d-kinetics_intro/image_004.png)
+@left
+
+![Catalyzed and uncatalyzed reaction energy profile](assets/energetics/energy_profile.drawn.svg)
 
 === layout: section
 @replaceme

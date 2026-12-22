@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" xmlns:ns1="urn:ferrum:document-object:v1" version="26.07">
+  <paper type="A4" orientation="portrait" crop_svg="1" crop_margin="12" />
+  <molecule id="ferrum-molecule-v1-0" ns1:id="ferrum-document-object-v1/fe2eac426d3df6543d7d6198387a6e77">
+    <atom id="ferrum-atom-v1-0" name="C" ns1:id="ferrum-document-object-v1/9ae66f15ddfe44594fe6afa2b8a82679">
+      <point x="223.33973953923632" y="305.85794991434574" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-1" name="C" ns1:id="ferrum-document-object-v1/dcec9b598285e2e8c59a0c407fbcadfc">
+      <point x="260.46622065090787" y="290.9708951262187" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-2" name="C" ns1:id="ferrum-document-object-v1/82c68e98a5e8c68c5a7bb23253761132">
+      <point x="291.9220288407924" y="315.6798435279859" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-3" name="C" ns1:id="ferrum-document-object-v1/1887dc7a8e5a2708265599adeed514b4">
+      <point x="329.048509952464" y="300.7927887398589" z="0" />
+      <font size="0.01" color="#000000" />
+    </atom>
+    <atom id="ferrum-atom-v1-4" name="O" ns1:id="ferrum-document-object-v1/2eee502782c0de1ace36bd2b51975167">
+      <point x="334.719182874251" y="261.1967855499647" z="0" />
+    </atom>
+    <atom id="ferrum-atom-v1-5" name="O" charge="-1" ns1:id="ferrum-document-object-v1/f3c3632080d82c1845a55eacac5248cb">
+      <point x="360.5043181423485" y="325.50173714162605" z="0" />
+    </atom>
+    <bond id="ferrum-bond-v1-0" type="n1" start="ferrum-atom-v1-0" end="ferrum-atom-v1-1" ns1:id="ferrum-document-object-v1/16da765ecd77039ab5f042cbcb6267ba" />
+    <bond id="ferrum-bond-v1-1" type="n1" start="ferrum-atom-v1-1" end="ferrum-atom-v1-2" ns1:id="ferrum-document-object-v1/65aef6608a36c6208108f3e1b965cc3d" />
+    <bond id="ferrum-bond-v1-2" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-3" ns1:id="ferrum-document-object-v1/e668be231f125732c7b62c6c4f46fbe6" />
+    <bond id="ferrum-bond-v1-3" type="n2" start="ferrum-atom-v1-3" end="ferrum-atom-v1-4" ns1:id="ferrum-document-object-v1/dca2d4f6beabd9147e148e061397527a" />
+    <bond id="ferrum-bond-v1-4" type="n1" start="ferrum-atom-v1-3" end="ferrum-atom-v1-5" ns1:id="ferrum-document-object-v1/c39cbe282acb9123152617b2578c9b00" />
+  </molecule>
+</cdml>

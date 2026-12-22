@@ -15,23 +15,22 @@ color-theme: biochemistry
 
 # Polysaccharides (Lots of monomers)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
 # *Two types of Polysaccharides*
 
-@body
+@top-left
 
-![Slide image 1](assets/lect08e-carbs_4-polysaccharides/image_001.png)
+![Eight identical monomers in unbranched and branched homopolysaccharide chains](assets/lect08e-carbs_4-polysaccharides/homopolysaccharide-forms.drawn.svg)
 
-![Slide image 2](assets/lect08e-carbs_4-polysaccharides/image_002.png)
+@top-right
 
-- at least 50 residues &#8594; 1000s atoms
-- Two major categories\:
-  - 1. Homopolysaccharides
-    - all of the same monomers
-  - 2. Heteropolysaccharides
-    - two of more different monomers
+![Two-type and multiple-type heteropolysaccharide chains](assets/lect08e-carbs_4-polysaccharides/heteropolysaccharide-forms.drawn.svg)
+
+@bottom
+
+- At least 50 residues &#8594; 1000s of atoms
+- Two major categories: homopolysaccharides (all the same monomers) and heteropolysaccharides (two or more different monomers)
 
 === layout: two-panels
 
@@ -39,20 +38,13 @@ color-theme: biochemistry
 
 @left
 
-- Contain two or more different kind of monosaccharides
-- Heteropolysaccharides
-  - Hyaluronic acid
-  - Chondroitin sulfates
-  - Dermatan sulfates
-  - Keratan sulfates
-- Usually they provide extracellular support for organisms of all kingdoms\:
-  - the bacteria cell envelope
-  - the matrix that holds individual cells together in animal tissues
-  - provides protection, shape and support to cells, tissues and organs
+- Contain two or more different kinds of monosaccharides
+- Examples: hyaluronic acid, chondroitin sulfates, dermatan sulfates, and keratan sulfates
+- Usually provide extracellular support across all kingdoms: bacterial cell envelopes; matrices holding animal tissue cells together; and protection, shape, and support for cells, tissues, and organs
 
 @right
 
-![Slide image 3](assets/lect08e-carbs_4-polysaccharides/image_003.jpg)
+![Four polysaccharide chain forms: same-type, two-type, and mixed-type monomers with unbranched or branched chains](assets/lect08e-carbs_4-polysaccharides/polysaccharide-types.drawn.svg)
 
 === layout: one-panel
 
@@ -98,7 +90,7 @@ color-theme: biochemistry
 
 @right
 
-![Slide image 4](assets/lect08e-carbs_4-polysaccharides/image_003.jpg)
+![Four polysaccharide chain forms: same-type, two-type, and mixed-type monomers with unbranched or branched chains](assets/lect08e-carbs_4-polysaccharides/polysaccharide-types.drawn.svg)
 
 === layout: one-panel
 
@@ -187,7 +179,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 11](assets/lect08e-carbs_4-polysaccharides/image_011.png)
+![Glycogen network with every non-reducing end marked N, one reducing end marked R, and alpha (1 to 6) branches every 8 to 12 residues](assets/lect08e-carbs_4-polysaccharides/glycogen-ends-and-branches.drawn.svg)
 
 === layout: section
 

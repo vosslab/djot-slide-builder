@@ -159,13 +159,12 @@ Native reconstruction needed: 16 positioned diagram labels.
 # Allosteric enzymes (Non M&#8211;M enzymes)
 
 === layout: one-panel
-@replaceme
 
 # *Committed Step*
 
 @body
 
-![Slide image 4](assets/lect07b-allostery/image_004.png)
+![Committed pathway from A to F, with A-to-B as the committed step](assets/lect07b-allostery/committed_pathway.drawn.svg)
 
 - The conversion of A to B is the committed step,
 - because once this occurs B is committed to being converted into F.
@@ -280,13 +279,12 @@ Native reconstruction needed: 16 positioned diagram labels.
 - *No More Product F enzyme e**~1~* *is active again*
 
 === layout: one-panel
-@replaceme
 
 # *Feedback Inhibition*
 
 @body
 
-![Slide image 5](assets/lect07b-allostery/image_005.png)
+![Feedback inhibition by end product F](assets/lect07b-allostery/feedback_inhibition.drawn.svg)
 
 - The amount of F synthesized can be regulated by feedback inhibition.
 - The pathway product F inhibits enzyme e~1~ by binding to a regulatory site on the enzyme that is distinct from the active site.
@@ -514,7 +512,6 @@ Native reconstruction needed: 16 positioned diagram labels.
 # [Sequential]{color=#D62E4E} [Model]{color=#D62E4E}
 
 === layout: one-panel
-@replaceme
 
 # *Sequential Model*
 
@@ -522,7 +519,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 - The sequential model for allosteric enzymes proposes that subunits undergo sequential changes in structure.
 
-![Slide image 17](assets/lect07b-allostery/image_017.jpg)
+![Sequential ligand binding with progressive occupancy](assets/lect07b-allostery/sequential_binding.drawn.svg)
 
 === layout: stacked-panels
 
@@ -530,11 +527,11 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @top
 
-![Slide image 17](assets/lect07b-allostery/image_017.jpg)
+![Sequential ligand binding with progressive occupancy](assets/lect07b-allostery/sequential_binding.drawn.svg)
 
 @bottom
 
-![Slide image 18](assets/lect07b-allostery/image_018.jpg)
+![Sequential subunit changes from T-like to R-like state](assets/lect07b-allostery/sequential_states.drawn.svg)
 
 === layout: one-panel
 

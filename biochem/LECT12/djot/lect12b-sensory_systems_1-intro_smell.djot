@@ -66,7 +66,7 @@ color-theme: biochemistry
 
 @right
 
-![Slide image 2](assets/lect12b-sensory_systems_1-intro_smell/image_002.jpg)
+![Epinephrine signals through a beta-adrenergic receptor, G protein, adenylate cyclase, cyclic AMP, and protein kinase A](assets/lect12b-sensory_systems_1-intro_smell/gpcr_signaling.drawn.svg)
 
 === layout: one-panel
 
@@ -108,7 +108,7 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @body
 
-![Slide image 5](assets/lect12b-sensory_systems_1-intro_smell/image_005.jpg)
+![The heterotrimeric G-protein cycle, including OFF and ON states, beta-gamma separation, and GTP hydrolysis](assets/lect12b-sensory_systems_1-intro_smell/g_protein_cycle.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -147,7 +147,7 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @body
 
-![Slide image 6](assets/lect12b-sensory_systems_1-intro_smell/image_002.jpg)
+![Epinephrine signals through a beta-adrenergic receptor, G protein, adenylate cyclase, cyclic AMP, and protein kinase A](assets/lect12b-sensory_systems_1-intro_smell/gpcr_signaling.drawn.svg)
 
 === layout: one-panel
 
@@ -289,24 +289,30 @@ Native reconstruction needed: 18 positioned diagram labels.
 ![Slide image 20](assets/lect12b-sensory_systems_1-intro_smell/image_020.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 21](assets/lect12b-sensory_systems_1-intro_smell/image_021.jpg)
+![R- and S-carvone structures](assets/lect12b-sensory_systems_1-intro_smell/carvone_pair.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
 
-@body
+@bottom
 
-![Slide image 21](assets/lect12b-sensory_systems_1-intro_smell/image_021.jpg)
+![R- and S-carvone structures](assets/lect12b-sensory_systems_1-intro_smell/carvone_pair.drawn.svg)
 
-![Slide image 22](assets/lect12b-sensory_systems_1-intro_smell/image_022.png)
+@top-left
 
-![Slide image 23](assets/lect12b-sensory_systems_1-intro_smell/image_023.png)
+![Spearmint, paired with R-carvone](assets/lect12b-sensory_systems_1-intro_smell/image_022.png)
+
+(Spearmint)
+
+@top-right
+
+![Caraway, paired with S-carvone](assets/lect12b-sensory_systems_1-intro_smell/image_023.png)
+
+(Caraway)
 
 === layout: one-panel
 @replaceme

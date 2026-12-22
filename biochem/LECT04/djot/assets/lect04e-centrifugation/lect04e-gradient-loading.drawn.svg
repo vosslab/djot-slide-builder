@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720">
+  <title>Layer a protein sample over a sucrose gradient</title>
+  <desc>An angled pipette places a protein sample over a blue sucrose gradient in an open tube. Source figure: 04E image 16.</desc>
+  <metadata>biochem/LECT04/djot/assets/lect04e-centrifugation/image_016.jpg</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 9 5 L 0 10 Z" fill="#161616"/>
+    </marker>
+    <linearGradient id="sucrose-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+    <linearGradient id="sucrose-horizontal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="48%" stop-color="#91DDF8"/>
+      <stop offset="100%" stop-color="#3AB6F4"/>
+    </linearGradient>
+  </defs>
+  <path d="M 468 287 L 468 530.0 Q 468 653 590.0 653 Q 712 653 712 530.0 L 712 287 Z" fill="url(#sucrose-vertical)"/>
+  <path d="M 455 270 L 455 530.0 Q 455 665 590.0 665 Q 725 665 725 530.0 L 725 270" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 466 272 L 466 530.0 Q 466 655 590.0 655 Q 714 655 714 530.0 L 714 272" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 451 272 L 469 272 M 711 272 L 729 272" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 470 298 L 710 298 L 710 327 Q 590.0 339 470 327 Z" fill="#161616"/>
+  <path d="M 163 111 L 180 83 L 518 286 L 501 314 Z" fill="#F7FBFD" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 501 314 L 533 333 L 518 286 Z" fill="#F7FBFD" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 525 337 C 519 346 519 351 525 356 C 531 351 531 346 525 337 Z" fill="#161616"/>
+  <text x="900" y="116" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Layer sample over</text>
+  <text x="900" y="154" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">sucrose gradient</text>
+  <path d="M 835 174 C 790 214 724 268 650 306" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="115" y="425" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Protein sample</text>
+  <path d="M 305 416 C 365 402 427 372 520 349" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="820" y="510" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Sucrose gradient</text>
+  <path d="M 815 520 C 785 518 735 506 660 492" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

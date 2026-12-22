@@ -272,18 +272,19 @@ What functional group is commonly used in cells to transfer energy from one orga
 
 # What is a dipole? How does it relate to a water molecule?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Electrical Asymmetry*
 
-@body
+@left
 
 ![Slide image 12](assets/lect02b-ch2-water/image_012.jpg)
 
-![Slide image 13](assets/lect02b-ch2-water/image_013.jpg)
+@right
 
 - Significant dipole
+
+![Water molecule with 2delta minus on oxygen, delta plus on each hydrogen, and a net dipole toward the hydrogen side](assets/lect02b-ch2-water/water-dipole.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -349,7 +350,7 @@ What functional group is commonly used in cells to transfer energy from one orga
 
 @left
 
-![Slide image 18](assets/lect02b-ch2-water/image_018.jpg)
+![Water hydrogen-bond geometry with 104.5 degree H-O-H angles, a 0.177 nm H...O distance and a 0.0965 nm covalent O-H length](assets/lect02b-ch2-water/water-bond-geometry.drawn.svg)
 
 @top-right
 

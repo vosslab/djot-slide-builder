@@ -51,7 +51,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 2](assets/lect07xd-irrev_inhib/image_002.png)
+![Slide image 2](assets/lect07xd-irrev_inhib/image_002.drawn.svg)
 
 @right
 
@@ -112,7 +112,6 @@ color-theme: biochemistry
 - [_Lys48_]{color=#000080}
 
 === layout: two-panels
-@replaceme
 
 # *Target for Degradation*
 
@@ -124,7 +123,7 @@ color-theme: biochemistry
 
 @right
 
-![Slide image 5](assets/lect07xd-irrev_inhib/image_005.png)
+![Slide image 5](assets/lect07xd-irrev_inhib/image_005.drawn.svg)
 
 ![Slide image 6](assets/lect07xd-irrev_inhib/image_006.png)
 
@@ -231,19 +230,13 @@ color-theme: biochemistry
 
 @left
 
-- Two subunits
-  - Regulatory subunit (R)
-  - Catalytic subunit (C)
-- Inactive Enzyme
-  - Hetero-tetramer R~2~C~2~
-  - cAMP molecules bind to each R subunit
-- Active Enzyme
-  - The R subunits dissociates from the C subunits
-  - Free C subunit is enzymatically active
+- Two subunits: regulatory (R) and catalytic (C)
+- Inactive enzyme: hetero-tetramer R~2~C~2~; cAMP molecules bind to each R subunit
+- Active enzyme: R subunits dissociate from C subunits; free C subunit is enzymatically active
 
 @right
 
-![Slide image 9](assets/lect07xd-irrev_inhib/image_009.png)
+![Slide image 9](assets/lect07xd-irrev_inhib/image_009.drawn.svg)
 
 === layout: two-panels
 @replaceme
@@ -325,7 +318,7 @@ color-theme: biochemistry
 
 @right
 
-![Slide image 17](assets/lect07xd-irrev_inhib/image_017.png)
+![Slide image 17](assets/lect07xd-irrev_inhib/image_017.drawn.svg)
 
 === layout: one-panel
 

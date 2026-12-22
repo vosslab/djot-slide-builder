@@ -283,7 +283,7 @@ hidden: true
 
 @body
 
-![Slide image 17](assets/lect06c-mm_equation/image_017.png)
+![Four-stage enzyme cycle: substrate enters, binds as ES, becomes products in the enzyme, and leaves](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -295,13 +295,15 @@ hidden: true
 - EP complex is short lived and does not affect reaction rate
 
 === layout: one-panel
-@replaceme
 
 # *E+S &#8594; ES &#8594; EP &#8594; E+P*
 
 @body
 
-![Slide image 17](assets/lect06c-mm_equation/image_017.png)
+![Four-stage enzyme cycle: substrate enters, binds as ES, becomes products in the enzyme, and leaves](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
+
+=> appear
+[*× EP — Omit the short-lived enzyme–product complex from the rate model.*]{color=red}
 
 === layout: one-panel
 @replaceme

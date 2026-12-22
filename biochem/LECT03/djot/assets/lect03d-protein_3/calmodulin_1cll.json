@@ -1,0 +1,53 @@
+{
+  "width": 1260,
+  "height": 850,
+  "dpi": 300,
+  "orientation": [0, 20, -30],
+  "framing": {
+    "margin": 34
+  },
+  "background": null,
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "hetero",
+        "residue_name": "CA",
+        "element": "CA"
+      },
+      "color": [1.0, 0.74, 0.08],
+      "radius": 2.4
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {"id": "A"},
+        "residue_range": {"start": 1, "end": 75}
+      },
+      "color": [0.08, 0.34, 0.72]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {"id": "A"},
+        "residue_range": {"start": 76, "end": 80}
+      },
+      "color": [0.72, 0.68, 0.57]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {"id": "A"},
+        "residue_range": {"start": 81, "end": 148}
+      },
+      "color": [0.57, 0.16, 0.61]
+    },
+    {
+      "selector": {"kind": "water"},
+      "omit": true
+    },
+    {
+      "selector": {"kind": "hetero"},
+      "omit": true
+    }
+  ]
+}

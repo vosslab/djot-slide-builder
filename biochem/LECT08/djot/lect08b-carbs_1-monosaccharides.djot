@@ -176,104 +176,125 @@ color-theme: biochemistry
 
 # Chemical Representation of Carbohydrate
 
-=== layout: one-panel
-@replaceme
+=== layout: six-panels
 
-# *Which one of the following chemical structures is glucose?*
+# Which structure is glucose?
 
-@body
+@top-center
 
 ![Slide image 3](assets/lect08b-carbs_1-monosaccharides/image_003.png)
 
+*B*
+
+@top-left
+
 ![Slide image 4](assets/lect08b-carbs_1-monosaccharides/image_004.png)
+
+*A*
+
+@top-right
 
 ![Slide image 5](assets/lect08b-carbs_1-monosaccharides/image_005.png)
 
+*C*
+
+@bottom-right
+
 ![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
 
-![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.png)
+*F*
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.png)
+@bottom-center
 
-- A
+![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
 
-- A
+*E*
 
-- B
+@bottom-left
 
-- C
+![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
 
-- D
+*D*
 
-- E
+=== layout: six-panels
 
-- F
+# Which structure is [*NOT*]{color=red} glucose?
 
-=== layout: one-panel
-@replaceme
+@top-center
 
-# *Which one of the following chemical structures is* [*NOT*]{color=red} *glucose?*
+![Slide image 3](assets/lect08b-carbs_1-monosaccharides/image_003.png)
 
-@body
+*B*
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_003.png)
+@top-left
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_004.png)
+![Slide image 4](assets/lect08b-carbs_1-monosaccharides/image_004.png)
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_005.png)
+*A*
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_006.png)
+@top-right
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_007.png)
+![Slide image 5](assets/lect08b-carbs_1-monosaccharides/image_005.png)
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.png)
+*C*
 
-- A
+@bottom-right
 
-- A
+![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
 
-- B
+*F*
 
-- C
+@bottom-center
 
-- D
+![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
 
-- E
+*E*
 
-- F
+@bottom-left
 
-=== layout: one-panel
-@replaceme
+![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
+
+*D*
+
+=== layout: six-panels
 
 # *They are ALL Glucose!!!*
 
-@body
+@top-center
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_003.png)
+![Slide image 3](assets/lect08b-carbs_1-monosaccharides/image_003.png)
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_004.png)
+*B*
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_005.png)
+@top-left
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_006.png)
+![Slide image 4](assets/lect08b-carbs_1-monosaccharides/image_004.png)
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_007.png)
+*A*
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.png)
+@top-right
 
-- A
+![Slide image 5](assets/lect08b-carbs_1-monosaccharides/image_005.png)
 
-- A
+*C*
 
-- B
+@bottom-right
 
-- C
+![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
 
-- D
+*F*
 
-- E
+@bottom-center
 
-- F
+![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
+
+*E*
+
+@bottom-left
+
+![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
+
+*D*
 
 === layout: two-panels
 @replaceme

@@ -1,11 +1,11 @@
 # SVG diagram components
 
-Use a self-contained SVG for a labeled diagram: embedded original artwork, editable SVG text,
-and vector leaders or arrows. Compose one artwork image with its associated labels; labels may
-extend beyond the image rectangle. Size the SVG viewport to include those labels and leaders.
-Keep slide titles, captions, and explanatory prose in native Djot text boxes. The SVG remains
-one image object in Impress; edit its labels in the SVG source rather than as Impress text boxes.
-Do not convert a complete slide into a bitmap to preserve its layout.
+Slides and native ODP text must remain editable. A figure may be a single image object. For a
+labeled diagram, use a self-contained SVG with original artwork and vector leaders or arrows.
+Labels may be SVG text, vector paths, or part of the image, as appropriate. Compose one artwork
+image with its associated labels; labels may extend beyond the image rectangle. Size the SVG
+viewport to include those labels and leaders. Keep slide titles, captions, and explanatory prose
+in native Djot text boxes. Do not convert a complete slide into a bitmap to preserve its layout.
 
 ## Asset contract
 
@@ -15,12 +15,12 @@ Do not convert a complete slide into a bitmap to preserve its layout.
   keeping labels, strokes and arrowheads clear of the viewport edge. Preserve white fills that
   belong to biological structures, annotation panels or embedded source images.
 - Embed PNG/JPEG component artwork with data URIs. Preserve transparency and source geometry.
-- Keep labels as text, with explicit coordinates, fonts, sizes, and subscript positioning.
+- When labels are text, use explicit coordinates, fonts, sizes, and subscript positioning.
 - Apply the font roles in [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md): Atkinson Hyperlegible Next for
   ordinary SVG text, Atkinson Hyperlegible Mono for monospace and IBM Plex Sans Condensed for
   narrow text. Use the installed families by name; keep font files out of individual SVGs.
-- Use simple shapes/paths and flat live text. Add a text outline only when it improves readability.
-- Keep leaders and arrows as vector paths. Use stable group and element IDs for later edits.
+- Use simple shapes and paths. Add a text outline only when it improves readability.
+- Keep leaders and arrows as vector paths. Use stable group and element IDs where useful.
 - Use static, self-contained content; external resources, scripts, and foreign objects are rejected.
 - The ODP contains the original SVG bytes with `image/svg+xml` MIME type. Sizing reads the SVG
   viewport directly; there is no PNG conversion step. LibreOffice produces the PDF.
@@ -52,8 +52,9 @@ Failures and converted figures without live text receive review reasons. The mea
 and LibreOffice compatibility corrections are recorded in
 [../archive/metafile_vector_followup.md](../archive/metafile_vector_followup.md).
 
-Existing labels already baked into source artwork remain raster labels. Newly reconstructed labels
-are editable text. Review both at presentation scale, particularly after changing crops or fonts.
+Existing labels already baked into source artwork remain part of the image. Newly reconstructed
+labels may use text, paths, or image content. Review labels at presentation scale, particularly
+after changing crops or fonts.
 
 ### Normalize a drawn SVG
 

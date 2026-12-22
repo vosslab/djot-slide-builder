@@ -772,32 +772,41 @@ color-theme: biochemistry
 
 ![Slide image 57](assets/lect03c-protein_1-2/image_057.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: six-panels
 
-# *Can you make all of these?*
+@top-left
 
-@body
+A
 
 ![Slide image 58](assets/lect03c-protein_1-2/image_058.png)
 
-![Slide image 59](assets/lect03c-protein_1-2/image_059.png)
+@top-center
 
-![Slide image 60](assets/lect03c-protein_1-2/image_060.png)
+B
+
+![A diagonal green spiral ribbon connects two upward-pointing red arrows](assets/lect03c-protein_1-2/fold_it_beta_alpha_beta.drawn.svg)
+
+@top-right
+
+C
+
+![Four beta strands numbered 3, 2, 1, 4 from left to right, pointing up, down, up, down, with the chain running from N to C](assets/lect03c-protein_1-2/greek_key_sheet.drawn.svg)
+
+@bottom-left
+
+D
 
 ![Slide image 61](assets/lect03c-protein_1-2/image_061.png)
 
+@bottom-center
+
+E
+
 ![Slide image 62](assets/lect03c-protein_1-2/image_062.png)
 
-- A
+@bottom-right
 
-- C
-
-- B
-
-- D
-
-- E
+*Can you make all of these?*
 
 === layout: section
 

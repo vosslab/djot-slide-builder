@@ -43,10 +43,9 @@ color-theme: biochemistry
 
 === layout: one-panel
 
-
 @body
 
-![Slide image 3](assets/lect10c-lipids_2-phospholipids/image_003.jpg)
+![Slide image 3](assets/lect10c-lipids_2-phospholipids/fatty_acid_packing.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -178,7 +177,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 13](assets/lect10c-lipids_2-phospholipids/image_013.png)
+![Slide image 13](assets/lect10c-lipids_2-phospholipids/stearate_trans_cis_oleate.drawn.svg)
 
 @right
 
@@ -206,19 +205,17 @@ color-theme: biochemistry
 
 # *Glycerides*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Glycerol + Fatty Acid
 
-@body
+@left
 
-![Slide image 14](assets/lect10c-lipids_2-phospholipids/image_014.png)
+![Slide image 14](assets/lect10c-lipids_2-phospholipids/glycerol_numbered.drawn.svg)
 
-![Slide image 15](assets/lect10c-lipids_2-phospholipids/image_015.png)
+@right
 
-- *Fatty Acid*
-
-- *+*
+![Slide image 15](assets/lect10c-lipids_2-phospholipids/butyrate.drawn.svg)
 
 === layout: one-panel
 
@@ -389,13 +386,12 @@ hidden: true
 # Phospholipids
 
 === layout: one-panel
-@replaceme
 
 # *Phospholipids*
 
 @body
 
-![Slide image 25](assets/lect10c-lipids_2-phospholipids/image_025.jpg)
+![Slide image 25](assets/lect10c-lipids_2-phospholipids/glycerophospholipid_components.drawn.svg)
 
 - Phospholipids are composed of four components\: fatty acids (2 or more), a platform (glycerol), a phosphate, and an alcohol.
 
@@ -403,10 +399,11 @@ hidden: true
 
 === layout: one-panel
 
+# *Shorthand Depiction*
 
 @body
 
-![Slide image 26](assets/lect10c-lipids_2-phospholipids/image_026.jpg)
+![Slide image 26](assets/lect10c-lipids_2-phospholipids/phospholipid_shorthand.drawn.svg)
 
 === layout: one-panel
 

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" xmlns:ns1="urn:ferrum:document-object:v1" version="26.07">
+  <paper type="A4" orientation="portrait" crop_svg="1" crop_margin="12" />
+  <molecule id="ferrum-molecule-v1-0" ns1:id="ferrum-document-object-v1/796d2747099731c0a9b0c5da4fe8aff7">
+    <atom id="ferrum-atom-v1-0" name="O" ns1:id="ferrum-document-object-v1/f215c9fced7f8c0703a75a2661ae6e9f" hydrogens="on" explicit_hydrogens="1">
+      <point x="335" y="250" z="0" />
+      <font color="#a00018" />
+    </atom>
+    <atom id="ferrum-atom-v1-1" name="C" ns1:id="ferrum-document-object-v1/d4d5697f38894eb7f859906998b00be9" show="yes" hydrogens="on" explicit_hydrogens="2" show_number="yes" number="1">
+      <point x="250" y="250" z="0" />
+    </atom>
+    <atom id="ferrum-atom-v1-2" name="C" ns1:id="ferrum-document-object-v1/bed06ca9348cfe3755b908d7e24a9f1c" show="yes" hydrogens="on" explicit_hydrogens="1" show_number="yes" number="2">
+      <point x="250" y="320" z="0" />
+    </atom>
+    <atom id="ferrum-atom-v1-3" name="O" ns1:id="ferrum-document-object-v1/3bb86e2541c21a5ba7735fe7f7d84f68" hydrogens="on" explicit_hydrogens="1">
+      <point x="335" y="320" z="0" />
+      <font color="#a00018" />
+    </atom>
+    <atom id="ferrum-atom-v1-4" name="C" ns1:id="ferrum-document-object-v1/3c0a7ac7c46b10a1f8dbf11bbb0e757b" show="yes" hydrogens="on" explicit_hydrogens="2" show_number="yes" number="3">
+      <point x="250" y="390" z="0" />
+    </atom>
+    <atom id="ferrum-atom-v1-5" name="O" ns1:id="ferrum-document-object-v1/e783db865dcc9547d94eb06d504674a7" hydrogens="on" explicit_hydrogens="1">
+      <point x="335" y="390" z="0" />
+      <font color="#a00018" />
+    </atom>
+    <bond id="ferrum-bond-v1-0" type="n1" start="ferrum-atom-v1-0" end="ferrum-atom-v1-1" ns1:id="ferrum-document-object-v1/0e66b957c91a765226bd5b9ba613d8d8" />
+    <bond id="ferrum-bond-v1-1" type="n1" start="ferrum-atom-v1-1" end="ferrum-atom-v1-2" ns1:id="ferrum-document-object-v1/52fcbff295b250b0c3d7f7493898e514" />
+    <bond id="ferrum-bond-v1-2" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-3" ns1:id="ferrum-document-object-v1/f4580fba364f9f3d78fc5688f88eb4f1" />
+    <bond id="ferrum-bond-v1-3" type="n1" start="ferrum-atom-v1-2" end="ferrum-atom-v1-4" ns1:id="ferrum-document-object-v1/f61128a2a79c597f73cdd2c79b748f7a" />
+    <bond id="ferrum-bond-v1-4" type="n1" start="ferrum-atom-v1-4" end="ferrum-atom-v1-5" ns1:id="ferrum-document-object-v1/2170fdd44e4ada86fa31c7b9dbf7cdfe" />
+  </molecule>
+  <text id="glycerol-label">
+    <point x="255" y="420" />
+    <ftext>Glycerol</ftext>
+  </text>
+</cdml>

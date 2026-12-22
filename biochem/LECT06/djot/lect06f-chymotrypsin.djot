@@ -588,21 +588,18 @@ color-theme: biochemistry
 ![Slide image 28](assets/lect06f-chymotrypsin/image_028.jpg)
 
 === layout: two-panels
-@replaceme
 
 # *Serine Proteases*
 
 @left
 
-- In digestion, trypsin, chymotrypsin and elastase work together to chop up proteins.
-- Each has a particular taste for protein chains\:
-  - [*trypsin*]{color=blue underline=true} (top) cuts next to lysine and arginine
-  - [*chymotrypsin*]{color=#5B277D underline=true} (middle) cuts next to phenylalanine and other large amino acids
-  - [*elastase*]{color=#650953 underline=true} likes chains with small amino acids like alanine (bottom)
+- During digestion, [*trypsin*]{color=blue underline=true} (top), [*chymotrypsin*]{color=#5B277D underline=true} (middle), and [*elastase*]{color=#650953 underline=true} (bottom) cut proteins at different sites:
+  - Trypsin cuts after lysine or arginine; chymotrypsin after phenylalanine and other large amino acids.
+  - Elastase favors small amino acids such as alanine.
 
 @right
 
-![Slide image 29](assets/lect06f-chymotrypsin/image_029.png)
+![Trypsin, chymotrypsin, and elastase in aligned space-filling views, with the catalytic triad highlighted](assets/lect06f-chymotrypsin/serine_proteases.webp)
 
 === layout: one-panel
 

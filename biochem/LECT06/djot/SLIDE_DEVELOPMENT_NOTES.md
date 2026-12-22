@@ -1,0 +1,110 @@
+# LECT06 slide development notes
+
+Ordinals count every `=== layout:` block, including hidden slides. Import provenance is linked
+per deck. The imported announcement deck is intentionally omitted.
+
+## `lect06b-mm_kinetics.djot`
+
+[Import report](assets/lect06b-mm_kinetics/import_report.json). Slides 1–54: kinetic constants, substrate preference, turnover, specificity and
+Lineweaver–Burk analysis. Keep the acetaldehyde-dehydrogenase examples (20–21), substrate-preference
+data (34), car analogy (35), and the practice/summary sequence (48–54); none is interchangeable with
+the catalytic-cycle artwork used in neighboring decks. No art replacement.
+
+## `lect06c-mm_equation.djot`
+
+[Import report](assets/lect06c-mm_equation/import_report.json). Slide 26, “E+S → ES → EP → E+P”: replace source `image_017.png` with
+`assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg`, retaining all four labeled states, arrows, pocket change and substrate/product
+geometry. Slide 28 repeats that same replacement and reveals the native red `× EP` cue in the same click; it explicitly marks EP omitted from the rate model while the complete cycle
+remains visible. Keep the repeated cycle because the second placement teaches a different point.
+Source mapping: both placements were `image_017.png` (census IDs 626 and 627); the similarly
+numbered rate-constant equation `image_019.png` remains untouched.
+
+Run the recipe from the slide-builder root. It writes one SVG for the rate equation and two for catalytic strategies under `_temp/`.
+
+```sh
+out="$PWD/_temp/catalytic_cycle"
+(cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.catalytic_cycle.build --output-dir "$out")
+```
+
+The cycle output is `$out/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg`; the other two outputs are under `$out/lect06c-catalytic_strategies/`.
+
+## `lect06c-catalytic_strategies.djot`
+
+[Import report](assets/lect06c-catalytic_strategies/import_report.json). Slide 7, “Induced Fit: Strain or Distortion”: replace `image_003.png` with
+`assets/lect06c-catalytic_strategies/induced_fit_strain.drawn.svg`; keep three enzyme views, straight substrate, bent transition-state substrate,
+separated products, plus sign and labels. Slide 8, “Proximity and Orientation Effects”: replace
+`image_004.png` with `assets/lect06c-catalytic_strategies/proximity_orientation.drawn.svg`; keep separated A/B reactants, enzyme, direction,
+product, concentration analogy, and the tab/notch that specifies aligned orientation. Preserve the
+nucleophilic attack and electron-pair movement examples (18–20) and the four strategy sequence (16,
+26, 30, 34): they teach distinct chemical mechanisms.
+
+The `catalytic_cycle` recipe above also writes both figures to `$out/lect06c-catalytic_strategies/`. Copy those two
+SVGs into `assets/lect06c-catalytic_strategies/`. Keep the induced-fit bend and the proximity figure’s matching
+tab/notch; these are the teaching distinctions.
+
+## `lect06d-modulation_of_enzyme_activity.djot`
+
+[Import report](assets/lect06d-modulation_of_enzyme_activity/import_report.json). Slide 9, “Molecular Aspects of pH Dependence,” keeps the source diagram and
+explanatory detail. Slide 14 retains the original egg/milk comparison (`image_009.png`): fried
+egg represents permanent denaturation, warmed milk reversible denaturation. Keep that contrast and
+the pH-versus-temperature comparisons (5–13, 20); they distinguish causes and reversibility. No art
+replacement.
+
+## `lect06e-inhbitors.djot`
+
+[Import report](assets/lect06e-inhbitors/import_report.json). Djot ordinals 5–8 replace `image_002.jpg` → `substrate.drawn.svg`,
+`image_003.jpg` → `competitive.drawn.svg`, `image_004.jpg` → `uncompetitive.drawn.svg`, and
+`image_005.jpg` → `noncompetitive.drawn.svg`, all in `assets/lect06e-inhbitors/inhibitor_art/`. Bound-state repeats map
+ordinal 9 `image_007.jpg` → `competitive.drawn.svg`; ordinal 11 `image_010.jpg` →
+`uncompetitive.drawn.svg`; ordinal 13 `image_012.jpg` → `noncompetitive.drawn.svg`; and ordinals 22–24
+repeat those same three mappings in order. Preserve the teal substrate/complementary pocket,
+distinct magenta competitive inhibitor, blue inhibitor at the ES shoulder pocket, and orange
+noncompetitive inhibitor in a side pocket that widens the active site while leaving substrate
+clearance. Keep the reversible inhibition comparison, Lineweaver–Burk plot (16), clinical methanol
+example (19), and practice sequence (26): their order moves from model to kinetics and application.
+
+Regenerate from the slide-builder root; this recipe writes four flat SVG files into the output
+directory:
+
+```sh
+out="$PWD/_temp/inhibitor_art"
+(cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.inhibitor_art.build --output-dir "$out")
+```
+
+Copy the required outputs from `$out/` into `biochem/LECT06/djot/assets/lect06e-inhbitors/inhibitor_art/`. Keep transparent
+figure-only canvases, labels and leaders, and the four ligand placements described above.
+
+## `lect06f-chymotrypsin-mini.djot`
+
+[Import report](assets/lect06f-chymotrypsin-mini/import_report.json). Slide 23, “Serine Proteases,” replaces original `image_011.png` with
+`assets/lect06f-chymotrypsin/serine_proteases.webp`. Keep the vertical trypsin/chymotrypsin/elastase order and highlighted
+His57/Asp102/Ser195 triads. The mini deck retains the compact model-enzyme, substrate-specificity
+and active-site strategy sequence (3–21), ending with this comparative structure view.
+
+The supplied aligned CIF and scene JSON are sufficient to render the figure. The original coordinates came from [RCSB 2PTN](https://www.rcsb.org/structure/2PTN), [RCSB 4CHA](https://www.rcsb.org/structure/4CHA),
+[RCSB 1QNJ](https://www.rcsb.org/structure/1QNJ); download mmCIF from [RCSB coordinate files](https://files.rcsb.org/download/). Assemble author chains 2PTN A, 4CHA
+A+B+C (one mature enzyme), and 1QNJ A; select His57/Asp102/Ser195 and align triad C-alpha
+coordinates to 4CHA. Use the resulting CIF and scene JSON with `/Users/vosslab/nsh/RUST/goodsell-oxillustrate-rs/target/release/illustrate biochem/LECT06/djot/assets/lect06f-chymotrypsin/serine_proteases_aligned.cif --scene biochem/LECT06/djot/assets/lect06f-chymotrypsin/serine_proteases.scene.json --output biochem/LECT06/djot/assets/lect06f-chymotrypsin/serine_proteases.webp`. Source mappings,
+residue label IDs, fit, camera, palette and scene values are recorded in the delivered CIF/scene and
+linked RCSB records; original low-resolution PNG is retained.
+
+## `lect06f-chymotrypsin.djot`
+
+[Import report](assets/lect06f-chymotrypsin/import_report.json). Slide 56, “Serine Proteases,” replaces original `image_029.png` with the
+same `assets/lect06f-chymotrypsin/serine_proteases.webp`. Keep the ordered three-enzyme comparison and marked catalytic triad atoms;
+the full deck’s preceding mapping, assay, acylation/deacylation sequence and mechanism walk-through
+(20–54) provide the explanation that the mini version omits. Reuse one image so both versions teach
+from the same structural rendering.
+
+Use the same source links, chain mapping and renderer command under `lect06f-chymotrypsin-mini.djot`; its
+delivered `serine_proteases_aligned.cif` and `serine_proteases.scene.json` are the reproducible inputs. Source image
+`image_029.png` remains in the asset directory.
+
+## `lect06xxx-advanced_kinetics.djot`
+
+[Import report](assets/lect06xxx-advanced_kinetics/import_report.json). Slides 1–108 keep the extended kinetics sequence: unimolecular
+reaction/equilibrium (8–24), Michaelis–Menten and inhibition (26–74), then ligand
+binding/cooperativity (76–107). Keep the derivation examples and sequential/concerted model
+comparison; this is the broad reference deck, not a duplicate to trim. Its
+`image_017`–`image_019` kinetic equations are not enzyme-cycle artwork and remain
+unchanged.
