@@ -1,0 +1,1016 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4C*
+
+@body
+
+- Gel Electrophoresis
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: one-panel
+
+# *Gel Electrophoresis*
+
+@body
+
+- One indirect method of rapidly analyzing and comparing protein sizes is [gel electrophoresis]{color=red}
+  - This technique uses a gel as a molecular sieve to separate nucleic acids or proteins by size
+- A electrical current is applied that causes charged molecules to move through the gel
+  - Molecules are sorted into &#8220;bands&#8221; by their size
+
+=== layout: section
+
+# [Gels]{color=red} What are the two major types of gels?
+
+=== layout: one-panel
+
+# *Two Major Types*
+
+@body
+
+- Agarose
+  - gels are easily cast and handled compared to other matrices, because the gel setting is a physical rather than chemical change
+- Poly-acrylamide (PAGE)
+  - Mixture of acrylamide and bis-acrylamide powder used to create a gel.
+    - Care must be used when creating this type of gel, as acrylamide is a potent neurotoxin in its liquid and powdered form.
+
+=== layout: two-panels
+
+# *Acrylamide*
+
+@left
+
+![Slide image 1](assets/lect04c-electrophoresis/image_001.png)
+
+- Acrylamide
+
+@right
+
+![Slide image 2](assets/lect04c-electrophoresis/image_002.png)
+
+- Bis-acrylamide
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect04c-electrophoresis/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Poly-Acrylamide*
+
+![Slide image 4](assets/lect04c-electrophoresis/image_004.png)
+
+- forms irregular pattern
+
+- Density is controlled
+- by adjusting the ratio of
+- acrylamide and bis-acrylamide
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect04c-electrophoresis/image_005.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Agarose Gel*
+
+@left
+
+![Slide image 6](assets/lect04c-electrophoresis/image_006.png)
+
+![Slide image 7](assets/lect04c-electrophoresis/image_007.png)
+
+@right
+
+- Agarose is added to buffer solution (TAE)
+- Place in microwave to boil
+- Then pour hot solution into gel cassette
+- Commonly used for nucleic acid [NOT protein]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Agarose Polymer*
+
+![Slide image 8](assets/lect04c-electrophoresis/image_008.png)
+
+![Slide image 9](assets/lect04c-electrophoresis/image_009.png)
+
+- Agar melts at 85 &#176;C (185 &#176;F) and solidifies around 32-40 &#176;C (90-104 &#176;F). This property lends a suitable balance between easy melting and good gel stability at relatively high temperatures.
+- Gel density is controlled by concentration of agarose
+
+=== layout: two-panels
+
+# *Considerations*
+
+@left
+
+- Acrylamide is harder to make
+  - so when looking at nucleic acids, use agarose
+- You can purchase precast acrylamide gels with additional features
+  - stacking gels
+  - gradient gels
+
+@right
+
+![Slide image 10](assets/lect04c-electrophoresis/image_010.png)
+
+=== layout: section
+
+# Electrophoresis
+
+=== layout: one-panel
+@replaceme
+
+# *Electrophoresis*
+
+@body
+
+- Electrophoresis is the motion of dispersed particles relative to a fluid (gel) under the influence of a uniform electric field.
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+# *Paper Electrophoresis*
+
+@body
+
+![Slide image 11](assets/lect04c-electrophoresis/image_011.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Electrophoresis*
+
+@body
+
+- Proteins will migrate in an electrical field because they are charged.
+- When the migration occurs in a gel, the process is called gel electrophoresis.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect04c-electrophoresis/image_012.jpg)
+
+- agarose = flat on bench
+- acrylamide = vertical on bench
+
+=== layout: section
+
+# DNA/RNA has a negatively charged phosphate backbone. Not all proteins have a negative charge. Some even have positive charges. How do we deal with that?
+
+=== layout: one-panel
+
+# *SDS + protein*
+
+@body
+
+![Slide image 13](assets/lect04c-electrophoresis/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *SDS-PAGE*
+
+@body
+
+- Sodium dodecyl sulfate-polyacrylamide gel electrophoresis (SDS-PAGE) allows accurate determination of mass.
+  - SDS denatures proteins and, for most proteins, one (1) molecule of SDS binds for every two (2) amino acids.
+- Thus, proteins have the same charge-to-mass ratio and migrate in the gel on the [basis of mass only.]{color=#FF3333}
+
+=== layout: two-plus-one-panels
+@replaceme
+
+
+@top-left
+
+![Slide image 14](assets/lect04c-electrophoresis/image_014.png)
+
+@bottom-left
+
+![Slide image 16](assets/lect04c-electrophoresis/image_016.png)
+
+@right
+
+![Slide image 15](assets/lect04c-electrophoresis/image_015.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect04c-electrophoresis/image_017.png)
+
+=== layout: section
+
+# How can we break disulfide bonds?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect04c-electrophoresis/image_018.jpg)
+
+![Slide image 19](assets/lect04c-electrophoresis/image_019.png)
+
+![Slide image 20](assets/lect04c-electrophoresis/image_020.png)
+
+![Slide image 21](assets/lect04c-electrophoresis/image_021.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- SDS-PAGE
+- SDS denature and add charge
+- PAG = acrylamide gel
+- E = use electric field to move charged molecules
+
+=== layout: section
+
+# Gel Separation
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect04c-electrophoresis/image_022.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect04c-electrophoresis/image_023.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect04c-electrophoresis/image_024.jpg)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+# *Electrophoretic Mobility*
+
+@body
+
+- Electric force is dependent on charge\:
+- Frictional coefficient slows down large proteins in the gel\:
+- Electrophoretic mobility, &#956;\:
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect04c-electrophoresis/image_025.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect04c-electrophoresis/image_026.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect04c-electrophoresis/image_027.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect04c-electrophoresis/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect04c-electrophoresis/image_029.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 30](assets/lect04c-electrophoresis/image_030.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 31](assets/lect04c-electrophoresis/image_031.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Kaleidoscope markers*
+
+@body
+
+- mixture of 10 multicolor recombinant proteins (10&#8211;250 kD)
+
+![Slide image 32](assets/lect04c-electrophoresis/image_032.png)
+
+![Slide image 33](assets/lect04c-electrophoresis/image_033.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect04c-electrophoresis/image_034.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 35](assets/lect04c-electrophoresis/image_035.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *DNA migration as function of base pairs*
+
+@body
+
+![Slide image 36](assets/lect04c-electrophoresis/image_036.png)
+
+=== layout: one-panel
+
+# *DNA migration as function of base pairs*
+
+@body
+
+![Slide image 37](assets/lect04c-electrophoresis/image_037.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 38](assets/lect04c-electrophoresis/image_038.jpg)
+
+=== layout: section
+
+# Gel Staining
+
+=== layout: one-panel
+@replaceme
+
+# *Gel Staining*
+
+@body
+
+- Proteins separated by SDS-PAGE are visualized by staining the gel with dyes such as Coomassie blue.
+
+![Slide image 39](assets/lect04c-electrophoresis/image_039.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 40](assets/lect04c-electrophoresis/image_040.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 41](assets/lect04c-electrophoresis/image_041.jpg)
+
+=== layout: one-panel
+
+# *Gel Staining*
+
+@body
+
+- Proteins separated by SDS-PAGE are visualized by staining the gel with dyes such as [*Coomassie blue*]{underline=true}.
+- [*Silver staining*]{underline=true} is more sensitive technique commonly used
+
+=== layout: one-panel
+@replaceme
+
+# *Stain and Destain*
+
+@body
+
+![Slide image 42](assets/lect04c-electrophoresis/image_042.png)
+
+![Slide image 43](assets/lect04c-electrophoresis/image_043.png)
+
+![Slide image 44](assets/lect04c-electrophoresis/image_044.png)
+
+- combination of methanol and acetic acid
+
+=== layout: two-panels
+
+# *Silver Staining*
+
+@left
+
+- provides more sensitivity and better contrast
+- uses silver instead of dye
+
+@right
+
+![Slide image 45](assets/lect04c-electrophoresis/image_045.png)
+
+=== layout: section
+
+# That was Protein Staining, what about Nucleic Acids
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 46](assets/lect04c-electrophoresis/image_046.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 47](assets/lect04c-electrophoresis/image_047.jpg)
+
+=== layout: one-panel
+
+# *Ethidium Bromide*
+
+@body
+
+![Slide image 48](assets/lect04c-electrophoresis/image_048.jpg)
+
+=== layout: one-panel
+
+# *Ethidium Bromide (EtBr)*
+
+@body
+
+- Ethidium bromide is thought to act as a mutagen because it intercalates double stranded DNA (i.e., inserts itself between the strands), deforming the DNA.
+  - This could affect DNA biological processes, like DNA replication and transcription.
+- Studies do not support that EtBr is a potent mutagen in humans, but they do indicate that it can be toxic at high concentrations.
+
+=== layout: two-panels
+@replaceme
+
+# *Gel Red*
+
+@left
+
+![Slide image 49](assets/lect04c-electrophoresis/image_049.png)
+
+![Slide image 50](assets/lect04c-electrophoresis/image_050.png)
+
+- [*Ethidium*]{color=#9900FF}
+- [*Bromide*]{color=#9900FF}
+- [*(EtBr)*]{color=#9900FF}
+
+- [*Gel Red*]{color=#FF3333}
+
+@right
+
+![Slide image 51](assets/lect04c-electrophoresis/image_051.png)
+
+=== layout: two-plus-one-panels
+@replaceme
+
+# *Gel Red*
+
+@top-left
+
+![Slide image 51](assets/lect04c-electrophoresis/image_049.png)
+
+@bottom-left
+
+![Slide image 51](assets/lect04c-electrophoresis/image_050.png)
+
+- [*Gel Red*]{color=#FF3333}
+
+- [*Ethidium*]{color=#9900FF}
+- [*Bromide*]{color=#9900FF}
+- [*(EtBr)*]{color=#9900FF}
+
+@right
+
+![Slide image 51](assets/lect04c-electrophoresis/image_051.png)
+
+=== layout: one-panel
+
+# *NA gels require UV light*
+
+@body
+
+![Slide image 52](assets/lect04c-electrophoresis/image_052.jpg)
+
+=== layout: two-over-one-panels
+
+# *InstaStain Blue*
+
+@top-left
+
+![Slide image 53](assets/lect04c-electrophoresis/image_053.png)
+
+@top-right
+
+![Slide image 54](assets/lect04c-electrophoresis/image_054.png)
+
+@bottom
+
+- InstaStain Blue card contains a small amount of blue DNA stain that is used to visualize the DNA.
+- No UV required
+  - does add 10 min to protocol to apply staining.
+  - not as sensitive and EtBr
+
+=== layout: section
+
+# Native separation of proteins (without SDS)
+
+=== layout: one-panel
+
+# *Native gels*
+
+@body
+
+- Native PAGE separations are run in [*non-denaturing conditions*]{underline=true}
+- Complexes under native may not separate cleanly or predictably.
+- Native protein differ not only in mass and charge,
+- but also in [*shape*]{underline=true}, and thus experience different electrophoretic forces
+- [*Blue native gel*]{underline=true} &#8211; add Coomassie dye to loading buffer and it provides the necessary charges on the protein for the electrophoretic separation
+
+=== layout: section
+
+# What if the gel separation by size is not good enough?
+
+=== layout: section
+
+# Isoelectric Points
+
+=== layout: one-panel
+
+# *Isoelectric point*
+
+@body
+
+- [*Isoelectric focusing*]{underline=true} is a technique for separating different molecules by differences in their isoelectric point (pI).
+- The [*isoelectric point (pI)*]{underline=true} is the pH at which a particular molecule or surface carries no net electrical charge.
+
+=== layout: one-panel
+
+# *Adenosine Mono-phosphate*
+
+@body
+
+![Slide image 55](assets/lect04c-electrophoresis/image_055.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 56](assets/lect04c-electrophoresis/image_056.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 57](assets/lect04c-electrophoresis/image_057.jpg)
+
+- glycine\: pK = 2.72, 9.60
+- pI = 6.16
+
+=== layout: one-panel
+@replaceme
+
+# *pI and pH*
+
+@body
+
+![Slide image 57](assets/lect04c-electrophoresis/image_057.jpg)
+
+- [pH < pI]{color=red}
+  - [Protonated]{color=red}
+  - [Positive charge]{color=red}
+- pH &#8776; pI
+  - Zwitterionic
+  - No net charge
+- [pH > pI]{color=#0000FF}
+  - [De-protonated]{color=#0000FF}
+  - [Negative charge]{color=#0000FF}
+
+- glycine\:
+  - pKa~1~ = 2.72
+  - pKa~2~ = 9.60
+  - pI = 6.16
+    - (9.6 + 2.72)/2
+
+=== layout: two-panels
+@replaceme
+
+# *pI and pH*
+
+@left
+
+- [pH < pI]{color=red}
+  - [Protonated]{color=red}
+  - [Positive charge]{color=red}
+- pH &#8776; pI
+  - Zwitterionic
+  - No net charge
+- [pH > pI]{color=#0000FF}
+  - [De-protonated]{color=#0000FF}
+  - [Negative charge]{color=#0000FF}
+
+@right
+
+![Slide image 58](assets/lect04c-electrophoresis/image_058.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 58](assets/lect04c-electrophoresis/image_058.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 58](assets/lect04c-electrophoresis/image_058.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 58](assets/lect04c-electrophoresis/image_058.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 59](assets/lect04c-electrophoresis/image_059.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 60](assets/lect04c-electrophoresis/image_060.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 61](assets/lect04c-electrophoresis/image_061.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 62](assets/lect04c-electrophoresis/image_062.jpg)
+
+=== layout: section
+
+# Isoelectric Focusing
+
+=== layout: one-panel
+@replaceme
+
+# *Isoelectric focusing*
+
+@body
+
+- [*Isoelectric focusing*]{underline=true} allows separation of proteins in a gel on the basis of their relative amounts of acidic and basic amino acids.
+  - If a mixture of proteins is placed in a gel with a pH gradient and an electrical field is applied,
+- *proteins will migrate to their isoelectric point*, the [pH at which they have no net charge]{color=#FF3333}.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 63](assets/lect04c-electrophoresis/image_063.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 64](assets/lect04c-electrophoresis/image_064.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 65](assets/lect04c-electrophoresis/image_065.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 66](assets/lect04c-electrophoresis/image_066.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 67](assets/lect04c-electrophoresis/image_067.png)
+
+- Cathode = basic
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+![Slide image 69](assets/lect04c-electrophoresis/image_069.png)
+
+@bottom
+
+![Slide image 68](assets/lect04c-electrophoresis/image_068.png)
+
+=== layout: section
+
+# Two-dimensional gel electrophoresis
+
+=== layout: one-panel
+
+# *2D gels*
+
+@body
+
+- In two-dimensional gel electrophoresis, proteins are separated in one direction by isoelectric focusing.
+- The gel is then attached to an SDS-PAGE gel and electrophoresis is performed at a 90&#176; angle to the direction of the isoelectric focusing separation.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 69](assets/lect04c-electrophoresis/image_065.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 70](assets/lect04c-electrophoresis/image_070.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 70](assets/lect04c-electrophoresis/image_063.jpg)
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 70](assets/lect04c-electrophoresis/image_063.jpg)
+
+@right
+
+![Slide image 71](assets/lect04c-electrophoresis/image_071.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 72](assets/lect04c-electrophoresis/image_072.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 73](assets/lect04c-electrophoresis/image_073.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 74](assets/lect04c-electrophoresis/image_074.jpg)
+
+=== layout: one-panel
+
+# *Cancer Assay*
+
+@body
+
+![Slide image 75](assets/lect04c-electrophoresis/image_075.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *2D Gel Worksheet*
+
+@body
+
+- For each protein, draw their expected location on the 2D gel using the image shown.
+- You must label the axes (using numbers for pH and MW) on the 2D gel.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Chy
+
+- Alb
+
+- Myo
+
+- Lys
+
+- 256
+
+- 128
+
+- 64
+
+- 16
+
+- 32
+
+- 8
+
+- 4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- C
+
+- A
+
+- B
+
+- D
+
+=== layout: section
+
+# So, what are the differences between nucleic acid and protein gels?
+
+=== layout: two-panels
+
+# *Main Differences*
+
+@left
+
+- Nucleic Acid
+  - Agarose/PAGE
+  - No pre-load
+  - Stain\: GelRed EtBr SYBR
+  - Visualize\: UV
+
+@right
+
+- Protein
+  - PAGE only
+  - SDS/DTT/BME/95&#176;C
+  - Stain\: Coomassie blue
+  - Visualize\: Eyes
+
+=== layout: four-panels
+@replaceme
+
+# *Nucleic acids vs. Protein*
+
+@top-left
+
+- Agarose or Acrylamide
+- EtBr or GelRed for staining
+- Requires UV light
+
+@top-right
+
+- Acrylamide only
+- add SDS and DTT/BME to denature
+- Coomassie blue or silver stain
+
+@bottom-left
+
+![Slide image 77](assets/lect04c-electrophoresis/image_077.png)
+
+@bottom-right
+
+![Slide image 76](assets/lect04c-electrophoresis/image_076.png)
+
+=== layout: section
+@replaceme
+
+# THE END

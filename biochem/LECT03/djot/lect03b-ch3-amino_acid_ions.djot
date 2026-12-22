@@ -1,0 +1,455 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 3B*
+
+@body
+
+- Amino Acid Ionization
+- Chapter 3
+- [_(Prepare Google Docs)_]{color=red}
+- Dr. Neil Voss
+- Feb 5, 2026
+
+=== layout: section
+
+# Ionization of Amino Acids
+
+=== layout: section
+
+# Alanine
+
+=== layout: one-panel
+@replaceme
+
+# *Alanine has two pK**~a~* *values*
+
+@body
+
+![Slide image 1](assets/lect03b-ch3-amino_acid_ions/image_001.png)
+
+- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 2.34]{color=#8D1D75}
+- [remove H]{color=#1E6A39}
+
+- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 9.69]{color=#8D1D75}
+- [add H]{color=#EA7500}[^+^]{color=#EA7500}
+
+=== layout: one-panel
+
+# [*acid*]{color=red} *pH 2.0*
+
+@body
+
+![Slide image 2](assets/lect03b-ch3-amino_acid_ions/image_002.png)
+
+=== layout: one-panel
+
+# *neutral pH 7.0*
+
+@body
+
+![Slide image 3](assets/lect03b-ch3-amino_acid_ions/image_003.png)
+
+=== layout: one-panel
+
+# [*basic*]{color=blue} *pH 11.0*
+
+@body
+
+![Slide image 4](assets/lect03b-ch3-amino_acid_ions/image_004.png)
+
+=== layout: section
+
+# Ion Ratios of Amino Acids
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect03b-ch3-amino_acid_ions/image_005.jpg)
+
+- pK~a~ &#8776; 2.2
+
+- pK~a~ &#8776; 9.4
+
+- Given the pKa values what ionic form will an amino acid be in a physiological conditions
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect03b-ch3-amino_acid_ions/image_006.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Ionization of amino acids*
+
+@body
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_008.png)
+
+- [Ionization for an amino acid can be described by the Henderson-Hasselbach equation]{color=#333399}
+
+![Slide image 7](assets/lect03b-ch3-amino_acid_ions/image_007.png)
+
+=== layout: section
+
+# Henderson&#8211;Hasselbalch Equation fun
+
+=== layout: one-panel
+@replaceme
+
+# *Percent Protonated*
+
+@body
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_005.jpg)
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_007.png)
+
+- [pK]{color=#FF3333}[~a~]{color=#FF3333} [&#8776; 9.4]{color=#FF3333}
+
+- At pH 7, what percent of amino acids will have a protonated [amino group -NH]{color=blue}[~3~]{color=blue}[+]{color=blue}.
+
+=== layout: one-panel
+@replaceme
+
+# *Ratio of NH**~2~* *vs. NH**~3~**^+^*
+
+@body
+
+- At pH&#160;7 for every, amino acid in the NH~2~ form there are 251 in the NH~3~^+^ form or *99.6%*
+
+=== layout: one-panel
+@replaceme
+
+# *Percent Protonated*
+
+@body
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_005.jpg)
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_007.png)
+
+- [pK]{color=#FF3333}[~a~]{color=#FF3333} [&#8776; 2.2]{color=#FF3333}
+
+- At pH 7, what percent of amino acids will have a deprotonated [carboxyl group -COO&#8211;]{color=red}.
+
+=== layout: one-panel
+@replaceme
+
+# *Ratio of COOH vs. COO**^&#8211;^*
+
+@body
+
+- At pH&#160;7 for every, amino acid in the COOH form there are 63,000 in the COO^&#8211;^ form or *99.998%*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect03b-ch3-amino_acid_ions/image_006.jpg)
+
+- *99.6% of amino acids are in this form at pH&#160;7*
+
+- pK~a~ &#8776; 2.2
+
+- pK~a~ &#8776; 9.4
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect03b-ch3-amino_acid_ions/image_009.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect03b-ch3-amino_acid_ions/image_010.jpg)
+
+=== layout: section
+
+# Side-chain proton donor-acceptors and their pKa
+
+=== layout: one-panel
+@replaceme
+
+# *Histidine*
+
+@body
+
+![Slide image 11](assets/lect03b-ch3-amino_acid_ions/image_011.jpg)
+
+=== layout: one-panel
+
+# *Amino Acid Properties*
+
+@body
+
+![Slide image 12](assets/lect03b-ch3-amino_acid_ions/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect03b-ch3-amino_acid_ions/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect03b-ch3-amino_acid_ions/image_014.jpg)
+
+=== layout: stacked-panels
+@replaceme
+
+# *Histidine has three pKa values*
+
+@top
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.png)
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 6.0]{color=#990099}
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 9.2]{color=#990099}
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 1.8]{color=#990099}
+
+@bottom
+
+- Histidine has three pK~a~ values (above)
+- [Get together in groups of 3-4 and determine the most common protonation state of histidine at each of the four following pH values\:]{color=red}
+  - pH = 0, 4, 8, and 12
+
+=== layout: section
+
+# Reminder of Alanine Ion States
+
+=== layout: one-panel
+@replaceme
+
+# *Alanine has two pK**~a~* *values*
+
+@body
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_001.png)
+
+- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 2.34]{color=#8D1D75}
+- [remove H]{color=#1E6A39}
+
+- [pK]{color=#8D1D75}[~a~]{color=#8D1D75} [= 9.69]{color=#8D1D75}
+- [add H]{color=#EA7500}[^+^]{color=#EA7500}
+
+=== layout: one-panel
+
+# [*acid*]{color=red} *pH 2.0*
+
+@body
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_002.png)
+
+=== layout: one-panel
+
+# *neutral pH 7.0*
+
+@body
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_003.png)
+
+=== layout: one-panel
+
+# [*basic*]{color=blue} *pH 11.0*
+
+@body
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_004.png)
+
+=== layout: section
+
+# Histidine
+
+=== layout: one-panel
+@replaceme
+
+# *Histidine has three pK**~a~* *values*
+
+@body
+
+![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.png)
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 6.0]{color=#990099}
+- [add H]{color=orange}[^+^]{color=orange}
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 9.2]{color=#990099}
+- [add H]{color=orange}[^+^]{color=orange}
+
+- [pK]{color=#990099}[~a~]{color=#990099} [= 1.8]{color=#990099}
+- [remove H]{color=#1E6A39}
+
+- As shown all chemical groups are neutral
+  - The above diagram represents an extremely rare species
+- Determine the most common protonation state of histidine at each of the four following pH values\:
+  - pH = 1, 4, 8, and 11
+
+=== layout: one-panel
+@replaceme
+
+# *Spring 2025 Slide Links*
+
+@body
+
+- Group 01\: [https\://docs.google.com/presentation/d/1FB4fxlbNKQFBtaUD0ReFoVBaNKUTieeRtjZVzNI\_M3s/edit](https://docs.google.com/presentation/d/1FB4fxlbNKQFBtaUD0ReFoVBaNKUTieeRtjZVzNI_M3s/edit)
+- Group 02\: [https\://docs.google.com/presentation/d/1ewUXAfBAR\_k1TPbyXVrxzTlp\_Z4\_\_kI7K4cOO16iAvo/edit](https://docs.google.com/presentation/d/1ewUXAfBAR_k1TPbyXVrxzTlp_Z4__kI7K4cOO16iAvo/edit)
+- Group 03\: [https\://docs.google.com/presentation/d/1KQ9EJPWmYT7uDS-sAt9ywootSrEeDlgw-mDmlYLhLrg/edit](https://docs.google.com/presentation/d/1KQ9EJPWmYT7uDS-sAt9ywootSrEeDlgw-mDmlYLhLrg/edit)
+- Group 04\: [https\://docs.google.com/presentation/d/1i7GDscX1V8pwSu4\_Vm2mUyOADTXyRX8G-gPrbhzXz1E/edit](https://docs.google.com/presentation/d/1i7GDscX1V8pwSu4_Vm2mUyOADTXyRX8G-gPrbhzXz1E/edit)
+- Group 05\: [https\://docs.google.com/presentation/d/1cQvNeAVfqXabzT\_iZlaRmNaCkRGbjgGGqxmCNyTgLvw/edit](https://docs.google.com/presentation/d/1cQvNeAVfqXabzT_iZlaRmNaCkRGbjgGGqxmCNyTgLvw/edit)
+- Group 06\: [https\://docs.google.com/presentation/d/1QVPqpFU5Jj7qAVnBrslghLHLXutdt9YYhvhl\_SYnJQ4/edit](https://docs.google.com/presentation/d/1QVPqpFU5Jj7qAVnBrslghLHLXutdt9YYhvhl_SYnJQ4/edit)
+- Group 07\: [https\://docs.google.com/presentation/d/1c9AhG4XGFdEJ45s-\_9uSXGU7JOrF8XoSr0hHJGnuGF8/edit](https://docs.google.com/presentation/d/1c9AhG4XGFdEJ45s-_9uSXGU7JOrF8XoSr0hHJGnuGF8/edit)
+- Group 08\: [https\://docs.google.com/presentation/d/1HljW2RwaAJ2sRPWjVsn7QsKE3KIszA6Nv-mlIj-y710/edit](https://docs.google.com/presentation/d/1HljW2RwaAJ2sRPWjVsn7QsKE3KIszA6Nv-mlIj-y710/edit)
+- Group 09\: [https\://docs.google.com/presentation/d/1xWfJv5blamDOWQrQ0I6UUPokf7FaEQLW\_uPjUTHbdm4/edit](https://docs.google.com/presentation/d/1xWfJv5blamDOWQrQ0I6UUPokf7FaEQLW_uPjUTHbdm4/edit)
+- Group 10\: [https\://docs.google.com/presentation/d/1JHVGp\_jRy69OhMJJq216PSH5EAPeDivnRQaRhzURrJk/edit](https://docs.google.com/presentation/d/1JHVGp_jRy69OhMJJq216PSH5EAPeDivnRQaRhzURrJk/edit)
+- Group 11\: [https\://docs.google.com/presentation/d/1NUJ2Vnj4VmrvVVyN8QrHEDRmMrxA1E6ODsCccz00pW0/edit](https://docs.google.com/presentation/d/1NUJ2Vnj4VmrvVVyN8QrHEDRmMrxA1E6ODsCccz00pW0/edit)
+- Group 12\: [https\://docs.google.com/presentation/d/1DpL7N-iaKA0TCNwRr0ufJLiSe3QuDDPfDwfMh6noJKE/edit](https://docs.google.com/presentation/d/1DpL7N-iaKA0TCNwRr0ufJLiSe3QuDDPfDwfMh6noJKE/edit)
+
+=== layout: one-panel
+hidden: true
+
+# *Fall 2023*
+
+@body
+
+- Group 01\: [https\://docs.google.com/presentation/d/1F8lArIxSuDho5Td0kd5rdGNW3CdzpnCrXIfDxWjxarA/edit](https://docs.google.com/presentation/d/1F8lArIxSuDho5Td0kd5rdGNW3CdzpnCrXIfDxWjxarA/edit)
+- Group 02\: [https\://docs.google.com/presentation/d/1z-igmt-1r0YjbA7NjlY440xDMk3FrZTiEctqVrGITGE/edit](https://docs.google.com/presentation/d/1z-igmt-1r0YjbA7NjlY440xDMk3FrZTiEctqVrGITGE/edit)
+- Group 03\: [https\://docs.google.com/presentation/d/1AehK79YU7b5a3OmJkdyByRLo72KojQwwIotN3AgdKno/edit](https://docs.google.com/presentation/d/1AehK79YU7b5a3OmJkdyByRLo72KojQwwIotN3AgdKno/edit)
+- Group 04\: [https\://docs.google.com/presentation/d/1hekWz2yTBRLbtrkNjBkx\_o1LUo80ZltS-7fX1KwiJ5k/edit](https://docs.google.com/presentation/d/1hekWz2yTBRLbtrkNjBkx_o1LUo80ZltS-7fX1KwiJ5k/edit)
+- Group 05\: [https\://docs.google.com/presentation/d/1QgFgC9rApawGdmej8ptKR4aPbz2p8yE2v\_0HmYV8Th0/edit](https://docs.google.com/presentation/d/1QgFgC9rApawGdmej8ptKR4aPbz2p8yE2v_0HmYV8Th0/edit)
+- Group 06\: [https\://docs.google.com/presentation/d/1hZlsa3-c8tlF4nTDWN2E8nkrXo2r54Z8Fpz7f7jTPeY/edit](https://docs.google.com/presentation/d/1hZlsa3-c8tlF4nTDWN2E8nkrXo2r54Z8Fpz7f7jTPeY/edit)
+- Group 07\: [https\://docs.google.com/presentation/d/1u2C4uYl8z-mNLdKo4eD1NWV9kuPfoKl9vcRJRsf8NLg/edit](https://docs.google.com/presentation/d/1u2C4uYl8z-mNLdKo4eD1NWV9kuPfoKl9vcRJRsf8NLg/edit)
+- Group 08\: [https\://docs.google.com/presentation/d/1KwmoqKv7xTlqhICXlQw0IW8id0rPXL4ZoVWaO-IlgoQ/edit](https://docs.google.com/presentation/d/1KwmoqKv7xTlqhICXlQw0IW8id0rPXL4ZoVWaO-IlgoQ/edit)
+- Group 09\: [https\://docs.google.com/presentation/d/1cXJMszFwptEkNjqt19dL25a8Y7\_YX3p-OLytBw5Crm0/edit](https://docs.google.com/presentation/d/1cXJMszFwptEkNjqt19dL25a8Y7_YX3p-OLytBw5Crm0/edit)
+
+=== layout: one-panel
+hidden: true
+
+# *Spring 2024*
+
+@body
+
+- [https\://docs.google.com/presentation/d/16utk9Xb4HBALBbafar3M5ulDu-n9jp0CLvDUSJ\_\_LzI/edit?usp=sharing](https://docs.google.com/presentation/d/16utk9Xb4HBALBbafar3M5ulDu-n9jp0CLvDUSJ__LzI/edit?usp=sharing)
+
+=== layout: one-panel
+hidden: true
+
+# *Spring 2023*
+
+@body
+
+- Group 1\: [https\://docs.google.com/presentation/d/1QSFDri\_pQdfj5qCeuM1uvPIDGIOiJKOf6RZVWPuYtFE/edit?usp=sharing](https://docs.google.com/presentation/d/1QSFDri_pQdfj5qCeuM1uvPIDGIOiJKOf6RZVWPuYtFE/edit?usp=sharing)
+- Group 2\: [https\://docs.google.com/presentation/d/1R5vy1YvzNUyufwTxTu07EgCqyEAgbNgNJamZq8PEkhM/edit?usp=sharing](https://docs.google.com/presentation/d/1R5vy1YvzNUyufwTxTu07EgCqyEAgbNgNJamZq8PEkhM/edit?usp=sharing)
+- Group 3\: [https\://docs.google.com/presentation/d/1ZKHB-KopCSpS4dZIDD\_\_hjzv0Ehfdz0HZeLTX9I-vKg/edit?usp=sharing](https://docs.google.com/presentation/d/1ZKHB-KopCSpS4dZIDD__hjzv0Ehfdz0HZeLTX9I-vKg/edit?usp=sharing)
+- Group 4\: [https\://docs.google.com/presentation/d/1jPH0hQABbKrGNJJH7u4F-VTYYlMJhzmkHEpXhPVYf3c/edit?usp=sharing](https://docs.google.com/presentation/d/1jPH0hQABbKrGNJJH7u4F-VTYYlMJhzmkHEpXhPVYf3c/edit?usp=sharing)
+- Group 5\: [https\://docs.google.com/presentation/d/1w370d4TraO0wUP3zzG9\_dQRaGTbZBJBLyj2MKQjm4Lo/edit?usp=sharing](https://docs.google.com/presentation/d/1w370d4TraO0wUP3zzG9_dQRaGTbZBJBLyj2MKQjm4Lo/edit?usp=sharing)
+- Group 6\: [https\://docs.google.com/presentation/d/13AlB1kcVNNHvkHEor\_KUw9RvATy8QxZWEES7N4oqJ6M/edit?usp=sharing](https://docs.google.com/presentation/d/13AlB1kcVNNHvkHEor_KUw9RvATy8QxZWEES7N4oqJ6M/edit?usp=sharing)
+- Group 7\: [https\://docs.google.com/presentation/d/158PPWyKVFDODQBiDrVz3J82FCrM3GiDer69bT5K2YZM/edit?usp=sharing](https://docs.google.com/presentation/d/158PPWyKVFDODQBiDrVz3J82FCrM3GiDer69bT5K2YZM/edit?usp=sharing)
+- Group 8\: [https\://docs.google.com/presentation/d/1DlOK5gNA65k5rpykPogq7MMmyEeHSDhx5eD6kB2dmW8/edit?usp=sharing](https://docs.google.com/presentation/d/1DlOK5gNA65k5rpykPogq7MMmyEeHSDhx5eD6kB2dmW8/edit?usp=sharing)
+- Group 9\: [https\://docs.google.com/presentation/d/1RLYtC87bGbfLjsck\_cRGDStCi-B7-bt-d7lmj-ZfIkg/edit?usp=sharing](https://docs.google.com/presentation/d/1RLYtC87bGbfLjsck_cRGDStCi-B7-bt-d7lmj-ZfIkg/edit?usp=sharing)
+
+=== layout: one-panel
+
+# *Histidine Answer Slides*
+
+@body
+
+- [https\://docs.google.com/presentation/d/1bR8ruGfU19e2uB7n6rRdh9ZuO8ZWyjlrW18Awxq4A4c/edit?usp=sharing](https://docs.google.com/presentation/d/1bR8ruGfU19e2uB7n6rRdh9ZuO8ZWyjlrW18Awxq4A4c/edit?usp=sharing)
+
+=== layout: one-panel
+
+# [*super acid*]{color=red} *pH 1.0*
+
+@body
+
+![Slide image 16](assets/lect03b-ch3-amino_acid_ions/image_016.png)
+
+=== layout: one-panel
+
+# [*acid*]{color=red} *pH 4.0*
+
+@body
+
+![Slide image 17](assets/lect03b-ch3-amino_acid_ions/image_017.png)
+
+=== layout: one-panel
+
+# *neutral pH 7.0*
+
+@body
+
+![Slide image 18](assets/lect03b-ch3-amino_acid_ions/image_018.png)
+
+=== layout: one-panel
+
+# [*basic*]{color=blue} *pH 10.0*
+
+@body
+
+![Slide image 19](assets/lect03b-ch3-amino_acid_ions/image_019.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect03b-ch3-amino_acid_ions/image_020.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Histidine Tautomers*
+
+@body
+
+![Slide image 21](assets/lect03b-ch3-amino_acid_ions/image_021.png)
+
+- The positive charge is equally distributed between both nitrogens.
+- Above pH 6, one of the two protons is lost.
+  - The remaining proton of the imidazole ring can reside on either nitrogen, giving rise to what are known as the N1-H or N3-H tautomers.
+    - The N3-H tautomer is protonated on the #3 nitrogen, farther from the amino acid backbone bearing the amino and carboxyl groups
+    - The N1-H tautomer is protonated on the nitrogen nearer the backbone.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [pK]{color=red}[~a~]{color=red} [=]{color=red} [*p*]{color=red}[roton &#8220;]{color=red}[*K*]{color=red}[atching&#8221;]{color=red} [*a*]{color=red}[bility]{color=red}
+- [The stronger the acid, the lower the pK]{color=red}[~a~]{color=red}
+
+![Slide image 22](assets/lect03b-ch3-amino_acid_ions/image_022.png)
+
+- Stronger acids are more likely to dissociate &#8211; higher K~a~, lower pK~a~
+
+- Dissociation constant, an equilibrium constant for ions
+
+- [KNOW THIS (get a tattoo of it if you must)\:]{color=orange}
+- [If pH is below pK]{color=orange}[~a~]{color=orange} [then it is mostly in the form\:]{color=orange} [*HA*]{color=orange}
+- [If pH is above pK]{color=orange}[~a~]{color=orange} [then it is mostly in the form\:]{color=orange} [*A*]{color=orange}[*^&#8211;^*]{color=orange}
+
+=== layout: section
+@replaceme
+
+# THE END

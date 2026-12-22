@@ -1,0 +1,426 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 17C*
+
+@body
+
+- History of DNA
+- Chapter 16
+- Dr. Neil Voss
+- March 26, 2024
+
+=== layout: one-panel
+
+# *1869 &#8211; Nucleic Acids*
+
+@body
+
+- Friedrich Miescher discovered [nucleic acid]{underline=true} - originally called neuclein - in 1869. _He had no idea what it was._
+- Early in the 20th century, the identification of the molecules of inheritance loomed as a major challenge to biologists
+
+=== layout: one-panel
+
+# *Search for the Genetic Material*
+
+@body
+
+- When T. H. Morgan&#8217;s group showed that genes are located on chromosomes, the two components of chromosomes&#8212;DNA and protein&#8212;became candidates for the genetic material
+  - The key factor in determining the genetic material was choosing appropriate experimental organisms
+- The role of DNA in heredity was first discovered by studying bacteria and the viruses that infect them
+
+=== layout: one-panel
+
+# *Search for Genetic Material*
+
+@body
+
+- Until the 1940s, the great heterogeneity and specificity of function of proteins seemed to indicate that [*proteins were the genetic material*]{underline=true}
+  - However, this was not consistent with experiments with microorganisms, like bacteria and viruses.
+
+=== layout: section
+
+# Griffith (1928)
+
+=== layout: one-panel
+
+# *First Glimpse of DNA*
+
+@body
+
+- The discovery of the genetic role of DNA began with research by Griffith in 1928.
+- He studied _Streptococcus pneumoniae_, a bacterium that causes pneumonia in mammals. It exists in two strains\:
+  - [*R-strain*]{underline=true}*,* a harmless strain.
+  - [*S-strain*]{underline=true}*,* a pathogenic strain.
+- In an experiment Griffith mixed [*heat-killed*]{underline=true} [S-strain]{underline=true} with [live R-strain]{underline=true} bacteria and injected this into a mouse.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.2
+
+@body
+
+![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+
+- Living S cells (control)
+
+- Living R cells (control)
+
+- Heat-killed S cells (control)
+
+- Mixture of heat-killed S cells and living R cells
+
+- Mouse dies
+
+- Mouse dies
+
+- Mouse healthy
+
+- Mouse healthy
+
+- Living S cells
+
+- [EXPERIMENT]{color=#AF2228}
+
+- [RESULTS]{color=#AF2228}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.2
+
+@body
+
+![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+
+- Living S cells (control)
+
+- Living R cells (control)
+
+- Heat-killed S cells (control)
+
+- Mixture of heat-killed S cells and living R cells
+
+- Mouse dies
+
+- Mouse dies
+
+- Mouse healthy
+
+- Mouse healthy
+
+- Living S cells
+
+- [EXPERIMENT]{color=#AF2228}
+
+- [RESULTS]{color=#AF2228}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.2
+
+@body
+
+![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+
+- Living S cells (control)
+
+- Living R cells (control)
+
+- Heat-killed S cells (control)
+
+- Mixture of heat-killed S cells and living R cells
+
+- Mouse dies
+
+- Mouse dies
+
+- Mouse healthy
+
+- Mouse healthy
+
+- Living S cells
+
+- [EXPERIMENT]{color=#AF2228}
+
+- [RESULTS]{color=#AF2228}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.2
+
+@body
+
+![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+
+- Living S cells (control)
+
+- Living R cells (control)
+
+- Heat-killed S cells (control)
+
+- Mixture of heat-killed S cells and living R cells
+
+- Mouse dies
+
+- Mouse dies
+
+- Mouse healthy
+
+- Mouse healthy
+
+- Living S cells
+
+- [EXPERIMENT]{color=#AF2228}
+
+- [RESULTS]{color=#AF2228}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.2
+
+@body
+
+![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+
+- Living S cells (control)
+
+- Living R cells (control)
+
+- Heat-killed S cells (control)
+
+- Mixture of heat-killed S cells and living R cells
+
+- Mouse dies
+
+- Mouse dies
+
+- Mouse healthy
+
+- Mouse healthy
+
+- Living S cells
+
+- [EXPERIMENT]{color=#AF2228}
+
+- [RESULTS]{color=#AF2228}
+
+=== layout: one-panel
+
+# *Unexpected Result*
+
+@body
+
+- R-strain, a harmless strain.
+- S-strain, a pathogenic strain.
+- Heat-killed S-strain, a harmless effect.
+- Mixed heat-killed S-strain with live R-strain bacteria and injected this into a mouse.
+  - The mouse died and he recovered the pathogenic strain from the mouse&#8217;s blood.
+
+=== layout: one-panel
+
+# *Transformation*
+
+@body
+
+- Some living harmless cells became pathogenic
+- Griffith called this phenomenon [*transformation*]{underline=true} though the mechanism was unclear.
+  - It is known that this done through DNA
+  - _Transformation is now defined as a change in genotype and phenotype due to assimilation of foreign DNA._
+
+=== layout: one-panel
+
+# *What was transformed?*
+
+@body
+
+- For the next 16 years (!) scientists tried to identify the transforming substance.
+- Finally in 1944, Avery, McCarty and MacLeod announced that the transforming substance was DNA.
+  - Their conclusion was based on experimental evidence that only DNA worked in transforming harmless bacteria into pathogenic bacteria
+- Yet there were some doubters&#8230;
+
+=== layout: one-panel
+
+# *Doubters of DNA*
+
+@body
+
+- In part, this reflected a belief that the genes of bacteria could not be similar in composition and function to those of more complex organisms.
+- Furthermore, it seemed unlikely that a material as seemingly simplistic as DNA would hold the information for diverse and numerous polypeptides.
+
+=== layout: section
+
+# Hershey and Chase (1952)
+
+=== layout: one-panel
+
+# *More Evidence*
+
+@body
+
+- Further evidence that DNA was the genetic material was derived from studies that tracked the infection of bacteria by viruses.
+  - Viruses consist of a DNA (sometimes RNA) enclosed by a protective coat of protein.
+- To replicate, a virus infects a host cell and takes over the cell&#8217;s metabolic machinery.
+  - Viruses that specifically attack bacteria are called bacteriophages or just phages.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect17c-dna_major_experiments/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect17c-dna_major_experiments/image_003.jpg)
+
+- Fig. 16-3
+
+- *Bacterial*
+- *cell*
+
+- *Phage head*
+
+- *Tail sheath*
+
+- *Tail fiber*
+
+- *DNA*
+
+- *100 nm*
+
+=== layout: one-panel
+@replaceme
+
+# *Radio-labeling of materials*
+
+@body
+
+- How does it work?
+- Radioactive isotopes can be easily measured
+- Put isotopes in macromolecules
+- One can detect the location of the radioactive macromolecules
+  - Like if it is in the supernatant or the flow through in a centrifuge experiment
+  - Or the location within a gel
+
+=== layout: one-panel
+
+# *Question?*
+
+@body
+
+- If you wanted to differentiate between DNA and protein, [*which elements*]{underline=true} in the periodic table would you choose to be radioactive isotopes?
+  - For example, carbon is not a good choice because carbon is found in both DNA and protein.
+  - Which element is common in proteins, but not found in DNA? Common in DNA, but not usually in protein?
+
+=== layout: one-panel
+
+# *Radioactive Phage*
+
+@body
+
+- Using radioactive isotopes
+  - radioactive sulfur-35 for protein
+  - radioactive phosphorus-32 for DNA
+- We can track the location of the macromolecules through the replication process
+- We can mix the phage and bacteria let them infect and then separate them again.
+  - see if either the DNA or protein stay with the bacteria
+
+=== layout: one-panel
+@replaceme
+
+# *Hershey and Chase*
+
+@body
+
+- In 1952, Hershey and Chase performed experiments showing that DNA is the genetic material of a phage known as T2
+  - To determine the source of genetic material in the phage, they designed an experiment showing that only one of the two components of T2 (DNA or protein) enters an E. coli cell during infection
+- They concluded that the injected DNA of the phage provides the genetic information
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.4-1
+
+@body
+
+![Slide image 4](assets/lect17c-dna_major_experiments/image_004.jpg)
+
+- Bacterial cell
+
+- Phage
+
+- Batch 1\: Radioactive sulfur (^35^S)
+
+- DNA
+
+- Batch 2\: Radioactive phosphorus (^32^P)
+
+- Radioactive DNA
+
+- [EXPERIMENT]{color=#AF2228}
+
+- Radioactive protein
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.4-2
+
+@body
+
+![Slide image 5](assets/lect17c-dna_major_experiments/image_005.jpg)
+
+- Bacterial cell
+
+- Phage
+
+- Batch 1\: Radioactive sulfur (^35^S)
+
+- Radioactive protein
+
+- DNA
+
+- Batch 2\: Radioactive phosphorus (^32^P)
+
+- Radioactive DNA
+
+- Empty protein shell
+
+- Phage DNA
+
+- [EXPERIMENT]{color=#AF2228}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.4-3
+
+@body
+
+![Slide image 6](assets/lect17c-dna_major_experiments/image_006.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+
+# *The Genetic Material*
+
+@body
+
+- If the result of the Hershey and Chase experiment had been that radioactive sulfur-35 (35-S) was found inside the cells instead of radioactive phosphorous-32 (32-P)
+- What could have been concluded?
+
+=== layout: section
+@replaceme
+
+# THE END

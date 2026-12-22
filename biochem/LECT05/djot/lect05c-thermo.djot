@@ -1,0 +1,799 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 5C*
+
+@body
+
+- Thermodynamics
+- Chapter 6
+- Dr. Neil Voss
+- Feb 26, 2026
+
+=== layout: section
+
+# What is the difference between [Kinetics]{underline=true} and [Thermodynamics]{underline=true}? In terms of chemical reactions
+
+=== layout: one-panel
+
+# *Two Opposed Properties of Reactions*
+
+@body
+
+- *Reaction Thermodynamics*
+  - Ratio of product and substrates, equilibrium
+  - Direction of reaction &#8211; towards equilibrium
+  - Determined by [Free Energy]{underline=true} &#8211; a combination of enthalpy and entropy
+  - Unaffected by enzymes
+- *Reaction Rate* (Kinetics)
+  - How fast is equilibrium approached?
+  - Controlled by catalysts and enzymes
+
+=== layout: one-panel
+@replaceme
+
+# *What is Energy?*
+
+@body
+
+![Slide image 1](assets/lect05c-thermo/image_001.png)
+
+- [*Energy*]{underline=true} is the capacity to cause change
+
+=== layout: one-panel
+@replaceme
+
+# *Anabolic Pathways*
+
+@body
+
+![Slide image 2](assets/lect05c-thermo/image_002.jpg)
+
+Native reconstruction needed: 20 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Catabolic Pathways*
+
+@body
+
+![Slide image 3](assets/lect05c-thermo/image_003.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Metabolic Pathways*
+
+@body
+
+- [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
+  - The synthesis of protein from amino acids is an example of anabolism
+- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
+
+=== layout: section
+
+# Thermodynamics
+
+=== layout: one-panel
+
+# *Thermodynamics*
+
+@body
+
+- [*Thermodynamics*]{underline=true} is the study of energy conversion involving heat and other forms of energy
+  - Entropy, temperature, volume and pressure are quantities determined by thermodynamics
+
+=== layout: section
+
+# What is Free Energy?
+
+=== layout: one-panel
+@replaceme
+
+# *Gibbs Free Energy*
+
+@body
+
+- Relates 1st and 2nd laws of thermodynamics
+- &#8710;G = Gibbs free energy
+  - &#8220;Energy available for doing work&#8221;
+- &#8710;G = &#8710;H &#8211; T \* &#8710;S
+  - &#8710;H from 1st law of thermodynamics
+  - T\*&#8710;S from 2nd law of thermodynamics
+
+=== layout: section
+
+# Name the 1^st^ Law of Thermodynamics
+
+=== layout: one-panel
+@replaceme
+
+# *1st Law of Thermodynamics*
+
+@body
+
+- *Conservation of Energy* &#8211; it is neither destroy or created, but transduction (change from one form to another) is allowed
+- Transduction\:
+
+![Slide image 4](assets/lect05c-thermo/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+# *1st Law of Thermodynamics*
+
+@body
+
+- *Conservation of Energy* &#8211; it is neither destroy or created, but transduction (change from one form to another) is allowed
+- Transduction\:
+
+![Slide image 5](assets/lect05c-thermo/image_005.png)
+
+=== layout: section
+
+# Name the 2^nd^ Law of Thermodynamics
+
+=== layout: one-panel
+@replaceme
+
+# *2nd Law of Thermodynamics*
+
+@body
+
+![Slide image 6](assets/lect05c-thermo/image_006.png)
+
+- A cell (system) can decrease in entropy only if a greater increase in entropy occurs in surroundings
+
+![Slide image 7](assets/lect05c-thermo/image_007.png)
+
+- *Entropy of a closed system always increases*
+- In all spontaneous processes, total entropy of the _universe_ increases
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect05c-thermo/image_008.jpg)
+
+=== layout: one-panel
+
+# *Entropy*
+
+@body
+
+![Slide image 9](assets/lect05c-thermo/image_009.png)
+
+=== layout: one-panel
+
+# *Entropy*
+
+@body
+
+- In simple terms\:
+  - More disorder = more entropy
+  - Hydrolysis reactions tend to increase entropy
+  - Dehydration (ligase) reactions tend to decrease entropy of the product
+    - but would increase the entropy for the universe, because heat is given off from the reaction
+
+=== layout: one-panel
+
+# *The Four Laws of Thermodynamics*
+
+@body
+
+- Zeroth Law\: Systems in thermal equilibrium with a third system are in equilibrium with each other.
+- First Law\: Energy cannot be created or destroyed, only transformed or transferred.
+- Second Law\: Entropy of an isolated system can never decrease over time.
+- Third Law\: As temperature approaches absolute zero, the entropy of a system approaches a constant minimum.
+
+=== layout: section
+
+# Gibbs Free Energy &#8710;G
+
+=== layout: one-panel
+@replaceme
+
+# *Gibbs Free Energy*
+
+@body
+
+- Relates 1st and 2nd laws of thermodynamics
+- &#8710;G = Gibbs free energy
+  - &#8220;Energy available for doing work&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Gibbs Free Energy*
+
+@body
+
+- &#8710;G = &#8710;H &#8211; T&#8710;S
+  - &#8710;H from 1st law
+    - Kind and number of chemical bonds
+  - T&#8710;S from 2nd law
+    - Temperature times Order of the system
+
+=== layout: section
+
+# The differences between spontaneous and non-spontaneous reactions
+
+=== layout: one-panel
+@replaceme
+
+# *Free Energy*
+
+@body
+
+- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- Spontaneous processes can be harnessed to [perform work]{underline=true}
+
+=== layout: one-panel
+
+# *Free Energy and Metabolism*
+
+@body
+
+- The concept of free energy can be applied to the chemistry of life&#8217;s processes
+- An [*exergonic reaction*]{underline=true} proceeds with a net release of free energy and is spontaneous
+- An [*endergonic reaction*]{underline=true} absorbs free energy from its surroundings and is non-spontaneous
+
+=== layout: one-panel
+@replaceme
+
+# *Gibbs Free Energy*
+
+@body
+
+![Slide image 10](assets/lect05c-thermo/image_010.png)
+
+- Endergonic Reaction
+
+- Exergonic reaction
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect05c-thermo/image_011.jpg)
+
+- *Energy*
+
+- *(a) Exergonic reaction\: energy released*
+
+- *Progress of the reaction*
+
+- *Free energy*
+
+- *Products*
+
+- *Amount of*
+- *energy*
+- *released*
+- *(&#8710;**_G_* *< 0)*
+
+- *Reactants*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect05c-thermo/image_012.jpg)
+
+- *Energy*
+
+- *(b) Endergonic reaction\: energy required*
+
+- *Progress of the reaction*
+
+- *Free energy*
+
+- *Products*
+
+- *Amount of*
+- *energy*
+- *required*
+- *(&#8710;**_G_* *> 0)*
+
+- *Reactants*
+
+=== layout: one-panel
+@replaceme
+
+# *Will Reaction Occur Spontaneously?*
+
+@body
+
+![Slide image 13](assets/lect05c-thermo/image_013.png)
+
+- &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- When\:
+  - &#8710;G is negative, forward reaction tends to occur
+  - &#8710;G is positive, back reaction tends to occur
+  - &#8710;G is zero, system is at equilibrium
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect05c-thermo/image_014.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *&#916;G Definitions*
+
+@body
+
+- [&#916;G = Gibbs free energy]{color=red}
+- [&#916;G&#176; = standard free energy]{color=#800080} change at T = 25&#176;C
+- [&#916;G&#176;&#697; = biochemical standard free energy]{color=green} change at pH 7.0 and T = 25&#176;C
+
+=== layout: one-panel
+
+# [*Biochemical Standard Free Energy (&#916;G&#176;')*]{color=green}
+
+@body
+
+- Scientists use &#916;G&#176;' as a [thermodynamic property]{color=red} to compare the energy changes of different biochemical reactions.
+- It [provides a standard reference point]{color=red}, allowing scientists to predict the direction and stability of a reaction.
+- &#916;G&#176;' allows scientists to [compare stabilities]{color=red} of different reactions.
+
+=== layout: one-panel
+@replaceme
+
+# *Will Reaction Occur Spontaneously?*
+
+@body
+
+- What determines &#8710;_G?_
+
+- &#8710;G&#176;&#8217; = biochemical standard free energy change,
+- R = gas constant,
+- T&#160;= temp in &#176;K (usually 298K)
+- \[A\] and \[B\] are conc. of substrates,
+- \[C\] and \[D\] are conc. of products
+
+![Slide image 14](assets/lect05c-thermo/image_013.png)
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+  - &#8710;_G_ = &#8710;_G&#176;&#8217;_ + R T  ln
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+- _K'_*~eq~* =
+
+=== layout: one-panel
+@replaceme
+
+# *Standard Conditions\: &#8710;G&#176; vs. &#8710;G&#176;&#8217;*
+
+@body
+
+- Arbitrary definition, like sea level
+- [Standard free energy change = &#8710;G&#176;]{color=purple}
+  - \[Reactants\] and \[Products\] = 1 mol/L
+  - T = 25&#176;C = 298 K
+  - P = 1 atmosphere
+- [Biochemical standard free energy change = &#8710;G&#176;&#697;]{color=green}
+  - _Pronounced &#8220;delta G naught prime&#8221;_
+  - Most reactions at pH 7 in H~2~O
+  - Simplify &#8710;G&#176; by defining \[H^+^\] = 10^&#8211;7^ M
+  - If H^+^ or H~2~O are involved reaction they don&#8217;t &#8220;count&#8221; for thermodynamics
+
+=== layout: one-panel
+@replaceme
+
+# *Note of log vs. ln*
+
+@body
+
+- [Logarithm base 10]{underline=true}
+
+- [Natural logarithm]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+# *Relationship between K'eq and &#8710;G&#186;&#8217;*
+
+@body
+
+- &#8710;G = &#8710;G&#176;&#697; + RT ln
+- For T = 298K, RT = 2.47 kJ
+- At equilibrium, &#8710;G = 0, so
+  - &#8710;G&#176;&#697; = &#8211; RT ln
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+=== layout: one-panel
+@replaceme
+
+# *Relationship between K'eq and &#8710;G&#186;&#8217;*
+
+@body
+
+- &#8710;G = &#8710;G&#176;&#697; + RT ln
+- At equilibrium, &#8710;G = 0, so
+  - &#8710;G&#176;&#697; = &#8211; RT ln
+- K'~eq~ = simply ratio btw. product and substrate
+  - &#8710;G&#176;&#697; = &#8211;RT ln K'~eq~ = -2.47 ln K'~eq~
+- K'~eq~ = exp(&#8211;&#8710;G&#176;&#697;/RT) = exp(&#8211;&#8710;G&#176;&#697;/2.47)
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+- \[C\] \[D\]
+
+- \[A\] \[B\]
+
+=== layout: stacked-panels
+@replaceme
+
+# *Relationship between K'**~eq~* *and &#8710;G&#176;&#697;*
+
+@top
+
+![Slide image 15](assets/lect05c-thermo/image_013.png)
+
+@bottom
+
+![Slide image 15](assets/lect05c-thermo/image_015.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect05c-thermo/image_016.jpg)
+
+=== layout: one-panel
+
+# *Things to consider...*
+
+@body
+
+- A reaction that has a positive &#8710;G&#186;&#8217; may still have a negative &#8710;G (exergonic and spontaneous) in vivo
+- Even when a reaction has a large, negative &#8710;G, it may not occur at a measurable rate in vivo
+- Free Energy and Thermodynamics tells us\:
+  - Where is the equilibrium point?
+- Kinetics tells us\:
+  - How fast is equilibrium approached?
+  - Enzymes change rate of reactions (kinetics), but do not change equilibrium (thermodynamics)
+
+=== layout: section
+
+# What is &#8710;G&#176;&#697; when K'~eq~ = 10?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- What is &#8710;G&#176;&#697;
+- when K'~eq~ = 10?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- What is &#8710;G&#176;&#697; when K'~eq~ = 10?
+
+=== layout: two-panels
+
+# *Sample Question #2*
+
+@left
+
+![Slide image 17](assets/lect05c-thermo/image_017.png)
+
+@right
+
+- Substrate and product are mixed and allowed to proceed to equilibrium.
+- At equilibrium,
+  - \[G1P\] = 0.01 M
+  - \[G6P\] = 0.19 M
+- What is &#8710;G&#176;&#697;?
+
+=== layout: two-panels
+@replaceme
+
+# *Sample Question #2*
+
+@left
+
+![Slide image 17](assets/lect05c-thermo/image_017.png)
+
+@right
+
+- What is &#8710;G&#176;&#697;?
+  - \[G1P\] = 0.01 M
+  - \[G6P\] = 0.19 M
+- What is K'~eq~?
+
+=== layout: two-panels
+@replaceme
+
+# *Sample Question #2*
+
+@left
+
+![Slide image 17](assets/lect05c-thermo/image_017.png)
+
+@right
+
+- What is &#8710;G&#176;&#697;?
+  - \[G1P\] = 0.01 M
+  - \[G6P\] = 0.19 M
+- What is K'~eq~?
+
+=== layout: two-panels
+@replaceme
+
+# *Sample Question #2*
+
+@left
+
+![Slide image 17](assets/lect05c-thermo/image_017.png)
+
+@right
+
+- What is &#8710;G&#176;&#697;?
+  - \[G1P\] = 0.01 M
+  - \[G6P\] = 0.19 M
+- What is K'~eq~?
+
+=== layout: two-panels
+@replaceme
+
+# *Sample Question #2*
+
+@left
+
+![Slide image 17](assets/lect05c-thermo/image_017.png)
+
+@right
+
+- What is &#8710;G&#176;&#697;?
+  - \[G1P\] = 0.01 M
+  - \[G6P\] = 0.19 M
+- What is K'~eq~?
+
+=== layout: one-panel
+
+# *Sample Question #3*
+
+@body
+
+- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
+
+![Slide image 18](assets/lect05c-thermo/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Sample Question #3*
+
+@body
+
+- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
+
+![Slide image 18](assets/lect05c-thermo/image_018.png)
+
+=== layout: one-panel
+
+# *Sample Question #3*
+
+@body
+
+- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;? +7.53 kJ
+- Reaction\: \[DHAP\] &#8594; \[GAP\]
+- In vivo, \[DHAP\] is 200 &#181;M and \[GAP\] is 70 &#181;M, What is &#8710;G&#176;&#697;?
+
+![Slide image 18](assets/lect05c-thermo/image_018.png)
+
+=== layout: one-panel
+
+# *Sample Question #3*
+
+@body
+
+- In vivo, \[DHAP\] is 200 &#181;M and \[GAP\] is 70 &#181;M, What is &#8710;G&#176;&#697;?
+- K'~eq~ = \[GAP\]/\[DHAP\] = 70/200 = 0.35
+- &#8710;G&#176;&#697; = &#8211;2.47 ln(0.35) = +2.59 kJ
+
+![Slide image 18](assets/lect05c-thermo/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect05c-thermo/image_019.jpg)
+
+- *_in vitro_*
+- *25&#176;C*
+- *pH 7*
+
+- *_in vivo_*
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *Free Energy Summary*
+
+@body
+
+- We will be discussing the Free Energy of several reactions in metabolism
+- It really comes down to how do we obtain energy to do work
+    - and
+- How do get non-spontaneous reactions to occur
+
+=== layout: one-panel
+@replaceme
+
+# *Free Energy*
+
+@body
+
+- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- Spontaneous processes can be harnessed to [perform work]{underline=true}
+
+=== layout: multiple-choice
+
+@question
+
+Which one of the following types of reactions would decrease the entropy within a cell?
+
+- A) anabolic reactions
+- B) hydrolysis
+- C) digestion
+- D) spontaneous reactions
+- E) exergonic reactions
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Metabolic Pathways*
+
+@body
+
+- [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
+  - The synthesis of protein from amino acids is an example of anabolism
+- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
+
+=== layout: one-panel
+
+# *Free Energy and Metabolism*
+
+@body
+
+- The concept of free energy can be applied to the chemistry of life&#8217;s processes
+- An [*exergonic reaction*]{underline=true} proceeds with a net release of free energy and is spontaneous
+- An [*endergonic reaction*]{underline=true} absorbs free energy from its surroundings and is non-spontaneous
+
+=== layout: two-panels
+@replaceme
+
+# *Point of Clarification*
+
+@left
+
+- Building pathways
+  - Anabolic
+  - Dehydration
+  - Non-spontaneous
+  - Endergonic
+  - Absorb energy
+  - &#8710;G > 0
+  - Decrease entropy
+
+@right
+
+- Breakdown pathways
+  - Catabolic
+  - Hydrolysis
+  - Spontaneous
+  - Exergonic
+  - Release energy
+  - &#8710;G < 0
+  - Increase entropy
+
+=== layout: one-panel
+
+# [*Biochemical Standard Free Energy (&#916;G&#176;')*]{color=green}
+
+@body
+
+- Scientists use &#916;G&#176;' as a [thermodynamic property]{color=red} to compare the energy changes of different biochemical reactions.
+- It [provides a standard reference point]{color=red}, allowing scientists to predict the direction and stability of a reaction.
+- &#916;G&#176;' allows scientists to [compare stabilities]{color=red} of different reactions.
+
+=== layout: one-panel
+@replaceme
+
+# *Standard Conditions\: &#8710;G&#176; vs. &#8710;G&#176;&#8217;*
+
+@body
+
+- Arbitrary definition, like sea level
+- [Standard free energy change = &#8710;G&#176;]{color=purple}
+  - \[Reactants\] and \[Products\] = 1 mol/L
+  - T = 25&#176;C = 298 K
+  - P = 1 atmosphere
+- [Biochemical standard free energy change = &#8710;G&#176;&#697;]{color=green}
+  - _Pronounced &#8220;delta G naught prime&#8221;_
+  - Most reactions at pH 7 in H~2~O
+  - Simplify &#8710;G&#176; by defining \[H^+^\] = 10^&#8211;7^ M
+  - If H^+^ or H~2~O are involved reaction they don&#8217;t &#8220;count&#8221; for thermodynamics
+
+=== layout: stacked-panels
+@replaceme
+
+# *Relationship between K'**~eq~* *and &#8710;G&#176;&#697;*
+
+@top
+
+![Slide image 19](assets/lect05c-thermo/image_013.png)
+
+@bottom
+
+![Slide image 19](assets/lect05c-thermo/image_015.jpg)
+
+=== layout: one-panel
+
+# *Things to consider...*
+
+@body
+
+- A reaction that has a positive &#8710;G&#186;&#8217; may still have a negative &#8710;G (exergonic and spontaneous) in vivo
+- Even when a reaction has a large, negative &#8710;G, it may not occur at a measurable rate in vivo
+- Free Energy and Thermodynamics tells us\:
+  - Where is the equilibrium point?
+- Kinetics tells us\:
+  - How fast is equilibrium approached?
+  - Enzymes change rate of reactions (kinetics), but do not change equilibrium (thermodynamics)
+
+=== layout: section
+@replaceme
+
+# THE END

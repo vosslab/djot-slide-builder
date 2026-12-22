@@ -1,0 +1,364 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 23C*
+
+@body
+
+- Cancer Part 2\:
+- [Spread of Cancer Cells]{color=red}
+- Chapter 18
+- Dr. Neil Voss
+- April 16, 2024
+
+=== layout: one-panel
+
+# *Cancer Outline*
+
+@body
+
+- What is cancer?
+- How does cancer develop?
+- How does cancer spread and kill?
+- What types of cancer are there?
+- What causes cancer?
+- How do you treat cancer?
+
+=== layout: section
+
+# How does cancer spread and kill?
+
+=== layout: two-panels
+
+# *Multistep Model of Cancer*
+
+@left
+
+- Multiple mutations needed for cancer
+  - One mutation not enough
+  - 6+ mutations for needed cancer
+  - Incidence increases with age
+- At least one active oncogene and several mutated tumor-suppressor genes
+
+@right
+
+![Slide image 1](assets/lect23c-cancer_2_spread/image_001.png)
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 2](assets/lect23c-cancer_2_spread/image_002.png)
+
+@right
+
+![Slide image 3](assets/lect23c-cancer_2_spread/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect23c-cancer_2_spread/image_004.jpg)
+
+- *Colon*
+
+- *Colon wall*
+
+- *Normal colon*
+- *epithelial cells*
+
+- Fig. 18-22a
+
+=== layout: two-panels
+
+# *Immune System vs. Cancer*
+
+@left
+
+- Immune system targets cancer cells
+- Differentiates "non-self" cells
+- Cancer cells display unique antigens
+
+@right
+
+![Slide image 5](assets/lect23c-cancer_2_spread/image_005.jpg)
+
+=== layout: two-panels
+
+# *Immune System vs. Cancer*
+
+@left
+
+- "Successful" cancer cells dodge destruction
+- Some just overpower the immune system
+- Weaker immunity more vulnerable\: elderly, sick
+
+@right
+
+![Slide image 6](assets/lect23c-cancer_2_spread/image_006.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect23c-cancer_2_spread/image_007.jpg)
+
+- *Small benign*
+- *growth (polyp)*
+
+- *1*
+
+- Fig. 18-22b
+
+=== layout: two-panels
+
+# *Cancer Cell Evolution*
+
+@left
+
+- Accumulation of mutations
+- Subpopulations of cancer cells
+- Heterogeneity within a tumor
+
+@right
+
+![Slide image 8](assets/lect23c-cancer_2_spread/image_008.png)
+
+=== layout: two-panels
+
+# *Cancer Progression\: Carcinogenesis*
+
+@left
+
+- Bypassing body defenses
+- Unrestrained growth and multiplication
+- Competing against normal cells for space and nourishment
+  - [carcinogenesis]{underline=true} has begun
+
+@right
+
+![Slide image 9](assets/lect23c-cancer_2_spread/image_009.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect23c-cancer_2_spread/image_010.jpg)
+
+- *Larger benign*
+- *growth (adenoma)*
+
+- *3*
+
+- *2*
+
+- Fig. 18-22c
+
+=== layout: two-panels
+
+# *Cancer Progression\: Malignant tumors*
+
+@left
+
+- Size\: 1 million cells, 1-2mm diameter
+- Nutrient deprivation in interior cells
+- Tumor requires blood supply
+- Angiogenic compounds recruit blood vessels
+
+@right
+
+![Slide image 11](assets/lect23c-cancer_2_spread/image_011.png)
+
+=== layout: two-panels
+
+# *Types of Tumors*
+
+@left
+
+- [Benign tumors]{color=red} remain localized
+  - localized growth, slow expansion
+- [Malignant tumors]{color=red} invade surrounding tissues, rapid growth
+  - then transfer to other parts of the body
+  - where they may form secondary tumors
+
+@right
+
+![Slide image 12](assets/lect23c-cancer_2_spread/image_012.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect23c-cancer_2_spread/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect23c-cancer_2_spread/image_014.jpg)
+
+- *Malignant tumor*
+- *(carcinoma)*
+
+- *Additional*
+- *mutations*
+
+- *3*
+
+- Fig. 18-22d
+
+=== layout: one-panel
+@replaceme
+
+# *Tumor Angiogenesis*
+
+@body
+
+![Slide image 15](assets/lect23c-cancer_2_spread/image_015.png)
+
+- *Blood vessel*
+
+- *Angiogenesis*
+
+- *Tumor that can grow and spread*
+
+- *Small localized tumor*
+
+- *Signaling molecule*
+
+=== layout: two-panels
+
+# *Cancer Progression\: Angiogenesis*
+
+@left
+
+- Formation of new blood vessels for tumors
+- Tumor becomes immortal with blood supply
+- Untreated tumor leads to continuous growth, spread, and fatality
+
+@right
+
+![Slide image 16](assets/lect23c-cancer_2_spread/image_016.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Carcinogenesis*
+
+@body
+
+![Slide image 17](assets/lect23c-cancer_2_spread/image_017.png)
+
+=== layout: two-panels
+
+# *Cancer Progression\: Metastasis*
+
+@left
+
+- Cancer cells invade various tissues
+  - from skin and bone to organs like the lungs, liver, and intestine
+- Formation of primary tumor
+- Cancer cells break away and travel via bloodstream or lymphatic system
+- Secondary tumors can develop
+    - metastatic tumors may continue to grow even if the primary tumor is killed or removed
+
+@right
+
+![Slide image 18](assets/lect23c-cancer_2_spread/image_018.png)
+
+=== layout: two-panels
+
+# *Steps of Metastasis*
+
+@left
+
+- 1. Invading tissues, entering bloodstream
+- 2. Transported by circulatory system
+- 3. Exiting circulation, forming metastases in organs
+
+@right
+
+![Slide image 19](assets/lect23c-cancer_2_spread/image_019.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Metastasis*
+
+@body
+
+![Slide image 20](assets/lect23c-cancer_2_spread/image_020.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+- Fig. 12-20
+
+=== layout: two-panels
+
+# *Likelihood of Metastasis*
+
+@left
+
+![Slide image 21](assets/lect23c-cancer_2_spread/image_021.jpg)
+
+@right
+
+- Relatively Few Cancer Cells Survive the Voyage Through the Bloodstream
+- Hostile bloodstream environment
+- Survival rate <0.1% to secondary site
+- Metastasis locations influenced by blood flow patterns
+  - Narrow capillaries of the lungs
+
+=== layout: one-panel
+
+# *Summary*
+
+@body
+
+- Cancer development\: multistep model
+- Accumulation of mutations (6+ needed)
+- Oncogenes and tumor-suppressor genes
+- Cancer cell evolution and heterogeneity
+- Immune system's role in targeting cancer cells
+- Cancer cells evade immune system
+
+=== layout: one-panel
+
+# *Summary*
+
+@body
+
+- Benign vs. malignant tumors
+- Malignant tumors\: invasive, metastatic
+- Carcinogenesis\: cancer cells outcompete normal cells
+- Angiogenesis\: formation of new blood vessels
+- Tumor growth supported by blood supply
+- Immortal tumor growth without treatment
+
+=== layout: one-panel
+
+# *Summary*
+
+@body
+
+- Cancer progression\: metastasis
+- Primary and secondary tumor formation
+- Steps of metastasis\: invasion, transport, new metastases
+- Metastasis influenced by blood flow patterns
+- Hostile bloodstream environment\: few cells survive
+
+=== layout: section
+@replaceme
+
+# THE END

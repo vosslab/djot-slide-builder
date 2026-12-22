@@ -1,0 +1,816 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 15C*
+
+@body
+
+- Cell Communication
+- Part 2 Reception
+- Chapter 11
+- Dr. Neil Voss
+- March 14, 2024
+
+=== layout: section
+
+# Stages of Signaling
+
+=== layout: one-panel
+
+# *Three Stages of Cell Signaling*
+
+@body
+
+- Cells process signals through three steps\:
+  - *Reception* &#8211; receive the signal
+  - *Transduction* &#8211; amplify and transmit the signal
+  - *Response* &#8211; react to the signal
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-3
+
+@body
+
+![Slide image 1](assets/lect15c-cell_comm_2-reception/image_001.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect15c-cell_comm_2-reception/image_002.jpg)
+
+=== layout: section
+
+# Step 1\: Reception
+
+=== layout: one-panel
+
+# *Two Types of Receptors*
+
+@body
+
+- Intracellular
+  - Nuclear &#8211; what type of response?
+  - Cytoplasmic &#8211; immune response
+- Cell surface (transmembrane proteins)
+  - G-protein coupled receptors (GPCR)
+  - Receptor tyrosine kinases (RTK)
+  - Ligand-gated ion channels (LGIC)
+
+=== layout: section
+
+# Intracellular Receptors
+
+=== layout: one-panel
+
+# *Hormones*
+
+@body
+
+- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that are transported to [distant organs]{color=red} to regulate physiology and behavior.
+  - Hormones are required for the correct development of animals, plants and fungi.
+- In vertebrates, [endocrine glands]{color=red} are specialized organs that secrete hormones into the [endocrine signaling system]{color=red}.
+- This vague definition of a hormone means many different classes of molecule can be defined as hormones
+
+=== layout: one-panel
+
+# *Examples of Hormones*
+
+@body
+
+- [eicosanoids]{color=red} (e.g. prostaglandins and thromboxanes)
+- [steroids]{color=red} (e.g. oestrogen and brassinosteroid)
+- [amino acid derivatives]{color=red} (e.g. epinephrine and auxin)
+- [protein / peptides]{color=red} (e.g. insulin and CLE peptides)
+- [gases]{color=red} (e.g ethylene and nitric oxide)
+
+=== layout: one-panel
+
+# *Eicosanoids*
+
+@body
+
+- Eicosanoids are signaling molecules made by the oxidation of polyunsaturated fatty acids (PUFAs) that are, similar to arachidonic acid, 20 carbon units in length
+- Eicosanoids function in diverse physiological systems\:
+  - inflammation, allergy, fever;
+  - abortion and normal childbirth;
+  - perception of pain;
+  - regulating cell growth;
+  - controlling blood pressure
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect15c-cell_comm_2-reception/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Signaling Steroids*
+
+@body
+
+- A [steroid]{color=red} is a biologically active organic compound with four rings arranged in a specific molecular configuration.
+- Animal steroids include
+  - [Sex hormones]{color=#00A933}\: influence sex differences and support reproduction
+  - [Glucocorticoids]{color=#00A933}\: regulate metabolism and immune function
+  - [Mineralocorticoids]{color=#00A933}\: maintain blood volume and control electrolyte excretion
+  - [Anabolic steroids]{color=#00A933}\: interact with androgen receptors to increase muscle and bone synthesis
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect15c-cell_comm_2-reception/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Performance Enhancing Drugs*
+
+@body
+
+- [Steroids]{color=#00A933} &#8211; Anabolic&#8211;androgenic steroids (AAS) include natural [testosterone]{color=#00A933} and [synthetic androgens]{color=#00A933} that have similar effects to testosterone
+- [HGH]{color=#800080} &#8211; Human growth hormone &#8211; a peptide hormone that stimulates [growth, cell reproduction, and cell regeneration]{color=#800080}.
+- [EPO]{color=red} &#8211; Erythropoietin protein stimulates [red blood cell production]{color=red} (erythropoiesis) in the bone marrow.
+
+=== layout: one-panel
+
+# *Anabolic&#8211;Androgenic Steroids (AAS)*
+
+@body
+
+- steroidal androgens that include natural [testosterone]{color=red} and [synthetic androgens]{color=red} that have similar effects to testosterone
+  - [anabolic]{color=red} &#8211; promoting metabolic activity concerned with the biosynthesis of complex molecules
+  - [androgenic]{color=red} &#8211; development of male characteristics, including body hair, the genital organs and muscle mass
+- AAS were synthesized in the 1930s, and are now used to stimulate muscle growth and appetite
+  - In the USA, 1-3 million people (1% of the population) are thought to have used AAS
+- Hormone Replacement Therapy (HRT) uses longer acting esters of natural testosterone\: testosterone cypionate (TC) or testosterone enanthate (TE)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect15c-cell_comm_2-reception/image_005.png)
+
+=== layout: one-plus-two-panels
+@replaceme
+
+# *Trenbolone*
+
+@left
+
+- [Trenbolone acetate]{color=red} is used in veterinary medicine, specifically to increase the profitability of livestock by promoting muscle growth in cattle
+- Trenbolone is like [5-10 times more powerful than testosterone]{color=#00A933}
+  - Coined the term &#8220;Tren Rage&#8221;  effect on the fight or flight instinct and makes you feel unreasonably anxious
+- [Trenbolone enanthate]{color=red} is long acting drug and sold on the internet black market as a designer steroid for bodybuilders and athletes.
+
+@top-right
+
+![Slide image 6](assets/lect15c-cell_comm_2-reception/image_006.png)
+
+@bottom-right
+
+- The infamous "duchess" cocktail administered to Russian athletes at the Sochi Winter Olympics consisted of [oxandrolone]{color=red}, [metenolone]{color=red}, and [trenbolone]{color=red}
+
+=== layout: two-panels
+
+# *Fast Twitch Muscle Cells*
+
+@left
+
+![Slide image 7](assets/lect15c-cell_comm_2-reception/image_007.png)
+
+- Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
+
+@right
+
+- Anaerobic, fatigue quickly,  white muscle
+  - provide a short burst of extreme energy and contraction power
+  - thicker, contain fewer mitochondria, usually contain larger glycogen reserves, and have a less developed blood supply
+
+=== layout: two-panels
+
+# *Aromatase*
+
+@left
+
+![Slide image 8](assets/lect15c-cell_comm_2-reception/image_008.png)
+
+@right
+
+![Slide image 9](assets/lect15c-cell_comm_2-reception/image_009.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Gynecomastia*
+
+@body
+
+![Slide image 10](assets/lect15c-cell_comm_2-reception/image_010.png)
+
+![Slide image 11](assets/lect15c-cell_comm_2-reception/image_011.png)
+
+![Slide image 12](assets/lect15c-cell_comm_2-reception/image_012.png)
+
+![Slide image 13](assets/lect15c-cell_comm_2-reception/image_013.png)
+
+- Meat Loaf, Master of Operatic Rock, Dead at 74 (Jan 2022) from COVID
+  - Meat Loaf had been outspoken about COVID
+
+=== layout: section
+
+# Steroid Hormones and the Cell
+
+=== layout: one-panel
+@replaceme
+
+# *How do steroid hormones work in the cell?*
+
+@body
+
+- Hormones affect distant cells by binding to [specific receptor proteins in the target cell]{color=red}, resulting in a change in cell function.
+
+![Slide image 14](assets/lect15c-cell_comm_2-reception/image_014.png)
+
+=== layout: one-panel
+
+# *Intracellular Receptors*
+
+@body
+
+- Some receptor proteins are intracellular, found in the cytosol or nucleus of target cells
+- Small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
+  - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
+- An activated hormone-receptor complex can act as a [*transcription factor, turning on specific genes*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.9a
+
+@body
+
+![Slide image 15](assets/lect15c-cell_comm_2-reception/image_015.jpg)
+
+- *Hormone (aldosterone)*
+
+- *Receptor protein*
+
+- *Plasma*
+- *membrane*
+
+- *Hormone- receptor complex*
+
+- *EXTRA- CELLULAR FLUID*
+
+- *NUCLEUS*
+
+- *CYTOPLASM*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.9b
+
+@body
+
+![Slide image 16](assets/lect15c-cell_comm_2-reception/image_016.jpg)
+
+- *Hormone- receptor complex*
+
+- *DNA*
+
+- *mRNA*
+
+- *NUCLEUS*
+
+- *New protein*
+
+- *CYTOPLASM*
+
+=== layout: section
+
+# Cell Surface Receptors (Three Major Types)
+
+=== layout: one-panel
+
+# *Membrane Receptors*
+
+@body
+
+- Most water-soluble signal molecules bind to specific sites on receptor proteins on [*the plasma membrane*]{underline=true}
+- There are three main examples of membrane receptors\:
+  - G-protein coupled receptors (GPCR)
+  - Receptor tyrosine kinases (RTK)
+  - Ligand-gated ion channels (LGIC)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-1
+
+@body
+
+![Slide image 17](assets/lect15c-cell_comm_2-reception/image_017.jpg)
+
+- *CYTOPLASM*
+
+- *Plasma membrane*
+
+- *EXTRACELLULAR FLUID*
+
+- *Receptor*
+
+- *Signaling molecule*
+
+- *Reception*
+
+- *1*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-2
+
+@body
+
+![Slide image 18](assets/lect15c-cell_comm_2-reception/image_018.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-3
+
+@body
+
+![Slide image 18](assets/lect15c-cell_comm_2-reception/image_001.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Example 1\: G-protein coupled receptors (GPCR)
+
+=== layout: two-panels
+
+# *Many Senses involve GPCRs*
+
+@left
+
+- We must review GPCRs, but many senses involve signal transduction via GPCRs
+
+@right
+
+![Slide image 19](assets/lect15c-cell_comm_2-reception/image_019.jpg)
+
+=== layout: one-panel
+
+# *GPCR*
+
+@body
+
+- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that works with the help of a *G protein*
+- The G protein acts as an on/off switch\: If GDP is bound to the G protein, the G protein is inactive
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8a
+
+@body
+
+![Slide image 20](assets/lect15c-cell_comm_2-reception/image_020.jpg)
+
+- *Signaling molecule binding site*
+
+- *Segment that interacts with G proteins*
+
+- *G protein-coupled receptor*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.7
+
+@body
+
+![Slide image 21](assets/lect15c-cell_comm_2-reception/image_021.jpg)
+
+- *Plasma membrane*
+
+- *Cholesterol*
+
+- *Molecule mimicking ligand*
+
+- *&#946;**~2~**-adrenergic receptors*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8b
+
+@body
+
+![Slide image 22](assets/lect15c-cell_comm_2-reception/image_022.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect15c-cell_comm_2-reception/image_023.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect15c-cell_comm_2-reception/image_024.jpg)
+
+=== layout: section
+
+# Smell
+
+=== layout: one-panel
+
+# *Olfaction*
+
+@body
+
+- Smelling = Olfaction
+  - occurs in the upper chambers of the nasal passages
+- A Wide Variety of Organic Compounds Are Detected by Olfaction
+  - Sensory receptors respond to specific chemicals dissolved in the mucus lying over them
+- When a receptor binds its specific odor molecule, a sensory impulse is sent to the olfactory bulb and on to the brain
+  - Neural connections between the olfactory bulb and the limbic system explain why smells trigger memories and emotions
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect15c-cell_comm_2-reception/image_025.jpg)
+
+- This region of the nose, which lies at the top of the nasal cavity, contains approximately 1&#160;million sensory neurons.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect15c-cell_comm_2-reception/image_026.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect15c-cell_comm_2-reception/image_026.png)
+
+![Slide image 27](assets/lect15c-cell_comm_2-reception/image_027.png)
+
+![Slide image 28](assets/lect15c-cell_comm_2-reception/image_028.png)
+
+![Slide image 29](assets/lect15c-cell_comm_2-reception/image_029.png)
+
+![Slide image 30](assets/lect15c-cell_comm_2-reception/image_030.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 31](assets/lect15c-cell_comm_2-reception/image_031.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 31](assets/lect15c-cell_comm_2-reception/image_031.png)
+
+![Slide image 32](assets/lect15c-cell_comm_2-reception/image_032.png)
+
+![Slide image 33](assets/lect15c-cell_comm_2-reception/image_033.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect15c-cell_comm_2-reception/image_034.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 50-15
+
+=== layout: one-panel
+@replaceme
+
+# *Olfactory Signal-Transduction Cascade*
+
+@body
+
+![Slide image 35](assets/lect15c-cell_comm_2-reception/image_035.jpg)
+
+=== layout: two-panels
+
+# *Smell-O-Vision*
+
+@left
+
+- a system that released odor during the projection of a film so that the viewer could "smell" what was happening in the movie.
+- first appearance in the 1960 film &#8220;Scent of Mystery&#8221;
+
+@right
+
+![Slide image 36](assets/lect15c-cell_comm_2-reception/image_036.png)
+
+=== layout: two-panels
+
+# *Spy Kids\: All the Time in the World*
+
+@left
+
+![Slide image 37](assets/lect15c-cell_comm_2-reception/image_037.png)
+
+@right
+
+- 4D action-adventure family film
+- uses "Aromascope" that allows people to smell odors and aromas from the film via scratch & sniff cards
+
+=== layout: one-panel
+
+# *Place the follow steps in order*
+
+@body
+
+- 1. GPCR binds G-protein
+- 2. G-protein binds secondary enzyme
+- 3. G-protein dissociates from GPCR
+- 4. G-protein exchanges GDP for GTP
+- 5. G-protein hydrolyzes GTP into GDP
+- 6. Secondary enzyme is activated
+- 7. Secondary enzyme is deactivated
+- 8. Signaling molecule binds GPCR
+- 9. Signal is stopped
+
+=== layout: one-panel
+
+# *Place the follow steps in order*
+
+@body
+
+- \*1. Signaling molecule binds GPCR
+- \*2. GPCR binds G-protein
+- \*3. G-protein exchanges GDP for GTP (turns on)
+- \*4. G-protein dissociates from GPCR
+- \*5. G-protein binds secondary enzyme
+- \*6. Secondary enzyme is activated
+- \*7. G-protein hydrolyzes GTP into GDP (turns off)
+- \*8. Secondary enzyme is deactivated
+- \*9. Signal is stopped
+
+=== layout: one-panel
+
+# [*Steps in the Correct Order*]{color=red}
+
+@body
+
+- 8. Signaling molecule binds GPCR
+- 1. GPCR binds G-protein
+- 4. G-protein exchanges GDP for GTP
+- 3. G-protein dissociates from GPCR
+- 2. G-protein binds secondary enzyme
+- 6. Secondary enzyme is activated
+- &#8230; time passes ...
+- 5. G-protein hydrolyzes GTP into GDP
+- 7. Secondary enzyme is deactivated
+- 9. Signal is stopped
+
+=== layout: one-panel
+
+# *Khan Academy*
+
+@body
+
+- GPCR
+  - [https\://www.youtube.com/watch?v=ZBSo\_GFN3qI](https://www.youtube.com/watch?v=ZBSo_GFN3qI)
+
+=== layout: section
+
+# Example 2\: Receptor tyrosine kinases (RTK)
+
+=== layout: one-panel
+
+# *RTK*
+
+@body
+
+- *Receptor tyrosine kinases* are membrane receptors that attach phosphates to tyrosines
+- A receptor tyrosine kinase can trigger multiple signal transduction pathways at once
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8ca
+
+@body
+
+![Slide image 38](assets/lect15c-cell_comm_2-reception/image_038.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8cb
+
+@body
+
+![Slide image 39](assets/lect15c-cell_comm_2-reception/image_039.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8cc
+
+@body
+
+![Slide image 40](assets/lect15c-cell_comm_2-reception/image_040.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8cd
+
+@body
+
+![Slide image 41](assets/lect15c-cell_comm_2-reception/image_041.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8c
+
+@body
+
+![Slide image 42](assets/lect15c-cell_comm_2-reception/image_042.jpg)
+
+Native reconstruction needed: 69 positioned diagram labels.
+
+=== layout: section
+
+# Example 3\: Ligand-gated ion channels
+
+=== layout: one-panel
+
+# *LGIC*
+
+@body
+
+- A *ligand-gated ion channel* receptor acts as a gate when the receptor changes shape
+- When a signal molecule binds as a ligand to the receptor, the gate allows specific ions, such as Na^+^ or Ca^2+^, through a channel in the receptor
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8d-1
+
+@body
+
+![Slide image 43](assets/lect15c-cell_comm_2-reception/image_043.jpg)
+
+- *1*
+
+- *Ions*
+
+- *Plasma*
+- *membrane*
+
+- *Ligand-gated ion channel receptor*
+
+- *Gate closed*
+
+- *Signaling molecule (ligand)*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8d-2
+
+@body
+
+![Slide image 44](assets/lect15c-cell_comm_2-reception/image_044.jpg)
+
+- *1*
+
+- *Ions*
+
+- *Plasma*
+- *membrane*
+
+- *Ligand-gated ion channel receptor*
+
+- *Gate closed*
+
+- *Signaling molecule (ligand)*
+
+- *Gate open*
+
+- *2*
+
+- *Cellular response*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8d-3
+
+@body
+
+![Slide image 45](assets/lect15c-cell_comm_2-reception/image_045.jpg)
+
+- *1*
+
+- *Ions*
+
+- *Plasma*
+- *membrane*
+
+- *Ligand-gated ion channel receptor*
+
+- *Gate closed*
+
+- *Signaling molecule (ligand)*
+
+- *Gate open*
+
+- *2*
+
+- *Cellular response*
+
+- *Gate closed*
+
+- *3*
+
+=== layout: one-panel
+
+# *What are the similarities among the following?*
+
+@body
+
+- G protein-coupled receptors (GPCR)
+- receptor tyrosine kinases (RTK)
+- Ligand-gated ion channel (LGIC) receptors
+
+=== layout: multiple-choice
+
+@question
+
+A steroid hormone binds to an intracellular receptor. When it does, the resulting complex is able to do which of the following?
+
+- A. open channels in the membrane for other substances to enter
+- B. open channels in the nuclear envelope for cytoplasmic molecules to enter
+- C. mediate the transfer of phosphate groups to/from ATP
+- D. act as a transcription factor in the nucleus expressing genes from the DNA
+- E. make water-soluble molecules able to diffuse across membranes
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

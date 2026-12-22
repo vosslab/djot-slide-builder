@@ -1,0 +1,289 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 15B*
+
+@body
+
+- Cell Communication
+- Part 1
+- Chapter 11
+- Dr. Neil Voss
+- March 14, 2024
+
+=== layout: section
+
+# How do cells send signals to other cells?
+
+=== layout: one-panel
+
+# *Introduction to cell signaling*
+
+@body
+
+- What importance does chemical signaling have in nature?
+  - It provides the means by which organisms interact with their environment
+  - Interpretation of environmental &#8220;cues&#8221; can be described at the cellular and sub-cellular levels
+
+=== layout: one-panel
+
+# *Signal transduction pathways*
+
+@body
+
+- Properties of signal transduction pathways (cascades)
+  - Rapid amplification of an initially small signal
+  - Multiple enzymes can be regulated by a single molecule
+  - Specificity of response by cell type
+
+=== layout: one-panel
+
+# *Signal Transduction*
+
+@body
+
+- How to send the signal.
+- How to receive the signal.
+- How to relay the signal from the receiver to the responder.
+- How to respond to signal.
+
+=== layout: section
+
+# Types of Signaling
+
+=== layout: one-panel
+
+# *Types of Signaling*
+
+@body
+
+- Type may depend on stability and solubility of ligand, location of target cells
+  - [*Type of molecule transferred*]{underline=true} &#8211; Hydrophobic and hydrophilic
+  - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
+
+=== layout: two-panels
+@replaceme
+
+# *Two types of Signals*
+
+@left
+
+![Slide image 1](assets/lect15b-cell_comm_1-intro/image_001.png)
+
+@right
+
+- [*Global signaling*]{underline=true} &#8211; travel long distance, long lived, and affect almost all cells
+- [*Local signaling*]{underline=true} &#8211; travel short distance, short lived, and affect only local or nearby cells
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.4
+
+@body
+
+![Slide image 2](assets/lect15b-cell_comm_1-intro/image_002.jpg)
+
+- *Plasma membranes*
+
+- *Cell wall*
+
+- *(a) Cell junctions*
+
+- *(b) Cell-cell recognition*
+
+- *Gap junctions between animal cells*
+
+- *Plasmodesmata between plant cells*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.5a
+
+@body
+
+![Slide image 3](assets/lect15b-cell_comm_1-intro/image_003.jpg)
+
+- *Local signaling*
+
+- *Target cells*
+
+- *Secreting  cell*
+
+- *Secretory vesicles*
+
+- *Local regulator*
+
+- *(a) Paracrine signaling*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.5b
+
+@body
+
+![Slide image 4](assets/lect15b-cell_comm_1-intro/image_004.jpg)
+
+- *Target cell*
+
+- *(b) Synaptic signaling*
+
+- *Electrical signal triggers release of neurotransmitter.*
+
+- *Neurotransmitter diffuses across synapse.*
+
+- *Local signaling*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.5c
+
+@body
+
+![Slide image 5](assets/lect15b-cell_comm_1-intro/image_005.jpg)
+
+- *(c) Endocrine (hormonal) signaling*
+
+- *Long-distance signaling*
+
+- *Endocrine cell*
+
+- *Target cell specifically binds hormone.*
+
+- *Hormone travels in bloodstream.*
+
+- *Blood vessel*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Steroid Hormones*
+
+![Slide image 6](assets/lect15b-cell_comm_1-intro/image_006.jpg)
+
+- Typically cause the cells to create [new proteins]{underline=true} to affect change
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Non-steroid Hormones*
+
+![Slide image 7](assets/lect15b-cell_comm_1-intro/image_007.jpg)
+
+- Hormone binds surface receptor
+- Receptor activates cAMP
+- cAMP activates protein kinases that cause changes in the cell
+
+=== layout: section
+
+# Simple examples
+
+=== layout: two-panels
+
+# _S. cerevisiae_ mating
+
+@left
+
+![Slide image 8](assets/lect15b-cell_comm_1-intro/image_008.png)
+
+@right
+
+- The yeast _Saccharomyces cerevisiae_ is a simple single celled eukaryote with both a diploid and haploid mode of existence.
+- The mating of yeast only occurs between haploids, which can be either the a or &#945; (_alpha_) mating type
+- haploid yeast can switch mating type as often as every cell cycle.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.2-1
+
+@body
+
+![Slide image 9](assets/lect15b-cell_comm_1-intro/image_009.jpg)
+
+- *Yeast cell, mating type a*
+
+- *Exchange of mating factors*
+
+- *Receptor*
+
+- *&#945; factor*
+
+- *a factor*
+
+- *Yeast cell, mating type &#945;*
+
+- *a*
+
+- *&#945;*
+
+- *1*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.2-2
+
+@body
+
+![Slide image 10](assets/lect15b-cell_comm_1-intro/image_010.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.2-3
+
+@body
+
+![Slide image 11](assets/lect15b-cell_comm_1-intro/image_011.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect15b-cell_comm_1-intro/image_012.jpg)
+
+- *Individual rod-shaped cells*
+
+- *1*
+
+- *3*
+
+- *2*
+
+- *2*
+
+- *0.5 mm*
+
+- *2.5 mm*
+
+- *Spore-forming structure (fruiting body)*
+
+- *Fruiting bodies*
+
+- *Aggregation in progress*
+
+- Soil-dwelling bacteria use chemical signals to share information about nutrient availability.
+- When food is scarce, starving cells secrete a molecule that stimulates neighboring cells to aggregate.
+- The cells form a structure, called a fruiting body capable of surviving until the environment improves.
+
+=== layout: section
+@replaceme
+
+# THE END

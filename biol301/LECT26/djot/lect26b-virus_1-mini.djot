@@ -1,0 +1,1120 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 26B*
+
+@body
+
+- Viruses
+- Part 1
+- Chapter 19
+- Dr. Neil Voss
+- April 25, 2024
+
+=== layout: two-panels
+@replaceme
+
+# *Outline*
+
+@left
+
+- What is a virus?
+  - Human Viruses
+  - Virus and Cancer
+  - Discovery of Viruses
+  - Definition of a Virus
+  - Origin of Viruses
+- Properties of Virus
+  - Pathway to reproduction
+- Classification of Viruses
+  - Baltimore
+  - Disease, Host, Morphology, NA, Taxonomy
+
+@right
+
+- Structure of Viruses
+  - Bacteriophage
+    - Life Cycle of Viruses
+  - Helical
+  - Icosahedral
+    - T-numbers
+  - Enveloped
+    - infection
+    - influenza
+    - retroviruses
+    - HIV
+    - plant virus
+
+=== layout: section
+
+# What human viral diseases can we name?
+
+=== layout: one-panel
+@replaceme
+
+# *Human Virus (2023)*
+
+@body
+
+- HIV
+- HPV
+- Sars-CoV-2
+- SARS
+- MERS
+- Measles
+
+=== layout: one-panel
+
+# *List of Diseases (Shared)*
+
+@body
+
+- [https\://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing](https://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing)
+
+=== layout: two-panels
+@replaceme
+
+# *Human Viruses*
+
+@left
+
+- Chickenpox/Varicella
+- Chikungunya
+- Common cold
+  - over 200 types\: adenoviruses, coronaviruses (SARS), and rhinoviruses
+- Cytomegalovirus (CMV Herpes)
+- Dengue fever
+- Ebola
+- Hand, foot and mouth disease
+- Hantavirus
+- Hepatitis A,B,C,delta,E
+- Herpes (HSV); Roseola
+- Human T-cell leukemia virus (HTLV)
+- HIV/AIDS
+- Influenza
+- Marburg
+- Measles & Mumps
+- Mononucleosis (Epstein-Barr)
+
+@right
+
+- Newcastle disease
+- Norwalk virus (Noroviruses)
+- Papillomavirus (HPV); warts
+- Parvovirus or Fifth Disease
+- Poliovirus
+- Rabies
+- Respiratory Syncytial Virus (RSV)
+- Rotavirus
+- Rubella
+- Shingles		
+- Smallpox (Variola)
+- Tick-borne encephalitis (TBE)
+- Viral Encephalitis
+- Viral Meningitis
+- Viral Pneumonia
+- West Nile virus
+- Yellow fever
+- Zika virus
+
+=== layout: two-panels
+@replaceme
+
+# *Bacterial Diseases (not viruses)*
+
+@left
+
+- Anthrax
+- Botulism or BoTox
+- Bronchitis, bacterial
+- Chlamydia or The Clap
+- Cholera
+- Conjunctivitis, pink eye
+- DTaP or Tdap vaccine
+  - Tetanus
+  - Diphtheria
+  - Pertussis (whooping cough)
+- Dysentery
+- Ear infections
+- Encephalitis, bacterial
+- Food poisoning
+  - _Escherichia coli_ and _Salmonella_
+
+@right
+
+- Gonorrhea
+- Impetigo
+- Legionnaire's disease
+- Leprosy
+- Lyme disease
+- Meningitis, bacterial
+- Plague, Bubonic and Black
+- Pneumonia, bacterial
+- Rheumatic fever
+- Scarlet fever
+- Staph infection
+- Strep throat
+- Syphilis
+- Tuberculosis
+- Typhoid fever
+- Ulcers
+
+=== layout: section
+
+# Which of those diseases can be cured by antibiotics?
+
+=== layout: two-panels
+
+# *Viruses*
+
+@left
+
+- Viruses are not affected by antibiotics
+  - they have no cell wall to break down
+  - no metabolic pathways to destroy
+  - no protein synthesis to disrupt
+
+@right
+
+![Slide image 1](assets/lect26b-virus_1-mini/image_001.png)
+
+=== layout: section
+
+# Virus and Cancer
+
+=== layout: two-plus-one-panels
+
+# *Viruses and Cancer*
+
+@top-left
+
+![Slide image 2](assets/lect26b-virus_1-mini/image_002.png)
+
+@bottom-left
+
+- Some of the first viruses were discovered by their relation to cancer.
+
+@right
+
+![Slide image 3](assets/lect26b-virus_1-mini/image_003.png)
+
+=== layout: section
+
+# Discovery of Virus
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect26b-virus_1-mini/image_004.png)
+
+=== layout: two-panels
+
+# *Filterable Infectious Agents*
+
+@left
+
+- Viruses were originally discovered because of their size, relative to known bacterial cells.
+- Tobacco mosaic virus was called a &#8220;*filterable infectious agent*&#8221; by this criterion.
+  - So small that they cannot be seen even with a microscope
+  - yet powerful enough to wipe out entire species
+
+@right
+
+![Slide image 5](assets/lect26b-virus_1-mini/image_005.png)
+
+=== layout: multiple-choice
+@replaceme
+
+@question
+
+- *Discovery of Viruses*
+
+Tobacco mosaic disease stunts growth of tobacco plants and gives their leaves a mosaic coloration
+
+  - Researchers hypothesized that a particle smaller than bacteria caused the disease
+- In 1935, Wendell Stanley confirmed this hypothesis by crystallizing (and thus purifying) the infectious particle, now known as tobacco mosaic virus (TMV)
+  - *Potent\:* 1 nanoLiter of a solution containing virus protein in 10 Liters of liquid caused infection
+
+@answer
+
+From the book Discoveries in Plant Biology, 1998
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect26b-virus_1-mini/image_006.jpg)
+
+- *Extracted sap from tobacco plant with tobacco mosaic disease*
+
+- *Passed sap through a porcelain filter known to trap bacteria*
+
+- *Rubbed filtered sap on healthy tobacco plants*
+
+- *Healthy plants became infected*
+
+- [*Experiment*]{color=#FF5A08}
+
+- *1*
+
+- *2*
+
+- *3*
+
+- *4*
+
+![Slide image 7](assets/lect26b-virus_1-mini/image_007.jpg)
+
+- [*= not a cell!!*]{color=red}
+
+=== layout: section
+
+# Definition of a Virus
+
+=== layout: one-panel
+
+# *First Definition of a Virus*
+
+@body
+
+- first definition was entirely in negative terms\:
+  - they could [not]{color=red} be seen with a microscope
+  - they could [not]{color=red} be cultivated in the absence of cells
+  - they were [not]{color=red} retained by bacteria-proof filters.
+
+=== layout: one-plus-two-panels
+
+# *Definition of a Virus*
+
+@left
+
+- &#65532;Viruses occur universally, but they can only be detected indirectly.
+- Although they are well known for causing disease
+  - most viruses coexist peacefully with their hosts.
+
+@top-right
+
+- Viruses lead _&#8220;a kind of borrowed life&#8221;_ between life-forms and chemicals
+
+@bottom-right
+
+![Slide image 8](assets/lect26b-virus_1-mini/image_008.png)
+
+=== layout: two-panels
+
+# *Properties of All Viruses*
+
+@left
+
+- Viruses have a nucleic acid genome (DNA or RNA)
+- Viral genomes are smaller than cell genomes
+    - but genomes of different viruses range in size by over 100-fold (c. 3000 nt to 1,200,000 bp)
+- Small genomes make small particles
+    - again with a 100-fold size range.
+
+@right
+
+![Slide image 9](assets/lect26b-virus_1-mini/image_009.png)
+
+=== layout: two-panels
+
+# *Properties of All Viruses*
+
+@left
+
+- Viral genomes are associated with protein
+    - in simpler viruses, the protein forms the virus particle
+    - in some viruses, the protein/DNA is surrounded by more protein or a lipid bilayer.
+  - The outermost proteins of the virus particle allow the virus to recognize the correct host cell and gain entry into its cytoplasm.
+- Viruses can only reproduce in living cells.
+
+@right
+
+![Slide image 10](assets/lect26b-virus_1-mini/image_010.png)
+
+=== layout: one-panel
+
+# *Are Viruses Alive?*
+
+@body
+
+- There is active debate concerning whether viruses should be treated as *living or nonliving.*
+  - What are some virus features that are found in cell-based life forms?
+  - What are some features of viruses that distinguishes them from cell-based life forms?
+
+=== layout: two-panels
+
+# *Viruses = Life?*
+
+@left
+
+- They do not respire, eat, excrete, or reproduce.
+- By itself, a virus can not do anything.
+  - sits dormant
+- Viruses affect every living cell known
+  - from humans to bacteria.
+
+@right
+
+![Slide image 11](assets/lect26b-virus_1-mini/image_011.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Viruses*
+
+@body
+
+- Viruses lack most characteristics of life
+  - they cannot reproduce without a host cell
+  - they do not metabolize
+  - they are not composed of cells
+- A virus is merely a snippet of nucleic acid (either DNA or RNA, but not both) contained inside a protein coat, called a capsid
+
+![Slide image 12](assets/lect26b-virus_1-mini/image_012.png)
+
+=== layout: one-panel
+
+# *Terminology*
+
+@body
+
+- A *capsid* is the protein shell that encloses the viral genome
+  - Capsids are built from protein subunits called *capsomeres*
+- Some viruses have membranous bilayers called *viral envelopes* that help them infect hosts.
+- *Bacteriophages*, also called *phages*, are viruses that infect bacteria
+
+=== layout: one-panel
+
+# *Parts of an Animal Virus*
+
+@body
+
+![Slide image 13](assets/lect26b-virus_1-mini/image_013.png)
+
+=== layout: two-panels
+
+# *General Viral Life Cycle*
+
+@left
+
+- Once a viral genome has entered a cell, the cell begins to manufacture viral proteins
+  - The virus makes use of host enzymes, ribosomes, tRNAs, amino acids, ATP, and other molecules
+- Viral nucleic acid molecules and capsomeres spontaneously self-assemble into new viruses
+
+@right
+
+![Slide image 14](assets/lect26b-virus_1-mini/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Hijack Cells to Make Virus*
+
+@body
+
+![Slide image 15](assets/lect26b-virus_1-mini/image_015.png)
+
+=== layout: section
+
+# Classification of Viruses
+
+=== layout: two-panels
+
+# *Classification*
+
+@left
+
+- Viruses can be classified by a number of different methods\:
+  - disease caused
+  - host range
+  - morphology
+  - genome style
+
+@right
+
+![Slide image 16](assets/lect26b-virus_1-mini/image_016.png)
+
+=== layout: one-panel
+
+# *Viruses in Relation to Disease*
+
+@body
+
+- Viruses vary greatly in their *host range*
+  - Also in their affinity for various tissues within a given host (*tissue tropism*) and the mechanisms by which they cause disease (*pathogenesis*).
+- Despite their similarity in properties such as *size, structure, and genome*
+- The members of some families cause a wide variety of syndromes
+  - There may be considerable overlap between the syndromes caused by very different viruses
+    - members of five families of viruses cause cough, sore throat, and runny nose.
+    - this can create problems in diagnosis
+
+=== layout: section
+
+# Genomic Material Classification
+
+=== layout: one-panel
+
+# *Virus Classification*
+
+@body
+
+- [*type of nucleic acid*]{underline=true} (DNA or RNA)
+- [*number of strands*]{underline=true} of nucleic acid and their physical construction
+  - single- or double-stranded, linear, circular, circular with breaks, segmented
+- [*polarity*]{underline=true} of the viral genome
+  - RNA viruses in which the viral genome can be used directly as mRNA are by convention termed &#8216;positive-stranded&#8217; and those for which a transcript has first to be made are termed &#8216;negative-stranded&#8217;
+- [*symmetry*]{underline=true} of the nucleocapsid
+- presence or absence of a [*lipid envelope*]{underline=true}.
+
+=== layout: two-panels
+
+# *Baltimore System*
+
+@left
+
+- Virus genomes consist of\:
+  - either DNA or RNA
+  - either single or double stranded
+- Some viruses convert their genomes from RNA to DNA
+  - or vice versa, for replication and transcription.
+
+@right
+
+![Slide image 17](assets/lect26b-virus_1-mini/image_017.png)
+
+=== layout: one-panel
+
+# *Making sense of DNA*
+
+@body
+
+![Slide image 18](assets/lect26b-virus_1-mini/image_018.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect26b-virus_1-mini/image_019.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect26b-virus_1-mini/image_020.jpg)
+
+=== layout: section
+
+# Structure of Viruses
+
+=== layout: one-panel
+
+# *Viral Structure*
+
+@body
+
+- Virus particles consist mainly of nucleic acid and protein
+  - arranged to form a regular geometric structure.
+  - some are surrounded by a membrane bilayer
+- Virus proteins protect the viral genome, identify and get the genome into the target cells
+  - Some viruses contain proteins with enzymatic functions
+
+=== layout: one-panel
+
+# *Types of Viral Structure*
+
+@body
+
+- Elongated virus particles have their protein subunits arranged in a helix, and are said to have [*helical symmetry*]{underline=true}
+- Isometric virus particles are usually icosahedrons &#8211; structures with 20 faces, with [*icosahedral symmetry*]{underline=true}
+- [*Membrane-bound viruses*]{underline=true} are formed by budding from a cell membrane.
+  - Membrane-bound viruses have an internal nucleoprotein structure with helical symmetry or with isometric symmetry.
+
+=== layout: one-panel
+
+# *Types of Virus Shapes*
+
+@body
+
+- *Helical* &#8211; long fiber
+  - Tobacco mosaic virus
+- *Bacteriophage* &#8211; infect bacteria, look like a bug
+- *Icosahedron* &#8211; geometric shapes with 20 sides
+- *Enveloped* &#8211; contain phospholipid bilayer membrane
+  - Human immunodeficiency virus (HIV)
+
+=== layout: one-panel
+
+# *Terminology*
+
+@body
+
+- A [*capsid*]{underline=true} is the protein shell that encloses the viral genome
+- Capsids are built from protein subunits called [*capsomeres*]{underline=true}
+- Some viruses have membranous bilayers called [*viral envelopes*]{underline=true} that help them infect hosts.
+- [*Bacteriophages*]{underline=true}, also called [*phages*]{underline=true}, are viruses that infect bacteria
+
+=== layout: one-panel
+
+# *Types of Virus Shapes*
+
+@body
+
+- [*Helical*]{underline=true} &#8211; long fiber
+    - Tobacco mosaic virus
+- [*Bacteriophage*]{underline=true} &#8211; infect bacteria, look like a bug
+- [*Icosahedron*]{underline=true} &#8211; shape with 20 sides
+- [*Enveloped*]{underline=true} &#8211; contain phospholipid bilayer membrane
+    - Human immunodeficiency virus (HIV)
+
+=== layout: one-panel
+
+# *Viruses*
+
+@body
+
+![Slide image 21](assets/lect26b-virus_1-mini/image_021.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect26b-virus_1-mini/image_022.jpg)
+
+Native reconstruction needed: 25 positioned diagram labels.
+
+- Fig. 19-3
+
+=== layout: section
+
+# Helical Viruses
+
+=== layout: one-panel
+
+# *Helical Symmetry*
+
+@body
+
+![Slide image 23](assets/lect26b-virus_1-mini/image_023.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect26b-virus_1-mini/image_024.png)
+
+- *(a) Tobacco mosaic*
+-  *virus*
+
+- *20 nm*
+
+- *18&#8211;250 nm*
+
+- *Capsomere*
+- *of capsid*
+
+- *RNA*
+
+![Slide image 25](assets/lect26b-virus_1-mini/image_025.png)
+
+![Slide image 26](assets/lect26b-virus_1-mini/image_026.png)
+
+![Slide image 27](assets/lect26b-virus_1-mini/image_027.png)
+
+![Slide image 27](assets/lect26b-virus_1-mini/image_007.jpg)
+
+- Fig. 19-3a
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect26b-virus_1-mini/image_028.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 29](assets/lect26b-virus_1-mini/image_029.jpg)
+
+=== layout: four-panels
+
+# *Ebola*
+
+@top-left
+
+- There are four types of Ebola virus in the affected areas, three of which cause human deaths
+- Ebola is transmitted by direct contact with blood and bodily fluids of infected people
+  - burial ceremonies and cultural grieving practices make it more difficult to contain this disease
+  - Ebola can transfer from chimps and gorillas to humans, and even from patients to their health care workers
+
+@top-right
+
+![Slide image 30](assets/lect26b-virus_1-mini/image_030.png)
+
+@bottom-left
+
+![Slide image 32](assets/lect26b-virus_1-mini/image_032.jpg)
+
+@bottom-right
+
+![Slide image 31](assets/lect26b-virus_1-mini/image_031.png)
+
+=== layout: section
+
+# Bacteriophage
+
+=== layout: two-panels
+
+# *Viruses*
+
+@left
+
+- Some viruses, called [*bacteriophages*]{underline=true}, attack bacteria cells
+- Viruses are cellular parasites
+  - when they contact their preferred host cell, they inject their nucleic acid into the host and take over its functioning
+  - the host cell becomes a [*viral factory*]{underline=true}
+    - producing new viruses at an alarming rate
+
+@right
+
+![Slide image 33](assets/lect26b-virus_1-mini/image_033.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 19.1
+
+@body
+
+![Slide image 34](assets/lect26b-virus_1-mini/image_034.jpg)
+
+- *0.5 mm*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 35](assets/lect26b-virus_1-mini/image_035.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect26b-virus_1-mini/image_036.png)
+
+- *Head*
+
+- *DNA*
+
+- *Tail*
+- *sheath*
+
+- *Tail*
+- *fiber*
+
+- *80&#8211;225 nm*
+
+- *50 nm*
+
+- *(d) Bacteriophage T4*
+
+![Slide image 37](assets/lect26b-virus_1-mini/image_037.png)
+
+![Slide image 38](assets/lect26b-virus_1-mini/image_038.jpg)
+
+- Fig. 19-3d
+
+=== layout: one-panel
+@replaceme
+
+# *Bacteriophage*
+
+@body
+
+- Most abundant biological entity on the face of the planet
+  - Suggested as the major driving force in the evolution of higher organisms
+  - Played a critical role in the development of molecular biology (Hershey & Chase, etc.)
+- Full display of biological properties, simple set of gene products
+
+![Slide image 39](assets/lect26b-virus_1-mini/image_039.jpg)
+
+![Slide image 40](assets/lect26b-virus_1-mini/image_040.jpg)
+
+=== layout: section
+
+# Injection Machinery
+
+=== layout: two-panels
+
+# *DNA Injection*
+
+@left
+
+![Slide image 41](assets/lect26b-virus_1-mini/image_041.png)
+
+@right
+
+![Slide image 42](assets/lect26b-virus_1-mini/image_042.png)
+
+=== layout: one-panel
+
+# *Bacteriophage p22*
+
+@body
+
+![Slide image 43](assets/lect26b-virus_1-mini/image_043.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 44](assets/lect26b-virus_1-mini/image_044.jpg)
+
+- [415&#197;]{color=#FFF959}
+
+- \~350,000 particles
+- resolution \~ 9 &#197;
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect26b-virus_1-mini/image_045.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# A polysaccharide or protein layer called a *capsule* covers many prokaryotes
+
+@body
+
+![Slide image 46](assets/lect26b-virus_1-mini/image_046.jpg)
+
+- *Capsule*
+
+- *200 nm*
+
+- Fig. 27-4
+
+=== layout: one-panel
+@replaceme
+
+# *Bacteriophage are design to eat through external sugar layer*
+
+@body
+
+![Slide image 47](assets/lect26b-virus_1-mini/image_047.png)
+
+![Slide image 47](assets/lect26b-virus_1-mini/image_037.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Hijack Cells to Make Virus*
+
+@body
+
+![Slide image 47](assets/lect26b-virus_1-mini/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Three Families of Bacteriophage*
+
+@body
+
+![Slide image 48](assets/lect26b-virus_1-mini/image_048.png)
+
+![Slide image 49](assets/lect26b-virus_1-mini/image_049.png)
+
+![Slide image 50](assets/lect26b-virus_1-mini/image_050.png)
+
+- Podoviridae
+- _short non-contractile tail_
+
+- Siphoviridae
+- _long non-contractile tail_
+
+- Myoviridae
+- _long contractile tail_
+
+![Slide image 51](assets/lect26b-virus_1-mini/image_051.png)
+
+![Slide image 52](assets/lect26b-virus_1-mini/image_052.png)
+
+![Slide image 53](assets/lect26b-virus_1-mini/image_053.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Pictures of Phage*
+
+@body
+
+![Slide image 54](assets/lect26b-virus_1-mini/image_054.png)
+
+![Slide image 55](assets/lect26b-virus_1-mini/image_055.png)
+
+![Slide image 56](assets/lect26b-virus_1-mini/image_056.png)
+
+![Slide image 57](assets/lect26b-virus_1-mini/image_057.png)
+
+![Slide image 58](assets/lect26b-virus_1-mini/image_058.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 59](assets/lect26b-virus_1-mini/image_059.png)
+
+- *Cluster O Phages*
+
+![Slide image 60](assets/lect26b-virus_1-mini/image_060.png)
+
+- [https\://phagesdb.org/](https://phagesdb.org/)
+
+=== layout: section
+
+# Phage Reproductive Cycles
+
+=== layout: one-panel
+
+# *Phage Reproductive Cycles*
+
+@body
+
+- Phages are the best understood of all viruses
+- Phages have two reproductive mechanisms\:
+  - the [*lytic*]{underline=true} cycle
+  - the [*lysogenic*]{underline=true} cycle
+
+=== layout: one-panel
+
+# *_The Lytic Cycle_*
+
+@body
+
+- The *lytic cycle* is a phage reproductive cycle that culminates in the [death of the host cell]{underline=true}
+- The lytic cycle produces new phages and digests the host&#8217;s cell wall, releasing the progeny viruses
+- A phage that reproduces only by the lytic cycle is called a *virulent phage*
+- Bacteria have defenses against phages, including *restriction enzymes* that recognize and cut up certain phage DNA
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 61](assets/lect26b-virus_1-mini/image_061.jpg)
+
+- Fig. 19-5-1
+
+- *Attachment*
+
+- *1*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 62](assets/lect26b-virus_1-mini/image_062.jpg)
+
+- Fig. 19-5-2
+
+- *Entry of phage*
+- *DNA and*
+- *degradation of*
+- *host DNA*
+
+- *Attachment*
+
+- *1*
+
+- *2*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 63](assets/lect26b-virus_1-mini/image_063.jpg)
+
+- Fig. 19-5-3
+
+- *Synthesis of viral*
+- *genomes and*
+- *proteins*
+
+- *Entry of phage*
+- *DNA and*
+- *degradation of*
+- *host DNA*
+
+- *Attachment*
+
+- *1*
+
+- *2*
+
+- *3*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 64](assets/lect26b-virus_1-mini/image_064.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 65](assets/lect26b-virus_1-mini/image_065.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+# *_The Lysogenic Cycle_*
+
+@body
+
+- The *lysogenic cycle* replicates the phage genome [without destroying the host]{underline=true}
+- The viral DNA molecule is incorporated into the host cell&#8217;s chromosome
+- This integrated viral DNA is known as a *prophage*
+- Every time the host divides, it copies the phage DNA and passes the copies to daughter cells
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 66](assets/lect26b-virus_1-mini/image_066.jpg)
+
+- Fig. 19-UN1
+
+- *Phage*
+- *DNA*
+
+- *Bacterial*
+- *chromosome*
+
+- *The phage attaches to a*
+- *host cell and injects its DNA*
+
+- *Prophage*
+
+- *Lysogenic cycle*
+
+- *Temperate phage only*
+- *Genome integrates into bacterial*
+-  *chromosome as prophage, which*
+-  *(1) is replicated and passed on to*
+-  *daughter cells and*
+-  *(2) can be induced to leave the*
+-  *chromosome and initiate a lytic cycle*
+
+- *Lytic cycle*
+
+- *Virulent or temperate phage*
+- *Destruction of host DNA*
+- *Production of new phages*
+- *Lysis of host cell causes release*
+-  *of progeny phages*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 67](assets/lect26b-virus_1-mini/image_067.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 68](assets/lect26b-virus_1-mini/image_068.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+- Fig. 19-6
+
+=== layout: one-panel
+
+# *Lytic Activation*
+
+@body
+
+- An environmental signal can trigger the virus genome to exit the bacterial chromosome and switch to the lytic mode
+- Phages that use both the lytic and lysogenic cycles are called *temperate phages*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 69](assets/lect26b-virus_1-mini/image_069.jpg)
+
+- Phage DNA hangs around
+- Until it is time to take
+- over the host
+
+=== layout: two-panels
+
+# *Latent Animal Viruses*
+
+@left
+
+- Thus latency can be seen as an evolutionary strategy to remain in a host for a long period of time.
+  - Latent infections with herpesviruses last for a lifetime, interspersed with periodic infections
+- Bacteriophage latency is fundamentally different from animal viruses
+  - Phage is maintained primarily by virally encoded repressors of lytic replication
+  - Animals viruses are controlled by host factors which are necessary for the expression of early virus gene products
+
+@right
+
+![Slide image 70](assets/lect26b-virus_1-mini/image_070.png)
+
+=== layout: section
+@replaceme
+
+# THE END

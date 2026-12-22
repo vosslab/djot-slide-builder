@@ -1,0 +1,552 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 6B*
+
+@body
+
+- Implications of
+- Michaelis-Menten Kinetics
+- Chapters 7
+- Dr. Neil Voss
+- March 12, 2026
+
+=== layout: one-panel
+hidden: true
+
+# *2021 Neil Notes*
+
+@body
+
+- [Some slides are out of place]{color=red}
+- [some slides are just extra and can be removed]{color=red}
+
+=== layout: section
+
+# Implications of the M-M Equation
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *1. EP complex is short lived and does not affect reaction rate*
+- *2. k**~-2~* *insignificant*
+- [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
+- *3. V**~0~* *= k**~2~* *\[ES\]; k**~2~* *\[E\]**~total~* *= V**~max~*
+  - [Hard to measure k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C} [or \[ES\]]{color=#4C4C4C}
+- *4. Steady state assumption*
+  - [\[ES\] is does not change\:]{color=#4C4C4C}
+    - [rate of formation of ES = rate of breakdown to E+P or E+S]{color=#4C4C4C}
+    - [&#120491;\[ES\]/&#120491;t &#8776; 0]{color=#4C4C4C}
+- [Key terms\:]{color=red} \[S\], V*~max~*, K*~M~*, k*~cat~*
+
+- *Summary Assumptions in Enzyme Kinetics*
+
+![Slide image 1](assets/lect06b-mm_kinetics/image_001.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect06b-mm_kinetics/image_002.png)
+
+- [A generic graph of the Michaelis-Menten rate equation tells us how initial reaction velocity depends on substrate concentration.]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+# *Simplification by Limiting Rates*
+
+@body
+
+- _What happens when \[S\] is_ [*_small_*]{underline=true} _compared to the K__~M~__?_
+
+=== layout: two-panels
+@replaceme
+
+# *Simplification by Limiting Rates*
+
+@left
+
+![Slide image 3](assets/lect06b-mm_kinetics/image_003.jpg)
+
+@right
+
+- _It becomes a linear function with slope V__~max~__/K__~M~_
+
+=== layout: one-panel
+@replaceme
+
+# *Simplification by Limiting Rates*
+
+@body
+
+- _What happens when \[S\] is_ [*_large_*]{underline=true} _compared to the K__~M~__?_
+
+=== layout: two-panels
+@replaceme
+
+# *Simplification by Limiting Rates*
+
+@left
+
+![Slide image 3](assets/lect06b-mm_kinetics/image_003.jpg)
+
+@right
+
+- _It becomes a constant, i.e., does not change_
+
+=== layout: section
+
+# Key Constants of Enzymes
+
+=== layout: one-panel
+
+# *Key Constants of Enzymes*
+
+@body
+
+- Michaelis-Menten Constant, K~M~
+- Maximum Velocity, V~max~
+- Turnover Rate
+- Specificity Constant
+
+=== layout: section
+
+# Michaelis-Menten Constant, K~M~
+
+=== layout: section
+
+# What is K~M~? And what does it mean?
+
+=== layout: one-panel
+@replaceme
+
+# *The K**~M~*
+
+@body
+
+- [*Remember its definition, but it's not really helpful*]{color=red}
+
+![Slide image 3](assets/lect06b-mm_kinetics/image_001.png)
+
+![Slide image 4](assets/lect06b-mm_kinetics/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect06b-mm_kinetics/image_005.jpg)
+
+- [K]{color=#333399}[~M~]{color=#333399} [is the point where V]{color=#333399}[~0~]{color=#333399} [= V]{color=#333399}[~max~]{color=#333399}[/2]{color=#333399}
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- For an [*efficiently*]{color=#BF0041} fast enzyme is it better to have\:
+  - A. Larger K~M~
+  - B. Smaller K~M~
+  - C. Who cares
+  - D. &#129322;
+
+@right
+
+![Slide image 5](assets/lect06b-mm_kinetics/image_005.jpg)
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- For an efficiently fast enzyme is it better to have\:
+  - A. Larger K~M~
+  - [B. Smaller K]{color=red}[~M~]{color=red}
+
+@right
+
+![Slide image 5](assets/lect06b-mm_kinetics/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# [*Meaning of K*]{color=#333399}[*~M~*]{color=#333399} [*and V*]{color=#333399}[*~max~*]{color=#333399} [*varies*]{color=#333399}
+
+@body
+
+- Michaelis-Menten kinetics does not necessarily mean that a 2-step mechanism is used
+- For mechanisms other than Michaelis-Menten, the K*~m~* becomes very complex
+- But it&#8217;s always true for M-M enzymes that\:
+
+![Slide image 5](assets/lect06b-mm_kinetics/image_004.png)
+
+![Slide image 6](assets/lect06b-mm_kinetics/image_006.png)
+
+=== layout: one-panel
+
+# Smaller K~M~ means takes less substrate to achieve &#189; max speed
+
+@body
+
+![Slide image 7](assets/lect06b-mm_kinetics/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *acetaldehyde dehydrogenase*
+
+@body
+
+- Two enzymes play a key role in the metabolism of alcohol.
+
+![Slide image 9](assets/lect06b-mm_kinetics/image_009.png)
+
+![Slide image 10](assets/lect06b-mm_kinetics/image_010.png)
+
+![Slide image 8](assets/lect06b-mm_kinetics/image_008.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Acetaldehyde Dehydrogenase*
+
+@body
+
+![Slide image 10](assets/lect06b-mm_kinetics/image_008.png)
+
+![Slide image 11](assets/lect06b-mm_kinetics/image_011.jpg)
+
+- Some people respond to alcohol consumption with [facial flushing and rapid heart beat]{color=#B47804}
+  - caused by acetaldehyde in the blood.
+- two different acetaldehyde dehydrogenase enzymes found in humans, one with a [low K]{color=#B47804}[~M~]{color=#B47804} and one with a [high K]{color=blue}[~M~]{color=blue}.
+  - The low K~M~ enzyme is inactivated in susceptible individuals.
+  - The enzyme with the high K~M~ cannot process all of the acetaldehyde, and so some acetaldehyde appears in the blood.
+
+=== layout: section
+
+# Maximum Velocity V~max~
+
+=== layout: section
+
+# What is V~max~? And what does it mean?
+
+=== layout: one-panel
+@replaceme
+
+# *Maximum Velocity (V**~max~**)*
+
+@body
+
+- Reflects the rate-limiting step at enzyme saturation
+- For M-M mechanism\:
+  - [V]{color=#4C4C4C}[*~max~*]{color=#4C4C4C} [= k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C} [\[E]{color=#4C4C4C}[*~t~*]{color=#4C4C4C}[\]]{color=#4C4C4C}
+- [k]{color=#333399}[*~cat~*]{color=#333399} = Rate constant for rate-limiting step
+  - [In this case,]{color=#4C4C4C} [k]{color=#333399}[*~cat~*]{color=#333399} [is the same as k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C}
+
+![Slide image 11](assets/lect06b-mm_kinetics/image_001.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect06b-mm_kinetics/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect06b-mm_kinetics/image_013.png)
+
+=== layout: section
+
+# *Turnover Number*
+
+=== layout: one-panel
+@replaceme
+
+# *Turnover Number*
+
+@body
+
+- [V]{color=#333399}[*~max~*]{color=#333399} = k*~cat~* \[E*~t~*\]
+- [For any M-M enzyme]{color=#4C4C4C}
+- [V]{color=#333399}[*~o~*]{color=#333399} =
+- [k]{color=#333399}[*~cat~*]{color=#333399} = k~2~ = V~max~/\[E~T~\]
+  - [*Turnover number*]{color=#4C4C4C underline=true} [(# of catalyzed reactions per minute)]{color=#4C4C4C}
+  - [Units of min]{color=#4C4C4C}[^-1^]{color=#4C4C4C}
+  - [Bigger number means more reactions]{color=#4C4C4C}
+
+![Slide image 14](assets/lect06b-mm_kinetics/image_014.png)
+
+=== layout: one-panel
+
+# *Larger turnover means faster enzyme*
+
+@body
+
+![Slide image 15](assets/lect06b-mm_kinetics/image_015.jpg)
+
+=== layout: section
+
+# Specificity Constant
+
+=== layout: one-panel
+@replaceme
+
+# *Specificity Constant*
+
+@body
+
+- [k]{color=#333399}[*~cat~*]{color=#333399} = k~2~ = V~max~/\[E~T~\]
+  - [Turnover number (# of catalyzed reactions per minute)]{color=#4C4C4C}
+  - [Units of min]{color=#4C4C4C}[^-1^]{color=#4C4C4C}
+- [k]{color=#333399}[*~cat~*]{color=#333399}[*/*]{color=#333399}[K]{color=#333399}[~M~]{color=#333399} = [*Specificity constant*]{underline=true} for an enzyme
+  - [Rate constant for conversion of E+S to E+P]{color=#4C4C4C}
+  - [accounts for both\:]{color=#4C4C4C}
+    - [substrate specificity]{color=#4C4C4C}
+    - [strength of enzyme-substrate interaction]{color=#4C4C4C}
+  - [Bigger number means more reactions per mol substrate per second]{color=#4C4C4C}
+
+=== layout: one-panel
+@replaceme
+
+# *Large k**~cat~**/K**~M~* *&#8212; goes fast with little substrate*
+
+@body
+
+![Slide image 16](assets/lect06b-mm_kinetics/image_016.png)
+
+=== layout: one-panel
+
+# *Enzymes*
+
+@body
+
+- Enzymes catalyze reactions by lowering activation barrier by stabilizing the transition state
+  - Enzymes speed up reactions
+  - Enzymes bind substrate in the active site by the induced fit model
+- [*Enzymes only react to specific substrates and detect stereochemistry*]{underline=true}
+  - Enzymes may involve ligands, which may include cofactors (minerals) or coenzymes (vitamins)
+
+=== layout: one-panel
+
+# *Largest k**~cat~**/K**~M~* *is the preferred substrate for the enzyme*
+
+@body
+
+![Slide image 17](assets/lect06b-mm_kinetics/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Car analogy*
+
+@body
+
+![Slide image 18](assets/lect06b-mm_kinetics/image_018.png)
+
+![Slide image 19](assets/lect06b-mm_kinetics/image_019.png)
+
+![Slide image 20](assets/lect06b-mm_kinetics/image_020.png)
+
+![Slide image 21](assets/lect06b-mm_kinetics/image_021.png)
+
+- low K~M~ and high k~cat~
+
+- high K~M~ and high k~cat~
+
+- low K~M~ and low k~cat~
+
+- high K~M~ and low k~cat~
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect06b-mm_kinetics/image_005.jpg)
+
+- [*Too Curvy*]{color=#DC2300}
+
+=== layout: section
+
+# The Lineweaver-Burk Plot
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Manipulate the function to something normal*
+
+![Slide image 22](assets/lect06b-mm_kinetics/image_022.png)
+
+- Take the reciprocal of the whole thing
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Manipulate the function to something normal*
+
+- Take the reciprocal of the whole thing
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Manipulate the function to something normal*
+
+- Take the reciprocal of the whole thing
+
+=== layout: one-panel
+@replaceme
+
+# *Why is this a better function?*
+
+@body
+
+- y = mx + b
+
+=== layout: two-panels
+@replaceme
+
+# *Lineweaver-Burk plot*
+
+@left
+
+![Slide image 23](assets/lect06b-mm_kinetics/image_023.jpg)
+
+@right
+
+- Most of the time, you just plot V~0~ as a function of \[S\] for multiple values of \[S\] and fit a curve to the points
+- Double-reciprocal plot
+  - (Lineweaver-Burk plot)
+  - Simplifies algebraic determination of V~max~ and K~M~
+
+=== layout: two-panels
+
+# *Lineweaver-Burk plot*
+
+@left
+
+![Slide image 23](assets/lect06b-mm_kinetics/image_005.jpg)
+
+@right
+
+![Slide image 24](assets/lect06b-mm_kinetics/image_024.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect06b-mm_kinetics/image_024.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect06b-mm_kinetics/image_025.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect06b-mm_kinetics/image_026.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect06b-mm_kinetics/image_024.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Which figure below corresponds to the kinetics for three different enzyme concentrations?*
+
+@body
+
+- *A*
+
+- *B*
+
+- *C*
+
+- Answer\: B
+- K~M~ stays the same, V~max~ = k~2~\[E\]~T~
+
+=== layout: section
+
+# Lineweaver-Burk Analysis
+
+=== layout: title-only
+@replaceme
+
+# *Lineweaver-Burk Analysis*
+
+=== layout: one-panel
+@replaceme
+
+# *Lineweaver-Burk Analysis*
+
+@body
+
+- Get values from line regression\:
+  - SLOPE = 0.0150
+  - y-INTERCEPT = 0.0100
+- Convert to M-M constants\:
+  - V~max~ = 1/y-INTERCEPT = 1/0.01 = [100]{color=red} M/mL/min
+  - K~M~ = V~max~ &#215; SLOPE = 100 &#215; 0.015 = [1.5 M]{color=red}
+
+=== layout: two-over-one-panels
+
+# *Your Turn*
+
+@top-left
+
+![Slide image 27](assets/lect06b-mm_kinetics/image_027.png)
+
+@top-right
+
+![Slide image 28](assets/lect06b-mm_kinetics/image_028.png)
+
+@bottom
+
+- Google Spreadsheet with Graph
+- [https\://docs.google.com/spreadsheets/d/1P0VeaAADDoLtD4EndMUu5mQMl9CBhNHTXDMpHMSE5CQ/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1P0VeaAADDoLtD4EndMUu5mQMl9CBhNHTXDMpHMSE5CQ/edit?usp=sharing)
+- Open it up
+- Make a copy
+- Then play with the numbers
+
+=== layout: section
+
+# Summary
+
+=== layout: section
+@replaceme
+
+# THE END

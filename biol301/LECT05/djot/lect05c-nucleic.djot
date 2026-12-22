@@ -1,0 +1,388 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 5C*
+
+@body
+
+- Nucleic Acids
+- Chapter 5
+- Dr. Neil Voss
+- Jan 30, 2024
+
+=== layout: one-panel
+
+# *The Roles of Nucleic Acids*
+
+@body
+
+- There are two types of nucleic acids
+  - *Deoxyribonucleic acid (DNA)*
+  - *Ribonucleic acid (RNA)*
+- DNA provides directions for its own replication
+- DNA directs synthesis of messenger RNA (mRNA) and, through mRNA, controls protein synthesis
+- This process is called *gene expression*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect05c-nucleic/image_001.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.23-1
+
+@body
+
+![Slide image 2](assets/lect05c-nucleic/image_002.jpg)
+
+- *DNA*
+
+- *1*
+
+- *mRNA*
+
+- *Synthesis of*
+- *mRNA*
+
+- *NUCLEUS*
+
+- *CYTOPLASM*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.23-2
+
+@body
+
+![Slide image 3](assets/lect05c-nucleic/image_003.jpg)
+
+- *DNA*
+
+- *1*
+
+- *mRNA*
+
+- *Synthesis of*
+- *mRNA*
+
+- *2*
+
+- *Movement of*
+- *mRNA into*
+- *cytoplasm*
+
+- *NUCLEUS*
+
+- *CYTOPLASM*
+
+- *mRNA*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.23-3
+
+@body
+
+![Slide image 4](assets/lect05c-nucleic/image_004.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Each gene along a DNA molecule directs synthesis of a messenger RNA (mRNA)
+- The mRNA molecule interacts with the cell&#8217;s protein-synthesizing machinery to direct production of a polypeptide
+- The flow of genetic information can be summarized as DNA &#8594; RNA &#8594; protein
+
+=== layout: one-panel
+
+# *The Components of Nucleic Acids*
+
+@body
+
+- Nucleic acids are polymers called *polynucleotides*
+- Each polynucleotide is made of monomers called *nucleotides*
+- Each nucleotide consists of a nitrogenous base, a pentose sugar, and one or more phosphate groups
+- The portion of a nucleotide without the phosphate group is called a nucleoside
+
+=== layout: one-panel
+
+# *Nucleic Terminology*
+
+@body
+
+- Nucleobase (Nitrogenous bases)
+- Nucleoside
+- Nucleotide
+- Nucleic acids
+- Polynucleotide
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleotide Monomers*
+
+@body
+
+- Nucleoside = nitrogenous base + sugar
+- There are two families of nitrogenous bases
+  - *Pyrimidines* (cytosine, thymine, and uracil) have a single six-membered ring
+  - *Purines* (adenine and guanine) have a six-membered ring fused to a five-membered ring
+- In DNA, the sugar is *deoxyribose*; in RNA, the sugar is *ribose*
+- Nucleotide = nucleoside + phosphate group
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleotides*
+
+@body
+
+![Slide image 5](assets/lect05c-nucleic/image_005.jpg)
+
+- (D-ribose in &#946;-furanose form)
+
+=== layout: multiple-choice
+
+@question
+
+How does RNA differ from DNA?
+
+- DNA encodes hereditary information; RNA does not.
+- DNA forms duplexes; RNA cannot.
+- DNA contains thymine; RNA contains uracil.
+- DNA has an extra -OH group on its sugar
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.24b
+
+@body
+
+![Slide image 6](assets/lect05c-nucleic/image_006.jpg)
+
+- *(c) Nucleoside components*
+
+- *Adenine (A)*
+
+- *Guanine (G)*
+
+- *Purines*
+
+- *Thymine*
+- [*(T, in DNA)*]{color=#0093C5}
+
+- *Uracil*
+- [*(U, in RNA)*]{color=#E71924}
+
+- *Cytosine*
+- *(C)*
+
+- *NITROGENOUS BASES*
+
+- *Pyrimidines*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect05c-nucleic/image_007.jpg)
+
+- [&#8220;Purines \: 2 rings&#8221; (try saying it with a funny accent)]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect05c-nucleic/image_008.jpg)
+
+- [pYrimidines \: cYtosine, thYmine, uracYl (!)]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.24c
+
+@body
+
+![Slide image 9](assets/lect05c-nucleic/image_009.jpg)
+
+- *(c) Nucleoside components*
+
+- [*Deoxyribose*]{color=#0093C5}
+- [*(in DNA)*]{color=#0093C5}
+
+- [*Ribose (in RNA)*]{color=#E71924}
+
+- *SUGARS*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect05c-nucleic/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *It's confusing sometimes...*
+
+@body
+
+![Slide image 11](assets/lect05c-nucleic/image_011.jpg)
+
+=== layout: one-plus-two-panels
+@replaceme
+
+# *Other Uses for Nucleotides*
+
+@left
+
+- Modified bases\: unique to some phyla (vertebrates, bacteria, plants, etc) or
+- Used to alter chemical reactivity of nucleic acids
+- Energy transfer molecules\: ATP, GTP
+- Enzyme cofactors\: biotin, FAD, NAD
+- Secondary messengers, in cell signaling\: cAMP
+
+@top-right
+
+![Slide image 12](assets/lect05c-nucleic/image_012.jpg)
+
+@bottom-right
+
+![Slide image 13](assets/lect05c-nucleic/image_013.jpg)
+
+=== layout: section
+
+# *Polymer Structure*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 5.24a
+
+@body
+
+![Slide image 14](assets/lect05c-nucleic/image_014.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Nucleotide Polymers*
+
+@body
+
+- Nucleotides are linked together to build a polynucleotide
+- Adjacent nucleotides are joined by a phosphodiester linkage, which consists of a phosphate group that links the sugars of two nucleotides
+- These links create a backbone of sugar-phosphate units with nitrogenous bases as appendages
+- The sequence of bases along a DNA or mRNA polymer is unique for each gene
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect05c-nucleic/image_015.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect05c-nucleic/image_016.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect05c-nucleic/image_017.jpg)
+
+=== layout: one-panel
+
+# *The Structures of DNA and RNA Molecules*
+
+@body
+
+- DNA molecules have two polynucleotides spiraling around an imaginary axis, forming a *double helix*
+- The backbones run in opposite 5&#61602; &#8594; 3&#61602; directions from each other, an arrangement referred to as *antiparallel*
+- One DNA molecule includes many genes
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect05c-nucleic/image_017.jpg)
+
+- Anti-parallel
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- RNA, in contrast to DNA, is single stranded
+- Complementary pairing can also occur between two RNA molecules or between parts of the same molecule
+- In RNA, thymine is replaced by uracil (U) so A and U pair
+- While DNA always exists as a double helix, RNA molecules are more variable in form
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect05c-nucleic/image_018.jpg)
+
+- *5&prime;*
+
+- *3&prime;*
+
+- *3&prime;*
+
+- *5&prime;*
+
+- *(a) DNA*
+
+- *Base pair joined*
+- *by hydrogen bonding*
+
+- *(b) Transfer RNA*
+
+- *Sugar-phosphate*
+- *backbones*
+
+- *Hydrogen bonds*
+
+- *Base pair joined*
+- *by hydrogen*
+- *bonding*
+
+=== layout: section
+@replaceme
+
+# THE END

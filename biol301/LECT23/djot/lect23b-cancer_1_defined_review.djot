@@ -1,0 +1,283 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 23B*
+
+@body
+
+- Cancer Part 1\:
+- [Cancer Defined Review]{color=red}
+- Chapter 18
+- Dr. Neil Voss
+- April 16, 2024
+
+=== layout: one-panel
+
+# *Cancer Outline*
+
+@body
+
+- What is cancer?
+- How does cancer develop?
+- How does cancer spread and kill?
+- What types of cancer are there?
+- What causes cancer?
+- How do you treat cancer?
+
+=== layout: one-panel
+
+# *Cancer*
+
+@body
+
+- Cancer is the 2^nd^ leading cause of death in the United States
+    - nearly one-third of us will develop cancer in our lifetimes
+- Cancer is not a single disease
+    - more than 100 specific diseases are lumped together under the term cancer
+- Cancer is a class of diseases in which a group of cells display [uncontrolled]{underline=true} (and often rapid) growth
+    - Our bodies produce cancer-like cells [each day]{underline=true}, but most are killed by our immune system
+
+=== layout: one-panel
+@replaceme
+
+# *Several Factors Required for Cancer*
+
+@body
+
+![Slide image 1](assets/lect23b-cancer_1_defined_review/image_001.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Self-sufficiency in growth signals]{color=blue}
+  - Normal cells require growth signals to proliferate, but cancer cells escape this requirement
+- [Insensitivity to antigrowth signals]{color=#00A933}
+  - Normal tissues are protected from over-proliferation by a variety of inhibitory signals, but cancer cells are insensitive to these signals
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Avoid apoptosis]{color=purple}
+  - Apoptosis is used by normal cells to prevent damaged or defective cells from continuing to divide; apoptosis is inhibited or disrupted in cancer cells
+- [Limitless replicative potential]{color=#FF4000}
+  - Normal cells have limited replicative potential due to telomere loss; cancer cells contain active telomerase (or other mechanisms) to maintain telomeres
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Sustained angiogenesis]{color=#800080}
+  - Tumor cells cannot grow beyond a few mm without a blood supply; cancer cells trigger angiogenesis by activating genes
+- [Tissue invasion and metastasis]{color=#B47804}
+  - Cancer cells lose adhesiveness with neighbors, invade nearby tissues, and eventually metastasize around the body via the circulatory system
+
+=== layout: one-panel
+@replaceme
+
+# *Cancer cells lack differentiation*
+
+@body
+
+![Slide image 2](assets/lect23b-cancer_1_defined_review/image_002.png)
+
+- they have no specified function and therefore can make no contribution to the overall functioning of a particular body part
+- they have no homeostatic function in the body
+- they have abnormal nuclei and chromosomes
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect23b-cancer_1_defined_review/image_003.jpg)
+
+=== layout: one-panel
+
+# *Two Mechanisms of Cancer*
+
+@body
+
+- Cancer can be caused by mutations to genes that regulate cell growth and division
+- Tumor viruses can cause cancer in animals including humans
+- Two Mechanisms to Develop Cancer
+  - [*Proto-oncogenes*]{color=red underline=true}
+  - [*Tumor-suppressor genes*]{color=blue underline=true}
+- When [both]{underline=true} the tumor suppressor genes and proto-oncogenes in the same cell are altered, the result could be cancer
+
+=== layout: one-panel
+
+# [*Oncogene Activation*]{color=red}
+
+@body
+
+- [*Proto-oncogenes*]{color=red} can be converted to *oncogenes* by
+  - Movement of DNA within the genome\: if it ends up near an active promoter, transcription may increase
+  - Amplification of a proto-oncogene\: increases the number of copies of the gene
+  - Point mutations in the proto-oncogene or its control elements\: causes an increase in gene expression
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect23b-cancer_1_defined_review/image_004.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+- Fig. 18-20
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect23b-cancer_1_defined_review/image_005.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+
+# [*Tumor-Suppressor Genes*]{color=blue}
+
+@body
+
+- [*Tumor-suppressor genes*]{color=blue} help prevent uncontrolled cell growth
+- Mutations that [destroy]{underline=true} tumor-suppressor genes may contribute to cancer onset
+    - such mutations are referred to as &#8220;loss-of function&#8221; mutations
+- Tumor-suppressor proteins
+  - Repair damaged DNA
+  - Control cell adhesion
+  - Inhibit the cell cycle in the cell-signaling pathway
+
+=== layout: one-panel
+@replaceme
+
+# *Mechanism of p53*
+
+@body
+
+![Slide image 6](assets/lect23b-cancer_1_defined_review/image_006.jpg)
+
+- *MUTATION*
+
+- *Protein kinases*
+
+- *DNA*
+
+- *DNA damage*
+- *in genome*
+
+- *Defective or*
+- *missing*
+- *transcription*
+- *factor, such*
+- *as p53, cannot*
+- *activate*
+- *transcription*
+
+- *Protein that*
+- *inhibits*
+- *the cell cycle*
+
+- *Active*
+- *form*
+- *of p53*
+
+- *UV*
+- *light*
+
+- *(b) Cell cycle&#8211;inhibiting pathway*
+
+- *2*
+
+- *3*
+
+- *1*
+
+=== layout: one-panel
+
+# *Two Types of Tumor Suppressors*
+
+@body
+
+- [P53 Tumor suppressor]{color=blue} genes are called [*gatekeepers*]{color=purple underline=true}
+    - their loss directly opens the gates to excessive proliferation and formation of tumors
+- Genes involved in DNA repair and chromosome sorting are called [*caretakers*]{color=green underline=true}
+    - because they maintain genetic stability but are not directly involved in controlling proliferation
+
+=== layout: stacked-panels
+@replaceme
+
+# *Hallmarks of Cancer*
+
+@top
+
+![Slide image 7](assets/lect23b-cancer_1_defined_review/image_007.jpg)
+
+- *(c) Effects of mutations*
+
+- *EFFECTS OF MUTATIONS*
+
+- *Cell division not*
+- *inhibited*
+
+- *Protein absent*
+
+- *Increased cell*
+- *division*
+
+- *Protein*
+- *overexpressed*
+
+- *Cell division*
+- *overstimulated*
+
+- *Tumor Suppressor*
+- *Genes*
+
+- *Proto-Oncogenes*
+
+@bottom
+
+- _but what about the telomeres..._
+
+=== layout: one-plus-two-panels
+
+# *Telomeres*
+
+@left
+
+- [Telomeres]{underline=true} are tiny pieces of DNA located at the tips of chromosomes
+  - each time a cell replicates, a little bit of the telomere is snipped off
+  - a typical cell replicates 50 or 60 times before the entire telomere is gone
+  - at that point the cell stops replicating, and dies
+- If the [telomerase]{underline=true} repairs the telomeres, the cell can continue to divide indefinitely
+  - a cell with telomerase in its cytoplasm becomes &#8220;immortal&#8221; and is on its way to being a cancerous cell
+
+@top-right
+
+![Slide image 8](assets/lect23b-cancer_1_defined_review/image_008.png)
+
+@bottom-right
+
+![Slide image 9](assets/lect23b-cancer_1_defined_review/image_009.png)
+
+=== layout: section
+@replaceme
+
+# THE END

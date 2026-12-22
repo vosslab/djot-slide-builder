@@ -1,0 +1,833 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 26C*
+
+@body
+
+- Viruses
+- Part 2
+- Chapter 19
+- Dr. Neil Voss
+- April 25, 2024
+
+=== layout: two-panels
+@replaceme
+
+# *Outline*
+
+@left
+
+- What is a virus?
+  - Human Viruses
+  - Virus and Cancer
+  - Discovery of Viruses
+  - Definition of a Virus
+  - Origin of Viruses
+- Properties of Virus
+  - Pathway to reproduction
+- Classification of Viruses
+  - Baltimore
+  - Disease, Host, Morphology, NA, Taxonomy
+
+@right
+
+- Structure of Viruses
+  - Bacteriophage
+    - Life Cycle of Viruses
+  - Helical
+  - Icosahedral
+    - T-numbers
+  - Enveloped
+    - infection
+    - influenza
+    - retroviruses
+    - HIV
+    - plant virus
+
+=== layout: section
+
+# *Icosahedral Viruses*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect26c-virus_2-mini/image_001.jpg)
+
+- *DNA*
+
+- *Capsomere*
+
+- *Glycoprotein*
+
+- *70&#8211;90 nm (diameter)*
+
+- *50 nm*
+
+- *(b) Adenoviruses*
+
+- Fig. 19-3b
+
+=== layout: one-panel
+@replaceme
+
+# *Icosahedron*
+
+@body
+
+![Slide image 2](assets/lect26c-virus_2-mini/image_002.png)
+
+![Slide image 3](assets/lect26c-virus_2-mini/image_003.gif)
+
+- 30 edges, 12 corners
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect26c-virus_2-mini/image_004.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect26c-virus_2-mini/image_005.jpg)
+
+- 31,488 particles
+- 5-7&#197; res
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Virus Structure
+
+![Slide image 6](assets/lect26c-virus_2-mini/image_006.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect26c-virus_2-mini/image_007.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect26c-virus_2-mini/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Icosahedron*
+
+@body
+
+![Slide image 8](assets/lect26c-virus_2-mini/image_002.png)
+
+- 30 edges, 12 corners
+
+=== layout: one-panel
+@replaceme
+
+# *Virus Capsids*
+
+@body
+
+![Slide image 9](assets/lect26c-virus_2-mini/image_009.png)
+
+- T=1, icosahedron
+
+- T=3, truncated icosahedron
+
+![Slide image 10](assets/lect26c-virus_2-mini/image_010.png)
+
+- 90 edges, 60 corners
+
+=== layout: one-panel
+@replaceme
+
+# *Virus Capsids*
+
+@body
+
+![Slide image 10](assets/lect26c-virus_2-mini/image_009.png)
+
+![Slide image 11](assets/lect26c-virus_2-mini/image_011.png)
+
+- T=1, icosahedron
+
+- T=3, truncated icosahedron
+
+- 90 edges, 60 corners
+
+=== layout: one-panel
+@replaceme
+
+# *T=4*
+
+@body
+
+![Slide image 12](assets/lect26c-virus_2-mini/image_012.png)
+
+- T=3
+- truncated icosahedron
+
+![Slide image 13](assets/lect26c-virus_2-mini/image_013.png)
+
+- T=1
+- icosahedron
+
+![Slide image 14](assets/lect26c-virus_2-mini/image_014.jpg)
+
+- T=4
+- truncated rhombic triacontahedron
+
+=== layout: one-panel
+
+# *Longer Capsids*
+
+@body
+
+![Slide image 15](assets/lect26c-virus_2-mini/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Now Your Turn!!!*
+
+@body
+
+![Slide image 15](assets/lect26c-virus_2-mini/image_002.png)
+
+- 30 edges, 12 corners
+
+=== layout: section
+
+# Assembly of Icosahedral Viruses
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect26c-virus_2-mini/image_016.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: section
+
+# Types of Icosahedral Viruses
+
+=== layout: two-panels
+
+# *Polio*
+
+@left
+
+![Slide image 17](assets/lect26c-virus_2-mini/image_017.png)
+
+@right
+
+- Poliomyelitis (polio) attacks the nervous system
+  - it was a serious threat to infant health just a few short decades ago
+  - see FDR and HeLa cells
+- The virus enters through the mouth, reaches the intestine, and multiplies attacking the nervous system.
+  - 1 in 100 infected individuals will develop permanent paralysis
+  - person to person contact also causes the virus to spread, especially in areas where hygienic conditions are poor
+
+=== layout: one-plus-two-panels
+
+# *West Nile*
+
+@left
+
+- West Nile virus is an avian virus, transmitted to mosquitoes when they feed on infected birds
+  - if the mosquito then feeds on a human, it transmits the virus to that person
+- Symptoms of the disease are identical to those of the flu, with body aches, stiff neck, and sore muscles
+  - in some cases the symptoms disappear after 2 to 10 days, while in others neurological damage may be permanent
+
+@top-right
+
+![Slide image 18](assets/lect26c-virus_2-mini/image_018.png)
+
+@bottom-right
+
+![Slide image 19](assets/lect26c-virus_2-mini/image_019.png)
+
+=== layout: section
+
+# Enveloped Viruses
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect26c-virus_2-mini/image_020.jpg)
+
+- *Membranous*
+- *envelope*
+
+- *RNA*
+
+- *Capsid*
+
+- *Glycoproteins*
+
+- *80&#8211;200 nm (diameter)*
+
+- *50 nm*
+
+- *(c) Influenza viruses*
+
+- Fig. 19-3c
+
+=== layout: two-panels
+
+# *Measles*
+
+@left
+
+- Despite the development of a successful vaccine in 1963, measles remains a serious threat to young children worldwide
+- Measles is an incredibly contagious disease
+- Symptoms of measles begin 10 to 12 days after infection
+  - white spots show up, the typical measles skin rash develops\: small red bumps
+- Children often succumb to complications of the virus
+  - Pneumonia is the leading cause of death in measles cases
+
+@right
+
+![Slide image 21](assets/lect26c-virus_2-mini/image_021.png)
+
+=== layout: two-panels
+
+# *Hantavirus*
+
+@left
+
+![Slide image 22](assets/lect26c-virus_2-mini/image_022.png)
+
+@right
+
+- Hantavirus poses a threat to humans residing in the middle of the United States, in the &#8220;Four Corners&#8221; area
+  - Arizona, New Mexico, Colorado, Utah
+- This virus is carried by mice and is spread to humans through inhalation of dust filled with their dried and aerated urine and feces
+  - Initially, the symptoms of hantavirus are flu-like
+  - within a few days the patient feels better, and it returns with associated respiratory difficulties
+- as the virus progresses, the lungs fill with fluid, leading to rapid respiratory failure and possibly death
+
+=== layout: section
+
+# The Flu
+
+=== layout: two-panels
+
+# *Influenza*
+
+@left
+
+![Slide image 23](assets/lect26c-virus_2-mini/image_023.png)
+
+@right
+
+- The most devastating epidemic to the human population
+  - in 1918, the Spanish flu killed more than 40 million people
+    - since then, two different strains of the flu, the Asian flu in 1957 and the Hong Kong flu in 1968, both caused significant numbers of deaths worldwide
+- Influenza causes respiratory distress, muscle aches, fever, chills, general lethargy, and severe headaches
+
+=== layout: two-panels
+
+# *Influenza*
+
+@left
+
+- The circulating flu viruses found throughout the world are divided into two subtypes
+  - Influenza A and influenza B
+- Influenza B is the common flu
+- Influenza A is more virulent than influenza B, and is the one responsible for the pandemics of the past century
+    - &#8220;avian flu&#8221; or &#8220;bird flu&#8221; is a type A influenza that currently resides in the domestic chicken populations in Asia
+    - this strain has infected humans, causing severe symptoms
+    - usual transmission routes require direct contact with infected foul
+
+@right
+
+![Slide image 24](assets/lect26c-virus_2-mini/image_024.png)
+
+=== layout: section
+
+# For the swine flu, what does [H1N1]{underline=true} mean?
+
+=== layout: two-panels
+
+# *H1N1 what?*
+
+@left
+
+- Influenza type A viruses are divided into subtypes and named on the basis of two proteins on the surface of the virus\:
+  - H = Hemagglutinin, a substance that causes red blood cells to agglutinate.
+  - N = Neuraminidase, a enzyme that cleaves the glycosidic linkages of the monosaccharide, neuraminic acid
+- For example, an &#8220;H5N1 virus&#8221; designates an influenza A subtype that has an H 5 protein and an N 1 protein.
+- There are 16 known types of H and 9 known types of N
+  - 144 different combinations of these proteins are possible
+
+@right
+
+![Slide image 25](assets/lect26c-virus_2-mini/image_025.png)
+
+=== layout: two-panels
+
+# *Host Range*
+
+@left
+
+- Viruses can reproduce only within a *host cell*
+- Each virus has a *host range*, a limited number of host cells that it can infect
+
+@right
+
+![Slide image 26](assets/lect26c-virus_2-mini/image_026.png)
+
+=== layout: two-panels
+
+# *Antigenic Drift*
+
+@left
+
+- [*Antigenic drift*]{underline=true} causes epidemics of influenza in humans.
+  - *epidemic* is the rapid spread of infectious disease to a large population, such as SARS
+- Gradual change the influenza surface glycoproteins
+- Wild birds of the sea and shore form the natural reservoir.
+  - Known routes of transmission are indicated by continuous arrows and probable routes of transmission by broken arrows.
+
+@right
+
+![Slide image 27](assets/lect26c-virus_2-mini/image_027.png)
+
+=== layout: two-panels
+
+# *Antigenic Shift*
+
+@left
+
+![Slide image 28](assets/lect26c-virus_2-mini/image_028.png)
+
+@right
+
+- [*Antigenic shift*]{underline=true} causes influenza pandemics in human.
+  - *pandemic* is a global disease outbreak, such as HIV
+- Shift results from an influenza virus acquiring a new surface glycoproteins
+- Genetic reassortment of an existing human virus with a bird virus
+  - May arise by a bird virus adapting/evolving to grow in man
+  - May involve intermediary mammalian hosts.
+- Once formed, a shift virus causes a sudden pandemic.
+  - A new shift virus starts drifting immediately.
+
+=== layout: section
+
+# Mega-Viruses
+
+=== layout: one-panel
+@replaceme
+
+# *Mimivirus*
+
+@body
+
+![Slide image 29](assets/lect26c-virus_2-mini/image_029.png)
+
+![Slide image 30](assets/lect26c-virus_2-mini/image_030.jpg)
+
+- _E. coli_
+
+- Large virus
+  - 400nm diameter
+    - E. coli is 1&#956;m x 3&#956;m
+  - T-number between 972 and 1200
+    - h,k = 19 &#177; 1
+
+=== layout: two-panels
+
+# *Mamavirus*
+
+@left
+
+![Slide image 31](assets/lect26c-virus_2-mini/image_031.png)
+
+@right
+
+- another amoeba virus
+- mamavirus was so named because it is similar to but larger than mimivirus
+- looking at mamavirus under the electron microscope
+  - Raoult discovered a second, small virus closely associated with mamavirus
+    - named the Sputnik virophage, a satellite virus
+    - the first virophage
+
+=== layout: two-panels
+
+# *Pandoravirus*
+
+@left
+
+![Slide image 32](assets/lect26c-virus_2-mini/image_032.png)
+
+@right
+
+- twice as large as the previous record-holder Megavirus chilensis
+- found in a sediment sample collected off the coast of central Chile
+- about 1 &#956;m in length and 0.5 &#956;m in diameter
+
+=== layout: section
+
+# Enveloped Viral Life Cycle
+
+=== layout: one-panel
+
+# *General Viral Life Cycle*
+
+@body
+
+- Once a viral genome has entered a cell, the cell begins to manufacture viral proteins
+- The virus makes use of host enzymes, ribosomes, tRNAs, amino acids, ATP, and other molecules
+- Viral nucleic acid molecules and capsomeres spontaneously self-assemble into new viruses
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 32](assets/lect26c-virus_2-mini/image_016.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: section
+
+# Retroviruses
+
+=== layout: one-panel
+
+# *Retroviruses*
+
+@body
+
+![Slide image 33](assets/lect26c-virus_2-mini/image_033.jpg)
+
+=== layout: one-panel
+
+# *RNA as Viral Genetic Material*
+
+@body
+
+- The broadest variety of RNA genomes is found in viruses that infect animals
+- *Retroviruses* use *reverse transcriptase* to copy their RNA genome into DNA
+  - *HIV (human immunodeficiency virus)* is a retrovirus
+
+=== layout: one-panel
+
+# *The Central Dogma*
+
+@body
+
+![Slide image 34](assets/lect26c-virus_2-mini/image_034.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 35](assets/lect26c-virus_2-mini/image_035.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: section
+
+# Human immuno-deficiency virus (HIV)
+
+=== layout: one-panel
+
+# *HIV and AIDS*
+
+@body
+
+- *AIDS* (Acquired Immune Deficiency Syndrome) is named for a series of diverse symptoms associated with long-term infection by the Human Immunodeficiency Virus (HIV)
+  - Symptoms include extreme loss of weight, cancerous blotches on the skin, opportunistic infection, persistent fevers with accompanying night sweats, chronically swollen lymph nodes, and extreme fatigue not associated with exercise or drug use
+
+=== layout: one-panel
+
+# *Discovery of HIV*
+
+@body
+
+- HIV is thought to have originated in non-human primates in Africa
+  - It was transferred to humans late in the 19th or early in the 20th century (a process known as zoonosis)
+    - earliest well documented case of HIV in a human dates back to 1959
+    - vast majority of infections occurring outside Africa can be traced to an unknown individual who got infected with HIV in Haiti and then brought it to the USA some time around 1969.
+  - Simian immunodeficiency virus (SIV)
+  - HIV-1 is thought to have jumped the species barrier on at least three separate occasions
+
+=== layout: one-panel
+
+# *HIV and AIDS*
+
+@body
+
+- Most HIV transmission occurs through body fluids
+  - live viruses can exist in semen, blood, vaginal secretions, saliva, and tears
+  - HIV has been documented only through blood, semen, and vaginal secretions
+  - HIV requires an open wound or other tear in the epithelial lining, which gives the viral particles access to the bloodstream
+  - the virus can pass across the placenta and through breast milk
+
+=== layout: one-panel
+
+# *HIV &#8594; AIDS*
+
+@body
+
+![Slide image 36](assets/lect26c-virus_2-mini/image_036.png)
+
+=== layout: one-panel
+
+# *HIV and AIDS*
+
+@body
+
+- HIV targets the helper T cell, also called the CD4 T cell, eventually turning it into a virus factory
+- HIV is a lysogenic virus, years can pass between infection and the onset of symptoms
+- HIV uses RNA to encode its genetic instructions, so it is classified as a retrovirus
+- It can take anywhere from 1 to 15 years for HIV infections to develop into AIDS
+  - Magic Johnson, AIDS free since 1991 (30 years and counting)
+  - Magic takes daily combination of drugs &#8211; AIDS drug cocktails
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 37](assets/lect26c-virus_2-mini/image_037.png)
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: section
+
+# HIV Viral Life Cycle
+
+=== layout: title-only
+@replaceme
+
+# *HIV Particle*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Fig. 19-8a
+
+- *Glycoprotein*
+
+- *Reverse*
+- *transcriptase*
+
+- *HIV*
+
+- *Capsid*
+
+- *RNA (two*
+- *identical*
+- *strands)*
+
+- *Viral envelope*
+
+- *HOST CELL*
+
+- *Reverse*
+- *transcriptase*
+
+- *Viral RNA*
+
+- *RNA-DNA*
+- *hybrid*
+
+- *RNA genome*
+- *for the*
+- *next viral*
+- *generation*
+
+- *DNA*
+
+- *NUCLEUS*
+
+- *Provirus*
+
+- *Chromosomal*
+- *DNA*
+
+- *mRNA*
+
+- *New virus*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *HIV Life Cycle*
+
+=== layout: title-only
+@replaceme
+
+# *HIV Virus*
+
+=== layout: one-panel
+@replaceme
+
+# *HIV surface glycoprotein*
+
+@body
+
+- Liu, Nature, 2008
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Formation of cone is required for
+- infection
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- pentamer (5)
+
+@right
+
+- hexamer (6)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+# *Stereo image*
+
+@body
+
+- Pornillos, Nature, 2011
+
+=== layout: section
+
+# Plant Viruses
+
+=== layout: one-panel
+
+# *Viral Diseases in Plants*
+
+@body
+
+- More than 2,000 types of viral diseases of plants are known and cause spots on leaves and fruits, stunted growth, and damaged flowers or roots
+- Most plant viruses have an RNA genome
+- Often only cause a loss of yield, and it is not economically viable to try to control them.
+- Plant viruses are often spread from plant to plant by organisms, known as *vectors.*
+  - These include insects, fungi, and worms
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Fig. 19-10
+
+=== layout: section
+
+# Summary
+
+=== layout: two-panels
+@replaceme
+
+# *Outline*
+
+@left
+
+- What is a virus?
+  - Human Viruses
+  - Virus and Cancer
+  - Discovery of Viruses
+  - Definition of a Virus
+  - Origin of Viruses
+- Properties of Virus
+  - Pathway to reproduction
+- Classification of Viruses
+  - Baltimore
+  - Disease, Host, Morphology, NA, Taxonomy
+
+@right
+
+- Structure of Viruses
+  - Bacteriophage
+    - Life Cycle of Viruses
+  - Helical
+  - Icosahedral
+    - T-numbers
+  - Enveloped
+    - infection
+    - influenza
+    - retroviruses
+    - HIV
+    - plant virus
+
+=== layout: one-panel
+
+# *Be able to\:*
+
+@body
+
+- Explain how capsids and envelopes are formed
+- Differentiate between viral genome types
+- Distinguish between the lytic and lysogenic reproductive cycles
+- Explain why viruses are not alive
+- Describe the reproductive cycle of an HIV retrovirus
+- Describe prions
+
+=== layout: one-panel
+
+# *Khan Academy*
+
+@body
+
+- [https\://www.khanacademy.org/v/viruses](https://www.khanacademy.org/v/viruses)
+
+=== layout: section
+@replaceme
+
+# THE END

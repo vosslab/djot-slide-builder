@@ -1,0 +1,608 @@
+color-theme: genetics
+
+=== layout: one-panel
+@replaceme
+
+# *Lecture 20C*
+
+@body
+
+- RNA processing
+- Chapter 17 (part 1)
+- Dr. Neil Voss
+- April 4, 2024
+
+![Slide image 1](assets/lect20c-rna_processing/image_001.png)
+
+=== layout: one-panel
+
+
+@body
+
+- Why go to the effort of making a mRNA?
+- Why not go from DNA to protein directly?
+
+=== layout: one-panel
+
+
+@body
+
+- 1. Amplification
+
+- Copyright &#169; 2002 Pearson Education, Inc., publishing as Benjamin Cummings
+
+=== layout: one-panel
+
+# *1. Amplification*
+
+@body
+
+- A single gene can be transcribed simultaneously by several RNA polymerases at a time.
+  - A growing strand of RNA trails off from each polymerase.
+  - The length of each new strand reflects how far along the template the enzyme has traveled from the start point.
+- Many polymerase molecules simultaneously transcribing a single gene increases the amount of mRNA transcribed from it.
+  - This helps the cell make the encoded protein in large amounts.
+- In prokaryotes, several ribosomes can hop onto each mRNA as it is being produced
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect20c-rna_processing/image_002.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect20c-rna_processing/image_003.jpg)
+
+- gene
+
+- DNA
+
+- RNA
+- molecules
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect20c-rna_processing/image_004.jpg)
+
+=== layout: section
+
+# 2. Regulation
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect20c-rna_processing/image_005.jpg)
+
+=== layout: one-panel
+
+# *Eukaryotes modify their mRNA*
+
+@body
+
+- Enzymes in the eukaryotic nucleus modify pre-mRNA before the genetic messages are dispatched to the cytoplasm
+  - During RNA processing, [*both ends*]{underline=true} of the primary transcript are usually altered
+  - Also, usually some [*interior parts*]{underline=true} of the molecule are cut out, and the other parts spliced together
+
+=== layout: section
+
+# RNA Processing in Eukaryotes
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 6](assets/lect20c-rna_processing/image_006.png)
+
+@right
+
+- Almost all RNA molecules are processed in some way.
+  - The major exception is bacterial mRNA, although even in this case a few of these mRNA molecules are processed.
+- Not surprisingly, RNA processing is more complicated in eukaryotic cells, where it mostly occurs inside the nucleus before the RNA molecule is released into the cytoplasm.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect20c-rna_processing/image_007.jpg)
+
+- *Pre-mRNA*
+
+- *Cap*
+
+- *mRNA*
+
+- *Poly-A tail*
+
+- Fig. 17-UN2
+
+=== layout: one-panel
+@replaceme
+
+# *Alteration of mRNA Ends*
+
+@body
+
+- Each part of a pre-mRNA molecule is modified in a particular way\:
+  - Start\: The 5&prime; end receives a  [*5&prime; cap*]{underline=true}
+  - Middle\: Introns are removed leaving [*exons*]{underline=true}
+  - End\: The 3&prime; end gets a [*poly-A tail*]{underline=true}
+
+- These modifications share several functions\:
+  - They seem to facilitate the export of mRNA
+  - They protect mRNA from hydrolytic enzymes
+  - They help ribosomes attach to the 5&prime; end
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect20c-rna_processing/image_008.jpg)
+
+Native reconstruction needed: 25 positioned diagram labels.
+
+- Fig. 17-10
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect20c-rna_processing/image_009.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect20c-rna_processing/image_010.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: section
+
+# 1. Capping Is the First Step in Maturation of Eukaryotic mRNA
+
+=== layout: one-panel
+
+# *5&prime; mRNA Cap*
+
+@body
+
+![Slide image 11](assets/lect20c-rna_processing/image_011.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Before leaving the nucleus, RNA molecules destined to become mRNA have a cap added to their 5&prime; ends and a tail added to their 3&prime; ends.
+  - This occurs inside the nucleus and before splicing.
+- Shortly after transcription starts, the 5&prime; end of the growing RNA molecule is capped by the addition of a guanosine triphosphate (GTP) residue.
+  - This is added in a backward orientation relative to the rest of the nucleotides in the RNA.
+- After addition of the GTP, the guanine base has a methyl group attached at the 7 position. This structure is known as a &#8220;cap0&#8221; structure.
+  - Lower eukaryotes and plants only proceed this far.
+
+=== layout: two-panels
+
+# *Capping of Eukaryotic mRNA*
+
+@left
+
+- A capping enzyme is responsible for adding a guanosine triphosphate to the 5&prime; end of mRNA.
+- The guanine of the cap is methylated at the seven position.
+- Possible additions of other methyl groups to the ribose of nucleotides #1 and #2 are indicated.
+
+@right
+
+![Slide image 12](assets/lect20c-rna_processing/image_012.png)
+
+=== layout: section
+
+# 2. A Poly(A) Tail Is Added to Eukaryotic mRNA
+
+=== layout: one-panel
+
+# *Termination Sequence*
+
+@body
+
+- After being capped, the growing RNA has a poly(A) tail added.
+- Transcripts destined to become mRNA have a tail recognition sequence&#8212; [*`AAUAAA`*]{color=red}&#8212;close to the 3&prime; end.
+  - The RNA polymerase just continues on past this point.
+- A specific endonuclease recognizes this sequence and cuts the RNA 10&#8211;&#1113088;30 bases after a 5&prime;-CA-3&prime; di-nucleotide.
+  - Beyond the cutting site is a GU-rich tract that is lost after cutting.
+- The tail consists of 100&#1113088;&#8211;200 adenine residues.
+
+=== layout: one-panel
+
+# *Poly-A Tail*
+
+@body
+
+![Slide image 13](assets/lect20c-rna_processing/image_013.jpg)
+
+=== layout: two-panels
+
+# *Binding of Poly(A) Tail Allows Isolation of Eukaryotic mRNA*
+
+@left
+
+![Slide image 14](assets/lect20c-rna_processing/image_014.png)
+
+@right
+
+- Oligo (dT) attached to a resin binds the mRNA molecules by base pairing with their poly(A) tails.
+  - RT-PCR takes advantage of this as well
+- Ribosomal RNA and transfer RNA molecules are not bound and exit the column.
+- The mRNA is then eluted in purified form.
+
+=== layout: section
+
+# 3. Introns Are Removed From RNA by Splicing
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect20c-rna_processing/image_015.jpg)
+
+=== layout: one-panel
+
+# *Split Genes and RNA Splicing*
+
+@body
+
+- Most eukaryotic genes and their RNA transcripts have long noncoding stretches of nucleotides that lie between coding regions
+- These noncoding regions are called intervening sequences, or [*introns*]{underline=true}
+- The other regions are called [*exons*]{underline=true} because they are eventually expressed, usually translated into amino acid sequences
+- *RNA splicing* removes introns and joins exons, creating an mRNA molecule with a continuous coding sequence
+
+=== layout: one-panel
+
+# *Classes of Introns*
+
+@body
+
+![Slide image 16](assets/lect20c-rna_processing/image_016.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect20c-rna_processing/image_017.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect20c-rna_processing/image_018.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Self-splicing introns*
+
+@body
+
+![Slide image 19](assets/lect20c-rna_processing/image_019.jpg)
+
+![Slide image 20](assets/lect20c-rna_processing/image_020.jpg)
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+- In some cases, RNA splicing is carried out by spliceosomes
+- *Spliceosomes* consist of a variety of proteins and several small nuclear ribonucleoproteins (snRNPs) that recognize the splice sites
+
+@bottom
+
+- Copyright &#169; 2008 Pearson Education Inc., publishing as Pearson Benjamin Cummings
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect20c-rna_processing/image_021.jpg)
+
+- Fig. 17-11-1
+
+- *RNA transcript (pre-mRNA)*
+
+- *Exon 1*
+
+- *Exon 2*
+
+- *Intron*
+
+- *Protein*
+
+- *snRNA*
+
+- *snRNPs*
+
+- *Other*
+- *proteins*
+
+- *5&prime;*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect20c-rna_processing/image_022.jpg)
+
+- Fig. 17-11-2
+
+- *RNA transcript (pre-mRNA)*
+
+- *Exon 1*
+
+- *Exon 2*
+
+- *Intron*
+
+- *Protein*
+
+- *snRNA*
+
+- *snRNPs*
+
+- *Other*
+- *proteins*
+
+- *5&prime;*
+
+- *5&prime;*
+
+- *Spliceosome*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect20c-rna_processing/image_023.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Crazy Complicated*
+
+@body
+
+![Slide image 24](assets/lect20c-rna_processing/image_024.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect20c-rna_processing/image_025.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect20c-rna_processing/image_026.jpg)
+
+=== layout: section
+
+# Why do we have introns?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect20c-rna_processing/image_027.png)
+
+=== layout: section
+
+# Alternative Splicing Produces Multiple mRNAs from a single pre-mRNA
+
+=== layout: two-panels
+
+# *Alternative Splicing*
+
+@left
+
+- Typically, different cell types within the same animal use alternative splicing.
+  - Although any particular splice junction must be made with total precision, eukaryotic cells can sometimes choose to use different splice sites within the same gene.
+- This allows a single original DNA sequence to be used to make several different proteins that have distinct but overlapping functions.
+
+@right
+
+![Slide image 28](assets/lect20c-rna_processing/image_028.png)
+
+=== layout: one-panel
+
+# *Which Alternative Splice Site?*
+
+@body
+
+- At first glance it might seem that alternative splicing provides, at least in theory, a way for each gene to encode multiple proteins, hence increasing the total number of different proteins available to an organism.
+- However, selection of which alternative splice site to use in a particular cell or tissue must itself be controlled, and this often requires several additional proteins.
+
+![Slide image 29](assets/lect20c-rna_processing/image_029.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Importance of Introns*
+
+@body
+
+- Some genes can encode more than one kind of polypeptide, depending on which segments are treated as exons during RNA splicing
+- Such variations are called *alternative RNA splicing*
+- Because of alternative splicing, the number of different proteins an organism can produce is much greater than its number of genes
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 30](assets/lect20c-rna_processing/image_030.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Proteins often have a modular architecture consisting of discrete regions called *domains*
+- In many cases, different exons code for the different domains in a protein
+- Exon shuffling may result in the evolution of new proteins
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 31](assets/lect20c-rna_processing/image_031.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- You have a gene with two exons
+  - How many different proteins can you make?
+
+- [Answer\:]{color=red}
+- [1, 2, 12 (21 not allowed)]{color=red}
+- [total of 3 proteins]{color=red}
+
+- 1
+
+- 2
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- You have a gene with three exons
+  - How many different proteins can you make?
+
+- [Answer\:]{color=red}
+- [1, 2, 3, 12, 13, 23, 123]{color=red}
+- [total of 7 proteins]{color=red}
+
+- 1
+
+- 2
+
+- 3
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- You have a gene with four exons
+  - How many different proteins can you make?
+
+- [Answer\:]{color=red}
+- [1, 2, 3, 4, 12, 13, 14, 23, 24, 34, 123, 124, 134, 234, 1234]{color=red}
+- [total of 15 proteins]{color=red}
+
+- 1
+
+- 2
+
+- 3
+
+- 4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- You have a gene with N exons
+  - How many different proteins can you make?
+
+- [Answer\:]{color=red}
+- [total of 2]{color=red}[^N^]{color=red} [&#8211; 1 proteins]{color=red}
+
+- 1
+
+- 2
+
+- 3
+
+- 4
+
+- N
+
+- 5
+
+- 6
+
+- ...
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect20c-rna_processing/image_032.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect20c-rna_processing/image_033.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 34](assets/lect20c-rna_processing/image_034.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

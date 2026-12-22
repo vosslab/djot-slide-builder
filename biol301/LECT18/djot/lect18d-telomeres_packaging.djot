@@ -1,0 +1,564 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 18D*
+
+@body
+
+- Telomeres and
+- DNA Packaging
+- Chapter 16
+- Dr. Neil Voss
+- March 28, 2024
+
+=== layout: section
+
+# The Ends of Linear DNA Molecules
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect18d-telomeres_packaging/image_001.png)
+
+=== layout: one-panel
+
+# *Ends of DNA Molecules*
+
+@body
+
+- Prokaryotic chromosomes are circular.
+- Eukaryotic chromosomes are linear and have ends.
+  - DNA polymerase faces challenges with the ends of linear chromosomes during replication.
+- Replication cannot fully complete the 5&prime; ends,
+  - Resulting in uneven DNA molecules that get shorter over time.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.20a
+
+@body
+
+![Slide image 2](assets/lect18d-telomeres_packaging/image_002.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 16.20b
+
+@body
+
+![Slide image 3](assets/lect18d-telomeres_packaging/image_003.jpg)
+
+- *5&prime;*
+
+- *Second round of replication*
+
+- *Further rounds of replication*
+
+- *New lagging strand*
+
+- *New leading strand*
+
+- *Shorter and shorter daughter molecules*
+
+- *5&prime;*
+
+- *3&prime;*
+
+- *3&prime;*
+
+- *5&prime;*
+
+- *3&prime;*
+
+=== layout: two-panels
+
+# *Telomeres*
+
+@left
+
+- Eukaryotic chromosome ends have specialized nucleotide sequences called telomeres
+- Telomeres protect genes from erosion near the ends
+- DNA shortening still occurs, but only telomeres are removed, not genes
+- Shortening of telomeres is linked to aging
+
+@right
+
+![Slide image 4](assets/lect18d-telomeres_packaging/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect18d-telomeres_packaging/image_005.jpg)
+
+- 1 &#61549;m
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect18d-telomeres_packaging/image_006.png)
+
+=== layout: two-panels
+
+# *Shortening leads to disaster*
+
+@left
+
+![Slide image 7](assets/lect18d-telomeres_packaging/image_007.jpg)
+
+@right
+
+- Shortening of telomeres can lead to gene damage or loss
+- This can cause chromosomal abnormalities and cell death
+
+=== layout: two-panels
+
+# *Telomerase*
+
+@left
+
+- Shortening of telomeres in germ cells could result in missing essential genes in produced gametes
+- [*Telomerase*]{underline=true} is an enzyme that catalyzes the lengthening of telomeres
+
+@right
+
+![Slide image 8](assets/lect18d-telomeres_packaging/image_008.png)
+
+=== layout: two-panels
+
+# *Reproductive cells and Telomerase*
+
+@left
+
+- Reproductive cells have high levels of telomerase activity
+- Telomerase extends telomeres in reproductive cells during early development
+- This ensures adequate telomere length to prevent gene loss in future generations
+
+@right
+
+![Slide image 9](assets/lect18d-telomeres_packaging/image_009.png)
+
+=== layout: two-panels
+
+# *Telomeres and Cancer*
+
+@left
+
+- Shortened telomeres may help limit the number of cell divisions, protecting cells from cancerous growth
+- Telomerase activity has been observed in cancer cells, potentially allowing them to persist
+
+@right
+
+![Slide image 10](assets/lect18d-telomeres_packaging/image_010.png)
+
+=== layout: section
+
+# Packaging of DNA
+
+=== layout: two-panels
+
+# *Chromosome are DNA packed with proteins*
+
+@left
+
+- Chromosomes are composed of DNA and associated proteins
+- Bacterial chromosomes are circular, supercoiled DNA with a small amount of protein
+- Eukaryotic chromosomes are linear DNA with a large amount of protein
+
+@right
+
+![Slide image 11](assets/lect18d-telomeres_packaging/image_011.png)
+
+=== layout: two-panels
+
+# *Chromatin and DNA Packaging*
+
+@left
+
+- [*Chromatin*]{color=red} is a complex of DNA and protein, found in the nucleus of eukaryotic cells
+- [*Histones*]{color=red} are proteins responsible for the first level of DNA packing in chromatin
+- [*Nucleosomes*]{color=red} are formed when DNA winds around histones, organizing chromatin into fibers
+  - Interactions between nucleosomes cause the fiber to coil or fold into a thicker fiber
+
+@right
+
+![Slide image 12](assets/lect18d-telomeres_packaging/image_012.png)
+
+=== layout: two-panels
+
+# *Chromatin Organization and Function*
+
+@left
+
+- The thicker fiber forms [*looped domains*]{color=red} that attach to proteins
+- Most chromatin is loosely packed in the nucleus during interphase and condenses prior to mitosis
+- Dense packing of [*heterochromatin*]{color=red} makes it difficult for the cell to express genetic information coded in these regions
+- Chromosomes occupy [*distinct*]{color=red} [*territories*]{color=red} in the nucleus
+
+@right
+
+![Slide image 13](assets/lect18d-telomeres_packaging/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect18d-telomeres_packaging/image_014.jpg)
+
+- *DNA                       double helix                             (2 nm in diameter)*
+
+- *Nucleosome*
+- *(10 nm in diameter)*
+
+- *Histones*
+
+- *Histone tail*
+
+- *H1*
+
+- *DNA, the double helix*
+
+- *Histones*
+
+- *Nucleosomes, or &#8220;beads on a string&#8221; (10-nm fiber)*
+
+- Fig. 16-21a
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect18d-telomeres_packaging/image_015.jpg)
+
+- Fig. 16-21b
+
+- *30-nm fiber*
+
+- *Chromatid*
+- *(700 nm)*
+
+- *Loops*
+
+- *Scaffold*
+
+- *300-nm fiber*
+
+- *Replicated chromosome (1,400 nm)*
+
+- *30-nm fiber*
+
+- *Looped domains (300-nm fiber)*
+
+- *Metaphase chromosome*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect18d-telomeres_packaging/image_016.png)
+
+- *DNA packaging*
+
+- Levels of packaging
+  - Double helix
+  - Nucleosome
+  - Chromatin
+  - Chromatin fibers
+  - Chromatid
+  - Chromosome
+
+=== layout: two-panels
+@replaceme
+
+# *DNA packaging*
+
+@left
+
+- DNA must be efficiently packed into the nucleus
+- Only 1.5% of the human genome encodes protein
+- Mechanisms exist to control which parts of the genome are used
+
+@right
+
+![Slide image 17](assets/lect18d-telomeres_packaging/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect18d-telomeres_packaging/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Mitotic chromosomes are highly packed structures that ensure specific genes are located in the same places during cell division
+- Proper organization of mitotic chromosomes is essential for genome stability and proper cell division
+
+![Slide image 19](assets/lect18d-telomeres_packaging/image_019.png)
+
+- *Fig. 19.1*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
+
+![Slide image 20](assets/lect18d-telomeres_packaging/image_020.jpg)
+
+- chromatin
+
+- chromosome
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect18d-telomeres_packaging/image_021.png)
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+
+![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+
+- 1. Where do we add next nucleotide?
+- A. new strand 5&prime; end
+- B. new strand 3&prime; end
+- C. template strand 5&prime; end
+- D. template strand 3&prime; end
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+
+![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+
+- 2. What nucleotide do we add
+- to the 3&prime; end on the new strand?
+- A. Adenine (A)
+- B. Cytosine (C)
+- C. Guanine (G)
+- D. Thymine (T)
+- E. Uracil (U)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+
+![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+
+- 2. What nucleotide do we add
+- to the 3&prime; end on the new strand?
+- A. Thymine nucleobase
+- B. Thymine nucleoside, thymidine
+- C. Thymine nucleotide, TMP
+- D. deoxy-Thymine  triphosphate (dTTP)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+
+![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+
+- 3. What is the name of the enzyme
+- that would add the dTTP nucleotide?
+- A. Primase
+- B. DNA Polymerase I
+- C. DNA Polymerase III
+- D. DNA Ligase
+- E. Helicase
+
+=== layout: multiple-choice
+
+@question
+
+How do the leading and the lagging strands differ?
+
+- A) Lagging strands are synthesized opposite direction as the fork, leading strands are in the same direction.
+- B) Lagging strands are synthesized at double the rate of leading strands.
+- C) Lagging strands are synthesized continuously, leading strands are in short fragments stitched together.
+- D) Lagging and leading strands are synthesized in the same way, there is no difference.
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+Who conducted the X-ray diffraction studies that were key to the discovery of the structure of DNA?
+
+- a) Griffith
+- b) Franklin
+- c) Meselson and Stahl
+- d) Chargaff
+- e) McClintock
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+In what order do the following enzymes and polypeptides function during replication?
+
+- A) single-strand binding proteins
+- B) DNA polymerase III
+- C) helicase
+- D) RNA primase
+- E) topoisomerase
+- F) DNA ligase
+- G) DNA polymerase I
+
+@answer
+
+[Answer\: E, C, A, D, B, G, F]{color=red}
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+- Arrange the following in order of size, from smallest to largest.
+  - A) Loop domains\: folded chromatin arranged into regions
+  - B) Metaphase chromosome\: the entire linear DNA molecule
+  - C) Scaffolded domains\: many condensed loops
+  - D) Nucleosome\: DNA wrapped around histone proteins
+  - E) Double helix\: polynucleotides of DNA
+  - F) Chromatin fiber\: stacked and coiled nucleosomes
+
+@bottom
+
+- [Answer\: E,D,F,A,C,B]{color=red}
+
+=== layout: one-panel
+
+# *Chap 16 Summary*
+
+@body
+
+- Describe the discovery of DNA
+- Describe the structure of DNA
+- Describe the process of DNA replication
+  - DNA polymerase
+  - leading and lagging strands
+  - Okazaki fragments
+  - DNA ligase
+  - Primer and primase
+  - Helicase, topoisomerase, single-strand binding proteins
+
+=== layout: one-panel
+
+# *Chap 16 Summary*
+
+@body
+
+- How does genome size compare with complexity
+- Compare a bacterial chromosome and a eukaryotic chromosome
+
+=== layout: one-panel
+
+# *ChatGPT Summary*
+
+@body
+
+- DNA Replication Fundamentals
+  - Semi-conservative replication model
+  - Replication origins in prokaryotes and eukaryotes
+  - Antiparallel structure of DNA strands
+  - Leading and lagging strand synthesis
+  - Role of DNA polymerases
+
+=== layout: one-panel
+
+# *ChatGPT Summary*
+
+@body
+
+- DNA Replication Components
+  - Helicase unwinds the DNA double helix
+  - Single-strand binding proteins stabilize strands
+  - Topoisomerase relieves supercoiling
+  - Primase synthesizes RNA primers
+  - Okazaki fragments and DNA ligase
+
+=== layout: one-panel
+
+# *ChatGPT Summary*
+
+@body
+
+- DNA Packaging & Chromatin
+  - Nucleosomes\: basic units of DNA packaging
+  - Histone proteins form nucleosome core
+  - 30 nm fiber\: coiled nucleosomes
+  - Chromatin\: DNA and histone complex
+  - Heterochromatin vs. euchromatin
+
+=== layout: one-panel
+
+# *ChatGPT Summary*
+
+@body
+
+- Telomeres & Replication Termination
+  - Telomeres\: protective caps on chromosome ends
+  - Addressing end-replication problem
+  - Telomerase\: enzyme extending telomeres
+  - Implications for aging and cancer
+
+=== layout: section
+@replaceme
+
+# THE END

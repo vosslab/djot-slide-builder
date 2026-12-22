@@ -1,0 +1,704 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 24C*
+
+@body
+
+- Prokaryotic Gene Expression
+- Chapter 18
+- Dr. Neil Voss
+- April 18, 2024
+
+=== layout: one-panel
+
+
+@body
+
+- Sea Shanty about Operons
+  - Suno AI\:
+    - [https\://suno.com/song/908a8d84-3865-43a2-9685-9adc0374ed64](https://suno.com/song/908a8d84-3865-43a2-9685-9adc0374ed64)
+  - Udio AI\:
+    - [https\://www.udio.com/songs/b8ziA1CFcueWL1j7SF2Epw](https://www.udio.com/songs/b8ziA1CFcueWL1j7SF2Epw)
+
+=== layout: one-panel
+
+# *Gene Expression*
+
+@body
+
+- *Prokaryotes* and *eukaryotes* alter gene expression in response to their changing environment
+  - Cells need to regulate what proteins are made to adapt to the ever changing environment
+
+=== layout: section
+
+# Part 1\: Prokaryotic gene expression
+
+=== layout: one-panel
+
+# *Regulating transcription*
+
+@body
+
+- Natural selection has favored bacteria that produce only the products needed by that cell
+- A cell can regulate the production of enzymes by *feedback inhibition* or by *gene regulation*
+- Gene expression in bacteria is controlled by the [*operon model*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect24b-prok_gene_expression/image_001.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+- Fig. 8-22
+
+=== layout: section
+
+# Operons
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect24b-prok_gene_expression/image_002.jpg)
+
+- *Operon*
+
+- *Promoter*
+
+- *Operator*
+
+- *Genes*
+
+- *RNA*
+- *polymerase*
+
+- *Polypeptides*
+
+- *A*
+
+- *B*
+
+- *C*
+
+- *_C_*
+
+- *_B_*
+
+- *_A_*
+
+- Fig. 18-UN1
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect24b-prok_gene_expression/image_003.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Operons*
+
+@body
+
+- A cluster of functionally related genes can be under coordinated control by a [single]{underline=true} on-off &#8220;switch&#8221;
+- The regulatory &#8220;switch&#8221; is a segment of DNA called an *operator* usually positioned within the promoter
+- An *operon* is the entire stretch of DNA that includes the operator, the promoter, and the genes that they control
+
+=== layout: section
+
+# Example 1\: the trp operon a repressible operon
+
+=== layout: one-panel
+
+# *_trp_* *Operon*
+
+@body
+
+- For example, _E. coli_ can synthesize the amino acid [*tryptophan*]{underline=true} via the [*_trp_*]{underline=true} [*operon*]{underline=true}
+- By default the [*_trp_*]{underline=true} [*operon is on*]{underline=true} and the genes for tryptophan synthesis are transcribed
+- When tryptophan is present, it binds to the trp repressor protein, which [*turns the operon off*]{underline=true}
+- The repressor is active only in the presence of its [*corepressor tryptophan*]{underline=true}; thus the _trp_ operon is turned off (repressed) if tryptophan levels are high
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect24b-prok_gene_expression/image_004.jpg)
+
+- *Promoter*
+
+- *Genes*
+
+- *Genes not expressed*
+
+- *Inactive repressor\:*
+- *no corepressor present*
+
+- *Corepressor*
+
+- *Active repressor\:*
+- *corepressor bound*
+
+- *Genes expressed*
+
+- *Operator*
+
+- Fig. 18-UN2
+
+=== layout: one-panel
+
+# *Protein Repressors*
+
+@body
+
+- The operon can be switched off by a protein [*repressor*]{underline=true} that prevents gene transcription by binding to the operator and blocking RNA polymerase
+- The repressor is the product of a separate [*regulatory gene*]{underline=true}
+- The repressor can be in an active or inactive form, depending on the presence of other molecules
+- A [*co-repressor*]{underline=true} is a molecule that cooperates with a repressor protein to switch an operon off
+
+=== layout: section
+
+# Active trp operon _corepressor_ _is not present_ repressor is not bound
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect24b-prok_gene_expression/image_005.jpg)
+
+Native reconstruction needed: 29 positioned diagram labels.
+
+- Fig. 18-3a
+
+=== layout: section
+
+# Inactive [_trp_]{underline=true} operon corepressor is present repressor [*is bound*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect24b-prok_gene_expression/image_006.jpg)
+
+- *(b) Tryptophan present, repressor active, operon off*
+
+- *DNA*
+
+- *mRNA*
+
+- *Protein*
+
+- *Tryptophan  (corepressor)*
+
+- *Active repressor*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect24b-prok_gene_expression/image_007.jpg)
+
+- *(b) Tryptophan present, repressor active, operon off*
+
+- *DNA*
+
+- *mRNA*
+
+- *Protein*
+
+- *Tryptophan  (corepressor)*
+
+- *Active repressor*
+
+- *No RNA made*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect24b-prok_gene_expression/image_004.jpg)
+
+- [Answer\: C]{color=red}
+
+- 8) For a repressible operon to be transcribed, which of the following must occur?
+  - A) A corepressor must be present.
+  - B) RNA polymerase and the active repressor must be present.
+  - C) RNA polymerase must bind to the promoter, and the repressor must be inactive.
+  - D) RNA polymerase must not occupy the promoter, and the repressor must be inactive.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect24b-prok_gene_expression/image_004.jpg)
+
+- 2) A lack of which molecule would result in a cell's inability to "turn off" genes?
+  - A) operon
+  - B) promoter
+  - C) repressor
+  - D) corepressor
+
+- [Answer\: C and D]{color=red}
+
+=== layout: one-panel
+
+# *Repressible and Inducible Operons*
+
+@body
+
+- A [repressible operon]{underline=true} is one that is usually on; binding of a repressor to the operator shuts off transcription
+  - The _trp_ operon is a repressible operon
+- An [inducible operon]{underline=true} is one that is usually off; a molecule called an inducer inactivates the repressor and turns on transcription
+
+=== layout: section
+
+# Example 2\: the [_lac_]{underline=true} operon an inducible operon
+
+=== layout: one-panel
+
+# *Lac operon*
+
+@body
+
+- The _lac_ operon is an [inducible operon]{underline=true} and contains genes that code for enzymes used in the hydrolysis and metabolism of [lactose]{color=red}
+- By itself, the _lac_ repressor is active and switches the _lac_ operon off
+- A molecule called an [*inducer*]{underline=true} inactivates the repressor to turn the _lac_ operon on
+
+=== layout: one-panel
+
+# *_lac_* *operon*
+
+@body
+
+- lacZ (&#946;-galactosidase) breaks lactose down into glucose and galactose.
+- lacY (permease), a membrane-bound protein that pumps lactose into the cell.
+- lacA (transacetylase) transfers an acetyl group from acetyl-CoA to &#946;-galactosides.
+
+=== layout: section
+
+# Why do cows have hooves instead of feet?
+
+=== layout: section
+
+# Why do cows have hooves instead of feet? Because they lactose. (lack toes)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect24b-prok_gene_expression/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect24b-prok_gene_expression/image_009.jpg)
+
+- *Promoter*
+
+- *Genes*
+
+- *Genes not expressed*
+
+- *Active repressor\:*
+- *no inducer present*
+
+- *Inactive repressor\:*
+- *inducer bound*
+
+- *Genes expressed*
+
+- *Operator*
+
+- Fig. 18-UN2
+
+- Fig. 18-UN3
+
+=== layout: section
+
+# Inactive [_lac_]{underline=true} operon inducer is [*not*]{underline=true} present repressor binds operon
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect24b-prok_gene_expression/image_010.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect24b-prok_gene_expression/image_011.jpg)
+
+=== layout: section
+
+# Active [_lac_]{underline=true} operon inducer is present repressor [*cannot*]{underline=true} bind operon
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect24b-prok_gene_expression/image_012.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+- Fig. 18-4b
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect24b-prok_gene_expression/image_009.jpg)
+
+- [Answer\: A]{color=red}
+
+- Which of the following, when taken up by a cell, binds to a repressor so that the repressor no longer binds to the operator?
+  - A) inducer
+  - B) promoter
+  - C) repressor
+  - D) corepressor
+  - E) operator
+
+=== layout: multiple-choice
+
+@question
+
+What would occur if the repressor of an inducible operon were mutated so that it could not bind the operator?
+
+- A) irreversible binding of the repressor to the promoter
+- B) reduced transcription of the operon's genes
+- C) continuous transcription of the operon's genes
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# *Why two types?*
+
+@body
+
+- *Inducible enzymes* usually function in [catabolic]{color=red} pathways &#8211; [breaking down]{underline=true} large molecule into energy
+  - their synthesis is induced by a chemical signal
+- *Repressible enzymes* usually function in [anabolic]{color=blue} pathways &#8211; [synthesizing]{underline=true} large molecules
+  - their synthesis is repressed by high levels of the end product
+
+=== layout: one-panel
+
+# *Positive Gene Regulation*
+
+@body
+
+- Some operons are also subject to *positive control* through a stimulatory protein, such as catabolite activator protein (CAP), an *activator* of transcription
+  - When glucose (a preferred food source of _E. coli_) is scarce, CAP is activated by binding with *cyclic AMP*
+- Activated CAP binds the _lac_ operon promoter and increases the affinity of RNA polymerase
+  - When glucose levels increase, CAP detaches from the _lac_ operon, and transcription returns to a normal rate
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.5a
+
+@body
+
+![Slide image 13](assets/lect24b-prok_gene_expression/image_013.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.5b
+
+@body
+
+![Slide image 14](assets/lect24b-prok_gene_expression/image_014.jpg)
+
+- *Promoter*
+
+- *DNA*
+
+- *CAP-binding site*
+
+- *_lacZ_*
+
+- *_lacI_*
+
+- *Operator*
+
+- *RNA polymerase less likely to bind*
+
+- *Inactive* *_lac_* *repressor*
+
+- *Inactive CAP*
+
+- *(b)*
+
+- *Lactose present, glucose present (cAMP level low)\: little* *_lac_* *mRNA synthesized*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect24b-prok_gene_expression/image_012.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+- Fig. 18-4b
+
+=== layout: one-panel
+
+# *Four situations to consider*
+
+@body
+
+- High glucose, low lactose
+- High glucose, high lactose
+- Low glucose, low lactose
+- Low glucose, high lactose
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect24b-prok_gene_expression/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect24b-prok_gene_expression/image_016.jpg)
+
+- [Answer\: C]{color=red}
+
+- The lactose operon is likely to be transcribed when \_\_\_\_\_.
+  - A) there is more glucose in the cell than lactose
+  - B) there is glucose but no lactose in the cell
+  - C) the cyclic AMP and lactose levels are both high within the cell
+  - D) the cAMP level is high and the lactose level is low
+  - E) the cAMP level is low and the lactose level is high
+
+=== layout: section
+
+# Importance of _lac_ operon in molecular biology
+
+=== layout: two-panels
+
+# *X-gal*
+
+@left
+
+![Slide image 17](assets/lect24b-prok_gene_expression/image_017.png)
+
+@right
+
+- X-gal (bromo-chloro-indolyl-galactopyranoside) consists of galactose linked to a substituted indole
+- It is hydrolyzed by the lacZ (&#946;-Galactosidase) enzyme.
+- Used in blue-white screens to confirm the expression of a gene clone.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect24b-prok_gene_expression/image_018.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect24b-prok_gene_expression/image_019.png)
+
+=== layout: multiple-choice
+
+@question
+
+Each of a group of bacterial cells has a mutation in its lac operon.
+
+- Which of these will make it impossible for the cell to metabolize lactose?
+  - A) mutation in lacZ (&#946;-galactosidase gene)
+  - B) mutation in lacI (cannot bind to operator)
+  - C) mutation in operator (cannot bind repressor)
+  - D) mutation in lacI (cannot bind inducer)
+
+@answer
+
+[Answer\: A and D]{color=red}
+
+=== layout: section
+
+# Summary
+
+=== layout: section
+
+# trp repressor operon
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.2
+
+@body
+
+![Slide image 20](assets/lect24b-prok_gene_expression/image_020.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.3a
+
+@body
+
+![Slide image 21](assets/lect24b-prok_gene_expression/image_021.jpg)
+
+Native reconstruction needed: 25 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.3b
+
+@body
+
+![Slide image 22](assets/lect24b-prok_gene_expression/image_022.jpg)
+
+- *DNA*
+
+- *mRNA*
+
+- *Protein*
+
+- *Active repressor*
+
+- *_trpR_*
+
+- *_trpE_*
+
+- *Tryptophan (corepressor)*
+
+- *(b) Tryptophan present, repressor active, operon off*
+
+- *3&prime;*
+
+- *5&prime;*
+
+- *No RNA made*
+
+=== layout: section
+
+# lac inducible operon
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.4a
+
+@body
+
+![Slide image 23](assets/lect24b-prok_gene_expression/image_023.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.4b
+
+@body
+
+![Slide image 24](assets/lect24b-prok_gene_expression/image_024.jpg)
+
+Native reconstruction needed: 21 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.5a
+
+@body
+
+![Slide image 25](assets/lect24b-prok_gene_expression/image_025.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 18.5b
+
+@body
+
+![Slide image 26](assets/lect24b-prok_gene_expression/image_026.jpg)
+
+- *Promoter*
+
+- *DNA*
+
+- *_lacZ_*
+
+- *CAP-binding site*
+
+- *RNA polymerase less likely to bind*
+
+- *Operator*
+
+- *Inactive*
+- *CAP*
+
+- *Inactive* *_lac_* *repressor*
+
+- *(b) Lactose present, glucose present (cAMP level low)\: 	little* *_lac_* *mRNA synthesized*
+
+- *_lac_*
+
+- *_I_*
+
+=== layout: section
+@replaceme
+
+# THE END

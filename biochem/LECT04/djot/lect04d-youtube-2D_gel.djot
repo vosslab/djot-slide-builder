@@ -1,0 +1,803 @@
+color-theme: biochemistry
+
+=== layout: section
+
+# How to solve a two-dimensional gel electrophoresis problem?
+
+=== layout: one-panel
+
+# *Why 2D Gels?*
+
+@body
+
+- Good for large mixtures of proteins
+- With a large mixture a normal PAGE experiment will not completely separate the mixture into single polypeptides
+  - PAGE = poly-acrylamide gel electrophoresis
+- 2D gel combine isoelectric focusing with PAGE.
+
+=== layout: section
+
+# Isoelectric Focusing
+
+=== layout: six-panels
+@replaceme
+
+# *pH effects on proteins*
+
+@top-left
+
+![Slide image 1](assets/lect04d-youtube-2D_gel/image_001.png)
+
+@top-center
+
+![Slide image 2](assets/lect04d-youtube-2D_gel/image_002.png)
+
+@top-right
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_003.png)
+
+@bottom-left
+
+- low pH
+- pH < pI
+  - [aminos are protonated and + charged]{color=#000099}
+  - carboxyls are protonated and neutral
+
+@bottom-center
+
+- normal pH
+- pH &#8776; pI
+  - [aminos are protonated and + charged]{color=#000099}
+  - [carboxyls are deprotonated and &#8211; charged]{color=#990000}
+
+@bottom-right
+
+- high pH
+- pH > pI
+  - aminos are deprotonated and neutral
+  - [carboxyls are deprotonated and &#8211; charged]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+# *pH gradient*
+
+@body
+
+- low
+- pH
+
+- high
+- pH
+
+- neutral
+- pH
+
+=== layout: one-panel
+@replaceme
+
+# *Proteins within the pH gradient*
+
+@body
+
+- low
+- pH
+
+- high
+- pH
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_002.png)
+
+- neutral
+- pH
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_001.png)
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Add Electric Field*
+
+@body
+
+- low
+- pH
+
+- high
+- pH
+
+- neutral
+- pH
+
+- power supply
+
+- [positive (+)]{color=#000099}
+
+- [negative (&#8211;)]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+# *Positive Charges Repel*
+
+@body
+
+- low
+- pH
+
+- high
+- pH
+
+- neutral
+- pH
+
+- power supply
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_001.png)
+
+- force
+
+- [positive (+)]{color=#000099}
+
+- [negative (&#8211;)]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+# *Negative Charges Repel*
+
+@body
+
+- low
+- pH
+
+- high
+- pH
+
+- neutral
+- pH
+
+- power supply
+
+- force
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_003.png)
+
+- [positive (+)]{color=#000099}
+
+- [negative (&#8211;)]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Protein moves to location of neutral charge*
+
+- low
+- pH
+
+- high
+- pH
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_002.png)
+
+- neutral
+- pH
+
+- power supply
+
+- [positive (+)]{color=#000099}
+
+- [negative (&#8211;)]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Protein moves to location of neutral charge*
+
+- low
+- pH
+
+- high
+- pH
+
+![Slide image 3](assets/lect04d-youtube-2D_gel/image_002.png)
+
+- neutral
+- pH
+
+- power supply
+
+- [positive (+)]{color=#000099}
+
+- [negative (&#8211;)]{color=#990000}
+
+=== layout: section
+
+# Two Dimensional Gel Problem
+
+=== layout: one-panel
+@replaceme
+
+# *2D Gel Problem*
+
+@body
+
+- Predict the location of the following six proteins in a 2D gel.
+
+=== layout: blank
+@replaceme
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- [low]{color=#000099}
+- [pH]{color=#000099}
+
+@right
+
+- [high]{color=#990000}
+- [pH]{color=#990000}
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- [low]{color=#000099}
+- [pH]{color=#000099}
+
+@right
+
+- [high]{color=#990000}
+- [pH]{color=#990000}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [low]{color=#000099}
+- [pH]{color=#000099}
+
+- [high]{color=#990000}
+- [pH]{color=#990000}
+
+- 4
+
+- 11
+
+- 10
+
+- 9
+
+- 8
+
+- 7
+
+- 6
+
+- 5
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 11
+
+- 10
+
+- 9
+
+- 8
+
+- 7
+
+- 6
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- non-linear!
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- non-linear!
+
+- 216
+
+- 81
+
+- 27
+
+- 9
+
+- 3
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- non-linear!
+
+- 256
+
+- 128
+
+- 64
+
+- 32
+
+- 16
+
+- 8
+
+- 4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- 256
+
+- 128
+
+- 64
+
+- 32
+
+- 16
+
+- 8
+
+- 4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- 256
+
+- 128
+
+- 64
+
+- 32
+
+- 16
+
+- 8
+
+- 4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 4
+
+- 4
+
+- 11
+
+- 11
+
+- 10
+
+- 10
+
+- 9
+
+- 9
+
+- 8
+
+- 8
+
+- 7
+
+- 7
+
+- 6
+
+- 6
+
+- 5
+
+- 5
+
+- Act
+
+- Ins
+
+- Gal
+
+- Hem
+
+- Chy
+
+- Tryp
+
+- 256
+
+- 128
+
+- 64
+
+- 32
+
+- 16
+
+- 8
+
+- 4
+
+=== layout: section
+@replaceme
+
+# THE END

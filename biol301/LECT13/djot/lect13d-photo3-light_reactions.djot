@@ -1,0 +1,302 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 13C*
+
+@body
+
+- Photosynthesis &#8211; Light Reactions
+- Chapter 10
+- Dr. Neil Voss
+- Feb 29, 2024
+
+=== layout: section
+
+# Light Reactions
+
+=== layout: one-panel
+
+# *Chlorophyll*
+
+@body
+
+- *Chlorophyll* *_a_* is the main photosynthetic pigment
+- Accessory pigments, such as *chlorophyll* *_b_*, broaden the spectrum used for photosynthesis
+- Accessory pigments called *carotenoids* absorb excessive light that would damage chlorophyll
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect13d-photo3-light_reactions/image_001.jpg)
+
+- Fig. 10-10
+
+- *Porphyrin ring\:*
+- *light-absorbing*
+- *&#8220;head&#8221; of molecule;*
+- *note magnesium*
+- *atom at center*
+
+- *in chlorophyll* *_a_*
+
+- *CH**~3~*
+
+- *Hydrocarbon tail\:*
+- *interacts with hydrophobic*
+- *regions of proteins inside*
+- *thylakoid membranes of*
+- *chloroplasts; H atoms not*
+- *shown*
+
+- *CHO*
+
+- *in chlorophyll* *_b_*
+
+- What does the &#8220;_head_&#8221; kind of look like in animals?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect13d-photo3-light_reactions/image_002.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect13d-photo3-light_reactions/image_003.jpg)
+
+- *(a) Excitation of isolated chlorophyll molecule*
+
+- *Heat*
+
+- *Excited*
+- *state*
+
+- *(b) Fluorescence*
+
+- *Photon*
+
+- *Ground*
+- *state*
+
+- *Photon*
+- *(fluorescence)*
+
+- *e**^&#8211;^*
+
+- *Chlorophyll*
+- *molecule*
+
+- Fig. 10-11
+
+- *Energy of electron*
+
+=== layout: one-panel
+@replaceme
+
+# *Fluorescence*
+
+@body
+
+- The principle behind fluorescence is that the fluorescent molecule contains electrons which can absorb a photon and become excited state and then emitting another photon with lower energy
+- The key is that a fluorescent molecules absorbs light at one wavelength (e.g., [*green*]{color=#008000 underline=true}) and then emits lights at a lower energy wavelength (e.g., [*red*]{color=red underline=true})
+
+=== layout: one-panel
+
+# *Absorb blue  &#8211; Emit green*
+
+@body
+
+![Slide image 4](assets/lect13d-photo3-light_reactions/image_004.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect13d-photo3-light_reactions/image_005.jpg)
+
+=== layout: one-panel
+
+# *Excitation of Chlorophyll by Light*
+
+@body
+
+- When a pigment absorbs light, it goes from a ground state to an excited state, which is unstable
+- When excited electrons fall back to the ground state, photons are given off, an afterglow called fluorescence
+- If illuminated, an isolated solution of chlorophyll will fluoresce, giving off light and heat
+
+=== layout: two-over-one-panels
+
+# *Mitochondrial Electron Transport Chain*
+
+@top-left
+
+- I - NADH-Q reductase
+- II - Succinate dehydrogenase
+
+@top-right
+
+- III - Cytochrome c reductase
+- IV - Cytochrome c oxidase
+
+@bottom
+
+![Slide image 6](assets/lect13d-photo3-light_reactions/image_006.png)
+
+=== layout: two-over-one-panels
+
+# *Chloroplast Electron Transport Chain*
+
+@top-left
+
+- Photosystem II
+- Cytochrome complex
+
+@top-right
+
+- Photosystem I
+- NADP+ reductase
+
+@bottom
+
+![Slide image 7](assets/lect13d-photo3-light_reactions/image_007.png)
+
+=== layout: one-panel
+
+# *The Photosystem Complex*
+
+@body
+
+- There are two photosystems in the electron transport chain (by order of discovery)
+  - [*Photosystem II (PS II/P680)*]{underline=true} is first and is best at absorbing a wavelength of 680&#160;nm
+  - [*Photosystem I (PS I/P700)*]{underline=true}  is best at absorbing a  wavelength of 700 nm
+- Each photosystem consists of\:
+  - a reaction-center complex (a type of protein complex) surrounded by light-harvesting complexes
+  - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect13d-photo3-light_reactions/image_008.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect13d-photo3-light_reactions/image_009.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+- *Thylakoid membrane*
+
+- *Thylakoid membrane*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- A photon hits a pigment and its energy is passed among pigment molecules until it excites P680
+- An excited electron from P680 is transferred to the primary electron acceptor
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect13d-photo3-light_reactions/image_010.jpg)
+
+- *Pigment*
+- *molecules*
+
+- *Light*
+
+- *P680*
+
+- *_e_**^&#8211;^*
+
+- *2*
+
+- *1*
+
+- *Photosystem II*
+- *(PS II)*
+
+- *Primary*
+- *acceptor*
+
+- Fig. 10-13-1
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect13d-photo3-light_reactions/image_011.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *The percentage of light energy fixed in photosynthesis is generally around*
+
+- A. 50%
+- B. 35%
+- C. 10%
+- D. 1%
+
+- [Answer\: D]{color=red}
+
+- In nature, leaves absorb less than 1% of the sunlight they receive, so light is not a limiting factor.
+- However, very strong light can lead to excess energy in the leaves, which leads to photoinhibition
+  - [photoinhibition]{color=red} includes the oxidative stresses that can damage the light-capturing structures
+
+=== layout: section
+
+# Why use pigment molecules other than in the reaction center?
+
+=== layout: two-panels
+
+# *Bigger is Better*
+
+@left
+
+![Slide image 12](assets/lect13d-photo3-light_reactions/image_012.png)
+
+@right
+
+![Slide image 13](assets/lect13d-photo3-light_reactions/image_013.png)
+
+- Arecibo Telescope Collapsed in Puerto Rico
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect13d-photo3-light_reactions/image_014.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

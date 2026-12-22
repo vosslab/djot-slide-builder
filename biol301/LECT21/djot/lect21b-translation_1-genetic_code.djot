@@ -1,0 +1,447 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 21B*
+
+@body
+
+- Translation - Genetic Code
+- Chapter 17
+- Dr. Neil Voss
+- April 9, 2024
+
+=== layout: section
+
+# Review\: RNA transcription
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect21b-translation_1-genetic_code/image_001.jpg)
+
+Native reconstruction needed: 48 positioned diagram labels.
+
+=== layout: section
+
+# How does Eukaryotic transcription differ from Prokaryotic transcription?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect21b-translation_1-genetic_code/image_002.jpg)
+
+- *(a) Bacterial cell*
+
+- *TRANSCRIPTION*
+
+- *DNA*
+
+- *mRNA*
+
+- *TRANSLATION*
+
+- *Ribosome*
+
+- *Polypeptide*
+
+- Fig. 17-3a-2
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect21b-translation_1-genetic_code/image_003.jpg)
+
+- Fig. 17-3b-3
+
+- *(b) Eukaryotic cell*
+
+- *TRANSCRIPTION*
+
+- *Nuclear*
+- *envelope*
+
+- *DNA*
+
+- *Pre-mRNA*
+
+- *RNA PROCESSING*
+
+- *mRNA*
+
+- *TRANSLATION*
+
+- *Ribosome*
+
+- *Polypeptide*
+
+=== layout: section
+
+# Why go to the effort of making a mRNA? Why not go from DNA to protein directly?
+
+=== layout: title-only
+
+# *Modification*  How and where are modifications made to eukaryotic mRNA before it goes to the cytosol?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect21b-translation_1-genetic_code/image_004.jpg)
+
+Native reconstruction needed: 25 positioned diagram labels.
+
+=== layout: section
+
+# Why have introns?
+
+=== layout: section
+
+# The Genetic Code From RNA to Protein
+
+=== layout: two-panels
+
+# *The Genetic Code*
+
+@left
+
+- How are the instructions for assembling amino acids into proteins encoded into DNA?
+- There are 20 amino acids, but there are only four nucleotide bases in DNA
+- How many bases correspond to an amino acid?
+
+@right
+
+![Slide image 5](assets/lect21b-translation_1-genetic_code/image_005.png)
+
+=== layout: two-panels
+
+# *Codons\: Triplets of Bases*
+
+@left
+
+- The flow of information from gene to protein is based on a *triplet code*\:
+  - a series of non-overlapping, three-nucleotide words
+  - 4^3^ = 64 codes
+- These triplets are the smallest units of uniform length that can code for all the amino acids
+  - AGT on the DNA strand results in the amino acid serine in the polypeptide
+
+@right
+
+![Slide image 6](assets/lect21b-translation_1-genetic_code/image_006.png)
+
+=== layout: two-panels
+
+# *Codons are Translation*
+
+@left
+
+- During translation, the mRNA base triplets, called *codons*, are read in the 5&prime; to 3&prime; direction
+- Each codon specifies the one of 20 amino acids to be placed at the corresponding position along a polypeptide
+
+@right
+
+![Slide image 7](assets/lect21b-translation_1-genetic_code/image_007.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect21b-translation_1-genetic_code/image_008.jpg)
+
+- Fig. 17-4
+
+- *DNA*
+- *molecule*
+
+- *Gene 1*
+
+- *Gene 2*
+
+- *Gene 3*
+
+- *DNA*
+- *template*
+- *strand*
+
+- *TRANSCRIPTION*
+
+- *TRANSLATION*
+
+- *mRNA*
+
+- *Protein*
+
+- *Codon*
+
+- *Amino acid*
+
+=== layout: two-panels
+
+# *Genetic Code*
+
+@left
+
+- Characteristics of the genetic code are\:
+  - Three nucleotides, called a codon, encode an amino acid.
+  - The code is non-overlapping.
+  - The code has no punctuation.
+  - The code is read in the 5&prime; to 3&prime; direction.
+  - The code is degenerate in that some amino acids are encoded by more than one codon.
+
+@right
+
+![Slide image 9](assets/lect21b-translation_1-genetic_code/image_009.png)
+
+=== layout: section
+
+# The Genetic Code is Redundant and Unambiguous
+
+=== layout: multiple-choice
+
+@question
+
+What does it mean when we say the genetic code is redundant?
+
+- A) A single codon can specify the addition of more than one amino acid.
+- B) The genetic code is different for different domains of organisms.
+- C) The genetic code is universal (the same for all organisms).
+- D) More than one codon can specify the addition of the same amino acid.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Genetic Code*
+
+@body
+
+- The genetic code is [redundant]{color=#ED1C24} and [unambiguous]{color=#21409A}
+  - [*Redundant*]{color=#21409A underline=true}\:
+    - degenerate; being in excess; characterized by verbosity or unnecessary repetition
+    - two different codons can specify the same amino acid
+  - [*Unambiguous*]{color=#ED1C24 underline=true}\:
+    - unequivocal; clear; indistinct; having only a single meaning or interpretation
+    - no codon specifies more than one amino acid
+
+- codon
+
+- codon
+
+- codon
+
+- amino acid
+
+- amino acid
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect21b-translation_1-genetic_code/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Cracking the Code*
+
+@body
+
+- All 64 codons were deciphered by the mid-1960s
+  - Of the 64 triplets, 61 code for amino acids; 3 triplets are &#8220;stop&#8221; signals to end translation
+- Codons must be read in the correct *reading frame* (correct groupings) in order for the specified polypeptide to be produced
+  - A stretch of [DNA]{color=#21409A} can encode [six]{color=#21409A} completely different proteins
+  - A single [mRNA]{color=#ED1C24} can encode [three]{color=#ED1C24} completely different proteins
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect21b-translation_1-genetic_code/image_011.jpg)
+
+- Fig. 17-5
+
+- *Second mRNA base*
+
+- *First mRNA base (5&prime; end of codon)*
+
+- *Third mRNA base (3&prime; end of codon)*
+
+=== layout: section
+
+# Why is reading frame important?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect21b-translation_1-genetic_code/image_012.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect21b-translation_1-genetic_code/image_013.jpg)
+
+=== layout: one-panel
+
+# *Effect of Mutations*
+
+@body
+
+![Slide image 14](assets/lect21b-translation_1-genetic_code/image_014.jpg)
+
+=== layout: one-panel
+
+# *Reading Frame*
+
+@body
+
+![Slide image 15](assets/lect21b-translation_1-genetic_code/image_015.png)
+
+=== layout: multiple-choice
+
+@question
+
+Codons are three-base sequences that specify the addition of a single amino acid. How do eukaryotic codons and prokaryotic codons compare?
+
+- A) Prokaryotic codons usually contain different nucleobases than those of eukaryotes.
+- B) Prokaryotic codons usually specify different amino acids than those of eukaryotes.
+- C) The translation of codons is mediated by tRNAs in eukaryotes, but translation requires no intermediate molecules such as tRNAs in prokaryotes.
+- D) Codons are a nearly universal language among all organisms. Therefore I can put human DNA in a bacteria to make human proteins.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: section
+
+# The Genetic Code is Universal
+
+=== layout: multiple-choice
+
+@question
+
+The genetic code is essentially the same for all organisms. From this, one can logically assume which of the following?
+
+- A) A gene from an organism can theoretically be expressed by any other organism.
+- B) DNA was the first genetic material.
+- C) The same codons in different organisms translate into different amino acids.
+- D) Different organisms have different types of amino acids.
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: one-panel
+
+# *Evolution of the Genetic Code*
+
+@body
+
+- The genetic code is nearly universal, shared by the simplest bacteria to the most complex animals
+- Genes can be transcribed and translated after being transplanted from one species to another
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect21b-translation_1-genetic_code/image_016.jpg)
+
+- *(a) Tobacco plant expressing*
+- *a firefly gene*
+
+![Slide image 17](assets/lect21b-translation_1-genetic_code/image_017.jpg)
+
+- *(b) Pig expressing a*
+- *jellyfish gene*
+
+=== layout: one-panel
+@replaceme
+
+# *Green Fluorescent Protein (GFP)*
+
+@body
+
+![Slide image 18](assets/lect21b-translation_1-genetic_code/image_018.png)
+
+- Winner of the the 2008 Nobel Prize in Chemistry
+
+=== layout: two-panels
+@replaceme
+
+# *GloFish!!!*
+
+@left
+
+![Slide image 19](assets/lect21b-translation_1-genetic_code/image_019.png)
+
+- [https\://www.glofish.com/](https://www.glofish.com/)
+
+@right
+
+- By adding a [naturally derived fluorescence trait]{color=red} to the fish
+  - scientists hoped to quickly and easily determine when a waterway is contaminated.
+- GloFish are born beautiful!
+  - The fluorescent color in GloFish is [produced by an inherited fluorescent protein gene]{color=red} that is passed from generation to generation
+  - The general process of developing fluorescent fish begins by [adding a fluorescence gene]{color=red} to the fish before it hatches from its egg.
+- Obviously, the company is very careful to avoid using the term GMO.
+
+=== layout: section
+
+# Easy Genetic Code Translation Activity
+
+=== layout: section
+
+# Variations to Genetic Code
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Most organisms use the same genetic code. However, some organisms have slight modifications.
+- For instance, in ciliated protozoa, codons that are stop signals in most organisms encode amino acids.
+- Mitochondria also use variations of the genetic code.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect21b-translation_1-genetic_code/image_020.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect21b-translation_1-genetic_code/image_021.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,396 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 16B*
+
+@body
+
+- Cell Communication
+- Part 4\: Response
+- Chapter 11
+- Dr. Neil Voss
+- March 14, 2024
+
+=== layout: section
+
+# Step 3\: Response
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect16b-cell_comm_4-response/image_001.jpg)
+
+=== layout: one-panel
+
+# *Cellular Responses*
+
+@body
+
+- Ultimately, a signal transduction pathway leads to regulation of one or more cellular activities
+  - The response may occur in the cytoplasm or may involve action in the nucleus
+- Types of responses\:
+  - Many signaling pathways [*turn genes on or off*]{underline=true} in the nucleus
+    - The final activated molecule may function as a transcription factor
+  - Some pathways regulate the [*activity of enzymes*]{underline=true}
+  - Some pathways tell the [*cell to die*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.15
+
+@body
+
+![Slide image 2](assets/lect16b-cell_comm_4-response/image_002.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.15a
+
+@body
+
+![Slide image 3](assets/lect16b-cell_comm_4-response/image_003.jpg)
+
+- *Growth factor*
+
+- *Receptor*
+
+- *Phospho- rylation cascade*
+
+- *Reception*
+
+- *Transduction*
+
+- *NUCLEUS*
+
+- *CYTOPLASM*
+
+- *Inactive transcription factor*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.15b
+
+@body
+
+![Slide image 4](assets/lect16b-cell_comm_4-response/image_004.jpg)
+
+- *NUCLEUS*
+
+- *CYTOPLASM*
+
+- *Phospho- rylation cascade*
+
+- *Transduction*
+
+- *Inactive transcription factor*
+
+- *Active transcription factor*
+
+- *Response*
+
+- *DNA*
+
+- *P*
+
+- *Gene*
+
+- *mRNA*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.15
+
+@body
+
+![Slide image 4](assets/lect16b-cell_comm_4-response/image_002.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.16a
+
+@body
+
+![Slide image 5](assets/lect16b-cell_comm_4-response/image_005.jpg)
+
+- *Reception*
+
+- *Glycogen*
+
+- *Response*
+
+- *Glucose 1-phosphate (10**^8^* *molecules)*
+
+- *Binding of epinephrine to G protein-coupled receptor (1 molecule)*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.16b
+
+@body
+
+![Slide image 6](assets/lect16b-cell_comm_4-response/image_006.jpg)
+
+- *Transduction*
+
+- *Inactive G protein*
+
+- *Active G protein (10**^2^* *molecules)*
+
+- *Inactive adenylyl cyclase*
+
+- *Active adenylyl cyclase (10**^2^**)*
+
+- *ATP*
+
+- *Cyclic AMP (10**^4^**)*
+
+- *Inactive protein kinase A*
+
+- *Active protein kinase A (10**^4^**)*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.16c
+
+@body
+
+![Slide image 7](assets/lect16b-cell_comm_4-response/image_007.jpg)
+
+- *Inactive phosphorylase kinase*
+
+- *Active phosphorylase kinase (10**^5^**)*
+
+- *Active glycogen phosphorylase (10**^6^**)*
+
+- *Inactive glycogen phosphorylase*
+
+- *Cyclic AMP (10**^4^**)*
+
+- *Inactive protein kinase A*
+
+- *Active protein kinase A (10**^4^**)*
+
+- *Transduction*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect16b-cell_comm_4-response/image_008.jpg)
+
+Native reconstruction needed: 33 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Fine-Tuning the Response*
+
+@body
+
+- Multistep pathways have two important benefits\:
+  - Amplifying the signal (and thus the response)
+  - Contributing to the specificity of the response
+
+![Slide image 9](assets/lect16b-cell_comm_4-response/image_009.png)
+
+=== layout: one-panel
+
+# *Signal Amplification*
+
+@body
+
+- Enzyme cascades amplify the cell&#8217;s response
+- At each step, the number of activated products is much greater than in the preceding step
+
+=== layout: multiple-choice
+
+@question
+
+In reactions mediated by protein kinases, what does phosphorylation of successive proteins do to drive the reaction?
+
+- A. make functional ATP
+- B. change a protein from its inactive to its active form
+- C. change a protein from its active to its inactive form
+- D. alter the permeability of the cell&#8217;s membranes
+- E. produce an increase in the cell&#8217;s store of inorganic phosphates
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following is an example of signal amplification?
+
+- A. catalysis of many cAMP molecules by several simultaneously binding signal molecules
+- B. activation of 100 molecules by a single signal binding event
+- C. activation of a specific gene by a growth factor
+- D. activation of an enzyme molecule
+- E. utilization of a second messenger system
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: one-panel
+
+# *Specificity of Cell Signaling*
+
+@body
+
+- Different kinds of cells have different collections of proteins
+- These different proteins allow cells to detect and respond to different signals
+- Even the [*same signal can have different effects*]{underline=true} in cells with different proteins and pathways
+- Pathway branching and &#8220;cross-talk&#8221; further help the cell coordinate incoming signals
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.17a
+
+@body
+
+![Slide image 10](assets/lect16b-cell_comm_4-response/image_010.jpg)
+
+- *Signaling molecule*
+
+- *Receptor*
+
+- *Relay mole-*
+- *cules*
+
+- *Response 1*
+
+- *Response 2*
+
+- *Response 3*
+
+- *Cell A\: Pathway leads to a single response.*
+
+- *Cell B\: Pathway  branches, leading to two responses.*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.17b
+
+@body
+
+![Slide image 11](assets/lect16b-cell_comm_4-response/image_011.jpg)
+
+- *Response 4*
+
+- *Response 5*
+
+- *Cell C\: Cross-talk occurs between two pathways.*
+
+- *Cell D\: Different receptor leads to a  different response.*
+
+- *Activation or inhibition*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Figure 14-2B*
+
+![Slide image 12](assets/lect16b-cell_comm_4-response/image_012.jpg)
+
+=== layout: two-panels
+
+# *Scaffolding Proteins*
+
+@left
+
+- *Scaffolding proteins* are large relay proteins to which other relay proteins are attached
+- Scaffolding proteins can increase the signal transduction efficiency by grouping together different proteins involved in the same pathway
+
+@right
+
+![Slide image 13](assets/lect16b-cell_comm_4-response/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.18
+
+@body
+
+![Slide image 14](assets/lect16b-cell_comm_4-response/image_014.jpg)
+
+- *Signaling molecule*
+
+- *Receptor*
+
+- *Scaffolding protein*
+
+- *Plasma membrane*
+
+- *Three different protein kinases*
+
+=== layout: one-panel
+@replaceme
+
+# *Indicate where each of the labels should appear in the figure.*
+
+@body
+
+![Slide image 15](assets/lect16b-cell_comm_4-response/image_015.jpg)
+
+  - 1. Receptor
+  - 2. Relay molecules
+  - 3. Transduction
+  - 4. Activation of cellular response
+
+  - 5. Signaling molecule
+  - 6. Response
+  - 7. Reception
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-3
+
+@body
+
+![Slide image 16](assets/lect16b-cell_comm_4-response/image_016.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: title-only
+@replaceme
+
+# [*Signal Molecules*]{color=#D1300D}  *What would happen to a cell whose receptors remain bound to the signal molecule(s)?*
+
+=== layout: one-panel
+
+# *Termination of the Signal*
+
+@body
+
+- [*Inactivation mechanisms*]{underline=true} are an essential aspect of cell signaling
+- When signal molecules leave the receptor, the receptor reverts to its inactive state
+
+=== layout: section
+@replaceme
+
+# THE END

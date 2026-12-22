@@ -1,15 +1,15 @@
-# Fall 2027 Course Base Djot Set
+# Spring 2027 Course Base Djot Set
 
 ## Authorization and outcome
 
 The user's explicit goal authorizes this execution plan: prepare reusable base lecture Djot files
-for `biol301/` and `biochem/`, using repository tools and delegated Luna 6 agents. The user also
-asked for announcement decks planned as skeletons to fill in.
+for `biol301/` and `biochem/`, using repository tools and delegated Luna 6 agents. The user clarified
+that Spring 2027 is the target term and asked for announcement decks planned as skeletons to fill in.
 
 Create an organized Djot base set from the latest repository folders explicitly named
-`Current-Unit` for each course, plus dated-free announcement skeletons. Keep all provided ODP
-sources untouched. Treat every generated lecture and announcement file as a working base that
-still needs course-calendar and slide-by-slide instructor review before classroom use.
+`Current-Unit` for each course, plus dated announcement skeletons for the scheduled class meetings.
+Keep all provided ODP sources untouched. Treat every generated lecture and announcement file as a
+working base that still needs course-topic and slide-by-slide instructor review before classroom use.
 
 ## Source selection and boundaries
 
@@ -25,21 +25,41 @@ still needs course-calendar and slide-by-slide instructor review before classroo
 - Do not import `biol301/old/OpenStax/`, other historical folders, or
   `biochem/old/OLD-Unit_4-sp2024/`. The chosen `Current-Unit` folders are the latest explicitly
   current lecture sequences present in each course tree.
-- Create 26 BIOL 301 announcement skeletons (lectures 01-26) and 12 Biochemistry skeletons
-  (lectures 01-12). Use the `lect##a` convention and the 2027 fall naming convention; use the
-  course-intro name for Lecture 01.
+- Create one BIOL 301 announcement skeleton for each Tuesday and Thursday class meeting from
+  Tuesday, January 19 through Thursday, April 29, skipping the Spring Break week of March 1-7
+  (28 skeletons). Create one Biochemistry announcement skeleton for each Thursday class meeting
+  over the same period (14 skeletons). BIOL 301 lecture periods are approximately 50 minutes on
+  Tuesday and 125 minutes total on Thursday; Biochemistry meets Thursday 2:00-4:30 p.m. Use the
+  user-provided course meeting details and
+  `LOCAL_ONLY/University_Important_Dates_Spring_2027-Spring_2027.csv` for dates. Classes end
+  Monday, May 3; the final-exam period begins Tuesday, May 4.
+- Preserve the `lect##a` convention. Use `lect01a-biol301_course_intro.djot` and
+  `lect01a-biochem_course_intro.djot` for the first class; use 2027 course-announcement names for
+  later class meetings. The last two BIOL 301 and Biochemistry dates do not have corresponding
+  content-source folders, so create announcement skeletons without lecture content files for them.
 - Keep existing `biol301/WRITING_ASSIGN/` material and all other course trees unchanged.
+- Each course has three exams: two during the semester between content transitions, plus one in
+  finals week. Based on the source-unit boundaries and meeting sequence, use these fill-in slots:
+  BIOL 301 on Thu Feb 18 (after Unit 1) and Thu Mar 25 (after Unit 2), each replacing the longer
+  Thursday lecture; Biochemistry during the weeks of Feb 15 and Mar 22 (Thu Feb 18 and Mar 25
+  meetings), each taking the whole week. These midterm placements are informed guesses, not
+  confirmed exam dates. The finals-week exam is in the week beginning Tue May 4; its exact date and
+  time remain open.
 
 ## Deliverables
 
 - Imported lecture Djot sources under `biol301/LECT##/djot/` and `biochem/LECT##/djot/`, with
   adjacent course-local asset folders and importer reports.
-- One editable announcement skeleton in each numbered lecture folder. Follow
+- One editable announcement skeleton per scheduled meeting, under its numbered lecture folder.
+  Put the real meeting date on its title slide. Follow
   `docs/slide-specs/ANNOUNCEMENT_DECK_GUIDE.md` for the opening, the three main sections,
-  optional/relevant content slots, and `THE END`. Keep dates, schedules, assessments, links that
-  vary by semester, observances, weather, podcast episode, icebreaker selection, and other
-  lecture-specific material as clear `@replaceme` prompts. Use only stable existing evergreen
-  includes when their content is valid for both courses.
+  optional/relevant content slots, and `THE END`. Keep agendas, assessments, links that vary by
+  semester, observances, weather, podcast episode, icebreaker selection, and other lecture-specific
+  material as clear `@replaceme` prompts. Use only stable existing evergreen includes when their
+  content is valid for both courses.
+- At each inferred semester exam slot, state the unit transition, the full exam block, and that the
+  placement is to be confirmed. In the final regular meeting skeleton, prompt for the final exam's
+  official date and time.
 - Course-level import/review notes with input and output inventories, import counts, validation
   evidence, unresolved importer markers, and an explicit statement that calendar population and
   slide-by-slide visual acceptance remain open.
@@ -53,8 +73,8 @@ still needs course-calendar and slide-by-slide instructor review before classroo
 2. Each importer report is preserved beside the generated deck assets and reconciles authored,
    visible, and hidden source slides. Import warnings and `@replaceme` markers are called out in
    the course review notes, not silently cleared.
-3. Every announcement skeleton is source-only, date-free, and has recognizable fill-in prompts.
-   No old announcement content or private course URL is carried forward.
+3. Every scheduled class date has one correctly dated announcement skeleton. Each has recognizable
+   fill-in prompts. No old announcement content or private course URL is carried forward.
 4. The repository lint and capacity commands run against both course trees; report exact commands,
    outcomes, and unresolved diagnostics. Do not claim classroom readiness from these structural
    checks.
@@ -62,10 +82,11 @@ still needs course-calendar and slide-by-slide instructor review before classroo
 
 ## Review boundary
 
-This task creates reusable source bases and fill-in skeletons. It does not complete the
-slide-by-slide conversion checklist, establish a Fall 2027 course calendar, select dated weekly
-content, clear importer review markers, or claim classroom-ready ODP/PDF output. Future schedule
-and visual review can complete those items against the real Fall 2027 teaching calendar.
+This task creates reusable source bases and dated fill-in skeletons. It does not complete the
+slide-by-slide conversion checklist, map all lecture topics to class dates, select other dated weekly
+content, confirm the inferred semester exam dates, clear importer review markers, or claim
+classroom-ready ODP/PDF output. Future course-topic and visual review can complete those items
+against the Spring 2027 teaching schedule.
 
 ## Execution and verification
 

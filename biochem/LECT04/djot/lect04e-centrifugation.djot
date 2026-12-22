@@ -1,0 +1,383 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4E*
+
+@body
+
+- Centrifugation
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: section
+
+# Centrifugation
+
+=== layout: two-panels
+
+# *Early Centrifgue*
+
+@left
+
+![Slide image 1](assets/lect04e-centrifugation/image_001.png)
+
+@right
+
+- Early versions of centrifuges had a hand crank and most applications were non-biological, such as separation of milk and collection of precipitates.
+- In 1872, Miescher first attempted to separate macromolecules, which later led to the discovery of nucleic acids.
+- After 1912, almost all centrifuges were mechanically driven.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect04e-centrifugation/image_002.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect04e-centrifugation/image_003.jpg)
+
+=== layout: two-over-one-panels
+
+# *Astronaut Training*
+
+@top-left
+
+![Slide image 4](assets/lect04e-centrifugation/image_004.png)
+
+@top-right
+
+![Slide image 5](assets/lect04e-centrifugation/image_005.png)
+
+@bottom
+
+![Slide image 6](assets/lect04e-centrifugation/image_006.png)
+
+=== layout: section
+
+# Do you use a centrifuge at home? or for your home?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect04e-centrifugation/image_007.png)
+
+=== layout: two-panels
+
+# *Washing Machine*
+
+@left
+
+![Slide image 8](assets/lect04e-centrifugation/image_008.png)
+
+@right
+
+![Slide image 9](assets/lect04e-centrifugation/image_009.png)
+
+=== layout: section
+
+# Ultracentrifugation
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect04e-centrifugation/image_010.jpg)
+
+=== layout: one-panel
+
+# *Ultracentrifuge*
+
+@body
+
+![Slide image 11](assets/lect04e-centrifugation/image_011.png)
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 12](assets/lect04e-centrifugation/image_012.png)
+
+@right
+
+![Slide image 13](assets/lect04e-centrifugation/image_013.png)
+
+=== layout: section
+
+# Sucrose Gradients
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect04e-centrifugation/image_014.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect04e-centrifugation/image_015.jpg)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect04e-centrifugation/image_016.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect04e-centrifugation/image_017.jpg)
+
+=== layout: one-plus-two-panels
+
+# *Swinging Bucket Rotor*
+
+@left
+
+![Slide image 18](assets/lect04e-centrifugation/image_018.png)
+
+@top-right
+
+![Slide image 19](assets/lect04e-centrifugation/image_019.png)
+
+@bottom-right
+
+![Slide image 20](assets/lect04e-centrifugation/image_020.png)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect04e-centrifugation/image_021.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect04e-centrifugation/image_022.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect04e-centrifugation/image_023.jpg)
+
+=== layout: section
+
+# Example
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- A density gradient is formed in a centrifuge tube, and a mixture of proteins in solution is placed on top of the gradient.
+- To identify the estradiol receptor, the protein mixture is first incubated with radioactive estradiol, which is readily detected.
+  - Only the estradiol receptor will bind to the steroid.
+- Moreover, the steroid alone is too small to be influenced by the centrifugal force.
+- After the centrifugation is complete, a small hole is made in the bottom of the centrifuge tube and portions of the gradient are collected and tested for radioactivity.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect04e-centrifugation/image_024.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect04e-centrifugation/image_025.jpg)
+
+=== layout: section
+
+# How do you know where your protein will come out?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect04e-centrifugation/image_026.jpg)
+
+- [*Not true*]{color=#FF3333}
+- [*for native*]{color=#FF3333}
+- [*proteins*]{color=#FF3333}
+
+- Gel Mobility
+
+=== layout: section
+
+# Theory of Centrifugation
+
+=== layout: one-panel
+
+# *key terms in centrifugation*
+
+@body
+
+- [*Relative centrifugal force (RCF)*]{underline=true} (i.e., the acceleration) is expressed in term of the g-force of &#8220;g&#8221;.
+  - Centrifugation increases the rate of sedimentation by spinning the samples and creating a centrifugal force that acts on the particles.
+- [*Revolutions per minute (RPM)*]{underline=true} The speed of rotation in a centrifuge is expressed as rpm.
+- [*Radius of rotation (r)*]{underline=true} The distance from the center of rotation to the position in the centrifuge tube of the material being spun.
+  - The radius of rotation is measured in centimeters.
+
+=== layout: one-panel
+
+# *Conversion*
+
+@body
+
+- Often you are reading a journal article for a protocol that may say something like\:
+  - &#8220;_samples were spun at 5,000&#160;RPM in Beckman Centrifuge using a Ti70 rotor_&#8221;
+- does that mean you can reproduce the conditions, by spinning your sample at 5,000&#160;RPM in any centrifuge?
+
+=== layout: one-panel
+@replaceme
+
+# *Conversion*
+
+@body
+
+- The answer is [*NO*]{color=#FF3333 underline=true}.
+  - Centrifuges and their rotors have different diameters and therefore the same speed (e.g., RPM) on two different centrifuges produce different forces.
+  - In addition, the same speed on the same centrifuges with two different rotors produce different forces.
+  - That is why it is always better to report the RCF in any methods section, it provides a number that is independent of the instrument.
+
+=== layout: section
+
+# Sedimentation coefficient
+
+=== layout: one-panel
+
+# *Sedimentation*
+
+@body
+
+![Slide image 27](assets/lect04e-centrifugation/image_027.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Force of Sedimentation*
+
+@body
+
+  - When a particle is placed in a centrifuge it experiences three forces that contribute to its movement\:
+- [*Sedimenting force*]{underline=true}, F~s~ = m &#969;^2^ r,
+    - discussed in previous section, which is dependent on the mass of the particle, the speed of the centrifuge and radius of of the rotor.
+- [*Buoyant force*]{underline=true}, F~b~ = &#8211; m~f~ &#969;^2^ r,
+    - where m~f~ is the mass of the fluid displaced by the particle or simply the volume of the particle multiplied by the density of the solvent, m~f~ = m _v_ &#961;, where m is the particle mass, _v_ is the partial specific volume and &#961; is the density of the solvent.
+- [*Frictional forces*]{underline=true}, F~f~ = &#8211; f u,
+    - where f is the frictional coefficient, which depends on the shape and size of the particle and u is the radial velocity of the particle, ignoring its centrifugal velocity.
+
+=== layout: one-panel
+@replaceme
+
+# *Radial Velocity of a Particle*
+
+@body
+
+- From this equation alone, it tells us that\:
+  - (1) a more massive particle tends to move faster than a less massive one,
+  - (2) a denser particle (i.e. small partial specific volume, v) moves faster than a less denser one,
+  - (3) the denser the solution (p, such as when sucrose is dissolved in water), the more slowly the particle will move, and
+  - (4) the greater the frictional coefficient, f, which determined by its shape, the more slowly the particle will move.
+
+=== layout: one-panel
+
+# *Sedimentation coefficients*
+
+@body
+
+- Sedimentation coefficients are usually expressed as Svedberg units (S)
+  - which is equivalent to a time that is precisely equal to 10^-13^ seconds.
+- The smaller the S value, the slower the protein moves in a centrifugal field.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect04e-centrifugation/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect04e-centrifugation/image_029.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect04e-centrifugation/image_030.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect04e-centrifugation/image_031.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Changing Length of Centrifuge Run*
+
+@body
+
+- In a centrifuge experiment the protocol will usually say something like, &#8220;_spin the sample at 5,000&#160;RPM for 40&#160;min._&#8221;
+  - [But what you are really hungry and need to each lunch that will take an hour?]{color=#FF3333}
+- You can change the length of time that you need to spin by changing the speed of the centrifuge, but it is not always recommended and it a non-linear calculation.
+  - Just like baking a turkey, 1,000&#160;RPM for 10&#160;min is NOT the same as 10,000&#160;RPM for 1&#160;min.
+
+=== layout: one-panel
+@replaceme
+
+# *Centrifuge Constants*
+
+@body
+
+- [In fact the constant term is the integral of force over time, or simply just the RCF times the length of the run\:]{color=#000099}
+- [as we know the angular velocity, &#969;, and the RPM are related to the RCF, so\:]{color=#000099}
+- [So, if you would like to change the time or speed of the run it is just like the c1\*V1 = c2\*V2 from the dilutions\:]{color=#000099}
+- [but in this case the RPMs are squared.]{color=#000099}
+
+=== layout: section
+@replaceme
+
+# THE END

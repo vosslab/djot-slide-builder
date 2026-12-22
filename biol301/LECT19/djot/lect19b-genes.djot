@@ -1,0 +1,657 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 19B*
+
+@body
+
+- Genes
+- Chapter 17 (part 1)
+- Dr. Neil Voss
+- April 2, 2024
+
+=== layout: section
+
+# What is a gene?
+
+=== layout: two-panels
+
+# *Early History*
+
+@left
+
+- Mendel&#8217;s experiments with pea plants led him to postulate on the existence of &#8220;[heritable factors]{underline=true}&#8221;
+- In 1909, Archibald Gerrod suggested that [*genotype dictates phenotype*]{underline=true} through enzymes that catalyze specific chemical reactions
+
+@right
+
+![Slide image 1](assets/lect19b-genes/image_001.png)
+
+=== layout: stacked-panels
+@replaceme
+
+# *Gene = Enzyme*
+
+@top
+
+- Linking genes and enzymes was helped by understanding that cells synthesize and degrade most organic molecules in a series of steps, [*a metabolic pathway*]{underline=true}.
+
+@bottom
+
+![Slide image 2](assets/lect19b-genes/image_002.jpg)
+
+- *Enzyme 1*
+
+- *Enzyme 2*
+
+- *Enzyme 3*
+
+- *D*
+
+- *C*
+
+- *B*
+
+- *A*
+
+- *Reaction 1*
+
+- *Reaction 3*
+
+- *Reaction 2*
+
+- *Starting*
+- *molecule*
+
+- *Product*
+
+=== layout: two-panels
+
+# *Gene = Enzyme*
+
+@left
+
+![Slide image 3](assets/lect19b-genes/image_003.png)
+
+@right
+
+- In the 1930s, Beadle and Ephrussi found mutations in eye color blocks pigment synthesis
+- While exploring the metabolism of a bread mold, _Neurospora crassa_, *Beadle and Tatum* established the link between genes and enzymes.
+- Their results provided evidence for the *one gene - one enzyme hypothesis*.
+
+=== layout: two-panels
+
+# *Nutritional Mutants in* *_Neurospora_*
+
+@left
+
+- Beadle and Tatum exposed bread mold to X-rays, creating [*arginine-deficient mutants*]{color=red}.
+  - These mutants were unable to survive on *minimal medium* due to their inability to synthesize the amino acid arginine.
+- They identified *three classes of mutants*, each lacking a different necessary enzyme for the metabolic pathway of arginine.
+- They developed the [*one gene-one enzyme hypothesis*]{color=red}, proposing that each gene encodes a specific enzyme.
+  - each enzyme catalyzes a step in a metabolic pathway
+
+@right
+
+![Slide image 4](assets/lect19b-genes/image_004.png)
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+- *X-rays*
+
+@bottom
+
+![Slide image 5](assets/lect19b-genes/image_005.jpg)
+
+- *Minimal medium*
+
+- *No growth\: Mutant cells cannot grow and divide*
+
+- *Growth\: Wild-type cells growing and dividing*
+
+- [*EXPERIMENT*]{color=#DC1B3A}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect19b-genes/image_006.png)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect19b-genes/image_006.png)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect19b-genes/image_006.png)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect19b-genes/image_006.png)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect19b-genes/image_006.png)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect19b-genes/image_007.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect19b-genes/image_007.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect19b-genes/image_007.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect19b-genes/image_007.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+=== layout: multiple-choice
+
+@question
+
+![Slide image 8](assets/lect19b-genes/image_008.png)
+
+The figure above shows a simple metabolic pathway. According to Beadle and Tatum's hypothesis, how many genes are necessary for this pathway?
+
+- A) 1
+- B) 2
+- C) 3
+- D) It cannot be determined from the pathway.
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+![Slide image 8](assets/lect19b-genes/image_008.png)
+
+Molecule C is the only molecule required for growth.
+
+- Strains mutant for the [gene-encoding enzyme A]{color=red} would be able to grow on medium supplemented with \_\_\_\_\_.
+  - A) nutrient A only
+  - B) nutrient B only
+  - C) nutrient C only
+  - D) either nutrients A or C
+  - E) either nutrients B or C
+
+@answer
+
+[Answer\: E]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+![Slide image 8](assets/lect19b-genes/image_008.png)
+
+Molecule C is the only molecule required for growth.
+
+- Strains mutant for the [gene-encoding enzyme B]{color=blue} would be able to grow on medium supplemented with \_\_\_\_\_.
+  - A) nutrient A only
+  - B) nutrient B only
+  - C) nutrient C only
+  - D) either nutrients A or C
+  - E) either nutrients B or C
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Molecule D is the only molecule required for growth.
+- Strains mutant for the [gene-encoding enzyme Y]{color=#BF0041} would be able to grow on medium supplemented with \_\_\_\_\_.
+  - A) nutrient D only
+  - B) either nutrients A or D
+  - C) either nutrients B or D
+  - D) either nutrients C or D
+  - E) either nutrients B, C, or D
+  - F) either nutrients A, B, or D
+  - G) either nutrients A, C, or D
+
+- [Answer\: D]{color=red}
+
+- A  &#8594;  B  &#8594;  C  &#8594;  D
+
+- Enzyme X
+
+- Enzyme Y
+
+- Enzyme Z
+
+=== layout: section
+
+# More Studies Refine the Hypothesis
+
+=== layout: one-panel
+@replaceme
+
+# *Gene = Polypeptide*
+
+@body
+
+- Some proteins are not enzymes, so researchers later revised the hypothesis\:
+  - [*one gene&#8211;one protein*]{color=#CC0000}
+- Many proteins are composed of several polypeptides, each of which has its own gene. Beadle and Tatum&#8217;s hypothesis is now\:
+  - [*one gene&#8211;one polypeptide*]{color=#CC0000}
+- Note that it is common to refer to gene products as proteins rather than polypeptides
+
+=== layout: multiple-choice
+@replaceme
+
+@question
+
+Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme hypothesis?
+
+- A) A mutation in a single gene can result in a defective protein.
+- B) Alkaptonuria results when individuals lack a single enzyme involved in the catalysis of homogentisic acid.
+- C) Sickle-cell anemia results in defective hemoglobin.
+- D) A single antibody gene can code for different related proteins, depending on the splicing that takes place post-transcriptionally.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *What is typical gene size?*
+
+@body
+
+![Slide image 9](assets/lect19b-genes/image_009.png)
+
+![Slide image 10](assets/lect19b-genes/image_010.png)
+
+![Slide image 11](assets/lect19b-genes/image_011.png)
+
+![Slide image 12](assets/lect19b-genes/image_012.png)
+
+![Slide image 13](assets/lect19b-genes/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+# *How many nucleotides are in a typical gene?*
+
+@body
+
+- A. 20 base pairs
+- B. 200 base pairs
+- C. 2,000 base pairs
+- D. 20,000 base pairs
+- E. 200,000 base pairs
+- F. 2,000,000 base pairs
+
+- [Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# *Estimate Size of Gene*
+
+@body
+
+- 3,000,000,000 base pairs in human genome
+- times 1.2%
+  - 1.1 &#8211; 1.4% protein coding
+- 36,000,000 genetic base pairs
+- divided by 20,000; the number of genes
+- [&#8594; 1,800 bp per gene]{color=red} (RNA transcript)
+
+=== layout: one-panel
+@replaceme
+
+# *Gene Size*
+
+@body
+
+- Average RNA transcript length 1.5kb
+- Gene size average 29kb, including introns
+  - but enormous variation
+    - \~200 bases &#8211; Tyrosine tRNA gene
+    - \~2,500,000 bases &#8211; dystrophin gene
+
+![Slide image 14](assets/lect19b-genes/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+# *What is typical gene size?*
+
+@body
+
+![Slide image 14](assets/lect19b-genes/image_009.png)
+
+![Slide image 14](assets/lect19b-genes/image_010.png)
+
+![Slide image 14](assets/lect19b-genes/image_011.png)
+
+![Slide image 14](assets/lect19b-genes/image_012.png)
+
+![Slide image 14](assets/lect19b-genes/image_013.png)
+
+=== layout: section
+
+# The Central Dogma
+
+=== layout: one-panel
+@replaceme
+
+# *Central Dogma*
+
+@body
+
+- Refers to the flow of information in the cell
+
+![Slide image 15](assets/lect19b-genes/image_015.png)
+
+- *DNA*
+
+- *RNA*
+
+- *Protein*
+
+=== layout: one-panel
+
+# *The Central Dogma*
+
+@body
+
+![Slide image 16](assets/lect19b-genes/image_016.png)
+
+=== layout: multiple-choice
+
+@question
+
+In the process of transcription, \_\_\_\_\_.
+
+- A) DNA is replicated
+- B) RNA is synthesized
+- C) proteins are synthesized
+- D) mRNA attaches to ribosomes
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: two-panels
+
+# *Central Dogma*
+
+@left
+
+![Slide image 17](assets/lect19b-genes/image_017.png)
+
+@right
+
+- Last week was &#8220;DNA&#160;replication&#8221; (Chapter 16)
+- This week is &#8220;RNA&#160;transcription&#8221; (Chapter 17.1-17.3)
+- Next week is &#8220;Protein&#160;translation&#8221; (Chapter 17.4-17.6)
+
+=== layout: one-panel
+
+# *Flow of Genetic Information*
+
+@body
+
+- The information content of DNA is in the form of specific sequences of nucleotides
+- The DNA inherited by an organism leads to specific traits by dictating the synthesis of proteins
+- *Proteins* are the links between genotype and phenotype
+- *Gene expression*, the process by which DNA directs protein synthesis, includes two stages\: transcription and translation
+
+=== layout: one-panel
+
+# *Enzymes conduct each of the major processes*
+
+@body
+
+- DNA replication
+  - Performed by DNA polymerase
+- RNA transcription
+  - Performed by RNA polymerase
+- Protein translation
+  - Performed by the ribosome
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+- A [primary transcript]{underline=true} is the initial RNA transcript from any gene
+- The central dogma is the concept that cells are governed by a cellular chain of command\:
+
+@bottom
+
+![Slide image 17](assets/lect19b-genes/image_015.png)
+
+![Slide image 18](assets/lect19b-genes/image_018.jpg)
+
+- *DNA*
+
+- *RNA*
+
+- *Protein*
+
+=== layout: two-panels
+
+# *Transcription and Translation*
+
+@left
+
+- RNA is the intermediate between genes and the proteins for which they code
+- Transcription is the synthesis of RNA under the direction of DNA
+- Transcription produces messenger RNA (mRNA)
+- Translation is the synthesis of a polypeptide, which occurs under the direction of mRNA
+- Ribosomes are the sites of translation
+
+@right
+
+![Slide image 18](assets/lect19b-genes/image_017.png)
+
+=== layout: section
+
+# Prokaryotes vs. Eukaryotes
+
+=== layout: section
+
+# The central dogma is virtually the same for both prokaryotes and eukaryotes but with a few keys differences
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect19b-genes/image_019.jpg)
+
+- *TRANSCRIPTION*
+
+- *DNA*
+
+- *mRNA*
+
+- *(a) Bacterial cell*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect19b-genes/image_020.jpg)
+
+- *(a) Bacterial cell*
+
+- *TRANSCRIPTION*
+
+- *DNA*
+
+- *mRNA*
+
+- *TRANSLATION*
+
+- *Ribosome*
+
+- *Polypeptide*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect19b-genes/image_021.jpg)
+
+- *(b) Eukaryotic cell*
+
+- *TRANSCRIPTION*
+
+- *Nuclear*
+- *envelope*
+
+- *DNA*
+
+- *Pre-mRNA*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect19b-genes/image_022.jpg)
+
+- *(b) Eukaryotic cell*
+
+- *TRANSCRIPTION*
+
+- *Nuclear*
+- *envelope*
+
+- *DNA*
+
+- *Pre-mRNA*
+
+- *RNA PROCESSING*
+
+- *mRNA*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect19b-genes/image_023.jpg)
+
+- *(b) Eukaryotic cell*
+
+- *TRANSCRIPTION*
+
+- *Nuclear*
+- *envelope*
+
+- *DNA*
+
+- *Pre-mRNA*
+
+- *RNA PROCESSING*
+
+- *mRNA*
+
+- *TRANSLATION*
+
+- *Ribosome*
+
+- *Polypeptide*
+
+=== layout: one-panel
+
+# *RNA Processing*
+
+@body
+
+- In prokaryotes, mRNA produced by transcription is immediately translated without more processing
+- In a eukaryotic cell, the nuclear envelope separates transcription from translation
+- Eukaryotic RNA transcripts are modified through *RNA processing* to yield finished mRNA
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect19b-genes/image_024.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

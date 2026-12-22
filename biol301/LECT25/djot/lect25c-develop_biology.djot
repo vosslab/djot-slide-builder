@@ -1,0 +1,351 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 25C*
+
+@body
+
+- Developmental Biology
+- Chapter 18
+- Dr. Neil Voss
+- April 23, 2024
+
+=== layout: section
+
+# Developmental Biology
+
+=== layout: two-panels
+
+# *Developmental Biology*
+
+@left
+
+- Study of how organisms grow and develop from a fertilized egg to a mature adult.
+- Studies the embryonic biological processes, including\:
+  - cell differentiation,
+  - morphogenesis,
+  - pattern formation, and
+  - organogenesis.
+
+@right
+
+![Slide image 1](assets/lect25c-develop_biology/image_001.png)
+
+=== layout: section
+
+# Cell Differentiation
+
+=== layout: one-panel
+@replaceme
+
+# *Program for Embryonic Development*
+
+@body
+
+![Slide image 2](assets/lect25c-develop_biology/image_002.jpg)
+
+- *(a) Fertilized eggs of a frog*
+
+- *(b) Newly hatched tadpole*
+
+- The transformation from zygote to adult results from cell division, cell differentiation, and morphogenesis
+
+=== layout: multiple-choice
+
+@question
+
+A cell is considered to be differentiated when it \_\_\_\_\_.
+
+- A) replicates by the process of mitosis
+- B) loses connections to the surrounding cells
+- C) produces proteins specific to a particular cell type
+- D) appears to be different from the surrounding cells
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: two-panels
+
+# *Cell Differentiation*
+
+@left
+
+- Process by which cells become specialized in their function
+- Differential gene expression results from genes being regulated differently in each cell type
+- Materials in the egg can set up gene regulation that is carried out as cells divide
+
+@right
+
+![Slide image 3](assets/lect25c-develop_biology/image_003.png)
+
+=== layout: two-panels
+
+# *Cytoplasmic Determinants*
+
+@left
+
+- An egg&#8217;s cytoplasm contains RNA, proteins, and other substances that are distributed unevenly in the unfertilized egg
+- *Cytoplasmic determinants* are maternal substances in the egg that influence early development
+  - As the zygote divides by mitosis, cells contain different cytoplasmic determinants, which lead to different gene expression
+
+@right
+
+![Slide image 4](assets/lect25c-develop_biology/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect25c-develop_biology/image_005.jpg)
+
+- *(a) Cytoplasmic determinants in the egg*
+
+- *Two different*
+- *cytoplasmic*
+- *determinants*
+
+- *Unfertilized egg cell*
+
+- *Sperm*
+
+- *Fertilization*
+
+- *Zygote*
+
+- *Mitotic*
+- *cell division*
+
+- *Two-celled*
+- *embryo*
+
+- *Nucleus*
+
+=== layout: multiple-choice
+
+@question
+
+Where do cytoplasmic determinants come from?
+
+- A) They are brought into the cell during the process of fertilization.
+- B) They are introduced into the cell when the zygote divides.
+- C) They are within the cytoplasm of the egg and later zygote.
+- D) Nobody knows; they just sort of appear.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: two-panels
+
+# *Messenger RNAs*
+
+@left
+
+![Slide image 6](assets/lect25c-develop_biology/image_006.png)
+
+@right
+
+- Some mRNAs are translated at specific locations within the cytoplasm.
+- Translation of selected mRNAs in specific regions of cells generates structural and functional cell polarity.
+
+=== layout: two-panels
+
+# *Induction*
+
+@left
+
+- The other important source of developmental information is the environment around the cell
+- *Induction* &#8211;&#160;signal molecules from embryonic cells cause transcriptional changes in nearby target cells
+  - Thus, interactions between cells *induce* differentiation of specialized cell types
+
+@right
+
+![Slide image 7](assets/lect25c-develop_biology/image_007.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect25c-develop_biology/image_008.jpg)
+
+- *(b) Induction by nearby cells*
+
+- *Signal*
+- *molecule*
+- *(inducer)*
+
+- *Signal*
+- *transduction*
+- *pathway*
+
+- *Early embryo*
+- *(32 cells)*
+
+- *NUCLEUS*
+
+- *Signal*
+- *receptor*
+
+=== layout: two-panels
+
+# *Sequential Regulation of Gene Expression*
+
+@left
+
+- *Determination* commits a cell to its final fate
+- Determination precedes differentiation
+- Cell differentiation is marked by the production of tissue-specific proteins
+
+@right
+
+![Slide image 9](assets/lect25c-develop_biology/image_009.png)
+
+=== layout: one-panel
+
+# *Muscle Cell Determination*
+
+@body
+
+- [Myoblasts]{color=red underline=true} produce muscle-specific proteins and form skeletal muscle cells
+- [MyoD]{color=red underline=true} is one of several &#8220;[_master regulatory genes_]{color=purple}&#8221; that produce proteins that commit the cell to becoming skeletal muscle
+- The [MyoD protein]{color=red underline=true} is a [transcription factor]{color=blue} that binds to enhancers of various target genes
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect25c-develop_biology/image_010.jpg)
+
+- *Embryonic*
+- *precursor cell*
+
+- *Nucleus*
+
+- *OFF*
+
+- *DNA*
+
+- *Master regulatory gene* *_myoD_*
+
+- *Other muscle-specific genes*
+
+- *OFF*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect25c-develop_biology/image_011.jpg)
+
+- *Embryonic*
+- *precursor cell*
+
+- *Nucleus*
+
+- *OFF*
+
+- *DNA*
+
+- *Master regulatory gene* *_myoD_*
+
+- *Other muscle-specific genes*
+
+- *OFF*
+
+- *OFF*
+
+- *mRNA*
+
+- *MyoD protein*
+- *(transcription*
+- *factor)*
+
+- *Myoblast*
+- *(determined)*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect25c-develop_biology/image_012.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Pattern Formation*
+
+@body
+
+- *Pattern formation* is the development of a spatial organization of tissues and organs
+  - In animals, pattern formation begins with the establishment of the
+- *Positional information*, the molecular cues that control pattern formation, tells a cell its location relative to the body axes and to neighboring cells
+
+![Slide image 13](assets/lect25c-develop_biology/image_013.png)
+
+=== layout: two-panels
+
+# *BIOL 356\: Developmental*
+
+@left
+
+- BIOL 356\: Developmental Biology
+  - Fall 2024, CRN 11802
+  - Saturday class, 9\:30am-12\:00pm
+  - Remote over Zoom
+- Basic principles and processes of embryology and development; selected invertebrates, vertebrates, and plants.
+
+@right
+
+![Slide image 14](assets/lect25c-develop_biology/image_014.png)
+
+=== layout: section
+
+# Chapter 18 Summary
+
+=== layout: one-panel
+
+# *Prokaryotic Gene Expression Summary*
+
+@body
+
+- Explain the concept of an operon and the function of the operator, repressor, and corepressor
+- Explain the adaptive advantage of grouping bacterial genes into an operon
+- Explain how repressible and inducible operons differ and how those differences reflect differences in the pathways they control
+
+=== layout: one-panel
+
+# *Eukaryotic Gene Expression Summary*
+
+@body
+
+- Explain how DNA methylation and histone acetylation affect chromatin structure and the regulation of transcription
+- Define control elements and explain how they influence transcription
+- Explain the role of promoters, enhancers, activators, and repressors in transcription control
+- Explain the different levels of gene expression\: transcription factors, mRNA processing, RNA interference, and post-translational processing.
+
+=== layout: one-panel
+
+# *Developmental Biology*
+
+@body
+
+- Explain how eukaryotic genes can be coordinately expressed
+- Describe two sources of information that instruct a cell to express genes at the appropriate time
+
+=== layout: section
+@replaceme
+
+# THE END

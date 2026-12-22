@@ -48,6 +48,8 @@ slide_*source.png
 *.ot?
 *.od?
 *.svm
+*.epub
+*.mobi
 # Authoritative native-layout template and minimal ODP semantic fixtures.
 !genetics/xlect99-template_2023.otp
 !tests/fixtures/odp_native_layouts/*.odp

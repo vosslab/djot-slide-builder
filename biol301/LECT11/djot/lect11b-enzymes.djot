@@ -1,0 +1,1174 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 11B*
+
+@body
+
+- Enzymes
+- Chapter 8
+- Dr. Neil Voss
+- Feb 22, 2024
+
+=== layout: one-panel
+
+# *Goals for Chapter 8*
+
+@body
+
+- Distinguish between the following pairs of terms\:
+  - catabolic and anabolic pathways
+  - kinetic and potential energy
+  - exergonic and endergonic reactions
+- Two _Laws of Thermodynamics_ and their relation to living organisms
+- Free energy and how cells obtain energy for cellular work
+- The role of ATP in cellular work
+- The importance of activation energy and mechanisms by which enzymes lower activation energy
+- How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect11b-enzymes/image_001.png)
+
+- Part 2\: Enzymes
+
+=== layout: section
+
+# What is a chemical reaction?
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+
+![Slide image 2](assets/lect11b-enzymes/image_002.png)
+
+=== layout: section
+@replaceme
+
+# How do we differentiate a chemical reaction from a physical reaction?
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions [involve the forming and breaking of chemical bonds]{color=red}
+- Chemical reactions must be distinguished from physical changes.
+  - When a physical change occurs, the physical properties of a substance will change (ice &#8594; water), but [its chemical identity will remain the same.]{color=red}
+
+![Slide image 2](assets/lect11b-enzymes/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+
+@body
+
+![Slide image 3](assets/lect11b-enzymes/image_003.png)
+
+![Slide image 4](assets/lect11b-enzymes/image_004.png)
+
+- A. Yes
+- B. No
+- C. Only on Tuesday
+
+- C~4~H~10~
+
+- C~4~H~10~
+
+=== layout: one-panel
+@replaceme
+
+# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+
+@body
+
+![Slide image 4](assets/lect11b-enzymes/image_003.png)
+
+![Slide image 4](assets/lect11b-enzymes/image_004.png)
+
+- [A. Yes]{color=red}
+- B. No
+- C. Only on Tuesday
+
+- C~4~H~10~
+
+- C~4~H~10~
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions involve the forming and breaking of chemical bonds
+- [A chemical reaction rearranges the constituent atoms of a substance to create different substances.]{color=red}
+  - [isomerizations are chemical reactions...]{color=red}
+
+![Slide image 4](assets/lect11b-enzymes/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions involve the forming and breaking of chemical bonds
+- A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+- [What are the A+B and C+D things called?]{color=red}
+
+![Slide image 4](assets/lect11b-enzymes/image_002.png)
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [*Reactant*]{underline=true} &#8211; a substance that is consumed by a chemical reaction
+- [*Product*]{underline=true} &#8211; a substance that manufactured in a chemical reaction
+- Chemical substances can be molecules, ions, or elements.
+
+=== layout: section
+
+# What is the difference between a reagent and a reactant?
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a substance that is [used to carry out]{color=red} a chemical reaction
+  - reagents can be more passive components to a reaction, such as catalysts and solvent
+- [Reactant]{underline=true} &#8211; a substance that is [consumed by]{color=red} a chemical reaction
+  - a reactant is always a reagent, but a reagent is not always a reactant; a catalyst is a reagent, but not a reactant
+- [Product]{underline=true} &#8211; a substance that manufactured in a chemical reaction
+  - Chemical substances can be molecules or elements. Often called chemical species.
+
+=== layout: section
+
+# What do we call a reactant in biochemistry?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule ([reactant]{color=red}) that is [acted upon by an]{color=red} [*enzyme*]{color=purple}
+
+=== layout: section
+
+# What is an Enzyme?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule ([reactant]{color=red}) that is [acted upon by an enzyme]{color=red}
+- [Enzyme]{underline=true} &#8211; [proteins that catalyze]{color=red} chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+
+=== layout: section
+
+# Where does the substrate bind on the enzyme?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reactant) that is acted upon by an enzyme
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{color=red underline=true} [&#8211; part of an enzyme where substrates bind and undergo a chemical reaction]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect11b-enzymes/image_005.png)
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
+- [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
+- [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
+- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- A [catalyst]{underline=true} is a chemical agent that speeds up a reaction without being consumed by the reaction
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reagent) that is acted upon by an enzyme
+- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+  - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
+- [Cofactor]{underline=true} &#8211; a non-protein compound that binds to a protein and is required for activity, sometimes called Coenzyme
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
+
+=== layout: one-panel
+@replaceme
+
+# *Sucrase*
+
+@body
+
+![Slide image 5](assets/lect11b-enzymes/image_001.png)
+
+![Slide image 6](assets/lect11b-enzymes/image_006.jpg)
+
+- *Sucrose (C**~12~**H**~22~**O**~11~**)*
+
+- *Glucose (C**~6~**H**~12~**O**~6~**)*
+
+- *Fructose (C**~6~**H**~12~**O**~6~**)*
+
+- *Sucrase*
+
+=== layout: section
+
+# Enzyme Energies
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following is true of enzymes?
+
+- A) Enzyme function is increased if the 3D structure or conformation of an enzyme is altered.
+- B) Enzyme function is independent of physical and chemical environmental factors such as pH and temperature.
+- C) Enzymes increase the rate of chemical reaction by lowering activation energy barriers.
+- D) Enzymes increase the rate of chemical reaction by providing activation energy to the substrate.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+The oxidation of glucose to CO~2~ and H~2~O is highly exergonic\: &#8710;G = &#8211;636 kcal/mole. Why doesn&#8217;t glucose spontaneously combust?
+
+- A. The glucose molecules lack the activation energy at room temperature.
+- B. There is too much CO~2~ in the air.
+- C. CO~2~ has higher energy than glucose.
+- D. The formation of six CO~2~ molecules from one glucose molecule decreases entropy.
+- E. The water molecules quench the reaction.
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: one-panel
+
+# *The Activation Energy (E**~A~**) Barrier*
+
+@body
+
+- The activation energy (E~A~) barrier is the minimum amount of energy required for a chemical reaction to occur.
+- It represents the energy threshold that reactant molecules must acquire in order to break existing bonds and initiate the formation of new ones.
+- Once the threshold is reached, the reaction can proceed on its own, releasing energy and forming the desired products.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 8.12
+
+@body
+
+![Slide image 7](assets/lect11b-enzymes/image_007.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lower Activation Energy*
+
+@body
+
+- [*Enzymes function as catalysts by reducing the amount of activation energy (E*]{color=red}[*~A~*]{color=red}[*)*]{color=red} necessary to start the reaction.
+  - Despite this, enzymes do not have any impact on the overall change in free energy (&#8710;G).
+  - They simply accelerate reactions that would eventually occur.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect11b-enzymes/image_008.jpg)
+
+- Fig. 8-15
+
+- *Progress of the reaction*
+
+- *Products*
+
+- *Reactants*
+
+- *&#8710;**_G_* *is unaffected*
+- *by enzyme*
+
+- *Course of*
+- *reaction*
+- *without*
+- *enzyme*
+
+- *Free energy*
+
+- *E**~A~*
+- *without*
+- *enzyme*
+
+- [*E*]{color=#DC202A}[*~A~*]{color=#DC202A} [*with*]{color=#DC202A}
+- [*enzyme*]{color=#DC202A}
+- [*is lower*]{color=#DC202A}
+
+- [*Course of*]{color=#DC202A}
+- [*reaction*]{color=#DC202A}
+- [*with enzyme*]{color=#DC202A}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect11b-enzymes/image_009.png)
+
+=== layout: multiple-choice
+
+@question
+
+During a laboratory experiment, you discover that an enzyme-catalyzed reaction has a &#8710;G of -20 kcal/mol.
+
+- If you double the amount of enzyme in the reaction, what will be the &#8710;G for the new reaction?
+  - A) -40 kcal/mol
+  - B) -20 kcal/mol
+  - C) -10 kcal/mol
+  - D) 0 kcal/mol
+  - E) +20 kcal/mol
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# In the energy diagram below, which of the lettered energy changes would be the same in BOTH the [enzyme-catalyzed]{color=orange} and [uncatalyzed]{color=blue} reactions?
+
+@body
+
+![Slide image 10](assets/lect11b-enzymes/image_010.jpg)
+
+- [Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# *Enzymes speed up reactions*
+
+@body
+
+![Slide image 11](assets/lect11b-enzymes/image_011.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Enzymes*
+
+@left
+
+- cannot alter the equilibrium of the reaction
+- the equilibrium is only dependent on the free energy difference between reactants and products
+- enzyme facilitate the formation of the transition state
+- catalysis is all about the transition state
+- Virtually every cellular reaction is catalyzed
+
+@right
+
+![Slide image 12](assets/lect11b-enzymes/image_012.png)
+
+![Slide image 13](assets/lect11b-enzymes/image_013.png)
+
+- *does not*
+- *change*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 8.14
+
+@body
+
+![Slide image 14](assets/lect11b-enzymes/image_014.jpg)
+
+- *Substrate*
+
+- *Active site*
+
+- *Enzyme*
+
+- *Enzyme-substrate complex*
+
+- *(a)*
+
+- *(b)*
+
+=== layout: two-panels
+
+# *Catalysis in the Active Site*
+
+@left
+
+![Slide image 15](assets/lect11b-enzymes/image_015.png)
+
+@right
+
+- In an enzymatic reaction, the substrate binds to the active site of the enzyme
+- The active site can lower an E~A~ barrier by
+  - Orienting substrates correctly
+  - Straining substrate bonds
+  - Providing a favorable microenvironment
+  - Covalently bonding to the substrate
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect11b-enzymes/image_016.jpg)
+
+- *Substrates enter*
+- *active site.*
+
+- *Substrates*
+
+- *Substrates are*
+- *held in active*
+- *site by weak*
+- *interactions.*
+
+- *1*
+
+- *2*
+
+- *Enzyme-substrate*
+- *complex*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect11b-enzymes/image_017.jpg)
+
+- *Substrates enter*
+- *active site.*
+
+- *Substrates*
+
+- *Substrates are*
+- *converted to*
+- *products.*
+
+- *Substrates are*
+- *held in active*
+- *site by weak*
+- *interactions.*
+
+- *1*
+
+- *2*
+
+- *Enzyme-substrate*
+- *complex*
+
+- *3*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect11b-enzymes/image_018.jpg)
+
+- *Substrates enter*
+- *active site.*
+
+- *Substrates*
+
+- *Substrates are*
+- *converted to*
+- *products.*
+
+- *Substrates are*
+- *held in active*
+- *site by weak*
+- *interactions.*
+
+- *1*
+
+- *2*
+
+- *Products are*
+- *released.*
+
+- *Enzyme-substrate*
+- *complex*
+
+- *Products*
+
+- *4*
+
+- *3*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 8.16-4
+
+@body
+
+![Slide image 19](assets/lect11b-enzymes/image_019.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: section
+
+# Modulation of Enzyme Activity
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 20](assets/lect11b-enzymes/image_020.jpg)
+
+Native reconstruction needed: 27 positioned diagram labels.
+
+@right
+
+- Both temperature and pH affect the reaction rate of an enzyme
+
+=== layout: one-panel
+
+# *Modulation of Enzyme Activity by pH*
+
+@body
+
+- Enzymes are sensitive to changes in pH, which can affect their activity and stability
+- Each enzyme has an optimum pH at which it functions best
+- pH changes can alter the ionization state of amino acid residues, affecting the enzyme's active site and binding properties
+
+=== layout: one-panel
+@replaceme
+
+# *What about Pepsin?*
+
+@body
+
+![Slide image 21](assets/lect11b-enzymes/image_021.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *pH*
+
+@body
+
+![Slide image 22](assets/lect11b-enzymes/image_022.png)
+
+- Because pH also influences shape and therefore reaction rate, each enzyme has an optimal pH too.
+- This falls between pH 6 - 8 for most enzymes.
+- However, digestive enzymes in the stomach are designed to work best at pH 2 while those in the intestine are optimal at pH 8, both matching their working environments.
+
+=== layout: one-panel
+
+# *Modulation of Enzyme Activity by Temperature*
+
+@body
+
+- Enzyme activity is also influenced by temperature, which can affect the rate and specificity of catalysis
+- Each enzyme has an optimum temperature range at which it functions best
+- Low temperatures can reduce enzyme activity, while high temperatures can denature enzymes, leading to loss of activity
+- Some enzymes are adapted to function at extreme temperatures, such as thermophiles or psychrophiles
+
+=== layout: one-panel
+@replaceme
+
+# *Temperature Effects*
+
+@body
+
+![Slide image 23](assets/lect11b-enzymes/image_023.jpg)
+
+- Why the shark fin shape?
+
+=== layout: one-panel
+@replaceme
+
+# *Temperature*
+
+@body
+
+![Slide image 24](assets/lect11b-enzymes/image_024.png)
+
+- As temperature increases, collisions between substrates and active sites occur more frequently
+- Thermal agitation causes the protein to denature
+- Each enzyme has an optimal temperature
+
+=== layout: one-panel
+
+# *Protein Denaturation*
+
+@body
+
+![Slide image 25](assets/lect11b-enzymes/image_025.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect11b-enzymes/image_026.png)
+
+=== layout: section
+
+# Effects on Enzymes
+
+=== layout: two-panels
+@replaceme
+
+# *Where is the cat dark and light?*
+
+@left
+
+![Slide image 27](assets/lect11b-enzymes/image_027.jpg)
+
+@right
+
+- How can we explain this coat color using enzymes?
+
+=== layout: one-panel
+@replaceme
+
+# *Where is the cat dark and light?*
+
+@body
+
+![Slide image 27](assets/lect11b-enzymes/image_027.jpg)
+
+- Point coloration in cats is a form of partial albinism resulting from a mutation in tyrosinase, an enzyme involved with melanin production.
+- The mutated enzyme is thermolabile; it fails to work at normal body temperatures, but becomes active in cooler areas of the skin.
+
+![Slide image 27](assets/lect11b-enzymes/image_023.jpg)
+
+=== layout: section
+
+# Enzyme Inhibition
+
+=== layout: one-panel
+
+# *Enzyme Control*
+
+@body
+
+- A single enzyme molecule can catalyze thousands or more reactions a second.
+- Enzymes are unaffected by the reaction and are reusable.
+- Most metabolic enzymes can catalyze a reaction in both the forward and reverse direction.
+  - The actual direction depends on the relative concentrations of products and reactants.
+  - Enzymes catalyze reactions in the direction of equilibrium.
+
+=== layout: one-panel
+
+# *Cofactors*
+
+@body
+
+- *Cofactors* are non-protein enzyme helpers
+- Cofactors may be inorganic (such as a metal in ionic form) or organic
+  - An organic cofactor is called a *coenzyme*
+  - Coenzymes include vitamins
+
+=== layout: one-panel
+
+# *The B Vitamins*
+
+@body
+
+![Slide image 28](assets/lect11b-enzymes/image_028.png)
+
+- official definition of a vitamin\: essential and required for normal human growth
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 29](assets/lect11b-enzymes/image_029.png)
+
+- Super B Complex Vitamins
+
+=== layout: two-over-one-panels
+
+# *Enzyme Inhibitors*
+
+@top-left
+
+- Enzyme inhibitors are molecules that interact with enzymes to slow down the reaction rate of the enzymes they affect
+
+@top-right
+
+![Slide image 30](assets/lect11b-enzymes/image_030.png)
+
+@bottom
+
+- Examples of inhibitors include toxins, poisons, pesticides, and antibiotics
+
+=== layout: one-panel
+
+# *Two Types of Enzyme Inhibitors*
+
+@body
+
+- [*Competitive inhibitors*]{underline=true} bind to the active site of an enzyme, competing with the substrate
+- [*Non-competitive inhibitors*]{underline=true} bind to another part of an enzyme, causing the enzyme to change shape and making the active site less effective
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect11b-enzymes/image_031.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect11b-enzymes/image_032.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect11b-enzymes/image_033.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect11b-enzymes/image_034.jpg)
+
+- *(a) Normal binding*
+
+- *(c) Noncompetitive inhibition*
+
+- *(b) Competitive inhibition*
+
+- *Noncompetitive inhibitor*
+
+- *Active site*
+
+- *Competitive*
+- *inhibitor*
+
+- *Substrate*
+
+- *Enzyme*
+
+- Fig. 8-19
+
+=== layout: two-panels
+
+# *Regulation of Enzyme Activity*
+
+@left
+
+- Chemical chaos would result if a cell&#8217;s metabolic pathways were not tightly regulated
+- A cell does this by switching on or off the genes that encode specific enzymes or by regulating the activity of enzymes
+
+@right
+
+![Slide image 35](assets/lect11b-enzymes/image_035.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways*
+
+@body
+
+![Slide image 36](assets/lect11b-enzymes/image_036.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: two-panels
+
+# *Allosteric Regulation*
+
+@left
+
+- *Allosteric regulation* may either inhibit or stimulate an enzyme&#8217;s activity
+- Allosteric regulation occurs when a regulatory molecule binds to a protein at one site and affects the protein&#8217;s function at another site
+
+@right
+
+![Slide image 37](assets/lect11b-enzymes/image_037.png)
+
+=== layout: one-panel
+
+# *Allosteric Activation and Inhibition*
+
+@body
+
+- Most allosterically regulated enzymes are made from multiple polypeptide subunits
+  - Each enzyme has active and inactive forms
+- The binding of an [*activator*]{underline=true} stabilizes the active form of the enzyme
+- The binding of an [*inhibitor*]{underline=true} stabilizes the inactive form of the enzyme
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 38](assets/lect11b-enzymes/image_038.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Allosteric Enzymes can Cooperate*
+
+@body
+
+- *Cooperativity* is a form of allosteric regulation that can amplify enzyme activity
+- In cooperativity, binding by a substrate to one active site stabilizes favorable conformational changes at all other subunits
+
+![Slide image 39](assets/lect11b-enzymes/image_039.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 8.19b
+
+@body
+
+![Slide image 40](assets/lect11b-enzymes/image_040.jpg)
+
+- *Inactive form*
+
+- *Substrate*
+
+- *Stabilized active form*
+
+- *(b) Cooperativity\: another type of allosteric activation*
+
+=== layout: one-panel
+
+# *Identification of Allosteric Regulators*
+
+@body
+
+- Allosteric regulators are attractive drug candidates for enzyme regulation
+- Inhibition of proteolytic enzymes called caspases may help management of inappropriate inflammatory responses
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 41](assets/lect11b-enzymes/image_041.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 42](assets/lect11b-enzymes/image_042.jpg)
+
+- *Caspase 1*
+
+- [*RESULTS*]{color=#56409B}
+
+- *Active form*
+
+- *Inhibitor*
+
+- *Allosterically*
+- *inhibited form*
+
+- *Inactive form*
+
+- Fig. 8-21b
+
+=== layout: multiple-choice
+
+@question
+
+You have discovered an enzyme that can catalyze two different chemical reactions. Which of the following is most likely to be correct?
+
+- A) The enzyme contains &#945;-helices and &#946;-pleated sheets.
+- B) The enzyme is subject to competitive inhibition and allosteric regulation.
+- C) Two types of allosteric regulation occur\: The binding of one molecule activates the enzyme, while the binding of a different molecule inhibits it.
+- D) Either the enzyme has two distinct active sites or the reactants involved in the two reactions are very similar in size and shape.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: section
+
+# Feedback Inhibition
+
+=== layout: one-panel
+
+# *Feedback Inhibition*
+
+@body
+
+- In *feedback inhibition*, the end product of a metabolic pathway shuts down the pathway
+- Feedback inhibition prevents a cell from wasting chemical resources by synthesizing more product than is needed
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 43](assets/lect11b-enzymes/image_043.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Feedback Inhibition*
+
+@body
+
+- The goal of this hypothetical metabolic pathway is to produce chemical D from A.
+
+- [Enzyme regulation by negative feedback inhibition is similar to the thermostat example. As an enzyme's product accumulates, it turns off the enzyme just as heat causes a thermostat to turn off the production of heat.]{color=#000099}
+
+- B and C are intermediates.
+
+- The next several slides will show how feedback inhibition regulates the amount of D produced.
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- Enzyme 1 is structured in a way that causes it to interact with D. When the amount of D increases, the enzyme stops functioning.
+
+- C and D will decrease because
+- &#8226; B is needed to produce C and
+- &#8226; C is needed to produce D.
+
+- The amount of B in the cell will decrease if enzyme 1 is inhibited.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- When the amount of D drops, enzyme 1 will no longer be inhibited by it.
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- B, C, and D can now be synthesized.
+
+=== layout: one-panel
+@replaceme
+
+# *Feedback Inhibition*
+
+@body
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- As D begins to increase, it inhibits enzyme 1 again and the cycle repeats itself.
+
+=== layout: one-panel
+
+# Figure 8.UN06
+
+@body
+
+![Slide image 44](assets/lect11b-enzymes/image_044.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect11b-enzymes/image_045.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways - All Organisms*
+
+@body
+
+![Slide image 46](assets/lect11b-enzymes/image_046.png)
+
+- [_https\://www.genome.jp/pathway/map01100_](https://www.genome.jp/pathway/map01100)
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways &#8211; Human Only*
+
+@body
+
+![Slide image 47](assets/lect11b-enzymes/image_047.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: one-panel
+
+# *Goals for Chapter 8*
+
+@body
+
+- Distinguish between the following pairs of terms\:
+  - catabolic and anabolic pathways
+  - kinetic and potential energy
+  - exergonic and endergonic reactions
+- 2 Laws of Thermodynamics and their relation to living organisms
+- How cells obtain the energy to do cellular work (Free energy)
+- How ATP performs cellular work
+- Activation energy is necessary to initiate a spontaneous reaction
+- Mechanisms by which enzymes lower activation energy
+- Allosteric regulators can inhibit or stimulate the activity of an enzyme
+
+=== layout: one-panel
+
+# *Chapter 8 Summary*
+
+@body
+
+- Distinguish between the following pairs of terms\: catabolic and anabolic pathways; kinetic and potential energy; open and closed systems; exergonic and endergonic reactions
+- In your own words, explain the second law of thermodynamics and explain why it is not violated by living organisms
+- Explain in general terms how cells obtain the energy to do cellular work
+
+=== layout: one-panel
+
+# *Chapter 8 Summary*
+
+@body
+
+- Explain how ATP performs cellular work
+- Explain why an investment of activation energy is necessary to initiate a spontaneous reaction
+- Describe the mechanisms by which enzymes lower activation energy
+- Describe how allosteric regulators may inhibit or stimulate the activity of an enzyme
+
+=== layout: section
+@replaceme
+
+# THE END

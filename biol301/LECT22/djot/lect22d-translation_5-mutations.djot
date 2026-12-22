@@ -1,0 +1,376 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 22D*
+
+@body
+
+- Mutations
+- Chapter 17 (part 2)
+- Dr. Neil Voss
+- April 11, 2024
+
+=== layout: section
+
+# 17.5 Effects of Mutations
+
+=== layout: section
+
+# How do you define mutation? What is a mutation?
+
+=== layout: one-panel
+
+# *Mutations affect protein* *function*
+
+@body
+
+- *Mutations* are changes in the genetic material of a cell or virus
+- *Point mutations* are chemical changes in just one base pair of a gene
+- The change of a single nucleotide in a DNA template strand can lead to the production of an abnormal protein
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect22d-translation_5-mutations/image_001.jpg)
+
+Native reconstruction needed: 38 positioned diagram labels.
+
+- Fig. 17-22
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 2](assets/lect22d-translation_5-mutations/image_002.png)
+
+@right
+
+![Slide image 3](assets/lect22d-translation_5-mutations/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Every &#8220;letter&#8221; is important*
+
+@body
+
+![Slide image 4](assets/lect22d-translation_5-mutations/image_004.jpg)
+
+- A single amino acid change changes the shape of an important protein and is the cause of sickle cell anemia
+
+![Slide image 5](assets/lect22d-translation_5-mutations/image_005.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect22d-translation_5-mutations/image_006.jpg)
+
+=== layout: one-panel
+
+# *Types of Point Mutations*
+
+@body
+
+- Point mutations within a gene can be divided into two general categories
+  - 1. Base-pair substitutions
+  - 2. Base-pair insertions or deletions
+- [Which type of mutation would be more problematic?]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+True or False? A mutation always causes a mutant phenotype.
+
+- A)	true
+- B)	false
+- C)	cannot be determined
+
+@answer
+
+[Answer\: B, silent mutations and minor missense mutations are normally fine]{color=red}
+
+=== layout: one-panel
+
+# *Base-Pair Substitutions*
+
+@body
+
+- A *base-pair substitution* replaces one nucleotide and its partner with another pair of nucleotides. There are three types\:
+- [*Silent mutations*]{color=green} have no effect on the amino acid produced by a codon because of redundancy in the genetic code
+- [*Missense mutations*]{color=purple} still code for an amino acid, but not necessarily the right amino acid
+- [*Nonsense mutations*]{color=red} change an amino acid codon into a stop codon, nearly always leading to a nonfunctional protein
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect22d-translation_5-mutations/image_007.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect22d-translation_5-mutations/image_008.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect22d-translation_5-mutations/image_009.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Insertions and Deletions*
+
+@body
+
+- *Insertions* and *deletions* are additions or losses of nucleotide pairs in a gene
+- These mutations have a disastrous effect on the resulting protein more often than substitutions do
+- Insertion or deletion of nucleotides may alter the [_reading frame_]{underline=true}, producing a *frameshift mutation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect22d-translation_5-mutations/image_010.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect22d-translation_5-mutations/image_011.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect22d-translation_5-mutations/image_012.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect22d-translation_5-mutations/image_013.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect22d-translation_5-mutations/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect22d-translation_5-mutations/image_015.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect22d-translation_5-mutations/image_016.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect22d-translation_5-mutations/image_017.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Describe the understanding of the relationship between genes and enzymes
+- Briefly explain how information flows from gene to protein
+- Compare transcription and translation in bacteria and eukaryotes
+- Explain what it means to say that the genetic code is redundant and unambiguous
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Online resources\:
+  - [https\://youtu.be/OaQan4O0K\_Q](https://youtu.be/OaQan4O0K_Q)
+    - Star Wars Molecular Translation
+  - [https\://youtu.be/T5gEIViVAPw](https://youtu.be/T5gEIViVAPw)
+    - The DNA Song (Parody of Fetty Wap - Trap Queen)
+  - [https\://youtu.be/TfYf\_rPWUdY](https://youtu.be/TfYf_rPWUdY)
+
+=== layout: one-panel
+
+
+@body
+
+- Include the following terms in a description of [transcription]{underline=true}\: mRNA, RNA polymerase, exons, poly A tail, 5&prime; cap, the promoter, the terminator, the transcription unit, initiation, elongation, termination, and introns
+- Include the following terms in a description of [translation]{underline=true}\: tRNA, ribosomes, initiation, elongation, and termination
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect22d-translation_5-mutations/image_018.jpg)
+
+- *Transcription unit*
+
+- *RNA polymerase*
+
+- *Promoter*
+
+- *RNA transcript*
+
+- *5&prime;*
+
+- *5&prime;*
+
+- *3&prime;*
+
+- *3&prime;*
+
+- *3&prime;*
+
+- *5&prime;*
+
+- *Template strand of DNA*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect22d-translation_5-mutations/image_019.jpg)
+
+- *Pre-mRNA*
+
+- *mRNA*
+
+- *Poly-A tail*
+
+- *5&prime; Cap*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect22d-translation_5-mutations/image_020.jpg)
+
+- *tRNA*
+
+- *Polypeptide*
+
+- *Amino acid*
+
+- *E*
+
+- *A*
+
+- *Anti-codon*
+
+- *Ribosome*
+
+- *mRNA*
+
+- *Codon*
+
+=== layout: multiple-choice
+
+@question
+
+Which characteristic of the genetic code lowers the likelihood of mutation leading to a change of enzyme function?
+
+- A)	universality
+- B)	redundancy
+- C)	triplet codons
+- D)	unambiguous
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+A frameshift mutation
+
+- A)	replaces one amino acid with another.
+- B)	removes part of the protein.
+- C)	introduces a section of amino acids not normally found.
+- D)	joins two different proteins.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+A point mutation that changes a codon specifying an amino acid into a stop codon is called a
+
+- A)	missense mutation.
+- B)	nonsense mutation.
+- C)	frameshift mutation.
+- D)	deletion mutation.
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,657 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 6C*
+
+@body
+
+- Cellular Microscopy (2)
+- Chapter 6
+- Dr. Neil Voss
+- Feb 1, 2024
+
+=== layout: section
+
+# How do we look at cells?
+
+=== layout: section
+
+# Microscopy
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect06c-cells_2-microscopy/image_001.jpg)
+
+- *10 m*
+
+- *1 m*
+
+- *0.1 m*
+
+- *1 cm*
+
+- *1 mm*
+
+- *100 &#181;m*
+
+- *Human egg*
+
+- *Frog egg*
+
+- *Chicken egg*
+
+- *Length of some nerve and muscle cells*
+
+- *Human height*
+
+- *Unaided eye*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect06c-cells_2-microscopy/image_002.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+- *Light microscopy*
+
+- *Electron microscopy*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *The Scale of Biological Structures*
+
+- [[*http\://www.jic.ac.uk/microscopy/images/scale.gif*](http://www.jic.ac.uk/microscopy/images/scale.gif)]{color=#009999 underline=true}
+
+![Slide image 3](assets/lect06c-cells_2-microscopy/image_003.png)
+
+=== layout: one-panel
+
+# *Key Microscopy Terms*
+
+@body
+
+- The quality of an image depends on
+  - [*Magnification*]{underline=true}, the ratio of an object&#8217;s image size to its real size
+  - [*Resolution*]{underline=true}, the measure of the clarity of the image, or the minimum distance of two distinguishable points
+  - [*Contrast*]{underline=true}, visible differences in parts of the sample
+
+=== layout: section
+
+# Light Microscopes
+
+=== layout: two-panels
+
+# *Light Microscopy*
+
+@left
+
+- Scientists use microscopes to visualize cells too small to see with the naked eye
+- In a *light microscope (LM)*, visible light passes through a specimen and then through glass lenses, which magnify the image
+
+@right
+
+![Slide image 4](assets/lect06c-cells_2-microscopy/image_004.png)
+
+=== layout: one-panel
+
+# *Labeling Samples*
+
+@body
+
+- LMs can magnify effectively to about 1,000 times the size of the actual specimen
+- Various techniques enhance contrast and enable cell components to be [*stained*]{underline=true} or [*labeled*]{underline=true}
+- Most subcellular structures, including *organelles* (membrane-enclosed compartments), are too small to be resolved by an LM
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect06c-cells_2-microscopy/image_005.jpg)
+
+- *Brightfield*
+- *(unstained specimen)*
+
+- *Brightfield*
+- *(stained specimen)*
+
+- *Phase-contrast*
+
+- *Differential-*
+- *interference-contrast*
+- *(Nomarski)*
+
+- *Light Microscopy (LM)*
+
+- *50 &#181;m*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect06c-cells_2-microscopy/image_006.jpg)
+
+- *(a) Brightfield (unstained*
+- *specimen)*
+
+- *(b) Brightfield (stained*
+- *specimen)*
+
+- [*TECHNIQUE*]{color=#005472}
+
+- [*RESULTS*]{color=#005472}
+
+- *50 &#181;m*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect06c-cells_2-microscopy/image_007.jpg)
+
+- *(c) Phase-contrast*
+
+- *(d) Differential-interference-*
+- *contrast (Nomarski)*
+
+- [*TECHNIQUE*]{color=#005472}
+
+- [*RESULTS*]{color=#005472}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect06c-cells_2-microscopy/image_008.jpg)
+
+- *(e) Fluorescence*
+
+- [*TECHNIQUE*]{color=#553F90}
+
+- [*RESULTS*]{color=#553F90}
+
+- *50 &#181;m*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Recent advances in light microscopy
+  - Confocal microscopy and deconvolution microscopy provide sharper images of three-dimensional tissues and cells
+  - New techniques for labeling cells improve resolution
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect06c-cells_2-microscopy/image_009.jpg)
+
+- *(f)  Confocal*
+
+- [*TECHNIQUE*]{color=#553F90}
+
+- [*RESULTS*]{color=#553F90}
+
+- *50 &#181;m*
+
+- Confocal microscopy is an optical imaging technique used to increase [*resolution and contrast*]{underline=true} of a micrograph.
+- It uses a special pinhole technique to eliminate out-of-focus areas in [*thicker*]{underline=true} specimens.
+
+=== layout: two-panels
+
+# *Confocal Light Microscope*
+
+@left
+
+![Slide image 10](assets/lect06c-cells_2-microscopy/image_010.png)
+
+@right
+
+![Slide image 11](assets/lect06c-cells_2-microscopy/image_011.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect06c-cells_2-microscopy/image_012.jpg)
+
+- *Super-resolution Light*
+- *Microscope*
+
+- *1 &#61549;m*
+
+![Slide image 13](assets/lect06c-cells_2-microscopy/image_013.png)
+
+![Slide image 14](assets/lect06c-cells_2-microscopy/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect06c-cells_2-microscopy/image_015.png)
+
+- A newspaper ad for a local toy store indicates that an inexpensive toy microscope available for a small child is able to magnify specimens nearly as much as the more costly microscope available in your college lab.
+- What is the primary reason for the price difference?
+  - A) The toy microscope does not have the same fine control for focus of the specimen.
+  - B) The toy microscope magnifies a good deal, but has low resolution and therefore poor quality images.
+  - C) The college microscope produces greater contrast in the specimens.
+  - D) The toy microscope usually uses a different wavelength of light source.
+
+- [Answer\: B]{color=red}
+
+=== layout: section
+
+# Electron Microscopes
+
+=== layout: one-panel
+
+# *Electron Microscopes*
+
+@body
+
+- Two basic types of *electron microscopes (EMs)* are used to study subcellular structures
+- [*Scanning electron microscopes (SEMs)*]{color=red} focus a beam of electrons onto the surface of a specimen
+  - providing images that look 3-D
+- [*Transmission electron microscopes (TEMs)*]{color=green} focus a beam of electrons through a specimen
+  - TEMs are used mainly to study the internal structure of cells
+
+=== layout: two-panels
+@replaceme
+
+# *Transmission Electron Microscopy*
+
+@left
+
+- Capable of looking at very small things
+- Light microscope have maximal resolution of about 200&#160;nm (bacteria)
+- Electron microscopes have a limiting resolution of about 0.2&#160;nm (atoms)
+- This 1000x difference allows for visualization at the atomic level
+
+@right
+
+![Slide image 16](assets/lect06c-cells_2-microscopy/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect06c-cells_2-microscopy/image_016.jpg)
+
+- [Electron gun]{color=#414141}
+
+- [Viewing screen]{color=#414141}
+
+- [Sample loading area]{color=#414141}
+
+- [Controls]{color=#414141}
+
+- [Camera]{color=#414141}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect06c-cells_2-microscopy/image_017.jpg)
+
+=== layout: two-over-one-panels
+
+# *FEI Titan Krios*
+
+@top-left
+
+![Slide image 18](assets/lect06c-cells_2-microscopy/image_018.png)
+
+@top-right
+
+![Slide image 19](assets/lect06c-cells_2-microscopy/image_019.png)
+
+@bottom
+
+- [https\://semc.nysbc.org/instrumentation/](https://semc.nysbc.org/instrumentation/)
+
+=== layout: one-panel
+@replaceme
+
+# *FEI Titan Krios*
+
+@body
+
+![Slide image 19](assets/lect06c-cells_2-microscopy/image_018.png)
+
+![Slide image 19](assets/lect06c-cells_2-microscopy/image_019.png)
+
+- [https\://semc.nysbc.org/instrumentation/](https://semc.nysbc.org/instrumentation/)
+
+![Slide image 20](assets/lect06c-cells_2-microscopy/image_020.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect06c-cells_2-microscopy/image_021.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect06c-cells_2-microscopy/image_022.jpg)
+
+- *(a) Scanning electron*
+- *microscopy (SEM)*
+
+- [*TECHNIQUE*]{color=#005472}
+
+- [*RESULTS*]{color=#005472}
+
+- *(b) Transmission electron*
+- *microscopy (TEM)*
+
+- *Cilia*
+
+- *Longitudinal*
+- *section of*
+- *cilium*
+
+- *Cross section*
+- *of cilium*
+
+- *1 &#181;m*
+
+- *1 &#181;m*
+
+- [SURFACE PICTURE]{color=green}
+
+- [GOES THROUGH THE SAMPLE]{color=green}
+
+=== layout: one-panel
+@replaceme
+
+# *Which Image is SEM?*
+
+@body
+
+![Slide image 23](assets/lect06c-cells_2-microscopy/image_023.png)
+
+- A.
+
+- B.
+
+=== layout: one-panel
+
+# *Fruit fly brain*
+
+@body
+
+![Slide image 24](assets/lect06c-cells_2-microscopy/image_024.png)
+
+=== layout: two-panels
+
+# *Massive Serial Section*
+
+@left
+
+- 100 x 80 x 23 micrometers in size
+- 459 sections
+- 77,000 images
+- 184 hours
+
+@right
+
+![Slide image 25](assets/lect06c-cells_2-microscopy/image_025.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect06c-cells_2-microscopy/image_026.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Incredible detail*
+
+@body
+
+![Slide image 27](assets/lect06c-cells_2-microscopy/image_027.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Stack the images to create a 3D volume*
+
+@body
+
+![Slide image 28](assets/lect06c-cells_2-microscopy/image_028.png)
+
+- [http\://www.janelia.org/team-project/fly-em](http://www.janelia.org/team-project/fly-em)
+
+=== layout: multiple-choice
+
+@question
+
+What is the reason that a modern transmission electron microscope (TEM) can resolve biological images to the sub-nanometer level, as opposed to tens of nanometers achievable for the best super-resolution light microscope?
+
+- A) The focal length of the electron microscope is significantly longer.
+- B) Contrast is enhanced by staining with atoms of heavy metal.
+- C) Electron beams have much shorter wavelengths than visible light.
+- D) The electron microscope has a much greater ratio of image size to real size.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: section
+
+# The Structure of Cells
+
+=== layout: section
+
+# What are some basic features of ALL cells? (including _bacteria, plant, and animal cells_)
+
+=== layout: one-panel
+
+# *Prokaryotic and Eukaryotic Cells*
+
+@body
+
+- Basic features of all cells\:
+  - [Cell membrane]{color=red} &#8211; plasma membrane or cell wall
+  - [Cytosol]{color=red} &#8211;&#160;semifluid substance called
+  - [Chromosomes]{color=red} &#8211; carry genes
+  - [Ribosomes]{color=red} &#8211; make proteins
+
+=== layout: section
+
+# What are some basic features of prokaryotic cells?
+
+=== layout: one-panel
+
+# *Prokaryotic cells*
+
+@body
+
+- [_No nucleus_]{color=red}
+- DNA in an unbound region called the [nucleoid]{color=red}
+- [_No membrane-bound organelles_]{color=red}
+- [Cytoplasm]{color=red} bound by the plasma membrane
+
+=== layout: two-panels
+
+# *Prokaryotic (Simple) Cells*
+
+@left
+
+- Early life forms were prokaryotic, adapting to the extreme environments of early Earth
+  - Greek\: _Pro-_ = before, and _-karyon_ = nut or kernel, i.e., nucleus
+
+@right
+
+![Slide image 29](assets/lect06c-cells_2-microscopy/image_029.png)
+
+=== layout: two-panels
+
+# *Prokaryotic (Simple) Cells*
+
+@left
+
+![Slide image 29](assets/lect06c-cells_2-microscopy/image_029.png)
+
+@right
+
+- Prokaryotic cells have [no internal compartments]{underline=true},
+  - the only organelle is genetic material
+- Today, they survive as bacteria and archaebacteria
+  - No membrane-bound organelles
+  - [they have no nucleus]{underline=true}
+  - their genetic material floats in their cytoplasm, anchored at one spot to the cell membrane called the [nucleoid]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 30](assets/lect06c-cells_2-microscopy/image_030.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: section
+
+# What are some basic features of eukaryotic cells?
+
+=== layout: one-panel
+
+# *Eukaryotic cells*
+
+@body
+
+- [DNA in a nucleus]{color=red} that is bounded by a membranous nuclear envelope
+- [Membrane-bound organelles]{color=red}
+- [Cytoplasm]{color=red} in the region between the plasma membrane and nucleus
+- Generally [much larger]{color=red} than prokaryotic cells
+
+=== layout: two-panels
+
+# *Eukaryotic (Complex) Cells*
+
+@left
+
+![Slide image 31](assets/lect06c-cells_2-microscopy/image_031.jpg)
+
+@right
+
+- Eukaryotic cells have a nucleus and organelles
+  - Greek\: Eu- = good, and -karyon = nut or kernel, i.e., nucleus
+  - All plant, animal, and fungal cells are eukaryotic
+
+=== layout: one-panel
+
+# *Plasma Membrane*
+
+@body
+
+- The plasma membrane is a selective barrier that allows sufficient passage of oxygen, nutrients, and waste to service the volume of every cell
+- The general structure of a biological membrane is a double layer of phospholipids
+
+=== layout: one-panel
+
+# *The Cell Membrane*
+
+@body
+
+![Slide image 32](assets/lect06c-cells_2-microscopy/image_032.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 33](assets/lect06c-cells_2-microscopy/image_033.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect06c-cells_2-microscopy/image_034.jpg)
+
+Native reconstruction needed: 28 positioned diagram labels.
+
+- *Animal Cells*
+
+- *Fungal Cells*
+
+- *Plant Cells*
+
+- *Unicellular*
+- *Eukaryotes*
+
+- *10 &#956;m*
+
+- *5 &#956;m*
+
+- *5 &#956;m*
+
+- *1 &#956;m*
+
+- *8 &#956;m*
+
+=== layout: multiple-choice
+
+@question
+
+All of the following are part of a prokaryotic cell EXCEPT \_\_\_\_\_.
+
+- A) a cell wall
+- B) a plasma membrane
+- C) ribosomes
+- D) mitochondria
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

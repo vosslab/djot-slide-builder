@@ -1,0 +1,158 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 5D*
+
+@body
+
+- Intro to Kinetics
+- Chapter 6
+- Dr. Neil Voss
+- Feb 26, 2026
+
+=== layout: one-panel
+
+# *Two Opposed Properties of Reactions*
+
+@body
+
+- *Reaction Thermodynamics*
+  - Ratio of product and substrates, equilibrium
+  - Determined by [Free Energy]{underline=true} &#8211; a combination of enthalpy and entropy
+- *Reaction Rate* (Kinetics)
+  - How fast is equilibrium approached?
+  - Controlled by catalysts and enzymes
+
+=== layout: section
+
+# What is catalysis? How does enzyme catalysis work to make reactions faster?
+
+=== layout: section
+
+# Enzymes catalyze reactions by lowering activation barrier &#8211; they stabilize the transition state
+
+=== layout: section
+
+# What is a transition state?
+
+=== layout: one-panel
+@replaceme
+
+# *Transition States*
+
+@body
+
+![Slide image 1](assets/lect05d-kinetics_intro/image_001.jpg)
+
+- [*Inhibitor*]{color=red}
+
+- Transition state &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect05d-kinetics_intro/image_002.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Enzymes*
+
+@left
+
+- cannot alter the equilibrium (K'~eq~) of the reaction
+  - the equilibrium is only dependent on the free energy difference between reactants and products
+- enzyme facilitate the formation of the transition state
+  - catalysis is all about the transition state
+- Virtually every cellular reaction is catalyzed
+
+@right
+
+![Slide image 3](assets/lect05d-kinetics_intro/image_003.jpg)
+
+![Slide image 4](assets/lect05d-kinetics_intro/image_004.png)
+
+- *does not*
+- *change*
+
+=== layout: two-panels
+
+# *Catalysis in the Active Site*
+
+@left
+
+![Slide image 5](assets/lect05d-kinetics_intro/image_005.png)
+
+@right
+
+- In an enzymatic reaction, the substrate binds to the active site of the enzyme
+- The active site can lower an E~A~ barrier by
+  - Orienting substrates correctly
+  - Straining substrate bonds
+  - Providing a favorable microenvironment
+  - Covalently bonding to the substrate
+
+=== layout: two-over-one-panels
+
+# *Active Sites*
+
+@top-left
+
+- 3D cleft or crevice
+- Small part of total protein volume
+- Unique micro-environments
+
+@top-right
+
+- Substrates bind by multiple weak interactions
+- Specificity depends on arrangement of atoms
+
+@bottom
+
+![Slide image 6](assets/lect05d-kinetics_intro/image_006.png)
+
+=== layout: section
+
+# Enzymes speed up reactions
+
+=== layout: one-panel
+@replaceme
+
+# *Enzymes speed up reactions*
+
+@body
+
+![Slide image 7](assets/lect05d-kinetics_intro/image_007.png)
+
+- Even if &#916;G is a very large negative value,
+- it can take a long time to occur
+
+=== layout: one-panel
+
+# *Enzymes speed up reactions*
+
+@body
+
+![Slide image 8](assets/lect05d-kinetics_intro/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *How does enzyme lower activation barrier?*
+
+@body
+
+- Enzymes catalyze reactions by lowering activation barrier
+- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+
+![Slide image 8](assets/lect05d-kinetics_intro/image_001.jpg)
+
+![Slide image 8](assets/lect05d-kinetics_intro/image_004.png)
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,354 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 16B*
+
+@body
+
+- Cell Communication
+- Part 5\: Cell Death
+- Chapter 11
+- Dr. Neil Voss
+- March 19, 2024
+
+=== layout: two-panels
+
+# *Cell Death*
+
+@left
+
+- Cell death is the event of a biological cell ceasing to carry out its functions.
+- This may be the result of the natural process of old cells dying and being replaced by new ones
+- may result from such factors as\:
+  - disease, localized injury, or the death of the organism of which the cells are part.
+
+@right
+
+![Slide image 1](assets/lect16b-cell_comm_5-cell_death/image_001.png)
+
+=== layout: one-panel
+
+# *Three Types of Cell Death*
+
+@body
+
+- Cell Death can be [intentional programmed cell death (PCD)]{color=orange} or [unintentional due to damage]{color=green}.
+- [Apoptosis]{color=purple} (type I cell-death) &#8211; [extracellular]{color=purple} programmed cell death (PCD)
+- [Autophagy]{color=red} (type II cell-death) &#8211; [cytoplasmic]{color=red} programmed cell death (PCD)
+- [Necrosis]{color=green} &#8211; cell that has been [badly damaged]{color=green} through external forces
+
+=== layout: one-panel
+
+# *Autophagy*
+
+@body
+
+- [Autophagy]{color=red underline=true} (type II cell-death) &#8211; programmed cell death (PCD) that occurs in the [cytoplasm]{color=red} of the cell.
+- Large vacuoles that eat away organelles in a specific sequence prior to the destruction of the nucleus.
+
+![Slide image 2](assets/lect16b-cell_comm_5-cell_death/image_002.png)
+
+=== layout: two-panels
+
+# *Necrosis*
+
+@left
+
+![Slide image 3](assets/lect16b-cell_comm_5-cell_death/image_003.png)
+
+@right
+
+- Necrosis &#8211; cell that has been badly damaged through external forces
+- The cell undergoes swelling followed by [uncontrolled rupture]{color=green} of the cell membrane with [cell contents being expelled.]{color=green}
+  - These cell contents often then go on to cause inflammation in nearby cells
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect16b-cell_comm_5-cell_death/image_004.png)
+
+=== layout: section
+
+# Apoptosis
+
+=== layout: two-panels
+
+# *Apoptosis*
+
+@left
+
+![Slide image 5](assets/lect16b-cell_comm_5-cell_death/image_005.png)
+
+@right
+
+- [*Apoptosis*]{color=purple underline=true} is programmed cell death (PCD) or controlled cell suicide
+- A cell is [chopped and packaged into vesicles]{color=purple} that are digested by scavenger cells
+- Apoptosis [*prevents enzymes from leaking out*]{color=purple underline=true} of a dying cell and [*damaging neighboring cells*]{color=purple underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect16b-cell_comm_5-cell_death/image_006.jpg)
+
+- *2 &#181;m*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect16b-cell_comm_5-cell_death/image_007.jpg)
+
+- *2 &#181;m*
+
+=== layout: one-panel
+
+# *Apoptosis in the Soil Worm* *_C. elegans_*
+
+@body
+
+- Apoptosis is important in shaping an organism during embryonic development
+- The role of apoptosis in embryonic development was studied in _Caenorhabditis elegans_
+- In _C. elegans_, apoptosis results when proteins that &#8220;accelerate&#8221; apoptosis override those that &#8220;put the brakes&#8221; on apoptosis
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect16b-cell_comm_5-cell_death/image_008.jpg)
+
+- *Ced-9 protein (active)* *_inhibits_* *Ced-4 activity*
+
+- *Mitochondrion*
+
+- *Receptor for death- signaling molecule*
+
+- *(a) No death signal*
+
+- *Ced-4*
+
+- *Ced-3*
+
+- *Inactive proteins*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect16b-cell_comm_5-cell_death/image_009.jpg)
+
+- *(b) Death signal*
+
+- *Death- signaling molecule*
+
+- *Ced-9 (inactive)*
+
+- *Active Ced-4*
+
+- *Active Ced-3*
+
+- *Cell*
+- *forms blebs*
+
+- *Other proteases*
+
+- *Nucleases*
+
+- *Activation cascade*
+
+=== layout: one-panel
+
+# *Apoptotic Pathways and their Signals*
+
+@body
+
+- *Caspases* are the main proteases (enzymes that cut up proteins) that carry out apoptosis
+- Apoptosis can be triggered by
+  - An extracellular death-signaling ligand
+  - DNA damage in the nucleus
+  - Protein misfolding in the endoplasmic reticulum
+
+=== layout: one-panel
+
+# *Apoptosis*
+
+@body
+
+- Apoptosis evolved early in animal evolution and is essential for the development and maintenance of all animals
+- Apoptosis may be involved in some diseases (for example, Parkinson&#8217;s and Alzheimer&#8217;s); interference with apoptosis may contribute to some cancers
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+![Slide image 10](assets/lect16b-cell_comm_5-cell_death/image_010.jpg)
+
+- *Interdigital tissue*
+
+- *1 mm*
+
+- *Cells undergoing apoptosis*
+
+- *Space between digits*
+
+@bottom
+
+- apoptosis is a normal part of development of hands and feet in humans (and paws in other mammals)
+
+=== layout: multiple-choice
+
+@question
+
+One of the important outcomes of apoptosis is protection of neighboring cells. Which of the following is responsible?
+
+- A. cell shrinkage and blebbing (bulging)
+- B. destruction of the cell&#8217;s DNA
+- C. formation of numerous vesicles to be digested
+- D. action of tyrosine kinases
+- E. activation of specific proteins
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: multiple-choice
+@replaceme
+
+@question
+
+- [*Cancer and Apoptosis*]{color=#D1300D} *How could cancer result from a defect in apoptosis?* A) Decreased apoptosis allows damaged cells to accumulate and form tumors.
+- B) Increased apoptosis prevents DNA repair, promoting cancerous mutations.
+- C) Decreased apoptosis reduces cell division, preventing tumor formation.
+- D) Increased apoptosis promotes excessive cell death, favoring cancerous cells.
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: section
+
+# Chapter 11 Summary
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Describe the nature of a ligand-receptor interaction and state how such interactions initiate a signal-transduction system
+- Compare and contrast G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels
+- List two advantages of a multistep pathway in the transduction stage of cell signaling
+- Explain how an original signal molecule can produce a cellular response when it may not even enter the target cell
+
+=== layout: one-panel
+
+
+@body
+
+- Define the term _second messenger_; briefly describe the role of these molecules in signaling pathways
+- Explain why different types of cells may respond differently to the same signal molecule
+- Describe the role of apoptosis in normal development and degenerative disease in vertebrates
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following best describes a signal transduction pathway?
+
+- A. binding of a signal molecule to a cell protein
+- B. catalysis mediated by an enzyme
+- C. sequence of changes in a series of molecules resulting in a response
+- D. binding of a ligand on one side of a membrane that results in a change on the other side
+- E. the cell&#8217;s detection of a chemical or mechanical stimulus
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# Without consulting the figure in your text, describe what is happening at each of the stages labeled 2 through 5.
+
+@body
+
+![Slide image 11](assets/lect16b-cell_comm_5-cell_death/image_011.jpg)
+
+=== layout: multiple-choice
+
+@question
+
+In the context of cell communication, what is the main function of a primary messenger ligand?
+
+- a) Synthesis of second messengers
+- b) Activation of receptor proteins
+- c) Phosphorylation of target proteins
+- d) Transport of signaling molecules
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+What is the primary function of a kinase enzyme in signal transduction pathways?
+
+- a) Phosphorylation of target proteins
+- b) Hydrolyzing ATP into ADP
+- c) Catalyzing redox reactions
+- d) Binding to ligands
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+G-protein coupled receptors (GPCRs) are associated with which type of second messenger?
+
+- a) cAMP
+- b) IP~3~
+- c) Calcium ions
+- d) DAG
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: multiple-choice
+@replaceme
+
+@question
+
+Which type of cell signaling involves the release of signaling molecules, known as hormones, into the bloodstream to reach target cells located at a far away distance from the signaling cell?
+
+- a) Paracrine signaling
+- b) Autocrine signaling
+- c) Gap junction and plasmodesmata signaling
+- d) Synaptic signaling
+- e) Endocrine signaling
+
+@answer
+
+[Answer\: E]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

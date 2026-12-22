@@ -2,6 +2,8 @@
 
 - Managers work from local files. The repository owner handles all Git and GitHub operations.
 - Use `source source_me.sh && python3 ...` and `source source_me.sh && python3 -m pytest tests/`.
+- ALL LibreOffice-capable and soffice commands MUST be run `sandbox_permissions="require_escalated"`
+  no exceptions
 - Run LibreOffice-capable commands via repository scripts with `sandbox_permissions="require_escalated"`.
   Use `soffice --headless --norestore --convert-to`.
 - This folder syncs through Synology Drive. Keep temporary files in root `_temp/`.

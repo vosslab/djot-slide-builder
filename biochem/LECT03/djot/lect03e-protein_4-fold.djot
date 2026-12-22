@@ -1,0 +1,450 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 3E*
+
+@body
+
+- Proteins (4&#176;)
+- Chapter 4
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: section
+
+# Quaternary Structure (more than one polypeptide)
+
+=== layout: one-panel
+@replaceme
+
+# *Quaternary structure consists of multiple polypeptides*
+
+@body
+
+![Slide image 1](assets/lect03e-protein_4-fold/image_001.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect03e-protein_4-fold/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Terminology for multi-subunit proteins*
+
+@body
+
+- Multimer
+  - 2-200+ subunits
+- Oligomer
+  - 3-8 subunits
+  - (_e.g._, Hemoglobin = 4 subunits)
+- Dimer
+  - Exactly 2 subunits
+  - &#8220;_homodimer_&#8221; &#8211; identical subunits
+  - &#8220;_heterodimer_&#8221; &#8211; different subunits
+- Trimer, Tetramer, Pentamer, Hexamer, _etc._
+  - GroEL = homotetradecamer or homo 14-mer
+
+=== layout: section
+
+# The Protein Data Bank
+
+=== layout: one-panel
+
+# *The Protein Data Bank*
+
+@body
+
+- A collection of protein structure that are freely available to download
+- Basically a file with a bunch of X,Y,Z coordinates for atoms
+- Contains detailed documentation about the type of protein, links to sequence and gene information.
+- New structures are uploaded all the time...
+
+=== layout: one-panel
+
+# [*http\://www.pdb.org/pdb*](http://www.pdb.org/pdb)
+
+@body
+
+![Slide image 3](assets/lect03e-protein_4-fold/image_003.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect03e-protein_4-fold/image_004.png)
+
+- [http\://pdbbeta.rcsb.org/pdb/education\_discussion/molecule\_of\_the\_month/poster\_full.pdf](http://pdbbeta.rcsb.org/pdb/education_discussion/molecule_of_the_month/poster_full.pdf)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect03e-protein_4-fold/image_005.png)
+
+- [http\://pdbbeta.rcsb.org/pdb/education\_discussion/molecule\_of\_the\_month/poster\_full.pdf](http://pdbbeta.rcsb.org/pdb/education_discussion/molecule_of_the_month/poster_full.pdf)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect03e-protein_4-fold/image_006.png)
+
+- [http\://pdbbeta.rcsb.org/pdb/education\_discussion/molecule\_of\_the\_month/poster\_full.pdf](http://pdbbeta.rcsb.org/pdb/education_discussion/molecule_of_the_month/poster_full.pdf)
+
+=== layout: title-only
+@replaceme
+
+# *Total Number of Structures*
+
+=== layout: title-only
+@replaceme
+
+# *Number of New Structures*
+
+=== layout: title-only
+@replaceme
+
+# *Log Scale*
+
+=== layout: one-panel
+@replaceme
+
+# *PDB file format*
+
+@body
+
+- ATOM      1  N   THR A 271     -17.887  -1.322   1.771  1.00 20.00
+- ATOM      2  CA  THR A 271     -16.644  -0.698   1.297  1.00 20.00
+- ATOM      3  C   THR A 271     -15.624  -1.523   0.512  1.00 20.00
+- ATOM      4  O   THR A 271     -14.417  -1.243   0.544  1.00 20.00
+- ATOM      5  CB  THR A 271     -15.920  -0.126   2.533  1.00 20.00
+- ATOM      6  OG1 THR A 271     -16.855   0.792   3.090  1.00 20.00
+- ATOM      7  CG2 THR A 271     -14.638   0.579   2.174  1.00 20.00
+- ATOM      8  N   LEU A 272     -16.124  -2.528  -0.182  1.00 20.00
+- ATOM      9  CA  LEU A 272     -15.252  -3.405  -0.978  1.00 20.00
+- ATOM     10  C   LEU A 272     -13.827  -2.860  -1.083  1.00 20.00
+- ATOM     11  O   LEU A 272     -12.971  -3.448  -1.763  1.00 20.00
+- ...continued
+- ATOM    847  CD2 LEU A 387       3.861   1.117 -20.916  1.00 20.00
+
+- [*atom number*]{color=#FF3333}*,* [*atom name*]{color=#FF6600}*,* [*amino acid name*]{color=#CC9900}*,* [*chain*]{color=#00CC00}*,* [*residue number*]{color=#00CCFF}*,* [*x,y,z coordinates*]{color=#3333FF}*,* [*occupancy*]{color=#9900FF}*,* [*B-factor*]{color=#FF00CC}
+
+=== layout: section
+
+# Protein Folding (a study in reverse)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect03e-protein_4-fold/image_007.jpg)
+
+- *Normal protein*
+
+- *Denatured protein*
+
+- *Denaturation*
+
+- *Renaturation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect03e-protein_4-fold/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect03e-protein_4-fold/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect03e-protein_4-fold/image_010.jpg)
+
+=== layout: one-panel
+
+# *&#946;-mercaptoethanol or &#946;ME*
+
+@body
+
+![Slide image 11](assets/lect03e-protein_4-fold/image_011.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect03e-protein_4-fold/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Protein folding is cooperative - rapid transitions from folded to unfolded*
+
+@body
+
+![Slide image 13](assets/lect03e-protein_4-fold/image_013.jpg)
+
+=== layout: one-panel
+
+# *Protein folding involves formation of increasingly complex structural elements*
+
+@body
+
+![Slide image 14](assets/lect03e-protein_4-fold/image_014.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect03e-protein_4-fold/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Steps of Chaperonin Action*
+
+@body
+
+![Slide image 15](assets/lect03e-protein_4-fold/image_015.jpg)
+
+- *Hollow*
+- *cylinder*
+
+- *Cap*
+
+- *Chaperonin*
+- *(fully assembled)*
+
+- *Polypeptide*
+
+- *An unfolded poly-*
+- *peptide enters the*
+- *cylinder from one end.*
+
+- *1*
+
+- *2*
+
+- *3*
+
+- *The cap attaches, causing the*
+- *cylinder to change shape in*
+- *such a way that it creates a*
+- *hydrophilic environment for*
+- *the folding of the polypeptide.*
+
+- *The cap comes*
+- *off, and the properly*
+- *folded protein is*
+- *released.*
+
+- *Correctly*
+- *folded*
+- *protein*
+
+=== layout: one-panel
+@replaceme
+
+# *GroEL-GroES chaperonin complex*
+
+@body
+
+![Slide image 16](assets/lect03e-protein_4-fold/image_016.png)
+
+- GroEL-GroES complex is a chaperonin found in E. coli
+  - GroEL\: two doughnut structure with 7 subunits on top and bottom
+  - GroES\: 7 subunit structure that acts as a gate
+- The complex assists in the folding of subset of newly-synthesized protein in ATP-dependent manner
+  - Prevents the aggregation of proteins during folding
+  - Can actually accelerate the folding of certain proteins
+
+=== layout: section
+
+# Protein Mis-Folding
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect03e-protein_4-fold/image_017.jpg)
+
+=== layout: one-panel
+
+# *Prions\: Simple Infectious Agents*
+
+@body
+
+- *Prions* are slow-acting, virtually indestructible infectious proteins that cause brain diseases in mammals
+- Prions propagate by converting normal proteins into the prion version
+- Scrapie in sheep, mad cow disease, and Creutzfeldt-Jakob disease in humans are all caused by prions
+  - Alzheimer's disease through amyloid proteins were thought to be prion based, but it is under question now.
+
+=== layout: one-panel
+
+# *Prions*
+
+@body
+
+![Slide image 18](assets/lect03e-protein_4-fold/image_018.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect03e-protein_4-fold/image_019.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect03e-protein_4-fold/image_020.jpg)
+
+- *Prion*
+
+- *Normal*
+- *protein*
+
+- *Original*
+- *prion*
+
+- *New*
+- *prion*
+
+- *Aggregates*
+- *of prions*
+
+=== layout: two-panels
+@replaceme
+
+# *Kuru*
+
+@left
+
+![Slide image 21](assets/lect03e-protein_4-fold/image_021.png)
+
+@right
+
+- Fore tribe of Papua New Guinea
+- Local tradition of ritual cannibalism of their dead had led to \~1000 deaths in the late 1950s
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *Levels of Protein Structure*
+
+@body
+
+- *Primary* &#8211; sequence of amino acids
+- *Secondary* &#8211; orientation between adjacent amino acids
+- *Tertiary* &#8211; 3D structure of single polypeptide chain
+- *Quaternary* &#8211; Multiple polypeptide chains
+
+=== layout: one-panel
+
+# *Primary Structure*
+
+@body
+
+- The primary structure is the list of amino acids in order that tells you how the chain is put together.
+- It contains no other information
+
+![Slide image 22](assets/lect03e-protein_4-fold/image_022.jpg)
+
+=== layout: one-panel
+
+# *Peptide Chains*
+
+@body
+
+- Linked to together by planar peptide bond of defined length in the _trans_ configuration
+- Of 3 backbone bonds only 2 are free to rotate
+  - These are the phi (&#966;) and psi (&#968;) dihedral angles
+  - When these angles are plotted, it is apparent in the Ramachandran plot that only certain angles are allowed
+
+=== layout: one-panel
+
+# *Secondary Structure*
+
+@body
+
+- The orientation between amino acids.
+- Right-handed &#945;-helix
+- &#946;-sheet, three types\:
+  - anti-parallel
+  - parallel
+  - mixed
+- Good secondary structure maximizes number of hydrogen bonds
+- Angles Phi and Psi determine secondary structure.
+
+=== layout: one-panel
+
+# *Domains*
+
+@body
+
+- Domains are defined as &#8220;compact folded units of a contiguous polypeptide chain&#8221;
+- They are fundamental units of protein structure
+- Evolution shifts these domains from one protein to another
+- Not all proteins can be assembled from domains, they are more complex.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect03e-protein_4-fold/image_023.jpg)
+
+- Fig. 5-21f
+
+- *Polypeptide*
+- *backbone*
+
+- *Hydrophobic*
+- *interactions and*
+- *van der Waals*
+- *interactions*
+
+- *Disulfide bridge*
+
+- *Ionic bond*
+
+- *Hydrogen*
+- *bond*
+
+- Secondary structure is not really good enough
+
+=== layout: section
+@replaceme
+
+# THE END

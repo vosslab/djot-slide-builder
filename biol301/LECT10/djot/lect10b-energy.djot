@@ -1,0 +1,774 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 10B*
+
+@body
+
+- Energy
+- Chapter 8
+- Dr. Neil Voss
+- Feb 20, 2024
+
+=== layout: one-panel
+
+# *Goals for Chapter 8*
+
+@body
+
+- Distinguish between the following pairs of terms\:
+  - catabolic and anabolic pathways
+  - kinetic and potential energy
+  - exergonic and endergonic reactions
+- Two _Laws of Thermodynamics_ and their relation to living organisms
+- Free energy and how cells obtain energy for cellular work
+- The role of ATP in cellular work
+- The importance of activation energy and mechanisms by which enzymes lower activation energy
+- How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
+
+=== layout: section
+
+# Part 1\: Energy
+
+=== layout: one-panel
+@replaceme
+
+# *What is Energy?*
+
+@body
+
+![Slide image 1](assets/lect10b-energy/image_001.png)
+
+- [*Energy*]{underline=true} is the capacity to cause change
+
+=== layout: stacked-panels
+@replaceme
+
+# *Metabolism*
+
+@top
+
+- [*Metabolism*]{underline=true} is the totality of an organism&#8217;s chemical reactions
+- A [*metabolic pathway*]{underline=true} begins with a specific molecule and ends with a product
+- Each step is [*catalyzed*]{underline=true}
+
+@bottom
+
+![Slide image 2](assets/lect10b-energy/image_002.jpg)
+
+- *Enzyme 1*
+
+- *Enzyme 2*
+
+- *Enzyme 3*
+
+- *D*
+
+- *C*
+
+- *B*
+
+- *A*
+
+- *Reaction 1*
+
+- *Reaction 3*
+
+- *Reaction 2*
+
+- *Starting*
+- *molecule*
+
+- *Product*
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- [*The inset shows the first two steps in the catabolic pathway that breaks down glucose.*]{color=#463634}
+
+@right
+
+![Slide image 3](assets/lect10b-energy/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways &#8211; All Organisms*
+
+@body
+
+![Slide image 4](assets/lect10b-energy/image_004.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways &#8211; Human Only*
+
+@body
+
+![Slide image 5](assets/lect10b-energy/image_005.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: one-panel
+@replaceme
+
+# *Anabolic Pathways*
+
+@body
+
+![Slide image 6](assets/lect10b-energy/image_006.jpg)
+
+Native reconstruction needed: 20 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Catabolic Pathways*
+
+@body
+
+![Slide image 7](assets/lect10b-energy/image_007.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Metabolic Pathways*
+
+@body
+
+- [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
+  - The synthesis of protein from amino acids is an example of anabolism
+- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
+
+=== layout: section
+
+# What are the two forms of energy?
+
+=== layout: one-panel
+
+# *Energy*
+
+@body
+
+- [*Energy*]{underline=true} is the capacity to cause change
+- [*Kinetic energy*]{color=red underline=true} is energy associated with motion
+  - [*Heat (thermal energy)*]{underline=true} is kinetic energy associated with random movement of atoms or molecules
+- [*Potential energy*]{color=blue underline=true} is energy that matter possesses because of its location or structure
+  - [*Chemical energy*]{underline=true} is potential energy available for release in a chemical reaction
+- Energy can be [converted]{underline=true} from one form to another
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect10b-energy/image_008.jpg)
+
+- *A diver has more potential energy on the platform than in the water.*
+
+- *Diving converts potential energy to kinetic energy.*
+
+- *Climbing up converts the kinetic energy of muscle movement to potential energy.*
+
+- *A diver has less potential energy in the water than on the platform.*
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following is an example of potential rather than kinetic energy?
+
+- A) water rushing over Niagara Falls
+- B) light flashes emitted by a firefly
+- C) a molecule of glucose
+- D) a crawling beetle foraging for food
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# *Thermodynamics*
+
+@body
+
+- [*Thermodynamics*]{underline=true} is the study of energy conversion involving heat and other forms of energy
+  - Entropy, temperature, volume and pressure are quantities determined by thermodynamics
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect10b-energy/image_009.jpg)
+
+- *(a)*
+
+- *(b)*
+
+- *First law of thermo-*
+- *dynamics*
+
+- *Second law of thermodynamics*
+
+- *Chemical*
+- *energy*
+
+- *Heat*
+
+- *CO**~2~*
+
+- *H**~2~**O*
+
+=== layout: one-panel
+
+# *Two Laws of Thermodynamics*
+
+@body
+
+- [First Law of Thermodynamics\:]{underline=true}
+  - Energy can be neither created nor destroyed. It can only change forms.
+  - [Conservation of Energy]{underline=true}
+- [Second Law of Thermodynamics\:]{underline=true}
+  - Entropy (disorder) always increases.
+
+=== layout: section
+
+# First Law of Thermodynamics
+
+=== layout: section
+
+# First Law of Thermodynamics Conservation of Energy
+
+=== layout: one-panel
+
+# *Conservation of Energy*
+
+@body
+
+![Slide image 10](assets/lect10b-energy/image_010.png)
+
+=== layout: one-panel
+
+# *Conservation of Energy*
+
+@body
+
+![Slide image 11](assets/lect10b-energy/image_011.png)
+
+=== layout: multiple-choice
+
+@question
+
+For living organisms, which of the following is an important consequence of the first law of thermodynamics?
+
+- A) The energy content of an organism is constant.
+- B) The organism ultimately must obtain all of the necessary energy for life from its environment.
+- C) The energy of an organism decreases with time as the organism grows in complexity.
+- D) Organisms grow by converting energy into organic matter.
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: section
+
+# Second Law of Thermodynamics
+
+=== layout: section
+
+# Second Law of Thermodynamics Entropy always increases
+
+=== layout: one-panel
+
+# *Entropy*
+
+@body
+
+![Slide image 12](assets/lect10b-energy/image_012.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect10b-energy/image_013.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect10b-energy/image_014.jpg)
+
+=== layout: multiple-choice
+
+@question
+
+How do living organisms create macromolecules, organelles, cells, tissues, and complex higher-order structures?
+
+- A. The laws of thermodynamics do not apply to living organisms.
+- B. Living organisms create order by using energy from the sun.
+- C. Living organisms create order locally, but the energy transformations generate waste heat that increases the entropy of the universe.
+- D. Living organisms are able to transform energy into entropy.
+- E. Conversion of energy from one form to another is always accompanied by some gain of free energy.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- The evolution of more complex organisms does not violate the second law of thermodynamics
+- Entropy (disorder) may decrease in an organism, but the universe&#8217;s total entropy increases
+
+=== layout: section
+
+# Gibbs' Free Energy
+
+=== layout: one-panel
+
+# *Free Energy*
+
+@body
+
+- Biologists want to know which reactions occur spontaneously and which require input of energy
+- To do so, they need to determine energy changes that occur in chemical reactions
+- A living system&#8217;s [*free energy*]{underline=true} is energy that can do work when temperature and pressure are uniform, as in a living cell
+
+=== layout: one-panel
+@replaceme
+
+# *Free Energy*
+
+@body
+
+- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{color=red underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- Spontaneous processes can be harnessed to [perform work]{underline=true}
+
+=== layout: multiple-choice
+
+@question
+
+The mathematical expression for the change in free energy of a system is &#916;G=&#916;H - T&#916;S. Which of the following is (are) correct?
+
+- A) &#916;S is the change in enthalpy, a measure of randomness.
+- B) &#916;H is the change in entropy, the energy available to do work.
+- C) &#916;G is the change in free energy.
+- D) T is the temperature in degrees Celsius.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- When sodium chloride (table salt) crystals dissolve in water, the temperature of the solution decreases.
+- This means that, for dissociation of Na^+^ and Cl^&#8211;^ ions,
+  - A. the change in enthalpy (&#61508;H) is negative.
+  - B. the change in enthalpy (&#61508;H) is positive, but the change in entropy is greater.
+  - C. the reaction cannot occur spontaneously.
+
+- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+
+- [Answer\: B]{color=red}
+
+=== layout: one-panel
+
+# *Free Energy and Equilibrium*
+
+@body
+
+- [*Free energy*]{underline=true} is a measure of a system&#8217;s [*instability*]{underline=true}, its tendency to change to a more stable state
+- During a spontaneous change, free energy decreases and the stability of a system increases
+- [*Equilibrium*]{underline=true} is a state of maximum stability
+- A process is [*spontaneous*]{underline=true} and can perform work only when it is moving toward [*equilibrium*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect10b-energy/image_015.jpg)
+
+- *Less free energy (lower* *_G_**)*
+- *More stable*
+- *Less work capacity*
+
+- *More free energy (higher* *_G_**)*
+- *Less stable*
+- *Greater work capacity*
+
+- *In a spontaneous change*
+- *The free energy of the system*
+- *decreases (&#8710;**_G_* *< 0)*
+- *The system becomes more*
+- *stable*
+- *The released free energy can*
+- *be harnessed to do work*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect10b-energy/image_016.jpg)
+
+- *(a) Gravitational motion*
+
+- *(b) Diffusion*
+
+- *(c) Chemical reaction*
+
+=== layout: one-panel
+
+# *Free Energy and Metabolism*
+
+@body
+
+- The concept of free energy can be applied to the chemistry of life&#8217;s processes
+- An [*exergonic reaction*]{color=red underline=true} proceeds with a net release of free energy and is spontaneous
+- An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect10b-energy/image_017.jpg)
+
+- Fig. 8-6a
+
+- *Energy*
+
+- *(a) Exergonic reaction\: energy released*
+
+- *Progress of the reaction*
+
+- *Free energy*
+
+- *Products*
+
+- *Amount of*
+- *energy*
+- *released*
+- *(&#8710;**_G_* *< 0)*
+
+- *Reactants*
+
+=== layout: one-panel
+
+# *Cellular Respiration*
+
+@body
+
+![Slide image 18](assets/lect10b-energy/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Cellular Respiration*
+
+@body
+
+![Slide image 18](assets/lect10b-energy/image_018.png)
+
+- For the overall reaction of cellular respiration\:
+  - C~6~H~12~O~6~ + 6O~2~ -> 6CO~2~ + 6H~2~O
+  - &#8710;G = &#8211;686 kcal/mol
+- Through this reaction 686&#160;kcal have been made available to do work in the cell.
+- The products have 686&#160;kcal less energy than the reactants.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect10b-energy/image_019.jpg)
+
+- Fig. 8-6b
+
+- *Energy*
+
+- *(b) Endergonic reaction\: energy required*
+
+- *Progress of the reaction*
+
+- *Free energy*
+
+- *Products*
+
+- *Amount of*
+- *energy*
+- *required*
+- *(&#8710;**_G_* *> 0)*
+
+- *Reactants*
+
+=== layout: two-panels
+
+# *Photosynthesis*
+
+@left
+
+![Slide image 20](assets/lect10b-energy/image_020.png)
+
+@right
+
+- If cellular respiration releases 686 kcal, then photosynthesis &#8211; the reverse reaction &#8211; must require an equivalent investment of energy.
+  - &#8710;G = +686 kcal / mol.
+- Photosynthesis is steeply endergonic, powered by the absorption of light energy. 
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following types of reactions would decrease the entropy within a cell?
+
+- A) anabolic reactions
+- B) hydrolysis
+- C) digestion
+- D) spontaneous reactions
+- E) exergonic reactions
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: two-panels
+@replaceme
+
+# *Point of Clarification*
+
+@left
+
+- [Building pathways]{color=blue}
+  - Anabolic
+  - Dehydration
+  - Non-spontaneous
+  - Endergonic
+  - &#8710;G > 0
+
+@right
+
+- [Breakdown pathways]{color=red}
+  - Catabolic
+  - Hydrolysis
+  - Spontaneous
+  - Exergonic
+  - &#8710;G < 0
+
+=== layout: section
+
+# Energy Coupling
+
+=== layout: one-panel
+
+# *Equilibrium and Metabolism*
+
+@body
+
+- Reactions in a closed system eventually reach equilibrium and then do no work
+- Cells are [*not in equilibrium*]{underline=true}
+- They are [*open systems*]{underline=true} experiencing a constant flow of materials
+  - A defining feature of life is that metabolism is never at equilibrium
+  - Closed and open hydroelectric systems can serve as analogies
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect10b-energy/image_021.jpg)
+
+- *(a) An isolated hydroelectric system*
+
+- *&#61508;**_G_* *&#61500; 0*
+
+- *&#61508;**_G_* *&#61501; 0*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect10b-energy/image_022.jpg)
+
+- *(b) An open*
+- *hydroelectric       system*
+
+- *&#61508;**_G_* *&#61500; 0*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect10b-energy/image_023.jpg)
+
+- *(c) A multistep open hydroelectric system*
+
+- *&#61508;**_G_* *&#61500; 0*
+
+- *&#61508;**_G_* *&#61500; 0*
+
+- *&#61508;**_G_* *&#61500; 0*
+
+=== layout: one-panel
+
+# *Cellular Work*
+
+@body
+
+- A cell does three main kinds of work\:
+  - [*Mechanical work*]{underline=true}, beating of cilia, contraction of muscle cells, and movement of chromosomes.
+  - [*Transport work*]{underline=true}, pumping substances across membranes against the direction of spontaneous movement.
+  - [*Chemical work*]{underline=true}, driving endergonic reactions such as the synthesis of polymers from monomers.
+
+=== layout: one-panel
+
+# *Cellular Work*
+
+@body
+
+- [Energy coupling]{underline=true}, the use of an exergonic process to drive an endergonic one
+  - Most energy coupling in cells is mediated by ATP
+
+=== layout: section
+
+# ATP Energy
+
+=== layout: one-panel
+@replaceme
+
+# *What type of Macromolecule is this?*
+
+@body
+
+![Slide image 24](assets/lect10b-energy/image_024.png)
+
+- A. Nucleic Acid
+- B. Protein
+- C. Carbohydrate
+- D. Lipid
+- E. None
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleic Acid\: ATP*
+
+@body
+
+![Slide image 24](assets/lect10b-energy/image_024.png)
+
+- *Phosphate groups*
+
+- *Ribose*
+
+- *Adenine*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect10b-energy/image_025.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+# *How ATP Performs Work*
+
+@body
+
+- The three types of cellular work (mechanical, transport, and chemical) are powered by the hydrolysis of ATP
+- In the cell, the energy from the exergonic reaction of ATP hydrolysis can be used to drive an endergonic reaction
+- Overall, the coupled reactions are exergonic
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect10b-energy/image_026.jpg)
+
+Native reconstruction needed: 32 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect10b-energy/image_027.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect10b-energy/image_028.jpg)
+
+Native reconstruction needed: 22 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 29](assets/lect10b-energy/image_029.jpg)
+
+- *Energy from catabolism (exergonic, energy-releasing processes)*
+
+- *Energy for cellular work (endergonic, energy-consuming processes)*
+
+- *ATP*
+
+- *ADP*
+
+- *P* *~i~*
+
+- *H**~2~**O*
+
+=== layout: section
+@replaceme
+
+# THE END

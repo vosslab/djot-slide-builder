@@ -1,0 +1,1687 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 16D*
+
+@body
+
+- Exam 2 Review
+- Chapter 8-11
+- Dr. Neil Voss
+- March 19, 2024
+
+=== layout: one-panel
+
+# *Lecture 10B*
+
+@body
+
+- Energy
+- Chapter 8
+- Dr. Neil Voss
+- Feb 21, 2023
+
+=== layout: one-panel
+
+# *Goals for Chapter 8*
+
+@body
+
+- Distinguish between the following pairs of terms\:
+  - catabolic and anabolic pathways
+  - kinetic and potential energy
+  - exergonic and endergonic reactions
+- Two _Laws of Thermodynamics_ and their relation to living organisms
+- Free energy and how cells obtain energy for cellular work
+- The role of ATP in cellular work
+- The importance of activation energy and mechanisms by which enzymes lower activation energy
+- How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
+
+=== layout: one-panel
+@replaceme
+
+# *Anabolic Pathways*
+
+@body
+
+![Slide image 1](assets/lect16c-chapter_8-11-review/image_001.jpg)
+
+Native reconstruction needed: 20 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Catabolic Pathways*
+
+@body
+
+![Slide image 2](assets/lect16c-chapter_8-11-review/image_002.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *Metabolic Pathways*
+
+@body
+
+- [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
+  - The synthesis of protein from amino acids is an example of anabolism
+- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
+
+=== layout: one-panel
+
+# *Two Laws of Thermodynamics*
+
+@body
+
+- [First Law of Thermodynamics\:]{underline=true}
+  - Energy can be neither created nor destroyed. It can only change forms.
+  - [Conservation of Energy]{underline=true}
+- [Second Law of Thermodynamics\:]{underline=true}
+  - Entropy (disorder) always increases.
+
+=== layout: one-panel
+@replaceme
+
+# *Free Energy*
+
+@body
+
+- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{color=red underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- Spontaneous processes can be harnessed to [perform work]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect16c-chapter_8-11-review/image_003.jpg)
+
+- *Less free energy (lower* *_G_**)*
+- *More stable*
+- *Less work capacity*
+
+- *More free energy (higher* *_G_**)*
+- *Less stable*
+- *Greater work capacity*
+
+- *In a spontaneous change*
+- *The free energy of the system*
+- *decreases (&#8710;**_G_* *< 0)*
+- *The system becomes more*
+- *stable*
+- *The released free energy can*
+- *be harnessed to do work*
+
+=== layout: one-panel
+
+# *Free Energy and Metabolism*
+
+@body
+
+- The concept of free energy can be applied to the chemistry of life&#8217;s processes
+- An [*exergonic reaction*]{color=red underline=true} proceeds with a net release of free energy and is spontaneous
+- An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
+
+=== layout: two-panels
+@replaceme
+
+# *Point of Clarification*
+
+@left
+
+- [Building pathways]{color=blue}
+  - Anabolic
+  - Dehydration
+  - Non-spontaneous
+  - Endergonic
+  - &#8710;G > 0
+
+@right
+
+- [Breakdown pathways]{color=red}
+  - Catabolic
+  - Hydrolysis
+  - Spontaneous
+  - Exergonic
+  - &#8710;G < 0
+
+=== layout: one-panel
+
+# *Cellular Work*
+
+@body
+
+- A cell does three main kinds of work\:
+  - [*Mechanical work*]{underline=true}, beating of cilia, contraction of muscle cells, and movement of chromosomes.
+  - [*Transport work*]{underline=true}, pumping substances across membranes against the direction of spontaneous movement.
+  - [*Chemical work*]{underline=true}, driving endergonic reactions such as the synthesis of polymers from monomers.
+- To do work, cells manage energy resources by [energy coupling]{underline=true}, the use of an exergonic process to drive an endergonic one
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect16c-chapter_8-11-review/image_004.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 11B*
+
+@body
+
+- Enzymes
+- Chapter 8
+- Dr. Neil Voss
+- Feb 24, 2022
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions [involve the forming and breaking of chemical bonds]{color=red}
+- Chemical reactions must be distinguished from physical changes.
+  - When a physical change occurs, the physical properties of a substance will change (ice &#8594; water), but [its chemical identity will remain the same.]{color=red}
+
+![Slide image 5](assets/lect16c-chapter_8-11-review/image_005.png)
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
+- [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
+- [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
+- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- A [catalyst]{underline=true} is a chemical agent that speeds up a reaction without being consumed by the reaction
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reagent) that is acted upon by an enzyme
+- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+  - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
+- [Cofactor]{underline=true} &#8211; a non-protein compound that binds to a protein and is required for activity, sometimes called Coenzyme
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect16c-chapter_8-11-review/image_006.jpg)
+
+- Fig. 8-15
+
+- *Progress of the reaction*
+
+- *Products*
+
+- *Reactants*
+
+- *&#8710;**_G_* *is unaffected*
+- *by enzyme*
+
+- *Course of*
+- *reaction*
+- *without*
+- *enzyme*
+
+- *Free energy*
+
+- *E**~A~*
+- *without*
+- *enzyme*
+
+- [*E*]{color=#DC202A}[*~A~*]{color=#DC202A} [*with*]{color=#DC202A}
+- [*enzyme*]{color=#DC202A}
+- [*is lower*]{color=#DC202A}
+
+- [*Course of*]{color=#DC202A}
+- [*reaction*]{color=#DC202A}
+- [*with enzyme*]{color=#DC202A}
+
+=== layout: two-panels
+
+# *Catalysis in the Active Site*
+
+@left
+
+![Slide image 7](assets/lect16c-chapter_8-11-review/image_007.png)
+
+@right
+
+- In an enzymatic reaction, the substrate binds to the active site of the enzyme
+- The active site can lower an E~A~ barrier by
+  - Orienting substrates correctly
+  - Straining substrate bonds
+  - Providing a favorable microenvironment
+  - Covalently bonding to the substrate
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 8](assets/lect16c-chapter_8-11-review/image_008.jpg)
+
+Native reconstruction needed: 27 positioned diagram labels.
+
+@right
+
+- Both temperature and pH affect the reaction rate of an enzyme
+
+=== layout: two-over-one-panels
+
+# *Enzyme Inhibitors*
+
+@top-left
+
+- Enzyme inhibitors are molecules that interact with enzymes to slow down the reaction rate of the enzymes they affect
+
+@top-right
+
+![Slide image 9](assets/lect16c-chapter_8-11-review/image_009.png)
+
+@bottom
+
+- Examples of inhibitors include toxins, poisons, pesticides, and antibiotics
+
+=== layout: one-panel
+
+# *Two Types of Enzyme Inhibitors*
+
+@body
+
+- [*Competitive inhibitors*]{underline=true} bind to the active site of an enzyme, competing with the substrate
+- [*Non-competitive inhibitors*]{underline=true} bind to another part of an enzyme, causing the enzyme to change shape and making the active site less effective
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect16c-chapter_8-11-review/image_010.jpg)
+
+- *(a) Normal binding*
+
+- *(c) Noncompetitive inhibition*
+
+- *(b) Competitive inhibition*
+
+- *Noncompetitive inhibitor*
+
+- *Active site*
+
+- *Competitive*
+- *inhibitor*
+
+- *Substrate*
+
+- *Enzyme*
+
+- Fig. 8-19
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect16c-chapter_8-11-review/image_011.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *Goals for Chapter 8*
+
+@body
+
+- Distinguish between the following pairs of terms\:
+  - catabolic and anabolic pathways
+  - kinetic and potential energy
+  - exergonic and endergonic reactions
+- 2 Laws of Thermodynamics and their relation to living organisms
+- How cells obtain the energy to do cellular work (Free energy)
+- How ATP performs cellular work
+- Activation energy is necessary to initiate a spontaneous reaction
+- Mechanisms by which enzymes lower activation energy
+- Allosteric regulators can inhibit or stimulate the activity of an enzyme
+
+=== layout: one-panel
+
+# *Chapter 8 Summary*
+
+@body
+
+- Distinguish between the following pairs of terms\: catabolic and anabolic pathways; kinetic and potential energy; open and closed systems; exergonic and endergonic reactions
+- In your own words, explain the second law of thermodynamics and explain why it is not violated by living organisms
+- Explain in general terms how cells obtain the energy to do cellular work
+
+=== layout: one-panel
+
+# *Chapter 8 Summary*
+
+@body
+
+- Explain how ATP performs cellular work
+- Explain why an investment of activation energy is necessary to initiate a spontaneous reaction
+- Describe the mechanisms by which enzymes lower activation energy
+- Describe how allosteric regulators may inhibit or stimulate the activity of an enzyme
+
+=== layout: one-panel
+
+# *Lecture 11C*
+
+@body
+
+- Cellular Respiration
+- Chapter 9
+- Dr. Neil Voss
+- Feb 23, 2023
+- [(setup AV)]{color=red}
+
+=== layout: one-panel
+
+# *Preview of Cellular Respiration*
+
+@body
+
+- Cellular respiration has three (3) stages\:
+  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
+  - *Citric acid cycle* (completes the breakdown of glucose)
+  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis)
+
+=== layout: one-panel
+
+# *Redox Energy*
+
+@body
+
+- Other than breaking bonds, redox reactions are another way for the cell to extract energy from molecules.
+- Redox reactions change the electron state of molecules.
+
+=== layout: one-panel
+
+# *The Principle of Redox*
+
+@body
+
+- Chemical reactions that transfer electrons between reactants are called oxidation-reduction reactions, or *redox reactions*
+- LEO\: In *oxidation*, a substance [loses electrons]{underline=true}, or is oxidized
+- GER\: In *reduction*, a substance [gains electrons]{underline=true}, or is reduced (the amount of positive charge is reduced)
+
+=== layout: one-panel
+
+# *Redox Reactions*
+
+@body
+
+- Typically, oxidation involves creating X-O bonds
+  - such as C-O or C=O bonds
+  - Example\: C-H to C-OH or C-OH to C=O
+- Reduction involves creating X-H bonds
+  - such as C-H or O-H bonds
+  - Example\: C-OH to C-H, C=O to C-OH
+
+=== layout: one-panel
+@replaceme
+
+# *Sources of Cellular Energy*
+
+@body
+
+![Slide image 12](assets/lect16c-chapter_8-11-review/image_012.png)
+
+- [most reduced]{color=#333399}
+
+- [most oxidized]{color=#333399}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect16c-chapter_8-11-review/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Cellular Respiration*
+
+@body
+
+![Slide image 14](assets/lect16c-chapter_8-11-review/image_014.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+
+- Fig. 9-UN3
+
+- KNOW THIS
+
+=== layout: one-panel
+@replaceme
+
+# *Cellular Respiration*
+
+@body
+
+- Cellular respiration has three stages\:
+  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
+  - The *citric acid cycle* (completes the breakdown of glucose)
+  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis) &#8211; includes the electron transport chain and chemiosmosis
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect16c-chapter_8-11-review/image_015.jpg)
+
+Native reconstruction needed: 21 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Importance of Glycolysis*
+
+@body
+
+- Glycolysis is the first step in energy production from glucose
+  - Specifically, it converts glucose into 2 pyruvate molecules
+- Central energy-yielding pathway
+  - Overlaps with pyruvate &#8594; glucose pathway
+- Provides precursors for many biosynthetic pathways
+- Illustrates enzyme catalysis and regulatory mechanisms
+- Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect16c-chapter_8-11-review/image_016.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect16c-chapter_8-11-review/image_017.jpg)
+
+- *Inputs*
+
+- *Glycolysis*
+
+- *Outputs*
+
+- *+*
+
+- *2*
+
+- *2*
+
+- *ATP*
+
+- *NADH*
+
+- *2*
+
+- *Glucose*
+
+- *Pyruvate*
+
+- Fig. 9-UN5
+
+=== layout: one-panel
+
+# *Lecture 12B*
+
+@body
+
+- Cellular Respiration
+- Chapter 9
+- Dr. Neil Voss
+- Feb 28, 2023
+- [(setup AV)]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect16c-chapter_8-11-review/image_018.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 9-10
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect16c-chapter_8-11-review/image_019.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect16c-chapter_8-11-review/image_020.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+- Fig. 9-UN6
+
+=== layout: one-panel
+
+# *Flow of Electron Capture*
+
+@body
+
+- Glycolysis (per glucose)\:
+  - 2 NAD+ &#8594; 2 NADH
+- CAC Preparation (per glucose)\:
+  - 2 NAD+ &#8594; 2 NADH
+- Citric Acid Cycle (per glucose)\:
+  - 6 NAD+ &#8594; 6 NADH
+  - 2 FAD &#8594; 2 FADH~2~
+- Total (per glucose)\:
+  - 10 NAD+ &#8594; 10 NADH
+  - 2 FAD &#8594; 2 FADH~2~
+
+=== layout: one-panel
+
+# *Electron Transport Chain*
+
+@body
+
+- The *electron transport chain* creates a electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
+  - Electrons are transferred from NADH or FADH~2~ to the electron transport chain
+  - Electrons are passed through a number of proteins including *cytochromes* (each with an iron atom) to O~2~
+  - The electron transport chain generates *no ATP*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect16c-chapter_8-11-review/image_021.jpg)
+
+=== layout: one-panel
+
+# *Electron Pathway*
+
+@body
+
+- Electrons start in [NADH]{underline=true} or [FADH2]{underline=true}.
+  - [NADH]{underline=true} passes its electrons to [Complex&#160;I]{underline=true} and [FADH2]{underline=true} pass them to [Complex&#160;II]{underline=true}
+- Electrons are carried from either [Complex&#160;I]{underline=true} or [Complex&#160;II]{underline=true} to [Complex&#160;III]{underline=true} by Coenzyme Q
+  - Coenzyme Q is called CoQ or Q or ubiquinone, because of its ubiquity in the respiring organisms.
+- Then they are passed from [Complex&#160;III]{underline=true} to [Complex&#160;IV]{underline=true} by the peripheral membrane protein cytochrome&#160;c.
+
+=== layout: one-panel
+
+# *Chemiosmosis*
+
+@body
+
+- protons (H^+^) in the intermembrane space move back across the membrane, passing through channels in *ATP synthase*
+- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ATP
+- This is an example of *chemiosmosis*, the use of energy in a H^+^ gradient to drive cellular work
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect16c-chapter_8-11-review/image_022.jpg)
+
+=== layout: one-panel
+
+# *Stoichiometry of ATP Synthesis*
+
+@body
+
+- Protons pumped per NADH oxidized\:
+  - Complex I    4
+  - Complex III   4
+  - Complex IV   2
+  - Total\:        10 protons per NADH
+- Protons per ATP synthesized\:  4\*
+- 10/4 = [2.5]{color=red} (NADH)   6/4 = [1.5]{color=red} (FADH~2~)
+- \* 3&#160;protons per ATP is needed to turn ATP synthase
+- and 1&#160;proton is required for the inward transport of phosphate
+
+=== layout: one-panel
+
+# *Lecture 12C*
+
+@body
+
+- Fermentation
+- Chapter 9
+- Dr. Neil Voss
+- March 1, 2022
+- [(setup AV)]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect16c-chapter_8-11-review/image_023.jpg)
+
+- Fig. 9-19
+
+- *Glucose*
+
+- *Glycolysis*
+
+- *Pyruvate*
+
+- *CYTOSOL*
+
+- *No O**~2~* *present\:*
+- *Fermentation*
+
+- *O**~2~* *present\:*
+- *Aerobic cellular*
+- *respiration*
+
+- *MITOCHONDRION*
+
+- *Acetyl CoA*
+
+- *Ethanol*
+- *or*
+- *lactate*
+
+- *Citric*
+- *acid*
+- *cycle*
+
+=== layout: one-panel
+@replaceme
+
+# *Inefficient Anaerobic Metabolism*
+
+@body
+
+- &#8710;G&#186;\`
+
+![Slide image 24](assets/lect16c-chapter_8-11-review/image_024.png)
+
+=== layout: one-panel
+
+# *Types of Fermentation*
+
+@body
+
+- Fermentation consists of glycolysis plus reactions that regenerate NAD^+^ to be reused by glycolysis
+- Two common types are\:
+  - *alcohol fermentation*
+  - *lactic acid fermentation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect16c-chapter_8-11-review/image_025.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect16c-chapter_8-11-review/image_026.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect16c-chapter_8-11-review/image_027.jpg)
+
+- *Glucose*
+
+- *2 ADP + 2*
+
+- *P*
+
+- *i*
+
+- *2 ATP*
+
+- *Glycolysis*
+
+- *2 NAD**^+^*
+
+- *2 NADH*
+
+- *+ 2 H**^+^*
+
+- *2 Pyruvate*
+
+- *2 Lactate*
+
+- *(b) Lactic acid fermentation*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect16c-chapter_8-11-review/image_028.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+- Fig. 9-20
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Explain in general terms how redox reactions are involved in energy exchanges
+- Name the three stages of cellular respiration; for each, state the region of the eukaryotic cell where it occurs and the products that result
+- In general terms, explain the role of the electron transport chain in cellular respiration
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Explain where and how the respiratory electron transport chain creates a proton gradient
+- Distinguish between fermentation and aerobic respiration
+
+=== layout: one-panel
+
+# *Lecture 13B*
+
+@body
+
+- Photosynthesis Overview
+- Chapter 10
+- Dr. Neil Voss
+- March 2, 2023
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect16c-chapter_8-11-review/image_029.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 10.UN01
+
+@body
+
+![Slide image 30](assets/lect16c-chapter_8-11-review/image_030.jpg)
+
+- *Energy   &#61483;   6 CO**~2~*   *&#61483;   6 H**~2~**O*
+
+- *C**~6~* *H**~12~* *O**~6~* *&#61483;   6 O**~2~*
+
+- [*becomes reduced*]{color=#0F90D1}
+
+- [*becomes oxidized*]{color=#0F90D1}
+
+=== layout: one-panel
+
+# *Two Stages of Photosynthesis*
+
+@body
+
+- Photosynthesis consists of\:
+  - *Light reactions* (the _photo_ part)
+  - *Calvin cycle* (the _synthesis_ part)
+
+=== layout: one-panel
+@replaceme
+
+# *Light reactions*
+
+@body
+
+![Slide image 31](assets/lect16c-chapter_8-11-review/image_031.jpg)
+
+- The light reactions (in the thylakoids)\:
+  - Split H~2~O
+  - Release O~2~
+  - Reduce *NADP**^+^* to NADPH
+  - Generate ATP from ADP by *photophosphorylation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect16c-chapter_8-11-review/image_032.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect16c-chapter_8-11-review/image_033.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Calvin cycle*
+
+@body
+
+- The Calvin cycle (in the stroma) forms sugar from CO~2~, using ATP and NADPH
+- The Calvin cycle begins with *carbon fixation*, incorporating CO~2~ into organic molecules
+
+![Slide image 33](assets/lect16c-chapter_8-11-review/image_031.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect16c-chapter_8-11-review/image_034.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 13C*
+
+@body
+
+- Photosynthesis\:
+- Light
+- Chapter 10
+- Dr. Neil Voss
+- March 2, 2023
+
+=== layout: one-panel
+
+# *Wavelength and Energy*
+
+@body
+
+![Slide image 35](assets/lect16c-chapter_8-11-review/image_035.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect16c-chapter_8-11-review/image_036.jpg)
+
+Native reconstruction needed: 27 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 13C*
+
+@body
+
+- Photosynthesis &#8211; Light Reactions
+- Chapter 10
+- Dr. Neil Voss
+- March 2, 2023
+
+=== layout: one-panel
+
+# *The Photosystem Complex*
+
+@body
+
+- There are two photosystems in the electron transport chain (by order of discovery)
+  - [*Photosystem II (PS II/P680)*]{underline=true} is first and is best at absorbing a wavelength of 680&#160;nm
+  - [*Photosystem I (PS I/P700)*]{underline=true}  is best at absorbing a  wavelength of 700 nm
+- Each photosystem consists of\:
+  - a reaction-center complex (a type of protein complex) surrounded by light-harvesting complexes
+  - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect16c-chapter_8-11-review/image_037.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 13E*
+
+@body
+
+- Photosynthesis
+- Electron Flow
+- Chapter 10
+- Dr. Neil Voss
+- March 2, 2023
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 38](assets/lect16c-chapter_8-11-review/image_038.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+- *Electron transport chain*
+
+- *Electron*
+- *transport*
+- *chain*
+
+- Fig. 10-13-5
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 39](assets/lect16c-chapter_8-11-review/image_039.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 40](assets/lect16c-chapter_8-11-review/image_040.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 10-15
+
+=== layout: one-panel
+
+# *Lecture 14B*
+
+@body
+
+- Photosynthesis
+- ATP Production
+- Chapter 10
+- Dr. Neil Voss
+- March 14, 2023
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 41](assets/lect16c-chapter_8-11-review/image_041.jpg)
+
+Native reconstruction needed: 22 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 42](assets/lect16c-chapter_8-11-review/image_042.jpg)
+
+Native reconstruction needed: 33 positioned diagram labels.
+
+- Fig. 10-17
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 43](assets/lect16c-chapter_8-11-review/image_043.jpg)
+
+=== layout: one-panel
+
+# *Lecture 14C*
+
+@body
+
+- Photosynthesis &#8211; Dark Reactions
+- Chapter 10
+- Dr. Neil Voss
+- March 14, 2023
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 44](assets/lect16c-chapter_8-11-review/image_044.jpg)
+
+=== layout: one-panel
+
+# *Importance of Photosynthesis*
+
+@body
+
+- Sunlight energy is stored as chemical energy in organic molecules
+- Sugar made in the chloroplasts supplies chemical energy and carbon skeletons to other parts of the cell
+- Excess sugar stored as starch in roots, tubers, seeds, and fruits
+- Photosynthesis produces O~2~ in addition to food
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect16c-chapter_8-11-review/image_045.jpg)
+
+- Fig. 10-UN2
+
+- *Regeneration of*
+- *CO**~2~* *acceptor*
+
+- *1 G3P (3C)*
+
+- *Reduction*
+
+- *Carbon fixation*
+
+- *3 CO**~2~*
+
+- *Calvin*
+- *Cycle*
+
+- *6 - 3C*
+
+- *5 - 3C*
+
+- *3 - 5C*
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Describe the structure of a chloroplast
+- Trace the movement of electrons in linear electron flow
+- Describe the similarities and differences  between oxidative phosphorylation in  mitochondria and photophosphorylation in  chloroplasts
+- Describe the role of ATP and NADPH in the  Calvin cycle
+
+=== layout: one-panel
+
+# *Lecture 14D*
+
+@body
+
+- Photosynthesis
+- C3 and C4 Plants
+- Chapter 10
+- Dr. Neil Voss
+- March 14, 2023
+
+=== layout: one-panel
+
+# *Photosynthesis vs. Photorespiration*
+
+@body
+
+- Photosynthesis
+  - Rubisco fixes CO~2~ in most plants (C3 plants)
+  - Forms 3-carbon sugar
+- Photorespiration
+  - occurs when CO~2~ is low and O~2~ is high
+  - Rubisco adds O~2~ instead of CO~2~, forms 2-carbon compound
+  - consumes O~2~ and organic fuel, releases CO~2~ (no ATP/sugar)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 46](assets/lect16c-chapter_8-11-review/image_046.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 47](assets/lect16c-chapter_8-11-review/image_047.jpg)
+
+Native reconstruction needed: 24 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 15B*
+
+@body
+
+- Cell Communication
+- Part 1
+- Chapter 11
+- Dr. Neil Voss
+- March 16, 2023
+
+=== layout: one-panel
+
+# *Cellular Signaling*
+
+@body
+
+- How to send the signal.
+- How to receive the signal.
+- How to relay the signal from the receiver to the responder.
+- How to respond to signal.
+
+=== layout: one-panel
+
+# *Types of Signaling*
+
+@body
+
+- Type may depend on stability and solubility of ligand, location of target cells
+  - [*Type of molecule transferred*]{underline=true} &#8211; Hydrophobic and hydrophilic
+  - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
+
+=== layout: one-panel
+
+# *Lecture 15C*
+
+@body
+
+- Cell Communication
+- Part 2 Reception
+- Chapter 11
+- Dr. Neil Voss
+- March 16, 2023
+
+=== layout: one-panel
+
+# *Three Stages of Cell Signaling*
+
+@body
+
+- Cells process signals through three steps\:
+  - *Reception* &#8211; receive the signal
+  - *Transduction* &#8211; amplify and transmit the signal
+  - *Response* &#8211; react to the signal
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.6-3
+
+@body
+
+![Slide image 48](assets/lect16c-chapter_8-11-review/image_048.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Two Types of Receptors*
+
+@body
+
+- Intracellular
+  - Nuclear &#8211; what type of response?
+  - Cytoplasmic &#8211; immune response
+- Cell surface (transmembrane proteins)
+  - G-protein coupled receptors (GPCR)
+  - Receptor tyrosine kinases (RTK)
+  - Ligand-gated ion channels (LGIC)
+
+=== layout: one-panel
+
+# *Hormones*
+
+@body
+
+- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that are transported to [distant organs]{color=red} to regulate physiology and behavior.
+  - Hormones are required for the correct development of animals, plants and fungi.
+- In vertebrates, [endocrine glands]{color=red} are specialized organs that secrete hormones into the [endocrine signaling system]{color=red}.
+- This vague definition of a hormone means many different classes of molecule can be defined as hormones
+
+=== layout: one-panel
+
+# *Intracellular Receptors*
+
+@body
+
+- Some receptor proteins are intracellular, found in the cytosol or nucleus of target cells
+- Small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
+  - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
+- An activated hormone-receptor complex can act as a [*transcription factor, turning on specific genes*]{underline=true}
+
+=== layout: one-panel
+
+# *Membrane Receptors*
+
+@body
+
+- Most water-soluble signal molecules bind to specific sites on receptor proteins on [*the plasma membrane*]{underline=true}
+- There are three main examples of membrane receptors\:
+  - G protein-coupled receptors
+  - Receptor tyrosine kinases
+  - Ion channel receptors
+
+=== layout: one-panel
+
+# *GPCR*
+
+@body
+
+- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that works with the help of a *G protein*
+- The G protein acts as an on/off switch\: If GDP is bound to the G protein, the G protein is inactive
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8b
+
+@body
+
+![Slide image 49](assets/lect16c-chapter_8-11-review/image_049.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+
+# *RTK*
+
+@body
+
+- *Receptor tyrosine kinases* are membrane receptors that attach phosphates to tyrosines
+- A receptor tyrosine kinase can trigger multiple signal transduction pathways at once
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8c
+
+@body
+
+![Slide image 50](assets/lect16c-chapter_8-11-review/image_050.jpg)
+
+Native reconstruction needed: 69 positioned diagram labels.
+
+=== layout: one-panel
+
+# *LGIC*
+
+@body
+
+- A *ligand-gated ion channel* receptor acts as a gate when the receptor changes shape
+- When a signal molecule binds as a ligand to the receptor, the gate allows specific ions, such as Na^+^ or Ca^2+^, through a channel in the receptor
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.8d-3
+
+@body
+
+![Slide image 51](assets/lect16c-chapter_8-11-review/image_051.jpg)
+
+- *1*
+
+- *Ions*
+
+- *Plasma*
+- *membrane*
+
+- *Ligand-gated ion channel receptor*
+
+- *Gate closed*
+
+- *Signaling molecule (ligand)*
+
+- *Gate open*
+
+- *2*
+
+- *Cellular response*
+
+- *Gate closed*
+
+- *3*
+
+=== layout: one-panel
+
+# *Lecture 15D*
+
+@body
+
+- Cell Communication
+- Part 3\: Transduction
+- Chapter 11
+- Dr. Neil Voss
+- March 16, 2023
+
+=== layout: one-panel
+
+# *Signal Transduction Pathways*
+
+@body
+
+- The molecules that relay a signal from receptor to response are mostly proteins
+- Like falling dominoes, the receptor activates another protein, which activates another, and so on, until the protein producing the response is activated
+- At each step, the signal is transduced into a different form, usually a shape change in a protein
+
+=== layout: two-panels
+@replaceme
+
+# *Kinases and Phosphatases*
+
+@left
+
+![Slide image 52](assets/lect16c-chapter_8-11-review/image_052.png)
+
+@right
+
+- *Protein* [*kinases*]{underline=true} transfer phosphates from ATP to protein, a process called phosphorylation
+- *Protein* [*phosphatases*]{underline=true} remove the phosphates from proteins, a process called dephosphorylation
+
+=== layout: one-panel
+
+# *Secondary Messengers*
+
+@body
+
+- The extracellular signal molecule that binds to the receptor is a pathway&#8217;s &#8220;first messenger&#8221;
+- *Second messengers* are intracellular, small, [non-protein molecules]{underline=true} or ions that spread throughout a cell by diffusion
+  - Second messengers participate in pathways initiated by G protein-coupled receptors and receptor tyrosine kinases
+  - Cyclic AMP (cAMP) and calcium ions are common second messengers
+
+=== layout: two-panels
+
+# *Cyclic AMP*
+
+@left
+
+- *Cyclic AMP (cAMP)* is one of the most widely used second messengers
+- *Adenylyl cyclase*, an enzyme in the plasma membrane, converts ATP to cAMP in response to an extracellular signal
+
+@right
+
+![Slide image 53](assets/lect16c-chapter_8-11-review/image_053.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.12
+
+@body
+
+![Slide image 54](assets/lect16c-chapter_8-11-review/image_054.jpg)
+
+- *First messenger (signaling molecule such as epinephrine)*
+
+- *G protein*
+
+- *Adenylyl cyclase*
+
+- *G protein-coupled receptor*
+
+- *Second messenger*
+
+- *Cellular responses*
+
+- *Protein kinase A*
+
+- *GTP*
+
+- *ATP*
+
+- *cAMP*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.13
+
+@body
+
+![Slide image 55](assets/lect16c-chapter_8-11-review/image_055.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.14-3
+
+@body
+
+![Slide image 56](assets/lect16c-chapter_8-11-review/image_056.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Lecture 15E*
+
+@body
+
+- Cell Communication
+- Part 4\: Response
+- Chapter 11
+- Dr. Neil Voss
+- March 21, 2023
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.15
+
+@body
+
+![Slide image 57](assets/lect16c-chapter_8-11-review/image_057.jpg)
+
+Native reconstruction needed: 14 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Figure 14-2B*
+
+![Slide image 58](assets/lect16c-chapter_8-11-review/image_058.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.18
+
+@body
+
+![Slide image 59](assets/lect16c-chapter_8-11-review/image_059.jpg)
+
+- *Signaling molecule*
+
+- *Receptor*
+
+- *Scaffolding protein*
+
+- *Plasma membrane*
+
+- *Three different protein kinases*
+
+=== layout: one-panel
+
+# *Lecture 16C*
+
+@body
+
+- Cell Communication
+- Part 5\: Cell Death
+- Chapter 11
+- Dr. Neil Voss
+- March 21, 2023
+
+=== layout: two-panels
+
+# *Cell Death*
+
+@left
+
+- Cell death is the event of a biological cell ceasing to carry out its functions.
+- This may be the result of the natural process of old cells dying and being replaced by new ones
+- may result from such factors as\:
+  - disease, localized injury, or the death of the organism of which the cells are part.
+
+@right
+
+![Slide image 60](assets/lect16c-chapter_8-11-review/image_060.png)
+
+=== layout: one-panel
+
+# *Three Types of Cell Death*
+
+@body
+
+- Cell Death can be [intentional programmed cell death (PCD)]{color=orange} or [unintentional due to damage]{color=green}.
+- [Apoptosis]{color=purple} (type I cell-death) &#8211; [extracellular]{color=purple} programmed cell death (PCD)
+- [Autophagy]{color=red} (type II cell-death) &#8211; [cytoplasmic]{color=red} programmed cell death (PCD)
+- [Necrosis]{color=green} &#8211; cell that has been [badly damaged]{color=green} through external forces
+
+=== layout: one-panel
+
+# *Autophagy*
+
+@body
+
+- [Autophagy]{color=red underline=true} (type II cell-death) &#8211; programmed cell death (PCD) that occurs in the [cytoplasm]{color=red} of the cell.
+- Large vacuoles that eat away organelles in a specific sequence prior to the destruction of the nucleus.
+
+![Slide image 61](assets/lect16c-chapter_8-11-review/image_061.png)
+
+=== layout: two-panels
+
+# *Necrosis*
+
+@left
+
+![Slide image 62](assets/lect16c-chapter_8-11-review/image_062.png)
+
+@right
+
+- Necrosis &#8211; cell that has been badly damaged through external forces
+- The cell undergoes swelling followed by [uncontrolled rupture]{color=green} of the cell membrane with [cell contents being expelled.]{color=green}
+  - These cell contents often then go on to cause inflammation in nearby cells
+
+=== layout: two-panels
+
+# *Apoptosis*
+
+@left
+
+![Slide image 63](assets/lect16c-chapter_8-11-review/image_063.png)
+
+@right
+
+- [*Apoptosis*]{color=purple underline=true} is programmed cell death (PCD) or controlled cell suicide
+- A cell is [chopped and packaged into vesicles]{color=purple} that are digested by scavenger cells
+- Apoptosis [*prevents enzymes from leaking out*]{color=purple underline=true} of a dying cell and [*damaging neighboring cells*]{color=purple underline=true}
+
+=== layout: one-panel
+
+# *Apoptosis*
+
+@body
+
+- Apoptosis evolved early in animal evolution and is essential for the development and maintenance of all animals
+- Apoptosis may be involved in some diseases (for example, Parkinson&#8217;s and Alzheimer&#8217;s); interference with apoptosis may contribute to some cancers
+
+=== layout: section
+
+# Chapter 11 Summary
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Describe the nature of a ligand-receptor interaction and state how such interactions initiate a signal-transduction system
+- Compare and contrast G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels
+- List two advantages of a multistep pathway in the transduction stage of cell signaling
+- Explain how an original signal molecule can produce a cellular response when it may not even enter the target cell
+
+=== layout: one-panel
+
+
+@body
+
+- Define the term _second messenger_; briefly describe the role of these molecules in signaling pathways
+- Explain why different types of cells may respond differently to the same signal molecule
+- Describe the role of apoptosis in normal development and degenerative disease in vertebrates
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,313 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4B*
+
+@body
+
+- Cell Disruption
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: section
+
+# Steps in Protein Purification
+
+=== layout: one-panel
+
+# *Outline*
+
+@body
+
+- Overview
+- Cell Disruption
+- Dialysis
+- Gel electrophoresis
+- Isoelectric point
+- Centrifugation/Sedimentation
+- Chromatography
+
+=== layout: section
+
+# What is the first step in going from cells to protein?
+
+=== layout: two-panels
+@replaceme
+
+# *Protein Separation*
+
+@left
+
+- In order to do any serious biochemistry, you must be able to purify protein.
+- Second, protein purification requires a test, or assay,  that determines whether the protein of interest is present.
+- Cells are disrupted to form a [homogenate]{color=#6666FF} or cell [lysate]{color=#6666FF}, which is a mixture of all of the components of the cell, but no intact cells.
+
+@right
+
+![Slide image 1](assets/lect04b-purification/image_001.png)
+
+=== layout: one-panel
+
+# *Cell Disruption*
+
+@body
+
+- In choosing the best method to disrupt samples, it is best to consider the characteristics of the final homogenate or lysate and then work backwards as to which method or combination works.
+  - For instance, if pieces of intact membrane are required, then the homogenization process must effectively destroy tissue and cells, but prevent complete obliteration of subcellular components.
+  - If active proteins are needed, especially those which are heat labile, then processes which generate heat or cause foaming should be avoided.
+  - If quantitation of an analyte is the goal, then complete liberation of that analyte is necessary, which implies a thorough dissociation of all cellular structures.
+
+=== layout: one-panel
+
+
+@body
+
+- What are some techniques used in lab to break open cells?
+
+=== layout: one-panel
+
+# *Isolation Techniques 1*
+
+@body
+
+- For [bacteria]{color=red}, the [enzyme lysozyme]{color=red} is used to digest the peptidoglycan layer of the cell wall, and a detergent is used to dissolve the lipids in the cytoplasmic membrane. Chelating agents such as EDTA (ethylene diamine tetra-acetate) are used to chelate or remove the metal ions that bind components of the outer membrane together in gram-negative bacteria.
+- [Yeast]{color=red} has a very tough cell wall, and this must be broken. Small [glass beads]{color=red} are often mixed with the yeast cells and then vortexed at high speeds. The beads crash into the yeast and break open the tough outer wall.
+- [C. elegans]{color=red} does not have a tough outer coat, but isolating its DNA is best done after a [freeze/thaw]{color=red} procedure. The freezing causes ice crystals to form inside their cells, which puncture the membranes, and then when the worm thaws, the membrane is disrupted
+
+=== layout: one-panel
+
+# *Isolation Techniques 2*
+
+@body
+
+- [Drosophila]{color=red} is best ground into a fine powder with a [mortar and pestle]{color=red}, or frozen in liquid nitrogen and then ground to break the fly apart into small pieces.
+- The strong cellulose cell wall of [plants]{color=red} also needs special treatment before protein can be isolated. The cell wall is broken up by grinding with a [mortar and pestle]{color=red} or by homogenizing the material in a [blender]{color=red}.
+
+=== layout: one-panel
+
+# *Methods for Cell Disruption*
+
+@body
+
+- [*Enzymatic method*]{underline=true} &#8211; enzymes such as lysozyme digest the cell wall.
+- [*Bead beating*]{underline=true} &#8211; tiny glass, ceramic or steel beads are mixed with a sample and mix is subjected to high level agitation by stirring or shaking
+- [*Sonication*]{underline=true} &#8211; applies high frequency sound waves ultrasound (typically 20&#8211;50 kHz) to the sample
+- [*Freeze-thaw*]{underline=true} or Cryopulverization &#8211; water-filled cells become brittle at extremely cold temperatures. Done using a mortar and pestle cooled to liquid nitrogen temperatures
+- [*Homogenization*]{underline=true} &#8211; machine that takes a substance and makes it a uniform consistency and helps reduce separation. Many types...
+
+=== layout: one-panel
+
+# *Homogenizers*
+
+@body
+
+- Dounce (or Potter-Elvehjem) Homogenizer
+- Mechanical Homogenizer
+- French Press
+- Microfluidizer
+- High Throughput Homogenizers
+
+=== layout: one-panel
+@replaceme
+
+# *Dounce homogenizer*
+
+@body
+
+- a cylindrical glass tube, closed at one end, with two glass pestles of carefully specified outer diameters, intended for the gentle homogenization of eukaryotic cells (e.g. mammalian cells)
+
+![Slide image 2](assets/lect04b-purification/image_002.png)
+
+![Slide image 3](assets/lect04b-purification/image_003.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Mechanical Homogenizer*
+
+@left
+
+- Mechanical or Rotor-Stator Homogenizer
+- 30,000 RPM
+- Does not work with microorganisms like bacteria, yeast and fungi.
+
+@right
+
+![Slide image 4](assets/lect04b-purification/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+# *French Press (20,000 PSI)*
+
+@body
+
+![Slide image 5](assets/lect04b-purification/image_005.png)
+
+![Slide image 6](assets/lect04b-purification/image_006.png)
+
+![Slide image 7](assets/lect04b-purification/image_007.png)
+
+![Slide image 8](assets/lect04b-purification/image_008.png)
+
+- The press uses an external hydraulic pump to drive a piston within a larger cylinder that contains the liquid sample.
+- The highly pressurized sample is then squeezed past a needle valve.
+
+=== layout: two-over-one-panels
+
+# *Microfluidizer (40,000 PSI)*
+
+@top-left
+
+![Slide image 11](assets/lect04b-purification/image_011.png)
+
+@top-right
+
+![Slide image 10](assets/lect04b-purification/image_010.png)
+
+@bottom
+
+![Slide image 9](assets/lect04b-purification/image_009.png)
+
+=== layout: two-panels
+
+# *High Throughput Homogenizer*
+
+@left
+
+- Combines the ease and speed of a handheld homogenizer and a liquid nitrogen cooled sample to homogenize your sample faster and more efficiently.
+- _Basically a complex bead beater_
+
+@right
+
+![Slide image 12](assets/lect04b-purification/image_012.png)
+
+=== layout: section
+
+# Purification
+
+=== layout: section
+
+# We&#8217;ve opened up the bag of proteins (cells). We have the cell lysate or homogenate. What do we do now to isolate the protein? What is the immediate next step?
+
+=== layout: two-panels
+@replaceme
+
+# *Proteins must be removed from cells*
+
+@left
+
+- The homogenate or cell lysate is then centrifuged at low speed to yield a pellet consisting of nuclei and a supernatant.
+- This supernatant is then centrifuged at a higher centrifugal force to yield another pellet and supernatant.
+
+@right
+
+![Slide image 12](assets/lect04b-purification/image_001.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect04b-purification/image_013.jpg)
+
+=== layout: one-panel
+
+# *Protein Purification*
+
+@body
+
+- You still have a mixture of several proteins in your sample.
+- You still need to locate the protein of interest from the large collection of cytosolic proteins
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect04b-purification/image_014.jpg)
+
+=== layout: section
+
+# Salting and Dialysis
+
+=== layout: one-panel
+@replaceme
+
+# *Salting Out*
+
+@body
+
+- Salting out takes advantage of the fact that the solubility of proteins varies with the salt concentration.
+  - Most proteins require some salt to dissolve in water, a process called salting in.
+- As the salt concentration is increased, different proteins will precipitate at different salt concentrations, a process called salting out.
+
+=== layout: two-panels
+
+# *Peptide Solubility*
+
+@left
+
+- Solubility of polypeptides in water depends on the polarity of the side chains.
+  - particularly the number of ionized groups
+- The more ionized groups there are, the more soluble the protein.
+
+@right
+
+![Slide image 15](assets/lect04b-purification/image_015.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect04b-purification/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- The salt can be removed from a protein solution by [*dialysis*]{underline=true}.
+- The protein solution is placed in a cellophane bag with pores too small to allow the protein to diffuse,
+  - but big enough to allow the salt to equilibrate with the solution surround the dialysis bag.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect04b-purification/image_017.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect04b-purification/image_018.jpg)
+
+=== layout: section
+
+# Thin Layer Chromatography
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect04b-purification/image_019.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect04b-purification/image_020.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

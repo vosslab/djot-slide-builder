@@ -1,0 +1,771 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 5B*
+
+@body
+
+- Enzymes
+- Chapter 6
+- Dr. Neil Voss
+- Feb 26, 2026
+
+=== layout: section
+
+# What is a chemical reaction?
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+
+=== layout: section
+@replaceme
+
+# How do we differentiate a chemical reaction from a physical reaction? Ice &#8594; Water
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions [involve the forming and breaking of chemical bonds]{color=red}
+- Chemical reactions must be distinguished from physical changes.
+  - When a physical change occurs, the physical properties of a substance will change (ice &#8594; water), but [its chemical identity will remain the same.]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+
+@body
+
+![Slide image 1](assets/lect05b-enzymes/image_001.png)
+
+![Slide image 2](assets/lect05b-enzymes/image_002.png)
+
+- A. Yes
+- B. No
+- C. Only on Thursday
+
+- C~4~H~10~
+
+- C~4~H~10~
+
+=== layout: one-panel
+@replaceme
+
+# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+
+@body
+
+![Slide image 2](assets/lect05b-enzymes/image_001.png)
+
+![Slide image 2](assets/lect05b-enzymes/image_002.png)
+
+- [A. Yes]{color=red}
+- B. No
+- C. Only on Tuesday
+
+- C~4~H~10~
+
+- C~4~H~10~
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions involve the forming and breaking of chemical bonds
+- [A chemical reaction rearranges the constituent atoms of a substance to create different substances.]{color=red}
+  - [isomerizations are chemical reactions...]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Chemical Reaction*
+
+@body
+
+- Chemical reactions involve the forming and breaking of chemical bonds
+- A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+- [What are the A+B and C+D things called?]{color=red}
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [*Reactant*]{underline=true} &#8211; a substance that is *consumed* by a chemical reaction
+- [*Product*]{underline=true} &#8211; a substance that *manufactured* in a chemical reaction
+- Chemical substances can be molecules or elements.
+
+=== layout: section
+
+# What is the difference between a reagent and a reactant? Can you name a substance that is a reagent and not a reactant in a reaction? Or vice versa?
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a substance that is [used to carry out]{color=red} a chemical reaction
+  - reagents can be more passive components to a reaction, such as catalysts and solvent
+- [Reactant]{underline=true} &#8211; a substance that is [consumed by]{color=red} a chemical reaction
+  - a reactant is always a reagent, but a reagent is not always a reactant; a catalyst is a reagent, but not a reactant
+- [Product]{underline=true} &#8211; a substance that manufactured in a chemical reaction
+  - Chemical substances can be molecules or elements. Often called chemical species.
+
+=== layout: section
+
+# What do we call a reactant in biochemistry?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule ([reactant]{color=red}) that is [acted upon by an]{color=red} [*enzyme*]{color=purple}
+
+=== layout: section
+
+# What is an Enzyme?
+
+=== layout: section
+
+# What is an Enzyme? Not all catalysts are enzymes.
+
+=== layout: section
+
+# The ribosome is mostly made of ribosomal RNA (rRNA), not protein. It builds all the proteins in your cells and acts as a bio-catalyst, but it is not an enzyme. What is this type of catalyst called?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule ([reactant]{color=red}) that is [acted upon by an enzyme]{color=red}
+- [Enzyme]{underline=true} &#8211; [proteins that catalyze]{color=red} chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+
+=== layout: section
+
+# Where does the substrate bind on the enzyme?
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reactant) that is acted upon by an enzyme
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{color=red underline=true} [&#8211; part of an enzyme where substrates bind and undergo a chemical reaction]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect05b-enzymes/image_003.png)
+
+=== layout: section
+
+# Six types of enzymes based on the type of reaction they catalyze
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect05b-enzymes/image_004.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *(1) Oxidoreductases*
+
+@body
+
+- Catalyze oxidation-reduction (redox) reactions.
+- Transfer of electrons or H and O atoms from one substance to another
+- At least one substrate becomes oxidized and at least one substrate becomes reduced.
+  - Common names include dehydrogenases, reductases, or oxidases.
+  - We will first meet a member of this class, lactate dehydrogenase, when we consider glycolysis, the first pathway in glucose degradation.
+
+=== layout: one-panel
+@replaceme
+
+# *(2) Transferases*
+
+@body
+
+- Catalyze group transfer reactions
+- These enzymes transfer functional groups between molecules.
+  - Common groups are methyl, acyl, amino, and phosphate.
+  - Often involves a cofactor that acts a donor.
+  - Kinases transfer phosphate groups
+
+=== layout: one-panel
+@replaceme
+
+# *(3) Hydrolases*
+
+@body
+
+- A hydrolase cleaves molecules by the addition of water.
+  - C-O, C-N, and C-S bonds are cleaved by addition of OH^-^ and H^+^
+- Formation of two products from a single substrate by hydrolysis
+- Involved in the degradation of polymers.
+  - Trypsin, the proteolytic enzyme already discussed, is a hydrolase.
+
+=== layout: one-panel
+@replaceme
+
+# *(4) Lyases*
+
+@body
+
+- A lyase can remove functional groups to form double bonds.
+  - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
+- A lyases can add functional groups to break a double bond.
+  - Non-hydrolytic addition of groups from substrates at a double bond location.
+
+=== layout: one-panel
+@replaceme
+
+# *(4) Lyases*
+
+@body
+
+- A lyase can remove functional groups to form double bonds.
+  - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
+- A lyases can add functional groups to break a double bond.
+  - Non-hydrolytic addition of groups from substrates at a double bond location.
+
+=== layout: one-panel
+@replaceme
+
+# *(5) Isomerases*
+
+@body
+
+- Isomerases just rearrange the existing atoms of a molecule, that is, create isomers of the starting material.
+  - Chemical formula does not change
+- Allow for structural or geometric changes within a compound.
+
+=== layout: one-panel
+@replaceme
+
+# *(6) Ligases*
+
+@body
+
+- Join together two molecules by synthesis of new bonds with simultaneous breakdown of ATP
+  - formation of carbon-carbon, carbon-sulfide, carbon-nitrogen, and carbon-oxygen bonds due to condensation reactions
+  - DNA ligase, an important enzyme in DNA replication, is representative of this class.
+
+=== layout: one-panel
+@replaceme
+
+# *Classification of Enzymes*
+
+@body
+
+![Slide image 5](assets/lect05b-enzymes/image_005.jpg)
+
+=== layout: stacked-panels
+@replaceme
+
+# *Enzyme Commission (EC) number*
+
+@top
+
+- [*EC 3*]{underline=true} enzymes are hydrolases (enzymes that use water to break up some other molecule)
+- [*EC 3.4*]{underline=true} are hydrolases that act on peptide bonds
+- [*EC 3.4.11*]{underline=true} are those hydrolases that cleave off the amino-terminal amino acid from a polypeptide
+- [*EC 3.4.11.4*]{underline=true} are those that cleave off the amino-terminal end from a tripeptide
+
+@bottom
+
+- [http\://en.wikipedia.org/wiki/Enzyme\_Commission\_number](http://en.wikipedia.org/wiki/Enzyme_Commission_number)
+
+=== layout: one-panel
+
+# *Enzyme Commission (EC) number*
+
+@body
+
+- EC 2. Transferases
+  - EC 2.1 Transferring One-Carbon Groups
+  - EC 2.2 Transferring Aldehyde or Ketonic Groups
+  - EC 2.3 Acyltransferases
+  - EC 2.4 Glycosyltransferases
+  - EC 2.5 Transferring Alkyl or Aryl Groups, Other than Methyl Groups
+  - EC 2.6 Transferring Nitrogenous Groups
+  - EC 2.7 Transferring Phosphorus-Containing Groups
+  - EC 2.8 Transferring Sulfur-Containing Groups
+  - EC 2.9 Transferring Selenium-Containing Groups
+
+=== layout: one-panel
+
+# *Enzyme Commission (EC) number*
+
+@body
+
+- EC 6.3\: Forming Carbon-Nitrogen Bonds
+  - EC 6.3.1\: Acid-Ammonia (or Amine) Ligases (Amide Synthases)
+  - EC 6.3.2\: Acid-Amino-Acid Ligases (Peptide Synthases)
+  - EC 6.3.3\: Cyclo-Ligases
+  - EC 6.3.4\: Other Carbon-Nitrogen Ligases
+  - EC 6.3.5\: Carbon-Nitrogen Ligases with Glutamine as Amido-N-Donor
+
+=== layout: one-panel
+@replaceme
+
+# *History of EC*
+
+@body
+
+- The first version was published in 1961.
+- The last printed edition, published in 1992, contains 3196 different enzymes.
+- The release on July, 24 2013 has 5212 different types of enzymes!!!
+- The Fall 2020 has 6,520 different types of enzymes
+- The Fall 2023 has 6,754 different types of enzymes!!!
+
+- [http\://enzyme.expasy.org/](http://enzyme.expasy.org/)
+
+- [http\://en.wikipedia.org/wiki/List\_of\_EC\_numbers](http://en.wikipedia.org/wiki/List_of_EC_numbers)
+
+- [http\://www.chem.qmul.ac.uk/iubmb/enzyme/](http://www.chem.qmul.ac.uk/iubmb/enzyme/)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect05b-enzymes/image_004.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+- [*Answer\:*]{color=red}
+- [*(5) Isomerase*]{color=red}
+
+![Slide image 6](assets/lect05b-enzymes/image_006.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+- [*Answer\:*]{color=red}
+- [*(1) Oxidoreductase*]{color=red}
+
+![Slide image 7](assets/lect05b-enzymes/image_007.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+- [*Answer\:*]{color=red}
+- [*(4) Lyase*]{color=red}
+
+![Slide image 8](assets/lect05b-enzymes/image_008.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+![Slide image 9](assets/lect05b-enzymes/image_009.png)
+
+- [*Answer\:*]{color=red}
+- [*(5) Isomerase*]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+- [*Answer\:*]{color=red}
+- [*(2) Transferase*]{color=red}
+- [*2.6.1*]{color=red}
+
+![Slide image 10](assets/lect05b-enzymes/image_010.png)
+
+- glycine
+
+- pyruvate
+
+- formate
+
+- alanine
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+![Slide image 11](assets/lect05b-enzymes/image_011.png)
+
+- [*Answer\:*]{color=red}
+- [*(6) Ligase*]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Classify the Reaction*
+
+@body
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+- [*Answer\:*]{color=red}
+- [*(3) Hydrolase*]{color=red}
+
+![Slide image 12](assets/lect05b-enzymes/image_012.png)
+
+=== layout: section
+
+# *Substrate binding*
+
+=== layout: one-panel
+
+# *Active site is formed by key amino acid side chains*
+
+@body
+
+![Slide image 13](assets/lect05b-enzymes/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Sucrase*
+
+@body
+
+![Slide image 14](assets/lect05b-enzymes/image_014.png)
+
+![Slide image 15](assets/lect05b-enzymes/image_015.jpg)
+
+- *Sucrose (C**~12~**H**~22~**O**~11~**)*
+
+- *Glucose (C**~6~**H**~12~**O**~6~**)*
+
+- *Fructose (C**~6~**H**~12~**O**~6~**)*
+
+- *Sucrase*
+
+=== layout: section
+
+# *Two theories for how a substrate can bind to enzyme* _Lock and key_ _Induced fit_ Only one (1) can be correct...
+
+=== layout: one-panel
+@replaceme
+
+# *Lock and Key Model*
+
+@body
+
+![Slide image 16](assets/lect05b-enzymes/image_016.jpg)
+
+- [active site has a rigid shape and only substrates with matching shape can fit]{color=red}
+- [Initial interaction is strong with NO conformational change of enzyme]{color=red}
+
+=== layout: two-panels
+
+# *Lock and Key Model*
+
+@left
+
+![Slide image 17](assets/lect05b-enzymes/image_017.png)
+
+@right
+
+![Slide image 18](assets/lect05b-enzymes/image_018.png)
+
+- [active site has a rigid shape and only substrates with matching shape can fit]{color=red}
+- [Initial interaction is strong with NO conformational change of enzyme]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Limitations to the Lock and Key Model*
+
+@body
+
+![Slide image 19](assets/lect05b-enzymes/image_019.png)
+
+- The lock and key model works with simple enzymes, but has a couple of major limitations\:
+- implies that only enzyme react to a specific substrate
+  - Implies The enzyme sucrase works on sucrose and nothing else, but ...
+  - enzymes can and do process multiple substrates, e.g., chymotrypsin
+- implies that active site has a rigid shape
+  - many enzymes change conformation upon substrate binding
+- [bring on the induced fit model]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Induced Fit Model*
+
+@body
+
+![Slide image 20](assets/lect05b-enzymes/image_020.jpg)
+
+- [Preferred model, because initial interaction is weak and a conformational change is induced]{color=red}
+
+=== layout: section
+
+# Enzymes only react to specific collection of substrates
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect05b-enzymes/image_021.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Enzymes are specific*
+
+@body
+
+![Slide image 22](assets/lect05b-enzymes/image_022.png)
+
+![Slide image 23](assets/lect05b-enzymes/image_023.png)
+
+![Slide image 24](assets/lect05b-enzymes/image_024.jpg)
+
+- *Trypsin*
+
+- *Thrombin*
+
+=== layout: one-panel
+@replaceme
+
+# *Enzymes detect stereochemistry*
+
+@body
+
+![Slide image 25](assets/lect05b-enzymes/image_025.jpg)
+
+=== layout: section
+
+# What is a Ligand?
+
+=== layout: one-panel
+
+# *Ligand*
+
+@body
+
+- A ligand in biochemistry is typically a small molecule, such as a hormone, neurotransmitter, or drug, that binds to a protein.
+- Ligands are often chosen for their specificity and ability to bind tightly to a target receptor, resulting in specific changes in the activity of the receptor and other cellular processes.
+  - Lipids, nucleic acids, carbohydrates, metal ions, and proteins can also act as ligands in certain circumstances, but they are less common than small molecule ligands.
+
+=== layout: one-panel
+@replaceme
+
+# *Ligand binding basics*
+
+@body
+
+- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+  - Most reversibly bound molecule is a ligand
+  - Virtually any molecule or any ion can serve as a ligand
+- Ligands bind to (surprise!) ligand binding sites
+  - Ligand binding can cause (or be caused by) a change in protein conformation 
+- Interactions between proteins and ligands can be regulated
+
+=== layout: one-panel
+
+# *BioLiP database*
+
+@body
+
+- BioLiP is a comprehensive ligand&#8211;protein interaction database
+- Many ligands are used as additives for solving the protein structures
+  - Thus not all ligands present in the database are biologically relevant.
+- BioLiP examines the biological relevance of ligands (as of Sept. 2018)
+  - Number of DNA/RNA ligands\: 47,931
+  - Number of peptide ligands\: 21,093
+  - Number of metal ligands\: 121,099
+  - Number of small molecule ligands\: 237,894
+- [https\://zhanggroup.org/BioLiP/index.cgi](https://zhanggroup.org/BioLiP/index.cgi)
+
+=== layout: section
+
+# What is a Cofactor? Cofactors are ligands, but not all ligands are cofactors.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Cofactor &#8211; non-protein small molecular entities (molecules, ions, atoms) that some enzymes require for activity, include both inorganic and organic molecular entities
+
+=== layout: section
+
+# What is a coenzyme? Coenzymes are cofactors, but not all cofactors are coenzymes. Cofactor &#8211; non-protein small molecular entities (molecules, ions, atoms) that some enzymes require for activity, include both inorganic and organic molecular entities
+
+=== layout: one-panel
+@replaceme
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Cofactor]{underline=true} &#8211; non-protein, small ligands that some enzymes require for activity.
+- The two main classes of cofactors are coenzymes and metals.
+- [Coenzymes]{underline=true} are organic molecules that cofactors derived from B vitamins.
+- [Prosthetic groups]{underline=true} &#8211; tightly bound coenzymes
+- An enzyme with its cofactor is a [holoenzyme]{underline=true} and without the cofactor, the enzyme is called an [apoenzyme]{underline=true}.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect05b-enzymes/image_026.png)
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
+- [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
+- [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
+- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- A [catalyst]{underline=true} is a chemical agent that speeds up a reaction without being consumed by the reaction
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reactant) that is acted upon by an enzyme
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect05b-enzymes/image_004.jpg)
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+  - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
+- [Cofactor]{underline=true} &#8211; small non-protein ligands that some enzymes require for activity.
+  - The two main classes of cofactors are coenzymes and metals.
+  - [Coenzymes]{underline=true} are organic molecules derived from vitamins.
+  - [Prosthetic groups]{underline=true} &#8211; tightly bound coenzymes
+- An enzyme with its cofactor is a [holoenzyme]{underline=true} and without the cofactor, the enzyme is called an [apoenzyme]{underline=true}.
+
+=== layout: section
+@replaceme
+
+# THE END

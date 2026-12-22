@@ -1,0 +1,604 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 24B*
+
+@body
+
+- Cancer Part 4\:
+- [Cancer Treatment]{color=red}
+- Chapter 18
+- Dr. Neil Voss
+- April 16, 2024
+
+=== layout: one-panel
+
+# *Cancer Outline*
+
+@body
+
+- What is cancer?
+- How does cancer develop?
+- How does cancer spread and kill?
+- What types of cancer are there?
+- What causes cancer?
+- How do you treat cancer?
+
+=== layout: section
+
+# Cancer Research
+
+=== layout: two-over-one-panels
+
+# *Publications*
+
+@top-left
+
+- Between 2015 to 2020, there were 792,367 publications related to cancer.
+- That is [434 published articles per day on cancer!!]{color=red}
+  - Hard to keep up with all the research
+
+@top-right
+
+![Slide image 1](assets/lect23e-cancer_4_treatment/image_001.png)
+
+@bottom
+
+- [https\://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+
+=== layout: one-panel
+
+# *Cancer Publications by Year*
+
+@body
+
+![Slide image 2](assets/lect23e-cancer_4_treatment/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Reproducibility of Results*
+
+@body
+
+![Slide image 3](assets/lect23e-cancer_4_treatment/image_003.png)
+
+- Bayer and Amgen reported that they had not been able to replicate many published findings
+- Reproducibility Project\: Cancer Biology (RPCB)
+  - [https\://www.cos.io/rpcb](https://www.cos.io/rpcb)
+- 8-year effort to replicate experiments from high-impact cancer biology papers published between 2010 and 2012.
+  - When preparing replications of 193 experiments from 53 papers there were a number of challenges.
+
+=== layout: one-panel
+@replaceme
+
+# *Reproducibility Project\: Cancer Biology (RPCB)*
+
+@body
+
+![Slide image 4](assets/lect23e-cancer_4_treatment/image_004.png)
+
+![Slide image 5](assets/lect23e-cancer_4_treatment/image_005.png)
+
+=== layout: one-panel
+
+# *Reproducibility of Results*
+
+@body
+
+- Ultimately, 50 replication experiments from 23 of the original papers were completed
+  - 85% smaller replication effect sizes on average
+- For positive effects, [only 40% of replications succeeded]{color=red} according the criteria
+
+=== layout: section
+
+# Cancer Screening
+
+=== layout: two-panels
+
+# *Cancer Screening*
+
+@left
+
+- Diagnose cancers by symptoms or routine screening
+  - All cancers can be treated
+- Ways to make a definitive diagnosis of cancer\:
+  - Screening tests, imaging, tumor enzyme tests, genetic tests
+
+@right
+
+![Slide image 6](assets/lect23e-cancer_4_treatment/image_006.png)
+
+=== layout: one-panel
+
+# *Routine Screening Types*
+
+@body
+
+- Mammography for breast cancer
+- Colonoscopy for colon cancer
+- PSA test for prostate cancer
+
+=== layout: one-panel
+@replaceme
+
+# *CT Scans*
+
+@body
+
+![Slide image 7](assets/lect23e-cancer_4_treatment/image_007.png)
+
+- Flight\:		0.03 mSv/trip
+- Chest X-ray\:	0.1-1.0 mSv
+- CT scan\:		10-30 mSv
+- Life\:			0.01 mSv/day
+
+- [http\://www.radiologyinfo.org/en/safety/index.cfm?pg=sfty\_xray](http://www.radiologyinfo.org/en/safety/index.cfm?pg=sfty_xray)
+
+- computerized axial tomography (CAT or CT) scanning
+- A CT scan machine produces a 3D X-ray
+  - same radiation as 20 chest X-rays
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect23e-cancer_4_treatment/image_008.png)
+
+- *PSA Test*
+
+![Slide image 9](assets/lect23e-cancer_4_treatment/image_009.png)
+
+=== layout: one-panel
+
+# *CA 27.29 Test*
+
+@body
+
+- the [*cancer antigen 27.29 blood test*]{color=red} is used to check for an antigen associated with [*breast cancer*]{color=red}
+- primarily used to [monitor stage 4 metastatic breast cancer]{color=red}
+- Not recommended for recurrence detection
+  - American Society of Clinical Oncologists (ASCO) has advised against it
+
+=== layout: section
+
+# Cancer Treatment
+
+=== layout: two-panels
+
+# *Approaches to Cancer Treatment*
+
+@left
+
+- Cancer treatment is focused on removing the primary tumor and then attacking any metastatic tumors
+  - Primary treatments\: Surgery, radiation, chemotherapy
+  - Supportive therapies\: Bone marrow transplant, immunotherapy, anti-angiogenesis drugs
+  - Experimental approaches\: Gene therapy, magnetism, phototherapy, viral infection
+
+@right
+
+![Slide image 10](assets/lect23e-cancer_4_treatment/image_010.png)
+
+=== layout: two-panels
+
+# *Chemotherapy Overview*
+
+@left
+
+- Administered orally or by infusion
+- Targets DNA, cellular synthesis, and cellular processes
+- Combination of drugs for various cancers
+- Common side effects\: Nausea, fatigue, hair loss
+
+@right
+
+![Slide image 11](assets/lect23e-cancer_4_treatment/image_011.png)
+
+=== layout: two-panels
+
+# *Chemotherapy*
+
+@left
+
+- Disrupts cells throughout the body
+- Targets fast-growing cells
+- Affects healthy cells and cancer cells
+
+@right
+
+![Slide image 12](assets/lect23e-cancer_4_treatment/image_012.png)
+
+=== layout: two-panels
+
+# *Radiation Therapy*
+
+@left
+
+- Targets rapidly dividing cells
+- Damages both cancerous and healthy cells
+- Localized effects\: Hair loss, skin irritation, blistering, burns
+- Systemic effects\: Dry mouth, fatigue, nausea
+
+@right
+
+![Slide image 13](assets/lect23e-cancer_4_treatment/image_013.png)
+
+=== layout: two-panels
+
+# *Bone Marrow Transplants*
+
+@left
+
+![Slide image 14](assets/lect23e-cancer_4_treatment/image_014.png)
+
+@right
+
+- Used with chemotherapy or high-dose radiation
+
+=== layout: section
+
+# Experimental Cancer Treatments
+
+=== layout: two-panels
+
+# *Emerging Cancer Treatments*
+
+@left
+
+- Immunotherapy\: Enhancing immune system to target tumor cells
+- Anti-angiogenesis\: Blocking blood supply to tumors
+- Gene therapy\: Targeting specific proteins promoting cancer
+- Challenges\: Expensive and optimization issues
+
+@right
+
+![Slide image 15](assets/lect23e-cancer_4_treatment/image_015.png)
+
+=== layout: two-panels
+
+# *Immunotherapy*
+
+@left
+
+- Boost the immune system
+  - Creating vaccines against the cancer
+  - Increasing the activity of killer cells
+  - Interferons aid immune cells
+
+@right
+
+![Slide image 16](assets/lect23e-cancer_4_treatment/image_016.png)
+
+=== layout: two-panels
+
+# *CAR T-Cell Therapy*
+
+@left
+
+- Chimeric antigen receptor (CAR) T-cell therapy
+- Genetically engineered T cells to target specific cancer antigens
+- Boosts the immune system's ability to fight cancer
+- Effective for blood cancers like leukemia and lymphoma
+
+@right
+
+![Slide image 17](assets/lect23e-cancer_4_treatment/image_017.png)
+
+=== layout: two-panels
+
+# *Anti-Angiogenesis*
+
+@left
+
+![Slide image 18](assets/lect23e-cancer_4_treatment/image_018.png)
+
+@right
+
+- Drugs to starve tumor by blocking blood supply
+- Once the tumor runs out of nutrients, it should shrink
+
+=== layout: two-panels
+
+# *Anti-Angiogenesis Struggles*
+
+@left
+
+![Slide image 19](assets/lect23e-cancer_4_treatment/image_019.png)
+
+@right
+
+- Avastin improves short-term survival for some cancers
+  - but are benefits temporary
+- Other anti-angiogenesis drugs under evaluation
+
+=== layout: two-panels
+
+# *Targeted Therapies*
+
+@left
+
+- Targets specific molecular changes in cancer cells
+- Less toxic to normal cells than chemotherapy
+- Examples\: Tyrosine kinase inhibitors, monoclonal antibodies
+- Resistance may develop over time
+
+@right
+
+![Slide image 20](assets/lect23e-cancer_4_treatment/image_020.png)
+
+=== layout: two-panels
+
+# *Cancer Gene Therapy Challenges*
+
+@left
+
+- Numerous genetic mutations to correct
+- Complex relationship between mutations and disease promoters
+
+@right
+
+![Slide image 21](assets/lect23e-cancer_4_treatment/image_021.png)
+
+=== layout: two-panels
+
+# *Personalized Cancer Treatment*
+
+@left
+
+- Tailoring treatment to each patient
+- Transcriptome analysis to determine gene expression in tumor cells
+- 21 key genes in breast tumors indicate metastasis likelihood
+
+@right
+
+![Slide image 22](assets/lect23e-cancer_4_treatment/image_022.png)
+
+=== layout: two-panels
+
+# *Oncotype DX*
+
+@left
+
+- Measures activity of 21 key genes
+- Generates a recurrence score
+- High score indicates higher likelihood of cancer recurrence after surgery
+
+@right
+
+![Slide image 23](assets/lect23e-cancer_4_treatment/image_023.png)
+
+=== layout: two-panels
+
+# *Systems Biology Applications*
+
+@left
+
+- Cancer Genome Atlas project monitors 2,000 genes in cancer cells
+- Tailoring treatment based on gene expression patterns
+- DNA sequencing to identify disease predisposition
+
+@right
+
+![Slide image 24](assets/lect23e-cancer_4_treatment/image_024.png)
+
+=== layout: two-panels
+
+# *Steve Jobs*
+
+@left
+
+- Steve Jobs' battle with cancer started in 2003 when it was discovered during a CT scan for kidney stones
+- He delayed surgery for 9 months, which may have contributed to his death due to the cancer spreading
+- Jobs had his genome sequenced to develop a personalized treatment targeting his specific mutated cell pathways
+
+@right
+
+![Slide image 25](assets/lect23e-cancer_4_treatment/image_025.png)
+
+=== layout: two-panels
+
+# *Steve Jobs*
+
+@left
+
+- Steve Jobs went for an experimental treatment in Switzerland in 2009
+- Radioactive isotope to attack faulty hormone-producing cells
+- While the treatments may have extended his life, the delay in starting the treatment may have resulted in his death
+
+@right
+
+![Slide image 25](assets/lect23e-cancer_4_treatment/image_025.png)
+
+=== layout: two-panels
+
+# *Magnetism and Phototherapy*
+
+@left
+
+![Slide image 26](assets/lect23e-cancer_4_treatment/image_026.png)
+
+@right
+
+- Magnetism and phototherapy are in early experimental stages for cancer treatment
+- Magnets are being tested to target chemotherapy more precisely, while lasers and light-sensitive drugs are used to target deep tumors within organs
+
+=== layout: two-panels
+
+# *Metabolic Shortcuts in Cancer Cells*
+
+@left
+
+- Rapid division leads to metabolic shortcuts
+- Incomplete glucose breakdown into ATP
+- Increased glycolysis, limited citric acid cycle, and oxidative phosphorylation
+  - Underdeveloped mitochondria
+- Makes cancer cells more susceptible to viral infections
+
+@right
+
+![Slide image 27](assets/lect23e-cancer_4_treatment/image_027.png)
+
+=== layout: two-over-one-panels
+@replaceme
+
+# *Viruses and Cancer*
+
+@top-left
+
+- Cancer cells replicate wildly but have weaker defenses against infections
+- Weak viruses can be created to invade and destroy tumor cells
+- Viral cancer treatment dates back to 1951, with a leukemia patient's remission after chickenpox infection
+  - Unfortunately the moment the chicken pox went away, the leukemia came back and the child died.
+- In 1990, Roizman, a Chicago virologist removed a gene from herpes virus that makes it unable to infect healthy cells &#8211; but not cancer.
+  - It slowed the growth of cancer cells, though it didn't kill them.
+
+@top-right
+
+![Slide image 28](assets/lect23e-cancer_4_treatment/image_028.png)
+
+@bottom
+
+- [http\://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html](http://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html)
+
+=== layout: two-panels
+
+# *Tumor-Targeting Viruses*
+
+@left
+
+- Oncolytic viruses selectively infect and kill cancer cells
+- Leave healthy cells unharmed
+- Examples\: Reovirus, adenovirus, and herpes simplex virus
+- Can be combined with other treatments
+
+@right
+
+![Slide image 29](assets/lect23e-cancer_4_treatment/image_029.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Viral Treatment of Lymphoma*
+
+@left
+
+![Slide image 30](assets/lect23e-cancer_4_treatment/image_030.png)
+
+@right
+
+- Viruses can be used to selectively target and kill cancer cells
+- Minimal damage to healthy cells
+- Promising results in some lymphoma cases
+
+- [_http\://xkcd.com/938/_](http://xkcd.com/938/)
+
+=== layout: one-panel
+
+# *HIV to Cure Cancer?*
+
+@body
+
+- [http\://www.nytimes.com/2011/09/13/health/13gene.html](http://www.nytimes.com/2011/09/13/health/13gene.html)
+
+![Slide image 31](assets/lect23e-cancer_4_treatment/image_031.png)
+
+- Modified HIV virus used to reprogram immune cells
+- Reprogrammed immune cells target and destroy cancer cells
+- Early clinical trials show promise
+
+=== layout: two-panels
+
+# *Other Viral Treatments*
+
+@left
+
+- Engineered vaccinia virus tested against advanced liver cancer
+- Engineered herpes virus in advanced trials against melanoma
+- Side effects are generally mild, including nausea, fatigue, and aches
+
+@right
+
+![Slide image 32](assets/lect23e-cancer_4_treatment/image_032.png)
+
+=== layout: two-panels
+
+# *Nanotechnology in Cancer Treatment*
+
+@left
+
+- Nanoparticles for targeted drug delivery
+- Improved precision, reduced side effects
+- Potential for imaging and diagnostics
+- Ongoing research and development
+
+@right
+
+![Slide image 33](assets/lect23e-cancer_4_treatment/image_033.png)
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *Cancer Outline*
+
+@body
+
+- What is cancer?
+- How does cancer develop?
+- How does cancer spread and kill?
+- What types of cancer are there?
+- What causes cancer?
+- How do you treat cancer?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 34](assets/lect23e-cancer_4_treatment/image_034.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Self-sufficiency in growth signals]{color=blue}
+  - Normal cells require growth cells to proliferate, but cancer cells escape this requirement
+- [Insensitivity to antigrowth signals]{color=#00A933}
+  - Normal tissues are protected from over-proliferation by a variety of inhibitory signals, but cancer cells are insensitive to these signals
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Avoid apoptosis]{color=purple}
+  - Apoptosis is used by normal cells to prevent damaged or defective cells from continuing to divide; apoptosis is inhibited or disrupted in cancer cells
+- [Limitless replicative potential]{color=#FF4000}
+  - Normal cells have limited replicative potential due to telomere loss; cancer cells contain active telomerase (or other mechanisms) to maintain telomeres
+
+=== layout: one-panel
+@replaceme
+
+# *Six Hallmarks of Cancer*
+
+@body
+
+- [Sustained angiogenesis]{color=#800080}
+  - Tumor cells cannot grow beyond a few mm without a blood supply; cancer cells trigger angiogenesis by activating genes
+- [Tissue invasion and metastasis]{color=#B47804}
+  - Cancer cells lose adhesiveness with neighbors, invade nearby tissues, and eventually metastasize around the body via the circulatory system
+
+=== layout: section
+@replaceme
+
+# THE END

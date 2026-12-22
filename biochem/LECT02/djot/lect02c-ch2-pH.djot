@@ -1,0 +1,938 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 2C*
+
+@body
+
+- pH
+- Chapter 2
+- Dr. Neil Voss
+- Jan 29, 2026
+
+=== layout: section
+
+# What is pH?
+
+=== layout: one-panel
+
+# *What is pH?*
+
+@body
+
+- By definition, pH is a measure of the amount of hydrogen ions (protons) in a solution.
+  - But it tells us so much more...
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *pH of some common solutions*
+
+![Slide image 1](assets/lect02c-ch2-pH/image_001.jpg)
+
+- High pH (Low H+ concentration) in blood plasma or urine\: [alkalosis]{color=#333399}
+- Low pH (High H+ concentration) in blood plasma\: [acidosis]{color=red}
+
+=== layout: section
+
+# How does pH affect chemistry?
+
+=== layout: one-panel
+
+# *Effect of pH*
+
+@body
+
+- The pH of human blood is about 7.4
+- a pH change of 0.5 in either direction can cause coma or death.
+
+![Slide image 2](assets/lect02c-ch2-pH/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Ionization of Water*
+
+@body
+
+- Very small amounts of pure water dissociate and form hydronium (H~3~O^+^) and hydroxyl (OH^&#8722;^) ions, with the concentration ion of each being 10^&#8722;7^ M.
+  - For simplicity, we refer to the hydronium ion simply as a hydrogen ion (H^+^) and write the equilibrium as
+
+![Slide image 4](assets/lect02c-ch2-pH/image_004.png)
+
+![Slide image 3](assets/lect02c-ch2-pH/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect02c-ch2-pH/image_005.png)
+
+- *Water can be ionized*
+
+- Hydronium ion
+  - [H]{color=#4C4C4C}[~3~]{color=#4C4C4C}[O]{color=#4C4C4C}[^+^]{color=#4C4C4C}
+  - [Shorthand is H]{color=#4C4C4C}[^+^]{color=#4C4C4C}[, though free protons are not found in solution]{color=#4C4C4C}
+- Hydroxide ion
+  - [OH]{color=#4C4C4C}[^-^]{color=#4C4C4C}
+- The rapid transfer of protons
+- and hydroxide ions through solution is called &#8220;proton hopping&#8221;
+
+=== layout: section
+
+# What does a pH of 7 mean?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect02c-ch2-pH/image_006.jpg)
+
+Native reconstruction needed: 31 positioned diagram labels.
+
+=== layout: section
+
+# Quantitative Nature of pH
+
+=== layout: one-panel
+
+# *Equilibrium Constant*
+
+@body
+
+![Slide image 7](assets/lect02c-ch2-pH/image_007.png)
+
+- in which the brackets denote molar concentrations (M) of the molecules.
+
+=== layout: one-panel
+@replaceme
+
+# *Equilibrium Constant*
+
+@body
+
+![Slide image 7](assets/lect02c-ch2-pH/image_007.png)
+
+- [what is the concentration of water in water?]{color=#990099}
+
+=== layout: one-panel
+
+# *Concentration of Water*
+
+@body
+
+- The density of water is approximately 1.0 g per mL or 1000.0 g per L
+- Its molar mass is 18.02 g/mol
+  - (or 1/18.02=0.055 mol/g).
+- Therefore, the molar concentration of water is\:
+- \[H~2~O\] = 1000.0 g/L &#247; 18.02 g/mol = 55.5 mol/L.
+  - [\[H]{color=red}[~2~]{color=red}[O\] = 55.5 M]{color=red}
+
+=== layout: one-panel
+
+# *Equilibrium Constant*
+
+@body
+
+![Slide image 7](assets/lect02c-ch2-pH/image_007.png)
+
+- Substituting the concentration of H^+^ and OH^&#8722;^ (10^&#8722;7^ M, each) and the concentration of water .
+
+![Slide image 8](assets/lect02c-ch2-pH/image_008.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Ion Product of Water*
+
+@body
+
+- The concentration of water is essentially unchanged by the small amount of ionization
+  - \[H~2~O\] >> \[H^+^\]
+- we can ignore any change in the concentration of water and define a new constant\:
+- which then simplifies to
+- K~w~ is the ion product of water.
+  - [At 25&#176;C, K]{color=red}[~w~]{color=red} [is 1.0 &#215; 10]{color=red}[^&#8722;14^]{color=red} [M]{color=red}[^2^]{color=red}[.]{color=red}
+
+![Slide image 9](assets/lect02c-ch2-pH/image_009.png)
+
+![Slide image 10](assets/lect02c-ch2-pH/image_010.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Definition of pH*
+
+@body
+
+- The pH of any solution is quantitatively defined as
+- Note that the concentrations of H^+^ and OH^&#8722;^ are reciprocally related;
+- thus, pH + pOH = 14,
+  - where pOH is determined by substituting the hydroxide ion concentration for the proton concentration in the equation
+
+![Slide image 11](assets/lect02c-ch2-pH/image_011.png)
+
+=== layout: section
+
+# What does a pH of 7 mean? Quantitatively
+
+=== layout: one-panel
+
+# *The pH Scale*
+
+@body
+
+- In any aqueous solution at 25&#176;C the product of H^+^ and OH^&#8211;^ is constant\:
+  - [\[H]{color=red}[^+^]{color=red}[\] &#215; \[OH]{color=red}[^&#8211;^]{color=red}[\] = 10]{color=red}[^&#8211;14^]{color=red}
+- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\: 
+  - [pH = &#8211;log \[H]{color=red}[^+^]{color=red}[\]]{color=red}
+- For a neutral aqueous solution\:
+  - [\[H]{color=red}[^+^]{color=red}[\] is 10]{color=red}[^&#8211;7^]{color=red} [= &#8211;(&#8211;7) = 7]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has a pH of&#160;6?
+
+- A) 10^6^ M
+- B) 10^8^ M
+- C) 10^&#8211;6^ M
+- D) 10^&#8211;8^ M
+- E) 10^&#8211;14^ M
+- F) 6 M
+- G) 8 M
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- What is the hydrogen ion concentration, \[H^+^\],
+- when the pH is 7.4?
+
+- [Answer\:]{color=red}
+- [7.4 = &#8211;log]{color=red}[~10~]{color=red} [\[H]{color=red}[^+^]{color=red}[\]]{color=red}
+- [\[H]{color=red}[^+^]{color=red}[\] = 10]{color=red}[^&#8211;7.4^]{color=red} [= 4.0 &#215; 10]{color=red}[^&#8211;8^]{color=red} [M]{color=red}
+
+=== layout: one-panel
+
+# *Consequences of pH*
+
+@body
+
+- If concentration of H^+^ is high, then the concentration of OH^&#8722;^ must be low, and vice versa.
+  - For example, if \[H^+^\]=10^&#8722;2^ M, then \[OH^&#8722;^\] = 10^&#8722;12^ M.
+- If the \[H^+^\] equals 3.33 &#215; 10^&#8722;5^ M in a solution, what would the \[OH^&#8722;^\] be?
+
+=== layout: one-panel
+@replaceme
+
+# *Consequences of pH*
+
+@body
+
+- If the \[H^+^\] equals 3.33 &#215; 10^&#8722;5^ M in a solution, what would the \[OH^&#8722;^\] be?
+- We solve by using the equation for the ion product of water\:
+- We can determine the \[OH^&#8211;^\] by rearranging the equation to solve for \[OH^&#8211;^\] and inserting the proton concentration\:
+- if either ion concentration is known, the other one is easily obtained.
+
+![Slide image 12](assets/lect02c-ch2-pH/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect02c-ch2-pH/image_013.png)
+
+- What is the pH of a 0.1 M solution of the very strong base NaOH?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect02c-ch2-pH/image_013.png)
+
+- What is the pH of a 0.1 M solution of the very strong base NaOH?
+
+- Notice that 1 mole of sodium hydroxide produces 1 mole of Na+ and 1 mole of OH&#8722; ions.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- What is the pH of a 0.1 M solution of the very strong base NaOH?
+
+![Slide image 14](assets/lect02c-ch2-pH/image_014.png)
+
+=== layout: section
+
+# Conjugate Acid-Base Pairs
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+![Slide image 15](assets/lect02c-ch2-pH/image_015.png)
+
+- Acids ionize to produce a proton and a base\:
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+  - Conversely, the protonation of a base yields its conjugate acid.
+
+=== layout: one-panel
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- Acids ionize to produce a proton and a base.
+- Bases protonate to produce an acid.
+- Acetic acid and acetate ion are a conjugate acid&#8211;base pair\:
+
+![Slide image 16](assets/lect02c-ch2-pH/image_016.png)
+
+=== layout: two-over-one-panels
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@top-left
+
+- [carbonic acid]{color=#990000}
+- [acetic acid]{color=#990000}
+- [lactic acid]{color=#990000}
+- [citric acid]{color=#990000}
+- [boric acid]{color=#990000}
+
+@top-right
+
+- [carbonate]{color=#000099}
+- [acetate]{color=#000099}
+- [lactate]{color=#000099}
+- [citrate]{color=#000099}
+- [borate]{color=#000099}
+
+@bottom
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [???]{color=#000099}
+- [acetate]{color=#000099}
+  - ???
+- [lactate]{color=#000099}
+  - [???]{color=#000099}
+- [citrate]{color=#000099}
+  - [???]{color=#000099}
+- [borate]{color=#000099}
+  - [???]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [CO]{color=#000099}[~3~]{color=#000099}[^&#8722;2^]{color=#000099} [+ 2H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.8, 10.3]{color=#000099}
+- [acetate]{color=#000099}
+  - ???
+- [lactate]{color=#000099}
+  - [???]{color=#000099}
+- [citrate]{color=#000099}
+  - [???]{color=#000099}
+- [borate]{color=#000099}
+  - [???]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [CO]{color=#000099}[~3~]{color=#000099}[^&#8722;2^]{color=#000099} [+ 2H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.8, 10.3]{color=#000099}
+- [acetate]{color=#000099}
+  - [CH&#8323;COO]{color=#000099}[^&#8211;^]{color=#990000} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=4.8]{color=#000099}
+- [lactate]{color=#000099}
+  - [???]{color=#000099}
+- [citrate]{color=#000099}
+  - [???]{color=#000099}
+- [borate]{color=#000099}
+  - [???]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [CO]{color=#000099}[~3~]{color=#000099}[^&#8722;2^]{color=#000099} [+ 2H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.8, 10.3]{color=#000099}
+- [acetate]{color=#000099}
+  - [CH&#8323;COO]{color=#000099}[^&#8211;^]{color=#990000} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=4.8]{color=#000099}
+- [lactate]{color=#000099}
+  - [CH]{color=#000099}[~3~]{color=#000099}[CH(OH)COO]{color=#000099}[^&#8211;^]{color=#000099} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.9]{color=#000099}
+- [citrate]{color=#000099}
+  - [???]{color=#000099}
+- [borate]{color=#000099}
+  - [???]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [CO]{color=#000099}[~3~]{color=#000099}[^&#8722;2^]{color=#000099} [+ 2H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.8, 10.3]{color=#000099}
+- [acetate]{color=#000099}
+  - [CH&#8323;COO]{color=#000099}[^&#8211;^]{color=#990000} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=4.8]{color=#000099}
+- [lactate]{color=#000099}
+  - [CH]{color=#000099}[~3~]{color=#000099}[CH(OH)COO]{color=#000099}[^&#8211;^]{color=#000099} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.9]{color=#000099}
+- [citrate]{color=#000099}
+  - [C]{color=#000099}[~3~]{color=#000099}[H]{color=#000099}[~5~]{color=#000099}[O(COO)]{color=#000099}[~3~]{color=#000099}[^&#8722;3^]{color=#000099}  [+ 3H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.1,4.7,6.4]{color=#000099}
+- [borate]{color=#000099}
+  - [???]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- [carbonic acid]{color=#990000}
+  - [O=C(OH)]{color=#990000}[~2~]{color=#990000}
+- [acetic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[COOH]{color=#990000}
+- [lactic acid]{color=#990000}
+  - [CH]{color=#990000}[~3~]{color=#990000}[CH(OH)COOH]{color=#990000}
+- [citric acid]{color=#990000}
+  - [C]{color=#990000}[~3~]{color=#990000}[H]{color=#990000}[~5~]{color=#990000}[O(COOH)]{color=#990000}[~3~]{color=#990000}
+- [boric acid]{color=#990000}
+  - [B(OH)]{color=#990000}[~3~]{color=#990000}
+
+- [carbonate]{color=#000099}
+  - [CO]{color=#000099}[~3~]{color=#000099}[^&#8722;2^]{color=#000099} [+ 2H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.8, 10.3]{color=#000099}
+- [acetate]{color=#000099}
+  - [CH&#8323;COO]{color=#000099}[^&#8211;^]{color=#990000} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=4.8]{color=#000099}
+- [lactate]{color=#000099}
+  - [CH]{color=#000099}[~3~]{color=#000099}[CH(OH)COO]{color=#000099}[^&#8211;^]{color=#000099} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.9]{color=#000099}
+- [citrate]{color=#000099}
+  - [C]{color=#000099}[~3~]{color=#000099}[H]{color=#000099}[~5~]{color=#000099}[O(COO)]{color=#000099}[~3~]{color=#000099}[^&#8722;3^]{color=#000099}  [+ 3H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=3.1,4.7,6.4]{color=#000099}
+- [borate]{color=#000099}
+  - [B(OH)]{color=#000099}[~4~]{color=#000099}[^&#8722;^]{color=#000099} [+ H]{color=#000099}[^+^]{color=#000099}[, pK]{color=#000099}[~a~]{color=#000099}[=9.2]{color=#000099}
+
+- The species formed is the conjugate base and is distinguished from the acid with the suffix &#8220;[&#8211;ate.]{color=red}&#8221;
+
+=== layout: section
+
+# Acids have different tendencies to ionize
+
+=== layout: one-panel
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+![Slide image 17](assets/lect02c-ch2-pH/image_017.png)
+
+=== layout: section
+
+# How can we measure the strength of an acid?
+
+=== layout: one-panel
+
+# *Acid Strength*
+
+@body
+
+- How can we measure the strength of an acid?
+  - For instance, how can we determine whether an acid will dissociate in a given biochemical environment, such as the blood?
+  - Let us examine weak acids.
+- The ionization equilibrium of a weak acid (HA) is given by
+
+![Slide image 18](assets/lect02c-ch2-pH/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Acid Strength*
+
+@body
+
+- The ionization equilibrium of a weak acid (HA) is given by
+- The equilibrium constant K~a~ for this ionization is defined by\:
+
+![Slide image 18](assets/lect02c-ch2-pH/image_018.png)
+
+![Slide image 19](assets/lect02c-ch2-pH/image_019.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Acid Strength*
+
+@body
+
+- The equilibrium constant K~a~ for this ionization is defined by\:
+  - it is the ratio of the dissociated components to the associated complex.
+- The larger the K~a~ the stronger the acid. Similarly you could define the K~d~.
+
+![Slide image 19](assets/lect02c-ch2-pH/image_019.png)
+
+=== layout: one-panel
+
+# *Conjugate acid-base pairs*
+
+@body
+
+![Slide image 20](assets/lect02c-ch2-pH/image_020.jpg)
+
+=== layout: section
+
+# Relationship between pH and the ratio of acid to base, K~a~
+
+=== layout: one-panel
+@replaceme
+
+# *Relating pH and K**~a~*
+
+@body
+
+![Slide image 20](assets/lect02c-ch2-pH/image_019.png)
+
+- rearrange the equation above
+
+![Slide image 21](assets/lect02c-ch2-pH/image_021.png)
+
+- the left side, looks like a pH term.
+
+=== layout: one-panel
+@replaceme
+
+# *Relating pH and K**~a~*
+
+@body
+
+![Slide image 21](assets/lect02c-ch2-pH/image_021.png)
+
+- the left side, looks like a pH term. Take the logarithm of both sides
+
+![Slide image 22](assets/lect02c-ch2-pH/image_022.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Relating pH and K**~a~*
+
+@body
+
+![Slide image 22](assets/lect02c-ch2-pH/image_022.png)
+
+- the left side is just pH
+- we define log(1/K~a~) as the pK~a~ of the acid.
+
+![Slide image 23](assets/lect02c-ch2-pH/image_023.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Henderson-Hasselbalch Equation*
+
+@body
+
+![Slide image 23](assets/lect02c-ch2-pH/image_023.png)
+
+- the pK~a~ is simply the pH at which the acid is exactly half dissociated.
+
+=== layout: one-panel
+@replaceme
+
+# *Henderson-Hasselbalch Equation*
+
+@body
+
+- [a matter of confusion...]{color=red}
+- [what are the differences?]{color=red}
+
+=== layout: one-panel
+
+# *Khan Academy*
+
+@body
+
+- Here is a video on the same concept from the Khan Academy on the derivation of the Henderson-Hasselbalch equation\:
+- [https\://youtu.be/oIlMsYOKEsc](https://youtu.be/oIlMsYOKEsc)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [pK]{color=red}[~a~]{color=red} [=]{color=red} [*p*]{color=red}[roton &#8220;]{color=red}[*K*]{color=red}[atching&#8221;]{color=red} [*a*]{color=red}[bility]{color=red}
+- [The stronger the acid, the lower the pK]{color=red}[~a~]{color=red}
+
+![Slide image 24](assets/lect02c-ch2-pH/image_024.png)
+
+- Stronger acids are more likely to dissociate &#8211; higher K~a~, lower pK~a~
+
+- Dissociation constant, an equilibrium constant for ions
+
+- [KNOW THIS (get a tattoo of it if you must)\:]{color=orange}
+- [If pH is below pK]{color=orange}[~a~]{color=orange} [then it is mostly in the acid form\:]{color=orange} [*HA*]{color=orange}
+- [If pH is above pK]{color=orange}[~a~]{color=orange} [then it is mostly in the conj. base form\:]{color=orange} [*A*]{color=orange}[*^&#8211;^*]{color=orange}
+
+=== layout: section
+
+# Effect of pH on Proteins
+
+=== layout: one-panel
+@replaceme
+
+# *Effect of pH on Proteins*
+
+@body
+
+![Slide image 25](assets/lect02c-ch2-pH/image_025.png)
+
+- [less H]{color=red}
+
+- [more H]{color=#0000FF}
+
+=== layout: section
+
+# Sample Problems
+
+=== layout: one-panel
+@replaceme
+
+# *Protonation*
+
+@body
+
+- Acetic acid has a pK~a~ of 4.76. What is its most abundant form at pH 7?
+
+![Slide image 25](assets/lect02c-ch2-pH/image_023.png)
+
+![Slide image 25](assets/lect02c-ch2-pH/image_016.png)
+
+- [B. this side]{color=red}
+
+- [A. this side]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Protonation*
+
+@body
+
+- Acetic acid has a pK~a~ of 4.76. What is its most common species at pH 7?
+- [pH > pK]{color=red}[~a~]{color=red} [&#8594; \[A]{color=red}[^&#8211;^]{color=red}[\] > \[HA\]]{color=red}
+
+![Slide image 25](assets/lect02c-ch2-pH/image_016.png)
+
+![Slide image 26](assets/lect02c-ch2-pH/image_026.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect02c-ch2-pH/image_027.png)
+
+- *of strong acid*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- What is the \[A^&#8211;^\]\:\[HA\] ratio when the weak acid is in a solution one pH unit above the pKa?
+- pH = pKa + 1
+  - A) 1\:1
+  - B) 1\:10
+  - C) 10\:1
+  - D) 2\:1
+  - E) 1\:2
+  - F) None of the above
+
+- [Answer\: C]{color=red}
+
+![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
+
+=== layout: one-panel
+
+
+@body
+
+- Calculate the ratio of acetate\:acetic acid in buffer at pH = 5.3.
+  - Which one is the conjugate acid (HA) and which one is the conjugate base (A-)?
+  - What other information do you need?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Calculate the ratio of acetate\:acetic acid in buffer at pH = 5.3.
+  - Which one is the conjugate acid and which one is the conjugate base?
+    - HA = acetic acid
+    - A^&#8211;^ = acetate
+  - What other information do you need?
+    - pK~a~ = 4.76
+
+- [Answer\: 10]{color=red}[^5.30&#8211;4.76^]{color=red} [= 10]{color=red}[^0.54^]{color=red} [= 3.5 times more acetate than acetic acid]{color=red}
+
+![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
+
+![Slide image 27](assets/lect02c-ch2-pH/image_026.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Calculate the pH of a solution of lactic acid at 0.01 M and lactate at 0.087 M.
+  - Which one is the conjugate acid (HA) and which one is the conjugate base (A-)?
+  - What other information do you need?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Calculate the pH of a solution of lactic acid at 0.01 M and lactate at 0.087 M.
+  - Which one is the conjugate acid and which one is the conjugate base?
+    - HA = lactic acid
+    - A^&#8211;^ = lactate
+  - What other information do you need?
+    - pK~a~ of lactic acid is 3.86
+
+![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
+
+- [Answer\: pH=3.86+ log(0.087/0.01) = 4.8]{color=red}
+
+=== layout: one-panel
+
+# *More problems...*
+
+@body
+
+- Q16. Find the pK~a~. For an acid HA, the concentrations of HA and A^&#8722;^ are 0.075 and 0.025, respectively, at pH 6.0. What is the pK~a~ value for HA?
+- Q18. What&#8217;s the ratio? An acid with a pK~a~ of 8.0 is present in a solution with a pH of 6.0. What is the ratio of the protonated to the deprotonated form of the acid?
+
+=== layout: one-panel
+
+# *More problems...*
+
+@body
+
+- Q16. Find the pK~a~. For an acid HA, the concentrations of HA and A^&#8722;^ are 0.075 and 0.025, respectively, at pH 6.0. What is the pK~a~ value for HA?
+  - 6 = pKa + log(1/3)
+  - pKa = 6 &#8211; log(1/3) = 6.48
+- Q18. What&#8217;s the ratio? An acid with a pK~a~ of 8.0 is present in a solution with a pH of 6.0. What is the ratio of the protonated to the deprotonated form of the acid?
+  - 6 = 8 + log(\[A-\]/\[HA\])
+  - \[HA\]/\[A-\] = 10^8-6^ = 100\:1
+  - Note \[HA\] is on top
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect02c-ch2-pH/image_006.jpg)
+
+Native reconstruction needed: 31 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 28](assets/lect02c-ch2-pH/image_028.png)
+
+=== layout: one-panel
+
+# *The pH Scale*
+
+@body
+
+- In any aqueous solution at 25&#176;C the product of H^+^ and OH^&#8211;^ is constant\:
+  - [\[H]{color=red}[^+^]{color=red}[\] &#215; \[OH]{color=red}[^&#8211;^]{color=red}[\] = 10]{color=red}[^&#8211;14^]{color=red}
+- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\: 
+  - [pH = &#8211;log \[H]{color=red}[^+^]{color=red}[\]]{color=red}
+- For a neutral aqueous solution\:
+  - [\[H]{color=red}[^+^]{color=red}[\] is 10]{color=red}[^&#8211;7^]{color=red} [= &#8211;(&#8211;7) = 7]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Conjugate Acid-Base Pairs*
+
+@body
+
+- Acids ionize to produce a proton and a base.
+- Bases protonate to produce an acid.
+- Acetic acid and acetate ion are a conjugate acid&#8211;base pair\:
+
+![Slide image 28](assets/lect02c-ch2-pH/image_016.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Henderson-Hasselbalch Equation*
+
+@body
+
+![Slide image 28](assets/lect02c-ch2-pH/image_023.png)
+
+- the pK~a~ is simply the pH at which the acid is exactly half dissociated.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [pK]{color=red}[~a~]{color=red} [=]{color=red} [*p*]{color=red}[roton &#8220;]{color=red}[*K*]{color=red}[atching&#8221;]{color=red} [*a*]{color=red}[bility]{color=red}
+- [The stronger the acid, the lower the pK]{color=red}[~a~]{color=red}
+
+![Slide image 28](assets/lect02c-ch2-pH/image_024.png)
+
+- Stronger acids are more likely to dissociate &#8211; higher K~a~, lower pK~a~
+
+- Dissociation constant, an equilibrium constant for ions
+
+- [KNOW THIS (get a tattoo of it if you must)\:]{color=orange}
+- [If pH is below pK]{color=orange}[~a~]{color=orange} [then it is mostly in the form\:]{color=orange} [*HA*]{color=orange}
+- [If pH is above pK]{color=orange}[~a~]{color=orange} [then it is mostly in the form\:]{color=orange} [*A*]{color=orange}[*^&#8211;^*]{color=orange}
+
+=== layout: one-panel
+@replaceme
+
+# *Effect of pH on Proteins*
+
+@body
+
+![Slide image 28](assets/lect02c-ch2-pH/image_025.png)
+
+- [less H]{color=red}
+
+- [more H]{color=#0000FF}
+
+=== layout: section
+@replaceme
+
+# THE END

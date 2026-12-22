@@ -1,0 +1,272 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 15D*
+
+@body
+
+- Cell Communication
+- Part 3\: Transduction
+- Chapter 11
+- Dr. Neil Voss
+- March 14, 2024
+
+=== layout: section
+
+# Step 2\: Transduction
+
+=== layout: one-panel
+
+# *Signal Transduction Pathways*
+
+@body
+
+- The molecules that relay a signal from receptor to response are mostly proteins
+- Like falling dominoes, the receptor activates another protein, which activates another, and so on, until the protein producing the response is activated
+- At each step, the signal is transduced into a different form, usually a shape change in a protein
+
+=== layout: two-panels
+
+# *Phosphorylation*
+
+@left
+
+- In many pathways, the signal is transmitted by a cascade of protein phosphorylations
+- This phosphorylation and dephosphorylation system acts as a  molecular switch, turning activities on  and off
+
+@right
+
+![Slide image 1](assets/lect15d-cell_comm_3-transduction/image_001.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Kinases and Phosphatases*
+
+@left
+
+![Slide image 2](assets/lect15d-cell_comm_3-transduction/image_002.png)
+
+@right
+
+- *Protein* [*kinases*]{underline=true} transfer phosphates from ATP to protein, a process called phosphorylation
+- *Protein* [*phosphatases*]{underline=true} remove the phosphates from proteins, a process called dephosphorylation
+
+=== layout: two-panels
+
+# *Protein processing*
+
+@left
+
+![Slide image 2](assets/lect15d-cell_comm_3-transduction/image_001.png)
+
+@right
+
+![Slide image 3](assets/lect15d-cell_comm_3-transduction/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.10a
+
+@body
+
+![Slide image 4](assets/lect15d-cell_comm_3-transduction/image_004.jpg)
+
+- *Signaling molecule*
+
+- *Activated relay*
+- *molecule*
+
+- *Receptor*
+
+- *Inactive protein kinase 1*
+
+- *Active protein  kinase 1*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.10b
+
+@body
+
+![Slide image 5](assets/lect15d-cell_comm_3-transduction/image_005.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.10c
+
+@body
+
+![Slide image 6](assets/lect15d-cell_comm_3-transduction/image_006.jpg)
+
+Native reconstruction needed: 17 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Secondary Messengers*
+
+@body
+
+- The extracellular signal molecule that binds to the receptor is a pathway&#8217;s &#8220;first messenger&#8221;
+- *Second messengers* are intracellular, small, [non-protein molecules]{underline=true} or ions that spread throughout a cell by diffusion
+  - Second messengers participate in pathways initiated by G protein-coupled receptors and receptor tyrosine kinases
+  - Cyclic AMP (cAMP), IP~3~, and calcium ions are common second messengers
+
+=== layout: two-panels
+
+# *Cyclic AMP*
+
+@left
+
+- *Cyclic AMP (cAMP)* is one of the most widely used second messengers
+- *Adenylyl cyclase*, an enzyme in the plasma membrane, converts ATP to cAMP in response to an extracellular signal
+
+@right
+
+![Slide image 7](assets/lect15d-cell_comm_3-transduction/image_007.png)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.11
+
+@body
+
+![Slide image 8](assets/lect15d-cell_comm_3-transduction/image_008.jpg)
+
+- *ATP*
+
+- *cAMP*
+
+- *AMP*
+
+- *Phosphodiesterase*
+
+- *Adenylyl cyclase*
+
+- *Pyrophosphate*
+
+- *H**~2~**O*
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.12
+
+@body
+
+![Slide image 9](assets/lect15d-cell_comm_3-transduction/image_009.jpg)
+
+- *First messenger (signaling molecule such as epinephrine)*
+
+- *G protein*
+
+- *Adenylyl cyclase*
+
+- *G protein-coupled receptor*
+
+- *Second messenger*
+
+- *Cellular responses*
+
+- *Protein kinase A*
+
+- *GTP*
+
+- *ATP*
+
+- *cAMP*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect15d-cell_comm_3-transduction/image_010.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect15d-cell_comm_3-transduction/image_011.jpg)
+
+=== layout: one-panel
+
+# *Calcium and Inositol Triphosphate (IP**~3~**)*
+
+@body
+
+- Calcium ions (Ca^2+^) act as a second messenger in many pathways
+- Calcium is an important second messenger because cells can regulate its concentration
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.13
+
+@body
+
+![Slide image 12](assets/lect15d-cell_comm_3-transduction/image_012.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- A signal relayed by a signal transduction pathway may trigger an increase in calcium in the cytosol
+- Pathways leading to the release of calcium involve *inositol triphosphate (IP**~3~**)* and *diacylglycerol (DAG)* as additional second messengers
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.14-1
+
+@body
+
+![Slide image 13](assets/lect15d-cell_comm_3-transduction/image_013.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.14-2
+
+@body
+
+![Slide image 14](assets/lect15d-cell_comm_3-transduction/image_014.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 11.14-3
+
+@body
+
+![Slide image 15](assets/lect15d-cell_comm_3-transduction/image_015.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect15d-cell_comm_3-transduction/image_016.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

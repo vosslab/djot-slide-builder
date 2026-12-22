@@ -1,0 +1,265 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 14B*
+
+@body
+
+- Photosynthesis
+- Electron Flow
+- Chapter 10
+- Dr. Neil Voss
+- March 12, 2024
+
+=== layout: section
+
+# Linear Electron Flow
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- P680^+^ (P680 that is missing an electron) is a very strong oxidizing agent
+- H~2~O is split by enzymes, and the electrons are transferred from the hydrogen atoms to P680^+^, thus reducing it to P680
+- O~2~ is released as a by-product of this reaction
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect14b-photo4-electron_flow/image_001.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+- Fig. 10-13-2
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Each electron &#8220;falls&#8221; down an electron transport chain from the primary electron acceptor of PS II to PS I
+- Energy released by the fall drives the creation of a proton (H+) gradient across the thylakoid membrane
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect14b-photo4-electron_flow/image_002.jpg)
+
+Native reconstruction needed: 22 positioned diagram labels.
+
+- *Electron transport chain*
+
+- Fig. 10-13-3
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- In PS I (like PS II), transferred light energy excites P700, which loses an electron to an electron acceptor
+- P700^+^ (P700 that is missing an electron) accepts an electron passed down from PS II via the electron transport chain
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect14b-photo4-electron_flow/image_003.jpg)
+
+Native reconstruction needed: 28 positioned diagram labels.
+
+- *Electron transport chain*
+
+- Fig. 10-13-4
+
+=== layout: one-panel
+@replaceme
+
+# *NADPH is NADH with a P*
+
+@body
+
+![Slide image 4](assets/lect14b-photo4-electron_flow/image_004.png)
+
+- reaction area
+
+=== layout: one-panel
+
+
+@body
+
+- Each electron &#8220;falls&#8221; down an electron transport chain from the primary electron acceptor of PS I to the protein ferredoxin (Fd)
+- The electrons are then transferred to NADP^+^ and reduce it to NADPH
+- The electrons of NADPH are available for the reactions of the Calvin cycle
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect14b-photo4-electron_flow/image_005.jpg)
+
+Native reconstruction needed: 37 positioned diagram labels.
+
+- *Electron transport chain*
+
+- *Electron*
+- *transport*
+- *chain*
+
+- Fig. 10-13-5
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect14b-photo4-electron_flow/image_006.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect14b-photo4-electron_flow/image_007.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Linear Electron Flow*
+
+@body
+
+- During the light reactions, there are two possible routes for electron flow\: cyclic and linear
+- *Linear electron flow* is what we just talked about.
+- This is the primary pathway, involves both photosystems and produces ATP and NADPH using light energy
+
+- _like cellular respiration_
+- _(it is a complete process)_
+
+=== layout: section
+
+# Cyclic Electron Flow
+
+=== layout: one-panel
+
+# *Cyclic Electron Flow*
+
+@body
+
+- *Cyclic electron flow* uses only photosystem I  and produces ATP, but not NADPH
+- Cyclic electron flow generates surplus ATP, satisfying the higher demand in the Calvin cycle
+
+- _like glycolysis and fermentation_
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect14b-photo4-electron_flow/image_008.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 10-15
+
+=== layout: multiple-choice
+
+@question
+
+7) When oxygen is released as a result of photosynthesis, it is a by-product of which of the following?
+
+- A) reducing NADP+
+- B) splitting the water molecules
+- C) chemiosmosis
+- D) the electron transfer system of photosystem I
+- E) the electron transfer system of photosystem II
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+In the thylakoid membranes, what is the main role of the antenna pigment molecules?
+
+- A) split water and release oxygen to the reaction-center chlorophyll
+- B) harvest photons and transfer light energy to the reaction-center chlorophyll
+- C) synthesize ATP from ADP and Pi
+- D) transfer electrons to ferredoxin and then NADPH
+- E) concentrate photons within the stroma
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+The reaction-center chlorophyll of photosystem I is known as P700 because
+
+- A) there are 700 chlorophyll molecules in the center.
+- B) this pigment is best at absorbing light with a wavelength of 700 nm.
+- C) there are 700 photosystem I components to each chloroplast.
+- D) it absorbs 700 photons per microsecond.
+- E) this pigment reflects light with a wavelength of 700 nm.
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+Which statement describes the functioning of photosystem II?
+
+- A) Light energy excites electrons in the electron transport chain in a photosynthetic unit.
+- B) The excitation is passed along to a molecule of P700 chlorophyll in the photosynthetic unit.
+- C) The P680 chlorophyll donates a pair of protons to NADPH, which is thus converted to NADP+.
+- D) The electron vacancies in P680 are filled by electrons derived from water.
+- E) The splitting of water yields molecular carbon dioxide as a by-product.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+Some photosynthetic organisms contain chloroplasts that lack photosystem II, yet are able to survive. The best way to detect the lack of photosystem II in these organisms would be
+
+- A) to determine if they have thylakoids in the chloroplasts.
+- B) to test for release of oxygen in the light.
+- C) to test for carbon dioxide fixation in the dark.
+- D) to do experiments to generate an action spectrum.
+- E) to test for production of either sucrose or starch.
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,286 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4G*
+
+@body
+
+- Chromatography
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: section
+
+# Hydrophobic Chromatography
+
+=== layout: section
+
+# What is the hydrophobic effect, again?
+
+=== layout: two-panels
+@replaceme
+
+# *The Hydrophobic Effect*
+
+@left
+
+- [Entropy of water cages drives hydrophobic interactions]{color=#333399}
+- [Higher order =]{color=red}
+- [lower entropy =]{color=red}
+- [Unfavorable conditions]{color=red}
+
+@right
+
+![Slide image 1](assets/lect04g-chromatography_2/image_001.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *The Hydrophobic Effect*
+
+@body
+
+- [More non-polar molecules clustered together means fewer molecules of ordered water]{color=#333399}
+- [Entropy is increased]{color=#333399}
+
+![Slide image 2](assets/lect04g-chromatography_2/image_002.jpg)
+
+![Slide image 3](assets/lect04g-chromatography_2/image_003.png)
+
+=== layout: section
+
+# Separation by Hydrophobic Chromatography
+
+=== layout: one-panel
+
+# *Surface Hydrophobic Residues*
+
+@body
+
+![Slide image 4](assets/lect04g-chromatography_2/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Hydrophobic interaction (HIC)
+- Reverse phase (RPC)
+
+- *Two Types of*
+- *Hydrophobic Columns*
+
+![Slide image 5](assets/lect04g-chromatography_2/image_005.png)
+
+=== layout: two-panels
+@replaceme
+
+# *The Difference*
+
+@left
+
+- Although reversed phase chromatography (RPC) and hydrophobic interaction chromatography (HIC) are very similar...
+  - the ligands in RPC are much more hydrophobic than the ligands in HIC.
+
+@right
+
+![Slide image 6](assets/lect04g-chromatography_2/image_006.png)
+
+- *HIC*
+
+- *RPC*
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- In HIC, the proteins retain their native structure, and most of the hydrophobic residues are buried in the interior of the molecule.
+- In RPC, the acids and organic solvents partially denature the proteins, thereby exposing the more hydrophobic interiors.
+
+@right
+
+![Slide image 7](assets/lect04g-chromatography_2/image_007.png)
+
+=== layout: two-panels
+@replaceme
+
+# *HIC vs. RPC*
+
+@left
+
+- Hydrophobic interaction\:
+  - Less hydrophobic ligands
+  - Weaker binding
+  - Elution with water/dilute buffers
+  - Native protein
+  - Low pressure chromatography
+
+@right
+
+- Reverse phase\:
+  - More hydrophobic ligands
+  - Stronger binding
+  - Elution with non-polar solvents
+  - Denatured protein
+  - High performance liquid chromatography (HPLC)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect04g-chromatography_2/image_008.png)
+
+=== layout: one-panel
+
+# *Hydrophobic Interaction*
+
+@body
+
+![Slide image 9](assets/lect04g-chromatography_2/image_009.png)
+
+=== layout: one-panel
+
+# *Reverse Phase*
+
+@body
+
+![Slide image 10](assets/lect04g-chromatography_2/image_010.png)
+
+=== layout: section
+
+# Affinity Chromatography
+
+=== layout: one-panel
+@replaceme
+
+# *Affinity chromatography*
+
+@body
+
+- Affinity chromatography takes advantage of the fact that some proteins have a high affinity for specific chemicals or chemical groups.
+  - Beads are made with the specific chemical attached.
+- A protein mixture is passed through the column.
+  - Only protein with affinity for the attached group will be retained.
+- The bound protein is then released by passing a solution enriched in the chemical to which the protein is bound.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect04g-chromatography_2/image_011.jpg)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect04g-chromatography_2/image_012.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect04g-chromatography_2/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect04g-chromatography_2/image_014.jpg)
+
+=== layout: section
+
+# How do you know if your purification worked?
+
+=== layout: section
+
+# Activity Assay
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect04g-chromatography_2/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- The effectiveness of a purification scheme is measured by calculating the [*specific activity*]{underline=true} after each separation technique.
+- SDS-PAGE allows a visual  evaluation of the purification scheme.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect04g-chromatography_2/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect04g-chromatography_2/image_017.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect04g-chromatography_2/image_018.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Specific Activity*
+
+@body
+
+![Slide image 19](assets/lect04g-chromatography_2/image_019.jpg)
+
+=== layout: one-panel
+
+# *Purification of Nuclease by Affinity Chromatography*
+
+@body
+
+![Slide image 20](assets/lect04g-chromatography_2/image_020.jpg)
+
+=== layout: section
+
+# Do you remember the four (4) types of chromatography?
+
+=== layout: one-panel
+
+# *Types of Chromatography*
+
+@body
+
+- [*Gel Filtration/Size Exclusio*]{underline=true}n &#8211; separate by size
+- [*Ion Exchange*]{underline=true} &#8211; separate by charge, controlled by pH and salt
+- [*Hydrophobic Interaction/Reverse Phase*]{underline=true} &#8211; separate by hydrophobicity, controlled by salt conc. or organic solvent
+- [*Affinity*]{underline=true} &#8211; separation by binding to a ligand
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,360 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 2D*
+
+@body
+
+- Buffers
+- Chapter 2
+- Dr. Neil Voss
+- Jan 29, 2026
+
+=== layout: one-plus-two-panels
+
+# *Weak acids in biology*
+
+@left
+
+- Histidine side chains
+  - pK~a~ 6.0
+- Phosphate buffer
+  - pK~a~ 6.9
+- Guanine base in DNA
+  - pK~a~ 9.7
+
+@top-right
+
+![Slide image 1](assets/lect02d-ch2-buffers/image_001.jpg)
+
+@bottom-right
+
+![Slide image 2](assets/lect02d-ch2-buffers/image_002.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Many biochemical rxns use acid/base chemistry*
+
+@body
+
+- Condensation reactions
+  - H^+^ and OH^-^ are removed from two reactants as they &#8220;condense&#8221;
+- Hydrolysis reactions
+  - H~2~O is split as two components separate
+- Oxidation/Reduction reactions
+  - H~2~O is evolved from the oxidation of glucose
+
+![Slide image 3](assets/lect02d-ch2-buffers/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Resisting Change in pH*
+
+@body
+
+![Slide image 4](assets/lect02d-ch2-buffers/image_004.png)
+
+- An acid&#8211;base conjugate pair (such as acetic acid and acetate ion) has an important property\:
+  - it resists changes in the pH of a solution.
+  - In other words, it acts as a buffer.
+- Consider the addition of OH&#8722; to a solution of acetic acid (HA)\:
+- A plot of how the pH of this solution changes with the amount of OH&#8722; added is called a titration curve
+
+![Slide image 5](assets/lect02d-ch2-buffers/image_005.png)
+
+=== layout: two-panels
+
+# *Buffers*
+
+@left
+
+- The internal pH of most living cells must remain close to pH 7
+- *Buffers* are substances that minimize changes in concentrations of H^+^ and OH^&#8211;^ in a solution
+- Most buffers consist of an acid-base pair that reversibly combines with H^+^
+
+@right
+
+![Slide image 6](assets/lect02d-ch2-buffers/image_006.png)
+
+=== layout: two-panels
+
+# *Buffer*
+
+@left
+
+- There is an inflection point in the curve at pH 4.8
+  - this is the pKa of acetic acid.
+- In the vicinity of this pH, adding a large amount of OH^&#8722;^ to the buffer produces little change in the pH of the solution.
+- The buffer maintains the value of pH near the pK~a~
+  - despite the addition of either protons or hydroxide ions.
+
+@right
+
+![Slide image 6](assets/lect02d-ch2-buffers/image_004.png)
+
+=== layout: two-panels
+
+# *Titration Curve*
+
+@left
+
+![Slide image 7](assets/lect02d-ch2-buffers/image_007.png)
+
+@right
+
+- changes in pH when a strong acid is added to pure water or a buffered solution.
+- The pH of the buffered solution does not change nearly as rapidly as that of pure water.
+- Buffers are effective  against pH changes near its pK~a~.
+
+=== layout: one-panel
+
+# *Different buffers, different pK**~a~* *values*
+
+@body
+
+![Slide image 8](assets/lect02d-ch2-buffers/image_008.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Buffering range*
+
+@body
+
+- Typically, buffers are effective in a range of
+  - pH = pK~a~ &#177; 1
+- The the pK~a~ of the buffer can change with the temperature of the solution.
+  - HEPES vs. Tris
+
+- Table&#160;1\: Common buffers used
+- in molecular biology
+
+=== layout: two-over-one-panels
+
+# *Phosphate buffer*
+
+@top-left
+
+![Slide image 9](assets/lect02d-ch2-buffers/image_009.png)
+
+@top-right
+
+- Phosphate is a triprotic acid.
+  - meaning that is has three proton that can be captured or released
+
+@bottom
+
+![Slide image 10](assets/lect02d-ch2-buffers/image_010.png)
+
+=== layout: two-panels
+
+# *Phosphate buffer*
+
+@left
+
+![Slide image 11](assets/lect02d-ch2-buffers/image_011.png)
+
+@right
+
+- Because of the three available protons, phosphate buffer has three titration curves.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect02d-ch2-buffers/image_012.jpg)
+
+- [Answer\: B]{color=red}
+
+- What are the most abundant chemical form of a phosphate buffer present at pH 7.4?
+  - A) H~3~PO~4~ and H~2~PO~4~^&#8211;^ or
+  - B) H~2~PO~4~^&#8211;^ and HPO~4~^&#8211;2^ or
+  - C) HPO~4~^&#8211;2^ and PO~4~^-3^ or
+  - D) H~2~PO~4~^&#8211;^ and PO~4~^-3^ or
+  - E) H~3~PO~4~ and PO~4~^-3^ or
+  - F) H~3~PO~4~ and HPO~4~^&#8211;2^ or
+
+=== layout: section
+
+# Buffers are Crucial in Biological Systems
+
+=== layout: one-panel
+
+# *Buffers are Crucial in Biological Systems*
+
+@body
+
+- Biomolecules that are being investigated are sensitive to pH
+  - biochemists must use buffers to maintain the proper pH during the experiments.
+    - Choice of the proper buffer is often crucial to designing a successful experiment.
+- Understand how organisms control the pH of their internal environment
+  - many biochemical processes generate acids.
+  - How is the pH of the organism maintained in response to the production of acid?
+  - What are the physiologically crucial buffers?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect02d-ch2-buffers/image_013.png)
+
+- Which organ in our bodies is responsible for controlling the pH of our blood?
+
+=== layout: one-panel
+@replaceme
+
+# *Buffering of Blood pH*
+
+@body
+
+- In the aerobic biochemical consumption of fuels, carbon dioxide (CO~2~) is produced
+- The carbon dioxide reacts with water to produce a weak acid, carbonic acid\:
+- The carbonic acid readily dissociates into a proton and bicarbonate ion\:
+- The conjugate acid&#8211;base pair of H~2~CO~3~/HCO~3~^&#8722;^ acts as a buffer.
+  - Protons released by an added acid will combine with bicarbonate ion, thus having little effect on the pH.
+
+![Slide image 14](assets/lect02d-ch2-buffers/image_014.png)
+
+![Slide image 15](assets/lect02d-ch2-buffers/image_015.png)
+
+=== layout: section
+
+# Making Buffers is a Common Laboratory Practice
+
+=== layout: one-panel
+
+# *Making a Buffer*
+
+@body
+
+- Imagine that we have a protein and want to see how the activity changes as a function of pH.
+  - To do so, we need buffers covering a range of pH values.
+- As an example, let&#8217;s examine how to make [1 liter]{color=red} of 0.3 M acetate buffer, pH 4.46. We have on hand
+  - 2 M solution of acetic acid (a weak acid, pKa = 4.76)
+  - 2.5 M solution of potassium hydroxide (KOH; a strong base).
+  - These solutions are referred to as stock solutions.
+- Remember that an acetate buffer will consist of a mixture of acetate ion and acetic acid; so we must first determine the ratio of acetate to acetic acid that will yield pH 4.46 and then calculate the amount of each constituent needed to yield a total molarity (concentration of acid plus concentration of base) equal to 0.3 M.
+
+=== layout: one-panel
+@replaceme
+
+# *Making a buffer*
+
+@body
+
+- Essentially, all buffer problems can be solved with the Henderson&#8211;Hasselbalch equation\:
+- plug in the values
+
+![Slide image 16](assets/lect02d-ch2-buffers/image_016.png)
+
+![Slide image 17](assets/lect02d-ch2-buffers/image_017.png)
+
+![Slide image 18](assets/lect02d-ch2-buffers/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Making a Buffer*
+
+@body
+
+- Finding the antilog of 0.3 yields
+- This equation tells us that, to obtain pH = 4.46 with an acetate buffer, two-thirds of the acetate will be contributed by the acid and one-third by the base.
+- Because we need a total molarity of 0.3 M, we will need 0.2 M of acetic acid and 0.1 M of acetate.
+  - Note\: 0.1 M / 0.2 M = 0.5
+
+![Slide image 18](assets/lect02d-ch2-buffers/image_018.png)
+
+![Slide image 19](assets/lect02d-ch2-buffers/image_019.png)
+
+=== layout: one-panel
+
+# *Making a Buffer*
+
+@body
+
+- do not have any acetate solution;
+  - we only have acetic acid and potassium hydroxide.
+  - Therefore, all of the acetate in the buffer will come from acetic acid, and we will then convert one-third of the acetic acid into acetate.
+- So, how much of our 2 M acetic acid stock solution do we need to add to obtain 0.3 M acetic acid?
+  - c~1~V~1~ = c~2~V~2~ &#8594; 2 M \* V~1~ = 0.3 M \* 1 L
+  - &#8594; V~1~ = 0.15 L = 150 mL
+- What about the acetate?
+  - the only source of acetate ion is acetic acid, and so we must generate the acetate by the addition of KOH to the acetic acid
+
+=== layout: one-panel
+
+# *Making a Buffer*
+
+@body
+
+- Potassium hydroxide is a strong base\:
+  - when mixed with acetic acid, it will convert an equivalent amount of the acetic acid into acetate
+    - or, precisely, potassium acetate.
+- We need to generate 0.1 M acetate ion from the 0.3 mol of acetic acid that we already have in the bottle.
+  - 40 ml of KOH will convert 40 ml of acetic acid into acetate.
+- [The complete 0.3 M acetate buffer, pH 4.46, solution is generated by adding together 150 ml of 2 M acetic acid, 40 ml of 2.5 M KOH, and 810 ml of water to make a final volume of 1 liter.]{color=red}
+
+=== layout: section
+
+# Summary
+
+=== layout: two-over-one-panels
+
+# *Phosphate buffer*
+
+@top-left
+
+![Slide image 19](assets/lect02d-ch2-buffers/image_009.png)
+
+@top-right
+
+- Phosphate is a triprotic acid.
+  - meaning that is has three proton that can be captured or released
+
+@bottom
+
+![Slide image 19](assets/lect02d-ch2-buffers/image_010.png)
+
+=== layout: one-panel
+
+# *Chapter 2*
+
+@body
+
+- Seven important chemical groups
+- Properties of Water
+- Hydrogen bonding
+- Hydrophobic effect and VDW
+- pH and Buffers
+  - Equation for pH, pKa
+  - Henderson-Hasselbalch equation
+
+=== layout: section
+@replaceme
+
+# THE END
+
+=== layout: one-panel
+@replaceme
+hidden: true
+
+
+@body
+
+- 22. Blood pH.
+  - Following a bout of intense exercise, the pH of the exerciser&#8217;s blood was found to be 7.1.
+  - If the HCO~3~^&#8722;^ concentration is 8 mM, and the pK~a~ for HCO~3~^&#8722;^ is 6.1, what is the concentration of CO~2~ in the blood?
+
+- [Answer\: X]{color=red}
+
+![Slide image 19](assets/lect02d-ch2-buffers/image_014.png)
+
+![Slide image 19](assets/lect02d-ch2-buffers/image_015.png)

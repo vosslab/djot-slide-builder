@@ -1,0 +1,507 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 12C*
+
+@body
+
+- Fermentation
+- Chapter 9
+- Dr. Neil Voss
+- Feb 27, 2024
+- [(setup AV)]{color=red}
+
+=== layout: section
+
+# Fermentation
+
+=== layout: section
+
+# After Glycolysis Pyruvate &#8594; ...
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect12c-fermentation/image_001.jpg)
+
+- Fig. 9-19
+
+- *Glucose*
+
+- *Glycolysis*
+
+- *Pyruvate*
+
+- *CYTOSOL*
+
+- *No O**~2~* *present\:*
+- *Fermentation*
+
+- *O**~2~* *present\:*
+- *Aerobic cellular*
+- *respiration*
+
+- *MITOCHONDRION*
+
+- *Acetyl CoA*
+
+- *Ethanol*
+- *or*
+- *lactate*
+
+- *Citric*
+- *acid*
+- *cycle*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect12c-fermentation/image_002.png)
+
+=== layout: section
+
+# How many fermented foods or products can you name? Do you have any unique fermented foods to share?
+
+=== layout: two-over-one-panels
+@replaceme
+
+# *Fermented Products*
+
+@top-left
+
+- Beer
+- Bread
+- Buttermilk
+- Cheeses
+- Chocolate
+- Cr&#232;me fra&#238;che
+- Fish sauce
+- Kimchi
+- Nail polish remover
+- Pickles
+- Poi
+- Rubbing alcohol
+
+@top-right
+
+- Salami
+- Sauerkraut
+- Sour cream
+- Soy sauce
+- Vinegar
+- Wine
+- Worcestershire sauce
+- Yogurt
+
+@bottom
+
+- [https\://en.wikipedia.org/wiki/List\_of\_fermented\_foods](https://en.wikipedia.org/wiki/List_of_fermented_foods)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect12c-fermentation/image_003.png)
+
+=== layout: one-panel
+
+# *Fermented Products*
+
+@body
+
+- Fermented foods are foods produced or preserved by the action of microorganisms.
+- In this context, fermentation typically refers to the fermentation of sugar to alcohol using yeast,
+  - but other fermentation processes involve the use of bacteria such as lactobacillus, including the making of foods such as yogurt and sauerkraut.
+  - Many pickled or soured foods are fermented as part of the pickling or souring process, but many are simply processed with brine, vinegar, or another acid such as lemon juice.
+- The science of fermentation is known as zymology.
+
+=== layout: one-panel
+
+# *Fermentation Science BCHM 322 in Fall*
+
+@body
+
+- Fermentation is a metabolic process, a hallmark of evolutionary history, a cultural practice, a vehicle for scientific discovery, an art form, and a commercial industry.
+- This course examines the biochemistry of fermentation, its significance in foods and beverages, and applications in research and medicine.
+- Discussions and field trips address the cultural history of fermentation as well as modern production methods. Students also make and share their own homemade ferments.
+
+=== layout: one-panel
+
+# *BCHM 322 in Fall 2023*
+
+@body
+
+![Slide image 4](assets/lect12c-fermentation/image_004.png)
+
+=== layout: section
+
+# Why do organisms go through Fermentation?
+
+=== layout: multiple-choice
+
+@question
+
+To sustain high rates of glycolysis under anaerobic conditions, cells require
+
+- A. functioning mitochondria.
+- B. oxygen.
+- C. oxidative phosphorylation of ATP.
+- D. NAD+.
+- E. None of the above are correct.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Inefficient Anaerobic Metabolism*
+
+@body
+
+- &#8710;G&#186;\`
+
+![Slide image 5](assets/lect12c-fermentation/image_005.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Slow Twitch Muscle Cells*
+
+@body
+
+- Red muscles\: Aerobic, mitochondria-rich, large blood supply, red appearance
+- Kalenjin tribe\: Many marathon runners from the Great Rift Valley in Kenya/Ethiopia
+  - Genetics\: Improved lung oxygen uptake and running economy (lower lactate levels)
+  - Environment\: High elevation, physical activity in childhood, cultural/financial emphasis on distance running
+
+![Slide image 6](assets/lect12c-fermentation/image_006.png)
+
+- Eliud Kipchoge &#8211;&#160;world record
+- marathon holder 2\:01\:09 (Sept 2022)
+
+=== layout: one-panel
+@replaceme
+
+# *World Record Progression*
+
+@body
+
+- 2\:05\:42 Khalid Khannouchi, Morocco, October 24, 1999, Chicago Marathon
+- 2\:05\:38 Khalid Khannouchi, USA, April 14, 2002, London Marathon
+- 2\:04\:55 Paul Tergat, Kenya, September 28, 2003, Berlin Marathon
+- 2\:04\:26 Haile Gebrselassie, Ethiopia, September 30, 2007, Berlin Marathon
+- 2\:03\:59 Haile Gebrselassie, Ethiopia, September 28, 2008, Berlin Marathon
+- 2\:03\:38 Patrick Makau, Kenya, September 25, 2011, Berlin Marathon
+- 2\:03\:23 Wilson Kipsang, Kenya, September 29, 2013, Berlin Marathon
+- 2\:02\:57 Dennis Kimetto, Kenya, September 28, 2014, Berlin Marathon
+- 2\:01\:39 Eliud Kipchoge, Kenya, September 16, 2018, Berlin Marathon
+- 2\:01\:09 Eliud Kipchoge, Kenya, September 25, 2022, Berlin Marathon
+
+- The Berlin Marathon's flat and straight course, coupled with cooler temperatures in September, makes it an ideal race for elite runners to set new world records.
+
+=== layout: one-panel
+
+# *Unofficial Marathon Record*
+
+@body
+
+- Nike announced in 2016 that Eliud Kipchoge, Zersenay Tadese, and Lelisa Desisa would attempt to run a sub-two-hour marathon.
+  - goal increase sales of the Nike Vaporfly Next% shoes feature carbon fiber plates and high-density foam to enhance cushioning and energy return.
+- May 2017 Breaking2 event\: Kipchoge finished in 2\:00\:25 with specialized pacers
+  - 2 minutes faster than the world record.
+- [October 2019 Vienna\: Eliud Kipchoge ran the first sub-2 hour marathon in 1\:59\:40.2 with rotating pacers on a flat track.]{color=red}
+  - Vienna attempt was not a WR under IAAF rules, but Guinness World Records accepted it as the "Fastest marathon distance (male)."
+- Kipchoge's success highlights the importance of science and strategy in athletics.
+
+=== layout: one-panel
+@replaceme
+
+# *Fast Twitch Muscle Cells*
+
+@body
+
+![Slide image 7](assets/lect12c-fermentation/image_007.png)
+
+- Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
+
+- White muscles\: Anaerobic, fatigue quickly, provide intense energy and contraction power
+- Thicker with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
+
+=== layout: one-panel
+
+# *Anaerobic Respiration*
+
+@body
+
+- Most cellular respiration requires O~2~ to produce ATP
+- Glycolysis can produce ATP with or without O~2~ (in aerobic or anaerobic conditions)
+- In the absence of O~2~, glycolysis couples with fermentation or anaerobic respiration to produce ATP
+
+=== layout: one-panel
+
+# *Fermentation and Anaerobic Respiration*
+
+@body
+
+- Fermentation and anaerobic respiration produce energy without oxygen, but have different end products.
+- [*Anaerobic respiration*]{color=red} uses an electron transport chain with an alternate electron acceptor to produce ATP and inorganic compounds like sulfur or nitrogen.
+- [*Fermentation*]{color=blue} uses phosphorylation to generate ATP and produces organic compounds like lactic acid or ethanol.
+- Fermentation is incomplete, while anaerobic respiration fully oxidizes glucose, producing more ATP.
+
+=== layout: one-panel
+
+# *Types of Fermentation*
+
+@body
+
+- Fermentation consists of glycolysis plus reactions that regenerate NAD^+^ to be reused by glycolysis
+- Two common types are\:
+  - *alcohol fermentation*
+  - *lactic acid fermentation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect12c-fermentation/image_008.jpg)
+
+=== layout: section
+
+# Alcohol Fermentation Pyruvate &#8594; Ethanol
+
+=== layout: one-panel
+@replaceme
+
+# *Alcohol fermentation*
+
+@body
+
+- [*Alcohol fermentation*]{color=#EA7500} converts pyruvate to ethanol in two steps, releasing CO~2~ in the first step
+- Yeast use alcohol fermentation in brewing, winemaking, and baking.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect12c-fermentation/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect12c-fermentation/image_010.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Quick Energy\: Lactic Acid Fermentation Pyruvate &#8594; Lactate
+
+=== layout: one-panel
+
+# *Lactic acid fermentation*
+
+@body
+
+- [*Lactic acid fermentation*]{color=green} reduces pyruvate to lactate, regenerating NAD+ without CO~2~ release
+- Bacteria and fungi use lactic acid fermentation to produce cheese and yogurt
+- Human muscles use lactic acid fermentation for ATP production during low oxygen conditions.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect12c-fermentation/image_011.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect12c-fermentation/image_012.jpg)
+
+- *Glucose*
+
+- *2 ADP + 2*
+
+- *P*
+
+- *i*
+
+- *2 ATP*
+
+- *Glycolysis*
+
+- *2 NAD**^+^*
+
+- *2 NADH*
+
+- *+ 2 H**^+^*
+
+- *2 Pyruvate*
+
+- *2 Lactate*
+
+- *(b) Lactic acid fermentation*
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- If your muscle cells used [alcohol fermentation]{color=#EA7500} instead of [lactic acid fermentation]{color=green}, which of the following might occur?
+  - A. Your cells would make _more_ ATP in anaerobic conditions.
+  - B. Your cells would not be able to produce ATP in anaerobic conditions.
+  - C. Your cells would release _less_ CO~2~ in anaerobic conditions.
+  - D. Your cells would recycle _less_ NADH to NAD^+^ in anaerobic conditions.
+  - E. Sprinting to catch a bus might lead to alcohol intoxication.
+
+- [Answer\: E]{color=red}
+
+![Slide image 13](assets/lect12c-fermentation/image_013.png)
+
+=== layout: two-panels
+
+# [*Fermentation*]{color=green} *vs.* [*Aerobic Respiration*]{color=red}
+
+@left
+
+- [Cellular respiration]{color=red}
+  - Glycolysis oxidizes glucose to pyruvate for ATP production.
+  - Oxygen is the final electron acceptor.
+  - Produces 38 ATP per glucose molecule.
+
+@right
+
+- [Fermentation]{color=green}
+  - Glycolysis oxidizes glucose to pyruvate for ATP production.
+  - An organic molecule serves as the final electron acceptor (pyruvate or acetaldehyde).
+  - Produces 2 ATP per glucose molecule.
+
+=== layout: multiple-choice
+
+@question
+
+The purpose of fermentation reactions is
+
+- A. To regenerate NAD+ so glycolysis can continue
+- B. To make alcohol or lactic acid that cells can metabolize for energy under anaerobic conditions
+- C. To make additional ATP when respiration can&#8217;t make ATP fast enough
+- D. To slow down cellular oxygen consumption when oxygen is scarce
+- E. To make organic molecules that cells can store until oxygen becomes available
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: section
+
+# Glycolysis and the citric acid cycle (CAC) are major intersections to various catabolic and anabolic pathways
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect12c-fermentation/image_014.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+- Fig. 9-20
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect12c-fermentation/image_015.jpg)
+
+- [Answer\: C]{color=red}
+
+- During intense exercise, as muscles go into anaerobiosis, the body will increase its consumption of
+  - A. fats.
+  - B. proteins.
+  - C. carbohydrates.
+  - D. nucleic acids
+  - E. all of the above
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways &#8211; All Organisms*
+
+@body
+
+![Slide image 16](assets/lect12c-fermentation/image_016.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Set of Metabolic Pathways &#8211;&#160;Cellular Respiration*
+
+@body
+
+![Slide image 17](assets/lect12c-fermentation/image_017.png)
+
+- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+- [Cellular]{color=red}
+- [Respiration]{color=red}
+
+=== layout: one-panel
+
+# *You should now be able to\:*
+
+@body
+
+- Explain in general terms how redox reactions are involved in energy exchanges
+- Name the three stages of cellular respiration; for each, state the region of the eukaryotic cell where it occurs and the products that result
+- In general terms, explain the role of the electron transport chain in cellular respiration
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Explain where and how the respiratory electron transport chain creates a proton gradient
+- Distinguish between fermentation and aerobic respiration
+
+=== layout: one-panel
+
+# *Cellular Respiration*
+
+@body
+
+- open video file
+- 09\_06CellularRespiration.mpg
+
+=== layout: section
+@replaceme
+
+# THE END

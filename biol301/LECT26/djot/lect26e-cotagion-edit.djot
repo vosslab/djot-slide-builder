@@ -1,0 +1,847 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 26E*
+
+@body
+
+- COVID-19 Virus Content
+- Dr. Neil Voss
+- April 25, 2024
+
+=== layout: one-panel
+@replaceme
+
+# *Definitions*
+
+@body
+
+- [*Outbreak*]{color=red underline=true} &#8211; a [sudden rise]{color=red} in the incidence of a disease
+- [*Pandemic*]{color=blue underline=true} &#8211; occurring over a [wide area]{color=blue} and affecting an exceptionally [high proportion]{color=blue} of the population
+    - a [pandemic]{color=blue} [outbreak]{color=red} of a disease &#8211; an [outbreak]{color=red} of a disease that occurs over a [wide geographic area]{color=blue} and affects an exceptionally [high proportion]{color=blue} of the population
+- [*Epidemic*]{color=#00A933 underline=true} &#8211; affecting or tending to affect a disproportionately [large number]{color=#00A933} of individuals within a population, community, or region [at the same time]{color=#00A933}
+    - an [outbreak]{color=red} of [epidemic]{color=#00A933} disease &#8211;&#160;an [outbreak]{color=red} of disease that [spreads quickly]{color=red} and affects [many individuals at the same time]{color=#00A933}
+
+=== layout: one-panel
+@replaceme
+
+# *Naming System*
+
+@body
+
+- the infectious virus
+  - severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+    - named by the Coronavirus Study Group (CSG) of the International Committee on Taxonomy of Viruses (ICTV)
+- the disease and it&#8217;s symptoms
+  - coronavirus disease 2019 (COVID-19)
+    - named by the World Health Organization (WHO)
+
+- [https\://doi.org/10.1101/2020.02.07.937862](https://doi.org/10.1101/2020.02.07.937862)
+
+=== layout: section
+
+# COVID-19 is a [pandemic]{color=blue} [outbreak]{color=red} an outbreak of a disease that occurs over a wide geographic area and affects an exceptionally high proportion of the population
+
+=== layout: one-panel
+@replaceme
+
+# [*Contagion (2011)*]{color=#B47804}
+
+@body
+
+![Slide image 1](assets/lect26e-cotagion-edit/image_001.png)
+
+=== layout: one-panel
+@replaceme
+
+# [*Contagion Movie*]{color=#B47804} *compared to COVID-19*
+
+@body
+
+- the movie virus jumped from bat to pig to people &#8212; SARS-CoV-2 in all likelihood jumped from bat to human
+- [imaginary Contagion disease kills 25-30% of those infected]{color=#B47804}
+  - a magnitude beyond the estimated \~2% death rate in the current outbreak
+  - The case fatality rate of the seasonal flu in the US is around 0.1% to 0.2%, while the case fatality rate for COVID-19, measured in the cited study, was 2.3%.
+
+=== layout: section
+
+# Zoonosis
+
+=== layout: one-panel
+
+# *Birth of an Outbreak*
+
+@body
+
+- "If you cut down trees, it changes the behavior of bats. The bats interact with swine, \[which are\] being raised for consumption, and humans then interact with infected swine as part of food preparations.&#8221;
+- Rebecca Katz, director of the Center for Global Health Science and Security at Georgetown University
+
+=== layout: one-panel
+
+# *Zoonosis*
+
+@body
+
+![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Zoonosis*
+
+@body
+
+![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
+
+- [*Reservoir Hosts*]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *Zoonosis*
+
+@body
+
+![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
+
+- [*Amplifier*]{color=green}
+- [*Hosts*]{color=green}
+
+=== layout: one-panel
+@replaceme
+
+# *Zoonosis*
+
+@body
+
+![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
+
+- [*Humans*]{color=orange}
+
+=== layout: two-panels
+@replaceme
+
+# [*MEV1*]{color=#B47804} *vs SARS-CoV-2*
+
+@left
+
+- Similar
+  - originated in Asia
+  - transferred from bats to humans
+
+@right
+
+- Different
+  - Final mortality rate of 25-30% in movie
+  - Estimates range 1-4% for COVID-19
+
+=== layout: one-panel
+@replaceme
+
+# *Fatality Rates*
+
+@body
+
+{vertical-align=middle column-widths=1,1.00008}
+| [*Disease*]{text-align=center} | [*Estimated case* *fatality rate (CFR)*]{text-align=center} |
+| SARS-CoV1 | 10% Venkatesh and Memish (&#8206;2004)&#8206; Munster et al. (2020) |
+| MERS-CoV | 34% Munster et al. (2020) |
+| Seasonal flu (US) | 0.1% US CDC |
+| Ebola | 50% (40%; 2013-16 outbreak) WHO (2020) Shultz et al. (2016) |
+| SARS-CoV2 | 1.82% |
+| [Contagion MEV-1]{color=#B47804} | [25-30%]{color=#B47804} |
+
+=== layout: one-panel
+
+# *SARS-CoV-2*
+
+@body
+
+- independent zoonotic transmission of SARS-CoV and SARS-CoV-2
+- coronaviruses
+  - a family of enveloped positive-strand RNA viruses infecting vertebrates
+  - current classification of coronaviruses recognizes 39 species in 27 subgenera, five genera and two subfamilies
+  - assigned using computational framework of comparative genomics
+  - With respect to novelty, SARS-CoV-2 differs from the two other zoonotic coronaviruses, SARS-CoV and MERS-CoV,
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect26e-cotagion-edit/image_003.png)
+
+- [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect26e-cotagion-edit/image_004.png)
+
+- [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
+
+=== layout: section
+@replaceme
+
+# Movie Clip\: [Contagion (2011)]{color=#B47804} Fomites
+
+=== layout: one-panel
+
+# *5. How is the virus transmitted? What are fomites? How many times a day do people touch their hands to their face?*
+
+@body
+
+- The virus is transmitted in the air or by touch.
+  - The virus is transmitted when a healthy person touches something that a person with the virus touched.
+  - The virus can also be transmitted in the air when they cough or sneeze directly into the air without covering their mouth with a sleeve or elbow.
+- Fomites refer to the transmission of viruses to healthy individuals through surfaces like door knobs, water fountains, elevator buttons, and from other people who have the virus.
+  - The average person touches their face 2000-3000 times a day.
+- How does this compare to COVID-19?
+
+=== layout: one-panel
+
+# *Summary 1. What are common modes of transmission for viruses? List two.*
+
+@body
+
+- Being in contact with a person who is already infected
+- touching surface or items that an infected person has already touched and touching your face with the hands
+
+=== layout: one-panel
+@replaceme
+
+# *Contagion (2011)*
+
+@body
+
+![Slide image 4](assets/lect26e-cotagion-edit/image_001.png)
+
+- GOOD
+- MOVIE
+
+=== layout: one-panel
+@replaceme
+
+# *Outbreak (1995)*
+
+@body
+
+![Slide image 5](assets/lect26e-cotagion-edit/image_005.png)
+
+- BAD
+- MOVIE
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Remember in [Outbreak]{color=red} when Dustin Hoffman, in a full hazmat suit, went and met someone who had theoretically not been exposed?
+- Yeah, that was dumb. He exposed that man to everything on his suit.
+- &#8220;Truly, this guy should know better,&#8221; Amman says.
+
+=== layout: section
+
+# Movie Clip\: [Outbreak (1995)]{color=red} Hazmat suit public
+
+=== layout: section
+
+# R~0~ factor
+
+=== layout: section
+@replaceme
+
+# Movie Clip\: [Contagion (2011)]{color=#B47804} R-naught
+
+=== layout: one-panel
+
+# *6. Explain what R**~0~* *(R-naught) means?*
+
+@body
+
+- R~0~ is referred to as the reproductive rate of the virus.
+- It provides a way to track how many people get infected for every one person that gets sick.
+  - It is essentially the way to study how a virus multiplies/replicates and how fast people get infected.
+
+=== layout: stacked-panels
+
+# *R**~0~* *factor*
+
+@top
+
+- R~0~ is pronounced &#8220;R naught&#8221; or &#8220;R zero&#8221; and often referred to as the basic reproduction number
+- indicates how contagious an infectious disease is.
+  - It&#8217;s also referred to as the reproduction number. As an infection spreads to new people, it reproduces itself.
+- R~0~ tells you the average number of people who will catch a disease from one contagious person.
+  - If a disease has an R~0~ of 18, a person who has the disease will transmit it to an average of 18 other people, as long as no one has been vaccinated against it or is already immune to it in their community.
+
+@bottom
+
+- [https\://en.wikipedia.org/wiki/Basic\_reproduction\_number](https://en.wikipedia.org/wiki/Basic_reproduction_number)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect26e-cotagion-edit/image_006.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect26e-cotagion-edit/image_007.png)
+
+=== layout: two-panels
+
+# *COVID-19 R**~0~*
+
+@left
+
+- COVID-19 has an estimated R0 of 2-2.5, which is relatively high
+
+@right
+
+![Slide image 8](assets/lect26e-cotagion-edit/image_008.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect26e-cotagion-edit/image_009.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect26e-cotagion-edit/image_010.png)
+
+=== layout: section
+
+# Incubation Period
+
+=== layout: one-panel
+@replaceme
+
+# *Serial Interval and Incubation Period*
+
+@body
+
+- [Serial interval]{color=#00A933}
+  - average number of days between someone catching the virus and passing it on to someone else
+  - [estimated at 4.0 to 4.6 days]{color=gray}
+- [Incubation period]{color=#BF0041}
+  - time between exposure to disease/virus and showing first symptoms
+  - [estimated to be 5.1 days]{color=gray}
+- When the [serial interval]{color=#00A933} is shorter than the [incubation period]{color=#BF0041}, pre-symptomatic transmission is more likely frequently than symptomatic transmission
+  - In Singapore, transmission during the incubation period was estimated to account for 6.4 percent; in such cases, the exposures occurred one to three days prior to symptom development
+
+=== layout: stacked-panels
+
+# *Incubation Period*
+
+@top
+
+- Incubation period for the MER-1 virus is less than 10 days.
+- The incubation period is the time from exposure to the causative agent until the first symptoms develop and is characteristic for each disease agent.
+  - To determine the most likely period of exposure for an outbreak, you need to know the average incubation period for the disease and the range of incubation periods, which are the minimum and maximum reported incubation periods.
+
+@bottom
+
+- [https\://www.cdc.gov/training/QuickLearns/exposure/2.html](https://www.cdc.gov/training/QuickLearns/exposure/2.html)
+
+=== layout: one-panel
+@replaceme
+
+# *COVID-19 Incubation Rate*
+
+@body
+
+- The median incubation period was estimated to be 5.1 days
+- 97.5% of those who develop symptoms will do so within 11.5 days
+  - similar to SARS
+  - There were 181 confirmed cases with identifiable exposure and symptom onset windows to estimate the incubation period of COVID-19
+- These estimates imply that, under conservative assumptions, 101 out of every 10 000 cases (99th percentile, 482) will develop symptoms after 14 days of active monitoring or quarantine.
+
+- [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect26e-cotagion-edit/image_011.png)
+
+- [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
+
+=== layout: section
+
+# Flatten the Curve
+
+=== layout: one-panel
+
+# *Flatten the Curve*
+
+@body
+
+![Slide image 12](assets/lect26e-cotagion-edit/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Corona Simulator
+
+- [https\://www.washingtonpost.com/graphics/2020/world/corona-simulator/](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/)
+
+=== layout: two-plus-one-panels
+@replaceme
+
+# *Comparison of the Results*
+
+@top-left
+
+![Slide image 13](assets/lect26e-cotagion-edit/image_013.png)
+
+@bottom-left
+
+![Slide image 14](assets/lect26e-cotagion-edit/image_014.png)
+
+@right
+
+- health care
+- capacity line
+
+- health care
+- capacity line
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect26e-cotagion-edit/image_015.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect26e-cotagion-edit/image_016.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect26e-cotagion-edit/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect26e-cotagion-edit/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect26e-cotagion-edit/image_019.png)
+
+=== layout: one-panel
+
+# *Flatten the Curve*
+
+@body
+
+- &#8220;flatten the surge in serious cases&#8221; to a level that will not put a strain on the hospital system.
+- Governor Cuomo said \[New York\] state will need\:
+  - 110,000 hospital beds &#8211; they have 53,000, 83% of which are occupied.
+  - 20,000-37,000 ICU beds &#8211; they have 3,000, 80% of which are occupied.
+  - they have 10,000 ventilators
+    - looking to buy more, but was beat to the punch by China, South Korea and Italy.
+
+- [https\://www.forbes.com/sites/arielshapiro/2020/03/17/cuomo-says-new-york-needs-as-many-as-37000-icu-beds-it-only-has-3000/#6b58cf95739f](https://www.forbes.com/sites/arielshapiro/2020/03/17/cuomo-says-new-york-needs-as-many-as-37000-icu-beds-it-only-has-3000/#6b58cf95739f)
+
+=== layout: section
+
+# Cannot Give Up
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect26e-cotagion-edit/image_020.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect26e-cotagion-edit/image_021.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect26e-cotagion-edit/image_022.png)
+
+=== layout: section
+
+# 9. The CDC classifies infectious agents by four &#8220;Biosafety Levels&#8221; (BSL)
+
+=== layout: section
+
+# Movie Clip\: [Outbreak (1995)]{color=red} BSL labs
+
+=== layout: one-panel
+
+# *Biosafety Labs*
+
+@body
+
+- BSL1\: agents not known to consistently cause disease in healthy adults
+  - PPE\: basic safety, no special equipment
+- BSL2\: agents that pose a danger if accidentally inhaled, swallowed, or exposed to the skin
+  - PPE\: gloves, eyewear, handwashing sinks, and waste decontamination facilities
+- BSL3\: agents that can be transmitted through the air and cause potentially lethal infection
+  - PPE\:  gas-tight enclosure, clothing decontamination, sealed windows, and specialized ventilation systems
+- BSL4\: agents that pose a high risk of life-threatening disease for which no vaccine or therapy is available
+  - PPE\: wear full-body, air-supplied suits and shower when exiting
+
+- [https\://www.niaid.nih.gov/research/biodefense-biosafety-labs](https://www.niaid.nih.gov/research/biodefense-biosafety-labs)
+
+=== layout: section
+
+# Movie Clip\: [Outbreak (1995)]{color=red} suit tear
+
+=== layout: section
+@replaceme
+
+# Movie Clip\: [Contagion (2011)]{color=#B47804} BSL4 suits
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect26e-cotagion-edit/image_023.png)
+
+=== layout: one-panel
+
+# *10. Why did the CDC say they cannot grow the virus in cells? What type of cells were successful?*
+
+@body
+
+- CDC couldn't grow the virus in cells because they were using BSL-4 and the cells were dying.
+  - Sussman was able to grow the virus in a bat cell line and was successful using BSL-3.
+- The CDC cannot grow the virus in cells because it has killed every cell that it has been put in.
+  - The cells that were successful in growing the virus were a [fetal bat lung]{color=red} cell line.
+
+=== layout: one-panel
+@replaceme
+
+# *11. When the virus mutates, Dr. Hextail says the initial R**~0~* *for the virus was \_ and now it is \_*
+
+@body
+
+- It was 2 and now is no less than 4.
+  - Without the vaccine, anticipate 1 in 12 to contract the virus.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *12. The first attempt at a vaccine using dead virus was unsuccessful, what type of virus was used in subsequent attempts?*
+
+- They tried using dead virus, it did not work.
+- The type of virus used in subsequent attempts was a live virus that can change back to wild type. 
+- a live attenuated virus
+
+=== layout: section
+@replaceme
+
+# Movie Clip\: [Contagion (2011)]{color=#B47804} vaccine
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *12. The first attempt at a vaccine using dead virus was unsuccessful, what type of virus was used in subsequent attempts?*
+
+- *Ellis\:* [I thought you said that once we could grow it, we could vaccinate against it.]{color=#BE480A}
+- *Dr. Hextall\:* [We tried using dead virus combined with several atrophins to boost immune response.]{color=#1E6A39}
+- [and?]{color=#BE480A}
+- [No protective antibodies, a lot of dead monkeys.]{color=#1E6A39}
+- [Can you get to the part where there's good news?]{color=#BE480A}
+- [Now we have to try a live attenuated virus.]{color=#1E6A39}
+- [Like with polio?]{color=#BE480A}
+- [Exactly. the only danger with a live virus is the possibility that it will revert to wild-type and kill the host.]{color=#1E6A39}
+- [and when will we know about that?]{color=#BE480A}
+- [I'll ask the monkeys.]{color=#1E6A39}
+
+=== layout: two-panels
+
+# *14. Did forsythia prove to be a treatment for individuals infected with the virus? Explain.*
+
+@left
+
+- No, forsythia was not an effective treatment.
+- There was no scientific evidence that this ever worked.
+- The \[blogger\] faked his symptoms and was using this as a scheme to make money. 
+
+@right
+
+![Slide image 24](assets/lect26e-cotagion-edit/image_024.png)
+
+=== layout: section
+
+# Chloroquine
+
+=== layout: two-panels
+
+# *Hydroxychloroquine*
+
+@left
+
+- Trump said drug has "tremendous promise"
+- "I think it's going to be great," he said. "We're quickly studying this drug."
+- used to treat malaria, lupus, and rheumatoid arthritis 
+
+@right
+
+![Slide image 25](assets/lect26e-cotagion-edit/image_025.png)
+
+=== layout: one-panel
+
+# *Untested Drug*
+
+@body
+
+- An early study from France last week suggested chloroquine could be helpful, but it was carried out on small numbers of patients and without the rigor of a randomized control trial.
+- Another small trial from China, published on Tuesday, showed the drug had no impact.
+- Larger trials &#8212; including one in New York and a multinational program run by the WHO &#8212; are just starting.
+
+=== layout: two-panels
+@replaceme
+
+# *States Say Some Doctors Stockpile Trial Coronavirus Drugs, for Themselves*
+
+@left
+
+- Doctors are hoarding medications by [writing prescriptions for themselves]{underline=true}
+  - states have issued emergency restrictions or guidelines on how the drugs can be dispensed at pharmacies
+- Hydroxychloroquine becomes a Schedule H1 drug as hoarding leads to shortage
+  - which means it cannot be sold over the counter
+- [https\://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
+
+@right
+
+![Slide image 26](assets/lect26e-cotagion-edit/image_026.png)
+
+=== layout: two-panels
+
+# *Aquarium cleaner treatment?*
+
+@left
+
+- A man thought aquarium cleaner with the same name as the anti-viral drug chloroquine would prevent coronavirus. It killed him.
+  - The fish tank solvent that treats aquatic parasites contains the same active ingredient as the drug, but in a different form that can poison people
+- The couple in their 60s reportedly poured some of the fish tank cleaning chemical, [chloroquine phosphate]{color=red}, into soda and drank it.
+  - They felt dizzy and started vomiting. The husband died at the hospital, and the wife is under critical care, according to the statement.
+- [https\://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
+
+@right
+
+![Slide image 27](assets/lect26e-cotagion-edit/image_027.png)
+
+=== layout: two-panels
+
+# *Other Online Hoaxes*
+
+@left
+
+- Online hoaxes have inaccurately and dangerously suggested\:
+  - drinking bleach
+  - dousing skin with chlorine
+  - consuming colloidal silver
+- They&#8217;ve also promoted largely harmless, but ultimately ineffective measures like\:
+  - gargling salt water
+  - eating garlic
+  - taking a hot bath
+- One confused Florida official advised the public to [use hair dryers]{color=purple} to try to kill the virus, but later apologized.
+- [https\://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+
+@right
+
+![Slide image 28](assets/lect26e-cotagion-edit/image_028.png)
+
+=== layout: one-panel
+
+# *WHO has busted more than a dozen myths about how to prevent, treat or cure the virus.*
+
+@body
+
+![Slide image 29](assets/lect26e-cotagion-edit/image_029.png)
+
+- [https\://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+
+=== layout: one-panel
+@replaceme
+
+# *Censured Indian Plant Gets USFDA Nod to Supply Trump-Touted Drug*
+
+@body
+
+- lifted import restrictions in an effort to increase supplies of a malaria drug
+- Three manufacturing plants get exemption
+- Agency had cited &#8216;[systematic data manipulation]{color=#BF0041}&#8217; at one plant
+  - inspectors discovered multiple violations of its manufacturing guidelines, including &#8220;systemic data manipulation&#8221; in tests meant to ensure the drugs&#8217; efficacy and safety
+- [https\://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india](https://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india)
+
+=== layout: one-panel
+
+# *Global rush for coronavirus drug sees India stop exports*
+
+@body
+
+- India has [stopped exporting]{color=red} the malaria drug hydroxychloroquine
+  - despite the FDA lifting its ban on imports due to its potential as a coronavirus treatment
+- India is prioritizing the supply of a potential coronavirus drug to its own people
+- [https\://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b](https://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b)
+
+=== layout: section
+
+# ...
+
+=== layout: one-panel
+
+# *Summary 2. What are the symptoms of individuals infected with the virus?*
+
+@body
+
+- Cold and Cough, High fever, also Seizures (epilepsy)
+
+=== layout: one-panel
+
+# *Summary 4. How realistic do you think this film was?*
+
+@body
+
+- [Meghan\:]{color=gray} I think that the way the CDC and WHO worked to find a vaccine was accurate. However, a vaccine would never be able to be available to the public that fast without having to do multiple clinical trials first.
+- Also, as we can see today nobody is looting stores, at least not yet.
+- The way that the disease spread so fast and how people were slow to react I believe is realistic.
+- I think that basing who gets the vaccine first based on birth dates would not go over well in this society. People would lie or give their vaccine up to a family member.
+
+=== layout: one-panel
+
+# *Summary 4. How realistic do you think this film was?*
+
+@body
+
+- [Mohammad\:]{color=gray} I felt it was fairly realistic overall. The incidence and spread seems to be the same as it is in today's situation with COVID-19.
+- But the making of a vaccine and how it's going to be distributed was far from realistic. No doctor is going to inject their own self as a test subject or be able to go through the process without regulations and test groups.
+- The representation of how society would react was perfect.
+
+=== layout: section
+
+# Sources
+
+=== layout: one-panel
+@replaceme
+
+# *Online Sources for Contagion*
+
+@body
+
+- &#8220;The Smartest (and Dumbest) Movies to Watch During an Outbreak&#8221; by Angela Watercutter at WIRED.com
+  - [https\://www.wired.com/story/pandemic-movies-tv/](https://www.wired.com/story/pandemic-movies-tv/)
+- &#8220;For Me, Rewatching &#8216;Contagion&#8217; Was Fun, Until It Wasn&#8217;t&#8221; by Wesley Morris at NY Times
+  - [https\://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
+- &#8220;Fact-Checking 'Contagion' &#8212; In Wake Of Coronavirus, The 2011 Movie Is Trending&#8221; by Goats and Soda at NPR
+  - [https\://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
+- &#8220;How the makers of &#8216;Contagion&#8217; saw an outbreak like coronavirus coming&#8221; by Soumya Karlamangla at LA Times
+  - [https\://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
+- &#8220;A Scientific Adviser On &#8220;Contagion&#8221; Said People Should Have Taken The Film More Seriously&#8221; by Krystie Lee Yandoli at BuzzFeed News
+  - [https\://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
+- The Ending of Steven Soderbergh&#8217;s Contagion, Revisited
+  - [https\://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
+
+=== layout: one-panel
+
+# *Online Sources*
+
+@body
+
+- 13 Coronavirus myths busted by science
+  - [https\://www.livescience.com/coronavirus-myths.html](https://www.livescience.com/coronavirus-myths.html)
+- R0\: How Scientists Quantify the Intensity of an Outbreak Like Coronavirus and Its Pandemic Potential
+  - [https\://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html](https://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html)
+- Report of the WHO-China Joint Mission on Coronavirus Disease 2019 (COVID-19)
+  - [https\://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf)
+- CDC Information Page\:
+  - [https\://www.cdc.gov/coronavirus/2019-nCoV/index.html](https://www.cdc.gov/coronavirus/2019-nCoV/index.html)
+
+=== layout: one-panel
+
+# *Science Publications*
+
+@body
+
+- Clinical course and risk factors for mortality of adult inpatients with COVID-19 in Wuhan, China\: a retrospective cohort study
+  - [https\://doi.org/10.1016/S0140-6736(20)30566-3](https://doi.org/10.1016/S0140-6736%2820%2930566-3)
+- The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases\: Estimation and Application
+  - [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
+- Severe acute respiratory syndrome-related coronavirus\: The species and its viruses &#8211; a statement of the Coronavirus Study Group
+  - [https\://doi.org/10.1101/2020.02.07.937862](https://doi.org/10.1101/2020.02.07.937862)
+
+=== layout: two-panels
+
+# *Literature*
+
+@left
+
+- &#8220;The Coming Plague\: Newly Emerging Diseases in a World Out of Balance&#8221; by Laurie Garrett
+
+@right
+
+![Slide image 30](assets/lect26e-cotagion-edit/image_030.png)
+
+=== layout: two-panels
+
+# *Literature*
+
+@left
+
+- &#8220;Spillover\: Animal Infections and the Next Human Pandemic&#8221; by David Quammen
+
+@right
+
+![Slide image 31](assets/lect26e-cotagion-edit/image_031.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

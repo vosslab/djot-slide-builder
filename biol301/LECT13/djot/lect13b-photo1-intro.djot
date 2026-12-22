@@ -1,0 +1,361 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 13B*
+
+@body
+
+- Photosynthesis Overview
+- Chapter 10
+- Dr. Neil Voss
+- Feb 29, 2024
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect13b-photo1-intro/image_001.jpg)
+
+- Fig. 10-2
+
+- *(a) Plants*
+
+- *(c) Unicellular protist*
+
+- *10 &#181;m*
+
+- *1.5 &#181;m*
+
+- *40 &#181;m*
+
+- *(d) Cyanobacteria*
+
+- *(e) Purple sulfur*
+- *bacteria*
+
+- *(b) Multicellular alga*
+
+=== layout: one-panel
+
+# *Overview*
+
+@body
+
+- *Photosynthesis* is the process that converts solar energy into chemical energy
+- Directly or indirectly, photosynthesis nourishes almost the entire living world
+- Photosynthesis occurs in plants, algae, certain other protists, and some prokaryotes
+- These organisms feed not only themselves but also most of the living world
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect13b-photo1-intro/image_002.jpg)
+
+- Fig. 10-3a
+
+- *5 &#181;m*
+
+- *Mesophyll cell*
+
+- *Stomata*
+
+- *CO**~2~*
+
+- *O**~2~*
+
+- *Chloroplast*
+
+- *Mesophyll*
+
+- *Vein*
+
+- *Leaf cross section*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect13b-photo1-intro/image_003.jpg)
+
+- wikipedia
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect13b-photo1-intro/image_004.jpg)
+
+Native reconstruction needed: 21 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# Figure 10.4a
+
+@body
+
+![Slide image 5](assets/lect13b-photo1-intro/image_005.jpg)
+
+- *Mesophyll*
+
+- *Leaf cross section*
+
+- *Chloroplasts*
+
+- *Vein*
+
+- *Stomata*
+
+- *Chloroplast*
+
+- *Mesophyll cell*
+
+- *CO**~2~*
+
+- *O**~2~*
+
+- *20 &#61549;m*
+
+=== layout: one-panel
+
+# *Chloroplast*
+
+@body
+
+![Slide image 6](assets/lect13b-photo1-intro/image_006.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect13b-photo1-intro/image_007.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect13b-photo1-intro/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect13b-photo1-intro/image_009.jpg)
+
+- *Outer membrane*
+
+- *Intermembrane space*
+
+- *Inner membrane*
+
+- *1 &#61549;m*
+
+- *Thylakoid space*
+
+- *Thylakoid*
+
+- *Granum*
+
+- *Stroma*
+
+- *Chloroplast*
+
+=== layout: section
+
+# What is the equation for photosynthesis?
+
+=== layout: section
+
+# What is the equation for cellular respiration?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Photosynthesis can be summarized as the following equation\:
+
+- 6 CO~2~ + 12 H~2~O + Light energy
+  - &#8594;  C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+![Slide image 10](assets/lect13b-photo1-intro/image_010.jpg)
+
+- *Reactants\:*
+
+- *Products\:*
+
+- *6* [*CO*]{color=#EB008A}[*~2~*]{color=#EB008A}
+
+- *6* [*H*]{color=#0F90D1}[*~2~*]{color=#0F90D1}[*O*]{color=#EB008A}
+
+- *6* [*O*]{color=#0F90D1}[*~2~*]{color=#0F90D1}
+
+- *12* [*H*]{color=#0F90D1}[*~2~*]{color=#0F90D1}[*O*]{color=#0F90D1}
+
+- [*C*]{color=#EB008A}[*~6~*]{color=#EB008A}[*H*]{color=#0F90D1}[*~12~*]{color=#0F90D1}[*O*]{color=#EB008A}[*~6~*]{color=#EB008A}
+
+@bottom
+
+- Which reactant is being reduced?
+- A. Carbon dioxide (CO~2~)
+- B. Water (H~2~O)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 10.UN01
+
+@body
+
+![Slide image 11](assets/lect13b-photo1-intro/image_011.jpg)
+
+- *Energy   &#61483;   6 CO**~2~*   *&#61483;   6 H**~2~**O*
+
+- *C**~6~* *H**~12~* *O**~6~* *&#61483;   6 O**~2~*
+
+- [*becomes reduced*]{color=#0F90D1}
+
+- [*becomes oxidized*]{color=#0F90D1}
+
+=== layout: one-panel
+
+# *Two Stages of Photosynthesis*
+
+@body
+
+- Photosynthesis consists of\:
+  - *Light reactions* (the _photo_ part)
+  - *Calvin cycle* (the _synthesis_ part)
+
+=== layout: one-panel
+@replaceme
+
+# *Light reactions*
+
+@body
+
+![Slide image 12](assets/lect13b-photo1-intro/image_012.jpg)
+
+- The light reactions (in the thylakoids)\:
+  - Split H~2~O
+  - Release O~2~
+  - Reduce *NADP**^+^* to NADPH
+  - Generate ATP from ADP by *photophosphorylation*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect13b-photo1-intro/image_013.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect13b-photo1-intro/image_014.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Calvin cycle*
+
+@body
+
+- The Calvin cycle (in the stroma) forms sugar from CO~2~, using ATP and NADPH
+- The Calvin cycle begins with *carbon fixation*, incorporating CO~2~ into organic molecules
+
+![Slide image 14](assets/lect13b-photo1-intro/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect13b-photo1-intro/image_015.jpg)
+
+- *Light*
+
+- Fig. 10-5-1
+
+- *H**~2~**O*
+
+- *Chloroplast*
+
+- *Light*
+- *Reactions*
+
+- *NADP**^+^*
+
+- *P*
+
+- *ADP*
+
+- *~i~*
+
+- *+*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect13b-photo1-intro/image_016.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect13b-photo1-intro/image_017.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect13b-photo1-intro/image_018.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect13b-photo1-intro/image_019.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,115 @@
+color-theme: genetics
+
+=== layout: title-slide
+
+# Lecture 09A
+
+## Announcements
+
+## Dr. Neil Voss
+
+## Thursday, March 25, 2027
+
+=== layout: one-panel
+
+@replaceme
+
+# Today's Agenda
+
+@body
+
+REPLACEME: Add the current lecture topics and scheduled activities.
+
+=== layout: one-panel
+
+@replaceme
+
+# Today Is ...
+
+@body
+
+REPLACEME: Add one date-appropriate observance and a short sourced hook, or remove this slide.
+
+=== layout: one-panel
+
+@replaceme
+
+# Weather
+
+@body
+
+REPLACEME: Add a current NWS Chicago weather note and source, or remove this slide.
+
+=== layout: prompt
+
+@replaceme
+
+# Icebreaker
+
+@prompt
+
+REPLACEME: Add a fresh, content-related icebreaker for this week.
+
+@examples
+
+REPLACEME: Add concrete sample responses and participation cues.
+
+=== layout: one-panel
+
+@replaceme
+
+# Next Class
+
+@body
+
+REPLACEME: Add the next class date, topics, quiz status, and homework due from the current schedule.
+
+=== layout: section
+
+# Informational Slides
+
+=== include: repo:evergreen/youtube_channel.djot
+
+=== include: repo:evergreen/instructor_contact.djot
+
+=== layout: one-panel
+
+@replaceme
+
+# Other Course Information
+
+@body
+
+REPLACEME: Add current course-specific communication and support details.
+
+=== layout: section
+
+# Course Content
+
+=== layout: one-panel
+
+@replaceme
+
+# Course Content and Assessment
+
+@body
+
+REPLACEME: Add current syllabus links, assessment policies, quiz or exam information, and weekly assignments.
+
+=== layout: section
+
+# General Announcements
+
+=== layout: one-panel
+
+@replaceme
+
+# General Announcements
+
+@body
+
+REPLACEME: Add only announcements relevant to this lecture week; remove this slide when none apply.
+
+=== layout: theend
+
+# THE END

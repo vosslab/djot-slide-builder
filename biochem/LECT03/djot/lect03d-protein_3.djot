@@ -1,0 +1,330 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 3D*
+
+@body
+
+- Proteins (3&#176;)
+- Chapter 4
+- Dr. Neil Voss
+- Feb 5, 2026
+
+=== layout: section
+
+# Tertiary Structure (3D Structure)
+
+=== layout: blank
+@replaceme
+
+=== layout: section
+
+# Representation of Proteins in 3D
+
+=== layout: one-panel
+
+# *Ribbon Diagram*
+
+@body
+
+![Slide image 1](assets/lect03d-protein_3/image_001.png)
+
+=== layout: one-panel
+
+# *Sticks*
+
+@body
+
+![Slide image 2](assets/lect03d-protein_3/image_002.png)
+
+=== layout: one-panel
+
+# *Ball and Stick*
+
+@body
+
+![Slide image 3](assets/lect03d-protein_3/image_003.png)
+
+=== layout: one-panel
+
+# *Van der Waals Spheres*
+
+@body
+
+![Slide image 4](assets/lect03d-protein_3/image_004.png)
+
+=== layout: one-panel
+
+# *Solvent Excluded Surface*
+
+@body
+
+![Slide image 5](assets/lect03d-protein_3/image_005.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect03d-protein_3/image_006.png)
+
+- [http\://ieeexplore.ieee.org/ieee\_pilot/articles/06/ttg2009061391/article.html](http://ieeexplore.ieee.org/ieee_pilot/articles/06/ttg2009061391/article.html)
+
+=== layout: section
+
+# Four Tertiary Interactions
+
+=== layout: section
+
+# What are the three types of chemical bonds and the one molecular force that hold atoms together?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect03d-protein_3/image_007.jpg)
+
+- Fig. 5-21f
+
+- *Polypeptide*
+- *backbone*
+
+- *Hydrophobic*
+- *interactions and*
+- *van der Waals*
+- *interactions*
+
+- *Disulfide bridge*
+
+- *Salt bridge*
+
+- *Hydrogen*
+- *bond*
+
+- Secondary structure is not really good enough
+
+=== layout: section
+
+# The Hydrophobic Core
+
+=== layout: one-panel
+
+# *Hydrophobic core*
+
+@body
+
+![Slide image 8](assets/lect03d-protein_3/image_008.png)
+
+=== layout: one-panel
+
+# *Hydrophobic Core*
+
+@body
+
+![Slide image 9](assets/lect03d-protein_3/image_009.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect03d-protein_3/image_010.jpg)
+
+- Hydrophobic in yellow, charged in blue, and others are white
+
+- cross-section
+
+=== layout: one-panel
+
+# *Structural motifs*
+
+@body
+
+- called "folding units" or "super-secondary structure elements", are compact entities composed of only a few secondary structure elements.
+- The most elemental structural motifs are\:
+  - 1. [*The &#945;&#945; unit*]{underline=true} - two anti-parallel helices linked by a short turn
+  - 2. [*The &#946;&#946; unit*]{underline=true} - two anti-parallel &#946; strands linked by a short turn
+  - 3. [*The &#946;&#945;&#946; unit*]{underline=true} - Note that the "right-handed &#946;&#945;&#946; unit" is much more common than the "left-handed &#946;&#945;&#946; unit" for reasons which are not entirely clear.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect03d-protein_3/image_011.png)
+
+=== layout: one-panel
+
+
+@body
+
+- Why no alpha-beta-alpha?
+- &#945;&#946;&#945;
+
+![Slide image 11](assets/lect03d-protein_3/image_011.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Motifs are a unit of domain structure*
+
+@body
+
+![Slide image 12](assets/lect03d-protein_3/image_012.jpg)
+
+=== layout: section
+
+# Protein Structure
+
+=== layout: one-panel
+@replaceme
+
+# *Globular proteins vary greatly in structure*
+
+@body
+
+![Slide image 13](assets/lect03d-protein_3/image_013.jpg)
+
+=== layout: one-panel
+
+# *Domains*
+
+@body
+
+- Domains are defined as &#8220;compact folded units of a contiguous polypeptide chain&#8221;
+- They are fundamental units of protein structure
+- Evolution shifts these domains from one protein to another
+- Not all proteins can be assembled from domains, they are more complex.
+
+=== layout: one-panel
+@replaceme
+
+# *single polypeptides can have more than one domain*
+
+@body
+
+![Slide image 14](assets/lect03d-protein_3/image_014.jpg)
+
+- Domain functions are conserved
+- Domains are interchangeable
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect03d-protein_3/image_015.png)
+
+=== layout: one-panel
+
+# *Make new proteins by swapping domains*
+
+@body
+
+![Slide image 16](assets/lect03d-protein_3/image_016.png)
+
+=== layout: section
+
+# Predicting Protein Structure
+
+=== layout: two-panels
+
+# *Challenges in Predicting Tertiary Structure*
+
+@left
+
+- Protein folding problem deemed computationally complex due to huge conformational space.
+  - A protein with just 10 amino acids (aa) can theoretically adopt over 10^13^ different conformations.
+- Predicting the exact folded structure from a sequence of even a small protein presents a colossal computational challenge.
+- Early methods\: X-ray crystallography and NMR spectroscopy, with limitations in speed and resolution.
+
+@right
+
+![Slide image 17](assets/lect03d-protein_3/image_017.png)
+
+=== layout: two-panels
+
+# *CASP Evolution\: 1994-2018 Milestones*
+
+@left
+
+- Critical Assessment of Structure Prediction (CASP) introduced as a biennial benchmark for protein structure prediction accuracy.
+- Incremental progress in computational methods, with emphasis on homology modeling and ab initio predictions.
+
+@right
+
+![Slide image 18](assets/lect03d-protein_3/image_018.png)
+
+=== layout: two-panels
+
+# *CASP13 Breakthrough\: 2018*
+
+@left
+
+![Slide image 19](assets/lect03d-protein_3/image_019.png)
+
+@right
+
+- *Unexpected Entry\:* A previously unknown group from a proprietary company submits results that far exceed expectations.
+- *Speculations and Surprises\:* Initial reactions mixed with skepticism; suspicions of unconventional methods.
+
+=== layout: two-panels
+
+# *CASP14 (2020) Brings a New Era*
+
+@left
+
+- The entry, later known to be AlphaFold1 by DeepMind, showcased the potential of AI in protein structure prediction, challenging traditional approaches.
+- Significant lead over competitors, marks a turning point in the field of structural biology.
+
+@right
+
+![Slide image 20](assets/lect03d-protein_3/image_020.png)
+
+=== layout: two-panels
+
+# *AlphaFold Changes the Game\: 2021*
+
+@left
+
+- Utilizes deep learning to predict protein structures with high accuracy.
+- AlphaFold's method involves training on known protein structures to predict unknown structures.
+
+@right
+
+![Slide image 21](assets/lect03d-protein_3/image_021.png)
+
+=== layout: two-panels
+
+# *AlphaFold Database (AFDB)\: 2021-*
+
+@left
+
+![Slide image 22](assets/lect03d-protein_3/image_022.png)
+
+@right
+
+- Launched in 2021, AFDB now contains over 214 million predicted protein structures.
+- Integrates predictions with PDB, UniProt, and other databases, enhancing biological research.
+
+=== layout: two-panels
+
+# *Moving Forward in New Paradigm*
+
+@left
+
+- AlphaFold's success signifies a new era in understanding protein functions and interactions.
+- Accelerates drug discovery, disease understanding, and bioengineering applications.
+
+@right
+
+![Slide image 23](assets/lect03d-protein_3/image_023.png)
+
+=== layout: section
+@replaceme
+
+# THE END

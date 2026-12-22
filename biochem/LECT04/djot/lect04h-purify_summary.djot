@@ -1,0 +1,317 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4H*
+
+@body
+
+- Protein Techniques Summary
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: one-panel
+
+# *Outline*
+
+@body
+
+- Overview
+- Cell Disruption
+- Dialysis
+- Gel electrophoresis
+- Isoelectric point
+- Chromatography
+- Centrifugation
+- Sedimentation
+
+=== layout: two-panels
+@replaceme
+
+# *Protein Separation*
+
+@left
+
+- In order to do any serious biochemistry, you must be able to purify protein.
+- Second, protein purification requires a test, or assay,  that determines whether the protein of interest is present.
+- Cells are disrupted to form a [homogenate]{color=#6666FF} or cell [lysate]{color=#6666FF}, which is a mixture of all of the components of the cell, but no intact cells.
+
+@right
+
+![Slide image 1](assets/lect04h-purify_summary/image_001.png)
+
+=== layout: one-panel
+
+# *Methods for Cell Disruption*
+
+@body
+
+- [*Enzymatic method*]{underline=true} &#8211; enzymes such as lysozyme digest the cell wall.
+- [*Bead beating*]{underline=true} &#8211; tiny glass, ceramic or steel beads are mixed with a sample and mix is subjected to high level agitation by stirring or shaking
+- [*Sonication*]{underline=true} &#8211; applies ultrasound (typically 20&#8211;50 kHz) to the sample
+- [*Freeze-thaw*]{underline=true} or Cryopulverization &#8211; water-filled cells become brittle at extremely cold temperatures. Done using a mortar and pestle cooled to liquid nitrogen temperatures
+- [*Homogenization*]{underline=true} &#8211; machine that takes a substance and makes it a uniform consistency and helps reduce separation. Many types...
+
+=== layout: two-panels
+@replaceme
+
+# *Proteins must be removed from cells*
+
+@left
+
+- The homogenate or cell lysate is then centrifuged at low speed to yield a pellet consisting of nuclei and a supernatant.
+- This supernatant is then centrifuged at a higher centrifugal force to yield another pellet and supernatant.
+
+@right
+
+![Slide image 1](assets/lect04h-purify_summary/image_001.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect04h-purify_summary/image_002.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect04h-purify_summary/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Salting Out*
+
+@body
+
+- Salting out takes advantage of the fact that the solubility of proteins varies with the salt concentration.
+  - Most proteins require some salt to dissolve in water, a process called salting in.
+- As the salt concentration is increased, different proteins will precipitate at different salt concentrations, a process called salting out.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect04h-purify_summary/image_004.jpg)
+
+=== layout: one-panel
+
+# *Gel Electrophoresis*
+
+@body
+
+- One indirect method of rapidly analyzing and comparing genomes is [*gel electrophoresis*]{color=red}
+  - This technique uses a gel as a molecular sieve to separate nucleic acids or proteins by size
+- A current is applied that causes charged molecules to move through the gel
+  - Molecules are sorted into &#8220;bands&#8221; by their size
+
+=== layout: one-panel
+
+# *Two Major Types*
+
+@body
+
+- Agarose
+  - gels are easily cast and handled compared to other matrices, because the gel setting is a physical rather than chemical change
+- Poly-acrylamide (PAGE)
+  - Mixture of acrylamide and bis-acrylamide powder used to create a gel.
+    - Care must be used when creating this type of gel, as acrylamide is a potent neurotoxin in its liquid and powdered form.
+
+=== layout: one-panel
+@replaceme
+
+# *Electrophoresis*
+
+@body
+
+- Electrophoresis is the motion of dispersed particles relative to a fluid (gel) under the influence of a uniform electric field.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect04h-purify_summary/image_005.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect04h-purify_summary/image_006.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect04h-purify_summary/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect04h-purify_summary/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Gel Staining*
+
+@body
+
+- Proteins separated by SDS-PAGE are visualized by staining the gel with dyes such as Coomassie blue.
+
+![Slide image 9](assets/lect04h-purify_summary/image_009.png)
+
+=== layout: one-panel
+
+# *Isoelectric point*
+
+@body
+
+- [*Isoelectric focusing*]{underline=true} is a technique for separating different molecules by differences in their isoelectric point (pI).
+- The [*isoelectric point (pI)*]{underline=true} is the pH at which a particular molecule or surface carries no net electrical charge.
+
+=== layout: two-panels
+@replaceme
+
+# *pI and pH*
+
+@left
+
+- [pH < pI]{color=red}
+  - [Protonated]{color=red}
+  - [Positive charge]{color=red}
+- pH &#8776; pI
+  - Zwitterionic
+  - No net charge
+- [pH > pI]{color=#0000FF}
+  - [De-protonated]{color=#0000FF}
+  - [Negative charge]{color=#0000FF}
+
+@right
+
+![Slide image 10](assets/lect04h-purify_summary/image_010.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect04h-purify_summary/image_011.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect04h-purify_summary/image_012.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect04h-purify_summary/image_013.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect04h-purify_summary/image_014.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *2D Gel Worksheet*
+
+@body
+
+- For each protein, draw their expected location on the 2D gel using the image shown.
+- You must label the axes (using numbers for pH and MW) on the 2D gel.
+
+=== layout: four-panels
+
+# *Nucleic acids vs. Protein*
+
+@top-left
+
+- Agarose or Acrylamide
+- EtBr or GelRed for staining
+- UV light visualization
+
+@top-right
+
+- Acrylamide only
+- add SDS and DTT/BME to denature
+- Coomassie blue or silver stain
+
+@bottom-left
+
+![Slide image 15](assets/lect04h-purify_summary/image_015.png)
+
+@bottom-right
+
+![Slide image 16](assets/lect04h-purify_summary/image_016.png)
+
+=== layout: one-panel
+
+# *key terms in centrifugation*
+
+@body
+
+- [*Relative centrifugal force (RCF)*]{underline=true} (i.e., the acceleration) is expressed in term of the g-force of &#8220;g&#8221;.
+  - Centrifugation increases the rate of sedimentation by spinning the samples and creating a centrifugal force that acts on the particles.
+- [*Revolutions per minute (RPM)*]{underline=true} The speed of rotation in a centrifuge is expressed as rpm.
+- [*Radius of rotation (r)*]{underline=true} The distance from the center of rotation to the position in the centrifuge tube of the material being spun.
+  - The radius of rotation is measured in centimeters.
+
+=== layout: one-panel
+@replaceme
+
+# *Radial Velocity of a Particle*
+
+@body
+
+- From this equation alone, it tells us that\:
+  - (1) a more massive particle tends to move faster than a less massive one,
+  - (2) a denser particle (i.e. small partial specific volume, v) moves faster than a less denser one,
+  - (3) the denser the solution (p, such as when sucrose is dissolved in water), the more slowly the particle will move, and
+  - (4) the greater the frictional coefficient, f, which determined by its shape, the more slowly the particle will move.
+
+=== layout: one-panel
+
+# *Sedimentation coefficients*
+
+@body
+
+- Sedimentation coefficients are usually expressed as Svedberg units (S)
+  - which is equivalent to a time that is precisely equal to 10^-13^ seconds.
+- The smaller the S value, the slower the protein moves in a centrifugal field.
+
+=== layout: one-panel
+
+# *Types of Chromatography*
+
+@body
+
+- [*Gel Filtration/Size Exclusio*]{underline=true}n &#8211; separate by size
+- [*Ion Exchange*]{underline=true} &#8211; separate by charge, controlled by pH
+- [*Hydrophobic Interaction/Reverse Phase*]{underline=true} &#8211; separate by hydrophobicity, controlled by salt conc. or organic solvent
+- [*Affinity*]{underline=true} &#8211; separation by binding to a ligand
+
+=== layout: section
+@replaceme
+
+# THE END

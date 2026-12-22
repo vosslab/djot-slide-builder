@@ -1,0 +1,307 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 4F*
+
+@body
+
+- Chromatography
+- Chapter 5
+- Dr. Neil Voss
+- Feb 12, 2026
+
+=== layout: section
+
+# Column Chromatography
+
+=== layout: one-panel
+
+# *Chromatography*
+
+@body
+
+- refers to a set of laboratory techniques for the separation of mixtures.
+- The mixture is dissolved in a fluid called the [*mobile phase*]{underline=true}, which carries it through a structure holding another material called the [*stationary phase*]{underline=true}.
+- The various constituents of the mixture travel at different speeds, causing them to separate.
+  - The separation is based on differential partitioning between the mobile and stationary phases.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect04f-chromatography_1/image_001.jpg)
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect04f-chromatography_1/image_002.jpg)
+
+=== layout: one-panel
+
+# *Components of Chromatography*
+
+@body
+
+- Flow control
+  - pump or stop valve
+- Column
+  - for sample separation
+- Analyzer/Detector
+  - UV spec or something similar
+- Fraction Collector
+  - collect sample in different tubes
+
+=== layout: two-over-one-panels
+
+# *The Column*
+
+@top-left
+
+![Slide image 3](assets/lect04f-chromatography_1/image_003.png)
+
+@top-right
+
+![Slide image 4](assets/lect04f-chromatography_1/image_004.png)
+
+@bottom
+
+![Slide image 5](assets/lect04f-chromatography_1/image_005.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Detector*
+
+@body
+
+![Slide image 6](assets/lect04f-chromatography_1/image_006.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect04f-chromatography_1/image_007.jpg)
+
+=== layout: one-plus-two-panels
+
+# *Fraction Collector*
+
+@left
+
+![Slide image 8](assets/lect04f-chromatography_1/image_008.png)
+
+@top-right
+
+![Slide image 9](assets/lect04f-chromatography_1/image_009.png)
+
+@bottom-right
+
+![Slide image 10](assets/lect04f-chromatography_1/image_010.png)
+
+=== layout: title-only
+@replaceme
+
+# *HPLC Instrumental setup of an gradient system*
+
+=== layout: one-panel
+@replaceme
+
+# *Resolving Power*
+
+@body
+
+- The resolving power of any chromatographic technique is related to the number of potential sites of interaction between the protein and the column beads.
+  - Very fine beads allow more interactions and thus [greater resolving power]{color=#FF3333}, but flow rates through such columns are [too slow]{color=#FF3333}.
+- High-performance liquid chromatography (HPLC) uses very fine beads in metal columns and high-pressure pumps to move the liquid through the column.
+- Because of the increased number of interaction sites, the resolving power of HPLC is greater than normal columns.
+
+=== layout: two-panels
+@replaceme
+
+# *Protein liquid chromatography*
+
+@left
+
+- Gravity liquid chromatography
+    - no pump, just gravity &#8211; very slow
+- FPLC &#8211; Fast protein liquid chromatography
+    - large volumes, medium pressure
+- HPLC &#8211; High performance liquid chromatography
+    - Organic molecules, small peptides
+    - medium volume, high pressure
+- UPLC &#8211; Ultra performance liquid chromatography
+    - Ions and metal
+    - tiny volumes, ultra high pressure
+
+@right
+
+![Slide image 11](assets/lect04f-chromatography_1/image_011.png)
+
+![Slide image 12](assets/lect04f-chromatography_1/image_012.gif)
+
+=== layout: title-only
+@replaceme
+
+# *Sizes of Instruments*
+
+=== layout: section
+
+# Why is it called Chromatography?
+
+=== layout: section
+
+# Why is it called Chromatography? Chroma = color Graphy = writing or drawing
+
+=== layout: two-panels
+
+# *Chromatography*
+
+@left
+
+- Liquid chromatography was defined in the early 1900s by the work of the Russian botanist, Mikhail Tswett.
+  - Tswett filled a column with powdered chalk \[calcium carbonate\] and alumina.
+  - He poured his homogenized plant leaves sample into the column.
+  - As the sample passed down through the column different colored bands could be seen
+- Inventor Tswett coined the name chromatography
+  - from the Greek words [*chroma*]{underline=true}, meaning [_color_]{underline=true}, and [*graph*]{underline=true}, meaning [_writing_]{underline=true}
+    - literally, [*color writing*]{underline=true} to describe his colorful experiment.
+
+@right
+
+![Slide image 13](assets/lect04f-chromatography_1/image_013.png)
+
+=== layout: section
+
+# Gel Filtration or Size-Exclusion Chromatography
+
+=== layout: one-panel
+@replaceme
+
+# *Gel Filtration*
+
+@body
+
+- Gel filtration chromatography allows the separation of proteins on the basis of size.
+  - A glass column is filled with porous beads.
+- When a protein solution is passed over the beads, large proteins cannot enter the beads and exit the column first.
+- Small proteins can enter the beads and thus have a longer path and exit the column last.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect04f-chromatography_1/image_014.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect04f-chromatography_1/image_015.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 16](assets/lect04f-chromatography_1/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect04f-chromatography_1/image_017.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect04f-chromatography_1/image_018.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect04f-chromatography_1/image_019.jpg)
+
+=== layout: section
+
+# Ion Exchange Chromatography
+
+=== layout: one-panel
+@replaceme
+
+# *Ion Exchange*
+
+@body
+
+- Ion exchange chromatography allows separation of  proteins on the basis of charge.
+  - The beads in the column are made so as to have a charge.
+- When a mixture of proteins are passed through the column, proteins with the same charge as on the column will exit the column quickly.
+  - Proteins with the opposite charge will bind to the beads, and are subsequently released by increasing the salt concentration or adjusting the pH of the buffer that is passed through the column.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect04f-chromatography_1/image_020.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect04f-chromatography_1/image_021.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Activated Agarose*
+
+@body
+
+![Slide image 22](assets/lect04f-chromatography_1/image_022.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect04f-chromatography_1/image_023.jpg)
+
+=== layout: title-only
+@replaceme
+
+# *How to get sample unstuck from bead?*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect04f-chromatography_1/image_024.jpg)
+
+=== layout: blank
+@replaceme
+
+=== layout: section
+@replaceme
+
+# THE END

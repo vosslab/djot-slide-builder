@@ -1,0 +1,470 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 6C*
+
+@body
+
+- Catalytic Strategies
+- Chapter 8
+- Dr. Neil Voss
+- March 12, 2026
+
+=== layout: one-panel
+hidden: true
+
+# *Material to Add in 2020*
+
+@body
+
+- Trypsinogen process
+- Lysozyme and Penicillan
+- Sort all the slides
+- More examples of lowering activation barrier\: substrate orientation, strain bonds, etc.
+- unfolded to folded state
+- Scatchard plot
+
+=== layout: one-panel
+
+# *Chapter 8 Outline*
+
+@body
+
+- Catalytic strategies used by enzymes
+- Modulation of enzyme activity
+- Reversible inhibitors
+- Irreversible inhibitors
+- A model enzyme, Chymotypsin
+
+=== layout: two-panels
+
+# *Active Site*
+
+@left
+
+- The active site is an environment where catalytic groups are optimally positioned to facilitate a particular reaction
+- Release of binding energy when substrate enters active site
+- Enzyme mechanisms involve a lot of &#8220;electron pushing&#8221; to make and break covalent bonds
+
+@right
+
+![Slide image 1](assets/lect06c-catalytic_strategies/image_001.png)
+
+=== layout: section
+
+# [Four Methods to Lower Activation Energy]{color=green}
+
+=== layout: two-panels
+
+# *Methods to Lower Activation Energy*
+
+@left
+
+![Slide image 2](assets/lect06c-catalytic_strategies/image_002.png)
+
+@right
+
+- In an enzymatic reaction, the substrate binds to the active site of the enzyme
+- The active site can lower an E~A~ barrier by
+  - Orienting substrates correctly
+  - Straining substrate bonds
+  - Providing a favorable microenvironment
+  - Covalently bonding to the substrate
+
+=== layout: one-panel
+@replaceme
+
+# *Induced Fit\: Strain or Distortion*
+
+@body
+
+![Slide image 3](assets/lect06c-catalytic_strategies/image_003.png)
+
+- Enzymes can bind to the substrate molecules and distort them in a way that makes it easier for the reaction to occur.
+- By distorting the substrate, the enzyme can help bring the molecules closer to each other, making it easier for them to interact and react.
+
+=== layout: two-panels
+
+# *Proximity and Orientation Effects*
+
+@left
+
+![Slide image 4](assets/lect06c-catalytic_strategies/image_004.png)
+
+@right
+
+- Enzymes can bring the substrate molecules into close proximity and in the correct orientation for the reaction to occur.
+- This reduces the likelihood of the reactant molecules diffusing away from each other and increasing the chance of a successful reaction.
+
+=== layout: two-panels
+
+# *Microenvironment Effects*
+
+@left
+
+- Enzymes can create a suitable chemical environment for the reaction to occur.
+- This may involve altering the pH, ionic strength, or temperature of the reaction environment to optimize the conditions for the reaction.
+- Enzymes can also provide binding sites for cofactors or coenzymes that are necessary for the reaction to occur.
+
+@right
+
+![Slide image 5](assets/lect06c-catalytic_strategies/image_005.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Covalent Bonding*
+
+@body
+
+- Enzymes can covalently bind to the substrate molecules, forming an enzyme-substrate complex.
+- This complex may help stabilize the transition state of the reaction, making it easier for the reaction to occur.
+- In some cases, the enzyme may add a chemical group to the substrate or remove one from it, which can alter the reactivity of the substrate and facilitate the reaction.
+
+![Slide image 6](assets/lect06c-catalytic_strategies/image_006.png)
+
+=== layout: one-panel
+
+# [*Methods to Lower Activation Energy*]{color=green}
+
+@body
+
+- *Proximity & Orientation* &#8212; The enzyme brings substrates together in the right alignment.
+- *Induced Fit\: Strain or Distortion* &#8212; The enzyme stabilizes the transition state by straining bonds.
+- *Microenvironment Effects* &#8212; The active site adjusts pH, charge, or polarity to favor reaction.
+- *Covalent Bonding*  &#8212; The enzyme forms an intermediate that speeds up the reaction.
+
+=== layout: two-panels
+@replaceme
+
+# *What Happens in the Active Site?*
+
+@left
+
+![Slide image 7](assets/lect06c-catalytic_strategies/image_007.jpg)
+
+@right
+
+- Enzyme-Substrate Interactions
+  - *Weak, noncovalent interactions*\: Hydrogen bonding, hydrophobic, electrostatic effects
+  - *Binding energy\:* derived from weak interactions; stabilizes transition state, lowers activation energy
+  - *Covalent binding*\: Temporary enzyme-substrate bond
+- Chemical Tools in the Active Site
+  - *Cofactors*\: Metal ions and vitamin derivatives
+  - *Amino acid side chains*\: acid/base catalysts or nucleophiles
+
+=== layout: section
+@replaceme
+
+# [Four Active-Site Catalytic Strategies]{color=#BF0041}
+
+=== layout: one-panel
+@replaceme
+
+# *Catalytic Strategies*
+
+@body
+
+- The [*four methods to lower the activation barrier*]{color=green} describe specific ways enzymes facilitate catalysis by reshaping the reaction environment.
+- In contrast, the [*four active-site catalytic strategies*]{color=#BF0041} are general chemical principles enzymes use to drive reactions.
+
+=== layout: one-panel
+@replaceme
+
+# [*Four Active-Site Catalytic Strategies*]{color=#BF0041}
+
+@body
+
+- *General acid-base* catalysis &#8211; a molecule other than water donates or accepts a proton.
+- *Metal ion catalysis* &#8211; metal ions function in a number of ways including serving as an electrophilic catalyst.
+- *Covalent catalysis* &#8211; the active site contains a nucleophile that is briefly covalently modified.
+- *Catalysis by approximation* &#8211; the enzyme brings two substrates together in an orientation that facilitates catalysis.
+
+=== layout: section
+
+# 1. General Acid-Base Catalysis
+
+=== layout: one-plus-two-panels
+@replaceme
+
+# *Nucleophiles and Electrophiles*
+
+@left
+
+- Bond cleavage and formation involves reactivity of electron pairs
+- Nucleophiles
+  - Electron rich
+  - &#8220;_Attracted to nucleus_&#8221;
+- Electrophiles
+  - Electron deficient
+  - &#8220;_Attracted to electron_&#8221;
+
+@top-right
+
+![Slide image 8](assets/lect06c-catalytic_strategies/image_008.png)
+
+@bottom-right
+
+![Slide image 9](assets/lect06c-catalytic_strategies/image_009.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleophilic Attack*
+
+@body
+
+- To form transient link with substrate, the covalent catalyst must be nucleophile [and]{underline=true} leaving group
+
+![Slide image 10](assets/lect06c-catalytic_strategies/image_010.png)
+
+![Slide image 11](assets/lect06c-catalytic_strategies/image_011.png)
+
+=== layout: one-panel
+
+# *Movement of Electron Pairs*
+
+@body
+
+- Arrow convention
+- Movement of electron pairs symbolized by curved arrows
+- Mechanism starts with a free electron pair or removal of a proton
+- e.g.
+
+![Slide image 12](assets/lect06c-catalytic_strategies/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+# *&#8220;Electron pushing&#8221; Heterolytic cleavage by nucleophilic attack hydrolysis of a phosphoryl bond*
+
+@body
+
+![Slide image 13](assets/lect06c-catalytic_strategies/image_013.png)
+
+![Slide image 14](assets/lect06c-catalytic_strategies/image_014.png)
+
+![Slide image 15](assets/lect06c-catalytic_strategies/image_015.png)
+
+![Slide image 16](assets/lect06c-catalytic_strategies/image_016.png)
+
+![Slide image 17](assets/lect06c-catalytic_strategies/image_017.png)
+
+=== layout: one-panel
+
+# *Acid/Base Catalysis*
+
+@body
+
+- Most common reaction is proton transfer
+- Many reactions involve formation of unstable, charged intermediates
+- Specific acid/base catalysis
+  - H*^+^* or *^-^*OH
+    - Water
+- General acid/base catalysis
+  - Weak acids or bases
+    - Buffers
+    - Amino acid side chains
+
+=== layout: one-panel
+
+# *Amino acids as acid/base pairs*
+
+@body
+
+![Slide image 18](assets/lect06c-catalytic_strategies/image_018.jpg)
+
+=== layout: two-panels
+
+# *Local environment can* *_shift_* *pK**~a~*
+
+@left
+
+![Slide image 19](assets/lect06c-catalytic_strategies/image_019.png)
+
+@right
+
+- Example
+  - Lys pK~a~ decreases with nearby positive charge
+  - Lys pK~a~ increases with nearby negative charge
+- In the enzyme acetoacetate decarboxylase\:
+  - Lysine pK~a~ is 6.6
+  - Normal Lysine pK~a~ is 10.5
+
+=== layout: two-over-one-panels
+@replaceme
+
+
+@top-left
+
+![Slide image 20](assets/lect06c-catalytic_strategies/image_020.png)
+
+@top-right
+
+![Slide image 21](assets/lect06c-catalytic_strategies/image_021.png)
+
+@bottom
+
+![Slide image 22](assets/lect06c-catalytic_strategies/image_022.png)
+
+=== layout: two-over-one-panels
+@replaceme
+
+
+@top-left
+
+![Slide image 22](assets/lect06c-catalytic_strategies/image_020.png)
+
+@top-right
+
+![Slide image 22](assets/lect06c-catalytic_strategies/image_021.png)
+
+@bottom
+
+![Slide image 23](assets/lect06c-catalytic_strategies/image_023.png)
+
+=== layout: section
+
+# 2. Metal Ion Catalysis
+
+=== layout: two-panels
+
+# *Metal Ion Catalysis*
+
+@left
+
+- Metals bind to substrate and/or enzyme to orient them
+- Mediate oxidation-reduction reactions by reversible changes in metal oxidation state
+  - electron transfer
+- Electrostatic shielding or stabilization of negative charges during reaction
+
+@right
+
+![Slide image 24](assets/lect06c-catalytic_strategies/image_024.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Metal Ion Catalysis*
+
+@body
+
+- Mg*^2+^* shields the negative charges in ATP and orients others for nucleophilic displacement or group transfer
+
+![Slide image 25](assets/lect06c-catalytic_strategies/image_025.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *DNA replication*
+
+@body
+
+![Slide image 25](assets/lect06c-catalytic_strategies/image_024.png)
+
+=== layout: section
+
+# 3. Covalent Catalysis
+
+=== layout: one-panel
+
+# *Covalent Catalysis*
+
+@body
+
+- New reaction path
+- Works only if new path is lower energy than uncatalyzed path
+- Formation of covalent complex requires nucleophilic attack
+
+=== layout: stacked-panels
+@replaceme
+
+# *Covalent Catalysis*
+
+@top
+
+- Step 1\: Formation of a covalent intermediate
+
+@bottom
+
+![Slide image 26](assets/lect06c-catalytic_strategies/image_026.png)
+
+![Slide image 27](assets/lect06c-catalytic_strategies/image_027.png)
+
+![Slide image 28](assets/lect06c-catalytic_strategies/image_028.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Covalent Catalysis*
+
+@body
+
+![Slide image 29](assets/lect06c-catalytic_strategies/image_029.png)
+
+![Slide image 30](assets/lect06c-catalytic_strategies/image_030.png)
+
+![Slide image 31](assets/lect06c-catalytic_strategies/image_031.png)
+
+- Step 2\: Addition of water to reform enzyme and release product
+
+=== layout: section
+
+# 4. Catalysis by Approximation
+
+=== layout: one-panel
+@replaceme
+
+# *Catalysis by Approximation*
+
+@body
+
+![Slide image 32](assets/lect06c-catalytic_strategies/image_032.png)
+
+- [*Proximity\:*]{color=red underline=true} Reaction between bound molecules does not requires an improbably collision of two molecules.
+  - they are already in &#8220;contact&#8221; increases local concentration of reactants
+- [*Orientation\:*]{color=red underline=true} Reactants are not only near each other on the enzyme, they are oriented in optimal position to react.
+  - The improbability of colliding in correct orientation is taken care of
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+# *Catalytic Strategies*
+
+@body
+
+- The [*four methods to lower the activation barrier*]{color=green} describe specific ways enzymes facilitate catalysis by reshaping the reaction environment.
+- In contrast, the [*four active-site catalytic strategies*]{color=#BF0041} are general chemical principles enzymes use to drive reactions.
+
+=== layout: one-panel
+
+# [*Methods to Lower Activation Energy*]{color=green}
+
+@body
+
+- *Proximity & Orientation* &#8212; The enzyme brings substrates together in the right alignment.
+- *Induced Fit\: Strain or Distortion* &#8212; The enzyme stabilizes the transition state by straining bonds.
+- *Microenvironment Effects* &#8212; The active site adjusts pH, charge, or polarity to favor reaction.
+- *Covalent Bonding*  &#8212; The enzyme forms an intermediate that speeds up the reaction.
+
+=== layout: one-panel
+@replaceme
+
+# [*Four Active-Site Catalytic Strategies*]{color=#BF0041}
+
+@body
+
+- *General acid-base* catalysis &#8211; a molecule other than water donates or accepts a proton.
+- *Metal ion catalysis* &#8211; metal ions function in a number of ways including serving as an electrophilic catalyst.
+- *Covalent catalysis* &#8211; the active site contains a nucleophile that is briefly covalently modified.
+- *Catalysis by approximation* &#8211; the enzyme brings two substrates together in an orientation that facilitates catalysis.
+
+=== layout: section
+@replaceme
+
+# THE END
