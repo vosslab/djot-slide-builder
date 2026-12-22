@@ -1,0 +1,598 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 7C*
+
+@body
+
+- Hemoglobin
+- Chapter 8
+- Dr. Neil Voss
+- March 19, 2026
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect07c-hemoglobin/image_001.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Myoglobin vs. Hemoglobin*
+
+@body
+
+![Slide image 2](assets/lect07c-hemoglobin/image_002.jpg)
+
+- _Found in muscle cells_
+
+![Slide image 3](assets/lect07c-hemoglobin/image_003.png)
+
+- *Hemoglobin*
+
+- _Found in red blood cells_
+
+=== layout: two-panels
+@replaceme
+
+# *Myoglobin*
+
+@left
+
+- Myoglobin is a single polypeptide chain consisting mainly of &#945;-helices arranged to form a globular structure.
+- Myoglobin, like hemoglobin, binds oxygen at a heme, a bound prosthetic group.
+
+@right
+
+![Slide image 3](assets/lect07c-hemoglobin/image_002.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Hemoglobin*
+
+@left
+
+- Hemoglobin is a tetramer consisting of two &#945; subunits and two &#946; subunits.
+- The quaternary structure is best described as a pair of identical &#945;&#946; dimers (&#945;1&#946;1 and &#945;2&#946;2).
+
+@right
+
+![Slide image 3](assets/lect07c-hemoglobin/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Hemoglobin and Myoglobin*
+
+@body
+
+- [*Hemoglobin*]{underline=true} is a red blood cell protein that carries oxygen from the lungs to the tissues.
+  - Hemoglobin is an [*allosteric*]{underline=true} protein that displays [*cooperativity*]{underline=true} in oxygen binding and release.
+- [*Myoglobin*]{underline=true} binds oxygen in muscle cells.
+  - The binding of oxygen by myoglobin is [*not cooperative*]{underline=true}.
+- Oxygen binding is measured as a function of the partial pressure of oxygen (pO~2~).
+
+=== layout: stacked-panels
+
+# *Sequence Similarity*
+
+@top
+
+![Slide image 4](assets/lect07c-hemoglobin/image_004.jpg)
+
+@bottom
+
+![Slide image 5](assets/lect07c-hemoglobin/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect07c-hemoglobin/image_006.png)
+
+![Slide image 7](assets/lect07c-hemoglobin/image_007.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect07c-hemoglobin/image_008.png)
+
+=== layout: one-panel
+
+# *Gas Exchange*
+
+@body
+
+![Slide image 9](assets/lect07c-hemoglobin/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Dalton&#8217;s Law*
+
+@body
+
+![Slide image 10](assets/lect07c-hemoglobin/image_010.jpg)
+
+- [Dalton's law]{underline=true} states that gases move independently down their pressure gradients, from higher to lower pressure
+  - oxygen will diffuse from the air in the alveoli into the blood, whereas carbon dioxide will diffuse from blood to the alveoli
+  - each gas independently [moves toward an area of lower pressure]{underline=true} without affecting any other gas
+
+=== layout: one-panel
+@replaceme
+
+# *Oxygen delivery*
+
+@body
+
+![Slide image 11](assets/lect07c-hemoglobin/image_011.jpg)
+
+=== layout: section
+
+# Heme Groups
+
+=== layout: one-panel
+@replaceme
+
+# *Heme groups*
+
+@body
+
+- The heme group consists of an organic component called called protoporphyrin and a central iron ion in the ferrous (Fe^2+^) form.
+  - The iron lies in the middle of the protoporphyrin bound to four nitrogens.
+- Iron can form two additional bonds, called the fifth and sixth coordination sites.
+  - The fifth coordination site is occupied by an imidazole ring of a histidine called the proximal histidine.
+  - The sixth coordination site binds oxygen.
+- Upon oxygen binding, the iron moves into the plane of the protoporphryin ring.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect07c-hemoglobin/image_012.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect07c-hemoglobin/image_013.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect07c-hemoglobin/image_014.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect07c-hemoglobin/image_014.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 15](assets/lect07c-hemoglobin/image_015.jpg)
+
+![Slide image 16](assets/lect07c-hemoglobin/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Conformational Change*
+
+@body
+
+![Slide image 17](assets/lect07c-hemoglobin/image_017.jpg)
+
+- Upon oxygen binding, the iron moves into the plane of the heme ring.
+
+=== layout: stacked-panels
+
+
+@top
+
+![Slide image 18](assets/lect07c-hemoglobin/image_018.png)
+
+@bottom
+
+![Slide image 19](assets/lect07c-hemoglobin/image_019.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect07c-hemoglobin/image_020.jpg)
+
+=== layout: one-panel
+
+# *Conformational Change*
+
+@body
+
+![Slide image 21](assets/lect07c-hemoglobin/image_021.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Hemoglobin is Cooperative*
+
+@body
+
+- The transition from deoxyhemoglobin (T state) to oxyhemoglobin (R state) occurs upon oxygen binding.
+- The iron ion moves into the plane of the heme when oxygen binds. The proximal histidine, which is a member of an &#945;-helix, moves with the iron.
+- The resulting structural change is communicated to the other subunits so that the two &#945;&#946; dimers rotate with respect to one another, resulting in the formation of the R state.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect07c-hemoglobin/image_022.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect07c-hemoglobin/image_023.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect07c-hemoglobin/image_024.png)
+
+=== layout: section
+
+# Regulator of Hemoglobin
+
+=== layout: one-panel
+
+# *Allosteric Regulator*
+
+@body
+
+![Slide image 25](assets/lect07c-hemoglobin/image_025.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *2,3-BPG, Allosteric Regulator*
+
+@left
+
+![Slide image 26](assets/lect07c-hemoglobin/image_026.jpg)
+
+@right
+
+- 2,3-Bisphosphoglycerate (2,3-BPG) stabilizes the T state of hemoglobin and thus facilitates the release of oxygen.
+- 2,3-BPG binds to a pocket in the hemoglobin tetramer that exists only when hemoglobin is in the T state.
+
+=== layout: one-panel
+
+# *2,3-BPG stabilizes T-state*
+
+@body
+
+![Slide image 27](assets/lect07c-hemoglobin/image_027.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# [*Daffy attempting to hold up the screen in &#8220;Duck Amuck&#8221; (1953)*]{color=#EEEEEE}
+
+@body
+
+![Slide image 28](assets/lect07c-hemoglobin/image_028.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- 2,3-BPG stablizes the T-state making hemoglobin less likely to bind oxygen.
+- Where in the body would you expect to find 2,3-BPG?
+  - A. Lungs
+  - B. Tissues
+  - C. Arteries
+  - D. Veins
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect07c-hemoglobin/image_029.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Fetal Hemoglobin*
+
+@left
+
+- Fetal hemoglobin must bind oxygen when the mother&#8217;s hemoglobin is releasing oxygen.
+  - In fetal hemoglobin, the beta chain is replaced with a &#947; chain.
+- The fetal &#945;2&#947;2 hemoglobin does not bind 2,3-BPG as well as adult hemoglobin.
+  - The reduced affinity for  2,3-BPG results in fetal hemoglobin having a higher affinity for oxygen,
+  - binding oxygen when the mother&#8217;s hemoglobin is releasing oxygen.
+
+@right
+
+![Slide image 30](assets/lect07c-hemoglobin/image_030.png)
+
+![Slide image 31](assets/lect07c-hemoglobin/image_031.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Babies steal oxygen*
+
+@left
+
+![Slide image 32](assets/lect07c-hemoglobin/image_032.jpg)
+
+@right
+
+- _Fetal hemoglobin_
+- _does not bind_
+- _2,3-BPG_
+
+=== layout: section
+
+# Carbon dioxide transport
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect07c-hemoglobin/image_033.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 34](assets/lect07c-hemoglobin/image_034.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Bohr Effect*
+
+@left
+
+- Carbon dioxide and H+, produced by actively respiring tissues,  enhance oxygen release by hemoglobin.
+- The stimulation of oxygen release by carbon dioxide and H+ is called the Bohr effect.
+
+@right
+
+![Slide image 35](assets/lect07c-hemoglobin/image_035.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 35](assets/lect07c-hemoglobin/image_035.jpg)
+
+=== layout: one-panel
+
+# *Protonation stabilizes T-state*
+
+@body
+
+![Slide image 36](assets/lect07c-hemoglobin/image_036.jpg)
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 37](assets/lect07c-hemoglobin/image_037.jpg)
+
+@right
+
+- pH and CO~2~ effects on oxygen release
+
+=== layout: one-panel
+@replaceme
+
+# *CO**~2~* *forms Carbamate*
+
+@body
+
+- Low pH allows the formation of ionic interactions that stabilize the T state of hemoglobin, enhancing oxygen release.
+- Carbon dioxide reacts with terminal amino groups to form negatively charged carbamate groups.
+  - The carbamate forms salt bridges that stabilize the T state.
+- Carbon dioxide and H+ are heterotropic regulators of oxygen binding by hemoglobin.
+
+![Slide image 38](assets/lect07c-hemoglobin/image_038.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Hemoglobin*
+
+@body
+
+![Slide image 39](assets/lect07c-hemoglobin/image_039.jpg)
+
+![Slide image 40](assets/lect07c-hemoglobin/image_040.jpg)
+
+- Muscles and tissues are warm and acidic
+- The lungs are cooler and slightly basic
+
+=== layout: section
+
+# Sickle Cell Disease
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 41](assets/lect07c-hemoglobin/image_041.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Sickle-cell Anemia*
+
+@body
+
+- Sickle-cell anemia is a genetic disease caused by a mutation resulting in the substitution of  valine for glutamate at position 6 of the &#946; chains.
+- Sickle-cell anemia can be fatal when both alleles of the &#946; chain are mutated.
+- In sickle cell trait, one allele is mutated and one is normal. Such individuals are asymptomatic.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 42](assets/lect07c-hemoglobin/image_042.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 43](assets/lect07c-hemoglobin/image_043.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Sickle cell hemoglobin*
+
+@body
+
+- Sickle cell hemoglobin is called hemoglobin S (HbS). The substituted valine is exposed in deoxyhemoglobin and can interact with other deoxy HbS to form aggregates that deform the red blood cells.
+- The sickled cells clog blood flow through the capillaries, leading to tissue damage.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 44](assets/lect07c-hemoglobin/image_044.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect07c-hemoglobin/image_045.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 46](assets/lect07c-hemoglobin/image_046.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 47](assets/lect07c-hemoglobin/image_047.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 48](assets/lect07c-hemoglobin/image_048.jpg)
+
+=== layout: section
+
+# 60 Minutes s51e21 Cure for Sickle Disease
+
+=== layout: section
+
+# Review
+
+=== layout: one-panel
+@replaceme
+
+# *Which is concerted and which is sequential?*
+
+@body
+
+![Slide image 49](assets/lect07c-hemoglobin/image_049.png)
+
+- concerted
+
+=== layout: one-panel
+@replaceme
+
+# *Which is concerted and which is sequential?*
+
+@body
+
+![Slide image 50](assets/lect07c-hemoglobin/image_050.png)
+
+- sequential
+
+=== layout: two-panels
+@replaceme
+
+# *Which is concerted and which is sequential?*
+
+@left
+
+- concerted
+
+@right
+
+![Slide image 51](assets/lect07c-hemoglobin/image_051.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Which is concerted and which is sequential?*
+
+@body
+
+![Slide image 52](assets/lect07c-hemoglobin/image_052.png)
+
+- sequential
+
+=== layout: one-panel
+@replaceme
+
+# *Which is concerted and which is sequential?*
+
+@body
+
+![Slide image 53](assets/lect07c-hemoglobin/image_053.png)
+
+- concerted
+
+=== layout: section
+@replaceme
+
+# THE END

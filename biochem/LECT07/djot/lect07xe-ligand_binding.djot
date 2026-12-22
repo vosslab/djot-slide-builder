@@ -1,0 +1,291 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 7D*
+
+@body
+
+- Ligand Binding
+- Chapter 8
+- Dr. Neil Voss
+- March 19, 2026
+
+=== layout: section
+
+# Ligand Binding and the Dissociation&#160;Constant K~d~
+
+=== layout: one-panel
+@replaceme
+
+# *Ligand binding and affinity*
+
+@body
+
+- Ligand-protein interactions are also equilibrium reactions
+- For any concentration of ligand present, some is [free]{underline=true} and some is [bound]{underline=true} to the protein
+- This relationship is described by a dissociation constant (K~d~) for each ligand and protein pair
+- We talk about the affinity a protein has for its ligand
+- The higher the affinity, the lower the dissociation constant
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect07xe-ligand_binding/image_001.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+@body
+
+![Slide image 2](assets/lect07xe-ligand_binding/image_002.png)
+
+![Slide image 3](assets/lect07xe-ligand_binding/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+@body
+
+![Slide image 4](assets/lect07xe-ligand_binding/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+@body
+
+![Slide image 5](assets/lect07xe-ligand_binding/image_005.png)
+
+![Slide image 6](assets/lect07xe-ligand_binding/image_006.png)
+
+=== layout: two-plus-one-panels
+@replaceme
+
+# *So, what does that mean?*
+
+@top-left
+
+![Slide image 7](assets/lect07xe-ligand_binding/image_007.jpg)
+
+@bottom-left
+
+![Slide image 7](assets/lect07xe-ligand_binding/image_006.png)
+
+@right
+
+- The fraction of ligand bound&#160;(&#920;) depends only on the ligand concentration and the K~d~, which is unique to the protein-ligand interaction.
+- K~d~ has the same units as \[L\]
+- When \[L\] = K~d~, exactly half of the binding sites are occupied
+
+=== layout: section
+
+# If you are designing a drug, would you want a drug (ligand) with a small K~d~ or an large K~d~? What would be better for a &#8220;good&#8221; drug?
+
+=== layout: one-panel
+@replaceme
+
+# *wide range of K**~d~* *values*
+
+@body
+
+![Slide image 8](assets/lect07xe-ligand_binding/image_008.jpg)
+
+- [Ribonuclease]{underline=true} one of the strongest binders, binds DNA/RNA with a \~10^&#8722;15^ M = 1&#160;fM = 0.000001&#160;nM K~d~
+
+![Slide image 9](assets/lect07xe-ligand_binding/image_009.png)
+
+=== layout: section
+
+# *Drug Development*
+
+=== layout: one-panel
+
+# *Pharmaceutical Research*
+
+@body
+
+- Drugs can produce harmful side effects through interactions with proteins for which they were not meant to or designed to interact.
+- Researchers design drugs that bind to only their target proteins and not other target.
+- They also work to improve the affinity (Kd, ideally 0.1-10&#160;nM range) for its protein target (Positive Design).
+
+=== layout: one-panel
+
+# *Drug are Inhibitors*
+
+@body
+
+![Slide image 10](assets/lect07xe-ligand_binding/image_010.jpg)
+
+=== layout: two-panels
+
+# *Bioavailability*
+
+@left
+
+![Slide image 11](assets/lect07xe-ligand_binding/image_011.jpg)
+
+@right
+
+- [*Lipinski's rule of five*]{color=red underline=true}
+  - MW less than 500
+  - Not more than 5 H-bond donors
+  - Not more than 10 H-bond acceptor
+  - Partition coeff. log(P) less than 5
+    - Desires to be in organic solvent instead of water
+  - Note\: all numbers are multiples of five
+    - not that there are five rules, because there are only four rules
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect07xe-ligand_binding/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect07xe-ligand_binding/image_013.jpg)
+
+- Classical drug development
+
+- Modern drug development
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect07xe-ligand_binding/image_014.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Selecting the Best Drug*
+
+@body
+
+![Slide image 15](assets/lect07xe-ligand_binding/image_015.png)
+
+- IC~50~ = how well it inhibits
+- c~max~ = bioavailability = how much gets into the target
+
+=== layout: one-panel
+
+# *Stages in Drug Development*
+
+@body
+
+![Slide image 16](assets/lect07xe-ligand_binding/image_016.jpg)
+
+=== layout: one-panel
+
+# *Drugs for HIV has been successful*
+
+@body
+
+![Slide image 17](assets/lect07xe-ligand_binding/image_017.jpg)
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+
+@body
+
+![Slide image 18](assets/lect07xe-ligand_binding/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *1. k**~-2~* *insignificant*
+- [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
+- *2. V = k**~2~* *\[ES\]*
+  - [Hard to measure k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C} [or \[ES\]]{color=#4C4C4C}
+- *3. Steady state assumption*
+  - [\[ES\] is does not change\:]{color=#4C4C4C}
+    - [rate of formation of ES = rate of breakdown to E+P or E+S]{color=#4C4C4C}
+    - [d\[ES\]/dt &#8776; 0]{color=#4C4C4C}
+- [Key terms\:]{color=red} \[S\], V*~max~*, K*~M~*, k*~cat~*
+
+- *Summary Assumptions in Enzyme Kinetics*
+
+![Slide image 19](assets/lect07xe-ligand_binding/image_019.png)
+
+=== layout: stacked-panels
+
+# *M-M equation*
+
+@top
+
+![Slide image 20](assets/lect07xe-ligand_binding/image_020.png)
+
+@bottom
+
+![Slide image 21](assets/lect07xe-ligand_binding/image_021.png)
+
+=== layout: two-panels
+
+# *Lineweaver-Burk plot*
+
+@left
+
+![Slide image 22](assets/lect07xe-ligand_binding/image_022.jpg)
+
+@right
+
+![Slide image 23](assets/lect07xe-ligand_binding/image_023.jpg)
+
+=== layout: two-plus-one-panels
+@replaceme
+
+# *Dissociation Constant*
+
+@top-left
+
+![Slide image 23](assets/lect07xe-ligand_binding/image_007.jpg)
+
+@bottom-left
+
+![Slide image 24](assets/lect07xe-ligand_binding/image_024.png)
+
+@right
+
+- The fraction of ligand bound&#160;(&#920;) depends only on the ligand concentration and the K~d~, which is unique to the protein-ligand interaction.
+- K~d~ has the same units as \[L\]
+- When \[L\] = K~d~, exactly half of the binding sites are occupied
+
+=== layout: one-panel
+
+# *More Information*
+
+@body
+
+- Michaelis Menten Explained and Derived - YouTube
+  - [http\://www.youtube.com/watch?v=W9o4cQvbShU](http://www.youtube.com/watch?v=W9o4cQvbShU)
+- Khan Academy\: Intro to Kinetics\:
+  - [https\://www.khanacademy.org/science/chemistry/reaction-rates/v/introduction-to-kinetics](https://www.khanacademy.org/science/chemistry/reaction-rates/v/introduction-to-kinetics)
+- Michaelis-Menten Derivation (All Steps) - YouTube
+  - [http\://www.youtube.com/watch?v=8BOOJNVerfA](http://www.youtube.com/watch?v=8BOOJNVerfA)
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,341 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 7B*
+
+@body
+
+- Irreversible Inhibition
+- Chapter 8
+- Dr. Neil Voss
+- March 19, 2026
+
+=== layout: section
+
+# *Irreversible Inhibitors*
+
+=== layout: one-panel
+
+# *Irreversible Inhibitors*
+
+@body
+
+- Covalent modification
+- Tight-binding inhibitors
+- Destroys enzyme activity
+- Special classes\:
+  - Group-specific reagents &#8211;&#160;modify active site residues
+  - Reactive substrate analogs &#8211; covalently bind to active side residues, similar to substrates.
+  - Suicide inactivators &#8211; EP complex does not dissociate
+  - Transition state analogs &#8211; mimic transition state of ES &#8594; EP
+
+=== layout: one-panel
+@replaceme
+
+# *Clinical applications of irreversible*
+
+@body
+
+- Many drugs are irreversible inhibitors, e.g., penicillin-based antibiotics.
+
+![Slide image 1](assets/lect07xd-irrev_inhib/image_001.png)
+
+=== layout: section
+
+# Types of Covalent Modification
+
+=== layout: two-panels
+
+# *Regulation by Covalent Modification*
+
+@left
+
+![Slide image 2](assets/lect07xd-irrev_inhib/image_002.png)
+
+@right
+
+- Covalently attach a functional group or molecule to protein
+- Examples of Covalent Modification\:
+  - Sugars - _Glycosylation_
+  - Proteins - _Ubiquitination_
+  - Chemical group - _Phosphorylation_
+
+=== layout: one-panel
+
+# *Glycosylation*
+
+@body
+
+- Oligosaccharide chains attached to target proteins
+- Minimal core of 11-14 sugars
+- Important for the folding of many eukaryotic proteins
+- Experiments have shown unglycosylated protein degrades quickly
+- Glycosylation may play a role in cell-cell adhesion
+
+=== layout: two-panels
+@replaceme
+
+# *Types of Glycosylation*
+
+@left
+
+![Slide image 3](assets/lect07xd-irrev_inhib/image_003.png)
+
+- N-glycosylation
+
+@right
+
+- There are two types of glycosylation\:
+  - In N-glycosylation, the sugar chains attach at the amide nitrogen on the Asn side chain followed by X-Ser/Thr
+  - In O-glycosylation, not as common, the addition of sugar chains happen on the hydroxyl oxygen on any Ser/Thr side chain. No set consensus.
+
+=== layout: two-panels
+@replaceme
+
+# *Ubiquitin*
+
+@left
+
+- 76 amino acids with a molecular mass of 8.6kDa
+- Attachment is done at the any of 7 Lysine residues
+- Most commonly at Lys48 and Lys63
+- Highly conserved among eukaryotic species
+- Human and yeast share *96%* sequence identity
+
+@right
+
+![Slide image 4](assets/lect07xd-irrev_inhib/image_004.png)
+
+- [_Lys63_]{color=#000080}
+
+- [_Lys48_]{color=#000080}
+
+=== layout: two-panels
+@replaceme
+
+# *Target for Degradation*
+
+@left
+
+- Attach several ubiquitin proteins to a protein
+- Protein is then targeted for degradation
+- The C-terminus attaches to the lysine of the previous ubiquitin
+
+@right
+
+![Slide image 5](assets/lect07xd-irrev_inhib/image_005.png)
+
+![Slide image 6](assets/lect07xd-irrev_inhib/image_006.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Phosphorylation*
+
+@left
+
+![Slide image 7](assets/lect07xd-irrev_inhib/image_007.jpg)
+
+- [*_Protein_*]{color=red}
+- [*_kinase_*]{color=red}
+
+- [*_Protein_*]{color=red}
+- [*_phosphatase_*]{color=red}
+
+@right
+
+- Edwin Krebs and Edmond Fischer, Nobel Prize in 1992
+- Performed by protein kinases
+- Phosphorylation activates or deactivates many protein enzymes
+- Typically induces a conformational change in the phosphorylated protein
+- Basis for signal transduction
+
+=== layout: two-panels
+
+# *Protein Kinases*
+
+@left
+
+![Slide image 8](assets/lect07xd-irrev_inhib/image_008.png)
+
+@right
+
+- Constitute about 2% of all human genes; 518 different kinases have been identified in humans
+- Control an enormous number of metabolic processes; 30% of all human proteins may be modified by kinase activity
+- Two major types of protein kinases\:
+  - Serine/threonine-specific protein kinases
+  - Tyrosine-specific protein kinases
+- Improper regulation is a frequent cause of disease, particularly cancer
+
+=== layout: one-panel
+@replaceme
+
+# *Kinase Structure*
+
+@body
+
+- The nucleotide-binding loop, a glycine-rich stretch near a conserved lysine
+- Helix-C contains residues critical for catalysis
+- The activation loop and Helix-G is involved in substrate recognition and docking
+- Phosphorylation of the activation loop is sometimes required for proper substrate alignment
+
+![Slide image 8](assets/lect07xd-irrev_inhib/image_008.png)
+
+- Substrate
+- binding cleft
+
+- [*_ATP_*]{color=#800080}
+
+- [*_glycine-rich nucleotide-binding loop_*]{color=#94476B}
+
+- [*_Helix-G_*]{color=#00CCCC}
+
+- [*_Helix-C_*]{color=#355E00}
+
+- [*_activation loop_*]{color=#94BD5E}
+
+- [*_lysine_*]{color=#94476B}
+
+=== layout: one-panel
+
+# *Specificity of Protein Kinases*
+
+@body
+
+- Two types of Kinases\:
+  - Dedicated Protein Kinases\: a single protein or a few closely related proteins
+  - Multi-functional Protein Kinases\: many different proteins
+- Use consensus sequence recognition for specificity
+  - For example, Protein Kinase A targets\:
+    - Arg&#8211;Arg&#8211;Y&#8211;[*Ser&#8211;*]{underline=true}Z  or Arg&#8211;Arg&#8211;Y&#8211;[*Thr&#8211;*]{underline=true}Z
+    - Y is a small residue
+    - Z is a large hydrophobic residue
+
+=== layout: one-panel
+
+# *Protein Kinase A (PKA)*
+
+@body
+
+- Since PKAs are present in a variety of cells and act on different substrates
+- PKA and cAMP regulation are involved in many different cellular pathways
+- Examples\:
+  - Activate the _glucagon receptor_ stimulating the _adenylate cyclase_ to produce more cAMP
+  - Activate _dopamine receptors_ causing stimulation of the nervous system
+  - Inhibits _pyruvate dehydrogenase_ causing increased levels of glucose
+
+=== layout: two-panels
+
+# *Protein Kinase A (PKA)*
+
+@left
+
+- Two subunits
+  - Regulatory subunit (R)
+  - Catalytic subunit (C)
+- Inactive Enzyme
+  - Hetero-tetramer R~2~C~2~
+  - cAMP molecules bind to each R subunit
+- Active Enzyme
+  - The R subunits dissociates from the C subunits
+  - Free C subunit is enzymatically active
+
+@right
+
+![Slide image 9](assets/lect07xd-irrev_inhib/image_009.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Cyclic Adenosine Monophosphate (cAMP)*
+
+@left
+
+- Secondary messenger
+- Some hormones trigger the synthesis of cAMP
+- cAMP activates protein kinase A (PKA)
+- cAMP decomposition into AMP is catalyzed by the enzyme phosphodiesterase
+
+@right
+
+![Slide image 10](assets/lect07xd-irrev_inhib/image_010.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 11](assets/lect07xd-irrev_inhib/image_011.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Regulatory (R) subunit*
+
+@body
+
+![Slide image 12](assets/lect07xd-irrev_inhib/image_012.png)
+
+- cAMP binding domain (yellow)
+- Inhibitory/linker region (orange)
+
+![Slide image 13](assets/lect07xd-irrev_inhib/image_013.png)
+
+- Coordination of cAMP binding
+
+=== layout: one-panel
+
+# *Structure changes of R-subunit*
+
+@body
+
+![Slide image 14](assets/lect07xd-irrev_inhib/image_014.png)
+
+=== layout: one-panel
+
+# *Binding of Regulatory (R) subunit*
+
+@body
+
+![Slide image 15](assets/lect07xd-irrev_inhib/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+# *PKA inhibition*
+
+@body
+
+![Slide image 16](assets/lect07xd-irrev_inhib/image_016.jpg)
+
+- Arg-Arg-Gly-[*_Ala_*]{color=red}-Ile
+- Arg-Arg-Gly-Ser-lle
+
+![Slide image 16](assets/lect07xd-irrev_inhib/image_015.png)
+
+=== layout: two-panels
+
+# *Summary*
+
+@left
+
+- There are four types of regulation; PKA employs two types
+- Three examples of covalent modification
+
+@right
+
+![Slide image 17](assets/lect07xd-irrev_inhib/image_017.png)
+
+=== layout: one-panel
+
+# *Something to think about?*
+
+@body
+
+- How could you change your favorite substrate of protein kinase A (PKA) into an inhibitor of PKA?
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,1183 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 5xx*
+
+@body
+
+- Advanced Enzyme Kinetics
+- van Holde, Chap 14
+- Dr. Neil Voss
+- April 4, 2013
+
+=== layout: section
+
+# Enzyme Thermodynamics and Kinetics
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
+- [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
+- [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
+- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+
+=== layout: one-panel
+
+# *Biochemistry Definitions*
+
+@body
+
+- [Substrate]{underline=true} &#8211; a molecule (reagent) that is acted upon by an enzyme
+- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+    - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
+- [Cofactor/coenzyme]{underline=true} &#8211; a non-protein compound that binds to a protein and is required for activity
+    - Some textbooks cite that cofactors are _inorganic_ and coenzymes are _organic_
+- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
+    - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
+
+=== layout: one-panel
+
+# *Kinetics vs. Thermodynamics*
+
+@body
+
+- Free Energy and Thermodynamics
+  - Where is the equilibrium point?
+- Kinetics\:
+  - How fast is equilibrium approached?
+  - Enzymes change rate of reactions (kinetics), but do not change equilibrium (thermodynamics)
+
+=== layout: one-panel
+
+# *Two Opposed Properties of Reactions*
+
+@body
+
+- *Reaction Thermodynamics*
+  - Ratio of product and substrates, equilibrium
+  - Determined by [Free Energy]{underline=true} &#8211; a combination of enthalpy and entropy
+- *Reaction Rate* (Kinetics)
+  - How fast is equilibrium approached?
+  - Controlled by catalysts and enzymes
+
+=== layout: one-panel
+@replaceme
+
+# *Outline*
+
+@body
+
+- Unimolecular Reactions
+  - Folding &#8596; Unfolding
+- M-M Kinetics
+  - Review
+  - Effect of pH on M-M Kinetics
+  - Effect of Inhibitors on M-M Kinetics
+- Ligand Binding
+  - Single site binding and Kd
+  - Multi-site Ligand Binding (non-coop)
+    - Scatchard Plot
+  - Cooperative Binding Review
+    - Hill Plot
+
+=== layout: section
+
+# Simplest Reaction\: Change of State or Unimolecular Reactions
+
+=== layout: one-panel
+@replaceme
+
+# *Native (N) &#8596; Denatured (D)*
+
+@body
+
+![Slide image 1](assets/lect06xxx-advanced_kinetics/image_001.jpg)
+
+- *Normal protein*
+
+- *Denatured protein*
+
+- *Denaturation*
+
+- *Renaturation*
+
+- Fig. 5-23
+
+=== layout: one-panel
+
+# *Measure Unfolding*
+
+@body
+
+![Slide image 2](assets/lect06xxx-advanced_kinetics/image_002.png)
+
+- Unfolding in UV Spec as function of Temperature and pH
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+  - native &#8596; denatured
+- defined constant Kfold is hard to measure
+- easier to measure fraction unfolded
+
+![Slide image 3](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+![Slide image 4](assets/lect06xxx-advanced_kinetics/image_004.png)
+
+![Slide image 5](assets/lect06xxx-advanced_kinetics/image_005.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+  - native &#8596; denatured
+- convert K into f
+
+![Slide image 5](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+![Slide image 6](assets/lect06xxx-advanced_kinetics/image_006.png)
+
+![Slide image 7](assets/lect06xxx-advanced_kinetics/image_007.png)
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 8](assets/lect06xxx-advanced_kinetics/image_008.jpg)
+
+@right
+
+![Slide image 9](assets/lect06xxx-advanced_kinetics/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+  - native &#8596; denatured
+- Interested in the change of F
+
+![Slide image 10](assets/lect06xxx-advanced_kinetics/image_010.png)
+
+![Slide image 10](assets/lect06xxx-advanced_kinetics/image_001.jpg)
+
+![Slide image 10](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+  - folded &#8596; unfolded
+- Interested in the change of F
+
+![Slide image 10](assets/lect06xxx-advanced_kinetics/image_010.png)
+
+![Slide image 11](assets/lect06xxx-advanced_kinetics/image_011.png)
+
+![Slide image 11](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+![Slide image 12](assets/lect06xxx-advanced_kinetics/image_012.png)
+
+![Slide image 13](assets/lect06xxx-advanced_kinetics/image_013.png)
+
+![Slide image 14](assets/lect06xxx-advanced_kinetics/image_014.png)
+
+![Slide image 15](assets/lect06xxx-advanced_kinetics/image_015.png)
+
+![Slide image 15](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+![Slide image 15](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+![Slide image 15](assets/lect06xxx-advanced_kinetics/image_015.png)
+
+- ? ? ? ? ?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect06xxx-advanced_kinetics/image_016.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+![Slide image 17](assets/lect06xxx-advanced_kinetics/image_017.png)
+
+![Slide image 17](assets/lect06xxx-advanced_kinetics/image_015.png)
+
+![Slide image 17](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+![Slide image 17](assets/lect06xxx-advanced_kinetics/image_017.png)
+
+![Slide image 17](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+![Slide image 18](assets/lect06xxx-advanced_kinetics/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Unimolecular Reaction*
+
+@body
+
+![Slide image 18](assets/lect06xxx-advanced_kinetics/image_003.png)
+
+![Slide image 18](assets/lect06xxx-advanced_kinetics/image_018.png)
+
+![Slide image 19](assets/lect06xxx-advanced_kinetics/image_019.png)
+
+![Slide image 20](assets/lect06xxx-advanced_kinetics/image_020.png)
+
+![Slide image 21](assets/lect06xxx-advanced_kinetics/image_021.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Slowly reaches equilibrium*
+
+@body
+
+![Slide image 22](assets/lect06xxx-advanced_kinetics/image_022.jpg)
+
+![Slide image 23](assets/lect06xxx-advanced_kinetics/image_023.png)
+
+![Slide image 24](assets/lect06xxx-advanced_kinetics/image_024.png)
+
+![Slide image 24](assets/lect06xxx-advanced_kinetics/image_021.png)
+
+=== layout: two-over-one-panels
+
+# *Rate Constants Effect Speed*
+
+@top-left
+
+![Slide image 24](assets/lect06xxx-advanced_kinetics/image_022.jpg)
+
+@top-right
+
+![Slide image 25](assets/lect06xxx-advanced_kinetics/image_025.jpg)
+
+@bottom
+
+![Slide image 25](assets/lect06xxx-advanced_kinetics/image_019.png)
+
+=== layout: one-panel
+
+# *Other Possibilities*
+
+@body
+
+![Slide image 26](assets/lect06xxx-advanced_kinetics/image_026.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Outline*
+
+@body
+
+- Unimolecular Reactions
+  - Folding &#8596; Unfolding
+- M-M Kinetics
+  - Review
+  - Effect of pH on M-M Kinetics
+  - Effect of Inhibitors on M-M Kinetics
+- Ligand Binding
+  - Single site binding and Kd
+  - Multi-site Ligand Binding (non-coop)
+    - Scatchard Plot
+  - Cooperative Binding Review
+    - Hill Plot
+
+=== layout: section
+
+# *Michaelis&#8211;Menten kinetics*
+
+=== layout: one-panel
+
+# *Demonstration*
+
+@body
+
+![Slide image 27](assets/lect06xxx-advanced_kinetics/image_027.png)
+
+=== layout: one-panel
+
+# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+
+@body
+
+![Slide image 28](assets/lect06xxx-advanced_kinetics/image_028.png)
+
+=== layout: two-over-one-panels
+@replaceme
+
+# *What does a &#8220;typical&#8221; enzyme do?*
+
+@top-left
+
+![Slide image 29](assets/lect06xxx-advanced_kinetics/image_029.jpg)
+
+@top-right
+
+- Kinetics is based on the idea of a reaction intermediate, ES
+  - 1903 Henri and Brown
+  - 1913 Michaelis and Menten
+
+@bottom
+
+![Slide image 30](assets/lect06xxx-advanced_kinetics/image_030.png)
+
+- First step is to ignore the EP complex, too short lived
+
+=== layout: one-panel
+@replaceme
+
+# *Enzyme Kinetics*
+
+@body
+
+- Study of reaction rates
+- Oldest approach to enzyme mechanism
+- Key parameters\: \[S\] and \[ES\]
+- Some basic assumptions to simplify the kinetics\:
+- Focus on initial rates (V~0~)
+  - [&#8710;\[S\] is small]{color=#4C4C4C}
+  - [\[P\] has not accumulated yet]{color=#4C4C4C}
+- Substrate is present in excess
+  - [\[S\] >> \[E\]]{color=#4C4C4C}
+
+=== layout: one-panel
+@replaceme
+
+# *Assumptions in Enzyme Kinetics*
+
+@body
+
+![Slide image 31](assets/lect06xxx-advanced_kinetics/image_031.png)
+
+- After forming the ES complex, ES can go backward k-1 or forward k2
+
+=== layout: one-panel
+@replaceme
+
+# *Assumptions in Enzyme Kinetics*
+
+@body
+
+![Slide image 31](assets/lect06xxx-advanced_kinetics/image_031.png)
+
+- k*~-~*~2~ insignificant
+- [\[P\] is low early in the reaction, we are looking at V0]{color=#4C4C4C}
+- [So, since \[P\] &#8776; 0 and,]{color=#4C4C4C}
+  - [rate of E+P &#8594; ES, is also 0,]{color=#4C4C4C}
+  - [so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 32](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+![Slide image 33](assets/lect06xxx-advanced_kinetics/image_033.png)
+
+- First, express the velocity (V0) in terms of concentrations
+
+- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+
+![Slide image 34](assets/lect06xxx-advanced_kinetics/image_034.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+
+![Slide image 34](assets/lect06xxx-advanced_kinetics/image_034.png)
+
+- Assume [*steady state kinetics*]{underline=true}, where no change in \[ES\]
+
+![Slide image 35](assets/lect06xxx-advanced_kinetics/image_035.png)
+
+- There we can the above equations equal
+
+![Slide image 36](assets/lect06xxx-advanced_kinetics/image_036.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- There we can the above equations equal
+
+![Slide image 36](assets/lect06xxx-advanced_kinetics/image_036.png)
+
+- Rearranging the above equation gives\:
+
+![Slide image 37](assets/lect06xxx-advanced_kinetics/image_037.png)
+
+- Then Michaelis-Menten defined a new constant\:
+
+![Slide image 38](assets/lect06xxx-advanced_kinetics/image_038.png)
+
+- _Note\:_ K~M~ has units of concentration and is independent of enzyme and substrate concentrations
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 38](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- Rearranging the above equation gives\:
+
+![Slide image 38](assets/lect06xxx-advanced_kinetics/image_037.png)
+
+- Then Michaelis-Menten defined a new constant\:
+
+![Slide image 39](assets/lect06xxx-advanced_kinetics/image_039.png)
+
+- Combine equations and solve for \[ES\]\:
+
+![Slide image 40](assets/lect06xxx-advanced_kinetics/image_040.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 40](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- Combine equations and solve for \[ES\]\:
+
+![Slide image 40](assets/lect06xxx-advanced_kinetics/image_040.png)
+
+- Define Total enzyme E~T~, Bound enzyme ES, Free enzyme E
+
+![Slide image 41](assets/lect06xxx-advanced_kinetics/image_041.png)
+
+- Substituting\:
+
+![Slide image 42](assets/lect06xxx-advanced_kinetics/image_042.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 42](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- Substituting\:
+
+![Slide image 43](assets/lect06xxx-advanced_kinetics/image_043.png)
+
+- Solve for \[ES\]\:
+
+![Slide image 44](assets/lect06xxx-advanced_kinetics/image_044.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 44](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- Solve for \[ES\]\:
+
+![Slide image 45](assets/lect06xxx-advanced_kinetics/image_045.png)
+
+- Substitute our original equation with new \[ES\]
+
+![Slide image 46](assets/lect06xxx-advanced_kinetics/image_046.png)
+
+- Maximum velocity, Vmax occurs when all enzyme is working,
+- \[E\]~T~ = \[ES\], thus\:
+
+![Slide image 47](assets/lect06xxx-advanced_kinetics/image_047.png)
+
+- One last substitution yields\:
+
+![Slide image 48](assets/lect06xxx-advanced_kinetics/image_048.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 48](assets/lect06xxx-advanced_kinetics/image_032.png)
+
+- *This is the Michaelis-Menten Equation\:*
+
+![Slide image 49](assets/lect06xxx-advanced_kinetics/image_049.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Product vs. Time; Initial Velocity, V**~0~*
+
+@body
+
+- Product formation vs. time
+- Initial velocity (V~0~) is slope of line at early reaction time
+- V~0~ increases with \[S\]
+
+![Slide image 50](assets/lect06xxx-advanced_kinetics/image_050.jpg)
+
+=== layout: one-panel
+
+# *New plot of V**~0~* *(slope) vs. \[S\]*
+
+@body
+
+![Slide image 51](assets/lect06xxx-advanced_kinetics/image_051.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 52](assets/lect06xxx-advanced_kinetics/image_052.jpg)
+
+- [K]{color=#333399}[~M~]{color=#333399} [is the point where V]{color=#333399}[~0~]{color=#333399} [= Vmax/2]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 52](assets/lect06xxx-advanced_kinetics/image_052.jpg)
+
+- [*Too Curvy*]{color=#DC2300}
+
+=== layout: one-panel
+
+# *a better function?*
+
+@body
+
+![Slide image 53](assets/lect06xxx-advanced_kinetics/image_053.png)
+
+=== layout: two-panels
+
+# *Lineweaver-Burk plot*
+
+@left
+
+![Slide image 53](assets/lect06xxx-advanced_kinetics/image_052.jpg)
+
+@right
+
+![Slide image 54](assets/lect06xxx-advanced_kinetics/image_054.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Lineweaver-Burk plot*
+
+@left
+
+![Slide image 55](assets/lect06xxx-advanced_kinetics/image_055.jpg)
+
+@right
+
+- Most of the time, you just plot V~0~ as a function of \[S\] for multiple values of \[S\] and fit a curve to the points
+- Double-reciprocal plot
+  - (Lineweaver-Burk plot)
+  - Simplifies algebraic determination of V~max~ and K~M~
+
+=== layout: section
+
+# Effect of pH on M-M kinetics
+
+=== layout: one-panel
+@replaceme
+
+# *pH Effects*
+
+@body
+
+![Slide image 56](assets/lect06xxx-advanced_kinetics/image_056.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 57](assets/lect06xxx-advanced_kinetics/image_057.jpg)
+
+=== layout: two-over-one-panels
+
+# *4 separate pKa to keep track*
+
+@top-left
+
+![Slide image 57](assets/lect06xxx-advanced_kinetics/image_057.jpg)
+
+@top-right
+
+![Slide image 58](assets/lect06xxx-advanced_kinetics/image_058.jpg)
+
+@bottom
+
+![Slide image 59](assets/lect06xxx-advanced_kinetics/image_059.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Review Slide*
+
+@body
+
+- [pK]{color=red}[~a~]{color=red} [=]{color=red} [*p*]{color=red}[roton &#8220;]{color=red}[*K*]{color=red}[atching&#8221;]{color=red} [*a*]{color=red}[bility]{color=red}
+- [The stronger the acid, the lower the pK]{color=red}[~a~]{color=red}
+
+![Slide image 59](assets/lect06xxx-advanced_kinetics/image_059.png)
+
+- Dissociation constant, an equilibrium constant for ions
+
+- Stronger acids are more likely to dissociate - higher K~a~,lower pK~a~
+
+- Note\:
+- If pH is below pKa then it is mostly in the form\: *HAc*
+- If pH is above pKa then it is mostly in the form\: *Ac**^&#8211;^*
+
+=== layout: one-panel
+@replaceme
+
+# *Adjusted Km and Vmax*
+
+@body
+
+![Slide image 60](assets/lect06xxx-advanced_kinetics/image_060.jpg)
+
+![Slide image 61](assets/lect06xxx-advanced_kinetics/image_061.jpg)
+
+![Slide image 61](assets/lect06xxx-advanced_kinetics/image_058.jpg)
+
+=== layout: one-panel
+
+# *if pKa's are close then only narrow window of activity*
+
+@body
+
+![Slide image 62](assets/lect06xxx-advanced_kinetics/image_062.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Outline*
+
+@body
+
+- Unimolecular Reactions
+  - Folding &#8596; Unfolding
+- M-M Kinetics
+  - Review
+  - Effect of pH on M-M Kinetics
+  - Effect of Inhibitors on M-M Kinetics
+- Ligand Binding
+  - Single site binding and Kd
+  - Multi-site Ligand Binding (non-coop)
+    - Scatchard Plot
+  - Cooperative Binding Review
+    - Hill Plot
+
+=== layout: section
+
+# *Inhibitors*
+
+=== layout: one-panel
+
+# *Types of Inhibitors*
+
+@body
+
+- [*Reversible*]{underline=true} &#8211; loose binding, high Kd
+  - competitive
+  - uncompetitive
+  - non-competitive
+- Each type has [*K*]{underline=true}[*~i~*]{underline=true} [*or inhibition constant*]{underline=true}
+- Irreversible &#8211; tight binding, low Kd &#8211; not discussed today
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 63](assets/lect06xxx-advanced_kinetics/image_063.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 64](assets/lect06xxx-advanced_kinetics/image_064.jpg)
+
+=== layout: two-plus-one-panels
+@replaceme
+
+
+@top-left
+
+- *Competitive*
+- *Km increased*
+- *Vmax unchanged*
+
+@bottom-left
+
+![Slide image 66](assets/lect06xxx-advanced_kinetics/image_066.jpg)
+
+@right
+
+![Slide image 65](assets/lect06xxx-advanced_kinetics/image_065.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Competitive Inhibition*
+
+@body
+
+- *Competitive*
+- *Km increased*
+- *Vmax unchanged*
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Un-Competitive*
+- *Km reduced*
+- *Vmax reduced*
+
+=== layout: one-panel
+@replaceme
+
+# *Uncompetitive Inhibition*
+
+@body
+
+- *Un-Competitive*
+- *Km reduced*
+- *Vmax reduced*
+
+=== layout: one-panel
+@replaceme
+
+# *Uncompetitive Inhibition*
+
+@body
+
+- *Un-Competitive*
+- *Km reduced*
+- *Vmax reduced*
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Non-Competitive*
+- *Km unchanged*
+- *Vmax reduced*
+
+=== layout: stacked-panels
+@replaceme
+
+# *Noncompetitive Inhibition*
+
+@top
+
+- *K'**~i~*
+
+@bottom
+
+- *Non-Competitive*
+- *Km unchanged*
+- *Vmax reduced*
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Look at the*
+- *x- and y- intercepts!*
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+# *Outline*
+
+@body
+
+- Unimolecular Reactions
+  - Folding &#8596; Unfolding
+- M-M Kinetics
+  - Review
+  - Effect of pH on M-M Kinetics
+  - Effect of Inhibitors on M-M Kinetics
+- Ligand Binding
+  - Single site binding and Kd
+  - Multi-site Ligand Binding (non-coop)
+    - Scatchard Plot
+  - Cooperative Binding Review
+    - Hill Plot
+
+=== layout: section
+
+# Ligand Binding
+
+=== layout: one-panel
+@replaceme
+
+# *Ligand binding and affinity*
+
+@body
+
+- Ligand-protein interactions are also equilibrium reactions
+- For any concentration of ligand present, some is [free]{underline=true} and some is [bound]{underline=true} to the protein
+- This relationship is described by a dissociation constant (K~d~) for each ligand and protein pair
+- We talk about the affinity a protein has for its ligand
+- The higher the affinity, the lower the dissociation constant
+
+=== layout: title-only
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+=== layout: blank
+@replaceme
+
+=== layout: title-only
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+=== layout: title-only
+@replaceme
+
+# *Quantifying ligand binding and affinity*
+
+=== layout: one-panel
+@replaceme
+
+# *So, what does that mean?*
+
+@body
+
+- The fraction of ligand bound&#160;(&#920;) depends only on the ligand concentration and the K~d~, which is unique to the protein-ligand interaction.
+- K~d~ has the same units as \[L\]
+- When \[L\] = K~d~, exactly half of the binding sites are occupied
+
+=== layout: one-panel
+@replaceme
+
+# *wide range of K**~d~* *values*
+
+@body
+
+- [Ribonuclease]{underline=true} one of the strongest binders, binds DNA/RNA with a \~10^&#8722;15^ M = 1&#160;fM = 0.000001&#160;nM K~d~
+
+=== layout: section
+
+# Multiple Ligand Binding (non-cooperative)
+
+=== layout: blank
+@replaceme
+
+=== layout: blank
+@replaceme
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- with 4 binding sites
+- need to determine all
+- possible binding configurations
+
+=== layout: two-panels
+@replaceme
+
+# *Similar Answer*
+
+@left
+
+- 1 binding site
+
+@right
+
+- n-binding sites
+
+=== layout: title-only
+@replaceme
+
+# *Scatchard Equation*
+
+=== layout: one-panel
+@replaceme
+
+# *Scatchard plot*
+
+@body
+
+- the y-axis intercept tells you the number of binding sites
+
+=== layout: one-panel
+@replaceme
+
+# *Outline*
+
+@body
+
+- Unimolecular Reactions
+  - Folding &#8596; Unfolding
+- M-M Kinetics
+  - Review
+  - Effect of pH on M-M Kinetics
+  - Effect of Inhibitors on M-M Kinetics
+- Ligand Binding
+  - Single site binding and Kd
+  - Multi-site Ligand Binding (non-coop)
+    - Scatchard Plot
+  - Cooperative Binding Review
+    - Hill Plot
+
+=== layout: section
+
+# Cooperative Binding
+
+=== layout: one-panel
+@replaceme
+
+# *Allosteric ligand binding*
+
+@body
+
+- Allosteric\: &#8220;other site&#8221;
+  - binding in one location affects binding of 2nd ligand at another site
+  - ligands can be identical or different
+
+=== layout: one-panel
+@replaceme
+
+# *Cooperative binding*
+
+@body
+
+- Cooperative\:
+  - a form of allosteric binding within a multi-subunit protein
+  - one ligand binds and others follow more rapidly
+
+=== layout: one-panel
+@replaceme
+
+# *Hemoglobin binds oxygen cooperatively*
+
+@body
+
+- 4 subunits each bind oxygen, protein undergoes conformation change
+
+=== layout: one-panel
+@replaceme
+
+# *Sigmoid Curve*
+
+@body
+
+- The reaction velocity of allosteric enzymes displays a sigmoidal relationship to substrate concentration.
+
+=== layout: one-panel
+
+# *Properties of Allosteric Enzymes*
+
+@body
+
+- Show sigmoidal kinetics
+- Activity is regulated by effector molecules and conformational changes
+  - T state, &#8220;Tense&#8221; &#8211; low activity, low affinity
+  - R state, &#8220;Relaxed&#8221; &#8211; high activity, high affinity
+- Two popular models\:
+  - *Concerted model* (Symmetry or MWC model)
+  - *Sequential model* (Induced fit or KNF model)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- All allosteric enzymes display quaternary structure with multiple active sites and regulatory sites.
+
+- One model that explains the behavior of allosteric enzymes is the *concerted* model.
+- Features of the concerted model\:
+- The enzyme exists into two different quaternary structures, designated T(tense) and R (relaxed).
+- T and R are in equilibrium, with T being the more stable state.
+- The R state is enzymatically more active than the T state.
+- All active sites must be in the same state.
+
+=== layout: title-only
+@replaceme
+
+# *Concerted model*
+
+=== layout: two-panels
+@replaceme
+
+# *Concerted model*
+
+@left
+
+- slow reaction
+- rate
+
+@right
+
+- fast reaction
+- rate
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Allosteric regulators disrupt the R<->T equilibrium when they bind the enzyme.
+- Inhibitors stabilize the T state while activators stabilize the R state.
+
+- The disruption of the T<->R equilibrium by substrates is called the homotropic effect.
+- The disruption of the T<->R equilibrium by regulators is called the heterotrophic effect.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- The sequential model for allosteric enzymes proposes that subunits undergo sequential  changes in structure.
+
+=== layout: title-only
+@replaceme
+
+# *Sequential model*
+
+=== layout: title-only
+@replaceme
+
+# *Sequential model free energy of binding*
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+- Stabilizes T state
+
+@right
+
+- Stabilizes R state
+
+=== layout: title-only
+@replaceme
+
+# *Both models provide good fits*
+
+=== layout: section
+
+# Summary
+
+=== layout: section
+
+# _THE END_

@@ -1,0 +1,617 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 6F*
+
+@body
+
+- Chymotrypsin
+- Chapter 7
+- Dr. Neil Voss
+- March 12, 2026
+
+=== layout: two-panels
+@replaceme
+
+# *The Role of Enzymes in the Body*
+
+@left
+
+- *Digestion Enzymes*\: Break down macromolecules into absorbable units.
+- Proteins must be *broken down into amino acids* for absorption.
+- [*Proteases*]{color=#800080} cleave peptide bonds to digest proteins into smaller peptides and amino acids.
+- Different proteases have *different substrate preferences* and cleavage sites.
+
+@right
+
+![Slide image 1](assets/lect06f-chymotrypsin/image_001.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Chymotrypsin*
+
+@left
+
+- Different proteases have different substrate preferences and cleavage sites.
+- [*Chymotrypsin*]{color=#800080}\: A *serine protease* that targets large hydrophobic residues.
+- *_Why do we study it?_* Model enzyme with well-characterized catalytic mechanisms.
+
+@right
+
+![Slide image 2](assets/lect06f-chymotrypsin/image_002.png)
+
+=== layout: section
+
+# Chymotrypsin A Model Enzyme
+
+=== layout: one-panel
+@replaceme
+
+# *Chymotrypsin*
+
+@body
+
+![Slide image 3](assets/lect06f-chymotrypsin/image_003.jpg)
+
+- [*Chymotrypsin cuts this bond.*]{color=purple}
+
+- During digestion, dietary proteins must be broken down into small peptides by proteases.
+- Chymotrypsin is one of several proteases that cuts peptides at specific locations on the peptide backbone.
+- This protease is able to cleave the peptide bond adjacent to aromatic amino acids.
+
+=== layout: one-panel
+@replaceme
+
+# *Chymotrypsin Substrates*
+
+@body
+
+- Chymotrypsin&#8217;s S1 pocket is hydrophobic and deep, allowing it to accommodate large, nonpolar aromatic side chains like [*Phenylalanine*]{color=green}, [*Tryptophan*]{color=green}, and [*Tyrosine*]{color=green}.
+- [*Leucine*]{color=#BF0041} and [*Methionine*]{color=#BF0041} are sometimes cleaved because they also have relatively large, nonpolar side chains, though with less specificity than the aromatics.
+- Even though [*Isoleucine*]{color=gray} has relatively large, nonpolar side chain, chymotrypsin does not efficiently cleave after [*Isoleucine*]{color=gray} because it does not fit well in the S1 pocket.
+
+=== layout: one-panel
+@replaceme
+
+# *Cuts Peptides Bonds After Large Hydrophobic Residue*
+
+@body
+
+![Slide image 4](assets/lect06f-chymotrypsin/image_004.jpg)
+
+=== layout: stacked-panels
+@replaceme
+
+# *Which Peptide Bond will be Cut?*
+
+@top
+
+![Slide image 5](assets/lect06f-chymotrypsin/image_005.png)
+
+- [A]{color=orange}
+
+- [B]{color=orange}
+
+- [C]{color=orange}
+
+- [C]{color=orange}
+
+- [D]{color=orange}
+
+@bottom
+
+- *Bonus*\: put the peptide sequence in the chat.
+
+=== layout: one-panel
+
+# *Why is Chymotrypsin, THE model enzyme?*
+
+@body
+
+- Structural and functional simplicity
+  - Chymotrypsin is a small, well-defined protein with a simple mechanism
+- Mechanistic importance as a serine protease
+  - Chymotrypsin is an important class of enzymes involved in many physiological processes
+- Large amount of available literature
+  - including many crystal structures, biochemical studies, and mutational analyses
+- Industrial applications in peptide synthesis and protein modification
+  - Understanding its mechanism of action can improve the efficiency and specificity of these processes.
+
+=== layout: two-panels
+
+# *Active Site of Chymotrypsin*
+
+@left
+
+![Slide image 6](assets/lect06f-chymotrypsin/image_006.png)
+
+@right
+
+- Chymotrypsin binds substrates in a cleft within the enzyme.
+- The [*S1 pocket*]{color=blue} determines specificity by accommodating large hydrophobic side chains (e.g., Phe, Trp, Tyr).
+- Binding positions the peptide bond for attack by the [*catalytic triad*]{color=red}.
+
+=== layout: one-panel
+
+# *Chymotrypsin Catalytic Triad*
+
+@body
+
+![Slide image 7](assets/lect06f-chymotrypsin/image_007.png)
+
+=== layout: two-panels
+@replaceme
+
+# *What Happens in the Active Site?*
+
+@left
+
+![Slide image 8](assets/lect06f-chymotrypsin/image_008.jpg)
+
+@right
+
+- Enzyme-Substrate Interactions
+  - *Weak, noncovalent interactions*\: Hydrogen bonding, hydrophobic, electrostatic effects
+  - *Binding energy\:* derived from weak interactions; stabilizes transition state, lowers activation energy
+  - *Covalent binding*\: Temporary enzyme-substrate bond
+- Chemical Tools in the Active Site
+  - *Cofactors*\: Metal ions and vitamin derivatives
+  - *Amino acid side chains*\: acid/base catalysts or nucleophiles
+
+=== layout: one-panel
+@replaceme
+
+# *Catalytic Strategies*
+
+@body
+
+- The [*four methods to lower the activation barrier*]{color=green} describe specific ways enzymes facilitate catalysis by reshaping the reaction environment.
+- In contrast, the [*four active-site catalytic strategies*]{color=#BF0041} are general chemical principles enzymes use to drive reactions.
+
+=== layout: section
+
+# Can you remember the [Four (4) Methods to Lower Activation Energy]{color=green}?
+
+=== layout: one-panel
+
+# [*Methods to Lower Activation Energy*]{color=green}
+
+@body
+
+- *Proximity & Orientation* &#8212; The enzyme brings substrates together in the right alignment.
+- *Induced Fit\: Strain or Distortion* &#8212; The enzyme stabilizes the transition state by straining bonds.
+- *Microenvironment Effects* &#8212; The active site adjusts pH, charge, or polarity to favor reaction.
+- *Covalent Bonding*  &#8212; The enzyme forms an intermediate that speeds up the reaction.
+
+=== layout: one-panel
+
+# [*Methods to Lower Activation Energy*]{color=green}
+
+@body
+
+{vertical-align=middle border="0.28pt solid #333333" padding=4.30866pt column-widths=1,1,1.00024}
+| [Method Name]{text-align=center} | [How It Works]{text-align=center} | [Example in Chymotrypsin]{text-align=center} |
+| *Proximity & Orientation* | Aligns substrates correctly | S1 pocket positions substrate for cleavage |
+| *Induced Fit\: Strain or Distortion* | Weakens substrate bonds | Oxyanion hole stabilizes tetrahedral intermediate |
+| *Microenvironment Effects* | Adjusts pH, charge, or polarity to favor reaction | Hydrophobic pocket excludes water, stabilizing interactions |
+| *Covalent Bonding* | Forms a temporary covalent bond with substrate | Ser195 forms acyl-enzyme intermediate |
+
+=== layout: section
+@replaceme
+
+# Can you remember the [Four (4) Active-Site Catalytic Strategies]{color=#BF0041}?
+
+=== layout: one-panel
+@replaceme
+
+# [*Four Active-Site Catalytic Strategies*]{color=#BF0041}
+
+@body
+
+- *General acid-base* catalysis &#8211; a molecule other than water donates or accepts a proton.
+- *Metal ion catalysis* &#8211; metal ions function in a number of ways including serving as an electrophilic catalyst.
+- *Covalent catalysis* &#8211; the active site contains a nucleophile that is briefly covalently modified.
+- *Catalysis by approximation* &#8211; the enzyme brings two substrates together in an orientation that facilitates catalysis.
+
+=== layout: one-panel
+@replaceme
+
+# [*Active-Site Catalytic Strategies*]{color=#BF0041}
+
+@body
+
+{vertical-align=middle padding=4.30866pt column-widths=1,1,1.00024}
+| [Strategy Name]{background-color=#D62E4E text-align=center border="0.28pt solid #333333"} | [How It Works]{background-color=#D62E4E text-align=center border="0.28pt solid #333333"} | [Example in Chymotrypsin]{background-color=#D62E4E text-align=center border="0.28pt solid #333333"} |
+| [*General acid-base catalysis*]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [Non-water molecules donate/accept protons]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [His57 removes a proton from Ser195 to activate it]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} |
+| [*Metal ion catalysis*]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [Metal ions stabilize charge or redox states]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [not used]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} |
+| [*Covalent catalysis*]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [A nucleophile in the enzyme forms a covalent bond]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [Ser195 forms a covalent acyl-enzyme intermediate]{background-color=#EC9BA4 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} |
+| [*Catalysis by approximation*]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [Enzyme brings multiple substrates close together]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} | [not used in catabolic enzymes]{background-color=#F7D1D5 border-top=none border-right="0.28pt solid #333333" border-bottom="0.28pt solid #333333" border-left="0.28pt solid #333333"} |
+
+=== layout: section
+
+# Mapping the Active Site
+
+=== layout: section
+@replaceme
+
+# Mapping the Active Site
+
+=== layout: one-panel
+
+# *Ser 195 is important*
+
+@body
+
+![Slide image 9](assets/lect06f-chymotrypsin/image_009.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Ser195 is Required for Activity*
+
+@left
+
+- In the process of catalysis, serine 195 becomes a nucleophile that attacks the carbonyl group of protein substrate.
+- The reagent DIPF modifies only serine 195
+  - one of 28 serine residues in chymotrypsin, and inhibits the enzyme.
+
+@right
+
+![Slide image 9](assets/lect06f-chymotrypsin/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 10](assets/lect06f-chymotrypsin/image_010.jpg)
+
+- *His 57 is important*
+
+![Slide image 11](assets/lect06f-chymotrypsin/image_011.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *His 57 has a catalytic role*
+
+@left
+
+- The affinity label TPCK covalently modifies histidine 57 in chymotrypsin, leading to a loss of enzyme activity.
+
+@right
+
+![Slide image 11](assets/lect06f-chymotrypsin/image_010.jpg)
+
+=== layout: section
+
+# The p-nitrophenol Assay
+
+=== layout: one-panel
+@replaceme
+
+# *Chymotrypsin Activity Assay*
+
+@body
+
+![Slide image 12](assets/lect06f-chymotrypsin/image_012.png)
+
+- Chymotrypsin cleaves the peptide bond between the phenylalanine and the p-nitrophenyl ester group of the substrate, releasing p-nitrophenol (pNP).
+- [*pNP is a yellow compound*]{color=#706E0C} that absorbs light at a specific wavelength that can be measured in a spectrophotometer.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect06f-chymotrypsin/image_013.jpg)
+
+![Slide image 13](assets/lect06f-chymotrypsin/image_012.png)
+
+- *Two Phase Reaction*
+
+=== layout: one-panel
+@replaceme
+
+# *Two Phases Linked via Covalent Intermediate*
+
+@body
+
+- The Two Phases in catalysis are explained by\:
+  - Rapid formation covalent intermediate
+  - Slower process to regenerate free enzyme.
+
+![Slide image 14](assets/lect06f-chymotrypsin/image_014.png)
+
+=== layout: one-panel
+
+# *Two-step Process of Chymotrypsin*
+
+@body
+
+- *Covalent Catalysis*\: the catalytic activity of chymotrypsin is a two-phase reaction.
+- *1. form the covalent intermediate*
+  - the enzyme binds to a peptide substrate and
+  - rapidly forms an acyl-enzyme intermediate.
+- *2. regenerate the enzyme*
+  - the intermediate is slowly hydrolyzed
+  - releasing the peptide product and
+  - regenerating the free enzyme.
+
+=== layout: one-panel
+
+# *Two Phase Process Visualized*
+
+@body
+
+![Slide image 14](assets/lect06f-chymotrypsin/image_014.png)
+
+=== layout: one-panel
+
+# *Overview of the Chymotrypsin Reaction*
+
+@body
+
+- *E +* [*AC*]{color=red}*-*[*NB*]{color=green}  *&#8594;  E..*[*AC*]{color=red}*-*[*NB*]{color=green}  *&#8594;  E-*[*AC*]{color=red} *+* [*NB*]{color=green}  *&#8594;  E +* [*AC*]{color=red}
+- Free enzyme (E) binds to the full substrate ([AC]{color=red}-[NB]{color=green}).
+- Substrate ([AC]{color=red}-[NB]{color=green}) noncovalently binds in the enzyme (E) active site
+- Peptide bond cleavage occurs, [NB]{color=green} is released, while [AC]{color=red} remains covalently attached
+- Water hydrolyzes the E-[AC]{color=red} bond, [AC]{color=red} is released, and the enzyme (E) is regenerated.
+
+=== layout: section
+
+# How does the Active Site Make the Reaction Happen?
+
+=== layout: one-panel
+@replaceme
+
+# *Important Enzyme Components and Reaction Chemical Species*
+
+@body
+
+- [*Alkoxide Ion*]{color=red} (Ser195-O^&#8211;^)\: The deprotonated form of Ser195 after His57 removes its proton. A strong nucleophile that attacks the substrate.
+- [*Oxyanion Hole*]{color=#5EB91E}\: A pre-formed pocket in the enzyme that stabilizes the negatively charged oxygen during the reaction.
+- [*Oxyanion*]{color=#EA7500}\: The negatively charged oxygen that forms on the substrate&#8217;s carbonyl after Ser195 attacks. Stabilized by the oxyanion hole.
+- [*Tetrahedral Intermediate*]{color=#800080}\: A high-energy, short-lived structure where the carbonyl carbon is tetrahedral (sp&#179; hybridized) instead of planar (sp&#178;). This collapses to break the peptide bond.
+
+=== layout: one-panel
+
+# *Chymotrypsin Catalytic Triad*
+
+@body
+
+![Slide image 14](assets/lect06f-chymotrypsin/image_007.png)
+
+=== layout: one-panel
+
+# *Formation of the* [*Serine Alkoxide Ion*]{color=red}
+
+@body
+
+- When the substrate binds, it induces an electrostatic strain on the catalytic triad, slightly polarizing His57 and making His57 a stronger base.
+- His57 acts as a general base, pulling a proton (H&#8314;) from Ser195.
+  - Asp102 stabilizes His57, making this proton transfer easier.
+- This forms an [*alkoxide ion*]{color=red} (Ser195-O^&#8211;^), a strong nucleophile that can attack the substrate&#8217;s peptide bond.
+
+=== layout: one-panel
+
+# *Catalytic Triad* *_Before and After Substrate Binding_*
+
+@body
+
+![Slide image 15](assets/lect06f-chymotrypsin/image_015.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Making the Reaction Happen*
+
+@left
+
+- Breaking a peptide bond requires overcoming a high activation energy barrier.
+  - The chymotrypsin enzyme uses the energized Ser195 [*alkoxide ion*]{color=red} and an [*oxyanion hole*]{color=#5EB91E} to achieve this.
+- An [*oxyanion hole*]{color=#5EB91E} is a pocket in the enzyme that stabilizes a negatively charged oxygen ([oxyanion]{color=#EA7500}) on the substrate&#8217;s carbonyl during the reaction.
+- The [*oxyanion hole*]{color=#5EB91E} acts like a capacitor, storing and stabilizing charge of the [tetrahedral reaction intermediate]{color=#800080} during the reaction.
+  - This reduces the activation energy barrier to allow efficient catalysis.
+
+@right
+
+![Slide image 16](assets/lect06f-chymotrypsin/image_016.jpg)
+
+=== layout: section
+
+# Walk through the Chymotrypsin reaction mechanism
+
+=== layout: one-panel
+
+# *Reaction energy profile of the chymotrypsin-catalyzed cleavage of a model substrate*
+
+@body
+
+![Slide image 17](assets/lect06f-chymotrypsin/image_017.png)
+
+=== layout: section
+
+# Steps in Catalysis
+
+=== layout: one-panel
+
+# *Seven Steps in Chymotrypsin Catalysis*
+
+@body
+
+- *Step 1\: Substrate binding* - The substrate enters the active site and is positioned by enzyme-substrate interactions.
+- *Step 2\: Nucleophilic attack* - Histidine removes a proton from serine, allowing serine to attack the substrate's carbonyl carbon, forming a short-lived intermediate.
+- *Step 3\: Peptide bond cleavage* - The intermediate collapses, breaking the peptide bond; the first product is released.
+- *Step 4\: Water binding* - Water enters the active site, replacing the first product.
+- *Step 5\: Water attack* - Histidine removes a proton from water, making it reactive; water attacks the covalently attached part of the substrate, forming another intermediate.
+- *Step 6\: Break-off from the enzyme* - The second intermediate collapses, breaking the bond between the enzyme and substrate.
+- *Step 7\: Product release* - The second product leaves, and the enzyme is restored to its original state.
+
+=== layout: one-panel
+
+# *Free Enzyme*
+
+@body
+
+![Slide image 18](assets/lect06f-chymotrypsin/image_018.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- [*Chymotrypsin Mechanism  Step 1\: Substrate Binding*]{color=#2FB0DC}
+
+![Slide image 19](assets/lect06f-chymotrypsin/image_019.jpg)
+
+- *Substrate binding* - The substrate enters the active site and is positioned by enzyme-substrate interactions.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect06f-chymotrypsin/image_020.jpg)
+
+- [*Chymotrypsin Mechanism Step 2\: Nucleophilic Attack*]{color=#2FB0DC}
+
+- *Nucleophilic attack* - Histidine removes a proton from serine, allowing serine to attack the substrate's carbonyl carbon, forming a short-lived intermediate.
+
+=== layout: one-plus-two-panels
+@replaceme
+
+
+@left
+
+![Slide image 21](assets/lect06f-chymotrypsin/image_021.jpg)
+
+@top-right
+
+- [*Chymotrypsin Mechanism  Step 3\: Substrate Cleavage*]{color=#2FB0DC}
+
+@bottom-right
+
+- *Peptide bond cleavage* - The intermediate collapses, breaking the peptide bond; the first product is released.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect06f-chymotrypsin/image_022.jpg)
+
+- *Step 4\: Water binding* - Water enters the active site, replacing the first product.
+
+- [*Chymotrypsin Mechanism Step 4\: Water Comes In*]{color=#2FB0DC}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect06f-chymotrypsin/image_023.jpg)
+
+- [*Chymotrypsin Mechanism Step 5\: Water Attacks*]{color=#2FB0DC}
+
+- *Water attack* - Histidine removes a proton from water, making it reactive; water attacks the covalently attached part of the substrate, forming another intermediate.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect06f-chymotrypsin/image_024.jpg)
+
+- *Break-off from the Enzyme* - The second intermediate collapses, breaking the bond between the enzyme and substrate.
+
+- [*Chymotrypsin Mechanism  Step 6\: Break-off from the Enzyme*]{color=#2FB0DC}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect06f-chymotrypsin/image_025.jpg)
+
+- [*Chymotrypsin Mechanism  Step 7\: Product Dissociates*]{color=#2FB0DC}
+
+- *Product release* - The second product leaves, and the enzyme is restored to its original state.
+
+=== layout: one-panel
+
+# *Back to the Free Enzyme*
+
+@body
+
+![Slide image 25](assets/lect06f-chymotrypsin/image_018.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect06f-chymotrypsin/image_026.jpg)
+
+=== layout: section
+
+# How is the Specificity Determined?
+
+=== layout: two-panels
+
+# *Specificity*
+
+@left
+
+![Slide image 27](assets/lect06f-chymotrypsin/image_027.jpg)
+
+@right
+
+- The specificity of chymotrypsin is accounted for by the S1 pocket
+- a hydrophobic pocket that binds a hydrophobic residue on the substrate and positions the adjacent peptide bond for cleavage.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 28](assets/lect06f-chymotrypsin/image_028.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Serine Proteases*
+
+@left
+
+- In digestion, trypsin, chymotrypsin and elastase work together to chop up proteins.
+- Each has a particular taste for protein chains\:
+  - [*trypsin*]{color=blue underline=true} (top) cuts next to lysine and arginine
+  - [*chymotrypsin*]{color=#5B277D underline=true} (middle) cuts next to phenylalanine and other large amino acids
+  - [*elastase*]{color=#650953 underline=true} likes chains with small amino acids like alanine (bottom)
+
+@right
+
+![Slide image 29](assets/lect06f-chymotrypsin/image_029.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect06f-chymotrypsin/image_030.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

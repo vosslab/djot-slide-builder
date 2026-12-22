@@ -1,0 +1,742 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 11C*
+
+@body
+
+- Membrane Proteins
+- Chapter 12
+- Dr. Neil Voss
+- April 23, 2026
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Explain why transmembrane segments must be hydrophobic and use secondary structure to satisfy backbone hydrogen bonds.
+- Distinguish transmembrane alpha-helices, beta-barrels, and lipid-anchored membrane proteins.
+- Compare simple diffusion, facilitated diffusion, and active transport, and describe the Na^+^/K^+^ ATPase cycle.
+- Explain how the potassium channel achieves selectivity for K^+^ over the smaller Na^+^ ion.
+
+=== layout: one-panel
+
+# *Membrane Proteins*
+
+@body
+
+![Slide image 1](assets/lect11c-membrane_proteins/image_001.jpg)
+
+=== layout: two-panels
+
+# *Membrane Proteins*
+
+@left
+
+- Membrane lipids establish a permeability barrier
+- Membrane proteins allow transport of molecules and information across the membrane.
+
+@right
+
+![Slide image 2](assets/lect11c-membrane_proteins/image_002.jpg)
+
+=== layout: one-panel
+
+# *Membrane Proteins*
+
+@body
+
+- Membranes vary in protein content from as little as 18% to as much as 75%.
+
+![Slide image 3](assets/lect11c-membrane_proteins/image_003.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect11c-membrane_proteins/image_004.jpg)
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following amino acids would most likely be present in the transmembrane domain of an integral membrane protein?
+
+- A. a charged amino acid like lysine
+- B. a polar amino acid like serine
+- C. a special amino acid like glycine or proline
+- D. a hydrophobic amino acid like valine
+- E. any of the above, with no preference
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+
+# *Membrane Proteins*
+
+@body
+
+- In order for proteins to enter the membrane they must be completely hydrophobic (non-polar)
+- No charged amino acids and [no unsatisfied hydrogen bonding groups]{color=red}
+- Secondary structure elements &#945;-helices and &#946;-sheets help satisfy backbone hydrogen bonding
+
+=== layout: section
+
+# Membrane Spanning &#945;-Helices
+
+=== layout: one-panel
+@replaceme
+
+# Membrane Spanning &#945;-Helices
+
+@body
+
+![Slide image 5](assets/lect11c-membrane_proteins/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Spanning &#945;-Helices*
+
+@body
+
+![Slide image 6](assets/lect11c-membrane_proteins/image_006.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect11c-membrane_proteins/image_007.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect11c-membrane_proteins/image_008.jpg)
+
+=== layout: section
+
+# What type of amino acids would you use to build a membrane protein?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect11c-membrane_proteins/image_009.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect11c-membrane_proteins/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Finding &#945;-Helices via Sequence*
+
+@body
+
+![Slide image 11](assets/lect11c-membrane_proteins/image_011.jpg)
+
+- [yellow = hydrophobic]{color=#ACB20C}
+- [red = charged]{color=red}
+- membrane is about
+- 20 amino acids wide
+- in an &#945;-helix
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect11c-membrane_proteins/image_012.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect11c-membrane_proteins/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Can an amphipathic helix go into the membrane?*
+
+@body
+
+![Slide image 14](assets/lect11c-membrane_proteins/image_014.jpg)
+
+![Slide image 15](assets/lect11c-membrane_proteins/image_015.png)
+
+- A. Yes
+- B. No
+
+=== layout: two-panels
+
+# *Side Chains for a Polar Pore in the Membrane*
+
+@left
+
+![Slide image 16](assets/lect11c-membrane_proteins/image_016.jpg)
+
+@right
+
+![Slide image 16](assets/lect11c-membrane_proteins/image_014.jpg)
+
+=== layout: section
+
+# Membrane Anchors
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Anchor*
+
+@body
+
+![Slide image 17](assets/lect11c-membrane_proteins/image_017.jpg)
+
+![Slide image 18](assets/lect11c-membrane_proteins/image_018.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect11c-membrane_proteins/image_019.jpg)
+
+=== layout: section
+
+# Can you form a transmembrane protein using only &#946;-sheet?
+
+=== layout: two-panels
+@replaceme
+
+# *&#946;-Sheet Hydrogen Bonding*
+
+@left
+
+- Can you form a transmembrane protein using only &#946;-sheet?
+- &#946;-Sheets always have unsatisfied hydrogen bonds on either end of the sheet.
+- [Unpaired hydrogen bonds]{color=#D99116} do not go into membranes
+
+@right
+
+![Slide image 20](assets/lect11c-membrane_proteins/image_020.png)
+
+=== layout: two-panels
+@replaceme
+
+# &#946;-Sheet &#8594; &#946;-Barrel
+
+@left
+
+![Slide image 20](assets/lect11c-membrane_proteins/image_020.png)
+
+@right
+
+![Slide image 21](assets/lect11c-membrane_proteins/image_021.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect11c-membrane_proteins/image_022.jpg)
+
+=== layout: two-over-one-panels
+
+# &#946;-Barrel Bacterial Pore
+
+@top-left
+
+![Slide image 23](assets/lect11c-membrane_proteins/image_023.jpg)
+
+@top-right
+
+![Slide image 24](assets/lect11c-membrane_proteins/image_024.jpg)
+
+@bottom
+
+- &#946;-Sheets always have unsatisfied hydrogen bonds on either end of the sheet.
+- So, the only way to satisfy them is to completely wrap around forming a &#946;-Barrel
+
+=== layout: section
+
+# &#946;-Barrel Side Chains
+
+=== layout: one-panel
+@replaceme
+
+# &#946;-Barrel Bacterial Pore
+
+@body
+
+![Slide image 24](assets/lect11c-membrane_proteins/image_020.png)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *&#946;-Barrel Bacterial Pore*
+
+@body
+
+![Slide image 25](assets/lect11c-membrane_proteins/image_025.jpg)
+
+- approx. [*alternating*]{underline=true}
+- [hydrophobic]{color=#ACB20C}/hydrophilic
+
+=== layout: section
+
+# Membrane Transport
+
+=== layout: one-panel
+
+# *Membrane Transport*
+
+@body
+
+- A small molecule will spontaneously cross a membrane if two conditions are met\:
+  - The concentration of the molecule is higher on one side of the membrane than the other.
+  - The molecule is lipophilic or soluble in non-polar solutions.
+- Molecules meeting these criteria can simply diffuse across the cell membrane without using a protein
+
+=== layout: one-panel
+
+# *Membrane Transport*
+
+@body
+
+- Polar molecules can diffuse across a membrane down their concentration gradient only with the assistance of a particular protein called a channel.
+  - Such movement is called [*facilitated diffusion*]{underline=true} or [*passive transport*]{underline=true}.
+- Movement of molecules against a concentration gradient requires a source of energy and is called [*active transport*]{underline=true}.
+
+=== layout: one-panel
+
+# *Membrane Transport*
+
+@body
+
+- Transport proteins function as pumps or channels to facilitate the flow of small molecules across the cell membrane.
+- [*Passive transport or facilitated diffusion*]{underline=true} occurs when a molecule moves down its concentration gradient through a transport protein.
+- [*Protein pumps*]{underline=true} use energy to move a molecule against its concentration gradient in the process of [*active transport*]{underline=true}.
+
+=== layout: two-panels
+
+# *Charge Gradients*
+
+@left
+
+![Slide image 26](assets/lect11c-membrane_proteins/image_026.jpg)
+
+@right
+
+![Slide image 26](assets/lect11c-membrane_proteins/image_002.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect11c-membrane_proteins/image_027.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 28](assets/lect11c-membrane_proteins/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect11c-membrane_proteins/image_029.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect11c-membrane_proteins/image_030.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect11c-membrane_proteins/image_031.jpg)
+
+=== layout: section
+
+# Na^+^&#8211;K^+^ ATPase Anti-porter
+
+=== layout: one-panel
+
+# *P-type ATPases*
+
+@body
+
+- The Na^+^-K^+^ ATPase or Na^+^-K^+^ pump uses the energy of ATP hydrolysis to simultaneously pump three Na^+^ ions out of the cell and two K^+^ ions into the cell against their concentration gradients.
+- Because the reaction includes an intermediate in which the enzyme is phosphorylated, such pumps are called P-type ATPases.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect11c-membrane_proteins/image_032.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect11c-membrane_proteins/image_033.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect11c-membrane_proteins/image_034.jpg)
+
+- *EXTRACELLULAR*
+- *FLUID*
+
+- *\[Na**^+^**\] high*
+
+- *\[K**^+^**\] low*
+
+- *Na**^+^*
+
+- *Na**^+^*
+
+- *Na**^+^*
+
+- *\[Na**^+^**\] low*
+
+- *\[K**^+^**\] high*
+
+- *CYTOPLASM*
+
+- *1. Cytoplasmic Na**^+^* *binds to the sodium-potassium pump.*
+
+- *1*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 35](assets/lect11c-membrane_proteins/image_035.jpg)
+
+- *2. Na**^+^* *binding stimulates phosphorylation by ATP.*
+
+- *Na**^+^*
+
+- *Na**^+^*
+
+- *Na**^+^*
+
+- *ATP*
+
+- *P*
+
+- *ADP*
+
+- *2*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect11c-membrane_proteins/image_036.jpg)
+
+- *3. Phosphorylation causes the protein to change its shape. Na**^+^* *is expelled to the outside.*
+
+- *Na**^+^*
+
+- *P*
+
+- *Na**^+^*
+
+- *Na**^+^*
+
+- *3*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect11c-membrane_proteins/image_037.jpg)
+
+- *4. K**^+^* *binds on the extracellular side and triggers release of the phosphate group.*
+
+- *P*
+
+- *P*
+
+- *4*
+
+- *K**^+^*
+
+- *K**^+^*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 38](assets/lect11c-membrane_proteins/image_038.jpg)
+
+- *5. Loss of the phosphate restores the protein&#8217;s original shape.*
+
+- *5*
+
+- *K**^+^*
+
+- *K**^+^*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 39](assets/lect11c-membrane_proteins/image_039.jpg)
+
+- *6. K**^+^* *is released, and the cycle repeats.*
+
+- *K**^+^*
+
+- *K**^+^*
+
+- *6*
+
+=== layout: one-panel
+@replaceme
+
+# *Indirect Pumping*
+
+@body
+
+![Slide image 40](assets/lect11c-membrane_proteins/image_040.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 41](assets/lect11c-membrane_proteins/image_041.jpg)
+
+=== layout: section
+
+# Potassium Channel
+
+=== layout: one-panel
+
+# *The Potassium Channel*
+
+@body
+
+- The potassium channel selectively and rapidly transports K+ across the cell membrane.
+  - Larger ions are not transported because they are too big to enter the channel.
+- Smaller ions are excluded because they cannot interact with the selectivity filter.
+  - Such ions are small enough that the energy of desolvation cannot be compensated for by interactions with the selectivity filter.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 42](assets/lect11c-membrane_proteins/image_042.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 43](assets/lect11c-membrane_proteins/image_043.jpg)
+
+=== layout: two-plus-one-panels
+
+
+@top-left
+
+- Na^+^ diameter is 2.32&#197;
+- K^+^ diameter is 3.04&#197;
+- [Potassium is larger than sodium!]{underline=true}
+
+@bottom-left
+
+![Slide image 43](assets/lect11c-membrane_proteins/image_043.jpg)
+
+@right
+
+![Slide image 44](assets/lect11c-membrane_proteins/image_044.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 45](assets/lect11c-membrane_proteins/image_045.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 46](assets/lect11c-membrane_proteins/image_046.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 47](assets/lect11c-membrane_proteins/image_047.jpg)
+
+=== layout: four-panels
+@replaceme
+
+# *Sodium vs. Potassium Geometries*
+
+@top-left
+
+![Slide image 48](assets/lect11c-membrane_proteins/image_048.png)
+
+@top-right
+
+- Sodium &#8211; octahedral geometry
+  - Square bipyramidal
+- Four in the plane, one above, one below
+  - [https\://en.wikipedia.org/wiki/Octahedral\_molecular\_geometry](https://en.wikipedia.org/wiki/Octahedral_molecular_geometry)
+
+@bottom-left
+
+- Potassium &#8211; square anti-prismatic geometry
+- Four above, four below
+  - [https\://en.wikipedia.org/wiki/Square\_antiprismatic\_molecular\_geometry](https://en.wikipedia.org/wiki/Square_antiprismatic_molecular_geometry)
+
+@bottom-right
+
+![Slide image 49](assets/lect11c-membrane_proteins/image_049.png)
+
+=== layout: four-panels
+@replaceme
+
+# *Sodium vs. Potassium Geometries*
+
+@top-left
+
+- Sodium &#8211; octahedral geometry
+  - Square bipyramidal
+- Four in the plane, one above, one below
+  - [https\://en.wikipedia.org/wiki/Octahedral\_molecular\_geometry](https://en.wikipedia.org/wiki/Octahedral_molecular_geometry)
+
+@top-right
+
+- Potassium &#8211; square anti-prismatic geometry
+- Four above, four below
+  - [https\://en.wikipedia.org/wiki/Square\_antiprismatic\_molecular\_geometry](https://en.wikipedia.org/wiki/Square_antiprismatic_molecular_geometry)
+
+@bottom-left
+
+![Slide image 50](assets/lect11c-membrane_proteins/image_050.png)
+
+@bottom-right
+
+![Slide image 51](assets/lect11c-membrane_proteins/image_051.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Charge repulsion among the four ion binding sites in the potassium channel accounts for the rapid transport of K^+^ ions down their concentration gradient.
+
+![Slide image 52](assets/lect11c-membrane_proteins/image_052.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 53](assets/lect11c-membrane_proteins/image_053.png)
+
+- A. Amount of ATP
+- B. Charge gradient
+- C. Water pressure
+- D. Concentration gradient
+
+=== layout: section
+
+# Other Membrane Protein Functions
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 54](assets/lect11c-membrane_proteins/image_054.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 55](assets/lect11c-membrane_proteins/image_055.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 56](assets/lect11c-membrane_proteins/image_056.jpg)
+
+=== layout: section
+
+# More in Cell Biology...
+
+=== layout: one-panel
+
+# *Summary Points*
+
+@body
+
+- Transmembrane regions avoid charged residues and use alpha-helices (\~20 aa) or closed beta-barrels to satisfy backbone H-bonds.
+- Hydropathy plots identify transmembrane helices; amphipathic helices can line polar pores.
+- In beta-barrels, alternating side chains face the lipid (hydrophobic) or the pore (hydrophilic).
+- Some proteins are tethered to one leaflet by covalent lipid anchors rather than a transmembrane segment.
+- Lipophilic molecules cross membranes by simple diffusion; polar molecules require channels (passive) or pumps (active, ATP-driven).
+- The Na^+^/K^+^ ATPase is a P-type pump that moves three Na^+^ out and two K^+^ in per ATP via a phosphorylated intermediate.
+- The K^+^ channel selects K^+^ over the smaller Na^+^ because only K^+^'s desolvation cost is repaid by the selectivity filter's carbonyl oxygens, and charge repulsion among bound K^+^ ions drives rapid conduction.
+
+=== layout: section
+@replaceme
+
+# THE END

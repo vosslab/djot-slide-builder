@@ -1,0 +1,589 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 9B*
+
+@body
+
+- Nucleic Acids
+- Chapter 11
+- Dr. Neil Voss
+- April 9, 2026
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 1](assets/lect09b-nucleic_acids_1-nucleotides/image_001.jpg)
+
+@right
+
+- Chapter 11\:
+- Nucleic Acids
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Identify the three components of a nucleotide and distinguish nucleoside vs nucleotide.
+- Classify nitrogenous bases into purines and pyrimidines, and name examples.
+- Compare ribose and deoxyribose and locate the structural difference.
+- Explain major biological roles of nucleotides beyond DNA and RNA.
+
+=== layout: section
+
+# What is a Nucleic Acid?
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleic Acids*
+
+@body
+
+- Main monomer is the nucleotide
+- Energy-rich compounds
+- Involved in cell signaling
+- Structural components of enzymatic cofactors and metabolic intermediates
+
+=== layout: two-panels
+@replaceme
+
+# *Nucleic Acids*
+
+@left
+
+- Used for information storage and transfer
+  - Genes (DNA)
+    - Information for one functional product
+    - Protein or RNA
+  - mRNA & tRNA
+- Used for catalysis
+  - Ribozymes
+  - Ribosomes (rRNA)
+- Used for regulation
+  - siRNA
+  - microRNA
+
+@right
+
+![Slide image 2](assets/lect09b-nucleic_acids_1-nucleotides/image_002.png)
+
+=== layout: section
+
+# Chemical Structure
+
+=== layout: section
+
+# Name the three (3) components of a nucleotide?
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleotides*
+
+@body
+
+![Slide image 3](assets/lect09b-nucleic_acids_1-nucleotides/image_003.jpg)
+
+- (D-ribose in &#946;-furanose form)
+
+- BASE
+
+=== layout: section
+
+# Name the two (2) types of a nucleobases. They both start with the letter &#8220;P&#8221;
+
+=== layout: one-panel
+@replaceme
+
+# *Nitrogenous bases*
+
+@body
+
+![Slide image 4](assets/lect09b-nucleic_acids_1-nucleotides/image_004.jpg)
+
+- like the [_Pyran_]{underline=true} form
+
+=== layout: stacked-panels
+
+
+@top
+
+- What is the total number of nitrogen atoms in the two rings of a purine?
+
+@bottom
+
+- (A) 1, (B) 2, (C) 3, (D) 4, (E) 5
+
+=== layout: one-panel
+@replaceme
+
+# *Four!*
+
+@body
+
+![Slide image 5](assets/lect09b-nucleic_acids_1-nucleotides/image_005.png)
+
+=== layout: section
+
+# Name the two (2) types of purines
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect09b-nucleic_acids_1-nucleotides/image_006.jpg)
+
+- [&#8220;Purines = 2 rings&#8221; (]{color=#333399}[_try saying it with a funny accent_]{color=#333399}[)]{color=#333399}
+
+=== layout: stacked-panels
+
+
+@top
+
+- How many nitrogen atoms are there in a six-member pyrimidine ring?
+
+@bottom
+
+- (A) 1, (B) 2, (C) 3, (D) 4, (E) 5
+
+=== layout: one-panel
+@replaceme
+
+# *Two!*
+
+@body
+
+![Slide image 7](assets/lect09b-nucleic_acids_1-nucleotides/image_007.png)
+
+=== layout: section
+
+# Name the three (3) types of a pyrimidines
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect09b-nucleic_acids_1-nucleotides/image_008.jpg)
+
+- [pYrimidines \: cYtosine, thYmine, uracYl (!)]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+# *Properties of Purines and Pyrimidines*
+
+@body
+
+- Highly conjugated
+  - [Structure is planar]{underline=true}
+  - Electron distribution
+  - Light absorption
+  - ([use a UV spec to get conc.]{underline=true})
+- Hydrophobic with respect to exterior of polymer
+  - Bases interact via\:
+    - Stacking
+      - van der Waals interaction
+      - Dipole-dipole interaction
+    - H-bonds
+
+![Slide image 9](assets/lect09b-nucleic_acids_1-nucleotides/image_009.png)
+
+![Slide image 10](assets/lect09b-nucleic_acids_1-nucleotides/image_010.png)
+
+=== layout: section
+
+# What is the difference between the DNA and RNA pentose sugar?
+
+=== layout: section
+
+# So we have DNA = deoxyribose and RNA = ribose where are we missing the oxygen?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect09b-nucleic_acids_1-nucleotides/image_011.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect09b-nucleic_acids_1-nucleotides/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *DNA building blocks*
+
+@body
+
+![Slide image 13](assets/lect09b-nucleic_acids_1-nucleotides/image_013.png)
+
+![Slide image 14](assets/lect09b-nucleic_acids_1-nucleotides/image_014.png)
+
+![Slide image 15](assets/lect09b-nucleic_acids_1-nucleotides/image_015.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *RNA building blocks*
+
+@body
+
+![Slide image 16](assets/lect09b-nucleic_acids_1-nucleotides/image_016.png)
+
+![Slide image 16](assets/lect09b-nucleic_acids_1-nucleotides/image_015.jpg)
+
+=== layout: section
+
+# Nucleotide Terminology
+
+=== layout: two-panels
+
+# *Match These Terms*
+
+@left
+
+- 1. Nucleic acids
+- 2. Nucleobase
+- 3. Nucleoside
+- 4. Nucleotide
+- 5. Polynucleotide
+
+@right
+
+- A. Purine or Pyrimidine
+- B. Base+Sugar
+- C. Base+Sugar+Phosphate
+- D. A chain of nucleic acids
+- E. All of the above
+
+=== layout: one-panel
+@replaceme
+
+# *Terms*
+
+@body
+
+- Nucleobase &#8211; Purine or Pyrimidine
+- Nucleoside &#8211; Base + Sugar
+- Nucleotide &#8211; Base + Sugar + Phosphate
+- Polynucleotide &#8211; A chain of nucleotides
+- Nucleic acids &#8211; All of the above
+
+![Slide image 17](assets/lect09b-nucleic_acids_1-nucleotides/image_017.png)
+
+=== layout: one-panel
+
+# *Nucleoside vs Nucleotide*
+
+@body
+
+![Slide image 17](assets/lect09b-nucleic_acids_1-nucleotides/image_017.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect09b-nucleic_acids_1-nucleotides/image_018.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect09b-nucleic_acids_1-nucleotides/image_019.jpg)
+
+=== layout: one-panel
+
+# *Deoxyribose Triphosphates*
+
+@body
+
+![Slide image 20](assets/lect09b-nucleic_acids_1-nucleotides/image_020.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Ribose Triphosphates*
+
+@body
+
+![Slide image 21](assets/lect09b-nucleic_acids_1-nucleotides/image_021.png)
+
+- GTP
+
+- ATP
+
+- CTP
+
+- UTP
+
+=== layout: section
+
+# Other Nucleotides
+
+=== layout: one-plus-two-panels
+@replaceme
+
+# *Other uses for nucleotides and nitrogen bases*
+
+@left
+
+- Modified bases\: unique to some phyla (vertebrates, bacteria, plants, etc) or used to alter chemical reactivity of nucleic acids
+- ATP, GTP\: universally used as an energy transfer molecule
+- nucleotide cofactors\: biotin, FAD, NAD, second messengers\: in cell signaling
+
+@top-right
+
+![Slide image 22](assets/lect09b-nucleic_acids_1-nucleotides/image_022.png)
+
+@bottom-right
+
+![Slide image 23](assets/lect09b-nucleic_acids_1-nucleotides/image_023.png)
+
+=== layout: one-panel
+@replaceme
+
+# *ADP core*
+
+@body
+
+![Slide image 24](assets/lect09b-nucleic_acids_1-nucleotides/image_024.png)
+
+![Slide image 25](assets/lect09b-nucleic_acids_1-nucleotides/image_025.png)
+
+- *NAD+*
+- *NADP+*
+
+- *FAD*
+
+![Slide image 26](assets/lect09b-nucleic_acids_1-nucleotides/image_026.png)
+
+- *CoA*
+
+![Slide image 27](assets/lect09b-nucleic_acids_1-nucleotides/image_027.jpg)
+
+=== layout: one-panel
+
+# *Nucleotides in tRNA*
+
+@body
+
+![Slide image 28](assets/lect09b-nucleic_acids_1-nucleotides/image_028.jpg)
+
+=== layout: two-panels
+
+# *Nucleotide Analogs*
+
+@left
+
+- compounds which are analogous (structurally similar) to naturally occurring RNA and DNA
+  - used in medicine and in molecular biology research.
+- chemically modified version of the common nucleotides
+
+@right
+
+![Slide image 29](assets/lect09b-nucleic_acids_1-nucleotides/image_029.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect09b-nucleic_acids_1-nucleotides/image_030.jpg)
+
+=== layout: one-panel
+
+# *Adenosine Analogs*
+
+@body
+
+![Slide image 30](assets/lect09b-nucleic_acids_1-nucleotides/image_029.png)
+
+=== layout: one-panel
+
+# *Guanosine Analogs*
+
+@body
+
+![Slide image 31](assets/lect09b-nucleic_acids_1-nucleotides/image_031.png)
+
+=== layout: one-panel
+
+# *Collection of Analogs*
+
+@body
+
+![Slide image 32](assets/lect09b-nucleic_acids_1-nucleotides/image_032.png)
+
+=== layout: section
+
+# Name the Nucleotide Game
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 33](assets/lect09b-nucleic_acids_1-nucleotides/image_033.png)
+
+- [Thymine]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect09b-nucleic_acids_1-nucleotides/image_034.png)
+
+- [Uracil]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 35](assets/lect09b-nucleic_acids_1-nucleotides/image_035.png)
+
+- [Cytosine]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect09b-nucleic_acids_1-nucleotides/image_036.png)
+
+- [Adenine]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect09b-nucleic_acids_1-nucleotides/image_037.png)
+
+- [Inosine]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 38](assets/lect09b-nucleic_acids_1-nucleotides/image_038.png)
+
+- [Guanine]{color=red}
+
+- Which
+- nucleotide
+- is this?
+- (A) adenine
+- (B) cytosine
+- (C) guanine
+- (D) thymine
+- (E) uracil
+- (F) other
+
+=== layout: one-panel
+
+
+@body
+
+- BBC Horizon\:
+- &#8220;_The Race for the Double Helix_&#8221;
+- Original Broadcast Date\: July 8, 1974
+- original runtime\: 52m57s
+- cut runtime\: 40m21s
+
+- [https\://www.imdb.com/title/tt2314658/](https://www.imdb.com/title/tt2314658/)
+- [https\://youtu.be/fhIRbYiYYmY](https://youtu.be/fhIRbYiYYmY)
+- [https\://archive.org/details/TheRacefortheDoubleHelix](https://archive.org/details/TheRacefortheDoubleHelix)
+
+=== layout: one-panel
+
+# *Summary*
+
+@body
+
+- Nucleotides consist of base, pentose sugar, and phosphate; nucleoside lacks phosphate.
+- Purines are adenine and guanine; pyrimidines are cytosine, thymine, and uracil.
+- DNA contains deoxyribose lacking the 2'-OH; RNA contains ribose.
+- Bases are planar, conjugated, and interact via stacking and hydrogen bonding.
+- Nucleotides function in energy transfer (ATP, GTP), signaling, and cofactors.
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -25,26 +25,28 @@ working base that still needs course-topic and slide-by-slide instructor review 
 - Do not import `biol301/old/OpenStax/`, other historical folders, or
   `biochem/old/OLD-Unit_4-sp2024/`. The chosen `Current-Unit` folders are the latest explicitly
   current lecture sequences present in each course tree.
-- Create one BIOL 301 announcement skeleton for each Tuesday and Thursday class meeting from
-  Tuesday, January 19 through Thursday, April 29, skipping the Spring Break week of March 1-7
-  (28 skeletons). Create one Biochemistry announcement skeleton for each Thursday class meeting
-  over the same period (14 skeletons). BIOL 301 lecture periods are approximately 50 minutes on
-  Tuesday and 125 minutes total on Thursday; Biochemistry meets Thursday 2:00-4:30 p.m. Use the
-  user-provided course meeting details and
+- Create one BIOL 301 announcement skeleton for each lecture meeting from Tuesday, January 19
+  through Thursday, April 29, skipping Spring Break and the two Thursday exam meetings (26
+  skeletons). Create one Biochemistry skeleton for each lecture Thursday over the same period,
+  skipping Spring Break and the two full exam weeks (12 skeletons). BIOL lecture periods are
+  approximately 50 minutes on Tuesday and 125 minutes total on Thursday; Biochemistry meets
+  Thursday 2:00-4:30 p.m. Use the user-provided course details and
   `LOCAL_ONLY/University_Important_Dates_Spring_2027-Spring_2027.csv` for dates. Classes end
-  Monday, May 3; the final-exam period begins Tuesday, May 4.
+  Monday, May 3; the final-exam period begins Tuesday, May 4. Exams do not get lecture decks or
+  consume a `LECT##` number.
 - Preserve the `lect##a` convention. Use `lect01a-biol301_course_intro.djot` and
   `lect01a-biochem_course_intro.djot` for the first class; use 2027 course-announcement names for
-  later class meetings. The last two BIOL 301 and Biochemistry dates do not have corresponding
-  content-source folders, so create announcement skeletons without lecture content files for them.
+  later lecture meetings.
 - Keep existing `biol301/WRITING_ASSIGN/` material and all other course trees unchanged.
-- Each course has three exams: two during the semester between content transitions, plus one in
-  finals week. Based on the source-unit boundaries and meeting sequence, use these fill-in slots:
-  BIOL 301 on Thu Feb 18 (after Unit 1) and Thu Mar 25 (after Unit 2), each replacing the longer
-  Thursday lecture; Biochemistry during the weeks of Feb 15 and Mar 22 (Thu Feb 18 and Mar 25
-  meetings), each taking the whole week. These midterm placements are informed guesses, not
-  confirmed exam dates. The finals-week exam is in the week beginning Tue May 4; its exact date and
-  time remain open.
+- Each course has three exams: two during the semester and one in finals week. Spring 2024 BIOL
+  301 announcements place exams Thu Feb 15 between lectures 9 (Tue Feb 13) and 10 (Tue Feb 20),
+  and Thu Mar 21 between lectures 16 (Tue Mar 19) and 17 (Tue Mar 26). Follow that pattern in 2027:
+  the inferred exam Thursdays are Feb 18 and Mar 25, with no deck or lecture number for either exam.
+  Spring 2026 Biochemistry announcements list exams Thu Feb 19 between lectures 4 (Feb 12) and 5
+  (Feb 26), and Thu Apr 2 between lectures 8 (Mar 26) and 9 (Apr 9). Follow that weekly pattern in
+  2027: full exam weeks containing Thu Feb 18 and Thu Apr 1, with no deck or lecture number for
+  either week. These 2027 placements are estimates, not confirmed exam dates. The third exam is in
+  finals week beginning Tue May 4; its exact date and time remain open.
 
 ## Deliverables
 
@@ -57,9 +59,10 @@ working base that still needs course-topic and slide-by-slide instructor review 
   semester, observances, weather, podcast episode, icebreaker selection, and other lecture-specific
   material as clear `@replaceme` prompts. Use only stable existing evergreen includes when their
   content is valid for both courses.
-- At each inferred semester exam slot, state the unit transition, the full exam block, and that the
-  placement is to be confirmed. In the final regular meeting skeleton, prompt for the final exam's
-  official date and time.
+- In the lecture skeleton immediately before each inferred exam week, prompt for exam details and
+  mark the placement for confirmation. Do not create an announcement deck or lecture number for
+  exam days. In each course's final regular meeting, prompt for the final exam's official date and
+  time.
 - Course-level import/review notes with input and output inventories, import counts, validation
   evidence, unresolved importer markers, and an explicit statement that calendar population and
   slide-by-slide visual acceptance remain open.
@@ -73,8 +76,9 @@ working base that still needs course-topic and slide-by-slide instructor review 
 2. Each importer report is preserved beside the generated deck assets and reconciles authored,
    visible, and hidden source slides. Import warnings and `@replaceme` markers are called out in
    the course review notes, not silently cleared.
-3. Every scheduled class date has one correctly dated announcement skeleton. Each has recognizable
-   fill-in prompts. No old announcement content or private course URL is carried forward.
+3. Every scheduled lecture date has one correctly dated announcement skeleton; exam days have none
+   and do not increment lecture numbers. Each has recognizable fill-in prompts. No old announcement
+   content or private course URL is carried forward.
 4. The repository lint and capacity commands run against both course trees; report exact commands,
    outcomes, and unresolved diagnostics. Do not claim classroom readiness from these structural
    checks.

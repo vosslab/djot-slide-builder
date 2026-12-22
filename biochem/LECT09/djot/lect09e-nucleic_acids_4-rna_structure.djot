@@ -1,0 +1,310 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 9E*
+
+@body
+
+- Nucleic Acids
+- Chapter 11
+- Dr. Neil Voss
+- April 9, 2026
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Distinguish primary, secondary, and tertiary RNA structure.
+- Explain how RNA forms stem-loops and other secondary motifs.
+- Describe non-canonical base pairing and wobble interactions.
+- Summarize major biological roles of RNA molecules.
+
+=== layout: section
+
+# RNA can adopt elaborate structures
+
+=== layout: one-panel
+@replaceme
+
+# *RNA adopt elaborate structures*
+
+@body
+
+- A common structural motif seen in nucleic acids, most notably RNA, is the stem-loop, which occurs when complementary sequences in the same strand form a double helix.
+- Non-canonical base pairs (non G-C and A-U) occur frequently in RNA.
+- More elaborate structures may form, often stabilized by Mg^2+^ ions.
+
+=== layout: one-panel
+@replaceme
+
+# *RNA adopts elaborate structure*
+
+@body
+
+- [*Primary Structure*]{underline=true} &#8211; sequence
+- [*Secondary Structure*]{underline=true} &#8211; base pairing (not traditional like DNA).
+- [*Tertiary Structure*]{underline=true} &#8211; 3D structure
+- [*Quaternary Structure*]{underline=true} &#8211; More than one strand or involving proteins (_ribosome_)
+
+=== layout: section
+
+# *RNA* *Secondary Structure*
+
+=== layout: one-panel
+
+# *RNA Structure*
+
+@body
+
+![Slide image 1](assets/lect09e-nucleic_acids_4-rna_structure/image_001.png)
+
+=== layout: one-panel
+
+# *RNA Structure*
+
+@body
+
+![Slide image 2](assets/lect09e-nucleic_acids_4-rna_structure/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *RNA Structure*
+
+@body
+
+- Helix and loop forms
+- RNA duplex more stable to thermal denaturation than RNA-DNA and DNA
+- G&#8226;U base pairs occur (wobble)
+- 2&#176; Structure diversity
+- Single and pseudo-double strand helices
+- Base stacking between nucleobases
+
+![Slide image 3](assets/lect09e-nucleic_acids_4-rna_structure/image_003.png)
+
+- [stem-loop]{color=#333399}
+
+![Slide image 4](assets/lect09e-nucleic_acids_4-rna_structure/image_004.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect09e-nucleic_acids_4-rna_structure/image_005.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect09e-nucleic_acids_4-rna_structure/image_006.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect09e-nucleic_acids_4-rna_structure/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect09e-nucleic_acids_4-rna_structure/image_008.jpg)
+
+- *50S Ribosome*
+
+=== layout: section
+
+# The Ramachandran Plot
+
+=== layout: one-panel
+
+# *Phi and Psi Angles*
+
+@body
+
+![Slide image 9](assets/lect09e-nucleic_acids_4-rna_structure/image_009.png)
+
+=== layout: two-panels
+
+# *What is a dihedral angle?*
+
+@left
+
+![Slide image 10](assets/lect09e-nucleic_acids_4-rna_structure/image_010.png)
+
+@right
+
+![Slide image 11](assets/lect09e-nucleic_acids_4-rna_structure/image_011.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect09e-nucleic_acids_4-rna_structure/image_012.jpg)
+
+=== layout: one-panel
+
+# *Ramachandran Plot*
+
+@body
+
+![Slide image 13](assets/lect09e-nucleic_acids_4-rna_structure/image_013.jpg)
+
+=== layout: section
+
+# Dihedral Angles in Nucleic Acids
+
+=== layout: one-panel
+@replaceme
+
+# *Six Dihedral Angles!!!*
+
+@body
+
+![Slide image 14](assets/lect09e-nucleic_acids_4-rna_structure/image_014.jpg)
+
+- *Ramachandran*
+- *can't touch this*
+
+- [http\://dx.doi.org/10.1006/jmbi.1999.2958](http://dx.doi.org/10.1006/jmbi.1999.2958)
+
+=== layout: one-panel
+
+# *Two Virtual Dihedrals*
+
+@body
+
+![Slide image 15](assets/lect09e-nucleic_acids_4-rna_structure/image_015.png)
+
+- [http\://www.pylelab.org/research/computation/structure/index.html](http://www.pylelab.org/research/computation/structure/index.html)
+
+=== layout: section
+
+# *RNA* *Tertiary Structure*
+
+=== layout: one-panel
+
+# *Base Triples*
+
+@body
+
+![Slide image 16](assets/lect09e-nucleic_acids_4-rna_structure/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *RNA Tertiary Structure*
+
+@body
+
+![Slide image 17](assets/lect09e-nucleic_acids_4-rna_structure/image_017.jpg)
+
+![Slide image 18](assets/lect09e-nucleic_acids_4-rna_structure/image_018.jpg)
+
+- *Forms a nucleotide*
+- *base triple*
+
+=== layout: one-panel
+@replaceme
+
+# *A-minor Motif*
+
+@body
+
+![Slide image 18](assets/lect09e-nucleic_acids_4-rna_structure/image_017.jpg)
+
+![Slide image 18](assets/lect09e-nucleic_acids_4-rna_structure/image_018.jpg)
+
+- *Forms a nucleotide*
+- *base triple*
+
+=== layout: one-panel
+
+# *Base Pairing in tRNA*
+
+@body
+
+![Slide image 19](assets/lect09e-nucleic_acids_4-rna_structure/image_019.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect09e-nucleic_acids_4-rna_structure/image_020.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect09e-nucleic_acids_4-rna_structure/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *RNA function is ubiquitous*
+
+@body
+
+- Big Three\:
+  - rRNA &#8211; ribosomes
+  - tRNA &#8211; amino acid &#8220;decoders&#8221; in protein translation
+  - mRNA &#8211; messenger with genomic template for protein translation
+- CRISPR/Cas9 system
+  - crRNA &#8211; CRISPR RNAs, crRNA hybridizes with tracrRNA
+  - tracrRNA &#8211; trans-activating crRNA
+  - gRNA &#8211; synthetic guide RNA that serves as both crRNA and tracrRNA
+- RNA interference pathways
+  - siRNA &#8211; small interfering RNA for promoting mRNA degradation
+  - miRNA &#8211; microRNA inhibitors of protein translation
+- Introns\:
+  - self-splicing introns &#8211; mRNA introns that cut themselves out
+  - spliceosome &#8211;  large RNA complex that cuts out introns from mRNA
+- Other lesser known RNAs\:
+  - snRNA &#8211; small nuclear RNA as template in RNA splicing
+  - snoRNA &#8211; ribozyme that modifies bases
+  - SRP RNA &#8211; found on signal recognition particle (protein secretion)
+  - TERC &#8211;&#160;telomerase RNA &#8211; template for DNA extension at end of chromosomes
+  - viral RNA &#8211; nucleic acid of choice for some viral genomes
+
+=== layout: section
+
+# The EtaRNA Game
+
+=== layout: one-panel
+
+# *You Too Can Solve RNA Structures*
+
+@body
+
+![Slide image 21](assets/lect09e-nucleic_acids_4-rna_structure/image_021.png)
+
+- [https\://eternagame.org/](https://eternagame.org/)
+
+=== layout: one-panel
+
+# *Summary Points*
+
+@body
+
+- RNA forms complex structures such as stem-loops from intramolecular pairing.
+- Secondary structure is diverse and includes non-standard base pairs.
+- Tertiary structure is stabilized by metal ions such as Mg^2+^.
+- Wobble base pairing allows flexibility in codon recognition.
+- RNA functions include mRNA, tRNA, rRNA, and regulatory RNAs such as miRNA and siRNA.
+- Catalytic RNAs (ribozymes) demonstrate that RNA can act as an enzyme.
+
+=== layout: section
+@replaceme
+
+# THE END

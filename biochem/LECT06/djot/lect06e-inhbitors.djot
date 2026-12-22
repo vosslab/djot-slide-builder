@@ -1,0 +1,315 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 6E*
+
+@body
+
+- Reversible Inhibition
+- Chapter 8
+- Dr. Neil Voss
+- March 12, 2026
+
+=== layout: section
+
+# *Inhibitors*
+
+=== layout: two-over-one-panels
+
+# *Enzyme Inhibitors*
+
+@top-left
+
+- Enzyme inhibitors are molecules that interact with enzymes to slow down the reaction rate of the enzymes they affect
+
+@top-right
+
+![Slide image 1](assets/lect06e-inhbitors/image_001.png)
+
+@bottom
+
+- Examples of inhibitors include toxins, poisons, pesticides, and antibiotics
+
+=== layout: one-panel
+
+# *Types of Inhibitors*
+
+@body
+
+- Reversible &#8211; loose binding, high K~d~
+  - competitive
+  - uncompetitive
+  - non-competitive
+- (_mostly_) Irreversible &#8211; tight binding, low K~d~
+  - covalent inhibitors
+  - suicide inhibitors
+  - non-covalent inhibitors
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect06e-inhbitors/image_002.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect06e-inhbitors/image_003.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect06e-inhbitors/image_004.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect06e-inhbitors/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect06e-inhbitors/image_006.jpg)
+
+- [*Competitive*]{color=#990066}
+- [*K*]{color=#990066}[*~M~*]{color=#990066} [*increased*]{color=#990066}
+- [*V*]{color=#990066}[*~max~*]{color=#990066} [*unchanged*]{color=#990066}
+
+![Slide image 7](assets/lect06e-inhbitors/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Competitive Inhibition*
+
+@body
+
+- Sulfanilamide is sulfa drug, a class of antibiotic containing a sulfur atom. It is structurally similar to p-aminobenzoic acid (PABA), a substrate for folic acid synthesis in bacteria.
+
+- The inhibition can be overcome by a sufficiently high concentration of substrate
+  - V~max~ of the enzyme is unchanged because of this
+  - K~M~ is increased in the presence of inhibitor.
+
+![Slide image 8](assets/lect06e-inhbitors/image_008.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect06e-inhbitors/image_009.jpg)
+
+- [*Un-Competitive*]{color=#000080}
+- [*K*]{color=#000080}[*~M~*]{color=#000080} [*reduced*]{color=#000080}
+- [*V*]{color=#000080}[*~max~*]{color=#000080} [*reduced*]{color=#000080}
+
+![Slide image 10](assets/lect06e-inhbitors/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Uncompetitive Inhibition*
+
+@body
+
+- the enzyme-inhibitor-substrate complex does not form product.
+  - V~max~ is lower in the presence of inhibitor.
+  - The K~M~ is also lower.
+- Uncompetitive inhibition cannot be overcome by the addition of excess substrate.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect06e-inhbitors/image_011.jpg)
+
+- [*Non-Competitive*]{color=#801900}
+- [*K*]{color=#801900}[*~M~*]{color=#801900} [*unchanged*]{color=#801900}
+- [*V*]{color=#801900}[*~max~*]{color=#801900} [*reduced*]{color=#801900}
+
+![Slide image 12](assets/lect06e-inhbitors/image_012.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Noncompetitive Inhibition*
+
+@body
+
+- the inhibitor can bind to free enzyme or to the enzyme-substrate complex. In either case, the binding of inhibitor prevents the formation of product.
+  - V~max~ is lower in the presence of a noncompetitive inhibitor.
+  - K~M~ is not changed by the presence of a noncompetitive inhibitor.
+- Noncompetitive inhibition cannot be overcome by increasing substrate concentration.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect06e-inhbitors/image_013.png)
+
+=== layout: section
+
+# Lineweaver-Burk Double reciprocal plots highlight the differences in the types of reversible inhibition.
+
+=== layout: four-panels
+
+
+@top-left
+
+![Slide image 14](assets/lect06e-inhbitors/image_014.jpg)
+
+@top-right
+
+![Slide image 15](assets/lect06e-inhbitors/image_015.jpg)
+
+@bottom-left
+
+- *Look at the*
+- *x- and*
+- *y- intercepts!*
+
+@bottom-right
+
+![Slide image 16](assets/lect06e-inhbitors/image_016.jpg)
+
+=== layout: stacked-panels
+@replaceme
+
+# *K**~i~* *&#8211; inhibition constant*
+
+@top
+
+- For Competitive inhibition constant _(equations below_)
+- For Uncompetitive inhibition, Ki refers to dissociation of the ESI complex to ES&#160;+&#160;I
+- The Ki for Noncompetitive inhibition is much more complex and involves EI and ESI
+
+@bottom
+
+![Slide image 17](assets/lect06e-inhbitors/image_017.png)
+
+![Slide image 18](assets/lect06e-inhbitors/image_018.png)
+
+- [Competitive inhibition]{color=#990066}
+
+=== layout: section
+
+# What happens when you drink methanol? How is methanol poisoning treatment?
+
+=== layout: one-panel
+
+# *Clinical applications of reversible inhibitors*
+
+@body
+
+![Slide image 19](assets/lect06e-inhbitors/image_019.png)
+
+- Treatment of methanol poisoning
+  - Methanol competitively inhibits alcohol dehydrogenase, which produces formaldehyde.
+  - Treating methanol poisoning includes intravenous ethanol! i.e. increasing the \[S\] for alcohol dehydrogenase.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect06e-inhbitors/image_006.jpg)
+
+- [*Competitive*]{color=#990066}
+- [*K*]{color=#990066}[*~M~*]{color=#990066} [*increased*]{color=#990066}
+- [*V*]{color=#990066}[*~max~*]{color=#990066} [*unchanged*]{color=#990066}
+
+![Slide image 19](assets/lect06e-inhbitors/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect06e-inhbitors/image_009.jpg)
+
+- [*Un-Competitive*]{color=#000080}
+- [*K*]{color=#000080}[*~M~*]{color=#000080} [*reduced*]{color=#000080}
+- [*V*]{color=#000080}[*~max~*]{color=#000080} [*reduced*]{color=#000080}
+
+![Slide image 19](assets/lect06e-inhbitors/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect06e-inhbitors/image_011.jpg)
+
+- [*Non-Competitive*]{color=#801900}
+- [*K*]{color=#801900}[*~M~*]{color=#801900} [*unchanged*]{color=#801900}
+- [*V*]{color=#801900}[*~max~*]{color=#801900} [*reduced*]{color=#801900}
+
+![Slide image 19](assets/lect06e-inhbitors/image_012.jpg)
+
+=== layout: four-panels
+
+
+@top-left
+
+![Slide image 19](assets/lect06e-inhbitors/image_014.jpg)
+
+@top-right
+
+![Slide image 19](assets/lect06e-inhbitors/image_015.jpg)
+
+@bottom-left
+
+- *Look at the*
+- *x- and*
+- *y- intercepts!*
+
+@bottom-right
+
+![Slide image 19](assets/lect06e-inhbitors/image_016.jpg)
+
+=== layout: two-over-one-panels
+
+# *Your Turn*
+
+@top-left
+
+![Slide image 20](assets/lect06e-inhbitors/image_020.png)
+
+@top-right
+
+![Slide image 21](assets/lect06e-inhbitors/image_021.png)
+
+@bottom
+
+- Google Spreadsheet with Graph
+- [https\://docs.google.com/spreadsheets/d/1P0VeaAADDoLtD4EndMUu5mQMl9CBhNHTXDMpHMSE5CQ/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1P0VeaAADDoLtD4EndMUu5mQMl9CBhNHTXDMpHMSE5CQ/edit?usp=sharing)
+- Open it up
+- Make a copy
+- Then play with the numbers
+
+=== layout: section
+@replaceme
+
+# THE END

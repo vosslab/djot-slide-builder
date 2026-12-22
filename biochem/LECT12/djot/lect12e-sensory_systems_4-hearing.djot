@@ -1,0 +1,471 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 12E*
+
+@body
+
+- Biochemistry of
+- Sensory Systems
+- Dr. Neil Voss
+- April 30, 2026
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Describe the three regions of the ear and how sound is converted from air pressure to fluid motion.
+- Explain how stereocilia on hair cells transduce mechanical motion into an electrical signal.
+- Compare conduction deafness with nerve deafness and their treatments.
+- Relate frequency range, age-related hearing loss, and species differences in auditory perception.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- *Hearing*
+
+![Slide image 1](assets/lect12e-sensory_systems_4-hearing/image_001.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect12e-sensory_systems_4-hearing/image_002.png)
+
+- Hearing and touch are based on the detection of mechanical stimuli.
+  - A major clue to the mechanism of hearing is its speed. We hear frequencies ranging from 20 to 20,000 Hz (cycles per second), corresponding to times of 5 to 0.05 ms.
+
+=== layout: one-panel
+@replaceme
+
+# *Hearing*
+
+@body
+
+![Slide image 3](assets/lect12e-sensory_systems_4-hearing/image_003.png)
+
+- Ability to locate sound sources
+  - one of the most important functions of hearing
+- Depends on the ability to detect the time delay between the arrival of a sound at one ear and then at the other.
+  - Given the separation of our ears and the speed of sound, we must be able to accurately sense time differences of 0.7 ms.
+
+=== layout: two-panels
+
+# *Hearing*
+
+@left
+
+- The ear has three functional parts
+  - [outer ear]{underline=true} &#8211; funnel sound wave to middle ear
+  - [middle ear]{underline=true} &#8211; changes sound vibrations into mechanical vibrations
+  - [inner ear]{underline=true} &#8211; converts mechanical vibrations into fluid movement
+
+@right
+
+![Slide image 4](assets/lect12e-sensory_systems_4-hearing/image_004.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect12e-sensory_systems_4-hearing/image_005.jpg)
+
+Native reconstruction needed: 18 positioned diagram labels.
+
+=== layout: two-panels
+@replaceme
+
+# *The Outer Ear*
+
+@left
+
+- composed of the pinna and external auditory canal, both of which capture sound waves and funnel them to the middle ear
+
+@right
+
+![Slide image 6](assets/lect12e-sensory_systems_4-hearing/image_006.png)
+
+![Slide image 7](assets/lect12e-sensory_systems_4-hearing/image_007.png)
+
+=== layout: two-panels
+
+# *The Middle Ear*
+
+@left
+
+![Slide image 8](assets/lect12e-sensory_systems_4-hearing/image_008.png)
+
+@right
+
+- [ear drum, or tympanic membrane,]{underline=true} marks the beginning of the middle ear
+- compression waves in the air (sound) cause the membrane to vibrate, converting sound into mechanical motion
+  - [*sound &#8594; motion*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect12e-sensory_systems_4-hearing/image_009.jpg)
+
+- Fig. 50-10a
+
+- *Axons of sensory neurons*
+
+- *Vibration*
+
+- *Basilar membrane*
+
+- *Apex*
+
+- *Oval window*
+
+- *Vestibular canal*
+
+- *Stapes*
+
+- *Base*
+
+- *Round window*
+
+- *Tympanic canal*
+
+- *Fluid (perilymph)*
+
+=== layout: one-panel
+
+# *The Cochlea*
+
+@body
+
+![Slide image 10](assets/lect12e-sensory_systems_4-hearing/image_010.jpg)
+
+- waves come in and wiggles the bones, which then transmit the sound via fluid in our inner ears
+
+=== layout: one-panel
+
+
+@body
+
+- Fun with Sound
+
+![Slide image 11](assets/lect12e-sensory_systems_4-hearing/image_011.png)
+
+=== layout: two-panels
+
+# *Common Hearing Range \~250-8000 Hz*
+
+@left
+
+![Slide image 12](assets/lect12e-sensory_systems_4-hearing/image_012.png)
+
+@right
+
+![Slide image 13](assets/lect12e-sensory_systems_4-hearing/image_013.png)
+
+=== layout: one-plus-two-panels
+
+# *Playing with Audio*
+
+@left
+
+![Slide image 14](assets/lect12e-sensory_systems_4-hearing/image_014.gif)
+
+@top-right
+
+![Slide image 15](assets/lect12e-sensory_systems_4-hearing/image_015.png)
+
+@bottom-right
+
+![Slide image 16](assets/lect12e-sensory_systems_4-hearing/image_016.png)
+
+=== layout: stacked-panels
+
+# *Musical Notes*
+
+@top
+
+- Piano keys range from 4186Hz to 27.5Hz
+- Middle C has a frequency of about 261.626Hz
+  - Another system known as scientific pitch assigned a frequency of 256 Hz to this note
+  - The middle A is commonly used as the tuning frequency at exactly 440 Hz
+- Each octave doubles or halves the frequency\:
+  - A220, A440, A880, etc.
+
+@bottom
+
+- [http\://en.wikipedia.org/wiki/Piano\_key\_frequencies](http://en.wikipedia.org/wiki/Piano_key_frequencies)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect12e-sensory_systems_4-hearing/image_017.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect12e-sensory_systems_4-hearing/image_018.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 19](assets/lect12e-sensory_systems_4-hearing/image_019.png)
+
+=== layout: one-panel
+
+# *Human Resonance Freq.*
+
+@body
+
+- Many forms of industrial illness are thought to result from the effects of vibration on the human body.
+  - Prolonged exposure causes undue stress and discomfort.
+- At the human whole-body resonant frequency there is maximum displacement between the organs and the skeletal structure and thus this is one frequency of vibration that should be minimized in the workplace and elsewhere.
+- The overall range of resonant frequencies was found to be from [9 to 16 Hz]{color=red} and independent of mass, height and mass to height ratio.
+  - The overall mean population value of [12.3 +/- 0.1 Hz.]{color=red}
+
+=== layout: two-panels
+
+# *Sound Weapons*
+
+@left
+
+![Slide image 20](assets/lect12e-sensory_systems_4-hearing/image_020.png)
+
+@right
+
+![Slide image 21](assets/lect12e-sensory_systems_4-hearing/image_021.png)
+
+=== layout: two-panels
+@replaceme
+
+# *Sound Cannon (LRAD)*
+
+@left
+
+- send messages, warnings, and harmful, pain inducing tones over longer distances than normal loudspeakers.
+
+@right
+
+![Slide image 22](assets/lect12e-sensory_systems_4-hearing/image_022.png)
+
+![Slide image 23](assets/lect12e-sensory_systems_4-hearing/image_023.png)
+
+=== layout: section
+
+# How Hearing Works at the Molecular Level
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect12e-sensory_systems_4-hearing/image_024.jpg)
+
+=== layout: two-panels
+@replaceme
+
+
+@left
+
+![Slide image 25](assets/lect12e-sensory_systems_4-hearing/image_025.png)
+
+@right
+
+![Slide image 26](assets/lect12e-sensory_systems_4-hearing/image_026.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect12e-sensory_systems_4-hearing/image_027.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Hair Cells*
+
+@left
+
+- Hair cell bundle from a bullfrog
+- the longest cilia shown are about 8 &#181;m (SEM).
+
+@right
+
+![Slide image 28](assets/lect12e-sensory_systems_4-hearing/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect12e-sensory_systems_4-hearing/image_029.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect12e-sensory_systems_4-hearing/image_030.jpg)
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 31](assets/lect12e-sensory_systems_4-hearing/image_031.png)
+
+@right
+
+- The rapid response, within microseconds, suggests that the movement of the hair bundle acts on ion channels directly.
+- Deflection of hair bundles in the direction of the longest stereo- cilia leads to the opening of transduction channels at the lower ends of tip links.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 32](assets/lect12e-sensory_systems_4-hearing/image_032.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Relay Proteins*
+
+@body
+
+![Slide image 33](assets/lect12e-sensory_systems_4-hearing/image_033.png)
+
+![Slide image 34](assets/lect12e-sensory_systems_4-hearing/image_034.jpg)
+
+=== layout: section
+
+# Hearing Loss
+
+=== layout: one-panel
+
+# *Sensory Loss\: Deafness*
+
+@body
+
+- Like vision, hearing can diminish with age
+- Some hearing loss is due to mechanical malfunctions
+  - conduction deafness
+    - sound is poorly conducted from the outer ear to the inner ear
+    - hearing aids can help those suffering from conduction deafness by increasing the amplitude of sound that enters the ear
+- Deafness is often due to neurological malfunction
+  - auditory troubles caused by nerve deafness cannot be resolved by a hearing aid
+  - sound is either not detected by the cochlear nerves or the nerve impulse is not transmitted to the brain
+  - cochlear implants convert sound vibrations into electrical impulses and have shown some promise in treating nerve deafness
+
+=== layout: one-panel
+@replaceme
+
+# *Hearing with Age*
+
+@body
+
+![Slide image 35](assets/lect12e-sensory_systems_4-hearing/image_035.png)
+
+=== layout: section
+
+# Year after year, this is the number one pest bothering America...
+
+=== layout: section
+
+# In fact, we can use sound waves to disperse this invasive pest.
+
+=== layout: one-plus-two-panels
+
+# *The Mosquito Teen Repeller*
+
+@left
+
+- When it is set to 17kHz the Mosquito can only be heard by teenagers approxi-mately 13 to 25 years of age.
+  - When set to 8kHz the Mosquito can be heard by all ages.
+
+@top-right
+
+![Slide image 36](assets/lect12e-sensory_systems_4-hearing/image_036.png)
+
+@bottom-right
+
+![Slide image 37](assets/lect12e-sensory_systems_4-hearing/image_037.png)
+
+=== layout: section
+
+# *Scientific American Frontiers*\: s15e09\: _Cybersenses_ (April 2005) 26m\:41s
+
+=== layout: one-panel
+
+# *Retinal Implants Update*
+
+@body
+
+- Retinal implant wins FDA approval
+  - February 14, 2013
+- The Argus&#174; II Retinal Prosthesis System &#8211; only has 60 pixels
+  - They are looking to develop a 5000-pixel device
+- [http\://www.nano-retina.com/](http://www.nano-retina.com/)
+- [https\://www.youtube.com/watch?v=Bgao8dzYyj4](https://www.youtube.com/watch?v=Bgao8dzYyj4)
+- [https\://www.youtube.com/watch?v=K6vr5tI-Yfw](https://www.youtube.com/watch?v=K6vr5tI-Yfw)   
+
+=== layout: two-panels
+
+# *Challenges*
+
+@left
+
+- Despite numerous advances in retinal prosthetic device over the last few decades, there remain significant questions to answer.
+- The most critical of these is our lack of understanding of retinas affected by degenerative changes.
+- Although viable RGCs and middle layer neurons such as bipolar cells remain after photoreceptors atrophy and clinical vision loss occurs, it is difficult to know who among implant candidates may have vision recovery.
+
+@right
+
+![Slide image 38](assets/lect12e-sensory_systems_4-hearing/image_038.png)
+
+=== layout: one-panel
+
+# *Uncertain Future*
+
+@body
+
+- As another retinal implant company goes broke, the tech&#8217;s future dims
+- [https\://spectrum.ieee.org/retina-implant-pixium-sa-receivership](https://spectrum.ieee.org/retina-implant-pixium-sa-receivership)
+- [https\://eyewiki.aao.org/Retina\_Prosthesis](https://eyewiki.aao.org/Retina_Prosthesis)
+
+=== layout: one-panel
+
+# *Summary Points*
+
+@body
+
+- Humans hear 20-20,000 Hz and must resolve \~0.7 ms time differences between ears to localize sound.
+- The outer ear (pinna, auditory canal) funnels sound to the tympanic membrane, the middle ear ossicles (malleus, incus, stapes) amplify vibrations, and the inner ear cochlea converts them to fluid motion.
+- Hair cells in the cochlea bear stereocilia connected by tip links; deflection toward the longest cilium opens MET ion channels in microseconds, allowing direct mechanotransduction.
+- Fast and slow adaptation involving Ca^2+^ and motor proteins resets tip-link tension after stimulation.
+- Common speech frequencies are \~250-8000 Hz; middle C is 261.6 Hz and each octave doubles frequency.
+- Conduction deafness is mechanical (treatable by hearing aids), while nerve deafness is neurological and may require cochlear implants.
+- High-frequency hearing declines with age (presbycusis), exploited by 17 kHz "Mosquito" devices audible only to teenagers.
+
+=== layout: section
+@replaceme
+
+# THE END

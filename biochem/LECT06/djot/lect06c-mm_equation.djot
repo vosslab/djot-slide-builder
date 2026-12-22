@@ -1,0 +1,535 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 6C*
+
+@body
+
+- Introduction to
+- Michaelis-Menten Kinetics
+- Chapters 7
+- Dr. Neil Voss
+- Feb 26, 2026
+
+=== layout: one-panel
+hidden: true
+
+# *2021 Notes*
+
+@body
+
+- [Lecture 6 did not fill the entire time period in 2019.]{color=red}
+  - [I think you were sick in 2018.]{color=red}
+  - [Ended early in 2021, but only be a little]{color=red}
+- [Add more steps in the equation derivation]{color=red}
+- [2023\: started with enzymes and barely finished this deck]{color=red}
+
+=== layout: section
+
+# Chapter 7
+
+=== layout: section
+
+# Reaction Rates
+
+=== layout: one-panel
+@replaceme
+
+# *Reaction Velocity*
+
+@body
+
+- Consider a simple reaction\:
+- The velocity (V) or rate of the reaction is determined by measuring how much the substrate (A) disappears as a function of time or how much product (P) appears as a function of time.
+
+![Slide image 1](assets/lect06c-mm_equation/image_001.png)
+
+![Slide image 2](assets/lect06c-mm_equation/image_002.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Reaction Velocity*
+
+@body
+
+- The simple reaction\:
+- Suppose that we measure the disappearance of A. The velocity of the reaction is given by the formula below, where k is a proportionality constant.
+- When the velocity of a reaction is directly proportional to substrate concentration, the reaction is called a first-order reaction and the proportionality constant has the units of inverse seconds, s^-1^.
+
+![Slide image 2](assets/lect06c-mm_equation/image_001.png)
+
+![Slide image 3](assets/lect06c-mm_equation/image_003.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Reaction Rates*
+
+@body
+
+- Many important biochemical reactions are 2^nd^-order reactions.
+- or
+- The rate equations for these reactions are\:
+- and
+- The proportionality constant for 2^nd^-order reactions has the units M^-1^ &#215; s^-1^.
+
+![Slide image 4](assets/lect06c-mm_equation/image_004.png)
+
+![Slide image 5](assets/lect06c-mm_equation/image_005.png)
+
+![Slide image 6](assets/lect06c-mm_equation/image_006.png)
+
+![Slide image 7](assets/lect06c-mm_equation/image_007.png)
+
+=== layout: section
+
+# Enzyme Kinetics
+
+=== layout: one-panel
+@replaceme
+
+# *Enzymes Alter the Kinetics*
+
+@body
+
+- Under normal kinetics, the product forms from the substrate\:
+- But we now introduce an enzyme\:
+- Unfortunately, things are not so simple...
+
+![Slide image 8](assets/lect06c-mm_equation/image_008.png)
+
+![Slide image 9](assets/lect06c-mm_equation/image_009.png)
+
+=== layout: one-panel
+
+# *Measuring Velocity*
+
+@body
+
+- A common means of investigating enzyme kinetics is to measure velocity as a function of substrate concentration with a fixed amount of enzyme.
+
+=== layout: one-panel
+@replaceme
+
+# *Measuring Velocity*
+
+@body
+
+- A common means of investigating [*enzyme kinetics*]{color=#669900 underline=true} is to [*measure velocity*]{color=#FF6600 underline=true} as a function of [*substrate concentration*]{color=#6600CC underline=true} with a [*fixed amount of enzyme*]{color=#009999 underline=true}.
+
+=== layout: section
+
+# Initial Velocity
+
+=== layout: one-panel
+
+# *Initial Velocity*
+
+@body
+
+- Often we investigate enzyme kinetics by measuring the effects of substrate concentration \[S\] on velocity
+  - enzyme concentration \[E\] is held constant
+- The [*initial velocity*]{color=red underline=true} is determined by measuring product formation as a function of time, and then determining the velocity soon after the reaction has started.
+
+=== layout: one-panel
+@replaceme
+
+# *Graph \[S\], \[P\], \[E\]**~Total~**, \[E\]**~free~**, and \[ES\] as a function of time*
+
+@body
+
+![Slide image 10](assets/lect06c-mm_equation/image_010.png)
+
+- ?
+
+=== layout: one-panel
+
+# *Graph \[S\], \[P\], \[E\], and \[ES\] as a function of time*
+
+@body
+
+![Slide image 10](assets/lect06c-mm_equation/image_010.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Measure the change in \[P\]*
+
+@body
+
+![Slide image 10](assets/lect06c-mm_equation/image_010.png)
+
+- [10s]{color=#D4711A}
+
+- [80mmol]{color=#D4711A}
+
+- [V]{color=#D4711A}[~0~]{color=#D4711A}[=80mmol/10s = 8 mmol/s]{color=#D4711A}
+
+=== layout: two-panels
+@replaceme
+
+# *Product vs. Time\: Initial Velocity, V**~0~*
+
+@left
+
+![Slide image 11](assets/lect06c-mm_equation/image_011.jpg)
+
+@right
+
+- Product formation vs. time
+- Initial velocity (V~0~) is slope of line at early reaction time
+- V~0~ increases with \[S\]
+
+=== layout: title-only
+hidden: true
+
+# *Show different slopes*
+
+=== layout: one-plus-two-panels
+@replaceme
+
+# *Table*
+
+@left
+
+{text-align=center vertical-align=middle column-widths=1,1}
+| Substrate Concentration, \[S\], M | Initial Velocity, V~0~ |
+| 1.0 | 40.0 |
+| 2.0 | 57.1 |
+| 4.0 | 72.7 |
+| 8.0 | 84.2 |
+
+@top-right
+
+![Slide image 11](assets/lect06c-mm_equation/image_011.jpg)
+
+@bottom-right
+
+![Slide image 12](assets/lect06c-mm_equation/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+# *New plot of V**~0~* *(slope) vs. \[S\]*
+
+@body
+
+![Slide image 13](assets/lect06c-mm_equation/image_013.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect06c-mm_equation/image_014.jpg)
+
+- *This is called V**~max~*
+
+=== layout: one-panel
+@replaceme
+
+# *Enzyme Kinetics*
+
+@body
+
+- Study of reaction rates
+  - Oldest approach to enzyme mechanism
+- Key parameters\: \[S\] and \[ES\]
+- Some basic assumptions to simplify the kinetics\:
+  - Focus on initial rates (V~0~)
+    - &#8710;\[S\] is small
+    - \[P\] has not accumulated yet
+  - Substrate is present in excess
+    - \[S\] >> \[E\]
+
+=== layout: section
+
+# Michaelis-Menten Kinetics
+
+=== layout: two-panels
+
+# *Michaelis-Menten Kinetics*
+
+@left
+
+![Slide image 15](assets/lect06c-mm_equation/image_015.jpg)
+
+@right
+
+- The Michaelis-Menten model in biochemistry is a well-known equation describing the rate of enzymatic reactions, named after Leonor Michaelis and Maud Menten.
+
+=== layout: two-panels
+
+# *Maud Menten*
+
+@left
+
+- Maud Menten was born in Ontario and earned a B.A., M.B., and M.D. at the University of Toronto.
+  - One of the first women to do so in Canada.
+- Maud Menten moved to Berlin in 1912 to work with Professor Michaelis, as women were not allowed to research in Canada.
+- Menten obtained her Ph.D. from the University of Chicago in 1916.
+- Menten was a professor at the University of Pittsburgh from 1923 to 1950, until her retirement.
+
+@right
+
+![Slide image 16](assets/lect06c-mm_equation/image_016.png)
+
+=== layout: one-panel
+
+# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+
+@body
+
+![Slide image 17](assets/lect06c-mm_equation/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+# [*Michaelis-Menten Assumption #1\:*]{underline=true}
+
+@body
+
+- EP complex is short lived and does not affect reaction rate
+
+=== layout: one-panel
+@replaceme
+
+# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+
+@body
+
+![Slide image 17](assets/lect06c-mm_equation/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+# *&#8220;Typical&#8221; enzyme process*
+
+@body
+
+![Slide image 18](assets/lect06c-mm_equation/image_018.png)
+
+=== layout: section
+
+# The Michaelis-Menten Equation
+
+=== layout: one-panel
+@replaceme
+
+# *Enzyme Kinetics*
+
+@body
+
+![Slide image 19](assets/lect06c-mm_equation/image_019.png)
+
+- Substrate
+- Binding
+
+- Catalytic
+- Step
+
+- After forming the ES complex, ES can go backward k~-1~ or forward k~2~
+
+=== layout: one-panel
+
+# *Graph \[S\], \[P\], \[E\], and \[ES\] as a function of time*
+
+@body
+
+![Slide image 19](assets/lect06c-mm_equation/image_010.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Assumptions in Enzyme Kinetics*
+
+@body
+
+![Slide image 19](assets/lect06c-mm_equation/image_019.png)
+
+- k~-2~ insignificant
+  - \[P\] is low early in the reaction, we are looking at V~0~
+  - So, since \[P\] &#8776; 0 and,
+  - rate of E+P &#8594; ES, is also 0,
+  - so k~-2~ &#8776; 0
+
+=== layout: one-panel
+@replaceme
+
+# [*Michaelis-Menten Assumption #2\:*]{underline=true}
+
+@body
+
+- k~-2~ is insignificant
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect06c-mm_equation/image_020.png)
+
+- First, express the initial velocity (V~0~) in terms of
+- concentrations
+
+![Slide image 21](assets/lect06c-mm_equation/image_021.png)
+
+- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+
+![Slide image 22](assets/lect06c-mm_equation/image_022.png)
+
+=== layout: one-panel
+@replaceme
+
+# [*Michaelis-Menten Assumption #3\:*]{underline=true}
+
+@body
+
+- _quasi-Steady-state\:_
+- concentration of the enzyme-substrate complex \[ES\] is constant
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect06c-mm_equation/image_020.png)
+
+- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+
+![Slide image 22](assets/lect06c-mm_equation/image_022.png)
+
+- Assume [*steady state kinetics*]{underline=true}, where no change in \[ES\]
+
+![Slide image 23](assets/lect06c-mm_equation/image_023.png)
+
+- There we can set the above equations equal
+
+![Slide image 24](assets/lect06c-mm_equation/image_024.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect06c-mm_equation/image_020.png)
+
+- There we can the above equations equal
+
+![Slide image 24](assets/lect06c-mm_equation/image_024.png)
+
+- Rearranging the above equation gives\:
+
+![Slide image 25](assets/lect06c-mm_equation/image_025.png)
+
+- Then Michaelis-Menten defined a new constant\:
+
+![Slide image 26](assets/lect06c-mm_equation/image_026.png)
+
+- _Note\:_ K~M~ has units of concentration and is independent of enzyme and substrate concentrations
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect06c-mm_equation/image_020.png)
+
+- Rearranging the above equation gives\:
+
+![Slide image 26](assets/lect06c-mm_equation/image_025.png)
+
+- Then Michaelis-Menten defined a new constant\:
+
+![Slide image 27](assets/lect06c-mm_equation/image_027.png)
+
+- Combine equations and solve for \[ES\]\:
+
+![Slide image 28](assets/lect06c-mm_equation/image_028.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect06c-mm_equation/image_020.png)
+
+- Combine equations and solve for \[ES\]\:
+
+![Slide image 28](assets/lect06c-mm_equation/image_028.png)
+
+- Define Total enzyme
+- E~T~ = Bound enzyme ES + Free enzyme E
+
+![Slide image 29](assets/lect06c-mm_equation/image_029.png)
+
+- Substituting\:
+
+![Slide image 31](assets/lect06c-mm_equation/image_031.png)
+
+![Slide image 30](assets/lect06c-mm_equation/image_030.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect06c-mm_equation/image_020.png)
+
+- Substituting\:
+
+![Slide image 32](assets/lect06c-mm_equation/image_032.png)
+
+- Solve for \[ES\]\:
+
+![Slide image 33](assets/lect06c-mm_equation/image_033.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 33](assets/lect06c-mm_equation/image_020.png)
+
+- Solve for \[ES\]\:
+
+![Slide image 34](assets/lect06c-mm_equation/image_034.png)
+
+- Substitute our original equation with new \[ES\]
+
+![Slide image 35](assets/lect06c-mm_equation/image_035.png)
+
+- Maximum velocity, Vmax occurs when all enzyme is working,
+- \[E\]~T~ = \[ES\], thus\:
+
+![Slide image 36](assets/lect06c-mm_equation/image_036.png)
+
+- One last substitution yields\:
+
+![Slide image 37](assets/lect06c-mm_equation/image_037.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect06c-mm_equation/image_020.png)
+
+- *This is the Michaelis-Menten Equation\:*
+
+![Slide image 38](assets/lect06c-mm_equation/image_038.png)
+
+=== layout: section
+@replaceme
+
+# THE END

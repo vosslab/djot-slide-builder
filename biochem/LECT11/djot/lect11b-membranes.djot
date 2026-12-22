@@ -1,0 +1,523 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 11B*
+
+@body
+
+- Lipid Bilayer Membranes
+- Chapter 12
+- Dr. Neil Voss
+- April 23, 2026
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Contrast the geometry of fatty acids and phospholipids and relate shape to micelle vs bilayer formation.
+- Describe the general properties of biological membranes and why they are impermeable to ions and polar molecules.
+- Explain how chain length, cis-unsaturation, and temperature control membrane fluidity and Tm.
+- Describe the role of cholesterol in buffering fluidity of animal cell membranes.
+
+=== layout: section
+
+# In terms of their geometry, what is the difference between a fatty acid and a phospholipid? Can free fatty acids form a lipid bilayer membrane?
+
+=== layout: two-panels
+
+# *Fatty Acids vs. Phospholipids*
+
+@left
+
+![Slide image 1](assets/lect11b-membranes/image_001.jpg)
+
+@right
+
+![Slide image 2](assets/lect11b-membranes/image_002.jpg)
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 3](assets/lect11b-membranes/image_003.jpg)
+
+@right
+
+- *_Free Fatty Acids_* cannot form lipid bilayers
+- they do not have the correct shape
+- they form micelles instead, which are useful for cleaning dishes
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect11b-membranes/image_004.jpg)
+
+=== layout: section
+
+# Lipid Bilayer Membranes
+
+=== layout: two-panels
+
+
+@left
+
+- Phospholipids and glycolipids form [*lipid bilayers*]{underline=true} in aqueous solutions.
+- The formation of membranes is powered by the hydrophobic effect.
+
+@right
+
+![Slide image 5](assets/lect11b-membranes/image_005.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 6](assets/lect11b-membranes/image_006.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect11b-membranes/image_007.jpg)
+
+=== layout: one-panel
+
+# *Phospholipid Bilayer*
+
+@body
+
+![Slide image 8](assets/lect11b-membranes/image_008.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect11b-membranes/image_009.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Lipid Vesicles*
+
+@body
+
+![Slide image 10](assets/lect11b-membranes/image_010.jpg)
+
+- Liposomes, or lipid vesicles, are aqueous compartments enclosed by a lipid membrane.
+
+=== layout: one-panel
+
+# *Making Vesicles*
+
+@body
+
+![Slide image 11](assets/lect11b-membranes/image_011.jpg)
+
+- Liposomes, formed by sonicating a mixture of phospholipids in aqueous solution, may be useful as drug-delivery systems.
+
+=== layout: section
+
+# Properties of Lipid Bilayer Membranes
+
+=== layout: two-panels
+
+# *Membrane Properties*
+
+@left
+
+- Membranes are sheet-like structures, two molecules thick, that form closed boundaries.
+  - Membrane lipids are small amphipathic molecules that form closed bimolecular sheets that prevent the movement of polar or charged molecules.
+
+@right
+
+![Slide image 11](assets/lect11b-membranes/image_007.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+- Membranes are non-covalent assemblies.
+
+![Slide image 12](assets/lect11b-membranes/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+![Slide image 13](assets/lect11b-membranes/image_013.png)
+
+- Membranes are composed of lipids and proteins, either of which can be decorated with carbohydrates.
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+![Slide image 14](assets/lect11b-membranes/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+![Slide image 15](assets/lect11b-membranes/image_015.png)
+
+![Slide image 16](assets/lect11b-membranes/image_016.png)
+
+- signaling
+- molecule
+
+- signal transduction
+
+- Proteins mitigate impermeability of membranes
+  - allow movement of molecules and information across the cell membrane.
+
+- ATP
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+![Slide image 17](assets/lect11b-membranes/image_017.png)
+
+- Membranes are asymmetric
+  - outer surface is always different from inner surface.
+
+=== layout: one-panel
+@replaceme
+
+# *Membrane Properties*
+
+@body
+
+- Membranes are fluid structures.
+
+![Slide image 18](assets/lect11b-membranes/image_018.png)
+
+=== layout: section
+
+# Membrane Permeability
+
+=== layout: one-plus-two-panels
+
+# *Lipid Bilayers can be Impermeable*
+
+@left
+
+- The ability of small molecules to cross a membrane is a function of its hydrophobicity.
+- Indole is more soluble than tryptophan in membranes because it is uncharged.
+- Ions cannot cross membranes because of the energy cost of shedding their associated water molecules.
+
+@top-right
+
+![Slide image 19](assets/lect11b-membranes/image_019.jpg)
+
+@bottom-right
+
+![Slide image 20](assets/lect11b-membranes/image_020.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 21](assets/lect11b-membranes/image_021.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect11b-membranes/image_022.jpg)
+
+=== layout: section
+
+# Membrane Fluidity
+
+=== layout: two-panels
+
+# *Melting Points*
+
+@left
+
+![Slide image 23](assets/lect11b-membranes/image_023.png)
+
+@right
+
+- Why does _cis-oleate_ (-22&#176;C) have a _lower_ melting point (more floppy) than _stearate_? (+58&#176;C)
+  - they have the same number of carbons.
+- How would you expect the melting point of _trans-_oleate to compare with _cis-_oleate?
+
+=== layout: one-panel
+
+# *Membrane Fluidity*
+
+@body
+
+- If you were designing a [*loose and floppy bilayer*]{underline=true}, what type of fatty acids would you use?
+
+- If you were designing a [*stiff and thick bilayer*]{underline=true}, what type of fatty acids would you use?
+
+=== layout: one-panel
+
+# *Melting Point and Fluidity*
+
+@body
+
+- If a membrane has a higher melting point, it takes more energy for the molecules to become fluid, so it would be more stiff or solid
+
+- If a membrane has a lower melting point, it takes less energy for the molecules to become fluid, so it would be more floppy or loose
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 24](assets/lect11b-membranes/image_024.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect11b-membranes/image_025.jpg)
+
+- *(b) Membrane fluidity*
+
+- *Fluid*
+
+- *Unsaturated hydrocarbon*
+- *tails with kinks*
+
+- *Viscous*
+
+- *Saturated hydro-*
+- *carbon tails*
+
+- Fig. 7-5b
+
+=== layout: one-panel
+
+# *Like Butter*
+
+@body
+
+![Slide image 26](assets/lect11b-membranes/image_026.jpg)
+
+=== layout: one-panel
+
+# *Membrane Fluidity*
+
+@body
+
+- Membrane processes depend on the fluidity of the membrane.
+- The temperature at which a membrane transitions from being highly ordered to very fluid is called the melting temperature, Tm.
+- The melting temperature is dependent on the length of the fatty acids in the membrane lipid and the degree of cis unsaturation.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect11b-membranes/image_027.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 28](assets/lect11b-membranes/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect11b-membranes/image_029.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect11b-membranes/image_030.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Random movements*
+
+@body
+
+![Slide image 31](assets/lect11b-membranes/image_031.jpg)
+
+- *(a) Movement of phospholipids*
+
+- *Lateral movement*
+- *(10**^7^* *times per second)*
+
+- *Flip-flop*
+- *(once per month)*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect11b-membranes/image_032.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Phospholipid Scamblase*
+
+@body
+
+![Slide image 33](assets/lect11b-membranes/image_033.png)
+
+- Scramblase is a protein that flips phospholipids in membrane
+
+=== layout: one-panel
+
+# *Photobleaching*
+
+@body
+
+- Fluorescence recovery after photobleaching (FRAP) is a technique that allows the measurement of lateral mobility of membrane components.
+- A membrane component is attached to a fluorescent molecule. On a very small portion of the membrane, the dye is subsequently destroyed by high-intensity light, thereby bleaching a portion of the membrane.
+- The mobility of the fluorescently labeled component is a function of how rapidly the bleached area recovers fluorescence.
+- Lateral diffusion of proteins depends on whether they are attached to other cellular or extracellular components.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 34](assets/lect11b-membranes/image_034.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 35](assets/lect11b-membranes/image_035.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 36](assets/lect11b-membranes/image_036.jpg)
+
+=== layout: section
+
+# Role of Cholesterol
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 37](assets/lect11b-membranes/image_037.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 38](assets/lect11b-membranes/image_038.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 39](assets/lect11b-membranes/image_039.png)
+
+![Slide image 39](assets/lect11b-membranes/image_039.png)
+
+![Slide image 39](assets/lect11b-membranes/image_026.jpg)
+
+- [more]{color=#006C3B}
+- [fluid]{color=#006C3B}
+
+- [more]{color=#006C3B}
+- [rigid]{color=#006C3B}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 40](assets/lect11b-membranes/image_040.jpg)
+
+- *Cholesterol*
+
+- Cholesterol within the lipid bilayer membrane
+- Cholesterol helps to maintain proper membrane fluidity in membranes in animals.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 41](assets/lect11b-membranes/image_041.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- An animal cell membrane will be more fluid at room temperature if it contains
+  - A) more cholesterol.
+  - B) longer chain fatty acids.
+  - C) more cis-unsaturated and polyunsaturated fatty acids.
+  - D) more trans-unsaturated fatty acids.
+  - E) any of the above
+
+- [Answer\: C]{color=red}
+
+=== layout: one-panel
+
+# *Summary Points*
+
+@body
+
+- Phospholipids and glycolipids form bilayers driven by the hydrophobic effect; free fatty acids form micelles instead.
+- Liposomes are closed lipid vesicles made by sonication and useful for drug delivery.
+- Membranes are sheet-like, non-covalent, asymmetric, fluid assemblies of lipids and proteins.
+- Ions cannot cross membranes because the desolvation energy cost is too high.
+- Longer and more saturated fatty acids raise Tm and stiffen membranes; cis double bonds lower Tm and increase fluidity.
+- Phospholipids diffuse laterally very rapidly but flip-flop across leaflets only rarely; scramblase catalyzes flipping and FRAP measures lateral mobility.
+- Cholesterol intercalates between lipid tails and keeps animal membranes at a moderate fluidity across a range of temperatures.
+
+=== layout: section
+@replaceme
+
+# THE END

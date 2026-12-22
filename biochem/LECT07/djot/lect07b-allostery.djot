@@ -1,0 +1,568 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 7B*
+
+@body
+
+- Allosteric Enzymes
+- Chapter 8
+- Dr. Neil Voss
+- March 19, 2026
+
+=== layout: section
+
+# Feedback Inhibition
+
+=== layout: one-panel
+
+# *Feedback Inhibition*
+
+@body
+
+- In *feedback inhibition*, the end product of a metabolic pathway shuts down the pathway
+- Feedback inhibition prevents a cell from wasting chemical resources by synthesizing more product than is needed
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect07b-allostery/image_001.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Feedback Inhibition*
+
+@body
+
+- The goal of this hypothetical metabolic pathway is to produce chemical D from A.
+
+- [Enzyme regulation by negative feedback inhibition is similar to the thermostat example. As an enzyme's product accumulates, it turns off the enzyme just as heat causes a thermostat to turn off the production of heat.]{color=#000099}
+
+- B and C are intermediates.
+
+- The next several slides will show how feedback inhibition regulates the amount of D produced.
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- Enzyme 1 is structured in a way that causes it to interact with D. When the amount of D increases, the enzyme stops functioning.
+
+- C and D will decrease because
+- &#8226; B is needed to produce C and
+- &#8226; C is needed to produce D.
+
+- The amount of B in the cell will decrease if enzyme 1 is inhibited.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- When the amount of D drops, enzyme 1 will no longer be inhibited by it.
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- B, C, and D can now be synthesized.
+
+=== layout: one-panel
+@replaceme
+
+# *Feedback Inhibition*
+
+@body
+
+- enzyme 1
+
+- enzyme 2
+
+- enzyme 3
+
+- A
+
+- B
+
+- C
+
+- D
+
+- As D begins to increase, it inhibits enzyme 1 again and the cycle repeats itself.
+
+=== layout: one-panel
+
+# Figure 8.UN06
+
+@body
+
+![Slide image 2](assets/lect07b-allostery/image_002.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# Figure 8.21
+
+@body
+
+![Slide image 3](assets/lect07b-allostery/image_003.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Allosteric enzymes (Non M&#8211;M enzymes)
+
+=== layout: one-panel
+@replaceme
+
+# *Committed Step*
+
+@body
+
+![Slide image 4](assets/lect07b-allostery/image_004.png)
+
+- The conversion of A to B is the committed step,
+- because once this occurs B is committed to being converted into F.
+  - Allosteric enzymes catalyze the committed step of metabolic pathways.
+  - Michaelis-Menten enzymes facilitate the remaining steps.
+
+=== layout: one-panel
+@replaceme
+
+# *Committed Step*
+
+@body
+
+- A
+
+- B
+
+- C
+
+- D
+
+- E
+
+- F
+
+=== layout: one-panel
+@replaceme
+
+# *Enzyme Catalyzed*
+
+@body
+
+- A
+
+- B
+
+- C
+
+- D
+
+- E
+
+- F
+
+- e~1~
+
+- e~2~
+
+- e~3~
+
+- e~4~
+
+- e~5~
+
+=== layout: one-panel
+@replaceme
+
+# *Too Much Product F inhibits enzyme e**~1~*
+
+@body
+
+- A
+
+- B
+
+- C
+
+- D
+
+- E
+
+- F
+
+- e~1~
+
+- e~2~
+
+- e~3~
+
+- e~4~
+
+- e~5~
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- A
+
+- B
+
+- C
+
+- D
+
+- E
+
+- F
+
+- e~1~
+
+- e~2~
+
+- e~3~
+
+- e~4~
+
+- e~5~
+
+- *No More Product F enzyme e**~1~* *is active again*
+
+=== layout: one-panel
+@replaceme
+
+# *Feedback Inhibition*
+
+@body
+
+![Slide image 5](assets/lect07b-allostery/image_005.png)
+
+- The amount of F synthesized can be regulated by feedback inhibition.
+- The pathway product F inhibits enzyme e~1~ by binding to a regulatory site on the enzyme that is distinct from the active site.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect07b-allostery/image_006.jpg)
+
+- The regulation of metabolic pathways can be quite complex.
+- Allosteric enzymes may be inhibited or stimulated by several regulatory molecules.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect07b-allostery/image_007.jpg)
+
+=== layout: section
+
+# Properties of Allosteric Enzymes
+
+=== layout: one-panel
+
+# *Properties of Allosteric Enzymes*
+
+@body
+
+- Show sigmoidal kinetics
+- Activity is regulated by effector molecules and conformational changes
+  - T state, &#8220;Tense&#8221; &#8211; low activity, low affinity
+  - R state, &#8220;Relaxed&#8221; &#8211; high activity, high affinity
+
+=== layout: one-panel
+@replaceme
+
+# *Hemoglobin binds oxygen cooperatively*
+
+@body
+
+![Slide image 8](assets/lect07b-allostery/image_008.jpg)
+
+- 4 subunits each bind oxygen
+- protein undergoes conformation change
+
+=== layout: two-panels
+@replaceme
+
+# *Cooperative binding*
+
+@left
+
+![Slide image 9](assets/lect07b-allostery/image_009.jpg)
+
+@right
+
+- Cooperative\:
+  - a form of allosteric binding within a multi-subunit protein
+  - one ligand binds and others follow more rapidly
+
+=== layout: two-panels
+@replaceme
+
+# *Allosteric ligand binding*
+
+@left
+
+![Slide image 10](assets/lect07b-allostery/image_010.png)
+
+@right
+
+- Allosteric\: &#8220;other site&#8221;
+  - binding in one location affects binding of 2nd ligand at another site
+  - ligands can be identical or different
+
+=== layout: one-panel
+@replaceme
+
+# [*Hyperbolic Curve*]{color=#729FCF}
+
+@body
+
+![Slide image 11](assets/lect07b-allostery/image_011.jpg)
+
+- [*Sigmoid Curve*]{color=#D62E4E}
+
+- The reaction velocity of allosteric enzymes displays a [*sigmoidal (S-curve)*]{underline=true} relationship to substrate concentration.
+
+=== layout: one-panel
+@replaceme
+
+# *Allosteric Regulation*
+
+@body
+
+- Allosteric [*regulators*]{underline=true} disrupt the R<->T equilibrium when they bind the enzyme.
+  - [*Inhibitors*]{underline=true} stabilize the T state
+  - [*activators*]{underline=true} stabilize the R state.
+- The disruption of the T<->R equilibrium by [*substrates*]{underline=true} is called the [*homotropic*]{underline=true} effect.
+- The disruption of the T<->R equilibrium by [*regulators*]{underline=true} is called the [*heterotrophic*]{underline=true} effect.
+
+=== layout: one-panel
+@replaceme
+
+# *Positive Homotropic Effect*
+
+@body
+
+- [Substrate]{color=#990000} binds one active site and changes other active sites to bind more [substrate]{color=#990000}
+- also known as [*Cooperative Binding*]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+# *Positive Heterotropic Effect*
+
+@body
+
+- [Ligand]{color=#006600} binds distant site and changes active site to bind MORE [substrate]{color=#990000}
+- This [ligand]{color=#006600} would be an activator.
+
+=== layout: one-panel
+@replaceme
+
+# *Negative Heterotropic Effect*
+
+@body
+
+- [Ligand]{color=#006600} binds distant site and changes active site to bind LESS [substrate]{color=#990000}
+- This [ligand]{color=#006600} would be an inhibitor.
+
+=== layout: one-panel
+
+# *First Step in Pyrimidine Synthesis*
+
+@body
+
+![Slide image 12](assets/lect07b-allostery/image_012.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 13](assets/lect07b-allostery/image_013.jpg)
+
+- [CTP Stabilizes]{color=#E16173}
+- [T state]{color=#E16173}
+
+- [ATP Stabilizes]{color=#729FCF}
+- [R state]{color=#729FCF}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect07b-allostery/image_014.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Properties of Allosteric Enzymes*
+
+@body
+
+- All allosteric enzymes display quaternary structure with multiple active sites and regulatory sites.
+- Two popular models\:
+  - [*Concerted model*]{color=blue}
+    - flip from T to R state is all or nothing.
+    - also called Symmetry or MWC model
+  - [*Sequential model*]{color=#E16173}
+    - individual subunits flip sequentially
+    - also called Induced fit or KNF model
+
+=== layout: section
+
+# [Concerted]{color=blue} [Model]{color=blue}
+
+=== layout: one-panel
+@replaceme
+
+# *Concerted Model*
+
+@body
+
+- One model that explains the behavior of allosteric enzymes is the concerted model.
+- Features of the concerted model\:
+  - The enzyme exists into two different quaternary structures, designated T(tense) and R (relaxed).
+  - T and R are in equilibrium, with T being the more stable state.
+  - The R state is enzymatically more active than the T state.
+  - [All active sites must be in the same state.]{color=#990000}
+
+=== layout: one-panel
+
+# *Concerted model*
+
+@body
+
+![Slide image 15](assets/lect07b-allostery/image_015.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Concerted model*
+
+@body
+
+![Slide image 16](assets/lect07b-allostery/image_016.jpg)
+
+- slow reaction
+- rate
+
+- fast reaction
+- rate
+
+=== layout: section
+@replaceme
+
+# [Sequential]{color=#D62E4E} [Model]{color=#D62E4E}
+
+=== layout: one-panel
+@replaceme
+
+# *Sequential Model*
+
+@body
+
+- The sequential model for allosteric enzymes proposes that subunits undergo sequential changes in structure.
+
+![Slide image 17](assets/lect07b-allostery/image_017.jpg)
+
+=== layout: stacked-panels
+
+# *Sequential model*
+
+@top
+
+![Slide image 17](assets/lect07b-allostery/image_017.jpg)
+
+@bottom
+
+![Slide image 18](assets/lect07b-allostery/image_018.jpg)
+
+=== layout: one-panel
+
+# *Sequential model free energy of binding*
+
+@body
+
+![Slide image 19](assets/lect07b-allostery/image_019.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- So&#8230; which model is better Concerted or Sequential?
+
+- BOTH
+
+=== layout: one-panel
+
+# *Both models equally provide a good fit to the data*
+
+@body
+
+![Slide image 20](assets/lect07b-allostery/image_020.jpg)
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -1,0 +1,636 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 9D*
+
+@body
+
+- Nucleic Acids
+- Chapter 11
+- Dr. Neil Voss
+- April 9, 2026
+
+=== layout: one-panel
+
+# *Learning Objectives*
+
+@body
+
+- Describe nucleic acid primary structure and phosphodiester linkage.
+- Explain strand directionality and 5&prime; to 3&prime; notation.
+- Relate base pairing to DNA stability and melting temperature.
+- Identify key features of B-form DNA and compare to A- and Z-forms.
+
+=== layout: section
+
+# *Polymer Structure*
+
+=== layout: two-panels
+@replaceme
+
+# *DNA Molecules are Very Long and Have Directionality*
+
+@left
+
+![Slide image 1](assets/lect09d-nucleic_acids_3-polymers/image_001.png)
+
+@right
+
+- Nucleic acid chains are presented by abbreviations such as  pApGpCpT, pAGCT or more simply `AGCT`.
+- Nucleic acid chains have directionality in that the two ends are different.
+- One end has a phosphoryl group attached to the 5&prime; carbon atom of the sugar and one end has a free hydroxyl attached to the 3&prime; carbon of the sugar.
+- Nucleic acid chains are written in the 5&prime; to 3&prime; direction.
+- DNA molecules can be extremely long, some consisting of more than 1 billion nucleotides in length.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect09d-nucleic_acids_3-polymers/image_002.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect09d-nucleic_acids_3-polymers/image_003.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Nucleic Acids*
+
+@body
+
+- Primary Structure
+  - Phosphodiester bonds
+  - 3&prime; vs. 5&prime; end
+
+![Slide image 4](assets/lect09d-nucleic_acids_3-polymers/image_004.png)
+
+![Slide image 5](assets/lect09d-nucleic_acids_3-polymers/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *DNA/RNA polymerization*
+
+@body
+
+- DNA and RNA sythesis is template-driven
+- &#8220;Polymerase&#8221; enzymes catalyze condensation (water-removing) reactions
+- Also requires high-energy precursors (ATP, etc.) and divalent cations (Mg^2+^)
+
+![Slide image 6](assets/lect09d-nucleic_acids_3-polymers/image_006.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 7](assets/lect09d-nucleic_acids_3-polymers/image_007.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect09d-nucleic_acids_3-polymers/image_008.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 9](assets/lect09d-nucleic_acids_3-polymers/image_009.jpg)
+
+=== layout: section
+
+# Base Pairing
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 10](assets/lect09d-nucleic_acids_3-polymers/image_010.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Base Pairing*
+
+@body
+
+![Slide image 11](assets/lect09d-nucleic_acids_3-polymers/image_011.jpg)
+
+- Standard base pairs
+- 1 base pair M*~r~* = \~640
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 12](assets/lect09d-nucleic_acids_3-polymers/image_012.jpg)
+
+=== layout: section
+
+# Special Base Pairing
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect09d-nucleic_acids_3-polymers/image_013.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 14](assets/lect09d-nucleic_acids_3-polymers/image_014.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect09d-nucleic_acids_3-polymers/image_015.jpg)
+
+=== layout: one-panel
+
+# *Inosine in Biology*
+
+@body
+
+![Slide image 16](assets/lect09d-nucleic_acids_3-polymers/image_016.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 17](assets/lect09d-nucleic_acids_3-polymers/image_017.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 18](assets/lect09d-nucleic_acids_3-polymers/image_018.jpg)
+
+=== layout: section
+
+# Base Pairing\: DNA Melting
+
+=== layout: one-panel
+
+# *Nucleic Acid Chemistry*
+
+@body
+
+![Slide image 19](assets/lect09d-nucleic_acids_3-polymers/image_019.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 20](assets/lect09d-nucleic_acids_3-polymers/image_020.jpg)
+
+=== layout: two-panels
+
+# *UV Absorption of DNA*
+
+@left
+
+![Slide image 21](assets/lect09d-nucleic_acids_3-polymers/image_021.png)
+
+@right
+
+- The rings in nucleic acid bases strongly absorb UV light.
+- Absorbance can be used to determine the concentration
+  - One A260 unit is the amount of nucleic acid contained in 1 mL and producing an OD of 1.
+  - 1 A260 dsDNA = 50 &#181;g/ml
+  - 1 A260 ssDNA = 33 &#181;g/ml
+  - 1 A260 ssRNA = 40 &#181;g/ml
+- It is also possible to measure the purity of biomolecules by ratio of absorbance at 280nm and 260nm.
+  - The A260/A280 ratio provides an indication of protein contamination in nucleic acid isolates and less commonly, nucleic acid contamination in protein isolates
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect09d-nucleic_acids_3-polymers/image_022.png)
+
+- UV absorption - easiest way to detect DNA
+- Ratio of 260/280
+  - Pure DNA =1.8;
+  - Pure RNA = 2.0
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23](assets/lect09d-nucleic_acids_3-polymers/image_023.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Melting Temp*
+
+@body
+
+![Slide image 23](assets/lect09d-nucleic_acids_3-polymers/image_012.jpg)
+
+![Slide image 24](assets/lect09d-nucleic_acids_3-polymers/image_024.png)
+
+- Which line corresponds to mostly G-C sequence
+- A. cyan/blue, \~83&#176;C
+- B. magenta/red, \~85C
+
+=== layout: two-panels
+
+# *Melting Temp*
+
+@left
+
+![Slide image 24](assets/lect09d-nucleic_acids_3-polymers/image_024.png)
+
+@right
+
+![Slide image 25](assets/lect09d-nucleic_acids_3-polymers/image_025.jpg)
+
+=== layout: section
+
+# *Helical Structure*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 26](assets/lect09d-nucleic_acids_3-polymers/image_026.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect09d-nucleic_acids_3-polymers/image_027.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 28](assets/lect09d-nucleic_acids_3-polymers/image_028.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *B-Form DNA*
+
+@body
+
+- Watson-Crick, 1953
+- Wilkins and Franklin X-ray
+- Features
+  - Helix
+  - Antiparallel
+  - Complementary bases
+  - Base stacking and H-bonds
+  - Major and minor grooves
+
+![Slide image 29](assets/lect09d-nucleic_acids_3-polymers/image_029.png)
+
+![Slide image 30](assets/lect09d-nucleic_acids_3-polymers/image_030.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *B&#8211;Form DNA*
+
+@body
+
+![Slide image 31](assets/lect09d-nucleic_acids_3-polymers/image_031.png)
+
+![Slide image 32](assets/lect09d-nucleic_acids_3-polymers/image_032.png)
+
+- [10.5 bp per turn]{color=#333399}
+- [36 Angstroms per turn]{color=#333399}
+- [makes very long strings]{color=#333399}
+
+![Slide image 33](assets/lect09d-nucleic_acids_3-polymers/image_033.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Possible Nucleic Acid 2&#176; Structures*
+
+@body
+
+![Slide image 34](assets/lect09d-nucleic_acids_3-polymers/image_034.jpg)
+
+- A
+
+- B
+
+- Z
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 35](assets/lect09d-nucleic_acids_3-polymers/image_035.jpg)
+
+=== layout: one-panel
+
+# *Helical Properties*
+
+@body
+
+![Slide image 36](assets/lect09d-nucleic_acids_3-polymers/image_036.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 37](assets/lect09d-nucleic_acids_3-polymers/image_037.png)
+
+![Slide image 38](assets/lect09d-nucleic_acids_3-polymers/image_038.png)
+
+- The double helix can also form Z DNA. Z DNA is left-handed and the backbone is zigzagged, accounting for the name &#8220;Z DNA.&#8221;
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 39](assets/lect09d-nucleic_acids_3-polymers/image_039.jpg)
+
+- Z-form goes
+- backwards
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 40](assets/lect09d-nucleic_acids_3-polymers/image_040.jpg)
+
+=== layout: section
+@replaceme
+
+# *Helical Structure\:* *Base Stacking*
+
+=== layout: one-panel
+
+# *Stacking VDW Interactions*
+
+@body
+
+![Slide image 41](assets/lect09d-nucleic_acids_3-polymers/image_041.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 42](assets/lect09d-nucleic_acids_3-polymers/image_042.jpg)
+
+=== layout: one-panel
+
+# *Ethidium Bromide*
+
+@body
+
+![Slide image 43](assets/lect09d-nucleic_acids_3-polymers/image_043.jpg)
+
+=== layout: section
+
+# *Helical Structure\:* *Grooves*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 43](assets/lect09d-nucleic_acids_3-polymers/image_037.png)
+
+![Slide image 44](assets/lect09d-nucleic_acids_3-polymers/image_044.png)
+
+- DNA in the B form has a major groove and a minor groove.
+- The presence of the grooves allows access to the hydrogen-bonding capabilities of the exposed bases.
+- The hydrogen bonding capability provides a means of sequence-specific interactions between DNA and the molecules it must interact with in the processes of replication and transcription.
+
+=== layout: one-panel
+
+# *Helical grooves*
+
+@body
+
+![Slide image 45](assets/lect09d-nucleic_acids_3-polymers/image_045.png)
+
+=== layout: two-panels
+
+
+@left
+
+![Slide image 46](assets/lect09d-nucleic_acids_3-polymers/image_046.png)
+
+@right
+
+![Slide image 47](assets/lect09d-nucleic_acids_3-polymers/image_047.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 48](assets/lect09d-nucleic_acids_3-polymers/image_048.jpg)
+
+=== layout: two-panels
+@replaceme
+
+# *Nucleic Acid-Protein Interactions*
+
+@left
+
+![Slide image 49](assets/lect09d-nucleic_acids_3-polymers/image_049.png)
+
+@right
+
+- [Lambda repressor protein bound to a lambda operator DNA sequence.]{color=#333399}
+
+- _Sequence-specific DNA-binding proteins generally interact with the_ [_major groove_]{underline=true} _of B-DNA, because it exposes_ [_more functional groups_]{underline=true} _that identify a base pair._
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following best describes the [structural backbone]{color=red} of DNA helix?
+
+- A) &#8211;base &#8211;sugar &#8211;base &#8211;sugar &#8211;
+- B) &#8211;base &#8211;phosphate &#8211;base &#8211;phosphate &#8211;
+- C) &#8211;base &#8211;phosphate &#8211;sugar &#8211;base -phosphate &#8211;sugar &#8211;
+- D) &#8211;phosphate &#8211;sugar &#8211;phosphate &#8211;sugar &#8211;
+- E) &#8211;phosphate &#8211;phosphate &#8211;sugar -phosphate &#8211;phosphate &#8211;sugar &#8211;
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 49](assets/lect09d-nucleic_acids_3-polymers/image_008.jpg)
+
+=== layout: multiple-choice
+@replaceme
+
+@question
+
+Which of the following most accurately describes the charge state of DNA under physiological conditions?
+
+- A) Roughly uniformly [*positively (+) charged*]{color=blue} along its length
+- B) Roughly uniformly [*negatively (&#8211;) charged*]{color=red} along its length
+- C) Roughly uniformly [*uncharged*]{color=#333333} along its length
+- D) Heterogeneously charged, with some regions [*positive (+)*]{color=blue} and some regions [*negative (&#8211;)*]{color=red}
+- E) Heterogeneously charged, with some regions [*positive (+)*]{color=blue} and some regions [*neutral*]{color=#333333}
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: two-panels
+@replaceme
+
+# *Negatively Charged Backbone*
+
+@left
+
+![Slide image 50](assets/lect09d-nucleic_acids_3-polymers/image_050.png)
+
+@right
+
+![Slide image 51](assets/lect09d-nucleic_acids_3-polymers/image_051.png)
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+- &#8211;
+
+=== layout: one-panel
+@replaceme
+
+# *Metal ions*
+
+@body
+
+![Slide image 52](assets/lect09d-nucleic_acids_3-polymers/image_052.png)
+
+- 116 magnesium ions (Mg^2+^) and 88 monovalent cations (K^+^, Na^+^) in the 50S ribosome
+
+=== layout: one-panel
+
+# *Challenge Question*
+
+@body
+
+- Draw the nucleobases of adenine and thymine hydrogen bonding
+  - as they would be in B-form DNA double helix
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 53](assets/lect09d-nucleic_acids_3-polymers/image_053.png)
+
+- Where is the major groove? A. top B. bottom
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 54](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
+
+- [Major Groove]{color=red}
+
+- [Minor Groove]{color=red}
+
+- Circle any hydrogen bond donors (3)
+- Put a square around any
+- hydrogen bond acceptors (5)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 54](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
+
+- [Major Groove]{color=red}
+
+- [Minor Groove]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+# *G-C Version*
+
+@body
+
+![Slide image 55](assets/lect09d-nucleic_acids_3-polymers/image_055.png)
+
+- [Major Groove]{color=red}
+
+- [Minor Groove]{color=red}
+
+=== layout: one-panel
+
+# *Summary*
+
+@body
+
+- DNA strands have directionality with 5&prime; phosphate and 3&prime; hydroxyl ends.
+- Polymerization is enzyme-driven and requires high-energy nucleotides.
+- Base pairing follows A-T and G-C; GC content increases melting temperature.
+- DNA absorbs UV light at 260 nm, used for concentration and purity measurement.
+- B-DNA is antiparallel, helical, and contains major and minor grooves.
+- Proteins recognize DNA primarily through the major groove.
+
+=== layout: section
+@replaceme
+
+# THE END
