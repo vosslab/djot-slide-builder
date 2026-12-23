@@ -1,0 +1,795 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# *Lecture 1B*
+
+@body
+
+- Biochemistry of Life
+- Chapter 1
+- Dr. Neil Voss
+- Thursday, January 21, 2027
+
+=== layout: section
+
+# Review of Organic Chemistry
+
+=== layout: one-panel
+
+# *Things Learned in Organic Chemistry*
+
+@body
+
+![Slide image 1](assets/lect01b-ch1-biochem_life/image_001.png)
+
+=== layout: one-panel
+
+# *How Organic Chemistry Reactions Work*
+
+@body
+
+![Slide image 2](assets/lect01b-ch1-biochem_life/image_002.png)
+
+=== layout: one-panel
+
+# *Alright, let's start some biochemistry*
+
+@body
+
+![Slide image 3](assets/lect01b-ch1-biochem_life/image_003.png)
+
+=== layout: two-panels
+
+# *Biochemistry Units*
+
+@left
+
+- Molecular Design of Life
+  - Proteins
+  - Enzymes and Kinetics
+  - Carbohydrate, Lipids, and Nucleic Acids
+  - Cell Membranes
+
+@right
+
+- Transducing and Storing Energy
+  - Sugar metabolism
+  - Photosynthesis
+  - Amino acid, Nucleic acid, and Fatty acid metabolism
+
+=== layout: section
+
+# What are the four most common elements of life?
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect01b-ch1-biochem_life/image_004.png)
+
+=== layout: six-panels
+
+# How many and in what shape does carbon make bonds?
+
+@top-left
+
+![Slide image 6](assets/lect01b-ch1-biochem_life/image_006.png)
+
+![Slide image 12](assets/lect01b-ch1-biochem_life/image_012.png)
+
+@top-center
+
+![Slide image 11](assets/lect01b-ch1-biochem_life/image_011.png)
+
+![Slide image 9](assets/lect01b-ch1-biochem_life/image_009.png)
+
+![Slide image 8](assets/lect01b-ch1-biochem_life/image_008.png)
+
+@top-right
+
+![Slide image 13](assets/lect01b-ch1-biochem_life/image_013.png)
+
+![Slide image 10](assets/lect01b-ch1-biochem_life/image_010.png)
+
+![Slide image 5](assets/lect01b-ch1-biochem_life/image_005.png)
+
+@bottom-left
+
+![Slide image 15](assets/lect01b-ch1-biochem_life/image_015.png)
+
+![Slide image 14](assets/lect01b-ch1-biochem_life/image_014.png)
+
+@bottom-center
+
+![Slide image 7](assets/lect01b-ch1-biochem_life/image_007.png)
+
+@bottom-right
+
+Top left, center, and right are Rows 1, 2, and 3. Bottom left is Row 4; bottom center is the extra model.
+
+=== layout: six-panels
+
+# How many and in what shape does carbon make bonds?
+
+@top-left
+
+![Slide image 6](assets/lect01b-ch1-biochem_life/image_006.png)
+
+![Slide image 12](assets/lect01b-ch1-biochem_life/image_012.png)
+
+@top-center
+
+![Slide image 11](assets/lect01b-ch1-biochem_life/image_011.png)
+
+![Slide image 9](assets/lect01b-ch1-biochem_life/image_009.png)
+
+![Slide image 8](assets/lect01b-ch1-biochem_life/image_008.png)
+
+@top-right
+
+![Slide image 13](assets/lect01b-ch1-biochem_life/image_013.png)
+
+![Slide image 10](assets/lect01b-ch1-biochem_life/image_010.png)
+
+![Slide image 5](assets/lect01b-ch1-biochem_life/image_005.png)
+
+@bottom-left
+
+![Slide image 15](assets/lect01b-ch1-biochem_life/image_015.png)
+
+![Slide image 14](assets/lect01b-ch1-biochem_life/image_014.png)
+
+@bottom-center
+
+![Slide image 7](assets/lect01b-ch1-biochem_life/image_007.png)
+
+@bottom-right
+
+*Top row from left*\
+*1, 5* double/triple bonds\
+*2, 4* carbanions\
+*8* all single bonds
+
+=== layout: section
+
+# Properties of the main four (4) elements in biology
+
+=== layout: section
+
+# What do we know about Carbon?
+
+=== layout: two-panels
+@replaceme
+
+# *The element* [*Carbon*]{underline=true}
+
+@left
+
+- Almost always make [four]{underline=true} bonds
+- Forms several different allotropes
+  - a) Diamond
+  - b) Graphite
+  - d) Bucky ball
+  - h) carbon nanotube
+
+@right
+
+![Slide image 16](assets/lect01b-ch1-biochem_life/image_016.png)
+
+![Slide image 17](assets/lect01b-ch1-biochem_life/image_017.png)
+
+=== layout: two-panels
+
+# *The element* [*Carbon*]{underline=true}
+
+@left
+
+- Almost always make [four]{underline=true} bonds
+- 98.9% is ^12^C; 1.07% is ^13^C.
+- ^14^C is used for &#8220;carbon dating&#8221;
+  - Atmosphere contains constant amount of ^14^C
+  - Plants take up ^14^C from the air
+  - Dead things contain no ^14^C
+  - Amount of ^14^C tells how long ago something died
+
+@right
+
+![Slide image 17](assets/lect01b-ch1-biochem_life/image_017.png)
+
+=== layout: section
+
+# What do we know about Nitrogen?
+
+=== layout: two-panels
+@replaceme
+
+# *The element* [*Nitrogen*]{underline=true}
+
+@left
+
+- Makes [three]{underline=true} bonds
+- 99.6% of all nitrogen is ^14^N
+- 78.0% of the atmosphere is nitrogen
+- Essential building block of amino and nucleic acids
+
+@right
+
+![Slide image 18](assets/lect01b-ch1-biochem_life/image_018.png)
+
+=== layout: section
+
+# What do we know about Oxygen?
+
+=== layout: two-panels
+@replaceme
+
+# *The element* [*Oxygen*]{underline=true}
+
+@left
+
+- Makes [two]{underline=true} bonds
+- 99.76% of oxygen is ^16^O
+  - ^18^O comprises 0.201%
+- Component of water
+- 21.0% of atmosphere
+- The chemistry of oxygen is important for respiration and photosynthesis
+
+@right
+
+![Slide image 19](assets/lect01b-ch1-biochem_life/image_019.png)
+
+=== layout: section
+
+# What do we know about Hydrogen?
+
+=== layout: one-panel
+@replaceme
+
+# *The element* [*Hydrogen*]{underline=true}
+
+@body
+
+- Makes a [single]{underline=true} bond
+- 99.985% of hydrogen is ^1^H
+  - ^2^H, deuterium, 0.015%
+  - ^3^H, tritium, < 0.001%
+- Forms weaker &#8220;hydrogen bonds&#8221;
+
+![Slide image 20](assets/lect01b-ch1-biochem_life/image_020.png)
+
+![Slide image 21](assets/lect01b-ch1-biochem_life/image_021.png)
+
+=== layout: section
+
+# What are the other most common elements of life? If you take a human body and separate out all of the elements which ones are most common?
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 22](assets/lect01b-ch1-biochem_life/image_022.jpg)
+
+=== layout: section
+
+# What are the four (4) key classes of biological macromolecules?
+
+=== layout: section
+
+# (1) PROTEINS
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect01b-ch1-biochem_life/image_023.jpg)
+
+=== layout: section
+
+# (2) NUCLEIC ACIDS
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect01b-ch1-biochem_life/image_024.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect01b-ch1-biochem_life/image_025.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect01b-ch1-biochem_life/image_026.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 27](assets/lect01b-ch1-biochem_life/image_027.jpg)
+
+=== layout: section
+
+# (3) SUGARS
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect01b-ch1-biochem_life/image_028.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect01b-ch1-biochem_life/image_029.jpg)
+
+=== layout: section
+
+# (4) LIPIDS
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 30](assets/lect01b-ch1-biochem_life/image_030.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect01b-ch1-biochem_life/image_031.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect01b-ch1-biochem_life/image_032.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 33](assets/lect01b-ch1-biochem_life/image_033.jpg)
+
+=== layout: one-panel
+@replaceme
+
+# *Which Macromolecule?*
+
+@body
+
+- [Carbohydrates]{color=#E8A202} (sugar) have about the same number of oxygens as carbons &#8211; base unit of CH~2~O
+- [Proteins]{color=blue} always have a nitrogen (amino&#8594;NH~3~^+^) and also look for the carboxyl groups (acid&#8594;COO^&#8211;^) and common side chains
+- [Nucleic acids]{color=#F10D0C} have carbon rings with nitrogens in the ring.
+- [Lipids]{color=green} are mostly carbon and hydrogen, with very few, if any, oxygens or nitrogens.
+- [Phosphates]{color=#5B277D} can be found in any of the macromolecules above, so don&#8217;t let them fool you.
+
+=== layout: one-panel
+
+
+# *Which Macromolecule?*
+
+@body
+
+![Slide image 34](assets/lect01b-ch1-biochem_life/image_034.png)
+
+=> appear
+- Lipid
+
+=== layout: one-panel
+
+
+# *Which Macromolecule?*
+
+@body
+
+![Slide image 35](assets/lect01b-ch1-biochem_life/image_035.png)
+
+=> appear
+- Carbohydrate
+
+=== layout: one-panel
+
+
+# *Which Macromolecule?*
+
+@body
+
+![Slide image 36](assets/lect01b-ch1-biochem_life/image_036.png)
+
+=> appear
+- Protein (phosphotyrosine, a modified amino-acid residue in a protein)
+
+=== layout: one-panel
+
+
+# *Which Macromolecule?*
+
+@body
+
+![Slide image 37](assets/lect01b-ch1-biochem_life/image_037.png)
+
+=> appear
+- Nucleotide (a nucleotide monomer)
+
+=== layout: section
+
+# Toxic Substances
+
+=== layout: one-panel
+
+# *What are some of the most toxic substances?*
+
+@body
+
+- Do not Google it, I don&#8217;t want you on some FBI watch list.
+- Name some of the most toxic substances and what type of molecule are they?
+  - Macromolecule\: protein, lipid, carb, nucleic acid
+  - Organic Molecules
+  - Inorganic Molecules
+  - Elements, Isotopes, or Ions
+
+=== layout: two-panels
+@replaceme
+
+# *Toxic Substances (Spring 2025)*
+
+@left
+
+- Cyanine
+- Fentanyl
+- Antrax
+- H2O2
+- Lead
+- Arsenic
+- CO
+- Mercury
+- Chloroform
+- Ethanol
+- Asbestos
+
+@right
+
+- Radioactive materials
+- Polonium-210
+- HCl
+- Formaldehyde
+- Ricin
+- Frog toxins
+- Snake venom
+- Botox!
+
+=== layout: two-panels
+@replaceme
+
+# *Toxic Substances (Spring 2024)*
+
+@left
+
+- Lead
+- Radon
+- Uranium
+- Benzene
+- Chromium
+- CO2
+- Formaldehyde
+- Ethyl Bromide
+- Peroxide
+- Carbon Monoxide
+- Alcohol
+
+@right
+
+- Arsenic
+- Mercury
+- Ricin
+- Cyanine
+- Fentanyl Opioids
+- 4 more toxic
+- Polonium-210
+- Botulinum toxin (Botox)
+
+=== layout: two-panels
+@replaceme
+
+# *Toxic Substances (Fall 2023)*
+
+@left
+
+- Benzene
+- Hcl
+- Ozone (O3)
+- PCBs
+- Tetarotoxin
+- Ammonium
+- Lead
+- Sarin gas
+- Water
+- Lithium
+- Sulfuric Acid
+- CO2
+- PFAS, forever chem.
+- Asbestos
+- Formaldehyde
+
+@right
+
+- Mercury
+- Arsenic
+- Ricin
+- Cyanide, 200 apple seeds, grind them.
+
+=== layout: one-panel
+
+# *Toxic Substances (Spring 2023)*
+
+@body
+
+- Cyanide
+- Radon, Lead, Mercury, Ammonia
+- Arsenic
+- Ricin
+- Poison dart frogs and sea snakes
+- Cobra/snake
+- Polonium-210
+
+=== layout: one-panel
+@replaceme
+
+# *Toxic Substances (Fall 2022)*
+
+@body
+
+- Botox
+- Arsenic
+- Cyanide
+- Ricin
+- Lead
+- Snake Venom
+- Polonium-210
+
+=== layout: one-panel
+@replaceme
+
+# *Lethal Dose of Toxic Substances*
+
+@body
+
+- Water -- simple inorganic molecule
+- [Caffeine -- nucleic acid-like adenosine]{color=blue}
+- Arsenic &#8211; element, As-33
+- Mercury &#8211; element, Hg-30
+- [Ricin &#8211; 60 kDa protein]{color=blue}
+- Cyanide &#8211; simple organic chemical group, &#8211;C&#8801;N
+- [Snake toxins (venom) &#8211; variety of protein enzymes]{color=blue}
+- VX nerve agent -- organic molecule
+- Fentanyl opioids -- organic molecule with phenyl group
+- [Batrachotoxin (poison frogs) &#8211; lipid, steroid-like structure]{color=#1E6A39}
+- [Marine toxins (Maitotoxin) &#8211; lipid, fatty acid like chain]{color=#1E6A39}
+- Polonium-210 &#8211; radioactive isotope (element) Po-210
+- [Botulinum toxins (botox) -- protein]{color=blue}
+
+- [[https\://en.wikipedia.org/wiki/Median\_lethal\_dose](https://en.wikipedia.org/wiki/Median_lethal_dose)]{color=#1C3678 underline=true}
+
+=== layout: one-panel
+@replaceme
+
+# *Lethal Dose of Toxic Substances*
+
+@body
+
+- Water -- LD50 of 90 g per kg
+- Caffeine -- LD50 of 190 mg per kg
+- Arsenic -- LD50 of 13 mg per kg
+- Mercury -- LD50 of 10 mg per kg
+- Ricin -- LD50 of 10 mg per kg (oral)
+- Cyanide -- LD50 of 5 mg per kg
+- Snake toxins (venom) -- LD50 of 1 mg per kg
+- VX nerve agent -- LD50 of 140 ug per kg
+- Fentanyl opioids -- LD50 of 30 ug per kg
+- Batrachotoxin (poison frogs) -- LD50 of 2 ug per kg
+- Marine toxins (Maitotoxin) -- LD50 of 200 ng per kg
+- Polonium-210 -- LD50 of 10 ng per kg
+- Botulinum toxins (botox) -- LD50 of 5 ng per kg
+
+- [[https\://en.wikipedia.org/wiki/Median\_lethal\_dose](https://en.wikipedia.org/wiki/Median_lethal_dose)]{color=#1C3678 underline=true}
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 38](assets/lect01b-ch1-biochem_life/image_038.png)
+
+=== layout: section
+
+# Macromolecule Activity
+
+=== layout: one-panel
+
+# *Breakout Activity*
+
+@body
+
+- I will create random breakout rooms of 3-4 students
+- Introduce yourselves and answer\:
+  - [What is your favorite breakfast food?]{color=red}
+- Come with a cool team name\:
+  - Wombats, Vipers, Spuds, Carrots, etc.
+- Each group has three macromolecules to cover
+- As a team, make a quick Google Slideshow on your molecules
+
+=== layout: one-panel
+
+# *Macromolecule Activity*
+
+@body
+
+- Do the following for each item\:
+  - describe its composition
+  - which of the four macromolecular categories does it belong
+  - how is made or obtained in bulk for human consumption? is it natural or synthetic?
+  - what products can you find it in?
+  - draw a chemical structure (most common)
+  - what is its nutritional value (good or bad)
+  - find an interesting fact about it
+
+=== layout: one-panel
+
+# *Macromolecules Assignment*
+
+@body
+
+![Slide image 39](assets/lect01b-ch1-biochem_life/image_039.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Spring 2025 Links*
+
+@body
+
+- copy/paste into Zoom chat
+- Group 01\: [https\://docs.google.com/presentation/d/196AOIl3kNzSezKPF02JCc-brotT2J8aaS78UZwh8Vvc/edit](https://docs.google.com/presentation/d/196AOIl3kNzSezKPF02JCc-brotT2J8aaS78UZwh8Vvc/edit)
+- Group 02\: https\://docs.google.com/presentation/d/1KlDol6\_Ul2Tfw0Hhp5vN3CrfIMS2LCIdrX1AZRCVx\_0/edit
+- Group 03\: https\://docs.google.com/presentation/d/1nDEsSq\_I8XkNcrTCDHuneLVhbUSIrC9mTTf1ZS5hwm8/edit
+- Group 04\: https\://docs.google.com/presentation/d/1aNDIbPpH3oHOLcn3ETtRIpCqo2R9mrQGlhNfJUJUXtw/edit
+- Group 05\: https\://docs.google.com/presentation/d/1y2bUvqn3MOffP8SKfAsLgdaTohwC3mefn--silnAk-0/edit
+- Group 06\: https\://docs.google.com/presentation/d/1xhG4SnlKZmN36KlTbQIvhVRPeBpR94pvfQGHj\_FEZBg/edit
+- Group 07\: https\://docs.google.com/presentation/d/1R2XLFEW7ZATLZGAZFzMnZPXez-z4EOYTxb3YcB5wQ5Q/edit
+- Group 08\: https\://docs.google.com/presentation/d/1xwe6owpb5pM8i0b778cbHLSjAklBuk9tpJdFIkHcOtU/edit
+- Group 09\: https\://docs.google.com/presentation/d/1hA-uklR0eIMB2WIxf52HrdhAs1yjxCwe2P9xb\_o40J0/edit
+- Group 10\: https\://docs.google.com/presentation/d/1NS-Z4fHXLJbHZSDh4Zq5Vhj32VX5n6gCRuR0iRg1Ev4/edit
+- Group 11\: https\://docs.google.com/presentation/d/1yJDgd0GLmWlugvmFrInpnvDl0m5U6d8bbi-jmaetC8w/edit
+- Group 12\: https\://docs.google.com/presentation/d/1PmrBCbBJtVKEybZV4EPwDUnrOfO2F1spfj90la-GZpE/edit
+
+=== layout: one-panel
+
+# *Spring 2024 Links*
+
+@body
+
+- copy/paste into Zoom chat
+- Group 01\: [https\://docs.google.com/presentation/d/1KUjizcqkxqn6FuptZpaq75QwhXgx\_gHlRCC55XmYenY/edit](https://docs.google.com/presentation/d/1KUjizcqkxqn6FuptZpaq75QwhXgx_gHlRCC55XmYenY/edit)
+- Group 02\: https\://docs.google.com/presentation/d/1t3KMVVqOeop1r8XjIbwtJwjkUotLYwnnXJ2jpPMVDaY/edit
+- Group 03\: https\://docs.google.com/presentation/d/1yczy6vUw1he-dltKQ31iVNaOAuADzcB3r7LhX2fXJY8/edit
+- Group 04\: https\://docs.google.com/presentation/d/1j0jV954l2wlp6IB0cgPeabMP2qOLSM5A439Nz3gFNCM/edit
+- Group 05\: https\://docs.google.com/presentation/d/1lQz4UA8gx4kBZzN6VswEF6ApR7rfaMvzEpw7OHISHXA/edit
+- Group 06\: https\://docs.google.com/presentation/d/1Wz5vp0j\_4zcPmuaTRwRTlKlVC5RRJp7cEabfycJV2VQ/edit
+- Group 07\: https\://docs.google.com/presentation/d/1I7bvgfGOdbBtCjQ-op52GPPJbc7mYwF0nsk96vsGljE/edit
+- Group 08\: https\://docs.google.com/presentation/d/1yoS-7jSYZiSyvzkxKFtI4Y7fEza\_LtTaNTsn5NUjNGI/edit
+- Group 09\: https\://docs.google.com/presentation/d/1PwR6HOQBY1wugUbsJGvNFLzeFbW5M5KQQVyi51qXfuk/edit
+
+=== layout: one-panel
+
+# *Fall 2023*
+
+@body
+
+- Group 01\: https\://docs.google.com/presentation/d/1cqv39yN31si4IkltF9T6ibKrkZ7X1h6Gni-TolTl6LA/edit?usp=drivesdk
+- Group 02\: https\://docs.google.com/presentation/d/1We2UEVYMsI2DZFgSLBaqhErcAlCdv18wmeicmqLFv8E/edit?usp=drivesdk
+- Group 03\: https\://docs.google.com/presentation/d/1PjXUO-aqygIyhYEJlcrgZFjSjIU5r87KlG6uaZ6xQCw/edit?usp=drivesdk
+- Group 04\: https\://docs.google.com/presentation/d/1bTEePbVbRs7HP9d7yCy1mrWVc3NkDqrTa5eH0xx6W8E/edit?usp=drivesdk
+- Group 05\: https\://docs.google.com/presentation/d/1c8RAApilWCzi\_rGznc2Pr3NsviGgLBZQ6O9ZYJYsZHg/edit?usp=drivesdk
+- Group 06\: https\://docs.google.com/presentation/d/1hgr6BWpy4kOUs9JeiVo\_ktibcxtZq36-Rwtw4VXjMRQ/edit?usp=drivesdk
+- Group 07\: https\://docs.google.com/presentation/d/1EV6nY8OJzUO-YF36Omh9FfGcSXKkg\_QNwsrQBE6pbLU/edit?usp=drivesdk
+
+=== layout: one-panel
+@replaceme
+
+# *Fall 2022*
+
+@body
+
+- Group 1\:
+  - [https\://docs.google.com/presentation/d/1o6RuXREAfq1kU0Z509VVos-Y\_g3Tz5sdgHZHt5RM6SQ/edit?usp=sharing](https://docs.google.com/presentation/d/1o6RuXREAfq1kU0Z509VVos-Y_g3Tz5sdgHZHt5RM6SQ/edit?usp=sharing)
+- Group 2\:
+  - [https\://docs.google.com/presentation/d/1F2sdWvnu33oqKQgpFaRIVjWjfrxQujGX5rQhFhBBF-U/edit?usp=sharing](https://docs.google.com/presentation/d/1F2sdWvnu33oqKQgpFaRIVjWjfrxQujGX5rQhFhBBF-U/edit?usp=sharing)
+- Group 3\:
+  - [https\://docs.google.com/presentation/d/118if5FoUvHXu3uvXO3kKKYQDgg9-WnbHmKRAJ-f04tM/edit?usp=sharing](https://docs.google.com/presentation/d/118if5FoUvHXu3uvXO3kKKYQDgg9-WnbHmKRAJ-f04tM/edit?usp=sharing)
+- Group 4\:
+  - [https\://docs.google.com/presentation/d/1wf4yHdLysq5IA5O-w9c-Lf12qgtKHnZIcSUswHPqrns/edit?usp=sharing](https://docs.google.com/presentation/d/1wf4yHdLysq5IA5O-w9c-Lf12qgtKHnZIcSUswHPqrns/edit?usp=sharing)
+- Group 5\:
+  - [https\://docs.google.com/presentation/d/16rE6CvD0TmLlyddcHcT75pZ512rTUhnFALSSGFDEIQU/edit?usp=sharing](https://docs.google.com/presentation/d/16rE6CvD0TmLlyddcHcT75pZ512rTUhnFALSSGFDEIQU/edit?usp=sharing)
+- Group 6\:
+  - [https\://docs.google.com/presentation/d/1soTIIyR0EscHGzVczFWzvWhnJ7CJNgb2N4hVac0Mspc/edit?usp=sharing](https://docs.google.com/presentation/d/1soTIIyR0EscHGzVczFWzvWhnJ7CJNgb2N4hVac0Mspc/edit?usp=sharing)
+- Group 7\:
+  - [https\://docs.google.com/presentation/d/1H7lLV8j0RWa734uqqbF4dSg0gvEIfnxXwBa9THwsj5E/edit?usp=sharing](https://docs.google.com/presentation/d/1H7lLV8j0RWa734uqqbF4dSg0gvEIfnxXwBa9THwsj5E/edit?usp=sharing)
+- Group 8\:
+  - [https\://docs.google.com/presentation/d/1SlsO8vO3\_MoG8yVZ0n4l9pnMRbtCdStLupjolAhKAfA/edit?usp=sharing](https://docs.google.com/presentation/d/1SlsO8vO3_MoG8yVZ0n4l9pnMRbtCdStLupjolAhKAfA/edit?usp=sharing)
+- Group 9\:
+  - [https\://docs.google.com/presentation/d/1r6MvCKb7h9f4AUImUm6UzHqtcsm39AGp6JEJPOJ3tvw/edit?usp=sharing](https://docs.google.com/presentation/d/1r6MvCKb7h9f4AUImUm6UzHqtcsm39AGp6JEJPOJ3tvw/edit?usp=sharing)
+
+=== layout: section
+
+# Summary
+
+=== layout: two-panels
+
+# *Biochemistry Units*
+
+@left
+
+- Molecular Design of Life
+  - Proteins
+  - Enzymes and Kinetics
+  - Carbohydrate, Lipids, and Nucleic Acids
+  - Cell Membranes
+
+@right
+
+- Transducing and Storing Energy
+  - Sugar metabolism
+  - Photosynthesis
+  - Amino acid, Nucleic acid, and Fatty acid metabolism
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 39](assets/lect01b-ch1-biochem_life/image_004.png)
+
+=== layout: one-panel
+
+# *Chapter 1*
+
+@body
+
+- Major elements of life
+- Classes of Biomolecules and some examples
+  - Protein
+  - Nucleic Acids
+  - Lipids
+  - Sugars
+
+=== layout: section
+@replaceme
+
+# THE END

@@ -10,7 +10,7 @@ color-theme: biochemistry
 - Michaelis-Menten Kinetics
 - Chapters 7
 - Dr. Neil Voss
-- March 12, 2026
+- Thursday, March 11, 2027
 
 === layout: one-panel
 hidden: true
@@ -61,16 +61,16 @@ $$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
 - [A generic graph of the Michaelis-Menten rate equation tells us how initial reaction velocity depends on substrate concentration.]{color=#333399}
 
 === layout: one-panel
-@replaceme
 
 # *Simplification by Limiting Rates*
 
 @body
 
+$$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
+
 - _What happens when \[S\] is_ [*_small_*]{underline=true} _compared to the K__~M~__?_
 
 === layout: two-panels
-@replaceme
 
 # *Simplification by Limiting Rates*
 
@@ -82,17 +82,19 @@ $$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
 
 - _It becomes a linear function with slope V__~max~__/K__~M~_
 
+$$V_0=\frac{V_{\max}}{K_M}[S]$$
+
 === layout: one-panel
-@replaceme
 
 # *Simplification by Limiting Rates*
 
 @body
 
+$$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
+
 - _What happens when \[S\] is_ [*_large_*]{underline=true} _compared to the K__~M~__?_
 
 === layout: two-panels
-@replaceme
 
 # *Simplification by Limiting Rates*
 
@@ -101,6 +103,8 @@ $$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
 ![Slide image 3](assets/lect06b-mm_kinetics/image_003.jpg)
 
 @right
+
+$$V_0=V_{\max}$$
 
 - _It becomes a constant, i.e., does not change_
 
@@ -266,12 +270,13 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 ![Slide image 12](assets/lect06b-mm_kinetics/image_012.jpg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
 ![Slide image 13](assets/lect06b-mm_kinetics/image_013.png)
+
+$$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
 
 === layout: section
 
@@ -390,7 +395,6 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 # The Lineweaver-Burk Plot
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -399,10 +403,10 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 
 ![Slide image 22](assets/lect06b-mm_kinetics/image_022.png)
 
+=> appear
 - Take the reciprocal of the whole thing
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -411,8 +415,11 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 
 - Take the reciprocal of the whole thing
 
+$$\frac{1}{V_0}=\frac{1}{V_{\max}}\frac{[S]+K_M}{[S]}$$
+
+$$\frac{1}{V_0}=\frac{1}{V_{\max}}\left(1+\frac{K_M}{[S]}\right)$$
+
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -421,14 +428,21 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 
 - Take the reciprocal of the whole thing
 
+$$\frac{1}{V_0}=\frac{1}{V_{\max}}\frac{[S]+K_M}{[S]}$$
+
+$$\frac{1}{V_0}=\frac{1}{V_{\max}}\left(1+\frac{K_M}{[S]}\right)$$
+
+$$\frac{1}{V_0}=\frac{1}{V_{\max}}+\frac{K_M}{V_{\max}}\frac{1}{[S]}$$
+
 === layout: one-panel
-@replaceme
 
 # *Why is this a better function?*
 
 @body
 
 - y = mx + b
+
+$$\frac{1}{V_0}=\frac{K_M}{V_{\max}}\frac{1}{[S]}+\frac{1}{V_{\max}}$$
 
 === layout: two-panels
 @replaceme
@@ -487,43 +501,76 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 ![Slide image 26](assets/lect06b-mm_kinetics/image_024.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Which figure below corresponds to the kinetics for three different enzyme concentrations?*
+# Which Lineweaver-Burk plot shows three enzyme concentrations?
 
 @body
 
-- *A*
+Each plot shows 1/V~0~ versus 1/\[S\].
 
-- *B*
+![Three candidate plots labeled A, B, and C for enzyme concentration effects](assets/kinetics_choices/three_plots.drawn.svg)
 
-- *C*
-
+=> appear
 - Answer\: B
 - K~M~ stays the same, V~max~ = k~2~\[E\]~T~
+
+@speaker-notes
+
+Ask students which plot holds K~M~ and why. Have them compare the x-intercepts across the plots: only plot B has the common x-intercept at &#8722;1/K~M~. After students share their comparisons, identify B as the answer.
 
 === layout: section
 
 # Lineweaver-Burk Analysis
 
-=== layout: title-only
-@replaceme
+=== layout: one-plus-two-panels
 
-# *Lineweaver-Burk Analysis*
+# *Lineweaver-Burk data (V~0~ in M/mL/min)*
 
-=== layout: one-panel
-@replaceme
+@left
 
-# *Lineweaver-Burk Analysis*
+{table-style=working padding="3pt 2pt" column-widths="0.66,1.06,1.06,1.23"}
+| \[S\] (M) | V~0~ | 1/\[S\] | 1/V~0~ |
+| --- | --- | --- | --- |
+| 1 | 40.00 | 1 | 0.025 |
+| 2 | 57.14 | 0.5 | 0.0175 |
+| 4 | 72.73 | 0.25 | 0.0138 |
+| 8 | 84.21 | 0.125 | 0.0119 |
 
-@body
+@top-right
 
-- Get values from line regression\:
-  - SLOPE = 0.0150
-  - y-INTERCEPT = 0.0100
-- Convert to M-M constants\:
-  - V~max~ = 1/y-INTERCEPT = 1/0.01 = [100]{color=red} M/mL/min
-  - K~M~ = V~max~ &#215; SLOPE = 100 &#215; 0.015 = [1.5 M]{color=red}
+![Initial velocity plotted against substrate concentration](assets/lect06b-mm_kinetics/enzyme_concentration_rate.png)
+
+@bottom-right
+
+![Reciprocal initial velocity plotted against reciprocal substrate concentration](assets/lect06b-mm_kinetics/enzyme_concentration_reciprocal.png)
+
+=== layout: two-panels
+
+# *Lineweaver-Burk: slope and intercept*
+
+@left
+
+Fit the reciprocal data:
+
+- Slope = 0.0150 mL·min
+- Intercept = 0.0100 mL·min/M
+
+Then:
+
+- V~max~ = 1 / 0.0100 = *100 M/mL/min*
+- K~M~ = 100 × 0.0150 = *1.5 M*
+
+{table-style=working}
+| 1/\[S\] (M^&#8722;1^) | 1/V~0~ (mL·min/M) |
+| --- | --- |
+| 1.000 | 0.0250 |
+| 0.500 | 0.0175 |
+| 0.250 | 0.0138 |
+| 0.125 | 0.0119 |
+
+@right
+
+![Reciprocal initial velocity plotted against reciprocal substrate concentration](assets/lect06b-mm_kinetics/enzyme_concentration_reciprocal.png)
 
 === layout: two-over-one-panels
 

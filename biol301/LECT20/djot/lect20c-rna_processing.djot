@@ -10,7 +10,7 @@ color-theme: genetics
 - RNA processing
 - Chapter 17 (part 1)
 - Dr. Neil Voss
-- April 4, 2024
+- Thursday, April 8, 2027
 
 ![Slide image 1](assets/lect20c-rna_processing/image_001.png)
 
@@ -497,89 +497,60 @@ Native reconstruction needed: 18 positioned diagram labels.
 Native reconstruction needed: 15 positioned diagram labels.
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
 
-- You have a gene with two exons
-  - How many different proteins can you make?
+- Exons in transcript order: 1 &#8212; 2
+- Assume selected exons stay in transcript order and at least one exon is retained.
+- These are possible exon combinations; not every splice product is necessarily a functional protein.
+- How many distinct exon combinations are possible for a gene with two exons?
 
-- [Answer\:]{color=red}
-- [1, 2, 12 (21 not allowed)]{color=red}
-- [total of 3 proteins]{color=red}
-
-- 1
-
-- 2
+=> appear
+- [Answer\: 3 combinations: 1, 2, 12]{color=red}
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
 
-- You have a gene with three exons
-  - How many different proteins can you make?
+- Exons in transcript order: 1 &#8212; 2 &#8212; 3
+- Assume selected exons stay in transcript order and at least one exon is retained.
+- These are possible exon combinations; not every splice product is necessarily a functional protein.
+- How many distinct exon combinations are possible for a gene with three exons?
 
-- [Answer\:]{color=red}
-- [1, 2, 3, 12, 13, 23, 123]{color=red}
-- [total of 7 proteins]{color=red}
-
-- 1
-
-- 2
-
-- 3
+=> appear
+- [Answer\: 1, 2, 3, 12, 13, 23, 123; total of 7 combinations]{color=red}
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
 
-- You have a gene with four exons
-  - How many different proteins can you make?
+- Exons in transcript order: 1 &#8212; 2 &#8212; 3 &#8212; 4
+- Assume selected exons stay in transcript order and at least one exon is retained.
+- These are possible exon combinations; not every splice product is necessarily a functional protein.
+- How many distinct exon combinations are possible for a gene with four exons?
 
-- [Answer\:]{color=red}
-- [1, 2, 3, 4, 12, 13, 14, 23, 24, 34, 123, 124, 134, 234, 1234]{color=red}
-- [total of 15 proteins]{color=red}
-
-- 1
-
-- 2
-
-- 3
-
-- 4
+=> appear
+- [Answer\: 1, 2, 3, 4, 12, 13, 14, 23, 24, 34, 123, 124, 134, 234, 1234; total of 15 combinations]{color=red}
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
 
-- You have a gene with N exons
-  - How many different proteins can you make?
+- Exons in transcript order: 1 &#8212; 2 &#8212; 3 &#8212; 4 &#8212; 5 &#8212; 6 &#8212; ... &#8212; N
+- Assume selected exons stay in transcript order and at least one exon is retained.
+- These are possible exon combinations; not every splice product is necessarily a functional protein.
+- How many distinct exon combinations are possible for a gene with N exons?
 
-- [Answer\:]{color=red}
-- [total of 2]{color=red}[^N^]{color=red} [&#8211; 1 proteins]{color=red}
-
-- 1
-
-- 2
-
-- 3
-
-- 4
-
-- N
-
-- 5
-
-- 6
-
-- ...
+=> appear
+- [Answer\: 2^N^ &#8211; 1 combinations]{color=red}
 
 === layout: one-panel
 

@@ -10,7 +10,7 @@ color-theme: genetics
 - Light
 - Chapter 10
 - Dr. Neil Voss
-- Feb 29, 2024
+- Thursday, March 11, 2027
 
 === layout: section
 
@@ -63,16 +63,16 @@ color-theme: genetics
 ![Slide image 2](assets/lect13c-photo2-light/image_002.png)
 
 === layout: one-panel
-@replaceme
 
 # *How does wavelength relate to energy?*
 
 @body
 
-- A. Directly proportional\: the [larger]{color=red} the wavelength the [more]{color=red} energy it contains
-- B. Indirectly proportional\: the [larger]{color=red} the wavelength the [less]{color=blue} energy it contains
-- C. Unrelated\: there is no relationship between wavelength and energy
+- A. Directly proportional: longer wavelength means more energy
+- B. Inversely proportional: longer wavelength means less energy
+- C. Unrelated: wavelength and energy have no relationship
 
+=> appear
 - [Answer\: B]{color=red}
 
 === layout: one-panel
@@ -116,9 +116,8 @@ color-theme: genetics
 Native reconstruction needed: 27 positioned diagram labels.
 
 === layout: section
-@replaceme
 
-# Leaves are green, so what wavelengths of light do they absorb? Would you use [*(A) red light*]{color=red} or [*(B) green light*]{color=#008000} to grow plants?
+# Leaves are green, so what wavelengths of light do they absorb? Would you use (A) red light or (B) green light to grow plants?
 
 === layout: one-panel
 @replaceme
@@ -198,56 +197,59 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 - Theodor W. Engelmann illuminated a filament of algae with light that passed through a prism, thus exposing different segments of algae to different wavelengths of light. He added aerobic bacteria and then noted in which areas the bacteria congregated. He noted that the largest groups were found in the areas illuminated by the red and blue light.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+- In Engelmann's experiment, why did aerobic bacteria cluster in the red and blue regions?
+  - A. They released excess carbon dioxide there.
+  - B. Red and blue light warmed the water.
+  - C. More oxygen was produced there.
+  - D. Bacteria were attracted to those wavelengths.
+  - E. Photosynthesis raised the water temperature.
 
-- What did Engelmann conclude about the congregation of bacteria in the red and blue areas?
-  - A) Bacteria released *excess carbon dioxide* in these areas.
-  - B) Bacteria congregated in these areas due to an *increase in the temperature* of the red and blue light.
-  - C) Bacteria congregated in these areas because these areas had *the most oxygen being released*.
-  - D) Bacteria are attracted to red and blue light and thus these *wavelengths are more reactive* than other wavelengths.
-  - E) Bacteria congregated in these areas due to an *increase in the temperature* caused by an increase in photosynthesis.
-
-![Slide image 11](assets/lect13c-photo2-light/image_011.png)
-
+=> appear
 - [Answer\: C]{color=red}
 
-=== layout: one-panel
-@replaceme
+@right
 
+![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
 
-@body
+=== layout: two-panels
 
-- An outcome of this experiment was to help determine the relationship between 
-  - A) heterotrophic and autotrophic organisms. 
-  - B) wavelengths of light and the rate of aerobic respiration.
-  - C) wavelengths of light and the amount of heat released.
-  - D) wavelengths of light and the oxygen released during photosynthesis.
-  - E) the concentration of carbon dioxide and the rate of photosynthesis.
+@left
 
-![Slide image 11](assets/lect13c-photo2-light/image_011.png)
+- What relationship did Engelmann's experiment help establish?
+  - A. Heterotrophs and autotrophs
+  - B. Light wavelength and aerobic respiration
+  - C. Light wavelength and heat released
+  - D. Light wavelength and oxygen released by photosynthesis
+  - E. Carbon dioxide concentration and photosynthesis
 
+=> appear
 - [Answer\: D]{color=red}
 
-=== layout: one-panel
-@replaceme
+@right
 
+![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
 
-@body
+=== layout: two-panels
 
-- If you ran the same experiment without passing light through a prism, what would you predict?
-  - A) There would be no difference in results.
-  - B) The bacteria would be relatively evenly distributed along the algal filaments.
-  - C) The number of bacteria present would decrease due to an increase in the carbon dioxide concentration.
-  - D) The number of bacteria present would increase due to an increase in the carbon dioxide concentration.
-  - E) The number of bacteria would decrease due to a decrease in the temperature of the water.
+@left
 
-![Slide image 11](assets/lect13c-photo2-light/image_011.png)
+- Without a prism to separate wavelengths, what would you predict?
+  - A. Results would not change.
+  - B. Bacteria would spread more evenly along the algal filaments.
+  - C. Bacterial numbers would fall as carbon dioxide increased.
+  - D. Bacterial numbers would rise as carbon dioxide increased.
+  - E. Bacterial numbers would fall as water temperature decreased.
 
+=> appear
 - [Answer\: B]{color=red}
+
+@right
+
+![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
 
 === layout: one-panel
 
@@ -259,60 +261,67 @@ Native reconstruction needed: 20 positioned diagram labels.
 - Areas receiving wavelengths favorable to photosynthesis produced excess O~2~
 - He used the growth of aerobic bacteria clustered along the alga as a measure of O~2~ production
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
+@left
 
-@body
+- Why do chlorophyll *a* absorption and photosynthesis action spectra differ?
+  - A. Green and yellow light inhibit red and blue absorption.
+  - B. Bright sunlight destroys pigments.
+  - C. Released oxygen interferes with light absorption.
+  - D. Other pigments also absorb light.
+  - E. Bacteria take up oxygen and alter the rate measurement.
 
-![Slide image 12](assets/lect13c-photo2-light/image_012.jpg)
-
-![Slide image 13](assets/lect13c-photo2-light/image_013.png)
-
-- The Figure shows the [*absorption spectrum for chlorophyll a*]{color=#50938A} and the *action spectrum for photosynthesis.* Why are they different?
-  - A) Green and yellow wavelengths inhibit the absorption of red and blue wavelengths.
-  - B) Bright sunlight destroys photosynthetic pigments.
-  - C) Oxygen given off during photosynthesis interferes with the absorption of light.
-  - D) Other pigments absorb light in addition to chlorophyll a.
-  - E) Aerobic bacteria take up oxygen which changes the measurement of the rate of photosynthesis.
-
+=> appear
 - [Answer\: D]{color=red}
 
-=== layout: one-panel
-@replaceme
+@top-right
 
+![Chlorophyll a absorption spectrum](assets/lect13c-photo2-light/image_012.jpg)
 
-@body
+@bottom-right
 
-![Slide image 13](assets/lect13c-photo2-light/image_012.jpg)
+![Photosynthesis action spectrum](assets/lect13c-photo2-light/image_013.png)
 
-![Slide image 13](assets/lect13c-photo2-light/image_013.png)
+=== layout: one-plus-two-panels
 
+@left
+
+- Which wavelength most effectively drives photosynthesis?
+  - A. 420 nm
+  - B. 475 nm
+  - C. 575 nm
+  - D. 625 nm
+  - E. 730 nm
+
+=> appear
 - [Answer\: A]{color=red}
 
-- What wavelength of light in the figure is most effective in driving photosynthesis?
-  - A) 420 nm
-  - B) 475 nm
-  - C) 575 nm
-  - D) 625 nm
-  - E) 730 nm
+@top-right
 
-=== layout: one-panel
-@replaceme
+![Chlorophyll a absorption spectrum](assets/lect13c-photo2-light/image_012.jpg)
 
+@bottom-right
 
-@body
+![Photosynthesis action spectrum](assets/lect13c-photo2-light/image_013.png)
 
-- 8) A plant has a unique photosynthetic pigment. The leaves of this plant appear to be reddish yellow. What wavelengths of visible light are being absorbed by this pigment?
-  - A) red and yellow
-  - B) blue and violet
-  - C) green and yellow
-  - D) blue, green, and red
-  - E) green, blue, and yellow
+=== layout: two-panels
 
-![Slide image 14](assets/lect13c-photo2-light/image_014.png)
+@left
 
+- A plant's leaves appear reddish yellow. Which visible wavelengths does its pigment absorb?
+  - A. Red and yellow
+  - B. Blue and violet
+  - C. Green and yellow
+  - D. Blue, green, and red
+  - E. Green, blue, and yellow
+
+=> appear
 - [Answer\: B]{color=red}
+
+@right
+
+![Pigment colors and absorbed wavelengths](assets/lect13c-photo2-light/image_014.png)
 
 === layout: section
 @replaceme

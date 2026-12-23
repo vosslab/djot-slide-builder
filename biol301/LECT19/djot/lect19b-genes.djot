@@ -9,7 +9,7 @@ color-theme: genetics
 - Genes
 - Chapter 17 (part 1)
 - Dr. Neil Voss
-- April 2, 2024
+- Tuesday, April 6, 2027
 
 === layout: section
 
@@ -262,11 +262,12 @@ Molecule C is the only molecule required for growth.
 [Answer\: C]{color=red}
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
 
+- A &#8212;(enzyme X)&#8594; B &#8212;(enzyme Y)&#8594; C &#8212;(enzyme Z)&#8594; D
 - Molecule D is the only molecule required for growth.
 - Strains mutant for the [gene-encoding enzyme Y]{color=#BF0041} would be able to grow on medium supplemented with \_\_\_\_\_.
   - A) nutrient D only
@@ -277,15 +278,8 @@ Molecule C is the only molecule required for growth.
   - F) either nutrients A, B, or D
   - G) either nutrients A, C, or D
 
+=> appear
 - [Answer\: D]{color=red}
-
-- A  &#8594;  B  &#8594;  C  &#8594;  D
-
-- Enzyme X
-
-- Enzyme Y
-
-- Enzyme Z
 
 === layout: section
 
@@ -305,7 +299,6 @@ Molecule C is the only molecule required for growth.
 - Note that it is common to refer to gene products as proteins rather than polypeptides
 
 === layout: multiple-choice
-@replaceme
 
 @question
 
@@ -338,7 +331,7 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 ![Slide image 13](assets/lect19b-genes/image_013.png)
 
 === layout: one-panel
-@replaceme
+
 
 # *How many nucleotides are in a typical gene?*
 
@@ -351,6 +344,7 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 - E. 200,000 base pairs
 - F. 2,000,000 base pairs
 
+=> appear
 - [Answer\: C]{color=red}
 
 === layout: one-panel

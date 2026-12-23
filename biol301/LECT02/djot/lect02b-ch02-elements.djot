@@ -9,7 +9,7 @@ color-theme: genetics
 - Chemistry of Life
 - Chapter 2
 - Dr. Neil Voss
-- Jan 18, 2024
+- Thursday, January 21, 2027
 
 === layout: one-panel
 
@@ -329,23 +329,23 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 - *Element symbol*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
-
-- Silicon (atomic number 14, mass number 28) is in the same column as carbon in the periodic table of the elements (Group IV). Why isn&#8217;t life on Earth based on silicon, instead of carbon?
+- Silicon (atomic number 14, mass number 28) is in the same column as carbon (Group IV). Why is life on Earth based on carbon rather than silicon?
   - A) Silicon is far more rare than carbon in the Earth&#8217;s crust
   - B) Silicon cannot form polar covalent bonds with oxygen
   - C) Silicon has a different valence than carbon
   - D) Silicon compounds often have very different chemical properties than the similar carbon compounds
   - E) Silicon is not present in the environment in a form that can be used by living organisms
 
-- [Answer\: D]{color=red}
+@right
 
-![Slide image 15](assets/lect02b-ch02-elements/image_015.png)
+![Silicon and carbon in the same periodic-table column](assets/lect02b-ch02-elements/image_015.png)
 
+=> appear
+[Answer\: D]{color=red}
 === layout: section
 
 # Isotopes
@@ -1177,7 +1177,6 @@ A patient is diagnosed with anemia resulting from iron deficiency. What is the b
 [Answer D may also help, but may have other undesirable effects]{color=red}
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -1188,10 +1187,10 @@ A patient is diagnosed with anemia resulting from iron deficiency. What is the b
   - C) hydrogen
   - D) VDW force
 
+=> appear
 - [Answer\: B]{color=red}
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -1202,6 +1201,7 @@ A patient is diagnosed with anemia resulting from iron deficiency. What is the b
   - C) living systems contain large percentages (greater than 10%) of nine elements.
   - D) living systems combine simple elements in unique combinations.
 
+=> appear
 - [Answer\: D]{color=red}
 
 === layout: section

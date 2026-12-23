@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Proteins (4&#176;)
 - Chapter 4
 - Dr. Neil Voss
-- Feb 12, 2026
+- Thursday, February 4, 2027
 
 === layout: section
 
@@ -102,20 +102,29 @@ color-theme: biochemistry
 
 - [http\://pdbbeta.rcsb.org/pdb/education\_discussion/molecule\_of\_the\_month/poster\_full.pdf](http://pdbbeta.rcsb.org/pdb/education_discussion/molecule_of_the_month/poster_full.pdf)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *Total Number of Structures*
 
-=== layout: title-only
-@replaceme
+@body
+
+![Total number of protein structures in the PDB by year](assets/lect03e-protein_4-fold/pdb-total-structures-reimport.png)
+
+=== layout: one-panel
 
 # *Number of New Structures*
 
-=== layout: title-only
-@replaceme
+@body
+
+![Number of new protein structures added to the PDB by year](assets/lect03e-protein_4-fold/pdb-new-structures-reimport.png)
+
+=== layout: one-panel
 
 # *Log Scale*
+
+@body
+
+![Total number of protein structures in the PDB by year on a logarithmic scale](assets/lect03e-protein_4-fold/pdb-structures-log-scale-reimport.png)
 
 === layout: one-panel
 @replaceme

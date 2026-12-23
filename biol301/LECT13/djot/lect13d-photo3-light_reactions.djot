@@ -2,14 +2,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Lecture 13C*
+# *Lecture 13D*
 
 @body
 
 - Photosynthesis &#8211; Light Reactions
 - Chapter 10
 - Dr. Neil Voss
-- Feb 29, 2024
+- Thursday, March 11, 2027
 
 === layout: section
 
@@ -253,23 +253,19 @@ Native reconstruction needed: 17 positioned diagram labels.
 ![Slide image 11](assets/lect13d-photo3-light_reactions/image_011.jpg)
 
 === layout: one-panel
-@replaceme
-
+# *What fraction of sunlight energy is typically fixed by photosynthesis?*
 
 @body
-
-- *The percentage of light energy fixed in photosynthesis is generally around*
 
 - A. 50%
 - B. 35%
 - C. 10%
 - D. 1%
 
+=> appear
 - [Answer\: D]{color=red}
-
-- In nature, leaves absorb less than 1% of the sunlight they receive, so light is not a limiting factor.
-- However, very strong light can lead to excess energy in the leaves, which leads to photoinhibition
-  - [photoinhibition]{color=red} includes the oxidative stresses that can damage the light-capturing structures
+- Photosynthesis typically fixes about 1% of incident sunlight energy. The fraction absorbed and the fraction fixed are different: light availability can limit photosynthesis, while very strong light can cause photoinhibition.
+- [Photoinhibition]{color=red} includes oxidative stress that can damage light-capturing structures.
 
 === layout: section
 

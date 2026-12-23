@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Centrifugation
 - Chapter 5
 - Dr. Neil Voss
-- Feb 12, 2026
+- Thursday, February 11, 2027
 
 === layout: section
 
@@ -131,8 +131,16 @@ color-theme: biochemistry
 
 ![Slide image 15](assets/lect04e-centrifugation/image_015.jpg)
 
-=== layout: blank
-@replaceme
+=== layout: stacked-panels
+
+
+@top
+
+![Slide image 16: Mixing chamber and density-gradient diagram](assets/lect04e-centrifugation/recovered-p17-top.png)
+
+@bottom
+
+![Slide image 17: Density-gradient centrifugation diagram](assets/lect04e-centrifugation/recovered-p17-bottom.png)
 
 === layout: one-panel
 
@@ -164,8 +172,12 @@ color-theme: biochemistry
 
 ![Slide image 20](assets/lect04e-centrifugation/image_020.png)
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+
+@body
+
+![Slide image 23: Centrifuge rotor types and sedimentation paths](assets/lect04e-centrifugation/recovered-p21.png)
 
 === layout: one-panel
 
@@ -287,32 +299,28 @@ color-theme: biochemistry
 ![Slide image 27](assets/lect04e-centrifugation/image_027.png)
 
 === layout: one-panel
-@replaceme
 
 # *Force of Sedimentation*
 
 @body
 
-  - When a particle is placed in a centrifuge it experiences three forces that contribute to its movement\:
-- [*Sedimenting force*]{underline=true}, F~s~ = m &#969;^2^ r,
-    - discussed in previous section, which is dependent on the mass of the particle, the speed of the centrifuge and radius of of the rotor.
-- [*Buoyant force*]{underline=true}, F~b~ = &#8211; m~f~ &#969;^2^ r,
-    - where m~f~ is the mass of the fluid displaced by the particle or simply the volume of the particle multiplied by the density of the solvent, m~f~ = m _v_ &#961;, where m is the particle mass, _v_ is the partial specific volume and &#961; is the density of the solvent.
-- [*Frictional forces*]{underline=true}, F~f~ = &#8211; f u,
-    - where f is the frictional coefficient, which depends on the shape and size of the particle and u is the radial velocity of the particle, ignoring its centrifugal velocity.
+- A particle in a centrifuge experiences three forces that determine its motion:
+- [*Sedimenting force*]{underline=true}, F~s~ = m &#969;^2^ r: outward force set by particle mass, angular speed, and rotor radius.
+- [*Buoyant force*]{underline=true}, F~b~ = &#8211; m~f~ &#969;^2^ r: inward force from displaced solvent, where m~f~ = m _v_ &#961;.
+- [*Frictional force*]{underline=true}, F~f~ = &#8211; f u: inward drag, where f is the frictional coefficient and u is radial velocity.
+
+$$F_s + F_b + F_f = 0$$
 
 === layout: one-panel
-@replaceme
 
 # *Radial Velocity of a Particle*
 
 @body
 
-- From this equation alone, it tells us that\:
-  - (1) a more massive particle tends to move faster than a less massive one,
-  - (2) a denser particle (i.e. small partial specific volume, v) moves faster than a less denser one,
-  - (3) the denser the solution (p, such as when sucrose is dissolved in water), the more slowly the particle will move, and
-  - (4) the greater the frictional coefficient, f, which determined by its shape, the more slowly the particle will move.
+- The equation predicts faster sedimentation for particles with greater mass and lower partial specific volume.
+- A denser solvent and a larger frictional coefficient slow sedimentation.
+
+$$u = \frac{m \omega^2 r (1 - \bar{v} \rho)}{f}$$
 
 === layout: one-panel
 
@@ -325,7 +333,6 @@ color-theme: biochemistry
 - The smaller the S value, the slower the protein moves in a centrifugal field.
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -366,16 +373,19 @@ color-theme: biochemistry
   - Just like baking a turkey, 1,000&#160;RPM for 10&#160;min is NOT the same as 10,000&#160;RPM for 1&#160;min.
 
 === layout: one-panel
-@replaceme
 
 # *Centrifuge Constants*
 
 @body
 
-- [In fact the constant term is the integral of force over time, or simply just the RCF times the length of the run\:]{color=#000099}
-- [as we know the angular velocity, &#969;, and the RPM are related to the RCF, so\:]{color=#000099}
-- [So, if you would like to change the time or speed of the run it is just like the c1\*V1 = c2\*V2 from the dilutions\:]{color=#000099}
-- [but in this case the RPMs are squared.]{color=#000099}
+- [For the same rotor, equivalent runs have the same product of relative centrifugal force (RCF) and time.]{color=#000099}
+- [Because RCF is proportional to RPM squared for a fixed rotor radius, this gives the relation below.]{color=#000099}
+
+$$RCF \times t = \text{constant}$$
+
+$$RPM^2 \times t = \text{constant}$$
+
+$$RPM_1^2 \times t_1 = RPM_2^2 \times t_2$$
 
 === layout: section
 @replaceme

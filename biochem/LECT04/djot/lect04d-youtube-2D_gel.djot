@@ -223,579 +223,328 @@ color-theme: biochemistry
 
 # Two Dimensional Gel Problem
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *2D Gel Problem*
 
-@body
+@left
 
 - Predict the location of the following six proteins in a 2D gel.
-
-=== layout: blank
-@replaceme
-
-=== layout: two-panels
-@replaceme
-
-
-@left
-
-- [low]{color=#000099}
-- [pH]{color=#000099}
+- First, make a private prediction: sketch six spots and label each with its abbreviation.
+- Use pI for the horizontal position; molecular mass will set the vertical position.
 
 @right
 
-- [high]{color=#990000}
-- [pH]{color=#990000}
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+@speaker-notes
+
+Give students a quiet minute to mark an initial prediction on paper before building the plot together. Ask them to hold on to the first attempt so they can compare and revise it as each axis is added.
+
+=== layout: one-panel
+
+@body
+
+![Blank two-dimensional gel for the six-protein prediction](assets/gel_worksheet/blank.drawn.svg)
+
+@speaker-notes
+
+Have students transfer their private prediction to this blank gel. The horizontal axis is pI; the vertical SDS-PAGE direction will be developed in the next steps.
 
 === layout: two-panels
-@replaceme
 
+# *Set the pH direction*
 
 @left
 
-- [low]{color=#000099}
-- [pH]{color=#000099}
+![Six-protein gel, step 15](assets/gel_worksheet/six_15.drawn.svg)
 
 @right
 
-- [high]{color=#990000}
-- [pH]{color=#990000}
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Start by orienting the first dimension: pH increases from left to right, and isoelectric focusing runs across the gel.
+
+=== layout: two-panels
+
+# *Mark the pH gradient*
+
+@left
+
+![Six-protein gel, step 16](assets/gel_worksheet/six_16.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+The ticks divide the pH gradient into positions. Where should the acidic and basic proteins fall?
+
+=== layout: two-panels
+
+# *Add pH values*
+
+@left
+
+![Six-protein gel, step 17](assets/gel_worksheet/six_17.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Now label the horizontal pH scale from 4 to 11. Use each protein’s pI as its horizontal coordinate.
+
+=== layout: two-panels
+
+# *Place each protein by pI*
+
+@left
+
+![Six-protein gel, step 18](assets/gel_worksheet/six_18.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Place the six protein labels at their pI values. Actin and insulin are close together; keep both visible.
+
+=== layout: two-panels
+
+# *Check the pI positions*
+
+@left
+
+![Six-protein gel, step 19](assets/gel_worksheet/six_19.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Compare the placements with the pI column. Which labels would you move, and why?
+
+=== layout: two-panels
+
+# *Add the second dimension*
+
+@left
+
+![Six-protein gel, step 20](assets/gel_worksheet/six_20.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+SDS-PAGE separates proteins by molecular mass. The proteins move downward; smaller proteins travel farther.
+
+=== layout: two-panels
+
+# *Choose a mass scale*
+
+@left
+
+![Six-protein gel, step 21](assets/gel_worksheet/six_21.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+The mass axis must spread the six molecular masses across the gel. Predict how a logarithmic scale will help.
+
+=== layout: two-panels
+
+# *Critique this ladder*
+
+@left
+
+![Six-protein gel, step 22](assets/gel_worksheet/six_22.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+This draft ladder is labeled 216, 81, 27, 9, 3. Check each neighboring ratio: 216/81, 81/27, 27/9, and 9/3. Is the spacing consistent?
+
+=== layout: two-panels
+
+# *Revise the ladder*
+
+@left
+
+![Six-protein gel, step 23](assets/gel_worksheet/six_23.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+A powers-of-two ladder from 256 to 4 gives evenly spaced positions on a log scale. Compare it with your draft.
+
+=== layout: two-panels
+
+# *Check the data against the axes*
+
+@left
+
+![Six-protein gel, step 24](assets/gel_worksheet/six_24.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Use the table to estimate each protein’s vertical position. Which protein should travel farthest down?
+
+=== layout: two-panels
+
+# *Compare and revise*
+
+@left
+
+![Six-protein gel, step 25](assets/gel_worksheet/six_25.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | Abbr. | pI | MW (kDa) |
+| --- | --- | --- | --- |
+| Actin | Act | 5.3 | 43.0 |
+| Chymotrypsin | Chy | 8.4 | 25.0 |
+| β-galactosidase | Gal | 4.6 | 175.0 |
+| Hemoglobin | Hem | 7.1 | 16.7 |
+| Insulin | Ins | 5.4 | 5.8 |
+| Trypsin | Tryp | 10.8 | 23.5 |
+
+
+@speaker-notes
+
+Compare the plotted spots with the six pI and mass values. Revise any position that does not match both measurements.
 
 === layout: one-panel
-@replaceme
 
+# *Check the completed plot*
 
 @body
 
-- [low]{color=#000099}
-- [pH]{color=#000099}
+![Six-protein gel, step 26](assets/gel_worksheet/six_26.drawn.svg)
 
-- [high]{color=#990000}
-- [pH]{color=#990000}
+@speaker-notes
 
-- 4
-
-- 11
-
-- 10
-
-- 9
-
-- 8
-
-- 7
-
-- 6
-
-- 5
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 11
-
-- 10
-
-- 9
-
-- 8
-
-- 7
-
-- 6
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- non-linear!
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- non-linear!
-
-- 216
-
-- 81
-
-- 27
-
-- 9
-
-- 3
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- non-linear!
-
-- 256
-
-- 128
-
-- 64
-
-- 32
-
-- 16
-
-- 8
-
-- 4
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- 256
-
-- 128
-
-- 64
-
-- 32
-
-- 16
-
-- 8
-
-- 4
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- 256
-
-- 128
-
-- 64
-
-- 32
-
-- 16
-
-- 8
-
-- 4
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- 4
-
-- 4
-
-- 11
-
-- 11
-
-- 10
-
-- 10
-
-- 9
-
-- 9
-
-- 8
-
-- 8
-
-- 7
-
-- 7
-
-- 6
-
-- 6
-
-- 5
-
-- 5
-
-- Act
-
-- Ins
-
-- Gal
-
-- Hem
-
-- Chy
-
-- Tryp
-
-- 256
-
-- 128
-
-- 64
-
-- 32
-
-- 16
-
-- 8
-
-- 4
+Use this finished plot to check your prediction: pI sets horizontal position, and molecular mass sets vertical position.
 
 === layout: section
 @replaceme

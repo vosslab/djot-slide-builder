@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Gel Electrophoresis
 - Chapter 5
 - Dr. Neil Voss
-- Feb 12, 2026
+- Thursday, February 11, 2027
 
 === layout: one-panel
 
@@ -138,7 +138,6 @@ color-theme: biochemistry
 # Electrophoresis
 
 === layout: one-panel
-@replaceme
 
 # *Electrophoresis*
 
@@ -146,8 +145,13 @@ color-theme: biochemistry
 
 - Electrophoresis is the motion of dispersed particles relative to a fluid (gel) under the influence of a uniform electric field.
 
-=== layout: blank
-@replaceme
+![Electrophoretic forces in a gel](assets/electrophoresis_reference/electrophoretic-forces-definition.png)
+
+=== layout: one-panel
+
+@body
+
+![Electrophoretic forces in a gel](assets/electrophoresis_reference/electrophoretic-forces-vertical-gel.png)
 
 === layout: one-panel
 @replaceme
@@ -159,7 +163,6 @@ color-theme: biochemistry
 ![Slide image 11](assets/lect04c-electrophoresis/image_011.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Electrophoresis*
 
@@ -167,6 +170,8 @@ color-theme: biochemistry
 
 - Proteins will migrate in an electrical field because they are charged.
 - When the migration occurs in a gel, the process is called gel electrophoresis.
+
+![Protein migration under an electric field](assets/electrophoresis_reference/electrophoretic-forces-protein-migration.png)
 
 === layout: one-panel
 @replaceme
@@ -280,19 +285,29 @@ color-theme: biochemistry
 
 ![Slide image 24](assets/lect04c-electrophoresis/image_024.jpg)
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+@body
+
+![Electrophoretic forces and gel retardation](assets/electrophoresis_reference/electrophoretic-forces-mobility.png)
 
 === layout: one-panel
-@replaceme
 
 # *Electrophoretic Mobility*
 
 @body
 
-- Electric force is dependent on charge\:
-- Frictional coefficient slows down large proteins in the gel\:
-- Electrophoretic mobility, &#956;\:
+- Electric force is dependent on charge:
+
+$$F_{\mathrm{electric}} = qE$$
+
+- Frictional coefficient slows down large proteins in the gel:
+
+$$F_{\mathrm{friction}} = vf$$
+
+- Electrophoretic mobility, &mu;:
+
+$$\mu = \frac{v}{E} = \frac{q}{f}$$
 
 === layout: one-panel
 
@@ -877,89 +892,77 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 ![Slide image 75](assets/lect04c-electrophoresis/image_075.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *2D Gel Worksheet*
 
-@body
+@left
 
-- For each protein, draw their expected location on the 2D gel using the image shown.
-- You must label the axes (using numbers for pH and MW) on the 2D gel.
+![Blank two-dimensional gel for plotting proteins by pI and molecular mass](assets/gel_worksheet/blank.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+@right
 
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Lysozyme | 11.0 | 13.9 |
+| Myoglobin | 7.0 | 16.9 |
+| Chymotrypsin | 9.5 | 22.0 |
+| Albumin | 4.9 | 68.5 |
 
-@body
+- Plot each protein at its expected position. Label the pH and molecular-mass axes with numbers.
 
-- 4
+@speaker-notes
 
-- 4
+Ask each student to plot the four proteins individually. Check that the pI sets the horizontal coordinate and the molecular mass sets the vertical coordinate; SDS-PAGE migration runs downward, so smaller proteins travel farther. Invite students to compare coordinates with a partner before revealing the worked plot.
 
-- 11
+=== layout: two-panels
 
-- 11
+# *Check the 2D Gel Plot*
 
-- 10
+@left
 
-- 10
+![Two-dimensional gel with Albumin, Myoglobin, Chymotrypsin, and Lysozyme plotted from their pI and molecular mass](assets/gel_worksheet/solution.drawn.svg)
 
-- 9
+@right
 
-- 9
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Lysozyme | 11.0 | 13.9 |
+| Myoglobin | 7.0 | 16.9 |
+| Chymotrypsin | 9.5 | 22.0 |
+| Albumin | 4.9 | 68.5 |
 
-- 8
+- Compare each spot's coordinates with the data.
 
-- 8
+@speaker-notes
 
-- 7
+Check the plotted positions against both measurements: pI determines horizontal position and molecular mass determines vertical position. Albumin is the most acidic and largest; lysozyme is the most basic and smallest. Ask students to explain why the smaller proteins migrate farther down the SDS-PAGE dimension.
 
-- 7
+=== layout: two-panels
 
-- 6
+# *Identify the Proteins*
 
-- 6
+@left
 
-- 5
+![Unlabeled two-dimensional gel with four spots labeled A through D](assets/gel_worksheet/identify.drawn.svg)
 
-- 5
+@right
 
-- Chy
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Lysozyme | 11.0 | 13.9 |
+| Myoglobin | 7.0 | 16.9 |
+| Chymotrypsin | 9.5 | 22.0 |
+| Albumin | 4.9 | 68.5 |
 
-- Alb
+- Which protein is each spot, A through D? Explain how both coordinates support each identification.
 
-- Myo
+@speaker-notes
 
-- Lys
-
-- 256
-
-- 128
-
-- 64
-
-- 16
-
-- 32
-
-- 8
-
-- 4
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- C
-
-- A
-
-- B
-
-- D
+Key: A = Albumin, B = Myoglobin, C = Chymotrypsin, D = Lysozyme. Have students justify each answer using its pI and mass, then connect the horizontal and vertical separations to the two dimensions of the gel.
 
 === layout: section
 

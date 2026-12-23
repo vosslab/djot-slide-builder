@@ -1,5 +1,7 @@
 # Lecture 04 development notes
 
+For SVG recipe commands and asset handling, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+
 ## `lect04b-purification.djot`
 
 Import record: [purification import report](assets/lect04b-purification/import_report.json).
@@ -21,6 +23,9 @@ Import record: [electrophoresis import report](assets/lect04c-electrophoresis/im
 - Kept
   every other source figure and placement, including gel images, because they document distinct
   electrophoresis methods and examples. The source JPEGs remain intact.
+- The added gel worksheet assets (`blank`, `solution`, and `identify`) support prediction,
+  worked placement, and spot-identification practice. They use pI for the horizontal position and
+  molecular mass for the vertical SDS-PAGE position.
 
 ## `lect04d-youtube-2D_gel.djot`
 
@@ -28,6 +33,9 @@ Import record: [2D gel video import report](assets/lect04d-youtube-2D_gel/import
 
 - All artwork remains unchanged. The three retained imported frames support the linked instructional
   demonstration and its repeated step-by-step review; no replacement was needed.
+- The later worksheet sequence reuses `gel_worksheet/blank.drawn.svg` and progressively reveals
+  the six-protein gel in `six_15.drawn.svg` through `six_26.drawn.svg`, building the pI and mass
+  axes, protein positions, and final spots in steps.
 
 ## `lect04e-centrifugation.djot`
 

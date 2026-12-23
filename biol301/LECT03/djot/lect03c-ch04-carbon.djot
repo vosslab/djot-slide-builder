@@ -9,7 +9,7 @@ color-theme: genetics
 - Carbon
 - Chapter 4
 - Dr. Neil Voss
-- Jan 23, 2024
+- Tuesday, January 26, 2027
 
 === layout: two-panels
 @replaceme
@@ -70,8 +70,6 @@ color-theme: genetics
 # Carbon-based molecules
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
@@ -79,14 +77,7 @@ color-theme: genetics
 
 ![Slide image 1](assets/lect03c-ch04-carbon/image_001.png)
 
-![Slide image 2](assets/lect03c-ch04-carbon/image_002.png)
-
-![Slide image 3](assets/lect03c-ch04-carbon/image_003.png)
-
-![Slide image 4](assets/lect03c-ch04-carbon/image_004.png)
-
-![Slide image 5](assets/lect03c-ch04-carbon/image_005.png)
-
+=> appear
 - [4]{color=red}
 
 === layout: one-panel
@@ -217,18 +208,17 @@ color-theme: genetics
 - *Urea*
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-- Given a chemical formula for an organic molecule, (e.g., C~6~H~12~O~6~), one can usually deduce its
-    - (more than one answer may be correct)
-  - Structure
-  - Molecular weight
-  - Solubility in water
-  - Smell
+- Given a chemical formula for an organic molecule (e.g., C~6~H~12~O~6~), one can usually deduce its:
+  - (more than one answer may be correct)
+  - A) Structure
+  - B) Molecular weight
+  - C) Solubility in water
+  - D) Smell
 
+=> appear
 - [Answers\:]{color=red}
 - [(B) molecular weight]{color=red}
 - [(C) solubility]{color=red}
@@ -431,11 +421,11 @@ Native reconstruction needed: 13 positioned diagram labels.
 
 Based on carbon&#8217;s valence (4), how many different molecular shapes can be made from 6 carbons?
 
-- 1
-- 2
-- 4
-- 6
-- more than 6
+- A) 1
+- B) 2
+- C) 4
+- D) 6
+- E) more than 6
 
 @answer
 
@@ -683,8 +673,6 @@ What functional group is commonly used in cells to transfer energy from one orga
 Native reconstruction needed: 14 positioned diagram labels.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
@@ -692,8 +680,8 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 - The general structure of amino acids are shown in this figure. What functional groups are highlighted in salmon and yellow, respectively?
 
-- [Answer\: amino and carboxyl]{color=red}
-
+=> appear
+[Answer\: amino and carboxyl]{color=red}
 === layout: section
 
 # Summary

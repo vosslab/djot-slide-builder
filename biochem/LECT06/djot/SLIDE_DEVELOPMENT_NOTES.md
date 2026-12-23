@@ -1,5 +1,7 @@
 # LECT06 slide development notes
 
+For SVG recipe commands and source paths, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+
 Ordinals count every `=== layout:` block, including hidden slides. Import provenance is linked
 per deck. The imported announcement deck is intentionally omitted.
 
@@ -12,6 +14,14 @@ the catalytic-cycle artwork used in neighboring decks. The rate and alcohol-dehy
 are replaced with same-stem drawn SVGs at slides 4 (`image_001`), 14 (`image_001`), 18
 (`image_006`), 20 (`image_009` and `image_010`), and 24 (`image_001`). The source rasters remain
 available as import evidence. See [the reaction placement map](../../../output/biochem_reactions.tsv).
+
+The enzyme-concentration question presents three candidate plots in
+`assets/kinetics_choices/three_plots.drawn.svg`; the reveal identifies the plot with a shared
+`-1/K_M` x-intercept. The later Lineweaver–Burk example gives substrate and initial-velocity data,
+their reciprocals, and the corresponding rate and reciprocal plots. The plotted data assets are at
+`assets/lect06b-mm_kinetics/enzyme_concentration_rate.png` and
+`assets/lect06b-mm_kinetics/enzyme_concentration_reciprocal.png`; these support the progression
+from rate versus substrate concentration to reciprocal-data fitting.
 
 ## `lect06c-mm_equation.djot`
 

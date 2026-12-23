@@ -10,7 +10,12 @@
 
 - Refresh Spring 2027 BCHM artwork across 36 content decks with 134 placements on 122 slides: add four PDB-based WebPs, 34 CDML/SVG pairs, and 64 toolkit SVGs. Deliver GroEL as a separate aid and record source and keep decisions for all 45 decks.
 
+- Document the 20-second GroEL viewing aid and optional energy-focused reaction-motion classroom trials, including G6P equilibrium curves and reproducible local WebP generation.
+
 - Renew carbohydrate artwork in lectures 08B, 08C, 08D, 09B and 09B2. Record 126 placement changes across 72 slides, restore 39 original 08B placements, and verify the 89-page proof and all 170 page images.
+
+- Recover the nine Spring 2027 imports: both courses now have complete 63/63 and 49/49 lecture coverage, plus 38 announcement skeletons. Add the biochemistry image-tools guide and an animated-WebP review folder.
+- Complete the reaction-artwork pass across 78 placements, and update the biochemistry artwork records with 49 content decks and 12 skeletons. The assessment records 1,967 image placements across 1,519 distinct images by SHA-256.
 
 ## 2026-12-15
 

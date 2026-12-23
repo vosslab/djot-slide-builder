@@ -9,7 +9,7 @@ color-theme: genetics
 - Intro to Cells (1)
 - Chapter 6
 - Dr. Neil Voss
-- Feb 1, 2024
+- Thursday, February 4, 2027
 
 === layout: section
 
@@ -138,23 +138,30 @@ color-theme: genetics
 
 - The logistics of carrying out cellular metabolism sets limits on the size of cells
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Cell Size and Waste Removal
 
-@body
+@left
 
-- Both the volume and the surface area for three different cells were measured and shown in the following table\:
-- Which one of the following cells will be able to eliminate waste most efficiently? And Why?
-  - A) *Cell 1* since it has the *smallest volume* and will not produce as much waste as the other cells.
-  - B) *Cell 2* since it has the *highest surface area-to-volume ratio* which facilitates the exchange of materials between a cell and its environment.
-  - C) *Cell 3* since it has the *largest surface area* which will enable it to eliminate all of its wastes quickly.
-  - D) *Cell 3* because it has the *largest volume* to allow wastes to easily diffuse through the plasma membrane.
+Which cell will eliminate waste most efficiently, and why?
 
-- [Answer\: B]{color=red}
+- A) Cell 1: smallest volume, so it produces less waste.
+- B) Cell 2: highest surface-area-to-volume ratio, aiding material exchange.
+- C) Cell 3: largest surface area, so it eliminates waste fastest.
+- D) Cell 3: largest volume, so waste diffuses through its membrane easily.
 
-![Slide image 8](assets/lect06b-cells_1-intro/image_008.png)
+@right
 
+{table-style=standard}
+| Cell | Volume (µm³) | Surface area (µm²) | SA:V ratio |
+| --- | --- | --- | --- |
+| Cell 1 | 9.3 | 26.5 | 2.8 |
+| Cell 2 | 12.2 | 37.1 | 3.0 |
+| Cell 3 | 17.6 | 40.6 | 2.3 |
+
+=> appear
+[Answer\: B]{color=red}
 === layout: one-panel
 @replaceme
 
@@ -184,22 +191,26 @@ color-theme: genetics
 
 Native reconstruction needed: 17 positioned diagram labels.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Modeling Clay
 
-@body
+@left
 
-![Slide image 11](assets/lect06b-cells_1-intro/image_011.png)
+You have a cube of modeling clay. Which change will *decrease* its surface area relative to its volume?
 
-- [Answer\: C]{color=red}
+- A) Pinch the edges into small folds.
+- B) Flatten it into a pancake.
+- C) Round it into a sphere.
+- D) Stretch it into a long, shoebox shape.
 
-- You have a cube of modeling clay in your hands. Which of the following changes to the shape of this cube of clay will *DECREASE* its surface area relative to its volume?
-  - A) Pinch the edges of the cube into small folds.
-  - B) Flatten the cube into a pancake shape.
-  - C) Round the clay up into a sphere.
-  - D) Stretch the cube into a long, shoebox shape.
+@right
 
+![Modeling clay question](assets/lect06b-cells_1-intro/image_011.png)
+
+=> appear
+
+[Answer\: C]{color=red}
 === layout: one-panel
 
 # *The Atlas of Bacterial & Archaeal Cell Structure*

@@ -1,5 +1,3 @@
-color-theme: biochemistry
-
 === layout: one-panel
 
 # *Lecture 5B*
@@ -9,18 +7,19 @@ color-theme: biochemistry
 - Enzymes
 - Chapter 6
 - Dr. Neil Voss
-- Feb 26, 2026
+- Thursday, February 25, 2027
 
 === layout: section
 
 # What is a chemical reaction?
 
 === layout: one-panel
-@replaceme
 
 # *Chemical Reaction*
 
 @body
+
+$$A + B \rightarrow C + D$$
 
 - A chemical reaction rearranges the constituent atoms of a substance to create different substances.
 
@@ -30,11 +29,12 @@ color-theme: biochemistry
 # How do we differentiate a chemical reaction from a physical reaction? Ice &#8594; Water
 
 === layout: one-panel
-@replaceme
 
 # *Chemical Reaction*
 
 @body
+
+$$A + B \rightarrow C + D$$
 
 - Chemical reactions [involve the forming and breaking of chemical bonds]{color=red}
 - Chemical reactions must be distinguished from physical changes.
@@ -79,22 +79,24 @@ color-theme: biochemistry
 - C~4~H~10~
 
 === layout: one-panel
-@replaceme
 
 # *Chemical Reaction*
 
 @body
+
+$$A + B \rightarrow C + D$$
 
 - Chemical reactions involve the forming and breaking of chemical bonds
 - [A chemical reaction rearranges the constituent atoms of a substance to create different substances.]{color=red}
   - [isomerizations are chemical reactions...]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Chemical Reaction*
 
 @body
+
+$$A + B \rightarrow C + D$$
 
 - Chemical reactions involve the forming and breaking of chemical bonds
 - A chemical reaction rearranges the constituent atoms of a substance to create different substances.
@@ -196,11 +198,12 @@ color-theme: biochemistry
 ![Slide image 4](assets/lect05b-enzymes/image_004.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *(1) Oxidoreductases*
 
 @body
+
+$$A^- + B \rightleftharpoons A + B^-$$
 
 - Catalyze oxidation-reduction (redox) reactions.
 - Transfer of electrons or H and O atoms from one substance to another
@@ -209,11 +212,12 @@ color-theme: biochemistry
   - We will first meet a member of this class, lactate dehydrogenase, when we consider glycolysis, the first pathway in glucose degradation.
 
 === layout: one-panel
-@replaceme
 
 # *(2) Transferases*
 
 @body
+
+$$A-B + C \rightleftharpoons A + B-C$$
 
 - Catalyze group transfer reactions
 - These enzymes transfer functional groups between molecules.
@@ -222,11 +226,12 @@ color-theme: biochemistry
   - Kinases transfer phosphate groups
 
 === layout: one-panel
-@replaceme
 
 # *(3) Hydrolases*
 
 @body
+
+$$A-B + H_2O \longrightarrow A-H + B-OH$$
 
 - A hydrolase cleaves molecules by the addition of water.
   - C-O, C-N, and C-S bonds are cleaved by addition of OH^-^ and H^+^
@@ -235,46 +240,47 @@ color-theme: biochemistry
   - Trypsin, the proteolytic enzyme already discussed, is a hydrolase.
 
 === layout: one-panel
-@replaceme
 
 # *(4) Lyases*
 
 @body
 
+$$\overset{X}{A}-\overset{Y}{B} \rightleftharpoons X-Y + A=B$$
+
 - A lyase can remove functional groups to form double bonds.
   - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
 - A lyases can add functional groups to break a double bond.
   - Non-hydrolytic addition of groups from substrates at a double bond location.
-
 === layout: one-panel
-@replaceme
 
 # *(4) Lyases*
 
 @body
 
+$$\overset{OH}{A}-\overset{H}{B} \rightleftharpoons H_2O + A=B$$
+
 - A lyase can remove functional groups to form double bonds.
   - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
 - A lyases can add functional groups to break a double bond.
   - Non-hydrolytic addition of groups from substrates at a double bond location.
-
 === layout: one-panel
-@replaceme
 
 # *(5) Isomerases*
 
 @body
 
+$$\overset{X}{A}-\overset{Z^*}{B} \rightleftharpoons \overset{Z^*}{A}-\overset{X}{B}$$
+
 - Isomerases just rearrange the existing atoms of a molecule, that is, create isomers of the starting material.
   - Chemical formula does not change
 - Allow for structural or geometric changes within a compound.
-
 === layout: one-panel
-@replaceme
 
 # *(6) Ligases*
 
 @body
+
+$$A + B + ATP \longrightarrow A-B + ADP + P_i$$
 
 - Join together two molecules by synthesis of new bonds with simultaneous breakdown of ATP
   - formation of carbon-carbon, carbon-sulfide, carbon-nitrogen, and carbon-oxygen bonds due to condensation reactions

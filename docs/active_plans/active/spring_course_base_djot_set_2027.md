@@ -94,14 +94,24 @@ content, confirm the inferred semester exam dates, clear importer review markers
 classroom-ready ODP/PDF output. Future course-topic and visual review can complete those items
 against the Spring 2027 teaching schedule.
 
-Current import coverage is 58/63 BIOL 301 and 45/49 Biochemistry lecture ODPs. The five BIOL 301
-and four Biochemistry blockers are listed in the course review notes, so acceptance criterion 1 is
-not met yet.
+All in-scope lecture ODPs now have corresponding Djot sources: 63/63 BIOL 301 and 49/49
+Biochemistry. The course reviews record inventory counts and validation evidence. All 26 BIOL 301
+and 12 Biochemistry announcement skeletons are present with meeting dates. Their agenda lines name
+these four class meetings:
+
+- BIOL 301-20A — Tuesday, 11:00–11:50 a.m., SCH 612.
+- BIOL 301-20A — Thursday, 9:30–10:45 a.m., SCH 612.
+- BIOL 301-20A — Thursday, 11:00–11:50 a.m., SCH 612.
+- BCHM 355-20 and BCHM 455-20 — Thursday, 2:00–4:30 p.m., SCH 612.
+
+Lecture-topic mapping and slide-by-slide classroom conversion remain out of scope.
 
 ## Execution and verification
 
-Use `source source_me.sh && python3 deck_tools.py import SOURCE.odp --output DEST.djot` for each
-trusted ODP, with LibreOffice-capable repo commands run through `sandbox_permissions="require_escalated"`.
-Use the repository's course-level `lint` and `capacity` commands after imports. Keep lecture lanes
-isolated: one owner for `biol301/`, one owner for `biochem/`; the manager owns this plan, the
-ledger, root docs, review routing, and final acceptance.
+Final native lint and per-folder capacity commands, outcomes, and diagnostics are recorded in the
+[execution ledger](../workstreams/spring_course_base_djot_set_2027_ledger.md#final-verification).
+These are capacity findings, not failed source lint.
+
+The manager ran two serial `--format all` build loops with elevated execution for LibreOffice-capable
+builds. The explicit inputs and invocations are recorded in the ledger. Nine restored decks total
+are review artifacts; neither build nor structural checks establish classroom readiness.

@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Buffers
 - Chapter 2
 - Dr. Neil Voss
-- Jan 29, 2026
+- Thursday, January 28, 2027
 
 === layout: one-plus-two-panels
 
@@ -121,20 +121,52 @@ Point from HA to A- as hydroxide accepts the proton. Connect that reaction to th
 
 ![Slide image 8](assets/lect02d-ch2-buffers/image_008.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Buffering range*
+# Buffering ranges at 25 °C
 
-@body
+@left
 
-- Typically, buffers are effective in a range of
-  - pH = pK~a~ &#177; 1
-- The the pK~a~ of the buffer can change with the temperature of the solution.
-  - HEPES vs. Tris
+{table-style=standard column-widths="1.4,0.8,1.15" padding="2pt 3pt"}
+| Buffer | pK~a~ | pH range |
+| --- | --- | --- |
+| TAPS | 8.43 | 7.7–9.1 |
+| Bicine | 8.35 | 7.6–9.0 |
+| Tris | 8.06 | 7.5–9.0 |
+| Tricine | 8.05 | 7.4–8.8 |
+| TAPSO | 7.64 | 7.0–8.2 |
+| HEPES | 7.48 | 6.8–8.2 |
+| TES | 7.40 | 6.8–8.2 |
 
-- Table&#160;1\: Common buffers used
-- in molecular biology
+@right
+
+{table-style=standard column-widths="1.4,0.8,1.15" padding="2pt 3pt"}
+| Buffer | pK~a~ | pH range |
+| --- | --- | --- |
+| Phosphate | 7.21 | 6.4–8.0 |
+| MOPS | 7.20 | 6.5–7.9 |
+| PIPES | 6.76 | 6.1–7.5 |
+| Cacodylate | 6.27 | 5.0–7.4 |
+| MES | 6.15 | 5.5–6.7 |
+| Acetate | 4.79 | 4.0–5.6 |
+
+@speaker-notes
+
+Buffers are generally effective from pH = pK~a~ − 1 to pK~a~ + 1. Compare HEPES and Tris: their pK~a~ values shift differently with temperature. The pK~a~ and buffering range values are at 25 °C; ΔpH/°C is the temperature coefficient, and MW is in g/mol.
+
+TAPS: ΔpH/°C −0.018; MW 243.3 g/mol
+Bicine: ΔpH/°C −0.018; MW 163.2 g/mol
+Tris: ΔpH/°C −0.028; MW 121.1 g/mol
+Tricine: ΔpH/°C −0.021; MW 179.2 g/mol
+TAPSO: ΔpH/°C not provided; MW 259.3 g/mol
+HEPES: ΔpH/°C −0.014; MW 238.3 g/mol
+TES: ΔpH/°C −0.020; MW 229.2 g/mol
+Phosphate: ΔpH/°C not provided; MW 97.0 g/mol
+MOPS: ΔpH/°C −0.015; MW 209.3 g/mol
+PIPES: ΔpH/°C −0.008; MW 302.4 g/mol
+Cacodylate: ΔpH/°C not provided; MW 138.0 g/mol
+MES: ΔpH/°C −0.011; MW 195.2 g/mol
+Acetate: ΔpH/°C not provided; MW 60.1 g/mol
 
 === layout: two-over-one-panels
 
@@ -165,23 +197,26 @@ Point from HA to A- as hydroxide accepts the proton. Connect that reaction to th
 
 - Because of the three available protons, phosphate buffer has three titration curves.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 12](assets/lect02d-ch2-buffers/image_012.jpg)
+- Which phosphate species are most abundant at pH 7.4?
+  - A) H~3~PO~4~ and H~2~PO~4~^−^
+  - B) H~2~PO~4~^−^ and HPO~4~^2−^
+  - C) HPO~4~^2−^ and PO~4~^3−^
+  - D) H~2~PO~4~^−^ and PO~4~^3−^
+  - E) H~3~PO~4~ and PO~4~^3−^
+  - F) H~3~PO~4~ and HPO~4~^2−^
 
-- [Answer\: B]{color=red}
+@right
 
-- What are the most abundant chemical form of a phosphate buffer present at pH 7.4?
-  - A) H~3~PO~4~ and H~2~PO~4~^&#8211;^ or
-  - B) H~2~PO~4~^&#8211;^ and HPO~4~^&#8211;2^ or
-  - C) HPO~4~^&#8211;2^ and PO~4~^-3^ or
-  - D) H~2~PO~4~^&#8211;^ and PO~4~^-3^ or
-  - E) H~3~PO~4~ and PO~4~^-3^ or
-  - F) H~3~PO~4~ and HPO~4~^&#8211;2^ or
+=> appear
+![Buffer phosphate dissociation chart](assets/lect02d-ch2-buffers/image_012.jpg)
+
+=> appear
+[*Answer: B*]{color=red}
 
 === layout: section
 

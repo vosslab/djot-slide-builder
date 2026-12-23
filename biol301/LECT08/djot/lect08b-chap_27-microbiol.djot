@@ -8,23 +8,22 @@ color-theme: genetics
 
 - Microbiology
 - Chapter 27
-- Feb 8, 2024
+- Thursday, February 11, 2027
 - [(prepare Google Slides)]{color=red}
 
 === layout: one-panel
-@replaceme
-
 # *Which of the following statements best describes most bacteria?*
 
 @body
-
-- [Answer\: C]{color=red}
 
 - A) They are generally harmful.
 - B) They are limited to living in a few habitats.
 - C) They are very common in the environment.
 - D) They are responsible for the &#8220;common cold.&#8221;
 
+=> appear
+
+[Answer\: C]{color=red}
 === layout: one-panel
 @replaceme
 
@@ -93,8 +92,6 @@ color-theme: genetics
 # SHAPE
 
 === layout: one-panel
-@replaceme
-
 # *What are the three main shapes of bacteria?*
 
 @body
@@ -105,8 +102,8 @@ color-theme: genetics
 - D. Rod, disk, and cube
 - E. Rod, disk, and spiral
 
-- [Answer\: A]{color=red}
-
+=> appear
+[Answer\: A]{color=red}
 === layout: one-panel
 
 # *Bacteria*
@@ -180,9 +177,7 @@ color-theme: genetics
 # ENVIRONMENT
 
 === layout: one-panel
-@replaceme
-
-# *Which one of the following is NOT a type of extremophile?*
+# *Which option is not among the types of extremophiles covered in this lecture?*
 
 @body
 
@@ -192,9 +187,9 @@ color-theme: genetics
 - D) Halophile\: Microorganisms that thrive in high salt concentrations
 - E) Radiophile\: Microorganisms that thrive in high radiation levels
 
+=> appear
 - [Answer\: E]{color=red}
-- [Radiophile is not a recognized type of extremophile.]{color=red}
-
+- [Radiophile is not one of the extremophile types covered in this lecture.]{color=red}
 === layout: one-panel
 
 # *Extremophiles*

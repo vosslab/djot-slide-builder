@@ -2,14 +2,14 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Lecture 24C*
+# *Lecture 24B*
 
 @body
 
 - Prokaryotic Gene Expression
 - Chapter 18
 - Dr. Neil Voss
-- April 18, 2024
+- Thursday, April 22, 2027
 
 === layout: one-panel
 
@@ -131,13 +131,13 @@ Native reconstruction needed: 15 positioned diagram labels.
 - When tryptophan is present, it binds to the trp repressor protein, which [*turns the operon off*]{underline=true}
 - The repressor is active only in the presence of its [*corepressor tryptophan*]{underline=true}; thus the _trp_ operon is turned off (repressed) if tryptophan levels are high
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 4](assets/lect24b-prok_gene_expression/image_004.jpg)
+
+@right
 
 - *Promoter*
 
@@ -158,7 +158,6 @@ Native reconstruction needed: 15 positioned diagram labels.
 - *Operator*
 
 - Fig. 18-UN2
-
 === layout: one-panel
 
 # *Protein Repressors*
@@ -232,15 +231,13 @@ Native reconstruction needed: 29 positioned diagram labels.
 
 - *No RNA made*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 7](assets/lect24b-prok_gene_expression/image_004.jpg)
 
-- [Answer\: C]{color=red}
+@right
 
 - 8) For a repressible operon to be transcribed, which of the following must occur?
   - A) A corepressor must be present.
@@ -248,13 +245,16 @@ Native reconstruction needed: 29 positioned diagram labels.
   - C) RNA polymerase must bind to the promoter, and the repressor must be inactive.
   - D) RNA polymerase must not occupy the promoter, and the repressor must be inactive.
 
-=== layout: one-panel
-@replaceme
+=> appear
 
+[Answer\: C]{color=red}
+=== layout: two-panels
 
-@body
+@left
 
 ![Slide image 7](assets/lect24b-prok_gene_expression/image_004.jpg)
+
+@right
 
 - 2) A lack of which molecule would result in a cell's inability to "turn off" genes?
   - A) operon
@@ -262,8 +262,9 @@ Native reconstruction needed: 29 positioned diagram labels.
   - C) repressor
   - D) corepressor
 
-- [Answer\: C and D]{color=red}
+=> appear
 
+[Answer\: C and D]{color=red}
 === layout: one-panel
 
 # *Repressible and Inducible Operons*
@@ -313,13 +314,13 @@ Native reconstruction needed: 29 positioned diagram labels.
 
 ![Slide image 8](assets/lect24b-prok_gene_expression/image_008.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 9](assets/lect24b-prok_gene_expression/image_009.jpg)
+
+@right
 
 - *Promoter*
 
@@ -340,7 +341,6 @@ Native reconstruction needed: 29 positioned diagram labels.
 - Fig. 18-UN2
 
 - Fig. 18-UN3
-
 === layout: section
 
 # Inactive [_lac_]{underline=true} operon inducer is [*not*]{underline=true} present repressor binds operon
@@ -378,15 +378,13 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 - Fig. 18-4b
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 12](assets/lect24b-prok_gene_expression/image_009.jpg)
 
-- [Answer\: A]{color=red}
+@right
 
 - Which of the following, when taken up by a cell, binds to a repressor so that the repressor no longer binds to the operator?
   - A) inducer
@@ -395,6 +393,9 @@ Native reconstruction needed: 18 positioned diagram labels.
   - D) corepressor
   - E) operator
 
+=> appear
+
+[Answer\: A]{color=red}
 === layout: multiple-choice
 
 @question
@@ -503,23 +504,24 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 ![Slide image 15](assets/lect24b-prok_gene_expression/image_015.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 16](assets/lect24b-prok_gene_expression/image_016.jpg)
 
-- [Answer\: C]{color=red}
+@right
 
-- The lactose operon is likely to be transcribed when \_\_\_\_\_.
+- The lactose operon is likely to be transcribed when ____.
   - A) there is more glucose in the cell than lactose
   - B) there is glucose but no lactose in the cell
   - C) the cyclic AMP and lactose levels are both high within the cell
   - D) the cAMP level is high and the lactose level is low
   - E) the cAMP level is low and the lactose level is high
 
+=> appear
+
+[Answer\: C]{color=red}
 === layout: section
 
 # Importance of _lac_ operon in molecular biology

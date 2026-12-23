@@ -19,7 +19,11 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 ```
 
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
-to edit it. Run the build outside an agent sandbox because PDF output invokes LibreOffice.
+when you need an editable presentation; PDF is the distribution copy. Keep source SVGs in the
+deck assets and let the build handle export—manual flattening is not needed. For agents, run every
+command that can invoke LibreOffice through its repository
+script with `sandbox_permissions="require_escalated"`; this applies to ODP builds, PDF builds,
+and legacy conversion, not only the PDF example.
 
 Aim to keep generated PDFs under 1 MiB, without imposing a hard cap. Files that retain animation
 may exceed that size. Keep original SVG files in the deck assets. ODP export may embed a generated
@@ -65,12 +69,21 @@ supports a connection closer to the main concept before moving a branch.
 
 ## Use SVG figures
 
-Author and regenerate scientific illustrations in SVG Creative Tools.
-[Genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md) and
-[Biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md)
-Copy the finished SVG into the deck's assets directory and reference it with an image link
-that supplies meaningful alt text. See [SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md)
-for asset placement, provenance, and rendered checks.
+Optional artwork tools can create `goodsell-oxillustrate-rs` (`illustrate`) renders of PDB
+structures to WebP, chemical-structure SVGs from Ferrum Chemical Forge including Fischer and
+Haworth projections, protein rotations from Protein Structure Animator, and biological diagrams
+from SVG Creative Tools, including membranes and cells. Install or set up a tool only when you
+want to create that kind of figure; existing figures can be used as assets without their authoring
+tools. Figures do not have to be editable; the ODP presentation is the editable deliverable. The
+slide build still requires its normal dependencies, including `rsvg-convert` from librsvg for
+large SVG components. See [Biochemistry image tools](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) for
+tool details and available links.
+
+For SVG Creative Tools, see its [genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md)
+and [biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md).
+Copy the finished SVG into the deck's assets directory and reference it with an image link that
+supplies meaningful alt text. See [SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md) for asset
+placement, provenance, and rendered checks.
 
 ## Core commands
 
@@ -144,7 +157,8 @@ source source_me.sh && python3 deck_tools.py build exemplars/table_styles.djot -
 ```
 
 Open `output/odp/table_styles.odp` for native table editing and `output/pdf/table_styles.pdf` for
-the distribution copy. Run outside the sandbox because PDF export invokes LibreOffice. See
+the distribution copy. Agents must run this command through its repository script with
+`sandbox_permissions="require_escalated"` because the build can invoke LibreOffice. See
 [slide-specs/TABLE_AUTHORING_GUIDE.md](slide-specs/TABLE_AUTHORING_GUIDE.md) for authoring recipes.
 
 ## Convert an existing deck to Djot

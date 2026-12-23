@@ -9,7 +9,7 @@ color-theme: genetics
 - Fermentation
 - Chapter 9
 - Dr. Neil Voss
-- Feb 27, 2024
+- Tuesday, March 9, 2027
 - [(setup AV)]{color=red}
 
 === layout: section
@@ -364,11 +364,13 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 # Summary
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Slide image 13](assets/lect12c-fermentation/image_013.png)
+
+@right
 
 - If your muscle cells used [alcohol fermentation]{color=#EA7500} instead of [lactic acid fermentation]{color=green}, which of the following might occur?
   - A. Your cells would make _more_ ATP in anaerobic conditions.
@@ -377,9 +379,9 @@ Native reconstruction needed: 16 positioned diagram labels.
   - D. Your cells would recycle _less_ NADH to NAD^+^ in anaerobic conditions.
   - E. Sprinting to catch a bus might lead to alcohol intoxication.
 
-- [Answer\: E]{color=red}
+=> appear
 
-![Slide image 13](assets/lect12c-fermentation/image_013.png)
+[Answer\: E]{color=red}
 
 === layout: two-panels
 
@@ -431,15 +433,13 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 - Fig. 9-20
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 15](assets/lect12c-fermentation/image_015.jpg)
 
-- [Answer\: C]{color=red}
+@right
 
 - During intense exercise, as muscles go into anaerobiosis, the body will increase its consumption of
   - A. fats.
@@ -447,6 +447,10 @@ Native reconstruction needed: 16 positioned diagram labels.
   - C. carbohydrates.
   - D. nucleic acids
   - E. all of the above
+
+=> appear
+
+[Answer\: C]{color=red}
 
 === layout: one-panel
 @replaceme

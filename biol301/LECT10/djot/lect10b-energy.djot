@@ -9,7 +9,7 @@ color-theme: genetics
 - Energy
 - Chapter 8
 - Dr. Neil Voss
-- Feb 20, 2024
+- Tuesday, February 23, 2027
 
 === layout: one-panel
 
@@ -32,14 +32,13 @@ color-theme: genetics
 # Part 1\: Energy
 
 === layout: one-panel
-@replaceme
-
 # *What is Energy?*
 
 @body
 
 ![Slide image 1](assets/lect10b-energy/image_001.png)
 
+=> appear
 - [*Energy*]{underline=true} is the capacity to cause change
 
 === layout: stacked-panels
@@ -381,21 +380,20 @@ The mathematical expression for the change in free energy of a system is &#916;G
 [Answer\: C]{color=red}
 
 === layout: one-panel
-@replaceme
-
+# *What happens to ΔH and TΔS when sodium chloride dissolves?*
 
 @body
 
 - When sodium chloride (table salt) crystals dissolve in water, the temperature of the solution decreases.
 - This means that, for dissociation of Na^+^ and Cl^&#8211;^ ions,
-  - A. the change in enthalpy (&#61508;H) is negative.
-  - B. the change in enthalpy (&#61508;H) is positive, but the change in entropy is greater.
+  - A. the change in enthalpy (ΔH) is negative.
+  - B. the change in enthalpy (ΔH) is positive, but TΔS is larger.
   - C. the reaction cannot occur spontaneously.
 
 - 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
 
-- [Answer\: B]{color=red}
-
+=> appear
+[Answer\: B]{color=red}
 === layout: one-panel
 
 # *Free Energy and Equilibrium*

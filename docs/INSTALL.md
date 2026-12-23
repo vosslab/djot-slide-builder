@@ -33,10 +33,17 @@ Keep the root `package.json` and `package-lock.json` dependency entries for `@ma
 `>=4.1.3`; do not restore the older `^4.0.0` range. Keep the root `@xmldom/xmldom` override at
 `>=0.9.12` when regenerating the lockfile.
 
-## SVG authoring and fonts
+## Optional artwork authoring and fonts
 
-Generate scientific SVG artwork in the companion repository, then copy the finished figures
-into this checkout. [SVG Creative Tools installation](https://github.com/vosslab/svg-creative-tools/blob/main/docs/INSTALL.md)
+Artwork authoring tools are optional: install or set up a tool only when creating or regenerating
+its kind of figure. The [Biochemistry image tools](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) guide
+describes `goodsell-oxillustrate-rs` (`illustrate`) for rendering PDB structures to WebP, Ferrum
+Chemical Forge for chemical-structure SVGs including Fischer and Haworth projections, Protein
+Structure Animator for protein rotations, and SVG Creative Tools for biological diagrams including
+membranes and cells. Available setup links are provided there; setup instructions are not linked
+for every tool. Finished artwork can be copied into this checkout without installing those tools.
+Figures do not have to be editable; the ODP presentation is the editable deliverable. The slide
+build itself still needs the requirements above, including librsvg for large SVG components.
 
 Install all four faces of Atkinson Hyperlegible Next and Mono if you view or export artwork
 that uses these fonts. The bundled TTFs and their notices remain in

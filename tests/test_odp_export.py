@@ -456,6 +456,32 @@ def test_cascade_reveal_targets_resolve_to_native_paragraph_ids(tmp_path: pathli
 
 
 #============================================
+def test_one_panel_appear_targets_only_the_answer_list(tmp_path: pathlib.Path) -> None:
+	"""A text-only frame must not hide its prompt and choices with an answer reveal."""
+	source_path = tmp_path / "one_panel_answer.djot"
+	source_path.write_text("=== layout: one-panel\n\n@body\n\n"
+		"What is the answer?\n\n- Choice A\n- Choice B\n\n=> appear\n"
+		"- Answer C\n- Explanation for answer C.\n", encoding="utf-8")
+	theme = slide_lib.presentation_theme.default_theme()
+	plan = slide_lib.layout_engine.compile_layout_deck(
+		slide_lib.djot_parser.parse_deck(source_path), theme).plan
+	output = exporter.write_odp(plan, theme, tmp_path / "one_panel_answer.odp")
+	with zipfile.ZipFile(output) as archive:
+		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+	target_attribute = f"{{{slide_lib.odp_animation.SMIL_NS}}}targetElement"
+	sets = root.findall(".//{urn:oasis:names:tc:opendocument:xmlns:animation:1.0}set")
+	assert len(sets) == 1
+	target = sets[0].attrib[target_attribute]
+	xml_id = "{http://www.w3.org/XML/1998/namespace}id"
+	targeted = next(item for item in root.iter() if item.attrib.get(xml_id) == target)
+	paragraphs = ["".join(item.itertext()).strip() for item in targeted.findall(
+		f".//{{{exporter.TEXT_NS}}}p")]
+	assert paragraphs == ["Answer C", "Explanation for answer C."]
+	visible_text = "".join(root.itertext())
+	assert all(value in visible_text for value in ("What is the answer?", "Choice A", "Choice B"))
+
+
+#============================================
 def test_object_reveal_target_is_a_native_rounded_answer_popup(tmp_path: pathlib.Path) -> None:
 	"""The answer retains its reveal identity and native editable popup styling."""
 	source_path = tmp_path / "multiple_choice.djot"

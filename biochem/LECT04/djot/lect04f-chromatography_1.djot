@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Chromatography
 - Chapter 5
 - Dr. Neil Voss
-- Feb 12, 2026
+- Thursday, February 11, 2027
 
 === layout: section
 
@@ -34,8 +34,12 @@ color-theme: biochemistry
 
 ![Slide image 1](assets/lect04f-chromatography_1/image_001.jpg)
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+
+@body
+
+![Column chromatography separates two analytes as they move through the column and reach the detector at different times](assets/lect04f-chromatography_1/recovered_002.png)
 
 === layout: one-panel
 
@@ -107,10 +111,13 @@ color-theme: biochemistry
 
 ![Slide image 10](assets/lect04f-chromatography_1/image_010.png)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
-# *HPLC Instrumental setup of an gradient system*
+# *HPLC Instrument Setup with a Gradient System*
+
+@body
+
+![HPLC gradient system with solvent pumps, mixer, sample injector, column, detector, and chromatogram](assets/lect04f-chromatography_1/recovered_012.png)
 
 === layout: one-panel
 @replaceme
@@ -148,10 +155,19 @@ color-theme: biochemistry
 
 ![Slide image 12](assets/lect04f-chromatography_1/image_012.gif)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *Sizes of Instruments*
+
+@body
+
+{table-style=standard}
+| Method | Amount of sample | Column diameter (mm) | Flow rate (mL min^-1^) |
+| --- | --- | --- | --- |
+| Preparative | mg-g | > 4 | > 1 |
+| Analytical | &micro;g-mg | 2-4 | 0.2-1 |
+| Micro | &micro;g | 1 | 0.05-0.1 |
+| Nano | ng-&micro;g | < 1 | < 0.05 |
 
 === layout: section
 
@@ -217,14 +233,25 @@ color-theme: biochemistry
 
 ![Slide image 16](assets/lect04f-chromatography_1/image_016.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
+# Large molecules elute first in size-exclusion chromatography
 
-@body
+@top-left
 
-![Slide image 17](assets/lect04f-chromatography_1/image_017.png)
+![Porous agarose beads used in size-exclusion chromatography](assets/lect04f-chromatography_1/image_017.png)
 
+@top-right
+
+![Size-exclusion pores exclude molecules larger than the pores, admit smaller molecules, and give very small molecules similar access](assets/lect04f-chromatography_1/recovered_021.png)
+
+@bottom
+
+![Porous column separates large molecules first while smaller molecules enter bead pores](assets/lect04f-chromatography_1/recovered_023.png)
+
+@speaker-notes
+
+Size-exclusion chromatography separates by pore access: large molecules elute first, while smaller molecules enter the beads and elute later.
 === layout: one-panel
 
 
@@ -271,13 +298,19 @@ color-theme: biochemistry
 ![Slide image 21](assets/lect04f-chromatography_1/image_021.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Activated Agarose*
 
 @body
 
 ![Slide image 22](assets/lect04f-chromatography_1/image_022.jpg)
+
+{table-style=standard}
+| Name | Functional group | Type |
+| --- | --- | --- |
+| Diethylaminoethyl (DEAE) | -(CH~2~)~2~-NH(CH~2~CH~3~)~2~ | Anion exchanger |
+| Carboxymethyl (CM) | -CH~2~-COO | Cation exchanger |
+
 
 === layout: one-panel
 
@@ -286,10 +319,17 @@ color-theme: biochemistry
 
 ![Slide image 23](assets/lect04f-chromatography_1/image_023.jpg)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *How to get sample unstuck from bead?*
+
+@body
+
+How can the bound sample be released from the bead?
+
+=> appear
+
+![Increasing salt concentration weakens protein binding to charged agarose beads and releases the protein](assets/lect04f-chromatography_1/recovered_031.png)
 
 === layout: one-panel
 
@@ -298,8 +338,11 @@ color-theme: biochemistry
 
 ![Slide image 24](assets/lect04f-chromatography_1/image_024.jpg)
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+@body
+
+![Ion exchange chromatography separates proteins by charge through sample addition, adsorption, and elution, with detector peaks over time](assets/lect04f-chromatography_1/recovered_033.png)
 
 === layout: section
 @replaceme

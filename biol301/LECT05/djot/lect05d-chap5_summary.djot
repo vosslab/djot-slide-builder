@@ -1,0 +1,245 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 5D*
+
+@body
+
+- Chapter 5
+- Summary
+- Dr. Neil Voss
+- Tuesday, February 2, 2027
+
+=== layout: one-panel
+
+# *Macromolecules Review*
+
+@body
+
+{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1,1,1,1.00175}
+| *Molecule name* | *Monomer name* | *Polymer name* | *Example* |
+| Sugar |  |  |  |
+| Lipids |  |  |  |
+| Proteins |  |  |  |
+| Nucleic acids |  |  |  |
+
+=== layout: one-panel
+
+# *Macromolecules Review*
+
+@body
+
+{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1,1,1,1.00175}
+| *Molecule name* | *Monomer name* | *Polymer name* | *Example* |
+| Sugar | Monosaccharides | Polysaccharides | Cellulose, Glycogen, Starch |
+| Lipids | Fatty acids | Triglyceride | Fat, Cholesterol, Phospholipids |
+| Proteins | Amino acids | Polypeptides | Hemoglobin, Collagen |
+| Nucleic acids | Nucleotides | Polynucleotides | DNA, RNA |
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 1](assets/lect05d-chap5_summary/image_001.jpg)
+
+=== layout: one-panel
+
+# *The Roles of Nucleic Acids*
+
+@body
+
+- There are two types of nucleic acids
+  - *Deoxyribonucleic acid (DNA)*
+  - *Ribonucleic acid (RNA)*
+- DNA provides directions for its own replication
+- DNA directs synthesis of messenger RNA (mRNA) and, through mRNA, controls protein synthesis
+- This process is called *gene expression*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 2](assets/lect05d-chap5_summary/image_002.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 3](assets/lect05d-chap5_summary/image_003.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 4](assets/lect05d-chap5_summary/image_004.jpg)
+
+=== layout: one-panel
+
+@body
+
+- If you want to selectively label all polynucleotides being synthesized by cells, what radioactive compound would you add to the medium?
+  - A) ^35^S-labeled sulfate
+  - B) ^32^P-labeled phosphate
+  - C) ^14^C-labeled leucine
+  - D) ^3^H-labeled thymidine
+  - E) ^14^C-labeled guanine
+
+=> appear
+- [Best Answer\: E]{color=red}
+- [Phosphate would label nucleic acids but also phospholipids.]{color=red}
+- [Thymidine would label DNA but not RNA.]{color=red}
+- [Guanine would label both DNA and RNA but not phospholipids.]{color=red}
+=== layout: multiple-choice
+
+@question
+
+Which group of large biological molecules is not synthesized via dehydration reactions?
+
+- A) polysaccharides
+- B) lipids
+- C) proteins
+- D) nucleic acids
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: stacked-panels
+@replaceme
+
+
+@top
+
+- In a fat, three fatty acids are joined to glycerol by an ester linkage, creating a triacylglycerol, or triglyceride
+
+@bottom
+
+![Slide image 5](assets/lect05d-chap5_summary/image_005.jpg)
+
+- *Fatty acid*
+- *(in this case, palmitic acid)*
+
+- *Glycerol*
+
+- *(a) One of three dehydration reactions in the synthesis of a fat*
+
+- *H**~2~**O*
+
+=== layout: multiple-choice
+
+@question
+
+Why are human enzymes that digest starch unable to digest cellulose?
+
+- A) Cellulose is made of amino-containing sugars that cannot be metabolized.
+- B) Cellulose contains L-glucose instead of D-glucose; starch-digesting enzymes are specific for polymers of D-glucose.
+- C) Cellulose has &#946;-glycosidic linkages; starch-digesting enzymes cleave only &#945;-glycosidic linkages.
+- D) Cellulose fibers are covalently cross-linked; starch-digesting enzymes cannot cleave these cross-links.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+Which type of biological polymer has the least diversity in physicochemical properties and structure?
+
+- A) polysaccharides
+- B) polypeptides
+- C) DNA
+- D) RNA
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+If actively growing cells are fed ^14^C-labeled glucose, what macromolecules will become radioactive first?
+
+- A) proteins
+- B) starch
+- C) nucleic acids
+- D) fatty acids
+
+@answer
+
+[Answer\: B]{color=red}
+
+=== layout: stacked-panels
+
+# *Which of the following are LIPIDS?*
+
+@top
+
+![Slide image 007](assets/lect05d-chap5_summary/image_007.png)
+
+![Slide image 012](assets/lect05d-chap5_summary/image_012.png)
+
+![Slide image 008](assets/lect05d-chap5_summary/image_008.png)
+
+![Slide image 009](assets/lect05d-chap5_summary/image_009.png)
+
+@bottom
+
+![Slide image 006](assets/lect05d-chap5_summary/image_006.png)
+
+![Slide image 011](assets/lect05d-chap5_summary/image_011.png)
+
+![Slide image 010](assets/lect05d-chap5_summary/image_010.png)
+
+@citation
+
+Top row from left to right: A, B, C, D. Bottom row: E, F, G.
+=== layout: stacked-panels
+
+# *Categorize the Sugars and Lipids*
+
+@top
+
+![Slide image 007](assets/lect05d-chap5_summary/image_007.png)
+
+![Slide image 012](assets/lect05d-chap5_summary/image_012.png)
+
+![Slide image 008](assets/lect05d-chap5_summary/image_008.png)
+
+![Slide image 009](assets/lect05d-chap5_summary/image_009.png)
+
+@bottom
+
+![Slide image 006](assets/lect05d-chap5_summary/image_006.png)
+
+![Slide image 011](assets/lect05d-chap5_summary/image_011.png)
+
+![Slide image 010](assets/lect05d-chap5_summary/image_010.png)
+
+@citation
+
+*A* glucose · *B* steroid · *C* glucose · *D* glucose   /   *E* fat/triglyceride · *F* fatty acid · *G* fatty acid
+
+=== layout: one-panel
+@replaceme
+
+# *Which Macromolecule?*
+
+@body
+
+- [Carbohydrates]{color=#E8A202} (sugar) have about the same number of oxygens as carbons &#8211; base unit of CH~2~O
+- [Amino acids]{color=blue} (protein) always have a nitrogen (amino&#8594;NH~3~^+^) and also look for the carboxyl groups (acid&#8594;COO^&#8211;^) and common side chains
+- [Nucleic acids]{color=#F10D0C} have carbon rings with nitrogens in the ring.
+- [Lipids]{color=green} (fat) are mostly carbon and hydrogen, with very few, if any, oxygens or nitrogens.
+- [Phosphates]{color=#5B277D} (PO~4~) can be found in any of the macromolecules above, so don&#8217;t let them fool you.
+
+=== layout: section
+@replaceme
+
+# THE END

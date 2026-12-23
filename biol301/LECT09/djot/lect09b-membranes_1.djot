@@ -9,7 +9,7 @@ color-theme: genetics
 - Membranes
 - Chapter 7
 - Dr. Neil Voss
-- Feb 13, 2024
+- Tuesday, February 16, 2027
 
 === layout: section
 
@@ -325,17 +325,16 @@ color-theme: genetics
 ![Slide image 15](assets/lect09b-membranes_1/image_015.png)
 
 === layout: multiple-choice
-@replaceme
 
 @question
 
-What is the main difference between [*integral membrane proteins*]{color=orange} and [*peripheral membrane proteins*]{color=#168253} with respect to their interaction with the cell membrane?
+How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane proteins*]{color=#168253} differ in their interaction with the membrane?
 
-- A) [*Integral membrane proteins*]{color=orange} are embedded in the lipid bilayer of the cell membrane, while [*peripheral membrane proteins*]{color=#168253} are not.
-- B) [*Integral membrane proteins*]{color=orange} are loosely attached to the cell membrane, while [*peripheral membrane proteins*]{color=#168253} are tightly attached.
-- C) [*Integral membrane proteins*]{color=orange} are hydrophobic, while [*peripheral membrane proteins*]{color=#168253} are hydrophilic.
-- D) [*Integral membrane proteins*]{color=orange} can be easily removed from the cell membrane, while [*peripheral membrane proteins*]{color=#168253} cannot.
-- E) [*Integral membrane proteins*]{color=orange} are found in the cytoplasm, while [*peripheral membrane proteins*]{color=#168253} are found in the extracellular space.
+- A. Integral proteins are embedded in the lipid bilayer; peripheral proteins are not.
+- B. Integral proteins are loosely attached; peripheral proteins are tightly attached.
+- C. Integral proteins are hydrophobic; peripheral proteins are hydrophilic.
+- D. Integral proteins are easily removed; peripheral proteins cannot be removed.
+- E. Integral proteins are in the cytoplasm; peripheral proteins are extracellular.
 
 @answer
 
@@ -351,22 +350,23 @@ What is the main difference between [*integral membrane proteins*]{color=orange}
   - proteins that completely cross the lipid bilayer
 - It is based on their secondary structure...
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Which Integral Membrane Protein Is Not Transmembrane?*
 
-@body
+@left
 
-![Slide image 16](assets/lect09b-membranes_1/image_016.png)
+![Integral membrane protein examples](assets/lect09b-membranes_1/image_016.png)
 
-- Which one of the following integral membrane proteins is NOT a transmembrane protein?
-- A. #1 left-most protein with one alpha-helix
-- B. #2 protein with three alpha-helices
+@right
+
+- A. #1, left-most protein with one alpha helix
+- B. #2 protein with three alpha helices
 - C. #3 beta-barrel protein
-- D. right-most protein with one alpha helix
+- D. Right-most protein with one alpha helix
 
-- [Answer\: D]{color=red}
-
+=> appear
+[Answer\: D]{color=red}
 === layout: one-panel
 @replaceme
 
@@ -691,17 +691,16 @@ Which of the following factors is most likely to increase the fluidity of a cell
 [Answer\: C]{color=red}
 
 === layout: multiple-choice
-@replaceme
 
 @question
 
-Which of the following statements best describes the implications of the [*Frye and Edidin experiment*]{color=#BF0041} on the [*fluid mosaic model*]{color=green} of cell membranes?
+What did Frye and Edidin’s experiment show about membrane proteins?
 
-- A) The [*experiment*]{color=#BF0041} provided evidence against the [*model*]{color=green} by demonstrating that the antigens on mouse and human cells were not interchangeable.
-- B) The [*experiment*]{color=#BF0041} confirmed the [*model*]{color=green} by demonstrating the exchange of protein antigens between mouse and human cells.
-- C) The [*experiment*]{color=#BF0041} had no direct implications for the [*model*]{color=green}, as it only studied the exchange of antigens and not the structure of cell membranes.
-- D) The [*experiment*]{color=#BF0041} challenged the [*model*]{color=green} by showing that the exchange of antigens between mouse and human cells was restricted to cells of the same species.
-- E) The [*experiment*]{color=#BF0041} modified the [*model*]{color=green} by showing that the exchange of antigens between mouse and human cells was a gradual process, taking place over a long period of time.
+- A) It showed that antigens on mouse and human cells were not interchangeable.
+- B) After mouse and human cells fused, their labeled membrane proteins intermixed laterally.
+- C) It had no direct implications for the membrane model because it studied antigens, not membrane structure.
+- D) It showed that antigen exchange was restricted to cells of the same species.
+- E) It showed that antigen exchange happened gradually over a long period.
 
 @answer
 

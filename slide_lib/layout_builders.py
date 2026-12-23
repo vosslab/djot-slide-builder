@@ -523,15 +523,16 @@ def _cell_objects(deck: slide_lib.native_model.Deck, cell: slide_lib.native_mode
 				order + len(objects)))
 		return objects
 	if text_blocks:
-		if occupy_placeholder and len(text_blocks) > 1 and any(slide_lib.editable_text.has_reveal(block)
+		if len(text_blocks) > 1 and any(slide_lib.editable_text.has_reveal(block)
 				for block in text_blocks):
 			flow = _ordered_flow(deck, text_blocks, rectangle, theme, contract.name, slot_name,
 				order + len(objects), frame, session)
-			first = flow[0]
-			flow[0] = dataclasses.replace(first,
-				layer=slide_lib.layout_primitives.ObjectLayer.LAYOUT,
-				presentation_member_id=slot_name,
-				placeholder_kind=slide_lib.layout_primitives.PlaceholderKind.OUTLINE)
+			if occupy_placeholder:
+				first = flow[0]
+				flow[0] = dataclasses.replace(first,
+					layer=slide_lib.layout_primitives.ObjectLayer.LAYOUT,
+					presentation_member_id=slot_name,
+					placeholder_kind=slide_lib.layout_primitives.PlaceholderKind.OUTLINE)
 			return objects + flow
 		items = slide_lib.layout_measurement.items_for(text_blocks)
 		size = slide_lib.layout_size_selection.select_size(

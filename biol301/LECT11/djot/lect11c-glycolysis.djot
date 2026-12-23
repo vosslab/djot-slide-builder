@@ -1,0 +1,1001 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 11C*
+
+@body
+
+- Cellular Respiration
+- Chapter 9
+- Dr. Neil Voss
+- Thursday, February 25, 2027
+- [(setup AV)]{color=red}
+
+=== layout: section
+
+# Preview of Cellular Respiration
+
+=== layout: one-panel
+
+# *Cellular Respiration*
+
+@body
+
+- open file
+- 09\_06CellularRespiration.mpg
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 1](assets/lect11c-glycolysis/image_001.jpg)
+
+- Fig. 9-2
+
+- *Light*
+- *energy*
+
+- *ECOSYSTEM*
+
+- *Photosynthesis*
+- *in chloroplasts*
+
+- *CO**~2~* *+ H**~2~**O*
+
+- *Cellular respiration*
+- *in mitochondria*
+
+- *Organic*
+- *molecules*
+
+- *+ O**~2~*
+
+- *ATP powers most cellular work*
+
+- *Heat*
+- *energy*
+
+- *ATP*
+
+=== layout: one-panel
+
+# *Preview of Cellular Respiration*
+
+@body
+
+- Cellular respiration has three (3) stages\:
+  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
+  - *Citric acid cycle* (completes the breakdown of glucose)
+  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 2](assets/lect11c-glycolysis/image_002.jpg)
+
+- Fig. 9-6-1
+
+- *Substrate-level*
+- *phosphorylation*
+
+- *ATP*
+
+- *Cytosol*
+
+- *Glucose*
+
+- *Pyruvate*
+
+- *Glycolysis*
+
+- *Electrons*
+- *carried*
+- *via NADH*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 3](assets/lect11c-glycolysis/image_003.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 4](assets/lect11c-glycolysis/image_004.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: section
+
+# Review of Redox Reactions
+
+=== layout: one-panel
+
+# *Redox Energy*
+
+@body
+
+- Other than breaking bonds, redox reactions are another way for the cell to extract energy from molecules.
+- Redox reactions change the electron state of molecules.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 5](assets/lect11c-glycolysis/image_005.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 5](assets/lect11c-glycolysis/image_005.jpg)
+
+- *GER*
+
+- _LEO_
+
+=== layout: one-panel
+
+# *The Principle of Redox*
+
+@body
+
+- Chemical reactions that transfer electrons between reactants are called oxidation-reduction reactions, or *redox reactions*
+- LEO\: In *oxidation*, a substance [loses electrons]{underline=true}, or is oxidized
+- GER\: In *reduction*, a substance [gains electrons]{underline=true}, or is reduced (the amount of positive charge is reduced)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect11c-glycolysis/image_006.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+
+- Fig. 9-UN2
+
+- Which one is oxidized? LEO\: Which one is losing an electron?
+- A. X
+- B. Y
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 6](assets/lect11c-glycolysis/image_006.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+
+- Fig. 9-UN2
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect11c-glycolysis/image_007.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+- [*(loses electron)*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+- [*(gains electron)*]{color=#078FC2}
+
+- Which one is oxidized? LEO\: Which one is losing an electron?
+- A. Na
+- B. Cl
+
+- Fig. 9-UN1
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 7](assets/lect11c-glycolysis/image_007.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+- [*(loses electron)*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+- [*(gains electron)*]{color=#078FC2}
+
+- Fig. 9-UN1
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect11c-glycolysis/image_008.png)
+
+=== layout: one-panel
+
+# *Redox Reactions*
+
+@body
+
+- Typically, oxidation involves creating X-O bonds
+  - such as C-O or C=O bonds
+  - Example\: C-H to C-OH or C-OH to C=O
+- Reduction involves creating X-H bonds
+  - such as C-H or O-H bonds
+  - Example\: C-OH to C-H, C=O to C-OH
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect11c-glycolysis/image_008.png)
+
+- Which one is oxidized?
+- A. Methane
+- B. Oxygen
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 8](assets/lect11c-glycolysis/image_008.png)
+
+- Which one is oxidized?
+- A. Methane
+- B. Oxygen
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 8](assets/lect11c-glycolysis/image_008.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Some redox reactions change the electron sharing in covalent bonds
+- An example is the reaction between methane and O~2~
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 9](assets/lect11c-glycolysis/image_009.jpg)
+
+- *Reactants*
+
+- [*becomes oxidized*]{color=#0190C8}
+
+- [*becomes reduced*]{color=#0190C8}
+
+- *Products*
+
+- *Methane*
+- *(reducing*
+- *agent)*
+
+- *Oxygen*
+- *(oxidizing*
+- *agent)*
+
+- *Carbon dioxide*
+
+- *Water*
+
+- Fig. 9-3
+
+=== layout: one-panel
+@replaceme
+
+# *Sources of Cellular Energy*
+
+@body
+
+![Slide image 10](assets/lect11c-glycolysis/image_010.png)
+
+- [most reduced]{color=#333399}
+
+- [most oxidized]{color=#333399}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 11](assets/lect11c-glycolysis/image_011.jpg)
+
+- *Dehydrogenase*
+
+- Fig. 9-UN4
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- Electrons from organic compounds are transferred to *NAD**^+^*, a coenzyme
+- As an electron acceptor, NAD^+^ functions as an oxidizing agent during cellular respiration
+- Each NADH (the reduced form of NAD^+^) represents stored energy that is tapped to synthesize ATP
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect11c-glycolysis/image_012.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 13](assets/lect11c-glycolysis/image_013.png)
+
+=== layout: stacked-panels
+
+# *How it works...*
+
+@top
+
+![Slide image 14](assets/lect11c-glycolysis/image_014.png)
+
+@bottom
+
+![Slide image 15](assets/lect11c-glycolysis/image_015.png)
+
+=== layout: stacked-panels
+@replaceme
+
+# *Other electron acceptors*
+
+@top
+
+![Slide image 16](assets/lect11c-glycolysis/image_016.png)
+
+@bottom
+
+![Slide image 17](assets/lect11c-glycolysis/image_017.png)
+
+=== layout: one-panel
+@replaceme
+
+# *Nicotine*
+
+@body
+
+![Slide image 18](assets/lect11c-glycolysis/image_018.png)
+
+![Slide image 19](assets/lect11c-glycolysis/image_019.png)
+
+![Slide image 20](assets/lect11c-glycolysis/image_020.png)
+
+- FAD+
+
+- FADH~2~
+
+=== layout: section
+
+# Details of Cellular Respiration
+
+=== layout: one-panel
+@replaceme
+
+# *Cellular Respiration*
+
+@body
+
+![Slide image 21](assets/lect11c-glycolysis/image_021.jpg)
+
+- [*becomes oxidized*]{color=#078FC2}
+
+- [*becomes reduced*]{color=#078FC2}
+
+- Fig. 9-UN3
+
+- KNOW THIS
+
+=== layout: one-panel
+@replaceme
+
+# *Cellular Respiration*
+
+@body
+
+- Cellular respiration has three stages\:
+  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
+  - The *citric acid cycle* (completes the breakdown of glucose)
+  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis) &#8211; includes the electron transport chain and chemiosmosis
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect11c-glycolysis/image_002.jpg)
+
+- Fig. 9-6-1
+
+- *Substrate-level*
+- *phosphorylation*
+
+- *ATP*
+
+- *Cytosol*
+
+- *Glucose*
+
+- *Pyruvate*
+
+- *Glycolysis*
+
+- *Electrons*
+- *carried*
+- *via NADH*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect11c-glycolysis/image_003.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect11c-glycolysis/image_004.jpg)
+
+Native reconstruction needed: 15 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect11c-glycolysis/image_022.jpg)
+
+Native reconstruction needed: 43 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect11c-glycolysis/image_023.jpg)
+
+Native reconstruction needed: 21 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis
+
+=== layout: one-panel
+
+# *Importance of Glycolysis*
+
+@body
+
+- Glycolysis is the first step in energy production from glucose
+  - Specifically, it converts glucose into 2 pyruvate molecules
+- Central energy-yielding pathway
+  - Overlaps with pyruvate &#8594; glucose pathway
+- Provides precursors for many biosynthetic pathways
+- Illustrates enzyme catalysis and regulatory mechanisms
+- Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect11c-glycolysis/image_024.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 25](assets/lect11c-glycolysis/image_025.jpg)
+
+- *Part 1\:*
+- *6 carbon molecules*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect11c-glycolysis/image_026.jpg)
+
+- *Part 2\:*
+- *3 carbon molecules*
+
+=== layout: section
+
+# Glycolysis, Step 1 Glucose &#8594; G6P
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect11c-glycolysis/image_027.jpg)
+
+- *ATP*
+
+- *ADP*
+
+- *Hexokinase*
+
+- *1*
+
+- *ATP*
+
+- *ADP*
+
+- *Hexokinase*
+
+- *1*
+
+- *Glucose*
+
+- *Glucose-6-phosphate*
+
+- *Glucose*
+
+- *Glucose-6-phosphate*
+
+=== layout: section
+
+# Glycolysis, Step 2 G6P &#8594; F6P
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect11c-glycolysis/image_028.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+- (4) Xylose isomerase (aka [glucose isomerase]{underline=true}) converts glucose to about 42% fructose and 50%+ glucose
+
+![Slide image 29](assets/lect11c-glycolysis/image_029.png)
+
+![Slide image 30](assets/lect11c-glycolysis/image_030.png)
+
+![Slide image 31](assets/lect11c-glycolysis/image_031.png)
+
+![Slide image 32](assets/lect11c-glycolysis/image_032.jpg)
+
+=== layout: section
+
+# Glycolysis, Step 3 F6P &#8594; F1,6BP
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 33](assets/lect11c-glycolysis/image_033.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis, Step 4 F1,6BP &#8594; DHAP + GAP
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 34](assets/lect11c-glycolysis/image_034.jpg)
+
+Native reconstruction needed: 27 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Cut F-1,6P in Half*
+
+@body
+
+![Slide image 35](assets/lect11c-glycolysis/image_035.jpg)
+
+=== layout: section
+
+# Glycolysis, Side Step 5 DHAP &#8594;  GAP Steps 4 + 5\: F1,6BP &#8594;  2 GAP
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 36](assets/lect11c-glycolysis/image_036.jpg)
+
+=== layout: section
+
+# [End of Part 1]{color=red} So far what has been the total input and output? Glucose + ?? &#8594; 2 GAP + ??
+
+=== layout: section
+
+# Glycolysis, Step 6 GAP &#8594; 1,3-BPG GAP + NAD^+^ + P~i~ &#8594; 1,3-BPG + NADH
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect11c-glycolysis/image_037.jpg)
+
+Native reconstruction needed: 25 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+# *GAPDH*
+
+@body
+
+![Slide image 38](assets/lect11c-glycolysis/image_038.png)
+
+- Glyceraldehyde 3-phosphate dehydrogenase
+  - a.k.a. GAPDH
+- BIOL 301 semester long sequencing project
+
+=== layout: section
+
+# Interesting aside to this reaction (for biochem class)
+
+=== layout: one-panel
+
+# *Intermediate\: Oxidation then Dehydration*
+
+@body
+
+![Slide image 39](assets/lect11c-glycolysis/image_039.jpg)
+
+=== layout: one-panel
+
+# *Going to Get Stuck!*
+
+@body
+
+![Slide image 40](assets/lect11c-glycolysis/image_040.png)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 41](assets/lect11c-glycolysis/image_041.jpg)
+
+=== layout: section
+
+# Glycolysis, Step 7 1,3-BPG &#8594; PG3
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 42](assets/lect11c-glycolysis/image_042.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 43](assets/lect11c-glycolysis/image_043.jpg)
+
+Native reconstruction needed: 26 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis, Step 8 PG3 &#8594; PG2
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 44](assets/lect11c-glycolysis/image_044.jpg)
+
+Native reconstruction needed: 28 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis, Step 9 PG2 &#8594; PEP Rate limiting step &#8211; can stall glycolysis
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect11c-glycolysis/image_045.jpg)
+
+Native reconstruction needed: 34 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis, Step 10 PEP &#8594; [Pyruvate]{underline=true} (and finish)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 45](assets/lect11c-glycolysis/image_042.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 46](assets/lect11c-glycolysis/image_046.jpg)
+
+Native reconstruction needed: 41 positioned diagram labels.
+
+=== layout: section
+
+# Glycolysis Overview Glucose &#8594; 2 Pyruvate
+
+=== layout: multiple-choice
+
+@question
+
+During glycolysis, for each mole of glucose oxidized to pyruvate
+
+- A. 6 moles of ATP are produced.
+- B. 4 moles of ATP are used, and 2 moles of ATP are produced.
+- C. 2 moles of ATP are used, and 4 moles of ATP are produced.
+- D. 2 moles of ATP are used, and 2 moles of ATP are produced.
+- E. net 4 moles of ATP are produced.
+
+@answer
+
+[Answer\: C]{color=red}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 47](assets/lect11c-glycolysis/image_047.jpg)
+
+- *Inputs*
+
+- *Glycolysis*
+
+- *Outputs*
+
+- *+*
+
+- *2*
+
+- *2*
+
+- *ATP*
+
+- *NADH*
+
+- *2*
+
+- *Glucose*
+
+- *Pyruvate*
+
+- Fig. 9-UN5
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 47](assets/lect11c-glycolysis/image_024.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: section
+
+# For next quiz, you must know the order of the 11 molecules in glycolysis
+
+=== layout: section
+
+# Glycolysis Activity
+
+=== layout: one-panel
+
+# *Glycolysis Activity*
+
+@body
+
+- In groups of 2 or 3, get together and draw all 11 molecules of glycolysis in order.
+  - Think about what changes from one molecule to the next.
+- Each group will be assigned to explain 2 steps of glycolysis on the projector.
+- Hints\:
+  - think about how many carbons and phosphates (P) each molecule would have
+  - molecules next to one another are similar
+  - working backwards can be helpful, DHAP and GAP are the hardest to identify
+  - 1. Glucose &#8594; 2. G6P &#8594; 3. F6P &#8594; 4. F1,6BP &#8594; 5. DHAP &#8594; 6. GAP &#8594; 7. 1,3BPG &#8594; 8. PG3 &#8594; 9. PG2 &#8594; 10. PEP &#8594; 11. Pyruvate
+
+=== layout: stacked-panels
+
+@top
+
+![A](assets/lect11c-glycolysis/image_048.png)
+
+![B](assets/lect11c-glycolysis/image_053.png)
+
+![C](assets/lect11c-glycolysis/image_052.png)
+
+![D](assets/lect11c-glycolysis/image_051.png)
+
+![E](assets/lect11c-glycolysis/image_058.png)
+
+![F](assets/lect11c-glycolysis/image_057.png)
+
+@bottom
+
+![G](assets/lect11c-glycolysis/image_055.png)
+
+![H](assets/lect11c-glycolysis/image_054.png)
+
+![J](assets/lect11c-glycolysis/image_049.png)
+
+![K](assets/lect11c-glycolysis/image_050.png)
+
+![L](assets/lect11c-glycolysis/image_056.png)
+
+=== layout: stacked-panels
+
+# Match A–F Above and G, H, J, K, L Below
+
+@top
+
+![A](assets/lect11c-glycolysis/image_048.png)
+
+![B](assets/lect11c-glycolysis/image_053.png)
+
+![C](assets/lect11c-glycolysis/image_052.png)
+
+![D](assets/lect11c-glycolysis/image_051.png)
+
+![E](assets/lect11c-glycolysis/image_058.png)
+
+![F](assets/lect11c-glycolysis/image_057.png)
+
+@bottom
+
+![G](assets/lect11c-glycolysis/image_055.png)
+
+![H](assets/lect11c-glycolysis/image_054.png)
+
+![J](assets/lect11c-glycolysis/image_049.png)
+
+![K](assets/lect11c-glycolysis/image_050.png)
+
+![L](assets/lect11c-glycolysis/image_056.png)
+
+@citation
+
+*Choices*   Glucose · G6P · F6P · F1,6BP · DHAP · GAP · 1,3BPG · PG3 · PG2 · PEP · pyruvate
+
+@speaker-notes
+
+Think about what changes from one molecule to the next.
+Think about how many carbons and phosphates (P) each molecule has.
+Molecules next to one another are similar.
+Working backwards can be helpful; DHAP and GAP are the hardest to identify.
+
+=== layout: stacked-panels
+
+# Key for A–F Above and G, H, J, K, L Below
+
+@top
+
+![A](assets/lect11c-glycolysis/image_048.png)
+
+![B](assets/lect11c-glycolysis/image_053.png)
+
+![C](assets/lect11c-glycolysis/image_052.png)
+
+![D](assets/lect11c-glycolysis/image_051.png)
+
+![E](assets/lect11c-glycolysis/image_058.png)
+
+![F](assets/lect11c-glycolysis/image_057.png)
+
+@bottom
+
+![G](assets/lect11c-glycolysis/image_055.png)
+
+![H](assets/lect11c-glycolysis/image_054.png)
+
+![J](assets/lect11c-glycolysis/image_049.png)
+
+![K](assets/lect11c-glycolysis/image_050.png)
+
+![L](assets/lect11c-glycolysis/image_056.png)
+
+@citation
+
+*A* 9 PG2·*B* 2 G6P·*C* 10 PEP·*D* 1 Glucose·*E* 6 GAP·*F* 11 pyruvate·*G* 7 1,3BPG·*H* 8 PG3·*J* 3 F6P·*K* 4 F1,6BP·*L* 5 DHAP
+
+=== layout: section
+@replaceme
+
+# THE END

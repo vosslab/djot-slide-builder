@@ -10,7 +10,7 @@ color-theme: biochemistry
 - Chapter 3
 - [_(Prepare Google Docs)_]{color=red}
 - Dr. Neil Voss
-- Feb 5, 2026
+- Thursday, February 4, 2027
 
 === layout: section
 
@@ -117,13 +117,23 @@ color-theme: biochemistry
 - At pH 7, what percent of amino acids will have a protonated [amino group -NH]{color=blue}[~3~]{color=blue}[+]{color=blue}.
 
 === layout: one-panel
-@replaceme
+
 
 # *Ratio of NH**~2~* *vs. NH**~3~**^+^*
 
 @body
 
-- At pH&#160;7 for every, amino acid in the NH~2~ form there are 251 in the NH~3~^+^ form or *99.6%*
+- At pH&#160;7, for every 251 amino groups in the NH~3~^+^ form, about one is in the NH~2~ form; *99.6%* are NH~3~^+^*
+
+$$\mathrm{pH} = \mathrm{p}K_a + \log\left(\frac{[\mathrm{NH}_2]}{[\mathrm{NH}_3^+]}\right)$$
+
+$$7.0 = 9.4 + \log\left(\frac{[\mathrm{NH}_2]}{[\mathrm{NH}_3^+]}\right)$$
+
+$$-2.4 = \log\left(\frac{[\mathrm{NH}_2]}{[\mathrm{NH}_3^+]}\right)$$
+
+$$\frac{[\mathrm{NH}_2]}{[\mathrm{NH}_3^+]} = 10^{-2.4} \approx 0.004$$
+
+$$\frac{[\mathrm{NH}_3^+]}{[\mathrm{NH}_2]} = 10^{2.4} \approx 251:1$$
 
 === layout: one-panel
 @replaceme
@@ -141,13 +151,21 @@ color-theme: biochemistry
 - At pH 7, what percent of amino acids will have a deprotonated [carboxyl group -COO&#8211;]{color=red}.
 
 === layout: one-panel
-@replaceme
+
 
 # *Ratio of COOH vs. COO**^&#8211;^*
 
 @body
 
-- At pH&#160;7 for every, amino acid in the COOH form there are 63,000 in the COO^&#8211;^ form or *99.998%*
+- At pH&#160;7, for every 63,000 carboxyl groups in the COO^&#8211;^ form, about one is in the COOH form; *99.998%* are COO^&#8211;^*
+
+$$\mathrm{pH} = \mathrm{p}K_a + \log\left(\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]}\right)$$
+
+$$7.0 = 2.2 + \log\left(\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]}\right)$$
+
+$$4.8 = \log\left(\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]}\right)$$
+
+$$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 
 === layout: one-panel
 @replaceme

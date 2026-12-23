@@ -15,6 +15,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   retain the original SVG and use export-only WebP rasterization. Use Ferrum for Fischer projections
   and Haworth projections (December 22, 2026).
 - Use librsvg's `rsvg-convert` for SVG rendering. Never use Inkscape (December 22, 2026).
+- I teach biochemistry with an emphasis on energetics. For animated reactions, start with the
+  substrate and let it become the product in place. Leave out the reaction arrow and keep the
+  bonds dark (December 22, 2026).
+- Keep active-learning activities in my lectures. Use `$vosslab-skills:active-learning-expert`
+  for this work (December 22, 2026).
 
 - Use fixed palette hues across figures. Keep a consistent hue and choose from extra light,
   light, medium, dark, and extra dark as the figure requires (November 18, 2026).

@@ -10,7 +10,7 @@ color-theme: genetics
 - DNA Packaging
 - Chapter 16
 - Dr. Neil Voss
-- March 28, 2024
+- Thursday, April 1, 2027
 
 === layout: section
 
@@ -464,23 +464,20 @@ In what order do the following enzymes and polypeptides function during replicat
 
 [Answer\: E, C, A, D, B, G, F]{color=red}
 
-=== layout: stacked-panels
-@replaceme
+=== layout: one-panel
+# *Put these DNA structures in order from smallest to largest.*
 
+@body
 
-@top
+- A) Loop domains\: folded chromatin arranged into regions
+- B) Metaphase chromosome\: the entire linear DNA molecule
+- C) Scaffolded domains\: many condensed loops
+- D) Nucleosome\: DNA wrapped around histone proteins
+- E) Double helix\: polynucleotides of DNA
+- F) Chromatin fiber\: stacked and coiled nucleosomes
 
-- Arrange the following in order of size, from smallest to largest.
-  - A) Loop domains\: folded chromatin arranged into regions
-  - B) Metaphase chromosome\: the entire linear DNA molecule
-  - C) Scaffolded domains\: many condensed loops
-  - D) Nucleosome\: DNA wrapped around histone proteins
-  - E) Double helix\: polynucleotides of DNA
-  - F) Chromatin fiber\: stacked and coiled nucleosomes
-
-@bottom
-
-- [Answer\: E,D,F,A,C,B]{color=red}
+=> appear
+[Answer\: E, D, F, A, C, B]{color=red}
 
 === layout: one-panel
 

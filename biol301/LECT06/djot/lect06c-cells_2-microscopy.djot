@@ -9,7 +9,7 @@ color-theme: genetics
 - Cellular Microscopy (2)
 - Chapter 6
 - Dr. Neil Voss
-- Feb 1, 2024
+- Thursday, February 4, 2027
 
 === layout: section
 
@@ -250,23 +250,25 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 ![Slide image 14](assets/lect06c-cells_2-microscopy/image_014.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Toy Microscope
 
-@body
+@left
 
-![Slide image 15](assets/lect06c-cells_2-microscopy/image_015.png)
+A toy microscope magnifies nearly as much as a more costly college microscope. What is the main reason for the price difference?
 
-- A newspaper ad for a local toy store indicates that an inexpensive toy microscope available for a small child is able to magnify specimens nearly as much as the more costly microscope available in your college lab.
-- What is the primary reason for the price difference?
-  - A) The toy microscope does not have the same fine control for focus of the specimen.
-  - B) The toy microscope magnifies a good deal, but has low resolution and therefore poor quality images.
-  - C) The college microscope produces greater contrast in the specimens.
-  - D) The toy microscope usually uses a different wavelength of light source.
+- A) The toy microscope has less precise focus control.
+- B) It magnifies well but has low resolution and poor image quality.
+- C) The college microscope produces greater contrast.
+- D) The toy microscope usually uses a different light wavelength.
 
-- [Answer\: B]{color=red}
+@right
 
+![Toy microscope question](assets/lect06c-cells_2-microscopy/image_015.png)
+
+=> appear
+[Answer\: B]{color=red}
 === layout: section
 
 # Electron Microscopes

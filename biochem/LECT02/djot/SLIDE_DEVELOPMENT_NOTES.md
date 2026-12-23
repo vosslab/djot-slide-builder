@@ -1,5 +1,7 @@
 # Lecture 02 development notes
 
+For Ferrum drawing and render commands, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+
 ## `lect02b-ch2-water.djot`
 
 Import record: [water import report](assets/lect02b-ch2-water/import_report.json).
@@ -11,6 +13,10 @@ Import record: [water import report](assets/lect02b-ch2-water/import_report.json
 - Kept the other water, cell, base-pair, bond-strength, and network figures, including
   both placements of image 014, because they preserve source-specific examples, measurements, and
   reveal progression. The listed replacements are the only water-deck art changes recorded here.
+- The functional-group quick question uses `quick_question.drawn.svg`, with its editable
+  `quick_question.cdml` source in this deck's asset folder. The glucose solubility question at
+  slide 41 reuses `solubility_glucose.drawn.svg` so students can inspect the same molecule in the
+  water-solubility context.
 
 ## `lect02c-ch2-pH.djot`
 
@@ -33,6 +39,10 @@ Import record: [buffer import report](assets/lect02d-ch2-buffers/import_report.j
   `../ph_buffers/phosphate-dissociations.drawn.svg`; preserves all three phosphate dissociations and pKa values.
 - The listed redraws replace the source figures at these placements; other source figures and
   repeated placements remain for continuity with the buffer lesson and worked examples.
+- The buffer table compares pK~a~, effective range, temperature coefficient, and molecular mass
+  for common buffers at 25 °C; the speaker notes clarify how to interpret those columns and compare
+  HEPES with Tris. The earlier buffer-mixing schematic supplies a particle-level example for the
+  acid-base pair concept.
 
 ## Approved reaction redraws
 

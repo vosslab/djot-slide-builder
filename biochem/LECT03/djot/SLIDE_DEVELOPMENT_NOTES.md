@@ -111,14 +111,11 @@ report records source-slide mapping, original image slots, and review findings.
   `biochem/LECT03/djot/assets/lect03e-protein_4-fold/image_002.webp`. The delivered canvas is
   1800 × 1220 px to preserve the original scene framing without scaling or changing the
   transparent padding. The downloaded CIF and intermediate files belong in `_temp/`.
-- A separate
-  [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) accompanies slide 27; the Djot slide does not embed the animation. It shows
-  deposited 1OEL assembly 1 as two heptameric rings during a rigid viewpoint turn, with no
-  conformational change, GroES, ATP, or folding cycle. Reproduce it from `~/nsh/protein-structure-animator`:
+- The [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) is an optional viewing aid for slide 27; the Djot slide does not embed it. Its 500 unique 640 × 640 frames at 25 fps show deposited 1OEL assembly 1 as two heptameric rings during a slow 20-second rigid viewpoint turn. It shows no conformational change, GroES, ATP, or folding cycle. Reproduce it from `~/nsh/protein-structure-animator`:
 
   ```bash
   bash examples/download_inputs.sh
-  source source_me.sh && python3 -m examples.groel_rotation.biochem \
+  source source_me.sh && python3 -B -m examples.groel_rotation.biochem \
     --illustrate ../RUST/goodsell-oxillustrate-rs/target/release/illustrate
   ```
 

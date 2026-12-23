@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Phospholipids
 - Chapter 11
 - Dr. Neil Voss
-- April 16, 2026
+- Thursday, April 15, 2027
 
 === layout: section
 
@@ -48,17 +48,12 @@ color-theme: biochemistry
 ![Slide image 3](assets/lect10c-lipids_2-phospholipids/fatty_acid_packing.drawn.svg)
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
 ![Slide image 4](assets/lect10c-lipids_2-phospholipids/image_004.jpg)
 
 === layout: one-panel
-@replaceme
-
-# *Body Membranes*
 
 @body
 
@@ -68,28 +63,30 @@ color-theme: biochemistry
   - C. gas
   - D. plasma &#8211; made by heating a gas until its electrons have sufficient energy to escape the hold of the positively charged nuclei
 
-- [Answer\: B]{color=red}
+=> appear
+[Answer\: B]{color=red}
+=== layout: one-plus-two-panels
 
-=== layout: one-panel
-@replaceme
+@left
 
+- Compared to tropical fish, arctic fish oils would predominantly contain these types of fatty acids\:
+  - A) mono-saturated
+  - B) poly-saturated
+  - C) cis-monounsaturated
+  - D) trans-monounsaturated
+  - E) cis-polyunsaturated
+  - F) trans-polyunsaturated
 
-@body
+=> appear
+[Answer\: E]{color=red}
+
+@top-right
 
 ![Slide image 5](assets/lect10c-lipids_2-phospholipids/image_005.png)
 
+@bottom-right
+
 ![Slide image 6](assets/lect10c-lipids_2-phospholipids/image_006.png)
-
-- [Answer\: E]{color=red}
-
-- Compared to tropical fish, arctic fish oils would be predominantly contain these types of fatty acids\:
-  - mono-saturated
-  - poly-saturated
-  - cis-monounsaturated
-  - trans-monounsaturated
-  - cis-polyunsaturated
-  - trans-polyunsaturated
-
 === layout: multiple-choice
 
 @question
@@ -277,13 +274,10 @@ color-theme: biochemistry
 ![Slide image 21](assets/lect10c-lipids_2-phospholipids/image_021.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Quick Question*
 
 @body
-
-- [Answer\: A]{color=red}
 
 - In triglycerides, the fatty acids are linked to the glycerol backbone by the \_\_\_\_ linkages.
   - A) ester
@@ -292,6 +286,8 @@ color-theme: biochemistry
   - D) glycosidic
   - E) ether
 
+=> appear
+[Answer\: A]{color=red}
 === layout: one-panel
 hidden: true
 

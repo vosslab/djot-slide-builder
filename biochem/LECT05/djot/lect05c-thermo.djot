@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Thermodynamics
 - Chapter 6
 - Dr. Neil Voss
-- Feb 26, 2026
+- Thursday, February 25, 2027
 
 === layout: section
 
@@ -31,7 +31,6 @@ color-theme: biochemistry
   - Controlled by catalysts and enzymes
 
 === layout: one-panel
-@replaceme
 
 # *What is Energy?*
 
@@ -39,6 +38,7 @@ color-theme: biochemistry
 
 ![Slide image 1](assets/lect05c-thermo/image_001.png)
 
+=> appear
 - [*Energy*]{underline=true} is the capacity to cause change
 
 === layout: one-panel
@@ -332,7 +332,6 @@ Native reconstruction needed: 17 positioned diagram labels.
 ![Slide image 14](assets/lect05c-thermo/image_014.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *&#916;G Definitions*
 
@@ -341,6 +340,8 @@ Native reconstruction needed: 17 positioned diagram labels.
 - [&#916;G = Gibbs free energy]{color=red}
 - [&#916;G&#176; = standard free energy]{color=#800080} change at T = 25&#176;C
 - [&#916;G&#176;&#697; = biochemical standard free energy]{color=green} change at pH 7.0 and T = 25&#176;C
+
+$$\Delta G^{\circ\prime} = -RT \ln K'_{\mathrm{eq}}$$
 
 === layout: one-panel
 
@@ -400,7 +401,6 @@ Native reconstruction needed: 17 positioned diagram labels.
   - If H^+^ or H~2~O are involved reaction they don&#8217;t &#8220;count&#8221; for thermodynamics
 
 === layout: one-panel
-@replaceme
 
 # *Note of log vs. ln*
 
@@ -410,47 +410,49 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 - [Natural logarithm]{underline=true}
 
-=== layout: one-panel
-@replaceme
+$$\mathrm{pH} = \mathrm{p}K_a + \log\left(\frac{[\mathrm{A}^-]}{[\mathrm{HA}]}\right)$$
 
-# *Relationship between K'eq and &#8710;G&#186;&#8217;*
+$$\Delta G^{\circ\prime} = -RT \ln K'_{\mathrm{eq}}$$
+
+=== layout: one-panel
+
+# *Reaction quotient and free energy*
 
 @body
 
-- &#8710;G = &#8710;G&#176;&#697; + RT ln
-- For T = 298K, RT = 2.47 kJ
-- At equilibrium, &#8710;G = 0, so
-  - &#8710;G&#176;&#697; = &#8211; RT ln
+$$A + B \rightleftharpoons C + D$$
 
-- \[C\] \[D\]
+$$Q = \frac{[C][D]}{[A][B]}$$
 
-- \[A\] \[B\]
+$$\Delta G = \Delta G^{\circ\prime} + RT \ln Q$$
 
-- \[C\] \[D\]
+At equilibrium, ΔG is zero and Q equals K'~eq~:
 
-- \[A\] \[B\]
+$$\Delta G = 0,\qquad Q = K'_{\mathrm{eq}}$$
+
+At 298 K, RT ≈ 2.47 kJ mol^-1^.
 
 === layout: one-panel
-@replaceme
 
-# *Relationship between K'eq and &#8710;G&#186;&#8217;*
+# *K'eq and standard free energy*
 
 @body
 
-- &#8710;G = &#8710;G&#176;&#697; + RT ln
-- At equilibrium, &#8710;G = 0, so
-  - &#8710;G&#176;&#697; = &#8211; RT ln
-- K'~eq~ = simply ratio btw. product and substrate
-  - &#8710;G&#176;&#697; = &#8211;RT ln K'~eq~ = -2.47 ln K'~eq~
-- K'~eq~ = exp(&#8211;&#8710;G&#176;&#697;/RT) = exp(&#8211;&#8710;G&#176;&#697;/2.47)
+At equilibrium, substitute Q = K'~eq~ and ΔG = 0:
 
-- \[C\] \[D\]
+$$0 = \Delta G^{\circ\prime} + RT \ln K'_{\mathrm{eq}}$$
 
-- \[A\] \[B\]
+Rearrange:
 
-- \[C\] \[D\]
+$$\Delta G^{\circ\prime} = -RT \ln K'_{\mathrm{eq}}$$
 
-- \[A\] \[B\]
+At 298 K:
+
+$$\Delta G^{\circ\prime} \approx -(2.47\,\mathrm{kJ\,mol^{-1}})\ln K'_{\mathrm{eq}}$$
+
+Solve for K'~eq~:
+
+$$K'_{\mathrm{eq}} = \exp\left(-\frac{\Delta G^{\circ\prime}}{RT}\right) \approx \exp\left(-\frac{\Delta G^{\circ\prime}}{2.47\,\mathrm{kJ\,mol^{-1}}}\right)$$
 
 === layout: stacked-panels
 @replaceme
@@ -491,21 +493,26 @@ Native reconstruction needed: 17 positioned diagram labels.
 # What is &#8710;G&#176;&#697; when K'~eq~ = 10?
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-- What is &#8710;G&#176;&#697;
-- when K'~eq~ = 10?
+- What is &#8710;G&#176;&#697; when K'~eq~ = 10?
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
 - What is &#8710;G&#176;&#697; when K'~eq~ = 10?
+
+$$
+\begin{aligned}
+K'_{\mathrm{eq}} &= \exp\left(-\frac{\Delta G^{\circ\prime}}{RT}\right)\\
+\Delta G^{\circ\prime} &= -2.47\ln K'_{\mathrm{eq}}\\
+&= -2.47\ln 10 \\
+&\approx -5.69\,\mathrm{kJ\,mol^{-1}}
+\end{aligned}
+$$
 
 === layout: two-panels
 

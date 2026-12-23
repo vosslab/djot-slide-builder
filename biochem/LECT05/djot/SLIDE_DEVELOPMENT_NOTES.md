@@ -1,5 +1,7 @@
 # Lecture 05 development notes
 
+For Ferrum commands and the SVG recipe source path, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+
 
 ## `lect05b-enzymes.djot`
 
@@ -36,6 +38,11 @@ annotations, and instructional sequences are retained directly.
 reaction delta-G; the second shows faster product formation toward the shared equilibrium.
 `image_008.jpg` remains as the quantitative rate table; other source diagrams remain where their
 distinct context is useful.
+
+The rate-versus-equilibrium comparison uses `progress_vs_time.drawn.svg`: enzyme increases the
+early product-formation rate while both curves reach the same equilibrium concentration. The
+paired concentration-data activity is in [`kinetics_activity.md`](../kinetics_activity.md); its
+simulated G6P/G1P rows contrast early rates with the shared late composition and equilibrium ratio.
 
 ## Recipes
 

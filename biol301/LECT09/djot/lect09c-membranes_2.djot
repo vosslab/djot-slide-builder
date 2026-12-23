@@ -9,7 +9,7 @@ color-theme: genetics
 - Membranes, Part 3
 - Chapter 7
 - Dr. Neil Voss
-- Feb 13, 2024
+- Tuesday, February 16, 2027
 
 === layout: section
 
@@ -163,7 +163,6 @@ Native reconstruction needed: 13 positioned diagram labels.
 - Water diffuses across a membrane from the region of lower [solute]{color=red} concentration to the region of higher [solute]{color=red} concentration
 
 === layout: stacked-panels
-@replaceme
 
 
 @top
@@ -175,8 +174,8 @@ Native reconstruction needed: 13 positioned diagram labels.
 
 @bottom
 
-- [Answer\: C]{color=red}
-
+=> appear
+[Answer\: C]{color=red}
 === layout: one-panel
 @replaceme
 
@@ -297,74 +296,57 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 ![Slide image 15](assets/lect09c-membranes_2/image_015.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Which way will water move?*
 
-@body
+@left
 
-![Slide image 16](assets/lect09c-membranes_2/image_016.jpg)
+![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
 
-- *0.03* *_M_* *sucrose 0.02* *_M_* *glucose*
+@right
 
-- *&#8220;Cell&#8221;*
+- *Cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.01 M fructose
 
-- *&#8220;Environment&#8221;*
+Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
 
-- *0.01* *_M_* *sucrose 0.01* *_M_* *glucose 0.01* *_M_* *fructose*
+=> appear
+[Water enters the cell. The solution is hypotonic.]{color=red}
+=== layout: two-panels
 
-- What is going to happen???
+# *Which way will water move?*
 
-- Is the solution outside the cell isotonic, hypotonic, or hypertonic?
+@left
 
-- [Answer\: Into the cell]{color=red}
+![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
 
-=== layout: stacked-panels
-@replaceme
+@right
 
+- *Cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.08 M fructose
 
-@top
+Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
 
-- What is going to happen???
+=> appear
+[Water leaves the cell. The solution is hypertonic.]{color=red}
+=== layout: two-panels
 
-@bottom
+# *Which way will water move?*
 
-![Slide image 16](assets/lect09c-membranes_2/image_016.jpg)
+@left
 
-- *0.03* *_M_* *sucrose 0.02* *_M_* *glucose*
+![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
 
-- *&#8220;Cell&#8221;*
+@right
 
-- *&#8220;Environment&#8221;*
+- *Cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.02 M CaCl~2~
 
-- *0.01* *_M_* *sucrose 0.01* *_M_* *glucose 0.08* *_M_* *fructose*
+Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissociates, is the outside solution isotonic, hypotonic, or hypertonic?
 
-- Is the solution outside the cell isotonic, hypotonic, or hypertonic?
-
-- [Answer\: Out of the cell]{color=red}
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 16](assets/lect09c-membranes_2/image_016.jpg)
-
-- *0.03* *_M_* *sucrose 0.02* *_M_* *glucose*
-
-- *&#8220;Cell&#8221;*
-
-- *&#8220;Environment&#8221;*
-
-- *0.01* *_M_* *sucrose 0.01* *_M_* *glucose 0.02* *_M_* *CaCl**~2~*
-
-- What is going to happen???
-
-- Is the solution outside the cell isotonic, hypotonic, or hypertonic?
-
-- [Answer\: Out of the cell]{color=red}
-
+=> appear
+[Water leaves the cell. The solution is hypertonic.]{color=red}
 === layout: stacked-panels
 @replaceme
 
@@ -429,7 +411,6 @@ Native reconstruction needed: 19 positioned diagram labels.
 - Osmosis depends on the concentrations of the solutes, but not the identity of the solutes.
 
 === layout: one-panel
-@replaceme
 
 # *Celery Experiment (*[*Blue*]{color=#0000CC}*)*
 
@@ -514,7 +495,6 @@ Native reconstruction needed: 20 positioned diagram labels.
 - *(b) A carrier protein*
 
 === layout: one-panel
-@replaceme
 
 # *Which of the following distinguishes carrier proteins from channel proteins?*
 
@@ -526,8 +506,8 @@ Native reconstruction needed: 20 positioned diagram labels.
 - D. [*Carrier proteins*]{color=red} are [more selective]{color=red} in the molecules they transport, while [*channel proteins*]{color=purple} are [less selective]{color=purple}.
 - E. [*Carrier proteins*]{color=red} are [larger]{color=red} in size, while [*channel proteins*]{color=purple} are [smaller]{color=purple}.
 
-- [Answer\: B]{color=red}
-
+=> appear
+[Answer\: B]{color=red}
 === layout: section
 
 # Active Transport
@@ -959,7 +939,6 @@ Native reconstruction needed: 20 positioned diagram labels.
 # Most complicated form of active transport is the endomembrane system
 
 === layout: multiple-choice
-@replaceme
 
 @question
 
@@ -1184,7 +1163,6 @@ An oligosaccharide covalently linked to a lipid in the lumen (inside) of the rou
   - E. Na^+^
 
 === layout: multiple-choice
-@replaceme
 
 @question
 
@@ -1216,7 +1194,6 @@ What is the main function of the sodium-potassium pump in cells?
 [Answer\: B]{color=red}
 
 === layout: multiple-choice
-@replaceme
 
 @question
 

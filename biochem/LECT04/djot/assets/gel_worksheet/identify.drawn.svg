@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420" role="img" aria-labelledby="title desc">
+  <title id="title">2D gel worksheet: identify</title>
+  <desc id="desc">Schematic two-dimensional gel. Isoelectric focusing runs horizontally from positive to negative; electrophoresis runs downward.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#626262"/>
+    </marker>
+  </defs>
+  <rect x="94" y="92" width="364" height="286" fill="none" stroke="#222222" stroke-width="3"/>
+  <line x1="112.0" y1="116.0" x2="424.0" y2="116.0" stroke="#222222" stroke-width="3"/>
+  <line x1="150.0" y1="58.0" x2="386.0" y2="58.0" stroke="#626262" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="268.0" y="29.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">isoelectric focusing</text>
+  <text x="77.0" y="66.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" text-anchor="middle" font-weight="bold">+</text>
+  <text x="458.0" y="66.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" text-anchor="middle" font-weight="bold">-</text>
+  <line x1="470.0" y1="143.0" x2="470.0" y2="330.0" stroke="#626262" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="491.0" y="236.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" transform="rotate(90 491 236)">electrophoresis</text>
+  <rect x="138.1" y="186.1" width="28" height="26" rx="4" fill="#ed78e4" stroke="#222222" stroke-width="1.8"/>
+  <text x="152.1" y="205.1" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="231.7" y="274.2" width="28" height="26" rx="4" fill="#ed78e4" stroke="#222222" stroke-width="1.8"/>
+  <text x="245.7" y="293.2" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" text-anchor="middle" font-weight="bold">B</text>
+  <rect x="343.1" y="257.6" width="28" height="26" rx="4" fill="#ed78e4" stroke="#222222" stroke-width="1.8"/>
+  <text x="357.1" y="276.6" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" text-anchor="middle" font-weight="bold">C</text>
+  <rect x="410.0" y="286.5" width="28" height="26" rx="4" fill="#ed78e4" stroke="#222222" stroke-width="1.8"/>
+  <text x="424.0" y="305.5" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" text-anchor="middle" font-weight="bold">D</text>
+</svg>

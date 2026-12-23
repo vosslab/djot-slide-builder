@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Water Chemistry
 - Chapter 2
 - Dr. Neil Voss
-- Jan 29, 2026
+- Thursday, January 28, 2027
 
 === layout: section
 
@@ -214,12 +214,16 @@ What functional group is commonly used in cells to transfer energy from one orga
 
 ![Slide image 9](assets/lect02b-ch2-water/image_009.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
+
 
 # *Quick Question*
 
-@body
+@left
+
+![Molecule for functional group question](assets/lect02b-ch2-water/quick_question.drawn.svg)
+
+@right
 
 - What functional groups are present on this molecule?
   - A) ether and aldehyde
@@ -228,8 +232,8 @@ What functional group is commonly used in cells to transfer energy from one orga
   - D) hydroxyl and ester
   - E) hydroxyl and ketone
 
+=> appear
 - [Answer\: B]{color=red}
-
 === layout: section
 
 # What do we know about water?
@@ -474,9 +478,10 @@ What functional group is commonly used in cells to transfer energy from one orga
 # *Protein Folding is Powered by the Hydrophobic Effect*
 
 === layout: multiple-choice
-@replaceme
 
 @question
+
+![Structure for the solubility question](assets/lect02b-ch2-water/solubility_glucose.drawn.svg)
 
 Is this molecule soluble in water?
 
@@ -486,6 +491,8 @@ Is this molecule soluble in water?
 @answer
 
 [Answer\: yes]{color=red}
+
+Glucose is soluble because its hydroxyl groups can form hydrogen bonds with water.
 
 === layout: one-panel
 @replaceme

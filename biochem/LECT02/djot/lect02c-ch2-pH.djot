@@ -9,7 +9,7 @@ color-theme: biochemistry
 - pH
 - Chapter 2
 - Dr. Neil Voss
-- Jan 29, 2026
+- Thursday, January 28, 2027
 
 === layout: section
 
@@ -216,14 +216,12 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
 [Answer\: C]{color=red}
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
 - What is the hydrogen ion concentration, \[H^+^\],
 - when the pH is 7.4?
 
+=> appear
 - [Answer\:]{color=red}
 - [7.4 = &#8211;log]{color=red}[~10~]{color=red} [\[H]{color=red}[^+^]{color=red}[\]]{color=red}
 - [\[H]{color=red}[^+^]{color=red}[\] = 10]{color=red}[^&#8211;7.4^]{color=red} [= 4.0 &#215; 10]{color=red}[^&#8211;8^]{color=red} [M]{color=red}
@@ -239,18 +237,17 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
 - If the \[H^+^\] equals 3.33 &#215; 10^&#8722;5^ M in a solution, what would the \[OH^&#8722;^\] be?
 
 === layout: one-panel
-@replaceme
 
 # *Consequences of pH*
 
 @body
 
 - If the \[H^+^\] equals 3.33 &#215; 10^&#8722;5^ M in a solution, what would the \[OH^&#8722;^\] be?
-- We solve by using the equation for the ion product of water\:
-- We can determine the \[OH^&#8211;^\] by rearranging the equation to solve for \[OH^&#8211;^\] and inserting the proton concentration\:
-- if either ion concentration is known, the other one is easily obtained.
-
 ![Slide image 12](assets/lect02c-ch2-pH/image_012.png)
+
+$$[\mathrm{OH}^-] = \frac{K_w}{[\mathrm{H}^+]} = \frac{1.0 \times 10^{-14}\,\mathrm{M}^2}{3.33 \times 10^{-5}\,\mathrm{M}} = 3.0 \times 10^{-10}\,\mathrm{M}$$
+
+- if either ion concentration is known, the other one is easily obtained.
 
 === layout: one-panel
 
@@ -646,14 +643,17 @@ Acetic acid donates a proton; acetate is its conjugate base. The reverse reactio
 - the pK~a~ is simply the pH at which the acid is exactly half dissociated.
 
 === layout: one-panel
-@replaceme
-
 # *Henderson-Hasselbalch Equation*
 
 @body
 
 - [a matter of confusion...]{color=red}
 - [what are the differences?]{color=red}
+
+$$\mathrm{pH} = \mathrm{p}K_a + \log\left(\frac{[\mathrm{A}^-]}{[\mathrm{HA}]}\right)$$
+
+$$\mathrm{pH} = \mathrm{p}K_a - \log\left(\frac{[\mathrm{HA}]}{[\mathrm{A}^-]}\right)$$
+
 
 === layout: one-panel
 
@@ -755,11 +755,8 @@ At pH 7, pH is greater than pKa 4.76, so the deprotonated conjugate base, acetat
 
 - *of strong acid*
 
-=== layout: one-panel
-@replaceme
-
-
-@body
+=== layout: two-panels
+@left
 
 - What is the \[A^&#8211;^\]\:\[HA\] ratio when the weak acid is in a solution one pH unit above the pKa?
 - pH = pKa + 1
@@ -770,8 +767,10 @@ At pH 7, pH is greater than pKa 4.76, so the deprotonated conjugate base, acetat
   - E) 1\:2
   - F) None of the above
 
+=> appear
 - [Answer\: C]{color=red}
 
+@right
 ![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
 
 === layout: one-panel
@@ -820,9 +819,6 @@ The displayed answer is revealed on click. The acetate-to-acetic-acid ratio is 1
   - What other information do you need?
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
 - Calculate the pH of a solution of lactic acid at 0.01 M and lactate at 0.087 M.
@@ -834,6 +830,7 @@ The displayed answer is revealed on click. The acetate-to-acetic-acid ratio is 1
 
 ![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
 
+=> appear
 - [Answer\: pH=3.86+ log(0.087/0.01) = 4.8]{color=red}
 
 === layout: one-panel

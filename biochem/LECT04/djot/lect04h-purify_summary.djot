@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Protein Techniques Summary
 - Chapter 5
 - Dr. Neil Voss
-- Feb 12, 2026
+- Thursday, February 11, 2027
 
 === layout: one-panel
 
@@ -123,13 +123,14 @@ color-theme: biochemistry
     - Care must be used when creating this type of gel, as acrylamide is a potent neurotoxin in its liquid and powdered form.
 
 === layout: one-panel
-@replaceme
 
 # *Electrophoresis*
 
 @body
 
 - Electrophoresis is the motion of dispersed particles relative to a fluid (gel) under the influence of a uniform electric field.
+
+![Electrophoretic forces in a gel](assets/electrophoresis_reference/electrophoretic-forces-summary.png)
 
 === layout: one-panel
 
@@ -231,15 +232,25 @@ color-theme: biochemistry
 
 ![Slide image 14](assets/lect04h-purify_summary/image_014.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *2D Gel Worksheet*
 
-@body
+@left
 
-- For each protein, draw their expected location on the 2D gel using the image shown.
-- You must label the axes (using numbers for pH and MW) on the 2D gel.
+![Blank two-dimensional gel for plotting proteins by pI and molecular mass](assets/gel_worksheet/blank.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Lysozyme | 11.0 | 13.9 |
+| Myoglobin | 7.0 | 16.9 |
+| Chymotrypsin | 9.5 | 22.0 |
+| Albumin | 4.9 | 68.5 |
+
+- Plot each protein at its expected position. Label the pH and molecular-mass axes with numbers.
 
 === layout: four-panels
 
@@ -278,13 +289,14 @@ color-theme: biochemistry
   - The radius of rotation is measured in centimeters.
 
 === layout: one-panel
-@replaceme
 
 # *Radial Velocity of a Particle*
 
 @body
 
-- From this equation alone, it tells us that\:
+$$u = \frac{m\omega^2 r(1 - \bar{v}\rho)}{f}$$
+
+- From this equation alone, it tells us that:
   - (1) a more massive particle tends to move faster than a less massive one,
   - (2) a denser particle (i.e. small partial specific volume, v) moves faster than a less denser one,
   - (3) the denser the solution (p, such as when sucrose is dissolved in water), the more slowly the particle will move, and

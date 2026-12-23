@@ -1,0 +1,617 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# *Lecture 12B*
+
+@body
+
+- Cellular Respiration
+- Chapter 9
+- Dr. Neil Voss
+- Tuesday, March 9, 2027
+- [(setup AV)]{color=red}
+
+=== layout: section
+hidden: true
+
+# Glycolysis Activity
+
+=== layout: one-panel
+hidden: true
+
+# *Glycolysis Activity*
+
+@body
+
+- In groups of 2 or 3, get together and draw all 11 molecules of glycolysis in order.
+  - Think about what changes from one molecule to the next.
+- Each group will be assigned to explain 2 steps of glycolysis on the projector.
+- Hints\:
+  - think about how many carbons and phosphates (P) each molecule would have
+  - molecules next to one another are similar
+  - working backwards can be helpful, DHAP and GAP are the hardest to identify
+  - 1. Glucose &#8594; 2. G6P &#8594; 3. F6P &#8594; 4. F1,6BP &#8594; 5. DHAP &#8594; 6. GAP &#8594; 7. 1,3BPG &#8594; 8. PG3 &#8594; 9. PG2 &#8594; 10. PEP &#8594; 11. Pyruvate
+
+=== layout: six-panels
+hidden: true
+
+# Glycolysis Molecule Matching
+
+@top-left
+
+![A](assets/lect12b-respiration/image_001.png)
+
+![B](assets/lect12b-respiration/image_006.png)
+
+
+@top-center
+
+![C](assets/lect12b-respiration/image_005.png)
+
+![D](assets/lect12b-respiration/image_004.png)
+
+
+@top-right
+
+![E](assets/lect12b-respiration/image_011.png)
+
+![F](assets/lect12b-respiration/image_010.png)
+
+
+@bottom-left
+
+![G](assets/lect12b-respiration/image_008.png)
+
+![H](assets/lect12b-respiration/image_007.png)
+
+
+@bottom-center
+
+![J](assets/lect12b-respiration/image_002.png)
+
+![K](assets/lect12b-respiration/image_003.png)
+
+
+@bottom-right
+
+![L](assets/lect12b-respiration/image_009.png)
+
+=== layout: section
+
+# After Glycolysis Pyruvate &#8594; ...
+
+=== layout: section
+
+# Preparation for the Citric Acid Cycle Pyruvate &#8594; Acetyl Coenzyme A
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 12](assets/lect12b-respiration/image_012.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 9-10
+
+=== layout: one-panel
+@replaceme
+
+# *Complete Reaction*
+
+@body
+
+![Slide image 13](assets/lect12b-respiration/image_013.jpg)
+
+- *requires 3 enzymes and 5 coenzymes*
+- *BUT it is actually 1 complex!*
+
+=== layout: section
+
+# The Citric Acid Cycle Acetyl Coenzyme A + Oxaloacetate &#8594; 2 CO~2~ + Oxaloacetate
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 14](assets/lect12b-respiration/image_014.jpg)
+
+- *_The CAC oxidizes 2 carbon units,_*
+- *_producing 2 molecules of_*
+- *_CO2, 1 ATP (or GTP), and_*
+- *_energized NADH, FADH_**_~2~_*
+- *_electron complexes_*
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 15](assets/lect12b-respiration/image_015.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 16](assets/lect12b-respiration/image_016.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 17](assets/lect12b-respiration/image_017.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+
+# *Eight Steps in the CAC*
+
+@body
+
+- The citric acid cycle has [eight steps]{underline=true}, each catalyzed by a specific enzyme
+- pyruvate and acetyl CoA join and enter the cycle
+  - then combine with oxaloacetate, forming citrate
+- The next seven steps decompose the citrate back to oxaloacetate, making the process a [_cycle_]{underline=true}
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 18](assets/lect12b-respiration/image_018.jpg)
+
+- Fig. 9-12-1
+
+- *Acetyl CoA*
+
+- *Oxaloacetate*
+
+- *CoA&#8212;SH*
+
+- *1*
+
+- *Citrate*
+
+- *Citric*
+- *acid*
+- *cycle*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 19](assets/lect12b-respiration/image_019.jpg)
+
+- Fig. 9-12-2
+
+- *Acetyl CoA*
+
+- *Oxaloacetate*
+
+- *Citrate*
+
+- *CoA&#8212;SH*
+
+- *Citric*
+- *acid*
+- *cycle*
+
+- *1*
+
+- *2*
+
+- *H**~2~**O*
+
+- *Isocitrate*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 20](assets/lect12b-respiration/image_020.jpg)
+
+Native reconstruction needed: 16 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 21](assets/lect12b-respiration/image_021.jpg)
+
+Native reconstruction needed: 23 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 22](assets/lect12b-respiration/image_022.jpg)
+
+Native reconstruction needed: 32 positioned diagram labels.
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 23](assets/lect12b-respiration/image_023.jpg)
+
+Native reconstruction needed: 36 positioned diagram labels.
+
+=== layout: section
+
+# Step 8\: Malate &#8594; Oxaloacetate Electrons to NAD^+^ Start the cycle over
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 24](assets/lect12b-respiration/image_024.jpg)
+
+Native reconstruction needed: 43 positioned diagram labels.
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 25](assets/lect12b-respiration/image_025.jpg)
+
+=== layout: section
+
+# Oxidative Phosphorylation
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect12b-respiration/image_026.jpg)
+
+- *Inputs*
+
+- *Glycolysis*
+
+- *Outputs*
+
+- *+*
+
+- *2*
+
+- *2*
+
+- *ATP*
+
+- *NADH*
+
+- *2*
+
+- *Glucose*
+
+- *Pyruvate*
+
+- Fig. 9-UN5
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 26](assets/lect12b-respiration/image_012.jpg)
+
+Native reconstruction needed: 13 positioned diagram labels.
+
+- Fig. 9-10
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 27](assets/lect12b-respiration/image_027.jpg)
+
+Native reconstruction needed: 19 positioned diagram labels.
+
+- Fig. 9-UN6
+
+=== layout: one-panel
+
+# *What is the score?*
+
+@body
+
+- glycolysis creates 2 ATP, and 2 NADH by converting glucose into 2 pyruvate molecules
+- preparation for the CAC, gives 2 NADH
+- citric acid cycle generates 1 ATP, 3 NADH, and 1 FADH2 for each pyruvate
+- So we have 10 NADH (=2\*3+2+2) and 2 FADH2 per glucose that we need to get energy from...
+
+=== layout: one-panel
+
+# *Flow of Electron Capture*
+
+@body
+
+- Glycolysis (per glucose)\:
+  - 2 NAD+ &#8594; 2 NADH
+- CAC Preparation (per pyruvate)\:
+  - 1 NAD+ &#8594; 1 NADH
+- Citric Acid Cycle (per acetyl-CoA)\:
+  - 3 NAD+ &#8594; 3 NADH
+  - 1 FAD &#8594; 1 FADH~2~
+
+=== layout: one-panel
+
+# *Flow of Electron Capture*
+
+@body
+
+- Glycolysis (per glucose)\:
+  - 2 NAD+ &#8594; 2 NADH
+- CAC Preparation (per glucose)\:
+  - 2 NAD+ &#8594; 2 NADH
+- Citric Acid Cycle (per glucose)\:
+  - 6 NAD+ &#8594; 6 NADH
+  - 2 FAD &#8594; 2 FADH~2~
+- Total (per glucose)\:
+  - 10 NAD+ &#8594; 10 NADH
+  - 2 FAD &#8594; 2 FADH~2~
+
+=== layout: section
+
+# *Oxidative Phosphorylation* (a) Electron transport (b) Chemiosmosis
+
+=== layout: section
+
+# The Electron Transport Chain properties of electron carriers
+
+=== layout: one-panel
+
+# *Electron Transport Chain*
+
+@body
+
+- The *electron transport chain* creates a electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
+  - Electrons are transferred from NADH or FADH~2~ to the electron transport chain
+  - Electrons are passed through a number of proteins including *cytochromes* (each with an iron atom) to O~2~
+  - The electron transport chain generates *no ATP*
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 28](assets/lect12b-respiration/image_028.jpg)
+
+Native reconstruction needed: 29 positioned diagram labels.
+
+- Fig. 9-16
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 29](assets/lect12b-respiration/image_029.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 30](assets/lect12b-respiration/image_030.png)
+
+=== layout: one-panel
+
+# *Electron Pathway*
+
+@body
+
+- Electrons start in [NADH]{underline=true} or [FADH2]{underline=true}.
+  - [NADH]{underline=true} passes its electrons to [Complex&#160;I]{underline=true} and [FADH2]{underline=true} pass them to [Complex&#160;II]{underline=true}
+- Electrons are carried from either [Complex&#160;I]{underline=true} or [Complex&#160;II]{underline=true} to [Complex&#160;III]{underline=true} by Coenzyme Q
+  - Coenzyme Q is called CoQ or Q or ubiquinone, because of its ubiquity in the respiring organisms.
+- Then they are passed from [Complex&#160;III]{underline=true} to [Complex&#160;IV]{underline=true} by the peripheral membrane protein cytochrome&#160;c.
+
+=== layout: one-panel
+@replaceme
+
+# *Electron Carriers in Order*
+
+@body
+
+- Electron Carrier\:
+  - NADH
+  - Flavoprotein (FMN)
+  - Ubiquinone (Q)
+  - Cytochrome (Cyt) b
+  - Cyt c~1~
+  - Cyt c
+  - Cyt a
+  - O~2~
+
+- Redox potential [per e]{underline=true}[^&#8211;^]{underline=true}
+  - &#8211;0.16
+  - &#8211;0.15
+  - +0.05
+  - +0.08
+  - +0.22
+  - +0.25
+  - +0.29
+  - +0.41
+
+- e^&#8211;^
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 31](assets/lect12b-respiration/image_031.png)
+
+=== layout: one-panel
+
+# *Proton Pumping*
+
+@body
+
+- Protons pumped per NADH oxidized\:
+  - Complex I   4
+  - Complex III  4
+  - Complex IV  2
+- Total\:    10 protons per NADH
+- Total\:    6 protons per FADH~2~
+
+=== layout: section
+
+# *Chemiosmosis* converting the H+ gradient to ATP
+
+=== layout: one-panel
+
+# *Chemiosmosis*
+
+@body
+
+- protons (H^+^) in the intermembrane space move back across the membrane, passing through channels in *ATP synthase*
+- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ATP
+- This is an example of *chemiosmosis*, the use of energy in a H^+^ gradient to drive cellular work
+
+=== layout: one-panel
+
+
+@body
+
+![Slide image 32](assets/lect12b-respiration/image_032.jpg)
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 33](assets/lect12b-respiration/image_033.jpg)
+
+- *INTERMEMBRANE SPACE*
+
+- *Rotor*
+
+- *H**^+^*
+
+- *Stator*
+
+- *Internal*
+- *rod*
+
+- *Cata-*
+- *lytic*
+- *knob*
+
+- *ADP*
+
+- *+*
+
+- *P*
+
+- *ATP*
+
+- *i*
+
+- *MITOCHONDRIAL MATRIX*
+
+- Fig. 9-14
+
+=== layout: two-panels
+
+# *Two Parts to ATP Synthase*
+
+@left
+
+![Slide image 34](assets/lect12b-respiration/image_034.png)
+
+@right
+
+![Slide image 35](assets/lect12b-respiration/image_035.jpg)
+
+=== layout: one-panel
+
+# *Stoichiometry of ATP Synthesis*
+
+@body
+
+- Protons pumped per NADH oxidized\:
+  - Complex I    4
+  - Complex III   4
+  - Complex IV   2
+  - Total\:        10 protons per NADH
+- Protons per ATP synthesized\:  4\*
+- 10/4 = [2.5]{color=red} (NADH)   6/4 = [1.5]{color=red} (FADH~2~)
+- \* 3&#160;protons per ATP is needed to turn ATP synthase
+- and 1&#160;proton is required for the inward transport of phosphate
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 36](assets/lect12b-respiration/image_036.jpg)
+
+Native reconstruction needed: 21 positioned diagram labels.
+
+- Fig. 9-17
+
+=== layout: one-panel
+@replaceme
+
+
+@body
+
+![Slide image 37](assets/lect12b-respiration/image_037.png)
+
+=== layout: multiple-choice
+
+@question
+
+What pathways generate reduced electron carriers (NADH and FADH2)?
+
+- A. The citric acid cycle
+- B. Glycolysis
+- C. Pyruvate to acetyl-CoA (prep for CAC)
+- D. Electron transport chain
+- E. Chemiosmosis
+
+@answer
+
+[Answer\: A,B,C]{color=red}
+
+=== layout: section
+@replaceme
+
+# THE END

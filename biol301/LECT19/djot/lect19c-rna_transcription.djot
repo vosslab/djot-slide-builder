@@ -10,7 +10,7 @@ color-theme: genetics
 - RNA transcription
 - Chapter 17 (part 1)
 - Dr. Neil Voss
-- April 2, 2024
+- Tuesday, April 6, 2027
 
 ![Slide image 1](assets/lect19c-rna_transcription/image_001.png)
 
@@ -66,7 +66,7 @@ color-theme: genetics
 ![Slide image 6](assets/lect19c-rna_transcription/image_006.png)
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
@@ -77,12 +77,13 @@ color-theme: genetics
 - What is the mRNA sequence made?
     - For each one, be sure to indicate 5&prime; and 3&prime; ends.
 
+=> appear
 - [Answer\:]{color=red}
-- [Coding DNA\: 5&prime;-T A C, C T A-3&prime;]{color=red}
-- [mRNA\: 5&prime;-U A C, C U A-3&prime;]{color=red}
+- [Coding DNA\: 5&prime;-T A C , C T A-3&prime;]{color=red}
+- [mRNA\: 5&prime;-U A C , C U A-3&prime;]{color=red}
 
 === layout: one-panel
-@replaceme
+
 
 
 @body
@@ -93,9 +94,10 @@ color-theme: genetics
 - What is the mRNA sequence made?
     - For each one, be sure to indicate 5&prime; and 3&prime; ends.
 
+=> appear
 - [Answer\:]{color=red}
-- [5&prime;-C G G , T G C , A T A , G T C-3&prime;]{color=red}
-- [5&prime;-C G G , U G C , A U A , G U C-3&prime;]{color=red}
+- [Coding DNA\: 5&prime;-C G G , T G C , A T A , G T C-3&prime;]{color=red}
+- [mRNA\: 5&prime;-C G G , U G C , A U A , G U C-3&prime;]{color=red}
 
 === layout: two-panels
 @replaceme

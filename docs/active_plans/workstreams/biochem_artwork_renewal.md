@@ -11,7 +11,7 @@ Manager audit records production, independent quality PASS, and manager verifica
 | M1 | Census / manager | — | 45 imported decks, 2,222 slides; 1,734 visible and 5 hidden image placements, 1,468 distinct visible paths. |
 | M2 | 03B alanine / `ferrum_bootstrap` | 8 | Eight alanine placements are included in the 03 total below. |
 | M3 | 03E tetramer / `hemoglobin_03e` | 1 pre-snapshot | Spec, independent quality and manager checks passed. |
-| M4 | GroEL aid / `groel_motion` | — | Separate 1OEL aid has 125 distinct 640×640 frames at 40 ms; byte-identical to animator output. |
+| M4 | GroEL aid / `groel_motion` | — | The earlier 125-view aid is superseded. The current 1OEL coordinate re-render has 500 distinct 640×640 frames at 25 fps over 20 seconds and is byte-matched to animator output. |
 | M5 | 11B micelle/bilayer / `lipids_11b` | 2 pre-snapshot | Spec, independent quality and manager checks passed. |
 | M6.1 | LECT02 water/buffers / `water_bonds`, `ph_buffers` | 7 | PASS; dependencies and slide context checked. |
 | M6.2 | LECT03 proteins / `domain_structure`, `protein_motifs`, `histidine`, `e2_core` | 21 | PASS; structures, chemistry, evidence and reveals checked. |
@@ -91,3 +91,13 @@ The later corrections address significant chemistry and layout issues in 02D/27,
 At completion of the reaction pass, before further imports, native lint inventoried 142 sources (including the four-slide prototype) and 5,859 slides. Manager final checks passed: 11 decks rebuilt; 13 reveal targets on 71 pages and the packaged artwork matched. Seventy visible proof-to-live PDF comparisons matched except for the first timestamp; one hidden answer was checked. Ten static PDFs are each under 1 MiB. The 08B deck has an unrelated animation, and 52 capacity warnings remain on untouched pages. These checks used source/XML/PDF evidence; there was no GUI review or student study.
 
 The motion prototype is a separate teaching trial, not an automatic rollout. It provides three offline HTML modes and real GIF motion in ODP, with static pages in PDF. The two user trials remain standalone. The [prototype deck source](../../../prototype/biochem_reaction_motion.djot) holds the content. The trial supports one-pass oxygen tracking for the hemiacetal and simultaneous cues for enolase; retain these as teaching options for their respective mechanisms. Ferrum graph files provide structural depictions, while final typography and callouts are in SVG. Review the [HTML](../../../output/biochem_reaction_motion.html), [editable ODP](../../../output/odp/biochem_reaction_motion.odp), [motion PDF](../../../output/pdf/biochem_reaction_motion.pdf), [reaction PDF](../../../output/pdf/biochem_reactions.pdf), and [reaction ODP](../../../output/odp/biochem_reactions.odp).
+
+## Final follow-up — 2026-12-22
+
+The four decks described as missing in the first-pass history were subsequently recovered; that earlier description is historical. The later Spring reaction pass is recorded separately above. Durable coverage now includes 49 biochemistry content decks and 12 skeletons. The assessment records 1,967 image placements across 1,519 distinct images by SHA-256. See the [image-tools guide](../../slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md), [image assessment](../../../output/biochem_image_assessment.html), and [animated-WebP review folder](../../../output/biochem_animated_webp/) for details.
+
+## Reaction trial closeout — 2026-12-23
+
+The stand-alone trial contains four numbered slides. Its animations show each net reaction in place, with no reaction arrows; before/after stills remain as references. Enolase emphasizes rate and ΔG, with ATP shown separately. Every animation has complete bonds on all 225 time points. `rx_bonds_spec_quick` and `rx_full_molecules_quality` passed. The G6P science and visual reviews passed an 11-second stand-alone demo with illustrative rates and `0.19/0.01 = 19`; `spring_motion_integration` passed.
+
+Manager verification found exactly four numbered WebPs, each source-matched across all frames. Durations are 9, 9, 20, and 11 seconds. Offline HTML controls were checked at 1280 px and 390 px viewports with no network access. The ODP GIFs have 94 and 80 frames at 9 seconds each and native notes. The 81,057-byte PDF contains the opening animation frames and preceding stills. No Impress GUI review was performed.

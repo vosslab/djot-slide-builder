@@ -9,7 +9,7 @@ color-theme: biochemistry
 - Lipids 1
 - Chapter 11
 - Dr. Neil Voss
-- April 16, 2026
+- Thursday, April 15, 2027
 
 === layout: one-panel
 hidden: true
@@ -24,24 +24,20 @@ hidden: true
 
 # *Lipids*
 
-=== layout: stacked-panels
-@replaceme
+=== layout: one-panel
 
+@body
 
-@top
+- All lipids\:
+  - A. are made from glycerol and fatty acids.
+  - B. contain nitrogen.
+  - C. have low energy content.
+  - D. are acidic when mixed with water.
+  - E. do not dissolve well in water.
+  - F. are completely hydrophobic.
 
-- All Lipids\:
-- are made from glycerol and fatty acids.
-- contain nitrogen.
-- have low energy content.
-- are acidic when mixed with water.
-- do not dissolve well in water.
-- are completely hydrophobic.
-
-@bottom
-
+=> appear
 - [Answer\: E]{color=red}
-
 === layout: multiple-choice
 
 @question

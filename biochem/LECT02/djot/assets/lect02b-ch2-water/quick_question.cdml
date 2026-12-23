@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <paper type="custom" orientation="landscape" crop_svg="1" crop_margin="8" size_x="65" size_y="130" />
+  <molecule id="quick-question">
+    <atom id="hydroxyl-oxygen" name="O"><point x="45" y="130" z="0" /><font size="30" color="#111111" /></atom>
+    <atom id="hydroxyl-hydrogen" name="H"><point x="45" y="165" z="0" /><font size="28" color="#111111" /></atom>
+    <atom id="carbon-1" name="C"><point x="100" y="95" z="0" /><font size="30" color="#111111" /></atom>
+    <atom id="carbon-1-hydrogen-top" name="H"><point x="100" y="48" z="0" /><font size="28" color="#111111" /></atom>
+    <atom id="carbon-1-hydrogen-bottom" name="H"><point x="100" y="142" z="0" /><font size="28" color="#111111" /></atom>
+    <atom id="carbon-2" name="C"><point x="200" y="95" z="0" /><font size="30" color="#111111" /></atom>
+    <atom id="carbon-2-hydrogen-top" name="H"><point x="200" y="48" z="0" /><font size="28" color="#111111" /></atom>
+    <atom id="carbon-2-hydrogen-bottom" name="H"><point x="200" y="142" z="0" /><font size="28" color="#111111" /></atom>
+    <atom id="carbonyl-carbon" name="C"><point x="285" y="95" z="0" /><font size="30" color="#111111" /></atom>
+    <atom id="carbonyl-oxygen" name="O"><point x="285" y="24" z="0" /><font size="30" color="#111111" /></atom>
+    <atom id="formyl-hydrogen" name="H"><point x="350" y="95" z="0" /><font size="28" color="#111111" /></atom>
+    <bond id="bond-oh" type="n1" start="hydroxyl-oxygen" end="carbon-1" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-oh-h" type="n1" start="hydroxyl-oxygen" end="hydroxyl-hydrogen" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c1-c2" type="n1" start="carbon-1" end="carbon-2" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c1-h-top" type="n1" start="carbon-1" end="carbon-1-hydrogen-top" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c1-h-bottom" type="n1" start="carbon-1" end="carbon-1-hydrogen-bottom" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c2-h-top" type="n1" start="carbon-2" end="carbon-2-hydrogen-top" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c2-h-bottom" type="n1" start="carbon-2" end="carbon-2-hydrogen-bottom" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-c2-carbonyl" type="n1" start="carbon-2" end="carbonyl-carbon" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-carbonyl-o" type="n2" start="carbonyl-carbon" end="carbonyl-oxygen" line_width="4.0" bond_width="8.0" />
+    <bond id="bond-carbonyl-h" type="n1" start="carbonyl-carbon" end="formyl-hydrogen" line_width="4.0" bond_width="8.0" />
+  </molecule>
+</cdml>
