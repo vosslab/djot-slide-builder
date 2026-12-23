@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#ffffff"/>
+<rect x="35" y="45" width="1130" height="590" rx="48" fill="#f0f6ec" stroke="#18354a" stroke-width="4"/>
+<text x="600" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#476276">CHLOROPLAST</text>
+<rect x="120" y="175" width="310" height="375" rx="42" fill="#d4eee3" stroke="#187a59" stroke-width="5"/>
+<rect x="120" y="175" width="310" height="375" rx="42" fill="#187a59" opacity="0.10"/>
+<text x="275" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="39" font-weight="bold" fill="#18354a">Light reactions</text>
+<text x="275" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#187a59">Thylakoid membrane</text>
+<text x="155" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#b87913">LIGHT</text>
+<path d="M 40 260 L 100.0 260.0" fill="none" stroke="#b87913" stroke-width="7" stroke-linecap="round"/><polygon points="120,260 96.0,274.0 96.0,246.0" fill="#b87913"/>
+<text x="275" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#176d91">H&#8322;O</text>
+<path d="M 275 145 L 275.0 155.0" fill="none" stroke="#176d91" stroke-width="7" stroke-linecap="round"/><polygon points="275,175 261.0,151.0 289.0,151.0" fill="#176d91"/>
+
+<path d="M 275 550 L 275.0 570.0" fill="none" stroke="#ad3b36" stroke-width="7" stroke-linecap="round"/><polygon points="275,590 261.0,566.0 289.0,566.0" fill="#ad3b36"/>
+<text x="275" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ad3b36">O&#8322;</text>
+<path d="M 430 255 L 810.0 255.0" fill="none" stroke="#b87913" stroke-width="7" stroke-linecap="round"/><polygon points="830,255 806.0,269.0 806.0,241.0" fill="#b87913"/><text x="630" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#b87913">ATP</text>
+<path d="M 430 340 L 810.0 340.0" fill="none" stroke="#176d91" stroke-width="7" stroke-linecap="round"/><polygon points="830,340 806.0,354.0 806.0,326.0" fill="#176d91"/><text x="630" y="325" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#176d91">NADPH</text>
+<rect x="830" y="175" width="285" height="375" rx="42" fill="#e8f4fa" stroke="#176d91" stroke-width="5"/>
+<text x="972" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="39" font-weight="bold" fill="#18354a">Calvin cycle</text>
+<text x="972" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#176d91">Stroma</text>
+<text x="972" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#176d91">CO&#8322;</text>
+<path d="M 972 145 L 972.0 155.0" fill="none" stroke="#176d91" stroke-width="7" stroke-linecap="round"/><polygon points="972,175 958.0,151.0 986.0,151.0" fill="#176d91"/>
+<path d="M 830 430 L 450.0 430.0" fill="none" stroke="#176d91" stroke-width="7" stroke-linecap="round"/><polygon points="430,430 454.0,416.0 454.0,444.0" fill="#176d91"/><text x="630" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#176d91">NADP+</text>
+<path d="M 830 510 L 450.0 510.0" fill="none" stroke="#176d91" stroke-width="7" stroke-linecap="round"/><polygon points="430,510 454.0,496.0 454.0,524.0" fill="#176d91"/><text x="630" y="495" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#176d91">ADP + Pi</text>
+<path d="M 972 550 L 972.0 570.0" fill="none" stroke="#187a59" stroke-width="7" stroke-linecap="round"/><polygon points="972,590 958.0,566.0 986.0,566.0" fill="#187a59"/>
+<text x="972" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#187a59">G3P</text>
+</svg>

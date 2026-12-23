@@ -6,146 +6,102 @@ color-theme: genetics
 
 ## Stages of Translation
 
-## Chapter 17
+## Chapter 15
 
 ## Dr. Neil Voss
 
 ## April 15, 2027
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
-# *Translation Outline*
+# Learning Objectives
 
 @body
 
-![Slide image 1](assets/lect22c-translation_4-stages/image_001.jpg)
+- Trace how tRNAs and the growing polypeptide move through the ribosome during elongation.
+- Explain how a stop codon and release factor end translation and free the polypeptide.
+- Relate the sequence of translation events to the energy used to build a polypeptide.
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- [Stages of Translation]{color=#FF33FF}
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@citation
+
+OpenStax, _Biology 2e_, section 15.5.
+
+=== layout: section
+
+# From mRNA Codons to a Polypeptide
+
+=== layout: one-panel
+
+# Follow the Ribosome
+
+@body
+
+As you follow the figures, track three things: the mRNA, the tRNAs, and the growing polypeptide.
+
+@speaker-notes
+
+Use the original translation outline next as the route through this deck. Preview the recurring question: what enters the ribosome, what moves, and what leaves?
+
+=== layout: two-panels
+
+# *Translation Outline*
+
+@left
+
+![Translation outline](assets/lect22c-translation_4-stages/image_001.jpg)
+
+@right
+
+- tRNA: structure; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: [initiation; elongation; termination]{color=#FF33FF}
+- Energy of translation
 
 === layout: section
 
 # How does the ribosome work?
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.17a
+@image
 
-@body
+![Functioning ribosome model](assets/lect22c-translation_4-stages/ribosome-model.svg)
 
-![Slide image 2](assets/lect22c-translation_4-stages/image_002.jpg)
+@caption
 
-- *Exit tunnel*
+The ribosome has large and small subunits, three tRNA sites, and an exit tunnel for the growing polypeptide.
 
-- *Large*
-- *subunit*
+@citation
 
-- *Small*
-- *subunit*
+Copyright 2014 Pearson Education, Inc.
 
-- *mRNA*
+=== layout: big-image
 
-- *3&prime;*
+@image
 
-- *5&prime;*
+![Ribosome tRNA binding sites](assets/lect22c-translation_4-stages/ribosome-binding-sites.svg)
 
-- *E*
+@caption
 
-- *P*
+The A site accepts charged tRNA, the P site holds the growing chain, and the E site releases empty tRNA.
 
-- *A*
+@citation
 
-- *tRNA*
-- *molecules*
+Copyright 2014 Pearson Education, Inc.
 
-- *Growing*
-- *polypeptide*
+=== layout: big-image
 
-- *(a) Computer model of functioning ribosome*
+@image
 
-=== layout: one-panel
-@replaceme
+![Ribosome, mRNA, and tRNA](assets/lect22c-translation_4-stages/ribosome-mrna-trna.svg)
 
-# Figure 17.17b
+@caption
 
-@body
+Codon pairing brings the next amino acid to the chain; the empty tRNA exits after translocation.
 
-![Slide image 3](assets/lect22c-translation_4-stages/image_003.jpg)
+@citation
 
-- *(b) Schematic model showing binding sites*
-
-- *Small*
-- *subunit*
-
-- *Large*
-- *subunit*
-
-- *Exit tunnel*
-
-- *A site (Aminoacyl-*
-- *tRNA binding site)*
-
-- *P site (Peptidyl-tRNA binding site)*
-
-- *E site*
-- *(Exit site)*
-
-- *mRNA*
-- *binding site*
-
-- *E*
-
-- *P*
-
-- *A*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.17c
-
-@body
-
-![Slide image 4](assets/lect22c-translation_4-stages/image_004.jpg)
-
-- *Growing*
-- *polypeptide*
-
-- *Next amino*
-- *acid to be*
-- *added to*
-- *polypeptide*
-- *chain*
-
-- *tRNA*
-
-- *3&prime;*
-
-- *5&prime;*
-
-- *mRNA*
-
-- *Amino end*
-
-- *Codons*
-
-- *E*
-
-- *(c) Schematic model with mRNA and tRNA*
+Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -159,17 +115,19 @@ color-theme: genetics
   - The *E site* is the exit site, where discharged or empty tRNAs leave the ribosome
 - Remember &#8220;APE&#8221;
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Ribosome translation cartoon](assets/lect22c-translation_4-stages/image_005.png)
 
-![Slide image 5](assets/lect22c-translation_4-stages/image_005.png)
+@caption
+
+The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 
 === layout: section
 
-# What are the names of the three different stages of RNA transcription?
+# What are the three stages of translation?
 
 === layout: one-panel
 
@@ -183,29 +141,20 @@ color-theme: genetics
   - Termination (Release)
 - All three stages require protein &#8220;factors&#8221; that aid in the translation process
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 5](assets/lect22c-translation_4-stages/image_001.jpg)
+![Translation outline](assets/lect22c-translation_4-stages/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- [Stages of Translation]{color=#FF33FF}
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
+
+- tRNA: structure; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: [initiation; elongation; termination]{color=#FF33FF}
+- Energy of translation
 
 === layout: one-panel
 
@@ -215,7 +164,7 @@ color-theme: genetics
 
 - The initiation stage of translation brings together mRNA, a tRNA with the first amino acid, and the two ribosomal subunits
 - First, a small ribosomal subunit binds with mRNA and a special initiator tRNA
-- Then the small subunit moves along the mRNA until it reaches the start codon (AUG)
+- In eukaryotes, the 40S subunit generally scans mRNA to an AUG start codon; in many bacteria, the 30S subunit is positioned at the start codon by pairing between the Shine-Dalgarno sequence and complementary rRNA
 - Proteins called initiation factors bring in the large subunit that completes the translation initiation complex
 
 === layout: one-panel
@@ -224,11 +173,11 @@ color-theme: genetics
 
 @body
 
-- mRNA (processed in Euk's)
-  - with start codon and Shine-Delgarno sequence
-- charged fMet-tRNA
-- small (30S/40S) subunit
-- large (50S/60S) subunit
+- mRNA (processed in eukaryotes)
+  - with a start codon and, in many bacteria, a Shine-Dalgarno sequence
+- bacterial initiator tRNA charged with fMet; cytosolic eukaryotic initiator tRNA charged with Met
+- small subunit: 30S in bacteria; 40S in eukaryotes
+- large subunit: 50S in bacteria; 60S in eukaryotes
 - Initiation factors?
 
 === layout: one-panel
@@ -236,69 +185,60 @@ color-theme: genetics
 
 @body
 
-![Slide image 6](assets/lect22c-translation_4-stages/image_006.jpg)
+![Prokaryotic and eukaryotic start signals place AUG at different mRNA features](assets/lect22c-translation_4-stages/image_006.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# *Shine-Delgarno Sequence*
+@image
 
-@body
+![Shine-Dalgarno sequence](assets/lect22c-translation_4-stages/image_007.jpg)
 
-![Slide image 7](assets/lect22c-translation_4-stages/image_007.jpg)
+@caption
 
-=== layout: one-panel
-
-
-@body
-
-![Slide image 8](assets/lect22c-translation_4-stages/image_008.jpg)
+The Shine-Dalgarno sequence helps position the bacterial ribosome at the start codon.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect22c-translation_4-stages/image_009.jpg)
+![A capped mRNA shows a scanning ribosomal subunit reaching the start codon](assets/lect22c-translation_4-stages/image_008.jpg)
 
 === layout: one-panel
-@replaceme
 
-# Figure 17.18
 
 @body
 
-![Slide image 10](assets/lect22c-translation_4-stages/image_010.jpg)
+![Successive initiation diagrams show small-subunit assembly and large-subunit joining](assets/lect22c-translation_4-stages/image_009.jpg)
 
-Native reconstruction needed: 33 positioned diagram labels.
+=== layout: big-image
 
-- *Met*
+@image
 
-- *Met*
+![Translation initiation at the ribosome](assets/lect22c-translation_4-stages/ribosome-initiation.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
+
+Initiator tRNA pairs with the start codon; the large subunit joins to complete the initiation complex.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 10](assets/lect22c-translation_4-stages/image_001.jpg)
+![Translation outline](assets/lect22c-translation_4-stages/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- [Stages of Translation]{color=#FF33FF}
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
+
+- tRNA: structure; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: [initiation; elongation; termination]{color=#FF33FF}
+- Energy of translation
 
 === layout: one-panel
 
@@ -318,168 +258,122 @@ Native reconstruction needed: 33 positioned diagram labels.
 
 @right
 
-![Slide image 11](assets/lect22c-translation_4-stages/image_011.jpg)
+![A ribosome model shows three adjacent pockets above an mRNA strand](assets/lect22c-translation_4-stages/image_011.jpg)
 
 === layout: section
 
 # Step 0\: Wait for new tRNA
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Elongation ready for a new tRNA](assets/lect22c-translation_4-stages/elongation-ready-for-trna.svg)
 
-![Slide image 12](assets/lect22c-translation_4-stages/image_012.jpg)
+@caption
 
-- *Amino end*
-- *of polypeptide*
+The ribosome is ready to accept the next charged tRNA at the A site.
 
-- *mRNA*
+@citation
 
-- *5&prime;*
-
-- *3&prime;*
-
-- *E*
-
-- *P*
-- *site*
-
-- *A*
-- *site*
+Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: section
 
 # Step 1\: Codon Recognition
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.19-1
+@image
 
-@body
+![Codon recognition during elongation](assets/lect22c-translation_4-stages/elongation-codon-recognition.svg)
 
-![Slide image 13](assets/lect22c-translation_4-stages/image_013.jpg)
+@caption
 
-Native reconstruction needed: 18 positioned diagram labels.
+An incoming charged tRNA pairs with the next codon in the A site.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
 
 === layout: section
 
 # Step 2\: Peptide Bond Formation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.19-2
+@image
 
-@body
+![Peptide-bond formation](assets/lect22c-translation_4-stages/elongation-peptide-bond.svg)
 
-![Slide image 14](assets/lect22c-translation_4-stages/image_014.jpg)
+@caption
 
-Native reconstruction needed: 23 positioned diagram labels.
+Peptide-bond formation transfers the growing chain from the P-site tRNA to the A-site tRNA.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
 
 === layout: section
 
 # Step 3\: Translocation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.19-3
+@image
 
-@body
+![Ribosome translocation](assets/lect22c-translation_4-stages/elongation-translocation.svg)
 
-![Slide image 15](assets/lect22c-translation_4-stages/image_015.jpg)
+@caption
 
-Native reconstruction needed: 33 positioned diagram labels.
+Translocation advances the ribosome as tRNAs shift through the E, P, and A sites.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
 
 === layout: section
 
 # Step 4\: Wait for new tRNA
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Elongation ready for a new tRNA](assets/lect22c-translation_4-stages/elongation-ready-for-trna.svg)
 
-![Slide image 15](assets/lect22c-translation_4-stages/image_012.jpg)
+@caption
 
-- Fig. 17-18-1
+The next cycle begins when a charged tRNA pairs with the codon in the A site.
 
-- *Amino end*
-- *of polypeptide*
+@citation
 
-- *mRNA*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *E*
-
-- *P*
-- *site*
-
-- *A*
-- *site*
+Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 16](assets/lect22c-translation_4-stages/image_016.jpg)
+![A large and small ribosome subunit surround mRNA with three tRNAs in adjacent pockets](assets/lect22c-translation_4-stages/image_016.jpg)
 
 === layout: section
 
 # Remember amplification!
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.22
+@image
 
-@body
+![Polyribosomes translating one mRNA](assets/lect22c-translation_4-stages/polyribosome-translation.svg)
 
-![Slide image 17](assets/lect22c-translation_4-stages/image_017.jpg)
+@caption
 
-- *0.1 &#181;m*
+Several ribosomes can translate one mRNA at once, producing multiple growing polypeptides.
 
-- *mRNA*
+@citation
 
-- *Ribosomes*
-
-- *A large polyribosome in a bacterial*
-- *cell (TEM)*
-
-- *(b)*
-
-- *Several ribosomes simultaneously translating*
-- *one mRNA molecule*
-
-- *(a)*
-
-- *Incoming*
-- *ribosomal*
-- *subunits*
-
-- *Completed*
-- *polypeptide*
-
-- *Growing*
-- *polypeptides*
-
-- *End of*
-- *mRNA*
-- *(3&prime; end)*
-
-- *Start of*
-- *mRNA*
-- *(5&prime; end)*
-
-- *Polyribosome*
+Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -487,43 +381,21 @@ Native reconstruction needed: 33 positioned diagram labels.
 
 @body
 
-![Slide image 18](assets/lect22c-translation_4-stages/image_018.png)
+![Micrograph shows many ribosome-like particles arranged along branching strands](assets/lect22c-translation_4-stages/image_018.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.23
+@image
 
-@body
+![Transcription and translation in a bacterial cell](assets/lect22c-translation_4-stages/coupled-transcription-translation.svg)
 
-![Slide image 19](assets/lect22c-translation_4-stages/image_019.jpg)
+@caption
 
-- *RNA polymerase*
+Multiple ribosomes translate a transcript while it is being synthesized.
 
-- *Polyribosome*
+@citation
 
-- *DNA*
-
-- *mRNA*
-
-- *0.25 &#181;m*
-
-- *Ribosome*
-
-- *DNA*
-
-- *mRNA (5&prime; end)*
-
-- *Polyribosome*
-
-- *Polypeptide*
-- *(amino end)*
-
-- *Direction of*
-- *transcription*
-
-- *RNA*
-- *polymerase*
+Copyright 2014 Pearson Education, Inc.
 
 === layout: section
 
@@ -531,45 +403,59 @@ Native reconstruction needed: 33 positioned diagram labels.
 
 === layout: one-panel
 
+# How often is a protein error-free?
 
 @body
 
-![Slide image 20](assets/lect22c-translation_4-stages/image_020.jpg)
+Probability of no errors in the complete protein:
+
+{table-style=comparison}
+| Error rate per residue | 100 residues | 300 residues | 1,000 residues |
+| --- | --- | --- | --- |
+| 10^-2^ | 0.366 | 0.049 | &#60;0.001 |
+| 10^-3^ | 0.905 | 0.741 | 0.368 |
+| 10^-4^ | 0.990 | 0.970 | 0.905 |
+| 10^-5^ | 0.999 | 0.997 | 0.990 |
+
+At the same error rate of 10^-4^, how does the chance of zero errors change from 100 to 1,000 residues? Why?
+
+@citation
+
+Adapted from Biochemistry: A Short Course, 2nd ed. Copyright 2013 W. H. Freeman and Company.
+
+@speaker-notes
+
+The model assumes independent outcomes at each residue. Here, e is the probability that an incorrect amino acid is inserted at one position, and the probability of no errors in a chain of n residues is (1 - e)^n^. For e = 10^-4^, each residue has a 0.9999 chance of being correct. Values are rounded to three decimal places; for 10^-2^ and 1,000 residues, the probability is below 0.001 and is shown as <0.001 instead of rounding to 0.000. Keep the preceding teaching context in view: an error frequency of 10^-4^ is described as allowing accurate synthesis of large proteins at a very rapid rate. This table models error-free probability; it does not measure synthesis rate.
 
 === layout: one-panel
 
-# *Errors in Protein Synthesis*
+# More Residues, More Chances for Error
 
 @body
 
-- Error frequencies of 10^&#8211;4^ allow for the accurate synthesis of even large proteins at a very rapid rate.
-- Places for error\:
-  - correct amino acid attached to tRNA
-  - correct codon-anticodon matching
+- Each residue has a 0.9999 chance of being correct.
+- 100 residues: 0.9999^100^ is about 0.990.
+- 1,000 residues: 0.9999^1000^ is about 0.905.
+- A longer chain offers more chances for a mistake. Errors can arise during tRNA charging or codon recognition.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
+
+Ask students to explain the decrease using the independent-outcome model. The per-residue error rate includes errors from attaching the wrong amino acid to tRNA during charging and from matching the tRNA anticodon to the mRNA codon during decoding. The table summarizes the combined probability and does not distinguish the contributions of these two steps.
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 20](assets/lect22c-translation_4-stages/image_001.jpg)
+![Translation outline](assets/lect22c-translation_4-stages/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- [Stages of Translation]{color=#FF33FF}
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
+
+- tRNA: structure; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: [initiation; elongation; termination]{color=#FF33FF}
+- Energy of translation
 
 === layout: one-panel
 
@@ -582,180 +468,204 @@ Native reconstruction needed: 33 positioned diagram labels.
 - The release factor causes the addition of a water molecule instead of an amino acid
 - This reaction releases the polypeptide, and the translation assembly then comes apart
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.20-1
+@image
 
-@body
+![A stop codon reaches the ribosome A site](assets/lect22c-translation_4-stages/stop-codon-arrival.svg)
 
-![Slide image 21](assets/lect22c-translation_4-stages/image_021.jpg)
+@caption
 
-- *1*
+The stop codon enters the A site, where a release factor binds.
 
-- *Release*
-- *factor*
+@citation
 
-- *3&prime;*
+Copyright Pearson Education, Inc.
 
-- *5&prime;*
+=== layout: two-panels
 
-- *Stop codon*
-- *(UAG, UAA, or UGA)*
+# Predict: Failed Release
 
-- *Ribosome reaches a*
-- *stop codon on mRNA.*
+@left
 
-=== layout: one-panel
-@replaceme
+![Stop codon reaches the ribosome](assets/lect22c-translation_4-stages/stop-codon-arrival.svg)
 
-# Figure 17.20-2
+@right
 
-@body
+A release factor binds, but cleavage fails. What stays attached, and to what?
 
-![Slide image 22](assets/lect22c-translation_4-stages/image_022.jpg)
+Write first to test your model (1 min). Compare or check solo (1 min). Revise (1 min).
 
-- *1*
+@citation
 
-- *2*
+Copyright Pearson Education, Inc.
 
-- *Release*
-- *factor*
+@speaker-notes
 
-- *3&prime;*
-
-- *5&prime;*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *Stop codon*
-- *(UAG, UAA, or UGA)*
-
-- *Ribosome reaches a*
-- *stop codon on mRNA.*
-
-- *Release factor*
-- *promotes hydrolysis.*
-
-- *Free*
-- *polypeptide*
+Use the stop-codon figure as the prediction state after the preceding description of water-mediated release. On paper or in a typed note, ask students to predict what remains attached when release-factor binding occurs but cleavage fails. Give 1 minute to write an individual prediction, 1 minute to compare with a partner or check alone, and 1 minute to revise. The initial commitment lets students test their model against the mechanism. Keep the feedback hidden until students have committed. OpenStax section 15.5 is background for the mechanism; the displayed figure is Pearson art. Background source: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
+# Feedback: Release the Polypeptide
 
 @body
 
-![Slide image 23](assets/lect22c-translation_4-stages/image_023.jpg)
+- If cleavage fails, the polypeptide stays attached to the P-site tRNA.
+- A release factor occupies the A site because a stop codon has no matching tRNA.
+- Normally, release-factor-triggered hydrolysis frees the polypeptide from the P-site tRNA; then the translation components dissociate.
 
-=== layout: one-panel
-@replaceme
+@citation
 
-# Figure 17.20-3
+OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-@body
+@speaker-notes
 
-![Slide image 24](assets/lect22c-translation_4-stages/image_024.jpg)
+Connect each clause to the original termination sequence: stop codon in A, hydrolysis and release, then disassembly. Invite students to revise their initial sentence before advancing.
 
-Native reconstruction needed: 22 positioned diagram labels.
+=== layout: big-image
+
+@image
+
+![Release factor promotes polypeptide release](assets/lect22c-translation_4-stages/release-factor-hydrolysis.svg)
+
+@caption
+
+Release factor promotes hydrolysis, freeing the polypeptide from the tRNA.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 25](assets/lect22c-translation_4-stages/image_025.jpg)
+![A release factor appears at a stop codon as the growing chain separates from its tRNA](assets/lect22c-translation_4-stages/image_023.jpg)
+
+=== layout: big-image
+
+@image
+
+![Translation termination and dissociation](assets/lect22c-translation_4-stages/termination-dissociation.svg)
+
+@caption
+
+Release-factor action frees the polypeptide before translation components dissociate.
+
+@citation
+
+Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
+
+
+@body
+
+![The polypeptide is free as the ribosome subunits and release factor move apart](assets/lect22c-translation_4-stages/image_025.jpg)
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 25](assets/lect22c-translation_4-stages/image_001.jpg)
+![Translation outline](assets/lect22c-translation_4-stages/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
-- [Energy of Translation]{color=#FF33FF}
+@right
+
+- tRNA: structure; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: initiation; elongation; termination
+- [Energy of translation]{color=#FF33FF}
 
 === layout: section
 
-# How much energy (in ATP) does it take to make a 100 amino acid polypeptide?
+# How many ATP equivalents does a 100-residue polypeptide require?
 
 === layout: one-panel
 
-
 @body
 
-![Slide image 26](assets/lect22c-translation_4-stages/image_026.png)
-
-=== layout: section
-
-# How much energy (in ATP) does it take to make a 100 amino acid polypeptide?
+![A three-part chart summarizes translation initiation, elongation, and termination](assets/lect22c-translation_4-stages/image_026.png)
 
 === layout: one-panel
 
+# How many ATP equivalents does a 100-residue polypeptide require?
 
 @body
 
-![Slide image 27](assets/lect22c-translation_4-stages/image_027.png)
+Use this simple bacterial model:
+
+- 100 amino-acid activations cost 2 ATP equivalents each (ATP -> AMP).
+- Count each GTP as 1 ATP equivalent.
+- Initiation costs 1 GTP.
+- 99 charged-tRNA deliveries and 99 translocations cost 1 GTP each.
+- One modeled termination-factor cycle costs 1 GTP.
+
+The first tRNA enters during initiation; count only 99 later deliveries.
+
+@speaker-notes
+
+Solution: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents. The 100 activation costs include charging the first tRNA used in initiation, so elongation has 99 charged-tRNA deliveries. Peptide-bond formation adds 0 ATP equivalents; it draws on the high-energy bond in charged tRNA. This is a simplified bacterial model with one modeled termination-factor cycle.
+
+=== layout: one-panel
+
+# 400 ATP equivalents for 100 residues
+
+@body
+
+{table-style=standard}
+| Translation event | Per event | ATP equivalents |
+| --- | --- | --- |
+| 100 amino-acid activations: ATP -> AMP | 2 ATP eq each | 200 |
+| Initiation | 1 GTP | 1 |
+| 99 charged-tRNA deliveries to A site | 1 GTP each | 99 |
+| 99 peptide bonds | 0 added | 0 |
+| 99 translocations (A -> P) | 1 GTP each | 99 |
+| One modeled termination-factor cycle | 1 GTP | 1 |
+| Total for 100 residues |  | 400 |
+| Average per residue |  | 4 |
+
+@citation
+
+Simplified accounting; [energy equivalents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8575175/) * [bacterial RF3 cycle](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890906/).
+
+@speaker-notes
+
+This simplified model counts 100 amino-acid activations at two ATP equivalents each (ATP is converted to AMP), then 1 GTP for initiation, 99 for charged-tRNA delivery, none added at peptide-bond formation, 99 for translocation, and one modeled bacterial RF3 GTPase cycle during factor recycling. The GTP cycle is distinct from peptide release: hydrolysis of the peptidyl-tRNA bond frees the polypeptide and is not the reaction charged as that GTP cost. This model excludes other costs and variation among organisms.
 
 === layout: section
 
 # Summary
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 17.24a
+@image
 
-@body
+![Gene expression overview](assets/lect22c-translation_4-stages/gene-expression-overview.svg)
 
-![Slide image 28](assets/lect22c-translation_4-stages/image_028.jpg)
+@caption
 
-Native reconstruction needed: 21 positioned diagram labels.
+The original overview connects transcription, RNA processing, amino-acid activation, and translation.
 
-=== layout: one-panel
-@replaceme
+@citation
 
-# Figure 17.24b
+Copyright 2014 Pearson Education, Inc.
 
-@body
+=== layout: big-image
 
-![Slide image 29](assets/lect22c-translation_4-stages/image_029.jpg)
+@image
 
-Native reconstruction needed: 26 positioned diagram labels.
+![Translation overview](assets/lect22c-translation_4-stages/translation-overview.svg)
 
-- *Poly-A*
+@caption
 
-- *5&prime; Cap*
+The ribosome reads mRNA codons as charged tRNAs add amino acids to the growing polypeptide.
 
-- *A*
+@citation
 
-- *C*
-
-- *C*
-
-- *C*
-
-- *U*
-
-- *A*
-
-- *5&prime; Cap*
+Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -765,8 +675,12 @@ Native reconstruction needed: 26 positioned diagram labels.
 
 - Aminoacyl-tRNA synthetase is an enzyme whose function is to \_\_\_\_\_\_\_.
 - To do so, it binds a molecule of amino acid and a molecule of \_\_\_\_\_\_\_.
-- After dephosphorylation, which two molecules are joined?
+- After ATP-dependent activation, which two molecules are joined?
 - For the appropriate tRNA to be joined to the amino acid, what must occur?
+
+@speaker-notes
+
+Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching tRNA. It binds a specific amino acid and ATP. The enzyme first activates the amino acid, forming aminoacyl-AMP and pyrophosphate (PPi); the tRNA's 3&#8242; end then attacks this aminoacyl-AMP intermediate, yielding aminoacyl-tRNA and AMP. Thus the amino acid is joined to tRNA, not to AMP. The synthetase must recognize the correct tRNA through its identity elements (often including the anticodon and acceptor stem) so it attaches the matching amino acid.
 
 === layout: one-panel
 
@@ -834,7 +748,7 @@ Native reconstruction needed: 26 positioned diagram labels.
 
 @left
 
-- 1 `TATA` box
+- 1 *TATA* box
 - 2 RNA polymerase
 - 3 5&prime; cap
 - 4 start codon
@@ -856,7 +770,7 @@ Native reconstruction needed: 26 positioned diagram labels.
 
 @left
 
-- [1 T]{color=#006699} `TATA` box
+- [1 T]{color=#006699} *TATA* box
 - [2 T]{color=blue} RNA polymerase
 - [3 P]{color=orange} 5&prime; cap
 - [4 L]{color=#007826} start codon
@@ -884,7 +798,6 @@ Native reconstruction needed: 26 positioned diagram labels.
 - Explain what it means to say that the genetic code is redundant and unambiguous
 
 === layout: one-panel
-@replaceme
 
 # *You should now be able to\:*
 
@@ -893,7 +806,26 @@ Native reconstruction needed: 26 positioned diagram labels.
 - Include the following terms in a description of transcription\: mRNA, RNA polymerase, the promoter, the terminator, the transcription unit, initiation, elongation, termination, and introns
 - Include the following terms in a description of translation\: tRNA, ribosomes, initiation, elongation, and termination
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Summary
+
+@body
+
+- During elongation, charged tRNAs enter at A, the growing chain is transferred, and tRNAs shift through P and E as the ribosome advances along mRNA.
+- At a stop codon in A, a release factor helps free the completed polypeptide; the translation components then dissociate.
+- Translation uses GTP during tRNA entry and ribosome translocation, while peptide-bond formation draws on the high-energy bond in charged tRNA.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Track codon reading, tRNA position, and the growing chain together.
+- A stop codon recruits a release factor, not a tRNA, and ends polypeptide synthesis.
+- Energy use is tied to tRNA charging, tRNA entry, and translocation.
+
+=== layout: theend
 
 # THE END

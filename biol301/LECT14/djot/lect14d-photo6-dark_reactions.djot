@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Photosynthesis: Dark Reactions
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 16, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Locate the Calvin cycle in the chloroplast and name its carbon input and net sugar output.
+- Explain how carbon fixation, reduction, and RuBP regeneration connect.
+- Track carbon and energy use for the net production of one G3P.
+
+@citation
+
+OpenStax, _Biology 2e_, section 8.3.
 
 === layout: section
 
@@ -50,98 +64,112 @@ color-theme: genetics
 
 === layout: section
 
-# *The Calvin Cycle* uses ATP and NADPH to convert CO~2~ to sugar
+# *The Calvin Cycle* Uses ATP And NADPH To Build Sugar
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
 - Carbon enters the cycle as CO~2~ and leaves as a sugar named *glyceraldehyde-3-phosphate (G3P)*
 - For net synthesis of 1 G3P, the cycle must take place three times, fixing 3 molecules of CO~2~
+- Light-independent does not mean night-only: the cycle uses ATP and NADPH supplied by the light reactions.
 - The Calvin cycle has three phases\:
-  - *Carbon fixation* (catalyzed by *rubisco*)
+  - *Carbon fixation* (catalyzed by *RuBisCO*)
   - *Reduction*
-  - *Regeneration of the CO**~2~* *acceptor (RuBP)*
+  - *Regeneration of the CO~2~ acceptor (RuBP)*
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 1](assets/lect14d-photo6-dark_reactions/image_001.jpg)
+![A pathway map connects triose phosphates with sugars, pentoses, and cellular intermediates beside a flower photo.](assets/lect14d-photo6-dark_reactions/image_001.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 2](assets/lect14d-photo6-dark_reactions/image_002.jpg)
+![A three-stage Calvin cycle diagram links fixation, reduction, and regeneration with arrows, ATP, and NADPH.](assets/lect14d-photo6-dark_reactions/image_002.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 3](assets/lect14d-photo6-dark_reactions/image_003.png)
+![A detailed Calvin cycle map traces carbon compounds around RuBisCO fixation, with ATP and NADPH inputs and outputs.](assets/lect14d-photo6-dark_reactions/image_003.png)
 
 === layout: two-panels
 
-# *Rubisco*
+# *RuBisCO*
 
 @left
 
-![Slide image 4](assets/lect14d-photo6-dark_reactions/image_004.png)
+![A large multimeric protein structure appears as intertwined green ribbon strands arranged around a central opening.](assets/lect14d-photo6-dark_reactions/image_004.png)
 
 @right
 
 - Ribulose-1,5-bisphosphate carboxylase oxygenase = RuBisCO
-- Most important enzyme in biology &#8211; makes carbon-carbon bonds
+- Most important enzyme in biology - makes carbon-carbon bonds
+
+=== layout: two-panels
+
+# Carbon Fixation Adds CO~2~ To RuBP
+
+@left
+
+![One fixation event: 5-carbon RuBP and 1-carbon CO2 yield two 3-carbon 3-PGA molecules](assets/lect14d-photo6-dark_reactions/calvin-fixation.drawn.svg)
+
+@right
+
+- *Rubisco* adds one CO~2~ to one five-carbon RuBP.
+- The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
+- Across three turns: 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
+- Carbon is conserved: 3 + 15 = 6 x 3.
 
 === layout: one-panel
-@replaceme
+
+# RuBisCO Joins CO~2~ To RuBP
+
+@body
+
+![A reaction diagram shows RuBP combining with CO2, forming an unstable intermediate that splits into two 3-phosphoglycerate molecules.](assets/lect14d-photo6-dark_reactions/image_006.jpg)
+
+=== layout: two-panels
+
+# Reduction Uses ATP And NADPH To Make G3P
+
+@left
+
+![Six 3-carbon 3-PGA become six G3P using six ATP and six NADPH; one G3P leaves and five remain](assets/lect14d-photo6-dark_reactions/calvin-reduction.drawn.svg)
+
+@right
+
+- Six 3-PGA molecules are converted to six G3P molecules.
+- This reduction uses 6 ATP and 6 NADPH, producing ADP and NADP^+^.
+- Only one G3P leaves as net product; the other five remain in the cycle.
+
+=== layout: two-panels
+
+# Five G3P Regenerate The CO~2~ Acceptor
+
+@left
+
+![Five retained G3P regroup into three RuBP; fifteen carbons are conserved and three ATP are used](assets/lect14d-photo6-dark_reactions/calvin-regeneration.drawn.svg)
+
+@right
+
+- The five G3P kept in the cycle contain 15 carbon atoms.
+- They are rearranged into three five-carbon RuBP molecules: 5 x 3 C = 3 x 5 C.
+- Regeneration uses 3 ATP.
+- Without regenerated RuBP, the cycle has no acceptor for the next CO~2~ input.
+
+=== layout: one-panel
 
 
 @body
 
-![Slide image 5](assets/lect14d-photo6-dark_reactions/image_005.jpg)
-
-Native reconstruction needed: 18 positioned diagram labels.
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 6](assets/lect14d-photo6-dark_reactions/image_006.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 7](assets/lect14d-photo6-dark_reactions/image_007.jpg)
-
-Native reconstruction needed: 41 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect14d-photo6-dark_reactions/image_008.jpg)
-
-Native reconstruction needed: 48 positioned diagram labels.
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 9](assets/lect14d-photo6-dark_reactions/image_009.jpg)
+![A numbered cycle diagram tracks three CO2 inputs, ATP and NADPH use, and one G3P leaving the cycle.](assets/lect14d-photo6-dark_reactions/image_009.jpg)
 
 === layout: one-panel
 
@@ -158,13 +186,13 @@ Native reconstruction needed: 48 positioned diagram labels.
 
 @body
 
-![Slide image 10](assets/lect14d-photo6-dark_reactions/image_010.jpg)
+![A circular pathway map labels carbon intermediates and highlights fructose 6-phosphate within the Calvin cycle.](assets/lect14d-photo6-dark_reactions/image_010.jpg)
 
 === layout: multiple-choice
 
 @question
 
-As a research scientist, you measure the amount of ATP and NADPH consumed by the Calvin cycle in 1 hour. You find 30,000 molecules of ATP consumed, but only 20,000 molecules of NADPH. Where did the extra ATP molecules come from?
+In one hour the Calvin cycle uses 30,000 ATP and 20,000 NADPH. Which route supplies extra ATP without producing NADPH?
 
 - A) photosystem II
 - B) photosystem I
@@ -176,12 +204,16 @@ As a research scientist, you measure the amount of ATP and NADPH consumed by the
 
 [Answer\: C]{color=red}
 
+@speaker-notes
+
+Cyclic electron flow through photosystem I returns electrons to the electron transport chain, building a proton gradient that makes ATP without reducing NADP^+^ to NADPH. Linear electron flow supplies both ATP and NADPH.
+
 === layout: one-plus-two-panels
-# *Where are ATP synthase complexes located in a plant cell?*
+# *Where Are ATP Synthase Complexes Located In A Plant Cell?*
 
 @left
 
-- In a plant cell, where are the ATP synthase complexes located? More than one answer may be correct.
+- Select all ATP synthase locations:
   - A) thylakoid membrane
   - B) inner chloroplast membrane
   - C) outer chloroplast membrane
@@ -191,11 +223,11 @@ As a research scientist, you measure the amount of ATP and NADPH consumed by the
 
 @top-right
 
-![Slide image 11](assets/lect14d-photo6-dark_reactions/image_011.jpg)
+![A chloroplast cross-section shows nested membranes surrounding stroma and stacks of internal disc-shaped compartments.](assets/lect14d-photo6-dark_reactions/image_011.jpg)
 
 @bottom-right
 
-![Slide image 12](assets/lect14d-photo6-dark_reactions/image_012.png)
+![A mitochondrion cutaway labels its folded inner membrane, outer membrane, matrix, and intermembrane space.](assets/lect14d-photo6-dark_reactions/image_012.png)
 
 => appear
 - [Answer\: A,E]{color=red}
@@ -242,100 +274,94 @@ Which of the following statements best describes the relationship between photos
 - Excess sugar stored as starch in roots, tubers, seeds, and fruits
 - Photosynthesis produces O~2~ in addition to food
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Light Reactions Supply The Calvin Cycle
 
-@body
+@left
 
-![Slide image 13](assets/lect14d-photo6-dark_reactions/image_013.jpg)
+![Chloroplast overview with light reactions and Calvin cycle](assets/lect14d-photo6-dark_reactions/openstax-8-7-photosynthesis.jpg)
 
-Native reconstruction needed: 20 positioned diagram labels.
+@right
 
-=== layout: one-panel
-@replaceme
+- *Light reactions* split water, release oxygen and produce ATP and NADPH.
+- In the stroma, 3 CO~2~ yield one net G3P.
+- ADP and NADP^+^ return to the light reactions.
 
+@citation
 
-@body
+Rao, Ryan, Fletcher, Hawkins, Tag (Texas A&M). OpenStax Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-![Slide image 14](assets/lect14d-photo6-dark_reactions/image_014.jpg)
+=== layout: big-image
 
-Native reconstruction needed: 15 positioned diagram labels.
+@image
 
-- Fig. 10-UN1
+![Photosystem II and photosystem I in linear electron flow](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
 
-- *CO**~2~*
+@caption
 
-- *H**~2~**O*
+Trace H~2~O to NADPH; mark the ATP-driving gradient.
 
-- *Electron transport*
-- *chain*
+@speaker-notes
 
-- *Electron transport*
-- *chain*
+1. Water oxidation replaces electrons lost by PSII; light excites them.
+2. Electron transport builds the H^+^ gradient that drives ATP synthase.
+3. Light re-excites electrons at PSI.
+4. Ferredoxin carries electrons to NADP^+^ reductase, which makes NADPH.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Carbon-Balance Check: What Must Stay In The Cycle?
 
-@body
+@left
 
-![Slide image 15](assets/lect14d-photo6-dark_reactions/image_015.jpg)
+![Clockwise Calvin cycle with an input at the top, an exit at lower right, and five blank label spaces.](assets/lect14d-photo6-dark_reactions/carbon-loop-question.drawn.svg)
 
-- Fig. 10-UN2
+@right
 
-- *Regeneration of*
-- *CO**~2~* *acceptor*
+Draw the five labels. Start with 3 RuBP (5 C each) and add 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
 
-- [*?*]{color=#FF3333} *G3P (*[*?*]{color=#FF3333}*C)*
+How many G3P can leave? How many must stay to rebuild the RuBP? Show carbon totals.
 
-- *Reduction*
+Write for 60 s, compare for 45 s, revise for 30 s.
 
-- *Carbon fixation*
+@speaker-notes
 
-- [*?*]{color=#FF3333} *CO**~2~*
+Ask each student to record a first answer before pair talk. Give 60 seconds for the ledger, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The commitment makes initial reasoning visible so students compare carbon totals rather than copy a partner.
 
-- *Calvin*
-- *Cycle*
+=== layout: two-panels
 
-- [*?*]{color=#FF3333} *-* [*?*]{color=#FF3333}*C*
+# Feedback: Five G3P Rebuild Three RuBP
 
-- [*?*]{color=#FF3333} *-* [*?*]{color=#FF3333}*C*
+@left
 
-- [*?*]{color=#FF3333} *-* [*?*]{color=#FF3333}*C*
+![Three-turn Calvin-cycle loop with 3 CO2 (3 C) and 3 RuBP (15 C) entering, 6 G3P (18 C) after fixation and reduction, one G3P (3 C) exported, and five G3P (15 C) retained](assets/lect14d-photo6-dark_reactions/carbon-loop-answer.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+@right
 
+- 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
+- One G3P (3 C) leaves; five G3P (15 C) stay.
+- Those five rebuild 3 RuBP (15 C), using 3 ATP; the cycle can continue.
 
-@body
+@speaker-notes
 
-![Slide image 15](assets/lect14d-photo6-dark_reactions/image_015.jpg)
+Five G3P remain: their 15 C rebuild three five-carbon RuBP molecules. The cycle must regenerate RuBP to accept more CO~2~; this uses 3 ATP.
 
-- Fig. 10-UN2
+=== layout: big-image
 
-- *Regeneration of*
-- *CO**~2~* *acceptor*
+@image
 
-- *1 G3P (3C)*
+![Calvin cycle carbon balance from three CO~2~ molecules to one net G3P](assets/lect14d-photo6-dark_reactions/calvin_cycle_carbon_balance.svg)
 
-- *Reduction*
+@caption
 
-- *Carbon fixation*
+The six 3-carbon molecules appear before reduction here. What changes during reduction, and what stays constant?
 
-- *3 CO**~2~*
+@speaker-notes
 
-- *Calvin*
-- *Cycle*
-
-- *6 - 3C*
-
-- *5 - 3C*
-
-- *3 - 5C*
+Six three-carbon 3-PGA molecules become six three-carbon G3P molecules during reduction, using ATP and NADPH. The carbon total is 18 before branching and remains 18 during reduction. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). Then one G3P (3 C) leaves and five (15 C) remain; those five rebuild three five-carbon RuBP molecules. The cycle must regenerate RuBP to accept more CO~2~; this uses 3 ATP.
 
 === layout: one-panel
-@replaceme
 
 # *Photosynthesis Movie*
 
@@ -345,7 +371,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 === layout: one-panel
 
-# *You should now be able to\:*
+# *You Should Now Be Able To\:*
 
 @body
 
@@ -354,7 +380,16 @@ Native reconstruction needed: 15 positioned diagram labels.
 - Describe the similarities and differences  between oxidative phosphorylation in  mitochondria and photophosphorylation in  chloroplasts
 - Describe the role of ATP and NADPH in the  Calvin cycle
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Three turns fix 3 CO~2~ and yield one net G3P.
+- Six G3P form; one leaves and five are retained to regenerate three RuBP.
+- The cycle uses 9 ATP and 6 NADPH per net G3P; regeneration accounts for 3 ATP.
+
+=== layout: theend
 
 # THE END

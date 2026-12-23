@@ -6,36 +6,44 @@ color-theme: genetics
 
 ## Translation: Ribosomes
 
-## Chapter 17
+## Chapter 15
 
 ## Dr. Neil Voss
 
 ## April 15, 2027
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
-# *Translation Outline*
+# Learning Objectives
 
 @body
 
-![Slide image 1](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+- Explain how the ribosome's small and large subunits contribute to protein synthesis.
+- Describe how crystallography helped reveal ribosome structure.
+- Compare ribosomes and the location of gene expression in bacteria and eukaryotes.
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- [Ribosome]{color=#FF33FF}
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
+@citation
+
+OpenStax, _Biology 2e_, section 15.5.
+
+=== layout: section
+
+# Reading Ribosome Structure and Function
+
+=== layout: two-panels
+
+# *Translation Outline*
+
+@left
+
+![A ribosome illustration includes a red RNA strand, several cyan shapes, and a purple chain](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+
+@right
+
+- transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: crystallography, history of structure, structure, eukaryotes v. prokaryotes
+- Stages of Translation: initiation, elongation, termination
 - Energy of Translation
-
 === layout: one-panel
 
 # *Ribosomes*
@@ -46,17 +54,16 @@ color-theme: genetics
 - The two ribosomal subunits (large and small) are made of proteins and *ribosomal RNA (rRNA)*
 
 === layout: two-panels
-@replaceme
 
 # *First Picture of Ribosome*
 
 @left
 
-![Slide image 2](assets/lect22b-translation_3-ribosomes/image_002.png)
+![Grayscale electron micrograph with many small irregular ribosome-like particles](assets/lect22b-translation_3-ribosomes/image_002.png)
 
 @right
 
-![Slide image 3](assets/lect22b-translation_3-ribosomes/image_003.png)
+![Two black and white drawings show ribosome subunits joining in different orientations](assets/lect22b-translation_3-ribosomes/image_003.png)
 
 === layout: two-panels
 
@@ -67,7 +74,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 4](assets/lect22b-translation_3-ribosomes/image_004.png)
+![Two paired dark and light ribosome models show a large subunit beside a smaller one](assets/lect22b-translation_3-ribosomes/image_004.png)
 
 === layout: two-panels
 
@@ -75,36 +82,26 @@ color-theme: genetics
 
 @left
 
-![Slide image 5](assets/lect22b-translation_3-ribosomes/image_005.png)
+![Numbered spheres and looping lines form a three-dimensional model of ribosomal proteins](assets/lect22b-translation_3-ribosomes/image_005.png)
 
 @right
 
-![Slide image 6](assets/lect22b-translation_3-ribosomes/image_006.png)
+![Paired outline diagrams map labeled proteins across ribosomal subunit surfaces](assets/lect22b-translation_3-ribosomes/image_006.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 6](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+![A ribosome illustration includes a red RNA strand, several cyan shapes, and a purple chain](assets/lect22b-translation_3-ribosomes/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- [Ribosome]{color=#FF33FF}
-  - [crystallography]{color=#FF33FF}
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
+@right
+
+- transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: [crystallography]{color=#FF33FF}, history of structure, structure, eukaryotes v. prokaryotes
+- Stages of Translation: initiation, elongation, termination
 - Energy of Translation
-
 === layout: one-panel
 
 # *X-ray Crystallography*
@@ -120,48 +117,45 @@ color-theme: genetics
 
 @body
 
-![Slide image 7](assets/lect22b-translation_3-ribosomes/image_007.png)
+![A crystal lattice diagram uses arrows and repeated units to illustrate an ordered structure](assets/lect22b-translation_3-ribosomes/image_007.png)
 
 === layout: one-panel
-@replaceme
 
 # *Table Salt*
 
 @body
 
-![Slide image 8](assets/lect22b-translation_3-ribosomes/image_008.png)
+![Coarse white crystals spill from a tilted glass dish](assets/lect22b-translation_3-ribosomes/image_008.png)
 
-![Slide image 9](assets/lect22b-translation_3-ribosomes/image_009.png)
+![A clear glass shaker filled with white salt stands against a white background](assets/lect22b-translation_3-ribosomes/image_009.png)
 
-![Slide image 10](assets/lect22b-translation_3-ribosomes/image_010.png)
+![Blue and cyan circles alternate in a flat ionic lattice diagram](assets/lect22b-translation_3-ribosomes/image_010.png)
 
-![Slide image 11](assets/lect22b-translation_3-ribosomes/image_011.png)
+![Green and purple spheres repeat in a three-dimensional cubic crystal lattice](assets/lect22b-translation_3-ribosomes/image_011.png)
 
 === layout: one-panel
-@replaceme
 
 # *Table Sugar*
 
 @body
 
-![Slide image 12](assets/lect22b-translation_3-ribosomes/image_012.png)
+![A white sugar cube fills the foreground with more cubes blurred behind it](assets/lect22b-translation_3-ribosomes/image_012.png)
 
-![Slide image 13](assets/lect22b-translation_3-ribosomes/image_013.png)
+![Translucent angular sugar crystals cluster on a dark surface](assets/lect22b-translation_3-ribosomes/image_013.png)
 
-![Slide image 14](assets/lect22b-translation_3-ribosomes/image_014.png)
+![A bright green rock candy crystal on a short wooden stick](assets/lect22b-translation_3-ribosomes/image_014.png)
 
-![Slide image 15](assets/lect22b-translation_3-ribosomes/image_015.jpg)
+![A black line drawing shows two linked sugar rings with oxygen and hydroxyl labels](assets/lect22b-translation_3-ribosomes/image_015.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Monomers form Dimers*
 
 @body
 
-![Slide image 16](assets/lect22b-translation_3-ribosomes/image_016.png)
+![Two large multicolored molecular surfaces meet at a central interface](assets/lect22b-translation_3-ribosomes/image_016.png)
 
-![Slide image 17](assets/lect22b-translation_3-ribosomes/image_017.png)
+![Two blue protein assemblies sit beside one another in a long molecular view](assets/lect22b-translation_3-ribosomes/image_017.png)
 
 === layout: one-panel
 
@@ -169,7 +163,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 18](assets/lect22b-translation_3-ribosomes/image_018.png)
+![A compact central protein cluster is surrounded by repeated colorful molecular units](assets/lect22b-translation_3-ribosomes/image_018.png)
 
 === layout: one-panel
 
@@ -177,7 +171,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 19](assets/lect22b-translation_3-ribosomes/image_019.png)
+![Colored molecular units form several long, parallel rows](assets/lect22b-translation_3-ribosomes/image_019.png)
 
 === layout: one-panel
 
@@ -185,83 +179,84 @@ color-theme: genetics
 
 @body
 
-![Slide image 20](assets/lect22b-translation_3-ribosomes/image_020.png)
+![Red, blue, green, and cyan protein shapes repeat in a dense block](assets/lect22b-translation_3-ribosomes/image_020.png)
 
 === layout: one-panel
-@replaceme
 
 # *Protein Crystals*
 
 @body
 
-![Slide image 21](assets/lect22b-translation_3-ribosomes/image_021.png)
+![Three small structural drawings show repeated protein arrangements in a crystal](assets/lect22b-translation_3-ribosomes/image_021.png)
 
-![Slide image 22](assets/lect22b-translation_3-ribosomes/image_022.png)
+![Two colored molecular diagrams compare distinct repeating patterns in a crystal](assets/lect22b-translation_3-ribosomes/image_022.png)
 
-![Slide image 22](assets/lect22b-translation_3-ribosomes/image_020.png)
+![Red, blue, green, and cyan protein shapes repeat in a dense block](assets/lect22b-translation_3-ribosomes/image_020.png)
 
-![Slide image 23](assets/lect22b-translation_3-ribosomes/image_023.png)
+![Paired views show a repeating array of densely packed ribosomal molecular models](assets/lect22b-translation_3-ribosomes/image_023.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 24](assets/lect22b-translation_3-ribosomes/image_024.png)
+![A grid of microscope photographs shows crystals in varied shapes and colors](assets/lect22b-translation_3-ribosomes/image_024.png)
 
 === layout: section
 
 # How do you crystalize a protein?
 
 === layout: two-panels
-@replaceme
 
 # *Hanging Drop Method*
 
 @left
 
-- container
+![Hanging-drop container and coverslip](assets/lect22b-translation_3-ribosomes/archival-19.svg)
 
 @right
 
+- container
 - cover slip
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
 
-- container +
-- reservoir (10% PEG)
+![Container, PEG reservoir, and coverslip](assets/lect22b-translation_3-ribosomes/archival-20.svg)
 
+@right
+
+- container + reservoir (10% PEG)
 - cover slip
-
-- usually contains like
-- 10% PEG 4000
+- usually contains like 10% PEG 4000
 
 === layout: one-panel
-@replaceme
 
 # *Polyethylene Glycol (PEG)*
 
 @body
 
-![Slide image 25](assets/lect22b-translation_3-ribosomes/image_025.png)
+![A black line formula shows a repeating chain of oxygen-linked carbon segments](assets/lect22b-translation_3-ribosomes/image_025.png)
 
-![Slide image 26](assets/lect22b-translation_3-ribosomes/image_026.png)
+![A bracketed polymer formula repeats an oxygen and carbon chain segment](assets/lect22b-translation_3-ribosomes/image_026.png)
 
-![Slide image 27](assets/lect22b-translation_3-ribosomes/image_027.png)
+![Three beakers show clear liquid, white solid, and cloudy white mixtures](assets/lect22b-translation_3-ribosomes/image_027.png)
 
-![Slide image 28](assets/lect22b-translation_3-ribosomes/image_028.png)
+![A white bottle of MiraLAX powder is shown against a plain background](assets/lect22b-translation_3-ribosomes/image_028.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
+
+![Hanging-drop setup, archive page 22](assets/lect22b-translation_3-ribosomes/archival-22.svg)
+
+@right
+
 
 - container +
 - reservoir (10% PEG)
@@ -270,12 +265,16 @@ color-theme: genetics
 
 - protein sample, \~10mg/mL
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
+
+![Hanging-drop setup, archive page 23](assets/lect22b-translation_3-ribosomes/archival-23.svg)
+
+@right
+
 
 - container +
 - reservoir (10% PEG)
@@ -284,12 +283,16 @@ color-theme: genetics
 
 - mix protein + reservoir (net 5% PEG)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
+
+![Hanging-drop setup, archive page 24](assets/lect22b-translation_3-ribosomes/archival-24.svg)
+
+@right
+
 
 - container +
 - reservoir (10% PEG)
@@ -302,23 +305,19 @@ color-theme: genetics
 - OR
 - mix with pipet
 
-=== layout: two-plus-one-panels
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@top-left
+@left
 
-- protein + reservoir
-- net 5% PEG
-
-@bottom-left
-
-- container +
-- reservoir (10% PEG)
+![Hanging-drop placement, archive page 25](assets/lect22b-translation_3-ribosomes/archival-25.svg)
 
 @right
 
+- protein + reservoir
+- net 5% PEG
+- container + reservoir (10% PEG)
 - put cover slip over reservoir
 
 === layout: one-panel
@@ -326,14 +325,18 @@ color-theme: genetics
 
 @body
 
-![Slide image 29](assets/lect22b-translation_3-ribosomes/image_029.png)
+![Labeled hanging-drop chamber, archive page 26](assets/lect22b-translation_3-ribosomes/archival-26.svg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
+
+![Hanging-drop vapor diffusion, archive page 27](assets/lect22b-translation_3-ribosomes/archival-27.svg)
+
+@right
+
 
 - container +
 - reservoir (10% PEG)
@@ -347,12 +350,16 @@ color-theme: genetics
 
 - hypertonic
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
+
+![Hanging-drop vapor diffusion, archive page 28](assets/lect22b-translation_3-ribosomes/archival-28.svg)
+
+@right
+
 
 - container +
 - reservoir (10% PEG)
@@ -368,25 +375,21 @@ color-theme: genetics
 
 - hypertonic
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Hanging Drop Method*
 
-@body
+@left
 
-- container +
-- reservoir (10% PEG)
+![Hanging-drop vapor diffusion, archive page 29](assets/lect22b-translation_3-ribosomes/archival-29.svg)
 
-- protein + reservoir
-- net 10% PEG
+@right
 
-- vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)
-- [_takes 1-4 weeks to reach equilibrium depending on concentration of precipitant_]{color=#CC0000}
 
-- isotonic
-
-- isotonic
+- Drop and reservoir: 10% PEG each
+- Water leaves the drop; PEG and protein concentrate
+- Vapor pressures approach equilibrium
+- Equilibration can take 1-4 weeks
 
 === layout: one-panel
 
@@ -394,59 +397,61 @@ color-theme: genetics
 
 @body
 
-![Slide image 30](assets/lect22b-translation_3-ribosomes/image_030.png)
+![Two drawings contrast a large round drop above a pale reservoir with small clustered crystals in a drop.](assets/lect22b-translation_3-ribosomes/image_030.png)
 
 === layout: section
 
 # Which ribosomes crystallize?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Extremophiles*
 
+@left
+
+- Examples of prokaryotes adapted to extreme conditions
+  - Halophiles tolerate high salt; thermophiles tolerate high temperatures
+  - _Deinococcus radiodurans_ tolerates high ionizing radiation
+- The ribosome structure was solved from extremophiles
+- Adaptations from extreme environments can make some enzymes more stable
+
+@right
+
+![Black and white portrait of a smiling woman with short curly hair](assets/lect22b-translation_3-ribosomes/image_031.png)
+
+=== layout: one-panel
+
+
 @body
 
-- Prokaryotes that live in extreme environments
-  - Halophile &#8211; high salt
-  - Thermophile &#8211; high temperature
-  - Radiodurans &#8211; live in radioactivity
-    - The ribosome structure was solved from these organisms
-- Useful in biochemistry, because their enzymes are much more durable than human enzymes
+![A broad pink-red salt lake extends toward distant mountains beneath a blue sky](assets/lect22b-translation_3-ribosomes/image_032.jpg)
 
-![Slide image 31](assets/lect22b-translation_3-ribosomes/image_031.png)
+=== layout: four-panels
+
+# *The Dead Sea: Haloarcula marismortui*
+
+@top-left
+
+![A regional map marks the Dead Sea between Israel and Jordan](assets/lect22b-translation_3-ribosomes/image_033.png)
+
+@top-right
+
+![A closer map marks the Dead Sea among nearby cities and roads](assets/lect22b-translation_3-ribosomes/image_034.png)
+
+@bottom-left
+
+![White salt formations line the shore beside blue water and steep hills](assets/lect22b-translation_3-ribosomes/image_035.png)
+
+@bottom-right
+
+![White crusted salt formations cover the foreground beside calm water](assets/lect22b-translation_3-ribosomes/image_036.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 32](assets/lect22b-translation_3-ribosomes/image_032.jpg)
-
-=== layout: one-panel
-@replaceme
-
-# *The Dead Sea*
-
-@body
-
-![Slide image 33](assets/lect22b-translation_3-ribosomes/image_033.png)
-
-![Slide image 34](assets/lect22b-translation_3-ribosomes/image_034.png)
-
-![Slide image 35](assets/lect22b-translation_3-ribosomes/image_035.png)
-
-- _Haloarcula marismortui_
-
-![Slide image 36](assets/lect22b-translation_3-ribosomes/image_036.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 37](assets/lect22b-translation_3-ribosomes/image_037.jpg)
+![A colorful geothermal pool sends tall white plumes above mineral terraces](assets/lect22b-translation_3-ribosomes/image_037.jpg)
 
 === layout: one-panel
 
@@ -454,7 +459,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 38](assets/lect22b-translation_3-ribosomes/image_038.png)
+![An aerial view of a vivid blue hot spring ringed by orange mineral ground](assets/lect22b-translation_3-ribosomes/image_038.png)
 
 === layout: two-panels
 
@@ -466,60 +471,44 @@ color-theme: genetics
 
 @right
 
-![Slide image 39](assets/lect22b-translation_3-ribosomes/image_039.png)
+![A pale underwater vent chimney rises from a dark seafloor with cloudy plumes](assets/lect22b-translation_3-ribosomes/image_039.png)
 
 === layout: two-panels
 
-# *Radioactivity*
+# *Radiation Tolerance: Deinococcus radiodurans*
 
 @left
 
-![Slide image 40](assets/lect22b-translation_3-ribosomes/image_040.png)
+![Aerial view of a damaged industrial complex with a tall tower and debris](assets/lect22b-translation_3-ribosomes/image_040.png)
 
 @right
 
-![Slide image 41](assets/lect22b-translation_3-ribosomes/image_041.png)
-
-- _Deinococcus radiodurans_
+![Pink rounded bacterial cells cluster against a dark background in a micrograph](assets/lect22b-translation_3-ribosomes/image_041.png)
 
 === layout: section
 
 # Why X-rays? (instead of say blue light)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Electromagnetic spectrum*
 
-@body
+@left
 
-- Wavelength of X-rays used in crystallography\: 1&#197; - 3&#197;
+![Labeled electromagnetic spectrum](assets/lect22b-translation_3-ribosomes/archival-40-spectrum.svg)
 
+@right
+
+- Wavelength of X-rays used in crystallography: 1&#197; - 3&#197;
 - most commonly 1.54 &#197; (Cu)
 
-![Slide image 42](assets/lect22b-translation_3-ribosomes/image_042.png)
-
 === layout: one-panel
-@replaceme
 
 # *X-ray diffractometer*
 
 @body
 
-![Slide image 43](assets/lect22b-translation_3-ribosomes/image_043.png)
-
-- X-ray
-- source
-
-- CCD
-- camera
-
-- liquid
-- nitrogen
-- stream
-
-- crystal
-- holder
+![Labeled X-ray diffractometer](assets/lect22b-translation_3-ribosomes/archival-41-diffractometer.svg)
 
 === layout: one-panel
 
@@ -527,16 +516,17 @@ color-theme: genetics
 
 @body
 
-![Slide image 44](assets/lect22b-translation_3-ribosomes/image_044.png)
+![Labeled components surround a small central crystal in a scientific apparatus schematic](assets/lect22b-translation_3-ribosomes/image_044.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Synchrotron*
 
-@body
+@left
 
-![Slide image 45](assets/lect22b-translation_3-ribosomes/image_045.jpg)
+![A circular synchrotron diagram shows an electron path with several surrounding beamlines](assets/lect22b-translation_3-ribosomes/image_045.jpg)
+
+@right
 
 - *Need a brighter light bulb?*
 
@@ -544,49 +534,65 @@ color-theme: genetics
 
 - Argonne National Lab in Chicago is the brightest source in the world
 
-- Every time and electron makes a sharp turn it emits X-rays
+- Every time an electron makes a sharp turn, it emits X-rays.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 46](assets/lect22b-translation_3-ribosomes/image_046.png)
+![A grayscale diffraction image has dark concentric rings around a central spot](assets/lect22b-translation_3-ribosomes/image_046.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 47](assets/lect22b-translation_3-ribosomes/image_047.png)
+![A labeled drawing pairs a small green crystal with red rays and a pale rectangular screen](assets/lect22b-translation_3-ribosomes/image_047.png)
 
 === layout: section
 
-# You do not get the locations of all the atoms You get electron density or a fuzzy map of where all the electrons are
+# Do X-rays reveal atom positions or electron density?
 
 === layout: one-panel
 
-# *FT**^-1^* *\: Electron Density*
+# From Diffraction to Electron Density
 
 @body
 
-![Slide image 48](assets/lect22b-translation_3-ribosomes/image_048.png)
+![A pale blue wire mesh outlines irregular molecular density with thin colored traces](assets/lect22b-translation_3-ribosomes/image_048.png)
 
-=== layout: one-panel
+@speaker-notes
 
+Historically, an inverse Fourier transform of diffraction data was used to produce an electron-density map. The map estimates density from diffraction data and phase information; it does not directly give every atom's position. Resolution limits how much detail the map can show.
 
-@body
+=== layout: big-image
 
-![Slide image 49](assets/lect22b-translation_3-ribosomes/image_049.jpg)
+@image
 
-=== layout: one-panel
+![Electron-density map alone in panel A and the same map with an atomic model overlaid in panel B](assets/lect22b-translation_3-ribosomes/image_049.jpg)
 
-# *X-ray Resolution*
+@caption
 
-@body
+What stays the same in B, and what has been added?
 
-![Slide image 50](assets/lect22b-translation_3-ribosomes/image_050.jpg)
+@speaker-notes
+
+Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh and overlays an atomic model fitted to it. A fit helps interpret the density but does not uniquely prove every detail of the model.
+
+=== layout: big-image
+
+@image
+
+![Electron-density and atomic-model views at resolutions labeled 1.0, 2.0, 2.7, and 3.0 angstroms](assets/lect22b-translation_3-ribosomes/image_050.jpg)
+
+@caption
+
+Which panel resolves finer detail? What does the smaller value in angstroms mean?
+
+@speaker-notes
+
+The 1.0 angstrom panel (top left) resolves the finest detail; 3.0 angstroms (bottom right) resolves the least. A smaller angstrom value means finer detail can be distinguished.
 
 === layout: one-panel
 
@@ -594,14 +600,14 @@ color-theme: genetics
 
 @body
 
-![Slide image 51](assets/lect22b-translation_3-ribosomes/image_051.jpg)
+![A chart compares many amino acid side-chain diagrams with distinct shapes and labels](assets/lect22b-translation_3-ribosomes/image_051.jpg)
 
 === layout: two-panels
 
 
 @left
 
-![Slide image 52](assets/lect22b-translation_3-ribosomes/image_052.png)
+![Two black and white photographs show a hand-built molecular model made of labeled pieces](assets/lect22b-translation_3-ribosomes/image_052.png)
 
 @right
 
@@ -613,7 +619,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 53](assets/lect22b-translation_3-ribosomes/image_053.png)
+![Two dark, block-built molecular models sit side by side on a white surface](assets/lect22b-translation_3-ribosomes/image_053.png)
 
 === layout: one-panel
 
@@ -621,85 +627,61 @@ color-theme: genetics
 
 @body
 
-![Slide image 54](assets/lect22b-translation_3-ribosomes/image_054.png)
+![Two large skeletal molecular models are assembled from stacked dark and light pieces](assets/lect22b-translation_3-ribosomes/image_054.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Electron density maps*
 
+@left
+
+![Early low-resolution electron-density map and Richards box diagram](assets/lect22b-translation_3-ribosomes/archival-54-electron-density.svg)
+
+@right
+
+- Before computers, maps were contoured on stacked pieces of plexiglass. A "Richards box" was used to build the model.
+
+=== layout: one-panel
+
 @body
 
-![Slide image 55](assets/lect22b-translation_3-ribosomes/image_055.jpg)
-
-- Before computers, maps were contoured on
-
-- stacked pieces of plexiglass. A &#8220;Richards
-
-- box&#8221; was used to build the model.
-
-- half-
-
-- mirror
-
-- silvered
-
-- plexiglass
-
-- brass parts
-
-- stack
-
-- model
-
-- The early (low-resolution) days\:
+![A pale field contains thin brown contours and several dense circular regions](assets/lect22b-translation_3-ribosomes/image_055.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 56](assets/lect22b-translation_3-ribosomes/image_056.jpg)
+![A tall molecular model made of many small pieces stands beside vertical rods](assets/lect22b-translation_3-ribosomes/image_056.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 57](assets/lect22b-translation_3-ribosomes/image_057.jpg)
+![A black and white photograph shows a man examining a large molecular model](assets/lect22b-translation_3-ribosomes/image_057.jpg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 58](assets/lect22b-translation_3-ribosomes/image_058.png)
+![Two side-by-side black and white images show irregular electron-density contours](assets/lect22b-translation_3-ribosomes/image_058.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 58](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+![A ribosome illustration includes a red RNA strand, several cyan shapes, and a purple chain](assets/lect22b-translation_3-ribosomes/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- [Ribosome]{color=#FF33FF}
-  - crystallography
-  - [history of structure]{color=#FF33FF}
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
+@right
+
+- transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: crystallography, [history of structure]{color=#FF33FF}, structure, eukaryotes v. prokaryotes
+- Stages of Translation: initiation, elongation, termination
 - Energy of Translation
-
 === layout: two-panels
 
 
@@ -709,10 +691,9 @@ color-theme: genetics
 
 @right
 
-![Slide image 58](assets/lect22b-translation_3-ribosomes/image_004.png)
+![Two paired dark and light ribosome models show a large subunit beside a smaller one](assets/lect22b-translation_3-ribosomes/image_004.png)
 
 === layout: two-panels
-@replaceme
 
 # *1980 &#8211; First Ribosome Crystals*
 
@@ -722,20 +703,19 @@ color-theme: genetics
 
 @right
 
-![Slide image 59](assets/lect22b-translation_3-ribosomes/image_059.png)
+![Several slender clear crystals lie across a pale blue surface](assets/lect22b-translation_3-ribosomes/image_059.png)
 
-![Slide image 59](assets/lect22b-translation_3-ribosomes/image_031.png)
+![Black and white portrait of a smiling woman with short curly hair](assets/lect22b-translation_3-ribosomes/image_031.png)
 
 === layout: one-panel
-@replaceme
 
 # *1998 &#8211; First map*
 
 @body
 
-![Slide image 60](assets/lect22b-translation_3-ribosomes/image_060.png)
+![A colorful molecular surface shows several connected rounded regions on a black background](assets/lect22b-translation_3-ribosomes/image_060.png)
 
-![Slide image 61](assets/lect22b-translation_3-ribosomes/image_061.png)
+![An orange molecular surface highlights several labeled regions and a scale bar](assets/lect22b-translation_3-ribosomes/image_061.png)
 
 === layout: one-panel
 
@@ -743,172 +723,133 @@ color-theme: genetics
 
 @body
 
-![Slide image 62](assets/lect22b-translation_3-ribosomes/image_062.png)
+![A blue molecular surface has yellow strands and labels marking selected regions](assets/lect22b-translation_3-ribosomes/image_062.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Aug 11, 2000 &#8211; the complete high resolution structure*
+# *Aug 11, 2000 &#8211; the complete high resolution structure (Ban _et al._, Science 2000)*
 
-@body
+@left
 
-![Slide image 63](assets/lect22b-translation_3-ribosomes/image_063.png)
+![Two views show gray ribosomal surfaces with orange RNA strands threaded through them](assets/lect22b-translation_3-ribosomes/image_063.png)
 
-- Ban _et al._ Science 2000
+@right
 
-![Slide image 64](assets/lect22b-translation_3-ribosomes/image_064.png)
+![Four researchers stand together in front of bright windows](assets/lect22b-translation_3-ribosomes/image_064.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Sep 1, 2000 &#8211; the first 30S structure*
+# *Sep 1, 2000 &#8211; the first 30S structure (Wimberly _et al._, Nature 2000)*
 
-@body
+@left
 
-![Slide image 65](assets/lect22b-translation_3-ribosomes/image_065.png)
+![A green ribosomal surface is shown with a short blue strand and red markings](assets/lect22b-translation_3-ribosomes/image_065.png)
 
-- Wimberly _et al._ Nature 2000
+@right
 
-![Slide image 65](assets/lect22b-translation_3-ribosomes/image_031.png)
+![Black and white portrait of a smiling woman with short curly hair](assets/lect22b-translation_3-ribosomes/image_031.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Sep 21, 2000 &#8211; more detailed 30S structure*
+# *Sep 21, 2000 &#8211; more detailed 30S structure (Wimberly _et al._, Nature 2000)*
 
-@body
+@left
 
-![Slide image 66](assets/lect22b-translation_3-ribosomes/image_066.png)
+![Front and back views show a gray-purple ribosomal structure with fine internal strands](assets/lect22b-translation_3-ribosomes/image_066.png)
 
-- Wimberly _et al._ Nature 2000
+@right
 
-![Slide image 67](assets/lect22b-translation_3-ribosomes/image_067.png)
+![Black and white portrait of a man wearing glasses and a suit](assets/lect22b-translation_3-ribosomes/image_067.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *May 2001 &#8211; Both subunits plus tRNA*
 
+@left
+
+![Four colored molecular views show a ribosomal structure from different angles](assets/lect22b-translation_3-ribosomes/image_068.png)
+
+@right
+
+![A portrait shows a bearded man with dark hair against a muted background](assets/lect22b-translation_3-ribosomes/image_069.png)
+
+=== layout: one-panel
+
+# *May 2001*
+
 @body
-
-![Slide image 68](assets/lect22b-translation_3-ribosomes/image_068.png)
-
-![Slide image 69](assets/lect22b-translation_3-ribosomes/image_069.png)
 
 - Harry Noller
 
-![Slide image 70](assets/lect22b-translation_3-ribosomes/image_070.png)
+=== layout: big-image
 
-- Husband of Doudna
+@image
+
+![A color portrait shows a young man with dark hair and a collared shirt](assets/lect22b-translation_3-ribosomes/image_070.png)
+
+@caption
+
+Husband of Doudna
+
+=== layout: two-panels
+
+# *2009 Nobel Prize in Chemistry*
+
+@left
+
+![Three small portraits of scientists appear side by side with names below](assets/lect22b-translation_3-ribosomes/image_071.png)
+
+@right
+
+![A black and white photograph shows a seated man in glasses holding papers](assets/lect22b-translation_3-ribosomes/image_072.png)
 
 === layout: one-panel
-@replaceme
 
 # *2009 Nobel Prize in Chemistry*
 
 @body
 
-![Slide image 71](assets/lect22b-translation_3-ribosomes/image_071.png)
-
-![Slide image 72](assets/lect22b-translation_3-ribosomes/image_072.png)
-
 - Peter Moore
 
-![Slide image 72](assets/lect22b-translation_3-ribosomes/image_069.png)
+=== layout: big-image
 
-- Harry Noller
+@image
+
+![A portrait shows a bearded man with dark hair against a muted background](assets/lect22b-translation_3-ribosomes/image_069.png)
+
+@caption
+
+Harry Noller
 
 === layout: section
 
 # Note\: the X-ray crystallography material will not be on the exam or quiz
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 72](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+![A ribosome illustration includes a red RNA strand, several cyan shapes, and a purple chain](assets/lect22b-translation_3-ribosomes/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- [Ribosome]{color=#FF33FF}
-  - crystallography
-  - history of structure
-  - [structure]{color=#FF33FF}
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
+@right
+
+- transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: crystallography, history of structure, [structure]{color=#FF33FF}, eukaryotes v. prokaryotes
+- Stages of Translation: initiation, elongation, termination
 - Energy of Translation
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *The Small Ribosomal Subunit*
 
-@body
+@left
 
-- Translates
-- the mRNA
+![Small ribosomal subunit model](assets/lect22b-translation_3-ribosomes/image_070_recovered.png)
 
-=== layout: one-panel
-@replaceme
+@right
 
-# *Small Subunit*
-
-@body
-
-- In bacteria, the small subunit consists of 21 proteins and a single rRNA
-
-- rRNA (1600 nts)
-
-- proteins
-
-=== layout: one-panel
-@replaceme
-
-# *Small Subunit*
-
-@body
-
-- In bacteria, the small subunit consists of 21 proteins and a single rRNA
-
-- rRNA (1600 nts)
-
-- proteins
-
-=== layout: one-panel
-@replaceme
-
-# *Small Subunit*
-
-@body
-
-- In bacteria, the small subunit consists of 21 proteins and a single rRNA
-
-- rRNA (1600 nts)
-
-- proteins
-
-![Slide image 73](assets/lect22b-translation_3-ribosomes/image_073.png)
-
-=== layout: one-panel
-@replaceme
-
-# *Small Subunit*
-
-@body
-
-- In bacteria, the small subunit consists of 21 proteins and a single rRNA
-
-- rRNA (1600 nts)
-
-![Slide image 73](assets/lect22b-translation_3-ribosomes/image_073.png)
+- Translates the mRNA
 
 === layout: two-panels
 
@@ -916,45 +857,87 @@ color-theme: genetics
 
 @left
 
-- In bacteria, the small subunit consists of 21 proteins and a single rRNA
+![Small-subunit rRNA and proteins, archive page 71](assets/lect22b-translation_3-ribosomes/archival-71-small-subunit-assembly.svg)
 
 @right
 
-![Slide image 74](assets/lect22b-translation_3-ribosomes/image_074.png)
+- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nucleotides).
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
+
+# *Small Subunit*
+
+@left
+
+![Small-subunit rRNA and proteins, archive page 72](assets/lect22b-translation_3-ribosomes/archival-72-small-subunit-assembly.svg)
+
+@right
+
+- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nucleotides).
+
+=== layout: two-panels
+
+# *Small Subunit*
+
+@left
+
+- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
+- proteins
+
+@right
+
+![A simple black outline traces an irregular ribosomal subunit silhouette](assets/lect22b-translation_3-ribosomes/image_073_recovered.png)
+
+=== layout: two-panels
+
+# *Small Subunit*
+
+@left
+
+- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
+
+@right
+
+![A simple black outline traces an irregular ribosomal subunit silhouette](assets/lect22b-translation_3-ribosomes/image_073_recovered.png)
+
+=== layout: two-panels
+
+# *Small Subunit*
+
+@left
+
+- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
+
+@right
+
+![A black outline depicts a taller irregular ribosomal subunit shape with several lobes](assets/lect22b-translation_3-ribosomes/image_074.png)
+
+=== layout: two-panels
 
 # *Large Ribosomal Subunit*
 
-@body
+@left
 
 - Covalently attaches amino acids together
 
-=== layout: one-panel
-@replaceme
+@right
+
+![Molecular model of the large ribosomal subunit](assets/lect22b-translation_3-ribosomes/large-ribosomal-subunit-recovered.png)
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 74](assets/lect22b-translation_3-ribosomes/image_001.jpg)
+![A ribosome illustration includes a red RNA strand, several cyan shapes, and a purple chain](assets/lect22b-translation_3-ribosomes/image_001.jpg)
 
-- transfer RNA
-  - structure
-  - synthetase and charging
-  - codon/anticodon
-- [Ribosome]{color=#FF33FF}
-  - crystallography
-  - history of structure
-  - structure
-  - [eukaryotes v. prokaryotes]{color=#FF33FF}
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
+@right
+
+- transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: crystallography, history of structure, structure, [eukaryotes v. prokaryotes]{color=#FF33FF}
+- Stages of Translation: initiation, elongation, termination
 - Energy of Translation
-
 === layout: section
 
 # Prokaryotic and Eukaryotic Ribosomes
@@ -964,28 +947,61 @@ color-theme: genetics
 
 @body
 
-![Slide image 75](assets/lect22b-translation_3-ribosomes/image_075.png)
+![Six black outlines compare several larger and smaller irregular cell-like silhouettes](assets/lect22b-translation_3-ribosomes/image_075.png)
+
+=== layout: one-panel
+
+# Ribosome Snapshot: Match Form to Function
+
+@body
+
+- *Commit (2 minutes):* On paper or in a typed response, use the labeled subunit snapshot on the next slide to mark which drawing is small and which is large. Match each to its role: binding mRNA or joining amino acids. Cite one label or size clue.
+- *Compare (2 minutes):* Explain your matches to a partner. Keep the first response visible.
+- *Revise (1 minute):* Keep or change each match and add one reason.
+
+@speaker-notes
+
+Advance to the labeled snapshot and leave it visible for the full 5-minute response and discussion. Ask students to use the 30S/40S and 50S/60S labels as evidence for relative size. The labels are Svedberg values, so do not add them as ordinary arithmetic. Invite students to connect the small subunit with mRNA binding and the large subunit with peptide-bond formation.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 76](assets/lect22b-translation_3-ribosomes/image_076.png)
+![Two ribosomal outline diagrams include labels for ridges, lobes, head, platform, and body](assets/lect22b-translation_3-ribosomes/image_076.png)
+
+=== layout: one-panel
+
+# Ribosome Snapshot: Reasoning Check
+
+@body
+
+- The 30S/40S drawing is the small subunit; the 50S/60S drawing is the large subunit.
+- The small subunit binds the mRNA template. The large subunit catalyzes peptide-bond formation as amino acids are joined.
+- The S values describe sedimentation behavior, so 30S + 50S is not an arithmetic sum.
+- OpenStax Biology 2e section 15.5, "Ribosomes and Protein Synthesis," describes these subunit roles and the 30S/50S and 40S/60S examples.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Have students compare the feedback with their first marks. Reinforce the structure-function match without sequencing initiation, elongation, or termination; those stages are covered in the next deck.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 77](assets/lect22b-translation_3-ribosomes/image_077.png)
+![A table of ribosome features sits beside green diagrams of two subunit arrangements](assets/lect22b-translation_3-ribosomes/image_077.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 78](assets/lect22b-translation_3-ribosomes/image_078.png)
+![Green diagrams compare two ribosomes built from large and small subunit components](assets/lect22b-translation_3-ribosomes/image_078.png)
 
 === layout: one-panel
 
@@ -996,18 +1012,50 @@ color-theme: genetics
 - Bacteria and eukaryotes differ in their RNA polymerases, termination of transcription and ribosomes.
   - Bacteria can simultaneously transcribe and translate the same gene
   - In eukaryotes, transcription and translation are separated by the nuclear envelope
+- The table lists 22 small-subunit proteins for E. coli; a common core model has 21.
+- Eukaryote protein counts vary; the adjacent schematic gives approximate values.
+
+@citation
+
+[Bacterial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11163846/) and [plant](https://pmc.ncbi.nlm.nih.gov/articles/PMC3585428/) ribosome counts. OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+A common E. coli core model includes 21 proteins and one 16S rRNA (1542 nt). The archival table's reason for listing 22 small-subunit proteins is not established here.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 79](assets/lect22b-translation_3-ribosomes/image_079.jpg)
+![Coupled transcription and translation in bacteria](assets/lect22b-translation_3-ribosomes/coupled-transcription-translation.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@citation
 
-=== layout: section
-@replaceme
+Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+=== layout: bookend
+
+# Summary
+
+@body
+
+- Ribosomes contain a small and a large subunit built from rRNA and proteins.
+- The small subunit binds mRNA; the large subunit helps form peptide bonds.
+- Crystallography provided evidence about ribosome structure, and comparisons show that ribosomes differ across organisms.
+- Bacteria can couple transcription and translation; the nuclear envelope separates these processes in eukaryotic cells.
+- This lecture aligns with OpenStax Chapter 15, especially section 15.5, "Ribosomes and Protein Synthesis."
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Read a ribosome diagram by connecting labeled subunits to their functions.
+- Treat bacterial and eukaryotic ribosome compositions as distinct, not interchangeable.
+- Use cellular context to reason about where transcription and translation can occur.
+
+=== layout: theend
 
 # THE END

@@ -6,104 +6,118 @@ color-theme: genetics
 
 ## Cytoskeleton, Part 4
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
 ## February 9, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare the structures and support roles of microtubules, microfilaments, and intermediate filaments.
+- Predict which cytoskeletal element is needed when a cell loses a specific kind of structural support.
+- Connect cytoskeletal structures to organelle positioning, chromosome separation, and cell shape.
+
+@citation
+
+OpenStax, _Biology 2e_, section 4.5.
+
 === layout: section
 
-# Part 3\: Cytoskeleton
+# Part 3: Cytoskeleton
 
 === layout: one-panel
-@replaceme
+@body
 
+![Confocal cell image with dense red-orange and green filament networks surrounding a blue central nucleus](assets/lect07b-cells_4-cytoskeleton/image_001.jpg)
+
+=== layout: one-panel
+
+# Cytoskeleton Organization
 
 @body
 
-![Slide image 1](assets/lect07b-cells_4-cytoskeleton/image_001.jpg)
+- A network of protein fibers helps maintain cell shape and organizes the cell interior.
 
-- *10 &#61549;m*
+=== layout: big-image
+
+@image
+
+![Fluorescence micrograph of a spread cell with red and blue fibers, two bright green oval regions, and three white callout blanks](assets/lect07b-cells_4-cytoskeleton/image_002.jpg)
+
+@caption
+
+Which blank marks the nucleus? Which two trace different filament networks? Write one label for each blank before checking the key.
+
+=== layout: two-panels
+
+# Check the Callouts
+
+@left
+
+![Fluorescence micrograph of a spread cell with red and blue fibers, two bright green oval regions, and three white callout blanks](assets/lect07b-cells_4-cytoskeleton/image_002.jpg)
+
+@right
+
+- Upper-left blank: microtubules (red).
+- Lower-left blank: nucleus (green).
+- Lower-right blank: microfilaments (blue).
 
 === layout: one-panel
-@replaceme
 
-
-@body
-
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
-
-![Slide image 2](assets/lect07b-cells_4-cytoskeleton/image_002.jpg)
-
-- [microtubules (red)]{color=red}
-
-- [nucleus]{color=#00A933}
-
-- [microfilaments (blue)]{color=blue}
-
-=== layout: one-panel
-
-# *The Cytoskeleton*
+# The Cytoskeleton
 
 @body
 
 - Three main types of fibers make up the cytoskeleton\:
-  - [*Microtubules*]{underline=true} are the thickest of the three components of the cytoskeleton
-  - [*Microfilaments*]{underline=true}*,* also called actin filaments, are the thinnest components
-  - [*Intermediate filaments*]{underline=true} are fibers with diameters in a middle range
+  - [*Microtubules*]{underline=true} are hollow rods and the thickest of the three components.
+  - [*Microfilaments*]{underline=true}, also called actin filaments, are the thinnest components.
+  - [*Intermediate filaments*]{underline=true} have diameters between those of the other two.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 3](assets/lect07b-cells_4-cytoskeleton/image_003.png)
+![Diagram compares an actin monomer, paired alpha and beta tubulin subunits, and assembled filament structures](assets/lect07b-cells_4-cytoskeleton/image_003.png)
 
 === layout: one-panel
 
-# *What does the Cytoskeleton Do?*
+# What Does the Cytoskeleton Do?
 
 @body
 
-- The cytoskeleton also plays a major role in cell motility.
-  - This involves both changes in cell location and limited movements of parts of the cell.
-- The cytoskeleton interacts with motor proteins.
-  - In cilia and flagella motor proteins pull components of the cytoskeleton past each other.
-  - This is also true in muscle cells.
+- The cytoskeleton helps maintain cell shape and position some organelles.
+- It also supports movement of cells and cell parts. Cilia and flagella are examples; the next deck develops their movement and motor proteins.
+- Here, focus on how fiber types support the cell and organize its interior.
 
 === layout: section
 
 # Microtubules
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 4](assets/lect07b-cells_4-cytoskeleton/image_004.jpg)
-
-- *10 &#181;m*
-
-- *Column of tubulin dimers*
-
-- *Tubulin dimer*
-
-- *&#61537;*
-
-- *&#61538;*
-
-- *25 nm*
+![Microtubule properties table beside a fluorescent cell image and diagrams of a hollow tube and tubulin lattice](assets/lect07b-cells_4-cytoskeleton/image_004.jpg)
 
 === layout: one-panel
 
-# *Microtubules*
+# Microtubule Structure
 
 @body
 
-- *Microtubules* are hollow rods about 25 nm in diameter and about 200 nm to 25 microns long
+- Each tubulin dimer pairs one alpha-tubulin with one beta-tubulin.
+- Dimers stack into protofilaments; protofilaments pack side by side to form a hollow wall around the lumen. The microtubule is about 25 nm across.
+
+=== layout: one-panel
+
+# Microtubules
+
+@body
+
+- *Microtubules* are hollow rods about 25 nm in diameter and about 200 nm to 25 um long.
 - Functions of microtubules\:
   - Shaping the cell
   - Guiding movement of organelles
@@ -111,182 +125,205 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Microtubules*
+# Microtubules
 
 @body
 
-- Microtubules, the thickest fibers, are hollow rods about 25 microns in diameter.
+- Microtubules, the thickest fibers, are hollow rods about 25 nm in diameter.
 - Microtubule fibers are constructed of the globular protein, tubulin, and they grow or shrink as more tubulin molecules are added or removed.
   - They move chromosomes during cell division.
   - Another function is as tracks that guide motor proteins carrying organelles to their destination.
 
 === layout: section
 
-# Why are microtubules always 13 monomers around? In vitro, microtubules form a wide range of sizes\: 13, 14, and 15.
+# Why Are Microtubules Usually 13 Protofilaments Around?
+
+@speaker-notes
+
+Treat this as a structural puzzle, not a claim that every in-vitro microtubule has one circumference. OpenStax 4.5 describes the usual wall as 13 polymerized alpha- and beta-tubulin dimers. The older lecture asks why 13 is common while noting that 13, 14, and 15 can form in vitro.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 5](assets/lect07b-cells_4-cytoskeleton/image_005.jpg)
+![Diagram shows a gamma-tubulin ring complex at one end of a microtubule, with tubulin subunits extending outward](assets/lect07b-cells_4-cytoskeleton/image_005.jpg)
 
 === layout: section
 
 # Microfilaments
 
+=== layout: big-image
+
+@image
+
+![Green fluorescent fibers form an extensive crisscrossing network across the outline of a single cell](assets/lect07b-cells_4-cytoskeleton/image_006.jpg)
+
+@caption
+
+Epithelial cell
+
 === layout: one-panel
-
-
 @body
 
-![Slide image 6](assets/lect07b-cells_4-cytoskeleton/image_006.jpg)
-
-- Epithelial cell
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 7](assets/lect07b-cells_4-cytoskeleton/image_007.jpg)
-
-- Table 6-1b
-
-- *Actin subunit*
-
-- *10 &#181;m*
-
-- *7 nm*
+![Microfilament properties table beside a red cell image and diagrams of twisted actin strands and a bead chain](assets/lect07b-cells_4-cytoskeleton/image_007.jpg)
 
 === layout: one-panel
 
-# *Microfilaments (Actin Filaments)*
+# Actin Filament Structure
 
 @body
 
-- *Microfilaments* are solid rods about 7 nm in diameter, built as a twisted double chain of [*actin*]{color=red} subunits
-  - The structural role of microfilaments is to bear tension, resisting pulling forces within the cell
-- They form a 3-D network called the *cortex* just inside the plasma membrane to help support the cell&#8217;s shape
-  - Bundles of microfilaments make up the core of microvilli of intestinal cells
+- Actin subunits form two intertwined strands; microfilaments are about 7 nm wide.
 
 === layout: one-panel
 
+# Microfilaments (Actin Filaments)
 
 @body
 
-![Slide image 8](assets/lect07b-cells_4-cytoskeleton/image_008.png)
+- *Microfilaments* are solid rods about 7 nm in diameter, built as two intertwined strands of [*actin*]{color=red} subunits.
+- The cortex just inside the plasma membrane helps the cell resist tension and supports its shape.
+- Bundles of actin filaments form the core of intestinal microvilli.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect07b-cells_4-cytoskeleton/image_009.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 10](assets/lect07b-cells_4-cytoskeleton/image_010.jpg)
-
-- *Muscle cell*
-
-- *Actin filament*
-
-- *Myosin filament*
-
-- *Myosin arm*
-
-- *(a) Myosin motors in muscle cell contraction*
-
-=== layout: one-panel
-
-# *The Anatomy of a Muscle*
-
-@body
-
-![Slide image 11](assets/lect07b-cells_4-cytoskeleton/image_011.jpg)
+![Molecular model shows one blue actin subunit above a long filament of alternating blue and purple subunits](assets/lect07b-cells_4-cytoskeleton/image_008.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect07b-cells_4-cytoskeleton/image_012.jpg)
+![Sequential drawings show actin filaments branching from an existing filament at about 70 degrees, alongside electron micrographs](assets/lect07b-cells_4-cytoskeleton/image_009.jpg)
+
+=== layout: one-panel
+@body
+
+![Sarcomere diagram shows thick and thin filaments between Z discs and arrows indicating inward movement during contraction](assets/lect07b-cells_4-cytoskeleton/image_010.jpg)
 
 === layout: one-panel
 
-# *Microvilli*
+# Actin And Myosin In Muscle
 
 @body
 
-![Slide image 13](assets/lect07b-cells_4-cytoskeleton/image_013.png)
+- In muscle, actin and myosin filaments are arranged so they can slide relative to one another.
 
-- Microvilli are microscopic cellular membrane protrusions that increase the surface area of cells
-- Microvilli are loaded with microfilaments
+=== layout: one-panel
+
+# The Anatomy of a Muscle
+
+@body
+
+![Four-step diagram traces calcium exposure of actin sites, myosin crossbridge formation, power stroke, and ATP-driven reset](assets/lect07b-cells_4-cytoskeleton/image_011.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 14](assets/lect07b-cells_4-cytoskeleton/image_014.png)
+![Diagram shows myosin moving a vesicle along a microfilament and kinesin moving one along a microtubule](assets/lect07b-cells_4-cytoskeleton/image_012.jpg)
+
+=== layout: one-panel
+
+# Microvilli
+
+@body
+
+![Electron micrograph shows dense fingerlike microvilli projecting from a cell surface beneath a fuzzy glycocalyx](assets/lect07b-cells_4-cytoskeleton/image_013.png)
+
+=== layout: two-panels
+
+# Microvilli Increase Surface Area
+
+@left
+
+![Electron micrograph shows dense fingerlike microvilli projecting from a cell surface beneath a fuzzy glycocalyx](assets/lect07b-cells_4-cytoskeleton/image_013.png)
+
+@right
+
+Trace the folded edge. How do the projections add membrane area compared with a flat edge? Each microvillus is supported by a bundle of actin microfilaments.
+
+@speaker-notes
+
+Expected response: each projection adds membrane along its sides, so many projections expose more membrane than a flat edge. The microvilli are supported by bundles of actin microfilaments.
+
+=== layout: one-panel
+
+@body
+
+![Side-by-side micrograph and labeled diagram show microvilli with bundled actin filaments anchored at the base](assets/lect07b-cells_4-cytoskeleton/image_014.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 15](assets/lect07b-cells_4-cytoskeleton/image_015.jpg)
+![Intermediate filament properties table beside a fluorescent cell image and diagrams of a coiled fiber cable](assets/lect07b-cells_4-cytoskeleton/image_015.jpg)
 
 === layout: section
 
-# Intermediate filaments
+# Intermediate Filaments
 
 === layout: one-panel
-@replaceme
+@body
 
+![Diagram traces eight tetramers twisted into a ropelike intermediate filament and shows its 10 nm width](assets/lect07b-cells_4-cytoskeleton/image_016.jpg)
+
+=== layout: one-panel
+
+# Intermediate Filament Structure
 
 @body
 
-![Slide image 16](assets/lect07b-cells_4-cytoskeleton/image_016.jpg)
-
-- *5 &#181;m*
-
-- *Keratin proteins*
-
-- *Fibrous subunit (keratins*
-- *coiled together)*
-
-- *8&#8211;12 nm*
+- Intermediate filaments are ropelike fibers built from coiled fibrous protein subunits such as keratins.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 17](assets/lect07b-cells_4-cytoskeleton/image_017.jpg)
+![Electron micrograph shows a loose mesh of thin fibers crossing at varied angles](assets/lect07b-cells_4-cytoskeleton/image_017.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 18](assets/lect07b-cells_4-cytoskeleton/image_018.jpg)
+![Diagram shows alpha-helical monomers pairing into coiled-coil dimers, then staggered tetramers and packed fibers](assets/lect07b-cells_4-cytoskeleton/image_018.jpg)
 
 === layout: one-panel
 
-# *Intermediate Filaments*
+# Intermediate Filaments
 
 @body
 
-- *Intermediate filaments* range in diameter from 8&#8211;12 nanometers, larger than microfilaments but smaller than microtubules
-- They support cell shape and fix organelles in place
-- Intermediate filaments are more permanent cytoskeleton fixtures than the other two classes
+- *Intermediate filaments* range from 8-12 nm in diameter: larger than microfilaments but smaller than microtubules.
+- They support cell shape and anchor the nucleus and other organelles.
+- They are more permanent fixtures than the other two fiber classes.
+
+=== layout: multiple-choice
+
+@question
+
+*Structural Failure Diagnosis*\
+A cell collapses more easily under compression, but still resists pulling at its cortex and keeps its nucleus and other organelles anchored. If one fiber type is selectively damaged, which structure is the best first target for repair? Write one choice on paper in 30 seconds, then compare reasons with a partner for 45 seconds and revise. Commit before discussion so you can test whether your choice explains the observed failure.
+
+- A) Actin microfilaments in the cortex
+- B) Intermediate filaments anchoring organelles
+- C) Microtubules in the cell interior
+
+@answer
+
+Choose C. Microtubules help the cell resist compression; actin resists tension and intermediate filaments anchor organelles.
+
+@speaker-notes
+
+After the 30-second individual choice, ask pairs to compare the observed failure with the support function of each fiber. Give 45 seconds for discussion and a brief revision. Then reveal the feedback. If students choose B because intermediate filaments also support shape, point to the compression-specific clue and distinguish it from tension resistance and anchorage.
 
 === layout: multiple-choice
 
@@ -301,7 +338,7 @@ Spherocytosis is a human blood disorder associated with a defective cytoskeletal
 
 @answer
 
-[Answer\: A]{color=red}
+[Answer: A. A structural defect can change red blood cell shape. The other choices do not follow from the stated cytoskeletal defect.]{color=red}
 
 === layout: section
 
@@ -309,17 +346,27 @@ Spherocytosis is a human blood disorder associated with a defective cytoskeletal
 
 === layout: two-panels
 
-# *Cytoskeleton*
+# Cytoskeleton
 
 @left
 
-![Slide image 19](assets/lect07b-cells_4-cytoskeleton/image_019.png)
+![Comparison table pairs actin double helices, coiled intermediate fibers, and hollow microtubules with their subunits](assets/lect07b-cells_4-cytoskeleton/image_019.png)
 
 @right
 
-![Slide image 20](assets/lect07b-cells_4-cytoskeleton/image_020.png)
+![White toy skeleton figure stands upright with black eyes and a skull-like face](assets/lect07b-cells_4-cytoskeleton/image_020.png)
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Microfilaments form a thin actin network near the cell surface and resist tension.
+- Intermediate filaments provide durable support and anchor organelles.
+- Microtubules are hollow tubulin rods that resist compression, guide organelle traffic, and separate chromosomes.
+- Match the structure to the kind of failure: tension, anchorage, or compression.
+
+=== layout: theend
 
 # THE END

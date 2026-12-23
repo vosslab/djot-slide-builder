@@ -1,5 +1,8 @@
 # BIOL 301 Spring 2027 Base Set Review
 
+> **Historical pre-refresh snapshot.** For the current course inventory, see the
+> [Spring 2027 Instructor Inventory](SPRING_2027_INVENTORY.md).
+
 ## Inventory and build
 
 - 63 lecture sources and 26 announcement skeletons (`LECT01`-`LECT26`): 89 Djot sources total. Import reports are preserved.

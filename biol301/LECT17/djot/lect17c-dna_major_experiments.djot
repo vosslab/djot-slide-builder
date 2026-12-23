@@ -6,19 +6,41 @@ color-theme: genetics
 
 ## History of DNA
 
-## Chapter 16
+## Chapter 14
 
 ## Dr. Neil Voss
 
 ## March 30, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *1869 &#8211; Nucleic Acids*
+# Learning Objectives
 
 @body
 
-- Friedrich Miescher discovered [nucleic acid]{underline=true} - originally called neuclein - in 1869. _He had no idea what it was._
+- Explain how Griffith's result supports bacterial transformation.
+- Use Avery, MacLeod, and McCarty's evidence to identify the transforming substance.
+- Interpret Hershey and Chase's evidence for DNA as genetic material.
+
+@citation
+
+OpenStax, _Biology 2e_, section 14.1.
+
+=== layout: section
+
+# How Can We Identify Genetic Material?
+
+@speaker-notes
+
+Invite students to keep asking what was changed, what was measured, and which comparison supports each conclusion.
+
+=== layout: one-panel
+
+# *1869 - Nucleic Acids*
+
+@body
+
+- Friedrich Miescher discovered [nucleic acid]{underline=true} - originally called nuclein - in 1869. _He had no idea what it was._
 - Early in the 20th century, the identification of the molecules of inheritance loomed as a major challenge to biologists
 
 === layout: one-panel
@@ -56,160 +78,79 @@ color-theme: genetics
   - [*S-strain*]{underline=true}*,* a pathogenic strain.
 - In an experiment Griffith mixed [*heat-killed*]{underline=true} [S-strain]{underline=true} with [live R-strain]{underline=true} bacteria and injected this into a mouse.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.2
+@image
 
-@body
+![Griffith experiment, living S control](assets/lect17c-dna_major_experiments/griffith-stage-1.svg)
 
-![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+@caption
 
-- Living S cells (control)
+*Griffith's Experiment: Controls* - Living S cells are the first control; the mouse dies.
 
-- Living R cells (control)
+@citation
 
-- Heat-killed S cells (control)
+Copyright 2011 Pearson Education, Inc.
 
-- Mixture of heat-killed S cells and living R cells
+@speaker-notes
 
-- Mouse dies
+This first view establishes the outcomes for the single-strain controls. Keep the five image placements in sequence: they are the original staged reveal of the experiment.
 
-- Mouse dies
+=== layout: big-image
 
-- Mouse healthy
+@image
 
-- Mouse healthy
+![Griffith experiment, living R control added](assets/lect17c-dna_major_experiments/griffith-stage-2.svg)
 
-- Living S cells
+@caption
 
-- [EXPERIMENT]{color=#AF2228}
+*Griffith's Experiment: Add The R-Strain Control* - Living S cells kill the mouse; living R cells do not.
 
-- [RESULTS]{color=#AF2228}
+@citation
 
-=== layout: one-panel
-@replaceme
+Copyright 2011 Pearson Education, Inc.
 
-# Figure 16.2
+=== layout: big-image
 
-@body
+@image
 
-![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+![Griffith experiment, heat-killed S control added](assets/lect17c-dna_major_experiments/griffith-stage-3.svg)
 
-- Living S cells (control)
+@caption
 
-- Living R cells (control)
+*Griffith's Experiment: Add The Heat-Killed S Control* - Living S kills the mouse; living R and heat-killed S do not.
 
-- Heat-killed S cells (control)
+@citation
 
-- Mixture of heat-killed S cells and living R cells
+Copyright 2011 Pearson Education, Inc.
 
-- Mouse dies
+=== layout: big-image
 
-- Mouse dies
+@image
 
-- Mouse healthy
+![Griffith experiment, mixture result added](assets/lect17c-dna_major_experiments/griffith-stage-4.svg)
 
-- Mouse healthy
+@caption
 
-- Living S cells
+*Griffith's Experiment: Add The Mixture* - Heat-killed S plus living R kills the mouse; the three controls remain as shown.
 
-- [EXPERIMENT]{color=#AF2228}
+@citation
 
-- [RESULTS]{color=#AF2228}
+Copyright 2011 Pearson Education, Inc.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.2
+@image
 
-@body
+![Griffith experiment, recovered S cells](assets/lect17c-dna_major_experiments/griffith-stage-5.svg)
 
-![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
+@caption
 
-- Living S cells (control)
+*Griffith's Experiment: Recover The S-Strain* - Living S cells were recovered after the mixture killed the mouse.
 
-- Living R cells (control)
+@citation
 
-- Heat-killed S cells (control)
-
-- Mixture of heat-killed S cells and living R cells
-
-- Mouse dies
-
-- Mouse dies
-
-- Mouse healthy
-
-- Mouse healthy
-
-- Living S cells
-
-- [EXPERIMENT]{color=#AF2228}
-
-- [RESULTS]{color=#AF2228}
-
-=== layout: one-panel
-@replaceme
-
-# Figure 16.2
-
-@body
-
-![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
-
-- Living S cells (control)
-
-- Living R cells (control)
-
-- Heat-killed S cells (control)
-
-- Mixture of heat-killed S cells and living R cells
-
-- Mouse dies
-
-- Mouse dies
-
-- Mouse healthy
-
-- Mouse healthy
-
-- Living S cells
-
-- [EXPERIMENT]{color=#AF2228}
-
-- [RESULTS]{color=#AF2228}
-
-=== layout: one-panel
-@replaceme
-
-# Figure 16.2
-
-@body
-
-![Slide image 1](assets/lect17c-dna_major_experiments/image_001.jpg)
-
-- Living S cells (control)
-
-- Living R cells (control)
-
-- Heat-killed S cells (control)
-
-- Mixture of heat-killed S cells and living R cells
-
-- Mouse dies
-
-- Mouse dies
-
-- Mouse healthy
-
-- Mouse healthy
-
-- Living S cells
-
-- [EXPERIMENT]{color=#AF2228}
-
-- [RESULTS]{color=#AF2228}
+Copyright 2011 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -231,8 +172,50 @@ color-theme: genetics
 
 - Some living harmless cells became pathogenic
 - Griffith called this phenomenon [*transformation*]{underline=true} though the mechanism was unclear.
-  - It is known that this done through DNA
+  - It is now known this process involves DNA.
   - _Transformation is now defined as a change in genotype and phenotype due to assimilation of foreign DNA._
+
+=== layout: one-panel
+
+# Avery, MacLeod, And McCarty Test The Candidates
+
+@body
+
+- The researchers compared cell extracts after different candidate molecules were selectively destroyed.
+- Extracts still transformed harmless R cells after protein or RNA was destroyed.
+- When DNA was destroyed, the extract no longer transformed the cells.
+
+@speaker-notes
+
+Present the comparison outcomes only. Ask students to decide which candidate best explains the transformation before advancing to the original slide that states the historical conclusion.
+
+=== layout: one-panel
+
+# Which Molecule Was The Transforming Principle?
+
+@body
+
+- *Work alone - 45 seconds.* On paper, complete this claim: "The active transforming material was most likely ___ because ___."
+- Commit to one molecule and cite the comparison that matters. A guess without a comparison cannot distinguish the candidates.
+- *Then compare - 45 seconds.* Tell a partner which control rules out your strongest alternative, or revise your claim alone.
+
+@speaker-notes
+
+Expected response: DNA. Students should cite loss of transformation after DNA was destroyed, while protein- or RNA-destroyed extracts still transform. Emphasize that the change after one targeted removal links DNA to the activity more directly than the starting mixture alone. This is evidence interpretation, not a laboratory protocol.
+
+=== layout: one-panel
+
+# Feedback: Avery, MacLeod, And McCarty
+
+@body
+
+- *Conclusion:* DNA was the transforming principle in this system.
+- The DNA-destroyed extract is the decisive comparison: it no longer transformed R cells. Protein- and RNA-destroyed extracts still did.
+- *Common error:* "The mixture transformed the cells, so every molecule in it could be responsible." The targeted comparisons show which candidate's removal changes the outcome.
+
+@speaker-notes
+
+Ask one pair to name its comparison before showing this feedback. Clarify that this experiment strongly supported DNA as the transforming material; the later phage experiment tests the conclusion in a different system.
 
 === layout: one-panel
 
@@ -271,37 +254,33 @@ color-theme: genetics
 
 === layout: one-panel
 
+# Phage Infection: A Cycle
 
 @body
 
-![Slide image 2](assets/lect17c-dna_major_experiments/image_002.png)
+![T2 bacteriophage infection cycle: attachment, DNA entry, replication, assembly, and release](assets/lect17c-dna_major_experiments/image_002.png)
+
+@speaker-notes
+
+Use the image to connect attachment, entry of genetic material, copying inside the host, and release. Preserve the original full-cycle illustration.
+
+Provenance: exact SHA-256 match to old/Current-Unit_3-Spring_2024/lect17c-dna_major_experiments.odp, slide 18, Pictures/10000000000002E60000021B54E4828F.png; the same image is visible on PDF page 18. The image file supplies no creator, title, or license. This is a local legacy exception; no credit or reuse permission is inferred.
+
+=== layout: big-image
+
+@image
+
+![Bacteriophage electron micrograph](assets/lect17c-dna_major_experiments/image_003.jpg)
+
+@caption
+
+*Bacteriophage Electron Micrograph* - Labels identify the bacterial cell, phage head, tail sheath, tail fiber, DNA, and 100 nm scale.
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 3](assets/lect17c-dna_major_experiments/image_003.jpg)
-
-- Fig. 16-3
-
-- *Bacterial*
-- *cell*
-
-- *Phage head*
-
-- *Tail sheath*
-
-- *Tail fiber*
-
-- *DNA*
-
-- *100 nm*
-
-=== layout: one-panel
-@replaceme
-
 # *Radio-labeling of materials*
 
 @body
@@ -337,8 +316,6 @@ color-theme: genetics
   - see if either the DNA or protein stay with the bacteria
 
 === layout: one-panel
-@replaceme
-
 # *Hershey and Chase*
 
 @body
@@ -347,70 +324,51 @@ color-theme: genetics
   - To determine the source of genetic material in the phage, they designed an experiment showing that only one of the two components of T2 (DNA or protein) enters an E. coli cell during infection
 - They concluded that the injected DNA of the phage provides the genetic information
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.4-1
+@image
 
-@body
+![Hershey and Chase label candidates](assets/lect17c-dna_major_experiments/image_004.jpg)
 
-![Slide image 4](assets/lect17c-dna_major_experiments/image_004.jpg)
+@caption
 
-- Bacterial cell
+*Hershey And Chase: Label The Candidates* - Two phage batches carry distinct labels: sulfur-35 marks protein, and phosphorus-32 marks DNA. Each batch infects bacterial cells.
 
-- Phage
+@citation
 
-- Batch 1\: Radioactive sulfur (^35^S)
+Copyright 2011 Pearson Education, Inc.
 
-- DNA
+=== layout: big-image
 
-- Batch 2\: Radioactive phosphorus (^32^P)
+@image
 
-- Radioactive DNA
+![Hershey and Chase infection and separation](assets/lect17c-dna_major_experiments/image_005.jpg)
 
-- [EXPERIMENT]{color=#AF2228}
+@caption
 
-- Radioactive protein
+*Hershey And Chase: Separate Cell And Phage Material* - Sulfur-35 protein stays in empty shells outside; phosphorus-32 marks DNA entering bacterial cells.
 
-=== layout: one-panel
-@replaceme
+@citation
 
-# Figure 16.4-2
+Copyright 2011 Pearson Education, Inc.
 
-@body
+=== layout: big-image
 
-![Slide image 5](assets/lect17c-dna_major_experiments/image_005.jpg)
+@image
 
-- Bacterial cell
+![Hershey and Chase label locations](assets/lect17c-dna_major_experiments/image_006.jpg)
 
-- Phage
+@caption
 
-- Batch 1\: Radioactive sulfur (^35^S)
+*Hershey And Chase: Locate The Labels* - ^35^S marks protein in phage material; ^32^P marks DNA with bacterial cells.
 
-- Radioactive protein
+@citation
 
-- DNA
+Copyright 2011 Pearson Education, Inc.
 
-- Batch 2\: Radioactive phosphorus (^32^P)
+@speaker-notes
 
-- Radioactive DNA
-
-- Empty protein shell
-
-- Phage DNA
-
-- [EXPERIMENT]{color=#AF2228}
-
-=== layout: one-panel
-@replaceme
-
-# Figure 16.4-3
-
-@body
-
-![Slide image 6](assets/lect17c-dna_major_experiments/image_006.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+Follow the source diagram in order: labeled phage, infection, separation, then label location. These concise labels make the final result readable while preserving the supplied image.
 
 === layout: one-panel
 
@@ -418,10 +376,54 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @body
 
-- If the result of the Hershey and Chase experiment had been that radioactive sulfur-35 (35-S) was found inside the cells instead of radioactive phosphorous-32 (32-P)
-- What could have been concluded?
+- If ^35^S were inside cells instead of ^32^P, what would the evidence support?
+- *Work alone - 30 seconds.* On paper, write a one-sentence conclusion and name the label that supports it.
+- Commit before advancing so the hypothetical result is compared with the actual evidence, not confused with it.
+- *Then compare - 30 seconds.* Tell a partner how the changed label location changes the inference, or revise your sentence alone.
+
+@speaker-notes
+
+Original answer: protein could have been concluded to function as the genetic material if the protein label, ^35^S, were found inside cells instead. Let students commit before advancing to the adjacent feedback slide.
+
+=== layout: one-panel
+
+# Feedback: What If Protein Entered?
+
+@body
+
+- If ^35^S, the protein label, were found inside the bacterial cells, the result would support protein as the genetic material in the phage.
+- In the observed result, ^32^P is associated with bacterial cells and ^35^S stays with phage material. This supports DNA as the genetic material.
+- A label shows where its tagged component went; the conclusion depends on the label's specificity and the comparison between the two batches.
+
+@speaker-notes
+
+Reinforce the conditional: the hypothetical sulfur result would reverse the inference. Then return to the actual result and name both the tracked component and the cell-associated fraction.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary: Evidence For DNA
+
+@body
+
+- Griffith showed that material from heat-killed pathogenic S bacteria could change live harmless R bacteria; the recovered bacteria were pathogenic S.
+- Avery, MacLeod, and McCarty linked transformation to DNA because destroying DNA removed transforming activity.
+- Hershey and Chase found DNA-associated ^32^P with bacterial cells and protein-associated ^35^S with phage material.
+- Each experiment connects a candidate material to an observed change or location; comparisons make the evidence interpretable.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- DNA can carry heritable information.
+- Transformation changed the bacterial strain's inherited and observable traits.
+- Controls and candidate-specific labels let scientists distinguish explanations from evidence.
+
+=== layout: theend
 
 # THE END

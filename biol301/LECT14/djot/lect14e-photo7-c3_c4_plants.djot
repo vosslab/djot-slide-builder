@@ -6,130 +6,255 @@ color-theme: genetics
 
 ## Photosynthesis: C3 and C4 Plants
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 16, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *Carbon Fixation in Hot Climates*
-
-@body
-
-- Dehydration affects plant metabolism & photosynthesis
-- Stomata close on hot, dry days to conserve water
-- Closed stomata limit CO2 access and cause O2 build up
-- Photorespiration favored in these conditions
-
-=== layout: one-panel
-
-# *Photosynthesis vs. Photorespiration*
+# Learning Objectives
 
 @body
 
-- Photosynthesis
-  - Rubisco fixes CO~2~ in most plants (C3 plants)
-  - Forms 3-carbon sugar
-- Photorespiration
-  - occurs when CO~2~ is low and O~2~ is high
-  - Rubisco adds O~2~ instead of CO~2~, forms 2-carbon compound
-  - consumes O~2~ and organic fuel, releases CO~2~ (no ATP/sugar)
+- Explain how stomatal closure changes CO~2~ and O~2~ around Rubisco.
+- Compare how C4 and CAM plants separate carbon fixation from the Calvin cycle.
+- Predict when each carbon-fixation strategy may help, and name a trade-off.
+
+@citation
+
+OpenStax, _Biology 2e_, section 8.3 for context.
+
+=== layout: section
+
+# Plant Carbon Strategies
 
 === layout: one-panel
-@replaceme
 
-# *Photorespiration\: Relic of Evolution?*
+# Carbon Fixation in Hot Climates
 
 @body
 
-- Photorespiration may be an evolutionary relic due to low O~2~/high CO~2~ atmosphere
-- Limits damaging products of light reactions without Calvin cycle
-- On hot, dry days, photorespiration can drain 50% of fixed carbon in many plants
+- Dehydration affects plant metabolism and photosynthesis.
+- Stomata close on hot, dry days to conserve water.
+- Closed stomata limit CO~2~ entry and cause O~2~ to build up.
+- Photorespiration is favored in these conditions.
 
 === layout: two-panels
 
-# *C4 Plants*
+# Photosynthesis vs. Photorespiration
 
 @left
 
-- C4 plants incorporates CO~2~ into four-carbon compounds
-- Two cell types in C4 plant leaves\:
-  - *Bundle-sheath cells* surround veins
-  - *Mesophyll cells* pack between bundle-sheath and leaf surface cells
+*Photosynthesis*
+
+- In most plants (C3 plants), Rubisco fixes CO~2~.
+- Rubisco fixes CO~2~ to RuBP, forming two molecules of 3-PGA, the first stable 3-carbon product.
 
 @right
 
-![Slide image 1](assets/lect14e-photo7-c3_c4_plants/image_001.png)
+*Photorespiration*
+
+- It occurs when CO~2~ is low and O~2~ is high.
+- Rubisco adds O~2~ instead of CO~2~, forming a 2-carbon compound.
+- The pathway consumes O~2~ and organic fuel and releases CO~2~.
+- It does not make ATP or sugar.
+
+=== layout: one-panel
+
+# Photorespiration: Relic of Evolution?
+
+@body
+
+- Photorespiration may be an evolutionary relic from an atmosphere with low O~2~ and high CO~2~.
+- It may limit damaging products of the light reactions when the Calvin cycle is not using them.
+- On hot, dry days, photorespiration can drain 50% of fixed carbon in many plants.
+
+Is this pathway only a costly relic, or can it also protect the cell? What evidence would help answer that question?
 
 === layout: two-panels
 
-# *Three steps of C4 sugar production*
+# C4 Plants
 
 @left
 
-- PEP carboxylase produces four-carbon precursors in mesophyll cells
-  - PEP carboxylase has higher CO~2~ affinity than rubisco
-- Four-carbon compounds are exported to bundle-sheath cells
-- CO~2~ is released in bundle-sheath cells and used in Calvin cycle
+- C4 plants incorporate CO~2~ into four-carbon compounds.
+- C4 leaves have two cell types:
+  - *Bundle-sheath cells* surround veins.
+  - *Mesophyll cells* lie between the bundle-sheath cells and leaf surface.
 
 @right
 
-![Slide image 1](assets/lect14e-photo7-c3_c4_plants/image_001.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 2](assets/lect14e-photo7-c3_c4_plants/image_002.png)
-
-=== layout: one-panel
-
-# *Industrial Revolution*
-
-@body
-
-- Industrial Revolution caused increased CO~2~ levels
-- CO~2~ affects C3 and C4 plants differently
-- CO~2~-induced changes may alter relative abundance of plant species
-- Unpredictable effects of these changes are concerning
-
-=== layout: one-panel
-
-# *CAM Plants*
-
-@body
-
-- Some plants, including succulents, use *crassulacean acid metabolism (CAM)* to fix carbon
-- *CAM plants* open their stomata at night, incorporating CO~2~ into organic acids
-- Stomata close during the day, and CO~2~ is released from organic acids and used in the Calvin cycle
+![C4 pathway illustration](assets/lect14e-photo7-c3_c4_plants/image_001.png)
 
 === layout: two-panels
 
-# *CAM Plants*
+# Three Steps of C4 Sugar Production
 
 @left
 
-- Some plants use crassulacean acid metabolism (CAM) to fix carbon
-  - CAM is used by succulents and other plants
-- CAM plants open stomata at night to incorporate CO~2~ into organic acids
-- Stomata close during the day, and CO~2~ is released from organic acids and used in the Calvin cycle
+- PEP carboxylase produces four-carbon precursors in mesophyll cells.
+- PEP carboxylase has higher CO~2~ affinity than Rubisco.
+- Four-carbon compounds move into bundle-sheath cells.
+- CO~2~ is released near Rubisco and used in the Calvin cycle.
 
 @right
 
-![Slide image 3](assets/lect14e-photo7-c3_c4_plants/image_003.png)
+![C4 pathway illustration](assets/lect14e-photo7-c3_c4_plants/image_001.png)
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 4](assets/lect14e-photo7-c3_c4_plants/image_004.jpg)
+![C4 plant comparison figure](assets/lect14e-photo7-c3_c4_plants/image_002.png)
 
-Native reconstruction needed: 24 positioned diagram labels.
+@speaker-notes
+
+Keep this original visual in sequence. Invite students to trace where CO~2~ enters and where the Calvin cycle receives it.
+
+=== layout: one-panel
+
+# Industrial Revolution
+
+@body
+
+- Atmospheric CO~2~ has risen since the Industrial Revolution.
+- CO~2~ affects C3 and C4 plants differently.
+- CO~2~-induced changes may alter the relative abundance of plant species.
+- The effects of these changes are unpredictable and concerning.
+
+=== layout: one-panel
+
+# CAM Plants
+
+@body
+
+- Some plants, including succulents, use *crassulacean acid metabolism (CAM)* to fix carbon.
+- CAM plants open their stomata at night and incorporate CO~2~ into organic acids.
+- Stomata close during the day. CO~2~ is released from organic acids and used in the Calvin cycle.
+
+=== layout: two-panels
+
+# CAM Plants
+
+@left
+
+- CAM is used by succulents and other plants.
+- CAM plants open stomata at night to incorporate CO~2~ into organic acids.
+- Stomata close during the day; CO~2~ is released from organic acids and used in the Calvin cycle.
+
+@right
+
+![Succulents illustrating CAM plants](assets/lect14e-photo7-c3_c4_plants/image_003_recovered.png)
+
+=== layout: two-panels
+
+# C4 and CAM Plants
+
+@left
+
+![C4 and CAM photosynthesis comparison, showing sugarcane and pineapple and the numbered carbon-capture and Calvin-cycle pathways](assets/lect14e-photo7-c3_c4_plants/image_004_recovered.svg)
+
+@right
+
+- *C4:* mesophyll cells capture CO~2~; bundle-sheath cells supply it to the Calvin cycle.
+- *CAM:* capture CO~2~ at night; release it for the Calvin cycle by day.
+- Both use organic acids: *1* capture CO~2~; *2* release it for the Calvin cycle.
+
+=== layout: two-panels
+
+# Choose a Strategy for Each Garden Plot
+
+@left
+
+- Plot A: hot, bright afternoons; irrigation available; steady daytime carbon gain.
+- Plot B: very little water; slower growth is acceptable.
+- Choose C4 or CAM for each; give one mechanism and one trade-off.
+- Write both choices alone (60 seconds) before discussion.
+- Compare with a partner (90 seconds); revise or defend one choice.
+
+@right
+
+![Succulents illustrating CAM plants](assets/lect14e-photo7-c3_c4_plants/image_003_recovered.png)
+
+@speaker-notes
+
+Commit before discussion so students can notice whether evidence changes their prediction. Ask partners to name a mechanism and trade-off. The case supplies no comparative yield data; a conditional answer is appropriate.
+
+=== layout: one-panel
+
+# Worked Prediction
+
+@body
+
+- *Plot A: C4 is a reasonable prediction.* Hot, bright conditions can favor concentrating CO~2~ near Rubisco and reducing photorespiration.
+- *Plot B: CAM is a reasonable prediction.* Night-time CO~2~ uptake and daytime stomatal closure can conserve water.
+- Neither choice guarantees the highest yield. The case gives no growth measurements, and both pathways have costs.
+
+=== layout: section
+
+# Photosynthesis Overview
+
+=== layout: one-panel
+
+# Importance of Photosynthesis
+
+@body
+
+- Sunlight energy entering chloroplasts becomes chemical energy stored in organic compounds.
+- Sugar supplies energy and carbon skeletons for making other cell molecules.
+- Plants store extra sugar as starch in roots, tubers, seeds, and fruits.
+- Photosynthesis is the source of the O~2~ in our atmosphere.
+
+=== layout: two-panels
+
+# From Leaf to Sugar: A Photosynthesis Overview
+
+@left
+
+![Photosynthesis overview, connecting leaf gas exchange with light reactions and the Calvin cycle](assets/lect14e-photo7-c3_c4_plants/image_005_recovered.svg)
+
+@right
+
+- Stomata admit CO~2~; roots supply H~2~O.
+- Thylakoid light reactions release O~2~ and make ATP and NADPH.
+- The stroma Calvin cycle uses CO~2~, ATP, and NADPH to make G3P.
+- Export carbon as sucrose; store it as starch.
+
+=== layout: one-panel
+
+# Light Reactions and the Calvin Cycle
+
+@body
+
+| Light reactions | Calvin cycle |
+| --- | --- |
+| *Location:* thylakoid membranes | *Location:* stroma |
+| *Inputs:* light, H~2~O, ADP, phosphate, NADP^+^ | *Inputs:* CO~2~, ATP, NADPH |
+| *Products:* O~2~, ATP, NADPH | *Products:* G3P, ADP, phosphate, NADP^+^ (returned to light reactions) |
+
+Which molecules carry energy and reducing power from left to right?
+
+*Adapted from Pearson Education, Inc., 2014.*
+
+@speaker-notes
+
+ATP carries energy and NADPH carries reducing power from the light reactions to the Calvin cycle. ADP, phosphate, and NADP^+^ return to the light reactions.
+
+=== layout: two-panels
+
+# Photosynthesis and Cellular Respiration
+
+@left
+
+![Numbered cell systems diagram linking photosynthesis, respiration, membrane movement, energy transformations, and an ATP-powered transport pump](assets/lect14e-photo7-c3_c4_plants/image_007_recovered.svg)
+
+@right
+
+- Chloroplast photosynthesis *7* stores light energy in sugar and releases O~2~.
+- Mitochondrial respiration *8* uses sugar and O~2~ to make ATP, releasing CO~2~ and H~2~O.
+- *9-11:* membrane movement, energy transformations, and an ATP-powered transport pump.
 
 === layout: section
 
@@ -137,61 +262,25 @@ Native reconstruction needed: 24 positioned diagram labels.
 
 === layout: one-panel
 
-# *Importance of Photosynthesis*
+# C3, C4, and CAM Summary
 
 @body
 
-- The energy entering chloroplasts as sunlight gets stored as chemical energy in organic compounds
-- Sugar made in the chloroplasts supplies chemical energy and carbon skeletons to synthesize the organic molecules of cells
-- Plants store excess sugar as starch in structures such as roots, tubers, seeds, and fruits
-- In addition to food production, photosynthesis produces the O~2~ in our atmosphere
+- Stomatal closure can conserve water while lowering CO~2~ and raising O~2~ around Rubisco.
+- C4 plants separate initial CO~2~ capture and the Calvin cycle across cell types.
+- CAM plants separate CO~2~ capture and use by time, opening stomata at night and storing CO~2~ in organic acids.
+- These pathways carry trade-offs; conditions and species affect the outcome.
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
-
-@body
-
-![Slide image 5](assets/lect14e-photo7-c3_c4_plants/image_005.jpg)
-
-Native reconstruction needed: 26 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
+# Key Takeaways
 
 @body
 
-![Slide image 6](assets/lect14e-photo7-c3_c4_plants/image_006.jpg)
+- C3, C4, and CAM plants differ in how CO~2~ reaches the Calvin cycle.
+- C4 uses spatial separation; CAM uses temporal separation.
+- Predict the benefit from the environment, and state the trade-off or uncertainty.
 
-- *LIGHT REACTIONS*
-
-- *CALVIN CYCLE REACTIONS*
-
-- *Are carried out by molecules in the thylakoid membranes*
-
-- *Convert light energy to the chemical energy of ATP and NADPH*
-
-- *Split H**~2~**O and release O**~2~* *to the atmosphere*
-
-- *Take place in the stroma*
-
-- *Use ATP and NADPH to convert CO**~2~* *to the sugar G3P*
-
-- *Return ADP, inorganic phosphate, and NADP**^+^* *to the light reactions*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 10.23c
-
-@body
-
-![Slide image 7](assets/lect14e-photo7-c3_c4_plants/image_007.jpg)
-
-Native reconstruction needed: 21 positioned diagram labels.
-
-=== layout: section
-@replaceme
+=== layout: theend
 
 # THE END

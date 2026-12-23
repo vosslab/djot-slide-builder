@@ -6,38 +6,39 @@ color-theme: genetics
 
 ## Photosynthesis Overview
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 11, 2027
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
+# Learning Objectives
 
 @body
 
-![Slide image 1](assets/lect13b-photo1-intro/image_001.jpg)
+- Explain how photosynthesis transfers light energy into chemical energy in carbohydrates.
+- Identify the leaf and chloroplast structures where photosynthesis occurs.
+- Describe how the light reactions and Calvin cycle contribute to sugar production.
 
-- Fig. 10-2
+@citation
 
-- *(a) Plants*
+OpenStax, _Biology 2e_, section 8.1.
 
-- *(c) Unicellular protist*
+=== layout: section
 
-- *10 &#181;m*
+# How Does a Leaf Turn Light Into Sugar?
 
-- *1.5 &#181;m*
+=== layout: big-image
 
-- *40 &#181;m*
+@image
 
-- *(d) Cyanobacteria*
+![Collage of photoautotrophs including forest trees, kelp, a protist, cyanobacteria, and purple sulfur bacteria](assets/lect13b-photo1-intro/image_001.jpg)
 
-- *(e) Purple sulfur*
-- *bacteria*
+@caption
 
-- *(b) Multicellular alga*
+Photoautotrophs: (a) plants; (b) multicellular alga; (c) unicellular protist (10 &#181;m); (d) cyanobacteria (40 &#181;m); (e) purple sulfur bacteria (1.5 &#181;m).
 
 === layout: one-panel
 
@@ -50,82 +51,49 @@ color-theme: genetics
 - Photosynthesis occurs in plants, algae, certain other protists, and some prokaryotes
 - These organisms feed not only themselves but also most of the living world
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Leaf diagram links mesophyll cells to a chloroplast, with a magnified cross section marking a stomatal opening](assets/lect13b-photo1-intro/image_002.jpg)
 
-![Slide image 2](assets/lect13b-photo1-intro/image_002.jpg)
+@caption
 
-- Fig. 10-3a
+Leaf cross section: mesophyll and vein; mesophyll cells contain chloroplasts. Stomata exchange CO~2~ and O~2~. Scale bar: 5 &#181;m.
 
-- *5 &#181;m*
+=== layout: big-image
 
-- *Mesophyll cell*
+@image
 
-- *Stomata*
+![Microscope view of polygonal plant cells packed with round green chloroplasts](assets/lect13b-photo1-intro/image_003.jpg)
 
-- *CO**~2~*
+@caption
 
-- *O**~2~*
+Plant cells with visible chloroplasts. Original source label: "wikipedia"; page, author, and license unknown.
 
-- *Chloroplast*
+@speaker-notes
 
-- *Mesophyll*
+The source slide names only "wikipedia". The image is retained; its original author and reuse license remain unverified.
 
-- *Vein*
+=== layout: big-image
 
-- *Leaf cross section*
+@image
 
-=== layout: one-panel
-@replaceme
+![Cutaway plant cell labels a large central vacuole, nucleus, chloroplasts, mitochondrion, and cell wall](assets/lect13b-photo1-intro/image_004.jpg)
 
+@caption
 
-@body
+Plant cell structures: nucleus; rough and smooth endoplasmic reticulum; ribosomes; Golgi apparatus; central vacuole; cytoskeleton; mitochondrion; peroxisome; chloroplast; plasma membrane; cell wall; plasmodesmata.
 
-![Slide image 3](assets/lect13b-photo1-intro/image_003.jpg)
+=== layout: big-image
 
-- wikipedia
+@image
 
-=== layout: one-panel
-@replaceme
+![Leaf cross section traces a marked region to mesophyll cells and a magnified chloroplast](assets/lect13b-photo1-intro/image_005.jpg)
 
+@caption
 
-@body
-
-![Slide image 4](assets/lect13b-photo1-intro/image_004.jpg)
-
-Native reconstruction needed: 21 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 10.4a
-
-@body
-
-![Slide image 5](assets/lect13b-photo1-intro/image_005.jpg)
-
-- *Mesophyll*
-
-- *Leaf cross section*
-
-- *Chloroplasts*
-
-- *Vein*
-
-- *Stomata*
-
-- *Chloroplast*
-
-- *Mesophyll cell*
-
-- *CO**~2~*
-
-- *O**~2~*
-
-- *20 &#61549;m*
+Leaf and chloroplast: the cross section locates chloroplasts in mesophyll cells. Stomata provide paths for CO~2~ entry and O~2~ exit. Scale bar: 20 &#181;m.
 
 === layout: one-panel
 
@@ -133,55 +101,43 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @body
 
-![Slide image 6](assets/lect13b-photo1-intro/image_006.png)
+![Labeled chloroplast cutaway shows its double membrane, stroma, DNA, and stacks of thylakoid discs](assets/lect13b-photo1-intro/image_006.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 7](assets/lect13b-photo1-intro/image_007.jpg)
+![Chloroplast diagram shows stacked thylakoids connected by lamellae within the stroma and envelope membranes](assets/lect13b-photo1-intro/image_007.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 8](assets/lect13b-photo1-intro/image_008.jpg)
+![Electron micrograph shows repeated parallel stacks of thylakoid membranes with a 500 nanometer scale bar](assets/lect13b-photo1-intro/image_008.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Chloroplast drawing above an electron micrograph; both show stacks of thylakoids](assets/lect13b-photo1-intro/image_009.jpg)
 
-![Slide image 9](assets/lect13b-photo1-intro/image_009.jpg)
+@caption
 
-- *Outer membrane*
+Find a stack of thylakoids (a granum) in both views. Where is the surrounding stroma?
 
-- *Intermembrane space*
+@speaker-notes
 
-- *Inner membrane*
-
-- *1 &#61549;m*
-
-- *Thylakoid space*
-
-- *Thylakoid*
-
-- *Granum*
-
-- *Stroma*
-
-- *Chloroplast*
+Structures named on the labeled original: outer membrane, intermembrane space, inner membrane, stroma, thylakoid, thylakoid space, and granum. The labeled original identifies a 1 &#181;m scale bar; that label is not visible in this imported drawing and micrograph.
 
 === layout: section
 
-# What is the equation for photosynthesis?
+# Photosynthesis Equation
 
 === layout: section
 
-# What is the equation for cellular respiration?
+# Cellular Respiration Equation
 
 === layout: one-panel
 @body
@@ -193,36 +149,38 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @speaker-notes
 
-The equation is the full photosynthesis equation, including water on both sides. See Fig. 10.UN01 for the reactant/product atom-count diagram used in the next slides.
+The equation is the full photosynthesis equation, including water on both sides. The following atom-count diagram shows the reactant/product relationships.
 
 === layout: one-panel
 @body
 
 6 CO~2~ + 12 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
 
-Which reactant is being reduced?
+On paper, choose which reactant is reduced, then mark the input that supplies carbon atoms to sugar and the input that supplies its energy. Commit to your choices before comparing: a written first answer makes your starting model visible.
 
 - A. Carbon dioxide (CO~2~)
 - B. Water (H~2~O)
 
+Take 90 seconds to answer and explain. Compare with a partner for 60 seconds; revise your answer in ink for 30 seconds.
+
 @speaker-notes
 
-Ask students to compare the complete reactants and products. Fig. 10.UN01 illustrates the atom tracking.
+Ask students to compare the complete reactants and products. The following atom-count diagram illustrates atom tracking. Have everyone record an initial choice and two source labels before discussion. Accept paper or typed notes. After the peer comparison, ask students to make the revision visible. The point is to distinguish matter entering sugar from energy transferred into sugar, not to memorize the equation's order.
 
 === layout: one-panel
 @body
 
 6 CO~2~ + 6 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~
 
-CO~2~ is reduced to sugar; H~2~O is oxidized to O~2~.
+CO~2~ is reduced to sugar; H~2~O is oxidized to O~2~. The carbon atoms in sugar come from CO~2~; light supplies the energy stored in the sugar's chemical bonds.
 
 @speaker-notes
 
-Fig. 10.UN01. CO~2~ gains electrons as it is converted to sugar; water loses electrons as it forms O~2~. This net equation omits the water that appears on both sides of the full equation.
+CO~2~ gains electrons as it is converted to sugar; water loses electrons as it forms O~2~. This net equation omits the water that appears on both sides of the full equation. Ask students to revise or annotate their first answer using this atom tracking.
 
 === layout: one-panel
 
-# *Two Stages of Photosynthesis*
+# Two Stages of Photosynthesis
 
 @body
 
@@ -230,114 +188,119 @@ Fig. 10.UN01. CO~2~ gains electrons as it is converted to sugar; water loses ele
   - *Light reactions* (the _photo_ part)
   - *Calvin cycle* (the _synthesis_ part)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# *Light reactions*
+@image
 
-@body
+![Chloroplast cutaway labels envelope membranes, thylakoid membrane, stroma, thylakoid lumen, and connecting lamellae](assets/lect13b-photo1-intro/image_012.jpg)
 
-![Slide image 12](assets/lect13b-photo1-intro/image_012.jpg)
+@caption
 
-- The light reactions (in the thylakoids)\:
-  - Split H~2~O
-  - Release O~2~
-  - Reduce *NADP**^+^* to NADPH
-  - Generate ATP from ADP by *photophosphorylation*
+Light reactions in thylakoids split H~2~O, release O~2~, reduce NADP^+^ to NADPH, and generate ATP from ADP by photophosphorylation.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 13](assets/lect13b-photo1-intro/image_013.jpg)
+![Energy diagram shows light lifting electrons in photosystems II and I, with arrows for proton gradient, ATP, and reducing power](assets/lect13b-photo1-intro/image_013.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 14](assets/lect13b-photo1-intro/image_014.jpg)
+![Membrane diagram traces light excitation, water splitting, electron transfer, and proton movement through ATP synthase](assets/lect13b-photo1-intro/image_014.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Calvin cycle*
+# *Calvin Cycle*
 
 @body
 
 - The Calvin cycle (in the stroma) forms sugar from CO~2~, using ATP and NADPH
 - The Calvin cycle begins with *carbon fixation*, incorporating CO~2~ into organic molecules
 
-![Slide image 14](assets/lect13b-photo1-intro/image_012.jpg)
+=== layout: big-image
 
-=== layout: one-panel
-@replaceme
+@image
 
+![Chloroplast cutaway labels envelope membranes, thylakoid membrane, stroma, thylakoid lumen, and connecting lamellae](assets/lect13b-photo1-intro/image_012.jpg)
 
-@body
+@caption
 
-![Slide image 15](assets/lect13b-photo1-intro/image_015.jpg)
+The chloroplast diagram locates carbon fixation in the stroma.
 
-- *Light*
+=== layout: big-image
 
-- Fig. 10-5-1
+@image
 
-- *H**~2~**O*
+![Photosynthesis stage 1](assets/lect13b-photo1-intro/photosynthesis-stage-1.drawn.svg)
 
-- *Chloroplast*
+@caption
 
-- *Light*
-- *Reactions*
+Which inputs reach the light reactions?
 
-- *NADP**^+^*
+=== layout: big-image
 
-- *P*
+@image
 
-- *ADP*
+![Photosynthesis stage 2](assets/lect13b-photo1-intro/photosynthesis-stage-2.drawn.svg)
 
-- *~i~*
+@caption
 
-- *+*
+Which outputs carry energy forward?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
-
-@body
-
-![Slide image 16](assets/lect13b-photo1-intro/image_016.jpg)
-
-Native reconstruction needed: 13 positioned diagram labels.
+Students first locate the inputs in the thylakoid membrane; this view then adds O~2~ release and the ATP and NADPH products. Invite students to distinguish matter output from energy carriers.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 17](assets/lect13b-photo1-intro/image_017.jpg)
+![Close view of a green leaf blade and stem covered with rounded water droplets](assets/lect13b-photo1-intro/image_017.jpg)
+
+=== layout: big-image
+
+@image
+
+![Photosynthesis stage 3](assets/lect13b-photo1-intro/photosynthesis-stage-3.drawn.svg)
+
+@caption
+
+Where does CO~2~ enter? Which products do the light reactions send to the Calvin cycle?
+
+@speaker-notes
+
+Keep stage locations clear: light reactions at the thylakoid membrane; Calvin cycle in the stroma. CO~2~ supplies the carbon atoms in sugar; light supplies energy, not matter. Ask students to trace CO~2~ into the cycle and ATP/NADPH from the light reactions.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 18](assets/lect13b-photo1-intro/image_018.jpg)
+![Photosynthesis stage 4](assets/lect13b-photo1-intro/photosynthesis-stage-4.drawn.svg)
 
-Native reconstruction needed: 15 positioned diagram labels.
+@speaker-notes
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 19](assets/lect13b-photo1-intro/image_019.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+Trace returning carriers (NADP+ and ADP + Pi) from the Calvin cycle to the light reactions, and trace CO~2~ carbon into G3P. Matter moves through the pathway; light energy is transferred into chemical energy carried by ATP and NADPH.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Photosynthesis stores light energy in carbohydrate bonds; the carbon in sugar comes from CO~2~.
+- In plants, photosynthesis occurs in chloroplasts, with light reactions in thylakoids and the Calvin cycle in the stroma.
+- The light reactions supply ATP and NADPH; the Calvin cycle uses them to build sugar from CO~2~.
+
+=== layout: theend
 
 # THE END

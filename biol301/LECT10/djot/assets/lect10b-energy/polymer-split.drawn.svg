@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="455" viewBox="0 0 600 455" role="img" aria-labelledby="title desc">
+  <title id="title">Hydrolysis splits a four-unit polymer</title>
+  <desc id="desc">HO-1-2-3-4-H plus water yields HO-1-2-3-H plus HO-4-H. Water supplies H to the three-unit fragment and OH to the fragment beginning with residue 4.</desc>
+  <defs>
+    <marker id="arrowhead" markerWidth="18" markerHeight="16" refX="15" refY="8" orient="auto">
+      <path d="M1 1 L16 8 L1 15 Z" fill="#343a40"/>
+    </marker>
+    <style>
+      text { font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #17212b; }
+      .res { fill: #cde9df; stroke: #176b55; stroke-width: 3; }
+      .link { stroke: #176b55; stroke-width: 6; stroke-linecap: round; }
+      .term { fill: #fff2cc; stroke: #946200; stroke-width: 3; }
+      .h-out { fill: #f3f6ff; stroke: #315c91; stroke-width: 5; }
+      .oh-out { fill: #fff5fa; stroke: #8a3d68; stroke-width: 5; stroke-dasharray: 10 5; }
+      .num { font-size: 30px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .chem { font-size: 30px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .plus { font-size: 36px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+    </style>
+  </defs>
+
+  <!-- Reactants: a four-residue polymer and water. -->
+  <text class="chem" x="22" y="132">HO</text>
+  <line class="link" x1="46" y1="132" x2="54" y2="132"/>
+  <circle class="res" cx="80" cy="132" r="25"/><text class="num" x="80" y="132">1</text>
+  <line class="link" x1="105" y1="132" x2="113" y2="132"/>
+  <circle class="res" cx="138" cy="132" r="25"/><text class="num" x="138" y="132">2</text>
+  <line class="link" x1="163" y1="132" x2="171" y2="132"/>
+  <circle class="res" cx="196" cy="132" r="25"/><text class="num" x="196" y="132">3</text>
+  <line class="link" x1="221" y1="132" x2="229" y2="132"/>
+  <circle class="res" cx="254" cy="132" r="25"/><text class="num" x="254" y="132">4</text>
+  <line class="link" x1="279" y1="132" x2="295" y2="132"/>
+  <text class="chem" x="320" y="132">H</text>
+  <text class="plus" x="368" y="132">+</text>
+  <rect x="409" y="101" width="116" height="62" rx="14" fill="#e8f0fb" stroke="#315c91" stroke-width="3"/>
+  <text class="chem" x="467" y="132">H₂O</text>
+
+  <line x1="300" y1="188" x2="300" y2="246" stroke="#343a40" stroke-width="5" marker-end="url(#arrowhead)"/>
+
+  <!-- Products: H caps the three-unit fragment; OH begins the one-unit fragment. -->
+  <text class="chem" x="22" y="333">HO</text>
+  <line class="link" x1="46" y1="333" x2="54" y2="333"/>
+  <circle class="res" cx="80" cy="333" r="25"/><text class="num" x="80" y="333">1</text>
+  <line class="link" x1="105" y1="333" x2="113" y2="333"/>
+  <circle class="res" cx="138" cy="333" r="25"/><text class="num" x="138" y="333">2</text>
+  <line class="link" x1="163" y1="333" x2="171" y2="333"/>
+  <circle class="res" cx="196" cy="333" r="25"/><text class="num" x="196" y="333">3</text>
+  <line class="link" x1="221" y1="333" x2="236" y2="333"/>
+  <rect class="h-out" x="236" y="305" width="60" height="56" rx="12"/>
+  <text class="chem" x="266" y="333">H</text>
+  <text class="plus" x="322" y="333">+</text>
+  <rect class="oh-out" x="350" y="305" width="64" height="56" rx="12"/>
+  <text class="chem" x="382" y="333">OH</text>
+  <line class="link" x1="414" y1="333" x2="427" y2="333"/>
+  <circle class="res" cx="453" cy="333" r="25"/><text class="num" x="453" y="333">4</text>
+  <line class="link" x1="478" y1="333" x2="494" y2="333"/>
+  <text class="chem" x="524" y="333">H</text>
+</svg>

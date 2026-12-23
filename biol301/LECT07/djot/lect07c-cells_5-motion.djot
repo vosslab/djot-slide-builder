@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Cellular Motion, Part 5
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
 ## February 9, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare bacterial and eukaryotic flagella and distinguish ciliary from flagellar beating.
+- Explain how dynein, ATP, and microtubule doublets produce bending.
+- Relate plant cell walls and the animal extracellular matrix to cell support and movement.
+
+@citation
+
+OpenStax, _Biology 2e_, section 4.5.
 
 === layout: section
 
@@ -18,173 +32,125 @@ color-theme: genetics
 
 === layout: section
 
-# What are the two types cellular structures that allow cells to &#8220;swim&#8221; or move?
+# Which Structures Let Cells Move?
 
 === layout: one-panel
 
-# *Cell movement*
+# *Cilia and Flagella*
 
 @body
 
-- *Cilia and Flagella*
-- Microtubules control the beating of *cilia* and *flagella*, locomotor appendages of some cells
-- Cilia and flagella differ in their beating patterns
+- Cilia and flagella are locomotor appendages of some cells.
+- Eukaryotic cilia and flagella contain microtubules.
+- Typical motile cilia and eukaryotic flagella have nine outer microtubule doublets around a central pair (a 9 + 2 array).
+- Their beating patterns differ.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Section 4.5, "The Cytoskeleton".
+
+@speaker-notes
+
+Lecture 07B introduced microtubules as cytoskeletal tracks and motor proteins as partners. This deck follows that support with movement; Lecture 07D takes up intercellular junctions.
 
 === layout: one-panel
 
-# *Flagellum*
+# *Bacterial and Eukaryotic Flagella*
 
 @body
 
-- Bacteria flagellum
-  - Has the circular motor
-- Eukaryotic flagellum
-  - Use dynein and microtubules
-  - Similar to cilia in structure
+- A bacterial flagellum rotates from a motor embedded in the cell envelope.
+- A eukaryotic flagellum bends as dynein acts on microtubule doublets.
+- Eukaryotic flagella share their core structure with cilia.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Keep the two systems distinct: the bacterial rotary motor is not a dynein motor, and a bacterial flagellum is not the eukaryotic 9 + 2 appendage.
 
-@body
+=== layout: big-image
 
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
+@image
 
-![Slide image 1](assets/lect07c-cells_5-motion/image_001.jpg)
+![Prokaryotic cell with long flagellum and shorter pili labeled](assets/lect07c-cells_5-motion/openstax-4-5.jpg)
 
-- chromosome
-- (nucleoid region)
+@caption
 
-- ribosomes
+*A Generalized Prokaryotic Cell.* Which labeled appendage rotates to propel the cell: the long flagellum or the shorter pili?
 
-- food granule
+@citation
 
-- prokaryotic
-- flagellum
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-- cytoplasm
+@speaker-notes
 
-- cell wall
+The long flagellum rotates to propel the cell; the shorter pili do not act as rotary propellers.
 
-- plasma membrane
+=== layout: big-image
 
-=== layout: one-panel
-@replaceme
+@image
 
+![Bacterial flagellum structure](assets/lect07c-cells_5-motion/figure-page-07.svg)
 
-@body
+@caption
 
-![Slide image 2](assets/lect07c-cells_5-motion/image_002.jpg)
-
-- *Flagellum*
-
-- *Filament*
-
-- *Hook*
-
-- *Basal apparatus*
-
-- *Cell wall*
-
-- *Plasma*
-- *membrane*
-
-- *50 nm*
-
-- Fig. 27-6
+*Bacterial Flagellum.* Scale: 50 nm.
 
 === layout: section
 
-# Eukaryotic Flagellum
+# Eukaryotic Flagella
 
-=== layout: stacked-panels
-@replaceme
+=== layout: big-image
 
+@image
 
-@top
+![Sperm flagellum and continuous propulsion](assets/lect07c-cells_5-motion/figure-page-09.svg)
 
-![Slide image 3](assets/lect07c-cells_5-motion/image_003.jpg)
+@caption
 
-- direction of locomotion
-
-- flagellum of
-- human sperm
-
-- propulsion of fluid
-
-- continuous propulsion
-
-- *Flagellum*
-
-@bottom
-
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
+*Eukaryotic Flagellum.* A human sperm's flagellum bends along its length to propel the cell through surrounding fluid.
 
 === layout: section
 
-# Eukaryotic Cilia
+# Cilia and Flagella Beat Differently
+
+=== layout: big-image
+
+@image
+
+![Flagellar and ciliary beating patterns](assets/lect07c-cells_5-motion/figure-page-11.svg)
+
+@caption
+
+*Two Beating Patterns.* Flagella bend along their length as a cell swims; cilia use power and recovery strokes to move a cell or fluid. Scale bars: 5 micrometers and 15 micrometers.
+
+@speaker-notes
+
+Have students track the organism or surrounding fluid. A flagellum bends along its length to propel a cell; cilia coordinate power and recovery strokes to move a cell or fluid.
+
+=== layout: big-image
+
+@image
+
+![Ciliary propulsion of fluid](assets/lect07c-cells_5-motion/figure-page-12.svg)
+
+@caption
+
+*Ciliary and Flagellar Motion.* The figure shows a cilium's power and return strokes, propulsion of fluid, and cilia lining the trachea.
+
+=== layout: big-image
+
+@image
+
+![Cilia lining the upper respiratory tract](assets/lect07c-cells_5-motion/image_006.jpg)
+
+@caption
+
+Cilia lining the upper respiratory tract.
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 4](assets/lect07c-cells_5-motion/image_004.jpg)
-
-- Fig. 6-23
-
-- *5 &#181;m*
-
-- *Direction of swimming*
-
-- *(a) Motion of flagella*
-
-- *Direction of organism&#8217;s movement*
-
-- *Power stroke*
-
-- *Recovery stroke*
-
-- *(b) Motion of cilia*
-
-- *15 &#181;m*
-
-=== layout: stacked-panels
-@replaceme
-
-
-@top
-
-![Slide image 5](assets/lect07c-cells_5-motion/image_005.jpg)
-
-- propulsion of fluid
-
-- power stroke
-
-- plasma membrane
-
-- return stroke
-
-- cilia lining
-- trachea
-
-- *Cilium*
-
-- *Flagellum*
-
-@bottom
-
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
-
-=== layout: one-panel
-@replaceme
-
-# *Cell Movement\: Cilia*
+# *Cilia Move Cells and Fluids*
 
 @body
-
-![Slide image 6](assets/lect07c-cells_5-motion/image_006.jpg)
 
 - Cilia are shorter extensions that look like hairs or eyelashes
   - cilia line the upper respiratory tract, moving mucus upward and sweeping out debris and pathogens
@@ -196,73 +162,78 @@ color-theme: genetics
 
 @body
 
-![Slide image 7](assets/lect07c-cells_5-motion/image_007.png)
+![Flagellar propeller-like motion compared with ciliary back-and-forth beating](assets/lect07c-cells_5-motion/image_007.png)
 
 === layout: section
 
-# How is this movement generated by molecules?
+# How Do Molecular Motors Bend Cilia and Flagella?
+
+=== layout: big-image
+
+@image
+
+![ATP-powered dynein movement between microtubule doublets](assets/lect07c-cells_5-motion/figure-page-16.svg)
+
+@caption
+
+*Unrestrained Dynein Movement.* ATP powers dynein movement between adjacent microtubule doublets. The diagram shows sliding when the doublets are free to move.
+
+@speaker-notes
+
+Use the historical Pearson motor figure as a model to inspect. Its arrows show dynein-driven sliding when doublets are free to move; the next view adds constraints. Ask students to predict the effect of cross-links and anchorage before revealing it.
+
+=== layout: two-panels
+
+# *Predict: Sliding or Bending?*
+
+@left
+
+![ATP-powered dynein movement between microtubule doublets](assets/lect07c-cells_5-motion/figure-page-16.svg)
+
+@right
+
+- Sketch both tracks and the direction of sliding.
+- Now link the doublets and anchor the base. What will ATP-powered dynein do to the tip? Draw and explain (45 s).
+- Compare, then revise (45 s). Keep the first sketch to test your model.
+
+@speaker-notes
+
+Give 45 seconds to sketch and write, then 45 seconds for pairs to compare and revise. Keep attention on relative sliding, constraints, and the predicted bend; do not ask students to infer an unsupported left/right direction from the old two-dimensional drawing.
 
 === layout: one-panel
-@replaceme
 
+# *Dynein Bends Eukaryotic Cilia and Flagella*
 
 @body
 
-![Slide image 8](assets/lect07c-cells_5-motion/image_008.jpg)
+- Dynein arms use ATP to alternately grab, move, and release an adjacent microtubule doublet.
+- The microtubule doublets are the structural tracks; dynein is the motor; ATP supplies energy.
+- Cross-links limit sliding, and anchorage at the base helps convert sliding into bending.
+- The resulting bends can travel as a wave along a flagellum or cilium.
 
-- Fig. 6-25a
+@speaker-notes
 
-- *Microtubule doublets*
-
-- *Dynein protein*
-
-- *(a) Effect of unrestrained dynein movement*
-
-- *ATP*
+Feedback: in the first model, unconstrained doublets slide. With cross-links and basal anchorage, they cannot slide freely, so dynein-driven displacement bends the pair. The original figure's arrows show one local bending step; when the wave view appears, point to the anchored pair and trace the wave along the appendage.
 
 === layout: one-panel
 
-# *Dynein*
-
 @body
 
-- How dynein &#8220;walking&#8221; moves flagella and cilia\:
-  - Dynein arms alternately grab, move, and release the outer microtubules
-  - Protein cross-links limit sliding
-  - Forces exerted by dynein arms cause doublets to curve, bending the cilium or flagellum
+![Cross-linking proteins and anchorage turn sliding into bending](assets/lect07c-cells_5-motion/image_009.jpg)
 
-=== layout: one-panel
+@speaker-notes
 
+This original diagram makes the model contrast visible: isolated doublets slide, while doublets in an anchored flagellum bend. Do not imply that ATP itself is the motor.
 
-@body
+=== layout: big-image
 
-![Slide image 9](assets/lect07c-cells_5-motion/image_009.jpg)
+@image
 
-=== layout: one-panel
-@replaceme
+![Cross-linked microtubule doublets bend in a wave](assets/lect07c-cells_5-motion/figure-page-19.svg)
 
+@caption
 
-@body
-
-![Slide image 10](assets/lect07c-cells_5-motion/image_010.jpg)
-
-- Fig. 6-25b
-
-- *Cross-linking proteins inside outer doublets*
-
-- *Anchorage in cell*
-
-- *ATP*
-
-- *(b) Effect of cross-linking proteins*
-
-- *(c) Wavelike motion*
-
-- *1*
-
-- *3*
-
-- *2*
+*Cross-Links and Anchorage.* ATP-powered dynein acts between outer doublets. Cross-linking proteins and anchorage limit sliding, allowing the doublets to bend; coordinated bends form a wave.
 
 === layout: multiple-choice
 hidden: true
@@ -299,11 +270,11 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 
 === layout: section
 
-# Part 5\: Cell Membrane
+# Extracellular Structures
 
 === layout: one-panel
 
-# *Extracellular components*
+# *Extracellular Components*
 
 @body
 
@@ -311,7 +282,7 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 - These extracellular structures include\:
   - Cell walls of plants
   - The extracellular matrix (ECM) of animal cells
-  - Intercellular junctions
+  - Intercellular junctions, covered in Lecture 07D
 
 === layout: section
 
@@ -328,33 +299,19 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 - The cell wall protects the plant cell, maintains its shape, and prevents excessive uptake of water
   - Plant cell walls are made of cellulose fibers embedded in other polysaccharides and protein
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Plant cell wall layers and plasmodesmata](assets/lect07c-cells_5-motion/figure-page-25.svg)
 
-![Slide image 11](assets/lect07c-cells_5-motion/image_011.jpg)
+@caption
 
-- Fig. 6-28
+*Plant Cell Wall Layers.* The secondary wall lies inside the primary wall; the middle lamella lies between neighboring primary walls; plasmodesmata pass through adjacent walls. The plasma membrane lines the inner boundary, with cytosol and central vacuole inside. Scale: 1 micrometer.
 
-- *Secondary cell wall*
+@speaker-notes
 
-- *Primary cell wall*
-
-- *Middle lamella*
-
-- *Central vacuole*
-
-- *Cytosol*
-
-- *Plasma membrane*
-
-- *Plant cell walls*
-
-- *Plasmodesmata*
-
-- *1 &#181;m*
+The original Pearson figure is intact. The caption restores the relationships from the extracted labels in readable text.
 
 === layout: one-panel
 
@@ -373,16 +330,17 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 
 @body
 
-![Slide image 12](assets/lect07c-cells_5-motion/image_012.jpg)
+![Cutaway diagram shows cellulose microfibrils crossing within primary walls, with a pectin-rich middle lamella between adjacent walls](assets/lect07c-cells_5-motion/image_012.jpg)
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Mature cell walls consist of multiple layers](assets/lect07c-cells_5-motion/image_013.jpg)
 
-![Slide image 13](assets/lect07c-cells_5-motion/image_013.jpg)
+@caption
 
-- Figure 21.28\: Mature cell walls consist of multiple layers.
+Mature cell walls consist of multiple layers.
 
 === layout: section
 
@@ -397,15 +355,15 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 - Animal cells lack cell walls but are covered by an elaborate *extracellular matrix (ECM)*
 - The ECM is made up of glycoproteins such as *collagen*, *proteoglycans*, and *fibronectin*
 - ECM proteins bind to receptor proteins in the plasma membrane called *integrins*
-- Functions of the ECM\:
-  - Support
-  - Adhesion
-  - Movement
-  - Regulation
+- Functions of the ECM: support, adhesion, movement, and regulation.
+
+@speaker-notes
+
+This is the extracellular support and adhesion material. Intercellular junction types and their cell-to-cell connections are the focus of Lecture 07D.
 
 === layout: one-panel
 
-# *Three classes of ECM molecules*
+# *Three Classes of ECM Molecules*
 
 @body
 
@@ -414,57 +372,70 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
   - 2. Protein-polysaccharide complexes, proteoglycans, that provide the matrix
   - 3. Adhesive _glycoproteins_, _fibronectins_ and _lamins_, that allow cells to attach to the matrix
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Extracellular matrix connected to cell membrane and microfilaments](assets/lect07c-cells_5-motion/figure-page-32.svg)
 
-![Slide image 14](assets/lect07c-cells_5-motion/image_014.jpg)
+@caption
 
-- *Collagen*
+*ECM Connects Outside and Inside the Cell.* Collagen, fibronectin, and proteoglycan complexes form the extracellular matrix. Integrins cross the plasma membrane and connect the matrix to cytoskeletal microfilaments inside the cell.
 
-- *Fibronectin*
+@speaker-notes
 
-- *Plasma membrane*
+Point from extracellular fluid through the membrane to the cytoplasm. This slide stays with matrix-to-cell support; the next lecture treats connections between neighboring cells.
 
-- *Proteoglycan complex*
+=== layout: big-image
 
-- *Integrins*
+@image
 
-- *CYTOPLASM*
+![Proteoglycan molecule and proteoglycan complex](assets/lect07c-cells_5-motion/figure-page-33.svg)
 
-- *Micro-filaments*
+@caption
 
-- *EXTRACELLULAR FLUID*
+*A Proteoglycan Complex.* A core protein carries attached carbohydrate chains. A proteoglycan molecule combines the core protein and carbohydrates; multiple molecules associate with a polysaccharide molecule to form a larger complex.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Trace the diagram from one proteoglycan molecule to the larger complex. The original Pearson figure remains the visual anchor; its copyright line is embedded in the image.
 
-@body
+=== layout: big-image
 
-![Slide image 15](assets/lect07c-cells_5-motion/image_015.jpg)
+@image
 
-- *Polysaccharide molecule*
+![Molecular network of the basement membrane](assets/lect07c-cells_5-motion/figure-page-34.svg)
 
-- *Carbohydrates*
+@caption
 
-- *Core*
-- *protein*
-
-- *Proteoglycan molecule*
-
-- *Proteoglycan complex*
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 16](assets/lect07c-cells_5-motion/image_016.jpg)
+*The Basement Membrane.* The diagram shows type IV collagen, laminin, nidogen, perlecan, and integrin at the plasma membrane. Source: _Molecular Biology of the Cell_, 4th Edition.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# *Summary: Movement and Extracellular Support*
+
+@body
+
+- Bacterial flagella rotate; eukaryotic cilia and flagella bend.
+- Dynein uses ATP to move along microtubule doublets. Cross-links and basal anchorage help convert sliding into bending.
+- Cilia beat in coordinated strokes; flagella bend along their length.
+- Plant cell walls support and protect cells. Animal ECM molecules connect through integrins to cell surfaces and the cytoskeleton.
+- Intercellular junctions are the next topic in Lecture 07D.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Distinguish the rotary bacterial flagellum from the bending eukaryotic flagellum and cilium.
+- Track the roles: microtubule doublets are the structural tracks, dynein is the motor, and ATP supplies energy.
+- Cell walls and the ECM provide extracellular support; junctions connect neighboring cells.
+
+=== layout: theend
 
 # THE END

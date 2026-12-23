@@ -6,11 +6,29 @@ color-theme: genetics
 
 ## Genome Sizes
 
-## Chapter 16
+## Chapter 17
 
 ## Dr. Neil Voss
 
 ## March 30, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Distinguish chromosome number, DNA amount, and protein-coding gene count.
+- Use organism data to test whether a larger genome necessarily has more genes.
+- Explain why genome size and gene count alone do not rank biological complexity.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 17.2-17.3 for context and section 17.5 for protein sets.
+
+=== layout: section
+
+# One Genome, Several Measures
 
 === layout: section
 
@@ -27,13 +45,13 @@ color-theme: genetics
 @left
 
 - A genome is an [*organism's complete set of DNA*]{underline=true}
-  - including all of its genes.
-- In humans, a copy of the entire genome is contained in all cells that have a nucleus.
-  - In theory, each genome contains all of the information needed to build and maintain that organism.
+  - including genes and noncoding DNA.
+- Most nucleated human body cells contain a diploid set of nuclear DNA; mature red blood cells have no nucleus.
+- A cell uses only some of the DNA instructions available in its genome.
 
 @right
 
-![Slide image 1](assets/lect17b-genome_sizes/image_001.png)
+![Colored DNA letters fill a dense field, illustrating the information carried in a genome](assets/lect17b-genome_sizes/image_001.png)
 
 === layout: section
 
@@ -74,12 +92,11 @@ How many chromosomes do humans have in diploid cells?
 - E. Mouse
 - F. Rice
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Number of Chromosomes*
 
-@body
+@left
 
 - [E. coli\: 1]{color=gray}
 - Fruit fly\: 8
@@ -87,11 +104,17 @@ How many chromosomes do humans have in diploid cells?
 - Rice\: 24
 - [S. cerevisiae (yeast)\: 32]{color=gray}
 - Mouse\: 40
+
+@right
+
 - Human\: 46
-- [Monkeys, Great Apes\: 48]{color=gray}
+- Chimpanzee\: 48
 - Zebrafish\: 50
 - Chicken\: 78
-- [Carp\: 104]{color=gray}
+- Crucian carp\: 100
+
+@speaker-notes
+These are chromosome counts per cell. E. coli has one chromosome; the eukaryotic counts shown here are diploid counts. The old course list said "Carp: 104" without naming a species; carp counts vary by species. Crucian carp has 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
 
 === layout: one-panel
 
@@ -105,11 +128,14 @@ How many chromosomes do humans have in diploid cells?
 - Dolphin, Rabbit\: 44
 - Tobacco\: 48
 - Dog\: 78
-- Carp\: 104
+- Crucian carp\: 100
+
+@speaker-notes
+The earlier course list said "Carp: 104" without naming a species. Carp chromosome counts vary by species; this entry names crucian carp, with 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
 
 === layout: section
 
-# Name the Five Great Apes (Hominidae taxonomic family)
+# Name the Five Great Ape Groups (Hominidae)
 
 === layout: two-panels
 
@@ -125,7 +151,7 @@ How many chromosomes do humans have in diploid cells?
 
 @right
 
-![Slide image 2](assets/lect17b-genome_sizes/image_002.png)
+![A branching primate diagram links ape groups with photographs and ancestral illustrations](assets/lect17b-genome_sizes/image_002.png)
 
 === layout: two-panels
 
@@ -143,39 +169,41 @@ How many chromosomes do humans have in diploid cells?
 
 @right
 
-![Slide image 3](assets/lect17b-genome_sizes/image_003.png)
+![Gorilla and bonobo photographs sit above branching lines leading toward hominin illustrations](assets/lect17b-genome_sizes/image_003.png)
+
+=== layout: two-panels
+# *Human Chromosome 2 Fusion*
+
+@left
+
+![A chromosome diagram shows two ancestral arms joining, followed by centromere inactivation](assets/lect17b-genome_sizes/image_004.jpg)
+
+@right
+
+- Human chromosome 2 formed by fusion of two ancestral ape chromosomes.
+- Telomere-like repeat sequences remain near the fusion site inside chromosome 2.
+- Chimpanzees and gorillas have 48 chromosomes.
+
+@speaker-notes
+Telomere-like repeat sequences at an internal site support the chromosome-fusion explanation. See https://pubmed.ncbi.nlm.nih.gov/1924367/.
 
 === layout: one-panel
-@replaceme
+
+# *Can This Map Establish a Neanderthal Karyotype?*
+
+@body
+
+![A chromosome ideogram displays banded chromosomes with colored variant markers and a legend](assets/lect17b-genome_sizes/image_005.png)
+
+@speaker-notes
+No. This is an ideogram of chromosomes 1-22, X, and Y with marked variants; it does not show observed Neanderthal chromosome pairs and cannot establish a Neanderthal karyotype by itself.
+
+=== layout: one-panel
 
 
 @body
 
-![Slide image 4](assets/lect17b-genome_sizes/image_004.jpg)
-
-- Genetically unstable
-
-- Chimpanzee
-- Gorilla &#8211; have
-- 48 chromosomes
-
-- *The proposed mechanism for the creation of the long human chromosome 2 by fusion of two shorter chromosomes*
-
-=== layout: one-panel
-@replaceme
-
-# *Neanderthal Karyotype*
-
-@body
-
-![Slide image 5](assets/lect17b-genome_sizes/image_005.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 6](assets/lect17b-genome_sizes/image_006.jpg)
+![Side-by-side chromosome illustrations compare colored band patterns across two mammals](assets/lect17b-genome_sizes/image_006.jpg)
 
 === layout: two-panels
 
@@ -183,31 +211,36 @@ How many chromosomes do humans have in diploid cells?
 
 @left
 
-![Slide image 7](assets/lect17b-genome_sizes/image_007.png)
+![Dark ants move among pale stones and coarse grit](assets/lect17b-genome_sizes/image_007.png)
 
 @right
 
 - A species of bull ant that is native to Australia.
-- Fewest known chromosomes
-  - Females have two chromosomes (diploid)
-  - Male have only one (haploid)
-  - (XO system)
+- Females have one chromosome pair (two chromosomes; diploid).
+- Males have one chromosome (haploid).
+- This is haplodiploidy, not an XO sex-chromosome system.
+
+@speaker-notes
+The jack jumper ant has one chromosome pair in females and one chromosome in haploid males. This pattern reflects haplodiploidy, not XO. See https://pubmed.ncbi.nlm.nih.gov/17839565/.
 
 === layout: two-panels
 
-# *_Adder's tongue fern_*
+# *_Adder's Tongue Fern: An Exceptional Count_*
 
 @left
 
-![Slide image 8](assets/lect17b-genome_sizes/image_008.png)
+![A tall cluster of narrow green stems rises above broad leaves](assets/lect17b-genome_sizes/image_008.png)
 
 @right
 
-- Most known chromosomes
+- An exceptional chromosome count
 - Adders-tongue
 - Ophioglossum reticulatum
 - Fern with a stalk is thought to resemble a snake's tongue
 - Has about 1260 chromosomes in its diploid cells
+
+@speaker-notes
+Ophioglossum reticulatum is listed at about 1,260 chromosomes; present this as an exceptional count, not a world record. See https://gd.eppo.int/taxon/OPGRE.
 
 === layout: section
 
@@ -215,7 +248,7 @@ How many chromosomes do humans have in diploid cells?
 
 === layout: two-panels
 
-# *First Genome in 1995*
+# *First Free-Living Bacterial Genome (1995)*
 
 @left
 
@@ -225,20 +258,20 @@ How many chromosomes do humans have in diploid cells?
 
 @right
 
-![Slide image 9](assets/lect17b-genome_sizes/image_009.png)
+![A false-color micrograph shows bright rod-shaped bacteria against a dark field](assets/lect17b-genome_sizes/image_009.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 10](assets/lect17b-genome_sizes/image_010.jpg)
+![A horizontal timeline marks genome sequencing milestones across several years](assets/lect17b-genome_sizes/image_010.jpg)
 
 === layout: multiple-choice
 
 @question
 
-About how many base pairs does a human genome have?
+About how many base pairs are in one haploid copy of a human genome?
 
 - A) 3 million
 - B) 30 million
@@ -278,38 +311,42 @@ About how many base pairs does a human genome have?
 - E. Mouse
 - F. Rice
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Results*
+# *Haploid Genome Size*
 
-@body
+@left
 
-- [E. coli\: 4.6Mb]{color=gray}
-- [S. cerevisiae (yeast)\: 12.2Mb]{color=gray}
-- Fruit fly\: 165Mb
-- Rice\: 420Mb
-- Chicken\: 1,126Mb
-- Zebrafish\: 1,400Mb
-- Corn\: 2,300Mb
-- Mouse\: 2,640Mb
-- Humans\: 3,080Mb
-- [Lungfish\: 1,300,000Mb!!!]{color=gray}
-- Mb = millions of base pairs
+- [E. coli\: 4.6 Mbp]{color=gray}
+- [S. cerevisiae (yeast)\: 12.2 Mbp]{color=gray}
+- Fruit fly\: 165 Mbp
+- Rice\: 420 Mbp
+- Chicken\: 1,126 Mbp
 
-=== layout: one-panel
+@right
 
+- Zebrafish\: 1,400 Mbp
+- Corn\: 2,300 Mbp
+- Mouse\: 2,640 Mbp
+- Humans\: 3,080 Mbp
+- South American lungfish\: about 91,000 Mbp (about 91 Gbp)
 
-@body
-
-![Slide image 11](assets/lect17b-genome_sizes/image_011.png)
+@speaker-notes
+The values compare one haploid genome copy. The South American lungfish estimate is about 91,000 Mbp, or 91 Gbp. See https://www.nature.com/articles/s41586-024-07830-1.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect17b-genome_sizes/image_012.png)
+![A large fish rests on gravel in an aquarium, viewed from above](assets/lect17b-genome_sizes/image_011.png)
+
+=== layout: one-panel
+
+
+@body
+
+![A horizontal scale places black range bars beside organism category labels](assets/lect17b-genome_sizes/image_012.png)
 
 === layout: two-panels
 
@@ -317,50 +354,57 @@ About how many base pairs does a human genome have?
 
 @left
 
-- One of the most interesting projects in modern genetics was the sequencing of the entire human genome
-  - A genome is the complete set of genes (and alleles) in a certain organism
-- The Human Genome Project, begun in 1989 and essentially finished in 2003, was a massive research undertaking
+- The Human Genome Project sequenced and analyzed human DNA.
+- The Human Genome Project began in October 1990; in April 2003 it announced a nearly complete human reference sequence.
 
 @right
 
-![Slide image 13](assets/lect17b-genome_sizes/image_013.png)
+![A nature journal cover combines large lettering with a collage of human faces](assets/lect17b-genome_sizes/image_013.png)
+
+=== layout: one-panel
+
+# *Genome Sequence History: Early Milestones*
+
+@body
+
+- 1976 &#8211; Phage MS2 &#8211; 3.5 kbp
+- 1995 &#8211; *Haemophilus influenzae* &#8211; 1.8 Mbp
+- 1996 &#8211; *Saccharomyces cerevisiae* &#8211; 12.1 Mbp
+- 1998 &#8211; *Caenorhabditis elegans* &#8211; 100 Mbp
 
 === layout: two-panels
-@replaceme
 
-# *Genome Sequence History*
+# *Genome Sequence History: Larger Genomes*
 
 @left
 
-- 1976 &#8211; Phage MS2 &#8211; 3.5 kbp
-- 1995 &#8211; H. influenza &#8211; 1.8 Mbp
-- 1996 &#8211; S. cerevisiae &#8211; 12.1 Mbp
-- 1998 &#8211; C. elegans &#8211; 100 Mbp
-- 2000 &#8211; Arabidopsis &#8211; 119 Mbp
-- 2000 &#8211; Drosophila &#8211; 165 Mbp
+- 2000 &#8211; *Arabidopsis* &#8211; 119 Mbp
+- 2000 &#8211; *Drosophila* &#8211; 165 Mbp
 - 2003 &#8211; Human &#8211; 3.2 Gbp
 - 2005 &#8211; Rice &#8211; 430 Mbp
 - 2009 &#8211; Corn &#8211; 2.3 Gbp
-- 2014 &#8211; Pine tree &#8211; 21 Gbp
-  - 82% duplicated
-- TBD &#8211; Japanese canopy plant &#8211; 150 Gbp
+- 2014 &#8211; Loblolly pine &#8211; 21 Gbp (82% repeats)
+- 2010 estimate &#8211; *Paris japonica* &#8211; 149 Gbp
 
 @right
 
-![Slide image 14](assets/lect17b-genome_sizes/image_014.png)
+![A pale flower opens against broad dark green leaves](assets/lect17b-genome_sizes/image_014.png)
+
+@speaker-notes
+The loblolly pine value is from a 2014 genome assembly, with about 82% repetitive DNA. The 149 Gbp value for *Paris japonica* is a 2010 genome-size estimate, not an assembled genome.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 15](assets/lect17b-genome_sizes/image_015.jpg)
+![A reference table aligns organism names with genome sizes and chromosome counts](assets/lect17b-genome_sizes/image_015.jpg)
 
 === layout: multiple-choice
 
 @question
 
-What percentage of DNA do all humans identically share?
+About what fraction of single-base positions are the same between two human genomes?
 
 - A) 60%
 - B) 75%
@@ -377,54 +421,56 @@ What percentage of DNA do all humans identically share?
 
 @left
 
-![Slide image 16](assets/lect17b-genome_sizes/image_016.png)
+![Human silhouettes align with DNA strand diagrams, each highlighting a base position](assets/lect17b-genome_sizes/image_016.png)
 
 @right
 
-- DNA services analyze highly variable regions
-- Focus on SNPs (single nucleotide polymorphisms)
-  - Human nucleotide diversity\: 0.1%
-  - 1% with meaningful differences
-  - \~30,000 critical letters
-- Checks disease-associated DNA letters
-- 23andMe sequences 650k SNPs
+- Human pairs match at about 99.9% of single-base positions.
+- Including larger variants, a genome averages about 99.6% identity to the reference.
+- This report checked about 650,000 selected SNPs.
+
+@speaker-notes
+
+The 99.9% figure compares single-base positions between people. The 99.6% figure includes structural variation and uses a different comparison and denominator: identity to a reference sequence. Genotyping checks selected variants; sequencing reads DNA across regions or genomes. The historical 23andMe report genotyped about 650,000 selected SNPs; it did not sequence the whole genome.
 
 === layout: one-panel
 
-# *Genetic Similarities of Humans*
+# *Cross-species percentages depend on what's compared*
 
 @body
 
-![Slide image 17](assets/lect17b-genome_sizes/image_017.png)
+![A collage of organisms and a child surrounds a question about shared genes](assets/lect17b-genome_sizes/image_017.png)
+
+@speaker-notes
+The retained historical graphic labels its percentages as the fraction of genes shared across species. Its comparison method and source are not specified here; do not treat these values as whole-genome sequence identity or compare them directly with the human-human percentages on slides 34-35.
 
 === layout: two-panels
 
-# *Personal Genome Sequencing*
+# *Historical consumer DNA testing: selected-marker genotyping*
 
 @left
 
-![Slide image 18](assets/lect17b-genome_sizes/image_018.png)
+![A person holds a collection tube near their mouth in a consumer testing advertisement](assets/lect17b-genome_sizes/image_018.png)
 
 @right
 
-- Fill a cup with spit and send off the sample
+- This historical consumer-testing example used a saliva sample to genotype selected markers; it was not whole-genome sequencing.
 
 === layout: section
 
 # Dr. Voss Navigenics DNA analysis circa 2009
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A report interface shows color-coded topic cards arranged in a grid](assets/lect17b-genome_sizes/image_019.png)
 
-![Slide image 19](assets/lect17b-genome_sizes/image_019.png)
+![A highlighted report card uses arrows to mark a heading and two comparison rows](assets/lect17b-genome_sizes/image_020.png)
+
+@right
 
 - *Dr. Voss' Genome*
-
-![Slide image 20](assets/lect17b-genome_sizes/image_020.png)
-
 - Atrial fibrillation = abnormal heart rhythm
 
 === layout: section
@@ -437,52 +483,44 @@ What percentage of DNA do all humans identically share?
 
 @body
 
-![Slide image 21](assets/lect17b-genome_sizes/image_021.png)
+![A consumer genetics webpage shows a compact results table with expandable explanation rows](assets/lect17b-genome_sizes/image_021.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 22](assets/lect17b-genome_sizes/image_022.png)
+![A report page organizes topic headings, explanatory text, and aligned status entries](assets/lect17b-genome_sizes/image_022.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 23](assets/lect17b-genome_sizes/image_023.png)
+![A report page lists trait headings in one column with summary entries aligned opposite](assets/lect17b-genome_sizes/image_023.png)
 
 === layout: one-panel
-@replaceme
 
 # *Raw SNP Data Download*
 
 @body
 
-![Slide image 24](assets/lect17b-genome_sizes/image_024.png)
+![A plain-text download preview has introductory notes followed by aligned data columns](assets/lect17b-genome_sizes/image_024.png)
 
-=== layout: two-plus-one-panels
+=== layout: two-panels
 
 # *SNP rs2802292*
 
-@top-left
+@left
 
-- A study of 5 genes in 3,741 Japanese men
-  - some of whom lived significantly longer than average (centarians)
-- concluded that the FOXO3 gene harbors several SNPs linked to longevity, including this SNP, rs2802292
-  - as well as rs2764264 and rs13217795.
-
-@bottom-left
-
+- Willcox et al. (2008) tested five candidate genes in a Japanese-ancestry cohort.
+- The study compared 213 long-lived people with 402 controls; FOXO3 variants were associated with longevity, not destiny.
 - [https\://www.snpedia.com/index.php/Rs2802292](https://www.snpedia.com/index.php/Rs2802292)
+- 23andMe for Dr. Voss\: G;T
 
 @right
 
-![Slide image 25](assets/lect17b-genome_sizes/image_025.png)
-
-- 23andMe for
-- Dr. Voss\: G;T
+![A report table uses color-coded rows and columns with a shaded central result column](assets/lect17b-genome_sizes/image_025.png)
 
 === layout: two-panels
 
@@ -495,42 +533,33 @@ What percentage of DNA do all humans identically share?
 
 @right
 
-![Slide image 26](assets/lect17b-genome_sizes/image_026.png)
+![An analysis report presents stacked bordered entries with short headings and explanatory paragraphs](assets/lect17b-genome_sizes/image_026.png)
 
 === layout: section
 
 # Number of Genes
 
-=== layout: two-over-one-panels
-@replaceme
+=== layout: two-panels
 
 # *Minimal Organism*
 
-@top-left
+@left
 
-- _Mycoplasma laboratorium_
-  - Major milestone in synthetic biology
-  - Partially synthetic, minimal genome bacterium
-  - Creation cost\: \$40 million, 20 scientists, over a decade
-  - JCVI-syn3.0\: 531,560 base pairs, 473 genes
-  - 149 genes with unknown function
-  - Announcement date\: March 24, 2016
+- March 24, 2016 &#8211; JCVI-syn3.0: partially synthetic cell with a reduced genome
+- Reported genome: 531,560 base pairs; 473 genes, including 149 of unknown function
 
-@top-right
+@right
 
-![Slide image 27](assets/lect17b-genome_sizes/image_027.png)
+![A spherical cluster of small pale cells floats against a blue background](assets/lect17b-genome_sizes/image_027.png)
 
-@bottom
-
-- [http\://astrobiology.com/2016/03/first-minimal-synthetic-bacterial-cell.html](http://astrobiology.com/2016/03/first-minimal-synthetic-bacterial-cell.html)
-
-- [https\://en.wikipedia.org/wiki/Mycoplasma\_laboratorium](https://en.wikipedia.org/wiki/Mycoplasma_laboratorium)
+@speaker-notes
+_Mycoplasma laboratorium_ was the project name used for a minimal-cell effort. The primary historical account reports over a decade of work by 20 scientists and a cost of $40 million; these are historical account figures, not independently verified here. See https://www.jcvi.org/research/first-minimal-synthetic-bacterial-cell.
 
 === layout: multiple-choice
 
 @question
 
-Scientists now think humans have how many protein-encoding genes\:
+Which range includes the historical human protein-coding gene estimates used in this lecture?
 
 - A. Fewer than 15,000
 - B. 20,000 &#8211; 25,000
@@ -542,16 +571,26 @@ Scientists now think humans have how many protein-encoding genes\:
 
 [Answer\: B]{color=red}
 
+@speaker-notes
+The historical chart on slide 52 gives 22,333 human genes, while its accompanying course list says about 20,000. The historical table on slide 53 gives 20,338. These teaching sources differ; all three values fall in range B. They are historical estimates, not a current gene-count claim.
+
+=== layout: big-image
+
+@image
+
+![Historical estimates of human gene count from 1964 to 2009, alongside genome sequencing milestones](assets/lect17b-genome_sizes/image_028.png)
+
+@caption
+
+What changed in estimated human gene counts as evidence improved?
+
+@speaker-notes
+
+These are historical estimates that shifted as mapping and sequencing evidence improved. The estimates changed; human genome biology did not. The chart documents changing evidence and counts, not a changing number of genes in people.
+
 === layout: one-panel
 
-
-@body
-
-![Slide image 28](assets/lect17b-genome_sizes/image_028.png)
-
-=== layout: one-panel
-
-# *Which of the following organisms has the LARGEST number of GENES?*
+# *Which organism has the most protein-coding genes?*
 
 @body
 
@@ -563,18 +602,18 @@ Scientists now think humans have how many protein-encoding genes\:
 - F. Rice
 
 === layout: two-panels
-@replaceme
 
-# *Number of Genes*
+# *Two Sets of Gene Counts*
 
 @left
 
-![Slide image 29](assets/lect17b-genome_sizes/image_029.png)
+![A bar chart pairs organism icons with bars that increase from left to right](assets/lect17b-genome_sizes/image_029.png)
 
 @right
 
-- [E. coli\: 5,349]{color=#B2B2B2}
-- [Yeast\: 6,294]{color=#B2B2B2}
+- *Two estimates differ; use this list for the next comparison.*
+- E. coli\: 5,349
+- Yeast\: 6,294
 - Fruit fly\: 13,931
 - Chicken\: 19,113
 - Human\: 20,338
@@ -583,22 +622,70 @@ Scientists now think humans have how many protein-encoding genes\:
 - Rice\: 32,000
 - Corn\: 39,656
 
+@citation
+
+Spring 2024 BIOL 301 Lecture 17B, "Number of Genes" (slide 49).
+
 === layout: one-panel
 
+# *Test The Claim: More DNA Means More Genes*
 
 @body
 
-![Slide image 30](assets/lect17b-genome_sizes/image_030.png)
+- Human: 3,080 Mbp and 20,338 genes
+- Corn: 2,300 Mbp and 39,656 genes
+- Rice: 420 Mbp and 32,000 genes
+- Choose one comparison. On paper or in a typed note, name the two rows and write one sentence judging the claim. Commit in 45 seconds so your first reasoning is visible.
+- Compare with a partner for 60 seconds. Revise your sentence in 20 seconds and mark what changed.
+
+@citation
+
+Spring 2024 BIOL 301 Lecture 17X, _Genome Size Spreadsheet_ (Sheet1; historical teaching data).
+
+@speaker-notes
+The local spreadsheet labels DNA amount as base pairs while its values are in millions; the adjacent results slide defines Mb as millions of base pairs. Say megabase pairs (Mbp). Ask students to use both measures rather than treating either as a complexity score. The values are the source's reported counts, not a current database update.
+
+=== layout: one-panel
+
+# *Feedback: Genome Size Does Not Set Gene Count*
+
+@body
+
+- Corn has less DNA than humans in this dataset (2,300 vs. 3,080 Mbp) but more listed genes (39,656 vs. 20,338).
+- Rice also has less DNA than humans (420 Mbp) and more listed genes (32,000).
+- These comparisons reject a simple rule that more DNA means more genes. They do not measure whole-organism complexity.
+- Protein-coding gene counts are approximate and do not measure all genes or protein diversity. OpenStax notes that cells in a multicellular organism share the genome while different tissues produce different protein sets; gene expression helps determine that difference.
+
+@citation
+
+OpenStax, Biology 2e, section 17.5 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+Have students point to the two values that support their conclusion. Accept a response that rejects the simple DNA-to-gene-count rule while limiting its claim to these data. Do not equate protein-coding gene count with total protein diversity or organismal complexity.
+
+=== layout: big-image
+
+@image
+
+![Historical teaching table of chromosome counts, DNA amounts, and gene counts for 17 organisms](assets/lect17b-genome_sizes/image_030.png)
+
+@caption
+
+Historical data. Read DNA values as millions of base pairs (Mbp). Give any pair where the organism with more DNA has fewer listed genes.
+
+@speaker-notes
+
+These are historical teaching values. The E. coli chromosome entry is a count of one chromosome, not a diploid count. The table lists E. coli at 6 Mbp, while slide 27 lists 4.6 Mbp; these reference values differ across sources, and the reason for the difference is not established here. The E. coli-human pair does not break the more-DNA, more-genes rule: humans have more DNA (3,080 Mbp) and more listed genes (20,338). Corn has less DNA than humans (2,300 vs. 3,080 Mbp) but more listed genes (39,656 vs. 20,338). Accept any justified pair from the table where the organism with more DNA has fewer listed genes; for example, chicken-rice (1,126 vs. 420 Mbp; 19,113 vs. 32,000 genes) or mouse-corn (2,640 vs. 2,300 Mbp; 22,612 vs. 39,656 genes). The DNA column is labeled "base pairs," but its values are in millions of base pairs (Mbp).
 
 === layout: section
 
-# Percent of Genome in Use
+# Protein-coding fraction of the human genome
 
 === layout: multiple-choice
 
 @question
 
-What percent of human DNA are genes, i.e., code for proteins
+About what fraction of human DNA is protein-coding sequence, in this historical estimate?
 
 - A) 1.5%
 - B) 5.1%
@@ -610,55 +697,65 @@ What percent of human DNA are genes, i.e., code for proteins
 [Answer\: A]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Human genome abundance of non-coding DNA*
 
 @body
 
-- 98.5% &#8220;junk&#8221; DNA
-- 1.5% protein-coding genes
+- Historical estimate: about 98.5% of human DNA is noncoding and about 1.5% is protein-coding sequence.
+- Noncoding means not directly protein-coding; it does not mean useless.
+- The 1.5% is a fraction of sequence, not the fraction of genes or of all functional DNA.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Human genome abundance of non-coding DNA*
+# *Historical estimates: categories of human DNA sequence*
 
-@body
+@left
 
 - 25.9% introns
-- 20.4% long interspersed nuclear elements \[LINES\]
+- 20.4% long interspersed nuclear elements \[LINEs\]
 - 13.1% short interspersed nuclear elements \[SINES\]
 - 11.6% miscellaneous unique sequences
 - 8.3% long terminal repeats \[LTR\] retrotransposons
+
+@right
+
 - 8% miscellaneous compacted DNA or heterochromatin
 - 5% segmental duplications
 - 3% simple sequence repeats
 - 2.9% DNA transposons
-- 1.5% protein-coding genes
+- 1.5% protein-coding sequence
 
-=== layout: one-panel
+@speaker-notes
+These are retained historical teaching estimates. The 1.5% value refers to protein-coding sequence, not the fraction of genes or the fraction of all functional DNA. Category labels and boundaries depend on the source and definitions; alternate groupings can report different percentages. The source for this particular breakdown is not identified in the retained slide material.
 
+=== layout: big-image
 
-@body
+@image
 
-![Slide image 31](assets/lect17b-genome_sizes/image_031.jpg)
+![Historical pie chart of human DNA categories: 45% transposons, 20.7% other intergenic DNA, 5% large duplications, 3% simple repeats, 25% transcribed into RNA as end product, and 1.1%-1.4% translated into protein](assets/lect17b-genome_sizes/image_031.jpg)
+
+@caption
+
+This historical breakdown uses different categories and estimates 1.1%-1.4% as translated into protein. Compare it with the prior ~1.5% protein-coding sequence estimate.
+
+@speaker-notes
+This retained graphic presents an alternate historical grouping of genome-sequence categories. Its percentages use categories that differ from the preceding slide's list, so the two breakdowns are not directly interchangeable. Its 1.1%-1.4% label is a protein-translated fraction, distinct from the roughly 1.5% protein-coding sequence estimate.
 
 === layout: section
 
 # Summary
 
 === layout: one-panel
-@replaceme
 
 # *Summary*
 
 @body
 
 - [Complexity &#8800; # of Genes]{color=red}
-- More complex organisms do not always have larger genomes than simpler ones.
-  - Any given genome seems to contain more DNA than would be needed for the predicted gene number
-- Some closely related species exhibit divergent DNA contents.
+- Larger genomes do not always occur in more complex organisms.
+  - A genome can contain more DNA than predicted by its gene count.
+- Closely related species can differ in DNA content.
 
 === layout: one-panel
 
@@ -666,9 +763,19 @@ What percent of human DNA are genes, i.e., code for proteins
 
 @body
 
-![Slide image 32](assets/lect17b-genome_sizes/image_032.jpg)
+![A comparison table aligns organisms with columns for genome size, gene count, protein count, and shared protein families](assets/lect17b-genome_sizes/image_032.jpg)
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Chromosome number, DNA amount, and gene count describe different properties.
+- A larger genome does not necessarily contain more protein-coding genes.
+- Genome size and gene count do not, by themselves, measure biological complexity.
+- Gene expression and protein production help explain how cells with the same genome can differ.
+
+=== layout: theend
 
 # THE END

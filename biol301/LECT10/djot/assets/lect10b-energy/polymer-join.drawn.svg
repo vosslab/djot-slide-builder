@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="455" viewBox="0 0 600 455" role="img" aria-labelledby="title desc">
+  <title id="title">Dehydration synthesis joins a one-unit monomer to a three-unit polymer</title>
+  <desc id="desc">HO-1-2-3-H plus HO-4-H yields HO-1-2-3-4-H plus water. The H after residue 3 and OH before residue 4 leave as water.</desc>
+  <defs>
+    <marker id="arrowhead" markerWidth="18" markerHeight="16" refX="15" refY="8" orient="auto">
+      <path d="M1 1 L16 8 L1 15 Z" fill="#343a40"/>
+    </marker>
+    <style>
+      text { font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #17212b; }
+      .res { fill: #cde9df; stroke: #176b55; stroke-width: 3; }
+      .link { stroke: #176b55; stroke-width: 6; stroke-linecap: round; }
+      .term { fill: #fff2cc; stroke: #946200; stroke-width: 3; }
+      .h-out { fill: #f3f6ff; stroke: #315c91; stroke-width: 5; }
+      .oh-out { fill: #fff5fa; stroke: #8a3d68; stroke-width: 5; stroke-dasharray: 10 5; }
+      .num { font-size: 30px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .chem { font-size: 30px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .plus { font-size: 36px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+    </style>
+  </defs>
+
+  <!-- Reactants: the terminal H and monomer-leading OH leave as water. -->
+  <text class="chem" x="42" y="132">HO</text>
+  <line class="link" x1="67" y1="132" x2="86" y2="132"/>
+  <circle class="res" cx="112" cy="132" r="26"/><text class="num" x="112" y="132">1</text>
+  <line class="link" x1="138" y1="132" x2="144" y2="132"/>
+  <circle class="res" cx="170" cy="132" r="26"/><text class="num" x="170" y="132">2</text>
+  <line class="link" x1="196" y1="132" x2="202" y2="132"/>
+  <circle class="res" cx="228" cy="132" r="26"/><text class="num" x="228" y="132">3</text>
+  <line class="link" x1="254" y1="132" x2="270" y2="132"/>
+  <rect class="h-out" x="270" y="104" width="60" height="56" rx="12"/>
+  <text class="chem" x="300" y="132">H</text>
+  <text class="plus" x="348" y="132">+</text>
+  <rect class="oh-out" x="365" y="104" width="64" height="56" rx="12"/>
+  <text class="chem" x="397" y="132">OH</text>
+  <line class="link" x1="429" y1="132" x2="442" y2="132"/>
+  <circle class="res" cx="468" cy="132" r="26"/><text class="num" x="468" y="132">4</text>
+  <line class="link" x1="494" y1="132" x2="510" y2="132"/>
+  <text class="chem" x="540" y="132">H</text>
+
+  <line x1="300" y1="188" x2="300" y2="246" stroke="#343a40" stroke-width="5" marker-end="url(#arrowhead)"/>
+
+  <!-- Products: the chain retains its original HO and terminal H; water carries H and OH. -->
+  <text class="chem" x="34" y="333">HO</text>
+  <line class="link" x1="58" y1="333" x2="69" y2="333"/>
+  <circle class="res" cx="95" cy="333" r="25"/><text class="num" x="95" y="333">1</text>
+  <line class="link" x1="120" y1="333" x2="128" y2="333"/>
+  <circle class="res" cx="153" cy="333" r="25"/><text class="num" x="153" y="333">2</text>
+  <line class="link" x1="178" y1="333" x2="186" y2="333"/>
+  <circle class="res" cx="211" cy="333" r="25"/><text class="num" x="211" y="333">3</text>
+  <line class="link" x1="236" y1="333" x2="244" y2="333"/>
+  <circle class="res" cx="269" cy="333" r="25"/><text class="num" x="269" y="333">4</text>
+  <line class="link" x1="294" y1="333" x2="309" y2="333"/>
+  <text class="chem" x="334" y="333">H</text>
+  <text class="plus" x="390" y="333">+</text>
+  <rect x="443" y="302" width="116" height="62" rx="14" fill="#e8f0fb" stroke="#315c91" stroke-width="3"/>
+  <text class="chem" x="501" y="333">H₂O</text>
+</svg>

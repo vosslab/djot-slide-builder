@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="580" viewBox="0 0 920 580">
+  <rect width="920" height="580" fill="#ffffff"/>
+  <g fill="none" stroke="#162D48" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(33 0)">
+      <path d="M134 96 L180 71 L240 103 L240 165 L194 190 M166 190 L120 165 L120 118 M139 102 L179 80 M128 160 L167 181 M232 108 L232 160 M240 103 L284 89 M309 97 L336 134 L310 170 M299 99 L325 134 M284 179 L240 165 M180 45 L180 71 M195 28 L223 28 M299 199 L299 206"/>
+    </g>
+    <g transform="translate(66 290)">
+      <path d="M134 96 L180 71 L240 103 L240 165 L194 190 M166 190 L120 165 L120 118 M128 160 L167 181 M232 108 L232 160 M240 103 L284 89 M309 97 L336 134 L310 170 M299 99 L325 134 M284 179 L240 165 M176 73 L176 45 M184 73 L184 45 M120 165 L88 165 M58 165 L36 165 M299 199 L299 206 M73 150 L73 143"/>
+    </g>
+    <g transform="translate(460 0)">
+      <path d="M168 94 L210 70 L265 102 L265 166 L224 190 M196 190 L155 166 L155 118 M172 101 L210 79 M257 108 L257 160 M157 170 L124 189 M153 162 L120 181 M210 45 L210 70 M265 102 L302 81 M210 212 L210 217"/>
+    </g>
+    <g transform="translate(460 290)">
+      <path d="M168 94 L210 70 L265 102 L265 166 L224 190 M196 190 L155 166 L155 118 M172 101 L210 79 M257 108 L257 160 M157 170 L124 189 M153 162 L120 181 M210 45 L210 70 M265 102 L302 81 M210 212 L210 217"/>
+    </g>
+  </g>
+
+  <g fill="#162D48" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">
+    <g transform="translate(33 0)">
+      <text x="120" y="112">N</text>
+      <text x="180" y="206">N</text>
+      <text x="299" y="93">N</text>
+      <text x="299" y="193">N</text>
+      <text x="299" y="230">H</text>
+      <text x="171" y="38">HN</text>
+      <text x="255" y="38" fill="#B30E58">CH&#x2083;</text>
+      <text x="197" y="270">N&#x2076;-Methyladenine</text>
+    </g>
+    <g transform="translate(66 290)">
+      <text x="111" y="112">HN</text>
+      <text x="180" y="206">N</text>
+      <text x="299" y="93">N</text>
+      <text x="299" y="193">N</text>
+      <text x="299" y="230">H</text>
+      <text x="180" y="38">O</text>
+      <text x="73" y="174">N</text>
+      <text x="73" y="137">H</text>
+      <text x="4" y="174" fill="#B30E58">H&#x2083;C</text>
+      <text x="164" y="270">N&#x00B2;-Methylguanine</text>
+    </g>
+    <g transform="translate(460 0)">
+      <text x="155" y="111">N</text>
+      <text x="210" y="207">N</text>
+      <text x="210" y="240">H</text>
+      <text x="226" y="38">NH&#x2082;</text>
+      <text x="108" y="201">O</text>
+      <text x="308" y="88" text-anchor="start" fill="#B30E58">CH&#x2083;</text>
+      <text x="230" y="270">5-Methylcytosine</text>
+    </g>
+    <g transform="translate(460 290)">
+      <text x="155" y="111">N</text>
+      <text x="210" y="207">N</text>
+      <text x="210" y="240">H</text>
+      <text x="226" y="38">NH&#x2082;</text>
+      <text x="108" y="201">O</text>
+      <text x="308" y="88" text-anchor="start" fill="#B30E58">CH&#x2082;OH</text>
+      <text x="230" y="270">5-Hydroxymethylcytosine</text>
+    </g>
+  </g>
+</svg>

@@ -6,141 +6,237 @@ color-theme: genetics
 
 ## Bio-Macromolecules, Part 1
 
-## Chapter 5
+## Chapter 3
 
 ## Dr. Neil Voss
 
 ## January 28, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *The Molecules of Life*
+# Learning Objectives
 
 @body
 
-- All living things are made up of four classes of large biological molecules
-- *Macromolecules* are large molecules composed of thousands of covalently connected atoms.
-- Large biological molecules have unique properties that arise from the orderly arrangement of their atoms
+By the end of this lecture, you should be able to:
+
+- Name the four major classes of biological macromolecules and explain why lipids are generally not polymers.
+- Describe how dehydration synthesis and hydrolysis move water as chains are joined or split.
+- Predict fragment sizes and new end groups after a polymer bond is hydrolyzed.
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.1.
+
+=== layout: section
+
+# Big Molecules, Small Building Blocks
+
+=== layout: one-panel
+
+# The Molecules of Life
+
+@body
+
+- Living things contain several major classes of large biological molecules.
+- *Macromolecules* are large molecules made of many covalently connected atoms.
+- Their properties depend on the kinds of atoms they contain and how those atoms are arranged.
 
 === layout: section
 
 # What are the four main classes of macromolecules?
 
-=== layout: two-panels
+@speaker-notes
 
-# *Types of Biological Molecules*
-
-@left
-
-- [*Carbohydrates*]{underline=true} &#8211; sugars
-- [*Lipids*]{underline=true} &#8211; fats and oils
-- [*Proteins*]{underline=true} &#8211; amino acid chains
-- [*Nucleic acids*]{underline=true} &#8211; DNA and RNA
-
-@right
-
-![Slide image 1](assets/lect04b-polymers/image_001.png)
+Pause briefly for students to recall the four classes before revealing the list on the next slide.
 
 === layout: two-panels
 
-# *Polymers*
+# Four Classes of Biological Molecules
 
 @left
 
-- Macromolecules are polymers, built from monomers
-- A *polymer* is a long molecule consisting of many similar building blocks
-- The repeating units that serve as building blocks are called *monomers*
+- *Carbohydrates*: sugars and sugar chains
+- *Lipids*: fats, oils, and related molecules
+- *Proteins*: chains of amino acids
+- *Nucleic acids*: DNA and RNA, built from nucleotides
 
 @right
 
-![Slide image 2](assets/lect04b-polymers/image_002.png)
+![Nutrition facts label listing carbohydrate, fat, and protein](assets/lect04b-polymers/image_001.png)
+
+@speaker-notes
+
+The label names nutrient groups. Each group includes molecules with different structures; not every member is a chain polymer.
+
+=== layout: two-panels
+
+# A Polymer Is Built From Monomers
+
+@left
+
+- *Monomer*: a small molecular building block.
+- *Polymer*: a larger molecule made of many similar building blocks joined by covalent bonds.
+- Linked units remain in the chain; their arrangement helps determine its properties.
+
+@right
+
+![Monomers joined into a polymer](assets/lect04b-polymers/image_002.png)
+
+=== layout: multiple-choice
+
+@question
+
+Which major class generally lacks a chain of repeating monomers?
+
+- A. Proteins
+- B. Lipids
+- C. Carbohydrates
+- D. Nucleic acids
+
+@answer
+
+*B. Lipids.*
+
+=== layout: one-panel
+
+# Why Lipids Are Different
+
+@body
+
+Many lipids are assembled from components such as glycerol and fatty acids, but they are not long chains of repeating monomers. Proteins, some carbohydrates, and nucleic acids form polymers.
+
+@citation
+
+The preceding lipid question adapts a clue from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 === layout: section
 
-# Only 3 of the 4 types of macromolecules are polymers. Which type is [NOT]{color=red} a polymer? A. Proteins, B. Lipids C. Carbs, D. Nucleic acids
+# Water Joins and Splits Chains
+
+=== layout: one-panel
+
+# Dehydration Synthesis Joins Units
+
+@body
+
+![Dehydration removes water as a monomer joins a three-unit chain](assets/lect04b-polymers/image_003.jpg)
+
+- The new bond links the added unit to the chain.
+- H and OH leave as one water molecule; the chain grows from three units to four.
+
+=== layout: one-panel
+
+# Hydrolysis Splits A Chain
+
+@body
+
+![Hydrolysis adds water as a four-unit chain is split](assets/lect04b-polymers/image_004.jpg)
+
+- Water supplies H and OH to the two ends exposed by the cut.
+- Four linked units become fragments of three units and one unit.
+
+=== layout: one-panel
+
+# Maltose Forms from Two Glucose Molecules
+
+@body
+
+![Two glucose molecules join to form maltose as water is released](assets/lect04b-polymers/openstax-maltose-dehydration.jpg)
+
+- Each ring is one glucose unit. The new covalent bond links the two sugars; H and OH leave as water.
+- This carbohydrate example shows dehydration synthesis joining two monomers into a disaccharide.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Hydrolysis Releases Two Glucose Molecules
+
+@body
+
+![Water splits maltose into two glucose molecules](assets/lect04b-polymers/openstax-maltose-hydrolysis.jpg)
+
+- Water is added across the bond; H and OH cap the two glucose products.
+- Maltose is a disaccharide made from two glucose monomers. Some carbohydrates are single sugars; others are polymers.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Predict the Products of Hydrolysis
+
+@body
+
+Amylase in saliva begins digesting starch. In this simplified model, it hydrolyzes the bond between glucose units C and D:
+
+HO-A-B-C | D-E-H + H-OH
+
+1. *Work alone, 45 seconds:* On paper or digitally, write both products and show H and OH at the new ends. Keep your first answer visible.
+2. *Compare, 60 seconds:* With a partner, compare products and explain unit and water placement. Working solo, add that explanation.
+3. *Check and revise, 30 seconds:* Check every unit and both water parts. Mark any revision; if unchanged, note why.
+
+@speaker-notes
+
+Do not show the next slide yet. The letters stand for glucose units in one short starch-chain fragment; this is a counting model, not a drawing of glucose structure. Ask students to record their first products before talking. Listen for lost units and for both water parts being put on one fragment.
+
+=== layout: one-panel
+
+# Worked Feedback: Count Units and Track Water
+
+@body
+
+before: HO-A-B-C | D-E-H + H-OH
+
+after:  HO-A-B-C-H + HO-D-E-H
+
+- The cut leaves a three-unit fragment and a two-unit fragment.
+- H caps one new end; OH caps the other.
+- Check: 3 + 2 = 5 glucose units. The units remain; hydrolysis splits their bond and uses water to cap the new ends.
+
+@speaker-notes
+
+If students have the right fragment sizes but no H/OH, keep the unit-count work and ask where the new ends came from. If a unit disappears, count A through E before and after. If both water parts go on one fragment, trace the two ends exposed by the cut.
+
+=== layout: one-panel
+
+# Enzymes Speed Joining and Splitting
+
+@body
+
+- *Enzymes* are specialized macromolecules that speed chemical reactions, including reactions that join or split biological polymers.
+- Dehydration synthesis joins building blocks as water is released.
+- Hydrolysis adds water across a bond and separates a polymer into smaller pieces.
+- The monomers, bonds, and enzymes differ among molecule classes.
+
+=== layout: one-panel
+
+# A Small Toolkit Builds Many Polymers
+
+@body
+
+- Cells contain thousands of different macromolecules. Their forms can vary among cells of one organism, more among individuals of a species, and still more across species.
+- A small set of monomers can be linked in different sequences, lengths, and patterns.
+- Those different structures help explain the variety of properties among biological polymers.
 
 === layout: section
 
-# There are two main reactions in polymers\: *dehydration* and *hydrolysis*
+# Summary
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
-# *Dehydration reaction\: synthesizing a polymer*
-
-@body
-
-![Slide image 3](assets/lect04b-polymers/image_003.jpg)
-
-- *Short polymer*
-
-- *Unlinked*
-- *monomer*
-
-- *Dehydration removes a water molecule, forming a new bond.*
-
-- *Longer polymer*
-
-- *1*
-
-- *2*
-
-- *3*
-
-- *4*
-
-- *1*
-
-- *2*
-
-- *3*
-
-=== layout: one-panel
-@replaceme
-
-# *Hydrolysis\: breaking down a polymer*
+# Key Takeaways
 
 @body
 
-![Slide image 4](assets/lect04b-polymers/image_004.jpg)
+- Carbohydrates, proteins, and nucleic acids include polymers; lipids are a major macromolecule class but are not polymers.
+- Dehydration synthesis joins units and releases water; hydrolysis breaks a bond and places water's H and OH at the new ends.
+- After a bond is cut, count units on both sides and account for both parts of water.
 
-- *Hydrolysis adds a water molecule, breaking a bond.*
-
-- *1*
-
-- *2*
-
-- *3*
-
-- *4*
-
-- *1*
-
-- *2*
-
-- *3*
-
-=== layout: one-panel
-
-# *The Synthesis and Breakdown of Polymers*
-
-@body
-
-- *Enzymes* are specialized macromolecules that speed up chemical reactions such as those that make or break down polymers
-- A *dehydration reaction* occurs when two monomers bond together through the loss of a water molecule
-- Polymers are disassembled to monomers by *hydrolysis*, a reaction that is essentially the reverse of the dehydration reaction
-
-=== layout: one-panel
-
-# *The Diversity of Polymers*
-
-@body
-
-- Each cell has thousands of different macromolecules
-- Macromolecules vary among cells of an organism, vary more within a species, and vary even more between species
-- A huge variety of polymers can be built from a small set of monomers
-
-=== layout: section
-@replaceme
+=== layout: theend
 
 # THE END

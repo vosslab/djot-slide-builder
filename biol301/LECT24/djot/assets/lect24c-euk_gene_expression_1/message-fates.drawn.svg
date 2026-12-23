@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" role="img" aria-labelledby="title desc">
+  <title id="title">Possible fates of a processed messenger RNA</title>
+  <desc id="desc">In the cytoplasm, a processed messenger RNA can be degraded or translated. Translation produces a protein that can be processed and later degraded.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="880" height="350" rx="22" fill="#ffffff"/>
+  <rect x="14" y="14" width="852" height="322" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="30" y="26" width="142" height="38" rx="19" fill="#e2e8f0"/>
+  <text x="101" y="53" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#334155">CYTOPLASM</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172554">
+    <rect x="38" y="127" width="196" height="116" rx="20" fill="#ecfeff" stroke="#0891b2" stroke-width="6"/>
+    <text x="136" y="162" text-anchor="middle" font-size="27" font-weight="700">processed</text>
+    <text x="136" y="194" text-anchor="middle" font-size="27" font-weight="700">mRNA</text>
+    <path d="M78 219 H192" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+    <rect x="91" y="209" width="32" height="20" rx="6" fill="#fb923c"/>
+    <rect x="145" y="209" width="32" height="20" rx="6" fill="#fb923c"/>
+
+    <rect x="281" y="75" width="300" height="90" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="5"/>
+    <text x="431" y="112" text-anchor="middle" font-size="27" font-weight="700" fill="#9a3412">mRNA degradation</text>
+    <path d="M365 138 l17-16 16 16 16-16 16 16 16-16 16 16" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="281" y="214" width="164" height="90" rx="18" fill="#f0fdf4" stroke="#15803d" stroke-width="5"/>
+    <text x="363" y="251" text-anchor="middle" font-size="27" font-weight="700" fill="#166534">Translation</text>
+    <path d="M327 274 H399" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="344" cy="274" r="8" fill="#86efac" stroke="#166534" stroke-width="2"/>
+    <circle cx="368" cy="274" r="8" fill="#86efac" stroke="#166534" stroke-width="2"/>
+    <circle cx="392" cy="274" r="8" fill="#86efac" stroke="#166534" stroke-width="2"/>
+
+    <rect x="493" y="214" width="169" height="90" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+    <text x="577" y="251" text-anchor="middle" font-size="27" font-weight="700">Protein</text>
+    <text x="577" y="282" text-anchor="middle" font-size="25">processing</text>
+    <path d="M528 301 C540 293 551 301 563 297 S586 293 599 297 S620 301 633 294" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="704" y="214" width="142" height="90" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="4"/>
+    <text x="775" y="251" text-anchor="middle" font-size="25" font-weight="700" fill="#9a3412">Protein</text>
+    <text x="775" y="282" text-anchor="middle" font-size="25" fill="#9a3412">degradation</text>
+  </g>
+
+  <path d="M235 184 H257 V120 H270" fill="none" stroke="#ea580c" stroke-width="6" marker-end="url(#arrow)"/>
+  <path d="M235 184 H257 V259 H270" fill="none" stroke="#15803d" stroke-width="6" marker-end="url(#arrow)"/>
+  <path d="M447 259 H482" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M665 259 H693" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="250" y="175" width="24" height="24" rx="12" fill="#7c3aed" stroke="#ffffff" stroke-width="3"/>
+</svg>

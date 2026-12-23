@@ -6,9 +6,31 @@ color-theme: genetics
 
 ## Other Pathogens
 
+## Chapters 21-24
+
 ## Dr. Neil Voss
 
 ## April 29, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+By the end of this lecture, you should be able to:
+
+- Distinguish cellular organisms from acellular agents using structural evidence.
+- Explain why "parasite" describes a relationship rather than a cell type.
+- Compare the structures of viruses, viroids, and prions at a basic level.
+
+@citation
+
+OpenStax, _Biology 2e_, selected topics from chapters 21-24.
+
+=== layout: section
+
+# Pathogens: What Kind Of Biological Entity?
 
 === layout: one-panel
 
@@ -20,18 +42,22 @@ color-theme: genetics
 - [*Infectious diseases*]{color=green underline=true} or pathogenic diseases are diseases caused by biological agents ([*pathogens*]{color=red}) which can be transmitted to others
   - rather than by genetic, physical, or chemical agents.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Koch's Postulates for Infectious Disease*
 
-@body
+@left
 
-- The microorganism must\:
-  - be found in abundance in all organisms suffering from the disease, but should not be found in healthy organisms.
-  - be isolated from a diseased organism and grown in pure culture.
-  - cause disease when introduced into a healthy organism.
-  - be reisolated from the inoculated, diseased experimental host and identified as being identical to the original specific causative agent.
-- [there are many exceptions to Koch's postulates.]{color=red}
+- Koch's postulates are historical reasoning for linking a microorganism to a disease.
+- The proposed agent should be associated with cases, distinguishable from health, and linked to the same disease in a host.
+- A matching agent should then be found again in the diseased host.
+
+@right
+
+- These postulates are not a universal test for causation.
+- Some people can carry a pathogen without symptoms.
+- Some agents cannot be grown in pure culture, and one disease can have more than one cause.
+- Treat the postulates as a starting framework with known limits, not a lab protocol.
 
 === layout: one-panel
 
@@ -43,19 +69,81 @@ color-theme: genetics
   - A pathogen may also be referred to as an infectious agent, or simply a germ.
 
 === layout: one-panel
-@replaceme
 
+# *Cellular Or Acellular?*
 
 @body
 
-- What does a tape worm and the Eiffel tower have in common?
+- Look for cellular organization: a membrane enclosing cytoplasm with cellular machinery such as ribosomes.
+- Viruses are noncellular particles with genetic material and a protein coat.
+- Viroids are RNA without a cell; prions are infectious proteins without DNA or RNA.
+- Ask what structure is present, not whether a familiar organism is "alive" or "nonliving."
 
-![Slide image 1](assets/lect26d-pathogens/image_001.png)
+@citation
 
-![Slide image 2](assets/lect26d-pathogens/image_002.png)
+OpenStax, *Biology 2e*, Sections 21.1 and 21.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Commit To A Classification*
+
+@body
+
+For each evidence card, write *cellular* or *acellular* and underline the clue that supports your choice.
+
+- A: Genetic material is enclosed by a protein coat; no cytoplasm or ribosomes are present.
+- B: A membrane surrounds cytoplasm containing DNA and ribosomes.
+- C: A small circular RNA molecule is present; no cell or protein coat is described.
+- D: The infectious agent is a protein form; no DNA or RNA is present.
+
+Work alone for 2 minutes and record all four choices on paper. Commit before comparing so you can see where your first reasoning holds or needs revision.
+
+@speaker-notes
+
+Give two quiet minutes. Ask students to write one structural clue per card, not just four labels. Keep this a conceptual classification task; do not add examples of exposure, transmission, treatment, or diagnosis.
+
+=== layout: one-panel
+
+# *Compare, Then Revise*
+
+@body
+
+Compare one choice with a partner for 2 minutes. Name the clue that decided it; revise any answer that the evidence does not support. Record one revision or one reason you kept your original classification.
+
+@speaker-notes
+
+Give partners two minutes to compare. Ask them to name the structural clue, not vote on a label. Let them revise before advancing to feedback.
+
+=== layout: one-panel
+
+# *Feedback: Follow The Structure*
+
+@body
+
+- A is *acellular*: a genome and protein coat do not make a cell.
+- B is *cellular*: the evidence explicitly gives a membrane, cytoplasm, and ribosomes.
+- C is *acellular*: a viroid is RNA, not a cell.
+- D is *acellular*: a prion is a protein agent, not a cell.
+
+The classification follows the stated structure, not the disease name or host relationship.
+
+@speaker-notes
+
+Take one disagreement before summarizing the key distinction. Ask which feature would count as evidence of a cell. Emphasize that the prompt supplies all needed evidence; do not turn this into a diagnosis or an infection scenario.
 
 === layout: two-panels
-@replaceme
+
+# What does a tape worm and the Eiffel tower have in common?
+
+@left
+
+![Photograph of a metal lattice tower rising against a white background.](assets/lect26d-pathogens/image_001.png)
+
+@right
+
+![Circular close-up of pale, segmented, threadlike forms on a dark background.](assets/lect26d-pathogens/image_002.png)
+
+=== layout: two-panels
 
 
 @left
@@ -66,7 +154,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 3](assets/lect26d-pathogens/image_003.png)
+![Color illustration of a smiling segmented figure in a beret beside a tall lattice tower.](assets/lect26d-pathogens/image_003.png)
 
 === layout: section
 
@@ -78,29 +166,27 @@ color-theme: genetics
 
 @left
 
-- viruses
-- bacteria
-- viroids
-- protozoa
-- parasites
-- fungi
-- prions
+These legacy labels are not a mutually exclusive cell-type classification. *Parasite* describes a relationship to a host; it does not tell us whether an agent is cellular. The seven labels are viruses, bacteria, viroids, protozoa, parasites, fungi, and prions.
 
 @right
 
-![Slide image 4](assets/lect26d-pathogens/image_004.png)
+![Blue outlined infographic groups multiple labels into several separate sections.](assets/lect26d-pathogens/image_004.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Cellular And Acellular Agents: Viroids
 
-@body
+@left
 
-![Slide image 5](assets/lect26d-pathogens/image_005.png)
+![Comparison chart places several organism drawings under cellular and acellular headings.](assets/lect26d-pathogens/image_005.png)
 
-![Slide image 6](assets/lect26d-pathogens/image_006.png)
+@right
 
-- &#8592;viroids
+![Diagram of a looping nucleotide strand with paired colored bases and labeled components.](assets/lect26d-pathogens/image_006.png)
+
+@speaker-notes
+
+The second image shows viroid RNA. Treat the source's living/nonliving contrast as a simplified cell-structure distinction.
 
 === layout: two-panels
 
@@ -108,17 +194,14 @@ color-theme: genetics
 
 @left
 
-- Fungi are eukaryotic organisms that play a major role in the decay process
-  - athlete&#8217;s foot
-  - yeast infections
-  - Aspergillosis is a fungal infection of the respiratory tract
-  - Zygomycosis is a fungal infection of the blood vessels
-- Fungi generally do not cause epidemics
-- The Last of Us\: cordyceps, form clickers and then bloaters
+- Fungi are eukaryotes; many are decomposers.
+- Examples include athlete's foot and yeast infections. Aspergillosis often affects lungs; mucormycosis can affect several sites.
+- Fungal outbreaks can occur; environmental exposure can play a role.
+- The Last of Us Cordyceps is fiction.
 
 @right
 
-![Slide image 7](assets/lect26d-pathogens/image_007.jpg)
+![Close-up photograph of irregular brown and tan fuzzy growth across a surface.](assets/lect26d-pathogens/image_007.jpg)
 
 === layout: two-panels
 
@@ -126,13 +209,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 8](assets/lect26d-pathogens/image_008.jpg)
+![Microscope image of a pale irregular cell-like form against a green background.](assets/lect26d-pathogens/image_008.jpg)
 
 @right
 
 - Amoeba and paramecium are protists
-- Amoeba are contracted from contaminated water sources and are responsible for dysentery
-  - amoebic dysentery can reach epidemic proportions in areas with poor sanitation
+- The protist *Entamoeba histolytica* can cause amoebic dysentery.
+- Outbreaks can occur where sanitation is inadequate.
 
 === layout: two-panels
 
@@ -140,13 +223,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 9](assets/lect26d-pathogens/image_009.png)
+![Microscope image shows scattered purple oval forms on a pale pink field.](assets/lect26d-pathogens/image_009.png)
 
 @right
 
-- Giardia lives inside the intestines of infected humans or other animals.
-- Individuals become infected through ingesting or coming into contact with contaminated food, soil, or water.
-- Symptoms include violent diarrhea, excess gas, stomach or abdominal cramps, upset stomach, painful urination, and nausea
+- *Giardia* lives in the intestines of infected humans or other animals.
+- Infection can follow swallowing *Giardia* from contaminated water, food, surfaces, or objects.
+- Some infections have no symptoms. Others can cause diarrhea, gas, abdominal cramps, or nausea.
 
 === layout: two-panels
 
@@ -154,13 +237,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 10](assets/lect26d-pathogens/image_010.png)
+![Microscope image of pink circular discs with several elongated, curved forms between them.](assets/lect26d-pathogens/image_010.png)
 
 @right
 
-- Sleeping sickness
-- Chagas disease
-- generally found in the intestine, but normally occupy the bloodstream
+- *Trypanosoma brucei* causes African sleeping sickness.
+- *Trypanosoma cruzi* causes Chagas disease.
+- These are different species and diseases.
 
 === layout: two-panels
 
@@ -168,15 +251,18 @@ color-theme: genetics
 
 @left
 
-- Malaria is a serious disease worldwide, infecting approximately 515 million people per year, and killing 3 to 4 million
-  - it is most common in areas where the carrier, the Anopheles mosquito, can be found
-  - malaria is caused by a protist, Plasmodium sp., carried in the salivary glands of the Anopheles mosquito
-  - when a person is bitten by a carrier mosquito, the immature protists are injected into the human bloodstream
-  - mosquito control is the best prevention for the spread of malaria
+- WHO estimated 282 million cases and 610,000 deaths worldwide in 2024.
+  - *Plasmodium* protists cause malaria.
+  - Infected female *Anopheles* mosquitoes transmit it during bites; the parasite is in their saliva.
+  - Risk is concentrated where competent mosquito vectors occur.
 
 @right
 
-![Slide image 11](assets/lect26d-pathogens/image_011.png)
+![Labeled diagram of a tapered curved form with colored internal shapes and component callouts.](assets/lect26d-pathogens/image_011.png)
+
+@citation
+
+World Health Organization, *World malaria report 2025*, executive summary, "Malaria situation worldwide" (2024 estimates).
 
 === layout: one-plus-two-panels
 
@@ -188,18 +274,18 @@ color-theme: genetics
 
 @top-right
 
-![Slide image 12](assets/lect26d-pathogens/image_012.png)
+![Black and white cartoon of a long-legged winged character with a speech bubble and short rhyme.](assets/lect26d-pathogens/image_012.png)
 
 @bottom-right
 
-![Slide image 13](assets/lect26d-pathogens/image_013.png)
+![Black and white cartoon shows a long-legged character beside a small cup.](assets/lect26d-pathogens/image_013.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 14](assets/lect26d-pathogens/image_014.png)
+![Vintage illustrated page combines a small character drawing, a cartoon, and columns of text.](assets/lect26d-pathogens/image_014.png)
 
 === layout: two-panels
 
@@ -207,90 +293,89 @@ color-theme: genetics
 
 @left
 
-- *Prions* are slow-acting, virtually indestructible infectious proteins that cause brain diseases in mammals
-- Prions propagate by converting normal proteins into the prion version
-- Scrapie in sheep, mad cow disease, and Creutzfeldt-Jakob disease in humans are all caused by prions
-  - Alzheimer's disease through amyloid proteins were thought to be prion based, but it is under question now.
+- *Prions* are infectious misfolded proteins that convert normal proteins into prion forms.
+- They cause diseases such as scrapie, mad cow disease, and Creutzfeldt-Jakob disease.
+- Alzheimer's involves protein aggregation but is not classified as a transmissible prion disease.
 
 @right
 
-![Slide image 15](assets/lect26d-pathogens/image_015.png)
+![Diagram shows a red ribbon-like protein form converting into a mixed red and blue folded form.](assets/lect26d-pathogens/image_015.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 16](assets/lect26d-pathogens/image_016.jpg)
+![Prion conversion and aggregation](assets/lect26d-pathogens/prion-conversion.svg)
 
-- *Prion*
+@citation
 
-- *Normal*
-- *protein*
-
-- *Original*
-- *prion*
-
-- *New*
-- *prion*
-
-- *Aggregates*
-- *of prions*
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
 
-# *Prions*
+# *Prions: Alpha-Helix And Beta-Sheet*
 
 @body
 
-![Slide image 17](assets/lect26d-pathogens/image_017.jpg)
+![Two ribbon models compare a red coiled form with a red and green pleated form.](assets/lect26d-pathogens/image_017.jpg)
 
-- alpha-helix
+@speaker-notes
 
-- beta-sheet
+The left structure is labeled alpha-helix in the source; the right is beta-sheet.
 
 === layout: two-panels
-@replaceme
 
 # *Kuru*
 
 @left
 
-![Slide image 18](assets/lect26d-pathogens/image_018.png)
+![Map of Asia-Pacific with Papua New Guinea circled](assets/lect26d-pathogens/kuru-map.svg)
 
 @right
 
-- Fore tribe of Papua New Guinea
-- Local tradition of ritual cannibalism of their dead had led to \~1000 deaths in the late 1950s
+- Kuru was a historical epidemic among Fore people in Papua New Guinea.
+- It was linked to mortuary practices and prion transmission.
+- This is a historical account, not a description of Fore people today.
 
 === layout: two-panels
-@replaceme
 
 # *Seven\* Types of Pathogens*
 
 @left
 
 - viruses
-- bacteria
-  - E. coli, salmonella, strep throat
-- viroids
-  - short strand of RNA with no&#160;protein
-- protozoa
-  - malaria and giardia
-- parasites
-  - round and tape worms
-- fungi
-  - athlete&#8217;s foot, jock itch, yeast infection
-- prions
-  - mad cow disease,Creutzfeldt-Jakob disease
+- bacteria: *E. coli*, *Salmonella*, some *Streptococcus* (strep throat)
+- viroids: RNA, no protein coat
+- protozoa: malaria, *Giardia*
+- parasites: roundworms, tapeworms
+- fungi: athlete's foot, jock itch, yeast infections
+- prions: mad cow disease, Creutzfeldt-Jakob disease
 
 @right
 
-![Slide image 18](assets/lect26d-pathogens/image_004.png)
+![Blue outlined infographic groups multiple labels into several separate sections.](assets/lect26d-pathogens/image_004.png)
 
-=== layout: section
-@replaceme
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Classify an agent by the structural evidence: a cell has cellular organization; an acellular agent does not.
+- Viruses, viroids, and prions are distinct acellular agents: genetic material with a protein coat, RNA, and infectious protein, respectively.
+- A host relationship such as parasitism is a different kind of label from cellular or acellular structure.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Look for evidence of a cell before labeling an agent cellular.
+- A list of pathogen types can combine different kinds of categories.
+- Structural evidence supports a classification; it does not give a diagnosis.
+
+=== layout: theend
 
 # THE END

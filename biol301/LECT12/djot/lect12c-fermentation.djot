@@ -6,7 +6,7 @@ color-theme: genetics
 
 ## Fermentation
 
-## Chapter 9
+## Chapter 7
 
 ## Dr. Neil Voss
 
@@ -15,6 +15,20 @@ color-theme: genetics
 @speaker-notes
 
 Set up AV.
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how fermentation returns NAD+ so glycolysis can continue.
+- Trace the carbon and electrons through alcohol and lactic acid fermentation.
+- Identify where ATP is made when cells rely on fermentation.
+
+@citation
+
+OpenStax, _Biology 2e_, section 7.5.
 
 === layout: section
 
@@ -25,57 +39,26 @@ Set up AV.
 # After Glycolysis Pyruvate &#8594; ...
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 1](assets/lect12c-fermentation/image_001.jpg)
-
-- Fig. 9-19
-
-- *Glucose*
-
-- *Glycolysis*
-
-- *Pyruvate*
-
-- *CYTOSOL*
-
-- *No O**~2~* *present\:*
-- *Fermentation*
-
-- *O**~2~* *present\:*
-- *Aerobic cellular*
-- *respiration*
-
-- *MITOCHONDRION*
-
-- *Acetyl CoA*
-
-- *Ethanol*
-- *or*
-- *lactate*
-
-- *Citric*
-- *acid*
-- *cycle*
+![Pyruvate as a metabolic juncture](assets/lect12c-fermentation/figure-9-19.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 2](assets/lect12c-fermentation/image_002.png)
+![A diagram shows sugar and yeast with oxygen removed, producing carbon dioxide and alcohol.](assets/lect12c-fermentation/image_002.png)
 
 === layout: section
 
 # How many fermented foods or products can you name? Do you have any unique fermented foods to share?
 
-=== layout: two-over-one-panels
-@replaceme
+=== layout: four-panels
 
-# *Fermented Products*
+# *Foods and Solvents* ([more](https://en.wikipedia.org/wiki/List_of_fermented_foods))
 
 @top-left
 
@@ -84,35 +67,55 @@ Set up AV.
 - Buttermilk
 - Cheeses
 - Chocolate
+
+@top-right
+
 - Cr&#232;me fra&#238;che
 - Fish sauce
 - Kimchi
 - Nail polish remover
 - Pickles
+
+@bottom-left
+
 - Poi
 - Rubbing alcohol
-
-@top-right
-
 - Salami
 - Sauerkraut
 - Sour cream
+
+@bottom-right
+
 - Soy sauce
 - Vinegar
 - Wine
 - Worcestershire sauce
 - Yogurt
 
-@bottom
-
-- [https\://en.wikipedia.org/wiki/List\_of\_fermented\_foods](https://en.wikipedia.org/wiki/List_of_fermented_foods)
-
 === layout: one-panel
 
+# Why Group Foods and Solvents Together?
 
 @body
 
-![Slide image 3](assets/lect12c-fermentation/image_003.png)
+{table-style=comparison}
+| Molecules | Products |
+| --- | --- |
+| Propionic acid + CO~2~ | Swiss cheese |
+| Lactic acid | Yogurt / cheddar |
+| Ethanol + CO~2~ | Beer / wine |
+| Acetone or isopropanol | Some nail polish removers / rubbing alcohol |
+| Acetic acid | Vinegar |
+
+Fermentation can yield a solvent ingredient, not the bottled mixture. Vinegar also requires oxygen.
+
+@citation
+
+[OpenStax, _Microbiology_ 8.4](https://openstax.org/books/microbiology/pages/8-4-fermentation); [Harvard, Vinegar](https://nutritionsource.hsph.harvard.edu/food-features/vinegar/).
+
+@speaker-notes
+
+Glycolysis produces pyruvate and NADH. In fermentation, an organic molecule accepts electrons, regenerating NAD^+^ so glycolysis can continue. Different pathways yield different products. The old chart named Propionibacterium, Aspergillus, Lactobacillus, Streptococcus, Saccharomyces, Clostridium, Escherichia, and Acetobacter and included soy sauce as an example. The historical solvent examples refer to compounds made by industrial fermentation, not to household mixtures themselves being fermented or to how products are made today; dairy fermentation is food production, while solvent production is an industrial application. Vinegar includes an oxygen-dependent microbial step that converts ethanol to acetic acid, so it is not the same anaerobic cellular fermentation pathway.
 
 === layout: one-panel
 
@@ -120,21 +123,10 @@ Set up AV.
 
 @body
 
-- Fermented foods are foods produced or preserved by the action of microorganisms.
-- In this context, fermentation typically refers to the fermentation of sugar to alcohol using yeast,
-  - but other fermentation processes involve the use of bacteria such as lactobacillus, including the making of foods such as yogurt and sauerkraut.
-  - Many pickled or soured foods are fermented as part of the pickling or souring process, but many are simply processed with brine, vinegar, or another acid such as lemon juice.
+- In food science, fermentation broadly includes microbial processes used to make or preserve foods; this is broader than metabolic fermentation.
+- Yogurt and sauerkraut are fermented foods. Some pickles are fermented; others are acidified directly with vinegar or lemon juice.
+- Vinegar production includes an oxygen-requiring microbial step that converts ethanol to acetic acid.
 - The science of fermentation is known as zymology.
-
-=== layout: one-panel
-
-# *Fermentation Science BCHM 322 in Fall*
-
-@body
-
-- Fermentation is a metabolic process, a hallmark of evolutionary history, a cultural practice, a vehicle for scientific discovery, an art form, and a commercial industry.
-- This course examines the biochemistry of fermentation, its significance in foods and beverages, and applications in research and medicine.
-- Discussions and field trips address the cultural history of fermentation as well as modern production methods. Students also make and share their own homemade ferments.
 
 === layout: one-panel
 
@@ -142,7 +134,16 @@ Set up AV.
 
 @body
 
-![Slide image 4](assets/lect12c-fermentation/image_004.png)
+- BCHM 322 examined fermentation biochemistry, its significance in foods and beverages, and applications in research and medicine.
+- Students discussed fermentation's cultural history and modern production methods, and made and shared homemade ferments.
+
+=== layout: one-panel
+
+# *BCHM 322 in Fall 2023*
+
+@body
+
+![A course listing screenshot shows a fermentation course description, class details, and enrollment information.](assets/lect12c-fermentation/image_004.png)
 
 === layout: section
 
@@ -165,80 +166,106 @@ To sustain high rates of glycolysis under anaerobic conditions, cells require
 [Answer\: D]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Inefficient Anaerobic Metabolism*
 
 @body
 
-- &#8710;G&#186;\`
+{table-style=comparison}
+| Carbon endpoint | &#916;G&#176;&#8242; (kJ/mol glucose) |
+| --- | --- |
+| 2 lactate | -198 |
+| 6 CO~2~ (complete oxidation) | -2833 |
 
-![Slide image 5](assets/lect12c-fermentation/image_005.png)
+Which route releases more free energy? Where does the remaining chemical energy go when glucose becomes lactate?
 
-=== layout: one-panel
-@replaceme
+@citation
+
+BIOL 301, Spring 2024, lecture 12C. Rounded teaching values.
+
+@speaker-notes
+
+Compare magnitudes: complete oxidation releases about 14 times more free energy than conversion of glucose to lactate. When glucose becomes lactate, much of its chemical energy remains in lactate. These free-energy values do not directly give ATP yield; ATP yield depends on pathway coupling and cellular conditions.
+
+=== layout: two-panels
 
 # *Slow Twitch Muscle Cells*
 
-@body
+@left
 
-- Red muscles\: Aerobic, mitochondria-rich, large blood supply, red appearance
-- Kalenjin tribe\: Many marathon runners from the Great Rift Valley in Kenya/Ethiopia
-  - Genetics\: Improved lung oxygen uptake and running economy (lower lactate levels)
-  - Environment\: High elevation, physical activity in childhood, cultural/financial emphasis on distance running
+- Red fibers\: many mitochondria and a rich blood supply support aerobic ATP production.
+- Slow-twitch fibers resist fatigue during sustained activity.
 
-![Slide image 6](assets/lect12c-fermentation/image_006.png)
+@right
 
-- Eliud Kipchoge &#8211;&#160;world record
-- marathon holder 2\:01\:09 (Sept 2022)
+![Eliud Kipchoge](assets/lect12c-fermentation/image_006.png)
 
 === layout: one-panel
-@replaceme
 
-# *World Record Progression*
+# *East African Distance Running*
 
 @body
 
-- 2\:05\:42 Khalid Khannouchi, Morocco, October 24, 1999, Chicago Marathon
-- 2\:05\:38 Khalid Khannouchi, USA, April 14, 2002, London Marathon
-- 2\:04\:55 Paul Tergat, Kenya, September 28, 2003, Berlin Marathon
-- 2\:04\:26 Haile Gebrselassie, Ethiopia, September 30, 2007, Berlin Marathon
-- 2\:03\:59 Haile Gebrselassie, Ethiopia, September 28, 2008, Berlin Marathon
-- 2\:03\:38 Patrick Makau, Kenya, September 25, 2011, Berlin Marathon
-- 2\:03\:23 Wilson Kipsang, Kenya, September 29, 2013, Berlin Marathon
-- 2\:02\:57 Dennis Kimetto, Kenya, September 28, 2014, Berlin Marathon
-- 2\:01\:39 Eliud Kipchoge, Kenya, September 16, 2018, Berlin Marathon
-- 2\:01\:09 Eliud Kipchoge, Kenya, September 25, 2022, Berlin Marathon
-
-- The Berlin Marathon's flat and straight course, coupled with cooler temperatures in September, makes it an ideal race for elite runners to set new world records.
+- Many elite distance runners come from Kalenjin communities in Kenya; elite distance running also has a broader East African history.
+- This observed pattern does not establish a group-wide genetic advantage or a single cause.
+- Possible influences include physiology, training, environment, culture, and opportunity.
 
 === layout: one-panel
+
+# *Marathon World Records, 1999-2008*
+
+@body
+
+- 2\:05\:42 Khalid Khannouchi, Morocco, Oct. 24, 1999, Chicago
+- 2\:05\:38 Khalid Khannouchi, USA, Apr. 14, 2002, London
+- 2\:04\:55 Paul Tergat, Kenya, Sept. 28, 2003, Berlin
+- 2\:04\:26 Haile Gebrselassie, Ethiopia, Sept. 30, 2007, Berlin
+- 2\:03\:59 Haile Gebrselassie, Ethiopia, Sept. 28, 2008, Berlin
+
+=== layout: one-panel
+
+# *Marathon World Records, 2011-2022*
+
+@body
+
+- 2\:03\:38 Patrick Makau, Kenya, Sept. 25, 2011, Berlin
+- 2\:03\:23 Wilson Kipsang, Kenya, Sept. 29, 2013, Berlin
+- 2\:02\:57 Dennis Kimetto, Kenya, Sept. 28, 2014, Berlin
+- 2\:01\:39 Eliud Kipchoge, Kenya, Sept. 16, 2018, Berlin
+- 2\:01\:09 Eliud Kipchoge, Kenya, Sept. 25, 2022, Berlin
+
+*Historical progression through 2022.* Berlin's flat course and cool September temperatures favor record attempts.
+
+=== layout: two-panels
 
 # *Unofficial Marathon Record*
 
-@body
+@left
 
-- Nike announced in 2016 that Eliud Kipchoge, Zersenay Tadese, and Lelisa Desisa would attempt to run a sub-two-hour marathon.
-  - goal increase sales of the Nike Vaporfly Next% shoes feature carbon fiber plates and high-density foam to enhance cushioning and energy return.
-- May 2017 Breaking2 event\: Kipchoge finished in 2\:00\:25 with specialized pacers
-  - 2 minutes faster than the world record.
-- [October 2019 Vienna\: Eliud Kipchoge ran the first sub-2 hour marathon in 1\:59\:40.2 with rotating pacers on a flat track.]{color=red}
-  - Vienna attempt was not a WR under IAAF rules, but Guinness World Records accepted it as the "Fastest marathon distance (male)."
-- Kipchoge's success highlights the importance of science and strategy in athletics.
+- In 2016, Nike announced a sub-two-hour attempt by Eliud Kipchoge, Zersenay Tadese, and Lelisa Desisa.
+  - Nike's Breaking2 project tested a prototype shoe with a carbon-fiber plate and high-density foam.
+- May 2017 Breaking2 at Monza\: Kipchoge ran 2\:00\:25 with specialized pacers, 2\:32 below the then-record 2\:02\:57.
 
-=== layout: one-panel
-@replaceme
+@right
+
+- [October 2019 Vienna\: Kipchoge ran 1\:59\:40.2 in a supported event with rotating pacers.]{color=red}
+  - World Athletics classifies the supported run as not an official world record.
+- Guinness World Records listed the run as "Fastest marathon distance (male)."
+
+=== layout: two-panels
 
 # *Fast Twitch Muscle Cells*
 
-@body
-
-![Slide image 7](assets/lect12c-fermentation/image_007.png)
+@left
 
 - Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
 
-- White muscles\: Anaerobic, fatigue quickly, provide intense energy and contraction power
+- Fast glycolytic fibers (one fast-twitch type) fatigue quickly and support powerful contractions.
 - Thicker with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
+
+@right
+
+![Mamdouh "Big Ramy" Elssbiay](assets/lect12c-fermentation/image_007.png)
 
 === layout: one-panel
 
@@ -246,9 +273,9 @@ To sustain high rates of glycolysis under anaerobic conditions, cells require
 
 @body
 
-- Most cellular respiration requires O~2~ to produce ATP
-- Glycolysis can produce ATP with or without O~2~ (in aerobic or anaerobic conditions)
-- In the absence of O~2~, glycolysis couples with fermentation or anaerobic respiration to produce ATP
+- Aerobic respiration uses O~2~ as its final electron acceptor; anaerobic respiration uses an electron transport chain with another final acceptor.
+- Glycolysis can make ATP with or without O~2~.
+- Fermentation regenerates NAD+ for glycolysis; anaerobic respiration uses its electron transport chain to support ATP production.
 
 === layout: one-panel
 
@@ -256,10 +283,10 @@ To sustain high rates of glycolysis under anaerobic conditions, cells require
 
 @body
 
-- Fermentation and anaerobic respiration produce energy without oxygen, but have different end products.
-- [*Anaerobic respiration*]{color=red} uses an electron transport chain with an alternate electron acceptor to produce ATP and inorganic compounds like sulfur or nitrogen.
-- [*Fermentation*]{color=blue} uses phosphorylation to generate ATP and produces organic compounds like lactic acid or ethanol.
-- Fermentation is incomplete, while anaerobic respiration fully oxidizes glucose, producing more ATP.
+- Fermentation and anaerobic respiration differ in electron transfer and ATP production.
+- [*Anaerobic respiration*]{color=red} uses an electron transport chain and a final electron acceptor other than O~2~, such as nitrate.
+- [*Fermentation*]{color=blue} regenerates NAD+ without an electron transport chain; glycolysis supplies the ATP.
+- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation. Fermentation reactions add no ATP.
 
 === layout: one-panel
 
@@ -267,24 +294,51 @@ To sustain high rates of glycolysis under anaerobic conditions, cells require
 
 @body
 
-- Fermentation consists of glycolysis plus reactions that regenerate NAD^+^ to be reused by glycolysis
+- Fermentation reactions regenerate NAD^+^ so glycolysis can continue; they add no ATP.
 - Two common types are\:
   - *alcohol fermentation*
   - *lactic acid fermentation*
 
 === layout: one-panel
 
+# *Where Does ATP Come From?*
 
 @body
 
-![Slide image 8](assets/lect12c-fermentation/image_008.jpg)
+Sketch two linked steps on paper: glucose -> pyruvate -> lactate. In your model, show where ATP is made and how NAD^+^ and NADH cycle. 1 minute.
+
+@speaker-notes
+
+Give students one minute to draw and commit to an individual model. Then give pairs one minute to compare where ATP is made and how NAD^+^ accepts electrons in glycolysis to become NADH, then returns when NADH donates electrons to pyruvate. Ask each student to revise one arrow or explanation for one minute after hearing a partner's reasoning. Students working alone should use that minute to challenge and revise their first model. Look for the distinction between ATP made in glycolysis and NAD^+^ regenerated by fermentation; ethanol and lactate are not additional ATP sources.
+
+=== layout: one-panel
+
+# *Check The Balance*
+
+@body
+
+- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation.
+- In glycolysis, 2 NAD^+^ accept electrons and become 2 NADH.
+- In lactic acid fermentation, 2 pyruvate accept electrons from 2 NADH and become 2 lactate; 2 NAD^+^ are restored.
+- ATP is made in glycolysis; fermentation reactions add no ATP.
+- If NAD^+^ were not restored, glycolysis would stop when its NAD^+^ supply ran out.
+
+@speaker-notes
+
+Have students check their first response and revise it. In lactic acid fermentation, pyruvate accepts electrons from NADH and becomes lactate, regenerating NAD^+^. In alcohol fermentation, acetaldehyde accepts electrons from NADH and becomes ethanol; NADH donates electrons and is oxidized to NAD^+^. The earlier pyruvate decarboxylation releases CO2. In both pathways, glycolysis makes the net 2 ATP per glucose and fermentation reactions add none.
+
+=== layout: one-panel
+
+
+@body
+
+![Pyruvate branches to acetaldehyde, lactate, or acetyl CoA, with carbon dioxide release and NADH or NAD plus changes marked.](assets/lect12c-fermentation/image_008.jpg)
 
 === layout: section
 
 # Alcohol Fermentation Pyruvate &#8594; Ethanol
 
 === layout: one-panel
-@replaceme
 
 # *Alcohol fermentation*
 
@@ -298,17 +352,20 @@ To sustain high rates of glycolysis under anaerobic conditions, cells require
 
 @body
 
-![Slide image 9](assets/lect12c-fermentation/image_009.jpg)
+![A reaction diagram converts pyruvate to acetaldehyde and then ethanol, releasing carbon dioxide and showing NADH and NAD plus exchange.](assets/lect12c-fermentation/image_009.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Alcohol fermentation](assets/lect12c-fermentation/alcohol-fermentation.svg)
 
-![Slide image 10](assets/lect12c-fermentation/image_010.jpg)
+@right
 
-Native reconstruction needed: 16 positioned diagram labels.
+- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation and converts 2 NAD+ to 2 NADH.
+- Each pyruvate releases CO2 as it becomes acetaldehyde.
+- Alcohol dehydrogenase transfers electrons from NADH to acetaldehyde, forming ethanol and restoring NAD+.
+- Fermentation adds no ATP beyond glycolysis.
 
 === layout: section
 
@@ -322,70 +379,65 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 - [*Lactic acid fermentation*]{color=green} reduces pyruvate to lactate, regenerating NAD+ without CO~2~ release
 - Bacteria and fungi use lactic acid fermentation to produce cheese and yogurt
-- Human muscles use lactic acid fermentation for ATP production during low oxygen conditions.
+- Muscle lactate production can support rapid glycolysis during intense exercise; it does not require the whole muscle to be oxygen-deprived.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 11](assets/lect12c-fermentation/image_011.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 12](assets/lect12c-fermentation/image_012.jpg)
-
-- *Glucose*
-
-- *2 ADP + 2*
-
-- *P*
-
-- *i*
-
-- *2 ATP*
-
-- *Glycolysis*
-
-- *2 NAD**^+^*
-
-- *2 NADH*
-
-- *+ 2 H**^+^*
-
-- *2 Pyruvate*
-
-- *2 Lactate*
-
-- *(b) Lactic acid fermentation*
-
-=== layout: section
-
-# Summary
+![A reaction diagram converts pyruvate to L-lactate as NADH and H ions become NAD plus.](assets/lect12c-fermentation/image_011.jpg)
 
 === layout: two-panels
 
 @left
 
-![Slide image 13](assets/lect12c-fermentation/image_013.png)
+![Lactic acid fermentation](assets/lect12c-fermentation/lactic-fermentation.svg)
 
 @right
 
-- If your muscle cells used [alcohol fermentation]{color=#EA7500} instead of [lactic acid fermentation]{color=green}, which of the following might occur?
-  - A. Your cells would make _more_ ATP in anaerobic conditions.
-  - B. Your cells would not be able to produce ATP in anaerobic conditions.
-  - C. Your cells would release _less_ CO~2~ in anaerobic conditions.
-  - D. Your cells would recycle _less_ NADH to NAD^+^ in anaerobic conditions.
-  - E. Sprinting to catch a bus might lead to alcohol intoxication.
+- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation and converts 2 NAD+ to 2 NADH.
+- Glycolysis produces 2 pyruvate.
+- Lactic acid fermentation converts 2 pyruvate to 2 lactate and restores 2 NAD+.
+- This step releases no CO2 and adds no ATP.
 
-=> appear
+=== layout: section
+
+# Summary
+
+=== layout: big-image
+
+@image
+
+![A cartoon shows a blue party bus with passengers, music notes, and a figure leaning out beside a small food and drink symbol.](assets/lect12c-fermentation/image_013.png)
+
+@caption
+
+Imagine sprinting to catch a bus. This is a hypothetical fermentation scenario, not a claim about what real muscles do.
+
+=== layout: multiple-choice
+
+@question
+
+What if muscle cells used alcohol fermentation?
+
+- A. They would make *more* ATP without oxygen.
+- B. They would make no ATP without oxygen.
+- C. They would release *less* CO~2~.
+- D. They would recycle *less* NADH to NAD^+^.
+- E. Sprinting to catch a bus might lead to alcohol intoxication.
+
+@answer
 
 [Answer\: E]{color=red}
+
+=== layout: one-panel
+
+# *A Hypothetical Answer*
+
+@body
+
+Choice E is the playful hypothetical: alcohol fermentation makes ethanol while regenerating NAD+. That does not mean sprinting would guarantee intoxication; a pathway product alone does not establish how much ethanol reaches the blood or brain. Fermentation itself adds no ATP: glycolysis makes 2 net ATP per glucose.
 
 === layout: two-panels
 
@@ -396,14 +448,18 @@ Native reconstruction needed: 16 positioned diagram labels.
 - [Cellular respiration]{color=red}
   - Glycolysis oxidizes glucose to pyruvate for ATP production.
   - Oxygen is the final electron acceptor.
-  - Produces 38 ATP per glucose molecule.
+  - Yields about 30 ATP per glucose in an animal cell; estimates vary.
 
 @right
 
 - [Fermentation]{color=green}
   - Glycolysis oxidizes glucose to pyruvate for ATP production.
   - An organic molecule serves as the final electron acceptor (pyruvate or acetaldehyde).
-  - Produces 2 ATP per glucose molecule.
+  - Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation; fermentation adds no ATP.
+
+@speaker-notes
+
+The historical accounting estimate of 38 ATP per glucose is retained as a note because it appears in older textbook treatments. Modern estimates for an animal cell are about 30 ATP per glucose and vary with the shuttle and accounting assumptions. Fermentation adds no ATP beyond glycolysis: glycolysis yields 2 net ATP per glucose, and fermentation regenerates NAD+.
 
 === layout: multiple-choice
 
@@ -413,7 +469,7 @@ The purpose of fermentation reactions is
 
 - A. To regenerate NAD+ so glycolysis can continue
 - B. To make alcohol or lactic acid that cells can metabolize for energy under anaerobic conditions
-- C. To make additional ATP when respiration can&#8217;t make ATP fast enough
+- C. To make additional ATP when respiration can't make ATP fast enough
 - D. To slow down cellular oxygen consumption when oxygen is scarce
 - E. To make organic molecules that cells can store until oxygen becomes available
 
@@ -425,27 +481,28 @@ The purpose of fermentation reactions is
 
 # Glycolysis and the citric acid cycle (CAC) are major intersections to various catabolic and anabolic pathways
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Metabolic pathways](assets/lect12c-fermentation/metabolic-pathways.svg)
 
-![Slide image 14](assets/lect12c-fermentation/image_014.jpg)
+@right
 
-Native reconstruction needed: 16 positioned diagram labels.
-
-- Fig. 9-20
+- Proteins -> amino acids; carbohydrates -> sugars; fats -> glycerol and fatty acids.
+- Sugars and glycerol enter glycolysis; amino acids can enter at pyruvate, acetyl CoA, or the citric acid cycle.
+- Fatty acids enter at acetyl CoA; amino acid breakdown can release NH3.
+- Pyruvate -> acetyl CoA -> citric acid cycle -> oxidative phosphorylation.
 
 === layout: two-panels
 
 @left
 
-![Slide image 15](assets/lect12c-fermentation/image_015.jpg)
+![Proteins, carbohydrates and fats feed into different points in central metabolism.](assets/lect12c-fermentation/image_015.jpg)
 
 @right
 
-- During intense exercise, as muscles go into anaerobiosis, the body will increase its consumption of
+- During intense exercise, which nutrient supplies glucose for rapid glycolysis?
   - A. fats.
   - B. proteins.
   - C. carbohydrates.
@@ -457,29 +514,28 @@ Native reconstruction needed: 16 positioned diagram labels.
 [Answer\: C]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Complete Set of Metabolic Pathways &#8211; All Organisms*
 
 @body
 
-![Slide image 16](assets/lect12c-fermentation/image_016.png)
+![A dense multicolored map lays out metabolic pathways across a large network of connected reactions.](assets/lect12c-fermentation/image_016.png)
 
-- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+@citation
+
+https://www.genome.jp/kegg/pathway/map/map01100.html
 
 === layout: one-panel
-@replaceme
 
 # *Complete Set of Metabolic Pathways &#8211;&#160;Cellular Respiration*
 
 @body
 
-![Slide image 17](assets/lect12c-fermentation/image_017.png)
+![Cellular respiration region of the pathway map](assets/lect12c-fermentation/image_017.png)
 
-- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+@citation
 
-- [Cellular]{color=red}
-- [Respiration]{color=red}
+https://www.genome.jp/kegg/pathway/map/map01100.html
 
 === layout: one-panel
 
@@ -492,7 +548,6 @@ Native reconstruction needed: 16 positioned diagram labels.
 - In general terms, explain the role of the electron transport chain in cellular respiration
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -510,6 +565,20 @@ Native reconstruction needed: 16 positioned diagram labels.
 - 09\_06CellularRespiration.mpg
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Glycolysis makes 2 ATP per glucose by substrate-level phosphorylation.
+- Fermentation returns NAD+ so glycolysis can continue without oxygen.
+- Alcohol fermentation forms ethanol and CO2; lactic acid fermentation forms lactate.
+- Fermentation adds no ATP beyond glycolysis.
+
+=== layout: theend
 
 # THE END

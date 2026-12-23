@@ -6,77 +6,72 @@ color-theme: genetics
 
 ## Cellular Microscopy, Part 2
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
 ## February 4, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Use object size and resolution to choose a microscopy method.
+- Explain what light, confocal, super-resolution, SEM, and TEM images can show.
+- Identify shared features of cells and distinguish prokaryotic from eukaryotic cells.
+- Describe the plasma membrane as a selective boundary built from a phospholipid bilayer.
+
+@citation
+
+OpenStax, _Biology 2e_, section 4.1.
+
 === layout: section
 
-# How do we look at cells?
+# How Do We Look at Cells?
 
 === layout: section
 
 # Microscopy
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 1](assets/lect06c-cells_2-microscopy/image_001.jpg)
-
-- *10 m*
-
-- *1 m*
-
-- *0.1 m*
-
-- *1 cm*
-
-- *1 mm*
-
-- *100 &#181;m*
-
-- *Human egg*
-
-- *Frog egg*
-
-- *Chicken egg*
-
-- *Length of some nerve and muscle cells*
-
-- *Human height*
-
-- *Unaided eye*
-
-=== layout: one-panel
-@replaceme
-
+# What Can We See Without A Microscope?
 
 @body
 
-![Slide image 2](assets/lect06c-cells_2-microscopy/image_002.jpg)
+![Biological sizes visible to the unaided eye](assets/lect06c-cells_2-microscopy/recovered-unaided-scale.svg)
 
-Native reconstruction needed: 23 positioned diagram labels.
+=== layout: two-panels
+# From Cells to Molecules
 
-- *Light microscopy*
+@left
 
-- *Electron microscopy*
+![Scale of cells and biological structures](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
 
-=== layout: one-panel
-@replaceme
+@right
 
+- *The scale runs from centimeters through fractions of a nanometer.*
+- *Most plant and animal cells span about 10-100 &micro;m; many bacteria are about 1-10 &micro;m.*
+- *The diagram compares the size ranges of light, super-resolution, and electron microscopy.*
 
-@body
+@speaker-notes
+
+The recovered diagram keeps the original 2024 figure's labels and scale marks together. The colored arrows show broad ranges, not guarantees for every instrument or specimen.
+
+=== layout: two-panels
+# The Scale of Biological Structures
+
+@left
+
+![Scale of biological structures](assets/lect06c-cells_2-microscopy/image_003.png)
+
+@right
 
 - *The Scale of Biological Structures*
 
-- [[*http\://www.jic.ac.uk/microscopy/images/scale.gif*](http://www.jic.ac.uk/microscopy/images/scale.gif)]{color=#009999 underline=true}
+- [John Innes Centre scale diagram](http://www.jic.ac.uk/microscopy/images/scale.gif)
 
-![Slide image 3](assets/lect06c-cells_2-microscopy/image_003.png)
 
 === layout: one-panel
 
@@ -85,9 +80,49 @@ Native reconstruction needed: 23 positioned diagram labels.
 @body
 
 - The quality of an image depends on
-  - [*Magnification*]{underline=true}, the ratio of an object&#8217;s image size to its real size
+  - [*Magnification*]{underline=true}, the ratio of an object's image size to its real size
   - [*Resolution*]{underline=true}, the measure of the clarity of the image, or the minimum distance of two distinguishable points
   - [*Contrast*]{underline=true}, visible differences in parts of the sample
+
+=== layout: two-panels
+
+# *A Bigger Image Is Not More Detail*
+
+@left
+
+![Scale of cells and microscopy ranges](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
+
+@right
+
+A fixed sample contains a particle 300 nm across. Two features on the same particle are 100 nm apart. A standard light microscope resolves two points only when they are about 200 nm apart.
+
+Write a one-sentence claim: can this microscope distinguish the two features? Use the resolution limit as evidence. 45 seconds.
+
+@speaker-notes
+
+Have students write and commit individually before discussion. Invite them to compare reasoning with a partner for 60 seconds and revise the sentence. Keep the first prediction visible so they can evaluate it against the evidence.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# *Use the Scale as Evidence*
+
+@left
+
+- No. The features are 100 nm apart, below the 200 nm resolution limit. The particle may be detected, but its features cannot be resolved.
+- Magnification enlarges images but cannot restore unresolved detail.
+- Higher-resolution electron microscopy reveals smaller structures, but preparation kills living cells.
+
+@right
+
+![Scale of cells and microscopy ranges](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
+
+@speaker-notes
+
+Accept a reasoned distinction between the size of one object and the distance needed to distinguish two points. Explain that detecting an object is different from resolving features within it; larger magnification cannot establish detail below the resolution limit.
 
 === layout: section
 
@@ -104,7 +139,7 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 @right
 
-![Slide image 4](assets/lect06c-cells_2-microscopy/image_004.png)
+![Photograph of a compound light microscope with binocular eyepieces, stage, and multiple objective lenses.](assets/lect06c-cells_2-microscopy/image_004.png)
 
 === layout: one-panel
 
@@ -114,113 +149,114 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 - LMs can magnify effectively to about 1,000 times the size of the actual specimen
 - Various techniques enhance contrast and enable cell components to be [*stained*]{underline=true} or [*labeled*]{underline=true}
-- Most subcellular structures, including *organelles* (membrane-enclosed compartments), are too small to be resolved by an LM
+- Many organelle details are too small for an ordinary LM to resolve; contrast methods can make larger components easier to see.
 
 === layout: one-panel
-@replaceme
-
+# Light Microscopy Methods
 
 @body
 
-![Slide image 5](assets/lect06c-cells_2-microscopy/image_005.jpg)
+![Four labeled light microscopy views: unstained and stained brightfield, phase-contrast, and differential-interference-contrast (Nomarski). The 50 micrometer scale bar is at left.](assets/lect06c-cells_2-microscopy/method-comparison-scale.jpg)
 
-- *Brightfield*
-- *(unstained specimen)*
+The four methods show different contrast in cells; the bar represents 50 &micro;m in the specimen.
 
-- *Brightfield*
-- *(stained specimen)*
+=== layout: two-panels
 
-- *Phase-contrast*
+# Brightfield: Stain Changes Contrast
 
-- *Differential-*
-- *interference-contrast*
-- *(Nomarski)*
+@left
 
-- *Light Microscopy (LM)*
+- Upper: brightfield, unstained.
+- Lower: brightfield, stained.
+- Scale bar: 50 &micro;m.
 
-- *50 &#181;m*
+What changes after staining?
+
+@right
+
+![Upper unstained and lower stained brightfield cell views; the 50 micrometer scale bar is between them](assets/lect06c-cells_2-microscopy/method-brightfield-stack-scale.jpg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Staining raises contrast so boundaries and cell contents, including the nucleus, are easier to distinguish. The dye does not increase the microscope's resolving power.
+
+=== layout: two-panels
+
+# Phase Contrast and Nomarski DIC
+
+@left
+
+- Upper: phase-contrast.
+- Lower: Nomarski differential interference contrast (DIC).
+
+What differs in the appearance of cell edges between the two views?
+
+@right
+
+![Upper phase-contrast and lower differential-interference-contrast (Nomarski) views of cells](assets/lect06c-cells_2-microscopy/method-phase-dic-stack.jpg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+The lower Nomarski DIC view has directional, shadow-like edge contrast. This visual relief is an optical effect; it does not mean the specimen is shown as a true 3D surface.
+
+=== layout: two-panels
+
+# Fluorescence Labels Selected Structures
+
+@left
+
+- Fluorescent labels make selected structures stand out against a dark background.
+- The displayed colors distinguish labeled signals; they are not the cell's natural colors.
+- Scale bar: 50 &micro;m.
+
+What information would you need to name the green structures?
+
+@right
+
+![Fluorescence micrograph with distinct colored signals and a 50 micrometer scale bar](assets/lect06c-cells_2-microscopy/method-fluorescence-scale.jpg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Different fluorescent labels can make selected structures distinguishable in the same cell. The colors are assigned to signals and are not natural tissue colors; identify the labeled targets only when a key is provided.
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 6](assets/lect06c-cells_2-microscopy/image_006.jpg)
-
-- *(a) Brightfield (unstained*
-- *specimen)*
-
-- *(b) Brightfield (stained*
-- *specimen)*
-
-- [*TECHNIQUE*]{color=#005472}
-
-- [*RESULTS*]{color=#005472}
-
-- *50 &#181;m*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 7](assets/lect06c-cells_2-microscopy/image_007.jpg)
-
-- *(c) Phase-contrast*
-
-- *(d) Differential-interference-*
-- *contrast (Nomarski)*
-
-- [*TECHNIQUE*]{color=#005472}
-
-- [*RESULTS*]{color=#005472}
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect06c-cells_2-microscopy/image_008.jpg)
-
-- *(e) Fluorescence*
-
-- [*TECHNIQUE*]{color=#553F90}
-
-- [*RESULTS*]{color=#553F90}
-
-- *50 &#181;m*
-
-=== layout: one-panel
-@replaceme
-
+# Confocal Microscopy
 
 @body
 
 - Recent advances in light microscopy
-  - Confocal microscopy and deconvolution microscopy provide sharper images of three-dimensional tissues and cells
-  - New techniques for labeling cells improve resolution
+  - Confocal and deconvolution microscopy reduce out-of-focus blur in three-dimensional samples.
+  - New labeling methods make selected components easier to distinguish from their surroundings.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
+# Confocal Microscopy Uses a Pinhole
 
+@left
 
-@body
+- *(f) Confocal:* Optical imaging that increases resolution and contrast by rejecting out-of-focus light.
+- A pinhole removes out-of-focus areas in thick specimens.
 
-![Slide image 9](assets/lect06c-cells_2-microscopy/image_009.jpg)
+@right
 
-- *(f)  Confocal*
+![Confocal microscopy results in a thick specimen: the upper optical section is sharper, the lower is blurrier, and the scale bar represents 50 micrometers.](assets/lect06c-cells_2-microscopy/confocal-pair-scale.jpg)
 
-- [*TECHNIQUE*]{color=#553F90}
+- *Results:* The upper image is sharper; the lower image is blurrier. Scale bar: 50 &micro;m.
 
-- [*RESULTS*]{color=#553F90}
+@citation
 
-- *50 &#181;m*
-
-- Confocal microscopy is an optical imaging technique used to increase [*resolution and contrast*]{underline=true} of a micrograph.
-- It uses a special pinhole technique to eliminate out-of-focus areas in [*thicker*]{underline=true} specimens.
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
 
@@ -228,28 +264,28 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 @left
 
-![Slide image 10](assets/lect06c-cells_2-microscopy/image_010.png)
+![Optical diagram traces light through a pinhole and lenses, showing rays from above and below best focus.](assets/lect06c-cells_2-microscopy/image_010.png)
 
 @right
 
-![Slide image 11](assets/lect06c-cells_2-microscopy/image_011.png)
+![Photograph of a box-shaped confocal microscope labeled Clarity LFC.](assets/lect06c-cells_2-microscopy/image_011.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
+# Super-Resolution: Which View Shows More Detail?
 
+@left
 
-@body
+![Paired green fluorescence micrographs with the 1 micrometer scale bar and 2011 Pearson credit; the lower image resolves separated green dots that appear diffuse in the upper image.](assets/lect06c-cells_2-microscopy/superresolution-scaled-pair.svg)
 
-![Slide image 12](assets/lect06c-cells_2-microscopy/image_012.jpg)
+@right
 
-- *Super-resolution Light*
-- *Microscope*
+![Schematic pairs a yellow fluorescence image with layered illumination patterns and a super-resolution imaging setup.](assets/lect06c-cells_2-microscopy/image_013.png)
 
-- *1 &#61549;m*
+![Photograph of a white microscope with a tall black imaging unit mounted above its stage.](assets/lect06c-cells_2-microscopy/image_014.png)
 
-![Slide image 13](assets/lect06c-cells_2-microscopy/image_013.png)
+@speaker-notes
 
-![Slide image 14](assets/lect06c-cells_2-microscopy/image_014.png)
+Which view resolves more detail? The lower image shows separated green dots where the upper image has diffuse spots. The scale bar represents 1 &micro;m.
 
 === layout: two-panels
 
@@ -287,45 +323,38 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
   - TEMs are used mainly to study the internal structure of cells
 
 === layout: two-panels
-@replaceme
-
 # *Transmission Electron Microscopy*
 
 @left
 
 - Capable of looking at very small things
-- Light microscope have maximal resolution of about 200&#160;nm (bacteria)
-- Electron microscopes have a limiting resolution of about 0.2&#160;nm (atoms)
-- This 1000x difference allows for visualization at the atomic level
+- A typical light microscope resolves details about 200 nm apart.
+- Electron microscopes use electrons with much shorter wavelengths than visible light.
+- Some electron microscopes resolve sub-nanometer details; the practical limit depends on the instrument and specimen.
 
 @right
 
-![Slide image 16](assets/lect06c-cells_2-microscopy/image_016.jpg)
+![Photograph of a tall beige transmission electron microscope column on a laboratory desk.](assets/lect06c-cells_2-microscopy/image_016.jpg)
 
 === layout: one-panel
-@replaceme
+# Label the Electron Microscope
 
 
 @body
 
-![Slide image 16](assets/lect06c-cells_2-microscopy/image_016.jpg)
+![Transmission electron microscope with labeled components](assets/lect06c-cells_2-microscopy/recovered-electron-microscope-labels.svg)
 
-- [Electron gun]{color=#414141}
+@speaker-notes
 
-- [Viewing screen]{color=#414141}
-
-- [Sample loading area]{color=#414141}
-
-- [Controls]{color=#414141}
-
-- [Camera]{color=#414141}
+The composite restores the five component labels and arrows from page 23 of the 2024 PDF.
 
 === layout: one-panel
 
+# A Large Electron Microscope Facility
 
 @body
 
-![Slide image 17](assets/lect06c-cells_2-microscopy/image_017.jpg)
+![A transmission electron microscope diagram appears beside a researcher at a large instrument in a laboratory.](assets/lect06c-cells_2-microscopy/image_017.jpg)
 
 === layout: two-over-one-panels
 
@@ -333,72 +362,53 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 @top-left
 
-![Slide image 18](assets/lect06c-cells_2-microscopy/image_018.png)
+![Tall modular electron microscope enclosure shown as a gray and black equipment tower.](assets/lect06c-cells_2-microscopy/image_018.png)
 
 @top-right
 
-![Slide image 19](assets/lect06c-cells_2-microscopy/image_019.png)
+![A person stands beside the open equipment bay of a large electron microscope.](assets/lect06c-cells_2-microscopy/image_019.png)
 
 @bottom
 
 - [https\://semc.nysbc.org/instrumentation/](https://semc.nysbc.org/instrumentation/)
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
+# Cryo-Electron Microscopy in Practice
 
-# *FEI Titan Krios*
+@top-left
 
-@body
+![Tall modular electron microscope enclosure shown as a gray and black equipment tower.](assets/lect06c-cells_2-microscopy/image_018.png)
 
-![Slide image 19](assets/lect06c-cells_2-microscopy/image_018.png)
+@top-right
 
-![Slide image 19](assets/lect06c-cells_2-microscopy/image_019.png)
+![A person stands beside the open equipment bay of a large electron microscope.](assets/lect06c-cells_2-microscopy/image_019.png)
 
-- [https\://semc.nysbc.org/instrumentation/](https://semc.nysbc.org/instrumentation/)
+@bottom-left
 
-![Slide image 20](assets/lect06c-cells_2-microscopy/image_020.png)
+![Bright graphic reads 5 million dollars in large blue and red text over a patterned green background.](assets/lect06c-cells_2-microscopy/image_020.png)
 
-=== layout: one-panel
+@bottom-right
 
-
-@body
-
-![Slide image 21](assets/lect06c-cells_2-microscopy/image_021.png)
+FEI Titan Krios. Instrument information: [New York Structural Biology Center](https://semc.nysbc.org/instrumentation/).
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 22](assets/lect06c-cells_2-microscopy/image_022.jpg)
+![Three-column line diagram compares light, transmission electron, and scanning electron microscope paths through lenses and specimen.](assets/lect06c-cells_2-microscopy/image_021.png)
 
-- *(a) Scanning electron*
-- *microscopy (SEM)*
+=== layout: one-panel
+# Comparing Surface and Internal Views
 
-- [*TECHNIQUE*]{color=#005472}
 
-- [*RESULTS*]{color=#005472}
+@body
 
-- *(b) Transmission electron*
-- *microscopy (TEM)*
+![SEM surface and TEM section views of cilia](assets/lect06c-cells_2-microscopy/recovered-sem-tem-comparison.svg)
 
-- *Cilia*
+@speaker-notes
 
-- *Longitudinal*
-- *section of*
-- *cilium*
-
-- *Cross section*
-- *of cilium*
-
-- *1 &#181;m*
-
-- *1 &#181;m*
-
-- [SURFACE PICTURE]{color=green}
-
-- [GOES THROUGH THE SAMPLE]{color=green}
+The recovered composite keeps the original SEM and TEM labels, cilium views, and scale bars together. Ask students to connect the image type to surface versus internal structure.
 
 === layout: two-panels
 
@@ -406,7 +416,7 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 @left
 
-![Slide image 23](assets/lect06c-cells_2-microscopy/image_023.png)
+![Two grayscale views show dots throughout a dark oval on the left and a rounded, textured shape with shadows on the right.](assets/lect06c-cells_2-microscopy/image_023.png)
 
 @right
 
@@ -421,11 +431,11 @@ Which image shows a scanning electron micrograph (SEM)?
 
 === layout: one-panel
 
-# *Fruit fly brain*
+# A Fruit Fly Brain in Serial Sections
 
 @body
 
-![Slide image 24](assets/lect06c-cells_2-microscopy/image_024.png)
+![A small fruit fly appears on a numbered measuring scale under magnification.](assets/lect06c-cells_2-microscopy/image_024.png)
 
 === layout: two-panels
 
@@ -440,33 +450,33 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @right
 
-![Slide image 25](assets/lect06c-cells_2-microscopy/image_025.png)
+![A rectangular stack of many thin specimen sections illustrates serial imaging.](assets/lect06c-cells_2-microscopy/image_025.png)
 
 === layout: one-panel
-@replaceme
+# Following Tissue Structure
 
 
 @body
 
-![Slide image 26](assets/lect06c-cells_2-microscopy/image_026.png)
+![Annotated grayscale tissue section shows colored overlays tracing structures across a dense field of cells.](assets/lect06c-cells_2-microscopy/image_026.png)
 
 === layout: one-panel
-@replaceme
 
 # *Incredible detail*
 
 @body
 
-![Slide image 27](assets/lect06c-cells_2-microscopy/image_027.png)
+![Grayscale tissue micrograph uses arrows to mark nuclei, a mitochondrion, nerves, glia, and a lineage bundle.](assets/lect06c-cells_2-microscopy/image_027.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Stack the images to create a 3D volume*
+# *Stack the Images to Create a 3D Volume*
 
-@body
+@left
 
-![Slide image 28](assets/lect06c-cells_2-microscopy/image_028.png)
+![A three-dimensional block is formed from many stacked grayscale tissue sections.](assets/lect06c-cells_2-microscopy/image_028.png)
+
+@right
 
 - [http\://www.janelia.org/team-project/fly-em](http://www.janelia.org/team-project/fly-em)
 
@@ -491,7 +501,7 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 === layout: section
 
-# What are some basic features of ALL cells? (including _bacteria, plant, and animal cells_)
+# Features Shared by Typical Prokaryotic and Eukaryotic Cells
 
 === layout: one-panel
 
@@ -499,26 +509,26 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 @body
 
-- Basic features of all cells\:
-  - [Cell membrane]{color=red} &#8211; plasma membrane or cell wall
-  - [Cytosol]{color=red} &#8211;&#160;semifluid substance called
-  - [Chromosomes]{color=red} &#8211; carry genes
-  - [Ribosomes]{color=red} &#8211; make proteins
+- Basic features of typical prokaryotic and eukaryotic cells\:
+  - [Plasma membrane]{color=red} - separates the cell's interior from its environment
+  - [Cytoplasm]{color=red} - cytosol plus the components within it
+  - [DNA]{color=red} - carries genetic information
+  - [Ribosomes]{color=red} - synthesize proteins
 
 === layout: section
 
-# What are some basic features of prokaryotic cells?
+# What Makes a Cell Prokaryotic?
 
 === layout: one-panel
 
-# *Prokaryotic cells*
+# *Prokaryotic Cells*
 
 @body
 
 - [_No nucleus_]{color=red}
-- DNA in an unbound region called the [nucleoid]{color=red}
+- DNA in a region called the [nucleoid]{color=red}, without a surrounding nuclear envelope
 - [_No membrane-bound organelles_]{color=red}
-- [Cytoplasm]{color=red} bound by the plasma membrane
+- [Cytoplasm]{color=red} enclosed by the plasma membrane
 
 === layout: two-panels
 
@@ -531,7 +541,7 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 @right
 
-![Slide image 29](assets/lect06c-cells_2-microscopy/image_029.png)
+![Cutaway diagram of a rod-shaped bacterium labels its cell envelope, internal contents, chromosome region, surface projections, and flagellum.](assets/lect06c-cells_2-microscopy/image_029.png)
 
 === layout: two-panels
 
@@ -539,34 +549,41 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 @left
 
-![Slide image 29](assets/lect06c-cells_2-microscopy/image_029.png)
+![Cutaway diagram of a rod-shaped bacterium labels its cell envelope, internal contents, chromosome region, surface projections, and flagellum.](assets/lect06c-cells_2-microscopy/image_029.png)
 
 @right
 
 - Prokaryotic cells have [no internal compartments]{underline=true},
-  - the only organelle is genetic material
-- Today, they survive as bacteria and archaebacteria
+  - they lack membrane-bound organelles
+- Prokaryotes today include Bacteria and Archaea
   - No membrane-bound organelles
   - [they have no nucleus]{underline=true}
-  - their genetic material floats in their cytoplasm, anchored at one spot to the cell membrane called the [nucleoid]{underline=true}
+  - their DNA is concentrated in a region called the [nucleoid]{underline=true}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Prokaryotic Cell: Diagram And TEM*
 
-@body
+@left
 
-![Slide image 30](assets/lect06c-cells_2-microscopy/image_030.jpg)
+![Prokaryotic bacterium diagram and micrograph](assets/lect06c-cells_2-microscopy/recovered-prokaryotic-cell.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@right
+
+- The diagram labels the cell envelope, nucleoid, ribosomes, fimbriae, flagella, and bacterial chromosome.
+- The TEM is a thin section of *Bacillus coagulans*; its scale bar is 0.5 &micro;m.
+
+@speaker-notes
+
+The recovered composite restores the 2024 figure's labels and leaders. Not every bacterium has a capsule, fimbriae, or flagella.
 
 === layout: section
 
-# What are some basic features of eukaryotic cells?
+# What Makes a Cell Eukaryotic?
 
 === layout: one-panel
 
-# *Eukaryotic cells*
+# *Eukaryotic Cells*
 
 @body
 
@@ -581,7 +598,7 @@ Native reconstruction needed: 13 positioned diagram labels.
 
 @left
 
-![Slide image 31](assets/lect06c-cells_2-microscopy/image_031.jpg)
+![Colorful cutaway illustration of a eukaryotic cell labels its nucleus, membrane, and multiple organelles.](assets/lect06c-cells_2-microscopy/image_031.jpg)
 
 @right
 
@@ -595,8 +612,8 @@ Native reconstruction needed: 13 positioned diagram labels.
 
 @body
 
-- The plasma membrane is a selective barrier that allows sufficient passage of oxygen, nutrients, and waste to service the volume of every cell
-- The general structure of a biological membrane is a double layer of phospholipids
+- The plasma membrane separates a cell's interior from its environment and controls what enters and leaves.
+- Its basic structure is a phospholipid bilayer with associated proteins.
 
 === layout: one-panel
 
@@ -604,52 +621,41 @@ Native reconstruction needed: 13 positioned diagram labels.
 
 @body
 
-![Slide image 32](assets/lect06c-cells_2-microscopy/image_032.jpg)
+![Labeled membrane diagram shows a phospholipid bilayer with embedded proteins, surface molecules, and cholesterol.](assets/lect06c-cells_2-microscopy/image_032.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *The Plasma Membrane in Section*
 
-@body
+@left
 
-![Slide image 33](assets/lect06c-cells_2-microscopy/image_033.jpg)
+![Labeled plasma membrane structure and TEM](assets/lect06c-cells_2-microscopy/recovered-plasma-membrane.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@right
 
-=== layout: one-panel
-@replaceme
+- The labeled diagram connects a 0.1 &micro;m TEM view with a magnified bilayer model.
+- Hydrophilic regions face water; hydrophobic tails occupy the bilayer interior.
+- Proteins and carbohydrate side chains are associated with the bilayer.
 
+=== layout: big-image
 
-@body
+@image
 
-![Slide image 34](assets/lect06c-cells_2-microscopy/image_034.jpg)
+![Scale-bar lengths for the six colorized micrographs: human uterus animal cells (10 &micro;m), budding yeast (5 &micro;m), a single yeast cell (1 &micro;m), duckweed plant cells (5 &micro;m), Chlamydomonas SEM (8 &micro;m), and Chlamydomonas TEM (1 &micro;m). The single yeast cell spans 84 equal units while its 1 &micro;m scale bar spans 19 of those units. Labels identify cell features.](assets/lect06c-cells_2-microscopy/recovered-eukaryotic-cells.svg)
 
-Native reconstruction needed: 28 positioned diagram labels.
+@caption
 
-- *Animal Cells*
+*Comparing Eukaryotic Cells.* Find the animal, fungal, plant and unicellular examples. Use the 1 &micro;m bar on the single yeast cell. About how wide is it?
 
-- *Fungal Cells*
+@speaker-notes
 
-- *Plant Cells*
-
-- *Unicellular*
-- *Eukaryotes*
-
-- *10 &#956;m*
-
-- *5 &#956;m*
-
-- *5 &#956;m*
-
-- *1 &#956;m*
-
-- *8 &#956;m*
+The recovered composite preserves all 28 labels and scale bars from the 2024 PDF alongside their original micrographs. For the single yeast cell at top right, divide its width by the scale-bar length. The ratio 84/19 gives about 4.4 bar lengths, or 4.4 &micro;m. As a plant-image follow-up, ask students to identify the chloroplasts.
 
 === layout: multiple-choice
 
 @question
 
-All of the following are part of a prokaryotic cell EXCEPT \_\_\_\_\_.
+Which structure is absent from a typical walled bacterial cell?
 
 - A) a cell wall
 - B) a plasma membrane
@@ -658,9 +664,33 @@ All of the following are part of a prokaryotic cell EXCEPT \_\_\_\_\_.
 
 @answer
 
-[Answer\: D]{color=red}
+[Answer\: D) mitochondria]{color=red}
+
+@speaker-notes
+
+Prokaryotes lack membrane-bound organelles such as mitochondria. The stem specifies a walled bacterial cell because not all bacteria have cell walls.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Magnification enlarges an image; resolution determines which nearby details can be distinguished.
+- Choose an imaging method from the question, target size, and whether the specimen must remain alive.
+- SEM emphasizes surface structure; TEM reveals internal structure in a prepared specimen.
+- Typical cells have a plasma membrane, cytosol, genetic material, and ribosomes.
+- Prokaryotic cells lack a nucleus and membrane-bound organelles; eukaryotic cells have both.
+- A phospholipid bilayer forms the plasma membrane's basic structure.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: theend
 
 # THE END

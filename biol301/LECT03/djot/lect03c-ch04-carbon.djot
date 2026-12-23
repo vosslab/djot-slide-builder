@@ -6,43 +6,32 @@ color-theme: genetics
 
 ## Carbon
 
-## Chapter 4
+## Chapter 2
 
 ## Dr. Neil Voss
 
 ## January 26, 2027
 
-=== layout: two-panels
-@replaceme
+=== layout: bookend
 
-# *Chapter 2-4 Material*
+# Learning Objectives
 
-@left
+@body
 
-- Chapter 2
-  - 4 Elements of Life
-  - 3 Subatomic particles
-  - Compounds and Isotopes
-  - 3 Types of Chemical Bonds & a Force
-  - Periodic table
-  - Molecular shape
-- Chapter 3
-  - Properties of Water
-  - Hydrogen bonding
-  - Hydrophobic and hydrophilic
-  - Solute, solvent, and solution
-  - pH and buffers
+By the end of this lecture, you should be able to:
 
-@right
+- Explain how carbon's four covalent bonds support diverse organic molecules.
+- Distinguish structural, cis-trans, and mirror-image isomers.
+- Identify seven common functional groups and connect them to a chemical property.
+- Explain how ATP's phosphate groups participate in energy transfer.
 
-- Chapter 4
-  - Organic compounds
-  - Carbon chains
-  - Structural Isomers
-  - Geometric Isomers
-  - Enantiomers
-  - 7 Chemical functional groups
-  - ATP as energy
+@citation
+
+OpenStax, _Biology 2e_, section 2.3.
+
+=== layout: section
+
+# Carbon-Based Molecules
 
 === layout: one-panel
 
@@ -66,33 +55,46 @@ color-theme: genetics
 - Carbon is unparalleled in its ability to form large, complex, and varied molecules
 - Proteins, DNA, carbohydrates, and other molecules that distinguish living matter are all composed of carbon compounds
 
-=== layout: section
+=== layout: two-panels
 
-# Carbon-based molecules
+# How Many Bonds Does Carbon Make?
 
-=== layout: one-panel
+@left
 
-@body
+![A central magenta atom sits among white atoms in a three-dimensional ball-and-stick model.](assets/lect03c-ch04-carbon/image_001.png)
+![A magenta center is surrounded by white atoms in a compact molecular model.](assets/lect03c-ch04-carbon/image_002.png)
+![White atoms extend from a magenta central atom in a three-dimensional model.](assets/lect03c-ch04-carbon/image_003.png)
 
-- How many bonds does carbon make?
+@right
 
-![Slide image 1](assets/lect03c-ch04-carbon/image_001.png)
+![Two white atoms connect through a magenta center in a bent molecular model.](assets/lect03c-ch04-carbon/image_004.png)
+![A magenta center and white atoms form another spatial molecular arrangement.](assets/lect03c-ch04-carbon/image_005.png)
 
-=> appear
-- [4]{color=red}
+=== layout: multiple-choice
 
-=== layout: one-panel
-@replaceme
+@question
 
-# Figure 4.1a
+Compare the five carbon models. Write one numeral for the number of covalent bonds carbon makes, then commit before the reveal.
 
-@body
+- 1
+- 2
+- 3
+- 4
+- 5
 
-![Slide image 6](assets/lect03c-ch04-carbon/image_006.png)
+@answer
 
-- *Carbon can bond to four other atoms or*
-- *groups of atoms, making a large variety of*
-- *molecules possible.*
+[4]{color=red}
+
+=== layout: big-image
+
+@image
+
+![A central dark atom connects to red, blue, and white atoms in a ball-and-stick model.](assets/lect03c-ch04-carbon/image_006.png)
+
+@caption
+
+Carbon can form four covalent bonds to other atoms or groups, supporting a wide variety of molecules.
 
 === layout: one-panel
 
@@ -110,7 +112,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 7](assets/lect03c-ch04-carbon/image_007.png)
+![A pie chart shows drawing a perfect hexagon as the largest slice among organic chemistry topics.](assets/lect03c-ch04-carbon/image_007.png)
 
 === layout: one-panel
 
@@ -118,7 +120,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 8](assets/lect03c-ch04-carbon/image_008.png)
+![A pie chart gives the largest share to a category labeled MAGIC among reaction steps.](assets/lect03c-ch04-carbon/image_008.png)
 
 === layout: one-panel
 
@@ -130,157 +132,108 @@ color-theme: genetics
 - The skeletons may vary in [*length*]{underline=true} and may be [*straight*]{underline=true}, [*branched*]{underline=true}, or arranged in closed [*rings*]{underline=true}.
 - The carbon skeletons may also include [*double bonds*]{underline=true}.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 4.3
+@image
 
-@body
+![A table compares methane, ethane, and ethene using formulas, structural drawings, and molecular models.](assets/lect03c-ch04-carbon/image_009.jpg)
 
-![Slide image 9](assets/lect03c-ch04-carbon/image_009.jpg)
+@caption
 
-- *Molecule*
+Methane (CH~4~), ethane (C~2~H~6~), and ethene (C~2~H~4~) show how carbon count and bond order affect structure.
 
-- *(a) Methane*
+=== layout: big-image
 
-- *(b) Ethane*
+@image
 
-- *(c) Ethene*
-- *(ethylene)*
+![Electron shell diagrams compare the outer electrons of hydrogen, oxygen, nitrogen, and carbon.](assets/lect03c-ch04-carbon/image_010.jpg)
 
-- *Molecular*
-- *Formula*
+@caption
 
-- *Structural*
-- *Formula*
+Four common elements in organic molecules are shown with their valences: hydrogen 1, oxygen 2, nitrogen 3, and carbon 4.
 
-- *Ball-and-Stick Model*
-
-- *Space-Filling*
-- *Model*
-
-- *CH**~4~*
-
-- *C**~2~**H**~6~*
-
-- *C**~2~**H**~4~*
-
-=== layout: one-panel
-@replaceme
-
-# *Four Common Elements in Organic Molecules*
-
-@body
-
-![Slide image 10](assets/lect03c-ch04-carbon/image_010.jpg)
-
-- *Hydrogen*
-- *(valence = 1)*
-
-- *Oxygen*
-- *(valence = 2)*
-
-- *Nitrogen*
-- *(valence = 3)*
-
-- *Carbon*
-- *(valence = 4)*
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
 - Carbon atoms can partner with atoms other than hydrogen; for example\:
   - Carbon dioxide\: CO~2~
   - Urea\: CO(NH~2~)~2~
 
-![Slide image 11](assets/lect03c-ch04-carbon/image_011.jpg)
+@right
+
+![Structural formulas show carbon dioxide and urea with carbon bonded to different elements.](assets/lect03c-ch04-carbon/image_011.jpg)
+
+=== layout: big-image
+
+
+@image
+
+![Urea is shown as a ball-and-stick model and a structural formula with oxygen, nitrogen, and hydrogen.](assets/lect03c-ch04-carbon/image_012.jpg)
+
+@caption
+
+Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hydrogen.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 12](assets/lect03c-ch04-carbon/image_012.jpg)
-
-- *Urea*
-
-=== layout: one-panel
-
-@body
-
-- Given a chemical formula for an organic molecule (e.g., C~6~H~12~O~6~), one can usually deduce its:
-  - (more than one answer may be correct)
+- From the formula C~6~H~12~O~6~, which property can you calculate directly?
   - A) Structure
-  - B) Molecular weight
+  - B) Molecular mass
   - C) Solubility in water
   - D) Smell
+- On paper, record one letter and one sentence explaining what the formula tells you. Commit before discussing.
+- Take 30 seconds to decide, compare reasoning with a partner for 60 seconds, then revise or keep your answer.
 
 => appear
-- [Answers\:]{color=red}
-- [(B) molecular weight]{color=red}
-- [(C) solubility]{color=red}
+- [Answer\: B, molecular mass]{color=red}
 
 === layout: one-panel
 
-# *C**~6~**H**~12~**O**~6~* *isomers*
+# What A Formula Can And Cannot Tell You
 
 @body
 
-![Slide image 13](assets/lect03c-ch04-carbon/image_013.png)
+- A molecular formula gives the number and kinds of atoms, so it determines molecular mass.
+- The formula alone does not determine how atoms are connected or arranged in 3D.
+- Those structures can differ in properties such as solubility. If you assume a particular structure, you may predict a property; the formula by itself is not enough.
 
 === layout: one-panel
 
-# *C**~6~**H**~12~**O**~6~* *isomers*
+# C~6~H~12~O~6~ Isomers
 
 @body
 
-![Slide image 14](assets/lect03c-ch04-carbon/image_014.png)
+![Eight Fischer projections compare the hydroxyl arrangements of named D-form six-carbon sugars.](assets/lect03c-ch04-carbon/image_013.png)
 
 === layout: one-panel
 
-# *C**~6~**H**~12~**O**~6~* *isomers*
+# C~6~H~12~O~6~ Isomers
 
 @body
 
-![Slide image 15](assets/lect03c-ch04-carbon/image_015.png)
+![Eight Fischer projections compare named D and L forms of six-carbon ketose sugars.](assets/lect03c-ch04-carbon/image_014.png)
 
 === layout: one-panel
-@replaceme
 
-# Figure 4.5
+# C~6~H~12~O~6~ Isomers
 
 @body
 
-![Slide image 16](assets/lect03c-ch04-carbon/image_016.jpg)
+![Eight ring diagrams show six-carbon sugar forms with varied hydroxyl orientations and labels.](assets/lect03c-ch04-carbon/image_015.png)
 
-- *(a) Length*
+=== layout: big-image
 
-- *(b) Branching*
+@image
 
-- *(d) Presence of rings*
+![Structural formulas vary carbon chain length, branching, ring shape, and double-bond placement.](assets/lect03c-ch04-carbon/image_016.jpg)
 
-- *(c) Double bond position*
+@caption
 
-- *Ethane*
-
-- *Propane*
-
-- *1-Butene*
-
-- *2-Butene*
-
-- *Butane*
-
-- *2-Methylpropane*
-- *(isobutane)*
-
-- *Cyclohexane*
-
-- *Benzene*
+Carbon skeletons vary in length, branching, double-bond position, and ring structure.
 
 === layout: one-panel
 
@@ -292,24 +245,15 @@ color-theme: genetics
 - Many organic molecules, such as fats, have hydrocarbon components
 - Hydrocarbons can undergo reactions that release a large amount of energy
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 4.6
+@image
 
-@body
+![A micrograph of adipose tissue points to a diagram of a fat molecule with three long tails.](assets/lect03c-ch04-carbon/image_017.jpg)
 
-![Slide image 17](assets/lect03c-ch04-carbon/image_017.jpg)
+@caption
 
-- *Nucleus*
-
-- *Fat droplets*
-
-- *(b) A fat molecule*
-
-- *(a) Part of a human adipose cell*
-
-- *10 &#956;m*
+Adipose tissue stores fat droplets; the diagram shows one fat molecule with three hydrocarbon-rich tails. Scale bar: 10 &#956;m.
 
 === layout: one-panel
 
@@ -322,105 +266,90 @@ color-theme: genetics
   - *_Cis-trans_* *isomers* have the same covalent bonds but differ in spatial arrangements, also geometric isomers
   - *Enantiomers* are isomers that are mirror images of each other, also stereoisomers
 
-=== layout: stacked-panels
-@replaceme
+=== layout: big-image
 
-# Figure 4.7a
+@image
 
-@top
+![Two structural formulas show a straight five-carbon chain and a branched five-carbon skeleton.](assets/lect03c-ch04-carbon/image_018.jpg)
 
-- *Isomers* are compounds that have the same molecular formula but different structures and therefore different chemical properties.
-- The two butanes (below) are *structural isomers*, molecules that have the same molecular formula but differ in the covalent arrangement of atoms.
+@caption
 
-@bottom
+Pentane and 2-methylbutane both have formula C~5~H~12~, but their carbon connections differ: they are structural isomers.
 
-![Slide image 18](assets/lect03c-ch04-carbon/image_018.jpg)
+=== layout: big-image
 
-- *(a) Structural isomers*
+@image
 
-- *Pentane*
+![Two alkene diagrams place blue X groups on same-side and opposite-side positions around a double bond.](assets/lect03c-ch04-carbon/image_019.jpg)
 
-- *2-methyl butane*
+@caption
 
-=== layout: stacked-panels
-@replaceme
+Cis-trans isomers share covalent partners but differ in position around a double bond, which prevents free rotation. The X groups are on the same side in cis and opposite sides in trans.
 
-# Figure 4.7b
+=== layout: big-image
 
-@top
+@image
 
-- *Geometric isomers* are compounds with the same covalent partnerships that differ in their spatial arrangement around a carbon-carbon double bond.
-  - [*The double bond does not allow atoms to rotate freely around the bond axis.*]{underline=true}
+![A pair of hands and two tetrahedral models illustrate opposite spatial arrangements.](assets/lect03c-ch04-carbon/image_020.jpg)
 
-@bottom
+@caption
 
-![Slide image 19](assets/lect03c-ch04-carbon/image_019.jpg)
-
-- *(b)* *_Cis-trans_* *isomers*
-
-- *_cis_* *isomer\: The two Xs are*
-- *on the same side.*
-
-- *_trans_* *isomer\: The two Xs are*
-- *on opposite sides.*
+L-alanine and D-alanine are non-superimposable mirror images with formula C~3~H~7~NO~2~.
 
 === layout: one-panel
-@replaceme
 
-# Figure 4.7c
+# Alanine Enantiomers
 
 @body
 
-![Slide image 20](assets/lect03c-ch04-carbon/image_020.jpg)
+- The left model is L-alanine and the right model is D-alanine.
+- Each central carbon is bonded to H, CH~3~, NH~2~, and CO~2~H. Because all four groups differ, the models are non-superimposable mirror images.
+- Enantiomers can have different biological effects, as the next figure shows.
 
-Native reconstruction needed: 13 positioned diagram labels.
+=== layout: big-image
 
-=== layout: one-panel
-@replaceme
+@image
 
-# Figure 4.8
+![Ibuprofen and albuterol enantiomer models](assets/lect03c-ch04-carbon/enantiomer-models.svg)
 
-@body
+@caption
 
-![Slide image 21](assets/lect03c-ch04-carbon/image_021.jpg)
+Look down the left column. Does it contain the same R/S label twice? Could shape alone tell you which form has a stronger effect?
 
-- *Drug*
+@speaker-notes
 
-- *Effects*
+Upper left: S-ibuprofen. Lower left: R-albuterol. The images show configuration, but activity requires empirical evidence. Compare the effects on the next page.
 
-- *Effective*
-- *Enantiomer*
+=== layout: two-panels
 
-- *Ineffective*
-- *Enantiomer*
+# Enantiomer Activity Depends on the Compound
 
-- *Ibuprofen*
+@left
 
-- *Albuterol*
+*Ibuprofen*
 
-- *Reduces*
-- *inflammation*
-- *and pain*
+- Effect: reduces inflammation and pain.
+- S-ibuprofen is more directly active for this effect.
+- The body can convert some R-ibuprofen to S-ibuprofen.
 
-- *Relaxes bronchial*
-- *(airway) muscles,*
-- *improving airflow*
-- *in asthma*
-- *patients*
+@right
 
-- *_S_**-Ibuprofen*
+*Albuterol*
 
-- *_R_**-AIbuterol*
+- Effect: relaxes airway muscles.
+- R-albuterol produces this effect; S-albuterol is less active for it.
 
-- *_S_**-AIbuterol*
+R/S describes molecular configuration. Its relationship to activity depends on the compound and the biological target.
 
-- *_R_**-Ibuprofen*
+@speaker-notes
+
+Use these as comparisons of stereoselective biological effects, not as treatment guidance.
 
 === layout: multiple-choice
 
 @question
 
-Based on carbon&#8217;s valence (4), how many different molecular shapes can be made from 6 carbons?
+Keeping six carbons in the molecule, while allowing hydrogen count, rings, and multiple bonds to vary, how many distinct molecular structures can be made? Write one letter and one reason on paper in 45 seconds; compare with a neighbor for 45 seconds and revise if needed.
 
 - A) 1
 - B) 2
@@ -430,35 +359,42 @@ Based on carbon&#8217;s valence (4), how many different molecular shapes can be 
 
 @answer
 
-[Answer\: E, way more than 6]{color=red}
+[Answer: E, way more than 6]{color=red}
+
+@speaker-notes
+
+For a brief key, five distinct C~6~H~14~ carbon skeletons are already possible; allowing other hydrogen counts adds structures such as cyclohexane and benzene.
 
 === layout: section
 
 # Chemical Functional Groups
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- *Functional groups* are the components of organic molecules that are most commonly involved in chemical reactions
-- The number and arrangement of functional groups give each molecule its unique properties
+- Functional groups are parts of organic molecules that often take part in chemical reactions.
+- Their number and arrangement help determine each molecule's properties.
 
-=== layout: one-panel
+@speaker-notes
 
+The carbon skeleton sets a molecular framework; attached groups help determine polarity, charge, and chemical reactivity.
 
-@body
+=== layout: two-panels
 
-- The basic structure of testosterone (male hormone) and estradiol (female hormone) is identical.
-    - Both are steroids with four fused carbon rings, but they differ in the functional groups attached to the rings.
-  - These then interact with different targets in the body.
+# Hormones And Functional Groups
 
-![Slide image 22](assets/lect03c-ch04-carbon/image_022.jpg)
+@left
+
+- Testosterone and estradiol share the same basic four-ring steroid structure.
+- They differ in the functional groups attached to those rings, which interact with different targets in the body.
+
+@right
+
+![Two lions flank diagrams of estradiol and testosterone, whose steroid rings have different attached groups.](assets/lect03c-ch04-carbon/image_022.jpg)
 
 === layout: section
 
-# Name the seven most important chemical groups
+# The Seven Most Important Chemical Groups
 
 === layout: one-panel
 
@@ -475,164 +411,106 @@ Based on carbon&#8217;s valence (4), how many different molecular shapes can be 
   - Phosphate group		-PO~4~
   - Methyl group			-CH~3~
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 4.9aa
+@image
 
-@body
+![An -OH group appears in a water model and an ethanol structural formula.](assets/lect03c-ch04-carbon/image_023.jpg)
 
-![Slide image 23](assets/lect03c-ch04-carbon/image_023.jpg)
+@caption
 
-- *Ethanol, the alcohol*
-- *present*
-- *in alcoholic*
-- *beverages*
+The hydroxyl group (-OH) is polar and can form hydrogen bonds with water. Ethanol is an alcohol.
 
-- *Polar due to electronegative oxygen. Forms hydrogen bonds with water.*
-- *Compound name\: Alcohol*
+=== layout: big-image
 
-- *Hydroxyl group (&#8212;OH)*
+@image
 
-- *(may be written HO&#8212;)*
+![A carbonyl group appears in ball-and-stick, ketone, and aldehyde structural examples.](assets/lect03c-ch04-carbon/image_024.jpg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
-# Figure 4.9ab
+A carbonyl group (>C=O) occurs in ketones and aldehydes. Sugars with these groups are called ketoses and aldoses, respectively.
 
-@body
+=== layout: big-image
 
-![Slide image 24](assets/lect03c-ch04-carbon/image_024.jpg)
+@image
 
-- *Propanal,*
-- *an aldehyde*
+![A carboxyl group in acetic acid is shown donating H+ to form a negatively charged carboxylate.](assets/lect03c-ch04-carbon/image_025.jpg)
 
-- *Acetone,*
-- *the simplest ketone*
+@caption
 
-- *Sugars with ketone groups are called ketoses; those with aldehydes*
-- *are called aldoses.*
-- *Compound name\: Ketone or aldehyde*
+The carboxyl group (-COOH) can donate H+ and become the negatively charged carboxylate form (-COO-). Acetic acid gives vinegar its sour taste.
 
-- *Carbonyl group*
+=== layout: big-image
 
-- *(     C&#65309;O)*
+@image
 
-- *&#8212;*
+![An amino group in glycine is shown accepting H+ to form a positively charged group.](assets/lect03c-ch04-carbon/image_026.jpg)
 
-- *&#8212;*
+@caption
 
-=== layout: one-panel
-@replaceme
+The amino group (-NH~2~) can accept H+ to form -NH~3~+. Glycine also contains a carboxyl group.
 
-# Figure 4.9ac
+=== layout: big-image
 
-@body
+@image
 
-![Slide image 25](assets/lect03c-ch04-carbon/image_025.jpg)
+![A sulfhydryl group appears in a sulfur model and in the side chain of cysteine.](assets/lect03c-ch04-carbon/image_027.jpg)
 
-- *Acetic acid, which*
-- *gives vinegar its*
-- *sour taste*
+@caption
 
-- *Acts as an acid.*
-- *Compound name\: Carboxylic acid, or organic acid*
+The sulfhydryl group (-SH), also called a thiol, can form cross-links between cysteine residues that help stabilize protein structure.
 
-- *Carboxyl group (&#8212;COOH)*
+=== layout: big-image
 
-- *Ionized form of &#8212;COOH*
-- *(carboxylate ion),*
-- *found in cells*
+@image
 
-=== layout: one-panel
-@replaceme
+![A phosphate group appears in a model and attached to a short carbon chain.](assets/lect03c-ch04-carbon/image_028.jpg)
 
-# Figure 4.9ad
+@caption
 
-@body
+An attached phosphate group contributes negative charge and participates in cellular energy-transfer reactions.
 
-![Slide image 26](assets/lect03c-ch04-carbon/image_026.jpg)
+=== layout: big-image
 
-- *Glycine, an amino acid*
-- *(note its carboxyl group)*
+@image
 
-- *Acts as a base.*
-- *Compound name\: Amine*
+![A methyl group appears in a model and attached to a larger ring structure.](assets/lect03c-ch04-carbon/image_029.jpg)
 
-- *Amino group (&#8212;NH**~2~**)*
+@caption
 
-- *Ionized form*
-- *of &#8212;NH**~2~**,*
-- *found in cells*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 4.9ba
-
-@body
-
-![Slide image 27](assets/lect03c-ch04-carbon/image_027.jpg)
-
-- *Cysteine, a sulfur-*
-- *containing amino acid*
-
-- *Two &#8212;SH groups can react, forming a &#8220;cross-link&#8221; that helps stabilize*
-- *protein structure.*
-- *Compound name\: Thiol*
-
-- *Sulfhydryl group (&#8212;SH)*
-
-- *(may be written HS&#8212;)*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 4.9bb
-
-@body
-
-![Slide image 28](assets/lect03c-ch04-carbon/image_028.jpg)
-
-- *Glycerol phosphate,*
-- *which takes part in*
-- *many important*
-- *chemical reactions in*
-- *cells*
-
-- *Contributes negative charge. When attached, confers on a molecule the ability*
-- *to react with water, releasing energy.*
-- *Compound name\: Organic phosphate*
-
-- *Phosphate group (&#8212;OPO**~3~**^2&#8722;^**)*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 4.9bc
-
-@body
-
-![Slide image 29](assets/lect03c-ch04-carbon/image_029.jpg)
-
-- *Methyl group (&#8212;CH**~3~**)*
-
-- *Affects the expression of genes. Affects the shape and function of*
-- *sex hormones.*
-- *Compound name\: Methylated compound*
-
-- *5-Methyl cytosine, a*
-- *component of DNA*
-- *that has been modified*
-- *by addition of a methyl*
-- *group*
+The methyl group (-CH~3~) is nonpolar and can affect gene expression when added to DNA.
 
 === layout: multiple-choice
 
 @question
 
-What functional group is commonly used in cells to transfer energy from one organic molecule to another?
+On paper, match each structure A-D to its functional group and commit to one letter for the energy-transfer choice with one reason. Take 60 seconds. Then compare with a neighbor for 60 seconds and revise or keep your answer.
+
+- A) CH~3~CH~2~OH
+- B) CH~3~COCH~3~
+- C) CH~3~COOH
+- D) -OPO~3~^2-^
+
+Groups: hydroxyl, carbonyl, carboxyl, phosphate.
+
+@answer
+
+[A hydroxyl; B carbonyl; C carboxyl; D phosphate. Phosphate is used in cellular energy transfer.]{color=red}
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Give 60 seconds for an individual written commitment, 60 seconds for paired explanation, and a final chance to revise. Ask students to distinguish structural identification from the chemical role that points to phosphate.
+
+=== layout: multiple-choice
+
+@question
+
+On paper, record one letter and one reason in 30 seconds, then compare with a neighbor for 45 seconds. What functional group is commonly used in cells to transfer energy from one organic molecule to another?
 
 - a) carboxyl
 - b) sulfhydryl
@@ -642,84 +520,98 @@ What functional group is commonly used in cells to transfer energy from one orga
 
 @answer
 
-[Answer\: D]{color=red}
+[Answer\: D, phosphate]{color=red}
+
+=== layout: one-panel
+
+# Why Phosphate?
+
+@body
+
+- A phosphate group can carry negative charge.
+- Cells use phosphate groups in ATP to transfer chemical energy between reactions.
+- The matching clue is the group's role in the molecule, not merely the presence of phosphorus.
 
 === layout: section
 
 # ATP\: The Energy Source of the Cell
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *ATP\: An Important Source of Energy for Cellular Processes*
+# ATP: An Important Source Of Energy For Cellular Processes
 
-@body
+@left
 
-![Slide image 30](assets/lect03c-ch04-carbon/image_030.jpg)
+![An ATP diagram shows adenosine connected to three linked phosphate groups.](assets/lect03c-ch04-carbon/image_030.jpg)
 
-- *Adenosine*
+@right
 
-- An important organic phosphate is *adenosine triphosphate* (*ATP*)
-- ATP consists of an organic molecule called adenosine attached to a string of three phosphate groups
-- ATP stores the potential to react with water, a reaction that releases energy to be used by the cell
+- ATP is adenosine attached to three phosphate groups.
+- ATP reacts with water; the simplified diagram shows ADP and inorganic phosphate as products.
+- Energy released by the reaction can be coupled to cellular work.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# ATP Hydrolysis
 
-@body
+@left
 
-![Slide image 31](assets/lect03c-ch04-carbon/image_031.jpg)
+![A reaction diagram shows ATP and water producing ADP, inorganic phosphate, and released energy.](assets/lect03c-ch04-carbon/image_031.jpg)
 
-Native reconstruction needed: 14 positioned diagram labels.
+@right
 
-=== layout: one-panel
+Read the reaction from left to right:
 
-@body
+- Reactants: ATP and water.
+- Products: ADP and inorganic phosphate (P~i~).
+- ATP has three phosphates; ADP has two. The released phosphate can be transferred to another molecule.
+- The reaction releases energy that the cell can couple to cellular work.
 
-![Slide image 32](assets/lect03c-ch04-carbon/image_032.jpg)
+=== layout: two-panels
 
-- The general structure of amino acids are shown in this figure. What functional groups are highlighted in salmon and yellow, respectively?
+# Amino Acid Groups
+
+@left
+
+![A structural formula shows colored regions around a central carbon, with H and R groups also labeled.](assets/lect03c-ch04-carbon/image_032.jpg)
+
+@right
+
+The general structure of an amino acid is shown. On paper, name the salmon and yellow groups in that order; commit in 20 seconds before the reveal.
 
 => appear
 [Answer\: amino and carboxyl]{color=red}
+
 === layout: section
 
 # Summary
 
 === layout: two-panels
-@replaceme
 
-# *Chapter 2-4 Material*
+# OpenStax 2.1-2.3 Review
 
 @left
 
-- Chapter 2
-  - 4 Elements of Life
-  - 3 Subatomic particles
-  - Compounds and Isotopes
-  - 3 Types of Chemical Bonds & a Force
-  - Periodic table
-  - Molecular shape
-- Chapter 3
-  - Properties of Water
-  - Hydrogen bonding
-  - Hydrophobic and hydrophilic
-  - Solute, solvent, and solution
-  - pH and buffers
+- *OpenStax 2.1:* atoms, isotopes, ions, compounds, elements, and the periodic table.
+- Covalent, ionic, and hydrogen bonds; molecular shape.
+- *OpenStax 2.2:* water properties, hydrogen bonding, hydrophobic/hydrophilic behavior, solutions, pH, and buffers.
 
 @right
 
-- Chapter 4
-  - Organic compounds
-  - Carbon chains
-  - Structural Isomers
-  - Geometric Isomers
-  - Enantiomers
-  - 7 Chemical functional groups
-  - ATP as energy
+- *OpenStax 2.3:* carbon-based organic molecules and varied carbon skeletons.
+- Structural, cis-trans, and enantiomeric isomers.
+- Seven functional groups and ATP as a source of transferable chemical energy.
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Use molecular structure to explain why molecules with the same formula can behave differently.
+- Identify a functional group before predicting its likely charge or interaction with water.
+- Track ATP's phosphates to explain how a phosphate transfer can support cellular work.
+
+=== layout: theend
 
 # THE END

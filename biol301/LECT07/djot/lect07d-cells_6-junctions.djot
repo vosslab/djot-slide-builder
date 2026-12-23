@@ -6,11 +6,27 @@ color-theme: genetics
 
 ## Cells, Part 6
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
 ## February 9, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+By the end of this lecture, you should be able to:
+
+- Distinguish plant plasmodesmata from the three main animal cell junctions.
+- Use evidence of leakage, cell separation, or lost cell-to-cell communication to identify the affected junction function.
+- Explain how the structure of each junction supports its role in a tissue.
+
+@citation
+
+OpenStax, _Biology 2e_, section 4.6.
 
 === layout: section
 
@@ -18,218 +34,315 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Intercellular Junctions*
+# Neighboring Cells Work Together
 
 @body
 
-- Neighboring cells in tissues, organs, or organ systems often adhere, interact, and communicate through direct physical contact
-- Intercellular junctions facilitate this contact
+- Cells in tissues often adhere, interact, and communicate through direct physical contact.
+- Intercellular junctions connect neighboring cells and support these jobs.
+- Plant and animal cells use different junction structures.
 
 === layout: one-panel
 
-# *Intercellular Junctions*
+# Four Junction Types
 
 @body
 
-- There are several types of intercellular junctions
-  - Plasmodesmata
-  - Tight junctions
-  - Desmosomes
-  - Gap junctions
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 1](assets/lect07d-cells_6-junctions/image_001.jpg)
-
-- *Tight junctions prevent fluid from moving across a layer of cells*
-
-- *Extracellular matrix*
-
-- *Plasma membranes of adjacent cells*
-
-- *Space between cells*
-
-- *Ions or small molecules*
-
-- *Desmosome*
-
-- *Intermediate filaments*
-
-- *Tight junction*
-
-- *Gap junction*
-
-=== layout: section
-
-# Plasmodesmata
-
-=== layout: one-panel
-
-# *Plasmodesmata in Plant Cells*
-
-@body
-
-- *Plasmodesmata* are channels that perforate plant cell walls
-- Through plasmodesmata, water and small solutes (and sometimes proteins and RNA) can pass from cell to cell
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 2](assets/lect07d-cells_6-junctions/image_002.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 3](assets/lect07d-cells_6-junctions/image_003.jpg)
-
-- *Interior of cell*
-
-- *Interior of cell*
-
-- *0.5 &#181;m*
-
-- *Plasmodesmata*
-
-- *Plasma membranes*
-
-- *Cell walls*
-
-=== layout: one-panel
-
-# *Animal Intercellular Junctions*
-
-@body
-
-- At [*tight junctions*]{color=red}, membranes of neighboring cells are pressed together, preventing leakage of extracellular fluid
-- [*Desmosomes*]{color=red} (anchoring junctions) fasten cells together into strong sheets
-- [*Gap junctions*]{color=red} (communicating junctions) provide cytoplasmic channels between adjacent cells
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 4](assets/lect07d-cells_6-junctions/image_004.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 5](assets/lect07d-cells_6-junctions/image_005.jpg)
-
-- *Tight junctions prevent fluid from moving across a layer of cells*
-
-- *Tight junction*
-
-- *Intermediate filaments*
-
-- *Desmosome*
-
-- *Gap junctions*
-
-- *Extracellular matrix*
-
-- *Space between cells*
-
-- *Plasma membranes of adjacent cells*
-
-=== layout: section
-
-# *Tight Junctions* &#8211; sealant prevent fluid from passing
-
-=== layout: one-panel
-
-# *Tight Junctions*
-
-@body
-
-![Slide image 6](assets/lect07d-cells_6-junctions/image_006.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 7](assets/lect07d-cells_6-junctions/image_007.jpg)
-
-=== layout: section
-
-# *Desmosomes* &#8211; anchors cell membrane against shearing forces
+- *Plasmodesmata* connect the cytoplasm of adjacent plant cells.
+- *Tight junctions* seal spaces between adjacent animal cells.
+- *Desmosomes* anchor adjacent animal cells against mechanical stress.
+- *Gap junctions* make direct communication channels between adjacent animal cells.
 
 === layout: two-panels
 
-# *Desmosomes*
+# Three Junction Jobs In An Animal Epithelium
 
 @left
 
-![Slide image 8](assets/lect07d-cells_6-junctions/image_008.png)
+![Animal tissue showing tight junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_001.jpg)
 
 @right
 
-- Prevent shearing forces from ripping cells apart. Found in muscle cells.
+- *Tight junction:* seals the space between cells and limits leakage.
+- *Desmosome:* links cells to intermediate filaments and resists shearing.
+- *Gap junction:* forms a channel for ions and small molecules between cells.
+- The extracellular matrix surrounds cells and supports the tissue.
 
-=== layout: one-panel
+@speaker-notes
 
-
-@body
-
-![Slide image 9](assets/lect07d-cells_6-junctions/image_009.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 10](assets/lect07d-cells_6-junctions/image_010.png)
-
-- Prevent shearing forces from ripping cells apart. Found in muscle cells.
+Read the figure from the apical surface downward: seal, anchor, communicate. These are different functions, even though the junctions occur in the same tissue.
 
 === layout: section
 
-# *Gap Junctions* &#8211; allow materials to flow from one cell to the next
+# Plasmodesmata Connect Plant Cells
 
 === layout: two-panels
 
-# *Gap Junctions*
+# Plasmodesmata in Plant Cells
 
 @left
 
-![Slide image 11](assets/lect07d-cells_6-junctions/image_011.png)
+![OpenStax illustration of plasmodesmata between plant cells](assets/lect07d-cells_6-junctions/openstax_figure_4_28.png)
 
 @right
 
-- Gap junctions occur in tissues like your skin and heart muscle tissue, where cells are in direct contact with one another
-- Skin cells are knit tightly together, so any change in one cell will be immediately passed to the next
+- A *plasmodesma* is a channel through the cell walls of adjacent plant cells.
+- The channel connects their cytoplasm, allowing water and small solutes to pass between cells.
+- Some proteins and RNA can also move through plasmodesmata.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+The channels cross the cell wall; the cell wall still surrounds each plant cell. Vascular tissues, not plasmodesmata alone, carry most water and nutrients over long distances through a plant.
+
+=== layout: two-panels
+
+# Plant Cells Share Materials Through Channels
+
+@left
+
+![Diagram of plasmodesmata and movement between plant cells](assets/lect07d-cells_6-junctions/image_002.png)
+
+@right
+
+- Plasmodesmata can support local movement between cells, including movement of signaling molecules.
+- They do not replace the plant's vascular transport system.
+
+=== layout: two-panels
+
+# Plasmodesmata Under The Microscope
+
+@left
+
+![Electron micrograph of plasmodesmata between plant cells](assets/lect07d-cells_6-junctions/image_003.jpg)
+
+@right
+
+- The image shows the cell interior on either side of a shared wall.
+- The labeled scale is 0.5 &#181;m. Plasmodesmata cross the cell walls while plasma membranes line the channels.
+
+@speaker-notes
+
+Use the scale bar and the cell wall as landmarks. The small channels connect cytoplasm across the wall; they are not gaps that remove the wall from the cells.
+
+=== layout: section
+
+# Animal Cell Junctions
+
+=== layout: two-panels
+
+# Junctions In An Animal Epithelium
+
+@left
+
+![Animal epithelial junction types, including tight junctions, adherens junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_004.jpg)
+
+@right
+
+- This source diagram also labels adherens junctions and hemidesmosomes; this lecture focuses on tight junctions, desmosomes, and gap junctions.
+
+=== layout: two-panels
+
+# A Layer Of Animal Cells Uses Multiple Junctions
+
+@left
+
+![Animal tissue showing tight junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_005.jpg)
+
+@right
+
+- Tight junctions limit fluid movement between cells.
+- Desmosomes help prevent shearing forces from pulling cells apart.
+- Gap junctions allow ions and small molecules to pass between adjacent cells.
+
+=== layout: two-panels
+
+# Tight Junctions Seal The Space Between Cells
+
+@left
+
+![OpenStax illustration of tight junctions between adjacent cells](assets/lect07d-cells_6-junctions/openstax_figure_4_29.png)
+
+@right
+
+- Proteins form a seal between adjacent animal cells.
+- This seal prevents materials from leaking between the cells.
+- Tight junctions commonly occur in epithelia lining organs and cavities.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# Tight Junctions Form A Seal
+
+@left
+
+![Tight-junction proteins join adjacent cell membranes](assets/lect07d-cells_6-junctions/image_006.png)
+
+@right
+
+- Chains of tight-junction proteins connect neighboring cells near the tissue surface.
+- The protein strands close the route between cells and help prevent leakage.
+
+=== layout: two-panels
+
+# Tight Junctions Sit Near The Apical Surface
+
+@left
+
+![Tight junctions between adjoining epithelial cells](assets/lect07d-cells_6-junctions/image_007.jpg)
+
+@right
+
+- Tight junctions occur near the apical region of adjoining epithelial cells.
+- The basolateral region lies below the seal.
 
 === layout: one-panel
 
+# A Tight Junction Helps Keep Urine In The Bladder
 
 @body
 
-![Slide image 12](assets/lect07d-cells_6-junctions/image_012.jpg)
+- The cells lining the urinary bladder form an epithelial barrier.
+- If the tight-junction seal fails, fluid can leak between the cells into extracellular space.
+- The evidence is *leakage between cells*, not cells pulling apart or losing a communication signal.
+
+@speaker-notes
+
+Use the bladder example to make "seal" concrete. The junction controls the route between cells; it does not make the plasma membranes themselves impermeable to every substance.
+
+=== layout: section
+
+# Desmosomes Anchor Cells Against Stress
+
+=== layout: two-panels
+
+# Desmosomes Resist Shearing
+
+@left
+
+![OpenStax illustration of desmosomes between cells](assets/lect07d-cells_6-junctions/openstax_figure_4_30.png)
+
+@right
+
+- Desmosomes act like strong spot welds between adjacent animal cells.
+- Cadherins connect the cells and link to intermediate filaments inside each cell.
+- This anchoring helps maintain sheets of cells in tissues that stretch, including skin, heart, and muscle.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Emphasize the mechanical path: one cell's intermediate filaments connect through a plaque and cadherins to the neighboring cell. Desmosomes resist shearing; they do not seal the extracellular space.
+
+=== layout: two-panels
+
+# When Anchoring Fails, Cells Can Separate
+
+@left
+
+![Desmosome structure and intermediate-filament attachments](assets/lect07d-cells_6-junctions/image_008.png)
+
+@right
+
+- Desmosomes help keep cells from being pulled apart by shearing forces.
+- If the anchoring links fail, the cells can separate even if a seal or communication channel is a different issue.
+
+=== layout: two-panels
+
+# Desmosomes Link Neighboring Cells
+
+@left
+
+![Desmosome proteins connect the plasma membranes and intermediate filaments of neighboring cells](assets/lect07d-cells_6-junctions/image_009.jpg)
+
+@right
+
+- Cadherins join across the intercellular space and attach to cytoplasmic plaques.
+- Intermediate filaments connect the plaques to the cell interior.
+
+=== layout: two-panels
+
+# Desmosomes Support A Cell Sheet
+
+@left
+
+![Desmosome attachments in neighboring cells](assets/lect07d-cells_6-junctions/image_010.png)
+
+@right
+
+- Desmosomes help keep cells in a sheet from being pulled apart by shearing forces.
+- This anchoring is useful in tissues that stretch, including skin, heart, and muscle.
+
+=== layout: section
+
+# Gap Junctions Connect Animal Cell Cytoplasm
+
+=== layout: two-panels
+
+# Gap Junctions Let Neighboring Cells Communicate
+
+@left
+
+![OpenStax illustration of gap-junction channels](assets/lect07d-cells_6-junctions/openstax_figure_4_31.png)
+
+@right
+
+- Gap junctions are channels between adjacent animal cells.
+- Connexins assemble into a connexon in each plasma membrane; aligned connexons make a continuous channel.
+- Ions and small molecules can pass between the cells.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+The channel connects cytoplasm directly. A gap junction is not simply an open space between cells: membrane proteins form the route.
 
 === layout: one-panel
 
-# *Intercellular Junctions*
+# Heart Muscle Uses Gap Junctions
 
 @body
 
-- [*Gap Junctions*]{underline=true} &#8211; allow materials to flow from one cell to the next
-- [*Desmosomes*]{underline=true} &#8211; anchors cell membrane against shearing forces
-- [*Tight Junctions*]{underline=true} &#8211; sealant prevent fluid from passing
-- [*Plasmodesmata*]{underline=true} &#8211; channels that perforate plant cell walls
+- Electrical signals pass from one cardiac muscle cell to its neighbors through gap junctions.
+- This direct communication helps neighboring heart muscle cells contract in a coordinated way.
+- Skin is another closely knit tissue named in the original lecture; cardiac muscle provides the clear example of gap-junction communication.
+- If the signal no longer spreads but cells remain attached, the evidence points to lost communication rather than a failed seal or anchor.
+
+=== layout: two-panels
+
+# Connexons Form A Gap-Junction Channel
+
+@left
+
+![Gap-junction connexons connect adjacent cell membranes](assets/lect07d-cells_6-junctions/image_011.png)
+
+@right
+
+- Connexins form connexons in the neighboring plasma membranes.
+- When connexons align, they form a channel between the cells.
+
+=== layout: two-panels
+
+# Gap Junctions Pass Small Molecules Between Cells
+
+@left
+
+![Gap-junction channels between two adjacent cell membranes](assets/lect07d-cells_6-junctions/image_012.jpg)
+
+@right
+
+- Gap junction channels connect the cytoplasm of adjacent cells.
+- Ions and small molecules can pass through the channels to support cell-to-cell communication.
 
 === layout: multiple-choice
 
@@ -244,79 +357,156 @@ Plasmodesmata in plant cells are most similar in function to which of the follow
 
 @answer
 
-[Answer\: B]{color=red}
-
-=== layout: section
-
-# Chapter 6 Summary
+[Answer: B]{color=red}
 
 === layout: one-panel
-@replaceme
 
+# Diagnose The Junction From The Evidence
 
 @body
 
-![Slide image 13](assets/lect07d-cells_6-junctions/image_013.jpg)
+For each report, write the affected *function* and the evidence that supports your choice. Record your answers on paper or in your notes.
+
+- A bladder-lining sample leaks fluid between neighboring cells.
+- A stretched epithelial sheet separates at its cell-cell attachments.
+- Cardiac cells remain attached, but an electrical signal stops spreading from cell to cell.
+
+Take 90 seconds to commit to all three. Then compare with a partner for 2 minutes and revise one answer if your partner's evidence changes your reasoning.
+
+@speaker-notes
+
+Keep the junction names hidden while students commit if presenting in slideshow mode. The written commitment matters because it lets students compare their first diagnosis with their revised one. Ask for the evidence before naming a junction.
+
+=== layout: one-panel
+
+# Use The Failure Pattern To Explain The Junction
+
+@body
+
+- *Leakage between cells* points to a failed tight-junction seal.
+- *Cells separating under stress* points to failed desmosome anchoring.
+- *Cells remain attached but a signal does not pass* points to failed gap-junction communication.
+- The observation identifies a lost function; it does not by itself identify a particular protein mutation.
+
+@speaker-notes
+
+Invite students to revise their three answers in a different color. Reinforce that the evidence distinguishes barrier, mechanical, and communication failures, while a molecular cause needs additional evidence.
+
+=== layout: section
+
+# Summary
+
+=== layout: two-panels
+
+@left
 
 - *Nucleus*
+- The nuclear envelope has two membranes and pores that regulate exchange with the cytoplasm.
+- The nucleus houses DNA; the nucleolus assembles ribosomal subunits.
 
-- *(ER)*
+@right
 
-=== layout: one-panel
-@replaceme
+- *Ribosomes*
+- Large and small subunits made of RNA and protein assemble amino acids into proteins.
+- Ribosomes can be free in the cytosol or attached to the rough ER.
 
+@citation
 
-@body
+OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-![Slide image 14](assets/lect07d-cells_6-junctions/image_014.jpg)
+=== layout: two-panels
 
-- *(Nuclear envelope)*
+@left
 
-=== layout: one-panel
+- *Endoplasmic reticulum*
+- Rough ER has attached ribosomes and modifies proteins for membranes or secretion.
+- Smooth ER makes lipids, stores calcium ions, and helps detoxify substances.
 
+@right
 
-@body
+- Golgi stacks modify, sort, and package proteins and lipids.
+- Lysosomes digest material and recycle worn cell parts.
+- Vacuoles store material. A plant cell's central vacuole helps maintain turgor.
 
-![Slide image 15](assets/lect07d-cells_6-junctions/image_015.jpg)
+@citation
 
-=== layout: one-panel
-
-# *Chapter 6 Summary*
-
-@body
-
-- Distinguish between the following pairs of terms\:
-  - Light and electron microscopes
-  - Magnification, contrast, and resolution
-  - Prokaryotic and eukaryotic cells
-  - Plant and animal cells
-  - Free and bound ribosomes
-  - Smooth and rough ER
-  - Microtubules, microfilaments, and intermediate  filaments
+OpenStax, _Biology 2e_, section 4.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Chapter 6 Summary*
-
 @body
 
-- List the 5 aspects of cell theory
-- Describe the structure and function of the components of the endomembrane system
-- Explain the role of mitochondria and chloroplasts
-- Describe the functions of the cytoskeleton
+- *Mitochondrion:* a double membrane surrounds the matrix; folds of the inner membrane support cellular respiration and ATP production.
+- *Chloroplast:* a double-membrane envelope surrounds stroma and thylakoids; photosynthesis occurs in this organelle.
+- *Peroxisome:* a single-membrane compartment whose enzymes oxidize molecules and help break down hydrogen peroxide.
+
+@citation
+
+OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Chapter 6 Summary*
+# OpenStax Chapter 4 Summary
 
 @body
 
-- Explain how the ultrastructure of cilia and flagella relate to their functions
-- Describe the structure of a plant cell wall
-- Describe the structure and roles of the extracellular matrix in animal cells
-- Describe four different intercellular junctions
+Distinguish among the following terms:
 
-=== layout: section
-@replaceme
+- Light and electron microscopes
+- Magnification, contrast, and resolution
+- Prokaryotic and eukaryotic cells
+- Plant and animal cells
+- Free and bound ribosomes
+- Smooth and rough ER
+- Microtubules, microfilaments, and intermediate filaments
+
+=== layout: one-panel
+
+# OpenStax Chapter 4 Summary
+
+@body
+
+- Recall our course's five aspects of cell theory.
+- Describe the structure and function of the components of the endomembrane system.
+- Explain the role of mitochondria and chloroplasts.
+- Describe the functions of the cytoskeleton.
+
+@speaker-notes
+
+Course answer from Lecture 06B: living things are composed of cells; new cells arise from existing cells; cells contain and pass on DNA; cells share a similar chemical composition; and cells carry out life's metabolic processes.
+
+=== layout: one-panel
+
+# OpenStax Chapter 4 Summary
+
+@body
+
+- Explain how the ultrastructure of cilia and flagella relates to their functions.
+- Describe the structure of a plant cell wall.
+- Describe the structure and roles of the extracellular matrix in animal cells.
+- Describe four different intercellular junctions.
+
+=== layout: one-panel
+
+# Summary Of OpenStax Section 4.6
+
+@body
+
+- Plasmodesmata connect the cytoplasm of adjacent plant cells through their cell walls.
+- Tight junctions seal spaces between animal cells; desmosomes anchor cells against mechanical stress.
+- Gap junctions connect adjacent animal-cell cytoplasm so ions and small molecules can pass between cells.
+- Leakage, separation under stress, and lost signal transfer are evidence of different junction-function failures.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Plant plasmodesmata connect cytoplasm through cell walls; animal tight junctions seal, desmosomes anchor, and gap junctions communicate.
+- Leakage, cell separation, and loss of signal transfer are different kinds of evidence and point to different junction jobs.
+- A junction's structure supports its role: a seal limits leakage, an anchor resists force, and a channel passes signals or small molecules.
+
+=== layout: theend
 
 # THE END

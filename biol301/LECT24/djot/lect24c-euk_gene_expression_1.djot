@@ -6,11 +6,30 @@ color-theme: genetics
 
 ## Eukaryotic Gene Expression, Part 1
 
-## Chapter 18
+## Chapter 16
 
 ## Dr. Neil Voss
 
 ## April 22, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how chromatin state affects transcriptional access
+- Describe how activators at enhancers help recruit transcription machinery
+- Compare how the same genome can produce different gene-expression patterns in two cell types
+- Predict gene expression from a simplified enhancer-and-activator model
+
+@citation
+
+OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
+
+=== layout: section
+
+# Why Do Cell Types Differ?
 
 === layout: one-panel
 
@@ -24,62 +43,55 @@ color-theme: genetics
 - Gene expression is regulated at many stages
 
 === layout: one-panel
-@replaceme
 
+# Same Genome, Different Programs
 
 @body
 
-![Slide image 1](assets/lect24c-euk_gene_expression_1/image_001.jpg)
+- Most cells share the same DNA, but each cell type has a distinct set of active genes.
+- A gene can be transcribed when its control elements and the proteins available in that cell support transcription.
+- We will compare two cell types by asking which activators can match the control elements shown for each gene.
 
-Native reconstruction needed: 18 positioned diagram labels.
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+OpenStax Biology 2e section 16.1 introduces differential gene expression; section 16.4 explains the transcription-factor and enhancer model used later in this deck. The colored-symbol exercise is a deliberately simplified reasoning model, not a complete account of transcription.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 2](assets/lect24c-euk_gene_expression_1/image_002.jpg)
+![Eukaryotic gene expression overview](assets/lect24c-euk_gene_expression_1/figure-page-03.svg)
 
-- *CYTOPLASM*
+@citation
 
-- *mRNA in cytoplasm*
+Copyright &#169; 2011 Pearson Education, Inc.
 
-- *Translation*
+@speaker-notes
 
-- *Degradation of mRNA*
-
-- *Polypeptide*
-
-- *Protein processing, such as cleavage and  chemical modification*
-
-- *Active protein*
-
-- *Degradation of protein*
-
-- *Transport to cellular destination*
-
-- *Cellular function (such as enzymatic activity, structural support)*
+Follow the sequence from chromatin access to transcription, RNA processing, export, and cytoplasmic outcomes. RNA processing adds a cap and tail and removes introns, leaving exons.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 3](assets/lect24c-euk_gene_expression_1/image_003.jpg)
+![Cytoplasmic gene-expression regulation](assets/lect24c-euk_gene_expression_1/figure-page-04.svg)
 
-- *CHROMATIN MODIFICATION*
+@citation
 
-- *TRANSCRIPTION*
+Copyright &#169; 2011 Pearson Education, Inc.
 
-- *RNA PROCESSING*
+=== layout: one-panel
+@body
 
-- *mRNA DEGRADATION*
+![Gene-expression regulation at multiple stages](assets/lect24c-euk_gene_expression_1/figure-page-05.svg)
 
-- *TRANSLATION*
+@citation
 
-- *PROTEIN PROCESSING AND DEGRADATION*
+Copyright &#169; 2011 Pearson Education, Inc.
 
 === layout: section
 
@@ -95,7 +107,7 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @bottom-left
 
-![Slide image 4](assets/lect24c-euk_gene_expression_1/image_004.png)
+![Pink methyl groups mark several sites on a blue DNA double helix](assets/lect24c-euk_gene_expression_1/image_004.png)
 
 @right
 
@@ -113,7 +125,7 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @right
 
-![Slide image 5](assets/lect24c-euk_gene_expression_1/image_005.png)
+![Black-and-white portrait of a smiling woman with shoulder-length dark hair](assets/lect24c-euk_gene_expression_1/image_005.png)
 
 === layout: section
 
@@ -125,86 +137,64 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @left
 
-- Histone octomer (8 subunits) plus DNA = nucleosome
+- Histone octamer (8 subunits) plus DNA = nucleosome
 - Nucleosomes are composed of histone proteins around which DNA is wrapped
 - They act as barriers to the transcriptional machinery that reads DNA and produces RNA.
 
 @right
 
-![Slide image 6](assets/lect24c-euk_gene_expression_1/image_006.png)
+![DNA winds around a cluster of histone proteins, with H1 shown at the entry and exit](assets/lect24c-euk_gene_expression_1/image_006.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Euchromatin and Heterochromatin*
 
-@body
+@left
 
-![Slide image 7](assets/lect24c-euk_gene_expression_1/image_007.png)
+- [Heterochromatin]{color=#00A933} is densely packed chromatin; genes in these regions are generally less accessible for transcription.
+- [Euchromatin]{color=blue} is less condensed and more accessible to transcription machinery.
 
-- [Heterochromatin]{color=#00A933} refers to regions of the chromosome that have a dense, compact structure in interphase.
-  - Genes within packed [heterochromatin are NOT expressed]{color=#00A933}
-- [Euchromatin]{color=blue} is visible only after chromosome condensation in mitosis or meiosis.
+@right
+
+![Euchromatin and heterochromatin](assets/lect24c-euk_gene_expression_1/image_007.png)
 
 === layout: two-panels
-@replaceme
 
 # *Chromatin Structure Regulation*
 
 @left
 
-- Chemical modifications to [*histones*]{underline=true} and [*DNA*]{underline=true} of chromatin influence gene expression
-- Histones can be\:
-  - acetylated [(&#8211;CH]{color=#A7074B}[~3~]{color=#A7074B}[CO)]{color=#A7074B},
-  - methylated [(&#8211;CH]{color=#E8A202}[~3~]{color=#E8A202}[)]{color=#E8A202}, or
-  - phosphorylated [(&#8211;PO]{color=#ED4C05}[~4~]{color=#ED4C05}[)]{color=#ED4C05}
-- DNA can also be methylated [(&#8211;CH]{color=#E8A202}[~3~]{color=#E8A202}[)]{color=#E8A202}
-- The [*histone code hypothesis*]{underline=true} proposes that specific combinations of modifications influence transcription
+- Chemical modifications to [*histones*]{underline=true} and [*DNA*]{underline=true} influence gene expression.
+- Histones may be acetylated [(&#8211;COCH~3~)]{color=#A7074B}, methylated [(&#8211;CH~3~)]{color=#E8A202}, or phosphorylated [(&#8211;PO~4~)]{color=#ED4C05}.
+- DNA may also be methylated [(&#8211;CH~3~)]{color=#E8A202}.
+- The [*histone code hypothesis*]{underline=true} proposes that combinations of histone modifications influence transcription.
 
 @right
 
-![Slide image 8](assets/lect24c-euk_gene_expression_1/image_008.png)
+![A nucleosome with histone tails bears colored symbols for acetylation, methylation, and ubiquitination](assets/lect24c-euk_gene_expression_1/image_008.png)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 9](assets/lect24c-euk_gene_expression_1/image_009.jpg)
+![Histone tails and chromatin acetylation](assets/lect24c-euk_gene_expression_1/figure-page-13.svg)
 
-- *Amino acids available for chemical modification*
+@citation
 
-- *Histone  tails*
+Copyright &#169; 2011 Pearson Education, Inc.
 
-- *DNA  double  helix*
-
-- *Nucleosome (end view)*
-
-- *(a) Histone tails protrude outward from a nucleosome*
-
-- *Unacetylated histones*
-
-- *Acetylated histones*
-
-- *(b)*
-
-- *Acetylation of histone tails promotes loose chromatin structure that permits transcription*
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Histone Acetylation*
 
-@body
+@left
 
-![Slide image 10](assets/lect24c-euk_gene_expression_1/image_010.png)
+In histone acetylation, acetyl groups are attached to positively charged lysine side chains in histone protein tails. This loosens chromatin and can promote transcription initiation.
 
-- In [*histone acetylation (&#8211;CH*]{color=green underline=true}[*~3~*]{color=green underline=true}[*CO),*]{color=green underline=true} are attached to positively charged lysine side chains in [histone protein]{color=purple} tails
-  - This process [*loosens chromatin structure*]{underline=true}, thereby promoting the initiation of transcription
+@right
+
+![Histone acetylation](assets/lect24c-euk_gene_expression_1/image_010.png)
 
 === layout: two-panels
-@replaceme
 
 # *Histone Methylation*
 
@@ -216,36 +206,46 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @right
 
-![Slide image 11](assets/lect24c-euk_gene_expression_1/image_011.png)
+![Two chromatin diagrams contrast methylation-associated transcriptional activation and repression](assets/lect24c-euk_gene_expression_1/image_011.png)
 
 === layout: two-panels
-@replaceme
 
 # *Histone Phosphorylation*
 
 @left
 
-- The specific histone residues that are [phosphorylated]{color=#BE480A} (&#8211;PO~4~) can determine whether gene expression is [promoted]{color=green} or [inhibited]{color=red}.
-  - phosphorylation of serine 10 on histone H3 (H3S10ph) is generally associated with [gene activation]{color=green}
-  - phosphorylation of serine 28 on histone H3 (H3S28ph) is generally associated with [gene repression]{color=red}.
+- Histone phosphorylation may accompany [activation]{color=green} or [repression]{color=red}; site, nearby marks, and context matter.
+  - H3S10ph often accompanies activation.
+  - H3S28ph can also accompany activation, including with H3K27 acetylation.
 
 @right
 
-![Slide image 12](assets/lect24c-euk_gene_expression_1/image_012.png)
+![A histone nucleosome gains a phosphate mark as an arrow indicates phosphorylation](assets/lect24c-euk_gene_expression_1/image_012.png)
+
+@citation
+
+[S28ph and K27ac](https://pmc.ncbi.nlm.nih.gov/articles/PMC3041124/); [mark context](https://pmc.ncbi.nlm.nih.gov/articles/PMC5081221/).
+
+@speaker-notes
+
+H3S28 phosphorylation can occur with H3K27 acetylation during gene activation. Phosphorylation outcomes vary with the site, nearby modifications, and biological context; H3S28ph is not generally a repression-only mark.
 
 === layout: two-panels
-@replaceme
 
 # *DNA Methylation*
 
 @left
 
-![Slide image 13](assets/lect24c-euk_gene_expression_1/image_013.png)
+![A DNA helix and molecular structures show cytosine conversion to 5-methylcytosine](assets/lect24c-euk_gene_expression_1/image_013.png)
 
 @right
 
 - Methylation [(&#8211;CH]{color=#E8A202}[~3~]{color=#E8A202}[)]{color=#E8A202} of DNA occurs on cytosine nucleotides
-- When DNA is methylated, [gene expression is reduced or turned off]{color=red} altogether.
+- Promoter DNA methylation is often associated with reduced transcription; effects depend on genomic context.
+
+@citation
+
+[DNA methylation and gene regulation](https://pubmed.ncbi.nlm.nih.gov/32348735/).
 
 === layout: multiple-choice
 
@@ -267,24 +267,13 @@ Imagine that you've isolated a yeast mutant that contains histones resistant to 
 # Major Importance of Transcription Factors
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 14](assets/lect24c-euk_gene_expression_1/image_014.jpg)
+![Gene-expression regulation at multiple stages](assets/lect24c-euk_gene_expression_1/figure-page-20.svg)
 
-- *CHROMATIN MODIFICATION*
+@citation
 
-- *TRANSCRIPTION*
-
-- *RNA PROCESSING*
-
-- *mRNA DEGRADATION*
-
-- *TRANSLATION*
-
-- *PROTEIN PROCESSING AND DEGRADATION*
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -321,105 +310,67 @@ Imagine that you've isolated a yeast mutant that contains histones resistant to 
 
 @body
 
-![Slide image 15](assets/lect24c-euk_gene_expression_1/image_015.jpg)
+![A linear gene diagram places repeated control elements upstream and downstream of a start site](assets/lect24c-euk_gene_expression_1/image_015.jpg)
 
 === layout: one-panel
-@replaceme
+@body
 
+![Enhancer and promoter organization](assets/lect24c-euk_gene_expression_1/figure-page-25.svg)
+
+@citation
+
+Copyright &#169; 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+=== layout: one-panel
+@body
+
+![Transcription-factor domains binding DNA](assets/lect24c-euk_gene_expression_1/figure-page-26.svg)
+
+@citation
+
+Copyright &#169; 2014 Pearson Education, Inc.
+
+=== layout: one-panel
 
 @body
 
-![Slide image 16](assets/lect24c-euk_gene_expression_1/image_016.jpg)
+![Enhancer-bound activators and transcription initiation](assets/lect24c-euk_gene_expression_1/figure-page-27.svg)
 
-- *Enhancer*
+@citation
 
-- *`TATA`*
-- *box*
+Copyright &#169; 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *Promoter*
+=== layout: two-panels
 
-- *Activators*
+# *Transcription initiation*
 
-- *DNA*
+@left
 
-- *Gene*
+- Enhancer-bound activators interact with mediator proteins as DNA bends toward the promoter.
+- General transcription factors and RNA polymerase II assemble near the promoter; RNA synthesis begins.
 
-- *Distal control*
-- *element*
+@right
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 17](assets/lect24c-euk_gene_expression_1/image_017.jpg)
-
-- *Activation domain*
-
-- *DNA*
-
-- *DNA-binding domain*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 18](assets/lect24c-euk_gene_expression_1/image_018.jpg)
-
-- *Enhancer*
-
-- *`TATA`*
-- *box*
-
-- *Promoter*
-
-- *Activators*
-
-- *DNA*
-
-- *Gene*
-
-- *Distal control*
-- *element*
-
-- *Group of*
-- *mediator proteins*
-
-- *DNA-bending*
-- *protein*
-
-- *General*
-- *transcription*
-- *factors*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 19](assets/lect24c-euk_gene_expression_1/image_019.jpg)
-
-Native reconstruction needed: 14 positioned diagram labels.
+![Transcription initiation](assets/lect24c-euk_gene_expression_1/image_019.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 20](assets/lect24c-euk_gene_expression_1/image_020.jpg)
+![A transcription factor and mediator link DNA to RNA polymerase II in a simplified diagram](assets/lect24c-euk_gene_expression_1/image_020.jpg)
 
-=== layout: one-panel
+=== layout: two-panels
 
+# *Mediator structure*
 
-@body
+@left
 
-![Slide image 21](assets/lect24c-euk_gene_expression_1/image_021.jpg)
+- Mediator has three oligomeric structural domains: head, middle, and tail.
 
-- Mediator has three oligomeric structural domains (head, middle, and tail).
+@right
+
+![Mediator domains](assets/lect24c-euk_gene_expression_1/image_021.jpg)
 
 === layout: one-panel
 
@@ -427,7 +378,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-![Slide image 22](assets/lect24c-euk_gene_expression_1/image_022.jpg)
+![Five panels show chromatin becoming more open as regulatory proteins recruit remodeling factors and transcription machinery](assets/lect24c-euk_gene_expression_1/image_022.jpg)
 
 === layout: multiple-choice
 
@@ -465,146 +416,105 @@ The primary difference between enhancers and promoter-proximal elements is that 
 
 @body
 
-![Slide image 23](assets/lect24c-euk_gene_expression_1/image_023.jpg)
+![A table compares highly expressed genes across pancreatic, liver, and embryonic stem cells](assets/lect24c-euk_gene_expression_1/image_023.jpg)
 
 === layout: multiple-choice
 
 @question
 
-The reason for differences in the sets of proteins expressed in a nerve and a pancreatic cell of the same individual is that nerve and pancreatic cells contain different \_\_\_\_\_.
+What differs between nerve and pancreatic cells in one person?
 
-- A) genes
-- B) regulatory sequences
-- C) sets of regulatory proteins
-- D) promoter sequences
+- A) The genes they contain
+- B) Their regulatory sequences
+- C) The sets of regulatory proteins they express
+- D) Their promoter sequences
 
 @answer
 
 [Answer\: C]{color=red}
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Nerve and pancreatic cells in the same person generally share the same genes and promoter sequences, but differ in which regulatory proteins they express. Those proteins can bind control elements and help produce cell-specific gene expression.
+
+=== layout: one-panel
+@body
+
+![Control elements in two different genes](assets/lect24c-euk_gene_expression_1/figure-page-37.svg)
+
+=== layout: one-panel
 
 @body
 
-![Slide image 24](assets/lect24c-euk_gene_expression_1/image_024.jpg)
+![Liver cell expression of albumin and crystallin](assets/lect24c-euk_gene_expression_1/expression-38.png)
 
-- *Control elements*
+@citation
 
-- *DNA in both cells contains the albumin gene and the crystallin gene\:*
-
-- *Enhancer for albumin gene*
-
-- *Promoter*
-
-- *Albumin gene*
-
-- *Crystallin gene*
-
-- *Promoter*
-
-- *Enhancer for crystallin gene*
+Copyright &#169; 2011 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 25](assets/lect24c-euk_gene_expression_1/image_025.jpg)
+![Lens cell expression of albumin and crystallin](assets/lect24c-euk_gene_expression_1/expression-39.png)
 
-- *Control elements*
+@citation
 
-- *Enhancer*
+Copyright &#169; 2011 Pearson Education, Inc.
 
-- *Promoter*
+=== layout: big-image
 
-- *Albumin gene*
+@image
 
-- *Crystallin gene*
+![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/expression-40.png)
 
-- *LIVER CELL NUCLEUS*
+@caption
 
-- *Available activators*
+Across the five rows, compare the shared promoter and gene regions with the enhancer control elements that vary.
 
-- *Albumin gene expressed*
+@citation
 
-- *Crystallin gene not expressed*
+Copyright &#169; 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *(a) Liver cell*
+@speaker-notes
+
+Each row shows the same promoter and gene region. The enhancer elements vary: genes 1 and 4 share orange, blue, and green, while gene 2 has black, blue, and green; genes 3 and 5 show other color sets. Use the repeated structure to distinguish what stays constant from what differs.
+
+=== layout: big-image
+
+@image
+
+![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/expression-40.png)
+
+@caption
+
+Now compare the order of matching enhancer elements across rows; use the shared promoter and gene regions as a reference for the matching model next.
+
+@citation
+
+Copyright &#169; 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Genes 1 and 4 share orange, blue, and green in that order, though gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; gene 5 has purple, blue, and red. Use their order to set up matching colors to available activators on the next slide.
 
 === layout: one-panel
-@replaceme
 
+# A Simplified Matching Model
 
 @body
 
-![Slide image 26](assets/lect24c-euk_gene_expression_1/image_026.jpg)
+- Each colored block in a gene's enhancer stands for a distal control element that can bind a matching activator.
+- For this puzzle only, a gene turns on when every colored element shown has a matching activator available in that cell.
+- Ignore chromatin state, repressors, and other regulatory steps so we can compare the effect of changing activator availability.
 
-- *Control elements*
+@citation
 
-- *Enhancer*
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-- *Promoter*
+@speaker-notes
 
-- *Albumin gene*
-
-- *Crystallin gene*
-
-- *LENS CELL NUCLEUS*
-
-- *Available activators*
-
-- *Albumin gene not expressed*
-
-- *Crystallin gene expressed*
-
-- *(b) Lens cell*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
-
-- *Enhancer*
-
-- *Promoter*
-
-- *Gene 3*
-
-- *Gene 4*
-
-- *Gene 5*
-
-- *Gene 2*
-
-- *Gene 1*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
-
-- *Enhancer*
-
-- *Promoter*
-
-- *Gene 3*
-
-- *Gene 4*
-
-- *Gene 5*
-
-- *Gene 2*
-
-- *Gene 1*
+OpenStax section 16.4 supports the enhancer, activator, and promoter interaction model. State clearly that the all-elements-must-match rule is a puzzle assumption supplied for this exercise, not a universal property of real enhancer function. The diagrams use abstract colors, not actual molecules or experimental constructs.
 
 === layout: two-panels
 
@@ -612,20 +522,26 @@ The reason for differences in the sets of proteins expressed in a nerve and a pa
 
 @left
 
-![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
+![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/expression-40.png)
 
 @right
 
-- Available activators: black, orange, blue, green.
-- A gene turns on when all its enhancer colors have matching activators.
-- Identify genes by their top-to-bottom order.
+- K black, O orange, B blue, G green, R red, P purple.
+- Available: KOBG. Match every enhancer; ignore other regulation.
+- Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
+- List genes on and one off. Solo/pair/revise: 90/60/30 s.
 
 => appear
 
 - Genes 1, 2, and 4
 
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
 @speaker-notes
 
+Genes 1, 2, and 4 each have every listed enhancer color represented among the available activators. Genes 3 and 5 each include unavailable colors. Ask students to correct any answer that relied on one matching color being enough.
 Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
 === layout: two-panels
 
@@ -633,20 +549,26 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 
 @left
 
-![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
+![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/expression-40.png)
 
 @right
 
-- Available activators: black, red, blue, purple.
-- A gene turns on when all its enhancer colors have matching activators.
-- Identify genes by their top-to-bottom order.
+- K black, O orange, B blue, G green, R red, P purple.
+- Available: KRBP. Match every enhancer; ignore other regulation.
+- Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
+- List genes on. Solo/pair/revise: 60/60/30 s.
 
 => appear
 
 - Genes 3 and 5
 
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
 @speaker-notes
 
+Genes 3 and 5 have every listed enhancer color represented among the available activators in cell 2. Genes 1, 2, and 4 each include orange or green, which is unavailable. Invite students to revise their list and state which cell-specific difference changed the prediction.
 Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
 === layout: one-panel
 
@@ -657,83 +579,55 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 - Some transcription factors function as [*repressors*]{underline=true}, inhibiting expression of a particular gene
 - Some activators and repressors act indirectly by influencing chromatin structure to promote or silence transcription
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Nuclear gene-expression stages, with RNA processing highlighted](assets/lect24c-euk_gene_expression_1/processing-focus.drawn.svg)
 
-![Slide image 28](assets/lect24c-euk_gene_expression_1/image_028.jpg)
+@caption
 
-- *CHROMATIN MODIFICATION*
+Trace the three nuclear stages. What changes to the RNA in the highlighted stage?
 
-- *TRANSCRIPTION*
+@speaker-notes
 
-- *RNA PROCESSING*
-
-- *mRNA DEGRADATION*
-
-- *TRANSLATION*
-
-- *PROTEIN PROCESSING AND DEGRADATION*
+Chromatin modifications can change DNA accessibility and affect transcription. Transcription copies DNA into pre-mRNA. RNA processing adds a 5' cap and a poly(A) tail and removes introns by splicing, producing mature mRNA. The arrows show a schematic sequence; regulation and molecular activities can overlap rather than follow one universal timing. The legacy archive page had no separate visible credit; its source lineage traces to Pearson, but the exact edition and reuse license are unverified. The replacement drawing is original course artwork and makes no new licensing claim.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 29](assets/lect24c-euk_gene_expression_1/image_029.jpg)
+![Eukaryotic gene structure and control elements](assets/lect24c-euk_gene_expression_1/figure-page-46.svg)
 
-Native reconstruction needed: 14 positioned diagram labels.
+@citation
+
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 30](assets/lect24c-euk_gene_expression_1/image_030.jpg)
+![Eukaryotic gene architecture](assets/lect24c-euk_gene_expression_1/figure-page-47.svg)
 
-- *Proximal control elements*
+@citation
 
-- *Transcription start site*
-
-- *Promoter*
-
-- *Exon*
-
-- *Intron*
-
-- *Exon*
-
-- *Intron*
-
-- *Exon*
-
-- *Poly-A signal sequence*
-
-- *DNA*
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 31](assets/lect24c-euk_gene_expression_1/image_031.jpg)
+![Transcription and primary RNA processing](assets/lect24c-euk_gene_expression_1/figure-page-48.svg)
 
-Native reconstruction needed: 20 positioned diagram labels.
+@citation
+
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 32](assets/lect24c-euk_gene_expression_1/image_032.jpg)
+![Processing a eukaryotic primary RNA transcript](assets/lect24c-euk_gene_expression_1/figure-page-49.svg)
 
-Native reconstruction needed: 33 positioned diagram labels.
+@citation
+
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: section
 
@@ -795,37 +689,37 @@ One way to detect alternative splicing of transcripts from a given gene is to \_
   - Translation initiation
   - mRNA degradation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Troponin T exons and alternative RNA splicing](assets/lect24c-euk_gene_expression_1/image_033.jpg)
 
-![Slide image 33](assets/lect24c-euk_gene_expression_1/image_033.jpg)
+@caption
 
-- *or*
+The Troponin T gene is transcribed into primary RNA. RNA splicing can produce alternative mRNAs with different exon combinations while preserving exon order.
 
-- *RNA splicing*
+@citation
 
-- *mRNA*
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *Primary*
-- *RNA*
-- *transcript*
+=== layout: big-image
 
-- *Troponin T gene*
+@image
 
-- *Exons*
+![Alternative RNA splicing can skip an exon or retain an intron](assets/lect24c-euk_gene_expression_1/openstax-16-12.jpg)
 
-- *DNA*
+@caption
 
-=== layout: one-panel
-@replaceme
+Compare the top and bottom pairs. Which transcript skips an exon? Which retains an intron?
 
+@citation
 
-@body
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-![Slide image 34](assets/lect24c-euk_gene_expression_1/image_034.jpg)
+@speaker-notes
+
+Connect this to Lecture 20C's RNA-processing sequence: splicing commonly removes introns and joins retained exons, while the bottom pair shows an mRNA that retains the pink intron. In the top pair, the upper mRNA skips the red exon shown in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize the five illustrated modes or infer protein products.
 
 === layout: one-panel
 
@@ -833,7 +727,7 @@ One way to detect alternative splicing of transcripts from a given gene is to \_
 
 @body
 
-![Slide image 35](assets/lect24c-euk_gene_expression_1/image_035.png)
+![A gene diagram shows two transcripts ending at different poly(A) sites within downstream exons](assets/lect24c-euk_gene_expression_1/image_035.png)
 
 === layout: one-panel
 
@@ -841,7 +735,7 @@ One way to detect alternative splicing of transcripts from a given gene is to \_
 
 @body
 
-![Slide image 36](assets/lect24c-euk_gene_expression_1/image_036.png)
+![A gene diagram shows two cap sites and transcripts that start at different positions](assets/lect24c-euk_gene_expression_1/image_036.png)
 
 === layout: multiple-choice
 
@@ -858,105 +752,87 @@ Which method is utilized by eukaryotes to control their gene expression that is 
 
 [Answer\: D]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Possible fates of a processed messenger RNA in the cytoplasm](assets/lect24c-euk_gene_expression_1/message-fates.drawn.svg)
 
-![Slide image 37](assets/lect24c-euk_gene_expression_1/image_037.jpg)
+@caption
 
-- *CHROMATIN MODIFICATION*
+After RNA processing, which paths can a cytoplasmic mRNA take?
 
-- *TRANSCRIPTION*
+@speaker-notes
 
-- *RNA PROCESSING*
-
-- *mRNA DEGRADATION*
-
-- *TRANSLATION*
-
-- *PROTEIN PROCESSING AND DEGRADATION*
+A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may undergo processing and later degradation. The arrows organize the possible outcomes rather than impose a strict timeline; translation, mRNA turnover, and protein processing can overlap. The legacy archive page had no separate visible credit; its source lineage traces to Pearson, but the exact edition and reuse license are unverified. The replacement drawing is original course artwork and makes no new licensing claim.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 38](assets/lect24c-euk_gene_expression_1/image_038.jpg)
+![MicroRNA regulation](assets/lect24c-euk_gene_expression_1/figure-page-61.svg)
 
-- *miRNA*
+@citation
 
-- *miRNA- protein complex*
-
-- *The miRNA binds to a target mRNA.*
-
-- *mRNA degraded*
-
-- *Translation blocked*
-
-- *OR*
-
-- *If bases are completely complementary, mRNA is degraded. If match is less than complete, translation is blocked.*
-
-- *1*
-
-- *2*
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 39](assets/lect24c-euk_gene_expression_1/image_039.jpg)
+![siRNA-guided centromere silencing](assets/lect24c-euk_gene_expression_1/figure-page-62.svg)
 
-Native reconstruction needed: 14 positioned diagram labels.
+@citation
+
+Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 40](assets/lect24c-euk_gene_expression_1/image_040.jpg)
+![siRNA-guided chromatin condensation](assets/lect24c-euk_gene_expression_1/figure-page-63.svg)
 
-- *The siRNA-protein complexes recruit histone-modifying enzymes.*
+@citation
 
-- *Chromatin condensation is initiated and heterochromatin is formed.*
+Copyright &#169; 2014 Pearson Education, Inc.
 
-- *Centromeric DNA*
+=== layout: big-image
 
-- *Chromatin- modifying enzymes*
+@image
 
-- *Heterochromatin at the centromere region*
+![Summary flow of gene-expression regulation from chromatin access through protein turnover](assets/lect24c-euk_gene_expression_1/expression-summary.drawn.svg)
 
-- *5*
+@caption
 
-- *6*
+Two cells contain the same DNA but make different proteins. Name one stage that could differ and explain how.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
-
-@body
-
-![Slide image 41](assets/lect24c-euk_gene_expression_1/image_041.jpg)
-
-- *CHROMATIN MODIFICATION*
-
-- *TRANSCRIPTION*
-
-- *RNA PROCESSING*
-
-- *mRNA DEGRADATION*
-
-- *TRANSLATION*
-
-- *PROTEIN PROCESSING AND DEGRADATION*
+One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages; it does not imply that every gene is controlled at every stage or that the steps form a strict universal timeline. The legacy archive page had no separate visible credit; its source lineage traces to Pearson, but the exact edition and reuse license are unverified. This replacement is original course artwork and makes no new licensing claim.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary: Regulation Shapes Gene Expression
+
+@body
+
+- Cells with the same genome can express different genes because chromatin access and available regulatory proteins differ.
+- Activators bind distal control elements in enhancers and can interact, through mediator and other transcription proteins, with machinery at the promoter.
+- Eukaryotic gene expression can also be regulated after transcription, including during RNA processing, translation, and protein turnover.
+- A simplified enhancer puzzle can show how different activator sets predict different expression patterns; real regulation involves more than this model.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Gene expression depends on when and where genes are accessible and transcribed.
+- Enhancer-bound activators can help coordinate transcription at a distant promoter.
+- Different regulatory proteins help cells with the same DNA express different genes.
+- Use model assumptions to make a prediction, then keep those assumptions separate from biology.
+
+=== layout: theend
 
 # THE END

@@ -6,19 +6,33 @@ color-theme: genetics
 
 ## Membranes, Part 1
 
-## Chapter 7
+## Chapter 5
 
 ## Dr. Neil Voss
 
 ## February 16, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Describe the fluid mosaic model and explain how phospholipid structure contributes to a selectively permeable membrane.
+- Compare membrane fluidity, phospholipid movement, and membrane protein structure and functions.
+- Interpret membrane protein examples in cell recognition, signaling, and the CCR5/HIV case, including the ethical concerns raised by human embryo editing.
+
+@citation
+
+OpenStax, _Biology 2e_, section 5.1.
+
 === layout: section
 
-# Chapter 7 Part 1\: Structure of the Membrane
+# OpenStax Chapter 5\: Structure of the Membrane
 
 === layout: one-panel
 
-# *Overview\: Life at the Edge*
+# *Overview\: Life At The Edge*
 
 @body
 
@@ -30,11 +44,11 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect09b-membranes_1/image_001.jpg)
+![Cell membrane cutaway shows a phospholipid bilayer with cholesterol, embedded proteins, and outward-facing carbohydrates](assets/lect09b-membranes_1/image_001.jpg)
 
 === layout: one-panel
 
-# *Fluid mosaic membranes*
+# *Fluid Mosaic Membranes*
 
 @body
 
@@ -42,130 +56,128 @@ color-theme: genetics
 - The [*fluid mosaic model*]{color=red} states that a membrane is a fluid structure with a &#8220;mosaic&#8221; of various proteins embedded in it
 - Membranes have been chemically analyzed and are made of proteins and lipids
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Phospholipids Form A Bilayer
+
+@left
+
+![Phospholipid bilayer](assets/lect09b-membranes_1/image_002.jpg)
+
+@right
+
+- *Hydrophilic heads* face the aqueous fluid on both sides of the membrane.
+- *Hydrophobic tails* face inward, away from the aqueous surroundings.
+- The two layers form a bilayer: heads at both surfaces, tails in the middle.
+
+@speaker-notes
+
+Trace one phospholipid from its head to its two tails, then ask students to connect the arrangement to the next selective-permeability question. The figure and wording retain the labels and relationships shown on the original slide.
+
+=== layout: one-panel
+
+# Predict: What Crosses A Protein-Free Bilayer?
 
 @body
 
-![Slide image 2](assets/lect09b-membranes_1/image_002.jpg)
+Assume an intact phospholipid bilayer with no transport proteins. Which molecule is more likely to pass through the lipid portion readily?
 
-- *Hydrophilic*
-- *head*
+- A. A small, nonpolar oxygen molecule (O~2~)
+- B. A sodium ion (Na^+^)
 
-- *WATER*
+Write A or B and one sentence explaining your choice on paper. Commit individually for 30 seconds so your first prediction is visible; then compare reasoning with a partner for 60 seconds. Revise or keep your choice and add one reason for 30 seconds.
 
-- *Hydrophobic*
-- *tail*
+@citation
 
-- *WATER*
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Keep the comparison restricted to movement through the lipid portion of an intact bilayer. Students should use polarity/charge and the hydrophobic interior, not infer that every small molecule passes equally well. After pair talk, collect the revised choice before showing feedback.
+
+=== layout: one-panel
+
+# Feedback: The Bilayer's Hydrophobic Interior
+
+@body
+
+- *A. O~2~* is small and nonpolar, so it can dissolve in and cross the hydrophobic interior of a protein-free bilayer.
+- *B. Na^+^* is charged; the hydrophobic core is unfavorable, so Na+ does not readily cross without a suitable membrane protein.
+- The comparison is about relative permeability through the lipid portion. It does not claim that all polar molecules are absolutely blocked.
+
+@speaker-notes
+
+Ask one pair to explain why the heads and tails point in opposite directions. Reinforce that the core's chemical environment, rather than a literal open hole, explains the contrast. Osmosis and coupled transport are developed in 09C.
 
 === layout: stacked-panels
-@replaceme
+
+# Membrane Protein Mixing
 
 
 @top
 
-![Slide image 3](assets/lect09b-membranes_1/image_003.jpg)
-
-- [*RESULTS*]{color=#5C3F8C}
-
-- *Membrane proteins*
-
-- *Mouse cell*
-
-- *Human cell*
-
-- *Hybrid cell*
-
-- *Mixed proteins*
-- *after 1 hour*
-
-- [*Experiment*]{underline=true} Frye and Edidin labeled the membrane proteins of a mouse cell and a human cell with two different markers and fused the cells. Using a microscope, they observed the markers on the hybrid cell.
+![Two cells with different membrane markers fuse, and the markers mix across the hybrid cell surface](assets/lect09b-membranes_1/image_003.jpg)
 
 @bottom
 
-- [*Conclusion*]{underline=true} The mixing of the mouse and human membrane proteins indicates that at least some membrane proteins move sideways within the plane of the plasma membrane.
+Frye and Edidin labeled membrane proteins in mouse and human cells with different markers, fused the cells, and observed their hybrid. After one hour, the markers were mixed. This shows that at least some membrane proteins move sideways within the plane of the plasma membrane.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Labeled plasma membrane showing an integral protein spanning the phospholipid bilayer](assets/lect09b-membranes_1/ch05_fig5_2_rId23.jpg)
 
-![Slide image 4](assets/lect09b-membranes_1/image_004.jpg)
+@caption
 
-- *Phospholipid*
-- *bilayer*
+Trace the labeled integral protein across the bilayer: its hydrophobic region contacts the bilayer's hydrophobic interior, while its hydrophilic regions extend into the aqueous fluid on both sides.
 
-- *Hydrophobic regions*
-- *of protein*
+@citation
 
-- *Hydrophilic*
-- *regions of protein*
+Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Freeze Fracture Methods*
 
-@body
+@left
 
-![Slide image 5](assets/lect09b-membranes_1/image_005.jpg)
+![A frozen membrane splits through its interior, exposing two rough fracture faces with embedded particles](assets/lect09b-membranes_1/image_005.jpg)
 
-- [*TECHNIQUE*]{color=#5C3F8C}
+@right
 
-- *Extracellular*
-- *layer*
+In freeze fracture, a frozen membrane splits through its hydrophobic interior. The exposed fracture faces reveal embedded proteins; the two faces correspond to the extracellular and cytoplasmic membrane layers.
 
-- *Knife*
+=== layout: two-panels
 
-- *Proteins*
+# *Random Movements*
 
-- *Inside of extracellular layer*
+@left
 
-- [*RESULTS*]{color=#5C3F8C}
+![Arrows show phospholipids moving sideways within a leaflet and rarely flipping between bilayer layers](assets/lect09b-membranes_1/image_006.jpg)
 
-- *Inside of cytoplasmic layer*
+@right
 
-- *Cytoplasmic layer*
-
-- *Plasma membrane*
-
-=== layout: one-panel
-@replaceme
-
-# *Random movements*
-
-@body
-
-![Slide image 6](assets/lect09b-membranes_1/image_006.jpg)
-
-- *(a) Movement of phospholipids*
-
-- *Lateral movement*
-- *(10**^7^*  *times per second)*
-
-- *Flip-flop*
-- *(once per month)*
+Phospholipids move laterally within one layer often, about 10^7^ times per second in this example. Flip-flop between layers is much rarer, about once per month.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 7](assets/lect09b-membranes_1/image_007.jpg)
+![Paired bilayers compare rapid lateral phospholipid movement with much slower movement between layers](assets/lect09b-membranes_1/image_007.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Phospholipid Scamblase*
+# *Phospholipid Scramblase*
 
-@body
+@left
 
-![Slide image 8](assets/lect09b-membranes_1/image_008.png)
+![A scramblase protein spans the membrane as phospholipid heads move between its two layers](assets/lect09b-membranes_1/image_008.png)
 
-- Scramblase is a protein that flips phospholipids in membrane
+@right
+
+Scramblase is a membrane protein that flips phospholipids between the two layers.
 
 === layout: one-panel
 
@@ -175,7 +187,7 @@ color-theme: genetics
 
 - As temperatures cool, membranes switch from a fluid state to a solid state
 - The temperature at which a membrane solidifies depends on the types of lipids
-- Membranes rich in unsaturated fatty acids are more fluid that those rich in saturated fatty acids
+- Membranes rich in unsaturated fatty acids are more fluid than those rich in saturated fatty acids
 - Membranes must be fluid to work properly; they are usually about as fluid as salad oil
 
 === layout: one-panel
@@ -183,41 +195,36 @@ color-theme: genetics
 
 @body
 
-![Slide image 9](assets/lect09b-membranes_1/image_009.png)
+![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/image_009.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 10](assets/lect09b-membranes_1/image_010.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 11](assets/lect09b-membranes_1/image_011.jpg)
-
-- *Cholesterol*
-
-- (c) Cholesterol within the animal cell membrane
+![Cholesterol molecules sit among phospholipid tails, with membrane fluidity effects that vary by temperature](assets/lect09b-membranes_1/image_010.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect09b-membranes_1/image_012.png)
+![Cross-section of a phospholipid bilayer shows gray heads facing water and yellow tails packed inward](assets/lect09b-membranes_1/image_011.jpg)
+
+=== layout: one-panel
+
+
+@body
+
+![Cholesterol molecules fit between phospholipid tails, with hydrophilic heads facing water on each side](assets/lect09b-membranes_1/image_012.png)
 
 === layout: section
 
-# Chapter 7 Part 2\: Membrane Proteins
+# OpenStax Chapter 5 Part 2\: Membrane Proteins
 
 === layout: one-panel
 
-# *Membrane Proteins and Functions*
+# *Membrane Proteins And Functions*
 
 @body
 
@@ -250,65 +257,33 @@ color-theme: genetics
 
 - Lipid composition and temperature are primary determinants of lipid bilayer fluidity; membrane proteins are not.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Transmembrane Alpha Helix
 
-@body
+@left
 
-![Slide image 13](assets/lect09b-membranes_1/image_013.jpg)
+![A folded protein made of several alpha helices crosses the phospholipid bilayer](assets/lect09b-membranes_1/image_013.jpg)
 
-- *N-terminus*
+@right
 
-- *&#945;-helix*
+The alpha helix spans the membrane. Its N-terminus is extracellular; its C-terminus is cytoplasmic.
 
-- *C-terminus*
+=== layout: two-panels
 
-- *EXTRACELLULAR SIDE*
+# Membrane Proteins At The Cell Surface
 
-- *CYTOPLASMIC SIDE*
+@left
 
-=== layout: one-panel
-@replaceme
+![Membrane proteins connect with outward carbohydrates, extracellular fibers, and cytoskeletal strands below](assets/lect09b-membranes_1/image_014.jpg)
 
+@right
 
-@body
-
-![Slide image 14](assets/lect09b-membranes_1/image_014.jpg)
-
-- *Fibers of*
-- *extracellular*
-- *matrix (ECM)*
-
-- *Glyco-*
-- *protein*
-
-- *Microfilaments*
-- *of cytoskeleton*
-
-- *Cholesterol*
-
-- *Peripheral*
-- *proteins*
-
-- *Integral*
-- *protein*
-
-- *CYTOPLASMIC SIDE*
-- *OF MEMBRANE*
-
-- *Glycolipid*
-
-- *EXTRACELLULAR*
-- *SIDE OF*
-- *MEMBRANE*
-
-- *Carbohydrate*
+Peripheral proteins bind at the membrane surface; integral proteins penetrate the lipid core. Carbohydrates on glycolipids and glycoproteins face outward. Cytoskeletal filaments attach on the cytoplasmic side, and extracellular matrix fibers lie outside.
 
 === layout: one-panel
-@replaceme
 
-# *Types of Membrane Proteins*
+# *Types Of Membrane Proteins*
 
 @body
 
@@ -322,7 +297,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 15](assets/lect09b-membranes_1/image_015.png)
+![Diagram compares membrane proteins that span once or repeatedly and proteins attached by lipid anchors or interactions](assets/lect09b-membranes_1/image_015.png)
 
 === layout: multiple-choice
 
@@ -367,34 +342,25 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 => appear
 [Answer\: D]{color=red}
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Transmembrane Alpha Helix
 
-@body
+@left
 
-![Slide image 17](assets/lect09b-membranes_1/image_017.jpg)
+![A single alpha helix crosses the bilayer from the extracellular side to the cytoplasmic side](assets/lect09b-membranes_1/image_017.jpg)
 
-- *N-terminus*
+@right
 
-- *C-terminus*
-
-- *&#61537; Helix*
-
-- *CYTOPLASMIC*
-- *SIDE*
-
-- *EXTRACELLULAR*
-- *SIDE*
+The transmembrane alpha helix extends from an extracellular N-terminus to a cytoplasmic C-terminus.
 
 === layout: one-panel
-@replaceme
 
 # *Membrane Spanning &#945;-Helices*
 
 @body
 
-![Slide image 18](assets/lect09b-membranes_1/image_018.jpg)
+![Several alpha helices cross the membrane and loop above and below the phospholipid bilayer](assets/lect09b-membranes_1/image_018.jpg)
 
 === layout: two-panels
 
@@ -402,48 +368,35 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @left
 
-![Slide image 19](assets/lect09b-membranes_1/image_019.jpg)
+![A folded beta-barrel protein sits across the membrane, with loops extending above and below](assets/lect09b-membranes_1/image_019.jpg)
 
 @right
 
-![Slide image 20](assets/lect09b-membranes_1/image_020.jpg)
+![Ribbon model of a beta-barrel pore forms a ring around a central opening](assets/lect09b-membranes_1/image_020.jpg)
 
 === layout: one-panel
 
-# *Six major functions of membrane proteins*
+# *Six Major Functions Of Membrane Proteins*
 
 @body
 
-- Transport
-- Enzymatic activity
-- Signal transduction
-- Cell-cell recognition
-- Intercellular joining
-- Attachment to the cytoskeleton and extracellular matrix (ECM)
+Membrane proteins support transport, enzymatic activity, signal transduction, cell-cell recognition, intercellular joining, and attachment to the cytoskeleton and extracellular matrix (ECM).
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
+
+@image
+
+![Three membrane-protein diagrams show solute transport, an enzyme-catalyzed reaction, and ligand-triggered signal transduction](assets/lect09b-membranes_1/image_021.jpg)
+
+@caption
+
+Find signal relay, transport and enzyme activity. Which visual clue identifies each?
+
+@speaker-notes
+
+From left to right, the first diagram shows transport: solutes pass through a channel, while a second protein uses energy from ATP to move a solute across the membrane. The middle diagram shows enzymatic activity: substrates approach membrane proteins and are converted into products. The right diagram shows signal transduction: an orange ligand binds the receptor, and the arrow marks a signal passed into the cell. These are three of the six functions on slide 35; students can use the movement, reaction, and ligand-binding clues to distinguish them.
 
 
-@body
-
-![Slide image 21](assets/lect09b-membranes_1/image_021.jpg)
-
-- *(a) Transport*
-
-- *(b) Enzymatic activity*
-
-- *(c) Signal transduction*
-
-- *ATP*
-
-- *Enzymes*
-
-- *Signal transduction*
-
-- *Signaling molecule*
-
-- *Receptor*
 
 === layout: one-panel
 
@@ -451,23 +404,23 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @body
 
-![Slide image 22](assets/lect09b-membranes_1/image_022.png)
+![A dense signaling network links membrane receptors to intracellular proteins and downstream responses](assets/lect09b-membranes_1/image_022.png)
 
 === layout: one-panel
 
-# *Voltage-gated Channel*
+# *Voltage-Gated Channel*
 
 @body
 
-![Slide image 23](assets/lect09b-membranes_1/image_023.png)
+![Voltage-gated sodium and potassium channels are shown in membrane-spanning states with labeled gates](assets/lect09b-membranes_1/image_023.png)
 
 === layout: one-panel
 
-# *Ligand-gated Channel*
+# *Ligand-Gated Channel*
 
 @body
 
-![Slide image 24](assets/lect09b-membranes_1/image_024.png)
+![Acetylcholine binds a membrane channel, which changes from closed to open as sodium ions pass](assets/lect09b-membranes_1/image_024.png)
 
 === layout: one-panel
 
@@ -498,25 +451,21 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 - Membrane carbohydrates may be covalently bonded to lipids (forming *glycolipids*) or more commonly to proteins (forming *glycoproteins*)
 - Carbohydrates on the external side of the plasma membrane vary among species, individuals, and even cell types in an individual
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
+
+@image
+
+![Three diagrams show cell recognition by a carbohydrate, joining between neighboring cells, and membrane attachment to extracellular matrix and cytoskeleton fibers](assets/lect09b-membranes_1/image_025.jpg)
+
+@caption
+
+Find joining, attachment and recognition. Which fibers are outside the cell? Which are inside?
+
+@speaker-notes
+
+From left to right, the first panel shows cell-cell recognition: a green carbohydrate on one cell binds a membrane protein on another. The middle panel shows intercellular joining: membrane proteins on neighboring cells connect across the space between the cells. The right panel shows attachment to both extracellular matrix (green fibers above the membrane, outside the cell) and cytoskeleton (orange fibers below the membrane, inside the cell). These are the remaining three of the six functions on slide 35; the location of the fibers in the right panel distinguishes the external matrix from internal cytoskeletal support.
 
 
-@body
-
-![Slide image 25](assets/lect09b-membranes_1/image_025.jpg)
-
-- *(d) Cell-cell recognition*
-
-- *Glyco-*
-- *protein*
-
-- *(e) Intercellular joining*
-
-- *(f) Attachment to*
-- *the cytoskeleton*
-- *and extracellular*
-- *matrix (ECM)*
 
 === layout: one-panel
 
@@ -524,44 +473,31 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @body
 
-![Slide image 26](assets/lect09b-membranes_1/image_026.png)
+![Four red blood cell diagrams show A and B surface antigens alongside matching plasma antibodies](assets/lect09b-membranes_1/image_026.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Blood Types*
 
-@body
+@left
 
-![Slide image 27](assets/lect09b-membranes_1/image_027.jpg)
+![Four blood type panels compare A and B antigens on red cells and antibodies in plasma](assets/lect09b-membranes_1/image_027.jpg)
 
-- [Universal]{underline=true} [_receiver_]{underline=true}
+@right
 
-- [Universal]{underline=true} [_donor_]{underline=true}
+The universal donor and receiver labels refer to ABO antigens on packed red blood cells only. Plasma antibodies and Rh factor also matter; transfusions require compatibility testing.
 
-- _Antibodies in plasma need not be considered during donation because of they are so few._
+=== layout: two-panels
 
-=== layout: one-panel
-@replaceme
+# HIV Entry And CCR5
 
+@left
 
-@body
+![Two panels show HIV contacting cell-surface receptors and viral contents moving into the cell](assets/lect09b-membranes_1/image_028.jpg)
 
-![Slide image 28](assets/lect09b-membranes_1/image_028.jpg)
+@right
 
-- *Receptor (CD4)*
-
-- *Co-receptor (CCR5)*
-
-- *HIV*
-
-- *Receptor (CD4) but no CCR5*
-
-- *Plasma membrane*
-
-- *HIV can infect a cell that has CCR5 on its surface, as in most people.*
-
-- *HIV cannot infect a cell lacking CCR5 on its surface, as in  resistant individuals.*
+The figure shows HIV entry involving CD4 and CCR5. CCR5 absence can reduce susceptibility to some HIV strains, but an edited CCR5 gene does not establish HIV resistance.
 
 === layout: one-panel
 
@@ -570,7 +506,7 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 @body
 
 - The CRISPR-baby scandal\: what&#8217;s next for human gene-editing
-- He Jiankui claimed to have edited the CCR5 gene to mimic a mutation that protects against HIV.
+- He Jiankui said he aimed to mimic a naturally occurring CCR5 variant linked to lower susceptibility to some HIV strains.
 
 - [https\://www.nature.com/articles/d41586-019-00673-1](https://www.nature.com/articles/d41586-019-00673-1)
 
@@ -580,13 +516,15 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @top-left
 
-![Slide image 29](assets/lect09b-membranes_1/image_029.png)
+![He Jiankui sits for an interview in a laboratory setting, wearing a pale blue shirt](assets/lect09b-membranes_1/image_029.png)
 
 @top-right
 
-- He Jiankui is a Chinese researcher who made headlines in 2018 for editing the genes of two human embryos, leading to the birth of twin girls with HIV resistance.
-- He was widely criticized for his unethical and illegal practices, and was sentenced to 3 years in prison and fined \$430,000 in 2019.
-- The incident has increased calls for regulation in the field of human gene editing.
+In 2018, He Jiankui claimed embryo editing could lower HIV risk, but evidence did not establish protection. The ethically condemned work led to prison and a fine.
+
+@speaker-notes
+
+In December 2019, He was sentenced to three years in prison and fined 3 million yuan (about US$430,000). The public announcement came in November 2018; his research activities were suspended November 29, 2018. He was fired as a professor in January 2019 and released from prison in April 2022. Preserve the distinction between his claimed goal and demonstrated evidence: the edit did not establish HIV resistance.
 
 @bottom
 
@@ -598,12 +536,12 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @body
 
-- mid-Oct 2018 CRISPR twins Lulu and Nana were born
-- Nov 2018 information released to public
-- Nov 29, 2018 Jiankui research activities suspended
-- Jan 2019 Jiankui fired as professor
-- Dec 2019 Jiankui sentenced to prison for 3 years
-- April 2022 Jiankui released from prison
+- Mid-Oct 2018: CRISPR twins Lulu and Nana were born
+- Nov 2018: information released to the public
+- Nov 29, 2018: Jiankui's research activities were suspended
+- Jan 2019: Jiankui was fired as a professor
+- Dec 2019: Jiankui was sentenced to three years in prison
+- April 2022: Jiankui was released from prison
 
 - [https\://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/](https://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/)
 
@@ -707,6 +645,20 @@ What did Frye and Edidin's experiment show about membrane proteins?
 [Answer\: B]{color=red}
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A phospholipid bilayer has hydrophilic surfaces and a hydrophobic interior, creating selective permeability.
+- Membrane fluidity depends on lipid composition and temperature; cholesterol buffers temperature effects in animal cell membranes.
+- Membrane proteins have distinct structures and functions, including transport, signaling, recognition, joining, and attachment.
+- Cell-surface recognition matters in ABO blood groups and in HIV entry; changing a receptor gene raises scientific, medical, and ethical questions that require evidence and careful oversight.
+
+=== layout: theend
 
 # THE END

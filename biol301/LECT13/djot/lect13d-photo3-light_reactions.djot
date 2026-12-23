@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Photosynthesis: Light Reactions
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 11, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Trace how light energy reaches a reaction center and excites chlorophyll.
+- Identify the role of PS II and the primary electron acceptor.
+- Use isotope evidence to identify the source of oxygen released in photosynthesis.
+
+@citation
+
+OpenStax, _Biology 2e_, section 8.2.
 
 === layout: section
 
@@ -26,104 +40,63 @@ color-theme: genetics
 - Accessory pigments, such as *chlorophyll* *_b_*, broaden the spectrum used for photosynthesis
 - Accessory pigments called *carotenoids* absorb excessive light that would damage chlorophyll
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Chlorophyll Structure
 
-@body
+@left
 
-![Slide image 1](assets/lect13d-photo3-light_reactions/image_001.jpg)
+![Chlorophyll structure highlights the porphyrin ring around magnesium and extends to a long hydrocarbon tail](assets/lect13d-photo3-light_reactions/image_001.jpg)
 
-- Fig. 10-10
+@right
 
-- *Porphyrin ring\:*
-- *light-absorbing*
-- *&#8220;head&#8221; of molecule;*
-- *note magnesium*
-- *atom at center*
-
-- *in chlorophyll* *_a_*
-
-- *CH**~3~*
-
-- *Hydrocarbon tail\:*
-- *interacts with hydrophobic*
-- *regions of proteins inside*
-- *thylakoid membranes of*
-- *chloroplasts; H atoms not*
-- *shown*
-
-- *CHO*
-
-- *in chlorophyll* *_b_*
-
-- What does the &#8220;_head_&#8221; kind of look like in animals?
+- The porphyrin ring absorbs light, with magnesium at its center; the hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
+- This is chlorophyll *a*: its boxed CH~3~ replaces CHO in chlorophyll *b*. What does the ring's "head" resemble in animals?
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 2](assets/lect13d-photo3-light_reactions/image_002.jpg)
+![Side by side molecular structures of chlorophyll a and b differ at one highlighted group and share a long tail](assets/lect13d-photo3-light_reactions/image_002.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Chlorophyll Excitation And Fluorescence
 
-@body
+@left
 
-![Slide image 3](assets/lect13d-photo3-light_reactions/image_003.jpg)
+![Diagram shows light exciting an electron and a lower energy photon leaving as fluorescence beside a glowing flask](assets/lect13d-photo3-light_reactions/image_003.jpg)
 
-- *(a) Excitation of isolated chlorophyll molecule*
+@right
 
-- *Heat*
-
-- *Excited*
-- *state*
-
-- *(b) Fluorescence*
-
-- *Photon*
-
-- *Ground*
-- *state*
-
-- *Photon*
-- *(fluorescence)*
-
-- *e**^&#8211;^*
-
-- *Chlorophyll*
-- *molecule*
-
-- Fig. 10-11
-
-- *Energy of electron*
-
-=== layout: one-panel
-@replaceme
-
-# *Fluorescence*
-
-@body
-
-- The principle behind fluorescence is that the fluorescent molecule contains electrons which can absorb a photon and become excited state and then emitting another photon with lower energy
-- The key is that a fluorescent molecules absorbs light at one wavelength (e.g., [*green*]{color=#008000 underline=true}) and then emits lights at a lower energy wavelength (e.g., [*red*]{color=red underline=true})
+- (a) A photon raises an electron in an isolated chlorophyll molecule from the ground state to an excited state. Some energy leaves as heat.
+- (b) As the electron returns to the ground state, the molecule emits a lower-energy photon: fluorescence.
+- The vertical axis shows electron energy; the electron is part of the chlorophyll molecule.
 
 === layout: one-panel
 
-# *Absorb blue  &#8211; Emit green*
+# Fluorescence
 
 @body
 
-![Slide image 4](assets/lect13d-photo3-light_reactions/image_004.png)
+- A fluorescent molecule contains electrons that can absorb a photon and reach an excited state. As an electron returns to a lower-energy state, the molecule emits a photon.
+- The emitted photon has lower energy than the absorbed photon. For example, a molecule can absorb green light and emit red light.
+
+=== layout: one-panel
+
+# *Absorb Blue &#8211; Emit Green*
+
+@body
+
+![Three molecule diagrams show blue light exciting an electron and a green photon emitted as it returns](assets/lect13d-photo3-light_reactions/image_004.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 5](assets/lect13d-photo3-light_reactions/image_005.jpg)
+![Energy level sketch shows paired electrons in a ground state and an excited electron after light input](assets/lect13d-photo3-light_reactions/image_005.jpg)
 
 === layout: one-panel
 
@@ -151,7 +124,7 @@ color-theme: genetics
 
 @bottom
 
-![Slide image 6](assets/lect13d-photo3-light_reactions/image_006.png)
+![Mitochondrial membrane diagram connects complexes I through IV as electrons move from NADH and FADH2 to oxygen](assets/lect13d-photo3-light_reactions/image_006.png)
 
 === layout: two-over-one-panels
 
@@ -169,7 +142,7 @@ color-theme: genetics
 
 @bottom
 
-![Slide image 7](assets/lect13d-photo3-light_reactions/image_007.png)
+![Chloroplast membrane diagram links photosystem II, cytochrome complex, and photosystem I as electrons move toward NADP](assets/lect13d-photo3-light_reactions/image_007.png)
 
 === layout: one-panel
 
@@ -184,105 +157,167 @@ color-theme: genetics
   - a reaction-center complex (a type of protein complex) surrounded by light-harvesting complexes
   - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
 
+=== layout: big-image
+
+@image
+
+![Photosystem with light-harvesting complexes, reaction center, and primary electron acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
+
+@caption
+
+Energy moves among pigments to the reaction center; an excited electron moves to the primary acceptor.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# *Photosystem II: Light Harvesting*
+
+@left
+
+![Photosystem II cross section shows green antenna pigments around the reaction center within a thylakoid membrane](assets/lect13d-photo3-light_reactions/image_008.jpg)
+
+@right
+
+- Light-harvesting pigments absorb a photon and pass energy to the reaction center.
+- The reaction center's special pair of chlorophyll *a* molecules transfers an excited electron to the primary electron acceptor.
+- The complex sits in the thylakoid membrane, between the stroma and thylakoid space.
+
+@speaker-notes
+
+Use the image to point from antenna pigments to the reaction center. Energy moves among antenna pigments; electron transfer occurs at the reaction center.
+
+=== layout: big-image
+
+@image
+
+![Labelled photosystem II light-harvesting diagram and protein structure](assets/lect13d-photo3-light_reactions/photosystem-ii-labeled.svg)
+
+@caption
+
+Trace energy among pigments, then electron transfer from the reaction center to the primary acceptor. Panel (b) locates PS II across the thylakoid membrane.
+
+@citation
+
+Copyright (c) 2011 Pearson Education, Inc.
+
+@speaker-notes
+
+Trace light energy and electron movement separately. The labelled source figure shows both the simplified harvesting model and PS II structure.
+
 === layout: one-panel
-@replaceme
 
-
-@body
-
-![Slide image 8](assets/lect13d-photo3-light_reactions/image_008.jpg)
-
-Native reconstruction needed: 13 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 9](assets/lect13d-photo3-light_reactions/image_009.jpg)
-
-Native reconstruction needed: 17 positioned diagram labels.
-
-- *Thylakoid membrane*
-
-- *Thylakoid membrane*
-
-=== layout: one-panel
-@replaceme
-
+# *P680 Sends An Excited Electron*
 
 @body
 
 - A photon hits a pigment and its energy is passed among pigment molecules until it excites P680
 - An excited electron from P680 is transferred to the primary electron acceptor
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *P680 And The Primary Acceptor*
 
-@body
+@left
 
-![Slide image 10](assets/lect13d-photo3-light_reactions/image_010.jpg)
+![Light reaches a photosystem and an electron arrow rises from a chlorophyll pair toward the primary acceptor](assets/lect13d-photo3-light_reactions/image_010.jpg)
 
-- *Pigment*
-- *molecules*
+@right
 
-- *Light*
+- Light excites P680 after antenna pigments transfer energy to the reaction center.
+- P680 transfers an excited electron to the primary acceptor.
+- The electron's energy is now carried away from PS II; water supplies replacement electrons to P680.
 
-- *P680*
+@speaker-notes
 
-- *_e_**^&#8211;^*
-
-- *2*
-
-- *1*
-
-- *Photosystem II*
-- *(PS II)*
-
-- *Primary*
-- *acceptor*
-
-- Fig. 10-13-1
+Point to the numbered events in order: light arrives, then the excited electron moves to the primary acceptor. Emphasize that the diagram shows one photoact, not the full water-splitting sequence.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 11](assets/lect13d-photo3-light_reactions/image_011.jpg)
+![Energy diagram shows excitation moving across antenna pigments to reaction center chlorophyll](assets/lect13d-photo3-light_reactions/image_011.jpg)
 
 === layout: one-panel
-# *What fraction of sunlight energy is typically fixed by photosynthesis?*
+
+# *Where Does The Released Oxygen Come From?*
 
 @body
+
+A lab grows identical plants under two conditions:
+
+- Group A receives water labeled with oxygen-18 (H~2~^18^O); carbon dioxide is ordinary.
+- Group B receives ordinary water; carbon dioxide is labeled with oxygen-18 (C^18^O~2~).
+
+The released oxygen gas from Group A contains oxygen-18. Gas from Group B does not.
+
+Write one claim about the oxygen source and one sentence of evidence-based reasoning on paper (2 min). Then compare with a partner and revise in a different color (2 min). Commit first so the evidence behind your choice is visible.
+
+@speaker-notes
+
+Prompt each student to identify both the source molecule and evidence. Ask partners to test whether the claim distinguishes oxygen gas from carbon dioxide.
+
+=== layout: one-panel
+
+# *Isotope Evidence: Feedback*
+
+@body
+
+- Claim: The oxygen gas released by photosynthesis comes from water.
+- Evidence: Oxygen-18 appears in the gas only when the water carries the label, not when carbon dioxide does.
+- Reasoning: The label tracks oxygen atoms. The result identifies water as the source of oxygen atoms in released O~2~; it is consistent with water supplying replacement electrons to PS II.
+
+The overall bookkeeping is: 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^. This records atoms and charge; it is not a one-step reaction.
+
+@speaker-notes
+
+If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. Separate the source of oxygen atoms from the destination of electrons.
+
+=== layout: multiple-choice
+
+@question
+
+Crop biomass: about what % of seasonal sunlight?
 
 - A. 50%
 - B. 35%
 - C. 10%
 - D. 1%
 
-=> appear
-- [Answer\: D]{color=red}
-- Photosynthesis typically fixes about 1% of incident sunlight energy. The fraction absorbed and the fraction fixed are different: light availability can limit photosynthesis, while very strong light can cause photoinhibition.
-- [Photoinhibition]{color=red} includes oxidative stress that can damage light-capturing structures.
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+
+@body
+
+D (1%) is the closest choice for typical season-long conversion of incoming sunlight to crop biomass. Actual values vary with crop, location, and conditions and are often a few percent or less. This is a biomass-energy conversion estimate, not the share of photons absorbed by a leaf. Too little light limits photosynthesis; excess light can trigger photoinhibition and oxidative damage.
+
+@citation
+
+(Ort et al., 2015).
 
 === layout: section
 
-# Why use pigment molecules other than in the reaction center?
+# Why Use Pigment Molecules Other Than In The Reaction Center?
 
-=== layout: two-panels
+=== layout: two-over-one-panels
 
 # *Bigger is Better*
 
-@left
+@top-left
 
-![Slide image 12](assets/lect13d-photo3-light_reactions/image_012.png)
+![Dish antenna diagram labels its diameter and the angle of its field of view](assets/lect13d-photo3-light_reactions/image_012.png)
 
-@right
+@top-right
 
-![Slide image 13](assets/lect13d-photo3-light_reactions/image_013.png)
+![Aerial view of a large radio telescope dish set in a wooded basin beneath crossing support cables](assets/lect13d-photo3-light_reactions/image_013.png)
+
+@bottom
 
 - Arecibo Telescope Collapsed in Puerto Rico
 
@@ -291,9 +326,34 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 14](assets/lect13d-photo3-light_reactions/image_014.jpg)
+![Hexagonal cluster of green pigment shapes is crossed by several incoming photon arrows](assets/lect13d-photo3-light_reactions/image_014.jpg)
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Summary
+
+@body
+
+- Pigments absorb light and pass energy toward the photosystem reaction center.
+- Excited chlorophyll transfers an electron to a primary acceptor; water supplies replacement electrons to PS II.
+- Oxygen gas released by photosynthesis comes from oxygen atoms in water.
+- Light reactions convert solar energy into chemical energy; excessive light can damage light-capturing structures.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Light-harvesting pigments broaden the range of light captured by a photosystem.
+- Energy transfer among pigments is distinct from electron transfer out of the reaction center.
+- PS II replaces lost electrons by extracting them from water, releasing oxygen gas.
+- The answer to the oxygen-source question follows the isotope label: water, not carbon dioxide.
+
+=== layout: theend
 
 # THE END

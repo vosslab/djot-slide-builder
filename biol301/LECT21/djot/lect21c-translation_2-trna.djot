@@ -6,88 +6,75 @@ color-theme: genetics
 
 ## Translation: tRNA
 
-## Chapter 17
+## Chapter 15
 
 ## Dr. Neil Voss
 
 ## April 13, 2027
 
-=== layout: one-panel
-@replaceme
+=== layout: bookend
 
-# Figure 17.14
+# Learning Objectives
 
 @body
 
-![Slide image 1](assets/lect21c-translation_2-trna/image_001.jpg)
+- Relate tRNA structure to its role as an adaptor in translation.
+- Explain how aminoacyl-tRNA synthetases attach amino acids to tRNAs.
+- Distinguish amino-acid attachment from codon-anticodon pairing.
 
-Native reconstruction needed: 23 positioned diagram labels.
+@citation
 
-- *A*
+OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
-- *C*
+=== layout: section
 
-- *C*
-
-- *C*
-
-- *C*
-
-- *G*
-
-- *Phe*
-
-- *Trp*
+# tRNA Connects Codons to Amino Acids
 
 === layout: one-panel
-@replaceme
+
+# tRNA Carries Amino Acids During Translation
+
+@body
+
+![Translation connects mRNA, tRNA, and amino acids](assets/lect21c-translation_2-trna/figure-slide-02.svg)
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 2](assets/lect21c-translation_2-trna/image_002.jpg)
+![A ribosome sits on an mRNA strand as tRNAs bring amino acids into a growing chain.](assets/lect21c-translation_2-trna/image_002.jpg)
 
-- [transfer RNA]{color=#FF33FF}
-  - [structure]{color=#FF33FF}
-  - synthetase and charging
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
 
-=== layout: one-panel
-@replaceme
+- tRNA: [structure]{color=#FF33FF}; synthetase and charging; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: initiation; elongation; termination
+- Energy of translation
+
+=== layout: two-panels
 
 # *Transfer RNA = tRNA*
 
-@body
+@left
 
-- *A*
+![A single tRNA strand is shown folding from an open chain into a compact cloverleaf-like form.](assets/lect21c-translation_2-trna/image_003.png)
 
-- *C*
-
-- *C*
+@right
 
 - A tRNA molecule consists of a single RNA strand that is only about 80 nucleotides long
-- Flattened into one plane to reveal its base pairing, a tRNA molecule looks like a cloverleaf
+- Base pairing within this strand folds it into a cloverleaf shape when flattened.
+- At the 3' end, the unpaired CCA tail ends in A, where the amino acid attaches.
 
-![Slide image 3](assets/lect21c-translation_2-trna/image_003.png)
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 4](assets/lect21c-translation_2-trna/image_004.jpg)
+![A cloverleaf diagram uses colored letters, dots, and curved sections to form a four-armed shape.](assets/lect21c-translation_2-trna/image_004.jpg)
+
+@right
 
 - *On this model of a tRNA molecule, identify each of the following\:*
 
@@ -97,29 +84,18 @@ Native reconstruction needed: 23 positioned diagram labels.
   - anticodon loop
   - CCA tail binding site for amino acid
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 5](assets/lect21c-translation_2-trna/image_005.jpg)
+![tRNA cloverleaf model](assets/lect21c-translation_2-trna/image_004.jpg)
 
-- Fig. 17-14a
+@right
 
-- *Amino acid*
-- *attachment site*
-
-- *(a) Two-dimensional structure*
-
-- *Hydrogen*
-- *bonds*
-
-- *Anticodon*
-
-- *3&prime;*
-
-- *5&prime;*
+- The two termini meet at the top of the acceptor stem: the 5' G is at the top right, and the unpaired 3' CCA tail is at the upper left. The tail ends in A, where the amino acid attaches.
+- Dots between bases mark hydrogen bonds that hold paired stem regions together. Unpaired regions form loops.
+- The anticodon is in the loop opposite the acceptor stem.
 
 === layout: two-panels
 
@@ -129,74 +105,64 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 - Molecules of tRNA are not identical
   - Each carries a specific amino acid on one end
-  - Each has an *anticodon* on the other end; the anticodon base-pairs with a complementary codon on mRNA
+  - Each has an *anticodon* that base-pairs with a complementary mRNA codon.
 
 @right
 
-![Slide image 6](assets/lect21c-translation_2-trna/image_006.png)
+![A tRNA-shaped diagram links an amino acid to an anticodon positioned opposite it.](assets/lect21c-translation_2-trna/image_006.png)
 
 === layout: two-panels
 
 
 @left
 
-![Slide image 7](assets/lect21c-translation_2-trna/image_007.jpg)
+![A nucleotide backbone ends in a CCA arm beside an attached amino acid.](assets/lect21c-translation_2-trna/image_007.jpg)
 
 @right
 
 - The CCA tail is the site of amino acid attachment
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *tRNA in 3D*
 
-@body
+@left
 
 - tRNA actually twists and folds into a 3D molecule that is roughly [*L-shaped*]{underline=true}
 
-![Slide image 8](assets/lect21c-translation_2-trna/image_008.png)
+@right
+
+![A folded tRNA is shown in three dimensions beside a simplified cloverleaf map.](assets/lect21c-translation_2-trna/image_008.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect21c-translation_2-trna/image_009.png)
+![A cloverleaf tRNA model aligns its anticodon with a complementary mRNA triplet.](assets/lect21c-translation_2-trna/image_009.png)
 
 === layout: one-panel
-@replaceme
 
-# Figure 17.15b
+# tRNA in Three Dimensions
 
 @body
 
-![Slide image 10](assets/lect21c-translation_2-trna/image_010.jpg)
+![Three-dimensional tRNA structure](assets/lect21c-translation_2-trna/figure-slide-11.svg)
 
-Native reconstruction needed: 15 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 10](assets/lect21c-translation_2-trna/image_002.jpg)
+![A ribosome sits on an mRNA strand as tRNAs bring amino acids into a growing chain.](assets/lect21c-translation_2-trna/image_002.jpg)
 
-- [transfer RNA]{color=#FF33FF}
-  - structure
-  - [synthetase and charging]{color=#FF33FF}
-  - codon/anticodon
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
+
+- tRNA: structure; [synthetase and charging]{color=#FF33FF}; codon/anticodon
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: initiation; elongation; termination
+- Energy of translation
 
 === layout: one-panel
 
@@ -206,7 +172,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 - [*tRNA charging*]{underline=true} is the process of adding an amino acid to the CCA tail of the tRNA. An uncharged tRNA is not capable of making protein
 - [*tRNA synthetases*]{underline=true} are the true translators of the genetic code in that they assign a particular amino acid to a specific tRNA.
-  - Many aspects of the tRNA molecule, in addition to the anticodon, are used as recognition sites by the synthetases to achieve this specificity.
+  - Synthetases recognize multiple tRNA features. Some use the anticodon; others rely on different identity features.
 
 === layout: one-panel
 
@@ -214,92 +180,71 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @body
 
-- Stage 1\: attach activated amino acid to synthetase enzyme
-- Stage 2\: the tRNA binds to the synthetase and  the proper anti-codon sequence is confirmed
-- Stage 3\: transfer amino acid from synthetase to the tRNA
+- Recognition: synthetases set tRNA specificity by reading multiple identity features. Some use the anticodon; others rely on different features. Its timing is not a universal stage.
+- Activation: ATP activates the amino acid, forming aminoacyl-AMP and releasing pyrophosphate.
+- Transfer: the amino acid moves to the terminal A of the tRNA's 3' CCA tail, releasing AMP and forming charged tRNA.
+
+=== layout: two-panels
+
+# Charging Begins with Recognition
+
+@left
+
+![Aminoacyl-tRNA synthetase recognition and activation](assets/lect21c-translation_2-trna/figure-slide-15.svg)
+
+@right
+
+- Amino acid and tRNA enter the active site.
+- For this tRNA, tyrosyl-tRNA synthetase recognizes multiple features, including its anticodon.
+- The synthetase attaches tyrosine (Tyr) to tRNA to form charged Tyr-tRNA.
+
+@speaker-notes
+
+The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-UAU-3', which specifies tyrosine (Tyr) in the course codon chart. This tyrosyl-tRNA synthetase recognizes multiple tRNA features, including the anticodon. Other synthetases need not use an anticodon as a recognition feature. Tyr-tRNA refers to the charged product formed when tyrosine is attached to tRNA.
 
 === layout: one-panel
-@replaceme
 
-# Figure 17.16-1
+# ATP Powers Amino Acid Attachment
 
 @body
 
-![Slide image 11](assets/lect21c-translation_2-trna/image_011.jpg)
-
-- *1*
-
-- *Amino acid*
-- *and tRNA*
-- *enter active*
-- *site.*
-
-- *Tyr-tRNA*
-
-- *Tyrosine (Tyr)*
-- *(amino acid)*
-
-- *Tyrosyl-tRNA*
-- *synthetase*
-
-- *Complementary*
-- *tRNA anticodon*
-
-- *A*
-
-- *A*
-
-- *U*
+![ATP powers amino acid attachment to tRNA](assets/lect21c-translation_2-trna/figure-slide-16.svg)
 
 === layout: one-panel
-@replaceme
 
-# Figure 17.16-2
+# Charged tRNA Is Released
 
 @body
 
-![Slide image 12](assets/lect21c-translation_2-trna/image_012.jpg)
-
-Native reconstruction needed: 19 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.16-3
-
-@body
-
-![Slide image 13](assets/lect21c-translation_2-trna/image_013.jpg)
-
-Native reconstruction needed: 21 positioned diagram labels.
+![Charged tRNA is released](assets/lect21c-translation_2-trna/figure-slide-17.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 14](assets/lect21c-translation_2-trna/image_014.jpg)
+![A gray molecular surface is bordered by green RNA structures.](assets/lect21c-translation_2-trna/image_014.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 15](assets/lect21c-translation_2-trna/image_015.jpg)
+![A large protein surface contacts several green RNA strands across an extended molecular assembly.](assets/lect21c-translation_2-trna/image_015.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 16](assets/lect21c-translation_2-trna/image_016.jpg)
+![Class I and class II panels compare tRNA alone with tRNA bound to different protein shapes.](assets/lect21c-translation_2-trna/image_016.jpg)
 
 === layout: two-panels
 
 
 @left
 
-![Slide image 17](assets/lect21c-translation_2-trna/image_017.jpg)
+![A tRNA wraps around a protein structure labeled with editing and activation regions.](assets/lect21c-translation_2-trna/image_017.jpg)
 
 @right
 
@@ -310,10 +255,9 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @body
 
-![Slide image 18](assets/lect21c-translation_2-trna/image_018.jpg)
+![A tRNA path passes through editing and activation sites in a simplified enzyme diagram.](assets/lect21c-translation_2-trna/image_018.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Accurate translation requires two steps*
 
@@ -323,95 +267,146 @@ Native reconstruction needed: 21 positioned diagram labels.
 - [Second\:]{color=#FF33FF} a correct match between the tRNA anticodon and an mRNA codon
 
 === layout: one-panel
-@replaceme
+
+# Commit: Pairing Is Not Charging
+
+@body
+
+- An mRNA codon is 5'-CUA-3'. Its tRNA anticodon is 3'-GAU-5'.
+- The anticodon pairs correctly, but the tRNA carries phenylalanine instead of leucine.
+- *Individual commitment (2 minutes):* On paper, identify which accuracy check failed and predict which amino acid the ribosome would add. Keep your first answer visible.
+- *Compare (2 minutes):* Explain your answer to a partner. Then revise or defend it in one sentence.
+- Commit first so your partner can respond to your reasoning, not supply an answer to copy.
+
+@speaker-notes
+
+Ask students to separate the matching job of the anticodon from the amino-acid assignment made during charging. The codon and anticodon are complementary, but the tRNA is mischarged. Give two minutes of quiet writing, two minutes to compare, then ask for a revised one-sentence explanation.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+=== layout: one-panel
+
+# Feedback: Two Checks, Two Outcomes
+
+@body
+
+- The codon-anticodon pairing is correct: CUA pairs with the antiparallel anticodon GAU.
+- Charging failed: the tRNA carries phenylalanine, not leucine.
+- The ribosome checks codon-anticodon pairing; it does not identify the attached amino acid. This tRNA can therefore add phenylalanine at the CUA codon.
+- Accurate translation requires both checks to succeed.
+
+@speaker-notes
+
+Ask which enzyme must correct this error: the matching synthetase should attach the correct amino acid during charging. Keep the answer distinct from base pairing at the ribosome.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+=== layout: two-panels
 
 # *Translation Outline*
 
-@body
+@left
 
-![Slide image 18](assets/lect21c-translation_2-trna/image_002.jpg)
+![A ribosome sits on an mRNA strand as tRNAs bring amino acids into a growing chain.](assets/lect21c-translation_2-trna/image_002.jpg)
 
-- [transfer RNA]{color=#FF33FF}
-  - structure
-  - synthetase and charging
-  - [codon/anticodon]{color=#FF33FF}
-- Ribosome
-  - crystallography
-  - history of structure
-  - structure
-  - eukaryotes v. prokaryotes
-- Stages of Translation
-  - initiation
-  - elongation
-  - termination
-- Energy of Translation
+@right
+
+- tRNA: structure; synthetase and charging; [codon/anticodon]{color=#FF33FF}
+- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
+- Translation stages: initiation; elongation; termination
+- Energy of translation
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect21c-translation_2-trna/image_019.jpg)
+![A simple tRNA outline aligns its anticodon with a complementary three-base codon on mRNA.](assets/lect21c-translation_2-trna/image_019.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 20](assets/lect21c-translation_2-trna/image_020.jpg)
+![A codon and anticodon pairing diagram sits beside the molecular structure of inosine.](assets/lect21c-translation_2-trna/image_020.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 21](assets/lect21c-translation_2-trna/image_021.jpg)
+![Three diagrams show inosine forming base pairs with different RNA bases.](assets/lect21c-translation_2-trna/image_021.jpg)
+
+=== layout: two-panels
+
+@left
+
+![Wobble pairing by inosine](assets/lect21c-translation_2-trna/image_022.jpg)
+
+@right
+
+- In the 3'-GCI-5' anticodon, inosine (I) is at the 5' end of the anticodon.
+- It can pair with A, U, or C at the codon's third base, so one tRNA can recognize CGA, CGU, or CGC.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 22](assets/lect21c-translation_2-trna/image_022.jpg)
+![Three molecular diagrams compare hydrogen-bonded inosine pairs with different RNA bases.](assets/lect21c-translation_2-trna/image_023.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 23](assets/lect21c-translation_2-trna/image_023.png)
+![A table lists possible pairings between the first anticodon base and third codon base.](assets/lect21c-translation_2-trna/image_024.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 24](assets/lect21c-translation_2-trna/image_024.jpg)
+![A shaded table compares codon recognition examples for one, two, and three codons.](assets/lect21c-translation_2-trna/image_025.png)
 
-=== layout: one-panel
-
-
-@body
-
-![Slide image 25](assets/lect21c-translation_2-trna/image_025.png)
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 26](assets/lect21c-translation_2-trna/image_026.jpg)
+![A color-coded codon chart arranges triplets around a central amino acid lookup grid.](assets/lect21c-translation_2-trna/image_026.jpg)
 
-- Fig. 17-5
+@right
 
-- *Second mRNA base*
-
-- *First mRNA base (5&prime; end of codon)*
-
-- *Third mRNA base (3&prime; end of codon)*
+- Read codons 5' to 3': choose base 1 at the left, base 2 across the top, then base 3 at the right.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- tRNA is an adaptor: its anticodon recognizes an mRNA codon, and its CCA tail carries an amino acid.
+- Aminoacyl-tRNA synthetases charge tRNAs with their corresponding amino acids.
+- Translation fidelity depends on both correct charging and correct codon-anticodon pairing.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- The anticodon identifies an mRNA codon; it does not prove which amino acid is attached.
+- Synthetase recognition and ribosome pairing are separate steps in accurate translation.
+
+=== layout: theend
 
 # THE END

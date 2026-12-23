@@ -6,9 +6,25 @@ color-theme: genetics
 
 ## GMOs
 
+## Chapter 17
+
 ## Dr. Neil Voss
 
 ## April 8, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Evaluate whether evidence supports the scope of a claim about a genetically modified product.
+- Identify whose interests and possible dependencies matter in a biotechnology decision.
+- Revise a conclusion when the evidence is mixed or limited.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 === layout: section
 
@@ -26,7 +42,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 1](assets/lect20b-gmo/image_001.png)
+![DNA double helix beside scissors and separated fragments, suggesting genetic material can be cut and altered.](assets/lect20b-gmo/image_001.png)
 
 === layout: two-panels
 
@@ -40,22 +56,28 @@ color-theme: genetics
 
 @right
 
-![Slide image 2](assets/lect20b-gmo/image_002.png)
+![CRISPR-Cas9 diagram shows guide RNA pairing with a DNA strand inside the Cas9 protein.](assets/lect20b-gmo/image_002.png)
 
 === layout: two-panels
 
-# *Why GMOs?*
+# *Possible Goals for GMO Traits*
 
 @left
 
-![Slide image 3](assets/lect20b-gmo/image_003.png)
+![Dark infographic ranks five crops with large percentages and small crop silhouettes.](assets/lect20b-gmo/image_003.png)
+
+- Ranking and percentages lack a verified year or source. Do not use as current data.
 
 @right
 
-- Improve crop yields and quality
-- Increase pest and disease resistance
-- Enhance nutritional content
-- Reduce environmental impact (e.g., less pesticide use)
+- Possible goals include yield or quality gains
+- Pest or disease resistance
+- Enhanced nutritional content
+- Reduced insecticide use against target pests
+
+@speaker-notes
+
+The image's ranking and percentages lack a verified year or source. Do not use them as current data.
 
 === layout: two-panels
 
@@ -65,12 +87,12 @@ color-theme: genetics
 
 - Bt corn\: pest-resistant corn variety
 - Roundup-Ready soybeans\: herbicide-resistant soybeans
-- Golden Rice\: rice enriched with Vitamin&#160;A
+- Golden Rice\: rice grain containing beta-carotene, a vitamin A precursor
 - GMO salmon\: faster-growing fish
 
 @right
 
-![Slide image 4](assets/lect20b-gmo/image_004.png)
+![Hands hold yellow grain above bowls of yellow and white rice.](assets/lect20b-gmo/image_004.png)
 
 === layout: two-panels
 
@@ -78,7 +100,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 5](assets/lect20b-gmo/image_005.png)
+![A multicolored DNA strand curves into a large question mark on a white background.](assets/lect20b-gmo/image_005.png)
 
 @right
 
@@ -87,17 +109,17 @@ color-theme: genetics
 - Prevalence of GMOs in the market
 - Differences between GMO and non-GMO products
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 - Let&#8217;s Play the
 - GMO or Not-GMO
 - Game!
 
-![Slide image 6](assets/lect20b-gmo/image_006.png)
+@right
+
+![A corn cob separates green YES and red NO symbols above the letters GMO.](assets/lect20b-gmo/image_006.png)
 
 === layout: two-panels
 
@@ -161,10 +183,11 @@ color-theme: genetics
 
 === layout: one-panel
 
+# Current GMOs on the Market
 
 @body
 
-![Slide image 7](assets/lect20b-gmo/image_007.png)
+![Labeled examples of genetically modified crops](assets/lect20b-gmo/gmo-crops-labeled.svg)
 
 === layout: one-panel
 
@@ -172,18 +195,17 @@ color-theme: genetics
 
 @body
 
-![Slide image 8](assets/lect20b-gmo/image_008.jpg)
+![Diagram links pancreatic tissue, mammalian proinsulin, recombinant DNA, and transformed bacteria.](assets/lect20b-gmo/image_008.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Mass-Produced Insulin*
 
 @body
 
-![Slide image 9](assets/lect20b-gmo/image_009.png)
+![Illustration shows insulin production associated with a fermentation tank and a bacterium.](assets/lect20b-gmo/image_009.png)
 
-![Slide image 10](assets/lect20b-gmo/image_010.png)
+![Box of recombinant human insulin with a vial and dosage information.](assets/lect20b-gmo/image_010.png)
 
 === layout: one-panel
 
@@ -191,7 +213,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 11](assets/lect20b-gmo/image_011.png)
+![Aquarium kit packaging features brightly colored GloFish among plants and gravel.](assets/lect20b-gmo/image_011.png)
 
 === layout: section
 
@@ -203,13 +225,12 @@ color-theme: genetics
 
 @left
 
-- Increased crop yields
-- Enhanced nutritional value
-- Improved resistance to pests
+- Potential yield, nutrition, or pest-resistance benefits depend on the crop and trait.
+- Outcomes also depend on growing conditions and the comparison used.
 
 @right
 
-![Slide image 12](assets/lect20b-gmo/image_012.png)
+![Food collage includes papaya, eggs, cooking oil, milk, corn, zucchini, and other produce.](assets/lect20b-gmo/image_012.png)
 
 === layout: one-panel
 
@@ -230,13 +251,12 @@ color-theme: genetics
 
 @left
 
-![Slide image 13](assets/lect20b-gmo/image_013.png)
+![Hands compare white rice grains with golden yellow rice grains.](assets/lect20b-gmo/image_013.png)
 
 @right
 
-- Biofortified with beta-carotene
-- Addresses vitamin A deficiency
-- Benefits millions in developing countries
+- Biofortified with beta-carotene, a precursor the body can convert to vitamin A.
+- Nutritional goal: help address vitamin A deficiency.
 
 === layout: two-panels
 
@@ -250,7 +270,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 14](assets/lect20b-gmo/image_014.png)
+![Parallel rows of green crops extend across a cultivated field.](assets/lect20b-gmo/image_014.png)
 
 === layout: two-panels
 
@@ -258,12 +278,12 @@ color-theme: genetics
 
 @left
 
-![Slide image 15](assets/lect20b-gmo/image_015.png)
+![Cluster of green papayas includes one cut fruit with orange flesh and dark seeds.](assets/lect20b-gmo/image_015.png)
 
 @right
 
-- Protection against plant diseases
-- Increased food security
+- Resistance can protect a crop against a specific disease.
+- Effects on yield and food security depend on the crop and disease context.
 - Example\: Rainbow Papaya & ringspot virus
 
 === layout: two-panels
@@ -272,15 +292,13 @@ color-theme: genetics
 
 @left
 
-- Developed Rainbow Papaya
-- Collaboration with Cornell & USDA
-- Saved Hawaii's papaya industry
-- Seeds initially provided for free
-- Commercialized in 1998
+- University of Hawaii, Cornell, and USDA collaborated on Rainbow Papaya.
+- Free seeds were distributed in 1998.
+- Helped Hawaii's papaya industry respond to ringspot virus.
 
 @right
 
-![Slide image 16](assets/lect20b-gmo/image_016.png)
+![A man stands among tropical plants holding two large green papayas.](assets/lect20b-gmo/image_016.png)
 
 === layout: two-panels
 
@@ -288,16 +306,14 @@ color-theme: genetics
 
 @left
 
-- GMOs engineered for pest resistance
-  - Less chemical pesticide application
-  - Decreased environmental contamination
-  - Reduced impact on non-target species
-- Decreased need for tilling, less soil erosion
-- Better water conservation through drought-tolerant crops
+- Pest-resistant crops may cut insecticides against target pests; effects vary.
+- Effects on non-target species depend on crop and management.
+- Some herbicide-tolerant systems reduce tillage and erosion.
+- Drought tolerance may help in water-limited settings; outcomes vary.
 
 @right
 
-![Slide image 17](assets/lect20b-gmo/image_017.png)
+![A researcher looks across rows of plants inside a greenhouse.](assets/lect20b-gmo/image_017.png)
 
 === layout: two-panels
 
@@ -305,35 +321,43 @@ color-theme: genetics
 
 @left
 
-- Bt toxin from Bacillus thuringiensis
-- GMOs engineered to produce Bt toxin
-- Targets specific pests, reducing pesticide use
-- Less environmental contamination
+- Bt crops produce a toxin from Bacillus thuringiensis.
+- The trait targets susceptible insect pests.
+- It may reduce insecticide use; effects depend on crop and pest pressure.
+- Insecticides are one pesticide class; this does not establish lower use of all pesticides.
 
 @right
 
-![Slide image 18](assets/lect20b-gmo/image_018.png)
+![Illustration contrasts corn plants damaged by caterpillars with plants beside dead pests.](assets/lect20b-gmo/image_018.png)
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Historical U.S. corn graph: insecticide use in kg/ha on the left axis generally falls from 1995 to 2010 as Bt-corn planted area on the right axis generally rises from 1996 to 2013.](assets/lect20b-gmo/image_019.png)
 
-![Slide image 19](assets/lect20b-gmo/image_019.png)
+@caption
 
-=== layout: one-panel
-@replaceme
+Use the two axes. How did insecticide use change as Bt corn spread? What can these trends alone establish?
+
+@speaker-notes
+
+Blue diamonds show insecticide use (kg/ha) on the left axis; green squares show percent of U.S. corn area planted in Bt corn on the right. The plotted series move in opposite directions over overlapping, but not identical, years. The axes have different units and scales. This historical association alone does not prove that Bt adoption caused the change in insecticide use.
+
+=== layout: two-panels
 
 # *Glyphosate Resistance & Herbicide Use*
 
-@body
+@left
 
-- GMOs engineered for glyphosate resistance
-- Allows targeted herbicide application
-- Simplifies weed management
-- Reduced soil disturbance
+- Some crops are engineered to tolerate glyphosate, allowing its use on those crops.
+- This crop trait is distinct from herbicide resistance that can evolve in weed populations.
+- Weed-control and tillage outcomes vary with management and local conditions.
+- Repeated reliance on one herbicide can select for resistant weeds.
 
-![Slide image 20](assets/lect20b-gmo/image_020.png)
+@right
+
+![Side-by-side field photos show contrasting weed cover between crop rows.](assets/lect20b-gmo/image_020.png)
 
 === layout: two-plus-one-panels
 
@@ -341,7 +365,7 @@ color-theme: genetics
 
 @top-left
 
-![Slide image 21](assets/lect20b-gmo/image_021.png)
+![Structural formula of glyphosate with labeled atoms and bonds.](assets/lect20b-gmo/image_021.png)
 
 @bottom-left
 
@@ -351,18 +375,18 @@ color-theme: genetics
 
 @right
 
-![Slide image 22](assets/lect20b-gmo/image_022.png)
+![Pathway diagram marks glyphosate inhibition in the shikimate pathway beside a corn plant.](assets/lect20b-gmo/image_022.png)
 
 === layout: stacked-panels
 
 
 @top
 
-![Slide image 23](assets/lect20b-gmo/image_023.png)
+![Five crop seed packets carry Roundup Ready branding for corn, soybeans, alfalfa, canola, and cotton.](assets/lect20b-gmo/image_023.png)
 
 @bottom
 
-![Slide image 24](assets/lect20b-gmo/image_024.png)
+![Roundup Ready Soybeans logo appears in orange, green, and black.](assets/lect20b-gmo/image_024.png)
 
 === layout: two-panels
 
@@ -376,7 +400,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 25](assets/lect20b-gmo/image_025.png)
+![Two field plots show different patterns of crop growth and weed cover.](assets/lect20b-gmo/image_025.png)
 
 === layout: two-panels
 
@@ -390,7 +414,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 26](assets/lect20b-gmo/image_026.png)
+![Paired diagrams compare open and closed stomata, with guard cell shapes and water movement arrows.](assets/lect20b-gmo/image_026.png)
 
 === layout: two-panels
 
@@ -398,7 +422,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 27](assets/lect20b-gmo/image_027.png)
+![Root diagrams compare non-native and native plants, with deeper and denser roots among native examples.](assets/lect20b-gmo/image_027.png)
 
 @right
 
@@ -412,7 +436,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 28](assets/lect20b-gmo/image_028.png)
+![Ribbon model shows a compact folded protein structure in several colors.](assets/lect20b-gmo/image_028.png)
 
 @right
 
@@ -428,34 +452,61 @@ color-theme: genetics
 
 # GMO Misconception Quiz Activity
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Which of the Following Statements are* [*TRUE*]{color=#00A933}*?*
 
-@body
+@left
 
-- 1. GMOs can cause cancer, especially in children
-- 2. GMOs will irreversibly alter your DNA
-- 3. GMOs meat products are readily available in the USA
-- 4. GMOs have significant negative environmental impacts
-- 5. GMOs are inherently less nutritious than non-GMOs
-- 6. GMOs lead to increased pesticide use
-- 7. GMOs are solely responsible for the loss of crop biodiversity
-- 8. GMOs contribute significantly to the decline of pollinators like honey bees
-- 9. GMOs exclusively benefit large corporations at the expense of small farmers
-- 10. GMOs are a leading cause of food allergies
+- 1. GE foods cause cancer?
+- 2. GE foods alter your DNA?
+- 3. GE animal food is sold in the US?
+- 4. GE crops harm the environment?
+- 5. GE foods are less nutritious?
 
-=== layout: one-panel
-@replaceme
+@right
 
-# *Which of the Following Statements are* [*TRUE*]{color=#00A933}*?*
+- 6. GE increases pesticide use?
+- 7. GE is the sole cause of crop-diversity loss?
+- 8. GE is a major cause of pollinator decline?
+- 9. Only corporations benefit?
+- 10. GE is a leading cause of food allergies?
 
-@body
+=== layout: two-panels
 
-- None of those statements are true!
+# *What Does Evidence Say? Claims 1-5*
 
-![Slide image 29](assets/lect20b-gmo/image_029.png)
+@left
+
+- 1. No substantiated higher health risk found for marketed GE crops vs. counterparts (2016 review).
+- 2. Digestion breaks down food DNA; it does not rewrite your DNA.
+- 3. FDA approved AquAdvantage salmon in 2015; don't infer current availability.
+- 4. Environmental effects vary by trait and management.
+- 5. Nutrition is not inherently lower; assess the specific food.
+
+@right
+
+![A large black X overlays a checkbox beside bold lettering on a white background.](assets/lect20b-gmo/image_029.png)
+
+=== layout: two-panels
+
+# *What Does Evidence Say? Claims 6-10*
+
+@left
+
+- 6. Bt can reduce insecticides against target pests. Herbicide trends vary.
+- 7. Crop-diversity outcomes vary; many pressures matter.
+- 8. Pollinator effects vary; declines have multiple causes.
+- 9. Some small farmers gained; effects vary by place and period.
+- 10. Soy can cause allergy with or without GE.
+
+@right
+
+- What matched comparison tests both pesticide effects?
+
+@speaker-notes
+
+Have students compare matched crop systems over the same setting and period, measuring insecticide and herbicide use separately. Ask how pest and weed pressure and management affect the comparison. Bt crops can reduce insecticide use, while herbicide use varies; repeated reliance on herbicide-resistant crops can contribute to herbicide overuse and resistance. Integrated pest management can help manage these trade-offs. The later "GMOs and Pesticide Use" slide cites Shelton et al. (2002) for reduced insecticide use with Bt crops and Duke and Powles (2009) for overuse and resistance with herbicide-resistant crops.
 
 === layout: two-panels
 
@@ -463,13 +514,12 @@ color-theme: genetics
 
 @left
 
-- Rigorous safety testing and regulations
-- No evidence of harm to human health
-- GMOs as safe as conventional counterparts
+- Reviews have not substantiated higher health risk for marketed GE crops than counterparts.
+- Assess the specific product and trait; this is not a claim about every future product.
 
 @right
 
-![Slide image 30](assets/lect20b-gmo/image_030.png)
+![Green poster states that no substantiated health risk difference was found for marketed GE crops and conventional counterparts.](assets/lect20b-gmo/image_030.png)
 
 === layout: two-panels
 
@@ -477,13 +527,12 @@ color-theme: genetics
 
 @left
 
-- No causal link between GMOs and cancer
-- Safety established by multiple studies (National Academy of Sciences, 2016)
-- Scientific consensus on GMO safety (WHO, FDA, EFSA)
+- A 2016 review found no substantiated higher health risk for marketed GE crops vs. counterparts.
+- This evidence does not support a blanket claim about all products or exposures.
 
 @right
 
-![Slide image 31](assets/lect20b-gmo/image_031.png)
+![Illustration places a scientist beside a DNA strand and small biological icons.](assets/lect20b-gmo/image_031.png)
 
 === layout: two-panels
 
@@ -491,7 +540,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 32](assets/lect20b-gmo/image_032.png)
+![Meme contrasts two white rats, with captions identifying one as a lab rat.](assets/lect20b-gmo/image_032.png)
 
 @right
 
@@ -506,13 +555,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 33](assets/lect20b-gmo/image_033.png)
+![Wooden judge's gavel and sound block sit against a plain white background.](assets/lect20b-gmo/image_033.png)
 
 @right
 
-- Jury decision in a single case
-- Scientific consensus\: no clear link
-- Consider multiple studies and expert opinions
+- IARC (2015): glyphosate is a probable carcinogenic hazard (Group 2A).
+- EFSA (2023): no critical areas of concern identified; data gaps remained.
+- Hazard classification and risk at a given exposure are different questions.
 
 === layout: two-panels
 
@@ -520,21 +569,19 @@ color-theme: genetics
 
 @left
 
-- No direct interaction with human DNA
-- Digestion process breaks down GMOs
-- DNA consumed from various sources daily
+- Eating food DNA does not rewrite a consumer's genome.
+- Digestion breaks nucleic acids down; DNA is present in many foods.
 
 @right
 
-![Slide image 34](assets/lect20b-gmo/image_034.png)
+![Diagram depicts a plant cell, chromosome, and DNA strand with a gene section marked.](assets/lect20b-gmo/image_034.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- *WARNING\:* This product contains deoxyribonucleic acid (DNA). The Surgeon General has determined that DNA is linked to a variety of diseases in both animals and humans. In some configurations, it is a risk factor for cancer and heart disease. Pregnant women are at very high risk of passing on DNA to their children.
+- *SATIRE, NOT HEALTH ADVICE:* This product contains deoxyribonucleic acid (DNA). The Surgeon General has determined that DNA is linked to a variety of diseases in both animals and humans. In some configurations, it is a risk factor for cancer and heart disease. Pregnant women are at very high risk of passing on DNA to their children.
 
 === layout: two-panels
 
@@ -542,31 +589,38 @@ color-theme: genetics
 
 @left
 
-- Currently, no GMO meat in US markets
-- GMO salmon available in Canada
-- Strict regulations for GMO animal products
+- FDA approved AquAdvantage salmon in 2015.
+- Historical approval does not establish current market availability.
+- GE animal foods are subject to regulatory oversight.
 
 @right
 
-![Slide image 35](assets/lect20b-gmo/image_035.png)
+![Collage shows assorted meat cuts, poultry, fish, sausages, and prepared meat products.](assets/lect20b-gmo/image_035.png)
 
 === layout: one-plus-two-panels
 
-# *Modern Turkeys*
+# Selective Breeding in Poultry
 
 @left
 
-- Modern commercial turkey is a triumph of [*selective breeding*]{underline=true} over the limitations imposed by physiology
-- Desire for gigantic turkey breasts leads to impotence
-  - The giant breasts we enjoy are too large to allow a male to effectively mount a hen.
+- *Turkeys (top):* Selection for larger breasts changed body shape. Natural mating can be difficult but remains possible.
+- *Broiler chickens (bottom):* All three birds are 56 days old. The years identify different breeding lines.
 
 @top-right
 
-![Slide image 36](assets/lect20b-gmo/image_036.png)
+![Three turkey illustrations compare body size across years from 1929 to 2007.](assets/lect20b-gmo/image_036.png)
 
 @bottom-right
 
-![Slide image 37](assets/lect20b-gmo/image_037.png)
+![Three broiler chickens from breeding lines dated 1957, 1978, and 2005 are each 56 days old.](assets/lect20b-gmo/image_037.png)
+
+@citation
+
+Chicken photo adapted from [Zuidhof et al. (2014)](https://doi.org/10.3382/ps.2014-04291) &#183; [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)
+
+@speaker-notes
+
+Ask what the chicken comparison controls for: age (all are 56 days old). The size difference illustrates change among selectively bred lines; size alone cannot show whether an organism was genetically engineered.
 
 === layout: two-panels
 
@@ -576,11 +630,11 @@ color-theme: genetics
 
 - AquaAdvantage Salmon\: Faster growth
 - FDA approved for human consumption
-- Produced in land-based facility in Indiana
+- 2021 company filing reported commercial harvests in Indiana and Canada.
 
 @right
 
-![Slide image 38](assets/lect20b-gmo/image_038.png)
+![Infographic contrasts Atlantic and Chinook salmon with a larger imagined AquAdvantage fish.](assets/lect20b-gmo/image_038.png)
 
 === layout: two-panels
 
@@ -595,7 +649,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 39](assets/lect20b-gmo/image_039.png)
+![Canadian flag waves against a bright sky.](assets/lect20b-gmo/image_039.png)
 
 === layout: two-panels
 
@@ -604,14 +658,12 @@ color-theme: genetics
 @left
 
 - Approved by FDA in 2015
-- Not available in the USA
-  - Available in Canada
-- Public concerns and market resistance
-- Adoption of new food products takes time
+- Commercial GE harvests were reported in Indiana and Canada in 2021.
+- That dated report does not establish current availability.
 
 @right
 
-![Slide image 40](assets/lect20b-gmo/image_040.png)
+![Environmental impact poster links reduced tillage and fuel use with fewer greenhouse gas emissions.](assets/lect20b-gmo/image_040.png)
 
 === layout: two-panels
 
@@ -625,7 +677,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 41](assets/lect20b-gmo/image_041.png)
+![Nutrition Facts label is annotated with colored arrows pointing to serving size, limits, and nutrients.](assets/lect20b-gmo/image_041.png)
 
 === layout: two-panels
 
@@ -639,7 +691,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 42](assets/lect20b-gmo/image_042.png)
+![A person wearing a backpack sprayer stands in a bright green crop field.](assets/lect20b-gmo/image_042.png)
 
 === layout: two-panels
 
@@ -647,13 +699,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 43](assets/lect20b-gmo/image_043.png)
+![Soil biodiversity infographic shows plants, roots, wildlife, vehicles, and buildings across five labeled pressures.](assets/lect20b-gmo/image_043.png)
 
 @right
 
 - Varies depending on the GMO
-- Bt crops lead to reduced pesticide use (Shelton et al., 2002)
-- Herbicide-resistant crops can lead to overuse and resistance (Duke & Powles, 2009)
+- Bt crops can reduce insecticides against target pests (Shelton et al., 2002)
+- Herbicide use varies; repeated use can select for resistant weeds
 - Integrated pest management (IPM) essential for sustainable agriculture
 
 === layout: two-panels
@@ -662,14 +714,14 @@ color-theme: genetics
 
 @left
 
-- Many factors contribute to biodiversity loss
-- GMOs can play a role, but not solely responsible
-- Habitat loss is primary cause
-- Crop management and conservation efforts are key
+- Effects vary by crop, trait, and measured outcome
+- Crop diversity reflects multiple pressures
+- Management and surrounding habitat matter
+- The image depicts soil biodiversity. Does it measure crop diversity itself?
 
 @right
 
-![Slide image 44](assets/lect20b-gmo/image_044.png)
+![A bee gathers pollen from the yellow center of a pale flower.](assets/lect20b-gmo/image_044.png)
 
 === layout: two-panels
 
@@ -677,27 +729,35 @@ color-theme: genetics
 
 @left
 
-- No direct evidence of GMOs harming pollinators
-- Habitat loss, pesticides, disease, climate change are major factors
-- Research ongoing to ensure pollinator safety
+- Pollinator findings vary by species and measured outcome
+- Habitat, pesticides, disease, and climate also affect populations
+- Do not infer a universal effect from one study
 
 @right
 
-![Slide image 45](assets/lect20b-gmo/image_045.png)
+![Round allergy alert badge displays a red medical symbol on a white background.](assets/lect20b-gmo/image_045.png)
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *GMOs and Corporate Benefits*
+# Bt Cotton in India: Who Benefits?
 
-@left
+@body
 
-- Large corporations benefit, but not exclusively
-- Examples of small farmers and developing countries benefiting
-- Bt cotton in India\: increased yields, reduced pesticide use
+{table-style=comparison}
+| Evidence | Finding |
+| --- | --- |
+| Grower panel, 2002-08 | Estimated 24% higher cotton yield per acre with Bt. |
+| 20 years of national and state data | Bt adoption alone tracked yield trends poorly. |
 
-@right
+Do these results conflict? Can either tell us how much the seed company earned?
 
-![Slide image 46](assets/lect20b-gmo/image_046.png)
+@citation
+
+Kathage and Qaim (2012). Kranthi and Stone (2020).
+
+@speaker-notes
+
+The former photo was illustrative: it did not document either study and showed a different crop. The grower-panel estimate comes from a sampled-grower model; the national and state trends reflect Bt alongside other inputs and changes over time. The longer-term trends alone cannot isolate Bt's effect from those other influences. Yield measures do not establish corporate returns.
 
 === layout: two-panels
 
@@ -705,14 +765,13 @@ color-theme: genetics
 
 @left
 
-- GMOs extensively tested for allergens
-- No GMOs on the market known to cause allergies
-  - Though all new proteins have potential for allergenicity
-- Rigorous regulatory process ensures safety
+- GE status alone does not predict allergenicity.
+- Soy can still trigger allergies; assess the specific protein and product.
+- Safety review includes allergenicity assessment.
 
 @right
 
-![Slide image 47](assets/lect20b-gmo/image_047.png)
+![Supermarket produce display holds rows of fresh vegetables and fruit.](assets/lect20b-gmo/image_047.png)
 
 === layout: two-panels
 
@@ -726,7 +785,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 48](assets/lect20b-gmo/image_048.png)
+![Watermelon infographic contrasts an irregular seeded fruit labeled wild with a striped modern fruit.](assets/lect20b-gmo/image_048.png)
 
 === layout: two-panels
 
@@ -740,7 +799,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 49](assets/lect20b-gmo/image_049.png)
+![Cartoon scientist stands among laboratory glassware and plants.](assets/lect20b-gmo/image_049.png)
 
 === layout: section
 
@@ -758,7 +817,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 50](assets/lect20b-gmo/image_050.png)
+![Pie chart shows cereal crops as the largest category among listed mutant plant varieties.](assets/lect20b-gmo/image_050.png)
 
 === layout: two-panels
 
@@ -772,7 +831,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 51](assets/lect20b-gmo/image_051.png)
+![Circular infographic groups mutant varieties by crop type and world region.](assets/lect20b-gmo/image_051.png)
 
 === layout: one-panel
 
@@ -780,7 +839,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 52](assets/lect20b-gmo/image_052.png)
+![Bowl of pink grapefruit includes a cut half with vivid red flesh.](assets/lect20b-gmo/image_052.png)
 
 === layout: two-panels
 
@@ -788,13 +847,12 @@ color-theme: genetics
 
 @left
 
-- Example\: Ruby Red Grapefruit
-- Treated with mutagens (EMS)
-- Red color and increased antioxidants
+- Example\: Ruby Red grapefruit, a spontaneous bud sport.
+- Red flesh; do not classify this example as chemical mutagenesis.
 
 @right
 
-![Slide image 53](assets/lect20b-gmo/image_053.png)
+![Vintage-style poster presents whole and halved pink grapefruit as a source of vitamin C.](assets/lect20b-gmo/image_053.png)
 
 === layout: two-panels
 
@@ -802,12 +860,12 @@ color-theme: genetics
 
 @left
 
-![Slide image 54](assets/lect20b-gmo/image_054.png)
+![Illustration includes a gamma ray symbol, plant cuttings, leaf pieces, greenhouse plants, and flowering crops.](assets/lect20b-gmo/image_054.png)
 
 @right
 
-- Example\: Rio Star Grapefruit
-- Exposed to gamma radiation
+- Rio Star is a marketing name that includes Star Ruby and Rio Red.
+- Star Ruby arose after irradiation; Rio Red is a separate bud sport.
 - Redder color and seedlessness
 
 === layout: one-panel
@@ -815,7 +873,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 55](assets/lect20b-gmo/image_055.png)
+![Market display holds assorted vegetables, fruit, tomatoes, carrots, and potatoes.](assets/lect20b-gmo/image_055.png)
 
 === layout: two-panels
 
@@ -829,7 +887,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 56](assets/lect20b-gmo/image_056.png)
+![Plantlets grow in glass vessels beside a caption defining plant mutation breeding.](assets/lect20b-gmo/image_056.png)
 
 === layout: two-panels
 
@@ -837,7 +895,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 57](assets/lect20b-gmo/image_057.png)
+![Bag of Calrose rice stands upright against a white background.](assets/lect20b-gmo/image_057.png)
 
 @right
 
@@ -858,7 +916,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 58](assets/lect20b-gmo/image_058.png)
+![Watermelon slices with visible dark seeds sit on a striped plate.](assets/lect20b-gmo/image_058.png)
 
 === layout: section
 
@@ -876,15 +934,14 @@ color-theme: genetics
 
 @right
 
-![Slide image 59](assets/lect20b-gmo/image_059.png)
+![Social media screenshot juxtaposes watermelon images with seeds and seedless interiors.](assets/lect20b-gmo/image_059.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 60](assets/lect20b-gmo/image_060.png)
+![Diagram compares diploid and tetraploid plants and the chromosome counts of their reproductive cells.](assets/lect20b-gmo/image_060.png)
 
 === layout: two-panels
 
@@ -898,7 +955,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 61](assets/lect20b-gmo/image_061.png)
+![Mesh bags of small oranges sit around a package labeled Cuties.](assets/lect20b-gmo/image_061.png)
 
 === layout: two-panels
 
@@ -912,7 +969,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 62](assets/lect20b-gmo/image_062.png)
+![Whole blood orange and cut wedges reveal deep red flesh inside orange-colored rinds.](assets/lect20b-gmo/image_062.png)
 
 === layout: two-panels
 
@@ -926,7 +983,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 63](assets/lect20b-gmo/image_063.png)
+![Nine illustrated apple varieties are arranged in a three-by-three grid.](assets/lect20b-gmo/image_063.png)
 
 === layout: two-panels
 
@@ -940,20 +997,26 @@ color-theme: genetics
 
 @right
 
-![Slide image 64](assets/lect20b-gmo/image_064.png)
+![Two apple charts compare eating, baking, and cooking marks across varieties and flavor scales.](assets/lect20b-gmo/image_064.png)
 
-=== layout: two-panels
-@replaceme
+=== layout: one-panel
 
 # *Apple Varieties & Their Origins*
 
-@left
+@body
 
 - [Red Delicious]{color=red}\: Iowa in 1870, chance seedling
 - [Golden Delicious]{color=#706E0C}\: West Virginia in 1912, chance seedling
 - [Granny Smith]{color=#00A933}\: Australia in 1860s, chance seedling
 - [Gala]{color=red}\: New Zealand in 1930s, cross between Golden Delicious and Kidd's Orange Red apples
 - [Fuji]{color=red}\: Japan in 1930s, cross between Red Delicious and Ralls Janet
+
+=== layout: two-panels
+
+# *Apple Origins, Continued*
+
+@left
+
 - [McIntosh]{color=red}\: Canada in 1811, chance seedling
 - [Pink Lady]{color=#BF0041}\: Australia in 1970s, cross between Golden Delicious and Lady Williams
 - [Braeburn]{color=red}\: New Zealand in 1950s, chance seedling, possibly a cross between Granny Smith and Lady Hamilton
@@ -961,14 +1024,14 @@ color-theme: genetics
 
 @right
 
-![Slide image 65](assets/lect20b-gmo/image_065.png)
+![Researcher in a University of Minnesota cap examines a red apple on a tree.](assets/lect20b-gmo/image_065.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 66](assets/lect20b-gmo/image_066.png)
+![Apple ancestry chart connects named varieties with colored lines and relationship symbols.](assets/lect20b-gmo/image_066.png)
 
 === layout: two-panels
 
@@ -976,7 +1039,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 67](assets/lect20b-gmo/image_067.png)
+![Yellow poster pairs large NO GMOs text with a breakfast slogan.](assets/lect20b-gmo/image_067.png)
 
 @right
 
@@ -990,18 +1053,19 @@ color-theme: genetics
 
 @body
 
-![Slide image 68](assets/lect20b-gmo/image_068.png)
+![Crowd holds signs at a GMO protest, including a large Say No to GMO sign.](assets/lect20b-gmo/image_068.png)
 
 === layout: section
 
 # Part 6\: Corporate greed and food industry
 
-=== layout: one-panel
+=== layout: two-panels
 
+@left
 
-@body
+![Green stamped graphic reads Made with Non-GMO Ingredients.](assets/lect20b-gmo/image_069.png)
 
-![Slide image 69](assets/lect20b-gmo/image_069.png)
+@right
 
 - http\://www.biofortified.org/2014/01/gmo-cheerios-vs-gmo-insulin/
 
@@ -1017,7 +1081,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 70](assets/lect20b-gmo/image_070.png)
+![Editorial cartoon shows a large suited figure with smaller people and buildings below.](assets/lect20b-gmo/image_070.png)
 
 === layout: two-panels
 
@@ -1031,7 +1095,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 71](assets/lect20b-gmo/image_071.png)
+![Black-and-white illustration shows a farmer beside a field and a Farm for Sale sign.](assets/lect20b-gmo/image_071.png)
 
 === layout: two-panels
 
@@ -1039,7 +1103,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 72](assets/lect20b-gmo/image_072.png)
+![Farmer works a row of crops with a long-handled hoe.](assets/lect20b-gmo/image_072.png)
 
 @right
 
@@ -1059,7 +1123,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 73](assets/lect20b-gmo/image_073.png)
+![Illustration turns a tomato cross-section into a skull beneath a Monsanto wordmark.](assets/lect20b-gmo/image_073.png)
 
 === layout: two-panels
 
@@ -1073,7 +1137,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 74](assets/lect20b-gmo/image_074.png)
+![Illustrated farm map shows separate fields, crops, animals, waterways, and wooded areas.](assets/lect20b-gmo/image_074.png)
 
 === layout: two-panels
 
@@ -1088,7 +1152,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 75](assets/lect20b-gmo/image_075.png)
+![Infographic compares carbon emission reductions with cars, power plants, and homes.](assets/lect20b-gmo/image_075.png)
 
 === layout: two-panels
 
@@ -1096,7 +1160,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 76](assets/lect20b-gmo/image_076.png)
+![Cartoon depicts a central middle ground between pro-GMO and no-GMO cliffs.](assets/lect20b-gmo/image_076.png)
 
 @right
 
@@ -1110,7 +1174,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 77](assets/lect20b-gmo/image_077.png)
+![Intellectual property poster centers a locked keyhole inside a light bulb and surrounding icons.](assets/lect20b-gmo/image_077.png)
 
 @right
 
@@ -1124,7 +1188,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 78](assets/lect20b-gmo/image_078.png)
+![Farmer guides a pair of oxen pulling a plow through a green field.](assets/lect20b-gmo/image_078.png)
 
 @right
 
@@ -1148,7 +1212,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 79](assets/lect20b-gmo/image_079.png)
+![Three-circle Venn diagram shows FDA, EPA, and USDA with a small shared center.](assets/lect20b-gmo/image_079.png)
 
 === layout: two-panels
 
@@ -1162,7 +1226,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 80](assets/lect20b-gmo/image_080.png)
+![Laboratory worker in gloves handles sample containers on a bench.](assets/lect20b-gmo/image_080.png)
 
 === layout: two-panels
 
@@ -1176,7 +1240,54 @@ color-theme: genetics
 
 @right
 
-![Slide image 81](assets/lect20b-gmo/image_081.png)
+![Two-column diagram contrasts Agrobacterium and particle gun approaches to plant genetic modification.](assets/lect20b-gmo/image_081.png)
+
+=== layout: one-panel
+
+# *Two Fictional Seed Studies*
+
+@body
+
+{table-style=standard}
+| Study | Farms and time | Result |
+| --- | --- | --- |
+| A | 6 farms in one region, 1 season | 5 farms reported fewer pest-damaged leaves than the year before. |
+| B | 24 farms in 3 regions, 2 seasons | Results varied; no consistent difference in pest-damaged leaves was reported. |
+
+=== layout: one-panel
+
+# *Commit to a Conclusion*
+
+@body
+
+- Study A: 6 farms in one region, one season; 5 reported fewer pest-damaged leaves than the year before.
+- Study B: 24 farms in 3 regions over 2 seasons; results varied, with no consistent difference reported.
+
+The company claims: "This seed reduces pest damage on small farms."
+
+Individual response - 2 minutes: On paper, write the strongest conclusion these results support and one limit. Keep this first answer so your reasoning is visible.
+
+Pair discussion and revision - 2 minutes: Compare which study best matches the claim's scope. Revise if your partner identifies a missed limit, and retain your first answer.
+
+@speaker-notes
+
+Both studies and the company claim are hypothetical. Ask students to distinguish the measured outcome (reported pest-damaged leaves) from broader outcomes such as yield, income, or environmental effects. Invite different answers when they state the evidence and its limits. Do not treat the activity as evidence about a real crop.
+
+=== layout: one-panel
+
+# *Feedback: Keep the Claim Within the Evidence*
+
+@body
+
+- Study A: five of six farms reported fewer pest-damaged leaves than the prior year, in one region and one season.
+- Study B: 24 farms across 3 regions and 2 seasons; results varied, with no consistent difference and no named comparator.
+- Together, these fictional studies do not show that the seed reduces pest damage on small farms generally.
+- Neither study establishes effects on yield, safety, or the environment.
+- For an ethical decision, ask who benefits, who bears costs or uncertainty, and whether seed access creates dependency.
+
+@speaker-notes
+
+Treat the sample conclusion as a model of scope, not a single required wording. Have students point to one row for support and name one new kind of evidence that could resolve an uncertainty. Connect the final question to the lecture's existing discussion of patents, seed access, and farmer dependence without adding a claim about a particular company.
 
 === layout: section
 
@@ -1210,7 +1321,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 82](assets/lect20b-gmo/image_082.png)
+![Pie chart titled I-522 labeling of genetically engineered foods shows support and opposition categories.](assets/lect20b-gmo/image_082.png)
 
 === layout: two-panels
 
@@ -1218,7 +1329,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @left
 
-![Slide image 83](assets/lect20b-gmo/image_083.png)
+![Horizontal stacked bars compare support and opposition across food labeling statements.](assets/lect20b-gmo/image_083.png)
 
 @right
 
@@ -1238,7 +1349,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 84](assets/lect20b-gmo/image_084.png)
+![Potted plants sit beneath bright grow lights inside an enclosed research chamber.](assets/lect20b-gmo/image_084.png)
 
 === layout: two-panels
 
@@ -1252,21 +1363,29 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 85](assets/lect20b-gmo/image_085.png)
+![Dark indoor growing facility contains rows of plants beneath circular green lights.](assets/lect20b-gmo/image_085.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Food Labelling*
 
-@body
+@left
 
-![Slide image 86](assets/lect20b-gmo/image_086.jpg)
+![Scale illustration balances groups of positive and negative symbols above a Pros and Cons banner.](assets/lect20b-gmo/image_086.jpg)
 
-- 82% Want Food Labeled if It Contains GMOs.
-- 80% Want Food Labeled If It Contains DNA!
+@right
 
-- Food Demand Survey | Oklahoma State University
+- Jan. 2015 survey: 82% supported mandatory labels for GE-produced foods.
+- 80% supported labels for foods containing DNA.
+- What did this survey measure? What can it tell us about biology knowledge?
+
+@citation
+
+Oklahoma State University, Food Demand Survey, January 2015.
+
+@speaker-notes
+
+These are stated preferences for mandatory labeling, not measures of respondents' biology knowledge. The graph reports 82.28% support for labels on foods produced with genetic engineering and 80.44% for labels on foods containing DNA, rounded to 82% and 80% on this slide.
 
 === layout: section
 
@@ -1284,7 +1403,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 87](assets/lect20b-gmo/image_087.png)
+![Rows of potted plants grow beneath overhead lights inside a research enclosure.](assets/lect20b-gmo/image_087.png)
 
 === layout: two-panels
 
@@ -1298,7 +1417,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 88](assets/lect20b-gmo/image_088.png)
+![Futuristic indoor farm shows illuminated plant beds, equipment, and a circular overhead structure.](assets/lect20b-gmo/image_088.png)
 
 === layout: section
 
@@ -1316,7 +1435,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Slide image 89](assets/lect20b-gmo/image_089.png)
+![Balance scale holds positive symbols on one side and negative symbols on the other.](assets/lect20b-gmo/image_089.png)
 
 === layout: multiple-choice
 
@@ -1332,7 +1451,17 @@ Question
 
 [Answer\: A]{color=red}
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A GMO label does not by itself establish a product's benefits, risks, or effects.
+- Match each conclusion to the outcome, population, and conditions the evidence actually covers.
+- Ethical decisions also ask who benefits, who bears uncertainty, and how access may shape dependence.
+
+=== layout: theend
 
 # THE END
+

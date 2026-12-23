@@ -6,193 +6,225 @@ color-theme: genetics
 
 ## Viruses, Part 2
 
-## Chapter 19
+## Chapter 21
 
 ## Dr. Neil Voss
 
 ## April 29, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Describe how icosahedral capsids are built and how their geometry is described.
+- Distinguish virus classification claims based on morphology, genome, and mRNA production.
+- Explain how retroviruses use RNA and reverse transcriptase in their life cycle.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 21.1-21.2 (capsid morphology/classification and life cycle); 21.3 (vaccine/treatment context).
+
+=== layout: section
+
+# What Can a Virus Image Tell Us?
+
+## A capsid shows morphology; other claims need other evidence.
+
 === layout: two-panels
-@replaceme
 
 # *Outline*
 
 @left
 
-- What is a virus?
-  - Human Viruses
-  - Virus and Cancer
-  - Discovery of Viruses
-  - Definition of a Virus
-  - Origin of Viruses
-- Properties of Virus
-  - Pathway to reproduction
-- Classification of Viruses
-  - Baltimore
-  - Disease, Host, Morphology, NA, Taxonomy
+Course questions include what a virus is, human viruses, viruses and cancer, virus discovery and definition, and the origins of viruses.
+
+Properties include the pathway to reproduction.
+
+Classification includes Baltimore groups and disease, host, morphology, nucleic acid, and taxonomy.
 
 @right
 
-- Structure of Viruses
-  - Bacteriophage
-    - Life Cycle of Viruses
-  - Helical
-  - Icosahedral
-    - T-numbers
-  - Enveloped
-    - infection
-    - influenza
-    - retroviruses
-    - HIV
-    - plant virus
+Structure topics include bacteriophages and their life cycles, helical and icosahedral viruses including T numbers, and enveloped viruses, influenza, retroviruses, HIV, and plant viruses.
 
 === layout: section
 
 # *Icosahedral Viruses*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Adenovirus model and micrograph with diameter label and 50 nm scale bar](assets/lect26c-virus_2-mini/panel-b-scale.jpg)
 
-![Slide image 1](assets/lect26c-virus_2-mini/image_001.jpg)
+@right
 
-- *DNA*
-
-- *Capsomere*
-
-- *Glycoprotein*
-
-- *70&#8211;90 nm (diameter)*
-
-- *50 nm*
-
+- The model shows DNA inside a capsomere-built shell; glycoproteins project outward.
+- Labeled diameter: 70-90 nm.
+- The micrograph's separate scale bar: 50 nm.
 - *(b) Adenoviruses*
 
-- Fig. 19-3b
+@citation
 
-=== layout: one-panel
-@replaceme
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: two-panels
 
 # *Icosahedron*
 
-@body
+@left
 
-![Slide image 2](assets/lect26c-virus_2-mini/image_002.png)
+![A faceted icosahedral solid with triangular faces in several contrasting colors](assets/lect26c-virus_2-mini/image_002.png)
 
-![Slide image 3](assets/lect26c-virus_2-mini/image_003.gif)
+![A translucent green and brown icosahedral wireframe with triangular divisions](assets/lect26c-virus_2-mini/image_003.gif)
+
+@right
 
 - 30 edges, 12 corners
 
 === layout: one-panel
 
-
 @body
 
-![Slide image 4](assets/lect26c-virus_2-mini/image_004.jpg)
+![Cutaway view of a rounded particle with tangled colored strands inside a textured outer shell](assets/lect26c-virus_2-mini/image_004.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A dense spherical particle model built from many colored molecular strands and facets](assets/lect26c-virus_2-mini/image_005.jpg)
 
-![Slide image 5](assets/lect26c-virus_2-mini/image_005.jpg)
+@right
 
 - 31,488 particles
 - 5-7&#197; res
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A dark panel compares rounded particle models of varied sizes, textures, and surface patterns](assets/lect26c-virus_2-mini/image_006.jpg)
+
+@right
 
 - Virus Structure
 
-![Slide image 6](assets/lect26c-virus_2-mini/image_006.jpg)
-
 === layout: one-panel
-
 
 @body
 
-![Slide image 7](assets/lect26c-virus_2-mini/image_007.jpg)
+![A grid of grayscale particle models compares many rounded shapes and surface patterns](assets/lect26c-virus_2-mini/image_007.jpg)
 
 === layout: one-panel
-
 
 @body
 
-![Slide image 8](assets/lect26c-virus_2-mini/image_008.jpg)
+![A collage compares colorful rounded and elongated particle models with varied shapes and textures](assets/lect26c-virus_2-mini/image_008.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Icosahedron*
 
-@body
+@left
 
-![Slide image 8](assets/lect26c-virus_2-mini/image_002.png)
+![A faceted icosahedral solid with triangular faces in several contrasting colors](assets/lect26c-virus_2-mini/image_002.png)
+
+@right
 
 - 30 edges, 12 corners
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Virus Capsids*
 
-@body
+@left
 
-![Slide image 9](assets/lect26c-virus_2-mini/image_009.png)
+![A green transparent icosahedral shell with large triangular face divisions](assets/lect26c-virus_2-mini/image_009.png)
+
+![A rounded green shell assembled from polygonal panels, including pentagons and hexagons](assets/lect26c-virus_2-mini/image_010.png)
+
+@right
+
+- T=1, icosahedron
+- T=3, truncated icosahedron
+- 90 edges, 60 corners
+
+=== layout: two-panels
+
+# *Virus Capsids*
+
+@left
+
+![A green transparent icosahedral shell with large triangular face divisions](assets/lect26c-virus_2-mini/image_009.png)
+
+![A black and white soccer ball shows a spherical arrangement of pentagonal and hexagonal panels](assets/lect26c-virus_2-mini/image_011.png)
+
+@right
 
 - T=1, icosahedron
 
 - T=3, truncated icosahedron
 
-![Slide image 10](assets/lect26c-virus_2-mini/image_010.png)
-
 - 90 edges, 60 corners
 
-=== layout: one-panel
-@replaceme
-
-# *Virus Capsids*
-
-@body
-
-![Slide image 10](assets/lect26c-virus_2-mini/image_009.png)
-
-![Slide image 11](assets/lect26c-virus_2-mini/image_011.png)
-
-- T=1, icosahedron
-
-- T=3, truncated icosahedron
-
-- 90 edges, 60 corners
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *T=4*
 
-@body
+@left
 
-![Slide image 12](assets/lect26c-virus_2-mini/image_012.png)
+![A yellow and red spherical shell has polygonal panels outlined by gray edges](assets/lect26c-virus_2-mini/image_012.png)
 
-- T=3
-- truncated icosahedron
+![A red faceted polyhedron is shown in a simple shaded three-dimensional view](assets/lect26c-virus_2-mini/image_013.png)
 
-![Slide image 13](assets/lect26c-virus_2-mini/image_013.png)
+![A rounded shell combines yellow polygonal faces with scattered red and olive faces](assets/lect26c-virus_2-mini/image_014.jpg)
 
-- T=1
-- icosahedron
+@right
 
-![Slide image 14](assets/lect26c-virus_2-mini/image_014.jpg)
-
+- T=3 truncated icosahedron
+- T=1 icosahedron
 - T=4
 - truncated rhombic triacontahedron
+
+=== layout: two-panels
+
+# *What Does This Capsid Tell Us?*
+
+@left
+
+![T=4 capsid model](assets/lect26c-virus_2-mini/image_014.jpg)
+
+@right
+
+A classmate claims "RNA genome, animal host." What can this T=4 model establish?
+
+- A. Capsid shape alone
+- B. An RNA genome only
+- C. An animal host only
+
+Write a choice and reason (45 s). Compare evidence with a partner (60 s). Revise or defend (30 s).
+
+@speaker-notes
+
+Emphasize that capsid geometry supports a morphology description. The prompt provides no genome or host evidence. Ask students to name the evidence type behind any claim they retain.
+
+=== layout: one-panel
+
+# *Feedback: Match A Claim To Its Evidence*
+
+@body
+
+The first choice is supported. The visible T=4 model supports a claim about capsid morphology. It does not show whether the genome is DNA or RNA, or which host the virus uses.
+
+Virus classification can describe morphology, genome structure, host, and mRNA production. Evidence for one feature does not automatically establish the others.
+
+If you chose RNA or animal host, revise the claim to match the visible evidence: *T=4 describes this capsid's architecture; genome type and host are not given.*
+
+@speaker-notes
+
+Invite one pair to share a revision. Keep the distinction between morphology and genome or host evidence explicit; do not extend the example into infection or experimental procedure.
 
 === layout: one-panel
 
@@ -200,16 +232,17 @@ color-theme: genetics
 
 @body
 
-![Slide image 15](assets/lect26c-virus_2-mini/image_015.png)
+![Three green faceted shells compare compact, elongated, and flattened overall forms](assets/lect26c-virus_2-mini/image_015.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Now Your Turn!!!*
 
-@body
+@left
 
-![Slide image 15](assets/lect26c-virus_2-mini/image_002.png)
+![A faceted icosahedral solid with triangular faces in several contrasting colors](assets/lect26c-virus_2-mini/image_002.png)
+
+@right
 
 - 30 edges, 12 corners
 
@@ -217,15 +250,18 @@ color-theme: genetics
 
 # Assembly of Icosahedral Viruses
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A cell-like circle contains colored strands and particle symbols linked by arrows](assets/lect26c-virus_2-mini/image_016.jpg)
 
-![Slide image 16](assets/lect26c-virus_2-mini/image_016.jpg)
+@right
 
-Native reconstruction needed: 17 positioned diagram labels.
+- This figure shows one DNA virus. Other viral genomes differ.
+- Entry and uncoating expose viral DNA in the host cell.
+- Replication copies DNA. Transcription yields mRNA for capsid proteins.
+- New particles self-assemble and leave the cell.
 
 === layout: section
 
@@ -237,16 +273,16 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 17](assets/lect26c-virus_2-mini/image_017.png)
+![A blue spherical molecular model has a dense, uneven surface made of many small components](assets/lect26c-virus_2-mini/image_017.png)
 
 @right
 
-- Poliomyelitis (polio) attacks the nervous system
-  - it was a serious threat to infant health just a few short decades ago
-  - see FDR and HeLa cells
-- The virus enters through the mouth, reaches the intestine, and multiplies attacking the nervous system.
-  - 1 in 100 infected individuals will develop permanent paralysis
-  - person to person contact also causes the virus to spread, especially in areas where hygienic conditions are poor
+- About 1 in 200 polio infections results in permanent paralysis.
+- Polio may affect the nervous system.
+
+@speaker-notes
+
+Historical examples from the original slide: Franklin D. Roosevelt (FDR) and HeLa cells. The original also noted oral entry, intestinal replication, and that spread is more common where sanitation is poor; these details are omitted from the visible panel.
 
 === layout: one-plus-two-panels
 
@@ -256,45 +292,37 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 - West Nile virus is an avian virus, transmitted to mosquitoes when they feed on infected birds
   - if the mosquito then feeds on a human, it transmits the virus to that person
-- Symptoms of the disease are identical to those of the flu, with body aches, stiff neck, and sore muscles
-  - in some cases the symptoms disappear after 2 to 10 days, while in others neurological damage may be permanent
+- About 80% of people infected with West Nile virus have no symptoms. Others may develop a febrile illness; a smaller share develop serious neurologic disease.
 
 @top-right
 
-![Slide image 18](assets/lect26c-virus_2-mini/image_018.png)
+![Close-up photograph of a mosquito perched on skin](assets/lect26c-virus_2-mini/image_018.png)
 
 @bottom-right
 
-![Slide image 19](assets/lect26c-virus_2-mini/image_019.png)
+![A colorful cutaway particle has a thick red outer layer around a patterned interior](assets/lect26c-virus_2-mini/image_019.png)
 
 === layout: section
 
 # Enveloped Viruses
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Influenza virus model and micrograph with diameter label and 50 nm scale bar](assets/lect26c-virus_2-mini/panel-c-scale.jpg)
 
-![Slide image 20](assets/lect26c-virus_2-mini/image_020.jpg)
+@right
 
-- *Membranous*
-- *envelope*
-
-- *RNA*
-
-- *Capsid*
-
-- *Glycoproteins*
-
-- *80&#8211;200 nm (diameter)*
-
-- *50 nm*
-
+- In the cutaway model, RNA and capsid sit inside the membranous envelope; glycoproteins project outward.
+- Labeled diameter: 80-200 nm.
+- The micrograph's separate scale bar: 50 nm.
 - *(c) Influenza viruses*
 
-- Fig. 19-3c
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
 
 === layout: two-panels
 
@@ -302,16 +330,17 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-- Despite the development of a successful vaccine in 1963, measles remains a serious threat to young children worldwide
-- Measles is an incredibly contagious disease
-- Symptoms of measles begin 10 to 12 days after infection
-  - white spots show up, the typical measles skin rash develops\: small red bumps
-- Children often succumb to complications of the virus
-  - Pneumonia is the leading cause of death in measles cases
+- Measles remains a widespread threat to young children and is highly contagious.
+- A vaccine was developed in 1963.
+- Complications, including pneumonia, are possible.
 
 @right
 
-![Slide image 21](assets/lect26c-virus_2-mini/image_021.png)
+![A purple spherical model has an inner curved strand and several kinds of outward projections](assets/lect26c-virus_2-mini/image_021.png)
+
+@speaker-notes
+
+Symptoms commonly begin 7 to 14 days after infection. White spots may appear, followed by a typical rash of small red bumps. Serious complications can occur; do not imply that children commonly die from measles.
 
 === layout: two-panels
 
@@ -319,16 +348,12 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 22](assets/lect26c-virus_2-mini/image_022.png)
+![An anatomy illustration highlights the lungs beside a small rodent and a circular micrograph inset](assets/lect26c-virus_2-mini/image_022.png)
 
 @right
 
-- Hantavirus poses a threat to humans residing in the middle of the United States, in the &#8220;Four Corners&#8221; area
-  - Arizona, New Mexico, Colorado, Utah
-- This virus is carried by mice and is spread to humans through inhalation of dust filled with their dried and aerated urine and feces
-  - Initially, the symptoms of hantavirus are flu-like
-  - within a few days the patient feels better, and it returns with associated respiratory difficulties
-- as the virus progresses, the lungs fill with fluid, leading to rapid respiratory failure and possibly death
+- Hantavirus pulmonary syndrome has occurred in the Four Corners region of the U.S. Southwest and elsewhere.
+- Hantaviruses associated with this syndrome can cause serious lung illness.
 
 === layout: section
 
@@ -340,14 +365,12 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 23](assets/lect26c-virus_2-mini/image_023.png)
+![A labeled cutaway model shows a layered round particle with an outer fringe and coiled interior](assets/lect26c-virus_2-mini/image_023.png)
 
 @right
 
-- The most devastating epidemic to the human population
-  - in 1918, the Spanish flu killed more than 40 million people
-    - since then, two different strains of the flu, the Asian flu in 1957 and the Hong Kong flu in 1968, both caused significant numbers of deaths worldwide
-- Influenza causes respiratory distress, muscle aches, fever, chills, general lethargy, and severe headaches
+- The most devastating epidemic to the human population was the 1918 influenza pandemic (at least 50 million deaths worldwide). Asian flu (1957) and Hong Kong flu (1968) also caused significant numbers of deaths worldwide.
+- Influenza can cause respiratory illness and systemic symptoms; severity varies.
 
 === layout: two-panels
 
@@ -355,21 +378,19 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-- The circulating flu viruses found throughout the world are divided into two subtypes
-  - Influenza A and influenza B
-- Influenza B is the common flu
-- Influenza A is more virulent than influenza B, and is the one responsible for the pandemics of the past century
-    - &#8220;avian flu&#8221; or &#8220;bird flu&#8221; is a type A influenza that currently resides in the domestic chicken populations in Asia
-    - this strain has infected humans, causing severe symptoms
-    - usual transmission routes require direct contact with infected foul
+- Influenza viruses are grouped as types A, B, C, and D.
+- Types A and B cause seasonal influenza in people; either type can cause serious illness.
+- Only influenza A viruses are known to cause pandemics.
 
 @right
 
-![Slide image 24](assets/lect26c-virus_2-mini/image_024.png)
+![A cartoon chicken stands beneath a caption and a large speech bubble](assets/lect26c-virus_2-mini/image_024.png)
 
 === layout: section
 
-# For the swine flu, what does [H1N1]{underline=true} mean?
+# How Is an Influenza A Virus Subtype Named?
+
+## H1N1 identifies two surface proteins.
 
 === layout: two-panels
 
@@ -377,16 +398,13 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-- Influenza type A viruses are divided into subtypes and named on the basis of two proteins on the surface of the virus\:
-  - H = Hemagglutinin, a substance that causes red blood cells to agglutinate.
-  - N = Neuraminidase, a enzyme that cleaves the glycosidic linkages of the monosaccharide, neuraminic acid
-- For example, an &#8220;H5N1 virus&#8221; designates an influenza A subtype that has an H 5 protein and an N 1 protein.
-- There are 16 known types of H and 9 known types of N
-  - 144 different combinations of these proteins are possible
+- Influenza A subtypes are named for two surface proteins: H = hemagglutinin (causes red blood cell agglutination); N = neuraminidase (a viral surface protein).
+- H5N1 designates a subtype with H5 and N1 proteins.
+- There are 18 known H and 11 known N subtypes.
 
 @right
 
-![Slide image 25](assets/lect26c-virus_2-mini/image_025.png)
+![A colorful cutaway particle is paired with small views of several distinct surface structures](assets/lect26c-virus_2-mini/image_025.png)
 
 === layout: two-panels
 
@@ -399,7 +417,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @right
 
-![Slide image 26](assets/lect26c-virus_2-mini/image_026.png)
+![Overlapping colored circles contain animal silhouettes and smaller labeled regions](assets/lect26c-virus_2-mini/image_026.png)
 
 === layout: two-panels
 
@@ -407,15 +425,14 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-- [*Antigenic drift*]{underline=true} causes epidemics of influenza in humans.
-  - *epidemic* is the rapid spread of infectious disease to a large population, such as SARS
-- Gradual change the influenza surface glycoproteins
+- [*Antigenic drift*]{underline=true} is the gradual accumulation of changes in influenza surface proteins; it can contribute to seasonal outbreaks.
+  - *epidemic* is a rapid increase in disease cases in a population.
 - Wild birds of the sea and shore form the natural reservoir.
   - Known routes of transmission are indicated by continuous arrows and probable routes of transmission by broken arrows.
 
 @right
 
-![Slide image 27](assets/lect26c-virus_2-mini/image_027.png)
+![A network diagram links bird, livestock, and human silhouettes with solid and broken arrows](assets/lect26c-virus_2-mini/image_027.png)
 
 === layout: two-panels
 
@@ -423,33 +440,33 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 28](assets/lect26c-virus_2-mini/image_028.png)
+![A diagram links bird, human, and livestock illustrations with arrows and differently colored particle symbols](assets/lect26c-virus_2-mini/image_028.png)
 
 @right
 
-- [*Antigenic shift*]{underline=true} causes influenza pandemics in human.
-  - *pandemic* is a global disease outbreak, such as HIV
-- Shift results from an influenza virus acquiring a new surface glycoproteins
-- Genetic reassortment of an existing human virus with a bird virus
-  - May arise by a bird virus adapting/evolving to grow in man
-  - May involve intermediary mammalian hosts.
-- Once formed, a shift virus causes a sudden pandemic.
-  - A new shift virus starts drifting immediately.
+- Antigenic shift is an abrupt change in influenza A surface antigens.
+- It can follow reassortment of influenza genome segments.
+- Shift does not guarantee a pandemic.
+
+@speaker-notes
+
+The original teaching example described reassortment between human and bird influenza viruses; intermediary mammalian hosts may be involved, and a bird virus may adapt to grow in humans. The 1918, 1957, and 1968 influenza pandemics are historical examples from the surrounding sequence, not outcomes guaranteed by shift. Contrast antigenic shift, an abrupt change, with antigenic drift, the gradual accumulation of changes in surface proteins.
 
 === layout: section
 
 # Mega-Viruses
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Mimivirus*
 
-@body
+@left
 
-![Slide image 29](assets/lect26c-virus_2-mini/image_029.png)
+![A labeled schematic pairs a large fringed polygonal particle with a smaller blue faceted model](assets/lect26c-virus_2-mini/image_029.png)
 
-![Slide image 30](assets/lect26c-virus_2-mini/image_030.jpg)
+![A grayscale micrograph shows a row of rounded polygonal forms with faint surface texture](assets/lect26c-virus_2-mini/image_030.jpg)
+
+@right
 
 - _E. coli_
 
@@ -465,16 +482,12 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 31](assets/lect26c-virus_2-mini/image_031.png)
+![A grayscale micrograph shows a dark rounded center surrounded by fine radial filaments](assets/lect26c-virus_2-mini/image_031.png)
 
 @right
 
-- another amoeba virus
-- mamavirus was so named because it is similar to but larger than mimivirus
-- looking at mamavirus under the electron microscope
-  - Raoult discovered a second, small virus closely associated with mamavirus
-    - named the Sputnik virophage, a satellite virus
-    - the first virophage
+- Mamavirus is another amoeba virus, similar to but larger than mimivirus.
+- Under the electron microscope, Raoult discovered the Sputnik virophage, a second small satellite virus closely associated with mamavirus and the first virophage.
 
 === layout: two-panels
 
@@ -482,7 +495,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 32](assets/lect26c-virus_2-mini/image_032.png)
+![A close view of an elongated oval structure shows a textured pale interior and layered green rim](assets/lect26c-virus_2-mini/image_032.png)
 
 @right
 
@@ -504,15 +517,22 @@ Native reconstruction needed: 17 positioned diagram labels.
 - The virus makes use of host enzymes, ribosomes, tRNAs, amino acids, ATP, and other molecules
 - Viral nucleic acid molecules and capsomeres spontaneously self-assemble into new viruses
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A cell-like circle contains colored strands and particle symbols linked by arrows](assets/lect26c-virus_2-mini/image_016.jpg)
 
-![Slide image 32](assets/lect26c-virus_2-mini/image_016.jpg)
+@right
 
-Native reconstruction needed: 17 positioned diagram labels.
+- This figure shows one DNA virus. Other viral genomes differ.
+- Entry and uncoating expose viral DNA in the host cell.
+- Replication copies DNA. Transcription yields mRNA for capsid proteins.
+- New particles self-assemble and leave the cell.
+
+@speaker-notes
+
+Use the diagram to orient students to the broad stages. Keep this sequence descriptive; the point is to connect the figure to its general stages.
 
 === layout: section
 
@@ -524,7 +544,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 33](assets/lect26c-virus_2-mini/image_033.jpg)
+![A two-panel cartoon contrasts simple and elaborately decorated versions of a similar figure](assets/lect26c-virus_2-mini/image_033.jpg)
 
 === layout: one-panel
 
@@ -542,17 +562,21 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 34](assets/lect26c-virus_2-mini/image_034.jpg)
+![A flow diagram connects DNA, RNA, and protein labels with colored arrows and a two-color key](assets/lect26c-virus_2-mini/image_034.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A cell-like circle contains colored strands and particle symbols arranged around several arrows](assets/lect26c-virus_2-mini/image_035.jpg)
 
-![Slide image 35](assets/lect26c-virus_2-mini/image_035.jpg)
+@right
 
-Native reconstruction needed: 14 positioned diagram labels.
+- Viral genome and capsid enter the host cell.
+- The RNA genome serves as a template for mRNA.
+- mRNA supports production of viral glycoproteins in the endoplasmic reticulum (ER) and capsid proteins.
+- Viral RNA is copied, and viral genomes and capsid proteins assemble into particles.
+- Enveloped virus particles bud from the cell.
 
 === layout: section
 
@@ -573,12 +597,10 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-- HIV is thought to have originated in non-human primates in Africa
-  - It was transferred to humans late in the 19th or early in the 20th century (a process known as zoonosis)
-    - earliest well documented case of HIV in a human dates back to 1959
-    - vast majority of infections occurring outside Africa can be traced to an unknown individual who got infected with HIV in Haiti and then brought it to the USA some time around 1969.
-  - Simian immunodeficiency virus (SIV)
-  - HIV-1 is thought to have jumped the species barrier on at least three separate occasions
+- HIV-1 and HIV-2 arose through independent cross-species transmissions of simian immunodeficiency viruses (SIVs) in Central Africa.
+- HIV-1 is grouped into four major groups, reflecting separate introductions into humans.
+- A 1959 Kinshasa specimen is the earliest known HIV-1 sample; it does not identify the first infection.
+- One HIV-1 lineage, subtype B, reached the United States around 1970 via the Caribbean. No single person is identified as the source of infections worldwide.
 
 === layout: one-panel
 
@@ -586,11 +608,9 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-- Most HIV transmission occurs through body fluids
-  - live viruses can exist in semen, blood, vaginal secretions, saliva, and tears
-  - HIV has been documented only through blood, semen, and vaginal secretions
-  - HIV requires an open wound or other tear in the epithelial lining, which gives the viral particles access to the bloodstream
-  - the virus can pass across the placenta and through breast milk
+- HIV can be transmitted through specific fluids: blood, semen and pre-seminal fluid, rectal and vaginal fluids, and breast milk.
+- Transmission can occur during pregnancy, birth, or breastfeeding. Ordinary saliva and tears are not HIV transmission routes.
+- A mucous membrane can provide a route of entry; an open wound is not required.
 
 === layout: one-panel
 
@@ -598,7 +618,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-![Slide image 36](assets/lect26c-virus_2-mini/image_036.png)
+![A line graph shows a blue curve declining and a red curve rising across weeks and years](assets/lect26c-virus_2-mini/image_036.png)
 
 === layout: one-panel
 
@@ -606,143 +626,165 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-- HIV targets the helper T cell, also called the CD4 T cell, eventually turning it into a virus factory
-- HIV is a lysogenic virus, years can pass between infection and the onset of symptoms
+- HIV can infect CD4 T cells. Its viral DNA integrates into the host-cell genome.
+- HIV is a retrovirus, not a lysogenic bacteriophage. Clinical latency describes a stage of HIV infection and does not mean lysogeny.
 - HIV uses RNA to encode its genetic instructions, so it is classified as a retrovirus
-- It can take anywhere from 1 to 15 years for HIV infections to develop into AIDS
-  - Magic Johnson, AIDS free since 1991 (30 years and counting)
-  - Magic takes daily combination of drugs &#8211; AIDS drug cocktails
+- Without treatment, progression varies among people. Antiretroviral therapy can prevent progression to AIDS.
+- In 1991, Magic Johnson publicly announced his HIV diagnosis.
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Number living with HIV, annual new infections, and AIDS-related deaths worldwide, 1990-2008](assets/lect26c-virus_2-mini/image_037.png)
 
-![Slide image 37](assets/lect26c-virus_2-mini/image_037.png)
+@caption
 
-=== layout: blank
-@replaceme
+How can the number living with HIV rise while annual new infections fall?
 
-=== layout: blank
-@replaceme
+@citation
 
-=== layout: blank
-@replaceme
+Global burden estimates for 2008: [UNAIDS, _AIDS Epidemic Update 2009_, p. 7](https://www.unaids.org/sites/default/files/media_asset/jc1700_epi_update_2009_en_0.pdf#page=7).
+
+@speaker-notes
+
+Read the axes before comparing series: the bars use the right axis for people living with HIV, in millions; both lines use the left axis, in millions per year. In 2008 the chart shows about 33.4 million people living with HIV, 2.7 million newly infected that year, and 2.0 million AIDS-related deaths. The number living with HIV is a total at a point in time, while new infections and deaths are annual flows; a rising total can coexist with fewer new infections. This pattern alone does not establish why either series changed. UNAIDS's 2009 update verifies the 2008 estimates, not who made this legacy chart.
+
+=== layout: big-image
+
+@image
+
+![Adult HIV prevalence map with percentage bins and a no-data category](assets/lect26c-virus_2-mini/hiv-prevalence-map-1.png)
+
+@caption
+
+What does this map's color key measure, and what does gray mean?
+
+@speaker-notes
+
+The visible legend says adult HIV prevalence as a percentage and gives percentage ranges. Prevalence is a share of a population, not a number of people. Gray is labeled "No data"; it does not mean zero or a low percentage. The map has no visible date, and it does not state a more precise age range for "adult."
+
+=== layout: big-image
+
+@image
+
+![Adult HIV prevalence map with percentage bins and a no-data category](assets/lect26c-virus_2-mini/hiv-prevalence-map-2.png)
+
+@caption
+
+What can this map's colors show, and what can they not establish?
+
+@speaker-notes
+
+Read the legend as adult HIV prevalence percentages; gray means "No data," not zero. The bins differ from those on the preceding map, so color alone is not a direct value match. Neither map shows a visible date, so do not infer which is earlier or treat them as a time comparison. The maps do not state a more precise age range for "adult."
+
+=== layout: big-image
+
+@image
+
+![Share of people aged 15 to 49 infected with HIV by country in 2019; source IHME, Global Burden of Disease 2019; Our World in Data, CC BY](assets/lect26c-virus_2-mini/hiv-prevalence-2019-owid.png)
+
+@caption
+
+Which population does this 2019 percentage describe?
+
+@citation
+
+Our World in Data, "Share of the population infected with HIV, 2019"; IHME, Global Burden of Disease 2019; CC BY.
+
+@speaker-notes
+
+The image states that the measure is the share of people aged 15 to 49 who are infected with HIV in 2019. It is a percentage for that age range, not a count or a percentage of all ages. This is a dated map with a specified age range; the two preceding adult-prevalence maps show no dates and do not state a more precise adult age range. Do not use them to claim a change over time.
 
 === layout: section
 
 # HIV Viral Life Cycle
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *HIV Particle*
 
-=== layout: one-panel
-@replaceme
+@body
 
+![HIV particle](assets/lect26c-virus_2-mini/hiv-particle-labeled.jpg)
+
+=== layout: one-panel
 
 @body
 
-- Fig. 19-8a
+![HIV reproductive cycle](assets/lect26c-virus_2-mini/hiv-reproductive-cycle.jpg)
 
-- *Glycoprotein*
+@citation
 
-- *Reverse*
-- *transcriptase*
-
-- *HIV*
-
-- *Capsid*
-
-- *RNA (two*
-- *identical*
-- *strands)*
-
-- *Viral envelope*
-
-- *HOST CELL*
-
-- *Reverse*
-- *transcriptase*
-
-- *Viral RNA*
-
-- *RNA-DNA*
-- *hybrid*
-
-- *RNA genome*
-- *for the*
-- *next viral*
-- *generation*
-
-- *DNA*
-
-- *NUCLEUS*
-
-- *Provirus*
-
-- *Chromosomal*
-- *DNA*
-
-- *mRNA*
-
-- *New virus*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
 
+# *HIV Life Cycle*
 
 @body
 
-- *HIV Life Cycle*
+![HIV life cycle](assets/lect26c-virus_2-mini/hiv-life-cycle.jpg)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *HIV Virus*
 
-=== layout: one-panel
-@replaceme
+@body
 
-# *HIV surface glycoprotein*
+![HIV particle micrograph](assets/lect26c-virus_2-mini/hiv-particle-micrograph.jpg)
+
+=== layout: one-panel
 
 @body
 
-- Liu, Nature, 2008
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- Formation of cone is required for
-- infection
+![HIV surface glycoprotein binding](assets/lect26c-virus_2-mini/hiv-surface-glycoprotein.svg)
 
 === layout: two-panels
-@replaceme
 
+# Capsid Cone Formation Is Required For Infection
 
 @left
 
-- pentamer (5)
+![Cryo-EM images of HIV particles](assets/lect26c-virus_2-mini/hiv-cryoem-particles.png)
 
 @right
 
-- hexamer (6)
+![HIV capsid morphology models](assets/lect26c-virus_2-mini/hiv-capsid-shape-models.jpg)
 
-=== layout: blank
-@replaceme
+=== layout: two-panels
+
+# Capsid Subunits Form Pentamers (5) And Hexamers (6)
+
+@left
+
+![Capsid protein structures: pentamer (5) and hexamer (6)](assets/lect26c-virus_2-mini/hiv-pentamer-hexamer.png)
+
+@right
+
+![Capsid shell and subunits](assets/lect26c-virus_2-mini/hiv-capsid-shell-subunits.jpg)
+
+=== layout: two-panels
+
+@left
+
+![HIV capsid morphologies](assets/lect26c-virus_2-mini/hiv-capsid-morphologies.jpg)
+
+@right
+
+![Capsid comparison across retroviruses](assets/lect26c-virus_2-mini/hiv-capsid-comparison.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Stereo image*
+# *Stereo Image*
 
 @body
 
-- Pornillos, Nature, 2011
+![Stereoscopic view of the HIV capsid](assets/lect26c-virus_2-mini/hiv-stereo-image.jpg)
+
+@citation
+
+Pornillos, Nature, 2011.
 
 === layout: section
 
@@ -761,50 +803,28 @@ Native reconstruction needed: 14 positioned diagram labels.
   - These include insects, fungi, and worms
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-- Fig. 19-10
+![Plant virus disease examples](assets/lect26c-virus_2-mini/plant-virus-figure.jpg)
 
 === layout: section
 
 # Summary
 
 === layout: two-panels
-@replaceme
 
 # *Outline*
 
 @left
 
-- What is a virus?
-  - Human Viruses
-  - Virus and Cancer
-  - Discovery of Viruses
-  - Definition of a Virus
-  - Origin of Viruses
-- Properties of Virus
-  - Pathway to reproduction
-- Classification of Viruses
-  - Baltimore
-  - Disease, Host, Morphology, NA, Taxonomy
+Earlier sections ask what viruses are, including human viruses, viruses and cancer, virus discovery and definition, and virus origins.
+
+Other topics include properties, reproduction pathways, and Baltimore classification by disease, host, morphology, nucleic acid, and taxonomy.
 
 @right
 
-- Structure of Viruses
-  - Bacteriophage
-    - Life Cycle of Viruses
-  - Helical
-  - Icosahedral
-    - T-numbers
-  - Enveloped
-    - infection
-    - influenza
-    - retroviruses
-    - HIV
-    - plant virus
+This lecture turns from general properties to structure, including bacteriophage life cycles, helical and icosahedral capsids with T numbers, enveloped viruses, influenza, retroviruses, HIV, and plant viruses.
 
 === layout: one-panel
 
@@ -827,7 +847,25 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 - [https\://www.khanacademy.org/v/viruses](https://www.khanacademy.org/v/viruses)
 
-=== layout: section
-@replaceme
+=== layout: one-panel
+
+# Summary
+
+@body
+
+Viruses vary in capsid architecture, genome type, host range, and life cycle. These features answer different classification questions. Retroviruses use reverse transcriptase, and viral examples in this lecture include animal and plant viruses.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Capsid geometry supports a morphology description; it does not by itself identify a genome or host.
+- Virus classifications use distinct features, including genome structure and how mRNA is produced.
+- Retroviruses use reverse transcriptase to copy RNA into DNA during their life cycle.
+- Viral examples in this lecture include icosahedral, enveloped, retroviral, and plant viruses.
+
+=== layout: theend
 
 # THE END

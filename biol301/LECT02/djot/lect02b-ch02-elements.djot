@@ -12,85 +12,77 @@ color-theme: genetics
 
 ## January 21, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *First Lecture*
+# Learning Objectives
 
 @body
 
-- Chapters 2, 3, and 4 are mostly review of material covered in your chemistry prerequisites.
-- We will be building off of these concepts in this course
-- You do not have to remember everything from these chapters, but it gives you a sense of what you may need to review to be successful in this course
+- Distinguish an element, atom, isotope, ion, and compound.
+- Use protons, neutrons, and electrons to describe atomic identity, mass, and charge.
+- Predict how valence electrons shape bonding and molecular form.
+- Distinguish covalent, ionic, hydrogen-bond, and van der Waals attractions.
+- Track atoms as chemical reactions rearrange them into new molecules.
+
+@citation
+
+OpenStax, _Biology 2e_, section 2.1.
+
+=== layout: one-panel
+
+# *First Lecture: Chemistry Review*
+
+@body
+
+- Sections 2.1, 2.2, and 2.3 review atoms and bonds, water, and carbon.
+- We will build on these ideas throughout the course.
+- You do not need to remember every detail now. This review helps you see what may be useful to revisit.
 
 === layout: two-panels
-@replaceme
 
-# *Chapter 2-4 Material*
+# *OpenStax Chapter 2 Roadmap*
 
 @left
 
-- Chapter 2
-  - 4 Elements of Life
-  - 3 Subatomic particles
-  - Compounds and Isotopes
-  - 3 Types of Chemical Bonds & a Force
-  - Periodic table
-  - Molecular shape
-- Chapter 3
-  - Properties of Water
-  - Hydrogen bonding
-  - Hydrophobic and hydrophilic
-  - Solute, solvent, and solution
-  - pH and buffers
+- 2.1 Atoms, isotopes, ions, molecules, and bonds: essential elements; atomic structure and periodic table; tracers; covalent, ionic, hydrogen bonds; van der Waals; shape; reactions
+- 2.2 Water: polarity; hydrogen bonds; hydrophilic and hydrophobic substances; solutes, solvents, solutions; pH and buffers
 
 @right
 
-- Chapter 4
-  - Organic compounds
-  - Carbon chains
-  - Structural Isomers
-  - Geometric Isomers
-  - Enantiomers
-  - 7 Chemical functional groups
-  - ATP as energy
+- 2.3 Carbon: organic compounds and chains; structural and geometric isomers; enantiomers; functional groups; ATP as energy
+- LECT02B focuses on Section 2.1; LECT02C develops Section 2.2; LECT03C develops Section 2.3.
 
 === layout: section
 
-# CHAPTER 2\: Atoms
+# Chapter 2: Atoms
 
 === layout: section
 
 # Elements and Compounds
 
 === layout: one-panel
-@replaceme
 
 # *Elements and Compounds*
 
 @body
 
-- Matter is made up of elements
-- An element is a substance that cannot be broken down to other substances by chemical reactions
-- A compound is a substance consisting of two or more elements in a fixed ratio
-- A compound has characteristics different from those of its elements
+- Matter has mass and occupies space.
+- An element is a substance that ordinary chemical reactions cannot break down into simpler substances.
+- A compound contains two or more elements in a fixed ratio.
+- A compound can have properties unlike those of its component elements.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 1](assets/lect02b-ch02-elements/image_001.jpg)
+![Sodium metal, chlorine gas, and white sodium chloride shown as the product of combining the elements](assets/lect02b-ch02-elements/image_001.jpg)
 
-- *Sodium*
-
-- *Chlorine*
-
-- *Sodium chloride*
+- From left to right: sodium, chlorine, and sodium chloride.
 
 === layout: section
 
-# What are the four&#160;(4) main elements of life?
+# What Are the Four Main Elements of Life?
 
 === layout: two-panels
 
@@ -98,23 +90,23 @@ color-theme: genetics
 
 @left
 
-- About 20&#8211;25% of the 92 elements are essential to life (*essential elements*)
+- About 20-25% of the 118 known elements are essential to life.
   - Carbon, hydrogen, oxygen, and nitrogen make up 96% of living matter
 
 @right
 
-![Slide image 2](assets/lect02b-ch02-elements/image_002.png)
+![Bohr-style diagrams compare hydrogen, oxygen, carbon, and nitrogen atoms by nucleus color and electron-shell arrangement](assets/lect02b-ch02-elements/image_002.png)
 
 === layout: section
 
-# What are some other elements required for life?
+# What Other Elements Are Required for Life?
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 3](assets/lect02b-ch02-elements/image_003.jpg)
+![Table lists body-mass percentages for major and trace elements, with oxygen, carbon, hydrogen, and nitrogen totaling 96.3 percent](assets/lect02b-ch02-elements/image_003.jpg)
 
 === layout: one-panel
 
@@ -122,7 +114,7 @@ color-theme: genetics
 
 @body
 
-- About 20&#8211;25% of the 92 elements are essential to life (*essential elements*)
+- About 20-25% of the 118 known elements are essential to life.
 - Most of the remaining 4% consists of calcium, phosphorus, potassium, and sulfur
 - *Trace elements* are those required by an organism in only minute quantities
 
@@ -131,7 +123,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 4](assets/lect02b-ch02-elements/image_004.jpg)
+![Periodic table highlights bulk elements in orange and trace elements in yellow](assets/lect02b-ch02-elements/image_004.jpg)
 
 === layout: section
 
@@ -148,11 +140,17 @@ color-theme: genetics
 
 @right
 
-![Slide image 5](assets/lect02b-ch02-elements/image_005.png)
+![Labeled helium atom schematic with two protons and two neutrons in the nucleus and two electrons in an orbital](assets/lect02b-ch02-elements/openstax-2-2.jpg)
+
+- Helium's two protons and two electrons balance charge; its two neutrons also add mass.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
-# What are the three&#160;(3) subatomic particles that make up an atom?
+# What Are the Three Subatomic Particles in an Atom?
 
 === layout: one-panel
 
@@ -163,8 +161,8 @@ color-theme: genetics
 - Atoms are composed of subatomic particles
 - Relevant subatomic particles include
   - *Neutrons* (no electrical charge)
-  - [*Protons*]{color=blue} [(positive charge)]{color=blue}
-  - [*Electrons*]{color=red} [(negative charge)]{color=red}
+  - *Protons* (positive charge)
+  - *Electrons* (negative charge)
 
 === layout: two-panels
 
@@ -172,49 +170,29 @@ color-theme: genetics
 
 @left
 
-- Idea of atoms first proposed in about 400 BCE
-- In 1804, the idea of the atom really took shape by work of Dalton.
-- In 1886, Goldstein discovered positively charged particles (ions) produced from gases
-  - But it was not until 1917, when Rutherford experimentally found the proton.
-- In 1897, Thompson discovered the electron
-- The discovery of the neutron came much later in 1932, but changed our view of atoms with uncharged particles.
-  - This cleared up the mass discrepancy of atoms and their atomic mass.
-  - And the chemists were happy...
+- The atom idea dates to about 400 BCE; Dalton developed modern atomic theory in 1804.
+- Goldstein observed positive canal rays in 1886; Rutherford identified the proton in 1917.
+- J. J. Thomson discovered the electron in 1897.
+- Chadwick discovered the neutron in 1932, resolving the atomic-mass discrepancy.
+- And the chemists were happy...
 
 @right
 
-![Slide image 6](assets/lect02b-ch02-elements/image_006.png)
+![Newspaper clipping reports James Chadwick's discovery of the neutron in 1932](assets/lect02b-ch02-elements/image_006.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Helium Has Two Protons, Two Neutrons, And Two Electrons
 
-@body
+@left
 
-![Slide image 7](assets/lect02b-ch02-elements/image_007.jpg)
+![Two models of a helium atom](assets/lect02b-ch02-elements/image_007.jpg)
 
-- *(b)*
+@right
 
-- *+*
-
-- *+*
-
-- *+*
-
-- *+*
-
-- *(a)*
-
-- *Electrons*
-
-- *-*
-
-- *-*
-
-- *Nucleus*
-
-- *Cloud of negative*
-- *charge (2 electrons)*
+- Both drawings represent a helium atom with two protons and two neutrons in the *nucleus*.
+- The two electrons carry negative charge; together they balance the protons' positive charge in a neutral atom.
+- (a) shows a diffuse electron cloud; (b) shows electrons in a shell.
 
 === layout: two-panels
 
@@ -229,7 +207,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 8](assets/lect02b-ch02-elements/image_008.png)
+![Equations compare proton, neutron, and electron masses in unified atomic mass units](assets/lect02b-ch02-elements/image_008.png)
 
 === layout: one-panel
 
@@ -237,7 +215,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 9](assets/lect02b-ch02-elements/image_009.png)
+![Blue electric Audi e-tron shown as an example of a vehicle powered by a large battery](assets/lect02b-ch02-elements/image_009.png)
 
 === layout: two-over-one-panels
 
@@ -245,20 +223,16 @@ color-theme: genetics
 
 @top-left
 
-- We usually ignore the contribution of electrons when determining the total mass of atoms or molecules.
-- Electric cars have large lithium ion batteries
-  - Dr. Voss drives an Audi e-Tron SUV with a 95kWh battery
-    - same size as a Tesla long-range
-  - The 95 kWh battery weighs about 450 kg (\~1000 pounds)
+- Electrons carry charge in an external circuit.
+- Dr. Voss's Audi e-Tron has a 95 kWh battery (450 kg, about 1,000 pounds).
 
 @top-right
 
-![Slide image 10](assets/lect02b-ch02-elements/image_010.png)
+![Cutaway diagram shows layered cells and connectors inside an electric vehicle battery pack](assets/lect02b-ch02-elements/image_010.png)
 
 @bottom
 
-- To charge a battery you load it up with electrons...
-- [What is the weight difference (of the electrons) between a fully charged battery and empty battery?]{color=red}
+- Suppose 3.4 x 10^24^ electrons pass through a lead while charging the Audi pack. What mass do they have?
 
 === layout: two-panels
 
@@ -266,23 +240,21 @@ color-theme: genetics
 
 @left
 
-- Again, the 95kWh battery weighs 1000 pounds (450 kg)
-- It takes 3.4 x 10^24^ electrons to fully charge the battery
-- [3.4x10]{color=red}[^24^]{color=red} [electrons x 1.66x10]{color=red}[^&#8211;21^]{color=red} [mg/p x 1/1836 p/e ratio]{color=red}
-- [= 3.1 mg]{color=red}
-  - _(about the weight of a small grain of sand)._
-- While their mass is insignificant, electrons make a HUGE contribution when it comes to chemical reactions.
+- For 3.4 x 10^24^ electrons: 3.4 x 10^24^ x 9.11 x 10^-25^ mg/electron = 3.1 mg.
+- _(About the weight of a small grain of sand.)_
+- The car does not gain 3.1 mg. Electrons enter one terminal and leave the other. Ions move inside the battery.
+- Electron mass is negligible for atoms, but electrons drive chemical reactions.
 
 @right
 
-![Slide image 11](assets/lect02b-ch02-elements/image_011.png)
+![Nuclear models compare hydrogen-1, helium-4, and carbon-12 by proton and neutron counts and approximate radii](assets/lect02b-ch02-elements/image_011.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect02b-ch02-elements/image_012.png)
+![Hydrogen, deuterium, and tritium models show one proton with zero, one, or two neutrons](assets/lect02b-ch02-elements/image_012.png)
 
 === layout: one-panel
 
@@ -290,56 +262,50 @@ color-theme: genetics
 
 @body
 
-- Atoms of the various elements differ in number of subatomic particles
-- An element&#8217;s *atomic number* is the number of protons in its nucleus
-- An element&#8217;s *mass number* is the sum of protons plus neutrons in the nucleus
-- *Atomic mass*, the atom&#8217;s total mass, can be approximated by the mass number
+- Atoms of different elements have different numbers of protons.
+- An element's *atomic number* is the number of protons in its nucleus.
+- One atom's *mass number* is the sum of its protons and neutrons.
+- The periodic-table *atomic mass* is a weighted average across naturally occurring isotopes, so it may not be a whole number.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Original Bohr diagrams of the first 18 neutral elements, with shell electrons shown as high-contrast dots and inner-to-outer shell counts](assets/lect02b-ch02-elements/electron-shells-first-18.drawn.svg)
 
-![Slide image 13](assets/lect02b-ch02-elements/image_013.jpg)
+@caption
 
-Native reconstruction needed: 28 positioned diagram labels.
+Each neutral atom has equal numbers of protons and electrons. Read shell counts from the center outward. Compare carbon (2,4) and silicon (2,8,4): what do their outer shells share?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Carbon and silicon each have four outer electrons. Carbon's four are in its second numbered shell; silicon's four are in its third.
 
-@body
+=== layout: two-panels
 
-![Slide image 14](assets/lect02b-ch02-elements/image_014.jpg)
+# Reading an Element Tile
 
-- *Atomic mass*
+@left
 
-- *Atomic number*
+![Labeled helium element tile and helium-5 isotope diagram](assets/lect02b-ch02-elements/figure-element-tile.svg)
 
-- *Electron distribution diagram*
+@right
 
-- *2*
-
-- *4.003*
-
-- *He*
-
-- *Helium*
-- *~5~**He*
-
-- *Element symbol*
+- The large number at top is the *atomic number* (2 for helium).
+- *He* is the element symbol; *helium* is the element name.
+- *4.003* is helium's average atomic mass.
+- A leading superscript gives an isotope's mass number, such as helium-5: ^5^He.
 
 === layout: two-panels
 
 @left
 
-- Silicon (atomic number 14, mass number 28) is in the same column as carbon (Group IV). Why is life on Earth based on carbon rather than silicon?
-  - A) Silicon is far more rare than carbon in the Earth&#8217;s crust
-  - B) Silicon cannot form polar covalent bonds with oxygen
-  - C) Silicon has a different valence than carbon
-  - D) Silicon compounds often have very different chemical properties than the similar carbon compounds
-  - E) Silicon is not present in the environment in a form that can be used by living organisms
+- Silicon (atomic number 14, mass number 28) shares carbon's column. Why is life based on carbon rather than silicon?
+  - A) Silicon is scarcer in Earth's crust.
+  - B) It cannot make polar Si-O bonds.
+  - C) Its valence differs.
+  - D) Similar molecules have different properties.
+  - E) No organism can use silicon.
 
 @right
 
@@ -364,22 +330,21 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @right
 
-![Slide image 16](assets/lect02b-ch02-elements/image_016.png)
+![Chart maps stable and radioactive nuclides by proton number and neutron number](assets/lect02b-ch02-elements/image_016.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 17](assets/lect02b-ch02-elements/image_017.png)
+![Ice floats in a glass of water, showing solid water above the liquid](assets/lect02b-ch02-elements/image_017.png)
 
 === layout: two-panels
-@replaceme
 
 
 @left
 
-![Slide image 18](assets/lect02b-ch02-elements/image_018.png)
+![Graph plots neutron number against proton number with isotope points clustered near a rising diagonal](assets/lect02b-ch02-elements/image_018.png)
 
 @right
 
@@ -387,22 +352,21 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 === layout: one-panel
 
-# *Heavy water*
+# *Heavy Water*
 
 @body
 
-![Slide image 19](assets/lect02b-ch02-elements/image_019.png)
+![Glass of water contains ice cubes](assets/lect02b-ch02-elements/image_019.png)
 
 === layout: two-panels
-@replaceme
 
-# *Radioactive Tracers*
+# *Using Radioactive Tracers*
 
 @left
 
-![Slide image 20](assets/lect02b-ch02-elements/image_020.jpg)
+![PET scan shows a bright region against a grayscale image of the torso](assets/lect02b-ch02-elements/image_020.jpg)
 
-![Slide image 21](assets/lect02b-ch02-elements/image_021.png)
+![Gadolinium element tile lists atomic number 64, atomic mass 157.25, and electron configuration](assets/lect02b-ch02-elements/image_021.png)
 
 @right
 
@@ -421,94 +385,75 @@ Native reconstruction needed: 28 positioned diagram labels.
   - Half-life values vary from seconds or days to billions of years
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 22](assets/lect02b-ch02-elements/image_022.jpg)
+![Diagram shows a pipette transferring a sample through a series of instruments and into a row of tubes](assets/lect02b-ch02-elements/image_022.jpg)
 
-Native reconstruction needed: 19 positioned diagram labels.
+Prediction: If newly made DNA carries a radioactive label, what could that label tell us about DNA synthesis?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Figure 2.6b*
+# *Using A Radioactive Tracer*
 
-@body
+@left
 
-![Slide image 23](assets/lect02b-ch02-elements/image_023.jpg)
+![Laboratory worker loads sample tubes into an automated scintillation counter](assets/lect02b-ch02-elements/image_023.jpg)
 
-- *The test tubes are placed in a*
-- *scintillation counter.*
+@right
 
-- *3*
+- A scintillation counter detects radiation from labeled material in a sample and reports a count signal.
 
-- [*TECHNIQUE*]{color=#C00000}
+=== layout: two-panels
 
-=== layout: one-panel
-@replaceme
+@left
 
+![Count signal remains low, rises to a peak near the middle temperatures, then falls](assets/lect02b-ch02-elements/image_024.jpg)
 
-@body
+@right
 
-![Slide image 24](assets/lect02b-ch02-elements/image_024.jpg)
+- Horizontal axis: temperature (&#176;C), 10-50. Vertical axis: count signal (counts per minute x 1,000), 0-30.
+- As temperature rises, how does the count signal change?
 
-- [*RESULTS*]{color=#C00000}
+@speaker-notes
 
-- *Optimum*
-- *temperature*
-- *for DNA*
-- *synthesis*
-
-- *Temperature (&#176;C)*
-
-- *30*
-
-- *20*
-
-- *10*
-
-- *0*
-
-- *30*
-
-- *10*
-
-- *20*
-
-- *40*
-
-- *50*
-
-- *Counts per minute*
-- *(x 1,000)*
+The count signal stays low, rises to a peak, then falls. It is a proxy for newly made DNA, not a direct count of DNA molecules or cells.
 
 === layout: section
 
 # Major Elements of Life
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Electron Distribution and Chemical Properties*
+# *Electron Distribution And Chemical Properties*
 
-@body
+@left
 
-- The chemical behavior of an atom is mainly determined by the number of electrons in the outer most electron shell
+- The chemical behavior of an atom is mainly determined by the number of electrons in its outermost shell.
 
-![Slide image 25](assets/lect02b-ch02-elements/image_025.jpg)
+@right
 
-=== layout: one-panel
-@replaceme
+![Shell diagram labels the valence shell, orbitals, and electrons around a nucleus](assets/lect02b-ch02-elements/image_025.jpg)
 
+=== layout: two-panels
 
-@body
+@left
 
-![Slide image 26](assets/lect02b-ch02-elements/image_026.jpg)
+![OpenStax Figure 2.7 compares neutral atoms in selected groups and periods](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
 
-Native reconstruction needed: 28 positioned diagram labels.
+@right
 
-- Fig. 2-9
+- Groups are columns; periods are rows and match occupied shell count in these examples.
+- Most elements in one group share a valence count: carbon and silicon have four. Oxygen and sulfur each have six, though neither is pictured.
+- Helium's first shell is full at two; neon and argon have full outer shells at eight.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+OpenStax, Biology 2e, Figure 2.7.
 
 === layout: one-panel
 
@@ -517,28 +462,19 @@ Native reconstruction needed: 28 positioned diagram labels.
 @body
 
 - *Valence electrons* are those in the outermost shell, or *valence shell*
-- The chemical behavior of an atom is mostly determined by the valence electrons
 - Elements with a full valence shell are chemically inert
 
 === layout: one-panel
-@replaceme
 
 # *Number of Bonds*
 
 @body
 
-- Every atom has a characteristic total number of covalent bonds that it can form &#8211; the valence of the atom
-- [Hydrogen is 1.]{color=#468A1A}
-- [Oxygen is 2.]{color=red}
-- [Nitrogen is 3.]{color=blue}
-- [Carbon is 4.]{color=gray}
-- [Phosphorus should be 3, but it is generally 5 in biology]{color=#B47804}
-  - forming three single covalent bonds and one double bond.
+- Common bonding patterns in biological molecules: hydrogen forms 1 covalent bond, oxygen 2, nitrogen 3, and carbon 4.
+- In phosphate groups, phosphorus is connected to four oxygen atoms; a simple structural formula may draw one P-O connection as a double bond.
 
 === layout: two-panels
-@replaceme
-
-# *The element* [*Carbon*]{underline=true}
+# *The Element* [*Carbon*]{underline=true}
 
 @left
 
@@ -551,17 +487,17 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @right
 
-![Slide image 27](assets/lect02b-ch02-elements/image_027.png)
+![Eight carbon structures show diamond, graphite, cage-like forms, and nanotubes](assets/lect02b-ch02-elements/image_027.png)
 
-![Slide image 28](assets/lect02b-ch02-elements/image_028.png)
+![Carbon atom model shows six protons, six neutrons, and six electrons arranged in shells](assets/lect02b-ch02-elements/image_028.png)
 
 === layout: two-panels
 
-# *The element* [*Carbon*]{underline=true}
+# *The Element* [*Carbon*]{underline=true}
 
 @left
 
-![Slide image 28](assets/lect02b-ch02-elements/image_028.png)
+![Carbon atom model shows six protons, six neutrons, and six electrons arranged in shells](assets/lect02b-ch02-elements/image_028.png)
 
 @right
 
@@ -575,11 +511,11 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 === layout: two-panels
 
-# *The element* [*Nitrogen*]{underline=true}
+# *The Element* [*Nitrogen*]{underline=true}
 
 @left
 
-![Slide image 29](assets/lect02b-ch02-elements/image_029.png)
+![Nitrogen atom model shows seven protons, seven neutrons, and seven electrons in two shells](assets/lect02b-ch02-elements/image_029.png)
 
 @right
 
@@ -590,11 +526,11 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 === layout: two-panels
 
-# *The element* [*Oxygen*]{underline=true}
+# *The Element* [*Oxygen*]{underline=true}
 
 @left
 
-![Slide image 30](assets/lect02b-ch02-elements/image_030.png)
+![Oxygen atom model shows eight protons, eight neutrons, and eight electrons in two shells](assets/lect02b-ch02-elements/image_030.png)
 
 @right
 
@@ -607,7 +543,7 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 === layout: one-plus-two-panels
 
-# *The element* [*Hydrogen*]{underline=true}
+# *The Element* [*Hydrogen*]{underline=true}
 
 @left
 
@@ -619,11 +555,11 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @top-right
 
-![Slide image 31](assets/lect02b-ch02-elements/image_031.png)
+![Hydrogen atom model shows one proton and one electron](assets/lect02b-ch02-elements/image_031.png)
 
 @bottom-right
 
-![Slide image 31](assets/lect02b-ch02-elements/image_019.png)
+![Glass of water contains ice cubes](assets/lect02b-ch02-elements/image_019.png)
 
 === layout: section
 
@@ -631,12 +567,11 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 === layout: section
 
-# Can you name the four types of atomic attraction?
+# Can You Name The Four Types Of Atomic Attraction?
 
 === layout: two-panels
-@replaceme
 
-# *Intermolecular bonding*
+# *Intermolecular Bonding*
 
 @left
 
@@ -644,7 +579,7 @@ Native reconstruction needed: 28 positioned diagram labels.
   - Covalent, both polar and non-polar
   - Ionic
   - Hydrogen
-- Other attractive forces
+- Another attraction
   - Van der Waals
 
 @right
@@ -660,13 +595,15 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 # Covalent Bonds
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Covalent Bonds*
 
-@body
+@left
 
-![Slide image 32](assets/lect02b-ch02-elements/image_032.jpg)
+![Oxygen and two hydrogen atoms combine in a diagram to form a water molecule](assets/lect02b-ch02-elements/image_032.jpg)
+
+@right
 
 - Hydrogen and Oxygen [SHARE]{underline=true} the electrons
 
@@ -679,64 +616,46 @@ Native reconstruction needed: 28 positioned diagram labels.
 - A covalent bond is the sharing of a pair of valence electrons by two atoms
 - In a covalent bond, the shared electrons count as part of each atom&#8217;s valence shell
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# Figure 2.9-1
+# Two Hydrogen Atoms
 
-@body
+@left
 
-![Slide image 33](assets/lect02b-ch02-elements/image_033.jpg)
+![Two labeled hydrogen atoms with positive protons and diffuse electron clouds](assets/lect02b-ch02-elements/figure-hydrogen-atoms.svg)
+
+@right
+
+- *Hydrogen atoms (2 H)*
+- Each proton has a positive charge, shown by the plus signs.
+
+=== layout: two-panels
+
+# Shared Electrons
+
+@left
+
+![Hydrogen atoms and the overlap of their electron clouds](assets/lect02b-ch02-elements/figure-hydrogen-sharing.svg)
+
+@right
+
+- *Hydrogen atoms (2 H)*
+- Each atom contributes one electron to a shared pair.
+
+=== layout: two-panels
+
+# A Hydrogen Molecule
+
+@left
+
+![Two hydrogen atoms forming one molecule with a shared electron cloud](assets/lect02b-ch02-elements/figure-hydrogen-molecule.svg)
+
+@right
 
 - *Hydrogen atoms (2 H)*
 
-- *+*
-
-- *+*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 2.9-2
-
-@body
-
-![Slide image 34](assets/lect02b-ch02-elements/image_034.jpg)
-
-- *Hydrogen atoms (2 H)*
-
-- *+*
-
-- *+*
-
-- *+*
-
-- *+*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 2.9-3
-
-@body
-
-![Slide image 35](assets/lect02b-ch02-elements/image_035.jpg)
-
-- *Hydrogen atoms (2 H)*
-
-- *Hydrogen molecule (H**~2~**)*
-
-- *+*
-
-- *+*
-
-- *+*
-
-- *+*
-
-- *+*
-
-- *+*
+- *Hydrogen molecule (H~2~)*
+- The shared electron pair holds both atoms in one molecule.
 
 === layout: two-panels
 
@@ -750,25 +669,22 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @right
 
-![Slide image 36](assets/lect02b-ch02-elements/image_036.png)
+![Lewis dot diagrams show carbon atoms sharing one, two, or three pairs of electrons](assets/lect02b-ch02-elements/image_036.png)
+
+=== layout: two-panels
+
+# Single And Double Covalent Bonds
+
+@left
+
+![Dot diagrams show hydrogen atoms forming H2 and oxygen atoms forming O2 with shared electron pairs](assets/lect02b-ch02-elements/image_037.jpg)
+
+@right
+
+- H-H shares one electron pair: a single bond forms H~2~.
+- O=O shares two electron pairs: a double bond forms O~2~.
 
 === layout: one-panel
-@replaceme
-
-# Figure 2.UN05
-
-@body
-
-![Slide image 37](assets/lect02b-ch02-elements/image_037.jpg)
-
-- *Single*
-- *covalent bond*
-
-- *Double*
-- *covalent bond*
-
-=== layout: one-panel
-@replaceme
 
 
 @body
@@ -790,11 +706,11 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @right
 
-![Slide image 38](assets/lect02b-ch02-elements/image_038.png)
+![Electronegativity table ranks fluorine highest and francium lowest among the listed elements](assets/lect02b-ch02-elements/image_038.png)
 
 === layout: section
 
-# What are the two types of covalent bonds? those based on electronegativity?
+# What Two Types Of Covalent Bonds Depend On Electronegativity?
 
 === layout: two-panels
 
@@ -802,7 +718,7 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @left
 
-![Slide image 39](assets/lect02b-ch02-elements/image_039.png)
+![Two diagrams contrast an evenly shaded H-H pair with a shaded H-Cl pair](assets/lect02b-ch02-elements/image_039.png)
 
 @right
 
@@ -829,23 +745,27 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 => appear
 
-![Slide image 40](assets/lect02b-ch02-elements/image_040.png)
+![Three atom-shell drawings place carbon between oxygen atoms, with electron dots between neighboring atoms](assets/lect02b-ch02-elements/image_040.png)
 
-![Slide image 41](assets/lect02b-ch02-elements/image_041.png)
+![Three particle diagrams show Cl-Cl, H-Cl, and Na-Cl with electron dots and charge markers](assets/lect02b-ch02-elements/image_041.png)
 
 @speaker-notes
 
 Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar. Carbon dioxide has polar C=O bonds, but the molecule is nonpolar overall because its linear shape makes the bond dipoles cancel.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Four rows compare hydrogen, oxygen, water, and methane as formulas, electron distributions, Lewis and structural formulas, and space-filling models](assets/lect02b-ch02-elements/molecular-representations.svg)
 
-![Slide image 42](assets/lect02b-ch02-elements/image_042.jpg)
+@caption
 
-Native reconstruction needed: 20 positioned diagram labels.
+Why does O~2~ use two lines between O atoms while H~2~ uses one?
+
+@speaker-notes
+
+Read across the first two rows. Hydrogen shares one electron pair, shown as one line in H-H; oxygen shares two pairs, shown as two lines in O=O. Each hydrogen fills its first shell with one shared pair, while each oxygen shares two pairs as part of completing its outer shell. The lower water and methane rows repeat the same representations for molecules with three and five atoms. The rightmost space-filling models show the relative occupied volume of each molecule.
 
 === layout: section
 
@@ -858,83 +778,51 @@ Native reconstruction needed: 20 positioned diagram labels.
 @body
 
 - Atoms sometimes strip electrons from their bonding partners
-- An example is the transfer of an electron from sodium to chloride
-- After the transfer of an electron, both atoms have charges
+- In one example, a sodium atom transfers an electron to a chlorine atom.
+- After transfer, both particles are ions with electrical charges.
 - A charged atom (or molecule) is called an *ion*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# Figure 2.12-1
+# Sodium And Chlorine Atoms
 
-@body
+@left
 
-![Slide image 43](assets/lect02b-ch02-elements/image_043.jpg)
+![Sodium's outer electron moving toward a chlorine atom](assets/lect02b-ch02-elements/image_043.jpg)
 
-- *Na*
+@right
 
-- *Cl*
+- A neutral sodium atom has one outer-shell electron.
+- A neutral chlorine atom has seven outer-shell electrons.
+- The red electron and arrow show the electron-transfer direction.
 
-- *Na Sodium atom*
+=== layout: two-panels
 
-- *Cl*
-- *Chlorine atom*
+# Electron Transfer Forms Ions
 
-=== layout: one-panel
-@replaceme
+@left
 
-# Figure 2.UN06
+![Electron transfer and ion formation for sodium and chlorine](assets/lect02b-ch02-elements/image_044.jpg)
 
-@body
+@right
 
-![Slide image 44](assets/lect02b-ch02-elements/image_044.jpg)
+- Sodium loses one electron and becomes Na^+^, a positively charged *cation*.
+- Chlorine gains that electron and becomes Cl^-^, a negatively charged *anion*.
+- The opposite charges attract; the ionic bond is the attraction between the ions.
 
-- *Ionic bond*
+=== layout: two-panels
 
-- *Electron*
-- *transfer*
-- *forms ions*
+# Ions And Ionic Compounds
 
-- *Na**^+^*
-- *Sodium ion*
-- *(a cation)*
+@left
 
-- *Cl**^&#8722;^*
-- *Chloride ion*
-- *(a anion)*
+![Sodium chloride shown as ions in a crystal and as table salt](assets/lect02b-ch02-elements/image_045.jpg)
 
-- *Cl*
+@right
 
-- *Na*
-
-- *Cl*
-
-- *Na*
-
-- *Cl*
-- *Chlorine atom*
-
-- *Na*
-- *Sodium atom*
-
-- *+*
-
-- *&#8722;*
-
-=== layout: one-panel
-@replaceme
-
-# *Ionic Bonds*
-
-@body
-
-- Many ions in the human body, including calcium (Ca^2+^), sodium (Na^+^), potassium (K^+^), hydrogen (H^+^), phosphate (PO~4~ ^3&#8211;^), bicarbonate (HCO~3~^&#8211;^), chloride (Cl^&#8211;^), and hydroxide (OH^&#8211;^), can form ionic bonds
-
-![Slide image 45](assets/lect02b-ch02-elements/image_045.jpg)
-
-- Sodium [DONATES]{underline=true} its extra electron to Chloride
-- Sodium then becomes positively charged and Chloride is negatively charged.
-- The charge attracts them to one another
+- Common biological ions include Ca^2+^, Na^+^, K^+^, H^+^, PO~4~^3-^, HCO~3~^-^, Cl^-^, and OH^-^.
+- Sodium donates an electron to a chlorine atom; sodium becomes positive and chlorine becomes negative.
+- Opposite charges attract. Ionic compounds, or *salts*, often form crystals.
 
 === layout: one-panel
 
@@ -947,18 +835,18 @@ Native reconstruction needed: 20 positioned diagram labels.
 - Compounds formed by ionic bonds are called *ionic compounds*, or *salts*
   - Salts, such as sodium chloride (table salt),  are often found in nature as crystals
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# Figure 2.13
+# An Ionic Crystal
 
-@body
+@left
 
-![Slide image 46](assets/lect02b-ch02-elements/image_046.jpg)
+![Sodium chloride crystal and repeating ion lattice](assets/lect02b-ch02-elements/image_046.jpg)
 
-- *Na**^+^*
+@right
 
-- *Cl**^-^*
+- Sodium chloride crystals contain a repeating arrangement of Na^+^ and Cl^-^ ions.
+- The crystal is an ionic lattice, not a set of separate NaCl molecules.
 
 === layout: section
 
@@ -979,7 +867,7 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 @left
 
-![Slide image 47](assets/lect02b-ch02-elements/image_047.png)
+![Water molecule diagrams show dotted attractions between one molecule's hydrogen and another's oxygen](assets/lect02b-ch02-elements/image_047.png)
 
 @right
 
@@ -987,43 +875,27 @@ Native reconstruction needed: 20 positioned diagram labels.
 - The slight positive charge of the hydrogen atom can form weak attractive bonds with adjacent slightly negative atoms in other compounds
 - Hydrogen bonds join the two strands of DNA and help shape proteins
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# Figure 2.14
+# Hydrogen Bonds Between Molecules
+
+@left
+
+![A dotted hydrogen bond between water and ammonia](assets/lect02b-ch02-elements/image_048.jpg)
+
+@right
+
+- The solid O-H and N-H lines are covalent bonds within their molecules.
+- The dotted line is a hydrogen bond between molecules: a partially positive H is attracted to a partially negative N or O.
+- In this example, water's O-H group points toward the nitrogen atom in ammonia.
+
+=== layout: one-panel
+
+# *Hydrogen Bonding*
 
 @body
 
-![Slide image 48](assets/lect02b-ch02-elements/image_048.jpg)
-
-- *Water (H**~2~**O)*
-
-- *Ammonia (NH**~3~**)*
-
-- *Hydrogen bond*
-
-- *d+*
-
-- *d-*
-
-- *d+*
-
-- *d+*
-
-- *d+*
-
-- *d+*
-
-- *d-*
-
-=== layout: one-panel
-@replaceme
-
-# *Hydrogen bonding*
-
-@body
-
-![Slide image 49](assets/lect02b-ch02-elements/image_049.jpg)
+![Rows show dotted attractions between hydrogen-bearing groups and nitrogen or oxygen atoms](assets/lect02b-ch02-elements/image_049.jpg)
 
 === layout: section
 
@@ -1040,11 +912,11 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 === layout: one-panel
 
-# Figure 2.UN02
+# Temporary Dipoles Attract Nearby Particles
 
 @body
 
-![Slide image 50](assets/lect02b-ch02-elements/image_050.jpg)
+![Gecko toe pads press against a textured glass-like surface in a close-up photograph](assets/lect02b-ch02-elements/image_050.jpg)
 
 === layout: two-panels
 
@@ -1058,14 +930,49 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 @right
 
-![Slide image 51](assets/lect02b-ch02-elements/image_051.jpg)
+![Gecko clings upside down from a narrow bar against a bright green background](assets/lect02b-ch02-elements/image_051.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 52](assets/lect02b-ch02-elements/image_052.jpg)
+![Close-up shows gecko toes spread across a textured surface](assets/lect02b-ch02-elements/image_052.jpg)
+
+=== layout: one-panel
+
+# Within One Molecule Or Between Particles?
+
+@body
+
+- Classify each connection and give one reason. 90 seconds.
+  - O-H within one water molecule
+  - C-C within ethane (C~2~H~6~)
+  - Na^+^ attracted to Cl^-^ in a salt crystal
+  - O-H &middot;&middot;&middot;&middot; O between two water molecules
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Have students record and commit their first answers on paper (90 seconds), compare particles and connections with a partner (60 seconds), then revise and mark one change (30 seconds). Emphasize that O-H within one water molecule is covalent, while the dotted attraction joins two molecules. A salt crystal is an ionic lattice, not a set of NaCl molecules. Invite a pair to explain one revision before showing the feedback.
+
+=== layout: two-panels
+
+# Feedback: Identify The Particles First
+
+@left
+
+- Within one water molecule, O-H is *polar covalent*: oxygen and hydrogen share electrons unequally.
+- Within ethane, C-C is *nonpolar covalent*: the atoms share electrons.
+
+@right
+
+- Between Na^+^ and Cl^-^ ions in a salt crystal, the attraction is *ionic*.
+- Between water molecules, O-H &middot;&middot;&middot;&middot; O is a *hydrogen bond*. The dots mark an attraction between molecules, not a second covalent bond.
+- Van der Waals interactions are also between nearby particles, but they arise from temporary or induced charge differences.
 
 === layout: section
 
@@ -1081,33 +988,47 @@ Native reconstruction needed: 20 positioned diagram labels.
 - A molecule&#8217;s shape is determined by the positions of its atoms&#8217; orbitals
 - In a covalent bond, the _s_ and _p_ orbitals may hybridize, creating specific molecular shapes
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Water and methane compared using space-filling, ball-and-stick, and hybrid-orbital models](assets/lect02b-ch02-elements/water-methane-models.svg)
 
-![Slide image 53](assets/lect02b-ch02-elements/image_053.jpg)
+@caption
 
-Native reconstruction needed: 23 positioned diagram labels.
+Which marks in the water row suggest why its atoms are bent?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Compare each molecule across the three columns. The space-filling models emphasize occupied volume. The ball-and-stick water model shows the 104.5 degree H-O-H angle; the hybrid-orbital model also marks two unbonded electron pairs on oxygen, which help explain the bent arrangement. Methane has four C-H bonds around carbon in a tetrahedral arrangement, shown by the tetrahedron in the ball-and-stick and hybrid-orbital models.
 
-@body
+=== layout: big-image
 
-![Slide image 54](assets/lect02b-ch02-elements/image_054.jpg)
+@image
 
-Native reconstruction needed: 14 positioned diagram labels.
+![Natural endorphin and morphine structures, with boxed regions and both molecules shown binding to endorphin receptors in a brain-cell membrane](assets/lect02b-ch02-elements/endorphin-morphine-receptor.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
+What do the boxed regions help explain about different molecules fitting the same receptor?
 
-@body
+@speaker-notes
 
-![Slide image 55](assets/lect02b-ch02-elements/image_055.png)
+The upper comparison shows that natural endorphin and morphine have different overall structures and atom compositions. The key maps carbon to black, hydrogen to white, nitrogen to blue, sulfur to yellow, and oxygen to red. The boxes highlight regions with a similar shape, which can help explain how both molecules fit the same endorphin receptor. In the lower panel, each molecule is shown at an endorphin receptor in a brain-cell membrane. The molecules are not identical; the figure connects a shared shape feature with receptor fit.
+
+=== layout: two-panels
+
+# Morphine And Fentanyl Share A Binding Feature
+
+@left
+
+![Chemical structures of morphine and fentanyl with arrows marking nitrogen atoms](assets/lect02b-ch02-elements/image_055.png)
+
+@right
+
+- The arrows point to nitrogen atoms in both molecules.
+- The molecules have different overall structures, yet both can bind opioid receptors.
+- A shared feature can matter even when two molecules are not identical.
 
 === layout: section
 
@@ -1115,7 +1036,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 === layout: one-panel
 
-# *Chemical reactions make and break chemical bonds*
+# *Chemical Reactions Make And Break Chemical Bonds*
 
 @body
 
@@ -1124,63 +1045,55 @@ Native reconstruction needed: 14 positioned diagram labels.
 - The final molecules of a chemical reaction are called *products*
 
 === layout: one-panel
-@replaceme
 
-# *Figure 2.UN02*
+# *Reactants Become Products*
 
 @body
 
-![Slide image 56](assets/lect02b-ch02-elements/image_056.jpg)
+Reactants: 2 H~2~ + O~2~ -> products: 2 H~2~O.
 
-- *Reactants*
+![Atom counts in the reaction forming water](assets/lect02b-ch02-elements/water-count.drawn.svg)
 
-- *Reaction*
+Count the H and O atoms on each side.
 
-- *Products*
+=> appear
+Four H atoms and two O atoms appear on each side; their bonds change, but the atoms are not created or lost.
 
-- *2 H**~2~*
+@speaker-notes
 
-- *2 H**~2~**O*
-
-- *O**~2~*
-
-- *+*
+Give students 20 seconds to count the labeled H and O atoms on each side before revealing the counts. Then explain that the atoms are conserved as bonds break and form.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
 - Photosynthesis is an important chemical reaction
 - Sunlight powers the conversion of carbon dioxide and water to glucose and oxygen
-  - 6 CO~2~ + 6 H~2~0 &#8594; C~6~H~12~O~6~ + 6 O~2~
+  - 6 CO~2~ + 6 H~2~O &#8594; C~6~H~12~O~6~ + 6 O~2~
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- All chemical reactions are reversible\: products of the forward reaction become reactants for the reverse reaction
-- *Chemical equilibrium* is reached when the forward and reverse reaction rates are equal
+- Many chemical reactions can proceed in either direction under suitable conditions.
+- *Chemical equilibrium* is reached when the forward and reverse reaction rates are equal.
 
 === layout: multiple-choice
 
 @question
 
-A patient is diagnosed with anemia resulting from iron deficiency. What is the best way to supplement the patient&#8217;s diet with iron?
+A historical iron-deficiency example: which choice names a plant source of nonheme iron?
 
-- A) The patient should add fine metallic iron filings to his morning cereal.
-- B) The patient should periodically suck on rusty nails.
-- C) The patient should cook with a cast-iron skillet and eat vegetables with high iron content, such as spinach.
-- D) The patient should eat more red meat.
+- A) Historical distractor: mix fine metallic iron filings into cereal.
+- B) Historical distractor: suck on rusty nails.
+- C) Cast-iron cookware and spinach, a plant source of nonheme iron.
+- D) Red meat, a source of heme iron.
 
 @answer
 
-[Answer C should increase the uptake of iron into the patient&#8217;s body and red blood cells.]{color=red}
-
-[Answer D may also help, but may have other undesirable effects]{color=red}
+[C: spinach is a plant source of nonheme iron.]{color=red}
 
 === layout: one-panel
 
@@ -1215,38 +1128,30 @@ A patient is diagnosed with anemia resulting from iron deficiency. What is the b
 # Summary
 
 === layout: two-panels
-@replaceme
 
-# *Chapter 2-4 Material*
+# *OpenStax Chapter 2 Roadmap*
 
 @left
 
-- Chapter 2
-  - 4 Elements of Life
-  - 3 Subatomic particles
-  - Compounds and Isotopes
-  - 3 Types of Chemical Bonds & a Force
-  - Periodic table
-  - Molecular shape
-- Chapter 3
-  - Properties of Water
-  - Hydrogen bonding
-  - Hydrophobic and hydrophilic
-  - Solute, solvent, and solution
-  - pH and buffers
+- 2.1 Atoms, isotopes, ions, molecules, and bonds: essential elements; atomic structure and periodic table; tracers; covalent, ionic, hydrogen bonds; van der Waals; shape; reactions
+- 2.2 Water: polarity; hydrogen bonds; hydrophilic and hydrophobic substances; solutes, solvents, solutions; pH and buffers
 
 @right
 
-- Chapter 4
-  - Organic compounds
-  - Carbon chains
-  - Structural Isomers
-  - Geometric Isomers
-  - Enantiomers
-  - 7 Chemical functional groups
-  - ATP as energy
+- 2.3 Carbon: organic compounds and chains; structural and geometric isomers; enantiomers; functional groups; ATP as energy
+- LECT02B focuses on Section 2.1; LECT02C develops Section 2.2; LECT03C develops Section 2.3.
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- An element is defined by its protons; isotopes differ in neutrons, and ions differ in electrons.
+- Valence electrons help predict an atom's bonding and chemical behavior.
+- Covalent bonds share electrons; ionic attractions join oppositely charged ions; hydrogen bonds and van der Waals interactions act between nearby particles.
+- Chemical reactions rearrange atoms as bonds break and form.
+
+=== layout: theend
 
 # THE END

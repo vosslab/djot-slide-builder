@@ -6,11 +6,32 @@ color-theme: genetics
 
 ## RNA Transcription, Part 1
 
-## Chapter 17
+## Chapter 15
 
 ## Dr. Neil Voss
 
 ## April 6, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Identify the template and coding strands from their polarity and the direction of transcription.
+- Predict an RNA sequence from a short DNA template.
+- Explain how transcription begins, elongates, and ends in bacteria and eukaryotes.
+- Compare the main roles of eukaryotic RNA polymerases.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 15.2 and 15.3.
+
+=== layout: section
+
+# From DNA to RNA
+
+## Read the template; build a complementary RNA
 
 === layout: one-panel
 
@@ -18,7 +39,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect19c-rna_transcription/image_001.png)
+![RNA polymerase holds separated DNA strands as a new RNA strand extends from the template](assets/lect19c-rna_transcription/image_001.png)
 
 === layout: two-panels
 
@@ -33,39 +54,62 @@ color-theme: genetics
 
 @right
 
-![Slide image 2](assets/lect19c-rna_transcription/image_002.png)
+![A DNA segment is copied into a matching RNA transcript in a three-stage hand-drawn diagram](assets/lect19c-rna_transcription/image_002.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 3](assets/lect19c-rna_transcription/image_003.jpg)
+![Aligned DNA coding and template strands are compared with the resulting RNA transcript](assets/lect19c-rna_transcription/image_003.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 4](assets/lect19c-rna_transcription/image_004.jpg)
+![Colored DNA strands align with an RNA transcript beneath them](assets/lect19c-rna_transcription/image_004.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 5](assets/lect19c-rna_transcription/image_005.jpg)
+![Several genes on two DNA strands have transcription arrows pointing in opposite directions](assets/lect19c-rna_transcription/image_005.jpg)
 
-=== layout: one-panel
+=== layout: two-panels
 
 
-@body
+@left
 
 - Only one of the strands of DNA is copied in any given transcribed region.
   - (But note that the two different strands of the DNA may each be used as templates in different regions of the chromosome.)
   - Note that RNA, like DNA, is synthesized in the 5&prime; to 3&prime; direction.
 
-![Slide image 6](assets/lect19c-rna_transcription/image_006.png)
+@right
+
+![Two RNA polymerases move in opposite directions along separate genes as DNA unwinds and rewinds](assets/lect19c-rna_transcription/image_006.png)
+
+=== layout: one-panel
+
+# Practice: Follow Strand Polarity
+
+@body
+
+DNA strands (promoter at left; RNA polymerase moves right):
+
+- Top: 5&prime;-A C T G-3&prime;
+- Bottom: 3&prime;-T G A C-5&prime;
+
+On paper, identify the template strand and write the RNA 5&prime; to 3&prime;. Commit individually in 2 minutes; then compare reasoning with a partner for 2 minutes and revise in 1 minute. Keep your first choice visible to show whether polarity reasoning changes.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask students to mark the direction they read the template and write the RNA before talking. Listen for polarity-based reasoning, not only a correct sequence. After the pair comparison, ask what was revised and why.
 
 === layout: one-panel
 
@@ -101,28 +145,30 @@ color-theme: genetics
 - [Coding DNA\: 5&prime;-C G G , T G C , A T A , G T C-3&prime;]{color=red}
 - [mRNA\: 5&prime;-C G G , U G C , A U A , G U C-3&prime;]{color=red}
 
+=== layout: one-panel
+
+# Feedback: Follow Strand Polarity
+
+@body
+
+- The bottom strand is the template because it runs 3&prime; to 5&prime; in the direction RNA polymerase moves.
+- Read the template T G A C and pair RNA bases antiparallel: A C U G.
+- Write the RNA product 5&prime;-A C U G-3&prime;.
+- The coding strand is the top strand; its 5&prime; to 3&prime; sequence matches the RNA except DNA T is RNA U.
+
 === layout: two-panels
-@replaceme
 
 # *Strand Clarification*
 
 @left
 
-- Template Strand
-  - used as a template for transcription
-- Noncoding Strand
-- / Antisense Strand
-  - sequence is complementary to transcribed RNA
-- Read 3&prime; to 5&prime;
+- Template (noncoding, antisense) DNA is read 3&#8242; to 5&#8242;.
+- RNA pairs with the template and is made antiparallel, 5&#8242; to 3&#8242;.
 
 @right
 
-- Non-template Strand
-  - strand is not used in transcription
-- Coding Strand
-- / Sense Strand
-  - sequence is identical to transcribed RNA
-- Read 5&prime; to 3&prime;
+- Non-template (coding, sense) DNA is written 5&#8242; to 3&#8242;.
+- Its sequence matches the RNA except DNA T replaces RNA U.
 
 === layout: multiple-choice
 
@@ -150,31 +196,23 @@ Which one of the following is NOT the final product of a gene?
 
 @right
 
-![Slide image 7](assets/lect19c-rna_transcription/image_007.png)
+![A branched RNA molecule is drawn with many labeled stems and loops in different colors](assets/lect19c-rna_transcription/image_007.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Two Types of Genes*
+# Two Types of Genes
 
-@body
+@left
 
-- Genes may be subdivided into two major groups\:
-  - (1) those whose final product is an RNA molecule
-  - (2) those whose final product is protein.
-- In the protein case, the RNA transcript acts as an intermediary and a further step converts the information carried by the RNA to protein.
-  - The type of RNA molecule that carries genetic information encoding a protein is known as messenger RNA, or mRNA.
-- Since the great majority of genes encode proteins, we will deal with these first.
+- Genes end in an RNA or protein product.
+- RNA genes: transcription makes the final RNA product.
+- Protein-coding genes: mRNA carries DNA information to translation; most genes encode proteins, so we focus here.
 
-- DNA
+@right
 
-- final
-- product
-- RNA
+- RNA gene: DNA -> final product RNA
+- Protein-coding gene: DNA -> mRNA -> polypeptide
 
-- mRNA
-
-- polypeptide
 
 === layout: two-panels
 
@@ -182,138 +220,104 @@ Which one of the following is NOT the final product of a gene?
 
 @left
 
-- Although there are many different molecules of mRNA, each is only present in relatively few copies.
-  - In Escherichia coli (E. coli) there is an average of 3-&#1113088;4 copies each of about 400 different mRNAs.
-- In contrast, there are many copies of rRNA and tRNA.
-  - For example, E. coli contains 10&#1113088;,000-20,000 ribosomes, each possessing one copy of each rRNA.
-- rRNA thus accounts for about 80% of the total RNA and tRNA for 14-&#1113088;15%.
-  - The mRNA only makes up 4-&#1113088;5% by weight of the RNA.
+- *E. coli* averages 3-4 copies of each of ~400 mRNAs.
+- It has 10,000-20,000 ribosomes, each with one copy of each rRNA; rRNA and tRNA are abundant.
+- By RNA mass: rRNA ~80%, tRNA 14-15%, mRNA 4-5%.
 
 @right
 
-![Slide image 8](assets/lect19c-rna_transcription/image_008.png)
+![RNA mass pie chart shows mostly rRNA, followed by tRNA, with smaller portions for mRNA, lncRNA and other noncoding RNA.](assets/lect19c-rna_transcription/image_008.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect19c-rna_transcription/image_009.png)
+![A flowchart sorts noncoding RNAs into small and long groups with multiple subtypes](assets/lect19c-rna_transcription/image_009.png)
 
 === layout: section
 
 # *RNA polymerase*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Transcription Unit
 
-@body
+@left
 
-![Slide image 10](assets/lect19c-rna_transcription/image_010.jpg)
+![A promoter, DNA strands, RNA polymerase, and growing transcript are shown in a transcription unit](assets/lect19c-rna_transcription/image_010.jpg)
 
-- *Transcription unit*
+@right
 
-- *Promoter*
+- Transcription unit
+- Promoter and RNA polymerase
+- RNA transcript
+- Template strand of DNA
+- DNA strand ends: top 5&prime; to 3&prime;; bottom 3&prime; to 5&prime;
 
-- *RNA transcript*
+=== layout: two-panels
 
-- *RNA polymerase*
+# Elongation
 
-- *Template strand*
-- *of DNA*
+@left
 
-- *5&prime;*
+![RNA polymerase surrounds separated DNA strands and a growing RNA strand during elongation](assets/lect19c-rna_transcription/image_011.jpg)
 
-- *5&prime;*
+@right
 
-- *5&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 11](assets/lect19c-rna_transcription/image_011.jpg)
-
-- *Elongation*
-
-- *RNA*
-- *polymerase*
-
-- *Nontemplate*
-- *strand of DNA*
-
-- *RNA nucleotides*
-
-- 3&prime; end
-
-- *Direction of*
-- *transcription*
-- *(&#8220;downstream&#8221;)*
-
-- *Template*
-- *strand of DNA*
-
-- *Newly made*
-- *RNA*
-
-- 3&prime;
-
-- 5&prime;
-
-- 5&prime;
+- Elongation complex and RNA polymerase
+- Nontemplate and template DNA strands
+- Incoming RNA nucleotides; newly made RNA
+- The 3&prime; end of RNA is extended
+- Direction of transcription is downstream
+- DNA strands run antiparallel; RNA is made 5&prime; to 3&prime;
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect19c-rna_transcription/image_012.png)
+![A colored molecular model shows RNA polymerase wrapped around DNA with an RNA strand emerging](assets/lect19c-rna_transcription/image_012.png)
+
+=== layout: two-panels
+
+# Types of RNA Polymerase
+
+@left
+
+- In mammals, RNA polymerase I makes 45S pre-rRNA, processed into the 28S, 18S, and 5.8S rRNAs, major ribosome components.
+- [*RNA polymerase II*]{color=red underline=true} makes protein-coding pre-mRNAs, most snRNAs, and microRNAs; it is most studied.
+
+@right
+
+- In the nucleus, RNA polymerase III makes precursors for tRNAs, 5S rRNA, and some small RNAs.
+- Plants also have RNA polymerases IV and V, which make RNAs involved in RNA-interference pathways.
+- Mitochondria and chloroplasts have other RNA polymerases; RNA-dependent RNA polymerases also participate in RNA interference.
 
 === layout: one-panel
-@replaceme
 
-# *Types of RNA polymerase*
+# Eukaryotic RNA Polymerase Products
 
 @body
 
-- Eukaryotes have several types of RNA polymerase, characterized by the type of RNA they synthesize\:
-  - RNA polymerase I &#8211; synthesizes a pre-rRNA 45S, which matures into 28S, 18S and 5.8S rRNAs which will form the major RNA sections of the ribosome.
-  - [*\*\* RNA polymerase II \*\**]{color=red underline=true} &#8211; synthesizes precursors of mRNAs and most snRNA and microRNAs. This is the most studied type.
-  - RNA polymerase III &#8211; synthesizes tRNAs, rRNA 5S and other small RNAs found in the nucleus and cytosol
-  - RNA polymerase IV and V &#8211;  synthesizes RNAs involved in siRNA in plants
-- There are other RNA polymerase types in mitochondria and chloroplasts. And there are RNA-dependent RNA polymerases involved in RNA interference.
+![Eukaryotic RNA polymerases: location, products, and alpha-amanitin effects](assets/lect19c-rna_transcription/polymerase_table.svg)
+
+@citation
+
+Copyright 2012 W. H. Freeman and Company.
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 13](assets/lect19c-rna_transcription/image_013.jpg)
-
-=== layout: one-panel
-@replaceme
 
 # *Molecular Components of Transcription*
 
 @body
 
-- RNA synthesis is catalyzed by *RNA polymerase*, which pries the DNA strands apart and hooks together the RNA nucleotides
-- RNA synthesis follows the same base-pairing rules as DNA, except [*uracil substitutes for thymine*]{underline=true}
-- The DNA sequence where RNA polymerase attaches is called the *promoter*
-  - in bacteria, the sequence signaling the end of transcription is called the *terminator*
+- *RNA polymerase* separates the DNA strands locally and joins RNA nucleotides complementary to the template strand; it extends RNA at the 3&prime; end, so RNA is made 5&prime; to 3&prime;.
+- RNA follows the same base-pairing rules as DNA, except [*uracil pairs where thymine would*]{underline=true}.
+- A *promoter* is a DNA sequence that signals where transcription begins. In bacteria, RNA polymerase recognizes and binds the promoter; in eukaryotes, transcription factors bind the promoter and recruit RNA polymerase.
+- In bacteria, a *terminator* is a DNA sequence that signals the end of transcription.
 
 === layout: one-panel
-@replaceme
 
 # *Synthesis of an RNA Transcript*
 
@@ -323,76 +327,73 @@ Which one of the following is NOT the final product of a gene?
   - Initiation
   - Elongation
   - Termination
+- Sketch a horizontal DNA segment with the promoter at the left and the lower template strand running 3&prime; (left) to 5&prime; (right). Mark where transcription starts relative to the promoter and add an arrow showing which way RNA polymerase travels. Commit your prediction before advancing.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
-# Figure 17.7-1
+Expected sketch: mark the start point just to the right of the promoter, then draw the RNA polymerase arrow to the right. The lower DNA strand is the template, read 3&prime; to 5&prime; in that direction; RNA is synthesized 5&prime; to 3&prime;.
 
-@body
+=== layout: big-image
 
-![Slide image 14](assets/lect19c-rna_transcription/image_014.jpg)
+@image
 
-- *Promoter*
+![Promoter, transcription unit, start point, and DNA strand orientation](assets/lect19c-rna_transcription/figure_promoter.svg)
 
-- *RNA polymerase*
+@caption
 
-- *Start point*
+The promoter is where RNA polymerase binds. The lower DNA strand is the template; it runs 3' to 5' toward the start point.
 
-- *DNA*
+@citation
 
-- *5&#61602;*
-
-- *3&#61602;*
-
-- *Transcription unit*
-
-- *3&#61602;*
-
-- *5&#61602;*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.7-2
-
-@body
-
-![Slide image 15](assets/lect19c-rna_transcription/image_015.jpg)
-
-Native reconstruction needed: 19 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.7-3
-
-@body
-
-![Slide image 16](assets/lect19c-rna_transcription/image_016.jpg)
-
-Native reconstruction needed: 29 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.7-4
-
-@body
-
-![Slide image 17](assets/lect19c-rna_transcription/image_017.jpg)
-
-Native reconstruction needed: 39 positioned diagram labels.
+Copyright 2011 Pearson Education, Inc.
 
 === layout: one-panel
 
+# Initiation: RNA Begins
 
 @body
+
+![Transcription initiation](assets/lect19c-rna_transcription/figure_initiation.svg)
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+=== layout: one-panel
+
+# Elongation: RNA Extends
+
+@body
+
+![Transcription elongation](assets/lect19c-rna_transcription/figure_elongation.svg)
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+=== layout: one-panel
+
+# Transcription: Initiation to Termination
+
+@body
+
+![Transcription termination](assets/lect19c-rna_transcription/figure_termination.svg)
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+=== layout: two-panels
+
+
+@left
 
 - In bacteria, clusters of related genes, known as [*operons*]{color=red}, on the chromosome and are transcribed together to give a single mRNA with multiple ORFs, which is called polycistronic mRNA.
   - a single bacterial mRNA molecule may encode several proteins, usually with related functions, such as the enzymes that oversee the successive steps in a metabolic pathway.
 
-![Slide image 18](assets/lect19c-rna_transcription/image_018.png)
+@right
+
+![One bacterial mRNA diagram shows several coding regions and separate protein products](assets/lect19c-rna_transcription/image_018.png)
 
 === layout: two-panels
 
@@ -405,47 +406,45 @@ Native reconstruction needed: 39 positioned diagram labels.
 
 @right
 
-![Slide image 19](assets/lect19c-rna_transcription/image_019.png)
+![A two-column infographic contrasts prokaryotic and eukaryotic RNA polymerases](assets/lect19c-rna_transcription/image_019.png)
 
 === layout: section
 
 # Transcription Initiation
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 20](assets/lect19c-rna_transcription/image_020.jpg)
+![Bacterial transcription initiation](assets/lect19c-rna_transcription/figure_prok_initiation.svg)
 
-Native reconstruction needed: 18 positioned diagram labels.
+@citation
 
-- Fig. 17-7a-2
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 21](assets/lect19c-rna_transcription/image_021.jpg)
+![A sigma factor binds above a DNA promoter and the RNA polymerase complex assembles below](assets/lect19c-rna_transcription/image_021.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 22](assets/lect19c-rna_transcription/image_022.jpg)
+![A two-panel diagram shows a closed promoter complex becoming an open complex](assets/lect19c-rna_transcription/image_022.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 23](assets/lect19c-rna_transcription/image_023.jpg)
+![A three-panel diagram follows promoter binding through DNA opening and transcription initiation](assets/lect19c-rna_transcription/image_023.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Binding and Initiation*
 
@@ -454,7 +453,7 @@ Native reconstruction needed: 18 positioned diagram labels.
 - Promoters signal the initiation of RNA synthesis
 - *Transcription factors* mediate the binding of RNA polymerase and the initiation of transcription
 - The completed assembly of transcription factors and RNA polymerase II bound to a promoter is called a *transcription initiation complex*
-- A promoter called a [*`TATA` box*]{underline=true} is crucial in forming the initiation complex in [eukaryotes]{underline=true}
+- A promoter called a [*TATA box*]{underline=true} is crucial in forming the initiation complex in [eukaryotes]{underline=true}
 
 === layout: one-panel
 
@@ -462,116 +461,108 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @body
 
-![Slide image 24](assets/lect19c-rna_transcription/image_024.jpg)
+![A linear bacterial promoter diagram marks two upstream regions and the RNA start site](assets/lect19c-rna_transcription/image_024.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 25](assets/lect19c-rna_transcription/image_025.jpg)
+![A promoter schematic places highlighted regions upstream of the first transcribed base](assets/lect19c-rna_transcription/image_025.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *The &#8211;10 and &#8211;35 Sequences*
+# The -10 and -35 Sequences
 
-@body
+@left
 
-![Slide image 26](assets/lect19c-rna_transcription/image_026.png)
+![RNA polymerase and sigma factor are shown bound to the promoter as the DNA strands separate](assets/lect19c-rna_transcription/image_026.png)
 
-- &#8211;35
+@right
 
-- &#8211;10
+- The RNA polymerase core enzyme carries out RNA synthesis.
+- The sigma subunit helps recognize the promoter.
+- The -10 and -35 sequences are counted upstream from the first transcribed base.
+- The -10 sequence was once called the Pribnow box; that name is now rare.
+- The -35 sequence is another promoter recognition region.
 
-- The [*RNA polymerase core*]{color=#E8A202} enzyme is responsible for RNA synthesis
-- The [*sigma subunit*]{color=#00A933} is largely responsible for recognizing the promoter.
-- There are two special sequences that are found by counting backward approximately 10 and 35 bases, respectively, from the first base that is transcribed.
-- (1) the &#8211;10 sequence
-  - This was originally known as the [Pribnow box]{color=red},but the name is now rarely used.
-- (2) the &#8211;35 sequence
+=== layout: two-panels
 
-=== layout: one-panel
-@replaceme
+# Consensus Sequences of the Promoter
 
-# *Consensus Sequences of the Promotor*
+@left
 
-@body
+![Colored promoter alignments highlight conserved positions across several sequences](assets/lect19c-rna_transcription/image_027.png)
 
-![Slide image 27](assets/lect19c-rna_transcription/image_027.png)
+@right
 
-- The consensus sequence at &#8211;35 is `TTGACA`
-- The consensus sequence at &#8211;10 is `TATAAT`
-- A few highly expressed genes have these exact consensus sequences in their promoters, but the sequences in this region are rarely perfect.
-  - as long as they are wrong by only up to 3 or 4 bases, the sigma subunit will still recognize them.
-- The strength of a promoter depends partly on how closely it matches the ideal consensus sequence
-  - Strong promoters are highly expressed and are often close to consensus.
-  - Promoters further away from the consensus sequence will be expressed only weakly.
+- Consensus: -35 *TTGACA*; -10 *TATAAT*.
+- Few highly expressed genes match both exactly; sigma recognizes sequences with 3-4 differences.
+- A closer match often supports stronger expression; a more distant match tends to support weaker expression.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 28](assets/lect19c-rna_transcription/image_028.jpg)
+![An eukaryotic promoter diagram marks two upstream boxes and the RNA start site](assets/lect19c-rna_transcription/image_028.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 29](assets/lect19c-rna_transcription/image_029.jpg)
+![Rows of letter sequences are aligned around a transcription start marker with selected bases in color](assets/lect19c-rna_transcription/image_029.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 30](assets/lect19c-rna_transcription/image_030.jpg)
+![A sequence comparison table uses colored blocks to mark promoter regions and the initiation site](assets/lect19c-rna_transcription/image_030.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 31](assets/lect19c-rna_transcription/image_031.jpg)
-
-=== layout: one-panel
-@replaceme
-
-# Figure 17.8
-
-@body
-
-![Slide image 32](assets/lect19c-rna_transcription/image_032.jpg)
-
-Native reconstruction needed: 45 positioned diagram labels.
+![A large multicolored protein complex surrounds DNA with two promoter elements labeled](assets/lect19c-rna_transcription/image_031.jpg)
 
 === layout: one-panel
 
+# Eukaryotic Promoter and Initiation Complex
 
 @body
 
-![Slide image 33](assets/lect19c-rna_transcription/image_033.jpg)
+![Eukaryotic promoter and initiation complex](assets/lect19c-rna_transcription/figure_euk_initiation.svg)
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+=== layout: one-panel
+
+
+@body
+
+![A table lists proteins involved in initiation and elongation with subunit counts and functions](assets/lect19c-rna_transcription/image_033.jpg)
 
 === layout: section
 
 # Transcription Elongation
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 34](assets/lect19c-rna_transcription/image_034.jpg)
+![RNA elongation at the open transcription complex](assets/lect19c-rna_transcription/figure_elongation_complex.svg)
 
-Native reconstruction needed: 28 positioned diagram labels.
+@citation
 
-- Fig. 17-7a-3
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
 
 # *Elongation of the RNA Strand*
 
@@ -586,62 +577,68 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @body
 
-![Slide image 35](assets/lect19c-rna_transcription/image_035.jpg)
+![RNA polymerase encloses a locally unwound section of DNA as the double helix passes through](assets/lect19c-rna_transcription/image_035.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 36](assets/lect19c-rna_transcription/image_036.jpg)
+![A schematic shows RNA polymerase with upstream and downstream DNA around an RNA scaffold](assets/lect19c-rna_transcription/image_036.jpg)
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Rate of RNA Polymerase*
 
-@body
+@left
 
 - Synthesis of mRNA is from 5&prime; to 3&prime; and proceeds at about 40 nucleotides per second.
 - This is much slower than DNA replication (\~1,000 bp/sec), but roughly equivalent to the rate of polypeptide synthesis (15 amino acids per second).
 
-![Slide image 37](assets/lect19c-rna_transcription/image_037.png)
+@right
+
+![Two molecular views show RNA polymerase with upstream DNA, downstream DNA, and an RNA scaffold](assets/lect19c-rna_transcription/image_037.png)
 
 === layout: section
 
 # Transcription Drug Action
 
 === layout: one-plus-two-panels
-@replaceme
-
-
 @left
 
-![Slide image 38](assets/lect19c-rna_transcription/image_038.jpg)
+![Two pale mushrooms with white stems grow among leaves and soil](assets/lect19c-rna_transcription/image_038.jpg)
 
 @top-right
 
-![Slide image 39](assets/lect19c-rna_transcription/image_039.png)
+![A line drawing depicts a complex molecule with several linked rings and branches](assets/lect19c-rna_transcription/image_039.png)
 
 @bottom-right
 
-- &#945;-amanitin is a cyclic peptide of eight amino acids
-- possibly the most deadly of all the amatoxins, toxins found in several Amanita mushroom, one being the death cap
-- the death cap mushroom has been introduced to new regions of the world with the cultivation of non-native species of oak, chestnut, and pine.
+- Death caps contain alpha-amanitin, a toxic cyclic peptide.
+- These mushrooms can spread with host trees.
+
+@speaker-notes
+
+Alpha-amanitin is an eight-amino-acid cyclic peptide and one of the most lethal amatoxins; it occurs in several Amanita mushrooms, including death caps.
+Death caps have reached new regions with cultivated non-native oaks, chestnuts, and pines.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 40](assets/lect19c-rna_transcription/image_040.png)
+![A small red molecule is shown beside a large multicolored RNA polymerase model](assets/lect19c-rna_transcription/image_040.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 41](assets/lect19c-rna_transcription/image_041.jpg)
+![Alpha-amanitin bound to RNA polymerase](assets/lect19c-rna_transcription/alpha_amanitin_complex.svg)
+
+@citation
+
+Copyright John Wiley and Sons, Inc. All rights reserved.
 
 === layout: two-plus-one-panels
 
@@ -649,16 +646,16 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @top-left
 
-![Slide image 42](assets/lect19c-rna_transcription/image_042.png)
+![A line drawing shows the ring-rich molecular structure of rifampicin](assets/lect19c-rna_transcription/image_042.png)
 
 @bottom-left
 
-![Slide image 43](assets/lect19c-rna_transcription/image_043.png)
+![A rifampin molecule is illustrated alongside a cartoon of RNA polymerase on DNA](assets/lect19c-rna_transcription/image_043.png)
 
 @right
 
 - Prokaryotic RNA polymerase is inhibited by the well-known antibiotic rifampicin.
-  - Most rifampicin resistant mutations result from single changes in the amino acid sequence of the &#946;-subunit that decrease rifampicin binding.
+  - Most rifampicin-resistant mutations result from a single change in the beta-subunit amino acid sequence that decreases rifampicin binding.
 - Clinically, rifampicin is used to treat tuberculosis and leprosy, in combination with other antibiotics.
 
 === layout: section
@@ -666,7 +663,6 @@ Native reconstruction needed: 28 positioned diagram labels.
 # Transcription Termination
 
 === layout: one-panel
-@replaceme
 
 # *Termination of Transcription*
 
@@ -677,7 +673,6 @@ Native reconstruction needed: 28 positioned diagram labels.
 - In *eukaryotes*, the polymerase continues until it eventually falls off the DNA
 
 === layout: one-panel
-@replaceme
 
 # Bacterial Termination
 
@@ -685,32 +680,34 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 - The mechanisms of termination are *different* in bacteria and eukaryotes
 - In bacteria, the polymerase stops transcription at the end of the terminator
-  - Both the RNA and DNA is then released.
+  - The RNA transcript and polymerase are released, and the DNA strands pair again.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Bacterial Termination*
 
-@body
+@left
 
-![Slide image 44](assets/lect19c-rna_transcription/image_044.png)
+![A bacterial operon diagram connects gene boxes to an RNA strand that folds into a stem loop](assets/lect19c-rna_transcription/image_044.png)
+
+@right
 
 - The intrinsic terminator sequence is an inverted repeat of GC-rich sequence followed by 4 or more adenines.
-- The transcribed RNA forms stem-loop structure at inverted repeats via internal base pairing
+- The transcribed RNA forms a stem-loop at the inverted repeats by internal base pairing.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Terminator Sequence*
 
-@body
+@left
 
-![Slide image 45](assets/lect19c-rna_transcription/image_045.png)
+![Three panels show RNA polymerase transcription, RNA folding, and release at a terminator](assets/lect19c-rna_transcription/image_045.png)
 
-- Just as there is a recognition site at the front of each gene, so there is a special terminator sequence at the end.
-  - The terminator is in the template strand of DNA and consists of two inverted repeats separated by half a dozen bases and followed by a run of adenines (A&#8217;s).
-- Thus, the string of A&#8217;s in the DNA template (antisense) strand gives rise to a run of uracils (U&#8217;s) at the 3&prime; end of the mRNA.
+@right
+
+- A terminator sequence marks the end of transcription.
+- In this example, inverted repeats in the template strand are separated by several bases and followed by adenines.
+- Template-strand A bases produce a run of U bases at the RNA 3&prime; end.
 
 === layout: two-panels
 
@@ -718,34 +715,62 @@ Native reconstruction needed: 28 positioned diagram labels.
 
 @left
 
-  - (1) During transcription, the stem loop of the mRNA destabilizes the interaction of the mRNA with RNA polymerase.
-  - (2) In addition, a string of U&#8217;s paired with a string of A&#8217;s is a very weak structure, and the RNA and DNA fall apart while the RNA polymerase is idling
-- The combination of these two effects creates instability in the complex, ultimately resulting in mRNA and DNA release.
+- During transcription, the mRNA stem-loop destabilizes its interaction with RNA polymerase.
+- The RNA's run of U bases pairs weakly with DNA A bases. Together, these effects destabilize the complex and release the RNA and RNA polymerase.
 
 @right
 
-![Slide image 46](assets/lect19c-rna_transcription/image_046.png)
+![An RNA hairpin forms inside RNA polymerase as the DNA strands and transcript pass through](assets/lect19c-rna_transcription/image_046.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # Eukaryotic Termination
 
-@body
+@left
 
-- The mechanisms of termination are *different* in bacteria and eukaryotes
-- In eukaryotes, the polymerase continues transcription after the pre-mRNA is cleaved from the growing RNA chain; the polymerase eventually falls off the DNA
-  - the polymerase continues for hundreds of nucleotides past the terminator sequence, [*`AAUAAA`*]{color=#008000 underline=true}.
-  - At a point about 10 to 35 nucleotides past this sequence, the pre-mRNA is cut from the enzyme.
+- RNA polymerase II continues transcription after the pre-mRNA is cleaved from the growing RNA chain. It eventually dissociates from DNA.
+- Transcription continues for hundreds of nucleotides beyond the *AAUAAA* polyadenylation signal.
+
+@right
+
+- The pre-mRNA is cut from the enzyme about 10 to 35 nucleotides past this signal.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 47](assets/lect19c-rna_transcription/image_047.jpg)
+![Cleavage and polyadenylation of an RNA transcript](assets/lect19c-rna_transcription/polyadenylation.svg)
 
-=== layout: section
-@replaceme
+@citation
+
+Copyright 2010 W. H. Freeman and Company.
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- RNA polymerase uses one DNA strand as the template for each transcription unit.
+- The polymerase reads template DNA 3&prime; to 5&prime; while synthesizing RNA 5&prime; to 3&prime;.
+- Promoters help position transcription machinery; elongation extends the RNA; termination releases the transcript.
+- Eukaryotic RNA polymerases make different RNA classes, and transcription factors help recruit them to promoters.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Use polarity before pairing bases: template 3&prime; to 5&prime;, RNA 5&prime; to 3&prime;.
+- The RNA is complementary to the template and matches the coding strand except U replaces T.
+- Promoters, polymerases, and termination mechanisms vary, but RNA synthesis follows the same polarity rule.
+
+=== layout: theend
 
 # THE END

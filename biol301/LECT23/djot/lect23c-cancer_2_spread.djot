@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Cancer, Part 2: Spread of Cancer Cells
 
-## Chapter 18
+## Chapters 10 and 16
 
 ## Dr. Neil Voss
 
 ## April 20, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how multiple mutations and tumor-cell variation contribute to cancer progression.
+- Compare localized benign growth with malignant invasion.
+- Trace how cancer cells can travel and establish a secondary tumor.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 === layout: one-panel
 
@@ -35,86 +49,101 @@ color-theme: genetics
 
 @left
 
-- Multiple mutations needed for cancer
-  - One mutation not enough
-  - 6+ mutations for needed cancer
+- Cancer often develops through multiple genetic changes
+  - The changes involved and their number vary among cancers
+  - No universal mutation count defines cancer
   - Incidence increases with age
-- At least one active oncogene and several mutated tumor-suppressor genes
+- Some cancers involve activated oncogenes and changes that disable tumor-suppressor genes
+
+@citation
+
+[National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
 
 @right
 
-![Slide image 1](assets/lect23c-cancer_2_spread/image_001.png)
+![A cell-cycle wheel sits beside a traffic light, with proto-oncogene and tumor-suppressor labels](assets/lect23c-cancer_2_spread/image_001.png)
 
 === layout: two-panels
 
 
 @left
 
-![Slide image 2](assets/lect23c-cancer_2_spread/image_002.png)
+![A line graph stays low at younger ages, then climbs sharply at older ages](assets/lect23c-cancer_2_spread/image_002.png)
 
 @right
 
-![Slide image 3](assets/lect23c-cancer_2_spread/image_003.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 4](assets/lect23c-cancer_2_spread/image_004.jpg)
-
-- *Colon*
-
-- *Colon wall*
-
-- *Normal colon*
-- *epithelial cells*
-
-- Fig. 18-22a
+![A sequence shows mutation accumulation alongside epithelial cell proliferation, ending in a mass extending below the lining](assets/lect23c-cancer_2_spread/image_003.jpg)
 
 === layout: two-panels
 
-# *Immune System vs. Cancer*
-
 @left
 
-- Immune system targets cancer cells
-- Differentiates "non-self" cells
-- Cancer cells display unique antigens
+- Locate the colon in the body inset.
+- The enlargement shows a section of the colon wall.
+- Normal colon epithelial cells form the inner lining.
 
 @right
 
-![Slide image 5](assets/lect23c-cancer_2_spread/image_005.jpg)
+![Body inset locating the colon, with an enlarged view of normal colon epithelial cells](assets/lect23c-cancer_2_spread/image_004.jpg)
+
+@speaker-notes
+
+The body inset locates the colon; the enlargement shows its normal epithelial lining. This is the archived Figure 18-22a image, not the complete multistep model.
 
 === layout: two-panels
 
-# *Immune System vs. Cancer*
+# *What Can a T Cell Recognize?*
 
 @left
 
-- "Successful" cancer cells dodge destruction
-- Some just overpower the immune system
-- Weaker immunity more vulnerable\: elderly, sick
+- Cancers arise from our own cells
+- A killer T cell is an immune cell
+- Its receptor can recognize a protein fragment displayed on a tumor cell's surface
 
 @right
 
-![Slide image 6](assets/lect23c-cancer_2_spread/image_006.png)
+![A magnified image shows several rounded, textured yellow cells clustered together](assets/lect23c-cancer_2_spread/image_005.jpg)
 
-=== layout: one-panel
-@replaceme
+@citation
 
+OpenStax, _Biology 2e_, 42.2, "Adaptive Immune Response"; [National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
 
-@body
+@speaker-notes
 
-![Slide image 7](assets/lect23c-cancer_2_spread/image_007.jpg)
+Some fragments differ from normal ones, and some are shared. Not all cancer cells display unique foreign markers. The receptor recognizes the fragment together with its display protein, MHC class I; students do not need to memorize that name. This photo alone cannot identify an antigen.
 
-- *Small benign*
-- *growth (polyp)*
+=== layout: two-panels
 
-- *1*
+# *Recognition Can Still End in a Stop Signal*
 
-- Fig. 18-22b
+@left
+
+- An immune checkpoint helps protect healthy tissue by limiting responses
+- Some tumor cells display PD-L1, which can bind PD-1 and weaken a T-cell response despite recognition
+- The photo shows contact. Can it show which signal passed?
+
+@right
+
+![An orange rounded cell contacts a larger purple cell with a textured surface](assets/lect23c-cancer_2_spread/image_006.png)
+
+@citation
+
+[National Cancer Institute, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
+
+@speaker-notes
+
+The cell-cycle checkpoint from Lecture 22E regulates cell division; an immune checkpoint regulates an immune response. Does contact in this picture prove killing? No. Contact is observable, but the outcome is not.
+
+=== layout: two-panels
+
+@left
+
+- 1. Small benign growth (polyp)
+
+@right
+
+![An arrow leads to a small pink cell cluster within the upper layer of a tissue cross-section](assets/lect23c-cancer_2_spread/image_007.jpg)
+
 
 === layout: two-panels
 
@@ -128,7 +157,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 8](assets/lect23c-cancer_2_spread/image_008.png)
+![Two schematic panels trace a primary tumor into diverging cell groups and later growths, with colored cell mixtures](assets/lect23c-cancer_2_spread/image_008.png)
 
 === layout: two-panels
 
@@ -143,24 +172,22 @@ color-theme: genetics
 
 @right
 
-![Slide image 9](assets/lect23c-cancer_2_spread/image_009.png)
+![Normal cells stop dividing while cells with damaged DNA continue dividing into a mass](assets/lect23c-cancer_2_spread/image_009.png)
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Contrast the normal-cell sequence, where division eventually stops, with the damaged-DNA cells that continue dividing into a mass.
 
-@body
+=== layout: two-panels
 
-![Slide image 10](assets/lect23c-cancer_2_spread/image_010.jpg)
+@left
 
-- *Larger benign*
-- *growth (adenoma)*
+- 2. Larger benign growth (adenoma)
 
-- *3*
+@right
 
-- *2*
+![An arrow points to a small raised pink cluster in a layered tissue cross-section](assets/lect23c-cancer_2_spread/image_010.jpg)
 
-- Fig. 18-22c
 
 === layout: two-panels
 
@@ -168,14 +195,21 @@ color-theme: genetics
 
 @left
 
-- Size\: 1 million cells, 1-2mm diameter
-- Nutrient deprivation in interior cells
-- Tumor requires blood supply
-- Angiogenic compounds recruit blood vessels
+- Cells farther from vessels may face nutrient limits as a tumor grows
+- Many tumors stimulate new vessels; some access existing vessels
+- A blood supply supports further growth with oxygen and nutrients
 
 @right
 
-![Slide image 11](assets/lect23c-cancer_2_spread/image_011.png)
+![A dense orange cell mass pushes through a yellow basement membrane among surrounding normal cells](assets/lect23c-cancer_2_spread/image_011.png)
+
+@citation
+
+[National Cancer Institute, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis); [Hanahan (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
+
+@speaker-notes
+
+About 1 million cells or 1-2 mm is a traditional rough example, not a universal threshold. Diffusion limits vary with tissue and tumor conditions. Many tumors stimulate new vessels, and some can access existing vessels.
 
 === layout: two-panels
 
@@ -185,57 +219,55 @@ color-theme: genetics
 
 - [Benign tumors]{color=red} remain localized
   - localized growth, slow expansion
-- [Malignant tumors]{color=red} invade surrounding tissues, rapid growth
-  - then transfer to other parts of the body
-  - where they may form secondary tumors
+- [Malignant tumors]{color=red} can invade nearby tissue; growth rates vary
+  - They can spread to other parts of the body (metastasize)
+  - A distant growth may form a secondary tumor
 
 @right
 
-![Slide image 12](assets/lect23c-cancer_2_spread/image_012.png)
+![Diagram comparing labeled cytoplasm, nucleus, nucleolus, and chromatin in benign and malignant cells](assets/lect23c-cancer_2_spread/image_012.png)
+
+@citation
+
+[National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+
+@speaker-notes
+
+Compare the labeled cell features: the benign cells are more uniform, while the malignant cells differ in appearance.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 13](assets/lect23c-cancer_2_spread/image_013.png)
+![Two cross-sections compare a round, contained cell cluster with an irregular cluster extending into surrounding tissue](assets/lect23c-cancer_2_spread/image_013.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+- 3. Malignant tumor (carcinoma)
+- Additional mutations
 
-![Slide image 14](assets/lect23c-cancer_2_spread/image_014.jpg)
+@right
 
-- *Malignant tumor*
-- *(carcinoma)*
+![An arrow points to a larger pink cell mass protruding through layered tissue](assets/lect23c-cancer_2_spread/image_014.jpg)
 
-- *Additional*
-- *mutations*
-
-- *3*
-
-- Fig. 18-22d
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Tumor Angiogenesis*
 
-@body
+@left
 
-![Slide image 15](assets/lect23c-cancer_2_spread/image_015.png)
+- Left: a small, localized tumor sits above a blood vessel.
+- Blue dots: signaling molecules.
+- Right: new branches grow from the vessel toward and into the tumor (angiogenesis).
+- New blood supply can support further tumor growth; spread is possible, but not shown here.
+- Vessel branches alone do not show metastasis.
 
-- *Blood vessel*
+@right
 
-- *Angiogenesis*
-
-- *Tumor that can grow and spread*
-
-- *Small localized tumor*
-
-- *Signaling molecule*
+![Paired diagrams show new red vessel branches growing from beneath a cell mass into it](assets/lect23c-cancer_2_spread/image_015.png)
 
 === layout: two-panels
 
@@ -244,21 +276,33 @@ color-theme: genetics
 @left
 
 - Formation of new blood vessels for tumors
-- Tumor becomes immortal with blood supply
-- Untreated tumor leads to continuous growth, spread, and fatality
+- Blood supply supports further tumor growth; it does not make cells immortal
+- Replicative immortality means evading the usual limits on cell division
+- An untreated malignant tumor may continue growing and may spread
 
 @right
 
-![Slide image 16](assets/lect23c-cancer_2_spread/image_016.png)
+![VEGF stimulation of vessel growth around a tumor, with tumor growth and cells entering a vessel](assets/lect23c-cancer_2_spread/image_016.png)
+
+@citation
+
+[National Cancer Institute, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis); [What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+
+@speaker-notes
+
+The illustration links VEGF-stimulated vessel growth with tumor enlargement and cells entering a vessel; it does not define replicative immortality.
 
 === layout: one-panel
-@replaceme
 
 # *Carcinogenesis*
 
 @body
 
-![Slide image 17](assets/lect23c-cancer_2_spread/image_017.png)
+![Wiley diagram of epithelial cancer progression from an altered cell through hyperplasia, dysplasia, in situ cancer, and metastasis](assets/lect23c-cancer_2_spread/image_017.png)
+
+@speaker-notes
+
+Follow the labeled epithelial progression from a genetically altered cell through hyperplasia, dysplasia, and in situ cancer to invasion and entry into a blood vessel. The image shows carcinogenesis, including invasion associated with metastasis.
 
 === layout: two-panels
 
@@ -266,16 +310,16 @@ color-theme: genetics
 
 @left
 
-- Cancer cells invade various tissues
-  - from skin and bone to organs like the lungs, liver, and intestine
-- Formation of primary tumor
-- Cancer cells break away and travel via bloodstream or lymphatic system
-- Secondary tumors can develop
-    - metastatic tumors may continue to grow even if the primary tumor is killed or removed
+- Cancer cells invade tissues such as skin, bone, lungs, liver, and intestine; a primary tumor forms.
+- Cells break away and travel through blood or lymph; secondary tumors may form and keep growing after the primary tumor is removed or killed.
 
 @right
 
-![Slide image 18](assets/lect23c-cancer_2_spread/image_018.png)
+![A vessel cross-section contains red blood cells and tumor cells, with labeled tumor clusters near the vessel](assets/lect23c-cancer_2_spread/image_018.png)
+
+@speaker-notes
+
+Sequence: cancer cells invade tissues (including skin, bone, lungs, liver, and intestine), a primary tumor forms, cells break away and travel through the bloodstream or lymphatic system, and secondary metastatic tumors may continue growing even after the primary tumor is killed or removed.
 
 === layout: two-panels
 
@@ -289,20 +333,62 @@ color-theme: genetics
 
 @right
 
-![Slide image 19](assets/lect23c-cancer_2_spread/image_019.png)
+![Three linked diagrams show tumor cells entering a vessel, leaving it, and forming clusters in surrounding tissue](assets/lect23c-cancer_2_spread/image_019.png)
+
+=== layout: two-panels
+
+# *Read the Route: Invasion and Metastasis*
+
+@left
+
+- A: cancer cells detected in a blood sample.
+- B: a growing distant mass matches the original tumor.
+- C: cancer cells cross a boundary beside the primary tumor.
+
+@right
+
+What possible route do these findings support? Write your order and reason before comparing (60 sec). Then compare with a partner or revise solo (60 sec). Why don't cancer cells in a blood sample alone show that metastasis succeeded?
+
+@speaker-notes
+
+Give students 60 seconds to commit an order and a reason individually on paper. Then allow 60 seconds to compare with a partner or revise solo. Do not supply the route before commitment. Ask students to distinguish tissue invasion, circulation, and evidence that a distant growth became established.
 
 === layout: one-panel
-@replaceme
 
-# *Metastasis*
+# *Feedback: Invasion Is One Step in Spread*
 
 @body
 
-![Slide image 20](assets/lect23c-cancer_2_spread/image_020.jpg)
+- The possible route is C -> A -> B: C shows invasion across tissue beside the primary tumor; A shows cells in circulation; B shows a growing mass at a distant site that matches the original tumor.
+- B is the first observation here that supports an established secondary tumor. A blood sample shows circulating cells, but not that they survived, left circulation, or grew at another site.
+- A matching, growing distant mass is evidence of metastasis; cells in blood alone show transport, not an established secondary growth.
 
-Native reconstruction needed: 14 positioned diagram labels.
+@speaker-notes
 
-- Fig. 12-20
+Use C -> A -> B to distinguish local invasion, transport, and establishment at a distant site. Emphasize that circulating cells alone do not establish that metastasis succeeded. Have students revise their original order or reasoning before moving on.
+
+=== layout: two-panels
+
+# *Metastasis*
+
+@left
+
+![Metastasis figure](assets/lect23c-cancer_2_spread/metastasis-figure.svg)
+
+@right
+
+- 1. A tumor grows from one cancer cell.
+- 2. Cancer cells invade nearby glandular tissue.
+- 3. Cells travel through blood or lymph vessels.
+- 4. Cells may survive and form a distant metastatic tumor.
+
+@citation
+
+Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 === layout: two-panels
 
@@ -310,7 +396,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @left
 
-![Slide image 21](assets/lect23c-cancer_2_spread/image_021.jpg)
+![A cutaway diagram traces cells from a primary tumor through a blood vessel to a distant cluster](assets/lect23c-cancer_2_spread/image_021.jpg)
 
 @right
 
@@ -320,6 +406,10 @@ Native reconstruction needed: 14 positioned diagram labels.
 - Metastasis locations influenced by blood flow patterns
   - Narrow capillaries of the lungs
 
+=== layout: section
+
+# Summary
+
 === layout: one-panel
 
 # *Summary*
@@ -327,7 +417,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 @body
 
 - Cancer development\: multistep model
-- Accumulation of mutations (6+ needed)
+- Multiple genetic changes can contribute; no universal mutation count defines cancer
 - Oncogenes and tumor-suppressor genes
 - Cancer cell evolution and heterogeneity
 - Immune system's role in targeting cancer cells
@@ -340,11 +430,11 @@ Native reconstruction needed: 14 positioned diagram labels.
 @body
 
 - Benign vs. malignant tumors
-- Malignant tumors\: invasive, metastatic
+- Malignant tumors can invade nearby tissue and may metastasize; rates of growth and spread vary
 - Carcinogenesis\: cancer cells outcompete normal cells
 - Angiogenesis\: formation of new blood vessels
-- Tumor growth supported by blood supply
-- Immortal tumor growth without treatment
+- Blood vessels supply oxygen and nutrients that support further tumor growth
+- Replicative immortality is distinct from angiogenesis and blood supply
 
 === layout: one-panel
 
@@ -358,7 +448,16 @@ Native reconstruction needed: 14 positioned diagram labels.
 - Metastasis influenced by blood flow patterns
 - Hostile bloodstream environment\: few cells survive
 
-=== layout: section
-@replaceme
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Tumor growth and spread are related stages of cancer progression.
+- Invasion crosses into nearby tissue; successful spread can establish a secondary tumor.
+- Track the evidence: location, movement, and growth at a new site.
+
+=== layout: theend
 
 # THE END

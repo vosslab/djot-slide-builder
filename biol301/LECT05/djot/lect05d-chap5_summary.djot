@@ -6,24 +6,42 @@ color-theme: genetics
 
 ## Summary
 
-## Chapter 5
+## Chapter 3
 
 ## Dr. Neil Voss
 
 ## February 2, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Identify carbohydrates, lipids, proteins, and nucleic acids from structural evidence and course examples.
+- Explain how dehydration reactions form biological linkages and why molecular structure matters.
+- Correct a macromolecule claim by using several clues rather than one functional group.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 3.1-3.5.
+
+=== layout: section
+
+# Macromolecules: Recall, Classify, Explain
+
 === layout: one-panel
 
 # *Macromolecules Review*
 
 @body
 
-{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1,1,1,1.00175}
-| *Molecule name* | *Monomer name* | *Polymer name* | *Example* |
-| Sugar |  |  |  |
-| Lipids |  |  |  |
-| Proteins |  |  |  |
-| Nucleic acids |  |  |  |
+{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1.21,1.23,1.23,0.83}
+| *Class* | *Building block* | *Polymer* | [*Example*]{font-size=23pt} |
+| Carbohydrate |  |  |  |
+| Lipid |  |  |  |
+| Protein |  |  |  |
+| Nucleic acid |  |  |  |
 
 === layout: one-panel
 
@@ -31,19 +49,39 @@ color-theme: genetics
 
 @body
 
-{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1,1,1,1.00175}
-| *Molecule name* | *Monomer name* | *Polymer name* | *Example* |
-| Sugar | Monosaccharides | Polysaccharides | Cellulose, Glycogen, Starch |
-| Lipids | Fatty acids | Triglyceride | Fat, Cholesterol, Phospholipids |
-| Proteins | Amino acids | Polypeptides | Hemoglobin, Collagen |
-| Nucleic acids | Nucleotides | Polynucleotides | DNA, RNA |
+{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1.21,1.23,1.23,0.83}
+| *Class* | *Building block* | *Polymer* | *Example* |
+| Carbohydrate | [Monosaccharide]{font-size=20pt} | [Polysaccharide]{font-size=20pt} | Starch |
+| Lipid | Depends on type | Usually none | Fat |
+| Protein | Amino acid | Polypeptide | Collagen |
+| Nucleic acid | Nucleotide | Polynucleotide | DNA |
+
+@speaker-notes
+
+Other examples include cellulose; fats, phospholipids, and cholesterol; hemoglobin; and RNA.
 
 === layout: one-panel
 
+# *Which Carbohydrates Store Glucose?*
 
 @body
 
-![Slide image 1](assets/lect05d-chap5_summary/image_001.jpg)
+{text-align=left vertical-align=top border="0.57pt solid #000000" column-widths=1.0,1.06,1.04}
+| *Sugar type* | *Examples* | *Function* |
+| Monosaccharide | Glucose, fructose | Fuel |
+| Disaccharide | Lactose, sucrose | Energy |
+| Storage polymer | Starch | Stores glucose |
+| Storage polymer | Glycogen | Stores glucose |
+| Structural polymer | Cellulose | Cell walls |
+| Structural polymer | Chitin | Exoskeletons, cell walls |
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.2 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Each monosaccharide has one sugar unit; each disaccharide has two joined sugar units. Polysaccharides have many sugar units. Starch stores glucose in plants; glycogen stores glucose in animals. Cellulose strengthens plant cell walls. Chitin strengthens animal exoskeletons and fungal cell walls. Plants, animals, and fungi are the organism groups represented here.
 
 === layout: one-panel
 
@@ -60,24 +98,65 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *Lipid Types and Roles*
 
 @body
 
-![Slide image 2](assets/lect05d-chap5_summary/image_002.jpg)
+{text-align=left vertical-align=top border="0.57pt solid #000000" column-widths=1.2,1.4,1.4}
+| *Lipid* | *Structure* | *Role* |
+| Triacylglycerol | Glycerol + 3 fatty acids | Energy source |
+| Phospholipid | Glycerol + 2 fatty acids + phosphate | Membranes |
+| Steroid | Four fused carbon rings | Membrane component; some are hormones |
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Lipids differ in polarity; many are hydrophobic, while phospholipids are amphipathic, with a hydrophilic head and hydrophobic tails. Fats and oils are triacylglycerols: glycerol joined to three fatty acids. Phospholipids have glycerol, two fatty acids, and a phosphate group; they form membrane bilayers. Steroids have four fused carbon rings. Cholesterol is a membrane component; some steroids are hormones that signal through the body.
 
 === layout: one-panel
 
+# *Protein Examples and Functions*
 
 @body
 
-![Slide image 3](assets/lect05d-chap5_summary/image_003.jpg)
+{text-align=left vertical-align=top border="0.57pt solid #000000" column-widths=1.3,1.7}
+| *Protein* | *Role* |
+| Enzymes | Catalyze reactions |
+| Structural proteins | Support structures |
+| Protein hormones | Coordinate responses |
+| Receptor proteins | Receive cell signals |
+| Motor proteins | Move cells or materials |
+| Defensive proteins | Protect against disease |
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Proteins are polypeptides built from amino acids. Cells use 20 types of amino acids. The examples show several protein functions: catalysis, structural support, signaling, movement, and defense.
 
 === layout: one-panel
 
+# *DNA and RNA: Structures and Roles*
 
 @body
 
-![Slide image 4](assets/lect05d-chap5_summary/image_004.jpg)
+{text-align=left vertical-align=top border="0.57pt solid #000000" column-widths=1.0,2.0,2.0}
+| *Molecule* | *Structure* | *Role* |
+| DNA | Usually two strands; deoxyribose and T | Stores hereditary information |
+| RNA | Usually one strand; ribose and U | Helps express genes |
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.5 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Nucleic acids are polynucleotides made from nucleotide monomers; each nucleotide has a nitrogenous base, a sugar, and phosphate. DNA has deoxyribose and bases C, G, A, T; it is usually double-stranded, provides directions for its own replication, and directs messenger RNA (mRNA) synthesis. RNA has ribose and bases C, G, A, U; it is usually single-stranded and has varied roles in gene expression, including carrying DNA's instructions to ribosomes. Through mRNA, DNA controls protein synthesis; this is gene expression.
 
 === layout: one-panel
 
@@ -99,7 +178,7 @@ color-theme: genetics
 
 @question
 
-Which group of large biological molecules is not synthesized via dehydration reactions?
+Which group of biological molecules grows a backbone by forming phosphodiester bonds, releasing two joined phosphate groups rather than water?
 
 - A) polysaccharides
 - B) lipids
@@ -110,26 +189,26 @@ Which group of large biological molecules is not synthesized via dehydration rea
 
 [Answer\: D]{color=red}
 
-=== layout: stacked-panels
-@replaceme
+@speaker-notes
 
+Nucleic-acid backbones grow through phosphodiester-bond formation. The reaction releases two joined phosphate groups (pyrophosphate), not water. Carbohydrate, protein, and lipid linkages do not describe this backbone-growth process.
+
+=== layout: stacked-panels
+
+# *From Glycerol and Fatty Acids to a Fat*
 
 @top
 
-- In a fat, three fatty acids are joined to glycerol by an ester linkage, creating a triacylglycerol, or triglyceride
+- In a fat, three fatty acids are joined to glycerol by ester linkages, creating a triacylglycerol, or triglyceride.
+- Each linkage forms by a dehydration reaction; three H~2~O molecules are released.
 
 @bottom
 
-![Slide image 5](assets/lect05d-chap5_summary/image_005.jpg)
+![One dehydration reaction joining glycerol and palmitic acid during fat synthesis](assets/lect05d-chap5_summary/fat-synthesis-labelled.svg)
 
-- *Fatty acid*
-- *(in this case, palmitic acid)*
+@speaker-notes
 
-- *Glycerol*
-
-- *(a) One of three dehydration reactions in the synthesis of a fat*
-
-- *H**~2~**O*
+One of three fatty acids joins glycerol in this reaction; the fatty acid shown is palmitic acid. The reaction releases water, and repeating it three times produces a triacylglycerol.
 
 === layout: multiple-choice
 
@@ -165,7 +244,7 @@ Which type of biological polymer has the least diversity in physicochemical prop
 
 @question
 
-If actively growing cells are fed ^14^C-labeled glucose, what macromolecules will become radioactive first?
+If actively starch-producing plant cells are fed ^14^C-labeled glucose, what macromolecule will become radioactive first?
 
 - A) proteins
 - B) starch
@@ -176,71 +255,196 @@ If actively growing cells are fed ^14^C-labeled glucose, what macromolecules wil
 
 [Answer\: B]{color=red}
 
-=== layout: stacked-panels
+=== layout: four-panels
 
-# *Which of the following are LIPIDS?*
+# Which of These Structures Are Lipids?
 
-@top
+@top-left
 
-![Slide image 007](assets/lect05d-chap5_summary/image_007.png)
+## A
 
-![Slide image 012](assets/lect05d-chap5_summary/image_012.png)
+![Six-membered ring in a chair shape, with one ring oxygen and hydroxyl groups around the ring](assets/lect05d-chap5_summary/image_007.png)
 
-![Slide image 008](assets/lect05d-chap5_summary/image_008.png)
+@top-right
 
-![Slide image 009](assets/lect05d-chap5_summary/image_009.png)
+## B
 
-@bottom
+![Four fused carbon rings with methyl branches, a hydroxyl group, a ketone, and an attached ester](assets/lect05d-chap5_summary/image_012.png)
 
-![Slide image 006](assets/lect05d-chap5_summary/image_006.png)
+@bottom-left
 
-![Slide image 011](assets/lect05d-chap5_summary/image_011.png)
+## C
 
-![Slide image 010](assets/lect05d-chap5_summary/image_010.png)
+![Six-membered ring drawn flat, with one ring oxygen, a hydroxymethyl branch, and several hydroxyl groups](assets/lect05d-chap5_summary/image_008.png)
 
-@citation
+@bottom-right
 
-Top row from left to right: A, B, C, D. Bottom row: E, F, G.
-=== layout: stacked-panels
+## D
 
-# *Categorize the Sugars and Lipids*
+![Vertical carbon chain with an aldehyde at the top and hydroxyl groups alternating sides](assets/lect05d-chap5_summary/image_009.png)
 
-@top
+=== layout: four-panels
 
-![Slide image 007](assets/lect05d-chap5_summary/image_007.png)
+# Which of These Structures Are Lipids? (Continued)
 
-![Slide image 012](assets/lect05d-chap5_summary/image_012.png)
+@top-left
 
-![Slide image 008](assets/lect05d-chap5_summary/image_008.png)
+## E
 
-![Slide image 009](assets/lect05d-chap5_summary/image_009.png)
+![Glycerol backbone ester-linked to three long, mostly saturated hydrocarbon chains](assets/lect05d-chap5_summary/image_006.png)
 
-@bottom
+@top-right
 
-![Slide image 006](assets/lect05d-chap5_summary/image_006.png)
+## F
 
-![Slide image 011](assets/lect05d-chap5_summary/image_011.png)
+![Long hydrocarbon chain with several double bonds and a terminal carboxyl group](assets/lect05d-chap5_summary/image_011.png)
 
-![Slide image 010](assets/lect05d-chap5_summary/image_010.png)
+@bottom-left
 
-@citation
+## G
 
-*A* glucose &#183; *B* steroid &#183; *C* glucose &#183; *D* glucose   /   *E* fat/triglyceride &#183; *F* fatty acid &#183; *G* fatty acid
+![Short, saturated three-carbon chain ending in a carboxyl group](assets/lect05d-chap5_summary/image_010.png)
+
+@bottom-right
+
+## Classify and Compare
+
+Classify A-G.
+
+@speaker-notes
+
+Give students 60 seconds to record each structure as carbohydrate or lipid. Have partners compare their classifications for 90 seconds and revise in another color.
+
+=== layout: four-panels
+
+# Feedback: Identify the Structures
+
+@top-left
+
+## A - Glucose
+
+![Glucose in a six-membered chair ring, with one ring oxygen and hydroxyl groups around the ring](assets/lect05d-chap5_summary/image_007.png)
+
+@top-right
+
+## B - Steroid
+
+![Steroid with four fused carbon rings, methyl branches, a hydroxyl group, a ketone, and an attached ester](assets/lect05d-chap5_summary/image_012.png)
+
+@bottom-left
+
+## C - Glucose
+
+![Glucose in a flat six-membered ring, with one ring oxygen, a hydroxymethyl branch, and hydroxyl groups](assets/lect05d-chap5_summary/image_008.png)
+
+@bottom-right
+
+## D - Glucose
+
+![Glucose in a vertical chain projection, with an aldehyde at the top and hydroxyl groups alternating sides](assets/lect05d-chap5_summary/image_009.png)
+
+=== layout: four-panels
+
+# Feedback: Identify the Structures (Continued)
+
+@top-left
+
+## E - Fat (triglyceride)
+
+![Fat with glycerol ester-linked to three long, mostly saturated hydrocarbon chains](assets/lect05d-chap5_summary/image_006.png)
+
+@top-right
+
+## F - Fatty acid
+
+![Fatty acid with a long hydrocarbon chain, several double bonds, and a terminal carboxyl group](assets/lect05d-chap5_summary/image_011.png)
+
+@bottom-left
+
+## G - Fatty acid
+
+![Fatty acid with a short, saturated three-carbon chain and a terminal carboxyl group](assets/lect05d-chap5_summary/image_010.png)
+
+@bottom-right
+
+## Use the Full Structure
+
+Use whole structures.
+
+@speaker-notes
+
+E is a triglyceride: three fatty-acid chains attached to glycerol. F and G are fatty acids. Ask students to classify each whole structure, rather than relying on one visible group.
 
 === layout: one-panel
-@replaceme
 
 # *Which Macromolecule?*
 
 @body
 
-- [Carbohydrates]{color=#E8A202} (sugar) have about the same number of oxygens as carbons &#8211; base unit of CH~2~O
-- [Amino acids]{color=blue} (protein) always have a nitrogen (amino&#8594;NH~3~^+^) and also look for the carboxyl groups (acid&#8594;COO^&#8211;^) and common side chains
+- [Carbohydrates]{color=#E8A202} (sugars) often have about one oxygen per carbon, approximated by CH~2~O per carbon.
+- [Amino acids]{color=blue} (protein) have nitrogen in the amino group (NH~3~^+^) and a carboxyl group (COO^-^) as well as varied side chains
 - [Nucleic acids]{color=#F10D0C} have carbon rings with nitrogens in the ring.
-- [Lipids]{color=green} (fat) are mostly carbon and hydrogen, with very few, if any, oxygens or nitrogens.
-- [Phosphates]{color=#5B277D} (PO~4~) can be found in any of the macromolecules above, so don&#8217;t let them fool you.
+- [Lipids]{color=green} are a diverse group; many are rich in carbon and hydrogen, and some contain oxygen, phosphorus, or nitrogen.
+- [Phosphates]{color=#5B277D} (PO~4~) can occur in more than one macromolecule class, so do not use phosphate alone to classify a molecule.
+
+=== layout: one-panel
+
+# Four Evidence Cards, One Claim to Repair
+
+@body
+
+*A* has amino-acid subunits joined into a polypeptide. *B* has glucose subunits joined by glycosidic linkages. *C* has glycerol, two fatty-acid tails, and a phosphate-containing head; it forms part of a membrane bilayer. *D* has a sugar-phosphate backbone with nitrogenous bases.
+
+Match A-D to protein, carbohydrate, lipid, or nucleic acid. Then revise this claim: "C contains phosphate, so C must be a nucleic acid."
+
+Write all four matches and a correction on paper or type them (90 seconds). Commit before comparing so everyone has an initial explanation. Compare with a partner for 2 minutes, then revise for 30 seconds.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask students to name the full structural clue for each class. Point out that phosphate is shared by phospholipids and nucleic acids; the glycerol and fatty-acid tails identify the phospholipid.
+
+=== layout: one-panel
+
+# Feedback: Use the Whole Structure
+
+@body
+
+- *A is a protein:* amino acids are joined into a polypeptide.
+- *B is a carbohydrate:* glucose units are joined by glycosidic linkages.
+- *C is a lipid:* glycerol and two fatty-acid tails identify a phospholipid. Its phosphate-containing head does not make it a nucleic acid.
+- *D is a nucleic acid:* nitrogenous bases and a sugar-phosphate backbone identify a polynucleotide.
+
+Revised claim: "Phosphate occurs in both nucleic acids and phospholipids. C is a phospholipid because it has glycerol and two fatty-acid tails; D is a nucleic acid because it has bases and a sugar-phosphate backbone."
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Four Macromolecule Families
+
+@body
+
+- Polysaccharides, proteins, and nucleic acids are polymers; carbohydrates also include monosaccharides and disaccharides. Lipids are a varied class that includes fats, phospholipids, and steroids.
+- Dehydration reactions form many biological linkages, including peptide, glycosidic, and ester linkages.
+- DNA and RNA are nucleotide polymers with distinct roles in storing and using genetic information.
+- Classify a molecule from its full structural pattern. Phosphate alone does not distinguish nucleic acids from phospholipids.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Polysaccharides, proteins, and nucleic acids are polymers; carbohydrates also include monosaccharides and disaccharides. Lipids include diverse molecules and are not generally polymers.
+- Dehydration builds many biological linkages. Structure explains differences such as starch versus cellulose.
+- Classify from a pattern of evidence; phosphate alone is not a macromolecule identifier.
+
+=== layout: theend
 
 # THE END

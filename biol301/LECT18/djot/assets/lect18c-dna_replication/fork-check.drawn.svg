@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="468" viewBox="0 0 640 468" role="img" aria-labelledby="title desc">
+  <title id="title">Replication fork strand direction check</title>
+  <desc id="desc">At a rightward-moving replication fork, a continuous leading strand grows rightward on the upper template. Two separated lagging-strand fragments grow leftward on the lower template. Each new strand extends from its 5 prime end toward a growing 3 prime end.</desc>
+  <g fill="none" stroke="#17324d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 100 H350 L455 214 H578"/>
+    <path d="M65 380 H350 L455 266 H578"/>
+  </g>
+  <g stroke="#17324d" stroke-width="2.5" stroke-linecap="round">
+    <path d="M468 214 V266 M490 214 V266 M512 214 V266 M534 214 V266 M556 214 V266 M578 214 V266"/>
+  </g>
+  <g fill="#17324d" font-family="'Atkinson Hyperlegible Next', sans-serif" font-size="28">
+    <text x="65" y="88">3&#8242;</text>
+    <text x="585" y="198">5&#8242;</text>
+    <text x="65" y="414">5&#8242;</text>
+    <text x="585" y="300">3&#8242;</text>
+    <text x="420" y="56" font-size="26">fork movement</text>
+    <text x="130" y="205">leading strand</text>
+    <text x="120" y="282">lagging strand</text>
+  </g>
+  <g fill="none" stroke="#17324d" stroke-width="3.5" stroke-linecap="round">
+    <path d="M440 76 H558"/>
+  </g>
+  <path d="M558 76 L544 68 V84 Z" fill="#17324d"/>
+  <g fill="none" stroke="#087f78" stroke-width="5" stroke-linecap="round">
+    <path d="M66 140 H350"/>
+  </g>
+  <path d="M350 140 L336 132 V148 Z" fill="#087f78"/>
+  <g fill="#17324d" font-family="'Atkinson Hyperlegible Next', sans-serif" font-size="25">
+    <text x="65" y="130">5&#8242;</text>
+    <text x="307" y="130">3&#8242;</text>
+  </g>
+  <g fill="none" stroke="#b56a00" stroke-width="5" stroke-linecap="round">
+    <path d="M190 345 H78"/>
+    <path d="M356 345 H244"/>
+  </g>
+  <g fill="#b56a00">
+    <path d="M78 345 L92 337 V353 Z"/>
+    <path d="M244 345 L258 337 V353 Z"/>
+  </g>
+  <g fill="#17324d" font-family="'Atkinson Hyperlegible Next', sans-serif" font-size="25">
+    <text x="65" y="323">3&#8242;</text>
+    <text x="156" y="323">5&#8242;</text>
+    <text x="231" y="323">3&#8242;</text>
+    <text x="322" y="323">5&#8242;</text>
+  </g>
+</svg>

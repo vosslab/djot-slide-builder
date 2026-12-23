@@ -6,100 +6,111 @@ color-theme: genetics
 
 ## Viruses, Part 1
 
-## Chapter 19
+## Chapter 21
 
 ## Dr. Neil Voss
 
 ## April 29, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+By the end of this lecture, you should be able to:
+
+- Describe what the early evidence established about viruses and what it left unresolved.
+- Relate virus particle structures to their relative scale.
+- Compare virus classification using genome, capsid, envelope, and host features.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 21.1 and 21.2.
+
+=== layout: section
+
+# Reading Evidence About Viruses
+
 === layout: two-panels
-@replaceme
 
 # *Outline*
 
 @left
 
-- What is a virus?
-  - Human Viruses
-  - Virus and Cancer
-  - Discovery of Viruses
-  - Definition of a Virus
-  - Origin of Viruses
-- Properties of Virus
-  - Pathway to reproduction
-- Classification of Viruses
-  - Baltimore
-  - Disease, Host, Morphology, NA, Taxonomy
+- *What Is A Virus?* Human viruses, virus and cancer, discovery, definition, and origin
+- *Properties* Pathway to reproduction
+- *Classification* Baltimore; disease, host, morphology, nucleic acid, and taxonomy
 
 @right
 
-- Structure of Viruses
-  - Bacteriophage
-    - Life Cycle of Viruses
-  - Helical
-  - Icosahedral
-    - T-numbers
-  - Enveloped
-    - infection
-    - influenza
-    - retroviruses
-    - HIV
-    - plant virus
+- *Structure* Bacteriophages and their life cycle; helical and icosahedral forms; T-numbers; enveloped viruses, infection, influenza, retroviruses/HIV, and plant viruses
 
 === layout: section
 
 # What human viral diseases can we name?
 
 === layout: one-panel
-@replaceme
 
-# *Human Virus (2023)*
+# *Human Viruses And Viral Diseases*
 
 @body
 
-- HIV
-- HPV
-- Sars-CoV-2
-- SARS
-- MERS
-- Measles
+- HIV is the virus name; AIDS is the associated syndrome.
+- HPV is a group of viruses; some types cause warts or cancers.
+- SARS-CoV-2 is a virus; SARS and MERS are disease names.
+- Measles is a disease caused by measles virus.
 
 === layout: one-panel
 
-# *List of Diseases (Shared)*
+# *Virus Names And Disease Names*
 
 @body
 
-- [https\://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing](https://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing)
+- Using the examples on the previous slide, sort HIV, AIDS, HPV, SARS-CoV-2, SARS, MERS, measles, and measles virus as virus/group or disease/syndrome names. Explain one pairing.
+- Optional class resource: [Shared disease list](https://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing)
+
+@speaker-notes
+
+Key: virus/group names are HIV, HPV, SARS-CoV-2, and measles virus; disease/syndrome names are AIDS, SARS, MERS, and measles. HPV is a group; some types cause warts or cancers. The optional resource is not needed for the task.
 
 === layout: two-panels
-@replaceme
 
-# *Human Viruses*
+# *Human Viruses And Viral Diseases (1)*
 
 @left
 
-- Chickenpox/Varicella
-- Chikungunya
-- Common cold
-  - over 200 types\: adenoviruses, coronaviruses (SARS), and rhinoviruses
-- Cytomegalovirus (CMV Herpes)
+- Virus or disease?
+- Chickenpox (varicella); chikungunya
+- Cold (over 200 possible viruses)
+- Cytomegalovirus (CMV; herpesvirus)
 - Dengue fever
 - Ebola
 - Hand, foot and mouth disease
 - Hantavirus
-- Hepatitis A,B,C,delta,E
-- Herpes (HSV); Roseola
+
+@right
+
+- Viral hepatitis (A, B, C, D, and E)
+- Herpes (HSV); roseola
 - Human T-cell leukemia virus (HTLV)
 - HIV/AIDS
 - Influenza
 - Marburg
-- Measles & Mumps
-- Mononucleosis (Epstein-Barr)
-
-@right
-
+- Measles and mumps
+- Mononucleosis (often Epstein-Barr virus)
 - Newcastle disease
+
+@speaker-notes
+
+Ask students to identify virus names, illnesses, and broader disease categories. Chickenpox (varicella) and chikungunya name diseases caused by distinct viruses; CMV is a virus name. Many viruses can cause colds, including rhinoviruses, adenoviruses, and some endemic coronaviruses. The baseline list also named SARS among coronaviruses; distinguish SARS from typical common-cold viruses. SARS-CoV-2 can cause cold-like symptoms, but should not be presented as a typical common-cold virus. Hantavirus names a virus group; the diseases it causes vary.
+
+=== layout: two-panels
+
+# *Human Viruses And Viral Diseases (2)*
+
+@left
+
 - Norwalk virus (Noroviruses)
 - Papillomavirus (HPV); warts
 - Parvovirus or Fifth Disease
@@ -108,8 +119,11 @@ color-theme: genetics
 - Respiratory Syncytial Virus (RSV)
 - Rotavirus
 - Rubella
-- Shingles
-- Smallpox (Variola)
+
+@right
+
+- Shingles (varicella-zoster virus)
+- Smallpox (variola virus)
 - Tick-borne encephalitis (TBE)
 - Viral Encephalitis
 - Viral Meningitis
@@ -118,51 +132,68 @@ color-theme: genetics
 - Yellow fever
 - Zika virus
 
-=== layout: two-panels
-@replaceme
+@speaker-notes
 
-# *Bacterial Diseases (not viruses)*
+Continue the sorting prompt: identify virus names, illnesses, and broader disease categories. A disease label does not always identify a single virus.
+
+=== layout: two-panels
+
+# *Bacterial Diseases (Not Viruses) (1)*
 
 @left
 
-- Anthrax
-- Botulism or BoTox
-- Bronchitis, bacterial
-- Chlamydia or The Clap
+- Some conditions have other causes.
+
+- Anthrax; botulism
+- Bacterial bronchitis; chlamydia infection
 - Cholera
-- Conjunctivitis, pink eye
-- DTaP or Tdap vaccine
-  - Tetanus
-  - Diphtheria
-  - Pertussis (whooping cough)
-- Dysentery
-- Ear infections
-- Encephalitis, bacterial
-- Food poisoning
-  - _Escherichia coli_ and _Salmonella_
+- Bacterial conjunctivitis
+- DTaP or Tdap vaccines protect against tetanus, diphtheria, and pertussis (whooping cough)
 
 @right
 
+- Dysentery
+- Some ear infections
+- Bacterial encephalitis
+- Some foodborne infections, including _Escherichia coli_ and _Salmonella_
 - Gonorrhea
 - Impetigo
 - Legionnaire's disease
+
+@speaker-notes
+
+Separate bacteria from illnesses they can cause. Some conditions also have nonbacterial causes; DTaP/Tdap are vaccines, not diseases. Examples include infections associated with _E. coli_ and _Salmonella_. The snapshot's `BoTox` parenthetical is omitted as a disease-name synonym.
+
+=== layout: two-panels
+
+# *Bacterial Diseases (Not Viruses) (2)*
+
+@left
+
 - Leprosy
 - Lyme disease
-- Meningitis, bacterial
-- Plague, Bubonic and Black
-- Pneumonia, bacterial
+- Bacterial meningitis
+- Plague (Bubonic and Black)
+- Bacterial pneumonia
 - Rheumatic fever
 - Scarlet fever
+
+@right
+
 - Staph infection
 - Strep throat
 - Syphilis
 - Tuberculosis
 - Typhoid fever
-- Ulcers
+- Some ulcers, including those associated with _Helicobacter pylori_
+
+@speaker-notes
+
+Continue sorting bacteria from illnesses they can cause. Some conditions have nonbacterial causes; discuss why the list includes qualified examples such as some ulcers.
 
 === layout: section
 
-# Which of those diseases can be cured by antibiotics?
+# Which of those diseases can antibiotics treat?
 
 === layout: two-panels
 
@@ -170,14 +201,13 @@ color-theme: genetics
 
 @left
 
-- Viruses are not affected by antibiotics
-  - they have no cell wall to break down
-  - no metabolic pathways to destroy
-  - no protein synthesis to disrupt
+- Antibiotics treat bacterial infections, not viral infections.
+- Antibiotics do not guarantee a cure; the right treatment depends on the cause of illness.
+- Antiviral medicines are different from antibiotics.
 
 @right
 
-![Slide image 1](assets/lect26b-virus_1-mini/image_001.png)
+![Illustration of hands holding colorful capsules above text about antibiotics and colds](assets/lect26b-virus_1-mini/image_001.png)
 
 === layout: section
 
@@ -189,27 +219,27 @@ color-theme: genetics
 
 @top-left
 
-![Slide image 2](assets/lect26b-virus_1-mini/image_002.png)
+![Timeline table of early virus research, with dates, researchers, and brief findings](assets/lect26b-virus_1-mini/image_002.png)
 
 @bottom-left
 
-- Some of the first viruses were discovered by their relation to cancer.
+- Some viruses are associated with certain cancers. Human papillomavirus (HPV) is one example.
 
 @right
 
-![Slide image 3](assets/lect26b-virus_1-mini/image_003.png)
+![Timeline table of later virus research, with dates, researchers, and brief findings](assets/lect26b-virus_1-mini/image_003.png)
 
 === layout: section
 
 # Discovery of Virus
 
 === layout: one-panel
-@replaceme
 
+# *Virus Scale*
 
 @body
 
-![Slide image 4](assets/lect26b-virus_1-mini/image_004.png)
+![Size comparison showing a red blood cell, a bacterium, and several smaller virus particles](assets/lect26b-virus_1-mini/image_004.png)
 
 === layout: two-panels
 
@@ -217,60 +247,48 @@ color-theme: genetics
 
 @left
 
-- Viruses were originally discovered because of their size, relative to known bacterial cells.
-- Tobacco mosaic virus was called a &#8220;*filterable infectious agent*&#8221; by this criterion.
-  - So small that they cannot be seen even with a microscope
-  - yet powerful enough to wipe out entire species
+- Historical evidence (not a procedure): filtered plant extract transmitted disease, supporting an agent smaller than retained bacteria-not its structure or cell status.
+- Later electron microscopy revealed viral structure; most viruses are too small for conventional light microscopy, with giant-virus exceptions.
 
 @right
 
-![Slide image 5](assets/lect26b-virus_1-mini/image_005.png)
+![Diagram of two filter flasks comparing material that passes through and remains above](assets/lect26b-virus_1-mini/image_005.png)
+
+@speaker-notes
+
+The historical tobacco mosaic disease observation showed that filtered plant extract could still transmit disease after the filter retained visible bacteria. This supported the inference that the disease-associated agent was smaller than the bacteria retained by that filter. It did not reveal the agent's structure or establish that it was a cell. This is a discussion of historical evidence, not a procedure to repeat. Later electron microscopy revealed viral particles; most viruses remain too small for conventional light microscopy, while giant viruses are exceptions.
 
 === layout: one-panel
-@replaceme
 
 # Discovery of Viruses
 
 @body
 
-- Tobacco mosaic disease stunts growth of tobacco plants and gives their leaves a mosaic coloration
-  - Researchers hypothesized that a particle smaller than bacteria caused the disease
-- In 1935, Wendell Stanley confirmed this hypothesis by crystallizing (and thus purifying) the infectious particle, now known as tobacco mosaic virus (TMV)
-  - *Potent:* 1 nanoLiter of a solution containing virus protein in 10 Liters of liquid caused infection
+- Tobacco mosaic disease stunts plant growth and gives leaves a mosaic coloration.
+- In 1935, Wendell Stanley reported that the infectious tobacco mosaic agent could be crystallized.
+- Later imaging and structural evidence helped establish that the agent was a virus particle, not a small bacterial cell.
 
 @citation
 
 From the book Discoveries in Plant Biology, 1998
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Frame the historical diagram as evidence about a filter-passing, disease-associated agent. Do not present it as a procedure to repeat. The result narrowed the possible size of the agent but did not reveal its structure or settle whether viruses are living.
 
-@body
+=== layout: big-image
 
-![Slide image 6](assets/lect26b-virus_1-mini/image_006.jpg)
+@image
 
-- *Extracted sap from tobacco plant with tobacco mosaic disease*
+![Tobacco mosaic virus particle illustration](assets/lect26b-virus_1-mini/image_007.jpg)
 
-- *Passed sap through a porcelain filter known to trap bacteria*
+@caption
 
-- *Rubbed filtered sap on healthy tobacco plants*
+Later structural evidence identified the tobacco mosaic disease agent as a virus particle; the earlier filter observation only supported a size comparison.
 
-- *Healthy plants became infected*
+@speaker-notes
 
-- [*Experiment*]{color=#FF5A08}
-
-- *1*
-
-- *2*
-
-- *3*
-
-- *4*
-
-![Slide image 7](assets/lect26b-virus_1-mini/image_007.jpg)
-
-- [*= not a cell!!*]{color=red}
+Use the particle illustration to connect the later structural evidence with the earlier filter observation. The archived source also contains a procedural diagram, which is retained in the source archive but omitted from instruction.
 
 === layout: section
 
@@ -278,14 +296,48 @@ From the book Discoveries in Plant Biology, 1998
 
 === layout: one-panel
 
-# *First Definition of a Virus*
+# *What Does the Evidence Establish?*
 
 @body
 
-- first definition was entirely in negative terms\:
-  - they could [not]{color=red} be seen with a microscope
-  - they could [not]{color=red} be cultivated in the absence of cells
-  - they were [not]{color=red} retained by bacteria-proof filters.
+The historical evidence shows that disease-causing material passed through a filter that retained visible bacteria. Which conclusion is best supported?
+
+- A. The agent was smaller than bacteria retained by the filter, but the evidence did not yet identify its structure.
+- B. The agent was a very small bacterial cell.
+- C. The agent was alive because it was associated with disease.
+
+Record A, B, or C and one sentence of evidence on paper or in typed notes. Take 2 minutes and keep your first answer visible. Then compare explanations with a partner for 2 minutes; revise or defend your answer in 1 minute.
+
+@speaker-notes
+
+Ask each student to commit before partner talk. The task is about what this historical observation supports, not how to repeat the experiment. Listen for students treating evidence of disease transmission as proof of a cell or as proof of life.
+
+=== layout: one-panel
+
+# *Feedback: Evidence And Its Limits*
+
+@body
+
+- *Best supported: A.* Material that passed the filter was associated with disease, so the agent was smaller than bacteria retained by that filter.
+- This observation did not show that the agent was a cell or settle whether viruses are living.
+- Later evidence, including electron microscopy and structural study, addressed what the particles are made of and what they look like.
+- Keep the claim close to the observation: the filter result narrowed the possibilities; it did not answer every question about viruses.
+
+@speaker-notes
+
+Invite one pair to explain how the filter result supports a size comparison. If a student chose B, distinguish "smaller than retained bacteria" from "a small bacterium": the observation did not establish cellular structure. Ask students to revise one sentence using only a claim the evidence warrants.
+
+=== layout: one-panel
+
+# *Early Definitions Of Viruses*
+
+@body
+
+- Early descriptions focused on what the newly observed agents did not do:
+  - Most could not be seen with a conventional light microscope.
+  - They could not reproduce without living cells.
+  - They passed through filters that retained visible bacteria.
+- Later evidence refined those descriptions and revealed viral structure.
 
 === layout: one-plus-two-panels
 
@@ -303,39 +355,45 @@ From the book Discoveries in Plant Biology, 1998
 
 @bottom-right
 
-![Slide image 8](assets/lect26b-virus_1-mini/image_008.png)
+![Computer dialog announces that an older virus definition file is available for updating](assets/lect26b-virus_1-mini/image_008.png)
 
 === layout: two-panels
 
-# *Properties of All Viruses*
+# *Genome And Particle Sizes In These Examples*
 
 @left
 
 - Viruses have a nucleic acid genome (DNA or RNA)
-- Viral genomes are smaller than cell genomes
-    - but genomes of different viruses range in size by over 100-fold (c. 3000 nt to 1,200,000 bp)
-- Small genomes make small particles
-    - again with a 100-fold size range.
+- These examples span over 100-fold in genome size (about 3,000 nt to 1,200,000 bp).
+  - Giant-virus genomes can exceed 2 Mbp, and viral and cellular size ranges overlap.
+- Particle sizes also span about 100-fold in these examples.
+
+@citation
+
+Giant-virus genomes and virus-cell size overlap: [PMC8483706](https://pmc.ncbi.nlm.nih.gov/articles/PMC8483706/); [PubMed 30635076](https://pubmed.ncbi.nlm.nih.gov/30635076/).
 
 @right
 
-![Slide image 9](assets/lect26b-virus_1-mini/image_009.png)
+![Scale diagram compares a bacterium with markers for genome and particle sizes in several viruses](assets/lect26b-virus_1-mini/image_009.png)
 
 === layout: two-panels
 
-# *Properties of All Viruses*
+# *Properties of a Typical Virus Particle*
 
 @left
 
-- Viral genomes are associated with protein
-    - in simpler viruses, the protein forms the virus particle
-    - in some viruses, the protein/DNA is surrounded by more protein or a lipid bilayer.
-  - The outermost proteins of the virus particle allow the virus to recognize the correct host cell and gain entry into its cytoplasm.
-- Viruses can only reproduce in living cells.
+- A simple particle contains a genome and protein.
+- Some also have extra proteins or a lipid bilayer.
+- Surface proteins help recognize a compatible cell.
+- Copying the genome and assembling particles require a living cell.
 
 @right
 
-![Slide image 10](assets/lect26b-virus_1-mini/image_010.png)
+![Labeled drawing of a herpesvirus particle beside a cutaway of its geometric nucleocapsid](assets/lect26b-virus_1-mini/image_010.png)
+
+@citation
+
+Diagram from BIOL 301, Spring 2024, p. 21. Original artist unverified.
 
 === layout: one-panel
 
@@ -343,9 +401,14 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-- There is active debate concerning whether viruses should be treated as *living or nonliving.*
-  - What are some virus features that are found in cell-based life forms?
-  - What are some features of viruses that distinguishes them from cell-based life forms?
+- Scientists debate whether viruses should be classified as *living or nonliving.*
+  - Which virus features are shared with cellular life?
+  - Which features distinguish viruses from cellular life?
+  - Individually, choose one criterion for life and use one feature as evidence to support your classification.
+
+@speaker-notes
+
+Accept either classification when the student names a criterion and connects it to evidence. For example, a student who requires independent reproduction can argue that viruses do not meet that criterion because they depend on cellular machinery. A student who treats heritable genetic information as a criterion can point to the viral genome as a shared feature. Ask what evidence supports the chosen criterion; do not present either choice as the only valid definition.
 
 === layout: two-panels
 
@@ -353,30 +416,34 @@ From the book Discoveries in Plant Biology, 1998
 
 @left
 
-- They do not respire, eat, excrete, or reproduce.
-- By itself, a virus can not do anything.
-  - sits dormant
-- Viruses affect every living cell known
-  - from humans to bacteria.
+- A particle does not respire, eat, excrete or reproduce on its own.
+- Outside cells it has no independent metabolism.
+- Viral reproduction depends on living cells.
+- Across viruses, hosts range from bacteria to humans. Each virus has a limited host range.
 
 @right
 
-![Slide image 11](assets/lect26b-virus_1-mini/image_011.png)
+![Colorful molecular rendering of a roughly spherical virus particle with a textured outer surface](assets/lect26b-virus_1-mini/image_011.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Viruses*
 
-@body
+@left
 
-- Viruses lack most characteristics of life
-  - they cannot reproduce without a host cell
+- Viruses lack many characteristics of life:
+  - they do not reproduce independently; copying viral genomes and assembling new particles depend on living-cell machinery
   - they do not metabolize
   - they are not composed of cells
-- A virus is merely a snippet of nucleic acid (either DNA or RNA, but not both) contained inside a protein coat, called a capsid
+- A virus particle has a nucleic acid genome, either DNA or RNA, inside a protein coat called a capsid.
 
-![Slide image 12](assets/lect26b-virus_1-mini/image_012.png)
+@right
+
+![Cartoon virus with the speech bubble, “If I&#8217;m not alive, why does everyone want me dead?”, on a black background](assets/lect26b-virus_1-mini/image_012.png)
+
+@citation
+
+Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 === layout: one-panel
 
@@ -395,7 +462,7 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-![Slide image 13](assets/lect26b-virus_1-mini/image_013.png)
+![Two labeled animal virus diagrams compare an angular particle with an enveloped rounded particle](assets/lect26b-virus_1-mini/image_013.png)
 
 === layout: two-panels
 
@@ -405,20 +472,19 @@ From the book Discoveries in Plant Biology, 1998
 
 - Once a viral genome has entered a cell, the cell begins to manufacture viral proteins
   - The virus makes use of host enzymes, ribosomes, tRNAs, amino acids, ATP, and other molecules
-- Viral nucleic acid molecules and capsomeres spontaneously self-assemble into new viruses
+- Some capsids can self-assemble. Assembly of a complete particle varies among viruses.
 
 @right
 
-![Slide image 14](assets/lect26b-virus_1-mini/image_014.png)
+![Cell diagram containing viral material and particles, with additional particles drawn outside](assets/lect26b-virus_1-mini/image_014.png)
 
 === layout: one-panel
-@replaceme
 
 # *Hijack Cells to Make Virus*
 
 @body
 
-![Slide image 15](assets/lect26b-virus_1-mini/image_015.png)
+![Electron micrograph of a cell interior containing many rounded dark particles](assets/lect26b-virus_1-mini/image_015.png)
 
 === layout: section
 
@@ -438,7 +504,7 @@ From the book Discoveries in Plant Biology, 1998
 
 @right
 
-![Slide image 16](assets/lect26b-virus_1-mini/image_016.png)
+![Two photos of sorted toy bricks compare arrangements by color and by element](assets/lect26b-virus_1-mini/image_016.png)
 
 === layout: one-panel
 
@@ -486,7 +552,43 @@ From the book Discoveries in Plant Biology, 1998
 
 @right
 
-![Slide image 17](assets/lect26b-virus_1-mini/image_017.png)
+![Classification diagram arranges genome forms around transcription and replication labels](assets/lect26b-virus_1-mini/image_017.png)
+
+=== layout: one-panel
+
+# *Classify The Evidence*
+
+@body
+
+Two hypothetical virus records:
+
+- *Record A:* double-stranded DNA; icosahedral capsid; envelope present; animal host.
+- *Record B:* single-stranded RNA; helical capsid; no envelope; plant host.
+
+Individually, write one classification label for each record and name one feature each record does not report. Take 2 minutes. Compare evidence with a partner for 2 minutes, then revise or defend your labels in 1 minute.
+
+@speaker-notes
+
+Students should use the reported features only. The profiles are teaching examples, not identifications of real viruses. Listen for students treating host, genome, capsid shape, and envelope as interchangeable evidence.
+
+=== layout: one-panel
+
+# *Feedback: Classification Uses Several Features*
+
+@body
+
+- Record A can be described as a double-stranded DNA virus with an icosahedral capsid and envelope; its record names an animal host.
+- Record B can be described as a single-stranded RNA virus with a helical capsid and no envelope; its record names a plant host.
+- These features support different classification labels. They do not by themselves identify the virus or establish its disease effects.
+- The records do not state whether A's DNA is linear or circular, or whether B's RNA is positive- or negative-sense.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Ask students to point to the exact record feature supporting each label. The missing genome details matter for more specific genome-based classification. Do not infer disease or a named virus from these hypothetical profiles.
 
 === layout: one-panel
 
@@ -494,21 +596,21 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-![Slide image 18](assets/lect26b-virus_1-mini/image_018.png)
+![Three-column table organizes categories for protein translation, RNA polymerase, and viral genome](assets/lect26b-virus_1-mini/image_018.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect26b-virus_1-mini/image_019.jpg)
+![Textbook table groups virus examples by genome class and shows an envelope-status column](assets/lect26b-virus_1-mini/image_019.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 20](assets/lect26b-virus_1-mini/image_020.jpg)
+![Continuation of a textbook table grouping virus examples by genome class and envelope status](assets/lect26b-virus_1-mini/image_020.jpg)
 
 === layout: section
 
@@ -532,10 +634,10 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-- Elongated virus particles have their protein subunits arranged in a helix, and are said to have [*helical symmetry*]{underline=true}
-- Isometric virus particles are usually icosahedrons &#8211; structures with 20 faces, with [*icosahedral symmetry*]{underline=true}
-- [*Membrane-bound viruses*]{underline=true} are formed by budding from a cell membrane.
-  - Membrane-bound viruses have an internal nucleoprotein structure with helical symmetry or with isometric symmetry.
+- *Helical capsids* arrange protein subunits in a helix and often form elongated particles.
+- *Icosahedral capsids* have 20 triangular faces; the whole particle is often roughly spherical.
+- Some viruses have a lipid envelope around the capsid. The envelope is a layer, not a geometric shape.
+- *Complex particles*, such as T4 bacteriophage, combine structures such as a head and tail.
 
 === layout: one-panel
 
@@ -543,12 +645,15 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-- *Helical* &#8211; long fiber
-  - Tobacco mosaic virus
-- *Bacteriophage* &#8211; infect bacteria, look like a bug
-- *Icosahedron* &#8211; geometric shapes with 20 sides
-- *Enveloped* &#8211; contain phospholipid bilayer membrane
-  - Human immunodeficiency virus (HIV)
+After the vocabulary slide, use the four-column comparison to describe the clearest shape or visible layer shown in each column. Which virus name tells you its host group?
+
+Take 1 minute to answer individually, then compare with a partner for 1 minute.
+
+@speaker-notes
+
+Students should describe the clearest visible shape or layer in each column,
+then identify which name gives host information. Do not ask them to infer
+influenza's helical nucleocapsid from the comparison diagram.
 
 === layout: one-panel
 
@@ -558,8 +663,16 @@ From the book Discoveries in Plant Biology, 1998
 
 - A [*capsid*]{underline=true} is the protein shell that encloses the viral genome
 - Capsids are built from protein subunits called [*capsomeres*]{underline=true}
-- Some viruses have membranous bilayers called [*viral envelopes*]{underline=true} that help them infect hosts.
+- Some viruses have a lipid bilayer called a [*viral envelope*]{underline=true} around the capsid.
 - [*Bacteriophages*]{underline=true}, also called [*phages*]{underline=true}, are viruses that infect bacteria
+
+=== layout: one-panel
+
+# *Comparing Virus Structure And Scale*
+
+@body
+
+![Comparison of tobacco mosaic virus, adenoviruses, influenza viruses, and bacteriophage T4](assets/lect26b-virus_1-mini/shapes-45.svg)
 
 === layout: one-panel
 
@@ -567,12 +680,21 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-- [*Helical*]{underline=true} &#8211; long fiber
-    - Tobacco mosaic virus
-- [*Bacteriophage*]{underline=true} &#8211; infect bacteria, look like a bug
-- [*Icosahedron*]{underline=true} &#8211; shape with 20 sides
-- [*Enveloped*]{underline=true} &#8211; contain phospholipid bilayer membrane
-    - Human immunodeficiency virus (HIV)
+- *Tobacco mosaic virus:* helical capsid.
+- *Adenovirus:* icosahedral capsid with 20 triangular faces.
+- *Influenza virus:* helical nucleocapsid inside a lipid envelope.
+- *T4 bacteriophage:* complex head-and-tail particle; bacteriophage names its bacterial host group.
+
+An envelope is a layer around a particle, not a capsid geometry.
+
+@speaker-notes
+
+Answer key for the comparison task: tobacco mosaic virus has a helical shape;
+adenovirus has an icosahedral capsid with 20 faces; the clearest feature shown
+for influenza is its envelope; and T4 bacteriophage has a head-and-tail
+structure. "Bacteriophage" gives the host information: it infects bacteria.
+Do not require students to infer influenza's helical nucleocapsid from the
+diagram.
 
 === layout: one-panel
 
@@ -580,19 +702,22 @@ From the book Discoveries in Plant Biology, 1998
 
 @body
 
-![Slide image 21](assets/lect26b-virus_1-mini/image_021.jpg)
+![Four structural drawings above corresponding color micrographs compare distinct virus particle shapes](assets/lect26b-virus_1-mini/image_021.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Four shape diagrams above the corresponding micrographs](assets/lect26b-virus_1-mini/image_022.jpg)
 
-![Slide image 22](assets/lect26b-virus_1-mini/image_022.jpg)
+@caption
 
-Native reconstruction needed: 25 positioned diagram labels.
+Choose a column. What shape does the drawing share with the micrograph? Can you infer size without a scale?
 
-- Fig. 19-3
+@speaker-notes
+
+Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail forms. Without a scale, absolute size cannot be inferred. Defer virus identities to the labeled comparison.
+
 
 === layout: section
 
@@ -604,53 +729,32 @@ Native reconstruction needed: 25 positioned diagram labels.
 
 @body
 
-![Slide image 23](assets/lect26b-virus_1-mini/image_023.png)
+![Microscopy images compare a pale strand, yellow subunits, and two intertwined strands](assets/lect26b-virus_1-mini/image_023.png)
 
 === layout: one-panel
-@replaceme
 
+# *Tobacco Mosaic Virus Structure*
 
 @body
 
-![Slide image 24](assets/lect26b-virus_1-mini/image_024.png)
+![Tobacco mosaic virus structure](assets/lect26b-virus_1-mini/shapes-48.svg)
 
-- *(a) Tobacco mosaic*
--  *virus*
-
-- *20 nm*
-
-- *18&#8211;250 nm*
-
-- *Capsomere*
-- *of capsid*
-
-- *RNA*
-
-![Slide image 25](assets/lect26b-virus_1-mini/image_025.png)
-
-![Slide image 26](assets/lect26b-virus_1-mini/image_026.png)
-
-![Slide image 27](assets/lect26b-virus_1-mini/image_027.png)
-
-![Slide image 27](assets/lect26b-virus_1-mini/image_007.jpg)
-
-- Fig. 19-3a
 
 === layout: one-panel
-@replaceme
 
+# *Tobacco Mosaic Virus RNA And Protein*
 
 @body
 
-![Slide image 28](assets/lect26b-virus_1-mini/image_028.jpg)
+![Tobacco mosaic virus RNA and protein subunits](assets/lect26b-virus_1-mini/shapes-49.svg)
 
 === layout: one-panel
-@replaceme
 
+# *Helical Nucleocapsid Structures*
 
 @body
 
-![Slide image 29](assets/lect26b-virus_1-mini/image_029.jpg)
+![Tobacco mosaic and vesicular stomatitis virus nucleocapsid diagrams](assets/lect26b-virus_1-mini/shapes-50.svg)
 
 === layout: four-panels
 
@@ -658,22 +762,23 @@ Native reconstruction needed: 25 positioned diagram labels.
 
 @top-left
 
-- There are four types of Ebola virus in the affected areas, three of which cause human deaths
-- Ebola is transmitted by direct contact with blood and bodily fluids of infected people
-  - burial ceremonies and cultural grieving practices make it more difficult to contain this disease
-  - Ebola can transfer from chimps and gorillas to humans, and even from patients to their health care workers
+- Caregivers can be exposed to body fluids. Trusted care matters.
 
 @top-right
 
-![Slide image 30](assets/lect26b-virus_1-mini/image_030.png)
+![Fluorescence micrograph showing a bright, winding filament against a green background](assets/lect26b-virus_1-mini/image_030.png)
 
 @bottom-left
 
-![Slide image 32](assets/lect26b-virus_1-mini/image_032.jpg)
+![Labeled structural illustration of a long, curved virus particle with a coiled interior](assets/lect26b-virus_1-mini/image_032.jpg)
 
 @bottom-right
 
-![Slide image 31](assets/lect26b-virus_1-mini/image_031.png)
+![Green regional map and inset appear beside a close-up of skin with scattered red spots](assets/lect26b-virus_1-mini/image_031.png)
+
+@speaker-notes
+
+Ebola can spread through direct contact with blood or other bodily fluids of a person who is ill with Ebola or has died from it. Health workers and other caregivers can be exposed while caring for people with Ebola. Effective outbreak response depends on clear information, trusted care, and support for affected communities. Keep the framing respectful and avoid implying that casual proximity alone spreads Ebola.
 
 === layout: section
 
@@ -693,72 +798,67 @@ Native reconstruction needed: 25 positioned diagram labels.
 
 @right
 
-![Slide image 33](assets/lect26b-virus_1-mini/image_033.png)
+![Colorized micrograph of several rounded particles along the surface of a larger cell](assets/lect26b-virus_1-mini/image_033.png)
+
+=== layout: big-image
+
+@image
+
+![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/openstax-21-9.jpg)
+
+@caption
+
+The scale bar supports a relative-size comparison between the host cell and attached phages.
+
+@citation
+
+TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
-@replaceme
 
-# Figure 19.1
+# *Bacteriophage Structure*
 
 @body
 
-![Slide image 34](assets/lect26b-virus_1-mini/image_034.jpg)
-
-- *0.5 mm*
+![Paired two-dimensional and three-dimensional diagrams label parts of a bacteriophage](assets/lect26b-virus_1-mini/image_035.png)
 
 === layout: one-panel
-@replaceme
 
+# *Bacteriophage T4 Structure And Micrograph*
 
 @body
 
-![Slide image 35](assets/lect26b-virus_1-mini/image_035.png)
+![Bacteriophage T4 structure and micrograph](assets/lect26b-virus_1-mini/shapes-56.svg)
 
 === layout: one-panel
-@replaceme
 
+# *Two Views Of Bacteriophage Structure*
 
 @body
 
-![Slide image 36](assets/lect26b-virus_1-mini/image_036.png)
+![Two-dimensional and three-dimensional bacteriophage representations](assets/lect26b-virus_1-mini/image_038.jpg)
 
-- *Head*
 
-- *DNA*
-
-- *Tail*
-- *sheath*
-
-- *Tail*
-- *fiber*
-
-- *80&#8211;225 nm*
-
-- *50 nm*
-
-- *(d) Bacteriophage T4*
-
-![Slide image 37](assets/lect26b-virus_1-mini/image_037.png)
-
-![Slide image 38](assets/lect26b-virus_1-mini/image_038.jpg)
-
-- Fig. 19-3d
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Bacteriophage*
 
-@body
+@left
 
 - Most abundant biological entity on the face of the planet
   - Suggested as the major driving force in the evolution of higher organisms
   - Played a critical role in the development of molecular biology (Hershey & Chase, etc.)
-- Full display of biological properties, simple set of gene products
+- Phages provide a simple model for studying virus-host interactions.
 
-![Slide image 39](assets/lect26b-virus_1-mini/image_039.jpg)
+@right
 
-![Slide image 40](assets/lect26b-virus_1-mini/image_040.jpg)
+![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/openstax-21-9.jpg)
+
+![Colorized phage structural illustration](assets/lect26b-virus_1-mini/image_040.jpg)
+
+@citation
+
+TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -770,11 +870,11 @@ Native reconstruction needed: 25 positioned diagram labels.
 
 @left
 
-![Slide image 41](assets/lect26b-virus_1-mini/image_041.png)
+![Schematic sequence of phage shapes beside a bacterial cell boundary and thin internal lines](assets/lect26b-virus_1-mini/image_041.png)
 
 @right
 
-![Slide image 42](assets/lect26b-virus_1-mini/image_042.png)
+![Grayscale electron micrograph of phage particles positioned at a bacterial cell surface](assets/lect26b-virus_1-mini/image_042.png)
 
 === layout: one-panel
 
@@ -782,122 +882,88 @@ Native reconstruction needed: 25 positioned diagram labels.
 
 @body
 
-![Slide image 43](assets/lect26b-virus_1-mini/image_043.jpg)
+![Molecular rendering of a blue spherical structure with a gold angular network and orange appendage](assets/lect26b-virus_1-mini/image_043.jpg)
 
 === layout: one-panel
-@replaceme
 
+# *Phage Tail Assembly*
 
 @body
 
-![Slide image 44](assets/lect26b-virus_1-mini/image_044.jpg)
-
-- [415&#197;]{color=#FFF959}
-
-- \~350,000 particles
-- resolution \~ 9 &#197;
+![Phage tail assembly with particle count, resolution, and scale shown](assets/lect26b-virus_1-mini/image_044.jpg)
 
 === layout: one-panel
-@replaceme
 
+# *Molecular View Of A Phage Tail*
 
 @body
 
-![Slide image 45](assets/lect26b-virus_1-mini/image_045.jpg)
+![Colorized molecular structure of a phage tail protein](assets/lect26b-virus_1-mini/image_045.jpg)
 
 === layout: one-panel
-@replaceme
-
 # A polysaccharide or protein layer called a *capsule* covers many prokaryotes
 
 @body
 
-![Slide image 46](assets/lect26b-virus_1-mini/image_046.jpg)
+![Capsule on a prokaryotic cell, with scale bar](assets/lect26b-virus_1-mini/compare-01.svg)
 
-- *Capsule*
-
-- *200 nm*
-
-- Fig. 27-4
 
 === layout: one-panel
-@replaceme
 
-# *Bacteriophage are design to eat through external sugar layer*
+# *Phage And Host Surface*
 
 @body
 
-![Slide image 47](assets/lect26b-virus_1-mini/image_047.png)
+![Bacteriophage structure beside an electron micrograph of a bacterial surface](assets/lect26b-virus_1-mini/image_047.png)
 
-![Slide image 47](assets/lect26b-virus_1-mini/image_037.png)
+![Bacteriophage structure illustration](assets/lect26b-virus_1-mini/image_037.png)
 
 === layout: one-panel
-@replaceme
 
-# *Hijack Cells to Make Virus*
+# *Phage Particles Inside A Bacterial Cell*
 
 @body
 
-![Slide image 47](assets/lect26b-virus_1-mini/image_015.png)
+![Electron micrograph showing phage particles in a bacterial cell](assets/lect26b-virus_1-mini/image_015.png)
+
+=== layout: big-image
+
+@image
+
+![Historical phage morphology groups and tail forms](assets/lect26b-virus_1-mini/compare-02.svg)
+
+@caption
+
+Podoviridae, Siphoviridae, and Myoviridae are legacy morphology-based group names, not a current taxonomy.
+
+@citation
+
+International Committee on Taxonomy of Viruses, Bacterial viruses taxonomy proposal, p. 32.
+
+@speaker-notes
+
+Use the three names as historical morphology labels. The classic families were abolished; compare the tail forms without presenting these names as current taxonomic groups.
 
 === layout: one-panel
-@replaceme
-
-# *Three Families of Bacteriophage*
-
-@body
-
-![Slide image 48](assets/lect26b-virus_1-mini/image_048.png)
-
-![Slide image 49](assets/lect26b-virus_1-mini/image_049.png)
-
-![Slide image 50](assets/lect26b-virus_1-mini/image_050.png)
-
-- Podoviridae
-- _short non-contractile tail_
-
-- Siphoviridae
-- _long non-contractile tail_
-
-- Myoviridae
-- _long contractile tail_
-
-![Slide image 51](assets/lect26b-virus_1-mini/image_051.png)
-
-![Slide image 52](assets/lect26b-virus_1-mini/image_052.png)
-
-![Slide image 53](assets/lect26b-virus_1-mini/image_053.jpg)
-
-=== layout: one-panel
-@replaceme
-
 # *Pictures of Phage*
 
 @body
 
-![Slide image 54](assets/lect26b-virus_1-mini/image_054.png)
+![Electron micrographs of phages in the source grouping](assets/lect26b-virus_1-mini/compare-03.svg)
 
-![Slide image 55](assets/lect26b-virus_1-mini/image_055.png)
+=== layout: two-panels
 
-![Slide image 56](assets/lect26b-virus_1-mini/image_056.png)
+@left
 
-![Slide image 57](assets/lect26b-virus_1-mini/image_057.png)
+![Corn dog illustration used as a visual mnemonic](assets/lect26b-virus_1-mini/image_059.png)
 
-![Slide image 58](assets/lect26b-virus_1-mini/image_058.png)
+@right
 
-=== layout: one-panel
-@replaceme
+![Cluster O phage micrographs and gel image](assets/lect26b-virus_1-mini/image_060.png)
 
+@citation
 
-@body
-
-![Slide image 59](assets/lect26b-virus_1-mini/image_059.png)
-
-- *Cluster O Phages*
-
-![Slide image 60](assets/lect26b-virus_1-mini/image_060.png)
-
-- [https\://phagesdb.org/](https://phagesdb.org/)
+PhagesDB, https://phagesdb.org/.
 
 === layout: section
 
@@ -926,86 +992,31 @@ Native reconstruction needed: 25 positioned diagram labels.
 - Bacteria have defenses against phages, including *restriction enzymes* that recognize and cut up certain phage DNA
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 61](assets/lect26b-virus_1-mini/image_061.jpg)
-
-- Fig. 19-5-1
-
-- *Attachment*
-
-- *1*
+![Lytic-cycle stage 1: attachment](assets/lect26b-virus_1-mini/cycle-01.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 62](assets/lect26b-virus_1-mini/image_062.jpg)
-
-- Fig. 19-5-2
-
-- *Entry of phage*
-- *DNA and*
-- *degradation of*
-- *host DNA*
-
-- *Attachment*
-
-- *1*
-
-- *2*
+![Lytic-cycle stage 2: attachment and entry](assets/lect26b-virus_1-mini/cycle-02.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 63](assets/lect26b-virus_1-mini/image_063.jpg)
-
-- Fig. 19-5-3
-
-- *Synthesis of viral*
-- *genomes and*
-- *proteins*
-
-- *Entry of phage*
-- *DNA and*
-- *degradation of*
-- *host DNA*
-
-- *Attachment*
-
-- *1*
-
-- *2*
-
-- *3*
+![Lytic-cycle stage 3: synthesis](assets/lect26b-virus_1-mini/cycle-03.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 64](assets/lect26b-virus_1-mini/image_064.jpg)
+![Lytic-cycle stage 4: assembly](assets/lect26b-virus_1-mini/cycle-04.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 65](assets/lect26b-virus_1-mini/image_065.jpg)
+![Lytic-cycle stage 5: release](assets/lect26b-virus_1-mini/cycle-05.svg)
 
-Native reconstruction needed: 15 positioned diagram labels.
 
 === layout: one-panel
 
@@ -1019,62 +1030,23 @@ Native reconstruction needed: 15 positioned diagram labels.
 - Every time the host divides, it copies the phage DNA and passes the copies to daughter cells
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 66](assets/lect26b-virus_1-mini/image_066.jpg)
-
-- Fig. 19-UN1
-
-- *Phage*
-- *DNA*
-
-- *Bacterial*
-- *chromosome*
-
-- *The phage attaches to a*
-- *host cell and injects its DNA*
-
-- *Prophage*
-
-- *Lysogenic cycle*
-
-- *Temperate phage only*
-- *Genome integrates into bacterial*
--  *chromosome as prophage, which*
--  *(1) is replicated and passed on to*
--  *daughter cells and*
--  *(2) can be induced to leave the*
--  *chromosome and initiate a lytic cycle*
-
-- *Lytic cycle*
-
-- *Virulent or temperate phage*
-- *Destruction of host DNA*
-- *Production of new phages*
-- *Lysis of host cell causes release*
--  *of progeny phages*
+![Diagram comparing the lytic and lysogenic phage cycles](assets/lect26b-virus_1-mini/cycle-06.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 67](assets/lect26b-virus_1-mini/image_067.jpg)
+![Flow diagram with two circular pathways connecting simplified bacterial cell drawings](assets/lect26b-virus_1-mini/image_067.jpg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-![Slide image 68](assets/lect26b-virus_1-mini/image_068.jpg)
+![Detailed diagram of lytic and lysogenic pathways](assets/lect26b-virus_1-mini/cycle-07.svg)
 
-Native reconstruction needed: 18 positioned diagram labels.
 
-- Fig. 19-6
 
 === layout: one-panel
 
@@ -1085,17 +1057,18 @@ Native reconstruction needed: 18 positioned diagram labels.
 - An environmental signal can trigger the virus genome to exit the bacterial chromosome and switch to the lytic mode
 - Phages that use both the lytic and lysogenic cycles are called *temperate phages*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Lysogenic And Lytic Cycles*
 
-@body
+@left
 
-![Slide image 69](assets/lect26b-virus_1-mini/image_069.jpg)
+The image shows how a phage genome can persist with a host cell and, later, enter a lytic cycle. It is a broad conceptual summary.
 
-- Phage DNA hangs around
-- Until it is time to take
-- over the host
+@right
+
+![Conceptual overview of lysogenic and lytic phage cycles](assets/lect26b-virus_1-mini/image_069.jpg)
+
 
 === layout: two-panels
 
@@ -1103,17 +1076,41 @@ Native reconstruction needed: 18 positioned diagram labels.
 
 @left
 
-- Thus latency can be seen as an evolutionary strategy to remain in a host for a long period of time.
-  - Latent infections with herpesviruses last for a lifetime, interspersed with periodic infections
-- Bacteriophage latency is fundamentally different from animal viruses
-  - Phage is maintained primarily by virally encoded repressors of lytic replication
-  - Animals viruses are controlled by host factors which are necessary for the expression of early virus gene products
+- In temperate phages, viral repressors control lysogeny. Animal-virus latency can depend on host and viral factors; some infections later reactivate.
 
 @right
 
-![Slide image 70](assets/lect26b-virus_1-mini/image_070.png)
+![Textbook table lists virus examples in one column and associated site categories in another](assets/lect26b-virus_1-mini/image_070.png)
+
+@speaker-notes
+
+Compare only the general distinction: in temperate phages, virally encoded repressors can suppress lytic replication and maintain lysogeny. Animal-virus latency involves both viral programs and host-cell factors, and the mechanisms vary among viruses. Some latent infections can later reactivate; this is not a universal course for every animal virus. The original slide's herpesvirus example described lifelong latency with periodic episodes, which is an example rather than a general rule. Context: https://pmc.ncbi.nlm.nih.gov/articles/PMC3809354/.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# *Summary: Structure, Scale, And Evidence*
+
+@body
+
+- Early filter evidence supported the existence of a disease-associated agent smaller than bacteria retained by the filter; it did not establish that the agent was a cell.
+- Virus particles vary in scale and structure. A genome is enclosed by a protein capsid, and some viruses also have a lipid envelope.
+- Classification can use host range, disease association, morphology, and genome features; no one feature answers every question.
+- Images and structural comparisons reveal particle features; observations support specific claims and leave other questions open.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Separate what an observation shows from what it does not establish.
+- Use scale, genome, capsid, and envelope features to describe a virus particle.
+- A virus image can show structure, but it cannot by itself settle every question about viral life or origin.
+
+=== layout: theend
 
 # THE END

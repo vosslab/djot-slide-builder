@@ -6,11 +6,29 @@ color-theme: genetics
 
 ## Cell Communication, Part 1
 
-## Chapter 11
+## Chapter 9
 
 ## Dr. Neil Voss
 
 ## March 18, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Classify cell signaling examples by how far a signal travels.
+- Explain why a signal can reach many cells but affect only cells with a matching receptor.
+- Trace how yeast cells use chemical signals during mating.
+
+@citation
+
+OpenStax, _Biology 2e_, section 9.1.
+
+=== layout: section
+
+# Cells Communicate Across Different Distances
 
 === layout: section
 
@@ -63,126 +81,135 @@ color-theme: genetics
   - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
 
 === layout: two-panels
-@replaceme
 
-# *Two types of Signals*
+# *Local and Long-Distance Signaling*
 
 @left
 
-![Slide image 1](assets/lect15b-cell_comm_1-intro/image_001.png)
+![Four forms of chemical signaling](assets/lect15b-cell_comm_1-intro/openstax-9-1-forms-of-signaling.jpg)
 
 @right
 
-- [*Global signaling*]{underline=true} &#8211; travel long distance, long lived, and affect almost all cells
-- [*Local signaling*]{underline=true} &#8211; travel short distance, short lived, and affect only local or nearby cells
+- *Local signaling* reaches nearby cells or a directly connected cell.
+  - Autocrine signals target the signaling cell; gap-junction signals pass to a connected cell; paracrine signals reach nearby cells.
+- *Long-distance signaling* reaches distant cells through the bloodstream (endocrine signaling).
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Ask, "Which cell receives each signal?" Use the figure to compare local routes with endocrine signaling across the body.
+
+=== layout: big-image
+
+@image
+
+![Direct cell connections and recognition](assets/lect15b-cell_comm_1-intro/figure_direct_connections.svg)
+
+@caption
+
+Gap junctions connect animal cells; plasmodesmata connect plant cells. Surface molecules support cell-cell recognition.
+
+
+=== layout: big-image
+
+@image
+
+![Paracrine signaling](assets/lect15b-cell_comm_1-intro/figure_paracrine.svg)
+
+@caption
+
+Local regulators from a secreting cell diffuse to nearby target cells.
+
+
+=== layout: big-image
+
+@image
+
+![Synaptic signaling](assets/lect15b-cell_comm_1-intro/figure_synaptic.svg)
+
+@caption
+
+An electrical signal triggers neurotransmitter release across the synapse to a target cell.
+
+
+=== layout: big-image
+
+@image
+
+![Endocrine signaling](assets/lect15b-cell_comm_1-intro/figure_endocrine.svg)
+
+@caption
+
+Hormone travels through blood to distant target cells that bind it.
+
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.4
+# Which Cell Responds?
 
 @body
 
-![Slide image 2](assets/lect15b-cell_comm_1-intro/image_002.jpg)
+- An endocrine cell releases a hormone into the bloodstream. Two distant tissues are exposed, but only tissue A responds. Which explanation best fits?
+  - A. The hormone travels only as far as tissue A.
+  - B. Both tissues may be exposed, but only tissue A has a matching receptor.
+  - C. Tissue A must be closer to the endocrine cell.
+- Write one choice and one sentence of evidence on paper in 60 seconds. Commit before comparing so your reasoning shows whether you separate reach from reception.
+- Explain your reasoning to a partner; then revise your choice or explanation if needed (45 seconds).
 
-- *Plasma membranes*
+@speaker-notes
 
-- *Cell wall*
-
-- *(a) Cell junctions*
-
-- *(b) Cell-cell recognition*
-
-- *Gap junctions between animal cells*
-
-- *Plasmodesmata between plant cells*
+Give a full minute for a private written choice before pairs talk. Collect a second choice or ask students to mark what changed. The response tests whether students separate travel range from reception specificity.
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.5a
+# Feedback: Reach Is Not Reception
 
 @body
 
-![Slide image 3](assets/lect15b-cell_comm_1-intro/image_003.jpg)
+- *B* is best supported: a bloodstream signal can travel far, while cells respond only when they have a receptor that binds that signal.
+- Exposure alone does not establish that a cell will respond.
+- Revise your explanation to name both the signal's route and the receptor difference.
 
-- *Local signaling*
+@speaker-notes
 
-- *Target cells*
-
-- *Secreting  cell*
-
-- *Secretory vesicles*
-
-- *Local regulator*
-
-- *(a) Paracrine signaling*
+Ask one pair to explain why A and C confuse signal travel with target-cell selection. Connect the distinction to the endocrine figure immediately before the question.
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.5b
+# Signal Reach And Cell Response
 
 @body
 
-![Slide image 4](assets/lect15b-cell_comm_1-intro/image_004.jpg)
+- *Signal range* describes how far a signal travels: nearby cells or distant parts of an organism.
+- *Reception* depends on whether a target cell has a receptor that binds the signal.
+- A cell can encounter a signal without responding to it.
 
-- *Target cell*
+@speaker-notes
 
-- *(b) Synaptic signaling*
+Use this distinction to bridge the signaling routes in this deck to the receptor mechanisms in Lecture 15C.
 
-- *Electrical signal triggers release of neurotransmitter.*
+=== layout: big-image
 
-- *Neurotransmitter diffuses across synapse.*
+@image
 
-- *Local signaling*
+![Steroid hormone signaling](assets/lect15b-cell_comm_1-intro/image_006.jpg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
-# Figure 11.5c
+Steroid hormones can change cell activity by increasing synthesis of new proteins.
 
-@body
+=== layout: big-image
 
-![Slide image 5](assets/lect15b-cell_comm_1-intro/image_005.jpg)
+@image
 
-- *(c) Endocrine (hormonal) signaling*
+![Non-steroid hormone signaling](assets/lect15b-cell_comm_1-intro/image_007.jpg)
 
-- *Long-distance signaling*
+@caption
 
-- *Endocrine cell*
-
-- *Target cell specifically binds hormone.*
-
-- *Hormone travels in bloodstream.*
-
-- *Blood vessel*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- *Steroid Hormones*
-
-![Slide image 6](assets/lect15b-cell_comm_1-intro/image_006.jpg)
-
-- Typically cause the cells to create [new proteins]{underline=true} to affect change
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- *Non-steroid Hormones*
-
-![Slide image 7](assets/lect15b-cell_comm_1-intro/image_007.jpg)
-
-- Hormone binds surface receptor
-- Receptor activates cAMP
-- cAMP activates protein kinases that cause changes in the cell
+Water-soluble hormones bind cell-surface receptors; cAMP and protein kinases relay the signal.
 
 === layout: section
 
@@ -194,7 +221,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 8](assets/lect15b-cell_comm_1-intro/image_008.png)
+![A yeast cell sends a mating signal toward a nearby cell](assets/lect15b-cell_comm_1-intro/image_008.png)
 
 @right
 
@@ -202,88 +229,77 @@ color-theme: genetics
 - The mating of yeast only occurs between haploids, which can be either the a or &#945; (_alpha_) mating type
 - haploid yeast can switch mating type as often as every cell cycle.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 11.2-1
+@image
 
-@body
+![Yeast mating factor exchange](assets/lect15b-cell_comm_1-intro/figure_yeast_signal_exchange.svg)
 
-![Slide image 9](assets/lect15b-cell_comm_1-intro/image_009.jpg)
+@caption
 
-- *Yeast cell, mating type a*
-
-- *Exchange of mating factors*
-
-- *Receptor*
-
-- *&#945; factor*
-
-- *a factor*
-
-- *Yeast cell, mating type &#945;*
-
-- *a*
-
-- *&#945;*
-
-- *1*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.2-2
-
-@body
-
-![Slide image 10](assets/lect15b-cell_comm_1-intro/image_010.jpg)
-
-Native reconstruction needed: 13 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.2-3
-
-@body
-
-![Slide image 11](assets/lect15b-cell_comm_1-intro/image_011.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
+Haploid yeast cells of mating types a and alpha exchange factors that bind receptors on the opposite type.
 
 
-@body
+=== layout: big-image
 
-![Slide image 12](assets/lect15b-cell_comm_1-intro/image_012.jpg)
+@image
 
-- *Individual rod-shaped cells*
+![Yeast mating and cell fusion](assets/lect15b-cell_comm_1-intro/figure_yeast_fusion.svg)
 
-- *1*
+@caption
 
-- *3*
+After mating factor exchange, the haploid cells fuse.
 
-- *2*
 
-- *2*
 
-- *0.5 mm*
+=== layout: big-image
 
-- *2.5 mm*
+@image
 
-- *Spore-forming structure (fruiting body)*
+![Yeast mating produces a diploid cell](assets/lect15b-cell_comm_1-intro/figure_yeast_diploid.svg)
 
-- *Fruiting bodies*
+@caption
 
-- *Aggregation in progress*
+Fusion produces a new diploid cell.
 
-- Soil-dwelling bacteria use chemical signals to share information about nutrient availability.
-- When food is scarce, starving cells secrete a molecule that stimulates neighboring cells to aggregate.
-- The cells form a structure, called a fruiting body capable of surviving until the environment improves.
+
+
+=== layout: big-image
+
+@image
+
+![Bacterial aggregation and fruiting body](assets/lect15b-cell_comm_1-intro/figure_bacterial_aggregation.svg)
+
+@caption
+
+Soil-dwelling bacteria use chemical signals to share information about nutrient availability. When food is scarce, starving cells secrete a molecule that stimulates neighboring cells to aggregate. The cells form a fruiting body capable of surviving until the environment improves.
+
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Signals can act locally or travel long distances; route alone does not determine which cells respond.
+- Target-cell reception depends on a matching receptor.
+- Yeast mating factors coordinate the interaction and fusion of compatible haploid cells.
+- The same communication principles help explain signaling in multicellular organisms and microbes.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Classify signaling by the distance and route a signal travels.
+- Distinguish signal exposure from receptor-based reception.
+- Explain how chemical signals coordinate cell behavior.
+
+=== layout: theend
 
 # THE END

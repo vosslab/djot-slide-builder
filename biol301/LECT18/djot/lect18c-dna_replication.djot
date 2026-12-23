@@ -6,11 +6,26 @@ color-theme: genetics
 
 ## DNA Replication
 
-## Chapter 16
+## Chapter 14
 
 ## Dr. Neil Voss
 
 ## April 1, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare conservative, semiconservative, and dispersive replication models and interpret the evidence from Meselson and Stahl.
+- Explain how complementary base pairing lets each parental DNA strand guide a new strand.
+- Trace replication at a fork and justify leading- and lagging-strand synthesis from strand polarity and the direction DNA polymerase can extend.
+- Describe the roles of replication proteins and explain how proofreading and repair protect DNA sequence information.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 14.3-14.6.
 
 === layout: section
 
@@ -35,17 +50,15 @@ color-theme: genetics
 
 @left
 
-![Slide image 1](assets/lect18c-dna_replication/image_001.png)
+![Red arrows connect DNA to RNA and protein, with looped arrows beside DNA and RNA.](assets/lect18c-dna_replication/image_001.png)
 
 @right
 
-- DNA replication
-  - Performed by DNA polymerase (Arthur Kornberg)
-- RNA transcription
-  - Performed by RNA polymerase (Severo Ochoa)
-- Protein synthesis
-  - Performed by the ribosome (George Palade)
-  - Catalyzed by RNA (Harry Noller)
+- DNA polymerase copies DNA (Arthur Kornberg)
+- RNA polymerase transcribes DNA
+- Severo Ochoa studied RNA synthesis by polynucleotide phosphorylase
+- Ribosomes make proteins (George Palade)
+- RNA catalyzes bond formation (Harry Noller)
 
 === layout: section
 
@@ -55,147 +68,92 @@ color-theme: genetics
 
 # It is easy to produce a copy of double helix DNA
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
+
+@image
+
+![Parental DNA molecule](assets/lect18c-dna_replication/lect18c-page-07.svg)
+
+@caption
+
+Each parental strand provides a template for complementary base pairing.
 
 
-@body
+=== layout: big-image
 
-![Slide image 2](assets/lect18c-dna_replication/image_002.jpg)
+@image
 
-- *A*
+![Separated DNA strands](assets/lect18c-dna_replication/lect18c-page-08.svg)
 
-- *T*
+@caption
 
-- *G*
+Each separated parental strand serves as a template for a complementary partner.
 
-- *C*
+@citation
 
-- *T*
-
-- *A*
-
-- *T*
-
-- *A*
-
-- *G*
-
-- *C*
-
-- *(a) Parent molecule*
-
-- Fig. 16-9-1
-
-=== layout: one-panel
-@replaceme
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 
-@body
+=== layout: big-image
 
-![Slide image 3](assets/lect18c-dna_replication/image_003.jpg)
+@image
 
-Native reconstruction needed: 22 positioned diagram labels.
+![Daughter DNA molecules](assets/lect18c-dna_replication/lect18c-page-09.svg)
 
-- Fig. 16-9-2
+@caption
 
-=== layout: one-panel
-@replaceme
+Each daughter molecule contains one parental strand and one newly synthesized strand.
 
+@citation
 
-@body
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-![Slide image 4](assets/lect18c-dna_replication/image_004.jpg)
-
-Native reconstruction needed: 43 positioned diagram labels.
-
-- Fig. 16-9-3
 
 === layout: section
 
 # The next question is\: How does DNA copy itself? The community came up with three models
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Three DNA replication models](assets/lect18c-dna_replication/lect18c-page-11.svg)
 
-![Slide image 5](assets/lect18c-dna_replication/image_005.jpg)
+@caption
 
-- Fig. 16-10
-
-- *Parent cell*
-
-- *First replication*
-
-- *Second replication*
-
-- *(a) Conservative model*
-
-- *(b) Semiconservative model*
-
-- *(c) Dispersive model*
+Compare the DNA strand patterns after one and two replication rounds.
 
 === layout: section
 
 # Scientists want to test these three hypotheses using cells. But how do we keep track of these microscopic molecules?
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Meselson and Stahl experiment](assets/lect18c-dna_replication/lect18c-page-13.svg)
 
-![Slide image 6](assets/lect18c-dna_replication/image_006.jpg)
+@caption
 
-- *Bacteria cultured*
-- *in medium with* *^15^**N (heavy isotope)*
+Heavy-nitrogen-labeled bacteria were moved to light nitrogen, then DNA density was measured after replication.
 
-- [*Experiment*]{color=#D75E23}
+@citation
 
-- [*Results*]{color=#D75E23}
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-- *Bacteria transferred*
-- *to medium with* *^14^**N (lighter isotope)*
+=== layout: big-image
 
-- *DNA sample centrifuged after first replication*
+@image
 
-- *DNA sample centrifuged after second replication*
+![Replication model predictions](assets/lect18c-dna_replication/lect18c-page-14.svg)
 
-- *Less dense*
+@caption
 
-- *More dense*
+The observed density pattern supports semiconservative replication.
 
-- *1*
+@citation
 
-- *2*
-
-- *3*
-
-- *4*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 7](assets/lect18c-dna_replication/image_007.jpg)
-
-- [*Conclusion*]{color=#D75E23}
-
-- *Predictions\:*
-
-- *First replication*
-
-- *Second replication*
-
-- *Conservative model*
-
-- *Semiconservative model*
-
-- *Dispersive model*
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: two-panels
 
@@ -203,23 +161,20 @@ Native reconstruction needed: 43 positioned diagram labels.
 
 @left
 
-- Grew E. coli bacteria in a medium containing 15N isotope of nitrogen.
-- Made all DNA molecules heavier.
-- Transferred the bacteria to a medium containing 14N isotope of nitrogen.
-- Made all new DNA molecules lighter.
-- Extracted and separated DNA through centrifugation.
-- Resulting bands showed each daughter DNA molecule had one old (15N-labeled) and one new (14N-labeled) strand.
+- Grow E. coli in 15N medium; its DNA becomes heavy.
+- Move cells to 14N medium; newly made DNA is light.
+- Extract DNA and separate it by centrifugation.
+- Bands show daughter DNA with one old (15N-labeled) and one new (14N-labeled) strand.
 
 @right
 
-![Slide image 8](assets/lect18c-dna_replication/image_008.png)
+![Centrifuge tubes and DNA strand diagrams track heavy and light nitrogen labels across successive replication rounds.](assets/lect18c-dna_replication/image_008.png)
 
 === layout: section
 
 # The details of DNA replication
 
 === layout: one-panel
-@replaceme
 
 # [*Team of Enzymes Conduct DNA Replication*]{color=#003366}
 
@@ -245,61 +200,27 @@ Native reconstruction needed: 43 positioned diagram labels.
 
 # What is the format of a bacterial genome? What is the format of a eukaryotic genome?
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
+
+@image
+
+![Bacterial origins of replication](assets/lect18c-dna_replication/lect18c-page-20.svg)
+
+@caption
+
+The bacterial chromosome has one origin from which replication proceeds in both directions.
 
 
-@body
+=== layout: big-image
 
-![Slide image 9](assets/lect18c-dna_replication/image_009.jpg)
+@image
 
-- *Origin of replication*
+![Eukaryotic origins of replication](assets/lect18c-dna_replication/lect18c-page-21.svg)
 
-- *Parental (template) strand*
+@caption
 
-- *Daughter (new) strand*
+Multiple origins allow eukaryotic chromosomes to be copied in parallel.
 
-- *Replication fork*
-
-- *Replication bubble*
-
-- *Double-stranded    DNA molecule*
-
-- *Two daughter DNA molecules*
-
-- *(a) Origins of replication in* *_E. coli_*
-
-- *0.5 &#181;m*
-
-- Fig. 16-12a
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 10](assets/lect18c-dna_replication/image_010.jpg)
-
-- *0.25 &#181;m*
-
-- *Origin of replication*
-
-- *Double-stranded DNA molecule*
-
-- *Parental (template) strand*
-
-- *Daughter (new) strand*
-
-- *Bubble*
-
-- *Replication fork*
-
-- *Two daughter DNA molecules*
-
-- *(b) Origins of replication in eukaryotes*
-
-- Fig. 16-12b
 
 === layout: one-panel
 
@@ -315,38 +236,15 @@ Native reconstruction needed: 43 positioned diagram labels.
 
 # Initiation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.13
+@image
 
-@body
+![Replication proteins at the fork](assets/lect18c-dna_replication/lect18c-page-24.svg)
 
-![Slide image 11](assets/lect18c-dna_replication/image_011.jpg)
+@caption
 
-- *Topoisomerase*
-
-- *Primase*
-
-- *RNA primer*
-
-- *Replication fork*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *5&prime;*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *Helicase*
-
-- *Single-strand binding proteins*
-
-- *3&prime;*
+Helicase opens the fork; topoisomerase, primase, and single-strand binding proteins support copying.
 
 === layout: one-panel
 
@@ -374,12 +272,15 @@ Native reconstruction needed: 43 positioned diagram labels.
 - An enzyme called [primase]{underline=true} can start an RNA chain from scratch and adds RNA nucleotides one at a time using the parental DNA as a template
   - The primer is short (5&#8211;10 nucleotides long), and the 3&prime; end serves as the starting point for the new DNA strand
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Primase and DNA polymerase extend a new strand](assets/lect18c-dna_replication/lect18c-page-27.svg)
 
-![Slide image 12](assets/lect18c-dna_replication/image_012.jpg)
+@caption
+
+Primase makes an RNA primer that DNA polymerase can extend from its 3-prime end.
 
 === layout: section
 
@@ -395,52 +296,61 @@ Native reconstruction needed: 43 positioned diagram labels.
 - Most DNA polymerases require a primer and a DNA template strand
 - The rate of elongation is about [500 nucleotides per second in bacteria and 50 per second in human]{underline=true} cells
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.14
+@image
 
-@body
+![Nucleotide at the growing strand](assets/lect18c-dna_replication/lect18c-page-30.svg)
 
-![Slide image 13](assets/lect18c-dna_replication/image_013.jpg)
+@caption
 
-Native reconstruction needed: 44 positioned diagram labels.
+An incoming deoxynucleoside triphosphate pairs with the exposed template base.
 
-=== layout: one-panel
-@replaceme
+@citation
 
-# Figure 16.14
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-@body
+=== layout: big-image
 
-![Slide image 13](assets/lect18c-dna_replication/image_013.jpg)
+@image
 
-![Slide image 14](assets/lect18c-dna_replication/image_014.png)
+![Nucleotide identity prompt](assets/lect18c-dna_replication/lect18c-page-31.svg)
 
-Native reconstruction needed: 45 positioned diagram labels.
+@caption
 
-=== layout: one-panel
-@replaceme
+Use the figure to identify the nucleotide and write its abbreviation.
 
-# Figure 16.14
+@citation
 
-@body
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-![Slide image 14](assets/lect18c-dna_replication/image_013.jpg)
+=== layout: big-image
 
-![Slide image 14](assets/lect18c-dna_replication/image_014.png)
+@image
 
-Native reconstruction needed: 45 positioned diagram labels.
+![Nucleotide identity reveal](assets/lect18c-dna_replication/lect18c-page-32.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
+The nucleotide shown is dTTP, deoxythymidine triphosphate.
 
-@body
+@citation
 
-![Slide image 14](assets/lect18c-dna_replication/image_013.jpg)
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-Native reconstruction needed: 43 positioned diagram labels.
+=== layout: big-image
+
+@image
+
+![Nucleotide addition and pyrophosphate release](assets/lect18c-dna_replication/lect18c-page-33.svg)
+
+@caption
+
+DNA polymerase adds the nucleotide to the free 3-prime end and releases pyrophosphate.
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: one-panel
 
@@ -462,59 +372,88 @@ Native reconstruction needed: 43 positioned diagram labels.
 - The antiparallel structure of the double helix (two strands oriented in opposite directions) affects replication
 - DNA polymerases add nucleotides [*only to the free 3&prime;-end of a growing strand*]{underline=true}; therefore, a new DNA strand can elongate only in the 5&prime; to 3&prime; direction
 
+=== layout: two-panels
+
+# *Predict the New-Strand Directions*
+
+@left
+
+The fork moves right. Draw on paper or type a new strand along each template, with arrows for polymerase movement. Mark each new strand's 5&prime; and 3&prime; ends; label leading and lagging. Work alone for 2 minutes and keep your first answer. Compare with a partner for 2 minutes; revise in a second color or mark each change. Be ready to point to polymerase direction.
+
+@right
+
+![Replication fork prompt with parental strand ends and rightward fork movement; no new strands are shown.](assets/lect18c-dna_replication/fork-prompt.drawn.svg)
+
+@citation
+
+OpenStax, *Biology 2e*, Section 14.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Pause before the reveal. Require students to use the 5&prime; to 3&prime; synthesis rule and the fork direction, not merely recall strand names. Ask them to mark the growing 3&prime; end.
+
+=== layout: two-panels
+
+# *Check the Strand Directions*
+
+@left
+
+Polymerase reads each template 3&prime; to 5&prime; while extending a new strand 5&prime; to 3&prime;; the strands are antiparallel. On the upper template, synthesis runs right, toward the fork, so the leading strand is continuous. On the lower template, synthesis runs left, away from the fork, as Okazaki fragments. Common error: labeling by template direction alone. Check both arrows against fork movement.
+
+@right
+
+![Replication fork check showing a continuous leading strand and short lagging-strand fragments with their ends and polymerase directions.](assets/lect18c-dna_replication/fork-check.drawn.svg)
+
+@citation
+
+OpenStax, *Biology 2e*, Section 14.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Walk the polymerase from each primer's 3&prime; end. Have students point out that the fork moves right while lagging-strand segments grow away from it.
+
 === layout: one-panel
 
 
 @body
 
-![Slide image 15](assets/lect18c-dna_replication/image_015.jpg)
+![At a DNA replication fork, one new strand extends continuously while the other appears as short Okazaki fragments.](assets/lect18c-dna_replication/image_015.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.15a
+@image
 
-@body
+![Leading and lagging strands](assets/lect18c-dna_replication/lect18c-page-37.svg)
 
-![Slide image 16](assets/lect18c-dna_replication/image_016.jpg)
+@caption
 
-- *Leading strand*
-
-- *Lagging strand*
-
-- *Leading strand*
-
-- *Lagging strand*
-
-- *Primer*
-
-- *Overview Origin of replication*
-
-- *Overall directions of replication*
+The replication bubble has two forks; each fork has a leading and a lagging strand.
 
 === layout: section
 
 # Leading Strand Elongation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.15b
+@image
+
+![Continuous leading-strand synthesis](assets/lect18c-dna_replication/lect18c-page-39.svg)
+
+@caption
+
+DNA polymerase III extends the leading strand continuously toward the fork from its 3-prime end.
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
+
+=== layout: one-panel
+
 
 @body
 
-![Slide image 17](assets/lect18c-dna_replication/image_017.jpg)
 
-Native reconstruction needed: 21 positioned diagram labels.
-
-=== layout: one-panel
-
-
-@body
-
-- Fig. 16-UN5
-
-![Slide image 18](assets/lect18c-dna_replication/image_018.jpg)
+![A molecular model shows DNA polymerase complexes, a sliding clamp, and parental and newly made DNA strands.](assets/lect18c-dna_replication/image_018.jpg)
 
 === layout: one-panel
 
@@ -528,33 +467,16 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 # Lagging Strand Elongation
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Replication bubble strand directions](assets/lect18c-dna_replication/lect18c-page-43.svg)
 
-![Slide image 19](assets/lect18c-dna_replication/image_019.jpg)
+@caption
 
-- *Overview*
+Leading and lagging strands grow in opposite directions around the replication bubble.
 
-- *Origin of replication*
-
-- *Leading strand*
-
-- *Leading strand*
-
-- *Lagging strand*
-
-- *Lagging strand*
-
-- *Overall directions of replication*
-
-- *1*
-
-- *2*
-
-- Fig. 16-16a
 
 === layout: one-panel
 
@@ -565,109 +487,96 @@ Native reconstruction needed: 21 positioned diagram labels.
 - To elongate the other new strand, called the *lagging strand*, DNA polymerase must work in the direction away from the replication fork
 - The lagging strand is synthesized as a series of segments called *Okazaki fragments*, which are joined together by *DNA ligase*
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Primase makes a primer](assets/lect18c-dna_replication/lect18c-page-45.svg)
 
-![Slide image 20](assets/lect18c-dna_replication/image_020.jpg)
+@caption
 
-- *5&prime;*
+Primase places an RNA primer on the lagging-strand template near the fork.
 
-- *3&prime;*
+@citation
 
-- *5&prime;*
+Art: Campbell et al., Pearson.
 
-- *5&prime;*
+=== layout: big-image
 
-- *3&prime;*
+@image
 
-- *3&prime;*
+![Okazaki fragment extension](assets/lect18c-dna_replication/lect18c-page-46.svg)
 
-- *Template strand*
+@caption
 
-- *Origin of replication*
+DNA polymerase extends the primer's 3-prime end away from the advancing fork.
 
-- *Primase makes*
-- *RNA primer.*
+@citation
 
-- *1*
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Lagging-strand fragment extension](assets/lect18c-dna_replication/lect18c-page-47.svg)
 
-![Slide image 21](assets/lect18c-dna_replication/image_021.jpg)
+@caption
 
-Native reconstruction needed: 20 positioned diagram labels.
+After completing fragment 1, DNA polymerase III detaches. A new primer starts the next independent Okazaki fragment, which grows 5-prime to 3-prime.
 
-=== layout: one-panel
-@replaceme
+@citation
 
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-@body
+=== layout: big-image
 
-![Slide image 22](assets/lect18c-dna_replication/image_022.jpg)
+@image
 
-Native reconstruction needed: 28 positioned diagram labels.
+![Second Okazaki fragment](assets/lect18c-dna_replication/lect18c-page-48.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
+DNA polymerase III extends a second Okazaki fragment from its RNA primer.
 
-@body
+@citation
 
-![Slide image 23](assets/lect18c-dna_replication/image_023.jpg)
+Art: Campbell et al., Pearson.
 
-- *DNA pol III makes Okazaki fragment 2.*
+=== layout: big-image
 
-- *2*
+@image
 
-- *5&prime;*
+![Replacing an RNA primer](assets/lect18c-dna_replication/lect18c-page-49.svg)
 
-- *3&prime;*
+@caption
 
-- *5&prime;*
+DNA polymerase I replaces an RNA primer with DNA, extending from the neighboring fragment's 3-prime end.
 
-- *3&prime;*
+@citation
 
-- *4*
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-- *RNA primer for fragment 2*
+=== layout: big-image
 
-- *Okazaki fragment 2*
+@image
 
-- *1*
+![Joining Okazaki fragments](assets/lect18c-dna_replication/lect18c-page-50.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
+DNA ligase seals the remaining nick between adjacent DNA fragments.
 
-@body
+@citation
 
-![Slide image 24](assets/lect18c-dna_replication/image_024.jpg)
-
-Native reconstruction needed: 18 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 25](assets/lect18c-dna_replication/image_025.jpg)
-
-Native reconstruction needed: 27 positioned diagram labels.
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 26](assets/lect18c-dna_replication/image_026.jpg)
+![A table compares bacterial replication proteins and their listed functions.](assets/lect18c-dna_replication/image_026.jpg)
 
 === layout: one-panel
 
@@ -689,83 +598,79 @@ Native reconstruction needed: 27 positioned diagram labels.
 
 @body
 
-![Slide image 27](assets/lect18c-dna_replication/image_027.jpg)
+![A table compares E. coli DNA polymerases across several listed properties.](assets/lect18c-dna_replication/image_027.jpg)
 
 === layout: section
 
 # Quick Review
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.17
+@image
 
-@body
+![Replication fork overview](assets/lect18c-dna_replication/lect18c-page-55.svg)
 
-![Slide image 28](assets/lect18c-dna_replication/image_028.jpg)
+@caption
 
-Native reconstruction needed: 37 positioned diagram labels.
+At a replication bubble, two forks move away from the origin. Leading strands grow toward each fork; lagging strands grow away in fragments.
 
-=== layout: one-panel
-@replaceme
+@citation
 
-# Figure 16.17a
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-@body
+=== layout: big-image
 
-![Slide image 29](assets/lect18c-dna_replication/image_029.jpg)
+@image
 
-- *Overview*
+![Replication bubble strand directions](assets/lect18c-dna_replication/lect18c-page-56.svg)
 
-- *Lagging strand*
+@caption
 
-- *Leading strand*
+Strand polarity determines whether synthesis proceeds toward or away from each fork.
 
-- *Leading strand*
+=== layout: big-image
 
-- *Lagging strand*
+@image
 
-- *Origin of  replication*
+![Leading-strand synthesis](assets/lect18c-dna_replication/lect18c-page-57.svg)
 
-- *Overall directions of replication*
+@caption
 
-=== layout: one-panel
-@replaceme
+DNA polymerase follows the fork and continuously extends the leading strand 5-prime to 3-prime.
 
-# Figure 16.17b
+@citation
 
-@body
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
-![Slide image 30](assets/lect18c-dna_replication/image_030.jpg)
+=== layout: big-image
 
-Native reconstruction needed: 14 positioned diagram labels.
+@image
 
-=== layout: one-panel
-@replaceme
+![Lagging-strand synthesis](assets/lect18c-dna_replication/lect18c-page-58.svg)
 
-# Figure 16.17c
+@caption
 
-@body
+Primers start successive lagging-strand fragments, which each grow 5-prime to 3-prime away from the fork.
 
-![Slide image 31](assets/lect18c-dna_replication/image_031.jpg)
+@citation
 
-Native reconstruction needed: 14 positioned diagram labels.
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: one-panel
 
-# Table 16.1a
+# Bacterial DNA Replication Proteins
 
 @body
 
-![Slide image 32](assets/lect18c-dna_replication/image_032.jpg)
+![A protein table pairs helicase, single-strand binding protein, topoisomerase, and primase with molecular illustrations.](assets/lect18c-dna_replication/image_032.jpg)
 
 === layout: one-panel
 
-# Table 16.1b
+# Bacterial DNA Replication Proteins
 
 @body
 
-![Slide image 33](assets/lect18c-dna_replication/image_033.jpg)
+![A protein table pairs DNA polymerases I and III and DNA ligase with molecular illustrations and functions.](assets/lect18c-dna_replication/image_033.jpg)
 
 === layout: section
 
@@ -777,114 +682,106 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @left
 
-- Complex composition\:
-  - Multiple proteins working together
-  - Ensures accurate replication process
-- Replication dynamics\:
-  - Machine likely remains stationary
-  - DNA threads through the complex
-- DNA polymerase function\:
-  - Reels in parental DNA strand
-  - Synthesizes new daughter DNA strand
-  - Extrudes daughter DNA post-replication
+- Multiple proteins work together to replicate DNA accurately.
+- The replication machine likely remains stationary as DNA threads through it.
+- DNA polymerase reels in parental DNA, synthesizes the daughter strand, and extrudes the copied DNA.
 
 @right
 
-![Slide image 34](assets/lect18c-dna_replication/image_034.png)
+![Two polymerase complexes sit at a fork, with a looped lagging-strand template beside the leading strand.](assets/lect18c-dna_replication/image_034.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 16.18
+@image
 
-@body
+![DNA synthesis at a replication fork](assets/lect18c-dna_replication/lect18c-page-63.svg)
 
-![Slide image 35](assets/lect18c-dna_replication/image_035.jpg)
+@caption
 
-Native reconstruction needed: 21 positioned diagram labels.
+At the fork, polymerase moves with the leading strand's 3-prime end but loops the lagging-strand template so both polymerases can work together.
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: section
 
 # Proofreading and Repairing DNA
 
 === layout: two-panels
-@replaceme
 
 # *DNA Proofreading & Repair*
 
 @left
 
-- Initial error rate\:
-  - [1 error per 10,000 base pairs]{color=red}
-  - Mistakes in nucleotide pairing
-- DNA polymerase function\:
-  - Proofreads new nucleotides
-  - Corrects incorrect pairings
-  - Resumes synthesis after removal
-- Importance of Proofreading & Repair\:
-  - Significantly reduces errors
-  - Improves replication accuracy
-- Final error rate with Proofreading & Repair\:
-  - [Only 1 error per 1,000,000,000 (billion) base pairs]{color=red}
+- Initial copying can have [1 error per 10,000 base pairs]{color=red}, often from incorrect nucleotide pairing.
+- During replication, DNA polymerase proofreads the new strand; mismatch repair can correct errors that escape proofreading.
+- Proofreading and repair improve accuracy to [only 1 error per 1,000,000,000 (billion) base pairs]{color=red}.
 
 @right
 
-![Slide image 36](assets/lect18c-dna_replication/image_036.png)
+![Mismatch-repair steps: mismatch detection, removal, gap filling, and restored complementarity](assets/lect18c-dna_replication/image_036.png)
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: BIOL 301 (2024), p. 65.
 
 === layout: section
 
 # Proofreading
 
 === layout: one-plus-two-panels
-@replaceme
 
-# *E. coli Polymerase*
+# *E. coli DNA Polymerase I*
 
 @left
 
-- E. coli Polymerase has three distinct functions\:
-  - [5&prime;&#8594;3&prime; polymerase activity]{color=red}
-  - [3&prime;&#8594;5&prime; exonuclease activity for proofreading]{color=blue}
-  - [5&prime;&#8594;3&prime; exonuclease activity]{color=#00A933}
-- Each of its three enzymatic activities are done by distinct domains in the structure
+- DNA polymerase I has three distinct activities\:
+  - [5&prime;&#8594;3&prime; polymerase activity]{color=red} extends DNA
+  - [3&prime;&#8594;5&prime; exonuclease activity]{color=blue} proofreads
+  - [5&prime;&#8594;3&prime; exonuclease activity]{color=#00A933} removes RNA primers
+- Each activity is performed by a distinct domain.
 
 @top-right
 
-![Slide image 37](assets/lect18c-dna_replication/image_037.png)
+![DNA polymerase extends a new strand from a primer](assets/lect18c-dna_replication/image_037.png)
 
 @bottom-right
 
-![Slide image 38](assets/lect18c-dna_replication/image_038.png)
+![3-prime to 5-prime proofreading and 5-prime to 3-prime primer removal by exonuclease](assets/lect18c-dna_replication/image_038.png)
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: BIOL 301 (2024), p. 67.
 
 === layout: two-panels
-@replaceme
 
 # *Proofreading\: Mismatch Repair*
 
 @left
 
-- DNA polymerases\:
-  - Proofread newly made DNA
-  - Replace incorrect nucleotides
-  - Repair enzymes (e.g., MutS, MutL, MutH)\:
-- Identify and bind to mismatched bases
-  - Initiate repair by recruiting other proteins
-- Mismatch repair process (SERL)\:
-  - Strand discrimination\: recognition of newly synthesized strand
-  - Excision\: removal of incorrect nucleotide(s)
-  - Resynthesis\: DNA polymerase fills the gap
-  - Ligation\: DNA ligase seals the nick
+- During replication, DNA polymerase proofreads: 3&#8242; to 5&#8242; exonuclease removes a mismatch; 5&#8242; to 3&#8242; synthesis resumes.
+- After replication, MSH2-MSH3 or MSH2-MSH6 recognizes a mismatch; MLH1-PMS2 coordinates repair.
+- Excision removes the new-strand segment; DNA polymerase &#948;/&#949; fills the gap, and DNA ligase I seals the nick.
 
 @right
 
-![Slide image 39](assets/lect18c-dna_replication/image_039.png)
+![Eukaryotic mismatch repair: MSH complexes recognize a mismatch, followed by excision and resynthesis](assets/lect18c-dna_replication/image_039.png)
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: BIOL 301 (2024), p. 68.
+
+@speaker-notes
+
+In E. coli, MutS recognizes and binds the mismatch, MutL coordinates repair proteins, and MutH cuts the unmethylated new strand at a nearby hemimethylated GATC site. The figure shows the eukaryotic counterpart: MSH complexes detect the mismatch, MLH1-PMS2 coordinates repair, excision removes the new-strand segment, a DNA polymerase fills the gap, and ligase seals the nick.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 40](assets/lect18c-dna_replication/image_040.png)
+![A base-pair diagram marks a mismatched nucleotide in a newly forming DNA strand.](assets/lect18c-dna_replication/image_040.png)
 
 === layout: two-panels
 
@@ -892,7 +789,7 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @left
 
-![Slide image 41](assets/lect18c-dna_replication/image_041.png)
+![Sequential diagrams show a mismatched nucleotide removed from the DNA strand before synthesis continues.](assets/lect18c-dna_replication/image_041.png)
 
 @right
 
@@ -905,13 +802,13 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @left
 
-![Slide image 41](assets/lect18c-dna_replication/image_041.png)
+![Sequential diagrams show a mismatched nucleotide removed from the DNA strand before synthesis continues.](assets/lect18c-dna_replication/image_041.png)
 
 @right
 
 - Proofreading and primer-independent initiation have opposite requirements.
 - DNA polymerase proofreading requires a primer.
-- Unlike DNA polymerases, RNA polymerases don't proofread and can initiate synthesis without a primer.
+- RNA polymerases can initiate without a primer; some also proofread.
 
 === layout: two-panels
 
@@ -919,14 +816,13 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @left
 
-![Slide image 42](assets/lect18c-dna_replication/image_042.png)
+![A molecular rendering shows DNA passing through polymerase and exonuclease regions of a protein complex.](assets/lect18c-dna_replication/image_042.png)
 
 @right
 
-- DNA polymerase proofreading requires the 3&prime;->5&prime; exonuclease activity to remove mismatched bases.
-- The newly added base must be relatively unattached to the template for proofreading to work.
-- DNA polymerase must have a loose grip on the bases being added.
-- RNA polymerase can help by gripping the first nucleotide somewhat to facilitate proofreading.
+- DNA polymerase proofreading removes a mismatched 3&#8242; end with 3&#8242; to 5&#8242; exonuclease activity.
+- RNA polymerase starts RNA without a primer.
+- Some RNA polymerases proofread by backtracking and cleaving the RNA.
 
 === layout: section
 
@@ -938,23 +834,18 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @left
 
-- DNA damage sources\:
-  - Chemicals, radiation, X-rays
-  - UV light, harmful molecules (e.g., cigarette smoke)
-- Repair process (RERL)\:
-  - Recognition\: enzymes detect DNA damage
-  - Excision\: nuclease cleaves damaged DNA segment
-  - Resynthesis\: DNA polymerase fills the gap
-  - Ligation\: DNA ligase seals the nick
+- Damage sources: UV light, chemicals (including cigarette smoke), and radiation such as X-rays.
+- Recognition: enzymes detect damage; a nuclease excises the damaged DNA segment.
+- Resynthesis: DNA polymerase fills the gap.
+- Ligation: DNA ligase seals the nick.
 
 @right
 
-![Slide image 43](assets/lect18c-dna_replication/image_043.png)
+![A DNA repair diagram shows a damaged segment, a gap, and a restored continuous strand.](assets/lect18c-dna_replication/image_043.png)
 
 === layout: two-panels
-@replaceme
 
-# Figure 16.19-1
+# Damage Recognition and Excision
 
 @left
 
@@ -962,55 +853,43 @@ Native reconstruction needed: 21 positioned diagram labels.
 
 @right
 
-![Slide image 44](assets/lect18c-dna_replication/image_044.jpg)
+![Nucleotide excision damage recognition](assets/lect18c-dna_replication/lect18c-page-75.svg)
 
-- *Nuclease*
+@citation
 
-- *5&prime;*
-
-- *5&prime;*
-
-- *5&prime;*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: two-panels
-@replaceme
 
-# Figure 16.19-2
+# Repair Synthesis
 
 @left
 
-- nucleotide excision repair
+- Nucleotide excision repair: after the damaged segment is removed, DNA polymerase fills the gap using the intact strand as its template.
 
 @right
 
-![Slide image 45](assets/lect18c-dna_replication/image_045.jpg)
+![Three stages show a damaged DNA segment recognized and cut by nuclease, then DNA polymerase filling the gap from the intact complementary strand; 5-prime and 3-prime ends are labeled.](assets/lect18c-dna_replication/lect18c-page-76.svg)
 
-Native reconstruction needed: 14 positioned diagram labels.
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: two-panels
-@replaceme
 
-# Figure 16.19-3
+# Sealing the Repaired DNA
 
 @left
 
-- nucleotide excision repair
+- Nucleotide excision repair: DNA ligase seals the final nick between repaired DNA and the pre-existing strand.
 
 @right
 
-![Slide image 46](assets/lect18c-dna_replication/image_046.jpg)
+![Four stages show nuclease cutting out damaged DNA, DNA polymerase filling the gap, and DNA ligase sealing the nick; 5-prime and 3-prime ends are labeled.](assets/lect18c-dna_replication/lect18c-page-77.svg)
 
-Native reconstruction needed: 19 positioned diagram labels.
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Campbell et al., Pearson.
 
 === layout: section
 
@@ -1026,25 +905,15 @@ Native reconstruction needed: 19 positioned diagram labels.
 - Enzymes\: helicase separates strands, primase adds RNA primers, polymerase adds nucleotides, ligase seals gaps.
 - Replication steps\: unwinding by helicase, RNA primer addition by primase, nucleotide addition by DNA polymerase, sealing of gaps by ligase.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Replication model summary](assets/lect18c-dna_replication/lect18c-page-80.svg)
 
-![Slide image 46](assets/lect18c-dna_replication/image_005.jpg)
+@caption
 
-- *Parent cell*
-
-- *First replication*
-
-- *Second replication*
-
-- *(a) Conservative model*
-
-- *(b) Semiconservative model*
-
-- *(c) Dispersive model*
+Semiconservative replication predicts one old strand and one new strand in each daughter molecule.
 
 === layout: one-panel
 
@@ -1052,10 +921,14 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-- They grew E. coli bacteria in a medium containing N15 isotope of nitrogen, which made all DNA molecules heavier.
-- They then transferred the bacteria to a medium containing N14 isotope, which made all new DNA molecules lighter.
-- The DNA was then extracted and separated through centrifugation, and the resulting bands showed that each daughter DNA molecule had one N15-labeled (old) and one N14-labeled (new) strand.
-- This experiment confirmed the semi-conservative model of DNA replication.
+- Grow E. coli in ^15^N medium until its DNA is heavy; then shift cells to ^14^N medium.
+- After one replication round, DNA forms one intermediate-density band, ruling out conservative replication.
+- After two rounds, DNA forms intermediate-density and light (^14^N) bands.
+- The two bands rule out dispersive replication and support semiconservative replication.
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -1063,9 +936,13 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-- DNA polymerases are responsible for adding nucleotides during DNA replication.
-- Most DNA polymerases have a 3&prime;&#8594;5&prime; exonuclease proofreading domain to remove mismatched nucleotides.
-- DNA polymerase proofreading requires loose attachment of the newly added base to the template.
+- DNA polymerases extend a new strand by adding nucleotides at its growing 3&prime; end.
+- A proofreading polymerase can remove a mismatched nucleotide from that end with 3&prime; to 5&prime; exonuclease activity.
+- The polymerase then resumes DNA synthesis in the 5&prime; to 3&prime; direction.
+
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -1073,11 +950,24 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-- Errors in DNA replication can occur due to various reasons, including DNA damage, oxidative stress, and mutations.
-- Mismatch repair system and nucleotide excision repair system are the two primary mechanisms that cells use to repair errors in DNA replication.
-- If DNA replication errors are not repaired, they can lead to mutations, which can cause various diseases, including cancer.
+- Copying errors can arise during replication; DNA damage from UV light or chemicals can also alter DNA independently of copying.
+- Mismatch repair corrects some replication mismatches after synthesis; nucleotide excision repair removes damaged DNA segments, such as UV-induced lesions.
+- If copying errors or DNA damage remain unrepaired, they can contribute to mutations.
 
-=== layout: section
-@replaceme
+@citation
+
+Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Semiconservative replication gives each daughter DNA molecule one parental strand and one newly synthesized strand.
+- At each replication fork, complementary base pairing and DNA polymerase's 5&prime; to 3&prime; rule shape continuous leading-strand synthesis and discontinuous lagging-strand synthesis.
+- Primase starts synthesis, polymerases extend DNA, and ligase joins fragments. Proofreading removes some mismatched 3&prime; ends during replication; mismatch repair and nucleotide excision repair address different problems.
+
+=== layout: theend
 
 # THE END

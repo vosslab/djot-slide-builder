@@ -6,63 +6,111 @@ color-theme: genetics
 
 ## COVID-19 Virus Content
 
+## Chapter 21
+
 ## Dr. Neil Voss
 
 ## April 29, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Distinguish a fictional scene, a dated report, a scientific publication, and an opinion.
+- Explain what a source can support and what it cannot establish.
+- Evaluate how a film uses biology while keeping its claims in historical context.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 21.1-21.3 for context.
+
 === layout: one-panel
-@replaceme
+
+# A Historical Case Study In Media And Evidence
+
+@body
+
+This lecture preserves a 2020-era discussion of COVID-19 and outbreak films. Treat its dated reporting and estimates as historical examples, not current medical information.
+
+As you read, ask: Who made this claim? When? What kind of evidence is offered? What remains uncertain?
+
+For background only, see OpenStax Biology 2e, Section 21.1, *Viral Evolution, Morphology, and Classification*: [OpenStax Biology 2e](https://openstax.org/details/books/biology-2e). This historical case study is not a current disease briefing.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Frame this deck as a historical media-literacy case. Do not present its dated estimates, disease claims, or treatment coverage as current guidance. Keep the class focus on source type, date, evidence, and uncertainty.
+
+=== layout: one-panel
 
 # *Definitions*
 
 @body
 
-- [*Outbreak*]{color=red underline=true} &#8211; a [sudden rise]{color=red} in the incidence of a disease
-- [*Pandemic*]{color=blue underline=true} &#8211; occurring over a [wide area]{color=blue} and affecting an exceptionally [high proportion]{color=blue} of the population
-    - a [pandemic]{color=blue} [outbreak]{color=red} of a disease &#8211; an [outbreak]{color=red} of a disease that occurs over a [wide geographic area]{color=blue} and affects an exceptionally [high proportion]{color=blue} of the population
-- [*Epidemic*]{color=#00A933 underline=true} &#8211; affecting or tending to affect a disproportionately [large number]{color=#00A933} of individuals within a population, community, or region [at the same time]{color=#00A933}
-    - an [outbreak]{color=red} of [epidemic]{color=#00A933} disease &#8211;&#160;an [outbreak]{color=red} of disease that [spreads quickly]{color=red} and affects [many individuals at the same time]{color=#00A933}
+- *Epidemic*: cases above the expected level in a population, place, and time.
+- *Outbreak*: an epidemic, often in a smaller area.
+- *Pandemic*: an epidemic spread across countries or continents, usually affecting many people.
+
+If a headline reports 40 cases, what else must you know to call that an outbreak?
+
+@citation
+
+[CDC, Principles of Epidemiology, Lesson 1, Section 11](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html)
+
+@speaker-notes
+
+Expected response: compare 40 cases with the expected level for the relevant population, place, and time; the count alone is not enough.
 
 === layout: one-panel
-@replaceme
 
 # *Naming System*
 
 @body
 
-- the infectious virus
-  - severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
-    - named by the Coronavirus Study Group (CSG) of the International Committee on Taxonomy of Viruses (ICTV)
-- the disease and it&#8217;s symptoms
-  - coronavirus disease 2019 (COVID-19)
-    - named by the World Health Organization (WHO)
+- *Virus:* severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+- *Named by:* Coronavirus Study Group (CSG) of the International Committee on Taxonomy of Viruses (ICTV), announced February 11, 2020.
+- *Disease:* coronavirus disease 2019 (COVID-19)
+- *Named by:* World Health Organization (WHO), announced February 11, 2020.
 
-- [https\://doi.org/10.1101/2020.02.07.937862](https://doi.org/10.1101/2020.02.07.937862)
+@citation
+
+[WHO, naming the disease and virus (February 11, 2020)](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/naming-the-coronavirus-disease-%28covid-2019%29-and-the-virus-that-causes-it); [Coronavirus Study Group, DOI](https://doi.org/10.1101/2020.02.07.937862)
 
 === layout: section
 
-# COVID-19 is a [pandemic]{color=blue} [outbreak]{color=red} an outbreak of a disease that occurs over a wide geographic area and affects an exceptionally high proportion of the population
+# Why did WHO describe COVID-19 as a pandemic in March 2020?
 
 === layout: one-panel
-@replaceme
 
 # [*Contagion (2011)*]{color=#B47804}
 
 @body
 
-![Slide image 1](assets/lect26e-cotagion-edit/image_001.png)
+![Poster for the 2011 film Contagion, with an ensemble cast above the tagline Nothing Spreads Like Fear](assets/lect26e-cotagion-edit/image_001.png)
 
 === layout: one-panel
-@replaceme
 
-# [*Contagion Movie*]{color=#B47804} *compared to COVID-19*
+# Contagion (2011) Compared With COVID-19
 
 @body
 
-- the movie virus jumped from bat to pig to people &#8212; SARS-CoV-2 in all likelihood jumped from bat to human
-- [imaginary Contagion disease kills 25-30% of those infected]{color=#B47804}
-  - a magnitude beyond the estimated \~2% death rate in the current outbreak
-  - The case fatality rate of the seasonal flu in the US is around 0.1% to 0.2%, while the case fatality rate for COVID-19, measured in the cited study, was 2.3%.
+- The film's bat-to-pig-to-person chain is the fictional origin story for MEV-1.
+- SARS-CoV-2 is the virus; COVID-19 is the disease it causes.
+- SARS-CoV-2's origin remains under investigation. Available evidence does not establish a known direct bat-to-human route.
+- WHO characterized COVID-19 as a pandemic on March 11, 2020; this is a dated historical classification.
+
+@citation
+
+[WHO, March 11, 2020 briefing](https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020); [WHO SAGO origins assessment (2025)](https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19).
+
+@speaker-notes
+
+Keep the film's invented MEV-1 origin separate from scientific uncertainty about SARS-CoV-2 origins. Do not present the fictional plot as a confirmed zoonotic route.
 
 === layout: section
 
@@ -83,74 +131,101 @@ color-theme: genetics
 
 @body
 
-![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
+![Zoonosis pathway](assets/lect26e-cotagion-edit/zoonosis-figure-plain.svg)
 
 === layout: one-panel
-@replaceme
 
 # *Zoonosis*
 
 @body
 
-![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
-
-- [*Reservoir Hosts*]{color=red}
+![Zoonosis pathway with reservoir hosts label](assets/lect26e-cotagion-edit/zoonosis-figure-reservoir.svg)
 
 === layout: one-panel
-@replaceme
 
 # *Zoonosis*
 
 @body
 
-![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
-
-- [*Amplifier*]{color=green}
-- [*Hosts*]{color=green}
+![Zoonosis pathway with amplifier hosts label](assets/lect26e-cotagion-edit/zoonosis-figure-amplifier.svg)
 
 === layout: one-panel
-@replaceme
 
 # *Zoonosis*
 
 @body
 
-![Slide image 2](assets/lect26e-cotagion-edit/image_002.png)
-
-- [*Humans*]{color=orange}
+![Zoonosis pathway with humans label](assets/lect26e-cotagion-edit/zoonosis-figure-humans.svg)
 
 === layout: two-panels
-@replaceme
 
 # [*MEV1*]{color=#B47804} *vs SARS-CoV-2*
 
 @left
 
-- Similar
-  - originated in Asia
-  - transferred from bats to humans
+- *Contagion*'s fictional MEV-1
+- Film route: bat -> pig -> person
+- Fictional case-fatality rate: 25-30%
 
 @right
 
-- Different
-  - Final mortality rate of 25-30% in movie
-  - Estimates range 1-4% for COVID-19
+- SARS-CoV-2 was first reported in China
+- Exact pathway remains unresolved
+- Evidence favors zoonotic spillover
 
 === layout: one-panel
-@replaceme
 
-# *Fatality Rates*
+# Case fatality estimates vary by context
 
 @body
 
-{vertical-align=middle column-widths=1,1.00008}
-| [*Disease*]{text-align=center} | [*Estimated case* *fatality rate (CFR)*]{text-align=center} |
-| SARS-CoV1 | 10% Venkatesh and Memish (&#8206;2004)&#8206; Munster et al. (2020) |
-| MERS-CoV | 34% Munster et al. (2020) |
-| Seasonal flu (US) | 0.1% US CDC |
-| Ebola | 50% (40%; 2013-16 outbreak) WHO (2020) Shultz et al. (2016) |
-| SARS-CoV2 | 1.82% |
-| [Contagion MEV-1]{color=#B47804} | [25-30%]{color=#B47804} |
+{vertical-align=middle column-widths=1,2}
+| [*Example*]{text-align=center} | [*Case-fatality estimate*]{text-align=center} |
+| SARS-CoV-1 | 10% (2003) |
+| MERS-CoV | 34% (2020) |
+| US flu | 0.1% (NEJM, 2020) |
+| Ebola | 50% avg.; ~40% (W. Africa, 2014-16) |
+| SARS-CoV-2 | 2.3% (China, Feb 2020) |
+| [MEV-1]{color=#B47804} | [25-30% (film only)]{color=#B47804} |
+
+@citation
+
+[China CDC Weekly (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/); [NEJM (2020)](https://www.nejm.org/doi/10.1056/NEJMe2002387). Different populations and case definitions; these are not direct comparisons.
+
+@speaker-notes
+
+These historical values come from different sources, dates, populations, and case definitions; they are not directly comparable, are not infection-fatality rates, and are not fixed viral properties. For SARS-CoV-2, 2.3% is 1,023 deaths among 44,672 confirmed cases reported by China CDC Weekly through February 11, 2020. This is an early reported-case estimate, not a timeless rate. The US seasonal-flu example is the historical ~0.1% case-fatality estimate discussed by NEJM in 2020; it replaces the original 0.1-0.2% range. Ebola's 50% is WHO's average case-fatality rate across outbreaks; ~40% is the approximate ratio in the 2014-16 West Africa outbreak (>28,600 cases and 11,325 deaths). The earlier source labels the event 2013-16; WHO's situation page labels it 2014-16: https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-west-africa. Sources retained from the original comparison: SARS-CoV-1, Venkatesh and Memish (2004) and Munster et al. (2020); MERS-CoV, Munster et al. (2020); US seasonal flu, CDC (publication date unspecified in the original); Ebola, WHO (2020) and Shultz et al. (2016); SARS-CoV-2, China CDC Weekly (2020), https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/; the WHO-China Joint Mission report (published February 28, 2020), https://www.who.int/publications/i/item/report-of-the-who-china-joint-mission-on-coronavirus-disease-2019-%28Covid-19%29, and WHO, "COVID-19: A call to address non-communicable diseases" (2020), https://www.who.int/china/news/feature-stories/detail/covid-19-a-call-to-address-non-communicable-diseases, retained as historical context, not as sources for the 2.3% count; US flu, NEJM (2020), https://www.nejm.org/doi/10.1056/NEJMe2002387; fictional MEV-1, *Contagion* (2011). WHO's 2025 origin assessment says evidence favors zoonotic spillover while the exact pathway remains unresolved: https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19. The film route and mortality figure are fictional, not outbreak estimates.
+
+=== layout: one-panel
+
+# Activity: What Does Each Source Let Us Say?
+
+@body
+
+Work from the movie comparison and rate table just shown.
+
+1. Individually, take 3 minutes to classify one claim as *fiction*, *historical report*, *scientific estimate*, or *opinion*. Record the source and date if shown, then state one conclusion it supports and one it cannot establish. Commit before comparing.
+2. Compare your reasoning with a partner for 2 minutes. If working alone, write one plausible alternative classification and explain why you keep or reject it.
+3. Revise for 2 minutes. Keep both versions and name the evidence that changed or strengthened your conclusion.
+
+@speaker-notes
+
+Students should point to a particular item in the preceding comparison or table. Ask them to separate a movie premise from the historical research claims and from an evaluative judgment. Do not invite a present-day medical conclusion.
+
+=== layout: one-panel
+
+# Feedback: Match The Claim To Its Source
+
+@body
+
+- Fiction: the *Contagion* MEV-1 values are a movie scenario; calling a film "good" or "bad" is an opinion.
+- Historical report and estimate: China CDC Weekly reported 1,023 deaths among 44,672 confirmed cases in China through February 11, 2020 (2.3%, an early reported-case fatality estimate).
+- Different populations and case definitions limit comparisons. WHO reported 11,325 deaths among more than 28,600 Ebola cases in West Africa in 2014-16; these are historical counts.
+- A source can document what was claimed at a time without proving that it is correct or current.
+
+@speaker-notes
+
+Ask students which evidence phrase in their response changed after discussion. Reinforce that source type, date, and support determine the scope of a conclusion.
 
 === layout: one-panel
 
@@ -165,28 +240,31 @@ color-theme: genetics
   - assigned using computational framework of comparative genomics
   - With respect to novelty, SARS-CoV-2 differs from the two other zoonotic coronaviruses, SARS-CoV and MERS-CoV,
 
-=== layout: one-panel
+=== layout: two-panels
 
+@left
 
-@body
+- Source publication:
+  - [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
 
-![Slide image 3](assets/lect26e-cotagion-edit/image_003.png)
+@right
 
-- [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
+![Diagram traces virus and disease names across the CSG, ICTV, and WHO, including MERS, SARS, and COVID-19](assets/lect26e-cotagion-edit/image_003.png)
 
-=== layout: one-panel
+=== layout: two-panels
 
+@left
 
-@body
+- Source publication:
+  - [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
 
-![Slide image 4](assets/lect26e-cotagion-edit/image_004.png)
+@right
 
-- [https\://doi.org/10.1038/s41564-020-0695-z](https://doi.org/10.1038/s41564-020-0695-z)
+![Branching coronavirus tree compares virus relationships with a list of species names](assets/lect26e-cotagion-edit/image_004.png)
 
 === layout: section
-@replaceme
 
-# Movie Clip\: [Contagion (2011)]{color=#B47804} Fomites
+# Movie Clip: Contagion (2011) - Fomites
 
 === layout: one-panel
 
@@ -194,12 +272,14 @@ color-theme: genetics
 
 @body
 
-- The virus is transmitted in the air or by touch.
-  - The virus is transmitted when a healthy person touches something that a person with the virus touched.
-  - The virus can also be transmitted in the air when they cough or sneeze directly into the air without covering their mouth with a sleeve or elbow.
-- Fomites refer to the transmission of viruses to healthy individuals through surfaces like door knobs, water fountains, elevator buttons, and from other people who have the virus.
-  - The average person touches their face 2000-3000 times a day.
-- How does this compare to COVID-19?
+- The film uses contaminated surfaces, or fomites, as a visible plot device.
+- For COVID-19, respiratory particles are the primary route of transmission. Surface transmission is possible but is not the primary route.
+- The inherited face-touching count is an old classroom claim, not needed to explain COVID-19 transmission.
+- How does the film's emphasis compare with this evidence?
+
+@citation
+
+[CDC, "Similarities and Differences between Flu and COVID-19"](https://www.cdc.gov/flu/about/flu-vs-covid19.html).
 
 === layout: one-panel
 
@@ -207,35 +287,34 @@ color-theme: genetics
 
 @body
 
-- Being in contact with a person who is already infected
-- touching surface or items that an infected person has already touched and touching your face with the hands
+- Respiratory particles are the primary route for COVID-19 transmission.
+- Fomites provide a useful film-literacy example; they are not the primary COVID-19 route.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Contagion (2011)*
+@left
 
-@body
-
-![Slide image 4](assets/lect26e-cotagion-edit/image_001.png)
-
+- *Contagion (2011)*
 - GOOD
 - MOVIE
 
-=== layout: one-panel
-@replaceme
+@right
 
-# *Outbreak (1995)*
+![Poster for the 2011 film Contagion, with an ensemble cast above the tagline Nothing Spreads Like Fear](assets/lect26e-cotagion-edit/image_001.png)
 
-@body
+=== layout: two-panels
 
-![Slide image 5](assets/lect26e-cotagion-edit/image_005.png)
+@left
 
+- *Outbreak (1995)*
 - BAD
 - MOVIE
 
+@right
+
+![Poster for the 1995 film Outbreak, with three cast portraits and the title against a red background](assets/lect26e-cotagion-edit/image_005.png)
+
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -246,103 +325,101 @@ color-theme: genetics
 
 === layout: section
 
-# Movie Clip\: [Outbreak (1995)]{color=red} Hazmat suit public
+# Movie Clip: Outbreak (1995) - Hazmat suit public
 
 === layout: section
 
 # R~0~ factor
 
 === layout: section
-@replaceme
 
-# Movie Clip\: [Contagion (2011)]{color=#B47804} R-naught
+# Movie Clip: Contagion (2011) - R-naught
 
 === layout: one-panel
 
-# *6. Explain what R**~0~* *(R-naught) means?*
+# 6. Explain What R~0~ Means
 
 @body
 
-- R~0~ is referred to as the reproductive rate of the virus.
-- It provides a way to track how many people get infected for every one person that gets sick.
-  - It is essentially the way to study how a virus multiplies/replicates and how fast people get infected.
+- R~0~ is a model-based average number of secondary infections arising from one infection under specified susceptible-population conditions.
+- It is not a fixed viral property, a measure of disease severity, or a count that applies unchanged to every setting.
 
 === layout: stacked-panels
 
-# *R**~0~* *factor*
+# R~0~ Factor
 
 @top
 
-- R~0~ is pronounced &#8220;R naught&#8221; or &#8220;R zero&#8221; and often referred to as the basic reproduction number
-- indicates how contagious an infectious disease is.
-  - It&#8217;s also referred to as the reproduction number. As an infection spreads to new people, it reproduces itself.
-- R~0~ tells you the average number of people who will catch a disease from one contagious person.
-  - If a disease has an R~0~ of 18, a person who has the disease will transmit it to an average of 18 other people, as long as no one has been vaccinated against it or is already immune to it in their community.
+- R~0~ (&#8220;R naught&#8221; or &#8220;R zero&#8221;) is the basic reproduction number: transmission potential under stated model conditions.
+- R~0~ is a baseline quantity; effective R~t~ changes with conditions, behavior, and immunity.
 
 @bottom
 
-- [https\://en.wikipedia.org/wiki/Basic\_reproduction\_number](https://en.wikipedia.org/wiki/Basic_reproduction_number)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 6](assets/lect26e-cotagion-edit/image_006.png)
+- [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 7](assets/lect26e-cotagion-edit/image_007.png)
+![Two fictional transmission trees compare Ebola and SARS, with one blue starting figure and red descendants](assets/lect26e-cotagion-edit/image_006.png)
+
+=== layout: one-panel
+
+
+@body
+
+![Historical graph shows symptom-free infection proportions declining over 28 days, with percentile and mean curves](assets/lect26e-cotagion-edit/image_007.png)
 
 === layout: two-panels
 
-# *COVID-19 R**~0~*
+# COVID-19 R~0~
 
 @left
 
-- COVID-19 has an estimated R0 of 2-2.5, which is relatively high
+- An early 2020 WHO-China report gave an R~0~ estimate of 2-2.5 for its context and model.
+- R~t~ changes over time and conditions; neither number measures severity.
 
 @right
 
-![Slide image 8](assets/lect26e-cotagion-edit/image_008.png)
+![Historical table lists diseases, transmission categories, and estimated basic reproduction numbers](assets/lect26e-cotagion-edit/image_008.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect26e-cotagion-edit/image_009.png)
+![Historical infographic contrasts projected case counts after five and thirty days under two exposure scenarios](assets/lect26e-cotagion-edit/image_009.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 10](assets/lect26e-cotagion-edit/image_010.png)
+![Cartoon transmission trees compare Ebola and SARS, with a blue starting figure and increasing red branches](assets/lect26e-cotagion-edit/image_010.png)
 
 === layout: section
 
 # Incubation Period
 
 === layout: one-panel
-@replaceme
 
-# *Serial Interval and Incubation Period*
+# Serial Interval And Incubation Period
 
 @body
 
 - [Serial interval]{color=#00A933}
-  - average number of days between someone catching the virus and passing it on to someone else
-  - [estimated at 4.0 to 4.6 days]{color=gray}
+  - time from symptom onset in one linked person to symptom onset in the person they infect
+  - one 2020 study estimated a median of 4.0 days across linked pairs
 - [Incubation period]{color=#BF0041}
   - time between exposure to disease/virus and showing first symptoms
   - [estimated to be 5.1 days]{color=gray}
-- When the [serial interval]{color=#00A933} is shorter than the [incubation period]{color=#BF0041}, pre-symptomatic transmission is more likely frequently than symptomatic transmission
-  - In Singapore, transmission during the incubation period was estimated to account for 6.4 percent; in such cases, the exposures occurred one to three days prior to symptom development
+- A serial interval shorter than an incubation period is consistent with some transmission before symptoms; it does not by itself quantify how much.
+- One 2020 Singapore report attributed 6.4% of 157 local cases to presymptomatic transmission in its investigation.
+
+@citation
+
+[Nishiura et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/32145466/); [CDC MMWR (2020), Singapore early cases](https://www.cdc.gov/mmwr/volumes/69/wr/mm6914e1.htm).
 
 === layout: stacked-panels
 
@@ -350,18 +427,16 @@ color-theme: genetics
 
 @top
 
-- Incubation period for the MER-1 virus is less than 10 days.
-- The incubation period is the time from exposure to the causative agent until the first symptoms develop and is characteristic for each disease agent.
-  - To determine the most likely period of exposure for an outbreak, you need to know the average incubation period for the disease and the range of incubation periods, which are the minimum and maximum reported incubation periods.
+- In the film, MER-1's incubation period is under 10 days.
+- Incubation runs from exposure to first symptoms and is characteristic of each disease agent; an outbreak estimate uses its average and observed minimum-to-maximum range.
 
 @bottom
 
-- [https\://www.cdc.gov/training/QuickLearns/exposure/2.html](https://www.cdc.gov/training/QuickLearns/exposure/2.html)
+- [CDC QuickLearn: Exposure](https://www.cdc.gov/training/QuickLearns/exposure/2.html)
 
 === layout: one-panel
-@replaceme
 
-# *COVID-19 Incubation Rate*
+# Early COVID-19 Incubation Estimate
 
 @body
 
@@ -369,19 +444,22 @@ color-theme: genetics
 - 97.5% of those who develop symptoms will do so within 11.5 days
   - similar to SARS
   - There were 181 confirmed cases with identifiable exposure and symptom onset windows to estimate the incubation period of COVID-19
-- These estimates imply that, under conservative assumptions, 101 out of every 10 000 cases (99th percentile, 482) will develop symptoms after 14 days of active monitoring or quarantine.
+- These estimates came from an early 2020 sample and are not current isolation or monitoring guidance.
+- Later Omicron-period studies reported shorter median incubation periods of about 3-4 days.
 
 - [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
+- Later context: [CDC COVID-19 Clinical Presentation](https://www.cdc.gov/covid/hcp/clinical-care/covid19-presentation.html)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+- Early incubation study:
+  - [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
 
-![Slide image 11](assets/lect26e-cotagion-edit/image_011.png)
+@right
 
-- [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
+![Early 2020 graph shows the estimated proportion of symptomatic infections yet to develop symptoms over 28 days](assets/lect26e-cotagion-edit/image_011.png)
 
 === layout: section
 
@@ -393,11 +471,9 @@ color-theme: genetics
 
 @body
 
-![Slide image 12](assets/lect26e-cotagion-edit/image_012.png)
+![Flatten the curve diagram contrasts a tall red surge without protective measures with a lower blue curve beneath capacity](assets/lect26e-cotagion-edit/image_012.png)
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
@@ -406,63 +482,55 @@ color-theme: genetics
 - [https\://www.washingtonpost.com/graphics/2020/world/corona-simulator/](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/)
 
 === layout: two-plus-one-panels
-@replaceme
 
 # *Comparison of the Results*
 
 @top-left
 
-![Slide image 13](assets/lect26e-cotagion-edit/image_013.png)
+![Four historical scenario plots show progressively lower and broader peaks from free-for-all to extensive distancing](assets/lect26e-cotagion-edit/image_013.png)
 
 @bottom-left
 
-![Slide image 14](assets/lect26e-cotagion-edit/image_014.png)
+![Comparison plot uses a shared healthcare capacity line to show fewer cases during a flatter projected surge](assets/lect26e-cotagion-edit/image_014.png)
 
 @right
 
-- health care
-- capacity line
-
-- health care
-- capacity line
+- The dashed horizontal line marks the same health-care capacity level in each graph.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 15](assets/lect26e-cotagion-edit/image_015.png)
+![Flatten the curve cartoon pairs a tall teal curve with a capacity line and a panel comparing illness to a cold or flu](assets/lect26e-cotagion-edit/image_015.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 16](assets/lect26e-cotagion-edit/image_016.png)
+![Flatten the curve cartoon contrasts a broad amber curve below capacity with a lighter higher curve](assets/lect26e-cotagion-edit/image_016.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 17](assets/lect26e-cotagion-edit/image_017.png)
+![Historical infographic projects one person's contacts growing to 406 people after thirty days](assets/lect26e-cotagion-edit/image_017.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 18](assets/lect26e-cotagion-edit/image_018.png)
+![Historical infographic projects fifteen people after thirty days in a fifty percent lower exposure scenario](assets/lect26e-cotagion-edit/image_018.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 19](assets/lect26e-cotagion-edit/image_019.png)
+![Historical infographic projects two and a half people after thirty days in a seventy five percent lower exposure scenario](assets/lect26e-cotagion-edit/image_019.png)
 
 === layout: one-panel
 
@@ -470,14 +538,13 @@ color-theme: genetics
 
 @body
 
-- &#8220;flatten the surge in serious cases&#8221; to a level that will not put a strain on the hospital system.
-- Governor Cuomo said \[New York\] state will need\:
-  - 110,000 hospital beds &#8211; they have 53,000, 83% of which are occupied.
-  - 20,000-37,000 ICU beds &#8211; they have 3,000, 80% of which are occupied.
-  - they have 10,000 ventilators
-    - looking to buy more, but was beat to the punch by China, South Korea and Italy.
+- Cuomo described flattening serious-case surges to avoid straining hospitals.
+- His March 17, 2020 projection: 55,000-110,000 hospital beds (53,000 then; 83% occupied), 20,000-37,000 ICU beds (3,000; 80% occupied), and 10,000 ventilators.
+- This was a projection, not later actual demand. [Cuomo's March 17 briefing and transcript](https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-cuomo-announces-three-way-agreement-legislature).
 
-- [https\://www.forbes.com/sites/arielshapiro/2020/03/17/cuomo-says-new-york-needs-as-many-as-37000-icu-beds-it-only-has-3000/#6b58cf95739f](https://www.forbes.com/sites/arielshapiro/2020/03/17/cuomo-says-new-york-needs-as-many-as-37000-icu-beds-it-only-has-3000/#6b58cf95739f)
+@speaker-notes
+
+Cuomo said New York was seeking more ventilators and had been outbid by China, South Korea, and Italy. Keep every quantity on this slide framed as a March 2020 projection and comparison with then-reported capacity.
 
 === layout: section
 
@@ -488,123 +555,112 @@ color-theme: genetics
 
 @body
 
-![Slide image 20](assets/lect26e-cotagion-edit/image_020.png)
+![Historical stop the spread cartoon shows a high orange case curve above capacity and a panel labeled no collective response](assets/lect26e-cotagion-edit/image_020.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 21](assets/lect26e-cotagion-edit/image_021.png)
+![Historical stop the spread cartoon shows a low green curve and a panel labeled strong collective response](assets/lect26e-cotagion-edit/image_021.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 22](assets/lect26e-cotagion-edit/image_022.png)
+![Historical stop the spread cartoon shows a brief rise, long low curve, and panel depicting a short term response](assets/lect26e-cotagion-edit/image_022.png)
 
 === layout: section
 
-# 9. The CDC classifies infectious agents by four &#8220;Biosafety Levels&#8221; (BSL)
+# Film Literacy: Containment And Risk
 
 === layout: section
 
-# Movie Clip\: [Outbreak (1995)]{color=red} BSL labs
+# Movie Clip: Outbreak (1995) - BSL labs
 
 === layout: one-panel
 
-# *Biosafety Labs*
+# How Films Signal Biosafety
 
 @body
 
-- BSL1\: agents not known to consistently cause disease in healthy adults
-  - PPE\: basic safety, no special equipment
-- BSL2\: agents that pose a danger if accidentally inhaled, swallowed, or exposed to the skin
-  - PPE\: gloves, eyewear, handwashing sinks, and waste decontamination facilities
-- BSL3\: agents that can be transmitted through the air and cause potentially lethal infection
-  - PPE\:  gas-tight enclosure, clothing decontamination, sealed windows, and specialized ventilation systems
-- BSL4\: agents that pose a high risk of life-threatening disease for which no vaccine or therapy is available
-  - PPE\: wear full-body, air-supplied suits and shower when exiting
+- Films use suits, barriers, and sealed rooms as quick visual signals of danger.
+- Real containment choices are risk-based and consider the work and its hazards.
+- A containment level does not determine which hosts an agent can infect.
+- Use the movie scenes to ask what the story implies and what evidence the scene does not provide.
 
-- [https\://www.niaid.nih.gov/research/biodefense-biosafety-labs](https://www.niaid.nih.gov/research/biodefense-biosafety-labs)
+@speaker-notes
+
+Keep the discussion at the level of interpreting a fictional scene. Do not turn the film into a checklist, lab procedure, or claim that a containment label determines host specificity.
 
 === layout: section
 
-# Movie Clip\: [Outbreak (1995)]{color=red} suit tear
+# Movie Clip: Outbreak (1995) - suit tear
 
 === layout: section
-@replaceme
 
-# Movie Clip\: [Contagion (2011)]{color=#B47804} BSL4 suits
+# Movie Clip: Contagion (2011) - BSL4 suits
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 23](assets/lect26e-cotagion-edit/image_023.png)
+![Flatten the curve diagram appears above a comic panel with one person speaking beside a faded figure](assets/lect26e-cotagion-edit/image_023.png)
 
 === layout: one-panel
 
-# *10. Why did the CDC say they cannot grow the virus in cells? What type of cells were successful?*
+# 10. What Does The Film Claim About The Culture Attempt?
 
 @body
 
-- CDC couldn't grow the virus in cells because they were using BSL-4 and the cells were dying.
-  - Sussman was able to grow the virus in a bat cell line and was successful using BSL-3.
-- The CDC cannot grow the virus in cells because it has killed every cell that it has been put in.
-  - The cells that were successful in growing the virus were a [fetal bat lung]{color=red} cell line.
+- The fictional dialogue links the failed attempt to the story's containment and cell-damage claims.
+- A movie scene cannot establish why a real culture failed, which cells would work, or how to handle an agent.
+- Treat the scene as a claim to evaluate, not a laboratory model.
+
+@speaker-notes
+
+Ask students to name what the fictional characters assert, then identify what evidence would be needed to test a real scientific claim. Keep this conceptual; do not discuss cell choices, methods, or live-agent work.
 
 === layout: one-panel
-@replaceme
 
-# *11. When the virus mutates, Dr. Hextail says the initial R**~0~* *for the virus was \_ and now it is \_*
+# 11. In The Film, What Change Does Dr. Hextall Claim For R~0~?
 
 @body
 
-- It was 2 and now is no less than 4.
-  - Without the vaccine, anticipate 1 in 12 to contract the virus.
+- The fictional character says the number rises from 2 to at least 4.
+- This is dialogue about the invented MEV-1 story, not an estimate for SARS-CoV-2.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- *12. The first attempt at a vaccine using dead virus was unsuccessful, what type of virus was used in subsequent attempts?*
+- *12. What Vaccine Story Does The Film Tell?*
 
-- They tried using dead virus, it did not work.
-- The type of virus used in subsequent attempts was a live virus that can change back to wild type.
-- a live attenuated virus
+- The fictional dialogue says one approach failed, then characters discuss an attenuated-virus approach.
+- The scene is a story device, not evidence about a real vaccine or instructions for making or testing one.
 
 === layout: section
-@replaceme
 
-# Movie Clip\: [Contagion (2011)]{color=#B47804} vaccine
+# Movie Clip: Contagion (2011) - Vaccine
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- *12. The first attempt at a vaccine using dead virus was unsuccessful, what type of virus was used in subsequent attempts?*
+- The film's characters describe an earlier vaccine attempt as unsuccessful, then discuss a different approach and its imagined risk.
+- This scene is fictional dialogue. It does not establish a real result, explain vaccine design, or show a procedure.
 
-- *Ellis\:* [I thought you said that once we could grow it, we could vaccinate against it.]{color=#BE480A}
-- *Dr. Hextall\:* [We tried using dead virus combined with several atrophins to boost immune response.]{color=#1E6A39}
-- [and?]{color=#BE480A}
-- [No protective antibodies, a lot of dead monkeys.]{color=#1E6A39}
-- [Can you get to the part where there's good news?]{color=#BE480A}
-- [Now we have to try a live attenuated virus.]{color=#1E6A39}
-- [Like with polio?]{color=#BE480A}
-- [Exactly. the only danger with a live virus is the possibility that it will revert to wild-type and kill the host.]{color=#1E6A39}
-- [and when will we know about that?]{color=#BE480A}
-- [I'll ask the monkeys.]{color=#1E6A39}
+@speaker-notes
+
+Preserve the film-criticism question: what does the scene ask viewers to believe, and what evidence would support that belief? Avoid interpreting the scene as a laboratory or vaccine-development guide.
 
 === layout: two-panels
 
-# *14. Did forsythia prove to be a treatment for individuals infected with the virus? Explain.*
+# 14. Did Forsythia Prove To Treat The Film's Virus? Explain.
 
 @left
 
@@ -614,7 +670,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 24](assets/lect26e-cotagion-edit/image_024.png)
+![Yellow forsythia flowers fill a garden photograph accompanying a fictional film discussion](assets/lect26e-cotagion-edit/image_024.png)
 
 === layout: section
 
@@ -622,17 +678,17 @@ color-theme: genetics
 
 === layout: two-panels
 
-# *Hydroxychloroquine*
+# Hydroxychloroquine: Historical Headlines
 
 @left
 
-- Trump said drug has "tremendous promise"
+- 2020 headlines described the drug as having "tremendous promise"
 - "I think it's going to be great," he said. "We're quickly studying this drug."
-- used to treat malaria, lupus, and rheumatoid arthritis
+  - the drug also has other medical uses; this historical slide is not treatment advice
 
 @right
 
-![Slide image 25](assets/lect26e-cotagion-edit/image_025.png)
+![Historical news image shows a medicine box and blister packs arranged on a pale surface](assets/lect26e-cotagion-edit/image_025.png)
 
 === layout: one-panel
 
@@ -645,21 +701,17 @@ color-theme: genetics
 - Larger trials &#8212; including one in New York and a multinational program run by the WHO &#8212; are just starting.
 
 === layout: two-panels
-@replaceme
 
 # *States Say Some Doctors Stockpile Trial Coronavirus Drugs, for Themselves*
 
 @left
 
-- Doctors are hoarding medications by [writing prescriptions for themselves]{underline=true}
-  - states have issued emergency restrictions or guidelines on how the drugs can be dispensed at pharmacies
-- Hydroxychloroquine becomes a Schedule H1 drug as hoarding leads to shortage
-  - which means it cannot be sold over the counter
-- [https\://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
+- A March 2020 report described doctors [prescribing trial drugs for themselves]{underline=true}; states issued dispensing restrictions or guidance.
+- India made hydroxychloroquine Schedule H1 amid shortages, barring over-the-counter sales. [New York Times report (2020)](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
 
 @right
 
-![Slide image 26](assets/lect26e-cotagion-edit/image_026.png)
+![Historical news photograph shows several masked people gathered across a pharmacy counter](assets/lect26e-cotagion-edit/image_026.png)
 
 === layout: two-panels
 
@@ -667,15 +719,12 @@ color-theme: genetics
 
 @left
 
-- A man thought aquarium cleaner with the same name as the anti-viral drug chloroquine would prevent coronavirus. It killed him.
-  - The fish tank solvent that treats aquatic parasites contains the same active ingredient as the drug, but in a different form that can poison people
-- The couple in their 60s reportedly poured some of the fish tank cleaning chemical, [chloroquine phosphate]{color=red}, into soda and drank it.
-  - They felt dizzy and started vomiting. The husband died at the hospital, and the wife is under critical care, according to the statement.
-- [https\://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
+- A couple reportedly drank aquarium cleaner containing [chloroquine phosphate]{color=red}, mistaking it for the antiviral; the husband died and the wife was critically ill.
+- The aquarium chemical is a different, poisonous form despite sharing an ingredient name. [Washington Post report (2020)](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
 
 @right
 
-![Slide image 27](assets/lect26e-cotagion-edit/image_027.png)
+![Two aquarium product bottles display fish illustrations and prominent green lettering](assets/lect26e-cotagion-edit/image_027.png)
 
 === layout: two-panels
 
@@ -683,35 +732,44 @@ color-theme: genetics
 
 @left
 
-- Online hoaxes have inaccurately and dangerously suggested\:
-  - drinking bleach
-  - dousing skin with chlorine
-  - consuming colloidal silver
-- They&#8217;ve also promoted largely harmless, but ultimately ineffective measures like\:
-  - gargling salt water
-  - eating garlic
-  - taking a hot bath
-- One confused Florida official advised the public to [use hair dryers]{color=purple} to try to kill the virus, but later apologized.
-- [https\://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+- Dangerous hoaxes promoted bleach, skin chlorine, and colloidal silver; ineffective claims promoted salt-water gargling, garlic, and hot baths.
+- A Florida official also advised [hair dryers]{color=purple}, then apologized. [WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
 
 @right
 
-![Slide image 28](assets/lect26e-cotagion-edit/image_028.png)
+![Online product image shows a silver colored bottle beside its box, both covered with promotional wording](assets/lect26e-cotagion-edit/image_028.png)
+
+=== layout: two-panels
+
+# WHO Checks a COVID-19 Claim
+
+@left
+
+- The historical WHO page covered more than a dozen myths about preventing, treating, or curing COVID-19.
+- [Historical WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+
+@right
+
+![Historical WHO myth graphic asks whether garlic can prevent infection and shows two illustrated garlic bulbs](assets/lect26e-cotagion-edit/image_029.png)
 
 === layout: one-panel
 
-# *WHO has busted more than a dozen myths about how to prevent, treat or cure the virus.*
+# Historical Correction: Headlines Are Not Evidence
 
 @body
 
-![Slide image 29](assets/lect26e-cotagion-edit/image_029.png)
+- These are historical 2020 claims, not current treatment guidance.
+- FDA revoked the hydroxychloroquine/chloroquine COVID-19 emergency use authorization in June 2020.
+- WHO found no benefit of hydroxychloroquine for treatment of COVID-19.
+- A news headline or fictional scene cannot establish that a treatment works.
 
-- [https\://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+@speaker-notes
+
+Keep this as historical source evaluation. Do not recommend a treatment or offer medical advice. The FDA action and WHO finding correct the old headline without turning this lecture into a treatment guide.
 
 === layout: one-panel
-@replaceme
 
-# *Censured Indian Plant Gets USFDA Nod to Supply Trump-Touted Drug*
+# *Historical 2020 Headline: Censured Indian Plant Gets USFDA Nod to Supply Trump-Touted Drug*
 
 @body
 
@@ -723,7 +781,7 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Global rush for coronavirus drug sees India stop exports*
+# *Historical 2020 Headline: Global Rush for Coronavirus Drug Sees India Stop Exports*
 
 @body
 
@@ -734,34 +792,34 @@ color-theme: genetics
 
 === layout: section
 
-# ...
+# From Historical Headlines To Film Interpretation
 
 === layout: one-panel
 
-# *Summary 2. What are the symptoms of individuals infected with the virus?*
+# Summary 2. What Symptoms Does The Film Attribute To Its Fictional Virus?
 
 @body
 
-- Cold and Cough, High fever, also Seizures (epilepsy)
+- The film attributes cold symptoms, cough, high fever, and seizures to its fictional virus; this is not a clinical description of COVID-19.
 
 === layout: one-panel
 
-# *Summary 4. How realistic do you think this film was?*
+# Archived Student Perspective A
 
 @body
 
-- [Meghan\:]{color=gray} I think that the way the CDC and WHO worked to find a vaccine was accurate. However, a vaccine would never be able to be available to the public that fast without having to do multiple clinical trials first.
+- Response A (archived opinion): I think that the way the CDC and WHO worked to find a vaccine was accurate. However, a vaccine would never be able to be available to the public that fast without having to do multiple clinical trials first.
 - Also, as we can see today nobody is looting stores, at least not yet.
 - The way that the disease spread so fast and how people were slow to react I believe is realistic.
 - I think that basing who gets the vaccine first based on birth dates would not go over well in this society. People would lie or give their vaccine up to a family member.
 
 === layout: one-panel
 
-# *Summary 4. How realistic do you think this film was?*
+# Archived Student Perspective B
 
 @body
 
-- [Mohammad\:]{color=gray} I felt it was fairly realistic overall. The incidence and spread seems to be the same as it is in today's situation with COVID-19.
+- Response B (archived opinion): I felt it was fairly realistic overall. The incidence and spread seems to be the same as it is in today's situation with COVID-19.
 - But the making of a vaccine and how it's going to be distributed was far from realistic. No doctor is going to inject their own self as a test subject or be able to go through the process without regulations and test groups.
 - The representation of how society would react was perfect.
 
@@ -770,24 +828,17 @@ color-theme: genetics
 # Sources
 
 === layout: one-panel
-@replaceme
 
 # *Online Sources for Contagion*
 
 @body
 
-- &#8220;The Smartest (and Dumbest) Movies to Watch During an Outbreak&#8221; by Angela Watercutter at WIRED.com
-  - [https\://www.wired.com/story/pandemic-movies-tv/](https://www.wired.com/story/pandemic-movies-tv/)
-- &#8220;For Me, Rewatching &#8216;Contagion&#8217; Was Fun, Until It Wasn&#8217;t&#8221; by Wesley Morris at NY Times
-  - [https\://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
-- &#8220;Fact-Checking 'Contagion' &#8212; In Wake Of Coronavirus, The 2011 Movie Is Trending&#8221; by Goats and Soda at NPR
-  - [https\://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
-- &#8220;How the makers of &#8216;Contagion&#8217; saw an outbreak like coronavirus coming&#8221; by Soumya Karlamangla at LA Times
-  - [https\://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
-- &#8220;A Scientific Adviser On &#8220;Contagion&#8221; Said People Should Have Taken The Film More Seriously&#8221; by Krystie Lee Yandoli at BuzzFeed News
-  - [https\://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
-- The Ending of Steven Soderbergh&#8217;s Contagion, Revisited
-  - [https\://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
+- ["The Smartest (and Dumbest) Movies to Watch During an Outbreak" - Angela Watercutter, WIRED](https://www.wired.com/story/pandemic-movies-tv/)
+- ["For Me, Rewatching 'Contagion' Was Fun, Until It Wasn't" - Wesley Morris, NYT](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
+- ["Fact-Checking 'Contagion'" - Goats and Soda, NPR](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
+- ["How the makers of 'Contagion' saw an outbreak like coronavirus coming" - Soumya Karlamangla, LA Times](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
+- ["A Scientific Adviser on 'Contagion'" - Krystie Lee Yandoli, BuzzFeed News](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
+- ["The Ending of Steven Soderbergh's Contagion, Revisited" - Vulture](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
 
 === layout: one-panel
 
@@ -827,7 +878,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 30](assets/lect26e-cotagion-edit/image_030.png)
+![Book cover for The Coming Plague shows a magnified orange virus image beneath the title](assets/lect26e-cotagion-edit/image_030.png)
 
 === layout: two-panels
 
@@ -839,9 +890,32 @@ color-theme: genetics
 
 @right
 
-![Slide image 31](assets/lect26e-cotagion-edit/image_031.jpg)
+![Book cover for Spillover shows a close view of an open mouthed primate against a dark blue background](assets/lect26e-cotagion-edit/image_031.jpg)
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# From Evidence To Interpretation
+
+@body
+
+- Outbreak films combine real biological ideas with fictional events and narrative choices.
+- Historical reports and estimates need their original date and source to be interpreted.
+- Opinions about realism are useful questions to investigate, not evidence by themselves.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Fiction can borrow biological ideas while changing them for a story.
+- A date and source type help define what a claim can support.
+- Separate evidence, uncertainty, and opinion before judging realism.
+
+=== layout: theend
 
 # THE END

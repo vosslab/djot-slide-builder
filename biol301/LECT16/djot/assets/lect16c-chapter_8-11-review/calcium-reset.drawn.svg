@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+  <title id="title">How cells restore low cytosolic calcium</title>
+  <desc id="desc">ATP-powered pumps move calcium out of the cell and into the endoplasmic reticulum. Calcium can also enter mitochondria, driven by the inner membrane potential.</desc>
+  <rect width="760" height="500" fill="#fffdf8"/>
+  <rect x="0" y="0" width="760" height="119" fill="#dceef7"/>
+  <rect x="0" y="119" width="760" height="23" fill="#78aebb"/>
+  <line x1="0" y1="119" x2="760" y2="119" stroke="#386b77" stroke-width="4"/>
+  <line x1="0" y1="142" x2="760" y2="142" stroke="#386b77" stroke-width="4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183746">
+    <text x="28" y="48" font-size="28" font-weight="700">Extracellular fluid</text>
+    <text x="29" y="83" font-size="22">higher free Ca&#178;&#8314;</text>
+    <text x="34" y="194" font-size="24" font-weight="700">Cytosol</text>
+    <text x="34" y="222" font-size="21">low free Ca&#178;&#8314; at rest</text>
+  </g>
+
+  <!-- Calcium in the extracellular fluid -->
+  <g fill="#286bba" stroke="#174d8b" stroke-width="2">
+    <circle cx="342" cy="44" r="9"/><circle cx="397" cy="78" r="9"/>
+    <circle cx="447" cy="39" r="9"/><circle cx="518" cy="76" r="9"/>
+    <circle cx="594" cy="43" r="9"/><circle cx="668" cy="83" r="9"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#174d8b" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="342" y="50">+</text><text x="397" y="84">+</text><text x="447" y="45">+</text>
+    <text x="518" y="82">+</text><text x="594" y="49">+</text><text x="668" y="89">+</text>
+  </g>
+
+  <!-- Surface ATP pump; the arrow points from cytosol to extracellular fluid. -->
+  <rect x="330" y="116" width="42" height="29" rx="11" fill="#f7c65a" stroke="#694d16" stroke-width="3"/>
+  <path d="M351 179 L351 63" fill="none" stroke="#c64e33" stroke-width="8" stroke-linecap="round"/>
+  <path d="M351 56 L338 77 L364 77 Z" fill="#c64e33"/>
+  <rect x="386" y="153" width="151" height="56" rx="12" fill="#fffdf8" stroke="#b8c9c9" stroke-width="2"/>
+  <text x="399" y="177" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#183746">ATP pump</text>
+  <text x="399" y="198" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#47636b">cytosol &#8594; outside</text>
+  <text x="550" y="177" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#47636b">ATP &#8594; ADP</text>
+
+  <!-- ER lumen and its distinct ATP-powered uptake pump. -->
+  <rect x="34" y="310" width="286" height="158" rx="48" fill="#cce6f3" stroke="#397f9c" stroke-width="8"/>
+  <text x="59" y="354" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#183746">ER lumen</text>
+  <text x="59" y="383" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#315b6a">higher Ca&#178;&#8314;</text>
+  <g fill="#286bba" stroke="#174d8b" stroke-width="2">
+    <circle cx="102" cy="421" r="8"/><circle cx="147" cy="443" r="8"/><circle cx="197" cy="413" r="8"/>
+    <circle cx="245" cy="440" r="8"/><circle cx="282" cy="408" r="8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#174d8b" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="102" y="426">+</text><text x="147" y="448">+</text><text x="197" y="418">+</text>
+    <text x="245" y="445">+</text><text x="282" y="413">+</text>
+  </g>
+  <rect x="262" y="298" width="34" height="30" rx="10" fill="#f7c65a" stroke="#694d16" stroke-width="3"/>
+  <path d="M279 252 L279 365" fill="none" stroke="#c64e33" stroke-width="8" stroke-linecap="round"/>
+  <path d="M279 373 L266 352 L292 352 Z" fill="#c64e33"/>
+  <rect x="165" y="244" width="176" height="50" rx="11" fill="#fffdf8" stroke="#b8c9c9" stroke-width="2"/>
+  <text x="178" y="266" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#183746">ATP pump</text>
+  <text x="178" y="285" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#47636b">cytosol &#8594; ER</text>
+  <text x="352" y="268" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#47636b">ATP &#8594; ADP</text>
+
+  <!-- Mitochondrion: a stylized double membrane with folded cristae. -->
+  <path d="M432 386 C432 342 474 318 546 318 C621 318 688 342 700 385 C711 426 662 458 589 463 C512 468 441 442 432 386 Z" fill="#f3d8a8" stroke="#9a6335" stroke-width="7"/>
+  <path d="M451 386 C453 354 489 338 548 338 C610 338 667 357 679 385 C689 411 649 437 590 442 C528 447 464 427 451 386 Z" fill="#fff1d4" stroke="#bd8250" stroke-width="4"/>
+  <path d="M480 361 C499 375 499 407 480 420 M520 350 C540 370 540 410 520 429 M562 350 C581 370 581 409 562 431 M605 358 C624 377 623 407 604 425 M644 370 C657 385 656 401 641 415" fill="none" stroke="#bd8250" stroke-width="7" stroke-linecap="round"/>
+  <text x="487" y="397" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#573a24">Mitochondrion</text>
+  <path d="M363 392 L453 392" fill="none" stroke="#6857a4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M461 392 L440 379 L440 405 Z" fill="#6857a4"/>
+  <circle cx="391" cy="392" r="8" fill="#286bba" stroke="#174d8b" stroke-width="2"/>
+  <text x="375" y="371" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#183746">Ca&#178;&#8314;</text>
+  <rect x="454" y="263" width="253" height="41" rx="10" fill="#fffdf8" stroke="#b8c9c9" stroke-width="2"/>
+  <text x="467" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#183746">Inner membrane potential</text>
+</svg>

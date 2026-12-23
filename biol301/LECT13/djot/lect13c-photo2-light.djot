@@ -6,11 +6,26 @@ color-theme: genetics
 
 ## Photosynthesis: Light
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 11, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Relate light wavelength to energy.
+- Explain how pigment absorption affects the colors leaves appear.
+- Interpret how wavelength affects photosynthesis.
+- Use evidence from Engelmann's experiment and spectra to explain an action spectrum.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 8.1-8.2.
 
 === layout: section
 
@@ -18,7 +33,7 @@ color-theme: genetics
 
 === layout: one-panel
 
-# *Section 10.2*
+# *OpenStax Section 8.2*
 
 @body
 
@@ -29,16 +44,18 @@ color-theme: genetics
 
 # What is light?
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *The Nature of Light*
 
-@body
+@left
 
 - Light is a form of electromagnetic energy, also called *electromagnetic radiation*
 - Like other electromagnetic energy, light travels in rhythmic waves
 
-![Slide image 1](assets/lect13c-photo2-light/image_001.png)
+@right
+
+![Electromagnetic waves](assets/lect13c-photo2-light/image_001.png)
 
 === layout: section
 
@@ -54,13 +71,15 @@ color-theme: genetics
 - *Wavelength* is the distance between crests of waves
 - Wavelength determines the type of electromagnetic energy
 
+Shorter wavelength means higher energy. Visible light runs from about 380 nm (violet) to 750 nm (red).
+
 === layout: one-panel
 
 # *Wavelength*
 
 @body
 
-![Slide image 2](assets/lect13c-photo2-light/image_002.png)
+![Blue wave diagram marks wavelength between crests and amplitude from the center line to a crest](assets/lect13c-photo2-light/image_002.png)
 
 === layout: one-panel
 
@@ -75,13 +94,17 @@ color-theme: genetics
 => appear
 - [Answer\: B]{color=red}
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Wavelength and Energy*
 
-@body
+@left
 
-![Slide image 3](assets/lect13c-photo2-light/image_003.png)
+![Colored wave bands show longer red wavelengths at lower energy and shorter blue wavelengths at higher energy](assets/lect13c-photo2-light/image_003.png)
+
+@right
+
+Violet light near 400 nm carries more energy per photon than red light near 700 nm.
 
 === layout: section
 
@@ -93,184 +116,185 @@ color-theme: genetics
 
 @body
 
-- Radio waves
-- Microwaves
-- Infrared
-- Visible light
-- Ultraviolet
-- X-rays
-- Gamma rays
+From lower to higher frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays.
 
 === layout: section
 
 # What colors are there in visible light?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+Example wavelengths (nm), shortest first: gamma rays (10^-5^), X-rays (0.1), ultraviolet (100), visible (380-750), infrared (10^3^), microwaves (10^7^), then radio (1-10^3^ m).
 
-![Slide image 4](assets/lect13c-photo2-light/image_004.jpg)
+Approximate color ranges (nm): violet (380-450), blue (450-500), green (500-570), yellow (570-590), orange (590-620), red (620-750).
 
-Native reconstruction needed: 27 positioned diagram labels.
+@right
+
+![Visible-light spectrum from violet at about 400 nm and higher energy to red at about 700 nm and lower energy, with color bands labeled.](assets/lect13c-photo2-light/openstax-8-13.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0), modified from NASA. Access for free at openstax.org.
 
 === layout: section
 
-# Leaves are green, so what wavelengths of light do they absorb? Would you use (A) red light or (B) green light to grow plants?
+# A grow light delivers equal numbers of red and green photons to a green leaf. Which color does the leaf absorb more strongly? A. Red  B. Green
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Have students commit to red or green individually, then explain their choice to a partner. Ask them to distinguish light absorbed by a pigment from light reflected or transmitted to the observer. Keep the prompt about expected absorption, not a recommendation about plant growth.
 
-@body
+=== layout: two-panels
 
-![Slide image 5](assets/lect13c-photo2-light/image_005.png)
+@left
 
-![Slide image 6](assets/lect13c-photo2-light/image_006.png)
+A. Red. Green leaves usually absorb a larger fraction of red light. Some green light penetrates deeper and still drives photosynthesis. Can a photo alone tell us which light supports more growth?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+No. Growth depends on more than pigment absorption, so these photos cannot show which grow light supports better growth. At low light intensity, equal numbers of red photons are expected to be absorbed more than green photons by a green leaf; green light is still used in photosynthesis and penetrates farther into leaves.
 
-@body
+@right
 
-![Slide image 7](assets/lect13c-photo2-light/image_007.jpg)
+![Plants growing under artificial light](assets/lect13c-photo2-light/image_005.png)
 
-- Fig. 10-7
+![A second view of plants growing under artificial light](assets/lect13c-photo2-light/image_006.png)
 
-- *Reflected*
-- *light*
+=== layout: two-panels
 
-- *Absorbed*
-- *light*
+@left
 
-- *Light*
+White light enters a chloroplast. Pigments absorb some wavelengths; others are reflected or transmitted and reach an observer. A granum is a stack of thylakoids.
 
-- *Chloroplast*
+@right
 
-- *Transmitted*
-- *light*
-
-- *Granum*
+![Chloroplast diagram showing light absorption, reflection, transmission, and a granum.](assets/lect13c-photo2-light/image_007.jpg)
 
 === layout: section
 
 # How would you test this?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
-
-@body
-
-![Slide image 8](assets/lect13c-photo2-light/image_008.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+Bridge the prediction to a measurement: the next slide tests which wavelengths chlorophyll absorbs by measuring light that passes through the sample.
 
 === layout: one-panel
 
-
 @body
 
-![Slide image 9](assets/lect13c-photo2-light/image_009.jpg)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 10](assets/lect13c-photo2-light/image_010.jpg)
-
-Native reconstruction needed: 20 positioned diagram labels.
-
-- *Absorption of light by*
-- *chloroplast pigments*
+![Chlorophyll light transmittance technique. A prism separates wavelengths before light passes through chlorophyll solution and reaches a photoelectric tube and galvanometer. Green light has high transmittance; blue light has low transmittance.](assets/lect13c-photo2-light/pigment-transmittance-figure.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 11](assets/lect13c-photo2-light/image_011.png)
+![Graph plots two pigment absorption curves with strong peaks in the blue and smaller peaks in the red wavelength range](assets/lect13c-photo2-light/image_009.jpg)
 
-- Theodor W. Engelmann illuminated a filament of algae with light that passed through a prism, thus exposing different segments of algae to different wavelengths of light. He added aerobic bacteria and then noted in which areas the bacteria congregated. He noted that the largest groups were found in the areas illuminated by the red and blue light.
+=== layout: big-image
+
+@image
+
+![Three-panel action-spectrum figure showing absorption by chlorophyll a, chlorophyll b, and carotenoids; photosynthesis rate measured by oxygen release; and Engelmann's experiment with aerobic bacteria clustering near blue- and red-lit algal regions](assets/lect13c-photo2-light/engelman-spectra.svg)
+
+@caption
+
+Name one wavelength or short range from 400 to 700 nm where pigment absorption is strong and relative O~2~ release is high. Support your answer with both upper panels.
+
+@citation
+
+Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Blue around 440-450 nm and red around 660-680 nm are both supported: the absorption panel shows strong pigment absorption, and the action spectrum shows high relative photosynthesis measured by O~2~ release in both regions. Carotenoids also absorb in the blue, broadening the captured wavelengths. The absorption panel shows light absorbed by pigments; the action panel shows relative photosynthetic output, not absorption. In Engelmann's experiment, aerobic bacteria cluster where algal O~2~ release supports their respiration; the bacteria distribution is an indirect indicator of oxygen release, not a direct measurement of pigment absorption.
 
 === layout: two-panels
 
 @left
 
-- In Engelmann's experiment, why did aerobic bacteria cluster in the red and blue regions?
-  - A. They released excess carbon dioxide there.
-  - B. Red and blue light warmed the water.
-  - C. More oxygen was produced there.
-  - D. Bacteria were attracted to those wavelengths.
-  - E. Photosynthesis raised the water temperature.
-
-=> appear
-- [Answer\: C]{color=red}
+![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
 
 @right
 
-![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
+Theodor W. Engelmann illuminated a filament of algae with light that passed through a prism, exposing different segments to different wavelengths. He added aerobic bacteria and noted where they congregated. The largest groups were in the red- and blue-light regions.
 
-=== layout: two-panels
+=== layout: multiple-choice
 
-@left
-
-- What relationship did Engelmann's experiment help establish?
-  - A. Heterotrophs and autotrophs
-  - B. Light wavelength and aerobic respiration
-  - C. Light wavelength and heat released
-  - D. Light wavelength and oxygen released by photosynthesis
-  - E. Carbon dioxide concentration and photosynthesis
-
-=> appear
-- [Answer\: D]{color=red}
-
-@right
+@question
 
 ![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
 
-=== layout: two-panels
+In Engelmann's experiment, why did aerobic bacteria cluster in the red and blue regions?
 
-@left
+- A. They released excess carbon dioxide there.
+- B. Red and blue light warmed the water.
+- C. More oxygen was produced there.
+- D. Bacteria were attracted to those wavelengths.
+- E. Photosynthesis raised the water temperature.
 
-- Without a prism to separate wavelengths, what would you predict?
-  - A. Results would not change.
-  - B. Bacteria would spread more evenly along the algal filaments.
-  - C. Bacterial numbers would fall as carbon dioxide increased.
-  - D. Bacterial numbers would rise as carbon dioxide increased.
-  - E. Bacterial numbers would fall as water temperature decreased.
+@answer
 
-=> appear
-- [Answer\: B]{color=red}
+C. More oxygen was produced there.
 
-@right
+=== layout: multiple-choice
+
+@question
 
 ![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
+
+What relationship did Engelmann's experiment help establish?
+
+- A. Heterotrophs and autotrophs
+- B. Light wavelength and aerobic respiration
+- C. Light wavelength and heat released
+- D. Light wavelength and oxygen released by photosynthesis
+- E. Carbon dioxide concentration and photosynthesis
+
+@answer
+
+D. Light wavelength and oxygen released by photosynthesis.
+
+=== layout: multiple-choice
+
+@question
+
+![Engelmann's experiment](assets/lect13c-photo2-light/image_011.png)
+
+Without a prism to separate wavelengths, what would you predict?
+
+- A. Results would not change.
+- B. Bacteria would spread more evenly along the algal filaments.
+- C. Bacterial numbers would fall as carbon dioxide increased.
+- D. Bacterial numbers would rise as carbon dioxide increased.
+- E. Bacterial numbers would fall as water temperature decreased.
+
+@answer
+
+B. Bacteria would spread more evenly along the algal filaments.
 
 === layout: one-panel
 
 
 @body
 
-- The action spectrum of photosynthesis was first demonstrated in 1883 by Theodor W. Engelmann
-- In his experiment, he exposed different segments of a filamentous alga to different wavelengths
-- Areas receiving wavelengths favorable to photosynthesis produced excess O~2~
-- He used the growth of aerobic bacteria clustered along the alga as a measure of O~2~ production
+- In the early 1880s, Theodor W. Engelmann studied photosynthesis across wavelengths and published an account in 1883
+- He exposed different segments of a filamentous alga to different wavelengths
+- Motile, oxygen-seeking aerobic bacteria clustered where the alga released more O~2~
+- Their clustering was indirect evidence of relative O~2~ release, not bacterial growth
 
 === layout: one-plus-two-panels
 
 @left
 
-- Why do chlorophyll *a* absorption and photosynthesis action spectra differ?
-  - A. Green and yellow light inhibit red and blue absorption.
-  - B. Bright sunlight destroys pigments.
-  - C. Released oxygen interferes with light absorption.
-  - D. Other pigments also absorb light.
-  - E. Bacteria take up oxygen and alter the rate measurement.
+- Why do the chlorophyll *a* absorption and photosynthesis action spectra differ?
+  - A. Green/yellow light blocks red/blue absorption.
+  - B. Bright light bleaches pigments.
+  - C. Oxygen interferes with absorption.
+  - D. Other pigments absorb light.
+  - E. Bacteria alter oxygen readings.
 
 => appear
 - [Answer\: D]{color=red}
@@ -305,25 +329,61 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 ![Photosynthesis action spectrum](assets/lect13c-photo2-light/image_013.png)
 
-=== layout: two-panels
+=== layout: multiple-choice
 
-@left
-
-- A plant's leaves appear reddish yellow. Which visible wavelengths does its pigment absorb?
-  - A. Red and yellow
-  - B. Blue and violet
-  - C. Green and yellow
-  - D. Blue, green, and red
-  - E. Green, blue, and yellow
-
-=> appear
-- [Answer\: B]{color=red}
-
-@right
+@question
 
 ![Pigment colors and absorbed wavelengths](assets/lect13c-photo2-light/image_014.png)
 
+A plant's leaves appear reddish yellow. Which visible wavelengths does its pigment absorb? Circle one choice and record a reason on paper (30 seconds); then compare and revise with a partner (45 seconds).
+
+- A. Red and yellow
+- B. Blue and violet
+- C. Green and yellow
+- D. Blue, green, and red
+- E. Green, blue, and yellow
+
+@answer
+
+B. Blue and violet.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Reveal after partner discussion. Ask students to distinguish colors reaching the observer from wavelengths absorbed by the pigment.
+
+
+=== layout: one-panel
+
+# Why Observed And Absorbed Colors Differ
+
+@body
+
+- A reddish-yellow appearance means longer wavelengths reach the observer by reflection or transmission.
+- The pigment absorbs more strongly at shorter visible wavelengths, especially blue-violet light (about 400-475 nm).
+- Appearance describes light that is reflected or transmitted; it does not name the wavelengths absorbed.
+
+@speaker-notes
+
+Use the distinction between an observed color and absorbed wavelengths to explain the answer. Students should use the graph's wavelength axis, not color words alone, to support a choice.
+
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Shorter wavelength means higher photon energy.
+- A pigment's absorbed wavelengths differ from the reflected or transmitted wavelengths that determine its observed color.
+- An action spectrum links wavelength to photosynthetic output; Engelmann used oxygen-seeking bacteria to reveal that pattern.
+
+=== layout: theend
 
 # THE END

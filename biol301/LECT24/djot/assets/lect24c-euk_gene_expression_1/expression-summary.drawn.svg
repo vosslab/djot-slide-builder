@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+  <title id="title">Summary of gene-expression regulation</title>
+  <desc id="desc">A schematic sequence links chromatin accessibility, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="360" rx="22" fill="#ffffff"/>
+  <text x="560" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172554">Gene-expression output can be regulated at several stages</text>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#172554">
+    <rect x="22" y="92" width="158" height="170" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <text x="101" y="132" font-size="23" font-weight="700">Chromatin</text>
+    <text x="101" y="161" font-size="23" font-weight="700">access</text>
+    <text x="101" y="208" font-size="21" fill="#475569">DNA available?</text>
+    <rect x="207" y="92" width="158" height="170" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+    <text x="286" y="145" font-size="23" font-weight="700">Transcription</text>
+    <text x="286" y="224" font-size="21" fill="#475569">DNA to pre-mRNA</text>
+    <rect x="392" y="92" width="158" height="170" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="3"/>
+    <text x="471" y="139" font-size="23" font-weight="700">RNA</text>
+    <text x="471" y="168" font-size="23" font-weight="700">processing</text>
+    <text x="471" y="224" font-size="21" fill="#475569">mature mRNA</text>
+    <rect x="577" y="92" width="158" height="170" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+    <text x="656" y="139" font-size="23" font-weight="700">mRNA fate</text>
+    <text x="656" y="214" font-size="21" fill="#475569">translation</text>
+    <text x="656" y="241" font-size="21" fill="#475569">or decay</text>
+    <rect x="762" y="92" width="158" height="170" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+    <text x="841" y="139" font-size="23" font-weight="700">Protein</text>
+    <text x="841" y="168" font-size="23" font-weight="700">processing</text>
+    <text x="841" y="224" font-size="21" fill="#475569">activity / location</text>
+    <rect x="947" y="92" width="151" height="170" rx="18" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+    <text x="1022" y="139" font-size="23" font-weight="700">Protein</text>
+    <text x="1022" y="168" font-size="23" font-weight="700">degradation</text>
+    <text x="1022" y="224" font-size="21" fill="#475569">protein amount</text>
+  </g>
+  <g fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)">
+    <path d="M185 177 H197"/>
+    <path d="M370 177 H382"/>
+    <path d="M555 177 H567"/>
+    <path d="M740 177 H752"/>
+    <path d="M925 177 H937"/>
+  </g>
+  <text x="560" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">A schematic overview: not every gene is regulated at every stage.</text>
+</svg>

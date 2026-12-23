@@ -6,11 +6,30 @@ color-theme: genetics
 
 ## Cancer, Part 4: Cancer Treatment
 
-## Chapter 18
+## Chapters 10 and 16
 
 ## Dr. Neil Voss
 
 ## April 20, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how changes in cell-cycle control can contribute to cancer.
+- Compare treatment approaches by the cellular process or target they address.
+- Distinguish what a T cell recognizes from signals that can weaken its response.
+- Interpret a simple cell-response observation and state what it does and does not show about selectivity.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
+
+=== layout: section
+
+# From Cell-Cycle Control to Treatment Selectivity
 
 === layout: one-panel
 
@@ -35,51 +54,93 @@ color-theme: genetics
 
 @top-left
 
-- Between 2015 to 2020, there were 792,367 publications related to cancer.
-- That is [434 published articles per day on cancer!!]{color=red}
-  - Hard to keep up with all the research
+Archived PubMed count, 2015-20: 792,367 cancer records.
+
+Six years, 2,192 days. About 361 per day.
 
 @top-right
 
-![Slide image 1](assets/lect23e-cancer_4_treatment/image_001.png)
+![Cancer Research cover with a colorful fluorescence image radiating from a bright central cell](assets/lect23e-cancer_4_treatment/image_001.png)
 
 @bottom
 
-- [https\://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+- [PubMed cancer search, 2015-2020](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+
+@citation
+
+Archived search count; PubMed results can change.
+
+@speaker-notes
+
+It is hard to keep up with this volume.
 
 === layout: one-panel
 
-# *Cancer Publications by Year*
+# *Archived Cancer Publication Series, 2000-2021*
 
 @body
 
-![Slide image 2](assets/lect23e-cancer_4_treatment/image_002.png)
+![Line chart shows cancer publication counts rising overall from 2000 to 2021, with a small dip around 2015 to 2017](assets/lect23e-cancer_4_treatment/image_002.png)
 
-=== layout: one-panel
-@replaceme
+@citation
+
+BIOL 301 archive, 2024. Database and search terms for this chart are unknown.
+
+@speaker-notes
+
+Prompt: What is the trend and can the graph explain why? The archived series rises overall, with a slight dip near 2015-17; the cause is unknown. A separate specific PubMed search for 2015-20 returned 792,367 cancer records: [PubMed cancer search by publication date](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+
+What would a reader need to reproduce the count (database, search definition, and date)?
+
+=== layout: two-panels
 
 # *Reproducibility of Results*
 
-@body
+@left
 
-![Slide image 3](assets/lect23e-cancer_4_treatment/image_003.png)
+![A ring of dark gray and blue circles surrounds an empty white center](assets/lect23e-cancer_4_treatment/image_003.png)
 
-- Bayer and Amgen reported that they had not been able to replicate many published findings
-- Reproducibility Project\: Cancer Biology (RPCB)
-  - [https\://www.cos.io/rpcb](https://www.cos.io/rpcb)
-- 8-year effort to replicate experiments from high-impact cancer biology papers published between 2010 and 2012.
-  - When preparing replications of 193 experiments from 53 papers there were a number of challenges.
+@right
 
-=== layout: one-panel
-@replaceme
+- RPCB planned 193 experiments drawn from 53 papers.
+- The project focused on a limited sample of high-impact cancer biology studies.
+- Planning the experiments and obtaining materials took substantial time.
+
+@citation
+
+[Reproducibility Project: Cancer Biology](https://www.cos.io/rpcb)
+
+@speaker-notes
+
+The Reproducibility Project: Cancer Biology (RPCB) source link from the original slide is https://www.cos.io/rpcb.
+
+=== layout: two-over-one-panels
 
 # *Reproducibility Project\: Cancer Biology (RPCB)*
 
-@body
+@top-left
 
-![Slide image 4](assets/lect23e-cancer_4_treatment/image_004.png)
+![Statistics panel lists open data, reagent sharing, protocol descriptions, and author responses across six measures](assets/lect23e-cancer_4_treatment/image_004.png)
 
-![Slide image 5](assets/lect23e-cancer_4_treatment/image_005.png)
+@top-right
+
+![A statistics panel shows 67 percent of modifications required and 41 percent were completely implemented](assets/lect23e-cancer_4_treatment/image_005.png)
+
+@bottom
+
+- Only 2% of experiments had open data. Does that mean 98% failed to replicate? Explain.
+
+@citation
+
+[Reproducibility Project: Cancer Biology](https://www.cos.io/rpcb)
+
+@speaker-notes
+
+Earlier Bayer and Amgen reports described separate company replication efforts. The eight-year RPCB project examined papers published in 2010-2012. [Nature commentary](https://www.nature.com/articles/483531a); [RPCB](https://www.cos.io/rpcb).
+
+The project reported on a limited sample of cancer biology studies; it does not represent all cancer research.
+
+Key: No. Open-data availability describes whether data were shared, not whether results replicated. The graphic does not establish replication outcomes or explain procedures.
 
 === layout: one-panel
 
@@ -87,9 +148,14 @@ color-theme: genetics
 
 @body
 
-- Ultimately, 50 replication experiments from 23 of the original papers were completed
-  - 85% smaller replication effect sizes on average
-- For positive effects, [only 40% of replications succeeded]{color=red} according the criteria
+- The project completed 50 experiments from 23 of the 53 papers selected for replication.
+- For positive numerical effects, the median replication effect was 85% smaller than the median original effect.
+- For positive effects, 39 of 97 (about 40%) met at least 3 of 5 replication criteria.
+- Experiments, papers, effects, and criteria are different units; 39/97 is not a fraction of papers.
+
+@citation
+
+[Reproducibility Project: Cancer Biology](https://www.cos.io/rpcb); [replication results](https://doi.org/10.7554/eLife.71601)
 
 === layout: section
 
@@ -101,56 +167,80 @@ color-theme: genetics
 
 @left
 
-- Diagnose cancers by symptoms or routine screening
-  - All cancers can be treated
-- Ways to make a definitive diagnosis of cancer\:
-  - Screening tests, imaging, tumor enzyme tests, genetic tests
+- Screening checks for cancer before symptoms appear.
+- Abnormal results need follow-up.
+
+Imaging, tumor markers and genetic tests answer different questions.
+
+Treatment varies by cancer and stage.
 
 @right
 
-![Slide image 6](assets/lect23e-cancer_4_treatment/image_006.png)
+![A circular chart names cancer types around silhouettes of two people](assets/lect23e-cancer_4_treatment/image_006.png)
+
+@citation
+
+[NCI: screening test](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/screening-test); [NCI: cancer diagnosis](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis)
+
+@speaker-notes
+
+Symptoms may prompt evaluation; screening is for people without symptoms in some settings. An abnormal screening result prompts further evaluation, not a diagnosis. Imaging, tumor-marker, and genetic tests are distinct tools used in different contexts.
 
 === layout: one-panel
 
-# *Routine Screening Types*
+# *Examples of Screening Approaches*
 
 @body
 
-- Mammography for breast cancer
-- Colonoscopy for colon cancer
-- PSA test for prostate cancer
+- Examples used in screening programs for some people and settings:
+  - Mammography for breast cancer
+  - Colonoscopy for colorectal cancer
+  - PSA testing for prostate cancer
+- These examples are not interchangeable; screening approaches depend on context.
 
-=== layout: one-panel
-@replaceme
+@citation
+
+[NCI: screening test](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/screening-test)
+
+=== layout: two-panels
 
 # *CT Scans*
 
-@body
+@left
 
-![Slide image 7](assets/lect23e-cancer_4_treatment/image_007.png)
+![A person lies inside a CT scanner beside a control console](assets/lect23e-cancer_4_treatment/image_007.png)
 
-- Flight\:		0.03 mSv/trip
-- Chest X-ray\:	0.1-1.0 mSv
-- CT scan\:		10-30 mSv
-- Life\:			0.01 mSv/day
+@right
 
-- [http\://www.radiologyinfo.org/en/safety/index.cfm?pg=sfty\_xray](http://www.radiologyinfo.org/en/safety/index.cfm?pg=sfty_xray)
+Typical doses (mSv): chest CT 6.1, chest X-ray 0.1, round-trip US coast-to-coast flight 0.03, US natural background 3/year. CT uses X-rays for cross-sectional images. Compare the two chest exams.
 
-- computerized axial tomography (CAT or CT) scanning
-- A CT scan machine produces a 3D X-ray
-  - same radiation as 20 chest X-rays
+@citation
 
-=== layout: one-panel
-@replaceme
+[RadiologyInfo: radiation dose in X-ray and CT exams](https://www.radiologyinfo.org/en/info/safety-xray)
 
+@speaker-notes
 
-@body
+With these examples, the dose ratio is 61. Actual dose varies by person, region and scan protocol.
 
-![Slide image 8](assets/lect23e-cancer_4_treatment/image_008.png)
+=== layout: two-panels
 
-- *PSA Test*
+# *PSA: Historical Ranges Cannot Diagnose Cancer*
 
-![Slide image 9](assets/lect23e-cancer_4_treatment/image_009.png)
+@left
+
+![An infographic shows a body outline, prostate, kidneys, bladder, and a low-to-raised PSA scale](assets/lect23e-cancer_4_treatment/image_008.png)
+
+@right
+
+![A table groups historical PSA ranges by age and three population categories](assets/lect23e-cancer_4_treatment/image_009.png)
+
+@citation
+
+[NCI: PSA test](https://www.cancer.gov/types/prostate/psa-fact-sheet)
+
+@speaker-notes
+
+Both normal prostate cells and prostate cancer cells produce PSA. The legacy table's group ranges rise with age, but group categories cannot diagnose an individual or define biological rules. These historical ranges provide no thresholds or advice.
 
 === layout: one-panel
 
@@ -158,10 +248,13 @@ color-theme: genetics
 
 @body
 
-- the [*cancer antigen 27.29 blood test*]{color=red} is used to check for an antigen associated with [*breast cancer*]{color=red}
-- primarily used to [monitor stage 4 metastatic breast cancer]{color=red}
-- Not recommended for recurrence detection
-  - American Society of Clinical Oncologists (ASCO) has advised against it
+- The *cancer antigen 27.29 (CA 27.29) blood test* measures a marker associated with breast cancer.
+- It can be an adjunct when monitoring metastatic breast cancer; it is not a standalone diagnostic or recurrence test.
+- After primary treatment, ASCO advises against routine marker testing when symptoms and exam findings are absent.
+
+@citation
+
+[ASCO guideline update](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478102/); [ASCO follow-up](https://pubmed.ncbi.nlm.nih.gov/23129741/)
 
 === layout: section
 
@@ -173,14 +266,31 @@ color-theme: genetics
 
 @left
 
-- Cancer treatment is focused on removing the primary tumor and then attacking any metastatic tumors
-  - Primary treatments\: Surgery, radiation, chemotherapy
-  - Supportive therapies\: Bone marrow transplant, immunotherapy, anti-angiogenesis drugs
-  - Experimental approaches\: Gene therapy, magnetism, phototherapy, viral infection
+*Local action*
+
+- Acts at a defined site, such as a primary tumor or a metastatic site.
+- Surgery removes a tumor in the treated area; external-beam radiation directs treatment to a target area.
 
 @right
 
-![Slide image 10](assets/lect23e-cancer_4_treatment/image_010.png)
+*Systemic action*
+
+- Some treatments travel through the blood and can reach cells in multiple locations.
+- Some chemotherapy, hormone, targeted, and immune therapies act systemically.
+
+*A separate role: restoration*
+
+- Blood stem cell transplant restores blood-cell production, often after intensive treatment.
+
+@citation
+
+Source: National Cancer Institute (NCI), [surgery](https://www.cancer.gov/about-cancer/treatment/types/surgery), [radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy), [systemic therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/systemic-therapy), and [stem cell transplant](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant).
+
+@speaker-notes
+
+Recall the cell-cycle model from 22E. How could the same division outcome follow from too strong a growth signal or an ineffective checkpoint? Either change can allow division to continue when it should stop. Now compare which cellular processes the approaches on screen address.
+
+Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, photodynamic therapy, and oncolytic viruses. Their targets and evidence vary; this slide does not compare outcomes or recommend treatment.
 
 === layout: two-panels
 
@@ -195,7 +305,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 11](assets/lect23e-cancer_4_treatment/image_011.png)
+![Syringes, tablets, and medicine bottles rest on a chemotherapy caution sign](assets/lect23e-cancer_4_treatment/image_011.png)
 
 === layout: two-panels
 
@@ -209,7 +319,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 12](assets/lect23e-cancer_4_treatment/image_012.png)
+![A chemotherapy infusion bag hangs in front of a seated patient](assets/lect23e-cancer_4_treatment/image_012.png)
 
 === layout: two-panels
 
@@ -217,14 +327,17 @@ color-theme: genetics
 
 @left
 
-- Targets rapidly dividing cells
-- Damages both cancerous and healthy cells
-- Localized effects\: Hair loss, skin irritation, blistering, burns
-- Systemic effects\: Dry mouth, fatigue, nausea
+- Ionizing radiation damages DNA in cells in the treated area; nearby healthy cells can also be affected.
+- Side effects depend on the area treated.
+- Examples include hair loss, skin irritation, blistering, or burns at the treated site; dry mouth can occur when treatment affects tissues involved in saliva production.
 
 @right
 
-![Slide image 13](assets/lect23e-cancer_4_treatment/image_013.png)
+![A person lies beneath a large radiation therapy machine](assets/lect23e-cancer_4_treatment/image_013.png)
+
+@citation
+
+[NCI: radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)
 
 === layout: two-panels
 
@@ -232,30 +345,39 @@ color-theme: genetics
 
 @left
 
-![Slide image 14](assets/lect23e-cancer_4_treatment/image_014.png)
+![A diagram places a recipient and healthy donor beside matching pink blood-cell clusters](assets/lect23e-cancer_4_treatment/image_014.png)
 
 @right
 
 - Used with chemotherapy or high-dose radiation
+- A blood-forming stem cell transplant can restore blood-cell production after intensive treatment.
+
+@citation
+
+[NCI: stem cell transplant](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant)
 
 === layout: section
 
-# Experimental Cancer Treatments
+# Cancer Treatments: Established and Emerging Approaches
 
 === layout: two-panels
 
-# *Emerging Cancer Treatments*
+# *How Do These Treatments Differ?*
 
 @left
 
-- Immunotherapy\: Enhancing immune system to target tumor cells
-- Anti-angiogenesis\: Blocking blood supply to tumors
-- Gene therapy\: Targeting specific proteins promoting cancer
-- Challenges\: Expensive and optimization issues
+- Immunotherapy helps immune cells fight cancer.
+- Angiogenesis inhibitors limit new blood-vessel growth.
+- Gene therapy adds or changes genetic material.
+- Cost and response vary by approach and cancer.
 
 @right
 
-![Slide image 15](assets/lect23e-cancer_4_treatment/image_015.png)
+![Blue immune cells surround a translucent human figure in a medical illustration](assets/lect23e-cancer_4_treatment/image_015.png)
+
+@citation
+
+[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy); [NCI: gene therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene-therapy)
 
 === layout: two-panels
 
@@ -263,14 +385,45 @@ color-theme: genetics
 
 @left
 
-- Boost the immune system
-  - Creating vaccines against the cancer
-  - Increasing the activity of killer cells
-  - Interferons aid immune cells
+- A killer T cell is an immune cell.
+- Its receptor can recognize a displayed fragment (antigen) from a tumor cell.
+- An immune checkpoint can still weaken the T cell response.
 
 @right
 
-![Slide image 16](assets/lect23e-cancer_4_treatment/image_016.png)
+![Tumor and T cells make contact: a displayed fragment meets the T-cell receptor, while tumor-cell PD-L1 binds T-cell PD-1 and can reduce T-cell activity](assets/lect23e-cancer_4_treatment/pd1-engaged.drawn.svg)
+
+@citation
+
+[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy); [NCI: immune system modulators](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/immune-system-modulators)
+
+@speaker-notes
+
+A T cell can recognize a tumor cell and still be held back.
+
+In this model, the T-cell receptor recognizes a tumor-derived protein fragment displayed with MHC class I, the display protein on the tumor cell. The fragment is the target; MHC class I is the protein showing it. PD-L1 is a separate protein on the tumor cell. It binds PD-1, a receptor on the T cell, and can weaken the response. This checkpoint normally limits immune activity and helps limit harm to healthy tissues. Recognition does not guarantee an attack.
+
+Treatment vaccines aim to help the immune system recognize or respond to cancer; they are different from vaccines that prevent some infections or infection-related cancers. Interferons are immune-system modulators that can affect immune responses; they are another approach, not a synonym for checkpoint blockade.
+
+The archived cycle image is retained at assets/lect23e-cancer_4_treatment/image_016.png. It showed antigen presentation, immune-cell recruitment, and cancer-cell recognition around a central tumor environment. This diagram isolates the contact.
+
+=== layout: one-panel
+
+# *What Does Checkpoint Blockade Change?*
+
+@body
+
+![Two panels show a T cell recognizing the same displayed tumor target in both cases; in the first, PD-1 on the T cell binds PD-L1 on the tumor cell and sends an inhibitory signal, while in the second a blocking antibody binds PD-1, reducing that signal so T-cell activity may recover](assets/lect23e-cancer_4_treatment/pd1-signals.drawn.svg)
+
+@citation
+
+[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
+
+@speaker-notes
+
+Recognition stays the same in both panels: the T cell still recognizes the displayed tumor target. PD-1 is a receptor on the T cell; PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues. A blocking antibody is a binding protein that reduces this signal, so immune activity may recover, though this is not guaranteed. Removing a normal restraint can also inflame healthy tissue.
+
+If asked: If the tumor cell stops displaying the fragment this T cell recognizes, would blocking PD-1 restore that recognition? In this model, no: removing the inhibitory signal cannot supply the missing target.
 
 === layout: two-panels
 
@@ -278,14 +431,57 @@ color-theme: genetics
 
 @left
 
-- Chimeric antigen receptor (CAR) T-cell therapy
-- Genetically engineered T cells to target specific cancer antigens
-- Boosts the immune system's ability to fight cancer
-- Effective for blood cancers like leukemia and lymphoma
+- A *chimeric antigen receptor (CAR)* changes what a T cell recognizes.
+- The CAR binds a surface target directly and can trigger a response.
+- Some healthy cells share the target.
+- CAR T cells treat some leukemias and lymphomas. Responses vary.
 
 @right
 
-![Slide image 17](assets/lect23e-cancer_4_treatment/image_017.png)
+![A T cell with a chimeric antigen receptor binds directly to a surface marker on a target cell, showing that the receptor can recognize a surface target](assets/lect23e-cancer_4_treatment/car-recognition.drawn.svg)
+
+@citation
+
+[NCI: CAR T-cell therapy](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+
+@speaker-notes
+
+CAR means chimeric antigen receptor, a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a target on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a target shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some blood cancers; this overview describes the concept, not a procedure.
+
+=== layout: one-panel
+
+# Practice: Recognition or Inhibition?
+
+@body
+
+90 seconds: 30 write, 30 compare, 30 revise.
+
+- *A.* A T cell already recognizes a cell; an antibody blocks PD-1.
+- *B.* A CAR lets a T cell recognize a surface marker on tumor and healthy cells.
+
+Which case changes recognition, and which reduces inhibition? Name one risk shown by the evidence.
+
+@citation
+
+[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors); [NCI: CAR T-cell therapy](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+
+=== layout: one-panel
+
+# Feedback: Recognition or Inhibition?
+
+@body
+
+- Blocking PD-1 reduces an inhibitory signal; the T cell's target recognition remains the same.
+- A CAR changes what the T cell can recognize by adding a receptor for a surface marker.
+- A healthy cell bearing the same marker can also be attacked. Neither strategy guarantees a response.
+
+@citation
+
+[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors); [NCI: CAR T-cell therapy](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+
+@speaker-notes
+
+The first case changes inhibition, not recognition: blocking PD-1 reduces one brake on an already recognizing T cell. The second changes recognition because the CAR can bind a new surface target. PD-1 blockade cannot give the T cell an entirely new target; it changes the strength of an inhibitory signal, and responses remain variable.
 
 === layout: two-panels
 
@@ -293,12 +489,12 @@ color-theme: genetics
 
 @left
 
-![Slide image 18](assets/lect23e-cancer_4_treatment/image_018.png)
+![Illustration contrasts a dense blood-vessel network around a tumor with vessels shown as destroyed](assets/lect23e-cancer_4_treatment/image_018.png)
 
 @right
 
-- Drugs to starve tumor by blocking blood supply
-- Once the tumor runs out of nutrients, it should shrink
+- Anti-angiogenic drugs interfere with blood-vessel growth in some cancers.
+- Limiting blood supply may slow tumor growth; it does not guarantee that a tumor will shrink.
 
 === layout: two-panels
 
@@ -306,13 +502,13 @@ color-theme: genetics
 
 @left
 
-![Slide image 19](assets/lect23e-cancer_4_treatment/image_019.png)
+![A box and vial of Avastin bevacizumab are shown side by side](assets/lect23e-cancer_4_treatment/image_019.png)
 
 @right
 
-- Avastin improves short-term survival for some cancers
-  - but are benefits temporary
-- Other anti-angiogenesis drugs under evaluation
+- Bevacizumab (Avastin) is used for certain cancers.
+- Benefits and risks vary by cancer and treatment context.
+- Other anti-angiogenic drugs have been evaluated.
 
 === layout: two-panels
 
@@ -321,26 +517,35 @@ color-theme: genetics
 @left
 
 - Targets specific molecular changes in cancer cells
-- Less toxic to normal cells than chemotherapy
+- May affect some normal cells less than some chemotherapy drugs; toxicity still varies.
 - Examples\: Tyrosine kinase inhibitors, monoclonal antibodies
 - Resistance may develop over time
 
 @right
 
-![Slide image 20](assets/lect23e-cancer_4_treatment/image_020.png)
+![A labeled cancer cell diagram shows molecular targets at its surface and inside the cell](assets/lect23e-cancer_4_treatment/image_020.png)
 
 === layout: two-panels
 
-# *Cancer Gene Therapy Challenges*
+# *Gene Therapy: Which Cells Changed?*
 
 @left
 
-- Numerous genetic mutations to correct
-- Complex relationship between mutations and disease promoters
+- The diagram shows a change to immune cells.
+- A different question concerns tumor cells. Only some of their mutations drive growth.
+- Can we identify those mutations just by counting them?
 
 @right
 
-![Slide image 21](assets/lect23e-cancer_4_treatment/image_021.png)
+![A conceptual diagram centers edited T cells, a human outline, and cancer cells linked by arrows](assets/lect23e-cancer_4_treatment/image_021.png)
+
+@citation
+
+[NCI: drivers and passengers](https://www.cancer.gov/ccg/blog/2019/from-variants-to-functions-new-strategies-for-the-interpretation-of-cancer-genomes)
+
+@speaker-notes
+
+The illustration concerns a change in immune cells. It cannot tell us which mutations drive a tumor. No. Counts tell us how many changes are present. Identifying a driver requires evidence that the change contributes to growth.
 
 === layout: two-panels
 
@@ -350,11 +555,11 @@ color-theme: genetics
 
 - Tailoring treatment to each patient
 - Transcriptome analysis to determine gene expression in tumor cells
-- 21 key genes in breast tumors indicate metastasis likelihood
+- A 21-gene assay can inform recurrence risk for specific breast cancers.
 
 @right
 
-![Slide image 22](assets/lect23e-cancer_4_treatment/image_022.png)
+![Two red-and-green expression heatmaps compare samples across three labeled time points, with dendrograms above](assets/lect23e-cancer_4_treatment/image_022.png)
 
 === layout: two-panels
 
@@ -362,13 +567,12 @@ color-theme: genetics
 
 @left
 
-- Measures activity of 21 key genes
-- Generates a recurrence score
-- High score indicates higher likelihood of cancer recurrence after surgery
+- In specific breast cancer settings, Oncotype DX measures expression of 21 genes.
+- Its recurrence score helps estimate recurrence risk and inform treatment decisions.
 
 @right
 
-![Slide image 23](assets/lect23e-cancer_4_treatment/image_023.png)
+![A genomic health specimen collection and transportation kit is shown in its box](assets/lect23e-cancer_4_treatment/image_023.png)
 
 === layout: two-panels
 
@@ -376,13 +580,13 @@ color-theme: genetics
 
 @left
 
-- Cancer Genome Atlas project monitors 2,000 genes in cancer cells
+- The Cancer Genome Atlas characterized more than 20,000 primary and matched normal samples across 33 cancer types.
 - Tailoring treatment based on gene expression patterns
 - DNA sequencing to identify disease predisposition
 
 @right
 
-![Slide image 24](assets/lect23e-cancer_4_treatment/image_024.png)
+![A systems diagram links multiple tumor types to a sample network and layered omics data](assets/lect23e-cancer_4_treatment/image_024.png)
 
 === layout: two-panels
 
@@ -390,13 +594,13 @@ color-theme: genetics
 
 @left
 
-- Steve Jobs' battle with cancer started in 2003 when it was discovered during a CT scan for kidney stones
-- He delayed surgery for 9 months, which may have contributed to his death due to the cancer spreading
-- Jobs had his genome sequenced to develop a personalized treatment targeting his specific mutated cell pathways
+- Steve Jobs was diagnosed with a pancreatic neuroendocrine tumor in 2003.
+- He underwent surgery in 2004, as reported at the time.
+- This history cannot establish why he died or whether a different treatment timeline would have changed the outcome.
 
 @right
 
-![Slide image 25](assets/lect23e-cancer_4_treatment/image_025.png)
+![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/image_025.png)
 
 === layout: two-panels
 
@@ -404,13 +608,12 @@ color-theme: genetics
 
 @left
 
-- Steve Jobs went for an experimental treatment in Switzerland in 2009
-- Radioactive isotope to attack faulty hormone-producing cells
-- While the treatments may have extended his life, the delay in starting the treatment may have resulted in his death
+- Later press accounts described additional treatment for Jobs' pancreatic neuroendocrine tumor.
+- This case does not show that a treatment extended his life or that a delay caused his death.
 
 @right
 
-![Slide image 25](assets/lect23e-cancer_4_treatment/image_025.png)
+![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/image_025.png)
 
 === layout: two-panels
 
@@ -418,50 +621,46 @@ color-theme: genetics
 
 @left
 
-![Slide image 26](assets/lect23e-cancer_4_treatment/image_026.png)
+![A handheld device emits a red point of light against a person's hand](assets/lect23e-cancer_4_treatment/image_026.png)
 
 @right
 
-- Magnetism and phototherapy are in early experimental stages for cancer treatment
-- Magnets are being tested to target chemotherapy more precisely, while lasers and light-sensitive drugs are used to target deep tumors within organs
+- Magnetic approaches have been investigated for targeting treatment.
+- Photodynamic therapy uses a light-activated drug for some accessible tumors; light penetrates tissue only a limited distance (about 1 cm).
 
 === layout: two-panels
 
-# *Metabolic Shortcuts in Cancer Cells*
+# *Cancer-Cell Metabolism*
 
 @left
 
-- Rapid division leads to metabolic shortcuts
-- Incomplete glucose breakdown into ATP
-- Increased glycolysis, limited citric acid cycle, and oxidative phosphorylation
-  - Underdeveloped mitochondria
-- Makes cancer cells more susceptible to viral infections
+- Many cancer cells increase glycolysis, including when oxygen is available.
+- Metabolic patterns vary; this does not mean all mitochondria are inactive.
+- This pattern alone does not establish greater susceptibility to viral infection.
 
 @right
 
-![Slide image 27](assets/lect23e-cancer_4_treatment/image_027.png)
+![A circular diagram groups tumor-associated metabolic traits around a central mitochondrion](assets/lect23e-cancer_4_treatment/image_027.png)
 
 === layout: two-over-one-panels
-@replaceme
 
 # *Viruses and Cancer*
 
 @top-left
 
-- Cancer cells replicate wildly but have weaker defenses against infections
-- Weak viruses can be created to invade and destroy tumor cells
-- Viral cancer treatment dates back to 1951, with a leukemia patient's remission after chickenpox infection
-  - Unfortunately the moment the chicken pox went away, the leukemia came back and the child died.
-- In 1990, Roizman, a Chicago virologist removed a gene from herpes virus that makes it unable to infect healthy cells &#8211; but not cancer.
-  - It slowed the growth of cancer cells, though it didn't kill them.
+- Some viruses may target tumors; selectivity and treatment effects vary.
 
 @top-right
 
-![Slide image 28](assets/lect23e-cancer_4_treatment/image_028.png)
+![Two panels compare tumor-cell diagrams without and with prior reovirus exposure](assets/lect23e-cancer_4_treatment/image_028.png)
 
 @bottom
 
 - [http\://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html](http://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html)
+
+@speaker-notes
+
+Some viruses can infect or damage tumor cells, but selectivity is not guaranteed. A 1951 case report described temporary leukemia remission after chickenpox; the leukemia later returned, so one case cannot establish treatment efficacy. Later work explored modified herpes viruses as possible cancer treatments; results depend on the virus and tumor. The New York Times article linked above is the source retained for this historical example and later research.
 
 === layout: two-panels
 
@@ -469,45 +668,82 @@ color-theme: genetics
 
 @left
 
-- Oncolytic viruses selectively infect and kill cancer cells
-- Leave healthy cells unharmed
+- Oncolytic viruses can infect and kill some tumor cells.
+- They may also affect healthy cells; selectivity and toxicity vary.
 - Examples\: Reovirus, adenovirus, and herpes simplex virus
 - Can be combined with other treatments
 
 @right
 
-![Slide image 29](assets/lect23e-cancer_4_treatment/image_029.png)
+![A textured spherical viral particle appears in partial cutaway with a dense multicolored interior](assets/lect23e-cancer_4_treatment/image_029.png)
 
 === layout: two-panels
-@replaceme
+
+# Practice: Interpret a Selectivity Observation
+
+@left
+
+In a *fictional classroom model*, equal groups of 10 cells received the same test exposure:
+
+- Dividing cells: 8 infected; 6 lysed.
+- Non-dividing cells: 1 infected; 0 lysed.
+
+These counts are invented for reasoning practice. They are not patient data.
+
+@right
+
+On paper, write one conclusion supported by these observations and one conclusion the observations do not support. Work alone for 2 minutes. Keep your first answer visible so you can compare it with any revision. Then discuss with a partner for 2 minutes and revise or defend your answer for 1 minute.
+
+@speaker-notes
+
+Give students 2 minutes to commit before they speak with a partner. Ask them to distinguish infection from lysis and to use the comparison rather than repeat a treatment claim. The example is invented and makes no claim about actual viruses or treatment outcomes.
+
+=== layout: one-panel
+
+# Feedback: What the Model Shows
+
+@body
+
+- Supported: In this fictional sample, infection and lysis were observed more often in the dividing-cell group than in the non-dividing-cell group.
+- Not established: The observations do not explain why the groups differed or show how any real treatment would behave.
+- Check your reasoning: Infection and lysis are separate observations; fewer infections do not by themselves explain the lysis counts.
+
+@speaker-notes
+
+Invite a pair to read its original conclusion and revision. Emphasize the boundary between describing this small fictional observation and inferring a mechanism. Keep the discussion at the level of cell behavior; do not extend the example to patient care.
+
+=== layout: two-panels
 
 # *Viral Treatment of Lymphoma*
 
 @left
 
-![Slide image 30](assets/lect23e-cancer_4_treatment/image_030.png)
+![A two-person cartoon shows a seated patient and a standing clinician in conversation](assets/lect23e-cancer_4_treatment/image_030.png)
 
 @right
 
-- Viruses can be used to selectively target and kill cancer cells
-- Minimal damage to healthy cells
-- Promising results in some lymphoma cases
+- Modified viruses have been studied as cancer treatments.
+- Effects on tumor and healthy cells vary; the cartoon jokes about treatment selectivity.
 
 - [_http\://xkcd.com/938/_](http://xkcd.com/938/)
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *HIV to Cure Cancer?*
+# *A Viral Vector Can Enable Cell Therapy*
 
-@body
+@left
 
-- [http\://www.nytimes.com/2011/09/13/health/13gene.html](http://www.nytimes.com/2011/09/13/health/13gene.html)
+- A modified HIV-derived vector has been used to reprogram T cells for CAR T-cell therapy.
+- The treated T cells can recognize a target on cancer cells: this is cell therapy, not a tumor-targeting virus.
+- A vector used to modify immune cells differs from a virus studied for direct effects on tumors.
 
-![Slide image 31](assets/lect23e-cancer_4_treatment/image_031.png)
+@right
 
-- Modified HIV virus used to reprogram immune cells
-- Reprogrammed immune cells target and destroy cancer cells
-- Early clinical trials show promise
+![A horizontal infographic shows viral DNA, T cells, and leukemia cells across four illustrated stages](assets/lect23e-cancer_4_treatment/image_031.png)
+
+@citation
+
+[New York Times historical report](http://www.nytimes.com/2011/09/13/health/13gene.html)
 
 === layout: two-panels
 
@@ -515,13 +751,13 @@ color-theme: genetics
 
 @left
 
-- Engineered vaccinia virus tested against advanced liver cancer
-- Engineered herpes virus in advanced trials against melanoma
-- Side effects are generally mild, including nausea, fatigue, and aches
+- Engineered vaccinia virus has been studied for advanced liver cancer.
+- T-VEC, an oncolytic herpesvirus, was approved in 2015 for some melanomas.
+- Side effects and toxicity vary by therapy and patient.
 
 @right
 
-![Slide image 32](assets/lect23e-cancer_4_treatment/image_032.png)
+![Four panels contrast infected tumor-cell clusters with surrounding normal cells across a sequence of diagrams](assets/lect23e-cancer_4_treatment/image_032.png)
 
 === layout: two-panels
 
@@ -530,13 +766,13 @@ color-theme: genetics
 @left
 
 - Nanoparticles for targeted drug delivery
-- Improved precision, reduced side effects
+- Potential for targeted delivery; benefits and side effects vary by approach.
 - Potential for imaging and diagnostics
 - Ongoing research and development
 
 @right
 
-![Slide image 33](assets/lect23e-cancer_4_treatment/image_033.png)
+![Side-by-side diagrams compare drug and toxin effects on cancer and noncancer cells, with nanodevices in one panel](assets/lect23e-cancer_4_treatment/image_033.png)
 
 === layout: section
 
@@ -557,48 +793,81 @@ color-theme: genetics
 
 === layout: one-panel
 
+# *The Original Six Hallmarks of Cancer*
 
 @body
 
-![Slide image 34](assets/lect23e-cancer_4_treatment/image_034.jpg)
+![Six colored arrows point toward a central tumor-cell cluster, each paired with a labeled growth or survival trait](assets/lect23e-cancer_4_treatment/image_034.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Six Hallmarks of Cancer*
+# *Six Hallmarks: Growth Signals and Growth Suppressors*
 
 @body
 
 - [Self-sufficiency in growth signals]{color=blue}
-  - Normal cells require growth cells to proliferate, but cancer cells escape this requirement
+  - Normal cells require growth signals to proliferate; cancer cells can escape this requirement.
 - [Insensitivity to antigrowth signals]{color=#00A933}
-  - Normal tissues are protected from over-proliferation by a variety of inhibitory signals, but cancer cells are insensitive to these signals
+  - Normal cells stop growing in response to inhibitory signals; cancer cells may be less responsive to these signals.
+
+@citation
+
+[Hanahan and Weinberg, 2000](https://pubmed.ncbi.nlm.nih.gov/10647931/); [NCI: cancer biology](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
 
 === layout: one-panel
-@replaceme
 
-# *Six Hallmarks of Cancer*
+# *Six Hallmarks: Cell Survival and Replication*
 
 @body
 
 - [Avoid apoptosis]{color=purple}
-  - Apoptosis is used by normal cells to prevent damaged or defective cells from continuing to divide; apoptosis is inhibited or disrupted in cancer cells
+  - Apoptosis can remove damaged cells. A cell that evades this signal can survive despite the damage.
 - [Limitless replicative potential]{color=#FF4000}
-  - Normal cells have limited replicative potential due to telomere loss; cancer cells contain active telomerase (or other mechanisms) to maintain telomeres
+  - Telomeres shorten in many normal somatic cells; some cancers use telomerase or other mechanisms to maintain them.
 
 === layout: one-panel
-@replaceme
 
-# *Six Hallmarks of Cancer*
+# *Six Hallmarks: Blood Supply and Spread*
 
 @body
 
 - [Sustained angiogenesis]{color=#800080}
-  - Tumor cells cannot grow beyond a few mm without a blood supply; cancer cells trigger angiogenesis by activating genes
+  - Solid tumors can recruit new blood vessels; diffusion limits are approximate and depend on context.
 - [Tissue invasion and metastasis]{color=#B47804}
-  - Cancer cells lose adhesiveness with neighbors, invade nearby tissues, and eventually metastasize around the body via the circulatory system
+  - Reduced adhesion can aid invasion. Some cells travel through blood or lymph, yet few form tumors at distant sites.
 
-=== layout: section
-@replaceme
+@speaker-notes
+
+In the classical model, a few millimeters is an approximate scale at which diffusion alone may limit growth, not a universal cutoff. Solid tumors can recruit new vessels. Reduced adhesion may help cells invade nearby tissue, but local invasion does not mean distant metastasis will occur.
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Cancer can involve disrupted controls on cell growth and gene expression.
+- Treatment approaches in this lecture differ in their targets and cellular processes.
+- The classical model names six hallmarks. A newer framework also discusses altered metabolism, immune evasion, and phenotypic plasticity.
+- Checkpoint blockade can reduce inhibition of an already recognizing T cell; CARs can change what a T cell recognizes.
+- A claim about selectivity should be tied to the observations that support it; a model does not establish an unobserved mechanism.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Hanahan (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Cell-cycle checkpoints and gene regulation help constrain cell growth.
+- Treatment approaches address different cellular targets and processes.
+- Cancer capabilities include the classical six and additional traits such as altered metabolism, immune evasion, and phenotypic plasticity.
+- Checkpoint blockade reduces inhibition; CAR T cells can change recognition. Neither guarantees a response.
+- Separate what an observation shows from what it leaves unresolved.
+
+=== layout: theend
 
 # THE END

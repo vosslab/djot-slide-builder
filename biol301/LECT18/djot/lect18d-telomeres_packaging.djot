@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Telomeres and DNA Packaging
 
-## Chapter 16
+## Chapter 14
 
 ## Dr. Neil Voss
 
 ## April 1, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain why the ends of linear chromosomes shorten during replication and how telomerase helps maintain them.
+- Compare DNA packaging in a circular bacterial chromosome and a linear eukaryotic chromosome.
+- Sequence the classic eukaryotic DNA packaging model and explain how compaction changes access without changing DNA amount.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 
 === layout: section
 
@@ -21,7 +35,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect18d-telomeres_packaging/image_001.png)
+![Prokaryotic circular DNA and eukaryotic nuclear chromosomes are shown with associated proteins and packaging.](assets/lect18d-telomeres_packaging/image_001.png)
 
 === layout: one-panel
 
@@ -29,53 +43,47 @@ color-theme: genetics
 
 @body
 
-- Prokaryotic chromosomes are circular.
-- Eukaryotic chromosomes are linear and have ends.
+- Most prokaryotic chromosomes are circular.
+- Typical eukaryotic nuclear chromosomes are linear and have ends.
   - DNA polymerase faces challenges with the ends of linear chromosomes during replication.
-- Replication cannot fully complete the 5&prime; ends,
-  - Resulting in uneven DNA molecules that get shorter over time.
+- At the end of a lagging strand, removing the last RNA primer leaves a gap at the new strand's 5&prime; end.
+  - Without replenishment, the ends shorten over successive divisions.
 
 === layout: one-panel
-@replaceme
 
-# Figure 16.20a
+# *Linear Chromosome End: Last Fragment*
 
 @body
 
-![Slide image 2](assets/lect18d-telomeres_packaging/image_002.jpg)
+![End replication on a linear chromosome](assets/lect18d-telomeres_packaging/telomere-end-replication.svg)
 
-Native reconstruction needed: 15 positioned diagram labels.
+@speaker-notes
+
+Ask students where the gap remains after the last RNA primer is removed.
+
+=== layout: two-panels
+
+# *Why Does the Last Gap Remain?*
+
+@left
+
+![End replication on a linear chromosome](assets/lect18d-telomeres_packaging/telomere-end-replication.svg)
+
+@right
+
+The terminal gap is at the new strand's 5' end. Unlike an internal gap, it has no upstream 3' OH for DNA polymerase to extend from, so it cannot be filled. Repeated rounds leave chromosome ends shorter.
+
+@speaker-notes
+
+Point to the three pairs of strand-end labels in the source figure. The final primer cannot be replaced because no upstream 3' end is available at the chromosome end.
 
 === layout: one-panel
-@replaceme
 
-# Figure 16.20b
+# *Later Replication Rounds at Linear Chromosome Ends*
 
 @body
 
-![Slide image 3](assets/lect18d-telomeres_packaging/image_003.jpg)
-
-- *5&prime;*
-
-- *Second round of replication*
-
-- *Further rounds of replication*
-
-- *New lagging strand*
-
-- *New leading strand*
-
-- *Shorter and shorter daughter molecules*
-
-- *5&prime;*
-
-- *3&prime;*
-
-- *3&prime;*
-
-- *5&prime;*
-
-- *3&prime;*
+![Shortening of daughter molecules over replication rounds](assets/lect18d-telomeres_packaging/telomere-shortening-rounds.svg)
 
 === layout: two-panels
 
@@ -83,45 +91,56 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-- Eukaryotic chromosome ends have specialized nucleotide sequences called telomeres
-- Telomeres protect genes from erosion near the ends
-- DNA shortening still occurs, but only telomeres are removed, not genes
-- Shortening of telomeres is linked to aging
+- Telomeres are DNA repeats at the ends of linear chromosomes.
+- They buffer nearby genes against loss.
+- Without replenishment, repeats shorten with division. Very short ends can lose protection.
+- Telomere length alone cannot tell us a person's age.
 
 @right
 
-![Slide image 4](assets/lect18d-telomeres_packaging/image_004.png)
+![Chromosome ends are marked as telomeres, alongside an illustration comparing younger and older adult figures.](assets/lect18d-telomeres_packaging/image_004.png)
+
+@speaker-notes
+
+Point to the two age labels. Ask students to sketch two overlapping ranges of telomere lengths, one for each age group. Mark one length that could fit either group. The cartoon suggests a trend toward shorter telomeres with age but hides the variation within each group. A shared length cannot tell us which donor is older.
+
+=== layout: big-image
+
+@image
+
+![Bright telomere signals on blue chromosome bodies, with a 1 micrometer scale bar](assets/lect18d-telomeres_packaging/chromosomes-telomere-signals-scale.jpg)
+
+@caption
+
+Where are the bright signals relative to the blue chromosome bodies? Describe the pattern you can see.
+
+@speaker-notes
+
+Invite students to locate the bright signals before naming them. Feedback: the signals appear at or near chromosome ends, where telomeres are located. This still image shows signal locations; it does not show telomere shortening over time.
+
+@citation
+
+Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived Spring 2024 BIOL 301 Lecture 18D, page 8.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 5](assets/lect18d-telomeres_packaging/image_005.jpg)
-
-- 1 &#61549;m
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 6](assets/lect18d-telomeres_packaging/image_006.png)
+![Lymphocyte graph shows percentile curves declining in telomere length across the age axis.](assets/lect18d-telomeres_packaging/image_006.png)
 
 === layout: two-panels
 
-# *Shortening leads to disaster*
+# *When Telomeres Become Critically Short*
 
 @left
 
-![Slide image 7](assets/lect18d-telomeres_packaging/image_007.jpg)
+![Successive chromosome diagrams show telomeres shortening until terminal DNA fragments are lost.](assets/lect18d-telomeres_packaging/image_007.jpg)
 
 @right
 
-- Shortening of telomeres can lead to gene damage or loss
-- This can cause chromosomal abnormalities and cell death
+- If repeated divisions shorten telomeres without replenishment, chromosome ends can lose protection
+- Cells may arrest division; unprotected ends can become unstable, causing DNA damage, gene loss, or cell death
 
 === layout: two-panels
 
@@ -129,12 +148,12 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-- Shortening of telomeres in germ cells could result in missing essential genes in produced gametes
+- Telomere maintenance in germ cells helps preserve chromosome ends and reduce the risk of gene loss in gametes
 - [*Telomerase*]{underline=true} is an enzyme that catalyzes the lengthening of telomeres
 
 @right
 
-![Slide image 8](assets/lect18d-telomeres_packaging/image_008.png)
+![A telomerase diagram pairs an RNA template with DNA at a chromosome end.](assets/lect18d-telomeres_packaging/image_008.png)
 
 === layout: two-panels
 
@@ -142,13 +161,13 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-- Reproductive cells have high levels of telomerase activity
-- Telomerase extends telomeres in reproductive cells during early development
-- This ensures adequate telomere length to prevent gene loss in future generations
+- Telomerase is often active in germ cells and during early development
+- By extending telomeres, it helps maintain chromosome ends as these cells divide
+- This maintenance supports germline continuity and rapid cell proliferation in early development
 
 @right
 
-![Slide image 9](assets/lect18d-telomeres_packaging/image_009.png)
+![Schematic plots telomere length against cell divisions, with separate trajectories for germline, stem, and somatic cells.](assets/lect18d-telomeres_packaging/image_009.png)
 
 === layout: two-panels
 
@@ -161,7 +180,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @right
 
-![Slide image 10](assets/lect18d-telomeres_packaging/image_010.png)
+![Two rows contrast chromosome telomere changes and cell outcomes in normal and cancer cells.](assets/lect18d-telomeres_packaging/image_010.png)
 
 === layout: section
 
@@ -169,7 +188,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 === layout: two-panels
 
-# *Chromosome are DNA packed with proteins*
+# *Chromosomes Are DNA Packed with Proteins*
 
 @left
 
@@ -179,7 +198,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @right
 
-![Slide image 11](assets/lect18d-telomeres_packaging/image_011.png)
+![A comparison table lists chromosome features for prokaryotic and eukaryotic cells.](assets/lect18d-telomeres_packaging/image_011.png)
 
 === layout: two-panels
 
@@ -194,7 +213,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @right
 
-![Slide image 12](assets/lect18d-telomeres_packaging/image_012.png)
+![DNA wraps around histone proteins to form a nucleosome, followed by a beads-on-a-string fiber.](assets/lect18d-telomeres_packaging/image_012.png)
 
 === layout: two-panels
 
@@ -202,78 +221,61 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-- The thicker fiber forms [*looped domains*]{color=red} that attach to proteins
+- In the classic model, a thicker fiber forms [*looped domains*]{color=red} that attach to proteins
 - Most chromatin is loosely packed in the nucleus during interphase and condenses prior to mitosis
 - Dense packing of [*heterochromatin*]{color=red} makes it difficult for the cell to express genetic information coded in these regions
 - Chromosomes occupy [*distinct*]{color=red} [*territories*]{color=red} in the nucleus
 
 @right
 
-![Slide image 13](assets/lect18d-telomeres_packaging/image_013.png)
+![A chromosome organization diagram connects nuclear territories and loops to domains, cohesin, and nucleosomes.](assets/lect18d-telomeres_packaging/image_013.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *DNA Packaging: Nucleosome Level*
 
-@body
+@left
 
-![Slide image 14](assets/lect18d-telomeres_packaging/image_014.jpg)
+![A scale illustration shows DNA, nucleosomes, and increasingly compact chromatin fibers.](assets/lect18d-telomeres_packaging/image_014.jpg)
 
-- *DNA                       double helix                             (2 nm in diameter)*
+@right
 
-- *Nucleosome*
-- *(10 nm in diameter)*
+*Classic textbook scale model*
 
-- *Histones*
+- *2 nm:* DNA double helix
+- *10 nm:* nucleosomes, or "beads on a string"; DNA wraps around histones with histone tails exposed
+- *H1:* linker histone that helps compact nucleosome chains into the classic *30-nm fiber*
 
-- *Histone tail*
+These sizes describe a teaching model, not a universal series observed in every cell.
 
-- *H1*
+=== layout: two-panels
 
-- *DNA, the double helix*
+# *DNA Packing in the Classic Model*
 
-- *Histones*
+@left
 
-- *Nucleosomes, or &#8220;beads on a string&#8221; (10-nm fiber)*
+![The classic model traces a chromatin fiber through loops and condensed chromatids, with micrograph insets.](assets/lect18d-telomeres_packaging/image_015.jpg)
 
-- Fig. 16-21a
+@right
 
-=== layout: one-panel
-@replaceme
+- *30 nm:* compact fiber
+- *300 nm:* loops on a scaffold
+- *700 nm:* one condensed chromatid
+- *1,400 nm:* two sister chromatids at metaphase
 
+ChromEMT found irregular 5-24 nm chains even in the mitotic cells studied.
 
-@body
+@citation
 
-![Slide image 15](assets/lect18d-telomeres_packaging/image_015.jpg)
+Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
 
-- Fig. 16-21b
+=== layout: two-panels
 
-- *30-nm fiber*
+@left
 
-- *Chromatid*
-- *(700 nm)*
+![A sequence of diagrams and micrographs depicts DNA packaging from the double helix to a metaphase chromosome.](assets/lect18d-telomeres_packaging/image_016.png)
 
-- *Loops*
-
-- *Scaffold*
-
-- *300-nm fiber*
-
-- *Replicated chromosome (1,400 nm)*
-
-- *30-nm fiber*
-
-- *Looped domains (300-nm fiber)*
-
-- *Metaphase chromosome*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 16](assets/lect18d-telomeres_packaging/image_016.png)
+@right
 
 - *DNA packaging*
 
@@ -285,8 +287,38 @@ Native reconstruction needed: 15 positioned diagram labels.
   - Chromatid
   - Chromosome
 
+This illustration summarizes the classic textbook model; it is not a universal, directly observed step-by-step pathway.
+
+=== layout: one-panel
+
+# *Same DNA, Tighter Packaging?*
+
+@body
+
+A eukaryotic cell has finished copying one chromosome. Before mitosis, that chromosome condenses from loose chromatin into a compact structure. No DNA synthesis occurs between these observations.
+
+- Commit on paper before hearing a partner: did the amount of DNA increase during condensation? Write yes or no and one reason. Keep your first reasoning visible for revision. (90 seconds)
+- Compare reasoning with a partner; revise your response if needed. (90 seconds)
+
+@speaker-notes
+
+Collect an individual yes/no and reason before discussion. Do not confirm the answer yet; ask pairs to separate what changes in shape from what changes in DNA amount.
+
+=== layout: one-panel
+
+# *Feedback: Packaging Changes Compaction*
+
+@body
+
+- The DNA amount did not increase during condensation: the chromosome was already copied, and no DNA synthesis occurred between observations.
+- In the classic model, DNA wraps around histones and forms nucleosomes, fibers, and looped domains. Further packing compacts the same DNA for division.
+- More compact packaging can change which DNA regions are accessible; compaction alone does not add DNA.
+
+@speaker-notes
+
+Ask students to revise their reason with the evidence about timing. Clarify that DNA amount can double earlier during S phase; this prompt compares two later observations of the already copied chromosome.
+
 === layout: two-panels
-@replaceme
 
 # *DNA packaging*
 
@@ -298,49 +330,41 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @right
 
-![Slide image 17](assets/lect18d-telomeres_packaging/image_017.png)
+![A two-column table compares features of prokaryotic and eukaryotic chromosomes.](assets/lect18d-telomeres_packaging/image_017.png)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 18](assets/lect18d-telomeres_packaging/image_018.png)
+![Histone proteins form a nucleosome core wrapped by DNA, shown as beads along a DNA strand.](assets/lect18d-telomeres_packaging/image_018.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Mitotic Chromosome Organization*
 
-@body
+@left
 
 - Mitotic chromosomes are highly packed structures that ensure specific genes are located in the same places during cell division
 - Proper organization of mitotic chromosomes is essential for genome stability and proper cell division
 
-![Slide image 19](assets/lect18d-telomeres_packaging/image_019.png)
+@right
 
-- *Fig. 19.1*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
-
-![Slide image 20](assets/lect18d-telomeres_packaging/image_020.jpg)
-
-- chromatin
-
-- chromosome
+![A diagram follows DNA from its double helix through histones and chromatin loops to a chromosome.](assets/lect18d-telomeres_packaging/image_019.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 21](assets/lect18d-telomeres_packaging/image_021.png)
+![Chromatin and chromosome during mitosis](assets/lect18d-telomeres_packaging/chromatin-and-chromosome.svg)
+
+=== layout: one-panel
+
+
+@body
+
+![A karyotype arranges paired chromosome images in numbered groups, with sex chromosomes at the end.](assets/lect18d-telomeres_packaging/image_021.png)
 
 === layout: section
 
@@ -352,7 +376,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
 
 @right
 
@@ -373,7 +397,7 @@ Where do we add the next nucleotide?
 
 @left
 
-![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
 
 @right
 
@@ -395,7 +419,7 @@ Which base pairs with the next template A?
 
 @left
 
-![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
 
 @right
 
@@ -416,7 +440,7 @@ Which substrate does DNA polymerase use opposite A?
 
 @left
 
-![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
 
 @right
 
@@ -486,19 +510,19 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- A) Loop domains\: folded chromatin arranged into regions
-- B) Metaphase chromosome\: the entire linear DNA molecule
-- C) Scaffolded domains\: many condensed loops
+- A) Loop domains\: folded chromatin arranged into regions in the classic model
+- B) Metaphase chromosome\: the condensed replicated chromosome
+- C) Scaffolded domains\: many condensed loops in the classic model
 - D) Nucleosome\: DNA wrapped around histone proteins
 - E) Double helix\: polynucleotides of DNA
-- F) Chromatin fiber\: stacked and coiled nucleosomes
+- F) Chromatin fiber\: nucleosomes compacted into a fiber in the classic model
 
 => appear
 [Answer\: E, D, F, A, C, B]{color=red}
 
 === layout: one-panel
 
-# *Chap 16 Summary*
+# *Chapter 14 Summary*
 
 @body
 
@@ -514,7 +538,7 @@ In what order do the following enzymes and polypeptides function during replicat
 
 === layout: one-panel
 
-# *Chap 16 Summary*
+# *Chapter 14 Summary*
 
 @body
 
@@ -549,14 +573,14 @@ In what order do the following enzymes and polypeptides function during replicat
 
 === layout: one-panel
 
-# *ChatGPT Summary*
+# *ChatGPT Summary: Classic Packaging Model*
 
 @body
 
 - DNA Packaging & Chromatin
   - Nucleosomes\: basic units of DNA packaging
   - Histone proteins form nucleosome core
-  - 30 nm fiber\: coiled nucleosomes
+  - Classic model: 30-nm fiber, looped domains, and chromosome compaction
   - Chromatin\: DNA and histone complex
   - Heterochromatin vs. euchromatin
 
@@ -573,6 +597,31 @@ In what order do the following enzymes and polypeptides function during replicat
   - Implications for aging and cancer
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# *Telomeres and DNA Packaging*
+
+@body
+
+- Linear eukaryotic chromosome ends create a replication challenge; telomeres buffer gene loss, and telomerase extends telomere DNA.
+- Circular bacterial chromosomes do not have free chromosome ends.
+- DNA wraps around histones to form nucleosomes, then folds into higher levels of chromatin organization.
+- The familiar 30-nm-to-loop hierarchy is a classic model; ChromEMT found disordered 5- to 24-nm chromatin chains in the cells examined, including mitotic chromosomes.
+- Condensation changes how tightly DNA is packed and which regions are accessible. It does not increase DNA amount when no replication occurs.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Telomeres protect genes at linear chromosome ends from progressive loss during replication.
+- Telomerase can extend telomeres; it is especially active in reproductive cells and can be active in cancer cells.
+- Histones and nucleosomes compact eukaryotic DNA; higher-order organization is dynamic and is not a universal 30-nm-to-loop ladder.
+
+=== layout: theend
 
 # THE END

@@ -6,31 +6,40 @@ color-theme: genetics
 
 ## Post-Translation Modification
 
-## Chapter 18
+## Chapter 16
 
 ## Dr. Neil Voss
 
 ## April 27, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how protein cleavage and chemical modification can change a protein after translation.
+- Use protein abundance and activity evidence to distinguish changes in protein amount from changes in protein function.
+- Explain how ubiquitin tagging can change protein abundance by promoting degradation.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 16.6 and 16.7.
+
+=== layout: section
+
+# Protein Function Can Change After Translation
+
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 1](assets/lect25b-post-translation/image_001.jpg)
+![Regulation of protein production and abundance](assets/lect25b-post-translation/figure-regulation-overview.svg)
 
-- *CHROMATIN MODIFICATION*
+@speaker-notes
 
-- *TRANSCRIPTION*
-
-- *RNA PROCESSING*
-
-- *mRNA DEGRADATION*
-
-- *TRANSLATION*
-
-- *PROTEIN PROCESSING AND DEGRADATION*
+Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 === layout: section
 
@@ -46,7 +55,7 @@ color-theme: genetics
 
 @right
 
-![Slide image 2](assets/lect25b-post-translation/image_002.png)
+![A central protein branches to examples of post-translational changes, including glycosylation, phosphorylation, and ubiquitination](assets/lect25b-post-translation/image_002.png)
 
 === layout: one-panel
 
@@ -54,7 +63,7 @@ color-theme: genetics
 
 @body
 
-![Slide image 3](assets/lect25b-post-translation/image_003.png)
+![A codon diagram marks translation start and stop positions and the polypeptide termini](assets/lect25b-post-translation/image_003.png)
 
 === layout: two-panels
 
@@ -62,12 +71,16 @@ color-theme: genetics
 
 @left
 
-- In bacteria, the N-formyl methionine at the N-terminus is removed
-- In eukaryotes, the methionine at the N-terminus is released, too
+- In E. coli, the N-terminal formyl group is removed first; the initiator methionine may then be retained or removed.
+- In eukaryotic cytosolic proteins, the initiator methionine may also be retained or removed.
 
 @right
 
-![Slide image 4](assets/lect25b-post-translation/image_004.png)
+![In E. coli, removal of the N-terminal formyl group precedes either retention or removal of methionine](assets/lect25b-post-translation/image_004.png)
+
+@citation
+
+[E. coli deformylation](https://pubmed.ncbi.nlm.nih.gov/10395817/); [conditional initiator methionine removal](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906754/).
 
 === layout: two-panels
 
@@ -81,26 +94,23 @@ color-theme: genetics
 
 @right
 
-![Slide image 5](assets/lect25b-post-translation/image_005.png)
+![A membrane diagram contrasts retained signal sequences with a cleaved signal peptide and a released lumenal protein](assets/lect25b-post-translation/image_005.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Protein Processing*
 
-@body
+@left
 
-![Slide image 6](assets/lect25b-post-translation/image_006.png)
+![Trypsinogen activation](assets/lect25b-post-translation/figure-precursor-cleavage.svg)
 
-- After translation, various types of protein processing, including cleavage and the addition of chemical groups, are subject to control
+![Insulin cleavage](assets/lect25b-post-translation/image_007.png)
 
-![Slide image 7](assets/lect25b-post-translation/image_007.png)
+@right
 
-- trypsinogen
+- After translation, protein cleavage and chemical-group addition are subject to control.
 
-- trypsin
-
-- insulin is cut to form two peptides
+- Insulin is cut to form two peptides.
 
 === layout: two-panels
 
@@ -108,7 +118,7 @@ color-theme: genetics
 
 @left
 
-![Slide image 8](assets/lect25b-post-translation/image_008.png)
+![An enzyme and modifier add a functional group to a target protein, producing a modified protein](assets/lect25b-post-translation/image_008.png)
 
 @right
 
@@ -118,55 +128,54 @@ color-theme: genetics
   - Proteins - Ubiquitination
   - Chemical group - Phosphorylation
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Glycosylation*
 
-@body
+@left
 
-![Slide image 9](assets/lect25b-post-translation/image_009.png)
+![A folded polypeptide is decorated with branched N-glycans and a GPI glycan anchor](assets/lect25b-post-translation/image_009.png)
 
-![Slide image 10](assets/lect25b-post-translation/image_010.png)
+@right
 
-- After translation, various types of protein processing, including cleavage and the addition of chemical groups, are subject to control
+![A branched sugar chain attaches to an asparagine residue on a protein backbone](assets/lect25b-post-translation/image_010.png)
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
+
+Protein processing after translation includes cleavage and addition of chemical groups.
+
+=== layout: two-panels
 
 # *Blood Types*
 
-@body
+@left
 
-![Slide image 11](assets/lect25b-post-translation/image_011.jpg)
+![Blood types](assets/lect25b-post-translation/image_011.jpg)
 
-- [Universal]{underline=true} [_receiver_]{underline=true}
+@right
 
-- [Universal]{underline=true} [_donor_]{underline=true}
+- A and B are carbohydrate antigens on red blood cells; type O red cells have neither A nor B.
+- Compare donor red-cell antigens with the recipient's plasma antibodies.
+- Also compare donor plasma antibodies with the recipient's red-cell antigens.
 
-- _Antibodies in plasma need not be considered during donation because of they are so few._
+@citation
+
+[Lifeblood, Matching blood groups](https://www.lifeblood.com.au/patients-recipients/blood-plasma-platelets/blood-for-transfusion/matching-blood-groups)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 12](assets/lect25b-post-translation/image_012.jpg)
+![O, A, and B blood antigen chains](assets/lect25b-post-translation/figure-blood-antigen-chains.svg)
 
 === layout: two-panels
-@replaceme
 
 # *Phosphorylation*
 
 @left
 
-![Slide image 13](assets/lect25b-post-translation/image_013.jpg)
-
-- [*_Protein_*]{color=red}
-- [*_kinase_*]{color=red}
-
-- [*_Protein_*]{color=red}
-- [*_phosphatase_*]{color=red}
+![The diagram contrasts ATP-driven phosphate addition to protein with water-mediated phosphate removal](assets/lect25b-post-translation/image_013.jpg)
 
 @right
 
@@ -182,45 +191,109 @@ color-theme: genetics
 
 @left
 
-![Slide image 14](assets/lect25b-post-translation/image_014.png)
+![A folded kinase ribbon structure displays colored segments and a bound ligand within the protein](assets/lect25b-post-translation/image_014.png)
 
 @right
 
-- Constitute about 2% of all human genes; 518 different kinases have been identified in humans
-  - Control an enormous number of metabolic processes; 30% of all human proteins may be modified by kinase activity
-- Two major types of protein kinases\:
-  - Serine/threonine-specific protein kinases
-  - Tyrosine-specific protein kinases
-- Improper regulation is a frequent cause of disease, particularly cancer
+- Human kinases: ~518, about 2% of genes.
+- They may modify 30% of human proteins.
+- Groups: serine/threonine and tyrosine.
+- Misregulation is linked to disease, including cancer.
+
+@speaker-notes
+
+Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for work on reversible protein phosphorylation. Kinase activity may modify about 30% of human proteins. Misregulation is a frequent cause of disease, particularly cancer.
+
+=== layout: section
+
+# Evidence for Regulation: Protein Abundance and Activity
+
+=== layout: two-panels
+
+# What Changed: Protein Amount or Activity?
+
+@left
+
+- Abundance = protein amount per cell.
+- Activity = function per equal amount of protein.
+
+@right
+
+- A phosphate group can change the activity of a protein.
+- Ubiquitin tagging can send a protein for degradation and lower its abundance.
+
+@speaker-notes
+
+Separate protein amount per cell from activity per equal amount of protein. Activity can change while abundance stays stable, pointing to regulation of protein function. A change in abundance can reflect altered production or degradation. Whole-cell activity alone can change just because protein abundance changed.
+
+=== layout: two-panels
+
+# Commit: What Level Changed?
+
+@left
+
+- Compare the two conditions. Record one classification and one evidence-based reason on paper.
+- Protein P: abundance 100 units in both conditions; activity per equal amount is 40 in A and 90 in B.
+- Protein Q: abundance 100 units in A and 50 in B; activity per equal amount is 10 in both.
+- Commit before discussion so you can compare your reasoning with a partner.
+
+@right
+
+- Choose for each protein:
+  - Mainly a change in protein activity
+  - Mainly a change in protein abundance
+- *Individual: 2 minutes.*
+- *Pair discussion or solo revision: 2 minutes.*
+
+@speaker-notes
+
+Ask students to commit to P and Q separately. The values are a simplified evidence set: abundance is measured per cell and activity is measured per equal amount of the protein. Do not ask how the measurements were made.
+
+=== layout: two-panels
+
+# Feedback: Separate Abundance From Activity
+
+@left
+
+- *Protein P:* activity regulation is the best fit.
+- Its abundance is stable, while its activity per equal amount changes.
+- *Protein Q:* abundance regulation is the best fit.
+- Its abundance falls, while activity per equal amount stays the same.
+
+@right
+
+- A lower protein amount alone does not tell us whether production slowed or degradation increased.
+- If more Q is ubiquitin-tagged, that evidence fits increased degradation.
+- A likely error is to call every change in total activity a change in protein function.
+
+@speaker-notes
+
+Reinforce that the activity comparison is normalized to equal protein amount. Q's lower abundance could arise from lower production or faster degradation; the additional ubiquitin evidence supports degradation but is not, by itself, a complete causal test.
 
 === layout: section
 
 # Protein Degradation by modification
 
 === layout: two-panels
-@replaceme
 
 # *Ubiquitin*
 
 @left
 
-![Slide image 15](assets/lect25b-post-translation/image_015.png)
-
-- [_Lys63_]{color=#000080}
-
-- [_Lys48_]{color=#000080}
+![Ubiquitin appears as a compact folded protein with a highlighted residue near its surface](assets/lect25b-post-translation/image_015.png)
 
 @right
 
-- 76 amino acids with a molecular mass of 8.6kDa
-- Attachment is done at the any of 7 Lysine residues
-- Most commonly at Lys48 and Lys63
-- Highly conserved among eukaryotic species
-- Human and yeast share 96% sequence identity (73 of 76 aa)
-- Not found in prok's
+- Ubiquitin: conserved, 76 aa, 8.6 kDa.
+- Attaches through 7 lysines, often Lys48 or Lys63.
+- Human and yeast ubiquitin share 96% identity.
+- Present in eukaryotes; absent from prokaryotes.
+
+@speaker-notes
+
+The 96% human-yeast identity is 73 of 76 amino acids. Ubiquitin attachment may use any of its seven lysine residues; Lys48 and Lys63 are the most common sites noted here.
 
 === layout: two-panels
-@replaceme
 
 # *Target for Degradation*
 
@@ -232,58 +305,63 @@ color-theme: genetics
 
 @right
 
-![Slide image 16](assets/lect25b-post-translation/image_016.png)
+![Two folded ubiquitin proteins meet at a highlighted lysine 48 linkage site](assets/lect25b-post-translation/image_016.png)
 
-![Slide image 17](assets/lect25b-post-translation/image_017.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 18](assets/lect25b-post-translation/image_018.jpg)
+![Several ubiquitin molecules form a chain attached to a substrate protein](assets/lect25b-post-translation/image_017.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect25b-post-translation/image_019.jpg)
+![20S core and complete proteasome with its 19S regulatory particle](assets/lect25b-post-translation/image_018.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Protein Degradation*
 
 @body
 
-![Slide image 20](assets/lect25b-post-translation/image_020.jpg)
+![Ubiquitinated protein degradation](assets/lect25b-post-translation/figure-proteasome-overview.svg)
 
-- *Proteasome*
-- *and ubiquitin*
-- *to be recycled*
+=== layout: big-image
 
-- *Proteasome*
+@image
 
-- *Protein*
-- *fragments*
-- *(peptides)*
+![Ubiquitin tags a protein for entry into the proteasome, which unfolds and cuts it into peptides while ubiquitin is released for reuse](assets/lect25b-post-translation/figure-proteasome-degradation.svg)
 
-- *Protein entering a*
-- *proteasome*
+@caption
 
-- *Ubiquitinated*
-- *protein*
+*Protein degradation.* Which components return for reuse? *Proteasomes* bind proteins and degrade them into peptides while ubiquitin is released for reuse.
 
-- *Protein to*
-- *be degraded*
+@speaker-notes
 
-- *Ubiquitin*
-
-- After translation, various types of protein processing, including cleavage and the addition of chemical groups, are subject to control
-- *Proteasomes* are giant protein complexes that bind protein molecules and degrade them
+Proteasomes and ubiquitin are reused; the target protein is cut into peptides.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Translation makes a polypeptide; processing can make it functional, change its activity, or direct its location.
+- Phosphorylation can alter protein activity.
+- Ubiquitin tagging can direct proteins to proteasomes for degradation.
+- Compare protein abundance with activity per equal amount of protein to locate the regulated level.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A protein's activity can change even when its abundance stays the same.
+- Protein abundance changes when production or degradation changes.
+- Ubiquitin tagging can promote degradation and shorten protein lifespan.
+
+=== layout: theend
 
 # THE END

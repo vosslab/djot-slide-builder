@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Endergonic reaction-coordinate diagram</title>
+  <desc id="desc">Free energy rises from reactants to an activation-energy peak, then falls to products that remain at higher free energy than the reactants. The reaction-progress arrow points right and delta G is positive.</desc>
+  <defs>
+    <marker id="axis-arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L10 6 L1 11 Z" fill="#263744"/></marker>
+  </defs>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <g fill="none" stroke="#263744" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M105 426 V58" stroke-width="4" marker-end="url(#axis-arrow)"/>
+    <path d="M105 426 H820" stroke-width="4" marker-end="url(#axis-arrow)"/>
+    <path d="M110 173 H214 M245 335 H665" stroke="#a8b5bb" stroke-width="2" stroke-dasharray="6 7"/>
+    <path d="M150 335 H245 C294 335 317 287 340 229 C355 191 366 173 380 173 C402 173 415 206 445 244 C472 270 497 270 555 270 H760" stroke="#126782" stroke-width="8"/>
+    <path d="M214 335 V189" stroke-width="4"/>
+    <path d="M206 189 L214 173 L222 189 Z" fill="#263744" stroke="#263744" stroke-width="1"/>
+    <path d="M675 335 V286" stroke-width="4"/>
+    <path d="M667 286 L675 270 L683 286 Z" fill="#263744" stroke="#263744" stroke-width="1"/>
+  </g>
+  <g fill="#17232d" font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="250" font-size="25" font-weight="700" transform="rotate(-90 34 250)">Free energy (G)</text>
+    <text x="395" y="480" font-size="25" font-weight="700">Reaction progress</text>
+    <text x="149" y="371" font-size="25" font-weight="700">Reactants</text>
+    <text x="545" y="310" font-size="25" font-weight="700">Products</text>
+    <text x="320" y="148" font-size="23" font-weight="700">Activation energy</text>
+    <text x="735" y="250" font-size="25" font-weight="700">&#916;G &gt; 0</text>
+  </g>
+</svg>

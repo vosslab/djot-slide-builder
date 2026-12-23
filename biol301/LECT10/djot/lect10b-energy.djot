@@ -6,84 +6,77 @@ color-theme: genetics
 
 ## Energy
 
-## Chapter 8
+## Chapter 6
 
 ## Dr. Neil Voss
 
 ## February 23, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *Goals for Chapter 8*
+# Learning Objectives
 
 @body
 
-- Distinguish between the following pairs of terms\:
-  - catabolic and anabolic pathways
-  - kinetic and potential energy
-  - exergonic and endergonic reactions
-- Two _Laws of Thermodynamics_ and their relation to living organisms
-- Free energy and how cells obtain energy for cellular work
-- The role of ATP in cellular work
-- The importance of activation energy and mechanisms by which enzymes lower activation energy
-- How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
+- Classify examples as catabolic or anabolic, kinetic or potential, and exergonic or endergonic.
+- State the two laws of thermodynamics and explain how each applies to living organisms.
+- Use the sign of a reaction's free-energy change (&#916;G) to identify net direction, and explain why it does not give reaction rate.
+- Calculate the net &#916;G of a coupled reaction, including ATP hydrolysis, and explain how a negative total can power cellular work.
+- Next class (11B, section 6.5): explain how enzymes lower activation energy and how allosteric regulators inhibit or activate enzyme activity.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 6.1-6.4.
+
+@speaker-notes
+
+The activation-energy and allosteric-regulation objectives are for next period: Lecture 11B, OpenStax section 6.5 (activation energy, slides 29-31; allosteric regulation, slides 70-71).
 
 === layout: section
 
 # Part 1\: Energy
 
-=== layout: one-panel
+=== layout: two-panels
 # *What is Energy?*
 
-@body
+@left
 
-![Slide image 1](assets/lect10b-energy/image_001.png)
+![Orange circle crossed by a large yellow lightning bolt with a dark offset shadow](assets/lect10b-energy/image_001.png)
+
+@right
 
 => appear
 - [*Energy*]{underline=true} is the capacity to cause change
 
-=== layout: stacked-panels
-@replaceme
+=== layout: two-panels
 
 # *Metabolism*
 
-@top
+@left
 
 - [*Metabolism*]{underline=true} is the totality of an organism&#8217;s chemical reactions
 - A [*metabolic pathway*]{underline=true} begins with a specific molecule and ends with a product
 - Each step is [*catalyzed*]{underline=true}
 
-@bottom
+@right
 
-![Slide image 2](assets/lect10b-energy/image_002.jpg)
+![Four colored blocks are connected from left to right by arrows, with a label above each step](assets/lect10b-energy/image_002.jpg)
 
-- *Enzyme 1*
+@speaker-notes
 
-- *Enzyme 2*
+Trace A to D across the original arrow figure. Identify each reaction and the enzyme that catalyzes that step.
 
-- *Enzyme 3*
+=== layout: one-panel
 
-- *D*
+# *Follow the Metabolic Pathway*
 
-- *C*
+@body
 
-- *B*
-
-- *A*
-
-- *Reaction 1*
-
-- *Reaction 3*
-
-- *Reaction 2*
-
-- *Starting*
-- *molecule*
-
-- *Product*
+- The starting molecule A becomes B in Reaction 1, catalyzed by Enzyme 1.
+- B becomes C in Reaction 2, catalyzed by Enzyme 2.
+- C becomes product D in Reaction 3, catalyzed by Enzyme 3.
 
 === layout: two-panels
-@replaceme
 
 
 @left
@@ -92,54 +85,72 @@ color-theme: genetics
 
 @right
 
-![Slide image 3](assets/lect10b-energy/image_003.png)
+![A dense metabolic pathway map has a boxed glucose breakdown sequence at upper right](assets/lect10b-energy/image_003.png)
 
 === layout: one-panel
-@replaceme
 
 # *Complete Set of Metabolic Pathways &#8211; All Organisms*
 
 @body
 
-![Slide image 4](assets/lect10b-energy/image_004.png)
+![A multicolored metabolic pathway chart fills the page with many connected reaction steps](assets/lect10b-energy/image_004.png)
 
-- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+@citation
+
+[_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
 
 === layout: one-panel
-@replaceme
 
 # *Complete Set of Metabolic Pathways &#8211; Human Only*
 
 @body
 
-![Slide image 5](assets/lect10b-energy/image_005.png)
+![A green metabolic pathway chart shows many connected reaction steps across the page](assets/lect10b-energy/image_005.png)
 
-- [_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+@citation
 
-=== layout: one-panel
-@replaceme
+[_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+
+=== layout: two-panels
 
 # *Anabolic Pathways*
 
-@body
+@left
 
-![Slide image 6](assets/lect10b-energy/image_006.jpg)
+![Dehydration synthesis joins three residues and one monomer, releasing water](assets/lect10b-energy/polymer-join.drawn.svg)
 
-Native reconstruction needed: 20 positioned diagram labels.
+@right
 
-=== layout: one-panel
-@replaceme
+- A *three-residue polymer* and an *unlinked monomer 4* are the starting molecules.
+Predict: which H and OH leave as H~2~O?
+=> appear
+- H at the polymer's right end and OH before monomer 4 leave as water as the four-residue chain forms.
+- Building the polymer consumes net energy, even though forming its new bond releases energy.
+
+@speaker-notes
+
+Ask students to trace H from the three-residue polymer and OH from monomer 4 into H~2~O. Keep the energy statement about the whole pathway: building the polymer consumes net energy, although forming its bond releases energy.
+
+=== layout: two-panels
 
 # *Catabolic Pathways*
 
-@body
+@left
 
-![Slide image 7](assets/lect10b-energy/image_007.jpg)
+![Hydrolysis uses water to separate a four-residue polymer](assets/lect10b-energy/polymer-split.drawn.svg)
 
-Native reconstruction needed: 17 positioned diagram labels.
+@right
+
+Predict: where do the H and OH from H~2~O go?
+=> appear
+- Hydrolysis adds H~2~O across the bond: H caps the three-residue polymer and OH joins monomer 4.
+- The whole breakdown pathway releases net energy, even though breaking its bond requires energy.
+
+@speaker-notes
+
+Ask students to trace H to the three-residue polymer and OH to monomer 4. Distinguish energy released by the whole pathway from the energy required to break a bond.
 
 === layout: one-panel
-@replaceme
 
 # *Metabolic Pathways*
 
@@ -147,12 +158,12 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 - [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
   - The synthesis of protein from amino acids is an example of anabolism
-- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+- [*Catabolic pathways*]{color=#990000 underline=true} convert complex molecules into simpler compounds; many release free energy overall
   - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
 
 === layout: section
 
-# What are the two forms of energy?
+# What Are the Two Forms of Energy?
 
 === layout: one-panel
 
@@ -167,21 +178,22 @@ Native reconstruction needed: 17 positioned diagram labels.
   - [*Chemical energy*]{underline=true} is potential energy available for release in a chemical reaction
 - Energy can be [converted]{underline=true} from one form to another
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![A diver stands on a high platform as others climb from the water and one dives](assets/lect10b-energy/image_008.jpg)
 
-![Slide image 8](assets/lect10b-energy/image_008.jpg)
+@right
 
-- *A diver has more potential energy on the platform than in the water.*
+- A diver has more gravitational potential energy on the platform than in the water.
+- Diving converts potential energy to kinetic energy.
+- Climbing converts kinetic energy of muscle movement to potential energy.
+- The diver has less gravitational potential energy in the water than on the platform.
 
-- *Diving converts potential energy to kinetic energy.*
+@speaker-notes
 
-- *Climbing up converts the kinetic energy of muscle movement to potential energy.*
-
-- *A diver has less potential energy in the water than on the platform.*
+Use the four native labels to link position and motion to changes in potential and kinetic energy. The original photo and its embedded Pearson credit are retained.
 
 === layout: multiple-choice
 
@@ -207,31 +219,23 @@ Which of the following is an example of potential rather than kinetic energy?
 - [*Thermodynamics*]{underline=true} is the study of energy conversion involving heat and other forms of energy
   - Entropy, temperature, volume and pressure are quantities determined by thermodynamics
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 9](assets/lect10b-energy/image_009.jpg)
+![Two bear photos contrast sitting in shallow water with splashing forward, with red heat arrows above](assets/lect10b-energy/image_009.jpg)
 
-- *(a)*
+@right
 
-- *(b)*
+- (a) First law: chemical energy changes form; energy is conserved.
+- (b) Second law: energy transfer releases heat to the surroundings.
+- In the figure, CO~2~ and H~2~O label products of the bear's metabolism.
+- Heat and other energy transfers increase the total entropy of the universe.
 
-- *First law of thermo-*
-- *dynamics*
+@speaker-notes
 
-- *Second law of thermodynamics*
-
-- *Chemical*
-- *energy*
-
-- *Heat*
-
-- *CO**~2~*
-
-- *H**~2~**O*
+Follow panels (a) and (b) from chemical energy to released heat and products. Clarify that entropy may decrease locally while the total for the system and surroundings increases.
 
 === layout: one-panel
 
@@ -243,7 +247,7 @@ Which of the following is an example of potential rather than kinetic energy?
   - Energy can be neither created nor destroyed. It can only change forms.
   - [Conservation of Energy]{underline=true}
 - [Second Law of Thermodynamics\:]{underline=true}
-  - Entropy (disorder) always increases.
+  - The total entropy of a system and its surroundings increases during an energy transfer; entropy can decrease locally when the surroundings increase more.
 
 === layout: section
 
@@ -251,7 +255,9 @@ Which of the following is an example of potential rather than kinetic energy?
 
 === layout: section
 
-# First Law of Thermodynamics Conservation of Energy
+# First Law of Thermodynamics
+
+## Conservation of Energy
 
 === layout: one-panel
 
@@ -259,7 +265,7 @@ Which of the following is an example of potential rather than kinetic energy?
 
 @body
 
-![Slide image 10](assets/lect10b-energy/image_010.png)
+![A child on a sled is shown at three positions along a rising track, with blank energy labels](assets/lect10b-energy/image_010.png)
 
 === layout: one-panel
 
@@ -267,7 +273,7 @@ Which of the following is an example of potential rather than kinetic energy?
 
 @body
 
-![Slide image 11](assets/lect10b-energy/image_011.png)
+![A roller coaster track descends through a loop and rises again, with four numbered positions and blank labels](assets/lect10b-energy/image_011.png)
 
 === layout: multiple-choice
 
@@ -290,7 +296,9 @@ For living organisms, which of the following is an important consequence of the 
 
 === layout: section
 
-# Second Law of Thermodynamics Entropy always increases
+# Second Law of Thermodynamics
+
+## Entropy Always Increases
 
 === layout: one-panel
 
@@ -298,21 +306,21 @@ For living organisms, which of the following is an important consequence of the 
 
 @body
 
-![Slide image 12](assets/lect10b-energy/image_012.png)
+![Two particle boxes and two brick piles show scattered and arranged patterns beside a time arrow](assets/lect10b-energy/image_012.png)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 13](assets/lect10b-energy/image_013.jpg)
+![A close view of a green aloe rosette shows pointed leaves curling around its center](assets/lect10b-energy/image_013.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 14](assets/lect10b-energy/image_014.jpg)
+![A spiny red and white sphere appears beside a green layered rosette with a central opening](assets/lect10b-energy/image_014.jpg)
 
 === layout: multiple-choice
 
@@ -331,7 +339,6 @@ How do living organisms create macromolecules, organelles, cells, tissues, and c
 [Answer\: C]{color=red}
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -351,18 +358,17 @@ How do living organisms create macromolecules, organelles, cells, tissues, and c
 
 - Biologists want to know which reactions occur spontaneously and which require input of energy
 - To do so, they need to determine energy changes that occur in chemical reactions
-- A living system&#8217;s [*free energy*]{underline=true} is energy that can do work when temperature and pressure are uniform, as in a living cell
+- A living system&#8217;s [*free energy*]{underline=true} is energy available to do work at fixed temperature and pressure
 
 === layout: one-panel
-@replaceme
 
 # *Free Energy*
 
 @body
 
-- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{color=red underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- At fixed temperature and pressure, a reaction&#8217;s change in [free energy]{underline=true} (&#8710;_G_) depends on the change in [enthalpy]{color=red underline=true} (&#8710;_H_), the change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
 - 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
-- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- A reaction with [negative &#8710;G]{underline=true} can proceed spontaneously in the forward direction
 - Spontaneous processes can be harnessed to [perform work]{underline=true}
 
 === layout: multiple-choice
@@ -381,7 +387,7 @@ The mathematical expression for the change in free energy of a system is &#916;G
 [Answer\: C]{color=red}
 
 === layout: one-panel
-# *What happens to &Delta;H and T&Delta;S when sodium chloride dissolves?*
+# *What Happens to &Delta;H and T&Delta;S When Sodium Chloride Dissolves?*
 
 @body
 
@@ -401,48 +407,37 @@ The mathematical expression for the change in free energy of a system is &#916;G
 
 @body
 
-- [*Free energy*]{underline=true} is a measure of a system&#8217;s [*instability*]{underline=true}, its tendency to change to a more stable state
-- During a spontaneous change, free energy decreases and the stability of a system increases
-- [*Equilibrium*]{underline=true} is a state of maximum stability
-- A process is [*spontaneous*]{underline=true} and can perform work only when it is moving toward [*equilibrium*]{underline=true}
+- In a closed system at fixed temperature and pressure, [*equilibrium*]{underline=true} is a minimum of system free energy (_G_)
+- For a reaction at equilibrium, [&#8710;G = 0]{underline=true}: there is no net thermodynamic driving force in either direction
+- [*Prediction:*]{underline=true} At equilibrium, do both reactions stop?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+No. Forward and reverse reactions can both continue at equal rates. There is no net change in the system and no net driving force; equilibrium does not mean that molecular reactions stop.
 
-@body
+=== layout: two-panels
 
-![Slide image 15](assets/lect10b-energy/image_015.jpg)
+@left
 
-- *Less free energy (lower* *_G_**)*
-- *More stable*
-- *Less work capacity*
+![Labeled free-energy changes during a spontaneous process](assets/lect10b-energy/free_energy_system.svg)
 
-- *More free energy (higher* *_G_**)*
-- *Less stable*
-- *Greater work capacity*
+@right
 
-- *In a spontaneous change*
-- *The free energy of the system*
-- *decreases (&#8710;**_G_* *< 0)*
-- *The system becomes more*
-- *stable*
-- *The released free energy can*
-- *be harnessed to do work*
+Spontaneous change lowers free energy (&#8710;G < 0), increases stability, and makes released energy available for work.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Three labeled examples of spontaneous energy change](assets/lect10b-energy/energy_change_examples.svg)
 
-![Slide image 16](assets/lect10b-energy/image_016.jpg)
+@right
 
-- *(a) Gravitational motion*
+The arrows show three changes toward lower free energy: gravitational motion as the diver descends, diffusion as particles spread out, and a chemical reaction as reactants become products.
 
-- *(b) Diffusion*
+@citation
 
-- *(c) Chemical reaction*
+Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -454,32 +449,19 @@ The mathematical expression for the change in free energy of a system is &#916;G
 - An [*exergonic reaction*]{color=red underline=true} proceeds with a net release of free energy and is spontaneous
 - An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Exergonic reaction-coordinate diagram showing a negative free-energy change and an activation-energy barrier](assets/lect10b-energy/exergonic.drawn.svg)
 
-![Slide image 17](assets/lect10b-energy/image_017.jpg)
+@caption
 
-- Fig. 8-6a
+Which arrow tells you the net free-energy change? Why must this downhill reaction still cross a barrier?
 
-- *Energy*
+@speaker-notes
 
-- *(a) Exergonic reaction\: energy released*
-
-- *Progress of the reaction*
-
-- *Free energy*
-
-- *Products*
-
-- *Amount of*
-- *energy*
-- *released*
-- *(&#8710;**_G_* *< 0)*
-
-- *Reactants*
+Answer key: the vertical axis is free energy (G), and the horizontal axis is reaction progress, not time. Reactants start higher in free energy than products, so the endpoint drop is &#8710;G < 0 and the net reaction releases free energy. The upward arrow from the reactant level to the peak is the activation-energy barrier: even this downhill net reaction must cross it. The sign predicts net thermodynamic direction, not rate.
 
 === layout: one-panel
 
@@ -487,49 +469,92 @@ The mathematical expression for the change in free energy of a system is &#916;G
 
 @body
 
-![Slide image 18](assets/lect10b-energy/image_018.png)
+![A cellular respiration diagram traces glucose through glycolysis, the Krebs cycle, and electron transport](assets/lect10b-energy/image_018.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Cellular Respiration*
 
-@body
+@left
 
-![Slide image 18](assets/lect10b-energy/image_018.png)
+![A cellular respiration diagram traces glucose through glycolysis, the Krebs cycle, and electron transport](assets/lect10b-energy/image_018.png)
 
-- For the overall reaction of cellular respiration\:
-  - C~6~H~12~O~6~ + 6O~2~ -> 6CO~2~ + 6H~2~O
-  - &#8710;G = &#8211;686 kcal/mol
-- Through this reaction 686&#160;kcal have been made available to do work in the cell.
-- The products have 686&#160;kcal less energy than the reactants.
+@right
+
+- C~6~H~12~O~6~ + 6O~2~ &#8594; 6CO~2~ + 6H~2~O
+- Standard &#8710;G&#176;&#8242; = &#8211;686 kcal/mol glucose.
+- Cells capture part of this free-energy drop as useful work; actual &#8710;G varies with conditions.
+
+@speaker-notes
+
+Under standard biochemical conditions, products have 686 kcal less free energy per mole of glucose than reactants. This is the available drop, not energy all captured as useful work. Actual cellular &#8710;G varies as conditions change.
 
 === layout: one-panel
-@replaceme
 
+# *A Favorable Direction Does Not Set the Rate*
 
 @body
 
-![Slide image 19](assets/lect10b-energy/image_019.jpg)
+- For cellular respiration, the net reaction has standard &#8710;G&#176;&#8242; = &#8211;686 kcal/mol glucose: products have less free energy than reactants, so the net direction is exergonic. Actual cellular &#8710;G varies with conditions.
+- A negative &#8710;G tells us about the favored direction and available free energy, not how quickly the reaction proceeds.
+- Even an exergonic reaction needs an initial activation-energy input. A large activation barrier can make it slow.
 
-- Fig. 8-6b
+@speaker-notes
 
-- *Energy*
+Worked case: cellular respiration has a strongly negative overall &#8710;G, but that value alone is not a rate measurement. Use the activation-energy barrier to explain why favorable direction and speed are different questions.
 
-- *(b) Endergonic reaction\: energy required*
+=== layout: one-panel
 
-- *Progress of the reaction*
+# *Commit: Classify the Net Energy Change*
 
-- *Free energy*
+@body
 
-- *Products*
+Classify each net process as exergonic or endergonic from its &#8710;G. Then write one sentence explaining whether the sign predicts reaction rate.
 
-- *Amount of*
-- *energy*
-- *required*
-- *(&#8710;**_G_* *> 0)*
+Use the stated values as standard-condition estimates.
 
-- *Reactants*
+- A. Cellular respiration: &#8710;G = &#8211;686 kcal/mol
+- B. Glutamine synthesis by itself: &#8710;G = +3.4 kcal/mol
+- C. Glutamine synthesis coupled to ATP hydrolysis: net &#8710;G = &#8211;3.9 kcal/mol
+
+Write your first classifications and one rate statement on paper in 90 seconds. Circle them before turning to a partner; that first answer lets you compare reasoning rather than copy a result. Discuss for 90 seconds, then star one revision and add why.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Give 90 seconds for private commitment, then 90 seconds for paired explanation and revision. Invite students to report how they used the sign of &#8710;G. Do not reveal the classifications before the next slide.
+
+=== layout: one-panel
+
+# *Feedback: Direction and Rate*
+
+@body
+
+- A. Cellular respiration is exergonic: &#8710;G < 0, so the net reaction releases free energy and favors products. This does not tell us its rate.
+- B. Glutamine synthesis alone is endergonic: &#8710;G > 0, so it requires an energy input.
+- C. Coupling that synthesis to ATP hydrolysis makes the combined process exergonic: +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol under standard biochemical conditions.
+- Each reaction can still have an activation-energy barrier. A negative net &#8710;G does not mean the reaction is fast.
+
+@speaker-notes
+
+Ask pairs to compare their first answer with the feedback and name one revision. Emphasize that the sign predicts net thermodynamic direction; activation energy and catalysts affect rate.
+
+=== layout: big-image
+
+@image
+
+![Endergonic reaction-coordinate diagram showing a positive free-energy change and an activation-energy barrier](assets/lect10b-energy/endergonic.drawn.svg)
+
+@caption
+
+Products finish higher in free energy. What does that tell you about &#8710;G and the net direction?
+
+@speaker-notes
+
+Answer key: the vertical axis is free energy (G), and the horizontal axis is reaction progress, not time. Products finish above the reactants in free energy, so the endpoint rise is &#8710;G > 0; the endergonic net reaction requires an energy input and does not proceed spontaneously in the forward direction. The upward arrow from the reactant level to the peak marks the activation-energy barrier. Endpoint height difference gives the net free-energy change; it does not measure the barrier or reaction rate.
 
 === layout: two-panels
 
@@ -537,13 +562,12 @@ The mathematical expression for the change in free energy of a system is &#916;G
 
 @left
 
-![Slide image 20](assets/lect10b-energy/image_020.png)
+![A chloroplast diagram links sunlight, water, and carbon dioxide to the light reactions and Calvin cycle](assets/lect10b-energy/image_020.png)
 
 @right
 
-- If cellular respiration releases 686 kcal, then photosynthesis &#8211; the reverse reaction &#8211; must require an equivalent investment of energy.
-  - &#8710;G = +686 kcal / mol.
-- Photosynthesis is steeply endergonic, powered by the absorption of light energy.
+- The net reaction that builds glucose from CO~2~ and H~2~O is the reverse of glucose oxidation: standard &#8710;G&#176;&#8242; = +686 kcal/mol glucose.
+- Photosynthetic pathways use light energy to drive carbon fixation; this net chemical change does not specify the light input required.
 
 === layout: multiple-choice
 
@@ -562,7 +586,6 @@ Which of the following types of reactions would decrease the entropy within a ce
 [Answer\: A]{color=red}
 
 === layout: two-panels
-@replaceme
 
 # *Point of Clarification*
 
@@ -580,9 +603,8 @@ Which of the following types of reactions would decrease the entropy within a ce
 - [Breakdown pathways]{color=red}
   - Catabolic
   - Hydrolysis
-  - Spontaneous
-  - Exergonic
-  - &#8710;G < 0
+  - Often exergonic overall
+  - Net &#8710;G depends on the full reaction and conditions
 
 === layout: section
 
@@ -600,48 +622,37 @@ Which of the following types of reactions would decrease the entropy within a ce
   - A defining feature of life is that metabolism is never at equilibrium
   - Closed and open hydroelectric systems can serve as analogies
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 21](assets/lect10b-energy/image_021.jpg)
+![Water flows between two reservoirs through a turbine beside a lit bulb, then appears level with the bulb off](assets/lect10b-energy/image_021.jpg)
 
-- *(a) An isolated hydroelectric system*
+@right
 
-- *&#61508;**_G_* *&#61500; 0*
+In an isolated system, water flows downhill and can turn the turbine while free energy decreases (&#8710;G < 0). Once the water levels equalize, the system reaches equilibrium (&#8710;G = 0) and can no longer do work.
 
-- *&#61508;**_G_* *&#61501; 0*
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 22](assets/lect10b-energy/image_022.jpg)
+![Water from a tap flows into a reservoir and turns a turbine beside a lit bulb](assets/lect10b-energy/image_022.jpg)
 
-- *(b) An open*
-- *hydroelectric       system*
+@right
 
-- *&#61508;**_G_* *&#61500; 0*
+In this open hydroelectric system, incoming water maintains the flow through the turbine, so free energy continues to decrease (&#8710;G < 0).
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Water from a tap passes through three stepped turbines, with a lit bulb above the flow](assets/lect10b-energy/image_023.jpg)
 
-![Slide image 23](assets/lect10b-energy/image_023.jpg)
+@right
 
-- *(c) A multistep open hydroelectric system*
-
-- *&#61508;**_G_* *&#61500; 0*
-
-- *&#61508;**_G_* *&#61500; 0*
-
-- *&#61508;**_G_* *&#61500; 0*
+Incoming water drives flow through three successive turbines. Each step releases free energy (&#8710;G < 0), keeping the open system away from equilibrium.
 
 === layout: one-panel
 
@@ -673,7 +684,7 @@ Which of the following types of reactions would decrease the entropy within a ce
 
 @left
 
-![Slide image 24](assets/lect10b-energy/image_024.png)
+![A chemical structure diagram shows three linked phosphate groups, a five-sided ring, and a two-ring group](assets/lect10b-energy/image_024.png)
 
 @right
 
@@ -689,22 +700,33 @@ Which of the following types of reactions would decrease the entropy within a ce
 
 @left
 
-![Slide image 24](assets/lect10b-energy/image_024.png)
+![A chemical structure diagram shows three linked phosphate groups, a five-sided ring, and a two-ring group](assets/lect10b-energy/image_024.png)
 
 @right
 
 - A. Nucleic acids
 - ATP is a ribonucleotide with adenine, ribose and three phosphates.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 
-@body
+@left
 
-![Slide image 25](assets/lect10b-energy/image_025.jpg)
+![ATP with labeled alpha, beta, and terminal gamma phosphate groups, ribose, and adenine](assets/lect10b-energy/openstax-atp-figure-6-13.jpg)
 
-Native reconstruction needed: 15 positioned diagram labels.
+@right
+
+- *Hydrolysis:* ATP + H~2~O &#8594; ADP + P~i~.
+- Standard &#8710;G&#176;&#8242; = &#8211;7.3 kcal/mol; cellular &#8710;G varies with conditions.
+- The products have lower free energy than ATP and water, so the net reaction can release free energy for coupled work. Some energy dissipates as heat.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Point to the terminal gamma phosphate on ATP. Hydrolysis with water produces ADP and inorganic phosphate (P~i~). The standard biochemical value is &#8710;G&#176;&#8242; = &#8211;7.3 kcal/mol; cellular values vary with reactant and product concentrations. Explain that breaking a bond requires energy. Net hydrolysis releases free energy because the products have lower free energy than ATP and water; some released free energy can be coupled to work, while some dissipates as heat. Do not describe energy as coming from bond breaking alone.
 
 === layout: one-panel
 
@@ -716,57 +738,85 @@ Native reconstruction needed: 15 positioned diagram labels.
 - In the cell, the energy from the exergonic reaction of ATP hydrolysis can be used to drive an endergonic reaction
 - Overall, the coupled reactions are exergonic
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Glutamine synthesis coupled to ATP hydrolysis, with the reaction steps and net free-energy change labeled](assets/lect10b-energy/atp_coupled_glutamine.svg)
 
-![Slide image 26](assets/lect10b-energy/image_026.jpg)
+@caption
 
-Native reconstruction needed: 32 positioned diagram labels.
+Glutamate and ammonia form glutamine; ATP transfers its terminal phosphate, and the combined reaction has a negative net &#8710;G.
 
-=== layout: one-panel
-@replaceme
+@citation
 
+Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-@body
+@speaker-notes
 
-![Slide image 27](assets/lect10b-energy/image_027.jpg)
+Trace the figure from glutamate plus ammonia to glutamine, then follow ATP phosphorylation and phosphate displacement. The labeled bottom row shows the net standard-condition sum, +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol. The figure is the source's complete three-part coupling example, cropped from page 59 of the archived 2024 lecture PDF.
 
-Native reconstruction needed: 19 positioned diagram labels.
+=== layout: two-panels
 
-=== layout: one-panel
-@replaceme
+@left
 
+*Standard free-energy changes (kcal/mol):*
 
-@body
+- Glutamine synthesis: *+3.4*
+- ATP hydrolysis: *&#8211;7.3*
+- Net coupled change: *+3.4 + (&#8211;7.3) = &#8211;3.9*
 
-![Slide image 28](assets/lect10b-energy/image_028.jpg)
+@right
 
-Native reconstruction needed: 22 positioned diagram labels.
+Trace the ATP-dependent phosphate transfers in the coupling diagram. How do they let glutamine synthesis proceed overall?
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Use the native values to model addition of free-energy changes. Ask students to name the ATP-dependent phosphate-transfer steps in the coupling diagram and connect them to the arithmetic. The negative total predicts a favorable net direction under the standard biochemical conditions in this model; it does not by itself specify reaction rate. These standard values are illustrative, and cellular values vary with conditions.
 
-@body
+=== layout: big-image
 
-![Slide image 29](assets/lect10b-energy/image_029.jpg)
+@image
 
-- *Energy from catabolism (exergonic, energy-releasing processes)*
+![Labeled examples of ATP-powered solute transport and vesicle movement by a motor protein](assets/lect10b-energy/cellular_work_examples.svg)
 
-- *Energy for cellular work (endergonic, energy-consuming processes)*
+@caption
 
-- *ATP*
+ATP phosphorylation supports transport-protein movement of a solute; ATP binding and hydrolysis power motor-protein movement along a cytoskeletal track.
 
-- *ADP*
+@citation
 
-- *P* *~i~*
+Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *H**~2~**O*
+@speaker-notes
+
+Point to the transport protein and solute in the upper example, then the vesicle, motor protein, and cytoskeletal track below. Connect ATP phosphorylation with transport and ATP binding plus hydrolysis with mechanical movement. The complete labeled figure was cropped from page 61 of the archived 2024 lecture PDF.
+
+=== layout: two-panels
+
+@left
+
+![Curved arrows connect an incoming yellow zigzag to a yellow burst and blue oval, then an outgoing zigzag](assets/lect10b-energy/image_029.jpg)
+
+@right
+
+Catabolism releases energy that cells use to form ATP from ADP and inorganic phosphate (P~i~). ATP hydrolysis with water then supplies energy for cellular work, coupling energy-releasing and energy-consuming processes.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Metabolism includes anabolic pathways that build molecules and catabolic pathways that break molecules down.
+- Energy changes form, and energy transfers increase the total entropy of the universe.
+- A negative &#8710;G means an exergonic net process; it does not specify the reaction rate.
+- Cells couple exergonic reactions, often ATP hydrolysis, to endergonic work.
+
+=== layout: theend
 
 # THE END

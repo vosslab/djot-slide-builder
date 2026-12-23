@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="416" viewBox="0 0 1000 416" role="img" aria-labelledby="title desc">
+  <title id="title">Water around separated and clustered nonpolar molecules</title>
+  <desc id="desc">Schematic comparison for students to count nearby water markers. Panel A shows two separated nonpolar ovals with seven nearby waters around each. Panel B shows two touching, non-overlapping nonpolar ovals with nine nearby waters around their exposed perimeter and five distant waters in bulk.</desc>
+  <rect width="1000" height="416" fill="#ffffff"/>
+  <path d="M500 34V382" stroke="#d8e0e7" stroke-width="2"/>
+
+  <g fill="#20364a" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
+    <text x="38" y="61">A</text>
+    <text x="538" y="61">B</text>
+  </g>
+
+  <g fill="#4b9ed1" stroke="#17658f" stroke-width="2">
+    <!-- Panel A: seven waters near the left nonpolar molecule. -->
+    <circle cx="95" cy="121" r="9"/><circle cx="151" cy="99" r="9"/>
+    <circle cx="195" cy="116" r="9"/><circle cx="220" cy="180" r="9"/>
+    <circle cx="195" cy="244" r="9"/><circle cx="151" cy="261" r="9"/>
+    <circle cx="95" cy="239" r="9"/>
+    <!-- Panel A: seven waters near the right nonpolar molecule. -->
+    <circle cx="265" cy="121" r="9"/><circle cx="326" cy="99" r="9"/>
+    <circle cx="370" cy="116" r="9"/><circle cx="390" cy="180" r="9"/>
+    <circle cx="370" cy="244" r="9"/><circle cx="326" cy="261" r="9"/>
+    <circle cx="265" cy="239" r="9"/>
+
+    <!-- Panel B: nine waters close to the exposed perimeter of the pair. -->
+    <circle cx="690" cy="111" r="9"/><circle cx="730" cy="106" r="9"/>
+    <circle cx="770" cy="111" r="9"/><circle cx="642" cy="153" r="9"/>
+    <circle cx="642" cy="207" r="9"/><circle cx="818" cy="180" r="9"/>
+    <circle cx="690" cy="260" r="9"/><circle cx="730" cy="265" r="9"/>
+    <circle cx="770" cy="260" r="9"/>
+
+    <!-- Five waters lie clearly apart in the surrounding bulk. -->
+    <circle cx="561" cy="121" r="9"/><circle cx="571" cy="181" r="9"/>
+    <circle cx="551" cy="247" r="9"/><circle cx="909" cy="122" r="9"/>
+    <circle cx="919" cy="247" r="9"/>
+  </g>
+
+  <g fill="#e9a52b" stroke="#9b6114" stroke-width="3">
+    <!-- Equal-sized nonpolar molecules. In B the ovals touch at one edge without overlap. -->
+    <ellipse cx="155" cy="180" rx="50" ry="23"/>
+    <ellipse cx="330" cy="180" rx="50" ry="23"/>
+    <ellipse cx="730" cy="157" rx="50" ry="23"/>
+    <ellipse cx="730" cy="203" rx="50" ry="23"/>
+  </g>
+</svg>

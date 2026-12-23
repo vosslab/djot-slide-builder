@@ -6,11 +6,44 @@ color-theme: genetics
 
 ## Genes, Part 1
 
-## Chapter 17
+## Chapters 14 and 15
 
 ## Dr. Neil Voss
 
 ## April 6, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how nutritional-mutant evidence connects genes to metabolic pathway steps.
+- Use growth and rescue patterns to infer where a pathway is blocked.
+- Describe how the one gene-one enzyme hypothesis was refined to one gene-one polypeptide.
+- Trace genetic information from DNA through RNA to protein and compare prokaryotic and eukaryotic expression.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 14.3-14.5 and 15.1-15.5.
+
+=== layout: section
+
+# From Pathway Evidence to Gene Function
+
+=== layout: one-panel
+
+# Read the Rescue Pattern
+
+@body
+
+- A pathway follows *A -> B -> C*; the cell needs C to grow.
+- A mutation can block one conversion. Supplying a molecule downstream of that block can bypass it.
+- Today: use the pattern of growth to connect a gene to a pathway step, then trace how gene information becomes a protein.
+
+@speaker-notes
+
+Ask students what the pathway diagram predicts before introducing the historical experiment. Treat the rescue pattern as causal evidence for a blocked step, not as proof that every gene encodes an enzyme.
 
 === layout: section
 
@@ -22,50 +55,26 @@ color-theme: genetics
 
 @left
 
-- Mendel&#8217;s experiments with pea plants led him to postulate on the existence of &#8220;[heritable factors]{underline=true}&#8221;
-- In 1909, Archibald Gerrod suggested that [*genotype dictates phenotype*]{underline=true} through enzymes that catalyze specific chemical reactions
+- Mendel's experiments with pea plants led him to postulate on the existence of "[*heritable factors*]{underline=true}"
+- In 1909, Archibald Garrod published *Inborn Errors of Metabolism*, drawing on alkaptonuria to connect inherited differences with metabolism.
 
 @right
 
-![Slide image 1](assets/lect19b-genes/image_001.png)
+![A flower-cross Punnett square shows B and b alleles and four offspring genotypes, including one white-flowered plant](assets/lect19b-genes/image_001.png)
 
-=== layout: stacked-panels
-@replaceme
+=== layout: big-image
 
-# *Gene = Enzyme*
+@image
 
-@top
+![Three enzyme-catalyzed steps in a metabolic pathway](assets/lect19b-genes/archive-04.svg)
 
-- Linking genes and enzymes was helped by understanding that cells synthesize and degrade most organic molecules in a series of steps, [*a metabolic pathway*]{underline=true}.
+@caption
 
-@bottom
+A metabolic pathway converts a starting molecule through intermediates to a product; each step is catalyzed by an enzyme.
 
-![Slide image 2](assets/lect19b-genes/image_002.jpg)
+@citation
 
-- *Enzyme 1*
-
-- *Enzyme 2*
-
-- *Enzyme 3*
-
-- *D*
-
-- *C*
-
-- *B*
-
-- *A*
-
-- *Reaction 1*
-
-- *Reaction 3*
-
-- *Reaction 2*
-
-- *Starting*
-- *molecule*
-
-- *Product*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
 
@@ -73,11 +82,11 @@ color-theme: genetics
 
 @left
 
-![Slide image 3](assets/lect19b-genes/image_003.png)
+![A colored DNA double helix has one bracketed section labeled as a gene](assets/lect19b-genes/image_003.png)
 
 @right
 
-- In the 1930s, Beadle and Ephrussi found mutations in eye color blocks pigment synthesis
+- In the 1930s, Beadle and Ephrussi found eye-color mutations that blocked pigment synthesis.
 - While exploring the metabolism of a bread mold, _Neurospora crassa_, *Beadle and Tatum* established the link between genes and enzymes.
 - Their results provided evidence for the *one gene - one enzyme hypothesis*.
 
@@ -87,131 +96,199 @@ color-theme: genetics
 
 @left
 
-- Beadle and Tatum exposed bread mold to X-rays, creating [*arginine-deficient mutants*]{color=red}.
-  - These mutants were unable to survive on *minimal medium* due to their inability to synthesize the amino acid arginine.
-- They identified *three classes of mutants*, each lacking a different necessary enzyme for the metabolic pathway of arginine.
-- They developed the [*one gene-one enzyme hypothesis*]{color=red}, proposing that each gene encodes a specific enzyme.
-  - each enzyme catalyzes a step in a metabolic pathway
+- X-rays produced arginine-deficient bread-mold mutants.
+- Three mutant classes lacked different pathway enzymes and could not grow on minimal medium.
+- The results supported the one gene-one enzyme hypothesis.
 
 @right
 
-![Slide image 4](assets/lect19b-genes/image_004.png)
+![A sketch shows green spores, an X-ray symbol, and three culture tubes with different growth amounts](assets/lect19b-genes/image_004.png)
 
-=== layout: stacked-panels
-@replaceme
+@speaker-notes
 
+The original slide describes X-ray treatment, failure to grow without arginine, the three enzyme-deficient mutant classes, and the hypothesis that each gene specifies an enzyme that catalyzes a pathway step.
 
-@top
+=== layout: big-image
 
-- *X-rays*
+@image
 
-@bottom
+![X-ray treatment and wild-type and mutant growth comparison](assets/lect19b-genes/archive-07.svg)
 
-![Slide image 5](assets/lect19b-genes/image_005.jpg)
+@caption
 
-- *Minimal medium*
+After X-ray treatment, wild type grows on minimal medium while the arginine-deficient mutant does not.
 
-- *No growth\: Mutant cells cannot grow and divide*
+@citation
 
-- *Growth\: Wild-type cells growing and dividing*
+Copyright 2011 Pearson Education, Inc.
 
-- [*EXPERIMENT*]{color=#DC1B3A}
+=== layout: big-image
 
-=== layout: one-panel
-@replaceme
+@image
 
+![Neurospora minimal-medium control row](assets/lect19b-genes/archive-08.svg)
 
-@body
+@caption
 
-![Slide image 6](assets/lect19b-genes/image_006.png)
+On minimal medium, wild type grows; Class I, II, and III mutants do not.
 
-Native reconstruction needed: 18 positioned diagram labels.
+@citation
 
-=== layout: one-panel
-@replaceme
+Copyright 2011 Pearson Education, Inc.
 
+@speaker-notes
 
-@body
+Use this first reveal to establish the control: all mutant classes fail to grow on minimal medium. The next slides add supplements one at a time.
 
-![Slide image 6](assets/lect19b-genes/image_006.png)
+=== layout: big-image
 
-Native reconstruction needed: 18 positioned diagram labels.
+@image
 
-=== layout: one-panel
-@replaceme
+![Neurospora table with ornithine result row revealed](assets/lect19b-genes/archive-09.svg)
 
+@caption
 
-@body
+Ornithine rescues Class I mutants, but not Class II or III mutants.
 
-![Slide image 6](assets/lect19b-genes/image_006.png)
+@citation
 
-Native reconstruction needed: 18 positioned diagram labels.
+Copyright 2011 Pearson Education, Inc.
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+The control row remains visible: wild type grows and all mutant classes fail to grow on minimal medium. The added ornithine row shows rescue only in Class I. Point out that ornithine rescues only Class I; the result places the Class I block before ornithine in the pathway.
 
-@body
+=== layout: big-image
 
-![Slide image 6](assets/lect19b-genes/image_006.png)
+@image
 
-Native reconstruction needed: 18 positioned diagram labels.
+![Neurospora table with citrulline result row revealed](assets/lect19b-genes/archive-10.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
+Citrulline also rescues Class II mutants; Class III mutants still do not grow.
 
-@body
+@citation
 
-![Slide image 6](assets/lect19b-genes/image_006.png)
+Copyright 2011 Pearson Education, Inc.
 
-Native reconstruction needed: 18 positioned diagram labels.
+@speaker-notes
 
-=== layout: one-panel
-@replaceme
+The control and ornithine rows remain visible. The added citrulline row shows that Class II, as well as Class I, can grow when supplied citrulline; Class III still cannot. Ask students to identify which additional class is rescued by citrulline. This places the Class II block between ornithine and citrulline.
 
+=== layout: big-image
 
-@body
+@image
 
-![Slide image 7](assets/lect19b-genes/image_007.jpg)
+![Neurospora table with arginine result row revealed](assets/lect19b-genes/archive-11.svg)
 
-Native reconstruction needed: 37 positioned diagram labels.
+@caption
 
-=== layout: one-panel
-@replaceme
+Arginine rescues all three mutant classes.
 
+@citation
 
-@body
+Copyright 2011 Pearson Education, Inc.
 
-![Slide image 7](assets/lect19b-genes/image_007.jpg)
+@speaker-notes
 
-Native reconstruction needed: 37 positioned diagram labels.
+The control, ornithine, and citrulline rows remain visible. All three mutant classes grow when supplied arginine, the required end product; supplementation bypasses the defect rather than repairing the mutation. Keep the difference between bypassing a block and repairing the mutation explicit.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Complete Neurospora rescue-results table](assets/lect19b-genes/archive-12.svg)
 
-![Slide image 7](assets/lect19b-genes/image_007.jpg)
+@caption
 
-Native reconstruction needed: 37 positioned diagram labels.
+Successive supplements rescue progressively more mutant classes: ornithine rescues I, citrulline I and II, and arginine all.
 
-=== layout: one-panel
-@replaceme
+@citation
 
+Copyright 2011 Pearson Education, Inc.
 
-@body
+@speaker-notes
 
-![Slide image 7](assets/lect19b-genes/image_007.jpg)
+Across the complete table, wild type grows with or without supplements. Class I grows with ornithine, citrulline, or arginine; Class II grows only with citrulline or arginine; Class III requires arginine. Summarize the ordered rescue pattern so students can infer the precursor-to-product order before seeing the pathway model.
 
-Native reconstruction needed: 37 positioned diagram labels.
+=== layout: big-image
+
+@image
+
+![Pathway and wild-type gene-enzyme assignments](assets/lect19b-genes/archive-13.svg)
+
+@caption
+
+Wild type uses genes A, B, and C for the successive enzyme steps from precursor to arginine.
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+@speaker-notes
+
+This first conclusion stage shows the wild-type assignments and precursor -> ornithine -> citrulline -> arginine pathway. The mutant columns have not yet been revealed.
+
+=== layout: big-image
+
+@image
+
+![Conclusion table with Class I mutant column revealed](assets/lect19b-genes/archive-14.svg)
+
+@caption
+
+Class I has a defective enzyme A and is blocked before ornithine.
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+@speaker-notes
+
+The wild-type gene-enzyme assignments remain visible. The newly revealed Class I column associates a gene A mutation with defective enzyme A and a block before ornithine.
+
+=== layout: big-image
+
+@image
+
+![Conclusion table with Class I and II mutant columns revealed](assets/lect19b-genes/archive-15.svg)
+
+@caption
+
+Class II has a defective enzyme B and is blocked between ornithine and citrulline.
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+@speaker-notes
+
+The wild-type and Class I evidence remains visible. The added Class II column associates a gene B mutation with defective enzyme B and a block between ornithine and citrulline.
+
+=== layout: big-image
+
+@image
+
+![Conclusion table with all three mutant columns revealed](assets/lect19b-genes/archive-16.svg)
+
+@caption
+
+Class III has a defective enzyme C and is blocked between citrulline and arginine.
+
+@citation
+
+Copyright 2011 Pearson Education, Inc.
+
+@speaker-notes
+
+The complete conclusion table preserves the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
 
 === layout: multiple-choice
 
 @question
 
-![Slide image 8](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
 
 The figure above shows a simple metabolic pathway. According to Beadle and Tatum's hypothesis, how many genes are necessary for this pathway?
 
@@ -228,7 +305,7 @@ The figure above shows a simple metabolic pathway. According to Beadle and Tatum
 
 @question
 
-![Slide image 8](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
 
 Molecule C is the only molecule required for growth.
 
@@ -247,7 +324,7 @@ Molecule C is the only molecule required for growth.
 
 @question
 
-![Slide image 8](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
 
 Molecule C is the only molecule required for growth.
 
@@ -282,12 +359,40 @@ Molecule C is the only molecule required for growth.
 => appear
 - [Answer\: D]{color=red}
 
+=== layout: one-panel
+
+# Infer the Block from Rescue
+
+@body
+
+- *Pathway:* A --(enzyme 1)--> B --(enzyme 2)--> C. The cell needs C to grow.
+- *Growth pattern:* wild type grows with no supplement; mutant X does not. With A: no growth. With B: growth. With C: growth.
+- *Individual commitment (2 min):* On paper or in a typed note, identify the blocked conversion and explain why B and C rescue mutant X while A does not. Commit to one answer before talking.
+- *Pair discussion or solo revision (2 min):* Compare explanations with a partner, or add one sentence that clarifies how the supplement bypasses the block.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Students should infer the location of a pathway block from the abstract rescue pattern. Keep the focus on causal interpretation of the stated evidence; do not turn it into a lab protocol. The result supports gene-to-step reasoning but cannot alone establish the one gene-one enzyme hypothesis.
+
+=== layout: one-panel
+
+# Feedback: Infer the Block
+
+@body
+
+- Mutant X is blocked at A -> B. B and C are downstream of that block, so either supplement can bypass it; A cannot.
+- If a student chooses B -> C, point to the rescue with B: mutant X still converts B to C.
+- This pattern locates a functional block. It does not by itself prove that a particular gene encodes a particular enzyme.
+
 === layout: section
 
 # More Studies Refine the Hypothesis
 
 === layout: one-panel
-@replaceme
 
 # *Gene = Polypeptide*
 
@@ -295,7 +400,7 @@ Molecule C is the only molecule required for growth.
 
 - Some proteins are not enzymes, so researchers later revised the hypothesis\:
   - [*one gene&#8211;one protein*]{color=#CC0000}
-- Many proteins are composed of several polypeptides, each of which has its own gene. Beadle and Tatum&#8217;s hypothesis is now\:
+- Many proteins are composed of several polypeptides, each of which has its own gene. Beadle and Tatum's hypothesis is now\:
   - [*one gene&#8211;one polypeptide*]{color=#CC0000}
 - Note that it is common to refer to gene products as proteins rather than polypeptides
 
@@ -315,21 +420,20 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 [Answer\: D]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *What is typical gene size?*
 
 @body
 
-![Slide image 9](assets/lect19b-genes/image_009.png)
+![A cell and nucleus point to a chromosome, then a DNA helix with one segment bracketed as a gene](assets/lect19b-genes/image_009.png)
 
-![Slide image 10](assets/lect19b-genes/image_010.png)
+![A chromosome uncoils into DNA, with a short section of the helix bracketed as a gene](assets/lect19b-genes/image_010.png)
 
-![Slide image 11](assets/lect19b-genes/image_011.png)
+![A DNA strand shows a gene containing exons and an intron, alongside a chromosome](assets/lect19b-genes/image_011.png)
 
-![Slide image 12](assets/lect19b-genes/image_012.png)
+![A cell, chromosome, and DNA drawing zooms in to mark a short region as a gene](assets/lect19b-genes/image_012.png)
 
-![Slide image 13](assets/lect19b-genes/image_013.png)
+![A chromosome connects to a DNA helix divided into two separately bracketed gene regions](assets/lect19b-genes/image_013.png)
 
 === layout: one-panel
 
@@ -359,60 +463,51 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
   - 1.1 &#8211; 1.4% protein coding
 - 36,000,000 genetic base pairs
 - divided by 20,000; the number of genes
-- [&#8594; 1,800 bp per gene]{color=red} (RNA transcript)
+- [&#8594; about 1,800 protein-coding bp per gene]{color=red} (rough coding-sequence estimate; not mean RNA transcript length)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Gene Size*
 
-@body
+@left
 
-- Average RNA transcript length 1.5kb
-- Gene size average 29kb, including introns
-  - but enormous variation
-    - \~200 bases &#8211; Tyrosine tRNA gene
-    - \~2,500,000 bases &#8211; dystrophin gene
+- Average RNA transcript length: 1.5 kb.
+- Average gene size: 29 kb, including introns, with enormous variation.
+- Examples: about 200 bases for a tyrosine tRNA gene; about 2,500,000 bases for dystrophin.
 
-![Slide image 14](assets/lect19b-genes/image_014.png)
+@right
 
-=== layout: one-panel
-@replaceme
+![Gene-size comparison](assets/lect19b-genes/image_014.png)
+
+=== layout: stacked-panels
 
 # *What is typical gene size?*
 
-@body
+@top
 
-![Slide image 14](assets/lect19b-genes/image_009.png)
+![Diagram of gene organization 1](assets/lect19b-genes/image_009.png)
+![Diagram of gene organization 2](assets/lect19b-genes/image_010.png)
+![Diagram of gene organization 3](assets/lect19b-genes/image_011.png)
+![Diagram of gene organization 4](assets/lect19b-genes/image_012.png)
+![Diagram of gene organization 5](assets/lect19b-genes/image_013.png)
 
-![Slide image 14](assets/lect19b-genes/image_010.png)
+@bottom
 
-![Slide image 14](assets/lect19b-genes/image_011.png)
-
-![Slide image 14](assets/lect19b-genes/image_012.png)
-
-![Slide image 14](assets/lect19b-genes/image_013.png)
+These diagrams show gene locations and organization; they do not compare gene lengths at a shared scale.
 
 === layout: section
 
 # The Central Dogma
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# *Central Dogma*
+@image
 
-@body
+![DNA to RNA to protein](assets/lect19b-genes/archive-30.svg)
 
-- Refers to the flow of information in the cell
+@caption
 
-![Slide image 15](assets/lect19b-genes/image_015.png)
-
-- *DNA*
-
-- *RNA*
-
-- *Protein*
+The central dogma describes information flow from DNA through RNA to protein.
 
 === layout: one-panel
 
@@ -420,7 +515,7 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 
 @body
 
-![Slide image 16](assets/lect19b-genes/image_016.png)
+![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_016.png)
 
 === layout: multiple-choice
 
@@ -443,13 +538,13 @@ In the process of transcription, \_\_\_\_\_.
 
 @left
 
-![Slide image 17](assets/lect19b-genes/image_017.png)
+![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_017.png)
 
 @right
 
-- Last week was &#8220;DNA&#160;replication&#8221; (Chapter 16)
-- This week is &#8220;RNA&#160;transcription&#8221; (Chapter 17.1-17.3)
-- Next week is &#8220;Protein&#160;translation&#8221; (Chapter 17.4-17.6)
+- Last week was DNA replication: OpenStax Biology 2e Sections 14.3-14.5.
+- This week is transcription and RNA processing: OpenStax Biology 2e Sections 15.2-15.4.
+- Next week is the genetic code and translation: OpenStax Biology 2e Sections 15.1 and 15.5.
 
 === layout: one-panel
 
@@ -468,33 +563,23 @@ In the process of transcription, \_\_\_\_\_.
 
 @body
 
-- DNA replication
-  - Performed by DNA polymerase
-- RNA transcription
-  - Performed by RNA polymerase
-- Protein translation
-  - Performed by the ribosome
+- DNA polymerase performs DNA replication.
+- RNA polymerase performs RNA transcription.
+- The ribosome performs protein translation.
 
-=== layout: stacked-panels
-@replaceme
+=== layout: big-image
 
+@image
 
-@top
+![Central dogma flow diagrams](assets/lect19b-genes/archive-36.svg)
 
-- A [primary transcript]{underline=true} is the initial RNA transcript from any gene
-- The central dogma is the concept that cells are governed by a cellular chain of command\:
+@caption
 
-@bottom
+A primary transcript is the initial RNA copy of a gene; both diagrams show information flow from DNA to RNA to protein.
 
-![Slide image 17](assets/lect19b-genes/image_015.png)
+@citation
 
-![Slide image 18](assets/lect19b-genes/image_018.jpg)
-
-- *DNA*
-
-- *RNA*
-
-- *Protein*
+Copyright 2011 Pearson Education, Inc.
 
 === layout: two-panels
 
@@ -510,7 +595,7 @@ In the process of transcription, \_\_\_\_\_.
 
 @right
 
-![Slide image 18](assets/lect19b-genes/image_017.png)
+![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_017.png)
 
 === layout: section
 
@@ -521,113 +606,53 @@ In the process of transcription, \_\_\_\_\_.
 # The central dogma is virtually the same for both prokaryotes and eukaryotes but with a few keys differences
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 19](assets/lect19b-genes/image_019.jpg)
-
-- *TRANSCRIPTION*
-
-- *DNA*
-
-- *mRNA*
-
-- *(a) Bacterial cell*
+![Bacterial transcription](assets/lect19b-genes/transcription-figure-40.svg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 20](assets/lect19b-genes/image_020.jpg)
-
-- *(a) Bacterial cell*
-
-- *TRANSCRIPTION*
-
-- *DNA*
-
-- *mRNA*
-
-- *TRANSLATION*
-
-- *Ribosome*
-
-- *Polypeptide*
+![Bacterial transcription and translation](assets/lect19b-genes/transcription-figure-41.svg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 21](assets/lect19b-genes/image_021.jpg)
+![Eukaryotic transcription](assets/lect19b-genes/transcription-figure-42.svg)
 
-- *(b) Eukaryotic cell*
+=== layout: big-image
 
-- *TRANSCRIPTION*
+@image
 
-- *Nuclear*
-- *envelope*
+![Eukaryotic cell transcription and RNA processing](assets/lect19b-genes/archive-43.svg)
 
-- *DNA*
+@caption
 
-- *Pre-mRNA*
+In eukaryotes, transcription and RNA processing produce mRNA inside the nucleus.
 
-=== layout: one-panel
-@replaceme
+@citation
 
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-@body
+=== layout: big-image
 
-![Slide image 22](assets/lect19b-genes/image_022.jpg)
+@image
 
-- *(b) Eukaryotic cell*
+![Eukaryotic transcription, RNA processing, and translation](assets/lect19b-genes/archive-44.svg)
 
-- *TRANSCRIPTION*
+@caption
 
-- *Nuclear*
-- *envelope*
+After RNA processing, mRNA exits the nucleus and is translated by a ribosome into a polypeptide.
 
-- *DNA*
+@citation
 
-- *Pre-mRNA*
-
-- *RNA PROCESSING*
-
-- *mRNA*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 23](assets/lect19b-genes/image_023.jpg)
-
-- *(b) Eukaryotic cell*
-
-- *TRANSCRIPTION*
-
-- *Nuclear*
-- *envelope*
-
-- *DNA*
-
-- *Pre-mRNA*
-
-- *RNA PROCESSING*
-
-- *mRNA*
-
-- *TRANSLATION*
-
-- *Ribosome*
-
-- *Polypeptide*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -644,9 +669,33 @@ In the process of transcription, \_\_\_\_\_.
 
 @body
 
-![Slide image 24](assets/lect19b-genes/image_024.jpg)
+![Prokaryote and eukaryote diagrams compare DNA, RNA, ribosomes, and nascent proteins, with nuclear processing and transport shown in the eukaryote](assets/lect19b-genes/image_024.jpg)
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Genes influence phenotype through the products they specify; nutritional-mutant rescue patterns can locate a blocked step in a metabolic pathway.
+- The one gene-one enzyme hypothesis was refined to one gene-one polypeptide as protein structure and function became better understood.
+- Genetic information flows from DNA to RNA to protein. Transcription and translation are spatially separated in eukaryotic cells; prokaryotes can begin translation before transcription is complete.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A supplement downstream of a block can restore a needed pathway product.
+- Mutant rescue patterns support connections between genes and pathway steps.
+- Genes specify RNA and protein products; one gene can specify a polypeptide chain.
+- DNA -> RNA -> protein summarizes the usual direction of genetic information flow.
+
+=== layout: theend
 
 # THE END

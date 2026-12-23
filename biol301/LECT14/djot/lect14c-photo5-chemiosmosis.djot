@@ -6,11 +6,25 @@ color-theme: genetics
 
 ## Photosynthesis: ATP Production
 
-## Chapter 10
+## Chapter 8
 
 ## Dr. Neil Voss
 
 ## March 16, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare where protons accumulate and where ATP is made in mitochondria and chloroplasts.
+- Trace how light-driven electron flow builds the thylakoid proton gradient.
+- Explain how ATP synthase uses that gradient to make ATP.
+
+@citation
+
+OpenStax, _Biology 2e_, section 8.2.
 
 === layout: section
 
@@ -22,64 +36,147 @@ color-theme: genetics
 
 @body
 
-- Chloroplasts and mitochondria generate ATP by chemiosmosis, but use different sources of energy
-- *Mitochondria* transfer chemical energy from food to ATP; *chloroplasts* transform light energy into the chemical energy of ATP
-- Spatial organization of chemiosmosis differs between chloroplasts and mitochondria but also shows similarities
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- In *mitochondria*, protons are pumped to the intermembrane space and drive ATP synthesis as they diffuse back into the mitochondrial matrix
-- In *chloroplasts*, protons are pumped into the thylakoid space and drive ATP synthesis as they diffuse back into the stroma
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 1](assets/lect14c-photo5-chemiosmosis/image_001.jpg)
-
-Native reconstruction needed: 22 positioned diagram labels.
+- Chloroplasts and mitochondria generate ATP by chemiosmosis, but use different sources of energy.
+- *Mitochondria* transfer chemical energy from food to ATP; *chloroplasts* transform light energy into the chemical energy of ATP.
+- Spatial organization differs, but the shared plan is a proton gradient across a membrane and ATP synthase.
 
 === layout: one-panel
 
+# One Gradient, Two Locations
 
 @body
 
-![Slide image 2](assets/lect14c-photo5-chemiosmosis/image_002.jpg)
+{table-style=comparison}
+| Organelle | High-proton compartment | ATP synthase route and ATP location |
+| --- | --- | --- |
+| Mitochondrion | Intermembrane space | Protons return to the matrix; ATP is made there |
+| Chloroplast | Thylakoid lumen (thylakoid space) | Protons return to the stroma; ATP is made there |
+
+In both organelles, protons return through ATP synthase, down their electrochemical gradient.
+
+=== layout: big-image
+
+@image
+
+![Mitochondrion and chloroplast chemiosmosis comparison](assets/lect14c-photo5-chemiosmosis/fig-10-16-chemiosmosis.image.svg)
+
+@caption
+
+In both organelles, protons return through ATP synthase to the low-proton compartment, where ATP is made.
+
+@citation
+
+Original classroom figure; copyright (C) 2008 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
 
-
-@body
-
-![Slide image 3](assets/lect14c-photo5-chemiosmosis/image_003.jpg)
-
-Native reconstruction needed: 33 positioned diagram labels.
-
-- Fig. 10-17
-
-=== layout: one-panel
-@replaceme
-
+# Infer The Proton Route Backward
 
 @body
 
-![Slide image 4](assets/lect14c-photo5-chemiosmosis/image_004.jpg)
+A student claims: "Protons flow from the matrix to the intermembrane space and from the stroma to the thylakoid lumen through ATP synthase." On paper, draw both routes. Mark the high-H^+^ side to justify each arrow. Compare with a partner or recheck your notes, then revise your arrows. Which part of the claim needs correction?
 
-![Slide image 5](assets/lect14c-photo5-chemiosmosis/image_005.jpg)
+@speaker-notes
 
-=== layout: one-panel
+Think for 45 seconds: draw arrows and mark both high-proton sides. Check for 60 seconds: compare with a partner, focusing on membrane and ATP locations. Revise for 30 seconds: amend the routes in a second color.
 
+=== layout: two-panels
 
-@body
+# The Proton Routes Go The Other Way
 
-![Slide image 6](assets/lect14c-photo5-chemiosmosis/image_006.jpg)
+@left
+
+## Mitochondrion
+
+Protons move from the intermembrane space (high concentration), through ATP synthase in the inner membrane, to the matrix (lower concentration).
+
+ATP is formed on the matrix side from ADP + P~i~.
+
+@right
+
+## Chloroplast
+
+Protons move from the thylakoid lumen (high concentration), through ATP synthase in the thylakoid membrane, to the stroma (lower concentration).
+
+ATP is formed on the stroma side from ADP + P~i~.
+
+@speaker-notes
+
+Feedback: ATP synthase spans the membrane, but ATP is made on the side where protons exit the enzyme. The proposed claim reverses proton direction in both organelles: protons move from the intermembrane space to the matrix and from the thylakoid lumen to the stroma. The gradient stores potential energy; ATP synthase couples its downhill use to phosphorylation.
+
+=== layout: two-panels
+
+# ATP Synthase Couples Flow To ATP
+
+@left
+
+- Electron transport builds the thylakoid proton gradient; ATP synthase provides the return route.
+- Proton flow through ATP synthase drives phosphorylation of ADP + P~i~ to ATP.
+- Plastoquinone (Q) and plastocyanin (Pc) carry electrons between complexes; cytochrome b~6~f helps move protons into the lumen.
+
+@right
+
+![Electron transport, proton movement, and ATP synthase in the thylakoid membrane](assets/lect14c-photo5-chemiosmosis/image_002.jpg)
+
+@citation
+
+_Biochemistry: A Short Course_, First Edition (2010). Copyright (C) W. H. Freeman and Company.
+
+=== layout: two-panels
+
+# The Light Reactions Build The Gradient
+
+@left
+
+- *1. PSII:* light-driven water splitting releases O~2~ and supplies electrons and protons.
+- *2. Electron transport:* electron energy moves protons from stroma into the lumen.
+- *3. PSI:* light re-energizes electrons; NADP reductase uses them to make NADPH.
+- *ATP synthase:* the proton gradient powers ATP production as protons return to the stroma.
+
+@right
+
+![Light reactions across the thylakoid membrane](assets/lect14c-photo5-chemiosmosis/openstax-figure-8-17.jpg)
+
+@citation
+
+Rao, Ryan & Fletcher. OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+PSII replaces lost electrons by splitting water; the released O~2~ leaves and protons contribute to the lumen gradient. Electrons pass through plastoquinone (Pq), cytochrome b~6~f, and plastocyanin (Pc) toward PSI; cytochrome b~6~f helps move protons into the lumen. At PSI, light re-energizes electrons; ferredoxin (Fd) carries them to NADP^+^ reductase, which uses stroma protons to reduce NADP^+^ to NADPH. Protons returning through ATP synthase power phosphorylation of ADP + P~i~ to ATP.
+
+=== layout: two-panels
+
+# The Membrane Sits Inside The Chloroplast
+
+@left
+
+![Chloroplast structure and thylakoid membrane](assets/lect14c-photo5-chemiosmosis/image_004.jpg)
+
+@right
+
+![Chloroplast electron transport chain and membrane organization](assets/lect14c-photo5-chemiosmosis/image_005.jpg)
+
+@citation
+
+_Biochemistry: A Short Course_, First Edition (2010). Copyright (C) W. H. Freeman and Company.
+
+=== layout: two-panels
+
+# Thylakoid Membranes Are Stacked And Connected
+
+@left
+
+![Photosystem and ATP synthase locations in stacked grana and unstacked stroma lamellae](assets/lect14c-photo5-chemiosmosis/image_006.jpg)
+
+@right
+
+- Stacked thylakoid regions are *grana*; unstacked membranes connect them as *stroma lamellae*.
+- Photosystems, cytochrome b~6~f, and ATP synthase are membrane proteins involved in the light reactions.
+
+@citation
+
+Copyright (C) John Wiley & Sons, Inc. All rights reserved.
 
 === layout: multiple-choice
 
@@ -90,14 +187,38 @@ What are the final products of linear photophosphorylation?
 - A) heat and fluorescence
 - B) ATP and P700
 - C) ATP and NADPH
-- D) ADP and NADP+
+- D) ADP and NADP^+^
 - E) P700 and P680
 
 @answer
 
-[Answer\: C]{color=red}
+[Answer: C]{color=red}
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Chemiosmosis uses a proton electrochemical gradient across a membrane to drive ATP synthase.
+- Mitochondria: protons build up in the intermembrane space and return to the matrix, where ATP is made.
+- Chloroplasts: protons build up in the thylakoid lumen and return to the stroma, where ATP is made.
+- In linear photophosphorylation, PSII and electron transport build the gradient; PSI helps produce NADPH.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Follow the membrane: it separates the high-proton and low-proton compartments.
+- ATP appears on the low-proton side where protons exit ATP synthase.
+- Light-powered electron flow makes the thylakoid gradient; chemiosmosis turns it into ATP.
+
+=== layout: theend
 
 # THE END

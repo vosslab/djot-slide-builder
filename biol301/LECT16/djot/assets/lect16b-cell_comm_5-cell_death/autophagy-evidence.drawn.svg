@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+  <rect width="960" height="520" fill="#ffffff"/>
+  <text x="480" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#20364a">AUTOPHAGY RECYCLES CELL CONTENTS</text>
+  <rect x="38" y="100" width="884" height="352" rx="150" fill="#f5f9fc" stroke="#527f9e" stroke-width="6"/>
+  <text x="174" y="143" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#527f9e">CYTOPLASM</text>
+
+  <!-- Intracellular cargo -->
+  <ellipse cx="174" cy="281" rx="68" ry="42" fill="#f4c878" stroke="#aa6d23" stroke-width="5"/>
+  <path d="M123 280 C137 252 153 307 170 275 C187 246 203 307 222 276" fill="none" stroke="#aa6d23" stroke-width="5"/>
+  <circle cx="269" cy="258" r="12" fill="#89b5ce" stroke="#527f9e" stroke-width="4"/>
+  <circle cx="292" cy="291" r="10" fill="#89b5ce" stroke="#527f9e" stroke-width="4"/>
+  <text x="199" y="359" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#20364a">CARGO</text>
+
+  <path d="M326 274 H405" stroke="#406d88" stroke-width="7" fill="none"/>
+  <path d="M405 274 l-20 -14 v28 z" fill="#406d88"/>
+
+  <!-- Cargo enclosed in autophagosome -->
+  <circle cx="507" cy="276" r="88" fill="#ffffff" stroke="#327c78" stroke-width="7"/>
+  <circle cx="507" cy="276" r="77" fill="none" stroke="#73aaa4" stroke-width="4"/>
+  <ellipse cx="500" cy="270" rx="38" ry="24" fill="#f4c878" stroke="#aa6d23" stroke-width="4"/>
+  <path d="M471 269 C481 251 491 291 503 268 C515 247 525 289 535 266" fill="none" stroke="#aa6d23" stroke-width="4"/>
+  <text x="507" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#20364a">ENCLOSED</text>
+
+  <path d="M613 274 H692" stroke="#406d88" stroke-width="7" fill="none"/>
+  <path d="M692 274 l-20 -14 v28 z" fill="#406d88"/>
+
+  <!-- Lysosome and recycled building blocks -->
+  <circle cx="775" cy="276" r="72" fill="#eadcf0" stroke="#87569a" stroke-width="7"/>
+  <circle cx="750" cy="253" r="8" fill="#87569a"/>
+  <circle cx="790" cy="246" r="8" fill="#87569a"/>
+  <circle cx="800" cy="282" r="8" fill="#87569a"/>
+  <circle cx="763" cy="299" r="8" fill="#87569a"/>
+  <path d="M855 276 H890" stroke="#87569a" stroke-width="5" fill="none"/>
+  <path d="M890 276 l-15 -11 v22 z" fill="#87569a"/>
+  <circle cx="878" cy="224" r="7" fill="#c0783c"/>
+  <circle cx="897" cy="241" r="7" fill="#4f9a8b"/>
+  <circle cx="875" cy="327" r="7" fill="#4f9a8b"/>
+  <text x="765" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#20364a">LYSOSOME + REUSE</text>
+</svg>

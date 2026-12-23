@@ -6,267 +6,373 @@ color-theme: genetics
 
 ## Cell Communication, Part 3: Transduction
 
-## Chapter 11
+## Chapter 9
 
 ## Dr. Neil Voss
 
 ## March 18, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Trace a signal from receptor activation through relay proteins to a cellular response
+- Explain how phosphorylation switches protein activity on or off
+- Distinguish first messengers, receptors, relay proteins, and second messengers
+- Describe how cAMP, Ca^2+^, IP~3~, and DAG propagate signals
+
+@citation
+
+OpenStax, _Biology 2e_, section 9.2.
+
 === layout: section
 
-# Step 2\: Transduction
+# Step 2: Transduction
 
 === layout: one-panel
 
-# *Signal Transduction Pathways*
+# Signal Transduction Pathways
 
 @body
 
-- The molecules that relay a signal from receptor to response are mostly proteins
-- Like falling dominoes, the receptor activates another protein, which activates another, and so on, until the protein producing the response is activated
-- At each step, the signal is transduced into a different form, usually a shape change in a protein
+- Reception starts a chain of intracellular events that carries information toward a response.
+- Most relay molecules are proteins. A receptor can activate one protein, which activates another, until a response-producing protein changes cell activity.
+- At each step, the signal takes a new molecular form, often a change in a protein's shape or activity.
 
 === layout: two-panels
 
-# *Phosphorylation*
+# Phosphorylation
 
 @left
 
-- In many pathways, the signal is transmitted by a cascade of protein phosphorylations
-- This phosphorylation and dephosphorylation system acts as a  molecular switch, turning activities on  and off
+- Many pathways pass the signal through a cascade of protein phosphorylations.
+- Adding or removing a phosphate can switch a protein's activity on or off.
 
 @right
 
-![Slide image 1](assets/lect15d-cell_comm_3-transduction/image_001.png)
-
-=== layout: two-panels
-@replaceme
-
-# *Kinases and Phosphatases*
-
-@left
-
-![Slide image 2](assets/lect15d-cell_comm_3-transduction/image_002.png)
-
-@right
-
-- *Protein* [*kinases*]{underline=true} transfer phosphates from ATP to protein, a process called phosphorylation
-- *Protein* [*phosphatases*]{underline=true} remove the phosphates from proteins, a process called dephosphorylation
+![Phosphate addition and removal in a protein cascade](assets/lect15d-cell_comm_3-transduction/image_001.png)
 
 === layout: two-panels
 
-# *Protein processing*
+# Kinases and Phosphatases
 
 @left
 
-![Slide image 2](assets/lect15d-cell_comm_3-transduction/image_001.png)
+![Kinase transfers a phosphate from ATP to a protein](assets/lect15d-cell_comm_3-transduction/image_002.png)
 
 @right
 
-![Slide image 3](assets/lect15d-cell_comm_3-transduction/image_003.jpg)
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.10a
-
-@body
-
-![Slide image 4](assets/lect15d-cell_comm_3-transduction/image_004.jpg)
-
-- *Signaling molecule*
-
-- *Activated relay*
-- *molecule*
-
-- *Receptor*
-
-- *Inactive protein kinase 1*
-
-- *Active protein  kinase 1*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.10b
-
-@body
-
-![Slide image 5](assets/lect15d-cell_comm_3-transduction/image_005.jpg)
-
-Native reconstruction needed: 19 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.10c
-
-@body
-
-![Slide image 6](assets/lect15d-cell_comm_3-transduction/image_006.jpg)
-
-Native reconstruction needed: 17 positioned diagram labels.
-
-=== layout: one-panel
-
-# *Secondary Messengers*
-
-@body
-
-- The extracellular signal molecule that binds to the receptor is a pathway&#8217;s &#8220;first messenger&#8221;
-- *Second messengers* are intracellular, small, [non-protein molecules]{underline=true} or ions that spread throughout a cell by diffusion
-  - Second messengers participate in pathways initiated by G protein-coupled receptors and receptor tyrosine kinases
-  - Cyclic AMP (cAMP), IP~3~, and calcium ions are common second messengers
+- *Protein kinases* transfer a phosphate from ATP to a protein. This is phosphorylation.
+- *Protein phosphatases* remove a phosphate from a protein. This is dephosphorylation.
+- Whether phosphorylation activates or inhibits a target depends on that protein.
 
 === layout: two-panels
 
-# *Cyclic AMP*
+# A Phosphate Changes Protein State
 
 @left
 
-- *Cyclic AMP (cAMP)* is one of the most widely used second messengers
-- *Adenylyl cyclase*, an enzyme in the plasma membrane, converts ATP to cAMP in response to an extracellular signal
+- A protein can accept a phosphate from ATP.
+- Water-dependent removal restores the unphosphorylated state and releases inorganic phosphate.
+- The linked energy diagram shows that the phosphorylated state is higher in free energy.
 
 @right
 
-![Slide image 7](assets/lect15d-cell_comm_3-transduction/image_007.png)
+![Free-energy changes during protein phosphorylation and dephosphorylation](assets/lect15d-cell_comm_3-transduction/image_003.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 11.11
+@image
 
-@body
+![Signaling molecule, receptor, activated relay, and inactive and active protein kinase 1](assets/lect15d-cell_comm_3-transduction/receptor-kinase1-stage.svg)
 
-![Slide image 8](assets/lect15d-cell_comm_3-transduction/image_008.jpg)
+@caption
 
-- *ATP*
+*Relay begins:* compared with receptor binding alone, the activated receptor now turns on protein kinase 1.
 
-- *cAMP*
+@speaker-notes
 
-- *AMP*
+Trace the arrows from the bound signaling molecule through the receptor and activated relay to kinase 1. The labels distinguish the inactive kinase from the active form; this stage shows a change in activity, before the phosphorylation cascade on the next slide.
 
-- *Phosphodiesterase*
+=== layout: big-image
 
-- *Adenylyl cyclase*
+@image
 
-- *Pyrophosphate*
+![Inactive and active protein kinases 1, 2, and 3; ATP, ADP, phosphate, and phosphatase in a phosphorylation cascade](assets/lect15d-cell_comm_3-transduction/kinase-cascade-stage.svg)
 
-- *H**~2~**O*
+@caption
 
-=== layout: one-panel
-@replaceme
+*Amplification:* beyond the first kinase step, active kinases 1 and 2 relay phosphorylation; kinase 2 can activate multiple kinase 3 molecules.
 
-# Figure 11.12
+@speaker-notes
 
-@body
+Point out ATP-to-ADP conversion and phosphate marks beside the active kinases as evidence of phosphate transfer. The dotted reverse routes pass through phosphatases, which remove phosphate. Emphasize that one activated kinase can act on many downstream targets, while phosphorylation may activate or inhibit a particular target.
 
-![Slide image 9](assets/lect15d-cell_comm_3-transduction/image_009.jpg)
+=== layout: big-image
 
-- *First messenger (signaling molecule such as epinephrine)*
+@image
 
-- *G protein*
+![Active protein kinase 3 phosphorylates an inactive target protein; active target leads to a cellular response](assets/lect15d-cell_comm_3-transduction/kinase-response-stage.svg)
 
-- *Adenylyl cyclase*
+@caption
 
-- *G protein-coupled receptor*
+*Target response:* beyond the kinase cascade, active kinase 3 phosphorylates a target protein that contributes to a cellular response.
 
-- *Second messenger*
+@speaker-notes
 
-- *Cellular responses*
-
-- *Protein kinase A*
-
-- *GTP*
-
-- *ATP*
-
-- *cAMP*
+Follow the active kinase 3 arrow to ATP/ADP and the phosphate mark on the target. In this depicted example the target becomes active and leads to the response box; explain that the effect of phosphorylation depends on the target protein.
 
 === layout: one-panel
 
+# First and Second Messengers
 
 @body
 
-![Slide image 10](assets/lect15d-cell_comm_3-transduction/image_010.png)
+- The extracellular signal that binds a receptor is often called the *first messenger*.
+- *Second messengers* are small intracellular molecules or ions that spread a signal through the cell.
+- Examples include cAMP, Ca^2+^, IP~3~, DAG, cGMP, NO, and PIP~3~.
+- A hormone such as epinephrine is a first messenger; it is not itself the second messenger in the pathway shown next.
+
+=== layout: two-panels
+
+# Sort the Signal Pathway Roles
+
+@left
+
+On paper, assign each item to one role: *first messenger*, *receptor*, *activated relay*, or *second messenger*.
+
+- cAMP
+- G protein with GTP bound
+- Epinephrine
+- Beta-adrenergic receptor
+
+Write one sentence explaining what moves the signal from the receptor to cAMP.
+
+@right
+
+Commit to your own classification for 60 seconds. Then compare with a partner for 60 seconds and revise one answer if needed. Keep both versions; the first answer shows your starting model.
+
+@citation
+
+Messenger comparison adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Allow 1 minute for each student to record all four roles and a one-sentence causal link. Give pairs 1 minute to compare and revise in another color. Then solicit the likely confusion between epinephrine and cAMP. The next slide supplies feedback. Adapted from the BPQ second-messenger item: the bank marks cAMP as a second messenger and epinephrine as a first messenger.
+
+=== layout: two-panels
+
+# Feedback: Follow the Signal Inward
+
+@left
+
+- *Epinephrine* is the first messenger: it binds the receptor.
+- The *beta-adrenergic receptor* receives that signal at the membrane.
+- The *G protein with GTP bound* is an activated relay.
+- *cAMP* is the second messenger made inside the cell.
+
+@right
+
+The sequence is:
+
+Epinephrine -> receptor -> activated G protein -> adenylyl cyclase -> cAMP
+
+cAMP can activate protein kinase A (PKA), which phosphorylates targets. Notice that the messenger name depends on the pathway step: a ligand starts the message, while cAMP spreads it inside this cell.
+
+=== layout: two-panels
+
+# Cyclic AMP
+
+@left
+
+- *Adenylyl cyclase*, a membrane enzyme, converts ATP to cAMP after an extracellular signal activates the pathway.
+- cAMP binds and activates protein kinase A (PKA).
+- Different cell types have different PKA targets, so cAMP can lead to different responses.
+- The chemical structure at right identifies cAMP as a cyclic nucleotide.
+
+@right
+
+![Chemical structure of cyclic AMP](assets/lect15d-cell_comm_3-transduction/image_007.png)
+
+=== layout: two-panels
+
+# Making and Removing cAMP
+
+@left
+
+![ATP is converted to cAMP; phosphodiesterase converts cAMP to AMP](assets/lect15d-cell_comm_3-transduction/image_008.jpg)
+
+@right
+
+- Adenylyl cyclase makes cAMP from ATP and releases pyrophosphate.
+- Phosphodiesterase uses water to convert cAMP to AMP.
+- Breaking down cAMP helps terminate this signal.
+
+=== layout: big-image
+
+@image
+
+![First messenger, G protein-coupled receptor, G protein, adenylyl cyclase, cAMP second messenger, protein kinase A, and cellular responses](assets/lect15d-cell_comm_3-transduction/camp-pathway-stage.svg)
+
+@caption
+
+*cAMP route:* this pathway uses cAMP as a second messenger to activate PKA after GPCR and G-protein signaling.
+
+@speaker-notes
+
+Trace the first messenger to the G protein-coupled receptor, then the GTP-bound G protein to adenylyl cyclase. ATP is converted to cAMP, labeled as the second messenger; cAMP activates protein kinase A, whose downstream targets support cellular responses.
+
+=== layout: two-panels
+
+# A G Protein Activates Adenylyl Cyclase
+
+@left
+
+- Epinephrine binds its receptor.
+- The activated receptor promotes GDP-to-GTP exchange on the G protein.
+- The G protein activates adenylyl cyclase, which produces cAMP.
+
+@right
+
+![Molecular view of adrenergic receptor signaling through a G protein to adenylyl cyclase](assets/lect15d-cell_comm_3-transduction/image_010.png)
 
 === layout: one-panel
 
+# Which Signals Use cAMP?
 
 @body
 
-![Slide image 11](assets/lect15d-cell_comm_3-transduction/image_011.jpg)
+| Signal | Receptor route | cAMP change | Example downstream target |
+| --- | --- | --- | --- |
+| Epinephrine | beta-adrenergic receptor | rises | PKA |
+| Glucagon | glucagon receptor | rises | PKA |
+| Odorants | typical olfactory receptor route | rises | cAMP-gated ion channels |
+
+The ligand alone does not identify every intracellular step. Receptor subtype and cell context shape the route and target proteins.
+
+@speaker-notes
+
+This slide focuses on common teaching examples and avoids presenting the old table as a universal list. The legacy source table also listed ACTH, CRH, dopamine, FSH, histamine, LH, MSH, parathyroid hormone, prostaglandins, serotonin, somatostatin, tastants, and TSH. Treat those as historical examples, not claims that every receptor for each ligand raises cAMP: receptor subtypes can couple to different routes, as the original table's footnote itself cautioned. The old table's odorant entry was broad; here the cAMP claim is qualified to the typical olfactory pathway. Olfaction reference: https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
 === layout: one-panel
 
-# *Calcium and Inositol Triphosphate (IP**~3~**)*
+# Calcium as a Second Messenger
 
 @body
 
-- Calcium ions (Ca^2+^) act as a second messenger in many pathways
-- Calcium is an important second messenger because cells can regulate its concentration
+- Cytosolic Ca^2+^ is usually kept low by pumps and storage in compartments such as the endoplasmic reticulum.
+- A signal can open calcium channels, raising cytosolic Ca^2+^.
+- The response depends on the cell: increased Ca^2+^ can support insulin release in pancreatic beta cells or contraction in muscle.
+
+=== layout: big-image
+
+@image
+
+![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect15d-cell_comm_3-transduction/calcium-reset.drawn.svg)
+
+@caption
+
+*Restoring low cytosolic calcium:* ATP-powered pumps export Ca^2+^ across the plasma membrane or return it to the ER. Mitochondrial uptake is driven by the inner membrane potential. These routes help keep resting cytosolic Ca^2+^ low, so a rise can serve as a signal.
+
+@citation
+
+[Calcium homeostasis and signaling (Physiological Reviews)](https://journals.physiology.org/doi/10.1152/physrev.00041.2020)
+
+@speaker-notes
+
+Ask students to compare the reset routes: plasma membrane export and ER uptake use ATP directly, while mitochondrial uptake is driven by the inner membrane potential. The low resting cytosolic Ca^2+^ concentration preserves a strong signal when calcium channels open.
+
+=== layout: big-image
+
+@image
+
+![OpenStax Figure 9.13: phospholipase C cleaves PIP2 into DAG and IP3](assets/lect15d-cell_comm_3-transduction/openstax-figure-9-13-pip2-dag-ip3.jpg)
+
+@caption
+
+*PIP~2~ splits into two messengers:* Phospholipase C cleaves the lipid. DAG stays in the plasma membrane and can activate protein kinase C; IP~3~ diffuses through the cytosol and binds a Ca^2+^ channel in the endoplasmic reticulum.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: big-image
+
+@image
+
+![IP3 is formed and diffuses toward its still-closed calcium channel in the endoplasmic reticulum](assets/lect15d-cell_comm_3-transduction/ip3-channel-closed-archival.svg)
+
+@caption
+
+*IP~3~ reaches a closed ER channel:* Phospholipase C cleaves PIP~2~ into DAG and IP~3~. DAG remains in the plasma membrane; IP~3~ diffuses through the cytosol. At this stage, the ER calcium channel is still closed.
+
+=== layout: big-image
+
+@image
+
+![IP3 binds and opens the ER calcium channel, allowing calcium to enter the cytosol](assets/lect15d-cell_comm_3-transduction/calcium-release-archival.svg)
+
+@caption
+
+*IP~3~ opens the ER channel:* IP~3~ binding activates the channel. Ca^2+^ moves from the ER lumen into the cytosol, where the increase can activate other proteins.
+
+=== layout: big-image
+
+@image
+
+![Calcium and DAG activate proteins that can produce cellular responses](assets/lect15d-cell_comm_3-transduction/calcium-responses-archival.svg)
+
+@caption
+
+*Calcium and DAG trigger responses:* The messengers activate downstream proteins by different mechanisms. Multiple targets can respond, so the pathway can branch; the cell's proteins help determine the response.
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.13
-
-@body
-
-![Slide image 12](assets/lect15d-cell_comm_3-transduction/image_012.jpg)
-
-Native reconstruction needed: 13 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
+# Compare Second-Messenger Routes
 
 @body
 
-- A signal relayed by a signal transduction pathway may trigger an increase in calcium in the cytosol
-- Pathways leading to the release of calcium involve *inositol triphosphate (IP**~3~**)* and *diacylglycerol (DAG)* as additional second messengers
+| Signal and receptor context | Messenger change or next step |
+| --- | --- |
+| Light in a rod photoreceptor | cGMP falls |
+| Odorant in a typical olfactory neuron | cAMP rises |
+| Sweet tastant in canonical mammalian taste signaling | PLC makes IP~3~; IP~3~ promotes Ca^2+^ release |
+| Vasopressin at V2 receptor | cAMP rises |
+| Vasopressin at V1a receptor | PLC/IP~3~ pathway; intracellular Ca^2+^ rises |
 
-=== layout: one-panel
-@replaceme
+Which signal appears twice with different receptor routes? Name each route before its messenger.
 
-# Figure 11.14-1
+@speaker-notes
 
-@body
-
-![Slide image 13](assets/lect15d-cell_comm_3-transduction/image_013.jpg)
-
-Native reconstruction needed: 15 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.14-2
-
-@body
-
-![Slide image 14](assets/lect15d-cell_comm_3-transduction/image_014.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.14-3
-
-@body
-
-![Slide image 15](assets/lect15d-cell_comm_3-transduction/image_015.jpg)
-
-Native reconstruction needed: 18 positioned diagram labels.
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 16](assets/lect15d-cell_comm_3-transduction/image_016.jpg)
+This compact retrieval check replaces the legacy comparison diagram. Vasopressin is not one route: V2 signals through Gs and raises cAMP, whereas V1a uses PLC and IP~3~/Ca^2+. The canonical mammalian sweet-taste pathway is summarized here; avoid turning it into a claim about every taste receptor or organism. The olfactory row describes the typical cAMP route and does not imply every odorant receptor uses it. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Summary
+
+@body
+
+- Receptors pass information to intracellular relays, often by changing protein shape or activity.
+- Kinases add phosphate groups; phosphatases remove them. Cascades can amplify a signal and alter a target protein.
+- First messengers bind receptors. Second messengers such as cAMP, Ca^2+^, IP~3~, and DAG spread signals within cells.
+- Enzymes, pumps, and GTP hydrolysis help turn signals off.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Trace a pathway in order: signal, receptor, relay, messenger or target, response.
+- Explain what changes at each step and how the pathway can be switched off.
+- Classify a molecule by its role in the pathway, not by whether it is simply a signaling chemical.
+
+=== layout: theend
 
 # THE END

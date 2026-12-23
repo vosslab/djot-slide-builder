@@ -6,11 +6,29 @@ color-theme: genetics
 
 ## Cell Communication, Part 5: Cell Death
 
-## Chapter 11
+## Chapter 9
 
 ## Dr. Neil Voss
 
 ## March 23, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare apoptosis and necrotic cell-death patterns with autophagy, a recycling process that can support survival.
+- Explain how signaling can activate apoptosis and protect nearby cells.
+- Use developmental evidence to explain how cell death can shape an organism.
+
+@citation
+
+OpenStax, _Biology 2e_, section 9.3. See also 10.4.
+
+=== layout: section
+
+# When Does Cell Death Help?
 
 === layout: two-panels
 
@@ -25,18 +43,23 @@ color-theme: genetics
 
 @right
 
-![Slide image 1](assets/lect16b-cell_comm_5-cell_death/image_001.png)
+![A cell-like sphere with a dense red center is surrounded by scattered fragments against black](assets/lect16b-cell_comm_5-cell_death/image_001.png)
 
 === layout: one-panel
 
-# *Three Types of Cell Death*
+# *Cell-Death Terms*
 
 @body
 
-- Cell Death can be [intentional programmed cell death (PCD)]{color=orange} or [unintentional due to damage]{color=green}.
-- [Apoptosis]{color=purple} (type I cell-death) &#8211; [extracellular]{color=purple} programmed cell death (PCD)
-- [Autophagy]{color=red} (type II cell-death) &#8211; [cytoplasmic]{color=red} programmed cell death (PCD)
-- [Necrosis]{color=green} &#8211; cell that has been [badly damaged]{color=green} through external forces
+- Cell death can follow regulated processes or accidental damage.
+- In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. These labels do not make autophagy itself a death process.
+- [Apoptosis]{color=purple} (historically type I cell death) &#8211; a regulated cell-death process with characteristic cell changes
+- [Autophagy]{color=red} (historically linked with type II cell death) &#8211; cytoplasmic recycling that can support survival; it is not by itself proof of cell death
+- [Necrosis]{color=green} &#8211; a cell-death morphology that can be accidental or regulated
+
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
 
 === layout: one-panel
 
@@ -44,10 +67,41 @@ color-theme: genetics
 
 @body
 
-- [Autophagy]{color=red underline=true} (type II cell-death) &#8211; programmed cell death (PCD) that occurs in the [cytoplasm]{color=red} of the cell.
-- Large vacuoles that eat away organelles in a specific sequence prior to the destruction of the nucleus.
+- [Autophagy]{color=red underline=true} is a process in the [cytoplasm]{color=red} that recycles cell contents, including organelles, and often helps cells survive.
+- Autophagic vacuoles form as cell contents are enclosed and delivered to lysosomes for breakdown and recycling.
+- Vacuoles alone do not show that autophagy caused cell death. Autophagy-dependent cell death requires evidence that the autophagy machinery is necessary for the death.
 
-![Slide image 2](assets/lect16b-cell_comm_5-cell_death/image_002.png)
+=== layout: big-image
+
+@image
+
+![Autophagy recycles cellular material](assets/lect16b-cell_comm_5-cell_death/image_002.png)
+
+@caption
+
+Autophagy recycles cytoplasmic contents and can support cell survival.
+
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+
+=== layout: big-image
+
+@image
+
+![Autophagy encloses intracellular cargo and recycles it through lysosomes](assets/lect16b-cell_comm_5-cell_death/autophagy-evidence.drawn.svg)
+
+@caption
+
+Autophagy encloses cytoplasmic cargo for lysosomal recycling.
+
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+
+@speaker-notes
+
+Separate three claims. Vacuoles are a static observation; they do not establish ongoing autophagy flux. A change in cell death when autophagy machinery is reduced is evidence about dependence, especially when a restoration comparison supports the same interpretation. Neither vacuoles nor one perturbation alone proves the full mechanism.
 
 === layout: two-panels
 
@@ -55,20 +109,24 @@ color-theme: genetics
 
 @left
 
-![Slide image 3](assets/lect16b-cell_comm_5-cell_death/image_003.png)
+![A swelling cell ruptures and releases contents, while a phagocyte approaches the debris](assets/lect16b-cell_comm_5-cell_death/image_003.png)
 
 @right
 
-- Necrosis &#8211; cell that has been badly damaged through external forces
-- The cell undergoes swelling followed by [uncontrolled rupture]{color=green} of the cell membrane with [cell contents being expelled.]{color=green}
-  - These cell contents often then go on to cause inflammation in nearby cells
+- Necrosis describes how dying cells look. Cells often swell and their membranes rupture.
+- Released contents can trigger local inflammation.
+- This appearance can follow accidental injury or regulated death.
+
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 4](assets/lect16b-cell_comm_5-cell_death/image_004.png)
+![Electron micrographs and a feature table compare normal cells with apoptosis, autophagy, and necrosis](assets/lect16b-cell_comm_5-cell_death/image_004.png)
 
 === layout: section
 
@@ -80,33 +138,33 @@ color-theme: genetics
 
 @left
 
-![Slide image 5](assets/lect16b-cell_comm_5-cell_death/image_005.png)
+![A cell progresses through chromatin condensation, membrane blebbing, nuclear collapse, and fragment formation](assets/lect16b-cell_comm_5-cell_death/image_005.png)
 
 @right
 
-- [*Apoptosis*]{color=purple underline=true} is programmed cell death (PCD) or controlled cell suicide
-- A cell is [chopped and packaged into vesicles]{color=purple} that are digested by scavenger cells
-- Apoptosis [*prevents enzymes from leaking out*]{color=purple underline=true} of a dying cell and [*damaging neighboring cells*]{color=purple underline=true}
+- [*Apoptosis*]{color=purple underline=true} is regulated cell death: signals activate pathways that dismantle a cell in an organized way.
+- The cell breaks into [membrane-bound fragments called apoptotic bodies]{color=purple}; [scavenger cells]{color=purple} take them up and digest them.
+- Keeping cell contents enclosed until uptake [limits enzyme leakage]{color=purple underline=true} and reduces damage to nearby cells.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Apoptotic cell and apoptotic bodies](assets/lect16b-cell_comm_5-cell_death/image_006.jpg)
 
-![Slide image 6](assets/lect16b-cell_comm_5-cell_death/image_006.jpg)
+@caption
 
-- *2 &#181;m*
+Original figure scale: 2 micrometres.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Apoptotic cell and apoptotic bodies](assets/lect16b-cell_comm_5-cell_death/image_007.jpg)
 
-![Slide image 7](assets/lect16b-cell_comm_5-cell_death/image_007.jpg)
+@caption
 
-- *2 &#181;m*
+Original figure scale: 2 micrometres.
 
 === layout: one-panel
 
@@ -118,54 +176,25 @@ color-theme: genetics
 - The role of apoptosis in embryonic development was studied in _Caenorhabditis elegans_
 - In _C. elegans_, apoptosis results when proteins that &#8220;accelerate&#8221; apoptosis override those that &#8220;put the brakes&#8221; on apoptosis
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![Ced pathway without a death signal](assets/lect16b-cell_comm_5-cell_death/ced-no-death-signal.svg)
 
-![Slide image 8](assets/lect16b-cell_comm_5-cell_death/image_008.jpg)
+@caption
 
-- *Ced-9 protein (active)* *_inhibits_* *Ced-4 activity*
+No death signal: active Ced-9 inhibits Ced-4; Ced-4 and Ced-3 remain inactive.
 
-- *Mitochondrion*
+=== layout: big-image
 
-- *Receptor for death- signaling molecule*
+@image
 
-- *(a) No death signal*
+![Ced pathway with a death signal](assets/lect16b-cell_comm_5-cell_death/ced-death-signal.svg)
 
-- *Ced-4*
+@caption
 
-- *Ced-3*
-
-- *Inactive proteins*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 9](assets/lect16b-cell_comm_5-cell_death/image_009.jpg)
-
-- *(b) Death signal*
-
-- *Death- signaling molecule*
-
-- *Ced-9 (inactive)*
-
-- *Active Ced-4*
-
-- *Active Ced-3*
-
-- *Cell*
-- *forms blebs*
-
-- *Other proteases*
-
-- *Nucleases*
-
-- *Activation cascade*
+A death signal activates the Ced pathway and its downstream proteases and nucleases.
 
 === layout: one-panel
 
@@ -188,25 +217,50 @@ color-theme: genetics
 - Apoptosis evolved early in animal evolution and is essential for the development and maintenance of all animals
 - Apoptosis may be involved in some diseases (for example, Parkinson&#8217;s and Alzheimer&#8217;s); interference with apoptosis may contribute to some cancers
 
-=== layout: stacked-panels
-@replaceme
+=== layout: big-image
 
+@image
 
-@top
+![Apoptosis during digit development](assets/lect16b-cell_comm_5-cell_death/interdigital-apoptosis.svg)
 
-![Slide image 10](assets/lect16b-cell_comm_5-cell_death/image_010.jpg)
+@caption
 
-- *Interdigital tissue*
+Interdigital tissue, cells undergoing apoptosis, and separated digits; scale bar, 1 millimetre.
 
-- *1 mm*
+=== layout: one-panel
 
-- *Cells undergoing apoptosis*
+@body
 
-- *Space between digits*
+- Apoptosis is a normal part of the development of hands and feet in humans and paws in other mammals.
 
-@bottom
+=== layout: one-panel
 
-- apoptosis is a normal part of development of hands and feet in humans (and paws in other mammals)
+# Developmental Cell Death: Read the Evidence
+
+@body
+
+- *Observe:* The images show tissue between developing digits, cells undergoing apoptosis, and separated digits.
+- *Commit individually - 2 minutes:* On paper, write one claim about how apoptosis contributes to digit development. Cite one visible observation and state one conclusion these images alone cannot establish.
+- *Compare and revise - 3 minutes:* Explain your evidence to a partner, then revise or defend your claim in a second sentence. Commit first so your reasoning is visible before discussion.
+
+@speaker-notes
+
+Pause for individual writing before pairing. Listen for claims that the pictures identify a specific signal or prove the entire developmental mechanism. Ask students to separate the visible sequence from the broader signaling explanation.
+
+=== layout: one-panel
+
+# Feedback: What the Developmental Images Support
+
+@body
+
+- *Supported claim:* Apoptosis removes cells in the tissue between developing digits, helping the digits separate.
+- *Evidence:* The sequence shows interdigital tissue, cells undergoing apoptosis, and a later space between digits.
+- *Limit:* The images do not identify the signal or pathway that initiates cell death. OpenStax describes a cell-signaling mechanism, but this image sequence alone does not test that mechanism.
+- *Revise:* Keep the claim about the role of apoptosis; do not name an unshown trigger.
+
+@speaker-notes
+
+Connect the evidence to the developmental example in OpenStax section 9.3. Emphasize that a useful biological claim can be well supported while remaining narrower than the full mechanism.
 
 === layout: multiple-choice
 
@@ -241,7 +295,7 @@ One of the important outcomes of apoptosis is protection of neighboring cells. W
 
 === layout: section
 
-# Chapter 11 Summary
+# OpenStax Chapter 9 Summary
 
 === layout: one-panel
 
@@ -285,7 +339,7 @@ Which of the following best describes a signal transduction pathway?
 
 @body
 
-![Slide image 11](assets/lect16b-cell_comm_5-cell_death/image_011.jpg)
+![A membrane protein is followed by numbered red markers beside branching blue proteins and arrows leading to a yellow box](assets/lect16b-cell_comm_5-cell_death/image_011.jpg)
 
 === layout: multiple-choice
 
@@ -349,6 +403,30 @@ Which type of cell signaling involves the release of signaling molecules, known 
 [Answer\: E]{color=red}
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Cell Death: Summary
+
+@body
+
+- Apoptosis is regulated cell death that can remove damaged, unnecessary, or potentially dangerous cells while limiting damage to neighboring cells.
+- Signaling and internal checkpoints can initiate apoptosis; caspases carry out much of the dismantling.
+- During development, apoptosis removes cells between forming digits. Necrosis often includes cell swelling and membrane rupture, but it can be accidental or regulated.
+- Autophagy recycles cell contents and often supports survival. Call cell death autophagy-dependent only when the death requires autophagy machinery.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Ask what evidence distinguishes regulated apoptosis from cell death after injury.
+- Connect cell death to its signal, cellular changes, and effects on neighboring cells.
+- In developmental examples, distinguish the observed role of apoptosis from an untested molecular trigger.
+
+=== layout: theend
 
 # THE END

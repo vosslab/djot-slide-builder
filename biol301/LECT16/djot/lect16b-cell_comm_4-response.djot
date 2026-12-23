@@ -6,22 +6,47 @@ color-theme: genetics
 
 ## Cell Communication, Part 4: Response
 
-## Chapter 11
+## Chapter 9
 
 ## Dr. Neil Voss
 
 ## March 23, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Compare gene regulation and cytoplasmic enzyme regulation as cellular responses to signals.
+- Trace how a signaling cascade can amplify one signal into a large response.
+- Explain why the same signal can produce different responses in different cells.
+- Identify how a cell terminates a signaling response.
+
+@citation
+
+OpenStax, _Biology 2e_, section 9.3.
+
 === layout: section
 
 # Step 3\: Response
 
-=== layout: one-panel
+=== layout: two-panels
 
+# *One Signal, Several Possible Outcomes*
 
-@body
+@left
 
-![Slide image 1](assets/lect16b-cell_comm_4-response/image_001.jpg)
+![Possible cell responses to signaling](assets/lect16b-cell_comm_4-response/image_001.jpg)
+
+@right
+
+- A cell can survive, divide, differentiate, or die in response to signals.
+- Before we study the pathway, write on paper one factor besides the signal molecule that could affect the outcome.
+- Keep your first answer so you can see whether pathway evidence changes your prediction.
+
+@speaker-notes
+Give students 20 seconds to write independently. Invite two different factors. Clarify that this image previews several response types; programmed cell death is developed in the companion Cell Death deck.
 
 === layout: one-panel
 
@@ -37,164 +62,89 @@ color-theme: genetics
   - Some pathways regulate the [*activity of enzymes*]{underline=true}
   - Some pathways tell the [*cell to die*]{underline=true}
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 11.15
+@image
 
-@body
+![Signal reception, transduction, and nuclear response](assets/lect16b-cell_comm_4-response/response-figure-overview.svg)
 
-![Slide image 2](assets/lect16b-cell_comm_4-response/image_002.jpg)
+@caption
 
-Native reconstruction needed: 14 positioned diagram labels.
+One pathway can activate a transcription factor and change gene expression.
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 11.15a
+@image
 
-@body
+![Signal reception and cytoplasmic transduction](assets/lect16b-cell_comm_4-response/response-figure-reception.svg)
 
-![Slide image 3](assets/lect16b-cell_comm_4-response/image_003.jpg)
+@caption
 
-- *Growth factor*
+Reception activates a relay cascade that carries the signal toward the nucleus.
 
-- *Receptor*
+=== layout: big-image
 
-- *Phospho- rylation cascade*
+@image
 
-- *Reception*
+![Nuclear response to signal transduction](assets/lect16b-cell_comm_4-response/response-figure-nuclear.svg)
 
-- *Transduction*
+@caption
 
-- *NUCLEUS*
+An activated transcription factor can regulate a gene and its mRNA production.
 
-- *CYTOPLASM*
+=== layout: big-image
 
-- *Inactive transcription factor*
+@image
 
-=== layout: one-panel
-@replaceme
+![Signal reception, transduction, and nuclear response](assets/lect16b-cell_comm_4-response/response-figure-overview.svg)
 
-# Figure 11.15b
+@caption
 
-@body
+One pathway can activate a transcription factor and change gene expression.
 
-![Slide image 4](assets/lect16b-cell_comm_4-response/image_004.jpg)
+=== layout: big-image
 
-- *NUCLEUS*
+@image
 
-- *CYTOPLASM*
+![Epinephrine reception and glycogen breakdown](assets/lect16b-cell_comm_4-response/response-figure-epinephrine-response.svg)
 
-- *Phospho- rylation cascade*
+@caption
 
-- *Transduction*
+One epinephrine-bound receptor can trigger breakdown of glycogen into many glucose 1-phosphate molecules.
 
-- *Inactive transcription factor*
+=== layout: big-image
 
-- *Active transcription factor*
+@image
 
-- *Response*
+![Epinephrine signaling through cAMP](assets/lect16b-cell_comm_4-response/response-figure-camp-transduction.svg)
 
-- *DNA*
+@caption
 
-- *P*
+Activated G proteins and adenylyl cyclase lead to many cAMP molecules and activate protein kinase A.
 
-- *Gene*
+=== layout: big-image
 
-- *mRNA*
+@image
 
-=== layout: one-panel
-@replaceme
+![Epinephrine cascade activates glycogen phosphorylase](assets/lect16b-cell_comm_4-response/response-figure-cascade.svg)
 
-# Figure 11.15
+@caption
 
-@body
+Successive kinase activation amplifies the signal and produces many active glycogen phosphorylase molecules.
 
-![Slide image 4](assets/lect16b-cell_comm_4-response/image_002.jpg)
+=== layout: big-image
 
-Native reconstruction needed: 14 positioned diagram labels.
+@image
 
-=== layout: one-panel
-@replaceme
+![Yeast cell-shape comparison: wild type, no Fus3, and no formin](assets/lect16b-cell_comm_4-response/yeast-actin-shape-comparison.svg)
 
-# Figure 11.16a
+@caption
 
-@body
+Left to right: wild type with shmoos, no Fus3, no formin. What links signaling to actin-driven cell-shape change?
 
-![Slide image 5](assets/lect16b-cell_comm_4-response/image_005.jpg)
+@speaker-notes
 
-- *Reception*
-
-- *Glycogen*
-
-- *Response*
-
-- *Glucose 1-phosphate (10**^8^* *molecules)*
-
-- *Binding of epinephrine to G protein-coupled receptor (1 molecule)*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.16b
-
-@body
-
-![Slide image 6](assets/lect16b-cell_comm_4-response/image_006.jpg)
-
-- *Transduction*
-
-- *Inactive G protein*
-
-- *Active G protein (10**^2^* *molecules)*
-
-- *Inactive adenylyl cyclase*
-
-- *Active adenylyl cyclase (10**^2^**)*
-
-- *ATP*
-
-- *Cyclic AMP (10**^4^**)*
-
-- *Inactive protein kinase A*
-
-- *Active protein kinase A (10**^4^**)*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 11.16c
-
-@body
-
-![Slide image 7](assets/lect16b-cell_comm_4-response/image_007.jpg)
-
-- *Inactive phosphorylase kinase*
-
-- *Active phosphorylase kinase (10**^5^**)*
-
-- *Active glycogen phosphorylase (10**^6^**)*
-
-- *Inactive glycogen phosphorylase*
-
-- *Cyclic AMP (10**^4^**)*
-
-- *Inactive protein kinase A*
-
-- *Active protein kinase A (10**^4^**)*
-
-- *Transduction*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect16b-cell_comm_4-response/image_008.jpg)
-
-Native reconstruction needed: 33 positioned diagram labels.
+The cropped micrographs compare wild-type yeast with shmoos, a Fus3 mutant, and a formin mutant. Use them as evidence that surface signaling can change cell shape: the relay activates Fus3, which activates formin and actin-microfilament growth. Keep this conceptual; do not add experimental procedures. The source images and &#169; 2011 Pearson credit are retained in the figure component.
 
 === layout: one-panel
 
@@ -206,7 +156,7 @@ Native reconstruction needed: 33 positioned diagram labels.
   - Amplifying the signal (and thus the response)
   - Contributing to the specificity of the response
 
-![Slide image 9](assets/lect16b-cell_comm_4-response/image_009.png)
+![Three enzymes convert a starting molecule through intermediates into a final product](assets/lect16b-cell_comm_4-response/image_009.png)
 
 === layout: one-panel
 
@@ -214,8 +164,35 @@ Native reconstruction needed: 33 positioned diagram labels.
 
 @body
 
-- Enzyme cascades amplify the cell&#8217;s response
+- Enzyme cascades amplify the cell's response
 - At each step, the number of activated products is much greater than in the preceding step
+
+=== layout: one-panel
+
+# *Commit: Where Does Amplification Occur?*
+
+@body
+
+- In the epinephrine pathway, one ligand-bound receptor can lead to about 100 million glucose 1-phosphate molecules.
+- On paper, name one step that could increase the number of activated molecules. Explain what is being copied or activated.
+- Write for 30 seconds before comparing with a partner for 45 seconds. Keep your first answer so you can check how feedback changes your reasoning; add one revision.
+
+@speaker-notes
+Students should commit to a mechanism, not just repeat the large final number. Ask pairs to point to the first step where one active molecule affects multiple targets. The next slide gives feedback before the existing review questions.
+
+=== layout: one-panel
+
+# *Feedback: Cascades Multiply the Effect*
+
+@body
+
+- One active enzyme can modify many substrate molecules before it is inactivated.
+- Those products can activate many molecules at the next step, so amplification can recur through a cascade.
+- In this example, one receptor-bound epinephrine molecule is associated with about 100 million glucose 1-phosphate molecules at the response end.
+- The number summarizes amplification across the pathway; no single step makes all 100 million at once.
+
+@speaker-notes
+Have students revise one sentence to name a step and explain its many-target action. Reinforce that amplification is repeated catalytic action through a cascade, not a larger ligand molecule.
 
 === layout: multiple-choice
 
@@ -226,12 +203,12 @@ In reactions mediated by protein kinases, what does phosphorylation of successiv
 - A. make functional ATP
 - B. change a protein from its inactive to its active form
 - C. change a protein from its active to its inactive form
-- D. alter the permeability of the cell&#8217;s membranes
-- E. produce an increase in the cell&#8217;s store of inorganic phosphates
+- D. alter the permeability of the cell's membranes
+- E. produce an increase in the cell's store of inorganic phosphates
 
 @answer
 
-[Answer\: B]{color=red}
+[*Answer: B*]{color=red}
 
 === layout: multiple-choice
 
@@ -247,7 +224,7 @@ Which of the following is an example of signal amplification?
 
 @answer
 
-[Answer\: B]{color=red}
+[*Answer: B*]{color=red}
 
 === layout: one-panel
 
@@ -258,62 +235,59 @@ Which of the following is an example of signal amplification?
 - Different kinds of cells have different collections of proteins
 - These different proteins allow cells to detect and respond to different signals
 - Even the [*same signal can have different effects*]{underline=true} in cells with different proteins and pathways
-- Pathway branching and &#8220;cross-talk&#8221; further help the cell coordinate incoming signals
+- Pathway branching and "cross-talk" further help the cell coordinate incoming signals
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.17a
+# *Apply: Same Signal, Different Cell*
 
 @body
 
-![Slide image 10](assets/lect16b-cell_comm_4-response/image_010.jpg)
+- Two cell types receive the same signal. Cell A has the matching receptor and a pathway that activates enzyme X; Cell B has the matching receptor and a pathway that activates transcription factor Y.
+- On paper, predict one different response each cell could produce. State which cell proteins make the outcomes differ.
+- Write for 30 seconds before comparing with a partner for 45 seconds. Keep your first prediction so you can check whether pathway evidence changes it; revise if your partner identifies a protein difference you missed.
 
-- *Signaling molecule*
-
-- *Receptor*
-
-- *Relay mole-*
-- *cules*
-
-- *Response 1*
-
-- *Response 2*
-
-- *Response 3*
-
-- *Cell A\: Pathway leads to a single response.*
-
-- *Cell B\: Pathway  branches, leading to two responses.*
+@speaker-notes
+Treat this as a model application, not a claim that every cell has these exact pathways. Accept distinct outcomes only when students connect them to the different proteins or pathway targets. Invite a student to connect the explanation to the opening prediction.
 
 === layout: one-panel
-@replaceme
 
-# Figure 11.17b
+# *Feedback: Different Proteins, Different Outcomes*
 
 @body
 
-![Slide image 11](assets/lect16b-cell_comm_4-response/image_011.jpg)
+- Cell A can respond through enzyme X, while Cell B can respond through transcription factor Y.
+- The same signal can lead to different outcomes because each cell has different pathway proteins and targets.
+- A strong explanation names a response and links it to the cell's different pathway protein.
 
-- *Response 4*
+@speaker-notes
+Ask students to revise one sentence using the pathway difference as evidence. These are possible model outcomes, not a claim about a specific named cell type.
 
-- *Response 5*
+=== layout: big-image
 
-- *Cell C\: Cross-talk occurs between two pathways.*
+@image
 
-- *Cell D\: Different receptor leads to a  different response.*
+![Single and branched signaling pathways](assets/lect16b-cell_comm_4-response/response-figure-branching.svg)
 
-- *Activation or inhibition*
+@caption
+
+One pathway can yield one response or branch to distinct responses.
+
+=== layout: big-image
+
+@image
+
+![Pathway cross-talk and receptor-specific responses](assets/lect16b-cell_comm_4-response/response-figure-crosstalk.svg)
+
+@caption
+
+Pathway interactions and receptor differences can change cellular responses.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-- *Figure 14-2B*
-
-![Slide image 12](assets/lect16b-cell_comm_4-response/image_012.jpg)
+![Different ways cell signals can be integrated](assets/lect16b-cell_comm_4-response/image_012.jpg)
 
 === layout: two-panels
 
@@ -326,60 +300,50 @@ Which of the following is an example of signal amplification?
 
 @right
 
-![Slide image 13](assets/lect16b-cell_comm_4-response/image_013.png)
+![Three blue relay proteins are held together along one pink scaffold protein](assets/lect16b-cell_comm_4-response/image_013.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 11.18
+@image
 
-@body
+![Scaffolding proteins group signaling proteins](assets/lect16b-cell_comm_4-response/response-figure-scaffold.svg)
 
-![Slide image 14](assets/lect16b-cell_comm_4-response/image_014.jpg)
+@caption
 
-- *Signaling molecule*
+A scaffold can bring pathway proteins together near an activated receptor.
 
-- *Receptor*
+=== layout: two-panels
 
-- *Scaffolding protein*
+# *Map the Signal in 60 Seconds*
 
-- *Plasma membrane*
+@left
 
-- *Three different protein kinases*
+![An orange molecule approaches a membrane protein, followed by intracellular shapes and an endpoint; three boxes are blank](assets/lect16b-cell_comm_4-response/image_015.jpg)
 
-=== layout: one-panel
-@replaceme
+@right
 
-# *Indicate where each of the labels should appear in the figure.*
+- In the three boxes, write *reception*, *transduction*, and *response*.
+- Then point to the four features: signaling molecule, receptor, relay molecules, and activation of cellular response.
+- Work solo for 45 seconds. Use 15 seconds to check one link with a partner or revise it solo.
 
-@body
+@speaker-notes
+Give students 45 seconds to label the three boxes and point to all four features independently. For the final 15 seconds, have them check one link with a partner or revise it solo. Reception belongs at ligand binding to the receptor at the membrane; transduction covers the intracellular relay molecules; response is the activation of cellular response at the endpoint. Then reveal the next overview slide, which labels the diagram.
 
-![Slide image 15](assets/lect16b-cell_comm_4-response/image_015.jpg)
+=== layout: big-image
 
-  - 1. Receptor
-  - 2. Relay molecules
-  - 3. Transduction
-  - 4. Activation of cellular response
+@image
 
-  - 5. Signaling molecule
-  - 6. Response
-  - 7. Reception
+![Reception, transduction, and response overview](assets/lect16b-cell_comm_4-response/response-stages-overview.svg)
 
-=== layout: one-panel
-@replaceme
+@caption
 
-# Figure 11.6-3
-
-@body
-
-![Slide image 16](assets/lect16b-cell_comm_4-response/image_016.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+The ligand binds its receptor at the membrane. Relay proteins carry the message to the target that produces the response.
 
 === layout: title-only
-@replaceme
 
-# [*Signal Molecules*]{color=#D1300D}  *What would happen to a cell whose receptors remain bound to the signal molecule(s)?*
+# Signal Molecules
+
+What would happen to a cell whose receptors remain bound to the signal molecule(s)?
 
 === layout: one-panel
 
@@ -390,7 +354,47 @@ Native reconstruction needed: 16 positioned diagram labels.
 - [*Inactivation mechanisms*]{underline=true} are an essential aspect of cell signaling
 - When signal molecules leave the receptor, the receptor reverts to its inactive state
 
+=== layout: one-panel
+
+# *Feedback: Termination Requires Reversal or Removal*
+
+@body
+
+- If a receptor remains occupied, that receptor can continue signaling; the response may persist.
+- A cell can end a signal by removing or degrading the ligand, or by reversing intracellular changes such as phosphorylation.
+- For the epinephrine pathway, cAMP breakdown and phosphate removal help return pathway components toward inactive states.
+- Different signals use different shutoff mechanisms; stopping the response is part of controlling it.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# *Responses Depend on the Pathway*
+
+@body
+
+- Signals can change gene expression or regulate enzymes in the cytoplasm.
+- Enzyme cascades amplify a signal because active enzymes can act on many target molecules.
+- Cell protein collections and pathway connections help determine which response follows a signal.
+- Signal termination prevents a response from continuing after its useful period.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Trace the signal from receptor through transduction to a cellular response.
+- Explain amplification by describing how one active molecule affects many targets at successive steps.
+- Predict different cell responses from differences in receptors, relay proteins, and target proteins.
+- Name a mechanism that can stop signaling.
+
+=== layout: theend
 
 # THE END

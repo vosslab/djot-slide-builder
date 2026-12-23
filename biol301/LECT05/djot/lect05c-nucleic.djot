@@ -6,15 +6,36 @@ color-theme: genetics
 
 ## Nucleic Acids
 
-## Chapter 5
+## Chapter 3
 
 ## Dr. Neil Voss
 
 ## February 2, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+By the end of this lecture, you should be able to:
+
+- Distinguish a nitrogenous base, nucleoside, nucleotide, and polynucleotide.
+- Identify the sugar and bases used in DNA and RNA.
+- Describe how nucleotide parts connect and identify a strand's 5' and 3' ends.
+- Explain how DNA and RNA support the flow of genetic information.
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.5.
+
+=== layout: section
+
+# Nucleic Acids Carry Information
+
 === layout: one-panel
 
-# *The Roles of Nucleic Acids*
+# The Roles Of Nucleic Acids
 
 @body
 
@@ -30,84 +51,64 @@ color-theme: genetics
 
 @body
 
-![Slide image 1](assets/lect05c-nucleic/image_001.png)
+![Central dogma diagram: DNA replication, transcription to RNA, and translation to protein](assets/lect05c-nucleic/image_001.png)
+
+=== layout: two-panels
+
+# Step 1: A Gene Directs RNA Synthesis
+
+@left
+
+![DNA in a eukaryotic nucleus and an mRNA transcript being produced](assets/lect05c-nucleic/image_002.jpg)
+
+@right
+
+- DNA remains in the *nucleus*.
+- *1. Transcription* produces *mRNA* from a gene.
+- This mRNA appears again as it moves to the cytoplasm and directs protein synthesis.
+
+=== layout: two-panels
+
+# Step 2: mRNA Moves To The Cytoplasm
+
+@left
+
+![mRNA moving through the nuclear envelope into the cytoplasm](assets/lect05c-nucleic/image_003.jpg)
+
+@right
+
+- *1. Transcription* produces mRNA in the nucleus.
+- *2. Movement* carries mRNA into the *cytoplasm*.
+- DNA stays in the nucleus while the message travels.
+
+=== layout: two-panels
+
+# Step 3: mRNA Directs Protein Synthesis
+
+@left
+
+![mRNA at a ribosome as a polypeptide is assembled from amino acids](assets/lect05c-nucleic/image_004.jpg)
+
+@right
+
+- DNA remains in the nucleus.
+- *1. Synthesis of mRNA* is transcription; the mRNA is made in the nucleus.
+- *2. Movement of mRNA* into the cytoplasm carries the message to a ribosome.
+- *3. Synthesis of protein* uses amino acids to make a polypeptide.
 
 === layout: one-panel
-@replaceme
 
-# Figure 5.23-1
+# Gene Expression Moves Information
 
 @body
 
-![Slide image 2](assets/lect05c-nucleic/image_002.jpg)
-
-- *DNA*
-
-- *1*
-
-- *mRNA*
-
-- *Synthesis of*
-- *mRNA*
-
-- *NUCLEUS*
-
-- *CYTOPLASM*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 5.23-2
-
-@body
-
-![Slide image 3](assets/lect05c-nucleic/image_003.jpg)
-
-- *DNA*
-
-- *1*
-
-- *mRNA*
-
-- *Synthesis of*
-- *mRNA*
-
-- *2*
-
-- *Movement of*
-- *mRNA into*
-- *cytoplasm*
-
-- *NUCLEUS*
-
-- *CYTOPLASM*
-
-- *mRNA*
-
-=== layout: one-panel
-@replaceme
-
-# Figure 5.23-3
-
-@body
-
-![Slide image 4](assets/lect05c-nucleic/image_004.jpg)
-
-Native reconstruction needed: 14 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-- Each gene along a DNA molecule directs synthesis of a messenger RNA (mRNA)
-- The mRNA molecule interacts with the cell&#8217;s protein-synthesizing machinery to direct production of a polypeptide
-- The flow of genetic information can be summarized as DNA &#8594; RNA &#8594; protein
+- Each gene along a DNA molecule directs synthesis of a messenger RNA (mRNA).
+- The mRNA interacts with the cell's protein-synthesizing machinery to direct production of a polypeptide.
+- The flow of genetic information can be summarized as *DNA -> RNA -> protein*.
 
 === layout: one-panel
 
-# *The Components of Nucleic Acids*
+# The Components Of Nucleic Acids
 
 @body
 
@@ -118,40 +119,73 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 === layout: one-panel
 
-# *Nucleic Terminology*
+# Nucleic Terminology
 
 @body
 
-- Nucleobase (Nitrogenous bases)
-- Nucleoside
-- Nucleotide
-- Nucleic acids
-- Polynucleotide
+A nucleobase joins a sugar to form a nucleoside; adding phosphate makes a nucleotide. Linked nucleotides form a polynucleotide, or nucleic acid.
 
 === layout: one-panel
-@replaceme
 
-# *Nucleotide Monomers*
+# Nucleotide Monomers
 
 @body
 
-- Nucleoside = nitrogenous base + sugar
+- Nucleoside = nitrogenous base + sugar; nucleotide = nucleoside + phosphate group.
 - There are two families of nitrogenous bases
-  - *Pyrimidines* (cytosine, thymine, and uracil) have a single six-membered ring
-  - *Purines* (adenine and guanine) have a six-membered ring fused to a five-membered ring
-- In DNA, the sugar is *deoxyribose*; in RNA, the sugar is *ribose*
-- Nucleotide = nucleoside + phosphate group
+  - *Pyrimidines* (cytosine, thymine, and uracil) have one six-membered ring.
+  - *Purines* (adenine and guanine) have two fused rings.
+- DNA uses *deoxyribose*; RNA uses *ribose*.
 
 === layout: one-panel
-@replaceme
 
-# *Nucleotides*
+# Audit Four Nucleotide Labels
 
 @body
 
-![Slide image 5](assets/lect05c-nucleic/image_005.jpg)
+Match each clue to its label: *purine*, *pyrimidine*, *nucleoside*, or *nucleotide*.
 
-- (D-ribose in &#946;-furanose form)
+- Adenine
+- Uracil
+- A nitrogenous base attached to a sugar
+- A base and sugar with one or more phosphate groups
+
+1. Write all four matches on paper or type them. *Commit in 60 seconds* before discussion so your first answer shows what feature you used.
+2. Compare reasoning with a partner for 60 seconds.
+3. Revise one answer or add a one-sentence explanation in 30 seconds.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Take the first responses before inviting pairs to discuss. Listen for ring-count reasoning on the bases and whether students use phosphate to distinguish the final two clues.
+
+=== layout: one-panel
+
+# Feedback: Identify The Parts In Each Clue
+
+@body
+
+- *Adenine -> purine:* adenine has two fused rings.
+- *Uracil -> pyrimidine:* uracil has one six-membered ring.
+- *Base + sugar -> nucleoside.*
+- *Base + sugar + phosphate -> nucleotide.* A nucleotide can have more than one phosphate group.
+
+Likely error: calling a base + sugar a nucleotide. Add phosphate to make the nucleotide.
+
+=== layout: two-panels
+
+# Ribose Is A Pentose Sugar
+
+@left
+
+![Ribose nucleotide components with phosphate, a pentose sugar, and a purine or pyrimidine base](assets/lect05c-nucleic/image_005.jpg)
+
+@right
+
+- D-ribose in beta-furanose form.
 
 === layout: multiple-choice
 
@@ -166,224 +200,261 @@ How does RNA differ from DNA?
 
 @answer
 
-[Answer\: C]{color=red}
+[Answer: C]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# Figure 5.24b
-
-@body
-
-![Slide image 6](assets/lect05c-nucleic/image_006.jpg)
-
-- *(c) Nucleoside components*
-
-- *Adenine (A)*
-
-- *Guanine (G)*
-
-- *Purines*
-
-- *Thymine*
-- [*(T, in DNA)*]{color=#0093C5}
-
-- *Uracil*
-- [*(U, in RNA)*]{color=#E71924}
-
-- *Cytosine*
-- *(C)*
-
-- *NITROGENOUS BASES*
-
-- *Pyrimidines*
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 7](assets/lect05c-nucleic/image_007.jpg)
-
-- [&#8220;Purines \: 2 rings&#8221; (try saying it with a funny accent)]{color=#333399}
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 8](assets/lect05c-nucleic/image_008.jpg)
-
-- [pYrimidines \: cYtosine, thYmine, uracYl (!)]{color=#333399}
-
-=== layout: one-panel
-@replaceme
-
-# Figure 5.24c
-
-@body
-
-![Slide image 9](assets/lect05c-nucleic/image_009.jpg)
-
-- *(c) Nucleoside components*
-
-- [*Deoxyribose*]{color=#0093C5}
-- [*(in DNA)*]{color=#0093C5}
-
-- [*Ribose (in RNA)*]{color=#E71924}
-
-- *SUGARS*
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 10](assets/lect05c-nucleic/image_010.jpg)
-
-=== layout: one-panel
-@replaceme
-
-# *It's confusing sometimes...*
-
-@body
-
-![Slide image 11](assets/lect05c-nucleic/image_011.jpg)
-
-=== layout: one-plus-two-panels
-@replaceme
-
-# *Other Uses for Nucleotides*
+# Five Nitrogenous Bases Fit Two Families
 
 @left
 
-- Modified bases\: unique to some phyla (vertebrates, bacteria, plants, etc) or
-- Used to alter chemical reactivity of nucleic acids
-- Energy transfer molecules\: ATP, GTP
-- Enzyme cofactors\: biotin, FAD, NAD
-- Secondary messengers, in cell signaling\: cAMP
+![Molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/image_006.jpg)
+
+@right
+
+- *Purines:* adenine (A) and guanine (G), with two fused rings.
+- *Pyrimidines:* cytosine (C), thymine (T, in DNA), and uracil (U, in RNA), each with one ring.
+
+
+=== layout: two-panels
+
+# Purines: Two Rings
+
+@left
+
+![Adenine and guanine, the two purine bases with two fused rings](assets/lect05c-nucleic/image_007.jpg)
+
+@right
+
+- ["Purines: 2 rings" (try saying it with a funny accent)]{color=#333399}
+
+=== layout: two-panels
+
+# Pyrimidines: Cytosine, Thymine, Uracil
+
+@left
+
+![Cytosine, thymine, and uracil, the three single-ring pyrimidine bases](assets/lect05c-nucleic/image_008.jpg)
+
+@right
+
+- [pYrimidines: cYtosine, thYmine, uracYl (!)]{color=#333399}
+
+=== layout: two-panels
+
+# Two Sugars Differ At Carbon 2'
+
+@left
+
+![Deoxyribose and ribose sugar structures differing at carbon 2-prime](assets/lect05c-nucleic/image_009.jpg)
+
+@right
+
+- The left sugar is DNA's deoxyribose: at 2', it has H.
+- The right sugar is RNA's ribose: at 2', it has OH.
+- Ribose has one more oxygen atom than deoxyribose.
+- A nucleoside is a nitrogenous base joined to a sugar.
+
+=== layout: one-panel
+
+# Ten Sugars: How Many Extra O Atoms?
+
+@body
+
+![Ribose on the left has OH at carbon 2-prime. Deoxyribose on the right has H there.](assets/lect05c-nucleic/image_010.jpg)
+
+@speaker-notes
+
+The sugars switched sides. Ask everyone to compare ten free ribose molecules with ten free deoxyribose molecules. Write which set has more oxygen atoms and by how many. Point to the group that explains the count. Each ribose has one extra oxygen at carbon 2-prime, so ten riboses have ten extra oxygen atoms.
+
+=== layout: one-panel
+
+@body
+
+{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=0.82,1.47,1.61,0.6}
+| *Base* | *Nucleoside* | *Nucleotide* | *Chain* |
+| Adenine | Adenosine | Adenylate | RNA |
+| Adenine | Deoxyadenosine | Deoxyadenylate | DNA |
+| Guanine | Guanosine | Guanylate | RNA |
+| Guanine | Deoxyguanosine | Deoxyguanylate | DNA |
+| Cytosine | Cytidine | Cytidylate | RNA |
+| Cytosine | Deoxycytidine | Deoxycytidylate | DNA |
+| Thymine | Thymidine | Thymidylate | DNA |
+| Uracil | Uridine | Uridylate | RNA |
+
+@speaker-notes
+
+Base, nucleoside, or nucleotide? Ask what changes across each row: the base stays the same while the sugar determines the nucleoside and nucleotide names, and the chain identifies RNA or DNA. These nucleotide names use the monophosphate convention: base + sugar + one phosphate group. Adenine and guanine are purines; cytosine, thymine, and uracil are pyrimidines. For thymine, deoxythymidine and deoxythymidylate are optional synonyms for thymidine and thymidylate.
+
+=== layout: one-plus-two-panels
+
+# Other Uses For Nucleotides
+
+@left
+
+- Modified bases vary by phylum and can alter nucleic-acid reactivity or meaning.
+- ATP and GTP transfer energy.
+- NAD and FAD are nucleotide cofactors. Biotin is a cofactor without a nucleotide.
+- cAMP is a second messenger.
 
 @top-right
 
-![Slide image 12](assets/lect05c-nucleic/image_012.jpg)
+![Magenta groups mark changes at adenine N6, guanine N2, and cytosine C5](assets/lect05c-nucleic/modified-bases.drawn.svg)
 
 @bottom-right
 
-![Slide image 13](assets/lect05c-nucleic/image_013.jpg)
+![ATP has adenine attached to ribose and three phosphate groups labeled alpha, beta and gamma.](assets/lect05c-nucleic/openstax-atp-figure-6-13.jpg)
+
+@citation
+
+ATP: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Ask students to identify ATP in the bottom structure by its two fused adenine rings, five-carbon ribose sugar, and three phosphate groups. Trace the phosphate chain to ribose's 5' carbon.
+
+Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and hydroxymethyl on 5-hydroxymethylcytosine.
 
 === layout: section
 
-# *Polymer Structure*
+# Polymer Structure
+
+=== layout: two-panels
+
+# A Nucleotide Chain Has A Direction
+
+@left
+
+![Unlabeled polynucleotide strand and nucleotide detail](assets/lect05c-nucleic/image_014.jpg)
+
+@right
+
+- Trace the unlabeled strand's sugar-phosphate backbone to the free hydroxyl. Point to that end and record whether it is 3' or 5'. 20 seconds.
+- The chain has a sugar-phosphate backbone with bases attached; each nucleotide includes a sugar, base, and phosphate group.
+
+=== layout: big-image
+
+@image
+
+![OpenStax diagram of nucleotide components, five-carbon sugar positions, and DNA and RNA bases](assets/lect05c-nucleic/openstax-3-31.jpg)
+
+@caption
+
+In the previous strand, the free hydroxyl marks the 3' end. The phosphate marks the 5' end. In this nucleotide, the base binds at 1' and phosphate at 5'.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate links to a 3' hydroxyl, releasing two phosphates as pyrophosphate, not water.
+
 
 === layout: one-panel
-@replaceme
 
-# Figure 5.24a
+# Nucleotide Polymers
 
 @body
 
-![Slide image 14](assets/lect05c-nucleic/image_014.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+- Nucleotides link together to build a polynucleotide.
+- A *phosphodiester linkage* connects the sugar of one nucleotide to the sugar of the next through a phosphate group.
+- These links create a sugar-phosphate backbone with nitrogenous bases as appendages.
+- The sequence of bases along a DNA or mRNA polymer is specific to each gene.
 
 === layout: one-panel
-
-# *Nucleotide Polymers*
 
 @body
 
-- Nucleotides are linked together to build a polynucleotide
-- Adjacent nucleotides are joined by a phosphodiester linkage, which consists of a phosphate group that links the sugars of two nucleotides
-- These links create a backbone of sugar-phosphate units with nitrogenous bases as appendages
-- The sequence of bases along a DNA or mRNA polymer is unique for each gene
+![Diagram of a sugar-phosphate backbone with outward-facing base labels](assets/lect05c-nucleic/image_015.jpg)
 
 === layout: one-panel
-
-
-@body
-
-![Slide image 15](assets/lect05c-nucleic/image_015.jpg)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 16](assets/lect05c-nucleic/image_016.jpg)
-
-=== layout: one-panel
-
-
-@body
-
-![Slide image 17](assets/lect05c-nucleic/image_017.jpg)
-
-=== layout: one-panel
-
-# *The Structures of DNA and RNA Molecules*
-
-@body
-
-- DNA molecules have two polynucleotides spiraling around an imaginary axis, forming a *double helix*
-- The backbones run in opposite 5&#61602; &#8594; 3&#61602; directions from each other, an arrangement referred to as *antiparallel*
-- One DNA molecule includes many genes
-
-=== layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 17](assets/lect05c-nucleic/image_017.jpg)
-
-- Anti-parallel
+![Guanine-cytosine and adenine-thymine base pairs joined by hydrogen bonds](assets/lect05c-nucleic/image_016.jpg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- RNA, in contrast to DNA, is single stranded
-- Complementary pairing can also occur between two RNA molecules or between parts of the same molecule
-- In RNA, thymine is replaced by uracil (U) so A and U pair
-- While DNA always exists as a double helix, RNA molecules are more variable in form
+![Antiparallel DNA strands with paired bases](assets/lect05c-nucleic/image_017.jpg)
+
 
 === layout: one-panel
-@replaceme
 
+# The Structures Of DNA And RNA Molecules
 
 @body
 
-![Slide image 18](assets/lect05c-nucleic/image_018.jpg)
+- DNA has two polynucleotide strands spiraling around an imaginary axis to form a *double helix*.
+- The backbones run in opposite 5' to 3' directions, an arrangement called *antiparallel*.
+- One DNA molecule includes many genes.
 
-- *5&prime;*
+=== layout: two-panels
 
-- *3&prime;*
+# Antiparallel Means Opposite Directions
 
-- *3&prime;*
+@left
 
-- *5&prime;*
+![Antiparallel DNA strands with paired bases](assets/lect05c-nucleic/image_017.jpg)
 
-- *(a) DNA*
+@right
 
-- *Base pair joined*
-- *by hydrogen bonding*
+- The two strands point in opposite 5' to 3' directions.
 
-- *(b) Transfer RNA*
 
-- *Sugar-phosphate*
-- *backbones*
+=== layout: one-panel
 
-- *Hydrogen bonds*
+# RNA Can Pair And Fold
 
-- *Base pair joined*
-- *by hydrogen*
-- *bonding*
+@body
+
+- RNA is usually single-stranded, but complementary regions can pair within one molecule or between RNA molecules.
+- RNA uses uracil (U) where DNA uses thymine (T); A can pair with U.
+- RNA molecules vary in form; transfer RNA folds into a recognizable shape.
+
+=== layout: two-panels
+
+# DNA And Transfer RNA Show Complementary Pairing
+
+@left
+
+![DNA strands and folded transfer RNA with paired regions](assets/lect05c-nucleic/image_018.jpg)
+
+@right
+
+- *DNA:* the strands run 5' to 3' and 3' to 5'; complementary bases are joined by hydrogen bonds.
+- *Transfer RNA:* paired regions form hydrogen bonds, and the sugar-phosphate backbone remains visible.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Nucleic Acids: Summary
+
+@body
+
+- DNA and RNA are polymers built from nucleotide monomers.
+- Each nucleotide has a nitrogenous base, a pentose sugar, and one or more phosphate groups; nucleosides lack phosphate.
+- Phosphodiester linkages connect nucleotides into directional sugar-phosphate backbones.
+- DNA uses deoxyribose and thymine; RNA uses ribose and uracil. Complementary pairing supports DNA structure and RNA folding.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- DNA and RNA are nucleotide polymers; each nucleotide contains a base, a pentose sugar, and one or more phosphate groups.
+- A nucleoside is base + sugar; a nucleotide adds phosphate.
+- Nucleotides connect through phosphodiester linkages to form a sugar-phosphate backbone with 5' and 3' ends.
+- DNA uses deoxyribose and T; RNA uses ribose and U. DNA stores information and directs RNA synthesis.
+
+=== layout: theend
 
 # THE END

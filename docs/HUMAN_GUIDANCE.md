@@ -8,6 +8,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- I want to use the OpenStax chapter numbers for BIOL 301 (December 23, 2026).
+- I want BIOL 301 to cover the same content, with latitude in how we cover it. Ideally, use
+  Creative Commons-licensed material, add active learning, and bring in BPQ problems to work
+  through (December 23, 2026).
+
 - I really like the Servier icons with beakers and similar lab imagery. Crop and normalize SVG
   content before placing it in slides (December 22, 2026).
 - For gels, I would try to bring in the question content and images from BPQ. A lecture is always

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Selected US cancer estimates for 2020</title>
+  <desc id="desc">Horizontal bars compare estimated new cases and deaths for female breast, male breast, and prostate cancer. Each panel uses a separate scale.</desc>
+  <rect width="1000" height="430" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" fill="#16212a">
+    <text x="55" y="45" font-size="27" font-weight="700">Estimated new cases</text>
+    <text x="525" y="45" font-size="27" font-weight="700">Estimated deaths</text>
+    <text x="55" y="78" font-size="17" fill="#45545e">US, 2020</text>
+    <text x="525" y="78" font-size="17" fill="#45545e">US, 2020</text>
+    <line x1="55" y1="92" x2="455" y2="92" stroke="#aebbc3" stroke-width="2"/>
+    <line x1="525" y1="92" x2="925" y2="92" stroke="#aebbc3" stroke-width="2"/>
+    <text x="55" y="115" font-size="14" fill="#45545e">0</text>
+    <text x="455" y="115" font-size="14" text-anchor="end" fill="#45545e">300,000</text>
+    <text x="525" y="115" font-size="14" fill="#45545e">0</text>
+    <text x="925" y="115" font-size="14" text-anchor="end" fill="#45545e">45,000</text>
+    <text x="55" y="164" font-size="18">Female breast</text>
+    <rect x="190" y="143" width="147.5" height="28" rx="4" fill="#176b7a"/>
+    <text x="455" y="163" font-size="17" text-anchor="end" font-weight="700">276,480</text>
+    <text x="55" y="244" font-size="18">Male breast</text>
+    <rect x="190" y="223" width="1.4" height="28" rx="1" fill="#73aeb9"/>
+    <text x="455" y="243" font-size="17" text-anchor="end" font-weight="700">2,620</text>
+    <text x="55" y="324" font-size="18">Prostate</text>
+    <rect x="190" y="303" width="102.4" height="28" rx="4" fill="#d5772c"/>
+    <text x="455" y="323" font-size="17" text-anchor="end" font-weight="700">191,930</text>
+    <text x="525" y="164" font-size="18">Female breast</text>
+    <rect x="660" y="143" width="149.9" height="28" rx="4" fill="#176b7a"/>
+    <text x="925" y="163" font-size="17" text-anchor="end" font-weight="700">42,170</text>
+    <text x="525" y="244" font-size="18">Male breast</text>
+    <rect x="660" y="223" width="1.8" height="28" rx="1" fill="#73aeb9"/>
+    <text x="925" y="243" font-size="17" text-anchor="end" font-weight="700">520</text>
+    <text x="525" y="324" font-size="18">Prostate</text>
+    <rect x="660" y="303" width="118.5" height="28" rx="4" fill="#d5772c"/>
+    <text x="925" y="323" font-size="17" text-anchor="end" font-weight="700">33,330</text>
+    <line x1="55" y1="350" x2="925" y2="350" stroke="#d4dce1" stroke-width="1"/>
+    <text x="55" y="382" font-size="16" fill="#45545e">Bars are scaled within each panel; case and death scales differ.</text>
+    <text x="55" y="408" font-size="15" fill="#45545e">Source estimates: American Cancer Society, 2020.</text>
+  </g>
+</svg>

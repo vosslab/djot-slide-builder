@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="590" viewBox="0 0 640 590" role="img" aria-labelledby="title desc">
+  <title id="title">A CAR T cell recognizes a surface target on a tumor cell</title>
+  <desc id="desc">A teal CAR on a blue T cell directly contacts a purple target on the outside of a lavender tumor cell. A signal arrow points into the T cell.</desc>
+  <rect width="640" height="590" fill="#ffffff"/>
+
+  <!-- Tumor cell and its outer surface -->
+  <path d="M0 0H640V205Q500 238 320 238Q140 238 0 205Z" fill="#eadcf7"/>
+  <path d="M0 205Q140 238 320 238Q500 238 640 205" fill="none" stroke="#704a91" stroke-width="7"/>
+  <text x="35" y="67" fill="#342642" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Tumor cell</text>
+
+  <!-- One distinctive surface target faces the CAR across the gap -->
+  <path d="M294 231L294 257Q294 267 303 273L303 300Q303 311 320 318Q337 311 337 300L337 273Q346 267 346 257L346 231Z" fill="#704a91" stroke="#342642" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="320" cy="291" r="7" fill="#ffffff"/>
+
+  <!-- Target label and leader -->
+  <text x="375" y="145" fill="#342642" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Surface</text>
+  <text x="375" y="184" fill="#342642" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">target</text>
+  <path d="M378 193L350 226L335 255" fill="none" stroke="#342642" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="335" cy="255" r="5" fill="#342642"/>
+
+  <!-- T cell body and outer membrane -->
+  <path d="M0 402Q145 374 320 382Q495 374 640 402V590H0Z" fill="#d9eff8"/>
+  <path d="M0 402Q145 374 320 382Q495 374 640 402" fill="none" stroke="#245a75" stroke-width="7"/>
+  <text x="35" y="475" fill="#17394b" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">T cell</text>
+
+  <!-- CAR reaches up from the T-cell surface and directly touches the target -->
+  <path d="M320 401V348" fill="none" stroke="#087f78" stroke-width="14" stroke-linecap="round"/>
+  <path d="M297 343Q297 330 309 326L320 318L331 326Q343 330 343 343V350Q320 357 297 350Z" fill="#21b5a8" stroke="#075e59" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M310 331L320 325L330 331" fill="none" stroke="#075e59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- CAR label and leader -->
+  <text x="45" y="355" fill="#075e59" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">CAR</text>
+  <path d="M152 347L237 347L286 342" fill="none" stroke="#075e59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="286" cy="342" r="5" fill="#075e59"/>
+
+  <!-- Recognition signal travels inward through the T cell -->
+  <path d="M320 401V493" fill="none" stroke="#075e59" stroke-width="9" stroke-linecap="round"/>
+  <path d="M302 480L320 501L338 480" fill="none" stroke="#075e59" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="438" y="485" fill="#075e59" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Signal</text>
+  <path d="M425 451H320" fill="none" stroke="#075e59" stroke-width="4" stroke-linecap="round"/>
+</svg>

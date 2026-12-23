@@ -6,7 +6,7 @@ color-theme: genetics
 
 ## Organelles, Part 3
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
@@ -16,9 +16,34 @@ color-theme: genetics
 
 Prepare slides.
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Explain how eukaryotic cells use organelles to separate cell functions.
+- Identify major organelles from their structures and describe their roles.
+- Trace a protein from synthesis to its destination in a cell.
+- Compare mitochondria, chloroplasts, and peroxisomes by structure and function.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 4.3 and 4.4.
+
 === layout: section
 
-# Organelle Activity
+# A Cell Is a Set of Working Compartments
+
+=== layout: one-panel
+
+# *Organelles*
+
+@body
+
+- Eukaryotic cells are divided into different compartments.
+- These membrane-bound compartments are called organelles.
+- Each organelle carries out a specialized job that supports the cell.
 
 === layout: one-panel
 
@@ -26,68 +51,80 @@ Prepare slides.
 
 @body
 
-- Use the internet or your book
-- Put a picture of your organelle(s)
-  - highlight its important physical features
-  - how many membrane bilayers does it have
-- Write the function of your organelle(s) in 5-15 words.
-  - what is its role in the cell
-- After a few minutes, you will describe your organelle(s) to the rest of the class.
+- Choose an organelle from this lecture using your book or the Internet.
+- Find or draw a picture and point out its important physical features.
+- State how many membrane bilayers it has and its function in 5-15 words.
+- Take 3 minutes to prepare; then describe your organelle to the class.
+
+@speaker-notes
+
+Keep the focus on physical structure and role. If students choose the same organelle, invite a contrast in cell type or function.
 
 === layout: one-panel
-@replaceme
+
+# *Shared Organelle Slides*
+
+@body
+
+- Use the shared class organelle presentation:
+- [https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing](https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing)
+
+=== layout: two-panels
+
+# *Animal Cell: Find the Compartments*
+
+@left
+
+![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+
+@right
+
+- Follow one structure from its label to the feature in the cell.
+- Notice how the diagram groups the endomembrane system, energy organelles, and cell boundary.
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+=== layout: two-panels
 
 # *List of Major Organelles*
 
-@body
+@left
 
-- Cytosol -
-- Nucleolus -
-- Nuclear Pore -
-- Nuclear Lamina -
-- Ribosome -
-- Rough ER -
-- Smooth ER -
+- Cytosol
+- Nucleolus
+- Nuclear pore
+- Nuclear lamina
+- Ribosome
+- Rough ER
+- Smooth ER
 
-- [https\://docs.google.com/presentation/d/1Gd\_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing](https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing)
+@right
 
-- Golgi apparatus &#8211;
-- Lysosome -
-- Central Vacuole -
-- Mitochondria -
-- Chloroplast -
-- Peroxisome -
+- Golgi apparatus
+- Lysosome
+- Central vacuole
+- Mitochondrion
+- Chloroplast
+- Peroxisome
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Organelles*
+# *Plant Cell: Same Plan, Extra Features*
 
-@body
+@left
 
-- Eukaryotic cells are divided into different compartments
-- The compartments of a cell are called organelles
-- Each organelle plays a role in regulating the life and death of cells
+![Labeled plant cell](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
 
-=== layout: one-panel
-@replaceme
+@right
 
+- Compare the nucleus and membrane system with the animal cell.
+- Plant features include the cell wall, central vacuole, chloroplasts, and plasmodesmata.
 
-@body
+@citation
 
-![Slide image 1](assets/lect06d-cells_3-organelles/image_001.jpg)
-
-Native reconstruction needed: 20 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 2](assets/lect06d-cells_3-organelles/image_002.jpg)
-
-Native reconstruction needed: 20 positioned diagram labels.
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: section
 
@@ -99,43 +136,41 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 @body
 
-- [*Cytosol*]{underline=true} &#8211; the aqueous component of the cytoplasm of a cell, within which various organelles and particles are suspended
+- [*Cytosol*]{underline=true} - the aqueous component of the cytoplasm of a cell, within which various organelles and particles are suspended
 - Cytosol vs. Cytoplasm
   - Cytosol is the part of the cytoplasm that is not held by any of the organelles in the cell.
   - Cytoplasm is the part of the cell which is contained within the entire cell membrane.
   - Cytoplasm > cytosol and cytoplasm includes the interior of non-nuclear organelles
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Cytosol vs. Cytoplasm*
 
-@body
+@left
 
-- [Cytosol]{color=#1E6A39}
+- *Cytosol*
+- Fluid outside the organelles
+- A component of the cytoplasm
 
-- [Cytoplasm]{color=#BE480A}
+@right
 
-- er
+- *Cytoplasm*
+- Cell contents between the plasma membrane and nuclear envelope
+- Includes the cytosol and non-nuclear organelles
 
-- nucleus
-
-- er
-
-- nucleus
-
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Cells are VERY crowded*
 
-@body
+@left
 
-![Slide image 3](assets/lect06d-cells_3-organelles/image_003.jpg)
+![Dense colored clusters of molecules and organelles fill nearly every space between broad membrane structures.](assets/lect06d-cells_3-organelles/image_003.jpg)
 
-![Slide image 4](assets/lect06d-cells_3-organelles/image_004.jpg)
+![Curving blue membranes cross a crowded field of small pink and pale particles.](assets/lect06d-cells_3-organelles/image_004.jpg)
 
-![Slide image 5](assets/lect06d-cells_3-organelles/image_005.jpg)
+![Layered membrane bands run through dense clusters of small colored structures and vesicles.](assets/lect06d-cells_3-organelles/image_005.jpg)
+
+@right
 
 - Artwork by David S. Goodsell
 
@@ -145,19 +180,26 @@ Native reconstruction needed: 20 positioned diagram labels.
 
 @body
 
-- The *nucleus* contains most of the cell&#8217;s genes and is usually the most conspicuous organelle
+- The *nucleus* contains most of the cell's genes and is usually the most conspicuous organelle
 - The *nuclear envelope* encloses the nucleus, separating it from the cytoplasm
 - The nuclear membrane is a double membrane; each membrane consists of a lipid bilayer
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *The Nuclear Envelope Has Gates and Support*
 
-@body
+@left
 
-![Slide image 6](assets/lect06d-cells_3-organelles/image_006.jpg)
+![Nuclear envelope, pore complex, and nuclear lamina](assets/lect06d-cells_3-organelles/image_006.jpg)
 
-Native reconstruction needed: 17 positioned diagram labels.
+@right
+
+- Nucleus: chromatin and nucleolus
+- Boundary: nuclear envelope, inner membrane, outer membrane
+- Transport: nuclear pore and pore complex
+- Outside connection: rough ER and ribosomes
+- Shape support: nuclear lamina
+- Scale shown: 1 um, 0.25 um
 
 === layout: one-panel
 
@@ -165,74 +207,86 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 7](assets/lect06d-cells_3-organelles/image_007.jpg)
+![A labeled nucleus with a nucleolus, chromatin, and envelope, alongside enlarged views of the nuclear boundary.](assets/lect06d-cells_3-organelles/image_007.jpg)
 
 === layout: section
 
 # Nucleolus
 
-=== layout: one-panel
+=== layout: two-panels
 
+# *Nucleolus*
 
-@body
+@left
+
+![Nucleolus](assets/lect06d-cells_3-organelles/image_008.png)
+
+@right
 
 - The *nucleolus* is located within the nucleus and is the site of ribosomal RNA (rRNA) synthesis
 
-![Slide image 8](assets/lect06d-cells_3-organelles/image_008.png)
+=== layout: two-panels
 
-=== layout: one-panel
-@replaceme
+# *Zoom In on the Nucleus*
 
+@left
 
-@body
+![Nucleus and nuclear-envelope overview](assets/lect06d-cells_3-organelles/image_009.jpg)
 
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
+@right
 
-![Slide image 9](assets/lect06d-cells_3-organelles/image_009.jpg)
+- Nuclear envelope surrounds the nucleus.
+- Nuclear pores cross the envelope.
+- Chromatin fills the nucleus.
+- The nucleolus sits within the nucleus.
+- The cell image shows where the enlarged nucleus is located.
 
-- nuclear
-- envelope
+@speaker-notes
 
-- nucleolus
-
-- chromatin
-
-- nuclear
-- pores
+The inherited figure carries its Pearson Prentice Hall copyright credit inside the image.
 
 === layout: section
 
 # Nuclear Pore
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Nuclear Pore*
 
-@body
+@left
 
-- Pores regulate the entry and exit of molecules from the nucleus
+- Which face points toward the cytoplasm? What do the fibrils and basket tell you?
+- Trace a processed mRNA out of the nucleus through the central pore.
 
-![Slide image 10](assets/lect06d-cells_3-organelles/image_010.png)
+@right
 
-=== layout: one-panel
-@replaceme
+![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/image_010.png)
+
+=== layout: two-panels
 
 # *Nuclear Pore*
 
-@body
+@left
 
-- Pores regulate the entry and exit of molecules from the nucleus
+- Cytoplasmic fibrils and ring face the cytoplasm; the nuclear ring and basket face the nucleoplasm.
+- A processed mRNA passes from the basket side through the central pore toward the cytoplasmic fibrils.
+- Pores selectively regulate entry to and exit from the nucleus.
 
-![Slide image 10](assets/lect06d-cells_3-organelles/image_010.png)
+@right
 
-=== layout: one-panel
-@replaceme
+![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/image_010.png)
 
+=== layout: two-panels
 
-@body
+# *Nuclear Pore Complex*
 
-![Slide image 11](assets/lect06d-cells_3-organelles/image_011.png)
+@left
+
+![Cutaway pore complex shows a central passage through paired membrane layers, with projecting fibers and a basket below.](assets/lect06d-cells_3-organelles/image_011.png)
+
+@right
+
+- The pore complex forms a selective passage through the nuclear envelope.
 
 === layout: one-panel
 
@@ -240,7 +294,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 12](assets/lect06d-cells_3-organelles/image_012.png)
+![A yellow nucleus sits behind a circular enlargement of the pore, with numbered structures around the central passage.](assets/lect06d-cells_3-organelles/image_012.png)
 
 === layout: section
 
@@ -256,7 +310,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @right
 
-![Slide image 13](assets/lect06d-cells_3-organelles/image_013.png)
+![A cutaway spherical nucleus reveals a green mesh lining its inner surface and small openings through the boundary.](assets/lect06d-cells_3-organelles/image_013.png)
 
 === layout: section
 
@@ -275,30 +329,16 @@ Native reconstruction needed: 17 positioned diagram labels.
 - Consists of two subunits, the large and small
 
 === layout: one-panel
-@replaceme
 
+# *Ribosome Locations and ER Traffic*
 
 @body
 
-![Slide image 14](assets/lect06d-cells_3-organelles/image_014.jpg)
+![Ribosomes in the cytosol and on endoplasmic reticulum](assets/lect06d-cells_3-organelles/recovered-ribosome-er.svg)
 
-- *Cytosol*
+@citation
 
-- *Endoplasmic reticulum (ER)*
-
-- *Free ribosomes*
-
-- *Bound ribosomes*
-
-- *Large subunit*
-
-- *Small subunit*
-
-- *Diagram of a ribosome*
-
-- *TEM showing ER and ribosomes*
-
-- *0.5 &#181;m*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -306,7 +346,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 15](assets/lect06d-cells_3-organelles/image_015.png)
+![Two curved rows of dark particles appear in a grainy micrograph, with particles clustered along thin strands.](assets/lect06d-cells_3-organelles/image_015.png)
 
 === layout: two-panels
 
@@ -318,125 +358,106 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @right
 
-![Slide image 16](assets/lect06d-cells_3-organelles/image_016.gif)
+![A compact molecular model forms an irregular rounded mass of interlocking purple, tan, and blue components.](assets/lect06d-cells_3-organelles/image_016.gif)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Small Ribosomal Subunit*
 
-@body
+@left
 
-- Translates the RNA
+![Ribosome translating mRNA](assets/lect06d-cells_3-organelles/openstax-figure-4-13.jpg)
 
-=== layout: one-panel
-@replaceme
+@right
 
+- The small subunit binds mRNA and helps translate its sequence.
 
-@body
+@citation
 
-![Slide image 17](assets/lect06d-cells_3-organelles/image_017.jpg)
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-- ribosomes
+=== layout: two-panels
 
-- vesicles
+# *Ribosomes and the ER*
 
-- rough endoplasmic
-- reticulum
+@left
 
-- smooth endoplasmic
-- reticulum
+![Illustration and micrographs contrast membrane sheets covered with dark dots against smoother, undotted tubules.](assets/lect06d-cells_3-organelles/image_017.jpg)
+
+@right
+
+- Ribosomes are free in the cytosol or bound to rough ER.
+- Vesicles carry cargo from the ER toward the Golgi.
+- Smooth ER lacks bound ribosomes.
+
+@speaker-notes
+
+Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 === layout: section
 
 # The Endo-membrane System
 
 === layout: two-panels
-@replaceme
 
 # *Endocytosis and Exocytosis*
 
 @left
 
-- Active transport can move atoms, ions, or molecules into or out of the cell
+- In bulk transport, vesicles carry material into or out of the cell.
   - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
   - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
 
 @right
 
-![Slide image 18](assets/lect06d-cells_3-organelles/image_018.jpg)
+![Vesicles move among the ER, Golgi, lysosomes, and cell surface in a diagram with arrows showing inward and outward traffic.](assets/lect06d-cells_3-organelles/image_018.jpg)
 
-- Extracellular (outside)
+=== layout: two-panels
 
-- Cytosol (Inside the cell)
+# *ER to Golgi: Stage 1*
 
-=== layout: one-panel
-@replaceme
+@left
 
-# Figure 6.15-1
+![ER pathway before Golgi](assets/lect06d-cells_3-organelles/image_019.jpg)
 
-@body
+@right
 
-![Slide image 19](assets/lect06d-cells_3-organelles/image_019.jpg)
+- The rough and smooth ER connect with the nuclear envelope.
+- Vesicles move ER cargo toward the Golgi.
 
-- *Smooth ER*
+=== layout: two-panels
 
-- *Nucleus*
+# *ER to Golgi: Stage 2*
 
-- *Rough ER*
+@left
 
-- *Plasma membrane*
+![ER and Golgi pathway](assets/lect06d-cells_3-organelles/image_020.jpg)
 
-=== layout: one-panel
-@replaceme
+@right
 
-# Figure 6.15-2
+- Cargo enters the Golgi at the *_cis_* face.
+- It moves through the flattened cisternae toward the *_trans_* face.
 
-@body
+=== layout: two-panels
 
-![Slide image 20](assets/lect06d-cells_3-organelles/image_020.jpg)
+# *ER to Golgi: Stage 3*
 
-- *Smooth ER*
+@left
 
-- *Nucleus*
+![Cargo leaving the Golgi](assets/lect06d-cells_3-organelles/image_021.jpg)
 
-- *Rough ER*
+@right
 
-- *Plasma membrane*
-
-- *_cis_* *Golgi*
-
-- *_trans_* *Golgi*
+- The Golgi sorts and packages cargo.
+- Vesicles carry products toward their destinations, including the plasma membrane.
 
 === layout: one-panel
-@replaceme
-
-# Figure 6.15-3
-
-@body
-
-![Slide image 21](assets/lect06d-cells_3-organelles/image_021.jpg)
-
-- *Smooth ER*
-
-- *Nucleus*
-
-- *Rough ER*
-
-- *Plasma membrane*
-
-- *_cis_* *Golgi*
-
-- *_trans_* *Golgi*
-
-=== layout: one-panel
-@replaceme
 
 # *Endocytosis and Exocytosis*
 
 @body
 
-- Active transport can move atoms, ions, or molecules into or out of the cell
+- In bulk transport, vesicles carry material into or out of the cell.
   - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
   - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
 
@@ -447,7 +468,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 @body
 
 - Nuclear envelope
-- Endoplasmic reticulum (&#8220;within fluid network&#8221;)
+- Endoplasmic reticulum (within fluid network)
   - Rough ER
   - Smooth ER
 - Golgi apparatus
@@ -477,25 +498,24 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 22](assets/lect06d-cells_3-organelles/image_022.jpg)
+![Parallel wavy membrane sheets fill the micrograph, with many small dark dots lining their edges.](assets/lect06d-cells_3-organelles/image_022.jpg)
 
 @right
 
-![Slide image 23](assets/lect06d-cells_3-organelles/image_023.jpg)
+![The micrograph shows a loose network of rounded and branching membrane tubules, with few visible dots.](assets/lect06d-cells_3-organelles/image_023.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Rough ER and Smooth ER Are Connected*
 
-@body
+@left
 
-![Slide image 24](assets/lect06d-cells_3-organelles/image_024.png)
+![Rough and smooth ER diagram and micrograph](assets/lect06d-cells_3-organelles/recovered-rough-smooth-er.svg)
 
-- *By the Color in Your Textbook!*
+@right
 
-- *CONNECTED*
-
-- *CONNECTED*
+- The ER is continuous with the nuclear envelope.
+- Rough ER has bound ribosomes; smooth ER does not.
 
 === layout: two-panels
 
@@ -517,35 +537,16 @@ Native reconstruction needed: 17 positioned diagram labels.
   - Membrane factory for the cell
 
 === layout: one-panel
-@replaceme
 
-# Figure 6.11
+# *Rough and Smooth ER*
 
 @body
 
-![Slide image 25](assets/lect06d-cells_3-organelles/image_025.jpg)
+![Rough and smooth ER diagram and micrograph](assets/lect06d-cells_3-organelles/recovered-rough-smooth-er.svg)
 
-- *Smooth ER*
+@citation
 
-- *Rough ER*
-
-- *ER lumen*
-
-- *Cisternae*
-
-- *Ribosomes*
-
-- *Smooth ER*
-
-- *Transport vesicle*
-
-- *Transitional ER*
-
-- *Rough ER*
-
-- *200 nm*
-
-- *Nuclear envelope*
+Copyright 2011 Pearson Education, Inc.
 
 === layout: section
 
@@ -557,7 +558,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @body
 
-![Slide image 26](assets/lect06d-cells_3-organelles/image_026.jpg)
+![A cell overview points to a Golgi stack, alongside a micrograph of layered, curved membrane sacs.](assets/lect06d-cells_3-organelles/image_026.jpg)
 
 === layout: one-panel
 
@@ -572,40 +573,35 @@ Native reconstruction needed: 17 positioned diagram labels.
   - Manufactures certain macromolecules
   - Sorts and packages materials into transport vesicles
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Cargo Moves Through the Golgi*
 
-@body
+@left
 
-- [Copyright &#169; 2006 Pearson Prentice Hall, Inc.]{color=#B13F9A}
+![A cell inset points from ER to a Golgi stack, where round vesicles cluster around the flattened sacs.](assets/lect06d-cells_3-organelles/image_027.jpg)
 
-![Slide image 27](assets/lect06d-cells_3-organelles/image_027.jpg)
+@right
 
-- vesicles
-- from ER
+- ER vesicles deliver cargo to the Golgi.
+- Golgi cisternae modify and sort the cargo.
+- New vesicles leave the Golgi complex for different destinations.
 
-- Golgi
-- complex
+=== layout: two-panels
 
-- vesicles
-- leaving
-- Golgi
-- complex
+# *Golgi Cisternae and Cargo*
 
-=== layout: one-panel
-@replaceme
+@left
 
+![Red cargo enters the center of a teal Golgi model, with round vesicles around it and a micrograph of stacked sacs.](assets/lect06d-cells_3-organelles/image_028.jpg)
 
-@body
+@right
 
-![Slide image 28](assets/lect06d-cells_3-organelles/image_028.jpg)
+- The *_cis_* face receives cargo; the *_trans_* face ships it onward.
+- Golgi cisternae are flattened membrane sacs.
+- Scale shown: 0.1 um.
 
-- *_cis_* *face (&#8220;receiving&#8221; side of Golgi apparatus)*
-
-- *_trans_* *face (&#8220;shipping&#8221; side of Golgi apparatus)*
-
-- *0.1 &#61549;m*
+- *0.1 um*
 
 - *TEM of Golgi apparatus*
 
@@ -616,7 +612,35 @@ Native reconstruction needed: 17 positioned diagram labels.
 # Lysosomes
 
 === layout: one-panel
-@replaceme
+
+# *Where Does a Secreted Protein Go?*
+
+@body
+
+- A salivary gland cell makes a protein enzyme that must leave the cell.
+- On paper, draw and label its route from translation to release.
+- Include the ribosome location, organelles, vesicles, and membrane event.
+- Commit to one route in 60 seconds; then compare with a partner for 60 seconds.
+- Revise your route and mark one reason for any change.
+- Commit first so your partner can see how you reasoned from the cell's structure.
+
+=== layout: one-panel
+
+# *Feedback: Follow the Cargo*
+
+@body
+
+- A ribosome bound to the rough ER makes the protein into the ER pathway.
+- A transport vesicle carries it to the Golgi's *_cis_* face.
+- The protein is modified and sorted as it moves toward the *_trans_* face.
+- A secretory vesicle fuses with the plasma membrane and releases the protein by exocytosis.
+- Common error: sending the protein from the Golgi to the nucleus. The nucleus is not its destination.
+
+@speaker-notes
+
+Ask students to compare their first route with the sequence above and state which evidence changed or confirmed their answer.
+
+=== layout: one-panel
 
 # *Lysosomes\: Digestive Compartments*
 
@@ -626,64 +650,36 @@ Native reconstruction needed: 17 positioned diagram labels.
 - Lysosomal enzymes can hydrolyze proteins, fats, polysaccharides, and nucleic acids
 
 === layout: one-panel
-@replaceme
 
+# *Lysosome Digestion by Phagocytosis*
 
 @body
 
-- *Nucleus*
+![Lysosome digestion during phagocytosis](assets/lect06d-cells_3-organelles/recovered-phagocytosis.svg)
 
-- *1 &#181;m*
+@citation
 
-- *Lysosome*
-
-- *Plasma membrane*
-
-- *Lysosome*
-
-- *Digestive enzymes*
-
-- *Food vacuole*
-
-- *Digestion*
-
-- *(a) Phagocytosis*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
 
+# *Lysosome Digestion by Autophagy*
 
 @body
 
-- *Vesicle containing*
-- *two damaged organelles*
+![Lysosome digestion during autophagy](assets/lect06d-cells_3-organelles/recovered-autophagy.svg)
 
-- *Mitochondrion fragment*
+@citation
 
-- *Peroxisome fragment*
-
-- *(b) Autophagy*
-
-- *Peroxisome*
-
-- *Lysosome*
-
-- *1 &#181;m*
-
-- *Digestion*
-
-- *Mitochondrion*
-
-- *Vesicle*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
-@replaceme
 
 # *Endocytosis and Exocytosis*
 
 @left
 
-- Active transport can move atoms, ions, or molecules into or out of the cell
+- In bulk transport, vesicles carry material into or out of the cell.
   - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
   - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
 
@@ -708,25 +704,18 @@ Native reconstruction needed: 17 positioned diagram labels.
   - [Contractile vacuoles]{underline=true}, found in many freshwater protists, pump excess water out of cells
   - [Central vacuoles]{underline=true}, found in many mature plant cells, hold organic compounds and water
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Plant Cell Central Vacuole*
 
-@body
+@left
 
-- *Central vacuole*
+![Plant cell and central vacuole](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
 
-- *Cytosol*
+@right
 
-- *Central vacuole*
-
-- *Nucleus*
-
-- *Cell wall*
-
-- *Chloroplast*
-
-- *5 &#181;m*
+- The central vacuole occupies much of a mature plant cell.
+- The surrounding cytosol, cell wall, nucleus, and chloroplasts help orient its position.
 
 === layout: section
 
@@ -743,8 +732,8 @@ Native reconstruction needed: 17 positioned diagram labels.
 - [Peroxisomes]{color=red} are oxidative organelles
 
 === layout: one-panel
-@replaceme
 
+# *Mitochondria and Chloroplasts*
 
 @body
 
@@ -755,25 +744,23 @@ Native reconstruction needed: 17 positioned diagram labels.
   - Contain their own DNA
 
 === layout: one-panel
-@replaceme
 
+# *Mitochondrial Donation: The Question*
 
 @body
 
-- Have you ever heard of babies being born from three (3) parents?
-- How does that work?
+- The media question, "Are babies born from three parents?", is shorthand for asking who contributes DNA.
+- What DNA does each participant contribute?
 
 === layout: one-panel
-@replaceme
 
+# *Mitochondrial Donation: DNA Sources*
 
 @body
 
-- Have you ever heard of babies being born from three (3) parents?
-- How does that work?
-  - Egg (trad. mother)
-  - Sperm (trad. father) &#8211; mitochondrial sperm are destroyed upon fertilization
-  - Mitochondria (3^rd^ donor)
+- "Three-parent baby" is media shorthand for DNA contributions.
+- In mitochondrial donation, the intended mother's and father's nuclear DNA combine with mitochondrial DNA from a donor egg.
+- The child inherits the donor's mitochondrial DNA; that genetic contribution alone does not establish parenthood.
 
 === layout: one-panel
 
@@ -785,165 +772,140 @@ Native reconstruction needed: 17 positioned diagram labels.
 - The host cell and endosymbiont merged into a single organism, a eukaryotic cell with a mitochondrion
 - At least one of these cells may have taken up a photosynthetic prokaryote, becoming the ancestor of cells that contain chloroplasts
 
-=== layout: blank
-@replaceme
-
 === layout: one-panel
-@replaceme
 
+# *Predict the Two Endosymbioses*
 
 @body
 
-- *Nucleus*
+- Sketch two successive engulfments that could yield both organelles.
+- Which organelle lineage entered first?
 
-- *Endoplasmic reticulum*
+@speaker-notes
 
-- *Mitochondrion*
+Have students sketch before showing the next slide. The expected order is an aerobic, non-photosynthetic prokaryote becoming a mitochondrial ancestor, followed later in some lineages by a photosynthetic prokaryote becoming a chloroplast ancestor. Accept sketches that show the host retaining each engulfed cell. The local evidence supports the sequence, not an exact date.
 
-- *Nuclear  envelope*
+=== layout: one-panel
 
-- *At least one cell*
+# *Endosymbiont Theory: Diagram*
 
-- *Ancestor of eukaryotic cells (host cell)*
+@body
 
-- *Engulfing of oxygen- using nonphotosynthetic prokaryote, which becomes a mitochondrion*
+![Endosymbiont theory diagram](assets/lect06d-cells_3-organelles/recovered-endosymbiont.svg)
 
-- *Mitochondrion*
+@citation
 
-- *Nonphotosynthetic eukaryote*
-
-- *Photosynthetic eukaryote*
-
-- *Engulfing of photosynthetic prokaryote*
-
-- *Chloroplast*
+Copyright 2011 Pearson Education, Inc.
 
 === layout: section
 
 # Mitochondria
 
 === layout: one-panel
-@replaceme
 
+# *Mitochondrion Structure*
 
 @body
 
-- *Intermembrane space*
+![Mitochondrion diagram and electron micrograph](assets/lect06d-cells_3-organelles/recovered-mitochondrion.svg)
 
-- *Outer*
+@citation
 
-- *DNA*
-
-- *Inner*
-
-- *Matrix*
-
-- *membrane*
-
-- *Cristae*
-
-- *Free ribosomes in the mitochondrial matrix*
-
-- *(a) Diagram and TEM of mitochondrion*
-
-- *0.1 &#181;m*
-
-- *membrane*
+Copyright 2011 Pearson Education, Inc.
 
 === layout: one-panel
-@replaceme
 
 # *Mitochondria*
 
 @body
 
-- Mitochondria require oxygen, and produce carbon dioxide in their endless production of ATP and so the processes in the mitochondria are often called cellular respiration
+- During aerobic cellular respiration, mitochondria use oxygen and release carbon dioxide as ATP is generated.
 
 === layout: one-panel
-@replaceme
 
 # *Mitochondria*
 
 @body
 
-- 1 glucose can make 36+ ATP molecules
+- Aerobic respiration yields roughly 30 ATP per glucose in an animal cell.
+- The yield varies with the shuttle used to transfer electrons from cytosolic NADH and the costs of transport across mitochondrial membranes.
 
 === layout: section
 
 # Chloroplasts
 
 === layout: one-panel
-@replaceme
 
+# *Chloroplast Structure*
 
 @body
 
-- wikipedia
+![OpenStax chloroplast structure](assets/lect06d-cells_3-organelles/openstax-figure-4-17.jpg)
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
-@replaceme
 
+# *Labeled Chloroplast*
 
 @body
 
-- *Ribosomes*
+![Labeled chloroplast](assets/lect06d-cells_3-organelles/recovered-chloroplast.svg)
 
-- *Stroma*
+=== layout: two-panels
 
-- *Granum*
+# *Chloroplast: DNA and Light Capture*
 
-- *Inner and outer*
+@left
 
-- *membranes*
+![Labeled chloroplast](assets/lect06d-cells_3-organelles/recovered-chloroplast.svg)
 
-- *1 &#181;m*
+@right
 
-- *Intermembrane space*
+- Point to chloroplast DNA and thylakoids.
+- What distinct jobs do they do?
 
-- *Thylakoid*
+@speaker-notes
 
-- *(a) Diagram and TEM of chloroplast*
-
-- *DNA*
-
-=== layout: title-only
-@replaceme
-
-# *Chloroplast*
+Give students 30 seconds to point and explain, then take one response. The DNA is the organelle's own genome; the thylakoid membranes host light-harvesting reactions. One stores genetic information, while the other provides a membrane surface for energy conversion. They are distinct features within the same organelle. The reused source figure has no printed credit, so do not assign one.
 
 === layout: section
 
 # Peroxisomes
 
 === layout: one-panel
-@replaceme
 
 # *Peroxisomes\: Oxidation*
 
 @body
 
 - Peroxisomes are specialized metabolic compartments bounded by a single membrane
-  - Peroxisomes produce hydrogen peroxide and convert it to water
-  - Peroxisomes perform reactions with many different functions
-- How peroxisomes are related to other organelles is still unknown
+- Fatty-acid oxidation can release hydrogen peroxide; catalase converts it to water and oxygen.
+- Peroxisomes make contacts with other organelles that can help coordinate metabolism.
+
+@speaker-notes
+
+Unlike mitochondria, peroxisomes do not have their own genome. Sources: OpenStax, _Biology 2e_,
+section 4.3; "Peroxisome biogenesis, membrane contact sites, and quality control," _EMBO Reports_
+(2019), https://pubmed.ncbi.nlm.nih.gov/30530632/.
 
 === layout: one-panel
-@replaceme
 
+# *Energetic Organelles in a Plant Cell*
 
 @body
 
-- *Chloroplast*
+![Chloroplast, peroxisome, and mitochondrion in a plant cell](assets/lect06d-cells_3-organelles/recovered-peroxisome-context.svg)
 
-- *Peroxisome*
+@citation
 
-- *Mitochondrion*
-
-- *1 &#181;m*
+Copyright 2011 Pearson Education, Inc.
 
 === layout: section
 
-# Part 2 Summary
+# Organelles: Check Your Model
 
 === layout: multiple-choice
 
@@ -994,38 +956,36 @@ In a plant cell, DNA may be found \_\_\_\_\_.
 
 @question
 
-Cyanide binds with at least one molecule involved in producing ATP.
+Which organelle makes ATP using a cyanide-sensitive pathway?
 
-- If a cell is exposed to cyanide, most of the cyanide will be found within the \_\_\_\_\_.
-  - A) mitochondria
-  - B) peroxisomes
-  - C) lysosomes
-  - D) endoplasmic reticulum
+- A) mitochondria
+- B) peroxisomes
+- C) lysosomes
+- D) endoplasmic reticulum
 
 @answer
 
 [Answer\: A]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Are Apple Seeds Poisonous?*
 
 @body
 
-- Apple seeds contain [*amygdalin*]{color=red}, a substance that releases [*cyanide*]{color=#611729} when it comes into contact with human enzymes
-- You would need to finely chew and [*eat about 200 apple seeds*]{color=#611729} to receive a *fatal dose*.
+- Apple seeds contain [*amygdalin*]{color=red}, which can release [*cyanide*]{color=#611729} during digestion.
+- Cyanide can interfere with cellular respiration and ATP production, as in the previous question.
 
 === layout: multiple-choice
 
 @question
 
-What is the function of the nuclear pore complex found in eukaryotes?
+What does a nuclear pore complex do?
 
-- A) It regulates the movement of proteins and RNAs into and out of the nucleus.
-- B) It synthesizes the proteins required to copy DNA and make mRNA.
-- C) It selectively transports molecules out of the nucleus, but prevents all inbound molecules from entering the nucleus.
-- D) It assembles ribosomes from raw materials that are synthesized in the nucleus.
+- A) Controls protein and RNA movement into and out of the nucleus.
+- B) Makes proteins used to copy DNA and make mRNA.
+- C) Moves molecules out but blocks all entry into the nucleus.
+- D) Assembles ribosomes from materials made in the nucleus.
 
 @answer
 
@@ -1035,7 +995,7 @@ What is the function of the nuclear pore complex found in eukaryotes?
 
 @question
 
-Which of the following macromolecules leaves the nucleus of a eukaryotic cell through pores in the nuclear membrane?
+Which transcript exits through nuclear pores?
 
 - A) DNA
 - B) amino acids
@@ -1050,12 +1010,12 @@ Which of the following macromolecules leaves the nucleus of a eukaryotic cell th
 
 @question
 
-The Golgi apparatus has a polarity, or sidedness, to its structure and function. Which of the following statements correctly describes this polarity?
+What shows the Golgi has polarity?
 
-- A) Transport vesicles fuse with one side of the Golgi and leave from the opposite side.
-- B) Proteins in the membrane of the Golgi may be sorted and modified as they move from one side of the Golgi to the other.
-- C) Lipids in the membrane of the Golgi may be sorted and modified as they move from one side of the Golgi to the other.
-- D) All of the listed responses correctly describe polarity characteristics of the Golgi function.
+- A) Vesicles enter one side and leave from the opposite side.
+- B) Golgi membrane proteins are sorted and modified as they move across.
+- C) Golgi membrane lipids are sorted and modified as they move across.
+- D) All of these describe Golgi polarity.
 
 @answer
 
@@ -1067,134 +1027,106 @@ The Golgi apparatus has a polarity, or sidedness, to its structure and function.
 
 What is the most likely pathway taken by a newly synthesized protein that will be secreted by a cell?
 
-- A) ER &#8594; Golgi &#8594; nucleus
-- B) Golgi &#8594; ER &#8594; lysosome
-- C) ER &#8594; Golgi &#8594; vesicles that fuse with plasma membrane
-- D) ER &#8594; lysosomes &#8594; vesicles that fuse with plasma membrane
+- A) ER -> Golgi -> nucleus
+- B) Golgi -> ER -> lysosome
+- C) ER -> Golgi -> vesicles that fuse with plasma membrane
+- D) ER -> lysosomes -> vesicles that fuse with plasma membrane
 
 @answer
 
 [Answer\: C]{color=red}
 
-=== layout: blank
-@replaceme
+=== layout: two-panels
+
+# *Where Does the Golgi Fit?*
+
+@left
+
+![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+
+@right
+
+- Locate the Golgi: what fails if sorting stops?
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins and lipids from the ER would not be properly sorted and packaged into vesicles for delivery to their destinations, including secretion at the plasma membrane. The map is the already-linked animal-cell diagram from slide 92.
+
+=== layout: two-panels
+
+# *Animal Cell: Structure and Compartments*
+
+@left
+
+![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+
+@right
+
+- Use the labels to locate the nucleus, endomembrane system, ribosomes, and energetic organelles.
+- Cell shape and movement involve the cytoskeleton and surface structures.
+
+=== layout: two-panels
+
+# *Plant Cell: Structure and Compartments*
+
+@left
+
+![Labeled plant cell](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
+
+@right
+
+- Find the central vacuole, chloroplasts, and cell wall.
+- Plasmodesmata connect neighboring plant cells.
+- Locate the *Golgi apparatus*, *peroxisome*, *plasma membrane*, and *mitochondrion*; each is also found in animal cells.
 
 === layout: one-panel
-@replaceme
 
+# *Cell Interior and Protein Production*
 
 @body
 
-- *ENDOPLASMIC RETICULUM (ER)*
-
-- *Smooth ER*
-
-- *Rough ER*
-
-- *Flagellum*
-
-- *Centrosome*
-
-- *CYTOSKELETON\:*
-
-- *Microfilaments*
-
-- *Intermediate*
-- *filaments*
-
-- *Microtubules*
-
-- *Peroxisome*
-
-- *Microvilli*
-
-- *Mitochondrion*
-
-- *Lysosome*
-
-- *Chromatin*
-
-- *Golgi*
-- *apparatus*
-
-- *Plasma membrane*
-
-- *Ribosomes*
-
-- *Nuclear*
-- *envelope*
-
-- *Nucleolus*
-
-- *NUCLEUS*
+- Cytosol: aqueous space around organelles; cytoplasm includes the cell interior outside the nucleus.
+- Nucleus: most genes; nucleolus makes rRNA; pores regulate traffic; lamina supports shape.
+- Ribosomes: translate RNA into protein; free or bound to rough ER.
+- Rough ER: makes and begins processing secreted and membrane proteins.
+- Smooth ER: makes lipids, detoxifies compounds, handles carbohydrates, stores calcium.
 
 === layout: one-panel
-@replaceme
 
+# *Processing, Recycling, and Energy*
 
 @body
 
-- *NUCLEUS*
+- Golgi: modifies, sorts, and packages ER products.
+- Lysosomes: digest macromolecules and recycle cell material.
+- Vacuoles: store or move materials; central vacuoles help plant cells store water and compounds.
+- Mitochondria: cellular respiration and ATP production.
+- Chloroplasts: photosynthesis in plants and algae.
+- Peroxisomes: oxidative reactions, including hydrogen peroxide breakdown.
 
-- *Nuclear envelope*
+=== layout: two-panels
 
-- *Wall of adjacent cell*
+# *Mitochondrion and Lysosome*
 
-- *Nucleolus*
+@left
 
-- *Chromatin*
+![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
 
-- *Rough endoplasmic reticulum*
+@right
 
-- *Smooth endoplasmic reticulum*
+- Point to both; compare membranes and jobs.
 
-- *Plasmodesmata*
+@citation
 
-- *Ribosomes*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *Central vacuole*
+@speaker-notes
 
-- *Microfilaments*
-
-- *Intermediate filaments*
-
-- *Microtubules*
-
-- *CYTO-*
-- *SKELETON*
-
-- *Chloroplast*
-
-- *Cell wall*
-
-- *Golgi*
-- *apparatus*
-
-- *Peroxisome*
-
-- *Plasma membrane*
-
-- *Mitochondrion*
-
-=== layout: one-panel
-@replaceme
-
-# *Summary of Organelles*
-
-@body
-
-- [Cytosol]{underline=true} &#8211; fluid area of cell
-  - [Cytoskeleton]{underline=true} &#8211; shape and movement
-- [Endoplasmic Reticulum]{underline=true} &#8211; surrounds nucleus and has two parts\:
-  - [Rough ER]{underline=true} &#8211; protein synthesis via ribosomes and sorting
-  - [Smooth ER]{underline=true} &#8211; fatty acid and hormone synthesis
-- [Golgi Complex]{underline=true} &#8211; protein and fatty acid processing
-- [Lysosomes]{underline=true} &#8211; trash bags
-- [Nucleus]{underline=true} &#8211; contains DNA and largest organelle
-- [Mitochondria]{underline=true} &#8211; power house
-
-=== layout: blank
-@replaceme
+Give pairs 45 seconds to locate both organelles and explain the comparison. The mitochondrion has outer and inner membranes; its inner membrane supports ATP-producing respiration. The lysosome has one enclosing membrane that keeps its digestive enzymes in an acidic compartment, apart from the cytoplasm. This contrast shows how membrane boundaries support different compartment jobs.
 
 === layout: one-panel
 
@@ -1205,9 +1137,22 @@ What is the most likely pathway taken by a newly synthesized protein that will b
 - [https\://www.khanacademy.org/v/nuclei--membranes--ribosomes--eukaryotes-and-prokaryotes](https://www.khanacademy.org/v/nuclei--membranes--ribosomes--eukaryotes-and-prokaryotes)
 - [https\://www.khanacademy.org/v/endoplasmic-reticulum-and-golgi-bodies](https://www.khanacademy.org/v/endoplasmic-reticulum-and-golgi-bodies)
 - [https\://www.khanacademy.org/v/organelle-overview](https://www.khanacademy.org/v/organelle-overview)
-- x
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Eukaryotic organelles compartmentalize jobs inside the cell.
+- Structure helps identify function: rough ER has ribosomes; smooth ER does not.
+- Protein cargo can travel through the rough ER, Golgi, and vesicles to a destination.
+- Mitochondria, chloroplasts, and peroxisomes have distinct roles and structures.
+
+=== layout: theend
 
 # THE END

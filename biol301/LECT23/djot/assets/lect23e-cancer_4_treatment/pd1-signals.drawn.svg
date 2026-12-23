@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530">
+  <rect width="1200" height="530" fill="#ffffff"/>
+
+  <!-- Matched conditions: the recognition pair is repeated unchanged. -->
+  <rect x="12" y="12" width="576" height="506" rx="18" fill="#fbfaff" stroke="#243247" stroke-width="3"/>
+  <rect x="612" y="12" width="576" height="506" rx="18" fill="#fbfaff" stroke="#243247" stroke-width="3"/>
+  <line x1="600" y1="22" x2="600" y2="508" stroke="#8b98a8" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <text x="300" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#17263b">PD-1 engaged</text>
+  <text x="900" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#17263b">PD-1 blocked</text>
+
+  <!-- Tumor cells: identical surface contours and displayed fragments. -->
+  <path d="M28 78 H572 V223 Q530 238 488 224 Q446 210 404 224 Q362 238 320 224 Q278 210 236 224 Q194 238 152 224 Q110 210 68 224 Q48 231 28 226 Z" fill="#e9d8f4" stroke="#5a3b72" stroke-width="4"/>
+  <path d="M628 78 H1172 V223 Q1130 238 1088 224 Q1046 210 1004 224 Q962 238 920 224 Q878 210 836 224 Q794 238 752 224 Q710 210 668 224 Q648 231 628 226 Z" fill="#e9d8f4" stroke="#5a3b72" stroke-width="4"/>
+  <text x="300" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#332342">Tumor cell</text>
+  <text x="900" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#332342">Tumor cell</text>
+
+  <!-- T cells: matched surfaces and receptor positions. -->
+  <path d="M28 375 Q70 360 112 374 Q154 388 196 374 Q238 360 280 374 Q322 388 364 374 Q406 360 448 374 Q490 388 532 374 Q552 367 572 372 V502 H28 Z" fill="#d8edf6" stroke="#285875" stroke-width="4"/>
+  <path d="M628 375 Q670 360 712 374 Q754 388 796 374 Q838 360 880 374 Q922 388 964 374 Q1006 360 1048 374 Q1090 388 1132 374 Q1152 367 1172 372 V502 H628 Z" fill="#d8edf6" stroke="#285875" stroke-width="4"/>
+  <text x="94" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#173a50">T cell</text>
+  <text x="694" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#173a50">T cell</text>
+
+  <!-- Recognition is the same on both sides: displayed fragment meets T-cell receptor. -->
+  <rect x="31" y="154" width="280" height="45" rx="10" fill="#ffffff" stroke="#46566a" stroke-width="2"/>
+  <rect x="631" y="154" width="280" height="45" rx="10" fill="#ffffff" stroke="#46566a" stroke-width="2"/>
+  <text x="171" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#17263b">Displayed fragment</text>
+  <text x="771" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#17263b">Displayed fragment</text>
+  <path d="M158 224 V244 L171 257 L184 244 V224" fill="#d58a20" stroke="#633e0b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M758 224 V244 L771 257 L784 244 V224" fill="#d58a20" stroke="#633e0b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M140 375 V344 L154 327 H188 L202 344 V375" fill="#ffffff" stroke="#285875" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M740 375 V344 L754 327 H788 L802 344 V375" fill="#ffffff" stroke="#285875" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="171" y1="257" x2="171" y2="327" stroke="#633e0b" stroke-width="4"/>
+  <line x1="771" y1="257" x2="771" y2="327" stroke="#633e0b" stroke-width="4"/>
+  <text x="300" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#17263b">Recognition</text>
+  <text x="900" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#17263b">Recognition</text>
+  <text x="171" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#173a50">T-cell receptor</text>
+  <text x="771" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#173a50">T-cell receptor</text>
+
+  <!-- PD-L1 / PD-1 contact on the left. -->
+  <text x="420" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#332342">PD-L1</text>
+  <text x="420" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#173a50">PD-1</text>
+  <path d="M406 224 V246 Q406 261 420 261 Q434 261 434 246 V224" fill="#ffffff" stroke="#5a3b72" stroke-width="5"/>
+  <path d="M406 375 V350 Q406 334 420 334 Q434 334 434 350 V375" fill="#ffffff" stroke="#285875" stroke-width="5"/>
+  <line x1="420" y1="261" x2="420" y2="334" stroke="#243247" stroke-width="5"/>
+
+  <!-- On the right, an antibody occupies PD-1 and keeps PD-L1 apart. -->
+  <text x="1020" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#332342">PD-L1</text>
+  <text x="1020" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#173a50">PD-1</text>
+  <path d="M1006 224 V246 Q1006 261 1020 261 Q1034 261 1034 246 V224" fill="#ffffff" stroke="#5a3b72" stroke-width="5"/>
+  <path d="M1006 375 V350 Q1006 334 1020 334 Q1034 334 1034 350 V375" fill="#ffffff" stroke="#285875" stroke-width="5"/>
+  <path d="M1040 303 V273 M1040 303 L1020 334 M1040 303 L1061 332" fill="none" stroke="#b52c42" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1060" y="294" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#812034">Antibody</text>
+
+  <!-- Outcomes describe signaling, not an automatic cell-killing event. -->
+  <rect x="150" y="438" width="402" height="42" rx="10" fill="#fff1cf" stroke="#79520b" stroke-width="2"/>
+  <rect x="750" y="438" width="402" height="42" rx="10" fill="#e4f3e8" stroke="#27613c" stroke-width="2"/>
+  <text x="351" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#35290e">T-cell activity reduced</text>
+  <text x="951" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#173d27">T-cell activity may recover</text>
+</svg>

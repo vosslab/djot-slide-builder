@@ -6,26 +6,41 @@ color-theme: genetics
 
 ## Exam 2 Review
 
-## Chapters 8-11
+## Chapters 6-9
 
 ## Dr. Neil Voss
 
 ## March 23, 2027
 
-=== layout: one-panel
+=== layout: bookend
 
-# *Lecture 10B*
+# Learning Objectives
 
 @body
 
-- Energy
-- Chapter 8
-- Dr. Neil Voss
-- Feb 21, 2023
+- Explain how free energy and ATP connect energy-releasing reactions to cellular work.
+- Trace how cells harvest energy from glucose and how fermentation helps glycolysis continue without oxygen.
+- Compare the light reactions and Calvin cycle, including their locations and energy carriers.
+- Trace a cell signal from ligand binding through transduction to a response, and distinguish apoptosis from other cell-death patterns.
+- Use evidence from a case to connect energy transfer, reaction pathways, and cell communication.
+
+@citation
+
+OpenStax, _Biology 2e_, selected topics from chapters 6-9.
+
+=== layout: section
+
+# Trace Energy and Information Through Cells
+
+=== layout: section
+
+# Energy and Enzymes
+
+## Lecture 10B, OpenStax Chapter 6
 
 === layout: one-panel
 
-# *Goals for Chapter 8*
+# *Goals for OpenStax Chapter 6*
 
 @body
 
@@ -40,37 +55,45 @@ color-theme: genetics
 - How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
 
 === layout: one-panel
-@replaceme
-
 # *Anabolic Pathways*
 
 @body
 
-![Slide image 1](assets/lect16c-chapter_8-11-review/image_001.jpg)
+![Anabolic polymer synthesis by dehydration](assets/lect16c-chapter_8-11-review/labelled_001.svg)
 
-Native reconstruction needed: 20 positioned diagram labels.
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+Distinguish bond energetics from the net reaction: bond formation releases energy, but overall polymer synthesis typically requires energy input when all reaction steps are considered.
+
 
 === layout: one-panel
-@replaceme
-
 # *Catabolic Pathways*
 
 @body
 
-![Slide image 2](assets/lect16c-chapter_8-11-review/image_002.jpg)
+![Polymer breakdown by hydrolysis](assets/lect16c-chapter_8-11-review/labelled_002.svg)
 
-Native reconstruction needed: 17 positioned diagram labels.
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+@speaker-notes
+
+The image's original label equating bond breaking with energy release is misleading. Breaking a bond requires energy; hydrolysis can be exergonic overall because the entire reaction includes bond formation and other interactions.
+
 
 === layout: one-panel
-@replaceme
-
 # *Metabolic Pathways*
 
 @body
 
 - [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
   - The synthesis of protein from amino acids is an example of anabolism
-- [*Catabolic pathways*]{color=#990000 underline=true} release energy by breaking down complex molecules into simpler compounds
+- [*Catabolic pathways*]{color=#990000 underline=true} can release free energy overall as complex molecules are transformed into simpler compounds
   - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
 
 === layout: one-panel
@@ -83,43 +106,29 @@ Native reconstruction needed: 17 positioned diagram labels.
   - Energy can be neither created nor destroyed. It can only change forms.
   - [Conservation of Energy]{underline=true}
 - [Second Law of Thermodynamics\:]{underline=true}
-  - Entropy (disorder) always increases.
+  - The total entropy of the universe increases in spontaneous processes; local order can increase when a cell transfers energy and matter to its surroundings.
 
 === layout: one-panel
-@replaceme
-
 # *Free Energy*
 
 @body
 
 - The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{color=red underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
 - 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
-- Processes with a [negative &#8710;]{underline=true}[_G_]{underline=true} [are spontaneous]{underline=true}
+- At constant temperature and pressure, a negative &#8710;_G_ means a process is thermodynamically spontaneous; this does not say how fast it happens.
 - Spontaneous processes can be harnessed to [perform work]{underline=true}
 
 === layout: one-panel
-@replaceme
 
+# Free Energy in a Spontaneous Process
 
 @body
 
-![Slide image 3](assets/lect16c-chapter_8-11-review/image_003.jpg)
+![Spontaneous free-energy change](assets/lect16c-chapter_8-11-review/labelled_003.svg)
 
-- *Less free energy (lower* *_G_**)*
-- *More stable*
-- *Less work capacity*
+@citation
 
-- *More free energy (higher* *_G_**)*
-- *Less stable*
-- *Greater work capacity*
-
-- *In a spontaneous change*
-- *The free energy of the system*
-- *decreases (&#8710;**_G_* *< 0)*
-- *The system becomes more*
-- *stable*
-- *The released free energy can*
-- *be harnessed to do work*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -132,27 +141,27 @@ Native reconstruction needed: 17 positioned diagram labels.
 - An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
 
 === layout: two-panels
-@replaceme
-
 # *Point of Clarification*
 
 @left
 
 - [Building pathways]{color=blue}
   - Anabolic
-  - Dehydration
-  - Non-spontaneous
-  - Endergonic
+  - Often use dehydration synthesis to build polymers
+  - Net process requires energy input
   - &#8710;G > 0
 
 @right
 
 - [Breakdown pathways]{color=red}
   - Catabolic
-  - Hydrolysis
-  - Spontaneous
-  - Exergonic
+  - Often use hydrolysis to break polymers
+  - Net process releases free energy
   - &#8710;G < 0
+
+@speaker-notes
+
+Dehydration synthesis and hydrolysis are common examples for polymer building and breakdown, not definitions for every pathway step. Use the net free-energy change to classify a pathway under the stated conditions.
 
 === layout: one-panel
 
@@ -167,38 +176,36 @@ Native reconstruction needed: 17 positioned diagram labels.
 - To do work, cells manage energy resources by [energy coupling]{underline=true}, the use of an exergonic process to drive an endergonic one
 
 === layout: one-panel
-@replaceme
 
-
-@body
-
-![Slide image 4](assets/lect16c-chapter_8-11-review/image_004.jpg)
-
-Native reconstruction needed: 15 positioned diagram labels.
-
-=== layout: one-panel
-
-# *Lecture 11B*
+# ATP Hydrolysis
 
 @body
 
-- Enzymes
-- Chapter 8
-- Dr. Neil Voss
-- Feb 24, 2022
+![ATP hydrolysis produces ADP, inorganic phosphate, and energy](assets/lect16c-chapter_8-11-review/labelled_004.svg)
 
-=== layout: one-panel
-@replaceme
+@citation
 
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: section
+
+# Enzyme Action and Regulation
+
+## Lecture 11B, OpenStax Chapter 6
+
+=== layout: two-panels
 # *Chemical Reaction*
 
-@body
+@left
 
 - Chemical reactions [involve the forming and breaking of chemical bonds]{color=red}
 - Chemical reactions must be distinguished from physical changes.
   - When a physical change occurs, the physical properties of a substance will change (ice &#8594; water), but [its chemical identity will remain the same.]{color=red}
 
-![Slide image 5](assets/lect16c-chapter_8-11-review/image_005.png)
+@right
+
+![Chemical reaction transforms reactants into products](assets/lect16c-chapter_8-11-review/image_005.png)
 
 === layout: one-panel
 
@@ -206,11 +213,11 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @body
 
-- [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
-- [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
-- [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
-- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
-- A [catalyst]{underline=true} is a chemical agent that speeds up a reaction without being consumed by the reaction
+- [Reagent]{underline=true} &#8211; substance used in a reaction; may help without being consumed
+- [Reactant]{underline=true} &#8211; chemical species consumed by a reaction
+- [Product]{underline=true} &#8211; chemical species formed by a reaction
+- [Transition state]{underline=true} &#8211; fleeting, highest-energy arrangement atop the activation barrier
+- [Catalyst]{underline=true} &#8211; speeds a reaction by lowering its barrier; regenerated overall
 
 === layout: one-panel
 
@@ -218,51 +225,23 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @body
 
-- [Substrate]{underline=true} &#8211; a molecule (reagent) that is acted upon by an enzyme
-- [Ligand]{underline=true} &#8211; any substance that forms a complex with a biomolecule (enzyme) to serve a biological purpose
+- [Substrate]{underline=true} &#8211; reactant acted on by an enzyme
+- [Ligand]{underline=true} &#8211; a molecule or ion that binds to a target, such as an enzyme or receptor
   - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
-- [Cofactor]{underline=true} &#8211; a non-protein compound that binds to a protein and is required for activity, sometimes called Coenzyme
-- [Enzyme]{underline=true} &#8211; proteins that catalyze chemical reactions
-  - [Ribozyme]{underline=true} &#8211; RNA molecules that catalyze chemical reactions
+- [Cofactor]{underline=true} &#8211; a non-protein helper required for a protein's activity; a coenzyme is an organic cofactor
+- [Enzyme]{underline=true} &#8211; biological catalyst, usually a protein; catalytic RNA also acts as an enzyme
+  - [Ribozyme]{underline=true} &#8211; catalytic RNA
 - [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 6](assets/lect16c-chapter_8-11-review/image_006.jpg)
+![Activation-energy profiles with and without enzyme](assets/lect16c-chapter_8-11-review/labelled_006.svg)
 
-- Fig. 8-15
+@citation
 
-- *Progress of the reaction*
-
-- *Products*
-
-- *Reactants*
-
-- *&#8710;**_G_* *is unaffected*
-- *by enzyme*
-
-- *Course of*
-- *reaction*
-- *without*
-- *enzyme*
-
-- *Free energy*
-
-- *E**~A~*
-- *without*
-- *enzyme*
-
-- [*E*]{color=#DC202A}[*~A~*]{color=#DC202A} [*with*]{color=#DC202A}
-- [*enzyme*]{color=#DC202A}
-- [*is lower*]{color=#DC202A}
-
-- [*Course of*]{color=#DC202A}
-- [*reaction*]{color=#DC202A}
-- [*with enzyme*]{color=#DC202A}
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
 
@@ -270,7 +249,7 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 @left
 
-![Slide image 7](assets/lect16c-chapter_8-11-review/image_007.png)
+![Sucrose sits in a blue enzyme active site with a weakened bond marked](assets/lect16c-chapter_8-11-review/image_007.png)
 
 @right
 
@@ -282,18 +261,19 @@ Native reconstruction needed: 15 positioned diagram labels.
   - Covalently bonding to the substrate
 
 === layout: two-panels
-@replaceme
-
 
 @left
 
-![Slide image 8](assets/lect16c-chapter_8-11-review/image_008.jpg)
+![Effects of temperature and pH on enzyme activity](assets/lect16c-chapter_8-11-review/labelled_008.svg)
 
-Native reconstruction needed: 27 positioned diagram labels.
 
 @right
 
 - Both temperature and pH affect the reaction rate of an enzyme
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-over-one-panels
 
@@ -305,7 +285,7 @@ Native reconstruction needed: 27 positioned diagram labels.
 
 @top-right
 
-![Slide image 9](assets/lect16c-chapter_8-11-review/image_009.png)
+![A substrate fits the enzyme active site while a separate inhibitor occupies it in another panel](assets/lect16c-chapter_8-11-review/image_009.png)
 
 @bottom
 
@@ -321,49 +301,36 @@ Native reconstruction needed: 27 positioned diagram labels.
 - [*Non-competitive inhibitors*]{underline=true} bind to another part of an enzyme, causing the enzyme to change shape and making the active site less effective
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 10](assets/lect16c-chapter_8-11-review/image_010.jpg)
+![Normal binding, competitive inhibition, and noncompetitive inhibition](assets/lect16c-chapter_8-11-review/labelled_010.svg)
 
-- *(a) Normal binding*
+@citation
 
-- *(c) Noncompetitive inhibition*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-- *(b) Competitive inhibition*
-
-- *Noncompetitive inhibitor*
-
-- *Active site*
-
-- *Competitive*
-- *inhibitor*
-
-- *Substrate*
-
-- *Enzyme*
-
-- Fig. 8-19
 
 === layout: one-panel
-@replaceme
 
+# Feedback Inhibition
 
 @body
 
-![Slide image 11](assets/lect16c-chapter_8-11-review/image_011.jpg)
+![Feedback inhibition halts an enzyme pathway](assets/lect16c-chapter_8-11-review/labelled_011.svg)
 
-Native reconstruction needed: 16 positioned diagram labels.
+@citation
+
+Source: BIOL 301 Spring 2024 review slide.
+
 
 === layout: section
 
-# Summary
+# OpenStax Chapter 6 Summary
 
 === layout: one-panel
 
-# *Goals for Chapter 8*
+# *Goals for OpenStax Chapter 6*
 
 @body
 
@@ -380,7 +347,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 === layout: one-panel
 
-# *Chapter 8 Summary*
+# *OpenStax Chapter 6 Summary*
 
 @body
 
@@ -390,7 +357,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 === layout: one-panel
 
-# *Chapter 8 Summary*
+# *OpenStax Chapter 6 Summary*
 
 @body
 
@@ -399,17 +366,11 @@ Native reconstruction needed: 16 positioned diagram labels.
 - Describe the mechanisms by which enzymes lower activation energy
 - Describe how allosteric regulators may inhibit or stimulate the activity of an enzyme
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 11C*
+# Cellular Respiration: Glycolysis and Redox
 
-@body
-
-- Cellular Respiration
-- Chapter 9
-- Dr. Neil Voss
-- Feb 23, 2023
-- [(setup AV)]{color=red}
+## Lecture 11C, OpenStax Chapter 7
 
 === layout: one-panel
 
@@ -419,7 +380,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 - Cellular respiration has three (3) stages\:
   - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
-  - *Citric acid cycle* (completes the breakdown of glucose)
+  - *Pyruvate oxidation and citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
   - *Oxidative phosphorylation* (accounts for most of the ATP synthesis)
 
 === layout: one-panel
@@ -428,7 +389,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @body
 
-- Other than breaking bonds, redox reactions are another way for the cell to extract energy from molecules.
+- Cells extract usable energy through redox reactions as electrons move to lower-energy states, not by simply breaking bonds.
 - Redox reactions change the electron state of molecules.
 
 === layout: one-panel
@@ -454,64 +415,79 @@ Native reconstruction needed: 16 positioned diagram labels.
   - such as C-H or O-H bonds
   - Example\: C-OH to C-H, C=O to C-OH
 
-=== layout: one-panel
-@replaceme
-
+=== layout: two-panels
 # *Sources of Cellular Energy*
 
-@body
-
-![Slide image 12](assets/lect16c-chapter_8-11-review/image_012.png)
+@left
 
 - [most reduced]{color=#333399}
 
 - [most oxidized]{color=#333399}
 
+@right
+
+![Relative oxidation states of cellular energy carriers](assets/lect16c-chapter_8-11-review/image_012.png)
+
 === layout: one-panel
 
 
 @body
 
-![Slide image 13](assets/lect16c-chapter_8-11-review/image_013.png)
+![Redox reaction: NAD+ reduction and NADH oxidation](assets/lect16c-chapter_8-11-review/labelled_013.svg)
+
+@citation
+
+Copyright 2005 Pearson Prentice Hall, Inc.
 
 === layout: one-panel
-@replaceme
-
-# *Cellular Respiration*
+# *KNOW THIS: Cellular Respiration*
 
 @body
 
-![Slide image 14](assets/lect16c-chapter_8-11-review/image_014.jpg)
+![Cellular respiration redox transfer](assets/lect16c-chapter_8-11-review/labelled_014.svg)
 
-- [*becomes oxidized*]{color=#078FC2}
+@citation
 
-- [*becomes reduced*]{color=#078FC2}
-
-- Fig. 9-UN3
-
-- KNOW THIS
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
-
 # *Cellular Respiration*
 
 @body
 
 - Cellular respiration has three stages\:
   - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
-  - The *citric acid cycle* (completes the breakdown of glucose)
+  - *Pyruvate oxidation and the citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
   - *Oxidative phosphorylation* (accounts for most of the ATP synthesis) &#8211; includes the electron transport chain and chemiosmosis
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 15](assets/lect16c-chapter_8-11-review/image_015.jpg)
+![Cellular respiration stages and ATP accounting](assets/lect16c-chapter_8-11-review/labelled_015.svg)
 
-Native reconstruction needed: 21 positioned diagram labels.
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+=== layout: one-panel
+
+# Approximate ATP Yield from Glucose
+
+@body
+
+- Complete aerobic oxidation yields about *30 ATP per glucose in an animal cell*; estimates vary with the electron shuttle and accounting assumptions.
+- The historical 36-or-38 ATP values in the preceding Pearson figure overestimate modern accounting.
+- Fermentation adds no ATP beyond glycolysis: glycolysis yields 2 net ATP per glucose, while fermentation regenerates NAD^+^.
+
+@citation
+
+OpenStax, _Biology 2e_, Section 7.4, "Oxidative Phosphorylation"; see also Lecture 12C.
+
+@speaker-notes
+
+Use about 30 ATP for complete aerobic oxidation of glucose in animal cells. The precise yield depends in part on the shuttle and accounting assumptions; OpenStax Section 7.4 describes this variability. The inherited 36/38 ATP figure reflects an older accounting model. Lecture 12C and Lecture 6D use the modern approximate value. Fermentation regenerates NAD^+^ and does not add ATP beyond glycolysis.
+
 
 === layout: one-panel
 
@@ -528,89 +504,67 @@ Native reconstruction needed: 21 positioned diagram labels.
 - Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 16](assets/lect16c-chapter_8-11-review/image_016.jpg)
+![Glycolysis phases and net yield](assets/lect16c-chapter_8-11-review/labelled_016.svg)
 
-Native reconstruction needed: 23 positioned diagram labels.
+@citation
 
-=== layout: one-panel
-@replaceme
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
-
-@body
-
-![Slide image 17](assets/lect16c-chapter_8-11-review/image_017.jpg)
-
-- *Inputs*
-
-- *Glycolysis*
-
-- *Outputs*
-
-- *+*
-
-- *2*
-
-- *2*
-
-- *ATP*
-
-- *NADH*
-
-- *2*
-
-- *Glucose*
-
-- *Pyruvate*
-
-- Fig. 9-UN5
 
 === layout: one-panel
 
-# *Lecture 12B*
-
 @body
 
-- Cellular Respiration
-- Chapter 9
-- Dr. Neil Voss
-- Feb 28, 2023
-- [(setup AV)]{color=red}
+![Glycolysis inputs and outputs](assets/lect16c-chapter_8-11-review/labelled_017.svg)
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: section
+
+# Oxidation and ATP Production
+
+## 12B, OpenStax Chapter 7
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 18](assets/lect16c-chapter_8-11-review/image_018.jpg)
+![Pyruvate oxidation to acetyl-CoA](assets/lect16c-chapter_8-11-review/labelled_018.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@citation
 
-- Fig. 9-10
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect16c-chapter_8-11-review/image_019.jpg)
+![Citric acid cycle](assets/lect16c-chapter_8-11-review/labelled_019.svg)
+
+@citation
+
+_Biochemistry: A Short Course_, First Edition. Copyright 2010 W. H. Freeman and Company.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 20](assets/lect16c-chapter_8-11-review/image_020.jpg)
+![Citric acid cycle summary](assets/lect16c-chapter_8-11-review/labelled_020.svg)
 
-Native reconstruction needed: 19 positioned diagram labels.
+@citation
 
-- Fig. 9-UN6
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
 
 === layout: one-panel
 
@@ -635,7 +589,7 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-- The *electron transport chain* creates a electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
+- The *electron transport chain* creates an electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
   - Electrons are transferred from NADH or FADH~2~ to the electron transport chain
   - Electrons are passed through a number of proteins including *cytochromes* (each with an iron atom) to O~2~
   - The electron transport chain generates *no ATP*
@@ -645,7 +599,7 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-![Slide image 21](assets/lect16c-chapter_8-11-review/image_021.jpg)
+![Mitochondrial membrane complexes pass electrons to oxygen, pump protons, and power ATP synthase](assets/lect16c-chapter_8-11-review/image_021.jpg)
 
 === layout: one-panel
 
@@ -665,8 +619,8 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-- protons (H^+^) in the intermembrane space move back across the membrane, passing through channels in *ATP synthase*
-- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ATP
+- Protons (H^+^) move from the intermembrane space back into the mitochondrial matrix through *ATP synthase*
+- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ADP to form ATP
 - This is an example of *chemiosmosis*, the use of energy in a H^+^ gradient to drive cellular work
 
 === layout: one-panel
@@ -674,7 +628,7 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-![Slide image 22](assets/lect16c-chapter_8-11-review/image_022.jpg)
+![Protons accumulate in the mitochondrial intermembrane space as electrons move through the respiratory chain](assets/lect16c-chapter_8-11-review/image_022.jpg)
 
 === layout: one-panel
 
@@ -692,65 +646,34 @@ Native reconstruction needed: 19 positioned diagram labels.
 - \* 3&#160;protons per ATP is needed to turn ATP synthase
 - and 1&#160;proton is required for the inward transport of phosphate
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 12C*
+# Fermentation
+
+## Lecture 12C, OpenStax Chapter 7
+
+=== layout: one-panel
 
 @body
 
-- Fermentation
-- Chapter 9
-- Dr. Neil Voss
-- March 1, 2022
-- [(setup AV)]{color=red}
+![Cellular respiration and fermentation pathways](assets/lect16c-chapter_8-11-review/labelled_023.svg)
+
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 23](assets/lect16c-chapter_8-11-review/image_023.jpg)
-
-- Fig. 9-19
-
-- *Glucose*
-
-- *Glycolysis*
-
-- *Pyruvate*
-
-- *CYTOSOL*
-
-- *No O**~2~* *present\:*
-- *Fermentation*
-
-- *O**~2~* *present\:*
-- *Aerobic cellular*
-- *respiration*
-
-- *MITOCHONDRION*
-
-- *Acetyl CoA*
-
-- *Ethanol*
-- *or*
-- *lactate*
-
-- *Citric*
-- *acid*
-- *cycle*
-
-=== layout: one-panel
-@replaceme
-
 # *Inefficient Anaerobic Metabolism*
 
 @body
 
-- &#8710;G&#186;\`
+- Standard free-energy change (&#916;G&#176;&#8242;):
+  - Glucose &#8594; 2 lactate: &#8722;198 kJ/mol
+  - Glucose &#8594; 6 CO~2~: &#8722;2833 kJ/mol
 
-![Slide image 24](assets/lect16c-chapter_8-11-review/image_024.png)
+@speaker-notes
+
+Native text restored from the source slide; the imported solid-black bitmap did not contain its visible content.
 
 === layout: one-panel
 
@@ -768,65 +691,44 @@ Native reconstruction needed: 19 positioned diagram labels.
 
 @body
 
-![Slide image 25](assets/lect16c-chapter_8-11-review/image_025.jpg)
+![Pyruvate branches toward lactate, ethanol, or acetyl CoA with arrows showing NADH and NAD plus changes](assets/lect16c-chapter_8-11-review/image_025.jpg)
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 26](assets/lect16c-chapter_8-11-review/image_026.jpg)
+![Alcohol fermentation](assets/lect16c-chapter_8-11-review/labelled_026.svg)
 
-Native reconstruction needed: 16 positioned diagram labels.
+@citation
+
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 27](assets/lect16c-chapter_8-11-review/image_027.jpg)
+![Lactic acid fermentation](assets/lect16c-chapter_8-11-review/labelled_027.svg)
 
-- *Glucose*
+@citation
 
-- *2 ADP + 2*
-
-- *P*
-
-- *i*
-
-- *2 ATP*
-
-- *Glycolysis*
-
-- *2 NAD**^+^*
-
-- *2 NADH*
-
-- *+ 2 H**^+^*
-
-- *2 Pyruvate*
-
-- *2 Lactate*
-
-- *(b) Lactic acid fermentation*
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 28](assets/lect16c-chapter_8-11-review/image_028.jpg)
+![Catabolism and oxidative phosphorylation](assets/lect16c-chapter_8-11-review/labelled_028.svg)
 
-Native reconstruction needed: 16 positioned diagram labels.
+@citation
 
-- Fig. 9-20
+Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
 
 === layout: section
 
-# Summary
+# OpenStax Chapter 7 Summary
 
 === layout: one-panel
 
@@ -839,48 +741,35 @@ Native reconstruction needed: 16 positioned diagram labels.
 - In general terms, explain the role of the electron transport chain in cellular respiration
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
 - Explain where and how the respiratory electron transport chain creates a proton gradient
 - Distinguish between fermentation and aerobic respiration
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 13B*
+# Photosynthesis Overview
 
-@body
-
-- Photosynthesis Overview
-- Chapter 10
-- Dr. Neil Voss
-- March 2, 2023
+## Lecture 13B, OpenStax Chapter 8
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 29](assets/lect16c-chapter_8-11-review/image_029.jpg)
+![A chloroplast cutaway labels the envelope, stroma, thylakoid stacks, lumen, and connecting lamellae](assets/lect16c-chapter_8-11-review/image_029.jpg)
 
 === layout: one-panel
-@replaceme
-
-# Figure 10.UN01
+# Photosynthesis Overall Equation
 
 @body
 
-![Slide image 30](assets/lect16c-chapter_8-11-review/image_030.jpg)
+![Photosynthesis overall reaction and redox changes](assets/lect16c-chapter_8-11-review/labelled_030.svg)
 
-- *Energy   &#61483;   6 CO**~2~*   *&#61483;   6 H**~2~**O*
+@citation
 
-- *C**~6~* *H**~12~* *O**~6~* *&#61483;   6 O**~2~*
-
-- [*becomes reduced*]{color=#0F90D1}
-
-- [*becomes oxidized*]{color=#0F90D1}
+Copyright 2011 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -892,19 +781,19 @@ Native reconstruction needed: 16 positioned diagram labels.
   - *Light reactions* (the _photo_ part)
   - *Calvin cycle* (the _synthesis_ part)
 
-=== layout: one-panel
-@replaceme
-
+=== layout: two-panels
 # *Light reactions*
 
-@body
+@left
 
-![Slide image 31](assets/lect16c-chapter_8-11-review/image_031.jpg)
+![A chloroplast cutaway labels the stroma, membrane layers, thylakoids and lumen.](assets/lect16c-chapter_8-11-review/image_031.jpg)
+
+@right
 
 - The light reactions (in the thylakoids)\:
   - Split H~2~O
   - Release O~2~
-  - Reduce *NADP**^+^* to NADPH
+  - Reduce NADP^+^ to NADPH
   - Generate ATP from ADP by *photophosphorylation*
 
 === layout: one-panel
@@ -912,48 +801,47 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @body
 
-![Slide image 32](assets/lect16c-chapter_8-11-review/image_032.jpg)
+![Light raises electrons at two photosystems as water supplies electrons and the pathway makes ATP and reducing power](assets/lect16c-chapter_8-11-review/image_032.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 33](assets/lect16c-chapter_8-11-review/image_033.jpg)
+![Light-driven electron flow splits water, moves protons across a membrane, and supports NADPH and ATP formation](assets/lect16c-chapter_8-11-review/image_033.jpg)
 
-=== layout: one-panel
-@replaceme
-
+=== layout: two-panels
 # *Calvin cycle*
 
-@body
+@left
 
-- The Calvin cycle (in the stroma) forms sugar from CO~2~, using ATP and NADPH
-- The Calvin cycle begins with *carbon fixation*, incorporating CO~2~ into organic molecules
+- In the chloroplast stroma, the Calvin cycle uses ATP and NADPH to make sugar precursors.
+- *Carbon fixation* adds carbon from CO~2~ to an organic molecule.
 
-![Slide image 33](assets/lect16c-chapter_8-11-review/image_031.jpg)
+@right
 
-=== layout: one-panel
-@replaceme
+![A chloroplast cutaway labels the stroma, membrane layers, thylakoids and lumen.](assets/lect16c-chapter_8-11-review/image_031.jpg)
 
+@speaker-notes
 
-@body
-
-![Slide image 34](assets/lect16c-chapter_8-11-review/image_034.jpg)
-
-Native reconstruction needed: 16 positioned diagram labels.
+Point to the stroma outside the green thylakoid stacks for the Calvin cycle; the light reactions occur in the thylakoid membrane.
 
 === layout: one-panel
 
-# *Lecture 13C*
-
 @body
 
-- Photosynthesis\:
-- Light
-- Chapter 10
-- Dr. Neil Voss
-- March 2, 2023
+![Photosynthesis overview within a chloroplast](assets/lect16c-chapter_8-11-review/labelled_034.svg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: section
+
+# Photosynthesis: Light
+
+## Lecture 13C, OpenStax Chapter 8
 
 === layout: one-panel
 
@@ -961,28 +849,24 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @body
 
-![Slide image 35](assets/lect16c-chapter_8-11-review/image_035.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 36](assets/lect16c-chapter_8-11-review/image_036.jpg)
-
-Native reconstruction needed: 27 positioned diagram labels.
+![A long red wave is labeled lower energy while a shorter violet wave is labeled higher energy](assets/lect16c-chapter_8-11-review/image_035.png)
 
 === layout: one-panel
 
-# *Lecture 13C*
-
 @body
 
-- Photosynthesis &#8211; Light Reactions
-- Chapter 10
-- Dr. Neil Voss
-- March 2, 2023
+![Absorption and action spectra](assets/lect16c-chapter_8-11-review/labelled_036.svg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: section
+
+# Photosynthesis: Light Reactions
+
+## Lecture 13D, OpenStax Chapter 8
 
 === layout: one-panel
 
@@ -998,125 +882,108 @@ Native reconstruction needed: 27 positioned diagram labels.
   - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 37](assets/lect16c-chapter_8-11-review/image_037.jpg)
+![Light-harvesting complex and reaction center](assets/lect16c-chapter_8-11-review/labelled_037.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+=== layout: section
+
+# Photosynthesis: Electron Flow
+
+## Lecture 14B, OpenStax Chapter 8
 
 === layout: one-panel
 
-# *Lecture 13E*
-
 @body
 
-- Photosynthesis
-- Electron Flow
-- Chapter 10
-- Dr. Neil Voss
-- March 2, 2023
+![Thylakoid electron transport chain](assets/lect16c-chapter_8-11-review/labelled_038.svg)
 
-=== layout: one-panel
-@replaceme
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 
-@body
+=== layout: big-image
 
-![Slide image 38](assets/lect16c-chapter_8-11-review/image_038.jpg)
+@image
 
-Native reconstruction needed: 37 positioned diagram labels.
+![Photosystems II and I in the mill analogy for electron transfer and ATP formation](assets/lect16c-chapter_8-11-review/photosynthesis-mill-analogy.svg)
 
-- *Electron transport chain*
+@caption
 
-- *Electron*
-- *transport*
-- *chain*
+Electron transfer builds a proton gradient; proton flow through ATP synthase, not electrons, drives ATP formation.
 
-- Fig. 10-13-5
+@speaker-notes
 
-=== layout: one-panel
-@replaceme
+The first lift represents light exciting an electron in Photosystem II; its downhill transfer through the electron-transport chain helps build the proton gradient that drives ATP synthase. The second lift represents light re-exciting the electron in Photosystem I; it ultimately helps reduce NADP+ to NADPH. In the real chloroplast, proton flow through ATP synthase drives ATP formation; the turbine is an analogy, not the electron itself making ATP. The original illustration and its &#169; 2008 Pearson credit are retained in the image.
 
-
-@body
-
-![Slide image 39](assets/lect16c-chapter_8-11-review/image_039.jpg)
-
-Native reconstruction needed: 15 positioned diagram labels.
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 40](assets/lect16c-chapter_8-11-review/image_040.jpg)
-
-Native reconstruction needed: 13 positioned diagram labels.
-
-- Fig. 10-15
 
 === layout: one-panel
 
-# *Lecture 14B*
-
 @body
 
-- Photosynthesis
-- ATP Production
-- Chapter 10
-- Dr. Neil Voss
-- March 14, 2023
+![Photosystem I and NADPH formation](assets/lect16c-chapter_8-11-review/labelled_040.svg)
+
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
+
+=== layout: section
+
+# Photosynthesis: ATP Production
+
+## Lecture 14C, OpenStax Chapter 8
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 41](assets/lect16c-chapter_8-11-review/image_041.jpg)
+![Photophosphorylation and proton flow](assets/lect16c-chapter_8-11-review/labelled_041.svg)
 
-Native reconstruction needed: 22 positioned diagram labels.
+@citation
+
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 42](assets/lect16c-chapter_8-11-review/image_042.jpg)
+![Chemiosmosis in chloroplasts](assets/lect16c-chapter_8-11-review/labelled_042.svg)
 
-Native reconstruction needed: 33 positioned diagram labels.
+@citation
 
-- Fig. 10-17
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 43](assets/lect16c-chapter_8-11-review/image_043.jpg)
+![A thylakoid membrane diagram shows stacked and unstacked regions with photosystems and ATP synthase](assets/lect16c-chapter_8-11-review/image_043.jpg)
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 14C*
+# Photosynthesis: Calvin Cycle
 
-@body
-
-- Photosynthesis &#8211; Dark Reactions
-- Chapter 10
-- Dr. Neil Voss
-- March 14, 2023
+## Lecture 14D, OpenStax Chapter 8
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 44](assets/lect16c-chapter_8-11-review/image_044.jpg)
+![The Calvin cycle diagram groups carbon fixation, reduction, and acceptor regeneration around the cycle](assets/lect16c-chapter_8-11-review/image_044.jpg)
 
 === layout: one-panel
 
@@ -1130,34 +997,14 @@ Native reconstruction needed: 33 positioned diagram labels.
 - Photosynthesis produces O~2~ in addition to food
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 45](assets/lect16c-chapter_8-11-review/image_045.jpg)
+![Calvin cycle phases and carbon accounting](assets/lect16c-chapter_8-11-review/labelled_045.svg)
 
-- Fig. 10-UN2
+@citation
 
-- *Regeneration of*
-- *CO**~2~* *acceptor*
-
-- *1 G3P (3C)*
-
-- *Reduction*
-
-- *Carbon fixation*
-
-- *3 CO**~2~*
-
-- *Calvin*
-- *Cycle*
-
-- *6 - 3C*
-
-- *5 - 3C*
-
-- *3 - 5C*
+Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -1170,17 +1017,11 @@ Native reconstruction needed: 33 positioned diagram labels.
 - Describe the similarities and differences  between oxidative phosphorylation in  mitochondria and photophosphorylation in  chloroplasts
 - Describe the role of ATP and NADPH in the  Calvin cycle
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 14D*
+# Photosynthesis: C3, C4, and CAM Plants
 
-@body
-
-- Photosynthesis
-- C3 and C4 Plants
-- Chapter 10
-- Dr. Neil Voss
-- March 14, 2023
+## Lecture 14E, OpenStax Chapter 8
 
 === layout: one-panel
 
@@ -1201,29 +1042,21 @@ Native reconstruction needed: 33 positioned diagram labels.
 
 @body
 
-![Slide image 46](assets/lect16c-chapter_8-11-review/image_046.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 47](assets/lect16c-chapter_8-11-review/image_047.jpg)
-
-Native reconstruction needed: 24 positioned diagram labels.
+![Carbon moves from mesophyll cells to bundle sheath cells before the Calvin cycle produces sugar](assets/lect16c-chapter_8-11-review/image_046.png)
 
 === layout: one-panel
 
-# *Lecture 15B*
-
 @body
 
-- Cell Communication
-- Part 1
-- Chapter 11
-- Dr. Neil Voss
-- March 16, 2023
+![C4 and CAM carbon-concentrating pathways](assets/lect16c-chapter_8-11-review/labelled_047.svg)
+
+
+
+=== layout: section
+
+# Cell Signaling: Pathways and Types
+
+## Lecture 15B, OpenStax Chapter 9
 
 === layout: one-panel
 
@@ -1246,17 +1079,11 @@ Native reconstruction needed: 24 positioned diagram labels.
   - [*Type of molecule transferred*]{underline=true} &#8211; Hydrophobic and hydrophilic
   - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
 
-=== layout: one-panel
+=== layout: section
 
-# *Lecture 15C*
+# Cell Signaling: Reception
 
-@body
-
-- Cell Communication
-- Part 2 Reception
-- Chapter 11
-- Dr. Neil Voss
-- March 16, 2023
+## Lecture 15C, OpenStax Chapter 9
 
 === layout: one-panel
 
@@ -1270,15 +1097,13 @@ Native reconstruction needed: 24 positioned diagram labels.
   - *Response* &#8211; react to the signal
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.6-3
+# Three Stages of Cell Signaling
 
 @body
 
-![Slide image 48](assets/lect16c-chapter_8-11-review/image_048.jpg)
+![Three stages of cell signaling](assets/lect16c-chapter_8-11-review/labelled_048.svg)
 
-Native reconstruction needed: 16 positioned diagram labels.
+
 
 === layout: one-panel
 
@@ -1287,8 +1112,9 @@ Native reconstruction needed: 16 positioned diagram labels.
 @body
 
 - Intracellular
-  - Nuclear &#8211; what type of response?
-  - Cytoplasmic &#8211; immune response
+  - Nuclear receptor: Which response can follow ligand binding here? Gene expression.
+  - Ligand-bound cytoplasmic receptors can move into the nucleus.
+  - Some cytoplasmic-receptor pathways support immune responses.
 - Cell surface (transmembrane proteins)
   - G-protein coupled receptors (GPCR)
   - Receptor tyrosine kinases (RTK)
@@ -1300,7 +1126,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 @body
 
-- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that are transported to [distant organs]{color=red} to regulate physiology and behavior.
+- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that is transported to [distant organs]{color=red} to regulate physiology and behavior.
   - Hormones are required for the correct development of animals, plants and fungi.
 - In vertebrates, [endocrine glands]{color=red} are specialized organs that secrete hormones into the [endocrine signaling system]{color=red}.
 - This vague definition of a hormone means many different classes of molecule can be defined as hormones
@@ -1312,7 +1138,7 @@ Native reconstruction needed: 16 positioned diagram labels.
 @body
 
 - Some receptor proteins are intracellular, found in the cytosol or nucleus of target cells
-- Small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
+- Some small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
   - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
 - An activated hormone-receptor complex can act as a [*transcription factor, turning on specific genes*]{underline=true}
 
@@ -1338,15 +1164,13 @@ Native reconstruction needed: 16 positioned diagram labels.
 - The G protein acts as an on/off switch\: If GDP is bound to the G protein, the G protein is inactive
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.8b
+# G Protein-Coupled Receptor Signaling
 
 @body
 
-![Slide image 49](assets/lect16c-chapter_8-11-review/image_049.jpg)
+![G protein-coupled receptor signaling pathway](assets/lect16c-chapter_8-11-review/labelled_049.svg)
 
-Native reconstruction needed: 23 positioned diagram labels.
+
 
 === layout: one-panel
 
@@ -1358,15 +1182,13 @@ Native reconstruction needed: 23 positioned diagram labels.
 - A receptor tyrosine kinase can trigger multiple signal transduction pathways at once
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.8c
+# Receptor Tyrosine Kinase Signaling
 
 @body
 
-![Slide image 50](assets/lect16c-chapter_8-11-review/image_050.jpg)
+![Receptor tyrosine kinase signaling pathways](assets/lect16c-chapter_8-11-review/labelled_050.svg)
 
-Native reconstruction needed: 69 positioned diagram labels.
+
 
 === layout: one-panel
 
@@ -1378,48 +1200,18 @@ Native reconstruction needed: 69 positioned diagram labels.
 - When a signal molecule binds as a ligand to the receptor, the gate allows specific ions, such as Na^+^ or Ca^2+^, through a channel in the receptor
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.8d-3
+# Ligand-Gated Ion Channel
 
 @body
 
-![Slide image 51](assets/lect16c-chapter_8-11-review/image_051.jpg)
+![Ligand-gated ion channel signaling](assets/lect16c-chapter_8-11-review/labelled_051.svg)
 
-- *1*
 
-- *Ions*
+=== layout: section
 
-- *Plasma*
-- *membrane*
+# Cell Signaling: Transduction
 
-- *Ligand-gated ion channel receptor*
-
-- *Gate closed*
-
-- *Signaling molecule (ligand)*
-
-- *Gate open*
-
-- *2*
-
-- *Cellular response*
-
-- *Gate closed*
-
-- *3*
-
-=== layout: one-panel
-
-# *Lecture 15D*
-
-@body
-
-- Cell Communication
-- Part 3\: Transduction
-- Chapter 11
-- Dr. Neil Voss
-- March 16, 2023
+## Lecture 15D, OpenStax Chapter 9
 
 === layout: one-panel
 
@@ -1432,13 +1224,11 @@ Native reconstruction needed: 69 positioned diagram labels.
 - At each step, the signal is transduced into a different form, usually a shape change in a protein
 
 === layout: two-panels
-@replaceme
-
 # *Kinases and Phosphatases*
 
 @left
 
-![Slide image 52](assets/lect16c-chapter_8-11-review/image_052.png)
+![Kinase adds a phosphate as phosphatase removes one, with paired protein diagrams showing changed activity](assets/lect16c-chapter_8-11-review/image_052.png)
 
 @right
 
@@ -1467,122 +1257,83 @@ Native reconstruction needed: 69 positioned diagram labels.
 
 @right
 
-![Slide image 53](assets/lect16c-chapter_8-11-review/image_053.png)
+![A structural formula shows adenine, ribose, and a phosphate joined in a cyclic arrangement](assets/lect16c-chapter_8-11-review/image_053.png)
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.12
+# Second Messenger Relay
 
 @body
 
-![Slide image 54](assets/lect16c-chapter_8-11-review/image_054.jpg)
+![GPCR, cAMP, and protein kinase A relay](assets/lect16c-chapter_8-11-review/labelled_054.svg)
 
-- *First messenger (signaling molecule such as epinephrine)*
-
-- *G protein*
-
-- *Adenylyl cyclase*
-
-- *G protein-coupled receptor*
-
-- *Second messenger*
-
-- *Cellular responses*
-
-- *Protein kinase A*
-
-- *GTP*
-
-- *ATP*
-
-- *cAMP*
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.13
+# How Cells Restore Low Cytosolic Calcium
 
 @body
 
-![Slide image 55](assets/lect16c-chapter_8-11-review/image_055.jpg)
+![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect16c-chapter_8-11-review/calcium-reset.drawn.svg)
 
-Native reconstruction needed: 13 positioned diagram labels.
+@citation
+
+[Calcium homeostasis and signaling (Physiological Reviews)](https://journals.physiology.org/doi/10.1152/physrev.00041.2020)
+
+@speaker-notes
+
+Ask students which routes use ATP directly and which depend on voltage. Plasma membrane pumps export Ca^2+^ and ER pumps return it to the ER using ATP; mitochondrial uptake is driven by the inner membrane potential. These routes preserve low resting cytosolic Ca^2+^, allowing a rise to function as a signal.
+
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.14-3
+# Calcium Signaling
 
 @body
 
-![Slide image 56](assets/lect16c-chapter_8-11-review/image_056.jpg)
+![IP3 opens a channel in the endoplasmic reticulum. Calcium reaches cytosolic proteins and triggers responses.](assets/lect16c-chapter_8-11-review/labelled_056.svg)
 
-Native reconstruction needed: 18 positioned diagram labels.
+@speaker-notes
+
+Ask which way calcium moves when the channel opens and what restores the resting distribution. Answer into cytosol, pumps restore low cytosolic calcium.
+
+
+=== layout: section
+
+# Cell Signaling: Response
+
+## Lecture 16B Response, OpenStax Chapter 9
 
 === layout: one-panel
-
-# *Lecture 15E*
+# Cell Response to a Signal
 
 @body
 
-- Cell Communication
-- Part 4\: Response
-- Chapter 11
-- Dr. Neil Voss
-- March 21, 2023
+![Growth factor signaling and cell response](assets/lect16c-chapter_8-11-review/labelled_057.svg)
+
+
 
 === layout: one-panel
-@replaceme
-
-# Figure 11.15
+# How Cells Combine Signals
 
 @body
 
-![Slide image 57](assets/lect16c-chapter_8-11-review/image_057.jpg)
+![Three panels show one receptor branching to pathways, two receptors converging, and pathways influencing each other](assets/lect16c-chapter_8-11-review/image_058.jpg)
 
-Native reconstruction needed: 14 positioned diagram labels.
+@speaker-notes
+
+Point out the three panels: signal divergence, signal convergence, and pathway crosstalk.
 
 === layout: one-panel
-@replaceme
-
+# Scaffold Proteins in Signaling
 
 @body
 
-- *Figure 14-2B*
+![Scaffold protein assembles a signaling pathway](assets/lect16c-chapter_8-11-review/labelled_059.svg)
 
-![Slide image 58](assets/lect16c-chapter_8-11-review/image_058.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: section
 
-# Figure 11.18
+# Cell Death: Apoptosis, Autophagy, and Necrosis
 
-@body
-
-![Slide image 59](assets/lect16c-chapter_8-11-review/image_059.jpg)
-
-- *Signaling molecule*
-
-- *Receptor*
-
-- *Scaffolding protein*
-
-- *Plasma membrane*
-
-- *Three different protein kinases*
-
-=== layout: one-panel
-
-# *Lecture 16C*
-
-@body
-
-- Cell Communication
-- Part 5\: Cell Death
-- Chapter 11
-- Dr. Neil Voss
-- March 21, 2023
+## Lecture 16B Cell Death, OpenStax Chapter 9
 
 === layout: two-panels
 
@@ -1597,7 +1348,7 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @right
 
-![Slide image 60](assets/lect16c-chapter_8-11-review/image_060.png)
+![A cell-like sphere with a dense red center is surrounded by scattered fragments against black](assets/lect16c-chapter_8-11-review/image_060.png)
 
 === layout: one-panel
 
@@ -1605,21 +1356,33 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-- Cell Death can be [intentional programmed cell death (PCD)]{color=orange} or [unintentional due to damage]{color=green}.
-- [Apoptosis]{color=purple} (type I cell-death) &#8211; [extracellular]{color=purple} programmed cell death (PCD)
-- [Autophagy]{color=red} (type II cell-death) &#8211; [cytoplasmic]{color=red} programmed cell death (PCD)
-- [Necrosis]{color=green} &#8211; cell that has been [badly damaged]{color=green} through external forces
+- Cell death can follow regulated processes or accidental damage.
+- In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. These labels do not make autophagy itself a death process.
+- [Apoptosis]{color=purple} (historically type I cell death) &#8211; a regulated cell-death process with characteristic cell changes
+- [Autophagy]{color=red} (historically linked with type II cell death) &#8211; a cytoplasmic recycling process that can support survival; it is not by itself proof of cell death
+- [Necrosis]{color=green} describes a cell-death morphology that can be accidental or regulated.
 
-=== layout: one-panel
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+
+=== layout: two-panels
 
 # *Autophagy*
 
-@body
+@left
 
-- [Autophagy]{color=red underline=true} (type II cell-death) &#8211; programmed cell death (PCD) that occurs in the [cytoplasm]{color=red} of the cell.
-- Large vacuoles that eat away organelles in a specific sequence prior to the destruction of the nucleus.
+- [Autophagy]{color=red underline=true} is a process in the [cytoplasm]{color=red} that recycles cell contents, including organelles, and often helps cells survive.
+- Vacuoles alone establish neither ongoing autophagic flux nor that autophagy caused cell death.
+- Use _autophagy-dependent cell death_ only when evidence shows that the autophagy machinery is necessary for the death.
 
-![Slide image 61](assets/lect16c-chapter_8-11-review/image_061.png)
+@right
+
+![Autophagy stages](assets/lect16c-chapter_8-11-review/image_061.png)
+
+@citation
+
+Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
 
 === layout: two-panels
 
@@ -1627,13 +1390,12 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @left
 
-![Slide image 62](assets/lect16c-chapter_8-11-review/image_062.png)
+![A swelling cell ruptures and releases contents, while a phagocyte approaches the debris](assets/lect16c-chapter_8-11-review/image_062.png)
 
 @right
 
-- Necrosis &#8211; cell that has been badly damaged through external forces
-- The cell undergoes swelling followed by [uncontrolled rupture]{color=green} of the cell membrane with [cell contents being expelled.]{color=green}
-  - These cell contents often then go on to cause inflammation in nearby cells
+- Necrosis often includes cell swelling and membrane rupture; this morphology can follow accidental injury or regulated cell death.
+- Rupture releases cell contents, which can cause inflammation in nearby cells.
 
 === layout: two-panels
 
@@ -1641,11 +1403,11 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @left
 
-![Slide image 63](assets/lect16c-chapter_8-11-review/image_063.png)
+![A cell progresses through chromatin condensation, membrane blebbing, nuclear collapse, and fragment formation](assets/lect16c-chapter_8-11-review/image_063.png)
 
 @right
 
-- [*Apoptosis*]{color=purple underline=true} is programmed cell death (PCD) or controlled cell suicide
+- [*Apoptosis*]{color=purple underline=true} is a regulated cell-death process.
 - A cell is [chopped and packaged into vesicles]{color=purple} that are digested by scavenger cells
 - Apoptosis [*prevents enzymes from leaking out*]{color=purple underline=true} of a dying cell and [*damaging neighboring cells*]{color=purple underline=true}
 
@@ -1655,12 +1417,12 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 @body
 
-- Apoptosis evolved early in animal evolution and is essential for the development and maintenance of all animals
-- Apoptosis may be involved in some diseases (for example, Parkinson&#8217;s and Alzheimer&#8217;s); interference with apoptosis may contribute to some cancers
+- Apoptosis evolved early in animals and supports development and maintenance.
+- Apoptosis may contribute to Parkinson's or Alzheimer's; reduced apoptosis may contribute to some cancers.
 
 === layout: section
 
-# Chapter 11 Summary
+# OpenStax Chapter 9 Summary
 
 === layout: one-panel
 
@@ -1680,9 +1442,62 @@ Native reconstruction needed: 14 positioned diagram labels.
 
 - Define the term _second messenger_; briefly describe the role of these molecules in signaling pathways
 - Explain why different types of cells may respond differently to the same signal molecule
-- Describe the role of apoptosis in normal development and degenerative disease in vertebrates
+- Explain apoptosis in development and degenerative disease.
+
+=== layout: one-panel
+
+# Four-Topic Diagnostic
+
+@body
+
+On paper, mark A-C *accurate* or *needs repair* and add a causal link for each. For D, identify the first and second messengers and justify by location. Record your own reasoning before comparing. (4 min individual; 3 min with a partner to explain the evidence and causal links.)
+
+- A. An enzyme makes a reaction with negative &#916;_G_ more spontaneous by making &#916;_G_ more negative.
+- B. In aerobic respiration, electron transport builds an H^+^ gradient; H^+^ flow through ATP synthase supports ATP synthesis.
+- C. Light reactions split water and produce ATP and NADPH; the Calvin cycle uses ATP and NADPH to fix CO~2~.
+- D. Epinephrine binds a GPCR, then intracellular cAMP rises. Identify the first and second messengers; justify by location.
+
+@citation
+
+Item D adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Give 4 minutes for independent written judgments and evidence, then 3 minutes for partners to explain their reasoning before the reveal. Accept plain text or a paper grid; nobody has to speak to participate. For a short Tuesday meeting, use this as the cumulative check after selecting only the topic slides students most need.
+
+=== layout: one-panel
+
+# Diagnostic Feedback: Repair the Causal Links
+
+@body
+
+- A. *Needs repair.* Enzymes lower activation energy; they do not change &#916;_G_.
+- B. *Accurate.* Electron transfer powers proton pumping; the gradient drives ATP synthase.
+- C. *Accurate.* Thylakoid light reactions make ATP and NADPH; the stroma Calvin cycle uses them to fix carbon.
+- D. *Epinephrine* is the extracellular first messenger; *cAMP* is the intracellular second messenger.
+
+After reviewing the feedback, revise one answer and name the study move you will use next (2 min). Choose the move linked to a claim you missed.
+
+@speaker-notes
+
+During the 2-minute revision, point students to the study move linked to a missed item: A, sketch a free-energy profile and label activation energy and &#916;_G_; B, trace NADH to the proton gradient to ATP synthase; C, draw the thylakoid and stroma and label exchanged carriers; D, order ligand, GPCR, G protein, adenylyl cyclase, cAMP, and response. Afterward, ask which link needs another pass and use that response to choose the next example or study prompt.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- A reaction's &#916;_G_ describes its free-energy change; enzymes lower activation energy without changing &#916;_G_.
+- Respiration moves energy from glucose through electron carriers and a proton gradient to ATP; fermentation regenerates NAD^+^ when oxygen is unavailable.
+- Photosynthesis uses light reactions to make ATP and NADPH, then uses those carriers to build carbohydrates from CO~2~.
+- Cell signals change form from ligand binding to intracellular relay and response; cAMP is one possible second messenger.
+- When an answer feels uncertain, draw the locations and arrows in the process before memorizing a term list.
+
+=== layout: theend
 
 # THE END

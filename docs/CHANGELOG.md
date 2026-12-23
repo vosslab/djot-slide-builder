@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+### BIOL 301 Spring 2027 refresh
+
+- Crosswalk the unchanged BIOL 301 content sequence across 63 academic decks to OpenStax Biology 2e
+  sections, with 25 optional compact live routes and mapped source slides in the
+  [instructor inventory](../biol301/SPRING_2027_INVENTORY.md) and [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md).
+- Document standalone practice tasks with separate student and instructor key pages, including 22
+  BPQ case pairs.
+- Map the current nine-capability cancer model and compare checkpoint blockade with CAR T-cell
+  therapy in the cancer teaching route.
+
 ### Cross-course slide cleanup
 
 - Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.

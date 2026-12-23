@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<title>Electron relay</title>
+<desc>Electrons move from PS II through Pq, cytochrome complex, and Pc to PS I; proton movement builds a gradient.</desc>
+
+<text x="24" y="49" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#668091">STROMA</text>
+<path d="M 60 315 L 1140 315 M 60 355 L 1140 355" stroke="#9bb0bd" stroke-width="4"/>
+<text x="24" y="560" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#668091">THYLAKOID LUMEN</text>
+<text x="600" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#668091">Schematic flow; not to scale</text>
+<text x="62" y="224" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#bd7900">light</text>
+<path d="M 45 230 L 118 278" fill="none" stroke="#bd7900" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 101.91 276.99 L 118 278 L 110.70 263.62 Z" fill="#bd7900"/>
+<path d="M 150 281 L 150 207" fill="none" stroke="#b74432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 158.00 221.00 L 150 207 L 142.00 221.00 Z" fill="#b74432"/>
+<rect x="85" y="285" width="130" height="100" rx="18" fill="#e5f1f7" stroke="#245f86" stroke-width="5"/>
+<text x="150" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17324a">PS II</text>
+<text x="150" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324a">P680</text>
+<rect x="60" y="133" width="180" height="66" rx="12" fill="#fff0c2" stroke="#bd7900" stroke-width="4"/>
+<text x="150" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#17324a">PS II primary</text>
+<text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#17324a">acceptor</text>
+<rect x="680" y="285" width="130" height="100" rx="18" fill="#e5f1f7" stroke="#245f86" stroke-width="5"/>
+<text x="745" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17324a">PS I</text>
+<text x="745" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324a">P700</text>
+<rect x="280" y="301" width="70" height="68" rx="14" fill="#e5f1f7" stroke="#245f86" stroke-width="4"/>
+<text x="315.0" y="343.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#17324a">Pq</text>
+<rect x="390" y="301" width="143" height="68" rx="14" fill="#e5f1f7" stroke="#245f86" stroke-width="4"/>
+<text x="461.5" y="330.15" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#17324a">Cytochrome</text>
+<text x="461.5" y="353.15" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#17324a">complex</text>
+<rect x="590" y="301" width="60" height="68" rx="14" fill="#e5f1f7" stroke="#245f86" stroke-width="4"/>
+<text x="620.0" y="342.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#17324a">Pc</text>
+<path d="M 355 335 L 385 335" fill="none" stroke="#b74432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 371.00 343.00 L 385 335 L 371.00 327.00 Z" fill="#b74432"/>
+<path d="M 538 335 L 585 335" fill="none" stroke="#b74432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 571.00 343.00 L 585 335 L 571.00 327.00 Z" fill="#b74432"/>
+<path d="M 655 335 L 675 335" fill="none" stroke="#b74432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 661.00 343.00 L 675 335 L 661.00 327.00 Z" fill="#b74432"/>
+<path d="M 243 169 L 314 295" fill="none" stroke="#b74432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300.16 286.73 L 314 295 L 314.10 278.88 Z" fill="#b74432"/>
+<text x="75" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#17324a">H2O</text>
+<path d="M 150 430 L 150 390" fill="none" stroke="#245f86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 158.00 404.00 L 150 390 L 142.00 404.00 Z" fill="#245f86"/>
+<text x="225" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#17324a">O2 released</text>
+<path d="M 560 280 L 560 390" fill="none" stroke="#71489a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 552.00 376.00 L 560 390 L 568.00 376.00 Z" fill="#71489a"/>
+<text x="585" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#71489a">H+</text>
+<text x="560" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#71489a">H+ gradient supports ATP synthesis</text>
+</svg>

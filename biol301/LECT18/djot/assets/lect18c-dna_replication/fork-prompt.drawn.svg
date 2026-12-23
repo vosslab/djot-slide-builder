@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="468" viewBox="0 0 640 468" role="img" aria-labelledby="title desc">
+  <title id="title">Replication fork direction prompt</title>
+  <desc id="desc">A rightward-moving replication fork opens toward the left. The upper parental template runs 3 prime to 5 prime from left to right, and the lower template runs 5 prime to 3 prime. Base pairs connect the templates only in the duplex region.</desc>
+  <g fill="none" stroke="#17324d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 100 H350 L455 214 H578"/>
+    <path d="M65 380 H350 L455 266 H578"/>
+  </g>
+  <g stroke="#17324d" stroke-width="2.5" stroke-linecap="round">
+    <path d="M468 214 V266 M490 214 V266 M512 214 V266 M534 214 V266 M556 214 V266 M578 214 V266"/>
+  </g>
+  <g fill="#17324d" font-family="'Atkinson Hyperlegible Next', sans-serif" font-size="28">
+    <text x="65" y="88">3&#8242;</text>
+    <text x="585" y="198">5&#8242;</text>
+    <text x="65" y="414">5&#8242;</text>
+    <text x="585" y="300">3&#8242;</text>
+    <text x="420" y="56" font-size="26">fork movement</text>
+  </g>
+  <g fill="none" stroke="#17324d" stroke-width="3.5" stroke-linecap="round">
+    <path d="M440 76 H558"/>
+  </g>
+  <path d="M558 76 L544 68 V84 Z" fill="#17324d"/>
+</svg>

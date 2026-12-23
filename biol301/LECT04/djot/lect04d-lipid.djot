@@ -6,11 +6,29 @@ color-theme: genetics
 
 ## Lipids
 
-## Chapter 5
+## Chapter 3
 
 ## Dr. Neil Voss
 
 ## January 28, 2027
+
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+- Describe the shared properties and major types of lipids.
+- Explain how fatty acid structure affects packing and fat consistency.
+- Describe how phospholipids form membranes and identify the main parts of a steroid.
+
+@citation
+
+OpenStax, _Biology 2e_, section 3.3.
+
+=== layout: section
+
+# What Makes A Lipid?
 
 === layout: multiple-choice
 
@@ -30,32 +48,32 @@ All lipids
 
 === layout: one-panel
 
-# *Lipids*
+# Lipids
 
 @body
 
 - Do not form long polymers
 - Made of hydrocarbons making them hydrophobic
-- Biological lipids are fats, phospholipids, steroids, and some vitamins
+- Major lipid types include fats, phospholipids, steroids, and some vitamins
 - Other lipids include oils, detergents, and waxes
 
-=== layout: one-panel
-@replaceme
+=== layout: stacked-panels
 
-# *Fats*
+# Fats
 
-@body
+@top
 
 - *Fats* are constructed from two types of smaller molecules\: glycerol and fatty acids
 - Glycerol is a three-carbon sugar alcohol with a hydroxyl group attached to each carbon
 - A *fatty acid* consists of a carboxyl group attached to a long carbon skeleton
 
-![Slide image 1](assets/lect04d-lipid/image_001.png)
+@bottom
 
-![Slide image 2](assets/lect04d-lipid/image_002.png)
+![Long zigzag hydrocarbon chain ending in a carboxyl group](assets/lect04d-lipid/image_001.png)
+
+![Three-carbon backbone with a hydroxyl group attached to each carbon](assets/lect04d-lipid/image_002.png)
 
 === layout: stacked-panels
-@replaceme
 
 
 @top
@@ -64,25 +82,15 @@ All lipids
 
 @bottom
 
-![Slide image 3](assets/lect04d-lipid/image_003.jpg)
-
-- *Fatty acid*
-- *(in this case, palmitic acid)*
-
-- *Glycerol*
-
-- *(a) One of three dehydration reactions in the synthesis of a fat*
-
-- *H**~2~**O*
+![Glycerol and fatty acid dehydration reaction](assets/lect04d-lipid/recovered-fatty-acid-synthesis.svg)
 
 === layout: one-panel
-@replaceme
 
-# Figure 5.9b
+# A Triacylglycerol
 
 @body
 
-![Slide image 4](assets/lect04d-lipid/image_004.jpg)
+![Glycerol backbone joined by ester linkages to three long fatty acid chains](assets/lect04d-lipid/image_004.jpg)
 
 - *Ester linkage*
 
@@ -90,14 +98,13 @@ All lipids
 
 === layout: one-panel
 
-# *Triglycerides (Fat)*
+# Triglycerides (Fat)
 
 @body
 
-![Slide image 5](assets/lect04d-lipid/image_005.jpg)
+![Colored glycerol backbone attached to three long fatty acid chains](assets/lect04d-lipid/image_005.jpg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -106,66 +113,40 @@ All lipids
 - *Saturated fatty acids* have the maximum number of hydrogen atoms possible and no double bonds
 - *Unsaturated fatty acids* have one or more double bonds
 
+@speaker-notes
+
+Have students distinguish the defining chemical feature (carbon-carbon double bonds) from the visible bend. A cis double bond causes a bend; a trans double bond does not create the same kink.
+
 === layout: two-plus-one-panels
 
-# *Which is Which???*
+# Which Is Which?
 
 @top-left
 
-![Slide image 6](assets/lect04d-lipid/image_006.jpg)
+![Block of butter resting in a glass dish](assets/lect04d-lipid/image_006.jpg)
 
 @bottom-left
 
-- Butter\:
-- (A) Saturated
-- or
-- (B) Unsaturated???
+- Butter contains mostly which fatty acids: saturated or unsaturated?
+- Vote (30 s). Compare a structural clue and revise (1 min).
 
 @right
 
-![Slide image 7](assets/lect04d-lipid/image_007.jpg)
+![Bottle of golden oil beside several olives](assets/lect04d-lipid/image_007.jpg)
+
+@citation
+
+Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 === layout: one-panel
-@replaceme
 
-# Figure 5.10
+# Saturated And Unsaturated Fats
 
 @body
 
-![Slide image 8](assets/lect04d-lipid/image_008.jpg)
-
-- *(a) Saturated fat*
-
-- *(b) Unsaturated fat*
-
-- *Structural*
-- *formula*
-- *of a saturated*
-- *fat molecule*
-
-- *Space-filling*
-- *model of*
-- *stearic acid,*
-- *a saturated*
-- *fatty acid*
-
-- *Structural*
-- *formula of an*
-- *unsaturated*
-- *fat molecule*
-
-- *Space-filling*
-- *model of oleic*
-- *acid, an*
-- *unsaturated*
-- *fatty acid*
-
-- *_Cis_* *double*
-- *bond causes*
-- *bending.*
+![Saturated and unsaturated fats](assets/lect04d-lipid/recovered-saturated-unsaturated-fats.svg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
@@ -174,27 +155,40 @@ All lipids
   - Most animal fats are saturated
 - Fats made from unsaturated fatty acids are called unsaturated fats or oils and are liquid at room temperature
   - Plant fats and fish fats are usually unsaturated
+- Straight saturated chains pack closely. A cis double bond bends an unsaturated chain and disrupts close packing. These are tendencies because fatty acid mixtures vary.
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 9](assets/lect04d-lipid/image_009.jpg)
+![Three fatty acid structures labeled alpha-linolenate, EPA, and DHA show differing numbers of double bonds](assets/lect04d-lipid/image_009.jpg)
+
+@speaker-notes
+
+Use the butter and oil comparison as a bridge: what molecular feature could explain their different consistency?
 
 === layout: section
 
-# What is an omega-3 fatty acid?
+# What Is An Omega-3 Fatty Acid?
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 10](assets/lect04d-lipid/image_010.jpg)
+![Omega-3 fatty acid structure marks the omega carbon and a double bond near that end](assets/lect04d-lipid/image_010.jpg)
 
 === layout: one-panel
-@replaceme
+
+# Reading The Omega-3 Label
+
+@body
+
+- The omega carbon is at the end farthest from the fatty acid's carboxyl group.
+- In an omega-3 fatty acid, the first double bond is between the third and fourth carbons counted from the omega end.
+
+=== layout: one-panel
 
 
 @body
@@ -202,6 +196,10 @@ All lipids
 - Certain unsaturated fatty acids are not synthesized in the human body
 - These must be supplied in the diet
 - These essential fatty acids include the omega-3 fatty acids, which are required for normal growth and are thought to provide protection against cardiovascular disease
+
+@speaker-notes
+
+Avoid presenting cardiovascular protection as certain or as the only reason omega-3 fatty acids matter. Focus here on the structural definition and dietary requirement.
 
 === layout: one-panel
 
@@ -211,6 +209,7 @@ All lipids
 - Compared to tropical fish, arctic fish oils have
   - more unsaturated fatty acids.
   - fewer unsaturated fatty acids.
+- First, choose one answer and note your reason on paper (30 seconds). Then explain it to a partner or revise your note (1 minute) before revealing the feedback.
 
 === layout: multiple-choice
 
@@ -227,34 +226,43 @@ Compared to tropical fish, arctic fish oils have
 
 [Answer\: A]{color=red}
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 11](assets/lect04d-lipid/image_011.png)
-
-- What is the difference between butter and margarine?
-
 === layout: two-panels
 
-# *Hydrogenation*
+# Butter And Margarine
 
 @left
 
-- A diet rich in saturated fats may contribute to cardiovascular disease through plaque deposits
-- *Hydrogenation* is the process of converting unsaturated fats to saturated fats by adding hydrogen
-  - Hydrogenating vegetable oils also creates unsaturated fats with _trans_ double bonds
-- These *_trans_* *fats* may contribute more than saturated fats to cardiovascular disease
+![Butter and margarine packages sit on opposite sides of the word VS](assets/lect04d-lipid/image_011.png)
 
 @right
 
-![Slide image 12](assets/lect04d-lipid/image_012.png)
+- What is the difference between butter and margarine?
+- Write one possible molecular difference (30 seconds), then compare with a partner (1 minute). Commit before discussion so you can see whether the explanation changes your prediction.
 
 === layout: one-panel
-@replaceme
 
+# Butter And Margarine: Compare
+
+@body
+
+- Butter is typically richer in saturated fatty acids and firmer at room temperature.
+- Many soft vegetable-oil spreads are richer in unsaturated fatty acids. Cis double bonds bend the chains, limiting tight packing; margarine formulations vary.
+
+=== layout: two-panels
+
+# Hydrogenation
+
+@left
+
+- High saturated-fat intake may contribute to plaque and cardiovascular disease.
+- *Hydrogenation* adds hydrogen to unsaturated fats. Partial hydrogenation may leave saturated, cis-, and trans-unsaturated fatty acids.
+- Hydrogenating oils can create _trans_ double bonds. A high intake of trans fats increases the risk of coronary heart disease.
+
+@right
+
+![Illustration shows a drop of oil falling from corn onto a block of butter](assets/lect04d-lipid/image_012.png)
+
+=== layout: one-panel
 
 @body
 
@@ -264,11 +272,11 @@ Compared to tropical fish, arctic fish oils have
 
 === layout: section
 
-# What is a phospholipid?
+# What Is A Phospholipid?
 
 === layout: two-panels
 
-# *Phospholipids*
+# Phospholipids
 
 @left
 
@@ -277,48 +285,37 @@ Compared to tropical fish, arctic fish oils have
 
 @right
 
-![Slide image 13](assets/lect04d-lipid/image_013.png)
+![Phospholipid symbol has a round head and two wavy tails](assets/lect04d-lipid/image_013.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
-# Figure 5.11a
+@image
 
-@body
+![A phospholipid shown as a structural formula, a space-filling model, and a membrane symbol; the diagram labels phosphate, glycerol, saturated and unsaturated fatty-acid tails, a hydrophilic head, and hydrophobic tails](assets/lect04d-lipid/openstax-3-19.png)
 
-![Slide image 14](assets/lect04d-lipid/image_014.jpg)
+@caption
 
-- *Choline*
+Trace the polar head and two hydrophobic tails across all three views. In phosphatidylcholine, *R* is choline. A *cis* double bond bends the unsaturated tail.
 
-- *Phosphate*
+@citation
 
-- *Glycerol*
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-- *Fatty acids*
+@speaker-notes
 
-- *Kink due to* *_cis_*
-- *double bond*
-
-- *Hydrophilic head*
-
-- *Hydrophobic tails*
-
-- *(a) Structural formula*
-
-- *(b) Space-filling model*
+Point out the same two-tail shape in all three views. The generalized diagram uses R for the group attached to phosphate; for the class phosphatidylcholine example, identify choline there. Trace phosphate, glycerol, both fatty-acid tails, and the bend at the cis double bond.
 
 === layout: one-panel
 
-# *Phospholipids (Di-glyceride)*
+# Phospholipids (Diacylglycerol)
 
 @body
 
-![Slide image 15](assets/lect04d-lipid/image_015.jpg)
+![Diagram connects glycerol to two fatty acid chains and a phosphate-alcohol head group](assets/lect04d-lipid/image_015.jpg)
 
 === layout: two-panels
-@replaceme
 
-# *Phospholipid Assembly*
+# Phospholipid Assembly
 
 @left
 
@@ -328,59 +325,49 @@ Compared to tropical fish, arctic fish oils have
 
 @right
 
-![Slide image 15](assets/lect04d-lipid/image_013.png)
-
-- *Phospholipid symbol*
-
-- *Hydrophilic*
-- *head*
-
-- *Hydrophobic*
-- *tails*
+![Phospholipid symbol with labeled parts](assets/lect04d-lipid/recovered-phospholipid-symbol.svg)
 
 === layout: one-panel
 
-# *Phospholipid Bilayer*
+# Phospholipid Bilayer
 
 @body
 
-![Slide image 16](assets/lect04d-lipid/image_016.jpg)
+![Space-filling phospholipid bilayer has rounded head groups on both surfaces and tails facing inward](assets/lect04d-lipid/image_016.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: big-image
 
+@image
 
-@body
+![A phospholipid bilayer with hydrophilic head groups facing the water on both surfaces and hydrophobic tails pointing inward to the bilayer middle](assets/lect04d-lipid/openstax-3-20.jpg)
 
-![Slide image 17](assets/lect04d-lipid/image_017.jpg)
+@caption
 
-- *Hydrophilic*
-- *head*
+*Bilayer Orientation:* Hydrophilic heads meet water on both faces; hydrophobic fatty-acid tails point inward, away from water.
 
-- *Hydrophobic*
-- *tail*
+@citation
 
-- *WATER*
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-- *WATER*
+@speaker-notes
 
-- Fig. 5-14
+Trace from the aqueous solution on either side toward the center: heads meet water, tails turn inward. Ask students to connect this arrangement to the hydrophilic head and hydrophobic tails from the preceding phospholipid views.
 
 === layout: one-panel
 
-# *Dynamic Lipid Bilayer*
+# Dynamic Lipid Bilayer
 
 @body
 
-![Slide image 18](assets/lect04d-lipid/image_018.gif)
+![Molecular bilayer model shows head groups along both outer surfaces and tails toward the center](assets/lect04d-lipid/image_018.gif)
 
 === layout: section
 
-# What are steroids?
+# What Are Steroids?
 
 === layout: one-panel
 
-# *Steroids*
+# Steroids
 
 @body
 
@@ -390,28 +377,28 @@ Compared to tropical fish, arctic fish oils have
 
 === layout: section
 
-# What does a Steroid (chemical structure) look like?
+# What Does A Steroid Structure Look Like?
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 19](assets/lect04d-lipid/image_019.jpg)
+![Four connected carbon rings form a steroid nucleus](assets/lect04d-lipid/image_019.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 20](assets/lect04d-lipid/image_020.jpg)
+![Four connected rings are labeled A through D](assets/lect04d-lipid/image_020.jpg)
 
 === layout: one-panel
 
 
 @body
 
-![Slide image 21](assets/lect04d-lipid/image_021.jpg)
+![Four fused rings with a hydroxyl group and branched hydrocarbon tail](assets/lect04d-lipid/image_021.jpg)
 
 - *Cholesterol*
 
@@ -420,21 +407,20 @@ Compared to tropical fish, arctic fish oils have
 
 @body
 
-![Slide image 22](assets/lect04d-lipid/image_022.jpg)
+![Numbered four-ring structure and space-filling model show the same molecule](assets/lect04d-lipid/image_022.jpg)
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 23](assets/lect04d-lipid/image_023.jpg)
+![Four steroid structures labeled A through D are paired with small photos of related products or a person](assets/lect04d-lipid/image_023.jpg)
 
 - Anti-itch cream
 
 === layout: one-plus-two-panels
 
-# *Other steroids*
+# Other Steroids
 
 @left
 
@@ -444,77 +430,90 @@ Compared to tropical fish, arctic fish oils have
 
 @top-right
 
-![Slide image 25](assets/lect04d-lipid/image_025.png)
+![Box of anti-itch ointment labeled Cortizone-10](assets/lect04d-lipid/image_025.png)
 
 @bottom-right
 
-![Slide image 24](assets/lect04d-lipid/image_024.png)
+![Black-and-white photo of a muscular man flexing with his arms raised](assets/lect04d-lipid/image_024.png)
 
 === layout: stacked-panels
 
-# *Which of the following are LIPIDs?*
+# Which Of These Molecules Are Lipids?
 
 @top
 
-![Slide image 027](assets/lect04d-lipid/image_027.png)
+![Cyclic molecule drawn in a chair shape with several hydroxyl groups](assets/lect04d-lipid/image_027.png)
 
-![Slide image 032](assets/lect04d-lipid/image_032.png)
+![Four fused carbon rings with oxygen-containing side groups and methyl branches](assets/lect04d-lipid/image_032.png)
 
-![Slide image 028](assets/lect04d-lipid/image_028.png)
+![Six-membered ring structure with several hydroxyl groups and a side chain](assets/lect04d-lipid/image_028.png)
 
-![Slide image 029](assets/lect04d-lipid/image_029.png)
+![Vertical carbon chain with hydroxyl groups and an aldehyde group at one end](assets/lect04d-lipid/image_029.png)
 
 @bottom
 
-![Slide image 026](assets/lect04d-lipid/image_026.png)
+![Glycerol backbone linked to three long hydrocarbon chains](assets/lect04d-lipid/image_026.png)
 
-![Slide image 031](assets/lect04d-lipid/image_031.png)
+![Long hydrocarbon chain with several double bonds and a terminal carboxyl group](assets/lect04d-lipid/image_031.png)
 
-![Slide image 030](assets/lect04d-lipid/image_030.png)
+![Straight four-carbon chain ending in a carboxyl group](assets/lect04d-lipid/image_030.png)
 
 @citation
 
-Top row from left to right: A, B, C, D. Bottom row: E, F, G.
+Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 === layout: one-panel
-@replaceme
 
-# *Which Macromolecule?*
+# Which Macromolecule?
 
 @body
 
-- [Carbohydrates]{color=#E8A202} (sugar) have about the same number of oxygens as carbons &#8211; base unit of CH~2~O
+- [Carbohydrates]{color=#E8A202} (sugar) have about the same number of oxygen atoms as carbon atoms; the base unit is CH~2~O.
 - [Lipids]{color=green} (fat) are mostly carbon and hydrogen, with very few, if any, oxygens or nitrogens.
 - Note\:
-  - [Phosphates]{color=#5B277D} (PO~4~) can be found in any of the macromolecules above, so don&#8217;t let them fool you.
+  - [Phosphates]{color=#5B277D} (PO~4~) can be found in any of the macromolecules above, so do not let them fool you.
 
 === layout: stacked-panels
 
-# *Categorize the Sugars and Lipids*
+# Categorize The Sugars And Lipids
 
 @top
 
-![Slide image 027](assets/lect04d-lipid/image_027.png)
+![Cyclic molecule drawn in a chair shape with several hydroxyl groups](assets/lect04d-lipid/image_027.png)
 
-![Slide image 032](assets/lect04d-lipid/image_032.png)
+![Four fused carbon rings with oxygen-containing side groups and methyl branches](assets/lect04d-lipid/image_032.png)
 
-![Slide image 028](assets/lect04d-lipid/image_028.png)
+![Six-membered ring structure with several hydroxyl groups and a side chain](assets/lect04d-lipid/image_028.png)
 
-![Slide image 029](assets/lect04d-lipid/image_029.png)
+![Vertical carbon chain with hydroxyl groups and an aldehyde group at one end](assets/lect04d-lipid/image_029.png)
 
 @bottom
 
-![Slide image 026](assets/lect04d-lipid/image_026.png)
+![Glycerol backbone linked to three long hydrocarbon chains](assets/lect04d-lipid/image_026.png)
 
-![Slide image 031](assets/lect04d-lipid/image_031.png)
+![Long hydrocarbon chain with several double bonds and a terminal carboxyl group](assets/lect04d-lipid/image_031.png)
 
-![Slide image 030](assets/lect04d-lipid/image_030.png)
+![Straight four-carbon chain ending in a carboxyl group](assets/lect04d-lipid/image_030.png)
 
 @citation
 
-*A* glucose &#183; *B* steroid &#183; *C* glucose &#183; *D* glucose   /   *E* fat/triglyceride &#183; *F* fatty acid &#183; *G* fatty acid
+*A* glucose; *B* steroid; *C* glucose; *D* glucose; *E* fat (triglyceride); *F* fatty acid; *G* fatty acid.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Lipids are mostly nonpolar; fats store energy over the long term.
+- Saturated chains pack closely, while cis double bonds bend chains and disrupt packing.
+- Phospholipid heads face water and tails face the bilayer interior.
+- Steroids have four fused carbon rings; cholesterol is one example.
+
+=== layout: theend
 
 # THE END

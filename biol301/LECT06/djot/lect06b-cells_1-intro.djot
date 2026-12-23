@@ -6,19 +6,35 @@ color-theme: genetics
 
 ## Intro to Cells, Part 1
 
-## Chapter 6
+## Chapter 4
 
 ## Dr. Neil Voss
 
 ## February 4, 2027
 
+=== layout: bookend
+
+# Learning Objectives
+
+@body
+
+By the end of this lecture, you should be able to:
+
+- Describe the cell as the basic unit of life and summarize the five parts of cell theory.
+- Compare cell dimensions using diameter and length as distinct measurements.
+- Calculate surface-area-to-volume ratios and explain how they relate to material exchange.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 4.1-4.3.
+
 === layout: section
 
-# Part 1\: Intro to Cells
+# Part 1: Intro to Cells
 
 === layout: section
 
-# What is a cell?
+# What Is a Cell?
 
 === layout: one-panel
 
@@ -26,69 +42,86 @@ color-theme: genetics
 
 @body
 
-- All organisms are made of cells
-- The cell is the simplest collection of matter  that can live
-- Cell structure is correlated to cellular function
-- All cells are related by their descent from earlier cells
-- Cells are the building blocks of life, they are highly organized and dynamic
-  - the human body contains 10-100 trillion cells
-  - cells differ in both shape and size
-- According to [Cell Theory]{color=red} there are 5 aspects of cells
+- All organisms are made of cells.
+- The cell is the simplest collection of matter that can live.
+- Cell structure is correlated to cellular function.
+- All cells are related by their descent from earlier cells.
+- Cells are the building blocks of life. They are highly organized and dynamic.
+  - The human body contains 10-100 trillion cells.
+  - Cells differ in both shape and size.
+- According to [Cell Theory]{color=red}, there are five aspects of cells.
 
 === layout: one-panel
 
-# *(1) All living things are composed of cells*
+# *(1) All Living Things Are Composed of Cells*
 
 @body
 
-![Slide image 1](assets/lect06b-cells_1-intro/image_001.jpg)
+![Diagram traces organization from atoms and a DNA molecule through cells and tissues to organs, organ systems, and a human.](assets/lect06b-cells_1-intro/image_001.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *(2) Cells arise from other cells*
+# *(2) Cells Arise from Other Cells*
 
 @body
 
-  - All cells arise from pre-existing cells through cell division
-
-![Slide image 2](assets/lect06b-cells_1-intro/image_002.jpg)
+All cells arise from pre-existing cells through cell division.
 
 === layout: one-panel
-@replaceme
 
-# *(3) Cells contain hereditary material*
+# Cell Division
 
 @body
 
-  - cells contain hereditary material (DNA), which they pass to daughter cells during cell division
-
-![Slide image 3](assets/lect06b-cells_1-intro/image_003.jpg)
-
-![Slide image 4](assets/lect06b-cells_1-intro/image_004.jpg)
+![Side-by-side diagrams show mitosis producing two daughter cells and meiosis producing four.](assets/lect06b-cells_1-intro/image_002.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *(4) All cells are chemically similar*
+# *(3) Cells Contain Hereditary Material*
 
 @body
 
-![Slide image 5](assets/lect06b-cells_1-intro/image_005.jpg)
-
-  - the chemical composition of all cells is quite similar
+Cells contain hereditary material (DNA), which is passed to daughter cells during cell division.
 
 === layout: two-panels
 
-# *(5) Metabolic processes occur within cells*
+# DNA and Chromosomes
 
 @left
 
-  - the metabolic processes associated with life occur within cells
+![Two molecular models show DNA as a compact folded form and an extended double helix.](assets/lect06b-cells_1-intro/image_003.jpg)
 
 @right
 
-![Slide image 6](assets/lect06b-cells_1-intro/image_006.jpg)
+![Paired chromosome banding patterns are numbered 1 through 22, with sex chromosomes shown below.](assets/lect06b-cells_1-intro/image_004.jpg)
+
+=== layout: one-panel
+
+# *(4) All Cells Are Chemically Similar*
+
+@body
+
+The chemical composition of all cells is quite similar.
+
+=== layout: one-panel
+
+# Shared Chemical Composition
+
+@body
+
+![A bacterial cell composition chart separates water from chemicals and breaks chemicals into ions, small molecules, and macromolecules.](assets/lect06b-cells_1-intro/image_005.jpg)
+
+=== layout: two-panels
+
+# *(5) Metabolic Processes Occur within Cells*
+
+@left
+
+  - The metabolic processes associated with life occur within cells.
+
+@right
+
+![Illustration shows a mitochondrion with labeled molecular pathways and metabolic signals.](assets/lect06b-cells_1-intro/image_006.jpg)
 
 === layout: one-panel
 
@@ -96,48 +129,55 @@ color-theme: genetics
 
 @body
 
-  - All cells have similar characteristics
-  - 5 aspects of cell theory\:
-    - all living things are composed of cells
-    - all cells arise from pre-existing cells through cell division
-    - cells contain hereditary material (DNA), which they pass to daughter cells during cell division
-    - the chemical composition of all cells is quite similar
-    - the metabolic processes associated with life occur within cells
+- Five parts of cell theory:
+  - Living things are composed of cells.
+  - New cells arise from existing cells.
+  - Cells contain and pass on DNA.
+  - Cells share a similar chemical composition.
+  - Cells carry out life's metabolic processes.
 
 === layout: section
 
-# What are the [largest and smallest cells]{color=red} in the human body?
+# What Are the Largest and Smallest Cells in the Human Body?
 
 === layout: one-panel
 
-# *Smallest and largest cells*
+# *Smallest and Largest Cells*
 
 @body
 
-- Normal RBC size typically ranges from 4.5um - 8.5um.
-- Smallest\: The Granule Cell of the Cerebellum is typically 4um - 4.5um thus making it the smallest
-  - Sperm\: 5um-6um diameter head, but 25 um long
-- Largest\:  Anterior Horn Cell of the spine (135um diameter)
-  - Human ovum (egg) is typically around 120um and visible to the human eye
-- Longest\: Nerve cells
-  - Single cell can stretches from bottom of spinal cord to your toes (over a meter long in humans)
+- A typical human red blood cell is about 8 &#181;m in diameter.
+- A sperm head is about 5-6 &#181;m across; the whole sperm is about 25 &#181;m long.
+- A human egg is about 120 &#181;m across.
+- Some nerve cells extend from the spinal cord toward the toes, over a meter in length.
+- These examples compare diameter and length. They do not establish a complete ranking of the smallest and largest human cells.
 
-- Source\: [http\://www.helium.com/items/699545-the-largest-and-smallest-cells-in-the-human-body](http://www.helium.com/items/699545-the-largest-and-smallest-cells-in-the-human-body)
-- [https\://web.archive.org/web/20110904090651/https\://www.helium.com/items/699545-the-largest-and-smallest-cells-in-the-human-body](https://web.archive.org/web/20110904090651/https://www.helium.com/items/699545-the-largest-and-smallest-cells-in-the-human-body)
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Ask which dimension each example measures. A diameter and a cell's full length answer different questions; do not treat this short list as a definitive ranking.
 
 === layout: section
 
-# What limits the size of cells?
+# What Limits the Size of Cells?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Cell Size and Exchange
 
-@body
+@left
 
-![Slide image 7](assets/lect06b-cells_1-intro/image_007.png)
+![Small and large cells are compared by size, with the smaller cell labeled as having more surface area per volume.](assets/lect06b-cells_1-intro/image_007.png)
 
-- The logistics of carrying out cellular metabolism sets limits on the size of cells
+@right
+
+- The logistics of carrying out cellular metabolism set limits on the size of cells.
+- The plasma membrane is the exchange surface between a cell and its environment.
+- Surface-area-to-volume ratio = surface area / volume.
+- Area divided by volume has inverse-length units: &#181;m^2^ / &#181;m^3^ = &#181;m^-1^.
 
 === layout: two-panels
 
@@ -145,7 +185,7 @@ color-theme: genetics
 
 @left
 
-Which cell will eliminate waste most efficiently, and why?
+Which cell has the greatest SA:V? Choose one answer. 60 seconds.
 
 - A) Cell 1: smallest volume, so it produces less waste.
 - B) Cell 2: highest surface-area-to-volume ratio, aiding material exchange.
@@ -155,42 +195,84 @@ Which cell will eliminate waste most efficiently, and why?
 @right
 
 {table-style=standard}
-| Cell | Volume (&#181;m&#179;) | Surface area (&#181;m&#178;) | SA:V ratio |
-| --- | --- | --- | --- |
-| Cell 1 | 9.3 | 26.5 | 2.8 |
-| Cell 2 | 12.2 | 37.1 | 3.0 |
-| Cell 3 | 17.6 | 40.6 | 2.3 |
+| Cell | Volume (&#181;m^3^) | Surface area (&#181;m^2^) |
+| --- | --- | --- |
+| Cell 1 | 9.3 | 26.5 |
+| Cell 2 | 12.2 | 37.1 |
+| Cell 3 | 17.6 | 40.6 |
 
 => appear
-[Answer\: B]{color=red}
-=== layout: one-panel
-@replaceme
+[Answer: B. Compare surface area per unit volume.]{color=red}
 
+@citation
+
+Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
+
+@speaker-notes
+
+Have each student record an answer and calculate the three ratios from the table before discussion. Then pair students for 60 seconds to compare reasoning and revise. Cell 2 has the greatest area per unit volume; the ratio supports exchange but does not directly measure a waste-removal rate.
+=== layout: one-panel
+
+# Working Out the Surface-Area-to-Volume Ratios
 
 @body
 
-- The logistics of carrying out cellular metabolism sets limits on the size of cells
-- The surface area to volume ratio of a cell is critical
-- As the surface area increases by a factor of _n_^2^, the volume increases by a factor of _n_^3^
-- Small cells have a greater surface area relative to volume
+- Cell 2 has less total surface area than Cell 3, but more surface area per unit volume.
+- Cell 1: 26.5 &#181;m^2^ / 9.3 &#181;m^3^ = 2.85 &#181;m^-1^.
+- Cell 2: 37.1 &#181;m^2^ / 12.2 &#181;m^3^ = 3.04 &#181;m^-1^.
+- Cell 3: 40.6 &#181;m^2^ / 17.6 &#181;m^3^ = 2.31 &#181;m^-1^.
+- The units reduce to &#181;m^-1^ because &#181;m^2^ / &#181;m^3^ = &#181;m^-1^.
+- This ratio helps explain exchange limits; it does not by itself measure an actual waste-removal rate.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# Small Cells Have More Surface Area at Equal Volume
+
+@left
+
+![One large cube is compared with 27 small cubes; equal volume is shown with greater combined surface area for small cubes.](assets/lect06b-cells_1-intro/image_009.png)
+
+@right
+
+- One 30 &#181;m cube: V = 30^3^ = 27,000 &#181;m^3^; SA = 6 x 30^2^ = 5,400 &#181;m^2^.
+- 27 cubes, 10 &#181;m each: V = 27 x 10^3^ = 27,000 &#181;m^3^; SA = 27 x 6 x 10^2^ = 16,200 &#181;m^2^.
+- Equal volume; the small cubes have 3 times the total surface area.
+
+@speaker-notes
+
+If each length scales by n, surface area scales by n^2 and volume by n^3.
+
+=== layout: big-image
+
+@image
+
+![A one-unit cube, one five-unit cube, and 125 separate unit cubes in a five by five by five formation, drawn at the same unit scale.](assets/lect06b-cells_1-intro/cube-comparison.drawn.svg)
+
+@caption
+
+In C, fluid reaches all six faces of each small cube. In 20 seconds, find the equal-volume pair. Which exposes more area to fluid, and why?
 
 === layout: one-panel
-@replaceme
 
+# Smaller Cubes Expose More Area at Equal Volume
 
 @body
 
-![Slide image 9](assets/lect06b-cells_1-intro/image_009.png)
+| Shape | SA, units^2^ | V, units^3^ | SA:V, units^-1^ |
+| --- | --- | --- | --- |
+| 1 cube, side 1 | 6 | 1 | 6 |
+| 1 cube, side 5 | 150 | 125 | 1.2 |
+| 125 cubes, side 1 | 750 | 125 | 6 |
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
+Side length is in units; area, volume, and ratio are totals for each shape.
 
-@body
-
-![Slide image 10](assets/lect06b-cells_1-intro/image_010.jpg)
-
-Native reconstruction needed: 17 positioned diagram labels.
+Compare the 5-unit cube with the 125 one-unit cubes: both contain 125 units^3^, but dividing the cube exposes five times as much total surface area (750 vs. 150 units^2^). SA:V is total surface area divided by total volume; for multiple cubes, add the area of every cube.
 
 === layout: two-panels
 
@@ -198,7 +280,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-You have a cube of modeling clay. Which change will *decrease* its surface area relative to its volume?
+Which change would *decrease* surface area relative to volume? Choose and record one answer. 30 seconds.
 
 - A) Pinch the edges into small folds.
 - B) Flatten it into a pancake.
@@ -209,9 +291,18 @@ You have a cube of modeling clay. Which change will *decrease* its surface area 
 
 ![Modeling clay question](assets/lect06b-cells_1-intro/image_011.png)
 
-=> appear
+@speaker-notes
 
-[Answer\: C]{color=red}
+Have students record their choice individually. Then ask them to explain it to a partner for 45 seconds and revise if needed. At fixed volume, a sphere has the least surface area.
+
+=== layout: one-panel
+
+# Modeling Clay: Feedback
+
+@body
+
+=> appear
+[Answer: C. Rounding the clay into a sphere decreases surface area for the same volume.]{color=red}
 === layout: one-panel
 
 # *The Atlas of Bacterial & Archaeal Cell Structure*
@@ -225,6 +316,36 @@ You have a cube of modeling clay. Which change will *decrease* its surface area 
 - This open-access digital textbook offers a tour of microbial cells guided by cutting-edge 3D electron microscopy.
 
 === layout: section
-@replaceme
+
+# Summary
+
+=== layout: one-panel
+
+# Cell Size, Surface Area, and Exchange
+
+@body
+
+- Cell theory describes cells as the basic units of life and explains how cells arise from earlier cells.
+- Compare dimensions carefully: diameter and length describe different features.
+- Surface area is the membrane interface; volume is the material and activity the cell must support.
+- SA:V has units of inverse length and decreases as a cell grows in similar proportions.
+- More membrane area per unit volume can support exchange, but actual transport also depends on membrane properties and gradients.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Cells are the basic unit of life, and cell theory summarizes their shared features.
+- Distinguish diameter from length when comparing cell sizes.
+- Calculate SA:V as surface area divided by volume; keep the inverse-length units.
+- As a cell grows, volume increases faster than surface area, limiting exchange across the plasma membrane.
+
+=== layout: theend
 
 # THE END
