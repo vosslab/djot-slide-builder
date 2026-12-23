@@ -14,7 +14,7 @@ color-theme: genetics
 
 @speaker-notes
 
-Prepare the Google Slides deck.
+Use the case and the named live route; leave the additional examples for study.
 
 
 
@@ -38,6 +38,26 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 === layout: section
 
 # A World Full of Microbes
+
+=== layout: two-panels
+
+# A Motile Bacterium
+
+@left
+
+![Schematic bacterial flagellum with filament, hook, and basal motor](assets/lect08b-chap_27-microbiol/teaching-flagellum-motor.svg)
+
+@right
+
+A bacterium moves through water. Its cell has the structure shown here.
+
+What part could drive movement? Can this image tell us its carbon source?
+
+Write or type a claim and one limit (1 min). Compare or reconsider (1 min).
+
+@speaker-notes
+
+This is a schematic paired with a stated observation, not a photograph of this particular cell. The motor turns the filament; movement is consistent with its function. The picture does not establish a carbon source. Leave that question open across the break. The names and a matching task appear later.
 
 
 
@@ -85,7 +105,7 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 
 @citation
 
-OpenStax, _Microbiology_, Fig. 1.13 (CC BY 4.0).
+OpenStax, _Microbiology_ (CC BY-NC-SA 4.0). Access for free at openstax.org. https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms
 
 
 
@@ -183,29 +203,6 @@ Original teaching illustration.
 
 === layout: two-panels
 
-@left
-
-![OpenStax panel of prokaryotic shapes; coccus micrograph has a 0.2 micrometre bar](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/mic-openstax-shapes-fig3-13.jpg)
-
-@right
-
-- *Panel (a), spherical (cocci):* scale bar is *1 &#181;m*.
-- *Panel (b), rod-shaped (bacilli):* scale bar is *2 &#181;m*.
-- *Panel (c), spiral:* scale bar is *5 &#181;m*.
-- Compare each cell with its own scale bar; displayed image sizes are not directly comparable.
-
-@citation
-
-OpenStax (CC BY 4.0); Fujitani et al. (2015), Fig. 6D (CC BY 4.0).
-
-@speaker-notes
-
-Full references: OpenStax, _Microbiology_, Fig. 3.13 (CC BY 4.0); Fujitani et al. (2015), Fig. 6D, CC BY 4.0. The source does not identify the membrane layers as respiratory.
-
-
-
-=== layout: two-panels
-
 # *Bacterial Shapes*
 
 @left
@@ -234,7 +231,7 @@ Schematic examples; shape and grouping vary among species.
 
 @citation
 
-OpenStax, _Microbiology_, Fig. 3.14 (CC BY 4.0).
+OpenStax, _Microbiology_ (CC BY-NC-SA 4.0). Access for free at openstax.org. https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells
 
 
 
@@ -341,6 +338,22 @@ Full references: Utah Geological Survey, "Salt Crust at Great Salt Lake" (https:
 @citation
 
 NASA, ISS040-E-043230, via USGS (public domain).
+
+=== layout: one-panel
+
+# Why Is the Water Pink?
+
+@body
+
+Great Salt Lake's north basin is salty and can appear pink. Pigments from salt-tolerant microbes and algae can contribute to its color.
+
+What does the color suggest about the community? What can it *not* tell us about which species are present?
+
+Write or type one claim and one limit (1 min). Compare or reconsider (1 min), then revise.
+
+@speaker-notes
+
+The color is consistent with pigments in the community, but color alone does not identify species or tell us the contribution of each organism. Invite a revised claim. This is a question about interpreting an observed landscape; the stated contributors are background information, not a species diagnosis.
 
 
 === layout: two-over-one-panels
@@ -459,6 +472,20 @@ Original teaching illustration.
 
 # Staining the Cell Surface
 
+=== layout: one-panel
+
+# An Envelope Clue
+
+@body
+
+Another bacterium has a thin peptidoglycan layer between an inner and an outer membrane.
+
+Is its envelope Gram-positive or Gram-negative? Mark the clue in the description. Write or type your answer (1 min), compare or reconsider (1 min), then revise.
+
+@speaker-notes
+
+Do not reveal the classification yet. The comparison and answer follow the peptidoglycan and Gram stain explanations. An envelope model supports classification; it does not identify a species or establish a carbon source.
+
 
 
 === layout: one-panel
@@ -545,7 +572,7 @@ CDC / Dr. W. A. Clark (CC0 1.0).
 @right
 
 - Purple-stained bacteria are *Gram-positive*; pink-stained bacteria are *Gram-negative*.
-- Scale: *20 &#181;m*.
+- The source supplies no scale bar; do not infer cell size from the display.
 
 
 
@@ -558,6 +585,18 @@ CDC / Dr. W. A. Clark (CC0 1.0).
 ![Cross-sections compare the Gram-positive and Gram-negative cell-envelope layers](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/refresh-wall-comparison-native.svg)
 
 Cell-envelope layers shown in cross-section; not to scale
+
+=== layout: one-panel
+
+# Envelope Clue: Feedback
+
+@body
+
+The bacterium in the clue is *Gram-negative*: thin peptidoglycan lies between two membranes.
+
+@speaker-notes
+
+Ask students to check their choice against the layers and revise. Thick peptidoglycan with one membrane is the Gram-positive model; the diagrams simplify real variation.
 
 
 
@@ -633,29 +672,7 @@ The schematic illustrates forms in the examples; a cell shape alone does not est
 
 - Many prokaryotes have a *capsule*, a covering made of polysaccharides or proteins.
 - Some prokaryotes have *fimbriae*, short structures that help them attach to surfaces or other cells in a colony.
-- *Pili* (or *sex pili*) are longer than fimbriae and help cells exchange DNA.
-
-
-
-=== layout: two-panels
-
-@left
-
-![OpenStax diagram and capsule-stain micrograph with original 10 micrometre bar and photo credit](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/mic-openstax-capsule-fig3-29.jpg)
-
-@citation
-
-OpenStax, _Microbiology_, Fig. 3.29 (CC BY 4.0); photo: ASM MicrobeLibrary.org / Hughes.
-
-@speaker-notes
-
-Full credit: OpenStax, _Microbiology_, Fig. 3.29 (CC BY 4.0); embedded photograph credit: ASM MicrobeLibrary.org / Hughes.
-
-@right
-
-- *Bacterial cell wall*; *bacterial capsule*; *tonsil cell*. Scale: *200 nm*.
-
-- A capsule is a covering made of polysaccharides or proteins. Many prokaryotes have one.
+- Some *sex pili* connect cells during DNA transfer. Other pili have different functions.
 
 
 
@@ -671,11 +688,11 @@ Fimbriae are short attachment structures. _Porphyromonas gingivalis_ fimbriae; s
 
 @citation
 
-Xu et al. (2017), Fig. 4B, PLOS ONE (CC BY 4.0).
+Nagano et al. (2017), PLOS ONE (CC BY 4.0); cropped. https://doi.org/10.1371/journal.pone.0173541.g004
 
 @speaker-notes
 
-Full reference: Xu et al. (2017), Fig. 4B, PLOS ONE (CC BY 4.0). https://doi.org/10.1371/journal.pone.0173541.g004.
+The thin filaments are shown on a PGN_1808-overexpressing mutant; arrows identify them and the scale bar is 200 nm.
 
 
 
@@ -699,22 +716,6 @@ This schematic uses a *1 &#181;m* reference. How many nanometers is that? Compar
 
 @left
 
-![OpenStax micrograph shows pili connecting two bacterial cells](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/mic-openstax-pili-fig3-30.jpg)
-
-@citation
-
-OpenStax, _Microbiology_, Fig. 3.30; modified from American Society for Microbiology (CC BY 4.0).
-
-@right
-
-- *Pili* (or sex pili) are longer than fimbriae and can help prokaryotes exchange DNA.
-
-
-
-=== layout: two-panels
-
-@left
-
 ![Transmission electron micrograph of Lactococcus lactis pili with original 500 nm bar](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/emcc-lactococcus-pilus-fig3-panel-a.png)
 
 @right
@@ -723,11 +724,11 @@ OpenStax, _Microbiology_, Fig. 3.30; modified from American Society for Microbio
 
 @citation
 
-Andre et al. (2016), Fig. 3A, PLOS ONE (CC BY 4.0).
+Castelain et al. (2016), PLOS ONE (CC BY 4.0); cropped. https://doi.org/10.1371/journal.pone.0152053.g003
 
 @speaker-notes
 
-Full reference: Andre et al. (2016), Fig. 3A, PLOS ONE (CC BY 4.0). https://doi.org/10.1371/journal.pone.0152053.g003.
+This strain overexpresses the pil operon; the original scale bar is 500 nm.
 
 
 === layout: one-panel
@@ -849,6 +850,22 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
 
 # Energy Sources
 
+=== layout: one-panel
+
+# Return to the Carbon Question
+
+@body
+
+The motile bacterium uses light for energy and organic compounds as its carbon source.
+
+Choose one for each: light or chemicals for energy? CO~2~ or organic compounds for carbon?
+
+Write or type both choices (1 min). Compare or reconsider (1 min), then revise.
+
+@speaker-notes
+
+The resource-use facts are a separate evidence card, not deductions from the flagellum. Students can choose directly from the evidence before the names are introduced. Ask whether light as energy implies carbon dioxide as carbon; it does not.
+
 
 
 === layout: one-panel
@@ -862,6 +879,22 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
   - [*Chemotrophs*]{color=red} get energy from chemicals.
   - [*Autotrophs*]{color=red} use CO~2~ as their carbon source.
   - [*Heterotrophs*]{color=red} use organic compounds as their carbon source.
+
+The motile bacterium is a *photoheterotroph*: light supplies energy, organic compounds supply carbon.
+
+=== layout: one-panel
+
+# Microbes and Their Surroundings
+
+@body
+
+- Decomposers break down organic matter and return nutrients to ecosystems.
+- Some prokaryotes transform nitrogen into forms other organisms can use.
+- People use bacteria in foods such as yogurt; some bacteria also cause disease.
+
+@speaker-notes
+
+The microbial world is not simply harmful or helpful: roles depend on organism and context. Link organic carbon use to decomposition without claiming that all heterotrophs decompose. Return to the pink lake: visible color alone does not reveal the community's metabolism.
 
 
 

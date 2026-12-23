@@ -12,6 +12,77 @@ color-theme: genetics
 
 ## February 16, 2027
 
+=== layout: one-panel
+
+# Do Molecules Stop at Equilibrium?
+
+@body
+
+An uncharged solute can pass through this membrane. The two compartments have equal volumes.
+
+{table-style=standard}
+| Time | Left | Right |
+| --- | --- | --- |
+| Start | 8 units/L | 2 units/L |
+| Later | 5 units/L | 5 units/L |
+
+Draw or describe the *net* motion at each time. At 5 and 5, can a single molecule still cross?
+
+@speaker-notes
+
+These are model values for two equal volumes at the same temperature. Allow 30 seconds to write. In a recording, pause before the next slide. Ask a student to describe a single crossing at equilibrium.
+
+=== layout: one-panel
+
+# Crossings Continue at Equilibrium
+
+@body
+
+- *Start.* More crossings to the right than to the left.
+- *Later.* Equal crossing rates in both directions. Net movement is zero.
+
+@speaker-notes
+
+Point out that equal opposing rates describe the overall movement. For each permeating uncharged solute, assess its own concentration difference.
+
+=== layout: stacked-panels
+
+# Why Does a Pond Cell Need a Water Outlet?
+
+@top
+
+![Optical micrograph of a Paramecium with two large bright contractile vacuoles near its lower edge.](assets/lect09c-membranes_2/refreshed/barfooz-paramecium.jpg)
+
+@citation
+
+Photo: [Barfooz](https://commons.wikimedia.org/wiki/File:Paramecium.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+@bottom
+
+The two bright vacuoles collect and expel water. The pond water has fewer noncrossing solute particles per liter than the cell.
+
+Which way does water move across the cell membrane? What would happen if water stopped leaving through the vacuoles?
+
+@speaker-notes
+
+Use the bright vacuoles as landmarks. The still photo identifies the structures. Their filling and emptying are contextual observations, not motion visible in the image. Give 30 seconds to record an arrow or type a direction and prediction. Ask for the path across the cell membrane before discussing the outlet. Pause here in the recording.
+
+=== layout: one-panel
+
+# Water Enters. The Vacuoles Empty.
+
+@body
+
+- *Osmosis* is net movement of water across a selectively permeable membrane.
+- In this model, water enters from the more dilute pond water.
+- Contractile vacuoles remove excess water. With the outlet stopped, the cell would gain water and swell.
+
+*Two paths.* Water enters across the cell membrane. The vacuoles expel it.
+
+@speaker-notes
+
+Ask students to draw the two arrows separately. Hold temperature and other conditions fixed. The simple water-direction rule applies here because the relevant solutes are effectively trapped and the pressure difference does not cancel the osmotic effect. The aquaporin diagram shows what can speed movement along the water path.
+
 === layout: bookend
 
 # Learning Objectives
@@ -23,21 +94,261 @@ color-theme: genetics
 - Compare facilitated diffusion, active transport, and vesicle transport.
 - Trace proton-gradient-driven sucrose cotransport.
 
-Sketch an arrow for a molecule moving down its concentration gradient. Does the cell supply energy?
-
-@speaker-notes
-
-Expected: net movement is from higher to lower concentration; passive transport does not require energy supplied by the cell.
-
 @citation
 
 OpenStax, _Biology 2e_, sections 5.2-5.4.
 
-=== layout: section
+=== layout: two-panels
 
-# Passive and Active Transport
+# *Aquaporins*
 
-## OpenStax Chapter 5
+@left
+
+![A four-part membrane channel forms a pore as water molecules pass between the two cell sides](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
+
+@right
+
+![Molecular surface view shows water molecules moving through a narrow aquaporin channel](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
+
+@speaker-notes
+
+Water molecules pass through the narrow, selective aquaporin channel.
+
+
+=== layout: one-panel
+
+# *Tonicity*
+
+@body
+
+- An *isotonic* solution has the same effective concentration of noncrossing solutes as the cell. There is no net water movement across the plasma membrane.
+- A *hypertonic* solution has a higher effective concentration of noncrossing solutes than the cell. The cell loses water.
+- A *hypotonic* solution has a lower effective concentration of noncrossing solutes than the cell. The cell gains water.
+
+=== layout: two-panels
+
+@left
+
+![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
+
+@right
+
+![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
+
+@speaker-notes
+
+Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
+
+
+=== layout: two-panels
+
+# A Pore or a Moving Carrier?
+
+@left
+
+![A channel protein transports solute through a pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
+
+*Channel.* A solute passes through a pore.
+
+@right
+
+![A carrier protein binds and transports solute through a shape change.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
+
+*Carrier.* The protein binds the solute and changes shape.
+
+@speaker-notes
+
+Both routes can allow a solute to move downhill without an energy input from the cell. That's facilitated diffusion. A carrier can also couple uphill movement to another energy source. Ask which picture shows a continuous pore.
+
+=== layout: one-panel
+
+# Passive And Active Transport
+
+@body
+
+![Passive transport moves substances down gradients; active transport uses energy to move substances against gradients.](assets/lect09c-membranes_2/refreshed/active-transport.drawn.svg)
+
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 1
+
+@body
+
+![Sodium-potassium pump cycle, step 1.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
+
+
+@speaker-notes
+
+Advance these six steps by hand. Keep inside and outside fixed on the screen. Ask which ions will be released on each side. In each cycle, one ATP powers three Na^+^ out and two K^+^ in. Ask for the protein that uses the ATP.
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 2
+
+@body
+
+![Sodium-potassium pump cycle, step 2.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
+
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 3
+
+@body
+
+![Sodium-potassium pump cycle, step 3.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
+
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 4
+
+@body
+
+![Sodium-potassium pump cycle, step 4.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
+
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 5
+
+@body
+
+![Sodium-potassium pump cycle, step 5.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
+
+
+=== layout: one-panel
+
+# Sodium-Potassium Pump, Step 6
+
+@body
+
+![Sodium-potassium pump cycle, step 6.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
+
+
+@speaker-notes
+
+Check three Na^+^ out, two K^+^ in and one ATP per cycle. Point out that the pump maintains differences in ion concentration. Through an open channel, ions instead flow down their electrochemical gradient.
+
+=== layout: one-panel
+
+
+@body
+
+- Two forces make up an ion's *electrochemical gradient* and drive its movement across a membrane:
+  - the chemical force from its concentration gradient
+  - the electrical force from the membrane potential
+
+=== layout: two-panels
+
+# Track The Cotransport Gradients
+
+@left
+
+A plant cell uses ATP to pump H^+^ out. The H^+^ driving gradient now points in. Sucrose is more concentrated inside. A cotransporter brings both in.
+
+@right
+
+Draw and label both arrows. Mark down or against each gradient; name the driving force (45 s). Compare or self-check (60 s), then revise or defend (15 s).
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Give 45 seconds before discussion, 60 to compare, and 15 to revise or defend. Pause before showing the labeled picture. Accept a text answer that specifies both directions, which is uphill, and what drives the uphill step.
+
+=== layout: one-panel
+
+# Proton Pump And The H+ Gradient
+
+@body
+
+![A proton pump uses ATP to move H+ across a membrane; a cotransporter uses the resulting gradient.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
+
+
+@speaker-notes
+
+Orient outside left, plant cell right. Point to the ATP-powered proton pump first. In the model, the outside H^+^ concentration is higher, and the voltage also favors inward H^+^ movement. Higher H^+^ concentration outside means lower pH there. Point to the separate cotransporter only after students draw their own arrows.
+
+=== layout: one-panel
+
+# How Sucrose Enters the Cell
+
+@body
+
+{table-style=standard}
+| Protein | What moves? |
+| --- | --- |
+| Pump | ATP moves H^+^ out of the cell. |
+| Cotransporter | H^+^ moves downhill; sucrose moves uphill into the cell. |
+
+ATP supplies energy to the pump. The inward H^+^ gradient drives the cotransporter.
+
+@speaker-notes
+
+The pump uses ATP directly (primary active transport) to move H^+^ out. H^+^ then moves down its gradient through the cotransporter and drives sucrose against its gradient (secondary active transport). If the H^+^ gradient dissipates, sucrose uptake cannot continue uphill. The cotransporter does not hydrolyze ATP directly; it depends on the gradient maintained by the pump. Ask students to revise any answer that calls the cotransporter an ATPase.
+
+=== layout: one-plus-two-panels
+
+# *Endocytosis and Exocytosis*
+
+@left
+
+- Cells move substances into or out of the cell in different ways.
+- In [*endocytosis*]{color=red underline=true}, the plasma membrane forms a vesicle around material outside the cell and brings it in.
+- In [*exocytosis*]{color=#000080 underline=true}, a vesicle fuses with the plasma membrane and releases its contents outside.
+
+@top-right
+
+![A phagocytic cell engulfs a particle into a vesicle.](assets/lect09c-membranes_2/refreshed/phagocytosis.drawn.svg)
+
+@bottom-right
+
+![Exocytosis releases vesicle contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
+
+
+=== layout: one-panel
+
+# Receptor-Mediated Endocytosis
+
+@body
+
+![Three diagrams compare phagocytosis, pinocytosis, and receptor-mediated endocytosis, including ligand binding, a coated pit, and a coated vesicle.](assets/lect09c-membranes_2/refreshed/ruiz-endocytosis-types-normalized.svg)
+
+@citation
+
+[Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Endocytosis_types.svg), public domain. SVG export copy.
+
+=== layout: two-panels
+
+# Follow the H+ Return Path
+
+@left
+
+![Outside and inside of the plant cell, with ATP-powered proton export and a proton return through a sucrose cotransporter](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
+
+@right
+
+Mark the high-H^+^ side and the H^+^ return path. If the driving gradient disappears, what happens to uphill sucrose entry through this cotransporter?
+
+@speaker-notes
+
+Give 30 seconds to draw or describe the path, then show the takeaways. The outside is high H^+^. H^+^ returns inward through the cotransporter. As the gradient collapses, it can no longer drive sucrose uphill by this route. In 12B and 14C, carry two labels forward: the side where H^+^ accumulates and the return path. The output changes from uphill sucrose transport to ATP production.
+
+=== layout: reference
+
+# Study Reference
+
+@body
+
+Osmosis problems, membrane sidedness and transport review.
+
+@speaker-notes
+
+In class, jump to Key Takeaways. The following slides are available for study.
 
 === layout: two-panels
 
@@ -54,7 +365,7 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -68,18 +379,6 @@ Hydrophilic heads face water; hydrophobic tails meet in the bilayer core.
 
 ![Labelled phospholipid movement: rapid lateral movement and slower flip-flop between bilayer leaflets.](assets/lect09c-membranes_2/refreshed/phospholipid-movement.drawn.svg)
 
-
-=== layout: one-panel
-
-# ER and Golgi Build Membrane Sidedness
-
-@body
-
-![Labelled membrane-protein trafficking from the ER through the Golgi to the plasma membrane.](assets/lect09c-membranes_2/refreshed/openstax-4-18-membrane-trafficking.png)
-
-@citation
-
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -101,33 +400,7 @@ OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Diffusion*
-
-@body
-
-- *Diffusion* is the net spread of molecules through the space available to them.
-- Individual molecules move randomly, but together they move from where they are more concentrated to where they are less concentrated.
-
-Sketch two regions with unequal concentration. Draw the direction of net diffusion.
-
-@speaker-notes
-
-Expected: molecules still move randomly in both directions, but net movement is from higher to lower concentration.
-
-=== layout: one-panel
-
-
-@body
-
-![Diffusion through a selectively permeable membrane over time.](assets/lect09c-membranes_2/refreshed/openstax-5-8-diffusion.jpg)
-
-@citation
-
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Modified from [Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Scheme_simple_diffusion_in_cell_membrane-en.svg) (public domain); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -135,11 +408,11 @@ OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @left
 
-![Three beakers show dye particles spreading across a semipermeable membrane from uneven distribution toward equilibrium](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
+![Two beakers show dye particles spreading across a semipermeable membrane from uneven distribution toward equilibrium](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+[OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 @right
 
@@ -181,25 +454,6 @@ Each solute crosses according to its own concentration gradient.
 
 Ask students to trace each solute separately. Which way is its net movement before equilibrium, and what changes when the concentrations become equal?
 
-=== layout: section
-
-# Osmosis
-
-=== layout: one-panel
-
-# *Osmosis on Water Balance*
-
-@body
-
-- *Osmosis* is water diffusion across a selectively permeable membrane.
-- Water moves toward the higher [solute]{color=red} concentration.
-
-Sketch a cell in solutions with lower and higher solute concentrations. Add water arrows and predict cell volume.
-
-@speaker-notes
-
-Expected: water moves toward the higher solute concentration. The cell gains water in the lower-solute solution and loses water in the higher-solute solution.
-
 === layout: stacked-panels
 
 
@@ -223,53 +477,7 @@ Expected: water moves toward the higher solute concentration. The cell gains wat
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: two-panels
-
-# *Aquaporins*
-
-@left
-
-![A four-part membrane channel forms a pore as water molecules pass between the two cell sides](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
-
-@right
-
-![Molecular surface view shows water molecules moving through a narrow aquaporin channel](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
-
-@speaker-notes
-
-Water molecules pass through the narrow, selective aquaporin channel.
-
-
-=== layout: section
-
-# *Tonicity* is the ability of a solution to cause a cell to gain or lose water
-
-=== layout: one-panel
-
-# *Tonicity*
-
-@body
-
-- An *isotonic* solution has the same solute concentration as the cell. There is no net water movement across the plasma membrane.
-- A *hypertonic* solution has a higher solute concentration than the cell. The cell loses water.
-- A *hypotonic* solution has a lower solute concentration than the cell. The cell gains water.
-
-=== layout: two-panels
-
-@left
-
-![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
-
-@right
-
-![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
-
-@speaker-notes
-
-Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
-
+[OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -281,42 +489,7 @@ Water moves toward the higher effective solute concentration. Plant-cell water b
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Jennifer Strange*
-
-@body
-
-- Jennifer Strange, a 28-year-old mother of three, died of acute water intoxication on January 12, 2007.
-- She had drunk nearly 2 gallons (7.6 liters) of water while trying to win a Nintendo Wii.
-
-=== layout: one-panel
-
-# *Hold Your Wee for a Wii*
-
-@body
-
-- KDND radio held an on-air contest called "_Hold Your Wee for a Wii_."
-  - Contestants were asked to drink as much water as they could without urinating.
-  - The DJs knew about the dangers but did not warn the contestants.
-  - KDND had to pay \$16,577,118 in damages to Strange's family.
-
-=== layout: two-panels
-
-# *Water Intoxication*
-
-@left
-
-- Drinking too much water can dilute the sodium in the blood, causing hyponatremia.
-- Water then moves into cells by osmosis.
-- Swelling in the brain can cause headache or confusion.
-- During exercise, the kidneys may not remove water as quickly as a person drinks it.
-
-@right
-
-![Water moves from the surrounding solution across the membrane into a swollen cell.](assets/lect09c-membranes_2/refreshed/osmosis-water-in-swollen-cell.drawn.svg)
+Tag, Rao, Hawkins, and Fletcher (Texas A&M University); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -375,21 +548,6 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
 [Water leaves the cell. The solution is hypertonic.]{color=red}
 
 
-=== layout: stacked-panels
-
-
-@top
-
-![A labelled Paramecium image identifies contractile vacuoles.](assets/lect09c-membranes_2/refreshed/openstax-5-15-contractile-vacuole.jpg)
-
-@citation
-
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-@bottom
-
-- The protist _Paramecium_ is hypertonic to its pond water. Its contractile vacuole pumps excess water out of the cell.
-
 === layout: one-panel
 
 # *Osmolarity and Osmolality*
@@ -427,22 +585,6 @@ OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 Osmolarity is the number of osmoles per liter of solution. Osmolality is the number of osmoles per kilogram of solvent. These definitions follow NLM MeSH, "Osmolar Concentration." The 1&#160;M NaCl value is an ideal estimate because NaCl does not behave as a perfectly ideal solution at this concentration.
 
-=== layout: section
-
-# Celery Experiment
-
-=== layout: one-panel
-
-# *Properties of Osmosis*
-
-@body
-
-- In osmosis, water crosses a semipermeable membrane that blocks the solutes.
-- Net water movement is\:
-  - from the side with lower solute concentration (hypotonic)
-  - toward the side with higher solute concentration (hypertonic).
-- For solutes that cannot cross the membrane, water movement depends on their concentration, not their identity.
-
 === layout: two-panels
 
 # *Celery Experiment (*[*Blue*]{color=#0000CC}*)*
@@ -458,7 +600,7 @@ Osmolarity is the number of osmoles per liter of solution. Osmolality is the num
 
 @citation
 
-Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: two-panels
 
@@ -475,26 +617,7 @@ Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioico
 
 @citation
 
-Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-
-=== layout: two-panels
-
-@left
-
-![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
-
-@right
-
-![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
-
-@speaker-notes
-
-Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
-
-
-=== layout: section
-
-# Facilitated Diffusion
+Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 
@@ -517,17 +640,6 @@ Water moves toward the higher effective solute concentration. Plant-cell water b
 ![A carrier binds solute, changes shape, and releases it across the membrane.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
 
 
-=== layout: two-panels
-
-@left
-
-![A channel protein transports solute through a pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
-
-@right
-
-![A carrier protein binds and transports solute through a shape change.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
-
-
 === layout: one-panel
 
 # *Which of the following distinguishes carrier proteins from channel proteins?*
@@ -542,101 +654,6 @@ Water moves toward the higher effective solute concentration. Plant-cell water b
 
 => appear
 [Answer\: B]{color=red}
-=== layout: section
-
-# Active Transport
-
-=== layout: one-panel
-
-# *Active transport uses energy*
-
-@body
-
-- [Facilitated diffusion]{underline=true} is [passive]{underline=true}: the solute moves down its concentration gradient.
-- Other transport proteins move solutes against their concentration gradients.
-  - This is called active transport.
-
-=== layout: one-panel
-
-# Passive And Active Transport
-
-@body
-
-![Passive transport moves substances down gradients; active transport uses energy to move substances against gradients.](assets/lect09c-membranes_2/refreshed/active-transport.drawn.svg)
-
-
-=== layout: one-panel
-
-# *Energy in Active Transport*
-
-@body
-
-- *Active transport* moves substances against their concentration gradients.
-- It requires energy, usually from ATP.
-- Specific membrane proteins carry out active transport.
-
-=== layout: one-panel
-
-
-@body
-
-- Active transport lets cells maintain concentration gradients that differ from their surroundings.
-- The *sodium-potassium pump* is one example.
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 1
-
-@body
-
-![Sodium-potassium pump cycle, step 1.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
-
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 2
-
-@body
-
-![Sodium-potassium pump cycle, step 2.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
-
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 3
-
-@body
-
-![Sodium-potassium pump cycle, step 3.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
-
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 4
-
-@body
-
-![Sodium-potassium pump cycle, step 4.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
-
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 5
-
-@body
-
-![Sodium-potassium pump cycle, step 5.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
-
-
-=== layout: one-panel
-
-# Sodium-Potassium Pump, Step 6
-
-@body
-
-![Sodium-potassium pump cycle, step 6.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
-
-
 === layout: one-panel
 
 # Uniporters, Symporters, And Antiporters
@@ -647,16 +664,7 @@ Water moves toward the higher effective solute concentration. Plant-cell water b
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *The Membrane Potential*
-
-@body
-
-- *Membrane potential* is the voltage difference across a membrane
-- Voltage is created by differences in the distribution of positive and negative ions
+Modified from [Lupask](https://commons.wikimedia.org/wiki/File:Porters.PNG) (CC0 1.0); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-3-active-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -668,16 +676,7 @@ OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-- Two forces make up an ion's *electrochemical gradient* and drive its movement across a membrane:
-  - the chemical force from its concentration gradient
-  - the electrical force from the membrane potential
+Rao, Ryan, Tag, and Fletcher (Texas A&M University); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -687,15 +686,6 @@ OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 - An *electrogenic pump* is a transport protein that creates a voltage across a membrane.
 - The sodium-potassium pump is the main electrogenic pump in animal cells.
 - Plants, fungi, and bacteria mainly use a *proton pump*.
-
-=== layout: one-panel
-
-# Proton Pump And The H+ Gradient
-
-@body
-
-![A proton pump uses ATP to move H+ across a membrane; a cotransporter uses the resulting gradient.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
-
 
 === layout: one-panel
 
@@ -722,73 +712,6 @@ Ask students to choose a side and commit before they discuss. The pump moves H^+
 - At 25&#176;C, a neutral dilute solution has \[H^+^\] = 10^&#8211;7^ M and pH = 7.
 - The pump raises extracellular \[H^+^\], so extracellular pH is lower.
 
-=== layout: one-panel
-
-# *Cotransport\: Coupled Transport*
-
-@body
-
-- In *cotransport*, active transport of one solute indirectly drives transport of another.
-- Plants often use the H^+^ gradient made by proton pumps to move nutrients into the cell.
-
-=== layout: one-panel
-
-# Proton-Powered Sucrose Cotransport
-
-@body
-
-![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
-
-
-=== layout: one-panel
-
-@body
-
-![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
-
-
-=== layout: two-panels
-
-# Track The Cotransport Gradients
-
-@left
-
-An ATP-powered pump moves H^+^ out of a plant cell. The H^+^/sucrose cotransporter brings both back in.
-
-@right
-
-Draw and label both arrows. Mark down or against each gradient; name the driving force (45 s). Compare (60 s), then revise or defend (15 s).
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Have students distinguish the ATP-powered pump from the cotransporter. The H^+^ gradient directly drives sucrose movement; the cotransporter itself does not split ATP.
-
-=== layout: one-panel
-
-# How Sucrose Enters the Cell
-
-@body
-
-{table-style=standard}
-| Protein | What moves? |
-| --- | --- |
-| Pump | ATP moves H^+^ out of the cell. |
-| Cotransporter | H^+^ moves downhill; sucrose moves uphill into the cell. |
-
-Predict whether sucrose can keep moving uphill if the H^+^ gradient dissipates. Which protein uses ATP directly?
-
-@speaker-notes
-
-The pump uses ATP directly (primary active transport) to move H^+^ out. H^+^ then moves down its gradient through the cotransporter and drives sucrose against its gradient (secondary active transport). If the H^+^ gradient dissipates, sucrose uptake cannot continue uphill. The cotransporter does not hydrolyze ATP directly; it depends on the gradient maintained by the pump. Ask students to revise any answer that calls the cotransporter an ATPase.
-
-=== layout: section
-
-# Endomembrane Traffic Moves Bulk Cargo
-
 === layout: multiple-choice
 
 @question
@@ -805,35 +728,6 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 [Answer\: A]{color=red}
 
-=== layout: one-plus-two-panels
-
-# *Endocytosis and Exocytosis*
-
-@left
-
-- Cells move substances into or out of the cell in different ways.
-- In [*endocytosis*]{color=red underline=true}, the plasma membrane forms a vesicle around material outside the cell and brings it in.
-- In [*exocytosis*]{color=#000080 underline=true}, a vesicle fuses with the plasma membrane and releases its contents outside.
-
-@top-right
-
-![A phagocytic cell engulfs a particle into a vesicle.](assets/lect09c-membranes_2/refreshed/phagocytosis.drawn.svg)
-
-@bottom-right
-
-![Exocytosis releases vesicle contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
-
-
-=== layout: one-panel
-
-# *Endocytosis and Exocytosis*
-
-@body
-
-- Small molecules and water cross through the lipid bilayer or with help from transport proteins.
-- Large molecules, such as polysaccharides and proteins, move in bulk inside vesicles.
-- Bulk transport requires energy.
-
 === layout: one-panel
 
 # *Exocytosis*
@@ -842,15 +736,6 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 - In *exocytosis*, a transport vesicle moves to the membrane, fuses with it, and releases its contents outside the cell.
 - Many secretory cells use exocytosis to release their products.
-
-=== layout: one-panel
-
-# *Vesicle Fusion*
-
-@body
-
-![Vesicles fuse with the plasma membrane and release their contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
-
 
 === layout: one-panel
 
@@ -875,32 +760,11 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 === layout: one-panel
 
-# Phagocytosis
-
-@body
-
-![Phagocytosis brings an extracellular particle into the cell inside a vesicle.](assets/lect09c-membranes_2/refreshed/phagocytosis.drawn.svg)
-
-
-=== layout: one-panel
-
 
 @body
 
 - In *receptor-mediated endocytosis*, ligands bind to receptors and trigger vesicle formation.
 - A *ligand* is a molecule that binds specifically to a receptor on another molecule.
-
-=== layout: one-panel
-
-# Receptor-Mediated Endocytosis
-
-@body
-
-![Ligands bind membrane receptors, which cluster into a coated pit and vesicle.](assets/lect09c-membranes_2/refreshed/openstax-5-23-receptor-endocytosis.png)
-
-@citation
-
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: section
 
@@ -930,7 +794,7 @@ An oligosaccharide covalently linked to a lipid in the lumen (inside) of the rou
 
 @citation
 
-OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Modified from [Magnus Manske](https://commons.wikimedia.org/wiki/File:Nucleus_ER_golgi.jpg) (public domain); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -995,26 +859,20 @@ What is the main difference between [*phagocytosis*]{color=#8D281E} and [*pinocy
 
 Both phagocytosis and pinocytosis require energy. In class, explain that phagocytosis takes in large particles, while pinocytosis takes in fluid.
 
-=== layout: section
-
-# Summary
-
 === layout: bookend
 
 # Key Takeaways
 
 @body
 
-- Bilayers are selective; diffusion moves substances down gradients.
-- Osmosis, tonicity, osmolality, and aquaporins explain water movement and cell volume.
-- Channels, carriers, pumps, and cotransport move solutes across membranes.
-- Vesicles move bulk cargo; fluidity depends on temperature and membrane composition.
-
-Sketch two charged-tracer routes. Mark which crosses a plasma membrane.
+- At equilibrium, molecules still cross in both directions.
+- Osmosis changes water balance. Noncrossing solutes help determine tonicity.
+- In the plant model, H^+^ builds up outside. Its return drives uphill sucrose entry. If the driving gradient collapses, uphill entry by this route stops.
+- Channels and carriers move solutes. Vesicles carry bulk material.
 
 @speaker-notes
 
-Allow one minute. Feedback: the protein route crosses a plasma membrane through a membrane protein. The failed-junction route passes between cells without crossing a plasma membrane. Intact tight junctions restrict paracellular movement to varying degrees; they do not block every solute in every tissue. Connect this to 07D's tracer-leak evidence and 09B/09C transport.
+End live instruction here. Keep the two compartments, H^+^ return arrow, and output for Unit 2. The root nitrate BPQ is a separate seven-minute practice task. Its voltage and concentration clues belong to that model.
 
 === layout: theend
 

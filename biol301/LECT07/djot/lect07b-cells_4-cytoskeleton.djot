@@ -12,6 +12,42 @@ color-theme: genetics
 
 ## February 9, 2027
 
+=== layout: two-panels
+
+# Microvilli Increase Surface Area
+
+@left
+
+![TEM shows a densely packed brush border of human jejunum microvilli](assets/lect07b-cells_4-cytoskeleton/ccmic-microvilli-jejunum-tem.jpg)
+
+@citation
+
+Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, via Wikimedia Commons; public domain.
+
+@right
+
+Compare equal widths of a flat cell edge and this intestinal brush border.
+
+Trace or describe the membrane. If the projections flatten, what happens to exposed area? Write one reason (30 s).
+
+@speaker-notes
+
+Open at the side of a cell facing the gut lumen. Ask which part of a projection adds area. Accept a typed description of the sides of each fold. Pause the recording before the next slide. The same width of tissue can expose different membrane areas. The image shows membrane shape. Use the next schematic to locate the support bundles.
+
+=== layout: one-panel
+
+# Actin Bundles Support Microvilli
+
+@body
+
+![Course schematic shows actin-supported microvilli adding membrane area along a cell surface](assets/lect07b-cells_4-cytoskeleton/microvilli.drawn.svg)
+
+The sides of the projections add exposed membrane. Actin bundles support the projections.
+
+@speaker-notes
+
+Point to the center of a projection, then trace its membrane from base to tip and back. Ask what changes at the exposed edge if the bundles no longer hold the projections up. More exposed area gives more room for exchange. This image does not measure exchange rate.
+
 === layout: bookend
 
 # Learning Objectives
@@ -24,11 +60,86 @@ color-theme: genetics
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, section 4.5.
 
-=== layout: section
+=== layout: two-panels
 
-# Part 3: Cytoskeleton
+# Cytoskeleton
+
+@left
+
+{table-style=standard}
+| Fiber | Build and role |
+| --- | --- |
+| Actin | Two strands; 7 nm; resists tension |
+| IF | Rope; 8-12 nm; durable support; anchors organelles |
+| Microtubule | 25 nm tube; resists compression; guides cargo and chromosomes |
+
+@right
+
+![Course schematic shows fibers supporting cell shape and positioning organelles](assets/lect07b-cells_4-cytoskeleton/cytoskeletal_support.drawn.svg)
+
+=== layout: one-panel
+
+# Watch the Cargo, Then Look for the Track
+
+@body
+
+![Course schematic compares myosin and kinesin carrying vesicles along polarized cytoskeletal tracks](assets/lect07b-cells_4-cytoskeleton/motor_tracks.drawn.svg)
+
+If a vesicle stops but its track is still present, what part of the system could have failed?
+
+@speaker-notes
+
+Trace a vesicle and its motor separately. Possible answers include a failed motor, loss of ATP, or loss of the cargo-to-motor connection. The visual alone does not identify a unique defect. A tube that also supports the cell can serve as a rail for a motor. Carry track, motor and force into the cilia model.
+
+=== layout: multiple-choice
+
+@question
+
+*Structural Failure Diagnosis*\
+A cell collapses under compression but still resists tension and anchors its organelles. Which fiber is the best repair target? Choose in 30 seconds. Compare reasons for 45 seconds; revise if needed.
+
+- A) Actin microfilaments in the cortex
+- B) Intermediate filaments anchoring organelles
+- C) Microtubules in the cell interior
+
+@answer
+
+Choose C. Microtubules resist compression; actin resists tension; intermediate filaments anchor organelles.
+
+@speaker-notes
+
+Give 30 seconds to choose, then 45 seconds to compare and revise. Ask students to match the compression failure to each fiber's support role. If they choose B, distinguish shape support from the compression-specific clue.
+
+=== layout: one-panel
+
+# The Nucleus Drifts
+
+@body
+
+In a model cell, nuclei drift from place. The brush border retains its shape. Vesicles and chromosomes still move normally.
+
+Which filament would you check first? Give the observation that led you there.
+
+=> appear
+*Intermediate filaments.* Nuclear position changed while the other systems still worked.
+
+@speaker-notes
+
+Give 20 seconds. Ask for a feature that held steady and a feature that failed. Accept the filament family in this course model. A real cell may use more than one system to position its nucleus. The paired independent exercise uses restoration and three labeled states.
+
+=== layout: reference
+
+# Study Reference
+
+@body
+
+Filament images, assembly, muscle and repair questions.
+
+@speaker-notes
+
+In class, jump to Key Takeaways. The following slides are available for study.
 
 === layout: one-panel
 @body
@@ -37,7 +148,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-Gerry Shaw, courtesy of EnCor Biotechnology Inc. via Wikimedia Commons; CC BY-SA 3.0.
+[Gerry Shaw](https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_antibody_to_actin_%28green%29_,_vimentin_%28red%29_and_DNA_%28blue%29.jpg), EnCor Biotechnology Inc., CC BY-SA 3.0.
 
 === layout: one-panel
 
@@ -80,77 +191,9 @@ ImageJ example image via Wikimedia Commons; U.S. federal public domain.
 - Red fibers: microfilaments (actin).
 
 === layout: one-panel
-
-# The Cytoskeleton
-
-@body
-
-{table-style=comparison}
-| Fiber | Structure | Diameter |
-| --- | --- | --- |
-| Microfilament (actin) | Two intertwined actin strands | About 7 nm |
-| Intermediate filament | Ropelike protein fibers | 8-12 nm |
-| Microtubule | Hollow tubulin rod | About 25 nm |
-
-=== layout: one-panel
 @body
 
 ![Course schematic compares the structures and approximate diameters of actin filaments, intermediate filaments, and microtubules](assets/lect07b-cells_4-cytoskeleton/cytoskeleton.drawn.svg)
-
-=== layout: one-panel
-
-# What Does the Cytoskeleton Do?
-
-@body
-
-- The cytoskeleton helps maintain cell shape, position organelles, and move cells or cell parts.
-- Cilia and flagella are examples; the next deck explains how they move and how motor proteins help.
-- Here, compare how the three fiber types support the cell and organize its interior.
-
-=== layout: section
-
-# Microtubules
-
-=== layout: one-panel
-@body
-
-{table-style=comparison}
-| Microtubule feature | Description |
-| --- | --- |
-| Wall | Hollow tube with 13 protofilaments; about 15 nm lumen |
-| Typical diameter | About 25 nm |
-| Subunits | Alpha- and beta-tubulin dimers |
-| Cell roles | Cell shape and movement; organelle transport; chromosome movement during division |
-| Growth | Tubulin subunits can be added or removed |
-
-=== layout: one-panel
-
-# Microtubule Structure
-
-@body
-
-- Each tubulin dimer contains one alpha-tubulin and one beta-tubulin.
-- Dimers stack to form protofilaments. Protofilaments pack side by side into a hollow wall around the lumen.
-- A microtubule is about 25 nm across.
-
-=== layout: one-panel
-
-# Microtubules
-
-@body
-
-- *Microtubules* are hollow rods about 25 nm in diameter and 200 nm to 25 um long.
-- They help shape the cell, guide organelle movement, and separate chromosomes during cell division.
-
-=== layout: one-panel
-
-# Microtubules
-
-@body
-
-- Microtubules are the thickest cytoskeletal fibers: hollow rods about 25 nm in diameter.
-- They are built from globular tubulin proteins and grow or shrink as tubulin subunits are added or removed.
-- They move chromosomes during cell division and guide motor proteins carrying organelles.
 
 === layout: section
 
@@ -173,50 +216,6 @@ A typical microtubule wall has 13 protofilaments; gamma-tubulin ring complexes h
 
 # Microfilaments
 
-=== layout: big-image
-
-@image
-
-![Bovine endothelial cells show red actin filaments and green microtubules around blue nuclei](assets/lect07b-cells_4-cytoskeleton/ccmic-callout-bovine-endothelial.jpg)
-
-@citation
-
-ImageJ example image via Wikimedia Commons; U.S. federal public domain.
-
-@caption
-
-Epithelial cell
-
-=== layout: one-panel
-@body
-
-{table-style=comparison}
-| Actin feature | Description |
-| --- | --- |
-| Filament | Two intertwined strands of actin subunits |
-| Typical diameter | About 7 nm |
-| Cortex | Helps the cell resist tension and maintain shape |
-| Specialized roles | Cell-shape change; muscle contraction; cytoplasmic streaming; cell motility; cell division |
-| Interactions | Supports microvilli; interacts with myosin in muscle and transport |
-
-=== layout: one-panel
-
-# Actin Filament Structure
-
-@body
-
-- Actin subunits form two intertwined strands; microfilaments are about 7 nm wide.
-
-=== layout: one-panel
-
-# Microfilaments (Actin Filaments)
-
-@body
-
-- *Microfilaments* are solid rods about 7 nm in diameter, built as two intertwined strands of [*actin*]{color=red} subunits.
-- The cortex just inside the plasma membrane helps the cell resist tension and supports its shape.
-- Bundles of actin filaments form the core of intestinal microvilli.
-
 === layout: one-panel
 
 
@@ -238,79 +237,11 @@ Epithelial cell
 
 === layout: one-panel
 
-# Actin And Myosin In Muscle
-
-@body
-
-- In muscle, actin and myosin filaments are arranged so they can slide relative to one another.
-
-=== layout: one-panel
-
 # The Anatomy of a Muscle
 
 @body
 
 ![Course schematic traces calcium-regulated myosin binding, the power stroke, and ATP-driven reset](assets/lect07b-cells_4-cytoskeleton/crossbridge_cycle.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-![Course schematic compares myosin and kinesin carrying vesicles along polarized cytoskeletal tracks](assets/lect07b-cells_4-cytoskeleton/motor_tracks.drawn.svg)
-
-=== layout: one-panel
-
-# Microvilli
-
-@body
-
-![TEM shows a densely packed brush border of human jejunum microvilli](assets/lect07b-cells_4-cytoskeleton/ccmic-microvilli-jejunum-tem.jpg)
-
-@citation
-
-Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, via Wikimedia Commons; public domain.
-
-=== layout: two-panels
-
-# Microvilli Increase Surface Area
-
-@left
-
-![TEM shows a densely packed brush border of human jejunum microvilli](assets/lect07b-cells_4-cytoskeleton/ccmic-microvilli-jejunum-tem.jpg)
-
-@citation
-
-Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, via Wikimedia Commons; public domain.
-
-@right
-
-Trace the folded edge. How do the projections add membrane area compared with a flat edge? Each microvillus is supported by a bundle of actin microfilaments.
-
-@speaker-notes
-
-Expected response: each projection adds membrane along its sides, so many projections expose more membrane than a flat edge. The microvilli are supported by bundles of actin microfilaments.
-
-=== layout: one-panel
-
-# Actin Bundles Support Microvilli
-
-@body
-
-![Course schematic shows actin-supported microvilli adding membrane area along a cell surface](assets/lect07b-cells_4-cytoskeleton/microvilli.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-{table-style=comparison}
-| Intermediate filament feature | Description |
-| --- | --- |
-| Diameter | About 8-12 nm |
-| Subunits | Keratins, vimentin, lamins, and other fibrous proteins |
-| Assembly | Coiled subunits form thicker, rope-like fibers |
-| Cell roles | Durable shape support; anchors the nucleus and some organelles; lamins form the nuclear lamina |
 
 === layout: section
 
@@ -320,14 +251,6 @@ Expected response: each projection adds membrane along its sides, so many projec
 @body
 
 ![Course schematic shows alpha-helical intermediate-filament subunits assembling into a rope-like fiber](assets/lect07b-cells_4-cytoskeleton/if_assembly.drawn.svg)
-
-=== layout: one-panel
-
-# Intermediate Filament Structure
-
-@body
-
-- Intermediate filaments are ropelike fibers built from coiled fibrous protein subunits such as keratins.
 
 === layout: one-panel
 
@@ -347,35 +270,6 @@ Andy Moore, HHMI Janelia, Vimentin Dreamcatcher; CC BY-NC 4.0.
 
 ![Course schematic shows parallel intermediate-filament dimers assembling into staggered tetramers and packed fibers](assets/lect07b-cells_4-cytoskeleton/if_tetramer.drawn.svg)
 
-=== layout: one-panel
-
-# Intermediate Filaments
-
-@body
-
-- *Intermediate filaments* range from 8-12 nm in diameter: larger than microfilaments but smaller than microtubules.
-- They support cell shape and anchor the nucleus and other organelles.
-- They are more permanent fixtures than the other two fiber classes.
-
-=== layout: multiple-choice
-
-@question
-
-*Structural Failure Diagnosis*\
-A cell collapses under compression but still resists tension and anchors its organelles. Which fiber is the best repair target? Choose in 30 seconds. Compare reasons for 45 seconds; revise if needed.
-
-- A) Actin microfilaments in the cortex
-- B) Intermediate filaments anchoring organelles
-- C) Microtubules in the cell interior
-
-@answer
-
-Choose C. Microtubules resist compression; actin resists tension; intermediate filaments anchor organelles.
-
-@speaker-notes
-
-Give 30 seconds to choose, then 45 seconds to compare and revise. Ask students to match the compression failure to each fiber's support role. If they choose B, distinguish shape support from the compression-specific clue.
-
 === layout: multiple-choice
 
 @question
@@ -391,27 +285,6 @@ Spherocytosis is associated with a defective cytoskeletal protein in red blood c
 
 [Answer: A. A cytoskeletal defect can change red blood cell shape. The other choices do not follow from the stated defect.]{color=red}
 
-=== layout: section
-
-# Summary
-
-=== layout: two-panels
-
-# Cytoskeleton
-
-@left
-
-{table-style=standard}
-| Fiber | Build and role |
-| --- | --- |
-| Actin | Two strands; 7 nm; resists tension |
-| IF | Rope; 8-12 nm; durable support; anchors organelles |
-| Microtubule | 25 nm tube; resists compression; guides cargo and chromosomes |
-
-@right
-
-![Course schematic shows fibers supporting cell shape and positioning organelles](assets/lect07b-cells_4-cytoskeleton/cytoskeletal_support.drawn.svg)
-
 === layout: bookend
 
 # Key Takeaways
@@ -422,6 +295,10 @@ Spherocytosis is associated with a defective cytoskeletal protein in red blood c
 - Intermediate filaments provide durable support and anchor organelles.
 - Microtubules are hollow tubulin rods that resist compression, guide organelle traffic, and separate chromosomes.
 - Match the structure to the kind of failure: tension, anchorage, or compression.
+
+@speaker-notes
+
+Take one answer back to the opening image. Actin supports the exposed edge. Next, keep that orientation and ask what happens when the structures on an exposed edge actively move. End live instruction here.
 
 === layout: theend
 

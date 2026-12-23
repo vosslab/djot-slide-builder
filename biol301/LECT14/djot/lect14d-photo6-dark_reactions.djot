@@ -4,7 +4,7 @@ color-theme: genetics
 
 # Lecture 14D
 
-## Photosynthesis: Dark Reactions
+## Photosynthesis: The Calvin Cycle
 
 ## Chapter 8
 
@@ -26,9 +26,122 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.3.
 
+=== layout: one-panel
+
+# Feed The Cycle Another CO~2~
+
+@body
+
+- In the stroma, Rubisco attaches CO~2~ to a 5-carbon acceptor called RuBP.
+- ATP supplies energy. NADPH supplies reducing power.
+- The cycle makes glyceraldehyde-3-phosphate (G3P).
+
+How much carbon can leave while leaving enough to start again?
+
+@speaker-notes
+
+Bring the ATP and NADPH supply from 14B–C into the stroma. The three phases are fixation, reduction, and regeneration. The cycle does not capture light directly, and depends on ATP and NADPH from the light reactions in this model.
+
+=== layout: two-panels
+
+# Carbon Fixation Adds CO~2~ To RuBP
+
+@left
+
+![One fixation event: 5-carbon RuBP and 1-carbon CO2 yield two 3-carbon 3-PGA molecules](assets/lect14d-photo6-dark_reactions/calvin-fixation.drawn.svg)
+
+@right
+
+- *RuBisCO* adds one CO~2~ to one five-carbon RuBP.
+- The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
+- Across three turns, 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
+- Carbon is conserved: 3 + 15 = 6 x 3.
+
+=== layout: two-panels
+
+# Carbon-Balance Check: What Must Stay In The Cycle?
+
+@left
+
+![Clockwise Calvin cycle with an input at the top, an exit at lower right, and five blank label spaces.](assets/lect14d-photo6-dark_reactions/carbon-loop-question.drawn.svg)
+
+@right
+
+Start with 3 RuBP (5 C each) + 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
+
+*Leaves* &#8594; ___ G3P or ___ C.
+
+*Stays* &#8594; ___ G3P or ___ C to rebuild 3 RuBP.
+
+What would happen to the next CO~2~ if all six G3P left?
+
+Write for 60 s. Compare or check the totals for 45 s. Revise for 30 s.
+
+@speaker-notes
+
+Ask each student to record a first answer before pair talk. Give 60 seconds to track the carbon, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The first answer lets students compare their carbon totals rather than copy a partner.
+
+=== layout: two-panels
+
+# Feedback: Five G3P Rebuild Three RuBP
+
+@left
+
+![Three-turn Calvin-cycle loop with 3 CO2 (3 C) and 3 RuBP (15 C) entering, 6 G3P (18 C) after fixation and reduction, one G3P (3 C) exported, and five G3P (15 C) retained](assets/lect14d-photo6-dark_reactions/carbon-loop-answer.drawn.svg)
+
+@right
+
+- Across three turns, 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
+- One G3P (3 C) leaves as the net product; five G3P (15 C) stay.
+- The retained G3P rebuilds 3 RuBP (15 C), using 3 ATP. If all six leave, the next CO~2~ has no acceptor.
+
+@speaker-notes
+
+Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
+
+=== layout: two-panels
+
+# Reduction Uses ATP And NADPH To Make G3P
+
+@left
+
+![Six 3-carbon 3-PGA become six G3P using six ATP and six NADPH; one G3P leaves and five remain](assets/lect14d-photo6-dark_reactions/calvin-reduction.drawn.svg)
+
+@right
+
+- In the reduction phase, 6 3-PGA become 6 G3P.
+- This step uses 6 ATP and 6 NADPH and produces ADP and NADP^+^.
+- One of the six G3P leaves as the net product. The other five stay in the cycle.
+
+=== layout: one-panel
+
+# The Score
+
+@body
+
+{table-style=standard}
+| Three Turns | Carbon | ATP | NADPH |
+| --- | --- | --- | --- |
+| Fixation | 3 CO~2~ + 3 RuBP &#8594; 6 × 3-PGA | 0 | 0 |
+| Reduction | 6 × 3-PGA &#8594; 6 G3P | 6 | 6 |
+| Regeneration | 5 G3P rebuild 3 RuBP | 3 | 0 |
+| Net product | 1 G3P leaves | 9 total | 6 total |
+
+@speaker-notes
+
+ATP and NADPH use changes the energy state and oxidation state. Counting ATP, NADPH, and carbon separately prevents students treating phosphate transfer or reduction as a carbon input.
+
+=== layout: one-panel
+
+# Carbon Leaves The Cycle As G3P
+
+@body
+
+![Net G3P from the Calvin cycle can contribute carbon to sucrose, starch, cellulose, and other cell molecules.](assets/lect14d-photo6-dark_reactions/g3p-carbon-fates.drawn.svg)
+
 === layout: section
 
-# Part 2\: The Calvin Cycle
+# Study Fixation, Reduction, And Regeneration
 
 === layout: multiple-choice
 
@@ -62,58 +175,6 @@ OpenStax, _Biology 2e_, section 8.3.
 
 [Answer\: A]{color=red}
 
-=== layout: section
-
-# *The Calvin Cycle* Uses ATP And NADPH To Build Sugar
-
-=== layout: one-panel
-
-@body
-
-- Carbon enters the cycle as CO~2~. Its net sugar product is *glyceraldehyde-3-phosphate (G3P)*.
-- One net G3P requires three turns of the cycle, fixing 3 molecules of CO~2~.
-- Light-independent does not mean night-only. The cycle uses ATP and NADPH from the light reactions.
-- The Calvin cycle has three phases\:
-  - *Carbon fixation* (catalyzed by *RuBisCO*)
-  - *Reduction*
-  - *Regeneration of the CO~2~ acceptor (RuBP)*
-
-=== layout: one-panel
-
-# Carbon Leaves The Cycle As G3P
-
-@body
-
-![Net G3P from the Calvin cycle can contribute carbon to sucrose, starch, cellulose, and other cell molecules.](assets/lect14d-photo6-dark_reactions/g3p-carbon-fates.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-![Calvin-cycle overview: three CO2 inputs, three phases, and one net G3P output.](assets/lect14d-photo6-dark_reactions/calvin-overview.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
-=== layout: one-panel
-
-
-@body
-
-![Fixation detail: CO2 enters as RuBP is converted to 3-phosphoglycerate.](assets/lect14d-photo6-dark_reactions/calvin-fixation-detail.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: two-panels
 
 # *RuBisCO*
@@ -138,43 +199,6 @@ Full credit: Spinach RuBisCO structure: Taylor and Andersson (1997), RCSB PDB 1R
 
 === layout: two-panels
 
-# Carbon Fixation Adds CO~2~ To RuBP
-
-@left
-
-![One fixation event: 5-carbon RuBP and 1-carbon CO2 yield two 3-carbon 3-PGA molecules](assets/lect14d-photo6-dark_reactions/calvin-fixation.drawn.svg)
-
-@right
-
-- *RuBisCO* adds one CO~2~ to one five-carbon RuBP.
-- The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
-- Across three turns, 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
-- Carbon is conserved: 3 + 15 = 6 x 3.
-
-=== layout: one-panel
-
-# RuBisCO Joins CO~2~ To RuBP
-
-@body
-
-![One carbon fixation event: 5-carbon RuBP and 1-carbon CO2 yield two 3-carbon 3-PGA molecules.](assets/lect14d-photo6-dark_reactions/calvin-fixation.drawn.svg)
-
-=== layout: two-panels
-
-# Reduction Uses ATP And NADPH To Make G3P
-
-@left
-
-![Six 3-carbon 3-PGA become six G3P using six ATP and six NADPH; one G3P leaves and five remain](assets/lect14d-photo6-dark_reactions/calvin-reduction.drawn.svg)
-
-@right
-
-- In the reduction phase, 6 3-PGA become 6 G3P.
-- This step uses 6 ATP and 6 NADPH and produces ADP and NADP^+^.
-- One of the six G3P leaves as the net product. The other five stay in the cycle.
-
-=== layout: two-panels
-
 # Five G3P Regenerate The CO~2~ Acceptor
 
 @left
@@ -188,44 +212,6 @@ Full credit: Spinach RuBisCO structure: Taylor and Andersson (1997), RCSB PDB 1R
 - Regenerating RuBP uses 3 ATP.
 - The cycle needs RuBP to accept the next CO~2~ input.
 
-=== layout: one-panel
-
-
-@body
-
-![Five G3P remain in the cycle and are rearranged into three RuBP; this phase uses ATP.](assets/lect14d-photo6-dark_reactions/calvin-regeneration-detail.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
-=== layout: one-panel
-
-# *The Score*
-
-@body
-
-- Per net G3P: 3 turns fix 3 CO~2~ and use 9 ATP and 6 NADPH.
-- The six G3P made in reduction split into two groups: one leaves; five stay.
-- The five retained G3P (15 C) regenerate three RuBP (15 C), using 3 ATP.
-
-=== layout: one-panel
-
-
-@body
-
-![Calvin-cycle energy inputs: ATP supports reduction and RuBP regeneration; NADPH supports reduction.](assets/lect14d-photo6-dark_reactions/calvin-energy-inputs.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: multiple-choice
 
 @question
@@ -272,7 +258,7 @@ Cyclic electron flow through photosystem I returns electrons to the electron tra
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+Fig. 8.6 and Fig. 8.21, [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). Fig. 8.21: Rao, Ryan, and Tag, Texas A&M. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -293,32 +279,6 @@ Which statement best describes the relationship between photosynthesis and respi
 @answer
 
 [Answer\: B]{color=red}
-
-=== layout: one-panel
-
-# *Mitochondria*
-
-@body
-
-- Different cell types have different numbers of mitochondria.
-- Almost all cells have mitochondria.
-- Mature red blood cells have none, while liver and muscle cells can have more than 2,000.
-- Both animal and plant cells have mitochondria, but only plant cells have chloroplasts.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# *Importance of Photosynthesis*
-
-@body
-
-- Chloroplasts store sunlight energy as chemical energy in organic molecules.
-- Sugar made in chloroplasts supplies chemical energy and carbon skeletons to other parts of the cell.
-- Plants store extra sugar as starch in roots, tubers, seeds, and fruits.
-- Photosynthesis produces O~2~ as well as food.
 
 === layout: two-panels
 
@@ -359,44 +319,6 @@ Trace H~2~O to NADPH; mark the ATP-driving gradient.
 3. Light re-excites electrons at PSI.
 4. Ferredoxin carries electrons to NADP^+^ reductase, which makes NADPH.
 
-=== layout: two-panels
-
-# Carbon-Balance Check: What Must Stay In The Cycle?
-
-@left
-
-![Clockwise Calvin cycle with an input at the top, an exit at lower right, and five blank label spaces.](assets/lect14d-photo6-dark_reactions/carbon-loop-question.drawn.svg)
-
-@right
-
-Draw five labels. Start with 3 RuBP (5 C each) + 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
-
-How many G3P leave? How many stay to rebuild RuBP for the next batch? Show the carbon totals.
-
-Write for 60 s, compare for 45 s, revise for 30 s.
-
-@speaker-notes
-
-Ask each student to record a first answer before pair talk. Give 60 seconds to track the carbon, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The first answer lets students compare their carbon totals rather than copy a partner.
-
-=== layout: two-panels
-
-# Feedback: Five G3P Rebuild Three RuBP
-
-@left
-
-![Three-turn Calvin-cycle loop with 3 CO2 (3 C) and 3 RuBP (15 C) entering, 6 G3P (18 C) after fixation and reduction, one G3P (3 C) exported, and five G3P (15 C) retained](assets/lect14d-photo6-dark_reactions/carbon-loop-answer.drawn.svg)
-
-@right
-
-- Across three turns, 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
-- One G3P (3 C) leaves as the net product; five G3P (15 C) stay.
-- Those five regenerate 3 RuBP (15 C), using 3 ATP, so the next batch of CO~2~ can enter.
-
-@speaker-notes
-
-Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
-
 === layout: big-image
 
 @image
@@ -416,25 +338,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ry
 Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 
 During reduction, six three-carbon 3-PGA molecules become six three-carbon G3P molecules, using ATP and NADPH. The carbon total is 18 before reduction and remains 18 after it. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product; five (15 C) remain to regenerate three five-carbon RuBP molecules. Regeneration uses 3 ATP, and the RuBP can accept the next batch of CO~2~.
-
-=== layout: one-panel
-
-# *Photosynthesis Movie*
-
-@body
-
-- 10\_05Photosynthesis.mpg
-
-=== layout: one-panel
-
-# *You Should Now Be Able To\:*
-
-@body
-
-- Describe the structure of a chloroplast.
-- Trace electron movement in linear electron flow.
-- Compare oxidative phosphorylation in mitochondria with photophosphorylation in chloroplasts.
-- Describe how ATP and NADPH support the Calvin cycle.
 
 === layout: bookend
 

@@ -61,11 +61,11 @@
 
 External figures, grouped by source slide (direct source, license, and changes):
 
-- 6: OpenStax, _Microbiology_, Fig. 1.13, [section 1.3](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms), CC BY 4.0; unchanged.
+- 6: OpenStax, _Microbiology_, Fig. 1.13, [section 1.3](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms), CC BY-NC-SA 4.0; NC applies; unchanged.
 - 8: OpenStax, _Biology 2e_, Fig. 4.6, [section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged.
 - 9: David Gregory and Debbie Marshall, _E. coli_ SEM, [Wellcome Collection](https://wellcomecollection.org/works/mp4spdb8), CC BY 4.0; unchanged, 10 um bar retained.
-- 13: OpenStax, _Microbiology_, Fig. 3.13, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged, 0.2 um bar retained.
-- 15: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged; a diagram, not microscopy evidence.
+- 13: OpenStax, _Microbiology_, Fig. 3.13, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged, 0.2 um bar retained.
+- 15: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged; a diagram, not microscopy evidence.
 - 21-22: NASA ISS040-E-043230 via USGS, [source](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain; resized and repeated as one habitat example.
 - 23: UN cartography, [map](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), public domain; Eric Gaba / NordNordWest, [terrain map](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), CC BY-SA 3.0; Juandev, [shore photo](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), CC BY-SA 3.0; Jan Helebrant, [salt-crystal photo](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_%2852794304148%29.jpg), CC0 1.0. Files are unchanged; the terrain map has no city labels.
 - 24: Supercarwaar, Yellowstone spring, [source](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0; unchanged.
@@ -74,10 +74,10 @@ External figures, grouped by source slide (direct source, license, and changes):
 - 27: Jesse Allen / NASA Earth Observatory, Chernobyl satellite view, [source](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain; and Michael Daly laboratory / USU / DOE, _Deinococcus radiodurans_ TEM, [source](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain; both unchanged.
 - 34: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
 - 35: CDC / Dr. W. A. Clark, _Haemophilus aegyptius_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:18441_lores.jpg), CC0 1.0; unchanged, no scale stated.
-- 42: OpenStax, _Microbiology_, Fig. 3.29, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged. Embedded photo credit: ASM MicrobeLibrary.org / Hughes; original 10 um bar retained.
-- 43: Xu et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
-- 45: OpenStax, _Microbiology_, Fig. 3.30, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; modified from American Society for Microbiology; unchanged, no scale bar.
-- 46: Andre et al. (2016), Fig. 3A, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0152053.g003), CC BY 4.0; cropped panel; _Lactococcus lactis_ label and 500 nm bar retained.
+- 42: OpenStax, _Microbiology_, Fig. 3.29, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged. Embedded photo credit: ASM MicrobeLibrary.org / Hughes; original 10 um bar retained.
+- 43: Nagano et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
+- 45: OpenStax, _Microbiology_, Fig. 3.30, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; modified from American Society for Microbiology; unchanged, no scale bar.
+- 46: Castelain et al. (2016), Fig. 3A, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0152053.g003), CC BY 4.0; cropped panel; _Lactococcus lactis_ label and 500 nm bar retained.
 - 52: Fujitani et al. (2015), Fig. 6D, [_Frontiers in Microbiology_ figure](https://doi.org/10.3389/fmicb.2015.01159), CC BY 4.0; cropped panel; _Nitrosomonas mobilis_ and 0.5 um bar retained. Caption says layered cytoplasmic membranes, not respiratory membranes.
 - 53: OpenStax, _Concepts of Biology_, Fig. 5.17, [section 5.3](https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle), CC BY-NC-SA 4.0; NC applies; unchanged, 200 nm bar and labels retained.
 
@@ -91,3 +91,15 @@ The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-7
   archival references. Original question/reveal order, repeated image placements, humor, and
   classification activity remain. The 2024 source comparison did not establish animation
   behavior.
+
+Recording evidence update (2026-12-23): The [Microbiology preface](https://openstax.org/books/microbiology/pages/preface) states CC BY-NC-SA 4.0 for this current online edition. The section 3.3 caption credits Janice Haney Carr and CDC for micrographs in figure 3.13; independent item-level provenance of the CDC and ASM components remains to be verified. The PLOS publisher records identify [Nagano et al.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0173541) and [Castelain et al.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152053), respectively, as the article authors; the local panels are cropped. The former depicts an overexpressing mutant and the latter the Pil strain.
+# 2026-12-23 course pass: held composites
+
+The active lecture no longer places `mic-openstax-shapes-fig3-13.jpg`,
+`mic-openstax-capsule-fig3-29.jpg`, or `mic-openstax-pili-fig3-30.jpg`.
+Their embedded image component rights remain unresolved in the integration handoff;
+the local originals remain for evidence. Shape is taught with the existing native
+schematics and scale with the existing PLOS fimbriae TEM and 1 µm schematic.
+Capsule remains in editable text; the existing PLOS pilus TEM remains with its credit.
+The flagellum schematic is reused at the new opening; its artwork bytes are unchanged.
+

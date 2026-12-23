@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="284" viewBox="-3 4 527 284" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Covalent attachment to a protein</title>
+<desc id="figure-desc">A transfer enzyme causes the addition of a modifier to a target protein. The new covalent bond keeps the modifier attached to the same protein.</desc>
+<metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
+<g id="unmodified-target">
+<g id="target-before-transfer" transform="translate(8 163) scale(1)">
+<path d="M11 45 C7 36 13 25 24 23 C28 9 47 5 60 12 C76 2 96 11 100 24 C111 17 132 24 133 31 C147 31 151 44 142 51 C146 64 131 75 119 75 C111 88 90 86 80 82 C65 87 51 81 44 77 C29 83 17 71 19 66 C8 62 6 52 11 45 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 47 C27 46 27 58 44 58 C56 65 71 61 85 66 C109 68 123 58 129 48 C135 49 140 45 145 42 C146 47 141 49 139 50 C144 63 129 72 117 73 C110 85 89 84 80 79 C66 84 51 78 44 74 C29 81 20 69 21 64 C13 60 9 54 16 47 Z" fill="#84CDFA" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 30 C37 24 43 24 51 30 M63 17 C76 19 85 24 85 36 M47 52 C59 42 69 42 80 47 S104 50 111 40" fill="none" stroke="#043E62" stroke-width="2.4" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text font-weight="700" x="82" y="274" font-size="23" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Target protein</text>
+</g>
+<g id="enzyme-assisted-transfer">
+<g id="bilobal-transfer-enzyme" transform="translate(199 46) scale(0.89)">
+<path d="M10 47 C5 41 9 28 16 25 C16 14 24 8 33 10 C43 3 54 7 59 16 C75 17 77 31 67 37 C64 45 50 48 43 45 C27 53 16 52 10 47 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 43 C16 38 25 41 31 48 C39 53 49 51 57 53 C64 49 75 50 81 55 C93 61 94 73 86 79 C83 92 70 94 61 91 C51 104 33 97 28 89 C16 90 8 81 10 72 C1 66 2 53 9 43 Z" fill="#D78DF2" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 30 C25 21 36 20 46 25 M24 69 C33 76 40 76 49 68 C56 62 63 62 72 65" fill="none" stroke="#460A5C" stroke-width="2.5" opacity="0.64" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text font-weight="700" x="244" y="30" font-size="23" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Transfer enzyme</text>
+<g id="modifier-to-transfer" transform="translate(244 157)">
+<path d="M -17 0 -9 -14 9 -14 17 0 9 14 -9 14 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+
+</g>
+<text x="244" y="193" font-size="21" fill="#603C00" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Modifier</text>
+<line x1="174" y1="202" x2="291.0" y2="202.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 303 202 L 291 208 291 196 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="modified-target">
+<g id="target-after-transfer" transform="translate(321 163) scale(1)">
+<path d="M11 45 C7 36 13 25 24 23 C28 9 47 5 60 12 C76 2 96 11 100 24 C111 17 132 24 133 31 C147 31 151 44 142 51 C146 64 131 75 119 75 C111 88 90 86 80 82 C65 87 51 81 44 77 C29 83 17 71 19 66 C8 62 6 52 11 45 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 47 C27 46 27 58 44 58 C56 65 71 61 85 66 C109 68 123 58 129 48 C135 49 140 45 145 42 C146 47 141 49 139 50 C144 63 129 72 117 73 C110 85 89 84 80 79 C66 84 51 78 44 74 C29 81 20 69 21 64 C13 60 9 54 16 47 Z" fill="#84CDFA" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 30 C37 24 43 24 51 30 M63 17 C76 19 85 24 85 36 M47 52 C59 42 69 42 80 47 S104 50 111 40" fill="none" stroke="#043E62" stroke-width="2.4" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<line x1="467" y1="203" x2="481" y2="194" stroke="#344651" stroke-width="4" stroke-linecap="round"/>
+<g id="bonded-modifier" transform="translate(496 184)">
+<path d="M -17 0 -9 -14 9 -14 17 0 9 14 -9 14 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+
+</g>
+<path d="M474 198 V151 H455" fill="none" stroke="#344651" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="448" y="156" font-size="20" fill="#344651" text-anchor="end" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Covalent bond</text>
+<text font-weight="700" x="405" y="274" font-size="23" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Modified protein</text>
+</g>
+</svg>

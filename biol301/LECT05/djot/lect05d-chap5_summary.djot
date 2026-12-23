@@ -32,16 +32,42 @@ OpenStax, _Biology 2e_, sections 3.1-3.5.
 
 === layout: one-panel
 
-# *Macromolecules Review*
+# Four Evidence Cards, One Claim to Repair
 
 @body
 
-{text-align=center vertical-align=middle border="0.57pt solid #000000" column-widths=1.21,1.23,1.23,0.83}
-| *Class* | *Building block* | *Polymer* | [*Example*]{font-size=23pt} |
-| Carbohydrate |  |  |  |
-| Lipid |  |  |  |
-| Protein |  |  |  |
-| Nucleic acid |  |  |  |
+{table-style=standard}
+| Card | Structural evidence |
+| --- | --- |
+| *A* | Amino acids joined into a polypeptide |
+| *B* | Glucose units joined by glycosidic linkages |
+| *C* | Glycerol, two fatty-acid tails, and a phosphate head; part of a membrane bilayer |
+| *D* | Sugar-phosphate backbone and nitrogenous bases |
+
+Match A-D to the four classes. For each, name its strongest clue; cross out phosphate as a class-only clue. Correct the claim that phosphate makes C a nucleic acid.
+Write or type both; commit before comparing (90 seconds), discuss with a partner (2 minutes), then revise (30 seconds).
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask students to name the full structural clue for each class. Point out that phosphate is shared by phospholipids and nucleic acids; the glycerol and fatty-acid tails identify the phospholipid.
+
+=== layout: one-panel
+
+# Feedback: Use the Whole Structure
+
+@body
+
+{table-style=standard}
+| Card | Class | Evidence |
+| --- | --- | --- |
+| *A* | Protein | Amino acids form polypeptide |
+| *B* | Carbohydrate | Glucose units form glycosidic links |
+| *C* | Lipid | Glycerol + two fatty-acid tails |
+| *D* | Nucleic acid | Bases + sugar-phosphate backbone |
 
 === layout: one-panel
 
@@ -60,9 +86,9 @@ OpenStax, _Biology 2e_, sections 3.1-3.5.
 
 Other examples include cellulose; fats, phospholipids, and cholesterol; hemoglobin; and RNA.
 
-=== layout: one-panel
+=== layout: reference
 
-# *Which Carbohydrates Store Glucose?*
+# Which Carbohydrates Store Glucose?
 
 @body
 
@@ -83,9 +109,9 @@ OpenStax, _Biology 2e_, section 3.2 (CC BY-NC-SA 4.0). Access for free at openst
 
 Each monosaccharide has one sugar unit; each disaccharide has two joined sugar units. Polysaccharides have many sugar units. Starch stores glucose in plants; glycogen stores glucose in animals. Cellulose strengthens plant cell walls. Chitin strengthens animal exoskeletons and fungal cell walls. Plants, animals, and fungi are the organism groups represented here.
 
-=== layout: one-panel
+=== layout: reference
 
-# *The Roles of Nucleic Acids*
+# The Roles of Nucleic Acids
 
 @body
 
@@ -96,9 +122,9 @@ Each monosaccharide has one sugar unit; each disaccharide has two joined sugar u
 - DNA directs synthesis of messenger RNA (mRNA) and, through mRNA, controls protein synthesis
 - This process is called *gene expression*
 
-=== layout: one-panel
+=== layout: reference
 
-# *Lipid Types and Roles*
+# Lipid Types and Roles
 
 @body
 
@@ -116,9 +142,9 @@ OpenStax, _Biology 2e_, section 3.3 (CC BY-NC-SA 4.0). Access for free at openst
 
 Lipids differ in polarity; many are hydrophobic, while phospholipids are amphipathic, with a hydrophilic head and hydrophobic tails. Fats and oils are triacylglycerols: glycerol joined to three fatty acids. Phospholipids have glycerol, two fatty acids, and a phosphate group; they form membrane bilayers. Steroids have four fused carbon rings. Cholesterol is a membrane component; some steroids are hormones that signal through the body.
 
-=== layout: one-panel
+=== layout: reference
 
-# *Protein Examples and Functions*
+# Protein Examples and Functions
 
 @body
 
@@ -139,9 +165,9 @@ OpenStax, _Biology 2e_, section 3.4 (CC BY-NC-SA 4.0). Access for free at openst
 
 Proteins are polypeptides built from amino acids. Cells use 20 types of amino acids. The examples show several protein functions: catalysis, structural support, signaling, movement, and defense.
 
-=== layout: one-panel
+=== layout: reference
 
-# *DNA and RNA: Structures and Roles*
+# DNA and RNA: Structures and Roles
 
 @body
 
@@ -387,45 +413,6 @@ E is a triglyceride: three fatty-acid chains attached to glycerol. F is a polyun
 - [Lipids]{color=green} vary. Many are rich in carbon and hydrogen; some also contain oxygen, phosphorus, or nitrogen.
 - [Phosphate groups]{color=#5B277D} occur in several classes. Do not classify a molecule from phosphate alone.
 
-=== layout: one-panel
-
-# Four Evidence Cards, One Claim to Repair
-
-@body
-
-{table-style=standard}
-| Card | Structural evidence |
-| --- | --- |
-| *A* | Amino acids joined into a polypeptide |
-| *B* | Glucose units joined by glycosidic linkages |
-| *C* | Glycerol, two fatty-acid tails, and a phosphate head; part of a membrane bilayer |
-| *D* | Sugar-phosphate backbone and nitrogenous bases |
-
-Match A-D to the four classes and correct the claim that phosphate makes C a nucleic acid.
-Write or type both; commit before comparing (90 seconds), discuss with a partner (2 minutes), then revise (30 seconds).
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Ask students to name the full structural clue for each class. Point out that phosphate is shared by phospholipids and nucleic acids; the glycerol and fatty-acid tails identify the phospholipid.
-
-=== layout: one-panel
-
-# Feedback: Use the Whole Structure
-
-@body
-
-{table-style=standard}
-| Card | Class | Evidence |
-| --- | --- | --- |
-| *A* | Protein | Amino acids form polypeptide |
-| *B* | Carbohydrate | Glucose units form glycosidic links |
-| *C* | Lipid | Glycerol + two fatty-acid tails |
-| *D* | Nucleic acid | Bases + sugar-phosphate backbone |
-
 === layout: section
 
 # Summary
@@ -451,6 +438,14 @@ Ask students to name the full structural clue for each class. Point out that pho
 - Polysaccharides, proteins, and nucleic acids are polymers. Carbohydrates also include monosaccharides and disaccharides. Lipids include diverse molecules and are not generally polymers.
 - Dehydration reactions form many biological linkages. Structure explains differences such as starch versus cellulose.
 - Use a pattern of evidence to classify molecules. Phosphate alone does not identify a macromolecule class.
+
+=== layout: reference
+
+# Textbook Credit
+
+@body
+
+OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), Chapter 3. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: theend
 

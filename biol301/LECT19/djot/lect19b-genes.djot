@@ -33,34 +33,261 @@ OpenStax, _Biology 2e_, sections 14.3-14.5 and 15.1-15.5.
 
 === layout: one-panel
 
-# Read the Rescue Pattern
+# Bread Mold Grows Again
 
 @body
 
-- A pathway runs *A -> B -> C*, and the cell needs C to grow.
-- A mutation can block one step. Supplying a molecule downstream of the block can bypass it.
-- Today, use growth patterns to connect a gene to a pathway step, then trace how genetic information becomes a protein.
+- The mold needs arginine to grow.
+- On minimal medium alone, all three mutant classes fail to grow.
+- A supplement *rescues* a mutant if growth returns.
+- Assume a single linear pathway and one blocked region in each class.
 
 @speaker-notes
 
-Ask students what the pathway diagram predicts before introducing the historical experiment. Treat the rescue pattern as causal evidence for a blocked step, not as proof that every gene encodes an enzyme.
+Start with the result: the same mutant can fail to grow in one condition and grow in another. Ask what the restored growth could tell us about the missing step. Read wild type as the comparison strain.
 
-=== layout: section
+=== layout: one-panel
 
-# What is a gene?
+# Where Is the Block?
+
+@body
+
+{table-style=standard}
+| Added molecule | Wild type | Class I | Class II | Class III |
+| --- | --- | --- | --- | --- |
+| None | Grows | No growth | No growth | No growth |
+| Citrulline | Grows | Grows | Grows | No growth |
+| Ornithine | Grows | Grows | No growth | No growth |
+| Arginine | Grows | Grows | Grows | Grows |
+
+- Put ornithine and citrulline in order before arginine.
+- Mark the Class II block. Which two rows locate it?
+- Write or type (2 min). Compare or revise alone (1 min).
+
+@citation
+
+Simplified growth patterns from Srb and Horowitz (1944). https://authors.library.caltech.edu/records/p0r1d-b3g19
+
+@speaker-notes
+
+Rows are deliberately out of pathway order. Pause before revealing. Ask for a line of evidence: Class II can use citrulline and cannot use ornithine. Class I or arginine alone would leave the order of the two intermediates unresolved. Give one minute for comparing and ask students to mark a revision next to their first answer.
+
+=== layout: one-panel
+
+# Citrulline Bypasses the Class II Block
+
+@body
+
+- Precursor &#8594; ornithine &#8594; citrulline &#8594; arginine
+- Class I is blocked before ornithine.
+- Class II is blocked between ornithine and citrulline.
+- Class III is blocked after citrulline and before arginine.
+- Rescue lets the mold make or obtain arginine. The mutation remains.
+
+@speaker-notes
+
+Trace Class II from ornithine and stop at the blocked arrow. Start again at citrulline and reach arginine. The arrows mark intervals between measured landmarks. More than one step can lie in each interval. This inference locates a block in the model, but the growth rows alone do not identify the gene or its product.
+
+=== layout: big-image
+
+@image
+
+![Pathway inference reveals all three mutant blocks in order](assets/lect19b-genes/gene19-class-III.drawn.svg)
+
+@caption
+
+Class III is blocked between citrulline and arginine. The figure models one enzyme per arrow; an interval can contain several steps.
+
+
+@speaker-notes
+
+The complete table shows the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
+
+=== layout: one-panel
+
+# Infer the Block from Rescue
+
+@body
+
+- A &#8594; B &#8594; C. The cell needs C to grow.
+
+{table-style=standard}
+| Supplement | Mutant X growth |
+| --- | --- |
+| None | No |
+| A | No |
+| B | Yes |
+| C | Yes |
+
+- Individual (2 min): identify the blocked conversion. Explain why B and C rescue, but A does not.
+- Compare or revise on your own (2 min): explain how a supplement bypasses the block. Keep your first arrow.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Tell viewers to pause. Ask each student to circle the first rescuing molecule and draw the blocked arrow. Ask partners to explain why growth with C alone would tell us less than growth with B. Listen for students who place the defect where the end product is made; show how B rules that out.
+
+=== layout: one-panel
+
+# Feedback: Infer the Block
+
+@body
+
+- Mutant X is blocked at A -> B. B and C bypass the block; A cannot.
+- Rescue with B shows conversion B -> C still works.
+- This identifies a functional block; it does not prove a gene encodes that enzyme.
 
 === layout: two-panels
 
-# *Early History*
+# From Inherited Traits to Pathway Steps
 
 @left
 
-- Mendel's pea-plant experiments led him to propose the existence of "[*heritable factors*]{underline=true}."
-- In 1909, Archibald Garrod published *Inborn Errors of Metabolism*. His work on alkaptonuria connected inherited differences with metabolism.
+- Mendel used pea crosses to infer heritable factors.
+- Garrod connected inherited alkaptonuria with metabolism.
+- Beadle and Tatum linked inherited defects in bread mold to metabolism.
+- Srb and Horowitz used arginine rescue to order pathway landmarks.
 
 @right
 
 ![Punnett square for a Bb flower-color cross with BB, Bb, Bb, and bb offspring](assets/lect19b-genes/gene19-punnett-cross.drawn.svg)
+
+@speaker-notes
+
+One sentence each. The human example brings us back to what a mutation changes in metabolism: in alkaptonuria, impaired breakdown lets homogentisic acid accumulate. Connect the historic experiments without treating the simplified arrows as a complete enzyme map.
+
+=== layout: one-panel
+
+# How the Model Changed
+
+@body
+
+{table-style=standard}
+| Model | What changed |
+| --- | --- |
+| One gene&#8211;one enzyme | Linked genes to steps in metabolism. |
+| One gene&#8211;one protein | Included proteins that are not enzymes. |
+| One gene&#8211;one polypeptide | Recognized that a protein can contain polypeptides encoded by different genes. |
+
+Some genes encode functional RNAs. Alternative splicing can give one gene more than one polypeptide.
+
+=== layout: multiple-choice
+
+@question
+
+Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme hypothesis?
+
+- A) A mutation in a single gene can result in a defective protein.
+- B) Alkaptonuria results when individuals lack a single enzyme involved in the catalysis of homogentisic acid.
+- C) Sickle-cell anemia results in defective hemoglobin.
+- D) A single antibody gene can code for different related proteins, depending on the splicing that takes place post-transcriptionally.
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: one-panel
+
+# *What is a gene region?*
+
+@body
+
+![Three-level schematic zooms from a chromosome to a DNA region and then to a gene with exons and an intron](assets/lect19b-genes/gene19-region-context.drawn.svg)
+
+@speaker-notes
+
+Follow the highlighted region from chromosome to DNA, then inspect the gene. The gene includes exons and an intron. The sizes are schematic, not to scale.
+
+=== layout: one-panel
+
+# *How do neighboring genes differ?*
+
+@body
+
+![Neighboring genes differ in length and exon-intron structure, and can be transcribed in opposite directions](assets/lect19b-genes/gene19-organization-context.drawn.svg)
+
+@speaker-notes
+
+Adjacent genes may point in opposite transcription directions. These schematic gene models vary in length and exon-intron structure; their displayed lengths are not a shared-scale comparison.
+
+=== layout: section
+
+# The Central Dogma
+
+=== layout: two-panels
+
+# *Transcription and Translation*
+
+@left
+
+- RNA is the intermediate between genes and the proteins for which they code
+- Transcription is the synthesis of RNA under the direction of DNA
+- Transcription produces messenger RNA (mRNA)
+- Translation is the synthesis of a polypeptide, which occurs under the direction of mRNA
+- Ribosomes are the sites of translation
+
+@right
+
+![DNA is transcribed to mRNA, which is translated at a ribosome into a polypeptide](assets/lect19b-genes/gene19-rna-intermediate.drawn.svg)
+
+=== layout: one-panel
+
+# The RNA Can Be the Product
+
+@body
+
+- *Transcription:* RNA polymerase makes RNA using DNA as a template.
+- *Translation:* a ribosome uses mRNA to make a polypeptide.
+- A ribosome uses rRNA. A tRNA brings an amino acid.
+- Both rRNA and tRNA function as RNA.
+
+@speaker-notes
+
+Ask students to trace the enzyme behind a pathway step back to RNA and DNA. Then ask how the same trace changes for a gene whose product works as RNA. Do not teach the details of the genetic code here.
+
+=== layout: one-panel
+
+# Can a Ribosome Start Before RNA Is Finished?
+
+@body
+
+- A bacterial ribosome and a new mRNA can meet in the cytoplasm.
+- A eukaryotic nuclear gene is transcribed inside the nucleus.
+- Where can a ribosome begin translating a transcript still attached to its DNA template?
+- Give the place and the reason (30 sec).
+
+@speaker-notes
+
+Take a quick private answer, written or typed. Advance to the cell comparison. If students say eukaryotes are slower, ask which physical compartment the new RNA is in. We are comparing typical bacterial expression and eukaryotic nuclear genes.
+
+=== layout: one-panel
+
+
+# Where the RNA Goes
+
+@body
+
+![Comparison of coupled prokaryotic expression and compartmentalized eukaryotic expression](assets/lect19b-genes/gene19-prok-euk-compare.drawn.svg)
+
+- In many bacteria, translation can begin while transcription continues.
+- For a eukaryotic nuclear gene, mRNA processing and export come before cytoplasmic translation.
+
+@speaker-notes
+
+Eukaryotes export processed mRNA from the nucleus before translation.
+
+=== layout: section
+
+# Study Reference
+
+## Rescue practice, gene size and information flow
+
+@speaker-notes
+
+Skip this section in class and in the recording. Resume at Key Takeaways. The answers in these study problems follow the prompts or use the deck's click reveals.
 
 === layout: big-image
 
@@ -71,110 +298,6 @@ Ask students what the pathway diagram predicts before introducing the historical
 @caption
 
 A metabolic pathway converts a starting molecule through intermediates to a product; each step is catalyzed by an enzyme.
-
-
-=== layout: two-panels
-
-# *Gene = Enzyme*
-
-@left
-
-![A bracket marks one gene region within a DNA double helix](assets/lect19b-genes/gene19-gene-region.drawn.svg)
-
-@right
-
-- In the 1930s, Beadle and Ephrussi found eye-color mutations that blocked pigment production.
-- In the bread mold _Neurospora crassa_, *Beadle and Tatum* linked genes to steps in metabolism.
-- Their results supported the *one gene - one enzyme hypothesis*.
-
-=== layout: two-panels
-
-# *Nutritional Mutants in* *_Neurospora_*
-
-@left
-
-- X-rays produced bread-mold mutants that could not make arginine.
-- The three mutant classes lacked different pathway enzymes and could not grow on minimal medium.
-- Their results supported the one gene-one enzyme hypothesis.
-
-@right
-
-![Schematic X-ray screen for Neurospora nutritional mutants](assets/lect19b-genes/gene19-mutant-screen.drawn.svg)
-
-@speaker-notes
-
-The original slide describes X-ray treatment, failure to grow without arginine, the three enzyme-deficient mutant classes, and the hypothesis that each gene specifies an enzyme that catalyzes a pathway step.
-
-=== layout: big-image
-
-@image
-
-![Schematic comparison of wild-type and nutritional-mutant growth on minimal medium](assets/lect19b-genes/gene19-xray-growth.drawn.svg)
-
-@caption
-
-After X-ray treatment, wild type grows on minimal medium while the arginine-deficient mutant does not.
-
-
-=== layout: big-image
-
-@image
-
-![Neurospora minimal-medium control table: wild type grows; all three mutant classes do not](assets/lect19b-genes/gene19-control.drawn.svg)
-
-@caption
-
-On minimal medium, wild type grows; Class I, II, and III mutants do not.
-
-
-@speaker-notes
-
-Use this first reveal to establish the control: all mutant classes fail to grow on minimal medium. The next slides add supplements one at a time.
-
-=== layout: big-image
-
-@image
-
-![Rescue table adds ornithine, which rescues Class I only](assets/lect19b-genes/gene19-ornithine.drawn.svg)
-
-@caption
-
-Ornithine rescues Class I mutants, but not Class II or III mutants.
-
-
-@speaker-notes
-
-The control row remains visible: wild type grows and all mutant classes fail to grow on minimal medium. The added ornithine row shows rescue only in Class I. Point out that ornithine rescues only Class I; the result places the Class I block before ornithine in the pathway.
-
-=== layout: big-image
-
-@image
-
-![Rescue table adds citrulline, which rescues Classes I and II](assets/lect19b-genes/gene19-citrulline.drawn.svg)
-
-@caption
-
-Citrulline also rescues Class II mutants; Class III mutants still do not grow.
-
-
-@speaker-notes
-
-The control and ornithine rows remain visible. The added citrulline row shows that Class II, as well as Class I, can grow when supplied citrulline; Class III still cannot. Ask students to identify which additional class is rescued by citrulline. This places the Class II block between ornithine and citrulline.
-
-=== layout: big-image
-
-@image
-
-![Rescue table adds arginine, which rescues all three mutant classes](assets/lect19b-genes/gene19-arginine.drawn.svg)
-
-@caption
-
-Arginine rescues all three mutant classes.
-
-
-@speaker-notes
-
-The control, ornithine, and citrulline rows remain visible. All three mutant classes grow when supplied arginine, the required end product; supplementation bypasses the defect rather than repairing the mutation. Keep the difference between bypassing a block and repairing the mutation explicit.
 
 === layout: big-image
 
@@ -190,66 +313,6 @@ Successive supplements rescue progressively more mutant classes: ornithine rescu
 @speaker-notes
 
 Across the complete table, wild type grows with or without supplements. Class I grows with ornithine, citrulline, or arginine; Class II grows only with citrulline or arginine; Class III requires arginine. Summarize the ordered rescue pattern so students can infer the precursor-to-product order before seeing the pathway model.
-
-=== layout: big-image
-
-@image
-
-![Wild-type precursor-to-arginine pathway and gene-enzyme assignments](assets/lect19b-genes/gene19-wild-type.drawn.svg)
-
-@caption
-
-Wild type uses genes A, B, and C for the successive enzyme steps from precursor to arginine.
-
-
-@speaker-notes
-
-This first conclusion stage shows the wild-type gene-enzyme assignments and the pathway from precursor to ornithine, citrulline, and arginine. The mutant columns have not yet been revealed.
-
-=== layout: big-image
-
-@image
-
-![Pathway inference reveals the Class I block before ornithine](assets/lect19b-genes/gene19-class-I.drawn.svg)
-
-@caption
-
-Class I has a defective enzyme A and is blocked before ornithine.
-
-
-@speaker-notes
-
-The wild-type gene-enzyme assignments remain visible. The new Class I column links a mutation in gene A to a defective enzyme A and a block before ornithine.
-
-=== layout: big-image
-
-@image
-
-![Pathway inference reveals Class I and II blocks before ornithine and citrulline](assets/lect19b-genes/gene19-class-II.drawn.svg)
-
-@caption
-
-Class II has a defective enzyme B and is blocked between ornithine and citrulline.
-
-
-@speaker-notes
-
-The wild-type and Class I evidence remains visible. The new Class II column links a mutation in gene B to a defective enzyme B and a block between ornithine and citrulline.
-
-=== layout: big-image
-
-@image
-
-![Pathway inference reveals all three mutant blocks in order](assets/lect19b-genes/gene19-class-III.drawn.svg)
-
-@caption
-
-Class III has a defective enzyme C and is blocked between citrulline and arginine.
-
-
-@speaker-notes
-
-The complete table shows the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
 
 === layout: multiple-choice
 
@@ -310,6 +373,8 @@ Molecule C is the only molecule required for growth.
 
 
 
+# A Four-Molecule Rescue Problem
+
 @body
 
 - A &#8212;(enzyme X)&#8594; B &#8212;(enzyme Y)&#8594; C &#8212;(enzyme Z)&#8594; D
@@ -325,89 +390,6 @@ Molecule C is the only molecule required for growth.
 
 => appear
 - [Answer\: D]{color=red}
-
-=== layout: one-panel
-
-# Infer the Block from Rescue
-
-@body
-
-- Pathway: A --(enzyme 1)--> B --(enzyme 2)--> C. The cell needs C to grow.
-
-{table-style=standard}
-| Supplement | Mutant X growth |
-| --- | --- |
-| None | No |
-| A | No |
-| B | Yes |
-| C | Yes |
-
-- Individual (2 min): identify the blocked conversion. Explain why B and C rescue, but A does not.
-- Compare or revise (2 min): clarify how a supplement bypasses the block.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Students should infer the location of a pathway block from the abstract rescue pattern. Keep the focus on causal interpretation of the stated evidence; do not turn it into a lab protocol. The result supports gene-to-step reasoning but cannot alone establish the one gene-one enzyme hypothesis.
-
-=== layout: one-panel
-
-# Feedback: Infer the Block
-
-@body
-
-- Mutant X is blocked at A -> B. B and C bypass the block; A cannot.
-- Rescue with B shows conversion B -> C still works.
-- This identifies a functional block; it does not prove a gene encodes that enzyme.
-
-=== layout: section
-
-# More Studies Refine the Hypothesis
-
-=== layout: one-panel
-
-# How the Model Changed
-
-@body
-
-{table-style=standard}
-| Model | What changed |
-| --- | --- |
-| One gene&#8211;one enzyme | Linked genes to steps in metabolism. |
-| One gene&#8211;one protein | Included proteins that are not enzymes. |
-| One gene&#8211;one polypeptide | Recognized that a protein can contain polypeptides encoded by different genes. |
-
-This model developed as researchers learned more. Some genes encode functional RNAs, and alternative splicing can produce different polypeptides from one gene.
-
-=== layout: multiple-choice
-
-@question
-
-Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme hypothesis?
-
-- A) A mutation in a single gene can result in a defective protein.
-- B) Alkaptonuria results when individuals lack a single enzyme involved in the catalysis of homogentisic acid.
-- C) Sickle-cell anemia results in defective hemoglobin.
-- D) A single antibody gene can code for different related proteins, depending on the splicing that takes place post-transcriptionally.
-
-@answer
-
-[Answer\: D]{color=red}
-
-=== layout: one-panel
-
-# *What is a gene region?*
-
-@body
-
-![Three-level schematic zooms from a chromosome to a DNA region and then to a gene with exons and an intron](assets/lect19b-genes/gene19-region-context.drawn.svg)
-
-@speaker-notes
-
-Follow the highlighted region from chromosome to DNA, then inspect the gene. The gene includes exons and an intron. The sizes are schematic, not to scale.
 
 === layout: one-panel
 
@@ -450,39 +432,13 @@ The 1.2% is the approximate share of the human genome that is protein-coding seq
 
 @left
 
-- Average RNA transcript length: 1.5 kb.
-- Average gene size: 29 kb, including introns, with enormous variation.
-- Examples: about 200 bases for a tyrosine tRNA gene; about 2,500,000 bases for dystrophin.
+- Distinguish coding bases from the full span of a gene.
+- The dystrophin gene spans about 2.5 million DNA bases. Most are introns.
+- The diagram compares examples, not typical sizes for all genes.
 
 @right
 
 ![Shared-scale examples compare a tRNA gene, coding-length estimate, and dystrophin gene](assets/lect19b-genes/gene19-size-comparison.drawn.svg)
-
-=== layout: one-panel
-
-# *How do neighboring genes differ?*
-
-@body
-
-![Neighboring genes differ in length and exon-intron structure, and can be transcribed in opposite directions](assets/lect19b-genes/gene19-organization-context.drawn.svg)
-
-@speaker-notes
-
-Adjacent genes may point in opposite transcription directions. These schematic gene models vary in length and exon-intron structure; their displayed lengths are not a shared-scale comparison.
-
-=== layout: section
-
-# The Central Dogma
-
-=== layout: big-image
-
-@image
-
-![DNA to RNA to protein with transcription and translation](assets/lect19b-genes/gene19-central-dogma.drawn.svg)
-
-@caption
-
-The central dogma describes information flow from DNA through RNA to protein.
 
 === layout: one-panel
 
@@ -491,56 +447,6 @@ The central dogma describes information flow from DNA through RNA to protein.
 @body
 
 ![DNA to RNA to protein and a labeled reverse-transcription arrow](assets/lect19b-genes/gene19-central-dogma-reverse.drawn.svg)
-
-=== layout: multiple-choice
-
-@question
-
-In the process of transcription, \_\_\_\_\_.
-
-- A) DNA is replicated
-- B) RNA is synthesized
-- C) proteins are synthesized
-- D) mRNA attaches to ribosomes
-
-@answer
-
-[Answer\: B]{color=red}
-
-=== layout: two-panels
-
-# *Central Dogma*
-
-@left
-
-![Course roadmap from DNA replication to transcription and RNA processing to translation](assets/lect19b-genes/gene19-course-roadmap.drawn.svg)
-
-@right
-
-- Last week was DNA replication: OpenStax Biology 2e Sections 14.3-14.5.
-- This week is transcription and RNA processing: OpenStax Biology 2e Sections 15.2-15.4.
-- Next week is the genetic code and translation: OpenStax Biology 2e Sections 15.1 and 15.5.
-
-=== layout: one-panel
-
-# *Flow of Genetic Information*
-
-@body
-
-- The information content of DNA is in the form of specific sequences of nucleotides
-- The DNA inherited by an organism leads to specific traits by dictating the synthesis of proteins
-- *Proteins* are the links between genotype and phenotype
-- *Gene expression*, the process by which DNA directs protein synthesis, includes two stages\: transcription and translation
-
-=== layout: one-panel
-
-# *Enzymes conduct each of the major processes*
-
-@body
-
-- DNA polymerase performs DNA replication.
-- RNA polymerase performs RNA transcription.
-- The ribosome performs protein translation.
 
 === layout: big-image
 
@@ -552,56 +458,6 @@ In the process of transcription, \_\_\_\_\_.
 
 A primary transcript is the initial RNA copy of a gene; both diagrams show information flow from DNA to RNA to protein.
 
-
-=== layout: two-panels
-
-# *Transcription and Translation*
-
-@left
-
-- RNA is the intermediate between genes and the proteins for which they code
-- Transcription is the synthesis of RNA under the direction of DNA
-- Transcription produces messenger RNA (mRNA)
-- Translation is the synthesis of a polypeptide, which occurs under the direction of mRNA
-- Ribosomes are the sites of translation
-
-@right
-
-![DNA is transcribed to mRNA, which is translated at a ribosome into a polypeptide](assets/lect19b-genes/gene19-rna-intermediate.drawn.svg)
-
-=== layout: section
-
-# Prokaryotes vs. Eukaryotes
-
-=== layout: section
-
-# The central dogma is similar in prokaryotes and eukaryotes, with a few key differences.
-
-=== layout: one-panel
-
-
-@body
-
-![Bacterial transcription occurs in the cytoplasm](assets/lect19b-genes/gene19-prok-transcription.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-![A ribosome begins translating nascent mRNA during bacterial transcription](assets/lect19b-genes/gene19-prok-coupled.drawn.svg)
-
-@speaker-notes
-
-In bacteria, translation can begin before transcription finishes.
-
-=== layout: one-panel
-
-
-@body
-
-![Eukaryotic transcription takes place in the nucleus and translation in the cytoplasm](assets/lect19b-genes/gene19-euk-transcription.drawn.svg)
-
 === layout: big-image
 
 @image
@@ -612,7 +468,6 @@ In bacteria, translation can begin before transcription finishes.
 
 In eukaryotes, transcription and RNA processing produce mRNA inside the nucleus.
 
-
 === layout: big-image
 
 @image
@@ -622,42 +477,6 @@ In eukaryotes, transcription and RNA processing produce mRNA inside the nucleus.
 @caption
 
 After RNA processing, mRNA exits the nucleus and is translated by a ribosome into a polypeptide.
-
-
-=== layout: one-panel
-
-# *RNA Processing*
-
-@body
-
-- In prokaryotes, ribosomes can translate an mRNA while it is still being transcribed.
-- In eukaryotic cells, the nuclear envelope separates transcription from translation.
-- Eukaryotic RNA transcripts undergo *RNA processing* to become mature mRNA.
-
-=== layout: one-panel
-
-
-@body
-
-![Comparison of coupled prokaryotic expression and compartmentalized eukaryotic expression](assets/lect19b-genes/gene19-prok-euk-compare.drawn.svg)
-
-@speaker-notes
-
-Eukaryotes export processed mRNA from the nucleus before translation.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- Gene products affect phenotype. Nutritional-mutant rescue patterns can locate a blocked step in a metabolic pathway.
-- Researchers refined the one gene-one enzyme hypothesis to one gene-one polypeptide as they learned more about protein structure and function.
-- Genetic information flows from DNA to RNA to protein. Transcription and translation are spatially separated in eukaryotic cells; prokaryotes can begin translation before transcription is complete.
 
 === layout: bookend
 

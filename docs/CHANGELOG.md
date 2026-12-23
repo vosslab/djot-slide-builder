@@ -2,21 +2,36 @@
 
 ### Additions and New Features
 
-- Refreshed one set of 63 academic and 26 intro/announcement source decks, with
-  ODP/PDF pairs. The academic set has 3,623 slides, including 3,617 visible slides.
+- The first pass refreshed 63 academic and 26 intro/announcement source decks with ODP/PDF pairs.
+  The first-pass academic set had 3,623 slides, including 3,617 visible slides.
+- Coordinate the 63 academic BIOL 301 decks across 25 academic dates as one Open Lecture Content
+  workflow. Keep the course scope, teaching voice, and active learning together in the
+  [workstream plan](active_plans/workstreams/biol301_open_lecture_content.md).
+- Map the general biology chapter sequence from the BA-BS Committee's Campbell-to-OpenStax
+  crosswalk, including its LibreTexts labels and source notes
+  ([chapter mapping](../biol301/GENERAL_BIOLOGY_CHAPTER_MAPPING.md)).
+- Add a calibrated microscopy question that has students estimate yeast cell width from the image
+  ruler, then distinguish what one image measures from what it cannot show.
+- Add a gene-expression question that asks students to use output under two conditions as evidence
+  for a claim and separate the observed pattern from an interpretation about direct binding.
+- Generate per-deck image credits and a local placement audit from reviewed evidence with
+  `devel/figure_credits.py`.
+- Record BIOL 301's third-course general-biology level, course voice, natural-science emphasis,
+  and balance with human-health examples in [human guidance](HUMAN_GUIDANCE.md).
 - Mapped the academic sequence to OpenStax Biology 2e. Added 63 student case prompts with a
   separate instructor key, including 22 BPQ cases. The cancer sequence teaches nine capabilities
   and compares checkpoint blockade with CAR T-cell therapy for students in the third general
   biology course. See the
   [instructor inventory](../biol301/SPRING_2027_INVENTORY.md) and
   [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md).
-- Added 84 DNA SVGs. Academic decks contain 1,900 figure placements, of which 1,889 are visible.
+- The first-pass image inventory had 84 DNA SVGs and 1,900 academic figure placements, of which
+  1,889 were visible.
   The local figure index, `../output/biol301_spring_2027_figures.tsv`, records credits and source
   matches. The OpenStax Biology 2e textbook is licensed CC BY-NC-SA 4.0; slide figures and other
   sources have separate terms. Check each source's terms before reuse.
-- The decks contain 208 native tables across 202 visible pages. The wording review kept intentional
-  `REPLACEME` prompts.
-- Prepare BIOL 301 slides for Spring 2027 publication.
+- First-pass table inventory: 208 native tables across 202 visible pages. The wording review kept
+  intentional `REPLACEME` prompts.
+- Prepare the active BIOL 301 slide sources for the Spring 2027 course.
   Replace editorial status labels across the active slide sources. Keep all 260 announcement
   `REPLACEME` tokens and flag one unconfirmed video due date on hidden slide 18B74.
 - Normalize 63 academic cover headings to `Chapter N` or chapter ranges while keeping the
@@ -28,7 +43,8 @@
 - Rebuild BIOL 301 chromatin comparisons from four editable SVGs informed by PDB 1KX5.
   Show acetyl groups only after acetylation. Credit the separate Goodsell nucleosome in 18D
   and 24C and correct the 22D hemoglobin artwork to OpenStax Figure 3.26.
-  Group 1,600 distinct academic images for [recording review](../biol301/SPRING_2027_INVENTORY.md#recording-review).
+  Group the first-pass set of 1,600 distinct academic images for
+  [recording review](../biol301/SPRING_2027_INVENTORY.md#recording-review).
 
 - Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.
 

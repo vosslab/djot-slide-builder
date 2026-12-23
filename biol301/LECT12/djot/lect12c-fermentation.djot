@@ -12,19 +12,15 @@ color-theme: genetics
 
 ## March 9, 2027
 
-@speaker-notes
-
-Set up AV.
-
 === layout: bookend
 
 # Learning Objectives
 
 @body
 
-- Explain how fermentation returns NAD+ so glycolysis can continue.
+- Explain how fermentation returns NAD^+^ so glycolysis can continue.
 - Trace the carbon and electrons through alcohol and lactic acid fermentation.
-- Identify where ATP is made when cells rely on fermentation.
+- Locate ATP production and distinguish fermentation from anaerobic respiration.
 
 @citation
 
@@ -32,296 +28,61 @@ OpenStax, _Biology 2e_, section 7.5.
 
 === layout: section
 
-# Fermentation
-
-=== layout: section
-
-# After Glycolysis Pyruvate &#8594; ...
-
-=== layout: one-panel
-
-
-@body
-
-![Glycolysis and fermentation return NAD+ to the pathway](assets/lect12c-fermentation/metabolism-overview.svg)
-
-Glycolysis makes 2 net ATP and 2 NADH per glucose. Fermentation oxidizes NADH to NAD+ as it reduces an organic molecule, regenerating NAD+ for glycolysis.
-
-=== layout: one-panel
-
-
-@body
-
-![Yeast uses sugar without oxygen and releases carbon dioxide and ethanol](assets/lect12c-fermentation/yeast-fermentation.svg)
-
-=== layout: section
-
-# Name fermented foods or products. Any unique examples?
-
-=== layout: four-panels
-
-# *Foods and Solvents* ([more](https://en.wikipedia.org/wiki/List_of_fermented_foods))
-
-@top-left
-
-- Beer
-- Bread
-- Buttermilk
-- Cheeses
-- Chocolate
-
-@top-right
-
-- Cr&#232;me fra&#238;che
-- Fish sauce
-- Kimchi
-- Nail polish remover
-- Pickles
-
-@bottom-left
-
-- Poi
-- Rubbing alcohol
-- Salami
-- Sauerkraut
-- Sour cream
-
-@bottom-right
-
-- Soy sauce
-- Vinegar
-- Wine
-- Worcestershire sauce
-- Yogurt
-
-=== layout: one-panel
-
-# Why Group Foods and Solvents Together?
-
-@body
-
-{table-style=comparison}
-| Molecules | Products |
-| --- | --- |
-| Propionic acid + CO~2~ | Swiss cheese |
-| Lactic acid | Yogurt / cheddar |
-| Ethanol + CO~2~ | Beer / wine |
-| Acetone or isopropanol | Some nail polish removers / rubbing alcohol |
-| Acetic acid | Vinegar |
-
-Fermentation can yield a solvent ingredient, not the bottled mixture. Vinegar also requires oxygen.
-
-@citation
-
-[OpenStax, _Microbiology_ 8.4](https://openstax.org/books/microbiology/pages/8-4-fermentation); [Harvard, Vinegar](https://nutritionsource.hsph.harvard.edu/food-features/vinegar/).
-
-@speaker-notes
-
-Glycolysis produces pyruvate and NADH. In fermentation, an organic molecule accepts electrons, regenerating NAD^+^ so glycolysis can continue. Different pathways yield different products. The old chart named Propionibacterium, Aspergillus, Lactobacillus, Streptococcus, Saccharomyces, Clostridium, Escherichia, and Acetobacter and included soy sauce as an example. The historical solvent examples refer to compounds made by industrial fermentation, not to household mixtures themselves being fermented or to how products are made today; dairy fermentation is food production, while solvent production is an industrial application. Vinegar includes an oxygen-dependent microbial step that converts ethanol to acetic acid, so it is not the same anaerobic cellular fermentation pathway.
-
-=== layout: one-panel
-
-# *Fermented Products*
-
-@body
-
-- Food science uses fermentation broadly for microbial processes that make or preserve foods; this exceeds metabolic fermentation.
-- Yogurt and sauerkraut are fermented. Some pickles ferment; others are acidified with vinegar or lemon juice.
-- Vinegar production includes an oxygen-requiring step that converts ethanol to acetic acid.
-- The science of fermentation is known as zymology.
-
-=== layout: one-panel
-
-# *BCHM 322 in Fall 2023*
-
-@body
-
-- BCHM 322 covered fermentation biochemistry and its uses in foods, beverages, research, and medicine.
-- Students discussed fermentation's cultural history and modern production methods. They also made and shared homemade ferments.
-
-=== layout: one-panel
-
-# *BCHM 322 in Fall 2023*
-
-@body
-
-- *Study:* fermentation biochemistry and its uses in foods, beverages, research, and medicine.
-- *Make:* homemade ferments as an example of modern production.
-- *Share:* the ferments, alongside discussion of fermentation's cultural history.
-
-=== layout: section
-
-# Why Do Organisms Ferment?
-
-=== layout: multiple-choice
-
-@question
-
-To sustain high rates of glycolysis without oxygen, cells need
-
-- A. functioning mitochondria.
-- B. oxygen.
-- C. oxidative phosphorylation of ATP.
-- D. NAD+.
-- E. None of the above are correct.
-
-@answer
-
-[Answer\: D]{color=red}
-
-=== layout: one-panel
-
-# *Inefficient Anaerobic Metabolism*
-
-@body
-
-{table-style=comparison}
-| Carbon endpoint | &#916;G&#176;&#8242; (kJ/mol glucose) |
-| --- | --- |
-| 2 lactate | -198 |
-| 6 CO~2~ (complete oxidation) | -2833 |
-
-Which route releases more free energy? Where does the remaining chemical energy go when glucose becomes lactate?
-
-@citation
-
-BIOL 301, Spring 2024, lecture 12C. Rounded teaching values.
-
-@speaker-notes
-
-Compare magnitudes: complete oxidation releases about 14 times more free energy than conversion of glucose to lactate. When glucose becomes lactate, much of its chemical energy remains in lactate. These free-energy values do not directly give ATP yield; ATP yield depends on pathway coupling and cellular conditions.
+# How Can Yeast Keep Using Sugar?
 
 === layout: two-panels
 
-# *Slow Twitch Muscle Cells*
+# *Why Does Bread Dough Rise?*
 
 @left
 
-- Red fibers have many mitochondria and a rich blood supply for aerobic ATP production.
-- Slow-twitch fibers resist fatigue during sustained activity.
+![Yeast converts sugar to ethanol and carbon dioxide without using oxygen in alcohol fermentation.](assets/lect12c-fermentation/yeast-fermentation.svg)
 
 @right
 
-![Eliud Kipchoge running at the 2018 London Marathon](assets/lect12c-fermentation/kipchoge-berlin-cc-by-sa.jpg)
-
-@citation
-
-Photo by [Desitlicheresguruweil](https://commons.wikimedia.org/wiki/User:Desitlicheresguruweil), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-=== layout: one-panel
-
-# *East African Distance Running*
-
-@body
-
-- Many elite distance runners come from Kalenjin communities in Kenya; distance running has a broader history in East Africa.
-- This pattern does not establish a shared genetic advantage or a single cause.
-- Possible influences include physiology, training, environment, culture, and opportunity.
-
-=== layout: one-panel
-
-# *Marathon World Records, 1999-2008*
-
-@body
-
-{table-style=standard}
-| Time | Runner | Country | Date and city |
-| --- | --- | --- | --- |
-| 2:05:42 | Khalid Khannouchi | Morocco | Oct. 24, 1999; Chicago |
-| 2:05:38 | Khalid Khannouchi | USA | Apr. 14, 2002; London |
-| 2:04:55 | Paul Tergat | Kenya | Sept. 28, 2003; Berlin |
-| 2:04:26 | Haile Gebrselassie | Ethiopia | Sept. 30, 2007; Berlin |
-| 2:03:59 | Haile Gebrselassie | Ethiopia | Sept. 28, 2008; Berlin |
-
-=== layout: one-panel
-
-# *Marathon World Records, 2011-2022*
-
-@body
-
-{table-style=standard}
-| Time | Runner | Country | Date and city |
-| --- | --- | --- | --- |
-| 2:03:38 | Patrick Makau | Kenya | Sept. 25, 2011; Berlin |
-| 2:03:23 | Wilson Kipsang | Kenya | Sept. 29, 2013; Berlin |
-| 2:02:57 | Dennis Kimetto | Kenya | Sept. 28, 2014; Berlin |
-| 2:01:39 | Eliud Kipchoge | Kenya | Sept. 16, 2018; Berlin |
-| 2:01:09 | Eliud Kipchoge | Kenya | Sept. 25, 2022; Berlin |
-
-*Historical progression through 2022.* Berlin's flat course and cool September weather favor record attempts.
-
-Compare the 2011 and 2022 times. How much did the record improve?
-
-=== layout: two-panels
-
-# *Unofficial Marathon Record*
-
-@left
-
-- Breaking2: Kipchoge ran 2:00:25 in Monza in May 2017 with specialized pacers, 2:32 faster than the then-record (2:02:57).
-
-@right
-
-- [Kipchoge ran 1:59:40.2 in Vienna in October 2019, in a supported event with rotating pacers.]{color=red}
-  - World Athletics classifies the supported run as not an official world record.
-- Guinness World Records listed the run as "Fastest marathon distance (male)."
+- Yeast can release CO~2~ from sugar even when O~2~ is unavailable. The gas can raise dough.
+- Could you identify this route from bubbles alone?
+- At the end of 12B, NADH needed somewhere to send electrons. Where can they go here?
 
 @speaker-notes
 
-In 2016, Nike announced the under-two-hour attempt with Eliud Kipchoge, Zersenay Tadese, and Lelisa Desisa. The Breaking2 project tested a prototype shoe with a carbon-fiber plate and high-density foam.
+Take an example of a food from the room, then focus on bread or a fermenting drink. Alcohol fermentation makes ethanol and carbon dioxide. Carbon dioxide by itself cannot distinguish alcoholic fermentation from aerobic respiration. Do not infer what percentage of a dough's carbon dioxide comes from each pathway. Say that the question is how yeast can keep making ATP from sugar in the model where respiration cannot run.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Fast Twitch Muscle Cells*
+# *Does Fermentation Need Intact Yeast?*
 
-@left
+@body
 
-- Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
+Buchner found ethanol and CO~2~ when a yeast extract acted on sugar. The extract still fermented when intact living yeast had been ruled out.
 
-- Fast glycolytic fibers (one fast-twitch type) support powerful contractions but fatigue quickly.
-- They are thicker, with fewer mitochondria, larger glycogen reserves, and less blood supply.
-
-@right
-
-![Mamdouh Elssbiay at an interview before the 2020 Mr. Olympia](assets/lect12c-fermentation/big-ramy-cc-by.png)
+What could the extract contain that carried out those reactions?
 
 @citation
 
-Photo by Hany Pink ([source video](https://www.youtube.com/watch?v=qXT1P2MVehs)), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Big_Ramy2.png), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+[Eduard Buchner, Nobel lecture, 1907](https://www.nobelprize.org/uploads/2018/06/buchner-lecture.pdf#page=10).
+
+@speaker-notes
+
+Ask for a claim and one observation before naming enzymes. Both products matched ordinary yeast fermentation. Buchner and others tested whether residual living yeast could account for the observation. The result supports reactions carried out by cellular components, including enzymes, outside an intact cell. It does not show that enzymes work without substrates and cofactors. Ask students what they could infer if all the evidence were bubbles.
+
+=== layout: section
+
+# Follow Carbon, Electrons, And ATP
 
 === layout: one-panel
 
-# *Anaerobic Respiration*
+# *Glycolysis Needs NAD^+^*
 
 @body
 
-- Aerobic respiration uses O~2~ as its final electron acceptor; anaerobic respiration uses an electron transport chain with another final acceptor.
-- Glycolysis can make ATP with or without O~2~.
-- Fermentation regenerates NAD+ for glycolysis; anaerobic respiration uses its electron transport chain to support ATP production.
+- Glycolysis turns one 6-carbon glucose into two 3-carbon pyruvates.
+- NAD^+^ accepts electrons and becomes NADH.
+- If the respiratory chain cannot regenerate NAD^+^, an organic molecule can accept electrons from NADH during *fermentation*.
 
-=== layout: one-panel
+@speaker-notes
 
-# *Fermentation and Anaerobic Respiration*
-
-@body
-
-
-{table-style=comparison}
-| Pathway | Electron transfer | ATP production |
-| --- | --- | --- |
-| [*Anaerobic respiration*]{color=red} | Uses an electron transport chain and a final acceptor other than O~2~, such as nitrate. | The chain supports ATP production. |
-| [*Fermentation*]{color=blue} | Regenerates NAD^+^ without an electron transport chain. | Glycolysis makes 2 net ATP per glucose; fermentation adds none. |
-
-=== layout: one-panel
-
-# *Types of Fermentation*
-
-@body
-
-- Fermentation regenerates NAD^+^ so glycolysis can continue; it adds no ATP.
-- Two common types are\:
-  - *alcohol fermentation*
-  - *lactic acid fermentation*
+Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis can operate in the absence of oxygen as long as it can recycle NAD^+^. The respiratory chain and fermentation differ in where the electrons go. Remind students of the ATP investment/payoff from Lecture 11C.
 
 === layout: one-panel
 
@@ -329,283 +90,151 @@ Photo by Hany Pink ([source video](https://www.youtube.com/watch?v=qXT1P2MVehs))
 
 @body
 
-Sketch glucose &#8594; pyruvate &#8594; lactate. Mark ATP production and the NAD^+^/NADH cycle (1 min). Compare with a partner (1 min). Revise one arrow or explanation (1 min).
+Start with glucose (6 C) &#8594; 2 pyruvate (3 C each) &#8594; 2 lactate (3 C each).
+
+- *1 min:* Sketch the arrows or write the two steps. Mark which step makes ATP and the direction of NAD^+^ &#8644; NADH in each step.
+- *1 min:* Compare with a partner or trace the electron donor and acceptor yourself.
+- *1 min:* Revise one arrow or justify your first choice.
 
 @speaker-notes
 
-Give students one minute to draw and commit to an individual model. Then give pairs one minute to compare where ATP is made and how NAD^+^ accepts electrons in glycolysis to become NADH, then returns when NADH donates electrons to pyruvate. Ask each student to revise one arrow or explanation for one minute after hearing a partner's reasoning. Students working alone should use that minute to challenge and revise their first model. Look for the distinction between ATP made in glycolysis and NAD^+^ regenerated by fermentation; ethanol and lactate are not additional ATP sources.
+Pause during class or in a recording. Collect a labeled arrow or one student's explanation of the NADH-to-NAD^+^ return. If students say lactate formation makes ATP, ask which step can transfer a phosphate to ADP.
 
 === layout: one-panel
 
-# *Check The Balance*
+# *Check the Balance*
 
 @body
 
-- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation.
-- Glycolysis reduces 2 NAD^+^ to 2 NADH.
-- Lactic acid fermentation reduces 2 pyruvate to 2 lactate, restoring 2 NAD^+^.
-- Fermentation adds no ATP. Without NAD^+^ regeneration, glycolysis stops.
+{table-style=standard}
+| Per glucose | Carbon | Electron carriers | ATP |
+| --- | --- | --- | --- |
+| Glycolysis | 2 pyruvate | 2 NAD^+^ become 2 NADH | 2 net |
+| Lactate fermentation | 2 lactate | Pyruvate accepts electrons. 2 NADH become 2 NAD^+^. | 0 added |
+
+With no route for NAD^+^ to return, glycolysis slows as NAD^+^ runs low.
 
 @speaker-notes
 
-Have students check their first response and revise it. In lactic acid fermentation, pyruvate accepts electrons from NADH and becomes lactate, regenerating NAD^+^. In alcohol fermentation, acetaldehyde accepts electrons from NADH and becomes ethanol; NADH donates electrons and is oxidized to NAD^+^. The earlier pyruvate decarboxylation releases CO2. In both pathways, glycolysis makes the net 2 ATP per glucose and fermentation reactions add none.
-
-=== layout: one-panel
-
-
-@body
-
-![Pyruvate branches to acetaldehyde, lactate, or acetyl-CoA, with their distinct outcomes](assets/lect12c-fermentation/pyruvate-pathway-branches.svg)
-
-=== layout: section
-
-# Alcohol Fermentation Pyruvate &#8594; Ethanol
-
-=== layout: one-panel
-
-# *Alcohol fermentation*
-
-@body
-
-- [*Alcohol fermentation*]{color=#EA7500} converts pyruvate to ethanol in two steps; the first releases CO~2~.
-- Yeast use alcohol fermentation in brewing, winemaking, and baking.
-
-=== layout: one-panel
-
-
-@body
-
-![Alcohol fermentation has two reactions: CO2 release, then NADH oxidation as ethanol forms](assets/lect12c-fermentation/alcohol-reaction-scheme.svg)
+Students verify both carrier arrows and mark an adjustment if needed. Glycolysis makes ATP by substrate-level phosphorylation, the direct transfer of a phosphate from a substrate to ADP. Lactate formation regenerates NAD^+^. No CO~2~ is released in the homolactic pathway shown. Treat lactate as chemical fuel that can still be oxidized under other conditions, not merely a discard product.
 
 === layout: two-panels
 
+# *Where Do The Bubbles Come From?*
+
 @left
 
-![Glycolysis and alcohol fermentation balance ATP, ethanol, carbon dioxide, and NAD+](assets/lect12c-fermentation/alcohol-fermentation-balance.svg)
+![A three-carbon pyruvate loses CO2 to form two-carbon acetaldehyde. NADH donates electrons to acetaldehyde to form two-carbon ethanol.](assets/lect12c-fermentation/alcohol-reaction-scheme.svg)
 
 @right
 
-- Glycolysis makes 2 net ATP per glucose and reduces 2 NAD^+^ to 2 NADH.
-- Each pyruvate releases CO~2~ as it becomes acetaldehyde.
-- Alcohol dehydrogenase transfers electrons from NADH to acetaldehyde, forming ethanol and restoring NAD^+^.
-- Fermentation adds no ATP.
+- Pyruvate (3 C) gives off CO~2~ (1 C), leaving acetaldehyde (2 C).
+- Acetaldehyde accepts electrons from NADH, forming ethanol and returning NAD^+^.
+- Per glucose: 2 ethanol + 2 CO~2~. Glycolysis supplies the 2 net ATP.
 
-=== layout: section
+@speaker-notes
 
-# Quick Energy\: Lactic Acid Fermentation Pyruvate &#8594; Lactate
-
-=== layout: one-panel
-
-# *Lactic acid fermentation*
-
-@body
-
-- [*Lactic acid fermentation*]{color=green} reduces pyruvate to lactate, regenerating NAD^+^ without CO~2~ release.
-- Bacteria and fungi use lactic acid fermentation to produce cheese and yogurt
-- Muscle lactate production can support rapid glycolysis during intense exercise; it does not require the whole muscle to be oxygen-deprived.
-
-=== layout: one-panel
-
-
-@body
-
-![Pyruvate accepts electrons from NADH and becomes lactate](assets/lect12c-fermentation/lactate-reaction-scheme.svg)
+Ask students to name the carbon and electron destinations separately. The first step releases CO~2~. Alcohol dehydrogenase acts in the second step and restores NAD^+^. Return to the dough and to Buchner's two product observations. Does measuring CO~2~ prove that the second step works? No; discuss what ethanol or NAD^+^ would tell us, then assign related practice page 23.
 
 === layout: two-panels
 
+# *Lactate During Muscle Work*
+
 @left
 
-![OpenStax diagram of glycolysis and lactic acid fermentation](assets/lect12c-fermentation/openstax-7-5-lactic-fermentation.png)
+![OpenStax traces glycolysis and lactic acid fermentation. Pyruvate accepts electrons from NADH to yield lactate and regenerate NAD+.](assets/lect12c-fermentation/openstax-7-5-lactic-fermentation.png)
 
 @right
 
-- Glycolysis makes 2 net ATP per glucose and reduces 2 NAD^+^ to 2 NADH.
-- Glycolysis produces 2 pyruvate; fermentation converts them to 2 lactate and restores 2 NAD^+^.
-- Fermentation releases no CO~2~ and adds no ATP.
+- During intense exercise, lactate formation can help sustain rapid glycolysis.
+- Lactate production can occur when oxygen is present.
+- Lactate still contains usable chemical energy.
 
 @citation
 
-OpenStax, _Biology 2e_. Rao et al., Texas A&M. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Rao, Ryan, Tag, and Fletcher (Texas A&M). [OpenStax 7.5](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). [Access for free at openstax.org](https://openstax.org/books/biology-2e/pages/1-introduction).
 
 @speaker-notes
 
-Full figure credit: OpenStax, _Biology 2e_, section 7.5, Figure 7.16; Rao, Ryan, Tag, and Fletcher, Texas A&M University. Licensed CC BY-NC-SA 4.0.
+Connect the lactate pathway to intense muscle work without inferring a lack of oxygen throughout the tissue. Lactate can be reused as a fuel, e.g. oxidized by other tissues. In the classroom model without respiration, glycolytic ATP is the ATP supply. Live muscle is more complex and uses multiple pathways at once.
 
 === layout: section
 
-# Summary
-
-=== layout: big-image
-
-@image
-
-![An original bus illustration cues the hypothetical fermentation question](assets/lect12c-fermentation/hypothetical-bus-fermentation.svg)
-
-@caption
-
-Imagine sprinting to catch a bus: which pathway regenerates NAD^+^? This is a hypothetical fermentation scenario, not a claim about real muscles.
-
-=== layout: multiple-choice
-
-@question
-
-What if muscle cells used alcohol fermentation?
-
-- A. They would make *more* ATP without oxygen.
-- B. They would make no ATP without oxygen.
-- C. They would release *less* CO~2~.
-- D. They would recycle *less* NADH to NAD^+^.
-- E. Sprinting to catch a bus might lead to alcohol intoxication.
-
-@answer
-
-[Answer\: E]{color=red}
+# Other Electron Destinations
 
 === layout: one-panel
 
-# *A Hypothetical Answer*
+# *Can A Chain Run Without Oxygen?*
 
 @body
 
-Choice E is the playful hypothetical. Alcohol fermentation makes ethanol and regenerates NAD^+^, but that alone does not establish how much ethanol reaches blood or brain. Fermentation adds no ATP; glycolysis makes 2 net ATP per glucose.
-
-=== layout: two-panels
-
-# [*Fermentation*]{color=green} *vs.* [*Aerobic Respiration*]{color=red}
-
-@left
-
-- [Cellular respiration]{color=red}
-  - Glycolysis oxidizes glucose to pyruvate.
-  - O~2~ is the final electron acceptor.
-  - Yields about 30 ATP per glucose in an animal cell; estimates vary.
-
-@right
-
-- [Fermentation]{color=green}
-  - Glycolysis oxidizes glucose to pyruvate.
-  - An organic molecule accepts electrons (pyruvate or acetaldehyde).
-  - Glycolysis makes 2 net ATP per glucose; fermentation adds none.
+{table-style=standard}
+| Route | Electron destination | ATP source |
+| --- | --- | --- |
+| Aerobic respiration | O~2~ at the chain | Glycolysis and other direct steps, plus gradient-driven ATP |
+| Anaerobic respiration | Another acceptor at the chain, e.g. nitrate | The chain can support gradient-driven ATP |
+| Lactate or alcohol fermentation | Pyruvate or acetaldehyde accepts electrons from NADH | Glycolysis gives 2 net ATP per glucose |
 
 @speaker-notes
 
-The historical accounting estimate of 38 ATP per glucose is retained as a note because it appears in older textbook treatments. Modern estimates for an animal cell are about 30 ATP per glucose and vary with the shuttle and accounting assumptions. Fermentation adds no ATP beyond glycolysis: glycolysis yields 2 net ATP per glucose, and fermentation regenerates NAD+.
+Ask which route still uses a gradient. In the model the nitrate route has an electron transport chain with a terminal acceptor other than O~2~. The fermentation reactions shown add no ATP. Avoid extending that yield to every pathway called fermentation. The answer to what keeps glycolysis running is a way to reoxidize NADH. Compare a rough animal-cell aerobic yield of about 30 ATP per glucose, which depends on the conditions and accounting.
 
-=== layout: multiple-choice
+=== layout: one-panel
 
-@question
+# *What If Muscle Made Ethanol?*
 
-Fermentation reactions
+@body
 
-- A. regenerate NAD^+^ so glycolysis can continue.
-- B. make alcohol or lactate for energy under anaerobic conditions.
-- C. make additional ATP when respiration is too slow.
-- D. slow cellular oxygen use when oxygen is scarce.
-- E. make organic molecules cells can store until oxygen returns.
-
-@answer
-
-[Answer\: A]{color=red}
-
-=== layout: section
-
-# Glycolysis and the citric acid cycle connect catabolic and anabolic pathways
-
-=== layout: two-panels
-
-@left
-
-![Sugars, amino acids, glycerol, and fatty acids feed into shared central metabolism](assets/lect12c-fermentation/central-metabolism-map.svg)
-
-Different nutrients feed shared pathways and support ATP production.
-
-@right
-
-Follow glycerol and a fatty acid. Where does each enter?
-
-Trace an amino acid. Where can its carbon skeleton enter? What can breakdown release?
-
-Follow a sugar through the pathway to oxidative phosphorylation.
-
-@speaker-notes
-
-Carbohydrates break down to sugars that enter glycolysis. Fat breakdown yields glycerol, which enters glycolysis, and fatty acids, which enter at acetyl-CoA. Proteins break down to amino acids; their carbon skeletons enter at pyruvate, acetyl-CoA, or the citric acid cycle, and breakdown can release ammonia (NH~3~). The general sequence is glycolysis -> pyruvate -> acetyl-CoA -> citric acid cycle -> oxidative phosphorylation.
-
-=== layout: two-panels
-
-@left
-
-![Carbohydrates, fats, and proteins enter central metabolism at different points](assets/lect12c-fermentation/nutrient-entry-points.svg)
-
-Digestion yields carbon skeletons that join shared pathways.
-
-@right
-
-During intense exercise, which nutrient supplies glucose for rapid glycolysis?
-
-- A. Fats
-- B. Proteins
-- C. Carbohydrates
-- D. Nucleic acids
-- E. All of the above
+Imagine sprinting to catch a bus while using alcohol fermentation. Compared with the lactate pathway, what new products would appear? Would you get more ATP?
 
 => appear
 
-[Answer\: C]{color=red}
-
-=== layout: one-panel
-
-# *A Map of Interconnected Metabolic Pathways*
-
-@body
-
-![A representative network links central catabolic and biosynthetic pathways](assets/lect12c-fermentation/pathway-network-overview.svg)
-
-Shared intermediates link catabolism to biosynthesis.
-
-=== layout: one-panel
-
-# *Cellular Respiration Pathway*
-
-@body
-
-![A focused pathway from glucose through cellular respiration to ATP synthesis](assets/lect12c-fermentation/respiration-pathway-zoom.svg)
-
-Oxygen is the final electron acceptor; water forms.
-
-=== layout: one-panel
-
-# *You should now be able to\:*
-
-@body
-
-- Explain how redox reactions transfer energy.
-- Name respiration's three stages, where each occurs in eukaryotic cells, and what each produces.
-- Explain the electron transport chain's role.
-
-=== layout: one-panel
-
-
-@body
-
-- Locate the proton gradient made by the respiratory electron transport chain and explain how it forms.
-- Distinguish fermentation from aerobic respiration.
-
-=== layout: one-panel
-
-# *Cellular Respiration*
-
-@body
-
-Sketch the electron transport chain. Show electron flow, H+ pumping, and ATP synthase.
+You would make ethanol and CO~2~. Glycolysis still makes 2 net ATP per glucose in this model. The hypothetical does not tell us how much ethanol would reach the brain.
 
 @speaker-notes
 
-Answer cues: electrons pass through the inner-membrane chain to O~2~; the chain pumps H+ into the intermembrane space; H+ flows back through ATP synthase, which makes ATP. Optional video file: 09\_06CellularRespiration.mpg
+Keep the original playful bus scenario. Give students a short prediction before advancing. The original choice E was the joke about intoxication. Products alone establish neither dose nor a clinical effect.
 
 === layout: section
 
 # Summary
+
+=== layout: two-panels
+
+# *Study Card: The Two Fermentation Branches*
+
+@left
+
+![Glycolysis supplies pyruvate to the lactate and ethanol branches. Carbon dioxide is released in the ethanol branch.](assets/lect12c-fermentation/metabolism-overview.svg)
+
+@right
+
+- *Lactate branch:* 2 pyruvate accept electrons. The products are 2 lactate (3 C each).
+- *Alcohol branch:* 2 acetaldehyde accept electrons. Count 2 ethanol (2 C each) and 2 CO~2~ (1 C each).
+- Both return 2 NAD^+^. Glycolysis supplies 2 net ATP.
+
+@speaker-notes
+
+The alcohol branch makes acetaldehyde from pyruvate before the electron transfer. The lactate branch keeps all six carbon atoms in lactate. In an incomplete breakdown, chemical energy remains in the organic products.
+
+=== layout: two-panels
+
+# *Study Card: Where Do Other Fuels Enter?*
+
+@left
+
+![Glycerol, fatty acids, amino acids, and sugars feed into central metabolic pathways.](assets/lect12c-fermentation/central-metabolism-map.svg)
+
+@right
+
+- Sugars and glycerol can join glycolysis.
+- Fatty acids can yield acetyl-CoA.
+- Amino acid carbon skeletons can enter at pyruvate, acetyl-CoA, or cycle intermediates. Their breakdown can release ammonia.
+- What happens to NAD^+^ when ethanol formation is blocked? Try practice page 23.
+
+@speaker-notes
+
+This is a reference for the shared pathways from 10B. OpenStax 7.6 provides optional background. The assigned reading is section 7.5.
 
 === layout: bookend
 
@@ -613,10 +242,10 @@ Answer cues: electrons pass through the inner-membrane chain to O~2~; the chain 
 
 @body
 
-- Glycolysis makes 2 net ATP per glucose by substrate-level phosphorylation.
-- Fermentation regenerates NAD+ so glycolysis can continue without oxygen.
-- Alcohol fermentation forms ethanol and CO2. Lactic acid fermentation forms lactate.
-- Fermentation reactions add no ATP; glycolysis supplies the 2 net ATP.
+- Glycolysis makes ATP and needs NAD^+^ to accept electrons.
+- Fermentation transfers electrons from NADH to an organic molecule and returns NAD^+^.
+- From one glucose, the alcohol branch makes two ethanol and two CO~2~. The lactate branch makes two lactate.
+- Aerobic and anaerobic respiration use electron transport chains. The fermentation branches shown rely on glycolysis for ATP.
 
 === layout: theend
 

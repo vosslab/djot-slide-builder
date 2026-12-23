@@ -2,6 +2,41 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 2026 redesign
+
+- **One case across 21B and 21C.** The ungrouped mature message is
+  `5'-CCAUGCUAUAA-3'`. Students locate AUG and make their own triplet groups before comparing
+  the expected Met-Leu with the hypothetical Met-Phe peptide. The former Met-Ala source
+  problem remains in "Try a Different Message" with its own adjacent key. "Which Check Failed?"
+  uncouples 5'-CUA-3' codon, 3'-GAU-5' anticodon, and attached phenylalanine. The prompt states that
+  the tRNA is accepted and waits until the next slide to identify which check worked.
+- **Standard Genetic Code.** The former NIH-derived raster at 21B:24 is inactive. The December
+  2026 four-panel native Djot chart is original BIOL 301 layout work with Codex assistance.
+  It presents all 64 standard assignments in four first-base blocks. Each block has four
+  third-base rows and four second-base columns. The chart's 64 assignments were checked against
+  Neil Voss's Biology Problems `data/genetic_code.html`, including row spans, and the standard
+  RNA table in Biopython. [NCBI table 1](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi)
+  independently documents the assigned meanings using T. Neither the source chart nor its
+  visual treatment was copied. The live prompt follows the editable reference with nearby feedback.
+- **21B figures.** The previously held transcription-stages raster at 21B:4 remains stored.
+  "Follow Information From DNA to Protein" uses the already documented original CC BY-SA 4.0
+  `code21-gene-expression.drawn.svg`, previously 21B:17. The Rao, Ryan, Fletcher, and Tag
+  processing diagram from former 21B:10 remains in "From Pre-mRNA to the Message" on the study
+  route. Its figure visually matches [OpenStax 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes)
+  and is reused by digest in 20C:17. The credit names the creators, book and license and
+  documents local rasterization and resizing. "The Shared Code Behind GFP" retains the whole-protein
+  course view `code21-38-gfp.webp`, identifies Goodsell Oxillustrate separately from the
+  [1GFL coordinate data](https://www.rcsb.org/structure/1GFL), and openly states that the
+  chromophore is mostly hidden by the barrel. It teaches whole-protein identity and the shared
+  code. It does not ask students to identify the chromophore in this view.
+- **21C cloverleaf.** `tr21-cloverleaf-answer.drawn.svg` is original course artwork. The explicit
+  CC BY 4.0 notice applies at both "Check the Two Working Ends" and "One tRNA, Two Ways to Draw
+  It." The separate molecular view in the latter was rendered with Goodsell Oxillustrate from
+  CC0 1.0 [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data. No additional license is asserted
+  for the other original course diagrams without asset-specific license notices.
+
+Historical entries below use source-slide numbering from before the December 2026 redesign.
+
 ## [lect21b-translation_1-genetic_code.djot](lect21b-translation_1-genetic_code.djot)
 
 OpenStax *Biology 2e* section 15.1, "The Genetic Code," supports codons, redundancy, and reading frames. Sections 15.2-15.4 are review context from earlier lectures, not this deck's new reading focus.
@@ -10,17 +45,16 @@ Repair: the opening genetic-code sequence identifies 20 standard amino acids, 64
 
 "Commit: Translate From The Start" takes 2.5 minutes: 60 seconds alone, 60 seconds with a partner, and 30 seconds to revise. Students locate AUG, translate from that start, and identify the stop codon; adjacent feedback follows. The prompt adapts the genetic-code pattern in `problems/molecular_biology-problems/translate_genetic_code.py` from Biology Problems. The slide credits Neil R. Voss, Biology Problems (CC BY 4.0). The matching transfer task and key are [21B - Follow the reading frame](../../practice/UNIT_3_STUDENT.md#21b---follow-the-reading-frame) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#21b---follow-the-reading-frame).
 
-Figures on source slides 4, 10, and 24 are actual OpenStax *Biology 2e* figures, not course
-concept diagrams. Slide 4 uses Figure 15.7 from section 15.2, "Prokaryotic Transcription"
+Former source slides 4, 10, and 24 used OpenStax *Biology 2e* figures. Former slide 4 uses Figure 15.7 from section 15.2, "Prokaryotic Transcription"
 ([direct source](https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription));
 slide 10 uses Figure 15.11 by Rao, Ryan, Fletcher, and Tag, Texas A&M University, from section
 15.4, "RNA Processing in Eukaryotes"
 ([direct source](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes));
 slide 24 uses Figure 15.4, modified from NIH, from section 15.1, "The Genetic Code"
-([direct source](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code)). Each figure
-is CC BY-NC-SA 4.0; NonCommercial applies. The visible credits retain the book, license, and source.
-The figures replace legacy Pearson or unverified artwork; those legacy assets remain stored but
-are not the active placements.
+([direct source](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code)). The
+transcription-stages raster has unresolved adaptation history. The codon chart has an
+unresolved NIH base image and modifications. The active processing figure gives the
+applicable CC BY-NC-SA 4.0 terms.
 
 Course-authored original figures are grouped at slides 6-7, 14-18, 28-31, and 36-37, 39. These
 cover expression context, codon/anticodon examples, translation, reading frames, frameshifts, and
@@ -50,8 +84,8 @@ OpenStax *Biology 2e* section 15.5, "Ribosomes and Protein Synthesis," supports 
 "Commit: Pairing Is Not Charging" takes 4 minutes: 2 individual and 2 partner comparison, followed by feedback. Students distinguish codon-anticodon matching from amino-acid attachment. It adapts the translation-accuracy statement bank at `problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml` in the Biology Problems project and visibly credits Neil R. Voss, Biology Problems (CC BY 4.0). The transfer case and key are [21C - Diagnose a translation error](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#21c---diagnose-a-translation-error).
 
 Repairs: on original PDF p. 4, the imported A, C, C labels were detached from the cloverleaf. The slide now explains the single RNA strand, how it folds, and its 3' CCA tail in sequence order. On p. 6, figure labels had become orphan bullets; the answer slide now repeats the preceding cloverleaf image and locates both termini at the top of the acceptor stem (5' G at upper right; unpaired 3' CCA tail at upper left, ending in the amino-acid attachment site A). It also identifies paired stems, loops, and the anticodon opposite the acceptor stem. The repeated image keeps the question linked to its answer; no new figure was recovered. On the charging stages slide, stage numbers were removed because they made tRNA recognition look like a universal step in the same temporal sequence as the two chemical reactions. Synthetase recognition is now described as a specificity feature. The two chemical events remain ordered: ATP activation forms aminoacyl-AMP and pyrophosphate; transfer to the terminal A of the 3' CCA tail releases AMP and forms charged tRNA. The tyrosyl-tRNA example is specific to a synthetase that recognizes several features, including the anticodon. The wobble graphic remains, with an explanation that 3'-GCI-5' can pair with CGA, CGU, or CGC through inosine pairing to A, U, or C at the codon's third base. The codon-table slide gives a left/top/right reading cue in 5' to 3' order. On the proofreading slide, the synthetase removes the wrong amino acid by hydrolyzing the amino-acid-to-tRNA bond; the tRNA stays intact. Active 21C course diagrams are grouped at slides 4-10, 12, 14, 17-19, 24, and 28-33. They are
-original course figures, not figures from OpenStax or the legacy Pearson sources. No third-party
-figure source, personal byline, or separate artwork license is asserted for these course drawings.
+original course figures. No third-party figure source or personal byline is asserted for these
+course drawings. The annotated cloverleaf has its own CC BY 4.0 notice.
 The active RCSB PDB views on slides 11, 13, and 20-23 are distinct coordinate-based renderings
 documented below; PDB supplies the structural data, while Goodsell Oxillustrate supplies the
 rendered artwork. Retained legacy files are not active figures.

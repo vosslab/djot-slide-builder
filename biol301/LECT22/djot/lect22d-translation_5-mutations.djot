@@ -49,6 +49,46 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 - A *mutation* changes genetic material in a cell or virus.
 - A *point mutation* changes one base pair in a gene.
 - A nucleotide change can alter the protein sequence.
+- A missense change replaces a residue; nonsense creates a stop.
+- A frameshift changes downstream codon grouping.
+
+=== layout: one-panel
+
+# Interpret the Observed Protein Sequences
+
+@body
+
+{table-style=comparison column-widths="2,3"}
+| Case | Product sequence |
+| --- | --- |
+| Reference | Met-Gly-Ser-Trp-Stop |
+| A: substitution | Met-Gly-Ser-Trp-Stop |
+| B: substitution | Met-Gly-Thr-Trp-Stop |
+| C: substitution | Met-Gly-Ser-Stop |
+| D: 1-base insertion after codon 2 | First 2 match; downstream differs |
+
+Classify A-D. How could you test B's function? Write 2 min; compare or check alone 3; revise 1.
+
+@speaker-notes
+
+Students classify from observed outcomes, not assumed disease effects. A is unchanged, B replaces one residue, C ends earlier, and D has a downstream sequence difference after an insertion. Ask for a functional assay with the reference protein as comparator. Hold feedback until revision.
+
+=== layout: one-panel
+
+# Feedback: Sequence Effect and Function Are Different Claims
+
+@body
+
+- A: Same sequence (silent); expression or function may still differ.
+- B: Thr replaces Ser (missense).
+- C: Translation ends early (nonsense).
+- D: The insertion shifts the downstream frame.
+
+Sequence alone does not measure function. To test B, compare its activity with the reference under the same conditions.
+
+@speaker-notes
+
+Ask what the table directly shows before discussing what might follow. Correct any claim that every amino-acid change destroys function or that an unchanged amino-acid sequence proves no possible effect.
 
 === layout: two-panels
 
@@ -86,7 +126,7 @@ Read each row from 5' to 3' or 3' to 5' as labeled. The shown template codon cha
 
 @citation
 
-OpenStax Biology 2e, Fig. 3.26 (Rao, Tag, Ryan, Fletcher), CC BY-NC-SA 4.0. PDB 2HHB (CC0), Goodsell Oxillustrate.
+Left: OpenStax, Rao et al., CC BY-NC-SA 4.0; free at openstax.org. Right: course Oxillustrate render; PDB 2HHB data CC0.
 
 @speaker-notes
 
@@ -116,7 +156,7 @@ The cell shapes are schematic. The blood-smear micrograph on the next slide is s
 
 @citation
 
-Ed Uthman, CC BY 2.0; OpenStax Biology 2e, CC BY-NC-SA 4.0; scale-bar data Matt Russell.
+Ed Uthman, CC BY 2.0; OpenStax Biology 2e, CC BY-NC-SA 4.0; scale-bar data Matt Russell. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -276,45 +316,6 @@ C. Both codon-anticodon pairing and correct amino-acid attachment matter.
 @citation
 
 Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-=== layout: one-panel
-
-# Interpret the Observed Protein Sequences
-
-@body
-
-{table-style=comparison column-widths="1,2,3"}
-| Case | Change | Sequence |
-| --- | --- | --- |
-| Ref. | Reference | Met-Gly-Ser-Trp-Stop |
-| A | 1-base substitution | Met-Gly-Ser-Trp-Stop |
-| B | 1-base substitution | Met-Gly-Thr-Trp-Stop |
-| C | 1-base substitution | Met-Gly-Ser-Stop |
-| D | Insert 1 base after codon 2 | First 2 residues match; downstream differs |
-
-*Write (2 min):* Classify A-D; mark what sequences cannot show. *Compare (3 min); revise (1 min).*
-Sequence outcomes alone do not show protein function.
-
-@speaker-notes
-
-Students classify from observed outcomes, not assumed disease effects. A is unchanged, B replaces one residue, C ends earlier, and D has a downstream sequence difference after an insertion. Hold feedback until revision.
-
-=== layout: one-panel
-
-# Feedback: Sequence Effect and Function Are Different Claims
-
-@body
-
-- A: The sequence matches the reference (silent outcome); expression or function may still differ.
-- B: Thr replaces Ser (missense); sequence alone does not show the functional effect.
-- C: Translation ends early (nonsense); function may be disrupted, but it was not measured.
-- D: The insertion shifts the downstream frame; its functional effect was not measured.
-
-Sequence outcomes and protein function require separate evidence.
-
-@speaker-notes
-
-Ask what the table directly shows before discussing what might follow. Correct any claim that every amino-acid change destroys function or that an unchanged amino-acid sequence proves no possible effect.
 
 === layout: one-panel
 

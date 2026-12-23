@@ -33,6 +33,40 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
 
 === layout: one-panel
 
+# Same DNA, Different Cells?
+
+@body
+
+Liver, pancreas, and embryonic stem cells generally share the same genome.
+
+- Next: compare the most abundant mRNAs in samples of these cells.
+- What differs? Does the comparison show that a gene was lost?
+- Write an initial claim (30 sec); compare or check alone (30 sec).
+
+@speaker-notes
+
+Ask for a claim before showing the table. Cell types can differ in RNA abundance without losing the corresponding genes. The samples and measurements are not proof of a particular regulatory mechanism.
+
+=== layout: one-panel
+
+# Different Cells, Different RNA
+
+@body
+
+Top encoded proteins; values are % of each sample's mRNA.
+
+| Rank | Pancreas | Liver | Embryonic stem cells |
+| --- | --- | --- | --- |
+| 1 | Procarboxypeptidase A1 (7.6%) | Albumin (3.5%) | Glyceraldehyde-3-phosphate dehydrogenase (0.7%) |
+| 2 | Pancreatic trypsinogen 2 (5.5%) | Apolipoprotein A-I (2.8%) | Translation elongation factor 1&alpha;1 (0.6%) |
+| 3 | Chymotrypsinogen (4.4%) | Apolipoprotein C-I (2.5%) | Tubulin &alpha; (0.5%) |
+
+@citation
+
+Sources: Velculescu et al. (1995); Yamashita et al. (2000); Richards et al. (2004).
+
+=== layout: one-panel
+
 # Differential Gene Expression
 
 @body
@@ -76,36 +110,38 @@ One possible route from DNA to protein.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# Cytoplasmic Gene-Expression Regulation
-
-@body
-
-![Possible fates of a processed messenger RNA](assets/lect24c-euk_gene_expression_1/chrom24-cytoplasm-v2.svg)
-
-
-These pathways can overlap in time.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# Gene-Expression Regulation at Multiple Stages
-
-@body
-
-- Before transcription: chromatin access and transcription factors can regulate transcription.
-- After transcription: processing, export, translation, and protein turnover can also regulate output.
-- Ask: which stages can change the amount or form of protein produced?
-
-@citation
-
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Compare Access and RNA
+
+@body
+
+A simplified model compares the same gene in two cells:
+
+{table-style=standard}
+| Cell | Gene present | Local DNA access | Relative pre-mRNA |
+| --- | --- | --- | --- |
+| Liver | Yes | More accessible | High |
+| Muscle | Yes | Less accessible | Low |
+
+- Which observation differs? Does either cell lack the gene?
+- Write one explanation (1 min). Compare or check alone (1 min).
+
+@speaker-notes
+
+These are constructed model conditions, not measurements of a named gene. Both cells have the same gene. More access is consistent with greater transcription, but the comparison alone does not prove access caused the RNA difference. Regulatory proteins can also differ.
+
+=== layout: one-panel
+
+# Feedback: Access Is One Clue
+
+@body
+
+- Both cells have the gene; their access and pre-mRNA differ.
+- Greater access can help transcription machinery reach DNA.
+- The comparison does not establish cause or exclude other regulators.
 
 === layout: section
 
@@ -133,23 +169,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: two-panels
-
-# Gillian Hooker, PhD, ScM, CGC CSO, Concert Genetics
-
-@left
-
-- "Epigenetics is a promising field of study, but it is overused by genetics researchers to explain their findings before considering alternative explanations."
-- [https://www.concertgenetics.com/team/gillian-hooker-phd-cgc/](https://www.concertgenetics.com/team/gillian-hooker-phd-cgc/)
-
-@right
-
-A caution about evidence: consider alternative explanations before attributing a result to epigenetics.
-
-@speaker-notes
-
-The statement is attributed to Gillian Hooker in the source slide. The portrait is omitted from this classroom copy.
-
 === layout: section
 
 # The Chemical Modifications of DNA and Histone Proteins
@@ -170,7 +189,7 @@ The statement is attributed to Gillian Hooker in the source slide. The portrait 
 
 @citation
 
-David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -187,41 +206,7 @@ David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC B
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: two-panels
-
-# Chromatin Structure Regulation
-
-@left
-
-- Chemical modifications to [*histones*]{underline=true} and [*DNA*]{underline=true} influence gene expression.
-- Histones may be acetylated (-COCH&#x2083;), methylated (-CH&#x2083;), or phosphorylated (-PO&#x2084;).
-- DNA may also be methylated (-CH&#x2083;).
-- The [*histone code hypothesis*]{underline=true} proposes that combinations of histone modifications influence transcription.
-
-@right
-
-![Histone-tail and DNA modifications](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
-
-@citation
-
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# Histone Tails and Chromatin Acetylation
-
-@body
-
-![Nucleosomes with acetyl marks and contrasting DNA accessibility](assets/lect24c-euk_gene_expression_1/chrom24-acetylation.drawn.svg)
-
-
-Lysine acetylation can reduce positive charge and loosen local DNA-histone interaction.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: two-panels
 
@@ -244,46 +229,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
-# Histone Methylation
-
-@left
-
-- Location and degree of histone methylation (-CH&#x2083;) can either promote or repress gene expression.
-  - Activation: H3K4me or H3K36me.
-  - Repression: H3K9me or H3K27me.
-
-@right
-
-![Methyl marks on histone tails; outcomes depend on site and context](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-
-# Histone Phosphorylation
-
-@left
-
-- Histone phosphorylation may accompany activation or repression; site, nearby marks, and context matter.
-  - H3S10ph often accompanies activation.
-  - H3S28ph can also accompany activation, including with H3K27 acetylation.
-
-@right
-
-![Histone tails with context-dependent phosphate marks](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
-
-@citation
-
-PMCID PMC3041124; PMC5081221.
-
-@speaker-notes
-
-H3S28 phosphorylation can occur with H3K27 acetylation during gene activation. Phosphorylation outcomes vary with the site, nearby modifications, and biological context; H3S28ph is not generally a repression-only mark.
-
-=== layout: two-panels
-
 # DNA Methylation
 
 @left
@@ -300,7 +245,7 @@ Promoter methylation is often associated with reduced transcription, depending o
 
 @citation
 
-DNA methylation review; OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+DNA methylation review; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: multiple-choice
 
@@ -338,7 +283,7 @@ Regulation can act at multiple stages.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -361,14 +306,13 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
-# *Two types of factors*
+# Enhancers and Activators
 
 @body
 
-- [*Proximal control elements*]{color=red underline=true} lie close to the [promoter]{color=red}.
-- Groups of [*distal control elements*]{color=red underline=true} form [*enhancers*]{color=red underline=true}. They may lie far from a gene or within an [intron]{color=red}.
-- An [*activator*]{color=purple underline=true} is a [protein]{color=purple} that binds an [enhancer]{color=red} and stimulates gene transcription.
-- Bound [activators]{color=purple} help [*mediator proteins*]{color=purple underline=true} interact with [proteins]{color=purple} at the [promoter]{color=red}.
+- An enhancer is a DNA region with control elements.
+- An activator is a protein that binds an element and helps increase transcription.
+- DNA bending and mediator proteins can connect activators to promoter machinery.
 
 === layout: one-panel
 
@@ -385,15 +329,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @body
 
 ![Enhancer and promoter organization](assets/lect24c-euk_gene_expression_1/enhance24-enhancer-promoter.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-@body
-
-![Transcription-factor domains binding DNA](assets/lect24c-euk_gene_expression_1/enhance24-transcription-factor-domains.svg)
 
 @citation
 
@@ -421,45 +356,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @right
 
 ![Transcription initiation](assets/lect24c-euk_gene_expression_1/enhance24-initiation-stages.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-![A transcription factor and mediator link DNA to RNA polymerase II in a simplified diagram](assets/lect24c-euk_gene_expression_1/enhance24-mediator-bridge.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-
-# *Mediator structure*
-
-@left
-
-- Mediator has three oligomeric structural domains: head, middle, and tail.
-
-@right
-
-![Mediator domains](assets/lect24c-euk_gene_expression_1/enhance24-mediator-domains.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Unzipping the Chromatin*
-
-@body
-
-![Five panels show chromatin becoming more open as regulatory proteins recruit remodeling factors and transcription machinery](assets/lect24c-euk_gene_expression_1/enhance24-chromatin-access.svg)
 
 @citation
 
@@ -495,20 +391,6 @@ The primary difference between enhancers and promoter-proximal elements is that 
 === layout: section
 
 # Different gene expression in different cell types
-
-=== layout: one-panel
-
-@body
-
-| Rank | Pancreas: protein (% mRNA) | Liver: protein (% mRNA) | Embryonic stem cells: protein (% mRNA) |
-| --- | --- | --- | --- |
-| 1 | Procarboxypeptidase A1 (7.6%) | Albumin (3.5%) | Glyceraldehyde-3-phosphate dehydrogenase (0.7%) |
-| 2 | Pancreatic trypsinogen 2 (5.5%) | Apolipoprotein A-I (2.8%) | Translation elongation factor 1&alpha;1 (0.6%) |
-| 3 | Chymotrypsinogen (4.4%) | Apolipoprotein C-I (2.5%) | Tubulin &alpha; (0.5%) |
-
-@citation
-
-Sources: Velculescu et al. (1995); Yamashita et al. (2000); Richards et al. (2004).
 
 === layout: multiple-choice
 
@@ -570,29 +452,11 @@ Across the five rows, compare the shared promoter and gene regions with the enha
 
 @citation
 
-Neil R. Voss, Biology Problems (CC BY 4.0).
+Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
 Each row shows the same promoter and gene region. The enhancer elements vary: genes 1 and 4 share orange, blue, and green, while gene 2 has black, blue, and green; genes 3 and 5 show other color sets. Use the repeated structure to distinguish what stays constant from what differs.
-
-=== layout: big-image
-
-@image
-
-![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/enhance24-matching-genes.svg)
-
-@caption
-
-Now compare the order of matching enhancer elements across rows; use the shared promoter and gene regions as a reference for the matching model next.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Use the order to set up the activator-matching task on the next slide.
 
 === layout: one-panel
 
@@ -633,7 +497,7 @@ OpenStax section 16.4 supports the enhancer, activator, and promoter interaction
 
 @citation
 
-Neil R. Voss, Biology Problems (CC BY 4.0).
+Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
@@ -661,7 +525,7 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 
 @citation
 
-Neil R. Voss, Biology Problems (CC BY 4.0).
+Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
@@ -688,56 +552,11 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 Trace the three nuclear stages. What changes to the RNA in the highlighted stage?
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
 Chromatin modifications can change DNA accessibility and affect transcription. Transcription copies DNA into pre-mRNA. RNA processing adds a 5' cap and a poly(A) tail and removes introns by splicing, producing mature mRNA. The arrows show a schematic sequence; regulation and molecular activities can overlap rather than follow one universal timing.
-
-=== layout: one-panel
-
-# Eukaryotic Gene Structure and Control Elements
-
-@body
-
-![Eukaryotic gene structure and control elements](assets/lect24c-euk_gene_expression_1/splice24-gene-control.svg)
-
-
-Enhancers can act at a distance; promoter-proximal elements sit near transcription start.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# A Gene Is Transcribed into Primary RNA
-
-@body
-
-![Eukaryotic gene architecture](assets/lect24c-euk_gene_expression_1/splice24-gene-to-premrna.svg)
-
-
-Exons and introns are transcribed into the primary RNA.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# Primary RNA Processing
-
-@body
-
-![Transcription and primary RNA processing](assets/lect24c-euk_gene_expression_1/splice24-rna-processing.svg)
-
-
-Cap addition, intron removal, exon joining, and 3&prime;-end processing.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -749,21 +568,11 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
 # Post-Transcription Gene Regulation
-
-=== layout: one-panel
-
-# *Post-Transcriptional Regulation*
-
-@body
-
-- Transcription alone does not account for all gene expression
-- Regulatory mechanisms can operate at various stages after transcription
-- Such mechanisms allow a cell to fine-tune gene expression rapidly in response to environmental changes
 
 === layout: multiple-choice
 
@@ -795,6 +604,273 @@ One way to detect alternative splicing from one gene is to \_\_\_\_\_.
 
 [Answer\: D]{color=red}
 
+=== layout: big-image
+
+@image
+
+![Alternative RNA splicing can skip an exon or retain an intron](assets/lect24c-euk_gene_expression_1/splice24-splice-comparisons.svg)
+
+@caption
+
+*Alternative Splicing: Exon Skipping and Intron Retention*. Compare each aligned pair. Which transcript skips an exon? Which retains an intron?
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Connect this to Lecture 20C: splicing commonly removes introns and joins retained exons. In the bottom pair, the mRNA retains the pink intron. In the top pair, the upper mRNA skips the red exon present in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize all five illustrated modes or infer protein products.
+
+=== layout: multiple-choice
+
+@question
+
+Which method is utilized by eukaryotes to control their gene expression that is also used in bacteria?
+
+- A) control of chromatin remodeling
+- B) control of mRNA splicing
+- C) control of poly-A tails
+- D) control using regulatory proteins
+
+@answer
+
+[Answer\: D]{color=red}
+
+=== layout: big-image
+
+@image
+
+![Possible fates of a processed messenger RNA in the cytoplasm](assets/lect24c-euk_gene_expression_1/splice24-mrna-fates.svg)
+
+@caption
+
+*Possible Fates of a Processed mRNA*. After RNA processing, which paths can a cytoplasmic mRNA take? Possible outcomes can overlap in time.
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may be processed and later degraded. The arrows show possible outcomes, not a strict timeline; translation, mRNA turnover, and protein processing can overlap.
+
+=== layout: big-image
+
+@image
+
+![Summary flow of gene-expression regulation from chromatin access through protein turnover](assets/lect24c-euk_gene_expression_1/splice24-regulation-summary.svg)
+
+@caption
+
+Two cells can share the same DNA yet make different proteins. Which stage of gene expression could differ, and how?
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages. It does not mean every gene is controlled at every stage or that the steps always happen in a fixed sequence.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# Return to the Cell Comparison
+
+@body
+
+- Pancreas sample: procarboxypeptidase A1 mRNA, 7.6%.
+- Liver sample: albumin mRNA, 3.5%.
+- These are different transcripts in different samples, not protein amounts.
+- Give one way cells sharing DNA can make different RNA patterns.
+- Write (30 sec), compare or check alone (30 sec).
+
+@speaker-notes
+
+The figures are the within-sample percentages from the opening table, not a comparison of the same transcript between samples. Different transcription regulators or chromatin accessibility could contribute. RNA processing can also change mature RNA patterns; neither value establishes mechanism or protein amount. Return to the original table if useful.
+
+=== layout: one-panel
+
+# Feedback: Same Genome, Different Output
+
+@body
+
+- Cells can differ in accessible DNA and available regulatory proteins.
+- Those differences can change transcription of genes they share.
+- RNA processing can also change which mature RNAs are present.
+- The opening samples do not by themselves identify the cause.
+
+=== layout: section
+
+# Study Reference: Additional Regulation
+
+@speaker-notes
+
+Skip the following detailed examples during the live route. Students can use them to review histone marks, mediator structure, and RNA regulation.
+
+=== layout: one-panel
+
+# Cytoplasmic Gene-Expression Regulation
+
+@body
+
+![Possible fates of a processed messenger RNA](assets/lect24c-euk_gene_expression_1/chrom24-cytoplasm-v2.svg)
+
+
+These pathways can overlap in time.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Gene-Expression Regulation at Multiple Stages
+
+@body
+
+- Before transcription: chromatin access and transcription factors can regulate transcription.
+- After transcription: processing, export, translation, and protein turnover can also regulate output.
+- Ask: which stages can change the amount or form of protein produced?
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# Chromatin Structure Regulation
+
+@left
+
+- Chemical modifications to [*histones*]{underline=true} and [*DNA*]{underline=true} influence gene expression.
+- Histones may be acetylated (-COCH&#x2083;), methylated (-CH&#x2083;), or phosphorylated (-PO&#x2084;).
+- DNA may also be methylated (-CH&#x2083;).
+- The [*histone code hypothesis*]{underline=true} proposes that combinations of histone modifications influence transcription.
+
+@right
+
+![Histone-tail and DNA modifications](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Histone Tails and Chromatin Acetylation
+
+@body
+
+![Nucleosomes with acetyl marks and contrasting DNA accessibility](assets/lect24c-euk_gene_expression_1/chrom24-acetylation.drawn.svg)
+
+
+Lysine acetylation can reduce positive charge and loosen local DNA-histone interaction.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Two types of factors*
+
+@body
+
+- [*Proximal control elements*]{color=red underline=true} lie close to the [promoter]{color=red}.
+- Groups of [*distal control elements*]{color=red underline=true} form [*enhancers*]{color=red underline=true}. They may lie far from a gene or within an [intron]{color=red}.
+- An [*activator*]{color=purple underline=true} is a [protein]{color=purple} that binds an [enhancer]{color=red} and stimulates gene transcription.
+- Bound [activators]{color=purple} help [*mediator proteins*]{color=purple underline=true} interact with [proteins]{color=purple} at the [promoter]{color=red}.
+
+=== layout: one-panel
+@body
+
+![Transcription-factor domains binding DNA](assets/lect24c-euk_gene_expression_1/enhance24-transcription-factor-domains.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+
+@body
+
+![A transcription factor and mediator link DNA to RNA polymerase II in a simplified diagram](assets/lect24c-euk_gene_expression_1/enhance24-mediator-bridge.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Unzipping the Chromatin*
+
+@body
+
+![Five panels show chromatin becoming more open as regulatory proteins recruit remodeling factors and transcription machinery](assets/lect24c-euk_gene_expression_1/enhance24-chromatin-access.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Eukaryotic Gene Structure and Control Elements
+
+@body
+
+![Eukaryotic gene structure and control elements](assets/lect24c-euk_gene_expression_1/splice24-gene-control.svg)
+
+
+Enhancers can act at a distance; promoter-proximal elements sit near transcription start.
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# A Gene Is Transcribed into Primary RNA
+
+@body
+
+![Eukaryotic gene architecture](assets/lect24c-euk_gene_expression_1/splice24-gene-to-premrna.svg)
+
+
+Exons and introns are transcribed into the primary RNA.
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Primary RNA Processing
+
+@body
+
+![Transcription and primary RNA processing](assets/lect24c-euk_gene_expression_1/splice24-rna-processing.svg)
+
+
+Cap addition, intron removal, exon joining, and 3&prime;-end processing.
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Post-Transcriptional Regulation*
+
+@body
+
+- Transcription alone does not account for all gene expression
+- Regulatory mechanisms can operate at various stages after transcription
+- Such mechanisms allow a cell to fine-tune gene expression rapidly in response to environmental changes
+
 === layout: one-panel
 
 # *Levels of Gene Regulation*
@@ -823,87 +899,7 @@ One way to detect alternative splicing from one gene is to \_\_\_\_\_.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: big-image
-
-@image
-
-![Alternative RNA splicing can skip an exon or retain an intron](assets/lect24c-euk_gene_expression_1/splice24-splice-comparisons.svg)
-
-@caption
-
-*Alternative Splicing: Exon Skipping and Intron Retention*. Compare each aligned pair. Which transcript skips an exon? Which retains an intron?
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-@speaker-notes
-
-Connect this to Lecture 20C: splicing commonly removes introns and joins retained exons. In the bottom pair, the mRNA retains the pink intron. In the top pair, the upper mRNA skips the red exon present in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize all five illustrated modes or infer protein products.
-
-=== layout: one-panel
-
-# *Alternative Poly-A Tailing*
-
-@body
-
-![A gene diagram shows two transcripts ending at different poly(A) sites within downstream exons](assets/lect24c-euk_gene_expression_1/splice24-poly-a-sites.svg)
-
-
-Both transcripts share upstream exons; RNA A ends earlier.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# *Alternative Start Sites*
-
-@body
-
-![A gene diagram shows two cap sites and transcripts that start at different positions](assets/lect24c-euk_gene_expression_1/splice24-start-sites.svg)
-
-
-The shared downstream exons can be transcribed from different start sites.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-=== layout: multiple-choice
-
-@question
-
-Which method is utilized by eukaryotes to control their gene expression that is also used in bacteria?
-
-- A) control of chromatin remodeling
-- B) control of mRNA splicing
-- C) control of poly-A tails
-- D) control using regulatory proteins
-
-@answer
-
-[Answer\: D]{color=red}
-
-=== layout: big-image
-
-@image
-
-![Possible fates of a processed messenger RNA in the cytoplasm](assets/lect24c-euk_gene_expression_1/splice24-mrna-fates.svg)
-
-@caption
-
-*Possible Fates of a Processed mRNA*. After RNA processing, which paths can a cytoplasmic mRNA take? Possible outcomes can overlap in time.
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
-
-@speaker-notes
-
-A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may be processed and later degraded. The arrows show possible outcomes, not a strict timeline; translation, mRNA turnover, and protein processing can overlap.
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -918,7 +914,110 @@ Pairing can inhibit translation or promote mRNA decay. The microRNA guides targe
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# Gillian Hooker, PhD, ScM, CGC CSO, Concert Genetics
+
+@left
+
+- "Epigenetics is a promising field of study, but it is overused by genetics researchers to explain their findings before considering alternative explanations."
+- [https://www.concertgenetics.com/team/gillian-hooker-phd-cgc/](https://www.concertgenetics.com/team/gillian-hooker-phd-cgc/)
+
+@right
+
+A caution about evidence: consider alternative explanations before attributing a result to epigenetics.
+
+@speaker-notes
+
+The statement is attributed to Gillian Hooker in the source slide. The portrait is omitted from this classroom copy.
+
+=== layout: two-panels
+
+# Histone Methylation
+
+@left
+
+- Location and degree of histone methylation (-CH&#x2083;) can either promote or repress gene expression.
+  - Activation: H3K4me or H3K36me.
+  - Repression: H3K9me or H3K27me.
+
+@right
+
+![Methyl marks on histone tails; outcomes depend on site and context](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# Histone Phosphorylation
+
+@left
+
+- Histone phosphorylation may accompany activation or repression; site, nearby marks, and context matter.
+  - H3S10ph often accompanies activation.
+  - H3S28ph can also accompany activation, including with H3K27 acetylation.
+
+@right
+
+![Histone tails with context-dependent phosphate marks](assets/lect24c-euk_gene_expression_1/chrom24-marks.drawn.svg)
+
+@citation
+
+PMCID PMC3041124; PMC5081221.
+
+@speaker-notes
+
+H3S28 phosphorylation can occur with H3K27 acetylation during gene activation. Phosphorylation outcomes vary with the site, nearby modifications, and biological context; H3S28ph is not generally a repression-only mark.
+
+=== layout: two-panels
+
+# *Mediator structure*
+
+@left
+
+- Mediator has three oligomeric structural domains: head, middle, and tail.
+
+@right
+
+![Mediator domains](assets/lect24c-euk_gene_expression_1/enhance24-mediator-domains.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Alternative Poly-A Tailing*
+
+@body
+
+![A gene diagram shows two transcripts ending at different poly(A) sites within downstream exons](assets/lect24c-euk_gene_expression_1/splice24-poly-a-sites.svg)
+
+
+Both transcripts share upstream exons; RNA A ends earlier.
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Alternative Start Sites*
+
+@body
+
+![A gene diagram shows two cap sites and transcripts that start at different positions](assets/lect24c-euk_gene_expression_1/splice24-start-sites.svg)
+
+
+The shared downstream exons can be transcribed from different start sites.
+
+@citation
+
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -933,7 +1032,7 @@ Targeting an mRNA can reduce its availability for translation. This outcome acts
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -948,24 +1047,25 @@ At the matching locus, chromatin becomes more compact. This can reduce transcrip
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Summary flow of gene-expression regulation from chromatin access through protein turnover](assets/lect24c-euk_gene_expression_1/splice24-regulation-summary.svg)
+![Enhancers and promoter control elements in five genes](assets/lect24c-euk_gene_expression_1/enhance24-matching-genes.svg)
 
 @caption
 
-Two cells can share the same DNA yet make different proteins. Which stage of gene expression could differ, and how?
+Now compare the order of matching enhancer elements across rows; use the shared promoter and gene regions as a reference for the matching model next.
+
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0).
+Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages. It does not mean every gene is controlled at every stage or that the steps always happen in a fixed sequence.
+Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Use the order to set up the activator-matching task on the next slide.
 
 === layout: section
 

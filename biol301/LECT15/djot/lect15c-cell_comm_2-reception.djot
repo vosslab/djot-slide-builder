@@ -24,22 +24,22 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 9.1.
-
-=== layout: section
-
-# Stages of Signaling
+[OpenStax _Biology 2e_, section 9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Three Stages of Cell Signaling*
+# Which Arrow Crosses the Membrane?
 
 @body
 
-- Cells process signals in three steps\:
-  - *Reception* &#8211; receive the signal
-  - *Transduction* &#8211; amplify and transmit the signal
-  - *Response* &#8211; react to the signal
+In Lecture 09C, a channel let ions move down their electrochemical gradient. Here, an outside ligand binds a membrane receptor.
+
+- Draw a line for the membrane. Place the ligand outside.
+- On the next two diagrams, mark where a receptor passes information inside and where a molecule actually crosses.
+
+@speaker-notes
+
+Use this as a quick orienter, not a graded check before naming the mechanisms. Leave their drawings open while the cases build. Some ligands, such as aldosterone, can themselves cross, which we will show next.
 
 === layout: big-image
 
@@ -51,42 +51,351 @@ OpenStax, _Biology 2e_, section 9.1.
 
 *Three signaling stages:* a signal binds a cell-surface receptor during *reception*, passes through intracellular relays during *transduction*, and activates a target-cell process during *response*.
 
-=== layout: one-panel
+=== layout: two-panels
 
+# When the Ligand Crosses
 
-@body
+@left
 
-![A cell-surface receptor relays an external signal to metabolism, gene expression, or cell shape](assets/lect15c-cell_comm_2-reception/receptor-to-response.drawn.svg)
+- A steroid can diffuse across the plasma membrane.
+- It binds a matching receptor inside the cell.
+- The bound receptor can change which genes are transcribed.
+
+@right
+
+![A steroid hormone crosses the membrane, binds its receptor, and enters the nucleus as a complex](assets/lect15c-cell_comm_2-reception/intracellular-receptor-overview.drawn.svg)
+
+@speaker-notes
+
+Use the original figure to trace the movement of the steroid and then the receptor complex in this example. Aldosterone is the named example in the next two panels. Receptors can already be nuclear in other examples. Some lipophilic signals use other modes of action.
+
+=== layout: big-image
+
+@image
+
+![Hormone binding an intracellular receptor](assets/lect15c-cell_comm_2-reception/intracellular-receptor-binding.drawn.svg)
+
+@caption
+
+*Aldosterone binding:* aldosterone crosses the plasma membrane and binds its intracellular receptor.
+
+=== layout: big-image
+
+@image
+
+![Intracellular receptor regulates gene expression](assets/lect15c-cell_comm_2-reception/intracellular-receptor-response.drawn.svg)
+
+@caption
+
+*Intracellular receptor response:* the hormone-receptor complex influences transcription and protein production.
+
+=== layout: big-image
+
+@image
+
+![Reception at a cell-surface receptor](assets/lect15c-cell_comm_2-reception/surface-reception.drawn.svg)
+
+@caption
+
+Here the ligand binds outside. Follow it on the drawing, then point to the part of the receptor that faces the cytosol.
+
+=== layout: big-image
+
+@image
+
+![Reception and transduction](assets/lect15c-cell_comm_2-reception/surface-transduction.drawn.svg)
+
+@caption
+
+The membrane protein changes state. The bound ligand remains outside while the inner face can change its interaction with a relay.
 
 === layout: section
 
-# Step 1\: Reception
+# Example 1\: G-Protein-Coupled Receptors (GPCR)
+
+=== layout: big-image
+
+@image
+
+![GPCR membrane structure](assets/lect15c-cell_comm_2-reception/gpcr-seven-transmembrane.drawn.svg)
+
+@caption
+
+*GPCR structure:* the receptor binds a signaling molecule outside the cell and interacts with G proteins inside.
+
+=== layout: big-image
+
+@image
+
+![Goodsell molecular rendering of agonist-bound beta2-adrenergic receptor and Gs from PDB 3SN6](assets/lect15c-cell_comm_2-reception/beta2-gs-3sn6.image.webp)
+
+@caption
+
+*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6):* agonist occupied, nucleotide-free Gs. The crystallization construct includes a lysozyme fusion and bound antibody fragment. Colors distinguish protein components; this is the whole complex, not an isolated receptor chain.
+
+@citation
+
+BIOL 301 rendering with [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs). [PDB 3SN6](https://www.rcsb.org/structure/3SN6) coordinates, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+@speaker-notes
+
+The biological assembly includes the agonist, Gs, receptor, lysozyme fusion and a bound antibody fragment. Gs is nucleotide-free in this captured state, which is between GDP release and GTP binding in the working model. Structure source: Rasmussen et al. (2011), https://doi.org/10.1038/nature10361. Colors distinguish components in the full assembly.
+
+=== layout: big-image
+
+@image
+
+![GPCR activation cycle](assets/lect15c-cell_comm_2-reception/gpcr-cycle-summary.drawn.svg)
+
+@caption
+
+Ligand binding lets the receptor promote GDP release. GTP binds the G protein, which can regulate an effector. GTP hydrolysis ends the active state.
+
+@speaker-notes
+
+Follow the arrows across the four panels. The receptor is the switch for GDP-GTP exchange; the G protein is the next relay. The G protein's GTP hydrolysis provides a way to end the active interval.
+
+=== layout: section
+
+# Example 2\: Receptor Tyrosine Kinases (RTK)
+
+=== layout: big-image
+
+@image
+
+![Ligand binds RTK monomers](assets/lect15c-cell_comm_2-reception/rtk-ligand-binding.drawn.svg)
+
+@caption
+
+The ligand binds to the part of the receptor outside the cell.
+
+=== layout: big-image
+
+@image
+
+![RTK dimerization](assets/lect15c-cell_comm_2-reception/rtk-dimerization.drawn.svg)
+
+@caption
+
+In this model, the ligand brings receptor partners together.
+
+=== layout: big-image
+
+@image
+
+![RTK autophosphorylation](assets/lect15c-cell_comm_2-reception/rtk-autophosphorylation.drawn.svg)
+
+@caption
+
+The kinase regions transfer phosphate from ATP to tyrosines on the partner receptor.
+
+=== layout: big-image
+
+@image
+
+![Activated RTK recruits relay proteins](assets/lect15c-cell_comm_2-reception/rtk-relay-recruitment.drawn.svg)
+
+@caption
+
+Phosphorylated tyrosines provide docking sites for relay proteins.
+
+=== layout: section
+
+# Example 3\: Ligand-Gated Ion Channels
+
+=== layout: big-image
+
+@image
+
+![Ligand-gated channel closed](assets/lect15c-cell_comm_2-reception/lgic-closed-state.drawn.svg)
+
+@caption
+
+*LGIC closed state:* without ligand binding, the ligand-gated ion channel remains closed.
+
+=== layout: big-image
+
+@image
+
+![Ligand opens an ion channel](assets/lect15c-cell_comm_2-reception/lgic-open-state.drawn.svg)
+
+@caption
+
+Ligand binding opens the pore. Selected ions move down their electrochemical gradient.
+
+=== layout: big-image
+
+@image
+
+![Ligand-gated ion channel resets](assets/lect15c-cell_comm_2-reception/lgic-reset-state.drawn.svg)
+
+@caption
+
+When the opening signal ends, the channel can close again.
 
 === layout: one-panel
 
-# *Two Types of Receptors*
+# Predict the Receptor's First Move
+
+@body
+
+The ligand binds outside in each case.
+
+- A. A nearby relay protein releases GDP.
+- B. Ligand binding brings two receptors together.
+- C. Ligand binding opens a membrane pore.
+
+Match A-C to GPCR, RTK or LGIC. Underline a clue. Predict one readout that would change.
+
+*90 sec alone. Compare or double-check for 60 sec. Revise one answer.*
+
+@citation
+
+Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+
+@speaker-notes
+
+Stop here for the Thursday break after students record both their initial and revised answers. Do not give the key. On a recording, wait for the individual write and ask viewers to check the evidence before advancing. Resume on What Changed First?
+
+=== layout: one-panel
+
+# What Changed First?
 
 @body
 
 {table-style=standard}
-| Receptor location | Examples |
-| --- | --- |
-| Intracellular | Nuclear and cytoplasmic receptors |
-| Cell surface | G-protein-coupled receptors (GPCRs); receptor tyrosine kinases (RTKs); ligand-gated ion channels (LGICs) |
+| Clue | Receptor | Early readout after ligand binding |
+| --- | --- | --- |
+| A | GPCR | More G protein with GTP bound |
+| B | RTK | More phosphate on receptor tyrosines |
+| C | LGIC | Ion movement through the pore |
 
-=== layout: section
+@speaker-notes
 
-# Intracellular Receptors
+Resume at 11:00 on this reveal. Re-read the three clues first. Ask why a voltage change by itself would be a poor test for an LGIC. The next case shows how a GPCR can cause ion movement later. Receptor dimerization can be another early RTK readout in this model.
 
 === layout: one-panel
 
-# *Hormones*
+# An Odor Opens an Ion Channel Later
 
 @body
 
-- In endocrine signaling, [*hormones*]{color=red underline=true} are [signaling molecules]{color=red} that travel to [distant target cells]{color=red} and regulate physiology and behavior.
-  - Hormones are needed for normal development in animals, plants, and fungi.
-- In vertebrates, [endocrine glands]{color=red} secrete hormones into the blood for transport to distant targets.
+An odorant stays outside an olfactory neuron and binds its GPCR. An enzyme inside the cell makes cAMP. The neuron has a cAMP-gated channel.
+
+If you measured G-protein activity, cAMP and ion flow, what would change first? Which molecule binds the channel?
+
+@speaker-notes
+
+Give 30 seconds for an individual sketch or list, with a minute to check predictions against the two following artwork slides. This is a simplified, typical mammalian olfactory neuron. Separate the GPCR first event from an ion channel farther along.
+
+=== layout: big-image
+
+@image
+
+![Olfactory pathway](assets/lect15c-cell_comm_2-reception/olfactory-pathway.drawn.svg)
+
+@caption
+
+*Olfactory pathway:* odorant receptors in the nasal cavity connect sensory input to signals that reach the brain.
+
+@citation
+
+Original vector illustration by the slide author.
+
+@speaker-notes
+
+Walk from the first action at an olfactory receptor on the cilia to signaling toward the olfactory bulb. Let students keep their notes for the cellular relay on the next slide.
+
+=== layout: big-image
+
+@image
+
+![Olfactory signal-transduction cascade](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.drawn.svg)
+
+@caption
+
+The G protein changes first. cAMP then rises and binds the channel. Ions enter and help depolarize the neuron.
+
+@citation
+
+Original pathway illustration by the slide author.
+
+@speaker-notes
+
+Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP, and the gated ion channel. This is one example of a GPCR pathway; the pathway's later steps make the smell information available to sensory neurons.
+
+=== layout: one-panel
+
+# *Order These GPCR Steps*
+
+@body
+
+From ligand binding to signal stop:
+
+1. GPCR binds G protein
+2. G protein binds secondary enzyme
+3. G protein dissociates from GPCR
+4. G protein exchanges GDP for GTP
+5. G protein hydrolyzes GTP to GDP
+6. Secondary enzyme is activated
+7. Secondary enzyme is deactivated
+8. Signal molecule binds GPCR
+9. Signal stops
+
+=== layout: one-panel
+
+# *Reveal: GPCR Sequence*
+
+@body
+
+1. Signal molecule binds GPCR
+2. GPCR binds G protein
+3. G protein exchanges GDP for GTP (on)
+4. G protein dissociates from GPCR
+5. G protein binds secondary enzyme
+6. Secondary enzyme is activated
+7. G protein hydrolyzes GTP to GDP (off)
+8. Secondary enzyme is deactivated
+9. Signal stops
+
+=== layout: one-panel
+
+# [*Key: Original List Numbers*]{color=red}
+
+@body
+
+Sequence: *8, 1, 4, 3, 2, 6, 5, 7, 9*
+
+Allow time between enzyme activation and GTP hydrolysis.
+
+{table-style=standard}
+| Switch | G-protein state |
+| --- | --- |
+| On | GDP exchanged for GTP |
+| Off | GTP hydrolyzed to GDP |
+
+=== layout: section
+
+# Study Figures and Practice for Reception
+
+@speaker-notes
+
+Stop the live receptor segment here. Use the four following sections for independent study. Have students pause on each odor structure problem before opening its illustrated answer.
+
+=== layout: reference
+
+# Find a Reception Example
+
+@body
+
+- *Hormone Structures and Context:* lipid signals and steroid pathways.
+- *Cell-Surface Receptor Details:* membrane states and what each receptor binds.
+- *Smell and Molecular Shape:* odor clues and their reveals.
+- *Receptor Practice:* predict what an intracellular receptor can do.
+
+=== layout: section
+
+# Hormone Structures and Context
 
 === layout: one-panel
 
@@ -109,14 +418,19 @@ OpenStax, _Biology 2e_, section 9.1.
 - Eicosanoids form when polyunsaturated fatty acids (PUFAs) are oxidized. Arachidonic acid and related eicosanoids have 20 carbon atoms.
 - Eicosanoids affect inflammation, allergy, fever, abortion and childbirth, pain, cell growth, and blood pressure.
 
-=== layout: one-panel
+=== layout: reference
 
+# Eicosanoid Structures
 
 @body
 
-![Five representative eicosanoid structures with compound names](assets/lect15c-cell_comm_2-reception/steroid-13-eicosanoids.drawn.svg)
+![Five representative eicosanoid structures with compound names](assets/lect15c-cell_comm_2-reception/recording/steroid-13-eicosanoids.drawn.svg)
 
 Eicosanoids are related lipid signals whose structures differ in ring and chain features.
+
+@citation
+
+Original BIOL 301 rendering from PubChem compound records using RDKit.
 
 === layout: one-panel
 
@@ -131,53 +445,33 @@ Eicosanoids are related lipid signals whose structures differ in ring and chain 
   - [Mineralocorticoids]{color=#00A933}\: help maintain blood volume and regulate electrolyte excretion
   - [Anabolic steroids]{color=#00A933}\: interact with androgen receptors and can increase muscle and bone synthesis
 
-=== layout: one-panel
+=== layout: reference
 
+# Steroid Structures
 
 @body
 
-![A cholesterol-derived steroid overview with four representative steroid structures](assets/lect15c-cell_comm_2-reception/steroid-15-overview.drawn.svg)
+![A cholesterol-derived steroid overview with four representative steroid structures](assets/lect15c-cell_comm_2-reception/recording/steroid-15-overview.drawn.svg)
 
 Cholesterol is a precursor for steroid hormones.
 
-=== layout: one-panel
+@citation
 
-# *Performance Enhancing Drugs*
+Original BIOL 301 rendering from PubChem compound records using RDKit.
 
-@body
+=== layout: reference
 
-- [Steroids]{color=#00A933} &#8211; Anabolic-androgenic steroids (AAS) include natural [testosterone]{color=#00A933} and synthetic androgens with similar effects.
-- [HGH]{color=#800080} &#8211; Human growth hormone is a peptide hormone that stimulates [growth, cell reproduction, and cell regeneration]{color=#800080}.
-- [EPO]{color=red} &#8211; Erythropoietin is a protein that stimulates [red blood cell production]{color=red} (erythropoiesis) in bone marrow.
-
-=== layout: one-panel
-
-# *Anabolic&#8211;Androgenic Steroids (AAS)*
+# Routes From Cholesterol
 
 @body
 
-- AAS are steroidal androgens, including natural [testosterone]{color=red} and similar synthetic compounds.
-  - [Anabolic]{color=red}: builds complex molecules. [Androgenic]{color=red}: develops male traits such as body hair, genital organs, and muscle mass.
-- Synthesized in the 1930s, AAS can stimulate muscle growth and appetite.
-- A historical estimate found that 2.9-4.0 million Americans aged 13-50 had used AAS.
-- Long-acting hormone replacement therapy (HRT) forms include testosterone cypionate (TC) and enanthate (TE).
+![A simplified steroidogenesis pathway from cholesterol to hormone classes](assets/lect15c-cell_comm_2-reception/recording/steroid-18-pathways.drawn.svg)
+
+Cholesterol becomes pregnenolone. This diagram follows selected multistep routes through progesterone to several steroid families. It omits intermediates and the alternative androgen route through DHEA.
 
 @citation
 
-[Pope et al. (2014)](https://pubmed.ncbi.nlm.nih.gov/24112239/).
-
-@speaker-notes
-
-This is a historical estimate, not a current prevalence figure. AAS interact with androgen receptors; receptor binding is a signaling event, while changes in muscle or bone are downstream outcomes.
-
-=== layout: one-panel
-
-
-@body
-
-![A simplified steroidogenesis pathway from cholesterol to hormone classes](assets/lect15c-cell_comm_2-reception/steroid-18-pathways.drawn.svg)
-
-Cholesterol is converted to pregnenolone before steroid synthesis branches into androgen and estrogen, glucocorticoid, and mineralocorticoid pathways. Enzyme steps and tissue context shape branch choice; CYP11A1 is in mitochondria, and many steroidogenic enzymes are in smooth ER.
+Original BIOL 301 rendering from PubChem records using RDKit. Pathways: [KEGG steroid hormone biosynthesis](https://www.kegg.jp/pathway/map00140).
 
 === layout: one-plus-two-panels
 
@@ -191,19 +485,19 @@ Cholesterol is converted to pregnenolone before steroid synthesis branches into 
 
 @top-right
 
-![The chemical structure of trenbolone acetate](assets/lect15c-cell_comm_2-reception/steroid-19-trenbolone-acetate.drawn.svg)
+![The chemical structure of trenbolone acetate](assets/lect15c-cell_comm_2-reception/recording/steroid-19-trenbolone-acetate.drawn.svg)
 
 @bottom-right
 
-- The "duchess" cocktail used in the Russian Sochi Olympic doping scheme included [oxandrolone]{color=red}, [metenolone]{color=red}, and [trenbolone]{color=red}.
+The same receptor can bind different steroid molecules. Binding and changes in muscle are different measurements.
 
 @citation
 
-[FDA](https://www.fda.gov/animal-veterinary/product-safety-information/steroid-hormone-implants-used-growth-food-producing-animals); [Wilson et al. (2002)](https://pubmed.ncbi.nlm.nih.gov/12441365/); [Chegeni et al. (2021)](https://pubmed.ncbi.nlm.nih.gov/33745011/); [McLaren, Part II, p. 44](https://www.wada-ama.org/sites/default/files/resources/files/mclaren_report_part_ii_2.pdf#page=44).
+Original BIOL 301 illustration from a PubChem record using RDKit. [FDA, steroid implants](https://www.fda.gov/animal-veterinary/product-safety-information/steroid-hormone-implants-used-growth-food-producing-animals).
 
 @speaker-notes
 
-The FDA documents trenbolone acetate use to promote cattle weight gain; McLaren documents the Sochi case and named substances. Ask what endpoint and study design would support a 5-10x potency comparison. Chegeni et al. report a small average change in self-reported aggression; this does not establish universal compound-specific effects or a causal "Tren Rage" syndrome. Trenbolone enanthate had historical misuse in bodybuilding and athletics; do not imply current market availability.
+Keep this as an optional example of receptor binding compared with an organism-level effect. A meaningful potency comparison needs a defined outcome and comparable conditions. See Wilson et al. for receptor binding, https://pubmed.ncbi.nlm.nih.gov/12441365/.
 
 === layout: two-panels
 
@@ -227,7 +521,7 @@ The FDA documents trenbolone acetate use to promote cattle weight gain; McLaren 
 
 @speaker-notes
 
-Connect the bodybuilding example to the prior AAS material through androgen-receptor signaling, then distinguish the signal from a measurable muscle outcome. Fast fibers are not all glycolytic: fast oxidative-glycolytic fibers also exist. The enanthate name and misuse history are retained in the notes on the preceding trenbolone slide. The schematic identifies protein synthesis as a measurable downstream outcome; it does not represent any named athlete.
+Connect androgen-receptor signaling to a measurable muscle outcome. The schematic uses protein synthesis as an example. It depicts a generic fiber. Fast oxidative-glycolytic fibers also exist.
 
 === layout: two-panels
 
@@ -280,86 +574,19 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 === layout: section
 
-# Steroid Hormones and the Cell
-
-=== layout: two-panels
-
-# *How Do Steroid Hormones Work in the Cell?*
-
-@left
-
-- Hormones affect distant cells by binding to [specific receptor proteins in the target cell]{color=red}, resulting in a change in cell function.
-
-@right
-
-![A steroid hormone crosses the membrane, binds its receptor, and enters the nucleus as a complex](assets/lect15c-cell_comm_2-reception/intracellular-receptor-overview.drawn.svg)
+# Cell-Surface Receptor Details
 
 === layout: one-panel
 
-# *Intracellular Receptors*
+# *Two Types of Receptors*
 
 @body
 
-- Some receptor proteins are inside target cells, in the cytosol or nucleus.
-- Small or hydrophobic chemical messengers can cross the plasma membrane and bind these receptors.
-  - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
-- An activated hormone-receptor complex can act as a [*transcription factor that turns on specific genes*]{underline=true}.
-
-=== layout: big-image
-
-@image
-
-![Hormone binding an intracellular receptor](assets/lect15c-cell_comm_2-reception/intracellular-receptor-binding.drawn.svg)
-
-@caption
-
-*Aldosterone binding:* aldosterone crosses the plasma membrane and binds its intracellular receptor.
-
-=== layout: big-image
-
-@image
-
-![Intracellular receptor regulates gene expression](assets/lect15c-cell_comm_2-reception/intracellular-receptor-response.drawn.svg)
-
-@caption
-
-*Intracellular receptor response:* the hormone-receptor complex influences transcription and protein production.
-
-=== layout: section
-
-# Cell Surface Receptors (Three Major Types)
-
-=== layout: one-panel
-
-# *Membrane Receptors*
-
-@body
-
-- Most water-soluble signaling molecules bind to specific sites on receptor proteins in [*the plasma membrane*]{underline=true}.
-- Three major types of membrane receptor are\:
-  - G-protein coupled receptors (GPCR)
-  - Receptor tyrosine kinases (RTK)
-  - Ligand-gated ion channels (LGIC)
-
-=== layout: big-image
-
-@image
-
-![Reception at a cell-surface receptor](assets/lect15c-cell_comm_2-reception/surface-reception.drawn.svg)
-
-@caption
-
-*Cell-surface reception:* a signal binds the receptor on the cell's extracellular side.
-
-=== layout: big-image
-
-@image
-
-![Reception and transduction](assets/lect15c-cell_comm_2-reception/surface-transduction.drawn.svg)
-
-@caption
-
-*Receptor activation:* the bound signal activates the receptor, beginning a chain of intracellular relay events.
+{table-style=standard}
+| Receptor location | Examples |
+| --- | --- |
+| Intracellular | Nuclear and cytoplasmic receptors |
+| Cell surface | G-protein-coupled receptors (GPCRs); receptor tyrosine kinases (RTKs); ligand-gated ion channels (LGICs) |
 
 === layout: big-image
 
@@ -369,70 +596,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @caption
 
-*Cell response:* the relay sequence connects receptor activation to a change in target-cell activity.
-
-=== layout: section
-
-# Example 1\: G-Protein-Coupled Receptors (GPCR)
-
-=== layout: two-panels
-
-# *Many Senses Involve GPCRs*
-
-@left
-
-- Many senses use GPCRs, so we will review how these receptors work.
-
-@right
-
-![A GPCR activates a G protein, adenylyl cyclase, and cAMP signaling](assets/lect15c-cell_comm_2-reception/gpcr-second-messenger.drawn.svg)
-
-=== layout: one-panel
-
-# *GPCR*
-
-@body
-
-- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that signals through a *G protein*.
-- The G protein acts as an on/off switch\: it is inactive when GDP is bound.
-
-=== layout: big-image
-
-@image
-
-![GPCR membrane structure](assets/lect15c-cell_comm_2-reception/gpcr-seven-transmembrane.drawn.svg)
-
-@caption
-
-*GPCR structure:* the receptor binds a signaling molecule outside the cell and interacts with G proteins inside.
-
-=== layout: big-image
-
-@image
-
-![Goodsell molecular rendering of agonist-bound beta2-adrenergic receptor and Gs from PDB 3SN6](assets/lect15c-cell_comm_2-reception/beta2-gs-3sn6.image.webp)
-
-@caption
-
-*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6):* agonist occupied, nucleotide-free Gs. The crystallization construct includes a lysozyme fusion and bound antibody fragment. Colors distinguish protein components; this is the whole complex, not an isolated receptor chain.
-
-@citation
-
-[RCSB PDB 3SN6](https://www.rcsb.org/structure/3SN6) (CC0 1.0); [Rasmussen et al., Nature 477:549-555 (2011)](https://doi.org/10.1038/nature10361); [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs) (CC BY 4.0).
-
-=== layout: big-image
-
-@image
-
-![GPCR activation cycle](assets/lect15c-cell_comm_2-reception/gpcr-cycle-summary.drawn.svg)
-
-@caption
-
-*GPCR activation cycle:* ligand binding promotes GDP-to-GTP exchange on the G protein, which separates from the receptor to activate an enzyme or ion channel before GTP hydrolysis returns it to the inactive state.
-
-@speaker-notes
-
-Follow the arrows across the four panels. The receptor is the switch for GDP-GTP exchange; the G protein is the next relay. The G protein's GTP hydrolysis provides a way to end the active interval.
+A response may follow after several relays. Track receptor activation and the target response as separate events.
 
 === layout: one-panel
 
@@ -441,26 +605,19 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 ![GDP-bound inactive and GTP-bound active G-protein states and their switching cycle](assets/lect15c-cell_comm_2-reception/g-protein-nucleotide-cycle.drawn.svg)
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Four stages of RTK activation](assets/lect15c-cell_comm_2-reception/rtk-activation-review.drawn.svg)
 
-![Examples of GPCR functions in smell, vision, hormones, heart, vessels, and neurons](assets/lect15c-cell_comm_2-reception/gpcr-functions.drawn.svg)
+@caption
+
+*RTK activation:* ligand binding leads to dimerization and tyrosine phosphorylation, which can start multiple cell responses.
 
 === layout: section
 
-# Smell
-
-=== layout: one-panel
-
-# *Olfaction*
-
-@body
-
-- Smell is also called olfaction.
-- Olfactory receptors in the upper nasal cavity detect many organic compounds. Each responds to specific chemicals dissolved in mucus.
-- Odorant binding triggers sensory signals to the olfactory bulb, then the brain. Bulb connections to the limbic system help explain smell-linked memories and emotions.
+# Smell and Molecular Shape
 
 === layout: big-image
 
@@ -488,13 +645,9 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 ![Illustrated almond, skunk, rose, and ginger clues](assets/lect15c-cell_comm_2-reception/odor-four-clues.webp)
 
+@citation
 
-
-
-
-
-
-
+BIOL 301 structure drawings and OpenAI-generated odor clues.
 
 === layout: one-panel
 
@@ -512,41 +665,9 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 ![Illustrated spearmint and caraway clues](assets/lect15c-cell_comm_2-reception/odor-mint-caraway-clues.webp)
 
-
-
-
-
-=== layout: big-image
-
-@image
-
-![Olfactory pathway](assets/lect15c-cell_comm_2-reception/olfactory-pathway.drawn.svg)
-
-@caption
-
-*Olfactory pathway:* odorant receptors in the nasal cavity connect sensory input to signals that reach the brain.
-
 @citation
 
-Original vector illustration by the slide author.
-
-=== layout: big-image
-
-@image
-
-![Olfactory signal-transduction cascade](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.drawn.svg)
-
-@caption
-
-*Olfactory signal cascade:* odorant binding activates a GPCR and its G protein, which then activates adenylate cyclase to produce cAMP; cAMP opens an ion channel, and ion movement helps trigger a sensory signal.
-
-@citation
-
-Original pathway illustration by the slide author.
-
-@speaker-notes
-
-Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP, and the gated ion channel. This is one example of a GPCR pathway; the pathway's later steps make the smell information available to sensory neurons.
+BIOL 301 structure drawings and OpenAI-generated odor clues.
 
 === layout: two-panels
 
@@ -574,218 +695,9 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 - 4D action-adventure family film
 - The film uses "Aromascope," with scratch-and-sniff cards that let viewers smell odors from the film.
 
-=== layout: one-panel
-
-# *Order These GPCR Steps*
-
-@body
-
-From ligand binding to signal stop:
-
-1. GPCR binds G protein
-2. G protein binds secondary enzyme
-3. G protein dissociates from GPCR
-4. G protein exchanges GDP for GTP
-5. G protein hydrolyzes GTP to GDP
-6. Secondary enzyme is activated
-7. Secondary enzyme is deactivated
-8. Signal molecule binds GPCR
-9. Signal stops
-
-=== layout: one-panel
-
-# *Reveal: GPCR Sequence*
-
-@body
-
-1. Signal molecule binds GPCR
-2. GPCR binds G protein
-3. G protein exchanges GDP for GTP (on)
-4. G protein dissociates from GPCR
-5. G protein binds secondary enzyme
-6. Secondary enzyme is activated
-7. G protein hydrolyzes GTP to GDP (off)
-8. Secondary enzyme is deactivated
-9. Signal stops
-
-=== layout: one-panel
-
-# [*Key: Original List Numbers*]{color=red}
-
-@body
-
-Sequence: *8, 1, 4, 3, 2, 6, 5, 7, 9*
-
-Allow time between enzyme activation and GTP hydrolysis.
-
-{table-style=standard}
-| Switch | G-protein state |
-| --- | --- |
-| On | GDP exchanged for GTP |
-| Off | GTP hydrolyzed to GDP |
-
-=== layout: one-panel
-
-# *Khan Academy*
-
-@body
-
-- GPCR
-  - [https\://www.youtube.com/watch?v=ZBSo\_GFN3qI](https://www.youtube.com/watch?v=ZBSo_GFN3qI)
-
 === layout: section
 
-# Example 2\: Receptor Tyrosine Kinases (RTK)
-
-=== layout: one-panel
-
-# *RTK*
-
-@body
-
-- *Receptor tyrosine kinases* are membrane receptors that phosphorylate tyrosines.
-- One receptor tyrosine kinase can trigger multiple signaling pathways.
-
-=== layout: big-image
-
-@image
-
-![Ligand binds RTK monomers](assets/lect15c-cell_comm_2-reception/rtk-ligand-binding.drawn.svg)
-
-@caption
-
-*RTK ligand binding:* the ligand binds the extracellular domain of each monomer, bringing the receptors together.
-
-=== layout: big-image
-
-@image
-
-![RTK dimerization](assets/lect15c-cell_comm_2-reception/rtk-dimerization.drawn.svg)
-
-@caption
-
-*RTK dimerization:* the two ligand-bound receptor monomers form a dimer.
-
-=== layout: big-image
-
-@image
-
-![RTK autophosphorylation](assets/lect15c-cell_comm_2-reception/rtk-autophosphorylation.drawn.svg)
-
-@caption
-
-*RTK autophosphorylation:* dimerization activates kinase regions, which transfer phosphate groups to tyrosines on the receptors.
-
-=== layout: big-image
-
-@image
-
-![Activated RTK recruits relay proteins](assets/lect15c-cell_comm_2-reception/rtk-relay-recruitment.drawn.svg)
-
-@caption
-
-*RTK relay recruitment:* phosphorylated sites on activated receptors recruit relay proteins that can start different pathways.
-
-=== layout: big-image
-
-@image
-
-![Four stages of RTK activation](assets/lect15c-cell_comm_2-reception/rtk-activation-review.drawn.svg)
-
-@caption
-
-*RTK activation:* ligand binding leads to dimerization and tyrosine phosphorylation, which can start multiple cell responses.
-
-=== layout: section
-
-# Example 3\: Ligand-Gated Ion Channels
-
-=== layout: one-panel
-
-# *LGIC*
-
-@body
-
-- A *ligand-gated ion channel* changes shape when a ligand binds.
-- The shape change opens the channel, allowing specific ions, such as Na^+^ or Ca^2+^, to cross the membrane.
-
-=== layout: big-image
-
-@image
-
-![Ligand-gated channel closed](assets/lect15c-cell_comm_2-reception/lgic-closed-state.drawn.svg)
-
-@caption
-
-*LGIC closed state:* without ligand binding, the ligand-gated ion channel remains closed.
-
-=== layout: big-image
-
-@image
-
-![Ligand opens an ion channel](assets/lect15c-cell_comm_2-reception/lgic-open-state.drawn.svg)
-
-@caption
-
-*LGIC open state:* ligand binding opens the channel and permits selected ions to cross the membrane.
-
-=== layout: big-image
-
-@image
-
-![Ligand-gated ion channel resets](assets/lect15c-cell_comm_2-reception/lgic-reset-state.drawn.svg)
-
-@caption
-
-*LGIC reset:* after signaling, the channel closes and can be activated again later.
-
-=== layout: one-panel
-
-# Predict the Receptor's First Move
-
-@body
-
-- Match clues to receptors in the bank: LGIC / GPCR / RTK (90 seconds).
-- Predict one measurable event; underline one clue.
-- A: A nearby relay protein releases GDP.
-- B: Ligand binding brings two receptors together.
-- C: Ligand binding opens a membrane pore.
-- Compare with a partner; revise one answer (60 seconds).
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Give students 90 seconds to write a three-part match and a measurable prediction. Ask them to underline the clue that supports one choice. Then have pairs compare and revise one answer in another 60 seconds. Do not reveal the key before the pair discussion.
-
-=== layout: one-panel
-
-# *Feedback: Match the Activation Event*
-
-@body
-
-{table-style=standard}
-| Clue | Receptor | Observable first event |
-| --- | --- | --- |
-| A | GPCR | G protein binds GTP |
-| B | RTK | Receptors dimerize; tyrosines are phosphorylated |
-| C | LGIC | Channel opens; selected ions cross |
-
-@speaker-notes
-
-Ask which observation would distinguish two of the receptor classes in a cell sample. A receptor's location alone cannot distinguish the three surface classes; their activation mechanisms do.
-
-=== layout: one-panel
-
-# *What Are the Similarities Among the Following?*
-
-@body
-
-- G protein-coupled receptors (GPCR)
-- receptor tyrosine kinases (RTK)
-- Ligand-gated ion channel (LGIC) receptors
+# Receptor Practice
 
 === layout: multiple-choice
 
@@ -801,41 +713,15 @@ What can a steroid-receptor complex do?
 
 @answer
 
-[Answer\: D]{color=red}
-
-=== layout: section
-
-# Summary
+[Answer\: D]{color=red}.
 
 === layout: one-panel
 
-# *Receptor Location Predicts the First Step*
+# *Khan Academy*
 
 @body
 
-- Hydrophobic ligands can cross the plasma membrane and bind intracellular receptors.
-  - The activated complex can regulate gene transcription.
-- Water-soluble ligands can bind cell-surface receptors.
-  - GPCRs activate G proteins, RTKs dimerize and phosphorylate tyrosines, and LGICs open ion channels.
-- Receptor binding is specific: a target cell responds only when it has a receptor that binds the ligand.
-
-@citation
-
-OpenStax, *Biology 2e*, sec. 9.1, "Signaling Molecules and Cellular Receptors" (2018, CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Return to the three-stage signaling model. Reception is ligand binding; the receptor class predicts the first transduction event. Cell response follows downstream and depends on the target cell.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Receptor location and ligand properties constrain how a signal enters a target cell.
-- GPCRs, RTKs, and LGICs begin cell-surface signaling in different ways.
-- A prediction should name an observable first event, such as GTP exchange, receptor phosphorylation, or ion flow.
+[Khan Academy, GPCR video](https://www.youtube.com/watch?v=ZBSo_GFN3qI)
 
 === layout: theend
 

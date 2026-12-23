@@ -29,85 +29,31 @@ By the end of this lecture, you should be able to:
 
 OpenStax, _Biology 2e_, section 3.5.
 
+=== layout: two-panels
+
+# Two Samples, One Shared Clue
+
+@left
+
+![Phospholipid schematic showing a phosphate-containing head, glycerol, and two fatty-acid tails](../../LECT04/djot/assets/lect04d-lipid/phospholipid-structure-course.drawn.svg)
+
+@right
+
+![Nucleotide components: phosphate, sugar, and nitrogenous base](assets/lect05c-nucleic/openstax-3-31.jpg)
+
+Both pictures contain phosphate. A label says both are nucleic acids. What other parts would you check? Write or type a prediction; revisit it as evidence accumulates.
+
+@citation
+
+Nucleotide diagram: OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Allow 30 seconds for an initial guess. Do not settle the claim yet: the left picture was seen in the lipid lecture. Look for tails versus a base and sugar. We will return to the label after examining nucleotide parts and again with four classes in 05D.
+
 === layout: section
 
-# Nucleic Acids Carry Information
-
-=== layout: one-panel
-
-# The Roles Of Nucleic Acids
-
-@body
-
-- Nucleic acids come in two types:
-  - *Deoxyribonucleic acid (DNA)*
-  - *Ribonucleic acid (RNA)*
-- DNA contains the directions for making a copy of itself.
-- DNA directs the synthesis of messenger RNA (mRNA). Through mRNA, DNA directs protein synthesis.
-- This flow of information is called *gene expression*.
-
-=== layout: one-panel
-
-# Central Dogma
-
-@body
-
-![Central dogma diagram showing DNA replication, transcription, and translation](assets/lect05c-nucleic/central-dogma.drawn.svg)
-
-DNA is copied, then its information is read as RNA and protein.
-
-=== layout: two-panels
-
-# Step 1: A Gene Directs RNA Synthesis
-
-@left
-
-![DNA in a eukaryotic nucleus and an mRNA transcript being produced](assets/lect05c-nucleic/transcription-nucleus.drawn.svg)
-
-@right
-
-- DNA stays in the *nucleus*.
-- *1. Transcription* makes *mRNA* from a gene.
-- The mRNA then moves to the cytoplasm, where it directs protein synthesis.
-
-=== layout: two-panels
-
-# Step 2: mRNA Moves To The Cytoplasm
-
-@left
-
-![mRNA moving through the nuclear envelope into the cytoplasm](assets/lect05c-nucleic/mrna-export.drawn.svg)
-
-@right
-
-- *1. Transcription* makes mRNA in the nucleus.
-- *2. Movement* carries mRNA into the *cytoplasm*.
-- DNA stays in the nucleus as the message travels.
-
-=== layout: two-panels
-
-# Step 3: mRNA Directs Protein Synthesis
-
-@left
-
-![mRNA at a ribosome as a polypeptide is assembled from amino acids](assets/lect05c-nucleic/translation-ribosome.drawn.svg)
-
-@right
-
-- DNA stays in the nucleus.
-- *1. Transcription* makes mRNA in the nucleus.
-- *2. Movement* carries the mRNA to a ribosome in the cytoplasm.
-- *3. Protein synthesis* joins amino acids to make a polypeptide.
-
-=== layout: one-panel
-
-# Gene Expression Moves Information
-
-@body
-
-- Each protein-coding gene in DNA directs the synthesis of a messenger RNA (mRNA).
-- mRNA guides the cell's protein-synthesizing machinery to make a polypeptide.
-- Information flows as *DNA -> RNA -> protein*.
+# What Makes A Nucleotide?
 
 === layout: one-panel
 
@@ -119,7 +65,7 @@ DNA is copied, then its information is read as RNA and protein.
 - Each nucleotide has a nitrogenous base, pentose sugar, and one or more phosphate groups.
 - A base and sugar without phosphate form a *nucleoside*.
 
-=== layout: one-panel
+=== layout: reference
 
 # Nucleic Terminology
 
@@ -182,6 +128,8 @@ Take the first responses before inviting pairs to discuss. Listen for ring-count
 
 Common error: calling a base + sugar a nucleotide. Add phosphate to make it one.
 
+Return to the opening label: phosphate occurs in both pictures. The nucleotide has a base and sugar; the phospholipid has glycerol and two fatty-acid tails. Phosphate alone does not identify a nucleic acid.
+
 === layout: two-panels
 
 # Ribose Is A Pentose Sugar
@@ -219,7 +167,7 @@ How does RNA differ from DNA?
 
 @left
 
-![RDKit molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/five-bases-rdkit.drawn.svg)
+![RDKit molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/five-bases-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -229,7 +177,7 @@ How does RNA differ from DNA?
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -237,7 +185,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![RDKit molecular structures of adenine and guanine, the two purine bases](assets/lect05c-nucleic/purines-rdkit.drawn.svg)
+![RDKit molecular structures of adenine and guanine, the two purine bases](assets/lect05c-nucleic/purines-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -245,7 +193,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -253,7 +201,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![RDKit molecular structures of cytosine, thymine, and uracil, the three pyrimidine bases](assets/lect05c-nucleic/pyrimidines-rdkit.drawn.svg)
+![RDKit molecular structures of cytosine, thymine, and uracil, the three pyrimidine bases](assets/lect05c-nucleic/pyrimidines-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -261,7 +209,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -431,6 +379,31 @@ Complementary bases attach to sugars at the 1' carbon.
 - The strands run in opposite 5' to 3' directions. This arrangement is called *antiparallel*.
 - One DNA molecule can contain many genes.
 
+=== layout: one-panel
+
+# Predict A Partner Strand
+
+@body
+
+One DNA strand reads *5'-A T G C-3'*. In DNA, A pairs with T and G pairs with C.
+
+Write or type the complementary strand below it, including both end labels. Work alone for 30 seconds; compare for 30 seconds and revise.
+
+@speaker-notes
+
+Pause before the next slide for recording. Listen for a correct sequence written in the wrong orientation. The base pairs determine the partner sequence; antiparallel orientation determines where its ends go.
+
+=== layout: one-panel
+
+# Feedback: Read Both Directions
+
+@body
+
+- Given strand: *5'-A T G C-3'*
+- Partner strand: *3'-T A C G-5'*
+
+Each base pairs with its complement. The strands run in opposite directions, so the partner's 3' end is opposite the given strand's 5' end.
+
 === layout: two-panels
 
 # Antiparallel Means Opposite Directions
@@ -467,6 +440,82 @@ Complementary bases attach to sugars at the 1' carbon.
 - *DNA:* the strands run in opposite 5' to 3' directions. Hydrogen bonds join complementary bases.
 - *Transfer RNA:* hydrogen bonds join paired regions, while the sugar-phosphate backbone remains visible.
 
+=== layout: one-panel
+
+# The Roles Of Nucleic Acids
+
+@body
+
+- Nucleic acids come in two types:
+  - *Deoxyribonucleic acid (DNA)*
+  - *Ribonucleic acid (RNA)*
+- DNA contains the directions for making a copy of itself.
+- DNA directs the synthesis of messenger RNA (mRNA). Through mRNA, DNA directs protein synthesis.
+- This flow of information is called *gene expression*.
+
+=== layout: one-panel
+
+# Central Dogma
+
+@body
+
+![Central dogma diagram showing DNA replication, transcription, and translation](assets/lect05c-nucleic/central-dogma.drawn.svg)
+
+DNA is copied, then its information is read as RNA and protein.
+
+=== layout: two-panels
+
+# Step 1: A Gene Directs RNA Synthesis
+
+@left
+
+![DNA in a eukaryotic nucleus and an mRNA transcript being produced](assets/lect05c-nucleic/transcription-nucleus.drawn.svg)
+
+@right
+
+- In this eukaryotic cell, nuclear DNA stays in the *nucleus*.
+- *1. Transcription* makes *mRNA* from a gene.
+- The mRNA then moves to the cytoplasm, where it directs protein synthesis.
+
+=== layout: two-panels
+
+# Step 2: mRNA Moves To The Cytoplasm
+
+@left
+
+![mRNA moving through the nuclear envelope into the cytoplasm](assets/lect05c-nucleic/mrna-export.drawn.svg)
+
+@right
+
+- *1. Transcription* makes mRNA in the nucleus.
+- *2. Movement* carries mRNA into the *cytoplasm*.
+- Nuclear DNA stays in the nucleus as the message travels.
+
+=== layout: two-panels
+
+# Step 3: mRNA Directs Protein Synthesis
+
+@left
+
+![mRNA at a ribosome as a polypeptide is assembled from amino acids](assets/lect05c-nucleic/translation-ribosome.drawn.svg)
+
+@right
+
+- In this eukaryotic cell, nuclear DNA stays in the nucleus.
+- *1. Transcription* makes mRNA in the nucleus.
+- *2. Movement* carries the mRNA to a ribosome in the cytoplasm.
+- *3. Protein synthesis* joins amino acids to make a polypeptide.
+
+=== layout: reference
+
+# Gene Expression Moves Information
+
+@body
+
+- Each protein-coding gene in DNA directs the synthesis of a messenger RNA (mRNA).
+- mRNA guides the cell's protein-synthesizing machinery to make a polypeptide.
+- Information flows as *DNA -> RNA -> protein*.
+
 === layout: section
 
 # Summary
@@ -495,6 +544,14 @@ Both are nucleotide polymers with sugar-phosphate backbones joined by phosphodie
 - A nucleoside is base + sugar; a nucleotide adds phosphate.
 - Nucleotides connect through phosphodiester linkages to form a sugar-phosphate backbone with 5' and 3' ends.
 - DNA uses deoxyribose and T; RNA uses ribose and U. DNA stores information and directs RNA synthesis.
+
+=== layout: reference
+
+# Textbook Credit
+
+@body
+
+OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), Chapter 3. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: theend
 

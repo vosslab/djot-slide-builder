@@ -91,7 +91,7 @@
 - Further external evidence figures: slide 31, CNX/OpenStax Microbiology cilia SEM,
   [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_17_02_Cilia.jpg), CC BY 4.0, with
   the 5 um bar; and Haycraft et al. (2005), _PLoS Genetics_, [article](https://doi.org/10.1371/journal.pgen.0010053),
-  CC BY 4.0, TEM panels A-C with no visible scale bar. Slide 33, Darren J. Obbard,
+  Creative Commons Public Domain declaration (publisher, checked 2026-12-23), cropped [Figure 1A-C](https://doi.org/10.1371/journal.pgen.0010053.g001), TEM panels with no visible scale bar. Slide 33, Darren J. Obbard,
   _Drosophila melanogaster_, [source](https://obbard.bio.ed.ac.uk/photo_gallery/Drosophila_melanogaster.html),
   CC BY-NC 4.0; NC applies, and this rendition has no calibrated scale. Slides 35-36, Cardona et al.
   (2010), fig. 2A/B, [figure](https://doi.org/10.1371/journal.pbio.1000502.g002), CC BY 2.5; panels
@@ -184,3 +184,18 @@
   course-created chloroplast DNA/thylakoid schematic for the distinction between genome and
   membrane function. Slides 91 and 96 use the active course-created animal-cell map. Speaker notes
   provide feedback for the Golgi-disruption inference and final mitochondrion/lysosome comparison.
+
+### December 2026 course redesign placement notes
+
+The existing CNX/OpenStax cilia SEM and cropped Haycraft et al. TEM are now on separate,
+larger slides. Their pixels and source conditions are unchanged: the SEM retains its 5 µm bar;
+the TEM has no visible scale bar. They are separate specimens, not a matched pair. The original
+three-path imaging diagram is retained; inspect its labels at presentation size.
+
+The `large-subunit-50s.webp` image is a **course-rendered** view of PDB 1FFK assembly 1, not
+itself a deposited PDB image. Ban et al.'s PDB coordinate input is CC0 1.0; the local rendering
+is course artwork. The contemporaneous production record is
+`_temp/biol301_refresh/public/full/06D/notes.md`, slide 31; 22B uses the same asset digest.
+Preserve the distinction in both decks. The local El Fatimy polysome crop remains soft; its
+50 nm bar and original image are retained, and a higher-resolution or clearer evidence image
+requires separate verification before substitution.

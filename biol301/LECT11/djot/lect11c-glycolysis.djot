@@ -30,11 +30,41 @@ Set up AV.
 
 OpenStax, _Biology 2e_, sections 7.1-7.2.
 
+=== layout: one-panel
+
+# One Glucose, Two Branches
+
+@body
+
+One 6-carbon glucose becomes two 3-carbon GAP molecules. The cell spends 2 ATP before the split. Each GAP later yields 2 ATP and 1 NADH.
+
+- For one glucose, how many ATP are formed? What is the net gain?
+- Write your ledger (1 minute). Compare or revise solo (1 minute).
+
+@speaker-notes
+
+Collect predictions and return after the pathway. Two branches form 4 ATP total; subtract the 2 invested for 2 net. Each branch makes 1 NADH; 2 NADH carry electrons away. The carbon ends in two 3-carbon pyruvate molecules. Heat is energy transfer, not a destination for carbon.
+
+=== layout: one-panel
+
+# Follow Carbon, Electrons, and ATP
+
+@body
+
+| Per glucose | Investment and split | Payoff |
+| --- | --- | --- |
+| Carbon | 6 C becomes two 3 C GAP | Two 3 C pyruvate |
+| Electron carriers | NAD+ enters later | 2 NADH formed |
+| ATP | 2 used | 4 formed; 2 net |
+
+We will build this ledger and test it with three glucose molecules.
+
 === layout: section
 
 # Preview of Cellular Respiration
 
 === layout: one-panel
+hidden: true
 
 # *Cellular Respiration*
 
@@ -73,9 +103,10 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.org.
+A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
+hidden: true
 @body
 
 ![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
@@ -85,6 +116,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
+hidden: true
 @body
 
 ![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
@@ -219,7 +251,7 @@ Reveal: Na loses an electron and becomes Na^+^; Cl gains an electron and becomes
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at openstax.org.
+K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -262,7 +294,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at openstax.org.
+K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -281,7 +313,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at openstax.org.
+K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -303,7 +335,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Ryan, Rao & Fletcher. Access for free at openstax.org.
+K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -422,11 +454,11 @@ Two FAD molecules form two FADH~2~ molecules, accepting four protons overall. Th
 
 @body
 
-![Electron carriers feed electrons into the mitochondrial transport chain, which builds a proton gradient used to make ATP](assets/lect11c-glycolysis/openstax-electron-transport.png)
+![Electron carriers feed electrons into the mitochondrial transport chain, which builds a proton gradient used to make ATP](assets/lect11c-glycolysis/openstax-figure-7.14-current-source.png)
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+A. Rao, K. Ryan, S. Fletcher, and A. Tag, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -448,9 +480,10 @@ Name the molecule passed from each stage to the next.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.org.
+A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
+hidden: true
 @body
 
 ![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
@@ -460,6 +493,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
+hidden: true
 @body
 
 ![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
@@ -475,7 +509,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.org.
+A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 @body
@@ -571,6 +605,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 - Xylose isomerase, also called glucose isomerase, converts glucose to a mixture containing about 42% fructose and over 50% glucose.
 
 === layout: one-panel
+hidden: true
 
 # Glucose Isomerase in Industry
 
@@ -694,10 +729,12 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 Glyceraldehyde-3-phosphate dehydrogenase is also called GAPDH. It is a protein example used in the BIOL 301 semester-long sequencing project.
 
 === layout: section
+hidden: true
 
 # Interesting aside to this reaction (for biochem class)
 
 === layout: one-panel
+hidden: true
 
 # *Intermediate\: Oxidation then Dehydration*
 
@@ -710,6 +747,7 @@ Glyceraldehyde-3-phosphate dehydrogenase is also called GAPDH. It is a protein e
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
+hidden: true
 
 # *Going to Get Stuck!*
 
@@ -718,6 +756,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 ![Reaction free energy rises over activation barriers and ends below the reactants, for an overall negative delta G](assets/lect11c-glycolysis/gap-energy-profile.drawn.svg)
 
 === layout: one-panel
+hidden: true
 
 
 @body
@@ -859,7 +898,7 @@ During glycolysis, for each mole of glucose oxidized to pyruvate
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.org.
+A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -875,7 +914,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao & Ryan. Access for free at openstax.
 | Overall totals | 2 | 4 | 2 | 2 |
 
 - Net ATP gain: 4 formed - 2 used = 2 ATP.
-- Net carbon products: glucose &#8594; 2 pyruvate + 2 H~2~O.
+- Carbon: glucose &#8594; 2 pyruvate. Water is also formed.
 - Carrier balance: 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^.
 
 === layout: one-panel
@@ -908,6 +947,26 @@ Subtract ATP used from ATP formed: 12 - 6 = 6 net ATP. Do not add the investment
 @speaker-notes
 
 Have students revise their first line. Then connect the six NADH to oxidation of two glyceraldehyde-3-phosphate molecules per glucose during the payoff phase.
+
+=== layout: one-panel
+
+# What If One Branch Is Missing?
+
+@body
+
+A model starts with one glucose and spends 2 ATP. Only one of its two GAP branches completes the payoff reactions. Assume that branch produces 2 ATP, 1 NADH, and 1 pyruvate; the other GAP remains unprocessed.
+
+- What are the net ATP and carbon products in this model?
+- Write a prediction (1 minute); compare or revise solo (1 minute).
+
+=> appear
+
+- 2 ATP formed - 2 used = 0 net ATP; 1 NADH forms.
+- One 3-carbon pyruvate and one 3-carbon GAP retain all 6 carbons.
+
+@speaker-notes
+
+This is a bookkeeping model, not a claim that cells normally stop exactly one branch. Ask where the remaining three carbons went before revealing the answer.
 
 === layout: section
 

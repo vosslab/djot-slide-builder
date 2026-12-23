@@ -28,7 +28,31 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 6.5.
 
+=== layout: two-panels
+
+# *Where is the cat dark and light?*
+
+@left
+
+![A pale Siamese cat has a dark face, ears, forelimb, and tail](assets/lect11b-enzymes/siames-gata-anuprieto-original.jpg)
+
+Cooler body regions develop darker coat color.
+
+@right
+
+- Why are the cooler regions darker? Write a possible enzyme explanation.
+- Think 1 minute; compare or revise solo for 1 minute.
+
+@citation
+
+AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg
+
+@speaker-notes
+
+Accept a prediction first. Ask what evidence would connect temperature, enzyme activity, and pigment rather than treating the photograph alone as proof.
+
 === layout: one-panel
+hidden: true
 
 # OpenStax Chapter 6 Goals
 
@@ -48,6 +72,62 @@ OpenStax, _Biology 2e_, section 6.5.
 @caption
 
 Part 2: Enzymes
+
+=== layout: two-panels
+
+# *Diagnose The Inhibitor*
+
+@left
+
+![A maltose-shaped substrate approaches a matching active-site pocket](assets/lect11b-enzymes/substrate-approaches.drawn.svg)
+
+@right
+
+Model assay: same enzyme, pH, and temperature; fixed X when present. Rate: µmol product/min.
+
+{table-style=standard}
+| Substrate concentration | No X | With X |
+| --- | --- | --- |
+| 1 mM | 60 | 30 |
+| 10 mM | 90 | 90 |
+
+- Write a claim (1 min). Compare or revise solo (1 min).
+- Explain the high-substrate result.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask for a written claim before discussion. Interpret the supplied pattern; do not infer a binding site from rate data alone.
+
+=== layout: big-image
+
+@image
+
+![A pink molecule occupies the enzyme active-site pocket](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
+
+@caption
+
+*Feedback:* X halves the low-substrate rate (60 to 30), but not the high-substrate rate (90). This pattern is consistent with competitive inhibition.
+
+@speaker-notes
+
+Ask students to revise their claim, separating what the rate data show from the binding-site evidence still needed.
+
+=== layout: one-panel
+
+# What Would Locate X?
+
+@body
+
+- The rates fit a competitive pattern. Where does X bind?
+- Name a separate binding experiment that could test the active-site model.
+
+@speaker-notes
+
+The table does not locate X. A binding or structural assay comparing X with substrate at the active site could test the model; agreement with the rate pattern alone is not proof.
 
 === layout: section
 
@@ -145,10 +225,12 @@ Does converting one C~4~H~10~ isomer into the other require a reaction?
 - Reactants and products can be molecules, ions, or elements.
 
 === layout: section
+hidden: true
 
 # What is the difference between a reagent and a reactant?
 
 === layout: one-panel
+hidden: true
 
 # *Chemistry Definitions*
 
@@ -226,6 +308,7 @@ Where does maltose bind? What products leave? What can the enzyme do next?
 Maltose binds at maltase's active site and is hydrolyzed into glucose products. The maltase is released unchanged and can bind another maltose molecule.
 
 === layout: one-panel
+hidden: true
 
 # *Chemistry Definitions*
 
@@ -243,6 +326,7 @@ Maltose binds at maltase's active site and is hydrolyzed into glucose products. 
 A reagent can be a reactant, catalyst, or solvent. A reactant is consumed; a catalyst is regenerated overall. A transition state is not a stable intermediate. Here, maltase releases the products formed from its substrate.
 
 === layout: one-panel
+hidden: true
 
 # *Biochemistry Definitions*
 
@@ -509,10 +593,11 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @body
 
-- Enzyme activity is also influenced by temperature, which can affect the rate and specificity of catalysis
-- Each enzyme has an optimum temperature range at which it functions best
-- Low temperatures can reduce enzyme activity, while high temperatures can denature enzymes, leading to loss of activity
-- Some enzymes are adapted to function at extreme temperatures, such as thermophiles or psychrophiles
+- Temperature changes reaction rate and can damage enzymes.
+- Warming may speed catalysis while the enzyme remains intact.
+- High heat can denature the enzyme and reduce activity.
+- The measured optimum depends on the enzyme and assay.
+- Organisms in hot and cold habitats have enzymes adapted to their conditions.
 
 === layout: big-image
 
@@ -558,27 +643,13 @@ Heat unfolds proteins; recovery varies. Some proteins refold, while cooked egg a
 
 # Effects on Enzymes
 
-=== layout: two-panels
-
-# *Where is the cat dark and light?*
-
-@left
-
-![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/point-coloration.drawn.svg)
-
-Cooler body regions develop darker coat color.
-
-@right
-
-- How can we explain this coat color using enzymes?
-
 === layout: two-over-one-panels
 
 # *Where is the cat dark and light?*
 
 @top-left
 
-![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/point-coloration.drawn.svg)
+![A pale Siamese cat has a dark face, ears, forelimb, and tail](assets/lect11b-enzymes/siames-gata-anuprieto-original.jpg)
 
 @top-right
 
@@ -586,8 +657,17 @@ Cooler body regions develop darker coat color.
 
 @bottom
 
-- Point coloration in cats is a form of partial albinism resulting from a mutation in tyrosinase, an enzyme involved with melanin production.
-- The mutated enzyme is thermolabile; it fails to work at normal body temperatures, but becomes active in cooler areas of the skin.
+- Point coloration involves a tyrosinase variant in melanin production.
+- This variant has less activity in warmer skin than in cooler skin.
+- Test the mechanism with an enzyme assay at different temperatures.
+
+@citation
+
+AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg
+
+@speaker-notes
+
+Return to the opening predictions. Point coloration is a form of partial albinism. An assay would link activity to temperature; the coat alone does not establish the mechanism. The graph illustrates an enzyme response, not measured cat tyrosinase data.
 
 === layout: section
 
@@ -639,6 +719,7 @@ Cooler body regions develop darker coat color.
 Full forms and source details: B1, thiamine pyrophosphate (TPP), thiamine triphosphate (ThTP), and adenosine thiamine triphosphate (AThTP); B2, flavin adenine dinucleotide (FAD) and flavin mononucleotide (FMN); B3, nicotinamide adenine dinucleotide (NAD) and nicotinamide adenine dinucleotide phosphate (NADP); B5, coenzyme A (CoA); B6, pyridoxal phosphate (PLP) and pyridoxamine phosphate (PMP); B9, tetrahydrofolate (THF); B12, methyl-, cyano-, and hydroxocobalamin, including methylcobalamin (MeB12) and adenosylcobalamin (adoB12). The listed functions are aldehyde transfer, electron transport, acyl transfer, amine transfer, CO2 transfer, carbon transfer, and methyl transfer/cyanide removal, respectively.
 
 === layout: one-panel
+hidden: true
 
 # Supplement Facts: B-Complex Example
 
@@ -689,49 +770,6 @@ Example Supplement Facts values per tablet; 150 servings per container. The sour
 - Binding away from the active site is one clue; it does not by itself establish a strict kinetic definition of noncompetitive inhibition.
 
 Which inhibitor competes with substrate at the active site?
-
-=== layout: two-panels
-
-# *Diagnose The Inhibitor*
-
-@left
-
-![A maltose-shaped substrate approaches a matching active-site pocket](assets/lect11b-enzymes/substrate-approaches.drawn.svg)
-
-@right
-
-Rate in product/min
-
-{table-style=standard}
-| Substrate | No X | With X |
-| --- | --- | --- |
-| Low | 60 | 30 |
-| High | 90 | 90 |
-
-- Individual (1 minute): Compare both rate pairs and write a claim before discussion.
-- Pair or revise solo (1 minute): Explain the high-substrate result.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Ask for a written claim before discussion. Interpret the supplied pattern; do not infer a binding site from rate data alone.
-
-=== layout: big-image
-
-@image
-
-![A pink molecule occupies the enzyme active-site pocket](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
-
-@caption
-
-*Feedback:* X halves the low-substrate rate (60 to 30), but not the high-substrate rate (90). This pattern is consistent with competitive inhibition.
-
-@speaker-notes
-
-Ask students to revise their claim, separating what the rate data show from the binding-site evidence still needed.
 
 === layout: one-panel
 
@@ -971,7 +1009,7 @@ The pathway diagram shows how end-product feedback limits further production of 
 
 @citation
 
-Rao et al., OpenStax, _Biology 2e_, figure 6.21. CC BY-NC-SA 4.0. https://openstax.org/books/biology-2e/pages/6-5-enzymes
+A. Rao, K. Ryan, A. Tag, J. Hawkins, and S. Fletcher, Texas A&M; OpenStax, _Biology 2e_, CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: section
 

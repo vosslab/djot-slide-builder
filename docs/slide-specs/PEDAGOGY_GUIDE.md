@@ -62,6 +62,19 @@ instructor's voice. For figures, reuse the source or reconstruct supported relat
 [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md); use a labeled placeholder when facts or geometry cannot
 be supported. Diagram reconstruction is not categorically forbidden.
 
+### Refresh BIOL 301
+
+The instructor enjoys natural science and discovery of nature's laws and balances that interest
+with students' interest in human health. Give both room in the course. Use OpenStax Biology 2e
+and Campbell as benchmarks for coverage and level, while developing a fresh treatment in his
+voice. His stated preferences and potential local sources are in
+[../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md).
+
+Editorial suggestions for activities include asking students to predict why regular ice floats
+while deuterated ice sinks in the same glass, or connecting a proton gradient and energy laws to
+brown fat. Check the scientific details and choose examples that fit the lesson and course level.
+These are possible approaches, with no required sequence or quota.
+
 ## Give each deck a structure
 
 ### Orient and close the deck

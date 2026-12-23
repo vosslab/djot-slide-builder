@@ -41,6 +41,35 @@ OpenStax, _Biology 2e_, sections 4.3 and 4.4.
 
 === layout: one-panel
 
+# Two Protein Destinations
+
+@body
+
+A cell makes a digestive enzyme for a lysosome and a different enzyme for secretion outside the cell. Both enter the rough ER and travel in vesicles to the Golgi, where cargo is sorted.
+
+Draw or type the shared route and mark where the destinations diverge. Give each enzyme its destination. Work alone for 60 seconds, then compare or self-check for 60 seconds and revise.
+
+@speaker-notes
+
+Ask what both cargoes share and what differs. The given information locates sorting at the Golgi; students can identify the two destinations before knowing detailed targeting signals. Do not imply the enzymes pass through the cytosol between compartments.
+
+=== layout: one-panel
+
+# Feedback: Follow the Cargo
+
+@body
+
+Bound ribosome / rough ER -> transport vesicle -> Golgi *_cis_* face -> *_trans_* face -> sorted vesicle.
+
+- Secreted enzyme: vesicle fuses with the plasma membrane, releasing cargo outside.
+- Lysosomal enzyme: sorted onward to a lysosome, a digestive compartment.
+
+@speaker-notes
+
+Both start on the shared ER-to-Golgi route; sorting gives them distinct destinations. Students can revise the route after the diagrams. Specific targeting signals and intermediate endosomal steps are beyond this introductory map. Return to this shared outline in 22B and 25B.
+
+=== layout: one-panel
+
 # *Organelles*
 
 @body
@@ -378,6 +407,8 @@ Original course SVG illustration.
 
 ![Polyribosomes on RNA strands in a TEM; 50 nm scale bar retained.](assets/lect06d-cells_3-organelles/ccorg30-polysomes.png)
 
+Multiple ribosomes can translate the same mRNA at once; each makes a polypeptide.
+
 @citation
 
 R. El Fatimy et al., PLOS Genet. (2016), Fig. 3B, CC BY. https://doi.org/10.1371/journal.pgen.1006192.g003
@@ -397,7 +428,7 @@ R. El Fatimy et al., PLOS Genet. (2016), Fig. 3B, CC BY. https://doi.org/10.1371
 
 @citation
 
-Ban et al., _Science_ (2000), PDB 1FFK; wwPDB CC0 1.0. https://www.rcsb.org/structure/1FFK
+Course-created rendering of PDB 1FFK; coordinates: Ban et al., _Science_ (2000), wwPDB CC0 1.0. https://www.rcsb.org/structure/1FFK
 
 
 === layout: two-panels
@@ -456,7 +487,7 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Figure 4.18; modified from Magnus Manske.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); modified from Magnus Manske. Access for free at openstax.org. https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
 
 
 === layout: two-panels
@@ -692,30 +723,6 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Figur
 
 === layout: one-panel
 
-# *Where Does a Secreted Protein Go?*
-
-@body
-
-A salivary gland cell secretes a protein enzyme. Draw its route from translation to release; label ribosome, organelles, vesicles, and membrane event.
-
-Draw for 60 seconds; compare for 60 seconds. Check your route; mark one reason for any change.
-
-
-=== layout: one-panel
-
-# *Feedback: Follow the Cargo*
-
-@body
-
-Rough ER (bound ribosome) -> transport vesicle -> Golgi *_cis_* face -> *_trans_* face -> secretory vesicle -> plasma membrane (exocytosis).
-
-@speaker-notes
-
-Ask students to compare their first route with the sequence above and state which evidence changed or confirmed their answer. Common error: sending the protein from the Golgi to the nucleus; the nucleus is not its destination.
-
-
-=== layout: one-panel
-
 # *Lysosomes\: Digestive Compartments*
 
 @body
@@ -899,7 +906,7 @@ Original course SVG illustration.
 
 @citation
 
-OpenStax Fig. 4.14; M. Britton; M. Russell (scale bar). CC BY-NC-SA 4.0. Access for free at [openstax.org](https://openstax.org).
+OpenStax, Biology 2e; M. Britton; M. Russell (scale bar). CC BY-NC-SA 4.0. Access for free at openstax.org. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
 
 === layout: one-panel
 

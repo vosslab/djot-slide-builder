@@ -34,27 +34,34 @@ citations identify the reading and its CC BY-NC-SA 4.0 terms; that license, incl
 noncommercial condition, applies to OpenStax material and does not license the separately made
 course diagrams.
 
-The rendered structures on slides 23, 47, and 55 use RCSB PDB entries
-[7MKO](https://www.rcsb.org/structure/7MKO), [6CA0](https://www.rcsb.org/structure/6CA0), and
-[5FLM](https://www.rcsb.org/structure/5FLM). Deposited coordinates are CC0 1.0 under the
-[wwPDB usage policy](https://www.rcsb.org/pages/usage-policy). Goodsell Oxillustrate rendered
-them; the renderer is licensed CC BY 4.0
-([project](https://github.com/vosslab/goodsell-oxillustrate-rs)). These are rendered views of
-coordinate data, not textbook figures. Visible slide credits identify the PDB entries and
-Goodsell Oxillustrate.
+The locally rendered structures on slides 23, 47, and 55 use deposited coordinates from RCSB PDB
+entries [7MKO](https://www.rcsb.org/structure/7MKO),
+[6CA0](https://www.rcsb.org/structure/6CA0), and [5FLM](https://www.rcsb.org/structure/5FLM).
+Deposited coordinates are CC0 1.0 under the [wwPDB usage policy](https://www.rcsb.org/pages/usage-policy).
+These are BIOL 301 course renders made with Goodsell Oxillustrate; the renderer's software
+license is not the license for the output. The slide credits identify each accession,
+coordinate-data status, and renderer. They do not claim that the generated image itself is
+CC BY 4.0.
 
-Slides 57-60 have separate figure sources. On slide 57, the death-cap photograph is Eli
+Slides 57-60 have separate image sources. On slide 57, the death-cap photograph is Eli
 Madmartigan's [Wikimedia Commons image](https://commons.wikimedia.org/wiki/File:Amanita_phalloides_95057837.jpg),
-CC0 1.0, resized and re-encoded with location metadata removed. The alpha-amanitin chemical
-structure was generated from [PubChem CID 9543442](https://pubchem.ncbi.nlm.nih.gov/compound/9543442);
-PubChem's published reuse guidance permits its compound-structure images. Slides 58 and 59 use
-locally rendered views of PDB [1K83](https://www.rcsb.org/structure/1K83), the yeast Pol II-
-alpha-amanitin complex. Slide 60 uses a locally rendered view of bacterial RNAP-rifampicin PDB
-[1I6V](https://www.rcsb.org/structure/1I6V), and its rifampicin chemical structure was generated
-from [PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/compound/135398735). Both deposited
-coordinate sets are CC0 1.0 under the wwPDB policy; PubChem's guidance permits reuse of its
-compound-structure images. The PDB and PubChem records are the data sources for these local
-figures, not credits to an outside renderer. The PDB article references remain on slides 58-59.
-These are simplified structure views and do not show detailed binding chemistry. The OpenStax
-CC BY-NC-SA 4.0 notice identifies the cited reading; it is not the license for these separate
-figures. No figure creator names are asserted beyond the source credits shown on the slides.
+CC0 1.0, resized and re-encoded with location metadata removed. The alpha-amanitin illustration
+is local BIOL 301 course artwork drawn from the isomeric compound record
+[PubChem CID 9543442](https://pubchem.ncbi.nlm.nih.gov/compound/9543442); it is not a copied PubChem
+image. Slide 60's rifampicin illustration is likewise local BIOL 301 course artwork drawn from
+[PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/compound/135398735), not a copied PubChem
+image. PubChem records are data sources for these authored drawings, not image-license claims.
+Slides 58 and 59 are local BIOL 301 course renderings of yeast Pol II-alpha-amanitin coordinates
+from PDB [1K83](https://www.rcsb.org/structure/1K83); slide 60 is a local course rendering of
+bacterial RNAP-rifampicin coordinates from PDB [1I6V](https://www.rcsb.org/structure/1I6V).
+Both deposited coordinate sets are CC0 1.0 under the wwPDB policy. The local evidence in
+`_temp/biol301_refresh/public/full/19Clate/notes.md` identifies these authored drawings and
+coordinate views. `_temp/biol301_refresh/public/full/19C/integrate_art.py` maps the named local
+source art into the lecture, and `sources.tsv` records each source and change. The slide 58
+active PNG is 728 by 506 pixels; its staged 1137 by 1137 source is documented in that mapping
+but is not byte-identical, so no byte-identity claim is made for that asset. The PDB and PubChem
+records and the cited structure papers support the scientific concepts; those concept sources
+are separate from image authorship and license statements. These are simplified structure views
+and do not show detailed binding chemistry. The OpenStax CC BY-NC-SA 4.0 notice identifies the
+cited reading; it is not the license for these separate figures. No individual creator byline
+is asserted.

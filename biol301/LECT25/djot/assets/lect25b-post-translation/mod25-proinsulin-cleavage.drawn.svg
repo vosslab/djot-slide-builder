@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="443" viewBox="9 -4 260 443" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Human proinsulin processing</title>
+<desc id="figure-desc">Cleavage and trimming at the B-C and C-A junctions release C-peptide. Human insulin keeps A and B chains linked by two disulfides, with a third disulfide within A.</desc>
+<metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
+<g id="proinsulin-state">
+<text font-weight="700" x="130" y="26" font-size="27" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Proinsulin</text>
+<text x="130" y="49" font-size="20" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">One chain: B &#8594; C &#8594; A</text>
+<g id="proinsulin-fold" transform="translate(0 7)">
+<g id="precursor-disulfides">
+<path d="M75 89 C71 68 113 74 124 117" fill="none" stroke="#603C00" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="94" y1="92" x2="84" y2="145" stroke="#603C00" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="209" y1="103" x2="181" y2="142" stroke="#603C00" stroke-width="3.2" stroke-linecap="round"/>
+</g>
+<path d="M58 108 C69 85 80 78 95 92 C111 111 129 133 144 101 C154 75 173 72 190 89 C204 103 210 107 223 99" fill="none" stroke="#344651" stroke-width="12" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 108 C69 85 80 78 95 92 C111 111 129 133 144 101 C154 75 173 72 190 89 C204 103 210 107 223 99" fill="none" stroke="#D78DF2" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 137 C44 160 61 161 84 144 C113 123 146 127 181 142 C202 152 217 150 229 138" fill="none" stroke="#344651" stroke-width="12" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 137 C44 160 61 161 84 144 C113 123 146 127 181 142 C202 152 217 150 229 138" fill="none" stroke="#84CDFA" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M229 138 C253 113 244 46 216 53 C194 59 173 61 152 54 C130 46 120 57 105 58 C83 59 69 51 54 63 C40 75 45 95 58 108" fill="none" stroke="#344651" stroke-width="11" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M229 138 C253 113 244 46 216 53 C194 59 173 61 152 54 C130 46 120 57 105 58 C83 59 69 51 54 63 C40 75 45 95 58 108" fill="none" stroke="#FFAE80" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 225 130 l 8 16 M 232 129 l 8 16" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 225 130 l 8 16 M 232 129 l 8 16" fill="none" stroke="#662500" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 51 98 l 8 16 M 58 97 l 8 16" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 51 98 l 8 16 M 58 97 l 8 16" fill="none" stroke="#662500" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="121" y="77" font-size="18" fill="#662500" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">C region</text>
+<text font-weight="700" x="223" y="87" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">C</text>
+<text font-weight="700" x="24" y="127" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">N</text>
+</g>
+</g>
+<g id="proinsulin-processing">
+<text font-weight="700" x="130" y="190" font-size="19" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Cut at both junctions</text>
+<line x1="130" y1="201" x2="130.0" y2="217.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 130 229 L 124 217 136 217 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="insulin-state">
+<g id="insulin-fold" transform="translate(0 190)">
+<g id="insulin-disulfides">
+<path d="M75 89 C71 68 113 74 124 117" fill="none" stroke="#603C00" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="94" y1="92" x2="84" y2="145" stroke="#603C00" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="209" y1="103" x2="181" y2="142" stroke="#603C00" stroke-width="3.2" stroke-linecap="round"/>
+</g>
+<path d="M58 108 C69 85 80 78 95 92 C111 111 129 133 144 101 C154 75 173 72 190 89 C204 103 210 107 223 99" fill="none" stroke="#344651" stroke-width="12" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 108 C69 85 80 78 95 92 C111 111 129 133 144 101 C154 75 173 72 190 89 C204 103 210 107 223 99" fill="none" stroke="#D78DF2" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 137 C44 160 61 161 84 144 C113 123 146 127 181 142 C202 152 217 150 229 138" fill="none" stroke="#344651" stroke-width="12" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 137 C44 160 61 161 84 144 C113 123 146 127 181 142 C202 152 217 150 229 138" fill="none" stroke="#84CDFA" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="136" y="60" font-size="20" fill="#460A5C" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">A chain</text>
+<text font-weight="700" x="125" y="175" font-size="20" fill="#043E62" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">B chain</text>
+<path d="M200 115 L218 122 H228" fill="none" stroke="#344651" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="246" y="127" font-size="16" fill="#603C00" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">S&#8211;S</text>
+</g>
+<text font-weight="700" x="130" y="393" font-size="27" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Insulin</text>
+</g>
+<g id="released-c-peptide">
+<path d="M43 419 C58 406 70 428 86 416 S111 415 119 419" fill="none" stroke="#344651" stroke-width="11" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 419 C58 406 70 428 86 416 S111 415 119 419" fill="none" stroke="#FFAE80" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="426" font-size="20" fill="#662500" text-anchor="start" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">+ C-peptide</text>
+</g>
+</svg>

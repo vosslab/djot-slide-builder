@@ -26,9 +26,43 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.2.
 
-=== layout: section
+=== layout: one-panel
 
-# Light Reactions
+# *Which Molecule Supplies Released O~2~?*
+
+@body
+
+Suppose water supplies the oxygen atoms in O~2~. Which group should show enrichment? What if CO~2~ supplies them? Check both predictions against these tracer outcomes.
+
+{table-style=standard}
+| Group | Water | Carbon dioxide | Oxygen-18 enrichment in released O~2~? |
+| --- | --- | --- | --- |
+| A | H~2~^18^O | Ordinary | Yes |
+| B | Ordinary | C^18^O~2~ | No |
+
+Write a claim and cite a row (2 min). Compare or check both predictions, then revise (2 min).
+
+@citation
+
+Teaching summary of tracer outcomes. [Ruben, Randall, Kamen, and Hyde (1941)](https://doi.org/10.1021/ja01848a512).
+
+@speaker-notes
+
+Prompt each student to identify the source molecule and the evidence. Ask partners whether the claim distinguishes oxygen gas from carbon dioxide. Enrichment means above natural oxygen-18 abundance. The rows summarize the tracer result rather than reproducing a full set of measurements.
+
+=== layout: one-panel
+
+# *Isotope Evidence: Feedback*
+
+@body
+
+- Released O~2~ was enriched in oxygen-18 when water was the labeled source. Water supplies the oxygen atoms in the released gas.
+- The label traces oxygen atoms. The photosystem model also traces replacement electrons from water to PS II.
+- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It summarizes bookkeeping, not a one-step reaction.
+
+@speaker-notes
+
+If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. The isotope labels oxygen atoms, not electrons. Water also supplies replacement electrons to PS II. The equation balances atoms and charge; it summarizes bookkeeping, not a one-step reaction.
 
 === layout: multiple-choice
 
@@ -48,120 +82,84 @@ What reaches the reaction center from antenna pigments?
 
 @speaker-notes
 
-Use the color observation from before the break to resume. Ask students to choose before advancing to the answer. Energy transfers among antenna pigments to the reaction center. There, that energy excites an electron, which leaves chlorophyll for the primary electron acceptor. In PS I, an electron arrives from PS II through carriers; that electron flow is distinct from energy transfer among antenna pigments.
+Return to the color observation after the isotope reveal. Ask students to choose before advancing to the answer. Energy transfers among antenna pigments to the reaction center. There, that energy excites an electron, which leaves chlorophyll for the primary electron acceptor. In PS I, an electron arrives from PS II through carriers; that electron flow is distinct from energy transfer among antenna pigments.
 
-=== layout: two-panels
+=== layout: big-image
 
-# Chlorophyll Structure
+@image
 
-@left
+![Photosystem with light-harvesting complexes, reaction center, and primary electron acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
 
-![OpenStax chlorophyll a structure with the highlighted methyl group and long hydrophobic tail](assets/lect13d-photo3-light_reactions/openstax-8-14-chlorophyll-a-detail.jpg)
+@caption
 
-@right
-
-- The porphyrin ring absorbs light and has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
-- This is chlorophyll *a*: the boxed CH~3~ replaces CHO in chlorophyll *b*. What does the ring's "head" resemble in animals?
+Energy moves among pigments to the reaction center; an excited electron moves to the primary acceptor.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+Rao, Ryan, Fletcher, and Hawkins, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.16. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Tag, A., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
-
-=== layout: one-panel
-
-
-@body
-
-![OpenStax figure compares chlorophyll a and b structures and shows pigment absorption spectra](assets/lect13d-photo3-light_reactions/openstax-8-14-chloroplast-pigments.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Tag, A., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
-
-=== layout: two-panels
-
-# Chlorophyll Excitation And Fluorescence
-
-@left
-
-![Original energy diagram shows photon absorption, heat loss, and lower-energy fluorescence from a pigment molecule](assets/lect13d-photo3-light_reactions/fluorescence-energy.drawn.svg)
-
-@right
-
-- (a) A photon raises an electron in an isolated chlorophyll molecule from the ground state to an excited state. Some energy leaves as heat.
-- (b) As the electron returns to the ground state, the molecule emits a lower-energy photon: fluorescence.
-- The vertical axis shows electron energy; the electron is part of the chlorophyll molecule.
-
-=== layout: one-panel
-
-# Fluorescence
-
-@body
-
-- When a molecule absorbs a photon, one of its electrons can reach an excited state. As the electron returns to a lower-energy state, the molecule can emit a photon.
-- The emitted photon has less energy than the absorbed photon. For example, a molecule can absorb green light and emit red light.
-
-=== layout: one-panel
-
-# Absorb Blue - Emit Green
-
-@body
-
-![Original schematic shows blue light exciting a pigment and lower-energy green fluorescence leaving it](assets/lect13d-photo3-light_reactions/blue-green-fluorescence.drawn.svg)
-
-Specific wavelengths vary among pigments; the color example illustrates the energy change.
-
-=== layout: one-panel
-
-# Light Can Raise An Electron To A Higher Energy State
-
-@body
-
-![Energy-level diagram of a pigment before and after absorbing light](assets/lect13d-photo3-light_reactions/excitation-states.drawn.svg)
-
-@speaker-notes
-
-Both electrons belong to the pigment molecule; light changes their energy state.
-
-=== layout: one-panel
-
-# *Excitation of Chlorophyll by Light*
-
-@body
-
-- When a pigment absorbs light, it moves from the ground state to an unstable excited state.
-- As excited electrons return to the ground state, the pigment emits photons. This afterglow is called fluorescence.
-- An illuminated solution of isolated chlorophyll fluoresces, giving off light and heat.
+Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
 
 === layout: two-over-one-panels
 
-# *Mitochondrial Electron Transport Chain*
+# *Bigger is Better*
 
 @top-left
 
-- I - NADH-Q reductase
-- II - Succinate dehydrogenase
+![Schematic radio dish collects incoming signals across its reflector and routes them to a receiver](assets/lect13d-photo3-light_reactions/dish-antenna-analogy.drawn.svg)
 
 @top-right
 
-- III - Cytochrome c reductase
-- IV - Cytochrome c oxidase
+![NASA public-domain photograph shows the large Arecibo Observatory radio telescope reflector](assets/lect13d-photo3-light_reactions/nasa-arecibo-observatory.jpg)
 
 @bottom
 
-![OpenStax mitochondrial electron transport diagram shows electron flow to oxygen and proton pumping into the intermembrane space](assets/lect13d-photo3-light_reactions/openstax-7-12-mitochondrial-electron-transport.jpg)
+Many pigment molecules increase the chance of capturing incoming light energy. Arecibo Observatory's 305 m radio telescope before its 2020 collapse.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+[NASA, Arecibo Observatory](https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg), public domain. Antenna schematic: original BIOL 301 artwork.
+
+@speaker-notes
+
+Dish area is an analogy for capture area, not pigment chemistry. Source record: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg
+
+=== layout: big-image
+
+@image
+
+![Original schematic shows PS II membrane context, antenna pigments, P680, and the primary electron acceptor](assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
+
+@caption
+
+Antenna pigments pass energy to P680. The excited electron then leaves PS II for the primary electron acceptor.
+
+@citation
+
+Original course diagram; simplified protein context, not to scale.
+
+@speaker-notes
+
+Trace energy from antenna pigments to P680, then follow the excited electron to the primary acceptor. The simplified drawing is not to scale.
+
+Protein context is schematic; pigment count and positions are illustrative.
+
+=== layout: one-panel
+
+# *The Photosystem Complex*
+
+@body
+
+- Scientists identified [*photosystem I (PS I)*]{underline=true} before [*photosystem II (PS II)*]{underline=true}.
+- Linear flow moves electrons from PS II through the cytochrome complex to PS I.
+- Reaction-center chlorophyll absorbs most strongly near 680 nm in PS II (P680) and 700 nm in PS I (P700).
+- Light-harvesting pigments transfer energy to each reaction center.
+
+@speaker-notes
+
+Other pigments absorb different wavelengths. The reaction center is a protein complex; after energy reaches it, an excited electron passes to the primary acceptor. The adjacent diagram shows the same sequence.
 
 === layout: two-over-one-panels
 
@@ -191,151 +189,22 @@ Trace the electron chain and distinguish electron transfer from proton movement.
 
 === layout: one-panel
 
-# *The Photosystem Complex*
+# What Does Light Supply?
 
 @body
 
-- Scientists identified [*photosystem I (PS I)*]{underline=true} before [*photosystem II (PS II)*]{underline=true}.
-- Linear flow moves electrons from PS II through the cytochrome complex to PS I.
-- Reaction-center chlorophyll absorbs most strongly near 680 nm in PS II (P680) and 700 nm in PS I (P700).
-- Light-harvesting pigments transfer energy to each reaction center.
+{table-style=comparison}
+| Follow | Where it goes |
+| --- | --- |
+| Energy from light | Antenna pigments pass excitation energy to a reaction center. Light raises electron energy in PS II and PS I. |
+| Electrons from water | PS II &#8594; carriers &#8594; PS I &#8594; NADP^+^ to form NADPH. |
+| Protons | Build up in the lumen and flow back through ATP synthase. |
+
+What would happen to the electron route if PS I received no light?
 
 @speaker-notes
 
-Other pigments absorb different wavelengths. The reaction center is a protein complex; after energy reaches it, an excited electron passes to the primary acceptor. The adjacent diagram shows the same sequence.
-
-=== layout: big-image
-
-@image
-
-![Photosystem with light-harvesting complexes, reaction center, and primary electron acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
-
-@caption
-
-Energy moves among pigments to the reaction center; an excited electron moves to the primary acceptor.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
-
-=== layout: two-panels
-
-# *Photosystem II: Light Harvesting*
-
-@left
-
-![Original cross-section places antenna pigments and the P680 reaction center across a thylakoid membrane, with the primary electron acceptor on the stromal side](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
-
-@right
-
-- Light-harvesting pigments absorb photons and transfer energy to the reaction center.
-- The reaction center's special pair of chlorophyll *a* molecules transfers an excited electron to the primary electron acceptor.
-- The complex sits in the thylakoid membrane, between the stroma and thylakoid lumen.
-
-@speaker-notes
-
-Use the image to point from antenna pigments to the reaction center. Energy moves among antenna pigments; electron transfer occurs at the reaction center.
-
-=== layout: big-image
-
-@image
-
-![Original schematic shows PS II membrane context, antenna pigments, P680, and the primary electron acceptor](assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
-
-@caption
-
-Antenna pigments pass energy to P680. The excited electron then leaves PS II for the primary electron acceptor.
-
-@citation
-
-Original course diagram; simplified protein context, not to scale.
-
-@speaker-notes
-
-Trace energy from antenna pigments to P680, then follow the excited electron to the primary acceptor. The simplified drawing is not to scale.
-
-Protein context is schematic; pigment count and positions are illustrative.
-
-=== layout: one-panel
-
-# *P680 Sends An Excited Electron*
-
-@body
-
-- A pigment absorbs a photon. Pigments pass its energy to P680, where it excites an electron.
-- P680 transfers the excited electron to the primary electron acceptor.
-
-=== layout: two-panels
-
-# *P680 And The Primary Acceptor*
-
-@left
-
-![OpenStax photosystem diagram shows light harvesting at P680 and electron transfer toward a primary acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
-
-@right
-
-- Light excites P680 after antenna pigments transfer energy to the reaction center.
-- P680 transfers an excited electron to the primary acceptor.
-- The electron's energy is now carried away from PS II; water supplies replacement electrons to P680.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Fletcher & Hawkins.
-
-@speaker-notes
-
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
-
-Point to P680 and the primary electron acceptor. Ask students to trace the excited electron and distinguish this photoact from the full water-splitting sequence.
-
-=== layout: one-panel
-
-# Energy Transfer Among Antenna Pigments
-
-@body
-
-![Energy moves among antenna pigments toward P680, then an electron leaves for an acceptor](assets/lect13d-photo3-light_reactions/antenna-energy-transfer.drawn.svg)
-
-Excitation energy moves downhill among pigments; pigment electrons do not travel between them.
-
-=== layout: one-panel
-
-# *Which Molecule Supplies Released O~2~?*
-
-@body
-
-Identical plants get different oxygen-18 labels.
-
-{table-style=standard}
-| Group | Water | Carbon dioxide | Oxygen-18 in released O~2~? |
-| --- | --- | --- | --- |
-| A | H~2~^18^O | Ordinary | Yes |
-| B | Ordinary | C^18^O~2~ | No |
-
-Write a claim and one evidence-based sentence (2 min). Compare and revise in a different color (2 min).
-
-@speaker-notes
-
-Prompt each student to identify both the source molecule and evidence. Ask partners to test whether the claim distinguishes oxygen gas from carbon dioxide.
-
-=== layout: one-panel
-
-# *Isotope Evidence: Feedback*
-
-@body
-
-- Oxygen-18 appears in released O~2~ only when water is labeled. Water supplies its oxygen atoms.
-- Water also supplies replacement electrons to PS II; isotope evidence tracks atoms, not electrons.
-- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It summarizes bookkeeping, not a one-step reaction.
-
-@speaker-notes
-
-If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. The isotope labels oxygen atoms, not electrons. Water also supplies replacement electrons to PS II. The equation balances atoms and charge; it summarizes bookkeeping, not a one-step reaction.
+Ask students to mark both light inputs and use a different arrow style for electrons. Give 45 seconds to trace and commit. Without PSI excitation the usual linear reduction of NADP+ cannot be sustained. The water-derived electrons replace electrons lost by P680. Oxygen, ATP, and NADPH are distinct outputs, and next class asks how changing the electron route changes those outputs.
 
 === layout: multiple-choice
 
@@ -368,59 +237,155 @@ The drop in photosynthesis is photoinhibition; damage from reactive oxygen compo
 
 === layout: section
 
-# Why Use Pigment Molecules Other Than In The Reaction Center?
+# Study Pigments, Fluorescence, And Photosystems
 
-=== layout: two-over-one-panels
+=== layout: two-panels
 
-# *Bigger is Better*
+# Chlorophyll Structure
 
-@top-left
+@left
 
-![Schematic radio dish collects incoming signals across its reflector and routes them to a receiver](assets/lect13d-photo3-light_reactions/dish-antenna-analogy.drawn.svg)
+![OpenStax chlorophyll a structure with the highlighted methyl group and long hydrophobic tail](assets/lect13d-photo3-light_reactions/openstax-8-14-chlorophyll-a-detail.jpg)
 
-@top-right
+@right
 
-![NASA public-domain photograph shows the large Arecibo Observatory radio telescope reflector](assets/lect13d-photo3-light_reactions/nasa-arecibo-observatory.jpg)
-
-@bottom
-
-Many pigment molecules increase the chance of capturing incoming light energy. Arecibo Observatory's 305 m radio telescope before its 2020 collapse.
+- The porphyrin ring absorbs light and has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
+- This is chlorophyll *a*: the boxed CH~3~ replaces CHO in chlorophyll *b*. What does the ring's "head" resemble in animals?
 
 @citation
 
-NASA image, public domain.
+[OpenStax Fig. 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) crop, Rao, Ryan, Tag, Fletcher, Hawkins (Texas A&M). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-Dish area is an analogy for capture area, not pigment chemistry. Source record: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg
+Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Tag, A., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
 
 === layout: one-panel
 
 
+# Pigments Broaden Light Capture
+
 @body
 
-![Original schematic cluster uses green hexagons for antenna pigments and arrows for incoming photons](assets/lect13d-photo3-light_reactions/pigment-cluster-photon-capture.drawn.svg)
+![OpenStax figure compares chlorophyll a and b structures and shows pigment absorption spectra](assets/lect13d-photo3-light_reactions/openstax-8-14-chloroplast-pigments.jpg)
+
+@citation
+
+[OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.14. Rao, Ryan, Tag, Fletcher, and Hawkins, Texas A&M. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-The green hexagons are a schematic cluster; they do not represent molecular structure or pigment count.
+Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Tag, A., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
 
-=== layout: section
+=== layout: two-panels
 
-# Summary
+# Chlorophyll Excitation And Fluorescence
 
-=== layout: bookend
+@left
 
-# Summary
+![Original energy diagram shows photon absorption, heat loss, and lower-energy fluorescence from a pigment molecule](assets/lect13d-photo3-light_reactions/fluorescence-energy.drawn.svg)
+
+@right
+
+- (a) A photon raises an electron in an isolated chlorophyll molecule from the ground state to an excited state. Some energy leaves as heat.
+- (b) As the electron returns to the ground state, the molecule emits a lower-energy photon: fluorescence.
+- The vertical axis shows electron energy; the electron is part of the chlorophyll molecule.
+
+=== layout: one-panel
+
+# Absorb Blue - Emit Green
 
 @body
 
-{table-style=standard}
-| Process | What moves or changes |
-| --- | --- |
-| Energy transfer | Antenna pigments pass energy to the reaction center. |
-| Electron transfer | Excited P680 sends an electron to the primary acceptor; water replaces it. |
-| Excess light | Photosynthesis can slow. Reactive oxygen can damage cells. |
+![Original schematic shows blue light exciting a pigment and lower-energy green fluorescence leaving it](assets/lect13d-photo3-light_reactions/blue-green-fluorescence.drawn.svg)
+
+Specific wavelengths vary among pigments; the color example illustrates the energy change.
+
+=== layout: one-panel
+
+# Light Can Raise An Electron To A Higher Energy State
+
+@body
+
+![Energy-level diagram of a pigment before and after absorbing light](assets/lect13d-photo3-light_reactions/excitation-states.drawn.svg)
+
+@speaker-notes
+
+Both electrons belong to the pigment molecule; light changes their energy state.
+
+=== layout: two-over-one-panels
+
+# *Mitochondrial Electron Transport Chain*
+
+@top-left
+
+- I - NADH-Q reductase
+- II - Succinate dehydrogenase
+
+@top-right
+
+- III - Cytochrome c reductase
+- IV - Cytochrome c oxidase
+
+@bottom
+
+![OpenStax mitochondrial electron transport diagram shows electron flow to oxygen and proton pumping into the intermembrane space](assets/lect13d-photo3-light_reactions/openstax-7-12-mitochondrial-electron-transport.jpg)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: two-panels
+
+# *Photosystem II: Light Harvesting*
+
+@left
+
+![Original cross-section places antenna pigments and the P680 reaction center across a thylakoid membrane, with the primary electron acceptor on the stromal side](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
+
+@right
+
+- Light-harvesting pigments absorb photons and transfer energy to the reaction center.
+- The reaction center's special pair of chlorophyll *a* molecules transfers an excited electron to the primary electron acceptor.
+- The complex sits in the thylakoid membrane, between the stroma and thylakoid lumen.
+
+@speaker-notes
+
+Use the image to point from antenna pigments to the reaction center. Energy moves among antenna pigments; electron transfer occurs at the reaction center.
+
+=== layout: two-panels
+
+# *P680 And The Primary Acceptor*
+
+@left
+
+![OpenStax photosystem diagram shows light harvesting at P680 and electron transfer toward a primary acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
+
+@right
+
+- Light excites P680 after antenna pigments transfer energy to the reaction center.
+- P680 transfers an excited electron to the primary acceptor.
+- The electron's energy is now carried away from PS II; water supplies replacement electrons to P680.
+
+@citation
+
+Rao, Ryan, Fletcher, and Hawkins, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.16. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+
+@speaker-notes
+
+Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
+
+Point to P680 and the primary electron acceptor. Ask students to trace the excited electron and distinguish this photoact from the full water-splitting sequence.
+
+=== layout: one-panel
+
+# Energy Transfer Among Antenna Pigments
+
+@body
+
+![Energy moves among antenna pigments toward P680, then an electron leaves for an acceptor](assets/lect13d-photo3-light_reactions/antenna-energy-transfer.drawn.svg)
+
+Excitation energy moves downhill among pigments; pigment electrons do not travel between them.
 
 === layout: bookend
 
@@ -428,9 +393,9 @@ The green hexagons are a schematic cluster; they do not represent molecular stru
 
 @body
 
-- Antenna pigments pass light energy to reaction-center chlorophyll; excited electrons enter electron transport.
-- Water replaces electrons lost from PS II and supplies oxygen atoms in released O~2~.
-- Isotope evidence identifies water as the oxygen source. Excess light can damage photosynthetic machinery.
+- Water supplies the atoms in released O~2~ and replacement electrons to PS II.
+- Both photosystems receive light energy. Linear flow carries water-derived electrons to NADPH.
+- Electron transport helps build a proton gradient. Proton return powers ATP synthase.
 
 === layout: theend
 

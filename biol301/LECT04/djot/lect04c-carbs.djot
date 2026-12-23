@@ -26,35 +26,52 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, sections 3.1 and 3.2.
 
-=== layout: one-panel
+=== layout: section
 
+# Same Glucose, Two Jobs
 
-@body
+=== layout: two-panels
 
-- *Carbohydrates*
+# A Starch Granule and a Cellulose Fiber
 
-![Two disaccharide structures show linked sugar rings.](assets/lect04c-carbs/openstax-3.8.jpg)
+@left
+
+![A plastid stores starch as a compact granule of glucose units.](assets/lect04c-carbs/starch-in-plant.drawn.svg)
+
+*Starch granule.* A plant keeps a glucose reserve.
+
+@right
+
+![Parallel beta-linked cellulose chains align and form a cellulose microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
+
+*Cellulose microfibril.* Long strands support a plant cell wall.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original course diagrams.
 
-=== layout: section
+@speaker-notes
 
-# What Can You Tell Me About Carbohydrates?
+Give 30 seconds to name one difference in the models. Ask how a plant can make both out of glucose. Take a compact granule versus aligned strands answer, but wait for students to locate the molecular difference at carbon 1. Carry this evidence record to the potato problem and to the break.
 
 === layout: one-panel
 
-# *Carbohydrates*
+# Count the Sugar Units
 
 @body
 
-- Carbohydrates contain mainly carbon, hydrogen, and oxygen. Many simple carbohydrates have a 1:2:1 ratio.
-- Their sugar units are called saccharides.
-- Carbohydrates provide energy, store it, and help build cell structures, nucleic acids, and coenzymes.
+- A *monosaccharide* is one sugar unit. Glucose is one example.
+- A *disaccharide* has two sugar units joined by a *glycosidic linkage*.
+- A *polysaccharide* is a chain of many sugar units. Starch and cellulose both use glucose.
+- Count blocks to identify the class. Follow the linkages to explain the shape.
+
+@speaker-notes
+
+Recall H and OH from 04B. A glycosidic linkage is the covalent bond that connects the two sugars. Ask how two glucose polymers can differ if we hold the building block fixed.
 
 === layout: one-panel
 
+# Where Can Plants Get the Carbon?
 
 @body
 
@@ -65,19 +82,21 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 | Water | H~2~O | 0, 2, 1 |
 | Glucose | C~6~H~12~O~6~ | 6, 12, 6 |
 
-"Carbohydrate" joins *carbon* and *hydrate* (elements of water). Compare the formulas: what does glucose contain that CO~2~ does not?
+Many simple carbohydrates have a carbon-to-hydrogen-to-oxygen ratio of 1\:2\:1. Which input supplies carbon for glucose?
 
 === layout: one-panel
 
+
+# Where Did the Carbon Come From?
 
 @body
 
-As photosynthesis makes sugar, where does the sugar's carbon come from?
-
-Predict first. Then use the formulas above to support your answer.
+Plants make the glucose in both structures using photosynthesis. Find the carbon source in the preceding table and write its formula (20 s).
 
 === layout: one-panel
 
+
+# Follow Carbon Into Sugar
 
 @body
 
@@ -85,7 +104,7 @@ Net photosynthesis summary:
 
 6 CO~2~ + 6 H~2~O -> C~6~H~12~O~6~ + 6 O~2~
 
-Photosynthesis reduces carbon from CO~2~ into glucose. Oxygen gas is also produced; it is not sugar.
+CO~2~ supplies the carbon. Photosynthesis uses light energy to build sugars from fixed carbon. The equation summarizes the overall inputs and outputs.
 
 === layout: two-panels
 
@@ -110,21 +129,200 @@ The values are annual global NPP estimates from Field et al. (1998), not gross c
 
 === layout: section
 
-# What are some examples of carbohydrates?
+# Disaccharides
+
+=== layout: big-image
+
+@image
+
+![Ferrum Haworth projections show alpha-D-glucose with C1 OH down and beta-D-glucose with C1 OH up.](assets/lect04c-carbs/glucose-anomers-repaired.drawn.svg)
+
+@caption
+
+*One OH Points a Different Way.* Find carbon 1. Its OH points down in &alpha; and up in &beta; D-glucose. That difference changes how the rings can link.
+
+@citation
+
+Original course figure; structures rendered with Ferrum Chemical Forge.
 
 === layout: one-panel
 
-# *What Does "Carbohydrate" Mean?*
+# Read a Glucose-to-Glucose Link
 
 @body
 
-- *Carbohydrates* include sugars and sugar polymers.
-- *Monosaccharides* are simple sugars; *polysaccharides* are polymers of many sugar units.
+![OpenStax shows the actual maltose structure, with two glucose units joined through an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
+
+- Trace from carbon 1 of the first glucose, through oxygen, to carbon 4 of the second.
+- The first glucose supplies an &alpha; carbon 1. Read the linkage as &alpha;(1&ndash;4).
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: section
+
+# Polysaccharides
+
+=== layout: one-panel
+
+# Same Monomer, Different Linkage
+
+@body
+
+- Amylose in starch links glucose mainly with &alpha;(1&ndash;4) bonds. Its chain tends to coil.
+- Cellulose links glucose with &beta;(1&ndash;4) bonds. Long chains can lie side by side.
+- Trace the connection from carbon 1 to carbon 4 in each model.
+
+=== layout: two-panels
+
+
+# Why a Starch Chain Coils
+
+@left
+
+- Amylose in starch, with &alpha;(1&ndash;4) linkages, tends to coil.
+- Cellulose (beta configuration) forms straight, unbranched chains
+  - Some hydroxyl groups on the monomers of cellulose can hydrogen bond with hydroxyls of parallel cellulose molecules
+
+@right
+
+![Amylose is an alpha-linked glucose chain that coils into a helix.](assets/lect04c-carbs/openstax-3.9-amylose.png)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: big-image
+
+@image
+
+![Parallel beta-linked cellulose chains hydrogen-bond and form a microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
+
+@caption
+
+*Why Cellulose Makes Fibers.* Straight cellulose chains align. Hydrogen bonds between chains help hold the microfibril together. Point to a covalent linkage along one chain, then an attraction between chains.
+
+@citation
+
+Original course diagram.
+
+=== layout: two-panels
+
+# How Can a Cow Use Cellulose?
+
+@left
+
+![A rumen and cellulose-digesting microbes are shown as a schematic.](assets/lect04c-carbs/rumen-microbes.drawn.svg)
+
+@right
+
+- Human amylase hydrolyzes internal &alpha;(1&ndash;4) bonds in starch. Cellulose remains dietary fiber because humans lack cellulase.
+- Microbes in a cow's rumen make enzymes that can hydrolyze cellulose.
+
+@citation
+
+Original course diagram.
+
+=== layout: two-panels
+
+# Compare Coils, Branches, and Fibers
+
+@left
+
+- *Amylose*: mostly unbranched &alpha;(1&ndash;4) chains.
+- *Amylopectin*: &alpha;(1&ndash;4) chains with &alpha;(1&ndash;6) branches.
+- *Glycogen*: similar linkages with more frequent branches.
+- *Cellulose*: straight, unbranched &beta;(1&ndash;4) chains.
+
+@right
+
+![Course diagram contrasts branched storage polymers with straight, parallel cellulose chains.](assets/lect04c-carbs/polysaccharide-architectures.drawn.svg)
+
+@citation
+
+Original course diagram.
+
+=== layout: one-panel
+
+# *Glycogen in Muscle*
+
+@body
+
+![A compact glycogen reserve sits in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
+
+Glycogen is a compact glucose reserve in liver and muscle cells.
+
+@citation
+
+Original course diagram.
+
+=== layout: one-panel
+
+# *Think: Which Polysaccharide Fits?*
+
+@body
+
+Match all four polymers to three jobs. One job takes two.
+
+Choices: glycogen, cellulose, amylopectin, amylose.
 
 {table-style=standard}
-| One sugar unit | Many linked sugar units |
+| Job | Match |
 | --- | --- |
-| Monosaccharide | Polysaccharide |
+| Plant cell wall | |
+| Potato starch | |
+| Muscle fuel reserve | |
+
+Give one structural clue for each match. Use a clue to explain how plant wall fibers support a load. Write or type alone for 60 seconds. Compare for 90 seconds or check each clue yourself. Keep your first answers.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask for the written choices before pair talk. Listen for students who use only the organism label or confuse alpha and beta. Ask pairs to name the linkage or branching evidence behind each match.
+
+=== layout: one-panel
+
+# *Polysaccharide Match: Feedback*
+
+@body
+
+{table-style=standard}
+| Polymer | Where | Structural clue |
+| --- | --- | --- |
+| Cellulose | Plant wall | Beta (1-4) chains form fibers |
+| Amylose | Potato starch | Mostly unbranched alpha (1-4) |
+| Amylopectin | Potato starch | Alpha (1-4) with alpha (1-6) branches |
+| Glycogen | Muscle and liver | Same links, more branches and ends |
+
+@speaker-notes
+
+Potato starch contains both amylose and amylopectin. Cellulose chains hydrogen-bond side by side to form fibers. Plants store glucose as starch; animals store it as glycogen in liver and muscle. Glycogen has more branches than amylopectin. Invite a student to explain why beta-linked cellulose fits the wall, using chain alignment. Branches give glycogen more chain ends where enzymes can mobilize stored glucose. Give 30 seconds for a final written or typed revision.
+
+=== layout: one-panel
+
+# *Chitin Supports Arthropods and Fungi*
+
+@body
+
+![Chitin is a polymer of N-acetylglucosamine units that supports arthropod exoskeletons and fungal cell walls.](assets/lect04c-carbs/chitin-roles.drawn.svg)
+
+Chitin is a structural polysaccharide in arthropod exoskeletons and fungal cell walls.
+
+@citation
+
+Original course diagram.
+
+=== layout: section
+
+# Sugar Structures for Review
+
+@speaker-notes
+
+The sugar structures and additional plant and animal examples are visible for study. In class, jump to Key Takeaways, then stop at What Lines Up? The reading is OpenStax Biology 2e sections 3.1 and 3.2; Practice 5 covers the plant wall, potato, and muscle cases.
 
 === layout: one-panel
 
@@ -177,40 +375,6 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Formation of Sugar Rings*
-
-@body
-
-![Ferrum Haworth projections show alpha-D-glucose with C1 OH down and beta-D-glucose with C1 OH up.](assets/lect04c-carbs/glucose-anomers.drawn.svg)
-
-- In water, glucose forms alpha and beta rings that differ in the orientation of the hydroxyl group on carbon 1.
-
-@citation
-
-Original course figure; structures rendered with Ferrum Chemical Forge.
-
-=== layout: section
-
-# Disaccharides
-
-=== layout: stacked-panels
-
-
-@top
-
-- A [disaccharide]{underline=true} is formed when a dehydration reaction joins two monosaccharides
-- This covalent bond is called a [glycosidic linkage]{underline=true}
-
-@bottom
-
-![OpenStax shows alpha- and beta-glucose ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
 # *Glycosidic Bonds Join Sugars*
 
 @body
@@ -218,20 +382,6 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 ![OpenStax shows glucose and fructose joining to form sucrose through a glycosidic bond.](assets/lect04c-carbs/openstax-3.7.jpg)
 
 - A dehydration reaction forms the bond; hydrolysis uses water to break it.
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Maltose Forms by Dehydration*
-
-@body
-
-![OpenStax shows the actual maltose structure, with two glucose units joined through an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
-
-- Two glucose units form an alpha(1-4) glycosidic linkage; an H and an OH leave as H~2~O.
 
 @citation
 
@@ -279,65 +429,16 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: section
-
-# Polysaccharides
-
 === layout: one-panel
 
-# *Polysaccharides*
 
-@body
-
-- *Polysaccharides*, the polymers of sugars, have energy storage and structural roles
-- The architecture and function of a polysaccharide are determined by its sugar monomers and the positions of its glycosidic linkages
-
-=== layout: one-panel
-
-# *Storage Polysaccharides*
-
-@body
-
-- *Starch*, a storage polysaccharide of plants, consists entirely of glucose monomers
-- Plants store surplus starch as granules within chloroplasts and other plastids
-- The simplest form of starch is amylose
-
-=== layout: one-panel
-
-# *Starch in Plant Cells*
-
-@body
-
-![A plastid stores starch as a compact granule of glucose units.](assets/lect04c-carbs/starch-in-plant.drawn.svg)
-
-Plants store starch as compact granules of glucose units in plastids.
-
-@citation
-
-Original course diagram.
-
-=== layout: one-panel
-
+# Animal Glucose Reserves
 
 @body
 
 - *Glycogen* is a storage polysaccharide in animals
 - Glycogen is stored mainly in liver and muscle cells
-- Hydrolysis of glycogen in these cells releases glucose when the demand for sugar increases
-
-=== layout: one-panel
-
-# *Glycogen in Muscle*
-
-@body
-
-![A compact glycogen reserve sits in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
-
-Glycogen is a compact glucose reserve in liver and muscle cells.
-
-@citation
-
-Original course diagram.
+- Glycogen breakdown mobilizes stored glucose units, mainly as glucose-1-phosphate. Muscle can use these units for fuel.
 
 === layout: one-panel
 
@@ -365,28 +466,6 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Structural Polysaccharides*
-
-@body
-
-- The polysaccharide *cellulose* is a major component of the tough wall of plant cells
-- Like starch, cellulose is a polymer of glucose, but the glycosidic linkages differ
-- The difference depends on two ring forms of glucose: alpha (&alpha;) and beta (&beta;)
-
-=== layout: one-panel
-
-# *Alpha and Beta Glucose*
-
-@body
-
-![Open-chain glucose can form alpha and beta ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
 # *Alpha and Beta Linkages Shape Chains*
 
 @body
@@ -396,37 +475,6 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @citation
 
 OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-
-
-@left
-
-- Starch (alpha configuration) is largely helical
-- Cellulose (beta configuration) forms straight, unbranched chains
-  - Some hydroxyl groups on the monomers of cellulose can hydrogen bond with hydroxyls of parallel cellulose molecules
-
-@right
-
-![Amylose is an alpha-linked glucose chain that coils into a helix.](assets/lect04c-carbs/openstax-3.9-amylose.png)
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: big-image
-
-@image
-
-![Parallel beta-linked cellulose chains hydrogen-bond and form a microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
-
-@caption
-
-Hydrogen bonds between parallel cellulose chains help hold them together.
-
-@citation
-
-Original course diagram.
 
 === layout: two-panels
 
@@ -450,22 +498,6 @@ Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); figure credit: Rya
 
 === layout: two-panels
 
-@left
-
-![A rumen and cellulose-digesting microbes are shown as a schematic.](assets/lect04c-carbs/rumen-microbes.drawn.svg)
-
-@right
-
-- Human enzymes can hydrolyze alpha linkages in starch but not beta linkages in cellulose.
-- Cellulose in human food passes through us as insoluble fiber (_dietary fiber_)
-- Some microbes (like in cow stomachs) use separate enzymes to digest cellulose
-
-@citation
-
-Original course diagram.
-
-=== layout: two-panels
-
 
 @left
 
@@ -482,95 +514,19 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); photo credit: Louise Docker. Access fo
 
 === layout: one-panel
 
-# *Chitin Supports Arthropods and Fungi*
-
-@body
-
-![Chitin is a polymer of N-acetylglucosamine units that supports arthropod exoskeletons and fungal cell walls.](assets/lect04c-carbs/chitin-roles.drawn.svg)
-
-Chitin is a structural polysaccharide in arthropod exoskeletons and fungal cell walls.
-
-@citation
-
-Original course diagram.
-
-=== layout: two-panels
-
-# *Polysaccharide Roles*
-
-@left
-
-- [Alpha-linked storage]{underline=true}
-  - [Glycogen]{underline=true}: animal liver and muscle reserve
-  - [Starch]{underline=true}: plant reserve (amylose and amylopectin)
-- [Beta-linked fibers]{underline=true}
-  - [Cellulose]{underline=true}: plant cell walls
-  - [Chitin]{underline=true}: N-acetylglucosamine polymer in arthropod exoskeletons and fungal walls
-
-@right
-
-![Course diagram contrasts branched storage polymers with straight, parallel cellulose chains.](assets/lect04c-carbs/polysaccharide-architectures.drawn.svg)
-
-@citation
-
-Original course diagram.
-
-=== layout: one-panel
-
-# *Think: Which Polysaccharide Fits?*
-
-@body
-
-Match all four polymers to three jobs. One job takes two.
-
-Choices: glycogen, cellulose, amylopectin, amylose.
-
-{table-style=standard}
-| Job | Match |
-| --- | --- |
-| Plant cell wall | |
-| Potato starch | |
-| Muscle fuel reserve | |
-
-Name the structural clue for each match. Work alone for 60 seconds, then compare with a partner for 90 seconds. Revise one answer in a different color.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Ask for the written choices before pair talk. Listen for students who use only the organism label or confuse alpha and beta. Ask pairs to name the linkage or branching evidence behind each match.
-
-=== layout: one-panel
-
-# *Polysaccharide Match: Feedback*
-
-@body
-
-{table-style=standard}
-| Polymer | Where | Structural clue |
-| --- | --- | --- |
-| Cellulose | Plant wall | Beta (1-4) chains form fibers |
-| Amylose | Potato starch | Mostly unbranched alpha (1-4) |
-| Amylopectin | Potato starch | Alpha (1-4) with alpha (1-6) branches |
-| Glycogen | Muscle and liver | Same links, more branches |
-
-@speaker-notes
-
-Potato starch contains both amylose and amylopectin. Cellulose chains hydrogen-bond side by side to form fibers. Plants store glucose as starch; animals store it as glycogen in liver and muscle. Glycogen has more branches than amylopectin. Invite a student to explain why beta-linked cellulose is not a storage match. Give 30 seconds for a final written revision.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
+# Carbohydrate Reference
 
 @body
 
 Carbohydrates include simple sugars and polymers of sugars. Glycosidic linkages join monosaccharides. In polysaccharides, the glucose linkage pattern and branching help explain function: starch and glycogen store glucose, while cellulose forms strong plant cell walls. Chitin provides structural support in arthropods and fungi.
+
+=== layout: reference
+
+# Textbook Credit
+
+@body
+
+OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), Chapter 3. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: bookend
 
@@ -581,6 +537,20 @@ Carbohydrates include simple sugars and polymers of sugars. Glycosidic linkages 
 - Classify sugars by carbonyl position and carbon number.
 - Explain how glycosidic linkages join sugar units.
 - Connect alpha-linked storage polymers and beta-linked fibers to their roles.
+
+=== layout: one-panel
+
+# What Lines Up?
+
+@body
+
+- Starch and cellulose both contain glucose. The linkages change the shape of the chains.
+- Cellulose chains align into load-bearing fibers in plant walls.
+- After the break, predict which fatty acid tails can pack close together.
+
+@speaker-notes
+
+Thursday stopping point. Ask students to finish the sentence: The key difference was ___. Accept linkage and explain how it changes alignment, with between-chain hydrogen bonds helping stabilize the fiber. Save that shape-and-packing comparison for the opening of 04D. At 11:00 return to 04D's first case, Which Tails Pack Closely?
 
 === layout: theend
 

@@ -2,90 +2,141 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
-Practice materials: [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The current Djot decks and final practice versions define scope and task wording.
+Practice: [Unit 3 student pages](../../practice/UNIT_3_STUDENT.md) and
+[worked key](../../practice/UNIT_3_KEY.md). No close Biology Problems item is listed for either
+lecture in the Spring 2027 match map.
 
-## [lect17a-2027_biol301_announcements.djot](lect17a-2027_biol301_announcements.djot)
+## [17A announcements](lect17a-2027_biol301_announcements.djot)
 
-This file is an announcements template. Agenda, observance, weather, icebreaker, next-class,
-course-content, and announcement slides still contain `REPLACEME` instructions. It supplies no
-settled OpenStax reading or content activity; do not treat template prompts as course facts.
+This template is separate from the academic decks. `REPLACEME` lines are placeholders.
 
-## [lect17b-genome_sizes.djot](lect17b-genome_sizes.djot)
+## [17B Genome Sizes](lect17b-genome_sizes.djot)
 
-The cover identifies OpenStax Chapter 17. Slide 2 cites *Biology 2e*, sections 17.2-17.3 for
-context and section 17.5, *Genomics and Proteomics*, for the protein-set point. Section 17.5
-supports the gene-expression caveat; it does not validate the historical teaching-table counts,
-rank organismal complexity, or explain causes. The in-slide feedback now names section 17.5 in its
-OpenStax credit.
+The two opening claims connect 17B's comparison of DNA quantities to 17C's question about the
+carrier of a trait. OpenStax *Biology 2e* 17.2–17.3 gives mapping/sequence context; section 17.5
+supports the distinction between genomes and protein sets. Campbell *Biology* 12e, Concepts 21.3
+and 21.4, benchmarks genome size, gene count, and noncoding sequence. Neither textbook supplies
+the current slide counts.
 
-The deck compares chromosome number, DNA amount, and approximate protein-coding-gene counts. Its
-45-second individual / 60-second partner / 20-second revision task tests human, corn, and rice
-values; adjacent feedback supports rejecting a simple DNA-to-gene-count rule and limits inference
-to the reported data. The final standalone task uses the teaching dataset's yeast, soybean, and Norway spruce rows;
-write two sentences; work alone 2 minutes, compare 2 minutes, then revise 1 minute. The key's feedback rejects complexity rankings and causal
-claims. Values are historical teaching data, not current database estimates.
+### Assembly numbers and denominator
 
-Slides 52-53 keep two source records distinct. Slide 52 credits Spring 2024 BIOL 301 Lecture 17B,
-"Number of Genes" (slide 49), for the retained chart and cites its separate human estimate of
-22,333. The accompanying course list gives 20,338; the two historical
-estimates are not merged or reconciled. Slide 53 names the Spring 2024 BIOL 301 Lecture 17X
-_Genome Size Spreadsheet_ (Sheet1), whose rows supply human (3,080 Mbp, 20,338 genes), corn
-(2,300 Mbp, 39,656 genes), and rice (420 Mbp, 32,000 genes) for the activity. The chart and the
-activity therefore preserve distinct source records and purposes.
+The activity asks students to commit for 45 seconds, compare for 60, and revise for 20. Valid
+counterexamples compare the human reference with corn or rice using both columns. Yeast and
+plants give useful examples that follow the stated trend without establishing a general rule.
+The source column in the activity is approximate assembled length, a reference sequence proxy
+for haploid DNA amount. It includes gaps where present; assembly units and evidence differ by
+record. Annotations count the named site's reported protein-coding gene category. Only the last
+three rows use NCBI's pipeline. Sequence contents and annotation criteria differ among these
+snapshots. They do not establish a universal species ranking, genome complexity, or the causes
+of length differences. External records checked December 23, 2026.
 
-No close Biology Problems question is listed for genome-size or gene-count comparisons in the
-Spring 2027 match map. No BPQ content or project path applies. ## Active image provenance
+| Reference | Approximate length and source | Protein-coding gene counts and source |
+| --- | --- | --- |
+| *Saccharomyces cerevisiae*, S288C R64-1-1, GCA_000146045.2 (2011 assembly) | 12.2 Mbp; 12,157,105 bp Golden Path Length in Ensembl Fungi | 6,600 coding genes; SGD import, [Ensembl Fungi release 63 (2026)](https://jun2026-fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Annotation) |
+| *Oryza sativa* Japonica Group, Nipponbare IRGSP-1.0, GCF_001433935.1 (2015) | 374 Mbp; [Genome Warehouse record](https://ngdc.cncb.ac.cn/gwh/ncbi_assembly/55080/show) gives 374,422,835 bp for paired assembly GCA_001433935.1 | 27,912; [NCBI RefSeq annotation 101 (2016)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Oryza_sativa_Japonica_Group/101/) |
+| *Zea mays*, B73 RefGen_v4, GCF_000005005.2 (2017) | 2,100 Mbp; [Genome Warehouse record](https://ngdc.cncb.ac.cn/gwh/ncbi_assembly/55201/show) gives 2,134,373,047 bp for paired GenBank assembly GCA_000005005.6 | 37,380; [NCBI RefSeq annotation 101 (2017)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Zea_mays/101/) |
+| *Homo sapiens*, GRCh38.p14 Primary Assembly, GCF_000001405.40 (2022) | 3,100 Mbp rounded from 3,099,734,149 bp, primary assembly total in [GRC assembly statistics](https://www.ncbi.nlm.nih.gov/grc/human/data?asm=GRCh38.p14) | 19,853; [NCBI RefSeq annotation 110 (2022)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Homo_sapiens/110/), Primary Assembly column. The full assembly column reports 20,024. |
 
-- Slides 6, 14-18, 23, 29-30, 35-36, 48, 50, 52, and 60 use original course diagrams and charts. Creator: Codex, using instructor-provided lecture wording and values. No external image source was used. Slide 18 is a count-based schematic, not an evidence-based species karyotype; the source and data behind the detailed band patterns in the earlier figure are not recorded.
-- Slides 37-46 use fictional instructional schematics and synthetic examples. They contain no real personal information and cite no external image source.
-- Slides 19, 20, 22, 28, and 32 use externally sourced photographs. Each was scaled only; no other image edits are recorded. No image in this group has a NonCommercial (NC) license.
+The earlier slide 27's 3,080 Mbp human, 2,300 corn, and 420 rice estimates and the previous
+historical tables and timeline used different records or did not identify their source. The
+historical 22,333 plotted human count and the spreadsheet's 20,338 were distinct values. Spring
+2024's archive gives neither a creator nor a method for the chart. The deck retires those numbers
+and the historical charts from the teaching comparison. The new slide set uses one internally
+consistent group for human/corn/rice, and identifies any outside comparison by its own source
+and method. The length differences between GenBank and RefSeq for the paired crop records do
+not change these rounded comparisons.
 
-| Slide | Creator | Source | License |
-| --- | --- | --- | --- |
-| 19 | Thouny | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Jack_jumper_in_anthill_1.JPG) | CC BY-SA 3.0 |
-| 20 | Yercaud-elango | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum-fern-yercaud-salem-India.JPG) | CC BY-SA 4.0 |
-| 22 | Microman12345 | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Haemophilus_influenzae_sputum_1000x_edited.jpg) | CC BY-SA 4.0 |
-| 28 | JSutton93 | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:South_American_lungfish_(Lepidosiren_paradoxa).jpg) | CC BY-SA 4.0 |
-| 32 | Alpsdake | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Paris_japonica_(flower_s5).jpg) | CC BY-SA 4.0 |
+Practice p. 37 uses a distinct historical exercise on yeast, soybean, and Norway spruce. Its
+year, evidence category, and numbers must travel together. The published estimate of 5,885
+potential protein-encoding yeast genes is from [Goffeau et al. (1996)](https://pubmed.ncbi.nlm.nih.gov/8849441/).
+If retaining the older 6,294 yeast value, its traceable context is the predicted-protein dataset
+in Table 1 of [Schwartz et al. (2001)](https://genome.cshlp.org/content/11/5/703), not Goffeau's
+coding annotation. Soybean's 1,115 Mbp is the genome size [reported by Ensembl Plants](https://jun2026-plants.ensembl.org/Glycine_max/Info/Index),
+and 46,430 is [Schmutz et al.'s](https://www.ars.usda.gov/research/publications/publication/?seqNo115=246548)
+protein-coding prediction count. Norway spruce's 19.6 Gbp and 28,354 **well-supported** loci
+are from [Nystedt et al. (2013)](https://www.diva-portal.org/smash/get/diva2%3A636198/FULLTEXT01.pdf).
+Those criteria differ, so students may compare the reported values without inferring true counts.
 
-The on-slide photo credits name each creator and license. CC BY-SA applies to these photographs; observe the applicable attribution and ShareAlike terms when reusing or adapting them.
+### Figure sources and roles
 
-Slides 6 and 30 define a genome as the complete DNA set, including noncoding regions, and avoid
-implying that every human cell has a diploid nucleus. The Human Genome Project began in October
-1990 and announced a nearly complete human reference sequence in April 2003 ([NHGRI, Human Genome
-Project](https://www.genome.gov/human-genome-project)). Slides 34-35 distinguish the approximately
-99.9% match at single-base positions from the broader estimate of about 99.6% average identity to a
-reference when structural variation is included ([NHGRI, Human Genomic Variation](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation)).
-Slide 36's retained cross-species graphic gives gene-sharing percentages without a comparison
-method in the slide material, so it is not evidence for the same whole-genome identity measure.
+- `17B-slide-52.drawn.svg`, *Feedback: More DNA, Fewer Genes*. Original course chart by Codex
+  for BIOL 301; transparent vector bars drawn from the three NCBI annotation reports above,
+  with a zero baseline and proportional lengths. No external chart or raster. The preceding
+  native table includes the separate Ensembl yeast row. The old chart is inactive.
+- `17B-slide-18.drawn.svg`, *Human and Mouse Chromosome Sets*. Original course vector by Codex
+  for BIOL 301. The 46 and 40 diploid counts are typical values, verified in the comparative
+  evidence of [Damas et al. (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9550189/).
+  Equal-sized unbanded rods count chromosomes and pair grouping. They omit actual banding,
+  lengths, and morphology. Robertsonian variation means 40 is not universal in house mice.
+  The old banded drawing is inactive.
+- `17B-slide-36.drawn.svg`, *What Is the Denominator?*. Original course vector by Codex for
+  BIOL 301, revised from its numbered course candidate. Shared numbers stipulate a match in
+  this hypothetical gene example, with the same teal for matched IDs 1–3 and gray for unmatched
+  4–5. The separate eight-position alignment uses different labels and has one mismatch.
+  The next slide exposes the answers in native text: three genes out of four from A, and seven
+  matching positions out of eight. There are five distinct IDs across both sets, so a union-of-
+  IDs question would give 3/5. Real gene comparisons need a biological match criterion; real
+  base-identity comparisons need defined alignments. Original art within this project; no
+  inferred public license. The old unsourced species-percentage graphic is inactive.
+- `17B-slide-16.svg`, *Human Chromosome 2 Fusion*. Existing course schematic by Codex. The
+  observed head-to-head internal telomere-like repeats in [IJdo et al. (1991)](https://pmc.ncbi.nlm.nih.gov/articles/PMC52649/)
+  support ancestral fusion. The figure is a model, and chromosome fusion can change sequence
+  at the join. The new slide separates the observed sequence and the inferred history.
+- `variant-41-sample-report.svg`, *Which Part of the Report Was Measured?*. Existing course art
+  by Codex. The genotype and sample ID are fictional. Selected marker calls remain fixed in
+  the hypothetical, while a changed reference panel can change the ancestry estimate. Reports
+  can have health interpretations, and privacy depends on who has access to the data. No clinical
+  recommendations and no current service- or company-specific claims are made.
+- `species-lepidosiren-paradoxa.jpg`, *A Lungfish Has How Much DNA?*. JSutton93, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_American_lungfish_(Lepidosiren_paradoxa).jpg),
+  CC BY-SA 4.0. Scaled on slide, no additional edits. [Schartl et al. (2024)](https://www.nature.com/articles/s41586-024-07830-1)
+  estimate 91 Gbp and identify repeat-rich intervening regions and introns as drivers of the
+  unusually large genome. The photo identifies the species and does not measure genome size.
+- `species-myrmecia-pilosula.jpg`, *One Ant, One Chromosome Set*. Thouny, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jack_jumper_in_anthill_1.JPG),
+  CC BY-SA 3.0. Scaled on slide, no additional edits. The photo illustrates the species complex.
+  The low chromosome count from [Crosland and Crozier (1986)](https://pubmed.ncbi.nlm.nih.gov/17839565/)
+  is now assigned to _M. croslandi_ in [Taylor's species description](https://zenodo.org/record/24844/files/2836.pdf).
 
-Slides 56-60 preserve historical estimates: the roughly 1.5% value is protein-coding sequence, not
-a fraction of genes or all functional DNA. The two retained category breakdowns use different
-groupings, and the source for the text breakdown is not identified in the retained slide material.
+The named study slides retain the 1995 bacterial-genome and 1990–2003 Human Genome Project
+milestones and distinguish approximate human identity estimates (single-base agreement versus
+broader reference matching) using the [NHGRI genomic variation fact sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation).
+The approximately 1.5% coding-sequence scale is a fraction of bases, not of genes or function.
+Older category lists and gene/protein estimates without traceable definitions have been retired.
 
-## [lect17c-dna_major_experiments.djot](lect17c-dna_major_experiments.djot)
+## [17C History of DNA](lect17c-dna_major_experiments.djot)
 
-Slide 2 cites OpenStax *Biology 2e*, section 14.1, *Historical Basis of Modern Understanding*.
-It supports the Griffith transformation, Avery-MacLeod-McCarty DNA-destruction comparison, and
-Hershey-Chase isotope evidence. Keep conclusions tied to those comparisons; they do not establish
-every genetic system or every limitation of the experiments.
+OpenStax *Biology 2e* 14.1 and Campbell *Biology* 12e, Concept 16.1, provide general-biology
+context. The sequence separates the heritable observation from the identity inference in each
+study. Students reconstruct the significance of recovery of living S from Griffith's controls,
+then explain the role of intact DNA using the complete-material comparison, then predict and
+read T2 tracer distributions. The last counterfactual makes entry and transmission different
+inferences. Methods are represented through the reported observations and what each label tracked.
 
-In class, "Which Molecule Was The Transforming Principle?" gives 45 seconds to commit a claim and
-45 seconds to identify a comparison or revise; feedback identifies loss of transfer after DNA
-destruction while protein/RNA destruction leaves transfer. "The Genetic Material" gives 30 seconds
-for a written counterfactual and 30 seconds to compare or revise; feedback distinguishes the
-hypothetical protein-label result from observed DNA-label evidence. Final practice reframes the
-transfer task with supplied results: 2 minutes alone, then 2 minutes comparing and revising (or a
-solo alternative). The key limits the conclusion to the supplied case.
+[Griffith (1928)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2167760/) supports a change of type.
+[Avery, MacLeod, and McCarty (1944)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/) describes
+transmissible changes and a highly purified, DNA-rich active fraction, and the candidate table is
+a teaching summary of multiple comparisons. DNA activity loss establishes necessity under the
+comparison, while composition and trait persistence strengthen the identity inference. In T2,
+[Hershey and Chase (1952)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2147348/) found most DNA-related
+phosphorus in the cell-associated fraction, most sulfur outside, and parental phosphorus in
+progeny with very little parental sulfur. Prefer distribution language over absolute separation.
+The phage protein coat still participates in infection. The three studies address their own
+systems. [NHGRI's timeline](https://www.genome.gov/25520232/online-education-kit-1869-dna-first-isolated)
+supports the Miescher date and terminology.
 
-No close BPQ match is listed; no Biology Problems project path or adapted BPQ credit applies.
+### Figure sources and roles
 
-## Active image provenance
-
-- Slides 9-13 use independently drawn course vector figures by Codex, based on the Griffith experiment in OpenStax, *Biology 2e*, section 14.1, Figure 14.3, [Historical Basis of Modern Understanding](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding). The five cumulative stages preserve experiment order and reveal timing. They contain no embedded images and reuse no Pearson artwork. The visible OpenStax credit identifies the source and CC BY-NC-SA 4.0 license; the NonCommercial condition applies.
-- Slides 29-31 use course-created Hershey-Chase figures by Codex, based on OpenStax, *Biology 2e*, section 14.1, Figure 14.4, [Historical Basis of Modern Understanding](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding). License: CC BY-NC-SA 4.0; the NonCommercial condition applies. The three cumulative figures preserve experiment order and reveal timing.
-- Slide 23 uses an original four-stage lytic-cycle schematic based on OpenStax, *Biology 2e*, section 21.2, Figure 21.10: [Virus Infections and Hosts](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts). License: CC BY-NC-SA 4.0; the NonCommercial condition applies. Changes: the lytic branch is simplified to attachment, DNA entry, copying and protein production, and assembly and release.
-- Slide 24 uses the T2 phage micrograph by SnaxMikn: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg). License: CC BY-SA 4.0. The JPEG is unchanged; its 100 nm scale bar remains visible. This license has no NonCommercial condition.
-
-
+- `griffith-stage-1.svg` through `griffith-stage-5.svg`, *Live S* through *Living S Recovered*.
+  Course-redrawn vectors by Codex based on [OpenStax Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding),
+  Figure 14.3. The cumulative sequence preserves the three controls, mixture result, and recovered
+  living S. The captions and alternate text now state the intended observation. CC BY-NC-SA 4.0.
+- `hershey-chase-labels.drawn.svg`, `hershey-chase-separation.drawn.svg`, and
+  `hershey-chase-results.drawn.svg`, *Two Tracers*, *Two Locations*, and *Two Readouts*. Existing
+  course-redrawn vectors by Codex based on the same section, Figure 14.4. Only the labels precede
+  the student prediction. The observation slides retain the DNA/protein locations and display
+  the differences as distributions. CC BY-NC-SA 4.0.
+- `t2-phage-cycle.drawn.svg`, *T2 Phage in Context*. Existing course drawing by Codex based on
+  [OpenStax Biology 2e, 21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts),
+  Figure 21.10. Its simplified T2 cycle is in the study route, so it does not preempt the tracer
+  prediction. CC BY-NC-SA 4.0.
+- `t2-phage-micrograph-cc.jpg`, *A Virus With Two Candidates*. SnaxMikn, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg),
+  CC BY-SA 4.0. JPEG unchanged; the 100 nm scale bar remains part of the micrograph.

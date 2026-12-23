@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1027" height="742" viewBox="5 16 1027 742" role="img" aria-labelledby="title desc">
+<title id="title">Body directions on a fish</title>
+<desc id="desc">Side view of an adult fish with head at left. Anterior points toward the head; posterior toward the tail; dorsal toward the back; ventral toward the belly. Proximal and distal run from the base to the tip of a pectoral fin. A dorsal view indicates the fish's own right and left sides.</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#37667b"/><stop offset=".48" stop-color="#84b1b6"/><stop offset="1" stop-color="#e5d8a7"/></linearGradient>
+ <linearGradient id="fin" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7da8aa"/><stop offset="1" stop-color="#c9b37f"/></linearGradient>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#263b49"/></marker>
+</defs>
+<g font-family="Arial, sans-serif" fill="#172d39" font-size="36" font-weight="600">
+ <text x="252" y="52" text-anchor="middle">Anterior</text><text x="900" y="52" text-anchor="middle">Posterior</text>
+ <path d="M220 80 H925" fill="none" stroke="#263b49" stroke-width="4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="75" y="169" text-anchor="middle">Dorsal</text><text x="75" y="486" text-anchor="middle">Ventral</text>
+ <path d="M75 190 V443" fill="none" stroke="#263b49" stroke-width="4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+</g>
+<!-- Side view: a general ray-finned fish, a teaching schematic. -->
+<g id="side-fish" stroke="#31596a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <!-- median fins behind body -->
+ <path d="M463 234 Q489 181 548 156 Q574 174 607 232 Z" fill="url(#fin)"/>
+ <path d="M664 366 Q703 415 753 420 L782 374 Z" fill="url(#fin)"/>
+ <path d="M828 253 Q900 250 1020 179 Q990 267 967 298 Q989 328 1020 410 Q902 347 828 346 Z" fill="url(#fin)"/>
+ <g fill="none" stroke="#628689" stroke-width="2.5"><path d="M490 230 L548 159 M515 227 L559 168 M547 228 L574 180 M578 228 L588 194 M852 268 Q929 247 1008 195 M859 288 Q932 281 990 255 M860 309 Q930 318 997 370 M855 329 Q934 350 1006 395 M679 375 L746 414 M706 377 L763 403"/></g>
+ <!-- body -->
+ <path d="M143 298 Q179 251 254 238 Q352 199 485 219 Q663 211 826 253 Q873 267 905 298 Q875 328 826 344 Q667 391 487 382 Q334 390 247 360 Q188 352 143 320 Q131 310 143 298 Z" fill="url(#body)"/>
+ <path d="M151 300 Q226 265 352 263 Q567 248 822 274" fill="none" stroke="#bdd4ca" stroke-width="7" opacity=".65"/>
+ <path d="M150 317 Q196 332 230 328 M254 239 Q286 292 260 355 M281 251 Q306 296 283 350" fill="none" stroke="#31596a" stroke-width="3"/>
+ <circle cx="211" cy="278" r="18" fill="#e9cf8a"/><circle cx="211" cy="278" r="10" fill="#233e4a"/><circle cx="207" cy="274" r="3" fill="#fff" stroke="none"/>
+ <path d="M154 301 L178 304" fill="none"/>
+ <!-- pectoral fin: base at (349,310), tip at (506,420) -->
+ <path d="M349 309 Q392 310 431 347 Q478 384 506 420 Q447 408 394 379 Q352 356 349 309 Z" fill="url(#fin)"/>
+ <g fill="none" stroke="#5e8586" stroke-width="2"><path d="M356 315 Q416 338 496 412 M356 319 Q413 355 483 409 M355 325 Q400 365 465 403 M355 332 Q391 374 443 397"/></g>
+ <path d="M584 381 Q602 406 631 419 L650 380" fill="url(#fin)"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#172d39" stroke="#263b49" stroke-width="3">
+ <path d="M343 310 L325 373" fill="none" marker-start="url(#arrow)"/><text x="244" y="416" stroke="none">Proximal</text>
+ <path d="M500 418 L532 467" fill="none" marker-start="url(#arrow)"/><text x="540" y="484" stroke="none">Distal</text>
+</g>
+<!-- Dorsal view diagram: head left. Fish's right is above the page, left is below. -->
+<g id="top-view" transform="translate(100 535)">
+ <text x="0" y="0" font-family="Arial,sans-serif" font-size="30" font-weight="600" fill="#172d39">Top view</text>
+ <path d="M132 124 Q162 82 248 69 Q395 47 540 95 L608 61 L584 124 L608 187 L540 153 Q395 201 248 179 Q162 166 132 124 Z" fill="url(#body)" stroke="#31596a" stroke-width="4"/>
+ <path d="M247 73 L207 37 L291 68 M247 175 L207 211 L291 180" fill="url(#fin)" stroke="#31596a" stroke-width="4"/>
+ <path d="M160 124 H555" stroke="#dce9e5" stroke-width="3" stroke-dasharray="10 9"/>
+ <g font-family="Arial,sans-serif" font-size="30" font-weight="600" fill="#172d39"><text x="691" y="89">Fish's right</text><text x="691" y="179">Fish's left</text></g>
+ <g fill="none" stroke="#263b49" stroke-width="3" marker-end="url(#arrow)"><path d="M677 80 L465 90"/><path d="M677 169 L465 158"/></g>
+</g>
+</svg>

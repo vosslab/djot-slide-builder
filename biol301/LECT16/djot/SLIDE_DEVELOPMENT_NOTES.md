@@ -84,9 +84,42 @@ with voltage-driven mitochondrial uptake and links the 2021
 Slide 125's title now describes its divergence, convergence, and crosstalk panels, with a speaker
 note cue to identify them.
 
-## Current 2026 figure provenance reconciliation
+## Figure provenance before the course pass
 
 - 16B4: Slides 4, 6-14, and 23-29 use original BIOL 301 vector diagrams; no external image files are embedded. Slide 13 is a labeled schematic based on Matheos et al. ([article](https://doi.org/10.1083/jcb.200309089)); this is a scientific source, not copied artwork. OpenStax section 9.3 is also a concept reference. OpenStax's [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms, including NonCommercial, apply to cited OpenStax content, not to the course diagrams.
 - 16B5: Slides 4, 7-9, 12, 16-17, and 30 use original BIOL 301 diagrams. Slides 10, 13, and 14 use Balvan et al.'s TEM Figure 4 ([article](https://doi.org/10.1371/journal.pone.0121674), [figure file](https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0121674.g004&size=large)), CC BY 4.0; slide 10 keeps the six-panel figure, and slides 13-14 crop panels A and D while retaining arrows and scale bars. Slide 20 pairs an original labeled model with OpenStax Figure 9.15, credited to Michal Manas; source [section 9.3](https://openstax.org/books/biology/pages/9-3-response-to-the-signal), [image file](https://openstax.org/apps/image-cdn/v1/f%3Dwebp/apps/archive/20260604.144757/resources/cc7729e557c17ff2a004796b62750b279d562d70), CC BY-NC-SA 4.0 including NonCommercial and ShareAlike. Only placement/resizing changed for the photo; the adjacent course diagram is explicitly a model.
 - 16C: Slides 6-25, 38, 40, 43-48, 51, 54, 57, 60-63, 68-98, 104, 110, 112, 114, 117, 119-126, and 130-132 use original BIOL 301 course artwork, same-course lecture art, or native editable equations. For sibling-course art, direct source slides are 12B39 for 16C54 (exact same SVG bytes, verified hash above), 15D20 for 16C121, and the listed 15C/16B source slides for the copied response diagrams. New diagrams use OpenStax biology as a concept reference; OpenStax is not their artwork source. External OpenStax figure placements in 16C are slides 26 (Figure 6.21; Rao et al.), 36 (Figure 7.2; Ryan, Rao, and Fletcher), 37 (section 7.1 image; figure-level creator credit not established), 43 (Figure 7.7; Rao and Ryan), 51 (Figure 7.14; Rao, Ryan, Fletcher, and Tag), 68 (Figure 8.6; figure-index credit not established), 69 (Figure 8.7; Rao, Ryan, Fletcher, Hawkins, and Tag), 78 (Figure 8.14; Rao, Ryan, Tag, Fletcher, and Hawkins), 81 (Figure 8.16; Rao, Ryan, Fletcher, and Hawkins), 87 (Figure 8.17; Rao, Ryan, and Fletcher), and 91 (Figure 8.19; Rao, Ryan, Tag, Fletcher, and Hawkins). These OpenStax figures are CC BY-NC-SA 4.0, including NonCommercial and ShareAlike; the cited source image files are unchanged at the pixel level, except slide 40 which places Figures 7.7-7.9 together. Check the figure-index row for each exact printed credit. The source artwork's printed creator is not resolved for Figures 7.8-7.9. Slide 128 uses the same cropped panel A from Balvan et al. Figure 4 (CC BY 4.0) described above; the crop retains the source arrow and scale bar. Source links: [6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes), [7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems), [7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis), [7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation), [8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis), [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), and [8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). The OpenStax section citations on course-original art identify concept sources, not copied figures.
+
+## Spring 2027 course pass
+
+- **16B4, Which Cell Responds Longer?** The receptor, cAMP and glycogen breakdown times
+  are hypothetical data presented as the end of a same-duration pulse. Students identify the
+  first divergent readout from the written table and compare ways a response can outlast an
+  input. The existing 60-second map remains a separate prompt and answer. `Commit: Where Does
+  Amplification Occur?` uses the enzyme examples without a fixed molecular yield. The two-cell
+  transfer compares an enzyme response with a change in mRNA. `The Yeast Receptor Is Just the
+  Start` returns to the 15B organism via the original Fus3/formin schematic. The cited primary
+  article supplies the biological evidence. [Matheos et al. (2004)](https://doi.org/10.1083/jcb.200309089).
+- **16B5, Developmental Cell Death: Read the Evidence.** The original BIOL 301 diagram sits beside
+  the resized OpenStax photograph. The current attribution specifies that OpenStax adapted the
+  image from Michal Mañas and the course resized it. The 500 µm bar remains visible. The diagram
+  summarizes an interpretation of tissue removal, and the light micrograph shows one stage.
+  Slides ask for an additional observation, then address apoptosis, death triggers, the tumor
+  example and autophagy. The original TEM Figure 4 remains with the two later crops. The A and D
+  captions say “cropped,” identify the panel, link CC BY 4.0 and retain the arrows and scale bars.
+  [OpenStax Figure 9.15](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal),
+  [Balvan et al. Figure 4](https://doi.org/10.1371/journal.pone.0121674.g004),
+  [interdigital apoptosis evidence](https://pubmed.ncbi.nlm.nih.gov/7604973/).
+- **16C, Four Claims to Check and Study References by Topic.** The diagnostic leads the meeting.
+  The original timing, correct photosynthesis claim and credited messenger question are retained.
+  The electron transfer claim now requires a gradient prediction, and the messenger claim asks
+  what happens when the measured response needs an inactive kinase. The reference section
+  retains selected energy, pathway and update examples with exact figure credits from the
+  current OpenStax captions. Active figures 6.21, 7.2, 7.7, 7.14, 8.6, 8.7, 8.14, 8.16, 8.17 and
+  8.19 carry linked CC BY-NC-SA 4.0 and access text. Figure 8.14's alt text now describes the
+  pigment structures and absorption curves. The former 7.7-7.9 composite and uncited NAD redox
+  screenshot are retired from this review. The diagnostic claims and timing data use editable
+  Djot tables. The PLOS panel A appears in 16B5 only. Assets from the earlier review are
+  retained locally. The assembled figure placements, including image captions and answer
+  visibility, remain for joint ODP/PDF review.
 

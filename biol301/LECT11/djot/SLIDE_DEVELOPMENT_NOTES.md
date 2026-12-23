@@ -85,3 +85,9 @@
 - Transfer - the 11C case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 
+
+## Lecture 11 Course Pass, 2026-12-23
+
+- The two cat placements use the unmodified photograph "Siamés gata" by AnuPrieto, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg. It replaces the previously held schematic based on an unidentified source photo. The visible face, ears, forelimb and tail are described; not all paws are visible. See `_temp/recording/res11/report.md` for verified provenance.
+- The electron transport placement uses the complete OpenStax Biology 2e section 7.4 Figure 7.14 by A. Rao, K. Ryan, S. Fletcher, and A. Tag, Texas A&M, CC BY-NC-SA 4.0, https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation. The current source image and its mask were extracted from local official PDF page 222 and combined without crop, redraw or label changes. The ATP glow at the extreme right appears clipped in the source; inspect it at actual presentation size.
+- Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Häggström is credited for Figure 7.18, not 7.19. Figure 7.7 credits Rao and Ryan, Figure 7.2 Ryan, Rao, and Fletcher, and Figure 6.21 Rao, Ryan, Tag, Hawkins, and Fletcher, all Texas A&M; the corresponding visible credits were corrected. See `_temp/recording/OS69/report.md`.

@@ -2,68 +2,51 @@
 
 ## Purpose and scope
 
-Prepare the artwork and supporting credits for BIOL 301 Open Lecture Content. The course
-may use the materials in slides, handouts, and possible nonmonetized videos. Apply the approved
-evidence process to original course artwork, Creative Commons material (including NonCommercial
-licenses), CC0 material, and verified public-domain material. Flag license terms and exceptions
-for review; this plan does not claim legal approval.
+BIOL 301 is the first priority for a broader effort to make the user's courses Open Lecture
+Content. This plan coordinates one authoritative set of BIOL 301 slides and related teaching
+materials. It records evidence and production decisions for course artwork, Creative Commons
+material, CC0 material, and verified public-domain material. It does not guarantee or authorize
+publication.
 
-Use OpenStax Biology 2e chapter references in place of Campbell references. Reuse the DNA SVG tools
-and Goodsell imagery where they fit the course and their evidence supports the intended uses. The
-[Spring 2027 inventory](../../../biol301/SPRING_2027_INVENTORY.md) provides course context; it does
-not establish rights for individual assets or authorize public distribution of archived material.
+Keep coherent general-biology coverage and the learning objectives while changing, removing, or
+replacing examples and content as needed for learning. OpenStax Biology 2e and Campbell 12e are
+benchmarks, not authorities; use OpenStax chapter numbers for assigned readings. Preserve Neil's
+voice and active learning, including BPQ problems. Avoid repeating the same reading ask across
+slides.
+The fresh course manager should use the active-learning-expert skill. Prefer source material that
+meets its license terms and is suitable for the intended use, including
+noncommercial terms for the planned nonmonetized YouTube channel. The course inventory gives
+teaching context but does not establish rights for an individual asset.
 
-## Work ownership
+## Current coordination
 
-| Workstream | Owner | Status | Handoff |
-| --- | --- | --- | --- |
-| Plan and coordination | gpt-6-luna | In progress | Maintain this plan and coordinate serialized handoffs. |
-| Evidence schema | D1 schema | Approved | Establish the fields and evidence contract for every placement. |
-| Placement evidence | gpt-6-luna group owners | Gathering | Review disjoint placement groups and merge evidence into `biol301/artwork_evidence.tsv`. |
-| Credits tool | gpt-6.2-sol | In progress | Build the isolated Djot parser and credits-generation script in `devel/figure_credits.py` against the approved schema. |
-| Artwork repairs for 26C | Icosahedra geometry specialist | In progress | Prepare replacement artwork for review. |
-| Artwork repairs for 05C and 15C | Chemistry terra | In progress | Prepare SVG transform repairs for review. |
-| Chapter and assignment continuity | Crosswalk reviewer | Pending | Check OpenStax chapter mapping and retained course sequence. |
-| Book edition, license, and exceptions | Edition reviewer | Pending | Verify published edition terms and figure-specific exceptions. |
-| Export quality and scientific realism | Visuals reviewer | Pending | Review exports and artwork accuracy. |
-| Announcements and hidden media | Ann reviewer | Pending | Review announcements and resolve hidden-media identity. |
+| Workstream | Current state | Next action |
+| --- | --- | --- |
+| Fresh course manager | The 63 academic decks cover 25 academic dates; the content pass is underway. | Build a clear teaching through-line while keeping coherent coverage, objectives, voice, and active learning. |
+| Image evidence | The first-pass inventory contains 1,900 placements and 1,600 distinct images. | Correct credits and placements as the decks are reviewed. |
+| Edition advisory | Advisory is complete. | Keep its conclusions available to asset reviewers. |
+| Chapter mapping | The committee crosswalk is recorded in [general biology chapter mapping](../../../biol301/GENERAL_BIOLOGY_CHAPTER_MAPPING.md). | Use OpenStax chapter numbers for reading assignments. |
+| Deck revisions | Artwork and content revisions continue across the course. | Keep source and credit notes beside affected decks. |
+| Ice model | The model now shows regular and deuterated ice together in one glass, with both cubes; notes cite the USGS reference. | Finish science and quality review. |
+| Review and practice | Content, artwork, and practice review are ongoing. | Resolve issues in the affected decks and practice materials. |
 
-## Evidence gathering
+## Evidence and asset decisions
 
-The approved D1 schema and setup define 1,900 placements and 1,600 digests across 20 disjoint
-groups. Each group owner gathers evidence in isolated scratch space, then contributes the reviewed
-results to `biol301/artwork_evidence.tsv`. Use group keys of `d` plus the two-digit day key and the
-group suffix where a day has multiple groups (for example, `d0405`). The book groups `book23`,
-`book45`, `book69`, and `booklater` are also assigned to gpt-6-luna for evidence gathering.
+Use the first-pass image inventory as a reference while checking current placements. Course-group
+notes and verified purpose-built native drawings can establish authorship when supported by local
+production records, including Codex records. Keep CC0 data and original course output as separate
+evidence categories. Follow each asset's explicit license. Never treat a software license as a
+figure license or a concept credit as an image license.
 
-Evidence gathering must cover source, creator, rights or license, attribution, and intended use for
-each placement. Record NonCommercial terms and any unresolved exception or evidence gap. User
-approval covers original course artwork, Creative Commons material including NonCommercial terms,
-CC0 material, and verified public-domain material for this evidence plan; it does not constitute a
-legal determination for an asset or final approval to publish.
+Use temporary checks for one-time implementation proof. Keep permanent checks for stable behavior
+that merits ongoing protection, following [pytest guidance](../../PYTEST_STYLE.md).
 
-## Review sequence
+Prefer accurate, improved artwork over strict imitation of a source figure when the science and
+evidence support the change. The updated ice model puts regular and deuterated ice in one glass,
+with both cubes; its notes include a USGS reference. Science and quality review is in progress.
 
-Intro and hidden-media, visual quality, chapter and assignment crosswalk, and edition advisories
-have separate review workstreams; their reviews remain pending. Complete them alongside evidence
-gathering, without treating their setup as a completed review.
+## Working notes
 
-1. Finish the disjoint placement and book evidence groups, then merge reviewed evidence into the
-   course artwork evidence file.
-2. Complete the credits tool and artwork repairs in their separately owned workstreams.
-3. Resolve evidence gaps, license exceptions, and scientific or visual issues. Review the shared
-   slides and handouts, plus possible nonmonetized video use, against the available evidence.
-4. Serialize changes to live source folders, shared documents, exports, the requested suite, and
-   reviews to avoid collisions.
-5. Obtain a fresh specification review, then a quality review, then an independent integration
-   review. Record their outcomes here. Earlier course acceptance does not satisfy these gates.
-
-## Current status
-
-- The D1 evidence schema is approved. Setup defines 1,900 placements and 1,600 digests in 20
-  disjoint groups; evidence gathering and merge work are in progress.
-- The gpt-6.2-sol credits tool and the 26C, 05C, and 15C artwork repairs are in progress.
-- Intro and hidden-media, visual, crosswalk, and edition-advisory reviews remain pending.
-- Per-placement findings, unresolved exceptions, artwork decisions, export results, the requested
-  suite, and all fresh reviews remain to be completed or recorded.
-- No legal approval or final publication approval is recorded by this plan.
+Keep durable authorship, source, and license notes in `SLIDE_DEVELOPMENT_NOTES.md` beside each
+affected deck. Preserve active-learning prompts and the editable role of slide content while making
+the revisions. Track review findings with the affected work so the plan stays current.

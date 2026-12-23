@@ -29,91 +29,25 @@ OpenStax, _Biology 2e_, sections 14.3-14.6.
 
 === layout: section
 
-# The Central Dogma
-
-=== layout: one-panel
-
-
-@body
-
-- The Central Dogma describes three processes: DNA replication, RNA transcription, and protein translation.
-- Replication and segregation underlie genetic inheritance.
-- Genes encode instructions for making proteins; RNA links DNA to protein synthesis.
-- Marshall Nirenberg studied the genetic code; Francis Crick and Leslie Orgel studied RNA's role.
+# Which Parts of DNA Stay Together?
 
 === layout: two-panels
 
-# *Enzymes conduct each of the major processes*
+# Why Carry Two Copies of the Information?
 
 @left
 
-![DNA replication copies DNA, transcription makes RNA, and translation makes protein; RNA replication occurs in some viruses.](assets/lect18c-dna_replication/central-dogma.drawn.svg)
+Write the complementary base opposite any three bases. Each strand can supply the information for the other one.
+
+After a cell copies DNA, do the original strands stay together, split apart, or mix with new DNA within strands?
 
 @right
 
-- DNA polymerase copies DNA (Arthur Kornberg)
-- RNA polymerase transcribes DNA
-- Severo Ochoa studied RNA synthesis by polynucleotide phosphorylase
-- Ribosomes make proteins (George Palade)
-- RNA catalyzes bond formation (Harry Noller)
-
-@citation
-
-Art: Original BIOL 301 diagram.
-
-=== layout: section
-
-# Why is DNA a double helix? Why does it have duplicate information? Are we just wasting molecules?
-
-=== layout: section
-
-# It is easy to produce a copy of double helix DNA
-
-=== layout: big-image
-
-@image
-
 ![The two original antiparallel DNA strands before copying, with strand identities and polarity labeled.](assets/lect18c-dna_replication/models18-08.svg)
 
-@caption
+@speaker-notes
 
-Each parental strand provides a template for complementary base pairing.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: big-image
-
-@image
-
-![The original DNA strands are separated and each has an antiparallel complementary extension.](assets/lect18c-dna_replication/models18-09-separation.svg)
-
-@caption
-
-Each separated parental strand serves as a template for a complementary partner.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: big-image
-
-@image
-
-![Two semiconservative daughter DNA duplexes, each with one original strand and one newly synthesized strand.](assets/lect18c-dna_replication/models18-10-daughters.svg)
-
-@caption
-
-Each daughter molecule contains one parental strand and one newly synthesized strand.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: section
-
-# The next question is\: How does DNA copy itself? The community came up with three models
+The two strands carry complementary information; they are not identical strings. Reuse the 18B polarity drawing. Keep all three models open until the bands appear.
 
 === layout: big-image
 
@@ -123,29 +57,29 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-Compare the DNA strand patterns after one and two replication rounds.
+**Three Ways to Inherit the Old DNA.** Compare the DNA strand patterns after one and two replication rounds.
 
 @citation
 
 Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
-=== layout: section
+=== layout: one-panel
 
-# Scientists want to test these three hypotheses using cells. But how do we keep track of these microscopic molecules?
+# A Band Stands for a DNA Density
 
-=== layout: big-image
+@body
 
-@image
+Meselson and Stahl followed old DNA in *E. coli*. The old DNA was labeled with heavy nitrogen. New DNA used light nitrogen.
 
-![Meselson and Stahl experiment](assets/lect18c-dna_replication/meselson-stahl-experiment.drawn.svg)
-
-@caption
-
-Heavy-nitrogen-labeled bacteria were moved to light nitrogen, then DNA density was measured after replication.
+A heavy-heavy duplex and a light-light duplex form bands at different positions. A hybrid is intermediate.
 
 @citation
 
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
+[Meselson and Stahl (1958)](https://doi.org/10.1073/pnas.44.7.671).
+
+@speaker-notes
+
+This is density separation of DNA molecules, not a readout of DNA length. We need just the conceptual label switch and density measurements. No protocol is needed.
 
 === layout: big-image
 
@@ -155,7 +89,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-The observed density pattern supports semiconservative replication.
+**Read the Three Predictions.** After each round, compare the number and positions of bands predicted by each model.
 
 @citation
 
@@ -163,14 +97,39 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 === layout: two-panels
 
-# *Meselson-Stahl Experiment*
+# Which Model Survives Each Round?
 
 @left
 
-- Grow E. coli in 15N medium; its DNA becomes heavy.
-- Move cells to 14N medium; newly made DNA is light.
-- Extract DNA and separate it by centrifugation.
-- Bands show daughter DNA with one old (15N-labeled) and one new (14N-labeled) strand.
+| Time | Observed DNA Density Bands |
+| --- | --- |
+| Before Copying | Heavy only |
+| After One Round | One intermediate band |
+| After Two Rounds | Intermediate and light bands |
+
+Write the first model you can rule out and the round that rules it out. Then repeat for the other rejected model. Give a band prediction for each.
+
+@right
+
+![Course sketch of the observed DNA-density bands. Before the shift: heavy only. After one round: intermediate only. After two rounds: light and intermediate.](assets/lect18c-dna_replication/meselson-stahl-experiment.drawn.svg)
+
+@citation
+
+[Meselson and Stahl (1958)](https://doi.org/10.1073/pnas.44.7.671).
+
+@speaker-notes
+
+Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: write the specific expected result for each rejected model before checking. The intermediate band in round one fits both semiconservative and dispersive. Pause the recording here.
+
+=== layout: two-panels
+
+# Feedback: One Old Strand in Each First Copy
+
+@left
+
+- **Round 1:** Conservative copying predicts separate heavy and light bands. Only an intermediate band appears.
+- **Round 2:** Dispersive copying predicts one lighter intermediate band. An intermediate band and a separate light band appear.
+- Semiconservative copying fits both rounds. Each daughter duplex gets one strand from its immediate parent.
 
 @right
 
@@ -178,117 +137,35 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @citation
 
-Source: OpenStax Biology 2e, section 14.3 (CC BY-NC-SA 4.0), openstax.org.
+[Meselson and Stahl (1958)](https://doi.org/10.1073/pnas.44.7.671). Original course schematic.
 
-=== layout: section
+@speaker-notes
 
-# The details of DNA replication
+In round two, only the hybrid duplexes still contain strands from the original heavy DNA. Follow old strand identity separately from old relative to the most recent replication round.
 
-=== layout: one-panel
+=== layout: subsection
 
-# [*Team of Enzymes Conduct DNA Replication*]{color=#003366}
+# A Copy Grows From an End
 
-@body
+=== layout: two-panels
 
-- _E. coli_ copies 5 million base pairs and divides in less than an hour.
-- A human cell copies 6 billion base pairs and divides in a few hours.
-- Replication averages about one error per billion nucleotides.
-- More than a dozen enzymes and proteins participate.
+# Replication Starts at Origins
 
-=== layout: one-panel
-
-# *Getting Started*
-
-@body
-
-- The copying of DNA is remarkable in its speed and accuracy
-- Replication begins at special sites called [*origins of replication*]{underline=true}, where the two DNA strands are separated, opening up a replication &#8220;[*bubble*]{underline=true}&#8221;
-- A eukaryotic chromosome may have hundreds or even thousands of origins of replication
-- Replication proceeds in both directions from each origin, until the entire molecule is copied
-
-=== layout: section
-
-# What is the format of a bacterial genome? What is the format of a eukaryotic genome?
-
-=== layout: big-image
-
-@image
+@left
 
 ![Bacterial origins of replication](assets/lect18c-dna_replication/origin-bacterial.drawn.svg)
 
-@caption
-
-The bacterial chromosome has one origin from which replication proceeds in both directions.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: big-image
-
-@image
+@right
 
 ![Eukaryotic replication bubbles with forks moving away from each origin](assets/lect18c-dna_replication/dna-fork-25-bidirectional-origins.drawn.svg)
 
-@caption
-
-Multiple origins allow eukaryotic chromosomes to be copied in parallel.
-
 @citation
 
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
+Original course schematics. Concepts: OpenStax, _Biology 2e_, sections 14.4 and 14.5.
 
-=== layout: one-panel
+@speaker-notes
 
-# *Stages of Replication*
-
-@body
-
-- 1. *I*nitiation &#8211; starting replication
-- 2. *E*longation &#8211; extending the new DNA strands
-- 3. *T*ermination &#8211; finishing replication
-
-=== layout: section
-
-# Initiation
-
-=== layout: big-image
-
-@image
-
-![Replication proteins coordinate DNA copying at a replication fork.](assets/lect18c-dna_replication/dna-fork-25-proteins.drawn.svg)
-
-@caption
-
-Helicase opens the fork; topoisomerase, primase, and single-strand binding proteins support copying.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-- At the end of each replication bubble is a *replication fork*
-  - a Y-shaped region where new DNA strands are elongating
-- *Helicases*
-  - are enzymes that untwist the double helix at the replication forks
-- *Single-strand binding protein*
-  - binds to and stabilizes single-stranded DNA until it can be used as a template
-- *Topoisomerase*
-  - corrects &#8220;overwinding&#8221; ahead of replication forks by breaking, swiveling, and rejoining DNA strands
-
-=== layout: one-panel
-
-# *Initiation*
-
-@body
-
-- DNA polymerase cannot start a strand; it adds nucleotides to a free 3&prime; end.
-- Primase builds a short RNA primer (5-10 nucleotides) using parental DNA as template.
-- DNA synthesis starts from the primer's 3&prime; end.
+Compare a typical single-origin bacterial chromosome with multiple origins on a eukaryotic chromosome. Helicase opens a region at the start. At either end of the bubble, a fork moves away from the origin.
 
 === layout: big-image
 
@@ -298,35 +175,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-Primase makes an RNA primer that DNA polymerase can extend from its 3-prime end.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: section
-
-# Elongation
-
-=== layout: one-panel
-
-# *Synthesizing a New DNA Strand*
-
-@body
-
-- Enzymes called *DNA polymerases* catalyze the elongation of new DNA at a replication fork
-- Most DNA polymerases require a primer and a DNA template strand
-- The rate of elongation is about [500 nucleotides per second in bacteria and 50 per second in human]{underline=true} cells
-
-=== layout: big-image
-
-@image
-
-![An incoming thymine nucleotide pairs opposite template adenine beside the growing strand three-prime hydroxyl.](assets/lect18c-dna_replication/add18-31.svg)
-
-@caption
-
-An incoming deoxynucleoside triphosphate pairs with the exposed template base.
+**A Primer Gives Polymerase a 3&prime; End.** Primase makes an RNA primer that DNA polymerase can extend from its 3-prime end.
 
 @citation
 
@@ -340,7 +189,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-Use the figure to identify the nucleotide and write its abbreviation.
+**Which Nucleotide Is This?.** Use the figure to identify the nucleotide and write its abbreviation.
 
 @citation
 
@@ -354,7 +203,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-The nucleotide shown is dTTP, deoxythymidine triphosphate.
+**Check: The Incoming Nucleotide Is dTTP.** The nucleotide shown is dTTP, deoxythymidine triphosphate.
 
 @citation
 
@@ -368,7 +217,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-DNA polymerase adds the nucleotide to the free 3-prime end and releases pyrophosphate.
+**The Growing Strand Ends in a New 3&prime; OH.** DNA polymerase adds the nucleotide to the free 3-prime end and releases pyrophosphate.
 
 @citation
 
@@ -376,18 +225,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 === layout: one-panel
 
-# *Deoxytriphosphate Energy*
-
-@body
-
-- Each nucleotide that is added to a growing DNA strand is a nucleoside triphosphate
-- dATP supplies adenine to DNA and is similar to the ATP of energy metabolism
-- The difference is in their sugars\: dATP has deoxyribose while ATP has ribose
-- As each monomer of dATP joins the DNA strand, it loses two phosphate groups as a molecule of pyrophosphate
-
-=== layout: one-panel
-
-# *Antiparallel Elongation*
+# Both New Strands Grow 5&prime; to 3&prime;
 
 @body
 
@@ -396,16 +234,16 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 === layout: two-panels
 
-# *Predict the New-Strand Directions*
+# Predict the New-Strand Directions
 
 @left
 
 - The fork moves right.
-- Draw each new strand and polymerase arrow.
-- Mark each new strand's 5&prime; and 3&prime; ends; label leading and lagging.
+- Draw a new strand along each template. Mark each growing 3&prime; end first.
+- Then draw both synthesis arrows and label leading and lagging.
 - Work alone for 2 minutes. Keep your first answer.
-- Compare for 2 minutes; mark revisions.
-- Be ready to explain polymerase direction.
+- Compare and revise for 2 minutes. Working solo? Trace each arrow from your 5&prime; to 3&prime; end.
+- Keep the drawing through the break.
 
 @right
 
@@ -414,16 +252,23 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+
+@speaker-notes
+
+Stop here for the Thursday break. Save the answer and the flipped-fork transfer for after the break. The rule is extend the new strand only at its 3' end. Give students the full two minutes alone and two to compare and mark edits.
+
 === layout: two-panels
 
-# *Check the Strand Directions*
+# Return: Fix the Growing-End Arrows
 
 @left
 
-- Polymerase reads each template 3&prime; to 5&prime; and extends 5&prime; to 3&prime;.
-- Upper-strand synthesis moves right, toward the fork: leading and continuous.
-- Lower-strand fragments grow left, away from the fork.
-- Check both arrows against fork movement.
+Look at the drawing you saved before the break. Circle the two growing 3&prime; ends.
+
+- The upper new strand grows right, toward this fork. It is continuous.
+- The lower new strand grows left in fragments, away from this fork.
+
+If both of your arrows point right, redraw the lower one.
 
 @right
 
@@ -431,17 +276,26 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @citation
 
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+Original course diagram. Concept: OpenStax, _Biology 2e_, section 14.4.
+
+@speaker-notes
+
+On return, let students recover their own drawing for 30 seconds before pointing at the slide. The comparison follows the drawing prompt. Both polymerases travel along their own template 3' to 5'.
+
 === layout: one-panel
 
+# What If the Fork Moves Left?
 
 @body
 
-![A rightward-moving replication fork shows continuous leading-strand synthesis and discontinuous lagging-strand synthesis.](assets/lect18c-dna_replication/dna-fork-39-overview.drawn.svg)
+Keep the upper template **3&prime; to 5&prime; from left to right**. Keep the lower template **5&prime; to 3&prime; from left to right**.
 
-@citation
+Move the fork to the left edge. Draw the synthesis arrow on each template. Which one can now grow with the fork?
 
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+@speaker-notes
+
+Give 45 seconds to redraw. With template labels unchanged, synthesis arrows stay upper right and lower left. The lower strand leads at the left fork. The fork moving left does not make a polymerase extend from a 5' end.
+
 === layout: big-image
 
 @image
@@ -450,82 +304,30 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-The replication bubble has two forks; each fork has a leading and a lagging strand.
+**Check Both Forks at One Origin.** The lower new strand leads at the left fork. The upper new strand leads at the right fork.
 
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: section
 
-# Leading Strand Elongation
+# One Fork, Different Jobs
+
 === layout: big-image
 
 @image
 
-![DNA polymerase extends the upper leading strand continuously toward a rightward-moving fork.](assets/lect18c-dna_replication/dna-fork-42-leading.drawn.svg)
+![Replication proteins coordinate DNA copying at a replication fork.](assets/lect18c-dna_replication/dna-fork-25-proteins.drawn.svg)
 
 @caption
 
-DNA polymerase III extends the leading strand continuously toward the fork from its 3-prime end.
+**Open the Fork and Protect the Templates.** Helicase opens the fork; topoisomerase, primase, and single-strand binding proteins support copying.
 
 @citation
 
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: one-panel
+Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
-
-@body
-
-
-![DNA polymerase III and a sliding clamp at the leading strand near a replication fork.](assets/lect18c-dna_replication/dna-fork-43-polymerase.drawn.svg)
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: one-panel
-
-# *Leading Strand*
-
-@body
-
-- Along one template strand of DNA, the DNA polymerase synthesizes a *leading strand* continuously, moving toward the replication fork
-=== layout: section
-
-# Lagging Strand Elongation
-=== layout: big-image
-
-@image
-
-![Leading strands grow toward each moving fork; lagging fragments grow away from each fork.](assets/lect18c-dna_replication/dna-fork-46-bubble-directions.drawn.svg)
-
-@caption
-
-Leading and lagging strands grow in opposite directions around the replication bubble.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: one-panel
-
-# *Lagging Strand*
-
-@body
-
-- To elongate the other new strand, called the *lagging strand*, DNA polymerase must work in the direction away from the replication fork
-- The lagging strand is synthesized as a series of segments called *Okazaki fragments*, which are joined together by *DNA ligase*
-=== layout: big-image
-
-@image
-
-![Primase places a short RNA primer near the fork on the lower template.](assets/lect18c-dna_replication/dna-fork-48-primer.drawn.svg)
-
-@caption
-
-Primase places an RNA primer on the lagging-strand template near the fork.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 === layout: big-image
 
 @image
@@ -534,37 +336,12 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-DNA polymerase extends the primer's 3-prime end away from the advancing fork.
+**Grow a Fragment Away From the Fork.** DNA polymerase extends the primer's 3-prime end away from the advancing fork.
 
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
 
-@image
-
-![The first Okazaki fragment is complete while a new RNA primer starts closer to the fork.](assets/lect18c-dna_replication/dna-fork-50-second-primer.drawn.svg)
-
-@caption
-
-After completing fragment 1, DNA polymerase III detaches. A new primer starts the next independent Okazaki fragment, which grows 5-prime to 3-prime.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
-
-@image
-
-![DNA polymerase extends the second Okazaki fragment away from the fork.](assets/lect18c-dna_replication/dna-fork-51-second-fragment.drawn.svg)
-
-@caption
-
-DNA polymerase III extends a second Okazaki fragment from its RNA primer.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 === layout: big-image
 
 @image
@@ -573,11 +350,12 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-DNA polymerase I replaces an RNA primer with DNA, extending from the neighboring fragment's 3-prime end.
+**Replace an Internal Primer With DNA.** DNA polymerase I replaces an RNA primer with DNA, extending from the neighboring fragment's 3-prime end.
 
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: big-image
 
 @image
@@ -586,240 +364,89 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-DNA ligase seals the remaining nick between adjacent DNA fragments.
+**Seal the Nick.** DNA ligase seals the remaining nick between adjacent DNA fragments.
 
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: one-panel
 
+# Which Fork Job Failed?
 
 @body
 
-{table-style=standard}
-| Protein | Function |
-| --- | --- |
-| Helicase | Separates the two parental strands at a fork |
-| Single-strand binding proteins | Keep separated templates available for copying |
-| Topoisomerase | Reduces twisting ahead of the moving fork |
-| Primase | Starts each new DNA segment with an RNA primer |
-| DNA polymerase | Extends a paired primer by adding DNA to its 3&prime; end |
-| DNA ligase | Joins adjacent DNA segments by sealing a nick |
+In a bacterial cell, match each observation to one failed job.
+
+- A. DNA stays paired at the fork.
+- B. Separated DNA pairs up again.
+- C. The exposed strands lack RNA primers.
+- D. DNA replaced the primers, but nicks remain.
+
+Choose from primase, DNA ligase, helicase, and single-strand binding proteins. Write four matches and one reason. Use each option once.
 
 @citation
 
-Source: OpenStax, _Biology 2e_, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Give 60 seconds alone and 45 seconds to compare or justify a second match solo. Focus on C versus D: one lacks a starting end; the other has finished DNA pieces with a nick.
+
 === layout: one-panel
 
-# *Prokaryotic DNA Polymerases*
+# Feedback: Find the First Step That Fails
 
 @body
 
-- [DNA pol I\: DNA repair, proofreading, RNA primer removal]{color=blue}
-  - Primer\: Short RNA segment initiating DNA synthesis
-- DNA pol II\: Damaged DNA repair
-- [DNA pol III\: Elongation, proofreading. Primary DNA producer.]{color=red}
-  - Elongation\: Extending new DNA strand
-  - Proofreading\: Error-checking during replication
-- DNA pol IV and V\: Bypass DNA damage
-- Eukaryotes have 15 types of polymerases and some viruses have other unique types.
-=== layout: one-panel
+| Observation | Protein | Job |
+| --- | --- | --- |
+| Paired at Fork | Helicase | Opens DNA |
+| Strands Pair Again | Single-strand binding proteins | Keep templates exposed |
+| No RNA Primers | Primase | Supplies starting 3&prime; ends |
+| Nicks Remain | Ligase | Seals the DNA backbone |
 
-
-@body
-
-{table-style=standard}
-| Property | DNA pol I | DNA pol II | DNA pol III |
-| --- | --- | --- | --- |
-| Mass (kDa) | 103 | 90 | 130 |
-| Molecules per cell | 400 | ? | 10-20 |
-| Turnover (nt min&#x207B;¹ molecule&#x207B;¹ at 37°C) | 600 | 30 | 9,000 |
-| Structural gene | _polA_ | _polB_ | _polC_ |
-| Polymerization 5&prime; to 3&prime; | Yes | Yes | Yes |
-| Exonuclease 3&prime; to 5&prime; | Yes | Yes | Yes |
-| Exonuclease 5&prime; to 3&prime; | Yes | No | No |
+Topoisomerase relieves strain ahead of the fork. In *E. coli*, DNA polymerase III is the main copier. DNA polymerase I replaces primers.
 
 @citation
 
-Source: Kornberg & Baker, _DNA Replication_ 2e, p. 167 (1992).
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
 === layout: section
 
-# Quick Review
-=== layout: big-image
+# What Kind of Error Is It?
 
-@image
-
-![A replication bubble has two outward-moving forks and four new strands.](assets/lect18c-dna_replication/dna-fork-58-bubble-overview.drawn.svg)
-
-@caption
-
-At a replication bubble, two forks move away from the origin. Leading strands grow toward each fork; lagging strands grow away in fragments.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
-
-@image
-
-![Each fork has one leading strand growing toward it and one lagging strand built in fragments.](assets/lect18c-dna_replication/dna-fork-59-polarity.drawn.svg)
-
-@caption
-
-Strand polarity determines whether synthesis proceeds toward or away from each fork.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
-
-@image
-
-![DNA polymerase follows the fork while extending the leading strand 5-prime to 3-prime.](assets/lect18c-dna_replication/dna-fork-60-leading-review.drawn.svg)
-
-@caption
-
-DNA polymerase follows the fork and continuously extends the leading strand 5-prime to 3-prime.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
-
-@image
-
-![RNA primers start successive Okazaki fragments, each growing 5-prime to 3-prime away from the fork.](assets/lect18c-dna_replication/dna-fork-61-lagging-review.drawn.svg)
-
-@caption
-
-Primers start successive lagging-strand fragments, which each grow 5-prime to 3-prime away from the fork.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: one-panel
-
-# Bacterial DNA Replication Proteins
-
-@body
-
-{table-style=standard}
-| Step at the fork | Protein action |
-| --- | --- |
-| Open the helix | Helicase separates the parental strands |
-| Protect templates | Single-strand binding proteins bind exposed DNA |
-| Ease twisting | Topoisomerase reduces strain ahead of the fork |
-| Start synthesis | Primase lays primers on new strands |
-
-@citation
-
-Source: OpenStax, _Biology 2e_, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: one-panel
-
-# Bacterial DNA Replication Proteins
-
-@body
-
-{table-style=standard}
-| Enzyme / protein | Main job during bacterial replication |
-| --- | --- |
-| DNA polymerase III | Extends new DNA 5&prime;->3&prime; from a primer; proofreads 3&prime;->5&prime; |
-| DNA polymerase I | Removes RNA primer 5&prime;->3&prime; and replaces it with DNA |
-| DNA ligase | Seals the remaining nick between DNA segments |
-
-@citation
-
-Source: OpenStax, _Biology 2e_, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: section
-
-# Know all of the previous steps for the upcoming Quiz
 === layout: two-panels
 
-# *DNA Replication Machine*
+# A Mismatch at the Growing End
 
 @left
 
-- Multiple proteins work together to replicate DNA accurately.
-- In the bacterial replisome model, two DNA polymerases coordinate synthesis at one fork.
-- A loop lets lagging-strand synthesis proceed 5-prime to 3-prime as the fork opens.
+![A terminal mismatch is removed by three-prime-to-five-prime exonuclease activity, then synthesis resumes five-prime to three-prime.](assets/lect18c-dna_replication/repairstrand18-73-proofreading.svg)
 
 @right
 
-![The replisome coordinates leading-strand synthesis with a looped lagging-strand template.](assets/lect18c-dna_replication/dna-fork-65-replisome.drawn.svg)
+A recently added base does not pair correctly.
+
+Many DNA polymerases can remove that nucleotide from the 3&prime; end. DNA synthesis then resumes from the corrected end.
+
+Point to where the enzyme stops extending and starts removing.
 
 @citation
 
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: big-image
-
-@image
-
-![A replisome shows both polymerases extending new DNA 5-prime to 3-prime as the fork advances.](assets/lect18c-dna_replication/dna-fork-66-trombone-loop.drawn.svg)
-
-@caption
-
-At the fork, polymerase moves with the leading strand's 3-prime end but loops the lagging-strand template so both polymerases can work together.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: section
-
-# Proofreading and Repairing DNA
+OpenStax, _Biology 2e_, [section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair).
 
 === layout: two-panels
 
-# *DNA Proofreading & Repair*
+# An Internal Mismatch After Copying
 
 @left
 
-- Initial copying can have [1 error per 10,000 base pairs]{color=red}, often from incorrect nucleotide pairing.
-- During replication, DNA polymerase proofreads the new strand; mismatch repair can correct errors that escape proofreading.
-- Proofreading and repair improve accuracy to [only 1 error per 1,000,000,000 (billion) base pairs]{color=red}.
+A mismatched base remains inside a newly copied strand.
 
-@right
-
-![A mismatch remains in an internal position of a completed daughter strand; mismatch recognition marks the post-copy repair route.](assets/lect18c-dna_replication/repairstrand18-68-mismatch-overview.svg)
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: section
-
-# Proofreading
-
-=== layout: one-plus-two-panels
-
-# *E. coli DNA Polymerase I*
-
-@left
-
-- DNA polymerase I has three distinct activities\:
-  - [5&prime;&#8594;3&prime; polymerase activity]{color=red} extends DNA
-  - [3&prime;&#8594;5&prime; exonuclease activity]{color=blue} proofreads
-  - [5&prime;&#8594;3&prime; exonuclease activity]{color=#00A933} removes RNA primers
-- Each activity is performed by a distinct domain.
-
-@top-right
-
-![DNA polymerase I extends a primer from its free three-prime end while reading the antiparallel template.](assets/lect18c-dna_replication/repairstrand18-70-extension.svg)
-
-@bottom-right
-
-![3-prime to 5-prime proofreading and 5-prime to 3-prime primer removal by exonuclease](assets/lect18c-dna_replication/repair18-70-polymerase-domains.svg)
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: two-panels
-
-# *Mismatch Repair After Replication*
-
-@left
-
-- During replication, DNA polymerase proofreads: 3&#8242; to 5&#8242; exonuclease removes a mismatch; 5&#8242; to 3&#8242; synthesis resumes.
-- After replication, MSH2-MSH3 or MSH2-MSH6 recognizes a mismatch; MLH1-PMS2 coordinates repair.
-- Excision removes the new-strand segment; DNA polymerase &#948;/&#949; fills the gap, and DNA ligase I seals the nick.
+- Proteins recognize the mismatch and identify the new strand.
+- A segment of that strand is removed.
+- DNA polymerase fills the gap using the old strand. Ligase seals the nick.
 
 @right
 
@@ -833,75 +460,9 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
 In E. coli, MutS recognizes and binds the mismatch, MutL coordinates repair proteins, and MutH cuts the unmethylated new strand at a nearby hemimethylated GATC site. The figure shows the eukaryotic counterpart: MSH complexes detect the mismatch, MLH1-PMS2 coordinates repair, excision removes the new-strand segment, a DNA polymerase fills the gap, and ligase seals the nick.
 
-=== layout: one-panel
-
-
-@body
-
-![A mismatched nucleotide sits at the growing three-prime end of a daughter strand during DNA replication.](assets/lect18c-dna_replication/repairstrand18-72-growing-end.svg)
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 === layout: two-panels
 
-# *Proofreading*
-
-@left
-
-![A terminal mismatch is removed by three-prime-to-five-prime exonuclease activity, then synthesis resumes five-prime to three-prime.](assets/lect18c-dna_replication/repairstrand18-73-proofreading.svg)
-
-@right
-
-- DNA polymerases have 3&#180;&#8594; 5&#180; proofreading domain to check nucleotides during synthesis.
-- It can remove mismatched nucleotides in 3&#180; to 5&#180; direction.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: two-panels
-
-# *Proofreading*
-
-@left
-
-![Sequential diagrams show a mismatched nucleotide removed from the DNA strand before synthesis continues.](assets/lect18c-dna_replication/repair18-74-primer-requirement.svg)
-
-@right
-
-- Proofreading and primer-independent initiation have opposite requirements.
-- DNA polymerase proofreading requires a primer.
-- RNA polymerases can initiate without a primer; some also proofread.
-
-@citation
-
-Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: two-panels
-
-# *Proofreading*
-
-@left
-
-![Molecular rendering of duplex DNA bound to a mutant DNA polymerase I Klenow fragment (PDB 1KLN).](assets/lect18c-dna_replication/repair18-75-goodsell.png)
-
-@right
-
-- The pink protein is a mutant DNA polymerase I Klenow fragment; the bound DNA is orange/coral.
-- DNA polymerase proofreading removes a mismatched 3&#8242; end with 3&#8242; to 5&#8242; exonuclease activity.
-- RNA polymerase starts RNA without a primer.
-- Some RNA polymerases proofread by backtracking and cleaving the RNA.
-
-@citation
-
-PDB 1KLN: Beese et al. 1993 (CC0 1.0); RCSB; Goodsell-Oxillustrate.
-Concept: OpenStax, _Biology 2e_ 14.6 (CC BY-NC-SA 4.0).
-=== layout: section
-
-# Nucleotide Excision Repair
-
-=== layout: two-panels
-
-# *Nucleotide Excision Repair*
+# Damage Distorts the Duplex
 
 @left
 
@@ -917,6 +478,60 @@ Concept: OpenStax, _Biology 2e_ 14.6 (CC BY-NC-SA 4.0).
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
+
+=== layout: one-panel
+
+# Choose by Location and Timing
+
+@body
+
+- **New mismatch at the growing tip:** proofreading during copying.
+- **Internal mismatch left after copying:** mismatch repair.
+- **DNA damage such as a UV-linked dimer:** nucleotide excision repair.
+
+A gap needs an extendable 3&prime; end and a template. At the very end of a linear chromosome, which one can be missing?
+
+@citation
+
+OpenStax, _Biology 2e_, [section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair).
+
+@speaker-notes
+
+Ask the last question without confirming. Connect to the terminal RNA primer in 18D. UV-related DNA damage gives students a health example without turning this into an exposure or treatment lesson.
+
+=== layout: subsection
+
+# Study the Fork and Repair
+
+=== layout: one-panel
+
+# Practice and Reading
+
+@body
+
+- **Unit 3, page 40:** replication fork triage. Identify the first failed job in each case.
+- **OpenStax 14.3:** replication models and Meselson-Stahl.
+- **OpenStax 14.4-14.5:** origins, polymerases, primers, and forks.
+- **OpenStax 14.6:** proofreading, mismatch repair, and nucleotide excision repair.
+
+=== layout: two-panels
+
+# A Looped Lagging Strand
+
+@left
+
+- Multiple proteins work together to replicate DNA accurately.
+- In the bacterial replisome model, two DNA polymerases coordinate synthesis at one fork.
+- A loop lets lagging-strand synthesis proceed 5-prime to 3-prime as the fork opens.
+
+@right
+
+![The replisome coordinates leading-strand synthesis with a looped lagging-strand template.](assets/lect18c-dna_replication/dna-fork-65-replisome.drawn.svg)
+
+@citation
+
+Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: two-panels
 
 # Damage Recognition and Excision
@@ -932,6 +547,7 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: two-panels
 
 # Repair Synthesis
@@ -947,6 +563,7 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
+
 === layout: two-panels
 
 # Sealing the Repaired DNA
@@ -962,79 +579,6 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# *DNA Replication*
-
-@body
-
-- In semiconservative replication, each daughter DNA molecule contains one parental strand and one new strand.
-- Helicase separates the strands, primase adds RNA primers, DNA polymerase adds nucleotides, and ligase seals gaps.
-- The steps are strand unwinding by helicase, primer addition by primase, DNA synthesis by DNA polymerase, and gap sealing by ligase.
-
-=== layout: big-image
-
-@image
-
-![A DNA duplex branches into two daughter duplexes after one round, then four granddaughter duplexes after a second round.](assets/lect18c-dna_replication/models18-83-summary.svg)
-
-@caption
-
-Semiconservative replication predicts one old strand and one new strand in each daughter molecule.
-
-@citation
-
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
-
-=== layout: one-panel
-
-# *Meselson-Stahl Experiment*
-
-@body
-
-Grow _E. coli_ in ^15^N, then shift cells to ^14^N.
-
-{table-style=standard}
-| Replication rounds | DNA bands | Evidence |
-| --- | --- | --- |
-| 1 | One intermediate-density band | Rules out conservative model |
-| 2 | Intermediate and light (^14^N) bands | Rules out dispersive; supports semiconservative |
-
-@citation
-
-Source: OpenStax Biology 2e, CC BY-NC-SA 4.0; openstax.org.
-
-=== layout: one-panel
-
-# *DNA Polymerases*
-
-@body
-
-- DNA polymerase extends the new strand at its 3&prime; end.
-- Proofreading removes a mismatch with 3&prime; to 5&prime; exonuclease activity.
-- Synthesis then resumes 5&prime; to 3&prime;.
-
-@citation
-
-Source: OpenStax Biology 2e, CC BY-NC-SA 4.0; openstax.org.
-
-=== layout: one-panel
-
-# *DNA Replication Errors*
-
-@body
-
-- Copying errors occur during replication; UV light and chemicals can damage DNA separately.
-- Mismatch repair corrects some copying mismatches. Nucleotide excision repair removes damaged segments, including some UV lesions.
-- Unrepaired errors or damage can contribute to mutations.
-
-@citation
-
-Source: OpenStax Biology 2e, CC BY-NC-SA 4.0; openstax.org.
 
 === layout: bookend
 

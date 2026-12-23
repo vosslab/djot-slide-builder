@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="417" viewBox="-2 -4 268 417" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Human trypsinogen activation</title>
+<desc id="figure-desc">Enteropeptidase removes the N-terminal activation peptide from human cationic trypsinogen. The new N terminus stabilizes the active-site loops of trypsin.</desc>
+<metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
+<g id="before-cleavage">
+<text font-weight="700" x="130" y="26" font-size="27" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Trypsinogen</text>
+<text x="130" y="49" font-size="20" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Inactive</text>
+<g id="zymogen-fold" transform="translate(83 60)">
+<path d="M5 40 C8 23 13 13 26 12 C33 1 54 2 60 9 C74 7 80 19 83 35 C91 47 83 63 77 67 C68 77 52 72 44 78 C29 86 13 71 11 59 C4 53 1 49 5 40 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 54 C73 48 83 49 89 53 C100 49 102 38 113 34 C122 27 133 33 141 36 C156 31 168 44 166 56 C177 65 172 81 165 85 C160 101 138 102 127 97 C116 102 105 98 98 95 C83 99 72 85 75 74 C66 70 64 62 68 54 Z" fill="#84CDFA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 48 Q18 32 28 23 l 5 5 Q25 35 25 40 l 6 1 -8 12 -8 -10 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 19 Q31 37 36 49 l -5 -1 10 11 6 -13 -5 1 Q40 36 47 21 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 53 Q46 41 56 24 l -5 -2 12 -8 1 14 -4 -2 Q54 41 59 52 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M97 68 Q100 82 116 88 l 2 -6 Q107 78 104 72 l 5 -1 -11 -8 -5 11 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 85 Q113 70 125 55 l -5 -2 13 -7 1 14 -4 -2 Q123 67 132 80 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141 51 Q151 59 147 73 l 5 -2 -6 13 -9 -10 5 -1 Q145 62 137 57 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71 39 C77 37 75 31 82 30 M89 34 l 3 2 M99 39 l 3 1" fill="none" stroke="#043E62" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M25 105 C33 98 39 99 48 106 S73 111 88 99" fill="none" stroke="#344651" stroke-width="11" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 105 C33 98 39 99 48 106 S73 111 88 99" fill="none" stroke="#FFAE80" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78 96 l 8 16 M 85 95 l 8 16" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 78 96 l 8 16 M 85 95 l 8 16" fill="none" stroke="#662500" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="24" y="86" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">N</text>
+<path d="M45 113 L35 124 V132" fill="none" stroke="#344651" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="152" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Activation</text>
+<text x="46" y="172" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">peptide</text>
+</g>
+<g id="activation-cleavage">
+<text font-weight="700" x="130" y="196" font-size="19" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Enteropeptidase</text>
+<line x1="130" y1="207" x2="130.0" y2="220.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 130 232 L 124 220 136 220 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="after-cleavage">
+<g id="trypsin-fold" transform="translate(83 251)">
+<path d="M5 40 C8 23 13 13 26 12 C33 1 54 2 60 9 C74 7 80 19 83 35 C91 47 83 63 77 67 C68 77 52 72 44 78 C29 86 13 71 11 59 C4 53 1 49 5 40 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 54 C73 48 83 49 89 53 C100 49 102 38 113 34 C122 27 133 33 141 36 C156 31 168 44 166 56 C177 65 172 81 165 85 C160 101 138 102 127 97 C116 102 105 98 98 95 C83 99 72 85 75 74 C66 70 64 62 68 54 Z" fill="#84CDFA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 48 Q18 32 28 23 l 5 5 Q25 35 25 40 l 6 1 -8 12 -8 -10 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 19 Q31 37 36 49 l -5 -1 10 11 6 -13 -5 1 Q40 36 47 21 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 53 Q46 41 56 24 l -5 -2 12 -8 1 14 -4 -2 Q54 41 59 52 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M97 68 Q100 82 116 88 l 2 -6 Q107 78 104 72 l 5 -1 -11 -8 -5 11 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 85 Q113 70 125 55 l -5 -2 13 -7 1 14 -4 -2 Q123 67 132 80 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141 51 Q151 59 147 73 l 5 -2 -6 13 -9 -10 5 -1 Q145 62 137 57 Z" fill="#043E62" stroke="none" stroke-width="2.5" opacity="0.61" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69 37 C81 32 87 44 91 47 C96 49 100 44 103 41" fill="none" stroke="#043E62" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M79 58 C82 53 86 52 89 53" fill="none" stroke="#043E62" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M23 258 C31 251 37 252 46 259 S57 259 63 254" fill="none" stroke="#344651" stroke-width="11" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 258 C31 251 37 252 46 259 S57 259 63 254" fill="none" stroke="#FFAE80" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="41" y="290" font-size="17" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Released</text>
+<text x="41" y="309" font-size="17" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">peptide</text>
+<text font-weight="700" x="130" y="380" font-size="27" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Trypsin</text>
+<text x="130" y="403" font-size="20" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Active</text>
+</g>
+</svg>

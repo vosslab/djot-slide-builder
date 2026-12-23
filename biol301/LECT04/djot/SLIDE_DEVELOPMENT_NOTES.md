@@ -117,7 +117,31 @@ and variable R group.
 
 The archived `biol301/old/Current-Unit_1-Spring_2024/lect04e-protein.pdf` provides concept
 and sequence context for secondary structure, folding, denaturation, chaperonins, and structure
-determination. Current secondary-structure models are in `assets/lect04e-protein/secondary-structure-models.svg` (slide 41). The TEM instrument photo on slide 72 is `assets/lect04e-protein/cc04-72-tem-microscope.jpg`, credited on-slide to Johannes Schneider under CC BY-SA 4.0. The slide 73 hSVCT1 image is `assets/lect04e-protein/cc04-73-tem-protein-orientations.png`, credited on-slide to Boggavarapu et al., PLOS ONE 8(10): e76427 (2013), Figure 3A, CC BY 4.0; it retains the source annotations and 100 nm scale bar. The PDB poster crops retain their source title, "Molecular Machinery: A Tour of the Protein Data Bank."
+determination. The TEM instrument photo on slide 72 is `assets/lect04e-protein/cc04-72-tem-microscope.jpg`, credited on-slide to Johannes Schneider under CC BY-SA 4.0. The slide 73 hSVCT1 image is `assets/lect04e-protein/cc04-73-tem-protein-orientations.png`, credited on-slide to Boggavarapu et al., PLOS ONE 8(10): e76427 (2013), Figure 3A, CC BY 4.0; it retains the source annotations and 100 nm scale bar. The PDB poster crops retain their source title, "Molecular Machinery: A Tour of the Protein Data Bank."
+
+The secondary-structure practice uses original, unmodified RCSB structure-summary JPEGs
+`1mbn.jpeg`, `1ten.jpeg`, and `1ubq.jpeg` in `assets/lect04e-protein/`. A is sperm-whale
+myoglobin (1MBN; H. C. Watson and J. C. Kendrew); B is a human tenascin fibronectin type III
+domain (1TEN; D. J. Leahy, W. A. Hendrickson, I. Aukhil and H. P. Erickson); C is human
+ubiquitin (1UBQ; S. Vijay-Kumar, C. E. Bugg and W. J. Cook). Structure pages are
+https://www.rcsb.org/structure/1MBN, https://www.rcsb.org/structure/1TEN and
+https://www.rcsb.org/structure/1UBQ; the https://www.rcsb.org/pages/usage-policy applies CC0 1.0
+to structure-summary molecular images. Downloaded 2026-12-23 from `https://cdn.rcsb.org/images/structures/pdb/pdb_0000<ID>_assembly-1.jpeg` (lowercase ID). The models illustrate visible coiled ribbons and adjacent strand arrows, not hydrogen bonds; color is not a secondary-structure key. The old schematic is retained as source history.
+
+`myoglobin.webp` is a coordinate-based space-filling model of 1MBN, not a folding animation.
+It was rendered from PDB assembly 1 using Goodsell Oxillustrate with default scene and transparent
+background: `illustrate --pdb 1mbn --assembly 1 --output myoglobin.webp`. The PDB coordinates
+are CC0 1.0; the resulting course rendering is separate from the source data. Default scene and
+remote coordinates are not pinned; a saved CIF and scene would improve reproducibility.
+
+The 04C glucose anomers use `glucose-anomers-repaired.drawn.svg`: a targeted repair of the
+original course Ferrum output, retained as `glucose-anomers.drawn.svg`. Both panels use the
+original alpha Haworth geometry; beta exchanges the C1 H and OH positions and bond endpoints.
+The nested viewports are flattened. C1 OH is down in alpha and up in beta; other substituents
+are unchanged. Production record: `_temp/recording/structures/repair.py` and report, reviewed
+against OpenStax section 3.2; no fresh Ferrum render was available. The historical 258-billion-ton
+estimate has unresolved source and gross/net meaning and is excluded from narration. Slide 9
+instead uses Field et al. (1998) Table 1 historical annual NPP estimates, not gross fixation.
 
 Slides 5 and 6 replace the imported protein-role collages with two labeled 2 by 2 icon sets and
 native role bullets. The original `image_001.jpg` and `image_002.jpg` remain in the assets folder.
@@ -136,4 +160,55 @@ panels.
 
 Unchanged OpenStax Figures 3.26, 3.28, 3.29, and 3.30 are credited on-slide under CC BY-NC-SA
 4.0. They respectively show sickle-cell hemoglobin sequence/aggregation, secondary backbone
-folds, tertiary side-chain interactions, and the four levels of protein structure. Their source credits remain visible on the corresponding slides.
+folds, tertiary side-chain interactions, and the four levels of protein structure. The source
+names A. Rao, K. Ryan, S. Fletcher, and A. Tag (Texas A&M) for Figure 3.28, and A. Rao,
+K. Ryan, and A. Tag for Figure 3.30. Their source credits remain visible on the slides.
+
+### Evidence-first teaching pass
+
+Older slide numbers in these notes refer to the preceding source order. OpenStax Biology 2e
+sections 3.1–3.4 continue as the assigned readings. Campbell Biology, 12th ed., Concepts
+5.1–5.4 offered a comparison for coverage. All D3 asset files and originals were retained.
+
+- **04B** begins with the outcome of a single cut. The existing native A–E model retains
+  the 45/60/30 s commitment, comparison, and check. The course diagrams provide the
+  H/OH convention first. The two existing OpenStax maltose figures supply the worked
+  molecular structure after the model answer. Illustration credits stay with the pair.
+- **04C** places the original starch-in-plant and cellulose-microfibril diagrams side by side
+  on A Starch Granule and a Cellulose Fiber. The figures are schematic and use different
+  scales. Cellulose reappears as the molecular explanation for the wall fiber, with covalent
+  linkages distinguished from attractions between chains. The repaired Ferrum structures
+  stay in the live explanation with C1 labeled. The potato example,
+  glycogen, chitin, Field et al. NPP, and cellulose textbook credits remain where used.
+  The generic opening disaccharide illustration is no longer placed. Both sugar roles and
+  named disaccharides retain student-visible review material.
+- **04D** places OpenStax Figure 3.16 in Find the Tail That Bends. It displays 18-carbon
+  stearic acid on top, cis oleic acid in the middle, and the straighter trans example at
+  the bottom. The prompt holds length and temperature constant and asks which shapes
+  allow close contact. The same comparison reappears in the butter transfer. The A–G
+  classification uses the same original art on question and key pages. OpenStax Figures
+  3.19 and 3.20 are unchanged. The motion is a course model of tail movement, with the
+  course static cross-section immediately preceding it for a visible still state.
+- **04E** keeps PDB 3PTB active-site binding views visible as different representations of
+  the same coordinate model. The A–C ribbon question retains the three previously approved
+  RCSB views plus their IDs and adjacent feedback. Hemoglobin uses 2HHB; 1BKV is explicitly
+  called a collagen-like peptide model. The receptor text is an original stipulated teaching
+  model. Its changed observation separates one-chain shape from subunit dissociation.
+  Peptide bond formation is taught through two matching native static frames, with the current
+  OpenStax and course figures in the review sequence. The frames track the net H/OH accounting
+  and keep the side-chain fragments in the same columns. They do not depict the ribosome's
+  activated-substrate mechanism.
+- **04E role composites** use the exact historical Bioicons CC BY 3.0 copies documented above.
+  The first caption's change notice includes the altered antibody line weight and shade. The
+  second panel has no antibody and reports cropping, scaling and arrangement. The other two
+  cells of the composites named above were drawn for the course. Public source copies are
+  [enzyme](https://bioicons.com/icons/cc-by-3.0/Intracellular_components/Servier/enzyme-blue.svg),
+  [antibody](https://bioicons.com/icons/cc-by-3.0/Blood_Immunology/Servier/antibody.svg),
+  [channel](https://bioicons.com/icons/cc-by-3.0/Receptors_channels/Servier/channel-lid-ions-membrane.svg),
+  [receptor](https://bioicons.com/icons/cc-by-3.0/Receptors_channels/Servier/receptor-membrane-ligand.svg),
+  [myosin](https://bioicons.com/icons/cc-by-3.0/Human_physiology/Servier/myosin.svg), and
+  [collagen](https://bioicons.com/icons/cc-by-3.0/Tissues/Servier/collagen-3d.svg).
+
+The class stops at What Lines Up? in 04C and returns to Which Tails Pack Closely? in 04D.
+Named review divisions keep the additional figures and problems visible in the distributed
+deck. The Day 04 handoff records timing, moved and repeated placements, and practice cues.

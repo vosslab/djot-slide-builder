@@ -32,6 +32,71 @@ OpenStax, _Biology 2e_, section 15.5.
 
 # Reading Ribosome Structure and Function
 
+=== layout: one-panel
+
+# Where Does a Secreted Protein Begin?
+
+@body
+
+In 06D, a digestive enzyme entered the ER, then traveled through the Golgi for secretion.
+
+Two models: A. Translation begins on a free ribosome. B. Translation begins on a permanently ER-bound ribosome.
+
+Write or type a choice and reason (1 min). Compare or check alone (1 min); revise (1 min).
+
+@speaker-notes
+
+Both models place the finished cargo on the ER-to-Golgi route. Ask what observation could distinguish where translation starts. Do not reveal the route until students commit.
+
+=== layout: one-panel
+
+# Feedback: The Signal Changes the Route
+
+@body
+
+- Translation begins on a free ribosome in the cytosol.
+- An emerging ER signal sequence directs the ribosome and nascent chain to the ER membrane.
+- Translation continues as the chain enters the ER; ribosomes are not permanently assigned to one destination.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 4.3 and 15.5.
+
+@speaker-notes
+
+This is a eukaryotic secretory-cargo example. A signal recognition particle binds the emerging signal and helps target the translating complex to the ER. A location measurement following the same nascent chain over time could distinguish the two models; the models alone are not a measurement. Connect to 06D's ER, vesicle, Golgi and secretion route.
+
+=== layout: one-panel
+
+# Evidence: Which Ribosomes Bind Membranes?
+
+@body
+
+Walter and Blobel compared translating complexes in a cell-free system:
+
+- Complexes making secretory prolactin bound ER-derived membrane vesicles.
+- Complexes making cytoplasmic globin did not bind in this comparison.
+- Removing SRP abolished binding; adding SRP restored it.
+
+What does this result support? What does it not show about a ribosome's permanent identity?
+
+@citation
+
+[Walter and Blobel (1981), *Journal of Cell Biology*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2111991/).
+
+@speaker-notes
+
+Give 30 seconds to write or type and 30 seconds to compare or check alone. Feedback: binding depends on the nascent cargo and SRP in this system; this comparison alone does not follow a single ribosome over time or prove a permanently dedicated ribosome type. Return to the route above.
+
+=== layout: one-panel
+
+# Feedback: Cargo Helps Determine Location
+
+@body
+
+- In this comparison, SRP was needed for selective membrane binding.
+- The result does not follow one ribosome over time or establish permanent ribosome types.
+
 
 === layout: two-panels
 
@@ -50,7 +115,7 @@ OpenStax, _Biology 2e_, section 15.5.
 
 @citation
 
-[PDB 1FKA](https://www.rcsb.org/structure/1FKA), Schluenzen et al. (2000).
+Course render using Goodsell Oxillustrate; [PDB 1FKA](https://www.rcsb.org/structure/1FKA), Schluenzen et al. (2000), wwPDB coordinate data CC0.
 
 
 === layout: one-panel
@@ -61,63 +126,6 @@ OpenStax, _Biology 2e_, section 15.5.
 
 - Ribosomes facilitate specific coupling of tRNA anticodons with mRNA codons in protein synthesis.
 - The two ribosomal subunits (large and small) are made of proteins and *ribosomal RNA (rRNA)*.
-
-
-=== layout: two-panels
-
-# Early Electron Microscopy Revealed Ribosome Shape
-
-@left
-
-![Simulated views of the 70S ribosome from X-ray coordinates; not electron micrographs](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/em22-4v42-coordinate-views.svg)
-
-@right
-
-- 1960 negative-stain images showed two unequal subunits and a cleft.
-- The computed views show a later X-ray model, not the original images.
-- Early microscopy revealed overall shape, not atomic detail.
-
-@citation
-
-Huxley and Zubay (1960), [*Journal of Molecular Biology*](https://doi.org/10.1016/S0022-2836(60)80003-4); Moore (2007), [ribosome history](https://doi.org/10.1128/ecosalplus.2.5.1); Yusupov et al. (2001), [PDB 4V42](https://doi.org/10.2210/pdb4V42/pdb).
-
-
-=== layout: two-panels
-
-# Mid-1970s: Coarse Models Captured Ribosome Shape
-
-@left
-
-![Course schematic of James Lake's coarse 50S and 30S plaster models](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-soap-models.svg)
-
-@right
-
-- Electron microscopy gave researchers outlines to interpret.
-- James Lake used those views to model the approximate shapes of the 50S and 30S subunits.
-- Plaster models helped compare ribosome shape before atomic structures were available.
-
-@citation
-
-Moore (2007), [ribosome history](https://doi.org/10.1128/ecosalplus.2.5.1).
-
-
-=== layout: two-panels
-
-# Neutron Scattering Constrained Protein Locations
-
-@left
-
-![Conceptual 30S outline with generic markers and pairwise links; not to scale](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/em22-neutron-distance-triangulation.svg)
-
-@right
-
-- Deuterated protein pairs gave neutron-scattering distance estimates.
-- Combining pairwise distances constrained relative locations; it did not reveal atomic coordinates.
-- Reported *E. coli* 30S separations: S2-S5, 105 &#197;; S3-S7, 115 &#197;; S5-S8, 35 &#197;.
-
-@citation
-
-[Engelman et al. (1975)](https://doi.org/10.1016/0022-2836(75)90374-5), J. Mol. Biol.; [Langer et al. (1978)](https://doi.org/10.1016/0022-2836(78)90197-3), J. Mol. Biol.
 
 
 === layout: two-panels
@@ -137,7 +145,7 @@ Moore (2007), [ribosome history](https://doi.org/10.1128/ecosalplus.2.5.1).
 
 @citation
 
-[PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000).
+Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
 
 
 === layout: one-panel
@@ -199,300 +207,6 @@ Sucrose links glucose and fructose through an &#945;(1&#8594;2)&#946; glycosidic
 
 Sugar cubes: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3586.jpg), CC BY-SA 4.0. Rock sugar: [Fran&#231;ois Nguyen](https://commons.wikimedia.org/wiki/File:Single_crystal_rock_sugar.jpg), CC BY 2.0.
 
-
-=== layout: big-image
-
-@image
-
-![One protein-shaped unit and a dimer](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-14.svg)
-
-@caption
-
-*Two monomers form a dimer.*
-
-
-=== layout: big-image
-
-@image
-
-![Dimers, a tetramer, and an assembly of 36 schematic subunits](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-15.svg)
-
-@caption
-
-*How many tetramers make 36 subunits?*
-
-@speaker-notes
-
-Nine tetramers make the 36-subunit assembly.
-
-
-=== layout: big-image
-
-@image
-
-![A 36-subunit repeat and smaller copies continuing through a crystal](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-16.svg)
-
-@caption
-
-*A 36-subunit unit can repeat through a crystal.*
-
-@speaker-notes
-
-A crystal repeat is a packing description; it does not establish a natural oligomer.
-
-
-=== layout: big-image
-
-@image
-
-![Repeated schematic crystal cells with contacts across cell boundaries](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-17.svg)
-
-@caption
-
-*Crystal contacts extend between neighboring repeats.*
-
-@speaker-notes
-
-Six unit cells are shown; each contains 36 schematic subunits. Dashed lines indicate crystal contacts between repeats.
-
-
-=== layout: big-image
-
-@image
-
-![Aligned and shifted arrangements of schematic crystal repeats](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-18.svg)
-
-@caption
-
-*Crystal contacts can differ from biological interfaces.*
-
-@speaker-notes
-
-Each outlined unit represents the same 36-subunit repeat; shifted rows show a different hypothetical crystal packing. Amber dashed marks indicate contacts between repeats, not evidence of biological oligomerization.
-
-
-=== layout: one-panel
-
-# Protein Crystals Under the Microscope
-
-@body
-
-![Protein crystals used in X-ray crystallography; CSIRO, 2003](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-protein-crystals.jpg)
-
-![DNase I protein crystals; Alex McPherson, NIH image](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-dnase-crystals.jpg)
-
-@citation
-
-[CSIRO, CC BY 3.0](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg); [NIH image, public domain](https://commons.wikimedia.org/wiki/File:DNase1.jpg).
-
-=== layout: section
-
-# How do you crystalize a protein?
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop container and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-drop-balanced.svg)
-
-@right
-
-- container
-- cover slip
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Container, PEG reservoir, and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-exchange.svg)
-
-@right
-
-- container + reservoir (10% PEG)
-- cover slip
-- usually contains like 10% PEG 4000
-
-=== layout: four-panels
-
-# *Polyethylene Glycol (PEG)*
-
-@top-left
-
-![Explicit PEG chain with oxygen atoms separated by two CH2 groups](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-repeat.svg)
-
-@top-right
-
-![PEG repeat unit brackets enclose two CH2 groups and one ether oxygen, with H2O nearby](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-hydration.svg)
-
-@bottom-left
-
-![Two beakers show a clear solution and a cloudy mixture with dispersed solid](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.svg)
-
-@bottom-right
-
-![Generic bottle labeled PEG](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-generic-product.svg)
-
-@speaker-notes
-
-PEG is also used as an ingredient in common laxative products.
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop setup, archive page 22](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-mixed-solutes.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- protein sample, \~10mg/mL
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop setup, archive page 23](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-protein-contacts.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- mix protein + reservoir (net 5% PEG)
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop setup, archive page 24](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-supersaturation.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- mix protein + reservoir (net 5% PEG)
-
-- allow gentle mixing
-- OR
-- mix with pipet
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop placement, archive page 25](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-section-chamber.svg)
-
-@right
-
-- protein + reservoir
-- net 5% PEG
-- container + reservoir (10% PEG)
-- put cover slip over reservoir
-
-=== layout: one-panel
-
-
-@body
-
-![Labeled hanging-drop chamber, archive page 26](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-water-leaving.svg)
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 27](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-gradient.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- protein + reservoir
-- net 5% PEG
-
-- [vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)]{color=#990000}
-
-- hypotonic
-
-- hypertonic
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 28](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- protein + reservoir
-- net 7.5% PEG
-
-- [as volume gets smaller the protein concentration increases]{color=#990000}
-
-- vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)
-
-- hypotonic
-
-- hypertonic
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 29](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-crystal-growth.svg)
-
-@right
-
-
-- Drop and reservoir: 10% PEG each
-- Water leaves the drop; PEG and protein concentrate
-- Vapor pressures approach equilibrium
-- Equilibration can take 1-4 weeks
-
-=== layout: one-panel
-
-# *Overall Process*
-
-@body
-
-![Two drawings contrast a large round drop above a pale reservoir with small clustered crystals in a drop.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-order-vs-disorder.svg)
-
-@citation
-McPherson & Gavira, Acta Cryst. F 70, 2-20 (2014).
 
 === layout: section
 
@@ -789,7 +503,7 @@ Original BIOL 301 teaching illustration; simplified schematic.
 
 @citation
 
-[MRC LMB photo, date unlisted; Kendrew et al. 1960](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg)
+[MRC Laboratory of Molecular Biology photo](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5; photographer and date unlisted. Kendrew et al. (1960).
 
 === layout: one-panel
 
@@ -803,7 +517,7 @@ These are later coordinate-based views of one folded chain and its heme region, 
 
 @citation
 
-[D. S. Goodsell, PDB 1MBN/1PMB (1960/1990)](https://pdb101.rcsb.org/motm/001)
+[David S. Goodsell, PDB 101](https://pdb101.rcsb.org/motm/001), CC BY 4.0; PDB 1MBN/1PMB data CC0. JPEG converted to WebP.
 
 === layout: one-panel
 
@@ -817,7 +531,7 @@ The later model shows four globin chains arranged around four heme groups. Perut
 
 @citation
 
-[D. S. Goodsell; Bolton & Perutz, 1970](https://doi.org/10.1038/228551a0)
+[David S. Goodsell, PDB 101](https://pdb101.rcsb.org/motm/41), CC BY 4.0; PDB 2DHB data CC0. First GIF frame converted to WebP. Bolton & Perutz (1970).
 
 === layout: two-panels
 
@@ -897,84 +611,174 @@ The map is an estimate from diffraction data. The atomic trace is an interpretat
 
 === layout: two-panels
 
-# Ribosome Structures: A Research Milestone
+# Early Micrographs Show Ribosome Shape
 
 @left
 
-![Original schematic of the ribosome's large and small subunits](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-overview.svg)
+![Negative-stain electron micrograph of rat liver ribosomes with the original 0.1 micrometer scale bar](assets/lect22b-historical-structures/22b-haga-rat-ribosomes-1970.jpg)
 
 @right
 
-- The ribosome combines a small and large subunit.
-- Scientists used microscopy and crystallography to investigate its structure.
+- In 1960, Huxley and Zubay saw a cleft between unequal subunits in *E. coli* ribosomes.
+- This 1970 micrograph shows rat liver ribosomes. The arrows marked *d* point to dark spots in the furrow.
 
 @citation
 
-Original schematic.
+[Haga et al. (1970), Fig. 3](https://doi.org/10.1083/jcb.47.1.211), © 1970 Rockefeller University Press, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unchanged.
+
+@speaker-notes
+
+These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0022-2836%2860%2980003-4) studied bacteria. The figure is period evidence of what negative-stain microscopy showed for rat liver ribosomes. Find the furrow and the scale bar. Which features can you infer from these images? Return to the question when we compare the density maps.
+
 
 === layout: two-panels
 
-# *1972: Electron Microscope Images and Soap Models*
+# Coarse Models Show How Subunits Fit
 
 @left
 
-![Schematic illustration of early physical ribosome models](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-soap-models.svg)
+![Smoothed coordinate-based rendering of the small blue and large gold E. coli subunits separated for display](assets/lect22b-historical-structures/22b-7k00-coarse-separated.webp)
 
 @right
 
-Electron microscopy and physical models helped researchers reason about ribosome shape.
+- In 1976, James Lake inferred 3D subunit shapes from electron microscope images of *E. coli* ribosomes.
+- His plaster models gave researchers shapes they could hold and compare.
+- This modern model shows the 30S subunit in blue and the 50S in gold.
 
 @citation
 
-Schematic, not historical photography.
+[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X); model: [7K00](https://www.rcsb.org/structure/7K00), CC0 data. Bar 50 Å.
+
+@speaker-notes
+
+Ask students which features they could match from a side view and a front view. The illustration uses a modern atomic model of the same organism, with detail removed to make the overall shapes easier to compare. It does not reproduce the exact contours of Lake's plaster models.
+
 
 === layout: two-panels
 
-# *1980: Yonath Grows Ribosome Crystals*
+# Neutron Scattering Constrained Protein Locations
 
 @left
 
-![Original schematic of ribosome crystals](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-crystals.svg)
+![Conceptual 30S outline with generic markers and pairwise links; not to scale](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/em22-neutron-distance-triangulation.svg)
 
 @right
 
-Ada Yonath and colleagues prepared the first crystals of bacterial ribosomal large subunits.
+- Deuterated protein pairs gave neutron-scattering distance estimates.
+- Combining pairwise distances constrained relative locations; it did not reveal atomic coordinates.
+- Reported *E. coli* 30S separations: S2-S5, 105 &#197;; S3-S7, 115 &#197;; S5-S8, 35 &#197;.
 
 @citation
 
-Schematic; Yonath and Wittmann (1980).
+[Engelman et al. (1975)](https://doi.org/10.1016/0022-2836(75)90374-5), J. Mol. Biol.; [Langer et al. (1978)](https://doi.org/10.1016/0022-2836(78)90197-3), J. Mol. Biol.
+
 
 === layout: two-panels
 
-# *1998: A 9 A Map of the 50S Subunit*
+# How Ribosome Structures Came Into View
 
 @left
 
-![Original schematic of a low-resolution ribosome density map](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-map9.svg)
+![Smoothed coordinate-based rendering of the assembled E. coli ribosome with the small blue subunit above the large gold subunit](assets/lect22b-historical-structures/22b-7k00-coarse-assembled.webp)
 
 @right
 
-Ban and colleagues' map revealed ribosomal RNA helices in the large subunit.
+- The bacterial 70S ribosome brings together a 30S small subunit and a 50S large subunit.
+- What evidence let researchers move from the overall shape to an atomic model?
 
 @citation
 
-Ban et al. (1998), 9 A schematic.
+Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.org/structure/7K00), data CC0. Bar 50 Å.
+
 
 === layout: two-panels
 
-# *1999: A 5 A Map of the 50S Subunit*
+# 1970s: From Micrographs to Models
 
 @left
 
-![Original schematic of a more detailed ribosome density map](repo:biol301/LECT22/djot/assets/lect22b-historical-structures/riboh22-map5.svg)
+![Views of negatively stained Paramecium cytoplasmic 80S ribosomes beside the authors' outline drawings](assets/lect22b-historical-structures/22b-tait-paramecium-80s-1977.png)
 
 @right
 
-The improved map allowed known ribosomal protein structures to be fitted into the density.
+- Lake used different views of *E. coli* ribosomes to infer 3D subunit shapes.
+- In this 1977 study of *Paramecium* 80S ribosomes, the authors compared profiles of particles seen from different angles. Their sketches are on the right.
 
 @citation
 
-Ban et al. (1999), 5 A schematic.
+[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X). Image by [Tait and Knowles (1977), Fig. 2, pp. 139-148](https://doi.org/10.1083/jcb.73.1.139), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), extracted unchanged.
+
+@speaker-notes
+
+Have students look at the middle row and find the cleft labeled c. The panel shows representative views of different particles from the same sample. The views and sketches are from a separate study using eukaryotic cytoplasmic 80S ribosomes. Lake studied bacterial 70S ribosomes. The original figure reports a print magnification of 300,000 times, which does not apply to the projected image.
+
+
+=== layout: two-panels
+
+# 1980: Yonath Grows Ribosome Crystals
+
+@left
+
+![Schematic crystal linked to a plot of one plane of later 1FFK measured X-ray reflections](assets/lect22b-historical-structures/22b-crystal-diffraction.image.svg)
+
+@right
+
+- Ada Yonath and colleagues grew the first crystals of bacterial 50S subunits.
+- Crystals diffract X-rays into spots that carry information about structure.
+- The plot uses later 1FFK data from *Haloarcula marismortui* 50S crystals.
+
+@citation
+
+[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse Å.
+
+@speaker-notes
+
+The first published crystals used bacterial large subunits. The plot uses later public data from archaeal large subunits, which are also 50S. The crystal is a schematic, not a historical photograph. The plotted reciprocal-space plane uses the later 1FFK observed amplitudes. Symmetry-related positions were duplicated to complete the display; these are not separate independent measurements. This is a constructed plot, not a detector image. Brighter and larger dots encode stronger measured amplitudes. Ask how these reflections can be connected to an electron-density map.
+
+
+=== layout: two-panels
+
+# 1998: A 9 Å Map of the 50S Subunit
+
+@left
+
+![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 Å](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
+
+@right
+
+- Ban and colleagues found long, branching features consistent with double-helical rRNA.
+- This is later 1FFK model-weighted electron density, filtered to 9 Å.
+
+@citation
+
+[Ban et al. (1998)](https://pubmed.ncbi.nlm.nih.gov/9657144/). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+
+@speaker-notes
+
+The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 Å does to the detail. Ask students to pick a landmark they can track on the next slide.
+
+
+=== layout: two-panels
+
+# 1999: A 5 Å Map of the 50S Subunit
+
+@left
+
+![The same H. marismortui 50S X-ray electron-density map rendered at a 5 Å cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
+
+@right
+
+- The finer map let the team fit known protein and RNA structures into the density.
+- This is the same later 1FFK model-weighted electron density, filtered to 5 Å. Which features look clearer?
+
+@citation
+
+[Ban et al. (1999)](https://doi.org/10.1038/23641). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+
+@speaker-notes
+
+Compare the same region at 9 and 5 Å. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 Å coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
+
 
 === layout: two-panels
 
@@ -990,7 +794,7 @@ Ban et al. (1999), 5 A schematic.
 
 @citation
 
-PDB 1FFK; Ban et al. (2000), 2.4 A; CC0.
+Course renders using Goodsell Oxillustrate; PDB 1FFK, Ban et al. (2000), 2.4 A; wwPDB coordinate data CC0.
 
 === layout: two-panels
 
@@ -1006,7 +810,7 @@ Schluenzen and colleagues reported a 3.3 A structure of the functionally activat
 
 @citation
 
-PDB 1FKA; Schluenzen et al. (2000), 3.3 A; CC0.
+PDB 1FKA; Schluenzen et al. (2000), 3.3 A; data CC0; Goodsell Oxillustrate rendering.
 
 === layout: two-panels
 
@@ -1226,6 +1030,7 @@ Gairdner (2007); Breakthrough (2017).
 @left
 
 - Catalyzes peptide bonds between amino acids.
+- Ribosomal RNA forms the catalytic center for peptide-bond formation.
 - Bacterial large subunit: 50S; eukaryotic large subunit: 60S.
 
 @right
@@ -1234,7 +1039,7 @@ Gairdner (2007); Breakthrough (2017).
 
 @citation
 
-[RCSB PDB 1FFK](https://www.rcsb.org/structure/1FFK)
+Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
 
 === layout: two-panels
 
@@ -1408,6 +1213,306 @@ OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 - Connect each labeled ribosome subunit with its function.
 - Compare bacterial and eukaryotic ribosome composition without treating them as interchangeable.
 - Use cell structure to identify where transcription and translation can occur.
+
+=== layout: section
+
+# Study Reference: Crystal Formation
+
+## Skip this sequence in the live 23-minute block.
+
+=== layout: big-image
+
+@image
+
+![One protein-shaped unit and a dimer](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-14.svg)
+
+@caption
+
+*Two monomers form a dimer.*
+
+
+=== layout: big-image
+
+@image
+
+![Dimers, a tetramer, and an assembly of 36 schematic subunits](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-15.svg)
+
+@caption
+
+*How many tetramers make 36 subunits?*
+
+@speaker-notes
+
+Nine tetramers make the 36-subunit assembly.
+
+
+=== layout: big-image
+
+@image
+
+![A 36-subunit repeat and smaller copies continuing through a crystal](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-16.svg)
+
+@caption
+
+*A 36-subunit unit can repeat through a crystal.*
+
+@speaker-notes
+
+A crystal repeat is a packing description; it does not establish a natural oligomer.
+
+
+=== layout: big-image
+
+@image
+
+![Repeated schematic crystal cells with contacts across cell boundaries](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-17.svg)
+
+@caption
+
+*Crystal contacts extend between neighboring repeats.*
+
+@speaker-notes
+
+Six unit cells are shown; each contains 36 schematic subunits. Dashed lines indicate crystal contacts between repeats.
+
+
+=== layout: big-image
+
+@image
+
+![Aligned and shifted arrangements of schematic crystal repeats](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/pack22-18.svg)
+
+@caption
+
+*Crystal contacts can differ from biological interfaces.*
+
+@speaker-notes
+
+Each outlined unit represents the same 36-subunit repeat; shifted rows show a different hypothetical crystal packing. Amber dashed marks indicate contacts between repeats, not evidence of biological oligomerization.
+
+
+=== layout: one-panel
+
+# Protein Crystals Under the Microscope
+
+@body
+
+![Protein crystals used in X-ray crystallography; CSIRO, 2003](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-protein-crystals.jpg)
+
+![DNase I protein crystals; Alex McPherson, NIH image](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-dnase-crystals.jpg)
+
+@citation
+
+[CSIRO, CC BY 3.0](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg); [NIH image, public domain](https://commons.wikimedia.org/wiki/File:DNase1.jpg).
+
+=== layout: section
+
+# How do you crystalize a protein?
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop container and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-drop-balanced.svg)
+
+@right
+
+- container
+- cover slip
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Container, PEG reservoir, and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-exchange.svg)
+
+@right
+
+- container + reservoir (10% PEG)
+- cover slip
+- usually contains like 10% PEG 4000
+
+=== layout: four-panels
+
+# *Polyethylene Glycol (PEG)*
+
+@top-left
+
+![Explicit PEG chain with oxygen atoms separated by two CH2 groups](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-repeat.svg)
+
+@top-right
+
+![PEG repeat unit brackets enclose two CH2 groups and one ether oxygen, with H2O nearby](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-hydration.svg)
+
+@bottom-left
+
+![Two beakers show a clear solution and a cloudy mixture with dispersed solid](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.svg)
+
+@bottom-right
+
+![Generic bottle labeled PEG](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-generic-product.svg)
+
+@speaker-notes
+
+PEG is also used as an ingredient in common laxative products.
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop setup, archive page 22](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-mixed-solutes.svg)
+
+@right
+
+
+- container +
+- reservoir (10% PEG)
+
+- cover slip
+
+- protein sample, \~10mg/mL
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop setup, archive page 23](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-protein-contacts.svg)
+
+@right
+
+
+- container +
+- reservoir (10% PEG)
+
+- cover slip
+
+- mix protein + reservoir (net 5% PEG)
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop setup, archive page 24](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-supersaturation.svg)
+
+@right
+
+
+- container +
+- reservoir (10% PEG)
+
+- cover slip
+
+- mix protein + reservoir (net 5% PEG)
+
+- allow gentle mixing
+- OR
+- mix with pipet
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop placement, archive page 25](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-section-chamber.svg)
+
+@right
+
+- protein + reservoir
+- net 5% PEG
+- container + reservoir (10% PEG)
+- put cover slip over reservoir
+
+=== layout: one-panel
+
+
+@body
+
+![Labeled hanging-drop chamber, archive page 26](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-water-leaving.svg)
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop vapor diffusion, archive page 27](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-gradient.svg)
+
+@right
+
+
+- container +
+- reservoir (10% PEG)
+
+- protein + reservoir
+- net 5% PEG
+
+- [vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)]{color=#990000}
+
+- hypotonic
+
+- hypertonic
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop vapor diffusion, archive page 28](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
+
+@right
+
+
+- container +
+- reservoir (10% PEG)
+
+- protein + reservoir
+- net 7.5% PEG
+
+- [as volume gets smaller the protein concentration increases]{color=#990000}
+
+- vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)
+
+- hypotonic
+
+- hypertonic
+
+=== layout: two-panels
+
+# *Hanging Drop Method*
+
+@left
+
+![Hanging-drop vapor diffusion, archive page 29](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-crystal-growth.svg)
+
+@right
+
+
+- Drop and reservoir: 10% PEG each
+- Water leaves the drop; PEG and protein concentrate
+- Vapor pressures approach equilibrium
+- Equilibration can take 1-4 weeks
+
+=== layout: one-panel
+
+# *Overall Process*
+
+@body
+
+![Two drawings contrast a large round drop above a pale reservoir with small clustered crystals in a drop.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-order-vs-disorder.svg)
+
+@citation
+McPherson & Gavira, Acta Cryst. F 70, 2-20 (2014).
 
 === layout: theend
 

@@ -12,6 +12,22 @@ color-theme: genetics
 
 ## February 9, 2027
 
+=== layout: stacked-panels
+
+# What Moves Above This Cell Layer?
+
+@top
+
+![Ciliary propulsion of fluid](assets/lect07c-cells_5-motion/ciliary-fluid-flow.drawn.svg)
+
+@bottom
+
+The cells stay in place. Fluid travels across their exposed edge. What moves the fluid?
+
+@speaker-notes
+
+Use the top side as in the intestinal brush border in 07B. Ask what evidence distinguishes fluid moving above the tissue from the whole sheet moving. Name the cilia after students notice their strokes. The drawing is a schematic.
+
 === layout: bookend
 
 # Learning Objectives
@@ -25,14 +41,6 @@ color-theme: genetics
 @citation
 
 OpenStax, _Biology 2e_, section 4.5.
-
-=== layout: section
-
-# Cell Movement
-
-=== layout: section
-
-# Which Structures Let Cells Move?
 
 === layout: one-panel
 
@@ -53,22 +61,94 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Secti
 
 Lecture 07B introduced microtubules as cytoskeletal tracks and motor proteins as partners. This deck follows that support with movement; Lecture 07D takes up intercellular junctions.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Bacterial and Eukaryotic Flagella*
+# *Predict: Sliding or Bending?*
 
-@body
+@left
 
-{table-style=comparison}
-| Feature | Bacterial flagellum | Eukaryotic flagellum |
-| --- | --- | --- |
-| Movement | Rotates | Bends |
-| Motor or structure | Motor in the cell envelope | Dynein acts on microtubule doublets |
-| Related structure |  | Shares its core structure with cilia |
+![Two free microtubule doublets slide past each other as dynein uses ATP](assets/lect07c-cells_5-motion/dynein-sliding.drawn.svg)
+
+@right
+
+- In the picture, the two doublets are free to slide.
+- Imagine their base is anchored. Compare intact links with severed links. Sketch or describe what changes (45 s).
+- Compare or self-check (45 s). Keep your first answer and revise one arrow if needed.
 
 @speaker-notes
 
-Keep the two systems distinct: the bacterial rotary motor is not a dynein motor, and a bacterial flagellum is not the eukaryotic 9 + 2 appendage.
+Give 45 seconds to commit, then 45 to compare and revise. Pause for a recording. Look for relative displacement versus a coordinated bend. Basal anchorage still restricts sliding at the base. Limit the prediction to the change in cross-links and avoid predicting the details of a whole ciliary beat.
+
+=== layout: one-panel
+
+# *Dynein Bends Eukaryotic Cilia and Flagella*
+
+@body
+
+- Dynein arms use ATP to alternately grab, move, and release an adjacent microtubule doublet.
+- The microtubule doublets are the structural tracks; dynein is the motor; ATP supplies energy.
+- Cross-links limit sliding, and anchorage at the base helps convert sliding into bending.
+- Intact links limit relative sliding and help the cilium bend. Where links are severed, more relative sliding is possible away from the anchored base.
+
+@speaker-notes
+
+Ask students to correct the arrow that changes when links are severed. With intact links and anchorage, the same motor action produces a coordinated bend. Return to the fluid moving at the exposed edge. A series of bends can produce the strokes that push fluid.
+
+=== layout: big-image
+
+@image
+
+![Course schematic shows cross-links and basal anchorage converting dynein-driven sliding into bending](assets/lect07c-cells_5-motion/dynein-bending.drawn.svg)
+
+@caption
+
+Cross-links and basal anchorage limit dynein-driven sliding, so the axoneme bends and coordinated bends form a wave.
+
+@speaker-notes
+
+ATP-powered dynein acts between outer doublets. The axoneme has nine outer doublets and two central microtubules; only two adjacent outer doublets are shown.
+
+=== layout: one-panel
+
+# *Flagella vs. Cilia*
+
+@body
+
+Bacterial flagella rotate, whereas eukaryotic flagella bend and cilia beat in coordinated strokes.
+
+![Course schematic contrasts rotation of a bacterial flagellum with bending of eukaryotic flagella and cilia](assets/lect07c-cells_5-motion/motion-compare.drawn.svg)
+
+=== layout: two-panels
+
+# Support Outside the Cell
+
+@left
+
+![Plant wall cutaway shows cellulose microfibrils running through the primary wall](assets/lect07c-cells_5-motion/wall-cross-section.drawn.svg)
+
+*Plant cell.* Cellulose fibers reinforce the wall outside the plasma membrane.
+
+@right
+
+![Animal extracellular matrix linked through a membrane protein to cytoskeletal fibers inside the cell](assets/lect07c-cells_5-motion/ecm-linkage.drawn.svg)
+
+*Animal cell.* Membrane proteins link the extracellular matrix to the cytoskeleton.
+
+@speaker-notes
+
+Trace a path from the outside to the inside of each cell. The wall limits expansion and supports plant cells. In animals, extracellular matrix supports cells and can transmit forces through integrins. The next deck asks what happens when the links between cells fail.
+
+=== layout: reference
+
+# Study Reference
+
+@body
+
+Appendage images, cargo question, walls and extracellular matrix.
+
+@speaker-notes
+
+In class, jump to Key Takeaways. The following slides are available for study.
 
 === layout: big-image
 
@@ -82,7 +162,7 @@ Keep the two systems distinct: the bacterial rotary motor is not a dynein motor,
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+[OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea), CC BY-NC-SA 4.0. Re-encoded. Access for free at openstax.org.
 
 @speaker-notes
 
@@ -98,10 +178,6 @@ The long flagellum rotates to propel the cell; the shorter pili do not act as ro
 
 *Bacterial Flagellum.* The filament connects through a rotary motor in the cell envelope. Schematic; not to scale.
 
-=== layout: section
-
-# Eukaryotic Flagella
-
 === layout: big-image
 
 @image
@@ -111,10 +187,6 @@ The long flagellum rotates to propel the cell; the shorter pili do not act as ro
 @caption
 
 *Eukaryotic Flagellum.* A eukaryotic flagellum bends along its length to propel the cell through surrounding fluid. Schematic; not to scale.
-
-=== layout: section
-
-# Cilia and Flagella Beat Differently
 
 === layout: big-image
 
@@ -129,16 +201,6 @@ The long flagellum rotates to propel the cell; the shorter pili do not act as ro
 @speaker-notes
 
 Have students track the organism or surrounding fluid. A flagellum bends along its length to propel a cell; cilia coordinate power and recovery strokes to move a cell or fluid.
-
-=== layout: big-image
-
-@image
-
-![Ciliary propulsion of fluid](assets/lect07c-cells_5-motion/ciliary-fluid-flow.drawn.svg)
-
-@caption
-
-*Ciliary Fluid Flow.* Coordinated ciliary strokes move fluid along an epithelial surface. Schematic; not to scale.
 
 === layout: big-image
 
@@ -167,20 +229,6 @@ Full credit: OpenStax, _Biology 2e_, Figure 39.11 (CC BY-NC-SA 4.0); micrograph 
   - In the upper respiratory tract, they move mucus upward and sweep out debris and pathogens.
   - In the fallopian tubes, they move the egg toward the uterus.
 
-=== layout: one-panel
-
-# *Flagella vs. Cilia*
-
-@body
-
-Bacterial flagella rotate, whereas eukaryotic flagella bend and cilia beat in coordinated strokes.
-
-![Course schematic contrasts rotation of a bacterial flagellum with bending of eukaryotic flagella and cilia](assets/lect07c-cells_5-motion/motion-compare.drawn.svg)
-
-=== layout: section
-
-# How Do Molecular Motors Bend Cilia and Flagella?
-
 === layout: big-image
 
 @image
@@ -195,62 +243,15 @@ Bacterial flagella rotate, whereas eukaryotic flagella bend and cilia beat in co
 
 This course schematic shows dynein-driven sliding when doublets are free to move; the next view adds constraints. Ask students to predict how cross-links and anchorage affect movement before revealing the explanation.
 
-=== layout: two-panels
-
-# *Predict: Sliding or Bending?*
-
-@left
-
-![Course schematic shows ATP-powered dynein driving relative sliding between free microtubule doublets](assets/lect07c-cells_5-motion/dynein-sliding.drawn.svg)
-
-@right
-
-- Sketch both tracks and the direction of sliding.
-- Now link the doublets and anchor the base. What will ATP-powered dynein do to the tip? Draw and explain (45 s).
-- Compare, then revise (45 s). Keep the first sketch to test your model.
-
-@speaker-notes
-
-Give 45 seconds to sketch and write, then 45 seconds for pairs to compare and revise. Keep attention on relative sliding, constraints, and the predicted bend; ask students to infer the direction from the paired tracks in the schematic.
-
-=== layout: one-panel
-
-# *Dynein Bends Eukaryotic Cilia and Flagella*
-
-@body
-
-- Dynein arms use ATP to alternately grab, move, and release an adjacent microtubule doublet.
-- The microtubule doublets are the structural tracks; dynein is the motor; ATP supplies energy.
-- Cross-links limit sliding, and anchorage at the base helps convert sliding into bending.
-- The resulting bends can travel as a wave along a flagellum or cilium.
-
-@speaker-notes
-
-Feedback: in the first model, unconstrained doublets slide. With cross-links and basal anchorage, they cannot slide freely, so dynein-driven displacement bends the pair. When the wave view appears, point to the anchored pair and trace the wave along the appendage.
-
 === layout: one-panel
 
 @body
 
-![Course schematic shows cross-links and basal anchorage converting dynein-driven sliding into bending](assets/lect07c-cells_5-motion/dynein-constraints.drawn.svg)
+![Symbolic map of axoneme components and forces](assets/lect07c-cells_5-motion/dynein-constraints.drawn.svg)
 
 @speaker-notes
 
-This cross-section identifies the structural constraints that limit sliding before the next slide shows a bending wave: isolated doublets slide, while doublets in an anchored flagellum bend. Do not imply that ATP itself is the motor.
-
-=== layout: big-image
-
-@image
-
-![Course schematic shows cross-links and basal anchorage converting dynein-driven sliding into bending](assets/lect07c-cells_5-motion/dynein-bending.drawn.svg)
-
-@caption
-
-Cross-links and basal anchorage limit dynein-driven sliding, so the axoneme bends and coordinated bends form a wave.
-
-@speaker-notes
-
-ATP-powered dynein acts between outer doublets. The axoneme has nine outer doublets and two central microtubules; only two adjacent outer doublets are shown.
+This symbolic map names the constraints that limit sliding. It does not depict the number and fine structure of each doublet in a 9 + 2 cross-section. ATP supplies energy to dynein, the motor.
 
 === layout: multiple-choice
 hidden: true
@@ -284,26 +285,6 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 @answer
 
 [Answer\: D]{color=red}
-
-=== layout: section
-
-# Extracellular Structures
-
-=== layout: one-panel
-
-# *Extracellular Components*
-
-@body
-
-- Most cells make and secrete materials outside the plasma membrane.
-- These extracellular structures include\:
-  - Cell walls of plants
-  - The extracellular matrix (ECM) of animal cells
-  - Intercellular junctions, covered in Lecture 07D
-
-=== layout: section
-
-# Cell Walls
 
 === layout: one-panel
 
@@ -342,13 +323,6 @@ The course schematic emphasizes the shared wall, the crossing cellulose microfib
   - *Secondary cell wall* (in some cells)\: added between the plasma membrane and the primary cell wall
 - Plasmodesmata are channels between adjacent plant cells
 
-=== layout: one-panel
-
-
-@body
-
-![Cutaway diagram shows cellulose microfibrils crossing within primary walls, with a pectin-rich middle lamella between adjacent walls](assets/lect07c-cells_5-motion/wall-cross-section.drawn.svg)
-
 === layout: big-image
 
 @image
@@ -358,10 +332,6 @@ The course schematic emphasizes the shared wall, the crossing cellulose microfib
 @caption
 
 *Mature Plant Cell Wall.* A secondary wall may be added inside the primary wall. Schematic; not to scale.
-
-=== layout: section
-
-# Extracellular Matrix (ECM)
 
 === layout: one-panel
 
@@ -393,20 +363,6 @@ This is the extracellular support and adhesion material. Intercellular junction 
 
 @image
 
-![Extracellular matrix connected to cell membrane and microfilaments](assets/lect07c-cells_5-motion/ecm-linkage.drawn.svg)
-
-@caption
-
-*ECM Connects Outside and Inside the Cell.* Collagen, fibronectin, and proteoglycan complexes form the extracellular matrix. Integrins cross the plasma membrane and connect the matrix to cytoskeletal microfilaments inside the cell.
-
-@speaker-notes
-
-Point from extracellular fluid through the membrane to the cytoplasm. This slide stays with matrix-to-cell support; the next lecture treats connections between neighboring cells.
-
-=== layout: big-image
-
-@image
-
 ![Proteoglycan molecule and proteoglycan complex](assets/lect07c-cells_5-motion/proteoglycan.drawn.svg)
 
 @caption
@@ -426,10 +382,6 @@ Trace one core protein and its carbohydrate chains, then follow the association 
 @caption
 
 *The Basement Membrane.* Laminin, type IV collagen, perlecan, and nidogen form a matrix network; integrins connect the network to the cell. Schematic; not to scale.
-
-=== layout: section
-
-# Summary
 
 === layout: one-panel
 
@@ -457,6 +409,10 @@ Bacterial flagella rotate. Eukaryotic flagella bend. Dynein uses ATP on microtub
 - Bacterial flagella rotate; eukaryotic flagella and cilia bend.
 - Microtubule doublets are tracks; dynein is the motor; ATP supplies energy.
 - Cell walls and the ECM support cells; junctions connect neighbors.
+
+@speaker-notes
+
+End live instruction here. The study reference includes the full cargo-motor question, airway micrograph, and comparison images.
 
 === layout: theend
 

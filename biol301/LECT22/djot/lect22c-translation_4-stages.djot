@@ -65,7 +65,7 @@ Use the original translation outline next as the route through this deck. Previe
 
 @image
 
-![Functioning ribosome model](assets/lect22c-translation_4-stages/tr22-ribosome-sites.svg)
+![Two unequal ribosomal subunits surround three tRNAs and mRNA. A growing polypeptide runs from the P-site tRNA through the large subunit and emerges N-terminus first.](assets/lect22c-ribosome-refresh/tr22_anatomy.drawn.svg)
 
 @caption
 
@@ -79,7 +79,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Ribosome tRNA binding sites](assets/lect22c-translation_4-stages/tr22-ribosome-sites.svg)
+![E holds empty tRNA, P holds tRNA carrying a chain through the tunnel, and A holds tRNA carrying one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
 
 @caption
 
@@ -93,7 +93,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Ribosome, mRNA, and tRNA](assets/lect22c-translation_4-stages/tr22-translocation.svg)
+![In a general translation example, empty tRNA exits E, P holds the growing chain, and A is open.](assets/lect22c-ribosome-refresh/tr22_overview_translocation.drawn.svg)
 
 @caption
 
@@ -210,15 +210,19 @@ The Shine-Dalgarno sequence helps position the bacterial ribosome at the start c
 
 @body
 
-![Successive initiation diagrams show small-subunit assembly and large-subunit joining](assets/lect22c-translation_4-stages/tr22-initiation-steps.svg)
+![Three panels show a small subunit carrying methionine-bearing initiator tRNA scanning mRNA, recognizing AUG through tRNA pairing, and joining the large subunit.](assets/lect22c-ribosome-refresh/tr22_initiation_steps.drawn.svg)
 
-The initiator tRNA occupies the P site; the A site remains open.
+Eukaryotic example: a small subunit carrying initiator tRNA scans the mRNA, recognizes AUG, and joins the large subunit. The initiator tRNA occupies the P site; the A site remains open.
+
+@citation
+
+Original BIOL 301 course artwork.
 
 === layout: big-image
 
 @image
 
-![Translation initiation at the ribosome](assets/lect22c-translation_4-stages/tr22-initiation-assembly.svg)
+![The assembled ribosome holds methionine-bearing initiator tRNA paired with AUG in P. A is open.](assets/lect22c-ribosome-refresh/tr22_initiation.drawn.svg)
 
 @caption
 
@@ -261,7 +265,11 @@ Original BIOL 301 course artwork.
 
 @right
 
-![A ribosome model shows three adjacent pockets above an mRNA strand](assets/lect22c-translation_4-stages/tr22-ribosome-sites.svg)
+![The ribosome diagram marks three sites along mRNA with the letters E, P, and A.](assets/lect22c-ribosome-refresh/tr22_site_question.drawn.svg)
+
+@citation
+
+Original BIOL 301 course artwork.
 
 === layout: section
 
@@ -271,7 +279,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Elongation ready for a new tRNA](assets/lect22c-translation_4-stages/tr22-elongation-ready.svg)
+![Initiator tRNA carrying methionine is paired with AUG at P. UUC is exposed at A.](assets/lect22c-ribosome-refresh/tr22_elongation_ready.drawn.svg)
 
 @caption
 
@@ -289,7 +297,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Codon recognition during elongation](assets/lect22c-translation_4-stages/tr22-codon-recognition.svg)
+![Methionine stays attached to the P-site tRNA at AUG. A tRNA carrying phenylalanine pairs with UUC at A.](assets/lect22c-ribosome-refresh/tr22_codon_recognition.drawn.svg)
 
 @caption
 
@@ -307,7 +315,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Peptide-bond formation](assets/lect22c-translation_4-stages/tr22-peptide-bond.svg)
+![Met and Phe are linked on the A-site tRNA at UUC. The tRNA paired with AUG at P is empty.](assets/lect22c-ribosome-refresh/tr22_peptide_bond.drawn.svg)
 
 @caption
 
@@ -325,7 +333,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Ribosome translocation](assets/lect22c-translation_4-stages/tr22-translocation.svg)
+![One-codon movement moves AUG and its empty tRNA to E, UUC and its Met-Phe-bearing tRNA to P, and the next codon to A.](assets/lect22c-ribosome-refresh/tr22_translocation.drawn.svg)
 
 @caption
 
@@ -343,7 +351,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Elongation ready for a new tRNA](assets/lect22c-translation_4-stages/tr22-elongation-ready.svg)
+![The empty tRNA has left. The tRNA carrying Met-Phe stays paired with UUC in P, and the next codon is exposed at A.](assets/lect22c-ribosome-refresh/tr22_next_ready.drawn.svg)
 
 @caption
 
@@ -358,7 +366,11 @@ Original BIOL 301 course artwork.
 
 @body
 
-![A large and small ribosome subunit surround mRNA with three tRNAs in adjacent pockets](assets/lect22c-translation_4-stages/tr22-ribosome-sites.svg)
+![E holds empty tRNA, P holds tRNA carrying a chain through the tunnel, and A holds tRNA carrying one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
+
+@citation
+
+Original BIOL 301 course artwork.
 
 === layout: section
 
@@ -529,6 +541,10 @@ OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at opensta
 
 Connect each clause to the original termination sequence: stop codon in A, hydrolysis and release, then disassembly. Invite students to revise their initial sentence before advancing.
 
+=== layout: section
+
+# Release: Water Frees the Polypeptide
+
 === layout: big-image
 
 @image
@@ -621,6 +637,8 @@ Use this illustrative, simplified bacterial model:
 
 The first tRNA enters during initiation; count 99 later deliveries.
 
+Work alone or typed for 2 minutes, compare or check alone for 2 minutes, then revise for 1 minute.
+
 @speaker-notes
 
 Solution for this illustrative model: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents. The 100 activation costs include charging the first tRNA used in initiation, so elongation has 99 charged-tRNA deliveries. Peptide-bond formation adds 0 ATP equivalents; it draws on the high-energy bond in charged tRNA. This is a simplified bacterial model with one modeled termination-factor cycle.
@@ -646,6 +664,8 @@ Solution for this illustrative model: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equi
 Simplified accounting; [energy equivalents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8575175/) * [bacterial RF3 cycle](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890906/).
 
 @speaker-notes
+
+Resume after the Thursday break at the preceding calculation prompt, and give it five minutes before showing this answer.
 
 This illustrative, simplified model counts 100 amino-acid activations at two ATP equivalents each (ATP is converted to AMP), then 1 GTP for initiation, 99 for charged-tRNA delivery, none added at peptide-bond formation, 99 for translocation, and one modeled bacterial RF3 GTPase cycle during factor recycling. The average is 4 ATP equivalents per residue. The GTP cycle is distinct from peptide release: hydrolysis of the peptidyl-tRNA bond frees the polypeptide and is not the reaction charged as that GTP cost. The example excludes other costs and variation among organisms.
 

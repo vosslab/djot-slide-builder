@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="388" viewBox="20 16 822 388" role="img" aria-labelledby="title desc">
+<title id="title">Two hypothetical comparisons</title>
+<desc id="desc">Set A contains genes 1, 2, 3, 4. Set B contains genes 1, 2, 3, 5. A shared ID stipulates a match. In a separate alignment, sequence X is ACGTAGCT and sequence Y is ACGTATCT. These are independent invented examples.</desc>
+<g font-family="Arial, sans-serif">
+<path d="M450 25 V355" stroke="#b8dce0" stroke-width="4"/>
+<g id="gene-comparison">
+<text x="220" y="48" font-size="29" font-weight="bold" text-anchor="middle" fill="#184c5c">Gene comparison</text>
+<text x="38" y="134" font-size="25" font-weight="bold" text-anchor="middle" fill="#184c5c">A</text>
+<rect x="75" y="105" width="65" height="40" rx="8" fill="#237286"/>
+<text x="107.5" y="133" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="156" y="105" width="65" height="40" rx="8" fill="#237286"/>
+<text x="188.5" y="133" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="237" y="105" width="65" height="40" rx="8" fill="#237286"/>
+<text x="269.5" y="133" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="318" y="105" width="65" height="40" rx="8" fill="#c6cdd0"/>
+<text x="350.5" y="133" font-size="23" font-weight="bold" text-anchor="middle" fill="#142a32">4</text>
+<text x="38" y="224" font-size="25" font-weight="bold" text-anchor="middle" fill="#184c5c">B</text>
+<rect x="75" y="195" width="65" height="40" rx="8" fill="#237286"/>
+<text x="107.5" y="223" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="156" y="195" width="65" height="40" rx="8" fill="#237286"/>
+<text x="188.5" y="223" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="237" y="195" width="65" height="40" rx="8" fill="#237286"/>
+<text x="269.5" y="223" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="318" y="195" width="65" height="40" rx="8" fill="#c6cdd0"/>
+<text x="350.5" y="223" font-size="23" font-weight="bold" text-anchor="middle" fill="#142a32">5</text>
+<text x="220" y="282" font-size="22" font-weight="normal" text-anchor="middle" fill="#184c5c">Which genes in A match?</text>
+<text x="220" y="313" font-size="21" font-weight="normal" text-anchor="middle" fill="#184c5c">Same number means a match.</text>
+</g>
+<g id="sequence-comparison">
+<text x="680" y="48" font-size="29" font-weight="bold" text-anchor="middle" fill="#184c5c">Sequence comparison</text>
+<text x="495" y="134" font-size="25" font-weight="bold" text-anchor="middle" fill="#184c5c">X</text>
+<text x="535" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">A</text>
+<text x="576" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">C</text>
+<text x="617" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">G</text>
+<text x="658" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">T</text>
+<text x="699" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">A</text>
+<text x="740" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#a43e32">G</text>
+<text x="781" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">C</text>
+<text x="822" y="134" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">T</text>
+<text x="495" y="224" font-size="25" font-weight="bold" text-anchor="middle" fill="#184c5c">Y</text>
+<text x="535" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">A</text>
+<text x="535" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="576" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">C</text>
+<text x="576" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="617" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">G</text>
+<text x="617" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="658" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">T</text>
+<text x="658" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="699" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">A</text>
+<text x="699" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="740" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#a43e32">T</text>
+<text x="740" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#a43e32">≠</text>
+<text x="781" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">C</text>
+<text x="781" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="822" y="224" font-size="28" font-weight="bold" text-anchor="middle" fill="#184c5c">T</text>
+<text x="822" y="182" font-size="21" font-weight="bold" text-anchor="middle" fill="#184c5c">·</text>
+<text x="680" y="282" font-size="22" font-weight="normal" text-anchor="middle" fill="#184c5c">Which aligned bases match?</text>
+<text x="680" y="313" font-size="21" font-weight="normal" text-anchor="middle" fill="#184c5c">Count all eight positions.</text>
+</g>
+<text x="450" y="390" font-size="23" font-weight="bold" text-anchor="middle" fill="#184c5c">Two independent, hypothetical examples</text>
+</g></svg>

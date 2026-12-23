@@ -7,6 +7,55 @@ OpenStax passages below are by Mary Ann Clark, Jung Choi, and Matthew Douglas (2
 "Asking Students Questions," grounds individual commitment, peer explanation, and revision as
 design rationale. It does not evaluate these activities.
 
+## December 23, 2026 course revision
+
+The current decks use OpenStax *Biology 2e* sections 8.2–8.3. Campbell Biology, 12th ed.,
+concepts 10.3–10.5, and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supply
+level and scientific checks. The entries under “Earlier Refresh Record” describe the earlier
+sequence and slide numbers. Use the headings here to locate the current placements.
+
+- **14B, Where Does The Electron Go?** The original BIOL 301 vectors
+  `electron-linear.drawn.svg` and `electron-cyclic.drawn.svg` now also appear together.
+  The figure paths trace electrons to NADPH or back to PS I in the same orientation. The
+  neighboring timed prompt asks why cycling can build the gradient without net NADPH or
+  O₂ from that route. The original individual, comparison, and revision times remain 45,
+  60, and 30 seconds. The complete drawings remain singly in the study section. The
+  linear-flow artwork also remains in 14D's study section.
+- **14C, Proton Gradients Drive ATP Synthesis In Both Organelles.**
+  `assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg`
+  is a December 23, 2026 Codex revision of the course's existing
+  `chemiosmosis-organelles.drawn.svg`. Both ATP-synthase return arrows and arrowheads
+  were moved 52 SVG units rightward within their original enzyme shapes to clear the
+  labels. The background rectangle was removed and SVG Creative Tools normalized the
+  view box. The proton gradient, both ATP synthase labels, membranes, and destinations
+  are unchanged. This uses high-H⁺ compartments at the top, matching 12B. The proton
+  leak transfer uses editable text and cites 12B's concept. It introduces no new asset
+  or placement of 12B's held leak illustration. The full OpenStax Figure 8.6 remains
+  unmodified on “The Membrane Sits Inside The Chloroplast.”
+  [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- **14D, Carbon-Balance Check through The Score.** The preexisting course-authored blank and
+  completed cycle drawings remain a matched pair. Native fill-in lines distinguish G3P that
+  leaves from G3P that stays. Native feedback gives 18 C total, 3 C exported, and 15 C retained
+  to regenerate 3 RuBP. Show the detailed partition diagrams after the timed response. Native
+  bookkeeping distinguishes six ATP and six NADPH for reduction from three ATP for
+  regeneration. [OpenStax, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- **14E, How Does A Saguaro Save Water? and Choose a Strategy for Each Garden Plot.**
+  `assets/lect14e-photo7-c3_c4_plants/refresh/saguaro.jpg` replaces the OpenStax Figure
+  8.20 photograph at both locations. Wikimedia served the 1280 × 1280 aspect-preserving
+  JPEG rendition. The course copied it without additional edits and credits resizing adjacent
+  to each placement. The source author requests the visible credit “Matthew T Rader,
+  MatthewTRader.com, License CC-BY-SA.” The CC BY-SA 4.0 license and creator record were checked
+  December 23, 2026. The source and subject title is *A large cactus (Carnegiea gigantea)
+  at Saguaro National Park* and the person shows human scale. Gas-exchange timing is
+  biological context rather than an observation from the photo itself.
+  [Wikimedia source record](https://commons.wikimedia.org/wiki/File:A_large_cactus_%28Carnegiea_gigantea%29_at_Saguaro_National_Park.jpg).
+- **14E, Find The Bundle Sheath In A Maize Leaf.** Retains the source micrograph of
+  a maize leaf cross section at 400× by Berkshire Community College Bioscience Image Library,
+  CC0 1.0. Students locate the bundle sheath in the image and infer the C4 carbon pathway
+  with the separate schematic. [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_%2836808119403%29.jpg).
+
+## Earlier Refresh Record
+
 ## [lect14b-photo4-electron_flow.djot](lect14b-photo4-electron_flow.djot)
 
 Section 8.2, "The Light-Dependent Reactions of Photosynthesis," supports PS II water splitting,

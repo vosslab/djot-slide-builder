@@ -1,5 +1,21 @@
 # Lecture 05 development notes
 
+The 05C five-base, purine, and pyrimidine panels use the `-repaired.drawn.svg` files in
+`assets/lect05c-nucleic/`; the corresponding original SVGs remain alongside them. The repair
+flattens nested molecule viewports to transformed groups without changing the RDKit paths,
+bond orders, or intended placement. The recipe and geometry checks are in
+`_temp/recording/chemistry/recipe.py` and `report.md`; source and repaired images matched in
+librsvg except for a few rounding-related antialias pixels in the purine panel. Course production
+record `_temp/biol301_refresh/public/full/05C/make_chemistry.py` generates these panels using
+RDKit from the recorded SMILES below. The paired production notes identify the generated panels
+as the lecture refresh. They are course-created molecular drawings; the OpenStax citation is
+concept and structure-check context, not the artwork license. Inspect rebuilt slides for visibility.
+
+The original recipe inputs, in order, are adenine `Nc1ncnc2[nH]cnc12`, guanine
+`Nc1nc2[nH]cnc2c(=O)[nH]1`, cytosine `Nc1ncc(=O)[nH]c1`, thymine
+`Cc1c(=O)[nH]c(=O)[nH]c1`, and uracil `O=c1cc[nH]c(=O)[nH]1`. The original generator uses
+RDKit `MolFromSmiles` and `MolDraw2DSVG`, then arranges and labels the molecule views.
+
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 OpenStax, *Biology 2e*, senior contributing authors Mary Ann Clark, Jung Choi, and Matthew
@@ -81,6 +97,13 @@ CC BY-NC-SA 4.0 applies, including the NonCommercial term. The visible ATP citat
 to this figure.
 
 ## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
+
+Course redesign (December 23, 2026): 05C opens with the existing 04D course-original
+`../LECT04` phospholipid structure schematic (actual path
+`biol301/LECT04/djot/assets/lect04d-lipid/phospholipid-structure-course.drawn.svg`) and the
+unchanged OpenStax nucleotide figure already used in 05C. The image bytes are unchanged;
+the OpenStax credit is visible at the new placement. The diagram is an instructional comparison,
+not a new composite asset. Existing corrected nucleobase and sugar art remains in place.
 
 This summary deck maps to OpenStax Chapter 3 Sections 3.1 "Synthesis of Biological
 Macromolecules," 3.2 "Carbohydrates," 3.3 "Lipids," 3.4 "Proteins," and 3.5 "Nucleic Acids."

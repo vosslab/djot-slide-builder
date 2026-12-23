@@ -2,6 +2,82 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 23, 2026 course revision
+
+The current decks use OpenStax *Biology 2e* sections 8.1–8.2. Campbell Biology, 12th ed.,
+concepts 10.2–10.3 and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supplied
+level and mechanism checks. The entries under “Earlier Refresh Record” refer to the earlier
+sequence and its slide numbers. Use the headings in this section to locate current placements.
+
+- **13B, How Does A Leaf Turn Light Into Sugar?** The same equation supports two separate
+  source arrows and an oxygen-source prediction for 13D. Use the existing course leaf
+  cutaway, Elodea micrograph, chloroplast zoom, and Figure 8.6 to locate the thylakoid membrane
+  and stroma. Figure 8.6 remains the full transparent 544 × 364 image. A white compositing
+  comparison to the current OpenStax PDF found identical pixels, including every label.
+  [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- **13B, Who Captures Light? through Photosynthetic Bacteria.** Three separately attributed
+  pictures replace Figure 8.2 at its original photoautotroph placement. For each, Wikimedia
+  served an aspect-preserving 1280 px width JPEG rendition. The course copied the rendition
+  unchanged. Source identities, creator names, and license terms were checked December 23,
+  2026. The photos illustrate different organisms and carry no comparative scale claim.
+  - Jon Houseman, [Fern frond](https://commons.wikimedia.org/wiki/File:Fern_frond.JPG),
+    [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), `refresh/fern.jpg`,
+    1280 × 853.
+  - KarlGaff, [Microscopic Algae](https://commons.wikimedia.org/wiki/File:Microscopic_Algae.jpg),
+    [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), `refresh/algae.jpg`,
+    1280 × 847. The uploader identifies desmids and *Batrachospermum*.
+  - Wiedehopf20, [Oscillatoria filaments](https://commons.wikimedia.org/wiki/File:Oscillatoria_filaments.jpg),
+    [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), `refresh/cyanobacteria.jpg`,
+    1280 × 850.
+- **13B, Life Without Sunlight?** Historical Figure 8.2 grouped an image of a hydrothermal vent
+  with photoautotrophs. The revision keeps the organism comparison and distinguishes
+  vent microbes that get energy by oxidizing inorganic chemicals. The two examples use CO₂
+  as a carbon source. [NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+- **13C, Which Peaks Line Up?** The three-panel diagram is original editable vector work
+  generated for BIOL 301 with Codex. It places the reported 437 and 672 nm chlorophyll
+  peaks, 472 nm supplementary peak, and 653 nm shoulder in the pigment panel, plus the
+  approximate 450 nm and 600–625 nm action regions in a second panel, then uses illustrative
+  bacterial dots in the final panel. Its companion `pigment-action-qualitative.drawn.svg` uses
+  the same reported locations. The native slide gives source-reported results of about 12
+  photons per CO₂ assimilated at 450 nm and about 10 at 600–625 nm. Figure 1.10 is adapted from
+  McCree's published work in the cited text. The course draws its own diagrams and uses the
+  source's factual values. No continuous graph, source figure artwork, or intermediate
+  values have been reproduced. [Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
+- **13C, The Visible Spectrum and Which Photon Packs More Energy?** The replacement for OpenStax
+  Figure 8.13 is `refresh/visible-spectrum.drawn.svg`, an original BIOL 301 illustration prepared
+  with Codex on December 23, 2026. The illustration uses a custom seven-stop color gradient
+  and 400, 500, 600, and 700 nm marks at equal intervals. Its opposed arrows show increasing
+  wavelength and increasing energy per photon. The SVG uses a transparent canvas with a
+  normalized view box and its colors are approximate. OpenStax 8.2 supports the science.
+  The course drawing does not reproduce NASA or textbook art.
+  [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+- **13C, reddish-yellow leaf problem.** The public BPQ family is [Optimal Wavelengths for Pigment
+  Absorption](https://biologyproblems.org/biochemistry/topic20/#optimal-wavelengths-for-pigment-absorption),
+  Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The corresponding
+  generator is `problems/biochemistry-problems/photosynthetic_light_pigments.py`. The published
+  download's local captured variant `fecf_477c` confirms the reddish-yellow stem and the
+  violet (410 nm) and blue (460 nm) key. The slide adapts the wording and uses the existing
+  classroom choices with those answer wavelengths. Its
+  `visible-color-waves.drawn.svg` is a separate original course illustration from the earlier
+  BIOL 301 Codex refresh. The recipe constructs seven labeled sine-wave paths with equal
+  amplitude and progressively shorter periods. It preserves the old classroom image's
+  color ordering and wavelength relationship. The old raster and BPQ generator contain no
+  image artwork used in the new paths. The BPQ question credit applies to the exercise text.
+- **13C and 13D, Figure 8.14.** The OpenStax pigment structure/absorption artwork is by Rao,
+  Ryan, Tag, Fletcher, and Hawkins, Texas A&M, CC BY-NC-SA 4.0. In 13C it appears on
+  “Which Pigments Absorb Which Wavelengths?” and the two study questions with inset
+  spectra. In 13D it appears on “Pigments Broaden Light Capture” with a separately credited
+  cropped structure detail on “Chlorophyll Structure.” Plants in Action supplies values
+  for the adjoining course action-spectrum diagrams and receives its own citation.
+  [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+- **13D, Which Molecule Supplies Released O₂?** The post-break comparison summarizes the
+  tracer inference in two rows. It compares enrichment above the ordinary oxygen-18
+  abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
+  photosystem images explain how water also supplies electrons for linear flow.
+  [Ruben, Randall, Kamen, and Hyde (1941)](https://doi.org/10.1021/ja01848a512).
+
+## Earlier Refresh Record
+
 ## [lect13b-photo1-intro.djot](lect13b-photo1-intro.djot)
 
 - Reading - OpenStax *Biology 2e*, Section 8.1, "Overview of Photosynthesis." Clark, Choi, and

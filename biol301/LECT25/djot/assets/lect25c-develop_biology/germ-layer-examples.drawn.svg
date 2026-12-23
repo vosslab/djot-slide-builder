@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="759" viewBox="15 8 1170 759" role="img" aria-labelledby="title desc">
+<title id="title">Examples of germ layer derivatives</title><desc id="desc">Three rows connect ectoderm to a neuron and epidermis, mesoderm to skeletal muscle and red blood cells, and endoderm to intestinal and lung epithelium. Each is a simplified teaching drawing, not a micrograph.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#41515b"/></marker></defs>
+<g font-family="Arial,sans-serif" fill="#263d4a"><text x="25" y="45" font-size="36" font-weight="bold">Examples of derivatives</text><text x="25" y="76" font-size="24">Simplified teaching illustrations</text></g>
+<!-- Three distinct hue-coded tracks; hues denote ancestry, not tissue appearance. -->
+<g fill="none" stroke-width="3"><path d="M25 308 H1175 M25 537 H1175" stroke="#d4dcdf"/></g>
+<g font-family="Arial,sans-serif" font-size="34" font-weight="bold"><text x="32" y="175" fill="#314f8a">Ectoderm</text><text x="32" y="405" fill="#a14269">Mesoderm</text><text x="32" y="632" fill="#89620b">Endoderm</text></g>
+<g stroke="#41515b" stroke-width="3" fill="none" marker-end="url(#tip)"><path d="M220 165 H280"/><path d="M220 395 H280"/><path d="M220 622 H280"/></g>
+<!-- neuron -->
+<g id="neuron" stroke="#4267a1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M397 172 Q378 150 357 155 L332 134 M359 155 L335 172 M367 145 L359 120 M397 171 Q376 182 361 202 L335 210 M363 200 L352 222 M399 169 Q390 141 401 119 L390 98 M402 121 L420 103 M419 169 Q449 166 467 169 L514 169 M514 169 L529 154 M514 169 L530 183"/>
+ <path d="M374 169 Q378 145 401 145 Q428 143 436 166 Q439 192 414 198 Q387 200 374 169 Z" fill="#a8c4e6"/>
+ <circle cx="405" cy="171" r="12" fill="#6688bc" stroke="none"/>
+</g>
+<!-- epidermal stratified cells -->
+<g id="epidermis" transform="translate(725 103)" stroke="#8d679e" stroke-width="3"><path d="M0 82 H266 V140 H0 Z" fill="#e8c9d8"/><path d="M0 45 H266 V82 H0 Z" fill="#eedbe3"/><path d="M0 19 H266 V45 H0 Z" fill="#f5e9e7"/><path d="M40 82 V140 M85 82 V140 M130 82 V140 M175 82 V140 M220 82 V140 M58 45 V82 M120 45 V82 M182 45 V82 M236 45 V82 M70 19 V45 M150 19 V45 M226 19 V45" fill="none"/><g fill="#98709e" stroke="none"><ellipse cx="20" cy="111" rx="8" ry="12"/><ellipse cx="63" cy="111" rx="8" ry="12"/><ellipse cx="107" cy="111" rx="8" ry="12"/><ellipse cx="153" cy="111" rx="8" ry="12"/><ellipse cx="198" cy="111" rx="8" ry="12"/><ellipse cx="242" cy="111" rx="8" ry="12"/></g></g>
+<!-- skeletal muscle -->
+<g id="muscle" transform="translate(315 330)" stroke="#a44f6d" stroke-width="3"><rect width="245" height="54" rx="26" fill="#e9abb9"/><rect y="62" width="245" height="54" rx="26" fill="#e9abb9"/><g fill="none" stroke="#bc6d85" stroke-width="3"><path d="M32 3 V51 M54 2 V52 M76 2 V52 M98 2 V52 M120 2 V52 M142 2 V52 M164 2 V52 M186 2 V52 M208 3 V51 M32 65 V113 M54 64 V114 M76 64 V114 M98 64 V114 M120 64 V114 M142 64 V114 M164 64 V114 M186 64 V114 M208 65 V113"/></g><g fill="#7e4d74" stroke="none"><ellipse cx="44" cy="10" rx="15" ry="5"/><ellipse cx="160" cy="10" rx="15" ry="5"/><ellipse cx="88" cy="72" rx="15" ry="5"/><ellipse cx="204" cy="72" rx="15" ry="5"/></g></g>
+<!-- human red blood cells -->
+<g id="blood" fill="#d87980" stroke="#a24958" stroke-width="4"><ellipse cx="770" cy="382" rx="51" ry="37"/><ellipse cx="871" cy="408" rx="51" ry="37"/><ellipse cx="969" cy="367" rx="51" ry="37"/><g fill="#f0b4b3" stroke="none"><ellipse cx="770" cy="382" rx="24" ry="14"/><ellipse cx="871" cy="408" rx="24" ry="14"/><ellipse cx="969" cy="367" rx="24" ry="14"/></g></g>
+<!-- intestinal lining: brush border and columnar cells -->
+<g id="intestine" transform="translate(325 573)" stroke="#a77722" stroke-width="3"><rect x="0" y="20" width="235" height="93" rx="4" fill="#f4d796"/><path d="M39 20 V113 M78 20 V113 M117 20 V113 M156 20 V113 M195 20 V113" fill="none"/><path d="M2 16 H233" stroke-width="8"/><g fill="#b48b4c" stroke="none"><ellipse cx="20" cy="86" rx="9" ry="13"/><ellipse cx="59" cy="86" rx="9" ry="13"/><ellipse cx="98" cy="86" rx="9" ry="13"/><ellipse cx="137" cy="86" rx="9" ry="13"/><ellipse cx="176" cy="86" rx="9" ry="13"/><ellipse cx="215" cy="86" rx="9" ry="13"/></g></g>
+<!-- alveolar epithelial lining shown bordering a single simplified air space -->
+<g id="alveolus" transform="translate(860 627)"><ellipse rx="103" ry="67" fill="#fff" stroke="#bb8e4a" stroke-width="12"/><g fill="#99703a"><ellipse cx="-69" cy="-47" rx="13" ry="5" transform="rotate(-30 -69 -47)"/><ellipse cy="-67" rx="13" ry="5"/><ellipse cx="70" cy="-47" rx="13" ry="5" transform="rotate(30 70 -47)"/><ellipse cx="0" cy="67" rx="13" ry="5"/></g><text x="0" y="9" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#644c2c">air space</text></g>
+<g font-family="Arial,sans-serif" font-size="30" fill="#263d4a" text-anchor="middle"><text x="435" y="280">Neuron</text><text x="855" y="280">Epidermis</text><text x="435" y="510">Skeletal muscle</text><text x="865" y="510">Red blood cells</text><text x="442" y="750">Intestinal epithelium</text><text x="860" y="750">Lung epithelium</text></g>
+</svg>

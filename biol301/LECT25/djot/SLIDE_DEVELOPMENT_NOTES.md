@@ -1,97 +1,138 @@
 # Lecture 25 development notes
 
-[IMAGE_REPLACEMENT_CHECKLIST.md](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
+[Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
-## [lect25b-post-translation.djot](lect25b-post-translation.djot)
+## [Lecture 25B](lect25b-post-translation.djot)
 
-OpenStax, *Biology 2e*, sections 16.6 and 16.7 are the assigned readings. Section 16.6 supports
-regulation of protein activity and longevity, including ubiquitin-tagged degradation. The legacy
-kinase/cancer connection is course context; these notes do not attribute its specific estimates to
-the assigned reading. The deck also uses cited research for N-terminal processing: in *E. coli*,
-deformylation precedes possible initiator-methionine removal; in eukaryotic cytosolic proteins the
-initiator methionine may also be retained or removed. These outcomes are conditional, not a
-universal removal rule.
+The live sequence follows the salivary secretory enzyme from Lecture 06D's ER/Golgi route and
+Lecture 22B's cotranslational targeting decision. Both hypothetical conditions show secreted
+protein in equal quantities, but equal amounts assayed under identical conditions have distinct
+activities. The mRNA and protein values in the table are invented, with relative units within
+rows. Case evidence narrows the explanation to the state of the recovered protein. The slide
+leaves the kind of modification and production/turnover rates open. Its comparison with Q adds a
+separate distinction between protein activity per equal amount and abundance per cell.
 
-"Commit: What Level Changed?" asks students to classify changes in protein abundance per cell and
-activity per equal amount. Students commit for 2 minutes, then discuss with a partner or revise solo
-for 2 minutes. The adjacent feedback distinguishes altered activity from altered abundance and notes
-that lower abundance alone cannot separate reduced production from faster degradation. The related
-transfer task and key are in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md); the key also limits what ubiquitin-tag evidence
-establishes.
+OpenStax *Biology 2e* §§16.6 and 16.7 are the assigned readings. Urry et al., *Campbell Biology*,
+12th ed., Concept 18.2, “Protein Processing and Degradation,” is a development benchmark. Detailed
+terminus chemistry, sugar and ABO examples, kinase history/structure, ubiquitin bond chemistry,
+and the human 26S structure are available after the `Study Reference: Protein Processing` divider.
+Use the [student practice](../../practice/UNIT_3_STUDENT.md) and [key](../../practice/UNIT_3_KEY.md)
+for the p. 58 transfer. The Unit 3 Biology Problems match review found no close ready-to-use
+post-translational regulation problem. The lecture and practice data tables are original examples.
 
-The Unit 3 Biology Problems match review found no close ready-to-use match for this
-post-translational regulation topic. No BPQ material was adapted. The active diagrams
-are course schematics, adapted or drawn for this deck; the 2024 PDF was consulted for course
-context, not as evidence that its illustrations remain placed. The only reused figure image in
-25B is OpenStax, *Biology 2e*, Figure 16.15 on slide 25, extracted and reused unchanged under
-CC BY-NC-SA 4.0. The active image-credit map below records its source and license, along with the
-CC0 coordinate data used for the new PDB renderings. Retired Pearson and other legacy figures are
-not active placements and are not covered as reused artwork here.
+### Active course art
 
-## [lect25c-develop_biology.djot](lect25c-develop_biology.djot)
+The 25B refresh drew the signal routing, translation termini, N-terminal processing, glycan, and
+ABO schematics for BIOL 301. The N-linked glycan uses asparagine attachment and a GlcNAc core.
+The ABO examples distinguish the residual H scaffold from the added carbohydrate groups that
+form A and B antigens on red cells. Scientific references for these schematics are
+[Frottin et al. (2006)](https://pubmed.ncbi.nlm.nih.gov/16561006/),
+[Rudd et al. (PMC3901393)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3901393/),
+[Cooling (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4475644/), and
+[Australian Red Cross Lifeblood](https://www.lifeblood.com.au/blood/learn-about-blood/blood-types).
+The ABH drawings illustrate common ABO patterns.
 
-OpenStax, *Biology 2e*, sections 16.4, 43.6-43.7, and 27.2 provide limited support: 16.4 covers
-transcriptional control; 43.6 and 43.7 cover parts of early development, differentiation, signaling,
-and axes; 27.2 supplies anterior/posterior terminology. The deck does not cover all of 43.6-43.7.
-The cited passages do not establish the retained course material on maternal cytoplasmic
-determinants and localized mRNA. OpenStax Figure 43.24 shows developmental stages, not an
-embryo's head-to-tail axis or a specific signaling gradient; the slide introduces positional cues
-separately.
+Seven additional figures are original, transparent course SVGs authored with Codex. The
+`illustrations/biol301/protein_processing.py` recipe in `svg-creative-tools` writes geometric paths,
+labels, and grouped components, then normalizes the viewport. Each SVG has a title and description.
+Scientific structures and papers below establish concepts and molecular topology. The SVGs contain
+no imported visual components. The new assets have no separate license grant recorded.
 
-"Read A Cell Lineage Carefully" asks students to decide whether observed descendants prove that a
-precursor was already committed. Individual response takes 90 seconds, partner comparison 2 minutes,
-and revision 45 seconds. The next slide gives feedback: lineage supports ancestry and observed
-outcome, but alone does not establish prior determination. MyoD is presented as one of several
-regulatory genes: its expression helps establish a determined myoblast, then MyoD protein activates
-other muscle-specific genes. It is not described as the sole cause or a complete account of muscle
-development. The related transfer case and key are in
-[UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md).
+| Slide | Asset | Scientific scope |
+| --- | --- | --- |
+| Two Ways to Cut a Precursor | `mod25-trypsinogen-cleavage.drawn.svg` | Enteropeptidase releases an N-terminal activation peptide. The new terminus stabilizes trypsin's active region. Human trypsin [PDB 1TRN](https://www.rcsb.org/structure/1TRN), bovine zymogen fold [PDB 1TGB](https://www.rcsb.org/structure/1TGB), and [Nemoda and Sahin-Toth (2005)](https://pubmed.ncbi.nlm.nih.gov/15970597/). |
+| Two Ways to Cut a Precursor | `mod25-proinsulin-cleavage.drawn.svg` | The B-C-A precursor releases C-peptide after cleavage and trimming at both junctions. Two disulfides link A and B, and a third is within A. The simplified drawing begins after signal-peptide removal. [Yang et al. (2010)](https://pubmed.ncbi.nlm.nih.gov/20106974/), [native human insulin PDB 1MSO](https://www.rcsb.org/structure/1MSO), [Asadi et al. (2015)](https://pubmed.ncbi.nlm.nih.gov/26216140/). |
+| Add a Group to the Same Protein | `mod25-covalent-modification.drawn.svg` | A new covalent bond connects a generic transferred group to the same target. The transfer enzyme borrows the idea of a bilobal catalytic fold. [OpenStax §16.6](https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation) and [PKA PDB 1ATP](https://www.rcsb.org/structure/1ATP). |
+| Follow One Phosphate | `mod25-phosphorylation-cycle.drawn.svg` | Kinase transfers ATP's terminal phosphate. Phosphatase hydrolyzes the ester and releases inorganic phosphate. The enzyme shapes are schematic. [PKA PDB 1ATP](https://www.rcsb.org/structure/1ATP) and [Egloff et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7500362/). |
+| What If the Tag Is Missing? | `mod25-ubiquitin-tag.drawn.svg` | One four-unit tag separates attachment to the target from attachment along the chain. Tag type, target context, and degradation route matter. Four units are illustrative. [Chau et al. (1989)](https://pubmed.ncbi.nlm.nih.gov/2538923/) and [RCSB PDB 2BGF](https://www.rcsb.org/structure/2BGF). |
+| The Proteasome Cuts the Target Into Peptides | `mod25-proteasome-degradation.drawn.svg` | The 19S cap recognizes the tag, releases it, and unfolds the substrate using ATP. The cutaway shows the peptide products of the 20S core. Frames summarize an overlapping process. [Dong et al. (2019)](https://www.nature.com/articles/s41586-018-0736-4) and [PDB 6MSB](https://www.rcsb.org/structure/6MSB). |
+| Ubiquitin Up Close | `mod25-ubiquitin-linkage.drawn.svg` | Detailed example linking the C-terminal carbonyl of Gly76 on one ubiquitin to the side-chain nitrogen of Lys48 on another. [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) and [PDB 2BGF](https://www.rcsb.org/structure/2BGF). |
 
-No developmental-biology BPQ match was found; no BPQ content was adapted. The 2024 course
-figures on maternal determinants, induction, and MyoD informed the teaching sequence, but their
-Pearson artwork is not placed in the active deck. The active figures are newly drawn course
-schematics, and the visible OpenStax citations identify concept support rather than image
-provenance. Slide 4 uses the unchanged OpenStax, *Biology 2e*, Figure 43.29 file, stored at
-`assets/lect25c-develop_biology/openstax-43-29.jpg`; it was extracted from
-`../../old/OpenStax/biology-2e/43-7-organogenesis-and-vertebrate-axis-formation.docx`
-(`word/media/rId30.so`). OpenStax credits the photograph to Ed Uthman; the
-[original photo](https://commons.wikimedia.org/wiki/File%3AHuman_Embryo_%287th_week_of_pregnancy%29_%28304334264%29.jpg)
-is licensed [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The OpenStax figure itself
-is under CC BY-NC-SA 4.0, including NonCommercial.
+The editable tag prediction assumes the target is produced at the same rate and usually enters
+this degradation pathway. Lower targeted removal can allow accumulation. Other routes may remove
+some targets, and ubiquitin can mark proteins for purposes besides proteasomal degradation.
 
-## Teaching source and scope
+### Active structure views
 
-The lineage activity uses individual response, peer discussion, and revision as described in Barkley
-and Major, *Interactive Lecturing* (2018), "Asking Students Questions." See the linked slide sources
-for the precise claims, citations, and qualifications.
+These images were rendered for BIOL 301 from PDB coordinate data using goodsell-oxillustrate-rs.
+The PDB archive's [CC0 1.0 policy](https://www.rcsb.org/pages/usage-policy) applies to those data.
 
-The optional one-minute Key Takeaways prompt links Lecture 25C's MyoD example to Lecture 25B's
-distinction between protein abundance and activity, without asserting a specific mechanism. Its
-conceptual cue is Benjamin Lewin, *Genes IX* (2008), Chapter 25, section 25.15, "Helix-Loop-Helix
-Proteins Interact by Combinatorial Association," which discusses MyoD partner combinations and
-transcriptional behavior.
+- `mod25-kinase.webp` uses [PDB 1ATP](https://www.rcsb.org/structure/1ATP). The view is reoriented,
+  and the deposited nucleotide, metal, and peptide inhibitor are retained.
+- `mod25-ubiquitin.webp` uses [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ). The view is reoriented
+  and uses course chain coloring.
+- `mod25-26s-proteasome.webp` uses [PDB 5GJR](https://www.rcsb.org/structure/5GJR), biological
+  assembly 1. It is the reoriented 26S view of the former 20S/26S comparison. The 20S cutaway
+  remains visible in the course degradation schematic.
 
-## Active image credit map
+The former composite `mod25-proteasome-structures.svg`, the duplicate OpenStax degradation image
+from §16.6, and the seven earlier unattributed candidate adaptations remain in the local source
+assets and are unplaced. The candidate adaptations' individual authorship remains unresolved.
 
-The following placements and credits match the current Djot files. Course schematics are grouped by source slide; cited scientific readings are concept sources unless the row identifies a reused image.
+## [Lecture 25C](lect25c-develop_biology.djot)
 
-### Lecture 25B
+Students analyze a hypothetical lineage before seeing the MyoD model. The observed later
+muscle-gene expression and tissue support differentiation and a lineage outcome. A comparison
+across environments tests the claim that the earlier cell was already committed. The same
+inferential distinction returns in the adult fish axis illustration and the embryo positional-cue
+model. In the newt example, contrasting donor and host pigmentation helped identify participation
+by host cells in a second neural structure. This helps students see what makes a causal claim about
+induction stronger than a map or a record of descendants in one setting. [Spemann and Mangold
+(1924), English translation](https://pubmed.ncbi.nlm.nih.gov/39079784/) and
+[Gilbert, *Developmental Biology*, amphibian axis formation](https://www.ncbi.nlm.nih.gov/books/NBK10101/).
 
-- **Slide 4** - `mod25-regulation-overview.svg`: the visible credit identifies the diagram as by ChatGPT and cites OpenStax section 16.6 for concepts. It is course artwork, not OpenStax figure art.
-- **Slides 6-9, 11-15, 23, and 26** - `mod25-posttrans-branches.svg`, `mod25-start-stop.svg`, `mod25-nterminus-processing.svg`, `mod25-signal-routing.svg`, `mod25-covalent-modification.svg`, `mod25-glycoprotein.svg`, `mod25-nglycan.svg`, `mod25-blood-antigens.svg`, `mod25-abo-sugars.svg`, `mod25-phosphorylation-cycle.svg`, `mod25-ubiquitin-linkage.svg`, `mod25-ubiquitin-chain.svg`, and `mod25-proteasome-degradation.svg`: course diagrams, with visible source notes and scientific citations in Djot. Slides 10 and 23 say adapted BIOL 301 course art; the prior candidate art's individual authorship is not recorded, so these notes assign no personal byline. N-glycan structure is additionally supported by Rudd et al. (PMC3901393); blood-group compatibility by Australian Red Cross Lifeblood; ABO structure by Cooling (2015). Those are concept/data sources, not image sources.
-- **Slide 16** - `mod25-kinase.webp`: PKA catalytic-subunit view rendered from RCSB PDB 1ATP coordinates; [PDB record](https://www.rcsb.org/structure/1ATP). Coordinate data: CC0 1.0, [RCSB usage policy](https://www.rcsb.org/pages/usage-policy). Rendered with goodsell-oxillustrate-rs; view rotated, deposited nucleotide/metal ligand and peptide inhibitor retained. It is a new coordinate rendering, not a reused thumbnail.
-- **Slide 22** - `mod25-ubiquitin.webp`: ubiquitin rendered from RCSB PDB 1UBQ; [PDB record](https://www.rcsb.org/structure/1UBQ). Coordinate data: CC0 1.0 under the [RCSB usage policy](https://www.rcsb.org/pages/usage-policy). Orientation and chain coloring changed; no residue labels or added molecular claims.
-- **Slide 24** - `mod25-proteasome-structures.svg`: paired coordinate views of human 20S core PDB 5LE5 and human 26S PDB 5GJR; [5LE5](https://www.rcsb.org/structure/5LE5), [5GJR](https://www.rcsb.org/structure/5GJR). Both use biological assembly 1; views rotated and combined, with no inserted labels. Coordinate data are CC0 1.0 under the [RCSB usage policy](https://www.rcsb.org/pages/usage-policy).
-- **Slide 25** - `mod25-openstax-16.15.png`: OpenStax, *Biology 2e*, Figure 16.15, [section 16.6](https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation). The supplied figure has no separate creator credit. License: CC BY-NC-SA 4.0, including NonCommercial; [license terms](https://creativecommons.org/licenses/by-nc-sa/4.0/). Extracted and reused unchanged. The slide cites the figure and license.
+The reading is OpenStax §§16.4 and 43.6-43.7, with §27.2 for animal-axis terms. Campbell 12e,
+Concept 18.4, “Cytoplasmic Determinants and Inductive Signals” and “Sequential Regulation of Gene
+Expression During Cellular Differentiation,” supports distinctions among determinants, induction,
+commitment, and specialization. The OpenStax sections support selected topics, including early
+division, transcriptional control and pattern formation. Lewin's *Genes IX* (2008), §25.15, “Helix-
+Loop-Helix Proteins Interact by Combinatorial Association,” supports the optional MyoD partner
+question. MyoD is one of several regulators, and the model simplifies the muscle program.
 
-The human kinase counts and protein-modification percentages on slide 16, and cancer/kinase statements in its speaker notes, are course statistics/claims, not credits for the PDB image. The PDB rendering does not establish those values.
+The two earlier MyoD states, localized mRNA, and a human embryo photograph are available under
+`Study Reference: Developmental Evidence`. Compare Lecture 16B Part 5's mouse foot histology and
+model when discussing what body shape and a snapshot can establish. The [student practice p. 59](../../practice/UNIT_3_STUDENT.md)
+and [key](../../practice/UNIT_3_KEY.md) remain aligned. The practice case reports two lineage
+outcomes. No developmental-biology BPQ match was found.
 
-### Lecture 25C
+### Active art and reuse
 
-- **Slide 4** - OpenStax Figure 43.29, [section 43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation); photographer credit Ed Uthman. The underlying Commons photo is [CC BY 2.0](https://commons.wikimedia.org/wiki/File:Human_Embryo_(7th_week_of_pregnancy)_(304334264).jpg). The local image is the exact OpenStax figure file, with no crop or retouching. OpenStax material is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), including NC.
-- **Slides 6, 8, and 22** - OpenStax Figures 43.24, 43.26, and 43.30 from [section 43.6](https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development) and [section 43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation). Figure 43.26 prints credit to NIH/NCBI; Figure 43.30 to NOAA; no separate creator credit appears for Figure 43.24 in the supplied caption. Each figure was extracted and reused unchanged. OpenStax license is CC BY-NC-SA 4.0, including NC.
-- **Slides 9-14, 17-19, and 23** - course diagrams `develop25-egg-cleavage.svg`, `develop25-egg-determinants.svg`, `develop25-mrna-polarity.svg`, `develop25-induction.svg`, `develop25-induction-cascade.svg`, `develop25-myod-off.svg`, `develop25-myod-commitment.svg`, `develop25-myod-program.svg`, and `develop25-neural-pattern.svg`. The refresh record identifies Codex as creator of the new course schematics. The determinant, induction, and MyoD figures use prior course concepts; no Pearson artwork is embedded or traced. OpenStax citations on these slides identify concept support, not an image license or source. The table on slide 15 is editable Djot text, not artwork.
+- `develop25-openstax-43-24.png`, *How Do You Get From One Cell to Many?*, is byte-identical to the
+  current OpenStax archive download linked from [section 43.6](https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development).
+  OpenStax identifies no separate artist in the caption. Reproduced unchanged under
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with the access sentence
+  and change notice on the slide.
+- `germ-layer-examples.drawn.svg` and `fish-axes.drawn.svg` are original BIOL 301 course illustrations
+  authored as transparent semantic SVGs with Codex and normalized with `svg_tools.normalize_svg`.
+  The germ-layer image shows examples of vertebrate derivatives. Lung and gut refer to epithelial
+  linings, while organs as a whole have several tissue types. The generalized ray-finned fish is
+  adult, with side and dorsal views. The fish's own right is at the top of the dorsal view. Its
+  fin directions are relative to the base and tip. No scale or embryonic cue is depicted. Supporting
+  references are [Gastrulation, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK554394/),
+  [OpenStax, *Anatomy and Physiology*, §4.1](https://openstax.org/books/anatomy-and-physiology/pages/4-1-types-of-tissues),
+  and [OpenStax, *Biology 2e*, §43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation).
+- `develop25-egg-determinants.svg`, `develop25-induction-cascade.svg`, `develop25-myod-off.svg`,
+  `develop25-myod-commitment.svg`, `develop25-myod-program.svg`, `develop25-neural-pattern.svg`, and
+  `develop25-mrna-polarity.svg` are course drawings authored in the earlier refresh with Codex.
+  The 2024 Pearson-credited course models informed the determinant, induction, and MyoD concepts.
+  The active drawings contain original SVG geometry. The neural pattern shows a schematic cue,
+  separate from the adult fish axis illustration and the reported newt experiment.
+- `develop25-openstax-43-29.jpg`, *Recognize Form in an Embryo*, is the OpenStax edition of
+  [Ed Uthman's photo](https://commons.wikimedia.org/wiki/File%3AHuman_Embryo_%287th_week_of_pregnancy%29_%28304334264%29.jpg),
+  under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The local file is identical to
+  the original OpenStax extraction, which is resized and recompressed from the Commons photo.
+  [OpenStax §43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation)
+  is under CC BY-NC-SA 4.0. Both credits and the change notice appear on the study slide.
 
-OpenStax figure reuse requires attribution, NonCommercial use, and ShareAlike for adaptations. Links and figure numbers above distinguish OpenStax work from separately credited component photographs.
+The former OpenStax editions of the NIH/NCBI germ-layer figure and NOAA fish figure are unplaced.
+Their exact original source works and separate licenses were unresolved. The original files remain
+with the lecture for source history.
+
+## Teaching-design references
+
+Barkley and Major, *Interactive Lecturing* (2018), “Asking Students Questions,” supports the
+sequence of individual response, peer discussion, revision, and feedback. Bridges et al.,
+*How Learning Works*, 2nd ed. (2023), chapters 2 and 6, supports cued retrieval of the 06D/22B
+secretory route and practice with feedback targeted to the student's claim. Choice of these
+particular cases, timing, and section cuts are design decisions. The lecture models use constructed
+data. The newt organizer example and the embryo photograph use documented source observations.

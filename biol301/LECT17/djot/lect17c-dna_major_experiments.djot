@@ -26,372 +26,335 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 14.1.
 
-=== layout: section
+=== layout: one-panel
 
-# How Can We Identify Genetic Material?
+# Where Did the Trait Come From?
+
+@body
+
+A mouse died, and living bacteria with a capsule turned up. The only living bacteria it had received lacked a capsule. Where did the trait come from?
 
 @speaker-notes
 
-Invite students to keep asking what was changed, what was measured, and which comparison supports each conclusion.
-
-=== layout: one-panel
-
-# *1869 - Nucleic Acids*
-
-@body
-
-- Friedrich Miescher discovered [nucleic acid]{underline=true}, originally called nuclein, in 1869. _He had no idea what it was._
-- In the early 20th century, identifying the molecules of inheritance was a major challenge for biologists.
-
-=== layout: one-panel
-
-# *Search for the Genetic Material*
-
-@body
-
-- After T. H. Morgan&#8217;s group showed that genes are located on chromosomes, the two chromosome components, DNA and protein, became candidates for the genetic material.
-- Scientists tested those candidates in bacteria and the viruses that infect them.
-- Name the two candidates. What observation could show which one carries inherited information?
-
-@speaker-notes
-
-Expected answer: DNA and protein. A result linking inheritance to one candidate rather than the other could distinguish them. This is a historical inference about the question scientists faced, not a claim that this slide's researchers had already resolved it.
-
-=== layout: one-panel
-
-# *Search for Genetic Material*
-
-@body
-
-- Before the 1940s, proteins&#8217; great variety and specific functions seemed to suggest that [*proteins were the genetic material*]{underline=true}.
-  - But experiments with microorganisms, including bacteria and viruses, did not support this idea.
+I want one idea about where the capsule trait came from. Write a few words, then hold that explanation against the controls. This was Griffith's 1928 puzzle about bacteria that cause pneumonia. Return to the question from 17B: What would have to follow DNA for us to call it genetic material?
 
 === layout: section
 
 # Griffith (1928)
 
-=== layout: one-panel
+=== layout: definitions
 
-# *First Glimpse of DNA*
+# Two Forms of the Same Bacterium
 
 @body
 
-- Griffith&#8217;s research in 1928 began the discovery of DNA&#8217;s genetic role.
-- He studied _Streptococcus pneumoniae_, which has harmless R and pathogenic S strains.
-- Griffith mixed heat-killed S bacteria with live R bacteria and injected the mixture into a mouse.
-
-=== layout: big-image
-
-@image
-
-![Griffith experiment, living S control](assets/lect17c-dna_major_experiments/griffith-stage-1.svg)
-
-@caption
-
-*Griffith's Experiment: Controls* - Living S cells are the first control; the mouse dies.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+- Smooth (S): colonies look smooth. The bacteria make a capsule and can cause disease.
+- Rough (R): colonies look rough. The bacteria lack the capsule and are harmless in this comparison.
 
 @speaker-notes
 
-This first view establishes the outcomes for the single-strain controls. Keep the five image placements in sequence: they are the original staged reveal of the experiment.
+The organism is the pneumococcus, _Streptococcus pneumoniae_. Point out what is visible at the colony, cell, and whole animal levels. Each is a different observation. The opening gives away the surprise, so the work now is to account for it from the controls.
 
 === layout: big-image
 
 @image
 
-![Griffith experiment, living R control added](assets/lect17c-dna_major_experiments/griffith-stage-2.svg)
+![Griffith stage 1. Live capsule-producing S bacteria. The mouse died.](assets/lect17c-dna_major_experiments/griffith-stage-1.svg)
 
 @caption
 
-*Griffith's Experiment: Add The R-Strain Control* - Living S cells kill the mouse; living R cells do not.
+*Live S.* The mouse died. This gives us the disease baseline.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Griffith experiment, heat-killed S control added](assets/lect17c-dna_major_experiments/griffith-stage-3.svg)
+![Griffith stage 2. Live S causes death. The mouse stayed healthy with live R alone.](assets/lect17c-dna_major_experiments/griffith-stage-2.svg)
 
 @caption
 
-*Griffith's Experiment: Add The Heat-Killed S Control* - Living S kills the mouse; living R and heat-killed S do not.
+*Live R.* The mouse stayed healthy. What can live R do on its own?
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Griffith experiment, mixture result added](assets/lect17c-dna_major_experiments/griffith-stage-4.svg)
+![Griffith stage 3. Live S causes death. The mouse stayed healthy with live R or dead S alone.](assets/lect17c-dna_major_experiments/griffith-stage-3.svg)
 
 @caption
 
-*Griffith's Experiment: Add The Mixture* - Heat-killed S plus living R kills the mouse; the three controls remain as shown.
+*Dead S.* The mouse stayed healthy. Which two groups tell us what each part of the mixture does on its own?
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+The live R group and the dead S group control for the mixture's separate components. The live S group tells us what disease looks like in this comparison. Stop here before replaying the result.
 
 === layout: big-image
 
 @image
 
-![Griffith experiment, recovered S cells](assets/lect17c-dna_major_experiments/griffith-stage-5.svg)
+![Griffith stage 4. The mouse with dead S and live R died. The three separate controls remain visible.](assets/lect17c-dna_major_experiments/griffith-stage-4.svg)
 
 @caption
 
-*Griffith's Experiment: Recover The S-Strain* - Living S cells were recovered after the mixture killed the mouse.
+*Dead S Plus Live R.* The mouse died. What would you want to know about the bacteria?
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Give students 20 seconds to jot down one observation that would help. For the recording, wait before advancing. We already know from the opening that live S were recovered. Here students have to explain why identifying the recovered cells provides more evidence than the animal's death alone.
+
+=== layout: big-image
+
+@image
+
+![Griffith stage 5. Live S bacteria were recovered from the mouse that received dead S and live R.](assets/lect17c-dna_major_experiments/griffith-stage-5.svg)
+
+@caption
+
+*Living S Recovered.* Cells with the capsule-producing trait turned up in the mixture group.
+
+@citation
+
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Unexpected Result*
+# Unexpected Result
 
 @body
 
 {table-style=standard}
-| Material given | Outcome |
+| Group in Griffith's comparison | Observation |
 | --- | --- |
-| Live R bacteria | Harmless |
-| Live S bacteria | Pathogenic |
-| Heat-killed S bacteria | No disease |
-| Heat-killed S + live R | Mouse died; pathogenic S recovered |
+| Live S | Mouse died |
+| Live R | Mouse stayed healthy |
+| Dead S | Mouse stayed healthy |
+| Dead S plus live R | Mouse died. Live S recovered. |
 
-- Which result needs an explanation?
-
-=== layout: one-panel
-
-# *Transformation*
-
-@body
-
-- Some living, harmless cells became pathogenic.
-- Griffith called this change [*transformation*]{underline=true}; its mechanism was unclear.
-- Transformation changes genotype and phenotype when cells assimilate foreign DNA.
-
-=== layout: one-panel
-
-# Avery, MacLeod, And McCarty Test The Candidates
-
-@body
-
-- The researchers compared cell extracts after selectively destroying each candidate molecule.
-- Extracts still transformed harmless R cells after protein or RNA was destroyed.
-- Destroying DNA stopped the extract from transforming the cells.
+- What observation supports transfer of the trait?
+- What observation would distinguish inherited capsule production from a temporary coat?
 
 @speaker-notes
 
-Present the comparison outcomes only. Ask students which candidate best explains transformation, then advance to the original slide with the historical conclusion.
+30 seconds alone, 45 comparing, 15 revising. Write one observation and one reason. Solo option: contrast disease alone with recovery of living S, then mark the stronger evidence. Ask whether a bit of capsule clinging to a cell would let its descendants make the capsule for themselves. Pause the recording before the reveal.
 
 === layout: one-panel
 
-# Which Molecule Was The Transforming Principle?
+# The Trait Outlasted the Mixture
 
 @body
 
-- *Work alone - 45 seconds.* Complete this claim on paper: "The active transforming material was most likely ___ because ___."
-- Choose DNA, protein, or RNA. Cite the comparison that supports your choice.
-- *Then compare - 45 seconds.* Name the control that rules out your strongest alternative, or revise your claim.
+- Live bacteria from the mixture produced the S-type capsule trait.
+- Descendants could keep the trait. That persistence is evidence of a heritable change.
+- Griffith's work pointed to a transforming substance from S cells. Its chemical identity was still open.
 
 @speaker-notes
 
-Expected response: DNA. Students should cite the loss of transformation after DNA was destroyed, while extracts with protein or RNA destroyed still transform cells. Emphasize that the change after one targeted removal links DNA to the activity more directly than the starting mixture alone. This is evidence interpretation, not a laboratory protocol.
+I can make something look different for a minute. Here we care what its descendants do. The evidence supports transformation. Today we use that word for a genetic change when cells take up free DNA. That definition gives the modern explanation, so distinguish it from what Griffith could infer in 1928.
+
+=== layout: subsection
+
+# Which Molecule Carried It?
 
 === layout: one-panel
 
-# Feedback: Avery, MacLeod, And McCarty
+# Why Did Protein Look Like a Good Bet?
 
 @body
 
-*Conclusion:* DNA was the transforming principle in this system.
+- Friedrich Miescher identified a nuclear substance he called nuclein in 1869. Its function was unknown.
+- Once genes were linked to chromosomes, both DNA and protein were candidates.
+- Proteins looked more varied. Could DNA's four bases carry enough information?
 
-{table-style=standard}
-| Destroyed molecule | Transformation |
+@speaker-notes
+
+Bring back the students' first claim from 17B. Imagine choosing before the results. Variety made protein a reasonable candidate. Avery, MacLeod, and McCarty faced a chemical identity question. In 18B, the DNA structure story will give four bases an answer to this objection.
+
+=== layout: one-panel
+
+# Which Molecule Carried the Trait?
+
+@body
+
+{table-style=standard table-group=avery-evidence}
+| Comparison | Did descendants make the capsule? |
 | --- | --- |
-| Protein or RNA | Continued |
-| DNA | Stopped |
+| Complete material | Yes |
+| Protein destroyed | Yes |
+| RNA destroyed | Yes |
+| DNA destroyed | No |
 
-- The starting mixture alone cannot identify the cause. The targeted comparisons do.
+*Which candidate was the transforming principle?* Mark which candidate each result counts against. Then write the comparison that supports your choice.
 
 @speaker-notes
 
-Ask a pair to name its comparison before showing this feedback. This experiment strongly supported DNA as the transforming material. The later phage experiment tests the conclusion in a different system.
+Give 45 seconds to write and 45 seconds to compare and revise. Paper or typed note works. Solo option: test your strongest rival against every row. Pause here in recording. Put the complete-material row and the DNA row side by side. Ask what the complete row tells us before saying why.
 
 === layout: one-panel
 
-# *What was transformed?*
+# Feedback: Why DNA Was the Best Answer
 
 @body
 
-- Scientists pursued the transforming substance for 16 years.
-- In 1944, Avery, MacLeod, and McCarty reported DNA as the transforming substance.
-- Some scientists still doubted the conclusion&#8230;
+{table-style=standard table-group=avery-evidence}
+| Comparison | Did descendants make the capsule? |
+| --- | --- |
+| Complete material | Yes |
+| Protein destroyed | Yes |
+| RNA destroyed | Yes |
+| DNA destroyed | No |
 
-=== layout: one-panel
+- The complete material shows transfer was possible in this comparison.
+- Transfer continued without intact protein or RNA. Only loss of intact DNA stopped it.
+- The active material was largely DNA, and the new trait passed to descendants.
 
-# *Doubters of DNA*
+@citation
 
-@body
+[Avery, MacLeod, and McCarty (1944), _Journal of Experimental Medicine_](https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/).
 
-- Some doubted that bacterial genes resembled genes in more complex organisms.
-- DNA also seemed too simple to encode many kinds of polypeptides.
+@speaker-notes
+
+The table summarizes the reported evidence, including the comparisons with molecular activity, without implying a single exact test per row. A missing trait after DNA activity was lost supports DNA's necessity. The composition analysis and inheritable change together support DNA as the transforming material. Discuss why a trace contaminant remained a concern to skeptics, and how the phage evidence comes at the question independently.
 
 === layout: section
 
 # Hershey and Chase (1952)
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *More Evidence*
+# A Virus With Two Candidates
 
-@body
+@left
 
-- Hershey and Chase tracked the material that enters bacteria during phage infection.
-- A phage has DNA (or sometimes RNA) inside a protein coat.
-- Phages infect bacteria and use the host cell to replicate.
+![Transmission electron micrograph of a T2 bacteriophage with a 100 nm scale bar.](assets/lect17c-dna_major_experiments/t2-phage-micrograph-cc.jpg)
 
-=== layout: one-panel
+@right
 
-# Phage Infection: A Cycle
-
-@body
-
-![Bacteriophage lytic cycle: attachment, DNA entry, copying, assembly, and release](assets/lect17c-dna_major_experiments/t2-phage-cycle.drawn.svg)
+- A phage is a virus that infects bacteria.
+- In T2, DNA sits inside a protein coat.
+- An infected bacterial cell makes new phages. Which part of T2 carries the information for that outcome?
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+T2 phage TEM: [SnaxMikn, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg), CC BY-SA 4.0 (scaled for the slide).
 
 @speaker-notes
 
-Use the image to connect attachment, entry of genetic material, copying inside the host, and release. The four stages summarize the lytic cycle at a general-biology level.
+Let the image make the scale real. Trace the head and tail with a pointer. If someone says all viruses use DNA, say RNA viruses also exist and our evidence here concerns T2. Let students propose DNA or protein before showing what a label tells us.
 
 === layout: big-image
 
 @image
 
-![T2 bacteriophage transmission electron micrograph with a 100 nm scale bar](assets/lect17c-dna_major_experiments/t2-phage-micrograph-cc.jpg)
+![The protein coat is marked by sulfur-35. The DNA is marked by phosphorus-32.](assets/lect17c-dna_major_experiments/hershey-chase-labels.drawn.svg)
 
 @caption
 
-*T2 Bacteriophage Electron Micrograph* - Transmission electron micrograph of a T2 phage with a 100 nm scale bar.
+*Two Tracers.* Sulfur-35 follows T2's protein. Phosphorus-32 follows its DNA.
 
 @citation
 
-T2 phage TEM: SnaxMikn / Wikimedia Commons, CC BY-SA 4.0.
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
-# *Radio-labeling of materials*
+@speaker-notes
 
-@body
-
-- Radioactive isotopes make tagged molecules detectable.
-- Tracking a label shows where its tagged molecule goes.
-- Which element could distinguish DNA from protein?
+A tracer lets us follow which component ended up where. The distinction is specific to these phage particles. Carbon would be a poor discriminator since both candidates contain it. The test is what the labels reveal.
 
 === layout: one-panel
 
-# *Question?*
+# Predict the Label in the Cells
 
 @body
 
-- Which radioactive isotope could distinguish DNA from protein?
-- Carbon is in both molecules, so it cannot distinguish them.
-- Name an element common in proteins but absent from DNA, and one common in DNA but not usually protein.
-
-=== layout: one-panel
-
-# *Radioactive Phage*
-
-@body
-
-{table-style=standard}
-| Isotope label | Tagged molecule |
+| Label | Component it follows |
 | --- | --- |
 | Sulfur-35 | Protein |
 | Phosphorus-32 | DNA |
 
-- Predict which label should be found with bacterial cells if DNA carries the information.
-
-=== layout: one-panel
-# *Hershey and Chase*
-
-@body
-
-- In 1952, Hershey and Chase tracked DNA and protein during T2 phage infection of _E. coli_.
-- DNA entered bacterial cells; protein stayed with phage material.
-- They concluded that injected DNA carries the genetic information.
-
-=== layout: big-image
-
-@image
-
-![Hershey-Chase isotope labels: sulfur-35 follows protein and phosphorus-32 follows DNA](assets/lect17c-dna_major_experiments/hershey-chase-labels.drawn.svg)
-
-@caption
-
-*Hershey And Chase: Label The Candidates* - Two phage batches carry distinct labels: sulfur-35 marks protein, and phosphorus-32 marks DNA. Each batch infects bacterial cells.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: big-image
-
-@image
-
-![Hershey-Chase infection: DNA enters bacterial cells while protein coats remain outside](assets/lect17c-dna_major_experiments/hershey-chase-separation.drawn.svg)
-
-@caption
-
-*Hershey And Chase: Separate Cell And Phage Material* - Sulfur-35 protein stays in empty shells outside; phosphorus-32 marks DNA entering bacterial cells.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: big-image
-
-@image
-
-![Hershey-Chase result: most phosphorus-32 is with cells and most sulfur-35 with phage coats](assets/lect17c-dna_major_experiments/hershey-chase-results.drawn.svg)
-
-@caption
-
-*Hershey And Chase: Locate The Labels* - ^35^S marks protein in phage material; ^32^P marks DNA with bacterial cells.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+- If DNA provides the inherited instructions, which label would you expect with cells that go on to make new phages?
+- Where would you expect most of the other label?
 
 @speaker-notes
 
-Follow the evidence in order: isotope identity, location during infection, and the observed distribution between cell and phage-coat fractions.
+Commit in writing or mark the predicted column. Give 30 seconds and take a few justifications. Pause before showing results in the recording. If both labels follow cells, location by itself would hardly distinguish the candidates.
+
+=== layout: big-image
+
+@image
+
+![Most of the DNA label was associated with bacterial cells. Most of the protein label stayed with phage coats outside.](assets/lect17c-dna_major_experiments/hershey-chase-separation.drawn.svg)
+
+@caption
+
+*Two Locations.* Most of the DNA tracer followed bacterial cells. Most of the protein tracer stayed with phage material outside.
+
+@citation
+
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: big-image
+
+@image
+
+![The bacterial-cell fraction is associated with most phosphorus-32, and the phage-coat fraction with most sulfur-35.](assets/lect17c-dna_major_experiments/hershey-chase-results.drawn.svg)
+
+@caption
+
+*Two Readouts.* Locate the DNA tracer and the protein tracer. Which location fits your prediction?
+
+@citation
+
+Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *The Genetic Material*
+# Follow the Next Generation
 
 @body
 
-- *Work alone - 30 seconds.* If ^35^S were inside cells instead of ^32^P, what would the evidence support?
-- Write a one-sentence conclusion and name the supporting label. Commit before advancing.
-- *Then compare - 30 seconds.* Explain how the changed label location changes your inference, or revise it.
+- Observation: most DNA tracer was with the cells. Most protein tracer stayed outside.
+- Observation: new phages carried appreciable parental phosphorus signal and very little parental sulfur signal.
+- Inference: DNA carried the information for T2 reproduction. The coat still had a role in infection.
+
+@citation
+
+[Hershey and Chase (1952), _Journal of General Physiology_](https://pmc.ncbi.nlm.nih.gov/articles/PMC2147348/).
 
 @speaker-notes
 
-Original answer: protein could have been concluded to function as the genetic material if the protein label, ^35^S, were found inside cells instead. Let students commit before advancing to the feedback slide.
+What happened to the tracers when cells made new phages? New phages are the key follow-up. Location is evidence of entry, and passing material into progeny further links DNA to inheritance. Tracing the sulfur label could not exclude every unlabeled component. Keep the conclusion to T2.
+
+=== layout: one-panel
+
+# What If Protein Entered?
+
+@body
+
+Imagine most sulfur-35 (protein) was inside cells and most phosphorus-32 (DNA) stayed outside. The infected cells still made new phages.
+
+*Work alone for 30 seconds.* Write which candidate the new result favors and name the observation you used.
+
+*Compare for 30 seconds.* Would that result alone establish what passed to the next generation?
+
+@speaker-notes
+
+The counterfactual deliberately changes location and keeps production of new phages. Give a solo revision path: underline the observation in your answer, then add one thing the observation leaves open. Pause before the answer in recording.
 
 === layout: one-panel
 
@@ -399,36 +362,63 @@ Original answer: protein could have been concluded to function as the genetic ma
 
 @body
 
-{table-style=standard}
-| Result | Inference |
+| Evidence in this comparison | Candidate supported |
 | --- | --- |
-| ^35^S protein label inside cells | Supports protein as genetic material |
-| Observed: ^32^P with cells; ^35^S with phage material | Supports DNA as genetic material |
+| Hypothetical: most protein tracer inside, most DNA tracer outside | Protein |
+| Observed: most DNA tracer with cells, most protein tracer with coats | DNA |
 
-- A label tracks its tagged component. The inference depends on label specificity and comparison.
+The label location points to a candidate. Seeing that material in progeny strengthens the inference about inheritance.
 
 @speaker-notes
 
-Reinforce the conditional: the hypothetical sulfur result would reverse the inference. Then return to the observed result and name the tracked component and the fraction associated with bacterial cells.
+If someone says proteins can enter cells without carrying a heritable trait, that's exactly the distinction. Ask what observation in the real study connected the DNA-associated tracer to phage descendants. Revisit both the outcome and the limits.
 
-=== layout: section
+=== layout: subsection
 
-# Summary
+# What Each Result Added
 
 === layout: one-panel
 
-# Summary: Evidence For DNA
+# Three Results, Three Claims
 
 @body
 
 {table-style=standard}
-| Experiment | Evidence | Inference |
+| Study | Observation | Inference |
 | --- | --- | --- |
-| Griffith | Pathogenic S recovered after heat-killed S + live R | Transformation occurred |
-| Avery et al. | Destroying DNA stopped transformation | DNA was the transforming material |
-| Hershey and Chase | ^32^P with cells; ^35^S with phage material | DNA carried phage information |
+| Griffith (1928) | Live S recovered from the mixture group | A trait could transfer |
+| Avery, MacLeod, and McCarty (1944) | Transfer stopped when DNA lost its activity | DNA carried the transforming activity |
+| Hershey and Chase (1952) | DNA label with cells and in new phages | DNA carried T2's inherited information |
 
-- Comparisons connect each candidate to an observed change or location.
+Pick one row. Cover its inference and rebuild it from the observation.
+
+@speaker-notes
+
+Give a minute to reconstruct one row in their own words. Ask which row leaves the chemical identity undecided, and which two lines of evidence support DNA in different systems. The same thinking moves from the unit's DNA measurements to the model-building evidence in 18B.
+
+=== layout: reference
+
+# T2 Phage in Context
+
+@body
+
+![A simplified phage cycle shows attachment, DNA entry, copying, assembly, and release.](assets/lect17c-dna_major_experiments/t2-phage-cycle.drawn.svg)
+
+A T2 phage attaches to a bacterium, DNA enters the cell, and the cell produces phage components. The components assemble into new phages. A phage coat participates in attachment and protects the DNA outside the host.
+
+@citation
+
+Redrawn from [OpenStax, Biology 2e, 21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts) (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: reference
+
+# What the Early Researchers Could Say
+
+@body
+
+[Griffith (1928)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2167760/) reported changes in inherited pneumococcal types. [Avery, MacLeod, and McCarty (1944)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/) identified a DNA-rich fraction and linked transformation to intact DNA. [Hershey and Chase (1952)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2147348/) found that DNA entered cells in T2 infection and was associated with progeny. These studies address bacteria and a DNA phage.
+
+On practice page 38, use the complete material as a benchmark and compare the three candidate rows. Finish with one limit of what those observations establish.
 
 === layout: bookend
 
@@ -436,9 +426,10 @@ Reinforce the conditional: the hypothetical sulfur result would reverse the infe
 
 @body
 
-- DNA can carry heritable information.
-- Transformation changed bacterial genotype and phenotype.
-- Controls and labels helped separate evidence from competing explanations.
+- Griffith showed that bacteria could acquire a heritable trait.
+- Avery, MacLeod, and McCarty linked transfer to intact DNA.
+- Hershey and Chase followed DNA into cells and into a new generation of phages.
+- Name the comparison that supports a claim about inheritance.
 
 === layout: theend
 

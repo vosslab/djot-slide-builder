@@ -4,7 +4,7 @@
 
 ## [lect20b-gmo.djot](lect20b-gmo.djot)
 
-Slide 46, "Selective Breeding in Poultry," distinguishes the original course turkey illustration from the lower broiler-chicken comparison. The lower image is cropped from Fig. 1 of Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 (CC BY-NC 3.0); it retains all three age rows (0, 28, and 56 days) and the three breeding-line columns (1957, 1978, and 2005). Compare birds within an age row; the slide directs attention to the 56-day row. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
+Slide 46, "Selective Breeding in Poultry," pairs the original course turkey illustration with an editable comparison of 56-day mixed-sex mean body masses: 905, 1,808, and 4,202 g for the 1957, 1978, and 2005 lines, respectively. The numbers are reported by Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 and independently by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html). The two historical control lines and commercial 2005 line were raised on a current nutritional program. The earlier cropped photograph was removed: the publisher's header points to CC BY-NC-ND 4.0 while its footer refers to CC BY-NC 3.0. The table presents reported facts, not an adaptation of the image. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
 
 OpenStax *Biology 2e* sections 17.1, "Biotechnology," and 17.4, "Applying Genomics," provide biotechnology and genomics context. Section 17.4 motivates questions about evidence scope and stakeholders; it is not evidence for the deck's claims about crop safety, pesticide outcomes, or regulation. The lecture's current evidence claims cite their named sources on-slide.
 
@@ -16,25 +16,28 @@ Slides 6-7 present possible goals and examples, not guaranteed outcomes: Golden 
 
 Current 20B figure mapping: original course schematic artwork occupies slides 4-6, 8-9, 14-15,
 18, 20-22, 25, 27-28, 31-32, 37, 39-43, 45-46, 47-58, 63-64, 66, 70-73, 78, 86, and 90. Slides
-26, 60-61, 89, 101, and 105 are new data-chart drawings, documented with their data sources below.
+26, 89, 101, and 105 are data-chart drawings, documented with their data sources below.
 These figures illustrate the claims or data named in slide text; they do not reproduce the Spring
 2024 crop infographic or OpenStax artwork. No external image source, creator byline, or license is
-asserted for this original course art.
+asserted for this original course art except where named below. The original SVGs `crop20c-45.svg`,
+`crop20c-46.svg`, `crop20c-47.svg` through `crop20c-54.svg`, and `crop20c-56.svg` through
+`crop20c-58.svg` were made by ChatGPT (OpenAI) for the course and licensed CC BY 4.0; the
+contemporaneous production record is `_temp/biol301_refresh/public/full/20Bc/notes.md`. Turkey
+body sizes and the middle year are illustrative, not measurements. Slide 60 reuses the original
+course `crop20d-mutant-screen.svg` diagram from slide 66; the course production record is
+`_temp/biol301_refresh/public/full/20Bd/notes.md`.
 
 External 20B figures remain separately credited: slides 7, 13, 16, 23-24, 30, and 46 use the
-photographs and licenses documented above; slides 15 and 33 use PDB coordinate renders; slide 26
-is an approximate redraw of Grullon's historical chart, and slides 60-61 use the dated FAO/IAEA
-Mutant Variety Database record counts. Slide 62 is a public-domain whole/split grapefruit photo
+photographs and licenses documented above, except the removed slide 46 photograph; slides 15 and 33 use PDB coordinate renders; slide 26
+is an approximate redraw of Grullon's historical chart. Slide 62 is a public-domain whole/split grapefruit photo
 by Evan Amos ([Commons file](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg));
 it was resized by Wikimedia's thumbnail service. The mutational-breeding photo examples on slides
 65, 67-68, 74-75, 77, and 79 are individually credited in their slide captions with direct Commons
 file links and license; the listed images are resized. Slides 80, 82-85, 87-88, 91, 93-95, 102-104,
 107-108, and 110 likewise retain their named creator, direct source page, license, and resize
-change in the active Djot credit or in the detailed source record summarized below. CC BY-NC 3.0
-applies to the slide 46 broiler comparison; the other figures in these groups are CC BY, CC BY-SA,
+change in the active Djot credit or in the detailed source record summarized below. The figures in these groups are CC BY, CC BY-SA,
 CC0, or U.S. government public-domain work as named per placement. These licenses are figure
-specific; no blanket license is implied. No external figure in the list carries an NC term except
-slide 46.
+specific; no blanket license is implied.
 
 ### Exact image-source register
 
@@ -46,7 +49,6 @@ slide 46.
 | 23 | Forest and Kim Starr, [papaya fruit at Lahaina](https://commons.wikimedia.org/wiki/File:Starr-010404-0611-Carica_papaya-fruit-Lahaina-Maui_(24532156625).jpg) | CC BY 3.0 US | Proportional resize; photo does not identify the Rainbow cultivar. |
 | 24 | Kapteinkos, [Honey bee on a flower](https://commons.wikimedia.org/wiki/File:Honey_bee_on_a_flower.jpg) | CC BY-SA 4.0 | Proportional resize; no crop. |
 | 30 | USDA photo by Bob Nichols, [Corn shows the effect of drought](https://commons.wikimedia.org/wiki/File:Corn_shows_the_effect_of_drought.jpg) | U.S. government public domain | Proportional resize; illustrates drought damage, not a GMO trait. |
-| 46 | Zuidhof et al., [Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/83da/4988556/d7ccf3a6e00b/PS4291-f1.jpg), paper [record](https://pmc.ncbi.nlm.nih.gov/articles/PMC4988556/) | CC BY-NC 3.0; NC applies | Cropped from the study figure and resized; retains strain, year, and age comparison. |
 | 62 | Evan-Amos, [whole and split grapefruit](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg) | Public domain | Resized by Wikimedia thumbnail service. |
 | 65 | Matthew Paul Argall, [Fruit and vegetable market](https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_market.jpg) | CC BY 2.0 | Resized by Wikimedia thumbnail service. |
 | 67 | Mx. Granger, [Botan Calrose rice](https://commons.wikimedia.org/wiki/File:Botan_Calrose_rice_1.jpg) | CC0 1.0 | Resized; cooked rice, not a varietal comparison. |
@@ -75,11 +77,14 @@ slide 46.
 Slide 26's SVG redraw is approximate chart data from Grullon's "Infographic: Pesticide planet,"
 *Science* 341 (2013), DOI [10.1126/science.341.6147.730](https://doi.org/10.1126/science.341.6147.730);
 its geometry is new, and approximate values and unreported years are identified in the data notes.
-Slides 60-61 plot attributed records from the FAO/IAEA Mutant Variety Database
+Slides 60-61 no longer plot attributed records from the FAO/IAEA Mutant Variety Database
 ([search](https://nucleus.iaea.org/sites/mvd/SitePages/MVDSearch.aspx),
 [description](https://nucleus.iaea.org/Pages/mvd.aspx)); no database artwork is reused and no
-license statement was found. Those counts are a dated database snapshot, not a census of every
-mutant variety. No unresolved image-source gap remains in the active 20B figure map.
+license statement was found. The two draft snapshot accounts disagree, and the row-level extract
+needed to resolve them was not located. Slide 60 instead reuses the course selection schematic;
+slide 61 names examples and describes the database without quantitative claims. Recover and verify
+the extract before restoring any snapshot counts; database entries are not a census of every mutant
+variety.
 
 The grapefruit example separates Ruby Red's spontaneous bud sport from chemical mutagenesis. The
 title, "What Does Fruit Color Tell Us?", introduces the visual example; it makes no count claim
@@ -109,12 +114,21 @@ CC BY 4.0, with a visibly separate course schematic. Slide 9's crop removes the 
 retains the 200 nm scale. The micrograph shows polysome clusters, not individually resolved mRNA
 strands.
 
+The contemporaneous 20C production record identifies Neil R. Voss as creator of the original
+CC BY 4.0 schematics on slides 4, 8-9, 11, 15, 18-19, 21, 23, 26-27, 29, 33-34, 36-38,
+41, 45, 48, 52, and 57-58 (`_temp/biol301_refresh/public/full/20C/notes.md`). On slide 9,
+the course schematic and cropped Yi et al. micrograph are separate components with separate
+credits; the crop retains the scale bar. Slide 34's PDB rendering is separate from the schematic.
+
 Slides 17 and 50 are actual OpenStax *Biology 2e* figures: Figure 15.11 by A. Rao, K. Ryan,
 S. Fletcher, and A. Tag, Texas A&M University ([section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes));
 Figure 16.11 ([section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation)).
 Both are CC BY-NC-SA 4.0; the NC term is shown in the visible credit. Figure 16.11 illustrates
 exon omission while retained exons stay ordered; it does not establish that every product is
-functional.
+functional. On 2026-12-23 the active 16.11 JPEG was compared byte for byte with the original
+image linked by the OpenStax section page (`/apps/archive/20260604.144757/resources/` followed
+by `becb64c82af9cdb46aaf0879035b9c038425e930`): both have SHA-256
+`cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`; no image change was made.
 
 Slide 34 pairs an original course schematic with a Goodsell Oxillustrate rendering of RCSB PDB
 [1X8W](https://www.rcsb.org/structure/1X8W), the *Tetrahymena thermophila* group I ribozyme

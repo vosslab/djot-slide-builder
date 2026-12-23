@@ -26,65 +26,35 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.2.
 
-=== layout: section
-
-# ATP Production
-
-=== layout: one-panel
-
-# *Chemiosmosis Systems*
-
-@body
-
-- Chloroplasts and mitochondria generate ATP by chemiosmosis, but use different sources of energy.
-- *Mitochondria* transfer chemical energy from food to ATP; *chloroplasts* transform light energy into the chemical energy of ATP.
-- Spatial organization differs, but the shared plan is a proton gradient across a membrane and ATP synthase.
-
-=== layout: one-panel
-
-# One Gradient, Two Locations
-
-@body
-
-{table-style=comparison}
-| Organelle | High-proton compartment | ATP synthase route and ATP location |
-| --- | --- | --- |
-| Mitochondrion | Intermembrane space | Protons return to the matrix; ATP is made there |
-| Chloroplast | Thylakoid lumen (thylakoid space) | Protons return to the stroma; ATP is made there |
-
-In both organelles, protons return through ATP synthase, down their electrochemical gradient.
-
-=== layout: one-panel
-
-# Proton Gradients Drive ATP Synthesis In Both Organelles
-
-@body
-
-![Comparison of proton gradients and ATP synthase in mitochondria and chloroplasts](assets/lect14c-photo5-chemiosmosis/chemiosmosis-organelles.drawn.svg)
-
-In both organelles, protons return through ATP synthase to the low-proton compartment, where ATP is made.
-
 === layout: one-panel
 
 # Trace The Proton Route Backward
 
 @body
 
-A student claims: "Protons flow from the matrix to the intermembrane space and from the stroma to the thylakoid lumen through ATP synthase." Draw both routes on paper. Mark the high-H^+^ side to justify each arrow. Compare with a partner or check your notes, then revise your arrows. Which part of the claim needs correction?
+An organelle sketch puts ATP on the high-H^+^ side and sends H^+^ through ATP synthase from low to high.
+
+{table-style=comparison}
+| Organelle | Membrane | High-H^+^ side | Other side |
+| --- | --- | --- | --- |
+| Mitochondrion | Inner membrane | Intermembrane space | Matrix |
+| Chloroplast | Thylakoid membrane | Lumen | Stroma |
+
+Correct both arrows. Use this form: high-H^+^ side &#8594; membrane &#8594; side where ATP forms.
 
 @speaker-notes
 
-Think for 45 seconds: draw both arrows and mark the high-proton side in each organelle. Check for 60 seconds: compare with a partner, including where the membrane and ATP are. Revise for 30 seconds: correct the routes in a second color.
+Give 45 seconds to draw or type both routes and mark where ATP forms. Allow 60 seconds for partners to compare or for a solo check, then 30 seconds to revise. The rule is downhill along the electrochemical gradient. The table names the high-concentration side in these organelles under ATP-making conditions.
 
 === layout: two-panels
 
-# The Proton Routes Go The Other Way
+# Follow Protons To The ATP Side
 
 @left
 
 ## Mitochondrion
 
-Protons move from the high-concentration intermembrane space through inner-membrane ATP synthase to the lower-concentration matrix.
+Intermembrane space &#8594; inner membrane ATP synthase &#8594; matrix.
 
 ATP forms on the matrix side from ADP + P~i~.
 
@@ -92,13 +62,52 @@ ATP forms on the matrix side from ADP + P~i~.
 
 ## Chloroplast
 
-Protons move from the high-concentration thylakoid lumen through ATP synthase to the lower-concentration stroma.
+Thylakoid lumen &#8594; thylakoid membrane ATP synthase &#8594; stroma.
 
 ATP forms on the stroma side from ADP + P~i~.
 
 @speaker-notes
 
 Feedback: ATP synthase spans the membrane. ATP is made on the side where protons exit the enzyme. The claim reverses proton flow in both organelles: protons move from the intermembrane space to the matrix and from the thylakoid lumen to the stroma. The gradient stores potential energy, and ATP synthase uses that energy to phosphorylate ADP.
+
+=== layout: one-panel
+
+# Proton Gradients Drive ATP Synthesis In Both Organelles
+
+@body
+
+![In both organelles, protons build up above the membrane and move down through ATP synthase. ATP forms below in the matrix or stroma](assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg)
+
+High H^+^ is above each membrane. Follow the downward arrow through ATP synthase to the compartment where ATP forms.
+
+@citation
+
+Original BIOL 301 course diagram.
+
+@speaker-notes
+
+Recall the same orientation from 12B. Both diagrams are membrane cross sections. In a human muscle mitochondrion oxygen accepts electrons, forming water. In the chloroplast diagram, the light-driven system gets electrons by oxidizing water. The same use of a proton gradient works with very different electron pathways.
+
+=== layout: one-panel
+
+# Would A Proton Leak Stop ATP Production?
+
+@body
+
+A lit thylakoid has a route that lets H^+^ leak from the lumen into the stroma. Electron flow continues, but the gradient gets smaller.
+
+Predict ATP output compared with an intact thylakoid. Give the two steps from the leak to your answer (30 seconds).
+
+=> appear
+ATP output drops. The leak bypasses ATP synthase and weakens the gradient that drives it.
+
+@speaker-notes
+
+Ask one student to name the first changing quantity. ATP output falls under these conditions. It need not immediately reach zero if a gradient remains. Keep the example about this modeled bypass, with no claim about a universal change in electron flow. Ask where the remaining ATP can be used.
+
+=== layout: section
+
+# Study The Thylakoid Membrane
 
 === layout: two-panels
 
@@ -138,7 +147,7 @@ Membrane layout, protein positions, and sizes are schematic.
 
 @citation
 
-Rao, Ryan & Fletcher. OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Rao, Ryan, and Fletcher, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.17. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -160,7 +169,7 @@ Electron carriers sit in the membrane; ATP synthase spans it and provides the pr
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0): lumen within stroma. Original BIOL 301 artwork: low-proton stroma beside high-proton lumen.
+[OpenStax Fig. 8.6](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org. Thylakoid inset: BIOL 301.
 
 @speaker-notes
 
@@ -199,21 +208,6 @@ What are the final products of linear photophosphorylation?
 @answer
 
 [Answer: C]{color=red}
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- Chemiosmosis uses a proton electrochemical gradient across a membrane to drive ATP synthase.
-- Mitochondria: protons build up in the intermembrane space and return to the matrix, where ATP is made.
-- Chloroplasts: protons build up in the thylakoid lumen and return to the stroma, where ATP is made.
-- In linear photophosphorylation, PSII and electron transport build the gradient; PSI helps produce NADPH.
 
 === layout: bookend
 

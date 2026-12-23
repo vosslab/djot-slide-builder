@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">Proton leak bypasses ATP synthase</title><desc id="desc">A proton leak provides a route for H+ to return across the inner mitochondrial membrane without passing through ATP synthase. The gradient supplies ATP synthesis only when protons return through ATP synthase.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#52687b"/></marker><marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#327bb3"/></marker></defs>
+<text x="600" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="25" font-weight="700" fill="#52687b" >TWO ROUTES BACK TO THE MATRIX</text>
+<rect x="70" y="120" width="1060" height="135" rx="22" fill="#f1f6f9" stroke="#d7e1e8" stroke-width="2"/>
+<rect x="70" y="255" width="1060" height="52" rx="18" fill="#93c9ce" stroke="#4d949c" stroke-width="2"/>
+<rect x="70" y="307" width="1060" height="52" rx="18" fill="#93c9ce" stroke="#4d949c" stroke-width="2"/>
+<text x="95" y="150" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" font-weight="700" fill="#327bb3" >intermembrane space · H⁺ builds up</text>
+<text x="95" y="435" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#52687b" >matrix</text>
+<path d="M830 180 L830 430" fill="none" stroke="#168b82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="725" y="230" width="210" height="155" rx="24" fill="#dcf4ef" stroke="#168b82" stroke-width="3"/>
+<text x="830" y="290" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="25" font-weight="700" fill="#18324b" >ATP synthase</text>
+<text x="830" y="329" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#168b82" >H⁺ flow → ATP</text>
+<rect x="285" y="230" width="165" height="155" rx="24" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/>
+<text x="367" y="286" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="700" fill="#bd4a49" >Leak</text>
+<text x="367" y="325" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="600" fill="#18324b" >bypass</text>
+<path d="M370 180 C300 205 300 400 365 410" fill="none" stroke="#bd4a49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>

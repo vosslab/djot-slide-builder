@@ -1,5 +1,19 @@
 # Lecture 22 development notes
 
+## December 2026 teaching redesign: 22B-D
+
+22B returns to 06D secretory cargo. Walter and Blobel (1981), [Translocation of proteins across the endoplasmic reticulum II](https://pmc.ncbi.nlm.nih.gov/articles/PMC2111991/), reports selective membrane binding of nascent prolactin versus globin and SRP dependence in a cell-free comparison. This observation does not track the history of an individual ribosome; the signal-targeting model provides the route. The early Haga micrograph, Lake model, and neutron-distance evidence now follow the crystallographic model-building example, preceding the later ribosome history. Their credits and assets are unchanged; the slide numbers below identify the integration snapshot, not the reordered deck.
+
+1FFK and other local Oxillustrate products are course renderings; deposited coordinates are separately CC0. Ban et al. and wwPDB are credited for 1FFK data, and the software license does not transfer to the output. The full render/edit history remains incomplete. 22C retains the corrected translation diagrams and its release and energy model. 22D opens classification with observed products and asks for a functional comparison before the sickle example and chair analogy. No image bytes were changed in this teaching pass.
+
+## December 2026 ribosome artwork integration
+
+22B 6 uses Haga, Hamilton and Petermann (1970), Fig. 3, extracted unchanged from the article PDF: © 1970 The Rockefeller University Press, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), [article](https://doi.org/10.1083/jcb.47.1.211), [license record](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2108390/fullTextXML). It shows rat liver ribosomes, not Huxley and Zubay's earlier bacteria. 22B 62 uses Tait and Knowles (1977), Fig. 2, pp. 139-148, extracted unchanged: [article](https://doi.org/10.1083/jcb.73.1.139), [CC BY-NC-SA 4.0 record](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2109905/fullTextXML). It shows *Paramecium* 80S, separate from Lake's bacterial study.
+
+22B 7 and 61 are original BIOL 301 smoothed modern models generated from [PDB 7K00](https://www.rcsb.org/structure/7K00) coordinate data (CC0); subunits were translated apart, not rotated. They illustrate, but do not reproduce, Lake's plaster models. 22B 63 combines an original course schematic crystal and an original plot based on [PDB 1FFK](https://www.rcsb.org/structure/1FFK) observed amplitudes (CC0); the cropped hk0 plane duplicates symmetry-related positions and brightness and size encode amplitude. It is neither a historical photo nor a detector image. Yonath et al. (1980) describe bacterial 50S crystallization; see [Ramakrishnan's Nobel lecture](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). No DOI is asserted. 22B 64-65 use later 1FFK model-weighted 2Fo-Fc validation coefficients filtered to 9 and 5 angstroms, not the historical maps. Original render, map, plot and composition recipes and input checksums are retained in `artwork_recipes/ribosome_history/`; generation details are in `_temp/recording/ribohistory/` and the corrected composition record is in `_temp/recording/history_fix/`. Course-generated renderings are course art; deposited data are separately CC0. The 9/5 comparison changes only the cutoff, not the historical experimental conditions.
+
+22C 7-9, 20-21, 24, 26, 28, 30, 32, 34-35 use original BIOL 301 artwork authored for this lecture with `svg-creative-tools/illustrations/biol301/translation.py` and `svg-creative-tools/svg_tools/ribosome.py`. No publisher artwork or coordinate data are embedded. Production and stage verification are recorded in `_temp/recording/ribosome/report.md` and `_temp/recording/translation_fix/report.md`; the latter supersedes the former for slide 20. The schematic eukaryotic initiation sequence places the initiator tRNA on the small subunit before scanning; factors and cap are omitted. The retrieval image gives letters only; the subsequent first cycle retains AUG/Met and UUC/Phe and moves mRNA and tRNAs together. Mechanism: [Hinnebusch and Lorsch 2012](https://cshperspectives.cshlp.org/content/4/10/a011544.full), [eukaryotic initiation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461372/), and [OpenStax Biology 2e section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis). The shapes and bead counts are schematic.
+
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
@@ -11,7 +25,7 @@ Slide numbers follow the current Djot files. Entries group artwork that shares o
 
 | Deck / source slide | Active artwork, source, and license | Changes and shared use |
 | --- | --- | --- |
-| 22B 4, 9 | PDB 1FKA, Schluenzen et al. (2000), and PDB 1FFK, Ban et al. (2000); [RCSB 1FKA](https://www.rcsb.org/structure/1FKA), [RCSB 1FFK](https://www.rcsb.org/structure/1FFK). Deposited coordinate data are CC0 1.0. The local Goodsell Oxillustrate renders use Goodsell's illustration software under CC BY 4.0. | The slides show course renders, not published figure artwork. The notes distinguish the CC0 coordinate data from the CC BY 4.0 rendering software/artwork. |
+| 22B 4, 9 | PDB 1FKA, Schluenzen et al. (2000), and PDB 1FFK, Ban et al. (2000); [RCSB 1FKA](https://www.rcsb.org/structure/1FKA), [RCSB 1FFK](https://www.rcsb.org/structure/1FFK). Deposited coordinate data are CC0 1.0. | Local renders use Goodsell Oxillustrate. The software's license does not establish figure terms; verify the render's authorship and rights separately. |
 | 22B 6 | Original BIOL 301 coordinate projections of the 70S structure PDB 4V42, Yusupov et al. (2001), [RCSB](https://www.rcsb.org/structure/4V42); coordinates CC0 1.0. | Simulated X-ray-coordinate views are labeled as such, not electron micrographs. The 1960 historical claim is cited to Huxley and Zubay; Moore (2007) provides historical context. |
 | 22B 7 | Existing BIOL 301 schematic of approximate 50S and 30S plaster-model shapes; historical context: Moore (2007), [review](https://doi.org/10.1128/ecosalplus.2.5.1). | The mid-1970s date replaces the unsupported 1972 date. The schematic is not a photograph or a measured atomic structure. |
 | 22B 8 | Original BIOL 301 conceptual 30S outline; published pair-distance values from Engelman, Moore, and Schoenborn (1975), with later location-mapping context from Langer, Engelman, and Moore (1978). | Generic diagram markers do not identify the proteins in the cited measurements. Published center-to-center values are kept separate from the not-to-scale schematic. |
@@ -61,9 +75,9 @@ units across crystal cells. Their geometry is conceptual, not protein structure 
 interface and crystal-contact marks do not establish natural oligomerization.
 
 For slides 4 and 9, and later coordinate-based PDB placements, the RCSB deposited coordinates are
-CC0 1.0 and the Goodsell Oxillustrate rendering software/artwork is CC BY 4.0. These are separate
-sources: cite the structure entry and preserve the rendering credit when documenting or reusing the
-render. Slides 66-69 and 77, 83-84 use the entries and render details recorded in the artwork table.
+CC0 1.0. Cite the structure entry and preserve the Goodsell Oxillustrate rendering credit. Software
+terms do not establish the render's license. Slides 66-69 and 77, 83-84 use the entries and render
+details recorded in the artwork table; verify authorship and figure terms separately.
 
 Section 15.5, "Ribosomes and Protein Synthesis," supports the small subunit's mRNA-binding role,
 the large subunit's peptide-bond role, and the cited 30S/50S and 40S/60S examples. It supports

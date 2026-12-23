@@ -27,97 +27,57 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 15.1.
 
-=== layout: section
-
-# Review\: RNA transcription
-
 === layout: one-panel
+
+# The Message and the Product Disagree
 
 @body
 
-![RNA polymerase opens a local transcription bubble and synthesizes RNA from the DNA template strand.](assets/lect21b-translation_1-genetic_code/code21-transcription-stages.png)
+Mature mRNA: **5&prime;-CCAUGCUAUAA-3&prime;**.
 
-Trace RNA polymerase through initiation, elongation, and termination. In the enlarged bubble, compare the template strand with the growing RNA.
+Measured peptide in this example: **Met-Phe**.
 
-@citation
+Could that result come from the message as written? Start by checking where the ribosome begins.
 
-OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription.
+@speaker-notes
 
-=== layout: section
-
-# How Does Eukaryotic Transcription Differ From Prokaryotic Transcription?
-
-=== layout: one-panel
-
-@body
-
-![Bacterial transcription and translation can be coupled in the cytoplasm; a ribosome translates emerging mRNA.](assets/lect21b-translation_1-genetic_code/code21-bacterial-expression.drawn.svg)
-
-In bacteria, transcription and translation can occur in the same cellular space.
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: one-panel
-
-@body
-
-![Eukaryotic transcription and RNA processing occur in the nucleus; processed mRNA is translated in the cytosol.](assets/lect21b-translation_1-genetic_code/code21-eukaryotic-expression.drawn.svg)
-
-The nuclear envelope separates transcription and RNA processing from translation in the cytosol.
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: section
-
-# Why go to the effort of making a mRNA? Why not go from DNA to protein directly?
-
-=== layout: title-only
-
-# *Modification*  How and where are modifications made to eukaryotic mRNA before it goes to the cytosol?
-
-=== layout: one-panel
-
-@body
-
-![Eukaryotic pre-mRNA is processed to remove introns and join exons; the cap and poly-A tail remain.](assets/lect21b-translation_1-genetic_code/code21-pre-mrna-processing.png)
-
-Exons are joined after introns are removed; the mature mRNA retains its 5&prime; cap and poly-A tail.
-
-@citation
-
-OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription; Rao et al., Texas A&M.
-
-=== layout: section
-
-# Why have introns?
-
-=== layout: one-panel
-
-# Introns Are Removed Before Translation
-
-@body
-
-- Pre-mRNA includes both exons and introns.
-- Processing removes introns and joins the exons to form mature mRNA.
-- Ribosomes read mature mRNA during translation.
-
-=== layout: section
-
-# The Genetic Code From RNA to Protein
+Use this as a classroom case, not a reported experiment. Give students 30 seconds to mark where they would start. Tell them to keep this prediction until after the lookup, and leave the measured outcome unexplained.
 
 === layout: two-panels
 
-# The Genetic Code
+# Follow Information From DNA to Protein
 
 @left
 
-- How does DNA encode instructions for assembling amino acids into proteins?
-- Proteins use 20 standard amino acids, but DNA has only four nucleotide bases.
-- How many bases correspond to an amino acid?
+![Transcription produces mRNA from DNA; ribosomes then translate its codons into an amino-acid chain.](assets/lect21b-translation_1-genetic_code/code21-gene-expression.drawn.svg)
+
+@right
+
+- RNA polymerase reads DNA template 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
+- In a eukaryotic cell, cap, tail, and splicing shape the mature message.
+- The ribosome reads mRNA 5&prime; to 3&prime; in triplets.
+
+@citation
+
+Original BIOL 301 artwork, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+@speaker-notes
+
+Recall the 19C template arrow and 20C exon junctions. The mRNA on the previous slide is already processed. Direct attention to the change from a nucleic-acid sequence to a polypeptide.
+
+=== layout: section
+
+# Find the Frame
+
+=== layout: two-panels
+
+# How Long Is a Codon?
+
+@left
+
+- RNA has four bases. Proteins use 20 standard amino acids.
+- How many distinct words can you make with one, two, or three bases?
+- Which word lengths could cover all 20?
 
 @right
 
@@ -127,89 +87,142 @@ OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pag
 
 Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
-=== layout: two-panels
-
-# Codons: Triplets of Bases
-
-@left
-
-- Information flows from gene to protein through a *triplet code*\:
-  - mRNA is read as non-overlapping, three-nucleotide words
-  - 4^3^ = 64 possible codons
-- Here, the mRNA codon 5&prime;-GAG-3&prime; pairs with the tRNA anticodon 3&prime;-CUC-5&prime;.
-
-@right
-
-![A glutamate-bound tRNA carries Glu at its 3&prime; acceptor end; anticodon 3&prime;-CUC-5&prime; pairs antiparallel with mRNA codon 5&prime;-GAG-3&prime;.](assets/lect21b-translation_1-genetic_code/code21-codon-glu.drawn.svg)
-
-@citation
-
-Original BIOL 301 diagram, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-@speaker-notes
-
-The tRNA carries glutamate at its 3&prime; acceptor end. Its anticodon (3&prime;-CUC-5&prime;) pairs antiparallel with the mRNA codon (5&prime;-GAG-3&prime;). Read the codon 5&prime; to 3&prime;; it specifies glutamate.
-
-As a separate example, a coding DNA triplet, 5&prime;-AGT-3&prime;, corresponds to mRNA codon 5&prime;-AGU-3&prime;, which specifies serine.
-
-=== layout: two-panels
-
-# Which Triplet Is the Codon Now?
-
-@left
-
-- During translation, ribosomes read mRNA triplets, called *codons*, 5&prime; to 3&prime;.
-- In the standard code, 61 sense codons specify the 20 standard amino acids; the other 3 signal stop.
-- Why does GAG no longer specify glutamate here? Point to both RNA strands.
-
-@right
-
-![A leucine-bound tRNA carries Leu at its 3&prime; acceptor end; anticodon 3&prime;-GAG-5&prime; pairs antiparallel with mRNA codon 5&prime;-CUC-3&prime;.](assets/lect21b-translation_1-genetic_code/code21-codon-leu.drawn.svg)
-
-@citation
-
-Original BIOL 301 diagram, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-@speaker-notes
-
-Here, the mRNA codon (5&prime;-CUC-3&prime;) specifies leucine. The tRNA anticodon (3&prime;-GAG-5&prime;) pairs antiparallel with it. On the previous slide, GAG was the mRNA codon for glutamate; here, it is the tRNA anticodon.
-
 === layout: one-panel
+
+# A Start Sets the Triplets
 
 @body
 
-![Transcription produces mRNA from DNA; ribosomes then translate its codons into an amino-acid chain.](assets/lect21b-translation_1-genetic_code/code21-gene-expression.drawn.svg)
+- Three RNA bases give 4 × 4 × 4 = 64 codons.
+- In the standard code, 61 specify amino acids and 3 signal stop.
+- After the start, read successive groups of three with no gaps or overlap.
+- In our short messages, start at the first AUG. The first stop in that frame ends translation.
 
-Follow the template strand into mRNA, then match each mRNA codon with the amino acid it specifies.
+@speaker-notes
 
-Codon order sets the amino-acid sequence; a stop codon ends translation.
+Compare one base (4), two (16), three (64). Real initiation is context dependent. Other starts occur in some systems. These classroom messages specify a simple first-AUG rule.
+
+=== layout: four-panels
+
+# Standard Genetic Code
+
+@top-left
+
+{table-style=standard padding="2pt 4pt"}
+| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+| --- | --- | --- | --- | --- |
+| U / U | Phe | Ser | Tyr | Cys |
+| U / C | Phe | Ser | Tyr | Cys |
+| U / A | Leu | Ser | Stop | Stop |
+| U / G | Leu | Ser | Stop | Trp |
+
+@top-right
+
+{table-style=standard padding="2pt 4pt"}
+| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+| --- | --- | --- | --- | --- |
+| C / U | Leu | Pro | His | Arg |
+| C / C | Leu | Pro | His | Arg |
+| C / A | Leu | Pro | Gln | Arg |
+| C / G | Leu | Pro | Gln | Arg |
+
+@bottom-left
+
+{table-style=standard padding="2pt 4pt"}
+| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+| --- | --- | --- | --- | --- |
+| A / U | Ile | Thr | Asn | Ser |
+| A / C | Ile | Thr | Asn | Ser |
+| A / A | Ile | Thr | Lys | Arg |
+| A / G | Met | Thr | Lys | Arg |
+
+@bottom-right
+
+{table-style=standard padding="2pt 4pt"}
+| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+| --- | --- | --- | --- | --- |
+| G / U | Val | Ala | Asp | Gly |
+| G / C | Val | Ala | Asp | Gly |
+| G / A | Val | Ala | Glu | Gly |
+| G / G | Val | Ala | Glu | Gly |
+
+@citation
+
+Read mRNA 5&prime; to 3&prime;. Pick the first-base block, third-base row, and second-base column. [NCBI table 1](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi), shown with U for RNA.
+
+@speaker-notes
+
+The row label lists base 1 and base 3. Column headings are for base 2. Follow first position to the block, then cross the third-base row and second-base column. Demonstrate with UGG (Trp). AUG gives Met and is the usual start codon. UAA, UAG, and UGA are stops. Different code tables exist for organisms and organelles.
+
+=== layout: one-panel
+
+# Commit: Translate From the Start
+
+@body
+
+Mature mRNA: **5&prime;-CCAUGCUAUAA-3&prime;**.
+
+Find the first AUG and divide the message into triplets. Use the standard code on the previous slide. Write the expected peptide and mark its stop.
+
+Work alone for 60 seconds. Compare for 60 seconds or check your triplet boundaries solo. Revise or defend your answer for 30 seconds.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+After everyone has written the sequence and marked the start, return to the unmarked reference chart while they translate. When recording, pause on this prompt before returning to the chart. Keep the expected peptide and the measured product out of this prompt.
+
+=== layout: one-panel
+
+# Feedback: Begin at AUG
+
+@body
+
+- Set aside the two leading C bases.
+- Read **AUG | CUA | UAA**.
+- The standard code predicts **Met-Leu**. UAA ends translation.
+- The measured peptide was **Met-Phe**. The sequence and frame predict leucine at that position. What else sets the amino acid?
+
+@speaker-notes
+
+If someone finds CC A as the first triplet, ask which AUG set the reading frame. Save the Met-Phe case for 21C. A code table predicts the specified amino acid, while tRNA cargo can explain a different product.
+
+=== layout: subsection
+
+# Change One Base, Change the Frame
+
+=== layout: one-panel
+
+# An Insertion Regroups the Message
+
+@body
+
+![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
+
+A one-base insertion shifts the downstream reading frame, changing later codons and possibly moving or eliminating the original stop.
 
 @citation
 
 Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Genetic Code*
+# A Second Change Can Restore the Frame
 
-@left
+@body
 
-- Each codon in the standard code specifies one of 20 amino acids or a stop.
-- Read mRNA from 5&prime; to 3&prime;.
-- Within a reading frame, codons are read without gaps or overlaps.
-- The code is *degenerate*: several codons can specify the same amino acid.
-
-@right
-
-![A ribosome reads mRNA 5&prime; to 3&prime;; tRNAs pair anticodons with codons as the amino-acid chain grows.](assets/lect21b-translation_1-genetic_code/code21-ribosome-translation.drawn.svg)
+![A later one-base deletion restores the downstream triplet frame after an earlier insertion.](assets/lect21b-translation_1-genetic_code/code21-compensating-frameshift.drawn.svg)
 
 @citation
 
 Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
-=== layout: section
 
-# The Genetic Code Is Redundant and Unambiguous
+@speaker-notes
+
+A later deletion restores the original grouping downstream. The changed codon in between can still specify a different amino acid.
 
 === layout: multiple-choice
 
@@ -228,7 +241,7 @@ What does it mean when we say the genetic code is redundant?
 
 === layout: one-panel
 
-# *Genetic Code*
+# Several Codons Can Mean the Same Amino Acid
 
 @body
 
@@ -243,225 +256,37 @@ What does it mean when we say the genetic code is redundant?
 | UUC | Phenylalanine (Phe) |
 | UUA | Leucine (Leu) |
 
-=== layout: one-panel
+=== layout: subsection
 
-
-@body
-
-{table-style=standard}
-| Amino acid | Example codons | Number of codons |
-| --- | --- | --- |
-| Leucine (Leu) | UUA, UUG, CUU, CUC, CUA, CUG | 6 |
-| Serine (Ser) | UCU, UCC, UCA, UCG, AGU, AGC | 6 |
-| Alanine (Ala) | GCU, GCC, GCA, GCG | 4 |
-| Methionine (Met) | AUG | 1 |
-
-@citation
-
-NCBI Genetic Code Table 1: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
-
-=== layout: one-panel
-
-# Cracking the Code
-
-@body
-
-- Scientists had deciphered all 64 codons by the mid-1960s.
-  - Of the 64 triplets, 61 specify amino acids and 3 signal the end of translation.
-- The ribosome must read codons in the correct *reading frame* to produce the specified polypeptide.
-  - Double-stranded [DNA]{color=#21409A} has [six]{color=#21409A} possible reading frames: three per strand.
-  - A single [mRNA]{color=#ED1C24} has [three]{color=#ED1C24} possible reading frames.
-  - A possible frame is not necessarily translated; translation uses a particular frame to make a polypeptide.
-
-=== layout: one-panel
-
-@body
-
-![Standard genetic code chart organized by first, second, and third mRNA bases.](assets/lect21b-translation_1-genetic_code/code21-codon-chart.png)
-
-Find a codon's first, second, and third mRNA bases in order.
-
-@citation
-
-OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code; modified from NIH.
-
-=== layout: one-panel
-
-# Commit: Translate From The Start
-
-@body
-
-The mRNA segment is 5&prime; to 3&prime;: *CCAUGGCUUAA*.
-
-{table-style=standard}
-| Codon | Meaning |
-| --- | --- |
-| AUG | Methionine |
-| GCU | Alanine |
-| UAA | Stop |
-
-Solo, 60 seconds: translate from the first AUG and mark the stop. Compare for 60 seconds. Revise or defend your reading frame in the last 30 seconds. Commit first.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-Have students point to the first AUG before grouping the bases. Let everyone record an initial reading frame and compare with a partner before confirming the peptide.
-
-=== layout: one-panel
-
-# Feedback: Begin At AUG
-
-@body
-
-- Ignore the two leading bases; translation begins at AUG.
-- Read *AUG | GCU | UAA*: Met | Ala | stop.
-- The peptide is *Met-Ala*; UAA ends translation. Starting at the first base changes the frame.
-
-=== layout: section
-
-# Why is reading frame important?
-
-=== layout: one-panel
-
-
-@body
-
-![The same RNA sequence is grouped in three possible reading frames, producing different codons.](assets/lect21b-translation_1-genetic_code/code21-reading-frames.drawn.svg)
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: one-panel
-
-
-@body
-
-![AUG sets the reading frame; translation then proceeds in non-overlapping triplets to a stop codon.](assets/lect21b-translation_1-genetic_code/code21-start-sets-frame.drawn.svg)
-
-Translation begins at AUG and advances in non-overlapping triplets until a stop codon.
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: one-panel
-
-# *Effect of Mutations*
-
-@body
-
-![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
-
-A one-base insertion shifts the downstream reading frame, changing later codons and possibly moving or eliminating the original stop.
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: one-panel
-
-# *A second one-base change can restore the downstream frame*
-
-@body
-
-![A later one-base deletion restores the downstream triplet frame after an earlier insertion.](assets/lect21b-translation_1-genetic_code/code21-compensating-frameshift.drawn.svg)
-
-@citation
-
-Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
-
-=== layout: multiple-choice
-
-@question
-
-How do codon meanings compare across domains?
-
-- A) Prokaryotic codons often use different bases.
-- B) Prokaryotic codons often encode other amino acids.
-- C) Eukaryotes use tRNAs; prokaryotes do not.
-- D) Shared code may let bacteria make human proteins.
-
-@answer
-
-[Answer\: D]{color=red}
-
-=== layout: section
-
-# The Genetic Code is Universal
-
-=== layout: multiple-choice
-
-@question
-
-What follows from a nearly universal code?
-
-- A) A gene may be expressed by another organism.
-- B) DNA was the first genetic material.
-- C) The same codon can mean different amino acids.
-- D) Organisms use different sets of amino acids.
-
-@answer
-
-[Answer\: A]{color=red}
-
-=== layout: one-panel
-
-# *Evolution of the Genetic Code*
-
-@body
-
-- The genetic code is nearly universal: bacteria and animals use the same codon meanings, with a few exceptions.
-- For example, AUG specifies methionine in bacteria and animals. (In the standard code, AUG can also mark the start of translation.)
-- A gene from one species can be transcribed and translated in another, though regulatory sequences and host-cell machinery also affect expression.
-
-=== layout: big-image
-
-@image
-
-![Tobacco plant expressing a firefly gene](assets/lect21b-translation_1-genetic_code/code21-36-tobacco.drawn.svg)
-
-@caption
-
-(a) Tobacco plant expressing firefly luciferase.
-
-@citation
-
-Ow et al., Science 234 (1986), 856-859; doi:10.1126/science.234.4778.856.
-
-=== layout: big-image
-
-@image
-
-![Pig expressing a jellyfish gene](assets/lect21b-translation_1-genetic_code/code21-37-pig.drawn.svg)
-
-@caption
-
-(b) Pig expressing a jellyfish gene.
-
-@citation
-
-Kawarasaki et al., J Biomed Opt 14 (2009); doi:10.1117/1.3241985.
-
-=== layout: big-image
-
-@image
-
-![Green fluorescent protein](assets/lect21b-translation_1-genetic_code/code21-38-gfp.webp)
-
-@caption
-
-Green fluorescent protein (GFP), recognized with the 2008 Nobel Prize in Chemistry.
-
-@citation
-
-PDB 1GFL (CC0 1.0); Yang et al., Nature Biotechnology (1996).
+# Read the Same Code in Another Organism
 
 === layout: two-panels
 
-# *GloFish!!!*
+# The Shared Code Behind GFP
+
+@left
+
+![Whole-protein atom view of green fluorescent protein, showing its outer barrel](assets/lect21b-translation_1-genetic_code/code21-38-gfp.webp)
+
+@right
+
+Jellyfish GFP has a barrel-shaped fold. The light-producing group forms inside the barrel.
+
+This outside view shows the barrel surface. The chromophore sits mostly out of sight.
+
+A fish can make a fluorescent protein whose sequence is encoded by a gene from another organism.
+
+@citation
+
+BIOL 301 rendering with Goodsell Oxillustrate. [PDB 1GFL](https://www.rcsb.org/structure/1GFL), CC0 1.0 coordinate data; Yang, Moss, and Phillips (1996).
+
+@speaker-notes
+
+Point to the exterior. The orange selection marks Ser65-Tyr66-Gly67 in the precursor sequence, largely buried in this space-filling view. Students are not being asked to see or name those atoms. The example illustrates shared code and protein identity, not the entire specification for expression.
+
+=== layout: two-panels
+
+# GloFish!!!
 
 @left
 
@@ -471,8 +296,8 @@ PDB 1GFL (CC0 1.0); Yang et al., Nature Biotechnology (1996).
 
 - GloFish are born beautiful!
 - Their fluorescent color comes from an [inherited fluorescent protein gene]{color=red} passed from generation to generation.
-- Scientists hoped this naturally derived trait would help detect contaminated waterways.
-- Obviously, the company avoids the term GMO. [GloFish website](https://www.glofish.com/)
+- Codon meanings are shared widely. The host still has to make the RNA and translate it.
+- Which observation supports the inference that the fish made the fluorescent protein?
 
 @citation
 
@@ -480,25 +305,7 @@ Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by
 
 === layout: one-panel
 
-# Easy Genetic Code Translation Activity
-
-@body
-
-The earlier "Commit: Translate From The Start" task and feedback show how to start at AUG, read codons, and stop at UAA.
-
-=== layout: section
-
-# Variations to Genetic Code
-
-=== layout: one-panel
-
-@body
-
-- Most organisms use the same genetic code, with a few variations.
-- In ciliated protozoa, for example, some codons that signal stop in most organisms specify amino acids.
-- Mitochondria also use variations of the genetic code.
-
-=== layout: one-panel
+# An Exception: The Mitochondrial Code
 
 
 @body
@@ -515,39 +322,66 @@ The earlier "Commit: Translate From The Start" task and feedback show how to sta
 
 NCBI Genetic Code Table 2: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
 
+=== layout: subsection
+
+# Practice and Review
+
 === layout: one-panel
 
+# Which RNA Supplies the Codon?
 
 @body
 
-{table-style=standard}
-| Code | Codon | Standard meaning | Variant meaning |
-| --- | --- | --- | --- |
-| Vertebrate mitochondrial | UGA | Stop | Tryptophan (Trp) |
-| Invertebrate mitochondrial | AGA | Arginine (Arg) | Serine (Ser) |
-| Yeast mitochondrial | CUN | Leucine (Leu) | Threonine (Thr) |
-| Ciliate nuclear (table 6) | UAA, UAG | Stop | Glutamine (Gln) |
+- Case 1: mRNA 5&prime;-GAG-3&prime; faces tRNA 3&prime;-CUC-5&prime;.
+- Case 2: mRNA 5&prime;-CUC-3&prime; faces tRNA 3&prime;-GAG-5&prime;.
 
-In the ciliate code, reassignment varies by taxon.
+In which case does GAG specify glutamate? Which amino acid does the other mRNA codon specify?
+
+=> appear
+
+Look up the mRNA in each case. In case 1 GAG is the codon and specifies Glu. In case 2 CUC is the codon and specifies Leu.
+
+=== layout: one-panel
+
+# Try a Different Message
+
+@body
+
+Translate **5&prime;-CCAUGGCUUAA-3&prime;** from the first AUG. Mark the stop and give the peptide.
+
+Use the "Standard Genetic Code" slide as your reference. Then compare a reference and deletion in Unit 3, page 46.
 
 @citation
 
-NCBI Genetic Code Tables 2, 5, 3, and 6: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
-=== layout: section
+@speaker-notes
 
-# Summary
+Pause for independent study before moving to the feedback. The same sample appeared in the pre-revision classroom prompt and remains as a separate worked transfer.
 
 === layout: one-panel
 
-# Summary: Read The Message
+# Check: The Frame Starts After CC
 
 @body
 
-- mRNA is read 5&prime; to 3&prime; in non-overlapping triplets.
-- Translation begins at a start codon and ends at a stop codon.
-- The code is redundant, unambiguous, and nearly universal, with a few variations.
-- A change in reading frame changes the downstream codons.
+The triplets are **AUG | GCU | UAA**. The peptide is **Met-Ala**. UAA is the stop.
+
+Each codon has a meaning in the chosen code. A shift changes which codons you read.
+
+=== layout: one-panel
+
+# From Pre-mRNA to the Message
+
+@body
+
+![Eukaryotic pre-mRNA is processed to remove introns and join exons; the cap and poly-A tail remain.](assets/lect21b-translation_1-genetic_code/code21-pre-mrna-processing.png)
+
+Look for the 5&prime; end of the mature mRNA and follow it toward the 3&prime; end.
+
+@citation
+
+Rao, Ryan, Fletcher, and Tag, Texas A&M, in [OpenStax, Biology 2e, section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Rasterized and resized. Access for free at openstax.org.
 
 === layout: bookend
 

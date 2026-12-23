@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="390" viewBox="0 0 1060 390" role="img" aria-labelledby="title desc">
+  <title id="title">Two reaction paths with equal endpoints</title>
+  <desc id="desc">On the same axes, both paths start at the same reactant level and finish at the same lower product level. Path A crosses a higher peak than Path B.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #162a3c; font-size: 27px }
+    .label { font-weight: bold }
+    .axis { fill: none; stroke: #162a3c; stroke-width: 3 }
+    .guide { fill: none; stroke: #718292; stroke-width: 2; stroke-dasharray: 6 6 }
+  </style>
+  <path class="axis" d="M102 38V326H985m-12-8 12 8-12 8M94 50l8-12 8 12"/>
+  <path class="guide" d="M102 209H284M102 286H793"/>
+  <path d="M194 209H284C385 209 365 57 510 57C651 57 637 286 792 286H935" fill="none" stroke="#3d5790" stroke-width="6"/>
+  <path d="M194 209H284C384 209 389 139 507 139C634 139 660 286 792 286H935" fill="none" stroke="#15796d" stroke-width="6" stroke-dasharray="13 9"/>
+  <circle cx="194" cy="209" r="6" fill="#162a3c"/>
+  <circle cx="935" cy="286" r="6" fill="#162a3c"/>
+  <text x="58" y="203" class="label" transform="rotate(-90 58 203)">Free energy (G)</text>
+  <text x="455" y="370" class="label">Reaction progress</text>
+  <text x="140" y="182">Reactants</text>
+  <text x="803" y="266">Products</text>
+  <text x="532" y="45" class="label">Path A</text>
+  <text x="482" y="179" class="label">Path B</text>
+</svg>

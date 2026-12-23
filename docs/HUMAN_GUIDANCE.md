@@ -8,12 +8,16 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
-- I want to use the OpenStax chapter numbers for BIOL 301 (December 23, 2026).
-- I want BIOL 301 to cover the same content, with latitude in how we cover it. Ideally, use
-  Creative Commons-licensed material, add active learning, and bring in BPQ problems to work
-  through (December 23, 2026).
+- I want coherent general-biology coverage and learning objectives, but am not beholden to
+  particular content. OpenStax Biology 2e and Campbell 12e are benchmarks, not authorities. Change
+  examples or content as needed for learning; use OpenStax chapter numbers, active learning, and
+  BPQ problems (December 23, 2026).
 - BIOL 301 is a third course in general biology. Use OpenStax as a good gauge of the expected
   level. Advanced examples such as cancer are welcome when presented at this level.
+- I personally love natural science and the discovery of nature's laws. Students like human
+  health more, which is less interesting to me, so I try to balance both (December 23, 2026).
+- The local `~/MARKDOWN_BOOKS/` collections for general biology, molecular biology, molecular
+  genetics, and cell biology may have useful content at the appropriate course level.
 
 - I really like the Servier icons with beakers and similar lab imagery. Crop and normalize SVG
   content before placing it in slides (December 22, 2026).
@@ -25,9 +29,15 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Djot is the editable source. In ODP, keep authored slide text editable above transparent
   objects, and keep slide objects movable. Use the natural output from figure tools; labels
   integral to a figure can remain in its image. PDF is for viewing (December 23, 2026).
-- I am keeping one authoritative set of slides for BIOL 301. Use images I own or Creative Commons
-  images such as OpenStax; noncommercial use is fine for my nonmonetized YouTube channel, but note
-  when an image has a noncommercial license (December 23, 2026).
+- I want all my courses to eventually be Open Lecture Content, with BIOL 301 as the higher
+  priority. I keep one authoritative set of BIOL 301 slides (December 23, 2026).
+- After 15 years teaching BIOL 301, I am tired of my original slides and want a fresh take. Keep
+  my unique voice, learning objectives, and active learning (December 23, 2026).
+- I expect almost all materials to be Creative Commons, CC0, public domain, or made by us. I want
+  to avoid YouTube takedown notices. My channel is not monetized, and I expect explicit license
+  terms to be followed (December 23, 2026).
+- I prefer artwork that is more accurate and realistic when the evidence supports the change. Show
+  regular and deuterated ice together in one glass.
 - Aim to keep generated PDFs under 1 MiB; files with animations may be larger (December 22, 2026).
 - Retain original SVGs; use a size cutoff to convert large SVGs to WebP for exports (December 22,
   2026).

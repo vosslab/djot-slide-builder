@@ -27,90 +27,21 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, sections 15.2 and 15.3.
 
-=== layout: section
-
-# From DNA to RNA
-
-## Read the template; build a complementary RNA
-
 === layout: one-panel
 
-# Basic Components of Transcription
+# Same DNA, Which Strand?
 
 @body
 
-![RNA polymerase holds separated DNA strands as a new RNA strand extends from the template](assets/lect19c-rna_transcription/tx19-components.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# *Gene Expression*
-
-@left
-
-- To use the information in DNA, cells express genes.
-- Transcription makes an RNA copy of information encoded in DNA.
-- For protein-coding genes, ribosomes translate mRNA into polypeptides.
-
-@right
-
-![DNA transcription makes RNA, which can then be translated into a polypeptide](assets/lect19c-rna_transcription/tx19-expression.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![Coding DNA, template DNA, and RNA are shown with their 5&prime; and 3&prime; directionality](assets/lect19c-rna_transcription/tx19-alignment.svg)
+- The two DNA strands run in opposite directions.
+- RNA polymerase reads DNA 3&prime; to 5&prime; in its direction of travel.
+- New RNA grows at its 3&prime; end.
+- DNA A pairs with RNA U. DNA T pairs with RNA A. G pairs with C.
 
 @speaker-notes
 
-RNA matches the coding strand except that U replaces T.
+Hold both hands with fingertips pointing in opposite directions, or trace two arrows on the slide. Recall the growing 3-prime end from replication. Here, one strand is read for the transcription unit. Before calculating the RNA, ask which direction the polymerase can read each strand.
 
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![RNA polymerase opens a local DNA region as RNA extends from the template strand](assets/lect19c-rna_transcription/tx19-paired-transcript.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![Several genes on two DNA strands have transcription arrows pointing in opposite directions](assets/lect19c-rna_transcription/tx19-bidirectional.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-
-@left
-
-- RNA polymerase copies one DNA strand in each transcribed region.
-  - The two DNA strands can serve as templates in different regions of the same chromosome.
-  - Like DNA, RNA is synthesized 5&prime; to 3&prime;.
-
-@right
-
-![Two RNA polymerases move in opposite directions along separate genes as DNA unwinds and rewinds](assets/lect19c-rna_transcription/tx19-two-polymerases.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
 === layout: one-panel
 
 # Practice: Follow Strand Polarity
@@ -122,7 +53,8 @@ DNA strands (promoter at left; RNA polymerase moves right):
 - Top: 5&prime;-A C T G-3&prime;
 - Bottom: 3&prime;-T G A C-5&prime;
 
-Work alone for 2 minutes: identify the template and write RNA 5&prime; to 3&prime;. Compare for 2 minutes, then revise for 1 minute. Keep your first choice visible.
+- Work alone (2 min). Mark the template and the growing 3&prime; end. Write RNA 5&prime; to 3&prime;.
+- Compare (2 min), or check both strands on your own. Revise (1 min). Keep your first answer.
 
 @citation
 
@@ -130,35 +62,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask students to mark the direction they read the template and write the RNA before talking. Listen for reasoning about strand direction, not just a correct sequence. After the comparison, ask what they revised and why.
-
-=== layout: one-panel
-
-
-
-@body
-
-- Template: 3&prime;-A T G , G A T-5&prime;
-- Write the coding strand and mRNA, each 5&prime; to 3&prime;.
-
-=> appear
-- [Answer\:]{color=red}
-- [Coding DNA\: 5&prime;-T A C , C T A-3&prime;]{color=red}
-- [mRNA\: 5&prime;-U A C , C U A-3&prime;]{color=red}
-
-=== layout: one-panel
-
-
-
-@body
-
-- Template: 3&prime;-G C C , A C G , T A T , C A G-5&prime;
-- Write the coding strand and mRNA, each 5&prime; to 3&prime;.
-
-=> appear
-- [Answer\:]{color=red}
-- [Coding DNA\: 5&prime;-C G G , T G C , A T A , G T C-3&prime;]{color=red}
-- [mRNA\: 5&prime;-C G G , U G C , A U A , G U C-3&prime;]{color=red}
+Ask viewers to pause. Ask students to mark the direction they read the template and write the RNA before talking. Listen for reasoning about strand direction, not just a correct sequence. After the comparison, ask what they revised and why.
 
 === layout: one-panel
 
@@ -172,175 +76,43 @@ Ask students to mark the direction they read the template and write the RNA befo
 
 === layout: one-panel
 
-# *Strand Clarification*
+# Now Polymerase Moves Left
 
 @body
 
-{table-style=standard}
-| Molecule | Direction | Relationship |
-| --- | --- | --- |
-| Template DNA | 3&#8242; to 5&#8242; | RNA pairs antiparallel |
-| Coding DNA | 5&#8242; to 3&#8242; | Matches RNA except T for U |
-| RNA | 5&#8242; to 3&#8242; | Complementary to template |
-=== layout: multiple-choice
+The promoter for a different transcription unit points left. Use the same short stretch of DNA:
 
-@question
+- Top: 5&prime;-A C T G-3&prime;
+- Bottom: 3&prime;-T G A C-5&prime;
 
-Which is an intermediate, rather than a final product, of gene expression?
-
-- A. messenger RNA (mRNA)
-- B. ribosomal RNA (rRNA)
-- C. transfer RNA (tRNA)
-- D. polypeptide
-
-@answer
-
-[Answer\: A]{color=red}
-
-=== layout: two-panels
-
-# *End Products of Transcription*
-
-@left
-
-- For some genes, including ribosomal RNA (rRNA) and transfer RNA (tRNA) genes, RNA is the final product of gene expression.
-- More often, [messenger RNA (mRNA) carries]{color=red} genetic information from a gene to the ribosome.
-
-@right
-
-![A branched RNA molecule is drawn with many labeled stems and loops in different colors](assets/lect19c-rna_transcription/tx19-branched-rna.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# Two Types of Genes
-
-@left
-
-- Gene expression produces an RNA or protein product.
-- For an RNA gene, transcription makes the final RNA product.
-- For a protein-coding gene, mRNA carries DNA information to translation. Most genes encode proteins, so we focus on them here.
-
-@right
-
-- RNA gene: DNA -> final product RNA
-- Protein-coding gene: DNA -> mRNA -> polypeptide
-
-
-=== layout: two-panels
-
-# *rRNA > tRNA > mRNA*
-
-@left
-
-- An *E. coli* cell has an average of 3-4 copies of each of about 400 kinds of mRNA.
-- It has 10,000-20,000 ribosomes, each with one copy of each rRNA. Cells therefore contain much more rRNA and tRNA than mRNA.
-- By RNA mass, about 80% is rRNA, 14-15% is tRNA, and 4-5% is mRNA.
-
-@right
-
-![A bar diagram compares RNA mass, with rRNA most abundant, followed by tRNA, mRNA, and other RNA](assets/lect19c-rna_transcription/tx19-rna-abundance.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-# Noncoding RNA by Job
-
-@body
-
-![A diagram groups noncoding RNAs by role: rRNA and tRNA in translation, snRNA in RNA processing, and miRNA and some lncRNAs in regulation](assets/lect19c-rna_transcription/tx19-noncoding-rna.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: section
-
-# *RNA polymerase*
-
-=== layout: two-panels
-
-# Transcription Unit
-
-@left
-
-![A transcription unit shows its promoter, start site, template direction, and RNA synthesis direction](assets/lect19c-rna_transcription/tx19-unit.svg)
-
-@right
-
-- Transcription unit
-- Promoter and RNA polymerase
-- RNA transcript
-- Template strand of DNA
-- DNA strand ends: top 5&prime; to 3&prime;; bottom 3&prime; to 5&prime;
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# Elongation
-
-@left
-
-![RNA polymerase surrounds separated DNA strands and a growing RNA strand during elongation](assets/lect19c-rna_transcription/tx19-elongation-open.svg)
-
-@right
-
-- Elongation complex and RNA polymerase
-- Nontemplate and template DNA strands
-- Incoming RNA nucleotides; newly made RNA
-- The 3&prime; end of RNA is extended
-- Direction of transcription is downstream
-- DNA strands run antiparallel; RNA is made 5&prime; to 3&prime;
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![An E. coli RNA polymerase elongation complex shows blue polymerase, gold and teal DNA strands, and a rose RNA transcript](assets/lect19c-rna_transcription/tx19-rnap-23.webp)
-
-@citation
-
-RCSB PDB 7MKO (CC0 1.0): https://www.rcsb.org/structure/7MKO; Goodsell Oxillustrate (CC BY 4.0).
-
-=== layout: one-panel
-
-# RNA Polymerases in the Eukaryotic Nucleus
-
-@body
-
-{table-style=standard}
-| Polymerase | Main RNA product | Role |
-| --- | --- | --- |
-| I | pre-rRNA | Makes the major rRNAs found in ribosomes |
-| [*II*]{color=red underline=true} | Protein-coding pre-mRNA | Usually processed into mRNA for protein synthesis |
-| III | tRNA and 5S rRNA | Makes RNAs used in translation |
+Mark the template and write the RNA 5&prime; to 3&prime; (1 min).
 
 @speaker-notes
 
-In mammals, RNA polymerase I makes 45S pre-rRNA, which is processed into 28S, 18S, and 5.8S rRNAs. RNA polymerase II also makes most snRNAs and microRNAs, and is the most studied polymerase. In the nucleus, RNA polymerase III makes precursors for tRNAs, 5S rRNA, and some other small RNAs. Plants also have RNA polymerases IV and V, which make RNAs involved in RNA-interference pathways. Mitochondria and chloroplasts have other RNA polymerases; RNA-dependent RNA polymerases also participate in RNA interference.
+Ask for paper or typed answers. Pause the recording here. Students can underline the strand and mark a left arrow, or write "top/bottom, polymerase goes left" before writing the RNA. Do not turn the page until they have an initial sequence.
 
 === layout: one-panel
 
-# Eukaryotic RNA Polymerase Products
+# Moving Left Uses the Top Strand
 
 @body
 
-{table-style=standard}
-| Polymerase | Main products | Main role | Alpha-amanitin response |
-| --- | --- | --- | --- |
-| I | 45S pre-rRNA (major rRNAs) | Nucleolus | Resistant |
-| II | pre-mRNA and many regulatory RNAs | Nucleoplasm | Highly sensitive |
-| III | tRNA, 5S rRNA and small RNAs | Nucleoplasm | Moderately sensitive |
+- From right to left, the top template reads 3&prime;-G T C A-5&prime;.
+- From the first base made to the last, RNA is 5&prime;-C A G U-3&prime;.
+- On the original drawing, the growing 3&prime; end is on the left.
+
+@speaker-notes
+
+If a student writes A C U G, their RNA still comes from the first, rightward case. If a student finds the top strand and writes bases from left to right, have them start at the right edge and number the copied bases in time order.
+
+=== layout: one-panel
+
+
+# Neighboring Genes Can Point in Opposite Directions
+
+@body
+
+![Several genes on two DNA strands have transcription arrows pointing in opposite directions](assets/lect19c-rna_transcription/tx19-bidirectional.svg)
 
 @citation
 
@@ -348,18 +120,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 === layout: one-panel
 
-# *Molecular Components of Transcription*
-
-@body
-
-- *RNA polymerase* locally separates the DNA strands and joins RNA nucleotides that pair with the template. It extends RNA at the 3&prime; end, so RNA is made 5&prime; to 3&prime;.
-- RNA follows the same base-pairing rules as DNA, except [*uracil pairs where thymine would*]{underline=true}.
-- A *promoter* is a DNA sequence that marks where transcription begins. In bacteria, RNA polymerase recognizes and binds the promoter. In eukaryotes, transcription factors bind the promoter and recruit RNA polymerase.
-- In bacteria, a *terminator* is a DNA sequence that signals the end of transcription.
-
-=== layout: one-panel
-
-# *Synthesis of an RNA Transcript*
+# Predict Where Transcription Starts
 
 @body
 
@@ -381,7 +142,7 @@ Expected sketch: mark the start point just to the right of the promoter, then dr
 
 @caption
 
-The promoter is where RNA polymerase binds. The lower DNA strand is the template; it runs 3' to 5' toward the start point.
+The promoter sets the start and direction. The lower strand is read 3' to 5' toward the right.
 
 @citation
 
@@ -423,6 +184,206 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
 
+=== layout: one-panel
+
+# Eukaryotic Promoter and Initiation Complex
+
+@body
+
+![Eukaryotic promoter and initiation complex](assets/lect19c-rna_transcription/tx19-euk-initiation.svg)
+
+@citation
+
+Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+=== layout: two-panels
+
+# *Terminator Sequence*
+
+@left
+
+![Three panels show RNA polymerase transcription, RNA folding, and release at a terminator](assets/lect19c-rna_transcription/tx19-terminator-rna.svg)
+
+@right
+
+- A terminator sequence marks the end of transcription.
+- In this example, the transcribed inverted repeat forms an RNA hairpin.
+- The RNA ends in a U-rich tail.
+
+@citation
+
+Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+=== layout: one-panel
+
+
+# Cleavage and Release Are Separate
+
+@body
+
+![Cleavage and polyadenylation of an RNA transcript](assets/lect19c-rna_transcription/tx19-polyadenylation.svg)
+
+- RNA polymerase II can keep transcribing after the pre-mRNA is cut free.
+- Termination occurs when the polymerase leaves DNA.
+
+@speaker-notes
+
+RNA polymerase II continues beyond the cleavage site before release. The downstream RNA is later removed.
+
+@citation
+
+Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+=== layout: one-panel
+
+# What Would Stop If Pol II Stopped?
+
+@body
+
+- RNA polymerase II makes most nuclear pre-mRNA.
+- Imagine Pol II stops making new RNA.
+- Which falls first: production of pre-mRNA or production of new protein?
+- Explain in one line.
+
+@speaker-notes
+
+Ask for a quick written or typed response, then advance. Use a living-cell context: existing mature mRNAs do not all disappear when transcription stops.
+
+=== layout: one-panel
+
+# New Pre-mRNA Stops First
+
+@body
+
+- The direct loss is new transcription by Pol II.
+- Ribosomes can still translate existing mRNA for a time.
+- A death-cap compound, alpha-amanitin, inhibits RNA polymerase II.
+
+@citation
+
+Bushnell, Cramer, and Kornberg (2002). https://doi.org/10.1073/pnas.251664698
+
+@speaker-notes
+
+Keep the example about target and timing. To teach the study readings, note that bacteria and eukaryotes carry out the same core stages with different initiation and termination machinery.
+
+=== layout: section
+
+# Study Reference
+
+## Sequence practice, RNA products and polymerase structures
+
+@speaker-notes
+
+Skip this reference block live. Resume at Key Takeaways. Study readers can answer the sequence exercises on paper before scrolling to the reveal.
+
+=== layout: one-panel
+
+
+
+# Practice: Six Bases
+
+@body
+
+- Template: 3&prime;-A T G , G A T-5&prime;
+- Write the coding strand and mRNA, each 5&prime; to 3&prime;.
+
+=> appear
+- [Answer\:]{color=red}
+- [Coding DNA\: 5&prime;-T A C , C T A-3&prime;]{color=red}
+- [mRNA\: 5&prime;-U A C , C U A-3&prime;]{color=red}
+
+=== layout: one-panel
+
+
+
+# Practice: Twelve Bases
+
+@body
+
+- Template: 3&prime;-G C C , A C G , T A T , C A G-5&prime;
+- Write the coding strand and mRNA, each 5&prime; to 3&prime;.
+
+=> appear
+- [Answer\:]{color=red}
+- [Coding DNA\: 5&prime;-C G G , T G C , A T A , G T C-3&prime;]{color=red}
+- [mRNA\: 5&prime;-C G G , U G C , A U A , G U C-3&prime;]{color=red}
+
+=== layout: one-panel
+
+# *Strand Clarification*
+
+@body
+
+{table-style=standard}
+| Molecule | Direction | Relationship |
+| --- | --- | --- |
+| Template DNA | 3&#8242; to 5&#8242; | RNA pairs antiparallel |
+| Coding DNA | 5&#8242; to 3&#8242; | Matches RNA except T for U |
+| RNA | 5&#8242; to 3&#8242; | Complementary to template |
+
+=== layout: multiple-choice
+
+@question
+
+Which is an intermediate, rather than a final product, of gene expression?
+
+- A. messenger RNA (mRNA)
+- B. ribosomal RNA (rRNA)
+- C. transfer RNA (tRNA)
+- D. polypeptide
+
+@answer
+
+[Answer\: A]{color=red}
+
+=== layout: two-panels
+
+# *End Products of Transcription*
+
+@left
+
+- For some genes, including ribosomal RNA (rRNA) and transfer RNA (tRNA) genes, RNA is the final product of gene expression.
+- [Messenger RNA (mRNA) carries]{color=red} genetic information from a gene to the ribosome.
+
+@right
+
+![A branched RNA molecule is drawn with many labeled stems and loops in different colors](assets/lect19c-rna_transcription/tx19-branched-rna.svg)
+
+@citation
+
+Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+=== layout: one-panel
+
+
+# Noncoding RNA by Job
+
+@body
+
+![A diagram groups noncoding RNAs by role: rRNA and tRNA in translation, snRNA in RNA processing, and miRNA and some lncRNAs in regulation](assets/lect19c-rna_transcription/tx19-noncoding-rna.svg)
+
+@citation
+
+Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+=== layout: one-panel
+
+# RNA Polymerases in the Eukaryotic Nucleus
+
+@body
+
+{table-style=standard}
+| Polymerase | Main RNA product | Role |
+| --- | --- | --- |
+| I | pre-rRNA | Makes the major rRNAs found in ribosomes |
+| [*II*]{color=red underline=true} | Protein-coding pre-mRNA | Usually processed into mRNA for protein synthesis |
+| III | tRNA and 5S rRNA | Makes RNAs used in translation |
+
+@speaker-notes
+
+In mammals, RNA polymerase I makes 45S pre-rRNA, which is processed into 28S, 18S, and 5.8S rRNAs. RNA polymerase II also makes most snRNAs and microRNAs, and is the most studied polymerase. In the nucleus, RNA polymerase III makes precursors for tRNAs, 5S rRNA, and some other small RNAs. Plants also have RNA polymerases IV and V, which make RNAs involved in RNA-interference pathways. Mitochondria and chloroplasts have other RNA polymerases; RNA-dependent RNA polymerases also participate in RNA interference.
+
 === layout: two-panels
 
 
@@ -438,25 +399,6 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 @citation
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-
-@left
-
-- Bacteria have one main RNA polymerase; eukaryotes have three main nuclear RNA polymerases.
-- Both synthesize RNA 5&prime; to 3&prime;.
-- Their main differences are in the [initiation and regulation of transcription]{color=red}.
-
-@right
-
-![A two-column infographic contrasts prokaryotic and eukaryotic RNA polymerases](assets/lect19c-rna_transcription/tx19-prok-euk.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: section
-
-# Transcription Initiation
 
 === layout: one-panel
 
@@ -472,90 +414,6 @@ Sigma helps bacterial RNA polymerase recognize promoter DNA.
 @citation
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-
-=== layout: one-panel
-
-
-@body
-
-![Sigma recognizes promoter DNA as bacterial RNA polymerase forms a closed promoter complex](assets/lect19c-rna_transcription/tx19-closed-open.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![A closed bacterial promoter complex keeps DNA paired; an open complex has locally separated DNA near the start site](assets/lect19c-rna_transcription/tx19-init-stages.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![Bacterial initiation proceeds from sigma-promoter recognition to DNA opening and the first RNA bonds](assets/lect19c-rna_transcription/tx19-initiation.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-# *Binding and Initiation*
-
-@body
-
-- Promoters signal where RNA synthesis begins.
-- In eukaryotes, *transcription factors* help RNA polymerase bind and begin transcription.
-- The assembly of transcription factors and RNA polymerase II at a promoter is called a *transcription initiation complex*.
-- In some eukaryotic promoters, a [*TATA box*]{underline=true} helps form the initiation complex.
-
-=== layout: one-panel
-
-# *Prokaryotic*
-
-@body
-
-![A linear bacterial promoter diagram marks two upstream regions and the RNA start site](assets/lect19c-rna_transcription/tx19-bacterial-promoter.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![A promoter schematic places highlighted regions upstream of the first transcribed base](assets/lect19c-rna_transcription/tx19-promoter-sites.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# The -10 and -35 Sequences
-
-@left
-
-![RNA polymerase and sigma factor are shown bound to the promoter as the DNA strands separate](assets/lect19c-rna_transcription/tx19-promoter-open.svg)
-
-@right
-
-- RNA polymerase core makes RNA; sigma helps it recognize bacterial promoters.
-- Count the -10 and -35 positions upstream from the first transcribed base.
-- The -35 sequence also helps promoter recognition.
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-
-@speaker-notes
-
-The -10 sequence was once called the Pribnow box; this name is now rarely used.
 
 === layout: two-panels
 
@@ -574,26 +432,7 @@ The -10 sequence was once called the Pribnow box; this name is now rarely used.
 @citation
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
 
-
-@body
-
-![An eukaryotic promoter diagram marks two upstream boxes and the RNA start site](assets/lect19c-rna_transcription/tx19-euk-promoter.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-@body
-
-![An abstract alignment uses repeated shapes for conserved positions and varied shapes for variable positions](assets/lect19c-rna_transcription/tx19-promoter-align.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
 === layout: one-panel
 
 
@@ -604,6 +443,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 @citation
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
 === layout: one-panel
 
 
@@ -613,88 +453,19 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @citation
 
-RCSB PDB 6CA0 (CC0 1.0): https://www.rcsb.org/structure/6CA0; Goodsell Oxillustrate (CC BY 4.0).
+Image: BIOL 301 course rendering of RCSB PDB 6CA0 coordinates (CC0 1.0): https://www.rcsb.org/structure/6CA0; rendered with Goodsell Oxillustrate.
 
 === layout: one-panel
 
-# Eukaryotic Promoter and Initiation Complex
 
 @body
 
-![Eukaryotic promoter and initiation complex](assets/lect19c-rna_transcription/tx19-euk-initiation.svg)
+![An E. coli RNA polymerase elongation complex shows blue polymerase, gold and teal DNA strands, and a rose RNA transcript](assets/lect19c-rna_transcription/tx19-rnap-23.webp)
 
 @citation
 
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+Image: BIOL 301 course rendering of RCSB PDB 7MKO coordinates (CC0 1.0): https://www.rcsb.org/structure/7MKO; rendered with Goodsell Oxillustrate.
 
-=== layout: one-panel
-
-
-@body
-
-{table-style=standard}
-| Transcription factor group | Main role |
-| --- | --- |
-| RNA polymerase II | Catalyzes pre-mRNA synthesis |
-| TATA-binding protein (TBP) | Recognizes promoter DNA when a TATA box is present |
-| General transcription factors | Help recruit and position RNA polymerase II at a promoter |
-| TFIIH | Helps open promoter DNA and activates RNA polymerase II |
-| Elongation factors | Help RNA polymerase II continue RNA synthesis |
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: section
-
-# Transcription Elongation
-
-=== layout: one-panel
-
-
-# RNA Elongation
-
-@body
-
-![RNA polymerase extends an RNA transcript from the template strand as it moves downstream from the promoter](assets/lect19c-rna_transcription/tx19-elongation-complex.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-
-=== layout: one-panel
-
-# *Elongation of the RNA Strand*
-
-@body
-
-- As RNA polymerase moves along DNA, it untwists 10 to 20&#160;bases of the double helix at a time.
-- In eukaryotes, transcription proceeds at about 40&#160;nucleotides per second.
-- Several RNA polymerases can transcribe the same gene at once.
-
-=== layout: one-panel
-
-
-# DNA Opens and Re-pairs
-
-@body
-
-![RNA polymerase locally separates the DNA strands; the DNA pairs again after the polymerase passes](assets/lect19c-rna_transcription/tx19-rnap-53.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: one-panel
-
-
-# RNA Grows Inside RNA Polymerase
-
-@body
-
-![RNA polymerase holds the growing RNA at its 3-prime end while upstream and downstream DNA pass through](assets/lect19c-rna_transcription/tx19-polymerase-model.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
 === layout: two-panels
 
 # *Rate of RNA Polymerase*
@@ -713,7 +484,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @citation
 
-RCSB PDB 5FLM (CC0 1.0): https://www.rcsb.org/structure/5FLM; Goodsell Oxillustrate (CC BY 4.0).
+Image: BIOL 301 course rendering of RCSB PDB 5FLM coordinates (CC0 1.0): https://www.rcsb.org/structure/5FLM; rendered with Goodsell Oxillustrate.
 
 @speaker-notes
 
@@ -721,11 +492,9 @@ Rate data: Proshkin et al. 2010, *PNAS*: https://pmc.ncbi.nlm.nih.gov/articles/p
 
 Proshkin et al. report transcription at about 42 nucleotides per second and translation at about 14 amino acids per second in *E. coli*. Since each codon has three RNA bases, these rates correspond to about 14 codons translated per second. The figure shows mammalian RNA polymerase II; the rates are bacterial.
 
-=== layout: section
-
-# Transcription Drug Action
-
 === layout: one-plus-two-panels
+# Death Caps and Transcription
+
 @left
 
 ![Death cap mushroom, a source of alpha-amanitin](assets/lect19c-rna_transcription/tx19-death-cap.jpg)
@@ -741,12 +510,11 @@ Proshkin et al. report transcription at about 42 nucleotides per second and tran
 
 @citation
 
-Eli Madmartigan (CC0 1.0); PubChem CID 9543442, reuse permitted: https://pubchem.ncbi.nlm.nih.gov/compound/9543442.
+Photo: Eli Madmartigan, Wikimedia Commons (CC0 1.0): https://commons.wikimedia.org/wiki/File:Amanita_phalloides_95057837.jpg. Alpha-amanitin drawing: BIOL 301 course artwork from PubChem CID 9543442: https://pubchem.ncbi.nlm.nih.gov/compound/9543442.
 
 @speaker-notes
 
-Alpha-amanitin is an eight-amino-acid cyclic peptide and one of the most lethal amatoxins. It occurs in several Amanita mushrooms, including death caps.
-Death caps have reached new regions with planted non-native oaks, chestnuts, and pines.
+Use this ecological example to connect a natural product to the concept of selective polymerase inhibition.
 
 === layout: one-panel
 
@@ -759,7 +527,7 @@ Death caps have reached new regions with planted non-native oaks, chestnuts, and
 
 @citation
 
-RCSB PDB 1K83, CC0 1.0: https://www.rcsb.org/structure/1K83; Bushnell et al., PNAS 2002: https://doi.org/10.1073/pnas.251664698.
+Image: BIOL 301 course rendering of RCSB PDB 1K83 coordinates (CC0 1.0): https://www.rcsb.org/structure/1K83. Structure report: Bushnell et al., PNAS 2002: https://doi.org/10.1073/pnas.251664698.
 
 === layout: one-panel
 
@@ -772,7 +540,7 @@ RCSB PDB 1K83, CC0 1.0: https://www.rcsb.org/structure/1K83; Bushnell et al., PN
 
 @citation
 
-RCSB PDB 1K83, CC0 1.0: https://www.rcsb.org/structure/1K83; Bushnell et al., PNAS 2002: https://doi.org/10.1073/pnas.251664698.
+Image: BIOL 301 course rendering of RCSB PDB 1K83 coordinates (CC0 1.0): https://www.rcsb.org/structure/1K83; Bushnell et al., PNAS 2002: https://doi.org/10.1073/pnas.251664698.
 
 === layout: two-plus-one-panels
 
@@ -788,128 +556,12 @@ RCSB PDB 1K83, CC0 1.0: https://www.rcsb.org/structure/1K83; Bushnell et al., PN
 
 @right
 
-- The antibiotic rifampicin inhibits prokaryotic RNA polymerase.
-  - Most rifampicin-resistant mutations change one amino acid in the beta subunit, reducing rifampicin binding.
-- Rifampicin is used with other antibiotics to treat tuberculosis and leprosy.
+- The antibiotic rifampicin inhibits bacterial RNA polymerase.
+- This is a second example of a molecule affecting a particular polymerase.
 
 @citation
 
-PubChem CID 135398735; RCSB PDB 1I6V (CC0 1.0): https://www.rcsb.org/structure/1I6V.
-
-=== layout: section
-
-# Transcription Termination
-
-=== layout: one-panel
-
-# *Termination of Transcription*
-
-@body
-
-- The mechanisms of termination *differ* in bacteria and eukaryotes.
-- In *bacteria*, RNA polymerase stops at the end of the terminator.
-- In *eukaryotes*, RNA polymerase continues until it eventually falls off the DNA.
-
-=== layout: one-panel
-
-# Bacterial Termination
-
-@body
-
-- In bacteria, RNA polymerase stops at the end of the terminator.
-  - The RNA transcript and polymerase are released, and the DNA strands pair again.
-
-=== layout: two-panels
-
-# *Bacterial Termination*
-
-@left
-
-![A bacterial operon diagram connects gene boxes to an RNA strand that folds into a stem loop](assets/lect19c-rna_transcription/tx19-operon-termination.svg)
-
-@right
-
-- An intrinsic terminator is transcribed into an RNA hairpin near the transcript's 3&prime; end, followed by a U-rich tail.
-- The hairpin forms when inverted repeats in the RNA pair with each other.
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# *Terminator Sequence*
-
-@left
-
-![Three panels show RNA polymerase transcription, RNA folding, and release at a terminator](assets/lect19c-rna_transcription/tx19-terminator-rna.svg)
-
-@right
-
-- A terminator sequence marks the end of transcription.
-- In this example, the transcribed inverted repeat forms an RNA hairpin.
-- The RNA ends in a U-rich tail.
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# *The Terminator Sequence Is Transcribed Into RNA*
-
-@left
-
-- During transcription, the mRNA stem-loop weakens its interaction with RNA polymerase.
-- The RNA's run of U bases pairs weakly with DNA A bases. Together, these effects destabilize the complex and release the RNA and polymerase.
-
-@right
-
-![An RNA hairpin forms inside RNA polymerase as the DNA strands and transcript pass through](assets/lect19c-rna_transcription/tx19-hairpin.svg)
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-=== layout: two-panels
-
-# Eukaryotic Termination
-
-@left
-
-- RNA polymerase II continues transcription after the pre-mRNA is cleaved from the growing RNA chain. It eventually detaches from the DNA.
-- Transcription continues for hundreds of nucleotides beyond the *AAUAAA* polyadenylation signal.
-
-@right
-
-- The pre-mRNA is cut from the enzyme about 10 to 35 nucleotides past this signal.
-
-=== layout: one-panel
-
-
-@body
-
-![Cleavage and polyadenylation of an RNA transcript](assets/lect19c-rna_transcription/tx19-polyadenylation.svg)
-
-@speaker-notes
-
-RNA polymerase II continues beyond the cleavage site before release. The downstream RNA is later removed.
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- RNA polymerase uses one DNA strand as the template for each transcription unit.
-- It reads template DNA 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
-- Promoters help position the transcription machinery. During elongation, RNA grows; at termination, the transcript is released.
-- Eukaryotic RNA polymerases make different classes of RNA. Transcription factors help recruit them to promoters.
-
-@citation
-
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+Rifampicin drawing: BIOL 301 course artwork from PubChem CID 135398735: https://pubchem.ncbi.nlm.nih.gov/compound/135398735. RNAP image: BIOL 301 course rendering of RCSB PDB 1I6V coordinates (CC0 1.0): https://www.rcsb.org/structure/1I6V.
 
 === layout: bookend
 

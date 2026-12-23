@@ -19,426 +19,256 @@ color-theme: genetics
 @body
 
 - Explain how cell division, differentiation, and morphogenesis shape development.
-- Compare cytoplasmic determinants and induction as sources of developmental information.
-- Distinguish a cell's observed lineage from evidence that its fate was determined.
-- Explain how MyoD can contribute to muscle cell differentiation.
-- Explain how positional information helps shape patterns in an embryo.
+- Compare inherited cytoplasmic determinants with inductive signals from other cells.
+- Use lineage evidence to distinguish an observed fate from prior commitment.
+- Explain how MyoD contributes to a skeletal-muscle gene program.
+- Distinguish the positions marked by body axes from the signals that establish tissue patterns.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0); sections 16.4, 43.6-43.7, and 27.2.
+Reading: OpenStax, _Biology 2e_, sections 16.4 and 43.6-43.7. For axis vocabulary, see 27.2.
 
 === layout: section
 
-# Developmental Biology
+# Same DNA, Different Outcomes
 
 === layout: two-panels
 
-# *Developmental Biology*
+# Read a Cell Lineage Carefully
 
 @left
-
-- Developmental biology examines how an organism grows from a fertilized egg to a mature adult.
-- Embryonic development includes\:
-  - cell differentiation,
-  - morphogenesis,
-  - pattern formation, and
-  - organogenesis.
-
-@right
-
-![A human embryo is curled within surrounding tissue, with a prominent head and developing eye](assets/lect25c-develop_biology/develop25-openstax-43-29.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; Ed Uthman (CC BY 2.0).
-
-=== layout: section
-
-# Cell Differentiation
-
-=== layout: two-panels
-
-# *Program for Embryonic Development*
-
-@left
-
-![OpenStax diagrams show a fertilized egg dividing through cleavage to form a blastula](assets/lect25c-develop_biology/develop25-openstax-43-24.png)
-
-@right
-
-- Cleavage increases cell number as the zygote divides.
-- The blastula is a hollow ball of cells.
-- Development also involves differentiation and morphogenesis.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: multiple-choice
-
-@question
-
-A cell is considered to be differentiated when it \_\_\_\_\_.
-
-- A) replicates by the process of mitosis
-- B) loses connections to the surrounding cells
-- C) produces proteins specific to a particular cell type
-- D) appears to be different from the surrounding cells
-
-@answer
-
-[Answer\: C]{color=red}
-
-=== layout: two-panels
-
-# *Cell Differentiation*
-
-@left
-
-- Cells differentiate as they become specialized for particular functions.
-- Different cell types regulate different genes, producing different patterns of gene expression.
-- The germ layers formed during gastrulation give rise to distinct cell types.
-
-@right
-
-![OpenStax diagram links the three embryonic germ layers to specialized cell types](assets/lect25c-develop_biology/develop25-openstax-43-26.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; credit: NIH, NCBI.
-
-=== layout: two-panels
-
-# *Cytoplasmic Determinants*
-
-@left
-
-- An egg's cytoplasm contains RNA, proteins, and other substances that may be unevenly distributed.
-- *Cytoplasmic determinants* are maternal substances in the egg that influence early development.
-  - As the zygote divides, daughter cells can inherit different determinants, which can contribute to different patterns of gene expression.
-
-@right
-
-![Unevenly distributed egg contents pass into different blastomeres during the first cleavage](assets/lect25c-develop_biology/develop25-egg-cleavage.svg)
-
-@citation
-
-Original diagram; course concept; OpenStax 43.6, CC BY-NC-SA 4.0.
-
-=== layout: two-panels
-
-# *Cytoplasmic Determinants In The Egg*
-
-@left
-
-![Unequal maternal molecules are partitioned into daughter cells and can contribute to different gene expression](assets/lect25c-develop_biology/develop25-egg-determinants.svg)
-
-@right
-
-- This diagram shows two kinds of cytoplasmic determinants.
-- After fertilization, cleavage can distribute them unevenly between daughter cells.
-- Unequal inheritance can contribute to different gene-expression programs.
-
-@citation
-
-Original course artwork.
-
-@speaker-notes
-
-Use the colored shapes to trace how unevenly distributed egg contents enter different cells after division. Ask students to identify the nucleus and compare which determinant each embryo cell receives. This course example shows how uneven egg contents may be inherited. The OpenStax passages used for this refresh do not detail maternal determinants. Its conceptual model comes from the prior course figure credited Pearson (2008); the artwork here is newly drawn.
-
-=== layout: multiple-choice
-
-@question
-
-Where do cytoplasmic determinants come from?
-
-- A) They are brought into the cell during the process of fertilization.
-- B) They are introduced into the cell when the zygote divides.
-- C) They are within the cytoplasm of the egg and later zygote.
-- D) Nobody knows; they just sort of appear.
-
-@answer
-
-[Answer\: C]{color=red}
-
-=== layout: two-panels
-
-# *Messenger RNAs*
-
-@left
-
-![Localized messenger RNAs are translated near one side of a cell, concentrating their protein products there](assets/lect25c-develop_biology/develop25-mrna-polarity.svg)
-
-@right
-
-- Some mRNAs are translated at particular locations in the cytoplasm.
-- Translating selected mRNAs in different regions can give a cell structural and functional polarity.
-
-@citation
-
-Original diagram; course concept; source context in notes.
-
-=== layout: two-panels
-
-# *Induction*
-
-@left
-
-- Cells also receive developmental information from their surroundings.
-- *Induction* occurs when signals from embryonic cells change transcription in nearby target cells.
-  - These cell-to-cell signals can induce cells to differentiate.
-
-@right
-
-![A signaling cell releases molecules that bind receptors on a neighboring responding cell](assets/lect25c-develop_biology/develop25-induction.svg)
-
-@citation
-
-Original diagram; OpenStax Biology 2e CC BY-NC-SA 4.0; access at openstax.org.
-
-=== layout: two-panels
-
-# *Induction By Nearby Cells*
-
-@left
-
-![An inducer binds a receptor and a signal relay connects it to transcription changes in the target-cell nucleus](assets/lect25c-develop_biology/develop25-induction-cascade.svg)
-
-@right
-
-- A nearby embryonic cell sends an inducer to a target cell.
-- A signal molecule (inducer) binds to a receptor on a target cell.
-- A signal-transduction pathway carries the information toward the nucleus, where transcription can change.
-
-@citation
-
-Original course artwork; OpenStax Biology 2e CC BY-NC-SA 4.0.
-
-@speaker-notes
-
-Trace the signal from the nearby cell to the target-cell nucleus. In this simplified diagram, an inducer binds its receptor and a signal-transduction pathway carries information toward the nucleus, where transcription can change. Section 43.7 supports signaling cascades in differentiation, and section 16.4 supports transcriptional regulation. The diagram does not identify a specific pathway. Its conceptual model comes from the prior course figure credited Pearson (2008); the artwork here is newly drawn.
-
-=== layout: two-panels
-
-# *Sequential Regulation of Gene Expression*
-
-@left
-
-- Application: A committed cell has not yet developed specialized structures or functions. Which stage is it in?
-
-@right
 
 {table-style=standard}
-| Term | Developmental change |
+| When | What was observed |
 | --- | --- |
-| Determination | Commitment to a developmental fate |
-| Differentiation | Specialized structures and functions through gene expression |
-| Usual sequence | Determination precedes differentiation |
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Muscle Cell Determination*
-
-@body
-
-- [Myoblasts]{color=red underline=true} produce muscle-specific proteins and form skeletal muscle cells.
-- [MyoD]{color=red underline=true} is one of several "[_master regulatory genes_]{color=purple}". Its protein helps commit a cell to a skeletal-muscle fate.
-- The [MyoD protein]{color=red underline=true} is a [transcription factor]{color=blue} that binds enhancers of target genes.
-
-=== layout: two-panels
-
-# *MyoD Is Off In The Embryonic Precursor Cell*
-
-@left
-
-![In a precursor cell, the myoD and muscle-specific genes are present but transcriptionally inactive](assets/lect25c-develop_biology/develop25-myod-off.svg)
+| Early embryo | One precursor was marked and followed. |
+| Later embryo | Its descendants included myoblasts. |
+| Developing muscle | Marked descendants were in skeletal muscle and made muscle-specific proteins. |
 
 @right
 
-- Embryonic precursor cell
-- Its nucleus contains DNA.
-- Master regulatory gene *myoD*: OFF
-- Other muscle-specific genes: OFF
+A *lineage* is a record of ancestry and descendants. A *determined* precursor is committed to a fate.
 
-@citation
+Does this model record show that the first precursor was already committed to muscle? Write yes or no and one evidence sentence (90 seconds).
 
-Original course artwork; see notes.
+Compare for 2 minutes or review your own evidence. Revise for 45 seconds and keep your first answer.
 
 @speaker-notes
 
-This first stage of the course MyoD model is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
+Come here from the same-DNA comparison in Lecture 24C and the protein activity case in Lecture 25B. Read the rows as observations in one hypothetical animal. Ask students to distinguish what the prefix 'already' asks from the evidence in the later rows. Pause at this slide in a recording. Keep answers visible before showing the next slide.
 
 === layout: two-panels
 
-# *MyoD Helps Determine A Muscle Cell Fate*
+# Feedback: Lineage Shows Ancestry and Outcome
 
 @left
 
-![Transcription and translation produce MyoD while other muscle genes remain off](assets/lect25c-develop_biology/develop25-myod-commitment.svg)
+- We followed the precursor's descendants into skeletal muscle. Their specialized protein expression supports *differentiation*.
+- The first cell's *determination* remains open. The record follows its fate in one setting.
 
 @right
 
-- The master regulatory gene *myoD* is transcribed into mRNA.
-- The nucleus also contains other muscle-specific genes.
-- Translation produces MyoD, a transcription factor.
-- At this stage, the other muscle-specific genes remain OFF.
-- The precursor becomes a determined myoblast.
-
-@citation
-
-Original course artwork; see notes.
+- Compare early precursors of the same kind in the original setting and in a setting that normally produces another tissue.
+- Muscle in both settings supports prior commitment in those settings. A different fate in the new setting shows that the first fate could change.
 
 @speaker-notes
 
-This commitment stage of the course MyoD model is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
+The answer to the yes/no question is no. If someone says yes, ask which row tests what the cell could have become. The counterfactual comparison separates a stable fate from an outcome in one environment. Comparison cells should be the same developmental stage and initially equivalent. If a cell fails to survive, its fate is unresolved. Staying muscle under one changed condition supports determination within the tested context.
 
 === layout: two-panels
 
-# *MyoD Activates A Muscle Gene Program*
+# How Do You Get From One Cell to Many?
 
 @left
 
-![MyoD activates muscle gene expression, contributing to muscle protein production and cell-cycle exit](assets/lect25c-develop_biology/develop25-myod-program.svg)
+![OpenStax diagrams show a zygote cleaving to two, four, eight, and sixteen cells and a blastula with an interior cavity.](assets/lect25c-develop_biology/develop25-openstax-43-24.png)
 
 @right
 
-- In the precursor, *myoD* and other muscle-specific genes are initially OFF. MyoD activates some of these genes.
-- Their mRNAs are translated into additional transcription factors, muscle proteins such as myosin, and proteins that block the cell cycle.
-- The myoblast joins a muscle fiber and becomes a differentiated cell.
+- *Cell division* increases cell number. In early cleavage, cells subdivide the existing zygote.
+- *Differentiation* specializes their structures and functions.
+- *Morphogenesis* shapes tissues and organs by changing how cells are arranged.
 
 @citation
 
-Original course artwork; see notes.
+[OpenStax, _Biology 2e_, section 43.6](https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development) (CC BY-NC-SA 4.0). Image reproduced unchanged. Access for free at openstax.org.
 
 @speaker-notes
 
-Follow the sequence across the figure: an early regulator is expressed, its protein activates other genes, and tissue-specific proteins accumulate. OpenStax section 16.4 covers transcription-factor regulation; section 43.7 covers differentiation through specific gene expression and signaling. This is a simplified example, not a complete account of muscle development. The sequence is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
-
-=== layout: one-panel
-
-# *Read A Cell Lineage Carefully*
-
-@body
-
-- Track one embryonic precursor and its descendants: they become myoblasts and later appear in skeletal muscle.
-- Does this lineage alone show the precursor was committed to a muscle fate?
-- Write *yes* or *no* and one evidence sentence (90 seconds).
-- Compare with a partner (2 minutes). Revise and mark what changed (45 seconds).
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Have each student write an initial answer before talking with a partner. Ask them to distinguish where the descendants ended up from evidence that their fate was fixed earlier. Keep the answer hidden until the next slide.
-
-=== layout: one-panel
-
-# *Feedback: Lineage Shows Ancestry And Outcome*
-
-@body
-
-- The lineage shows ancestry and outcome in this embryo.
-- By itself, it cannot show whether muscle fate was fixed earlier or could change with the environment.
-- Nearby signals may change a target cell's gene expression and fate.
-- Determination is commitment; differentiation involves specialized gene expression and proteins.
-- MyoD and muscle-specific proteins are evidence of the developing cell program.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Accept either initial answer when students distinguish observed lineage from commitment. If a student answered yes, ask what evidence would separate a fixed fate from an outcome in one environment. If a student answered no, point out that the lineage still tells us about ancestry and developmental outcome. OpenStax sections 43.7 and 16.4 support the cell-fate and gene-expression explanation, but do not establish maternal determinants.
+Point to an increase in cell number without an increase in overall size in the cleavage schematic. Compare with the lineage record: that record also names a specialization, a different kind of change. Gastrulation rearranges cells to establish germ layers. Organogenesis is the formation of organs, which can involve more than one layer.
 
 === layout: two-panels
 
-# *Pattern Formation*
+# Three Germ Layers, Many Cell Types
 
 @left
 
-- *Pattern formation* organizes tissues in space.
-- Body axes and neighboring cells provide positional cues.
-- For example, cells near the head (anterior) and tail (posterior) can receive different signals, express different genes, and form different structures.
-- This image identifies body axes on a bilateral vertebrate embryo.
+- In many animals, gastrulation establishes ectoderm, mesoderm, and endoderm.
+- Here are examples of specialized descendants from each layer.
+- A lining can come from one layer while other tissues in the same organ come from another.
 
 @right
 
-![A bilateral fish shows anterior, posterior, dorsal, ventral, left-right, and proximal-distal axes](assets/lect25c-develop_biology/develop25-openstax-43-30.jpg)
+![Example derivatives: ectoderm gives rise to neurons and epidermis; mesoderm to skeletal muscle and red blood cells; endoderm to intestinal and lung epithelium.](assets/lect25c-develop_biology/germ-layer-examples.drawn.svg)
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; NOAA.
+Original BIOL 301 diagram.
 
 @speaker-notes
 
-Trace the anterior-posterior, dorsal-ventral, left-right, and proximal-distal axes. The figure locates these axes on a bilateral vertebrate. Ask students how cells in different regions might receive distinct signals, express different genes, and form different structures. Section 43.7 covers axes, signaling, and differentiation; section 16.4 covers transcriptional regulation; section 27.2 supplies the anterior/posterior terms.
-
-=== layout: two-panels
-
-# *BIOL 356\: Developmental*
-
-@left
-
-- Explore basic principles and processes of embryology and development in selected invertebrates, vertebrates, and plants.
-- How might signals from neighboring cells help cells near an embryo's head and tail form different structures?
-
-@right
-
-![Neighboring signaling cells provide cues to neural progenitors, which adopt different gene-expression patterns](assets/lect25c-develop_biology/develop25-neural-pattern.svg)
-
-@citation
-
-Original diagram; concepts from OpenStax, Biology 2e, section 43.7 (CC BY-NC-SA 4.0).
-
-@speaker-notes
-
-These are archival course details: Fall 2024, CRN 11802; Saturday, 9:30am-12:00pm; remote over Zoom. They describe a past offering, not current registration information. Use the question to connect induction by nearby cells with positional cues and different outcomes along the embryo. Ask students to suggest a cue and a possible difference in gene expression or structure without assuming a specific pathway.
+Ask students to locate skeletal muscle and its layer. Point to the lung epithelium, the lining rather than a whole lung. The icons illustrate examples from developmental lineages. They are schematic and do not depict a single embryo or an observed lineage record.
 
 === layout: section
 
-# OpenStax Chapters 16 and 43 Summary
+# Where Do Cells Get Instructions?
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Prokaryotic Gene Expression Summary*
+# Inherit It From the Egg
 
-@body
+@left
 
-- Explain what an operon is and describe the roles of the operator, repressor, and corepressor.
-- Explain the advantage of grouping bacterial genes in an operon.
-- Compare repressible and inducible operons, and relate each type to the pathway it controls.
+![Two kinds of cytoplasmic determinants, unevenly distributed in an egg, are partitioned differently between daughter cells when it divides.](assets/lect25c-develop_biology/develop25-egg-determinants.svg)
 
-=== layout: one-panel
+@right
 
-# *Eukaryotic Gene Expression Summary*
+- The egg can have RNA or proteins concentrated in different parts of its cytoplasm.
+- After division, daughter cells with the same genome may inherit different amounts of these *cytoplasmic determinants*.
+- Those differences can influence which genes are expressed.
 
-@body
+@citation
 
-- Explain how DNA methylation and histone acetylation affect chromatin structure and transcription.
-- Define control elements and explain how they affect transcription.
-- Describe how promoters, enhancers, activators, and repressors regulate transcription.
-- Explain how transcription factors, mRNA processing, RNA interference, and post-translational processing regulate gene expression.
-
-=== layout: one-panel
-
-# *Developmental Biology*
-
-@body
-
-- A nearby cell sends a signal, and the target cell changes gene expression. What does this evidence support about developmental signaling?
+Original BIOL 301 diagram.
 
 @speaker-notes
 
-This pattern is consistent with induction, in which signals from nearby embryonic cells can change transcription in target cells. It may contribute to differentiation. The observation alone does not prove causation, identify the pathway, or show that every gene changes.
+Point to the nucleus in each cell and trace the two types of maternal molecules. Retrieval check: these molecules are present in the egg cytoplasm before division. Division distributes them. The diagram is one model of unequal inheritance, not a claim that all animal embryos use the same pattern.
+
+=== layout: two-panels
+
+# Receive It From a Neighbor
+
+@left
+
+![An inducer from one cell binds a receptor on a nearby cell, where a signal relay can change gene transcription.](assets/lect25c-develop_biology/develop25-induction-cascade.svg)
+
+@right
+
+- In *induction*, a signal from one embryonic cell or tissue influences how another develops.
+- In this example, a receptor and signal relay affect transcription in the responding cell.
+- Two cells can carry the same genes and receive different signals.
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+Ask which cell sends the message and where the response is measured. Connect the relay to changes in protein activity from Lecture 25B and the gene response to enhancers from Lecture 24C. The figure illustrates a nearby secreted signal. Induction can also involve contact, and a cell's capacity to respond matters.
+
+=== layout: two-panels
+
+# From MyoD to Muscle Proteins
+
+@left
+
+![MyoD activates muscle gene expression, contributing to muscle protein production and cell-cycle exit.](assets/lect25c-develop_biology/develop25-myod-program.svg)
+
+@right
+
+- Early precursor: the DNA includes the *myoD* gene and other skeletal-muscle genes.
+- MyoD protein is a transcription factor. It helps activate selected muscle genes with other regulators.
+- Differentiating myoblasts make muscle-specific proteins and can fuse into skeletal-muscle fibers.
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+MyoD provides a model to explain how the protein pattern in the lineage record could arise. The record itself did not measure MyoD or establish its role. Say 'helps activate' because other regulators and the cell state matter. Optional retrieval: equal MyoD abundance in two precursors is compatible with different transcription activity if its activity or regulatory partners differ.
+
+=== layout: section
+
+# Map the Body, Then Test the Signal
+
+=== layout: two-panels
+
+# Where Is That on a Fish?
+
+@left
+
+- *Anterior* is toward the head. *Posterior* is toward the tail.
+- *Dorsal* is toward the back. *Ventral* is toward the belly.
+- On the fin, *proximal* is toward the attachment. *Distal* is toward the tip.
+
+@right
+
+![Side and top views of an adult fish show the anterior-posterior, dorsal-ventral and left-right directions. Proximal and distal are shown from the pectoral fin base to the tip.](assets/lect25c-develop_biology/fish-axes.drawn.svg)
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+The fish is an adult model, with no scale implied. Left and right in the top view are the fish's own left and right, with the head pointing to page left. Students can orient the fin drawing verbally if they cannot point. The body-axis labels describe spatial relationships. They do not reveal how embryonic cells became different at those locations.
+
+=== layout: two-panels
+
+# What Would Show an Embryonic Signal?
+
+@left
+
+![A simplified embryo-tissue schematic shows neighboring cells providing cues to neural progenitors.](assets/lect25c-develop_biology/develop25-neural-pattern.svg)
+
+@right
+
+- The fish drawing locates directions. This embryo model proposes that neighbors influence cell fate.
+- If head-end and tail-end precursors develop differently, what would distinguish an effect of a signal from an effect of their starting cell states?
+
+Write one comparison (30 seconds).
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+Distinguish the two illustrations: the adult fish is a map. The embryonic schematic is a proposed explanatory model, not a measured head-to-tail gradient. Ask for a comparison of like cells at one stage with and without a proposed signal, or whether moving equivalent precursors changes their response. Tell students to pause before the feedback slide.
+
+=== layout: one-panel
+
+# Feedback: Positions Locate, Signals Act
+
+@body
+
+- Compare equivalent precursors with and without the proposed signal. Keep the other conditions the same.
+- If their gene expression and later fates change with the signal, that supports a role for the signal in patterning.
+- Measuring a difference across positions is a start. Changing a candidate cue helps test its effect.
+
+@speaker-notes
+
+Pattern formation organizes tissues in space. A body axis gives us terms to describe positions. Return to the early precursor: the lineage shows the result, and a comparison can test what produced the result. Recall the embryonic mouse-foot image from Lecture 16B Part 5: the tissue bridge was visible, and the signal initiating its removal was an open question.
+
+=== layout: one-panel
+
+# The Newt Embryo With Two Body Axes
+
+@body
+
+- Hilde Mangold and Hans Spemann tracked tissue from one newt embryo in a differently pigmented host embryo.
+- A second body axis formed. Host cells contributed to its neural tissue.
+- The host contribution showed that the introduced tissue had changed the developmental outcome of neighbors.
+
+@citation
+
+[Spemann and Mangold (1924), English translation](https://pubmed.ncbi.nlm.nih.gov/39079784/). [Gilbert, _Developmental Biology_, amphibian axis formation](https://www.ncbi.nlm.nih.gov/books/NBK10101/).
+
+@speaker-notes
+
+Ask why different pigmentation mattered: it distinguished donor descendants from host descendants. The finding supports induction. The exact signals and the full sequence of responses require other evidence. Compare with the lineage-only record, where there was no change of developmental environment and no comparison supporting a causal claim.
 
 === layout: bookend
 
@@ -446,14 +276,71 @@ This pattern is consistent with induction, in which signals from nearby embryoni
 
 @body
 
-- Cell division increases cell number; differentiation specializes cells; morphogenesis shapes tissues and organs.
-- Developmental information can come from uneven egg contents and signals from nearby cells.
-- Gene expression patterns can lead to different cell fates. MyoD illustrates sequential regulation in muscle development.
-- Body axes and nearby-cell signals provide positional information that helps organize tissues in space.
+- Division increases cell number, differentiation specializes cells, and morphogenesis arranges them into tissues.
+- Inherited molecules and outside signals can make cells with the same DNA express different genes.
+- Lineage records track descendants and outcomes. Comparisons across environments can test commitment.
+- Body axes locate tissues. Positional cues help explain how embryonic tissues form a pattern.
 
 @speaker-notes
 
-Optional one-minute summary response connecting to Lecture 25B: "Two precursors have the same amount of MyoD protein. Must they activate the same amount of muscle-gene transcription? Use the distinction from 25B to explain." Model reply: No. Equal protein amounts tell us about abundance, not activity. MyoD activity or its regulatory partners could differ and affect transcription. Several explanations are possible; the prompt does not identify a particular modification or mechanism.
+The optional study slides show the earlier MyoD stages, how mRNA localization can create polarity, and a human embryo photograph. Continue directly to THE END during the live lesson.
+
+=== layout: section
+
+# Study Reference: Developmental Evidence
+
+=== layout: two-panels
+
+# Before the Muscle Program Starts
+
+@left
+
+![In an early precursor illustration, myoD and other muscle genes are present and inactive.](assets/lect25c-develop_biology/develop25-myod-off.svg)
+
+@right
+
+![In the next illustrative stage, myoD is transcribed and translated while other muscle genes are inactive.](assets/lect25c-develop_biology/develop25-myod-commitment.svg)
+
+@citation
+
+Original BIOL 301 diagrams.
+
+@speaker-notes
+
+The panels show two stages of the course model before the expression of muscle-specific genes. Early MyoD expression is one molecular cue for this program. Whether a precursor is committed is a question about its response under a changed environment.
+
+=== layout: two-panels
+
+# Localized mRNA Can Create Polarity
+
+@left
+
+![Localized mRNAs are translated on one side of a cell, concentrating their protein products there.](assets/lect25c-develop_biology/develop25-mrna-polarity.svg)
+
+@right
+
+- A cell can concentrate an mRNA in one region of its cytoplasm.
+- Local translation can concentrate its protein product in that region and help give the cell functional polarity.
+
+@citation
+
+Original BIOL 301 diagram.
+
+=== layout: two-panels
+
+# Recognize Form in an Embryo
+
+@left
+
+![A human embryo is curled within surrounding tissue; the head and developing eye are visible.](assets/lect25c-develop_biology/develop25-openstax-43-29.jpg)
+
+@right
+
+The head region and developing eye are visible in this human embryo photograph. These structures reflect the combined effects of cell division, differentiation, and morphogenesis.
+
+@citation
+
+[Ed Uthman, photo](https://commons.wikimedia.org/wiki/File%3AHuman_Embryo_%287th_week_of_pregnancy%29_%28304334264%29.jpg) (CC BY 2.0), resized and recompressed in [OpenStax, _Biology 2e_, section 43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: theend
 

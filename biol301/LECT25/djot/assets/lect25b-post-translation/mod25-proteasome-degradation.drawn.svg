@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="878" height="422" viewBox="-5 9 878 422" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Substrate processing by the human 26S proteasome</title>
+<desc id="figure-desc">The 19S regulatory cap recognizes ubiquitin, releases the chain, and uses ATP to unfold and thread the substrate into the four-ring 20S core. The core cleaves it into short peptides. The released ubiquitin and the intact proteasome can be reused.</desc>
+<metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
+<g id="recognition-state">
+<text font-weight="700" x="157" y="39" font-size="28" fill="#043E62" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Recognize Tag</text>
+<g id="recognition-proteasome" transform="translate(81 155)">
+<g id="recognition-proteasome-20s-core">
+<g transform="translate(0 167)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 141)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 115)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 89)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M24 89 C24 70 154 70 154 89 C154 104 24 104 24 89 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 94 C62 115 67 143 72 163 L80 189 Q89 197 100 189 L107 161 C110 147 116 120 104 94 L98 78 H81 Z" fill="#662500" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 126 L89 133 78 138 M103 143 L92 148 102 155" fill="none" stroke="#FFD080" stroke-width="3.8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="recognition-proteasome-atpase-ring">
+<path d="M25 70 C25 39 153 39 153 70 V83 C143 101 36 101 25 83 Z" fill="#D78DF2" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 69 C24 49 154 49 153 69 C152 92 26 92 25 69 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 79 L42 89 M60 84 L60 94 M73 86 L73 96 M107 86 L107 96 M126 83 L126 93 M141 78 L142 88" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 70 C73 63 105 63 106 70 L103 91 C98 96 82 96 76 91 Z" fill="#460A5C" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="recognition-proteasome-regulatory-lid">
+<path d="M23 65 C19 56 27 46 32 42 C28 30 38 21 49 21 C54 11 68 7 79 13 C88 10 96 14 101 22 C115 18 128 24 129 36 C143 33 150 43 147 52 C155 59 150 71 141 73 C133 82 118 79 111 74 C105 70 103 58 97 55 C89 49 82 61 78 65 C74 73 62 79 53 73 C39 81 24 75 23 65 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 56 C49 62 61 60 66 50 C74 41 84 36 96 39 C107 37 116 47 117 55 C121 62 131 66 144 62 C148 62 148 69 140 71 C131 78 119 76 112 72 C104 64 104 56 98 53 C88 47 82 56 76 64 C72 72 64 76 53 71 C40 76 31 73 27 67 C27 63 31 60 36 56 Z" fill="#D78DF2" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 23 C46 33 51 43 61 47 M78 15 C72 22 73 30 76 33 M108 27 C102 34 105 42 111 47 M130 39 C127 47 131 52 140 54" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M146 150 C145 164 162 173 171 150 S188 147 183 163" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M146 150 C145 164 162 173 171 150 S188 147 183 163" fill="none" stroke="#84CDFA" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="folded-tagged-substrate" transform="translate(124 95) scale(0.74)">
+<path d="M11 45 C7 36 13 25 24 23 C28 9 47 5 60 12 C76 2 96 11 100 24 C111 17 132 24 133 31 C147 31 151 44 142 51 C146 64 131 75 119 75 C111 88 90 86 80 82 C65 87 51 81 44 77 C29 83 17 71 19 66 C8 62 6 52 11 45 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 47 C27 46 27 58 44 58 C56 65 71 61 85 66 C109 68 123 58 129 48 C135 49 140 45 145 42 C146 47 141 49 139 50 C144 63 129 72 117 73 C110 85 89 84 80 79 C66 84 51 78 44 74 C29 81 20 69 21 64 C13 60 9 54 16 47 Z" fill="#84CDFA" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 30 C37 24 43 24 51 30 M63 17 C76 19 85 24 85 36 M47 52 C59 42 69 42 80 47 S104 50 111 40" fill="none" stroke="#043E62" stroke-width="2.4" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M231 125 L240 119" fill="none" stroke="#344651" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="attached-tag" transform="translate(222.33 90.48)">
+<line x1="38.67" y1="15.52" x2="24.18" y2="5.58" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="59.67" y1="2.5199999999999996" x2="45.18" y2="-7.42" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="80.67" y1="-10.48" x2="66.18" y2="-20.42" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<g id="attached-tag-ub-1" transform="translate(0 0) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="attached-tag-ub-2" transform="translate(21 -13) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="attached-tag-ub-3" transform="translate(42 -26) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="attached-tag-ub-4" transform="translate(63 -39) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M101 196 H67 L57 212" fill="none" stroke="#344651" stroke-width="1.9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="9" y="232" font-size="21" fill="#460A5C" text-anchor="start" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">19S cap</text>
+<path d="M104 290 H62 L52 308" fill="none" stroke="#344651" stroke-width="1.9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="4" y="327" font-size="21" fill="#662500" text-anchor="start" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">20S core</text>
+</g>
+<line x1="251" y1="245" x2="312.0" y2="245.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 324 245 L 312 251 312 239 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="unfolding-state">
+<text font-weight="700" x="447" y="39" font-size="28" fill="#043E62" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Release Tag and Unfold</text>
+<g id="unfolding-proteasome" transform="translate(357 155)">
+<g id="unfolding-proteasome-20s-core">
+<g transform="translate(0 167)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 141)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 115)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 89)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M24 89 C24 70 154 70 154 89 C154 104 24 104 24 89 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 94 C62 115 67 143 72 163 L80 189 Q89 197 100 189 L107 161 C110 147 116 120 104 94 L98 78 H81 Z" fill="#662500" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 126 L89 133 78 138 M103 143 L92 148 102 155" fill="none" stroke="#FFD080" stroke-width="3.8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="unfolding-proteasome-atpase-ring">
+<path d="M25 70 C25 39 153 39 153 70 V83 C143 101 36 101 25 83 Z" fill="#D78DF2" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 69 C24 49 154 49 153 69 C152 92 26 92 25 69 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 79 L42 89 M60 84 L60 94 M73 86 L73 96 M107 86 L107 96 M126 83 L126 93 M141 78 L142 88" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 70 C73 63 105 63 106 70 L103 91 C98 96 82 96 76 91 Z" fill="#460A5C" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="unfolding-proteasome-regulatory-lid">
+<path d="M23 65 C19 56 27 46 32 42 C28 30 38 21 49 21 C54 11 68 7 79 13 C88 10 96 14 101 22 C115 18 128 24 129 36 C143 33 150 43 147 52 C155 59 150 71 141 73 C133 82 118 79 111 74 C105 70 103 58 97 55 C89 49 82 61 78 65 C74 73 62 79 53 73 C39 81 24 75 23 65 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 56 C49 62 61 60 66 50 C74 41 84 36 96 39 C107 37 116 47 117 55 C121 62 131 66 144 62 C148 62 148 69 140 71 C131 78 119 76 112 72 C104 64 104 56 98 53 C88 47 82 56 76 64 C72 72 64 76 53 71 C40 76 31 73 27 67 C27 63 31 60 36 56 Z" fill="#D78DF2" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 23 C46 33 51 43 61 47 M78 15 C72 22 73 30 76 33 M108 27 C102 34 105 42 111 47 M130 39 C127 47 131 52 140 54" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="partially-unfolded-substrate" transform="translate(388 103) scale(0.58)">
+<path d="M11 45 C7 36 13 25 24 23 C28 9 47 5 60 12 C76 2 96 11 100 24 C111 17 132 24 133 31 C147 31 151 44 142 51 C146 64 131 75 119 75 C111 88 90 86 80 82 C65 87 51 81 44 77 C29 83 17 71 19 66 C8 62 6 52 11 45 Z" fill="#CEEBFD" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 47 C27 46 27 58 44 58 C56 65 71 61 85 66 C109 68 123 58 129 48 C135 49 140 45 145 42 C146 47 141 49 139 50 C144 63 129 72 117 73 C110 85 89 84 80 79 C66 84 51 78 44 74 C29 81 20 69 21 64 C13 60 9 54 16 47 Z" fill="#84CDFA" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 30 C37 24 43 24 51 30 M63 17 C76 19 85 24 85 36 M47 52 C59 42 69 42 80 47 S104 50 111 40" fill="none" stroke="#043E62" stroke-width="2.4" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M454 135 C470 127 482 145 469 158 C454 172 443 188 450 204 C455 218 445 230 447 248 C448 261 451 267 447 280" fill="none" stroke="#344651" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M454 135 C470 127 482 145 469 158 C454 172 443 188 450 204 C455 218 445 230 447 248 C448 261 451 267 447 280" fill="none" stroke="#84CDFA" stroke-width="6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="released-tag" transform="translate(495 88)">
+<line x1="38.67" y1="15.52" x2="24.18" y2="5.58" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="59.67" y1="2.5199999999999996" x2="45.18" y2="-7.42" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="80.67" y1="-10.48" x2="66.18" y2="-20.42" stroke="#004D3E" stroke-width="2.6" stroke-linecap="round"/>
+<g id="released-tag-ub-1" transform="translate(0 0) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="released-tag-ub-2" transform="translate(21 -13) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="released-tag-ub-3" transform="translate(42 -26) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="released-tag-ub-4" transform="translate(63 -39) scale(0.31)">
+<path d="M8 53 C4 44 9 32 18 28 C17 18 28 13 36 15 C44 6 60 6 66 14 C75 13 87 14 89 26 C100 32 101 44 93 52 C98 62 89 74 77 74 C71 83 59 85 51 79 C38 85 29 77 25 69 C15 69 9 62 8 53 Z" fill="#CCFFF5" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 52 C23 62 37 54 48 62 C55 66 65 66 72 60 C83 61 87 51 93 48 C93 51 91 51 91 53 C96 63 87 72 76 72 C70 81 59 83 51 77 C39 83 30 76 26 67 C17 67 10 60 10 52 Z" fill="#BFE3DC" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 44 L30 28 L35 32 L26 43 L30 46 L17 51 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 43 L46 25 L42 23 L55 18 L55 32 L51 29 L41 47 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 19 L54 40 L59 42 L47 50 L47 37 L50 39 L57 17 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 47 L65 32 L61 31 L72 24 L74 38 L70 36 L65 49 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 30 L77 48 L81 49 L69 56 L69 42 L73 46 L77 28 Z" fill="#004D3E" stroke="none" stroke-width="2.5" opacity="0.69" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 53 C30 59 39 53 39 51 C38 48 34 55 37 59 C40 63 50 56 48 53 C43 50 43 60 48 62 C53 64 58 59 61 56" fill="none" stroke="#004D3E" stroke-width="3" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#344651" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 61 C82 66 79 77 70 79 C63 80 54 83 57 92" fill="none" stroke="#80FFE5" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M527 105 L536 115 L550 115" fill="none" stroke="#344651" stroke-width="1.8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="550" y="138" font-size="20" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Released</text>
+<text x="550" y="160" font-size="20" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">ubiquitin chain</text>
+<text x="443" y="390" font-size="21" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">ATP powers unfolding</text>
+</g>
+<line x1="550" y1="245" x2="611.0" y2="245.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 623 245 L 611 251 611 239 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="proteolysis-state">
+<text font-weight="700" x="750" y="39" font-size="28" fill="#043E62" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Cut into Peptides</text>
+<g id="proteolysis-proteasome" transform="translate(661 155)">
+<g id="proteolysis-proteasome-20s-core">
+<g transform="translate(0 167)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 141)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 115)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFD080" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FFAE80" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 89)"><path d="M24 0 Q34 -10 89 -10 Q141 -10 154 0 L154 22 Q140 33 89 33 Q36 33 24 22 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 -6 Q142 -7 152 1 L152 21 Q139 29 111 30 Q119 10 110 -6 Z" fill="#FF80BF" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 0 Q41 10 44 27 M65 2 L65 30 M129 2 Q134 14 130 28" fill="none" stroke="#662500" stroke-width="1.5" opacity="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M24 89 C24 70 154 70 154 89 C154 104 24 104 24 89 Z" fill="#FFCCE6" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 94 C62 115 67 143 72 163 L80 189 Q89 197 100 189 L107 161 C110 147 116 120 104 94 L98 78 H81 Z" fill="#662500" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 126 L89 133 78 138 M103 143 L92 148 102 155" fill="none" stroke="#FFD080" stroke-width="3.8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="proteolysis-proteasome-atpase-ring">
+<path d="M25 70 C25 39 153 39 153 70 V83 C143 101 36 101 25 83 Z" fill="#D78DF2" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 69 C24 49 154 49 153 69 C152 92 26 92 25 69 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 79 L42 89 M60 84 L60 94 M73 86 L73 96 M107 86 L107 96 M126 83 L126 93 M141 78 L142 88" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 70 C73 63 105 63 106 70 L103 91 C98 96 82 96 76 91 Z" fill="#460A5C" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="proteolysis-proteasome-regulatory-lid">
+<path d="M23 65 C19 56 27 46 32 42 C28 30 38 21 49 21 C54 11 68 7 79 13 C88 10 96 14 101 22 C115 18 128 24 129 36 C143 33 150 43 147 52 C155 59 150 71 141 73 C133 82 118 79 111 74 C105 70 103 58 97 55 C89 49 82 61 78 65 C74 73 62 79 53 73 C39 81 24 75 23 65 Z" fill="#EFD1FA" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 56 C49 62 61 60 66 50 C74 41 84 36 96 39 C107 37 116 47 117 55 C121 62 131 66 144 62 C148 62 148 69 140 71 C131 78 119 76 112 72 C104 64 104 56 98 53 C88 47 82 56 76 64 C72 72 64 76 53 71 C40 76 31 73 27 67 C27 63 31 60 36 56 Z" fill="#D78DF2" stroke="none" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 23 C46 33 51 43 61 47 M78 15 C72 22 73 30 76 33 M108 27 C102 34 105 42 111 47 M130 39 C127 47 131 52 140 54" fill="none" stroke="#460A5C" stroke-width="1.6" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M752 211 C745 230 754 248 750 264 C744 274 753 282 748 288" fill="none" stroke="#344651" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M752 211 C745 230 754 248 750 264 C744 274 753 282 748 288" fill="none" stroke="#84CDFA" stroke-width="6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M751 301 Q746 307 751 317" fill="none" stroke="#344651" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M751 301 Q746 307 751 317" fill="none" stroke="#84CDFA" stroke-width="6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 326 Q756 334 751 341" fill="none" stroke="#344651" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M752 326 Q756 334 751 341" fill="none" stroke="#84CDFA" stroke-width="6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M725 367 Q731 360 739 368 M744 380 Q755 390 763 378 M769 364 Q780 369 786 360" fill="none" stroke="#344651" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 367 Q731 360 739 368 M744 380 Q755 390 763 378 M769 364 Q780 369 786 360" fill="none" stroke="#84CDFA" stroke-width="6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="750" y="418" font-size="22" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Short peptides</text>
+</g>
+</svg>

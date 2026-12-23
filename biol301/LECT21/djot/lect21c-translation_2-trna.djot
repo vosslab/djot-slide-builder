@@ -26,9 +26,19 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
-=== layout: section
+=== layout: one-panel
 
-# tRNA Connects Codons to Amino Acids
+# Where Did the Phenylalanine Come From?
+
+@body
+
+In the 21B case, the mRNA reads **AUG | CUA | UAA**. The code predicts **Met-Leu**, yet the measured peptide was **Met-Phe**.
+
+At CUA, the ribosome meets a tRNA. Look for two parts of that molecule that matter to our result.
+
+@speaker-notes
+
+Carry forward the assigned frame. The observed peptide is a hypothetical teaching example. Ask students to consider what the tRNA can match and what it can bring before diagnosing this case.
 
 === layout: one-panel
 
@@ -43,45 +53,13 @@ Charged tRNAs pair with codons; linked amino acids form a polypeptide.
 @citation
 Course diagram.
 
-=== layout: two-panels
+=== layout: section
 
-# *Translation Outline*
-
-@left
-
-![A ribosome reads mRNA while tRNAs bring amino acids to a growing chain.](assets/lect21c-translation_2-trna/tr21-ribosome-translation.drawn.svg)
-
-@right
-
-- tRNA: [structure]{color=#FF33FF}; synthetase and charging; codon/anticodon
-- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
-- Translation stages: initiation; elongation; termination
-- Codon order sets the sequence; a stop codon ends translation.
-- Energy of translation
-
-@citation
-Course diagram.
+# Find the Two Working Ends
 
 === layout: two-panels
 
-# *Transfer RNA = tRNA*
-
-@left
-
-![A single RNA strand folds into paired stems and loops in the flattened cloverleaf model.](assets/lect21c-translation_2-trna/tr21-folding.drawn.svg)
-
-@right
-
-- A tRNA is a single RNA strand about 80 nucleotides long.
-- Base pairing folds the strand into a cloverleaf shape when flattened.
-- At the 3' end, the unpaired CCA tail ends in A, where the amino acid attaches.
-
-@citation
-Course diagram.
-
-=== layout: two-panels
-
-# Identify tRNA Cloverleaf Features
+# Find the Anticodon and the Attachment Site
 
 @left
 
@@ -100,9 +78,14 @@ Course diagram.
 @citation
 Course diagram.
 
+
+@speaker-notes
+
+Give 45 seconds to identify the two ends that have different jobs, then let students check the hydrogen bonds and loops. Solo: circle the unpaired three-base region at the acceptor end and underline the separate anticodon loop before checking the annotated figure.
+
 === layout: two-panels
 
-# tRNA Cloverleaf: Answer
+# Check the Two Working Ends
 
 @left
 
@@ -115,11 +98,32 @@ Course diagram.
 - The anticodon is in the loop opposite the acceptor stem.
 
 @citation
-Course diagram.
+BIOL 301 cloverleaf diagram, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 === layout: two-panels
 
-# *Structure and Function of Transfer RNA*
+# One tRNA, Two Ways to Draw It
+
+@left
+
+- tRNA twists and folds into a roughly [*L-shaped*]{underline=true} three-dimensional molecule.
+
+@right
+
+![Three-dimensional yeast tRNA(Phe), PDB 1EHZ.](assets/lect21c-translation_2-trna/tr21-pdb-free-front.webp)
+
+![Course-authored cloverleaf map of a tRNA molecule.](assets/lect21c-translation_2-trna/tr21-cloverleaf-answer.drawn.svg)
+
+@citation
+BIOL 301 rendering with Goodsell Oxillustrate from [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) (CC0 1.0 data). BIOL 301 cloverleaf diagram, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+The three-dimensional yeast tRNA(Phe) is PDB 1EHZ from the RCSB Protein Data Bank, with structure data dedicated under the CC0 1.0 Universal Public Domain Dedication; the view was rendered with Goodsell Oxillustrate. The cloverleaf is a course diagram licensed under the Creative Commons Attribution 4.0 International license.
+
+=== layout: two-panels
+
+# Match a Codon and Carry an Amino Acid
 
 @left
 
@@ -134,101 +138,9 @@ Course diagram.
 @citation
 Course diagram.
 
-=== layout: two-panels
+=== layout: subsection
 
-
-@left
-
-![The amino acid attaches to the terminal A of the tRNA 3-prime CCA tail.](assets/lect21c-translation_2-trna/tr21-cca-attachment.drawn.svg)
-
-@right
-
-- The CCA tail is the site of amino acid attachment; the amino acid links to terminal A.
-
-@citation
-Course diagram.
-
-=== layout: two-panels
-
-# *tRNA in 3D*
-
-@left
-
-- tRNA twists and folds into a roughly [*L-shaped*]{underline=true} three-dimensional molecule.
-
-@right
-
-![Three-dimensional yeast tRNA(Phe), PDB 1EHZ.](assets/lect21c-translation_2-trna/tr21-pdb-free-front.webp)
-
-![Course-authored cloverleaf map of a tRNA molecule.](assets/lect21c-translation_2-trna/tr21-cloverleaf-answer.drawn.svg)
-
-@citation
-RCSB PDB 1EHZ (CC0 1.0); course cloverleaf diagram (CC BY 4.0).
-
-@speaker-notes
-
-The three-dimensional yeast tRNA(Phe) is PDB 1EHZ from the RCSB Protein Data Bank, with structure data dedicated under the CC0 1.0 Universal Public Domain Dedication; the view was rendered with Goodsell Oxillustrate. The cloverleaf is a course diagram licensed under the Creative Commons Attribution 4.0 International license.
-
-=== layout: one-panel
-
-
-@body
-
-![The 5-prime UAU 3-prime mRNA codon pairs antiparallel with the 3-prime AUA 5-prime tRNA anticodon.](assets/lect21c-translation_2-trna/tr21-codon-anticodon.drawn.svg)
-
-Complementary bases pair antiparallel.
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# tRNA in Three Dimensions
-
-@body
-
-![Complementary rotated view of yeast tRNA(Phe), PDB 1EHZ.](assets/lect21c-translation_2-trna/tr21-pdb-free-side.webp)
-
-@citation
-RCSB PDB 1EHZ (CC0 1.0); rendered with Goodsell Oxillustrate.
-
-=== layout: two-panels
-
-# *Translation Outline*
-
-@left
-
-![A ribosome reads mRNA while tRNAs bring amino acids to a growing chain.](assets/lect21c-translation_2-trna/tr21-ribosome-translation.drawn.svg)
-
-@right
-
-- tRNA: structure; [synthetase and charging]{color=#FF33FF}; codon/anticodon
-- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
-- Translation stages: initiation; elongation; termination
-- Energy of translation
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# *tRNA Charging*
-
-@body
-
-- [*tRNA charging*]{underline=true} adds an amino acid to the tRNA's CCA tail. An uncharged tRNA cannot make protein.
-- [*tRNA synthetases*]{underline=true} are the true translators of the genetic code: they assign a particular amino acid to a specific tRNA.
-  - Synthetases recognize multiple tRNA features. Some use the anticodon; others rely on different identity features.
-
-=== layout: one-panel
-
-# *Stages of charging*
-
-@body
-
-- Recognition: synthetases identify tRNAs by reading multiple features. Some use the anticodon; others use different features. Recognition is not a separate stage in every model.
-- Activation: ATP activates the amino acid, forming aminoacyl-AMP and releasing pyrophosphate.
-- Transfer: the amino acid moves to the terminal A of the tRNA's 3' CCA tail, releasing AMP and forming charged tRNA.
+# Attach the Amino Acid Before Pairing
 
 === layout: two-panels
 
@@ -251,57 +163,144 @@ Course diagram.
 
 The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-UAU-3', which specifies tyrosine (Tyr) in the course codon chart. This tyrosyl-tRNA synthetase recognizes several tRNA features, including the anticodon. Other synthetases may recognize tRNAs without using the anticodon. Tyr-tRNA is the charged product: tyrosine attached to tRNA.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# ATP Powers Amino Acid Attachment
+# ATP Powers Attachment
 
-@body
+@left
 
 ![ATP activation forms aminoacyl-AMP and releases pyrophosphate.](assets/lect21c-translation_2-trna/tr21-charging-activation.drawn.svg)
 
-Amino acid + ATP -> aminoacyl-AMP + pyrophosphate (PP&#x1D62;).
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# Charged tRNA Is Released
-
-@body
+@right
 
 ![The amino acid transfers to the terminal A of tRNA CCA, releasing AMP.](assets/lect21c-translation_2-trna/tr21-charging-transfer.drawn.svg)
 
-The amino acid attaches to the terminal A of 3&prime; CCA. Transfer releases AMP; charged tRNA can leave the synthetase.
+@citation
+
+Original BIOL 301 diagrams.
+
+@speaker-notes
+
+Recognition depends on features of the tRNA and the amino acid. ATP activation forms aminoacyl-AMP and releases pyrophosphate. Transfer to the terminal A of the 3' CCA tail releases AMP. Keep those two reactions in sequence so Lecture 22 can account for ATP equivalents.
+
+=== layout: one-panel
+
+# Synthetase Editing Removes a Misattached Amino Acid
+
+@body
+
+![A synthetase editing site removes a misattached amino acid by hydrolysis and leaves tRNA intact.](assets/lect21c-translation_2-trna/tr21-editing-cycle.drawn.svg)
+
+Hydrolysis releases the amino acid and leaves tRNA intact.
 
 @citation
 Course diagram.
 
 === layout: one-panel
 
-
-# A tRNA Binds a Class I Synthetase
+# Which Check Failed?
 
 @body
 
-![PDB 1GAX shows tRNA(Val) bound to the class I enzyme valyl-tRNA synthetase.](assets/lect21c-translation_2-trna/tr21-pdb-class-i-editing.webp)
+In the 21B case, the ribosome accepts the tRNA shown below.
+
+{table-style=standard}
+| Item | Observation |
+| --- | --- |
+| mRNA Codon | 5&prime;-CUA-3&prime; (Leu in the standard code) |
+| tRNA Anticodon | 3&prime;-GAU-5&prime; |
+| Attached Amino Acid | Phenylalanine |
+
+Write the base pairs. Which check worked? Which amino acid enters the peptide?
+
+Work alone for 2 minutes. Compare for 2 minutes and revise or defend your answer. Working solo? Justify both decisions separately.
 
 @citation
-RCSB PDB 1GAX (CC0 1.0); rendered with Goodsell Oxillustrate.
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Leave the pairing outcome and name of the failed check for the next slide. Ask students to make two separate claims, one from the aligned bases and one from the cargo. Pause here in the recording.
 
 === layout: one-panel
 
-
-# Synthetase and tRNA Form a Large Interface
+# Feedback: Two Checks, Two Outcomes
 
 @body
 
-![The 1GAX complex shows tRNA(Val) contacting the larger valyl-tRNA synthetase molecule.](assets/lect21c-translation_2-trna/tr21-pdb-class-i-editing.webp)
-
-- This is one class I synthetase and tRNA complex.
+- **Pairing works.** 5&prime;-CUA-3&prime; pairs with 3&prime;-GAU-5&prime;.
+- **Charging failed.** The attached amino acid is phenylalanine. CUA specifies leucine in the standard code.
+- The accepted tRNA supplies its attached phenylalanine. This accounts for **Met-Phe**.
 
 @citation
-RCSB PDB 1GAX (CC0 1.0); rendered with Goodsell Oxillustrate.
+
+Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Ask what the data establish: a mismatch between specified and attached cargo. They do not distinguish misrecognition from failed editing, or establish how often the error occurs. Keep the conditional acceptance stated in the prompt.
+
+=== layout: subsection
+
+# Pairing Can Vary at One Position
+
+=== layout: one-panel
+
+# The Wobble Pair Connects Opposite Ends
+
+@body
+
+![Inosine at the anticodon 5-prime end pairs with the codon third base.](assets/lect21c-translation_2-trna/tr21-wobble-position.drawn.svg)
+
+The wobble pair joins anticodon base 1 with codon base 3.
+
+@citation
+Course diagram.
+
+=== layout: two-panels
+
+# Which Codons Can One tRNA Read?
+
+@left
+
+![At the wobble position, inosine pairs with A, U, or C.](assets/lect21c-translation_2-trna/tr21-inosine-pairing.drawn.svg)
+
+@right
+
+Anticodon **3&prime;-GCI-5&prime;**. Inosine (I) can pair with A, U, or C here.
+
+Keep the first two base pairs. Write all three mRNA codons 5&prime; to 3&prime;. Which base of the codon varies?
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+Give 45 seconds to write. Listen for anticodon 'third base' meaning the rightmost base in the written layout, which is the first position when read 5' to 3'. Point to the ends instead of relying on left and right.
+
+=== layout: two-panels
+
+# Feedback: The Third Codon Base Can Vary
+
+@left
+
+![One 3-prime GCI 5-prime anticodon recognizes CGA, CGU, or CGC.](assets/lect21c-translation_2-trna/tr21-inosine-codon-set.drawn.svg)
+
+@right
+
+The same tRNA can read **CGA, CGU, or CGC**. All three specify arginine in the standard code.
+
+Its 5&prime; inosine faces the codon's third base. The first two codon bases still pair with G and C at the other anticodon positions.
+
+@citation
+
+Original BIOL 301 diagram.
+
+=== layout: subsection
+
+# Study the Adaptor
 
 === layout: two-panels
 
@@ -322,169 +321,6 @@ Class II example. This is one complex, not a universal binding pose.
 @citation
 RCSB PDB 1GAX and 1ASY (CC0 1.0); rendered with Goodsell Oxillustrate.
 
-=== layout: two-panels
-
-
-@left
-
-![PDB 1GAX shows the class I valyl-tRNA synthetase CP1 editing domain near the bound tRNA 3-prime end.](assets/lect21c-translation_2-trna/tr21-pdb-class-i-editing.webp)
-
-@right
-
-- Some aminoacyl-tRNA synthetases can remove the wrong amino acid from a tRNA.
-
-@citation
-RCSB PDB 1GAX (CC0 1.0); rendered with Goodsell Oxillustrate.
-
-@speaker-notes
-
-PDB 1GAX includes the CP1 editing domain near tRNA's 3-prime end, but it does not show an incorrect amino acid being edited. The next slide shows the hydrolysis outcome. See [this review of aminoacyl-tRNA synthetase editing](https://pmc.ncbi.nlm.nih.gov/articles/PMC1765480/).
-
-=== layout: one-panel
-
-# Synthetase Editing Removes a Misattached Amino Acid
-
-@body
-
-![A synthetase editing site removes a misattached amino acid by hydrolysis and leaves tRNA intact.](assets/lect21c-translation_2-trna/tr21-editing-cycle.drawn.svg)
-
-Hydrolysis releases the amino acid and leaves tRNA intact.
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# *Accurate translation requires two steps*
-
-@body
-
-- [First\:]{color=#FF33FF} an *aminoacyl-tRNA synthetase* matches a tRNA with its amino acid.
-- [Second\:]{color=#FF33FF} the tRNA anticodon matches an mRNA codon.
-
-=== layout: one-panel
-
-# Commit: Pairing Is Not Charging
-
-@body
-
-{table-style=standard}
-| Item | Sequence or meaning |
-| --- | --- |
-| mRNA codon | 5'-CUA-3'; specifies leucine |
-| tRNA anticodon | 3'-GAU-5'; pairs with the codon |
-| Attached amino acid | Phenylalanine |
-
-Individual, 2 minutes: identify the failed check and predict the amino acid added. Compare for 2 minutes; revise or defend your answer in one sentence. Commit first.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Ask students to separate the anticodon's matching role from the amino-acid assignment during charging. The codon and anticodon are complementary, but the tRNA carries the wrong amino acid. Allow two minutes to write and two minutes to compare, then ask students to revise their explanation in one sentence.
-
-=== layout: one-panel
-
-# Feedback: Two Checks, Two Outcomes
-
-@body
-
-- The codon-anticodon pairing is correct: CUA pairs with the antiparallel anticodon GAU.
-- Charging failed: the tRNA carries phenylalanine, not leucine.
-- The ribosome checks codon-anticodon pairing; it does not identify the attached amino acid. This tRNA can therefore add phenylalanine at the CUA codon.
-- Accurate translation requires both checks to succeed.
-
-@citation
-
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-
-Ask which enzyme should correct the error. The matching synthetase should attach the correct amino acid during charging. Keep this answer separate from base pairing at the ribosome.
-
-=== layout: two-panels
-
-# *Translation Outline*
-
-@left
-
-![A ribosome reads mRNA while tRNAs bring amino acids to a growing chain.](assets/lect21c-translation_2-trna/tr21-ribosome-translation.drawn.svg)
-
-@right
-
-- tRNA: structure; synthetase and charging; [codon/anticodon]{color=#FF33FF}
-- Ribosome: crystallography; structural history; structure; eukaryotes vs. prokaryotes
-- Translation stages: initiation; elongation; termination
-- Energy of translation
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-
-@body
-
-![Complementary mRNA codon and tRNA anticodon pair antiparallel.](assets/lect21c-translation_2-trna/tr21-codon-anticodon.drawn.svg)
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# Inosine at the Wobble Position
-
-@body
-
-![Inosine (I) is hypoxanthine attached to ribose.](assets/lect21c-translation_2-trna/tr21-inosine-identity.drawn.svg)
-
-Inosine is hypoxanthine attached to ribose.
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# Inosine Can Pair with Three Bases
-
-@body
-
-![At the wobble position, inosine pairs with A, U, or C.](assets/lect21c-translation_2-trna/tr21-inosine-pairing.drawn.svg)
-
-At the wobble position, inosine can pair with A, U, or C.
-
-@citation
-Course diagram.
-
-=== layout: two-panels
-
-@left
-
-![One 3-prime GCI 5-prime anticodon recognizes CGA, CGU, or CGC.](assets/lect21c-translation_2-trna/tr21-inosine-codon-set.drawn.svg)
-
-@right
-
-- In the 3'-GCI-5' anticodon, inosine (I) is at the 5' end of the anticodon.
-- It can pair with A, U, or C at the codon's third base, so one tRNA can recognize CGA, CGU, or CGC.
-
-@citation
-Course diagram.
-
-=== layout: one-panel
-
-# The Wobble Pair Connects Opposite Ends
-
-@body
-
-![Inosine at the anticodon 5-prime end pairs with the codon third base.](assets/lect21c-translation_2-trna/tr21-wobble-position.drawn.svg)
-
-The wobble pair joins anticodon base 1 with codon base 3.
-
-@citation
-Course diagram.
-
 === layout: one-panel
 
 # Allowed Wobble Pairings
@@ -502,78 +338,15 @@ Course diagram.
 
 === layout: one-panel
 
-# Wobble Can Expand Codon Recognition
+# Practice and Reading
 
 @body
 
-{table-style=standard}
-| Recognized codons | Anticodon 5&prime; base | Codon 3&prime; base(s) | Pairing |
-| --- | --- | --- | --- |
-| One | C | G | C-G |
-| One | A | U | A-U |
-| Two | U | A or G | U-A or U-G |
-| Two | G | C or U | G-C or G-U |
-| Three | I | U, C, or A | I-U, I-C, or I-A |
+**Unit 3, page 47.** Compare two charged tRNAs that share an anticodon. Explain what follows from their cargo and what remains unknown about the enzyme.
 
-X and Y in the original generic examples denote complementary bases at the first two codon positions.
+**OpenStax 15.1 and 15.5.** The genetic code and the roles of tRNA and the ribosome.
 
-=== layout: four-panels
-
-# Standard Genetic Code (mRNA 5&prime; to 3&prime;)
-
-@top-left
-
-{table-style=standard padding="2pt 4pt"}
-| First 2 bases | 3&prime; U | 3&prime; C | 3&prime; A | 3&prime; G |
-| --- | --- | --- | --- | --- |
-| UU / UC | F / S | F / S | L / S | L / S |
-| UA / UG | Y / C | Y / C | * / * | * / W |
-
-@top-right
-
-{table-style=standard padding="2pt 4pt"}
-| First 2 bases | 3&prime; U | 3&prime; C | 3&prime; A | 3&prime; G |
-| --- | --- | --- | --- | --- |
-| CU / CC | L / P | L / P | L / P | L / P |
-| CA / CG | H / R | H / R | Q / R | Q / R |
-
-@bottom-left
-
-{table-style=standard padding="0pt"}
-| First 2 bases | 3&prime; U | 3&prime; C | 3&prime; A | 3&prime; G |
-| --- | --- | --- | --- | --- |
-| AU / AC | I / T | I / T | I / T | M* / T |
-| AA / AG | N / S | N / S | K / R | K / R |
-
-@bottom-right
-
-{table-style=standard padding="2pt 4pt"}
-| First 2 bases | 3&prime; U | 3&prime; C | 3&prime; A | 3&prime; G |
-| --- | --- | --- | --- | --- |
-| GU / GC | V / A | V / A | V / A | V / A |
-| GA / GG | D / G | D / G | E / G | E / G |
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Each slash-separated cell value follows the order of the first-two-base pairs in its row. Amino acids use standard one-letter codes; an asterisk means stop, and M* at AUG means methionine and the start codon.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- tRNA is an adaptor: its anticodon recognizes an mRNA codon, and its CCA tail carries an amino acid.
-- Aminoacyl-tRNA synthetases charge tRNAs with their corresponding amino acids.
-- Translation fidelity depends on both correct charging and correct codon-anticodon pairing.
+**Lecture 21B, Standard Genetic Code.** All 64 standard assignments.
 
 === layout: bookend
 

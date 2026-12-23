@@ -93,3 +93,7 @@
   and energy organelles/peroxisome, aligned with OpenStax sections 4.3 and 4.4. The ending uses the
   native `theend` layout. A text scan's summary-list warning reflects a retained coherent list,
   not a detached-label pile.
+
+## Recording evidence update (2026-12-23)
+
+07B source slide 4 is byte-identical (SHA-256 `85890c6caf0aac72cff9100a554cced360cca503e43320549acc281662a0dc43`) to Gerry Shaw's [Commons original](https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_antibody_to_actin_(green)_,_vimentin_(red)_and_DNA_(blue).jpg), CC BY-SA 3.0; no changes. 07C source slide 7 uses the illustration in [Biology 2e section 22.2](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea), CC BY-NC-SA 4.0. The local JPEG and current web rendition have the same 544 x 381 dimensions and matching composition; the JPEG was re-encoded. Exact earlier processing is not documented.

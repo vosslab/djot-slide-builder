@@ -12,6 +12,25 @@ color-theme: genetics
 
 ## February 16, 2027
 
+=== layout: one-panel
+
+# Where Did the Tracer Go?
+
+@body
+
+The same charged tracer starts above two model cell layers.
+
+| Report | Where the tracer traveled |
+| --- | --- |
+| A | Between the cells, past a failed seam |
+| B | From the surface of one cell into its cytoplasm |
+
+Which route crossed a plasma membrane? Point to the boundary or write its name.
+
+@speaker-notes
+
+Ask for a show of one or two fingers after 20 seconds of private thought. B crosses a plasma membrane. A is the between-cell route from the 07D junction case. Ask if B could be through lipid alone. Keep that guess open for the oxygen and sodium prediction. Remind students both cells can stay attached when the seam leaks.
+
 === layout: bookend
 
 # Learning Objectives
@@ -20,45 +39,11 @@ color-theme: genetics
 
 - Describe the fluid mosaic model and explain how phospholipid structure contributes to a selectively permeable membrane.
 - Compare membrane fluidity, phospholipid movement, and membrane protein structure and function.
-- Interpret membrane protein examples in cell recognition, signaling, and the CCR5/HIV case, including the ethical concerns raised by human embryo editing.
+- Use what crosses or binds to distinguish transport, signaling, and cell recognition.
 
 @citation
 
 OpenStax, _Biology 2e_, section 5.1.
-
-=== layout: section
-
-# OpenStax Chapter 5\: Structure of the Membrane
-
-=== layout: one-panel
-
-# *Overview\: Life At The Edge*
-
-@body
-
-- The plasma membrane separates a living cell from its surroundings.
-- The plasma membrane is *selectively permeable*: some substances cross more easily than others.
-
-=== layout: one-panel
-
-
-@body
-
-![OpenStax membrane diagram labels the phospholipid bilayer, cholesterol, integral and peripheral proteins, glycolipids, and glycoproteins](assets/lect09b-membranes_1/ch05_fig5_2_rId23.jpg)
-
-@citation
-
-Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Fluid Mosaic Membranes*
-
-@body
-
-- [*Phospholipids*]{color=red} are the most abundant lipids in the plasma membrane, but they are not its only components.
-- The [*fluid mosaic model*]{color=red} describes a fluid membrane with a mosaic of proteins embedded in the lipid bilayer.
-- Chemical analyses show that membranes contain both proteins and lipids.
 
 === layout: two-panels
 
@@ -70,7 +55,7 @@ Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 
 
 @citation
 
-Mariana Ruiz Villareal; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Modified from [Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Phospholipids_aqueous_solution_structures.svg) (public domain); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
 @right
 
@@ -93,7 +78,7 @@ For an intact bilayer without transport proteins, which molecule crosses the lip
 - A. A small, nonpolar oxygen molecule (O~2~)
 - B. A sodium ion (Na^+^)
 
-Write A or B and one reason (30 s). Compare with a partner (60 s). Revise or defend your choice (30 s).
+Write A or B and one reason (30 s). Compare with a partner or check your reason alone (60 s). Revise or defend your choice (30 s).
 
 @citation
 
@@ -101,21 +86,25 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Keep the comparison to movement through the lipid portion of an intact bilayer. Ask students to use charge and polarity to explain their choice; size alone does not predict passage. Collect revised choices before showing the feedback.
+Keep the comparison to movement through the lipid portion of an intact bilayer. Ask students to use charge and polarity to explain their choice; size alone does not predict passage. Collect revised choices before showing the feedback. Pause the recording here. If students choose only by size, ask what surrounds the sodium ion on the water side and what it would encounter in the center.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Feedback: The Bilayer's Hydrophobic Interior
 
-@body
+@left
 
 - *A. O~2~* is small and nonpolar, so it can cross the hydrophobic interior.
 - *B. Na^+^* is charged, so it does not readily cross without a suitable protein.
-- The bilayer's lipid portion is more permeable to O~2~ than Na^+^. This does not mean every polar molecule is completely blocked.
+- Other substances have different permeabilities.
+
+@right
+
+![Phospholipid heads face water on both sides. The tails line the hydrophobic interior.](repo:biol301/LECT04/djot/assets/lect04d-lipid/bilayer-course.drawn.svg)
 
 @speaker-notes
 
-Ask one pair why the heads and tails face different directions. Emphasize that the core's chemistry explains the contrast; the membrane is not an open hole. In 09C, we will use the same idea to explain osmosis and coupled transport.
+Trace the route through the center using the same cross-section as 04D. A freely diffusing oxygen molecule and a sodium ion meet the same hydrophobic core. Go back to the tracer reports. B crosses this boundary. A goes through a seam between cell membranes.
 
 === layout: stacked-panels
 
@@ -132,7 +121,113 @@ Original BIOL 301 course artwork.
 
 @bottom
 
-Frye and Edidin labeled proteins on mouse and human cells with different markers, fused the cells, and watched the hybrid cell. After one hour, the labels had mixed. At least some membrane proteins had moved sideways within the plasma membrane.
+At first, Frye and Edidin saw two labels on separate sides of one cell. Later, both labels were spread across the surface. At least some membrane proteins had moved sideways.
+
+@speaker-notes
+
+Show the two marker distributions before explaining them. Ask whether the colors move across the bilayer or along the surface. The figure follows positions along a continuous membrane. The observation supports lateral mobility of at least some proteins, which is the fluid part of the fluid mosaic model.
+
+=== layout: one-panel
+
+# Which Tails Pack More Tightly?
+
+@body
+
+![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/tail-packing.drawn.svg)
+
+@speaker-notes
+
+Ask students to compare the two tails. Which one leaves more room for neighboring phospholipids, and how could that affect fluidity?
+
+At the same temperature, kinked tails pack less tightly. Lipid composition affects membrane fluidity.
+
+=== layout: one-panel
+
+
+@body
+
+![Cholesterol molecules sit among phospholipid tails, with membrane fluidity effects that vary by temperature](assets/lect09b-membranes_1/cholesterol-fluidity.drawn.svg)
+
+=== layout: one-panel
+
+# Does the Molecule Cross?
+
+@body
+
+Both events start with a molecule outside a cell.
+
+| Report | Where the molecule ends up | Other observation |
+| --- | --- | --- |
+| A | Inside the cell | It passed through a membrane protein. |
+| B | Still outside the cell | It binds a receptor. The cell responds inside. |
+
+Match A and B to transport or signaling. Give the clue you used.
+
+=> appear
+*A: transport.* The molecule crosses. *B: signaling.* The receptor passes along information.
+
+@speaker-notes
+
+Give 30 seconds. Ask for the molecule's destination as well as the name of the protein's job. Show the next figure or go to the carbohydrate example. Use a label on the outside face as an example of information others can read without crossing the membrane.
+
+=== layout: one-panel
+
+# *Cell-Cell Recognition*
+
+@body
+
+- Cells recognize one another by binding to surface molecules, often carbohydrates, on the plasma membrane.
+- Membrane carbohydrates can be covalently bonded to lipids (*glycolipids*) or, more often, to proteins (*glycoproteins*).
+- These outer-surface carbohydrates vary among species, individuals, and cell types.
+
+@speaker-notes
+
+Use a carbohydrate label as a surface marker. Ask students to identify which side of a cell an external binding partner can contact. Bring this face back when sketching a vesicle in 09C.
+
+=== layout: two-panels
+
+# *Blood Types*
+
+@left
+
+![Four blood type panels compare A and B antigens on red cells and antibodies in plasma](assets/lect09b-membranes_1/abo-patterns.drawn.svg)
+
+@right
+
+The universal donor and receiver labels refer only to ABO antigens on packed red blood cells. Plasma antibodies and Rh factor also matter, so transfusions require compatibility testing.
+
+=== layout: reference
+
+# Study Reference
+
+@body
+
+Membrane images, protein shapes and review questions.
+
+@speaker-notes
+
+In class, jump to Key Takeaways. The following slides are available for study.
+
+=== layout: one-panel
+
+
+@body
+
+![OpenStax membrane diagram labels the phospholipid bilayer, cholesterol, integral and peripheral proteins, glycolipids, and glycoproteins](assets/lect09b-membranes_1/ch05_fig5_2_rId23.jpg)
+
+@citation
+
+Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Fluid Mosaic Membranes*
+
+@body
+
+- [*Phospholipids*]{color=red} are the most abundant lipids in the plasma membrane, but they are not its only components.
+- The [*fluid mosaic model*]{color=red} describes a fluid membrane with a mosaic of proteins embedded in the lipid bilayer.
+- Chemical analyses show that membranes contain both proteins and lipids.
 
 === layout: big-image
 
@@ -203,31 +298,6 @@ Sketch saturated and unsaturated tails. Mark which leaves more space.
 
 Expected sketch: the kinked unsaturated tail leaves more space, reducing tight packing and helping the membrane remain fluid.
 
-=== layout: one-panel
-
-
-@body
-
-![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/tail-packing.drawn.svg)
-
-@speaker-notes
-
-Ask students to compare the two tails. Which one leaves more room for neighboring phospholipids, and how could that affect fluidity?
-
-=== layout: one-panel
-
-
-@body
-
-![Cholesterol molecules sit among phospholipid tails, with membrane fluidity effects that vary by temperature](assets/lect09b-membranes_1/cholesterol-fluidity.drawn.svg)
-
-=== layout: one-panel
-
-
-@body
-
-![Amber polar heads face aqueous solution on both sides of a phospholipid bilayer; brown nonpolar tails meet in the hydrophobic center](assets/lect09b-membranes_1/bilayer-cross-section.drawn.svg)
-
 === layout: big-image
 
 @image
@@ -237,19 +307,6 @@ Ask students to compare the two tails. Which one leaves more room for neighborin
 @caption
 
 The small polar hydroxyl group sits near phospholipid heads; the rigid rings fit among fatty-acid tails.
-
-=== layout: section
-
-# OpenStax Chapter 5 Part 2\: Membrane Proteins
-
-=== layout: one-panel
-
-# *Membrane Proteins And Functions*
-
-@body
-
-- A membrane contains many kinds of proteins embedded in the fluid lipid bilayer.
-- These proteins carry out most of the membrane's specific functions.
 
 === layout: one-panel
 
@@ -369,18 +426,6 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 => appear
 [Answer\: D]{color=red}
-=== layout: two-panels
-
-# Transmembrane Alpha Helix
-
-@left
-
-![A single alpha helix crosses the bilayer from the extracellular side to the cytoplasmic side](assets/lect09b-membranes_1/single-helix.drawn.svg)
-
-@right
-
-The transmembrane alpha helix extends from an N-terminus outside the cell to a C-terminus in the cytoplasm.
-
 === layout: one-panel
 
 # *Multiple alpha helices span a membrane*
@@ -406,7 +451,7 @@ One polypeptide, several membrane crossings. Loops alternate between extracellul
 
 @citation
 
-PDB 1PRN, chain A; rendered with Goodsell oxillustrate. Structure data: CC0 1.0. [RCSB PDB 1PRN](https://www.rcsb.org/structure/1PRN).
+Course rendering of PDB 1PRN chain A (Kreusch and Schulz). Structure data: CC0 1.0. [RCSB PDB 1PRN](https://www.rcsb.org/structure/1PRN).
 
 === layout: one-panel
 
@@ -487,16 +532,6 @@ Acetylcholine opens the selective channel; Na^+^ moves through it down its elect
 - *Transport proteins* help hydrophilic substances cross the membrane.
 - Some transport proteins form hydrophilic channels that let particular molecules or ions pass through.
 
-=== layout: one-panel
-
-# *Cell-Cell Recognition*
-
-@body
-
-- Cells recognize one another by binding to surface molecules, often carbohydrates, on the plasma membrane.
-- Membrane carbohydrates can be covalently bonded to lipids (*glycolipids*) or, more often, to proteins (*glycoproteins*).
-- These outer-surface carbohydrates vary among species, individuals, and cell types.
-
 === layout: big-image
 
 @image
@@ -520,76 +555,6 @@ From left to right: cell-cell recognition (a green carbohydrate on one cell bind
 @body
 
 ![Four red blood cell diagrams show A and B surface antigens alongside matching plasma antibodies](assets/lect09b-membranes_1/abo-antigens.drawn.svg)
-
-=== layout: two-panels
-
-# *Blood Types*
-
-@left
-
-![Four blood type panels compare A and B antigens on red cells and antibodies in plasma](assets/lect09b-membranes_1/abo-patterns.drawn.svg)
-
-@right
-
-The universal donor and receiver labels refer only to ABO antigens on packed red blood cells. Plasma antibodies and Rh factor also matter, so transfusions require compatibility testing.
-
-=== layout: two-panels
-
-# HIV Entry And CCR5
-
-@left
-
-![Two panels show HIV contacting cell-surface receptors and viral contents moving into the cell](assets/lect09b-membranes_1/hiv-entry.drawn.svg)
-
-@right
-
-The figure shows HIV entry involving CD4 and CCR5. Lack of CCR5 can reduce susceptibility to some HIV strains, but editing the CCR5 gene does not establish HIV resistance.
-
-=== layout: one-panel
-
-# *CRISPR Babies?*
-
-@body
-
-- The CRISPR-baby scandal: what's next for human gene editing
-- He Jiankui said he aimed to mimic a naturally occurring CCR5 variant linked to lower susceptibility to some HIV strains.
-
-- [https\://www.nature.com/articles/d41586-019-00673-1](https://www.nature.com/articles/d41586-019-00673-1)
-
-=== layout: two-over-one-panels
-
-# *He Jiankui*
-
-@top-left
-
-![Original three-part illustration separates He Jiankui's 2018 claim, the unproven protection, and the ethical and legal outcome](assets/lect09b-membranes_1/he-jiankui-case.drawn.svg)
-
-@top-right
-
-In 2018, He Jiankui claimed embryo editing could lower HIV risk, but evidence did not establish protection. The work drew ethical condemnation; he was sentenced to prison and fined.
-
-@speaker-notes
-
-In December 2019, He was sentenced to three years in prison and fined 3 million yuan (about US$430,000). The work was announced publicly in November 2018; his research activities were suspended on November 29. He was fired as a professor in January 2019 and released from prison in April 2022. Keep his stated goal separate from the evidence: the edit did not establish HIV resistance.
-
-@bottom
-
-- [https\://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/](https://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/)
-
-=== layout: one-panel
-
-# *Timeline*
-
-@body
-
-- Mid-Oct 2018: CRISPR twins Lulu and Nana were born
-- Nov 2018: information released to the public
-- Nov 29, 2018: Jiankui's research activities were suspended
-- Jan 2019: Jiankui was fired as a professor
-- Dec 2019: Jiankui was sentenced to three years in prison
-- April 2022: Jiankui was released from prison
-
-- [https\://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/](https://www.technologyreview.com/2019/12/03/131752/chinas-crispr-babies-read-exclusive-excerpts-he-jiankui-paper/)
 
 === layout: section
 
@@ -690,10 +655,6 @@ What did Frye and Edidin's experiment show about membrane proteins?
 
 [Answer\: B]{color=red}
 
-=== layout: section
-
-# Summary
-
 === layout: bookend
 
 # Key Takeaways
@@ -703,13 +664,13 @@ What did Frye and Edidin's experiment show about membrane proteins?
 - Hydrophilic surfaces and a hydrophobic core make bilayers selectively permeable.
 - Lipids, temperature, and cholesterol affect membrane fluidity.
 - Membrane proteins transport, signal, recognize, join, and attach cells.
-- Surface recognition underlies ABO groups and HIV entry; receptor editing raises scientific, medical, and ethical questions.
+- Carbohydrates on the outer surface can act as recognition labels.
 
 Sketch O~2~ and Na^+^ paths through a bilayer.
 
 @speaker-notes
 
-Expected: O~2~ can pass through the lipid interior; Na^+^ needs a suitable transport protein. Receptor-gene editing requires evidence and careful oversight.
+Expected: O~2~ can pass through the lipid interior. Na^+^ needs a suitable transport protein. Close the live block here. Next, keep the boundary from the tracer case and ask how the gradient affects what crosses.
 
 === layout: theend
 

@@ -26,34 +26,112 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.1.
 
-=== layout: section
-
-# How Does a Leaf Turn Light Into Sugar?
-
-=== layout: big-image
-
-@image
-
-![OpenStax photoautotroph collage: fern, algal bloom, unicellular algae, hydrothermal vent community, and bacteria](assets/lect13b-photo1-intro/fig-8-2.jpg)
-
-@caption
-
-(a) Fern; (b) algal bloom; (c) unicellular algae; (d) hydrothermal vent community; (e) bacteria. Credits: (a) Steve Hillebrand/USFWS; (b) 'eutrophication&hypoxia'/Flickr; (c) NASA; (d) University of Washington/NOAA; (e) Mark Amend/UAF/NOAA.
-
-@citation
-
-OpenStax, _Biology 2e_, Fig. 8.2 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
 === layout: one-panel
 
-# *Overview*
+# How Does A Leaf Turn Light Into Sugar?
 
 @body
 
-- *Photosynthesis* is the process that converts solar energy into chemical energy
-- Directly or indirectly, photosynthesis nourishes almost the entire living world
-- Photosynthesis occurs in plants, algae, certain other protists, and some prokaryotes
-- These organisms feed not only themselves but also most of the living world
+6 CO~2~ + 6 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~
+
+- What supplies the carbon in sugar?
+- What supplies the energy?
+- What supplies the oxygen atoms in O~2~? Keep your prediction for after the break.
+
+@speaker-notes
+
+Give students 45 seconds to record each source before showing the fern. Light energy is an input, and the summary equation balances atoms. Both CO2 and water contain oxygen, so this equation alone cannot tell where the released gas gets its atoms.
+
+=== layout: two-panels
+
+# Who Captures Light?
+
+@left
+
+![Young green fern fronds unfurl against a dark woodland background](assets/lect13b-photo1-intro/refresh/fern.jpg)
+
+@right
+
+Which input gives a growing fern carbon atoms? Which input supplies its energy? Write two arrows (30 seconds).
+
+@citation
+
+Jon Houseman, [Fern frond](https://commons.wikimedia.org/wiki/File:Fern_frond.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons 1280 px rendition; resized.
+
+=== layout: two-panels
+
+# Who Else Captures Light?
+
+@left
+
+![Microscopic desmids and Batrachospermum against a dark background](assets/lect13b-photo1-intro/refresh/algae.jpg)
+
+@right
+
+Algae also capture light. They are a diverse group; this image shows microscopic examples.
+
+@citation
+
+KarlGaff, [Microscopic Algae](https://commons.wikimedia.org/wiki/File:Microscopic_Algae.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wikimedia Commons 1280 px rendition; resized.
+
+=== layout: two-panels
+
+# Photosynthetic Bacteria
+
+@left
+
+![Green filamentous Oscillatoria cyanobacteria under a microscope](assets/lect13b-photo1-intro/refresh/cyanobacteria.jpg)
+
+@right
+
+Cyanobacteria capture light energy. They are prokaryotes and carry out photosynthesis without chloroplasts.
+
+@citation
+
+Wiedehopf20, [Oscillatoria filaments](https://commons.wikimedia.org/wiki/File:Oscillatoria_filaments.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons 1280 px rendition; resized.
+
+=== layout: one-panel
+
+# Life Without Sunlight?
+
+@body
+
+Deep-sea hydrothermal vents receive no sunlight. Some vent microbes oxidize hydrogen sulfide and use the energy to build organic molecules from CO~2~.
+
+- What is the energy source for these microbes? How does it differ from a fern's?
+- Think alone (30 seconds), then compare with a partner (30 seconds).
+
+@citation
+
+[NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+
+=== layout: one-panel
+
+# Light Or Chemical Energy?
+
+@body
+
+- Fern: light provides the energy for photosynthesis.
+- These vent chemoautotrophs: energy comes from oxidizing an inorganic chemical such as hydrogen sulfide.
+- Both use an energy source to build organic molecules from CO~2~. The vent community also contains animals that consume organic matter.
+
+@citation
+
+[NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+
+=== layout: one-panel
+
+# Carbon Comes In. Energy Comes In.
+
+@body
+
+- CO~2~ supplies the carbon for carbohydrates.
+- Light supplies the energy for photosynthesis.
+- Water supplies matter. Which matter? Save the oxygen-atom question for 13D.
+
+@speaker-notes
+
+Have students compare their initial arrows with a partner for 60 seconds. Then have them label one arrow carbon and the other energy and revise as needed. Ask whether the same carbon source requires the same energy source, using the vent contrast.
 
 === layout: big-image
 
@@ -63,7 +141,7 @@ OpenStax, _Biology 2e_, Fig. 8.2 (CC BY-NC-SA 4.0). Access for free at openstax.
 
 @caption
 
-Leaf cutaway (schematic): palisade and spongy mesophyll sit between the epidermal layers; gases pass through a stoma.
+Start at a stoma. Trace CO~2~ toward the mesophyll. Where would you look for chloroplasts?
 
 @citation
 
@@ -91,25 +169,11 @@ The chloroplasts are directly visible inside the leaf cells. Source: https://com
 
 @image
 
-![OpenStax plant cell diagram labels cell wall, central vacuole, nucleus, chloroplasts, and other organelles](assets/lect13b-photo1-intro/fig-4-8-plant.png)
-
-@caption
-
-Find the chloroplasts, then connect their location to the leaf and chloroplast views.
-
-@citation
-
-OpenStax, _Biology 2e_, Fig. 4.8b (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: big-image
-
-@image
-
 ![Schematic zoom from leaf cross section to a mesophyll cell and chloroplast, where thylakoid stacks are shown](assets/lect13b-photo1-intro/leaf-to-chloroplast.drawn.svg)
 
 @caption
 
-Leaf cross section -> mesophyll cell -> chloroplast. This is a location schematic; sizes are not to scale.
+Leaf &#8594; mesophyll cell &#8594; chloroplast. Can you locate the thylakoid membrane and the stroma around it?
 
 @citation
 
@@ -126,6 +190,60 @@ Original course schematic by Codex.
 @citation
 
 OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Two Stages Of Photosynthesis
+
+@body
+
+{table-style=standard}
+| Trace | Where | What moves on? |
+| --- | --- | --- |
+| Light energy | Thylakoid membrane | Light reactions make ATP and NADPH. |
+| Electrons | Thylakoid membrane to stroma | NADPH carries reducing power. |
+| Carbon from CO~2~ | Stroma | The Calvin cycle uses ATP and NADPH to make G3P. |
+
+How would a chloroplast use up its ATP and NADPH if the light reactions stopped?
+
+@speaker-notes
+
+Ask students to point to the thylakoid membrane and the surrounding stroma in Figure 8.6. The Calvin cycle can use the carriers already present, but sustained photosynthesis requires replenishment. Keep the source of released oxygen open until 13D's tracer evidence.
+
+=== layout: one-panel
+
+
+# What Comes Back From The Calvin Cycle?
+
+@body
+
+![Photosynthesis stage 4](assets/lect13b-photo1-intro/photosynthesis-stage-4.drawn.svg)
+
+@speaker-notes
+
+Trace returning carriers (NADP+ and ADP + Pi) from the Calvin cycle to the light reactions, and trace CO~2~ carbon into G3P. Matter moves through the pathway; light energy is transferred into chemical energy carried by ATP and NADPH.
+
+=== layout: section
+
+# Study The Leaf And Chloroplast
+
+@speaker-notes
+
+These diagrams and micrographs support practice p. 24. In class, advance to Key Takeaways after the two-stage tracing. For study, compare the labeled model with the TEM and follow the four-stage sequence using the captions.
+
+=== layout: big-image
+
+@image
+
+![OpenStax plant cell diagram labels cell wall, central vacuole, nucleus, chloroplasts, and other organelles](assets/lect13b-photo1-intro/fig-4-8-plant.png)
+
+@caption
+
+Find the chloroplasts, then connect their location to the leaf and chloroplast views.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 4.8b (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -145,20 +263,6 @@ Original course schematic by Codex.
 
 @image
 
-![Transmission electron micrograph of an Anemone leaf chloroplast shows grana and thylakoid membranes, with a 500 nm scale bar](assets/lect13b-photo1-intro/chloroplast-tem.png)
-
-@caption
-
-Find a granum and use the 500 nm scale bar to judge its size.
-
-@citation
-
-and3k & caper437, _Anemone chloroplast TEM_ (CC BY-SA 3.0).
-
-=== layout: big-image
-
-@image
-
 ![OpenStax chloroplast model beside a real Anemone leaf chloroplast micrograph](assets/lect13b-photo1-intro/chloroplast-model-and-tem.png)
 
 @caption
@@ -172,81 +276,6 @@ OpenStax Fig. 8.6 (CC BY-NC-SA 4.0); TEM: and3k & caper437 (CC BY-SA 3.0). Acces
 @speaker-notes
 
 The replacement is a micrograph; it keeps the scale bar and shows real chloroplast ultrastructure.
-
-=== layout: section
-
-# Photosynthesis Equation
-
-=== layout: section
-
-# Cellular Respiration Equation
-
-=== layout: one-panel
-@body
-
-- The full photosynthesis equation is\:
-
-- 6 CO~2~ + 12 H~2~O + Light energy
-  - &#8594;  C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
-
-@speaker-notes
-
-The equation is the full photosynthesis equation, including water on both sides. The following atom-count diagram shows the reactant/product relationships.
-
-=== layout: one-panel
-@body
-
-6 CO~2~ + 12 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
-
-Mark each input as reduced, oxidized, or neither. Then identify sugar's carbon source and energy source.
-
-{table-style=standard}
-| Input | Redox? | Carbon source? | Energy source? |
-| --- | --- | --- | --- |
-| CO~2~ | ? | ? | ? |
-| H~2~O | ? | ? | ? |
-| Light | Neither | No | ? |
-
-Work for 90 seconds. Compare for 60 seconds; revise in ink for 30 seconds.
-
-@speaker-notes
-
-Ask students to compare the complete reactants and products. The next atom-count diagram tracks where the atoms go. Have everyone fill in the table before discussion; accept paper or typed notes. After partners compare, ask students to mark any revisions in ink. Emphasize the difference between matter entering sugar and energy transferred into sugar. The equation's order alone does not answer those questions.
-
-=== layout: one-panel
-@body
-
-6 CO~2~ + 6 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~
-
-As photosynthesis builds sugar, CO~2~ is reduced and H~2~O is oxidized to O~2~. Sugar's carbon atoms come from CO~2~; light supplies the energy stored in its chemical bonds.
-
-@speaker-notes
-
-Carbon in CO~2~ gains electrons as it becomes part of sugar; water loses electrons as it forms O~2~. This net equation omits the water shown on both sides of the full equation. Ask students to revise or annotate their first answer using the atom tracking.
-
-=== layout: one-panel
-
-# Two Stages of Photosynthesis
-
-@body
-
-- Photosynthesis consists of\:
-  - *Light reactions* (the _photo_ part)
-  - *Calvin cycle* (the _synthesis_ part)
-
-=== layout: big-image
-
-@image
-
-![Chloroplast cutaway labels the outer and inner membranes, intermembrane space, stroma, thylakoid stacks, and thylakoid lumen](assets/lect13b-photo1-intro/openstax-8-6-chloroplast.png)
-
-@caption
-
-Light reactions in thylakoids split H~2~O, release O~2~, reduce NADP^+^ to NADPH, and generate ATP from ADP by photophosphorylation. Stroma lamellae connect thylakoid stacks.
-
-@citation
-
-OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -275,29 +304,6 @@ Electrons flow from PSII through cytochrome b&#x2086;f to PSI and NADP&#x207A; r
 @citation
 
 Rao, Ryan, Tag, Fletcher & Hawkins, Texas A&M; OpenStax (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Calvin Cycle*
-
-@body
-
-- The Calvin cycle (in the stroma) forms sugar from CO~2~, using ATP and NADPH
-- The Calvin cycle begins with *carbon fixation*, incorporating CO~2~ into organic molecules
-
-=== layout: big-image
-
-@image
-
-![Chloroplast cutaway labels the outer and inner membranes, intermembrane space, stroma, thylakoid stacks, and thylakoid lumen](assets/lect13b-photo1-intro/openstax-8-6-chloroplast.png)
-
-@caption
-
-The chloroplast diagram locates carbon fixation in the stroma; stroma lamellae connect thylakoid stacks.
-
-@citation
-
-OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -351,28 +357,13 @@ Where does CO~2~ enter? Which products do the light reactions send to the Calvin
 
 Keep stage locations clear: light reactions at the thylakoid membrane; Calvin cycle in the stroma. CO~2~ supplies the carbon atoms in sugar; light supplies energy, not matter. Ask students to trace CO~2~ into the cycle and ATP/NADPH from the light reactions.
 
-=== layout: one-panel
-
-
-@body
-
-![Photosynthesis stage 4](assets/lect13b-photo1-intro/photosynthesis-stage-4.drawn.svg)
-
-@speaker-notes
-
-Trace returning carriers (NADP+ and ADP + Pi) from the Calvin cycle to the light reactions, and trace CO~2~ carbon into G3P. Matter moves through the pathway; light energy is transferred into chemical energy carried by ATP and NADPH.
-
-=== layout: section
-
-# Summary
-
 === layout: bookend
 
 # Key Takeaways
 
 @body
 
-- Photosynthesis stores light energy in carbohydrate bonds. The carbon in sugar comes from CO~2~.
+- Photosynthesis transfers light energy into chemical energy in carbohydrates. The carbon in sugar comes from CO~2~.
 - In plants, photosynthesis occurs in chloroplasts, with light reactions in thylakoids and the Calvin cycle in the stroma.
 - The light reactions supply ATP and NADPH; the Calvin cycle uses them to build sugar from CO~2~.
 

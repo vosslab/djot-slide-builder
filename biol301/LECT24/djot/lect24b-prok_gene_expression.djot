@@ -26,6 +26,41 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, sections 16.1 and 16.2.
 
+=== layout: one-panel
+
+# *Use Output as Evidence*
+
+@body
+
+An abstract operon has these relative transcription outputs:
+
+{table-style=standard}
+| Signal P | Output |
+| --- | --- |
+| Absent | 8 units |
+| Present | 1 unit |
+
+- Which pattern fits? A) P is associated with an increase. B) P is associated with a decrease.
+- Write and keep a claim plus one evidence sentence (1 min). Compare with a partner or check alone, then revise or defend (1 min).
+
+@speaker-notes
+
+Treat "relative output" as a model measure, not the name of an assay. Ask students to use both conditions as evidence. The pattern fits claim B, but these data do not show direct binding; the molecule's role is an interpretation.
+
+=== layout: one-panel
+
+# *Feedback: A Corepressor Pattern*
+
+@body
+
+- Pattern B fits: transcription is higher without P and lower when P is present, so P is associated with turning the operon down.
+- This is the pattern of a repressible operon, like *_trp_* when tryptophan acts as a corepressor.
+- The outputs alone do not establish direct binding or a mechanism.
+
+@speaker-notes
+
+Ask students to compare the high and low outputs before naming the mechanism. A molecule that changes transcription is not always an inducer: an inducer and a corepressor have opposite effects on repressor activity.
+
 === layout: section
 
 # Part 1: Prokaryotic Gene Expression
@@ -82,7 +117,7 @@ Isoleucine binds the first enzyme and slows the pathway. Has enzyme activity or 
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Rao, Ryan, Tag, Hawkins, and Fletcher, Texas A&M University; [OpenStax 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes), CC BY-NC-SA 4.0.
 
 @speaker-notes
 
@@ -97,22 +132,11 @@ Recall Chapter 6: which part of the pathway responds first to isoleucine? Isoleu
 
 @body
 
-![An operon with a promoter, operator, and three coordinated genes](assets/lect24b-prok_gene_expression/regul24-operon-overview.drawn.svg)
+![RNA polymerase contacts a promoter upstream of an operator and three genes. One mRNA spans the three genes.](assets/lect24b-prok_gene_expression/regul24-operon-overview-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+One promoter initiates transcription of three genes into a single mRNA.
 
-
-=== layout: one-panel
-
-
-@body
-
-![OpenStax diagram of feedback inhibition in the isoleucine pathway](assets/lect24b-prok_gene_expression/feedback-inhibition-openstax-6-21.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -121,7 +145,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @body
 
 - A single [on-off switch]{underline=true} can coordinate a cluster of functionally related genes.
-- This regulatory switch is a DNA segment called the *operator*, usually within the promoter.
+- An *operator* is a DNA segment near the promoter where a repressor binds.
 - An *operon* includes the operator, promoter, and the genes they control.
 
 === layout: section
@@ -152,7 +176,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, _Biology 2e_, section 16.2 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+[OpenStax, _Biology 2e_, section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -169,41 +193,6 @@ Compare the conditions named in the figure captions. Tryptophan is the corepress
 - Other molecules can change whether the repressor is active or inactive.
 - A [*corepressor*]{underline=true} works with a repressor to switch an operon off.
 
-=== layout: one-panel
-
-# *Use Output as Evidence*
-
-@body
-
-An abstract operon has these relative transcription outputs:
-
-{table-style=standard}
-| Signal P | Output |
-| --- | --- |
-| Absent | 8 units |
-| Present | 1 unit |
-
-- Which claim fits? A) P induces transcription; the operon is usually off. B) P acts as a corepressor; the operon is usually on.
-- Write and keep a claim plus one evidence sentence (1 min). Compare with a partner, then revise or defend (1 min).
-
-@speaker-notes
-
-Treat "relative output" as a model measure, not the name of an assay. Ask students to use both conditions as evidence. The pattern fits claim B, but these data do not show direct binding; the molecule's role is an interpretation.
-
-=== layout: one-panel
-
-# *Feedback: A Corepressor Pattern*
-
-@body
-
-- Claim B fits: transcription is higher without P and lower when P is present, so P is associated with turning the operon down.
-- This is the pattern of a repressible operon, like *_trp_* when tryptophan acts as a corepressor.
-- The relative outputs show a relationship; the mechanism comes from the regulatory model and additional evidence.
-
-@speaker-notes
-
-Ask students to compare the high and low outputs before naming the mechanism. A molecule that changes transcription is not always an inducer: an inducer and a corepressor have opposite effects on repressor activity.
-
 === layout: section
 
 # Active _trp_ operon: corepressor absent; repressor not bound
@@ -213,10 +202,10 @@ Ask students to compare the high and low outputs before naming the mechanism. A 
 
 @body
 
-![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/regul24-trp-active.drawn.svg)
+![RNA polymerase contacts the trp promoter. The Trp repressor is free, and mRNA spans trpE, trpD, trpC, trpB and trpA.](assets/lect24b-prok_gene_expression/regul24-trp-active-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When tryptophan is scarce, the operator stays clear and transcription can proceed.
 
 === layout: section
 
@@ -227,20 +216,10 @@ Arrows show transcription direction; bars show relative output.
 
 @body
 
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
+![Tryptophan is attached to the Trp repressor, whose feet contact the operator. RNA polymerase sits away from the DNA.](assets/lect24b-prok_gene_expression/regul24-trp-repressed-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
-
-=== layout: one-panel
-
-
-@body
-
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
-
-
-Arrows show transcription direction; bars show relative output.
+Tryptophan helps the repressor bind the operator and suppress transcription.
 
 === layout: two-panels
 
@@ -248,7 +227,7 @@ Arrows show transcription direction; bars show relative output.
 
 @left
 
-![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/regul24-trp-prediction.drawn.svg)
+![A DNA map labels the promoter, operator and five trp genes. A separate key identifies RNA polymerase and the Trp repressor.](assets/lect24b-prok_gene_expression/regul24-trp-prediction-2026.drawn.svg)
 
 
 Binding states and transcription output are left unspecified for the question.
@@ -274,7 +253,7 @@ Transcription begins when polymerase binds the promoter while the repressor is i
 
 @left
 
-![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/regul24-trp-prediction.drawn.svg)
+![A DNA map labels the promoter, operator and five trp genes. A separate key identifies RNA polymerase and the Trp repressor.](assets/lect24b-prok_gene_expression/regul24-trp-prediction-2026.drawn.svg)
 
 
 Binding states and transcription output are left unspecified for the question.
@@ -361,7 +340,7 @@ Beta-galactosidase breaks the link between galactose and glucose.
 
 @citation
 
-OpenStax, _Biology 2e_, section 16.2 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+[OpenStax, _Biology 2e_, section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -377,10 +356,10 @@ Keep the repressor and activator effects distinct. Allolactose removes the repre
 
 @body
 
-![Lactose absent; active repressor blocks lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+![The Lac repressor contacts the operator, and RNA polymerase sits away from the DNA.](assets/lect24b-prok_gene_expression/regul24-lac-off-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When lactose is scarce, the repressor occupies the operator and suppresses transcription.
 
 === layout: one-panel
 
@@ -391,30 +370,30 @@ Arrows show transcription direction; bars show relative output.
 
 @citation
 
-Rich0, lac repressor bound to DNA (CC BY-SA 3.0). Wikimedia Commons.
+Rich0, [lac repressor bound to DNA](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); unchanged.
 
 === layout: section
 
-# Active [_lac_]{underline=true} operon: inducer is present; repressor [*cannot*]{underline=true} bind the operator
+# Allolactose reduces repressor binding, allowing lac transcription
 
 === layout: one-panel
 
 
 @body
 
-![Lactose present; the lac repressor is inactive](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
+![Allolactose is bound to the Lac repressor away from the operator. RNA polymerase contacts the promoter, and a possible transcript spans lacZ, lacY and lacA.](assets/lect24b-prok_gene_expression/regul24-lac-on-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+Allolactose frees the operator so transcription can proceed.
 
 === layout: two-panels
 
 @left
 
-![The lac repressor bound to the operator blocks transcription in this model state](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+![The Lac repressor contacts the operator, and RNA polymerase sits away from the DNA.](assets/lect24b-prok_gene_expression/regul24-lac-off-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+The repressor occupies the operator in this starting state.
 
 @right
 
@@ -436,7 +415,7 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 - A) irreversible binding of the repressor to the promoter
 - B) reduced transcription of the operon's genes
-- C) continuous transcription of the operon's genes
+- C) transcription is no longer blocked by that repressor
 
 @answer
 
@@ -461,26 +440,26 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 - Catabolite activator protein (CAP) activates transcription by positive control.
 - When glucose is scarce, cyclic AMP activates CAP.
-- CAP binds the *_lac_* promoter and increases RNA polymerase affinity.
-- When glucose rises, CAP detaches and transcription returns to its usual rate.
+- CAP-cAMP binds upstream of the *_lac_* promoter and helps recruit RNA polymerase.
+- When glucose is abundant, CAP leaves its site. With lactose available, transcription returns to a low basal level.
 
 === layout: one-panel
 
 @body
 
-![CAP activates lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong.drawn.svg)
+![CAP with cAMP occupies the upstream CAP site. The Lac repressor is clear of the operator. Three full-length mRNA strands indicate stronger transcription.](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When lactose is available and glucose is scarce, CAP-cAMP helps recruit RNA polymerase and transcription is strong.
 
 === layout: one-panel
 
 @body
 
-![Lactose present and glucose present](assets/lect24b-prok_gene_expression/regul24-lac-basal.drawn.svg)
+![The Lac repressor is clear of the operator and CAP is off its upstream site. One full-length mRNA strand indicates lower transcription.](assets/lect24b-prok_gene_expression/regul24-lac-basal-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When both lactose and glucose are available, the operator is clear but CAP is off DNA, so transcription stays low.
 
 
 === layout: one-panel
@@ -488,10 +467,10 @@ Arrows show transcription direction; bars show relative output.
 
 @body
 
-![Lactose present; the lac operon genes are transcribed](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
+![Allolactose is bound to the Lac repressor away from the operator. RNA polymerase contacts the promoter, and a possible transcript spans lacZ, lacY and lacA.](assets/lect24b-prok_gene_expression/regul24-lac-on-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+Allolactose frees the operator so transcription can proceed.
 
 === layout: one-panel
 
@@ -510,19 +489,19 @@ Arrows show transcription direction; bars show relative output.
 
 @body
 
-![Four glucose and lactose conditions with repressor and CAP-cAMP binding cues; transcription output is left for students to infer](assets/lect24b-prok_gene_expression/regul24-lac-cues.drawn.svg)
+![Columns show low and high lactose. Rows show high and low glucose. The repressor touches the operator only in the low-lactose column. CAP touches its site with cAMP only in the low-glucose row.](assets/lect24b-prok_gene_expression/regul24-lac-cues-2026.drawn.svg)
 
 
-Allolactose changes repressor binding; glucose availability changes CAP-cAMP binding. Predict the resulting transcription level.
+Compare CAP and repressor binding across the four conditions. Predict the transcription level.
 
 === layout: two-panels
 
 @left
 
-![The four glucose and lactose regulatory-cue states provide evidence for predicting transcription strength](assets/lect24b-prok_gene_expression/regul24-lac-cues.drawn.svg)
+![Columns show low and high lactose. Rows show high and low glucose. The repressor touches the operator only in the low-lactose column. CAP touches its site with cAMP only in the low-glucose row.](assets/lect24b-prok_gene_expression/regul24-lac-cues-2026.drawn.svg)
 
 
-Allolactose changes repressor binding; glucose availability changes CAP-cAMP binding. Predict the resulting transcription level.
+Compare CAP and repressor binding across the four conditions. Predict the transcription level.
 
 @right
 
@@ -539,57 +518,42 @@ Allolactose changes repressor binding; glucose availability changes CAP-cAMP bin
 
 # Importance of _lac_&#160;operon in molecular biology
 
-=== layout: two-panels
-
-# *X-gal*
-
-@left
-
-![A molecular structure diagram shows X-gal with a sugar ring linked to a halogen-substituted indole](assets/lect24b-prok_gene_expression/regul24-xgal-structure.svg)
-
-@citation
-
-NEUROtiker, X-Gal structural formula (public domain). Wikimedia Commons.
-
-@right
-
-- X-gal (bromo-chloro-indolyl-galactopyranoside) consists of galactose linked to a substituted indole
-- It is hydrolyzed by the lacZ (&#946;-Galactosidase) enzyme.
-- Used in blue-white screens to confirm the expression of a gene clone.
-
-=== layout: one-panel
-
-# A color change reports &beta;-galactosidase activity
-
-@body
-
-![A reaction overview shows beta-galactosidase activity leading to an insoluble blue product](assets/lect24b-prok_gene_expression/regul24-xgal-reaction.drawn.svg)
-
-
-Beta-galactosidase cleaves X-Gal; the reaction ultimately produces an insoluble blue compound.
-
 === layout: one-panel
 
 
 @body
 
-![Photograph of a plate with blue and white bacterial colonies](assets/lect24b-prok_gene_expression/regul24-ecoli-colonies.jpg)
+![Photograph of a plate with blue and white bacterial colonies](assets/lect24b-prok_gene_expression/regul24-ecoli-colonies-commons-original.jpg)
 
 @citation
 
-Stefan Walkowski (Navaho), Blue-white test (CC BY-SA 4.0). Wikimedia Commons.
+Stefan Walkowski (Navaho), [Blue-white test](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); unchanged.
+
+=== layout: one-panel
+
+# What Does the Blue Color Report?
+
+@body
+
+- Blue product indicates &beta;-galactosidase activity in this example.
+- It does not directly measure _lacZ_ mRNA or show repressor binding.
+- A white colony can have more than one explanation.
+
+@speaker-notes
+
+Return to the opening output table. The table named transcription output; the plate reports enzyme activity. Do not equate either measurement with direct evidence of binding. The photograph alone does not specify the genotype of a colony.
 
 === layout: multiple-choice
 
 @question
 
-Each of a group of bacterial cells has a mutation in its lac operon.
+In a simplified model, assume no basal expression and no alternative lactose pathway. Each cell has one mutation.
 
-- Which of these will make it impossible for the cell to metabolize lactose?
-  - A) mutation in lacZ (&#946;-galactosidase gene)
+- Which TWO mutations prevent lactose metabolism in this model?
+  - A) lacZ mutation eliminates &#946;-galactosidase activity
   - B) mutation in lacI (cannot bind to operator)
   - C) mutation in operator (cannot bind repressor)
-  - D) mutation in lacI (cannot bind inducer)
+  - D) lacI repressor cannot bind inducer and remains bound to the operator
 
 @answer
 
@@ -607,29 +571,29 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 @body
 
-![Tryptophan activates the trp repressor, which binds the operator and blocks transcription](assets/lect24b-prok_gene_expression/regul24-trp-corepressor.drawn.svg)
+![Three moments show free tryptophan and Trp repressor, their complex, and the complex contacting the operator.](assets/lect24b-prok_gene_expression/regul24-trp-corepressor-2026.drawn.svg)
 
 
-Tryptophan changes repressor shape and operator binding.
-
-=== layout: one-panel
-
-@body
-
-![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/regul24-trp-active.drawn.svg)
-
-
-Arrows show transcription direction; bars show relative output.
-
+Tryptophan changes the repressor's shape so it can bind the operator.
 
 === layout: one-panel
 
 @body
 
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
+![RNA polymerase contacts the trp promoter. The Trp repressor is free, and mRNA spans trpE, trpD, trpC, trpB and trpA.](assets/lect24b-prok_gene_expression/regul24-trp-active-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When tryptophan is scarce, the operator stays clear and transcription can proceed.
+
+
+=== layout: one-panel
+
+@body
+
+![Tryptophan is attached to the Trp repressor, whose feet contact the operator. RNA polymerase sits away from the DNA.](assets/lect24b-prok_gene_expression/regul24-trp-repressed-2026.drawn.svg)
+
+
+Tryptophan helps the repressor bind the operator and suppress transcription.
 
 === layout: section
 
@@ -639,38 +603,105 @@ Arrows show transcription direction; bars show relative output.
 
 @body
 
-![Lactose absent; active repressor blocks transcription](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+![The Lac repressor contacts the operator, and RNA polymerase sits away from the DNA.](assets/lect24b-prok_gene_expression/regul24-lac-off-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
-
-=== layout: one-panel
-
-@body
-
-![Lactose present; lac operon transcription proceeds](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
-
-
-Arrows show transcription direction; bars show relative output.
+When lactose is scarce, the repressor occupies the operator and suppresses transcription.
 
 === layout: one-panel
 
 @body
 
-![CAP and cyclic AMP increase lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong.drawn.svg)
+![Allolactose is bound to the Lac repressor away from the operator. RNA polymerase contacts the promoter, and a possible transcript spans lacZ, lacY and lacA.](assets/lect24b-prok_gene_expression/regul24-lac-on-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+Allolactose frees the operator so transcription can proceed.
+
+=== layout: one-panel
+
+@body
+
+![CAP with cAMP occupies the upstream CAP site. The Lac repressor is clear of the operator. Three full-length mRNA strands indicate stronger transcription.](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong-2026.drawn.svg)
+
+
+When lactose is available and glucose is scarce, CAP-cAMP helps recruit RNA polymerase and transcription is strong.
 
 
 === layout: one-panel
 
 @body
 
-![Lactose present and glucose present](assets/lect24b-prok_gene_expression/regul24-lac-basal.drawn.svg)
+![The Lac repressor is clear of the operator and CAP is off its upstream site. One full-length mRNA strand indicates lower transcription.](assets/lect24b-prok_gene_expression/regul24-lac-basal-2026.drawn.svg)
 
 
-Arrows show transcription direction; bars show relative output.
+When both lactose and glucose are available, the operator is clear but CAP is off DNA, so transcription stays low.
+
+=== layout: section
+
+# Summary
+
+=== layout: one-panel
+
+# Return to the Output Pattern
+
+@body
+
+P absent: 8 units of transcription. P present: 1 unit.
+
+- Explain the direction of change in one sentence.
+- Which model from today fits? What does the table leave untested?
+- Write alone (30 sec); compare or check the next slide (30 sec).
+
+@speaker-notes
+
+The output falls when P is present, consistent with a corepressor pattern. The table alone does not show P binding a repressor or the operator. Ask for the distinction between transcription output and the blue product on the plate.
+
+=== layout: one-panel
+
+# Feedback: Output and Mechanism
+
+@body
+
+- P is associated with lower transcription: 8 to 1.
+- A corepressor model fits this pattern, like tryptophan in the simplified _trp_ model.
+- The output alone does not establish direct binding.
+
+=== layout: section
+
+# Study Reference: The Color Readout
+
+@speaker-notes
+
+Skip the next two slides during the live route; students can use them to review the chemistry of the color readout.
+
+=== layout: two-panels
+
+# *X-gal*
+
+@left
+
+![A molecular structure diagram shows X-gal with a sugar ring linked to a halogen-substituted indole](assets/lect24b-prok_gene_expression/regul24-xgal-structure.svg)
+
+@citation
+
+NEUROtiker, [X-Gal structural formula](https://commons.wikimedia.org/wiki/File:X-Gal.svg) (public domain); unchanged.
+
+@right
+
+- X-gal (bromo-chloro-indolyl-galactopyranoside) consists of galactose linked to a substituted indole
+- It is hydrolyzed by the lacZ (&#946;-Galactosidase) enzyme.
+- Its color change reports enzyme activity, not mRNA directly.
+
+=== layout: one-panel
+
+# A color change reports &beta;-galactosidase activity
+
+@body
+
+![A reaction overview shows beta-galactosidase activity leading to an insoluble blue product](assets/lect24b-prok_gene_expression/regul24-xgal-reaction.drawn.svg)
+
+
+Beta-galactosidase cleaves X-Gal; the reaction ultimately produces an insoluble blue compound.
 
 === layout: section
 

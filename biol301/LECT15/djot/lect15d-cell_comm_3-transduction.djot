@@ -25,34 +25,25 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 9.2.
-
-=== layout: section
-
-# Step 2: Transduction
-
-=== layout: one-panel
-
-# Signal Transduction Pathways
-
-@body
-
-- Reception starts intracellular events that carry information toward a response.
-- Most relays are proteins: a receptor activates one, then another, until a target protein changes cell activity.
-- Each step changes the signal's molecular form, often a protein's shape or activity.
+[OpenStax _Biology 2e_, section 9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal). Access for free at openstax.org.
 
 === layout: two-panels
 
-# Phosphorylation
+# A Phosphate Changes Protein State
 
 @left
 
-- Many pathways pass the signal through a cascade of protein phosphorylations.
-- Adding or removing a phosphate can switch a protein's activity on or off.
+- In this cascade, adding phosphate activates a kinase.
+- In glycogen synthesis, phosphorylation can reduce glycogen synthase activity.
+- Kinases use ATP. Phosphatases remove phosphate.
 
 @right
 
-![Kinase adds a phosphate to a protein using ATP, and a phosphatase removes it](assets/lect15d-cell_comm_3-transduction/phosphorylation-cycle.drawn.svg)
+![Relative free-energy levels of unphosphorylated and phosphorylated protein](assets/lect15d-cell_comm_3-transduction/phosphorylation-energy.drawn.svg)
+
+@speaker-notes
+
+Ask for opposite predictions about enzyme activity when a kinase adds phosphate in the two contexts. The plot shows a qualitative energy comparison for a model protein and supplies no activity or free-energy values. Recall energy coupling in Lecture 10B. The effect of a phosphate depends on the protein and site. Glycogen synthase example: https://www.ncbi.nlm.nih.gov/books/NBK534820/.
 
 === layout: two-panels
 
@@ -68,20 +59,6 @@ OpenStax, _Biology 2e_, section 9.2.
 - *Protein phosphatases* remove a phosphate from a protein. This is dephosphorylation.
 - Whether phosphorylation activates or inhibits a target depends on that protein.
 
-=== layout: two-panels
-
-# A Phosphate Changes Protein State
-
-@left
-
-- A protein can accept a phosphate from ATP.
-- Water-dependent removal restores the unphosphorylated state and releases inorganic phosphate.
-- The linked energy diagram shows that the phosphorylated state is higher in free energy.
-
-@right
-
-![Relative free-energy levels of unphosphorylated and phosphorylated protein](assets/lect15d-cell_comm_3-transduction/phosphorylation-energy.drawn.svg)
-
 === layout: big-image
 
 @image
@@ -90,7 +67,7 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @caption
 
-*Relay begins:* after the signal binds, the activated receptor turns on protein kinase 1.
+The outside ligand acts at the receptor. An intracellular relay activates kinase 1.
 
 @speaker-notes
 
@@ -130,9 +107,9 @@ Follow the active kinase 3 arrow to ATP/ADP and the phosphate mark on the target
 
 @body
 
-- The extracellular signal that binds a receptor is often called the *first messenger*.
-- *Second messengers* are small intracellular molecules or ions that spread a signal through the cell.
-- Examples include cAMP, Ca^2+^, IP~3~, DAG, cGMP, NO, and PIP~3~.
+- A *first messenger* binds the receptor from outside the target cell.
+- A *second messenger* is a small molecule or ion that relays information inside.
+- Here, cAMP, Ca^2+^, IP~3~ and DAG have this role.
 
 @speaker-notes
 
@@ -144,22 +121,22 @@ Keep examples such as epinephrine as a first messenger and cAMP as a second mess
 
 @left
 
-Sort each item on paper: *first messenger*, *receptor*, *activated relay*, or *second messenger*.
+Assign each role: *first messenger*, *receptor*, *activated relay* or *second messenger*.
 
 - cAMP
 - G protein with GTP bound
 - Epinephrine
 - Beta-adrenergic receptor
 
-Then link receptor activation to cAMP in one sentence.
+The activated G protein switches on the enzyme that makes cAMP. Use this clue to connect receptor activation to cAMP.
 
 @right
 
-Work alone for 60 seconds. Compare with a partner for 60 seconds, then revise one answer.
+Work alone for 60 seconds. Compare with a partner or trace the steps alone for 60 seconds. Revise one answer.
 
 @citation
 
-Messenger comparison adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 @speaker-notes
 
@@ -185,6 +162,170 @@ Epinephrine -> beta-adrenergic receptor -> activated G protein -> adenylyl cycla
 
 Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosphorylates target proteins.
 
+=== layout: big-image
+
+@image
+
+![Epinephrine signals through beta-2 adrenergic receptor, Gs, adenylyl cyclase, cAMP, PKA, and target proteins](assets/lect15d-cell_comm_3-transduction/camp-pathway.drawn.svg)
+
+@caption
+
+*cAMP route:* this pathway uses cAMP as a second messenger to activate PKA after GPCR and G-protein signaling.
+
+@speaker-notes
+
+Trace the first messenger to the G protein-coupled receptor, then the GTP-bound G protein to adenylyl cyclase. ATP is converted to cAMP, labeled as the second messenger; cAMP activates protein kinase A, whose downstream targets support cellular responses.
+
+=== layout: two-panels
+
+# Making and Removing cAMP
+
+@left
+
+![Adenylyl cyclase forms cAMP from ATP; phosphodiesterase hydrolyzes cAMP to AMP](assets/lect15d-cell_comm_3-transduction/camp-turnover.drawn.svg)
+
+@right
+
+- Adenylyl cyclase makes cAMP from ATP and releases pyrophosphate.
+- Phosphodiesterase uses water to convert cAMP to AMP.
+- Breaking down cAMP helps terminate this signal.
+
+=== layout: one-panel
+
+# Calcium as a Second Messenger
+
+@body
+
+- Cytosolic Ca^2+^ is usually kept low by pumps and storage in compartments such as the endoplasmic reticulum.
+- A signal can open calcium channels, raising cytosolic Ca^2+^.
+- The response depends on the cell: increased Ca^2+^ can support insulin release in pancreatic beta cells or contraction in muscle.
+
+=== layout: big-image
+
+@image
+
+![OpenStax Figure 9.13: phospholipase C cleaves PIP2 into DAG and IP3](assets/lect15d-cell_comm_3-transduction/openstax-figure-9-13-pip2-dag-ip3.jpg)
+
+@caption
+
+Phospholipase C (PLC) cleaves membrane PIP~2~. DAG stays in the membrane. IP~3~ diffuses through the cytosol.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 9.13 ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+
+=== layout: big-image
+
+@image
+
+![IP3 diffuses in the cytosol toward a still-closed calcium channel in the endoplasmic reticulum](assets/lect15d-cell_comm_3-transduction/ip3-channel-closed.drawn.svg)
+
+@caption
+
+Follow the two products. DAG stays near the surface. IP~3~ reaches a Ca^2+^ channel on the ER.
+
+=== layout: big-image
+
+@image
+
+![IP3 binds and opens the ER calcium channel, releasing calcium into the cytosol](assets/lect15d-cell_comm_3-transduction/ip3-calcium-release.drawn.svg)
+
+@caption
+
+IP~3~ opens the ER channel. Ca^2+^ moves down its gradient from the ER lumen into the cytosol.
+
+=== layout: one-panel
+
+# Where Does the Calcium Signal Stop?
+
+@body
+
+A ligand activates its receptor. PLC still makes IP~3~ and DAG. In this model, the ER channel cannot bind IP~3~. It is the only source of the signal-induced Ca^2+^ rise.
+
+- Draw or list the route. Mark one step that still works and one event that fails.
+- Predict the Ca^2+^ rise. Does losing this channel tell you that the DAG branch has stopped?
+
+*60 sec alone. Compare predictions or trace the branches for 45 sec.*
+
+@speaker-notes
+
+Keep the IP3 path visible through the preceding figure. At advance, wait for students to distinguish loss of the calcium rise from failure to make IP3. This is a paper model with an assigned interruption.
+
+=== layout: one-panel
+
+# Follow Both Products
+
+@body
+
+- Receptor activation and PLC cleavage still occur. IP~3~ and DAG still form.
+- The ER channel stays closed in this model. The expected cytosolic Ca^2+^ rise and its dependent response fail.
+- DAG remains in the membrane. We need a separate measurement to find out how a DAG-dependent response changes.
+
+@speaker-notes
+
+Some targets, such as conventional PKC isoforms, use both DAG and calcium. Accept that DAG remains available, while its downstream activity depends on the target. Show the next figure and have students revise one arrow.
+
+=== layout: big-image
+
+@image
+
+![Calcium and DAG activate distinct target proteins and cell-specific responses](assets/lect15d-cell_comm_3-transduction/calcium-dag-responses.drawn.svg)
+
+@caption
+
+A calcium rise can activate response proteins. The membrane product DAG can also influence downstream targets.
+
+=== layout: big-image
+
+@image
+
+![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect15d-cell_comm_3-transduction/calcium-reset.drawn.svg)
+
+@caption
+
+ATP-powered pumps export Ca^2+^ or return it to the ER; mitochondrial uptake follows the inner membrane potential. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
+
+@citation
+
+[Calcium homeostasis and signaling (Physiological Reviews)](https://journals.physiology.org/doi/10.1152/physrev.00041.2020)
+
+@speaker-notes
+
+Ask students to compare the reset routes: plasma membrane export and ER uptake use ATP directly, while mitochondrial uptake is driven by the inner membrane potential. The low resting cytosolic Ca^2+^ concentration preserves a strong signal when calcium channels open.
+
+=== layout: one-panel
+
+# What Has To Be Reset?
+
+@body
+
+- Phosphatases remove phosphate from protein targets.
+- Phosphodiesterases break down cAMP.
+- Pumps move Ca^2+^ out of the cytosol or back into stores.
+
+Next time we will ask where a response stays on after a signal ends.
+
+@speaker-notes
+
+Point to the ATP use in the calcium reset drawing. Ligand release or receptor inactivation may stop incoming information before a cell has cleared the messengers it already made.
+
+=== layout: section
+
+# Study Figures for Transduction
+
+=== layout: two-panels
+
+# Phosphorylation
+
+@left
+
+- Many pathways pass the signal through a cascade of protein phosphorylations.
+- Adding or removing a phosphate can switch a protein's activity on or off.
+
+@right
+
+![Kinase adds a phosphate to a protein using ATP, and a phosphatase removes it](assets/lect15d-cell_comm_3-transduction/phosphorylation-cycle.drawn.svg)
+
 === layout: two-panels
 
 # Cyclic AMP
@@ -203,34 +344,6 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 @citation
 
 [PubChem CID 6076: 3&prime;,5&prime;-cyclic AMP](https://pubchem.ncbi.nlm.nih.gov/compound/6076)
-
-=== layout: two-panels
-
-# Making and Removing cAMP
-
-@left
-
-![Adenylyl cyclase forms cAMP from ATP; phosphodiesterase hydrolyzes cAMP to AMP](assets/lect15d-cell_comm_3-transduction/camp-turnover.drawn.svg)
-
-@right
-
-- Adenylyl cyclase makes cAMP from ATP and releases pyrophosphate.
-- Phosphodiesterase uses water to convert cAMP to AMP.
-- Breaking down cAMP helps terminate this signal.
-
-=== layout: big-image
-
-@image
-
-![Epinephrine signals through beta-2 adrenergic receptor, Gs, adenylyl cyclase, cAMP, PKA, and target proteins](assets/lect15d-cell_comm_3-transduction/camp-pathway.drawn.svg)
-
-@caption
-
-*cAMP route:* this pathway uses cAMP as a second messenger to activate PKA after GPCR and G-protein signaling.
-
-@speaker-notes
-
-Trace the first messenger to the G protein-coupled receptor, then the GTP-bound G protein to adenylyl cyclase. ATP is converted to cAMP, labeled as the second messenger; cAMP activates protein kinase A, whose downstream targets support cellular responses.
 
 === layout: two-panels
 
@@ -266,78 +379,6 @@ This slide uses common teaching examples and does not present the old table as a
 
 === layout: one-panel
 
-# Calcium as a Second Messenger
-
-@body
-
-- Cytosolic Ca^2+^ is usually kept low by pumps and storage in compartments such as the endoplasmic reticulum.
-- A signal can open calcium channels, raising cytosolic Ca^2+^.
-- The response depends on the cell: increased Ca^2+^ can support insulin release in pancreatic beta cells or contraction in muscle.
-
-=== layout: big-image
-
-@image
-
-![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect15d-cell_comm_3-transduction/calcium-reset.drawn.svg)
-
-@caption
-
-ATP-powered pumps export Ca^2+^ or return it to the ER; mitochondrial uptake follows the inner membrane potential. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
-
-@citation
-
-[Calcium homeostasis and signaling (Physiological Reviews)](https://journals.physiology.org/doi/10.1152/physrev.00041.2020)
-
-@speaker-notes
-
-Ask students to compare the reset routes: plasma membrane export and ER uptake use ATP directly, while mitochondrial uptake is driven by the inner membrane potential. The low resting cytosolic Ca^2+^ concentration preserves a strong signal when calcium channels open.
-
-=== layout: big-image
-
-@image
-
-![OpenStax Figure 9.13: phospholipase C cleaves PIP2 into DAG and IP3](assets/lect15d-cell_comm_3-transduction/openstax-figure-9-13-pip2-dag-ip3.jpg)
-
-@caption
-
-*PIP~2~ splits into two messengers:* Phospholipase C cleaves the lipid. DAG stays in the plasma membrane and can activate protein kinase C; IP~3~ diffuses through the cytosol and binds a Ca^2+^ channel in the endoplasmic reticulum.
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: big-image
-
-@image
-
-![IP3 diffuses in the cytosol toward a still-closed calcium channel in the endoplasmic reticulum](assets/lect15d-cell_comm_3-transduction/ip3-channel-closed.drawn.svg)
-
-@caption
-
-*IP~3~ reaches a closed ER channel:* Phospholipase C cleaves PIP~2~ into DAG and IP~3~. DAG remains in the plasma membrane; IP~3~ diffuses through the cytosol. At this stage, the ER calcium channel is still closed.
-
-=== layout: big-image
-
-@image
-
-![IP3 binds and opens the ER calcium channel, releasing calcium into the cytosol](assets/lect15d-cell_comm_3-transduction/ip3-calcium-release.drawn.svg)
-
-@caption
-
-*IP~3~ opens the ER channel:* IP~3~ binding activates the channel. Ca^2+^ moves from the ER lumen into the cytosol, where the increase can activate other proteins.
-
-=== layout: big-image
-
-@image
-
-![Calcium and DAG activate distinct target proteins and cell-specific responses](assets/lect15d-cell_comm_3-transduction/calcium-dag-responses.drawn.svg)
-
-@caption
-
-*Calcium and DAG trigger responses:* The messengers activate downstream proteins by different mechanisms. Multiple targets can respond, so the pathway can branch; the cell's proteins help determine the response.
-
-=== layout: one-panel
-
 # Compare Second-Messenger Routes
 
 @body
@@ -356,31 +397,6 @@ Which signal appears twice with different receptor routes? Name each route, then
 @speaker-notes
 
 Use this retrieval check to compare the routes. Vasopressin can signal by two routes: V2 signals through Gs and raises cAMP, while V1a uses PLC and IP~3~/Ca^2+^. This summarizes the canonical mammalian sweet-taste pathway; it does not describe every taste receptor or organism. The olfactory row shows a typical cAMP route, but not every odorant receptor uses it. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- Receptors pass information to intracellular relays, often by changing protein shape or activity.
-- Kinases add phosphate groups; phosphatases remove them. Cascades can amplify a signal and alter a target protein.
-- First messengers bind receptors. Second messengers such as cAMP, Ca^2+^, IP~3~, and DAG spread signals within cells.
-- Enzymes, pumps, and GTP hydrolysis help turn signals off.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Trace a pathway in order: signal, receptor, relay, messenger or target, response.
-- Explain what changes at each step and how the pathway can be switched off.
-- Classify a molecule by its role in the pathway, not by whether it is simply a signaling chemical.
 
 === layout: theend
 

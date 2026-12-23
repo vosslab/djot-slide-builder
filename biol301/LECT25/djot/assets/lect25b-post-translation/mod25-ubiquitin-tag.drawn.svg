@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="455" height="427" viewBox="69 11 455 427" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Ubiquitin chain on a target protein</title>
+<desc id="figure-desc">One ubiquitin attaches to the target protein. Three additional ubiquitins attach one after another along the chain. Depending on the tag and target, this can signal degradation.</desc>
+<metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
+<g id="tag-with-four-units">
+<path d="M315 314 V277 M315 229 V208 M315 160 V139 M315 91 V70" fill="none" stroke="#344651" stroke-width="7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="ubiquitin-1">
+<circle cx="315" cy="46" r="24" fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+<text font-weight="700" x="315" y="54" font-size="24" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Ub</text>
+</g>
+<g id="ubiquitin-2">
+<circle cx="315" cy="115" r="24" fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+<text font-weight="700" x="315" y="123" font-size="24" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Ub</text>
+</g>
+<g id="ubiquitin-3">
+<circle cx="315" cy="184" r="24" fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+<text font-weight="700" x="315" y="192" font-size="24" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Ub</text>
+</g>
+<g id="ubiquitin-4">
+<circle cx="315" cy="253" r="24" fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+<text font-weight="700" x="315" y="261" font-size="24" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Ub</text>
+</g>
+</g>
+<g id="tagged-target" transform="translate(0 34)">
+<path d="M204 335 C191 312 209 292 233 293 C245 266 280 260 302 275 C327 255 361 266 366 289 C395 283 416 299 414 319 C431 335 420 359 398 361 C392 386 362 393 338 383 C318 398 290 394 276 382 C251 392 225 380 226 365 C203 364 194 349 204 335 Z" fill="#84CDFA" stroke="#344651" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="315" y="345" font-size="27" fill="#043E62" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Target protein</text>
+</g>
+<g id="attachment-leaders">
+<path d="M315 290 H153 V235 M315 149 H443 V124" fill="none" stroke="#344651" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="125" y="190" font-size="26" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">First Ub</text>
+<text x="125" y="220" font-size="24" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">on target</text>
+<text font-weight="700" x="464" y="77" font-size="26" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">More Ub</text>
+<text x="464" y="108" font-size="24" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">on Ub</text>
+</g>
+</svg>

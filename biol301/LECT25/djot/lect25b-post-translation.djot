@@ -18,221 +18,17 @@ color-theme: genetics
 
 @body
 
-- Explain how cleavage and chemical modifications can change a protein after translation.
-- Use protein abundance and activity measurements to tell whether a protein's amount or function changed.
-- Explain how ubiquitin tagging can lower protein abundance by promoting degradation.
+- Use location, abundance, and activity measurements to narrow down where protein regulation occurred.
+- Explain how cleavage and chemical modification can change protein function after translation.
+- Predict how a degradation tag can affect protein abundance.
 
 @citation
 
-OpenStax, _Biology 2e_, sections 16.6 and 16.7.
+Reading: OpenStax, _Biology 2e_, sections 16.6 and 16.7.
 
 === layout: section
 
-# Protein Function Can Change After Translation
-
-=== layout: one-panel
-
-
-@body
-
-![Protein abundance and activity can be regulated at different steps](assets/lect25b-post-translation/mod25-regulation-overview.svg)
-
-@citation
-
-Original BIOL 301 diagram by ChatGPT; OpenStax, Biology 2e, §16.6.
-@speaker-notes
-
-This figure reviews several ways eukaryotic cells regulate gene expression.
-
-=== layout: section
-
-# Post-Translational Processing
-
-=== layout: two-panels
-
-# *Post-translational Processing*
-
-@left
-
-- After synthesis, many polypeptide chains need post-translational modifications before they can function.
-
-@right
-
-![A polypeptide can receive sugar, phosphate, or ubiquitin after translation](assets/lect25b-post-translation/mod25-posttrans-branches.svg)
-
-@citation
-
-OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
-=== layout: one-panel
-
-# *Translation Start*
-
-@body
-
-![Start and stop codons define a translated polypeptide with N and C termini](assets/lect25b-post-translation/mod25-start-stop.svg)
-
-@citation
-
-OpenStax, Biology 2e, §§3.4, 16.6 (CC BY-NC-SA 4.0).
-=== layout: two-panels
-
-# *N-terminus Processing*
-
-@left
-
-- In E. coli, the N-terminal formyl group is removed first; the initiator methionine may then be retained or removed.
-- In eukaryotic cytosolic proteins, the initiator methionine may also be retained or removed.
-
-@right
-
-![In E. coli, formyl removal precedes possible removal of initiator methionine](assets/lect25b-post-translation/mod25-nterminus-processing.svg)
-
-@citation
-
-Frottin et al. (2006); Giglione et al. (2010).
-=== layout: two-panels
-
-# *Post-translational processing (continued)*
-
-@left
-
-- Some proteins are made as inactive precursors. Removing a stretch of amino acids can activate them.
-- A protein may also lose its signal sequence during transport. Some proteins have internal amino acids removed as well.
-
-@right
-
-![Signal sequences can remain in a membrane or be cleaved from a secreted protein](assets/lect25b-post-translation/mod25-signal-routing.svg)
-
-@citation
-
-OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
-=== layout: two-panels
-
-# *Protein Processing*
-
-@left
-
-![Trypsinogen activation by cleavage removes an inhibitory peptide segment](assets/lect25b-post-translation/mod25-trypsinogen-cleavage.svg)
-
-![Proinsulin processing removes the connecting peptide to form insulin](assets/lect25b-post-translation/mod25-proinsulin-cleavage.svg)
-
-@right
-
-- Cells regulate protein cleavage and the addition of chemical groups after translation.
-
-- Insulin is cut to form two peptides.
-
-@citation
-
-Adapted BIOL 301 course diagram.
-=== layout: two-panels
-
-# *Protein processing*
-
-@left
-
-![An enzyme transfers a modifier to a target protein through a covalent bond](assets/lect25b-post-translation/mod25-covalent-modification.svg)
-
-@right
-
-- A functional group or molecule attaches to the protein by a covalent bond.
-- Examples of covalent modification\:
-  - Sugars - Glycosylation
-  - Proteins - Ubiquitination
-  - Chemical group - Phosphorylation
-
-@citation
-
-OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
-=== layout: two-panels
-
-# *Glycosylation*
-
-@left
-
-![A folded protein bears N-linked glycans and a GPI membrane anchor](assets/lect25b-post-translation/mod25-glycoprotein.svg)
-
-@right
-
-![The N-linked glycan core attaches through GlcNAc to asparagine](assets/lect25b-post-translation/mod25-nglycan.svg)
-
-@citation
-
-N-glycan core: PMC3901393; OpenStax, Biology 2e, §3.4.
-@speaker-notes
-
-Point out that cells can process proteins after translation by cutting them or adding chemical groups.
-
-=== layout: two-panels
-
-# *Blood Types*
-
-@left
-
-![O red cells retain H antigen; A and B red cells carry distinct added carbohydrate antigens](assets/lect25b-post-translation/mod25-blood-antigens.svg)
-
-@right
-
-- A and B are carbohydrate antigens on red blood cells; type O red cells have neither A nor B.
-- Compare donor red-cell antigens with the recipient's plasma antibodies.
-- Also compare donor plasma antibodies with the recipient's red-cell antigens.
-
-@citation
-
-Lifeblood, Matching blood groups.
-=== layout: one-panel
-
-
-@body
-
-![O A and B antigens share an H-antigen scaffold; A adds GalNAc and B adds galactose](assets/lect25b-post-translation/mod25-abo-sugars.svg)
-
-@citation
-
-Cooling (2015), ASM Reviews; Lifeblood.
-=== layout: two-panels
-
-# *Phosphorylation*
-
-@left
-
-![Kinase transfers phosphate from ATP to a protein; phosphatase removes it with water](assets/lect25b-post-translation/mod25-phosphorylation-cycle.svg)
-
-@right
-
-- Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for work on phosphorylation.
-- Protein kinases add phosphate groups; other enzymes remove them.
-- Phosphorylation can activate or deactivate an enzyme, often by changing its shape.
-- Cells use phosphorylation in signal transduction.
-
-@citation
-
-OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
-=== layout: two-panels
-
-# *Protein Kinases*
-
-@left
-
-![Goodsell-style molecular rendering of the PKA catalytic subunit with bound nucleotide and peptide inhibitor, PDB 1ATP](assets/lect25b-post-translation/mod25-kinase.webp)
-
-@right
-
-- Humans have about 518 kinases, encoded by about 2% of genes.
-- Kinases may modify about 30% of human proteins.
-- Major groups include serine/threonine kinases and tyrosine kinases.
-- Misregulated kinases are linked to diseases, including cancer.
-
-@citation
-
-PKA catalytic subunit: RCSB PDB 1ATP (CC0 1.0).
-@speaker-notes
-
-Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for their work on reversible protein phosphorylation. Kinases may modify about 30% of human proteins. Misregulated kinases are linked to diseases, including cancer.
-
-=== layout: section
-
-# Evidence for Regulation: Protein Abundance and Activity
+# The Enzyme Made It Out
 
 === layout: two-panels
 
@@ -240,159 +36,185 @@ Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for their work on r
 
 @left
 
-- Abundance: the amount of a protein per cell.
-- Activity: the function of equal amounts of protein.
-
-@right
-
-- Phosphorylation can change a protein's activity.
-- Ubiquitin tagging can send a protein for degradation, lowering its abundance.
-
-@speaker-notes
-
-Keep protein amount per cell separate from activity per equal amount of protein. A protein's activity can change while its abundance stays the same, which points to regulation of function. A change in abundance can reflect a change in production or degradation. Whole-cell activity can also change just because protein abundance changed.
-
-=== layout: two-panels
-
-# Commit: What Level Changed?
-
-@left
-
 {table-style=standard}
-| Protein measure (units) | A | B |
+| Measure (relative units) | A | B |
 | --- | --- | --- |
-| P: abundance per cell | 100 | 100 |
-| P: activity/equal amount | 40 | 90 |
-| Q: abundance per cell | 100 | 50 |
-| Q: activity/equal amount | 10 | 10 |
+| Enzyme mRNA per cell | 100 | 100 |
+| Enzyme released per cell | 100 | 100 |
+| Location at sampling | Outside | Outside |
+| Activity per equal amount tested | 24 | 72 |
 
 @right
 
-- Compare conditions A and B. For each protein, choose mainly activity or mainly abundance.
-- Give one reason from the measurements.
-- *Work alone: 2 minutes. Discuss or revise: 2 minutes.*
+In this model, the same salivary-cell enzyme is assayed under identical conditions.
+
+- Which measurement changes? Cite its values.
+- What could have happened after translation? What would you measure next?
+
+Write for 90 seconds. Compare for 90 seconds, or revise your claim on your own.
 
 @speaker-notes
 
-Have students classify P and Q separately. These simplified measurements report abundance per cell and activity per equal amount of protein. Do not ask how the measurements were made.
+Return to the salivary enzyme from Lecture 06D and the ribosome decision in Lecture 22B. Ask students to recall the route before you point at Outside. Each condition is a hypothetical endpoint, with values in relative units within a row. Activity comes from testing equal quantities of recovered enzyme in the same assay. Pause here in a recording. Keep first answers for the feedback slide.
 
 === layout: two-panels
 
-# Feedback: Separate Abundance From Activity
+# The Enzyme Works Three Times as Fast
 
 @left
 
-- *Protein P:* Activity fits best. Abundance stays constant; activity per equal amount rises.
-- *Protein Q:* Abundance fits best. Abundance falls; activity per equal amount stays constant.
+- Same amount outside the cell. Both samples made it to the destination.
+- In the same assay, an equal amount from B does three times the work per unit time (72 vs. 24).
+- Compare the protein forms to test whether processing changed. The activity result alone leaves the mechanism open.
 
 @right
 
-- Lower abundance alone cannot show whether production slowed or degradation increased.
-- More ubiquitin-tagged Q would be consistent with increased degradation.
-- A change in total activity does not prove protein function changed.
+![Signal sequences route proteins to the ER. Some remain in a membrane, while others are cut from a secreted protein.](assets/lect25b-post-translation/mod25-signal-routing.svg)
+
+@citation
+
+Original BIOL 301 diagram.
 
 @speaker-notes
 
-Remind students that activity is compared at equal protein amounts. Q's lower abundance could reflect lower production or faster degradation. More ubiquitin tagging supports the degradation explanation, but does not by itself prove the cause.
+06D traced rough ER to Golgi to secretory vesicle to exocytosis. 22B asked how a growing protein gets to the ER. Here the endpoint indicates successful release for both conditions. It cannot tell us the rates of each transport step, or production or turnover rates from a single RNA and protein snapshot. A change in cleavage is consistent with this record. A second possibility is a chemical modification. Ask which measurement would distinguish those two candidates, for example comparing precursor and mature forms or testing for the proposed modification. Route and chemical state are two different properties of the same protein.
 
 === layout: section
 
-# Protein Degradation by modification
+# Change the Protein After Translation
 
 === layout: two-panels
 
-# *Ubiquitin*
+# Two Ways to Cut a Precursor
 
 @left
 
-![Goodsell-style molecular rendering of the 76-residue ubiquitin protein, PDB 1UBQ](assets/lect25b-post-translation/mod25-ubiquitin.webp)
+![Enteropeptidase removes the N-terminal activation peptide from trypsinogen, allowing its active site to stabilize.](assets/lect25b-post-translation/mod25-trypsinogen-cleavage.drawn.svg)
+
+![Proinsulin loses the connecting C-peptide. Disulfide bonds hold the mature insulin A and B chains together.](assets/lect25b-post-translation/mod25-proinsulin-cleavage.drawn.svg)
 
 @right
 
-- Ubiquitin is a conserved protein of 76 amino acids and 8.6 kDa.
-- It can attach through any of its seven lysines; Lys48 and Lys63 are common sites.
-- Human and yeast ubiquitin are 96% identical.
-- Ubiquitin is found in eukaryotes, not prokaryotes.
+- *Trypsinogen.* A cut removes an end segment and activates the digestive enzyme trypsin.
+- *Proinsulin.* Processing releases C-peptide from the middle. Two disulfide bonds hold the A and B chains of mature insulin together.
 
 @citation
 
-Ubiquitin: RCSB PDB 1UBQ (CC0 1.0).
+Original BIOL 301 diagrams. Nemoda and Sahin-Toth (2005); Asadi et al. (2015).
+
 @speaker-notes
 
-Human and yeast ubiquitin differ at three of 76 amino acids. Ubiquitin can attach through any of its seven lysine residues; Lys48 and Lys63 are common sites.
+Trypsinogen is secreted from the pancreas and activated in the small intestine. This is a different example from the salivary enzyme, and illustrates one possible separation of transport from activity. Proinsulin is processed in the secretory pathway before mature insulin is released. Ask students to point to each removed segment. Both examples separate where the protein goes from what processing does to it.
 
 === layout: two-panels
 
-# *Target for Degradation*
+# Add a Group to the Same Protein
 
 @left
 
-- Several ubiquitin molecules can attach to a target protein.
-- The ubiquitin-tagged protein can then be targeted for degradation.
-- Each ubiquitin's C-terminus attaches to a lysine on the preceding ubiquitin.
+![A transfer enzyme adds a modifier to a target protein. A new covalent bond links the modifier to that same protein.](assets/lect25b-post-translation/mod25-covalent-modification.drawn.svg)
 
 @right
 
-![Two ubiquitin molecules meet at the Lys48 linkage site](assets/lect25b-post-translation/mod25-ubiquitin-linkage.svg)
-
-![A Lys48-linked ubiquitin chain attaches to a substrate protein](assets/lect25b-post-translation/mod25-ubiquitin-chain.svg)
-
-@citation
-
-Adapted BIOL 301 course diagram.
-=== layout: one-panel
-
-
-@body
-
-![Molecular structure views of the human 20S proteasome core and 26S proteasome](assets/lect25b-post-translation/mod25-proteasome-structures.svg)
-
-*Human 20S core (left); human 26S proteasome (right).*
+- *Glycosylation* adds a sugar group.
+- *Phosphorylation* adds a phosphate group.
+- *Ubiquitination* attaches a small protein called ubiquitin.
 
 @citation
 
-Human proteasomes: RCSB PDB 5LE5, 5GJR (CC0 1.0).
-=== layout: one-panel
+Original BIOL 301 diagram.
 
+=== layout: two-panels
 
-@body
+# Follow One Phosphate
 
-![OpenStax Figure 16.15: ubiquitinated protein targeted to a proteasome for degradation](assets/lect25b-post-translation/mod25-openstax-16.15.png)
+@left
+
+![A kinase transfers phosphate from ATP to the target protein, leaving ADP. A phosphatase removes it using water and releases inorganic phosphate.](assets/lect25b-post-translation/mod25-phosphorylation-cycle.drawn.svg)
+
+@right
+
+- A kinase transfers phosphate from ATP to a protein.
+- A phosphatase removes it. The free phosphate goes into solution.
+- A phosphate can increase or decrease a target's activity. Recall the signal relay in Lecture 16B.
 
 @citation
 
-OpenStax, Biology 2e, Figure 16.15 (CC BY-NC-SA 4.0).
+Original BIOL 301 diagram. PDB 1ATP; Egloff et al. (1995).
+
+@speaker-notes
+
+Ask students to trace the phosphate from ATP to the protein, then out as inorganic phosphate. The opposing reactions involve distinct enzymes. Acquiring a phosphate marks a change in state. To infer the direction of an activity change, compare measurements for the specific target. Reversible phosphorylation can control the activity of relay proteins.
+
+=== layout: section
+
+# Change How Long the Protein Lasts
+
+=== layout: two-panels
+
+# What If the Tag Is Missing?
+
+@left
+
+Ubiquitin can tag a protein for degradation.
+
+Assume this target is made at the same rate as before and usually goes to the proteasome with this tag. What happens to its amount if the cell cannot attach the tag?
+
+Write a prediction and a reason (30 seconds).
+
+@right
+
+![A target protein carries four ubiquitins. The first attaches to the target and the others each attach to the preceding ubiquitin.](assets/lect25b-post-translation/mod25-ubiquitin-tag.drawn.svg)
+
+@citation
+
+Original BIOL 301 diagram.
+
+@speaker-notes
+
+Give students time to predict before moving on. Point at the first ubiquitin on the target and then an attachment within the chain. This is one illustrative chain. Tag type and target context influence which proteins the proteasome recognizes. The four units do not establish a universal threshold.
+
 === layout: big-image
 
 @image
 
-![A ubiquitinated protein is recognized, unfolded, cleaved into peptides, and ubiquitin is released](assets/lect25b-post-translation/mod25-proteasome-degradation.svg)
+![A 19S cap recognizes the ubiquitin tag, releases it, and uses ATP to unfold and thread the target into the 20S core. The core cuts the target into short peptides.](assets/lect25b-post-translation/mod25-proteasome-degradation.drawn.svg)
 
 @caption
 
-*Protein degradation.* Which components return for reuse? Proteasomes break the tagged protein into peptides, while ubiquitin is released for reuse.
+*The proteasome cuts the target into peptides.* With slower removal and the same production rate, the target can accumulate. The proteasome and ubiquitin can be reused.
 
 @citation
 
-OpenStax, Biology 2e, §16.6; adapted BIOL 301 course art.
+Original BIOL 301 diagram. Dong et al. (2019), PDB 6MSB.
+
 @speaker-notes
 
-The proteasome and ubiquitin can be reused. The target protein is cut into peptides.
-
-=== layout: section
-
-# Summary
+Ask which species decreases in amount when this process runs: the intact target protein. Compare with the secreted enzyme at the start, where activity per equal amount changed. If production is constant and this removal path slows, abundance is expected to rise relative to the tagged condition over time. Other removal routes may still operate.
 
 === layout: one-panel
 
-# Summary
+# Can We Tell Why Less Protein Remains?
 
 @body
 
-- Translation makes a polypeptide. Processing can activate it, change its activity, or direct where it goes.
-- Phosphorylation can change protein activity.
-- Ubiquitin tagging can direct a protein to a proteasome for degradation.
-- Compare protein abundance with activity per equal amount of protein to identify what changed.
+A cell has half as much protein Q after a condition changes. Equal amounts of Q from both samples perform equally in the same assay.
+
+Which changed? Write two explanations for the difference (30 seconds).
+
+=== layout: one-panel
+
+# Feedback: Measure Turnover Separately
+
+@body
+
+- *Amount changed.* Activity per equal amount stayed the same.
+- The cell could be making Q more slowly or degrading it more rapidly.
+- Measuring how fast existing Q disappears would help distinguish these explanations.
+
+@speaker-notes
+
+A higher ubiquitin-tagged fraction would be consistent with faster degradation, though by itself it does not distinguish increased tagging from stalled breakdown. The practice task makes students use this limit. Handoff: even equal amounts of a regulator can have different activity. Next we ask what else can lead two cells with the same DNA to different outcomes.
 
 === layout: bookend
 
@@ -400,9 +222,124 @@ The proteasome and ubiquitin can be reused. The target protein is cut into pepti
 
 @body
 
-- A protein's activity can change even when its abundance stays the same.
-- Protein abundance changes when production or degradation changes.
-- Ubiquitin tagging can promote degradation and shorten protein lifespan.
+- Compare protein amount and activity per equal amount under the same conditions.
+- Cleavage and chemical modification can change what a protein does after it reaches a destination.
+- Ubiquitin tagging can change how long a protein lasts. Production and removal together determine abundance.
+
+@speaker-notes
+
+The optional study slides that follow show peptide termini, sugars, the kinase structure, and molecular details of the ubiquitin-proteasome pathway. Skip directly to THE END during the live session.
+
+=== layout: section
+
+# Study Reference: Protein Processing
+
+=== layout: two-panels
+
+# Cleavage Can Change the N Terminus
+
+@left
+
+![A translated polypeptide has an N terminus and a C terminus. The stop codon is untranslated.](assets/lect25b-post-translation/mod25-start-stop.svg)
+
+@right
+
+![In E. coli, the formyl group is removed before possible initiator methionine removal.](assets/lect25b-post-translation/mod25-nterminus-processing.svg)
+
+@citation
+
+Original BIOL 301 diagrams. Frottin et al. (2006); Giglione et al. (2010).
+
+@speaker-notes
+
+In E. coli, deformylation precedes possible initiator methionine removal. Some eukaryotic cytosolic proteins also lose the initiator methionine. Sequence context influences this result.
+
+=== layout: two-panels
+
+# Surface Proteins Can Carry Sugars
+
+@left
+
+![A folded protein bears N-linked glycans and has a GPI membrane anchor.](assets/lect25b-post-translation/mod25-glycoprotein.svg)
+
+@right
+
+![The N-linked glycan core attaches through GlcNAc to an asparagine.](assets/lect25b-post-translation/mod25-nglycan.svg)
+
+@citation
+
+Original BIOL 301 diagrams. N-glycan core: PMC3901393.
+
+=== layout: two-panels
+
+# One More Sugar Changes an Antigen
+
+@left
+
+![Type O red cells retain H antigen. A and B red cells have distinct additional carbohydrate antigens.](assets/lect25b-post-translation/mod25-blood-antigens.svg)
+
+@right
+
+![A adds N-acetylgalactosamine to the H scaffold; B adds galactose.](assets/lect25b-post-translation/mod25-abo-sugars.svg)
+
+@citation
+
+Original BIOL 301 diagrams. Cooling (2015); Australian Red Cross Lifeblood.
+
+@speaker-notes
+
+Glycosyltransferases can change the identity of cell-surface carbohydrates on proteins or lipids. These models show common ABO patterns. Ask which sugar distinguishes A from B. Recall that immune recognition depends on the exposed structure.
+
+=== layout: two-panels
+
+# A Protein Kinase Up Close
+
+@left
+
+![Molecular rendering of the PKA catalytic subunit with nucleotide and a peptide inhibitor.](assets/lect25b-post-translation/mod25-kinase.webp)
+
+@right
+
+- Substrates bind at the catalytic site, where phosphate can be transferred from ATP.
+- Edwin Krebs and Edmond Fischer shared the 1992 Nobel Prize for discoveries about reversible protein phosphorylation.
+
+@citation
+
+Rendered from RCSB PDB 1ATP coordinate data (CC0 1.0). View reoriented.
+
+=== layout: two-panels
+
+# Ubiquitin Up Close
+
+@left
+
+![Molecular rendering of the 76-amino-acid ubiquitin protein.](assets/lect25b-post-translation/mod25-ubiquitin.webp)
+
+@right
+
+![In a Lys48 linkage, the C terminus of one ubiquitin is linked through an amide bond to the Lys48 side chain of another ubiquitin.](assets/lect25b-post-translation/mod25-ubiquitin-linkage.drawn.svg)
+
+@citation
+
+RCSB PDB 1UBQ coordinate data (CC0 1.0). View reoriented and recolored. Linkage: original BIOL 301 diagram.
+
+@speaker-notes
+
+Lys48 is one possible linkage in a ubiquitin chain. Other lysines and the amino terminus can participate in distinct chain types. Yeast and human ubiquitin differ at only three of 76 positions, illustrating conservation.
+
+=== layout: one-panel
+
+# Human 26S Proteasome
+
+@body
+
+![Surface-style rendering of a human 26S proteasome assembly.](assets/lect25b-post-translation/mod25-26s-proteasome.webp)
+
+This structure view shows the assembled complex from one orientation. The cutaway in the main lesson follows the target through the core.
+
+@citation
+
+Rendered from [RCSB PDB 5GJR](https://www.rcsb.org/structure/5GJR) coordinate data (CC0 1.0), biological assembly 1. View reoriented.
 
 === layout: theend
 

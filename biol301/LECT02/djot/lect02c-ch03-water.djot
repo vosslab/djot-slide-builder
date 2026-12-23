@@ -29,60 +29,460 @@ OpenStax, _Biology 2e_, section 2.2.
 
 === layout: one-panel
 
-# *OpenStax Chapter 2: Water*
+# What Are We Comparing?
 
 @body
 
-- Water is the most abundant molecule in living organisms
-  - It makes up between 60&#8211;70% of total body weight
-  - Our bodies need water to carry out the basic functions
-  - Without adequate water, the body's chemical reactions would fail
+- Two cubes of equal size in ordinary liquid water gave two outcomes.
+- Their molecules have different masses. The liquid is the same for both cubes.
+- What makes ordinary ice less dense than ordinary liquid water?
+
+=== layout: two-panels
+
+# Water Has Two Kinds Of Connections
+
+@left
+
+![Solid lines are O-H polar covalent bonds in individual molecules. The dashed line is a hydrogen bond between waters.](assets/lect02c-ch03-water/water-polarity-original.drawn.svg)
+
+@right
+
+- Oxygen pulls shared electrons toward itself. It is partially negative and each H is partially positive.
+- Water is bent, so those polar bonds give the whole molecule a dipole.
+- Neighboring molecules attract. Their hydrogen bonds continually break and reform in liquid water.
+
+@speaker-notes
+
+Pause for 15 seconds and have students identify one covalent line and one hydrogen-bond line, then explain the endpoints to a partner or in writing. Reuse this same atom-color and line convention as we move through the observations. This rapid retrieval replaces the duplicate four-way match in the original 02C. The complete BPQ stays in 02B.
 
 === layout: section
 
-# Properties of Water
+# What Water Does At A Surface
 
 === layout: two-panels
 
-# *Polar covalent bonds result in hydrogen bonding*
+# A Water Strider Stays On Top
 
 @left
 
-- O-H bond electrons spend more time near oxygen than hydrogen.
-- Water is *polar*: its charge is unevenly distributed.
-- Polarity lets neighboring water molecules form hydrogen bonds.
+![A water strider rests on the surface of water.](assets/lect02c-ch03-water/openstax-2-18.jpeg)
 
 @right
 
-![OpenStax figure 2.13: water molecules show polar covalent bonds and hydrogen bonds.](assets/lect02c-ch03-water/openstax-2-13.jpeg)
+- *Cohesion* is attraction between water molecules.
+- Molecules at the surface still attract their neighbors. This cohesion contributes to *surface tension*.
+- The strider's legs spread its weight over the surface.
 
 @citation
 
-OpenStax Biology 2e Fig. 2.13: Rao et al. (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Tim Vickers. [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/2-2-water), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+
+@speaker-notes
+
+Cohesion helps the surface support the insect. The surface is liquid and can deform. Notice that the water strider's legs do not pass through the interface in this photo.
 
 === layout: two-panels
 
-# *Dipole of Water*
+# Water Climbs A Plant
 
 @left
 
-![Water molecules with solid O-H polar covalent bonds within each molecule and a dashed hydrogen bond between neighboring molecules.](assets/lect02c-ch03-water/water-polarity-original.drawn.svg)
+![Simplified plant xylem drawing shows water moving from the roots toward the leaves.](assets/lect02c-ch03-water/xylem-transport-original.drawn.svg)
 
 @right
 
-- Oxygen is more electronegative than hydrogen, so shared electrons spend more time near oxygen.
-- Solid O-H lines show covalent bonds within a molecule; the dashed line shows a hydrogen bond between molecules.
+- Evaporation from leaves pulls on the water column in xylem.
+- *Cohesion* links water molecules to one another. *Adhesion* attracts water to the walls.
+- Point to where each attraction acts.
 
-=== layout: one-panel
+@speaker-notes
 
-
-@body
-
-![Original schematic shows water polarity and a hydrogen bond between neighboring molecules; Hydrogen bonds break and reform as water molecules move.](assets/lect02c-ch03-water/water-network-original.drawn.svg)
+Give students 15 seconds to point or write: water to water, or water to wall. Transpiration supplies the pull in this example. Capillary rise is a complementary, small-scale example in the study route.
 
 === layout: two-panels
 
-# *Hydrogen Bonds in Water*
+# Why Water Changes Temperature Slowly
+
+@left
+
+- *Specific heat* is energy needed to warm a given mass by one degree.
+- Adding energy to water rearranges its hydrogen-bond network as well as increasing molecular motion.
+
+@right
+
+Water's high specific heat helps moderate temperature swings in bodies of water and organisms.
+
+@speaker-notes
+
+Ask which warms more for the same energy input and mass: water or a substance with lower specific heat. The latter warms more. Keep the coastal station table available in the study route as observational context; its selected stations do not isolate one cause of local climate.
+
+=== layout: two-panels
+
+# Why Does Sweat Cool You?
+
+@left
+
+![Some water molecules escape a warm surface as vapor. The remaining liquid cools.](assets/lect02c-ch03-water/evaporation-cooling-original.drawn.svg)
+
+@right
+
+- Water has a high *heat of vaporization*: evaporation requires substantial energy to separate molecules from their neighbors.
+- Faster-moving molecules can escape. The surface loses energy as sweat evaporates.
+
+@speaker-notes
+
+Compare two different observations. Warming liquid changes its temperature, while evaporation changes its phase. The water molecules that enter the air retain their covalent O-H bonds. Humidity can matter because it affects evaporation; keep the example focused on energy transfer.
+
+=== layout: section
+
+# Why Ice Floats
+
+=== layout: two-panels
+
+# A Glacier Leaves A Clue
+
+@left
+
+![A large blue and white iceberg floats in Tasman Glacier Lake, New Zealand.](assets/lect02c-ch03-water/tasman-iceberg-pseudopanax.jpg)
+
+@right
+
+- An iceberg floats in Tasman Glacier Lake.
+- Ice and the surrounding fresh water are made of the same kind of molecule.
+- What must differ if the ice floats?
+
+@citation
+
+[Pseudopanax, Tasman Glacier Lake (2016)](https://commons.wikimedia.org/wiki/File:Iceberg_with_blue_ice_floating_in_Tasman_Glacier_Lake.jpg), public domain.
+
+@speaker-notes
+
+Give students 20 seconds to compare ice and liquid water, then collect the word "density" with a reason. The photograph shows floating ice. It does not show molecular geometry or measure density. The next slide supplies the molecular explanation.
+
+=== layout: big-image
+
+@image
+
+![Left: oxygens in an open arrangement in ice. Right: oxygens sit closer together in liquid water. Hydrogen positions are omitted.](assets/lect02c-ch03-water/ice-water-original.drawn.svg)
+
+@caption
+
+*Why Ordinary Ice Floats*
+
+Freezing arranges ordinary water molecules in an open hydrogen-bonded lattice. The same mass occupies more volume as ice, so its density is lower.
+
+@speaker-notes
+
+Contrast flexible liquid hydrogen bonding with the open, persistent arrangement in ordinary ice. The diagram shows where oxygen centers sit and omits the H positions. At ordinary pressure, fresh water is densest near 4 degrees Celsius. Use the same-mass comparison here: larger volume means lower density.
+
+=== layout: two-panels
+
+# Same Glass, Two Density Comparisons
+
+@left
+
+![Original raytraced model of one glass. The upper ice cube floats mostly below the ordinary-water surface. The lower cube is fully submerged and rests on the bottom.](assets/lect02b-ch02-elements/heavy-ice.webp)
+
+@right
+
+*Original Raytraced Model*
+
+- Top: ordinary H~2~O ice
+- Liquid: ordinary H~2~O water
+- Bottom: deuterated D~2~O ice
+
+
+Ordinary ice has an open lattice and floats in ordinary liquid water. The D~2~O cube is heavier for its size and is dense enough to sink in that same liquid.
+
+@citation
+
+Original BIOL 301 artwork.
+
+@speaker-notes
+
+Use the same vocabulary as the earlier model but swap the comparison. In the lattice slide, compare the same mass in two phases. In this glass, compare the density of each solid with the liquid. A denser solid at equal volume does not by itself establish that it will sink; the liquid is the reference. Read the native labels aloud for the recording.
+
+=== layout: one-panel
+
+# If Pond Ice Sank
+
+@body
+
+Ordinary ice forms an insulating layer at the surface of a pond. Liquid water can remain underneath.
+
+If ordinary pond ice sank, what would happen to the water exposed to the cold air?
+
+@speaker-notes
+
+Pause 20 seconds before debrief. Without a surface ice layer, more water would stay exposed to the cold air and deeper freezing could be more likely. Depth and climate matter. Stop here at the end of the 70-minute block. Leave the open-lattice explanation visible on the board. At 11:00, resume at "Which End Of Water Faces Each Ion?" and reuse the oxygen/hydrogen partial-charge convention.
+
+=== layout: one-panel
+
+# Which End Of Water Faces Each Ion?
+
+@body
+
+Water's O end is partially negative. Its H ends are partially positive. Salt separates into Na^+^ and Cl^-^ ions in water.
+
+- For each ion, draw an arrow from the water end that points toward it, or write O or H beside the ion.
+- Compare your two choices. Give one reason for each.
+
+@speaker-notes
+
+First slide after the Thursday break. Give individuals 30 seconds to draw or type two answers, 30 seconds to compare, and 15 seconds to revise or defend one. Invite a student to specify the sign at the preferred water end. Delay the hydration picture until the next slide. The prose route requires no drawing or partner.
+
+=== layout: two-panels
+
+# Water Orients Around Dissolved Ions
+
+@left
+
+![Water surrounds sodium with oxygens facing inward and chloride with hydrogens facing inward.](assets/lect02c-ch03-water/ion-hydration-original.drawn.svg)
+
+@right
+
+- Na^+^ attracts the partially negative oxygen end.
+- Cl^-^ attracts the partially positive hydrogen ends.
+- Water molecules around an ion form a *hydration shell*. The attractions are *ion-dipole* interactions.
+
+@speaker-notes
+
+Show both orientations together. Terms: water is the solvent, salt is the solute, and the resulting uniform mixture is an aqueous solution. A hydrated ion can coexist with undissolved solid at saturation. Distinguish ion-dipole attraction from the water-water hydrogen bonds in 02B.
+
+=== layout: one-panel
+
+# What Counts As A Solution?
+
+@body
+
+- A *solution* is a homogeneous mixture in which one or more solutes are distributed in a solvent
+- A *solvent* is the dissolving agent of a solution
+- The *solute* is the substance that is dissolved
+- An *aqueous solution* is one in which water is the solvent
+
+=== layout: two-panels
+
+# Which Parts Can Face Water?
+
+@left
+
+![A phospholipid bilayer has polar heads toward water at both surfaces and nonpolar tails toward the middle.](assets/lect02c-ch03-water/phospholipid-bilayer-simple.drawn.svg)
+
+@right
+
+- Polar groups can interact with water. Oils are largely nonpolar and dissolve poorly.
+- Phospholipids have a water-interacting head and nonpolar tails. In membranes their heads face water and their tails pack inward.
+
+@speaker-notes
+
+Connect the highlighted parts of the drawing to later membrane lectures. Association buries exposed nonpolar surface area. Poor mixing is a property of interactions in the system, not a separate repulsive force from water.
+
+=== layout: section
+
+# Water, Acids, And Bases
+
+=== layout: two-panels
+
+# Water Ionization Is Reversible
+
+@left
+
+![Original schematic shows reversible water ionization; The forward and reverse reactions continue at equilibrium.](assets/lect02c-ch03-water/water-ionization-original.drawn.svg)
+
+@right
+
+Two water molecules can exchange a proton:
+
+2 H~2~O &#8652; H~3~O^+^ + OH^&#8722;^
+
+- Dynamic equilibrium: water molecules dissociate and reform at equal rates.
+
+=== layout: one-panel
+
+# Which Ion Is More Abundant?
+
+@body
+
+In pure water, H^+^ and OH^&#8722;^ concentrations are equal. A solute captures some H^+^. Predict which ion is now more abundant. Commit before the next slide.
+
+@speaker-notes
+
+Expected response: OH^&#8722;^ is more abundant than H^+^ after the dilute solution reaches equilibrium at a fixed temperature. Capturing H^+^ lowers its concentration; the water ion product stays constant, so the OH^&#8722;^ concentration is higher relative to H^+^. A solute that captures H^+^ acts as a base.
+
+=== layout: two-panels
+
+# Acids And Bases Change The Balance
+
+@left
+
+![Three adapted beakers show hydrogen ions outnumbering hydroxide in acid, equal amounts at neutrality, and hydroxide outnumbering hydrogen ions in base.](assets/lect02c-ch03-water/ion-balance-servier.svg)
+
+@right
+
+- An acid increases H^+^ concentration. If a base takes up H^+^, OH^-^ becomes more abundant than H^+^.
+- Acidic: H^+^ > OH^-^. Neutral: H^+^ = OH^-^. Basic: H^+^ < OH^-^.
+
+@citation
+
+[Servier Medical Art](https://smart.servier.com/) via Bioicons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Cropped, graduations and labels removed, ion marks added.
+
+@speaker-notes
+
+The ion counts are qualitative. Water molecules and other ions are omitted. In aqueous solution H+ is shorthand for hydrated protons, represented at this level as H3O+. The current Servier terms are not the historical icon grant. See the development notes for the original version and rights evidence.
+
+=== layout: one-panel
+
+# *The pH Scale*
+
+@body
+
+- For dilute water-based solutions at 25&#176;C: &#91;H^+^&#93;&#91;OH^-^&#93; = 10^-14^ in (mol/L)^2^.
+- pH = -log~10~ of the numerical value of &#91;H^+^&#93; in mol/L.
+- Neutral water: &#91;H^+^&#93; = 10^&#8722;7^ mol/L; pH = 7.
+
+=== layout: two-panels
+
+# Why Does Lower pH Mean More H+?
+
+@left
+
+Two aqueous samples have pH 7 and pH 5. A larger pH number looks like it should mean more H^+^.
+
+Use &#91;H^+^&#93; = 10^-pH^ mol/L. Which has more H^+^ per liter? By what factor?
+
+@right
+
+- Write or type both concentrations (90 s).
+- Compare how you handled the negative sign (90 s).
+- Revise or defend your answer (30 s).
+
+@speaker-notes
+
+Pause on this slide in the recording. The assigned p. 2 exercise compares buffered tubes with the same pH values. Ask students which sample has the higher concentration and what information they would need to compare totals. Have them mark the original prediction before working the ratio. If they finish early, ask how pH 8 versus pH 6 would compare.
+
+=== layout: one-panel
+
+# Feedback: Compare The Exponents
+
+@body
+
+{table-style=standard}
+| Sample pH | Hydrogen-ion concentration |
+| --- | --- |
+| 7 | 10^-7^ mol/L |
+| 5 | 10^-5^ mol/L |
+
+10^-5^ divided by 10^-7^ is 10^2^. The pH 5 sample has a *100-fold higher* H^+^ concentration.
+
+@speaker-notes
+
+We need the sample volumes to compare total amount. Subtract the exponents for the ratio, or count two tenfold steps. The same factor applies to pH 6 versus 8, with pH 6 higher in concentration.
+
+=== layout: section
+
+# Buffers
+
+=== layout: one-panel
+
+# What Does A Buffer Have In Reserve?
+
+@body
+
+A buffer contains a weak acid and its conjugate base. The base can accept added H^+^. The acid can donate H^+^ when a base is added.
+
+Cells depend on a suitable pH. How much does a buffer help when more acid keeps coming?
+
+=== layout: big-image
+
+@image
+
+![Ideal model of pH versus added acid. The two solutions begin at pH 4.75. At 2 millimoles per liter, the solid buffer curve is about pH 4.4 and the dashed initially acidified unbuffered curve is about pH 2.7. At 6 millimoles per liter the solid curve is about pH 2.9.](assets/lect02c-ch03-water/buffer-comparison.svg)
+
+@caption
+
+*Which Solution Resists A pH Change?*
+
+Both start at pH 4.75. After 2 mmol of added acid per liter, which has changed less? What happens to the buffer curve as more acid is added?
+
+@speaker-notes
+
+This is an ideal calculation. The dashed comparison is an initially acidified unbuffered solution. Give students 30 seconds to write a choice and read both values, 30 seconds to compare or defend solo, and 15 seconds to revise. Read the plotted values aloud if useful: 4.75 initially for both, near 4.4 and 2.7 at 2 mmol/L, buffer near 2.9 at 6 mmol/L. Leave the comparison for students. Pause for recording before advancing.
+
+=== layout: two-panels
+
+# Feedback: The Reserve Runs Down
+
+@left
+
+At 2 mmol/L added acid:
+
+- Buffer: pH 4.75 to about 4.4.
+- Initially acidified, unbuffered solution: pH 4.75 to about 2.7.
+
+@right
+
+The buffer changes less because its conjugate base takes up added H^+^. As that reserve declines, the buffered curve gets steeper over this part of the graph.
+
+@speaker-notes
+
+Compare the vertical changes at the same acid addition. The pH of the buffer does change. This figure uses a hypothetical monoprotic buffer and constant volume. It is an ideal model and neither curve represents blood or another physiological fluid. The curves do not imply an abrupt cutoff in capacity.
+
+=== layout: one-panel
+
+# From A Glass To A Cell
+
+@body
+
+- When ice floats, compare a solid with its liquid surroundings.
+- When an ion dissolves, compare the signs on the ion and water.
+- To compare pH or buffer response, use values at the same conditions and calculate the change.
+
+@speaker-notes
+
+For the live wrap, jump to Key Takeaways. The study route contains the optional comparisons and checks for independent review.
+
+=== layout: section
+
+# Study Route: Water In Other Settings
+
+=== layout: one-panel
+
+# How To Use The Study Route
+
+@body
+
+- Match the observation to a cause in *Six Properties Of Water*.
+- Practice glucose solubility, oil and water, and the calcium chloride concentration problem.
+- Use OpenStax 2.2 for the assigned reading. Practice page 2 has the pH comparison and worked key.
+
+=== layout: one-panel
+
+# Six Properties Of Water
+
+@body
+
+- Liquid at room temperature
+- Dissolves many ionic and polar substances
+- Cohesive; adheres to other materials
+- High specific heat
+- High heat of vaporization
+- Ice is less dense than liquid water
+
+=== layout: big-image
+
+@image
+
+![Original schematic pressure-temperature diagram labels ice, liquid water, water vapor, triple point, and critical point; phase boundaries are schematic](assets/lect02c-ch03-water/water-phase-diagram-original.drawn.svg)
+
+@caption
+
+*When Is Water Liquid?*
+
+At ordinary atmospheric pressure, water is liquid at room temperature.
+
+=== layout: two-panels
+
+# Hydrogen Bonds Change Partners
 
 @left
 
@@ -94,135 +494,34 @@ OpenStax Biology 2e Fig. 2.13: Rao et al. (CC BY-NC-SA 4.0). Access for free at 
 
 === layout: two-panels
 
-# *Which Bond Is It?*
+# More Than One Hydrogen Bond
 
 @left
 
-Classify each interaction: polar covalent, nonpolar covalent, ionic, or hydrogen bond.
-
-- O-H within one water molecule
-- O-H...O between two water molecules
-- Na+...Cl- in a salt crystal
-- C-C within ethane
-
-Write and commit all four (60 s).
+![A central water molecule shows four dashed hydrogen bonds to neighboring waters and polar covalent O-H bonds within the molecule](assets/lect02c-ch03-water/hydrogen-bonds-openstax-2-13.jpg)
 
 @right
 
-Compare with a partner (60 s). Explain shared electrons versus charged-particle attractions. Keep your first answers visible.
-
-Revise one answer (30 s) if your reasoning changes.
+- &#948;+ marks water's partially positive hydrogen end.
+- &#948;&#8722; marks water's partially negative oxygen end.
+- Opposite partial charges attract.
 
 @citation
 
-Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
-
-@speaker-notes
-Ask students to distinguish the covalent O-H bond inside a water molecule from hydrogen bonding between molecules. Listen for the mistaken claim that Na+ or Cl- forms a hydrogen bond with water; feedback should name ion-dipole attraction.
-
-=== layout: one-panel
-
-# *Feedback: Match Bond Type to the Interaction*
-
-@body
-
-{table-style=standard}
-| Interaction | Classification | Why |
-| --- | --- | --- |
-| O-H within water | Polar covalent | Unequal electron sharing |
-| O-H...O between waters | Hydrogen bond | Attraction between molecules |
-| Na+...Cl- in salt | Ionic | Opposite ion charges attract |
-| C-C within ethane | Nonpolar covalent | Nearly equal sharing |
-
-=== layout: section
-
-# Which properties of water help sustain life?
-
-=== layout: one-panel
-
-# *Four Properties of Water*
-
-@body
-
-- Cohesion and adhesion
-- Temperature moderation
-- Expansion upon freezing
-- Solvent versatility
-
-=== layout: one-panel
-
-# *Six Properties of Water*
-
-@body
-
-- Liquid at room temperature
-- Dissolves many ionic and polar substances
-- Cohesive; adheres to other materials
-- High specific heat
-- High heat of vaporization
-- Ice is less dense than liquid water
-
-=== layout: section
-
-# Liquid
-
-=== layout: big-image
-
-@image
-
-![Original schematic pressure-temperature diagram labels ice, liquid water, water vapor, triple point, and critical point; phase boundaries are schematic](assets/lect02c-ch03-water/water-phase-diagram-original.drawn.svg)
-
-@caption
-
-Property 1: water is liquid at room temperature.
-
-=== layout: section
-
-# Water as a Solvent
-
-=== layout: two-panels
-
-# *Six Essential Properties of Water*
-
-@left
-
-![Water molecules with solid O-H polar covalent bonds within each molecule and a dashed hydrogen bond between neighboring molecules.](assets/lect02c-ch03-water/water-polarity-original.drawn.svg)
-
-@right
-
-- (2) Polar water dissolves many solutes.
-- Solid O-H lines show covalent bonds within each molecule; the dashed line shows a hydrogen bond between molecules.
-- In NaCl solutions, ion-dipole attractions form hydration shells around separated ions.
-- Nonpolar fats and oils are hydrophobic and dissolve poorly.
-
-=== layout: one-panel
-
-# *Reddit AskScience Discussion*
-
-@body
-
-- [https\://www.reddit.com/r/askscience/comments/3ynxrk/what\_makes\_water\_such\_a\_good\_solvent/](https://www.reddit.com/r/askscience/comments/3ynxrk/what_makes_water_such_a_good_solvent/)
-- The post calls water a [pretty crummy solvent]{color=red}: it dissolves mainly ionic and very polar compounds.
-- Classify substances as nonpolar, polar, or ionic. Many sugars, proteins, and salts dissolve well.
-- Does this fit the evidence? What are the limits? Not all salts or proteins are freely soluble.
+Rao, Fletcher, Ryan, Tag, Hawkins (Texas A&M). [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/2-2-water), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-Water dissolves many, not all, ionic and polar substances. Solubility depends on the substance and conditions; many proteins have limited or condition-dependent solubility, and salts differ in solubility.
-
-=== layout: section
-
-# Cohesive and Adhesive
+Ask the class to point to one bond that crosses between molecules and one bond within a molecule.
 
 === layout: two-panels
 
-# *Six Essential Properties of Water*
+# Water Rises In A Narrow Tube
 
 @left
 
-- (3) Water is cohesive (attracted to itself) and adhesive (attracted to other surfaces).
-- Cohesion and adhesion help water fill vessels, line membranes, and lubricate tissues.
-- Blood is about 92 percent water; adhesion helps it fill vessels.
+- Water adheres to the tube wall. Cohesion connects those molecules to the rest of the liquid.
+- A narrower tube supports a greater rise in this comparison.
 
 @right
 
@@ -230,69 +529,7 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @citation
 
-OpenStax Biology 2e 2.17: Pearson-Scott Foresman; CC BY-NC-SA 4.0. Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *Water Cohesion is necessary for life!*
-
-@body
-
-- Hydrogen bonds are about 1/20 as strong as covalent bonds, yet constantly form and break.
-- Most water molecules bond with neighbors at any moment.
-- These attractions hold water together: [*cohesion*]{underline=true}.
-
-=== layout: one-panel
-
-# *Cohesion of Water Molecules*
-
-@body
-
-- Cohesion: hydrogen bonds hold water molecules together.
-- Adhesion: water is attracted to other materials, such as plant cell walls.
-- Together, cohesion and adhesion help water move upward in plants.
-
-=== layout: two-panels
-
-# Water Moves Through Plants
-
-@left
-
-![Original schematic shows cohesion and adhesion supporting upward water transport in plants; Roots take up water; cohesion links water molecules.](assets/lect02c-ch03-water/xylem-transport-original.drawn.svg)
-
-@right
-
-- H~2~O enters roots and rises through conducting cells.
-- Cohesion and adhesion to cell walls support this movement.
-
-=== layout: one-panel
-
-# *Water is everywhere!*
-
-@body
-
-![Original schematic shows a phospholipid bilayer with hydrophilic heads facing water and hydrophobic tails facing inward](assets/lect02c-ch03-water/phospholipid-bilayer-simple.drawn.svg)
-
-=== layout: one-panel
-
-# *Aquaporin*
-
-@body
-
-![Original schematic shows water molecules moving through an aquaporin pore across a membrane](assets/lect02c-ch03-water/aquaporin-channel-original.drawn.svg)
-
-=== layout: two-panels
-
-# Water-Conducting Cells
-
-@left
-
-![Original schematic compares tracheids and vessel elements, two xylem water-conducting cell types; Long, narrow conducting cells; not to scale](assets/lect02c-ch03-water/xylem-cell-types-original.drawn.svg)
-
-@right
-
-- Two types of water-conducting cells.
-- Scale: 300 &#181;m.
+Pearson-Scott Foresman, [public-domain capillary diagram](https://commons.wikimedia.org/wiki/File:Capillary_Attraction_Repulsion_(PSF)_(bjl).svg). Reproduced in OpenStax, Biology 2e. Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -309,80 +546,24 @@ OpenStax Biology 2e 2.17: Pearson-Scott Foresman; CC BY-NC-SA 4.0. Access for fr
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Figure 2.16 credit: Cory Zanker.
-
-=== layout: one-panel
-
-
-@body
-
-![OpenStax figure 2.18 shows a water strider standing on the water surface](assets/lect02c-ch03-water/openstax-2-18.jpeg)
-
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Figure 2.18 credit: Tim Vickers.
-
-=== layout: section
-
-# Water Moderates Temperature
-
-=== layout: one-panel
-
-# *Moderation of Temperature by Water*
-
-@body
-
-- Water absorbs heat from warmer air and releases it to cooler air.
-- Its temperature changes little as it absorbs or releases much heat.
+Cory Zanker. [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/2-2-water), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: two-panels
 
-# *Six Essential Properties of Water*
+# Water-Conducting Cells
 
 @left
 
-{table-style=standard}
-| Material | cal/g/&#176;C |
-| --- | --- |
-| Water, liquid (15&#176;C) | 1.000 |
-| Ice | 0.50 |
-| Steam (100&#176;C) | 0.482 |
-| Ethanol | 0.586 |
-| Wood | 0.40 |
-| Aluminum | 0.215 |
+![Original schematic compares tracheids and vessel elements, two xylem water-conducting cell types; Long, narrow conducting cells; not to scale](assets/lect02c-ch03-water/xylem-cell-types-original.drawn.svg)
 
 @right
 
-{table-style=standard}
-| Material | cal/g/&#176;C |
-| --- | --- |
-| Glass | 0.20 |
-| Iron/steel | 0.108 |
-| Copper | 0.0924 |
-| Silver | 0.0562 |
-| Gold | 0.0308 |
-
-@citation
-
-OpenStax University Physics Vol. 2, Table 1.3 (CC BY 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-Water has a high specific heat: 1 calorie raises 1 g by 1 degree C. For equal masses, metals warm more than water with the same energy.
+- Two types of water-conducting cells.
+- The schematic compares cell types and is not to scale.
 
 === layout: one-panel
 
-# *Specific Heat*
-
-@body
-
-- Water's [high specific heat]{color=red} is linked to hydrogen bonding.
-- Breaking bonds absorbs heat; forming them releases heat.
-- This limits temperature swings in organisms and environments.
-
-=== layout: one-panel
-
-# *Ocean Water Moderates Coastal Temperatures*
+# Coastal And Inland Summer Temperatures
 
 @body
 
@@ -401,155 +582,11 @@ Water has a high specific heat: 1 calorie raises 1 g by 1 degree C. For equal ma
 
 NOAA NCEI Climate Normals, 1991-2020; August daily high (&#176;F).
 
-=== layout: two-panels
-
-# *Six Essential Properties of Water*
-
-@left
-
-- (5) Water has a [high heat of vaporization]{color=red}: at 100&#176;C and 1 atm, about 540 calories are needed to turn 1 gram of water into vapor.
-
-@right
-
-![Original schematic shows water molecules leaving a warm liquid surface as vapor while the remaining liquid cools; The remaining liquid loses heat and cools.](assets/lect02c-ch03-water/evaporation-cooling-original.drawn.svg)
-
-=== layout: one-panel
-
-# *_Evaporative Cooling_*
-
-@body
-
-- Evaporation changes a liquid into a gas.
-- A liquid absorbs its [*heat of vaporization*]{color=red} as it changes to gas.
-- As a liquid evaporates, its remaining surface cools. This is *evaporative cooling*.
-- Evaporative cooling helps stabilize temperatures in organisms and bodies of water.
-
-=== layout: section
-
-# Ice Floats
-
-=== layout: two-panels
-
-# *Six Essential Properties of Water*
-
-@left
-
-![OpenStax figure 2.14 shows an ice lattice and frozen lake](assets/lect02c-ch03-water/openstax-2-14.jpeg)
-
-@citation
-
-OpenStax Biology 2e (CC BY-NC-SA 4.0); art: Jane Whitney and Carlos Ponte.
-
-@right
-
-- (6) Ice floats. As water cools, molecules lose energy and move more slowly.
-- In ice, persistent hydrogen bonds hold molecules farther apart than in liquid water, lowering density.
-
-=== layout: one-panel
-
-# *Floating Ice provides Insulation for Life*
-
-@body
-
-- Ice is less dense than liquid water. Fresh water is densest near 4&#176;C.
-- Predict: If ice sank, how might a pond change in winter?
-
-@speaker-notes
-
-Without an insulating surface ice layer, more water would be exposed to cooling and deeper freezing would be more likely. The outcome depends on climate and pond depth.
-Surface ice slows further cooling, so water can remain liquid below it.
-
-=== layout: big-image
-
-@image
-
-![Schematic compares the open oxygen arrangement in ice with the closer arrangement in liquid water; hydrogen positions are omitted.](assets/lect02c-ch03-water/ice-water-original.drawn.svg)
-
-@caption
-
-Ice (left): hydrogen bonds form a stable, open structure that occupies more volume for the same mass. Liquid water (right): hydrogen bonds break and reform.
-
-=== layout: two-panels
-
-# Freezing Can Damage Biological Samples
-
-@left
-
-![Original schematic shows a biological sample prepared for rapid cooling](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
-
-@right
-
-- Ice: hydrogen bonds are stable.
-- Liquid water: hydrogen bonds break and reform.
-- Ice crystal growth can damage biological materials.
-  - This can cause freezer burn in meat.
-  - It can make biological samples difficult to freeze without damage.
-
-=== layout: two-panels
-
-# Small Biological Sample
-
-@left
-
-![Original schematic shows a small biological sample on a support before rapid cooling](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
-
-@right
-
-The droplet contains a 3 &#181;L sample.
-
-=== layout: two-panels
-
-# Cooling Rates for Frozen Samples
-
-@left
-
-![Original schematic shows a probe above a biological sample in a cooling chamber](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
-
-@right
-
-- Liquid ethane: cools 100,000 &#176;C/s.
-- Liquid nitrogen: -196 &#176;C (-321 &#176;F); cools 10 &#176;C/s.
-
-@citation
-
-Spring 2024 BIOL 301: cooling rates and temperatures; source and conditions unrecorded.
-
-=== layout: one-panel
-
-# *Cubic ice and vitreous ice*
-
-@body
-
-![Cryo-EM micrograph from Bhella (2019), figure 1b, explicitly identified in the source caption as cubic ice; no scale bar is shown.](assets/lect02c-ch03-water/icecc-cubic.jpg)
-
-![Near-focus cryo-EM micrograph from Bhella (2019), figure 1e; its phase identification is contextual in the article and the crop has no scale bar.](assets/lect02c-ch03-water/icecc-vitreous.jpg)
-
-![Schematic compares stable hydrogen bonds in ice with bonds that break and reform in liquid water; hydrogen positions are omitted.](assets/lect02c-ch03-water/ice-water-original.drawn.svg)
-
-@speaker-notes
-
-The schematic compares stable hydrogen bonds in ice with bonds that break and reform in liquid water. For equal mass, ice's open arrangement occupies more volume. The oxygen centers are shown, but hydrogen positions are omitted. Neither micrograph has a scale bar.
-
-@citation
-
-David Bhella 2019, Fig. 1b/e (CC BY 4.0); 1b captioned cubic, 1e contextual. No scale bar.
-
-=== layout: one-panel
-
-# *Six Essential Properties of Water*
-
-@body
-
-- (1) Liquid at room temperature
-- (2) Good solvent &#8211; dissolves many substances
-- (3) Both cohesive and adhesive &#8211; forms droplets
-- (4) High specific heat &#8211; warms and cools slowly
-- (5) High heat of vaporization &#8211; substantial energy is needed to turn liquid water into vapor at its boiling point.
-- (6) Ice floats &#8211; solid water slightly less dense than liquid water
-
 === layout: multiple-choice
 
 @question
+
+*Check: Water And Temperature*
 
 Water has an unusually [high specific heat]{color=red}. This is directly related to which one of the following?
 
@@ -563,43 +600,53 @@ Water has an unusually [high specific heat]{color=red}. This is directly related
 
 [Answer\: B]{color=red}
 
-=== layout: section
-
-# Solvent of Life
-
-=== layout: one-panel
-
-# *The Solvent of Life*
-
-@body
-
-- A *solution* is a homogeneous mixture in which one or more solutes are distributed in a solvent
-- A *solvent* is the dissolving agent of a solution
-- The *solute* is the substance that is dissolved
-- An *aqueous solution* is one in which water is the solvent
-
 === layout: two-panels
 
-# Water Orients Around Dissolved Ions
+# When Freezing Changes A Sample
 
 @left
 
-![Original schematic shows water orientation around dissolved ions and ion-dipole attraction; Dotted attractions are ion-dipole interactions, not hydrogen bonds.](assets/lect02c-ch03-water/ion-hydration-original.drawn.svg)
+![A schematic shows a small droplet on a support before cooling.](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
 
 @right
 
-- Water's partial charges attract ions and polar molecules.
-- Oxygen's partial-negative end orients toward Na+.
-- Water's partial-positive hydrogen ends orient toward Cl-.
-- These ion-dipole attractions help separate ions; they are not hydrogen bonds.
+- Ice crystals can damage a specimen.
+- Under suitable cooling conditions, water can form glass-like, noncrystalline ice. This is useful when preserving small biological structures for imaging.
 
-@citation
+@speaker-notes
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+This retains the conceptual contrast from the older cryo-EM slides. Specific cooling rates and the phase of an ambiguous micrograph are omitted. The relevant setup, sample dimensions, and conditions were insufficient to support the original quantitative comparison.
 
 === layout: two-panels
 
-# *Salt Ionization in Water*
+# What Counts As Water Evidence?
+
+@left
+
+![Scale model compares a 6 m impact crater with the 35 m image field; the dated panels schematically show the reported decrease in bright exposed ice.](assets/lect02c-ch03-water/mars-ice-comparison-model.drawn.svg)
+
+Left: Oct 2008. Right: Jan 2009.
+
+@right
+
+- NASA identified water ice in this crater. What changed in the bright area?
+- Webb detected water vapor on exoplanet WASP-96 b. Would either finding establish life? Why?
+
+@citation
+
+[NASA/JPL-Caltech/University of Arizona](https://science.nasa.gov/photojournal/underground-ice-on-mars-exposed-by-impact-cratering/); [NASA Exoplanets](https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/)
+
+@speaker-notes
+
+The diagram uses NASA-reported dimensions to compare a 6 m crater with a 35 m image field; its dated panels are schematic, not NASA photographs. NASA's image pair shows the same crater on Mars, first on October 18, 2008 (left) and again on January 14, 2009 (right). The bright patch became smaller as some ice sublimed and dust obscured the remaining ice. Neither observation establishes life or liquid water on Mars. NASA announced 6,000 confirmed exoplanets in September 2025; Kepler led the first detailed census of exoplanets. Webb detected water vapor in the atmosphere of WASP-96 b, a gas giant; that atmospheric detection does not establish life.
+
+=== layout: subsection
+
+# Solution Chemistry
+
+=== layout: two-panels
+
+# Reading A Hydration Shell
 
 @left
 
@@ -607,7 +654,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), figure 2.15.
+[OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/2-2-water), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @right
 
@@ -615,7 +662,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), figure 2.15.
 
 === layout: one-panel
 
-# *Water as a Polar Solvent*
+# How Water Separates Salt Ions
 
 @body
 
@@ -623,7 +670,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), figure 2.15.
 
 === layout: two-panels
 
-# *The Hydration Shell*
+# When Will A Protein Dissolve?
 
 @left
 
@@ -646,35 +693,13 @@ Ask: Can solid salt remain when dissolved Na^+^ and Cl^-^ ions have hydration sh
 
 === layout: one-panel
 
-# *The Hydration Shell*
+# Model: Water Around A Protein
 
 @body
 
 ![Illustrative lysozyme hydration-shell model; water positions are not PDB coordinates; Exposed polar and charged groups interact with surrounding water](assets/lect02c-ch03-water/lysozyme-hydration-shell.drawn.svg)
 
 PDB structure: 1LYZ, rendered with Goodsell oxillustrate. Water-shell positions are illustrative.
-
-=== layout: two-panels
-
-# Partial Charges in Water
-
-@left
-
-![A central water molecule shows four dashed hydrogen bonds to neighboring waters and polar covalent O-H bonds within the molecule](assets/lect02c-ch03-water/hydrogen-bonds-openstax-2-13.jpg)
-
-@right
-
-- &#948;+ marks water's partially positive hydrogen end.
-- &#948;&#8722; marks water's partially negative oxygen end.
-- These opposite partial charges attract neighboring water molecules.
-
-@citation
-
-Rao et al., Texas A&M; OpenStax Biology 2e (CC BY-NC-SA 4.0).
-
-@speaker-notes
-
-Ask the class to point to one bond that crosses between molecules and one bond within a molecule.
 
 === layout: multiple-choice
 
@@ -695,15 +720,6 @@ Glucose is soluble because its hydroxyl groups can form hydrogen bonds with wate
 
 === layout: one-panel
 
-# *_Solute Concentration in Aqueous Solutions_*
-
-@body
-
-- Most chemical reactions in organisms involve solutes dissolved in water
-- Use mass to calculate solute amount in an aqueous solution.
-
-=== layout: one-panel
-
 
 @body
 
@@ -715,6 +731,8 @@ Glucose is soluble because its hydroxyl groups can form hydrogen bonds with wate
 === layout: multiple-choice
 
 @question
+
+*Make One Liter Of Solution*
 
 To make 1 L of 1 M CaCl~2~, what mass do you need? What final volume?
 
@@ -729,48 +747,9 @@ To make 1 L of 1 M CaCl~2~, what mass do you need? What final volume?
 
 [Answer\: E]{color=red}
 
-=== layout: two-panels
-
-# *Water on Mars: What Does the Evidence Show?*
-
-@left
-
-![Scale model compares a 6 m impact crater with the 35 m image field; the dated panels schematically show the reported decrease in bright exposed ice.](assets/lect02c-ch03-water/mars-ice-comparison-model.drawn.svg)
-
-Left: Oct 2008. Right: Jan 2009.
-
-@right
-
-- NASA identified water ice in this crater. What changed in the bright area?
-- Webb detected water vapor on exoplanet WASP-96 b. Would either finding establish life? Why?
-
-@citation
-
-[NASA/JPL-Caltech/University of Arizona](https://science.nasa.gov/photojournal/underground-ice-on-mars-exposed-by-impact-cratering/); [NASA Exoplanets](https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/)
-
-@speaker-notes
-
-The diagram uses NASA-reported dimensions to compare a 6 m crater with a 35 m image field; its dated panels are schematic, not NASA photographs. NASA's image pair shows the same crater on Mars, first on October 18, 2008 (left) and again on January 14, 2009 (right). The bright patch became smaller as some ice sublimed and dust obscured the remaining ice. Neither observation establishes life or liquid water on Mars. NASA announced 6,000 confirmed exoplanets in September 2025; Kepler led the first detailed census of exoplanets. Webb detected water vapor in the atmosphere of WASP-96 b, a gas giant; that atmospheric detection does not establish life.
-
 === layout: one-panel
 
-# *_Hydrophilic and Hydrophobic Substances_*
-
-@body
-
-- A *hydrophilic* substance is one that has an affinity for water
-- A *hydrophobic* substance is one that does not have an affinity for water
-- Oil molecules are hydrophobic because they have relatively non-polar bonds
-- Membrane phospholipids are *amphipathic*: each has a polar, hydrophilic head and nonpolar, hydrophobic tails.
-- In a membrane, heads face water on either side; tails pack inward, away from water.
-
-=== layout: section
-
-# The Hydrophobic Effect
-
-=== layout: one-panel
-
-# *Predict: Oil and Water*
+# Predict: Oil And Water
 
 @body
 
@@ -788,6 +767,8 @@ Invite a brief individual commitment. Oil is mostly nonpolar and water is polar,
 
 @caption
 
+*Which Arrangement Exposes Less Surface?*
+
 Count the nearby blue dots in A and B. Which arrangement leaves fewer waters near the nonpolar molecules? Record A or B and one reason.
 
 @speaker-notes
@@ -802,33 +783,17 @@ Have students count and commit before revealing the comparison. The dots are a t
 
 @caption
 
+*Feedback: Less Nonpolar Surface Faces Water*
+
 Association reduces nonpolar surface exposed to water, so fewer nearby waters are constrained and water entropy can rise.
 
 @speaker-notes
 
 In this model, A has 7 x 2 = 14 nearby waters; B has 9 nearby and 5 more distant. Clarify that this simplified comparison illustrates one contribution to hydrophobic association. Water positions are not fixed; there are no stable rigid cages and no water is lost. The five dots drawn farther away are still part of the same fourteen-water model.
 
-=== layout: two-panels
-
-# *Nonpolar Contacts and Water Entropy*
-
-@left
-
-- A: 7 nearby waters around each of two separated nonpolar molecules.
-- B: 9 nearby waters around an associated pair; 5 are more distant.
-
-@right
-
-- Both drawings show 14 waters total: 7 x 2 = 14, and 9 + 5 = 14.
-- Association exposes less nonpolar surface; fewer nearby waters can be constrained, which can increase water entropy.
-
-@speaker-notes
-
-Treat the counts as model counts, not a literal count around real molecules. Water remains present and dynamically arranged; the comparison does not imply stable rigid cages or water loss.
-
 === layout: one-panel
 
-# *Biomolecule Polarity*
+# Biomolecule Polarity
 
 @body
 
@@ -850,60 +815,17 @@ OpenStax, _Biology 2e_, sections 2.2 and 3.3 (CC BY-NC-SA 4.0). Access for free 
 
 Glucose and glycerol are polar; wax is mostly nonpolar; phosphatidylcholine has both water-interacting and water-avoiding regions. In a bilayer, polar heads face aqueous surroundings and nonpolar tails face inward.
 
-=== layout: section
-
-# What is pH?
-
 === layout: one-panel
 
-# *What Is pH?*
+# Aquaporin
 
 @body
 
-- pH measures hydrogen-ion concentration, written &#91;H^+^&#93;, on an inverse logarithmic scale.
-  - A lower pH means a higher &#91;H^+^&#93;; the negative sign reverses the direction of the exponent.
+![Original schematic shows water molecules moving through an aquaporin pore across a membrane](assets/lect02c-ch03-water/aquaporin-channel-original.drawn.svg)
 
 === layout: one-panel
 
-# *Acidic and Basic Conditions*
-
-@body
-
-- A proton (H^+^) can shift between water molecules, leaving its electron behind.
-- The molecule that loses H^+^ becomes hydroxide (OH^&#8722;^); the one that gains it becomes hydronium (H~3~O^+^).
-- Changes in H^+^ and OH^&#8722;^ concentrations affect cell chemistry.
-
-=== layout: two-panels
-
-# Water Ionization Is Reversible
-
-@left
-
-![Original schematic shows reversible water ionization; The forward and reverse reactions continue at equilibrium.](assets/lect02c-ch03-water/water-ionization-original.drawn.svg)
-
-@right
-
-Two water molecules can exchange a proton:
-
-2 H~2~O &#8652; H~3~O^+^ + OH^&#8722;^
-
-- Dynamic equilibrium: water molecules dissociate and reform at equal rates.
-
-=== layout: one-panel
-
-# *Which Ion Is More Abundant?*
-
-@body
-
-In pure water, H^+^ and OH^&#8722;^ concentrations are equal. A solute captures some H^+^. Predict which ion is now more abundant. Commit before the next slide.
-
-@speaker-notes
-
-Expected response: OH^&#8722;^ is more abundant than H^+^ after the dilute solution reaches equilibrium at a fixed temperature. Capturing H^+^ lowers its concentration; the water ion product stays constant, so the OH^&#8722;^ concentration is higher relative to H^+^. A solute that captures H^+^ acts as a base.
-
-=== layout: one-panel
-
-# *Acids*
+# How An Acid Raises H+
 
 @body
 
@@ -912,7 +834,7 @@ Expected response: OH^&#8722;^ is more abundant than H^+^ after the dilute solut
 
 === layout: one-panel
 
-# *Bases*
+# Two Ways A Base Lowers H+
 
 @body
 
@@ -921,59 +843,18 @@ Expected response: OH^&#8722;^ is more abundant than H^+^ after the dilute solut
 {table-style=standard}
 | Base action | Example | Effect on H^+^ |
 | --- | --- | --- |
-| Accepts H^+^ | NH~3~ + H^+^ &#8594 NH~4~^+^ | NH~3~ binds H^+^ |
-| Releases OH^&#8722;^ | NaOH &#8594 Na^+^ + OH^&#8722;^ | OH^&#8722;^ + H^+^ &#8594 H~2~O; OH^&#8722;^ combines with H^+^ |
+| Accepts H^+^ | NH~3~ + H^+^ &#8594; NH~4~^+^ | NH~3~ binds H^+^ |
+| Releases OH^&#8722;^ | NaOH &#8594; Na^+^ + OH^&#8722;^ | OH^&#8722;^ + H^+^ &#8594; H~2~O; OH^&#8722;^ combines with H^+^ |
 
 @speaker-notes
 
 For the earlier H^+^ capture prediction, OH^&#8722;^ is more abundant than H^+^ at equilibrium. Capturing H^+^ makes the solute a base.
 
-=== layout: one-panel
-
-# *The pH Scale*
-
-@body
-
-- At 25&#176;C: &#91;H^+^&#93;&#91;OH^&#8722;^&#93; = 10^&#8722;14^.
-- pH = negative base-10 log &#91;H^+^&#93;, with &#91;H^+^&#93; in mol/L.
-- Neutral water: &#91;H^+^&#93; = 10^&#8722;7^ mol/L; pH = 7.
-
-=== layout: two-panels
-
-# *Why Does Lower pH Mean More H+?*
-
-@left
-
-Your partner says pH 8 has more H^+^ than pH 6 because 8 is larger. Correct the claim.
-
-- Work alone 90 s: calculate both &#91;H^+^&#93; values and the fold difference.
-- State what the negative sign does.
-
-@right
-
-- Compare for 90 s. Explain the exponents, not just the direction.
-- Revise for 30 s if needed; keep your first answer visible.
-
-@speaker-notes
-Listen for students treating pH as the concentration. Ask them to write both powers of ten before comparing. Have students preserve the first response and revise after comparing reasoning.
-
-=== layout: one-panel
-
-# *Feedback: Compare the Exponents*
-
-@body
-
-{table-style=standard}
-| pH | &#91;H^+^&#93 |
-| --- | --- |
-| 8 | 10^-8^ M |
-| 6 | 10^-6^ M |
-
-The pH 6 sample has 10^2^, or 100 times, more H^+^. Lower pH means higher &#91;H^+^&#93;.
-
 === layout: multiple-choice
 
 @question
+
+*Check: A Sample At pH 6*
 
 What is the &#91;H+&#93; concentration in a urine sample that has a pH of 6?
 
@@ -987,40 +868,6 @@ What is the &#91;H+&#93; concentration in a urine sample that has a pH of 6?
 
 [Answer\: A]{color=red}
 
-=== layout: two-panels
-
-# Compare H^+^ and OH^-^ Concentrations
-
-@left
-
-![Acidic, neutral and basic beakers show more hydrogen ions, equal numbers, then more hydroxide ions.](assets/lect02c-ch03-water/ion-balance-servier.svg)
-
-@right
-
-- Acidic solution: H^+^ exceeds OH^-^.
-- Neutral solution: H^+^ equals OH^-^.
-- Basic solution: OH^-^ exceeds H^+^.
-
-Symbols show relative amounts only.
-
-@citation
-
-[Servier Medical Art (CC BY 3.0)](https://smart.servier.com/), via Bioicons.
-
-@speaker-notes
-
-The ion counts are a qualitative comparison only; water and other ions are omitted. Ask why a solution with fewer H^+^ ions has a higher pH.
-
-=== layout: one-panel
-
-# *pH Range*
-
-@body
-
-- Acidic: pH < 7. Basic: pH > 7.
-- Most biological fluids: pH 6-8; stomach: below 2.
-- Each pH unit is a tenfold change in H^+^; OH^&#8722;^ changes inversely.
-
 === layout: big-image
 
 @image
@@ -1028,6 +875,8 @@ The ion counts are a qualitative comparison only; water and other ions are omitt
 ![Original vertical pH scale shows hydrogen and hydroxide ion balance at acidic, neutral, and basic values.](assets/lect02c-ch03-water/ph-ion-balance.drawn.svg)
 
 @caption
+
+*Compare H+ And OH-*
 
 Moving down the scale, what happens to the relative abundance of H^+^ and OH^-^?
 
@@ -1037,19 +886,21 @@ H^+^ becomes less abundant relative to OH^-^ as pH increases; at pH 7 and 25 C t
 
 === layout: one-panel
 
-# Examples Along the pH Scale
+# Examples Along The pH Scale
 
 @body
 
-- pH 0-6: acidic; 7: neutral; 8-14: basic.
+- At 25&#176;C: below pH 7 is acidic and above pH 7 is basic.
 - pH 1: battery acid; 2: gastric juice, lemon juice; 3: vinegar, wine, cola.
 - pH 4: tomato juice, beer; 5: black coffee, rainwater; 6: urine, saliva.
-- pH 7: pure water; near 7: blood, tears; 8: seawater, small-intestine fluid.
+- pH 7: pure water; near pH 7.4: blood, tears; 8: seawater, small-intestine fluid.
 - pH 10: milk of magnesia; 11: ammonia; 12: bleach; 14: oven cleaner.
 
 === layout: multiple-choice
 
 @question
+
+*Check: A One-Unit pH Change*
 
 Blood pH is about 7.4. What happens to &#91;H^+^&#93; if it falls to 6.4?
 
@@ -1062,71 +913,6 @@ Blood pH is about 7.4. What happens to &#91;H^+^&#93; if it falls to 6.4?
 @answer
 
 [Answer\: E]{color=red}
-
-=== layout: section
-
-# Buffers
-
-=== layout: one-panel
-
-# *Buffers*
-
-@body
-
-- The pH inside most living cells must stay close to 7.
-- *Buffers* limit changes in H^+^ and OH^&#8722;^ concentrations.
-- Most buffers contain a weak acid and its corresponding base. Together, they reversibly bind or release H^+^ ions.
-
-=== layout: two-panels
-
-# *Buffers Affect Solution pH Differently*
-
-@left
-
-![Original chart redraws approximate published pH-versus-drops data for water and 0.1 M sodium acetate buffer](assets/lect02c-ch03-water/buffer-response-redrawn.drawn.svg)
-
-@right
-
-- Adding HCl lowers pH sharply in water (blue).
-- In sodium acetate buffer (pink), pH changes gradually, then drops sharply after the buffer's effective range.
-
-@citation
-
-Berg et al., _Biochemistry_ 8e (2015), Fig. 1.17; approximate curve points, not tabulated data.
-
-=== layout: two-panels
-
-# *OpenStax Chapters 2 and 3: Course Roadmap*
-
-@left
-
-- OpenStax 2.1: Elements of life, atomic structure, compounds, isotopes, bonds, the periodic table, and molecular shape.
-- OpenStax 2.2: Water properties, hydrogen bonds, hydrophilic and hydrophobic substances, solutions, pH, and buffers.
-
-@right
-
-- OpenStax 2.3: Carbon, organic compounds, carbon chains, isomers, functional groups, and ATP.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# *Water: Structure Explains Function*
-
-@body
-
-- Polarity supports hydrogen bonds and ion-dipole attractions with dissolved ions.
-- Cohesion and adhesion help water move through plants; cohesion creates surface tension.
-- Hydrogen bonds help water resist temperature change; evaporation requires much energy.
-- Ice's open hydrogen-bonded structure makes it less dense than liquid water.
-- pH = -log &#91;H^+^&#93;; one pH unit lower means 10 times more H^+^.
-- Buffers reversibly bind or release H^+^, limiting pH change.
-
-@citation
-
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: bookend
 

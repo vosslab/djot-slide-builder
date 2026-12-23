@@ -209,6 +209,46 @@ Source for sperm measurements: ICRP Publication 89, paragraph 358. https://psec.
 
 === layout: two-panels
 
+# Same Volume, Different Surface
+
+@left
+
+**Group A:** One cube, 30 &micro;m on each side.
+
+**Group B:** 27 separate cubes, each 10 &micro;m on each side.
+
+Each group contains 27,000 &micro;m^3^.
+
+@right
+
+One cube has sides of 30 &micro;m. The other group has 27 separate cubes, each with sides of 10 &micro;m. All faces contact fluid.
+
+Which group exposes more total area? Calculate or sketch for 45 seconds, then compare or self-check for 45 seconds.
+
+@speaker-notes
+
+Commit before revealing the next slide. Each group has 27,000 &micro;m^3^ volume; compare all exposed faces, not just the outer faces of the assembled array. This geometric model does not measure exchange rate: membrane properties, gradients, and other factors also matter.
+
+=== layout: two-panels
+
+# Small Cells Have More Surface Area at Equal Volume
+
+@left
+
+![One 30 micrometer cube and 27 10 micrometer cubes have equal volume; the smaller cubes have three times the total surface area.](assets/lect06b-cells_1-intro/equal-volume-cells-and-total-surface-area.drawn.svg)
+
+@right
+
+- One 30 &#181;m cube: V = 30^3^ = 27,000 &#181;m^3^; SA = 6 x 30^2^ = 5,400 &#181;m^2^.
+- 27 cubes, each 10 &#181;m: V = 27 x 10^3^ = 27,000 &#181;m^3^; SA = 27 x 6 x 10^2^ = 16,200 &#181;m^2^.
+- Equal volume; small cubes have 3 times the total surface area.
+
+@speaker-notes
+
+If each length scales by n, surface area scales by n^2^ and volume by n^3^.
+
+=== layout: two-panels
+
 # Cell Size and Exchange
 
 @left
@@ -272,24 +312,6 @@ Have each student record an answer and calculate the three ratios from the table
 @citation
 
 OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-
-# Small Cells Have More Surface Area at Equal Volume
-
-@left
-
-![One 30 micrometer cube and 27 10 micrometer cubes have equal volume; the smaller cubes have three times the total surface area.](assets/lect06b-cells_1-intro/equal-volume-cells-and-total-surface-area.drawn.svg)
-
-@right
-
-- One 30 &#181;m cube: V = 30^3^ = 27,000 &#181;m^3^; SA = 6 x 30^2^ = 5,400 &#181;m^2^.
-- 27 cubes, each 10 &#181;m: V = 27 x 10^3^ = 27,000 &#181;m^3^; SA = 27 x 6 x 10^2^ = 16,200 &#181;m^2^.
-- Equal volume; small cubes have 3 times the total surface area.
-
-@speaker-notes
-
-If each length scales by n, surface area scales by n^2^ and volume by n^3^.
 
 === layout: big-image
 

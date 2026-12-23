@@ -12,6 +12,28 @@ color-theme: genetics
 
 ## March 18, 2027
 
+=== layout: two-panels
+
+# A Yeast Cell Changes Shape
+
+@left
+
+![Budding cells of Saccharomyces cerevisiae, a yeast model organism](assets/lect15b-cell_comm_1-intro/refresh/saccharomyces-cerevisiae-sem.jpg)
+
+@right
+
+- Some haploid yeast cells mate. The compatible types are _a_ and &alpha; (_alpha_).
+- Before they fuse, both cells grow a projection toward the other cell.
+- What can one cell learn about the other before they touch?
+
+@citation
+
+[Murtey and Ramasamy, budding yeast SEM](https://commons.wikimedia.org/wiki/File:Saccharomyces_cerevisiae_SEM.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Unchanged.
+
+@speaker-notes
+
+This SEM shows budding, not mating. Use the photo to introduce the organism. The next three original drawings model mating, where two compatible haploids can form one diploid. The budding and shmoo shapes represent different cellular behaviors. Some laboratory strains cannot switch mating type. Switching is not needed to reason through the depicted encounter.
+
 === layout: bookend
 
 # Learning Objectives
@@ -24,70 +46,94 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 9.1.
+[OpenStax _Biology 2e_, section 9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). Access for free at openstax.org.
 
-=== layout: section
+=== layout: big-image
 
-# Cells Communicate Across Different Distances
+@image
 
-=== layout: section
+![An a cell sends a-factor to the angular receptor on the alpha cell. The alpha cell sends alpha-factor to the round receptor on the a cell.](assets/lect15b-cell_comm_1-intro/refresh/yeast-factor-exchange-2027.drawn.svg)
 
-# How do cells send signals to other cells?
+@citation
 
-=== layout: one-panel
+Original BIOL 301 course illustration.
 
-# *Introduction to cell signaling*
+@caption
 
-@body
-
-- Why is chemical signaling important in nature?
-  - It lets organisms respond to their environment.
-  - Cells interpret environmental cues at the cellular and subcellular levels.
-
-=== layout: one-panel
-
-# *Signal transduction pathways*
-
-@body
-
-- Signal transduction pathways (cascades) can:
-  - rapidly amplify an initially small signal;
-  - regulate multiple enzymes through a single molecule; and
-  - produce a response specific to the cell type.
-
-=== layout: one-panel
-
-# *Signal Transduction*
-
-@body
-
-- Sketch a pathway; label:
-  - How is the signal sent?
-  - What detects it?
-  - How is it relayed?
-  - What changes in the target?
+The cells exchange signals. The _a_ cell releases _a_-factor. The &alpha; cell releases &alpha;-factor. Each factor binds a receptor on the opposite mating type.
 
 @speaker-notes
 
-Sample pathway: a sender releases a ligand; it binds a matching receptor; intracellular proteins relay the signal; the target changes gene expression, metabolism, or cell shape.
+Follow each arrow from the producing cell to the matching receptor. The shapes are symbols. An a cell expresses the alpha-factor receptor Ste2. An alpha cell expresses the a-factor receptor Ste3. See Michaelis and Herskowitz, https://pubmed.ncbi.nlm.nih.gov/6353246/.
 
-=== layout: section
+=== layout: big-image
 
-# Types of Signaling
+@image
+
+![Two polarized haploid yeast cells touch at their projections, with separate nuclei and cell boundaries.](assets/lect15b-cell_comm_1-intro/refresh/yeast-contact-2027.drawn.svg)
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@caption
+
+Each cell grows toward its partner. At contact, there are still two separate cells.
+
+@speaker-notes
+
+A change in direction and cell shape is a response. Ask students to point to evidence of contact and separate boundaries. Receptor distribution is omitted from this stage.
+
+=== layout: big-image
+
+@image
+
+![A diploid yeast cell has a continuous boundary and one nucleus. Colors trace the two parent cells.](assets/lect15b-cell_comm_1-intro/refresh/yeast-diploid-2027.drawn.svg)
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@caption
+
+Cell fusion joins the cytoplasm. Nuclear fusion brings the two haploid genomes together in one diploid cell.
+
+@speaker-notes
+
+The blended color tracks parentage, and the outlines and sizes are schematic. Ask students to name one event they could observe before fusion.
 
 === layout: one-panel
 
-# *Types of Signaling*
+# Which Cells Can Sense the Factor?
 
 @body
 
-- The signaling route depends in part on ligand stability and solubility, and on where target cells are located.
-  - [*Type of molecule transferred*]{underline=true} &#8211; hydrophobic or hydrophilic
-  - [*Distance the signal travels*]{underline=true} &#8211; related to how many cells it can reach
+Two haploid yeast cells sit in the same &alpha;-factor solution. Cell A has the &alpha;-factor receptor. Cell B lacks it. No cell shape has been measured yet.
+
+- Write down where the signal is present, which cell can receive it, and what you would look for as a response.
+- *60 sec alone, 45 sec to compare or check your three claims.*
+
+@speaker-notes
+
+Have students write or type before comparing. When solo, underline the evidence for each step and circle the missing observation. Use the next slide to separate a prediction about response from an observation of response.
+
+=== layout: one-panel
+
+# Feedback: Reach Is Not Reception
+
+@body
+
+- *Exposure:* the factor reaches both cells.
+- *Reception:* only A has the matching receptor.
+- *Response:* look for a change in A, such as a mating projection. This setup gives no response measurement yet.
+
+@speaker-notes
+
+Ask what could explain an A cell that binds the factor but stays round. Save the downstream possibility for 16B4, where shape depends on intracellular pathway proteins. Recording cue: pause on the question before advancing, then let students annotate their first answer.
 
 === layout: two-panels
 
-# *Local and Long-Distance Signaling*
+# How Far Does the Signal Travel?
 
 @left
 
@@ -95,47 +141,18 @@ Sample pathway: a sender releases a ligand; it binds a matching receptor; intrac
 
 @right
 
-- *Local signaling* reaches nearby cells or a directly connected cell.
-  - Autocrine signals target the signaling cell; gap-junction signals pass to connected cells; paracrine signals reach nearby cells.
-- *Long-distance signaling* carries signals through the bloodstream to distant cells (endocrine signaling).
+- *Autocrine:* back to the sending cell.
+- *Direct:* between connected or touching cells.
+- *Paracrine:* through local extracellular space.
+- *Endocrine:* through blood to distant sites.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, Fig. 9.2 ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
 
 @speaker-notes
 
-Ask, "Which cell receives each signal?" Use the figure to compare local routes with endocrine signaling across the body.
-
-=== layout: big-image
-
-@image
-
-![Gap junctions, plasmodesmata, and cell recognition](assets/lect15b-cell_comm_1-intro/refresh/direct-connections.drawn.svg)
-
-@citation
-
-Based on OpenStax, _Biology 2e_, section 9.1 (CC BY-NC-SA 4.0).
-
-@caption
-
-Gap junctions connect animal cells; plasmodesmata connect plant cells. Surface molecules support cell-cell recognition.
-
-
-=== layout: big-image
-
-@image
-
-![Paracrine signaling](assets/lect15b-cell_comm_1-intro/refresh/paracrine.drawn.svg)
-
-@citation
-
-Based on OpenStax, _Biology 2e_, section 9.1 (CC BY-NC-SA 4.0).
-
-@caption
-
-Local regulators from a secreting cell diffuse to nearby target cells.
-
+Ask someone to trace one route with a finger and name a likely exposed cell. Follow with the course synapse diagram to locate the short chemical leg of a signal that travels farther as an electrical impulse.
 
 === layout: big-image
 
@@ -145,12 +162,63 @@ Local regulators from a secreting cell diffuse to nearby target cells.
 
 @citation
 
-Based on OpenStax, _Biology 2e_, Figure 9.3 (CC BY-NC-SA 4.0).
+Original BIOL 301 course illustration.
 
 @caption
 
 An electrical signal triggers neurotransmitter release across the synapse to a target cell.
 
+=== layout: one-panel
+
+# Read the Rest of the Route
+
+@body
+
+- At a synapse, an impulse triggers transmitter release across a short gap.
+- A membrane receptor passes information inside by changing its own state or a relay.
+- Some ligands, such as steroid hormones, diffuse into cells to reach an internal receptor.
+
+Next, we will look for the first change inside the target cell.
+
+@speaker-notes
+
+Recall the gradient work in Lecture 09C. Draw one arrow for matter moving and a second arrow for an effect. These arrows answer different questions.
+
+=== layout: section
+
+# Study Figures for Signal Routes
+
+@speaker-notes
+
+Skip this set in class. It contains the expanded route drawings, the steroid and cAMP contrast, and a bacterial communication example.
+
+=== layout: big-image
+
+@image
+
+![Gap junctions, plasmodesmata, and cell recognition](assets/lect15b-cell_comm_1-intro/refresh/direct-connections.drawn.svg)
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@caption
+
+Gap junctions connect animal cells; plasmodesmata connect plant cells. Surface molecules support cell-cell recognition.
+
+=== layout: big-image
+
+@image
+
+![Paracrine signaling](assets/lect15b-cell_comm_1-intro/refresh/paracrine.drawn.svg)
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@caption
+
+Local regulators from a secreting cell diffuse to nearby target cells.
 
 === layout: big-image
 
@@ -160,56 +228,11 @@ An electrical signal triggers neurotransmitter release across the synapse to a t
 
 @citation
 
-Based on OpenStax, _Biology 2e_, Figure 9.2 (CC BY-NC-SA 4.0).
+Original BIOL 301 course illustration.
 
 @caption
 
 Hormone travels through blood to distant target cells that bind it.
-
-
-=== layout: one-panel
-
-# Which Cell Responds?
-
-@body
-
-- A hormone enters the bloodstream and reaches two distant tissues. Only tissue A responds. Which explanation fits?
-  - A. The hormone travels only as far as tissue A.
-  - B. Both tissues may be exposed, but only tissue A has a matching receptor.
-  - C. Tissue A must be closer to the endocrine cell.
-- In 60 seconds, write one choice and one piece of evidence. Then compare with a partner for 45 seconds; revise if needed.
-
-@speaker-notes
-
-Give a full minute for a private written choice before pairs talk. Collect a second choice or ask students to mark what changed. The response tests whether students separate travel range from reception specificity.
-
-=== layout: one-panel
-
-# Feedback: Reach Is Not Reception
-
-@body
-
-- *B* is best supported: the hormone can reach both tissues, but only tissue A has a matching receptor.
-- Exposure alone does not establish that a cell will respond.
-- Name both the signal's route and the receptor difference in your explanation.
-
-@speaker-notes
-
-Ask one pair to explain why A and C confuse signal travel with target-cell selection. Connect the distinction to the endocrine figure immediately before the question.
-
-=== layout: one-panel
-
-# Signal Reach And Cell Response
-
-@body
-
-- *Signal range* describes whether a signal travels locally or reaches distant cells.
-- *Reception* requires a target cell with a receptor that binds the signal.
-- A cell can encounter a signal without responding.
-
-@speaker-notes
-
-Use this distinction to bridge the signaling routes in this deck to the receptor mechanisms in Lecture 15C.
 
 === layout: big-image
 
@@ -223,7 +246,7 @@ Lipid-soluble ligands cross the plasma membrane and bind intracellular receptors
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, Fig. 9.4 ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -233,88 +256,15 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @caption
 
-Water-soluble ligands bind cell-surface receptors. Here, a G protein relays receptor activation to a cell response; cAMP and protein kinases provide another intracellular relay route.
+An extracellular ligand activates a cell-surface receptor. G protein, cAMP and protein kinase relay the message inside.
 
 @citation
 
-Voss, based on OpenStax, _Biology 2e_, Figures 9.6 and 9.12 (CC BY-NC-SA 4.0).
+Original BIOL 301 illustration by Neil R. Voss.
 
 @speaker-notes
 
-Pathway based on OpenStax, _Biology 2e_, Figures 9.6 and 9.12 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: section
-
-# Simple examples
-
-=== layout: two-panels
-
-# _S. cerevisiae_ mating
-
-@left
-
-![Budding cells of Saccharomyces cerevisiae, a yeast model organism](assets/lect15b-cell_comm_1-intro/refresh/saccharomyces-cerevisiae-sem.jpg)
-
-@right
-
-- The yeast _Saccharomyces cerevisiae_ is a single-celled eukaryote that can live as either a haploid or a diploid.
-- Yeast mate only as haploids. The two mating types are _a_ and &#945; (_alpha_).
-- Haploid yeast can switch mating type as often as once per cell cycle.
-
-@citation
-
-Murtey and Ramasamy, budding yeast SEM (CC BY 3.0), via Wikimedia Commons. No changes.
-
-@speaker-notes
-
-Mogana Das Murtey and Patchamuthu Ramasamy, scanning electron micrograph of budding _Saccharomyces cerevisiae_ (CC BY 3.0), via Wikimedia Commons. No changes.
-
-=== layout: big-image
-
-@image
-
-![Opposite haploid yeast types exchange mating factors that bind opposite-type receptors](assets/lect15b-cell_comm_1-intro/refresh/yeast-factor-exchange.drawn.svg)
-
-@citation
-
-Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
-
-@caption
-
-Haploid yeast cells of mating types a and alpha exchange factors that bind receptors on the opposite type.
-
-
-=== layout: big-image
-
-@image
-
-![Mating-factor responses polarize haploid yeast cells toward contact](assets/lect15b-cell_comm_1-intro/refresh/yeast-contact.drawn.svg)
-
-@citation
-
-Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
-
-@caption
-
-Mating-factor responses polarize each haploid cell toward its partner. The cells meet before their membranes and cytoplasm fuse.
-
-
-
-=== layout: big-image
-
-@image
-
-![Fusion of haploid yeast genomes produces a diploid cell](assets/lect15b-cell_comm_1-intro/refresh/yeast-diploid.drawn.svg)
-
-@citation
-
-Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
-
-@caption
-
-Fusion brings both haploid genomes together in one diploid cell.
-
-
+The concept references are OpenStax Biology 2e, Figures 9.6 and 9.12. Show that relay molecules can change inside even when the ligand remains outside.
 
 === layout: two-panels
 
@@ -332,37 +282,11 @@ Fusion brings both haploid genomes together in one diploid cell.
 
 @citation
 
-Vos (2005), [_PLoS Biology_](https://doi.org/10.1371/journal.pbio.0030398), CC BY 2.5; Kaiser et al. (2004), [_Annual Review of Microbiology_](https://doi.org/10.1146/annurev.micro.58.030603.123620).
+[Michiel Vos, _Myxococcus xanthus_ fruiting body](https://commons.wikimedia.org/wiki/File:Myxococcus_xanthus.png), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). Unchanged.
 
 @speaker-notes
 
 Michiel Vos, fruiting body with spores, from "Antisocial Behavior in Cooperative Bacteria," _PLoS Biology_ 3(11) (2005), https://doi.org/10.1371/journal.pbio.0030398; via Wikimedia Commons, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/. No changes. A-signal and C-signal roles: Kaiser, _Annual Review of Microbiology_ 58:75-98 (2004), https://doi.org/10.1146/annurev.micro.58.030603.123620.
-
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- Signals can act locally or travel long distances; route alone does not determine which cells respond.
-- Target-cell reception depends on a matching receptor.
-- Yeast mating factors coordinate the interaction and fusion of compatible haploid cells.
-- The same communication principles help explain signaling in multicellular organisms and microbes.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Classify signaling by the distance and route a signal travels.
-- Distinguish signal exposure from receptor-based reception.
-- Explain how chemical signals coordinate cell behavior.
 
 === layout: theend
 

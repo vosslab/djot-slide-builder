@@ -4,6 +4,36 @@
 
 ## [lect10b-energy.djot](lect10b-energy.djot)
 
+### December 2026 fresh course pass
+
+- The live sequence starts with matching endpoints and different activation barriers.
+  The new course-original, directly authored SVG `assets/lect10b-energy/same-endpoints.drawn.svg`
+  uses qualitative profiles. Chief evidence for the yeast example is [Wolfenden and Yuan
+  (2008), Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2664835/). The 440-year
+  uncatalyzed sucrose half-life at 25 °C is an extrapolated estimate, not a figure
+  measurement or a graph used in the slide. The profiles use no copied artwork.
+- The new original course illustration `assets/lect10b-energy/energy-recoil.drawn.svg`
+  depicts fall, compression, and lower rebound. Both arcs represent energy transfers.
+  No external artwork or data are used. The system discussion accounts for motion,
+  elastic and gravitational energy, thermal energy, and transfers across the boundary.
+  Both figures were drawn directly in their SVG files for this course. No separate creator
+  byline or license is assigned.
+- The 90-second individual classification and 90-second peer comparison are preserved
+  from the BPQ-adapted exercise. The new model sodium-potassium pump uses one ATP per
+  cycle and an illustrative +5.0 kcal/mol transport cost. Its linked protein mechanism
+  follows [OpenStax, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems)
+  and the six-step pump in 09C. The course art in “Could ATP Power An Ion Pump?”
+  summarizes generic transport and mechanical work. It represents no measured pump cost.
+- The ATP structure image remains unchanged in “ATP Has Two Jobs.” Its live source is
+  Section 6.4, Figure 6.13, with no separate creator in the figure caption. Attribution
+  includes CC BY-NC-SA 4.0 and links to the free book. Full OpenStax attribution:
+  Access for free at https://openstax.org/books/biology-2e/pages/1-introduction.
+
+### Pre-redesign reference and provenance
+
+The slide numbers below refer to the pre-redesign source. Diagram provenance continues
+to apply to the named assets where they are used in the new sequence.
+
 - Reading - OpenStax *Biology 2e*, Section 6.1 "Energy and Metabolism", Section 6.2
   "Potential, Kinetic, Free, and Activation Energy", Section 6.3 "The Laws of Thermodynamics",
   and Section 6.4 "ATP: Adenosine Triphosphate." Clark, Choi, and Douglas (2018, local 2026

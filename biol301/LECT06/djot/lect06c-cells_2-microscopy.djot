@@ -44,46 +44,7 @@ OpenStax, _Biology 2e_, section 4.1.
 
 @citation
 
-OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-# From Cells to Molecules
-
-@left
-
-![OpenStax logarithmic size scale from atoms and proteins through cells, eggs, and an adult, with microscope ranges](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
-
-@right
-
-- *The scale runs from centimeters through fractions of a nanometer.*
-- *Most plant and animal cells span about 10-100 &micro;m; many bacteria are about 1-10 &micro;m.*
-- *The diagram compares the size ranges of light, super-resolution, and electron microscopy.*
-
-@citation
-
-OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-@speaker-notes
-
-The recovered diagram keeps the original 2024 figure's labels and scale marks together. The colored arrows show broad ranges, not guarantees for every instrument or specimen.
-
-=== layout: two-panels
-# The Scale of Biological Structures
-
-@left
-
-![OpenStax logarithmic size scale from atoms and proteins through cells, eggs, and an adult, with microscope ranges](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
-
-@right
-
-- *The Scale of Biological Structures*
-
-OpenStax's scale marks biological structures from 0.1 nm through 1 m and shows the ranges of electron microscopy, light microscopy, and unaided vision.
-
-@citation
-
-OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 
 === layout: one-panel
 
@@ -96,49 +57,70 @@ OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.
   - [*Resolution*]{underline=true}, the minimum distance between two points that can still be distinguished
   - [*Contrast*]{underline=true}, visible differences in parts of the sample
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *A Bigger Image Is Not More Detail*
+# A Bigger Image Is Not More Detail
 
-@left
+@body
 
-![OpenStax logarithmic size scale with the light-microscope range and biological structures from atoms to adult humans](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
+**Teaching model:** A particle is 300 nm across; two features on it are 100 nm apart.
 
-@right
+- A: live-cell light image; resolution limit 200 nm.
+- B: the same A image enlarged on screen; resolution limit 200 nm.
+- C: electron image of a comparable fixed specimen; resolution limit 10 nm.
 
-A fixed sample contains a particle 300 nm across. Two features on the same particle are 100 nm apart. A standard light microscope resolves two points only when they are about 200 nm apart.
-
-Write a one-sentence claim: can this microscope distinguish the two features? Use the resolution limit as evidence. 45 seconds.
-
-@speaker-notes
-
-Have students write and commit individually before discussion. Invite them to compare reasoning with a partner for 60 seconds and revise the sentence. Keep the first prediction visible so they can evaluate it against the evidence.
-
-@citation
-
-OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: two-panels
-
-# *Use the Scale as Evidence*
-
-@left
-
-- No. The features are 100 nm apart, below the 200 nm resolution limit. The particle may be detected, but its features cannot be resolved.
-- Magnification enlarges images but cannot restore unresolved detail.
-- Higher-resolution electron microscopy reveals smaller structures, but preparation kills living cells.
-
-@right
-
-![OpenStax logarithmic size scale with the light-microscope range and biological structures from atoms to adult humans](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
-
-@citation
-
-OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Which record separates the two features? Which could follow movement in a series of frames? Write a choice and a reason for each: 45 seconds. Compare or self-check for 60 seconds; revise for 30 seconds.
 
 @speaker-notes
 
-Accept a reasoned distinction between the size of one object and the distance needed to distinguish two points. Explain that detecting an object is different from resolving features within it; larger magnification cannot establish detail below the resolution limit.
+Ask which distance must be resolved: the 100 nm separation, not the 300 nm width. A and B are the same optical record. Detection of a particle and resolution of two features are separate claims.
+
+=== layout: one-panel
+
+# Check the Image Claims
+
+@body
+
+- **Separation:** C. The 100 nm separation exceeds 10 nm but falls below 200 nm.
+- **Movement:** A, or a series of enlarged A frames, could follow a detectable object in a living cell. B adds no detail to A.
+- **C:** the fixed specimen can show structure, but this record cannot follow that living cell's movement.
+- Contrast makes features distinguishable from their surroundings; it is a different issue from resolution.
+
+@speaker-notes
+
+Invite a revision based on the actual spacing and record conditions. The listed resolution values describe the teaching model, not guaranteed performance of every instrument.
+
+=== layout: big-image
+
+@image
+
+![Calibrated microscopy examples: yeast with numbered 11 micrometre ruler intervals, animal rat neurons, Arabidopsis leaf cells, and Chlamydomonas](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
+
+@caption
+
+*Measure a yeast cell.* At this rendition, one cell is about 72 pixels wide; an 11 &micro;m ruler interval spans 178 pixels. Estimate its width. Write the ratio for 45 seconds; compare or self-check for 30 seconds.
+
+@citation
+
+Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4.0.
+
+@speaker-notes
+
+Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; the source says 0.038 &micro;m per full-resolution pixel and numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The yeast, animal, and plant examples have different fields of view, so compare cell roles and evidence, not apparent image sizes. The yeast cell near the upper-left quadrant of the yeast micrograph is about 72 pixels wide at the 1280-pixel rendition; the numbered ruler interval is about 178 pixels and represents 11 &micro;m. 72/178 &times; 11 gives about 4.5 &micro;m. The original source calibration is 0.038 &micro;m per pixel at 2222-pixel width. The original micrographs are unchanged; only a comparison layout was composed.
+
+=== layout: one-panel
+
+# Check the Yeast Measurement
+
+@body
+
+72 / 178 x 11 &micro;m = about 4.5 &micro;m across.
+
+The ruler measures width in this image. It does not establish whether two closer features could be resolved, and a single still does not show motion.
+
+@speaker-notes
+
+The supplied pixel widths refer to the same rendition, so their ratio is preserved by uniform display enlargement. The source identifies this as a live yeast light micrograph; a time series would be needed to observe movement.
 
 === layout: section
 
@@ -159,7 +141,7 @@ Accept a reasoned distinction between the size of one object and the distance ne
 
 @citation
 
-OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public domain.
+OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public domain. Access for free at openstax.org. https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 === layout: one-panel
 
@@ -228,7 +210,7 @@ How do the edges and internal details appear in these different specimens?
 
 @citation
 
-Phase: G Lens Microscopist (Lara Rudman), CC BY 4.0. DIC: Jaramillo et al., 2025, fig. 1, CC BY 4.0.
+Phase: G Lens Microscopist (Lara Rudman), CC BY 4.0. DIC: Jaramillo et al., 2025, CC BY 4.0, https://doi.org/10.1002/ppp3.70073. Phase: https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg
 
 @speaker-notes
 
@@ -283,7 +265,7 @@ Different fluorescent labels can make selected structures distinguishable in the
 
 @citation
 
-Confocal: Fernan Federici and Jim Haseloff, CC BY 4.0. Model: original BIOL 301 schematic.
+Confocal: Fernan Federici and Jim Haseloff, CC BY 4.0. Model: original BIOL 301 schematic. https://wellcomecollection.org/works/vw2vgdnp
 
 @speaker-notes
 
@@ -326,7 +308,7 @@ The first image is a conceptual model; the STED photo is a separate experimental
 
 @citation
 
-STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar.
+STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar. https://wellcomecollection.org/works/m6u3z66x
 
 === layout: two-panels
 
@@ -453,28 +435,37 @@ FEI Titan Krios. Instrument information: [New York Structural Biology Center](ht
 
 ![Three schematic imaging paths: light microscope, transmission electron microscope, and scanning electron microscope](assets/lect06c-cells_2-microscopy/em-paths.drawn.svg)
 
-=== layout: two-panels
-# Comparing Surface and Internal Views
+=== layout: one-panel
 
-@left
+# Cilia: A Surface View
 
-*Surface (SEM)*
+@body
 
 ![SEM surface view of cilia with the original 5 micrometer scale bar](assets/lect06c-cells_2-microscopy/serial-cilia-sem.jpg)
 
-@right
-
-*Section (TEM)*
-
-![TEM sections of primary cilia, with original source labels and arrows; no scale bar is visible](assets/lect06c-cells_2-microscopy/serial-cilia-tem-research-figure.png)
-
-@speaker-notes
-
-These are separate specimens. Ask students to connect SEM with surface structure and TEM with internal section detail. The SEM has a 5 &micro;m bar; the TEM figure has no visible scale bar.
+What can you observe at the surface? The bar represents 5 &micro;m.
 
 @citation
 
-SEM: CNX/OpenStax Microbiology, CC BY 4.0. TEM: Haycraft et al., 2005, _PLoS Genetics_, CC BY 4.0.
+CNX/OpenStax Microbiology, CC BY 4.0, https://commons.wikimedia.org/wiki/File:OSC_Microbio_17_02_Cilia.jpg.
+
+=== layout: one-panel
+
+# Cilia: A Section View
+
+@body
+
+![TEM sections of primary cilia, with original source labels and arrows; no scale bar is visible](assets/lect06c-cells_2-microscopy/serial-cilia-tem-research-figure.png)
+
+What internal structures can you see? This separate specimen has no visible scale bar.
+
+@citation
+
+Haycraft et al. (2005), Fig. 1A-C, public domain; cropped. https://doi.org/10.1371/journal.pgen.0010053.g001
+
+@speaker-notes
+
+Compare a surface view with a section, not an identical cell in two modes. Ask which features are directly visible and which names rely on source labels or a model. Do not infer a scale for the TEM panels.
 
 === layout: two-panels
 
@@ -497,7 +488,7 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @citation
 
-OpenStax, _Biology 2e_, figs. 4.3b/4.10, CC BY-NC-SA 4.0; SEM: NIAID/NIH; TEM: Howard and Connolly.
+OpenStax, _Biology 2e_, figs. 4.3b/4.10, CC BY-NC-SA 4.0; SEM: NIAID/NIH; TEM: Howard and Connolly. Access for free at openstax.org. https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 === layout: one-panel
 
@@ -676,7 +667,7 @@ The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry
 
 @citation
 
-SEM: David Gregory and Debbie Marshall, Wellcome, CC BY 4.0. Schematic: BIOL 301 course artwork.
+SEM: David Gregory and Debbie Marshall, Wellcome, CC BY 4.0. Schematic: BIOL 301 course artwork. https://wellcomecollection.org/works/mp4spdb8
 
 @speaker-notes
 
@@ -752,24 +743,6 @@ TEM: Kevin Mackenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0; a
 @speaker-notes
 
 The source is a freeze-fracture and etching TEM of yeast plasma membrane, not a thin section. Its catalogue specifies a 14 &micro;m image width; the added 1 &micro;m scale bar is 1/14 of the full image width. Pair its membrane ridges with the original BIOL 301 bilayer model. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
-
-=== layout: big-image
-
-@image
-
-![Calibrated microscopy examples: yeast with numbered 11 micrometre ruler intervals, animal rat neurons, Arabidopsis leaf cells, and Chlamydomonas](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
-
-@caption
-
-*Compare eukaryotic cells.* Identify the animal, fungal, plant and protist examples. Use the yeast image's calibrated ruler to estimate the width of one cell; state how the ruler supports your answer.
-
-@citation
-
-Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4.0.
-
-@speaker-notes
-
-Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; the source says 0.038 &micro;m per full-resolution pixel and numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The yeast, animal, and plant examples have different fields of view, so compare cell roles and evidence, not apparent image sizes. The yeast cell near the upper-left quadrant of the yeast micrograph is about 72 pixels wide at the 1280-pixel rendition; the numbered ruler interval is about 178 pixels and represents 11 &micro;m. 72/178 &times; 11 gives about 4.5 &micro;m. The original source calibration is 0.038 &micro;m per pixel at 2222-pixel width. The original micrographs are unchanged; only a comparison layout was composed.
 
 === layout: multiple-choice
 

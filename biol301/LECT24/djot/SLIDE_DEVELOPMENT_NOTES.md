@@ -6,9 +6,9 @@
 
 Slide numbers follow current Djot order. Artwork credits identify image sources; concept readings, activity data, and factual references remain separate. Course diagrams without documented individual creator or license are credited as course artwork only.
 
-- **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The matching trp/lac schematic set derives from existing course artwork with no documented individual creator; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
+- **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
 - **24B external artwork:** Slides 8 and 11 use OpenStax Figure 6.21; slide 15 uses Figure 16.4; slide 33 uses Figure 16.6. Each source is OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
-- **24C course diagrams:** Slides 6-7, 10, 20, 23, 27-34, 40-44, 46-47, 49-53, 59-62, and 64-68 use original course diagrams. The matching-image placements on slides 43-44 and 46-47 repeat the same course diagram. Current records do not establish an individual artist credit or a license grant for these diagrams. OpenStax citations on these slides support concepts; the enhancer exercise uses data from Neil R. Voss, Biology Problems, [exercise](https://biologyproblems.org/) and [license](https://biologyproblems.org/license/), CC BY 4.0. The data source does not establish the artwork creator.
+- **24C course diagrams:** Slides 6-7, 10, 20, 23, 27-34, 40-44, 46-47, 49-53, 59-62, and 64-68 use original course diagrams. The matching-image placements on slides 43-44 and 46-47 repeat the same course diagram. For the `splice24-*` diagrams on slides 49-53, 59-62, and 64-68, the contemporaneous `_temp/biol301_refresh/public/full/24Csplice/notes.md` explicitly credits Neil R. Voss, CC BY 4.0. For enhancer geometry and labels, `_temp/biol301_refresh/public/full/24Cenhancer/notes.md` records authorship by OpenAI Codex for BIOL 301; the exercise data are separate. OpenStax citations on these slides support concepts; the enhancer exercise uses data from Neil R. Voss, Biology Problems, [exercise](https://biologyproblems.org/) and [license](https://biologyproblems.org/license/), CC BY 4.0. The data source does not establish the artwork creator.
 - **24C chromatin diagrams:** Slides 14-19 use original BIOL 301 vectors from
   `illustrations.biol301.chromatin` in `svg-creative-tools` (December 23, 2026). The blue rail
   represents duplex DNA. The core and DNA path simplify an oblique view of Davey et al.,
@@ -37,8 +37,7 @@ key.
 No close Biology Problems question matches this operon focus; no BPQ item is adapted. Current 24B image placements and source-specific credits are listed above. Earlier Pearson figure and Fig. 18-2 credit notes refer to the archived slide source and do not describe the active artwork inventory.
 
 Slide 8 replaces its incomplete Pearson feedback figure with the unchanged OpenStax Figure 6.21
-already taught in Lecture 11B. The local JPEG copy matches the 11B image byte for byte; both slides
-credit OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). The original 24B feedback SVG remains in the asset
+already taught in Lecture 11B. The local JPEG copy matches the 11B image byte for byte; both 24B slides credit Rao, Ryan, Tag, Hawkins, and Fletcher of Texas A&M and OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). The original 24B feedback SVG remains in the asset
 folder for the archive. Speaker notes recall that isoleucine first changes the activity of the
 existing first enzyme, then contrast that with operon control of enzyme production without claiming
 that the allosteric response is controlled solely by one operon.
@@ -79,9 +78,9 @@ copied. The standalone transfer task and key are in
 
 Older archive comparisons traced some previous 24C figures to Pearson pages, but those source-page crops are not the active course diagrams documented above. Current active artwork and source gaps are described in the credit inventory.
 
-Slides 49, 64, and 68 use the active course diagrams `splice24-nuclear-stages.svg`, `splice24-mrna-fates.svg`, and `splice24-regulation-summary.svg`. They connect chromatin access, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation. The figures are schematic: ordering organizes concepts while regulatory and molecular activities can overlap. Their individual creator and license are not established; earlier Pearson figure references describe archival images, not these active diagrams.
+Slides 49, 64, and 68 use the active course diagrams `splice24-nuclear-stages.svg`, `splice24-mrna-fates.svg`, and `splice24-regulation-summary.svg`. They connect chromatin access, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation. The figures are schematic: ordering organizes concepts while regulatory and molecular activities can overlap. Neil R. Voss authored these diagrams under CC BY 4.0, as recorded in `_temp/biol301_refresh/public/full/24Csplice/notes.md`; earlier Pearson figure references describe archival images, not these active diagrams.
 
-Slides 43-44 repeat the course enhancer-matching diagram; slides 46-47 reuse it for the related student task. The pattern data come from the cited Biology Problems exercise under CC BY 4.0; the diagram artwork has no established individual creator credit or license. Slide 60 uses the course diagram `splice24-splice-comparisons.svg` to compare exon skipping and intron retention. OpenStax section 16.5 supports the concept, but is not the artwork source.
+Slides 43-44 repeat the course enhancer-matching diagram; slides 46-47 reuse it for the related student task. The pattern data come from the cited Biology Problems exercise under CC BY 4.0; the diagram geometry and labels were authored by OpenAI Codex for BIOL 301, with no additional license grant asserted. Slide 60 uses the course diagram `splice24-splice-comparisons.svg` to compare exon skipping and intron retention. OpenStax section 16.5 supports the concept, but is not the artwork source.
 
 ## Teaching sources and scope
 
@@ -90,3 +89,14 @@ second response pattern described in Barkley and Major, *Interactive Lecturing* 
 Students Questions." Read the slides for their stated scope: the enhancer puzzle is a simplified
 prediction exercise, and the OpenStax readings do not document every legacy mechanism or
 illustration.
+
+The blue-white plate on 24B slide 52 uses the unchanged 800 x 800 direct Commons original, SHA-256 `bd744b4926647392277eecdb6691f9d95ccae97a99f304eca0bab25b1cb65327`, by Stefan Walkowski (Navaho), CC BY-SA 4.0. The former 1280-pixel local derivative is retained but is no longer placed because its transformation was not established. See `_temp/recording/2425/report.md`.
+
+## Day 24 course-pass placement and credits
+
+The matching-gene diagram is reused in the live matching exercise and the study block. Its visible
+credit now separates artwork by OpenAI Codex for BIOL 301 from Neil R. Voss, Biology Problems,
+CC BY 4.0 exercise data. The assets and their bytes are unchanged. The OpenStax isoleucine feedback
+image credit retains the five named Texas A&M authors and CC BY-NC-SA 4.0 with a shortened link.
+The cell-type mRNA table moved near the opening and is revisited at the end; its original sources
+remain in the slide, while independent verification of underlying sample comparisons remains pending.

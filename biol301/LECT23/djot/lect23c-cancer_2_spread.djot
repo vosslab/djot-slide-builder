@@ -22,48 +22,201 @@ color-theme: genetics
 - Compare localized benign growth with malignant invasion.
 - Trace how cancer cells can travel and establish a secondary tumor.
 
-@citation
-
-OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
-
-=== layout: one-panel
-
-# *Cancer Outline*
-
-@body
-
-- What is cancer?
-- How does cancer develop?
-- How does cancer spread and kill?
-- What types of cancer are there?
-- What causes cancer?
-- How do you treat cancer?
-
-=== layout: section
-
-# How does cancer spread and kill?
-
 === layout: two-panels
 
-# *Multistep Model of Cancer*
+# Where Did the Descendants Go?
 
 @left
 
-- Cancer often develops through multiple genetic changes
-  - The changes involved and their number vary among cancers
-  - No universal mutation count defines cancer
-  - Incidence increases with age
-- Some cancers involve activated oncogenes and changes that disable tumor-suppressor genes
+Fictional teaching case, observation 2. Our tracked lineage began in the epithelial lining of the colon.
+
+Look at the tissue model. Where would its descendants be if the growth stayed contained? Where would you look for invasion?
 
 @right
 
-![Diagram of cell-cycle phases and growth-control checkpoints](assets/lect23c-cancer_2_spread/spread23-cell-cycle-gates.svg)
+![A cutaway locates the epithelium on the inner colon wall above deeper tissues](assets/lect23c-cancer_2_spread/spread23-colon-wall.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+
+@speaker-notes
+
+Have students point to or name the deeper tissue. The epithelium is a layer of cells lining the colon. The drawing provides tissue orientation, not evidence that the case's cells moved.
+
+=== layout: two-panels
+
+# One Lineage, Different Descendants
+
+
+@left
+
+- Mutations can make cancer cells differ from one another
+- If a variant cell divides more or survives longer, its descendants can become a larger share of the tumor
+- This can produce distinct subpopulations and variation within a tumor
+
+@right
+
+![Schematic tumor with changing proportions of two cell subpopulations](assets/lect23c-cancer_2_spread/spread23-tumor-subpopulations.svg)
 
 @citation
 
 [NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
+=== layout: one-panel
+
+# Read the Route: Invasion and Metastasis
+
+@body
+
+Fictional teaching case, observation 2. All three findings match the lineage that began in the colon epithelium.
+
+{table-style=standard}
+| Record | Finding |
+| --- | --- |
+| C | Descendants lie beyond the boundary of the colon lining. |
+| A | Descendants appear in a blood sample. |
+| B | A patch of descendants in the liver keeps growing. |
+
+Order the findings and explain what each shows (60 s). Compare or revise solo (60 s). What evidence shows a secondary tumor?
+
+@speaker-notes
+
+Let students commit before we discuss. Label 'invasion', 'transport', or 'distant growth'. Ask which stage might be supported by C and A without seeing B, and which observation specifically supports establishment.
+
+=== layout: one-panel
+
+# Feedback: Invasion Is One Step in Spread
+
+@body
+
+*C → A → B* traces one possible route.
+
+- *C:* Crossing the nearby boundary shows invasion.
+- *A:* A blood sample shows the cells reached circulation.
+- *B:* A growing patch of the same lineage in the liver shows a secondary tumor.
+
+Keep one line in your case notes: *2. The colon lineage invaded and established growth in the liver.*
+
+@citation
+
+[NCI, Metastatic Cancer](https://www.cancer.gov/types/metastatic-cancer)
+
+@speaker-notes
+
+C is enough for local invasion. Blood-borne cells can die or fail to leave a vessel or establish growth. A and B are consistent with blood transport for this case; these snapshots do not trace an individual traveling cell. Blood or lymph can carry some cells. Many never establish new growth.
+
 === layout: two-panels
+
+# New Vessels Can Supply a Growth
+
+@left
+
+*Angiogenesis* means new blood vessels form.
+
+The new branches can supply oxygen and nutrients. Which evidence from observation 2 would tell us that cells, too, had moved and grown elsewhere?
+
+@right
+
+![Tumor signals are associated with new branches growing from an existing vessel](assets/lect23c-cancer_2_spread/spread23-vessel-sprouts.svg)
+
+@citation
+
+[NCI, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis)
+
+@speaker-notes
+
+The new branches alone show no secondary growth. Reuse line 2 of the case and ask which observation resolves the distinction.
+
+=== layout: section
+
+# A Cell That Can Respond
+
+=== layout: two-panels
+
+# How Wide Is This T Cell?
+
+@left
+
+This scanning electron micrograph shows a whole CD8+ T cell.
+
+*White scale bar: 1 µm.* About how many bars fit across the cell at its widest?
+
+Write or type an estimate (30 s). For a text-only calculation, use a width of about 260 image units and a bar of about 43.
+
+@right
+
+![A textured CD8+ T cell with a white scale bar at lower right; the bar equals one micrometre](assets/lect23c-cancer_2_spread/chen-fig6a-t-cell-only.image.svg)
+
+@citation
+
+[Chen et al., 2023, Fig. 6a](https://doi.org/10.1038/s41467-023-41285-8), T cell only panel cropped. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Pause before advancing. Read the prompt or offer the numeric equivalent. The paper's label is T cell only. This actual image is separate from the fictional case.
+
+=== layout: one-panel
+
+# Feedback: About Six Micrometres
+
+@body
+
+About six 1 µm bars fit across the image of the cell. At the broadest part, 260 ÷ 43 ≈ 6.
+
+A cytotoxic T cell can recognize a protein fragment displayed by another cell. The outline and texture in this image show the cell's shape. To find what it recognizes, we would need different evidence.
+
+@speaker-notes
+
+Accept reasonable estimates near 6 µm; the outer edge is irregular. This is the width in this prepared SEM projection. Some tumor cells display recognizable protein fragments. Recognition typically depends on a fragment and the protein that displays it (MHC class I), which students need not memorize.
+
+=== layout: two-panels
+
+# Recognition and the Immune Brake
+
+@left
+
+In the fictional case, our T cell recognized a marker. Its response was weak.
+
+What else can happen at the contact between a T cell and a tumor cell? Point to the separate restraining signal.
+
+@right
+
+![A T cell and tumor cell have distinct contacts for recognition and an inhibitory signal](assets/lect23c-cancer_2_spread/spread23-tcell-contact.svg)
+
+@citation
+
+[NCI, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
+
+@speaker-notes
+
+A separate signal can restrain a T cell despite recognition. PD-1 and PD-L1 are one example. A cell-cycle checkpoint governs division; an immune checkpoint governs activity of an immune cell. The schematic shows mechanism. Draw no conclusion about what the photographed cell recognized or did.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- An expanding lineage can contain cells with different behaviors.
+- A crossed tissue boundary, cells in circulation, and distant growth support three different claims.
+- Recognition and activity are separate steps in an immune response.
+
+=== layout: one-panel
+
+# Study Pages: Routes and Barriers
+
+@body
+
+Compare contained tissue growth with invasion. Trace a possible route from the original tumor to distant growth and identify where the route can fail.
+
+@speaker-notes
+
+In class, close on Key Takeaways. These next pages are for independent reading and review.
+
+=== layout: two-panels
+
+# How Variation Accumulates
 
 
 @left
@@ -82,192 +235,9 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 The age curve is conceptual and shows a rising pattern without numeric data. The progression diagram is a schematic: several changes can accumulate, and routes differ among cancers.
 
-=== layout: two-panels
-
-@left
-
-- Locate the colon in the body inset.
-- The enlargement shows a section of the colon wall.
-- Normal colon epithelial cells form the inner lining.
-
-@right
-
-![Colon location beside a cutaway of epithelial lining and deeper tissue](assets/lect23c-cancer_2_spread/spread23-colon-wall.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-This course schematic locates the colon and shows a simplified normal epithelial lining. It is not a histology micrograph or a carcinogenesis series.
-
-=== layout: two-panels
-
-# *What Can a T Cell Recognize?*
-
-@left
-
-- Cancers arise from our own cells
-- A T cell is an immune cell that can recognize and kill some abnormal cells
-- A receptor is a protein that recognizes a particular target
-- This T cell's receptor can recognize a protein fragment displayed on a tumor cell
-- About how many 1 &micro;m scale bars fit across this cell?
-
-@right
-
-![A scanning electron micrograph shows a round, textured T lymphocyte about 520 image units wide across its center; the 86-unit scale bar equals 1 &micro;m](assets/lect23c-cancer_2_spread/openstax-42-9-t-lymphocyte.jpg)
-
-@citation
-
-OpenStax, _Biology 2e_, Fig. 42.9; modified by NCI; scale bar: Matt Russell.
-
-@speaker-notes
-
-Full figure reference: OpenStax, _Biology 2e_, section 42.2, Figure 42.9 (CC BY-NC-SA 4.0; modification of work by NCI; scale-bar data from Matt Russell).
-
-Debrief: about six 1 &micro;m bars fit across the cell, so it is roughly 6 &micro;m wide. Its surface texture alone cannot reveal what target the T cell recognizes. Some fragments differ from normal ones, and some are shared; not all cancer cells display unique foreign markers. The receptor recognizes a fragment together with its display protein, MHC class I; students do not need to memorize that name.
-
-Source: [National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: two-panels
-
-# *Recognition Does Not Guarantee Killing*
-
-@left
-
-- A T cell can recognize a tumor cell and still have its response weakened
-- A signal from the tumor cell can reduce the T cell's response
-- The diagram shows contact. Can it show whether the T cell's response was weakened?
-
-@right
-
-![Schematic T cell and tumor cell contact with recognition and inhibitory signals](assets/lect23c-cancer_2_spread/spread23-tcell-contact.svg)
-
-@citation
-
-[NCI, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors).
-
-@speaker-notes
-
-The cell-cycle checkpoint from Lecture 22E regulates cell division. An immune checkpoint regulates a T cell response. Some tumor cells display PD-L1, which can bind PD-1 on a T cell and weaken its response despite recognition. Does contact in this picture prove killing? No. Contact is observable, but the outcome is not.
-
-=== layout: two-panels
-
-@left
-
-- 1. Small benign growth (polyp)
-
-@right
-
-![Schematic localized polyp above an intact tissue boundary](assets/lect23c-cancer_2_spread/spread23-polyp-stage.svg)
-
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: two-panels
-
-
-@left
-
-- Mutations can make cancer cells differ from one another
-- If a variant cell divides more or survives longer, its descendants can become a larger share of the tumor
-- This can produce distinct subpopulations and variation within a tumor
-
-@right
-
-![Schematic tumor with changing proportions of two cell subpopulations](assets/lect23c-cancer_2_spread/spread23-tumor-subpopulations.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: two-panels
-
-# *Cancer Progression\: Carcinogenesis*
-
-@left
-
-- Bypassing body defenses
-- Unrestrained growth and multiplication
-- Competing against normal cells for space and nourishment
-  - [carcinogenesis]{underline=true} has begun
-
-@right
-
-![Schematic contrast between damage response and continued division](assets/lect23c-cancer_2_spread/spread23-damaged-growth.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-Contrast the normal-cell sequence, where division eventually stops, with the damaged-DNA cells that continue dividing into a mass.
-
-=== layout: two-panels
-
-@left
-
-- 2. Larger benign growth (adenoma)
-
-@right
-
-![Schematic larger benign adenoma above an intact tissue boundary](assets/lect23c-cancer_2_spread/spread23-adenoma-stage.svg)
-
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: two-panels
-
-# *Cancer Progression\: Malignant tumors*
-
-@left
-
-- Cells farther from vessels may face nutrient limits as a tumor grows
-- Many tumors stimulate new vessels; some access existing vessels
-- A blood supply supports further growth with oxygen and nutrients
-
-@right
-
-![Schematic cancer cells crossing a basement-membrane boundary](assets/lect23c-cancer_2_spread/spread23-invasive-boundary.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-About 1 million cells or 1-2 mm is a traditional rough example, not a universal threshold. Diffusion limits vary with tissue and tumor conditions. Many tumors stimulate new vessels, and some can access existing vessels.
-
-=== layout: two-panels
-
-
-@left
-
-- [Benign tumors]{color=red} remain localized and do not invade nearby tissue
-- [Malignant tumors]{color=red} can invade nearby tissue
-  - They can spread to other parts of the body (metastasize)
-  - A distant growth may form a secondary tumor
-- Growth speed and cell appearance vary and do not by themselves show whether a tumor is benign or malignant
-
-@right
-
-![Benign and malignant cell appearance examples; invasion remains the distinction](assets/lect23c-cancer_2_spread/spread23-cell-morphology.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-The benign cells look more uniform. Malignant cells differ in appearance, but appearance alone does not determine whether a tumor is benign or malignant. Invasion into nearby tissue distinguishes malignant growth.
-
 === layout: one-panel
+
+# Contained Growth and Invasion
 
 
 @body
@@ -279,6 +249,8 @@ The benign cells look more uniform. Malignant cells differ in appearance, but ap
 [NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
+
+# A Real Example of Invasion
 
 @left
 
@@ -299,141 +271,7 @@ This real H&E micrograph is an invasive squamous-cell carcinoma example. It demo
 
 === layout: two-panels
 
-# *Tumor Angiogenesis*
-
-@left
-
-- Left: a small, localized tumor sits above a blood vessel.
-- Blue dots: signaling molecules.
-- Right: new branches grow from the vessel toward and into the tumor (angiogenesis).
-- New blood supply can support further tumor growth; spread is possible, but not shown here.
-- Vessel branches alone do not show metastasis.
-
-@right
-
-![New blood-vessel branches extending toward a tumor mass](assets/lect23c-cancer_2_spread/spread23-vessel-sprouts.svg)
-
-@citation
-
-[NCI, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis).
-
-=== layout: two-panels
-
-
-@left
-
-- Formation of new blood vessels for tumors
-- Blood supply supports further tumor growth; it does not make cells immortal
-- Replicative immortality means evading the usual limits on cell division
-- An untreated malignant tumor may continue growing and may spread
-
-@right
-
-![Vessel growth supplies a tumor with oxygen and nutrients](assets/lect23c-cancer_2_spread/spread23-angiogenesis-growth.svg)
-
-@citation
-
-[NCI, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis).
-
-@speaker-notes
-
-The illustration links VEGF-stimulated vessel growth with tumor enlargement and cells entering a vessel; it does not define replicative immortality.
-
-=== layout: one-panel
-
-# *Carcinogenesis*
-
-@body
-
-![Five linked stages from an altered epithelial cell to invasion](assets/lect23c-cancer_2_spread/spread23-annotated-sequence.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-Follow the labeled epithelial progression from a genetically altered cell through hyperplasia, dysplasia, and in situ cancer to invasion and entry into a blood vessel. The image shows carcinogenesis, including invasion associated with metastasis.
-
-=== layout: two-panels
-
-
-@left
-
-- A primary tumor forms where cancer began, then may invade nearby tissue.
-- Some cells break away, travel through blood or lymph, and establish growth at a distant site.
-
-@right
-
-![Tumor cells among red blood cells inside a vessel](assets/lect23c-cancer_2_spread/spread23-circulation.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-@speaker-notes
-
-A primary tumor forms where the cancer began. Then some cancer cells invade nearby tissue, break away, and travel through the bloodstream or lymphatic system. Some survive, leave the circulation, and establish growth at a distant site as a secondary tumor. A secondary tumor may continue growing even after the primary tumor is removed or killed.
-
-=== layout: two-panels
-
-# *Steps of Metastasis*
-
-@left
-
-- 1. A primary tumor forms where the cancer began.
-- 2. Some cells invade nearby tissue and enter blood or lymph.
-- 3. Some travel, leave circulation, and establish growth at a distant site.
-
-@right
-
-![Tumor cells enter circulation, travel, and leave to establish a distant growth](assets/lect23c-cancer_2_spread/spread23-three-step-route.svg)
-
-@citation
-
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: two-panels
-
-# *Read the Route: Invasion and Metastasis*
-
-@left
-
-{table-style=standard}
-| Observation | Finding |
-| --- | --- |
-| C | Cancer cells cross a boundary beside the primary tumor. |
-| A | Cancer cells are detected in a blood sample. |
-| B | A growing distant mass matches the original tumor. |
-
-@right
-
-Order the findings and give a reason (60 s). Compare or revise (60 s). Why don't cells in blood alone show successful metastasis?
-
-@speaker-notes
-
-Give students 60 seconds to commit an order and a reason individually on paper. Then allow 60 seconds to compare with a partner or revise solo. Do not supply the route before commitment. Ask students to distinguish tissue invasion, circulation, and evidence that a distant growth became established.
-
-=== layout: one-panel
-
-# *Feedback: Invasion Is One Step in Spread*
-
-@body
-
-{table-style=standard}
-| Order | What the observation shows |
-| --- | --- |
-| C | Cancer cells invade tissue beside the primary tumor. |
-| A | Cancer cells are in circulation. This shows transport, not successful spread. |
-| B | A matching mass is growing at a distant site, supporting an established secondary tumor. |
-
-Route: C -> A -> B. Cells in blood alone do not show survival, exit from circulation, or growth elsewhere.
-
-@speaker-notes
-
-Use C -> A -> B to distinguish local invasion, transport, and growth at a distant site. Blood-borne cells alone do not show that metastasis succeeded. Have students revisit their first answer before moving on.
-
-=== layout: two-panels
+# One Route to a Secondary Tumor
 
 
 @left
@@ -457,7 +295,7 @@ This original course schematic links primary growth, local invasion, transport t
 
 === layout: two-panels
 
-# *Likelihood of Metastasis*
+# Reaching a Distant Tissue
 
 @left
 
@@ -474,49 +312,6 @@ This original course schematic links primary growth, local invasion, transport t
 @citation
 
 [NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# *Check: Do all cells in a tumor behave alike?*
-
-@body
-
-- Predict: Could tumor cells differ in how they respond to immune defenses?
-- Cancer develops through multiple steps; no mutation count defines it.
-- Oncogenes and tumor-suppressor genes can contribute to cancer.
-- Tumors evolve; cells may differ and evade immune elimination.
-
-=== layout: one-panel
-
-# *Summary*
-
-@body
-
-- Benign tumors stay at their original site; malignant tumors invade and may metastasize.
-- Cancer-cell growth and spread vary. Cancer cells can outcompete normal cells.
-- Angiogenesis forms vessels that supply a tumor; replicative immortality is a separate capability.
-
-=== layout: one-panel
-
-# *Summary*
-
-@body
-
-- Metastasis can establish a secondary tumor after invasion and transport.
-- Blood flow can influence where cells travel; few survive the bloodstream.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Invasion enters nearby tissue; successful metastasis establishes distant growth.
-- Track location, movement, and growth at a new site.
 
 === layout: theend
 

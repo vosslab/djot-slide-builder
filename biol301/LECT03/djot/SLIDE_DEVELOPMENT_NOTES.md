@@ -50,3 +50,31 @@ The C6H12O6 question now limits the answer to molecular mass: the formula alone 
 connectivity or three-dimensional arrangement, so it cannot determine solubility. The ATP labels
 state ATP + water -> ADP + inorganic phosphate, with energy released. These repairs follow the
 source figure and the Section 2.3 distinctions. Original question/reveal order is retained.
+
+### Evidence-first teaching pass
+
+The older numbered placements above are the pre-redesign locations. The live deck now starts
+with carbon valence and three native, editable condensed C5H12 structures. The models represent
+pentane, 2-methylbutane, and 2,2-dimethylpropane. They were written for this lecture from the
+four-bond rule and have no imported art. The response uses the number of carbon neighbors at a
+branch rather than the apparent outline of a particular drawing. The existing pentane and
+2-methylbutane rendering remains a visual check after the written key. The 2-butene and
+L-/D-alanine models follow separate short predictions about restricted rotation and mirror
+superposition. The enantiomer drug models and their original evidence remain a comparison of
+measured activity. The steroid comparison uses the existing models to inspect a hydroxyl group
+and a ketone. It does not assign a biological effect to those groups alone.
+
+All seven OpenStax Figure 2.27 crops appear under Carbon and Functional Groups for Review, with
+individual headings identified by hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate,
+and methyl. The assets share the stem `openstax-2.3-fig-2-27-` and were individually cropped
+from the publisher example figure. Each retains its adapted-crop notice, access wording, and
+CC BY-NC-SA 4.0. `_temp/recording/0203/evidence.tsv` lists the original placements. The source
+section is [OpenStax Biology 2e 2.3](https://openstax.org/books/biology-2e/pages/2-3-carbon).
+OpenStax 2.3 is the assigned section. Campbell Biology, 12th ed., Concepts 4.2 and 4.3 served
+as a coverage benchmark. The redesign moves the organic chemistry jokes and examples to the
+review block, removes one repeat of the urea drawing, and keeps its other placement.
+
+The ATP pair reuses the original diagrams. Hydrolysis gives ADP and inorganic phosphate.
+A native speaking cue distinguishes that outcome from transfer to a target molecule and
+from the net free-energy change of the reaction. Class time and the Practice 3 cue appear
+in the Day 03 handoff.

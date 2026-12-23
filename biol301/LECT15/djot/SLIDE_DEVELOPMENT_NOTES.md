@@ -88,9 +88,59 @@ Slides 22-24 show the staged IP~3~/ER sequence: the ER channel remains closed af
 `028778fb1a549260cc3449408508eb508ab40ace86c62bcd8c220cd9405b06ab`); the slide displays the
 OpenStax attribution and license.
 
-## Current 2026 figure provenance reconciliation
+## Figure provenance before the course pass
 
 - 15B: Slides 10 and 18 use OpenStax *Biology 2e* Figures 9.2 and 9.4, respectively, as exact source images; no image changes. Source: [section 9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), including NonCommercial and ShareAlike. Slides 21 and 25 use external art: Murtey and Ramasamy's budding yeast SEM ([Wikimedia file](https://commons.wikimedia.org/wiki/File:Saccharomyces_cerevisiae_SEM.jpg), CC BY 3.0, unchanged) and Michiel Vos's *Myxococcus xanthus* fruiting-body image ([paper](https://doi.org/10.1371/journal.pbio.0030398), [file](https://commons.wikimedia.org/wiki/File:Myxococcus_xanthus.png), CC BY 2.5, unchanged). Other refreshed slides 11-14 and 19, 22-24 use original BIOL 301 diagrams based on OpenStax concepts; no OpenStax figure pixels are incorporated. The OpenStax license applies to source text and concepts, not the course artwork.
-- 15C: The refreshed vector diagrams on slides 5-6, 13, 15, 18-22, 24-40, 43-51, 58-62, and 65-67 are original BIOL 301 artwork; no external figure art is copied. The chemical structures are local RDKit renderings of PubChem records (data source, not image source). The two odor clue plates on slides 45 and 47 were generated with OpenAI image generation; source terms are [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/), with no CC or NC license. Slide 37 uses a Goodsell rendering of RCSB PDB 3SN6: [PDB record](https://www.rcsb.org/structure/3SN6) data are CC0 1.0, and [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs) is CC BY 4.0; the assembly is shown without chain-coordinate edits or cropping. OpenStax section 9.1 and other cited chapters are concept references, not sources of copied artwork.
+- 15C: The refreshed vector diagrams on slides 5-6, 13, 15, 18-22, 24-40, 43-51, 58-62, and 65-67 are original BIOL 301 artwork; no external figure art is copied. The chemical structures are local RDKit renderings of PubChem records (data source, not image source). The two odor clue plates on slides 45 and 47 were generated with OpenAI image generation; source terms are [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/), with no CC or NC license. Slide 37 uses a course rendering of RCSB PDB 3SN6 with Goodsell Oxillustrate. The [PDB data](https://www.wwpdb.org/about/usage-policies) are CC0 1.0; the renderer is credited as a tool. The assembly is shown without chain-coordinate edits or cropping. OpenStax section 9.1 and other cited chapters are concept references, not sources of copied artwork.
 - 15D: Slides 5-10, 14-17, and 22-24 use new original BIOL 301 diagrams; slide 14's cAMP structure is an RDKit rendering from [PubChem CID 6076](https://pubchem.ncbi.nlm.nih.gov/compound/6076), not copied art. Slide 20 retains the original course calcium-reset drawing; its [Physiological Reviews source](https://doi.org/10.1152/physrev.00041.2020) supports the scientific concept. Slide 21 retains the exact OpenStax Figure 9.13 image, unchanged, from [section 9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal), under CC BY-NC-SA 4.0 including NonCommercial and ShareAlike. OpenStax is the image source for slide 21; elsewhere it is a concept reference.
+
+## Spring 2027 course pass
+
+The numbered placements above identify the earlier source. The current sequence uses the headings
+below. Recordings pause before the feedback slides. Students can write, type, work with a
+partner, or check their own written evidence. The question sequence follows Barkley and Major,
+*Interactive Lecturing: A Handbook for College Faculty* (2018), section “Asking Students Questions.”
+
+- **15B, A Yeast Cell Changes Shape through Feedback: Reach Is Not Reception.** The opening SEM
+  is the unchanged Murtey and Ramasamy budding-yeast image. The three original Codex course
+  illustrations have unique `*-2027.drawn.svg` names in
+  `assets/lect15b-cell_comm_1-intro/refresh/`. Production records are
+  `_temp/recording/yeast/{report.md,recipe.py}` for factor exchange and diploid, and
+  `_temp/recording/plantyeast_fix/{report.md,recipe.py}` for contact. Factor names identify the
+  producing cell. The factor arrows go to matching receptors on the other mating type. The
+  contact plate omits receptor glyphs and retains two cell boundaries and nuclei. The diploid
+  plate has one continuous outline and one nucleus. The timing and morphology are schematic.
+  Original active files were preserved. For biology evidence see Michaelis and Herskowitz,
+  Jenness et al., and Hagen et al. [a-factor production](https://pubmed.ncbi.nlm.nih.gov/6353246/),
+  [&alpha;-factor binding](https://pubmed.ncbi.nlm.nih.gov/6360378/),
+  [a-factor reception](https://pubmed.ncbi.nlm.nih.gov/6436496/).
+- **15C, Eicosanoid Structures, Steroid Structures, Routes From Cholesterol, Trenbolone.** Use the
+  reviewed repair under `assets/lect15c-cell_comm_2-reception/recording/`. The existing structures
+  and proportions are unchanged in the eicosanoid, steroid overview and trenbolone acetate
+  pictures. Nested RDKit SVG viewports became transformed groups in a single SVG namespace for
+  export compatibility. The progesterone pathway uses the distinct `structures` repair with a
+  normalized viewport and visible junction and arrowheads. It shows selected multistep routes.
+  Original Codex course layouts and RDKit draws from PubChem isomeric SMILES are documented in
+  `_temp/biol301_refresh/public/full/15Csteroids/notes.md`. The eicosanoid CIDs are 5280723,
+  5280497, 5280492, 5282411 and 5280879. Steroid example CIDs are 5997, 5754, 5839, 6013
+  and 5757. The pathway's drawn compounds are 5997, 8955 and 5994. Trenbolone acetate is
+  CID 66359. Production recipes and review evidence are in `_temp/recording/chemistry/` and
+  `_temp/recording/structures/`. [KEGG pathway reference](https://www.kegg.jp/pathway/map00140).
+- **15C, Predict the Receptor's First Move through What Changed First?** Preserve the 90-second
+  individual response and 60-second check. Take the Thursday break between the two slides. Read
+  out the GPCR GTP, RTK tyrosine phosphate and LGIC ion-flux observations early in the return
+  block. In the typical mammalian smell example, a second messenger gates an ion channel after
+  the first GPCR event. The complete 3SN6 rendering uses course-generated chain colors and
+  the published assembly. The rendered image has a course provenance row. The coordinate data
+  have a separate CC0 row. Goodsell Oxillustrate credits the tool. Its source code is AGPL-3.0
+  and the repository's non-code materials are CC BY 4.0. These apply to the respective upstream
+  materials. [3SN6 assembly](https://www.rcsb.org/structure/3SN6),
+  [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs),
+  [original structure paper](https://doi.org/10.1038/nature10361).
+- **15D, Where Does the Calcium Signal Stop?** The hypothetical state of the ER channel tests
+  which effects can disappear after PLC has already made IP3 and DAG. The earlier exact
+  textbook Figure 9.13 stays in the live sequence, credited with its NonCommercial and
+  ShareAlike terms. The course drawings retain course credits. The build owner should inspect
+  the chemistry figures, the thin junction and annotations in the normalized steroid pathway,
+  the yeast labels and notes, and the revised question and answer placements in ODP and PDF.
 

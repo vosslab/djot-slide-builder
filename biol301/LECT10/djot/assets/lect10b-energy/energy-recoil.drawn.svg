@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+  <title id="title">Ball falls and rebounds</title>
+  <desc id="desc">A ball starts high above the floor at left. It compresses on contact at center, then rebounds to a lower height at right.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0 0L9 4L0 8Z" fill="#283f62"/>
+    </marker>
+  </defs>
+  <path d="M54 402H866" stroke="#283f62" stroke-width="7"/>
+  <path d="M54 403H866V425H54Z" fill="#dfe7ee"/>
+  <path d="M103 112H820M103 199H820" stroke="#8192a6" stroke-width="2" stroke-dasharray="9 10"/>
+  <g fill="none" stroke="#283f62" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M249 171V299"/>
+    <path d="M684 325V249"/>
+  </g>
+  <g fill="#e6c967" stroke="#554729" stroke-width="5">
+    <circle cx="206" cy="112" r="40"/>
+    <ellipse cx="460" cy="379" rx="58" ry="22"/>
+    <circle cx="728" cy="199" r="40"/>
+  </g>
+  <g fill="none" stroke="#ad491d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M392 380L368 361L374 352L352 332"/>
+    <path d="M530 380L554 361L548 352L570 332"/>
+  </g>
+  <g fill="#192e42" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">
+    <text x="206" y="482">Fall</text>
+    <text x="460" y="482">Compress</text>
+    <text x="728" y="482">Rebound</text>
+  </g>
+</svg>

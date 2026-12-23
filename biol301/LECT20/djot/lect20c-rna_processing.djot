@@ -12,6 +12,46 @@ color-theme: genetics
 
 ## April 8, 2027
 
+=== layout: one-panel
+
+# One Gene, Two Junction Patterns
+
+@body
+
+Start with a *CALCA* pre-mRNA model with exons 1 through 6 in order. A *junction* is where retained exons meet.
+
+{table-style=standard}
+| Cells | Reported junctions in a major message |
+| --- | --- |
+| Thyroid C cells | 1–2, 2–3, 3–4 |
+| Neurons | 1–2, 2–3, 3–5, 5–6 |
+
+- Draw or type both messages 5&prime; to 3&prime; (2 min).
+- Mark the junction that shows an exon was skipped (1 min to compare or revise alone).
+
+@citation
+
+Zhou, Baraniak, and Lou (2007), Molecular and Cellular Biology, Figure 1 and introduction. https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/
+
+@speaker-notes
+
+At 11:00 bring back the question from 20B: can a cell make a different product without changing the DNA? Pause before revealing. Read a junction from both sides aloud, for example "one joins two". Students can draw boxes or enter numbers in a line. In this evidence model both messages are being compared against the same numbered precursor.
+
+=== layout: one-panel
+
+# Neurons Join Exon 3 to Exon 5
+
+@body
+
+- Thyroid C cells: 5&prime; [1–2–3–4] 3&prime;
+- Neurons: 5&prime; [1–2–3–5–6] 3&prime;
+- The 3–5 junction shows that the neuronal message skips exon 4.
+- The thyroid message ends at exon 4. The neuronal message ends at exon 6.
+
+@speaker-notes
+
+Use the 3–5 junction as evidence for skipping rather than treating the absence of an exon at the end as the same event. The two products differ in both splice choice and where the RNA is cut and polyadenylated. A reported RNA junction establishes a feature of a message, not the amount or activity of a protein. Return to the source after students have the processing model.
+
 === layout: bookend
 
 # Learning Objectives
@@ -26,128 +66,24 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 15.4.
 
-=== layout: section
-
-# How Does a Transcript Become a Usable Message?
-
-=== layout: one-panel
-
-@body
-
-![Mature mRNA with a 5&prime; cap, UTRs, coding sequence, and poly(A) tail.](assets/lect20c-rna_processing/proc20-04-linear-mrna.svg)
-
-- Why does a cell make mRNA?
-- Why not make protein directly from DNA?
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-# *Amplification*
-
-@body
-
-Several RNA polymerases can copy one bacterial gene at once. As each mRNA emerges, ribosomes can begin translating it, so one gene can support production of many protein molecules.
-
-@citation
-
-OpenStax, *Biology 2e*, section 15.2 (CC BY-NC-SA 4.0).
-https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription
-
-=== layout: one-panel
-
-# *1. Amplification*
-
-@body
-
-- Several polymerases can transcribe one gene at once; longer RNA strands show farther progress along the template.
-- More polymerases increase mRNA, supporting production of the encoded protein.
-- In prokaryotes, ribosomes can translate mRNA before transcription ends.
-
 === layout: one-panel
 
 
-@body
-
-![Transmission electron micrograph of ribosomal RNA transcription units, with short nascent transcripts near initiation and longer transcripts toward termination.](assets/lect20c-rna_processing/txem20-rdna-miller-commons.jpg)
-
-@citation
-
-Trepte (micrograph), Opabinia regalis (annotations), CC BY-SA 3.0; Wikimedia Commons.
-
-=== layout: one-panel
-
-@body
-
-![Schematic interpretation of growing nascent pre-rRNA branches along an rRNA gene.](assets/lect20c-rna_processing/txem20-rdna-interpretation.svg)
-
-- The blue line is DNA. A gene runs along it from the shorter new RNA strands to the longer ones.
-- The branching pink strands are newly transcribed RNA molecules.
-- Nascent pre-rRNA chains grow longer along the gene.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-
-@body
-
-![Negative-stain polysome micrograph beside a schematic of multiple ribosomes bound to one mRNA.](assets/lect20c-rna_processing/proc20-09-polysome-evidence.png)
-
-@citation
-
-Yi et al. (2019), CC BY 4.0; course interpretation (CC BY 4.0).
-
-=== layout: section
-
-# 2. Regulation
-
-=== layout: one-panel
-
+# Start with a Nuclear Transcript
 
 @body
 
 ![Bacterial coupling of transcription and translation contrasted with nuclear RNA processing and cytoplasmic translation in a eukaryotic cell.](assets/lect20c-rna_processing/proc20-11-compartments.svg)
 
+- Eukaryotic pre-mRNA is processed in the nucleus before export.
+
 @citation
 
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-# *Eukaryotes modify their mRNA*
-
-@body
-
-- Enzymes in the eukaryotic nucleus modify pre-mRNA before it moves to the cytoplasm.
-  - They usually alter [*both ends*]{underline=true} of the primary transcript.
-  - They also usually remove some [*interior parts*]{underline=true} and join the remaining parts.
-
-=== layout: section
-
-# RNA Processing in Eukaryotes
-
-=== layout: one-panel
-
-@body
-
-{table-style=standard column-widths="1,3"}
-| RNA group | Distribution shown in this comparison |
-| --- | --- |
-| Eukaryotic RNA | Many modified nucleosides |
-| Organelle RNA | Modifications shared across domains |
-| Bacterial RNA | Diverse rRNA and tRNA modifications |
-| Archaeal RNA | Distinct and shared modifications |
-| Eukaryotic mRNA/snRNA | Some class-specific modifications |
-
-- Many bacterial mRNAs can be translated directly, although some are processed.
-- Eukaryotic RNA processing is more extensive and mostly happens in the nucleus before mRNA enters the cytoplasm.
+Diagram: Neil R. Voss, CC BY 4.0.
 
 === layout: two-panels
+
+# Two Ends Change
 
 @left
 
@@ -158,28 +94,26 @@ Course diagram (CC BY 4.0).
 - *Top: pre-mRNA before end modifications*
 - *Bottom: mRNA after end modifications*
 - The 5' end (left) has a cap; the 3' end (right) has a poly-A tail.
-- The yellow marks are schematic; this figure does not show intron removal or exon joining.
+- The yellow marks are schematic. The next model shows exon joining.
 
 @citation
 
-Course diagram (CC BY 4.0).
-
+Diagram: Neil R. Voss, CC BY 4.0.
 
 === layout: one-panel
 
-# *Alteration of mRNA Ends*
+# What Do the Cap and Tail Do?
 
 @body
 
-- A pre-mRNA is modified at its ends and in its middle:
-  - The 5&prime; end receives a [*5&prime; cap*]{underline=true}.
-  - Introns are removed from the middle, leaving [*exons*]{underline=true} to be joined.
-  - The 3&prime; end receives a [*poly-A tail*]{underline=true}.
+- The 5&prime; cap helps protect the RNA and helps start translation.
+- The 3&prime; poly(A) tail helps protect the RNA and supports translation.
+- The cap forms early. Splicing and 3&prime; end processing can overlap.
+- The new 3&prime; end is cut first. Adenines are then added to that end.
 
-- These modifications have several functions:
-  - They seem to help mRNA leave the nucleus.
-  - They protect mRNA from hydrolytic enzymes.
-  - They help ribosomes attach at the 5&prime; end.
+@speaker-notes
+
+Explain that the poly(A) tail is added to RNA; it is not simply a stretch of adenines copied from the gene. Reconnect to 19C: cleavage, addition of the tail, and polymerase release are distinct. Processing factors and the resulting RNA-protein complexes help prepare messages for export and use.
 
 === layout: big-image
 
@@ -193,231 +127,34 @@ Introns are removed, and retained exons are joined in order. Mature mRNA keeps t
 
 @citation
 
-Rao, Ryan, Fletcher, and Tag (Texas A&M); OpenStax, Biology 2e (CC BY-NC-SA 4.0), openstax.org.
+Rao, Ryan, Fletcher, and Tag (Texas A&M); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
 
 === layout: one-panel
 
 
-@body
-
-![Pre-mRNA with an intron and the shorter mature mRNA after exon joining.](assets/lect20c-rna_processing/proc20-18-processing.svg)
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
+# What Is Translated?
 
 @body
 
 ![Mature mRNA regions from the 5&prime; cap and UTR through the coding sequence and 3&prime; UTR to the poly(A) tail.](assets/lect20c-rna_processing/proc20-19-mrna-regions.svg)
 
-- Read 5' to 3': cap, 5' UTR, start codon, protein-coding segment, stop codon, 3' UTR, and poly-A tail.
-- The AAUAAA polyadenylation signal is within the 3' UTR; the poly-A tail follows downstream cleavage.
+- A UTR is an untranslated region retained in the message.
+- A start codon marks where translation begins. A stop codon marks its end.
+- Mark one untranslated region that was already part of the pre-mRNA (30 sec).
 
 @citation
 
-Course diagram (CC BY 4.0).
-
-=== layout: section
-
-# 1. Capping Is the First Step in Maturation of Eukaryotic mRNA
-
-=== layout: one-panel
-
-# *5&prime; mRNA Cap*
-
-@body
-
-![N7-methylguanosine cap linked to the first RNA nucleotide through a 5&prime;-to-5&prime; triphosphate bridge.](assets/lect20c-rna_processing/proc20-21-cap-chemistry.svg)
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-
-@body
-
-- During nuclear processing, pre-mRNA receives a 5&prime; cap and 3&prime; poly(A) tail.
-- Soon after transcription begins, a capping enzyme transfers GMP from GTP to the RNA's 5&prime; end.
-- Cap guanine forms an unusual 5&prime;-to-5&prime; triphosphate bridge and is methylated at N7.
-- The first, and sometimes second, transcribed nucleotide may also be methylated; patterns vary by organism and transcript.
-- Capping begins early. Splicing and 3&prime; end processing can overlap with transcription and each other.
-
-=== layout: two-panels
-
-# *Capping of Eukaryotic mRNA*
-
-@left
-
-- A capping enzyme transfers guanosine monophosphate (GMP) from GTP to the RNA's 5&prime; end.
-- This creates an unusual 5&prime;-to-5&prime; triphosphate linkage.
-- The cap guanine is methylated at N7. Additional methylation of the first and sometimes second transcribed nucleotide varies.
-
-@right
-
-![Three capping steps: GMP transfer, 5&prime;-to-5&prime; bridge formation, and methylation of cap guanine.](assets/lect20c-rna_processing/proc20-23-capping-steps.svg)
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: section
-
-# 2. A Poly(A) Tail Is Added to Eukaryotic mRNA
-
-=== layout: one-panel
-
-# *Termination Sequence*
-
-@body
-
-- Many eukaryotic pre-mRNAs contain the *AAUAAA* polyadenylation signal in the 3&prime; region.
-- 1. Processing factors recognize the signal and nearby elements, then cleave the RNA downstream.
-- 2. Poly(A) polymerase adds adenines to the new 3&prime; end; tail length varies.
-- 3. RNA polymerase II may keep transcribing after cleavage. Later transcription termination is a separate event.
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-Cleavage often occurs 10-30 nucleotides downstream of the signal, but the site varies. Tail length varies by transcript and cell context.
-
-=== layout: one-panel
-
-# *Poly-A Tail*
-
-@body
-
-![AAUAAA signal, downstream cleavage point, and newly added poly(A) tail.](assets/lect20c-rna_processing/proc20-26-polyadenylation.svg)
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: two-panels
-
-# *Binding of Poly(A) Tail Allows Isolation of Eukaryotic mRNA*
-
-@left
-
-![Oligo(dT) resin retains polyadenylated mRNA while rRNA and tRNA pass through.](assets/lect20c-rna_processing/proc20-27-oligodt-column.svg)
-
-@right
-
-- Oligo(dT) on the resin base-pairs with the poly(A) tails of mRNA.
-  - RT-PCR can use this binding too.
-- Ribosomal RNA and transfer RNA do not bind, so they pass through the column.
-- The bound mRNA is then eluted in purified form.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: section
-
-# 3. Introns Are Removed From RNA by Splicing
+Accept either UTR. The coding region is bounded by start and stop. The stop adds no amino acid. The cap and tail are also outside the coding region and are added during RNA processing.
 
 === layout: one-panel
 
 
-@body
-
-![Transcription produces pre-mRNA, processing adds a cap and tail and removes introns, and mature mRNA exits the nucleus.](assets/lect20c-rna_processing/proc20-29-overview.svg)
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-# *Split Genes and RNA Splicing*
-
-@body
-
-{table-style=standard}
-| Region | What happens during RNA splicing? |
-| --- | --- |
-| Introns | Removed from pre-mRNA |
-| Retained exons | Joined in transcript order; may contain coding sequence, UTRs, or both |
-| Coding regions | Join to form a continuous coding sequence |
-| UTRs | Remain in mRNA but are not translated |
-
-=== layout: one-panel
-
-# *Classes of Introns*
-
-@body
-
-{table-style=standard}
-| Intron class | Where found | How removed |
-| --- | --- | --- |
-| Group I | Some bacteria and organelles | Self-splicing with guanosine |
-| Group II | Some bacteria and organelles | Self-splicing through a lariat |
-| Nuclear pre-mRNA | Eukaryotic nuclei | Spliceosome-mediated splicing |
-| tRNA introns | Across domains | Endonuclease and ligase |
-
-=== layout: one-panel
-
-
-@body
-
-{table-style=standard}
-| Intron class | Splicing route | Key intermediate |
-| --- | --- | --- |
-| Group I | Self-splicing; found in some organelles and microbes | External guanosine initiates the reaction; no lariat |
-| Group II | Self-splicing; found in some organelles and microbes | Branch-point A forms a lariat |
-| Nuclear pre-mRNA | Spliceosome (snRNAs and proteins) | Branch-point A forms a lariat |
-| tRNA introns | Endonuclease and ligase | Separate excision and joining steps |
-
-=== layout: one-panel
-
-
-@body
-
-![Two splicing routes show guanosine-initiated self-splicing and spliceosome-mediated lariat formation.](assets/lect20c-rna_processing/proc20-33-splice-pathways.svg)
-
-- Group I introns self-splice using guanosine; spliceosomes use snRNPs to remove nuclear pre-mRNA introns.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-# *Self-splicing introns*
-
-@body
-
-![Group I self-splicing uses guanosine; group II self-splicing uses branch-point A to form a lariat.](assets/lect20c-rna_processing/proc20-34-self-splicing.svg)
-
-![Crystal structure of a group I intron RNA; the omegaG residue is highlighted.](assets/lect20c-rna_processing/pdbrna-20c34-1x8w.webp)
-
-@citation
-
-Course diagram (CC BY 4.0); Guo et al. (2004), PDB 1X8W (CC0 1.0).
-
-@speaker-notes
-
-The course diagram is licensed under the Creative Commons Attribution 4.0 International license. PDB 1X8W is from Guo, Gooding, and Cech (2004); its structure data are dedicated under the CC0 1.0 Universal Public Domain Dedication.
-
-=== layout: one-panel
-
-# *Spliceosome-Mediated Splicing*
-
-@body
-
-Spliceosomes recognize splice sites in pre-mRNA, remove introns, and join neighboring exons. Each spliceosome is an RNA-protein complex.
-
-Its small nuclear RNAs (*snRNAs*) and proteins form small nuclear ribonucleoproteins (*snRNPs*).
-
-@citation
-
-OpenStax, _Biology 2e_, section 15.4 (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
+# The Spliceosome Finds the Intron
 
 @body
 
@@ -428,7 +165,7 @@ OpenStax, _Biology 2e_, section 15.4 (CC BY-NC-SA 4.0).
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
@@ -437,16 +174,18 @@ Trace the pre-mRNA from left to right to show transcript order. Then identify th
 === layout: one-panel
 
 
+# The Intron Loops Out
+
 @body
 
 ![Spliceosome stage 2](assets/lect20c-rna_processing/proc20-37-splice-stage-2.svg)
 
 - *From 5' to 3', the spliceosome assembles around the intron between Exon 1 and Exon 2.*
-- *snRNPs* and other proteins position splice sites; branch-point A attacks the 5' splice site.
+- RNA and protein position the splice sites. The intron forms a loop.
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
@@ -454,6 +193,8 @@ Use the assembled complex and curved RNA segment to orient the labels. The intro
 
 === layout: one-panel
 
+
+# The Exons Join
 
 @body
 
@@ -464,7 +205,7 @@ Use the assembled complex and curved RNA segment to orient the labels. The intro
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
@@ -482,53 +223,6 @@ Trace the retained RNA from 5' to 3'. Point out the joined exons and the release
 
 Haselbach et al. (2018), PDB 6FF7; structure data CC0; rendered view by Neil R. Voss.
 
-=== layout: one-panel
-
-
-@body
-
-{table-style=standard}
-| Intron class | Key reaction | Intermediate or outcome |
-| --- | --- | --- |
-| Group I | External guanosine attacks the 5&prime; splice site | Exons join; intron is released without a lariat |
-| Group II | Branch-point adenosine attacks the 5&prime; splice site | Lariat intron forms; exons join |
-| Nuclear pre-mRNA | snRNP-containing spliceosome catalyzes two reactions | Lariat intron forms; exons join |
-
-=== layout: one-panel
-
-
-@body
-
-![A gene with exons and intron produces a primary transcript that is spliced into mature mRNA.](assets/lect20c-rna_processing/proc20-41-gene-to-mrna.svg)
-
-- Mature mRNA preserves exon order and receives end modifications.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: section
-
-# Why do we have introns?
-
-=== layout: big-image
-
-@image
-
-![Selected human gene-count estimates fall and converge from 1964 to 2009; ranges show variation among studies.](assets/lect20c-rna_processing/proc20-43-gene-estimates.svg)
-
-@caption
-
-These estimates changed over time; genes did not disappear. How might alternative splicing help one genome produce many proteins?
-
-@citation
-
-Adapted from Pertea and Salzberg, Genome Biology 11:206 (2010), CC BY 2.0.
-
-=== layout: section
-
-# Alternative Splicing Produces Multiple mRNAs from a single pre-mRNA
-
 === layout: two-panels
 
 # *Alternative Splicing*
@@ -545,7 +239,7 @@ Adapted from Pertea and Salzberg, Genome Biology 11:206 (2010), CC BY 2.0.
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 === layout: one-panel
 
@@ -553,11 +247,11 @@ Course diagram (CC BY 4.0).
 
 @body
 
-- Fixed terminal exons contain the UTRs and stay. Internal exons 1 - 2 - 3 may be skipped, not reordered.
+- In this model, the two terminal exons stay and contain the UTRs. The internal exons are 1–2–3. Each may be skipped.
 - Options show retained internal exons: A. 1 - 2 - 3; B. 1 - 3; C. 2 - 3; D. 2 - 1 - 3.
-- Choose the impossible order (2 min).
+- Choose the impossible order and draw or type one allowed product (2 min).
 - Record your first choice.
-- Compare with a partner (2 min).
+- Compare with a partner or check each order on your own (2 min).
 - Revise or defend (1 min).
 
 @citation
@@ -566,7 +260,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Collect each student's first choice before pairs talk. Keep the answer hidden. Ask partners to explain which rule they used, then let students revise in a different color or add a short second note.
+Ask recording viewers to pause. Collect each student's first choice before pairs talk. Keep the answer hidden. Ask partners to explain which rule they used, then let students revise in a different color or add a short second note.
 
 === layout: one-panel
 
@@ -576,7 +270,7 @@ Collect each student's first choice before pairs talk. Keep the answer hidden. A
 
 - *D is impossible:* Exon 2 cannot come before Exon 1 in this transcript.
 - *A, B, and C fit this model:* each keeps the retained internal exons in order. B and C omit one exon, and both terminal exons stay in every product.
-- Possible patterns in this simplified model do not guarantee functional proteins.
+- The order rule allows these patterns in the model. Protein function takes separate evidence.
 - Name the impossible order and state the rule (1 min).
 
 @speaker-notes
@@ -597,7 +291,7 @@ Cell type and protein levels influence splice-site choice; one gene can yield ma
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
@@ -605,13 +299,40 @@ Alternative splicing can let one gene encode multiple proteins, expanding the ra
 
 === layout: one-panel
 
-# *Importance of Introns*
+# Splicing Can Change a Gene Product
 
 @body
 
-- Some genes can encode more than one polypeptide, depending on which segments are retained as exons during RNA splicing.
-- This process is called *alternative RNA splicing*.
-- Alternative splicing lets an organism produce more different proteins than it has genes.
+- In spinal muscular atrophy, most mRNAs from *SMN2* skip exon 7 and produce a shortened, unstable SMN&Delta;7 protein.
+- Some *SMN2* mRNAs retain exon 7 and produce full-length SMN protein.
+- The splice pattern changes the message. Protein measurements show that the shortened product is unstable.
+
+@citation
+
+Cho and Dreyfuss (2010), *Genes & Development* 24:438&#8211;442.
+https://doi.org/10.1101/gad.1884910
+
+@speaker-notes
+
+Ask which claim comes from inspecting RNA (exon 7 inclusion or skipping) and which requires evidence about protein (stability). The result compares messages from the same gene. The shortened form is more common among SMN2 transcripts, but some transcripts produce full-length SMN.
+
+=== layout: one-panel
+
+# Back to the Two Cell Types
+
+@body
+
+- *CALCA* pre-mRNA has a shared beginning in thyroid C cells and neurons.
+- Different splice and 3&prime; end choices give calcitonin or CGRP mRNA.
+- This RNA comparison identifies the messages. Their protein amounts would be a separate measurement.
+
+@citation
+
+Zhou, Baraniak, and Lou (2007) reports the two transcript structures. https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/
+
+@speaker-notes
+
+Have students mark a shared feature, a splice choice, and an end-processing choice in their first drawing. Connect back to 20B: the comparison across broiler lines has a breeding history. The comparison here follows processing of the same gene's RNA. Do not conflate a transcript's abundance or structure with a protein measurement.
 
 === layout: one-panel
 
@@ -621,7 +342,7 @@ Alternative splicing can let one gene encode multiple proteins, expanding the ra
 
 ![OpenStax diagram of alternative splicing: a pre-mRNA with exons 1, 2, 3, and 4 produces messages with exons 1-2-3 and 1-3-4.](assets/lect20c-rna_processing/openstax-16-11.jpg)
 
-- For each message, name the skipped exon. What stays the same?
+- For each message, name the skipped exon. What stays the same? Write or type your answer before advancing (1 min).
 
 => appear
 - The left message skips exon 4; the right skips exon 2. In both messages, retained exons stay in transcript order.
@@ -629,14 +350,119 @@ Alternative splicing can let one gene encode multiple proteins, expanding the ra
 @citation
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation
+
+=== layout: section
+
+# Study Reference
+
+## Transcription images, processing detail and exon counting
+
+@speaker-notes
+
+Skip this block live and resume at Key Takeaways.
 
 === layout: one-panel
 
+
+# Read Nascent rRNA Direction
+
 @body
 
-- Proteins often have a modular structure, with distinct regions called *domains*.
-- In many cases, different exons encode different protein domains.
-- Exon shuffling may contribute to the evolution of new proteins.
+![Transmission electron micrograph of ribosomal RNA transcription units, with short nascent transcripts near initiation and longer transcripts toward termination.](assets/lect20c-rna_processing/txem20-rdna-miller-commons.jpg)
+
+- Find strands that are shortest and longest. Which way were they transcribed?
+
+@citation
+
+Trepte (micrograph), Opabinia regalis (annotations), CC BY-SA 3.0; Wikimedia Commons.
+
+=== layout: one-panel
+
+# Nascent rRNAs Get Longer Along the Gene
+
+@body
+
+![Schematic interpretation of growing nascent pre-rRNA branches along an rRNA gene.](assets/lect20c-rna_processing/txem20-rdna-interpretation.svg)
+
+- The blue line is DNA. A gene runs along it from the shorter new RNA strands to the longer ones.
+- The branching pink strands are newly transcribed RNA molecules.
+- Nascent pre-rRNA chains grow longer along the gene.
+
+@citation
+
+Diagram: Neil R. Voss, CC BY 4.0.
+
+=== layout: one-panel
+
+
+# Many Ribosomes Can Read One Message
+
+@body
+
+![Negative-stain polysome micrograph beside a schematic of multiple ribosomes bound to one mRNA.](assets/lect20c-rna_processing/proc20-09-polysome-evidence.png)
+
+@citation
+
+Micrograph: Yi et al. (2019), CC BY 4.0; cropped. Interpretation: Neil R. Voss, CC BY 4.0.
+
+=== layout: one-panel
+
+# *5&prime; mRNA Cap*
+
+@body
+
+![N7-methylguanosine cap linked to the first RNA nucleotide through a 5&prime;-to-5&prime; triphosphate bridge.](assets/lect20c-rna_processing/proc20-21-cap-chemistry.svg)
+
+@citation
+
+Diagram: Neil R. Voss, CC BY 4.0.
+
+=== layout: one-panel
+
+# *Poly-A Tail*
+
+@body
+
+After cleavage, poly(A) polymerase adds the tail. RNA polymerase II can keep moving before it releases.
+
+![AAUAAA signal, downstream cleavage point, and newly added poly(A) tail.](assets/lect20c-rna_processing/proc20-26-polyadenylation.svg)
+
+@citation
+
+Diagram: Neil R. Voss, CC BY 4.0.
+
+=== layout: one-panel
+
+# *Self-splicing introns*
+
+@body
+
+![Group I self-splicing uses guanosine; group II self-splicing uses branch-point A to form a lariat.](assets/lect20c-rna_processing/proc20-34-self-splicing.svg)
+
+![Crystal structure of a group I intron RNA; the omegaG residue is highlighted.](assets/lect20c-rna_processing/pdbrna-20c34-1x8w.webp)
+
+@citation
+
+Diagram: Neil R. Voss, CC BY 4.0; Guo et al. (2004), PDB 1X8W (CC0 1.0).
+
+@speaker-notes
+
+The course diagram is licensed under the Creative Commons Attribution 4.0 International license. PDB 1X8W is from Guo, Gooding, and Cech (2004); its structure data are dedicated under the CC0 1.0 Universal Public Domain Dedication.
+
+=== layout: big-image
+
+@image
+
+![Selected human gene-count estimates fall and converge from 1964 to 2009; ranges show variation among studies.](assets/lect20c-rna_processing/proc20-43-gene-estimates.svg)
+
+@caption
+
+These estimates changed over time; genes did not disappear. How might alternative splicing help one genome produce many proteins?
+
+@citation
+
+Adapted from Pertea and Salzberg, Genome Biology 11:206 (2010), CC BY 2.0.
 
 === layout: big-image
 
@@ -650,7 +476,7 @@ In this model, each exon maps to a protein domain. The example is simplified; ex
 
 @citation
 
-Course diagram (CC BY 4.0).
+Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
@@ -658,102 +484,20 @@ This diagram is a simplified model, not a general rule. Some exons include untra
 
 === layout: one-panel
 
-
+# How Many Ordered Subsets?
 
 @body
 
-- Exons 1 &#8212; 2 stay in order; retain at least one. Products need not be functional.
-- How many combinations?
+- Toy model: each exon is independently kept or skipped. Keep at least one.
+- How many ordered combinations are possible with 2, 3, or 4 exons? How many with N exons?
 
 => appear
-- [Answer\: 3 combinations: 1, 2, 12]{color=red}
-
-=== layout: one-panel
-
-
-
-@body
-
-- Exons 1 &#8212; 2 &#8212; 3 stay in order; retain at least one. Products need not be functional.
-- How many combinations?
-
-=> appear
-- [Answer\: 1, 2, 3, 12, 13, 23, 123; total of 7 combinations]{color=red}
-
-=== layout: one-panel
-
-
-
-@body
-
-- Exons 1 &#8212; 2 &#8212; 3 &#8212; 4 stay in order; retain at least one. Products need not be functional.
-- How many combinations?
-
-=> appear
-- [Answer\: 1, 2, 3, 4, 12, 13, 14, 23, 24, 34, 123, 124, 134, 234, 1234; total of 15 combinations]{color=red}
-
-=== layout: one-panel
-
-
-
-@body
-
-- N exons stay in order; retain at least one. Products need not be functional.
-- How many combinations?
-
-=> appear
-- [Answer\: 2^N^ &#8211; 1 combinations]{color=red}
-
-=== layout: one-panel
-
-
-@body
-
-![A shared precursor is processed into calcitonin mRNA in thyroid C cells and CGRP mRNA in neurons.](assets/lect20c-rna_processing/proc20-57-cgrp-calcitonin.svg)
-
-- Alternative splicing and polyadenylation produce cell-specific messages.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-
-@body
-
-![Different cell types retain different exon combinations from a shared transcript.](assets/lect20c-rna_processing/proc20-58-muscle-isoforms.svg)
-
-- Colored blocks are illustrative, not exact exon boundaries.
-
-@citation
-
-Course diagram (CC BY 4.0).
-
-=== layout: one-panel
-
-# Splicing Can Change a Gene Product
-
-@body
-
-- In spinal muscular atrophy, most mRNAs from *SMN2* skip exon 7 and produce a shortened, unstable SMN&Delta;7 protein.
-- Some *SMN2* mRNAs retain exon 7 and produce full-length SMN protein.
-- Earlier reported RNA-processing examples also included acute intermittent porphyria, breast and ovarian cancer, cystic fibrosis, frontotemporal dementia, hemophilia A, Lesch&#8211;Nyhan syndrome, Leigh encephalomyelopathy, and severe combined immunodeficiency.
-
-@citation
-
-Cho and Dreyfuss (2010), *Genes & Development* 24:438&#8211;442.
-https://doi.org/10.1101/gad.1884910
+- The totals are 3, 7, and 15. Each exon has two choices, so the general count is 2^N^ – 1 after subtracting the empty choice.
+- This model counts orders, with no guarantee that the cell makes or translates them.
 
 @speaker-notes
 
-Most SMN2 pre-mRNA skips exon 7; the resulting SMN&Delta;7 protein is highly unstable. This example describes the usual SMN2 splice pattern and one gene-product consequence. It does not mean that every variant in a listed gene changes splicing, or that every transcript from SMN2 skips exon 7.
-
-The former slide cited Pearson, *Biochemistry: A Short Course* (2010), Table 37.1. Its disorder-to-gene/product pairs were: acute intermittent porphyria (AIP)-porphobilinogen deaminase (PBGD); breast and ovarian cancer (BOC)-BRCA1; cystic fibrosis-CFTR; frontotemporal dementia (FTD)-Tau; hemophilia A-factor VIII (FVIII); Lesch&#8211;Nyhan syndrome-hypoxanthine-guanine phosphoribosyltransferase (HGPRT); Leigh encephalomyelopathy-pyruvate dehydrogenase E1&alpha;; severe combined immunodeficiency (SCID)-adenosine deaminase (ADA); spinal muscular atrophy (SMA)-SMN1/SMN2. These pairs are recorded as the prior slide's historical table content, not as a claim that every disorder or variant listed is caused by altered splicing.
-
-=== layout: section
-
-# Summary
+In this counting exercise all exons are optional. Contrast that with the separate Biology Problems exercise where both terminal exons are fixed.
 
 === layout: one-panel
 
@@ -761,7 +505,7 @@ The former slide cited Pearson, *Biochemistry: A Short Course* (2010), Table 37.
 
 @body
 
-- Eukaryotic pre-mRNA receives a 5' cap, loses its introns, and has its retained exons joined. A poly-A tail is added at the 3' end.
+- A typical eukaryotic mRNA has a 5' cap, joined exons, and a 3' poly(A) tail. Splicing can overlap with transcription and 3' end processing.
 - Spliceosomes use RNA and proteins to recognize splice sites and remove introns.
 - Alternative splicing produces different mRNAs by retaining different exons in their original order.
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="886" height="468" viewBox="162 107 886 468">
+  <title>Schematic of systemic drug exposure across tissues</title>
+  <line x1="600" y1="330" x2="240" y2="185" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
+  <line x1="600" y1="330" x2="960" y2="185" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
+  <line x1="600" y1="330" x2="240" y2="460" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
+  <line x1="600" y1="330" x2="960" y2="460" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
+  <circle cx="600" cy="330" r="105" fill="#f1d8d5" stroke="#c85b55" stroke-width="5" />
+  <text x="600" y="326" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#18324b" text-anchor="middle">blood</text>
+  <text x="600" y="357" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#718493" text-anchor="middle">circulation</text>
+  <circle cx="240" cy="185" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
+  <circle cx="240" cy="185" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
+  <text x="240" y="285" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">gut lining</text>
+  <circle cx="960" cy="185" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
+  <circle cx="960" cy="185" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
+  <text x="960" y="285" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">hair follicle</text>
+  <circle cx="240" cy="460" r="65" fill="white" stroke="#168c91" stroke-width="5" />
+  <circle cx="240" cy="460" r="22" fill="#c85b55" stroke="none" stroke-width="0" />
+  <text x="240" y="560" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">tumor cell</text>
+  <circle cx="960" cy="460" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
+  <circle cx="960" cy="460" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
+  <text x="960" y="560" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">blood-forming cell</text>
+</svg>

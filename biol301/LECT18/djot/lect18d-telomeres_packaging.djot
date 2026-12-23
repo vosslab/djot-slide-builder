@@ -32,40 +32,35 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 
 === layout: one-panel
 
-# *A Chromosome Can Be Circular or Linear*
+# A Circle Has No Free Ends
 
 @body
 
 ![A circular bacterial chromosome and several linear eukaryotic chromosomes are shown with associated proteins.](assets/lect18d-telomeres_packaging/chrom18-topology.drawn.svg)
 
+=== layout: two-panels
 
-=== layout: one-panel
+# What Does Polymerase Need at the End?
 
-# *Ends of DNA Molecules*
-
-@body
-
-- Most prokaryotic chromosomes are circular.
-- Typical eukaryotic nuclear chromosomes are linear and have ends.
-  - DNA polymerase faces challenges with the ends of linear chromosomes during replication.
-- At the end of a lagging strand, removing the last RNA primer leaves a gap at the new strand's 5&prime; end.
-  - Without replenishment, the ends shorten over successive divisions.
-
-=== layout: one-panel
-
-# *Linear Chromosome End: Last Fragment*
-
-@body
+@left
 
 ![A lagging-strand fragment reaches a chromosome end while the terminal RNA primer remains in place.](assets/lect18d-telomeres_packaging/telomere18-06-primer.svg)
 
+@right
+
+Imagine the terminal RNA primer is gone.
+
+1. Mark the gap it leaves.
+2. Look for a neighboring 3&prime; end that DNA polymerase could extend.
+3. Compare the terminal gap with a gap between two fragments.
+
 @speaker-notes
 
-Ask students to predict where the gap will remain after the terminal RNA primer is removed. Have them use the strand directions to justify their prediction.
+Give 45 seconds to mark the gap and 30 seconds to compare or trace the ends solo. The terminal RNA primer is at the new strand's 5' end. Keep the feedback on the next slide.
 
 === layout: two-panels
 
-# *Why Does the Last Gap Remain?*
+# Feedback: Why the Last Gap Remains
 
 @left
 
@@ -73,27 +68,15 @@ Ask students to predict where the gap will remain after the terminal RNA primer 
 
 @right
 
-Where does the gap remain after the last RNA primer is removed, and why can DNA polymerase not fill it?
-
-=> appear
-
 The gap is at the new strand's 5' end. Unlike an internal gap, it has no upstream 3' OH for DNA polymerase to extend from, so it cannot be filled. Repeated rounds leave chromosome ends shorter.
 
 @speaker-notes
 
 Before the reveal, have students point to the strand polarities and predict which end cannot be extended after primer removal. After the reveal, connect the missing upstream 3' OH to the terminal gap.
 
-=== layout: one-panel
-
-# *Later Replication Rounds at Linear Chromosome Ends*
-
-@body
-
-![Successive replication rounds without replenishment show terminal repeat buffers becoming shorter; the diagram is schematic, not measured.](assets/lect18d-telomeres_packaging/telomere18-08-rounds.svg)
-
 === layout: two-panels
 
-# *Telomeres*
+# Repeat DNA Buffers Chromosome Ends
 
 @left
 
@@ -118,117 +101,71 @@ Point to the terminal repeat regions and nearby gene. Ask how the repeats buffer
 
 @caption
 
-Where are the bright signals relative to the blue chromosome bodies? Describe the pattern you can see.
+**Where Are the Telomere Signals?.** Point to where the bright signals cluster on the blue chromosomes. Use the image to describe location.
 
 
 @speaker-notes
 
-Invite students to locate the bright signals before naming them. Feedback: the signals appear at or near chromosome ends, where telomeres are located. This still image shows signal locations; it does not show telomere shortening over time.
+Invite students to locate the bright signals before naming them. Feedback: the signals appear at or near chromosome ends, where telomeres are located. Use this unaltered image for localization only. It has no scale bar and no time series; brightness does not establish telomere length or shortening.
 
 @citation
 
 Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626); [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
-=== layout: one-panel
-
-# *Lymphocyte Telomere Length Varies Across Age*
-
-@body
-
-![Measured lymphocyte telomere lengths and modeled percentile curves by age; telomere length is in kilobases, age is in years, and n equals 835 healthy individuals.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-percentile-curves.png)
-
-Horizontal axis: age (years).
-
-Figure: Aubert et al. (2012), CC BY 4.0.
-
-@citation
-
-Aubert et al., PLoS Genetics 8:e1002696 (2012), Figure 2A; CC BY 4.0.
-
 === layout: two-panels
 
-# *When Telomeres Become Critically Short*
+# Telomerase Extends the 3&prime; End
 
 @left
 
-![Successive chromosome diagrams show telomere repeats shortening and nearby DNA becoming exposed.](assets/lect18d-telomeres_packaging/chrom18-critical-shortening.drawn.svg)
-
-
-@right
-
-- If repeated divisions shorten telomeres without replenishment, chromosome ends can lose protection
-- Cells may arrest division; unprotected ends can become unstable, causing DNA damage, gene loss, or cell death
-
-=== layout: two-panels
-
-# *Telomerase*
-
-@left
-
-- Telomere maintenance in germ cells helps preserve chromosome ends and reduce the risk of gene loss in gametes
-- [*Telomerase*]{underline=true} is an enzyme that catalyzes the lengthening of telomeres
+- Telomerase carries an RNA template and adds repeats to the chromosome's 3&prime; end.
+- Extending this strand provides template for more DNA on the opposite strand.
+- Telomerase is often active in germ cells and early development.
 
 @right
 
 ![Telomerase uses its internal RNA template to add DNA repeats at the chromosome's 3-prime end.](assets/lect18d-telomeres_packaging/telomere18-13-telomerase.svg)
 
-=== layout: two-panels
+=== layout: subsection
 
-# *Reproductive cells and Telomerase*
-
-@left
-
-- Telomerase is often active in germ cells and during early development
-- By extending telomeres, it helps maintain chromosome ends as these cells divide
-- This maintenance supports germline continuity and rapid cell proliferation in early development
-
-@right
-
-![Conceptual trajectories show distinct telomere-length patterns across germline, stem-cell, and somatic-cell divisions.](assets/lect18d-telomeres_packaging/chrom18-cell-lineage-trajectories.drawn.svg)
-
-These are conceptual trajectories; telomere-length patterns and rates vary by cell type and individual.
-
+# Telomeres in Cells
 
 === layout: two-panels
 
-# *Telomeres and Cancer*
+# Telomeres and Cancer
 
 @left
 
-- Shortened telomeres may help limit the number of cell divisions, protecting cells from cancerous growth
-- Telomerase activity has been observed in cancer cells, potentially allowing them to persist
+- Critically short telomeres can lose protection or trigger cell-cycle arrest.
+- Many cancers maintain telomeres, often through telomerase. Maintenance lets a lineage keep dividing.
+- Would maintaining chromosome ends let a lineage divide longer? Which cell-cycle checks still matter?
 
 @right
 
 ![A qualitative plot contrasts telomere shortening in many somatic cells with possible telomere maintenance in cancer cells.](assets/lect18d-telomeres_packaging/chrom18-telomeres-cancer.drawn.svg)
 
-
 === layout: section
 
 # Packaging of DNA
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Chromosomes Are DNA Packed with Proteins*
+# Both Kinds of Chromosomes Need Packing
 
-@left
+@body
 
-- Chromosomes are composed of DNA and associated proteins
-- Bacterial chromosomes are circular, supercoiled DNA with a small amount of protein
-- Eukaryotic chromosomes are linear DNA with a large amount of protein
+| Chromosome | Packaging in This Example |
+| --- | --- |
+| Typical Circular Bacterial Chromosome | DNA supercoils. DNA-binding proteins organize it in the nucleoid. |
+| Typical Linear Eukaryotic Nuclear Chromosome | DNA wraps around histones to form nucleosomes. Chromatin folds beyond that first level. |
 
-@right
+@citation
 
-{table-style=standard}
-| Feature | Bacteria | Eukaryotes |
-| --- | --- | --- |
-| Shape | Circular | Linear |
-| Chromosomes | Usually one main | Multiple |
-| Packaging | Supercoiled, few proteins | DNA with many proteins |
+OpenStax, _Biology 2e_, section 14.2.
 
 === layout: two-panels
 
-# *Chromatin and DNA Packaging*
+# DNA Wraps Around Histones
 
 @left
 
@@ -245,46 +182,82 @@ These are conceptual trajectories; telomere-length patterns and rates vary by ce
 
 David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+=== layout: one-panel
+
+# S Phase and Condensation Are Separate
+
+@body
+
+![The cell-cycle sequence separates DNA replication in S phase from chromatin condensation before mitosis.](assets/lect18d-telomeres_packaging/chrom18-cell-cycle-packaging.drawn.svg)
+
+=== layout: one-panel
+
+# Same DNA, Tighter Packaging?
+
+@body
+
+A eukaryotic cell has copied a chromosome. Before mitosis, it condenses. No DNA synthesis occurs between these observations.
+
+- Write yes or no: did DNA amount increase during condensation? Give one reason. Keep your first answer. (90 seconds)
+- Compare or check the timing on your own. Revise if needed. (90 seconds)
+
+@speaker-notes
+
+Have each student write a yes/no answer and a reason before discussion. Wait to confirm the answer. Ask pairs to distinguish a change in shape from a change in DNA amount.
+
+=== layout: one-panel
+
+# Feedback: Packaging Changes Compaction
+
+@body
+
+- DNA amount did not increase: the chromosome was already copied, with no DNA synthesis between observations.
+- The classic model packs the same DNA into nucleosomes, fibers, and looped domains.
+- Compaction can change DNA access. It does not add DNA.
+
+@speaker-notes
+
+Ask students to revise their reason using the timing evidence. DNA amount can double earlier, during S phase. This prompt compares two later observations of the already copied chromosome.
+
+=== layout: one-panel
+
+# How Much DNA? How Tightly Packed?
+
+@body
+
+A cell can copy DNA during S phase. The amount of DNA increases.
+
+After replication, chromosomes can condense for mitosis. With no new synthesis, the amount of DNA stays the same.
+
+Packing also changes which stretches of DNA proteins can reach. Keep accessibility separate from both DNA amount and chromosome thickness.
+
+@speaker-notes
+
+Ask students which stage supplies the timing evidence. Use the same chromosome comparison to preview 24C: a change in packaging can change access at a region even at fixed DNA amount.
+
+=== layout: subsection
+
+# Study the Models and Data
+
+=== layout: one-panel
+
+# *Lymphocyte Telomere Length Varies Across Age*
+
+@body
+
+![Measured lymphocyte telomere lengths and modeled percentile curves by age; telomere length is in kilobases, age is in years, and n equals 835 healthy individuals.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-percentile-curves.png)
+
+Horizontal axis: age (years).
+
+Each point is a cross-sectional measurement. Compare people of similar age before comparing age groups.
+
+@citation
+
+[Aubert et al. (2012)](https://doi.org/10.1371/journal.pgen.1002696), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 === layout: two-panels
 
-# *Chromatin Organization and Function*
-
-@left
-
-- In the classic model, a thicker fiber forms [*looped domains*]{color=red} that attach to proteins
-- Most chromatin is loosely packed in the nucleus during interphase and condenses prior to mitosis
-- Dense packing of [*heterochromatin*]{color=red} makes it difficult for the cell to express genetic information coded in these regions
-- Chromosomes occupy [*distinct*]{color=red} [*territories*]{color=red} in the nucleus
-
-@right
-
-![An interphase chromosome territory is connected to looped domains and a chain of nucleosomes.](assets/lect18d-telomeres_packaging/chrom18-territory-loops.drawn.svg)
-
-Scaffold loops are part of a classic teaching model; chromatin architecture varies.
-
-
-=== layout: two-panels
-
-# *DNA Packaging: Nucleosome Level*
-
-@left
-
-![The classic packaging model compares DNA, nucleosomes, a 30-nanometer fiber, looped domains, and a chromatid.](assets/lect18d-telomeres_packaging/chrom18-classic-scale-model.drawn.svg)
-
-
-@right
-
-*Classic textbook scale model*
-
-- *2 nm:* DNA double helix
-- *10 nm:* nucleosomes, or "beads on a string"; DNA wraps around histones with histone tails exposed
-- *H1:* linker histone that helps compact nucleosome chains into the classic *30-nm fiber*
-
-These sizes describe a teaching model, not a universal series observed in every cell.
-
-=== layout: two-panels
-
-# *DNA Packing in the Classic Model*
+# DNA Packing in the Classic Model
 
 @left
 
@@ -306,6 +279,8 @@ Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
 
 === layout: two-panels
 
+# Compare the Scales in the Classic Model
+
 @left
 
 ![A classic model follows DNA from a double helix through nucleosomes, fibers, loops, a chromatid, and a metaphase chromosome.](assets/lect18d-telomeres_packaging/chrom18-packing-pathway.drawn.svg)
@@ -326,236 +301,7 @@ Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
 This illustration summarizes the classic textbook model; it is not a universal, directly observed step-by-step pathway.
 
 === layout: one-panel
-
-# *Same DNA, Tighter Packaging?*
-
-@body
-
-A eukaryotic cell has copied a chromosome. Before mitosis, it condenses. No DNA synthesis occurs between these observations.
-
-- Write yes or no: did DNA amount increase during condensation? Give one reason. Keep your first answer. (90 seconds)
-- Compare with a partner. Revise if needed. (90 seconds)
-
-@speaker-notes
-
-Have each student write a yes/no answer and a reason before discussion. Wait to confirm the answer. Ask pairs to distinguish a change in shape from a change in DNA amount.
-
-=== layout: one-panel
-
-# *Feedback: Packaging Changes Compaction*
-
-@body
-
-- DNA amount did not increase: the chromosome was already copied, with no DNA synthesis between observations.
-- The classic model packs the same DNA into nucleosomes, fibers, and looped domains.
-- Compaction can change DNA access. It does not add DNA.
-
-@speaker-notes
-
-Ask students to revise their reason using the timing evidence. DNA amount can double earlier, during S phase. This prompt compares two later observations of the already copied chromosome.
-
-=== layout: two-panels
-
-# *DNA packaging*
-
-@left
-
-- DNA must be efficiently packed into the nucleus
-- Only 1.5% of the human genome encodes protein
-- Mechanisms exist to control which parts of the genome are used
-- In bacteria, transcription and translation may coincide; chromatin packing affects eukaryotic DNA access
-
-@right
-
-{table-style=standard}
-| Feature | Bacteria | Eukaryotes |
-| --- | --- | --- |
-| Main chromosome | Circular | Linear, nuclear |
-| Packaging | Supercoiled; few proteins | Histone chromatin |
-
-=== layout: one-panel
-
-
-@body
-
-![DNA makes about 1.7 turns around the nucleosome core, with linker DNA connecting beads and histone tails projecting outward.](assets/lect18d-telomeres_packaging/chrom18-beads-on-string.drawn.svg)
-
-Histone tails project from the nucleosome core. Linker DNA connects neighboring nucleosomes.
-
-
-=== layout: two-panels
-
-# *Mitotic Chromosome Organization*
-
-@left
-
-- Mitotic chromosomes are highly packed structures that ensure specific genes are located in the same places during cell division
-- Proper organization of mitotic chromosomes is essential for genome stability and proper cell division
-
-@right
-
-![Looped chromatin domains are arranged along the axial scaffold in the classic packaging model.](assets/lect18d-telomeres_packaging/chrom18-scaffold-loop-model.drawn.svg)
-
-
-=== layout: one-panel
-
-# *Chromatin Changes During the Cell Cycle*
-
-@body
-
-![The cell-cycle sequence separates DNA replication in S phase from chromatin condensation before mitosis.](assets/lect18d-telomeres_packaging/chrom18-cell-cycle-packaging.drawn.svg)
-
-
-=== layout: one-panel
-
-# *A Human Karyotype*
-
-@body
-
-![Schematic human karyotype with 22 autosome pairs and one XY pair, arranged approximately by decreasing size.](assets/lect18d-telomeres_packaging/chrom18-human-karyotype.drawn.svg)
-
-
-=== layout: section
-
-# Summary
-
-=== layout: two-panels
-
-# *Adding a Nucleotide*
-
-@left
-
-![An antiparallel DNA ladder labels the orange new strand and blue template strand, with 5-prime and 3-prime ends marked.](assets/lect18d-telomeres_packaging/extend18-r3-31.svg)
-
-@right
-
-Where do we add the next nucleotide?
-
-- A. New strand 5&prime; end
-- B. New strand 3&prime; end
-- C. Template strand 5&prime; end
-- D. Template strand 3&prime; end
-
-=> appear
-
-*Answer\: B.* DNA polymerase adds the nucleotide to the free 3&prime; OH on the new strand.
-
-=== layout: two-panels
-
-# *Choosing the Next Base*
-
-@left
-
-![A blue template adenine sits opposite a clearly outlined open site below the orange growing-strand end.](assets/lect18d-telomeres_packaging/extend18-r3-32.svg)
-
-@right
-
-Which base pairs with the next template A?
-
-- A. Adenine (A)
-- B. Cytosine (C)
-- C. Guanine (G)
-- D. Thymine (T)
-- E. Uracil (U)
-
-=> appear
-
-*Answer\: D.* A pairs with thymine in DNA.
-
-=== layout: two-panels
-
-# *The Nucleotide Substrate*
-
-@left
-
-![A thymine base and question mark appear near the open site opposite template adenine; the substrate configuration is unknown.](assets/lect18d-telomeres_packaging/extend18-r3-33.svg)
-
-@right
-
-Which substrate does DNA polymerase use opposite A?
-
-- A. Thymine nucleobase
-- B. Thymine nucleoside, thymidine
-- C. Thymine nucleotide, TMP
-- D. Deoxythymidine triphosphate (dTTP)
-
-=> appear
-
-*Answer\: D.* dTTP is the incoming substrate; DNA incorporates its dTMP unit.
-
-=== layout: two-panels
-
-# *The Replication Enzyme*
-
-@left
-
-![One translucent enzyme shape sits behind the DNA near the new strand 3-prime end and the open site opposite template adenine.](assets/lect18d-telomeres_packaging/extend18-r3-34.svg)
-
-@right
-
-In *E. coli*, which enzyme carries out the main DNA replication elongation?
-
-- A. Primase
-- B. DNA Polymerase I
-- C. DNA Polymerase III
-- D. DNA Ligase
-- E. Helicase
-
-=> appear
-
-*Answer\: C.* In *E. coli*, DNA polymerase III is the main replication elongation enzyme.
-
-=== layout: multiple-choice
-
-@question
-
-How do leading and lagging strands differ?
-
-- A) Lagging synthesis moves away from the fork; leading synthesis moves with it.
-- B) Lagging strands are synthesized twice as fast.
-- C) Lagging strands are continuous; leading strands form fragments.
-- D) Leading and lagging strands are synthesized the same way.
-
-@answer
-
-[Answer\: A]{color=red}
-
-=== layout: multiple-choice
-
-@question
-
-Who conducted the X-ray diffraction studies that were key to the discovery of the structure of DNA?
-
-- a) Griffith
-- b) Franklin
-- c) Meselson and Stahl
-- d) Chargaff
-- e) McClintock
-
-@answer
-
-[Answer\: B]{color=red}
-
-=== layout: multiple-choice
-
-@question
-
-In what order do the following enzymes and polypeptides function during replication?
-
-- A) single-strand binding proteins
-- B) DNA polymerase III
-- C) helicase
-- D) RNA primase
-- E) topoisomerase
-- F) DNA ligase
-- G) DNA polymerase I
-
-@answer
-
-[Answer\: E, C, A, D, B, G, F]{color=red}
-
-=== layout: one-panel
-# *Put these DNA structures in order from smallest to largest.*
+# Order the Structures by Scale
 
 @body
 
@@ -571,100 +317,13 @@ In what order do the following enzymes and polypeptides function during replicat
 
 === layout: one-panel
 
-# *Chapter 14 Summary*
+# Study Check: DNA Ends and Packaging
 
 @body
 
-- Explain the evidence that DNA is genetic material and describe its structure.
-- Trace replication: helicase, topoisomerase, and single-strand binding proteins open DNA; primase starts; polymerase extends; ligase seals fragments.
-
-=== layout: one-panel
-
-# *Chapter 14 Summary*
-
-@body
-
-- Compare genome size with organismal complexity.
-- Draw or compare a bacterial and a eukaryotic chromosome. Label shape and associated proteins.
-
-@speaker-notes
-
-For the chromosome prompt, expected answer: bacterial chromosomes are circular, supercoiled DNA with a small amount of associated protein. Eukaryotic nuclear chromosomes are linear DNA with a large amount of associated protein.
-
-=== layout: one-panel
-
-# *ChatGPT Summary*
-
-@body
-
-- DNA replication
-  - Semiconservative replication
-  - Replication origins in prokaryotes and eukaryotes
-  - Antiparallel DNA strands
-  - Leading- and lagging-strand synthesis
-  - DNA polymerase function
-
-=== layout: one-panel
-
-# *ChatGPT Summary*
-
-@body
-
-{table-style=standard}
-| Feature | Bacterial chromosome | Eukaryotic nuclear chromosome |
-| --- | --- | --- |
-| Shape | Circular | Linear |
-| DNA-associated protein | Small amount | Large amount |
-| Packaging | Supercoiled DNA | DNA wraps around histones |
-
-=== layout: one-panel
-
-# *ChatGPT Summary: Classic Packaging Model*
-
-@body
-
-- DNA packaging and chromatin
-  - Nucleosomes are basic units of DNA packaging.
-  - Histone proteins form the nucleosome core.
-  - The classic model includes a 30-nm fiber, looped domains, and chromosome compaction.
-  - Chromatin is a complex of DNA and proteins.
-  - Heterochromatin and euchromatin.
-
-=== layout: one-panel
-
-# *ChatGPT Summary*
-
-@body
-
-- Telomeres and chromosome ends
-  - Telomeres are repeat sequences at chromosome ends.
-  - They help address the end-replication problem.
-  - Telomerase extends telomeres.
-  - Telomeres and telomerase have been studied in relation to aging and cancer.
-
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# *Telomeres and DNA Packaging*
-
-@body
-
-Telomeres buffer genes at linear chromosome ends; circular bacterial chromosomes have no free ends. Telomerase extends telomeres.
-
-{table-style=standard}
-| Model | Chromatin organization |
-| --- | --- |
-| Classic model | 30-nm fiber and loops |
-| Observed | Irregular 5-24 nm chains in cells studied, including mitotic cells |
-
-Compaction changes DNA packing without changing DNA amount when DNA is not being replicated.
-
-@speaker-notes
-
-ChromEMT found irregular 5-24 nm chains in the cells studied, including mitotic cells.
+- **Unit 3, page 41:** correct a caption that equates thicker chromosomes with more DNA.
+- **OpenStax 14.2:** compare bacterial DNA packing with histone-based eukaryotic packing.
+- **OpenStax 14.3 and 14.5:** find the final primer and explain how telomerase helps maintain chromosome ends.
 
 === layout: bookend
 

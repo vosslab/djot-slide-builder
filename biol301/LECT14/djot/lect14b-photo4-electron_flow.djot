@@ -26,142 +26,43 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.2.
 
-=== layout: section
-
-# Linear Electron Flow
-
 === layout: one-panel
+
+# Where Do We Get More ATP?
 
 @body
 
-- P680^+^ (P680 that is missing an electron) is a very strong oxidizing agent
-- Water oxidation supplies electrons to replace those lost by P680^+^, reducing it to P680
-- Water oxidation releases O~2~ and H^+^ into the thylakoid lumen
-
-=== layout: big-image
-
-@image
-
-![PS II water oxidation](assets/lect14b-photo4-electron_flow/electron-psii.drawn.svg)
-
-@caption
-
-Electrons from water replace those leaving P680; water splitting releases O~2~ and H^+^ into the lumen.
+- To export one G3P, the Calvin cycle uses 9 ATP and 6 NADPH.
+- Imagine linear flow is supplying enough NADPH. The chloroplast still needs more ATP.
+- Could a route that sends electrons back to PS I help? Follow the electrons and the protons separately.
 
 @speaker-notes
 
-The flow diagram is schematic and not to scale.
-
-=== layout: one-panel
-
-@body
-
-- Each electron &#8220;falls&#8221; down an electron transport chain from the primary electron acceptor of PS II to PS I
-- It passes through plastoquinone (Pq), the cytochrome complex, and plastocyanin (Pc)
-- Energy released by the fall drives H^+^ movement into the thylakoid lumen
-
-=== layout: big-image
-
-@image
-
-![Electron relay from PS II toward PS I](assets/lect14b-photo4-electron_flow/electron-relay.drawn.svg)
-
-@caption
-
-Electrons pass from PS II through Pq and cytochrome complex to Pc; transfer energy supports the H^+^ gradient.
-
-@speaker-notes
-
-The flow diagram is schematic and not to scale.
-
-=== layout: one-panel
-
-@body
-
-- In PS I (like PS II), transferred light energy excites P700, which loses an electron to an electron acceptor
-- P700^+^ (P700 that is missing an electron) accepts an electron passed down from PS II via the electron transport chain
-
-=== layout: big-image
-
-@image
-
-![PS I re-energizes arriving electrons](assets/lect14b-photo4-electron_flow/electron-psi.drawn.svg)
-
-@caption
-
-Light excites P700 in PS I; electrons arriving through Pc replace those transferred to its primary acceptor.
+This is a conditional demand, not a universal fixed shortfall. Recall the two light inputs from 13D. Tell students the 9 ATP and 6 NADPH values are demand, then ask whether a second route could adjust supply.
 
 === layout: two-panels
 
-# *NADPH is NADH with a P*
+# Where Does The Electron Go?
 
 @left
 
-NADP+ has an extra phosphate on its adenosine-side ribose; this drawing shows that fragment, not the full cofactor.
+*Linear* &#8594; From water to NADP^+^
+
+![Linear electron flow from water to NADPH through PS II and PS I](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
 
 @right
 
-![RDKit drawing of the adenosine ribose fragment with the additional phosphate found in NADP.](assets/lect14b-photo4-electron_flow/nadp-adenosine-fragment.drawn.svg)
+*Cyclic* &#8594; Back to PS I
 
-=== layout: one-panel
+![Cyclic flow from PS I through carriers and back to PS I](assets/lect14b-photo4-electron_flow/electron-cyclic.drawn.svg)
 
+@citation
 
-@body
-
-- Each electron &#8220;falls&#8221; down an electron transport chain from the primary electron acceptor of PS I to ferredoxin (Fd)
-- The electrons are then transferred to NADP^+^ and reduce it to NADPH
-- The electrons of NADPH are available for the reactions of the Calvin cycle
-- The added phosphate distinguishes NADPH from NADH.
-
-=== layout: big-image
-
-@image
-
-![Linear electron flow to NADPH](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
-
-@caption
-
-Light excites electrons in PS II and again in PS I; on the stromal side, Fd carries them to NADP^+^ reductase, which forms NADPH.
+Original BIOL 301 course diagrams.
 
 @speaker-notes
 
-The flow diagram is schematic and not to scale.
-
-=== layout: big-image
-
-@image
-
-![A qualitative energy profile shows electron free energy rising at PS II and PS I, then falling during carrier transfer toward NADPH.](assets/lect14b-photo4-electron_flow/electron-energy-stairs.drawn.svg)
-
-@caption
-
-Linear flow takes two light inputs; carriers then transfer electrons as free energy falls. The profile has no measured redox scale or numerical energy values.
-
-=== layout: big-image
-
-@image
-
-![An original staircase analogy shows two light inputs lifting an electron marker and carrier steps taking it downhill.](assets/lect14b-photo4-electron_flow/electron-energy-lift.drawn.svg)
-
-@caption
-
-Light lifts electrons at each photosystem; carriers let them step down toward NADPH. Stair heights are an analogy, not measured energy values.
-
-=== layout: one-panel
-
-# *Linear Electron Flow*
-
-@body
-
-- Light-reaction electrons can follow cyclic or linear routes.
-- *Linear electron flow* uses both photosystems. It is the primary route; light drives electron flow and ATP and NADPH production.
-
-- _like cellular respiration_
-- _(it is a complete process)_
-
-=== layout: section
-
-# Cyclic Electron Flow
+Trace water, PS II, carrier relay, PS I, then ferredoxin and NADP+ reductase. Both routes transfer electrons through the cytochrome complex, which contributes to the proton gradient. Point to the return path in cyclic flow and let students decide which outputs each route can sustain.
 
 === layout: one-panel
 
@@ -169,9 +70,9 @@ Light lifts electrons at each photosystem; carriers let them step down toward NA
 
 @body
 
-PS I-excited electrons pass through cytochromes and return to PS I. This route bypasses PS II and NADP^+^ reduction. Which output can it sustain?
+Electrons excited at PS I pass through cytochromes, helping build a proton gradient. Then they return to PS I. Which output can this route sustain by itself?
 
-Record a choice and reason for 45 seconds. Commit first. Compare with a partner for 60 seconds; revise or defend your choice for 30 seconds.
+Record a choice and reason for 45 seconds. Commit first. Compare with a partner or check the two routes for 60 seconds; revise or defend your choice for 30 seconds.
 
 - A) ATP, NADPH, and O~2~
 - B) ATP only
@@ -189,26 +90,89 @@ Have students record a choice and one reason individually for 45 seconds, then c
 @body
 
 - Electron transfer through cytochromes builds a proton gradient that can drive ATP synthesis.
-- This route bypasses water splitting at PS II and NADP^+^ reduction. It makes neither O~2~ nor NADPH.
+- The loop earns extra ATP. O~2~ requires water oxidation at PS II. NADPH requires electrons to go to NADP^+^.
 
 @speaker-notes
 
 After students commit and discuss, reveal B. Ask how electron transfer through cytochromes can support ATP synthesis. Students should connect that transfer to the proton gradient. This route bypasses water splitting at PS II, so it releases no O~2~. Electrons return to PS I instead of reducing NADP^+^ to NADPH. Lecture 14C develops how the proton gradient drives ATP synthesis.
 
-=== layout: one-panel
+=== layout: big-image
 
-# *Cyclic Electron Flow*
+@image
 
-@body
+![A qualitative energy profile shows electron free energy rising at PS II and PS I, then falling during carrier transfer toward NADPH.](assets/lect14b-photo4-electron_flow/electron-energy-stairs.drawn.svg)
 
-- *Cyclic electron flow* uses only photosystem I. It makes ATP, not NADPH.
-- It can supply extra ATP for the Calvin cycle's higher ATP demand.
+@caption
 
-- Fermentation recycles NAD^+^ so glycolysis can continue. Cyclic flow returns electrons to PS I and supports ATP production.
+Linear flow takes two light inputs; carriers then transfer electrons as free energy falls. The profile has no measured redox scale or numerical energy values.
+
+=== layout: section
+
+# Study The Electron Carriers
+
+=== layout: big-image
+
+@image
+
+![PS II water oxidation](assets/lect14b-photo4-electron_flow/electron-psii.drawn.svg)
+
+@caption
+
+Electrons from water replace those leaving P680; water splitting releases O~2~ and H^+^ into the lumen.
 
 @speaker-notes
 
-Keep the comparison focused: fermentation recycles NAD^+^ so glycolysis can continue making ATP. Cyclic electron flow returns electrons through photosynthetic carriers and supports ATP production through a proton gradient and ATP synthase.
+The flow diagram is schematic and not to scale.
+
+=== layout: big-image
+
+@image
+
+![Electron relay from PS II toward PS I](assets/lect14b-photo4-electron_flow/electron-relay.drawn.svg)
+
+@caption
+
+Electrons pass from PS II through Pq and cytochrome complex to Pc; transfer energy supports the H^+^ gradient.
+
+@speaker-notes
+
+The flow diagram is schematic and not to scale.
+
+=== layout: big-image
+
+@image
+
+![PS I re-energizes arriving electrons](assets/lect14b-photo4-electron_flow/electron-psi.drawn.svg)
+
+@caption
+
+Light excites P700 in PS I; electrons arriving through Pc replace those transferred to its primary acceptor.
+
+=== layout: two-panels
+
+# *NADPH is NADH with a P*
+
+@left
+
+NADP^+^ and NADPH have an extra phosphate on the adenosine-side ribose. This drawing shows that part of the cofactor.
+
+@right
+
+![RDKit drawing of the adenosine ribose fragment with the additional phosphate found in NADP.](assets/lect14b-photo4-electron_flow/nadp-adenosine-fragment.drawn.svg)
+
+=== layout: big-image
+
+@image
+
+![Linear electron flow to NADPH](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
+
+@caption
+
+Light excites electrons in PS II and again in PS I; on the stromal side, Fd carries them to NADP^+^ reductase, which forms NADPH.
+
+@speaker-notes
+
+The flow diagram is schematic and not to scale.
 
 === layout: big-image
 
@@ -304,29 +268,19 @@ Which output best indicates active PSII?
 
 [Answer\: B]{color=red}
 
-=== layout: section
-
-# Summary
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-- Linear flow moves electrons from water through PS II and PS I to NADP+, producing O2 and NADPH and supporting ATP production.
-- Cyclic flow routes PS I electrons back through the electron transport chain; it supports ATP production without making NADPH or O2.
-- The carrier products connect light-driven electron flow to the Calvin cycle: ATP supplies energy and NADPH supplies high-energy electrons.
-
 === layout: bookend
 
 # Key Takeaways
 
 @body
 
-- Track the electron source and destination: water to NADP+ is linear flow; return to PS I is cyclic flow.
-- Linear flow uses both photosystems and produces NADPH; cyclic flow uses PS I and makes no NADPH.
-- Water splitting in PS II releases O2; cyclic flow bypasses PS II.
+{table-style=comparison}
+| Route | Electron destination | Outputs this route supports |
+| --- | --- | --- |
+| Linear | Water &#8594; NADP^+^ | O~2~, NADPH, ATP |
+| Cyclic | PS I &#8594; carriers &#8594; PS I | ATP |
+
+Both routes help build the gradient. Where will the protons go through ATP synthase?
 
 === layout: theend
 

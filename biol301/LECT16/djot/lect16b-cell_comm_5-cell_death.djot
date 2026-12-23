@@ -12,6 +12,50 @@ color-theme: genetics
 
 ## March 23, 2027
 
+=== layout: big-image
+
+@image
+
+![OpenStax mouse embryo foot histology and a schematic model of interdigital apoptosis and digit separation](assets/lect16b-cell_comm_5-cell_death/interdigital-evidence-model.svg)
+
+@caption
+
+Mouse embryo foot micrograph (500 &micro;m scale bar) beside an original BIOL 301 model of tissue removal.
+
+@citation
+
+OpenStax _Biology 2e_, Fig. 9.15, adapted from Michal Ma&ntilde;as, resized ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Developmental Cell Death: Read the Evidence
+
+@body
+
+The micrograph shows one stage of the mouse foot. The model shows how tissue between toes could disappear. Keep the preceding figure open if you can.
+
+- *Write for 2 min.* Describe one feature you can see. State the model's proposed outcome. Name one observation that could test whether cells in that region died.
+- *Compare or check for 3 min.* Point to the panel that supports each sentence. Revise one claim.
+
+@speaker-notes
+
+If students need the illustration while writing, use the previous page as the pause frame and read the prompt aloud or paste it in chat. The illustrated progression is a model. Offer a text alternative: the micrograph shows a tissue bridge between developing toes at one time, and the schematic proposes loss of that bridge. Ask what they still need to observe to support death rather than cell relocation.
+
+=== layout: one-panel
+
+# Feedback: What the Developmental Images Support
+
+@body
+
+- The micrograph shows tissue between the toes at one stage.
+- The model proposes that dying cells are cleared and the digits separate.
+- Seeing cells in that region undergo the characteristic changes of apoptosis over time would support the model.
+- The images leave the initiating signal open.
+
+@speaker-notes
+
+Ask what could distinguish disappearance by death from cells moving away. Seeing cells die in place would help. Morphology is supporting evidence. To identify the cause, compare samples with and without a candidate signal and look for a change in a downstream readout. For published evidence of characteristic cellular changes and DNA fragmentation, see https://pubmed.ncbi.nlm.nih.gov/7604973/. In Lecture 22E ask whether a cell count by itself can separate increased division from decreased death.
+
 === layout: bookend
 
 # Learning Objectives
@@ -24,25 +68,45 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 9.3. See also 10.4.
-
-=== layout: section
-
-# When Does Cell Death Help?
+[OpenStax _Biology 2e_, section 9.3](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal). See also [section 10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle). Access for free at openstax.org.
 
 === layout: two-panels
 
-# *Cell Death*
+# *Apoptosis*
 
 @left
 
-- A cell dies when it can no longer carry out its functions.
-- Cells also die as part of normal turnover: old cells die and new ones replace them.
-- Disease or local injury can also cause cell death. Cells die when the organism they are part of dies.
+![Four stages show chromatin condensation, membrane blebbing, nuclear breakdown, and membrane-bound fragments](assets/lect16b-cell_comm_5-cell_death/apoptosis-stages.drawn.svg)
 
 @right
 
-![A cell can die through turnover, regulated removal, or injury, with effects on surrounding tissue](assets/lect16b-cell_comm_5-cell_death/cell-death-overview.drawn.svg)
+- Apoptosis dismantles a cell in an organized way.
+- Membrane-bound fragments contain much of the cell's material.
+- Nearby cells or phagocytes can clear the fragments. This limits leakage and damage.
+
+=== layout: one-panel
+
+# *Apoptotic Pathways and their Signals*
+
+@body
+
+- *Extrinsic:* a ligand outside binds a death receptor.
+- *Intrinsic:* stress inside, such as severe DNA damage, can start a death pathway.
+- Both routes can activate *caspases*, enzymes that cut target proteins.
+
+=== layout: one-panel
+
+# Apoptosis and Cancer
+
+@body
+
+- Apoptosis can remove damaged cells before they keep dividing.
+- Cancer cells can accumulate when damaged cells survive and continue dividing.
+- To interpret a cell count, ask how many cells were made and how many were lost.
+
+@citation
+
+[OpenStax _Biology 2e_, section 10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -67,13 +131,24 @@ In the historical type I/type II scheme, apoptosis was type I and autophagy-asso
 
 === layout: one-panel
 
-# *Autophagy*
+# Does Recycling Help the Cell or Lead to Death?
 
 @body
 
-- [Autophagy]{color=red underline=true} recycles cell contents, including organelles, in the [cytoplasm]{color=red}. It often helps cells survive.
-- Autophagic vacuoles enclose cell contents and deliver them to lysosomes for breakdown and recycling.
-- Vacuoles alone do not show that autophagy caused cell death. To call cell death autophagy-dependent, there must be evidence that the autophagy machinery is necessary for the death.
+A stressed cell has many autophagic vacuoles.
+
+- Autophagy moves cell contents to lysosomes for recycling. Vacuoles can build up for more than one reason.
+- Compare death with and without working autophagy machinery. See whether restoring the machinery restores the effect.
+
+Practice p. 35 gives you the comparisons to interpret.
+
+@speaker-notes
+
+The number of vesicles is a snapshot influenced by formation and clearance. In the practice case, death falls with disruption and rises again with restoration. Keep the technical point conceptual.
+
+=== layout: section
+
+# Study Figures and Practice for Cell Death
 
 === layout: big-image
 
@@ -137,25 +212,7 @@ Cell-Death Morphology in TEM: Apoptosis (A,D), necrosis (B,E), and oncosis (C,F)
 
 @citation
 
-[Balvan et al., PLOS ONE (2015), CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
-
-=== layout: section
-
-# Apoptosis
-
-=== layout: two-panels
-
-# *Apoptosis*
-
-@left
-
-![Four stages show chromatin condensation, membrane blebbing, nuclear breakdown, and membrane-bound fragments](assets/lect16b-cell_comm_5-cell_death/apoptosis-stages.drawn.svg)
-
-@right
-
-- [*Apoptosis*]{color=purple underline=true} is regulated cell death: signals activate pathways that dismantle a cell in an organized way.
-- The cell breaks into [membrane-bound fragments called apoptotic bodies]{color=purple}. [Scavenger cells]{color=purple} take up and digest these fragments.
-- Enclosing cell contents until scavenger cells take them up [limits enzyme leakage]{color=purple underline=true} and reduces damage to nearby cells.
+[Balvan et al., _PLOS ONE_ (2015), Fig. 4](https://doi.org/10.1371/journal.pone.0121674), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Unchanged.
 
 === layout: big-image
 
@@ -165,7 +222,11 @@ Cell-Death Morphology in TEM: Apoptosis (A,D), necrosis (B,E), and oncosis (C,F)
 
 @caption
 
-TEM, 2,800x; scale bar 5 &micro;m. [Balvan et al. (2015), PLOS ONE, CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
+TEM, 2,800x, 5 &micro;m scale bar. The red arrow marks a fragmented nucleus.
+
+@citation
+
+[Balvan et al., _PLOS ONE_ (2015)](https://doi.org/10.1371/journal.pone.0121674), cropped from Figure 4, panel A ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 === layout: big-image
 
@@ -175,17 +236,25 @@ TEM, 2,800x; scale bar 5 &micro;m. [Balvan et al. (2015), PLOS ONE, CC BY 4.0](h
 
 @caption
 
-TEM detail, 5,600x; scale bar 1 &micro;m. [Balvan et al. (2015), PLOS ONE, CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
+TEM, 5,600x, 1 &micro;m scale bar. The blue arrow marks condensed chromatin.
+
+@citation
+
+[Balvan et al., _PLOS ONE_ (2015)](https://doi.org/10.1371/journal.pone.0121674), cropped from Figure 4, panel D ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 === layout: one-panel
 
-# *Apoptosis in the Soil Worm* *_C. elegans_*
+# How a Soil Worm Reveals a Pathway
 
 @body
 
-- Apoptosis helps shape organisms during embryonic development.
-- Researchers have studied this role in _Caenorhabditis elegans_.
-- In _C. elegans_, apoptosis occurs when proteins that &#8220;accelerate&#8221; it override proteins that &#8220;put the brakes&#8221; on it.
+The soil worm _C. elegans_ has a set of cells that regularly die as it develops. Its pathway helped researchers understand how a death signal can release a brake on cell death.
+
+On the next two drawings, follow CED-9, CED-4 and the caspase CED-3.
+
+@speaker-notes
+
+Use the pair as a general-biology example of regulation by release of inhibition. Keep the detailed worm proteins in the study appendix if the 13-minute meeting segment is tight.
 
 === layout: big-image
 
@@ -206,76 +275,6 @@ No death signal: active Ced-9 inhibits Ced-4; Ced-4 and Ced-3 remain inactive.
 @caption
 
 A death signal activates the Ced pathway and its downstream proteases and nucleases.
-
-=== layout: one-panel
-
-# *Apoptotic Pathways and their Signals*
-
-@body
-
-- *Caspases* are the main proteases (enzymes that cut proteins) that carry out apoptosis.
-- Apoptosis can be triggered by:
-  - An extracellular death-signaling ligand
-  - DNA damage in the nucleus
-  - Protein misfolding in the endoplasmic reticulum
-
-=== layout: one-panel
-
-# *Apoptosis*
-
-@body
-
-- Apoptosis evolved early in animal evolution and is essential for animal development and maintenance.
-- Apoptosis may be involved in diseases such as Parkinson&#8217;s and Alzheimer&#8217;s. Interference with apoptosis may contribute to some cancers.
-
-=== layout: big-image
-
-@image
-
-![OpenStax mouse embryo foot histology and a schematic model of interdigital apoptosis and digit separation](assets/lect16b-cell_comm_5-cell_death/interdigital-evidence-model.svg)
-
-@caption
-
-Mouse-embryo foot histology (500 &micro;m bar) shows one stage; adjacent labeled stages are a schematic interpretation, not observed images.
-
-@citation
-
-[Michal Manas, OpenStax Biology Fig. 9.15 (CC BY-NC-SA 4.0)](https://openstax.org/books/biology/pages/9-3-response-to-the-signal).
-
-=== layout: one-panel
-
-@body
-
-- Apoptosis normally helps shape hands and feet in humans and paws in other mammals.
-
-=== layout: one-panel
-
-# Developmental Cell Death: Read the Evidence
-
-@body
-
-- *Observe:* The micrograph shows tissue between developing toes. The adjacent model proposes how apoptosis can remove that tissue.
-- *Commit - 2 min:* State what the micrograph directly shows and what the model suggests. Name one claim neither image establishes.
-- *Compare and revise - 3 min:* Explain your evidence. Revise your claim or defend it in a second sentence. Write first.
-
-@speaker-notes
-
-Give students time to write before they pair up. Listen for claims that the images identify a specific signal or prove the full developmental mechanism. Ask them to separate the visible sequence from the broader signaling explanation.
-
-=== layout: one-panel
-
-# Feedback: What the Developmental Images Support
-
-@body
-
-- *Claim:* Apoptosis can remove tissue between developing digits, helping them separate.
-- *Evidence:* The micrograph shows tissue joining developing toes; the model illustrates proposed tissue removal.
-- *Limit:* The micrograph is one stage, and the model is not evidence. Neither identifies the initiating signal.
-- *Revise:* Separate the observed webbing from the model's explanation.
-
-@speaker-notes
-
-Connect the evidence to the developmental example in OpenStax section 9.3. A claim can be well supported even when it covers less than the full mechanism.
 
 === layout: multiple-choice
 
@@ -307,30 +306,6 @@ One of the important outcomes of apoptosis is protection of neighboring cells. W
 @answer
 
 [Answer\: A]{color=red}
-
-=== layout: section
-
-# OpenStax Chapter 9 Summary
-
-=== layout: one-panel
-
-# *You should now be able to\:*
-
-@body
-
-- Describe how a ligand binds a receptor and how that interaction starts signal transduction.
-- Compare G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels.
-- Name two advantages of a multistep pathway in signal transduction.
-- Explain how a signal molecule can trigger a response without entering the target cell.
-
-=== layout: one-panel
-
-
-@body
-
-- Define _second messenger_ and describe its role in a signaling pathway.
-- Explain why different cell types may respond differently to the same signal molecule.
-- Describe the role of apoptosis in normal development and degenerative disease in vertebrates.
 
 === layout: multiple-choice
 
@@ -394,7 +369,7 @@ What is the primary function of a kinase enzyme in signal transduction pathways?
 
 @question
 
-G-protein coupled receptors (GPCRs) are associated with which type of second messenger?
+A beta-adrenergic GPCR activates Gs, which stimulates adenylyl cyclase. Which second messenger does this enzyme make?
 
 - a) cAMP
 - b) IP~3~
@@ -421,30 +396,16 @@ Which type of cell signaling involves the release of signaling molecules, known 
 
 [Answer\: E]{color=red}
 
-=== layout: section
-
-# Summary
-
 === layout: one-panel
 
 # Cell Death: Summary
 
 @body
 
-- Apoptosis is regulated cell death that can remove damaged or unnecessary cells while limiting harm nearby.
-- Signals and internal checkpoints can start apoptosis; caspases dismantle the cell.
-- During development, apoptosis removes cells between forming digits. Necrosis often involves swelling and rupture, after injury or regulated death.
-- Autophagy recycles cell contents and often supports survival. Call death autophagy-dependent only when it requires autophagy machinery.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Ask what evidence distinguishes regulated apoptosis from cell death after injury.
-- Connect cell death with its signal, the changes in the cell, and effects on nearby cells.
-- In developmental examples, separate the observed role of apoptosis from an untested molecular trigger.
+- Apoptosis can remove damaged or unnecessary cells. Membrane-bound fragments limit leakage until they are cleared.
+- Caspases help dismantle the cell. Signals outside the cell or stress inside it can start the pathway.
+- Necrotic morphology includes swelling and membrane rupture. Both injury and regulated death can produce it.
+- Autophagy recycles cell contents. A claim of autophagy-dependent death needs evidence that death depends on that machinery.
 
 === layout: theend
 

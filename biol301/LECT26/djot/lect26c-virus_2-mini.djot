@@ -19,53 +19,20 @@ color-theme: genetics
 @body
 
 - Describe how icosahedral capsids are built and how their geometry is described.
-- Distinguish virus classification claims based on morphology, genome, and mRNA production.
+- Distinguish virus classification claims based on morphology, genome, and host.
 - Explain how retroviruses use RNA and reverse transcriptase in their life cycle.
 
 @citation
 
 OpenStax, _Biology 2e_, sections 21.1-21.2 (capsid morphology/classification and life cycle); 21.3 (vaccine/treatment context).
 
-=== layout: section
+=== layout: one-panel
 
-# What Can a Virus Image Tell Us?
+# A Shell Is A Mathematical Object
 
-## A capsid shows morphology; other claims need other evidence.
+@body
 
-=== layout: two-panels
-
-# *Outline*
-
-@left
-
-- *What is a virus?* Human viruses, cancer, discovery, definitions, and origins.
-- *Properties* Virus reproduction.
-- *Classification* Baltimore groups; disease, host, morphology, nucleic acid, and taxonomy.
-
-@right
-
-- *Structure* Bacteriophages and life cycles; helical and icosahedral capsids, T numbers, envelopes, influenza, retroviruses, HIV, and plant viruses.
-
-=== layout: section
-
-# *Icosahedral Viruses*
-
-=== layout: two-panels
-
-@left
-
-![OpenStax adenovirus illustration and transmission electron micrograph; the micrograph includes a 50 nm scale bar](assets/lect26c-virus_2-mini/particle26-openstax-adenovirus.jpg)
-
-@right
-
-- The illustration shows a DNA-containing icosahedral capsid with fibers projecting from its vertices.
-- OpenStax reports a diameter of 90-100 nm.
-- The micrograph has its own 50 nm scale bar.
-- *(b) Adenoviruses*
-
-@citation
-
-[_OpenStax Biology 2e_, Figure 21.6 (CC BY-NC-SA 4.0)](https://openstax.org/books/biology/pages/21-1-viral-evolution-morphology-and-classification).
+A recurring shape can be described by faces, edges, and vertices. What can the shape establish about a particle?
 
 === layout: two-panels
 
@@ -73,74 +40,7 @@ OpenStax, _Biology 2e_, sections 21.1-21.2 (capsid morphology/classification and
 
 @left
 
-![Regular icosahedron with 12 vertices, 30 edges, and 20 triangular faces](assets/lect26c-virus_2-mini/poly26-icosahedron-structure.drawn.svg)
-
-@right
-
-- 12 vertices, 30 edges, 20 triangular faces
-
-=== layout: one-panel
-
-@body
-
-![Goodsell molecular illustration of an adenovirus capsid in cross-section](assets/lect26c-virus_2-mini/particle26-adenovirus-cutaway.jpg)
-
-@citation
-
-[David S. Goodsell, RCSB PDB-101: Adenovirus (CC BY 4.0)](https://pdb101.rcsb.org/motm/132).
-
-=== layout: two-panels
-
-@left
-
-![Goodsell molecular surface model of a complete adenovirus particle](assets/lect26c-virus_2-mini/particle26-adenovirus-capsid.jpg)
-
-@citation
-
-[David S. Goodsell, RCSB PDB-101: Adenovirus (CC BY 4.0)](https://pdb101.rcsb.org/motm/132).
-
-@right
-
-[Liu et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3412078/)
-
-- 31,815 particle images
-- 3.6 &#197; resolution
-
-Which value measures structural detail?
-
-@speaker-notes
-
-The 3.6 &#197; resolution measures structural detail; 31,815 is the number of particle images. The adenovirus capsid illustration is separate artwork by David S. Goodsell (credited above).
-
-=== layout: two-panels
-
-@left
-
-![A faceted capsid shell surrounds a coiled genome strand](assets/lect26c-virus_2-mini/particle26-capsid-structure.drawn.svg)
-
-@right
-
-- Virus Structure
-
-=== layout: one-panel
-
-@body
-
-![Three simplified virus particle forms show faceted, enveloped, and helical silhouettes](assets/lect26c-virus_2-mini/particle26-capsid-forms.drawn.svg)
-
-=== layout: one-panel
-
-@body
-
-![Three schematics compare an icosahedral capsid outline, triangular facets, and repeated surface units](assets/lect26c-virus_2-mini/particle26-capsid-surface.drawn.svg)
-
-=== layout: two-panels
-
-# *Icosahedron*
-
-@left
-
-![Second 3D projection distinguishes visible and hidden icosahedron edges and marks every vertex](assets/lect26c-virus_2-mini/poly26-icosahedron-edge-count.drawn.svg)
+![Shaded regular icosahedron with 12 vertices and 30 edges. Dashed edges and open dots mark occluded features.](assets/lect26c-virus_2-mini/poly26-icosahedron-edge-count.drawn.svg)
 
 @right
 
@@ -152,16 +52,16 @@ The 3.6 &#197; resolution measures structural detail; 31,815 is the number of pa
 
 @left
 
-![Aligned T=1 and T=3 icosahedra compare 20 faces with 180 triangular subdivisions](assets/lect26c-virus_2-mini/poly26-capsid-T1-T3.drawn.svg)
+![Aligned meshes compare 20 elementary triangles at T=1 with 60 at T=3](assets/lect26c-virus_2-mini/poly26-capsid-T1-T3.drawn.svg)
 
 @right
 
 - T=1: 20 triangular faces; 60 protein subunits
-- T=3: 20 faces x 9 = 180 small triangles; 180 protein subunits
+- T=3: 60 triangles; 180 protein subunits
 
 @citation
 
-PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
+Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https://pdb101.rcsb.org/motm/200).
 
 === layout: two-panels
 
@@ -169,16 +69,30 @@ PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
 
 @left
 
-![Aligned views compare a T=3 icosahedral capsid organization with a soccer-ball truncated icosahedron](assets/lect26c-virus_2-mini/poly26-capsid-T3-soccer.drawn.svg)
+![Aligned T=3 and soccer-ball views match filled dots to pentagons and open dots to hexagons](assets/lect26c-virus_2-mini/poly26-capsid-T3-soccer.drawn.svg)
 
 @right
 
-- T=3 capsid: 12 pentamers and 20 hexamers
+- T=3 capsid: 12 pentamers (filled dots) and 20 hexamers (open dots)
 - Soccer ball: 12 pentagons, 20 hexagons, 60 vertices, 90 edges
 
 @citation
 
-PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
+Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https://pdb101.rcsb.org/motm/200).
+
+=== layout: one-panel
+
+# Predict: Count A T=4 Shell
+
+@body
+
+A regular icosahedron has 20 original triangular faces. In this model each face contains 4 smaller triangles, and each smaller triangle corresponds to 3 protein subunits.
+
+How many smaller triangles and subunits? Write a count and explain it (2 min). Compare or revise independently (2 min).
+
+@speaker-notes
+
+20 × 4 = 80 triangles; 80 × 3 = 240 subunits for this model. Make the counting convention explicit; not every virus is described by this model.
 
 === layout: two-panels
 
@@ -186,17 +100,18 @@ PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
 
 @left
 
-![T=4 icosahedral mesh shows 16 small triangles per face and 320 total](assets/lect26c-virus_2-mini/particle26-capsid-T4.drawn.svg)
+![T=4 mesh has 80 elementary triangles; the outlined region shows four in one original face](assets/lect26c-virus_2-mini/particle26-capsid-T4.drawn.svg)
 
 @right
 
 - T=1: 60 protein subunits
 - T=3: 180 protein subunits
-- T=4: 20 faces x 16 = 320 triangles; 240 protein subunits
+- T=4: 80 triangles; 240 protein subunits
+- The highlighted face contains four triangles
 
 @citation
 
-PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
+Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https://pdb101.rcsb.org/motm/200).
 
 === layout: two-panels
 
@@ -204,7 +119,7 @@ PDB-101: Quasisymmetry in Icosahedral Viruses (CC BY 4.0).
 
 @left
 
-![T=4 icosahedral mesh shows 16 small triangles per face and 320 total](assets/lect26c-virus_2-mini/particle26-capsid-T4.drawn.svg)
+![T=4 mesh has 80 elementary triangles; the outlined region shows four in one original face](assets/lect26c-virus_2-mini/particle26-capsid-T4.drawn.svg)
 
 @right
 
@@ -238,27 +153,55 @@ Invite one pair to share a revision. Keep the distinction between morphology and
 
 === layout: one-panel
 
-# *Longer Capsids*
+# *Types of Viral Structure*
 
 @body
 
-![Three faceted schematic shells compare compact, elongated, and flattened overall proportions](assets/lect26c-virus_2-mini/particle26-capsid-proportions.drawn.svg)
+{table-style=standard}
+| Feature | Description |
+| --- | --- |
+| *Helical capsid* | Protein subunits follow a spiral; particle often elongated |
+| *Icosahedral capsid* | 20 triangular faces; particle often roughly spherical |
+| *Lipid envelope* | Layer around some capsids, not a shape category |
+| *Complex particle* | T4 bacteriophage combines parts such as head and tail |
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Now Your Turn!!!*
+# Capsid Or Envelope?
 
-@left
+@body
 
-![Wireframe review marks a distinct icosahedron projection with hidden edges dashed](assets/lect26c-virus_2-mini/poly26-icosahedron-review.drawn.svg)
+A capsid is a protein shell. An envelope is a lipid membrane surrounding some capsids.
 
-@right
+Can an enveloped particle also have a helical capsid? Explain.
 
-- 12 vertices, 30 edges, 20 triangular faces
+@speaker-notes
 
-=== layout: section
+Yes. An envelope is an outer layer and helical describes capsid geometry; they are different properties.
 
-# Assembly of Icosahedral Viruses
+=== layout: one-panel
+
+# Put The Big Events In Order
+
+@body
+
+A generic account has these events: new particles leave; viral information and proteins are produced using cell resources; a particle enters; components assemble.
+
+Order them alone (1 min), compare or revise independently (1 min). Does a still image establish the order?
+
+@speaker-notes
+
+Entry → production of components → assembly → release. The generic diagram is a model, not a still image of a completed sequence. Actual cycles differ.
+
+=== layout: one-panel
+
+# Feedback: A General Pattern
+
+@body
+
+Entry → production of components → assembly → release.
+
+A still image of one stage alone does not establish the full sequence. The model summarizes a broad pattern; cycles differ.
 
 === layout: one-panel
 
@@ -268,318 +211,9 @@ Invite one pair to share a revision. Keep the distinction between morphology and
 
 ![A host cell and a simple cycle linking entry, genome and protein production, assembly, and release](assets/lect26c-virus_2-mini/concept26-general-cycle.svg)
 
-- Viral particles enter cells; cells support production of viral genomes and proteins.
-- New particles assemble and leave the cell. Details vary among viruses.
-
 @citation
 
 Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: section
-
-# Viruses and Disease
-
-=== layout: two-panels
-
-# Polio
-
-@left
-
-![Transmission electron micrograph of polioviruses from OpenStax Figure 21.7(a)](assets/lect26c-virus_2-mini/survey26-openstax-fig21-7.jpg)
-
-@right
-
-- Most poliovirus infections do not cause paralysis.
-- A small fraction affect the nervous system and can cause permanent paralysis.
-
-@citation
-
-OpenStax Biology 2e Fig. 21.7(a), Murphy & Whitfield; CC BY-NC-SA 4.0.
-
-=== layout: one-plus-two-panels
-
-# West Nile Virus
-
-@left
-
-- West Nile virus cycles among birds and mosquitoes.
-- People can be infected by mosquitoes, but usually do not develop symptoms.
-- A smaller share develop serious neurologic disease.
-
-@top-right
-
-![West Nile virus particles in an infected cell](assets/lect26c-virus_2-mini/survey26-west-nile-tem.jpg)
-
-@bottom-right
-
-Bird -> mosquito -> possible human infection
-
-@citation
-
-CDC PHIL 2290; Cynthia Goldsmith, public domain.
-
-=== layout: section
-
-# Enveloped Viruses
-
-=== layout: two-panels
-
-@left
-
-![OpenStax influenza cutaway figure showing the viral envelope, surface proteins, and particle interior](assets/lect26c-virus_2-mini/survey26-openstax-fig21-5.png)
-
-@right
-
-- A viral envelope is a membrane surrounding a particle.
-- Surface proteins project from the envelope.
-- The genome and protein coat sit inside.
-
-@citation
-
-OpenStax Biology 2e Fig. 21.5(c), Dan Higgins/CDC (CC BY-NC-SA 4.0).
-
-=== layout: two-panels
-
-# Measles
-
-@left
-
-- Measles is highly contagious.
-- A vaccine became available in 1963.
-- Serious complications, including pneumonia, can occur.
-
-@right
-
-![Transmission electron micrograph of a measles virus particle](assets/lect26c-virus_2-mini/survey26-measles-tem.jpg)
-
-@citation
-
-CDC PHIL 8429; Cynthia Goldsmith, public domain.
-
-=== layout: two-panels
-
-# Hantavirus
-
-@left
-
-- Some hantaviruses can cause hantavirus pulmonary syndrome.
-- The illness can be serious and affect the lungs.
-
-@right
-
-![Transmission electron micrograph of Sin Nombre hantavirus particles](assets/lect26c-virus_2-mini/survey26-hantavirus-tem.jpg)
-
-@citation
-
-CDC PHIL 1137; Goldsmith and Elliott, public domain.
-
-=== layout: section
-
-# Influenza
-
-=== layout: two-panels
-
-# Influenza Pandemics
-
-@left
-
-![Timeline with pandemic years and H and N subtype labels](assets/lect26c-virus_2-mini/concept26-pandemic-timeline.svg)
-
-@right
-
-- The 1918 influenza pandemic caused an estimated 50 million or more deaths worldwide.
-- Later influenza pandemics occurred in 1957 and 1968.
-- Influenza can cause respiratory illness and systemic symptoms; severity varies.
-
-@citation
-
-1918 estimate: CDC. Timeline diagram is original.
-
-=== layout: one-panel
-
-# Influenza Types
-
-@body
-
-- Influenza viruses are grouped as types A, B, C, and D.
-- Types A and B cause seasonal influenza in people.
-- Known influenza pandemics have been caused by influenza A viruses.
-
-![Four influenza types; A is linked to seasonal and pandemic disease](assets/lect26c-virus_2-mini/concept26-influenza-types.svg)
-
-@citation
-
-OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: section
-
-# How Is an Influenza A Virus Subtype Named?
-
-## H1N1 identifies two surface proteins.
-
-=== layout: one-panel
-
-# H1N1
-
-@body
-
-- Two surface proteins are hemagglutinin (H) and neuraminidase (N).
-- H5N1 names a subtype with H5 and N1 proteins.
-
-![An enveloped particle with outward surface proteins marked H and N](assets/lect26c-virus_2-mini/concept26-HN-labels.svg)
-
-@citation
-
-OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: one-panel
-
-# Host Range
-
-@body
-
-- A virus can reproduce only within a host cell.
-- Its host range is the set of host cells it can infect.
-
-![A virus linked to one compatible host-cell group among several groups](assets/lect26c-virus_2-mini/concept26-host-range.svg)
-
-@citation
-
-Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: two-panels
-
-# Antigenic Drift and Shift
-
-@left
-
-- *Drift* describes gradual changes in influenza surface proteins.
-- These changes can contribute to seasonal outbreaks.
-
-@right
-
-- *Shift* describes an abrupt change in influenza A surface antigens.
-- Shift does not guarantee a pandemic.
-
-![A gradual sequence of small changes beside an abrupt change in surface-protein patterns](assets/lect26c-virus_2-mini/concept26-drift-shift.svg)
-
-@citation
-
-Original conceptual diagram; terms: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: one-panel
-
-# Antigenic Shift
-
-@body
-
-- Shift is an abrupt change in influenza A surface antigens.
-- Shift does not guarantee a pandemic.
-
-![A gradual sequence of small changes beside an abrupt change in surface-protein patterns](assets/lect26c-virus_2-mini/concept26-drift-shift.svg)
-
-@citation
-
-Original conceptual diagram; terms: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: section
-
-# Giant Viruses
-
-=== layout: two-panels
-
-# *Mimivirus*
-
-@left
-
-![Pseudo-colored scanning electron micrograph of Acanthamoeba polyphaga mimivirus infecting mouse macrophages](assets/lect26c-virus_2-mini/giant26-mimivirus.png)
-
-@right
-
-- _E. coli_
-- Large virus
-  - 400 nm diameter
-    - _E. coli_ is 1 &micro;m x 3 &micro;m
-  - T-number between 972 and 1200
-    - h,k = 19 +/- 1
-
-@citation
-
-Ghigo & Ansaldi (2008), CC BY [PLOS](https://doi.org/10.1371/image.ppat.v04.i06)
-
-=== layout: two-panels
-
-# *Mamavirus*
-
-@left
-
-![Original schematic comparing a large Mamavirus particle with a much smaller Sputnik virophage; relative sizes are illustrative](assets/lect26c-virus_2-mini/giant26-mamavirus.drawn.svg)
-
-@right
-
-- Mamavirus is another amoeba virus, similar to but larger than mimivirus.
-- Under the electron microscope, Raoult discovered the Sputnik virophage, a second small satellite virus closely associated with mamavirus and the first virophage.
-
-@citation
-
-Original schematic created for this refresh.
-
-=== layout: two-panels
-
-# *Pandoravirus*
-
-@left
-
-![Electron micrographs of Pandoravirus massiliensis, P. pampulha, and P. braziliensis](assets/lect26c-virus_2-mini/giant26-pandoravirus.webp)
-
-@right
-
-- Twice as large as the previous record-holder *Megavirus chilensis*.
-- Found in a sediment sample collected off the coast of central Chile.
-- About 1 &micro;m in length and 0.5 &micro;m in diameter.
-
-@citation
-
-Aherfi et al. (2018), CC BY [Figure 1](https://doi.org/10.3389/fmicb.2018.01486)
-
-=== layout: section
-
-# Enveloped Viral Life Cycle
-
-=== layout: one-panel
-
-# General Viral Life Cycle
-
-@body
-
-- Viral particles enter a host cell.
-- The cell supports production of viral proteins and genomes.
-- New particles assemble and leave the cell.
-
-![A host cell and a simple cycle linking entry, genome and protein production, assembly, and release](assets/lect26c-virus_2-mini/concept26-general-cycle.svg)
-
-@citation
-
-Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: one-panel
-
-# A DNA Virus Example
-
-@body
-
-![A DNA virus information cycle showing genome use, protein production, assembly, and release](assets/lect26c-virus_2-mini/concept26-dna-cycle.svg)
-
-- This example follows DNA information through RNA to viral proteins.
-- Other viral genomes and life cycles differ.
-
-@citation
-
-Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: section
-
-# Retroviruses
 
 === layout: one-panel
 
@@ -618,367 +252,19 @@ OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
 
 Original diagram; concepts: OpenStax Biology 2e §§21.1-21.2, CC BY-NC-SA 4.0.
 
-=== layout: two-panels
-
-# Retrovirus Overview
-
-@left
-
-![An enveloped virus overview linking entry, information use, assembly, and release](assets/lect26c-virus_2-mini/concept26-retrovirus-overview.svg)
-
-@right
-
-- Viral particles enter a host cell.
-- Viral information supports production of viral proteins and genomes.
-- Components assemble; enveloped particles leave the cell.
-- Details vary among viruses.
-
-@citation
-
-Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
-
-=== layout: section
-
-# Human immuno-deficiency virus (HIV)
-
 === layout: one-panel
 
-# *HIV and AIDS*
+# From Information To Evidence
 
 @body
 
-- *AIDS* (acquired immunodeficiency syndrome) is a set of conditions that can develop after long-term infection with human immunodeficiency virus (HIV).
-  - These can include major weight loss, certain cancers, opportunistic infections, persistent fever and night sweats, swollen lymph nodes, and severe fatigue.
+A retrovirus has an RNA genome; reverse transcription produces DNA from RNA.
 
-=== layout: one-panel
-
-# *Discovery of HIV*
-
-@body
-
-- HIV-1 arose after SIV crossed into humans in west-central Africa; HIV-2 arose independently from SIV in West African sooty mangabeys.
-- HIV-1 has four major groups, reflecting separate cross-species introductions. HIV-2 is found mainly in West Africa.
-- Earliest known HIV-1 sample: Kinshasa, 1959; it does not identify the first infection.
-- Subtype B reached the United States around 1970 via the Caribbean. No one person is identified as the source of infections worldwide.
-
-=== layout: one-panel
-
-# *HIV and AIDS*
-
-@body
-
-- HIV can pass through specific body fluids: blood, semen and pre-seminal fluid, rectal and vaginal fluids, and breast milk.
-- Transmission can occur during pregnancy, birth, or breastfeeding. Ordinary saliva and tears do not transmit HIV.
-- HIV can enter through a mucous membrane; an open wound is not required.
-
-=== layout: one-panel
-
-# *HIV &#8594; AIDS*
-
-@body
-
-![Conceptual untreated HIV course: relative HIV in blood rises and falls, while CD4 T cells fall over time; timing is not to scale and individual progression varies](assets/lect26c-virus_2-mini/epi26-untreated-trajectory.drawn.svg)
-
-@citation
-
-NIH, "The Stages of HIV Infection."
+A particle picture alone does not establish that information route.
 
 @speaker-notes
 
-This is an original course schematic, not patient data or a prediction for an individual. The curve shapes show a broad untreated pattern only; axes have no numerical scale. NIH describes acute, chronic (clinical latency), and AIDS stages, while noting that treatment can slow or prevent progression. Individual timelines vary.
-
-=== layout: one-panel
-
-# *HIV and AIDS*
-
-@body
-
-- HIV can infect CD4 T cells, and its DNA can integrate into the host-cell genome.
-- HIV is a retrovirus, not a lysogenic bacteriophage. Clinical latency is a stage of HIV infection; it does not mean lysogeny.
-- HIV has an RNA genome and uses reverse transcriptase to make DNA.
-- Without treatment, progression varies among people. Antiretroviral therapy can prevent progression to AIDS.
-- In 1991, Magic Johnson publicly announced his HIV diagnosis.
-
-=== layout: big-image
-
-@image
-
-![Selected global estimates of people living with HIV, annual new infections, and annual AIDS-related deaths in 2001 and 2008; UNAIDS 2009 publication vintage](assets/lect26c-virus_2-mini/epi26-global-burden.drawn.svg)
-
-@caption
-
-How can the number living with HIV rise while annual new infections fall?
-
-@citation
-
-[UNAIDS, _AIDS Epidemic Update 2009_, p. 11](https://www.unaids.org/sites/default/files/media_asset/jc1700_epi_update_2009_en_0.pdf#page=11).
-
-@speaker-notes
-
-The three panels give different measures with different units and time bases: people living with HIV is a point-in-time count, while infections and AIDS-related deaths are annual counts. The 2009 UNAIDS table reports 29.0 million living with HIV, 3.2 million new infections, and 1.9 million AIDS-related deaths in 2001; for 2008 it reports 33.4 million, 2.7 million, and 2.0 million, respectively. Estimates include uncertainty intervals, which this teaching figure omits. UNAIDS later revised the 2008 people-living-with-HIV estimate; this figure intentionally preserves the 2009 publication vintage. A larger total can coexist with fewer annual new infections; these points alone do not identify why.
-
-=== layout: big-image
-
-@image
-
-![2019 country map of HIV prevalence among people aged 15 to 49; Our World in Data and IHME Global Burden of Disease 2019](assets/lect26c-virus_2-mini/hiv-prevalence-2019-owid.png)
-
-@caption
-
-Read the key: which population does the mapped percentage describe?
-
-@citation
-
-Our World in Data / IHME GBD 2019, CC BY 4.0.
-
-@speaker-notes
-
-The map's key gives HIV prevalence as a percentage for people aged 15-49 in 2019. Prevalence is a share of that age-defined population, not a count of people. Read the key before interpreting colors; blank or unavailable map areas should not be read as zero. This is a dated, sourced map, unlike the undated legacy maps it replaces.
-
-=== layout: big-image
-
-@image
-
-![2019 country map of HIV prevalence among people aged 15 to 49; color shade encodes a percentage, not a count](assets/lect26c-virus_2-mini/hiv-prevalence-2019-owid.png)
-
-@caption
-
-What can the color pattern compare, and what can it not establish?
-
-@citation
-
-Our World in Data / IHME GBD 2019, CC BY 4.0.
-
-@speaker-notes
-
-Within this map, darker and lighter colors compare country-level percentages for the same 15-49 age range and 2019 year. Color does not give a count, explain causes, or show a trend over time. Country percentages also do not describe every person in a country. This map replaces the undated legacy comparison; do not infer a time change from those legacy images.
-
-=== layout: big-image
-
-@image
-
-![Share of people aged 15 to 49 infected with HIV by country in 2019; source IHME, Global Burden of Disease 2019; Our World in Data, CC BY](assets/lect26c-virus_2-mini/hiv-prevalence-2019-owid.png)
-
-@caption
-
-Which population does this 2019 percentage describe?
-
-@citation
-
-Our World in Data / IHME GBD 2019; CC BY 4.0.
-
-@speaker-notes
-
-The image states that the measure is the share of people aged 15 to 49 who are infected with HIV in 2019. It is a percentage for that age range, not a count or a percentage of all ages. This is a dated map with a specified age range; the two preceding adult-prevalence maps show no dates and do not state a more precise adult age range. Do not use them to claim a change over time.
-
-=== layout: section
-
-# HIV Viral Life Cycle
-
-=== layout: one-panel
-
-# *HIV Particle*
-
-@body
-
-![OpenStax illustration of HIV gp120 binding CD4 and a co-receptor on an immune-cell surface](assets/lect26c-virus_2-mini/public26-openstax-21-4.jpg)
-
-HIV gp120 binds CD4 and a co-receptor on the host cell.
-
-@citation
-
-OpenStax, Biology 2e; modified from NIAID/NIH (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-@body
-
-![OpenStax diagram of the HIV life cycle in a host immune cell](assets/lect26c-virus_2-mini/tour26-openstax-21-16.webp)
-
-@citation
-
-OpenStax, Biology 2e; credit NIAID/NIH (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# *HIV Life Cycle*
-
-@body
-
-![Simplified HIV genome flow from RNA to a DNA copy, integration into host DNA, and production of viral RNA and proteins](assets/lect26c-virus_2-mini/tour26-hiv-genome-flow.drawn.svg)
-
-@citation
-
-Original conceptual diagram; no external artwork.
-
-=== layout: one-panel
-
-# *HIV Virus*
-
-@body
-
-![Colorized transmission electron micrograph of HIV-1 particles](assets/lect26c-virus_2-mini/tour26-hiv-micrograph.jpg)
-
-@citation
-
-NIAID, "HIV Virus - 22112" (CC BY 2.0); unchanged.
-
-=== layout: one-panel
-
-@body
-
-![Conceptual HIV particle and host-cell surface show gp120, CD4, and a co-receptor](assets/lect26c-virus_2-mini/tour26-hiv-entry.drawn.svg)
-
-@citation
-
-Original conceptual diagram; no external artwork.
-
-=== layout: two-panels
-
-# Capsid Cone Formation Is Required For Infection
-
-@left
-
-![Original not-to-scale geometric drawing of a tapered capsid outline](assets/lect26c-virus_2-mini/shapeview26-cone.svg)
-
-@right
-
-![Original not-to-scale geometric drawing of capsid outlines with polygonal facets](assets/lect26c-virus_2-mini/shapeview26-morphologies.svg)
-
-@citation
-
-Original drawings: Neil Voss (2026), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-@speaker-notes
-
-Compare the visible outline and facets in the two schematic views. These are original geometric course drawings, not microscopy or measured structures. Use the slide to discuss shape and broad capsid anatomy; do not infer assembly steps or infection mechanisms from the drawing.
-
-=== layout: two-panels
-
-# Capsid Subunits Form Pentamers (5) And Hexamers (6)
-
-@left
-
-![Original geometric comparison of five-member and six-member polygon units](assets/lect26c-virus_2-mini/shapeview26-units.svg)
-
-@right
-
-![Original geometric drawing of a capsid shell with repeated polygonal facets](assets/lect26c-virus_2-mini/shapeview26-cone.svg)
-
-@citation
-
-Original drawings: Neil Voss (2026), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-@speaker-notes
-
-Count the sides in the two polygon units and compare their shapes. Then locate those unit outlines in the larger schematic shell. The geometry is a simplified teaching drawing and is not to scale; it does not represent protein atomic structure.
-
-=== layout: two-panels
-
-@left
-
-![Original not-to-scale geometric drawing of a tapered capsid outline](assets/lect26c-virus_2-mini/shapeview26-morphologies.svg)
-
-@right
-
-![Original not-to-scale geometric drawing of a rounded capsid outline](assets/lect26c-virus_2-mini/shapeview26-cone.svg)
-
-@citation
-
-Original drawings: Neil Voss (2026), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-@speaker-notes
-
-Compare the broad outer outlines and the repeated facets. Treat both panels as schematic morphology drawings, not comparative measurements. Ask which visible features are shared and which differ in outline.
-
-=== layout: one-panel
-
-# *Stereo Image*
-
-@body
-
-![Matched left and right geometric views of a capsid shell for stereoscopic viewing](assets/lect26c-virus_2-mini/shapeview26-stereo.svg)
-
-@citation
-
-Original drawing: Neil Voss (2026), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-@speaker-notes
-
-View the paired outlines as left and right eyes. Use the stereoview to compare the apparent depth of the same simplified geometric form; it is an original teaching drawing rather than microscopy or an atomic model.
-
-=== layout: section
-
-# Plant Viruses
-
-=== layout: one-panel
-
-# *Viral Diseases in Plants*
-
-@body
-
-- More than 2,000 plant viral diseases are known. They can cause spots on leaves and fruit, stunted growth, and damage to flowers or roots.
-- Most plant viruses have an RNA genome.
-- Plant viruses often reduce crop yield. Control may not be economically practical.
-- Organisms called *vectors* often carry plant viruses from one plant to another.
-  - Vectors include insects, fungi, and worms.
-
-=== layout: one-panel
-
-@body
-
-![Four orchid leaves show stages of virus-associated leaf damage](assets/lect26c-virus_2-mini/tour26-plant-disease.jpg)
-
-@citation
-
-OpenStax, Biology 2e; photo modified from USDA Forest Service/NCSU (CC BY-NC-SA 4.0).
-
-=== layout: section
-
-# Summary
-
-=== layout: two-panels
-
-# *Outline*
-
-@left
-
-- *What is a virus?* Human viruses, cancer, discovery, definitions, and origins.
-- *Properties and classification* Reproduction; disease, host, morphology, nucleic acid, and Baltimore groups.
-
-@right
-
-- *Structure* Bacteriophage life cycles, helical and icosahedral capsids and T numbers, envelopes, influenza, retroviruses, HIV, and plant viruses.
-
-=== layout: one-panel
-
-# *Be able to\:*
-
-@body
-
-Choose one virus from this lecture. Sketch its structure or life cycle, then classify one feature.
-
-Label your evidence: morphology, genome, host, or mRNA production.
-
-@speaker-notes
-
-Accept a labeled icosahedral capsid, an enveloped virus, a retrovirus life cycle, or a plant virus. The classification must match the evidence: a capsid sketch shows morphology; it does not establish genome type or host. A labeled reverse-transcription step supports a retrovirus life-cycle classification.
-
-=== layout: one-panel
-
-# *Khan Academy*
-
-@body
-
-- [https\://www.khanacademy.org/v/viruses](https://www.khanacademy.org/v/viruses)
-
-=== layout: one-panel
-
-# Summary
-
-@body
-
-Viruses vary in capsid architecture, genome type, host range, and life cycle. These features answer different classification questions. Retroviruses use reverse transcriptase, and viral examples in this lecture include animal and plant viruses.
+Connect to earlier DNA → RNA → protein work. The return arrow is an additional information route, not protein → nucleic acid.
 
 === layout: bookend
 

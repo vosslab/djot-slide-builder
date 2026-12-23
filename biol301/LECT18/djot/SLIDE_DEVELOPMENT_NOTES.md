@@ -6,6 +6,36 @@ Practice materials: [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The revised cover and slide 2 in each deck, and
 the final practice versions, define current scope and task wording.
 
+## December 2026 redesign
+
+- **18B.** "What Do the Base Counts Say?" retains the historical human, maize, and octopus
+  measurements. The percentages agree with the historical compilation in [Genes Are DNA, chapter
+  1](https://contents.kocw.net/KOCW/document/2015/chungnam/limhyounsub/1.pdf). The 1951 salmon-sperm
+  article cited below is background for Chargaff's program and is not the source for all three
+  table rows. Photo 51 appears once, beside "Franklin Had Mad Skills." Visible attribution links
+  the Wellcome plate and license and identifies the square crop. The later-life Crick portrait
+  credits Marc Lieberman and cropper JB Hoang Tam with their Commons record and CC BY 2.5.
+  The B-DNA lesson keeps the coordinate-based 1BNA motion, its virtual `.animated.gif` path, and
+  the corresponding GIF fallback. Both video-assignment placeholders retain their hidden state.
+- **18C.** The meeting stops at "Predict the New-Strand Directions" before the answer. It resumes
+  at "Return: Fix the Growing-End Arrows." The band diagram on "Which Model Survives Each Round?"
+  is course artwork representing the observations in [Meselson and Stahl
+  (1958)](https://doi.org/10.1073/pnas.44.7.671). Round 1 rules out conservative copying. Round 2
+  rules out dispersive copying. The live route omits the former 18C:75 raster, whose attribution
+  remains unresolved below. Proofreading stays visible in the terminal-mismatch diagram.
+- **18D.** "Where Are the Telomere Signals?" shows the unaltered `chrom18-telomere-fish.jpg`.
+  The exact file SHA-256 is
+  `ba56d5099fb146beaeccb7559470190a0fb4d9c14822cde12972a1bf97953ec3`. The 18D, 22E:46, and
+  23B:26 copies match the NIGMS downloadable JPEG byte for byte. Hesed Padilla-Nash and Thomas
+  Ried (NCI) are credited on [NIGMS Image Gallery entry 2626](https://www.nigms.nih.gov/image-gallery/2626).
+  The [gallery](https://www.nigms.nih.gov/image-gallery) states CC BY-NC-SA 3.0. The image shows
+  where signals cluster on already copied human metaphase chromosomes. It has no scale bar or
+  time series. The same-DNA compaction comparison keeps DNA amount, packing, and accessibility
+  separate.
+
+Historical production entries below keep original source-slide numbering. Current slide headings
+above identify the revised teaching route.
+
 ## [lect18a-2027_biol301_announcements.djot](lect18a-2027_biol301_announcements.djot)
 
 This is an announcements template. Agenda, observance, weather, icebreaker, next-class,
@@ -132,13 +162,18 @@ NonCommercial condition.
 - `dna_repair.py`: slides 68, 70-75, and 77-80. The repair-strand diagrams distinguish a
   terminal mismatch during copying (slides 72-73) from an internal mismatch repaired after
   copying (slides 68 and 71). Nucleotide excision repair removes a short region from one damaged
-  strand, fills the gap using the intact strand, and seals the nick. Slide 75 uses the Goodsell
-  molecular rendering `assets/lect18c-dna_replication/repair18-75-goodsell.png` of PDB 1KLN, a mutant *E. coli* Klenow-fragment
-  structure bound to duplex DNA. Structural data are CC0 1.0; cite [RCSB PDB 1KLN](https://www.rcsb.org/structure/1KLN)
-  and Beese, Derbyshire, and Steitz (1993), *Science* 260:352-355,
-  [doi:10.1126/science.8469987](https://doi.org/10.1126/science.8469987). The visible credit also
-  names RCSB and Goodsell-Oxillustrate. This is a molecular rendering, not a general polymerase-
-  domain map. The existing slide 70 polymerase-domain image is separate from the repair recipe.
+  strand, fills the gap using the intact strand, and seals the nick. Former slide 75 used the
+  supplied `assets/lect18c-dna_replication/repair18-75-goodsell.png`, SHA-256
+  `3d38f62237d3bfa30ddbd7e91e9d2904692dbe2c8fe7458a01eb853948063b47`. The local production
+  notes identify a render of [PDB 1KLN](https://www.rcsb.org/structure/1KLN), the DNA-bound mutant
+  *E. coli* Klenow fragment from [Beese, Derbyshire, and Steitz
+  (1993)](https://doi.org/10.1126/science.8469987), and name Goodsell Oxillustrate. The 1122 ×
+  848 transparent PNG has pink protein and orange/coral DNA. The [PDB-101 DNA Polymerase
+  page](https://pdb101.rcsb.org/motm/03) shows a different RasMol rendering, with gray protein and
+  green/purple DNA in the upper-left image of its three-polymerase panel. The PDB coordinate data
+  are CC0 1.0. That status and the separate MotM illustration license do not document the
+  supplied PNG's authorship. The supplied raster remains stored and held until its renderer scene
+  or original production evidence confirms authorship and the source coordinates.
 
 ## [lect18d-telomeres_packaging.djot](lect18d-telomeres_packaging.djot)
 
