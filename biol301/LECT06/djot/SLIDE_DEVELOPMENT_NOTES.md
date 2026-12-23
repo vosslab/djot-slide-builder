@@ -94,8 +94,12 @@
   Creative Commons Public Domain declaration (publisher, checked 2026-12-23), cropped [Figure 1A-C](https://doi.org/10.1371/journal.pgen.0010053.g001), TEM panels with no visible scale bar. Slide 33, Darren J. Obbard,
   _Drosophila melanogaster_, [source](https://obbard.bio.ed.ac.uk/photo_gallery/Drosophila_melanogaster.html),
   CC BY-NC 4.0; NC applies, and this rendition has no calibrated scale. Slides 35-36, Cardona et al.
-  (2010), fig. 2A/B, [figure](https://doi.org/10.1371/journal.pbio.1000502.g002), CC BY 2.5; panels
-  were cropped and keep 4 um and 0.5 um bars. Slide 37, Z. Zheng et al. (2018), Janelia,
+  (2010), fig. 2A/B, [figure](https://doi.org/10.1371/journal.pbio.1000502.g002), CC BY 4.0; panels
+  were cropped and keep 4 um and 0.5 um bars. Current [Crossref metadata](https://api.crossref.org/works/10.1371/journal.pbio.1000502)
+  and [Europe PMC JATS](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2950124/fullTextXML)
+  link CC BY 4.0; the [publisher's attribution](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000502)
+  states CC BY without a version. These current records do not establish the original 2010 license
+  version. Slide 37, Z. Zheng et al. (2018), Janelia,
   [source](https://www.janelia.org/node/49327), CC BY-NC 4.0; NC applies. Slide 46, David Gregory
   and Debbie Marshall, _E. coli_ SEM, [Wellcome source](https://wellcomecollection.org/works/mp4spdb8),
   CC BY 4.0, 10 um bar retained. Slide 52 uses Kevin Mackenzie's yeast plasma-membrane TEM,

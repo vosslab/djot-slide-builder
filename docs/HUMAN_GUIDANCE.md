@@ -11,9 +11,10 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - This year I will run W2 papers through my research-paper analyzer,
   [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/) (December 23, 2026).
 - I want coherent general-biology coverage and learning objectives, but am not beholden to
-  particular content. OpenStax Biology 2e and Campbell 12e are benchmarks, not authorities. Change
-  examples or content as needed for learning; use OpenStax chapter numbers, active learning, and
-  BPQ problems (December 23, 2026).
+  particular content. OpenStax Biology 2e and Campbell 12e are benchmarks, not authorities
+  (December 23, 2026).
+- Change examples or content as needed for learning; use OpenStax chapter numbers, active
+  learning, and BPQ problems (December 23, 2026).
 - BIOL 301 is a third course in general biology. Use OpenStax as a good gauge of the expected
   level. Advanced examples such as cancer are welcome when presented at this level.
 - I personally love natural science and the discovery of nature's laws. Students like human

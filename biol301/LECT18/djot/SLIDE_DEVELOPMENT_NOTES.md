@@ -75,8 +75,9 @@ schematics. Their molecular-site boxes and ring silhouettes are explanatory sche
 complete atom-by-atom structural formulas. The base diagrams do not claim atom-level hydrogen-
 bond geometry. Slides 4-5, 15, 27-28, 30-31, 34-37, 44, 55, and 70 use original evidence-path,
 X-ray method/clue, pair-width, tautomer, base-pair, complementary-strand, model, or dramatization
-figures. Slide 5's X-shaped pattern is a conceptual illustration, not Photo 51; slide 53 reuses
-the exact credited Photo 51 image documented above. Slide 55 reuses the course-authored
+figures. The historical slide 5 X-shaped pattern is a conceptual illustration, not Photo 51.
+The current deck contains one Photo 51 placement, beside "Franklin Had Mad Skills." Historical
+slide 55 reuses the course-authored
 A-T/G-C donor-and-acceptor diagram from `dna18-slide30-watson-crick-pairs.drawn.svg`; slide 63
 uses a native evidence table, not an added figure. Slide 70 uses no film still, actor likeness,
 or poster art. OpenStax and the historical papers are scientific concept references only for
@@ -99,18 +100,18 @@ replaces the schematic-ladder animation; the rendered atom structure is not a sc
 | Slide | Image and source | License and treatment |
 | --- | --- | --- |
 | 12, 17 (historical) | Rosalind Franklin in Paris, [CSHL](https://www.cshl.edu/archives-blog/rosalind-franklin-would-be-100-years-old-today/) credits photographer Vittorio Luzzati. | Retired from active slides: the [Commons file](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg) asserts CC BY-SA 4.0 but does not establish the photographer's or rights holder's authorization. Preserved in `assets/lect18b-common_lecture-dna_structure_story/archive/`. Earlier slide numbers describe the former source. |
-| 12 | Maurice Wilkins with a molecular model, King's College London archive, digitized by [Wellcome Collection](https://wellcomecollection.org/works/anxechp8). | CC BY-NC 4.0; the NonCommercial term is stated in the visible slide credit. |
-| 18 | Photo 51, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. The crop is from the Wellcome IIIF digitization of the glass plate, catalogued as work s2juwd5r. See [Wellcome record](https://wellcomecollection.org/works/s2juwd5r), [download page](https://wellcomecollection.org/works/s2juwd5r/download), and [King's College London history](https://www.kcl.ac.uk/the-story-behind-photograph-51). | CC BY-NC 4.0. The square crop removes most surrounding plate and scan background; orientation and grayscale tones are retained, and exposure content is unchanged. Visible credit identifies Franklin and Gosling, King's College London Archives / Wellcome, and CC BY-NC 4.0. |
-| 53 | Reuses the exact Photo 51 image from slide 18, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. | Same Wellcome IIIF crop and CC BY-NC 4.0 credit as slide 18; the caption identifies the exposure as B-form DNA. |
-| 23 | James D. Watson, National Cancer Institute / NIH, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg); Francis Crick, photograph Marc Lieberman, derivative by Materialscientist, further crop by JB Hoang Tam, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Francis_Crick_crop_(cropped).jpg). | Watson is a U.S. federal-government work in the public domain in the United States, not CC0. Crick is CC BY 2.5. Both are later-life portraits, not period photographs; the on-slide credits name their respective sources and terms. |
+| Franklin and Wilkins | Maurice Wilkins with a molecular model, King's College London archive, digitized by [Wellcome Collection](https://wellcomecollection.org/works/anxechp8). The [IIIF manifest](https://iiif.wellcomecollection.org/presentation/v2/b2004933x) names Wilkins as a contributor but does not identify the photographer; it states copyright King's College London and attribution Wellcome Collection. | CC BY-NC 4.0; the NonCommercial term is stated in the visible slide credit. |
+| Franklin Had Mad Skills | Photo 51, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. The crop is from the Wellcome IIIF digitization of the glass plate, catalogued as work s2juwd5r. See [Wellcome record](https://wellcomecollection.org/works/s2juwd5r), [IIIF manifest](https://iiif.wellcomecollection.org/presentation/v2/b2006486x), and [King's College London history](https://www.kcl.ac.uk/the-story-behind-photograph-51). | CC BY-NC 4.0. The square crop removes most surrounding plate and scan background; orientation and grayscale tones are retained, and exposure content is unchanged. Visible credit identifies Franklin and Gosling, King's College London Archives / Wellcome, and CC BY-NC 4.0. |
+| Watson and Crick | James D. Watson, National Cancer Institute / NIH, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg); Francis Crick, photograph Marc Lieberman, derivative by Materialscientist, further crop by JB Hoang Tam, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Francis_Crick_crop_(cropped).jpg). | Watson is a U.S. federal-government work in the public domain in the United States, not CC0. Crick is CC BY 2.5. Both are later-life portraits, not period photographs; the on-slide credits name their respective sources and terms. |
 
 Franklin and Gosling's X-ray findings appeared alongside the Watson-Crick model in *Nature* in
 1953. Photo 51 supports a helix; other measurements and collaborators' evidence constrain
 strand number and dimensions. Franklin's contributions received uneven recognition;
 documented exchanges do not settle permission or consent. Do not repeat claims that her work
 was uncredited for decades, first made known by the 1968 memoir, or shared without her knowledge.
-The chronology separates Photo 51 exposure (May 2) from development (May 6); exact archival
-handoff and submission dates remain unverified. The historical summaries distinguish measured
+King's history dates the Photo 51 camera setup to May 2, 1952, and development to May 6, 1952;
+the Wellcome manifest lists March 1953 as the creation/catalogue date. Exact archival handoff and
+submission dates remain unverified. The historical summaries distinguish measured
 evidence from later model interpretation. Slide 48 states Franklin was not a 1962 Nobel laureate.
 
 Slides 26 and 32-34 connect pairing specificity to the X-ray width constraint and Chargaff's

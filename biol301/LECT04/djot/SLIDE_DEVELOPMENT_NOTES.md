@@ -126,10 +126,10 @@ and sequence context for secondary structure, folding, denaturation, chaperonins
 determination. The TEM instrument photo on slide 72 is `assets/lect04e-protein/cc04-72-tem-microscope.jpg`, credited on-slide to Johannes Schneider under CC BY-SA 4.0. The slide 73 hSVCT1 image is `assets/lect04e-protein/cc04-73-tem-protein-orientations.png`, credited on-slide to Boggavarapu et al., PLOS ONE 8(10): e76427 (2013), Figure 3A, CC BY 4.0; it retains the source annotations and 100 nm scale bar. The PDB poster crops retain their source title, "Molecular Machinery: A Tour of the Protein Data Bank."
 
 The secondary-structure practice uses original, unmodified RCSB structure-summary JPEGs
-`1mbn.jpeg`, `1ten.jpeg`, and `1ubq.jpeg` in `assets/lect04e-protein/`. A is sperm-whale
-myoglobin (1MBN; H. C. Watson and J. C. Kendrew); B is a human tenascin fibronectin type III
-domain (1TEN; D. J. Leahy, W. A. Hendrickson, I. Aukhil and H. P. Erickson); C is human
-ubiquitin (1UBQ; S. Vijay-Kumar, C. E. Bugg and W. J. Cook). Structure pages are
+`1mbn.jpeg`, `1ten.jpeg`, and `1ubq.jpeg` in `assets/lect04e-protein/`. On slide 16, the left
+model is sperm-whale myoglobin (1MBN; H. C. Watson and J. C. Kendrew); the middle model is a human
+tenascin fibronectin type III domain (1TEN; D. J. Leahy, W. A. Hendrickson, I. Aukhil and H. P.
+Erickson); the right model is human ubiquitin (1UBQ; S. Vijay-Kumar, C. E. Bugg and W. J. Cook). Structure pages are
 https://www.rcsb.org/structure/1MBN, https://www.rcsb.org/structure/1TEN and
 https://www.rcsb.org/structure/1UBQ; the https://www.rcsb.org/pages/usage-policy applies CC0 1.0
 to structure-summary molecular images. Downloaded 2026-12-23 from `https://cdn.rcsb.org/images/structures/pdb/pdb_0000<ID>_assembly-1.jpeg` (lowercase ID). The models illustrate visible coiled ribbons and adjacent strand arrows, not hydrogen bonds; color is not a secondary-structure key. The old schematic is retained as source history.

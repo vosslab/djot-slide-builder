@@ -49,10 +49,13 @@ Run from the Djot repository root with the local Concept Map Maker checkout inst
 ./deck_tools.py concept-maps --format both
 ```
 
-Djot passes the [worked CSV directory](../biol301/WRITING_ASSIGN/old/abstracts/concept_maps/maps),
-output path and format to Concept Map Maker (CMM). CMM defaults to
-`~/nsh/TYPESCRIPT/concept-map-maker`. Use `--cmm PATH` for a different checkout.
-Follow CMM's install guide for Node, Playwright Chromium and pypdf.
+The worked example index links each CSV to its abstract and ten vocabulary definitions.
+See the [BIOL 301 concept map examples](../biol301/WRITING_ASSIGN/djot/concept_maps/README.md).
+
+Djot passes the output path, format and [worked CSV directory](../biol301/WRITING_ASSIGN/djot/concept_maps/maps)
+to Concept Map Maker (CMM). CMM defaults to `~/nsh/TYPESCRIPT/concept-map-maker`. Use
+`--cmm PATH` for a different checkout. Follow CMM's install guide for Node, Playwright
+Chromium and pypdf.
 
 The default produces one Letter PDF per CSV in `output/concept_maps/pdf/`. Use
 `--format svg` for SVGs in `output/concept_maps/svg/` or `--format both` for matching
@@ -60,6 +63,9 @@ copies. CMM starts its local preview for the batch and closes it afterward. It c
 the worked examples, chooses the orientation, layout, shape and palette, and verifies
 selectable text in each requested PDF before replacing previous exports. If a check
 fails, fix the named CSV and run the command again.
+
+The batch checks validate worked examples. Course submission requirements are in the current
+assignment instructions.
 
 `output/concept_maps/depth_report.csv` counts bubbles at each distance from the origin.
 For example, `1 4 8 12 6` means one main concept, four bubbles one arrow away, eight two

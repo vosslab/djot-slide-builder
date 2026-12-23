@@ -95,8 +95,8 @@ rendered artwork. Retained legacy files are not active figures.
 created by Codex as a course adaptation of Neil Voss's original `tr21-adaptor-pairing.drawn.svg`;
 the original remains alongside it. The original rendered with a disconnected alanine and an
 anticodon detached from the loop. The revised conceptual cloverleaf connects alanine to terminal A
-of the 3′ CCA tail and places 3′ CGG 5′ in the anticodon loop, paired antiparallel to mRNA
-5′ GCC 3′. The link indicates attachment rather than depicting atomic chemistry; the cloverleaf
+of the 3' CCA tail and places 3' CGG 5' in the anticodon loop, paired antiparallel to mRNA
+5' GCC 3'. The link indicates attachment rather than depicting atomic chemistry; the cloverleaf
 is a secondary-structure model, not a three-dimensional or sequence-complete structure. OpenStax
 *Biology 2e* 15.5 supports the adaptor and attachment relationships; the standard genetic code
 assigns GCC to alanine. No separate license is asserted for this adapted course artwork. The

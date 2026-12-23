@@ -28,7 +28,7 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   were moved 52 SVG units rightward within their original enzyme shapes to clear the
   labels. The background rectangle was removed and SVG Creative Tools normalized the
   view box. The proton gradient, both ATP synthase labels, membranes, and destinations
-  are unchanged. This uses high-H⁺ compartments at the top, matching 12B. The proton
+  are unchanged. This uses high-H&#8314; compartments at the top, matching 12B. The proton
   leak transfer uses editable text and cites 12B's concept. It introduces no new asset
   or placement of 12B's held leak illustration. The full OpenStax Figure 8.6 remains
   unmodified on "The Membrane Sits Inside The Chloroplast."

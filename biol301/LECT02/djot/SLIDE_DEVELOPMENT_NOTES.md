@@ -29,7 +29,7 @@ Carry the open-lattice explanation to 02C.
 
 "Inside Or Between Particles?" preserves the four examples and the 90/60/30-second timing
 adapted from Neil R. Voss, [Biology Problems][bpq], `problems/matching_sets/biochemistry/bond_types.yml`,
-CC BY 4.0. The examples are O-H in water, C-C in ethane, Na⁺ with Cl⁻ in a salt crystal,
+CC BY 4.0. The examples are O-H in water, C-C in ethane, Na&#8314; with Cl&#8315; in a salt crystal,
 and O-H***O between waters. Classify by endpoints and how the particles interact. Practice page
 1 has distinct examples. "Which Bonds Are Polar Covalent?" keeps the click reveal and puts
 the letter key on screen. "Reactants Become Products" keeps its separate conservation reveal.
@@ -81,7 +81,7 @@ structures, and reaction atom counts. The traceable production records are the a
 
 | Placement | Source, author, license, and change |
 | --- | --- |
-| "Sodium, Chlorine, And Table Salt" | Three separate full-resolution photos. [Pan w zołtym kapeluszu, sodium][sodium], CC BY-SA 4.0. [W. Oelen, chlorine][chlorine], CC BY-SA 3.0. [Stanislav.nevyhosteny, sodium chloride][salt], CC BY-SA 4.0. |
+| "Sodium, Chlorine, And Table Salt" | Three separate full-resolution photos. [Pan w zo&#322;tym kapeluszu, sodium][sodium], CC BY-SA 4.0. [W. Oelen, chlorine][chlorine], CC BY-SA 3.0. [Stanislav.nevyhosteny, sodium chloride][salt], CC BY-SA 4.0. |
 | "An Ionic Crystal" | [Stanislav.nevyhosteny, sodium chloride][salt], CC BY-SA 4.0, resized to the Wikimedia 1280 x 852 rendition. The neighboring ionic lattice comes from a separate course drawing. |
 | "Ions In Biology" | [Alessandro e Damiano, Crystals of NaCl][salt-micro], CC BY 4.0, resized to the Wikimedia 1280 x 1268 rendition. |
 | "How Does A Gecko Stick To Glass?" | [Bjørn Christian Tørrissen, Gecko foot on glass][gecko], CC BY-SA 3.0, resized to the Wikimedia 1280 x 1337 rendition. |
@@ -127,7 +127,7 @@ ratio. Record the prompt and answer on different pages.
   The glucose Fischer projection uses Ferrum. Course provenance for the phase, polarity,
   bilayer, aquaporin, evaporation, glucose, and ionization files is in the early-rights
   production audit and the authored drawings in `_temp/biol301_refresh/public/`.
-- **Ideal buffer comparison**. [Original calculated SVG](assets/lect02c-ch03-water/buffer-comparison.svg)
+- **Ideal buffer comparison**. [Original calculated SVG](assets/lect02c-ch03-water/buffer-comparison.drawn.svg)
   and adjacent [editable generator](assets/lect02c-ch03-water/buffer-comparison.py). The acidified
   unbuffered comparison begins at the same pH as the buffer. The plot is calculated for two
   hypothetical dilute solutions at 25 °C, constant volume, and ideal activities. The buffer

@@ -36,7 +36,7 @@ sequence and its slide numbers. Use the headings in this section to locate curre
 - **13B, Light Reactions After The Isotope Evidence.** Slide 22 and 14C slide 8 share the original
   BIOL 301 vector `refresh/thylakoid-light-reactions.drawn.svg`, authored with Codex. Its lumen is
   above the membrane, and the aqueous stroma is below it. The solid electron route connects
-  PSII, plastoquinone, cytochrome b&#x2086;f, plastocyanin, PSI, and stromal NADP⁺ reductase. The figure
+  PSII, plastoquinone, cytochrome b&#x2086;f, plastocyanin, PSI, and stromal NADP&#8314; reductase. The figure
   groups the intermediate ferredoxin transfer into the final solid arrow. The dashed arrows
   show two sources of lumen protons and a separate return path through ATP synthase. The
   previous Fig. 8.18-derived redraw placed water oxidation in the stroma and overlapped the ATP

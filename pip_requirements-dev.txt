@@ -14,3 +14,6 @@ rembg[cpu,cli] # Image background removal
 # Development dependencies
 rdkit  # Molecular structure rendering for the LECT05 figure helper
 weasyprint  # Render recovered genetics table assets with the developer helper
+gemmi  # Read ribosome diffraction data for the LECT22 art recipes
+numpy  # Process diffraction maps and coordinates for the LECT22 art recipes
+scipy  # Transform and filter data for the LECT22 art recipes

@@ -9,4 +9,4 @@ Writing Assignment #1 &ndash; due Thurs, Feb 1, 2024
 3. Concept map must include **at least 30 bubbles**.
 4. Define **10 difficult terms** from the abstract.
 
-See the [current W1 and W3 vocabulary guidance](concept_maps/README.md#choosing-vocabulary).
+See the [worked W1 and W3 concept map examples](../../djot/concept_maps/README.md).
