@@ -12,6 +12,7 @@ implementation approval continues; this refresh introduces no new approval cycle
 older workstream briefs where they differ. The
 [genetics_visual_renewal_progress.md](../reports/genetics_visual_renewal_progress.md) records
 progress and evidence; historical reviews and exports do not establish acceptance of later art.
+Use the [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Scope and priorities
 

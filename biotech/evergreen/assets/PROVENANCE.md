@@ -32,3 +32,5 @@ Michelle R. McGehee, and Bethany A. Rader. The original JPEG is 391 x 500 pixels
 
 SHA-256: `3b14ed078de99c8573a6e77daf9d772cda82d7efb7d5496e34e80a030e901adb`.
 Both supplied image URLs returned valid cover images. The CloudFront original is the delivered asset.
+
+For figure replacements, see [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

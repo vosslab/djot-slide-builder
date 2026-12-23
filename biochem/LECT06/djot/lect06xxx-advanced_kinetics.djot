@@ -1,15 +1,20 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 6*
+# Lecture 06X
 
-@body
+## Advanced Enzyme Kinetics
 
-- Advanced Enzyme Kinetics
-- van Holde, Chap 14
-- Dr. Neil Voss
-- Thursday, March 11, 2027
+## Chapter 14
+
+## Dr. Neil Voss
+
+## March 11, 2027
+
+@speaker-notes
+
+- Source: van Holde, Chapter 14.
 
 === layout: section
 
@@ -381,7 +386,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 === layout: two-over-one-panels
 
-# What Does a “Typical” Enzyme Do?
+# What Does a "Typical" Enzyme Do?
 
 @top-left
 
@@ -442,7 +447,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 => appear
 
-[× {-k~-2~-}]{color=red}
+[&#215; {-k~-2~-}]{color=red}
 
 === layout: one-panel
 
@@ -981,7 +986,7 @@ $$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
 
 @body
 
-- [Ribonuclease]{underline=true} one of the strongest binders, binds DNA/RNA with a \~10^&#8722;15^ M = 1&#160;fM = 0.000001&#160;nM K~d~
+- [Ribonuclease]{underline=true} one of the strongest binders, binds DNA/RNA with a \~10^&#8722;15^ M = 1&#160;fM = 0.000001&#160;nM K~d~
 
 === layout: section
 

@@ -1,8 +1,16 @@
 color-theme: biochemistry
 
-=== layout: section
+=== layout: title-slide
 
-# How to solve a two-dimensional gel electrophoresis problem?
+# Lecture 04D
+
+## How to solve a two-dimensional gel electrophoresis problem?
+
+## Chapter 5
+
+## Dr. Neil Voss
+
+## February 11, 2027
 
 === layout: one-panel
 
@@ -240,7 +248,7 @@ color-theme: biochemistry
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -274,7 +282,7 @@ Have students transfer their private prediction to this blank gel. The horizonta
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -299,7 +307,7 @@ Start by orienting the first dimension: pH increases from left to right, and iso
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -324,7 +332,7 @@ The ticks divide the pH gradient into positions. Where should the acidic and bas
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -332,7 +340,7 @@ The ticks divide the pH gradient into positions. Where should the acidic and bas
 
 @speaker-notes
 
-Now label the horizontal pH scale from 4 to 11. Use each protein’s pI as its horizontal coordinate.
+Now label the horizontal pH scale from 4 to 11. Use each protein's pI as its horizontal coordinate.
 
 === layout: two-panels
 
@@ -349,7 +357,7 @@ Now label the horizontal pH scale from 4 to 11. Use each protein’s pI as its h
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -374,7 +382,7 @@ Place the six protein labels at their pI values. Actin and insulin are close tog
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -399,7 +407,7 @@ Compare the placements with the pI column. Which labels would you move, and why?
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -424,7 +432,7 @@ SDS-PAGE separates proteins by molecular mass. The proteins move downward; small
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -449,7 +457,7 @@ The mass axis must spread the six molecular masses across the gel. Predict how a
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -474,7 +482,7 @@ This draft ladder is labeled 216, 81, 27, 9, 3. Check each neighboring ratio: 21
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -499,7 +507,7 @@ A powers-of-two ladder from 256 to 4 gives evenly spaced positions on a log scal
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |
@@ -507,7 +515,7 @@ A powers-of-two ladder from 256 to 4 gives evenly spaced positions on a log scal
 
 @speaker-notes
 
-Use the table to estimate each protein’s vertical position. Which protein should travel farthest down?
+Use the table to estimate each protein's vertical position. Which protein should travel farthest down?
 
 === layout: two-panels
 
@@ -524,7 +532,7 @@ Use the table to estimate each protein’s vertical position. Which protein shou
 | --- | --- | --- | --- |
 | Actin | Act | 5.3 | 43.0 |
 | Chymotrypsin | Chy | 8.4 | 25.0 |
-| β-galactosidase | Gal | 4.6 | 175.0 |
+| &beta;-galactosidase | Gal | 4.6 | 175.0 |
 | Hemoglobin | Hem | 7.1 | 16.7 |
 | Insulin | Ins | 5.4 | 5.8 |
 | Trypsin | Tryp | 10.8 | 23.5 |

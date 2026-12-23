@@ -4,6 +4,8 @@ The November 17 survey uses C53's embedded gene blocks and C01/C47's internal
 gene-order labels as references. The revised artwork remains in the review prototype.
 Original lecture artwork is preserved.
 
+The shared image review checklist is in [IMAGE_REPLACEMENT_CHECKLIST.md](../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The official convention and shared rendering pipeline are in
 [CHROMOSOME_GENE_LABELS.md](https://github.com/vosslab/svg-creative-tools/blob/main/docs/CHROMOSOME_GENE_LABELS.md).
 

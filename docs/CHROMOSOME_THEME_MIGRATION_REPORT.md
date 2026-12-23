@@ -1,5 +1,7 @@
 # Chromosome theme migration report
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 Scratch evidence was preserved on November 16, 2026; see the
 [rescue index](../prototype/temp_cleanup/README.md). Historical `_temp/` paths below identify
 the original locations, retained inside the source archive. Archived acceptance records the

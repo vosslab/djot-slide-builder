@@ -27,3 +27,5 @@ filamentous-virus image. Their copied draft assets were removed. Native workflow
 inappropriate MRD/combination pictures; the original annual source remains unchanged.
 
 The [somatic activation diagram recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/inherited_cancer/PROVENANCE.md) uses the inherited cancer raster as a visual reference.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

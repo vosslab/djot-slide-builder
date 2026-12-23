@@ -27,3 +27,5 @@ prompts are editable Djot text.
 
 The `lecture-set_7-ethics_talking_point_info_slides` ODP and PDF and the Fall 2026
 question source deck are kept at the LECT12 root.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

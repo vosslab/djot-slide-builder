@@ -8,12 +8,19 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- I really like the Servier icons with beakers and similar lab imagery. Crop and normalize SVG
+  content before placing it in slides (December 22, 2026).
+- For gels, I would try to bring in the question content and images from BPQ. A lecture is always
+  better when it incorporates BPQ problems (December 22, 2026).
+- For energy imagery, I like the snap and recoil, and would add an energy burst. I like tracking
+  energy flow, including transfer and heat, with lightning bolts for arcs (December 22, 2026).
+
 - Only the ODP files need to be editable. For chemical structures and figure SVGs, use the tool's
   natural output. Don't spend extra effort adding or removing editability (December 22, 2026).
-- Aim to keep generated PDFs under 1 MiB, without imposing a hard cap. Files that contain
-  animations may exceed 1 MiB. For large SVG artwork,
-  retain the original SVG and use export-only WebP rasterization. Use Ferrum for Fischer projections
-  and Haworth projections (December 22, 2026).
+- Aim to keep generated PDFs under 1 MiB; files with animations may be larger (December 22, 2026).
+- Retain original SVGs; use a size cutoff to convert large SVGs to WebP for exports (December 22,
+  2026).
+- Use Ferrum for Fischer and Haworth sugar projections (December 22, 2026).
 - I prefer smaller animated WebPs and aim to keep them clear of the 50 MiB warning, without treating
   that warning as a hard size limit (December 22, 2026).
 - Use librsvg's `rsvg-convert` for SVG rendering. Never use Inkscape (December 22, 2026).

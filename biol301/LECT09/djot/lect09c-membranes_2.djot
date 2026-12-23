@@ -1,15 +1,16 @@
 color-theme: genetics
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 9C*
+# Lecture 09C
 
-@body
+## Membranes, Part 3
 
-- Membranes, Part 3
-- Chapter 7
-- Dr. Neil Voss
-- Tuesday, February 16, 2027
+## Chapter 7
+
+## Dr. Neil Voss
+
+## February 16, 2027
 
 === layout: section
 
@@ -410,31 +411,39 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
   - to high solute concentration (hypertonic).
 - Osmosis depends on the concentrations of the solutes, but not the identity of the solutes.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Celery Experiment (*[*Blue*]{color=#0000CC}*)*
 
-@body
+@left
 
-- The cells of plants contain an aqueous solution of salts, proteins and enzymes.
-  - Compared to [distilled water]{color=#0000CC} the solution within the cell walls is [*hypertonic*]{color=#0000CC underline=true}
-- Therefore when celery is placed in distilled water,
-  - the [*water flows into the cells*]{color=#0000CC underline=true} of the celery.
-  - This can be used to refresh limp celery.
-- As the pressure of the water in the cells increases,
-  - the [*crispness*]{color=#0000CC underline=true} of the celery increases.
+![Enlarged celery cell in distilled water: the rigid wall surrounds a distended protoplast, and H&#x2082;O arrows point into the cell.](assets/lect09c-membranes_2/celery-blue-servier.svg)
 
-=== layout: one-panel
-@replaceme
+@right
+
+- Plant cell contents are [*hypertonic*]{color=#0000CC underline=true} to distilled water.
+- Water enters the celery cells, increasing turgor pressure and [*crispness*]{color=#0000CC underline=true}.
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+=== layout: two-panels
 
 # *Celery Experiment (*[*Yellow*]{color=#CC9900}*)*
 
-@body
+@left
 
-- A saltwater solution is [*hypertonic*]{color=#CC9900 underline=true} compared to the aqueous solution inside the cells.
-- Therefore when the celery is placed in the [saltwater]{color=#CC9900} solution
-  - [*water flows out*]{color=#CC9900 underline=true} of the celery,
-  - causing it to [*shrivel*]{color=#CC9900 underline=true}.
+![Enlarged celery cell in saltwater: the same rigid wall surrounds a shrunken protoplast, and H&#x2082;O arrows point out of the cell.](assets/lect09c-membranes_2/celery-yellow-servier.svg)
+
+@right
+
+- Saltwater is [*hypertonic*]{color=#CC9900 underline=true} to the cell contents.
+- Water leaves the celery cells, so the protoplast shrinks and the celery [*shrivels*]{color=#CC9900 underline=true}.
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 @replaceme

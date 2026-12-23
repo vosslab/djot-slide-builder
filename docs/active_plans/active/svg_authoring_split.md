@@ -6,6 +6,8 @@ Djot Slide Builder currently contains reusable SVG drawing tools and figure reci
 pipeline that builds decks. `svg-creative-tools` is the standalone authoring repository. A complete
 SVG file is the handoff from an author to a slide builder. Each checkout must work in isolation.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Objectives
 
 - Generate, compose, and validate SVG artwork from `svg-creative-tools` using its own tooling and

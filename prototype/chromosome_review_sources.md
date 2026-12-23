@@ -4,6 +4,8 @@ The original figure inventory dates to November 16, 2026. Source slide numbers f
 the expanded ODP order, including hidden slides. The review decks display subsequent
 prototype revisions where the replacement inventory lists them.
 
+The master image review checklist is [IMAGE_REPLACEMENT_CHECKLIST.md](../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Source records
 
 [chromosome_samples.csv](chromosome_samples.csv) is the authoritative 68-record source map for

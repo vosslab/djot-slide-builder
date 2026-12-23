@@ -20,7 +20,7 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
 when you need an editable presentation; PDF is the distribution copy. Keep source SVGs in the
-deck assets and let the build handle export—manual flattening is not needed. For agents, run every
+deck assets and let the build handle export-manual flattening is not needed. For agents, run every
 command that can invoke LibreOffice through its repository
 script with `sandbox_permissions="require_escalated"`; this applies to ODP builds, PDF builds,
 and legacy conversion, not only the PDF example.
@@ -83,7 +83,8 @@ For SVG Creative Tools, see its [genetics illustrations](https://github.com/voss
 and [biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md).
 Copy the finished SVG into the deck's assets directory and reference it with an image link that
 supplies meaningful alt text. See [SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md) for asset
-placement, provenance, and rendered checks.
+placement, provenance, and rendered checks. Use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
+when deciding whether existing artwork needs replacement.
 
 ## Core commands
 

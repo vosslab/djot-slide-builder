@@ -15,7 +15,8 @@ and logistics, not current dates or promises.
 ## Choose a teaching task
 
 Click a gallery image or its source link to open the Djot deck. Seven maintained previews show
-the teaching-purpose decks; the table demonstration reuses its authoring-guide screenshot.
+the teaching-purpose decks; the table demonstration reuses its authoring-guide screenshot. For
+figure replacement and source matching, use the [image replacement checklist](../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 
 | Orientation and boundaries | Text and notation |
 | --- | --- |

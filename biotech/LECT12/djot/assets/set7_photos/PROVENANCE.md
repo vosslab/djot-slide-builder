@@ -20,3 +20,5 @@ consumer-oriented or trivial transgenics and GloFish; Fall 2026 p. 78 asks about
 organoids as an alternative to cloning; Fall 2026 p. 82 introduces cryonics;
 Fall 2026 p. 86 introduces brains outside the body and BrainEx; and Fall 2024 p. 25
 uses Xenobots built from *Xenopus laevis* as its artificial-life example.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

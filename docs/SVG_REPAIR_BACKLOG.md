@@ -1,5 +1,7 @@
 # SVG repair backlog
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 2026-11-13: Temporary evidence was removed; the [durable renewal report](ILLUSTRATION_RENEWAL_REPORT.md) preserves the summary.
 
 This is the canonical report of new SVG content deemed unusable and removed from teaching

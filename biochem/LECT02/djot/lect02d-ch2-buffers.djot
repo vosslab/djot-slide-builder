@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 2D*
+# Lecture 02D
 
-@body
+## Buffers
 
-- Buffers
-- Chapter 2
-- Dr. Neil Voss
-- Thursday, January 28, 2027
+## Chapter 2
+
+## Dr. Neil Voss
+
+## January 28, 2027
 
 === layout: one-plus-two-panels
 
@@ -75,13 +76,17 @@ Point from HA to A- as hydroxide accepts the proton. Connect that reaction to th
 
 @left
 
-- The internal pH of most living cells must remain close to pH 7
-- *Buffers* are substances that minimize changes in concentrations of H^+^ and OH^&#8211;^ in a solution
-- Most buffers consist of an acid-base pair that reversibly combines with H^+^
+- Most cells keep their internal pH near 7.
+- A *buffer* resists a change in pH when H^+^ or OH^&#8722;^ is added.
+- HA can donate H^+^. A^&#8722;^ can accept it.
 
 @right
 
-![Slide image 6](assets/ph_buffers/buffer-mixing.drawn.svg)
+![Mixing HA and A&#8315; buffer solutions](assets/ph_buffers/buffer-mixing-servier.svg)
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: two-panels
 
@@ -123,50 +128,50 @@ Point from HA to A- as hydroxide accepts the proton. Connect that reaction to th
 
 === layout: two-panels
 
-# Buffering ranges at 25 °C
+# Buffering ranges at 25 &#176;C
 
 @left
 
 {table-style=standard column-widths="1.4,0.8,1.15" padding="2pt 3pt"}
 | Buffer | pK~a~ | pH range |
 | --- | --- | --- |
-| TAPS | 8.43 | 7.7–9.1 |
-| Bicine | 8.35 | 7.6–9.0 |
-| Tris | 8.06 | 7.5–9.0 |
-| Tricine | 8.05 | 7.4–8.8 |
-| TAPSO | 7.64 | 7.0–8.2 |
-| HEPES | 7.48 | 6.8–8.2 |
-| TES | 7.40 | 6.8–8.2 |
+| TAPS | 8.43 | 7.7-9.1 |
+| Bicine | 8.35 | 7.6-9.0 |
+| Tris | 8.06 | 7.5-9.0 |
+| Tricine | 8.05 | 7.4-8.8 |
+| TAPSO | 7.64 | 7.0-8.2 |
+| HEPES | 7.48 | 6.8-8.2 |
+| TES | 7.40 | 6.8-8.2 |
 
 @right
 
 {table-style=standard column-widths="1.4,0.8,1.15" padding="2pt 3pt"}
 | Buffer | pK~a~ | pH range |
 | --- | --- | --- |
-| Phosphate | 7.21 | 6.4–8.0 |
-| MOPS | 7.20 | 6.5–7.9 |
-| PIPES | 6.76 | 6.1–7.5 |
-| Cacodylate | 6.27 | 5.0–7.4 |
-| MES | 6.15 | 5.5–6.7 |
-| Acetate | 4.79 | 4.0–5.6 |
+| Phosphate | 7.21 | 6.4-8.0 |
+| MOPS | 7.20 | 6.5-7.9 |
+| PIPES | 6.76 | 6.1-7.5 |
+| Cacodylate | 6.27 | 5.0-7.4 |
+| MES | 6.15 | 5.5-6.7 |
+| Acetate | 4.79 | 4.0-5.6 |
 
 @speaker-notes
 
-Buffers are generally effective from pH = pK~a~ − 1 to pK~a~ + 1. Compare HEPES and Tris: their pK~a~ values shift differently with temperature. The pK~a~ and buffering range values are at 25 °C; ΔpH/°C is the temperature coefficient, and MW is in g/mol.
+Buffers are generally effective from pH = pK~a~ - 1 to pK~a~ + 1. Compare HEPES and Tris: their pK~a~ values shift differently with temperature. The pK~a~ and buffering range values are at 25 &#176;C; &Delta;pH/&#176;C is the temperature coefficient, and MW is in g/mol.
 
-TAPS: ΔpH/°C −0.018; MW 243.3 g/mol
-Bicine: ΔpH/°C −0.018; MW 163.2 g/mol
-Tris: ΔpH/°C −0.028; MW 121.1 g/mol
-Tricine: ΔpH/°C −0.021; MW 179.2 g/mol
-TAPSO: ΔpH/°C not provided; MW 259.3 g/mol
-HEPES: ΔpH/°C −0.014; MW 238.3 g/mol
-TES: ΔpH/°C −0.020; MW 229.2 g/mol
-Phosphate: ΔpH/°C not provided; MW 97.0 g/mol
-MOPS: ΔpH/°C −0.015; MW 209.3 g/mol
-PIPES: ΔpH/°C −0.008; MW 302.4 g/mol
-Cacodylate: ΔpH/°C not provided; MW 138.0 g/mol
-MES: ΔpH/°C −0.011; MW 195.2 g/mol
-Acetate: ΔpH/°C not provided; MW 60.1 g/mol
+TAPS: &Delta;pH/&#176;C -0.018; MW 243.3 g/mol
+Bicine: &Delta;pH/&#176;C -0.018; MW 163.2 g/mol
+Tris: &Delta;pH/&#176;C -0.028; MW 121.1 g/mol
+Tricine: &Delta;pH/&#176;C -0.021; MW 179.2 g/mol
+TAPSO: &Delta;pH/&#176;C not provided; MW 259.3 g/mol
+HEPES: &Delta;pH/&#176;C -0.014; MW 238.3 g/mol
+TES: &Delta;pH/&#176;C -0.020; MW 229.2 g/mol
+Phosphate: &Delta;pH/&#176;C not provided; MW 97.0 g/mol
+MOPS: &Delta;pH/&#176;C -0.015; MW 209.3 g/mol
+PIPES: &Delta;pH/&#176;C -0.008; MW 302.4 g/mol
+Cacodylate: &Delta;pH/&#176;C not provided; MW 138.0 g/mol
+MES: &Delta;pH/&#176;C -0.011; MW 195.2 g/mol
+Acetate: &Delta;pH/&#176;C not provided; MW 60.1 g/mol
 
 === layout: two-over-one-panels
 
@@ -203,12 +208,12 @@ Acetate: ΔpH/°C not provided; MW 60.1 g/mol
 @left
 
 - Which phosphate species are most abundant at pH 7.4?
-  - A) H~3~PO~4~ and H~2~PO~4~^−^
-  - B) H~2~PO~4~^−^ and HPO~4~^2−^
-  - C) HPO~4~^2−^ and PO~4~^3−^
-  - D) H~2~PO~4~^−^ and PO~4~^3−^
-  - E) H~3~PO~4~ and PO~4~^3−^
-  - F) H~3~PO~4~ and HPO~4~^2−^
+  - A) H~3~PO~4~ and H~2~PO~4~^-^
+  - B) H~2~PO~4~^-^ and HPO~4~^2-^
+  - C) HPO~4~^2-^ and PO~4~^3-^
+  - D) H~2~PO~4~^-^ and PO~4~^3-^
+  - E) H~3~PO~4~ and PO~4~^3-^
+  - F) H~3~PO~4~ and HPO~4~^2-^
 
 @right
 

@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 2C*
+# Lecture 02C
 
-@body
+## pH
 
-- pH
-- Chapter 2
-- Dr. Neil Voss
-- Thursday, January 28, 2027
+## Chapter 2
+
+## Dr. Neil Voss
+
+## January 28, 2027
 
 === layout: section
 
@@ -89,14 +90,14 @@ color-theme: biochemistry
 # What does a pH of 7 mean?
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 6](assets/lect02c-ch2-pH/image_006.jpg)
+![Basic, neutral, and acidic solutions showing relative H+ and OH- ion counts](assets/ph_buffers/ph-comparison-servier.svg)
 
-Native reconstruction needed: 31 positioned diagram labels.
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: section
 
@@ -190,7 +191,7 @@ Native reconstruction needed: 31 positioned diagram labels.
 
 - In any aqueous solution at 25&#176;C the product of H^+^ and OH^&#8211;^ is constant\:
   - [\[H]{color=red}[^+^]{color=red}[\] &#215; \[OH]{color=red}[^&#8211;^]{color=red}[\] = 10]{color=red}[^&#8211;14^]{color=red}
-- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\: 
+- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\:
   - [pH = &#8211;log \[H]{color=red}[^+^]{color=red}[\]]{color=red}
 - For a neutral aqueous solution\:
   - [\[H]{color=red}[^+^]{color=red}[\] is 10]{color=red}[^&#8211;7^]{color=red} [= &#8211;(&#8211;7) = 7]{color=red}
@@ -251,19 +252,28 @@ $$[\mathrm{OH}^-] = \frac{K_w}{[\mathrm{H}^+]} = \frac{1.0 \times 10^{-14}\,\mat
 
 @body
 
-![Slide image 13](assets/ph_buffers/naoh-dissociation.drawn.svg)
+![Two views of NaOH dissolving: formula notation and a particle model, each with three Na&#8314; ions and three OH&#8315; ions](assets/ph_buffers/naoh-dissociation-servier.svg)
 
-- What is the pH of a 0.1 M solution of the very strong base NaOH?
+- What is the pH of 0.1 M NaOH at 25 &#176;C?
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 
 @body
 
-![Slide image 13](assets/ph_buffers/naoh-dissociation.drawn.svg)
+![Two views of NaOH dissolving: formula notation and a particle model, each with three Na&#8314; ions and three OH&#8315; ions](assets/ph_buffers/naoh-dissociation-servier.svg)
 
-- What is the pH of a 0.1 M solution of the very strong base NaOH?
+- What is the pH of 0.1 M NaOH at 25 &#176;C?
 
-- Notice that 1 mole of sodium hydroxide produces 1 mole of Na+ and 1 mole of OH&#8722; ions.
+- Each NaOH gives one Na^+^ and one OH^&#8722;^, so \[OH^&#8722;^\] = 0.1 M.
+- pOH = 1, so pH = 13.
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 
@@ -851,14 +861,14 @@ The displayed answer is revealed on click. The acetate-to-acetic-acid ratio is 1
 # Summary
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 27](assets/lect02c-ch2-pH/image_006.jpg)
+![Basic, neutral, and acidic solutions showing relative H+ and OH- ion counts](assets/ph_buffers/ph-comparison-servier.svg)
 
-Native reconstruction needed: 31 positioned diagram labels.
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 
@@ -875,7 +885,7 @@ Native reconstruction needed: 31 positioned diagram labels.
 
 - In any aqueous solution at 25&#176;C the product of H^+^ and OH^&#8211;^ is constant\:
   - [\[H]{color=red}[^+^]{color=red}[\] &#215; \[OH]{color=red}[^&#8211;^]{color=red}[\] = 10]{color=red}[^&#8211;14^]{color=red}
-- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\: 
+- The *pH* of a solution is defined by the negative logarithm of H^+^ concentration\:
   - [pH = &#8211;log \[H]{color=red}[^+^]{color=red}[\]]{color=red}
 - For a neutral aqueous solution\:
   - [\[H]{color=red}[^+^]{color=red}[\] is 10]{color=red}[^&#8211;7^]{color=red} [= &#8211;(&#8211;7) = 7]{color=red}

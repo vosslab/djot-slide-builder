@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 6F*
+# Lecture 06F
 
-@body
+## Chymotrypsin
 
-- Chymotrypsin
-- Chapter 7
-- Dr. Neil Voss
-- Thursday, March 11, 2027
+## Chapter 7
+
+## Dr. Neil Voss
+
+## March 11, 2027
 
 === layout: two-panels
 @replaceme
@@ -91,7 +92,7 @@ color-theme: biochemistry
 
 @bottom
 
-- Label the four peptide bonds A–D from left to right. Which does chymotrypsin cut?
+- Label the four peptide bonds A-D from left to right. Which does chymotrypsin cut?
 - Bonus: Write the sequence in the chat.
 
 => appear
@@ -280,17 +281,26 @@ color-theme: biochemistry
 
 # The p-nitrophenol Assay
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
 # *Chymotrypsin Activity Assay*
 
-@body
+@top-left
 
-![Slide image 12](assets/lect06f-chymotrypsin/image_012.png)
+- Chymotrypsin hydrolyzes the ester bond, releasing p-nitrophenol.
+- Yellow p-nitrophenolate absorbs light. Track absorbance over time.
 
-- Chymotrypsin cleaves the peptide bond between the phenylalanine and the p-nitrophenyl ester group of the substrate, releasing p-nitrophenol (pNP).
-- [*pNP is a yellow compound*]{color=#706E0C} that absorbs light at a specific wavelength that can be measured in a spectrophotometer.
+@top-right
+
+![Cuvette containing yellow p-nitrophenolate beside a spectrophotometer](assets/lect06f-chymotrypsin/assay-readout-servier.svg)
+
+@bottom
+
+![Ester hydrolysis of N-acetyl-L-phenylalanine p-nitrophenyl ester](assets/lect06f-chymotrypsin/image_012.png)
+
+@citation
+
+Cuvette and spectrophotometer adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 @replaceme

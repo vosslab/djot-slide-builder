@@ -6,7 +6,7 @@
 
 **Time and format** 5 minutes, alone or with a partner. Write an initial judgment before comparing. Revise after the comparison or a second look at the data.
 
-**Situation** A lab partner says, “The tube with more phosphoglucomutase ends up making more G1P, so adding enzyme changes the equilibrium.” Two closed tubes contain 0.20 M total glucose phosphates at the same temperature. Both start with substrate only, meaning 0.20 M glucose 6-phosphate (G6P) and 0 M glucose 1-phosphate (G1P). Tube A has less phosphoglucomutase than tube B. The values below are simulated, and each row conserves [G6P] + [G1P] = 0.20 M.
+**Situation** A lab partner says, "The tube with more phosphoglucomutase ends up making more G1P, so adding enzyme changes the equilibrium." Two closed tubes contain 0.20 M total glucose phosphates at the same temperature. Both start with substrate only, meaning 0.20 M glucose 6-phosphate (G6P) and 0 M glucose 1-phosphate (G1P). Tube A has less phosphoglucomutase than tube B. The values below are simulated, and each row conserves [G6P] + [G1P] = 0.20 M.
 
 | Time (min) | Tube A G1P (M) | Tube A G6P (M) | Tube B G1P (M) | Tube B G6P (M) |
 |---:|---:|---:|---:|---:|
@@ -37,4 +37,4 @@ At equilibrium, [G6P]/[G1P] = 19.
 
 **Transfer** The starting mixture above is off equilibrium because it has 0.200 M G6P and no G1P, rather than the equilibrium amounts of 0.190 M G6P and 0.010 M G1P. Ask students to predict what would happen if a tube instead started with 0.200 M G1P and no G6P. The ratio would move toward 19 as G6P forms, ending at 0.190 M G6P and 0.010 M G1P. Enzyme amount would affect how quickly it approaches those amounts, not the endpoint.
 
-**Design rationale** Individual judgment, partner comparison, and revision give students a chance to expose and reconsider their reasoning, following Barkley and Major (2018), *Interactive Lecturing: A Handbook for College Faculty*, “Asking Students Questions.” The three-part deliverable reuses the rate-equilibrium distinction as a specific practice goal. The error-specific prompts support timely feedback, following Lovett et al. (2023), *How Learning Works*, 2nd ed., Chapter 6, “Focusing Practice on a Specific Goal or Criterion.”
+**Design rationale** Individual judgment, partner comparison, and revision give students a chance to expose and reconsider their reasoning, following Barkley and Major (2018), *Interactive Lecturing: A Handbook for College Faculty*, "Asking Students Questions." The three-part deliverable reuses the rate-equilibrium distinction as a specific practice goal. The error-specific prompts support timely feedback, following Lovett et al. (2023), *How Learning Works*, 2nd ed., Chapter 6, "Focusing Practice on a Specific Goal or Criterion."

@@ -19,6 +19,8 @@ Former H3-27 shift forward one page. No existing slides are removed or split.
 
 ## Artwork and data
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 Call the current generator's `generate_html_for_pattern` for each saved pattern, using its
 current default allele palette. Save the exact HTML and capture all six asci at 3x CSS
 resolution as quality-90 WebP. Embed those captures in the existing SVG figures, keeping

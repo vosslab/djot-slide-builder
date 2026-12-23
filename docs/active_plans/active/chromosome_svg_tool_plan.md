@@ -19,6 +19,8 @@ Integration review executes all three README Python examples and confirms that t
 reproduces the shipped specimen byte for byte. The 13 fixed specimen evidence members verify.
 Actual-font evidence identifies Next Regular and 14 matched semibold glyphs.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The 480-pixel gallery is overview-only; review uses the 1440-pixel gallery and separate components,
 including sisters at 1150 pixels wide with approximately 19-pixel smallest C labels. Label fitting
 is approximate; other placements require inspection. No full-suite, native slide/export,

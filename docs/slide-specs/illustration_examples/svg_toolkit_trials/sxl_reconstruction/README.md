@@ -1,5 +1,7 @@
 # Independent Sxl reconstruction trial
 
+When adapting this figure for a slide, see the [IMAGE_REPLACEMENT_CHECKLIST.md](../../../IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## References and scope
 
 - The [toolkit guide](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT.md) and [cookbook](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_TOOLKIT_COOKBOOK.md), especially the reconstruction and styled flow node recipes.

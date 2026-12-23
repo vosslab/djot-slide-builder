@@ -3,6 +3,8 @@
 These documents define slide authoring, teaching, and review. Start with
 [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md) for the overview and source-authority rules.
 Current instructor instructions and [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md) take precedence.
+For image replacement work, start with the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md).
+See the [animation gallery](../ANIMATION_GALLERY.md) for motion examples.
 
 - [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md): source organization, layouts, typography, and artifacts.
 - [COLOR_GUIDE.md](COLOR_GUIDE.md): meaningful emphasis, consistent associations, and reveals.
@@ -15,6 +17,7 @@ Current instructor instructions and [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md)
   and reveals.
 - [TABLE_AUTHORING_GUIDE.md](TABLE_AUTHORING_GUIDE.md): native table presets, local formatting, and recipes.
 - [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md): source handling, resolution, trimming, and background removal.
+- [IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md): manager workflow, source matching, and review for replacement figures.
 - [BIOCHEMISTRY_IMAGE_TOOLS.md](BIOCHEMISTRY_IMAGE_TOOLS.md): molecular structures, sugar projections, PDB rendering, motion, and biology SVG tools.
 - [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md): diagram composition, label options, and asset requirements.
 - [../SVG_REPAIR_BACKLOG.md](../SVG_REPAIR_BACKLOG.md): rejected LLM drawings, replacements, and repair targets.

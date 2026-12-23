@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 5B*
+# Lecture 05B
 
-@body
+## Enzymes
 
-- Enzymes
-- Chapter 6
-- Dr. Neil Voss
-- Thursday, February 25, 2027
+## Chapter 6
+
+## Dr. Neil Voss
+
+## February 25, 2027
 
 === layout: section
 
@@ -470,7 +471,7 @@ $$A + B + ATP \longrightarrow A-B + ADP + P_i$$
 
 @speaker-notes
 
-The original figure labels the species glycine, pyruvate, formate, and alanine. The lower-left product appears to contain two carbons, which conflicts with the label “formate” when R~1~ = H.
+The original figure labels the species glycine, pyruvate, formate, and alanine. The lower-left product appears to contain two carbons, which conflicts with the label "formate" when R~1~ = H.
 
 === layout: multiple-choice
 
@@ -664,7 +665,7 @@ The original figure labels the species glycine, pyruvate, formate, and alanine. 
   - Most reversibly bound molecule is a ligand
   - Virtually any molecule or any ion can serve as a ligand
 - Ligands bind to (surprise!) ligand binding sites
-  - Ligand binding can cause (or be caused by) a change in protein conformation 
+  - Ligand binding can cause (or be caused by) a change in protein conformation
 - Interactions between proteins and ligands can be regulated
 
 === layout: one-panel

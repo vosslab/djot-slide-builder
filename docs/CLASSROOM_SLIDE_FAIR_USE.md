@@ -1,5 +1,7 @@
 # Fair use in classroom slides
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 Use this guide when converting or building course slides that contain third-party figures,
 comics, photographs, or screenshots. The repository's working copies serve classroom
 instruction. Keep the supplied visuals in local JPEG or PNG files and build the classroom

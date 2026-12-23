@@ -2,6 +2,8 @@
 
 Plan [lect12_chromosome_svg_upgrade_plan.md](../../archive/lect12_chromosome_svg_upgrade_plan.md)
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 | Task | Owner | Status | Depends on | Acceptance evidence |
 | --- | --- | --- | --- | --- |
 | M1 source and placement baseline | Manager and map owner | Complete | None | 42 target figures, 64 placements, and the current slide/PDF map in `LECT12_CHROMOSOME_MAP.md` |

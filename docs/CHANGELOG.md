@@ -1,11 +1,18 @@
 ## 2026-12-23
 
+### Cross-course slide cleanup
+
+- Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.
+
+- The biochemistry closeout below is a checkpoint. Later cleanup added 12 Servier SVGs and three BPQ gel questions with a separate student handout, repaired title metadata and scientific escapes, and updated the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md). The image catalog now records 2,009 placements across 1,558 unique images. Both current course reviews cover 150 course pairs and 6,351 slides, 4,096 source image references, 271 interaction pages, 274 click steps, and 124 PDFs under 1 MiB: [BIOL 301 review](../biol301/SPRING_2027_BASE_REVIEW.md) and [Biochemistry review](../biochem/SPRING_2027_BASE_REVIEW.md). The full pytest suite passed all 10,250 tests after repairs.
+- Clarify image delivery guidance for Ferrum scratch builds, student-safe and instructor-reveal BPQ gel materials, and animation size. Record two optional 9-second WebP reaction trials with directional lightning cues for net heat release and uptake.
+
 ### Biochemistry course closeout
 
 - Repair 117 failed metafile conversions on 82 physical slides across 14 BCHM decks by rebuilding diagrams and using existing figures, native equations, or text as appropriate.
 - Re-export both courses: 150 ODP files and 6,351 slides. Record 268 interaction pages (139 multiple-choice and 129 with `=> appear`, including two hidden pages) and 271 click steps. All active prompt clicks have zero banners. Single-panel answer lists reveal independently of their prompt.
-- Current native lint covers 150 sources, 6,351 slides, and 4,094 images. Actual open flags are 1,208 for BIOL 301 and 740 for BCHM. Capacity diagnostics across all 38 folders returned status 1 and recorded 576 BIOL and 258 BCHM concerns. All 15 BIOL and 27 BCHM lecture PDFs are flat. Five BIOL and six BCHM PDFs exceed 1 MiB.
-- Reconcile the image assessment after activity repair: 2,009 placements (1,949 content, including five hidden, and 60 announcements) across 1,557 exact-byte images. The earlier 1,967-placement/1,519-image count was a prior snapshot; the three artwork maps still cover 338 placements on 262 slides in 41 decks. Two additional matched ΔG prediction diagrams on 05C slides 28–29 use the existing `svg-creative-tools` recipe and sit outside those maps. See the [05C notes](../biochem/LECT05/djot/SLIDE_DEVELOPMENT_NOTES.md).
+- At this checkpoint, native lint covered 150 sources, 6,351 slides, and 4,094 images. Actual open flags were 1,208 for BIOL 301 and 740 for BCHM. Capacity diagnostics across all 38 folders returned status 1 and recorded 576 BIOL and 258 BCHM concerns. All 15 BIOL and 27 BCHM lecture PDFs were flat. Five BIOL and six BCHM PDFs exceeded 1 MiB.
+- At this checkpoint, the image assessment recorded 2,009 placements (1,949 content, including five hidden, and 60 announcements) across 1,557 exact-byte images. The earlier 1,967-placement/1,519-image count was a prior snapshot; the three artwork maps still covered 338 placements on 262 slides in 41 decks. Two additional matched &Delta;G prediction diagrams on 05C slides 28-29 used the existing `svg-creative-tools` recipe and sat outside those maps. See the [05C notes](../biochem/LECT05/djot/SLIDE_DEVELOPMENT_NOTES.md).
 - Record the GroEL quality-82 animation at 22,911,008 bytes, down from 76,006,976, with 500 distinct 640 x 640 frames over 20 seconds. Five sampled views have MAE 1.74-1.90 /255, with minor smoothing; fresh native replay is byte-identical. Keep reaction movement optional, and retain the 05D G6P/G1P exercise and solo/peer revision.
 
 ## 2026-12-22
@@ -150,7 +157,7 @@
   behind a bar chart in Weissgerber et al. before redesigning a figure from their own paper.
 - Align the BIOL 301 writing-deck outlines with the classroom activities. In W07, draft
   Methods and Results before the Introduction and Discussion. In W10, give the STAP and
-  Séralini cases separate sections. The W5 worksheet stages and the W6 proposal critique
+  Seralini cases separate sections. The W5 worksheet stages and the W6 proposal critique
   now appear as sections in the classroom PDFs.
 - Restore the three original paper headers to the W2 lesson. Enlarge the affiliation and
   byline details from the journal images. In W00 and W2, keep the DoG Picker title and authors

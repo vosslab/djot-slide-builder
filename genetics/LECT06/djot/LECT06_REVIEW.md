@@ -119,6 +119,8 @@ playback has not been tested; native multiple-choice answer reveals are retained
 
 ## Regenerate the mixed chromosome artwork
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The [mixed chromosome recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/cell_division/mixed/README.md)
 rebuilds the seven SVGs from the frozen artwork inputs. Choose a scratch output directory
 in the SVG checkout and review the resulting figures before copying any updated file to

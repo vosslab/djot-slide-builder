@@ -1,16 +1,20 @@
 color-theme: genetics
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 11C*
+# Lecture 11C
 
-@body
+## Cellular Respiration
 
-- Cellular Respiration
-- Chapter 9
-- Dr. Neil Voss
-- Thursday, February 25, 2027
-- [(setup AV)]{color=red}
+## Chapter 9
+
+## Dr. Neil Voss
+
+## February 25, 2027
+
+@speaker-notes
+
+Set up AV.
 
 === layout: section
 
@@ -202,7 +206,7 @@ Fig. 9-UN1. Ask students to predict which substance is oxidized.
 
 ![Slide image 7](assets/lect11c-glycolysis/image_007.jpg)
 
-Na loses an electron and becomes Na+. Cl gains an electron and becomes Cl−.
+Na loses an electron and becomes Na+. Cl gains an electron and becomes Cl-.
 
 @speaker-notes
 
@@ -897,7 +901,7 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 === layout: stacked-panels
 
-# Match A–F Above and G, H, J, K, L Below
+# Match A&#8211;F Above and G, H, J, K, L Below
 
 @top
 
@@ -927,7 +931,7 @@ Native reconstruction needed: 23 positioned diagram labels.
 
 @citation
 
-*Choices*   Glucose · G6P · F6P · F1,6BP · DHAP · GAP · 1,3BPG · PG3 · PG2 · PEP · pyruvate
+*Choices*   Glucose &#183; G6P &#183; F6P &#183; F1,6BP &#183; DHAP &#183; GAP &#183; 1,3BPG &#183; PG3 &#183; PG2 &#183; PEP &#183; pyruvate
 
 @speaker-notes
 
@@ -938,7 +942,7 @@ Working backwards can be helpful; DHAP and GAP are the hardest to identify.
 
 === layout: stacked-panels
 
-# Key for A–F Above and G, H, J, K, L Below
+# Key for A&#8211;F Above and G, H, J, K, L Below
 
 @top
 
@@ -968,7 +972,7 @@ Working backwards can be helpful; DHAP and GAP are the hardest to identify.
 
 @citation
 
-*A* 9 PG2·*B* 2 G6P·*C* 10 PEP·*D* 1 Glucose·*E* 6 GAP·*F* 11 pyruvate·*G* 7 1,3BPG·*H* 8 PG3·*J* 3 F6P·*K* 4 F1,6BP·*L* 5 DHAP
+*A* 9 PG2&#183;*B* 2 G6P&#183;*C* 10 PEP&#183;*D* 1 Glucose&#183;*E* 6 GAP&#183;*F* 11 pyruvate&#183;*G* 7 1,3BPG&#183;*H* 8 PG3&#183;*J* 3 F6P&#183;*K* 4 F1,6BP&#183;*L* 5 DHAP
 
 === layout: section
 @replaceme

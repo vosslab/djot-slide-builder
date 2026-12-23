@@ -5,6 +5,7 @@
 Create three standalone animated WebPs using the chromosome API. Use C66 Robertsonian fusion for
 the third clip. Its key visual is the difference between the large chromosome that remains and the
 small short-arm product that is usually lost. C55 remains deferred.
+Use the [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Design philosophy
 

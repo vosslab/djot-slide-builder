@@ -22,3 +22,5 @@ grading slides are excluded from this figure selection.
 | `student_cryo-em-image-processing.jpg` | 83 | Cryo-EM image-to-model workflow |
 | `student_directed-evolution-workflow.jpg` | 97 | Directed evolution sequence and selection steps |
 | `student_de-novo-protein-folds.jpg` | 103 | Examples of designed protein folds |
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

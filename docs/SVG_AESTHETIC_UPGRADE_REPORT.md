@@ -1,5 +1,7 @@
 # SVG aesthetic upgrade report
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The SVG toolkit now has a cohesive family of locally authored semi-flat scientific
 illustrations. This report records the 2026-11-14 upgrade and the evidence available at this
 completion. Code specification, standalone artwork, native specification, native quality and

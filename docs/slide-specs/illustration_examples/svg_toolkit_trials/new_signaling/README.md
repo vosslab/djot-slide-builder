@@ -1,6 +1,8 @@
 # New signaling trial
 
-This independent trial uses the public toolkit to illustrate receptor and kinase signaling. The [SVG recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/receptor_signaling/PROVENANCE.md) generates [new_signaling_trial.drawn.svg](new_signaling_trial.drawn.svg). The [native slide source](new_signaling_trial.djot) references that figure. See the [illustration preview](new_signaling_trial.webp) and the [PDF page preview](new_signaling_trial_native.webp).
+This independent trial uses the public toolkit to illustrate receptor and kinase signaling. When adapting this figure for a slide, see the [IMAGE_REPLACEMENT_CHECKLIST.md](../../../IMAGE_REPLACEMENT_CHECKLIST.md).
+
+The [SVG recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/receptor_signaling/PROVENANCE.md) generates [new_signaling_trial.drawn.svg](new_signaling_trial.drawn.svg). The [native slide source](new_signaling_trial.djot) references that figure. See the [illustration preview](new_signaling_trial.webp) and the [PDF page preview](new_signaling_trial_native.webp).
 
 ## References and APIs
 

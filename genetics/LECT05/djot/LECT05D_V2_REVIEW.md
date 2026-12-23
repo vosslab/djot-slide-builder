@@ -42,6 +42,8 @@ Notes explain the purpose of each revised teaching step and supply a spoken tran
 
 ## Graphics and evidence
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 Three new editable SVG sources live beside the existing Venn assets:
 gamete_branch_single.svg, gamete_branches.svg, and family_branches.svg.
 The ODP embeds high-resolution PNG renders of these diagrams; their SVG text and geometry

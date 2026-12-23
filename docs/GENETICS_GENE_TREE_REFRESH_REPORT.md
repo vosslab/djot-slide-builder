@@ -1,5 +1,7 @@
 # Genetics gene tree refresh
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 November 17 update: 11B contains interpretation with an early vocabulary slide (30 pages), preserving the
 Khan Academy rotation figures, annotated trees, and branch-distance questions.
 New 11C contains construction methods, the restored three-rhino introduction, and

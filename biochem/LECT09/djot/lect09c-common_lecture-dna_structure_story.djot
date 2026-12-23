@@ -1,14 +1,14 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Common Lecture*
+# Lecture 09C
 
-@body
+## DNA Structure Story
 
-- DNA Structure Story
-- Dr. Neil Voss
-- Thursday, April 8, 2027
+## Dr. Neil Voss
+
+## April 8, 2027
 
 === layout: one-panel
 
@@ -165,7 +165,7 @@ color-theme: biochemistry
 
 @body
 
-- Franklin&#8217;s X-ray crystallographic images of DNA (and her public lectures) enabled Watson to deduce that DNA was helical 
+- Franklin&#8217;s X-ray crystallographic images of DNA (and her public lectures) enabled Watson to deduce that DNA was helical
 - The X-ray images also enabled [Watson Franklin]{color=red} to deduce the width of the helix and the spacing of the nitrogenous bases
 - The width (calculated by Franklin) suggested that the DNA molecule was made up of two strands, forming a [*double helix*]{color=red}
   - _Franklin had already derived this in her notebook_

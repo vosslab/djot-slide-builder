@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 10D*
+# Lecture 10D
 
-@body
+## Steroids
 
-- Steroids
-- Chapter 11
-- Dr. Neil Voss
-- Thursday, April 15, 2027
+## Chapter 11
+
+## Dr. Neil Voss
+
+## April 15, 2027
 
 === layout: one-panel
 @replaceme
@@ -205,7 +206,7 @@ color-theme: biochemistry
 - Doping, Performance-Enhancing Drugs, and Hormones in Sport\:
   - Mechanisms of Action and Methods of Detection
 - by Anthony C Hackney
-- [https\://www.amazon.com/dp/0128134429/](https://www.amazon.com/dp/0128134429/?tag=vossvolvox-20) 
+- [https\://www.amazon.com/dp/0128134429/](https://www.amazon.com/dp/0128134429/?tag=vossvolvox-20)
 
 ![Slide image 18](assets/lect10d-lipids_3-steroids/image_018.png)
 
@@ -265,7 +266,7 @@ Top row from left to right: A, B, C, D. Bottom row: E, F, G.
 
 @citation
 
-*A* glucose · *B* steroid · *C* glucose · *D* glucose   /   *E* fat/triglyceride · *F* fatty acid · *G* fatty acid
+*A* glucose &#183; *B* steroid &#183; *C* glucose &#183; *D* glucose   /   *E* fat/triglyceride &#183; *F* fatty acid &#183; *G* fatty acid
 
 === layout: one-panel
 
@@ -301,18 +302,18 @@ $$\frac{\text{\# of hydrophobic atoms}}{\text{\# of polar atoms}}=\frac{\text{\#
 
 @left
 
-- C~19~H~28~O~2~ — 9.5 C/(O+N)
-- C~12~H~22~O~11~ — 1.1 C/(O+N)
-- C~10~H~13~N~5~O~4~ — 1.1 C/(O+N)
-- C~44~H~84~NO~8~P — 4.9 C/(O+N)
-- C~11~H~12~N~2~O~2~ — 2.8 C/(O+N)
+- C~19~H~28~O~2~ - 9.5 C/(O+N)
+- C~12~H~22~O~11~ - 1.1 C/(O+N)
+- C~10~H~13~N~5~O~4~ - 1.1 C/(O+N)
+- C~44~H~84~NO~8~P - 4.9 C/(O+N)
+- C~11~H~12~N~2~O~2~ - 2.8 C/(O+N)
 
 @right
 
-- C~17~H~35~CO~2~H — 9.0 C/(O+N)
-- C~10~H~14~N~2~O~5~ — 1.4 C/(O+N)
-- C~55~H~98~O~6~ — 9.2 C/(O+N)
-- C~10~H~17~N~3~O~6~S — 1.1 C/(O+N)
+- C~17~H~35~CO~2~H - 9.0 C/(O+N)
+- C~10~H~14~N~2~O~5~ - 1.4 C/(O+N)
+- C~55~H~98~O~6~ - 9.2 C/(O+N)
+- C~10~H~17~N~3~O~6~S - 1.1 C/(O+N)
 
 @speaker-notes
 
@@ -324,18 +325,18 @@ Use C/(O+N) as a clue, not a definitive lipid test. Consider the molecule and it
 
 @left
 
-- [C~19~H~28~O~2~ — 9.5 C/(O+N) — likely lipid]{color=#D99116}
-- C~12~H~22~O~11~ — 1.1 C/(O+N)
-- C~10~H~13~N~5~O~4~ — 1.1 C/(O+N)
-- [C~44~H~84~NO~8~P — 4.9 C/(O+N) — likely lipid]{color=#D99116}
-- [C~11~H~12~N~2~O~2~ — 2.8 C/(O+N) — Not likely lipid]{color=blue}
+- [C~19~H~28~O~2~ - 9.5 C/(O+N) - likely lipid]{color=#D99116}
+- C~12~H~22~O~11~ - 1.1 C/(O+N)
+- C~10~H~13~N~5~O~4~ - 1.1 C/(O+N)
+- [C~44~H~84~NO~8~P - 4.9 C/(O+N) - likely lipid]{color=#D99116}
+- [C~11~H~12~N~2~O~2~ - 2.8 C/(O+N) - Not likely lipid]{color=blue}
 
 @right
 
-- [C~17~H~35~CO~2~H — 9.0 C/(O+N) — likely lipid]{color=#D99116}
-- C~10~H~14~N~2~O~5~ — 1.4 C/(O+N)
-- [C~55~H~98~O~6~ — 9.2 C/(O+N) — likely lipid]{color=#D99116}
-- C~10~H~17~N~3~O~6~S — 1.1 C/(O+N)
+- [C~17~H~35~CO~2~H - 9.0 C/(O+N) - likely lipid]{color=#D99116}
+- C~10~H~14~N~2~O~5~ - 1.4 C/(O+N)
+- [C~55~H~98~O~6~ - 9.2 C/(O+N) - likely lipid]{color=#D99116}
+- C~10~H~17~N~3~O~6~S - 1.1 C/(O+N)
 
 === layout: two-panels
 
@@ -343,18 +344,18 @@ Use C/(O+N) as a clue, not a definitive lipid test. Consider the molecule and it
 
 @left
 
-- [C~19~H~28~O~2~ — testosterone — lipid]{color=#D99116}
-- C~12~H~22~O~11~ — sucrose
-- C~10~H~13~N~5~O~4~ — adenosine
-- [C~44~H~84~NO~8~P — phosphatidylcholine — lipid]{color=#D99116}
-- [C~11~H~12~N~2~O~2~ — tryptophan — Not likely lipid]{color=blue}
+- [C~19~H~28~O~2~ - testosterone - lipid]{color=#D99116}
+- C~12~H~22~O~11~ - sucrose
+- C~10~H~13~N~5~O~4~ - adenosine
+- [C~44~H~84~NO~8~P - phosphatidylcholine - lipid]{color=#D99116}
+- [C~11~H~12~N~2~O~2~ - tryptophan - Not likely lipid]{color=blue}
 
 @right
 
-- [C~17~H~35~CO~2~H — stearic acid — lipid]{color=#D99116}
-- C~10~H~14~N~2~O~5~ — thymidine
-- [C~55~H~98~O~6~ — unsaturated fat triglyceride — lipid]{color=#D99116}
-- C~10~H~17~N~3~O~6~S — tri-peptide
+- [C~17~H~35~CO~2~H - stearic acid - lipid]{color=#D99116}
+- C~10~H~14~N~2~O~5~ - thymidine
+- [C~55~H~98~O~6~ - unsaturated fat triglyceride - lipid]{color=#D99116}
+- C~10~H~17~N~3~O~6~S - tri-peptide
 
 === layout: one-panel
 

@@ -5,6 +5,7 @@ D4-D9. This brief replaces the broader M1/M3 instructions. Current acceptance is
 [genetics_visual_renewal_progress.md](../reports/genetics_visual_renewal_progress.md).
 Scope cleanup is complete; creative review and final course exports remain pending. Canonical
 promotion is held during reassessment; historical handoffs do not establish creative acceptance.
+Use the [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Source and drawing contract
 

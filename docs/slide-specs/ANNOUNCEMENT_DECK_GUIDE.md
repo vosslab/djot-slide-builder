@@ -36,6 +36,8 @@ Keep this opening before the first section divider. For each weekly `lect##a` an
 run `source source_me.sh && python3 tools/pick_cool_day.py YYYY-MM-DD` with the lecture date.
 Reuse or save the selected slide under [../../shared/README.md](../../shared/README.md) and include
 it in the weekly master. Give it sourced trivia and a relevant image when available.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+that image.
 
 Choose a fun icebreaker question tangentially related
 to some aspect of the week's content. Check all earlier icebreakers in the same course and semester, including source decks

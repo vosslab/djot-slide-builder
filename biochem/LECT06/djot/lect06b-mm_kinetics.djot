@@ -1,16 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 6B*
+# Lecture 06B
 
-@body
+## Implications of Michaelis-Menten Kinetics
 
-- Implications of
-- Michaelis-Menten Kinetics
-- Chapters 7
-- Dr. Neil Voss
-- Thursday, March 11, 2027
+## Chapter 7
+
+## Dr. Neil Voss
+
+## March 11, 2027
 
 === layout: one-panel
 hidden: true
@@ -547,16 +547,16 @@ Ask students which plot holds K~M~ and why. Have them compare the x-intercepts a
 
 Fit the reciprocal data:
 
-- Slope = 0.0150 mL·min
-- Intercept = 0.0100 mL·min/M
+- Slope = 0.0150 mL&#183;min
+- Intercept = 0.0100 mL&#183;min/M
 
 Then:
 
 - V~max~ = 1 / 0.0100 = *100 M/mL/min*
-- K~M~ = 100 × 0.0150 = *1.5 M*
+- K~M~ = 100 &#215; 0.0150 = *1.5 M*
 
 {table-style=working}
-| 1/\[S\] (M^&#8722;1^) | 1/V~0~ (mL·min/M) |
+| 1/\[S\] (M^&#8722;1^) | 1/V~0~ (mL&#183;min/M) |
 | --- | --- |
 | 1.000 | 0.0250 |
 | 0.500 | 0.0175 |

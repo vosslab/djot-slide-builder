@@ -15,3 +15,4 @@ The text on the slide identifies the person or people pictured.
 | `marcus_davey_chop.jpg` | Marcus G. Davey in the CHOP artificial-womb research laboratory | [Children's Hospital of Philadelphia, 2017 project release](https://www.chop.edu/news/unique-womb-device-could-reduce-mortality-and-disability-extremely-premature-babies). The CHOP image filename and release identify Marcus Davey and the extra-uterine project; the research paper is [Partridge et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28440792/). |
 | `zilong_qiu.jpg` | Zilong Qiu speaking at the Shanghai Jiao Tong University School of Life Sciences and Biotechnology 2023 opening ceremony | [Shanghai Jiao Tong University news](https://news.sjtu.edu.cn/zhxw/20230830/187501.html). The university article identifies Qiu as the alumni representative. Photographer not credited. |
 
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

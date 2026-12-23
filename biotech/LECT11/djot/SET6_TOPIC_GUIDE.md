@@ -219,6 +219,8 @@ Raster paragraphs about agency roles were reconstructed as native text and table
 
 ## Figure provenance
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 - [assets/set6_sources/PROVENANCE.md](assets/set6_sources/PROVENANCE.md): 14 selected annual-source images, exact authored slides and original members.
 - [assets/set6_instructor/PROVENANCE.md](assets/set6_instructor/PROVENANCE.md): three instructor-selected prior-art/interface examples.
 - [assets/set6_drawings/PROVENANCE.md](assets/set6_drawings/PROVENANCE.md): 10 original SVG schematics, with live labels and native Djot captions.

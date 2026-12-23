@@ -13,6 +13,8 @@ follow the preceding slide. Preserve recognizable examples, visual explanations,
 methods, and references that students can use afterward.
 
 - Use a visual anchor: a figure, comparison, table, graph, cross, structure, or worked example.
+  Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when choosing or reviewing
+  figure artwork.
 - Ask before telling when prediction or interpretation gives students a reason to listen.
 - Keep a useful example recognizable through its question, explanation, rule, and application.
 - Introduce unfamiliar terms and notation before students need them.

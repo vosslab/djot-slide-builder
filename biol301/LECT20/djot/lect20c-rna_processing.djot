@@ -1,25 +1,24 @@
 color-theme: genetics
 
-=== layout: one-panel
-@replaceme
+=== layout: title-slide
 
-# *Lecture 20C*
+# Lecture 20C
+
+## RNA Processing, Part 1
+
+## Chapter 17
+
+## Dr. Neil Voss
+
+## April 8, 2027
+
+=== layout: one-panel
 
 @body
-
-- RNA processing
-- Chapter 17 (part 1)
-- Dr. Neil Voss
-- Thursday, April 8, 2027
 
 ![Slide image 1](assets/lect20c-rna_processing/image_001.png)
 
-=== layout: one-panel
-
-
-@body
-
-- Why go to the effort of making a mRNA?
+- Why go to the effort of making an mRNA?
 - Why not go from DNA to protein directly?
 
 === layout: one-panel

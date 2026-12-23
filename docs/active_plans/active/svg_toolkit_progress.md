@@ -4,6 +4,8 @@ This ledger tracks execution of [svg_toolkit_plan.md](svg_toolkit_plan.md). The 
 milestone after its implementation evidence, fresh specification review, fresh quality review, and
 applicable integration evidence are recorded here.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 | M | Owner role | Dependencies | Status | Evidence | Specification review | Quality review |
 | --- | --- | --- | --- | --- | --- | --- |
 | M1 | Build owner | None | DONE | Implementation complete; 13 focused include tests passed. | PASS | PASS |

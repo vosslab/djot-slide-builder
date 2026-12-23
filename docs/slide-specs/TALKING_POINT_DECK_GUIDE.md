@@ -61,6 +61,8 @@ or documented evidence they need to evaluate its claims.
 - Cite actual data, records, and artwork near their use. Date a changing policy, ruling, or statistic
   and name its jurisdiction or population. Keep a reproducible source trail for redrawn charts and
   extracted figures in the topic guide or asset provenance.
+  Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+  figures.
 
 In Set 7, the paired naloxone maps use the same numerator and different denominators. Students
 read what each map measures before comparing the patterns. See

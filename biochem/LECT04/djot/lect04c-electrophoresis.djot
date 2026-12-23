@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 4C*
+# Lecture 04C
 
-@body
+## Gel Electrophoresis
 
-- Gel Electrophoresis
-- Chapter 5
-- Dr. Neil Voss
-- Thursday, February 11, 2027
+## Chapter 5
+
+## Dr. Neil Voss
+
+## February 11, 2027
 
 === layout: one-panel
 
@@ -356,34 +357,54 @@ Native reconstruction needed: 16 positioned diagram labels.
 
 ![Slide image 30](assets/lect04c-electrophoresis/image_030.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# How Big Is the Protein in Lane 2?
 
-@body
+@left
 
-![Slide image 31](assets/lect04c-electrophoresis/image_031.jpg)
+![Kaleidoscope molecular-mass ladder beside Lane 1 color reference and the unknown Lane 2 band](assets/gel_worksheet/bpq_kaleidoscope.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+@right
 
-# *Kaleidoscope markers*
+Match the ladder to lane 1 by color and order.
 
-@body
+Find the two bands bracketing the sample. Estimate its mass in kDa, then compare with a partner.
 
-- mixture of 10 multicolor recombinant proteins (10&#8211;250 kD)
+=> appear
 
-![Slide image 32](assets/lect04c-electrophoresis/image_032.png)
+About 32 kDa. The band is between 37 and 25 kDa, closer to 37.
 
-![Slide image 33](assets/lect04c-electrophoresis/image_033.png)
+@citation
 
-=== layout: one-panel
-@replaceme
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+@speaker-notes
 
-@body
+Key: 31.834 &#177; 3.183 kDa from the logarithmic ladder relation. The Ladder card and gel use different vertical scales, so students should match the bands by color and order in Lane 1, then compare Lane 2's band position within the gel. Give solo estimate time, ask students to compare with a peer, repoll, and debrief why a value near 32 kDa lies between 37 and 25 kDa and closer to 37.
+=== layout: two-panels
 
-![Slide image 34](assets/lect04c-electrophoresis/image_034.jpg)
+# Kaleidoscope Markers: 10&#8211;250 kDa
+
+@left
+
+![Ten colored protein bands in the Kaleidoscope molecular-mass ladder](assets/lect04c-electrophoresis/image_032.png)
+
+@right
+
+![The ten molecular-mass labels for the Kaleidoscope ladder](assets/lect04c-electrophoresis/image_033.png)
+
+=== layout: two-panels
+
+# Read the Calibration Plot
+
+@left
+
+![Calibration plot of log molecular mass against relative migration, with an unknown protein read from the fitted line](assets/lect04c-electrophoresis/image_034.jpg)
+
+@right
+
+Log(mass) decreases approximately linearly as migration increases. Use the fitted line to estimate an unknown protein's mass.
 
 === layout: one-panel
 
@@ -942,76 +963,103 @@ Check the plotted positions against both measurements: pI determines horizontal 
 
 === layout: two-panels
 
-# *Identify the Proteins*
+# Which Spot Is GFP?
 
 @left
 
-![Unlabeled two-dimensional gel with four spots labeled A through D](assets/gel_worksheet/identify.drawn.svg)
+![Two-dimensional gel with six lettered protein spots separated by isoelectric focusing and SDS-PAGE](assets/gel_worksheet/bpq_six_spots.drawn.svg)
 
 @right
 
 {table-style=standard}
 | Protein | pI | MW (kDa) |
 | --- | --- | --- |
-| Lysozyme | 11.0 | 13.9 |
-| Myoglobin | 7.0 | 16.9 |
-| Chymotrypsin | 9.5 | 22.0 |
-| Albumin | 4.9 | 68.5 |
+| Cytochrome c | 10.2 | 13 |
+| Elastase II | 8.5 | 26.5 |
+| GFP | 6.2 | 28 |
+| Lipase | 4.7 | 40 |
+| PK | 6.2 | 60 |
+| Xylosidase | 4.2 | 100 |
 
-- Which protein is each spot, A through D? Explain how both coordinates support each identification.
+Use both axes.
+
+=> appear
+
+D. Below B at the same pI.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @speaker-notes
 
-Key: A = Albumin, B = Myoglobin, C = Chymotrypsin, D = Lysozyme. Have students justify each answer using its pI and mass, then connect the horizontal and vertical separations to the two dimensions of the gel.
-
-=== layout: section
-
-# So, what are the differences between nucleic acid and protein gels?
-
+Key: D is GFP (pI 6.2, 28 kDa). B is PK (pyruvate kinase); it has the same pI (6.2) but a larger mass (60 kDa), so it is higher on the gel. The first dimension separates by pI horizontally; the SDS-PAGE dimension separates by mass vertically, with lower-mass proteins migrating farther down. Other references: A Xylosidase, 4.2, 100 kDa; C Lipase, 4.7, 40 kDa; E Elastase II, 8.5, 26.5 kDa; F Cytochrome c, 10.2, 13 kDa.
 === layout: two-panels
 
-# *Main Differences*
+# Compare Protein and DNA Gels
 
 @left
 
-- Nucleic Acid
-  - Agarose/PAGE
-  - No pre-load
-  - Stain\: GelRed EtBr SYBR
-  - Visualize\: UV
+Classify each item as used for protein SDS-PAGE, agarose DNA gels, or both. Decide with a partner before the reveal.
+
+- Coomassie blue
+- GelRed
+- Electric field
 
 @right
 
-- Protein
-  - PAGE only
-  - SDS/DTT/BME/95&#176;C
-  - Stain\: Coomassie blue
-  - Visualize\: Eyes
+=> appear
+
+- *Protein SDS-PAGE:* Coomassie blue
+- *Agarose DNA gels:* GelRed
+- *Both:* Electric field
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Key: Coomassie blue stains proteins; GelRed stains nucleic acids; both gel systems use an electric field to move charged molecules through a gel. Have pairs commit to all three classifications, then repoll and debrief.
+=== layout: two-panels
+
+# Main Differences in These Gel Examples
+
+@left
+
+- Agarose DNA gel
+  - Mix DNA with loading dye.
+  - Stain with GelRed.
+  - Visualize with UV light.
+
+@right
+
+- Protein PAGE example
+  - Prepare with SDS, DTT or &beta;-mercaptoethanol, and heat.
+  - Stain with Coomassie blue.
+  - Inspect in visible light.
 
 === layout: four-panels
-@replaceme
 
-# *Nucleic acids vs. Protein*
+# Nucleic Acid and Protein Gel Examples
 
 @top-left
 
-- Agarose or Acrylamide
-- EtBr or GelRed for staining
-- Requires UV light
+- This nucleic-acid example uses agarose.
+- GelRed staining is visualized with UV light.
 
 @top-right
 
-- Acrylamide only
-- add SDS and DTT/BME to denature
-- Coomassie blue or silver stain
+- This protein example uses acrylamide PAGE.
+- SDS and DTT or &beta;-mercaptoethanol denature proteins; Coomassie blue reveals bands.
 
 @bottom-left
 
-![Slide image 77](assets/lect04c-electrophoresis/image_077.png)
+![Protein PAGE apparatus used to separate protein samples](assets/lect04c-electrophoresis/image_077.png)
 
 @bottom-right
 
-![Slide image 76](assets/lect04c-electrophoresis/image_076.png)
+![Agarose gel electrophoresis apparatus used to separate DNA samples](assets/lect04c-electrophoresis/image_076.png)
 
 === layout: section
 @replaceme

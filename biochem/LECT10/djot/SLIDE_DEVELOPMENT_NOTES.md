@@ -1,12 +1,14 @@
 # Lecture 10 source and artwork notes
 
+Use the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when updating slide artwork.
+
 ## `lect10b-lipids_1-fatty_acids.djot`
 
-- Slides 24–26: repeated `image_010.svg` → `butyric_acid.drawn.svg`; repeated `image_013.png` →
+- Slides 24-26: repeated `image_010.svg` -> `butyric_acid.drawn.svg`; repeated `image_013.png` ->
   `butyrate.drawn.svg`. Acid/pH and pKa reveal placements and text remain. Slide 36:
-  `image_021.png` → `stearate_trans_cis_oleate.drawn.svg`.
+  `image_021.png` -> `stearate_trans_cis_oleate.drawn.svg`.
 - Preserve the acid/base exercise's original A/B order
-  and pair each prompt with its corresponding reveal; the repeated images on slides 24–26 remain in
+  and pair each prompt with its corresponding reveal; the repeated images on slides 24-26 remain in
   source order. The exact structures are butanoic acid `CCCC(=O)O`, butyrate
   `CCCC(=O)[O-]`, saturated stearate `CCCCCCCCCCCCCCCCCC(=O)[O-]`, trans-oleate `CCCCCCCC/C=C/CCCCCCCC(=O)[O-]`, and
   cis-oleate `CCCCCCCC/C=C\CCCCCCCC(=O)[O-]`. Each C18 structure has 18 carbons; trans is straight and cis
@@ -14,17 +16,17 @@
 
 ## `lect10c-lipids_2-phospholipids.djot`
 
-- Slide 5: `image_003.jpg` → `fatty_acid_packing.drawn.svg`; five saturated chains are compared with eight
+- Slide 5: `image_003.jpg` -> `fatty_acid_packing.drawn.svg`; five saturated chains are compared with eight
   mixed chains (five saturated, three cis-unsaturated), with highlighted double bonds, varied
   mixed-tail ends, and no crossing paths.
-- Slide 17: `image_013.png` → `stearate_trans_cis_oleate.drawn.svg`.
-  Slide 20: `image_014.png` → `glycerol_numbered.drawn.svg`; `image_015.png` → `butyrate.drawn.svg`.
-  Slide 37: `image_025.jpg` → `glycerophospholipid_components.drawn.svg`. Slide 38: `image_026.jpg` →
+- Slide 17: `image_013.png` -> `stearate_trans_cis_oleate.drawn.svg`.
+  Slide 20: `image_014.png` -> `glycerol_numbered.drawn.svg`; `image_015.png` -> `butyrate.drawn.svg`.
+  Slide 37: `image_025.jpg` -> `glycerophospholipid_components.drawn.svg`. Slide 38: `image_026.jpg` ->
   `phospholipid_shorthand.drawn.svg`.
 - Glycerol uses `OCC(O)CO`; carbon numbering stays in original
-  C1–C2–C3 order, and OH labels remain red. The component figure retains green fatty-acid blocks,
+  C1-C2-C3 order, and OH labels remain red. The component figure retains green fatty-acid blocks,
   gray glycerol, and pink phosphate/alcohol blocks. The shorthand keeps two green curved tails and
-  one pink polar head; “Shorthand depiction” remains editable Djot text. Source credits are in SVG
+  one pink polar head; "Shorthand depiction" remains editable Djot text. Source credits are in SVG
   descriptions and course source materials.
 
 ## Reproduction
@@ -52,4 +54,4 @@ values are `viewBox="216.159 249.256 163.701 87.798"`, `width="163.701"`, and `h
 are in its adjacent SVG root. Keep raw renders in `_temp/`; do not overwrite the shipped
 source. Original image assets remain alongside replacements.
 
-Stable importer reports: [10B](assets/lect10b-lipids_1-fatty_acids/import_report.json) and [10C](assets/lect10c-lipids_2-phospholipids/import_report.json).
+Stable import records: `assets/lect10b-lipids_1-fatty_acids/import_report.json` and `assets/lect10c-lipids_2-phospholipids/import_report.json`.

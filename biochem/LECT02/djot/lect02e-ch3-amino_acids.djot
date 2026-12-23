@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 2E*
+# Lecture 02E
 
-@body
+## Amino Acids
 
-- Amino Acids
-- Chapter 3
-- Dr. Neil Voss
-- Thursday, January 28, 2027
+## Chapter 3
+
+## Dr. Neil Voss
+
+## January 28, 2027
 
 === layout: section
 
@@ -657,9 +658,9 @@ Match aspartic acid, asparagine, and aspartate to the three positions by compari
 
 @bottom-right
 
-- Top left: [asparagine]{color=red} — side-chain amide (–CONH₂)
-- Top right: [aspartic acid]{color=purple} — side-chain carboxylic acid (–COOH)
-- Bottom left: [aspartate]{color=green} — side-chain carboxylate (–COO⁻)
+- Top left: [asparagine]{color=red} - side-chain amide (-CONH&#x2082;)
+- Top right: [aspartic acid]{color=purple} - side-chain carboxylic acid (-COOH)
+- Bottom left: [aspartate]{color=green} - side-chain carboxylate (-COO&#8315;)
 
 === layout: multiple-choice
 

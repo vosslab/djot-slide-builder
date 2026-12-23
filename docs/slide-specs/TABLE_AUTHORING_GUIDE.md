@@ -43,7 +43,9 @@ Impress edits do not flow back into Djot.
 Use native pipe tables for ordinary data, calculations, and comparisons that should stay editable
 in Impress. Keep image-rich tables and diagram-like compositions as SVG artwork when pictures and
 spatial design carry the teaching point. See [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md) for that workflow;
-SVG artwork is outside the native table styling system.
+SVG artwork is outside the native table styling system. Use the
+[image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when choosing or replacing that
+artwork.
 
 ## Choose a teaching treatment
 

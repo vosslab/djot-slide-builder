@@ -5,6 +5,8 @@ reference for clear, elongated sister chromatids, smooth shoulders, and a common
 centromere belt. Its artwork stays unchanged. Different chromosome types retain their lengths;
 genuinely short chromosomes and acrocentric short arms are intentional.
 
+The shared image review checklist is in [IMAGE_REPLACEMENT_CHECKLIST.md](../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The survey uses rendered SVGs and source metadata to distinguish sister chromatids from
 homologs, individual crossover strands, and separated products. Connecting every nearby rod
 would misrepresent several figures.

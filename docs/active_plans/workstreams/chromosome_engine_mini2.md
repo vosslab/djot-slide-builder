@@ -2,6 +2,7 @@
 
 The ten figures, deck, and native exports passed initial acceptance against the approved
 [chromosome_engine_mini2_plan.md](../chromosome_engine_mini2_plan.md).
+Use the [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Current revision
 

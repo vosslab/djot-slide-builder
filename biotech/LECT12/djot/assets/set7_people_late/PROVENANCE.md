@@ -13,3 +13,5 @@ the subject, photographer and context. The files are presentation-size JPEGs.
 | `lacks_family.jpg` | Members of Henrietta Lacks's family at a Virginia historical marker honoring her in 2011. | Lacks family/Virginia Department of Historic Resources, reproduced in Hudson and Collins. [Nature](https://doi.org/10.1038/500141a) and [copy with photo caption on p. 2](https://med.stanford.edu/content/dam/sm/cirge/documents/activities/journalclubs/Hudson%20and%20Collins%202013.pdf) |
 | `frances_kelsey.jpg` | Frances Oldham Kelsey receiving the President's Award for Distinguished Federal Civilian Service from John F. Kennedy in 1962. | U.S. Food and Drug Administration. [FDA History photo record](https://commons.wikimedia.org/wiki/File:FDA_History_-_Dr._Kelsey_and_John_F._Kennedy.jpg) |
 | `erick_turner.jpg` | Erick H. Turner, lead author of the antidepressant publication study. | Oregon Health & Science University. [OHSU portrait and caption](https://news.ohsu.edu/2026/07/20/accolades-awards-honors-and-appointments-july-6926159) |
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

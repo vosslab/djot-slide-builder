@@ -138,6 +138,7 @@ foreground elements. All 40 images were verified in the rebuilt 406-page PDF. Th
 drawing recipes in this lecture use the
 [shared normalizer](../../../docs/slide-specs/SVG_DIAGRAMS.md#normalize-a-drawn-svg)
 when regenerating their assets.
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 
 ## Earlier November 19 classroom edition
 

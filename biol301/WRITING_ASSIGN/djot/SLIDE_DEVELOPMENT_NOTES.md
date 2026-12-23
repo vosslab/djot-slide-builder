@@ -87,6 +87,8 @@ document supports each claim about a paper. These newer prompts were written for
 
 ## Original classroom visuals
 
+Use the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when updating slide artwork.
+
 The JPEG and PNG copies stay local. Repeated images can share one file. The legacy metafiles
 and one GIF were converted to PNG.
 

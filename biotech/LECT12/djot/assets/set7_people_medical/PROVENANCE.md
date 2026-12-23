@@ -11,3 +11,5 @@ The linked publisher pages identify the people and provide the captions used on 
 | `nenad_sestan.jpg` | Nenad Sestan, Yale neuroscientist and BrainEx lead author | [Yale Wu Tsai Institute profile](https://wti.yale.edu/profile/nenad-sestan). Yale University portrait. |
 
 Each use is tied to the identified person's published research or documented clinical case.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

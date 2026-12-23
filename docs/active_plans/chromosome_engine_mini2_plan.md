@@ -5,6 +5,7 @@
 Create a ten-slide prototype for reviewing chromosome engine figures in native ODP and PDF. Use
 the first [chromosome_engine_mini.djot](../../prototype/chromosome_engine_mini.djot) deck as the
 layout precedent, with one figure and a native caption on each slide.
+Use the [image replacement checklist](../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Design philosophy
 

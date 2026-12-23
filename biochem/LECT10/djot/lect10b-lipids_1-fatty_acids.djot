@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 10B*
+# Lecture 10B
 
-@body
+## Lipids 1
 
-- Lipids 1
-- Chapter 11
-- Dr. Neil Voss
-- Thursday, April 15, 2027
+## Chapter 11
+
+## Dr. Neil Voss
+
+## April 15, 2027
 
 === layout: one-panel
 hidden: true
@@ -713,8 +714,8 @@ hidden: true
 
 @left
 
-- Find all methyl-end (ω) double-bond positions in DHA.
-- DHA has 22 carbons and 6 double bonds: 22:6, all-cis Δ4,7,10,13,16,19.
+- Find all methyl-end (&omega;) double-bond positions in DHA.
+- DHA has 22 carbons and 6 double bonds: 22:6, all-cis &Delta;4,7,10,13,16,19.
 
 @right
 
@@ -722,7 +723,7 @@ hidden: true
 
 @speaker-notes
 
-DHA formula: C~21~H~31~CO~2~H. Molecular weight: 328.49 Da; melting point: −44°C. DHA is a major structural component of the brain, cerebral cortex, skin, and retina.
+DHA formula: C~21~H~31~CO~2~H. Molecular weight: 328.49 Da; melting point: -44&#176;C. DHA is a major structural component of the brain, cerebral cortex, skin, and retina.
 
 === layout: two-panels
 
@@ -730,10 +731,10 @@ DHA formula: C~21~H~31~CO~2~H. Molecular weight: 328.49 Da; melting point: −44
 
 @left
 
-- The last double bond is at Δ19 in a 22-carbon chain.
-- Calculate the methyl-end position: 22 − 19 = 3.
+- The last double bond is at &Delta;19 in a 22-carbon chain.
+- Calculate the methyl-end position: 22 - 19 = 3.
 - The remaining positions are 3 + 3n: 3, 6, 9, 12, 15, 18.
-- Therefore, DHA is an ω-3 fatty acid.
+- Therefore, DHA is an &omega;-3 fatty acid.
 
 @right
 

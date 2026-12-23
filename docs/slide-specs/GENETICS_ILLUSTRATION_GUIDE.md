@@ -9,6 +9,8 @@ Follow [COLOR_GUIDE.md](COLOR_GUIDE.md), [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md) 
 [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md). Current instructor direction takes precedence. The
 [genetics_illustration_reassessment.md](../active_plans/reports/genetics_illustration_reassessment.md)
 records the renewal's scope and source-preservation boundaries.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+genetics figures.
 
 ## Three working examples
 

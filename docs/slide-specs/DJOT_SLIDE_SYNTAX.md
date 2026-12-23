@@ -264,6 +264,9 @@ carries meaning. One panel is a strong candidate, not a universal replacement fo
 Review embedded figure labels as well as the overall fit. If readability bounds cannot be met,
 use `@replaceme` and recommend splitting; preserve the original prose and unresolved source facts.
 
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when a slide needs replacement
+artwork.
+
 ## Slides needing replacement
 
 Put an exact, unindented `@replaceme` line after the layout directive, before headings, notes,

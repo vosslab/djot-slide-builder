@@ -11,3 +11,5 @@ for the classroom deck. Captions identify the person and the source.
 
 The Gelsinger photograph shows him at the Rocky statue in Philadelphia. It is a family image,
 not a photograph from the trial.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

@@ -22,3 +22,5 @@ and slide contribution; no external asset is claimed as a new repository work.
 
 The copied `crispr_guide_2025.jpg` proved to be a water-droplet photograph during rendered
 review. It was removed and replaced by the actual Cas9/guide diagram from the instructor ODP.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

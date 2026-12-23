@@ -12,3 +12,5 @@
   The plot shows medians and the 25th and 75th percentiles.
 - The headache example uses invented counts to practice reading an advertisement. The
   Fall 2022 Set 7 slide on drug pricing and advertising (p. 32) inspired this pair.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

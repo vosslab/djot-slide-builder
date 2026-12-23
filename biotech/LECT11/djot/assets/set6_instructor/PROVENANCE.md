@@ -17,3 +17,5 @@ replaced by native explanations and the agency responsibility comparison.
 The original prior-art cartoon (300 x 350) and one-click interface (186 x 135) remain
 unchanged image files. Their captions are now native text in regular two-panel slides,
 reducing enlargement of these small legacy rasters. Copyright marks are retained.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 4E*
+# Lecture 04E
 
-@body
+## Centrifugation
 
-- Centrifugation
-- Chapter 5
-- Dr. Neil Voss
-- Thursday, February 11, 2027
+## Chapter 5
+
+## Dr. Neil Voss
+
+## February 11, 2027
 
 === layout: section
 
@@ -147,7 +148,11 @@ color-theme: biochemistry
 
 @body
 
-![A pipette layers a protein sample over a sucrose gradient in an open tube](assets/lect04e-centrifugation/lect04e-gradient-loading.drawn.svg)
+![A Servier micropipette layers a protein sample over a sucrose gradient in an open tube](assets/lect04e-centrifugation/gradient-loading-servier.svg)
+
+@citation
+
+Micropipette adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 

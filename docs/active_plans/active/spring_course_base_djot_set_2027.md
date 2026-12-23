@@ -99,19 +99,20 @@ Biochemistry. The course reviews record inventory counts and validation evidence
 and 12 Biochemistry announcement skeletons are present with meeting dates. Their agenda lines name
 these four class meetings:
 
-- BIOL 301-20A — Tuesday, 11:00–11:50 a.m., SCH 612.
-- BIOL 301-20A — Thursday, 9:30–10:45 a.m., SCH 612.
-- BIOL 301-20A — Thursday, 11:00–11:50 a.m., SCH 612.
-- BCHM 355-20 and BCHM 455-20 — Thursday, 2:00–4:30 p.m., SCH 612.
+- BIOL 301-20A - Tuesday, 11:00-11:50 a.m., SCH 612.
+- BIOL 301-20A - Thursday, 9:30-10:45 a.m., SCH 612.
+- BIOL 301-20A - Thursday, 11:00-11:50 a.m., SCH 612.
+- BCHM 355-20 and BCHM 455-20 - Thursday, 2:00-4:30 p.m., SCH 612.
 
 Lecture-topic mapping and slide-by-slide classroom conversion remain out of scope.
 
 ## Execution and verification
 
 Final native lint and per-folder capacity commands, outcomes, and diagnostics are recorded in the
-[execution ledger](../workstreams/spring_course_base_djot_set_2027_ledger.md#final-verification).
+[working validation section of the execution ledger](../workstreams/spring_course_base_djot_set_2027_ledger.md#final-verification).
 These are capacity findings, not failed source lint.
 
-The manager ran two serial `--format all` build loops with elevated execution for LibreOffice-capable
-builds. The explicit inputs and invocations are recorded in the ledger. Nine restored decks total
-are review artifacts; neither build nor structural checks establish classroom readiness.
+The manager ran the biochemistry build and BIOL 301 folder builds serially with elevated execution
+for LibreOffice-capable builds. The explicit inputs and invocations are recorded in the ledger. The
+earlier nine-deck recovery samples are a historical checkpoint; current verification covers all 150
+ODP/PDF pairs. Neither build nor structural checks establish classroom readiness.

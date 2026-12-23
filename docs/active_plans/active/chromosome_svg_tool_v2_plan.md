@@ -15,6 +15,8 @@ bounded experiments, and their acceptance criteria, rather than prescribing a br
 The user has authorized continuation through internal review and implementation; another human
 permission cycle is not a dependency.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Objectives
 
 - Show source-authored variable-width named bands with usable address geometry and provenance.

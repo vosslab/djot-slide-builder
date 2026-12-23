@@ -6,27 +6,42 @@ slide-builder repository root. Companion repositories are under `$HOME/nsh`.
 
 ## Choose a tool
 
+For figure replacement and source matching, see
+[IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md).
+
 | Need | Tool | Best output |
 | --- | --- | --- |
 | Molecules, reactions, Fischer/Haworth projections | Ferrum Chemical Forge | CDML plus finished SVG |
 | Protein from PDB/mmCIF coordinates | goodsell-oxillustrate-rs | WebP with scene JSON |
 | A protein motion aid | protein-structure-animator | Animated WebP plus inputs and command |
 | Enzymes, cells, membranes, and teaching schematics | svg-creative-tools | SVG recipe plus `.drawn.svg` |
+| A fixed BPQ item with its prompt, data, choices, figure, and key | `~/nsh/PROBLEMS/biology-problems/problems/biochemistry-problems/electrophoresis/` | One preserved question variant, such as LECT04C |
+| Servier biology icons | `OTHER_REPOS/bioicons/static/icons/cc-by-3.0/` | Normalize locally and credit the source, such as LECT04E |
+
+Use plain `.svg` for licensed third-party artwork adapted locally, `.drawn.svg` for original
+vector artwork, and `.image.svg` when the SVG embeds raster artwork.
 
 ## Ferrum chemistry and sugars
 
-Ferrum draws explicit structures and reactions. Its `convert` command accepts SMILES and writes
-CDML. `coords` lays out the structure and `render` creates SVG. The command below was exercised with
-ethanol. Ferrum does not overwrite an existing output, so make a fresh scratch directory for each
-run.
+Ferrum draws explicit structures and reactions. The default executable is
+`$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum`. Its `convert` route accepts declared
+molecular-interchange formats, while `coords` lays out a CDML document and `render` exports it. The
+standalone `haworth` command is narrower. It renders one supported closed direct-glycosidic Haworth
+structural SMILES as SVG. It does not generate a general set of monosaccharides. Ferrum does not
+overwrite an existing output, so make a fresh scratch directory for each run.
+
+Only when creating new chemistry, if the default executable is absent, follow the installation
+requirements in `$HOME/nsh/RUST/ferrum-chemical-forge/docs/INSTALL.md`, run `./build.sh` from that
+repository root, and verify `build/bin/ferrum --version`. Alternatively, set `FERRUM` to an
+existing working executable.
+
+This ethanol example converts SMILES to CDML, lays out the molecule, and renders SVG:
 
 ```sh
 mkdir -p _temp
 out="$(mktemp -d "$PWD/_temp/ferrum.XXXXXX")"
 F="${FERRUM:-$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum}"
-# Build in the Ferrum repository with ./build.sh, or set FERRUM to its built binary.
-printf 'CCO\n' > "$out/ethanol.smi"
-"$F" convert "$out/ethanol.smi" --to cdml -o "$out/ethanol.cdml"
+printf 'CCO\n' | "$F" convert - --from smiles --to cdml -o "$out/ethanol.cdml"
 "$F" coords "$out/ethanol.cdml" -o "$out/ethanol.coords.cdml"
 "$F" render "$out/ethanol.coords.cdml" -o "$out/ethanol.svg"
 ```
@@ -39,25 +54,27 @@ for them. If teaching oxygen fate, trace each oxygen from a stated reactant to p
 that path consistently. Color emphasis alone does not establish atom identity. Verify charges,
 protonation, stereochemistry, and labels against a trusted source before using the scheme.
 
-Sugar drawing support is bounded. Ferrum's `haworth` route is for two closed sugar rings connected
-by a glycosidic bridge, not a general monosaccharide generator. The external
-`data/sugar_codes.yaml` lists 106 codes, but it does not enumerate every stereoisomer. The Biology
-Problems question-set script at
-`~/nsh/PROBLEMS/biology-problems/problems/biochemistry-problems/carbs/make_all_carbs.sh`
-uses sugarlib. PGML generation is separate. Check each output by hand: D/L, ring size, anomer,
-every OH direction, charges, and the stated answer must agree.
+Biology Problems uses `~/nsh/PROBLEMS/biology-problems/data/sugar_codes.yml` through `sugarlib`
+when an item needs a code-selected sugar. The codes are question-library input, not a complete
+stereoisomer catalog. `carbs/make_all_carbs.sh` runs that repository's scripts to create Blackboard
+question sets. Those outputs use the Blackboard format. The separate `.pgml` sources own their
+WebWork prompt and answer logic. Ferrum also contains `data/sugar_codes.yaml`, but its current CLI
+source does not consume that file for exercise generation. Use Ferrum for supported drawing and document work, and
+check each drawn or generated answer by hand for D/L, ring size, anomer, every OH direction,
+charges, and agreement with the stated key.
 
-For the water-properties quick question in LECT02, render its checked-in CDML directly; it is
-already laid out, so do not run `coords`:
+For the water-properties quick question in LECT02, render its checked-in CDML directly. It is
+already laid out, so do not run `coords`. A fresh output directory makes the example rerunnable
+because Ferrum preserves existing files:
 
 ```sh
 mkdir -p _temp/active_spring/recipe_checks
+out="$(mktemp -d "$PWD/_temp/active_spring/recipe_checks/ferrum-water.XXXXXX")"
 F="${FERRUM:-$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum}"
 "$F" render biochem/LECT02/djot/assets/lect02b-ch2-water/quick_question.cdml \
-  -o _temp/active_spring/recipe_checks/quick_question.svg
+  -o "$out/quick_question.svg"
 rsvg-convert --width 900 --background-color white \
-  --output _temp/active_spring/recipe_checks/quick_question.png \
-  _temp/active_spring/recipe_checks/quick_question.svg
+  --output "$out/quick_question.png" "$out/quick_question.svg"
 ```
 
 The glucose Fischer drawing in LECT08B is also a ready-to-use, composed SVG. Its exact-byte copies
@@ -133,8 +150,8 @@ or a folding cycle. From the slide-builder root, the documented command is:
 ```
 
 Downloading the input requires network access if the file is absent.
-This writes 500 unique 640 × 640 frames at 25 fps (40 ms each) for a 20-second turn, preserving
-the native coordinates. FFmpeg must include `libwebp_anim`; the recipe encodes a lossy animation
+This writes 500 unique 640 x 640 frames at 25 fps (40 ms each) for a 20-second turn, preserving
+the native coordinates. FFmpeg must include `libwebp_anim`. The recipe encodes a lossy animation
 with quality 82 and an infinite loop. It writes frames and
 `output/biochem_groel/animation.webp`. Copy the reviewed animation to the lecture asset path in
 the [LECT03 notes](../../biochem/LECT03/djot/SLIDE_DEVELOPMENT_NOTES.md). In the current course
@@ -145,9 +162,12 @@ represent.
 
 ## Biology teaching diagrams
 
-Use `svg-creative-tools` for conceptual figures such as enzyme fit, cells, or membranes. Its
-components and complete recipes live in `$HOME/nsh/svg-creative-tools`. From this repository root,
-the shipped Lecture 05 enzyme-fit recipe can be regenerated and previewed with:
+Use `svg-creative-tools` for original conceptual figures such as enzyme fit, cells, or membranes.
+For example, the Lecture 05 lock-key and induced-fit drawings are original vector teaching figures
+with a source recipe. The Lecture 04 Servier beaker figures are local adaptations of licensed icons
+and keep their visible credit. Components and complete recipes live in
+`$HOME/nsh/svg-creative-tools`. From this repository root, regenerate and preview the enzyme-fit
+example with:
 
 ```sh
 mkdir -p _temp
@@ -179,9 +199,9 @@ tools="$HOME/nsh/svg-creative-tools"
   python3 -B -m illustrations.biochem.kinetics_choices.recipe --output-dir "$out/kinetics")
 ```
 
-The gel worksheet writes `blank.drawn.svg`, `solution.drawn.svg`, and `identify.drawn.svg`;
-the staged six-protein worksheet writes `six_15.drawn.svg` through `six_26.drawn.svg`; and the
-kinetics choices write `three_plots.drawn.svg`. Preview a selected state with:
+The gel worksheet writes `blank.drawn.svg`, `solution.drawn.svg`, and `identify.drawn.svg`.
+The staged six-protein worksheet writes `six_15.drawn.svg` through `six_26.drawn.svg`.
+Kinetics choices write `three_plots.drawn.svg`. Preview a selected state with:
 
 ```sh
 rsvg-convert --width 900 --background-color white \
@@ -190,12 +210,39 @@ rsvg-convert --width 900 --background-color white \
 ```
 
 The gel figures map each protein's pI to the horizontal pH scale and molecular mass to the
-vertical logarithmic scale. Stage the clues first, then reveal the scale and protein identities;
-this lets students predict each spot from pI and mass before seeing the answer. The kinetics
-figures present three Lineweaver–Burk choices for students to interpret. The SVG artwork is
-generated from Python recipes; the surrounding slide text and the exported ODP remain editable.
+vertical logarithmic scale. Stage the clues first, then reveal the scale and protein identities.
+This lets students predict each spot from pI and mass before seeing the answer. The kinetics
+figures present three Lineweaver-Burk choices for students to interpret. The SVG artwork is
+generated from Python recipes. The surrounding slide text and the exported ODP remain editable.
+
+For BPQ-derived work, locate the matching source question before reusing its art. In Lecture 04,
+C98 asks which spot is GFP, while the B/D/E error-correction activity in
+[`biochem/LECT04/gel_activity.md`](../../biochem/LECT04/gel_activity.md) reuses the same fixed
+16-by-16 grid with a different prompt. That file includes both student and instructor sections.
+Keep each prompt, data table, labels, figure, and key together. The close 28 and 26.5 kDa values
+share a mass row, so use the actual grid binning when checking D and E. The separate
+[student-safe practice source](../../prototype/bpq_gel_practice.djot) includes the GFP question but
+keeps solutions off its pages. Compare its content with the instructor-reveal slides in
+[`lect04c-electrophoresis.djot`](../../biochem/LECT04/djot/lect04c-electrophoresis.djot) before
+reusing either version. Do not recompute a smoother position from raw masses.
+
+Lecture 04 C38 is a separate example. It fixes seed 9 for the Kaleidoscope ladder item and records
+CRC16 `3316_b16b` in the SVG metadata. Keep its ladder reference, unknown band, question values,
+answer, and seed together. When a BPQ script produces a different randomized variant, update all
+of those parts as one item. Reuse the exact source and variant when they fit the lesson. Redraw only
+when the needed projection, labels, or classroom size require a change, then compare the image and
+key against the BPQ source again.
+
+For the six-spot activity, students first write individual labels for B, D, and E, then compare
+their pI and mass reasoning with a peer and revise. Keep the student sheet answer-free. Put the key
+and misconception feedback in the instructor-only notes section of
+[`biochem/LECT04/gel_activity.md`](../../biochem/LECT04/gel_activity.md). For either source-derived
+figure, inspect the polarity and scale before placement. Here higher pI is to the right, larger
+molecular mass is higher, and close masses may share a discrete row.
 
 ## Place and review artwork
+
+### Static artwork
 
 Embed an accepted vector with a relative Djot path and useful alt text, for example in
 `lect05b-enzymes.djot`:
@@ -211,14 +258,20 @@ An image can be static while slide text remains editable. Only the ODP itself mu
 
 Check scientific evidence and the final crop at classroom size. Build the ODP and its PDF, then
 inspect both, including a static PDF view of any animated asset. Keep generated previews and
-intermediates in `_temp/`; do not promote scratch renders as finished artwork. Follow the
+intermediates in `_temp/`. Follow the
 [slide authoring guide](AUTHORING_GUIDE.md), [raster image guide](RASTER_IMAGE_GUIDE.md), and
 [slide conversion checklist](../SLIDE_CONVERSION_CHECKLIST.md) for placement and output review.
 
+### Reaction motion trials
+
 For reaction motion examples, see the standalone
 [hemiacetal and enolase prototype](../../prototype/biochem_reaction_motion.djot), its
-[offline HTML trial](../../output/biochem_reaction_motion.html), and the
-[animated WebP folder](../../output/biochem_animated_webp/). These are optional classroom trials.
+offline HTML trial at `../../output/biochem_reaction_motion.html` and the animated WebP folder at
+`../../output/biochem_animated_webp/`. These are optional classroom trials. A preceding still with
+both structures and changed bonds highlighted gives students time to predict and compare the net
+change before watching motion. Use animation when motion clarifies bond changes or the approach to
+equilibrium.
+
 The optional 11-second standalone [G6P equilibrium animation](../../prototype/assets/biochem_reaction_motion/g6p_equilibrium.animated.webp)
 is published for 05C Sample Question 2. It plots G6P formation from 0.20 M G1P, keeping the total
 G1P plus G6P at 0.20 M. The slide's equilibrium values, 0.19 M G6P and 0.01 M G1P, give a
@@ -226,15 +279,32 @@ G1P plus G6P at 0.20 M. The slide's equilibrium values, 0.19 M G6P and 0.01 M G1
 approaches to the same equilibrium. They are not measured kinetics, and the animation is not
 automatically included in classroom slides.
 
-A still with simultaneous highlights on the preceding slide lets students compare starting and
-ending structures without motion. Use animation when motion helps students see the net change or
-compare energetics, such as reaction rate versus ΔG at fixed conditions. For animation, keep the
-substrate in place, switch the changed bonds together, and leave out the reaction arrow. Keep all
-bonds dark and complete. This shows a schematic net change; the timing does not establish a
-mechanism. For hemiacetal formation, trace the oxygens once to establish their identities, then
-compare the still and the net product. For enolase, emphasize that product PEP retains phosphate
-and ATP forms separately. Do not imply a literal proton path. If a still communicates the result
-clearly, use the still.
+Keep the substrate in place, switch changed bonds together, and leave out the reaction arrow. Keep
+all bonds dark and complete. A snap and recoil can mark the net change. For hemiacetal formation,
+trace the oxygens once to establish their identities. Show proton motion schematically. A lightning
+bolt signals net heat exchange for its stated conditions. It is separate from &Delta;G and individual
+bond changes. It shows no electricity or electron transfer and does not establish a reaction
+mechanism. Use only a heat direction supported for the reaction and conditions being shown. If a still
+communicates the result clearly, use the still.
+
+For hemiacetal formation, the warm outward burst marks net heat release for liquid acetaldehyde
+plus methanol below 15 C. For enolase, the teal inward pulse marks net heat uptake for forward
+2-phosphoglycerate to PEP plus water at 25 C and pH 7. PEP retains phosphate and has higher
+phosphoryl transfer potential. Pyruvate kinase uses PEP in the next step to form ATP from ADP. At
+fixed temperature and composition, enolase speeds the approach to equilibrium without changing
+&Delta;G or the equilibrium position.
+
+### Reaction heat references
+
+The liquid acetaldehyde plus methanol study, for temperatures below 15 degrees C, reports a
+reaction enthalpy of -31.8 kJ/mol ([Applied Energy](https://doi.org/10.1016/j.apenergy.2018.04.035)).
+Greinert et al. report a van 't Hoff estimate of +27 +/- 10 kJ/mol standard transformed enthalpy
+for the forward reaction in Eq. 2 at 25 C and pH 7
+([BBA - Proteins and Proteomics](https://doi.org/10.1016/j.bbapap.2020.140365)). Behrman and
+Gopalan discuss PEP's phosphoryl transfer potential and ATP formation from ADP in the subsequent
+step ([Biochemistry and Molecular Biology Education](https://doi.org/10.1002/bmb.20215)).
+
+### Generate animation trials
 
 The reaction-motion recipe uses Pillow and `rsvg-convert` to write `hemiacetal.animated.webp` and
 `enolase.animated.webp`, each 9 seconds long. The equilibrium recipe writes

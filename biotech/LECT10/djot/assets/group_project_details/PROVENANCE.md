@@ -12,3 +12,5 @@ Keep the extracted images local and ignored; the original slide numbers are auth
 | `hockey_stick_growth.png` | 33 | Original finance-rubric illustration; hidden business-plan reference. |
 
 The grading overview is an editable native table reconstructed from original slide 8.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

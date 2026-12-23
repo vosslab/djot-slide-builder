@@ -58,6 +58,8 @@ Choose the hex value for each hue and shade from [../COLOR_PALETTE.md](../COLOR_
 Reuse that hue in labels, marks, and fills for the same concept. Use distinct hue families for
 categories students need to distinguish and neutrals for outlines and telomere caps. See
 [../REPO_COLOR_PALETTE.md](../REPO_COLOR_PALETTE.md) for existing figure-tool behavior.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when deciding whether
+existing artwork needs replacement.
 
 ## Distinguish divider levels
 

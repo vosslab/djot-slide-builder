@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 4G*
+# Lecture 04G
 
-@body
+## Chromatography
 
-- Chromatography
-- Chapter 5
-- Dr. Neil Voss
-- Thursday, February 11, 2027
+## Chapter 5
+
+## Dr. Neil Voss
+
+## February 11, 2027
 
 === layout: section
 
@@ -251,13 +252,16 @@ color-theme: biochemistry
 ![Slide image 18](assets/lect04g-chromatography_2/image_018.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Specific Activity*
 
 @body
 
-![Slide image 19](assets/lect04g-chromatography_2/image_019.jpg)
+![Protein mixtures before and after purification: the target enzyme stands out in red as other proteins become less numerous](assets/lect04g-chromatography_2/specific-activity-servier.svg)
+
+@citation
+
+Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 

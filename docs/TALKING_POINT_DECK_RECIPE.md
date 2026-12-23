@@ -321,6 +321,9 @@ silently present a disputed or unverified claim as settled instructor content.
 
 ## Handle figures deliberately
 
+Use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when deciding
+whether to retain or replace a figure.
+
 ### Extract and identify
 
 Use original embedded assets where possible. A whole student slide is usually a poor figure:

@@ -62,7 +62,9 @@ Content-deck bookends and their teaching purpose are specified in
 [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md#give-each-deck-a-structure).
 Weekly announcements follow [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE.md).
 
-For raster sourcing, editing, and review, see [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md).
+For figure replacement and source matching, see
+[IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md). For raster sourcing, editing,
+and review, see [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md).
 For molecular structures, Fischer and Haworth projections, PDB rendering and motion, and biology SVG tools, see [BIOCHEMISTRY_IMAGE_TOOLS.md](BIOCHEMISTRY_IMAGE_TOOLS.md).
 
 ### Slide development notes

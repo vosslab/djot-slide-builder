@@ -56,6 +56,7 @@ The linked two-gene example remains 20 cM with 18% observed RF. The unlinked exa
 
 Figure inputs, hashes, transformations, genotype multisets, font sizes, and construction
 references are in [figure_sources.json](assets/lect09e-tetrad_visuals/figure_sources.json).
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 The [tetrad table recipe](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/tetrads/render_tetrad_tables.py)
 reproduces the larger Type-column labels. Ordinary builds read saved assets.
 

@@ -5,6 +5,8 @@ This ledger records current evidence for
 [SVG_VISUAL_STYLE.md](https://github.com/vosslab/djot-slide-builder/blob/e7f41daf0842fc7dd9e801468599a58c3724b658/docs/SVG_VISUAL_STYLE.md). Status changes require an owner's result
 and observable evidence; an assignment or promising render is not completion.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Milestone ledger
 
 Status snapshot: 2026-11-14. All 14 milestones are DONE, with implementation evidence and independent reviews recorded below.

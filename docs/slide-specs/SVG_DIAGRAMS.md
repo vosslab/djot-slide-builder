@@ -6,10 +6,12 @@ Labels may be SVG text, vector paths, or part of the image, as appropriate. Comp
 image with its associated labels; labels may extend beyond the image rectangle. Size the SVG
 viewport to include those labels and leaders. Keep slide titles, captions, and explanatory prose
 in native Djot text boxes. Do not convert a complete slide into a bitmap to preserve its layout.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+figure artwork.
 
 ## Asset contract
 
-- Store SVGs beside the deck's other local assets. Include a title, description, and source slide.
+- Store SVGs with the deck's other assets. Give each a meaningful title and description, and include source metadata where appropriate. Use portable paths. Keep longer provenance and slide-specific placement details in the linked [slide development notes](AUTHORING_GUIDE.md#slide-development-notes).
 - Supply positive absolute width/height or a finite, positive-size `viewBox`.
 - Use a transparent canvas so the slide background shows through. Crop unused outer space while
   keeping labels, strokes and arrowheads clear of the viewport edge. Preserve white fills that
@@ -35,25 +37,21 @@ An embedded bitmap retains its original resolution; wrapping it in SVG does not 
 ## Drawing and image-wrapper filenames
 
 - Use `name.drawn.svg` for a reviewed original drawing composed of vector shapes and text.
-  Git permits this suffix. Lint and builds reject `image` and `feImage` elements anywhere
-  inside it, including nested SVGs and filter definitions.
-- Use `name.image.svg` for a reviewed SVG with embedded images. Git permits this suffix.
-  Examples include original generator captures and the C31 chromosome staining figure.
-- Keep SVGs awaiting provenance review under ordinary `name.svg` filenames, which Git ignores.
-  Review ownership and redistribution rights before tracking a figure under either suffix.
+  Lint and builds reject `image` and `feImage` elements anywhere inside it, including nested
+  SVGs and filter definitions.
+- Use `name.image.svg` for a reviewed SVG with embedded images. Examples include original
+  generator captures and the C31 chromosome staining figure.
+- Use ordinary `name.svg` for licensed source artwork and for SVGs awaiting provenance review.
+  Confirm each item's ownership and redistribution rights before including it in a deck.
 
-If validation finds an image inside `.drawn.svg`, use an ordinary `.svg` filename and retain
-the file locally, ignored, until its provenance supports tracking. Do not remove source or
-copyright information to pass this check. Git ignore rules do not untrack existing files;
-`git rm --cached -- PATH` stops tracking while preserving the local file. This does not remove
-previous versions from Git history.
+If validation finds an image inside `.drawn.svg`, use an ordinary `.svg` filename until the
+artwork is reviewed for provenance. Do not remove source or copyright information to pass this
+check.
 
-The October 31, 2026 migration renamed 31 reviewed drawings with unchanged bytes and stopped
-tracking 38 image wrappers while preserving them locally. The reviewed captures that had file
-exceptions now use `.image.svg`, along with the handout preview and C31.
-
-ODP import prefers original metafiles over raster previews and converts them directly to SVG.
-Failures and converted figures without live text receive review reasons. The measured behavior
+ODP import selects an original metafile or SVG before an alternate raster preview when both are
+present. SVM imports as PNG. EMF and WMF import as SVG. Failed conversions and converted SVGs
+without live text receive review reasons. Review these cases against the source when possible.
+A failure alone does not show what unseen content needs reconstruction. The measured behavior
 and LibreOffice compatibility corrections are recorded in
 [../archive/metafile_vector_followup.md](../archive/metafile_vector_followup.md).
 
@@ -63,10 +61,62 @@ after changing crops or fonts.
 
 ### Normalize a drawn SVG
 
-Use the drawing repository's [normalizer](https://github.com/vosslab/svg-creative-tools/blob/main/docs/USAGE.md#normalize-a-viewport)
-to fit the viewport and remove a plain canvas-sized background. Copy the finished artwork
-into the deck's assets directory. Inspect the exported slide for label legibility, clipping,
-and internal white fills after a crop.
+The [normalizer](https://github.com/vosslab/svg-creative-tools/blob/main/docs/USAGE.md#normalize-a-viewport)
+fits a static drawing's viewport to its painted bounds and removes a plain canvas-sized
+background. Bioicons includes Servier Medical Art icons, and its per-item record identifies the
+creator and license. For example, `Chemistry/Servier/beaker-empty.svg` is credited to Servier
+under CC BY 3.0. Check the matching record in
+`OTHER_REPOS/bioicons/static/icons/icons.json` and retain the original icon unchanged for
+comparison.
+
+An icon can identify equipment without teaching its operation. A teaching diagram needs the
+relationships, labels, and boundaries students must interpret. An evidence figure preserves
+source data and visual meaning. Select an icon family that matches the subject, then adapt only
+what the teaching purpose requires. The lecture examples use `specific-activity-servier.svg` on
+[LECT04G slide 29](../../biochem/LECT04/djot/lect04g-chromatography_2.djot),
+`gradient-loading-servier.svg` on [LECT04E slide 18](../../biochem/LECT04/djot/lect04e-centrifugation.djot),
+and `paper-chromatography-servier.svg` on [LECT04B slide 31](../../biochem/LECT04/djot/lect04b-purification.djot).
+Their placement notes are in
+[LECT04 slide development notes](../../biochem/LECT04/djot/SLIDE_DEVELOPMENT_NOTES.md).
+
+Keep an untouched source copy and preserve the icon's proportions when placing it. Crop unused
+outer space with `rsvg-convert` previews and `svg_tools.normalize_svg` in `_temp/`. Inspect the
+standalone icon and the composed SVG at the intended size. Check bounds, clipping, white fills
+that belong inside the artwork, and stroke visibility. Copy reviewed finished artwork into the
+deck's local assets directory. Credit the original creator, source, license, and changes in the
+figure metadata and visible attribution where required. A CC BY 3.0 item does not establish
+rights for other items in the collection.
+
+This example checks the Servier beaker against a real composition used on the specific-activity
+slide. Run it from the slide-builder root. It creates a fresh scratch directory under `_temp/`.
+
+```bash
+set -eu
+root="$PWD"
+mkdir -p "$root/_temp"
+scratch="$(mktemp -d "$root/_temp/servier.XXXXXX")"
+icon="$root/OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg"
+composed="$root/biochem/LECT04/djot/assets/lect04g-chromatography_2/specific-activity-servier.svg"
+cp "$icon" "$scratch/servier-beaker-original.svg"
+cp "$icon" "$scratch/servier-beaker.drawn.svg"
+rsvg-convert --width 800 --background-color white \
+  --output "$scratch/beaker-before.png" "$scratch/servier-beaker.drawn.svg"
+(cd "$HOME/nsh/svg-creative-tools" && \
+  source source_me.sh && \
+  python3 -B -m svg_tools.normalize_svg "$scratch/servier-beaker.drawn.svg" && \
+  python3 -B -m svg_tools.normalize_svg --write "$scratch/servier-beaker.drawn.svg")
+rsvg-convert --width 800 --background-color white \
+  --output "$scratch/beaker-after.png" "$scratch/servier-beaker.drawn.svg"
+rsvg-convert --width 1200 --background-color white \
+  --output "$scratch/specific-activity-composed.png" "$composed"
+```
+
+The `.drawn.svg` working copy is for this normalizer's input contract. Preserve the reviewed
+asset suffix that fits the final artwork, whether ordinary `.svg`, `.drawn.svg`, or
+`.image.svg`. This source icon already fits its painted bounds, so the report says `no changes`.
+Keep slide text in native Djot text boxes and ordinary ODP text. Follow the
+[master image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+figure artwork.
 
 ## Comparison layout
 

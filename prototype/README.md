@@ -4,7 +4,8 @@ The [temporary-file rescue index](temp_cleanup/README.md) identifies material wo
 before clearing `_temp/`, including a browsable SVG sample gallery and a compact source archive.
 
 These collections sample existing course material for review. Inclusion does not establish an
-approved style. `exemplars/` is reserved for instructor-approved models that agents should follow.
+approved style. For figure replacement and source matching, use the [image replacement checklist](../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+`exemplars/` is reserved for instructor-approved models that agents should follow.
 
 C28 is an instructor-approved reference within this collection: smooth independent chromatids,
 embedded allele regions, subtle banding, and clear crossing depth. Its four white zigzags mark

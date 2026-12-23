@@ -75,6 +75,8 @@ A Cancer Example. The R/r, r/r, R/R table and all working-copy counts remain.
 
 ## Figures and reproducibility
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The authoritative figures and source ledger live in
 [assets/lect09c-mitotic_crossover/](assets/lect09c-mitotic_crossover/):
 

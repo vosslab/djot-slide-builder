@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="431" viewBox="-6 12 462 431">
+  <title>BPQ Kaleidoscope SDS-PAGE worksheet</title>
+  <desc>Fixed colored molecular-weight reference ladder beside a simulated two-lane gel. Lane 1 repeats the reference colors at generated migration positions; Lane 2 contains one unknown band.</desc>
+  <metadata>Artwork: Dr. Neil R. Voss. Source: biology-problems/problems/biochemistry-problems/electrophoresis/kaleidoscope_ladder/kaleidoscope_ladder_unknown_band.py and the generated question_text.html. BPQ CC BY 4.0. Generation seed: 9. Item CRC16: 3316_b16b. Conversion: original question tables translated to vector rectangles and text; original table band colors and row-center positions retained; labels enlarged and set in Atkinson Hyperlegible Next for projection. Subsequent projection revision: horizontally recomposed into a 183-unit reference card and 255-unit gel with a 12-unit gap; original band row centers, colors, data, and labels retained. Deck placement: biochem/LECT04/djot/lect04c-electrophoresis.djot, slide 38 (04C38).</metadata>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#233846">
+    <text x="91" y="42" text-anchor="middle" font-size="25" font-weight="700">Ladder (kDa)</text>
+    <text x="252" y="42" text-anchor="middle" font-size="25" font-weight="700">Lane 1</text>
+    <text x="390" y="42" text-anchor="middle" font-size="25" font-weight="700">Lane 2</text>
+  </g>
+  <rect x="0" y="70" width="183" height="367.2" rx="12" fill="#ffffff" stroke="#8da8b6" stroke-width="2"/>
+  <rect x="15" y="70" width="40" height="367.2" fill="#f2f9fc"/>
+  <rect x="195" y="70" width="255" height="367.2" rx="8" fill="#edf7fa" stroke="#8da8b6" stroke-width="2"/>
+  <rect x="325" y="70" width="27" height="367.2" fill="#e4f1f6"/>
+  <rect x="20" y="102.22" width="40" height="9" rx="4.5" fill="#99dbfb"/>
+  <rect x="20" y="136.78" width="40" height="9" rx="4.5" fill="#adafdf"/>
+  <rect x="20" y="172.42" width="40" height="9" rx="4.5" fill="#83c6ee"/>
+  <rect x="20" y="196.18" width="40" height="9" rx="4.5" fill="#feacd6"/>
+  <rect x="20" y="239.38" width="40" height="9" rx="4.5" fill="#80caf1"/>
+  <rect x="20" y="275.02" width="40" height="9" rx="4.5" fill="#9adb7f"/>
+  <rect x="20" y="317.14" width="40" height="9" rx="4.5" fill="#ffbbdc"/>
+  <rect x="20" y="339.82" width="40" height="9" rx="4.5" fill="#6dbfec"/>
+  <rect x="20" y="371.14" width="40" height="9" rx="4.5" fill="#b3def6"/>
+  <rect x="20" y="406.78" width="40" height="9" rx="4.5" fill="#ffee00"/>
+  <text x="68" y="113.72" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">250</text>
+  <text x="68" y="148.28" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">150</text>
+  <text x="68" y="183.92" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">100</text>
+  <text x="68" y="207.68" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">75</text>
+  <text x="68" y="250.88" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">50</text>
+  <text x="68" y="286.52" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">37</text>
+  <text x="68" y="328.64" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">25</text>
+  <text x="68" y="351.32" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">20</text>
+  <text x="68" y="382.64" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">15</text>
+  <text x="68" y="418.28" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="23" fill="#233846">10</text>
+  <rect x="227" y="95.74" width="50" height="9" rx="4.5" fill="#99dbfb"/>
+  <rect x="227" y="145.42" width="50" height="9" rx="4.5" fill="#adafdf"/>
+  <rect x="227" y="184.3" width="50" height="9" rx="4.5" fill="#83c6ee"/>
+  <rect x="227" y="212.38" width="50" height="9" rx="4.5" fill="#feacd6"/>
+  <rect x="227" y="251.26" width="50" height="9" rx="4.5" fill="#80caf1"/>
+  <rect x="227" y="280.42" width="50" height="9" rx="4.5" fill="#9adb7f"/>
+  <rect x="227" y="319.3" width="50" height="9" rx="4.5" fill="#ffbbdc"/>
+  <rect x="227" y="340.9" width="50" height="9" rx="4.5" fill="#6dbfec"/>
+  <rect x="227" y="367.9" width="50" height="9" rx="4.5" fill="#b3def6"/>
+  <rect x="227" y="407.86" width="50" height="9" rx="4.5" fill="#ffee00"/>
+  <rect x="365" y="295.54" width="50" height="9" rx="4.5" fill="#111111"/>
+</svg>

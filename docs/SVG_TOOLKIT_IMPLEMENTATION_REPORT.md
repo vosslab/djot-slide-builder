@@ -1,5 +1,7 @@
 # SVG toolkit implementation report
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 This report records the initial toolkit delivery and its historical verification. For the
 current visual direction, see the [visual style guide](https://github.com/vosslab/svg-creative-tools/blob/main/docs/SVG_VISUAL_STYLE.md); the aesthetic
 upgrade has separate verification in [SVG_AESTHETIC_UPGRADE_REPORT.md](SVG_AESTHETIC_UPGRADE_REPORT.md)

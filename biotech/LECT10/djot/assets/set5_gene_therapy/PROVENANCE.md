@@ -40,3 +40,5 @@ native text supplies the explanation and evidence boundaries.
 Rejected during the final figure review: `aav_design_2025.png` labels loss after an
 episomal AAV in a non-dividing cell and is not shown. `aptamer_selection_2025.png`
 depicts generic transcription and translation rather than iterative selection. Their rejected local copies were removed; the original annual sources remain unchanged.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

@@ -1,20 +1,22 @@
 # Lecture 03 slide development notes
 
+Use the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when updating slide artwork.
+
 Slide references below are Djot ordinals: every `=== layout:` block counts, including hidden
-slides. In `lect03b-ch3-amino_acid_ions.djot`, Djot ordinals 38–41 are visible slides 35–38. Each deck's import
+slides. In `lect03b-ch3-amino_acid_ions.djot`, Djot ordinals 38-41 are visible slides 35-38. Each deck's import
 report records source-slide mapping, original image slots, and review findings.
 
 ## `lect03b-ch3-amino_acid_ions.djot`
 
-- Slides 4–7 and 27–30 replace imported `image_001.png`–`image_004.png` with
-  `image_001.drawn.svg`–`image_004.drawn.svg`. These are four L-alanine protonation states; the
+- Slides 4-7 and 27-30 replace imported `image_001.png`-`image_004.png` with
+  `image_001.drawn.svg`-`image_004.drawn.svg`. These are four L-alanine protonation states; the
   Ferrum CDML sources are beside the SVGs. The structures preserve the source stereochemistry,
   explicit charges, and carboxylate resonance marks.
 - Slide 25 and slide 32 both use
-  `image_015.drawn.svg`; slides 38–41 use `image_016.drawn.svg`–`image_019.drawn.svg`. The corresponding
-  imported rasters were `image_015.png`–`image_019.png`. These five drawings show histidine
+  `image_015.drawn.svg`; slides 38-41 use `image_016.drawn.svg`-`image_019.drawn.svg`. The corresponding
+  imported rasters were `image_015.png`-`image_019.png`. These five drawings show histidine
   at neutral, pH 1, 4, 7, and 10. Their same-stem `.cdml` files are available for regeneration.
-  The drawings preserve a shared ring orientation, explicit ring N–H atoms, and dotted
+  The drawings preserve a shared ring orientation, explicit ring N-H atoms, and dotted
   imidazolium/carboxylate resonance arcs. No stereobonds are implied by the source.
 - To revise
   these structures, open the shipped `.cdml` source in Ferrum and export SVG. Preserve
@@ -22,13 +24,13 @@ report records source-slide mapping, original image slots, and review findings.
   replacing an export. For histidine, retain the hand-authored dotted resonance arc elements as well
   as the Ferrum export; they are not represented in the CDML. Do not rely on temporary scripts or
   generated files outside the repository.
-- [Import report](assets/lect03b-ch3-amino_acid_ions/import_report.json).
+- Import record: `assets/lect03b-ch3-amino_acid_ions/import_report.json`.
 
 ## `lect03c-protein_1-2.djot`
 
 - Slide 72 replaces imported `image_059.png` with `fold_it_beta_alpha_beta.drawn.svg` and `image_060.png`
   with `greek_key_sheet.drawn.svg`. The first remains an unlabeled construction prompt. The second shows
-  strand order 3↑, 2↓, 1↑, 4↓ and the N-to-C path.
+  strand order 3&uarr;, 2&darr;, 1&uarr;, 4&darr; and the N-to-C path.
 - Regenerate them from the maintained `protein_motifs` recipe. From the slide-builder root,
   use scratch output for all three figures. The first two belong to 03C and the last belongs to 03D.
 
@@ -41,12 +43,12 @@ report records source-slide mapping, original image slots, and review findings.
   ```
 
   Both have transparent backgrounds; captions stay in the slide text.
-- [Import report](assets/lect03c-protein_1-2/import_report.json).
+- Import record: `assets/lect03c-protein_1-2/import_report.json`.
 
 ## `lect03d-protein_3.djot`
 
-- Slides 19–20 replace both references to imported `image_011.png` with `supersecondary_motifs.drawn.svg`. It
-  compares parallel β–α–β, antiparallel β–β–β, and antiparallel α–α motifs, with strand direction
+- Slides 19-20 replace both references to imported `image_011.png` with `supersecondary_motifs.drawn.svg`. It
+  compares parallel &beta;-&alpha;-&beta;, antiparallel &beta;-&beta;-&beta;, and antiparallel &alpha;-&alpha; motifs, with strand direction
   and continuous joins.
 - Slide 25 replaces imported `image_014.jpg` with `calmodulin_1cll.webp`.
   This is an identified 1CLL example, not a claim that 1CLL was the source of the unlabeled
@@ -60,12 +62,12 @@ report records source-slide mapping, original image slots, and review findings.
     --scene biochem/LECT03/djot/assets/lect03d-protein_3/calmodulin_1cll.json \
     --output biochem/LECT03/djot/assets/lect03d-protein_3/calmodulin_1cll.webp
   ```
-- [Import report](assets/lect03d-protein_3/import_report.json).
+- Import record: `assets/lect03d-protein_3/import_report.json`.
 
 ## `lect03e-protein_4-fold.djot`
 
 - Slide 3 replaces imported `image_001.jpg` with `image_001.webp`, a transparent Goodsell
-  render of hemoglobin PDB 2HHB biological assembly 1. Chain-specific blue α and gold β shades
+  render of hemoglobin PDB 2HHB biological assembly 1. Chain-specific blue &alpha; and gold &beta; shades
   distinguish the four subunits; hemes are burgundy. Reproduce from the repository root:
 
   ```bash
@@ -109,9 +111,9 @@ report records source-slide mapping, original image slots, and review findings.
 
   The crop output is `_temp/e2_core.webp`; copy it to
   `biochem/LECT03/djot/assets/lect03e-protein_4-fold/image_002.webp`. The delivered canvas is
-  1800 × 1220 px to preserve the original scene framing without scaling or changing the
+  1800 x 1220 px to preserve the original scene framing without scaling or changing the
   transparent padding. The downloaded CIF and intermediate files belong in `_temp/`.
-- The [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) is an optional viewing aid for slide 27; the Djot slide does not embed it. Its 500 unique 640 × 640 frames (40 ms each) show deposited 1OEL assembly 1 as two heptameric rings during a slow 20-second rigid viewpoint turn, preserving native coordinates. It shows no conformational change, GroES, ATP, or folding cycle. The course copy is 22,911,008 bytes (21.85 MiB), down from 76,006,976 bytes with lossy WebP encoding; the original PNG frames remain in the generator output. Reproduce it from `~/nsh/protein-structure-animator`:
+- The [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) is an optional viewing aid for slide 27; the Djot slide does not embed it. Its 500 unique 640 x 640 frames (40 ms each) show deposited 1OEL assembly 1 as two heptameric rings during a slow 20-second rigid viewpoint turn, preserving native coordinates. It shows no conformational change, GroES, ATP, or folding cycle. The course copy is 22,911,008 bytes (21.85 MiB), down from 76,006,976 bytes with lossy WebP encoding; the original PNG frames remain in the generator output. Reproduce it from `~/nsh/protein-structure-animator`:
 
   ```bash
   bash examples/download_inputs.sh
@@ -120,4 +122,4 @@ report records source-slide mapping, original image slots, and review findings.
   ```
 
   The command writes PNG frames and `output/biochem_groel/animation.webp`; copy that file to the asset path above.
-- [Import report](assets/lect03e-protein_4-fold/import_report.json).
+- Import record: `assets/lect03e-protein_4-fold/import_report.json`.

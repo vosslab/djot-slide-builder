@@ -29,6 +29,8 @@ Apply the working specifications in [COLOR_GUIDE.md](COLOR_GUIDE.md),
 [VOICE_GUIDE.md](VOICE_GUIDE.md), and
 [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md) when interpreting teaching intent, meaningful
 emphasis, and source-preservation exceptions. They do not change this rubric's scores or status.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) for image-specific selection
+and review.
 
 ## Review modes
 

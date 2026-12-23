@@ -2,6 +2,8 @@
 
 Status: COMPLETE. See the [progress ledger](svg_toolkit_progress.md).
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Context
 
 This toolkit lets a coding LLM reconstruct an existing slide illustration or create a new one

@@ -14,3 +14,5 @@ invented teaching values, not measurements or evidence for a drug.
 Construction follows the SVG-creation skill's task-selection, project-workflow, and testing/oracle
 references: scientific diagram route, stable 1100 x 570 viewBox, explicit text, simple geometry,
 descriptive title/description, and self-contained arrows. Final review uses the actual ODP/PDF.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

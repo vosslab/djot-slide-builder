@@ -21,3 +21,5 @@ nearby native slide text.
 - Topic 5: [Hviid et al., MMR vaccination and autism (2019)](https://pubmed.ncbi.nlm.nih.gov/30831578/) and [WHO vaccine-safety committee review (2025)](https://www.who.int/news/item/11-12-2025-statement-gacvs-vaccines-autism).
 - Topic 8: [GAO, role of institutional biosafety committees (1988)](https://www.gao.gov/assets/rced-88-64br.pdf).
 - Topic 10: [UN Biological Weapons Convention, Articles I and X](https://treaties.un.org/doc/Publication/UNTS/Volume%201015/volume-1015-I-14860-English.pdf) and [WHO, Responsible use of the life sciences (2022)](https://www.who.int/publications/i/item/9789240056107).
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

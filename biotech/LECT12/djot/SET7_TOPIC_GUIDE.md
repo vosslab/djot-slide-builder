@@ -40,6 +40,7 @@ The classroom PDF has 555 pages. Each of the 41 topics opens with its numbered d
 the full Fall 2026 discussion questions. The map below gives current PDF page ranges and
 original PPTX slide numbers. Sources are in the slide footers. The
 original diagrams and charts sit beside the Djot source. Recipes reproduce the [evidence diagrams](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/biotechnology_evidence/PROVENANCE.md), [research ethics figures](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/research_ethics/PROVENANCE.md), and [public health and environment charts](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/public_health_and_environment/PROVENANCE.md). Photos and micrographs credit their creators on the slides.
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 Each topic includes explanations, evidence, or a comparison for the parts of its prompt.
 Open ethical questions use cases and tradeoffs students can evaluate.
 

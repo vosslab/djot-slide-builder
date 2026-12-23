@@ -14,3 +14,5 @@ claiming that it proves the wider ethics argument on its slide.
 
 `hela_fluorescence.webp` is a CC BY-NC-SA derivative. Keep attribution and the same
 noncommercial share-alike license with any distributed adaptation of that image.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

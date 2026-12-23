@@ -42,6 +42,8 @@ Chemical Forge for chemical-structure SVGs including Fischer and Haworth project
 Structure Animator for protein rotations, and SVG Creative Tools for biological diagrams including
 membranes and cells. Available setup links are provided there; setup instructions are not linked
 for every tool. Finished artwork can be copied into this checkout without installing those tools.
+Use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when selecting
+artwork for a deck.
 Figures do not have to be editable; the ODP presentation is the editable deliverable. The slide
 build itself still needs the requirements above, including librsvg for large SVG components.
 

@@ -1,0 +1,62 @@
+color-theme: biochemistry
+
+=== layout: two-panels
+
+# How Big Is the Protein in Lane 2?
+
+@left
+
+![Kaleidoscope molecular-mass ladder beside Lane 1 color reference and the unknown Lane 2 band](repo:biochem/LECT04/djot/assets/gel_worksheet/bpq_kaleidoscope.drawn.svg)
+
+@right
+
+Use the colored marker bands to match the ladder to Lane 1. Estimate the Lane 2 protein's mass in kDa and cite the two markers that bracket it.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+=== layout: two-panels
+
+# Which Spot Is GFP?
+
+@left
+
+![Two-dimensional gel with six lettered protein spots separated by isoelectric focusing and SDS-PAGE](repo:biochem/LECT04/djot/assets/gel_worksheet/bpq_six_spots.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Cytochrome c | 10.2 | 13 |
+| Elastase II | 8.5 | 26.5 |
+| GFP | 6.2 | 28 |
+| Lipase | 4.7 | 40 |
+| PK | 6.2 | 60 |
+| Xylosidase | 4.2 | 100 |
+
+Identify the spot for GFP. Justify your choice using both axes.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+=== layout: one-panel
+
+# Which gel uses each item?
+
+@body
+
+Compare a protein SDS-PAGE gel with an agarose DNA gel.
+
+{table-style=standard}
+| Item | Protein, DNA or both? | Why? |
+| --- | --- | --- |
+| Coomassie blue |  |  |
+| GelRed |  |  |
+| Electric field |  |  |
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

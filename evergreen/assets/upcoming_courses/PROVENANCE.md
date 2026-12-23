@@ -7,3 +7,5 @@
 Downloaded November 5, 2026. Original PNG, 512 by 512 pixels. Preserve its aspect ratio.
 Keep this externally sourced image local and ignored; do not add it to Git tracking.
 The slide identifies the source in its citation footer.
+
+For figure replacements, see [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

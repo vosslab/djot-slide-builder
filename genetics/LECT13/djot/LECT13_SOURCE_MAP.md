@@ -34,6 +34,7 @@ The 13C Philadelphia chromosome animation uses
 `illustrations/genetics/chromosome_review/c61_philadelphia_chromosome.py` in SVG Creative Tools.
 The [regeneration instructions](../../../prototype/README.md#chromosome-animations) explain how to
 preview each recipe and update the WebPs used by the lecture slides.
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 The translocation stages, generic gametes, and chromosome 2 fusion build through
 [meiosis_figures.py](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/translocation_meiosis/meiosis_figures.py).
 The generic 13D sequence uses the chromosome proportions from slide 4. The longer blue

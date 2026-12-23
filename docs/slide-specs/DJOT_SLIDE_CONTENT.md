@@ -7,6 +7,8 @@ for deck structure, includes, layouts, slots, citations, and speaker notes.
 
 Component images are whole paragraphs with meaningful alt text and a repository-relative path.
 The compiler fits them with preserved proportions.
+Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
+component artwork.
 
 ```djot
 ![Replication fork diagram](assets/replication-fork.png)

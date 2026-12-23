@@ -26,3 +26,5 @@ The genomic-variation citation is Laurent et al., _Cell Stem Cell_ (2011),
 https://doi.org/10.1016/j.stem.2010.12.003. The retinal-cell study is Mandai et al., _NEJM_ (2017),
 https://doi.org/10.1056/NEJMoa1608368. Earlier draft links to `nature10135` and `NEJMc1706275`
 were incorrect and have been removed from the slides.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

@@ -1,10 +1,10 @@
 # Lecture 02 development notes
 
-For Ferrum drawing and render commands, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+For Ferrum drawing and render commands, see the [biochemistry image tools guide](../../../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) and the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 
 ## `lect02b-ch2-water.djot`
 
-Import record: [water import report](assets/lect02b-ch2-water/import_report.json).
+Import record: `assets/lect02b-ch2-water/import_report.json`.
 
 - Djot ordinal 20 (second reveal): `image_013.jpg` -> `water-dipole.drawn.svg`; makes partial
   charges, 104.5-degree geometry, and the negative-to-positive net dipole legible. Ordinal 28:
@@ -20,31 +20,61 @@ Import record: [water import report](assets/lect02b-ch2-water/import_report.json
 
 ## `lect02c-ch2-pH.djot`
 
-Import record: [pH import report](assets/lect02c-ch2-pH/import_report.json).
+Import record: `assets/lect02c-ch2-pH/import_report.json`.
 
-- Ordinals 24 and 25: `image_013.png` -> `../ph_buffers/naoh-dissociation.drawn.svg`; preserves the equal NaOH beaker
-  comparison and ion-count question without revealing the pH answer.
+- Historical conversion record: ordinals 24 and 25 replaced `image_013.png` with
+  `../ph_buffers/naoh-dissociation.drawn.svg`, preserving the equal-NaOH comparison and ion-count
+  question. The live replacement is now `../ph_buffers/naoh-dissociation-servier.svg`.
 - Slides 29, 55, 56, and 69 replace `image_016.png` with `image_016.drawn.svg` for the acetic
   acid/acetate equilibrium. Slide 55 displays both answer choices together, without a click reveal;
   slide 56 provides the explanation. Slide 56 slot 2 and slide 60 slot 2 replace `image_026.png`
   with the structural `image_026.drawn.svg`. Slide 60 retains its native answer click. Other
   pH-deck figures remain as authored.
 
+### Current Servier artwork
+
+- Djot ordinals 10 and 66 replace the source ODP's `image_006.jpg` with
+  `../ph_buffers/ph-comparison-servier.svg` for the basic, neutral, and acidic H+ and OH- counts.
+  The custom diagram shows 2/7, 5/5, and 7/2 H+/OH- particles,
+  respectively. Its beaker paths come from
+  `../../../OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg`,
+  matched to source ODP slides 10 and 66 (2026) in the SVG metadata.
+- Djot ordinals 24 and 25 use `../ph_buffers/naoh-dissociation-servier.svg` for the NaOH
+  dissociation question and its answer reveal. It uses two beakers adapted from the same local
+  Servier icon; the editable question asks for the pH of 0.1 M NaOH at 25 C.
+- The live slide `@citation` blocks credit the beaker to Servier Medical Art via Bioicons under
+  CC BY 3.0. Labels, particles, and explanatory text remain authored in Djot or the local SVG.
+
 ## `lect02d-ch2-buffers.djot`
 
-Import record: [buffer import report](assets/lect02d-ch2-buffers/import_report.json) (source slide 27 is hidden).
+Import record: `assets/lect02d-ch2-buffers/import_report.json` (source slide 27 is hidden).
 
-- Ordinal 5: `image_006.png` -> `../ph_buffers/buffer-mixing.drawn.svg`; makes reversible HA/A- buffering concrete
-  with an atom- and charge-balanced schematic snapshot. Ordinals 10 and 24: `image_010.png` ->
+- Historical conversion record: ordinal 5 replaced `image_006.png` with
+  `../ph_buffers/buffer-mixing.drawn.svg`. The live replacement is now
+  `../ph_buffers/buffer-mixing-servier.svg`. Ordinals 10 and 24: `image_010.png` ->
   `../ph_buffers/phosphate-dissociations.drawn.svg`; preserves all three phosphate dissociations and pKa values.
 - The listed redraws replace the source figures at these placements; other source figures and
   repeated placements remain for continuity with the buffer lesson and worked examples.
 - The buffer table compares pK~a~, effective range, temperature coefficient, and molecular mass
   for common buffers at 25 °C; the speaker notes clarify how to interpret those columns and compare
-  HEPES with Tris. The earlier buffer-mixing schematic supplies a particle-level example for the
-  acid-base pair concept.
+  HEPES with Tris.
 
-## Approved reaction redraws
+### Current Servier artwork
+
+- Djot ordinal 5 replaces source `image_006.png` with `../ph_buffers/buffer-mixing-servier.svg` for
+  the HA/A- buffer mixture. The beaker paths come from
+  `../../../OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg`;
+  the local composition adds the solutions, particles, arrows, and labels.
+- The slide's editable `@citation` block credits the adapted beaker to Servier Medical Art via
+  Bioicons under CC BY 3.0. The earlier `buffer-mixing.drawn.svg` record above describes the prior
+  replacement and is not the live figure.
+- For normalized visual comparison, render the local icon and live composite at 900 px on white
+  with `rsvg-convert --width 900 --background-color white`.
+
+## Earlier reaction redraw records
+
+These entries record reaction conversions; they do not describe the current Servier illustrations
+above.
 
 - `lect02c-ch2-pH.djot`: source slides 29, 56, and 69, slot 1, and slide 55, slot 2, use the
   acetic acid/acetate equilibrium redraw. Slides 56 and 60, slot 2, use the structural redraw. Original PNGs remain in
@@ -55,7 +85,7 @@ Import record: [buffer import report](assets/lect02d-ch2-buffers/import_report.j
   redraws. Original PNGs remain in `assets/lect02d-ch2-buffers/`. Hidden slide 27 retains a native
   `appear` answer reveal; the answer is 0.8 mM CO2 (the source marked it X).
 
-Reaction placement provenance: [reaction placement map](../../../output/biochem_reactions.tsv).
+Reaction placement provenance: `../../../output/biochem_reactions.tsv`.
 
 ## Recipes
 

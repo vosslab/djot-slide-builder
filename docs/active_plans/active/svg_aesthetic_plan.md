@@ -18,6 +18,8 @@ assigned owners, evidence, and unresolved findings. This plan owns scope and com
 The completed [svg_toolkit_plan.md](svg_toolkit_plan.md) and its prior evidence are background;
 previous passing renders do not establish acceptance of newly changed artwork.
 
+For current slide use, see [IMAGE_REPLACEMENT_CHECKLIST.md](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 ## Scope and preserved content
 
 Reach the shared drawing mechanics, all existing toolkit illustration families, their callers

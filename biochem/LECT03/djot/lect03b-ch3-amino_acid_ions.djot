@@ -1,16 +1,20 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 3B*
+# Lecture 03B
 
-@body
+## Amino Acid Ionization
 
-- Amino Acid Ionization
-- Chapter 3
-- [_(Prepare Google Docs)_]{color=red}
-- Dr. Neil Voss
-- Thursday, February 4, 2027
+## Chapter 3
+
+## Dr. Neil Voss
+
+## February 4, 2027
+
+@speaker-notes
+
+- Prepare Google Docs.
 
 === layout: section
 
@@ -30,9 +34,9 @@ color-theme: biochemistry
 
 @right
 
-- [*COOH*]{color=red} — pK~a~ = 2.34
+- [*COOH*]{color=red} &#8212; pK~a~ = 2.34
 - [remove H]{color=#1E6A39}
-- [*NH~2~*]{color=blue} — pK~a~ = 9.69
+- [*NH~2~*]{color=blue} &#8212; pK~a~ = 9.69
 - [add H^+^]{color=#EA7500}
 
 === layout: one-panel
@@ -243,9 +247,9 @@ $$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 @right
 
 - Histidine has three pK~a~ values:
-  - Imidazole ring N — pK~a~ = 6.0
-  - Amino group — pK~a~ = 9.2
-  - Carboxyl group — pK~a~ = 1.8
+  - Imidazole ring N &#8212; pK~a~ = 6.0
+  - Amino group &#8212; pK~a~ = 9.2
+  - Carboxyl group &#8212; pK~a~ = 1.8
 
 - [Get together in groups of 3-4 and determine the most common protonation state of histidine at each of the four following pH values\:]{color=red}
   - pH = 0, 4, 8, and 12
@@ -264,9 +268,9 @@ $$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 
 @right
 
-- [*COOH*]{color=red} — pK~a~ = 2.34
+- [*COOH*]{color=red} &#8212; pK~a~ = 2.34
 - [remove H]{color=#1E6A39}
-- [*NH~2~*]{color=blue} — pK~a~ = 9.69
+- [*NH~2~*]{color=blue} &#8212; pK~a~ = 9.69
 - [add H^+^]{color=#EA7500}
 
 === layout: one-panel

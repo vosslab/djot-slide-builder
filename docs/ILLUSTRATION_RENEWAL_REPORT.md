@@ -1,5 +1,7 @@
 # Illustration renewal report
 
+For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 2026-11-13. The approved local visual-renewal goal is **complete** for available workspace
 Genetics, the sole local Biostatistics source, and useful started Biotechnology artwork.
 Biotechnology LECT11 is excluded. The final specification, quality and integration reviews passed,

@@ -6,6 +6,7 @@ D4-D9. This brief replaces the broader M1/M3 instructions. Current acceptance is
 Scope cleanup and guide review are complete; focused implementation is approved under the
 reviewed provisional guide. ABO/bottleneck delivery remains accepted. New families require
 their own scientific and actual-consumer review; whole-course delivery remains open.
+Use the [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when replacing artwork.
 
 ## Source and drawing contract
 

@@ -10,7 +10,7 @@ color-theme: biochemistry
 
 @speaker-notes
 
-Ask where the oxygen in the product OH comes from. The aldehyde carbonyl oxygen becomes OH, and the alcohol oxygen becomes OR′. The animation shows net changes only.
+Ask where the oxygen in the product OH comes from. The aldehyde carbonyl oxygen becomes OH, and the alcohol oxygen becomes OR&#8242;. The animation shows net changes only.
 
 === layout: one-panel
 
@@ -18,11 +18,15 @@ Ask where the oxygen in the product OH comes from. The aldehyde carbonyl oxygen 
 
 @body
 
-![Hemiacetal formation animation: one aldehyde molecule changes in place as an alcohol approaches](assets/biochem_reaction_motion/hemiacetal.animated.gif)
+![Hemiacetal formation animation: liquid acetaldehyde and methanol change in place with a warm outward bolt marking net heat release](assets/biochem_reaction_motion/hemiacetal.animated.gif)
 
 @speaker-notes
 
-Ask where the oxygen in the product OH comes from. The aldehyde carbonyl oxygen becomes OH, and the alcohol oxygen becomes OR′. Proton motion and timing are schematic. In the static PDF, the preceding still shows the completed reaction.
+Ask students to predict which oxygen becomes the product OH and whether heat moves into or out
+of the reaction. The aldehyde carbonyl oxygen becomes OH, and the alcohol oxygen becomes
+OR&#8242;. For this liquid acetaldehyde plus methanol example (R=R&#8242;=methyl), the warm outward
+bolt marks net heat release. Proton motion and timing are schematic. In the static PDF, the
+preceding still shows the completed reaction.
 
 === layout: one-panel
 
@@ -42,8 +46,13 @@ Ask what leaves 2-phosphoglycerate and what remains in phosphoenolpyruvate. Wate
 
 @body
 
-![Enolase reaction animation: one 2-phosphoglycerate molecule changes in place to phosphoenolpyruvate and water](assets/biochem_reaction_motion/enolase.animated.gif)
+![Enolase reaction animation: 2-phosphoglycerate changes in place to phosphoenolpyruvate and water with a teal inward bolt marking net heat uptake](assets/biochem_reaction_motion/enolase.animated.gif)
 
 @speaker-notes
 
-Does a faster reaction mean a more favorable one? At fixed temperature and composition, enolase lowers the activation barrier and speeds the approach to equilibrium. The reaction ΔG and the equilibrium position stay the same. This animation shows net changes. The timing and proton motion are schematic. The preceding still shows the products in the PDF.
+Does a faster reaction mean a more favorable one? At fixed temperature and composition, enolase
+lowers the activation barrier and speeds the approach to equilibrium without changing &Delta;G or
+the equilibrium position. In the forward reaction, 2-phosphoglycerate becomes PEP and water. At
+25 C and pH 7, the teal inward bolt marks net heat uptake. Phosphate remains on PEP, which
+pyruvate kinase uses in the next step to form ATP from ADP. Timing is schematic. In the static
+PDF, the preceding still shows the products.

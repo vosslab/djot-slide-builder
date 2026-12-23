@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 5C*
+# Lecture 05C
 
-@body
+## Thermodynamics
 
-- Thermodynamics
-- Chapter 6
-- Dr. Neil Voss
-- Thursday, February 25, 2027
+## Chapter 6
+
+## Dr. Neil Voss
+
+## February 25, 2027
 
 === layout: section
 
@@ -139,20 +140,19 @@ Native reconstruction needed: 17 positioned diagram labels.
 # Name the 2^nd^ Law of Thermodynamics
 
 === layout: one-panel
-@replaceme
 
 # *2nd Law of Thermodynamics*
 
 @body
 
-![Slide image 6](assets/lect05c-thermo/image_006.png)
+- A cell can lower its entropy by increasing the entropy of its surroundings.
+- In a spontaneous process, the total entropy of the cell and its surroundings increases. The entropy of an isolated system never decreases.
 
-- A cell (system) can decrease in entropy only if a greater increase in entropy occurs in surroundings
+![Dye diffusion from an initially concentrated drop to a dispersed state](assets/lect05c-thermo/dye-mixing-servier.svg)
 
-![Slide image 7](assets/lect05c-thermo/image_007.png)
+@citation
 
-- *Entropy of a closed system always increases*
-- In all spontaneous processes, total entropy of the _universe_ increases
+Beaker and pipette adapted from [Servier Medical Art](https://smart.servier.com/) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 === layout: one-panel
 
@@ -261,25 +261,25 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 === layout: one-panel
 
-# What is the sign of ΔG?
+# What is the sign of &Delta;G?
 
 @body
 
 ![Energy profile with reactants at higher free energy than products](assets/lect05c-thermo/exergonic.drawn.svg)
 
 => appear
-- Exergonic: ΔG < 0. The products have lower free energy.
+- Exergonic: &Delta;G < 0. The products have lower free energy.
 
 === layout: one-panel
 
-# What is the sign of ΔG?
+# What is the sign of &Delta;G?
 
 @body
 
 ![Energy profile with reactants at lower free energy than products](assets/lect05c-thermo/endergonic.drawn.svg)
 
 => appear
-- Endergonic: ΔG > 0. The products have higher free energy.
+- Endergonic: &Delta;G > 0. The products have higher free energy.
 
 === layout: two-panels
 
@@ -291,15 +291,15 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 $$\Delta G = \Delta H - T\Delta S$$
 
-- ΔG < 0: the forward reaction is favored.
-- ΔG = 0: the system is at equilibrium.
-- ΔG > 0: the reverse reaction is favored.
+- &Delta;G < 0: the forward reaction is favored.
+- &Delta;G = 0: the system is at equilibrium.
+- &Delta;G > 0: the reverse reaction is favored.
 
 @right
 
-- ΔG describes reaction direction toward equilibrium.
+- &Delta;G describes reaction direction toward equilibrium.
 - Kinetics describes how fast equilibrium is approached.
-- Enzymes change reaction rate, not ΔG or the equilibrium position.
+- Enzymes change reaction rate, not &Delta;G or the equilibrium position.
 
 === layout: one-panel
 
@@ -346,7 +346,7 @@ If products accumulate, how does Q change?
 
 $$\Delta G = \Delta G^{\circ\prime} + RT \ln Q$$
 
-At equilibrium, Q = K'~eq~ and ΔG = 0:
+At equilibrium, Q = K'~eq~ and &Delta;G = 0:
 
 $$0 = \Delta G^{\circ\prime} + RT \ln K'_{\mathrm{eq}}$$
 
@@ -398,11 +398,11 @@ $$Q = \frac{[C][D]}{[A][B]}$$
 
 $$\Delta G = \Delta G^{\circ\prime} + RT \ln Q$$
 
-At equilibrium, ΔG is zero and Q equals K'~eq~:
+At equilibrium, &Delta;G is zero and Q equals K'~eq~:
 
 $$\Delta G = 0,\qquad Q = K'_{\mathrm{eq}}$$
 
-At 298 K, RT ≈ 2.47 kJ mol^-1^.
+At 298 K, RT &#8776; 2.47 kJ mol^-1^.
 
 === layout: one-panel
 
@@ -410,7 +410,7 @@ At 298 K, RT ≈ 2.47 kJ mol^-1^.
 
 @body
 
-At equilibrium, substitute Q = K'~eq~ and ΔG = 0:
+At equilibrium, substitute Q = K'~eq~ and &Delta;G = 0:
 
 $$0 = \Delta G^{\circ\prime} + RT \ln K'_{\mathrm{eq}}$$
 

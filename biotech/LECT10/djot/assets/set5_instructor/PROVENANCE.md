@@ -10,3 +10,5 @@ beside the current Djot source for classroom rendering and are not Git-tracked.
 
 The current source rewrites surrounding text to avoid preserving outdated numerical or clinical
 claims embedded in the old deck.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

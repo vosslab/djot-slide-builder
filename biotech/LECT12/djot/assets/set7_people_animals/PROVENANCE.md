@@ -14,3 +14,5 @@ the image appeared.
 | `kevin_esvelt.jpg` | Kevin Esvelt, Mice Against Ticks researcher | [Brookhaven National Laboratory news release](https://www.bnl.gov/newsroom/news.php?a=112257) |
 
 The portraits were resized for readable classroom projection on Nov. 19, 2026.
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).

@@ -1,15 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 6F*
+# Lecture 06F
 
-@body
+## Chymotrypsin
 
-- Chymotrypsin
-- Chapter 7
-- Dr. Neil Voss
-- Thursday, March 11, 2027
+## Chapter 7
+
+## Dr. Neil Voss
+
+## March 11, 2027
 
 === layout: two-panels
 @replaceme
@@ -91,7 +92,7 @@ color-theme: biochemistry
 
 @bottom
 
-- Label the four peptide bonds A–D from left to right. Which does chymotrypsin cut?
+- Label the four peptide bonds A-D from left to right. Which does chymotrypsin cut?
 - Bonus: Write the sequence in the chat.
 
 => appear

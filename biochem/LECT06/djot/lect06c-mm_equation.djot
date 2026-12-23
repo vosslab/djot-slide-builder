@@ -1,16 +1,16 @@
 color-theme: biochemistry
 
-=== layout: one-panel
+=== layout: title-slide
 
-# *Lecture 6C*
+# Lecture 06C
 
-@body
+## Introduction to Michaelis-Menten Kinetics
 
-- Introduction to
-- Michaelis-Menten Kinetics
-- Chapters 7
-- Dr. Neil Voss
-- Thursday, March 11, 2027
+## Chapter 7
+
+## Dr. Neil Voss
+
+## March 11, 2027
 
 === layout: one-panel
 hidden: true
@@ -118,7 +118,7 @@ Unfortunately, things are not so simple...
 
 => appear
 
-[× {-E + S → E + P-}]{color=red}
+[&#215; {-E + S &#8594; E + P-}]{color=red}
 
 === layout: one-panel
 
@@ -197,7 +197,7 @@ If 80 mmol of product forms during the first 10 seconds, what is the average rat
 
 => appear
 
-80 mmol ÷ 10 s = 8 mmol/s.
+80 mmol / 10 s = 8 mmol/s.
 
 @speaker-notes
 
@@ -339,7 +339,7 @@ hidden: true
 ![Four-stage enzyme cycle: substrate enters, binds as ES, becomes products in the enzyme, and leaves](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
 
 => appear
-[*× EP — Omit the short-lived enzyme–product complex from the rate model.*]{color=red}
+[*&#215; EP &#8212; Omit the short-lived enzyme&#8211;product complex from the rate model.*]{color=red}
 
 === layout: one-panel
 
@@ -383,13 +383,13 @@ hidden: true
 
 - k~-2~ insignificant
   - \[P\] is low early in the reaction, we are looking at V~0~
-  - So, since \[P\] ≈ 0 and,
-  - rate of E+P → ES, is also 0,
-  - so k~-2~ ≈ 0
+  - So, since \[P\] &#8776; 0 and,
+  - rate of E+P &#8594; ES, is also 0,
+  - so k~-2~ &#8776; 0
 
 => appear
 
-[× {-k~-2~-}]{color=red}
+[&#215; {-k~-2~-}]{color=red}
 
 === layout: one-panel
 @replaceme

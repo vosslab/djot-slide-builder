@@ -72,6 +72,8 @@ measured maps, and molecular tracks outside this table retain their current form
 
 ## Editable figure inputs
 
+For figure replacements, see the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
+
 The polyploidy, deletion and duplication recipes in svg-creative-tools contain the source
 backdrops and editable geometry. The polyploidy recipe defines the nine Chrysanthemum types
 once and places each complete set in its source cell.

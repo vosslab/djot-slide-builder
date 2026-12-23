@@ -214,3 +214,5 @@ The low-resolution sulfanilamide, prescription, 1962 notice, pollen, supplement-
 USP-mark images now share regular panels with native text. The existing Dark Waters poster
 is retained without modification in the `movie-panel` layout. Film metadata is verified against
 [Focus Features](https://www.focusfeatures.com/dark-waters).
+
+For figure replacements, see [image replacement checklist](../../../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
