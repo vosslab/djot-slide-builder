@@ -108,8 +108,8 @@ Compare one base (4), two (16), three (64). Real initiation is context dependent
 
 @top-left
 
-{table-style=standard padding="2pt 4pt"}
-| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+{table-style=standard padding="0pt 4pt"}
+| 1 / 3 | 2: U | 2: C | 2: A | 2: G |
 | --- | --- | --- | --- | --- |
 | U / U | Phe | Ser | Tyr | Cys |
 | U / C | Phe | Ser | Tyr | Cys |
@@ -118,8 +118,8 @@ Compare one base (4), two (16), three (64). Real initiation is context dependent
 
 @top-right
 
-{table-style=standard padding="2pt 4pt"}
-| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+{table-style=standard padding="0pt 4pt"}
+| 1 / 3 | 2: U | 2: C | 2: A | 2: G |
 | --- | --- | --- | --- | --- |
 | C / U | Leu | Pro | His | Arg |
 | C / C | Leu | Pro | His | Arg |
@@ -128,8 +128,8 @@ Compare one base (4), two (16), three (64). Real initiation is context dependent
 
 @bottom-left
 
-{table-style=standard padding="2pt 4pt"}
-| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+{table-style=standard padding="0pt 4pt"}
+| 1 / 3 | 2: U | 2: C | 2: A | 2: G |
 | --- | --- | --- | --- | --- |
 | A / U | Ile | Thr | Asn | Ser |
 | A / C | Ile | Thr | Asn | Ser |
@@ -138,8 +138,8 @@ Compare one base (4), two (16), three (64). Real initiation is context dependent
 
 @bottom-right
 
-{table-style=standard padding="2pt 4pt"}
-| First / Third | 2nd U | 2nd C | 2nd A | 2nd G |
+{table-style=standard padding="0pt 4pt"}
+| 1 / 3 | 2: U | 2: C | 2: A | 2: G |
 | --- | --- | --- | --- | --- |
 | G / U | Val | Ala | Asp | Gly |
 | G / C | Val | Ala | Asp | Gly |
@@ -381,7 +381,11 @@ Look for the 5&prime; end of the mature mRNA and follow it toward the 3&prime; e
 
 @citation
 
-Rao, Ryan, Fletcher, and Tag, Texas A&M, in [OpenStax, Biology 2e, section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Rasterized and resized. Access for free at openstax.org.
+[OpenStax, Biology 2e, section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+@speaker-notes
+
+Figure credit: Rao, Ryan, Fletcher, and Tag, Texas A&M, in OpenStax, Biology 2e. Rasterized and resized. Access for free at openstax.org.
 
 === layout: bookend
 

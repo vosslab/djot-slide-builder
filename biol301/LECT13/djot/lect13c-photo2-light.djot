@@ -27,29 +27,35 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, sections 8.1-8.2.
 
-=== layout: two-over-one-panels
+=== layout: two-panels
 
 # Which Peaks Line Up?
 
-@top-left
+@left
 
-Compare 437 nm and 672 nm on the pigment panel with the nearest action peaks. Where are they closer?
+*Reported peak locations*
 
-@top-right
+- Chlorophyll *a* absorption: 437 and 672 nm
+- Leaf action: blue peak near 450 nm; highest response at 600–625 nm
 
-Leaves used about 12 photons per CO~2~ at 450 nm and 10 at 600–625 nm. Which range fixed more CO~2~ per photon? Write both claims (90 seconds).
+*Photons absorbed per CO~2~ fixed*
 
-@bottom
+- About 12 at 450 nm
+- About 10 at 600–625 nm
 
-![Pigment peaks at 437 and 672 nm. Blue action peak near 450 nm, highest action at 600–625 nm. Engelmann's dots are illustrative](assets/lect13c-photo2-light/three-panel-wavelength-evidence.drawn.svg)
+@right
+
+- Compare each absorption peak with the nearest action peak. Where are they closer?
+- Which range fixed more CO~2~ per absorbed photon?
+- Write both claims (90 seconds). Compare with a partner or check your calculation (45 seconds).
 
 @citation
 
-Original BIOL 301 diagram. Reported peak locations from [Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
+[Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
 
 @speaker-notes
 
-Ask students to compare claims for 45 seconds or check their calculations, then revise or defend. The first and second panels summarize published peak positions in nm from different measurements. The right panel is qualitative and dot counts are illustrative. An example open question is how much photosynthesis occurs at 550 nm.
+The absorption and leaf measurements are from different experiments. Invite students to revise or defend. An open question is how much photosynthesis occurs at 550 nm; these peak locations alone do not answer it.
 
 === layout: one-panel
 
@@ -328,7 +334,7 @@ B. Bacteria would spread more evenly along the algal filaments.
 
 @bottom-right
 
-![Reported action-spectrum peak regions near 450 nm and 600-625 nm](assets/lect13c-photo2-light/pigment-action-qualitative.drawn.svg)
+Leaf action: blue peak near 450 nm; highest response at 600–625 nm.
 
 @citation
 
@@ -338,35 +344,41 @@ B. Bacteria would spread more evenly along the algal filaments.
 
 The action spectrum measures whole-leaf photosynthetic quantum yield, not pigment absorbance. Its response can differ because accessory pigments also absorb light and transfer energy, while absorbed photons are not all used with equal efficiency. The plot marks only source-reported peak regions; it does not supply intermediate measurements.
 
-=== layout: one-plus-two-panels
+=== layout: two-panels
+
+# Which Wavelength Fits The Band?
 
 @left
 
-- Which wavelength falls in the highest-response band of this action spectrum?
-  - A. 420 nm
-  - B. 475 nm
-  - C. 575 nm
-  - D. 625 nm
-  - E. 730 nm
+A leaf action spectrum has a blue peak near 450 nm and its highest response at 600–625 nm.
 
-=> appear
-- [Answer\: D. 625 nm]{color=red}
+Which choice falls in that highest-response band? Choose and explain (30 seconds), then compare or check (45 seconds).
 
-@top-right
+@right
 
-![Chlorophyll a, chlorophyll b, and beta-carotene absorption spectra](assets/lect13c-photo2-light/openstax-8-14-absorption-spectra.jpg)
-
-@bottom-right
-
-![Reported action-spectrum peak regions near 450 nm and 600-625 nm](assets/lect13c-photo2-light/pigment-action-qualitative.drawn.svg)
+- A. 420 nm
+- B. 475 nm
+- C. 575 nm
+- D. 625 nm
+- E. 730 nm
 
 @citation
 
-[OpenStax 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Rao, Ryan, Tag, Fletcher, Hawkins. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org. Peaks: [Plants in Action §1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
+[Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
 
-@speaker-notes
+=== layout: one-panel
 
-The source reports a blue peak near 450 nm and greatest effectiveness at 600-625 nm, so 625 nm fits the reported band. This is a typical leaf quantum-yield comparison, not a whole-plant growth test or universal grow-light recommendation.
+# The Highest-Response Band
+
+@body
+
+- *D. 625 nm* lies in the reported 600–625 nm band.
+- The blue peak is near 450 nm. The source does not give a full curve here.
+- This leaf quantum-yield comparison does not establish whole-plant growth or a universal grow-light choice.
+
+@citation
+
+[Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
 
 === layout: bookend
 

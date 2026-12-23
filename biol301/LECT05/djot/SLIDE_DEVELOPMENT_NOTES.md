@@ -37,9 +37,9 @@ bases, ribose and deoxyribose, nucleotide uses, 5'-to-3' phosphodiester linkage,
 and DNA/RNA distinctions. This deck covers nucleotide structure and information roles. It does
 not teach the later replication and gene-expression mechanisms in detail.
 
-"Audit Four Nucleotide Labels" gives 60 seconds for individual matching, 60 seconds for pair
-comparison, and 30 seconds for revision before adjacent feedback. The nucleotide-component clue
-uses `problems/multiple_choice_statements/biochemistry/nucleotide_components.yml`. The vocabulary
+"Audit Four Nucleotide Labels" gives 60 seconds for individual matching, an explanation of one
+match on one's own or with a partner, and 30 seconds for revision before adjacent feedback. The
+nucleotide-component clue uses `problems/multiple_choice_statements/biochemistry/nucleotide_components.yml`. The vocabulary
 is supported by `problems/matching_sets/biochemistry/macromolecules-biol301.yml`. The in-class
 BPQ adaptation has visible Neil R. Voss, *Biology Problems* (CC BY 4.0) credit.
 
@@ -82,11 +82,23 @@ and `translation-ribosome.drawn.svg`, conceptually based on archived course PDF 
 slide 23 uses `modified-bases.drawn.svg`, whose molecular structures were manually laid out
 from Ferrum structures and checked against the previous archive; the strand-direction prompt uses
 `strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`), slide 28 uses `phosphodiester-linkage.drawn.svg`, slide 30
-uses `base-pairs-attached.drawn.svg`, slide 32 uses `antiparallel-dna-correct.drawn.svg`, and
+uses `base-pairs-attached.drawn.svg`, `Antiparallel Means Opposite Directions` uses
+`antiparallel-dna-connected.drawn.svg`, and
 slide 34 uses `dna-and-trna.drawn.svg`. The course PDF pages 21 and 24-28 provide chain-direction,
 base-pairing, and antiparallel-strand concept references; page 29 provides the DNA/tRNA
 comparison reference. These are local course drawings; no external creator or license is inferred for them. The
 current Djot slide blocks do not use `image_017.jpg`.
+
+The December 23, 2026 BIOL 301 redraw `antiparallel-dna-connected.drawn.svg` retains the A:T
+and G:C rows, with the left strand running 5' to 3' downward. The polygons represent
+deoxyribose sugars, P circles represent phosphates, and solid connectors trace the two
+backbones. A 3' hydroxyl and a 5' terminal phosphate identify the ends of each depicted
+strand. Dashes indicate two hydrogen bonds for A:T and three for G:C. This is a structural
+schematic. Course artwork was created with `illustrations/biol301/antiparallel_duplex.py` in
+the sibling `svg-creative-tools` checkout, using `svg_tools.dna.base_pair_part` and the
+shared palette. The older `antiparallel-dna.drawn.svg` and `antiparallel-dna-correct.drawn.svg`
+remain alongside it. Archived 05C PDF pages 24–28 and OpenStax *Biology 2e* Sections 3.5
+and 14.2 supply structural context.
 
 The ATP image on slide 23 is an unchanged copy of OpenStax *Biology 2e*, Section 6.4, Figure
 6.13. Its source path is `biol301/LECT10/djot/assets/lect10b-energy/openstax-atp-figure-6-13.jpg`; SHA-256

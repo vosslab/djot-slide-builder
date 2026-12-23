@@ -29,19 +29,25 @@ By the end of this lecture, you should be able to:
 
 OpenStax, _Biology 2e_, section 3.5.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # Two Samples, One Shared Clue
 
-@left
+@top-left
 
 ![Phospholipid schematic showing a phosphate-containing head, glycerol, and two fatty-acid tails](assets/lect05c-nucleic/phospholipid-structure-course.drawn.svg)
 
-@right
+@top-right
 
 ![Nucleotide components: phosphate, sugar, and nitrogenous base](assets/lect05c-nucleic/openstax-3-31.jpg)
 
-Both pictures contain phosphate. A label says both are nucleic acids. What other parts would you check? Write or type a prediction; revisit it as evidence accumulates.
+@bottom-left
+
+Both contain phosphate. A label calls both nucleic acids.
+
+@bottom-right
+
+What other parts would you check? Write or type a prediction.
 
 @citation
 
@@ -103,9 +109,11 @@ Match each clue to a label: *purine*, *pyrimidine*, *nucleoside*, or *nucleotide
 - Base attached to a sugar
 - Base and sugar with one or more phosphates
 
-1. Write all four matches. *Commit in 60 seconds.*
-2. Compare reasoning with a partner for 60 seconds.
+1. Pause for 60 seconds to write or type all four matches.
+2. Explain one match in a sentence, on your own or with a partner.
 3. Revise one match or add a one-sentence explanation in 30 seconds.
+
+Check your answers on the next slide.
 
 @citation
 
@@ -308,7 +316,7 @@ Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and 
 
 @right
 
-- Trace the unlabeled strand's sugar-phosphate backbone to the free hydroxyl. Point to that end and record whether it is 3' or 5'. 20 seconds.
+- Pause for 20 seconds. Trace the backbone to the free OH and write or type which end it is, 3' or 5'. Check the next slide.
 - The chain has a sugar-phosphate backbone with bases attached; each nucleotide includes a sugar, base, and phosphate group.
 
 === layout: big-image
@@ -387,11 +395,11 @@ Complementary bases attach to sugars at the 1' carbon.
 
 One DNA strand reads *5'-A T G C-3'*. In DNA, A pairs with T and G pairs with C.
 
-Write or type the complementary strand below it, including both end labels. Work alone for 30 seconds; compare for 30 seconds and revise.
+Pause for 30 seconds. Write or type the complementary strand below it, including both end labels. Explain why you placed the ends there, then check the next slide.
 
 @speaker-notes
 
-Pause before the next slide for recording. Listen for a correct sequence written in the wrong orientation. The base pairs determine the partner sequence; antiparallel orientation determines where its ends go.
+In class, give 30 seconds to compare and revise with a partner. Pause before the next slide for recording. Listen for a correct sequence written in the wrong orientation. The base pairs determine the partner sequence. Antiparallel orientation determines where its ends go.
 
 === layout: one-panel
 
@@ -410,11 +418,12 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 
 @left
 
-![Antiparallel DNA strands with linked pentose sugars, complementary base pairs, and 5-prime and 3-prime ends](assets/lect05c-nucleic/antiparallel-dna-correct.drawn.svg)
+![A and G on the downward 5-prime-to-3-prime strand pair with T and C on the upward strand. Phosphate and sugar alternate on each backbone, and each 3-prime end has a free OH.](assets/lect05c-nucleic/antiparallel-dna-connected.drawn.svg)
 
 @right
 
-- The two strands run in opposite 5' to 3' directions.
+- Follow each arrow from 5' to 3'. The sugars and phosphates (P) form the two backbones.
+- A and T pair through two hydrogen bonds. G and C pair through three.
 
 
 === layout: one-panel

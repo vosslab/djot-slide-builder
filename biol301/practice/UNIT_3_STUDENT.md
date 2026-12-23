@@ -24,6 +24,10 @@ can move in opposite directions. Then state one limit of the comparison.
    the DNA and gene-count values that back your claim.
 3. Revise or defend your label for 1 minute. Mark what you changed or kept and say why.
 
+See [Goffeau et al.](https://pubmed.ncbi.nlm.nih.gov/8849441/),
+[Schmutz et al.](https://www.ars.usda.gov/research/publications/publication/?seqNo115=246548),
+[Ensembl Plants soybean estimate](https://jun2026-plants.ensembl.org/Glycine_max/Info/Index),
+and [Nystedt et al.](https://doi.org/10.1038/nature12211).
 
 ## 17C - Did the color change last?
 
@@ -97,7 +101,7 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 Adapted with background from OpenStax, [Biology 2e](https://openstax.org/details/books/biology-2e) (CC BY-NC-SA 4.0).
 
 
-## 18D - Packaging is not more DNA
+## 18D - Copying or compaction?
 
 ### Case
 
@@ -167,7 +171,7 @@ left through the same bases.
 
 Work alone for 2 minutes. For each promoter, label the template and write the RNA for these
 five bases in the 5'-to-3' direction. Mark whether the RNA grows at the left or right end of
-the drawing. RNA polymerase reads its template 3' to 5'. Compare for 2 minutes or trace the
+the layout. RNA polymerase reads its template 3' to 5'. Compare for 2 minutes or trace the
 order of the copied bases on your own. Revise or defend one answer in 1 minute.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
@@ -200,7 +204,7 @@ Compare with a partner or check which outcomes the studies actually measured. Re
 one sentence and mark what you changed or kept.
 
 
-## 20C - Read the junctions first
+## 20C - Exon order in a processed message
 
 A model pre-mRNA contains exons A-B-C-D-E from 5' to 3'. A junction is where two retained exons
 meet. Each row lists all the consecutive exon joins in one reported mature RNA. Retained exons
@@ -228,9 +232,10 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 A mature mRNA is read from 5' to 3'. In this model, translation begins at the first AUG. One
 nucleotide was deleted from the second translated codon. Compare the two segments.
 
-| Reference mRNA | 5'-GCAUGGCUUAACCG-3' |
+| Segment | mRNA (5' to 3') |
 | --- | --- |
-| Altered mRNA | 5'-GCAUGGUUAACCG-3' |
+| Reference | `GCAUGGCUUAACCG` |
+| Altered | `GCAUGGUUAACCG` |
 
 Use only these codon meanings:
 
@@ -283,10 +288,10 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Case
 
-A eukaryotic cell makes two model proteins. R has a signal that works as soon as that part of the
-growing chain emerges. S lacks this signal and has no other targeting information in this model.
-The signal can direct the ribosome and growing chain to a channel in the rough endoplasmic
-reticulum (ER).
+A eukaryotic cell makes two model proteins. R is made for secretion and has a signal that works
+as soon as that part of the growing chain emerges. S lacks this signal and has no other targeting
+information in this model. The signal can direct the ribosome and growing chain to a channel in
+the rough endoplasmic reticulum (ER).
 
 ### Your task
 
@@ -297,7 +302,7 @@ reticulum (ER).
 3. *Revise for 2 minutes.* Use your routes to explain how one protein enters the ER while the
    other stays in the cytosol.
 
-Adapted with background from OpenStax, [Biology 2e, section 15.5](https://openstax.org/details/books/biology-2e) (CC BY-NC-SA 4.0).
+Adapted with background from OpenStax, [Biology 2e](https://openstax.org/details/books/biology-2e), sections 4.3 and 15.5 (CC BY-NC-SA 4.0).
 
 ## 22C - Translation accuracy transfer
 
@@ -346,7 +351,8 @@ protein function.
 Translate the reference and variants A-C. Classify each variant as silent, missense, or nonsense
 compared with the reference. Work alone for 2 minutes. Compare one classification with a partner for
 3 minutes, or check the codons against the table on your own. Revise or defend one answer for 1
-minute. Base your classification on the peptide; the table does not show protein function.
+minute. Then name the two versions you would compare at equal protein amounts to ask whether the
+amino-acid substitution changes activity.
 
 ## 22E - Track a checkpoint response
 
@@ -366,8 +372,8 @@ observation that distinguishes the lines. Revise or defend your claim for 1 minu
 ## 23B - What made the cell count rise?
 
 In a fictional breast-duct model, Line 2 resumed dividing before its DNA damage was repaired.
-In a separate observation, both lines start at 80 cells. No cells enter or leave except through
-division or death. Normal tissue density would usually stop net growth.
+In a separate observation, both lines start at 80 cells. Division adds cells and death removes
+them. None enter or migrate away. At high enough density, this tissue would usually stop growing.
 
 | Group | Cells added by division | Cells lost through death |
 | --- | ---: | ---: |
@@ -548,14 +554,15 @@ In these fictional records, cells have a membrane, cytoplasm, and ribosomes. A f
 | Record | Observation |
 | --- | --- |
 | A | Membrane, cytoplasm, DNA, and ribosomes are observed |
-| B | Genetic material and protein coat observed, cytoplasm and ribosomes explicitly absent |
+| B | Outer membrane, genetic material, and protein coat observed. Cytoplasm and ribosomes absent. |
 | C | Circular RNA observed, cell, cytoplasm, and ribosomes absent, protein coat not reported |
 | D | Protein-only agent with DNA, RNA, cell, cytoplasm, and ribosomes explicitly absent |
 
 ### Your task
 
-Work alone for 3 minutes. Classify each record as cellular or acellular and underline the clue that
-settles it. For C, name the feature that remains unknown.
+Work alone for 3 minutes. An exhibit label calls A and B cells because both have membranes.
+Correct the label and cite the records. Classify C and D as cellular or acellular and name C's
+unreported feature.
 
 Compare one answer with a partner for 3 minutes, or check whether each missing detail was reported
 absent or simply left out. Revise or defend one label for 1 minute. Give a reason without guessing

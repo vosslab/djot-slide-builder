@@ -576,6 +576,7 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 - NEVER repeat an icebreaker in the same course semester, including reworded repeats.
   The manager must check the whole semester. If no fresh prompt can be found or verified,
   I would rather have a visible REPLACEME placeholder with `@replaceme` than a repeat.
+- REPLACEME slides are always acceptable. Do not treat them as build failures (December 23, 2026).
 
 - Agenda content must be grouped under its chapter. Genetics LECT11 groups Gene Trees,
   Gene Tree Group Activity, and Evolutionary Time under Chapter 11.

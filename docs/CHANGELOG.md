@@ -40,6 +40,16 @@
 
 ### Fixes and Maintenance
 
+- Make all 11 molecule drawings visible in 11C matching sets.
+  Letter each drawing at projection size across three matching pages, followed by three
+  corresponding keys, instead of relying on alt text for identification.
+- Correct replication and tRNA diagrams in 18C and 21C.
+  Fix 18C replication-band positions and pair the old/light strands in its duplexes. Reconnect
+  both molecular ends of 21C tRNA, joining alanine to the CCA end and the anticodon to its partner.
+- Improve table fit, fimbriae cropping, and habitat attribution.
+  Reflow columns in 07B and 08B, crop 08B's fimbriae panel B while keeping its 200 nm scale bar
+  intact, and correct the cited habitat distinction in 22B.
+
 - In BIOL 301, qualify 11B's cat temperature-response curve as an illustration, put bread-dough evidence before the fermentation pathway in 12C, and defer 13B's full oxygen-source pathway diagrams until after 13D's isotope evidence.
 - Give 22B one concise live route, with an image-based ribosome task and an independent reasoning check; keep the optional history and research gallery for later study. Timing remains a planning estimate, not a measured result.
 
@@ -63,6 +73,12 @@
 
 ### Developer Tests and Notes
 
+- Build and verify all 99 BIOL 301 slide decks.
+  At this checkpoint, native lint covered 3,340 ODP slides and 41 hidden slides across 99 decks.
+  the 198 ODP/PDF files include 3,299 PDF pages and ten writing decks. Fit advisories across
+  three layouts were nonblocking.
+- Connect 05C's base-pair and backbone schema, and label 18D graph axes with units.
+  Add the initial slide reflow for these changes.
 - Test that public figure credits omit hidden slides, private notes, and partly cleared images.
   Keep the remaining rebuild checks local to this review.
 

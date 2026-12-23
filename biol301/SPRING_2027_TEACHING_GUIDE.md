@@ -5,10 +5,13 @@ Thursdays teach 9:30-10:40 a.m., use 10:40-10:45 for logistics, and break until 
 again 11:00-11:45, with logistics through 11:50. The minutes below are planning estimates and
 include student work, feedback, and deck changes. Spring Break is Mar 1-7. Feb 18 and Mar 25 are
 provisional exam dates. Finals begin May 4, and the BIOL 301 final date and time are pending.
-See [SPRING_2027_INVENTORY.md](SPRING_2027_INVENTORY.md) for the full schedule and orientation.
+The Jan 19 orientation and announcement come before Day 02. See
+[SPRING_2027_INVENTORY.md](SPRING_2027_INVENTORY.md) for the full schedule.
 
-Follow the named slide headings in order. Jump over study sections during class and pick up at
-`Key Takeaways` unless a day names another stop. For each class decision, start with a private
+Follow the named slide headings in order. In a response cue like 45/60/30 s, the times are
+for a first answer, comparison, and revision. Jump over study sections to `Key Takeaways`,
+or close the deck if its study section comes after the takeaways. Use any different stop
+named in the day's route. For each class decision, start with a private
 written or typed answer, then let students compare reasons or check solo and mark what they would
 change. Pause on the prompt when recording and show the feedback after the pause. If time runs
 short, drop a supporting example and keep the decision and feedback together.
@@ -52,15 +55,18 @@ OpenStax Biology 2e sections and the page lookup.
   most carbon neighbors (45 s solo, 45 s compare). Use `Follow the Carbon Neighbors` to check
   C has four, B has three, and A has at most two. Compare what a formula lets you calculate
   (mass) with what needs a structure (connectivity). Use cis/trans butene and the alanine mirror
-  pair, then keep the six-carbon problem (45/45 s, E) and the functional-group BPQ (60/60 s).
-  Have students distinguish carboxyl from a simpler carbonyl in structure C. End by tracing the
-  terminal phosphate in ATP hydrolysis. Jump past `Carbon and Functional Groups for Review`.
+  pair, then keep the six-carbon problem (45/45 s, E). At the BPQ just after
+  `Sulfhydryl, Phosphate, and Methyl` (60/60 s), match A-D and choose the energy-transfer group
+  before revealing D, phosphate. Ask what distinguishes the carboxyl group from the carbonyl
+  in the ketone example. Trace ATP's terminal phosphate, then skip
+  `Carbon and Functional Groups for Review`.
   Keep the water on the board for 04B.
 
 ### 04 - Thu Jan 28
 
-- **9:30 | 04B, 22 min | 04B p. 4.** Open on `What Happens to the Cut Ends?`. Keep the lipid
-  exception in the polymer discussion, then stop at `Predict the Products of Hydrolysis`
+- **9:30 | 04B, 22 min | 04B p. 4.** Open on `What Happens to the Cut Ends?`. Pause on the BPQ
+  asking which class generally lacks repeating monomers, then reveal B, lipids. Stop next at
+  `Predict the Products of Hydrolysis`
   (45 s solo, 60 s compare, 30 s revise). On `Worked Feedback: Count Units and Track Water`,
   count A through E, with H on C and OH on D. Reverse the split and check it against the maltose
   structures. Carry the glucose link to 04C.
@@ -84,11 +90,11 @@ OpenStax Biology 2e sections and the page lookup.
 ### 05 - Tue Feb 2
 
 - **05C, 28 min | 05C p. 8.** At `Two Samples, One Shared Clue`, take a phosphate prediction and
-  hold it through the nucleotide-parts check. At `Feedback: Identify The Parts In Each Clue`,
-  locate sugar and base on one side, glycerol and tails on the other. Keep the sample-label BPQ.
+  hold it through `Audit Four Nucleotide Labels` (BPQ). At `Feedback: Identify The Parts In Each
+  Clue`, locate sugar and base on one side, glycerol and tails on the other.
   At `Predict A Partner Strand`, give 1 min to write both ends and bases. On `Feedback: Read Both
   Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Use one DNA-to-RNA-to-protein map.
-- **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (90 s solo, 2 min
+- **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (BPQ, 90 s solo, 2 min
   compare, 30 s revise). On `Feedback: Use the Whole Structure`, check A protein, B carbohydrate,
   C phospholipid and D nucleic acid. If phosphate seems decisive, ask what else appears on C and
   D. Give 1 min to the overview, 3 min to the tracer and a bond/fat example, 4 min to the two
@@ -106,8 +112,9 @@ OpenStax Biology 2e sections and the page lookup.
 - **9:30 continued | 06C, 52 min | 06C p. 11.** At `A Bigger Image Is Not More Detail`, choose a
   record for resolving features and another for seeing motion (45/60/30 s). `Check the Image
   Claims` distinguishes enlargement from resolution and a fixed specimen from live observation.
-  Estimate the width of the dark-rimmed yeast cell below ruler mark 6. Use the stated calibration
-  and `Check the Yeast Measurement` (about 7 micrometres). Show one matched light-microscopy
+  Point to the dark-rimmed yeast cell below ruler mark 6. Give 45 s to estimate from the ruler,
+  then 30 s to compare. At `Check the Yeast Measurement`, use 6 of 10 spaces across an
+  11-micrometre interval to get about 7 micrometres. Show one matched light-microscopy
   comparison, one fluorescence example, one optical section, the surface and section views of
   cilia, and one serial tissue comparison. Use one prokaryote/eukaryote comparison and one membrane
   image. Leave equipment, extra modality images, and the full stack for study. **Stop at `THE END`.**
@@ -215,11 +222,11 @@ OpenStax Biology 2e sections and the page lookup.
 
 ### 13 - Thu Mar 11
 
-- **9:30 | 13B, 28 min | 13B p. 24.** At `How Does A Leaf Turn Light Into Sugar?`, take separate
-  predictions for the carbon in sugar, the energy input, and the source of released oxygen.
+- **9:30 | 13B, 28 min | 13B p. 24.** At `How Does A Leaf Turn Light Into Sugar?`, take 45 s for
+  separate predictions for the carbon in sugar, the energy input, and the source of released oxygen.
   Explain carbon from CO2 and contrast a light user with a vent chemoautotroph. Sketch the leaf
   to chloroplast route and trace thylakoid/stroma and the return carriers. **Keep the oxygen-source
-  prediction unresolved.** Jump over `Study The Leaf And Chloroplast` to `Key Takeaways`, and
+  prediction unresolved.** Jump over `Leaf And Chloroplast Review After 13D` to `Key Takeaways`, and
   defer `Why Does Water Appear Twice?` and `Follow All Four Stages` until after the 13D reveal.
 - **9:30 continued | 13C, 42 min | 13C p. 25.** At `Which Peaks Line Up?`, have students cite
   a wavelength and the kind of measurement. Distinguish absorption, action and photon energy.
@@ -317,11 +324,13 @@ OpenStax Biology 2e sections and the page lookup.
   Width?`, use Photo 51 and the chemical models for separate claims about helix, width, and base
   pairing. Name who produced the evidence. Save a labeled antiparallel duplex, then skip
   `Historical Reading`.
-- **9:30 continued | 18C, 47 min | 18C p. 40.** Hold each model's band predictions before showing
-  the next observed round. One intermediate band rules out conservative copying in round one.
-  Intermediate and light bands rule out the dispersive prediction in round two. Use origin,
-  primer and dTTP to build the fork. **Stop on `Predict the New-Strand Directions`** after 2 min
-  solo and 2 min compare/revise. Keep the drawing and leave the answer closed.
+- **9:30 continued | 18C, 47 min | 18C p. 40.** Compare the three predicted band patterns, then
+  give 90/60/30 s at `Which Model Survives Each Round?`. At
+  `Feedback: One Old Strand in Each First Copy`, the one intermediate band rules out
+  conservative copying in round one. Intermediate and light bands rule out the dispersive
+  prediction in round two. Use origin, primer and dTTP to build the fork. **Stop on
+  `Predict the New-Strand Directions`** after 2 min solo and 2 min compare/revise.
+  Keep the drawing and leave the answer closed.
 - **11:00 | 18C, 21 min.** Resume at `Return: Fix the Growing-End Arrows`. Ask students to mark
   the growing 3' end before `What If the Fork Moves Left?`. The other strand leads. At `Which
   Fork Job Failed?` (BPQ), keep priming, extending and joining as distinct jobs. Compare a mismatch
@@ -382,26 +391,29 @@ OpenStax Biology 2e sections and the page lookup.
 - **9:30 | 22B, 23 min | 22B p. 48.** Start at `Where Does a Secreted Protein Begin?` (1 min
   each to write, compare and revise). Return to the cargo from 06D: translation starts free in
   the cytosol, and the emerging signal routes the complex to the ER. Use `Evidence: Which
-  Ribosomes Bind Membranes?` (30/30 s) to check the evidence for cargo-dependent targeting. Use
-  one view of the evidence behind a structure model and the subunit pairing. Protect 5 min
+  Ribosomes Bind Membranes?` (30/30 s) to check the evidence for cargo-dependent targeting.
+  Take about 6 min for targeting and evidence, then 6 min for `From Diffraction to Electron Density`
+  and one historical comparison. Use about 4 min for the two subunits. Protect 5 min
   (2/2/1) for `Ribosome Snapshot: Match Form to Function` and its labeled figure, then show
   `Ribosome Snapshot: Reasoning Check`. Small subunit binds mRNA, large subunit joins amino acids.
-  Finish at `Key Takeaways`. Leave the extended crystallography, model history and extra
-  comparisons in `Study Reference: Stop Live Here`.
+  Take the last 2 min to check both roles and finish at `Key Takeaways`. Leave the extended
+  crystallography, model history and extra comparisons in `Study Reference: Stop Live Here`.
 - **9:30 continued | 22C, 47 min | 22C p. 49.** Use the oriented initiation, elongation, and
-  termination frames. Follow the chain through the A, P, and E sites and compare one polysome
+  termination frames. Track the incoming tRNA at A, chain-bearing tRNA moving to P, and empty
+  tRNA leaving from E. Compare one polysome
   view with its model. At `Predict: Failed Release`, give the 3-minute decision before
   `Feedback: Release the Polypeptide`. **Stop after the hydrolysis image under
   `Release: Water Frees the Polypeptide`**, before 10:40 logistics. Save dissociation and reuse
   for study.
-- **11:00 | 22C, 5 min.** Reopen at the second `How many ATP equivalents does a 100-residue
+- **11:00 | 22C, 5 min.** Reopen at the `How many ATP equivalents does a 100-residue
   polypeptide require?` page, the one with the counting assumptions. Protect 2 min solo, 2 min
   compare, and 1 min revise. Show `Example: 100 residues cost 400 ATP equivalents` as the handoff
   to 22D. The model counts 200 for charging and 200 GTP equivalents. Use one sentence to distinguish
   release hydrolysis from the modeled GTP cost.
 - **11:00 continued | 22D, 17 min | 22D p. 50.** At `Interpret the Observed Protein Sequences`,
-  classify A unchanged, B missense, C nonsense, D frameshift before the `Feedback: Sequence
-  Effect and Function Are Different Claims` reveal. Keep the BPQ beginning `Which steps both help
+  keep 6 min (2/3/1) to classify A unchanged, B missense, C nonsense, D frameshift. At
+  `Feedback: Sequence Effect and Function Are Different Claims`, ask for evidence of activity.
+  Keep the BPQ beginning `Which steps both help
   translation add the correct amino acid?` closed until a choice and reason. Reveal C, pairing
   and correct attachment. Use the one- versus three-base deletion figures, then go straight to
   the takeaways. Ask what measured result would show an effect in the cell.
@@ -429,7 +441,7 @@ OpenStax Biology 2e sections and the page lookup.
   estimated count on their own denominators.
 - **23E, 15 min | 23E p. 55.** On `Which Cells Changed?`, compare matched groups before the
   reveal. Fewer cells could reflect less division or more cell loss. Distinguish treatment reach
-  from recognition and inhibition. Keep 5 min at `Practice: Interpret a Selectivity Observation`
+  from recognition and inhibition. Keep 5 min (2/2/1) at `Practice: Interpret a Selectivity Observation`
   and show `Feedback: What the Model Shows`. Read the denominators and keep the measured outcomes
   separate. Use one quick recognition check if time allows. Leave `Study Pages` in all four
   decks for later, including the dated cases on risk, survival, and screening.
@@ -457,8 +469,8 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **25B, 21 min | 25B p. 58.** Reuse the cargo route from 06D and 22B. At `What Changed: Protein
   Amount or Activity?`, give 90 s solo, 90 s to compare and 2 min for feedback. Equal amounts with
-  different activity leave several possible changes in protein state. Compare two ways to cleave
-  a precursor and one phosphorylation. Predict the effect of a missing tag before the proteasome
+  different activity leave several possible changes in protein state. Compare two precursor
+  cleavage examples, then follow one phosphate. Predict the effect of a missing tag before the proteasome
   frames. Close at `Can We Tell Why Less Protein Remains?` by asking how to separate production
   and removal. Jump from `Key Takeaways` to `THE END`.
 - **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
@@ -480,7 +492,9 @@ OpenStax Biology 2e sections and the page lookup.
   Tell Us?`, ask which conclusion follows from geometry. Use `Feedback: Match A Claim To Its
   Evidence` to leave genome and host open. Separate capsid from envelope and put the broad
   events in order before the general model. Use the retrovirus example to revisit the direction
-  of information flow. **Stop at `THE END`.**
+  of information flow. The practice on p. 61 counts shared edges and vertices separately from
+  subunits.
+  **Stop at `THE END`.**
 - **11:00 | 26D, 20 min | 26D p. 62.** Resume at `After The Break: Follow The Structure`. Keep
   `Commit To A Classification`, `Compare, Then Revise` and `Feedback: Follow The Structure`
   together. Ask students to cite which features support cell, particle, viroid or prion and mark

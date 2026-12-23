@@ -239,17 +239,21 @@ Ask students which stage supplies the timing evidence. Use the same chromosome c
 
 # Study the Models and Data
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Lymphocyte Telomere Length Varies Across Age*
+# Lymphocyte Telomere Length Across Ages
 
-@body
+@left
 
 ![Measured lymphocyte telomere lengths and modeled percentile curves by age; telomere length is in kilobases, age is in years, and n equals 835 healthy individuals.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-percentile-curves.png)
 
-Horizontal axis: age (years).
+@right
 
-Each point is a cross-sectional measurement. Compare people of similar age before comparing age groups.
+- Horizontal axis: age (years)
+- Vertical axis: telomere length (kb)
+- Each point is a cross-sectional measurement.
+
+Compare people of similar age before comparing age groups.
 
 @citation
 
@@ -298,7 +302,7 @@ Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
   - Chromatid
   - Chromosome
 
-This illustration summarizes the classic textbook model; it is not a universal, directly observed step-by-step pathway.
+This classic textbook model is not a universal, directly observed pathway.
 
 === layout: one-panel
 # Order the Structures by Scale
