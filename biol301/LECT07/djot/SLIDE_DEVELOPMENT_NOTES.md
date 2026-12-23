@@ -7,6 +7,12 @@
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), section 4.5, "The Cytoskeleton."
   It supports the three fiber classes, their structures, and support roles, but not every legacy
   example. No OpenStax figure art is used. The local match index lists no relevant BPQ item.
+- 2026-12-23: `filament-comparison.drawn.svg` is an original Codex-created course schematic for
+  the live Cytoskeleton comparison and its study repeat. It replaces the unlabeled support sketch
+  and the older three-family schematic. Structures are simplified, not to scale: two actin strands,
+  a rope-like intermediate filament, and an open hollow tubulin tube. Approximate diameters and
+  roles follow OpenStax 4.5; the shapes are original, not reproduced figure art. The figure's
+  labels are embedded SVG text; the slide heading and surrounding instruction remain editable.
 - Activity. "Structural Failure Diagnosis," 30 seconds to commit to a structure and reason,
   45 seconds to compare with a partner, then revise. Barkley and Major (2018), Chapter 2,
   "Integrating Lectures and Active Learning," subsection "Asking Students Questions," informs

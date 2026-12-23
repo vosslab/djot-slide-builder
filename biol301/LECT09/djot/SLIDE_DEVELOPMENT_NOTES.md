@@ -34,7 +34,7 @@ Import record: `assets/lect09c-membranes_2/import_report.json`.
 Source evidence is the original 84-page 2024 PDF, four old-view sheets, imported baseline, and import report. The six sodium-potassium pump stages checked against PDF pages 46-51 remain in order as original course drawings; the old Pearson-marked pump panels are not active. The current celery pair uses `celery-blue-servier.svg` and `celery-yellow-servier.svg` at source slides 34-35; each adapts the beaker icon from Servier Medical Art via Bioicons, credited on-slide under CC BY 3.0.
 
 - OpenStax figures retained from the source chapter: Figure 5.2 (slide 4); 5.8 (slides 8 and 10); 5.11 (slides 11 and 17); 5.12 (slide 22); 5.18 (slide 53); 5.9 (slide 55); and Figure 4.18 (slides 6 and 79). The unchanged extracted figures are scaled for placement. Their slide citations give the source sections, contributor credits, CC BY-NC-SA 4.0 including NonCommercial, and OpenStax access attribution.
-- Caption credits: Figure 4.18, modification of work by Magnus Manske; 5.8, modification of work by Mariana Ruiz Villareal; 5.12, Tag, Rao, Hawkins, and Fletcher (Texas A&M); 5.18, modification of Lupask/Wikimedia Commons; 5.9, Rao, Ryan, Tag, and Fletcher (Texas A&M). Figure 5.18's source is [Lupask's CC0 Wikimedia original](https://commons.wikimedia.org/wiki/File:Porters.PNG).
+- Caption credits: Figure 4.18, modification of work by Magnus Manske; 5.8, modification of work by Mariana Ruiz Villareal; 5.12, Tag, Rao, Hawkins, and Fletcher (Texas A&M); 5.18, modification of Lupask/Wikimedia Commons; 5.9, Rao, Ryan, Tag, and Fletcher (Texas A&M). Figure 5.18's source is [Lupask's public-domain-dedicated Wikimedia original](https://commons.wikimedia.org/wiki/File:Porters.PNG).
 - Slide 29: unmodified [Paramecium optical micrograph](https://commons.wikimedia.org/wiki/File:Paramecium.jpg) by Barfooz, CC BY-SA 3.0, replaces OpenStax Figure 5.15. The Commons source describes the two bright bubbles as contractile vacuoles. No scale is claimed: the source photo has none, and the separate provenance of the OpenStax scale-bar data was not established. OpenStax credits NIH for its visually matching micrograph, which conflicts with the Commons attribution; this slide uses the independently licensed Commons photo directly.
 - Earlier slide 76: [Endocytosis types](https://commons.wikimedia.org/wiki/File:Endocytosis_types.svg), an original public-domain diagram by Mariana Ruiz Villareal, replaces OpenStax Figure 5.23. The right panel shows selective binding, a coated pit, and a coated vesicle; adjacent panels compare other uptake modes. The exact Commons download is preserved as `ruiz-endocytosis-types.svg`. The active `ruiz-endocytosis-types-normalized.svg` removes the SVG 1.1 DTD declaration so the deck compiler can read it. The drawing and viewBox are unchanged. The normalized copy was inspected after rendering at 720 pixels with librsvg. This independent replacement does not establish the exact source of OpenStax's adaptation.
 
@@ -44,10 +44,10 @@ Source evidence is the original 84-page 2024 PDF, four old-view sheets, imported
   Bilayer's Hydrophobic Interior` via its canonical `repo:` path. It provides the same
   head, tail, water and interior orientation as Lecture 04D. No change was made to the bytes.
   The existing course illustration at `Membrane Protein Mixing` summarizes L. D. Frye and
-  M. Edidin (1970), *Journal of Cell Science* 7:319–335. The assignment remains OpenStax
+  M. Edidin (1970), *Journal of Cell Science* 7:319-335. The assignment remains OpenStax
   Biology 2e section 5.1. Historical references and the old case documentation above use
   the earlier slide order.
-- `β-Barrel Bacterial Pore`, in the 09B study block, uses `porin-endon.image.svg` (SHA-256
+- `&beta;-Barrel Bacterial Pore`, in the 09B study block, uses `porin-endon.image.svg` (SHA-256
   `945f03ffae59a658e5bad929c29e0fbcfef143115f758a4341297add8c053725`). The right-hand view is the
   end-on molecular rendering of [PDB 1PRN, chain A](https://www.rcsb.org/structure/1PRN), deposited
   by Andreas Kreusch and Georg E. Schulz. The extracted chain input's SHA-256 is

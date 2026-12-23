@@ -102,11 +102,11 @@ note cue to identify them.
   article supplies the biological evidence. [Matheos et al. (2004)](https://doi.org/10.1083/jcb.200309089).
 - **16B5, Developmental Cell Death: Read the Evidence.** The original BIOL 301 diagram sits beside
   the resized OpenStax photograph. The current attribution specifies that OpenStax adapted the
-  image from Michal Mañas and the course resized it. The 500 µm bar remains visible. The diagram
+  image from Michal Manas and the course resized it. The 500 µm bar remains visible. The diagram
   summarizes an interpretation of tissue removal, and the light micrograph shows one stage.
   Slides ask for an additional observation, then address apoptosis, death triggers, the tumor
   example and autophagy. The original TEM Figure 4 remains with the two later crops. The A and D
-  captions say “cropped,” identify the panel, link CC BY 4.0 and retain the arrows and scale bars.
+  captions say "cropped," identify the panel, link CC BY 4.0 and retain the arrows and scale bars.
   [OpenStax Figure 9.15](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal),
   [Balvan et al. Figure 4](https://doi.org/10.1371/journal.pone.0121674.g004),
   [interdigital apoptosis evidence](https://pubmed.ncbi.nlm.nih.gov/7604973/).

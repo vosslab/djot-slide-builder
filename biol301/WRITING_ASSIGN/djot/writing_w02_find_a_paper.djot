@@ -157,70 +157,97 @@ paper, have them confirm that they can save a complete PDF and match it to their
 
 ## A search hit gives you a list of names. Open the paper. Which lab goes with which name?
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Follow the Affiliation Letters
 
-![The TMaCS paper header lists Jianhua Zhao with superscripts a and b above five lettered affiliations.](assets/source_originals/original_cc7cdfc8b59a713c.png)
+@body
 
-@caption
+*TMaCS: A hybrid template matching and classification system for partially-automated particle selection*
 
-Find Jianhua Zhao. Why are there two little letters after one name?
+Jianhua Zhao^a, b^, Marcus A. Brubaker^c, d^, John L. Rubinstein^a, b, e^
 
-@speaker-notes
+^a^ Hospital for Sick Children Research Institute
+^b^ Medical Biophysics, University of Toronto
+^c^ Computer Sciences, University of Toronto
+^d^ Toyota Technological Institute at Chicago
+^e^ Biochemistry, University of Toronto
 
-Give students a moment to follow both letters. The address in Chicago is on this paper, too.
-Can they tell from the byline whether it belongs to Zhao?
+Why are there two letters after Zhao? Think, then follow both.
 
-=== layout: big-image
+@citation
 
-@image
-
-![Detail of the TMaCS byline and its first two affiliations, the Hospital for Sick Children Research Institute and the University of Toronto.](assets/source_originals/tmacs_zhao_affiliations.png)
-
-@caption
-
-Follow Zhao's *a* to the Hospital for Sick Children and *b* to the University of Toronto.
+[Zhao et al., TMaCS](https://doi.org/10.1016/j.jsb.2012.12.010)
 
 @speaker-notes
 
-The letters can also be shared. Rubinstein has both a and b and one more affiliation, e.
-In the full header, Brubaker's d points to the Toyota Technological Institute at Chicago.
+Give students time to follow the letters before advancing. Does the Chicago address belong
+to Zhao? Ask them to identify its letter and match it to a name.
 
-=== layout: stacked-panels
+=== layout: one-panel
 
-@top
+# Zhao Has Two Affiliations
 
-![The FASTDEF journal header shows J. Vargas first, with a letter a and a green envelope. S. Jonic has a letter c that points to the Paris affiliation.](assets/source_originals/original_24805204f67c5c82.png)
+@body
 
-@bottom
+Jianhua Zhao^a, b^; John L. Rubinstein^a, b, e^
 
-![The start of the FASTDEF byline enlarged. The envelope follows J. Vargas. Superscript letters appear beside Vargas, Otón, Marabini, and Jonic.](assets/source_originals/fastdef_correspondence.png)
+^a^ Hospital for Sick Children Research Institute
+^b^ Medical Biophysics, University of Toronto
+^e^ Biochemistry, University of Toronto
 
-Who gets the email on this paper? Which letter would you follow to find that person's lab?
+Both share a and b. Brubaker's d points to the Chicago institution.
+
+@citation
+
+[Zhao et al., TMaCS](https://doi.org/10.1016/j.jsb.2012.12.010)
+
+=== layout: one-panel
+
+# Who Gets the Email?
+
+@body
+
+*FASTDEF: Fast defocus and astigmatism estimation for high-throughput transmission electron microscopy*
+
+J. Vargas^a^ (corresponding author), J. Otón^a^, R. Marabini^b^, S. Jonic^c^, J.M. de la Rosa-Trevín^a^, J.M. Carazo^a^, C.O.S. Sorzano^a^
+
+^a^ Biocomputing Unit, Madrid; ^b^ Universidad Autónoma de Madrid; ^c^ IMPMC, Paris
+
+Who gets the email? Which letter points to that author's lab?
+
+@citation
+
+[Vargas et al., FASTDEF](https://doi.org/10.1016/j.jsb.2012.12.006)
 
 @speaker-notes
 
-The envelope is next to J. Vargas, the first author. The a points to the Biocomputing Unit
-in Madrid. Ask students who else on this paper shares a with Vargas. Then find S. Jonic's c,
-which points to Paris. Author order alone won't give you an email address.
+Let students answer first. Vargas is corresponding author; a points to the Biocomputing Unit
+in Madrid. Ask who else shares a and where Jonic's c points. Order alone does not identify
+correspondence.
 
-=== layout: stacked-panels
+=== layout: one-panel
 
-@top
+# The Corresponding Author Moved
 
-![The DoG Picker and TiltPicker paper header shows N.R. Voss and C.K. Yoshioka with both the letter a and the number 1. B. Carragher, the last author, has the envelope.](assets/source_originals/original_f3f529879cd19452.png)
+@body
 
-@bottom
+*DoG Picker and TiltPicker: Software tools to facilitate particle selection in single particle electron microscopy*
 
-![First three names enlarged. Voss and Yoshioka share both an a and a 1. Radermacher has a b.](assets/source_originals/dog_picker_three_authors.png)
+N.R. Voss^a, 1^, C.K. Yoshioka^a, 1^, M. Radermacher^b^, C.S. Potter^a^, B. Carragher^a^ (corresponding author)
 
-The envelope moved. Who gets the email this time? And what do the first two names share besides the letter *a*?
+^a^ Scripps Research Institute, La Jolla; ^b^ University of Vermont
+
+Who gets the email? What do the first two names share besides a?
+
+@citation
+
+[Voss et al., DoG Picker and TiltPicker](https://doi.org/10.1016/j.jsb.2009.01.004)
 
 @speaker-notes
 
-Compare with Vargas on the previous paper. Here the corresponding author is Carragher, at
-the end. Have someone point out both 1s. Ask what they would want to open to check the meaning.
+Compare with Vargas. Carragher is last and is the corresponding author. Have students find
+both 1s and predict their meaning before the next slide.
 
 === include: originals/dog_picker_author_note.djot
 
@@ -356,6 +383,25 @@ is to learn how to read the harder research articles.
 
 === layout: one-panel
 
+# Try Paper Snapshot
+
+@body
+
+This year I'll run your W2 papers through my research-paper analyzer,
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). You can try it too.
+
+- Choose the same PDF and select *Analyze PDF*.
+- Compare its article type and a section or figure clue with the paper itself.
+- Find a mismatch? Show your partner the evidence in the paper.
+
+@speaker-notes
+
+Give students a moment to compare the output with the PDF, then discuss with a partner.
+The analyzer can miss or misidentify information; use the paper as evidence. Students
+can practice with the Huang PDF if they are still searching.
+
+=== layout: one-panel
+
 # Screen One Paper With a Partner
 
 @body
@@ -399,56 +445,45 @@ Send me the attachment from your email. Please don't put my email address into t
 website. I do not want spam. If someone has only the abstract or supplement, have them open
 the saved PDF and find the article's Methods.
 
-=== layout: gallery
+=== layout: one-panel
 hidden: true
 @replaceme
 
 # Earlier PubMed Central Screenshots
 
-@gallery
+@body
 
-![Earlier PubMed Central homepage with a search bar.](assets/source_originals/original_d2ad959338e07db4.png)
-![Earlier PubMed Central free archive graphic.](assets/source_originals/original_ec0544507fb443b7.jpg)
+Use the live [PubMed Central site](https://pmc.ncbi.nlm.nih.gov/) for the search.
 
-@citation
-
-[PubMed Central](https://pmc.ncbi.nlm.nih.gov/)
-
-=== layout: big-image
+=== layout: one-panel
 hidden: true
 @replaceme
 
-@image
+# Reading an h-Index
 
-![Citation table illustrating how the h-index is calculated.](assets/source_originals/original_d24b7f5009213160.png)
+@body
 
-@caption
+Choose a citation table and identify the last rank with at least that many citations.
 
-Which row shows the last paper with at least as many citations as its rank?
-
-=== layout: big-image
+=== layout: one-panel
 hidden: true
 @replaceme
 
-@image
+# Reading a Temperature Chart
 
-![Chart showing monthly average low and high temperatures in degrees Fahrenheit.](assets/source_originals/original_11bc39498c00a402.png)
+@body
 
-@caption
+Select a labeled chart and identify the average high and low temperatures.
 
-Figure 1 shows average high (orange) and low (blue) temperatures at Chicago Midway Airport.
-
-=== layout: big-image
+=== layout: one-panel
 hidden: true
 @replaceme
 
-@image
+# Reviewing a Lab Report
 
-![Archived BIOL 301 lab-report checklist with items for figures, abstracts, results, and discussion.](assets/source_originals/original_d15bccefa7a72013.png)
+@body
 
-@caption
-
-Find one checklist item about a figure and one about the Results.
+Use the current report checklist to find one item about a figure and one about Results.
 
 === layout: section
 
@@ -463,6 +498,7 @@ Find one checklist item about a figure and one about the Results.
 - Start in PubMed Central with a topic about cells or molecules.
 - Use PubMed to look for more candidates.
 - Open the full article and check the date, methods, and original data.
+- I'll run your paper through Paper snapshot this year. If you try it, compare its clues with the paper itself.
 - Choose one paper and email its complete PDF for approval.
 
 === layout: theend

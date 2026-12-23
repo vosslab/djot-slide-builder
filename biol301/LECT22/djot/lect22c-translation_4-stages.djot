@@ -424,42 +424,34 @@ Original BIOL 301 course artwork.
 
 === layout: one-panel
 
-# Illustrative model: Error-free probability
+# Predict: How Often Is a Chain Error-Free?
 
 @body
 
-{table-style=comparison}
-| Error rate per residue | 100 residues | 300 residues | 1,000 residues |
-| --- | --- | --- | --- |
-| 10^-2^ | 0.366 | 0.049 | &#60;0.001 |
-| 10^-3^ | 0.905 | 0.741 | 0.368 |
-| 10^-4^ | 0.990 | 0.970 | 0.905 |
-| 10^-5^ | 0.999 | 0.997 | 0.990 |
+- Model: each residue has error probability *p* = 0.002, independently.
+- Probability of an error-free chain of *n* residues: (1 - *p*)^n^.
+- Compare a 200-residue chain with a 600-residue chain.
 
-At 10^-4^ per residue, why is the chance of zero errors different for 100 and 1,000 residues?
-
-@citation
-
-Adapted from Biochemistry: A Short Course, 2nd ed. Copyright 2013 W. H. Freeman and Company.
+Calculate or estimate both probabilities. Write which is more likely to be error-free and why; compare with a partner or check your calculation alone.
 
 @speaker-notes
 
-This illustrative model assumes independent outcomes at each residue. Here, e is the probability that an incorrect amino acid is inserted at one position, and the probability of no errors in a chain of n residues is (1 - e)^n^. For e = 10^-4^, each residue has a 0.9999 chance of being correct. Values are rounded to three decimal places; for 10^-2^ and 1,000 residues, the probability is below 0.001 and is shown as <0.001 instead of rounding to 0.000. The preceding teaching context describes an error frequency of 10^-4^ as allowing accurate synthesis of large proteins at a very rapid rate. This table illustrates error-free probability; it does not measure synthesis rate.
+Allow individual calculation, then partner comparison or a solo check before the next slide. The rate is an illustrative assumption, not a measured biological error rate; independence and a constant probability are assumptions. Probability is not speed.
 
 === layout: one-panel
 
-# Illustrative Example: More Residues, More Chances for Error
+# Feedback: More Residues, More Chances for Error
 
 @body
 
-- In this example, each residue has a 0.9999 chance of being correct.
-- 100 residues: 0.9999^100^ is about 0.990.
-- 1,000 residues: 0.9999^1000^ is about 0.905.
+- Each residue has a 0.998 chance of being correct in this model.
+- 200 residues: 0.998^200^ ~ 0.670.
+- 600 residues: 0.998^600^ ~ 0.301.
 - A longer chain offers more chances for a mistake. Errors can arise during tRNA charging or codon recognition.
 
 @speaker-notes
 
-Ask students to explain the decrease using this illustrative independent-outcome model. The per-residue error rate includes errors from attaching the wrong amino acid to tRNA during charging and from matching the tRNA anticodon to the mRNA codon during decoding. The table summarizes the combined probability and does not distinguish the contributions of these two steps.
+Ask students to explain the decrease using the independent-outcome model. The model does not distinguish errors from tRNA charging and codon recognition, and it does not measure synthesis rate.
 
 === layout: two-panels
 

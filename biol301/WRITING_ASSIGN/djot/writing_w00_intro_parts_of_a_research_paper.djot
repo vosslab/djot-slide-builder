@@ -53,61 +53,61 @@ The four sections after the abstract are often called IMRaD. Open a sample PDF a
 
 # The Title and Byline
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# What Does a Title Promise?
 
-![PHD Comics satire divides a thesis title into a catchy opener, a colon, academic language, and an obscure topic.](assets/phd_thesis_title.png)
+@body
 
-@caption
+*The Effect of Stuff on Cells*
 
-After all that, can you tell what the thesis is about?
+Write one question this title leaves unanswered. Compare with a partner.
+
+A title can be short. It can even be accurate. This one manages only one of those.
+
+@speaker-notes
+
+Give students 30 seconds, then compare. Feedback: the title does not name the cells, the
+condition, or what was measured. Ask students to suggest one detail that would help.
+
+=== layout: one-panel
+
+# What Can Author Order Tell You?
+
+@body
+
+A paper lists Lee, Patel, and Morgan, in that order.
+
+Who led the work? Write a guess and where you would check it.
+
+@speaker-notes
+
+Give students 30 seconds, then share. Feedback: first authors often lead in biology and
+senior authors often appear last, but order alone does not prove each contribution. Check
+the author contributions or notes. Conventions vary.
+
+=== layout: one-panel
+
+# A Paper With Two Little Ones
+
+@body
+
+*DoG Picker and TiltPicker: Software tools to facilitate particle selection in single particle electron microscopy*
+
+N.R. Voss^a, 1^, C.K. Yoshioka^a, 1^, M. Radermacher^b^, C.S. Potter^a^, B. Carragher^a^ (corresponding author)
+
+^a^ Scripps Research Institute, La Jolla; ^b^ University of Vermont
+
+Who else has a 1? What might it mean? Think first; then compare.
 
 @citation
 
-Jorge Cham, PHD Comics, _Your Thesis Title_. [https://phdcomics.com/comics/archive.php?comicid=718](https://phdcomics.com/comics/archive.php?comicid=718)
+[Voss et al., DoG Picker and TiltPicker](https://doi.org/10.1016/j.jsb.2009.01.004)
 
 @speaker-notes
 
-The title should give you some idea of the main finding. Software programs are always given
-a stupid name. Wait until you see what we called ours.
-
-=== layout: big-image
-
-@image
-
-![PHD Comics invents a backstory for each position in a paper's author list.](assets/phd_author_list.png)
-
-@caption
-
-What can you learn from the order of the authors?
-
-@citation
-
-Jorge Cham, PHD Comics, _Author List_. [https://phdcomics.com/comics/archive.php?comicid=562](https://phdcomics.com/comics/archive.php?comicid=562)
-
-@speaker-notes
-
-In many biology labs the first author leads the work and a senior author appears last.
-Practices vary. Open a paper's author notes or contributions statement to see who did what.
-
-=== layout: stacked-panels
-
-@top
-
-![The journal header for DoG Picker and TiltPicker shows the full paper title, five authors, lettered affiliations, and an envelope after B. Carragher.](assets/source_originals/original_f3f529879cd19452.png)
-
-@bottom
-
-![The first three names enlarged from the byline. Voss and Yoshioka each have an a and a 1. Radermacher has a b.](assets/source_originals/dog_picker_three_authors.png)
-
-Here's one of my papers. I have a little 1 after my name. Who else has one? What do you think it means?
-
-@speaker-notes
-
-Start with the title, then find the 1 by C.K. Yoshioka. Give the class a moment to suggest
-what it means before showing the footnote. For the full byline, ask "Who's at Vermont?"
-and "Who gets the email?" The b belongs to M. Radermacher and the envelope to B. Carragher.
+Give students a moment to suggest what the 1 means before showing the footnote. Ask who is at
+Vermont and who gets the email: Radermacher and Carragher, respectively.
 
 === include: originals/dog_picker_author_note.djot
 
@@ -128,19 +128,22 @@ and "Who gets the email?" The b belongs to M. Radermacher and the envelope to B.
 
 For W1 and W3, map the abstract.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# An Abstract With a Missing Result
 
-![PHD Comics turns an abstract into a fill-in-the-blank game about jargon and broad claims.](assets/phd_abstract_mad_libs.png)
+@body
 
-@caption
+Fictional study: Researchers compared seedlings grown in light and darkness.
 
-Which blanks would you fill to report the main result?
+"We compared seedling growth under two light conditions. The seedlings were very interesting."
 
-@citation
+What result must the writer add? Write a sentence with a blank for the actual finding.
 
-Jorge Cham, PHD Comics, _Abstract Mad Libs_. [https://phdcomics.com/comics/archive.php?comicid=1121](https://phdcomics.com/comics/archive.php?comicid=1121)
+@speaker-notes
+
+Give students 30 seconds, then compare. Feedback: name the measured trait and how the groups
+differed. We have no data here, so do not invent a direction or magnitude.
 
 === layout: one-panel
 
@@ -174,38 +177,37 @@ Look for the study's aim near the end of the introduction.
 
 Methods may be called *Materials and Methods* or *Experimental Procedures*.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Could You Repeat This?
 
-![The first half of the PHD Comics Methods parody pairs formal descriptions with irreverent interpretations.](assets/phd_methods1.png)
+@body
 
-@caption
+"We measured the samples using the instrument's settings."
 
-Pick a row. Could you actually repeat what they did?
+Write one missing detail. Compare with a partner.
 
-@citation
-
-Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/comics/archive.php?comicid=1476](https://phdcomics.com/comics/archive.php?comicid=1476)
-
-=== layout: big-image
-
-@image
-
-![The second half of the Methods parody jokes about unspecified settings and analysis software.](assets/phd_methods2.png)
-
-@caption
-
-Suppose you're the next person to use that equipment. What settings do you dial in?
-
-@citation
-
-Jorge Cham, PHD Comics, _The Methodology Translator_. [https://phdcomics.com/comics/archive.php?comicid=1476](https://phdcomics.com/comics/archive.php?comicid=1476)
+The instrument remembers. That does not mean the reader can.
 
 @speaker-notes
 
-The filter and gain row leaves out the settings. The software row leaves out the program,
-version, and analysis steps. Students can choose a different row if they can name a missing detail.
+Give students 30 seconds. Feedback: identify the instrument and its relevant settings, along
+with what was measured. Which details matter depends on the experiment.
+
+=== layout: one-panel
+
+# Can You Follow the Analysis?
+
+@body
+
+"We analyzed the results using software."
+
+Name two details a reader needs to follow the analysis.
+
+@speaker-notes
+
+Give students 30 seconds. Feedback: name the software and version and describe the analysis
+steps. A program name alone does not tell the reader what was done.
 
 === layout: subsection
 
@@ -260,54 +262,50 @@ it? What does the figure legend tell them about what was measured?
 - *Acknowledgments* recognize help and support. A separate funding statement may name the funders.
 - *Supplementary material* can contain extra methods, figures, tables, or data.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Follow a Reference
 
-![PHD Comics follows a pile of references through a narrowing funnel, with only a few relevant to the thesis.](assets/phd_references.png)
+@body
 
-@caption
+A review cites a study for a claim about insulin release.
 
-Where did the scientist in the comic find the two papers marked in red?
+Where would you look to see the original measurements? Write your route.
 
-@citation
+@speaker-notes
 
-Jorge Cham, PHD Comics, _References_. [https://phdcomics.com/comics/archive.php?comicid=286](https://phdcomics.com/comics/archive.php?comicid=286)
+Give students 30 seconds, then compare. Feedback: follow the in-text citation to the reference
+list, open the cited primary paper, and inspect its results, figure, and legend. A citation
+is a trail, not a guarantee that the claim says what the data say.
 
 === layout: section
 
 # Trace a Published Claim Back to the Data
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Find the Evidence for This Claim
 
-@left
+@body
 
-![Figure 2a time course from Huang et al. Paired bars show insulin release at 3.3 mM and 16.7 mM glucose after 7, 10, and 16 days.](assets/huang_figure_2a_time_course.jpg)
+*Claim:* By day 10, the organoids released more insulin under higher glucose.
 
-Within each pair, the left bar shows 3.3 mM glucose and the right bar shows 16.7 mM.
+Open [Huang et al., Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2).
 
-@right
-
-*Claim.* By day 10, the organoids released more insulin under higher glucose.
-
-1. Point to the two bars that support the claim.
-2. Find the sentence about this result in the article.
-3. Find the Methods subsection that explains how the authors measured insulin release.
+1. Find day 10. Which two glucose conditions are compared?
+2. Find the Results sentence and the Methods subsection behind the measurement.
+3. Compare your evidence with a partner.
 
 @citation
 
-Huang et al. (2023), Figure 2a (time course). [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
+[Huang et al. (2023), DOI](https://doi.org/10.1038/s41556-023-01130-y)
 
 @speaker-notes
 
-An organoid is a small group of cultured cells that models aspects of a tissue. Have pairs
-point to day 10 and use the color key to compare the two glucose levels. The Results passage
-before the Figure 2 caption describes the onset of glucose-stimulated insulin secretion at
-8-10 days. In Methods, look for the static glucose-stimulated insulin secretion assay. Allow
-students time to find both places using the link. The full figure also compares other batches
-and donors.
+Give pairs time to open the article and figure. Feedback: compare 3.3 and 16.7 mM glucose
+at day 10. The Results describes onset at 8-10 days; the Methods subsection is the static
+glucose-stimulated insulin secretion assay. An organoid models aspects of a tissue. The full
+figure includes other batches and donors.
 
 === include: originals/original_research_legacy_visuals.djot
 hidden: true

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 6 760 547" role="img" aria-labelledby="title desc" width="760" height="547">
+<title id="title">Illustrative BSA standard curve</title>
+<desc id="desc">Fictional BSA standards at 0, 200, 400, 600 and 800 micrograms per milliliter have absorbances 0.05, 0.15, 0.25, 0.35 and 0.45 at 595 nanometers. Their fitted line is A equals 0.0005 times concentration plus 0.050.</desc>
+<g font-family="Arial, sans-serif" fill="#212121">
+<text x="420" y="35" text-anchor="middle" font-size="26" font-weight="bold">Illustrative BSA standard curve</text>
+<text x="420" y="64" text-anchor="middle" font-size="18">Fictional values for graph-reading practice</text>
+<g stroke="#d5dce2" stroke-width="1">
+<path d="M130 470H740 M130 390H740 M130 310H740 M130 230H740 M130 150H740 M130 70H740"/>
+<path d="M130 70V470 M282.5 70V470 M435 70V470 M587.5 70V470 M740 70V470"/>
+</g>
+<path d="M130 70V470H740" fill="none" stroke="#222" stroke-width="3"/>
+<g font-size="19" text-anchor="end"><text x="116" y="477">0.0</text><text x="116" y="397">0.1</text><text x="116" y="317">0.2</text><text x="116" y="237">0.3</text><text x="116" y="157">0.4</text><text x="116" y="77">0.5</text></g>
+<g font-size="19" text-anchor="middle"><text x="130" y="498">0</text><text x="282.5" y="498">200</text><text x="435" y="498">400</text><text x="587.5" y="498">600</text><text x="740" y="498">800</text></g>
+<text x="435" y="538" text-anchor="middle" font-size="22">BSA concentration (µg/mL)</text>
+<text x="31" y="270" text-anchor="middle" font-size="22" transform="rotate(-90 31 270)">Absorbance at 595 nm</text>
+<path d="M130 430L740 110" stroke="#325b8c" stroke-width="4" fill="none"/>
+<g fill="#174778" stroke="white" stroke-width="2"><circle cx="130" cy="430" r="7"/><circle cx="282.5" cy="350" r="7"/><circle cx="435" cy="270" r="7"/><circle cx="587.5" cy="190" r="7"/><circle cx="740" cy="110" r="7"/></g>
+<text x="480" y="410" font-size="19">A = 0.0005c + 0.050</text><text x="480" y="437" font-size="17">c in µg/mL; points are standards</text>
+</g></svg>

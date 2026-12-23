@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img">
+<title>Phospholipid bilayer</title><desc>Schematic cross section: phospholipid heads face water on both sides, with paired tails directed inward. The bracket marks the hydrophobic interior.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#213547;font-size:25px;font-weight:600}.head{fill:#f1bd55;stroke:#744d16;stroke-width:3}.tail{stroke:#407d99;stroke-width:5;fill:none;stroke-linecap:round}.bracket{stroke:#213547;stroke-width:3;fill:none}</style>
+<rect x="0" y="0" width="960" height="88" fill="#e8f2f5"/><rect x="0" y="332" width="960" height="88" fill="#e8f2f5"/><text x="35" y="53">water</text><text x="35" y="385">water</text>
+<defs><g id="pair"><circle cx="0" cy="110" r="17" class="head"/><path class="tail" d="M-7 126 C-9 150 -5 175 -8 205 M7 126 C9 153 5 180 8 203"/><circle cx="0" cy="310" r="17" class="head"/><path class="tail" d="M-7 294 C-9 268 -5 245 -8 217 M7 294 C9 268 5 243 8 217"/></g></defs>
+<use href="#pair" x="100"/><use href="#pair" x="170"/><use href="#pair" x="240"/><use href="#pair" x="310"/><use href="#pair" x="380"/><use href="#pair" x="450"/><use href="#pair" x="520"/><use href="#pair" x="590"/>
+<path class="bracket" d="M638 135 h16 v150 h-16"/><text x="674" y="203">hydrophobic</text><text x="674" y="233">interior</text>
+</svg>

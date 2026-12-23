@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841" height="258" viewBox="25 27 841 258" role="img">
+<title>Omega-3 fatty acid numbering</title><desc>A schematic chain counted from the omega end. Its first double bond is between the third and fourth carbons from that end. The carboxyl group is at the other end.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#213547;font-size:24px}.label{font-weight:600}.bond{stroke:#407d99;stroke-width:5;fill:none;stroke-linecap:round}.leader{stroke:#213547;stroke-width:2;fill:none}.dot{fill:#f1bd55;stroke:#744d16;stroke-width:3}</style>
+<text x="35" y="55" class="label">omega carbon</text><path class="leader" d="M130 65 L130 142"/>
+<text x="305" y="55" class="label">first double bond</text><text x="305" y="86">between carbons 3 and 4</text><path class="leader" d="M405 95 L405 145"/>
+<path class="bond" d="M140 160 H230 H320 M410 160 H500 H590 H680 H770"/><path class="bond" d="M320 154 H410 M320 166 H410"/><circle cx="130" cy="160" r="10" class="dot"/><circle cx="230" cy="160" r="5" fill="#213547"/><circle cx="320" cy="160" r="5" fill="#213547"/><circle cx="410" cy="160" r="5" fill="#213547"/>
+<text x="110" y="202">C1</text><text x="210" y="202">C2</text><text x="300" y="202">C3</text><text x="390" y="202">C4</text><text x="790" y="168" class="label">COOH</text>
+<text x="35" y="270">Count from the omega end</text><text x="695" y="230">carboxyl end</text>
+</svg>

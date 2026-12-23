@@ -156,21 +156,27 @@ Retraction Watch Database search. https://retractiondatabase.org/
 
 @left
 
-In December 2026, Blacklight reported 500 papers with published values matching the output of pseudorandom-number generators.
-
-Blacklight found no disclosure of simulation in those papers and no editorial notices in Crossref at the time of the report.
+In December 2026, Blacklight reported 500 papers with values matching pseudorandom-number generators. It found no simulation disclosure or Crossref editorial notice in those papers at the time.
 
 @right
 
-![Two line plots compare a generated sequence and values published in a sports-science figure.](assets/w10_blacklight_rng_report.png)
+*First three of 78 angles*
+
+| Published angles | Generated values |
+| --- | --- |
+| 11.8595 | 11.8595 |
+| -26.1169 | -26.1169 |
+| -14.9307 | -14.9307 |
+
+Blacklight compared the deposited and generated values.
 
 @citation
 
-Blacklight report. https://blacklight.science/posts/papers-report-rng-data/
+Blacklight, December 10, 2026. https://blacklight.science/posts/papers-report-rng-data/
 
 @speaker-notes
 
-Explain that using the same generator, settings, and seed can reproduce a sequence. Simulation is a legitimate method when reported accurately. Have students say which source they would consult for a journal action and which source they would need to attribute a conduct finding.
+Blacklight describes the generator and its recipe on the linked page. These three values illustrate its comparison; consult the full sequence and analysis to evaluate the match. Simulation is a legitimate method when reported accurately. Ask what source would establish a journal action or a finding about intent.
 
 === layout: two-panels
 
@@ -224,22 +230,6 @@ Obokata et al., original article. https://doi.org/10.1038/nature12968
 
 Give students time to write their sentence. Listen for a reporting verb such as "reported"
 that makes clear whose claim this is. Then show how the publication record changed.
-
-=== layout: big-image
-@replaceme
-hidden: true
-
-@image
-
-![Portrait of Haruko Obokata, first author of the 2014 STAP paper.](assets/w10_stap_obokata.jpg)
-
-@caption
-
-Haruko Obokata, first author of the 2014 STAP article.
-
-@citation
-
-Biotech Lecture 12 Set 7, p. 55.
 
 === layout: subsection
 
@@ -376,8 +366,8 @@ Same study, two journals. Which DOI goes with which statement? Check all three r
 
 @right
 
-- [Food and Chemical Toxicology article](https://doi.org/10.1016/j.fct.2012.08.005)
-- [Food and Chemical Toxicology notice](https://doi.org/10.1016/j.fct.2013.11.047)
+- [FCT article](https://doi.org/10.1016/j.fct.2012.08.005)
+- [FCT retraction notice](https://doi.org/10.1016/j.fct.2013.11.047)
 - [Environmental Sciences Europe article](https://doi.org/10.1186/s12302-014-0014-5)
 
 @citation

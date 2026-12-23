@@ -54,17 +54,17 @@ Give 45 seconds to draw or type both routes and mark where ATP forms. Allow 60 s
 
 ## Mitochondrion
 
-Intermembrane space &#8594; inner membrane ATP synthase &#8594; matrix.
+Intermembrane space &#8594; ATP synthase &#8594; matrix
 
-ATP forms on the matrix side from ADP + P~i~.
+ADP + P~i~ &#8594; ATP in the matrix.
 
 @right
 
 ## Chloroplast
 
-Thylakoid lumen &#8594; thylakoid membrane ATP synthase &#8594; stroma.
+Thylakoid lumen &#8594; ATP synthase &#8594; stroma
 
-ATP forms on the stroma side from ADP + P~i~.
+ADP + P~i~ &#8594; ATP in the stroma.
 
 @speaker-notes
 
@@ -113,26 +113,23 @@ Ask one student to name the first changing quantity. ATP output falls under thes
 
 The full light-reaction and membrane drawings are available for study. After the leak transfer, go to Key Takeaways and ask where the Calvin cycle can use the ATP.
 
-=== layout: two-panels
+=== layout: big-image
 
-# ATP Synthase Couples Flow To ATP
+@image
 
-@left
+![Water oxidation and electron transport add protons to the lumen above the membrane. Electrons end up in NADPH, and returning protons drive ATP synthesis. Both products form in the stroma below the membrane.](repo:biol301/LECT13/djot/assets/lect13b-photo1-intro/refresh/thylakoid-light-reactions.drawn.svg)
 
-- Water oxidation and cytochrome b~6~f build the lumen proton gradient; ATP synthase returns protons to the stroma and drives ATP formation.
-- Plastoquinone (Q) and plastocyanin (Pc) carry electrons between complexes.
+@caption
 
-@right
-
-![Original thylakoid diagram traces electron transfer, proton accumulation, and ATP synthase return flow](assets/lect14c-photo5-chemiosmosis/thylakoid-transport.drawn.svg)
+Follow H^+^ from the lumen through ATP synthase. Where does ATP form?
 
 @citation
 
-Original BIOL 301 course artwork.
+Original BIOL 301 course schematic.
 
 @speaker-notes
 
-Membrane layout, protein positions, and sizes are schematic.
+Match the lumen and stroma to the comparison slide. Ask students to point out the two routes that raise lumen H^+^, then follow the dashed return arrow and point to the stroma-facing ATP synthase head. NADPH also forms in the stroma. The solid arrows show electrons passing through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc) between the photosystems. Membrane layout, protein positions, and sizes are schematic.
 
 === layout: two-panels
 
@@ -140,14 +137,16 @@ Membrane layout, protein positions, and sizes are schematic.
 
 @left
 
-- *1. PSII:* light-driven water splitting releases O~2~ and supplies electrons and protons.
-- *2. Electron transport:* electron energy moves protons from stroma into the lumen.
-- *3. PSI:* light re-energizes electrons; NADP reductase uses them to make NADPH.
-- *ATP synthase:* the proton gradient powers ATP production as protons return to the stroma.
+In this view the lumen lies below PSII and PSI.
+
+- *PSII:* water supplies electrons and releases O~2~ and H^+^.
+- *Electron transport:* H^+^ moves from stroma into lumen.
+- *PSI:* light boosts electrons for NADPH production.
+- *ATP synthase:* H^+^ returns to stroma, driving ATP synthesis.
 
 @right
 
-![Light reactions across the thylakoid membrane](assets/lect14c-photo5-chemiosmosis/openstax-figure-8-17.jpg)
+![OpenStax thylakoid cutaway shows PSII and PSI above the lumen, and proton return through ATP synthase in the lower wall of the thylakoid.](assets/lect14c-photo5-chemiosmosis/openstax-figure-8-17.jpg)
 
 @citation
 
@@ -155,7 +154,7 @@ Rao, Ryan, and Fletcher, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.or
 
 @speaker-notes
 
-PSII replaces lost electrons by splitting water; the released O~2~ leaves and protons contribute to the lumen gradient. Electrons pass through plastoquinone (Pq), cytochrome b~6~f, and plastocyanin (Pc) toward PSI; cytochrome b~6~f helps move protons into the lumen. At PSI, light re-energizes electrons; ferredoxin (Fd) carries them to NADP^+^ reductase, which uses stroma protons to reduce NADP^+^ to NADPH. Protons returning through ATP synthase power phosphorylation of ADP + P~i~ to ATP.
+Point to the enclosed space between the two membrane cross sections. The previous schematic showed a single membrane wall with the lumen above it. Figure 8.17 shows both walls, with electron transport in the upper one and ATP synthase in the lower one. Follow the arrow from lumen to stroma in both views. PSII replaces lost electrons by splitting water. The released O~2~ leaves and protons contribute to the lumen gradient. Electrons pass through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc) toward PSI. At PSI, light re-energizes electrons. Ferredoxin (Fd) carries them to NADP^+^ reductase, which uses stroma protons to reduce NADP^+^ to NADPH.
 
 === layout: two-panels
 

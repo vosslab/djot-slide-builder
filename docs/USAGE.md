@@ -149,6 +149,50 @@ listed pages for activities on ordinary layouts, such as asking students to sket
 experiment before you show the result. JSON output uses `text_runs_for_review` for these
 lists of page numbers. See the [pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#choose-a-visual-that-does-work).
 
+## Review Open Lecture Content image credits
+
+Generate public per-deck credits and a local placement audit for the BIOL 301 lecture and writing
+masters.
+
+```bash
+source source_me.sh && python3 devel/figure_credits.py -c biol301
+```
+
+The command reads `biol301/artwork_evidence.tsv` and writes the deck Markdown files and
+`placement_audit.tsv` under `output/biol301_credits/`. Review evidence in the TSV before using
+the public credits: each row records `sha256`, `asset`, `component`, `origin`, `creator`, `title`,
+`source`, `license`, `changes`, `evidence`, and `action`. Match evidence to the exact asset bytes.
+The current BIOL 301 scope includes 63 academic lecture masters under `biol301/LECT##/djot/`
+and 10 numbered writing masters under `biol301/WRITING_ASSIGN/djot/`. Includes contribute
+placements to their master reports. Announcement, archive, and chapter files receive no separate
+report.
+Record course authorship or the source and applicable license, note modifications, and support the
+decision with source evidence. For changed artwork, record its new SHA-256 and review its current
+source, license, and modifications. Keep production details for original course artwork in
+`artwork_evidence.tsv`. Public credits retain change notices and attribution for external works and
+Creative Commons components. For OpenStax Biology 2e, they include the short PDF notice and the
+book's digital attribution link.
+Follow [classroom image handling](CLASSROOM_SLIDE_FAIR_USE.md) and the active
+[BIOL 301 Open Lecture Content plan](active_plans/workstreams/biol301_open_lecture_content.md).
+
+The generated per-deck `.md` files are the public attribution text. `placement_audit.tsv` is a
+local review file, not a public credit list: its columns are `record`, `deck`, `source_slide`,
+`visible_slide`, `hidden`, `image_on_slide`, `source_djot`, `image_line`, `asset`, `sha256`,
+`gif_fallback`, `status`, `reason`, `slot`, and `role`. It includes hidden placements for review;
+the public deck credits omit hidden placements and images whose evidence is unresolved. Audit
+statuses such as `review`, `hold`, and `replace` need curator attention. Evidence rows with no
+current placement or whose bytes changed also appear with `record=evidence` and `status=review`.
+These review rows do not prevent report generation. Use only vetted public attribution fields.
+Keep slide text, source metadata, local paths, and student identifiers in local records. Obtain
+separate permission before publishing student-created work. If a master was renamed or removed,
+move its stale generated `.md` report aside or choose a fresh output directory before regenerating.
+For a disposable review, supply both paths explicitly.
+
+```bash
+source source_me.sh && python3 devel/figure_credits.py -c biol301 \
+  --evidence _temp/review/artwork_evidence.tsv --output _temp/review/credits
+```
+
 ## Build the table demonstration
 
 The maintained [../exemplars/table_styles.djot](../exemplars/table_styles.djot) demonstrates the

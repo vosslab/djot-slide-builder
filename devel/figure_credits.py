@@ -11,7 +11,6 @@ import html
 import os
 import pathlib
 import re
-import sys
 import urllib.parse
 
 # Local Modules
@@ -26,16 +25,29 @@ EVIDENCE_FIELDS = ("sha256", "asset", "component", "origin", "creator", "title",
 AUDIT_FIELDS = ("record", "deck", "source_slide", "visible_slide", "hidden", "image_on_slide",
 	"source_djot", "image_line", "asset", "sha256", "gif_fallback", "status", "reason", "slot", "role")
 ACADEMIC_STEM = re.compile(r"lect([0-9]{2})[b-z]-[a-z0-9_-]+")
+WRITING_STEM = re.compile(r"writing_(w[0-9]{2})_[a-z0-9_-]+")
 DIGEST = re.compile(r"[0-9a-f]{64}")
 CC_LICENSE = re.compile(r"CC-(BY(?:-NC)?(?:-SA|-ND)?)-(1\.0|2\.0|2\.5|3\.0|4\.0)")
 PLACEHOLDERS = {"", "unknown", "unclear", "unverified", "unconfirmed", "n/a"}
-BOOK_URL = "https://openstax.org/details/books/biology-2e"
+BOOK_URL = "https://openstax.org/books/biology-2e/pages/1-introduction"
 OPENSTAX_HOSTS = {"openstax.org", "www.openstax.org"}
 REPORT_MARKER = "<!-- djot-slide-builder image credits for {}/{} -->"
 # These two masters share a title-page number and have distinct inventory IDs.
 DECK_IDS = {
 	"lect16b-cell_comm_4-response": "16B4",
 	"lect16b-cell_comm_5-cell_death": "16B5",
+}
+WRITING_LABELS = {
+	"writing_w00_intro_create_method": "W00 \u2014 CREATE Method",
+	"writing_w00_intro_parts_of_a_research_paper": "W00 \u2014 Parts of a Research Paper",
+	"writing_w01_w03_concept_maps": "W01/W03 \u2014 Concept Maps",
+	"writing_w02_find_a_paper": "W02 \u2014 Find a Paper",
+	"writing_w04_draw_experiments": "W04 \u2014 Draw Experiments",
+	"writing_w05_interpret_data": "W05 \u2014 Interpret Data",
+	"writing_w06_next_experiment": "W06 \u2014 Next Experiment",
+	"writing_w07_lab_write_your_own_paper": "W07 \u2014 Lab Paper",
+	"writing_w09_data_visualization": "W09 \u2014 Data Visualization",
+	"writing_w10_paper_retractions": "W10 \u2014 Paper Retractions",
 }
 
 # Keep course service URLs and local paths out of the public attribution fields.
@@ -44,7 +56,8 @@ PRIVATE_HOSTS = re.compile(
 	r"blackboard\.com|(?:classroom|docs|drive|meet)\.google\.com)\b", re.IGNORECASE)
 PRIVATE_TEXT = re.compile(
 	r"(?:\b(?:https?|file|mailto):|\bwww\.|\{\{course_url:|"
-	r"(?:^|[\s(\"'])(?:/[a-z]|[a-z]:[\\/]|\.\./|~/)|\b(?:_temp|assets|biol\d+|lect\d+)/)",
+	r"(?:^|[\s(\"'])(?:/[a-z]|[a-z]:[\\/]|\.\./|~/)|"
+	r"\b(?:_temp|assets|biol\d+|lect\d+|writing_assign)/)",
 	re.IGNORECASE)
 
 
@@ -115,6 +128,14 @@ def academic_decks(course: pathlib.Path) -> list[pathlib.Path]:
 	if not decks:
 		raise ValueError(f"No academic decks found under {course}")
 	return decks
+
+
+#============================================
+def credit_decks(course: pathlib.Path) -> list[pathlib.Path]:
+	"""Include numbered writing masters in the figure credit reports."""
+	writing = [path for path in sorted(course.glob("WRITING_ASSIGN/djot/*.djot"))
+		if WRITING_STEM.fullmatch(path.stem)]
+	return academic_decks(course) + slide_lib.djot_sources.root_sources(writing)
 
 
 #============================================
@@ -252,11 +273,11 @@ def evidence_problem(row: Evidence) -> str:
 		return "unsafe component label"
 	if row.origin != "course" and not public_source(row.source):
 		return "external source requires a public HTTPS landing page"
-	if (row.origin, row.license) == ("course", "course") and not specified(row.changes):
+	if (row.origin, row.license) == ("course", "course"):
 		return ""
 	if not usable_public_text(row.changes):
 		return "missing or unsafe change notice"
-	if (row.origin, row.license) in {("course", "course"), ("cc0", "CC0-1.0"), ("public-domain", "PD")}:
+	if (row.origin, row.license) in {("cc0", "CC0-1.0"), ("public-domain", "PD")}:
 		return ""
 	if row.origin in {"course", "cc"} and (CC_LICENSE.fullmatch(row.license) or row.license == "CC-BY-3.0-US"):
 		if "-ND-" in row.license and row.changes.casefold() not in {"unchanged", "no changes"}:
@@ -331,11 +352,11 @@ def license_credit(license_id: str) -> str:
 
 #============================================
 def component_credit(row: Evidence) -> str:
-	"""Format a curated attribution with the source, license, and change notice."""
+	"""Format a curated attribution with any applicable public change notice."""
 	title = public_text(row.title).rstrip(".")
 	creator = public_text(row.creator).rstrip(".")
 	text = f"{title} by {creator}."
-	if specified(row.changes):
+	if (row.origin, row.license) != ("course", "course") and specified(row.changes):
 		changes = public_text(row.changes).rstrip(".")
 		text += f" Change notice ({changes})."
 	text += f" {license_credit(row.license)}."
@@ -380,10 +401,14 @@ def deck_masthead(course_name: str, stem: str) -> list[str]:
 	"""Identify the master without copying any authored slide content."""
 	match = re.fullmatch(r"([a-z]+)([0-9]+)", course_name)
 	course_title = f"{match[1].upper()} {match[2]}" if match else course_name.replace("_", " ").title()
-	short_id = stem.split("-", 1)[0][4:].upper()
-	lecture = DECK_IDS.get(stem, short_id)
+	writing = WRITING_STEM.fullmatch(stem)
+	if writing:
+		label = f"Writing {WRITING_LABELS.get(stem, writing[1].upper())}"
+	else:
+		short_id = stem.split("-", 1)[0][4:].upper()
+		label = f"Lecture {DECK_IDS.get(stem, short_id)}"
 	lines = [REPORT_MARKER.format(course_name, stem), "",
-		f"# {course_title} Open Lecture Content image credits for Lecture {lecture}",
+		f"# {course_title} Open Lecture Content image credits for {label}",
 		"", f"Deck `{stem}`", ""]
 	return lines
 
@@ -407,17 +432,16 @@ def markdown(course_name: str, stem: str, reviewed: list[tuple[Placement, Review
 		lines.extend(["One visible image placement requires review.", ""])
 	elif unresolved:
 		lines.extend([f"{unresolved} visible image placements require review.", ""])
-	if not groups and not unresolved:
-		lines.extend(["No visible image placements.", ""])
+	if not groups:
+		lines.extend(["No approved image credits." if unresolved else "No visible image placements.", ""])
 	all_credits = [row for rows in credits.values() for row in rows]
 	if any("-NC" in row.license for row in all_credits):
 		lines.extend(["Images marked NC carry a NonCommercial license.", ""])
 	biology_2e = any(openstax_biology_2e(row) for row in all_credits)
 	if biology_2e or any(openstax_material(row) for row in all_credits):
-		lines.append("Access for free at openstax.org.")
+		lines.extend(["Access for free at openstax.org.", ""])
 		if biology_2e:
-			lines.append(markdown_link("OpenStax Biology 2e", BOOK_URL))
-		lines.append("")
+			lines.extend([f"Access for free at <{BOOK_URL}>", ""])
 	for digest, places in groups.items():
 		label = slide_credit(places)
 		rows = credits[digest]
@@ -492,7 +516,9 @@ def validate_output(root: pathlib.Path, output: pathlib.Path, course_name: str, 
 			raise ValueError(f"Refusing to overwrite unrelated audit: {path}")
 	for path in sorted(output.glob("*.md")):
 		if path.stem not in stems and generated_deck_report(path, course_name):
-			print(f"Stale generated report {path}. Use a fresh output directory.", file=sys.stderr)
+			raise ValueError(
+				f"Stale generated report for a removed deck: {path}; use a fresh output directory "
+				"or move the stale report aside")
 
 
 #============================================
@@ -508,7 +534,7 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 	used = set()
 	visible = 0
 	unresolved = 0
-	for path in academic_decks(course):
+	for path in credit_decks(course):
 		placements = deck_placements(path, digests)
 		reviewed = [(place, placement_review(place, reviews, examples)) for place in placements]
 		deck_reports[path.stem] = markdown(course.name, path.stem, reviewed)
@@ -529,7 +555,7 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 		writer.writerow(AUDIT_FIELDS)
 		writer.writerows(audit)
 		writer.writerows(stale)
-	print(f"{len(deck_reports)} academic decks. {placement_count} image placements, "
+	print(f"{len(deck_reports)} decks. {placement_count} image placements, "
 		f"{visible} visible.")
 	print(f"{unresolved} visible placements and {len(stale)} evidence examples require review.")
 	print(f"Reports written to {output}")
@@ -537,7 +563,7 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 
 #============================================
 def main() -> None:
-	"""Refresh image credits and the local placement audit for an academic course."""
+	"""Refresh image credits and the local placement audit for a course."""
 	args = parse_args()
 	root = slide_lib.djot_sources.repository_root()
 	course = (root / args.course).resolve()

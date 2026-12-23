@@ -16,6 +16,10 @@ written or typed answer, then let students compare reasons or check solo and mar
 change. Pause on the prompt when recording and show the feedback after the pause. If time runs
 short, drop a supporting example and keep the decision and feedback together.
 
+For Spring 2027 W2, I will run the submitted paper through
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Students can try it too;
+there is no additional submission requirement.
+
 Practice IDs match deck labels. Pages are numbered across all three units in both the student
 set and the key. See [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md) for assigned
 OpenStax Biology 2e sections and the page lookup.
@@ -91,7 +95,8 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **05C, 28 min | 05C p. 8.** At `Two Samples, One Shared Clue`, take a phosphate prediction and
   hold it through `Audit Four Nucleotide Labels` (BPQ). At `Feedback: Identify The Parts In Each
-  Clue`, locate sugar and base on one side, glycerol and tails on the other.
+  Clue`, check the four labels, then return to the opening: locate sugar and base on one side,
+  glycerol and tails on the other.
   At `Predict A Partner Strand`, give 1 min to write both ends and bases. On `Feedback: Read Both
   Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Use one DNA-to-RNA-to-protein map.
 - **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (BPQ, 90 s solo, 2 min
@@ -359,10 +364,11 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **9:30 | 20B, 70 min | 20B p. 44.** At `Commit to a Conclusion` (2 min write, 2 min compare),
   ask for one supported statement and one missing comparison. On `Feedback: Keep the Claim Within
-  the Evidence`, check pest damage against a matched comparator. Use the historical corn plot and
-  two scales of cotton evidence, then `Two Lines, One Association` to separate poultry measurements
-  from line history. Keep the GMO origin game and `Who Carries the Risk?` (2/2/1 min) before the
-  guarantee feedback. Leave the cultivar and labeling history in `Study Reference`. **Stop at
+  the Evidence`, distinguish the prior-year comparison from a matched comparator. Have students
+  compare Bt and non-Bt corn within each year before `Two Lines, One Association`, then use the
+  two scales of cotton evidence. At `Selective Breeding in Poultry` and its feedback, separate the
+  observed line differences from breeding history. Keep the GMO origin game and `Who Carries the
+  Risk?` (2/2/1 min) before the guarantee feedback. Leave the cultivar and labeling history in `Study Reference`. **Stop at
   `Stop and Carry One Question Forward`.**
 - **11:00 | 20C, 45 min | 20C p. 45.** Resume with `One Gene, Two Junction Patterns` (2 min draw,
   1 min compare). Trace the 3-to-5 join in the CALCA case. Follow one precursor through cap, tail,

@@ -440,8 +440,9 @@ in each group that lose a measured function during that interval.
 Work alone for 3 minutes. Compare dividing and resting cells within each group, then compare
 Line 2 and healthy cells at the same state. Calculate the two matched differences in percentage
 points. Compare with a partner for 3 minutes or check that your claim accounts for the healthy
-cells. Revise or defend one sentence for 2 minutes. Which comparison supports selectivity? What
-does this interval leave open about the cells' later recovery?
+cells. Revise or defend one sentence for 2 minutes. Do these matched comparisons establish
+treatment selectivity? What unexposed baseline data are missing, and what does this interval
+leave open about the cells' later recovery?
 
 
 ## 24B - Compare operon output patterns

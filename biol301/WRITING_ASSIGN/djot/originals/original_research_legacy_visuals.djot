@@ -1,62 +1,28 @@
 {% Optional instructor pages. The master includes this file as hidden. %}
 
-=== layout: image-comparison
+=== layout: one-panel
 @replaceme
 
 # Finding a Paper in PubMed
 
-@top-left
+@body
 
-![PubMed home page.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_ca8c46ba101b08fc.png)
+Use the live [PubMed search](https://pubmed.ncbi.nlm.nih.gov/) for the demonstration.
 
-@top-right
-
-![PubMed search box.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_cd27169458360b16.jpg)
-
-@bottom-left
-
-Open PubMed.
-
-@bottom-right
-
-Enter the topic in the search box.
-
-@citation
-
-National Library of Medicine. https://pubmed.ncbi.nlm.nih.gov/
-
-@speaker-notes
-
-Use the live site for the W2 demonstration.
-
-=== layout: big-image
+=== layout: one-panel
 @replaceme
 
-@image
+# Reading a Temperature Chart
 
-![Stacked chart showing monthly average low and high temperatures at Chicago Midway Airport.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_405ab8a3369ced0c.png)
+@body
 
-@caption
+Select a clearly labeled chart and ask which boundary represents the average high.
 
-Which boundary shows the average high temperature?
-
-@speaker-notes
-
-The top boundary indicates the high. The orange band's height indicates the gap between the
-high and low, which the legend makes easy to mistake for the high by itself.
-
-=== layout: big-image
+=== layout: one-panel
 @replaceme
 
-@image
+# Reading an h-Index
 
-![Table of papers and citation counts, ordered by how often the papers were cited.](repo:biol301/WRITING_ASSIGN/djot/assets/source_originals/original_16d1107d3d2bf979.png)
+@body
 
-@caption
-
-How many papers have each been cited at least that many times?
-
-@speaker-notes
-
-The h-index is 11. Paper 11 has 12 citations and paper 12 has 9. Ask how the count would have to
-change for the h-index to reach 12.
+Choose a citation table and identify the last rank with at least that many citations.

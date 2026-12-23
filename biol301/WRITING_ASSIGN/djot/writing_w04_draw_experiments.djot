@@ -67,11 +67,11 @@ Read the figure before you chase the Methods.
 
 @right
 
-![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/source_lab/jon_bsa_standard_curve.png)
+![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/wr_reports/calibration.drawn.svg)
 
 @citation
 
-Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Figure 1.
+Illustrative, fictional calibration data.
 
 @speaker-notes
 
@@ -86,12 +86,11 @@ slide. Ask what the graph tells them directly and what they still need to find i
 
 [*Step 2: Trace unfamiliar words to Methods*]{color=#B74300}
 
-*From the sample report's Methods, paraphrased*
+*Illustrative description*
 
-The authors made serial dilutions of bovine serum albumin, then assayed each dilution for
-absorbance at 595 nm.
+Known concentrations of bovine serum albumin were measured for absorbance at 595 nm.
 
-What gets diluted? What number does the instrument give the researchers?
+What is known about each standard? What number does the instrument give the researchers?
 
 @right
 
@@ -105,14 +104,12 @@ Sketch what produces one point on the graph.
 
 @speaker-notes
 
-Let students underline the material, action, and measurement before showing the answer. The
-report says the standards were serially diluted, mixed with dye reagent, and measured after five
-minutes. Keep the question on the graph's actual readout. For a multipanel figure, label which
+Let students underline the material, action, and measurement before showing the answer. This is a fictional example. Keep the question on the graph's actual readout. For a multipanel figure, label which
 panels belong to one experiment before annotating the data.
 
 @citation
 
-Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods, p. 2.
+Illustrative example; no student report is quoted.
 
 === layout: subsection
 
@@ -124,21 +121,21 @@ Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods, p
 
 @left
 
-![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/source_lab/jon_bsa_standard_curve.png)
+![Standard curve showing BSA concentration in micrograms per milliliter and absorbance at 595 nanometers.](assets/wr_reports/calibration.drawn.svg)
 
 @right
 
 [*Step 3: Sketch the steps*]{color=#007A00}
 
 - Start with known BSA standards.
-- Make serial dilutions.
-- Assay each dilution at 595 nm.
-- Plot concentration against absorbance.
+- Prepare a set of known concentrations.
+- Measure each standard at 595 nm.
+- Plot absorbance against concentration.
 - Use the usable part of the curve to estimate an unknown.
 
 @citation
 
-Maleksetian and Huettel, BIOL 301 Lab 3, Protein Concentration Assay, Methods and Figure 1.
+Illustrative, fictional calibration data.
 
 === layout: subsection
 
@@ -213,7 +210,7 @@ the experiment tested. For descriptive work, have them state what the researcher
 
 [*Useful labels*]{underline=true}
 
-Starting concentration, dilution factor, BSA standard, unknown sample, 595 nm, absorbance.
+BSA standard, known concentration, 595 nm, absorbance, and units.
 
 @bottom-right
 
@@ -274,159 +271,73 @@ analysis. If a detail is missing, write the question beside the sketch.
 
 === layout: section
 
-# How Students Drew Their Experiments
+# Can a Drawing Tell the Story?
+
+## Diagnose, repair, and compare
 
 === layout: big-image
 
 @image
 
-![Student drawing of an experiment from left to right, using numbered steps and purple arrows.](assets/source_originals/original_4165690cfec70440.jpg)
+![Two schematic views show one leaf at a first and a later observation, without a time interval or measurements.](assets/wr_drawings/leaf_diagnose.drawn.svg)
 
 @caption
 
-Follow the arrows. Where does the drawing say how much time passes between steps?
-
-@citation
-
-Jazlyn Quijije, W4 cartoon, 2018.
+What can you tell from this drawing? What crucial information is missing?
 
 @speaker-notes
 
-Give students time to find the timing labels. Ask them to add timing at one point in their own
-drawing where a reader might otherwise assume the steps happened right away.
+Give students a minute to write an individual diagnosis. Ask them to compare answers with a
+partner and propose exactly where to add a label. The drawing does not say how much time elapsed
+or what was measured. It is a fictional classroom example, not a student's work.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Repair the Drawing
 
-![Two rows contrast the groups of mice and connect the experiment to a survival plot.](assets/source_originals/original_bdd09645c91d324b.png)
+@body
 
-@caption
+Add labels that would let a classmate follow the leaf observation.
 
-Follow one row, then the other. Which group does each row show, and where do the two groups come together in the data?
-
-@citation
-
-Abdullah Albaldawi, W4 cartoon, 2021.
+- What was measured, and in what units?
+- When were the two observations made?
+- Compare your repair with a partner's. What can the drawing support?
 
 @speaker-notes
 
-Give students time to identify both groups and find the survival plot at the bottom. Ask how
-they could connect each group to its plotted line more directly.
+Let students draw their own repair before advancing. Ask them to justify their added labels.
+Do not assume that leaf size in the schematic represents measured scale.
 
 === layout: big-image
 
 @image
 
-![Student cartoon published in the CREATE paper.](assets/source_originals/original_730054d50ad079c7.png)
+![The same schematic leaf is labeled day 0, 4 centimeters and day 14, 7 centimeters; blade length is measured from base to tip.](assets/wr_drawings/leaf_revealed.drawn.svg)
 
 @caption
 
-An early CREATE cartoon example. What information lets the reader connect this drawing to the data?
+One possible repair: compare it with yours. Which added labels make the observation reproducible?
 
-@citation
+@speaker-notes
 
-Hoskins, Stevens, and Nehm (2007), Fig. 1. https://doi.org/10.1534/genetics.107.071183
+The values and timing are fictional. The two lengths describe this illustrative leaf, not a
+population or a cause of growth. Have students revise their own labels if needed.
 
 === layout: big-image
 
 @image
 
-![Janelle Gabriel, W4 cartoon, 2013.](assets/source_originals/original_3cb14d993f934e69.png)
+![Two fictional field notes: A says birds visited a tree; B records three visits in the first ten minutes and seven in the next ten minutes.](assets/wr_drawings/visits_contrast.drawn.svg)
 
 @caption
 
-Follow the arrows. Which label tells you what the researchers measured?
+Which note lets a reader compare the observations? What can it not tell you?
 
-@citation
+@speaker-notes
 
-Janelle Gabriel, W4 cartoon, 2013.
-
-=== layout: big-image
-
-@image
-
-![Aisha Shajee, W4 cartoon, 2015.](assets/source_originals/original_7a0eb51a352f67fb.jpg)
-
-@caption
-
-Where would you add a label if a classmate did not know this method?
-
-@citation
-
-Aisha Shajee, W4 cartoon, 2015.
-
-=== layout: big-image
-
-@image
-
-![Emily Lindquist, W4 cartoon, 2019.](assets/source_originals/original_461b26b63dfac54a.png)
-
-@caption
-
-Find the treatment, comparison, and measurement. Are all three clear?
-
-@citation
-
-Emily Lindquist, W4 cartoon, 2019.
-
-=== layout: big-image
-hidden: true
-@replaceme
-
-@image
-
-![W4 cartoon from the earlier lecture deck.](assets/source_originals/original_4ca11285a8ce3306.jpg)
-
-@caption
-
-Which step would you need to trace back to Methods before you could redraw this experiment?
-
-@citation
-
-BIOL 301 W4 classroom example.
-
-=== layout: big-image
-
-@image
-
-![Nairuti Parikh, W4 cartoon, Spring 2020.](assets/source_originals/original_858dc23530f9187a.png)
-
-@caption
-
-What labels make the timing and sequence of this experiment clear?
-
-@citation
-
-Nairuti Parikh, W4 cartoon, Spring 2020.
-
-=== layout: big-image
-
-@image
-
-![Akankshya Mohanty, W4 cartoon, Spring 2022.](assets/source_originals/original_6739519f16d98314.png)
-
-@caption
-
-Could you use this drawing to predict the figure's axes or panels? Explain.
-
-@citation
-
-Akankshya Mohanty, W4 cartoon, Spring 2022.
-
-=== layout: big-image
-
-@image
-
-![Danny Patino, W4 cartoon, Spring 2022.](assets/source_originals/original_c13bde0be034f63a.png)
-
-@caption
-
-What would you ask the author to label before you trusted your interpretation?
-
-@citation
-
-Danny Patino, W4 cartoon, Spring 2022.
+Students choose A or B independently, then explain to a partner. B identifies a count and time
+windows; neither note establishes why visits changed. These counts are invented for practice.
+Ask students to add a measurement and units to one of their own cartoons.
 
 === layout: section
 
@@ -445,20 +356,6 @@ Dark photo? Bottom of the page cut off? This is very hard to grade.
 Lay the page flat. Scan it or take a well-lit photo.
 
 Open the file you're about to send. Is it upright? Can you read your smallest label?
-
-=== layout: gallery
-@replaceme
-hidden: true
-
-# Document Scanning Examples
-
-@gallery
-
-![Photo of a handwritten page.](assets/source_originals/original_8dfb4da39b9cd659.png)
-
-![Demonstration of a mobile scanning app.](assets/source_originals/original_caaed237695167a7.png)
-
-![Scanned rebate form.](assets/source_originals/original_5c5a24c137800a63.png)
 
 === layout: bookend
 

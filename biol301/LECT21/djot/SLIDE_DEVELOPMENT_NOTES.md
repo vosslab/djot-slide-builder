@@ -29,9 +29,9 @@
   [1GFL coordinate data](https://www.rcsb.org/structure/1GFL), and openly states that the
   chromophore is mostly hidden by the barrel. It teaches whole-protein identity and the shared
   code. It does not ask students to identify the chromophore in this view.
-- **21C cloverleaf.** Neil Voss created the original BIOL 301 `tr21-` SVG diagrams, as recorded in `_temp/biol301_refresh/public/full/21C/notes.md`. `tr21-cloverleaf-answer.drawn.svg` is original course artwork. The explicit
-  CC BY 4.0 notice applies at both "Check the Two Working Ends" and "One tRNA, Two Ways to Draw
-  It." The separate molecular view in the latter was rendered with Goodsell Oxillustrate from
+- **21C cloverleaf.** Neil Voss created the original BIOL 301 `tr21-` SVG diagrams, as recorded in `_temp/biol301_refresh/public/full/21C/notes.md`. `tr21-cloverleaf-answer.drawn.svg` is original course artwork. Before the assembled review repair below, it carried an explicit
+  CC BY 4.0 notice at both "Check the Two Working Ends" and "One tRNA, Two Ways to Draw
+  It." The separate molecular view was rendered with Goodsell Oxillustrate from
   CC0 1.0 [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data. No additional license is asserted
   for the other original course diagrams without asset-specific license notices.
 
@@ -91,7 +91,7 @@ rendered artwork. Retained legacy files are not active figures.
 
 ### Adaptor pairing illustration repair (December 23, 2026)
 
-“Match a Codon and Carry an Amino Acid” now uses `tr21-adaptor-pairing-revised.drawn.svg`,
+"Match a Codon and Carry an Amino Acid" now uses `tr21-adaptor-pairing-revised.drawn.svg`,
 created by Codex as a course adaptation of Neil Voss's original `tr21-adaptor-pairing.drawn.svg`;
 the original remains alongside it. The original rendered with a disconnected alanine and an
 anticodon detached from the loop. The revised conceptual cloverleaf connects alanine to terminal A
@@ -102,3 +102,37 @@ is a secondary-structure model, not a three-dimensional or sequence-complete str
 assigns GCC to alanine. No separate license is asserted for this adapted course artwork. The
 visible course-diagram credit remains. Source and normalized replacement were rendered and
 compared with librsvg; assembled slide exports still require review.
+
+### Assembled review repair (December 23, 2026)
+
+- **21C slides 6-7.** OpenAI Codex drew `tr21-cloverleaf-sites.drawn.svg` for BIOL 301. The new
+  course illustration uses original geometry and the deck's teal and navy visual language. It
+  contains no third-party artwork. The model shows one continuous RNA backbone, three example
+  base pairs in the acceptor stem, an unpaired 3&prime; CCA extension, and three exposed
+  anticodon bases on the opposite loop. Dotted links represent pairing without specifying the
+  number of hydrogen bonds. The model omits most bases and tertiary contacts. The new SVG is
+  course artwork with no separate license notice. The older question and CC BY 4.0 answer artwork
+  remain in the asset directory and have no active placements in these decks.
+- **21C slides 8-9.** The PDB 1EHZ rendering occupies the right panel by itself. The visible
+  text identifies it as yeast tRNA for phenylalanine. The cloverleaf exercise and the existing
+  charged adaptor drawing use the alanine example. The language now returns explicitly to the
+  same terminal A and antiparallel CGG/GCC pairing. The adaptor asset and 1EHZ rendering are
+  unchanged.
+- **21C slides 11-13.** The native tyrosyl-tRNA recognition example supersedes the older
+  cartoon, which had placed the anticodon across the side lobes of the tRNA. Two editable text
+  equations supersede the activation and transfer graphics. In the first reaction, amino acid
+  and ATP yield aminoacyl-AMP plus pyrophosphate. In the second, aminoacyl-AMP and tRNA yield
+  charged tRNA plus AMP. The notes retain ATP accounting as a connection to Lecture 22. The
+  editing caption explains that some synthetases can hydrolyze the misattached amino acid's bond.
+  Section 15.5 of OpenStax *Biology 2e* supports the adaptor and charging concepts. Cooper's
+  *The Cell*, 2nd ed., gives both charging coproducts and the cloverleaf convention. [OpenStax
+  15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis),
+  [Cooper, Translation of mRNA](https://www.ncbi.nlm.nih.gov/books/NBK9849/)
+- **21C slide 13.** OpenAI Codex revised Neil Voss's original course artwork `tr21-editing-cycle.drawn.svg` to separate the labels, show both transition arrows, and show the released amino acid alongside intact tRNA. The X and tRNA shapes are simplified symbols; the central panel depicts bond hydrolysis at a synthetase editing site rather than a molecular structure. The original course artwork is documented in `_temp/biol301_refresh/public/full/21C/notes.md`.
+- **21C slides 17-19.** The wobble introduction gives the orientation cue in native text and
+  refers back to the alanine example. The earlier image had displayed the three CGN answers
+  before the inosine prompt. The pairing-rule image and the answer image remain on their
+  respective slides.
+- **21B slide 24.** The course copy of OpenStax Figure 15.11 now gives the authors, book, license,
+  change notice, and free-access notice in the visible citation. Its image bytes are unchanged.
+  Djot single-asterisk strong emphasis restores the intended formatting in both decks.

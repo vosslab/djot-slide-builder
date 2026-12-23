@@ -413,19 +413,21 @@ Accept "not enough information" when a card gives no origin clue.
 
 More dividing than resting cells lost the function within Line 2 (70% vs. 20%) and healthy
 lining (55% vs. 15%). Holding cell state constant, Line 2 had 70 - 55 = 15 percentage points
-more affected among dividing cells and 20 - 15 = 5 points more among resting cells. The matched
-comparisons support a larger observed effect in Line 2 at both states. Healthy cells also lost
-function, and the observation window does not show whether cells recovered afterward. An
-unexposed comparison would help separate exposure effects from differences already present.
+more affected among dividing cells and 20 - 15 = 5 points more among resting cells. These are
+differences in observed outcomes, not evidence that the exposure caused a larger effect in Line 2.
+Unexposed groups matched by population and cell state are needed to compare exposure-associated
+changes and assess treatment selectivity; pre-existing differences may also contribute. Healthy
+cells also lost function, and the interval does not show whether affected cells later recovered.
 
 ### Likely error
 
-Claiming that only tumor cells are affected because the tumor-model fraction is higher.
+Claiming that the higher Line 2 fractions establish treatment selectivity or that healthy cells
+are unaffected.
 
 ### Feedback question
 
-Ask, "What do you learn if you compare dividing Line 2 cells with resting healthy cells? What
-additional difference did you bring into that comparison?"
+Ask, "What does matching cell state control in the comparison? What would the corresponding
+unexposed groups tell you, and what would you need to observe to assess recovery?"
 
 ## 24B - Compare operon output patterns
 

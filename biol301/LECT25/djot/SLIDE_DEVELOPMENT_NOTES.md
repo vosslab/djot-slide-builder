@@ -13,7 +13,7 @@ leaves the kind of modification and production/turnover rates open. Its comparis
 separate distinction between protein activity per equal amount and abundance per cell.
 
 OpenStax *Biology 2e* §§16.6 and 16.7 are the assigned readings. Urry et al., *Campbell Biology*,
-12th ed., Concept 18.2, “Protein Processing and Degradation,” is a development benchmark. Detailed
+12th ed., Concept 18.2, "Protein Processing and Degradation," is a development benchmark. Detailed
 terminus chemistry, sugar and ABO examples, kinase history/structure, ubiquitin bond chemistry,
 and the human 26S structure are available after the `Study Reference: Protein Processing` divider.
 Use the [student practice](../../practice/UNIT_3_STUDENT.md) and [key](../../practice/UNIT_3_KEY.md)
@@ -83,11 +83,11 @@ induction stronger than a map or a record of descendants in one setting. [Speman
 [Gilbert, *Developmental Biology*, amphibian axis formation](https://www.ncbi.nlm.nih.gov/books/NBK10101/).
 
 The reading is OpenStax §§16.4 and 43.6-43.7, with §27.2 for animal-axis terms. Campbell 12e,
-Concept 18.4, “Cytoplasmic Determinants and Inductive Signals” and “Sequential Regulation of Gene
-Expression During Cellular Differentiation,” supports distinctions among determinants, induction,
+Concept 18.4, "Cytoplasmic Determinants and Inductive Signals" and "Sequential Regulation of Gene
+Expression During Cellular Differentiation," supports distinctions among determinants, induction,
 commitment, and specialization. The OpenStax sections support selected topics, including early
-division, transcriptional control and pattern formation. Lewin's *Genes IX* (2008), §25.15, “Helix-
-Loop-Helix Proteins Interact by Combinatorial Association,” supports the optional MyoD partner
+division, transcriptional control and pattern formation. Lewin's *Genes IX* (2008), §25.15, "Helix-
+Loop-Helix Proteins Interact by Combinatorial Association," supports the optional MyoD partner
 question. MyoD is one of several regulators, and the model simplifies the muscle program.
 
 The two earlier MyoD states, localized mRNA, and a human embryo photograph are available under
@@ -131,7 +131,7 @@ with the lecture for source history.
 
 ## Teaching-design references
 
-Barkley and Major, *Interactive Lecturing* (2018), “Asking Students Questions,” supports the
+Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Questions," supports the
 sequence of individual response, peer discussion, revision, and feedback. Lovett et al.,
 *How Learning Works*, 2nd ed. (2023), chapters 2 and 6, supports cued retrieval of the 06D/22B
 secretory route and practice with feedback targeted to the student's claim. Choice of these

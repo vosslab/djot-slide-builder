@@ -169,11 +169,13 @@ One sentence each. The human example brings us back to what a mutation changes i
 | One gene&#8211;one protein | Included proteins that are not enzymes. |
 | One gene&#8211;one polypeptide | Recognized that a protein can contain polypeptides encoded by different genes. |
 
-Some genes encode functional RNAs. Alternative splicing can give one gene more than one polypeptide.
+Some genes encode functional RNAs.
 
-=== layout: multiple-choice
+=== layout: one-panel
 
-@question
+# One Gene, More Than One Polypeptide?
+
+@body
 
 Which example shows that one gene can yield more than one polypeptide?
 
@@ -182,9 +184,13 @@ Which example shows that one gene can yield more than one polypeptide?
 - C) Sickle cell anemia involves a hemoglobin variant.
 - D) Different mRNAs from one antibody heavy-chain gene can specify different forms of its polypeptide.
 
-@answer
+=== layout: one-panel
 
-[Answer\: D]{color=red}
+# Different mRNAs, Different Polypeptides
+
+@body
+
+*Answer: D.* Alternative splicing can produce different mRNAs from one antibody heavy-chain gene, specifying different forms of its polypeptide. A, B, and C describe a defect or variant, but do not show one gene yielding multiple polypeptides.
 
 === layout: one-panel
 
@@ -374,10 +380,8 @@ Molecule C is the only molecule required for growth.
 
 @body
 
-- A &#8212;(enzyme X)&#8594; B &#8212;(enzyme Y)&#8594; C &#8212;(enzyme Z)&#8594; D
-- Molecule D is the only molecule required for growth.
-- A mutant in the [gene for enzyme Y]{color=#BF0041} receives which supplement(s) to restore growth?
-- Try each supplement separately. Which restore growth?
+- A &#8212;X&#8594; B &#8212;Y&#8594; C &#8212;Z&#8594; D (X, Y, and Z are enzymes).
+- Growth requires D. Enzyme Y fails; test each supplement separately. Which restore growth?
 - A) D only. B) A or D. C) B or D. D) C or D.
 - E) B, C, or D. F) A, B, or D. G) A, C, or D.
 

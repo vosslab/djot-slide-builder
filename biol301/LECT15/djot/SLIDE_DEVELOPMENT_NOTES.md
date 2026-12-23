@@ -99,7 +99,7 @@ OpenStax attribution and license.
 The numbered placements above identify the earlier source. The current sequence uses the headings
 below. Recordings pause before the feedback slides. Students can write, type, work with a
 partner, or check their own written evidence. The question sequence follows Barkley and Major,
-*Interactive Lecturing: A Handbook for College Faculty* (2018), section “Asking Students Questions.”
+*Interactive Lecturing: A Handbook for College Faculty* (2018), section "Asking Students Questions."
 
 - **15B, A Yeast Cell Changes Shape through Feedback: Reach Is Not Reception.** The opening SEM
   is the unchanged Murtey and Ramasamy budding-yeast image. The three original Codex course

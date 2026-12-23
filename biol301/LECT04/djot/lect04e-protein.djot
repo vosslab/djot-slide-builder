@@ -117,7 +117,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @body
 
-{table-style=comparison column-widths="1,2,1,0.6"}
+{table-style=comparison column-widths="1,1.8,1,0.8"}
 | Left amino acid | Connection | Right amino acid | Water |
 | --- | --- | --- | --- |
 | A-C(=O)-OH | Two separate molecules | H-NH-B | |
@@ -136,7 +136,7 @@ Allow 20 seconds. Keep A-C(=O) at the left and NH-B at the right on the next sli
 
 @body
 
-{table-style=comparison column-widths="1,2,1,0.6"}
+{table-style=comparison column-widths="1,1.8,1,0.8"}
 | Left amino acid | Connection | Right amino acid | Water |
 | --- | --- | --- | --- |
 | A-C(=O) | C-N peptide bond | NH-B | H-OH |
@@ -197,33 +197,17 @@ Rao, Ryan, Fletcher and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-
 
 This unchanged image is OpenStax Biology 2e Figure 3.28. Secondary structure is local folding: the backbone coils into alpha helices and hydrogen-bonds between aligned segments to form beta sheets. Here the beta-sheet strands are antiparallel; arrows point toward each C-terminus. Have students trace one dotted hydrogen bond and name the two backbone groups it joins, then point out one R group, which is not part of that bond.
 
-=== layout: four-panels
+=== layout: gallery
 
-# Secondary Structure Practice
+# Helices, Sheets, or Both? Give One Clue per Model
 
-@top-left
+@gallery
 
-## A
+![Left: a folded chain with several coiled ribbons and a small central heme](assets/lect04e-protein/1mbn.jpeg)
 
-![A folded chain with several coiled ribbons and a small central heme](assets/lect04e-protein/1mbn.jpeg)
+![Middle: a domain with multiple broad adjacent arrows joined by loops](assets/lect04e-protein/1ten.jpeg)
 
-@top-right
-
-## B
-
-![A domain with multiple broad adjacent arrows joined by loops](assets/lect04e-protein/1ten.jpeg)
-
-@bottom-left
-
-## C
-
-![A folded chain combining a coiled ribbon with several adjacent arrows](assets/lect04e-protein/1ubq.jpeg)
-
-@bottom-right
-
-Helices, sheets, or both? Give one shape clue per model.
-
-Write or type (90 s). Compare or check solo (60 s).
+![Right: a folded chain combining a coiled ribbon with several adjacent arrows](assets/lect04e-protein/1ubq.jpeg)
 
 @citation
 
@@ -231,7 +215,7 @@ RCSB PDB: 1MBN, 1TEN, 1UBQ (CC0 1.0).
 
 @speaker-notes
 
-Ask students to use the visual patterns or read the image descriptions aloud. A ribbon arrow represents a strand. B is one tenascin domain. Heme in A is not a secondary structure. Ask a student to point to the evidence before naming each answer.
+Give students 90 seconds to write or type a response, then 60 seconds to compare with a partner or recheck solo. Ask students to use the visual patterns or read the image descriptions aloud. A ribbon arrow represents a strand. The middle model is one tenascin domain. Heme in the left model is not a secondary structure. Ask a student to point to the evidence before naming each answer.
 
 === layout: one-panel
 
@@ -239,14 +223,14 @@ Ask students to use the visual patterns or read the image descriptions aloud. A 
 
 @body
 
-- A: alpha helices; B: beta sheet; C: both.
+- Left: alpha helices; middle: beta sheet; right: both.
 - An alpha helix is one coiled backbone segment. A beta sheet is formed by aligned backbone segments.
 - In both, hydrogen bonds link backbone carbonyl oxygen and amino hydrogen; side chains extend away from the backbone.
 - These local backbone patterns are *secondary structure*. Side-chain interactions that shape one whole chain are *tertiary structure*.
 
 @speaker-notes
 
-A's coiled ribbons are helices; B's adjacent arrows represent strands in a sheet; C has both. These simplified ribbon drawings do not depict hydrogen bonds.
+The left model's coiled ribbons are helices; the middle model's adjacent arrows represent strands in a sheet; the right model has both. These simplified ribbon drawings do not depict hydrogen bonds.
 
 === layout: one-panel
 
@@ -451,7 +435,7 @@ Ask: Does insulin move a cell, or signal it? Answer: insulin is a protein hormon
 
 @citation
 
-David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
+Crop: David S. Goodsell and RCSB PDB, [Molecular Machinery](https://pdb101.rcsb.org/learn/flyers-posters-and-calendars/poster/molecular-machinery-a-tour-of-the-protein-data-bank), CC BY 3.0.
 
 === layout: big-image
 
@@ -465,7 +449,7 @@ Protein assemblies range from individual enzymes to large molecular machines.
 
 @citation
 
-David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
+Crop: David S. Goodsell and RCSB PDB, [Molecular Machinery](https://pdb101.rcsb.org/learn/flyers-posters-and-calendars/poster/molecular-machinery-a-tour-of-the-protein-data-bank), CC BY 3.0.
 
 === layout: big-image
 
@@ -479,7 +463,7 @@ Protein shapes and sizes vary widely; collagen and microtubules form long assemb
 
 @citation
 
-David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
+Crop: David S. Goodsell and RCSB PDB, [Molecular Machinery](https://pdb101.rcsb.org/learn/flyers-posters-and-calendars/poster/molecular-machinery-a-tour-of-the-protein-data-bank), CC BY 3.0.
 
 === layout: one-panel
 

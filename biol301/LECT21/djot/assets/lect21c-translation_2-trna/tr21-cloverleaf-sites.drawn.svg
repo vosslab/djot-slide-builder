@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="467" viewBox="63 13 466 467" role="img" aria-labelledby="title description">
+  <title id="title">Cloverleaf model of a folded tRNA strand</title>
+  <desc id="description">One continuous backbone starts at the upper-right 5&#8242; end and finishes at the upper-left 3&#8242; end. The upper-left protrusion shows A, C, C from left to right. Dots join opposite bases in the stems. The bottom loop shows C, G, G from left to right.</desc>
+  <style>
+    .backbone { fill: none; stroke: #087f73; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .base { fill: #e5f3f1; stroke: #087f73; stroke-width: 3; }
+    .pairing { fill: none; stroke: #327b74; stroke-width: 4; stroke-linecap: round; stroke-dasharray: .5 9; }
+    text { font-family: Arial, sans-serif; font-size: 26px; font-weight: bold; fill: #18324b; text-anchor: middle; }
+  </style>
+
+  <!-- Read the RNA backbone from the right-hand 5&#8242; G to the left-hand 3&#8242; A. -->
+  <path class="backbone" d="M338 120 V199 Q338 227 365 227 H423     C433 205 467 195 491 210 C521 228 523 270 498 291     C473 310 434 301 423 273 H374 Q345 273 345 303 V363     C357 378 364 397 349 419 Q329 449 296 450     Q263 449 243 419 C228 397 235 378 247 363 V303     Q247 273 218 273 H169 C158 301 119 310 94 291     C69 270 71 228 101 210 C125 195 159 205 169 227     H227 Q254 227 254 199 V120 L220 95 L181 75 H139"/>
+
+  <!-- Dotted links denote pairing; a dotted link is not a count of individual bonds. -->
+  <path class="pairing" d="M276 120 H317 M276 161 H317 M276 202 H317     M177 236 V264 M198 236 V264 M219 236 V264     M374 236 V264 M395 236 V264 M416 236 V264     M256 306 H336 M256 329 H336 M256 352 H336"/>
+
+  <g id="acceptor-stem">
+    <circle class="base" cx="254" cy="120" r="18"/><circle class="base" cx="338" cy="120" r="18"/>
+    <circle class="base" cx="254" cy="161" r="18"/><circle class="base" cx="338" cy="161" r="18"/>
+    <circle class="base" cx="254" cy="202" r="18"/><circle class="base" cx="338" cy="202" r="18"/>
+    <text x="254" y="129">C</text><text x="338" y="129">G</text>
+    <text x="254" y="170">A</text><text x="338" y="170">U</text>
+    <text x="254" y="211">G</text><text x="338" y="211">C</text>
+  </g>
+
+  <g id="cca-tail">
+    <circle class="base" cx="220" cy="95" r="18"/>
+    <circle class="base" cx="181" cy="75" r="18"/>
+    <circle class="base" cx="139" cy="75" r="18"/>
+    <text x="220" y="104">C</text>
+    <text x="181" y="84">C</text>
+    <text x="139" y="84">A</text>
+  </g>
+
+  <g id="anticodon">
+    <circle class="base" cx="252" cy="428" r="18"/>
+    <circle class="base" cx="296" cy="450" r="18"/>
+    <circle class="base" cx="340" cy="428" r="18"/>
+    <text x="252" y="437">C</text>
+    <text x="296" y="459">G</text>
+    <text x="340" y="437">G</text>
+  </g>
+
+  <text x="139" y="42">3&#8242;</text>
+  <text x="338" y="88">5&#8242;</text>
+</svg>

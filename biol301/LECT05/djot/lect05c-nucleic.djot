@@ -39,7 +39,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @top-right
 
-![Nucleotide components: phosphate, sugar, and nitrogenous base](assets/lect05c-nucleic/openstax-3-31.jpg)
+![A nucleotide with a phosphate group linked through oxygen to a five-carbon sugar, which is bonded to a nitrogenous base](assets/lect05c-nucleic/nucleotide-components.drawn.svg)
 
 @bottom-left
 
@@ -51,7 +51,7 @@ What other parts would you check? Write or type a prediction.
 
 @citation
 
-Phospholipid: original course artwork. Nucleotide diagram: OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original course artwork.
 
 @speaker-notes
 
@@ -225,34 +225,46 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @left
 
-![Correctly connected Haworth structures of DNA deoxyribose and RNA ribose; base at 1-prime and 5-prime hydroxymethyl group attached to 4-prime](assets/lect05c-nucleic/dna-rna-sugars-correct.drawn.svg)
+![Haworth projections of free 2-deoxyribose on the left and free ribose on the right. At carbon 2-prime, deoxyribose shows H and ribose shows OH.](assets/lect05c-nucleic/free-pentoses.drawn.svg)
 
 @right
 
-- The left sugar is DNA's deoxyribose. Its 2' carbon has H.
-- The right sugar is RNA's ribose. Its 2' carbon has OH.
-- Ribose has one more oxygen atom than deoxyribose.
-- A nucleoside is a nitrogenous base joined to a sugar.
+- DNA's sugar is 2-deoxyribose. It has H where ribose has OH at carbon 2'.
+- RNA's sugar is ribose. Its 2' carbon carries that extra oxygen in the OH group.
+- The drawings show free sugars. In a nucleoside, a base is bonded to carbon 1'.
 
-@citation
+=== layout: two-panels
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+# Which Set Has More Oxygen?
 
-=== layout: one-panel
+@left
 
-# Ten Sugars: How Many Extra O Atoms?
+![Free ribose on the left shows OH at carbon 2-prime. Free 2-deoxyribose on the right shows H at the same carbon.](assets/lect05c-nucleic/free-pentoses-reversed.drawn.svg)
 
-@body
+@right
 
-![Reversed layout of the corrected ribose and deoxyribose Haworth structures, differing at carbon 2-prime](assets/lect05c-nucleic/dna-rna-sugars-reversed-correct.drawn.svg)
+Compare 10 free ribose molecules with 10 free deoxyribose molecules. Which set has more oxygen atoms, and by how many?
+
+1. Pause for 20 seconds. Write your answer and name the group that accounts for the difference.
+2. Check your reasoning on your own or with a partner. Revise if needed, then check the next slide.
 
 @speaker-notes
 
-The sugars switched sides. Ask everyone to compare ten free ribose molecules with ten free deoxyribose molecules. Write which set has more oxygen atoms and by how many. Point to the group that explains the count. Each ribose has one extra oxygen at carbon 2-prime, so ten riboses have ten extra oxygen atoms.
+The sugars switched sides. Wait for everyone to write before asking partners to compare. Give pairs 20 seconds to agree on the group that explains the difference. Pause here in the recording.
 
-@citation
+=== layout: two-panels
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+# Feedback: Count The Oxygen At 2'
+
+@left
+
+![Free ribose on the left has OH at carbon 2-prime. Free 2-deoxyribose on the right has H at the same position.](assets/lect05c-nucleic/free-pentoses-reversed.drawn.svg)
+
+@right
+
+*Ten ribose molecules have 10 more oxygen atoms.*
+
+Each ribose has an OH at carbon 2', where deoxyribose has H. That is one extra oxygen per ribose.
 
 === layout: one-panel
 
@@ -357,25 +369,22 @@ Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phospha
 
 In each link, phosphate connects the 3' oxygen of one sugar to the 5' oxygen of the next.
 
-=== layout: one-panel
+=== layout: two-panels
 
+# Bases Pair Across The DNA Helix
 
-@body
+@left
 
 ![OpenStax diagram of complementary nucleic-acid base pairing](assets/lect05c-nucleic/openstax-3-32.jpg)
+
+@right
+
+- On each strand, a base is bonded to carbon 1' of its sugar.
+- Across the two strands, hydrogen bonds join complementary bases on the inside of the helix.
 
 @citation
 
 OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Credit: Jerome Walker/Dennis Myts. Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-![Complementary DNA base pairs connected to pentose sugars on linked sugar-phosphate backbones](assets/lect05c-nucleic/base-pairs-attached.drawn.svg)
-
-Complementary bases attach to sugars at the 1' carbon.
 
 === layout: one-panel
 
@@ -418,11 +427,12 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 
 @left
 
-![A and G on the downward 5-prime-to-3-prime strand pair with T and C on the upward strand. Phosphate and sugar alternate on each backbone, and each 3-prime end has a free OH.](assets/lect05c-nucleic/antiparallel-dna-connected.drawn.svg)
+![A and G on the downward 5-prime-to-3-prime strand pair with T and C on the upward strand. The two 1-prime carbons are labeled next to the A-T pair. Phosphate and sugar alternate on each backbone, and each 3-prime end has a free OH.](assets/lect05c-nucleic/antiparallel-dna-attachments.drawn.svg)
 
 @right
 
 - Follow each arrow from 5' to 3'. The sugars and phosphates (P) form the two backbones.
+- The solid bond from each base leads to carbon 1' of its sugar.
 - A and T pair through two hydrogen bonds. G and C pair through three.
 
 

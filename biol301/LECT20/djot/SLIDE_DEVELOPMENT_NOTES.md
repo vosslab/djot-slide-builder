@@ -21,7 +21,7 @@ These figures illustrate the claims or data named in slide text; they do not rep
 2024 crop infographic or OpenStax artwork. No external image source, creator byline, or license is
 asserted for this original course art except where named below. The original SVGs `crop20c-45.svg`,
 `crop20c-46.svg`, `crop20c-47.svg` through `crop20c-54.svg`, and `crop20c-56.svg` through
-`crop20c-58.svg` were made by ChatGPT (OpenAI) for the course and licensed CC BY 4.0; the
+`crop20c-58.svg` were generated for the course with assistance from ChatGPT (OpenAI); the
 contemporaneous production record is `_temp/biol301_refresh/public/full/20Bc/notes.md`. Turkey
 body sizes and the middle year are illustrative, not measurements. Slide 60 reuses the original
 course `crop20d-mutant-screen.svg` diagram from slide 66; the course production record is
@@ -29,7 +29,7 @@ course `crop20d-mutant-screen.svg` diagram from slide 66; the course production 
 
 External 20B figures remain separately credited: slides 7, 13, 16, 23-24, 30, and 46 use the
 photographs and licenses documented above, except the removed slide 46 photograph; slides 15 and 33 use PDB coordinate renders; slide 26
-is an approximate redraw of Grullon's historical chart. Slide 62 is a public-domain whole/split grapefruit photo
+is an approximate redraw of the 2019 VCAA exam chart, which cites Science 341 (2013), p. 731. Slide 62 is a public-domain whole/split grapefruit photo
 by Evan Amos ([Commons file](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg));
 it was resized by Wikimedia's thumbnail service. The mutational-breeding photo examples on slides
 65, 67-68, 74-75, 77, and 79 are individually credited in their slide captions with direct Commons
@@ -74,9 +74,7 @@ specific; no blanket license is implied.
 | 107 | Rivadavia.vila, [Field growing crops in Pennsylvania](https://commons.wikimedia.org/wiki/File:Field_growing_crops_in_Pennsylvania.jpg) | CC0 1.0 | Resized; general crop-field context. |
 | 110 | Arkadiusz Zet, [Farm Field (Unsplash)](https://commons.wikimedia.org/wiki/File:Farm_Field_(Unsplash).jpg) | CC0 1.0 | Resized; no crop. |
 
-Slide 26's SVG redraw is approximate chart data from Grullon's "Infographic: Pesticide planet,"
-*Science* 341 (2013), DOI [10.1126/science.341.6147.730](https://doi.org/10.1126/science.341.6147.730);
-its geometry is new, and approximate values and unreported years are identified in the data notes.
+Slide 26's SVG is an approximate redraw of the [2019 VCAA Biology exam chart](https://www.vcaa.vic.edu.au/Documents/exams/biology/2019/2019biology-cpr-w.pdf#page=16), p. 16, which cites Science 341 (2013), p. 731. The earlier chart is archived; the original Science graphic was not independently inspected.
 Slides 60-61 no longer plot attributed records from the FAO/IAEA Mutant Variety Database
 ([search](https://nucleus.iaea.org/sites/mvd/SitePages/MVDSearch.aspx),
 [description](https://nucleus.iaea.org/Pages/mvd.aspx)); no database artwork is reused and no
@@ -100,7 +98,7 @@ orients the cap at the left 5' end and poly-A tail at the right 3' end, identifi
 as schematic, and states that intron removal and exon joining are not shown. The old Pearson image
 is not active.
 
-"Which Processed mRNA Is Impossible?" gives students 2 minutes to commit, 2 minutes to compare with a partner, and 1 minute to revise; feedback follows. It adapts `problems/molecular_biology-problems/exon_splicing.py` from the Biology Problems project: retained exons keep their original order, while exon omission may be possible. The activity now specifies a simple model with fixed terminal exons containing the UTRs and three optional internal exons, avoiding the ambiguity of omitting a numbered terminal exon while holding the UTRs constant. Feedback identifies D's reversed 2-1 order and limits A-C as patterns allowed by this model, without claiming any produces a functional protein. Visible credit names Neil R. Voss, Biology Problems (CC BY 4.0). The matching transfer is [20C - Exon order in a processed message](../../practice/UNIT_3_STUDENT.md#20c---exon-order-in-a-processed-message), with [instructor feedback](../../practice/UNIT_3_KEY.md#20c---exon-order-in-a-processed-message). The standalone transfer uses K-L-M-N and makes B invalid by reversing L-M, so it practices the same rule independently. OpenStax *Biology 2e* sections 15.4 and 16.5 support the eukaryotic RNA-processing and alternative-splicing context; see https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes and https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation. Cassette exon skipping illustrates that selected exons can be omitted while retained ones remain in transcript order: https://pmc.ncbi.nlm.nih.gov/articles/PMC4360811/. Many bacterial mRNAs can be translated directly, but some are processed; see https://pmc.ncbi.nlm.nih.gov/articles/PMC3997798/.
+"Which Processed mRNA Is Impossible?" gives students 2 minutes to commit, 2 minutes to compare with a partner, and 1 minute to revise; feedback follows. It adapts `problems/molecular_biology-problems/exon_splicing.py` from the Biology Problems project: retained exons keep their original order, while exon omission may be possible. The activity now specifies a simple model with fixed terminal exons containing the UTRs and three optional internal exons, avoiding the ambiguity of omitting a numbered terminal exon while holding the UTRs constant. Feedback identifies D's reversed 2-1 order and limits A-C as patterns allowed by this model, without claiming any produces a functional protein. Visible credit names Neil R. Voss, Biology Problems (CC BY 4.0). The matching transfer is [20C - Exon order in a processed message](../../practice/UNIT_3_STUDENT.md#20c---exon-order-in-a-processed-message), with [instructor feedback](../../practice/UNIT_3_KEY.md#20c---exon-order-in-a-processed-message). The standalone transfer uses an A-B-C-D-E precursor and asks students to reconstruct two RNAs from their junctions, distinguish skipped internal exons from different endpoints, and assess what the evidence says about protein. OpenStax *Biology 2e* sections 15.4 and 16.5 support the eukaryotic RNA-processing and alternative-splicing context; see https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes and https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation. Cassette exon skipping illustrates that selected exons can be omitted while retained ones remain in transcript order: https://pmc.ncbi.nlm.nih.gov/articles/PMC4360811/. Many bacterial mRNAs can be translated directly, but some are processed; see https://pmc.ncbi.nlm.nih.gov/articles/PMC3997798/.
 
 Current 20C figure provenance: original course diagrams on slides 4, 8, 11, 14-16, 18-19,
 21, 23, 26-27, 29, 31-33, 35-38, 40-41, 45, 48, and 52, and 57-59 are not OpenStax or Pearson
@@ -151,7 +149,7 @@ Pearson table on slide 59 is retyped and attributed to the cited source; its pix
 
 The capping and 3' end-processing slides distinguish early 5' capping from later, overlapping splicing and 3' end processing; cleavage, poly(A) addition, and transcription termination are separate events. This timing reflects evidence that splicing can occur co-transcriptionally and that cleavage/polyadenylation and splicing are coupled in multiple orders, rather than a universal sequence in which all capping and tailing precede splicing: [PMC2241648](https://pmc.ncbi.nlm.nih.gov/articles/PMC2241648/), [PMC7614299](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614299/).
 
-The historical human gene-count graph retains its original image and shows changing estimates over time, not genes disappearing. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. The #50 alternative-splicing example replaces a diagram that said introns are always discarded with OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplements the lecture's core OpenStax section 15.4 mapping.
+The historical human gene-count slide uses a native table of selected estimates reported by Pertea and Salzberg (2010), including 6,700,000 in 1964; the former chart gave 670,000 and spaced dates evenly despite uneven intervals. The historical estimates changed, not the genes themselves. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. The #50 alternative-splicing example replaces a diagram that said introns are always discarded with OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplements the lecture's core OpenStax section 15.4 mapping.
 
 
 ## April 8 course-design pass
@@ -159,19 +157,19 @@ The historical human gene-count graph retains its original image and shows chang
 Slide numbers above refer to the art-integration source order. Find live items by heading.
 
 - **20B, Commit to a Conclusion** brings the previous two fictional studies together in a native
-  comparator table. The historical Grullon plot follows, retaining both scales, date scope,
+  comparator table. The historical VCAA-derived plot follows, retaining both scales, date scope,
   approximate redraw, and citation. **Selective Breeding in Poultry** gives the broiler table
   a full slide with mixed-sex means, one age and a common contemporary diet. The numerical source
   remains [Zuidhof et al. (2014)](https://doi.org/10.3382/ps.2014-04291) with the exact 56-day means
   independently stated by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html).
   The earlier broiler photo remains inactive. The distinct illustrative turkey graphic retains its
-  ChatGPT (OpenAI), CC BY 4.0 credit in Study Reference. The original selection schematic remains
+  course diagram and ChatGPT assistance acknowledgment in Study Reference. The original selection schematic remains
   on **Mutational Breeding**. Unverified database counts remain inactive. The Pennsylvania photo
   retains its Rivadavia.vila and CC0 attribution on one study slide where the task is to say what
   a field photo can establish. The duplicate future-technology placement was retired.
 - **20C, One Gene, Two Junction Patterns** uses an editable table derived from the reported tissue
-  forms of *CALCA*, with the comparison and source printed. The thyroid message includes 1–2–3–4 and
-  the neural message includes 1–2–3–5–6. Splicing and 3-prime-end choice both differ. See the
+  forms of *CALCA*, with the comparison and source printed. The thyroid message includes 1-2-3-4 and
+  the neural message includes 1-2-3-5-6. Splicing and 3-prime-end choice both differ. See the
   introduction and Figure 1 in [Zhou, Baraniak, and Lou (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
   The earlier course schematic gives a four-exon precursor and fewer retained blocks for these
   named products. Its bytes remain archived. The cited native table replaces its active use.
@@ -179,3 +177,10 @@ Slide numbers above refer to the art-integration source order. Find live items b
   OpenStax figures retain their visible terms and access sentence. The Yi micrograph interpretation
   and its cropped source photo remain separately credited in Study Reference; the 1X8W
   structure-data credit also remains. No image bytes or rights classifications changed.
+
+## December 23 source corrections
+
+20B previously used an approximate redraw of the VCAA 2019 Biology exam chart; its underlying Science graphic was not independently inspected. That image remains archived. 20C replaces the inaccurate chart with selected estimates reported by Pertea and Salzberg, https://pmc.ncbi.nlm.nih.gov/articles/PMC2898077/; see the correction below for the 1964 calculation.
+
+
+20B now uses an original same-scale plot of the two years and four values explicitly reported in [USDA ERS EIB-124, p. 24](https://ers.usda.gov/media/8688/eib-124.pdf?v=47773#page=30): non-Bt 0.10 and 0.09; Bt 0.07 and 0.05 pounds insecticide per planted acre in 2001 and 2005, respectively. It replaces the approximate VCAA redraw because the underlying Science data had not been inspected. Connecting lines do not imply measured intermediate values. These aggregate comparisons do not isolate Bt effects; differences in pest pressure and management may contribute. Mass applied does not establish toxicity or total pesticide use. 20C now labels the 6.7 million calculation as rejected by Vogel; [a later review](https://doi.org/10.1002/bies.201900066) states he considered 60,000 more reliable.

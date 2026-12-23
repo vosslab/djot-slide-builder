@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="353" viewBox="90 50 326 353" role="img">
+<title>Phospholipid symbol</title><desc>A simplified phospholipid with a hydrophilic head and two hydrophobic tails. Leaders identify both parts.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#213547;font-size:25px;font-weight:600}.head{fill:#f1bd55;stroke:#744d16;stroke-width:3}.tail{stroke:#407d99;stroke-width:5;fill:none;stroke-linecap:round}.leader{stroke:#213547;stroke-width:2;fill:none}</style>
+<circle cx="170" cy="115" r="50" class="head"/><path d="M152 162 C128 215 155 245 140 300 C130 330 133 360 130 390 M188 162 C212 215 185 245 200 300 C210 330 207 360 210 390" class="tail"/>
+<text x="235" y="75">hydrophilic<tspan x="235" dy="28">head</tspan></text><path class="leader" d="M230 85 L222 85 L207 95"/>
+<text x="235" y="286">hydrophobic<tspan x="235" dy="28">tails</tspan></text><path class="leader" d="M230 300 L225 300 L205 280"/>
+</svg>

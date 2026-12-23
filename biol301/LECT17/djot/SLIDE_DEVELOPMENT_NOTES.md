@@ -13,7 +13,7 @@ This template is separate from the academic decks. `REPLACEME` lines are placeho
 ## [17B Genome Sizes](lect17b-genome_sizes.djot)
 
 The two opening claims connect 17B's comparison of DNA quantities to 17C's question about the
-carrier of a trait. OpenStax *Biology 2e* 17.2–17.3 gives mapping/sequence context; section 17.5
+carrier of a trait. OpenStax *Biology 2e* 17.2-17.3 gives mapping/sequence context; section 17.5
 supports the distinction between genomes and protein sets. Campbell *Biology* 12e, Concepts 21.3
 and 21.4, benchmarks genome size, gene count, and noncoding sequence. Neither textbook supplies
 the current slide counts.
@@ -71,8 +71,8 @@ Those criteria differ, so students may compare the reported values without infer
   The old banded drawing is inactive.
 - `17B-slide-36.drawn.svg`, *What Is the Denominator?*. Original course vector by Codex for
   BIOL 301, revised from its numbered course candidate. Shared numbers stipulate a match in
-  this hypothetical gene example, with the same teal for matched IDs 1–3 and gray for unmatched
-  4–5. The separate eight-position alignment uses different labels and has one mismatch.
+  this hypothetical gene example, with the same teal for matched IDs 1-3 and gray for unmatched
+  4-5. The separate eight-position alignment uses different labels and has one mismatch.
   The next slide exposes the answers in native text: three genes out of four from A, and seven
   matching positions out of eight. There are five distinct IDs across both sets, so a union-of-
   IDs question would give 3/5. Real gene comparisons need a biological match criterion; real
@@ -96,7 +96,7 @@ Those criteria differ, so students may compare the reported values without infer
   The former photo depicts a relative in the species complex. It remains a source asset and the
   new slide omits it to keep the exact species unambiguous.
 
-The named study slides retain the 1995 bacterial-genome and 1990–2003 Human Genome Project
+The named study slides retain the 1995 bacterial-genome and 1990-2003 Human Genome Project
 milestones and distinguish approximate human identity estimates (single-base agreement versus
 broader reference matching) using the [NHGRI genomic variation fact sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation).
 The approximately 1.5% coding-sequence scale is a fraction of bases, not of genes or function.
@@ -127,7 +127,7 @@ supports the Miescher date and terminology.
 
 - `griffith-stage-1.svg` through `griffith-stage-5.svg`, *Live S* through *Living S Recovered*.
   Course-redrawn vectors by Codex based on [OpenStax Biology 2e, 14.1](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding),
-  Figure 14.3. The cumulative sequence preserves the three controls, mixture result, and recovered
+  Figure 14.3, credited to A. Rao, K. Ryan and A. Tag (Texas A&M). The cumulative sequence preserves the three controls, mixture result, and recovered
   living S. The captions and alternate text now state the intended observation. CC BY-NC-SA 4.0.
 - `hershey-chase-labels.drawn.svg`, `hershey-chase-separation.drawn.svg`, and
   `hershey-chase-results.drawn.svg`, *Two Tracers*, *Two Locations*, and *Two Readouts*. Existing

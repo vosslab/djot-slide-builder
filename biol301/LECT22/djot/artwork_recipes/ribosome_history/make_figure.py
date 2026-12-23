@@ -30,7 +30,7 @@ from later 1FFK data. The crystal is illustrative; the plot is derived from depo
 <path d="M388 324 L400 340 L412 324" fill="none" stroke="#235b81" stroke-width="5"/>
 <text x="400" y="374" font-size="26" font-weight="bold">Later 1FFK diffraction data</text>
 <image x="190" y="395" width="420" height="420" xlink:href="data:image/webp;base64,''' + data + '''"/>
-<text x="400" y="844" font-size="20">One plotted reciprocal-space plane; bar = 0.05 Å⁻¹</text>
+<text x="400" y="844" font-size="20">One plotted reciprocal-space plane; bar = 0.05 A⁻¹</text>
 </g></svg>'''
 	(args.output_dir / '22b-crystal-diffraction.image.svg').write_text(svg, encoding='utf-8')
 

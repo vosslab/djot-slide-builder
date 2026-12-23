@@ -23,7 +23,7 @@ color-theme: genetics
 
 === layout: two-panels
 
-# What Does the Weather Chart Show?
+# What Does This Chart Show?
 
 @left
 
@@ -33,17 +33,17 @@ color-theme: genetics
 
 @right
 
-![FOX 8 weather broadcast with five 92-degree days shown as short bars and two 94-degree days shown as tall bars.](assets/w9_advent_dec05_temperature.jpg)
+![Fictional daily high temperatures of 92 or 94 degrees Fahrenheit shown as bars starting at 90.](assets/wr_viz/temperature.drawn.svg)
 
 @citation
 
-FOX 8 via Tennant and Engzell, Dec. 5. https://bsky.app/profile/pwgtennant.bsky.social/post/3n3w55ufotk26
+Original illustrative chart; fictional values.
 
 @speaker-notes
 
 Give students time to read the numbers from the bars. Read them aloud if needed:
 Wednesday is 92 degrees and Thursday is 94 degrees. Then ask whether this display
-lets students tell the baseline from the chart itself.
+shows a baseline of 90 degrees.
 
 === layout: subsection
 
@@ -69,7 +69,7 @@ sequence. Ask whether a line from 92 to 94 shows a two-degree change or a doubli
 
 @citation
 
-FOX 8 weather broadcast via Tennant and Engzell, Dec. 5.
+Fictional values for practice.
 
 === layout: one-panel
 
@@ -85,8 +85,7 @@ FOX 8 weather broadcast via Tennant and Engzell, Dec. 5.
 
 @speaker-notes
 
-Ask which visual encoding the weather chart used. The baseline was omitted, so the viewer
-cannot judge the bar lengths from the display. A line plot makes the two-degree change visible
+Ask which visual encoding the weather chart used. The bars begin at 90 rather than zero, so their lengths exaggerate the difference. A line plot makes the two-degree change visible
 without claiming that 94 is twice 92.
 
 @citation
@@ -159,7 +158,7 @@ the authors' interpretation.
 
 @citation
 
-Weissgerber et al. (2015), Figure 1. https://doi.org/10.1371/journal.pbio.1002128
+[Weissgerber et al. (2015), Fig. 1](https://doi.org/10.1371/journal.pbio.1002128), unchanged, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 === layout: big-image
 
@@ -175,7 +174,7 @@ and unequal sample sizes. In E, the left group has ten dots and the right group 
 
 @citation
 
-Weissgerber et al. (2015), Figure 1. https://doi.org/10.1371/journal.pbio.1002128
+[Weissgerber et al. (2015), Fig. 1](https://doi.org/10.1371/journal.pbio.1002128), unchanged, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 @speaker-notes
 
@@ -220,16 +219,16 @@ Look closely at the ends. Where would you check what those marks mean?
 
 @right
 
-![Bar chart of electrical current with a thin vertical mark and short horizontal strokes above each of five bars.](assets/w9_advent_dec03_error_bars.jpg)
+![Fictional current values with T-shaped marks above the bars.](assets/wr_viz/marks.drawn.svg)
 
 @citation
 
-Tennant and Engzell, Advent Calendar, Dec. 3. https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z
+Original illustrative chart; fictional values.
 
 @speaker-notes
 
 Give students a chance to describe the marks. Ask which details made them suspect error bars
-or letters. Advance to the next slide for what the Advent Calendar reported.
+or letters. Advance to the next slide for the intended meaning.
 
 === layout: two-panels
 
@@ -237,43 +236,17 @@ or letters. Advance to the next slide for what the Advent Calendar reported.
 
 @left
 
-Tennant and Engzell report that the marks above the bars are capital Ts. Look at the little strokes on the ends of the letters.
+In this fictional example, the marks above the bars are capital Ts. Look at the little strokes on the ends of the letters.
 
 How much variation do the Ts show? The chart doesn't tell us.
 
 @right
 
-![Bar chart of electrical current with a capital T above each of five bars.](assets/w9_advent_dec03_error_bars.jpg)
+![Fictional current values with capital Ts above the bars.](assets/wr_viz/marks.drawn.svg)
 
 @citation
 
-Tennant and Engzell, Advent Calendar, Dec. 3. https://bsky.app/profile/pwgtennant.bsky.social/post/3n3qwtxgwbc2z
-
-=== layout: two-panels
-hidden: true
-@replaceme
-
-# Follow the Arrows in a Process Diagram
-
-@left
-
-- Trace the events that lead to sperm and egg meeting.
-- Pick one black arrow and one red arrow. What different jobs do they do?
-- Write a short key that would make the arrow meanings clear.
-
-@right
-
-![Two columns of reproductive events, with black arrows linking events and red arrows pointing to them from contraceptive methods.](assets/source_originals/original_b3668d596b5e25da0.jpg)
-
-@citation
-
-Pearson Education, 2008. Archived textbook figure supplied with the course materials.
-
-@speaker-notes
-
-Original figure retained for instructor review. Its arrow placement can mislead readers about
-where a contraceptive method acts. This process diagram also shifts the lesson away from
-comparing quantitative displays.
+Original illustrative chart; fictional values.
 
 === layout: section
 

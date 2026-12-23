@@ -4,15 +4,15 @@
 
 ## December 23, 2026 course revision
 
-The current decks use OpenStax *Biology 2e* sections 8.1–8.2. Campbell Biology, 12th ed.,
-concepts 10.2–10.3 and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supplied
-level and mechanism checks. The entries under “Earlier Refresh Record” refer to the earlier
+The current decks use OpenStax *Biology 2e* sections 8.1-8.2. Campbell Biology, 12th ed.,
+concepts 10.2-10.3 and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supplied
+level and mechanism checks. The entries under "Earlier Refresh Record" refer to the earlier
 sequence and its slide numbers. Use the headings in this section to locate current placements.
 
 - **13B, How Does A Leaf Turn Light Into Sugar?** The same equation supports two separate
   source arrows and an oxygen-source prediction for 13D. Use the existing course leaf
   cutaway, Elodea micrograph, chloroplast zoom, and Figure 8.6 to locate the thylakoid membrane
-  and stroma. Figure 8.6 remains the full transparent 544 × 364 image. A white compositing
+  and stroma. Figure 8.6 remains the full transparent 544 x 364 image. A white compositing
   comparison to the current OpenStax PDF found identical pixels, including every label.
   [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
 - **13B, Who Captures Light? through Photosynthetic Bacteria.** Three separately attributed
@@ -22,24 +22,36 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   2026. The photos illustrate different organisms and carry no comparative scale claim.
   - Jon Houseman, [Fern frond](https://commons.wikimedia.org/wiki/File:Fern_frond.JPG),
     [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), `refresh/fern.jpg`,
-    1280 × 853.
+    1280 x 853.
   - KarlGaff, [Microscopic Algae](https://commons.wikimedia.org/wiki/File:Microscopic_Algae.jpg),
     [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), `refresh/algae.jpg`,
-    1280 × 847. The uploader identifies desmids and *Batrachospermum*.
+    1280 x 847. The uploader identifies desmids and *Batrachospermum*.
   - Wiedehopf20, [Oscillatoria filaments](https://commons.wikimedia.org/wiki/File:Oscillatoria_filaments.jpg),
     [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), `refresh/cyanobacteria.jpg`,
-    1280 × 850.
+    1280 x 850.
 - **13B, Life Without Sunlight?** Historical Figure 8.2 grouped an image of a hydrothermal vent
   with photoautotrophs. The revision keeps the organism comparison and distinguishes
-  vent microbes that get energy by oxidizing inorganic chemicals. The two examples use CO₂
+  vent microbes that get energy by oxidizing inorganic chemicals. The two examples use CO&#x2082;
   as a carbon source. [NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+- **13B, Light Reactions After The Isotope Evidence.** Slide 22 and 14C slide 8 share the original
+  BIOL 301 vector `refresh/thylakoid-light-reactions.drawn.svg`, authored with Codex. Its lumen is
+  above the membrane, and the aqueous stroma is below it. The solid electron route connects
+  PSII, plastoquinone, cytochrome b&#x2086;f, plastocyanin, PSI, and stromal NADP⁺ reductase. The figure
+  groups the intermediate ferredoxin transfer into the final solid arrow. The dashed arrows
+  show two sources of lumen protons and a separate return path through ATP synthase. The
+  previous Fig. 8.18-derived redraw placed water oxidation in the stroma and overlapped the ATP
+  synthase return path with cytochrome b&#x2086;f. It remains in the local archive with its recorded
+  OpenStax credit. Students use the new diagram after 13D to trace electrons independently of
+  protons and identify the two routes that build the gradient. Protein sizes and positions are
+  schematic. The figure artwork and its final caption were authored for BIOL 301. OpenStax and
+  Campbell supplied the scientific checks. [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
 - **13C, Which Peaks Line Up?** The three-panel diagram is original editable vector work
   generated for BIOL 301 with Codex. It places the reported 437 and 672 nm chlorophyll
   peaks, 472 nm supplementary peak, and 653 nm shoulder in the pigment panel, plus the
-  approximate 450 nm and 600–625 nm action regions in a second panel, then uses illustrative
+  approximate 450 nm and 600-625 nm action regions in a second panel, then uses illustrative
   bacterial dots in the final panel. Its companion `pigment-action-qualitative.drawn.svg` uses
   the same reported locations. The native slide gives source-reported results of about 12
-  photons per CO₂ assimilated at 450 nm and about 10 at 600–625 nm. Figure 1.10 is adapted from
+  photons per CO&#x2082; assimilated at 450 nm and about 10 at 600-625 nm. Figure 1.10 is adapted from
   McCree's published work in the cited text. The course draws its own diagrams and uses the
   source's factual values. No continuous graph, source figure artwork, or intermediate
   values have been reproduced. [Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
@@ -65,12 +77,12 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   image artwork used in the new paths. The BPQ question credit applies to the exercise text.
 - **13C and 13D, Figure 8.14.** The OpenStax pigment structure/absorption artwork is by Rao,
   Ryan, Tag, Fletcher, and Hawkins, Texas A&M, CC BY-NC-SA 4.0. In 13C it appears on
-  “Which Pigments Absorb Which Wavelengths?” and the two study questions with inset
-  spectra. In 13D it appears on “Pigments Broaden Light Capture” with a separately credited
-  cropped structure detail on “Chlorophyll Structure.” Plants in Action supplies values
+  "Which Pigments Absorb Which Wavelengths?" and the two study questions with inset
+  spectra. In 13D it appears on "Pigments Broaden Light Capture" with a separately credited
+  cropped structure detail on "Chlorophyll Structure." Plants in Action supplies values
   for the adjoining course action-spectrum diagrams and receives its own citation.
   [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
-- **13D, Which Molecule Supplies Released O₂?** The post-break comparison summarizes the
+- **13D, Which Molecule Supplies Released O&#x2082;?** The post-break comparison summarizes the
   tracer inference in two rows. It compares enrichment above the ordinary oxygen-18
   abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
   photosystem images explain how water also supplies electrons for linear flow.
@@ -110,6 +122,10 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   to OpenStax Chapter 8.
 
 ## [lect13c-photo2-light.djot](lect13c-photo2-light.djot)
+
+The pigment-spectrum question asks students to compare the OpenStax Figure 8.14 curves: carotenoids absorb near 480 nm where chlorophyll *a* absorbs little. Its click-reveal gives that observation. The separate leaf quantum-yield peak numbers were removed from this question because they do not establish the cause of differences between spectra; the following wavelength-band question retains its own Plants in Action source and values.
+
+The peak comparison identifies 437 and 672 nm as photosystem II reaction-center chlorophyll *a* values, with leaf action results from separate measurements. [Plants in Action 2e section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html) reports different values for purified chlorophyll in ether. The comparison remains a student prompt followed by separate feedback.
 
 - Reading - OpenStax *Biology 2e*, Section 8.2, "The Light-Dependent Reactions of
   Photosynthesis," subsection "Understanding Pigments." Clark, Choi, and Douglas (2018, local

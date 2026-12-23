@@ -48,10 +48,8 @@
   reflects its lack of a cell wall, per [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK7637/).
 - The inherited genome estimate was corrected to about 4.6 million base pairs for *E. coli*.
   At about 0.34 nm per base pair, its contour length is about 1.6 mm, roughly 1,000 times a
-  1-2 um cell length. The viral-genome table remains historical. Its caption clarifies that the
-  influenza value of eight counts RNA segments. Mitochondria and chloroplasts are identified as
-  eukaryotic organelles with genomes, not prokaryotes. The old figure identifiers are not shown
-  as live textbook references.
+  1-2 um cell length. The current text identifies the example strain as K-12 MG1655. The genome
+  catalog tables were replaced with reference examples documented below.
 - The source chart on "Combine Energy, Electron, and Carbon Sources" was replaced by the
   course-created `teaching-metabolic-source-axes.svg` on source slide 60. The legacy chart is not
   embedded; its exact source/license remain unverified and no reuse claim is made. Wikipedia's
@@ -81,9 +79,9 @@ External figures, grouped by source slide (direct source, license, and changes):
   version, and the exact downloaded version is unconfirmed. Use for habitat context. The
   identification of _Thermus thermophilus_ comes from a Guaymas Basin vent sample reported by
   [Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123).
-- 27: Jesse Allen / NASA Earth Observatory, Chernobyl satellite view, [source](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain; and Michael Daly laboratory / USU / DOE, _Deinococcus radiodurans_ TEM, [source](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain; both unchanged.
+- 28: Jesse Allen / NASA Earth Observatory, [Chernobyl satellite view](https://science.nasa.gov/earth/earth-observatory/chernobyl-ukraine-39679/), public domain; captured April 28, 2009, published August 5, 2009. No course alteration documented. The photo gives site context.
 - 34: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
-- 35: CDC / Dr. W. A. Clark, _Haemophilus aegyptius_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:18441_lores.jpg), CC0 1.0; unchanged, no scale stated.
+- 37: Dr. W. A. Clark / CDC, _Haemophilus aegyptius_, [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18441), public domain; unchanged, no scale stated.
 - 42: OpenStax, _Microbiology_, Fig. 3.29, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged. Embedded photo credit: ASM MicrobeLibrary.org / Hughes; original 10 um bar retained.
 - 43: Nagano et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
 - 45: OpenStax, _Microbiology_, Fig. 3.30, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; modified from American Society for Microbiology; unchanged, no scale bar.
@@ -91,7 +89,7 @@ External figures, grouped by source slide (direct source, license, and changes):
 - 52: Fujitani et al. (2015), Fig. 6D, [_Frontiers in Microbiology_ figure](https://doi.org/10.3389/fmicb.2015.01159), CC BY 4.0; cropped panel; _Nitrosomonas mobilis_ and 0.5 um bar retained. Caption says layered cytoplasmic membranes, not respiratory membranes.
 - 53: OpenStax, _Concepts of Biology_, Fig. 5.17, [section 5.3](https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle), CC BY-NC-SA 4.0; NC applies; unchanged, 200 nm bar and labels retained.
 
-New BIOL 301 course art by source slide: 12 `microform-12-coccus-bacillus-inside-out.drawn.svg`; 14 `teaching-bacterial-shapes-native.svg`; 16 `microform-16-shape-continuum.drawn.svg`; 17 `microform-17-arrangements-examples.drawn.svg`; 28 `microform-28-environmental-stresses.drawn.svg`; 31 `refresh-peptidoglycan-lattice.svg`; 33 `refresh-gram-positive-cross-section.svg`; 36 `refresh-wall-comparison-native.svg`; 37 `teaching-gram-positive-envelope-native.svg`; 38 `teaching-gram-negative-envelope.svg`; 39 `microform-39-paired-forms-examples.drawn.svg`; 44 `teaching-fimbriae-1um.svg`; 48 `teaching-flagellum-motor.svg`; 56 `teaching-carbon-exchange-native.svg`; 60 `teaching-metabolic-source-axes.svg`; 67 `teaching-nucleoid-loops.svg`; 68 `teaching-chromosome-plasmids.svg`; 69 `teaching-genome-length.svg`; 70-74 `diversity08-community.svg`, `diversity08-evidence.svg`, `diversity08-marker.svg`, `diversity08-grouping.svg`, and `diversity08-abundance.svg`; 75 `teaching-discovery.svg`. These are conceptual course models, not OpenStax figures or microscopy evidence; no external image license is claimed. OpenStax sections and Table 22.1 are text/data sources under CC BY-NC-SA 4.0, including NC, credited on the relevant slides.
+New BIOL 301 course art by source slide: 12 `microform-12-coccus-bacillus-inside-out.drawn.svg`; 14 `teaching-bacterial-shapes-native.svg`; 16 `microform-16-shape-continuum.drawn.svg`; 17 `microform-17-arrangements-examples.drawn.svg`; 28 `microform-28-environmental-stresses.drawn.svg`; 35 `refresh-gram-positive-cross-section.svg`; 36 `refresh-wall-comparison-native.svg`; 37 `teaching-gram-positive-envelope-native.svg`; 38 `teaching-gram-negative-envelope.svg`; 39 `microform-39-paired-forms-examples.drawn.svg`; 44 `teaching-fimbriae-1um.svg`; 48 `teaching-flagellum-motor.svg`; 56 `teaching-carbon-exchange-native.svg`; 60 `teaching-metabolic-source-axes.svg`; 67 `teaching-nucleoid-loops.svg`; 68 `teaching-chromosome-plasmids.svg`; 69 `teaching-genome-length.svg`; 70-74 `diversity08-community.svg`, `diversity08-evidence.svg`, `diversity08-marker.svg`, `diversity08-grouping.svg`, and `diversity08-abundance.svg`; 75 `teaching-discovery.svg`. These are conceptual course models, not OpenStax figures or microscopy evidence; no external image license is claimed. OpenStax sections are text/data sources under CC BY-NC-SA 4.0, credited on the relevant slides.
 
 The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-74 are superseded: those legacy images are not linked by the Djot source. The 1 um pilus image was replaced by the slide 46 CC BY 4.0 TEM with its actual 500 nm bar. The 2024 archive is historical source evidence only; current image licenses are stated in the figure map above.
 
@@ -112,4 +110,64 @@ the local originals remain for evidence. Shape is taught with the existing nativ
 schematics and scale with the existing PLOS fimbriae TEM and 1 µm schematic.
 Capsule remains in editable text; the existing PLOS pilus TEM remains with its credit.
 The flagellum schematic is reused at the new opening; its artwork bytes are unchanged.
+
+## December 23 post-build repairs
+
+Slide 28 retired `field-deinococcus-radiodurans.jpg` from this deck. Commons credits acquisition
+to Michael Daly's lab at Uniformed Services University and cites the DOE as the source. The
+record does not substantiate its claim that the work was created by a DOE employee. The slide
+uses the radiation-resistance example in OpenStax *Biology 2e* §22.1 (CC BY-NC-SA 4.0), and
+distinguishes this example from the NASA image of the Chernobyl site. The textual example
+supplies the stress-response fact previously missing from the micrograph caption.
+[Original TEM record](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg),
+[OpenStax reading](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity)
+
+Slide 28 now also uses Floc'h et al. (2019), Figure 1a, extracted from the published PDF;
+the same image and complete provenance are documented in the LECT22 development notes under
+"Radiation-tolerance micrograph." The NASA image remains site context and is not the source of
+the cultured cells shown in the micrograph.
+
+### Peptidoglycan schematic
+
+The BIOL 301 course team drew `peptidoglycan-sugar-and-peptide-links.drawn.svg` for 08B slide 33.
+The two strands alternate NAG and NAM, with peptide connections between NAM units on different
+strands. A red marker locates the sugar bond that lysozyme cuts. The diagram simplifies peptide
+composition and cross-link geometry. The previous `refresh-peptidoglycan-lattice.svg` remains
+archived in the assets directory. Its rendered labels extended past the right edge, and some
+connections ended at NAG. Scientific references for the course drawing are OpenStax
+[*Microbiology* §3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells),
+"Cell Wall" and Fig. 3.25 caption (CC BY-NC-SA 4.0), and Ragland and Criss (2017),
+"From bacterial killing to immune modulation," introduction and Fig. 1B caption (CC BY 4.0).
+[PLOS Pathogens](https://doi.org/10.1371/journal.ppat.1006512)
+
+### Native comparisons
+
+- Slide 62 compares energy and carbon sources in four modes with a larger first column. The
+  chemical energy entries leave the electron donor and carbon to their own classifications. The
+  subsequent case uses cyanobacterial oxygenic photosynthesis and glucose metabolism in *E. coli*.
+  Scientific sources are OpenStax [*Biology 2e* §22.3](https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism),
+  [§8.1-8.2](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis), and
+  [*Microbiology* §8.1, §8.3](https://openstax.org/books/microbiology/pages/8-1-energy-matter-and-enzymes)
+  (CC BY-NC-SA 4.0). The *E. coli* example is also supported by the glucose case in the
+  introduction and §2 of [Carreon-Rodriguez et al. (2023)](https://doi.org/10.3390/microorganisms11061588)
+  (CC BY 4.0).
+- Slide 68 compares three rounded genome lengths. Tobacco mosaic virus has one RNA molecule
+  (NCBI RefSeq NC_001367.1, about 6,400 nt). The cucumber mosaic virus FNY isolate has three RNA
+  segments totaling 8,623 nt (ICTV *Bromoviridae*, Table 2). The reference T4 genome has one
+  double-stranded DNA molecule of 168,903 bp (ICTV Ninth Report, *Myoviridae*, T4-like viruses,
+  nucleic acid). The ICTV text is CC BY 4.0.
+  [NCBI RefSeq](https://www.ncbi.nlm.nih.gov/nuccore/NC_001367.1),
+  [ICTV *Bromoviridae*](https://ictv.global/report/chapter/bromoviridae/bromoviridae),
+  [ICTV T4 genome](https://ictv.global/report_9th/dsDNA/Myoviridae)
+- Slide 69 uses 4.6 million bp and about 4,600 genes for *E. coli* K-12 MG1655, rounded from the
+  2022 NCBI workshop's GCF_000005845.2 entry (4,639 genes). The human mitochondrial reference
+  NC_012920.1 has 16,569 bp. The 37 genes include 13 protein-coding genes and 24 RNA genes.
+  Counts apply to the annotated references. No reference sequence or third-party figure appears
+  on either genome slide. [NCBI Datasets workshop, p. 2](https://www.nlm.nih.gov/ncbi/workshops/2022-08_intro-to-pathogen-data/slides/Intro2Pathogens_Slides-Datasets.pdf#page=2),
+  [MedlinePlus Genetics](https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/),
+  [NCBI Bookshelf, *The Human Genome* §1.2.2](https://www.ncbi.nlm.nih.gov/sites/books/NBK21134/?report=printable)
+
+The existing teaching guide still opens on `A Motile Bacterium`, pauses after `Internal
+Organization`, and resumes at `Return to the Carbon Question`. The shorter source comparisons
+fit the same study route, with the optional classification check on slide 64.
 

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Linear electron flow and ATP synthesis in a thylakoid</title>
+  <desc id="diagram-description">Cross section with the proton-rich lumen above the membrane and the stroma below. Light energizes photosystem II and photosystem I. Water oxidation at photosystem II releases oxygen, delivers electrons to photosystem II, and adds protons to the lumen. Electrons travel via plastoquinone, cytochrome b6f and plastocyanin to photosystem I, then reach NADP reductase via ferredoxin. Plastoquinone and cytochrome b6f move protons into the lumen. Protons return through ATP synthase, which makes ATP on its stroma-facing head. NADPH is also made in the stroma. Protein shapes, spacing and sizes are schematic.</desc>
+  <defs>
+    <marker id="electron-tip" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 18 9 0 18Z" fill="#003366"/>
+    </marker>
+    <marker id="proton-tip" viewBox="0 0 22 22" refX="20" refY="11" markerWidth="22" markerHeight="22" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 22 11 0 22Z" fill="#C80085"/>
+    </marker>
+    <marker id="light-tip" viewBox="0 0 19 18" refX="17" refY="9" markerWidth="19" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 19 9 0 18Z" fill="#935D00"/>
+    </marker>
+    <pattern id="lipid-heads" width="25" height="107" patternUnits="userSpaceOnUse">
+      <circle cx="12.5" cy="11" r="4.3" fill="#076DAD" opacity=".32"/>
+      <circle cx="12.5" cy="96" r="4.3" fill="#076DAD" opacity=".32"/>
+    </pattern>
+  </defs>
+
+  <g id="compartments" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#003366">
+    <path d="M22 0H1378Q1400 0 1400 22V225H0V22Q0 0 22 0Z" fill="#CCFFF5" opacity=".59"/>
+    <path d="M0 318H1400V518Q1400 540 1378 540H22Q0 540 0 518Z" fill="#D8C3E0" opacity=".34"/>
+    <rect y="220" width="1400" height="107" fill="#CCE6FF"/>
+    <rect y="220" width="1400" height="107" fill="url(#lipid-heads)"/>
+    <path d="M0 220H1400M0 327H1400" fill="none" stroke="#076DAD" stroke-width="2" opacity=".48"/>
+    <text x="32" y="50" font-size="37" font-weight="700">Thylakoid lumen</text>
+    <text x="32" y="83" font-size="30">Higher H&#8314;</text>
+    <text x="32" y="269" font-size="26" font-weight="700">Thylakoid</text>
+    <text x="32" y="299" font-size="26" font-weight="700">membrane</text>
+    <text x="32" y="384" font-size="37" font-weight="700">Stroma</text>
+    <text x="32" y="420" font-size="30">Lower H&#8314;</text>
+  </g>
+
+  <g id="protein-complexes" stroke-width="3.5" stroke-linejoin="round">
+    <g id="photosystem-ii">
+      <path d="M208 245Q195 228 215 217Q228 204 258 210Q273 191 301 196Q320 200 323 214Q348 212 355 235L360 305Q358 330 337 341Q313 352 289 337Q267 351 247 341Q215 344 209 318Z" fill="#BFE3BF" stroke="#004F00"/>
+      <path d="M214 308Q227 325 250 319Q270 330 287 318Q316 339 350 318Q340 350 311 344Q297 343 289 337Q265 351 247 341Q218 345 214 308Z" fill="#007A00" opacity=".23"/>
+      <path d="M229 235Q239 222 257 226M294 212Q312 211 321 225" fill="none" stroke="#007A00" stroke-linecap="round"/>
+    </g>
+    <g id="cytochrome-b6f">
+      <path d="M493 321Q483 305 486 283V235Q488 218 505 208L519 191Q532 176 549 186L572 201Q584 181 602 190L622 205Q639 214 644 233L649 296Q648 323 630 337L609 344L572 332Q546 351 525 341Z" fill="#E3D6BF" stroke="#603C00"/>
+      <path d="M572 205Q552 243 565 272Q563 301 572 331M515 228Q527 214 542 218M610 216Q624 220 628 236" fill="none" stroke="#935D00" stroke-linecap="round"/>
+      <path d="M490 300Q518 323 547 320Q569 313 593 324Q615 326 642 308Q635 337 609 344L572 332Q548 350 525 341L494 324Z" fill="#935D00" opacity=".19"/>
+    </g>
+    <g id="photosystem-i">
+      <path d="M746 231Q751 207 774 204L808 203Q831 197 848 213Q862 222 861 242L856 268Q873 282 869 306Q867 329 848 340Q825 355 805 343L773 344Q749 339 744 319L735 273Q730 254 746 231Z" fill="#C0D5E2" stroke="#043E62"/>
+      <path d="M750 313Q768 328 795 326Q837 344 864 311Q856 341 836 347Q820 351 805 343L774 344Q754 342 750 313Z" fill="#076DAD" opacity=".24"/>
+      <path d="M749 242Q765 218 791 222M822 215Q839 218 845 231" fill="none" stroke="#076DAD" stroke-linecap="round"/>
+    </g>
+    <g id="nadp-reductase">
+      <path d="M918 392Q922 371 946 364Q963 359 980 366Q1001 355 1021 366Q1047 372 1051 395Q1055 416 1035 430Q1016 442 986 436Q955 447 932 432Q914 419 918 392Z" fill="#BFE3DC" stroke="#004D3E"/>
+      <path d="M930 415Q951 428 979 422Q1018 435 1046 412Q1034 444 986 436Q953 447 932 432Z" fill="#00775F" opacity=".21"/>
+    </g>
+    <g id="atp-synthase">
+      <path d="M1165 302H1200V379H1165Z" fill="#D8C3E0" stroke="#460A5C"/>
+      <path d="M1136 227Q1149 211 1182 211Q1222 213 1233 230L1235 300Q1234 319 1214 325Q1175 335 1144 322Q1133 315 1134 301Z" fill="#D78DF2" stroke="#460A5C"/>
+      <path d="M1143 302Q1181 314 1232 298V309Q1217 331 1175 329Q1147 327 1137 313Z" fill="#A719DB" opacity=".26"/>
+      <path d="M1174 217V297Q1174 316 1192 326L1204 328H1220V310H1208Q1192 309 1192 294V217Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+      <path d="M1117 396Q1116 375 1141 361Q1158 350 1182 354Q1210 349 1228 364Q1250 377 1249 400Q1254 422 1233 437Q1213 448 1185 445Q1156 449 1137 437Q1115 424 1117 396Z" fill="#D8C3E0" stroke="#460A5C"/>
+      <path d="M1121 410Q1145 433 1184 427Q1227 433 1246 412Q1242 441 1203 446L1185 445Q1156 449 1137 437Q1126 428 1121 410Z" fill="#A719DB" opacity=".18"/>
+    </g>
+  </g>
+
+  <g id="water-oxidation" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#003366">
+    <rect x="31" y="110" width="368" height="88" rx="17" fill="#FFFFFF" stroke="#00775F" stroke-width="2"/>
+    <text x="50" y="145" font-size="27" font-weight="700">Water oxidation</text>
+    <text x="50" y="179" font-size="27">2 H&#8322;O &#8594; O&#8322; + 4 H&#8314; + 4 e&#8315;</text>
+  </g>
+
+  <g id="electron-flow" fill="none" stroke="#003366" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#electron-tip)">
+    <path d="M280 198V232"/>
+    <path d="M349 312H387"/>
+    <path d="M441 312H490"/>
+    <path d="M627 216Q642 192 666 192"/>
+    <path d="M719 192Q738 191 759 216"/>
+    <path d="M859 314C885 314 876 386 915 391"/>
+  </g>
+  <g id="electron-carriers" text-anchor="middle" fill="#003366" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="27" font-weight="700">
+    <rect x="388" y="291" width="54" height="42" rx="20" fill="#FFFFFF" stroke="#003366" stroke-width="2.5"/>
+    <text x="415" y="322">PQ</text>
+    <rect x="665" y="171" width="54" height="42" rx="20" fill="#FFFFFF" stroke="#003366" stroke-width="2.5"/>
+    <text x="692" y="201">Pc</text>
+    <text x="306" y="221">e&#8315;</text>
+    <text x="901" y="340">e&#8315;</text>
+  </g>
+
+  <g id="proton-flow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#C80085" stroke-width="6" stroke-dasharray="12 9" marker-end="url(#proton-tip)">
+      <path d="M405 144H487"/>
+      <path d="M583 393V143"/>
+      <path d="M1183 126V293Q1183 335 1237 335H1254Q1273 335 1273 355H1300"/>
+    </g>
+    <g fill="#FFFFFF" stroke="#C80085" stroke-width="2">
+      <circle cx="518" cy="144" r="23"/>
+      <circle cx="583" cy="113" r="23"/>
+      <circle cx="1183" cy="96" r="23"/>
+    </g>
+    <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#660044" font-size="26" font-weight="700">
+      <text x="518" y="153" text-anchor="middle">H&#8314;</text>
+      <text x="583" y="122" text-anchor="middle">H&#8314;</text>
+      <text x="1183" y="105" text-anchor="middle">H&#8314;</text>
+      <text x="603" y="378">H&#8314; from</text>
+      <text x="603" y="407">stroma</text>
+      <text x="1217" y="105">Return flow</text>
+    </g>
+  </g>
+
+  <g id="light-inputs" fill="#603C00" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="28" font-weight="700">
+    <g fill="none" stroke="#935D00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#light-tip)">
+      <path d="M173 414l17-19 3 9 16-20 3 9 22-39"/>
+      <path d="M755 414l13-20 5 8 11-20 5 8 12-37"/>
+    </g>
+    <text x="157" y="450">Light</text>
+    <text x="735" y="450">Light</text>
+  </g>
+
+  <g id="protein-labels" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-weight="700">
+    <text x="282" y="289" font-size="36" fill="#004F00">PSII</text>
+    <path d="M520 339v65" stroke="#603C00" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="520" y="439" font-size="29" fill="#603C00">Cytochrome b&#8326;f</text>
+    <text x="803" y="289" font-size="36" fill="#043E62">PSI</text>
+    <text x="984" y="397" font-size="26" fill="#004D3E">NADP&#8314;</text>
+    <text x="984" y="424" font-size="25" fill="#004D3E">reductase</text>
+    <text x="1184" y="394" font-size="29" fill="#460A5C">ATP</text>
+    <text x="1184" y="425" font-size="26" fill="#460A5C">synthase</text>
+  </g>
+
+  <g id="stromal-products" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="29">
+    <path d="M984 441V470" stroke="#004D3E" fill="none" stroke-width="2.5"/>
+    <rect x="856" y="470" width="256" height="49" rx="24" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.5"/>
+    <text x="984" y="504" fill="#004D3E">NADP&#8314; &#8594; <tspan font-weight="700">NADPH</tspan></text>
+    <path d="M1184 447V470" stroke="#460A5C" fill="none" stroke-width="2.5"/>
+    <rect x="1124" y="470" width="242" height="49" rx="24" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.5"/>
+    <text x="1245" y="504" fill="#460A5C">ADP + Pi &#8594; ATP</text>
+  </g>
+</svg>

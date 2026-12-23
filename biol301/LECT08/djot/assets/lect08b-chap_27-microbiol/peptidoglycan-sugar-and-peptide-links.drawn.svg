@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="437" viewBox="38 13 684 437" role="img" aria-labelledby="title desc">
+  <title id="title">Peptidoglycan sugar strands and peptide cross-links</title>
+  <desc id="desc">Each of two sugar strands alternates NAG and NAM. Short peptides link NAM units on different strands. Lysozyme cuts the sugar bond from an upper strand NAM to the next NAG.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #183044; }
+    .sugar-label { font-size: 28px; font-weight: bold; text-anchor: middle; }
+    .feature-label { font-size: 26px; font-weight: bold; }
+    .key { font-size: 22px; }
+    .nag { fill: #bfe4dc; stroke: #167c91; stroke-width: 3; }
+    .nam { fill: #f4d98d; stroke: #a77a20; stroke-width: 3; }
+    .sugar-bond { fill: none; stroke: #34495e; stroke-width: 5; }
+    .peptide { fill: none; stroke: #5d3c82; stroke-width: 7; }
+    .cleavage-label { fill: #922935; }
+  </style>
+  <defs>
+    <g id="sugar-strand">
+      <path class="sugar-bond" d="M150 31H190 M290 31H330 M430 31H470 M570 31H610"/>
+      <rect class="nag" x="50" width="100" height="62" rx="12"/>
+      <rect class="nam" x="190" width="100" height="62" rx="12"/>
+      <rect class="nag" x="330" width="100" height="62" rx="12"/>
+      <rect class="nam" x="470" width="100" height="62" rx="12"/>
+      <rect class="nag" x="610" width="100" height="62" rx="12"/>
+      <text class="sugar-label" y="41"><tspan x="100">NAG</tspan><tspan x="240">NAM</tspan><tspan x="380">NAG</tspan><tspan x="520">NAM</tspan><tspan x="660">NAG</tspan></text>
+    </g>
+  </defs>
+  <path class="peptide" d="M240 168V322 M520 168V322"/>
+  <g fill="#fff" stroke="#5d3c82" stroke-width="4">
+    <circle cx="240" cy="245" r="8"/>
+    <circle cx="520" cy="245" r="8"/>
+  </g>
+  <use href="#sugar-strand" y="106"/>
+  <use href="#sugar-strand" y="322"/>
+  <text class="feature-label" x="50" y="42">Sugar strand</text>
+  <text class="feature-label" x="380" y="254" text-anchor="middle">Peptide cross-links</text>
+  <g fill="none" stroke="#922935" stroke-linecap="round">
+    <path d="M299 126L321 148 M321 126L299 148" stroke-width="5"/>
+    <path d="M310 115L359 63H376" stroke-width="3"/>
+  </g>
+  <text class="feature-label cleavage-label" x="386" y="70">Lysozyme cuts here</text>
+  <text class="key" x="50" y="435">NAG · N-acetylglucosamine</text>
+  <text class="key" x="398" y="435">NAM · N-acetylmuramic acid</text>
+</svg>

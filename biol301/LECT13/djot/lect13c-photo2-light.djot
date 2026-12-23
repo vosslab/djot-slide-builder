@@ -35,17 +35,17 @@ OpenStax, _Biology 2e_, sections 8.1-8.2.
 
 *Reported peak locations*
 
-- Chlorophyll *a* absorption: 437 and 672 nm
-- Leaf action: blue peak near 450 nm; highest response at 600–625 nm
+- PSII reaction-center chlorophyll *a* absorption: 437 and 672 nm
+- Leaf action: blue peak near 450 nm; highest response at 600-625 nm
 
 *Photons absorbed per CO~2~ fixed*
 
 - About 12 at 450 nm
-- About 10 at 600–625 nm
+- About 10 at 600-625 nm
 
 @right
 
-- Compare each absorption peak with the nearest action peak. Where are they closer?
+- Compare each PSII absorption peak with the nearest leaf action peak. Where are they closer?
 - Which range fixed more CO~2~ per absorbed photon?
 - Write both claims (90 seconds). Compare with a partner or check your calculation (45 seconds).
 
@@ -55,7 +55,7 @@ OpenStax, _Biology 2e_, sections 8.1-8.2.
 
 @speaker-notes
 
-The absorption and leaf measurements are from different experiments. Invite students to revise or defend. An open question is how much photosynthesis occurs at 550 nm; these peak locations alone do not answer it.
+The PSII reaction-center absorption and leaf measurements are from different experiments. Chlorophyll absorption peaks depend on the preparation and protein environment. Invite students to revise or defend. An open question is how much photosynthesis occurs at 550 nm; these peak locations alone do not answer it.
 
 === layout: one-panel
 
@@ -63,8 +63,8 @@ The absorption and leaf measurements are from different experiments. Invite stud
 
 @body
 
-- Blue peaks are closer. 437 nm is about 13 nm from 450 nm. 672 nm is at least 47 nm from 600–625 nm.
-- The 600–625 nm band gave more CO~2~ assimilation per photon in these measurements. It took about 10 photons per CO~2~, compared to about 12 at 450 nm.
+- In these different measurements, the blue peaks are closer: PSII reaction-center chlorophyll *a* at 437 nm is about 13 nm from the leaf action peak at 450 nm. The 672 nm peak is at least 47 nm from 600-625 nm.
+- The 600-625 nm band gave more CO~2~ assimilation per photon in these measurements. It took about 10 photons per CO~2~, compared to about 12 at 450 nm.
 - Absorption measures light captured. This action spectrum measures photosynthetic yield per absorbed photon.
 - These peaks leave a question open. How much photosynthesis occurs at 550 nm?
 
@@ -246,7 +246,7 @@ Reveal after partner discussion. Ask students to distinguish colors reaching the
 @body
 
 - Reddish-yellow leaves reflect or transmit longer wavelengths.
-- Blue-violet is the best choice in this model (approximately 400–475 nm). Measuring reflection and transmission would test the prediction.
+- Blue-violet is the best choice in this model (approximately 400-475 nm). Measuring reflection and transmission would test the prediction.
 
 @speaker-notes
 
@@ -318,15 +318,16 @@ B. Bacteria would spread more evenly along the algal filaments.
 
 @left
 
-- Why do the chlorophyll *a* absorption and photosynthesis action spectra differ?
-  - A. Green/yellow light blocks red/blue absorption.
-  - B. Bright light bleaches pigments.
-  - C. Oxygen interferes with absorption.
-  - D. Other pigments absorb light.
-  - E. Bacteria alter oxygen readings.
+How do other pigments broaden absorption?
+
+- A. All peaks match.
+- B. Chlorophyll *a* absorbs only green.
+- C. Carotenoids peak at 670 nm.
+- D. At 480 nm, carotenoids absorb more than chlorophyll *a*.
+- E. Chlorophyll *b* peaks above 700 nm.
 
 => appear
-- [Answer\: D]{color=red}
+- [D. Compare the curves at 480 nm.]{color=red}
 
 @top-right
 
@@ -334,15 +335,15 @@ B. Bacteria would spread more evenly along the algal filaments.
 
 @bottom-right
 
-Leaf action: blue peak near 450 nm; highest response at 600–625 nm.
+Choose and explain using the curves (30 seconds), then compare or check (45 seconds).
 
 @citation
 
-[OpenStax 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Rao, Ryan, Tag, Fletcher, Hawkins. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org. Peaks: [Plants in Action §1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
+[OpenStax 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Rao, Ryan, Tag, Fletcher, Hawkins. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-The action spectrum measures whole-leaf photosynthetic quantum yield, not pigment absorbance. Its response can differ because accessory pigments also absorb light and transfer energy, while absorbed photons are not all used with equal efficiency. The plot marks only source-reported peak regions; it does not supply intermediate measurements.
+Ask students to point to the carotenoid and chlorophyll a curves near 480 nm before revealing the answer. The figure shows pigment absorption, not an action spectrum or leaf quantum yield.
 
 === layout: two-panels
 
@@ -350,7 +351,7 @@ The action spectrum measures whole-leaf photosynthetic quantum yield, not pigmen
 
 @left
 
-A leaf action spectrum has a blue peak near 450 nm and its highest response at 600–625 nm.
+A leaf action spectrum has a blue peak near 450 nm and its highest response at 600-625 nm.
 
 Which choice falls in that highest-response band? Choose and explain (30 seconds), then compare or check (45 seconds).
 
@@ -372,7 +373,7 @@ Which choice falls in that highest-response band? Choose and explain (30 seconds
 
 @body
 
-- *D. 625 nm* lies in the reported 600–625 nm band.
+- *D. 625 nm* lies in the reported 600-625 nm band.
 - The blue peak is near 450 nm. The source does not give a full curve here.
 - This leaf quantum-yield comparison does not establish whole-plant growth or a universal grow-light choice.
 

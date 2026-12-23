@@ -36,31 +36,27 @@ color-theme: genetics
 
 The Huang paper is our shared practice example. Then use the same four steps for your own paper.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Read the Figure and Paper
 
-@left
+@body
 
-![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
+Open Figure 2a and find the donor 6 time-course graph. At day 10, compare insulin release
+under the two glucose conditions. What does the y-axis tell you was measured?
 
-@right
-
-*Figure result:* At day 10, organoids released more insulin at 16.7 mM glucose than at 3.3 mM.
-
-*Reader question:* What does *static glucose-stimulated insulin secretion assay* measure?
-
-Find the caption and Methods sentence that answer it.
+Find the caption and the Methods section on the insulin secretion assay. Write what you find,
+then compare your answer with a partner.
 
 @citation
 
-Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
+Huang et al. (2023), Figure 2a. [Open Figure 2 and its legend.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
 
 @speaker-notes
 
-Give pairs time to locate the caption and Methods sentence before discussing the answer. The
-paper reports that the organoids acquired glucose-stimulated insulin secretion 8-10 days after
-differentiation. A gap between bars is a reason to read the paper, not automatically a W6 question.
+Give pairs time to find the graph and measurement before discussing the result. At day 10,
+organoids released more insulin under the higher glucose condition. A gap between bars is a
+reason to read the paper, not automatically a W6 question.
 
 === layout: one-panel
 
@@ -137,8 +133,7 @@ Huang et al. (2023), Discussion. [Open the full article.](https://pmc.ncbi.nlm.n
 
 *Count the cells that can produce insulin*
 
-Compare an early with a prolonged-culture time point. Count the cells that carry an
-insulin-producing-cell marker.
+Compare the number of insulin-producing cells at an early and a prolonged-culture time point.
 
 [*Step 3. Plan the comparison.*]{color=#007A00}
 
@@ -146,8 +141,7 @@ insulin-producing-cell marker.
 
 *Then test insulin release from comparable cell numbers*
 
-Expose matched cultures to low and high glucose. Compare insulin release per insulin-producing
-cell, rather than only the total released from each culture.
+Compare glucose-responsive insulin release per insulin-producing cell at those time points.
 
 @citation
 
@@ -187,48 +181,35 @@ one explanation is correct.
 
 === layout: section
 
-# Does This Historical Student Proposal Answer Its Question?
-
-=== layout: two-panels
-
-# A Historical Student's W4 Cartoon
-
-@left
-
-![Student cartoon showing a coronavirus genome comparison, with drawings of people and animals and a box reporting sequence similarities.](assets/source_originals/original_9982d7a733b53167.jpg)
-
-@right
-
-*Testing box.* The researchers compared the sequence of the virus from a patient with sequences from related coronaviruses.
-
-*Conclusion box.* The student reported a greater share of matching letters in the comparison with the bat coronavirus than in the comparison with human SARS-CoV.
-
-*What can you tell from those matches?*
-
-@citation
-
-BIOL 301 student example, W4 drawing.
-
-@speaker-notes
-
-Ask what the arrows among the drawings suggest and which parts of that story the comparison can support.
-Have students write one conclusion the comparison could support on its own.
+# Does the Comparison Answer the Question?
 
 === layout: one-panel
 
-# The Same Comparison With More Patients
+# A Classroom Example: Seedling Growth
 
 @body
 
-*W5 finding.* Parts of the patient's virus, including part of its spike protein, were more similar to those of a bat coronavirus in the study than to those of human SARS-CoV.
+In a hypothetical comparison, seedlings in a bright, well-watered setting grow taller than
+seedlings in a dim, less-watered setting.
 
-*W6 proposal.* The student wanted to know how the virus reached people. They proposed repeating the same sequence comparison with more patient samples.
+Which variables differ? Can the comparison tell us whether light caused the difference?
+Write a claim and the evidence for it. Discuss your answer with a partner.
 
-*Would repeating the same comparison tell us how the virus reached people?*
+@speaker-notes
 
-@citation
+This is an invented classroom scenario, not a report of measured results. Give students time
+to identify both light and water before discussing the limits of the comparison.
 
-BIOL 301 student example, W5 analysis and W6 proposal.
+=== layout: one-panel
+
+# Would More Seedlings Answer the Question?
+
+@body
+
+A proposed follow-up repeats the same comparison with more seedlings. Would that tell us
+whether light caused the difference in growth?
+
+Name one comparison that would better address that question. What outcome would you look for?
 
 === layout: one-panel
 
@@ -236,9 +217,10 @@ BIOL 301 student example, W5 analysis and W6 proposal.
 
 @body
 
-Comparing more patient samples could show how often the same pattern of similarity appears.
+Repeating the comparison could show whether the difference appears in more seedlings. Light
+and water still differ together, so the comparison cannot isolate the effect of light.
 
-The comparison still measures how closely the sequences match. The route the virus took to reach people remains an open question.
+A comparison that varies light while holding water comparable would better address the question.
 
 === layout: section
 

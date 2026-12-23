@@ -8,6 +8,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- This year I will run W2 papers through my research-paper analyzer,
+  [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/) (December 23, 2026).
 - I want coherent general-biology coverage and learning objectives, but am not beholden to
   particular content. OpenStax Biology 2e and Campbell 12e are benchmarks, not authorities. Change
   examples or content as needed for learning; use OpenStax chapter numbers, active learning, and

@@ -9,16 +9,16 @@ design rationale. It does not evaluate these activities.
 
 ## December 23, 2026 course revision
 
-The current decks use OpenStax *Biology 2e* sections 8.2–8.3. Campbell Biology, 12th ed.,
-concepts 10.3–10.5, and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supply
-level and scientific checks. The entries under “Earlier Refresh Record” describe the earlier
+The current decks use OpenStax *Biology 2e* sections 8.2-8.3. Campbell Biology, 12th ed.,
+concepts 10.3-10.5, and Alberts et al., *Molecular Biology of the Cell*, chapter 14 supply
+level and scientific checks. The entries under "Earlier Refresh Record" describe the earlier
 sequence and slide numbers. Use the headings here to locate the current placements.
 
 - **14B, Where Does The Electron Go?** The original BIOL 301 vectors
   `electron-linear.drawn.svg` and `electron-cyclic.drawn.svg` now also appear together.
   The figure paths trace electrons to NADPH or back to PS I in the same orientation. The
   neighboring timed prompt asks why cycling can build the gradient without net NADPH or
-  O₂ from that route. The original individual, comparison, and revision times remain 45,
+  O&#x2082; from that route. The original individual, comparison, and revision times remain 45,
   60, and 30 seconds. The complete drawings remain singly in the study section. The
   linear-flow artwork also remains in 14D's study section.
 - **14C, Proton Gradients Drive ATP Synthesis In Both Organelles.**
@@ -31,8 +31,17 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   are unchanged. This uses high-H⁺ compartments at the top, matching 12B. The proton
   leak transfer uses editable text and cites 12B's concept. It introduces no new asset
   or placement of 12B's held leak illustration. The full OpenStax Figure 8.6 remains
-  unmodified on “The Membrane Sits Inside The Chloroplast.”
+  unmodified on "The Membrane Sits Inside The Chloroplast."
   [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- **14C, Proton Route Feedback And Membrane Study.** Slide 4 gives a short route and an ATP
+  formation equation for each organelle. Slide 8 uses the
+  same full-width original BIOL 301 thylakoid vector as 13B slide 22. The lumen remains above
+  the membrane as on slide 5. A dashed arrow crosses the ATP synthase channel, clear of the
+  enzyme label on its stroma-facing head. The next slide retains OpenStax Figure 8.17 with its
+  credit. Point to the enclosed lumen, then follow ATP synthase through the lower wall. The
+  textbook shows both membrane walls, with the lumen below its photosystems. The prior
+  `thylakoid-transport.drawn.svg` remains as a historical course sketch. See the [shared
+  diagram's authorship and scientific notes](../../LECT13/djot/SLIDE_DEVELOPMENT_NOTES.md#december-23-2026-course-revision).
 - **14D, Carbon-Balance Check through The Score.** The preexisting course-authored blank and
   completed cycle drawings remain a matched pair. Native fill-in lines distinguish G3P that
   leaves from G3P that stays. Native feedback gives 18 C total, 3 C exported, and 15 C retained
@@ -41,16 +50,16 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   regeneration. [OpenStax, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
 - **14E, How Does A Saguaro Save Water? and Choose a Strategy for Each Garden Plot.**
   `assets/lect14e-photo7-c3_c4_plants/refresh/saguaro.jpg` replaces the OpenStax Figure
-  8.20 photograph at both locations. Wikimedia served the 1280 × 1280 aspect-preserving
+  8.20 photograph at both locations. Wikimedia served the 1280 x 1280 aspect-preserving
   JPEG rendition. The course copied it without additional edits and credits resizing adjacent
-  to each placement. The source author requests the visible credit “Matthew T Rader,
-  MatthewTRader.com, License CC-BY-SA.” The CC BY-SA 4.0 license and creator record were checked
+  to each placement. The source author requests the visible credit "Matthew T Rader,
+  MatthewTRader.com, License CC-BY-SA." The CC BY-SA 4.0 license and creator record were checked
   December 23, 2026. The source and subject title is *A large cactus (Carnegiea gigantea)
   at Saguaro National Park* and the person shows human scale. Gas-exchange timing is
   biological context rather than an observation from the photo itself.
   [Wikimedia source record](https://commons.wikimedia.org/wiki/File:A_large_cactus_%28Carnegiea_gigantea%29_at_Saguaro_National_Park.jpg).
 - **14E, Find The Bundle Sheath In A Maize Leaf.** Retains the source micrograph of
-  a maize leaf cross section at 400× by Berkshire Community College Bioscience Image Library,
+  a maize leaf cross section at 400x by Berkshire Community College Bioscience Image Library,
   CC0 1.0. Students locate the bundle sheath in the image and infer the C4 carbon pathway
   with the separate schematic. [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_%2836808119403%29.jpg).
 
@@ -176,8 +185,9 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
   these SVG placements as new drawings, which is the evidence for classifying them as course
   diagrams. The historical full-cycle map and old image-015 credit statements are not active
   placements and are omitted here.
-- The former OpenStax Figure 8.19 crop claims do not match current Djot references and are
-  retired from this credit record. Current source slide 25 uses
+- The current Djot also places `calvin-net-output.png`, a crop of the lower part of OpenStax
+  Figure 8.19, credited to Rao, Ryan, Tag, Fletcher and Hawkins (Texas A&M), CC BY-NC-SA 4.0.
+  Current source slide 25 uses
   `assets/lect14d-photo6-dark_reactions/openstax-8-7-photosynthesis.jpg`, unchanged OpenStax
   Figure 8.7 (SHA-256 matched in the refresh inventory), CC BY-NC-SA 4.0 including
   NonCommercial. Source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).

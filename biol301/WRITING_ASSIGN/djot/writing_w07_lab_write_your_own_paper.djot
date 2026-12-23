@@ -44,21 +44,15 @@ and final result.
 
 BIOL 301 Lab Report Guide and full-report rubric.
 
-=== layout: big-image
+=== layout: one-panel
 @replaceme
 hidden: true
 
-@image
+# Archived Reference
 
-![Roosevelt University Department of Biological, Chemical, and Physical Sciences logo.](assets/source_originals/original_d0ed35f3a85d53ed.png)
+@body
 
-@caption
-
-Roosevelt University Department of Biological, Chemical, and Physical Sciences.
-
-@citation
-
-BIOL 301 Lab Report Guide.
+REPLACEME: Review the archived source before adding an open-lecture example.
 
 === layout: subsection
 
@@ -223,7 +217,7 @@ Have a partner point to a reported number and find the sentence explaining how i
 
 @image
 
-![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/source_lab/jon_bsa_standard_curve.png)
+![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/wr_reports/calibration.drawn.svg)
 
 @caption
 
@@ -232,7 +226,7 @@ points and fitted line represent.
 
 @citation
 
-Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report. Zeiger (2000), ch. 8.
+Original course illustration; fictional values. Zeiger (2000), ch. 8.
 
 @speaker-notes
 
@@ -243,16 +237,16 @@ which readings were used to create the line.
 
 @image
 
-![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/source_lab/jon_bsa_standard_curve.png)
+![Standard curve showing BSA concentration and absorbance at 595 nm.](assets/wr_reports/calibration.drawn.svg)
 
 @caption
 
-*Figure 1. BSA concentration versus absorbance at 595 nm.* Points show BSA standards. The
+*Figure 1. Absorbance at 595 nm versus BSA concentration.* Points show BSA standards. The
 line is the fitted relationship used to estimate protein concentration from absorbance.
 
 @citation
 
-Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report.
+Original course illustration; fictional values.
 
 === layout: two-panels
 
@@ -295,7 +289,7 @@ What exactly is going down?
 
 @citation
 
-Randall Munroe, xkcd, "Convincing." https://xkcd.com/833/ (BIOL 301 Lab Report Guide, Fig. 2).
+[Randall Munroe, xkcd, "Convincing"](https://xkcd.com/833/); [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/). Unchanged.
 
 @speaker-notes
 
@@ -309,16 +303,16 @@ Let them read the last panel. Ask for two possible labels for the vertical axis.
 
 @image
 
-![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/source_originals/original_d8a25d326d1e24c2.png)
+![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/wr_reports/calibration.drawn.svg)
 
 @caption
 
-Which variable is estimated from the curve? Write one Results sentence that identifies the
-measured absorbance, the estimated concentration, and the figure.
+A fictional diluted sample has an absorbance of 0.300. Which variable can the curve estimate?
+Write one Results sentence with the absorbance, estimated concentration, and figure.
 
 @citation
 
-BIOL 301 Lab 3 sample Results, standard curve.
+Original course illustration; fictional values.
 
 @speaker-notes
 
@@ -332,10 +326,10 @@ test they used.
 
 @body
 
-*Model Results paragraph*
+*Illustrative fictional Results paragraph*
 
-The 32-fold dilution had an absorbance of 0.310 at 595 nm. The standard curve estimated a
-diluted protein concentration of 499 &mu;g/mL, corresponding to 16.0 mg/mL in the original
+The 32-fold dilution had an absorbance of 0.300 at 595 nm. The standard curve estimated a
+diluted protein concentration of 500 &mu;g/mL, corresponding to 16.0 mg/mL in the original
 sample (Figure 1; Table 2).
 
 You can state the obvious. Your reader still needs to know which measurement led to the final
@@ -343,12 +337,12 @@ estimate and what units belong with it.
 
 @citation
 
-BIOL 301 Lab 3 sample Results. BIOL 301, How to Write the Results Section, p. 1. Zeiger (2000),
+Illustrative fictional example. BIOL 301, How to Write the Results Section, p. 1. Zeiger (2000),
 chs. 3 and 6.
 
 @speaker-notes
 
-Ask what we learn from the actual numbers that we miss in "Figure 1 shows the standard curve."
+Ask what we learn from the illustrative numbers that we miss in "Figure 1 shows the standard curve."
 The example gives the reading, estimate, and final concentration. Use the calculation and
 summary your lab requires.
 
@@ -515,111 +509,91 @@ source beside the claim it supports, then verify the page or section before citi
 
 # Choose Evidence From Your BIOL 301 Lab
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Compare Unknowns With Controls
 
-![Four test tubes containing orange, blue, orange-red, and yellow-orange liquids.](assets/source_lab/jabali-000.jpg)
+@body
 
-@caption
+*Illustrative class example: Benedict's test*
 
-*Benedict's test.* Left to right are the positive control, negative control, unknown 3, and unknown 4. Write a Results sentence comparing the unknowns with the controls.
+| Sample | Recorded color |
+| --- | --- |
+| Positive control | Orange |
+| Negative control | Blue |
+| Unknown 3 | Orange-red |
+| Unknown 4 | Blue |
 
-@citation
-
-Jenna Jabali, BIOL 301 Lab 2 report, Fig. 1.
+Write a Results sentence comparing the unknowns with the controls. These observations are fictional.
 
 @speaker-notes
 
-Give pairs time to compare the colors and cite what in the photo supports their answer.
-The report says this photograph was taken after the initial observations. When pointing to
-evidence for the result, ask students what the photo can show and what they should check
-against the recorded observations.
+Give pairs time to compare the recorded colors and identify the evidence behind their sentence.
 
-=== layout: gallery
+=== layout: one-panel
 @replaceme
 hidden: true
 
-# Additional Lab 2 Photographs
+# Archived Reference
 
-@gallery
+@body
 
-![Lugol's iodine test.](assets/source_lab/jabali-001.jpg)
+REPLACEME: Review the archived source before adding an open-lecture example.
 
-![Biuret test.](assets/source_lab/jabali-002.jpg)
-
-![Sudan IV test.](assets/source_lab/jabali-003.jpg)
-
-@citation
-
-Jenna Jabali, BIOL 301 Lab 2 report, Figs. 2-4.
-
-=== layout: two-panels
+=== layout: one-panel
 @replaceme
 hidden: true
 
-# The Same Data in a Graph and Table
+# Archived Reference
 
-@left
+@body
 
-![Average monthly high and low temperatures shown as a graph.](assets/source_originals/original_535a6b573f957c44.png)
-
-@right
-
-![Average monthly high and low temperatures listed by month with units in the heading.](assets/source_originals/original_a7735e086b8e75dc.png)
-
-@citation
-
-Average monthly high and low temperatures at Chicago Midway Airport. BIOL 301 Lab Report Guide, Fig. 1 and Table 2.
-
-@speaker-notes
-
-Ask students to find the month with the highest average daily high, then find the exact
-January high. Give them time to try both displays. Ask which display helped for each task
-and which labels they used to find the answer.
+REPLACEME: Review the archived source before adding an open-lecture example.
 
 === layout: two-panels
 
-# Which Plot Shows Rate Directly?
+# Which Display Shows Rate Directly?
 
 @left
 
-![Initial reaction rate versus ONPG concentration.](assets/source_lab/jennifer_rate_vs_concentration.png)
+*Fictional rate data*
+
+| ONPG concentration | Initial rate |
+| --- | --- |
+| 1 mM | 2 µmol/min |
+| 2 mM | 3 µmol/min |
+| 4 mM | 4 µmol/min |
 
 @right
 
-![Inverse reaction rate versus inverse ONPG concentration.](assets/source_lab/jennifer_inverse_rate_plot.png)
+*Same values as reciprocals*
 
-@citation
-
-Jennifer Fill, BIOL 301 Lab 4 Results.
-
-@speaker-notes
-
-Give students time to read the axes. Have them point to the graph they would use to
-describe how the measured rate changed as ONPG concentration increased. Ask what units
-would go in their sentence and what the inverse axes show.
-
-=== layout: big-image
-
-@image
-
-![Standard curve of absorbance against micromoles of ONP.](assets/source_lab/jennifer_op_standard_curve.png)
-
-@caption
-
-Where would you cite the standard curve when explaining how you obtained the rates?
-
-@citation
-
-Jennifer Fill, BIOL 301 Lab 4 Results.
+| 1 / ONPG (mM⁻¹) | 1 / rate (min/µmol) |
+| --- | --- |
+| 1 | 0.50 |
+| 0.5 | 0.33 |
+| 0.25 | 0.25 |
 
 @speaker-notes
 
-Give students time to look at the axis labels and compare them with the previous slides.
-In Methods, describe how absorbance was converted to an amount of product and then to a
-rate. In Results, show the curve if readers need it to check the calculation, and cite the
-rate plot when reporting how rates varied with substrate concentration.
+These fictional values practice reading labels. Ask which display directly describes how rate changes with ONPG concentration and which units belong in the sentence.
+
+=== layout: one-panel
+
+# Where Would You Cite the Standard Curve?
+
+@body
+
+An ONP standard curve relates absorbance to the amount of product. A rate display relates
+initial reaction rate to ONPG concentration.
+
+Where would you cite each display when explaining how the rates were obtained and reporting
+how they varied? Explain your choice to a partner.
+
+@speaker-notes
+
+In Methods, describe how absorbance was converted to an amount of product and then to a rate.
+In Results, cite the rate display when reporting how rates varied with substrate concentration.
 
 === layout: subsection
 
@@ -631,7 +605,8 @@ rate plot when reporting how rates varied with substrate concentration.
 
 @body
 
-Use one eligible dilution from the Lab 3 records. Keep the same row in view as you work.
+Practice with one fictional dilution. Keep the same row in view as you work. Apply the same
+process separately to eligible readings from your Lab 3 records.
 
 1. [*Read the standard curve.*]{color=#D40000} Turn the instrument reading into a diluted concentration.
 2. [*Check the dilution table.*]{color=#B74300} Match that estimate to the correct row.
@@ -640,7 +615,7 @@ Use one eligible dilution from the Lab 3 records. Keep the same row in view as y
 
 @speaker-notes
 
-This is one worked line, not the whole class result. Students will use the current lab directions
+This is a fictional practice line, not the whole class result. Students will use the current lab directions
 to select eligible readings and calculate the reported summary. Keep these four actions visible
 as the class moves through the curve, table, calculation, and sentence.
 
@@ -648,84 +623,70 @@ as the class moves through the curve, table, calculation, and sentence.
 
 @image
 
-![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/source_originals/original_d8a25d326d1e24c2.png)
+![Curve relating BSA concentration in micrograms per milliliter to absorbance at 595 nm.](assets/wr_reports/calibration.drawn.svg)
 
 @caption
 
-*Step 1: Read the standard curve.* The diluted sample had an absorbance of 0.310. Use the fitted
+*Step 1: Read the standard curve.* A fictional diluted sample had an absorbance of 0.250. Use the fitted
 line to estimate its protein concentration. What units belong with your estimate?
 
 @citation
 
-BIOL 301 Lab 3 sample Results, standard curve.
+Original course illustration; fictional values.
 
 @speaker-notes
 
-Leave the curve up while students estimate the concentration. Ask whether 0.310 falls within
-the range covered by the calibration points. Move to the table to check their estimates.
+Leave the curve up while students estimate the concentration. Ask whether 0.250 falls within
+the range covered by the calibration points. Invite students to compare estimates before feedback.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Step 1: Check Your Estimate
 
-![Table listing dilution factors, absorbances, diluted concentrations, and estimated original concentrations.](assets/source_originals/original_be2eca0979441a2c.png)
+@body
 
-@caption
+At an absorbance of 0.250, the fictional curve gives 400 µg/mL in the diluted sample.
 
-*Step 2: Check the dilution table.* In the 32-fold row, which column matches the estimate from
-the curve?
+The concentration is read from the horizontal axis; absorbance is on the vertical axis.
 
-@citation
+=== layout: one-panel
 
-BIOL 301 Lab 3 sample Results, Table 2.
+# Step 2: Check the Dilution Table
+
+@body
+
+*Table 2. Illustrative fictional dilution estimate.*
+
+| Dilution factor | Absorbance at 595 nm | Diluted concentration | Estimated original concentration |
+| --- | --- | --- | --- |
+| 10 | 0.250 | 400 µg/mL | ? |
+
+Which column matches the estimate from the curve?
 
 @speaker-notes
 
-Ask students to identify the two concentration columns before showing the calculation.
-The 32-fold dilution illustrates one estimate. Use the lab's current directions to choose
-which readings to summarize for the final result.
+Ask students to identify the two concentration columns before showing the calculation. Use the
+lab's current directions to choose which actual readings to summarize for the final result.
 
-The highlighted 8-fold reading (1.142) is above the sample report's stated usable range,
-which ends at 0.950. Use the 32-fold example (0.310) to model a reading within that range;
-the highlighted selection is not the example to follow.
-
-=== layout: gallery
+=== layout: one-panel
 @replaceme
 hidden: true
 
-# Additional Lab 3 Tables and Curves
+# Archived Reference
 
-@gallery
+@body
 
-![Absorbances of BSA standards.](assets/source_originals/original_c65529cdf75790d6.png)
+REPLACEME: Review the archived source before adding an open-lecture example.
 
-![Alternative sample report table of BSA standards.](assets/source_originals/original_b919aef7e9fa37d0.png)
-
-![Alternative sample report standard curve.](assets/source_originals/original_86bc564556cb81ab.png)
-
-![Alternative sample report calculation table.](assets/source_originals/original_f9f2184b8e47c259.png)
-
-@citation
-
-BIOL 301 Lab 3 sample Results and alternate sample Results.
-
-=== layout: gallery
+=== layout: one-panel
 @replaceme
 hidden: true
 
-# Additional Lab 3 Calculations
+# Archived Reference
 
-@gallery
+@body
 
-![Equation relating absorbance to concentration from the sample Results.](assets/source_originals/original_5c351d23abe70716.png)
-
-![Equation relating absorbance to concentration from the alternate sample Results.](assets/source_originals/original_9cbdff4df90c8c3b.png)
-
-![Student report BSA concentration standard curve.](assets/source_lab/jon_bsa_standard_curve.png)
-
-@citation
-
-BIOL 301 Lab 3 sample Results and alternate sample Results. Romella Maleksetian and Jon Huettel, BIOL 301 Lab 3 report.
+REPLACEME: Review the archived source before adding an open-lecture example.
 
 === layout: one-panel
 
@@ -733,35 +694,49 @@ BIOL 301 Lab 3 sample Results and alternate sample Results. Romella Maleksetian 
 
 @body
 
-*Lab question.* What is the protein concentration of the original sample?
+The fictional diluted sample is 400 µg/mL and its dilution factor is 10.
 
-| Stage | Value for the Worked Dilution |
-| --- | --- |
-| Reading from the instrument | Absorbance of 0.310 at 595 nm |
-| Estimate from the standard curve | 499 &mu;g/mL in the diluted sample |
-| Estimate after a 32-fold dilution correction | 16.0 mg/mL in the original sample |
+Calculate the concentration in the original sample. Show your multiplication and express the
+answer in mg/mL. Compare your calculation with a partner before checking the answer.
 
-499.3 &mu;g/mL &times; 32 = 15,977.6 &mu;g/mL &asymp; 16.0 mg/mL.
+=== layout: one-panel
 
-@citation
+# Step 3: Check Your Calculation
 
-BIOL 301 Lab 3, Protein Concentration Assay, sample Results, Table 2.
+@body
+
+400 µg/mL x 10 = 4,000 µg/mL = 4.0 mg/mL in the original sample.
+
+The curve estimates the diluted sample; the dilution factor corrects that estimate back to the
+original sample.
 
 @speaker-notes
 
-The standard curve relates absorbance to known protein concentrations. The worked line is the sample report's 32-fold dilution, rounded for display. Using the unrounded table entry of 499.3 micrograms per milliliter gives 499.3 times 32 divided by 1000, or 15.98 milligrams per milliliter. This is a single-dilution estimate. Use the current lab's directions to select and summarize eligible dilutions.
+This is a fictional single-dilution estimate. Use the current lab's directions to select and
+summarize eligible actual readings.
 
-=== layout: stacked-panels
+=== layout: one-panel
 
 # Step 4: Write the Result
 
-@top
+@body
 
-*Model Results paragraph*
+Write a Results sentence for the fictional sample. Include the absorbance, the diluted and
+original concentrations, units, and a reference to the figure or table.
 
-The 32-fold dilution had an absorbance of 0.310 at 595 nm (Table 2). The standard curve gave an estimated 499 &mu;g/mL for the diluted sample, corresponding to 16.0 mg/mL in the original sample.
+Compare with a partner and revise before checking the example.
 
-@bottom
+=== layout: one-panel
+
+# Step 4: Check Your Result
+
+@body
+
+*Illustrative fictional Results sentence*
+
+The 10-fold dilution had an absorbance of 0.250 at 595 nm. The standard curve estimated
+400 µg/mL in the diluted sample, corresponding to 4.0 mg/mL in the original sample
+(Figure 1; Table 2).
 
 *Full report:* identify the readings used and explain the selection rule. Report the final
 concentration using those readings. *Results-only assignment:* use the current rubric to make
@@ -769,7 +744,7 @@ the final result and its supporting evidence easy to find.
 
 @citation
 
-Adapted from the BIOL 301 Lab 3 sample Results.
+Illustrative fictional example.
 
 === layout: two-panels
 
@@ -777,7 +752,7 @@ Adapted from the BIOL 301 Lab 3 sample Results.
 
 @left
 
-*Sentence A*
+*Sentence A: fictional example*
 
 The 32-fold dilution gave an estimated original concentration of 16.0 mg/mL.
 
@@ -839,11 +814,11 @@ What did the calculation produce? Finish the abstract using the recorded result 
 
 @citation
 
-Mensh and Kording (2017), Fig. 1, cropped. CC BY 4.0. doi:10.1371/journal.pcbi.1005619
+[Mensh and Kording (2017), Fig. 1](https://doi.org/10.1371/journal.pcbi.1005619.g001), cropped; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 @speaker-notes
 
-The student example gives a purpose and a method. Ask pairs to supply the result and say what it
+The example gives a purpose and a method. Ask pairs to supply the result and say what it
 means. The BIOL 301 guide asks for a single paragraph without citations, tables, or figures.
 Use the current rubric for the word limit.
 
@@ -853,18 +828,17 @@ Use the current rubric for the word limit.
 
 @body
 
-What is the protein concentration of an unknown sample? We prepared BSA standards and serial
-dilutions of an unknown protein sample, then measured absorbance at 595 nm. Readings within the
-linear range of the standard curve were used to estimate the diluted concentrations and correct
-for dilution. The sample report calculated an average original protein concentration of
-15.06 &plusmn; 4.87 mg/mL. The estimate depends on the eligible dilutions and the standard curve.
+*Illustrative fictional example.* What is the protein concentration of an unknown sample? A BSA
+standard curve related concentration to absorbance at 595 nm. A diluted sample with absorbance
+0.300 corresponded to 500 &mu;g/mL. Correcting for a 32-fold dilution gave an estimated original
+concentration of 16.0 mg/mL. This single-dilution estimate depends on the standard curve.
 
 For BIOL 301, write one paragraph. Leave out citations and figures unless the current rubric says
 otherwise.
 
 @citation
 
-BIOL 301 Lab 3 sample Results. BIOL 301 Lab Report Guide, p. 1 and checklist. Lebrun (2007),
+BIOL 301 Lab Report Guide, p. 1 and checklist. Lebrun (2007),
 ch. 11.
 
 === layout: one-panel
@@ -987,17 +961,17 @@ Model this with two paragraphs from a lab report. Ask a partner to write their o
 
 @left
 
-*Example*
+*Illustrative fictional example*
 
-"The unknown protein concentration was 15.06 mg/mL. This varied among dilutions."
+"The unknown protein concentration was 16.0 mg/mL. This was calculated from a dilution."
 
-Which calculation produced that concentration? How much variation? Which dilutions were eligible?
+Which calculation produced that concentration? Which dilution was used?
 
 @right
 
 *Revision*
 
-"Eligible dilutions gave an average original protein concentration of 15.06 &plusmn; 4.87 mg/mL
+"The 32-fold dilution gave an estimated original protein concentration of 16.0 mg/mL
 (Table 2)."
 
 Name the calculated quantity and point to the evidence that supports it.

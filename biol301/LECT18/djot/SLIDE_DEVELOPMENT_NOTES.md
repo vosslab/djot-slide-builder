@@ -14,7 +14,8 @@ the final practice versions, define current scope and task wording.
   article cited below is background for Chargaff's program and is not the source for all three
   table rows. Photo 51 appears once, beside "Franklin Had Mad Skills." Visible attribution links
   the Wellcome plate and license and identifies the square crop. The later-life Crick portrait
-  credits Marc Lieberman and cropper JB Hoang Tam with their Commons record and CC BY 2.5.
+  credits Marc Lieberman, derivative creator Materialscientist, and cropper JB Hoang Tam with
+  their Commons record and CC BY 2.5.
   The B-DNA lesson keeps the coordinate-based 1BNA motion, its virtual `.animated.gif` path, and
   the corresponding GIF fallback. Both video-assignment placeholders retain their hidden state.
 - **18C.** The meeting stops at "Predict the New-Strand Directions" before the answer. It resumes
@@ -97,12 +98,11 @@ replaces the schematic-ladder animation; the rendered atom structure is not a sc
 
 | Slide | Image and source | License and treatment |
 | --- | --- | --- |
-| 12 | Rosalind Franklin, source image credited to Cold Spring Harbor Laboratory (CSHL), [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg). | CC BY-SA 4.0; used without further crop, annotation, or tonal change. |
+| 12, 17 (historical) | Rosalind Franklin in Paris, [CSHL](https://www.cshl.edu/archives-blog/rosalind-franklin-would-be-100-years-old-today/) credits photographer Vittorio Luzzati. | Retired from active slides: the [Commons file](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg) asserts CC BY-SA 4.0 but does not establish the photographer's or rights holder's authorization. Preserved in `assets/lect18b-common_lecture-dna_structure_story/archive/`. Earlier slide numbers describe the former source. |
 | 12 | Maurice Wilkins with a molecular model, King's College London archive, digitized by [Wellcome Collection](https://wellcomecollection.org/works/anxechp8). | CC BY-NC 4.0; the NonCommercial term is stated in the visible slide credit. |
-| 17 | Franklin portrait from the CSHL image above. | CC BY-SA 4.0; visible credit names CSHL and the license. |
 | 18 | Photo 51, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. The crop is from the Wellcome IIIF digitization of the glass plate, catalogued as work s2juwd5r. See [Wellcome record](https://wellcomecollection.org/works/s2juwd5r), [download page](https://wellcomecollection.org/works/s2juwd5r/download), and [King's College London history](https://www.kcl.ac.uk/the-story-behind-photograph-51). | CC BY-NC 4.0. The square crop removes most surrounding plate and scan background; orientation and grayscale tones are retained, and exposure content is unchanged. Visible credit identifies Franklin and Gosling, King's College London Archives / Wellcome, and CC BY-NC 4.0. |
 | 53 | Reuses the exact Photo 51 image from slide 18, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. | Same Wellcome IIIF crop and CC BY-NC 4.0 credit as slide 18; the caption identifies the exposure as B-form DNA. |
-| 23 | James D. Watson, National Cancer Institute / NIH, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg); Francis Crick, original photograph Marc Lieberman, cropped derivative by JB Hoang Tam, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Francis_Crick_crop_(cropped).jpg). | Watson is a U.S. federal-government work in the public domain in the United States, not CC0. Crick is CC BY 2.5. Both are later-life portraits, not period photographs; the on-slide credits name their respective sources and terms. |
+| 23 | James D. Watson, National Cancer Institute / NIH, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg); Francis Crick, photograph Marc Lieberman, derivative by Materialscientist, further crop by JB Hoang Tam, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Francis_Crick_crop_(cropped).jpg). | Watson is a U.S. federal-government work in the public domain in the United States, not CC0. Crick is CC BY 2.5. Both are later-life portraits, not period photographs; the on-slide credits name their respective sources and terms. |
 
 Franklin and Gosling's X-ray findings appeared alongside the Watson-Crick model in *Nature* in
 1953. Photo 51 supports a helix; other measurements and collaborators' evidence constrain
@@ -167,7 +167,7 @@ NonCommercial condition.
   `3d38f62237d3bfa30ddbd7e91e9d2904692dbe2c8fe7458a01eb853948063b47`. The local production
   notes identify a render of [PDB 1KLN](https://www.rcsb.org/structure/1KLN), the DNA-bound mutant
   *E. coli* Klenow fragment from [Beese, Derbyshire, and Steitz
-  (1993)](https://doi.org/10.1126/science.8469987), and name Goodsell Oxillustrate. The 1122 ×
+  (1993)](https://doi.org/10.1126/science.8469987), and name Goodsell Oxillustrate. The 1122 x
   848 transparent PNG has pink protein and orange/coral DNA. The [PDB-101 DNA Polymerase
   page](https://pdb101.rcsb.org/motm/03) shows a different RasMol rendering, with gray protein and
   green/purple DNA in the upper-left image of its three-polymerase panel. The PDB coordinate data
@@ -175,7 +175,7 @@ NonCommercial condition.
   supplied PNG's authorship. The supplied raster remains stored and held until its renderer scene
   or original production evidence confirms authorship and the source coordinates.
 
-### Meselson–Stahl predictions and feedback
+### Meselson-Stahl predictions and feedback
 
 Neil Voss's BIOL 301 course artwork, drawn with Codex assistance on December 23, 2026, is
 generated by `illustrations/biol301/replication_density.py` in `~/nsh/svg-creative-tools/`.
@@ -242,8 +242,9 @@ Third-party figures in the active deck:
 - Slide 10: telomere FISH image by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). Used unaltered for noncommercial teaching. The image shows bright signals at chromosome ends and has no scale bar.
 - Slide 11: Aubert et al. (2012), Figure 2A,
   [doi:10.1371/journal.pgen.1002696.g002](https://doi.org/10.1371/journal.pgen.1002696.g002),
-  CC BY 4.0. The crop retains measured points, percentile curves, age and telomere-length axes,
-  and n=835. Its cross-sectional age association does not establish a person's age or a
+  CC BY 4.0. The SVG embeds the publisher's unmodified Figure 2 raster and crops to the full
+  lymphocyte data panel with its tick values and n=835. The slide supplies the shared axis
+  titles and units as editable text. Its cross-sectional age association does not establish a person's age or a
   within-person rate.
 - Slide 18: David S. Goodsell, [PDB-101 Molecule of the Month: Nucleosome](https://pdb101.rcsb.org/motm/7),
   CC BY 4.0, DOI [10.2210/rcsb_pdb/mom_2000_7](https://doi.org/10.2210/rcsb_pdb/mom_2000_7);

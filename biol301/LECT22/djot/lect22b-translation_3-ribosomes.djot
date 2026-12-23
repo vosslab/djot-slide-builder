@@ -226,7 +226,7 @@ These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0
 
 @citation
 
-[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X); model: [7K00](https://www.rcsb.org/structure/7K00), CC0 data. Bar 50 Å.
+[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X); model: [7K00](https://www.rcsb.org/structure/7K00), CC0 data. Bar 50 A.
 
 @speaker-notes
 
@@ -248,7 +248,7 @@ Ask students which features they could match from a side view and a front view. 
 
 @citation
 
-Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.org/structure/7K00), data CC0. Bar 50 Å.
+Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.org/structure/7K00), data CC0. Bar 50 A.
 
 
 === layout: two-panels
@@ -267,7 +267,7 @@ Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.o
 
 @citation
 
-[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse Å.
+[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse A.
 
 @speaker-notes
 
@@ -276,46 +276,46 @@ The first published crystals used bacterial large subunits. The plot uses later 
 
 === layout: two-panels
 
-# 1998: A 9 Å Map of the 50S Subunit
+# 1998: A 9 A Map of the 50S Subunit
 
 @left
 
-![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 Å](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
+![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 A](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
 
 @right
 
 - Ban and colleagues found long, branching features consistent with double-helical rRNA.
-- This is later 1FFK model-weighted electron density, filtered to 9 Å.
+- This is later 1FFK model-weighted electron density, filtered to 9 A.
 
 @citation
 
-[Ban et al. (1998)](https://pubmed.ncbi.nlm.nih.gov/9657144/). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+[Ban et al. (1998)](https://pubmed.ncbi.nlm.nih.gov/9657144/). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 A.
 
 @speaker-notes
 
-The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 Å does to the detail. Ask students to pick a landmark they can track on the next slide.
+The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 A does to the detail. Ask students to pick a landmark they can track on the next slide.
 
 
 === layout: two-panels
 
-# 1999: A 5 Å Map of the 50S Subunit
+# 1999: A 5 A Map of the 50S Subunit
 
 @left
 
-![The same H. marismortui 50S X-ray electron-density map rendered at a 5 Å cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
+![The same H. marismortui 50S X-ray electron-density map rendered at a 5 A cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
 
 @right
 
 - The finer map let the team fit known protein and RNA structures into the density.
-- This is the same later 1FFK model-weighted electron density, filtered to 5 Å. Which features look clearer?
+- This is the same later 1FFK model-weighted electron density, filtered to 5 A. Which features look clearer?
 
 @citation
 
-[Ban et al. (1999)](https://doi.org/10.1038/23641). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+[Ban et al. (1999)](https://doi.org/10.1038/23641). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 A.
 
 @speaker-notes
 
-Compare the same region at 9 and 5 Å. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 Å coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
+Compare the same region at 9 and 5 A. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 A coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
 
 
 === layout: two-panels
@@ -431,19 +431,27 @@ OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 
 @left
 
-![Large-subunit ridge, bulge, gap, lobe, central protuberance and L7/L12 stalk; small-subunit head, bill, platform, body and lobes; 50S/60S and 30S/40S labels](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-landmarks.drawn.svg)
+![Molecular view of bacterial 30S subunit, PDB 1FJG](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-wimberly-30s.webp)
+
+![Molecular view of archaeal 50S subunit, PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
 
 @right
 
-Match each subunit to mRNA binding or joining amino acids. Cite a label or structural clue.
+Bacterial 30S (left). Archaeal 50S (right). No common scale.
 
-- *2 min:* Write or type your matches and reasons.
-- *2 min:* Compare with a partner, or check each reason against the labels and your notes.
-- *1 min:* Revise and explain one match.
+"A matching pair. The bigger one binds mRNA; the other joins amino acids."
+
+Fix the claim using earlier roles. What can shape tell you?
+
+Write and justify (2 min). Compare or self-check (2 min). Revise (1 min).
+
+@citation
+
+Course renders: [1FJG](https://www.rcsb.org/structure/1FJG) and [1FFK](https://www.rcsb.org/structure/1FFK); coordinate data CC0. Roles: OpenStax Biology 2e §15.5.
 
 @speaker-notes
 
-Leave this slide visible throughout the five minutes. For the solo check, ask whether each match is supported by the subunit labels and prior slides; then revisit it on the reasoning check. The labels identify subunits and sedimentation values, not arithmetic measures of size. Do not disclose the roles until the reasoning check.
+Leave this slide visible throughout the five minutes. The images are from different organisms and are not a matched-scale pair. For the solo check, use the earlier labels and roles in the slides or notes; revisit the response on the reasoning check. Do not disclose the correction until then.
 
 === layout: one-panel
 
@@ -451,8 +459,9 @@ Leave this slide visible throughout the five minutes. For the solo check, ask wh
 
 @body
 
-- 30S/40S is the small subunit; 50S/60S is the large subunit.
-- The small subunit binds mRNA; the large subunit catalyzes peptide-bond formation.
+- The bacterial 30S is a small subunit that binds mRNA; the archaeal 50S is a large subunit whose rRNA catalyzes peptide-bond formation.
+- These are views from different organisms, not a matched ribosome. Their displayed sizes cannot be compared: the views are not to scale.
+- The models show structure; shape alone does not establish function. The roles come from other evidence.
 - S values describe sedimentation, not size arithmetic: 30S + 50S is not 80S.
 - OpenStax Biology 2e section 15.5 describes these roles and examples.
 
@@ -620,7 +629,7 @@ Sugar cubes: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:W%C3%BCrfe
 
 @right
 
-![Black and white portrait of a smiling woman with short curly hair](assets/lect22b-diff22/diff22-extremophile-context.svg)
+![Symbols for high salt, high heat, and radiation above a ribosome illustration](assets/lect22b-diff22/diff22-extremophile-context.svg)
 
 @citation
 
@@ -631,7 +640,7 @@ Original BIOL 301 teaching illustration.
 
 @body
 
-![A broad pink-red salt lake extends toward distant mountains beneath a blue sky](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/field-great-salt-lake.jpg)
+![Aerial view of the Great Salt Lake and surrounding land, with pink and blue water](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/field-great-salt-lake.jpg)
 
 @citation
 
@@ -710,21 +719,33 @@ W. R. Normark and Dudley Foster / USGS (public domain).
 
 [Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123) identified a strain of _Thermus thermophilus_ from a Guaymas Basin vent sample. [Black smoker at 21 degrees north, East Pacific Rise](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), W. R. Normark and Dudley Foster, USGS, 1981, U.S. public domain. The classroom image is a 1280 px rendition. The Commons history records an enhanced version; the exact downloaded version is unconfirmed.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # *Radiation Tolerance: Deinococcus radiodurans*
 
-@left
+@top-left
 
-![Aerial view of a damaged industrial complex with a tall tower and debris](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/field-chernobyl.jpg)
+![Satellite view of the Chernobyl area, with a long body of water amid fields and forest](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/field-chernobyl.jpg)
 
-@right
+@top-right
 
-![Pink rounded bacterial cells cluster against a dark background in a micrograph](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/field-deinococcus-radiodurans.jpg)
+![Fluorescence image of rounded Deinococcus radiodurans cells with orange-stained membranes](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/deinococcus-floch-fig1a.jpg)
+
+@bottom-left
+
+Chernobyl, 2009: site context, not the source of the micrograph.
+
+@bottom-right
+
+_D. radiodurans_ tolerates high ionizing radiation and repairs severe DNA damage. Scale bar: 2 µm.
 
 @citation
 
-Jesse Allen / NASA; Michael Daly lab / USU / DOE (public domain).
+[Jesse Allen / NASA](https://science.nasa.gov/earth/earth-observatory/chernobyl-ukraine-39679/) (public domain); [Floc'h et al. 2019, Fig. 1a](https://doi.org/10.1038/s41467-019-11725-5) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), extracted).
+
+@speaker-notes
+
+Identifying microbes at the Chernobyl site would require separate evidence. Radiation resistance follows [OpenStax, _Biology 2e_ §22.1](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity) (CC BY-NC-SA 4.0). Floc'h et al. show live cells with membranes stained with Nile Red; asterisks mark paired cells at different stages of division. Phase numbers overlaid in the published figure are omitted from the extracted image.
 
 === layout: section
 
@@ -802,7 +823,7 @@ Original BIOL 301 teaching illustration.
 
 @body
 
-![A grayscale diffraction image has dark concentric rings around a central spot](assets/lect22b-diff22/diff22-lysozyme-diffraction.png)
+![Grayscale diffraction image with many dark spots in a patterned array](assets/lect22b-diff22/diff22-lysozyme-diffraction.png)
 
 @citation
 
@@ -813,7 +834,7 @@ Del45, "Lysozym diffraction" (public domain dedication).
 
 @body
 
-![A labeled drawing pairs a small green crystal with red rays and a pale rectangular screen](assets/lect22b-diff22/diff22-spots-concept.svg)
+![White diffraction spots scattered across a dark field around a central circle](assets/lect22b-diff22/diff22-spots-concept.svg)
 
 @citation
 
@@ -1321,216 +1342,131 @@ Each outlined unit represents the same 36-subunit repeat; shifted rows show a di
 
 @citation
 
-[CSIRO, CC BY 3.0](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg); [NIH image, public domain](https://commons.wikimedia.org/wiki/File:DNase1.jpg).
-
-=== layout: section
-
-# How do you crystalize a protein?
+[CSIRO, CC BY 3.0](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg); [Alex McPherson, UC Irvine / NIGMS](https://nigms.nih.gov/image-gallery/2410), [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
 === layout: two-panels
 
-# *Hanging Drop Method*
+# Which Packing Gives Sharp Spots?
 
 @left
 
-![Hanging-drop container and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-drop-balanced.svg)
+![Schematic compares an ordered crystal lattice with a disordered aggregate](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-order-vs-disorder.svg)
 
 @right
 
-- container
-- cover slip
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Container, PEG reservoir, and coverslip](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-exchange.svg)
-
-@right
-
-- container + reservoir (10% PEG)
-- cover slip
-- usually contains like 10% PEG 4000
-
-=== layout: four-panels
-
-# *Polyethylene Glycol (PEG)*
-
-@top-left
-
-![Explicit PEG chain with oxygen atoms separated by two CH2 groups](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-repeat.svg)
-
-@top-right
-
-![PEG repeat unit brackets enclose two CH2 groups and one ether oxygen, with H2O nearby](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-peg-hydration.svg)
-
-@bottom-left
-
-![Two beakers show a clear solution and a cloudy mixture with dispersed solid](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.svg)
-
-@bottom-right
-
-![Generic bottle labeled PEG](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-generic-product.svg)
+- Both arrangements contain many molecules.
+- Which would you predict gives a pattern of sharp diffraction spots?
+- Write your choice and explain why before checking the next page.
 
 @speaker-notes
 
-PEG is also used as an ingredient in common laxative products.
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop setup, archive page 22](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-mixed-solutes.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- protein sample, \~10mg/mL
+This is an optional study question. The schematic uses different shapes and colors to distinguish the two arrangements; it does not depict a change in protein identity. Ask students to explain the arrangement, not just count molecules.
 
 === layout: two-panels
 
-# *Hanging Drop Method*
+# Repetition Makes a Pattern
 
 @left
 
-![Hanging-drop setup, archive page 23](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-protein-contacts.svg)
+![Schematic compares an ordered crystal lattice with a disordered aggregate](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-order-vs-disorder.svg)
 
 @right
 
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- mix protein + reservoir (net 5% PEG)
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop setup, archive page 24](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-supersaturation.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- cover slip
-
-- mix protein + reservoir (net 5% PEG)
-
-- allow gentle mixing
-- OR
-- mix with pipet
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop placement, archive page 25](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-section-chamber.svg)
-
-@right
-
-- protein + reservoir
-- net 5% PEG
-- container + reservoir (10% PEG)
-- put cover slip over reservoir
-
-=== layout: one-panel
-
-
-@body
-
-![Labeled hanging-drop chamber, archive page 26](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-water-leaving.svg)
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 27](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-vapor-gradient.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- protein + reservoir
-- net 5% PEG
-
-- [vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)]{color=#990000}
-
-- hypotonic
-
-- hypertonic
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 28](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
-
-@right
-
-
-- container +
-- reservoir (10% PEG)
-
-- protein + reservoir
-- net 7.5% PEG
-
-- [as volume gets smaller the protein concentration increases]{color=#990000}
-
-- vapor diffusion (like osmosis) will try to equalize concentration of precipitant (PEG)
-
-- hypotonic
-
-- hypertonic
-
-=== layout: two-panels
-
-# *Hanging Drop Method*
-
-@left
-
-![Hanging-drop vapor diffusion, archive page 29](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-crystal-growth.svg)
-
-@right
-
-
-- Drop and reservoir: 10% PEG each
-- Water leaves the drop; PEG and protein concentrate
-- Vapor pressures approach equilibrium
-- Equilibration can take 1-4 weeks
-
-=== layout: one-panel
-
-# *Overall Process*
-
-@body
-
-![Two drawings contrast a large round drop above a pale reservoir with small clustered crystals in a drop.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-order-vs-disorder.svg)
+- In a crystal, molecules repeat in an ordered lattice.
+- Their scattered X-rays reinforce one another at particular angles, giving diffraction spots.
+- A disordered aggregate lacks that long-range repetition, so it does not give the same sharp spot pattern.
 
 @citation
-McPherson & Gavira, Acta Cryst. F 70, 2-20 (2014).
+
+[McPherson and Gavira (2014)](https://journals.iucr.org/f/issues/2014/01/00/en5545/).
+
+@speaker-notes
+
+The repeated arrangement strengthens scattering at particular angles; actual diffraction quality also depends on crystal order and the experiment. A crystal contact need not be a biological interaction.
+
+=== layout: two-panels
+
+# Clear or Cloudy?
+
+@left
+
+![Schematic compares a clear solution with a cloudy mixture containing dispersed solid](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.svg)
+
+@right
+
+- Dissolved protein can be present in a clear solution.
+- Cloudiness can indicate dispersed particles or aggregates.
+- Appearance alone cannot establish an ordered crystal lattice.
+
+@speaker-notes
+
+No. Clear does not mean protein is absent; cloudy does not establish an ordered crystal. This schematic contrasts appearances, not an inevitable path from clear solution to aggregate.
+
+=== layout: two-panels
+
+# What Happens When Water Leaves?
+
+@left
+
+![Schematic compares a more dilute solution with a smaller volume of more concentrated solution as water leaves](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
+
+@right
+
+- Water can leave by evaporation while protein remains.
+- Less liquid volume with the same protein amount means a higher protein concentration.
+- Higher concentration alone does not guarantee an ordered crystal.
+
+@citation
+
+[McPherson and Gavira (2014)](https://journals.iucr.org/f/issues/2014/01/00/en5545/).
+
+@speaker-notes
+
+The drawing is a conceptual volume comparison, not a procedure. It assumes no protein is lost. Evaporation is water movement into vapor; do not equate it with osmosis.
+
+=== layout: two-panels
+
+# Repeated Contacts Build a Lattice
+
+@left
+
+![A row of protein shapes joined by repeated schematic contacts](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-protein-contacts.svg)
+
+@right
+
+- Proteins can make repeated contacts in an ordered arrangement.
+- A crystal lattice extends that order in three dimensions.
+- Crystal contacts do not by themselves establish a natural biological assembly.
+
+@citation
+
+[McPherson and Gavira (2014)](https://journals.iucr.org/f/issues/2014/01/00/en5545/).
+
+@speaker-notes
+
+The row is a simplified view of repetition, not a complete three-dimensional lattice. Small circles are schematic contact markers, not required components of every protein contact.
+
+=== layout: two-panels
+
+# From Packing to Diffraction
+
+@left
+
+![Lysozyme diffraction image with many dark spots in a patterned array](assets/lect22b-diff22/diff22-lysozyme-diffraction.png)
+
+@right
+
+- Find the repeated spots in this lysozyme diffraction image.
+- Ordered packing produces a pattern that can be used to infer electron density.
+- The spots are evidence for a model; they are not a photograph of individual atoms.
+
+@citation
+
+Del45, [Lysozym diffraction](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png), public domain dedication; [McPherson and Gavira (2014)](https://journals.iucr.org/f/issues/2014/01/00/en5545/).
+
+@speaker-notes
+
+Connect the spots back to the opening prediction. Diffraction measurements provide intensities; additional phase information is needed to calculate an electron-density map.
 
 === layout: theend
 

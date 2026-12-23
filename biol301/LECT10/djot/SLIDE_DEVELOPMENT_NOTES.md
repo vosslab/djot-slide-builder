@@ -22,9 +22,9 @@
   from the BPQ-adapted exercise. The new model sodium-potassium pump uses one ATP per
   cycle and an illustrative +5.0 kcal/mol transport cost. Its linked protein mechanism
   follows [OpenStax, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems)
-  and the six-step pump in 09C. The course art in “Could ATP Power An Ion Pump?”
+  and the six-step pump in 09C. The course art in "Could ATP Power An Ion Pump?"
   summarizes generic transport and mechanical work. It represents no measured pump cost.
-- The ATP structure image remains unchanged in “ATP Has Two Jobs.” Its live source is
+- The ATP structure image remains unchanged in "ATP Has Two Jobs." Its live source is
   Section 6.4, Figure 6.13, with no separate creator in the figure caption. Attribution
   includes CC BY-NC-SA 4.0 and links to the free book. Full OpenStax attribution:
   Access for free at https://openstax.org/books/biology-2e/pages/1-introduction.

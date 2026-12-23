@@ -70,7 +70,7 @@ def main():
 <circle cx="123" cy="{ycoord(4.75):.2f}" r="6" fill="#20242b"/>
 <text x="47" y="332" transform="rotate(-90 47 332)" text-anchor="middle" font-size="26">pH</text>
 <text x="468" y="608" text-anchor="middle" font-size="25">Strong acid added (mmol per L)</text>
-<text x="468" y="639" text-anchor="middle" font-size="18" fill="#4a5056">Ideal model • constant volume • not measured data</text>
+<text x="468" y="639" text-anchor="middle" font-size="18" fill="#4a5056">Ideal model * constant volume * not measured data</text>
 </g></svg>''')
     output = Path(__file__).with_name("buffer-comparison.svg")
     output.write_text("\n".join(svg) + "\n", encoding="utf-8")

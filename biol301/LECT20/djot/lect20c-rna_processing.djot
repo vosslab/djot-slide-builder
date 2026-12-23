@@ -23,8 +23,8 @@ Start with a *CALCA* pre-mRNA model with exons 1 through 6 in order. A *junction
 {table-style=standard}
 | Cells | Reported junctions in a major message |
 | --- | --- |
-| Thyroid C cells | 1–2, 2–3, 3–4 |
-| Neurons | 1–2, 2–3, 3–5, 5–6 |
+| Thyroid C cells | 1-2, 2-3, 3-4 |
+| Neurons | 1-2, 2-3, 3-5, 5-6 |
 
 - Draw or type both messages 5&prime; to 3&prime; (2 min).
 - Mark the junction that shows an exon was skipped (1 min to compare or revise alone).
@@ -43,14 +43,14 @@ At 11:00 bring back the question from 20B: can a cell make a different product w
 
 @body
 
-- Thyroid C cells: 5&prime; (1–2–3–4) 3&prime;
-- Neurons: 5&prime; (1–2–3–5–6) 3&prime;
-- The 3–5 junction shows that the neuronal message skips exon 4.
+- Thyroid C cells: 5&prime; (1-2-3-4) 3&prime;
+- Neurons: 5&prime; (1-2-3-5-6) 3&prime;
+- The 3-5 junction shows that the neuronal message skips exon 4.
 - The thyroid message ends at exon 4. The neuronal message ends at exon 6.
 
 @speaker-notes
 
-Use the 3–5 junction as evidence for skipping rather than treating the absence of an exon at the end as the same event. The two products differ in both splice choice and where the RNA is cut and polyadenylated. A reported RNA junction establishes a feature of a message, not the amount or activity of a protein. Return to the source after students have the processing model.
+Use the 3-5 junction as evidence for skipping rather than treating the absence of an exon at the end as the same event. The two products differ in both splice choice and where the RNA is cut and polyadenylated. A reported RNA junction establishes a feature of a message, not the amount or activity of a protein. Return to the source after students have the processing model.
 
 === layout: bookend
 
@@ -246,7 +246,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @body
 
-- In this model, the two terminal exons stay and contain the UTRs. The internal exons are 1–2–3. Each may be skipped.
+- In this model, the two terminal exons stay and contain the UTRs. The internal exons are 1-2-3. Each may be skipped.
 - Options show retained internal exons: A. 1 - 2 - 3; B. 1 - 3; C. 2 - 3; D. 2 - 1 - 3.
 - Choose the impossible order and draw or type one allowed product (2 min).
 - Record your first choice.
@@ -446,19 +446,29 @@ Diagram: Neil R. Voss, CC BY 4.0; Guo et al. (2004), PDB 1X8W (CC0 1.0).
 
 The course diagram is licensed under the Creative Commons Attribution 4.0 International license. PDB 1X8W is from Guo, Gooding, and Cech (2004); its structure data are dedicated under the CC0 1.0 Universal Public Domain Dedication.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# How Many Human Protein-Coding Genes?
 
-![Selected human gene-count estimates fall and converge from 1964 to 2009; ranges show variation among studies.](assets/lect20c-rna_processing/proc20-43-gene-estimates.svg)
+@body
 
-@caption
+| Year | Selected estimate |
+| --- | --- |
+| 1964 | 6,700,000 (calculation rejected by Vogel) |
+| 1990 | 100,000 |
+| 2001 | 30,000-40,000 |
+| 2004 | 20,000-25,000 |
+| 2009 | 18,877 and 22,619 |
 
-These estimates changed over time; genes did not disappear. How might alternative splicing help one genome produce many proteins?
+These historical estimates changed; genes did not disappear. How might alternative splicing help one genome produce many proteins?
 
 @citation
 
-Adapted from Pertea and Salzberg, Genome Biology 11:206 (2010), CC BY 2.0.
+Selected estimates reported by Pertea and Salzberg, Genome Biology 11:206 (2010). https://doi.org/10.1186/gb-2010-11-5-206
+
+@speaker-notes
+
+Vogel dismissed the 6.7 million calculation as disturbingly high and considered a separate estimate of 60,000 more reliable. The table retains the rejected calculation to illustrate how assumptions affect estimates, not as Vogel's preferred estimate or a current count. See https://doi.org/10.1002/bies.201900066. Pertea and Salzberg discuss protein-coding genes and exclude noncoding RNA genes. The table selects estimates rather than showing all reported studies.
 
 === layout: big-image
 
@@ -488,7 +498,7 @@ This diagram is a simplified model, not a general rule. Some exons include untra
 - How many ordered combinations are possible with 2, 3, or 4 exons? How many with N exons?
 
 => appear
-- The totals are 3, 7, and 15. Each exon has two choices, so the general count is 2^N^ – 1 after subtracting the empty choice.
+- The totals are 3, 7, and 15. Each exon has two choices, so the general count is 2^N^ - 1 after subtracting the empty choice.
 - This model counts orders, with no guarantee that the cell makes or translates them.
 
 @speaker-notes

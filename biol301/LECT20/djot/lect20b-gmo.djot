@@ -96,18 +96,19 @@ Use this feedback to show how a claim can stay within the evidence; accept other
 
 @image
 
-![Historical U.S. corn chart: approximate insecticide-use observations and Bt-corn planted-area estimates across overlapping years from 1995 to 2013.](assets/lect20b-gmo/data20-verified-s26.svg)
+![U.S. corn insecticide applied per planted acre: non-Bt 0.10 and 0.09 pounds in 2001 and 2005; Bt 0.07 and 0.05 pounds.](assets/lect20b-gmo/usda-corn-insecticide.svg)
 
 @caption
 
-U.S. corn. Blue = insecticide use (kg/ha). Green = corn area in Bt corn (%). Describe the trends. What else might affect insecticide use?
+Compare Bt and non-Bt corn within each year. Why compare within the same year? What changed in both groups? What else might explain the differences?
 
 @citation
-Data: Grullon, Science 341 (2013), 730-731; approximate redraw. https://doi.org/10.1126/science.341.6147.730
+
+[USDA ERS, EIB-124 (2014), p. 24](https://ers.usda.gov/media/8688/eib-124.pdf?v=47773#page=30)
 
 @speaker-notes
 
-Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show the percent of U.S. corn area planted in Bt corn on the right. The two series move in opposite directions over years that overlap but do not match exactly. Their axes use different units and scales. This historical association alone does not show that Bt adoption caused insecticide use to change.
+Give students time to describe both comparisons before discussing causes. USDA reports pounds of insecticide applied per planted acre for corn farmers using Bt and non-Bt seed. The lines connect only the two reported years; they do not show observations in the intervening years. These aggregate comparisons do not isolate the effect of Bt: pest pressure, regional differences and other management practices may also vary. Mass applied does not establish toxicity or total pesticide use.
 
 === layout: one-panel
 
@@ -115,14 +116,14 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @body
 
-- Over the years that overlap, the share of corn area in Bt corn rose.
-- Insecticide use per hectare fell across its reported years.
-- The series have different axes and years of observation.
-- Changes such as pest pressure or other management practices could also affect insecticide use.
+- Within each year, reported insecticide use was lower for Bt corn.
+- Reported use declined from 2001 to 2005 in both groups.
+- Comparing within a year helps account for shared year-to-year conditions.
+- Pest pressure and farming practices may differ between groups and over time.
 
 @speaker-notes
 
-Read the axes and ask for a sentence using their units before discussing causes. Do not have students subtract endpoints across the two axes. Contrast leaf damage from the fictional case with pesticide use in this chart. Neither outcome is mass of corn harvested.
+Ask students to use pounds per planted acre in their descriptions. A same-year comparison reduces the influence of changes common to that year but does not control every difference between farmers or fields. Contrast leaf damage in the fictional case with insecticide mass here; neither is corn harvested.
 
 === layout: two-panels
 
@@ -141,7 +142,7 @@ Read the axes and ask for a sentence using their units before discussing causes.
 
 @citation
 
-Diagram: ChatGPT (OpenAI), CC BY 4.0.
+Course diagram, generated with assistance from ChatGPT (OpenAI).
 
 === layout: one-panel
 
@@ -331,7 +332,7 @@ Structure data: Timofeev & Chuprov-Netochin (2010), RCSB PDB 3I40; coordinates C
 
 @citation
 
-Diagram: ChatGPT (OpenAI), CC BY 4.0.
+Course diagram, generated with assistance from ChatGPT (OpenAI).
 
 === layout: two-panels
 
@@ -553,7 +554,7 @@ Turkey silhouettes illustrate how selection for larger breasts changed body shap
 
 @citation
 
-Turkey diagram: ChatGPT (OpenAI), CC BY 4.0.
+Course turkey diagram, generated with assistance from ChatGPT (OpenAI).
 
 === layout: reference
 

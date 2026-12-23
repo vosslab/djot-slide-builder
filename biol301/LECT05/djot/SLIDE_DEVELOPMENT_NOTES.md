@@ -52,55 +52,70 @@ nucleoside, base, sugar, and phosphate. The following caption makes those distin
 and explains that an incoming nucleotide's 5' phosphate joins the growing chain's 3' hydroxyl
 with two phosphates released as pyrophosphate.
 
-Slides 20-21 use locally drawn Haworth-style SVGs, `dna-rna-sugars-correct.drawn.svg` and
-`dna-rna-sugars-reversed-correct.drawn.svg`. They show deoxyribose and ribose with the base at
-C1', the 5' hydroxymethyl group attached at C4', and the difference at C2' (H versus OH). Their
-concept references are the sugar comparison in the archived course PDF, page 16 (source slide
-16), and OpenStax *Biology 2e*, Figure 3.31. Both slides cite OpenStax *Biology 2e* (CC
-BY-NC-SA 4.0) as the concept source. The order switches between slides to prompt attention to
-the C2' group. Slide 21 asks students to compare ten free ribose molecules with ten
-free deoxyribose molecules and identify which set has more oxygen atoms and by how many. `image_009.jpg` and `image_010.jpg` are not used by these slide blocks.
+### December 23, 2026 nucleotide and pentose artwork
 
-Slide 22 uses an editable four-column nomenclature table preserving its facts. Synonyms are in
+The BIOL 301 course team created `free-pentoses.drawn.svg` and `free-pentoses-reversed.drawn.svg`
+with coordinate-authored Haworth projections rendered in Ferrum 26.9.0 and composed by
+`illustrations/biol301/pentose_and_nucleotide.py` in the sibling `svg-creative-tools` checkout.
+The structures show free beta-D-2-deoxyribofuranose and beta-D-ribofuranose. The C1 hydroxyl and
+C4 hydroxymethyl are on the same face, the C3 hydroxyl points down, and the C2 group is H or OH.
+PubChem [439576](https://pubchem.ncbi.nlm.nih.gov/compound/439576) and
+[447347](https://pubchem.ncbi.nlm.nih.gov/compound/447347) verify the cyclic forms and formulas.
+Carbon labels use nucleotide numbering to connect this view to the rest of the deck. The two
+structures swap positions between the explanation and the written prediction, then the prediction
+view repeats on the adjacent feedback slide. The previous base-attached figures were retired from
+slide use. The archived 05C PDF p. 16 and OpenStax *Biology 2e* §3.5 provide course context.
+
+The same recipe created `nucleotide-components.drawn.svg` as an original compact drawing of
+2'-deoxycytidine 5'-monophosphate for `Two Samples, One Shared Clue`. The covalent connections
+run from C5' through oxygen to phosphate and from C1' to N1 of cytosine. See the [ChEBI dCMP
+record](https://www.ebi.ac.uk/chebi/CHEBI:15918) and [dCMP dianion
+record](https://www.ebi.ac.uk/chebi/CHEBI:57566). The adjacent phospholipid schematic is unchanged
+course art from LECT04D. Its local copy has SHA-256
+`62b944643b5f5cb97787c2dd08a47dceff0e6506d1e46adeddc70d7348692d56`.
+
+The editable four-column nomenclature table preserves its facts. Synonyms are in
 teacher notes.
 
-Slide 23 uses the original `modified-bases.drawn.svg` artwork for manually laid-out molecular
+`Other Uses For Nucleotides` uses `modified-bases.drawn.svg` for manually laid-out molecular
 graphs derived from Ferrum: N6-methyladenine, N2-methylguanine, 5-methylcytosine, and
 5-hydroxymethylcytosine. Magenta groups mark modification sites. The structures were checked
 against the previous archive.
 
-The OpenStax Figure 3.31 images on slides 15 and 26 use the exact
+The OpenStax Figure 3.31 images on slides 10 and 22 use the exact
 `word/media/rId28.so` member from `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`,
 sourced from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
 Its CC BY-NC-SA 4.0 license includes the NonCommercial term. The visible credit is OpenStax,
 *Biology 2e* (CC BY-NC-SA 4.0); the figure number is recorded here for provenance, not on the
 slides.
 
-Other locally drawn course diagrams are referenced by their current Djot asset paths: slides
-5-8 use `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`, `mrna-export.drawn.svg`,
-and `translation-ribosome.drawn.svg`, conceptually based on archived course PDF pages 4-6;
-slide 23 uses `modified-bases.drawn.svg`, whose molecular structures were manually laid out
-from Ferrum structures and checked against the previous archive; the strand-direction prompt uses
-`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`), slide 28 uses `phosphodiester-linkage.drawn.svg`, slide 30
-uses `base-pairs-attached.drawn.svg`, `Antiparallel Means Opposite Directions` uses
-`antiparallel-dna-connected.drawn.svg`, and
-slide 34 uses `dna-and-trna.drawn.svg`. The course PDF pages 21 and 24-28 provide chain-direction,
+The gene-expression overview uses `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`,
+`mrna-export.drawn.svg` and `translation-ribosome.drawn.svg`, conceptually based on archived
+course PDF pages 4-6. The strand-direction prompt uses
+`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`),
+the phosphodiester slide uses `phosphodiester-linkage.drawn.svg`, `Antiparallel Means Opposite
+Directions` uses `antiparallel-dna-attachments.drawn.svg`, and
+`DNA And Transfer RNA Show Complementary Pairing` uses `dna-and-trna.drawn.svg`. The course PDF
+pages 21 and 24-28 provide chain-direction,
 base-pairing, and antiparallel-strand concept references; page 29 provides the DNA/tRNA
 comparison reference. These are local course drawings; no external creator or license is inferred for them. The
 current Djot slide blocks do not use `image_017.jpg`.
 
-The December 23, 2026 BIOL 301 redraw `antiparallel-dna-connected.drawn.svg` retains the A:T
-and G:C rows, with the left strand running 5' to 3' downward. The polygons represent
+The December 23, 2026 BIOL 301 redraw `antiparallel-dna-attachments.drawn.svg` extends the
+connected duplex with 1' labels on both sugars in the A:T row. Its A:T and G:C rows and the
+downward 5' to 3' direction of the left strand are preserved. The polygons represent
 deoxyribose sugars, P circles represent phosphates, and solid connectors trace the two
 backbones. A 3' hydroxyl and a 5' terminal phosphate identify the ends of each depicted
 strand. Dashes indicate two hydrogen bonds for A:T and three for G:C. This is a structural
 schematic. Course artwork was created with `illustrations/biol301/antiparallel_duplex.py` in
 the sibling `svg-creative-tools` checkout, using `svg_tools.dna.base_pair_part` and the
-shared palette. The older `antiparallel-dna.drawn.svg` and `antiparallel-dna-correct.drawn.svg`
-remain alongside it. Archived 05C PDF pages 24–28 and OpenStax *Biology 2e* Sections 3.5
-and 14.2 supply structural context.
+shared palette. The older `base-pairs-attached.drawn.svg` was retired after its geometry put
+the right-hand bases beyond their sugars. `Bases Pair Across The DNA Helix` retains OpenStax's
+helix and visibly distinguishes the sugar-to-base C1' bond from the hydrogen bonds connecting
+the facing bases. Archived 05C PDF pages 24-28 and OpenStax *Biology 2e* Sections 3.5 and
+14.2 supply structural context.
 
-The ATP image on slide 23 is an unchanged copy of OpenStax *Biology 2e*, Section 6.4, Figure
+The ATP image on `Other Uses For Nucleotides` is a copy of OpenStax *Biology 2e*, Section 6.4, Figure
 6.13. Its source path is `biol301/LECT10/djot/assets/lect10b-energy/openstax-atp-figure-6-13.jpg`; SHA-256
 is `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`. The figure shows ATP
 with an adenosine backbone and three phosphate groups. OpenStax, *Biology 2e*, Section 6.4,
@@ -108,23 +123,14 @@ Figure 6.13, is the source (https://openstax.org/books/biology-2e/pages/6-4-atp-
 CC BY-NC-SA 4.0 applies, including the NonCommercial term. The visible ATP citation applies only
 to this figure.
 
-## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
-
-Course redesign (December 23, 2026): 05C opens with the existing 04D course-original
-phospholipid structure schematic (original
-`biol301/LECT04/djot/assets/lect04d-lipid/phospholipid-structure-course.drawn.svg`) and the
-unchanged OpenStax nucleotide figure already used in 05C. The image bytes are unchanged;
-the local 05C copy `assets/lect05c-nucleic/phospholipid-structure-course.drawn.svg` has SHA-256
-`62b944643b5f5cb97787c2dd08a47dceff0e6506d1e46adeddc70d7348692d56`; its visible credit names
-course artwork. The OpenStax credit is visible at the new placement. The diagram is an instructional comparison,
-not a new composite asset. Existing corrected nucleobase and sugar art remains in place.
-
 December 23 repair: `assets/lect05c-nucleic/strand-direction-connected.drawn.svg` adapts the
 original course `strand-direction-prompt.drawn.svg`, preserving the sugar orientation. It joins
 the two broken backbone connectors to the existing sugar bonds, connects the terminal 3' OH,
 and removes an extraneous dangling stroke at the first phosphate. Normalization reported no
 changes; rsvg renders were inspected. The diagram is a simplified teaching model, not a complete
 structural formula. The original remains available.
+
+## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
 
 This summary deck maps to OpenStax Chapter 3 Sections 3.1 "Synthesis of Biological
 Macromolecules," 3.2 "Carbohydrates," 3.3 "Lipids," 3.4 "Proteins," and 3.5 "Nucleic Acids."

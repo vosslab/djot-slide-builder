@@ -64,6 +64,8 @@ section text and source diagrams.
 
 ## [lect04d-lipid.djot](lect04d-lipid.djot)
 
+The shared `phospholipid-symbol-clear.drawn.svg` at 04D:14 and 37 was refined by Codex: labels wrap onto two lines, leaders were moved, and the normalized viewport gained a font-substitution margin. The course symbol remains editable. See `_temp/recording/openfix/recheck04/report.md` for visual checks.
+
 Coverage follows OpenStax Biology 2e section 3.3, "Lipids," by senior contributing authors
 Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), including its "Fats and Oils," "Omega
 Fatty Acids," "Phospholipids," and "Steroids" subsections. The phospholipid explanations follow
@@ -216,10 +218,10 @@ remain visible on the slides.
 ### Evidence-first teaching pass
 
 Older slide numbers in these notes refer to the preceding source order. OpenStax Biology 2e
-sections 3.1–3.4 continue as the assigned readings. Campbell Biology, 12th ed., Concepts
-5.1–5.4 offered a comparison for coverage. All D3 asset files and originals were retained.
+sections 3.1-3.4 continue as the assigned readings. Campbell Biology, 12th ed., Concepts
+5.1-5.4 offered a comparison for coverage. All D3 asset files and originals were retained.
 
-- **04B** begins with the outcome of a single cut. The existing native A–E model retains
+- **04B** begins with the outcome of a single cut. The existing native A-E model retains
   the 45/60/30 s commitment, comparison, and check. The course diagrams provide the
   H/OH convention first. The two existing OpenStax maltose figures supply the worked
   molecular structure after the model answer. Illustration credits stay with the pair.
@@ -234,12 +236,12 @@ sections 3.1–3.4 continue as the assigned readings. Campbell Biology, 12th ed.
 - **04D** places OpenStax Figure 3.16 in Find the Tail That Bends. It displays 18-carbon
   stearic acid on top, cis oleic acid in the middle, and the straighter trans example at
   the bottom. The prompt holds length and temperature constant and asks which shapes
-  allow close contact. The same comparison reappears in the butter transfer. The A–G
+  allow close contact. The same comparison reappears in the butter transfer. The A-G
   classification uses the same original art on question and key pages. OpenStax Figures
   3.19 and 3.20 are unchanged. The motion is a course model of tail movement, with the
   course static cross-section immediately preceding it for a visible still state.
 - **04E** keeps PDB 3PTB active-site binding views visible as different representations of
-  the same coordinate model. The A–C ribbon question retains the three previously approved
+  the same coordinate model. The A-C ribbon question retains the three previously approved
   RCSB views plus their IDs and adjacent feedback. Hemoglobin uses 2HHB; 1BKV is explicitly
   called a collagen-like peptide model. The receptor text is an original stipulated teaching
   model. Its changed observation separates one-chain shape from subunit dissociation.
@@ -261,3 +263,19 @@ sections 3.1–3.4 continue as the assigned readings. Campbell Biology, 12th ed.
 The class stops at What Lines Up? in 04C and returns to Which Tails Pack Closely? in 04D.
 Named review divisions keep the additional figures and problems visible in the distributed
 deck. The Day 04 handoff records timing, moved and repeated placements, and practice cues.
+
+### 04D lipid figure label repair (December 23, 2026)
+
+The two phospholipid symbol placements (04D slides 14 and 37), bilayer (15), and
+omega numbering (30) use new course SVG adaptations of the corresponding retained
+`*-course.drawn.svg` or `omega3-end-labels.drawn.svg` files. The labels now sit
+outside the figures with leaders or a bracket. The bilayer remains a simplified
+cross-section: each head has two separate tails, the two leaflets face the aqueous
+surfaces, and the hydrophobic middle is identified alongside them. It does not
+claim molecular scale or a fixed tail conformation. The omega figure is a numbering
+schematic rather than a structural formula: C1-C4 are counted from the omega end and
+the first double bond is between C3 and C4. The carboxyl end remains indicated.
+OpenStax Biology 2e section 3.3 supports the orientation and numbering. Compare the
+archived lecture PDF pages 25 and 27 and the frozen/current render in
+`_temp/recording/assembled/0206/`. Original assets remain in place; 09B still uses
+the original bilayer asset. No slide text, sequence, reveal, or timing changed.

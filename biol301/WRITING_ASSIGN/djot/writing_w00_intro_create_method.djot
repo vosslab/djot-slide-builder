@@ -37,7 +37,7 @@ Choose and map one of the two supplied abstracts.
 
 *W2*
 
-Choose a primary research paper for W3-W6.
+Choose a primary research paper for W3-W6. I'll check it with Paper snapshot.
 
 @top-right
 
@@ -94,10 +94,10 @@ Which words name the model system, the response, and the outcome?
 
 @examples
 
-*Huang et al. abstract*
+*Adapted from Huang et al.*
 
-GINS organoids acquired glucose-stimulated insulin secretion in 10 days and restored glucose
-homeostasis for over 100 days in diabetic mice after transplantation.
+Huang and colleagues report that transplanted GINS organoids released insulin in response to
+glucose and helped diabetic mice maintain blood glucose levels.
 
 Circle words first. Do not try to understand the whole sentence before you can find its parts.
 
@@ -111,23 +111,6 @@ Give students a moment to mark the sentence. GINS organoids are lab-grown cell c
 contain gastric insulin-secreting cells. Glucose-stimulated insulin secretion is the response.
 Glucose homeostasis is an outcome. The point is not to decode every term yet. In W1, they turn
 these terms into bubbles and define difficult ones separately.
-
-=== layout: big-image
-hidden: true
-@replaceme
-
-@image
-
-![Archived word web with AIDS at the center and six terms connected by unlabeled lines.](assets/source_originals/original_7bfd7dbdccb6d599.jpg)
-
-@caption
-
-Class concept-map example
-
-@speaker-notes
-
-The archived visual has misleading labels. Keep it hidden until it is replaced with a useful
-example.
 
 === layout: two-panels
 
@@ -163,25 +146,21 @@ Figure &rarr; caption &rarr; Results &rarr; Methods
 
 Use this route to work out what was measured and how the authors got the data.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Read One Link as a Sentence
 
-@left
+@body
 
-![Three blue bubbles labeled concept maps, ideas, and understanding, joined by arrows labeled organize and to promote.](assets/source_originals/original_e60a7950cee70069.png)
+Read an arrow from plants to one of its branches. What does the link say?
 
-@right
-
-Read the arrows from left to right. What does the whole link say?
-
-The bubbles name things. The arrow labels do the work of making a claim about them.
+![A branching map links plants to leaves, flowers, and roots and each to another concept.](assets/wr_maps/complete.drawn.svg)
 
 @speaker-notes
 
-Read the full statement aloud. Concept maps organize ideas to promote understanding. Use this
-small original classroom example to show why the arrow labels matter before students meet the
-much more technical vocabulary in the abstracts.
+Read a full statement aloud: plants have roots. Show why the arrow labels matter before students
+meet the more technical vocabulary in abstracts. The bubbles name things; the arrow labels make
+a claim about them.
 
 === layout: section
 

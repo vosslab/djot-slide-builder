@@ -32,10 +32,10 @@ Slide numbers follow the current Djot files. Entries group artwork that shares o
 | 22B 11 | Original BIOL 301 crystal-lattice schematic. | Unit-cell perspective and spacing are illustrative, not measured. |
 | 22B 12-13 | Salt photo: Stanislav.nevyhosteny, [Commons record](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), CC BY-SA 4.0. Sugar-cube photo: Dietmar Rabich, [Commons record](https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3586.jpg), CC BY-SA 4.0. Rock-sugar photo: Fran&#231;ois Nguyen, [Commons record](https://commons.wikimedia.org/wiki/File:Single_crystal_rock_sugar.jpg), CC BY 2.0. | The salt lattice and sucrose structure are course diagrams. The sucrose drawing is the maintained Ferrum-rendered BIOL 301 asset; no external artwork creator or license is recorded. |
 | 22B 14-18 | Original BIOL 301 schematic progression from a molecular unit to oligomer-like assemblies and crystal repeats. | Generic protein-shaped units are conceptual, not a named protein or measured structural data. Internal interfaces and crystal contacts are distinct; crystal packing alone does not establish biological oligomerization. |
-| 22B 19 | Protein crystals: CSIRO, 2003, [Commons record](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg), CC BY 3.0. DNase I crystals: Alex McPherson / NIH, [Commons record](https://commons.wikimedia.org/wiki/File:DNase1.jpg), public domain. | Course slide use; crop or other image changes are not documented. |
+| 22B 19 | Protein crystals: CSIRO, 2003, [Commons record](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg), CC BY 3.0. DNase I crystals: Alex McPherson, University of California, Irvine, [NIGMS image 2410](https://nigms.nih.gov/image-gallery/2410); [gallery license](https://www.nigms.nih.gov/image-gallery/list?page=17) CC BY-NC-SA 3.0. Commons tags the image as public domain, but federal authorship is not established. | Course slide use; crop or other image changes are not documented. |
 | 22B 21-32 | Hanging-drop, PEG, and crystallization diagrams are original BIOL 301 art by Neil Voss. Evidence: McPherson and Gavira (2014), [IUCr article](https://journals.iucr.org/f/issues/2014/01/00/en5545/); Muschol and Rosenberger (1997), [Biophysical Journal](https://doi.org/10.1016/S0006-3495(97)78785-2). No third-party figure is copied. | Newly drawn course diagrams; no external image license applies. The MiraLAX bottle is unbranded illustrative course art, not a product image or endorsement. |
 | 22B 34 | Original BIOL 301 conceptual illustration. | Replaces a portrait with unverified reuse terms; original creator is not recorded. |
-| 22B 35-40 | Great Salt Lake: NASA ISS040-E-043230 (2014), via [USGS](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain. Dead Sea four-image group: UN-derived map (public domain), Eric Gaba / NordNordWest relief map (CC BY-SA 3.0), Juandev shore image (CC BY-SA 3.0), Jan Helebrant shore-crystal image (CC0 1.0); [individual source records](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), [relief](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), [shore](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), [crystals](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_(52794304148).jpg). Yellowstone spring: Supercarwaar, [Commons](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0. Yellowstone aerial: Jim Peaco / NPS, [Commons](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain. Vent: W. R. Normark and Dudley Foster / USGS, [Commons](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain. Chernobyl: Jesse Allen / NASA Earth Observatory, [Commons](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain. D. radiodurans culture micrograph: Michael Daly laboratory / USU / DOE, [Commons](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain. | 22B 36-40 reuse the documented 08B field assets: the Great Salt Lake image was resized; the Dead Sea and Yellowstone, vent, and radiation-context files were reused unchanged. The 08B source records give the individual creators, licenses, and source URLs. Vent is habitat context, not a Thermus image; Chernobyl is satellite context, not the source of the micrograph. |
+| 22B 35-40 | Great Salt Lake: NASA ISS040-E-043230 (2014), via [USGS](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain. Dead Sea four-image group: UN-derived map (public domain), Eric Gaba / NordNordWest relief map (CC BY-SA 3.0), Juandev shore image (CC BY-SA 3.0), Jan Helebrant shore-crystal image (CC0 1.0); [individual source records](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), [relief](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), [shore](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), [crystals](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_(52794304148).jpg). Yellowstone spring: Supercarwaar, [Commons](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0. Yellowstone aerial: Jim Peaco / NPS, [Commons](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain. Vent: W. R. Normark and Dudley Foster / USGS, [Commons](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain. Chernobyl: Jesse Allen / NASA Earth Observatory, [Commons](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain. Micrograph: Floc'h et al., Figure 1a, CC BY 4.0; see replacement note below. | 22B 36-40 reuse documented 08B assets. Vent is habitat context, not a Thermus image; Chernobyl is satellite context, not the source of the micrograph. |
 | 22B 42-52 | Original BIOL 301 diagrams on 42-45, 47, 50-52. Slide 46 diffraction photo: Del45, [Commons record](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png), public-domain dedication. Slide 49 density image: Bassophile, [Commons record](https://commons.wikimedia.org/wiki/File:Example_of_electron_density_map.png), CC BY 2.5 (also offered under CC BY-SA 3.0 and GFDL 1.2+). | Original diagrams replace legacy course art. Slides 46 and 49 use their sourced images unchanged. Slide 49 retains its 1-sigma contour, 2.7 A resolution, and residue context. Slides 50-51 are conceptual comparisons, not measured data. |
 | 22B 53 | John Kendrew with myoglobin model: MRC Laboratory of Molecular Biology, photographer and capture date not stated; [Commons record](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5. | Used as the source photograph; no image edit recorded. Commons upload date is not the capture date. |
 | 22B 54-55 | Goodsell / RCSB PDB 101, [myoglobin](https://pdb101.rcsb.org/motm/001), coordinates [PDB 1MBN](https://www.rcsb.org/structure/1MBN) and [PDB 1PMB](https://www.rcsb.org/structure/1PMB); [hemoglobin](https://pdb101.rcsb.org/motm/41), coordinates [PDB 2DHB](https://www.rcsb.org/structure/2DHB). Goodsell illustrations CC BY 4.0. | Myoglobin JPEG converted to WebP without crop. Hemoglobin GIF first frame converted to WebP; source GIF retained. The Goodsell artwork is CC BY 4.0; PDB coordinates are CC0 1.0. These are later coordinate-based models, not Kendrew's original physical model. |
@@ -82,8 +82,12 @@ Section 15.5, "Ribosomes and Protein Synthesis," supports the small subunit's mR
 the large subunit's peptide-bond role, and the cited 30S/50S and 40S/60S examples. It supports
 these structure-function claims, not every ribosome count or organism-specific detail in the
 deck. The five-minute "Ribosome Snapshot" asks students to match labeled small and large
-subunits to their roles: 2 minutes individual evidence, 2 minutes partner comparison, and 1
-minute revision. Adjacent feedback resolves the match; it does not preview the stages taught in
+subunits to their roles: 2 minutes individual evidence, 2 minutes partner comparison or solo
+checking, and 1 minute revision. The former `subunit22-landmarks.drawn.svg` placement is retired:
+its fine labels were unreadable on the PDF. The replacement reuses course 1FJG and 1FFK molecular
+views, with editable labels and concise functional clues, from a bacterium and an archaeon;
+they are not a matched-scale pair. The clues summarize established functions, not observations
+from these views. Adjacent feedback resolves the match and limits shape inference; it does not preview the stages taught in
 22C. No BPQ material was used. The standalone transfer item is 22B, "Route a secreted protein," in
 the linked Unit 3 practice.
 
@@ -110,12 +114,12 @@ small subunit's mRNA-binding role.
 
 ## [lect22c-translation_4-stages.djot](lect22c-translation_4-stages.djot)
 
-The editable protein-accuracy table on slide 41 replaces the retained source image with the
-same rounded values from Table 39.4, *Biochemistry: A Short Course*, second edition (W. H.
-Freeman, 2013). The source's 0.000 at an insertion error rate of 10^-2 and 1,000 residues is
-shown as <0.001 so rounding does not imply a zero probability. Slide 42 works the 10^-4
-comparison from 0.990 at 100 residues to 0.905 at 1,000 residues; the replacement makes the
-probability comparison editable and gives students a prompt and worked interpretation.
+The earlier editable accuracy table reproduced rounded values from Table 39.4, *Biochemistry:
+A Short Course*, second edition (W. H. Freeman, 2013). It is retired. The new native exercise
+independently selects an illustrative per-residue error probability of 0.002 and lengths of 200
+and 600, then calculates (1 - p)^n as approximately 0.670 and 0.301. The prompt precedes its
+feedback and makes the constant-rate and independence assumptions explicit. These are model
+inputs, not measured error rates; the result does not measure speed.
 
 Section 15.5 supports initiation, A/P/E-site movement, peptide-bond formation, stop-codon
 recognition, release-factor action, hydrolysis, and subunit dissociation. The reading does not
@@ -259,3 +263,33 @@ Each script takes `input_dir output_dir`. `make_figure.py` reads the diffraction
 `22b-1ffk-measured-reflections.webp` from its input directory and writes the combined SVG. The
 article images are extracted separately; the method and page numbers are recorded in the artwork
 integration notes above and `_temp/recording/ribohistory/report.md`.
+
+### Radiation-tolerance micrograph
+
+22B's radiation slide and 08B slide 28 use `deinococcus-floch-fig1a.jpg`, the 638 x 637 px
+image object extracted without resampling from page 3 of Floc'h, Lacroix, Servant, Wong, Kleman,
+Bourgeois and Timmins, "Cell morphology and nucleoid dynamics in dividing *Deinococcus
+radiodurans*," *Nature Communications* 10, 3815 (2019), [Figure 1a and article](https://doi.org/10.1038/s41467-019-11725-5). The paper's open-access statement grants
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and says third-party material has a
+separate credit line; Figure 1 has no such credit. Source: [published PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707255/pdf/), page 3; license on final page. The extracted image is a single panel, not the whole figure: numbers printed over the image as separate PDF text objects are omitted. The original asterisks mark paired cells with asynchronous division stages. The 2 µm bar remains intact and is identified in slide text. This fluorescence image shows live cells with Nile Red-stained membranes. It does not show microbes collected at Chernobyl. The retired USU/DOE Commons image remains in the asset folder; its public-domain assertion is unsupported. Detailed review: `_temp/recording/openfix/deinococcus/report.md`.
+
+### December 2026 fit repair: 22B
+
+The Ribosome Snapshot uses the same 1FJG and 1FFK course renders as two image-only objects, side by side in the left panel; native text identifies their organisms and subunits. The repair-a-claim task, five-minute response sequence, and separate reasoning check remain. The radiation slide uses `image-comparison` to keep the NASA and Floc'h images in separate upper slots and their editable context and scale statements in lower slots. No image was changed. Projected legibility and fit await assembled export review.
+
+### December 2026: 22B optional crystal-packing story
+
+The optional extension now asks students to predict which arrangement gives sharp diffraction
+spots, then connects ordered repetition to reinforcement at particular angles. The later clear
+versus cloudy and evaporation comparisons distinguish appearance and concentration from proof
+of lattice formation; the contact row is a one-dimensional schematic. The final lysozyme image
+is the same public-domain-dedicated Del45 image used earlier in the deck. Course diagrams are
+original BIOL 301 artwork; the retired diagrams remain in their asset directory. McPherson and
+Gavira (2014), [Introduction to protein crystallization](https://journals.iucr.org/f/issues/2014/01/00/en5545/),
+is the existing conceptual source. Actual spot quality depends on crystal order and measurement;
+spots are not direct photographs of atoms, and their intensities alone omit phase information.
+
+The opening asks for a written prediction before the next page supplies feedback. As a design
+choice for this self-study extension, that sequence adapts Barkley and Major, *Interactive
+Lecturing* (2018), "Linked Lecturettes," step 3, which suggests a question or quick write between
+short explanatory segments. Projected fit and export behavior require assembled-deck review.

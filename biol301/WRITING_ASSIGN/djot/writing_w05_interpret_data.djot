@@ -39,21 +39,17 @@ Open the W5 worksheet on Blackboard. Keep your W4 cartoon and annotated figure b
 Use one worksheet per figure or table. If two experiments share a figure, list both questions
 in item 3 and both comparisons in item 4.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Step 1: Items 1-3, Title and Question
 
-@left
+@body
 
 Write the *figure or table number* first.
 
 1. *Official title.* Copy the title from the caption.
 2. *Decoded title.* Now say it in regular language. What did they compare or measure?
 3. *Specific hypothesis or question.* Use what you wrote in W4 for this experiment.
-
-@right
-
-![Worksheet heading and fields for the figure or table number, official title, decoded title, and specific hypothesis or question.](assets/source_w5/w5_hoskins_items_1_to_3.png)
 
 @citation
 
@@ -72,15 +68,11 @@ paper. The Huang figure later in class is only a shared practice figure.
 
 ## Use 4a for a descriptive comparison. Use 4b for an experimental test.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Item 4a: Descriptive Studies
 
-@left
-
-![Item 4a of the worksheet, with three lines for pairs of panels or columns and what each comparison tells us.](assets/source_w5/w5_hoskins_item_4a.png)
-
-@right
+@body
 
 Use 4a when the authors compare observations from existing groups or conditions.
 
@@ -103,14 +95,14 @@ does not contain one, they leave 4a blank and use 4b for the experimental test.
 
 @body
 
-Huang and colleagues stained cells in 21-day-old organoids. Here are two markers from Figure 1d.
+Huang and colleagues stained cells in 21-day-old organoids from donor 6. Here are two markers from Figure 1d.
 
 | Marker | Cells staining positive (mean &plusmn; s.d.) |
 | --- | --- |
 | C-peptide (CPPT) | 65.4 &plusmn; 5.2% |
 | Somatostatin (SST) | 6.1 &plusmn; 2.7% |
 
-Read the Figure 1 legend. What does `CPPT+` mean? Compare CPPT+ and SST+.
+The authors counted 33 organoids for CPPT and 6 for SST. Read the Figure 1 legend. What does `CPPT+` mean? Compare CPPT+ and SST+.
 
 => appear
 
@@ -144,11 +136,11 @@ Write one line from the worksheet.
 Students can use several 4a lines when the figure contains several observations worth
 comparing. Ask what the comparison tells them and what it cannot establish about cause.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Item 4b: Find the Controls
 
-@left
+@body
 
 Use 4b when the authors change a condition to test its effect.
 
@@ -156,23 +148,15 @@ Use 4b when the authors change a condition to test its effect.
 - Put your finger on it. Which panel, lane, bar, or column is it?
 - If you see several controls, say what each one helps you check.
 
-@right
-
-![First page of item 4b, asking for the controls and where their data appear.](assets/source_w5/w5_hoskins_item_4b_controls.png)
-
 @citation
 
 Hoskins, Stevens, and Nehm (2007), Figure S1, item 4b, first page.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Item 4b: Make the Comparison
 
-@left
-
-![Continuation of item 4b, asking for the experimental groups, their locations, the needed comparisons, and what the comparisons show.](assets/source_w5/w5_hoskins_item_4b_comparisons.png)
-
-@right
+@body
 
 - Name the experimental groups and where their data appear.
 - For each test, write which control you would compare with which experimental group.
@@ -187,55 +171,42 @@ Hoskins, Stevens, and Nehm (2007), Figure S1, item 4b, second page.
 Read the sentence stem with a specific pair: "Compare the controls in ___ with the experimentals
 in ___ to find out ___." Then point to "When we do this, we learn that" for the finding.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Worked Example 4b: Huang et al.
 
-@left
+@body
 
-![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
+Open Figure 2a and find the time-course graph for donor 6. At day 10, which two bars
+would you compare? What does that comparison test?
 
-@right
-
-At day 10, which two bars would you compare? What does that comparison test?
-
-Before answering, find the caption phrase *glucose-stimulated insulin secretion* and the Methods
-phrase *static glucose-stimulated insulin secretion assay*. What did the authors actually measure?
+Find the caption and the Methods section on the insulin secretion assay. What was measured?
+Write your comparison, then explain it to a partner before the next slide.
 
 @citation
 
-Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
+Huang et al. (2023), Figure 2a. [Open Figure 2 and its legend.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
 
 @speaker-notes
 
-Give pairs time to locate both phrases before discussing the bars. Students should point to the
-paired day-10 bars, state each glucose concentration, and translate the y-axis units into a
-measurement of insulin release per 1,000 cells per hour.
+Give pairs time to locate the figure and Methods. Students should point to the paired day-10
+bars, state each glucose concentration, and translate the y-axis units into insulin release per
+1,000 cells per hour.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # 4b Worked Answer: Day 10
 
-@left
+@body
 
-Compare insulin release at 3.3 mM glucose with insulin release at 16.7 mM glucose on day 10.
+Compare insulin release at 3.3 mM and 16.7 mM glucose on day 10. The higher-glucose group
+released more insulin. This comparison tests the response to glucose at that time.
 
-This tests whether the organoids released more insulin under higher glucose at that time.
-
-@right
-
-![Figure 2a time course from Huang et al. Blue dots and left bars show 3.3 mM glucose. Red dots and right bars show 16.7 mM glucose.](assets/huang_figure_2a_time_course.jpg)
+The figure alone does not identify the molecular change that produced the response.
 
 @citation
 
-Huang et al. (2023), Figure 2a. [Open the full article.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
-
-@speaker-notes
-
-The assay measures insulin release after glucose exposure. The higher-glucose bars are greater
-at day 10. Ask students to keep the conclusion tied to that comparison, then return them to
-their own W2-approved paper. The figure alone does not identify the molecular change that
-produced it.
+Huang et al. (2023), Figure 2a. [Return to Figure 2 and its legend.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913/#F2)
 
 === layout: section
 
@@ -309,31 +280,29 @@ controls, ask what new question the experiment will answer.
 
 [*Step 4.*]{color=#003FFF} Read item 6. Which question would you actually like to test in W6?
 
-=== layout: big-image
+=== layout: one-panel
 hidden: true
 
-@image
+# Worksheet Review: Items 1-4
 
-![First page of the original CREATE analysis template, with fields for items 1-3, all of 4a, and the first part of 4b.](assets/source_w5/w5_hoskins_template-1.png)
+@body
 
-@caption
-
-CREATE Analysis Template, first page
+Identify the figure and its question (1-3). Choose a descriptive comparison (4a) or an
+experimental comparison (4b), and locate the groups being compared.
 
 @citation
 
 Hoskins, Stevens, and Nehm (2007), Figure S1, first worksheet page.
 
-=== layout: big-image
+=== layout: one-panel
 hidden: true
 
-@image
+# Worksheet Review: Items 4-6
 
-![Second page of the original CREATE analysis template, with the rest of item 4b and fields for items 5 and 6.](assets/source_w5/w5_hoskins_template-2.png)
+@body
 
-@caption
-
-CREATE Analysis Template, second page
+For an experimental comparison, explain what the comparison shows (4b). Summarize the finding
+(5), then record a concern or question (6).
 
 @citation
 

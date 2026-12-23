@@ -2,6 +2,26 @@
 
 ### Additions and New Features
 
+- Separate local production notes from public course credit text.
+- Tighten 20B's matched-year USDA comparison, 20C's historical calculation, and W7's
+  concentration reasoning.
+- Check all 99 BIOL 301 ODP/PDF pairs, capacity, and links; refresh the teaching guide.
+
+- Add Paper snapshot to BIOL 301 W2 paper screening and record its planned instructor use.
+- Replace writing-series student examples and proprietary figures with native journal byline puzzles,
+  original course diagrams, and graph-reading practice.
+- Extend `devel/figure_credits.py` to cover ten numbered writing decks alongside academic decks.
+- Clarify the Photo 51 timeline and Franklin and Gosling's roles; add Floc'h et al.'s
+  *D. radiodurans* micrograph, and repair the 05C sugar comparison and 21C tRNA diagrams.
+- Revise 23E matched treatment contrasts to distinguish the observed differences from evidence of
+  treatment causation.
+
+- Add component-level `biol301/artwork_evidence.tsv` records connecting reused figures to original
+  artwork, public-domain status, and Creative Commons license evidence.
+- Revise three BIOL 301 student/instructor practice pairs and the reading map, with four printable
+  companions for course use.
+- Refine BIOL 301's 04D bilayer chemistry and 07B cytoskeleton figures, and share a 13B/14C
+  thylakoid diagram that distinguishes lumen from stroma.
 - The first pass refreshed 63 academic and 26 intro/announcement source decks with ODP/PDF pairs.
   The first-pass academic set had 3,623 slides, including 3,617 visible slides.
 - Coordinate the 63 academic BIOL 301 decks across 25 academic dates as one Open Lecture Content
@@ -40,6 +60,7 @@
 
 ### Fixes and Maintenance
 
+- Stop credit refresh when obsolete generated deck reports remain in the destination.
 - Make all 11 molecule drawings visible in 11C matching sets.
   Letter each drawing at projection size across three matching pages, followed by three
   corresponding keys, instead of relying on alt text for identification.
@@ -57,7 +78,7 @@
   Show acetyl groups only after acetylation. Credit the separate Goodsell nucleosome in 18D
   and 24C and correct the 22D hemoglobin artwork to OpenStax Figure 3.26.
   Group the first-pass set of 1,600 distinct academic images for
-  [recording review](../biol301/SPRING_2027_INVENTORY.md#recording-review).
+  [Open Lecture Content](../biol301/SPRING_2027_INVENTORY.md#open-lecture-content).
 
 - Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.
 
@@ -75,7 +96,7 @@
 
 - Build and verify all 99 BIOL 301 slide decks.
   At this checkpoint, native lint covered 3,340 ODP slides and 41 hidden slides across 99 decks.
-  the 198 ODP/PDF files include 3,299 PDF pages and ten writing decks. Fit advisories across
+  The 198 ODP/PDF files include 3,299 PDF pages and ten writing decks. Fit advisories across
   three layouts were nonblocking.
 - Connect 05C's base-pair and backbone schema, and label 18D graph axes with units.
   Add the initial slide reflow for these changes.

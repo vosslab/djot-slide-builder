@@ -62,22 +62,13 @@ Point to the center of a projection, then trace its membrane from base to tip an
 
 OpenStax, _Biology 2e_, section 4.5.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Cytoskeleton
 
-@left
+@body
 
-{table-style=standard column-widths="1.8,3.2"}
-| Fiber | Build and role |
-| --- | --- |
-| Actin | Two strands; 7 nm; resists tension |
-| IF | Rope; 8-12 nm; durable support; anchors organelles |
-| Microtubule | 25 nm; resists compression; moves cargo and chromosomes |
-
-@right
-
-![Course schematic shows fibers supporting cell shape and positioning organelles](assets/lect07b-cells_4-cytoskeleton/cytoskeletal_support.drawn.svg)
+![Simplified comparison: two-stranded actin filaments resist tension, rope-like intermediate filaments support and anchor organelles, and hollow microtubules resist compression and guide cargo](assets/lect07b-cells_4-cytoskeleton/filament-comparison.drawn.svg)
 
 === layout: one-panel
 
@@ -193,7 +184,7 @@ ImageJ example image via Wikimedia Commons; U.S. federal public domain.
 === layout: one-panel
 @body
 
-![Course schematic compares the structures and approximate diameters of actin filaments, intermediate filaments, and microtubules](assets/lect07b-cells_4-cytoskeleton/cytoskeleton.drawn.svg)
+![Simplified comparison of cytoskeletal filament structures, approximate diameters, and roles](assets/lect07b-cells_4-cytoskeleton/filament-comparison.drawn.svg)
 
 === layout: section
 
