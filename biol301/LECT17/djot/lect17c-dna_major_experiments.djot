@@ -40,8 +40,8 @@ Invite students to keep asking what was changed, what was measured, and which co
 
 @body
 
-- Friedrich Miescher discovered [nucleic acid]{underline=true} - originally called nuclein - in 1869. _He had no idea what it was._
-- Early in the 20th century, the identification of the molecules of inheritance loomed as a major challenge to biologists
+- Friedrich Miescher discovered [nucleic acid]{underline=true}, originally called nuclein, in 1869. _He had no idea what it was._
+- In the early 20th century, identifying the molecules of inheritance was a major challenge for biologists.
 
 === layout: one-panel
 
@@ -49,9 +49,13 @@ Invite students to keep asking what was changed, what was measured, and which co
 
 @body
 
-- When T. H. Morgan&#8217;s group showed that genes are located on chromosomes, the two components of chromosomes&#8212;DNA and protein&#8212;became candidates for the genetic material
-  - The key factor in determining the genetic material was choosing appropriate experimental organisms
-- The role of DNA in heredity was first discovered by studying bacteria and the viruses that infect them
+- After T. H. Morgan&#8217;s group showed that genes are located on chromosomes, the two chromosome components, DNA and protein, became candidates for the genetic material.
+- Scientists tested those candidates in bacteria and the viruses that infect them.
+- Name the two candidates. What observation could show which one carries inherited information?
+
+@speaker-notes
+
+Expected answer: DNA and protein. A result linking inheritance to one candidate rather than the other could distinguish them. This is a historical inference about the question scientists faced, not a claim that this slide's researchers had already resolved it.
 
 === layout: one-panel
 
@@ -59,8 +63,8 @@ Invite students to keep asking what was changed, what was measured, and which co
 
 @body
 
-- Until the 1940s, the great heterogeneity and specificity of function of proteins seemed to indicate that [*proteins were the genetic material*]{underline=true}
-  - However, this was not consistent with experiments with microorganisms, like bacteria and viruses.
+- Before the 1940s, proteins&#8217; great variety and specific functions seemed to suggest that [*proteins were the genetic material*]{underline=true}.
+  - But experiments with microorganisms, including bacteria and viruses, did not support this idea.
 
 === layout: section
 
@@ -72,11 +76,9 @@ Invite students to keep asking what was changed, what was measured, and which co
 
 @body
 
-- The discovery of the genetic role of DNA began with research by Griffith in 1928.
-- He studied _Streptococcus pneumoniae_, a bacterium that causes pneumonia in mammals. It exists in two strains\:
-  - [*R-strain*]{underline=true}*,* a harmless strain.
-  - [*S-strain*]{underline=true}*,* a pathogenic strain.
-- In an experiment Griffith mixed [*heat-killed*]{underline=true} [S-strain]{underline=true} with [live R-strain]{underline=true} bacteria and injected this into a mouse.
+- Griffith&#8217;s research in 1928 began the discovery of DNA&#8217;s genetic role.
+- He studied _Streptococcus pneumoniae_, which has harmless R and pathogenic S strains.
+- Griffith mixed heat-killed S bacteria with live R bacteria and injected the mixture into a mouse.
 
 === layout: big-image
 
@@ -158,11 +160,15 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- R-strain, a harmless strain.
-- S-strain, a pathogenic strain.
-- Heat-killed S-strain, a harmless effect.
-- Mixed heat-killed S-strain with live R-strain bacteria and injected this into a mouse.
-  - The mouse died and he recovered the pathogenic strain from the mouse&#8217;s blood.
+{table-style=standard}
+| Material given | Outcome |
+| --- | --- |
+| Live R bacteria | Harmless |
+| Live S bacteria | Pathogenic |
+| Heat-killed S bacteria | No disease |
+| Heat-killed S + live R | Mouse died; pathogenic S recovered |
+
+- Which result needs an explanation?
 
 === layout: one-panel
 
@@ -170,10 +176,9 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- Some living harmless cells became pathogenic
-- Griffith called this phenomenon [*transformation*]{underline=true} though the mechanism was unclear.
-  - It is now known this process involves DNA.
-  - _Transformation is now defined as a change in genotype and phenotype due to assimilation of foreign DNA._
+- Some living, harmless cells became pathogenic.
+- Griffith called this change [*transformation*]{underline=true}; its mechanism was unclear.
+- Transformation changes genotype and phenotype when cells assimilate foreign DNA.
 
 === layout: one-panel
 
@@ -181,13 +186,13 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- The researchers compared cell extracts after different candidate molecules were selectively destroyed.
+- The researchers compared cell extracts after selectively destroying each candidate molecule.
 - Extracts still transformed harmless R cells after protein or RNA was destroyed.
-- When DNA was destroyed, the extract no longer transformed the cells.
+- Destroying DNA stopped the extract from transforming the cells.
 
 @speaker-notes
 
-Present the comparison outcomes only. Ask students to decide which candidate best explains the transformation before advancing to the original slide that states the historical conclusion.
+Present the comparison outcomes only. Ask students which candidate best explains transformation, then advance to the original slide with the historical conclusion.
 
 === layout: one-panel
 
@@ -195,13 +200,13 @@ Present the comparison outcomes only. Ask students to decide which candidate bes
 
 @body
 
-- *Work alone - 45 seconds.* On paper, complete this claim: "The active transforming material was most likely ___ because ___."
-- Commit to one molecule and cite the comparison that matters. A guess without a comparison cannot distinguish the candidates.
-- *Then compare - 45 seconds.* Tell a partner which control rules out your strongest alternative, or revise your claim alone.
+- *Work alone - 45 seconds.* Complete this claim on paper: "The active transforming material was most likely ___ because ___."
+- Choose DNA, protein, or RNA. Cite the comparison that supports your choice.
+- *Then compare - 45 seconds.* Name the control that rules out your strongest alternative, or revise your claim.
 
 @speaker-notes
 
-Expected response: DNA. Students should cite loss of transformation after DNA was destroyed, while protein- or RNA-destroyed extracts still transform. Emphasize that the change after one targeted removal links DNA to the activity more directly than the starting mixture alone. This is evidence interpretation, not a laboratory protocol.
+Expected response: DNA. Students should cite the loss of transformation after DNA was destroyed, while extracts with protein or RNA destroyed still transform cells. Emphasize that the change after one targeted removal links DNA to the activity more directly than the starting mixture alone. This is evidence interpretation, not a laboratory protocol.
 
 === layout: one-panel
 
@@ -209,13 +214,19 @@ Expected response: DNA. Students should cite loss of transformation after DNA wa
 
 @body
 
-- *Conclusion:* DNA was the transforming principle in this system.
-- The DNA-destroyed extract is the decisive comparison: it no longer transformed R cells. Protein- and RNA-destroyed extracts still did.
-- *Common error:* "The mixture transformed the cells, so every molecule in it could be responsible." The targeted comparisons show which candidate's removal changes the outcome.
+*Conclusion:* DNA was the transforming principle in this system.
+
+{table-style=standard}
+| Destroyed molecule | Transformation |
+| --- | --- |
+| Protein or RNA | Continued |
+| DNA | Stopped |
+
+- The starting mixture alone cannot identify the cause. The targeted comparisons do.
 
 @speaker-notes
 
-Ask one pair to name its comparison before showing this feedback. Clarify that this experiment strongly supported DNA as the transforming material; the later phage experiment tests the conclusion in a different system.
+Ask a pair to name its comparison before showing this feedback. This experiment strongly supported DNA as the transforming material. The later phage experiment tests the conclusion in a different system.
 
 === layout: one-panel
 
@@ -223,10 +234,9 @@ Ask one pair to name its comparison before showing this feedback. Clarify that t
 
 @body
 
-- For the next 16 years (!) scientists tried to identify the transforming substance.
-- Finally in 1944, Avery, McCarty and MacLeod announced that the transforming substance was DNA.
-  - Their conclusion was based on experimental evidence that only DNA worked in transforming harmless bacteria into pathogenic bacteria
-- Yet there were some doubters&#8230;
+- Scientists pursued the transforming substance for 16 years.
+- In 1944, Avery, MacLeod, and McCarty reported DNA as the transforming substance.
+- Some scientists still doubted the conclusion&#8230;
 
 === layout: one-panel
 
@@ -234,8 +244,8 @@ Ask one pair to name its comparison before showing this feedback. Clarify that t
 
 @body
 
-- In part, this reflected a belief that the genes of bacteria could not be similar in composition and function to those of more complex organisms.
-- Furthermore, it seemed unlikely that a material as seemingly simplistic as DNA would hold the information for diverse and numerous polypeptides.
+- Some doubted that bacterial genes resembled genes in more complex organisms.
+- DNA also seemed too simple to encode many kinds of polypeptides.
 
 === layout: section
 
@@ -247,10 +257,9 @@ Ask one pair to name its comparison before showing this feedback. Clarify that t
 
 @body
 
-- Further evidence that DNA was the genetic material was derived from studies that tracked the infection of bacteria by viruses.
-  - Viruses consist of a DNA (sometimes RNA) enclosed by a protective coat of protein.
-- To replicate, a virus infects a host cell and takes over the cell&#8217;s metabolic machinery.
-  - Viruses that specifically attack bacteria are called bacteriophages or just phages.
+- Hershey and Chase tracked the material that enters bacteria during phage infection.
+- A phage has DNA (or sometimes RNA) inside a protein coat.
+- Phages infect bacteria and use the host cell to replicate.
 
 === layout: one-panel
 
@@ -285,12 +294,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- How does it work?
-- Radioactive isotopes can be easily measured
-- Put isotopes in macromolecules
-- One can detect the location of the radioactive macromolecules
-  - Like if it is in the supernatant or the flow through in a centrifuge experiment
-  - Or the location within a gel
+- Radioactive isotopes make tagged molecules detectable.
+- Tracking a label shows where its tagged molecule goes.
+- Which element could distinguish DNA from protein?
 
 === layout: one-panel
 
@@ -298,9 +304,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- If you wanted to differentiate between DNA and protein, [*which elements*]{underline=true} in the periodic table would you choose to be radioactive isotopes?
-  - For example, carbon is not a good choice because carbon is found in both DNA and protein.
-  - Which element is common in proteins, but not found in DNA? Common in DNA, but not usually in protein?
+- Which radioactive isotope could distinguish DNA from protein?
+- Carbon is in both molecules, so it cannot distinguish them.
+- Name an element common in proteins but absent from DNA, and one common in DNA but not usually protein.
 
 === layout: one-panel
 
@@ -308,21 +314,22 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- Using radioactive isotopes
-  - radioactive sulfur-35 for protein
-  - radioactive phosphorus-32 for DNA
-- We can track the location of the macromolecules through the replication process
-- We can mix the phage and bacteria let them infect and then separate them again.
-  - see if either the DNA or protein stay with the bacteria
+{table-style=standard}
+| Isotope label | Tagged molecule |
+| --- | --- |
+| Sulfur-35 | Protein |
+| Phosphorus-32 | DNA |
+
+- Predict which label should be found with bacterial cells if DNA carries the information.
 
 === layout: one-panel
 # *Hershey and Chase*
 
 @body
 
-- In 1952, Hershey and Chase performed experiments showing that DNA is the genetic material of a phage known as T2
-  - To determine the source of genetic material in the phage, they designed an experiment showing that only one of the two components of T2 (DNA or protein) enters an E. coli cell during infection
-- They concluded that the injected DNA of the phage provides the genetic information
+- In 1952, Hershey and Chase tracked DNA and protein during T2 phage infection of _E. coli_.
+- DNA entered bacterial cells; protein stayed with phage material.
+- They concluded that injected DNA carries the genetic information.
 
 === layout: big-image
 
@@ -376,14 +383,13 @@ Follow the source diagram in order: labeled phage, infection, separation, then l
 
 @body
 
-- If ^35^S were inside cells instead of ^32^P, what would the evidence support?
-- *Work alone - 30 seconds.* On paper, write a one-sentence conclusion and name the label that supports it.
-- Commit before advancing so the hypothetical result is compared with the actual evidence, not confused with it.
-- *Then compare - 30 seconds.* Tell a partner how the changed label location changes the inference, or revise your sentence alone.
+- *Work alone - 30 seconds.* If ^35^S were inside cells instead of ^32^P, what would the evidence support?
+- Write a one-sentence conclusion and name the supporting label. Commit before advancing.
+- *Then compare - 30 seconds.* Explain how the changed label location changes your inference, or revise it.
 
 @speaker-notes
 
-Original answer: protein could have been concluded to function as the genetic material if the protein label, ^35^S, were found inside cells instead. Let students commit before advancing to the adjacent feedback slide.
+Original answer: protein could have been concluded to function as the genetic material if the protein label, ^35^S, were found inside cells instead. Let students commit before advancing to the feedback slide.
 
 === layout: one-panel
 
@@ -391,13 +397,17 @@ Original answer: protein could have been concluded to function as the genetic ma
 
 @body
 
-- If ^35^S, the protein label, were found inside the bacterial cells, the result would support protein as the genetic material in the phage.
-- In the observed result, ^32^P is associated with bacterial cells and ^35^S stays with phage material. This supports DNA as the genetic material.
-- A label shows where its tagged component went; the conclusion depends on the label's specificity and the comparison between the two batches.
+{table-style=standard}
+| Result | Inference |
+| --- | --- |
+| ^35^S protein label inside cells | Supports protein as genetic material |
+| Observed: ^32^P with cells; ^35^S with phage material | Supports DNA as genetic material |
+
+- A label tracks its tagged component. The inference depends on label specificity and comparison.
 
 @speaker-notes
 
-Reinforce the conditional: the hypothetical sulfur result would reverse the inference. Then return to the actual result and name both the tracked component and the cell-associated fraction.
+Reinforce the conditional: the hypothetical sulfur result would reverse the inference. Then return to the observed result and name the tracked component and the fraction associated with bacterial cells.
 
 === layout: section
 
@@ -409,10 +419,14 @@ Reinforce the conditional: the hypothetical sulfur result would reverse the infe
 
 @body
 
-- Griffith showed that material from heat-killed pathogenic S bacteria could change live harmless R bacteria; the recovered bacteria were pathogenic S.
-- Avery, MacLeod, and McCarty linked transformation to DNA because destroying DNA removed transforming activity.
-- Hershey and Chase found DNA-associated ^32^P with bacterial cells and protein-associated ^35^S with phage material.
-- Each experiment connects a candidate material to an observed change or location; comparisons make the evidence interpretable.
+{table-style=standard}
+| Experiment | Evidence | Inference |
+| --- | --- | --- |
+| Griffith | Pathogenic S recovered after heat-killed S + live R | Transformation occurred |
+| Avery et al. | Destroying DNA stopped transformation | DNA was the transforming material |
+| Hershey and Chase | ^32^P with cells; ^35^S with phage material | DNA carried phage information |
+
+- Comparisons connect each candidate to an observed change or location.
 
 === layout: bookend
 
@@ -421,8 +435,8 @@ Reinforce the conditional: the hypothetical sulfur result would reverse the infe
 @body
 
 - DNA can carry heritable information.
-- Transformation changed the bacterial strain's inherited and observable traits.
-- Controls and candidate-specific labels let scientists distinguish explanations from evidence.
+- Transformation changed bacterial genotype and phenotype.
+- Controls and labels helped separate evidence from competing explanations.
 
 === layout: theend
 

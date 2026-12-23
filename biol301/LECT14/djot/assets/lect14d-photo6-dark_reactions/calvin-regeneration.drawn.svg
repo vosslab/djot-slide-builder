@@ -3,13 +3,13 @@
   <desc id="desc">Five retained three-carbon G3P molecules contain fifteen carbons. They are regrouped into three five-carbon RuBP molecules using three ATP, which become three ADP.</desc>
   <rect width="900" height="900" fill="#ffffff"/>
   <text x="48" y="68" fill="#15354b" font-family="Arial, sans-serif" font-size="34" font-weight="700">RuBP REGENERATION</text>
-  <text x="50" y="108" fill="#486173" font-family="Arial, sans-serif" font-size="22">THREE TURNS · 15 CARBONS RETAINED</text>
+  <text x="50" y="108" fill="#486173" font-family="Arial, sans-serif" font-size="22">THREE TURNS &#183; 15 CARBONS RETAINED</text>
   <rect x="40" y="139" width="820" height="111" rx="18" fill="#fff4e7" stroke="#d67a24" stroke-width="3"/>
-  <text x="450" y="207" text-anchor="middle" fill="#15354b" font-family="Arial, sans-serif" font-size="30" font-weight="700">3 ATP → 3 ADP</text>
+  <text x="450" y="207" text-anchor="middle" fill="#15354b" font-family="Arial, sans-serif" font-size="30" font-weight="700">3 ATP &#8594; 3 ADP</text>
   <text x="82" y="306" fill="#15354b" font-family="Arial, sans-serif" font-size="25" font-weight="700">5 G3P</text>
-  <text x="82" y="338" fill="#486173" font-family="Arial, sans-serif" font-size="19">3 C each · 15 C total</text>
+  <text x="82" y="338" fill="#486173" font-family="Arial, sans-serif" font-size="19">3 C each &#183; 15 C total</text>
   <text x="662" y="306" fill="#15354b" font-family="Arial, sans-serif" font-size="25" font-weight="700">3 RuBP</text>
-  <text x="662" y="338" fill="#486173" font-family="Arial, sans-serif" font-size="19">5 C each · 15 C total</text>
+  <text x="662" y="338" fill="#486173" font-family="Arial, sans-serif" font-size="19">5 C each &#183; 15 C total</text>
   <path d="M350 536 L548 536 M518 511 L551 536 L518 561" fill="none" stroke="#15354b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="#246b8a">
     <circle cx="104" cy="391" r="11"/><circle cx="134" cy="391" r="11"/><circle cx="164" cy="391" r="11"/>
@@ -21,8 +21,8 @@
     <circle cx="694" cy="503" r="11"/><circle cx="724" cy="503" r="11"/><circle cx="754" cy="503" r="11"/><circle cx="784" cy="503" r="11"/><circle cx="814" cy="503" r="11"/>
     <circle cx="694" cy="587" r="11"/><circle cx="724" cy="587" r="11"/><circle cx="754" cy="587" r="11"/><circle cx="784" cy="587" r="11"/><circle cx="814" cy="587" r="11"/>
   </g>
-  <text x="450" y="688" text-anchor="middle" fill="#486173" font-family="Arial, sans-serif" font-size="22" font-weight="700">5 × 3 C = 3 × 5 C = 15 C</text>
+  <text x="450" y="688" text-anchor="middle" fill="#486173" font-family="Arial, sans-serif" font-size="22" font-weight="700">5 &#215; 3 C = 3 &#215; 5 C = 15 C</text>
   <rect x="40" y="731" width="820" height="122" rx="18" fill="#e1f2f1" stroke="#13847e" stroke-width="3"/>
   <text x="450" y="778" text-anchor="middle" fill="#15354b" font-family="Arial, sans-serif" font-size="25" font-weight="700">CARBON IS REGROUPED; TOTAL COUNT STAYS 15</text>
-  <text x="450" y="820" text-anchor="middle" fill="#486173" font-family="Arial, sans-serif" font-size="20">Regenerated RuBP can accept the next CO₂.</text>
+  <text x="450" y="820" text-anchor="middle" fill="#486173" font-family="Arial, sans-serif" font-size="20">Regenerated RuBP can accept the next CO&#8322;.</text>
 </svg>

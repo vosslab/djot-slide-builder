@@ -71,8 +71,8 @@
   Source-slide-20's radiation example names *Deinococcus radiodurans*, consistent with the
   [NCBI MeSH entry](https://www.ncbi.nlm.nih.gov/mesh/68034301). The mycoplasma explanation
   reflects its lack of a cell wall, per [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK7637/).
-- The inherited genome estimates were corrected to about 4.6 million base pairs for *E. coli*.
-  at about 0.34 nm per base pair, contour length is about 1.6 mm, roughly 1,000 times a
+- The inherited genome estimate was corrected to about 4.6 million base pairs for *E. coli*.
+  At about 0.34 nm per base pair, its contour length is about 1.6 mm, roughly 1,000 times a
   1-2 um cell length. The viral-genome table remains historical. Its caption clarifies that the
   influenza value of eight counts RNA segments. Mitochondria and chloroplasts are identified as
   eukaryotic organelles with genomes, not prokaryotes. The old figure identifiers are not shown

@@ -108,6 +108,14 @@ ATP and NADPH, and preserve the 18-C total before branching. The printed Pearson
 and its old textbook ID is removed. All legacy raster image files and original slide dates stay
 in place.
 
+The separate "14D - Balance a Calvin-cycle carbon budget" practice case gives the one-batch
+carbon and energy values, then asks students to scale the carbon ledger to four batches and
+check a hypothetical supply of 34 ATP and 24 NADPH against the 36 ATP and 24 NADPH required.
+Students determine how many complete batches the supply supports: three, with 7 ATP and 6 NADPH
+left. Allow 3 minutes for the ledger and budget check, 2 for comparison, and 1 for revision or
+defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
+[UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
+
 ## [lect14e-photo7-c3_c4_plants.djot](lect14e-photo7-c3_c4_plants.djot)
 
 Section 8.3 supports the Calvin-cycle overview and CAM night carbon capture and daytime use.
@@ -131,6 +139,6 @@ terms in the local record. No blanket rights claim is made.
 
 Slide 19's comparison is restored as a native two-column table from source PDF page 15. The
 imported `image_006.jpg` contained only blank colored boxes and is retained unused; its footer
-reads “© 2014 Pearson Education, Inc.” The visible slide credit preserves that year. The table
+reads "© 2014 Pearson Education, Inc." The visible slide credit preserves that year. The table
 retains the source's locations, reactants and products, including ATP/NADPH transfer to the Calvin
 cycle and return of ADP, phosphate, and NADP^+^ to the light reactions.

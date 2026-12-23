@@ -18,6 +18,8 @@ before the separate feedback reveal. Feedback checks for both group-level and un
 growth criteria. No BPQ material was used. The standalone transfer is 23B, "Apply a group-level
 definition," in the linked Unit 3 practice. That practice uses fictional cell-count evidence for
 the definition, then asks whether a single image of two shapes establishes phenotypic plasticity.
+The opening slide keeps 2019-2021 mortality evidence and adds 2024 final CDC data beside SEER's
+39.2% lifetime diagnosis estimate, then asks students which statistic measures deaths.
 
 Slides 8-11 present the six hallmarks as the historical 2000 model, not a checklist for every
 cancer. Slides 14-15 add a fictional clue-matching case for immune evasion, metabolic rewiring,
@@ -47,14 +49,18 @@ was used. The standalone transfer is 23C, "Read a tissue model of cancer spread,
 practice.
 
 Slides 8-9 distinguish T-cell recognition of a displayed tumor-cell fragment from a later
-inhibitory signal: PD-L1/PD-1 can reduce a response even when recognition occurs. The speaker
-notes identify MHC class I as the display protein without requiring students to memorize its
-name, and caution that the photo cannot identify an antigen. Optional background is OpenStax,
-*Biology 2e*, section 42.2, "Adaptive Immune Response"; the lecture directly credits that
-section and the National Cancer Institute's "What Is Cancer?" on slide 8, and NCI's "Immune
-Checkpoint Inhibitors" on slide 9. Slide 14 is the malignant-tumor/diffusion example; its
-approximate 1 million cells or 1-2 mm scale is qualified as
-context-dependent.
+inhibitory signal: PD-L1/PD-1 can reduce a response even when recognition occurs. Slide 8 replaces
+the ambiguous cluster of yellow cells with the scanning electron micrograph in [OpenStax,
+*Biology 2e*](https://openstax.org/details/books/biology-2e), section 42.2, figure 42.9
+([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The original figure
+credits "(credit: modification of work by NCI; scale-bar data from Matt Russell)." The old
+`image_005.jpg` remains on disk. The new SEM
+supports a scale question and is identified only as a T lymphocyte; surface texture does not
+identify an antigen target or a T-cell subtype. The spoken debrief estimates roughly six 1 &micro;m
+bars, or about 6 &micro;m, across the cell. Slide 8 retains the NCI "What Is Cancer?" link and
+identifies MHC class I as the display protein without requiring students to memorize its name.
+Slide 9 credits NCI's "Immune Checkpoint Inhibitors." Slide 14 is the malignant-tumor/diffusion
+example; its approximate 1 million cells or 1-2 mm scale is qualified as context-dependent.
 
 The complete metastasis figure was recovered from original Spring 2024 PDF physical slide 22
 (Figure 12.20). It retains four numbered captions and labels for tumor, glandular tissue, blood
@@ -121,15 +127,18 @@ as source attribution, not as an open reuse license.
 
 ## [lect23e-cancer_4_treatment.djot](lect23e-cancer_4_treatment.djot)
 
-Sections 10.4 and 16.7 ground cell-cycle, tumor-suppressor, and altered-gene-expression context;
-they do not comprehensively cover treatment modalities, selectivity, or clinical outcomes. The
-five-minute fictional-virus activity on slide 43 asks for one supported and one unsupported
-conclusion from infection and lysis observations: 2 minutes alone, 2 minutes with a partner, and
-1 minute to revise or defend. Feedback on slide 44 limits conclusions to this invented
-comparison, not mechanism or real treatment behavior. No BPQ material was used. The standalone
-transfer is 23E, "Compare treatment selectivity," in the linked Unit 3 practice; it is a distinct
-four-group comparison of fictional affected-cell fractions by tumor/healthy population and
-dividing/resting state, followed by transfer to checkpoint blockade versus CAR recognition.
+OpenStax sections 10.4 and 16.7 give cell-cycle, tumor-suppressor, and altered-gene-expression
+context; they do not comprehensively cover treatment modalities, selectivity, or clinical
+outcomes. In the live route, LIVE 31 shows target recognition and a separate PD-1 inhibitory
+contact. LIVE 32 shows an antibody blocking the inhibitory contact; LIVE 33 introduces a CAR
+that changes target recognition; LIVE 34-35 compare the two. Treat the labels as optional; focus
+on what changes. Keep possible effects on healthy cells with the same marker in view. LIVE 38-39
+use fictional infection and lysis counts; students write one supported and one unsupported
+conclusion in 2 minutes, compare for 2 minutes, and revise for 1 minute. These observations do
+not establish a mechanism or real treatment behavior. No BPQ material was used. The standalone
+transfer is 23E, "Compare treatment selectivity," in the linked Unit 3 practice; it compares
+fictional affected-cell fractions across tumor/healthy populations and dividing/resting states,
+then asks students to distinguish checkpoint blockade from CAR recognition.
 
 No additional archival figure was newly borrowed or reconstructed. Original assets and visible
 credits remain, with the noted teaching-placement change for `image_016.png`. The new diagrams on
@@ -157,24 +166,22 @@ experiment replicated. The slide notes keep the study's limited sample in view. 
 the retained PSA ranges as historical: group ranges do not diagnose an individual or define
 biological rules.
 
-Slides 24-29 compare treatment approaches, then distinguish immune recognition from inhibition.
-Slide 25 uses the original `pd1-engaged.drawn.svg` close-up, which is shown again in the
-comparison on slide 26. The archived immune-cycle `image_016.png` remains in the asset folder
-but is no longer used at that teaching placement. Slide 26's new `pd1-signals.drawn.svg` shows
-that blockade reduces an inhibitory signal while existing recognition stays the same; slide 27's
-new `car-recognition.drawn.svg` shows how a CAR changes surface-target recognition. These course
-SVG diagrams are placed as images in the editable ODP; no ODP shape-level editability is implied.
-Slides 28-29 ask students to apply that difference and keep risks and variable responses in view.
-The diagrams are distinct from retained archival items.
+Slides 24-29 compare treatment approaches and distinguish immune recognition from inhibition.
+Slide 25 uses the original `pd1-engaged.drawn.svg` close-up again in slide 26's comparison. The
+archived immune-cycle `image_016.png` remains in the asset folder but is no longer used at that
+teaching placement. Slide 26's `pd1-signals.drawn.svg` shows blockade reducing an inhibitory
+signal while recognition stays the same; slide 27's `car-recognition.drawn.svg` shows a CAR
+changing surface-target recognition. Slides 28-29 apply that distinction and keep risks and
+variable responses in view. These course SVGs are images in the editable ODP, not ODP shape-level
+artwork, and remain separate from retained archival items.
 The lecture directly credits NCI's online immune-checkpoint and CAR T-cell sources. Slide 32
 covers targeted therapies. The mutation-count illustration and driver/passenger question are on
 slide 33; counts alone do not identify which changes contribute to growth ([NCI, drivers and
 passengers](https://www.cancer.gov/ccg/blog/2019/from-variants-to-functions-new-strategies-for-the-interpretation-of-cancer-genomes)).
 Slides 42-44 distinguish tumor-targeting viruses from a fictional selectivity observation; slide
 46 distinguishes an immune-cell vector used for CAR T-cell therapy from a virus acting directly
-on a tumor. The five-minute classroom activity is invented, not patient data, and does not
-establish a mechanism or real treatment behavior. The original lymphoma cartoon is a joke, not a
-clinical case report.
+on a tumor. The activity uses invented counts, not patient data, and supports no mechanism or
+real-treatment prediction. The original lymphoma cartoon is a joke, not a clinical case report.
 
 Slides 51-54 retain the original six-hallmark framing and colored subheads; slide 51's archival
 image is distinct from the course diagrams on slides 25-27. The traits are possibilities, not

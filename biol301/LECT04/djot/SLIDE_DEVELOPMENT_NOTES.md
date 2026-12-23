@@ -46,8 +46,8 @@ linkages, starch, glycogen, cellulose, and chitin. "Think: Which Polysaccharide 
 students 60 seconds to match plant-wall, potato-storage, and animal-muscle-storage needs, then
 90 seconds to compare before adjacent feedback. The feedback slide gives 30 seconds for a final
 revision. It adapts
-`problems/matching_sets/biochemistry/polysaccharides.yml`. Potato starch maps to both amylose and
-amylopectin.
+`problems/matching_sets/biochemistry/polysaccharides.yml`. Potato starch contains both amylose
+and amylopectin; the answer key names both rather than forcing a one-to-one match.
 
 The 2024 source is the archived
 `biol301/old/Current-Unit_1-Spring_2024/lect04c-carbs.pdf`. Pages 12, 19, 26,
@@ -73,9 +73,9 @@ The accompanying explanation says long, unbranched chains align and hydrogen-bon
 cell-wall microfibrils. The original `image_021.jpg` micrograph remains in the assets folder
 with its "Campbell Biology; Pearson" credit, along with the replaced recovered crop. Its 0.5
 micrometre scale bar measures the micrograph field, not a cellulose fibril. The adjacent p36
-molecular diagram remains in place. The sugar ratio statement is
-qualified for many simple carbohydrates, and the alpha/beta and starch-enzyme/cellulose
-comparisons were corrected from the section text and source diagrams.
+molecular diagram remains in place. The sugar ratio statement is qualified for many simple
+carbohydrates. The alpha/beta and starch-enzyme/cellulose comparisons were corrected from the
+section text and source diagrams.
 
 ## [lect04d-lipid.djot](lect04d-lipid.djot)
 

@@ -1,43 +1,45 @@
 # BIOL 301 Spring 2027 Instructor Inventory
 
-Open the offline `../output/biol301_spring_2027.html` course view from the repository folder in a
-browser. It is a local HTML file and does not need a server or network connection. Use this
-inventory to crosswalk each dated lecture to its Djot source, OpenStax Biology 2e section IDs,
-slide count, and standalone practice task. The final table column names the separate student
-practice task, distinct from the on-slide exercises. For packet page numbers and OpenStax section
-links, use the [Spring 2027 reading map](practice/SPRING_2027_READING_MAP.md). The
-[teaching guide](SPRING_2027_TEACHING_GUIDE.md) gives the compact `LIVE` route, teaching
-minutes, classroom prompts, and split points.
+Open `../output/biol301_spring_2027.html` from the repository folder in a browser. This local
+course view needs no server or network connection. The inventory maps each dated lecture to its
+Djot source, OpenStax Biology 2e section IDs, slide count, and separate student practice task. The
+practice task is distinct from on-slide exercises. For packet page numbers and OpenStax section
+links, see the [Spring 2027 reading map](practice/SPRING_2027_READING_MAP.md). The
+[teaching guide](SPRING_2027_TEACHING_GUIDE.md) lists the compact `LIVE` route, teaching minutes,
+classroom prompts, and split points.
 
 ## Course orientation
 
-The 63 academic lecture decks run from Jan 21 through Apr 29. LECT01 is the Jan 19 announcement
-only; LECT02 is the first academic deck. BIOL 301-20A meets in SCH 612 on Tuesdays from
-11:00-11:50 a.m. and Thursdays from 9:30-10:45 a.m. and 11:00-11:50 a.m. Spring Break is
-Mar 1-7. The teaching guide assigns 45 teaching minutes to Tuesdays and 70 plus 45 teaching
-minutes to Thursdays, with time for transitions and administration.
+The 63 academic decks run from Jan 21 through Apr 29. LECT01 is the Jan 19 announcement; LECT02
+is the first academic deck. BIOL 301-20A meets in SCH 612 on Tuesdays, 11:00-11:50 a.m., and
+Thursdays, 9:30-10:45 a.m. and 11:00-11:50 a.m. Spring Break is Mar 1-7. The teaching guide
+assigns 45 teaching minutes on Tuesdays and 70 plus 45 on Thursdays, with time for transitions and
+administration.
 
-The working exam dates, Thu Feb 18 between LECT09 and LECT10 and Thu Mar 25 between LECT16
-and LECT17, are inferred from Spring 2024 announcements and the 2027 sequence. They replace
+The working exam dates are Thu Feb 18, between LECT09 and LECT10, and Thu Mar 25, between LECT16
+and LECT17. They are inferred from Spring 2024 announcements and the 2027 sequence, and replace
 the longer Thursday lecture without adding a lecture number or deck. The local university calendar
-lists Social Justice Day on Mar 11, but its class status is unconfirmed. No cancellation is
-recorded, so scheduled teaching on Mar 11 remains unchanged.
-LECT26 has no official final-exam slot yet. Finals week begins Tue May 4.
+lists Social Justice Day on Mar 11; its class status is unconfirmed. No cancellation is recorded,
+so Mar 11 teaching remains scheduled. LECT26 has no official final-exam slot yet. Finals week
+begins Tue May 4.
 
-The academic decks contain 3,623 slides, including six hidden slides. The course also has 26
-announcement decks, separate from the academic sequence.
+The academic decks contain 3,623 slides, including six hidden slides. All 26 announcement decks,
+including Jan 19, are drafts with prompts for date-specific details. Use the editable LIVE decks
+for academic instruction; flat lecture PDFs show answers.
 
-For local teaching figure review, `../output/biol301_spring_2027_figures.tsv` indexes each
-placement with its source and live slide numbers, a label, local OpenStax figure matches, file
-digests, and verification notes. A digest match helps identify a local OpenStax figure; it
-does not clear reuse rights. See the one-page `../output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf`
-for the cancer sequence.
+For local figure review, `../output/biol301_spring_2027_figures.tsv` lists each placement's source
+and live slide numbers, label, local OpenStax figure matches, file digests, and verification notes.
+A digest match can help identify a local OpenStax figure but does not clear reuse rights. The
+one-page `../output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf` covers the cancer sequence.
 
-Twenty-five optional compact selections, numbered 02-26, are available in the course view. The
-visible BPQ credits appear 31 times across 28 academic decks. BPQ identifies adapted questions
-from Neil R. Voss's *Biology Problems*, licensed CC BY 4.0. These question credits are separate
-from artwork credits and do not clear figure or image rights. The separate instructor practice
-set has 63 prompts, including 22 BPQ adaptations across Units 1, 2, and 3 (8, 5, and 9).
+Keep the full 17B deck local. Source slides 37-45 contain historical personal reports; the LIVE
+deck and student practice omit them.
+
+The course view has 25 optional compact selections, numbered 02-26. Visible BPQ credits appear 31
+times across 28 academic decks. BPQ identifies questions adapted from Neil R. Voss's *Biology
+Problems*, licensed CC BY 4.0. These credits are separate from artwork credits and do not clear
+figure or image rights. The separate instructor practice set has 63 prompts, including 22 BPQ
+adaptations across Units 1, 2, and 3 (8, 5, and 9).
 
 ## Unit 1
 
@@ -125,7 +127,11 @@ Use the [student practice pages](practice/UNIT_3_STUDENT.md) in class and retain
 
 ## Existing course archive
 
-The archive contains 907 regular files. Counts describe files, not unique lessons or content, and paired editable and PDF files count separately. The Unit 3 Spring 2024 folder has 87 regular files and a broken symlink for its 18B DNA-story ODP. The source deck is the sibling `../00COMMON/common_lecture-dna_structure_story.odp` from the repository root. The regular-file count excludes symlinks, hidden files, and metadata.
+The archive contains 907 regular files; counts describe files, not unique lessons or content, and
+editable/PDF pairs count separately. The Unit 3 Spring 2024 folder has 87 regular files and a
+broken symlink for its 18B DNA-story ODP. Its source deck is the sibling
+`../00COMMON/common_lecture-dna_structure_story.odp` from the repository root. Regular-file counts
+exclude symlinks, hidden files, and metadata.
 
 | Archive | Inventory and reuse context |
 | --- | --- |
@@ -136,20 +142,23 @@ The archive contains 907 regular files. Counts describe files, not unique lesson
 | `old/Campbell_Biology_12th.pdf` and `old/Campbell_Biology_12th_TOC.pdf` | 2 PDFs, a 1,493-page textbook and one-page contents. Local copy; no open license verified. |
 | `old/OpenStax/` | 593 files: 496 DOCX (495 section files and 1 PowerPoints attribution document), 94 PPTX, and 3 PDF. Includes Biology 2e sections, two distinct 47-chapter slide sets, and project-based-learning guides. |
 
-The Spring 2024 folders show historical topics and formats, not the Spring 2027 sequence or
-proof of reuse. In the lecture table, OpenStax Biology 2e numbers are section IDs matched by
-content, not by legacy Spring lecture filenames. The local book copy and both local lecture-slide
-sets are licensed CC BY-NC-SA 4.0. The attribution document applies to the
-`Biology 2e Lecture Slides` set only; it does not establish contributors for the second set.
-Preserve source captions and figure provenance, and check figure-specific terms because credits
-do not establish that third-party material is covered by the book license. Retain required
-attribution, access-line, and share-alike terms for reused OpenStax material. OpenStax and Rice
-names and marks are excluded from the book license.
+The Spring 2024 folders document historical topics and formats, not the Spring 2027 sequence or
+permission to reuse. In the lecture table, OpenStax Biology 2e numbers are section IDs matched by
+content, not legacy Spring lecture filenames. The local book copy and both local lecture-slide
+sets are licensed CC BY-NC-SA 4.0. The attribution document covers only the `Biology 2e Lecture
+Slides` set; it does not establish contributors for the second set. Preserve source captions and
+figure provenance, and check figure-specific terms: credits do not show that third-party material
+is covered by the book license. Reused OpenStax material requires its attribution, access-line, and
+share-alike terms. OpenStax and Rice names and marks are excluded from the book license.
 
-The Campbell files and 2024 lecture archive have no reuse license verified here. The repository's [classroom fair-use guidance](../docs/CLASSROOM_SLIDE_FAIR_USE.md) addresses the rationale for local unpublished classroom copies and does not establish a distribution basis. A local file's presence is not permission to reuse or distribute its contents. Keep source, credit, and rights evidence with selected material.
+No reuse license is verified here for the Campbell files or 2024 lecture archive. The repository's
+[classroom fair-use guidance](../docs/CLASSROOM_SLIDE_FAIR_USE.md) explains the rationale for local,
+unpublished classroom copies; it does not establish a basis for distribution. A local file's
+presence does not grant permission to reuse or distribute its contents. Keep source, credit, and
+rights evidence with selected material.
 
-The three linked course libraries are untouched external reference sources. They inspired some
-instructor questions but are not assigned reading. `old/cell_biology` has 53 Markdown files,
+The three linked course libraries are untouched external references. They informed some instructor
+questions but are not assigned reading. `old/cell_biology` has 53 Markdown files,
 `old/molecular_biology` has 71, and `old/molecular_genetics` has 48. Their 172 files are separate
 from the 63 academic decks and 26 announcement drafts; their targets are outside this course
 archive.
@@ -157,14 +166,15 @@ archive.
 ## Writing assignment series
 
 The separate [writing assignment development notes](WRITING_ASSIGN/djot/SLIDE_DEVELOPMENT_NOTES.md)
-orient instructors to ten direct-teaching Djot decks and five decks in `originals/`. This series
-is separate from the Spring 2027 lecture sequence.
+cover ten direct-teaching Djot decks and five decks in `originals/`. This series is outside the
+Spring 2027 lecture sequence.
 
-The offline course view and generated files are under `../output/` relative to this folder. The HTML course view is an instructor navigation aid. Check the source and rights before reusing or distributing archived material.
+The offline course view and generated files are under `../output/`. The HTML view is an instructor
+navigation aid. Check sources and rights before reusing or distributing archived material.
 
-For cancer, OpenStax sections 10.4 and 16.7 provide cell-cycle and gene-regulation context.
-Hanahan's 2026 framework distinguishes nine functional capabilities from five enabling
-characteristics ([Hanahan, *Cell*, 2026](https://doi.org/10.1016/j.cell.2025.12.049)); it is
-supplemental evidence, not an OpenStax classification or a diagnostic checklist. The NCI links
-for PD-1 checkpoint blockade and CAR T-cell therapy are in 23E. OpenStax 42.2, cited in 23C,
-is optional immune-response background and is not assigned reading.
+For cancer, OpenStax sections 10.4 and 16.7 give cell-cycle and gene-regulation context. Hanahan's
+2026 framework distinguishes nine functional capabilities from five enabling characteristics
+([Hanahan, *Cell*, 2026](https://doi.org/10.1016/j.cell.2025.12.049)). It is supplemental evidence,
+not an OpenStax classification or diagnostic checklist. Lecture 23E links to NCI resources on PD-1
+checkpoint blockade and CAR T-cell therapy. OpenStax 42.2, cited in 23C, is optional immune-
+response background, not assigned reading.

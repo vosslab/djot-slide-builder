@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how an operon coordinates transcription of related bacterial genes.
-- Predict whether the *_trp_* or *_lac_* operon is transcribed from the relevant molecule conditions.
-- Use relative transcription output to distinguish repression from induction and positive activation.
+- Explain how an operon coordinates related bacterial genes.
+- Predict *_trp_* or *_lac_* transcription from molecule conditions.
+- Use output patterns to distinguish repression, induction, and positive activation.
 
 @citation
 
@@ -47,8 +47,13 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.2.
 
 @body
 
+- Prediction: If lactose becomes available, will _E. coli_ make more or fewer lactose-use proteins?
 - *Prokaryotes* and *eukaryotes* alter gene expression in response to their changing environment
-  - Cells need to regulate what proteins are made to adapt to the ever changing environment
+  - Cells regulate which proteins they make as their environment changes.
+
+@speaker-notes
+
+More lactose-use proteins may be made when lactose is available. Later, connect this prediction to allolactose relieving the lac repressor; glucose also affects transcription through CAP-cAMP.
 
 === layout: section
 
@@ -60,9 +65,9 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.2.
 
 @body
 
-- Making fewer unneeded proteins can save energy and raw materials.
-- Feedback inhibition changes the activity of enzymes already present. Gene regulation can change how much enzyme a cell makes.
-- Many bacterial genes are regulated together in [*operons*]{underline=true}.
+- Cells save energy and materials by making fewer unneeded proteins.
+- Feedback inhibition changes existing enzyme activity. Gene regulation changes how much enzyme a cell makes.
+- [*Operons*]{underline=true} coordinate regulation of related bacterial genes.
 
 === layout: big-image
 
@@ -81,7 +86,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Recall Chapter 6: which part of the pathway responds first to isoleucine? The first enzyme, threonine deaminase, changes activity when isoleucine binds its allosteric site, so the pathway can slow without changing how much enzyme is present. Compare this activity control with operon regulation of enzyme production, then use that contrast to introduce transcriptional control. This feedback example does not establish that the allosteric response is controlled solely by the one operon.
+Recall Chapter 6: which part of the pathway responds first to isoleucine? Isoleucine binds the allosteric site on threonine deaminase, changing the enzyme's activity. The pathway can slow even though the cell has not changed how much enzyme it makes. Compare this with operon regulation, which changes enzyme production. This example does not show that one operon alone controls the allosteric response.
 
 === layout: section
 
@@ -108,13 +113,13 @@ Recall Chapter 6: which part of the pathway responds first to isoleucine? The fi
 
 @body
 
-- A cluster of functionally related genes can be under coordinated control by a [single]{underline=true} on-off &#8220;switch&#8221;
-- The regulatory &#8220;switch&#8221; is a segment of DNA called an *operator* usually positioned within the promoter
-- An *operon* is the entire stretch of DNA that includes the operator, the promoter, and the genes that they control
+- A single [on-off switch]{underline=true} can coordinate a cluster of functionally related genes.
+- This regulatory switch is a DNA segment called the *operator*, usually within the promoter.
+- An *operon* includes the operator, promoter, and the genes they control.
 
 === layout: section
 
-# Example 1\: the trp operon a repressible operon
+# Example 1: the _trp_ operon, a repressible operon
 
 === layout: one-panel
 
@@ -122,10 +127,10 @@ Recall Chapter 6: which part of the pathway responds first to isoleucine? The fi
 
 @body
 
-- For example, _E. coli_ can synthesize the amino acid [*tryptophan*]{underline=true} via the [*_trp_*]{underline=true} [*operon*]{underline=true}
-- By default the [*_trp_*]{underline=true} [*operon is on*]{underline=true} and the genes for tryptophan synthesis are transcribed
-- When tryptophan is present, it binds to the trp repressor protein, which [*turns the operon off*]{underline=true}
-- The repressor is active only in the presence of its [*corepressor tryptophan*]{underline=true}; thus the _trp_ operon is turned off (repressed) if tryptophan levels are high
+- _E. coli_ can make tryptophan using genes in the *_trp_* operon.
+- The operon is usually on, so its genes are transcribed.
+- When tryptophan is present, it activates the repressor and turns the operon off.
+- Tryptophan is the repressor's corepressor; high tryptophan represses the operon.
 
 === layout: two-panels
 
@@ -152,10 +157,10 @@ Compare the conditions named in the figure captions. Tryptophan is the corepress
 
 @body
 
-- The operon can be switched off by a protein [*repressor*]{underline=true} that prevents gene transcription by binding to the operator and blocking RNA polymerase
-- The repressor is the product of a separate [*regulatory gene*]{underline=true}
-- The repressor can be in an active or inactive form, depending on the presence of other molecules
-- A [*co-repressor*]{underline=true} is a molecule that cooperates with a repressor protein to switch an operon off
+- A [*repressor*]{underline=true} switches an operon off by binding the operator and blocking RNA polymerase.
+- A separate [*regulatory gene*]{underline=true} encodes the repressor.
+- Other molecules can change whether the repressor is active or inactive.
+- A [*corepressor*]{underline=true} works with a repressor to switch an operon off.
 
 === layout: one-panel
 
@@ -163,18 +168,20 @@ Compare the conditions named in the figure captions. Tryptophan is the corepress
 
 @body
 
-- An abstract operon has these relative transcription outputs:
-  - Signal molecule P absent: 8 units
-  - Signal molecule P present: 1 unit
-- Which claim best fits the pattern?
-  - A) P induces transcription; the operon is usually off.
-  - B) P acts as a corepressor; the operon is usually on.
-- Write A or B and one sentence of evidence on paper in 1 minute. Commit before discussing so you can compare your own interpretation.
-- Compare reasoning with a partner for 1 minute, then revise or defend your claim.
+An abstract operon has these relative transcription outputs:
+
+{table-style=standard}
+| Signal P | Output |
+| --- | --- |
+| Absent | 8 units |
+| Present | 1 unit |
+
+- Which claim fits? A) P induces transcription; the operon is usually off. B) P acts as a corepressor; the operon is usually on.
+- Write and keep a claim plus one evidence sentence (1 min). Compare with a partner, then revise or defend (1 min).
 
 @speaker-notes
 
-Use "relative output" as a model measure, not a named assay. Invite students to cite both conditions, not just the low value. The data support claim B's pattern, but do not by themselves demonstrate direct binding; the proposed molecule role is an interpretation.
+Treat "relative output" as a model measure, not the name of an assay. Ask students to use both conditions as evidence. The pattern fits claim B, but these data do not show direct binding; the molecule's role is an interpretation.
 
 === layout: one-panel
 
@@ -188,11 +195,11 @@ Use "relative output" as a model measure, not a named assay. Invite students to 
 
 @speaker-notes
 
-Ask for the high-to-low comparison before naming the mechanism. A common error is to call any molecule that changes transcription an inducer. Emphasize that an inducer and a corepressor have opposite effects on repressor activity.
+Ask students to compare the high and low outputs before naming the mechanism. A molecule that changes transcription is not always an inducer: an inducer and a corepressor have opposite effects on repressor activity.
 
 === layout: section
 
-# Active trp operon _corepressor_ _is not present_ repressor is not bound
+# Active _trp_ operon: corepressor absent; repressor not bound
 
 === layout: one-panel
 
@@ -203,7 +210,7 @@ Ask for the high-to-low comparison before naming the mechanism. A common error i
 
 === layout: section
 
-# Inactive [_trp_]{underline=true} operon corepressor is present repressor [*is bound*]{underline=true}
+# Inactive [_trp_]{underline=true} operon: corepressor present; repressor [*is bound*]{underline=true}
 
 === layout: one-panel
 
@@ -267,13 +274,13 @@ Without the repressor, there is no protein to shut transcription off. Without tr
 
 @body
 
-- A [repressible operon]{underline=true} is one that is usually on; binding of a repressor to the operator shuts off transcription
+- A [repressible operon]{underline=true} is usually on. A repressor shuts off transcription when it binds the operator.
   - The _trp_ operon is a repressible operon
-- An [inducible operon]{underline=true} is one that is usually off; a molecule called an inducer inactivates the repressor and turns on transcription
+- An [inducible operon]{underline=true} is usually off. An inducer inactivates the repressor and allows transcription.
 
 === layout: section
 
-# Example 2\: the [_lac_]{underline=true} operon an inducible operon
+# Example 2: the [_lac_]{underline=true} operon, an inducible operon
 
 === layout: one-panel
 
@@ -281,9 +288,9 @@ Without the repressor, there is no protein to shut transcription off. Without tr
 
 @body
 
-- The _lac_ operon is an [inducible operon]{underline=true} and contains genes that code for enzymes used in the hydrolysis and metabolism of [lactose]{color=red}
-- By itself, the _lac_ repressor is active and switches the _lac_ operon off
-- A molecule called an [*inducer*]{underline=true} inactivates the repressor to turn the _lac_ operon on
+- The _lac_ operon is [inducible]{underline=true}. Its genes encode enzymes that help break down and use [lactose]{color=red}.
+- The _lac_ repressor is active by default and switches the operon off.
+- An [*inducer*]{underline=true} inactivates the repressor, allowing the operon to turn on.
 
 === layout: one-panel
 
@@ -291,9 +298,9 @@ Without the repressor, there is no protein to shut transcription off. Without tr
 
 @body
 
-- lacZ (&#946;-galactosidase) breaks lactose down into glucose and galactose.
-- lacY (permease), a membrane-bound protein that pumps lactose into the cell.
-- lacA (transacetylase) transfers an acetyl group from acetyl-CoA to &#946;-galactosides.
+- lacZ encodes &#946;-galactosidase, which breaks lactose into glucose and galactose.
+- lacY encodes permease, a membrane protein that brings lactose into the cell.
+- lacA encodes transacetylase, which transfers an acetyl group from acetyl-CoA to &#946;-galactosides.
 
 === layout: section
 
@@ -333,7 +340,7 @@ Keep the repressor and activator effects distinct. Allolactose removes the repre
 
 === layout: section
 
-# Inactive [_lac_]{underline=true} operon inducer is [*not*]{underline=true} present repressor binds operon
+# Inactive [_lac_]{underline=true} operon: inducer is [*not*]{underline=true} present; repressor binds the operator
 
 === layout: one-panel
 
@@ -351,7 +358,7 @@ Keep the repressor and activator effects distinct. Allolactose removes the repre
 
 === layout: section
 
-# Active [_lac_]{underline=true} operon inducer is present repressor [*cannot*]{underline=true} bind operon
+# Active [_lac_]{underline=true} operon: inducer is present; repressor [*cannot*]{underline=true} bind the operator
 
 === layout: one-panel
 
@@ -398,10 +405,10 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 @body
 
-- *Inducible enzymes* usually function in [catabolic]{color=red} pathways &#8211; [breaking down]{underline=true} large molecule into energy
-  - their synthesis is induced by a chemical signal
-- *Repressible enzymes* usually function in [anabolic]{color=blue} pathways &#8211; [synthesizing]{underline=true} large molecules
-  - their synthesis is repressed by high levels of the end product
+- *Inducible enzymes* usually function in [catabolic]{color=red} pathways that [break down]{underline=true} large molecules.
+  - A chemical signal induces their synthesis.
+- *Repressible enzymes* usually function in [anabolic]{color=blue} pathways that [synthesize]{underline=true} large molecules.
+  - High levels of the end product repress their synthesis.
 
 === layout: one-panel
 
@@ -409,10 +416,10 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 @body
 
-- Some operons are also subject to *positive control* through a stimulatory protein, such as catabolite activator protein (CAP), an *activator* of transcription
-  - When glucose (a preferred food source of _E. coli_) is scarce, CAP is activated by binding with *cyclic AMP*
-- Activated CAP binds the _lac_ operon promoter and increases the affinity of RNA polymerase
-  - When glucose levels increase, CAP detaches from the _lac_ operon, and transcription returns to a normal rate
+- Catabolite activator protein (CAP) activates transcription by positive control.
+- When glucose is scarce, cyclic AMP activates CAP.
+- CAP binds the *_lac_* promoter and increases RNA polymerase affinity.
+- When glucose rises, CAP detaches and transcription returns to its usual rate.
 
 === layout: one-panel
 
@@ -523,7 +530,7 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 === layout: section
 
-# trp repressor operon
+# _trp_ operon: repression
 
 === layout: one-panel
 
@@ -546,7 +553,7 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 === layout: section
 
-# lac inducible operon
+# _lac_ operon: induction
 
 === layout: one-panel
 
@@ -583,9 +590,11 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 @body
 
-- Repressors bind regulatory DNA and reduce transcription; corepressors can activate a repressor.
-- Inducers can inactivate a repressor, while CAP-cAMP can increase transcription when glucose is scarce.
-- *_trp_* transcription is favored when tryptophan is scarce. *_lac_* transcription is strongest when lactose is present and glucose is scarce.
+{table-style=standard}
+| Operon | ON condition | OFF condition | Regulatory logic |
+| --- | --- | --- | --- |
+| *_trp_* | Tryptophan scarce | Tryptophan abundant | Tryptophan activates the repressor, which binds the operator. |
+| *_lac_* | Lactose present; strongest when glucose is scarce | Lactose absent | Allolactose relieves repression; CAP-cAMP supports transcription when glucose is scarce. |
 
 === layout: bookend
 
@@ -593,9 +602,9 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 @body
 
-- Operons coordinate transcription of functionally related bacterial genes.
-- Predict output by tracking repressor state and positive activation together.
-- A change in output is evidence for regulation; identifying the molecular mechanism requires additional evidence.
+- Operons coordinate transcription of related bacterial genes.
+- Predict output by tracking repressor state and positive activation.
+- Output changes show regulation; identifying the mechanism requires more evidence.
 
 === layout: theend
 

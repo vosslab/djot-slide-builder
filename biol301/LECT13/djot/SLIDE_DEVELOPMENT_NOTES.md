@@ -105,6 +105,12 @@
   (2018, local 2026 edition). The passage supports light-harvesting transfer to reaction
   centers, primary electron acceptance, water as the source of replacement electrons, and
   oxygen release.
+- Clarification - OpenStax section 8.2 states that photosystem numbering follows discovery,
+  while electrons flow from PS II through the cytochrome complex to PS I. The P680 and P700
+  labels identify reaction-center chlorophyll pairs and their approximate absorption peaks;
+  other pigments in each full light-harvesting complex absorb at different wavelengths. The
+  Chlorophyll slide resumes from the pre-break color observation with an oral retrieval prompt
+  separating energy transfer among pigments from electron transfer at the reaction center.
 - Teaching rationale - Barkley and Major (2018), *Interactive Lecturing*, Active Learning
   Technique 19, "Think-Pair-Share," and section "Asking Students Questions." Students make a
   claim with evidence, compare, and revise.

@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Compare bacterial and eukaryotic flagella and distinguish ciliary from flagellar beating.
+- Compare bacterial and eukaryotic flagella. Distinguish ciliary from flagellar beating.
 - Explain how dynein, ATP, and microtubule doublets produce bending.
 - Relate plant cell walls and the animal extracellular matrix to cell support and movement.
 
@@ -40,10 +40,10 @@ OpenStax, _Biology 2e_, section 4.5.
 
 @body
 
-- Cilia and flagella are locomotor appendages of some cells.
+- Some cells move with cilia or flagella.
 - Eukaryotic cilia and flagella contain microtubules.
-- Typical motile cilia and eukaryotic flagella have nine outer microtubule doublets around a central pair (a 9 + 2 array).
-- Their beating patterns differ.
+- Typical motile cilia and eukaryotic flagella have nine outer microtubule doublets around a central pair: a 9 + 2 array.
+- Cilia and flagella beat in different patterns.
 
 @citation
 
@@ -59,9 +59,12 @@ Lecture 07B introduced microtubules as cytoskeletal tracks and motor proteins as
 
 @body
 
-- A bacterial flagellum rotates from a motor embedded in the cell envelope.
-- A eukaryotic flagellum bends as dynein acts on microtubule doublets.
-- Eukaryotic flagella share their core structure with cilia.
+{table-style=comparison}
+| Feature | Bacterial flagellum | Eukaryotic flagellum |
+| --- | --- | --- |
+| Movement | Rotates | Bends |
+| Motor or structure | Motor in the cell envelope | Dynein acts on microtubule doublets |
+| Related structure |  | Shares its core structure with cilia |
 
 @speaker-notes
 
@@ -152,9 +155,9 @@ Cilia lining the upper respiratory tract.
 
 @body
 
-- Cilia are shorter extensions that look like hairs or eyelashes
-  - cilia line the upper respiratory tract, moving mucus upward and sweeping out debris and pathogens
-  - cilia line the fallopian tubes and move the egg from the ovary to the uterus
+- Cilia are short, hairlike extensions.
+  - In the upper respiratory tract, they move mucus upward and sweep out debris and pathogens.
+  - In the fallopian tubes, they move the egg toward the uterus.
 
 === layout: one-panel
 
@@ -278,7 +281,7 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 
 @body
 
-- Most cells synthesize and secrete materials that are external to the plasma membrane
+- Most cells make and secrete materials outside the plasma membrane.
 - These extracellular structures include\:
   - Cell walls of plants
   - The extracellular matrix (ECM) of animal cells
@@ -294,10 +297,10 @@ Researchers tried to explain how vesicular transport occurs in cells by attempti
 
 @body
 
-- The *cell wall* is an extracellular structure that distinguishes plant cells from animal cells
-  - Prokaryotes, fungi, and some protists also have cell walls
-- The cell wall protects the plant cell, maintains its shape, and prevents excessive uptake of water
-  - Plant cell walls are made of cellulose fibers embedded in other polysaccharides and protein
+- The *cell wall* is an extracellular structure found in plants but not animals.
+  - Prokaryotes, fungi, and some protists also have cell walls.
+- A plant cell wall protects the cell, maintains its shape, and limits excess water uptake.
+  - It contains cellulose fibers embedded in other polysaccharides and proteins.
 
 === layout: big-image
 
@@ -352,10 +355,10 @@ Mature cell walls consist of multiple layers.
 
 @body
 
-- Animal cells lack cell walls but are covered by an elaborate *extracellular matrix (ECM)*
-- The ECM is made up of glycoproteins such as *collagen*, *proteoglycans*, and *fibronectin*
-- ECM proteins bind to receptor proteins in the plasma membrane called *integrins*
-- Functions of the ECM: support, adhesion, movement, and regulation.
+- Animal cells lack cell walls. Instead, an elaborate *extracellular matrix (ECM)* surrounds them.
+- The ECM contains glycoproteins such as *collagen*, *proteoglycans*, and *fibronectin*.
+- ECM proteins bind to plasma-membrane receptors called *integrins*.
+- The ECM supports cells, helps them adhere and move, and regulates cell activity.
 
 @speaker-notes
 
@@ -367,10 +370,10 @@ This is the extracellular support and adhesion material. Intercellular junction 
 
 @body
 
-- Despite the diversity of function, ECM consists of the same three classes of molecules
-  - 1. Structural proteins such as collagens and elastins, which provide strength and flexibility
-  - 2. Protein-polysaccharide complexes, proteoglycans, that provide the matrix
-  - 3. Adhesive _glycoproteins_, _fibronectins_ and _lamins_, that allow cells to attach to the matrix
+- ECM molecules fall into three classes:
+  - Structural proteins, such as collagen and elastin, provide strength and flexibility.
+  - Proteoglycans are protein-polysaccharide complexes that form part of the matrix.
+  - Adhesive glycoproteins, such as fibronectin and laminin, help cells attach to the matrix.
 
 === layout: big-image
 
@@ -420,11 +423,16 @@ Trace the diagram from one proteoglycan molecule to the larger complex. The orig
 
 @body
 
-- Bacterial flagella rotate; eukaryotic cilia and flagella bend.
-- Dynein uses ATP to move along microtubule doublets. Cross-links and basal anchorage help convert sliding into bending.
-- Cilia beat in coordinated strokes; flagella bend along their length.
-- Plant cell walls support and protect cells. Animal ECM molecules connect through integrins to cell surfaces and the cytoskeleton.
-- Intercellular junctions are the next topic in Lecture 07D.
+{table-style=comparison}
+| Structure | Movement | Motor |
+| --- | --- | --- |
+| Bacterial flagellum | Rotates; moves the cell | Rotary motor |
+| Eukaryotic flagellum | Bends; moves the cell | Dynein uses ATP |
+| Motile cilium | Coordinated strokes move cells or fluid | Dynein uses ATP |
+
+@speaker-notes
+
+Bacterial flagella rotate. Eukaryotic flagella bend. Dynein uses ATP on microtubule doublets; cross-links and basal anchorage turn sliding into bending. Cell walls and the animal ECM provide extracellular support. Lecture 07D covers intercellular junctions.
 
 === layout: bookend
 
@@ -432,9 +440,9 @@ Trace the diagram from one proteoglycan molecule to the larger complex. The orig
 
 @body
 
-- Distinguish the rotary bacterial flagellum from the bending eukaryotic flagellum and cilium.
-- Track the roles: microtubule doublets are the structural tracks, dynein is the motor, and ATP supplies energy.
-- Cell walls and the ECM provide extracellular support; junctions connect neighboring cells.
+- Bacterial flagella rotate; eukaryotic flagella and cilia bend.
+- Microtubule doublets are tracks; dynein is the motor; ATP supplies energy.
+- Cell walls and the ECM support cells; junctions connect neighbors.
 
 === layout: theend
 

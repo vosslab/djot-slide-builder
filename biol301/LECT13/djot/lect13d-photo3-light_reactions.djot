@@ -30,15 +30,25 @@ OpenStax, _Biology 2e_, section 8.2.
 
 # Light Reactions
 
-=== layout: one-panel
+=== layout: multiple-choice
 
-# *Chlorophyll*
+@question
 
-@body
+Chlorophyll *a* is the main photosynthetic pigment. Chlorophyll *b* and carotenoids broaden the wavelengths used; carotenoids absorb excess light and can help protect chlorophyll from damage.
 
-- *Chlorophyll* *_a_* is the main photosynthetic pigment
-- Accessory pigments, such as *chlorophyll* *_b_*, broaden the spectrum used for photosynthesis
-- Accessory pigments called *carotenoids* absorb excessive light that would damage chlorophyll
+What reaches the reaction center from antenna pigments?
+
+- A. A photon
+- B. Energy
+- C. An electron
+
+@answer
+
+[Answer\: B. Energy]{color=red}
+
+@speaker-notes
+
+Use the color observation from before the break to resume. Ask students to choose before advancing to the answer. Energy transfers among antenna pigments to the reaction center. There, that energy excites an electron, which leaves chlorophyll for the primary electron acceptor. In PS I, an electron arrives from PS II through carriers; that electron flow is distinct from energy transfer among antenna pigments.
 
 === layout: two-panels
 
@@ -50,7 +60,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @right
 
-- The porphyrin ring absorbs light, with magnesium at its center; the hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
+- The porphyrin ring absorbs light and has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
 - This is chlorophyll *a*: its boxed CH~3~ replaces CHO in chlorophyll *b*. What does the ring's "head" resemble in animals?
 
 === layout: one-panel
@@ -80,8 +90,8 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-- A fluorescent molecule contains electrons that can absorb a photon and reach an excited state. As an electron returns to a lower-energy state, the molecule emits a photon.
-- The emitted photon has lower energy than the absorbed photon. For example, a molecule can absorb green light and emit red light.
+- When a molecule absorbs a photon, one of its electrons can reach an excited state. As the electron returns to a lower-energy state, the molecule can emit a photon.
+- The emitted photon has less energy than the absorbed photon. For example, a molecule can absorb green light and emit red light.
 
 === layout: one-panel
 
@@ -104,9 +114,9 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-- When a pigment absorbs light, it goes from a ground state to an excited state, which is unstable
-- When excited electrons fall back to the ground state, photons are given off, an afterglow called fluorescence
-- If illuminated, an isolated solution of chlorophyll will fluoresce, giving off light and heat
+- When a pigment absorbs light, it moves from the ground state to an unstable excited state.
+- As excited electrons return to the ground state, the pigment emits photons. This afterglow is called fluorescence.
+- An illuminated solution of isolated chlorophyll fluoresces, giving off light and heat.
 
 === layout: two-over-one-panels
 
@@ -150,12 +160,14 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-- There are two photosystems in the electron transport chain (by order of discovery)
-  - [*Photosystem II (PS II/P680)*]{underline=true} is first and is best at absorbing a wavelength of 680&#160;nm
-  - [*Photosystem I (PS I/P700)*]{underline=true}  is best at absorbing a  wavelength of 700 nm
-- Each photosystem consists of\:
-  - a reaction-center complex (a type of protein complex) surrounded by light-harvesting complexes
-  - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
+- Scientists identified [*photosystem I (PS I)*]{underline=true} before [*photosystem II (PS II)*]{underline=true}.
+- Linear flow moves electrons from PS II through the cytochrome complex to PS I.
+- Reaction-center chlorophyll absorbs most strongly near 680 nm in PS II (P680) and 700 nm in PS I (P700).
+- Light-harvesting pigments transfer energy to each reaction center.
+
+@speaker-notes
+
+Other pigments absorb different wavelengths. The reaction center is a protein complex; after energy reaches it, an excited electron passes to the primary acceptor. The adjacent diagram shows the same sequence.
 
 === layout: big-image
 
@@ -181,7 +193,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-- Light-harvesting pigments absorb a photon and pass energy to the reaction center.
+- Light-harvesting pigments absorb photons and transfer energy to the reaction center.
 - The reaction center's special pair of chlorophyll *a* molecules transfers an excited electron to the primary electron acceptor.
 - The complex sits in the thylakoid membrane, between the stroma and thylakoid space.
 
@@ -213,8 +225,8 @@ Trace light energy and electron movement separately. The labelled source figure 
 
 @body
 
-- A photon hits a pigment and its energy is passed among pigment molecules until it excites P680
-- An excited electron from P680 is transferred to the primary electron acceptor
+- A pigment absorbs a photon. Pigments pass its energy to P680, where it excites an electron.
+- P680 transfers the excited electron to the primary electron acceptor.
 
 === layout: two-panels
 
@@ -243,18 +255,19 @@ Point to the numbered events in order: light arrives, then the excited electron 
 
 === layout: one-panel
 
-# *Where Does The Released Oxygen Come From?*
+# *Which Molecule Supplies Released O~2~?*
 
 @body
 
-A lab grows identical plants under two conditions:
+Identical plants get different oxygen-18 labels.
 
-- Group A receives water labeled with oxygen-18 (H~2~^18^O); carbon dioxide is ordinary.
-- Group B receives ordinary water; carbon dioxide is labeled with oxygen-18 (C^18^O~2~).
+{table-style=standard}
+| Group | Water | Carbon dioxide | Oxygen-18 in released O~2~? |
+| --- | --- | --- | --- |
+| A | H~2~^18^O | Ordinary | Yes |
+| B | Ordinary | C^18^O~2~ | No |
 
-The released oxygen gas from Group A contains oxygen-18. Gas from Group B does not.
-
-Write one claim about the oxygen source and one sentence of evidence-based reasoning on paper (2 min). Then compare with a partner and revise in a different color (2 min). Commit first so the evidence behind your choice is visible.
+Write a claim and one evidence-based sentence (2 min). Compare and revise in a different color (2 min).
 
 @speaker-notes
 
@@ -266,15 +279,13 @@ Prompt each student to identify both the source molecule and evidence. Ask partn
 
 @body
 
-- Claim: The oxygen gas released by photosynthesis comes from water.
-- Evidence: Oxygen-18 appears in the gas only when the water carries the label, not when carbon dioxide does.
-- Reasoning: The label tracks oxygen atoms. The result identifies water as the source of oxygen atoms in released O~2~; it is consistent with water supplying replacement electrons to PS II.
-
-The overall bookkeeping is: 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^. This records atoms and charge; it is not a one-step reaction.
+- Oxygen-18 appears in released O~2~ only when water is labeled. Water supplies its oxygen atoms.
+- Water also supplies replacement electrons to PS II; isotope evidence tracks atoms, not electrons.
+- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It summarizes bookkeeping, not a one-step reaction.
 
 @speaker-notes
 
-If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. Separate the source of oxygen atoms from the destination of electrons.
+If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. The isotope labels oxygen atoms, not electrons. Water also supplies replacement electrons to PS II. The equation balances atoms and charge; it summarizes bookkeeping, not a one-step reaction.
 
 === layout: multiple-choice
 
@@ -295,7 +306,11 @@ Crop biomass: about what % of seasonal sunlight?
 
 @body
 
-D (1%) is the closest choice for typical season-long conversion of incoming sunlight to crop biomass. Actual values vary with crop, location, and conditions and are often a few percent or less. This is a biomass-energy conversion estimate, not the share of photons absorbed by a leaf. Too little light limits photosynthesis; excess light can trigger photoinhibition and oxidative damage.
+D (1%) is the closest choice for typical season-long conversion of incoming sunlight to crop biomass. Actual values vary with crop, location, and conditions and are often a few percent or less. This is a biomass-energy conversion estimate, not the share of photons absorbed by a leaf. Too little light limits photosynthesis; too much light can slow photosynthesis and damage photosynthetic machinery.
+
+@speaker-notes
+
+The drop in photosynthesis is photoinhibition; damage from reactive oxygen compounds is oxidative damage.
 
 @citation
 
@@ -338,10 +353,12 @@ D (1%) is the closest choice for typical season-long conversion of incoming sunl
 
 @body
 
-- Pigments absorb light and pass energy toward the photosystem reaction center.
-- Excited chlorophyll transfers an electron to a primary acceptor; water supplies replacement electrons to PS II.
-- Oxygen gas released by photosynthesis comes from oxygen atoms in water.
-- Light reactions convert solar energy into chemical energy; excessive light can damage light-capturing structures.
+{table-style=standard}
+| Process | What moves or changes |
+| --- | --- |
+| Energy transfer | Antenna pigments pass energy to the reaction center. |
+| Electron transfer | Excited P680 sends an electron to the primary acceptor; water replaces it. |
+| Excess light | Photosynthesis can slow. Reactive oxygen can damage cells. |
 
 === layout: bookend
 
@@ -349,10 +366,9 @@ D (1%) is the closest choice for typical season-long conversion of incoming sunl
 
 @body
 
-- Light-harvesting pigments broaden the range of light captured by a photosystem.
-- Energy transfer among pigments is distinct from electron transfer out of the reaction center.
-- PS II replaces lost electrons by extracting them from water, releasing oxygen gas.
-- The answer to the oxygen-source question follows the isotope label: water, not carbon dioxide.
+- Antenna pigments pass light energy to reaction-center chlorophyll; excited electrons enter electron transport.
+- Water replaces electrons lost from PS II and supplies oxygen atoms in released O~2~.
+- Isotope evidence identifies water as the oxygen source. Excess light can damage photosynthetic machinery.
 
 === layout: theend
 

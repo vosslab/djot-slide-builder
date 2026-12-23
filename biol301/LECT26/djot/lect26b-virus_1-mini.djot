@@ -21,8 +21,8 @@ color-theme: genetics
 By the end of this lecture, you should be able to:
 
 - Describe what the early evidence established about viruses and what it left unresolved.
-- Relate virus particle structures to their relative scale.
-- Compare virus classification using genome, capsid, envelope, and host features.
+- Relate virus structures to their relative scale.
+- Classify viruses by genome, capsid, envelope, and host features.
 
 @citation
 
@@ -38,13 +38,13 @@ OpenStax, _Biology 2e_, sections 21.1 and 21.2.
 
 @left
 
-- *What Is A Virus?* Human viruses, virus and cancer, discovery, definition, and origin
-- *Properties* Pathway to reproduction
-- *Classification* Baltimore; disease, host, morphology, nucleic acid, and taxonomy
+- *What is a virus?* Human viruses, cancer, discovery, definitions, and origins.
+- *Properties* Virus reproduction.
+- *Classification* Baltimore groups; disease, host, morphology, nucleic acid, and taxonomy.
 
 @right
 
-- *Structure* Bacteriophages and their life cycle; helical and icosahedral forms; T-numbers; enveloped viruses, infection, influenza, retroviruses/HIV, and plant viruses
+- *Structure* Bacteriophages and life cycles; helical and icosahedral capsids, T numbers, envelopes, influenza, retroviruses, HIV, and plant viruses.
 
 === layout: section
 
@@ -58,8 +58,14 @@ OpenStax, _Biology 2e_, sections 21.1 and 21.2.
 
 - HIV is the virus name; AIDS is the associated syndrome.
 - HPV is a group of viruses; some types cause warts or cancers.
-- SARS-CoV-2 is a virus; SARS and MERS are disease names.
 - Measles is a disease caused by measles virus.
+
+{table-style=standard}
+| Virus | Disease |
+| --- | --- |
+| SARS-CoV-2 | COVID-19 |
+| SARS-CoV | SARS |
+| MERS-CoV | MERS |
 
 === layout: one-panel
 
@@ -67,7 +73,7 @@ OpenStax, _Biology 2e_, sections 21.1 and 21.2.
 
 @body
 
-- Using the examples on the previous slide, sort HIV, AIDS, HPV, SARS-CoV-2, SARS, MERS, measles, and measles virus as virus/group or disease/syndrome names. Explain one pairing.
+- Sort the names as viruses/groups, diseases, or syndromes. Explain one pairing: HIV, AIDS, HPV, SARS-CoV-2, SARS, MERS, measles, measles virus.
 - Optional class resource: [Shared disease list](https://docs.google.com/presentation/d/1csn9cWgYEWm2j8dqmAqa6wmfaKF93ovJqGqsOzuJb1k/edit?usp=sharing)
 
 @speaker-notes
@@ -103,7 +109,7 @@ Key: virus/group names are HIV, HPV, SARS-CoV-2, and measles virus; disease/synd
 
 @speaker-notes
 
-Ask students to identify virus names, illnesses, and broader disease categories. Chickenpox (varicella) and chikungunya name diseases caused by distinct viruses; CMV is a virus name. Many viruses can cause colds, including rhinoviruses, adenoviruses, and some endemic coronaviruses. The baseline list also named SARS among coronaviruses; distinguish SARS from typical common-cold viruses. SARS-CoV-2 can cause cold-like symptoms, but should not be presented as a typical common-cold virus. Hantavirus names a virus group; the diseases it causes vary.
+Ask students to sort the examples into virus names, illnesses, and broader disease categories. Chickenpox (varicella) and chikungunya are diseases caused by distinct viruses; CMV is a virus name. Many viruses can cause colds, including rhinoviruses, adenoviruses, and some endemic coronaviruses. Distinguish SARS from typical common-cold viruses. SARS-CoV-2 can cause cold-like symptoms, but it is not a typical common-cold virus. Hantavirus names a group of viruses; the diseases they cause vary.
 
 === layout: two-panels
 
@@ -119,6 +125,7 @@ Ask students to identify virus names, illnesses, and broader disease categories.
 - Respiratory Syncytial Virus (RSV)
 - Rotavirus
 - Rubella
+- Quick check: Which is the agent and which is the disease: varicella-zoster virus or shingles?
 
 @right
 
@@ -135,6 +142,7 @@ Ask students to identify virus names, illnesses, and broader disease categories.
 @speaker-notes
 
 Continue the sorting prompt: identify virus names, illnesses, and broader disease categories. A disease label does not always identify a single virus.
+Quick-check answer: varicella-zoster virus is the agent; shingles is the disease.
 
 === layout: two-panels
 
@@ -300,13 +308,13 @@ Use the particle illustration to connect the later structural evidence with the 
 
 @body
 
-The historical evidence shows that disease-causing material passed through a filter that retained visible bacteria. Which conclusion is best supported?
+Disease-causing material passed through a filter that retained visible bacteria. Which conclusion does this support?
 
-- A. The agent was smaller than bacteria retained by the filter, but the evidence did not yet identify its structure.
+- A. The agent was smaller than retained bacteria; its structure was not yet known.
 - B. The agent was a very small bacterial cell.
 - C. The agent was alive because it was associated with disease.
 
-Record A, B, or C and one sentence of evidence on paper or in typed notes. Take 2 minutes and keep your first answer visible. Then compare explanations with a partner for 2 minutes; revise or defend your answer in 1 minute.
+Write A, B, or C and one evidence sentence (2 min). Keep your first answer visible. Compare with a partner (2 min), then revise or defend your answer (1 min).
 
 @speaker-notes
 
@@ -318,10 +326,9 @@ Ask each student to commit before partner talk. The task is about what this hist
 
 @body
 
-- *Best supported: A.* Material that passed the filter was associated with disease, so the agent was smaller than bacteria retained by that filter.
-- This observation did not show that the agent was a cell or settle whether viruses are living.
-- Later evidence, including electron microscopy and structural study, addressed what the particles are made of and what they look like.
-- Keep the claim close to the observation: the filter result narrowed the possibilities; it did not answer every question about viruses.
+- *Best supported: A.* Disease-associated material passed through the filter, so the agent was smaller than the bacteria it retained.
+- The result did not show that the agent was a cell or settle whether viruses are living.
+- Later electron microscopy and structural study showed what virus particles look like and contain.
 
 @speaker-notes
 
@@ -333,11 +340,11 @@ Invite one pair to explain how the filter result supports a size comparison. If 
 
 @body
 
-- Early descriptions focused on what the newly observed agents did not do:
+- Early descriptions focused on features that set viruses apart:
   - Most could not be seen with a conventional light microscope.
   - They could not reproduce without living cells.
   - They passed through filters that retained visible bacteria.
-- Later evidence refined those descriptions and revealed viral structure.
+- Later evidence refined these descriptions and revealed viral structure.
 
 === layout: one-plus-two-panels
 
@@ -439,7 +446,7 @@ Accept either classification when the student names a criterion and connects it 
 
 @right
 
-![Cartoon virus with the speech bubble, “If I&#8217;m not alive, why does everyone want me dead?”, on a black background](assets/lect26b-virus_1-mini/image_012.png)
+![Cartoon virus with the speech bubble, "If I&#8217;m not alive, why does everyone want me dead?", on a black background](assets/lect26b-virus_1-mini/image_012.png)
 
 @citation
 
@@ -512,13 +519,10 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @body
 
-- Viruses vary greatly in their *host range*
-  - Also in their affinity for various tissues within a given host (*tissue tropism*) and the mechanisms by which they cause disease (*pathogenesis*).
-- Despite their similarity in properties such as *size, structure, and genome*
-- The members of some families cause a wide variety of syndromes
-  - There may be considerable overlap between the syndromes caused by very different viruses
-    - members of five families of viruses cause cough, sore throat, and runny nose.
-    - this can create problems in diagnosis
+- *Host range*: hosts or host cells a virus can infect.
+- *Tissue tropism*: tissues it infects. *Pathogenesis*: how it causes disease.
+- Similar viruses can cause different syndromes; viruses from different families can cause similar symptoms, such as cough, sore throat, and runny nose.
+- These overlaps can make diagnosis difficult.
 
 === layout: section
 
@@ -530,13 +534,11 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @body
 
-- [*type of nucleic acid*]{underline=true} (DNA or RNA)
-- [*number of strands*]{underline=true} of nucleic acid and their physical construction
-  - single- or double-stranded, linear, circular, circular with breaks, segmented
-- [*polarity*]{underline=true} of the viral genome
-  - RNA viruses in which the viral genome can be used directly as mRNA are by convention termed &#8216;positive-stranded&#8217; and those for which a transcript has first to be made are termed &#8216;negative-stranded&#8217;
-- [*symmetry*]{underline=true} of the nucleocapsid
-- presence or absence of a [*lipid envelope*]{underline=true}.
+- [*Type of nucleic acid*]{underline=true}: DNA or RNA.
+- [*Genome structure*]{underline=true}: single- or double-stranded; linear, circular, or segmented.
+- [*Polarity*]{underline=true}: an RNA genome that can serve directly as mRNA is called positive-sense. A negative-sense RNA genome must first be transcribed into a form that can serve as mRNA.
+- [*Nucleocapsid symmetry*]{underline=true}.
+- Presence or absence of a [*lipid envelope*]{underline=true}.
 
 === layout: two-panels
 
@@ -544,11 +546,8 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @left
 
-- Virus genomes consist of\:
-  - either DNA or RNA
-  - either single or double stranded
-- Some viruses convert their genomes from RNA to DNA
-  - or vice versa, for replication and transcription.
+- Viral genomes are made of DNA or RNA and can be single- or double-stranded.
+- Some viruses copy RNA into DNA or DNA into RNA as part of genome expression or replication.
 
 @right
 
@@ -562,10 +561,13 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 Two hypothetical virus records:
 
-- *Record A:* double-stranded DNA; icosahedral capsid; envelope present; animal host.
-- *Record B:* single-stranded RNA; helical capsid; no envelope; plant host.
+{table-style=standard}
+| Record | Reported evidence |
+| --- | --- |
+| A | Double-stranded DNA; icosahedral capsid; envelope; animal host |
+| B | Single-stranded RNA; helical capsid; no envelope; plant host |
 
-Individually, write one classification label for each record and name one feature each record does not report. Take 2 minutes. Compare evidence with a partner for 2 minutes, then revise or defend your labels in 1 minute.
+Write one classification label and one unreported feature for each (2 min). Compare with a partner (2 min), then revise or defend your labels (1 min).
 
 @speaker-notes
 
@@ -577,10 +579,13 @@ Students should use the reported features only. The profiles are teaching exampl
 
 @body
 
-- Record A can be described as a double-stranded DNA virus with an icosahedral capsid and envelope; its record names an animal host.
-- Record B can be described as a single-stranded RNA virus with a helical capsid and no envelope; its record names a plant host.
-- These features support different classification labels. They do not by themselves identify the virus or establish its disease effects.
-- The records do not state whether A's DNA is linear or circular, or whether B's RNA is positive- or negative-sense.
+{table-style=standard}
+| Record | Supported labels | Unreported feature |
+| --- | --- | --- |
+| A | Double-stranded DNA; icosahedral; enveloped; animal host | Linear or circular DNA? |
+| B | Single-stranded RNA; helical; no envelope; plant host | Positive- or negative-sense RNA? |
+
+These features support several labels, but identify neither virus nor disease. The records do not report these genome details.
 
 @citation
 
@@ -622,11 +627,12 @@ Ask students to point to the exact record feature supporting each label. The mis
 
 @body
 
-- Virus particles consist mainly of nucleic acid and protein
-  - arranged to form a regular geometric structure.
-  - some are surrounded by a membrane bilayer
-- Virus proteins protect the viral genome, identify and get the genome into the target cells
-  - Some viruses contain proteins with enzymatic functions
+{table-style=standard}
+| Particle feature | Role |
+| --- | --- |
+| Nucleic acid and protein | Form the regular particle structure |
+| Membrane bilayer (some viruses) | Surrounds the particle |
+| Viral proteins | Protect genome; help recognize and enter target cells; some act as enzymes |
 
 === layout: one-panel
 
@@ -634,10 +640,13 @@ Ask students to point to the exact record feature supporting each label. The mis
 
 @body
 
-- *Helical capsids* arrange protein subunits in a helix and often form elongated particles.
-- *Icosahedral capsids* have 20 triangular faces; the whole particle is often roughly spherical.
-- Some viruses have a lipid envelope around the capsid. The envelope is a layer, not a geometric shape.
-- *Complex particles*, such as T4 bacteriophage, combine structures such as a head and tail.
+{table-style=standard}
+| Feature | Description |
+| --- | --- |
+| *Helical capsid* | Protein subunits follow a spiral; particle often elongated |
+| *Icosahedral capsid* | 20 triangular faces; particle often roughly spherical |
+| *Lipid envelope* | Layer around some capsids, not a shape category |
+| *Complex particle* | T4 bacteriophage combines parts such as head and tail |
 
 === layout: one-panel
 
@@ -645,7 +654,7 @@ Ask students to point to the exact record feature supporting each label. The mis
 
 @body
 
-After the vocabulary slide, use the four-column comparison to describe the clearest shape or visible layer shown in each column. Which virus name tells you its host group?
+Use the terms on the next slide. For each of four columns, describe one visible shape or layer. Which virus name tells you the host group?
 
 Take 1 minute to answer individually, then compare with a partner for 1 minute.
 
@@ -661,18 +670,22 @@ influenza's helical nucleocapsid from the comparison diagram.
 
 @body
 
-- A [*capsid*]{underline=true} is the protein shell that encloses the viral genome
-- Capsids are built from protein subunits called [*capsomeres*]{underline=true}
-- Some viruses have a lipid bilayer called a [*viral envelope*]{underline=true} around the capsid.
-- [*Bacteriophages*]{underline=true}, also called [*phages*]{underline=true}, are viruses that infect bacteria
+- A [*capsid*]{underline=true} is the protein shell around a viral genome.
+- [*Capsomeres*]{underline=true} are capsid protein subunits.
+- A [*viral envelope*]{underline=true} is a lipid bilayer around some capsids.
+- [*Bacteriophages*]{underline=true} (*phages*) infect bacteria.
 
 === layout: one-panel
 
-# *Comparing Virus Structure And Scale*
+# *Find a Shape or Layer in Each Column*
 
 @body
 
 ![Comparison of tobacco mosaic virus, adenoviruses, influenza viruses, and bacteriophage T4](assets/lect26b-virus_1-mini/shapes-45.svg)
+
+@speaker-notes
+
+Start the two-minute activity when this image appears. Ask which virus name tells students the host group.
 
 === layout: one-panel
 
@@ -682,8 +695,8 @@ influenza's helical nucleocapsid from the comparison diagram.
 
 - *Tobacco mosaic virus:* helical capsid.
 - *Adenovirus:* icosahedral capsid with 20 triangular faces.
-- *Influenza virus:* helical nucleocapsid inside a lipid envelope.
-- *T4 bacteriophage:* complex head-and-tail particle; bacteriophage names its bacterial host group.
+- *Influenza virus:* a lipid envelope is visible; its helical nucleocapsid is inside.
+- *T4 bacteriophage:* complex head-and-tail particle. "Bacteriophage" names a virus that infects bacteria.
 
 An envelope is a layer around a particle, not a capsid geometry.
 
@@ -1096,10 +1109,10 @@ Compare only the general distinction: in temperate phages, virally encoded repre
 
 @body
 
-- Early filter evidence supported the existence of a disease-associated agent smaller than bacteria retained by the filter; it did not establish that the agent was a cell.
-- Virus particles vary in scale and structure. A genome is enclosed by a protein capsid, and some viruses also have a lipid envelope.
-- Classification can use host range, disease association, morphology, and genome features; no one feature answers every question.
-- Images and structural comparisons reveal particle features; observations support specific claims and leave other questions open.
+- Filter evidence supported a disease-associated agent smaller than retained bacteria; it did not establish a cell.
+- Virus particles vary in scale and structure. A protein capsid encloses the genome; some viruses also have a lipid envelope.
+- Classification uses host, disease, morphology, and genome features. No single feature answers every question.
+- Images show particle features; each observation supports specific claims and leaves others open.
 
 === layout: bookend
 

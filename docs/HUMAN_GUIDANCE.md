@@ -12,6 +12,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - I want BIOL 301 to cover the same content, with latitude in how we cover it. Ideally, use
   Creative Commons-licensed material, add active learning, and bring in BPQ problems to work
   through (December 23, 2026).
+- BIOL 301 is a third course in general biology. Use OpenStax as a good gauge of the expected
+  level. Advanced examples such as cancer are welcome when presented at this level.
 
 - I really like the Servier icons with beakers and similar lab imagery. Crop and normalize SVG
   content before placing it in slides (December 22, 2026).

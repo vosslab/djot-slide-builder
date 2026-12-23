@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Classify examples as catabolic or anabolic, kinetic or potential, and exergonic or endergonic.
-- State the two laws of thermodynamics and explain how each applies to living organisms.
-- Use the sign of a reaction's free-energy change (&#916;G) to identify net direction, and explain why it does not give reaction rate.
-- Calculate the net &#916;G of a coupled reaction, including ATP hydrolysis, and explain how a negative total can power cellular work.
-- Next class (11B, section 6.5): explain how enzymes lower activation energy and how allosteric regulators inhibit or activate enzyme activity.
+- Classify catabolic and anabolic, kinetic and potential, and exergonic and endergonic examples.
+- State the two thermodynamic laws and apply them to living organisms.
+- Use &#916;G to predict net direction, and explain why it does not give reaction rate.
+- Calculate net &#916;G for ATP-coupled reactions and explain how coupling powers cellular work.
+- Next class (11B, section 6.5): explain how enzymes lower activation energy and how allosteric regulators change enzyme activity.
 
 @citation
 
@@ -64,7 +64,7 @@ The activation-energy and allosteric-regulation objectives are for next period: 
 
 @speaker-notes
 
-Trace A to D across the original arrow figure. Identify each reaction and the enzyme that catalyzes that step.
+Trace A through D. At each arrow, name the reaction and the enzyme that catalyzes it.
 
 === layout: one-panel
 
@@ -159,7 +159,7 @@ Ask students to trace H to the three-residue polymer and OH to monomer 4. Distin
 - [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
   - The synthesis of protein from amino acids is an example of anabolism
 - [*Catabolic pathways*]{color=#990000 underline=true} convert complex molecules into simpler compounds; many release free energy overall
-  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
+  - Cellular respiration, the breakdown of glucose in the presence of oxygen, is a catabolic pathway
 
 === layout: section
 
@@ -193,7 +193,7 @@ Ask students to trace H to the three-residue polymer and OH to monomer 4. Distin
 
 @speaker-notes
 
-Use the four native labels to link position and motion to changes in potential and kinetic energy. The original photo and its embedded Pearson credit are retained.
+Use the labels to connect position and motion to potential and kinetic energy.
 
 === layout: multiple-choice
 
@@ -235,7 +235,7 @@ Which of the following is an example of potential rather than kinetic energy?
 
 @speaker-notes
 
-Follow panels (a) and (b) from chemical energy to released heat and products. Clarify that entropy may decrease locally while the total for the system and surroundings increases.
+Follow panels (a) and (b) from chemical energy to products and released heat. Entropy can decrease locally, but the total for the system and surroundings increases.
 
 === layout: one-panel
 
@@ -247,7 +247,7 @@ Follow panels (a) and (b) from chemical energy to released heat and products. Cl
   - Energy can be neither created nor destroyed. It can only change forms.
   - [Conservation of Energy]{underline=true}
 - [Second Law of Thermodynamics\:]{underline=true}
-  - The total entropy of a system and its surroundings increases during an energy transfer; entropy can decrease locally when the surroundings increase more.
+  - During an energy transfer, the total entropy of a system and its surroundings increases. Entropy can decrease locally if the surroundings increase more.
 
 === layout: section
 
@@ -282,7 +282,7 @@ Follow panels (a) and (b) from chemical energy to released heat and products. Cl
 For living organisms, which of the following is an important consequence of the first law of thermodynamics?
 
 - A) The energy content of an organism is constant.
-- B) The organism ultimately must obtain all of the necessary energy for life from its environment.
+- B) The organism must ultimately obtain all energy needed for life from its environment.
 - C) The energy of an organism decreases with time as the organism grows in complexity.
 - D) Organisms grow by converting energy into organic matter.
 
@@ -326,13 +326,13 @@ For living organisms, which of the following is an important consequence of the 
 
 @question
 
-How do living organisms create macromolecules, organelles, cells, tissues, and complex higher-order structures?
+How can organisms build complex structures without violating thermodynamics?
 
-- A. The laws of thermodynamics do not apply to living organisms.
-- B. Living organisms create order by using energy from the sun.
-- C. Living organisms create order locally, but the energy transformations generate waste heat that increases the entropy of the universe.
-- D. Living organisms are able to transform energy into entropy.
-- E. Conversion of energy from one form to another is always accompanied by some gain of free energy.
+- A. Thermodynamic laws do not apply to living organisms.
+- B. Sunlight alone creates order in organisms.
+- C. Organisms create local order; waste heat increases the universe's entropy.
+- D. Organisms transform energy into entropy.
+- E. Every energy conversion increases free energy.
 
 @answer
 
@@ -344,7 +344,7 @@ How do living organisms create macromolecules, organelles, cells, tissues, and c
 @body
 
 - The evolution of more complex organisms does not violate the second law of thermodynamics
-- Entropy (disorder) may decrease in an organism, but the universe&#8217;s total entropy increases
+- Entropy (disorder) may decrease within an organism, but the universe&#8217;s total entropy increases
 
 === layout: section
 
@@ -356,9 +356,8 @@ How do living organisms create macromolecules, organelles, cells, tissues, and c
 
 @body
 
-- Biologists want to know which reactions occur spontaneously and which require input of energy
-- To do so, they need to determine energy changes that occur in chemical reactions
-- A living system&#8217;s [*free energy*]{underline=true} is energy available to do work at fixed temperature and pressure
+- Biologists use a reaction's free-energy change to ask whether it can proceed spontaneously or needs energy input.
+- A living system's [*free energy*]{underline=true} is energy available for work at fixed temperature and pressure.
 
 === layout: one-panel
 
@@ -366,10 +365,12 @@ How do living organisms create macromolecules, organelles, cells, tissues, and c
 
 @body
 
-- At fixed temperature and pressure, a reaction&#8217;s change in [free energy]{underline=true} (&#8710;_G_) depends on the change in [enthalpy]{color=red underline=true} (&#8710;_H_), the change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
-- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
-- A reaction with [negative &#8710;G]{underline=true} can proceed spontaneously in the forward direction
-- Spontaneous processes can be harnessed to [perform work]{underline=true}
+At fixed temperature and pressure, free-energy change depends on enthalpy, entropy, and temperature in Kelvin:
+
+$$\Delta G = \Delta H - T\Delta S$$
+
+- Negative &#8710;G favors the forward reaction.
+- Spontaneous processes can be harnessed to perform work.
 
 === layout: multiple-choice
 
@@ -391,13 +392,13 @@ The mathematical expression for the change in free energy of a system is &#916;G
 
 @body
 
-- When sodium chloride (table salt) crystals dissolve in water, the temperature of the solution decreases.
-- This means that, for dissociation of Na^+^ and Cl^&#8211;^ ions,
-  - A. the change in enthalpy (&Delta;H) is negative.
-  - B. the change in enthalpy (&Delta;H) is positive, but T&Delta;S is larger.
-  - C. the reaction cannot occur spontaneously.
+When NaCl crystals dissolve, the solution cools. For dissociation into Na^+^ and Cl^&#8211;^, which statement fits?
 
-- 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
+- A. &#8710;H is negative.
+- B. &#8710;H is positive, but T&#8710;S is larger.
+- C. The reaction cannot occur spontaneously.
+
+$$\Delta G = \Delta H - T\Delta S$$
 
 => appear
 [Answer\: B]{color=red}
@@ -407,9 +408,9 @@ The mathematical expression for the change in free energy of a system is &#916;G
 
 @body
 
-- In a closed system at fixed temperature and pressure, [*equilibrium*]{underline=true} is a minimum of system free energy (_G_)
-- For a reaction at equilibrium, [&#8710;G = 0]{underline=true}: there is no net thermodynamic driving force in either direction
-- [*Prediction:*]{underline=true} At equilibrium, do both reactions stop?
+- At fixed temperature and pressure, [*equilibrium*]{underline=true} is a minimum of system free energy (_G_).
+- At equilibrium, [&#8710;G = 0]{underline=true}: neither direction has a net thermodynamic driving force.
+- [*Prediction:*]{underline=true} Do reactions stop at equilibrium?
 
 @speaker-notes
 
@@ -446,8 +447,8 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 @body
 
 - The concept of free energy can be applied to the chemistry of life&#8217;s processes
-- An [*exergonic reaction*]{color=red underline=true} proceeds with a net release of free energy and is spontaneous
-- An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
+- An [*exergonic reaction*]{color=red underline=true} releases free energy overall and is spontaneous
+- An [*endergonic reaction*]{color=blue underline=true} takes up free energy from its surroundings and is non-spontaneous
 
 === layout: big-image
 
@@ -461,7 +462,7 @@ Which arrow tells you the net free-energy change? Why must this downhill reactio
 
 @speaker-notes
 
-Answer key: the vertical axis is free energy (G), and the horizontal axis is reaction progress, not time. Reactants start higher in free energy than products, so the endpoint drop is &#8710;G < 0 and the net reaction releases free energy. The upward arrow from the reactant level to the peak is the activation-energy barrier: even this downhill net reaction must cross it. The sign predicts net thermodynamic direction, not rate.
+The vertical axis is free energy (G); the horizontal axis is reaction progress, not time. Reactants start above products, so the endpoint drop is &#8710;G < 0 and the net reaction releases free energy. The arrow from the reactant level to the peak marks the activation-energy barrier. Even this downhill reaction must cross it. The sign of &#8710;G predicts net direction, not rate.
 
 === layout: one-panel
 
@@ -487,7 +488,7 @@ Answer key: the vertical axis is free energy (G), and the horizontal axis is rea
 
 @speaker-notes
 
-Under standard biochemical conditions, products have 686 kcal less free energy per mole of glucose than reactants. This is the available drop, not energy all captured as useful work. Actual cellular &#8710;G varies as conditions change.
+Under standard biochemical conditions, products have 686 kcal less free energy per mole of glucose than reactants. Cells capture only part of that drop as useful work. Actual cellular &#8710;G varies with conditions.
 
 === layout: one-panel
 
@@ -495,13 +496,13 @@ Under standard biochemical conditions, products have 686 kcal less free energy p
 
 @body
 
-- For cellular respiration, the net reaction has standard &#8710;G&#176;&#8242; = &#8211;686 kcal/mol glucose: products have less free energy than reactants, so the net direction is exergonic. Actual cellular &#8710;G varies with conditions.
-- A negative &#8710;G tells us about the favored direction and available free energy, not how quickly the reaction proceeds.
-- Even an exergonic reaction needs an initial activation-energy input. A large activation barrier can make it slow.
+- Respiration has standard &#8710;G&#176;&#8242; = &#8211;686 kcal/mol glucose; actual cellular &#8710;G varies with conditions.
+- Negative &#8710;G favors products but does not predict reaction rate.
+- A large activation-energy barrier can make an exergonic reaction slow.
 
 @speaker-notes
 
-Worked case: cellular respiration has a strongly negative overall &#8710;G, but that value alone is not a rate measurement. Use the activation-energy barrier to explain why favorable direction and speed are different questions.
+Use cellular respiration as the example: its overall &#8710;G is strongly negative, but that value does not measure its rate. Point to the activation-energy barrier to show why favored direction and speed are separate questions.
 
 === layout: one-panel
 
@@ -509,15 +510,16 @@ Worked case: cellular respiration has a strongly negative overall &#8710;G, but 
 
 @body
 
-Classify each net process as exergonic or endergonic from its &#8710;G. Then write one sentence explaining whether the sign predicts reaction rate.
+Classify each process from its standard-condition &#8710;G. Does the sign predict its rate?
 
-Use the stated values as standard-condition estimates.
+{table-style=standard}
+| Net process | Standard &#8710;G |
+| --- | --- |
+| Cellular respiration | &#8211;686 kcal/mol glucose |
+| Glutamine synthesis alone | +3.4 kcal/mol |
+| Synthesis coupled to ATP hydrolysis | &#8211;3.9 kcal/mol |
 
-- A. Cellular respiration: &#8710;G = &#8211;686 kcal/mol
-- B. Glutamine synthesis by itself: &#8710;G = +3.4 kcal/mol
-- C. Glutamine synthesis coupled to ATP hydrolysis: net &#8710;G = &#8211;3.9 kcal/mol
-
-Write your first classifications and one rate statement on paper in 90 seconds. Circle them before turning to a partner; that first answer lets you compare reasoning rather than copy a result. Discuss for 90 seconds, then star one revision and add why.
+Write classifications and one rate statement (90 s). Compare with a partner (90 s); star one revision and explain it.
 
 @citation
 
@@ -525,7 +527,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give 90 seconds for private commitment, then 90 seconds for paired explanation and revision. Invite students to report how they used the sign of &#8710;G. Do not reveal the classifications before the next slide.
+Allow 90 seconds for individual answers, then 90 seconds for partners to compare and revise. Ask how they used the sign of &#8710;G. Keep the classifications hidden until the next slide.
 
 === layout: one-panel
 
@@ -533,14 +535,18 @@ Give 90 seconds for private commitment, then 90 seconds for paired explanation a
 
 @body
 
-- A. Cellular respiration is exergonic: &#8710;G < 0, so the net reaction releases free energy and favors products. This does not tell us its rate.
-- B. Glutamine synthesis alone is endergonic: &#8710;G > 0, so it requires an energy input.
-- C. Coupling that synthesis to ATP hydrolysis makes the combined process exergonic: +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol under standard biochemical conditions.
-- Each reaction can still have an activation-energy barrier. A negative net &#8710;G does not mean the reaction is fast.
+{table-style=standard}
+| Process | Classification and reasoning |
+| --- | --- |
+| Respiration | Exergonic; &#8710;G < 0 favors products, not a specific rate. |
+| Glutamine synthesis | Endergonic; &#8710;G > 0 requires energy input. |
+| Coupled synthesis | Exergonic: +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol. |
+
+All three reactions can have activation-energy barriers; negative net &#8710;G does not mean fast.
 
 @speaker-notes
 
-Ask pairs to compare their first answer with the feedback and name one revision. Emphasize that the sign predicts net thermodynamic direction; activation energy and catalysts affect rate.
+Ask partners to compare their first answers with the feedback and name one revision. The sign predicts net direction; activation energy and catalysts affect rate.
 
 === layout: big-image
 
@@ -554,7 +560,7 @@ Products finish higher in free energy. What does that tell you about &#8710;G an
 
 @speaker-notes
 
-Answer key: the vertical axis is free energy (G), and the horizontal axis is reaction progress, not time. Products finish above the reactants in free energy, so the endpoint rise is &#8710;G > 0; the endergonic net reaction requires an energy input and does not proceed spontaneously in the forward direction. The upward arrow from the reactant level to the peak marks the activation-energy barrier. Endpoint height difference gives the net free-energy change; it does not measure the barrier or reaction rate.
+The vertical axis is free energy (G); the horizontal axis is reaction progress, not time. Products finish above reactants, so &#8710;G > 0. The net reaction needs an energy input and is not spontaneous in the forward direction. The arrow from the reactant level to the peak marks the activation-energy barrier. The endpoint difference gives net free-energy change, not barrier size or reaction rate.
 
 === layout: two-panels
 
@@ -616,11 +622,9 @@ Which of the following types of reactions would decrease the entropy within a ce
 
 @body
 
-- Reactions in a closed system eventually reach equilibrium and then do no work
-- Cells are [*not in equilibrium*]{underline=true}
-- They are [*open systems*]{underline=true} experiencing a constant flow of materials
-  - A defining feature of life is that metabolism is never at equilibrium
-  - Closed and open hydroelectric systems can serve as analogies
+- Closed systems reach equilibrium when no net thermodynamic driving force remains (&#8710;G = 0).
+- Cells are [*open systems*]{underline=true}; constant material flow keeps metabolism away from equilibrium.
+- Closed and open hydroelectric systems illustrate the difference.
 
 === layout: two-panels
 
@@ -661,9 +665,9 @@ Incoming water drives flow through three successive turbines. Each step releases
 @body
 
 - A cell does three main kinds of work\:
-  - [*Mechanical work*]{underline=true}, beating of cilia, contraction of muscle cells, and movement of chromosomes.
-  - [*Transport work*]{underline=true}, pumping substances across membranes against the direction of spontaneous movement.
-  - [*Chemical work*]{underline=true}, driving endergonic reactions such as the synthesis of polymers from monomers.
+  - [*Mechanical work*]{underline=true}: beating cilia, contracting muscle cells, and moving chromosomes.
+  - [*Transport work*]{underline=true}: pumping substances across membranes against their spontaneous direction of movement.
+  - [*Chemical work*]{underline=true}: driving endergonic reactions such as building polymers from monomers.
 
 === layout: one-panel
 
@@ -726,7 +730,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Point to the terminal gamma phosphate on ATP. Hydrolysis with water produces ADP and inorganic phosphate (P~i~). The standard biochemical value is &#8710;G&#176;&#8242; = &#8211;7.3 kcal/mol; cellular values vary with reactant and product concentrations. Explain that breaking a bond requires energy. Net hydrolysis releases free energy because the products have lower free energy than ATP and water; some released free energy can be coupled to work, while some dissipates as heat. Do not describe energy as coming from bond breaking alone.
+Point to ATP's terminal gamma phosphate. Hydrolysis uses water and produces ADP and inorganic phosphate (P~i~). The standard biochemical &#8710;G&#176;&#8242; is &#8211;7.3 kcal/mol; cellular values vary with reactant and product concentrations. Breaking a bond requires energy, but the overall hydrolysis reaction releases free energy because its products have lower free energy than ATP and water. Some of that energy can drive work; some is lost as heat.
 
 === layout: one-panel
 
@@ -734,9 +738,8 @@ Point to the terminal gamma phosphate on ATP. Hydrolysis with water produces ADP
 
 @body
 
-- The three types of cellular work (mechanical, transport, and chemical) are powered by the hydrolysis of ATP
-- In the cell, the energy from the exergonic reaction of ATP hydrolysis can be used to drive an endergonic reaction
-- Overall, the coupled reactions are exergonic
+- ATP hydrolysis can power mechanical, transport, and chemical work.
+- Cells couple this exergonic reaction to endergonic reactions. The combined process is exergonic.
 
 === layout: big-image
 
@@ -754,7 +757,7 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-Trace the figure from glutamate plus ammonia to glutamine, then follow ATP phosphorylation and phosphate displacement. The labeled bottom row shows the net standard-condition sum, +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol. The figure is the source's complete three-part coupling example, cropped from page 59 of the archived 2024 lecture PDF.
+Follow the figure from glutamate plus ammonia to glutamine, then trace ATP phosphorylation and phosphate displacement. The bottom row gives the net standard-condition sum: +3.4 + (&#8211;7.3) = &#8211;3.9 kcal/mol.
 
 === layout: two-panels
 
@@ -772,7 +775,7 @@ Trace the ATP-dependent phosphate transfers in the coupling diagram. How do they
 
 @speaker-notes
 
-Use the native values to model addition of free-energy changes. Ask students to name the ATP-dependent phosphate-transfer steps in the coupling diagram and connect them to the arithmetic. The negative total predicts a favorable net direction under the standard biochemical conditions in this model; it does not by itself specify reaction rate. These standard values are illustrative, and cellular values vary with conditions.
+Add the free-energy changes shown. Ask students to identify the ATP-dependent phosphate transfers and connect them to the arithmetic. The negative total predicts a favorable net direction under these standard biochemical conditions; it does not give the reaction rate. Cellular values vary with conditions.
 
 === layout: big-image
 
@@ -790,7 +793,7 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-Point to the transport protein and solute in the upper example, then the vesicle, motor protein, and cytoskeletal track below. Connect ATP phosphorylation with transport and ATP binding plus hydrolysis with mechanical movement. The complete labeled figure was cropped from page 61 of the archived 2024 lecture PDF.
+Point to the transport protein and solute above, then the vesicle, motor protein, and cytoskeletal track below. Connect ATP phosphorylation to transport, and ATP binding and hydrolysis to mechanical movement.
 
 === layout: two-panels
 

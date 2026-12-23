@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how protein cleavage and chemical modification can change a protein after translation.
-- Use protein abundance and activity evidence to distinguish changes in protein amount from changes in protein function.
-- Explain how ubiquitin tagging can change protein abundance by promoting degradation.
+- Explain how cleavage and chemical modifications can change a protein after translation.
+- Use protein abundance and activity measurements to tell whether a protein's amount or function changed.
+- Explain how ubiquitin tagging can lower protein abundance by promoting degradation.
 
 @citation
 
@@ -39,7 +39,7 @@ OpenStax, _Biology 2e_, sections 16.6 and 16.7.
 
 @speaker-notes
 
-Summary of key concepts: eukaryotic regulation of gene expression (part 1).
+This figure reviews several ways eukaryotic cells regulate gene expression.
 
 === layout: section
 
@@ -51,7 +51,7 @@ Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 @left
 
-- After polypeptide chains are synthesized, they often must undergo post-translational modification before they can perform their functions
+- After synthesis, many polypeptide chains need post-translational modifications before they can function.
 
 @right
 
@@ -88,9 +88,8 @@ Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 @left
 
-- Sometimes whole blocks of amino acids are removed from the polypeptide, for instance certain enzymes synthesized as inactive precursors
-- These are activated by removal of sequences from one end of the protein
-- Transport of proteins may require removal of a signal sequence and some have internal amino acids that must be removed
+- Some proteins are made as inactive precursors. Removing a stretch of amino acids can activate them.
+- A protein may also lose its signal sequence during transport. Some proteins have internal amino acids removed as well.
 
 @right
 
@@ -108,7 +107,7 @@ Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 @right
 
-- After translation, protein cleavage and chemical-group addition are subject to control.
+- Cells regulate protein cleavage and the addition of chemical groups after translation.
 
 - Insulin is cut to form two peptides.
 
@@ -122,8 +121,8 @@ Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 @right
 
-- Covalently attach a functional group or molecule to protein
-- Examples of Covalent Modification\:
+- A functional group or molecule attaches to the protein by a covalent bond.
+- Examples of covalent modification\:
   - Sugars - Glycosylation
   - Proteins - Ubiquitination
   - Chemical group - Phosphorylation
@@ -142,7 +141,7 @@ Summary of key concepts: eukaryotic regulation of gene expression (part 1).
 
 @speaker-notes
 
-Protein processing after translation includes cleavage and addition of chemical groups.
+Point out that cells can process proteins after translation by cutting them or adding chemical groups.
 
 === layout: two-panels
 
@@ -179,11 +178,10 @@ Protein processing after translation includes cleavage and addition of chemical 
 
 @right
 
-- Edwin Krebs and Edmond Fischer, Nobel Prize in 1992
-  - Performed by protein kinases
-- Phosphorylation activates or deactivates many protein enzymes
-  - Typically induces a conformational change in the phosphorylated protein
-  - Basis for signal transduction
+- Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for work on phosphorylation.
+- Protein kinases add phosphate groups; other enzymes remove them.
+- Phosphorylation can activate or deactivate an enzyme, often by changing its shape.
+- Cells use phosphorylation in signal transduction.
 
 === layout: two-panels
 
@@ -195,14 +193,14 @@ Protein processing after translation includes cleavage and addition of chemical 
 
 @right
 
-- Human kinases: ~518, about 2% of genes.
-- They may modify 30% of human proteins.
-- Groups: serine/threonine and tyrosine.
-- Misregulation is linked to disease, including cancer.
+- Humans have about 518 kinases, encoded by about 2% of genes.
+- Kinases may modify about 30% of human proteins.
+- Major groups include serine/threonine kinases and tyrosine kinases.
+- Misregulated kinases are linked to diseases, including cancer.
 
 @speaker-notes
 
-Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for work on reversible protein phosphorylation. Kinase activity may modify about 30% of human proteins. Misregulation is a frequent cause of disease, particularly cancer.
+Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for their work on reversible protein phosphorylation. Kinases may modify about 30% of human proteins. Misregulated kinases are linked to diseases, including cancer.
 
 === layout: section
 
@@ -214,17 +212,17 @@ Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for work on reversi
 
 @left
 
-- Abundance = protein amount per cell.
-- Activity = function per equal amount of protein.
+- Abundance: the amount of a protein per cell.
+- Activity: the function of equal amounts of protein.
 
 @right
 
-- A phosphate group can change the activity of a protein.
-- Ubiquitin tagging can send a protein for degradation and lower its abundance.
+- Phosphorylation can change a protein's activity.
+- Ubiquitin tagging can send a protein for degradation, lowering its abundance.
 
 @speaker-notes
 
-Separate protein amount per cell from activity per equal amount of protein. Activity can change while abundance stays stable, pointing to regulation of protein function. A change in abundance can reflect altered production or degradation. Whole-cell activity alone can change just because protein abundance changed.
+Keep protein amount per cell separate from activity per equal amount of protein. A protein's activity can change while its abundance stays the same, which points to regulation of function. A change in abundance can reflect a change in production or degradation. Whole-cell activity can also change just because protein abundance changed.
 
 === layout: two-panels
 
@@ -232,22 +230,23 @@ Separate protein amount per cell from activity per equal amount of protein. Acti
 
 @left
 
-- Compare the two conditions. Record one classification and one evidence-based reason on paper.
-- Protein P: abundance 100 units in both conditions; activity per equal amount is 40 in A and 90 in B.
-- Protein Q: abundance 100 units in A and 50 in B; activity per equal amount is 10 in both.
-- Commit before discussion so you can compare your reasoning with a partner.
+{table-style=standard}
+| Protein measure (units) | A | B |
+| --- | --- | --- |
+| P: abundance per cell | 100 | 100 |
+| P: activity/equal amount | 40 | 90 |
+| Q: abundance per cell | 100 | 50 |
+| Q: activity/equal amount | 10 | 10 |
 
 @right
 
-- Choose for each protein:
-  - Mainly a change in protein activity
-  - Mainly a change in protein abundance
-- *Individual: 2 minutes.*
-- *Pair discussion or solo revision: 2 minutes.*
+- Compare conditions A and B. For each protein, choose mainly activity or mainly abundance.
+- Give one reason from the measurements.
+- *Work alone: 2 minutes. Discuss or revise: 2 minutes.*
 
 @speaker-notes
 
-Ask students to commit to P and Q separately. The values are a simplified evidence set: abundance is measured per cell and activity is measured per equal amount of the protein. Do not ask how the measurements were made.
+Have students classify P and Q separately. These simplified measurements report abundance per cell and activity per equal amount of protein. Do not ask how the measurements were made.
 
 === layout: two-panels
 
@@ -255,20 +254,18 @@ Ask students to commit to P and Q separately. The values are a simplified eviden
 
 @left
 
-- *Protein P:* activity regulation is the best fit.
-- Its abundance is stable, while its activity per equal amount changes.
-- *Protein Q:* abundance regulation is the best fit.
-- Its abundance falls, while activity per equal amount stays the same.
+- *Protein P:* Activity fits best. Abundance stays constant; activity per equal amount rises.
+- *Protein Q:* Abundance fits best. Abundance falls; activity per equal amount stays constant.
 
 @right
 
-- A lower protein amount alone does not tell us whether production slowed or degradation increased.
-- If more Q is ubiquitin-tagged, that evidence fits increased degradation.
-- A likely error is to call every change in total activity a change in protein function.
+- Lower abundance alone cannot show whether production slowed or degradation increased.
+- More ubiquitin-tagged Q would be consistent with increased degradation.
+- A change in total activity does not prove protein function changed.
 
 @speaker-notes
 
-Reinforce that the activity comparison is normalized to equal protein amount. Q's lower abundance could arise from lower production or faster degradation; the additional ubiquitin evidence supports degradation but is not, by itself, a complete causal test.
+Remind students that activity is compared at equal protein amounts. Q's lower abundance could reflect lower production or faster degradation. More ubiquitin tagging supports the degradation explanation, but does not by itself prove the cause.
 
 === layout: section
 
@@ -284,14 +281,14 @@ Reinforce that the activity comparison is normalized to equal protein amount. Q'
 
 @right
 
-- Ubiquitin: conserved, 76 aa, 8.6 kDa.
-- Attaches through 7 lysines, often Lys48 or Lys63.
-- Human and yeast ubiquitin share 96% identity.
-- Present in eukaryotes; absent from prokaryotes.
+- Ubiquitin is a conserved protein of 76 amino acids and 8.6 kDa.
+- It can attach through any of its seven lysines; Lys48 and Lys63 are common sites.
+- Human and yeast ubiquitin are 96% identical.
+- Ubiquitin is found in eukaryotes, not prokaryotes.
 
 @speaker-notes
 
-The 96% human-yeast identity is 73 of 76 amino acids. Ubiquitin attachment may use any of its seven lysine residues; Lys48 and Lys63 are the most common sites noted here.
+Human and yeast ubiquitin differ at three of 76 amino acids. Ubiquitin can attach through any of its seven lysine residues; Lys48 and Lys63 are common sites.
 
 === layout: two-panels
 
@@ -299,9 +296,9 @@ The 96% human-yeast identity is 73 of 76 amino acids. Ubiquitin attachment may u
 
 @left
 
-- Attach several ubiquitin proteins to a protein
-- Protein is then targeted for degradation
-- The C-terminus attaches to the lysine of the previous ubiquitin
+- Several ubiquitin molecules can attach to a target protein.
+- The ubiquitin-tagged protein can then be targeted for degradation.
+- Each ubiquitin's C-terminus attaches to a lysine on the preceding ubiquitin.
 
 @right
 
@@ -331,11 +328,11 @@ The 96% human-yeast identity is 73 of 76 amino acids. Ubiquitin attachment may u
 
 @caption
 
-*Protein degradation.* Which components return for reuse? *Proteasomes* bind proteins and degrade them into peptides while ubiquitin is released for reuse.
+*Protein degradation.* Which components return for reuse? Proteasomes break the tagged protein into peptides, while ubiquitin is released for reuse.
 
 @speaker-notes
 
-Proteasomes and ubiquitin are reused; the target protein is cut into peptides.
+The proteasome and ubiquitin can be reused. The target protein is cut into peptides.
 
 === layout: section
 
@@ -347,10 +344,10 @@ Proteasomes and ubiquitin are reused; the target protein is cut into peptides.
 
 @body
 
-- Translation makes a polypeptide; processing can make it functional, change its activity, or direct its location.
-- Phosphorylation can alter protein activity.
-- Ubiquitin tagging can direct proteins to proteasomes for degradation.
-- Compare protein abundance with activity per equal amount of protein to locate the regulated level.
+- Translation makes a polypeptide. Processing can activate it, change its activity, or direct where it goes.
+- Phosphorylation can change protein activity.
+- Ubiquitin tagging can direct a protein to a proteasome for degradation.
+- Compare protein abundance with activity per equal amount of protein to identify what changed.
 
 === layout: bookend
 

@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Distinguish major cancer classes by the tissue or cell type where they begin.
-- Classify familiar examples as carcinomas, sarcomas, lymphomas, or leukemias.
-- Connect cancer incidence examples with the questions of causes, prevention, and research that follow.
+- Identify major cancer classes by the tissue or cell type where they begin.
+- Classify examples as carcinomas, sarcomas, lymphomas, or leukemias.
+- Tell an incidence rate per 100,000 from a case count, and explain why a rate alone does not give the total.
 
 @citation
 
@@ -68,27 +68,43 @@ Breast, lung, prostate, skin cancer (melanoma), and leukemia.
 
 @left
 
-- Cancers are classified according to their location and the type of tissue\:
-  - Carcinomas\: epithelial cells
-  - Sarcomas\: supporting tissues
-  - Lymphomas\: lymphatic cells
-  - Leukemias\: blood-forming tissues
+- Broad cancer classes are named for the tissue or cell where they begin.
+  - Carcinomas begin in lining cells (epithelial cells).
+  - Sarcomas begin in connective or other supporting tissues.
+  - Leukemias begin in blood-forming tissues.
+  - Lymphomas begin in lymphocytes, a kind of white blood cell.
 
 @right
 
 ![Table grouping epithelial, connective, lymphoid, neural, and mixed origins with tissue types and example malignant tumors](assets/lect23d-cancer_3_types/image_001.png)
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Classify By Tissue Of Origin
+# Classify by Tissue of Origin
 
-@body
+@left
 
-Use these origin clues. Many cancers in the breast, prostate, lung, and colorectum begin in epithelial lining cells. Leukemia begins in blood-forming tissue. Lymphoma begins in lymphocytes. Classify all six using carcinoma, sarcoma, lymphoma, and leukemia. Terms may repeat or go unused. Work alone for 2 minutes and write one origin clue for each classification. Commit before comparing so you can see which distinctions need attention. Compare with a partner for 2 minutes, then use 1 minute to revise one answer and add its supporting clue.
+{table-style=standard}
+| Report | Origin clue |
+| --- | --- |
+| A | Breast duct lining |
+| B | Connective tissue |
+| C | Blood-forming cells in bone marrow |
+| D | Lymphocytes |
+| E | Lung only |
+| F | Skin only |
+
+@right
+
+Which reports support a class? Where is more evidence needed?
+
+1. Solo, 2 min: Choose a class or name the missing evidence.
+2. Partners, 2 min: Compare and explain your choices.
+3. Revise, 1 min: Keep your first answer; revise one with a reason.
 
 @speaker-notes
 
-After the existing tissue-type overview, have students commit individually before discussing. Emphasize that the labels describe broad origins; they are not a clinical diagnosis.
+After the existing tissue-type overview, have students commit individually before discussing. Emphasize that the labels describe broad origins. They are not a clinical diagnosis. The two site-only reports cannot be classified from the organ name because the tissue or cell of origin is not given.
 
 === layout: one-panel
 
@@ -96,15 +112,20 @@ After the existing tissue-type overview, have students commit individually befor
 
 @body
 
-- For the epithelial-origin cases in the prompt, the class is carcinoma. Many cancers arising in the breast, prostate, lung, and colorectum begin in epithelial tissue; an organ name alone does not establish the class of every tumor there.
-- Leukemias arise in blood-forming tissues; lymphomas begin in lymphocytes.
-- Sarcoma is the class for cancers that begin in supporting tissues.
+{table-style=standard}
+| Origin clue | Broad class |
+| --- | --- |
+| Cells lining a breast duct (epithelial tissue) | Carcinoma |
+| Connective or supporting tissue | Sarcoma |
+| Blood-forming cells in bone marrow | Leukemia |
+| Lymphocytes, a kind of white blood cell | Lymphoma |
+| Lung or skin named, but no tissue or cell of origin given | Not enough evidence |
 
-Revise any answer that treated an organ name as a separate major class. The broad class follows the tissue or cell of origin.
+Revise any answer based on an organ name alone. Broad classes follow the tissue or cell where the cancer begins.
 
 @speaker-notes
 
-Ask pairs to name the clue that changed or strengthened their classification. Keep this at the level of broad tissue origin, not individual diagnosis.
+Ask pairs to name the clue that changed or strengthened their classification. Keep this at the level of broad tissue origin, not individual diagnosis. Check that students can distinguish an organ location from evidence about the cells where a cancer began.
 
 === layout: one-panel
 
@@ -125,11 +146,11 @@ Source: Molecular Biology of the Cell, 4th Edition.
 
 @caption
 
-Incidence rates and case counts, 2015-19. Which of female breast and lung/bronchus has the higher rate per 100,000, and what is its case count?
+Incidence counts new cases. A rate per 100,000 and a total case count measure different things. Which site has the higher rate? Does that alone tell you which has more cases?
 
 @speaker-notes
 
-Key (incidence): Breast is 128.1 per 100,000, with 1,269,223 cases; lung/bronchus is 56.3 per 100,000, with 1,116,081 cases. Rates and counts are different measures; both are for 2015-2019 as shown. Keep the table's period label visible. The retained image has no source credit or population definition, so do not infer a more specific source or denominator.
+Incidence is the number of new cases in a population during a specified period. A rate expresses that occurrence per 100,000 people. A case count is the total number of new cases. For 2015-2019, female breast is 128.1 per 100,000 with 1,269,223 cases. Lung/bronchus is 56.3 per 100,000 with 1,116,081 cases. A rate alone cannot determine a total count because the population size represented is needed. Here the table supplies counts separately. Keep the historical period and original values visible. The retained image has no source credit or population definition, so the exact population represented by the rates is uncertain. Do not infer a more specific source or denominator.
 
 === layout: big-image
 
@@ -1002,13 +1023,23 @@ Interpretation references:
 
 === layout: one-panel
 
-# *Summary\: Cancer Types and Incidence*
+# *Cancer Types and Cell or Tissue of Origin*
 
 @body
 
-- Carcinomas, Sarcomas, Lymphomas, Leukemias
-- Breast, Prostate, Lung, Colorectal, Skin, Leukemia, Lymphoma, Brain cancers
-- Risk factors and symptoms for each cancer type
+{table-style=standard}
+| Cancer type | Cell or tissue of origin |
+| --- | --- |
+| Carcinoma | Epithelial tissue |
+| Sarcoma | Connective tissue |
+| Leukemia | Blood-forming tissue |
+| Lymphoma | Lymphocytes (a kind of white blood cell) |
+
+Does a lung tumor's location tell you which cells it came from?
+
+@speaker-notes
+
+Answer: No. A lung tumor's location alone does not tell you which cells it came from. Cancer types include breast, prostate, lung, colorectal, skin, leukemia, lymphoma, and brain cancers. Cancer types differ in risk factors and symptoms.
 
 === layout: one-panel
 
@@ -1016,10 +1047,8 @@ Interpretation references:
 
 @body
 
-- Heredity\: BRCA1, BRCA2, RB gene
-- Environmental\: carcinogens, radiation, diet
-- Viral\: HPV, hepatitis B and C
-- Risk reduction depends on the cancer and exposure; vaccination can prevent some virus-associated cancers.
+- Causes include inherited changes (BRCA1, BRCA2, RB), environmental carcinogens, radiation, diet, and viruses (HPV, hepatitis B and C).
+- Risk reduction depends on cancer type and exposure. Vaccination can prevent some virus-associated cancers.
 - Antioxidant supplements are not established as general cancer prevention.
 
 === layout: one-panel
@@ -1028,9 +1057,12 @@ Interpretation references:
 
 @body
 
-- HeLa cells\: Henrietta Lacks' story and cell line contamination
-- Informed consent for tissue samples
-- Research responsibility in cancer treatment advancements
+- HeLa cells: Henrietta Lacks' story and cell-line contamination.
+- Consent requirements depend on how researchers use the sample and whether they can identify the donor. Cancer research carries responsibilities.
+
+@speaker-notes
+
+For teacher reference: https://www.hhs.gov/ohrp/coded-private-information-or-biospecimens-used-research.html
 
 === layout: bookend
 
@@ -1038,10 +1070,10 @@ Interpretation references:
 
 @body
 
-- Cancer names can describe a broad cell or tissue class, an organ, or both.
-- Carcinomas begin in epithelial tissues; sarcomas begin in supporting tissues.
-- Leukemias and lymphomas involve blood-forming and lymphatic cells, respectively.
-- Examples of incidence, risk, and cancer research are evidence to interpret in context.
+- Cancer names may describe tissue class, location, or both. Carcinomas arise in epithelium; sarcomas in connective tissue.
+- Leukemias arise in blood-forming tissue; lymphomas in lymphocytes, a kind of white blood cell.
+- Incidence counts new cases. A rate per 100,000 needs population size to give a case count.
+- Check the period and population when reading historical incidence.
 
 === layout: theend
 

@@ -142,7 +142,7 @@ Structures named on the labeled original: outer membrane, intermembrane space, i
 === layout: one-panel
 @body
 
-- Photosynthesis can be summarized as the following equation\:
+- The full photosynthesis equation is\:
 
 - 6 CO~2~ + 12 H~2~O + Light energy
   - &#8594;  C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
@@ -156,27 +156,31 @@ The equation is the full photosynthesis equation, including water on both sides.
 
 6 CO~2~ + 12 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
 
-On paper, choose which reactant is reduced, then mark the input that supplies carbon atoms to sugar and the input that supplies its energy. Commit to your choices before comparing: a written first answer makes your starting model visible.
+Mark each input as reduced, oxidized, or neither. Then identify sugar's carbon source and energy source.
 
-- A. Carbon dioxide (CO~2~)
-- B. Water (H~2~O)
+{table-style=standard}
+| Input | Redox? | Carbon source? | Energy source? |
+| --- | --- | --- | --- |
+| CO~2~ | ? | ? | ? |
+| H~2~O | ? | ? | ? |
+| Light | Neither | No | ? |
 
-Take 90 seconds to answer and explain. Compare with a partner for 60 seconds; revise your answer in ink for 30 seconds.
+Work for 90 seconds. Compare for 60 seconds; revise in ink for 30 seconds.
 
 @speaker-notes
 
-Ask students to compare the complete reactants and products. The following atom-count diagram illustrates atom tracking. Have everyone record an initial choice and two source labels before discussion. Accept paper or typed notes. After the peer comparison, ask students to make the revision visible. The point is to distinguish matter entering sugar from energy transferred into sugar, not to memorize the equation's order.
+Ask students to compare the complete reactants and products. The next atom-count diagram tracks where the atoms go. Have everyone fill in the table before discussion; accept paper or typed notes. After partners compare, ask students to mark any revisions in ink. Emphasize the difference between matter entering sugar and energy transferred into sugar. The equation's order alone does not answer those questions.
 
 === layout: one-panel
 @body
 
 6 CO~2~ + 6 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~
 
-CO~2~ is reduced to sugar; H~2~O is oxidized to O~2~. The carbon atoms in sugar come from CO~2~; light supplies the energy stored in the sugar's chemical bonds.
+As photosynthesis builds sugar, CO~2~ is reduced and H~2~O is oxidized to O~2~. Sugar's carbon atoms come from CO~2~; light supplies the energy stored in its chemical bonds.
 
 @speaker-notes
 
-CO~2~ gains electrons as it is converted to sugar; water loses electrons as it forms O~2~. This net equation omits the water that appears on both sides of the full equation. Ask students to revise or annotate their first answer using this atom tracking.
+Carbon in CO~2~ gains electrons as it becomes part of sugar; water loses electrons as it forms O~2~. This net equation omits the water shown on both sides of the full equation. Ask students to revise or annotate their first answer using the atom tracking.
 
 === layout: one-panel
 
@@ -297,7 +301,7 @@ Trace returning carriers (NADP+ and ADP + Pi) from the Calvin cycle to the light
 
 @body
 
-- Photosynthesis stores light energy in carbohydrate bonds; the carbon in sugar comes from CO~2~.
+- Photosynthesis stores light energy in carbohydrate bonds. The carbon in sugar comes from CO~2~.
 - In plants, photosynthesis occurs in chloroplasts, with light reactions in thylakoids and the Calvin cycle in the stroma.
 - The light reactions supply ATP and NADPH; the Calvin cycle uses them to build sugar from CO~2~.
 

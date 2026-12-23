@@ -22,8 +22,8 @@ Prepare slides.
 
 @body
 
-- Explain how eukaryotic cells use organelles to separate cell functions.
-- Identify major organelles from their structures and describe their roles.
+- Explain how organelles separate functions in eukaryotic cells.
+- Identify major organelles by structure and describe their roles.
 - Trace a protein from synthesis to its destination in a cell.
 - Compare mitochondria, chloroplasts, and peroxisomes by structure and function.
 
@@ -51,10 +51,10 @@ OpenStax, _Biology 2e_, sections 4.3 and 4.4.
 
 @body
 
-- Choose an organelle from this lecture using your book or the Internet.
-- Find or draw a picture and point out its important physical features.
-- State how many membrane bilayers it has and its function in 5-15 words.
-- Take 3 minutes to prepare; then describe your organelle to the class.
+- Choose a lecture organelle using your book or the Internet.
+- Find or draw it; point out its important physical features.
+- State its number of membrane bilayers and function in 5-15 words.
+- Prepare for 3 minutes, then describe it to the class.
 
 @speaker-notes
 
@@ -136,27 +136,23 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- [*Cytosol*]{underline=true} - the aqueous component of the cytoplasm of a cell, within which various organelles and particles are suspended
+- [*Cytosol*]{underline=true} - the fluid component of the cytoplasm, surrounding organelles and particles
 - Cytosol vs. Cytoplasm
-  - Cytosol is the part of the cytoplasm that is not held by any of the organelles in the cell.
-  - Cytoplasm is the part of the cell which is contained within the entire cell membrane.
-  - Cytoplasm > cytosol and cytoplasm includes the interior of non-nuclear organelles
+  - Cytosol is the fluid part of the cytoplasm.
+  - Cytoplasm is the cell contents between the plasma membrane and the nuclear envelope.
+  - Cytoplasm includes the cytosol and non-nuclear organelles.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Cytosol vs. Cytoplasm*
 
-@left
+@body
 
-- *Cytosol*
-- Fluid outside the organelles
-- A component of the cytoplasm
-
-@right
-
-- *Cytoplasm*
-- Cell contents between the plasma membrane and nuclear envelope
-- Includes the cytosol and non-nuclear organelles
+{table-style=comparison}
+| Term | Location or composition |
+| --- | --- |
+| Cytosol | Fluid surrounding organelles; part of the cytoplasm |
+| Cytoplasm | Cell contents between the plasma membrane and nuclear envelope; includes cytosol and non-nuclear organelles |
 
 === layout: two-panels
 
@@ -354,7 +350,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-- Covalently attaches amino acids together
+- Links amino acids into a polypeptide
 
 @right
 
@@ -405,8 +401,8 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 @left
 
 - In bulk transport, vesicles carry material into or out of the cell.
-  - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
-  - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
+  - In [*endocytosis*]{color=red underline=true}, vesicles bring extracellular molecules and particles into the cell.
+  - In [*exocytosis*]{color=#000080 underline=true}, vesicles fuse with the plasma membrane and release secretory products or waste.
 
 @right
 
@@ -458,8 +454,8 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 @body
 
 - In bulk transport, vesicles carry material into or out of the cell.
-  - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
-  - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
+  - In [*endocytosis*]{color=red underline=true}, vesicles bring extracellular molecules and particles into the cell.
+  - In [*exocytosis*]{color=#000080 underline=true}, vesicles fuse with the plasma membrane and release secretory products or waste.
 
 === layout: one-panel
 
@@ -532,8 +528,8 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 @right
 
 - *The Rough ER*
-  - Bound ribosomes, which secrete glycoproteins (proteins  with bound sugars)
-  - Distributes transport vesicles,  proteins surrounded by  membranes
+  - Bound ribosomes make proteins for secretion, membranes, and the endomembrane system.
+  - The ER packages cargo in transport vesicles.
   - Membrane factory for the cell
 
 === layout: one-panel
@@ -569,7 +565,7 @@ Copyright 2011 Pearson Education, Inc.
 - Shipping and Receiving Center
 - The *Golgi apparatus* consists of flattened membranous sacs called [cisternae]{underline=true}
 - Functions of the Golgi apparatus\:
-  - Modifies products of the ER
+  - Modifies proteins and lipids from the ER
   - Manufactures certain macromolecules
   - Sorts and packages materials into transport vesicles
 
@@ -617,12 +613,9 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- A salivary gland cell makes a protein enzyme that must leave the cell.
-- On paper, draw and label its route from translation to release.
-- Include the ribosome location, organelles, vesicles, and membrane event.
-- Commit to one route in 60 seconds; then compare with a partner for 60 seconds.
-- Revise your route and mark one reason for any change.
-- Commit first so your partner can see how you reasoned from the cell's structure.
+A salivary gland cell secretes a protein enzyme. Draw its route from translation to release; label ribosome, organelles, vesicles, and membrane event.
+
+Draw for 60 seconds; compare for 60 seconds. Check your route; mark one reason for any change.
 
 === layout: one-panel
 
@@ -630,15 +623,11 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- A ribosome bound to the rough ER makes the protein into the ER pathway.
-- A transport vesicle carries it to the Golgi's *_cis_* face.
-- The protein is modified and sorted as it moves toward the *_trans_* face.
-- A secretory vesicle fuses with the plasma membrane and releases the protein by exocytosis.
-- Common error: sending the protein from the Golgi to the nucleus. The nucleus is not its destination.
+Rough ER (bound ribosome) -> transport vesicle -> Golgi *_cis_* face -> *_trans_* face -> secretory vesicle -> plasma membrane (exocytosis).
 
 @speaker-notes
 
-Ask students to compare their first route with the sequence above and state which evidence changed or confirmed their answer.
+Ask students to compare their first route with the sequence above and state which evidence changed or confirmed their answer. Common error: sending the protein from the Golgi to the nucleus; the nucleus is not its destination.
 
 === layout: one-panel
 
@@ -646,8 +635,8 @@ Ask students to compare their first route with the sequence above and state whic
 
 @body
 
-- A *lysosome* is a membranous sac of hydrolytic enzymes that can digest macromolecules
-- Lysosomal enzymes can hydrolyze proteins, fats, polysaccharides, and nucleic acids
+- A *lysosome* is a membrane-bound sac of hydrolytic enzymes.
+- Its enzymes hydrolyze proteins, fats, polysaccharides, and nucleic acids.
 
 === layout: one-panel
 
@@ -680,14 +669,14 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 @left
 
 - In bulk transport, vesicles carry material into or out of the cell.
-  - in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
-  - [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
+  - In [*endocytosis*]{color=red underline=true}, vesicles bring extracellular molecules and particles into the cell.
+  - In [*exocytosis*]{color=#000080 underline=true}, vesicles fuse with the plasma membrane and release secretory products or waste.
 
 @right
 
-- Cytosol (Inside the cell)
+- Cytosol (inside the cell)
 
-- Extracellular (outside)
+- Extracellular (outside the cell)
 
 === layout: section
 
@@ -727,9 +716,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- [Mitochondria]{color=red} are the sites of cellular respiration, a metabolic process that generates ATP
-- [Chloroplasts]{color=red}, found in plants and algae, are the sites of photosynthesis
-- [Peroxisomes]{color=red} are oxidative organelles
+- [Mitochondria]{color=red} carry out cellular respiration, which generates ATP.
+- [Chloroplasts]{color=red} in plants and algae carry out photosynthesis.
+- [Peroxisomes]{color=red} are oxidative organelles.
 
 === layout: one-panel
 
@@ -737,11 +726,8 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- Mitochondria and chloroplasts
-  - Are not part of the endomembrane system
-  - Have a double membrane
-  - Have proteins made by free ribosomes
-  - Contain their own DNA
+- Mitochondria and chloroplasts are outside the endomembrane system.
+- Both have a double membrane, their own DNA, and proteins made by free ribosomes.
 
 === layout: one-panel
 
@@ -749,8 +735,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- The media question, "Are babies born from three parents?", is shorthand for asking who contributes DNA.
-- What DNA does each participant contribute?
+- "Three-parent baby" is media shorthand. Who contributes which DNA?
 
 === layout: one-panel
 
@@ -758,9 +743,8 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- "Three-parent baby" is media shorthand for DNA contributions.
-- In mitochondrial donation, the intended mother's and father's nuclear DNA combine with mitochondrial DNA from a donor egg.
-- The child inherits the donor's mitochondrial DNA; that genetic contribution alone does not establish parenthood.
+- In mitochondrial donation, the intended parents' nuclear DNA combines with mitochondrial DNA from a donor egg.
+- The child inherits the donor's mitochondrial DNA. That contribution alone does not establish parenthood.
 
 === layout: one-panel
 
@@ -768,9 +752,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- An early ancestor of eukaryotic cells engulfed a non-photosynthetic prokaryotic cell, which formed an endosymbiont relationship with its host
-- The host cell and endosymbiont merged into a single organism, a eukaryotic cell with a mitochondrion
-- At least one of these cells may have taken up a photosynthetic prokaryote, becoming the ancestor of cells that contain chloroplasts
+- An ancestor of eukaryotic cells engulfed a non-photosynthetic prokaryote.
+- The endosymbiont and host became one organism with a mitochondrion.
+- Later, some lineages may have engulfed a photosynthetic prokaryote, the ancestor of chloroplasts.
 
 === layout: one-panel
 
@@ -1010,16 +994,20 @@ Which transcript exits through nuclear pores?
 
 @question
 
-What shows the Golgi has polarity?
+A membrane protein enters the Golgi from the ER. Which route shows Golgi polarity?
 
-- A) Vesicles enter one side and leave from the opposite side.
-- B) Golgi membrane proteins are sorted and modified as they move across.
-- C) Golgi membrane lipids are sorted and modified as they move across.
-- D) All of these describe Golgi polarity.
+- A) The *_trans_* face receives ER cargo; the *_cis_* face sends sorted cargo onward.
+- B) The *_cis_* face receives ER cargo; the *_cis_* face sends sorted cargo onward.
+- C) The *_trans_* face receives ER cargo; the *_trans_* face sends sorted cargo onward.
+- D) The *_cis_* face receives ER cargo; the *_trans_* face sends sorted cargo onward.
 
 @answer
 
 [Answer\: D]{color=red}
+
+@speaker-notes
+
+Proteins and lipids are modified and sorted as they move through the Golgi. Its distinct *_cis_* receiving and *_trans_* shipping faces give this traffic a direction.
 
 === layout: multiple-choice
 
@@ -1089,7 +1077,7 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 
 @body
 
-- Cytosol: aqueous space around organelles; cytoplasm includes the cell interior outside the nucleus.
+- Cytosol: fluid around organelles; cytoplasm includes the contents between the plasma membrane and nuclear envelope.
 - Nucleus: most genes; nucleolus makes rRNA; pores regulate traffic; lamina supports shape.
 - Ribosomes: translate RNA into protein; free or bound to rough ER.
 - Rough ER: makes and begins processing secreted and membrane proteins.

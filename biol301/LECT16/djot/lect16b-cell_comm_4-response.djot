@@ -54,13 +54,12 @@ Give students 20 seconds to write independently. Invite two different factors. C
 
 @body
 
-- Ultimately, a signal transduction pathway leads to regulation of one or more cellular activities
-  - The response may occur in the cytoplasm or may involve action in the nucleus
-- Types of responses\:
-  - Many signaling pathways [*turn genes on or off*]{underline=true} in the nucleus
-    - The final activated molecule may function as a transcription factor
-  - Some pathways regulate the [*activity of enzymes*]{underline=true}
-  - Some pathways tell the [*cell to die*]{underline=true}
+- A signal transduction pathway changes one or more cell activities.
+  - The response may occur in the cytoplasm or involve activity in the nucleus.
+- Pathways can:
+  - [*Turn genes on or off*]{underline=true} in the nucleus. The final activated molecule may be a transcription factor.
+  - Regulate the [*activity of enzymes*]{underline=true}.
+  - Tell the [*cell to die*]{underline=true}.
 
 === layout: big-image
 
@@ -152,7 +151,7 @@ The cropped micrographs compare wild-type yeast with shmoos, a Fus3 mutant, and 
 
 @body
 
-- Multistep pathways have two important benefits\:
+- Multistep pathways have two benefits:
   - Amplifying the signal (and thus the response)
   - Contributing to the specificity of the response
 
@@ -164,8 +163,8 @@ The cropped micrographs compare wild-type yeast with shmoos, a Fus3 mutant, and 
 
 @body
 
-- Enzyme cascades amplify the cell's response
-- At each step, the number of activated products is much greater than in the preceding step
+- Enzyme cascades amplify a cell's response.
+- At each step, one activated molecule can lead to many activated products.
 
 === layout: one-panel
 
@@ -173,12 +172,12 @@ The cropped micrographs compare wild-type yeast with shmoos, a Fus3 mutant, and 
 
 @body
 
-- In the epinephrine pathway, one ligand-bound receptor can lead to about 100 million glucose 1-phosphate molecules.
-- On paper, name one step that could increase the number of activated molecules. Explain what is being copied or activated.
-- Write for 30 seconds before comparing with a partner for 45 seconds. Keep your first answer so you can check how feedback changes your reasoning; add one revision.
+- One ligand-bound receptor can lead to about 100 million glucose 1-phosphate molecules.
+- Name one step where an active molecule acts on many targets. Explain what happens.
+- Write for 30 seconds. Compare for 45 seconds, then revise one part after feedback.
 
 @speaker-notes
-Students should commit to a mechanism, not just repeat the large final number. Ask pairs to point to the first step where one active molecule affects multiple targets. The next slide gives feedback before the existing review questions.
+Ask students to name a mechanism, not just repeat the large final number. Have pairs point to the first step where one active molecule affects multiple targets. The next slide gives feedback before the review questions.
 
 === layout: one-panel
 
@@ -186,10 +185,10 @@ Students should commit to a mechanism, not just repeat the large final number. A
 
 @body
 
-- One active enzyme can modify many substrate molecules before it is inactivated.
-- Those products can activate many molecules at the next step, so amplification can recur through a cascade.
-- In this example, one receptor-bound epinephrine molecule is associated with about 100 million glucose 1-phosphate molecules at the response end.
-- The number summarizes amplification across the pathway; no single step makes all 100 million at once.
+- One active enzyme can modify many substrates before it becomes inactive.
+- Those products can activate many molecules at the next step, building the cascade's effect.
+- Here, one receptor-bound epinephrine molecule is associated with about 100 million glucose 1-phosphate molecules.
+- The total reflects amplification across the pathway; no single step makes all 100 million.
 
 @speaker-notes
 Have students revise one sentence to name a step and explain its many-target action. Reinforce that amplification is repeated catalytic action through a cascade, not a larger ligand molecule.
@@ -232,10 +231,10 @@ Which of the following is an example of signal amplification?
 
 @body
 
-- Different kinds of cells have different collections of proteins
-- These different proteins allow cells to detect and respond to different signals
-- Even the [*same signal can have different effects*]{underline=true} in cells with different proteins and pathways
-- Pathway branching and "cross-talk" further help the cell coordinate incoming signals
+- Different cell types have different sets of proteins.
+- Those proteins help cells detect and respond to different signals.
+- Even the [*same signal can have different effects*]{underline=true} in cells with different proteins and pathways.
+- Branching pathways and "cross-talk" help cells coordinate incoming signals.
 
 === layout: one-panel
 
@@ -243,9 +242,15 @@ Which of the following is an example of signal amplification?
 
 @body
 
-- Two cell types receive the same signal. Cell A has the matching receptor and a pathway that activates enzyme X; Cell B has the matching receptor and a pathway that activates transcription factor Y.
-- On paper, predict one different response each cell could produce. State which cell proteins make the outcomes differ.
-- Write for 30 seconds before comparing with a partner for 45 seconds. Keep your first prediction so you can check whether pathway evidence changes it; revise if your partner identifies a protein difference you missed.
+Both cell types have matching receptors, but their pathways activate different targets:
+
+{table-style=standard}
+| Cell | Pathway target |
+| --- | --- |
+| A | Enzyme X |
+| B | Transcription factor Y |
+
+Predict one response for each cell. Name the protein difference that explains the outcomes. Write for 30 seconds, compare for 45 seconds, then revise if needed.
 
 @speaker-notes
 Treat this as a model application, not a claim that every cell has these exact pathways. Accept distinct outcomes only when students connect them to the different proteins or pathway targets. Invite a student to connect the explanation to the opening prediction.
@@ -256,12 +261,12 @@ Treat this as a model application, not a claim that every cell has these exact p
 
 @body
 
-- Cell A can respond through enzyme X, while Cell B can respond through transcription factor Y.
-- The same signal can lead to different outcomes because each cell has different pathway proteins and targets.
-- A strong explanation names a response and links it to the cell's different pathway protein.
+- Cell A can respond through enzyme X; Cell B through transcription factor Y.
+- Different pathway proteins and targets can make the same signal produce different outcomes.
+- Link each predicted response to the pathway target.
 
 @speaker-notes
-Ask students to revise one sentence using the pathway difference as evidence. These are possible model outcomes, not a claim about a specific named cell type.
+Ask students to revise one sentence using the pathway difference as evidence. These are model outcomes, not claims about a specific cell type.
 
 === layout: big-image
 
@@ -296,7 +301,7 @@ Pathway interactions and receptor differences can change cellular responses.
 @left
 
 - *Scaffolding proteins* are large relay proteins to which other relay proteins are attached
-- Scaffolding proteins can increase the signal transduction efficiency by grouping together different proteins involved in the same pathway
+- Scaffolding proteins can make signal transduction more efficient by grouping proteins from the same pathway.
 
 @right
 
@@ -351,8 +356,9 @@ What would happen to a cell whose receptors remain bound to the signal molecule(
 
 @body
 
-- [*Inactivation mechanisms*]{underline=true} are an essential aspect of cell signaling
-- When signal molecules leave the receptor, the receptor reverts to its inactive state
+- Predict what happens if a ligand stays bound to its receptor.
+- Name one step that could shut off the pathway.
+- Keep your answer in mind for feedback.
 
 === layout: one-panel
 
@@ -360,10 +366,10 @@ What would happen to a cell whose receptors remain bound to the signal molecule(
 
 @body
 
-- If a receptor remains occupied, that receptor can continue signaling; the response may persist.
-- A cell can end a signal by removing or degrading the ligand, or by reversing intracellular changes such as phosphorylation.
-- For the epinephrine pathway, cAMP breakdown and phosphate removal help return pathway components toward inactive states.
-- Different signals use different shutoff mechanisms; stopping the response is part of controlling it.
+- If a ligand stays bound, its receptor can keep signaling and the response may continue.
+- Cells can remove or degrade the ligand, or reverse intracellular changes such as phosphorylation.
+- In the epinephrine pathway, cAMP breakdown and phosphate removal help inactivate pathway components.
+- Shutoff mechanisms differ among signals; termination controls the response.
 
 @citation
 
@@ -390,10 +396,10 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Trace the signal from receptor through transduction to a cellular response.
-- Explain amplification by describing how one active molecule affects many targets at successive steps.
-- Predict different cell responses from differences in receptors, relay proteins, and target proteins.
-- Name a mechanism that can stop signaling.
+- Trace a signal from receptor to response.
+- Explain how a cascade amplifies a signal.
+- Predict how pathway proteins can make cells respond differently to one signal.
+- Name one way cells terminate signaling.
 
 === layout: theend
 

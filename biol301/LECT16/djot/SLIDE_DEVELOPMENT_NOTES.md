@@ -62,6 +62,8 @@ respiration content aligns with sections 7.1-7.5 on energy in living systems, gl
 oxidation and the citric acid cycle, oxidative phosphorylation, and metabolism without oxygen.
 Photosynthesis content aligns with sections 8.1-8.3, "Overview of Photosynthesis," "The
 Light-Dependent Reactions of Photosynthesis," and "Using Light Energy to Make Organic Molecules."
+The review traces Calvin-cycle carbon from CO2 fixation to two 3-PGA molecules, then through
+ATP- and NADPH-supported reduction to G3P.
 Cell signaling content aligns with sections 9.1-9.3, "Signaling Molecules and Cellular Receptors,"
 "Propagation of the Signal," and "Response to the Signal." Sections 10.3, 10.4, and 16.7 provide
 cell-cycle or cancer context only. This review does not cover section 9.4 or eukaryotic cell

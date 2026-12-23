@@ -73,10 +73,12 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 
 @body
 
-- Three main types of fibers make up the cytoskeleton\:
-  - [*Microtubules*]{underline=true} are hollow rods and the thickest of the three components.
-  - [*Microfilaments*]{underline=true}, also called actin filaments, are the thinnest components.
-  - [*Intermediate filaments*]{underline=true} have diameters between those of the other two.
+{table-style=comparison}
+| Fiber | Structure | Diameter |
+| --- | --- | --- |
+| Microfilament (actin) | Two intertwined actin strands | About 7 nm |
+| Intermediate filament | Ropelike protein fibers | 8-12 nm |
+| Microtubule | Hollow tubulin rod | About 25 nm |
 
 === layout: one-panel
 @body
@@ -89,9 +91,9 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 
 @body
 
-- The cytoskeleton helps maintain cell shape and position some organelles.
-- It also supports movement of cells and cell parts. Cilia and flagella are examples; the next deck develops their movement and motor proteins.
-- Here, focus on how fiber types support the cell and organize its interior.
+- The cytoskeleton helps maintain cell shape, position organelles, and move cells or cell parts.
+- Cilia and flagella are examples; the next deck explains how they move and how motor proteins help.
+- Here, compare how the three fiber types support the cell and organize its interior.
 
 === layout: section
 
@@ -108,8 +110,9 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 
 @body
 
-- Each tubulin dimer pairs one alpha-tubulin with one beta-tubulin.
-- Dimers stack into protofilaments; protofilaments pack side by side to form a hollow wall around the lumen. The microtubule is about 25 nm across.
+- Each tubulin dimer contains one alpha-tubulin and one beta-tubulin.
+- Dimers stack to form protofilaments. Protofilaments pack side by side into a hollow wall around the lumen.
+- A microtubule is about 25 nm across.
 
 === layout: one-panel
 
@@ -117,11 +120,8 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 
 @body
 
-- *Microtubules* are hollow rods about 25 nm in diameter and about 200 nm to 25 um long.
-- Functions of microtubules\:
-  - Shaping the cell
-  - Guiding movement of organelles
-  - Separating chromosomes during cell division
+- *Microtubules* are hollow rods about 25 nm in diameter and 200 nm to 25 um long.
+- They help shape the cell, guide organelle movement, and separate chromosomes during cell division.
 
 === layout: one-panel
 
@@ -129,10 +129,9 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 
 @body
 
-- Microtubules, the thickest fibers, are hollow rods about 25 nm in diameter.
-- Microtubule fibers are constructed of the globular protein, tubulin, and they grow or shrink as more tubulin molecules are added or removed.
-  - They move chromosomes during cell division.
-  - Another function is as tracks that guide motor proteins carrying organelles to their destination.
+- Microtubules are the thickest cytoskeletal fibers: hollow rods about 25 nm in diameter.
+- They are built from globular tubulin proteins and grow or shrink as tubulin subunits are added or removed.
+- They move chromosomes during cell division and guide motor proteins carrying organelles.
 
 === layout: section
 
@@ -311,7 +310,7 @@ Expected response: each projection adds membrane along its sides, so many projec
 @question
 
 *Structural Failure Diagnosis*\
-A cell collapses more easily under compression, but still resists pulling at its cortex and keeps its nucleus and other organelles anchored. If one fiber type is selectively damaged, which structure is the best first target for repair? Write one choice on paper in 30 seconds, then compare reasons with a partner for 45 seconds and revise. Commit before discussion so you can test whether your choice explains the observed failure.
+A cell collapses under compression but still resists tension and anchors its organelles. Which fiber is the best repair target? Choose in 30 seconds. Compare reasons for 45 seconds; revise if needed.
 
 - A) Actin microfilaments in the cortex
 - B) Intermediate filaments anchoring organelles
@@ -319,17 +318,17 @@ A cell collapses more easily under compression, but still resists pulling at its
 
 @answer
 
-Choose C. Microtubules help the cell resist compression; actin resists tension and intermediate filaments anchor organelles.
+Choose C. Microtubules resist compression; actin resists tension; intermediate filaments anchor organelles.
 
 @speaker-notes
 
-After the 30-second individual choice, ask pairs to compare the observed failure with the support function of each fiber. Give 45 seconds for discussion and a brief revision. Then reveal the feedback. If students choose B because intermediate filaments also support shape, point to the compression-specific clue and distinguish it from tension resistance and anchorage.
+Give 30 seconds to choose, then 45 seconds to compare and revise. Ask students to match the compression failure to each fiber's support role. If they choose B, distinguish shape support from the compression-specific clue.
 
 === layout: multiple-choice
 
 @question
 
-Spherocytosis is a human blood disorder associated with a defective cytoskeletal protein in the red blood cells (RBCs). What do you suspect is the consequence of such a defect?
+Spherocytosis is associated with a defective cytoskeletal protein in red blood cells (RBCs). What consequence do you predict?
 
 - A) abnormally shaped RBCs
 - B) an insufficient supply of ATP in the RBCs
@@ -338,7 +337,7 @@ Spherocytosis is a human blood disorder associated with a defective cytoskeletal
 
 @answer
 
-[Answer: A. A structural defect can change red blood cell shape. The other choices do not follow from the stated cytoskeletal defect.]{color=red}
+[Answer: A. A cytoskeletal defect can change red blood cell shape. The other choices do not follow from the stated defect.]{color=red}
 
 === layout: section
 

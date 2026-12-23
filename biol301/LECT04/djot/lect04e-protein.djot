@@ -169,11 +169,11 @@ RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
 
 @body
 
-- The standard genetic code specifies the same set of *20 standard amino acids* for building polypeptides
-- *Polypeptides* are unbranched polymers built from these amino acids
-  - A *protein* is a biologically functional molecule that consists of one or more polypeptides
-- *Amino acids* are organic molecules with amino and carboxyl groups
-  - Amino acids differ in their properties due to differing *side chains*, called R groups
+- The standard genetic code specifies the same *20 standard amino acids* used to build polypeptides.
+- *Polypeptides* are unbranched polymers of amino acids.
+  - A *protein* is a functional molecule made of one or more polypeptides.
+- *Amino acids* are organic molecules with amino and carboxyl groups.
+  - Their properties differ because their *side chains*, or R groups, differ.
 
 === layout: big-image
 
@@ -325,10 +325,13 @@ Different models emphasize folding, molecular surface, or atom connectivity.
 
 @body
 
-- [*Primary*]{underline=true} &#8211; sequence of amino acids
-- [*Secondary*]{underline=true} &#8211; local folding of the polypeptide backbone, including alpha helices and beta sheets
-- [*Tertiary*]{underline=true} &#8211; the overall three-dimensional shape of one polypeptide chain
-- [*Quaternary*]{underline=true} &#8211; the arrangement of two or more polypeptide subunits
+{table-style=comparison}
+| Level | What it describes |
+| --- | --- |
+| [*Primary*]{underline=true} | The amino-acid sequence |
+| [*Secondary*]{underline=true} | Local backbone folds, including alpha helices and beta sheets |
+| [*Tertiary*]{underline=true} | The overall three-dimensional shape of one polypeptide chain |
+| [*Quaternary*]{underline=true} | How two or more polypeptide subunits fit together |
 
 === layout: section
 
@@ -489,11 +492,14 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- *Hydrogen bonds* form between polar side chains.
-- *Ionic bonds* form between oppositely charged side chains.
-- *Hydrophobic interactions* cluster nonpolar side chains away from water.
-- *Van der Waals interactions* form between atoms in close contact.
-- *Disulfide bridges* are covalent links between two cysteine side chains.
+{table-style=comparison}
+| Interaction | Side-chain pattern |
+| --- | --- |
+| Hydrogen bond | Between polar side chains |
+| Ionic bond | Between oppositely charged side chains |
+| Hydrophobic interaction | Nonpolar side chains cluster away from water |
+| Van der Waals | Forces act between atoms in close contact |
+| Disulfide bridge | Covalent link between two cysteine side chains |
 
 === layout: big-image
 
@@ -557,9 +563,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- *Quaternary structure* results when two or more polypeptide chains form one macromolecule
-- [Collagen]{underline=true} is a fibrous protein consisting of three polypeptides coiled like a rope
-- [Hemoglobin]{underline=true} is a globular protein consisting of four polypeptides\: two alpha and two beta chains
+- *Quaternary structure* forms when two or more polypeptides assemble into one protein.
+- [Collagen]{underline=true} has three chains coiled like a rope.
+- [Hemoglobin]{underline=true} has four chains: two alpha and two beta.
 
 === layout: one-panel
 
@@ -567,12 +573,12 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-Match each clue to a protein-structure level. Write all four matches and a brief reason for each (2 minutes). Then compare with a partner and revise one answer if needed (60 seconds). Keep your first answers visible.
+Match each clue to a structure level and give a brief reason (2 minutes). Compare for 60 seconds; revise one answer. Keep your first answers visible.
 
-1. A receptor-subunit gene change replaces one amino acid in its chain.
-2. A change prevents hydrogen bonds between backbone groups in a local fold.
-3. A change prevents a disulfide bridge between two cysteine side chains within one chain.
-4. Two already folded receptor subunits no longer assemble into one receptor.
+1. A gene change replaces one amino acid in a receptor subunit.
+2. Backbone hydrogen bonds fail in a local fold.
+3. A disulfide bridge between cysteines fails within one chain.
+4. Two folded receptor subunits no longer assemble.
 
 @citation
 
@@ -589,10 +595,10 @@ After responses, ask students to identify the cue in each observation: sequence,
 @body
 
 - 1. *Primary*: the amino-acid sequence changes.
-- 2. *Secondary*: local alpha-helix or beta-sheet folding depends on hydrogen bonds between backbone groups.
-- 3. *Tertiary*: a disulfide bridge is a side-chain interaction that can stabilize one chain's three-dimensional shape.
-- 4. *Quaternary*: the observation concerns how separate polypeptide subunits assemble into one functional protein.
-- One change can affect additional levels and function; label the direct structural clue first, then explain any downstream effects.
+- 2. *Secondary*: backbone hydrogen bonds support local helices and sheets.
+- 3. *Tertiary*: a disulfide bridge can stabilize one chain's shape.
+- 4. *Quaternary*: separate polypeptides fail to assemble into one protein.
+- Label the direct clue first; then trace effects on higher levels and function.
 
 === layout: two-panels
 
@@ -602,14 +608,14 @@ After responses, ask students to identify the cue in each observation: sequence,
 
 *Hemoglobin*
 
-- One functional molecule has four polypeptide subunits: two alpha and two beta.
+- One functional hemoglobin molecule has four subunits: two alpha and two beta.
 - Its four heme groups bind oxygen for transport in blood.
 
 @right
 
 *Collagen*
 
-- Three polypeptide chains wind together like a rope.
+- Three polypeptide chains wind like a rope.
 - This fibrous protein supports connective tissues.
 
 @speaker-notes
@@ -790,7 +796,7 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @question
 
-![Ceviche](assets/lect04e-protein/ceviche.png)
+![Bowl of ceviche with lime wedges and tortilla chips](assets/lect04e-protein/ceviche.png)
 
 *Ceviche* is marinated in citrus juice until the fish becomes opaque and firm. Why does its appearance and texture change?
 
@@ -870,10 +876,11 @@ Ask students to identify repeating particle views in different orientations. Exp
 
 @body
 
-- A protein's amino-acid sequence and side-chain chemistry help determine its shape.
-- Backbone hydrogen bonds support secondary structure; side-chain interactions help form tertiary structure.
-- Quaternary structure describes how multiple polypeptide subunits assemble.
-- A sequence change can alter side-chain chemistry and protein behavior; low-oxygen HbS tetramers associate into fibers that distort red blood cells.
+- Amino-acid sequence and side-chain chemistry help determine protein shape.
+- Backbone hydrogen bonds support secondary structure; side-chain interactions shape one chain.
+- Quaternary structure describes assembly of multiple polypeptides.
+- A sequence change can alter side-chain chemistry and protein behavior.
+- At low oxygen, HbS tetramers associate into fibers that distort red blood cells.
 
 === layout: theend
 

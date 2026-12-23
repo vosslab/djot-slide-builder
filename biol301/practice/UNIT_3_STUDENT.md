@@ -1,12 +1,11 @@
 # BIOL 301 Unit 3 practice
 
-Work alone first and record a clear response on paper or in a typed note so your starting reasoning
-is visible. Then compare with a partner or use the supplied evidence to revise alone, and mark what
-changed or why you kept your answer.
+First, write your answer on paper or in a typed note. Then compare it with a partner or review the
+evidence on your own. Keep your first answer and mark what you changed, or explain why you kept it.
 
 ## 17B - Does more DNA mean more genes?
 
-A comparative genomics team reports these rows from a teaching dataset:
+The table shows genome measurements from a teaching dataset:
 
 | Organism | DNA amount (Mbp) | Listed genes |
 | --- | ---: | ---: |
@@ -14,13 +13,12 @@ A comparative genomics team reports these rows from a teaching dataset:
 | *Glycine max* (soybean) | 1,115 | 46,430 |
 | *Picea abies* (Norway spruce) | 19,600 | 28,354 |
 
-For this dataset, Mbp means millions of base pairs. Treat these as the reported values. This task
-does not ask you to update them from another source.
+Mbp means millions of base pairs. Use the values shown here; you do not need to check another
+source.
 
-Write a two-sentence note to the team. In the first sentence, name a pair that tests the claim
-"more DNA means more genes" and compare both measures. In the second, state what the data can and
-cannot show about gene count and organismal complexity. Do not use these two measures to infer what
-caused a difference or to rank organismal complexity.
+Write a two-sentence note to the team. Use one pair of organisms to compare DNA amount and gene
+count, then say what the table can and cannot tell us about gene count and organismal complexity.
+These measurements do not show what caused a difference or rank the organisms by complexity.
 
 ### Work sequence
 
@@ -53,8 +51,8 @@ the capsule-producing trait.
 molecule and citing the comparison that most strongly supports it. Add one sentence stating what the
 evidence does not establish by itself.
 
-Commit to one conclusion before you discuss it. A claim without a comparison does not show why that
-molecule fits the evidence better than the alternatives.
+Write down your conclusion before the discussion. Point to a comparison that shows why your choice
+fits better than the alternatives.
 
 *Compare - 2 minutes.* Read your reasoning to a partner. Identify one control that strengthens the
 inference and one limitation or alternative explanation. Revise your answer if the discussion
@@ -66,9 +64,9 @@ answer it with the supplied results.
 
 ### Case
 
-A lab reports the base composition of a double-stranded DNA sample as 22% guanine (G). Treat the
-sample as ordinary double-stranded DNA and assume the four base percentages total 100%. In this kind
-of DNA, adenine pairs with thymine and guanine pairs with cytosine.
+A lab reports that guanine (G) makes up 22% of a double-stranded DNA sample. Assume the four base
+percentages add to 100%. In this kind of DNA, adenine pairs with thymine, and guanine pairs with
+cytosine.
 
 ### Your task
 
@@ -93,8 +91,8 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Case
 
-A lab is comparing four bacterial cell lines. Each line has a defect in one replication protein.
-Match each observation to the protein whose job best explains it.
+A lab compares four bacterial cell lines, each with a defect in one replication protein. Match each
+observation to the protein whose job explains it.
 
 | Cell line | Observation |
 | --- | --- |
@@ -103,7 +101,8 @@ Match each observation to the protein whose job best explains it.
 | C | DNA polymerase is present, but new DNA synthesis does not get started from RNA primers. |
 | D | Short DNA segments form on the lagging strand, but adjacent segments remain unjoined. |
 
-Match each line to one protein. Options are DNA helicase, single-strand binding protein, primase, and DNA ligase.
+Match each line to one protein. Options: DNA helicase, single-strand binding protein, primase, and
+DNA ligase.
 
 ### Your task
 
@@ -123,8 +122,8 @@ Adapted with background from OpenStax, [Biology 2e](https://openstax.org/details
 
 ### Case
 
-A lab team compares the same eukaryotic chromosome at two times. Both observations happen after DNA
-replication is complete. No DNA synthesis occurs between the observations.
+A lab team observes the same eukaryotic chromosome twice, after DNA replication is complete. The
+cell makes no DNA between the two observations.
 
 - At time A, the chromosome is loosely packed as chromatin.
 - At time B, the chromosome is tightly condensed for mitosis.
@@ -200,8 +199,8 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 A fictional growers' association is considering a fictional bean seed sold by North Valley Seeds.
 The company claims that this seed makes small farms more reliable and reduces pest damage.
 
-This invented teaching comparison gives the association these fictional results. The farm counts are
-chosen for this practice case and are distinct from figures in the lecture deck:
+The association receives the fictional results below. The farm counts were created for this
+exercise; they differ from the figures in the lecture deck.
 
 | Study | Farms and time | Reported result |
 | --- | --- | --- |
@@ -213,16 +212,16 @@ company offers training during the first year.
 
 ### Individual commitment - 3 minutes
 
-On paper, write a two-sentence recommendation to the association. State the strongest conclusion the
-studies support and one important limit. Compare the 4 of 5 farms in Study A with the 20 farms in
-Study B, which reported variable damage and no consistent difference. Then name one question about
-who benefits, who carries uncertainty, or how the seed-purchase arrangement could affect farmers.
-Commit before discussing so you can see whether another perspective changes your reasoning.
+Write a two-sentence recommendation to the association. State what the studies support and one
+important limit. Compare the 4 of 5 farms in Study A with the 20 farms in Study B, where pest damage
+varied and showed no consistent difference. Add one question about who benefits, who carries the
+uncertainty, or how the purchase arrangement could affect farmers. Write your answer before
+discussion so you can see whether another view changes your reasoning.
 
 ### Pair discussion and solo revision - 3 minutes
 
-Compare recommendations with a partner. Point to the evidence for each conclusion. Revise one
-sentence if needed and mark what changed.
+Compare recommendations with a partner and point to the evidence behind each conclusion. Revise one
+sentence if needed, and mark what you changed.
 
 Finish with your recommendation, its evidence, one limit, and one question for the association.
 
@@ -231,7 +230,7 @@ Finish with your recommendation, its evidence, one limit, and one question for t
 
 ### Materials
 
-Use this prompt and a sheet of paper.
+Use the information below and work on paper.
 
 ### Case
 
@@ -253,13 +252,11 @@ D. L - N
 
 ### Your task
 
-1. Work alone for 3 minutes. On paper, identify the one impossible product and write one sentence
-   citing the exon-order evidence. Commit to your answer before talking so you can see whether
-   discussion changes your reasoning.
-2. Compare answers with a partner for 2 minutes. Each person must explain the rule they used. If
-   you disagree, point to the exon sequence that settles the disagreement.
-3. Revise or defend your answer for 1 minute. Mark the revision separately and keep the original
-   response.
+1. Work alone for 3 minutes. Pick the impossible product and cite the exon-order evidence in one
+   sentence. Keep your first answer for comparison.
+2. Compare answers with a partner for 2 minutes. Explain the rule you used and point to the exon
+   order if you disagree.
+3. Revise or defend your answer for 1 minute. Mark any change and keep the original response.
 
 Submit the selected letter and a two-sentence explanation. Name the impossible product, then identify
 the reversed exon pair and explain why omitted exons are allowed in this model.
@@ -270,8 +267,8 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Case
 
-A mature mRNA segment is read from 5' to 3'. A one-nucleotide deletion occurred in the second codon.
-Compare the reference segment with the altered segment:
+A mature mRNA is read from 5' to 3'. One nucleotide was deleted from the second codon. Compare the
+reference and altered segments:
 
 | Reference mRNA | 5'-AUG GCU UAA CCG-3' |
 | --- | --- |
@@ -289,13 +286,12 @@ Use only these codon meanings:
 
 ### Your task
 
-1. **Commit individually (3 minutes).** On paper, group each sequence into codons starting at
-   AUG. Write the peptide each segment would produce from that start and mark any stop codon. Keep
-   your first answer visible so your reasoning can be reviewed.
-2. **Compare with a partner (3 minutes).** Explain why the altered sequence is grouped the way it
-   is. Identify which bases are left over at the end.
-3. **Revise (2 minutes).** Keep or correct your answer and write one sentence describing how
-   deleting one nucleotide changed the reading frame.
+1. **Work alone for 3 minutes.** Starting at AUG, group each sequence into codons. Write the peptide
+   and mark any stop codon. Keep your first answer.
+2. **Compare for 3 minutes.** Explain how you grouped the altered sequence and name any bases left
+   over at the end.
+3. **Revise for 2 minutes.** Keep or correct your answer. In one sentence, describe how the
+   deletion changed the reading frame.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The sequence and supplied codon meanings are a short classroom adaptation.
 
@@ -304,26 +300,25 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Case
 
-Aminoacyl-tRNA synthetases attach amino acids to tRNAs. In a teaching comparison, a leucine tRNA
-and an altered tRNA both have the anticodon 3'-GAU-5'. Their reported amino-acid attachments follow.
+Aminoacyl-tRNA synthetases attach amino acids to tRNAs. In this comparison, a leucine tRNA and an
+altered tRNA share the anticodon 3'-GAU-5' but carry different amino acids:
 
 | tRNA tested | Amino acid attached after charging |
 | --- | --- |
 | Leucine tRNA | Leucine |
 | Altered tRNA with the same anticodon | Phenylalanine |
 
-The mRNA codon 5'-CUA-3' pairs with the anticodon 3'-GAU-5' and specifies leucine. Treat the
-reported attachments as the evidence to explain.
+The mRNA codon 5'-CUA-3' pairs with 3'-GAU-5' and specifies leucine. Use the table to explain what
+happened when the tRNAs were charged.
 
 ### Your task
 
-1. **Commit individually (3 minutes).** On paper or in a typed response, state what the table
-   supports about charging the altered tRNA. Explain whether the shared anticodon is enough to infer
-   that both tRNAs carry leucine. Keep your first response visible.
-2. **Compare (3 minutes).** Explain your reasoning to a partner. Point to the reported amino-acid
-   attachments and distinguish charging from later codon-anticodon recognition.
-3. **Revise (2 minutes).** Keep or correct your answer and write one sentence explaining what the
-   case shows, and what it does not establish, about tRNA charging.
+1. **Work alone for 3 minutes.** Say what the table shows about the altered tRNA. Does sharing an
+   anticodon mean both tRNAs carry leucine? Keep your first answer.
+2. **Compare for 3 minutes.** Point to the amino acids in the table. Separate amino-acid attachment
+   from codon-anticodon pairing at the ribosome.
+3. **Revise for 2 minutes.** Keep or correct your answer. State what this one comparison does and
+   does not tell us about tRNA charging.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -331,22 +326,19 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Case
 
-A eukaryotic cell is making a protein that will be secreted outside the cell. Ribosomes make
-polypeptides by reading mRNA, and ribosomes occur in the cytoplasm and on the rough endoplasmic
-reticulum (ER). A short signal sequence at the amino end of a new polypeptide can direct its
-ribosome to an ER membrane channel. The polypeptide enters the ER as the ribosome continues
-translation. Use this role of ribosomes and the route in the evidence to explain where this protein
-is made.
+A eukaryotic cell is making a protein for release outside the cell. Ribosomes read mRNA to make
+proteins. Some ribosomes are in the cytoplasm; others work on the rough endoplasmic reticulum (ER).
+A short signal sequence on a new protein can direct its ribosome to an ER channel. The protein enters
+the ER while the ribosome continues translation. Use this route to explain where the protein is
+made.
 
 ### Your task
 
-1. *Commit individually (3 minutes).* On paper or in a typed response, identify where the
-   ribosome making this secreted protein is most likely working. Name one fact from the case that
-   supports your choice.
-2. *Compare (3 minutes).* Explain your answer to a partner. Decide whether the ribosome must be
-   permanently attached to the ER before it starts making the protein.
-3. *Revise (2 minutes).* Keep or change your answer and add one sentence describing how the
-   protein reaches the ER.
+1. *Work alone for 3 minutes.* Where is the ribosome making this protein most likely working? Cite
+   one clue from the case.
+2. *Compare for 3 minutes.* Explain your choice. Does the ribosome have to be attached to the ER
+   before it starts making the protein?
+3. *Revise for 2 minutes.* Keep or change your answer and explain how the protein reaches the ER.
 
 Adapted with background from OpenStax, [Biology 2e, section 15.5](https://openstax.org/details/books/biology-2e) (CC BY-NC-SA 4.0).
 
@@ -359,7 +351,7 @@ Use only the evidence below.
 - An mRNA codon specifies one amino acid in a polypeptide.
 - A tRNA anticodon base-pairs with an mRNA codon.
 - An aminoacyl-tRNA synthetase attaches an amino acid to its matching tRNA.
-- If a tRNA is accepted at a codon, it contributes the amino acid attached to that tRNA to the growing polypeptide.
+- If a tRNA is accepted at a codon, it adds its attached amino acid to the growing polypeptide.
 
 ### Case
 
@@ -369,16 +361,14 @@ At one codon in a new mRNA, two candidate tRNAs are present:
   attached.
 - *tRNA B* carries the correct amino acid, but its anticodon does not base-pair with the mRNA codon.
 
-Which candidate can deliver the specified amino acid correctly? Explain what must be correct at both
-checkpoints, codon recognition and amino-acid attachment. If neither candidate works, state what
-must be corrected.
+Which tRNA can deliver the correct amino acid? Explain what must match at each step: the codon and
+anticodon, and the amino acid attached to the tRNA. If neither works, say what needs to change.
 
 ### Response steps
 
-1. Work alone for 2 minutes. Write a claim and one sentence of reasoning, commit before
-   discussion so you can check your own explanation.
-2. Compare claims with a partner for 2 minutes. Identify the evidence that supports each checkpoint.
-3. Revise your claim for 1 minute. Submit or keep the three-sentence response for class review.
+1. Work alone for 2 minutes. Write a claim and a reason. Keep your first answer.
+2. Compare with a partner for 2 minutes. Check the codon match and attached amino acid separately.
+3. Revise for 1 minute. Submit or keep the three-sentence answer for class review.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -387,7 +377,8 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ## 22D - Translate a toy coding sequence
 
-A fictional mRNA is read 5' to 3'. `Stop` ends translation. Protein-function data are absent.
+A fictional mRNA is read 5' to 3'. `Stop` ends translation. The table gives no information about
+protein function.
 
 | Codon(s) | Amino acid |
 | --- | --- |
@@ -405,28 +396,28 @@ A fictional mRNA is read 5' to 3'. `Stop` ends translation. Protein-function dat
 | B | AUG GGU ACU UGG UAA |
 | C | AUG GGU UCU UAG UAA |
 
-Translate the reference and A-C, then classify each variant relative to the reference as silent,
-missense, or nonsense. Work alone for 2 minutes. Compare one classification with a partner for 3
-minutes, or check each codon against the table solo. Revise or defend one answer for 1 minute,
-separating peptide evidence from function claims.
+Translate the reference and variants A-C. Classify each variant as silent, missense, or nonsense
+compared with the reference. Work alone for 2 minutes. Compare one classification with a partner for
+3 minutes, or check the codons against the table on your own. Revise or defend one answer for 1
+minute. Base your classification on the peptide; the table does not show protein function.
 
 ## 22E - Track a checkpoint response
 
-Two fictional cell populations receive the same stop signal after DNA damage. A normal response
-pauses progression, allowing repair or, when damage remains, apoptosis. In population A, division
-pauses and later observations show repaired cells or apoptosis. In population B, division continues
-and later cells retain damage. No mutation or treatment is identified.
+Two fictional cell populations receive the same stop signal after DNA damage. Normally, cells pause
+so the damage can be repaired; if it remains, the cell may undergo apoptosis. In population A,
+division pauses, and later observations show repaired cells or apoptosis. In population B, division
+continues, and later cells still have damage. The case gives no mutation or treatment.
 
-Work alone for 2 minutes. Name which population shows a weakened response and write two observations
-that support your claim. Compare with a partner for 2 minutes, or solo-check that your evidence
-includes both the response to the signal and the later cell state. Revise or defend your explanation
-for 1 minute. Explain one possible consequence of continued division while avoiding a claim about a
-specific cause. Keep the first and revised versions visible.
+Work alone for 2 minutes. Which population has the weaker response? Cite two observations: what
+happens after the signal and what is seen later. Compare with a partner for 2 minutes, or check both
+observations on your own. Revise or defend your answer for 1 minute. Give one possible consequence
+of continued division without guessing at a cause. Keep your first and revised answers.
 
 ## 23B - Apply a group-level definition
 
-For this exercise, cancer is a class of diseases in which a group of cells displays uncontrolled
-growth. These fictional summaries report different evidence.
+For this exercise, cancer means a group of cells keeps growing without the controls that normally
+limit growth. Focus on what the cells do as a group, not on naming a disease. These fictional
+summaries give different kinds of evidence.
 
 Sample A shows one strangely shaped cell in one snapshot; there are no cell counts over time.
 
@@ -434,14 +425,15 @@ In Sample B, tissue normally stops adding cells upon reaching 100 cells. The obs
 dividing after this signal and increases from 100 to 160 to 240 cells over equal time intervals. No
 new cells enter.
 
-Work alone for 2 minutes. Choose which sample more directly fits the definition and write a claim
-with the group and growth evidence. Compare with a partner for 2 minutes, or solo-check your claim
-against the definition. Revise or defend your claim for 1 minute, preserving the first version and
-marking what changed. What does the evidence support, and what remains unknown?
+Work alone for 2 minutes. Choose which sample better fits the definition. Describe what the group
+does and cite the evidence for growth over time. Compare with a partner for 2 minutes, or check your
+claim against the definition on your own. Revise or defend your claim for 1 minute; keep your first
+version and mark any change. What does the evidence support? What can you not tell from these
+observations?
 
-Transfer: An unrelated photograph shows two cell shapes. Does that establish phenotypic plasticity
-(a cell changing state)? What evidence is missing? These fictional observations support definition
-practice, not a judgment about a real person.
+Transfer: An unrelated photograph shows two cell shapes. Does that show that one cell changed state
+(phenotypic plasticity)? What would you need to observe to answer? These fictional examples are for
+practicing how to read evidence; they do not support a judgment about a real person.
 
 
 ## 23C - Read a tissue model of cancer spread
@@ -472,13 +464,13 @@ tissue, leukemias in blood-forming cells, and lymphomas in lymphocytes. Classify
 | B | Cancer begins in lymphocytes |
 | C | Cancer begins in blood-forming cells |
 | D | Cancer begins in supporting tissue |
-| E | Melanoma, with no cell-of-origin detail |
+| E | A mass in a lung, with no information about its tissue or cell of origin |
 
-Work alone for 3 minutes. Match each card to a broad class and cite its clue. For E, state what is
-unknown from the supplied evidence instead of guessing from the organ name. Compare two answers
-with a partner for 3 minutes, or solo-check each class against its defining origin. Revise or defend
-one classification for 1 minute and mark the clue that settles it. Keep this at the level of broad
-classification, not individual diagnosis.
+Work alone for 3 minutes. Match each card to a broad class and point to the clue that supports your
+choice. For E, say what information is missing; a location in the lung does not tell you which
+tissue or cells the mass came from. Compare two answers with a partner for 3 minutes, or check each
+class against its defining tissue or cell of origin on your own. Revise or defend one classification
+for 1 minute and mark the clue that settles it. This is a classification exercise, not a diagnosis.
 
 
 ## 23E - Compare treatment selectivity
@@ -499,34 +491,33 @@ healthy populations in each state. Compare with a partner for 3 minutes, or solo
 claim includes healthy cells. Revise or defend one sentence for 2 minutes. State what the data
 suggest about selectivity and what one exposure cannot establish about mechanism or outcomes.
 
-Transfer: In a separate case, a T cell binds the same target before and after an antibody prevents
-PD-1 from binding PD-L1, a contact that normally restrains the response. A chimeric antigen receptor
-(CAR) instead binds a new surface marker. Which case changes recognition? Could the table distinguish
-these cases?
+Transfer: In a separate case, a T cell still recognizes the same target, but a signal that normally
+slows its response is blocked. In another case, the T cell is given a receptor that recognizes a
+different target. Which case changes what the T cell recognizes? Which changes how strongly it
+responds after recognition? Could the table above distinguish either change? Explain what evidence
+you would need.
 
 
 ## 24B - Compare operon output patterns
 
-Two bacterial operons show different transcription patterns. Signal R is the pathway end product
-encoded by operon R. Signal S is the substrate used by the pathway encoded by operon S. Output is
-relative, and the measurements do not test direct molecular binding.
+Two bacterial operons respond differently to signals. R is the pathway's end product; S is the
+substrate used by its pathway. The table gives relative output, not evidence of direct binding.
 
 | Operon | Signal absent | Signal present |
 | --- | ---: | ---: |
 | R | 7 units | 1 unit |
 | S | 1 unit | 8 units |
 
-Work alone for 3 minutes. Classify each pattern as more consistent with repressible or inducible
-regulation, cite both values, and connect the signal to the pathway. Compare with a partner for 3
-minutes, or solo-check the direction of each change and the signal's role. Revise or defend one
-classification for 1 minute. Include one sentence about what output differences cannot establish
-about binding or mechanism.
+Work alone for 3 minutes. Decide whether each pattern better fits repressible or inducible
+regulation. Cite both values and connect the signal to its pathway. Compare with a partner for 3
+minutes, or check the direction of each change on your own. Revise or defend one choice for 1
+minute. Say what output alone cannot tell you about binding or mechanism.
 
 
 ## 24C - Same genes, different activators
 
-Two cell types contain the same genes. In this simplified model, a gene turns on only when every
-enhancer element listed for it has a matching activator in the cell. Ignore other regulation.
+Both cell types contain the same genes. In this simplified model, a gene turns on only if the cell
+has an activator for every enhancer element listed. Ignore other regulation.
 
 | Gene | Required elements | Cell X activators | Cell Y activators |
 | --- | --- | --- | --- |
@@ -534,79 +525,78 @@ enhancer element listed for it has a matching activator in the cell. Ignore othe
 | B | teal, violet | teal, gold | teal, violet |
 | C | gold, violet | teal, gold | teal, violet |
 
-Work alone for 2 minutes. List predicted active genes in each cell and circle one difference.
-Compare with a partner for 2 minutes, or check each gene against its complete element set solo.
-Revise or defend your prediction for 1 minute and explain how different activator sets can yield
-different expression despite the same genes. The colored labels are abstract. Adapted from Neil R.
+Work alone for 2 minutes. List the genes predicted to be active in each cell and circle one
+difference. Compare with a partner for 2 minutes, or check each gene's full set of required elements
+on your own. Revise or defend your prediction for 1 minute. Explain how the same genes can have
+different expression when activators differ. The colored labels are abstract. Adapted from Neil R.
 Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 
 ## 25B - Separate abundance from activity
 
-Two fictional cell conditions are compared. Abundance is measured per cell. Activity is measured
-per equal amount of protein. Ubiquitin tagging can mark a protein for degradation.
+The table compares two fictional cell conditions. It reports protein amount per cell and activity
+per equal amount of protein. Ubiquitin tags can mark a protein for degradation.
 
 | Protein | Abundance A | Abundance B | Activity A | Activity B | Tagged fraction A/B |
 | --- | ---: | ---: | ---: | ---: | --- |
 | P | 100 | 100 | 40 | 90 | not measured |
 | Q | 80 | 40 | 12 | 12 | low / high |
 
-Work alone for 2 minutes. Identify whether the main difference for each protein concerns amount or
-activity and cite the relevant measurements. Compare with a partner for 2 minutes, or solo-check
-that you distinguish per-cell abundance from activity per equal amount. Revise or defend one
-conclusion for 1 minute. Explain what the higher tagged fraction of Q supports and what it does not
-prove about the cause of lower abundance.
+Work alone for 2 minutes. For each protein, decide whether amount or activity changed and cite the
+measurements. Compare with a partner for 2 minutes, or check that you have kept per-cell amount
+separate from activity per equal amount. Revise or defend one conclusion for 1 minute. What does the
+higher tagged fraction of Q suggest? What does it leave unproven about the lower amount?
 
 
 ## 25C - Interpret a lineage record
 
-Two early precursor cells have the same genome. A lineage record follows their descendants in one
-developing animal. Descendants of precursor A in region A later express one set of tissue-specific
-proteins and form one specialized tissue. Descendants of precursor B in region B express another
-set and form a different tissue. The record does not test either precursor in another environment
-or show whether either was committed at the start. *Lineage* means ancestry and observed
-descendants. *Determination* means commitment. *Differentiation* involves specialized expression.
+Two early precursor cells have the same genome. A lineage record follows their descendants as one
+animal develops. Descendants of precursor A form one specialized tissue and express its specific
+proteins. Descendants of precursor B form a different tissue and express different proteins. The
+record does not test either precursor in another environment or show whether either was committed
+at the start. *Lineage* means ancestry and observed descendants. *Determination* means commitment.
+*Differentiation* involves specialized expression.
 
-Work alone for 2 minutes. State what the record shows, cite evidence, and name one limit about
-commitment or cause. Compare with a partner for 3 minutes, or solo-check that your claim separates
-observed fates from explanations. Revise or defend one sentence for 1 minute, keeping the first
-version visible.
+Work alone for 2 minutes. State what the record shows, cite evidence, and name one thing it cannot
+tell us about commitment or cause. Compare with a partner for 3 minutes, or check that your claim
+separates observed fates from explanations. Revise or defend one sentence for 1 minute. Keep your
+first answer.
 
 
 ## 26B - Classify virus records
 
-Two hypothetical archive records describe virus particles. An icosahedral capsid has 20 faces, a
-helical capsid has protein subunits arranged in a spiral, and an envelope is an outer lipid membrane.
+Two hypothetical archive records describe virus particles. An icosahedral capsid has 20 faces. A
+helical capsid has protein subunits arranged in a spiral. An envelope is an outer lipid membrane.
 
 | Record | Genome | Capsid | Envelope | Host |
 | --- | --- | --- | --- | --- |
 | A | double-stranded DNA | icosahedral | present | animal |
 | B | single-stranded RNA | helical | absent | plant |
 
-Work alone for 2 minutes. Give one supported classification feature and one unreported feature for
-each record. Compare with a partner for 2 minutes, or solo-check that an unreported feature remains
-unknown rather than being labeled absent. Revise or defend one label for 1 minute, citing the exact
-record detail. Do not infer a named virus or disease from these limited descriptions.
+Work alone for 2 minutes. For each record, name one supported feature and one feature the record
+does not report. Compare with a partner for 2 minutes, or check on your own that unreported does not
+mean absent. Revise or defend one label for 1 minute, citing the record. These details do not
+identify a virus or disease.
 
 
 ## 26C - Follow a viral entry sequence
 
-A fictional enveloped virus has surface proteins that bind a receptor on one cell type. A second
-cell type lacks that receptor. The viral envelope later merges with the first cell's membrane. New
-particles assemble in the cell and leave one at a time, each surrounded by a membrane.
+A fictional enveloped virus has surface proteins that bind a receptor on one cell type, but not a
+second cell type that lacks the receptor. The viral envelope then merges with the first cell's
+membrane. New particles form inside the cell and leave one at a time, each wrapped in membrane.
 
-Work alone for 3 minutes. Order attachment, entry, assembly, and release, then match evidence to
-receptor-based specificity and budding. Compare with a partner for 2 minutes, or solo-check whether
-each step is an observation from the case or an inference that explains those observations. Revise
-or defend the sequence for 2 minutes. Name one inference and cite the observation supporting it.
+Work alone for 3 minutes. Put attachment, entry, assembly, and release in order. Match the evidence
+to receptor-based specificity and budding. Compare with a partner for 2 minutes, or sort each point
+into an observation or an inference on your own. Revise or defend the order for 2 minutes. Name one
+inference and cite the observation that supports it.
 
 
 ## 26D - Classify structural evidence
 
 ### Case
 
-In these fictional records, cells have a membrane, cytoplasm, and ribosomes. A feature explicitly
-marked absent differs from one left unreported.
+In these fictional records, cells have a membrane, cytoplasm, and ribosomes. A feature marked
+"absent" was checked for; an unreported feature is unknown.
 
 | Record | Observation |
 | --- | --- |
@@ -617,13 +607,12 @@ marked absent differs from one left unreported.
 
 ### Your task
 
-Work alone for 3 minutes. Classify each record as cellular or acellular and underline the decisive
-clue. For C, identify the feature that remains unknown even though the cell classification is
-supported.
+Work alone for 3 minutes. Classify each record as cellular or acellular and underline the clue that
+settles it. For C, name the feature that remains unknown.
 
-Compare one answer with a partner for 3 minutes, or solo-check whether each missing detail was
-reported absent or simply omitted. Revise or defend one label for 1 minute. Give a reason without
-inferring health effects or how an agent spreads.
+Compare one answer with a partner for 3 minutes, or check whether each missing detail was reported
+absent or simply left out. Revise or defend one label for 1 minute. Give a reason without guessing
+about health effects or spread.
 
 
 ## 26E - Sort claims by evidence type
@@ -637,7 +626,8 @@ Use only these exhibit cards.
 | C | A 2020 study reported a 5.1-day median incubation period for COVID-19 from 181 confirmed cases with identifiable exposure and symptom-onset windows. |
 | D | A viewer writes, "GOOD MOVIE." |
 
-Work alone for 3 minutes. Classify each card as fiction, a historical report, a scientific estimate, or an opinion. Write one claim
-the card supports and one conclusion it cannot establish. Compare one row with a partner for 2
-minutes, or solo-check whether your claim stays within the card's evidence. Revise or defend one
-row for 2 minutes. In that final step, rewrite this overclaim to fit the evidence: "Every person in the study had a 5.1-day incubation period."
+Work alone for 3 minutes. Classify each card as fiction, a historical report, a scientific estimate,
+or an opinion. For each, write one supported claim and one thing it cannot establish. Compare one
+row with a partner for 2 minutes, or check that your claim stays within the card's evidence. Revise
+or defend one row for 2 minutes. Rewrite this overclaim to fit the evidence: "Every person in the
+study had a 5.1-day incubation period."

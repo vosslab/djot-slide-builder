@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how stomatal closure changes CO~2~ and O~2~ around Rubisco.
-- Compare how C4 and CAM plants separate carbon fixation from the Calvin cycle.
-- Predict when each carbon-fixation strategy may help, and name a trade-off.
+- Explain how closed stomata change CO~2~ and O~2~ around Rubisco.
+- Compare how C4 and CAM plants separate CO~2~ capture from the Calvin cycle.
+- Predict when each strategy may help and name one trade-off.
 
 @citation
 
@@ -37,41 +37,37 @@ OpenStax, _Biology 2e_, section 8.3 for context.
 @body
 
 - Dehydration affects plant metabolism and photosynthesis.
-- Stomata close on hot, dry days to conserve water.
-- Closed stomata limit CO~2~ entry and cause O~2~ to build up.
-- Photorespiration is favored in these conditions.
-
-=== layout: two-panels
-
-# Photosynthesis vs. Photorespiration
-
-@left
-
-*Photosynthesis*
-
-- In most plants (C3 plants), Rubisco fixes CO~2~.
-- Rubisco fixes CO~2~ to RuBP, forming two molecules of 3-PGA, the first stable 3-carbon product.
-
-@right
-
-*Photorespiration*
-
-- It occurs when CO~2~ is low and O~2~ is high.
-- Rubisco adds O~2~ instead of CO~2~, forming a 2-carbon compound.
-- The pathway consumes O~2~ and organic fuel and releases CO~2~.
-- It does not make ATP or sugar.
+- On hot, dry days, stomata may close to conserve water.
+- Closed stomata limit CO~2~ entry, while O~2~ can build up.
+- The higher O~2~ relative to CO~2~ makes photorespiration more likely.
 
 === layout: one-panel
 
-# Photorespiration: Relic of Evolution?
+# Photosynthesis vs. Photorespiration
 
 @body
 
-- Photorespiration may be an evolutionary relic from an atmosphere with low O~2~ and high CO~2~.
-- It may limit damaging products of the light reactions when the Calvin cycle is not using them.
-- On hot, dry days, photorespiration can drain 50% of fixed carbon in many plants.
+{table-style=standard}
+| Rubisco adds | Immediate products | Carbon and energy consequences |
+| --- | --- | --- |
+| CO~2~ to RuBP | Two 3-PGA molecules | Carbon enters the Calvin cycle and can contribute to sugar production. |
+| O~2~ to RuBP | One 3-PGA and one 2-carbon compound | Photorespiration uses energy, releases CO~2~, and lowers net carbon gain. |
 
-Is this pathway only a costly relic, or can it also protect the cell? What evidence would help answer that question?
+Heat and drought can favor the second reaction when stomata close.
+
+=== layout: one-panel
+
+# Photorespiration: Cost or Protection?
+
+@body
+
+- Can photorespiration also protect the cell when the Calvin cycle is not using products from the light reactions?
+
+What evidence would show whether photorespiration protects the cell?
+
+@speaker-notes
+
+Optional historical and expert context: photorespiration may be an evolutionary relic from an atmosphere with low O~2~ and high CO~2~. It may also limit damage from light-reaction products when the Calvin cycle is not using them. On hot, dry days, it can drain 50% of fixed carbon in many plants.
 
 === layout: two-panels
 

@@ -295,14 +295,14 @@ This illustration summarizes the classic textbook model; it is not a universal, 
 
 @body
 
-A eukaryotic cell has finished copying one chromosome. Before mitosis, that chromosome condenses from loose chromatin into a compact structure. No DNA synthesis occurs between these observations.
+A eukaryotic cell has copied a chromosome. Before mitosis, it condenses. No DNA synthesis occurs between these observations.
 
-- Commit on paper before hearing a partner: did the amount of DNA increase during condensation? Write yes or no and one reason. Keep your first reasoning visible for revision. (90 seconds)
-- Compare reasoning with a partner; revise your response if needed. (90 seconds)
+- Write yes or no: did DNA amount increase during condensation? Give one reason. Keep your first answer. (90 seconds)
+- Compare with a partner. Revise if needed. (90 seconds)
 
 @speaker-notes
 
-Collect an individual yes/no and reason before discussion. Do not confirm the answer yet; ask pairs to separate what changes in shape from what changes in DNA amount.
+Have each student write a yes/no answer and a reason before discussion. Wait to confirm the answer. Ask pairs to distinguish a change in shape from a change in DNA amount.
 
 === layout: one-panel
 
@@ -310,13 +310,13 @@ Collect an individual yes/no and reason before discussion. Do not confirm the an
 
 @body
 
-- The DNA amount did not increase during condensation: the chromosome was already copied, and no DNA synthesis occurred between observations.
-- In the classic model, DNA wraps around histones and forms nucleosomes, fibers, and looped domains. Further packing compacts the same DNA for division.
-- More compact packaging can change which DNA regions are accessible; compaction alone does not add DNA.
+- DNA amount did not increase: the chromosome was already copied, with no DNA synthesis between observations.
+- The classic model packs the same DNA into nucleosomes, fibers, and looped domains.
+- Compaction can change DNA access. It does not add DNA.
 
 @speaker-notes
 
-Ask students to revise their reason with the evidence about timing. Clarify that DNA amount can double earlier during S phase; this prompt compares two later observations of the already copied chromosome.
+Ask students to revise their reason using the timing evidence. DNA amount can double earlier, during S phase. This prompt compares two later observations of the already copied chromosome.
 
 === layout: two-panels
 
@@ -460,12 +460,12 @@ In *E. coli*, which enzyme carries out the main DNA replication elongation?
 
 @question
 
-How do the leading and the lagging strands differ?
+How do leading and lagging strands differ?
 
-- A) Lagging strands are synthesized opposite direction as the fork, leading strands are in the same direction.
-- B) Lagging strands are synthesized at double the rate of leading strands.
-- C) Lagging strands are synthesized continuously, leading strands are in short fragments stitched together.
-- D) Lagging and leading strands are synthesized in the same way, there is no difference.
+- A) Lagging synthesis moves away from the fork; leading synthesis moves with it.
+- B) Lagging strands are synthesized twice as fast.
+- C) Lagging strands are continuous; leading strands form fragments.
+- D) Leading and lagging strands are synthesized the same way.
 
 @answer
 
@@ -510,12 +510,12 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- A) Loop domains\: folded chromatin arranged into regions in the classic model
-- B) Metaphase chromosome\: the condensed replicated chromosome
-- C) Scaffolded domains\: many condensed loops in the classic model
-- D) Nucleosome\: DNA wrapped around histone proteins
-- E) Double helix\: polynucleotides of DNA
-- F) Chromatin fiber\: nucleosomes compacted into a fiber in the classic model
+- A) Loop domains: folded chromatin in the classic model
+- B) Metaphase chromosome: condensed, replicated chromosome
+- C) Scaffolded domains: condensed loops around a scaffold in the classic model
+- D) Nucleosome: DNA wrapped around histones
+- E) Double helix: two DNA strands
+- F) Chromatin fiber: compacted nucleosomes in the classic model
 
 => appear
 [Answer\: E, D, F, A, C, B]{color=red}
@@ -526,15 +526,8 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- Describe the discovery of DNA
-- Describe the structure of DNA
-- Describe the process of DNA replication
-  - DNA polymerase
-  - leading and lagging strands
-  - Okazaki fragments
-  - DNA ligase
-  - Primer and primase
-  - Helicase, topoisomerase, single-strand binding proteins
+- Explain the evidence that DNA is genetic material and describe its structure.
+- Trace replication: helicase, topoisomerase, and single-strand binding proteins open DNA; primase starts; polymerase extends; ligase seals fragments.
 
 === layout: one-panel
 
@@ -542,8 +535,12 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- How does genome size compare with complexity
-- Compare a bacterial chromosome and a eukaryotic chromosome
+- Compare genome size with organismal complexity.
+- Draw or compare a bacterial and a eukaryotic chromosome. Label shape and associated proteins.
+
+@speaker-notes
+
+For the chromosome prompt, expected answer: bacterial chromosomes are circular, supercoiled DNA with a small amount of associated protein. Eukaryotic nuclear chromosomes are linear DNA with a large amount of associated protein.
 
 === layout: one-panel
 
@@ -551,12 +548,12 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- DNA Replication Fundamentals
-  - Semi-conservative replication model
+- DNA replication
+  - Semiconservative replication
   - Replication origins in prokaryotes and eukaryotes
-  - Antiparallel structure of DNA strands
-  - Leading and lagging strand synthesis
-  - Role of DNA polymerases
+  - Antiparallel DNA strands
+  - Leading- and lagging-strand synthesis
+  - DNA polymerase function
 
 === layout: one-panel
 
@@ -564,12 +561,12 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- DNA Replication Components
-  - Helicase unwinds the DNA double helix
-  - Single-strand binding proteins stabilize strands
-  - Topoisomerase relieves supercoiling
-  - Primase synthesizes RNA primers
-  - Okazaki fragments and DNA ligase
+{table-style=standard}
+| Feature | Bacterial chromosome | Eukaryotic nuclear chromosome |
+| --- | --- | --- |
+| Shape | Circular | Linear |
+| DNA-associated protein | Small amount | Large amount |
+| Packaging | Supercoiled DNA | DNA wraps around histones |
 
 === layout: one-panel
 
@@ -577,12 +574,12 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- DNA Packaging & Chromatin
-  - Nucleosomes\: basic units of DNA packaging
-  - Histone proteins form nucleosome core
-  - Classic model: 30-nm fiber, looped domains, and chromosome compaction
-  - Chromatin\: DNA and histone complex
-  - Heterochromatin vs. euchromatin
+- DNA packaging and chromatin
+  - Nucleosomes are basic units of DNA packaging.
+  - Histone proteins form the nucleosome core.
+  - The classic model includes a 30-nm fiber, looped domains, and chromosome compaction.
+  - Chromatin is a complex of DNA and proteins.
+  - Heterochromatin and euchromatin.
 
 === layout: one-panel
 
@@ -590,11 +587,11 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- Telomeres & Replication Termination
-  - Telomeres\: protective caps on chromosome ends
-  - Addressing end-replication problem
-  - Telomerase\: enzyme extending telomeres
-  - Implications for aging and cancer
+- Telomeres and chromosome ends
+  - Telomeres are repeat sequences at chromosome ends.
+  - They help address the end-replication problem.
+  - Telomerase extends telomeres.
+  - Telomeres and telomerase have been studied in relation to aging and cancer.
 
 === layout: section
 
@@ -606,11 +603,19 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- Linear eukaryotic chromosome ends create a replication challenge; telomeres buffer gene loss, and telomerase extends telomere DNA.
-- Circular bacterial chromosomes do not have free chromosome ends.
-- DNA wraps around histones to form nucleosomes, then folds into higher levels of chromatin organization.
-- The familiar 30-nm-to-loop hierarchy is a classic model; ChromEMT found disordered 5- to 24-nm chromatin chains in the cells examined, including mitotic chromosomes.
-- Condensation changes how tightly DNA is packed and which regions are accessible. It does not increase DNA amount when no replication occurs.
+Telomeres buffer genes at linear chromosome ends; circular bacterial chromosomes have no free ends. Telomerase extends telomeres.
+
+{table-style=standard}
+| Model | Chromatin organization |
+| --- | --- |
+| Classic model | 30-nm fiber and loops |
+| Observed | Irregular 5-24 nm chains in cells studied, including mitotic cells |
+
+Compaction changes DNA packing without changing DNA amount when DNA is not being replicated.
+
+@speaker-notes
+
+ChromEMT found irregular 5-24 nm chains in the cells studied, including mitotic cells.
 
 === layout: bookend
 
@@ -618,9 +623,9 @@ In what order do the following enzymes and polypeptides function during replicat
 
 @body
 
-- Telomeres protect genes at linear chromosome ends from progressive loss during replication.
-- Telomerase can extend telomeres; it is especially active in reproductive cells and can be active in cancer cells.
-- Histones and nucleosomes compact eukaryotic DNA; higher-order organization is dynamic and is not a universal 30-nm-to-loop ladder.
+- Telomeres buffer genes at linear chromosome ends; telomerase can extend them.
+- Telomerase is often active in germ cells and can be active in cancer cells.
+- Histones and nucleosomes compact DNA. Higher-order organization is dynamic, not a universal 30-nm-to-loop ladder.
 
 === layout: theend
 

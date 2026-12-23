@@ -95,7 +95,7 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 - Pre-mRNA includes both exons and introns.
 - Processing removes introns and joins the exons to form mature mRNA.
-- The mature mRNA is the message read by ribosomes during translation.
+- Ribosomes read mature mRNA during translation.
 
 === layout: section
 
@@ -107,8 +107,8 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-- How are the instructions for assembling amino acids into proteins encoded into DNA?
-- There are 20 standard amino acids, but there are only four nucleotide bases in DNA
+- How does DNA encode instructions for assembling amino acids into proteins?
+- Proteins use 20 standard amino acids, but DNA has only four nucleotide bases.
 - How many bases correspond to an amino acid?
 
 @right
@@ -121,16 +121,22 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-- The flow of information from gene to protein is based on a *triplet code*\:
-  - a series of non-overlapping, three-nucleotide words
+- Information flows from gene to protein through a *triplet code*\:
+  - mRNA is read as non-overlapping, three-nucleotide words
   - 4^3^ = 64 possible codons
 - Here, the mRNA codon 5&prime;-GAG-3&prime; pairs with the tRNA anticodon 3&prime;-CUC-5&prime;.
 
 @right
 
-![A tRNA with anticodon 3&prime;-CUC-5&prime; pairs with mRNA codon 5&prime;-GAG-3&prime;.](assets/lect21b-translation_1-genetic_code/image_006.png)
+![A glutamate-bound tRNA cloverleaf carries Glu at its 3&prime; acceptor end; its anticodon 3&prime;-CUC-5&prime; pairs with mRNA codon 5&prime;-GAG-3&prime;.](assets/lect21b-translation_1-genetic_code/codon-glu.drawn.svg)
+
+@citation
+
+Original BIOL 301 diagram.
 
 @speaker-notes
+
+The tRNA carries glutamate at its 3&prime; acceptor end. Its anticodon (3&prime;-CUC-5&prime;) pairs antiparallel with the mRNA codon (5&prime;-GAG-3&prime;). Read the codon 5&prime; to 3&prime;; it specifies glutamate.
 
 As a separate example, a coding DNA triplet, 5&prime;-AGT-3&prime;, corresponds to mRNA codon 5&prime;-AGU-3&prime;, which specifies serine.
 
@@ -140,17 +146,21 @@ As a separate example, a coding DNA triplet, 5&prime;-AGT-3&prime;, corresponds 
 
 @left
 
-- During translation, the mRNA base triplets, called *codons*, are read in the 5&prime; to 3&prime; direction
-- In the standard code, 61 sense codons specify the 20 standard amino acids; 3 codons signal stop.
-- Point to the mRNA and the tRNA in the image.
+- During translation, ribosomes read mRNA triplets, called *codons*, 5&prime; to 3&prime;.
+- In the standard code, 61 sense codons specify the 20 standard amino acids; the other 3 signal stop.
+- Why does GAG no longer specify glutamate here? Point to both RNA strands.
 
 @right
 
-![A leucine-bound tRNA with anticodon 3&prime;-GAG-5&prime; pairs with mRNA codon 5&prime;-CUC-3&prime;.](assets/lect21b-translation_1-genetic_code/image_007.png)
+![A leucine-bound tRNA cloverleaf carries Leu at its 3&prime; acceptor end; its anticodon 3&prime;-GAG-5&prime; pairs with mRNA codon 5&prime;-CUC-3&prime;.](assets/lect21b-translation_1-genetic_code/codon-leu.drawn.svg)
+
+@citation
+
+Original BIOL 301 diagram.
 
 @speaker-notes
 
-Here mRNA is 5&prime;-CUC-3&prime; (Leu), and tRNA is 3&prime;-GAG-5&prime;. Compare with GAG (Glu) on the previous slide.
+Here, the mRNA codon (5&prime;-CUC-3&prime;) specifies leucine. The tRNA anticodon (3&prime;-GAG-5&prime;) pairs antiparallel with it. On the previous slide, GAG was the mRNA codon for glutamate; here, it is the tRNA anticodon.
 
 === layout: one-panel
 
@@ -168,7 +178,7 @@ Follow the template strand into mRNA, then match each mRNA codon with the amino 
 
 - Each codon in the standard code specifies one of 20 amino acids or a stop.
 - Read mRNA from 5&prime; to 3&prime;.
-- Within a reading frame, codons have no gaps or overlaps.
+- Within a reading frame, codons are read without gaps or overlaps.
 - The code is *degenerate*: several codons can specify the same amino acid.
 
 @right
@@ -224,11 +234,12 @@ What does it mean when we say the genetic code is redundant?
 
 @body
 
-- All 64 codons were deciphered by the mid-1960s
-  - Of the 64 triplets, 61 code for amino acids; 3 triplets are &#8220;stop&#8221; signals to end translation
-- Codons must be read in the correct *reading frame* (correct groupings) in order for the specified polypeptide to be produced
-  - A stretch of [DNA]{color=#21409A} can encode [six]{color=#21409A} completely different proteins
-  - A single [mRNA]{color=#ED1C24} can encode [three]{color=#ED1C24} completely different proteins
+- Scientists had deciphered all 64 codons by the mid-1960s.
+  - Of the 64 triplets, 61 specify amino acids and 3 signal the end of translation.
+- The ribosome must read codons in the correct *reading frame* to produce the specified polypeptide.
+  - Double-stranded [DNA]{color=#21409A} has [six]{color=#21409A} possible reading frames: three per strand.
+  - A single [mRNA]{color=#ED1C24} has [three]{color=#ED1C24} possible reading frames.
+  - A possible frame is not necessarily translated; translation uses a particular frame to make a polypeptide.
 
 === layout: one-panel
 
@@ -236,7 +247,7 @@ What does it mean when we say the genetic code is redundant?
 
 ![Genetic code codon chart](assets/lect21b-translation_1-genetic_code/genetic-code-codon-chart.svg)
 
-Read a codon by locating its first, second, and third mRNA bases in order.
+Find a codon's first, second, and third mRNA bases in order.
 
 === layout: one-panel
 
@@ -244,20 +255,23 @@ Read a codon by locating its first, second, and third mRNA bases in order.
 
 @body
 
-An mRNA segment is shown 5&prime; to 3&prime;: *CCAUGGCUUAA*.
+The mRNA segment is 5&prime; to 3&prime;: *CCAUGGCUUAA*.
 
-Needed codons: AUG = methionine; GCU = alanine; UAA = stop.
+{table-style=standard}
+| Codon | Meaning |
+| --- | --- |
+| AUG | Methionine |
+| GCU | Alanine |
+| UAA | Stop |
 
-On paper, write the translated amino-acid sequence and mark the stop codon (60 seconds, alone). Commit to that answer before comparing reasoning with a partner (60 seconds). Revise or keep the answer and add one sentence explaining where the reading frame begins (30 seconds).
-
-Commit first so your partner can respond to your reasoning rather than a copied answer.
+Solo, 60 seconds: translate from the first AUG and mark the stop. Compare for 60 seconds. Revise or defend your reading frame in the last 30 seconds. Commit first.
 
 @citation
 
 Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
-Have students point to the first AUG before grouping any bases. Wait until everyone has recorded an initial frame and compared it with a partner before confirming the peptide.
+Have students point to the first AUG before grouping the bases. Let everyone record an initial reading frame and compare with a partner before confirming the peptide.
 
 === layout: one-panel
 
@@ -266,9 +280,8 @@ Have students point to the first AUG before grouping any bases. Wait until every
 @body
 
 - Ignore the two leading bases; translation begins at AUG.
-- Read *AUG | GCU | UAA*: methionine | alanine | stop.
-- The translated peptide is *Met-Ala*; UAA ends translation.
-- Grouping from the first nucleotide would use a different reading frame.
+- Read *AUG | GCU | UAA*: Met | Ala | stop.
+- The peptide is *Met-Ala*; UAA ends translation. Starting at the first base changes the frame.
 
 === layout: section
 
@@ -344,9 +357,9 @@ What follows from a nearly universal code?
 
 @body
 
-- The genetic code is nearly universal, shared by the simplest bacteria to the most complex animals
-- Genes can be transcribed and translated after being transplanted from one species to another
-- A shared code supports cross-species expression, but regulatory sequences and host-cell machinery also affect whether a gene is expressed.
+- The genetic code is nearly universal: bacteria and animals use the same codon meanings, with a few exceptions.
+- For example, AUG specifies methionine in bacteria and animals. (In the standard code, AUG can also mark the start of translation.)
+- A gene from one species can be transcribed and translated in another, though regulatory sequences and host-cell machinery also affect expression.
 
 === layout: big-image
 
@@ -409,8 +422,8 @@ The earlier "Commit: Translate From The Start" task and feedback show how to sta
 
 @body
 
-- Most organisms use the same genetic code. However, some organisms have slight modifications.
-- For instance, in ciliated protozoa, codons that are stop signals in most organisms encode amino acids.
+- Most organisms use the same genetic code, with a few variations.
+- In ciliated protozoa, for example, some codons that signal stop in most organisms specify amino acids.
 - Mitochondria also use variations of the genetic code.
 
 === layout: one-panel
@@ -450,7 +463,8 @@ The earlier "Commit: Translate From The Start" task and feedback show how to sta
 
 - A codon is a three-base mRNA word.
 - Start and stop codons set the translated region.
-- Several codons can specify one amino acid; each codon has one meaning.
+- Several codons can specify the same amino acid (redundancy); each codon has one meaning (unambiguous).
+- Nearly all species use the same codon meanings, with a few exceptions.
 - Reading-frame changes alter the downstream protein message.
 
 === layout: theend

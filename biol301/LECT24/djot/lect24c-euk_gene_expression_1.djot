@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how chromatin state affects transcriptional access
-- Describe how activators at enhancers help recruit transcription machinery
-- Compare how the same genome can produce different gene-expression patterns in two cell types
-- Predict gene expression from a simplified enhancer-and-activator model
+- Explain how chromatin state affects DNA access and transcription.
+- Describe how enhancer-bound activators help recruit transcription machinery.
+- Compare gene expression in cell types with the same genome.
+- Use a simplified enhancer model to predict expression.
 
 @citation
 
@@ -37,10 +37,15 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
 
 @body
 
-- Almost all the cells in an organism are genetically identical
-- Differences between cell types result from [*differential gene expression*]{underline=true}, the expression of different genes by cells with the same genome
-- Errors in gene expression can lead to diseases including cancer
-- Gene expression is regulated at many stages
+- Prediction: A liver cell and a skeletal-muscle cell share nearly all their DNA. Name one protein each may express differently.
+- Almost all cells in an organism have the same genome.
+- Through [*differential gene expression*]{underline=true}, cell types express different genes.
+- Gene-expression errors can contribute to diseases, including cancer.
+- Cells regulate gene expression at many stages.
+
+@speaker-notes
+
+For example, liver cells may express albumin while skeletal-muscle cells may express myosin. These are examples of cell-type differences, not claims that either protein is exclusive to every cell of that type.
 
 === layout: one-panel
 
@@ -48,9 +53,9 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
 
 @body
 
-- Most cells share the same DNA, but each cell type has a distinct set of active genes.
-- A gene can be transcribed when its control elements and the proteins available in that cell support transcription.
-- We will compare two cell types by asking which activators can match the control elements shown for each gene.
+- Most cells share DNA, but active genes differ by cell type.
+- Transcription depends on a gene's control elements and proteins available in that cell.
+- Compare two cell types: which activators match each gene's control elements?
 
 @citation
 
@@ -58,7 +63,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-OpenStax Biology 2e section 16.1 introduces differential gene expression; section 16.4 explains the transcription-factor and enhancer model used later in this deck. The colored-symbol exercise is a deliberately simplified reasoning model, not a complete account of transcription.
+OpenStax Biology 2e section 16.1 introduces differential gene expression. Section 16.4 explains the transcription-factor and enhancer model used later in this deck. The colored-symbol exercise simplifies that model; it is not a complete account of transcription.
 
 === layout: one-panel
 
@@ -73,7 +78,7 @@ Copyright &#169; 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-Follow the sequence from chromatin access to transcription, RNA processing, export, and cytoplasmic outcomes. RNA processing adds a cap and tail and removes introns, leaving exons.
+Follow the sequence from chromatin access through transcription, RNA processing, and export to events in the cytoplasm. RNA processing adds a cap and tail and removes introns, leaving exons.
 
 === layout: one-panel
 @body
@@ -95,7 +100,7 @@ Copyright &#169; 2011 Pearson Education, Inc.
 
 === layout: section
 
-# Epigenetics Epi = beyond Beyond genetics
+# Epigenetics: beyond genetics
 
 === layout: two-plus-one-panels
 
@@ -264,7 +269,7 @@ Imagine that you've isolated a yeast mutant that contains histones resistant to 
 
 === layout: section
 
-# Major Importance of Transcription Factors
+# Why Transcription Factors Matter
 
 === layout: one-panel
 @body
@@ -277,12 +282,12 @@ Copyright &#169; 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
-# *Organization of Euk. Genes*
+# *Organization of Eukaryotic Genes*
 
 @body
 
-- Associated with most eukaryotic genes are [*control elements*]{color=red}, segments of [noncoding DNA]{color=red} that help regulate transcription by binding certain proteins
-- Control elements and the proteins they bind are critical to the precise regulation of gene expression in different cell types
+- Most eukaryotic genes have [*control elements*]{color=red}: segments of [noncoding DNA]{color=red} that regulate transcription by binding proteins.
+- The control elements and their bound proteins help regulate gene expression in different cell types.
 
 === layout: one-panel
 
@@ -290,9 +295,9 @@ Copyright &#169; 2014 Pearson Education, Inc.
 
 @body
 
-- Eukaryotic RNA polymerase requires the assistance of [proteins]{color=purple} called [*transcription factors*]{color=purple underline=true}
-- Transcription factors are essential for the transcription of all protein-coding genes
-- Transcription factors are proteins that bind to the control elements to express genes
+- Eukaryotic RNA polymerase needs [proteins]{color=purple} called [*transcription factors*]{color=purple underline=true} to help initiate transcription.
+- Transcription factors are required to transcribe protein-coding genes.
+- They bind control elements and help regulate gene transcription.
 
 === layout: one-panel
 
@@ -300,10 +305,10 @@ Copyright &#169; 2014 Pearson Education, Inc.
 
 @body
 
-- [*Proximal control elements*]{color=red underline=true} are located close to the [promoter]{color=red}
-- [*Distal control elements*]{color=red underline=true}, groups of which are called [*enhancers*]{color=red underline=true}, may be far away from a gene or even located in an [intron]{color=red}
-- An [*activator*]{color=purple underline=true} is a [protein]{color=purple} that binds to an [enhancer]{color=red} and stimulates transcription of a gene
-- Bound [activators]{color=purple} cause [*mediator proteins*]{color=purple underline=true} to interact with [proteins]{color=purple} at the [promoter]{color=red}
+- [*Proximal control elements*]{color=red underline=true} lie close to the [promoter]{color=red}.
+- Groups of [*distal control elements*]{color=red underline=true} form [*enhancers*]{color=red underline=true}. They may lie far from a gene or within an [intron]{color=red}.
+- An [*activator*]{color=purple underline=true} is a [protein]{color=purple} that binds an [enhancer]{color=red} and stimulates gene transcription.
+- Bound [activators]{color=purple} help [*mediator proteins*]{color=purple underline=true} interact with [proteins]{color=purple} at the [promoter]{color=red}.
 
 === layout: one-panel
 
@@ -401,11 +406,11 @@ The primary difference between enhancers and promoter-proximal elements is that 
 
 @body
 
-- The activator proteins bind to the enhancer sequences
-- The mediator proteins bind to the activator proteins
-- The DNA bends to bring the enhancers close to the proximal promotor
-- Protein transcription factors associate with the mediator proteins and the promotor
-- Then RNA polymerase II binds and begins to express the gene
+- Activator proteins bind enhancer sequences.
+- Mediator proteins bind the activators.
+- DNA bends, bringing the enhancers close to the proximal promoter.
+- Transcription factors associate with mediator proteins and the promoter.
+- RNA polymerase II then binds and begins transcription.
 
 === layout: section
 
@@ -496,7 +501,7 @@ Copyright &#169; 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @speaker-notes
 
-Genes 1 and 4 share orange, blue, and green in that order, though gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; gene 5 has purple, blue, and red. Use their order to set up matching colors to available activators on the next slide.
+Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Use the order to set up the activator-matching task on the next slide.
 
 === layout: one-panel
 
@@ -514,7 +519,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-OpenStax section 16.4 supports the enhancer, activator, and promoter interaction model. State clearly that the all-elements-must-match rule is a puzzle assumption supplied for this exercise, not a universal property of real enhancer function. The diagrams use abstract colors, not actual molecules or experimental constructs.
+OpenStax section 16.4 supports the enhancer, activator, and promoter interaction model. Remind students that the puzzle's rule - every enhancer element must match an available activator - is an assumption for this exercise, not a universal rule for real enhancers. The colors are abstract; they do not represent specific molecules or experiments.
 
 === layout: two-panels
 
@@ -541,7 +546,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Genes 1, 2, and 4 each have every listed enhancer color represented among the available activators. Genes 3 and 5 each include unavailable colors. Ask students to correct any answer that relied on one matching color being enough.
+Genes 1, 2, and 4 have a matching activator for every listed enhancer color. Genes 3 and 5 each include a color with no available activator. Ask students to revise answers based on only one match.
 Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
 === layout: two-panels
 
@@ -568,7 +573,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Genes 3 and 5 have every listed enhancer color represented among the available activators in cell 2. Genes 1, 2, and 4 each include orange or green, which is unavailable. Invite students to revise their list and state which cell-specific difference changed the prediction.
+In cell 2, genes 3 and 5 have a matching activator for every listed enhancer color. Genes 1, 2, and 4 each include orange or green, which are unavailable. Ask students to revise their list and identify the cell-specific difference that changed the prediction.
 Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
 === layout: one-panel
 
@@ -647,7 +652,7 @@ Copyright &#169; 2014 Pearson Education, Inc.
 
 @question
 
-Not long ago, it was believed that a count of the number of protein-coding genes would provide a count of the number of proteins produced in any given eukaryotic species. This is incorrect, largely due to the discovery of widespread \_\_\_\_\_.
+A gene count does not predict how many protein products a eukaryotic species can make, largely because of widespread \_\_\_\_\_.
 
 - A) chromatin condensation control
 - B) transcriptional control
@@ -662,12 +667,12 @@ Not long ago, it was believed that a count of the number of protein-coding genes
 
 @question
 
-One way to detect alternative splicing of transcripts from a given gene is to \_\_\_\_\_.
+One way to detect alternative splicing from one gene is to \_\_\_\_\_.
 
-- A) compare the DNA sequence of the given gene to that of a similar gene in a related organism
-- B) measure the relative rates of transcription of the given gene compared to that of a gene known to be constitutively spliced
-- C) compare the sequences of different primary transcripts made from the given gene
-- D) compare the sequences of different mRNAs made from the given gene
+- A) Compare its DNA sequence with a similar gene in a related organism.
+- B) Compare its transcription rate with that of a constitutively spliced gene.
+- C) Compare different primary transcripts from that gene.
+- D) Compare different mRNAs from that gene.
 
 @answer
 
@@ -679,10 +684,10 @@ One way to detect alternative splicing of transcripts from a given gene is to \_
 
 @body
 
-- Pre-transcription
-  - DNA template availability &#8211; Histone and DNA modification
-  - Transcription Activators and Repressors
-- Post-transcription
+- Before transcription
+  - DNA accessibility: histone and DNA modifications
+  - Transcription activators and repressors
+- After transcription
   - Alternative splicing
   - Alternative poly-A tailing
   - Alternative translation start
@@ -719,7 +724,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Connect this to Lecture 20C's RNA-processing sequence: splicing commonly removes introns and joins retained exons, while the bottom pair shows an mRNA that retains the pink intron. In the top pair, the upper mRNA skips the red exon shown in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize the five illustrated modes or infer protein products.
+Connect this to Lecture 20C: splicing commonly removes introns and joins retained exons. In the bottom pair, the mRNA retains the pink intron. In the top pair, the upper mRNA skips the red exon present in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize all five illustrated modes or infer protein products.
 
 === layout: one-panel
 
@@ -764,7 +769,7 @@ After RNA processing, which paths can a cytoplasmic mRNA take?
 
 @speaker-notes
 
-A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may undergo processing and later degradation. The arrows organize the possible outcomes rather than impose a strict timeline; translation, mRNA turnover, and protein processing can overlap. The legacy archive page had no separate visible credit; its source lineage traces to Pearson, but the exact edition and reuse license are unverified. The replacement drawing is original course artwork and makes no new licensing claim.
+A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may be processed and later degraded. The arrows show possible outcomes, not a strict timeline; translation, mRNA turnover, and protein processing can overlap. The legacy archive page did not show a separate credit. Its source appears to trace to Pearson, but the edition and reuse license are unverified. The replacement drawing is original course artwork and makes no new licensing claim.
 
 === layout: one-panel
 @body
@@ -805,7 +810,7 @@ Two cells contain the same DNA but make different proteins. Name one stage that 
 
 @speaker-notes
 
-One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages; it does not imply that every gene is controlled at every stage or that the steps form a strict universal timeline. The legacy archive page had no separate visible credit; its source lineage traces to Pearson, but the exact edition and reuse license are unverified. This replacement is original course artwork and makes no new licensing claim.
+One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages. It does not mean every gene is controlled at every stage or that the steps always happen in a fixed sequence. The legacy archive page did not show a separate credit. Its source appears to trace to Pearson, but the edition and reuse license are unverified. This replacement is original course artwork and makes no new licensing claim.
 
 === layout: section
 
@@ -817,10 +822,10 @@ One example is chromatin accessibility: a gene can be more or less accessible to
 
 @body
 
-- Cells with the same genome can express different genes because chromatin access and available regulatory proteins differ.
-- Activators bind distal control elements in enhancers and can interact, through mediator and other transcription proteins, with machinery at the promoter.
-- Eukaryotic gene expression can also be regulated after transcription, including during RNA processing, translation, and protein turnover.
-- A simplified enhancer puzzle can show how different activator sets predict different expression patterns; real regulation involves more than this model.
+- Cells with the same genome can express different genes when chromatin access and regulatory proteins differ.
+- Enhancer-bound activators can interact through mediator and other proteins with promoter machinery.
+- Regulation can continue after transcription, during RNA processing, translation, and protein turnover.
+- The enhancer puzzle predicts expression from activator sets; real regulation is more complex.
 
 === layout: bookend
 
@@ -828,10 +833,10 @@ One example is chromatin accessibility: a gene can be more or less accessible to
 
 @body
 
-- Gene expression depends on when and where genes are accessible and transcribed.
-- Enhancer-bound activators can help coordinate transcription at a distant promoter.
-- Different regulatory proteins help cells with the same DNA express different genes.
-- Use model assumptions to make a prediction, then keep those assumptions separate from biology.
+- Gene expression depends on which genes are accessible and transcribed in a cell.
+- Activators bound to enhancers can help coordinate transcription at a distant promoter.
+- Cells with the same DNA can express different genes when they have different regulatory proteins.
+- Use a model's assumptions to make a prediction, and keep those assumptions distinct from real biology.
 
 === layout: theend
 

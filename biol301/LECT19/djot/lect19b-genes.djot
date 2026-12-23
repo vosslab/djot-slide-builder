@@ -21,7 +21,7 @@ color-theme: genetics
 - Explain how nutritional-mutant evidence connects genes to metabolic pathway steps.
 - Use growth and rescue patterns to infer where a pathway is blocked.
 - Describe how the one gene-one enzyme hypothesis was refined to one gene-one polypeptide.
-- Trace genetic information from DNA through RNA to protein and compare prokaryotic and eukaryotic expression.
+- Trace genetic information from DNA through RNA to protein, and compare gene expression in prokaryotes and eukaryotes.
 
 @citation
 
@@ -37,9 +37,9 @@ OpenStax, _Biology 2e_, sections 14.3-14.5 and 15.1-15.5.
 
 @body
 
-- A pathway follows *A -> B -> C*; the cell needs C to grow.
-- A mutation can block one conversion. Supplying a molecule downstream of that block can bypass it.
-- Today: use the pattern of growth to connect a gene to a pathway step, then trace how gene information becomes a protein.
+- A pathway runs *A -> B -> C*, and the cell needs C to grow.
+- A mutation can block one step. Supplying a molecule downstream of the block can bypass it.
+- Today, use growth patterns to connect a gene to a pathway step, then trace how genetic information becomes a protein.
 
 @speaker-notes
 
@@ -55,8 +55,8 @@ Ask students what the pathway diagram predicts before introducing the historical
 
 @left
 
-- Mendel's experiments with pea plants led him to postulate on the existence of "[*heritable factors*]{underline=true}"
-- In 1909, Archibald Garrod published *Inborn Errors of Metabolism*, drawing on alkaptonuria to connect inherited differences with metabolism.
+- Mendel's pea-plant experiments led him to propose the existence of "[*heritable factors*]{underline=true}."
+- In 1909, Archibald Garrod published *Inborn Errors of Metabolism*. His work on alkaptonuria connected inherited differences with metabolism.
 
 @right
 
@@ -86,9 +86,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-- In the 1930s, Beadle and Ephrussi found eye-color mutations that blocked pigment synthesis.
-- While exploring the metabolism of a bread mold, _Neurospora crassa_, *Beadle and Tatum* established the link between genes and enzymes.
-- Their results provided evidence for the *one gene - one enzyme hypothesis*.
+- In the 1930s, Beadle and Ephrussi found eye-color mutations that blocked pigment production.
+- In the bread mold _Neurospora crassa_, *Beadle and Tatum* linked genes to steps in metabolism.
+- Their results supported the *one gene - one enzyme hypothesis*.
 
 === layout: two-panels
 
@@ -96,9 +96,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-- X-rays produced arginine-deficient bread-mold mutants.
-- Three mutant classes lacked different pathway enzymes and could not grow on minimal medium.
-- The results supported the one gene-one enzyme hypothesis.
+- X-rays produced bread-mold mutants that could not make arginine.
+- The three mutant classes lacked different pathway enzymes and could not grow on minimal medium.
+- Their results supported the one gene-one enzyme hypothesis.
 
 @right
 
@@ -228,7 +228,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-This first conclusion stage shows the wild-type assignments and precursor -> ornithine -> citrulline -> arginine pathway. The mutant columns have not yet been revealed.
+This first conclusion stage shows the wild-type gene-enzyme assignments and the pathway from precursor to ornithine, citrulline, and arginine. The mutant columns have not yet been revealed.
 
 === layout: big-image
 
@@ -246,7 +246,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-The wild-type gene-enzyme assignments remain visible. The newly revealed Class I column associates a gene A mutation with defective enzyme A and a block before ornithine.
+The wild-type gene-enzyme assignments remain visible. The new Class I column links a mutation in gene A to a defective enzyme A and a block before ornithine.
 
 === layout: big-image
 
@@ -264,7 +264,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-The wild-type and Class I evidence remains visible. The added Class II column associates a gene B mutation with defective enzyme B and a block between ornithine and citrulline.
+The wild-type and Class I evidence remains visible. The new Class II column links a mutation in gene B to a defective enzyme B and a block between ornithine and citrulline.
 
 === layout: big-image
 
@@ -282,7 +282,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-The complete conclusion table preserves the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
+The complete table shows the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
 
 === layout: multiple-choice
 
@@ -290,7 +290,7 @@ The complete conclusion table preserves the wild-type assignments and all three 
 
 ![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
 
-The figure above shows a simple metabolic pathway. According to Beadle and Tatum's hypothesis, how many genes are necessary for this pathway?
+According to Beadle and Tatum's hypothesis, how many genes are needed for the pathway shown above?
 
 - A) 1
 - B) 2
@@ -347,7 +347,7 @@ Molecule C is the only molecule required for growth.
 
 - A &#8212;(enzyme X)&#8594; B &#8212;(enzyme Y)&#8594; C &#8212;(enzyme Z)&#8594; D
 - Molecule D is the only molecule required for growth.
-- Strains mutant for the [gene-encoding enzyme Y]{color=#BF0041} would be able to grow on medium supplemented with \_\_\_\_\_.
+- A mutant in the [gene for enzyme Y]{color=#BF0041} receives which supplement(s) to restore growth?
   - A) nutrient D only
   - B) either nutrients A or D
   - C) either nutrients B or D
@@ -365,10 +365,18 @@ Molecule C is the only molecule required for growth.
 
 @body
 
-- *Pathway:* A --(enzyme 1)--> B --(enzyme 2)--> C. The cell needs C to grow.
-- *Growth pattern:* wild type grows with no supplement; mutant X does not. With A: no growth. With B: growth. With C: growth.
-- *Individual commitment (2 min):* On paper or in a typed note, identify the blocked conversion and explain why B and C rescue mutant X while A does not. Commit to one answer before talking.
-- *Pair discussion or solo revision (2 min):* Compare explanations with a partner, or add one sentence that clarifies how the supplement bypasses the block.
+- Pathway: A --(enzyme 1)--> B --(enzyme 2)--> C. The cell needs C to grow.
+
+{table-style=standard}
+| Supplement | Mutant X growth |
+| --- | --- |
+| None | No |
+| A | No |
+| B | Yes |
+| C | Yes |
+
+- Individual (2 min): identify the blocked conversion. Explain why B and C rescue, but A does not.
+- Compare or revise (2 min): clarify how a supplement bypasses the block.
 
 @citation
 
@@ -384,9 +392,9 @@ Students should infer the location of a pathway block from the abstract rescue p
 
 @body
 
-- Mutant X is blocked at A -> B. B and C are downstream of that block, so either supplement can bypass it; A cannot.
-- If a student chooses B -> C, point to the rescue with B: mutant X still converts B to C.
-- This pattern locates a functional block. It does not by itself prove that a particular gene encodes a particular enzyme.
+- Mutant X is blocked at A -> B. B and C bypass the block; A cannot.
+- Rescue with B shows conversion B -> C still works.
+- This identifies a functional block; it does not prove a gene encodes that enzyme.
 
 === layout: section
 
@@ -394,15 +402,18 @@ Students should infer the location of a pathway block from the abstract rescue p
 
 === layout: one-panel
 
-# *Gene = Polypeptide*
+# How the Model Changed
 
 @body
 
-- Some proteins are not enzymes, so researchers later revised the hypothesis\:
-  - [*one gene&#8211;one protein*]{color=#CC0000}
-- Many proteins are composed of several polypeptides, each of which has its own gene. Beadle and Tatum's hypothesis is now\:
-  - [*one gene&#8211;one polypeptide*]{color=#CC0000}
-- Note that it is common to refer to gene products as proteins rather than polypeptides
+{table-style=standard}
+| Model | What changed |
+| --- | --- |
+| One gene&#8211;one enzyme | Linked genes to steps in metabolism. |
+| One gene&#8211;one protein | Included proteins that are not enzymes. |
+| One gene&#8211;one polypeptide | Recognized that a protein can contain polypeptides encoded by different genes. |
+
+This model developed as researchers learned more. Some genes encode functional RNAs, and alternative splicing can produce different polypeptides from one gene.
 
 === layout: multiple-choice
 
@@ -603,7 +614,7 @@ Copyright 2011 Pearson Education, Inc.
 
 === layout: section
 
-# The central dogma is virtually the same for both prokaryotes and eukaryotes but with a few keys differences
+# The central dogma is similar in prokaryotes and eukaryotes, with a few key differences.
 
 === layout: one-panel
 
@@ -660,9 +671,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- In prokaryotes, mRNA produced by transcription is immediately translated without more processing
-- In a eukaryotic cell, the nuclear envelope separates transcription from translation
-- Eukaryotic RNA transcripts are modified through *RNA processing* to yield finished mRNA
+- In prokaryotes, ribosomes can translate an mRNA while it is still being transcribed.
+- In eukaryotic cells, the nuclear envelope separates transcription from translation.
+- Eukaryotic RNA transcripts undergo *RNA processing* to become mature mRNA.
 
 === layout: one-panel
 
@@ -681,8 +692,8 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- Genes influence phenotype through the products they specify; nutritional-mutant rescue patterns can locate a blocked step in a metabolic pathway.
-- The one gene-one enzyme hypothesis was refined to one gene-one polypeptide as protein structure and function became better understood.
+- Gene products affect phenotype. Nutritional-mutant rescue patterns can locate a blocked step in a metabolic pathway.
+- Researchers refined the one gene-one enzyme hypothesis to one gene-one polypeptide as they learned more about protein structure and function.
 - Genetic information flows from DNA to RNA to protein. Transcription and translation are spatially separated in eukaryotic cells; prokaryotes can begin translation before transcription is complete.
 
 === layout: bookend
@@ -693,7 +704,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 - A supplement downstream of a block can restore a needed pathway product.
 - Mutant rescue patterns support connections between genes and pathway steps.
-- Genes specify RNA and protein products; one gene can specify a polypeptide chain.
+- Genes specify RNA or polypeptide products; a protein may contain several polypeptides.
 - DNA -> RNA -> protein summarizes the usual direction of genetic information flow.
 
 === layout: theend

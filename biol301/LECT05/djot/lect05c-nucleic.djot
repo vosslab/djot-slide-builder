@@ -39,12 +39,12 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @body
 
-- There are two types of nucleic acids
+- Nucleic acids come in two types:
   - *Deoxyribonucleic acid (DNA)*
   - *Ribonucleic acid (RNA)*
-- DNA provides directions for its own replication
-- DNA directs synthesis of messenger RNA (mRNA) and, through mRNA, controls protein synthesis
-- This process is called *gene expression*
+- DNA contains the directions for making a copy of itself.
+- DNA directs the synthesis of messenger RNA (mRNA). Through mRNA, DNA directs protein synthesis.
+- This flow of information is called *gene expression*.
 
 === layout: one-panel
 
@@ -63,9 +63,9 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @right
 
-- DNA remains in the *nucleus*.
-- *1. Transcription* produces *mRNA* from a gene.
-- This mRNA appears again as it moves to the cytoplasm and directs protein synthesis.
+- DNA stays in the *nucleus*.
+- *1. Transcription* makes *mRNA* from a gene.
+- The mRNA then moves to the cytoplasm, where it directs protein synthesis.
 
 === layout: two-panels
 
@@ -77,9 +77,9 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @right
 
-- *1. Transcription* produces mRNA in the nucleus.
+- *1. Transcription* makes mRNA in the nucleus.
 - *2. Movement* carries mRNA into the *cytoplasm*.
-- DNA stays in the nucleus while the message travels.
+- DNA stays in the nucleus as the message travels.
 
 === layout: two-panels
 
@@ -91,10 +91,10 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @right
 
-- DNA remains in the nucleus.
-- *1. Synthesis of mRNA* is transcription; the mRNA is made in the nucleus.
-- *2. Movement of mRNA* into the cytoplasm carries the message to a ribosome.
-- *3. Synthesis of protein* uses amino acids to make a polypeptide.
+- DNA stays in the nucleus.
+- *1. Transcription* makes mRNA in the nucleus.
+- *2. Movement* carries the mRNA to a ribosome in the cytoplasm.
+- *3. Protein synthesis* joins amino acids to make a polypeptide.
 
 === layout: one-panel
 
@@ -102,9 +102,9 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @body
 
-- Each gene along a DNA molecule directs synthesis of a messenger RNA (mRNA).
-- The mRNA interacts with the cell's protein-synthesizing machinery to direct production of a polypeptide.
-- The flow of genetic information can be summarized as *DNA -> RNA -> protein*.
+- Each protein-coding gene in DNA directs the synthesis of a messenger RNA (mRNA).
+- mRNA guides the cell's protein-synthesizing machinery to make a polypeptide.
+- Information flows as *DNA -> RNA -> protein*.
 
 === layout: one-panel
 
@@ -112,10 +112,9 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @body
 
-- Nucleic acids are polymers called *polynucleotides*
-- Each polynucleotide is made of monomers called *nucleotides*
-- Each nucleotide consists of a nitrogenous base, a pentose sugar, and one or more phosphate groups
-- The portion of a nucleotide without the phosphate group is called a nucleoside
+- Nucleic acids are *polynucleotides*, polymers built from nucleotide monomers.
+- Each nucleotide has a nitrogenous base, pentose sugar, and one or more phosphate groups.
+- A base and sugar without phosphate form a *nucleoside*.
 
 === layout: one-panel
 
@@ -123,7 +122,12 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @body
 
-A nucleobase joins a sugar to form a nucleoside; adding phosphate makes a nucleotide. Linked nucleotides form a polynucleotide, or nucleic acid.
+{table-style=comparison}
+| Term | Parts or structure |
+| --- | --- |
+| Nucleoside | Base + sugar |
+| Nucleotide | Nucleoside + one or more phosphates |
+| Polynucleotide (nucleic acid) | Linked nucleotide monomers |
 
 === layout: one-panel
 
@@ -131,8 +135,8 @@ A nucleobase joins a sugar to form a nucleoside; adding phosphate makes a nucleo
 
 @body
 
-- Nucleoside = nitrogenous base + sugar; nucleotide = nucleoside + phosphate group.
-- There are two families of nitrogenous bases
+- Nucleoside = base + sugar; nucleotide = nucleoside + one or more phosphates.
+- Nitrogenous bases belong to two families:
   - *Pyrimidines* (cytosine, thymine, and uracil) have one six-membered ring.
   - *Purines* (adenine and guanine) have two fused rings.
 - DNA uses *deoxyribose*; RNA uses *ribose*.
@@ -143,16 +147,16 @@ A nucleobase joins a sugar to form a nucleoside; adding phosphate makes a nucleo
 
 @body
 
-Match each clue to its label: *purine*, *pyrimidine*, *nucleoside*, or *nucleotide*.
+Match each clue to a label: *purine*, *pyrimidine*, *nucleoside*, or *nucleotide*.
 
 - Adenine
 - Uracil
-- A nitrogenous base attached to a sugar
-- A base and sugar with one or more phosphate groups
+- Base attached to a sugar
+- Base and sugar with one or more phosphates
 
-1. Write all four matches on paper or type them. *Commit in 60 seconds* before discussion so your first answer shows what feature you used.
+1. Write all four matches. *Commit in 60 seconds.*
 2. Compare reasoning with a partner for 60 seconds.
-3. Revise one answer or add a one-sentence explanation in 30 seconds.
+3. Revise one match or add a one-sentence explanation in 30 seconds.
 
 @citation
 
@@ -171,9 +175,9 @@ Take the first responses before inviting pairs to discuss. Listen for ring-count
 - *Adenine -> purine:* adenine has two fused rings.
 - *Uracil -> pyrimidine:* uracil has one six-membered ring.
 - *Base + sugar -> nucleoside.*
-- *Base + sugar + phosphate -> nucleotide.* A nucleotide can have more than one phosphate group.
+- *Base + sugar + phosphate -> nucleotide.* Nucleotides may have multiple phosphates.
 
-Likely error: calling a base + sugar a nucleotide. Add phosphate to make the nucleotide.
+Common error: calling a base + sugar a nucleotide. Add phosphate to make it one.
 
 === layout: two-panels
 
@@ -212,7 +216,7 @@ How does RNA differ from DNA?
 
 @right
 
-- *Purines:* adenine (A) and guanine (G), with two fused rings.
+- *Purines:* adenine (A) and guanine (G), each with two fused rings.
 - *Pyrimidines:* cytosine (C), thymine (T, in DNA), and uracil (U, in RNA), each with one ring.
 
 
@@ -250,8 +254,8 @@ How does RNA differ from DNA?
 
 @right
 
-- The left sugar is DNA's deoxyribose: at 2', it has H.
-- The right sugar is RNA's ribose: at 2', it has OH.
+- The left sugar is DNA's deoxyribose. Its 2' carbon has H.
+- The right sugar is RNA's ribose. Its 2' carbon has OH.
 - Ribose has one more oxygen atom than deoxyribose.
 - A nucleoside is a nitrogenous base joined to a sugar.
 
@@ -340,7 +344,7 @@ Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and 
 
 @caption
 
-In the previous strand, the free hydroxyl marks the 3' end. The phosphate marks the 5' end. In this nucleotide, the base binds at 1' and phosphate at 5'.
+In the previous strand, the free hydroxyl marks the 3' end, and the phosphate marks the 5' end. In this nucleotide, the base binds at 1' and the phosphate at 5'.
 
 @citation
 
@@ -348,7 +352,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate links to a 3' hydroxyl, releasing two phosphates as pyrophosphate, not water.
+Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phosphate links to the previous nucleotide's 3' hydroxyl. The reaction releases two joined phosphate groups as pyrophosphate, not water.
 
 
 === layout: one-panel
@@ -357,10 +361,10 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @body
 
-- Nucleotides link together to build a polynucleotide.
-- A *phosphodiester linkage* connects the sugar of one nucleotide to the sugar of the next through a phosphate group.
-- These links create a sugar-phosphate backbone with nitrogenous bases as appendages.
-- The sequence of bases along a DNA or mRNA polymer is specific to each gene.
+- Nucleotides link together to form a polynucleotide.
+- A *phosphodiester linkage* connects the sugars of two neighboring nucleotides through a phosphate group.
+- These links form a sugar-phosphate backbone, with nitrogenous bases attached to it.
+- Each gene has a specific base sequence in its DNA and mRNA.
 
 === layout: one-panel
 
@@ -389,9 +393,9 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @body
 
-- DNA has two polynucleotide strands spiraling around an imaginary axis to form a *double helix*.
-- The backbones run in opposite 5' to 3' directions, an arrangement called *antiparallel*.
-- One DNA molecule includes many genes.
+- DNA has two polynucleotide strands that spiral around an axis to form a *double helix*.
+- The strands run in opposite 5' to 3' directions. This arrangement is called *antiparallel*.
+- One DNA molecule can contain many genes.
 
 === layout: two-panels
 
@@ -403,7 +407,7 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @right
 
-- The two strands point in opposite 5' to 3' directions.
+- The two strands run in opposite 5' to 3' directions.
 
 
 === layout: one-panel
@@ -412,9 +416,9 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @body
 
-- RNA is usually single-stranded, but complementary regions can pair within one molecule or between RNA molecules.
-- RNA uses uracil (U) where DNA uses thymine (T); A can pair with U.
-- RNA molecules vary in form; transfer RNA folds into a recognizable shape.
+- RNA is usually single-stranded, but complementary regions can pair within or between RNA molecules.
+- RNA uses uracil (U) where DNA uses thymine (T). In RNA, A can pair with U.
+- RNA molecules vary in shape. Transfer RNA folds into a recognizable form.
 
 === layout: two-panels
 
@@ -426,8 +430,8 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @right
 
-- *DNA:* the strands run 5' to 3' and 3' to 5'; complementary bases are joined by hydrogen bonds.
-- *Transfer RNA:* paired regions form hydrogen bonds, and the sugar-phosphate backbone remains visible.
+- *DNA:* the strands run in opposite 5' to 3' directions. Hydrogen bonds join complementary bases.
+- *Transfer RNA:* hydrogen bonds join paired regions, while the sugar-phosphate backbone remains visible.
 
 === layout: section
 
@@ -439,10 +443,13 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @body
 
-- DNA and RNA are polymers built from nucleotide monomers.
-- Each nucleotide has a nitrogenous base, a pentose sugar, and one or more phosphate groups; nucleosides lack phosphate.
-- Phosphodiester linkages connect nucleotides into directional sugar-phosphate backbones.
-- DNA uses deoxyribose and thymine; RNA uses ribose and uracil. Complementary pairing supports DNA structure and RNA folding.
+{table-style=standard}
+| Feature | DNA | RNA |
+| --- | --- | --- |
+| Sugar and base | Deoxyribose; thymine (T) | Ribose; uracil (U) |
+| Pairing and structure | Complementary pairs form a double helix | Paired regions fold into structures |
+
+Both are nucleotide polymers with sugar-phosphate backbones joined by phosphodiester linkages.
 
 === layout: bookend
 
@@ -450,7 +457,7 @@ Base + sugar = nucleoside. During chain extension, an incoming 5' phosphate link
 
 @body
 
-- DNA and RNA are nucleotide polymers; each nucleotide contains a base, a pentose sugar, and one or more phosphate groups.
+- DNA and RNA are nucleotide polymers. Each nucleotide contains a base, a pentose sugar, and one or more phosphate groups.
 - A nucleoside is base + sugar; a nucleotide adds phosphate.
 - Nucleotides connect through phosphodiester linkages to form a sugar-phosphate backbone with 5' and 3' ends.
 - DNA uses deoxyribose and T; RNA uses ribose and U. DNA stores information and directs RNA synthesis.

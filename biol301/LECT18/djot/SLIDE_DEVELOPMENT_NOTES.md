@@ -67,7 +67,8 @@ reproduces OpenStax artwork.
 
 Recovered figures are live assets under `assets/lect18c-dna_replication/`, including
 `lect18c-page-07.svg` through `lect18c-page-24.svg` and later page-specific SVGs. Their source
-locators are the same-numbered pages in the archived Spring 2024 lecture PDF. Campbell figures
+locators are the same-numbered pages in the archived Spring 2024 lecture PDF
+`../../old/Current-Unit_3-Spring_2024/lect18c-dna_replication.pdf`. Campbell figures
 retain printed Pearson credits where present; a figure match or accompanying OpenStax text credit
 does not grant figure reuse rights. The original artwork retained from archived PDF pages 65, 67,
 and 68 has no identified creator or printed art credit; its current citations identify the 2024
@@ -104,9 +105,10 @@ reason, then 90 seconds to compare/revise before feedback. Final practice asks f
 path or BPQ credit applies.
 
 Slide 10 restores the 1 micrometer scale bar with a crop of only the chromosome micrograph and
-scale bar from archived Spring 2024 Lecture 18D PDF page 8. The original image remains unchanged;
-the printed 2011 Pearson Education credit is recorded on the slide. Students describe where the
-bright signals sit relative to the chromosome bodies before feedback identifies the end pattern
+scale bar from archived Spring 2024 Lecture 18D PDF page 8,
+`../../old/Current-Unit_3-Spring_2024/lect18d-telomeres_packaging.pdf`. The original image remains
+unchanged; the printed 2011 Pearson Education credit is recorded on the slide. Students describe
+where the bright signals sit relative to the chromosome bodies before feedback identifies the end pattern
 with telomere locations. The still image shows location, not shortening over time.
 
 Slides 20-22 retain the original packaging illustrations and group their 2-, 10-, 30-, 300-,
@@ -122,9 +124,9 @@ and the existing ChatGPT attribution remain. The original 2024 PDF and current c
 were checked for slides 20-22; the embedded Pearson and Wiley credits remain in the images.
 
 Recovered live artwork includes
-[`telomere-end-replication.svg`](assets/lect18d-telomeres_packaging/telomere-end-replication.svg),
-[`telomere-shortening-rounds.svg`](assets/lect18d-telomeres_packaging/telomere-shortening-rounds.svg),
-and [`chromatin-and-chromosome.svg`](assets/lect18d-telomeres_packaging/chromatin-and-chromosome.svg),
+`assets/lect18d-telomeres_packaging/telomere-end-replication.svg`,
+`assets/lect18d-telomeres_packaging/telomere-shortening-rounds.svg`,
+and `assets/lect18d-telomeres_packaging/chromatin-and-chromosome.svg`,
 from archived lecture PDF pages 5, 6, and 24. The first two source pages show no art credit; none
 was inferred. The page-24 recovery retains `Copyright (c) 2006 Pearson Prentice Hall, Inc.`.
 Other embedded Pearson art and credits remain in place. Credits and archival matching do not

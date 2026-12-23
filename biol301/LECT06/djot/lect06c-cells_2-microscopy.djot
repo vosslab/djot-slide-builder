@@ -36,7 +36,7 @@ OpenStax, _Biology 2e_, section 4.1.
 # Microscopy
 
 === layout: one-panel
-# What Can We See Without A Microscope?
+# What Can We See Without a Microscope?
 
 @body
 
@@ -81,7 +81,7 @@ The recovered diagram keeps the original 2024 figure's labels and scale marks to
 
 - The quality of an image depends on
   - [*Magnification*]{underline=true}, the ratio of an object's image size to its real size
-  - [*Resolution*]{underline=true}, the measure of the clarity of the image, or the minimum distance of two distinguishable points
+  - [*Resolution*]{underline=true}, the minimum distance between two points that can still be distinguished
   - [*Contrast*]{underline=true}, visible differences in parts of the sample
 
 === layout: two-panels
@@ -134,8 +134,8 @@ Accept a reasoned distinction between the size of one object and the distance ne
 
 @left
 
-- Scientists use microscopes to visualize cells too small to see with the naked eye
-- In a *light microscope (LM)*, visible light passes through a specimen and then through glass lenses, which magnify the image
+- Scientists use microscopes to see cells too small to see with the naked eye.
+- In a *light microscope (LM)*, visible light passes through a specimen and glass lenses that magnify the image.
 
 @right
 
@@ -147,7 +147,7 @@ Accept a reasoned distinction between the size of one object and the distance ne
 
 @body
 
-- LMs can magnify effectively to about 1,000 times the size of the actual specimen
+- LMs can magnify an image to about 1,000 times the specimen's actual size.
 - Various techniques enhance contrast and enable cell components to be [*stained*]{underline=true} or [*labeled*]{underline=true}
 - Many organelle details are too small for an ordinary LM to resolve; contrast methods can make larger components easier to see.
 
@@ -245,8 +245,8 @@ Different fluorescent labels can make selected structures distinguishable in the
 
 @left
 
-- *(f) Confocal:* Optical imaging that increases resolution and contrast by rejecting out-of-focus light.
-- A pinhole removes out-of-focus areas in thick specimens.
+- *(f) Confocal:* Optical imaging that improves contrast and optical sectioning by rejecting out-of-focus light.
+- A pinhole blocks out-of-focus light from thick specimens.
 
 @right
 
@@ -484,7 +484,7 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @question
 
-What is the reason that a modern transmission electron microscope (TEM) can resolve biological images to the sub-nanometer level, as opposed to tens of nanometers achievable for the best super-resolution light microscope?
+Why can a modern transmission electron microscope (TEM) resolve images to sub-nanometer detail, while the best super-resolution light microscopes resolve tens of nanometers?
 
 - A) The focal length of the electron microscope is significantly longer.
 - B) Contrast is enhanced by staining with atoms of heavy metal.
@@ -525,10 +525,15 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 @body
 
-- [_No nucleus_]{color=red}
+- [_No nucleus, mitochondria, or endoplasmic reticulum (ER)_]{color=red}
 - DNA in a region called the [nucleoid]{color=red}, without a surrounding nuclear envelope
-- [_No membrane-bound organelles_]{color=red}
 - [Cytoplasm]{color=red} enclosed by the plasma membrane
+
+Must a cell with internal membranes have a nucleus?
+
+@speaker-notes
+
+No. Some bacteria have specialized internal membranes, including thylakoids in many cyanobacteria. Look for the nuclear envelope around the DNA.
 
 === layout: two-panels
 
@@ -553,12 +558,13 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 
 @right
 
-- Prokaryotic cells have [no internal compartments]{underline=true},
-  - they lack membrane-bound organelles
-- Prokaryotes today include Bacteria and Archaea
-  - No membrane-bound organelles
-  - [they have no nucleus]{underline=true}
-  - their DNA is concentrated in a region called the [nucleoid]{underline=true}
+- Prokaryotes include Bacteria and Archaea.
+- Find the DNA in the [nucleoid]{underline=true}. Does a membrane enclose it?
+- These cells lack a nucleus, mitochondria, and ER. They generally have fewer compartments than eukaryotic cells.
+
+@speaker-notes
+
+The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry out photosynthesis.
 
 === layout: two-panels
 
@@ -576,6 +582,8 @@ What is the reason that a modern transmission electron microscope (TEM) can reso
 @speaker-notes
 
 The recovered composite restores the 2024 figure's labels and leaders. Not every bacterium has a capsule, fimbriae, or flagella.
+
+Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 08B: a thylakoid is an internal membrane, not a chloroplast, which is a eukaryotic organelle.
 
 === layout: section
 
@@ -668,7 +676,7 @@ Which structure is absent from a typical walled bacterial cell?
 
 @speaker-notes
 
-Prokaryotes lack membrane-bound organelles such as mitochondria. The stem specifies a walled bacterial cell because not all bacteria have cell walls.
+Prokaryotic cells lack mitochondria, although some bacteria have specialized internal membranes. The stem specifies a walled bacterial cell because not all bacteria have cell walls.
 
 === layout: section
 
@@ -680,11 +688,11 @@ Prokaryotes lack membrane-bound organelles such as mitochondria. The stem specif
 
 @body
 
-- Magnification enlarges an image; resolution determines which nearby details can be distinguished.
+- Magnification enlarges an image; resolution distinguishes nearby details.
 - Choose an imaging method from the question, target size, and whether the specimen must remain alive.
 - SEM emphasizes surface structure; TEM reveals internal structure in a prepared specimen.
 - Typical cells have a plasma membrane, cytosol, genetic material, and ribosomes.
-- Prokaryotic cells lack a nucleus and membrane-bound organelles; eukaryotic cells have both.
+- Typical prokaryotes lack a nucleus, mitochondria, and ER, with less compartmentalization than eukaryotes.
 - A phospholipid bilayer forms the plasma membrane's basic structure.
 
 @citation

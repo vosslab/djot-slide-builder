@@ -32,11 +32,11 @@ OpenStax, _Biology 2e_, sections 21.1-21.3 for context.
 
 @body
 
-This lecture preserves a 2020-era discussion of COVID-19 and outbreak films. Treat its dated reporting and estimates as historical examples, not current medical information.
+This lecture uses a 2020-era discussion of COVID-19 and outbreak films. Reports and estimates are historical, not current medical information.
 
-As you read, ask: Who made this claim? When? What kind of evidence is offered? What remains uncertain?
+For each claim, ask who made it, when, what evidence supports it, and what remains uncertain.
 
-For background only, see OpenStax Biology 2e, Section 21.1, *Viral Evolution, Morphology, and Classification*: [OpenStax Biology 2e](https://openstax.org/details/books/biology-2e). This historical case study is not a current disease briefing.
+Background: OpenStax Biology 2e, Section 21.1, *Viral Evolution, Morphology, and Classification* ([textbook](https://openstax.org/details/books/biology-2e)).
 
 @citation
 
@@ -52,11 +52,11 @@ Frame this deck as a historical media-literacy case. Do not present its dated es
 
 @body
 
-- *Epidemic*: cases above the expected level in a population, place, and time.
+- *Epidemic*: cases exceed the expected level for a population, place, and time.
 - *Outbreak*: an epidemic, often in a smaller area.
-- *Pandemic*: an epidemic spread across countries or continents, usually affecting many people.
+- *Pandemic*: an epidemic spreading across countries or continents, usually affecting many people.
 
-If a headline reports 40 cases, what else must you know to call that an outbreak?
+Headline: 40 cases. What else do you need to call it an outbreak?
 
 @citation
 
@@ -72,10 +72,11 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @body
 
-- *Virus:* severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
-- *Named by:* Coronavirus Study Group (CSG) of the International Committee on Taxonomy of Viruses (ICTV), announced February 11, 2020.
-- *Disease:* coronavirus disease 2019 (COVID-19)
-- *Named by:* World Health Organization (WHO), announced February 11, 2020.
+{table-style=standard}
+| Item | Name | Announced by | Date |
+| --- | --- | --- | --- |
+| Virus | SARS-CoV-2 | Coronavirus Study Group (CSG), ICTV | February 11, 2020 |
+| Disease | COVID-19 | World Health Organization (WHO) | February 11, 2020 |
 
 @citation
 
@@ -99,10 +100,10 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @body
 
-- The film's bat-to-pig-to-person chain is the fictional origin story for MEV-1.
-- SARS-CoV-2 is the virus; COVID-19 is the disease it causes.
-- SARS-CoV-2's origin remains under investigation. Available evidence does not establish a known direct bat-to-human route.
-- WHO characterized COVID-19 as a pandemic on March 11, 2020; this is a dated historical classification.
+- The film's bat-to-pig-to-person MEV-1 route is fictional.
+- SARS-CoV-2 is the virus; COVID-19 is the disease.
+- SARS-CoV-2's exact origin pathway remains unresolved; evidence does not establish direct bat-to-human transmission.
+- WHO called COVID-19 a pandemic on March 11, 2020. This is a historical classification.
 
 @citation
 
@@ -163,15 +164,14 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @left
 
-- *Contagion*'s fictional MEV-1
-- Film route: bat -> pig -> person
-- Fictional case-fatality rate: 25-30%
+- Fictional MEV-1 route: bat -> pig -> person.
+- Fictional case-fatality rate: 25-30%.
 
 @right
 
-- SARS-CoV-2 was first reported in China
-- Exact pathway remains unresolved
-- Evidence favors zoonotic spillover
+- SARS-CoV-2 was first reported in China.
+- Its exact pathway remains unresolved; evidence favors zoonotic spillover.
+- Case-fatality estimates depend on time, population, and case definition.
 
 === layout: one-panel
 
@@ -179,8 +179,8 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @body
 
-{vertical-align=middle column-widths=1,2}
-| [*Example*]{text-align=center} | [*Case-fatality estimate*]{text-align=center} |
+{table-style=standard vertical-align=middle column-widths=1,2}
+| [*Example*]{text-align=center} | [*Case-fatality estimate (date or setting)*]{text-align=center} |
 | SARS-CoV-1 | 10% (2003) |
 | MERS-CoV | 34% (2020) |
 | US flu | 0.1% (NEJM, 2020) |
@@ -196,17 +196,24 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 These historical values come from different sources, dates, populations, and case definitions; they are not directly comparable, are not infection-fatality rates, and are not fixed viral properties. For SARS-CoV-2, 2.3% is 1,023 deaths among 44,672 confirmed cases reported by China CDC Weekly through February 11, 2020. This is an early reported-case estimate, not a timeless rate. The US seasonal-flu example is the historical ~0.1% case-fatality estimate discussed by NEJM in 2020; it replaces the original 0.1-0.2% range. Ebola's 50% is WHO's average case-fatality rate across outbreaks; ~40% is the approximate ratio in the 2014-16 West Africa outbreak (>28,600 cases and 11,325 deaths). The earlier source labels the event 2013-16; WHO's situation page labels it 2014-16: https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-west-africa. Sources retained from the original comparison: SARS-CoV-1, Venkatesh and Memish (2004) and Munster et al. (2020); MERS-CoV, Munster et al. (2020); US seasonal flu, CDC (publication date unspecified in the original); Ebola, WHO (2020) and Shultz et al. (2016); SARS-CoV-2, China CDC Weekly (2020), https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/; the WHO-China Joint Mission report (published February 28, 2020), https://www.who.int/publications/i/item/report-of-the-who-china-joint-mission-on-coronavirus-disease-2019-%28Covid-19%29, and WHO, "COVID-19: A call to address non-communicable diseases" (2020), https://www.who.int/china/news/feature-stories/detail/covid-19-a-call-to-address-non-communicable-diseases, retained as historical context, not as sources for the 2.3% count; US flu, NEJM (2020), https://www.nejm.org/doi/10.1056/NEJMe2002387; fictional MEV-1, *Contagion* (2011). WHO's 2025 origin assessment says evidence favors zoonotic spillover while the exact pathway remains unresolved: https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19. The film route and mortality figure are fictional, not outbreak estimates.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Activity: What Does Each Source Let Us Say?
 
-@body
+@left
 
-Work from the movie comparison and rate table just shown.
+- MEV-1 route or value (*Contagion*, 2011)
+- WHO Ebola counts (West Africa, 2014-16)
+- Early China fatality estimate (China CDC Weekly, Feb 2020)
+- "Good" or "bad" film
 
-1. Individually, take 3 minutes to classify one claim as *fiction*, *historical report*, *scientific estimate*, or *opinion*. Record the source and date if shown, then state one conclusion it supports and one it cannot establish. Commit before comparing.
-2. Compare your reasoning with a partner for 2 minutes. If working alone, write one plausible alternative classification and explain why you keep or reject it.
-3. Revise for 2 minutes. Keep both versions and name the evidence that changed or strengthened your conclusion.
+@right
+
+Label one item as fiction, report, estimate, or opinion.
+
+1. *Write: 3 min.* Give its source/date, evidence, and one limit.
+2. *Compare: 2 min.* Explain your label. Consider another view.
+3. *Revise: 2 min.* Keep both versions; name evidence that changed or strengthened your view.
 
 @speaker-notes
 
@@ -218,14 +225,17 @@ Students should point to a particular item in the preceding comparison or table.
 
 @body
 
-- Fiction: the *Contagion* MEV-1 values are a movie scenario; calling a film "good" or "bad" is an opinion.
-- Historical report and estimate: China CDC Weekly reported 1,023 deaths among 44,672 confirmed cases in China through February 11, 2020 (2.3%, an early reported-case fatality estimate).
-- Different populations and case definitions limit comparisons. WHO reported 11,325 deaths among more than 28,600 Ebola cases in West Africa in 2014-16; these are historical counts.
-- A source can document what was claimed at a time without proving that it is correct or current.
+{table-style=standard}
+| Type | Evidence | Limit |
+| --- | --- | --- |
+| Fiction | MEV-1 in *Contagion* (2011) | Invented events |
+| Report | WHO: 11,325 deaths / >28,600 cases (West Africa, 2014-16) | Case definitions matter |
+| Estimate | China CDC Weekly: 1,023 deaths / 44,672 confirmed cases (2.3%, through Feb 11, 2020) | Confirmed cases only |
+| Opinion | A judgment about the film. | Personal judgment |
 
 @speaker-notes
 
-Ask students which evidence phrase in their response changed after discussion. Reinforce that source type, date, and support determine the scope of a conclusion.
+The MEV-1 route and values belong to the fictional film, not an outbreak report. WHO's Ebola figures are a historical report from the 2014-16 West Africa outbreak: 11,325 deaths among more than 28,600 cases. Counts depend on the population and case definition. China CDC Weekly reported 1,023 deaths among 44,672 confirmed cases through February 11, 2020; 2.3% is an early reported-case estimate, not an infection-fatality rate or a fixed viral property. These figures come from different sources, dates, populations, and case definitions, so they are not directly comparable. A date and source identify what was reported; they do not by themselves establish that a claim is correct or current. Ask which evidence phrase changed after discussion.
 
 === layout: one-panel
 
@@ -233,12 +243,14 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- independent zoonotic transmission of SARS-CoV and SARS-CoV-2
-- coronaviruses
-  - a family of enveloped positive-strand RNA viruses infecting vertebrates
-  - current classification of coronaviruses recognizes 39 species in 27 subgenera, five genera and two subfamilies
-  - assigned using computational framework of comparative genomics
-  - With respect to novelty, SARS-CoV-2 differs from the two other zoonotic coronaviruses, SARS-CoV and MERS-CoV,
+- A 2020 paper placed SARS-CoV-2 and SARS-CoV in the same species.
+- Coronaviruses are enveloped, positive-strand RNA viruses that infect vertebrates.
+- The paper's classification recognizes 39 species, 27 subgenera, five genera, and two subfamilies.
+- It uses comparative genomics and describes SARS-CoV-2 as novel relative to SARS-CoV and MERS-CoV.
+
+@speaker-notes
+
+This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-CoV-2 in the same species as SARS-CoV. WHO's 2025 SAGO assessment says the evidence favors animal spillover, but the precise route remains uncertain: https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19. Do not present a definitive route of emergence.
 
 === layout: two-panels
 
@@ -268,13 +280,12 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 === layout: one-panel
 
-# *5. How is the virus transmitted? What are fomites? How many times a day do people touch their hands to their face?*
+# *5. How is the virus transmitted? What are fomites?*
 
 @body
 
 - The film uses contaminated surfaces, or fomites, as a visible plot device.
-- For COVID-19, respiratory particles are the primary route of transmission. Surface transmission is possible but is not the primary route.
-- The inherited face-touching count is an old classroom claim, not needed to explain COVID-19 transmission.
+- Respiratory particles are the primary route of COVID-19 transmission; surface transmission is possible, but not primary.
 - How does the film's emphasis compare with this evidence?
 
 @citation
@@ -287,8 +298,8 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- Respiratory particles are the primary route for COVID-19 transmission.
-- Fomites provide a useful film-literacy example; they are not the primary COVID-19 route.
+- Respiratory particles are the primary route of COVID-19 transmission.
+- Fomites help us analyze the film, but they are not the primary route of COVID-19 transmission.
 
 === layout: two-panels
 
@@ -341,8 +352,8 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- R~0~ is a model-based average number of secondary infections arising from one infection under specified susceptible-population conditions.
-- It is not a fixed viral property, a measure of disease severity, or a count that applies unchanged to every setting.
+- R~0~ is the model-based average number of secondary infections from one infection in a susceptible population under stated conditions.
+- It is not a fixed viral property or a measure of severity. Its value does not apply unchanged across settings.
 
 === layout: stacked-panels
 
@@ -350,8 +361,8 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @top
 
-- R~0~ (&#8220;R naught&#8221; or &#8220;R zero&#8221;) is the basic reproduction number: transmission potential under stated model conditions.
-- R~0~ is a baseline quantity; effective R~t~ changes with conditions, behavior, and immunity.
+- R~0~ ("R naught" or "R zero") is transmission potential under stated model conditions.
+- R~0~ is a baseline. Effective R~t~ changes with conditions, behavior, and immunity.
 
 @bottom
 
@@ -377,8 +388,8 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @left
 
-- An early 2020 WHO-China report gave an R~0~ estimate of 2-2.5 for its context and model.
-- R~t~ changes over time and conditions; neither number measures severity.
+- An early 2020 WHO-China report estimated R~0~ at 2-2.5 under its model and conditions.
+- R~t~ changes over time and with conditions. Neither number measures severity.
 
 @right
 
@@ -408,18 +419,21 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- [Serial interval]{color=#00A933}
-  - time from symptom onset in one linked person to symptom onset in the person they infect
-  - one 2020 study estimated a median of 4.0 days across linked pairs
-- [Incubation period]{color=#BF0041}
-  - time between exposure to disease/virus and showing first symptoms
-  - [estimated to be 5.1 days]{color=gray}
-- A serial interval shorter than an incubation period is consistent with some transmission before symptoms; it does not by itself quantify how much.
-- One 2020 Singapore report attributed 6.4% of 157 local cases to presymptomatic transmission in its investigation.
+{table-style=standard}
+| Measure | Definition | Early 2020 estimate |
+| --- | --- | --- |
+| Serial interval | Symptom onset in one person to onset in someone they infect | Median 4.0 days across linked pairs |
+| Incubation period | Exposure to first symptoms | Median 5.1 days |
+
+A shorter serial interval is consistent with some transmission before symptoms. It does not measure how much. A Singapore report also examined presymptomatic transmission.
 
 @citation
 
 [Nishiura et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/32145466/); [CDC MMWR (2020), Singapore early cases](https://www.cdc.gov/mmwr/volumes/69/wr/mm6914e1.htm).
+
+@speaker-notes
+
+In the 2020 Singapore investigation, 6.4% of 157 local cases were attributed to presymptomatic transmission. This is a finding from that investigation, not a general estimate for all settings.
 
 === layout: stacked-panels
 
@@ -428,7 +442,7 @@ Ask students which evidence phrase in their response changed after discussion. R
 @top
 
 - In the film, MER-1's incubation period is under 10 days.
-- Incubation runs from exposure to first symptoms and is characteristic of each disease agent; an outbreak estimate uses its average and observed minimum-to-maximum range.
+- The incubation period runs from exposure to the first symptoms. It is characteristic of a disease agent; an outbreak estimate uses an average and an observed range from minimum to maximum.
 
 @bottom
 
@@ -440,15 +454,16 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- The median incubation period was estimated to be 5.1 days
-- 97.5% of those who develop symptoms will do so within 11.5 days
-  - similar to SARS
-  - There were 181 confirmed cases with identifiable exposure and symptom onset windows to estimate the incubation period of COVID-19
-- These estimates came from an early 2020 sample and are not current isolation or monitoring guidance.
-- Later Omicron-period studies reported shorter median incubation periods of about 3-4 days.
+- Early 2020 study: median incubation, 5.1 days; 97.5% of symptomatic people were estimated to develop symptoms within 11.5 days.
+- The estimate was similar to SARS. It came from an early sample, not current isolation or monitoring guidance.
+- Later Omicron-period studies reported shorter medians of about 3-4 days.
 
 - [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
 - Later context: [CDC COVID-19 Clinical Presentation](https://www.cdc.gov/covid/hcp/clinical-care/covid19-presentation.html)
+
+@speaker-notes
+
+Researchers estimated the early 2020 incubation period from 181 confirmed cases with identifiable exposure and symptom-onset windows. These are historical estimates, not current isolation or monitoring guidance.
 
 === layout: two-panels
 
@@ -495,7 +510,7 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @right
 
-- The dashed horizontal line marks the same health-care capacity level in each graph.
+- The dashed horizontal line shows the same health-care capacity in each graph.
 
 === layout: one-panel
 
@@ -538,9 +553,9 @@ Ask students which evidence phrase in their response changed after discussion. R
 
 @body
 
-- Cuomo described flattening serious-case surges to avoid straining hospitals.
-- His March 17, 2020 projection: 55,000-110,000 hospital beds (53,000 then; 83% occupied), 20,000-37,000 ICU beds (3,000; 80% occupied), and 10,000 ventilators.
-- This was a projection, not later actual demand. [Cuomo's March 17 briefing and transcript](https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-cuomo-announces-three-way-agreement-legislature).
+- Cuomo described flattening surges in serious cases to avoid straining hospitals.
+- On March 17, 2020, he projected a need for 55,000-110,000 hospital beds (53,000 then, with 83% occupied), 20,000-37,000 ICU beds (3,000 then, with 80% occupied), and 10,000 ventilators.
+- These were projections, not later measurements of actual demand. [Cuomo's March 17 briefing and transcript](https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-cuomo-announces-three-way-agreement-legislature).
 
 @speaker-notes
 
@@ -585,10 +600,10 @@ Cuomo said New York was seeking more ventilators and had been outbid by China, S
 
 @body
 
-- Films use suits, barriers, and sealed rooms as quick visual signals of danger.
-- Real containment choices are risk-based and consider the work and its hazards.
+- Films use suits, barriers, and sealed rooms to signal danger quickly.
+- Real containment choices depend on the work and its hazards.
 - A containment level does not determine which hosts an agent can infect.
-- Use the movie scenes to ask what the story implies and what evidence the scene does not provide.
+- Ask what a movie scene implies and what evidence it leaves out.
 
 @speaker-notes
 
@@ -615,9 +630,9 @@ Keep the discussion at the level of interpreting a fictional scene. Do not turn 
 
 @body
 
-- The fictional dialogue links the failed attempt to the story's containment and cell-damage claims.
-- A movie scene cannot establish why a real culture failed, which cells would work, or how to handle an agent.
-- Treat the scene as a claim to evaluate, not a laboratory model.
+- The film links a failed attempt to its claims about containment and cell damage.
+- A scene cannot explain a real culture failure or establish a safe, effective method.
+- Evaluate the claim as fiction, not as a lab model.
 
 @speaker-notes
 
@@ -629,18 +644,18 @@ Ask students to name what the fictional characters assert, then identify what ev
 
 @body
 
-- The fictional character says the number rises from 2 to at least 4.
-- This is dialogue about the invented MEV-1 story, not an estimate for SARS-CoV-2.
+- The fictional character says MEV-1's R~0~ rises from 2 to at least 4.
+- This is film dialogue, not a SARS-CoV-2 estimate.
 
 === layout: one-panel
 
 
 @body
 
-- *12. What Vaccine Story Does The Film Tell?*
+- *12. What vaccine story does the film tell?*
 
-- The fictional dialogue says one approach failed, then characters discuss an attenuated-virus approach.
-- The scene is a story device, not evidence about a real vaccine or instructions for making or testing one.
+- The characters say one attempt failed, then discuss an attenuated-virus approach.
+- This is fiction, not evidence about a real vaccine or a development method.
 
 === layout: section
 
@@ -651,8 +666,8 @@ Ask students to name what the fictional characters assert, then identify what ev
 
 @body
 
-- The film's characters describe an earlier vaccine attempt as unsuccessful, then discuss a different approach and its imagined risk.
-- This scene is fictional dialogue. It does not establish a real result, explain vaccine design, or show a procedure.
+- The characters describe an unsuccessful attempt, then discuss another approach and an imagined risk.
+- This is fiction. It establishes no real result or vaccine design method.
 
 @speaker-notes
 
@@ -682,9 +697,9 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @left
 
-- 2020 headlines described the drug as having "tremendous promise"
+- 2020 headlines described the drug as having "tremendous promise."
 - "I think it's going to be great," he said. "We're quickly studying this drug."
-  - the drug also has other medical uses; this historical slide is not treatment advice
+  - The drug also has other medical uses. This historical slide is not treatment advice.
 
 @right
 
@@ -696,9 +711,9 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @body
 
-- An early study from France last week suggested chloroquine could be helpful, but it was carried out on small numbers of patients and without the rigor of a randomized control trial.
-- Another small trial from China, published on Tuesday, showed the drug had no impact.
-- Larger trials &#8212; including one in New York and a multinational program run by the WHO &#8212; are just starting.
+- An early study from France, reported the previous week, suggested chloroquine might help. It included few patients and was not a randomized controlled trial.
+- Another small trial from China, published on Tuesday, found no effect of the drug.
+- Larger trials, including one in New York and a multinational WHO program, were just starting.
 
 === layout: two-panels
 
@@ -706,8 +721,8 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @left
 
-- A March 2020 report described doctors [prescribing trial drugs for themselves]{underline=true}; states issued dispensing restrictions or guidance.
-- India made hydroxychloroquine Schedule H1 amid shortages, barring over-the-counter sales. [New York Times report (2020)](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
+- A March 2020 report said some doctors were [prescribing trial drugs for themselves]{underline=true}. States issued dispensing restrictions or guidance.
+- Amid shortages, India placed hydroxychloroquine on Schedule H1, which barred over-the-counter sales. [New York Times report (2020)](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
 
 @right
 
@@ -719,8 +734,8 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @left
 
-- A couple reportedly drank aquarium cleaner containing [chloroquine phosphate]{color=red}, mistaking it for the antiviral; the husband died and the wife was critically ill.
-- The aquarium chemical is a different, poisonous form despite sharing an ingredient name. [Washington Post report (2020)](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
+- A couple reportedly drank aquarium cleaner containing [chloroquine phosphate]{color=red}, mistaking it for the antiviral. The husband died, and the wife was critically ill.
+- The aquarium chemical is a different, poisonous form, despite the shared ingredient name. [Washington Post report (2020)](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
 
 @right
 
@@ -732,8 +747,8 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @left
 
-- Dangerous hoaxes promoted bleach, skin chlorine, and colloidal silver; ineffective claims promoted salt-water gargling, garlic, and hot baths.
-- A Florida official also advised [hair dryers]{color=purple}, then apologized. [WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+- Dangerous hoaxes promoted bleach, chlorine on the skin, and colloidal silver. Ineffective claims promoted salt-water gargling, garlic, and hot baths.
+- A Florida official also recommended [hair dryers]{color=purple}, then apologized. [WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
 
 @right
 
@@ -745,7 +760,7 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @left
 
-- The historical WHO page covered more than a dozen myths about preventing, treating, or curing COVID-19.
+- The historical WHO page addressed more than a dozen myths about preventing, treating, or curing COVID-19.
 - [Historical WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
 
 @right
@@ -758,10 +773,10 @@ Preserve the film-criticism question: what does the scene ask viewers to believe
 
 @body
 
-- These are historical 2020 claims, not current treatment guidance.
-- FDA revoked the hydroxychloroquine/chloroquine COVID-19 emergency use authorization in June 2020.
-- WHO found no benefit of hydroxychloroquine for treatment of COVID-19.
-- A news headline or fictional scene cannot establish that a treatment works.
+- These are 2020 claims, not current treatment guidance.
+- In June 2020, FDA revoked the COVID-19 emergency use authorization for hydroxychloroquine/chloroquine.
+- WHO found no benefit from hydroxychloroquine for people being treated for COVID-19.
+- A headline or film scene cannot show that a treatment works.
 
 @speaker-notes
 
@@ -773,11 +788,10 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- lifted import restrictions in an effort to increase supplies of a malaria drug
-- Three manufacturing plants get exemption
-- Agency had cited &#8216;[systematic data manipulation]{color=#BF0041}&#8217; at one plant
-  - inspectors discovered multiple violations of its manufacturing guidelines, including &#8220;systemic data manipulation&#8221; in tests meant to ensure the drugs&#8217; efficacy and safety
-- [https\://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india](https://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india)
+- FDA lifted import restrictions to increase supplies of the malaria drug; three plants received exemptions.
+- The agency had cited &#8216;[systematic data manipulation]{color=#BF0041}&#8217; at one plant, among other manufacturing violations.
+- Before advancing, name one fact the headline leaves out.
+- [Bloomberg report (2020)](https://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india)
 
 === layout: one-panel
 
@@ -785,10 +799,9 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- India has [stopped exporting]{color=red} the malaria drug hydroxychloroquine
-  - despite the FDA lifting its ban on imports due to its potential as a coronavirus treatment
-- India is prioritizing the supply of a potential coronavirus drug to its own people
-- [https\://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b](https://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b)
+- India [stopped exporting]{color=red} hydroxychloroquine after FDA lifted import restrictions.
+- The 2020 headline described the drug as a potential coronavirus treatment and reported India prioritizing domestic supplies.
+- [Financial Times report (2020)](https://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b)
 
 === layout: section
 
@@ -800,13 +813,18 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- The film attributes cold symptoms, cough, high fever, and seizures to its fictional virus; this is not a clinical description of COVID-19.
+- The film's fictional virus causes cold symptoms, cough, high fever, and seizures. This is not a clinical description of COVID-19.
 
 === layout: one-panel
 
 # Archived Student Perspective A
 
 @body
+
+- Archived student opinion A (excerpt): "I think that the way the CDC and WHO worked to find a vaccine was accurate."
+- Which evidence from the film and historical sources supports or challenges this opinion?
+
+@speaker-notes
 
 - Response A (archived opinion): I think that the way the CDC and WHO worked to find a vaccine was accurate. However, a vaccine would never be able to be available to the public that fast without having to do multiple clinical trials first.
 - Also, as we can see today nobody is looting stores, at least not yet.
@@ -818,6 +836,11 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 # Archived Student Perspective B
 
 @body
+
+- Archived student opinion B (excerpt): "The representation of how society would react was perfect."
+- Which evidence from the film and historical sources supports or challenges this opinion?
+
+@speaker-notes
 
 - Response B (archived opinion): I felt it was fairly realistic overall. The incidence and spread seems to be the same as it is in today's situation with COVID-19.
 - But the making of a vaccine and how it's going to be distributed was far from realistic. No doctor is going to inject their own self as a test subject or be able to go through the process without regulations and test groups.
@@ -833,12 +856,22 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- ["The Smartest (and Dumbest) Movies to Watch During an Outbreak" - Angela Watercutter, WIRED](https://www.wired.com/story/pandemic-movies-tv/)
-- ["For Me, Rewatching 'Contagion' Was Fun, Until It Wasn't" - Wesley Morris, NYT](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
-- ["Fact-Checking 'Contagion'" - Goats and Soda, NPR](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
-- ["How the makers of 'Contagion' saw an outbreak like coronavirus coming" - Soumya Karlamangla, LA Times](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
-- ["A Scientific Adviser on 'Contagion'" - Krystie Lee Yandoli, BuzzFeed News](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
-- ["The Ending of Steven Soderbergh's Contagion, Revisited" - Vulture](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
+- WIRED: [Outbreak films](https://www.wired.com/story/pandemic-movies-tv/)
+- NYT: [Rewatching *Contagion*](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
+- NPR: [Fact-checking *Contagion*](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
+- LA Times: [How *Contagion* anticipated an outbreak](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
+- BuzzFeed News: [A scientific adviser on *Contagion*](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
+- Vulture: [Revisiting *Contagion*'s ending](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
+
+@speaker-notes
+
+Complete citations, in slide order:
+Angela Watercutter, WIRED: ["The Smartest (and Dumbest) Movies to Watch During an Outbreak"](https://www.wired.com/story/pandemic-movies-tv/)
+Wesley Morris, NYT: ["For Me, Rewatching 'Contagion' Was Fun, Until It Wasn't"](https://www.nytimes.com/2020/03/10/movies/contagion-movie-coronavirus.html)
+Goats and Soda, NPR: ["Fact-Checking 'Contagion'"](https://www.npr.org/sections/goatsandsoda/2020/02/16/802704825/)
+Soumya Karlamangla, LA Times: ["How the makers of 'Contagion' saw an outbreak like coronavirus coming"](https://www.latimes.com/california/story/2020-03-11/coronavirus-contagion-outbreak-accuracy-movie)
+Krystie Lee Yandoli, BuzzFeed News: ["A Scientific Adviser on 'Contagion'"](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
+Vulture: ["The Ending of Steven Soderbergh's Contagion, Revisited"](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
 
 === layout: one-panel
 
@@ -846,14 +879,18 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- 13 Coronavirus myths busted by science
-  - [https\://www.livescience.com/coronavirus-myths.html](https://www.livescience.com/coronavirus-myths.html)
-- R0\: How Scientists Quantify the Intensity of an Outbreak Like Coronavirus and Its Pandemic Potential
-  - [https\://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html](https://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html)
-- Report of the WHO-China Joint Mission on Coronavirus Disease 2019 (COVID-19)
-  - [https\://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf)
-- CDC Information Page\:
-  - [https\://www.cdc.gov/coronavirus/2019-nCoV/index.html](https://www.cdc.gov/coronavirus/2019-nCoV/index.html)
+- [Coronavirus myths (Live Science)](https://www.livescience.com/coronavirus-myths.html)
+- [How scientists quantify outbreak intensity (University of Michigan)](https://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html)
+- [WHO-China Joint Mission report on COVID-19](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf)
+- [CDC coronavirus information page](https://www.cdc.gov/coronavirus/2019-nCoV/index.html)
+
+@speaker-notes
+
+Complete citations, in slide order:
+[13 Coronavirus myths busted by science](https://www.livescience.com/coronavirus-myths.html)
+[R0: How Scientists Quantify the Intensity of an Outbreak Like Coronavirus and Its Pandemic Potential](https://sph.umich.edu/pursuit/2020posts/how-scientists-quantify-outbreaks.html)
+[Report of the WHO-China Joint Mission on Coronavirus Disease 2019 (COVID-19)](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf)
+[CDC Information Page](https://www.cdc.gov/coronavirus/2019-nCoV/index.html)
 
 === layout: one-panel
 
@@ -861,12 +898,16 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- Clinical course and risk factors for mortality of adult inpatients with COVID-19 in Wuhan, China\: a retrospective cohort study
-  - [https\://doi.org/10.1016/S0140-6736(20)30566-3](https://doi.org/10.1016/S0140-6736%2820%2930566-3)
-- The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases\: Estimation and Application
-  - [http\://dx.doi.org/10.7326/M20-0504](http://dx.doi.org/10.7326/M20-0504)
-- Severe acute respiratory syndrome-related coronavirus\: The species and its viruses &#8211; a statement of the Coronavirus Study Group
-  - [https\://doi.org/10.1101/2020.02.07.937862](https://doi.org/10.1101/2020.02.07.937862)
+- [Clinical course and mortality risk in Wuhan COVID-19 inpatients](https://doi.org/10.1016/S0140-6736%2820%2930566-3)
+- [Estimating the COVID-19 incubation period](http://dx.doi.org/10.7326/M20-0504)
+- [Coronavirus Study Group statement on SARS-related coronavirus](https://doi.org/10.1101/2020.02.07.937862)
+
+@speaker-notes
+
+Complete citations, in slide order:
+[Clinical course and risk factors for mortality of adult inpatients with COVID-19 in Wuhan, China: a retrospective cohort study](https://doi.org/10.1016/S0140-6736%2820%2930566-3)
+[The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases: Estimation and Application](http://dx.doi.org/10.7326/M20-0504)
+[Severe acute respiratory syndrome-related coronavirus: The species and its viruses &#8211; a statement of the Coronavirus Study Group](https://doi.org/10.1101/2020.02.07.937862)
 
 === layout: two-panels
 
@@ -902,9 +943,8 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- Outbreak films combine real biological ideas with fictional events and narrative choices.
-- Historical reports and estimates need their original date and source to be interpreted.
-- Opinions about realism are useful questions to investigate, not evidence by themselves.
+- Films mix biology with fictional events. Historical claims need their dates and sources.
+- Opinions can suggest questions, but are not evidence by themselves.
 
 === layout: bookend
 
@@ -912,9 +952,9 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 @body
 
-- Fiction can borrow biological ideas while changing them for a story.
-- A date and source type help define what a claim can support.
-- Separate evidence, uncertainty, and opinion before judging realism.
+- Films can adapt biology into fiction.
+- Source type and date set limits on what a claim supports.
+- Separate evidence, uncertainty, and opinion when judging realism.
 
 === layout: theend
 

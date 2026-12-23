@@ -93,20 +93,20 @@ OpenStax, _Biology 2e_, section 2.2.
 
 @left
 
-Classify each interaction as polar covalent, nonpolar covalent, ionic, or hydrogen bonding:
+Classify each interaction: polar covalent, nonpolar covalent, ionic, or hydrogen bond.
 
 - O-H within one water molecule
 - O-H...O between two water molecules
 - Na+...Cl- in a salt crystal
 - C-C within ethane
 
-Write all four choices on paper or in typed notes in 60 seconds. Commit before comparing.
+Write and commit all four (60 s).
 
 @right
 
-Compare with a partner for 60 seconds. Explain which examples involve shared electrons and which involve attractions between charged regions or ions. Keep your first answers visible.
+Compare with a partner (60 s). Explain shared electrons versus charged-particle attractions. Keep your first answers visible.
 
-Revise one answer in 30 seconds if your partner's explanation changes your reasoning.
+Revise one answer (30 s) if your reasoning changes.
 
 @citation
 
@@ -121,14 +121,17 @@ Ask students to distinguish the covalent O-H bond inside a water molecule from h
 
 @body
 
-- O-H within water: polar covalent; the atoms share electrons unequally.
-- O-H...O between water molecules: hydrogen bonding; this intermolecular attraction is distinct from the covalent O-H bond.
-- Na+...Cl- in a salt crystal: ionic attraction between oppositely charged ions.
-- C-C in ethane: nonpolar covalent; the atoms share electrons nearly equally.
+{table-style=standard}
+| Interaction | Classification | Why |
+| --- | --- | --- |
+| O-H within water | Polar covalent | Unequal electron sharing |
+| O-H...O between waters | Hydrogen bond | Attraction between molecules |
+| Na+...Cl- in salt | Ionic | Opposite ion charges attract |
+| C-C within ethane | Nonpolar covalent | Nearly equal sharing |
 
 === layout: section
 
-# Can you name any properties of water that make it good for sustaining life?
+# Which properties of water help sustain life?
 
 === layout: one-panel
 
@@ -136,11 +139,10 @@ Ask students to distinguish the covalent O-H bond inside a water molecule from h
 
 @body
 
-- Four of water's properties that facilitate an environment for life are
-  - Cohesive and adhesive behavior
-  - Ability to moderate temperature
-  - Expansion upon freezing
-  - Versatility as a solvent
+- Cohesion and adhesion
+- Temperature moderation
+- Expansion upon freezing
+- Solvent versatility
 
 === layout: one-panel
 
@@ -149,8 +151,8 @@ Ask students to distinguish the covalent O-H bond inside a water molecule from h
 @body
 
 - Liquid at room temperature
-- It is a good solvent
-- It is cohesive and adhesive
+- Dissolves many ionic and polar substances
+- Cohesive; adheres to other materials
 - High specific heat
 - High heat of vaporization
 - Ice is less dense than liquid water
@@ -194,10 +196,9 @@ Property 1: water is liquid at room temperature.
 @body
 
 - [https\://www.reddit.com/r/askscience/comments/3ynxrk/what\_makes\_water\_such\_a\_good\_solvent/](https://www.reddit.com/r/askscience/comments/3ynxrk/what_makes_water_such_a_good_solvent/)
-- The post argues that although all life as we know it is based on chemistry that occurs in water as a solvent, [actually water is a pretty crummy solvent]{color=red}, with a very narrow range of solutes, limited to ionic and very polar compounds.
-- You can group substances into roughly three major categories\: non-polar, polar, and ionic
-- It's because so many substances that we're interested in, usually [biologically-important substances]{color=red} like proteins, sugars, and salts, are similar enough to water (polar and/or ionic) that they [dissolve well \[in water\]]{color=red}
-- Discuss: How well does the post's claim fit evidence that polar and ionic solutes can dissolve in water while nonpolar oils dissolve poorly? What are the limits? Not all salts or proteins are freely soluble.
+- The post calls water a [pretty crummy solvent]{color=red}: it dissolves mainly ionic and very polar compounds.
+- Classify substances as nonpolar, polar, or ionic. Many sugars, proteins, and salts dissolve well.
+- Does this fit the evidence? What are the limits? Not all salts or proteins are freely soluble.
 
 @speaker-notes
 
@@ -214,8 +215,8 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 @left
 
 - (3) Water is cohesive (attracted to itself) and adhesive (attracted to other surfaces).
-- These attractions help water fill vessels, line membranes, and lubricate tissues.
-- Blood is about 92 percent water and fills vessels as water adheres to their walls.
+- Cohesion and adhesion help water fill vessels, line membranes, and lubricate tissues.
+- Blood is about 92 percent water; adhesion helps it fill vessels.
 
 @right
 
@@ -227,10 +228,9 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- The hydrogen bonds joining water molecules are weak, about 1/20th as strong as covalent bonds.
-  - They form, break, and reform with great frequency.
-  - At any instant, most water molecules are bonded with neighbors, creating a high level of structure.
-- Hydrogen bonds hold the substance together, a phenomenon called [*cohesion*]{underline=true}.
+- Hydrogen bonds are about 1/20 as strong as covalent bonds, yet constantly form and break.
+- Most water molecules bond with neighbors at any moment.
+- These attractions hold water together: [*cohesion*]{underline=true}.
 
 === layout: one-panel
 
@@ -238,9 +238,9 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- Hydrogen bonds hold water molecules together; this is cohesion.
-- Cohesion helps water move upward in plants.
-- Adhesion attracts water to other materials, such as plant cell walls.
+- Cohesion: hydrogen bonds hold water molecules together.
+- Adhesion: water is attracted to other materials, such as plant cell walls.
+- Together, cohesion and adhesion help water move upward in plants.
 
 === layout: two-panels
 
@@ -315,8 +315,8 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- Water absorbs heat from warmer air and releases stored heat to cooler air
-- Water can absorb or release a large amount of heat with only a slight change in its own temperature
+- Water absorbs heat from warmer air and releases it to cooler air.
+- Its temperature changes little as it absorbs or releases much heat.
 
 === layout: two-panels
 
@@ -328,10 +328,9 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @right
 
-- (4) Water has a [high specific heat]{color=red}
-  - it takes a lot of energy to raise or lower its temperature
-  - it takes one calorie of energy to raise the temperature of one gram of water one degree Celsius
-  - For equal masses receiving the same energy, metal has a larger temperature change than water.
+- (4) Water has a [high specific heat]{color=red}.
+  - It takes 1 calorie to raise the temperature of 1 gram of water by 1&#176;C.
+  - For equal masses receiving the same energy, a metal changes temperature more than water does.
 
 === layout: one-panel
 
@@ -339,10 +338,9 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- Water's [high specific heat]{color=red} can be traced to hydrogen bonding
-  - Heat is absorbed when hydrogen bonds break
-  - Heat is released when hydrogen bonds form
-- The [high specific heat of water]{color=red} minimizes temperature fluctuations to within limits that permit life
+- Water's [high specific heat]{color=red} is linked to hydrogen bonding.
+- Breaking bonds absorbs heat; forming them releases heat.
+- This limits temperature swings in organisms and environments.
 
 === layout: two-panels
 
@@ -364,9 +362,7 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @left
 
-- (5) Water has a [high heat of vaporization]{color=red}
-  - this is a measure of the amount of heat needed to vaporize the liquid.
-  - At 100&#176;C and 1 atm, about 540 calories are needed to turn 1 gram of water into vapor.
+- (5) Water has a [high heat of vaporization]{color=red}: at 100&#176;C and 1 atm, about 540 calories are needed to turn 1 gram of water into vapor.
 
 @right
 
@@ -378,10 +374,10 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- Evaporation is transformation of a substance from liquid to gas
-- [*Heat of vaporization*]{color=red} is the heat a liquid must absorb for 1 g to be converted to gas
-- As a liquid evaporates, its remaining surface cools, a process called *evaporative cooling*
-- Evaporative cooling of water helps stabilize temperatures in organisms and bodies of water
+- Evaporation changes a liquid into a gas.
+- A liquid absorbs its [*heat of vaporization*]{color=red} as it changes to gas.
+- As a liquid evaporates, its remaining surface cools. This is *evaporative cooling*.
+- Evaporative cooling helps stabilize temperatures in organisms and bodies of water.
 
 === layout: section
 
@@ -397,9 +393,8 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @right
 
-- (6) Ice floats.
-  - As water cools, its molecules lose energy and move more slowly.
-  - In liquid water, hydrogen bonds break and re-form; in ice, they persist and hold molecules farther apart, making ice less dense.
+- (6) Ice floats. As water cools, molecules lose energy and move more slowly.
+- In ice, persistent hydrogen bonds hold molecules farther apart than in liquid water, lowering density.
 
 === layout: one-panel
 
@@ -407,14 +402,13 @@ Water dissolves many, not all, ionic and polar substances. Solubility depends on
 
 @body
 
-- In a freshwater pond, an open network of hydrogen bonds makes ice less dense than liquid water.
-- Fresh water is densest near 4&#176;C, so colder water can stay near the surface.
-- If ice sank as it formed, how would that change a pond in winter?
-- Surface ice slows further cooling; water can remain liquid below.
+- Ice is less dense than liquid water. Fresh water is densest near 4&#176;C.
+- Predict: If ice sank, how might a pond change in winter?
 
 @speaker-notes
 
 Without an insulating surface ice layer, more water would be exposed to cooling and deeper freezing would be more likely. The outcome depends on climate and pond depth.
+Surface ice slows further cooling, so water can remain liquid below it.
 
 === layout: big-image
 
@@ -615,7 +609,7 @@ Ask the class to point to one bond that crosses between molecules and one bond w
 
 @question
 
-![Structure for the solubility question](assets/lect02c-ch03-water/solubility_glucose.drawn.svg)
+![Fischer projection of a six-carbon chain, with CHO at the top, CH2OH at the bottom, and OH groups on the right, left, right, and right from C2 through C5](assets/lect02c-ch03-water/solubility_glucose.drawn.svg)
 
 Is this molecule soluble in water?
 
@@ -635,7 +629,7 @@ Glucose is soluble because its hydroxyl groups can form hydrogen bonds with wate
 @body
 
 - Most chemical reactions in organisms involve solutes dissolved in water
-- When carrying out experiments, we use mass to calculate the number of solute molecules in an aqueous solution
+- Use mass to calculate solute amount in an aqueous solution.
 
 === layout: one-panel
 
@@ -651,14 +645,14 @@ Glucose is soluble because its hydroxyl groups can form hydrogen bonds with wate
 
 @question
 
-To make a 1 M solution of calcium chloride (CaCl~2~), you would place how many gm of CaCl~2~ into a container and then add how much pure water?
+To make 1 L of 1 M CaCl~2~, what mass do you need? What final volume?
 
-- \[mass of a Ca atom = 40; mass of a Cl atom = 35; mass of an O atom = 16; mass of an H atom = 1\]
-  - A) 75g of CaCl~2~ then add 1 liter of water
-  - B) 110g of CaCl~2~ then add 1 liter of water
-  - C) 128g of CaCl~2~ then add 1 liter of water
-  - D) 75g of CaCl~2~ then add water to make a total volume of 1 liter
-  - E) 110g of CaCl~2~ then add water to make a total volume of 1 liter
+- \[Ca = 40; Cl = 35\]
+  - A) 75 g; add 1 L of water
+  - B) 110 g; add 1 L of water
+  - C) 128 g; add 1 L of water
+  - D) 75 g; add water to a final volume of 1 L
+  - E) 110 g; add water to a final volume of 1 L
 
 @answer
 
@@ -803,11 +797,9 @@ Glucose and glycerol are polar; wax is mostly nonpolar; phosphatidylcholine has 
 
 @body
 
-- A hydrogen atom in a hydrogen bond between two water molecules can shift from one to the other
-  - The hydrogen atom leaves its electron behind and is transferred as a proton, or *hydrogen ion* (H^+^)
-  - The molecule that lost the proton is now a *hydroxide ion* (OH^&#8722;^)
-  - The molecule with the extra proton is now a *hydronium ion* (H~3~O^+^), though it is often represented as H^+^
-- Changes in concentrations of H^+^ and OH^&#8722;^ can drastically affect the chemistry of a cell
+- A proton (H^+^) can shift between water molecules, leaving its electron behind.
+- The molecule that loses H^+^ becomes hydroxide (OH^&#8722;^); the one that gains it becomes hydronium (H~3~O^+^).
+- Changes in H^+^ and OH^&#8722;^ concentrations affect cell chemistry.
 
 === layout: two-panels
 
@@ -823,18 +815,19 @@ Two water molecules can exchange a proton:
 
 2 H~2~O &#8652; H~3~O^+^ + OH^&#8722;^
 
-- Hydronium: H~3~O^+^.
-- Hydroxide: OH^&#8722;^.
-- Molecules dissociate and reform at equal rates in dynamic equilibrium.
+- Dynamic equilibrium: water molecules dissociate and reform at equal rates.
 
 === layout: one-panel
 
+# *Which Ion Is More Abundant?*
 
 @body
 
-- Concentrations of H^+^ and OH^&#8722;^ are equal in pure water
-- Adding certain solutes, called acids and bases, modifies the concentrations of H^+^ and OH^&#8722;^
-- Biologists use something called the pH scale to describe whether a solution is acidic or basic (the opposite of acidic)
+In pure water, H^+^ and OH^&#8722;^ concentrations are equal. A solute captures some H^+^. Predict which ion is now more abundant. Commit before the next slide.
+
+@speaker-notes
+
+Expected response: OH^&#8722;^ is more abundant than H^+^ after the dilute solution reaches equilibrium at a fixed temperature. Capturing H^+^ lowers its concentration; the water ion product stays constant, so the OH^&#8722;^ concentration is higher relative to H^+^. A solute that captures H^+^ acts as a base.
 
 === layout: one-panel
 
@@ -842,10 +835,8 @@ Two water molecules can exchange a proton:
 
 @body
 
-- An *acid* is a substance that [increases the hydrogen ion concentration]{underline=true} in a solution.
-- When hydrochloric acid is added to water, hydrogen ions dissociate from chloride ions\:
-    - HCl &#8594; H^+^ + Cl^&#8722;^
-- Addition of an acid makes a solution more acidic.
+- An *acid* [increases H^+^ concentration]{underline=true} in solution.
+- HCl added to water dissociates: HCl &#8594; H^+^ + Cl^&#8722;^.
 
 === layout: one-panel
 
@@ -853,13 +844,17 @@ Two water molecules can exchange a proton:
 
 @body
 
-- A *base* reduces [hydrogen ion concentration]{underline=true}; some bases accept H^+^ directly.
-- Ammonia (NH~3~) accepts H^+^ with its unshared electron pair, forming ammonium (NH~4~^+^):
-  - NH~3~ + H^+^ &#8594; NH~4~^+^
-- Other bases release OH^&#8722;^, which combines with H^+^ to form water:
-  - NaOH &#8594; Na^+^ + OH^&#8722;^
-  - OH^&#8722;^ + H^+^ &#8594; H~2~O
-- A solution with more OH^&#8722;^ than H^+^ is basic.
+- A *base* reduces [H^+^ concentration]{underline=true}; some accept H^+^ directly.
+
+{table-style=standard}
+| Base action | Example | Effect on H^+^ |
+| --- | --- | --- |
+| Accepts H^+^ | NH~3~ + H^+^ &#8594; NH~4~^+^ | NH~3~ binds H^+^ |
+| Releases OH^&#8722;^ | NaOH &#8594; Na^+^ + OH^&#8722;^; OH^&#8722;^ + H^+^ &#8594; H~2~O | OH^&#8722;^ combines with H^+^ |
+
+@speaker-notes
+
+For the earlier H^+^ capture prediction, OH^&#8722;^ is more abundant than H^+^ at equilibrium. Capturing H^+^ makes the solute a base.
 
 === layout: one-panel
 
@@ -867,9 +862,9 @@ Two water molecules can exchange a proton:
 
 @body
 
-- At 25&#176;C, the product of ion concentrations is constant: &#91;H^+^&#93;&#91;OH^&#8722;^&#93; = 10^&#8722;14^.
-- *pH* is the negative base-10 logarithm of &#91;H^+^&#93; in mol/L: pH = &#8722;log &#91;H^+^&#93;.
-- In neutral water, &#91;H^+^&#93; = 10^&#8722;7^ mol/L, so pH = &#8722;(&#8722;7) = 7.
+- At 25&#176;C: &#91;H^+^&#93;&#91;OH^&#8722;^&#93; = 10^&#8722;14^.
+- pH = negative base-10 log &#91;H^+^&#93;, with &#91;H^+^&#93; in mol/L.
+- Neutral water: &#91;H^+^&#93; = 10^&#8722;7^ mol/L; pH = 7.
 
 === layout: two-panels
 
@@ -877,16 +872,15 @@ Two water molecules can exchange a proton:
 
 @left
 
-Your lab partner says the pH 8 sample has more H^+^ than the pH 6 sample because 8 is the larger number. Correct the claim.
+Your partner says pH 8 has more H^+^ than pH 6 because 8 is larger. Correct the claim.
 
-- Work alone for 90 seconds. Calculate each &#91;H^+^&#93; from pH = -log &#91;H^+^&#93; and write the fold comparison.
-- Commit to your correction and state what the negative sign does before you discuss.
+- Work alone 90 s: calculate both &#91;H^+^&#93; values and the fold difference.
+- State what the negative sign does.
 
 @right
 
-- Compare explanations with a partner for 90 seconds. Explain the exponents, not just the direction.
-- Revise your response for 30 seconds if needed; keep your first answer visible.
-- The commitment shows whether the inverse scale is clear before we use it in biology.
+- Compare for 90 s. Explain the exponents, not just the direction.
+- Revise for 30 s if needed; keep your first answer visible.
 
 @speaker-notes
 Listen for students treating pH as the concentration. Ask them to write both powers of ten before comparing. Have students preserve the first response and revise after comparing reasoning.
@@ -897,10 +891,13 @@ Listen for students treating pH as the concentration. Ask them to write both pow
 
 @body
 
-- pH 8: &#91;H^+^&#93; = 10^-8^ M. pH 6: &#91;H^+^&#93; = 10^-6^ M.
-- 10^-6^ / 10^-8^ = 10^2^, so the pH 6 sample has 100 times more H^+^.
-- The lower pH has the less-negative exponent and therefore the larger concentration.
-- Common error: treating lower pH as lower &#91;H^+^&#93;. Convert both pH values to powers of ten to check.
+{table-style=standard}
+| pH | &#91;H^+^&#93; |
+| --- | --- |
+| 8 | 10^-8^ M |
+| 6 | 10^-6^ M |
+
+The pH 6 sample has 10^2^, or 100 times, more H^+^. Lower pH means higher &#91;H^+^&#93;.
 
 === layout: multiple-choice
 
@@ -948,12 +945,9 @@ The ion counts are a qualitative comparison only; water and other ions are omitt
 
 @body
 
-- Acidic solutions have pH values less than 7
-- Basic solutions have pH values greater than 7
-- Most biological fluids have pH values in the range of 6 to 8
-    - However, pH values in the human stomach can reach <2.
-- Each pH unit represents a tenfold difference in H+ and OH- concentrations.
-    - A small change in pH actually indicates a substantial change in H+ and OH- concentrations.
+- Acidic: pH < 7. Basic: pH > 7.
+- Most biological fluids: pH 6-8; stomach: below 2.
+- Each pH unit is a tenfold change in H^+^; OH^&#8722;^ changes inversely.
 
 === layout: big-image
 
@@ -971,23 +965,23 @@ The pH scale links hydrogen-ion balance to acid and base behavior.
 
 @body
 
-- pH 0-6 is acidic; 7 is neutral; 8-14 is basic.
-- pH 1: battery acid; 2: gastric juice and lemon juice; 3: vinegar, wine, and cola.
-- pH 4: tomato juice and beer; 5: black coffee and rainwater; 6: urine and saliva.
-- pH 7: pure water; near pH 7: human blood and tears; pH 8: seawater and fluid in the small intestine.
-- pH 10: milk of magnesia; 11: household ammonia; 12: household bleach; 14: oven cleaner.
+- pH 0-6: acidic; 7: neutral; 8-14: basic.
+- pH 1: battery acid; 2: gastric juice, lemon juice; 3: vinegar, wine, cola.
+- pH 4: tomato juice, beer; 5: black coffee, rainwater; 6: urine, saliva.
+- pH 7: pure water; near 7: blood, tears; 8: seawater, small-intestine fluid.
+- pH 10: milk of magnesia; 11: ammonia; 12: bleach; 14: oven cleaner.
 
 === layout: multiple-choice
 
 @question
 
-In humans, blood pH is around 7.4, and a decrease in blood pH to 6.4 would be fatal. A drop by 1 pH unit represents which of these?
+Blood pH is about 7.4. What happens to &#91;H^+^&#93; if it falls to 6.4?
 
-- A) 1/10 as many H^+^ ions in the solution
-- B) 1/7 as many H^+^ ions in the solution
-- C) 1/2 as many H^+^ ions in the solution
-- D) twice as many H^+^ ions in the solution
-- E) ten times as many H^+^ ions in the solution
+- A) One-tenth as many
+- B) One-seventh as many
+- C) Half as many
+- D) Twice as many
+- E) Ten times as many
 
 @answer
 
@@ -1003,9 +997,9 @@ In humans, blood pH is around 7.4, and a decrease in blood pH to 6.4 would be fa
 
 @body
 
-- The internal pH of most living cells must remain close to pH 7
-- *Buffers* are substances that minimize changes in concentrations of H^+^ and OH^&#8722;^ in a solution
-- Most buffer solutions contain a weak acid and its corresponding base, which combine reversibly with H^+^ ions
+- The pH inside most living cells must stay close to 7.
+- *Buffers* limit changes in H^+^ and OH^&#8722;^ concentrations.
+- Most buffers contain a weak acid and its corresponding base. Together, they reversibly bind or release H^+^ ions.
 
 === layout: two-panels
 
@@ -1017,8 +1011,8 @@ In humans, blood pH is around 7.4, and a decrease in blood pH to 6.4 would be fa
 
 @right
 
-- Add HCl to water and to a buffered solution.
-- Blue water (no buffer) drops sharply in pH; the pink sodium acetate buffer changes gradually, then sharply after its buffering range.
+- Adding HCl lowers pH sharply in water (blue).
+- In sodium acetate buffer (pink), pH changes gradually, then drops sharply after the buffer's effective range.
 
 @citation
 
@@ -1030,12 +1024,12 @@ Recovered from the Spring 2024 BIOL 301 lecture slide; the source PDF displays n
 
 @left
 
-- OpenStax 2.1: Elements of life; subatomic particles; compounds and isotopes; bonds; periodic table; molecular shape.
-- OpenStax 2.2: Water properties, hydrogen bonding, hydrophobic and hydrophilic substances, solutions, pH, and buffers.
+- OpenStax 2.1: Elements of life, atomic structure, compounds, isotopes, bonds, the periodic table, and molecular shape.
+- OpenStax 2.2: Water properties, hydrogen bonds, hydrophilic and hydrophobic substances, solutions, pH, and buffers.
 
 @right
 
-- OpenStax 2.3: Carbon. Later course topics: organic compounds, carbon chains, isomers, functional groups, and ATP.
+- OpenStax 2.3: Carbon, organic compounds, carbon chains, isomers, functional groups, and ATP.
 
 === layout: section
 
@@ -1047,12 +1041,12 @@ Recovered from the Spring 2024 BIOL 301 lecture slide; the source PDF displays n
 
 @body
 
-- Water's polarity lets it form hydrogen bonds with itself and other polar molecules, and ion-dipole attractions with dissolved ions.
-- Cohesion and adhesion help water move through plants; cohesion also creates surface tension.
-- Hydrogen bonds make water resist temperature change and require substantial energy to evaporate.
-- Ice's open hydrogen-bonded structure makes it less dense than liquid water, so it floats.
-- pH = -log &#91;H^+^&#93;: each pH unit is a tenfold change in &#91;H^+^&#93;, in the opposite direction.
-- Buffers reversibly bind or release H^+^ and reduce pH changes.
+- Polarity supports hydrogen bonds and ion-dipole attractions with dissolved ions.
+- Cohesion and adhesion help water move through plants; cohesion creates surface tension.
+- Hydrogen bonds help water resist temperature change; evaporation requires much energy.
+- Ice's open hydrogen-bonded structure makes it less dense than liquid water.
+- pH = -log &#91;H^+^&#93;; one pH unit lower means 10 times more H^+^.
+- Buffers reversibly bind or release H^+^, limiting pH change.
 
 @citation
 
@@ -1064,7 +1058,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Relate water's polarity and hydrogen bonding to solvent behavior and the six properties of water.
+- Connect water's polarity and hydrogen bonding to its solvent behavior and six properties.
 - Convert pH to &#91;H^+^&#93; and explain why smaller pH values mean more hydrogen ions.
 - Explain how buffers help keep biological pH within a narrow range.
 

@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Classify carbohydrates from their building blocks and structure.
-- Explain how glycosidic linkages and branching distinguish storage and structural polysaccharides.
-- Use molecular structure to predict a polysaccharide's role in a cell or organism.
+- Classify carbohydrates by building blocks and structure.
+- Connect glycosidic linkages and branching to polysaccharide roles.
+- Predict a polysaccharide's role from its structure.
 
 @citation
 
@@ -45,46 +45,43 @@ OpenStax, _Biology 2e_, sections 3.1 and 3.2.
 
 @body
 
-- Consists mainly of carbon, hydrogen, and oxygen
-  - Many simple carbohydrates have a 1:2:1 ratio of these elements
-- Composed of saccharides
-- Provide energy and energy storage
-- Contribute to cell structures and to molecules such as nucleic acids and coenzymes
+- Carbohydrates contain mainly carbon, hydrogen, and oxygen. Many simple carbohydrates have a 1:2:1 ratio.
+- Their sugar units are called saccharides.
+- Carbohydrates provide energy, store it, and help build cell structures, nucleic acids, and coenzymes.
 
 === layout: one-panel
 
 
 @body
 
-Carbon dioxide: O-C-O
+{table-style=standard}
+| Molecule | Formula | C, H, O atoms |
+| --- | --- | --- |
+| Carbon dioxide | CO~2~ | 1, 0, 2 |
+| Water | H~2~O | 0, 2, 1 |
+| Glucose | C~6~H~12~O~6~ | 6, 12, 6 |
 
-Water: H-O-H
-
-Carbohydrate: carbon + "hydrate" (the elements of water)
-
-=== layout: one-panel
-
-
-@body
-
-Carbon dioxide: O-C-O
-
-Water: H-O-H
-
-The original diagram traces carbon, oxygen, and hydrogen atoms as carbohydrate forms.
+"Carbohydrate" joins *carbon* and *hydrate* (elements of water). Compare the formulas: what does glucose contain that CO~2~ does not?
 
 === layout: one-panel
 
 
 @body
 
-Reduced sugar: carbon, hydrogen, and oxygen
+As photosynthesis makes sugar, where does the sugar's carbon come from?
 
-Carbon dioxide: O-C-O
+Predict first. Then use the formulas above to support your answer.
 
-Oxygen gas: O-O
+=== layout: one-panel
 
-Water: H-O-H
+
+@body
+
+Net photosynthesis summary:
+
+6 CO~2~ + 6 H~2~O -> C~6~H~12~O~6~ + 6 O~2~
+
+Photosynthesis reduces carbon from CO~2~ into glucose. Oxygen gas is also produced; it is not sugar.
 
 === layout: two-panels
 
@@ -111,9 +108,13 @@ Water: H-O-H
 
 @body
 
-- *Carbohydrates* include sugars and the polymers of sugars
-- The simplest carbohydrates are monosaccharides, or simple sugars
-- Carbohydrate macromolecules are polysaccharides, polymers composed of many sugar building blocks
+- *Carbohydrates* include sugars and sugar polymers.
+- *Monosaccharides* are simple sugars; *polysaccharides* are polymers of many sugar units.
+
+{table-style=standard}
+| One sugar unit | Many linked sugar units |
+| --- | --- |
+| Monosaccharide | Polysaccharide |
 
 === layout: one-panel
 
@@ -121,11 +122,8 @@ Water: H-O-H
 
 @body
 
-- *Monosaccharides* have molecular formulas that are usually multiples of CH~2~O
-- Glucose (C~6~H~12~O~6~) is the most common monosaccharide
-- Monosaccharides are classified by
-  - The location of the carbonyl group (as aldose or ketose)
-  - The number of carbons in the carbon skeleton
+- *Monosaccharide* formulas are usually multiples of CH~2~O. Glucose (C~6~H~12~O~6~) is the most common.
+- Classify monosaccharides by carbonyl position (aldose or ketose) and carbon number.
 
 === layout: one-panel
 
@@ -155,7 +153,7 @@ Campbell Biology; Pearson.
 
 ![A linear glucose chain is paired with a ring structure, with colored atoms marking the bond changes during ring formation.](assets/lect04c-carbs/image_005.jpg)
 
-- Though often drawn as linear skeletons, in aqueous solutions many sugars form rings
+- Many sugars are drawn as linear chains, but in water they often form rings.
 
 === layout: one-panel
 
@@ -165,7 +163,7 @@ Campbell Biology; Pearson.
 
 ![An open-chain glucose structure connects to alpha and beta ring forms that differ in the orientation of one hydroxyl group.](assets/lect04c-carbs/image_006.jpg)
 
-- Though often drawn as linear skeletons, in aqueous solutions many sugars form rings
+- In water, glucose can form alpha and beta rings that differ in the orientation of one hydroxyl group.
 
 === layout: section
 
@@ -436,11 +434,18 @@ Campbell Biology; Pearson.
 
 @body
 
-A plant cell needs a rigid wall. A potato tuber stores glucose for later growth. An animal muscle stores glucose for quick access. Match each need to cellulose, amylose, amylopectin, or glycogen.
+Match all four polymers to three jobs. One job takes two.
 
-Use the structures: beta (1-4) glucose chains; mostly unbranched alpha (1-4) chains; alpha (1-4) chains with some alpha (1-6) branches; highly branched alpha-linked glucose.
+Choices: glycogen, cellulose, amylopectin, amylose.
 
-Write one match and one structural reason for each case. Commit on paper in 60 seconds before comparing with a partner for 90 seconds. Revise one answer in a different color.
+{table-style=standard}
+| Job | Match |
+| --- | --- |
+| Plant cell wall | |
+| Potato starch | |
+| Muscle fuel reserve | |
+
+Name the structural clue for each match. Work alone for 60 seconds, then compare with a partner for 90 seconds. Revise one answer in a different color.
 
 @citation
 
@@ -456,15 +461,17 @@ Ask for the written choices before pair talk. Listen for students who use only t
 
 @body
 
-- Rigid plant cell wall: cellulose. Beta (1-4) linkages make straight chains that hydrogen-bond side by side.
-- Potato storage: amylose and amylopectin, the two glucose polymers in plant starch. Amylose is mostly unbranched; amylopectin has alpha (1-6) branch points.
-- Animal muscle storage: glycogen. Its highly branched alpha-linked chains are stored in muscle and liver.
-
-The same glucose building block can form different materials. Linkage geometry and branching help explain whether a polymer stores glucose or builds a strong fiber.
+{table-style=standard}
+| Polymer | Where | Structural clue |
+| --- | --- | --- |
+| Cellulose | Plant wall | Beta (1-4) chains form fibers |
+| Amylose | Potato starch | Mostly unbranched alpha (1-4) |
+| Amylopectin | Potato starch | Alpha (1-4) with alpha (1-6) branches |
+| Glycogen | Muscle and liver | Same links, more branches |
 
 @speaker-notes
 
-Correct the one-to-one trap: potato starch contains both amylose and amylopectin. Invite a student to explain why beta-linked cellulose is not a storage match. Give 30 seconds for a final written revision.
+Potato starch contains both amylose and amylopectin. Cellulose chains hydrogen-bond side by side to form fibers. Plants store glucose as starch; animals store it as glycogen in liver and muscle. Glycogen has more branches than amylopectin. Invite a student to explain why beta-linked cellulose is not a storage match. Give 30 seconds for a final written revision.
 
 === layout: section
 
@@ -485,8 +492,8 @@ Carbohydrates include simple sugars and polymers of sugars. Glycosidic linkages 
 @body
 
 - Classify sugars by carbonyl position and carbon number.
-- Explain how glycosidic linkages join sugar monomers.
-- Connect alpha-linked storage polymers and beta-linked structural fibers to their roles.
+- Explain how glycosidic linkages join sugar units.
+- Connect alpha-linked storage polymers and beta-linked fibers to their roles.
 
 === layout: theend
 

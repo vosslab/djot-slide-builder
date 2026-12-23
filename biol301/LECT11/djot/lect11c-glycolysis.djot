@@ -22,9 +22,9 @@ Set up AV.
 
 @body
 
-- Trace the ten reactions of glycolysis from glucose to pyruvate.
-- Track ATP investment, ATP payoff, and NADH production per glucose.
-- Explain how oxidation transfers energy to NADH and how glycolysis is regulated.
+- Trace the ten reactions that convert glucose to pyruvate in glycolysis.
+- Track ATP use, ATP production, and NADH production per glucose.
+- Explain how oxidation transfers energy to NADH and how cells regulate glycolysis.
 
 @citation
 
@@ -55,10 +55,12 @@ OpenStax, _Biology 2e_, sections 7.1-7.2.
 
 @body
 
-- Cellular respiration has three (3) stages\:
-  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
-  - *Pyruvate oxidation and citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
-  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis)
+{table-style=standard}
+| Stage | What changes |
+| --- | --- |
+| Glycolysis | Glucose becomes two pyruvate molecules |
+| Pyruvate oxidation and citric acid cycle | Pyruvate becomes acetyl-CoA, then acetyl-CoA is oxidized in the cycle |
+| Oxidative phosphorylation | Electron transfer drives most ATP synthesis |
 
 === layout: one-panel
 @body
@@ -103,7 +105,8 @@ OpenStax, _Biology 2e_, sections 7.1-7.2.
 
 - Oxidation is loss of electrons (LEO).
 - Reduction is gain of electrons (GER).
-- Apply the mnemonic to the electron-transfer diagram on the previous slide.
+
+On the previous slide, which substance loses an electron?
 
 === layout: one-panel
 
@@ -111,9 +114,13 @@ OpenStax, _Biology 2e_, sections 7.1-7.2.
 
 @body
 
-- Chemical reactions that transfer electrons between reactants are called oxidation-reduction reactions, or *redox reactions*
-- LEO\: In *oxidation*, a substance [loses electrons]{underline=true}, or is oxidized
-- GER\: In *reduction*, a substance [gains electrons]{underline=true}, or is reduced (the amount of positive charge is reduced)
+Reactions that transfer electrons between reactants are oxidation-reduction, or *redox*, reactions.
+
+{table-style=standard}
+| Process | Electron role | Change |
+| --- | --- | --- |
+| Oxidation (LEO) | Donor | Loses electrons |
+| Reduction (GER) | Recipient | Gains electrons |
 
 === layout: one-panel
 
@@ -123,7 +130,9 @@ OpenStax, _Biology 2e_, sections 7.1-7.2.
 
 ## X e^-^ + Y &#8594; X + Y e^-^
 
-X e^-^ means X carrying the electron being tracked.
+X e^-^ means that X carries the electron we are tracking.
+
+Before the next slide, mark the electron on each side and trace its path with an arrow.
 
 === layout: one-panel
 
@@ -133,23 +142,25 @@ X e^-^ means X carrying the electron being tracked.
 
 ## X e^-^ + Y &#8594; X + Y e^-^
 
-Which substance loses the electron?
+Which substance loses the electron and is oxidized?
 
 - A. X
 - B. Y
 
+Commit to A or B, then name the electron's destination.
+
 @speaker-notes
 
-Ask students to predict which substance is oxidized.
+Ask students to choose which substance loses the electron and is oxidized.
 
 === layout: one-panel
 @body
 
-X loses an electron and is oxidized, so X is the reducing agent. Y gains the electron and is reduced, so Y is the oxidizing agent.
+X loses the electron and is oxidized, so X is the reducing agent. Y gains the electron and is reduced, so Y is the oxidizing agent.
 
 @speaker-notes
 
-Reveal: X loses an electron and is oxidized, making X the reducing agent. Y gains the electron and is reduced, making Y the oxidizing agent.
+Reveal: X loses the electron and is oxidized, so X is the reducing agent. Y gains the electron and is reduced, so Y is the oxidizing agent.
 
 === layout: one-panel
 @body
@@ -162,23 +173,25 @@ Reveal: X loses an electron and is oxidized, making X the reducing agent. Y gain
 
 @body
 
-Which substance loses the electron?
+Which substance loses the electron and is oxidized?
 
 - A. Na
 - B. Cl
 
+Commit to A or B. Use the charges to check your choice.
+
 @speaker-notes
 
-Ask students to predict which substance is oxidized.
+Ask students to choose which substance loses the electron and is oxidized.
 
 === layout: one-panel
 @body
 
-Na loses an electron and becomes Na+. Cl gains an electron and becomes Cl-.
+Na loses an electron and becomes Na^+^. Cl gains an electron and becomes Cl^-^.
 
 @speaker-notes
 
-Reveal: Na loses an electron and becomes Na+; Cl gains an electron and becomes Cl-.
+Reveal: Na loses an electron and becomes Na^+^; Cl gains an electron and becomes Cl^-^.
 
 === layout: one-panel
 
@@ -193,10 +206,10 @@ Reveal: Na loses an electron and becomes Na+; Cl gains an electron and becomes C
 
 @body
 
-- Typically, oxidation involves creating X-O bonds
+- Oxidation often involves forming X-O bonds,
   - such as C-O or C=O bonds
   - Example\: C-H to C-OH or C-OH to C=O
-- Reduction involves creating X-H bonds
+- Reduction often involves forming X-H bonds,
   - such as C-H or O-H bonds
   - Example\: C-OH to C-H, C=O to C-OH
 
@@ -205,8 +218,8 @@ Reveal: Na loses an electron and becomes Na+; Cl gains an electron and becomes C
 @body
 
 - CH~4~ + 2 O~2~ &#8594; CO~2~ + 2 H~2~O
-- Which one is oxidized? Predict individually: A. Methane or B. Oxygen.
-- Give one reason for your prediction.
+- Which substance is oxidized? Choose individually: A. Methane or B. Oxygen.
+- Give one reason for your choice.
 
 === layout: one-panel
 
@@ -377,6 +390,8 @@ Two FAD molecules form two FADH~2~ molecules, accepting four protons overall. Th
   - *Pyruvate oxidation and the citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
   - *Oxidative phosphorylation* (accounts for most of the ATP synthesis) &#8211; includes the electron transport chain and chemiosmosis
 
+Name the molecule passed from each stage to the next.
+
 === layout: one-panel
 @body
 
@@ -540,13 +555,13 @@ Connect this control point to the second ATP investment. The pathway can slow wh
 
 @body
 
-- Predict the first-half ledger: Glucose + ?? &#8594; 2 GAP + ??
-- Record the carbon and ATP/ADP totals before the reveal.
+- Predict the first-half ledger: glucose + ?? &#8594; 2 GAP + ??
+- Record the carbon and ATP/ADP totals before the answer appears.
 
 => appear
 - Glucose + 2 ATP &#8594; 2 GAP + 2 ADP.
-- This simplified ledger tracks carbons and ATP/ADP only; it does not balance protons.
-- Steps 1 and 3 spend 2 ATP. All 6 carbons are now in two 3-carbon GAP; no payoff ATP has been made yet. Both GAP continue through the downstream pathway.
+- This simplified ledger tracks carbon and ATP/ADP only; it does not balance protons.
+- Steps 1 and 3 use 2 ATP. All 6 carbons are now in two 3-carbon GAP molecules. No payoff ATP has formed yet, and both GAP molecules continue through the pathway.
 
 === layout: section
 
@@ -697,11 +712,16 @@ During glycolysis, for each mole of glucose oxidized to pyruvate
 
 @body
 
-- *Investment:* 2 ATP used.
-- *Payoff:* 4 ATP formed, 2 NADH formed, and 2 pyruvate produced.
-- *Net ATP:* 4 ATP formed - 2 ATP used = 2 ATP gained.
-- *Net carbon products:* glucose -> 2 pyruvate + 2 H2O.
-- *Carrier balance:* 2 NAD+ + 4 e- + 4 H+ -> 2 NADH + 2 H+.
+{table-style=standard}
+| Per glucose | ATP used | ATP formed | NADH formed | Pyruvate formed |
+| --- | --- | --- | --- | --- |
+| Investment phase | 2 | 0 | 0 | 0 |
+| Payoff phase | 0 | 4 | 2 | 2 |
+| Overall totals | 2 | 4 | 2 | 2 |
+
+- Net ATP gain: 4 formed - 2 used = 2 ATP.
+- Net carbon products: glucose &#8594; 2 pyruvate + 2 H~2~O.
+- Carrier balance: 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^.
 
 === layout: one-panel
 
@@ -709,13 +729,11 @@ During glycolysis, for each mole of glucose oxidized to pyruvate
 
 @body
 
-A lab team tracks 3 glucose molecules entering glycolysis. A student says: "The 6 ATP invested plus the 12 ATP formed means 18 net ATP." Correct the claim. Show ATP used, ATP formed, net ATP, NADH formed, and pyruvate formed for all 3 glucose. Explain why ATP investment is subtracted.
+A lab team tracks 3 glucose molecules entering glycolysis. A student says: "The 6 ATP invested plus the 12 ATP formed means 18 net ATP." Correct the claim. For all 3 glucose, show ATP used, ATP formed, net ATP, NADH formed, and pyruvate formed. Explain why you subtract the ATP investment.
 
-Write your own totals first so you can spot any sign error (3 min). Compare with a partner or check each line solo (3 min). Revise one line (2 min).
+Write all five totals (3 min). Compare with a partner, or check each total solo (3 min). Revise one line (2 min).
 
 @speaker-notes
-
-Original instructor-written ATP accounting prompt.
 
 Ask every student to write the five totals before pairing. Listen for students adding ATP used to ATP formed; the sign on the investment is the key error to address. This activity takes 8 minutes.
 
@@ -725,17 +743,16 @@ Ask every student to write the five totals before pairing. Listen for students a
 
 @body
 
-- ATP used: 3 x 2 = 6
-- ATP formed: 3 x 4 = 12
-- Net ATP: 12 - 6 = 6
-- NADH formed: 3 x 2 = 6
-- Pyruvate formed: 3 x 2 = 6
+{table-style=standard}
+| For 3 glucose | ATP used | ATP formed | Net ATP | NADH formed | Pyruvate formed |
+| --- | --- | --- | --- | --- | --- |
+| Total | 6 | 12 | 6 | 6 | 6 |
 
-Subtract the ATP investment from the gross payoff; do not add an input cost to ATP formed.
+Subtract ATP used from ATP formed: 12 - 6 = 6 net ATP. Do not add the investment to the payoff.
 
 @speaker-notes
 
-Have students revise their first line, then connect the six NADH to oxidation of two glyceraldehyde-3-phosphate molecules per glucose in the payoff phase.
+Have students revise their first line. Then connect the six NADH to oxidation of two glyceraldehyde-3-phosphate molecules per glucose during the payoff phase.
 
 === layout: section
 
@@ -882,7 +899,7 @@ Working backwards can be helpful; DHAP and GAP are the hardest to identify.
 
 @body
 
-- Glycolysis splits one six-carbon glucose into two three-carbon pyruvate molecules in the cytosol.
+- In the cytosol, glycolysis splits one six-carbon glucose into two three-carbon pyruvate molecules.
 - The investment phase uses 2 ATP; the payoff phase forms 4 ATP and 2 NADH per glucose.
 - Net glycolysis yield per glucose is 2 ATP, 2 NADH, and 2 pyruvate.
 - PFK is the main rate-limiting control point; abundant ATP slows the pathway.
@@ -893,10 +910,10 @@ Working backwards can be helpful; DHAP and GAP are the hardest to identify.
 
 @body
 
-- Follow carbon through the ten reactions: one glucose becomes two pyruvate.
-- Track ATP as 2 used and 4 formed, for a net gain of 2 ATP per glucose.
-- Track two NADH formed when the two GAP molecules are oxidized.
-- PFK at step 3 is a key control point; enolase at step 9 forms PEP.
+- Follow carbon through glycolysis: one glucose becomes two pyruvate in ten reactions.
+- Per glucose, glycolysis uses 2 ATP and forms 4, for a net gain of 2 ATP.
+- Two GAP molecules are oxidized, forming two NADH per glucose.
+- PFK at step 3 is a key control point. Enolase at step 9 forms PEP.
 
 === layout: theend
 

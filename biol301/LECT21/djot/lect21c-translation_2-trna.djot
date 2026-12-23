@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Relate tRNA structure to its role as an adaptor in translation.
+- Explain how tRNA structure lets it act as an adaptor in translation.
 - Explain how aminoacyl-tRNA synthetases attach amino acids to tRNAs.
 - Distinguish amino-acid attachment from codon-anticodon pairing.
 
@@ -63,8 +63,8 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @right
 
-- A tRNA molecule consists of a single RNA strand that is only about 80 nucleotides long
-- Base pairing within this strand folds it into a cloverleaf shape when flattened.
+- A tRNA is a single RNA strand about 80 nucleotides long.
+- Base pairing folds the strand into a cloverleaf shape when flattened.
 - At the 3' end, the unpaired CCA tail ends in A, where the amino acid attaches.
 
 === layout: two-panels
@@ -93,7 +93,7 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @right
 
-- The two termini meet at the top of the acceptor stem: the 5' G is at the top right, and the unpaired 3' CCA tail is at the upper left. The tail ends in A, where the amino acid attaches.
+- The two ends meet at the top of the acceptor stem. The 5' G is at the top right; the unpaired 3' CCA tail is at the upper left. The tail ends in A, where the amino acid attaches.
 - Dots between bases mark hydrogen bonds that hold paired stem regions together. Unpaired regions form loops.
 - The anticodon is in the loop opposite the acceptor stem.
 
@@ -103,7 +103,7 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @left
 
-- Molecules of tRNA are not identical
+- tRNA molecules differ:
   - Each carries a specific amino acid on one end
   - Each has an *anticodon* that base-pairs with a complementary mRNA codon.
 
@@ -128,7 +128,7 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @left
 
-- tRNA actually twists and folds into a 3D molecule that is roughly [*L-shaped*]{underline=true}
+- tRNA twists and folds into a roughly [*L-shaped*]{underline=true} three-dimensional molecule.
 
 @right
 
@@ -170,8 +170,8 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @body
 
-- [*tRNA charging*]{underline=true} is the process of adding an amino acid to the CCA tail of the tRNA. An uncharged tRNA is not capable of making protein
-- [*tRNA synthetases*]{underline=true} are the true translators of the genetic code in that they assign a particular amino acid to a specific tRNA.
+- [*tRNA charging*]{underline=true} adds an amino acid to the tRNA's CCA tail. An uncharged tRNA cannot make protein.
+- [*tRNA synthetases*]{underline=true} are the true translators of the genetic code: they assign a particular amino acid to a specific tRNA.
   - Synthetases recognize multiple tRNA features. Some use the anticodon; others rely on different identity features.
 
 === layout: one-panel
@@ -180,7 +180,7 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @body
 
-- Recognition: synthetases set tRNA specificity by reading multiple identity features. Some use the anticodon; others rely on different features. Its timing is not a universal stage.
+- Recognition: synthetases identify tRNAs by reading multiple features. Some use the anticodon; others use different features. Recognition is not a separate stage in every model.
 - Activation: ATP activates the amino acid, forming aminoacyl-AMP and releasing pyrophosphate.
 - Transfer: the amino acid moves to the terminal A of the tRNA's 3' CCA tail, releasing AMP and forming charged tRNA.
 
@@ -200,7 +200,7 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @speaker-notes
 
-The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-UAU-3', which specifies tyrosine (Tyr) in the course codon chart. This tyrosyl-tRNA synthetase recognizes multiple tRNA features, including the anticodon. Other synthetases need not use an anticodon as a recognition feature. Tyr-tRNA refers to the charged product formed when tyrosine is attached to tRNA.
+The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-UAU-3', which specifies tyrosine (Tyr) in the course codon chart. This tyrosyl-tRNA synthetase recognizes several tRNA features, including the anticodon. Other synthetases may recognize tRNAs without using the anticodon. Tyr-tRNA is the charged product: tyrosine attached to tRNA.
 
 === layout: one-panel
 
@@ -248,7 +248,11 @@ The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-U
 
 @right
 
-- some tRNA synthetase have editing domains that cleave incorrectly paired amino acids and tRNA
+- Some aminoacyl-tRNA synthetases can remove the wrong amino acid from a tRNA.
+
+@speaker-notes
+
+The editing site hydrolyzes the bond linking the amino acid to tRNA; it releases the amino acid and leaves the tRNA intact. See [this review of aminoacyl-tRNA synthetase editing](https://pmc.ncbi.nlm.nih.gov/articles/PMC1765480/).
 
 === layout: one-panel
 
@@ -263,8 +267,8 @@ The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-U
 
 @body
 
-- [First\:]{color=#FF33FF} a correct match between a tRNA and an amino acid, done by the enzyme *aminoacyl-tRNA synthetase*
-- [Second\:]{color=#FF33FF} a correct match between the tRNA anticodon and an mRNA codon
+- [First\:]{color=#FF33FF} an *aminoacyl-tRNA synthetase* matches a tRNA with its amino acid.
+- [Second\:]{color=#FF33FF} the tRNA anticodon matches an mRNA codon.
 
 === layout: one-panel
 
@@ -272,15 +276,18 @@ The anticodon shown is 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-U
 
 @body
 
-- An mRNA codon is 5'-CUA-3'. Its tRNA anticodon is 3'-GAU-5'.
-- The anticodon pairs correctly, but the tRNA carries phenylalanine instead of leucine.
-- *Individual commitment (2 minutes):* On paper, identify which accuracy check failed and predict which amino acid the ribosome would add. Keep your first answer visible.
-- *Compare (2 minutes):* Explain your answer to a partner. Then revise or defend it in one sentence.
-- Commit first so your partner can respond to your reasoning, not supply an answer to copy.
+{table-style=standard}
+| Item | Sequence or meaning |
+| --- | --- |
+| mRNA codon | 5'-CUA-3'; specifies leucine |
+| tRNA anticodon | 3'-GAU-5'; pairs with the codon |
+| Attached amino acid | Phenylalanine |
+
+Individual, 2 minutes: identify the failed check and predict the amino acid added. Compare for 2 minutes; revise or defend your answer in one sentence. Commit first.
 
 @speaker-notes
 
-Ask students to separate the matching job of the anticodon from the amino-acid assignment made during charging. The codon and anticodon are complementary, but the tRNA is mischarged. Give two minutes of quiet writing, two minutes to compare, then ask for a revised one-sentence explanation.
+Ask students to separate the anticodon's matching role from the amino-acid assignment during charging. The codon and anticodon are complementary, but the tRNA carries the wrong amino acid. Allow two minutes to write and two minutes to compare, then ask students to revise their explanation in one sentence.
 
 @citation
 
@@ -299,7 +306,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask which enzyme must correct this error: the matching synthetase should attach the correct amino acid during charging. Keep the answer distinct from base pairing at the ribosome.
+Ask which enzyme should correct the error. The matching synthetase should attach the correct amino acid during charging. Keep this answer separate from base pairing at the ribosome.
 
 @citation
 
@@ -382,7 +389,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @right
 
-- Read codons 5' to 3': choose base 1 at the left, base 2 across the top, then base 3 at the right.
+- Read codons 5' to 3': find base 1 along the left, base 2 across the top, and base 3 along the right.
 
 === layout: section
 

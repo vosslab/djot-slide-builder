@@ -18,11 +18,9 @@ color-theme: genetics
 
 @body
 
-By the end of this lecture, you should be able to:
-
 - Distinguish plant plasmodesmata from the three main animal cell junctions.
-- Use evidence of leakage, cell separation, or lost cell-to-cell communication to identify the affected junction function.
-- Explain how the structure of each junction supports its role in a tissue.
+- Use leakage, cell separation, or lost communication to identify the affected junction function.
+- Explain how each junction's structure supports its role in a tissue.
 
 @citation
 
@@ -38,9 +36,8 @@ OpenStax, _Biology 2e_, section 4.6.
 
 @body
 
-- Cells in tissues often adhere, interact, and communicate through direct physical contact.
-- Intercellular junctions connect neighboring cells and support these jobs.
-- Plant and animal cells use different junction structures.
+- Cells in a tissue adhere, interact, and communicate through direct contact.
+- Junctions connect neighboring cells. Plants and animals use different junctions.
 
 === layout: one-panel
 
@@ -48,10 +45,13 @@ OpenStax, _Biology 2e_, section 4.6.
 
 @body
 
-- *Plasmodesmata* connect the cytoplasm of adjacent plant cells.
-- *Tight junctions* seal spaces between adjacent animal cells.
-- *Desmosomes* anchor adjacent animal cells against mechanical stress.
-- *Gap junctions* make direct communication channels between adjacent animal cells.
+{table-style=comparison}
+| Junction | Cells connected | Main job |
+| --- | --- | --- |
+| Plasmodesmata | Plant | Connect cytoplasm through cell walls |
+| Tight junctions | Animal | Seal the space between cells |
+| Desmosomes | Animal | Anchor cells against mechanical stress |
+| Gap junctions | Animal | Form channels for cell-to-cell communication |
 
 === layout: two-panels
 
@@ -63,9 +63,9 @@ OpenStax, _Biology 2e_, section 4.6.
 
 @right
 
-- *Tight junction:* seals the space between cells and limits leakage.
-- *Desmosome:* links cells to intermediate filaments and resists shearing.
-- *Gap junction:* forms a channel for ions and small molecules between cells.
+- *Tight junction:* seals the space between cells to limit leakage.
+- *Desmosome:* links cells through intermediate filaments and resists shearing.
+- *Gap junction:* passes ions and small molecules between cells.
 - The extracellular matrix surrounds cells and supports the tissue.
 
 @speaker-notes
@@ -86,9 +86,8 @@ Read the figure from the apical surface downward: seal, anchor, communicate. The
 
 @right
 
-- A *plasmodesma* is a channel through the cell walls of adjacent plant cells.
-- The channel connects their cytoplasm, allowing water and small solutes to pass between cells.
-- Some proteins and RNA can also move through plasmodesmata.
+- A *plasmodesma* is a channel through the walls of adjacent plant cells.
+- It connects their cytoplasm, allowing water, small solutes, some proteins, and RNA to pass between cells.
 
 @citation
 
@@ -121,8 +120,8 @@ The channels cross the cell wall; the cell wall still surrounds each plant cell.
 
 @right
 
-- The image shows the cell interior on either side of a shared wall.
-- The labeled scale is 0.5 &#181;m. Plasmodesmata cross the cell walls while plasma membranes line the channels.
+- The image shows the cell interior on both sides of a shared wall.
+- Scale: 0.5 &#181;m. Plasmodesmata cross the walls, and plasma membranes line the channels.
 
 @speaker-notes
 
@@ -142,7 +141,7 @@ Use the scale bar and the cell wall as landmarks. The small channels connect cyt
 
 @right
 
-- This source diagram also labels adherens junctions and hemidesmosomes; this lecture focuses on tight junctions, desmosomes, and gap junctions.
+- The diagram also labels adherens junctions and hemidesmosomes. Here we focus on tight junctions, desmosomes, and gap junctions.
 
 === layout: two-panels
 
@@ -168,9 +167,9 @@ Use the scale bar and the cell wall as landmarks. The small channels connect cyt
 
 @right
 
-- Proteins form a seal between adjacent animal cells.
-- This seal prevents materials from leaking between the cells.
-- Tight junctions commonly occur in epithelia lining organs and cavities.
+- Proteins seal the space between adjacent animal cells.
+- The seal limits leakage between cells.
+- Tight junctions commonly occur in epithelia that line organs and cavities.
 
 @citation
 
@@ -187,7 +186,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @right
 
 - Chains of tight-junction proteins connect neighboring cells near the tissue surface.
-- The protein strands close the route between cells and help prevent leakage.
+- These strands close the route between cells and limit leakage.
 
 === layout: two-panels
 
@@ -199,7 +198,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-- Tight junctions occur near the apical region of adjoining epithelial cells.
+- Tight junctions sit near the apical surface of adjoining epithelial cells.
 - The basolateral region lies below the seal.
 
 === layout: one-panel
@@ -208,9 +207,9 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- The cells lining the urinary bladder form an epithelial barrier.
-- If the tight-junction seal fails, fluid can leak between the cells into extracellular space.
-- The evidence is *leakage between cells*, not cells pulling apart or losing a communication signal.
+- The bladder lining forms an epithelial barrier.
+- If tight junctions fail, fluid can leak between cells into the extracellular space.
+- Look for *leakage between cells*, rather than cell separation or lost communication.
 
 @speaker-notes
 
@@ -231,8 +230,8 @@ Use the bladder example to make "seal" concrete. The junction controls the route
 @right
 
 - Desmosomes act like strong spot welds between adjacent animal cells.
-- Cadherins connect the cells and link to intermediate filaments inside each cell.
-- This anchoring helps maintain sheets of cells in tissues that stretch, including skin, heart, and muscle.
+- Cadherins connect the cells and attach to intermediate filaments inside each cell.
+- This anchoring holds together cell sheets in tissues that stretch, including skin, heart, and muscle.
 
 @citation
 
@@ -252,8 +251,8 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @right
 
-- Desmosomes help keep cells from being pulled apart by shearing forces.
-- If the anchoring links fail, the cells can separate even if a seal or communication channel is a different issue.
+- Desmosomes keep cells from being pulled apart by shearing forces.
+- If the anchors fail, cells can separate even when their seal and communication channels still work.
 
 === layout: two-panels
 
@@ -265,8 +264,8 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @right
 
-- Cadherins join across the intercellular space and attach to cytoplasmic plaques.
-- Intermediate filaments connect the plaques to the cell interior.
+- Cadherins join across the space between cells and attach to cytoplasmic plaques.
+- Intermediate filaments connect each plaque to the cell interior.
 
 === layout: two-panels
 
@@ -278,8 +277,8 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @right
 
-- Desmosomes help keep cells in a sheet from being pulled apart by shearing forces.
-- This anchoring is useful in tissues that stretch, including skin, heart, and muscle.
+- Desmosomes keep cells in a sheet from being pulled apart by shearing forces.
+- This anchoring helps tissues that stretch, including skin, heart, and muscle.
 
 === layout: section
 
@@ -295,9 +294,9 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @right
 
-- Gap junctions are channels between adjacent animal cells.
-- Connexins assemble into a connexon in each plasma membrane; aligned connexons make a continuous channel.
-- Ions and small molecules can pass between the cells.
+- Gap junctions form channels between adjacent animal cells.
+- Connexins assemble into a connexon in each plasma membrane. Aligned connexons make a continuous channel.
+- Ions and small molecules pass between the cells.
 
 @citation
 
@@ -313,10 +312,10 @@ The channel connects cytoplasm directly. A gap junction is not simply an open sp
 
 @body
 
-- Electrical signals pass from one cardiac muscle cell to its neighbors through gap junctions.
-- This direct communication helps neighboring heart muscle cells contract in a coordinated way.
-- Skin is another closely knit tissue named in the original lecture; cardiac muscle provides the clear example of gap-junction communication.
-- If the signal no longer spreads but cells remain attached, the evidence points to lost communication rather than a failed seal or anchor.
+- Gap junctions pass electrical signals between neighboring cardiac muscle cells.
+- This direct communication helps the cells contract in a coordinated way.
+- The original lecture also names skin as a closely knit tissue.
+- If a signal stops spreading while cells stay attached, communication has failed; the seal and anchor may still work.
 
 === layout: two-panels
 
@@ -328,8 +327,8 @@ The channel connects cytoplasm directly. A gap junction is not simply an open sp
 
 @right
 
-- Connexins form connexons in the neighboring plasma membranes.
-- When connexons align, they form a channel between the cells.
+- Connexins form connexons in neighboring plasma membranes.
+- Aligned connexons form a channel between the cells.
 
 === layout: two-panels
 
@@ -342,7 +341,7 @@ The channel connects cytoplasm directly. A gap junction is not simply an open sp
 @right
 
 - Gap junction channels connect the cytoplasm of adjacent cells.
-- Ions and small molecules can pass through the channels to support cell-to-cell communication.
+- Ions and small molecules pass through them, allowing the cells to communicate.
 
 === layout: multiple-choice
 
@@ -365,17 +364,20 @@ Plasmodesmata in plant cells are most similar in function to which of the follow
 
 @body
 
-For each report, write the affected *function* and the evidence that supports your choice. Record your answers on paper or in your notes.
+Match each report to the failed junction function. Record a choice for each row in 90 seconds.
 
-- A bladder-lining sample leaks fluid between neighboring cells.
-- A stretched epithelial sheet separates at its cell-cell attachments.
-- Cardiac cells remain attached, but an electrical signal stops spreading from cell to cell.
+{table-style=standard}
+| Evidence | Function |
+| --- | --- |
+| Bladder lining leaks between cells | ? |
+| Stretched cell sheet separates | ? |
+| Cardiac signal stops between attached cells | ? |
 
-Take 90 seconds to commit to all three. Then compare with a partner for 2 minutes and revise one answer if your partner's evidence changes your reasoning.
+Compare for 2 minutes. Revise if the evidence changes your reasoning.
 
 @speaker-notes
 
-Keep the junction names hidden while students commit if presenting in slideshow mode. The written commitment matters because it lets students compare their first diagnosis with their revised one. Ask for the evidence before naming a junction.
+Keep the function column hidden while students commit, if possible. Ask for evidence before naming each function. The first choice gives students a basis for revision.
 
 === layout: one-panel
 
@@ -383,14 +385,18 @@ Keep the junction names hidden while students commit if presenting in slideshow 
 
 @body
 
-- *Leakage between cells* points to a failed tight-junction seal.
-- *Cells separating under stress* points to failed desmosome anchoring.
-- *Cells remain attached but a signal does not pass* points to failed gap-junction communication.
-- The observation identifies a lost function; it does not by itself identify a particular protein mutation.
+{table-style=standard}
+| Evidence | Failed function | Junction |
+| --- | --- | --- |
+| Leakage between cells | Seal | Tight junction |
+| Cells separate under stress | Anchor | Desmosome |
+| Attached cells lose signal transfer | Communicate | Gap junction |
+
+These observations identify a lost function, not a particular protein mutation.
 
 @speaker-notes
 
-Invite students to revise their three answers in a different color. Reinforce that the evidence distinguishes barrier, mechanical, and communication failures, while a molecular cause needs additional evidence.
+Invite students to revise their three answers in a different color. The evidence distinguishes barrier, mechanical, and communication failures. Identifying a molecular cause needs more evidence.
 
 === layout: section
 
@@ -436,9 +442,12 @@ OpenStax, _Biology 2e_, section 4.4 (CC BY-NC-SA 4.0). Access for free at openst
 
 @body
 
-- *Mitochondrion:* a double membrane surrounds the matrix; folds of the inner membrane support cellular respiration and ATP production.
-- *Chloroplast:* a double-membrane envelope surrounds stroma and thylakoids; photosynthesis occurs in this organelle.
-- *Peroxisome:* a single-membrane compartment whose enzymes oxidize molecules and help break down hydrogen peroxide.
+{table-style=comparison}
+| Organelle | Membrane and internal structures | Role |
+| --- | --- | --- |
+| Mitochondrion | Double membrane; inner membrane folds surround the matrix | Cellular respiration and ATP production |
+| Chloroplast | Double-membrane envelope around stroma and thylakoids | Photosynthesis |
+| Peroxisome | Single-membrane compartment | Enzymes oxidize molecules and help break down hydrogen peroxide |
 
 @citation
 
@@ -450,7 +459,7 @@ OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openst
 
 @body
 
-Distinguish among the following terms:
+From memory, choose one pair or group and write or sketch one difference. Compare your answer with a partner.
 
 - Light and electron microscopes
 - Magnification, contrast, and resolution
@@ -459,6 +468,10 @@ Distinguish among the following terms:
 - Free and bound ribosomes
 - Smooth and rough ER
 - Microtubules, microfilaments, and intermediate filaments
+
+@speaker-notes
+
+Answer cues: light and electron microscopes use different illumination and differ in resolution; magnification enlarges, contrast separates features from the background, and resolution distinguishes nearby features. Prokaryotic cells lack a nucleus; eukaryotic cells have one. Plant cells have cell walls and chloroplasts; animal cells do not. Free ribosomes are in the cytosol; bound ribosomes attach to rough ER. Rough ER has ribosomes; smooth ER does not. Microtubules, microfilaments, and intermediate filaments differ in size and structure.
 
 === layout: one-panel
 
@@ -492,10 +505,17 @@ Course answer from Lecture 06B: living things are composed of cells; new cells a
 
 @body
 
-- Plasmodesmata connect the cytoplasm of adjacent plant cells through their cell walls.
-- Tight junctions seal spaces between animal cells; desmosomes anchor cells against mechanical stress.
-- Gap junctions connect adjacent animal-cell cytoplasm so ions and small molecules can pass between cells.
-- Leakage, separation under stress, and lost signal transfer are evidence of different junction-function failures.
+Compare the four junctions by their main job:
+
+{table-style=comparison}
+| Junction | Main job |
+| --- | --- |
+| Plasmodesmata | Connect plant-cell cytoplasm through cell walls |
+| Tight junctions | Seal the space between animal cells |
+| Desmosomes | Anchor animal cells against mechanical stress |
+| Gap junctions | Pass ions and small molecules between animal cells |
+
+Leakage, separation, and lost signal transfer indicate different failures.
 
 === layout: bookend
 
@@ -503,9 +523,9 @@ Course answer from Lecture 06B: living things are composed of cells; new cells a
 
 @body
 
-- Plant plasmodesmata connect cytoplasm through cell walls; animal tight junctions seal, desmosomes anchor, and gap junctions communicate.
-- Leakage, cell separation, and loss of signal transfer are different kinds of evidence and point to different junction jobs.
-- A junction's structure supports its role: a seal limits leakage, an anchor resists force, and a channel passes signals or small molecules.
+- Plasmodesmata connect plant cells; animal junctions seal, anchor, or communicate.
+- Leakage, separation, and lost signal transfer point to different junction jobs.
+- A seal limits leakage; an anchor resists force; a channel passes signals or small molecules.
 
 === layout: theend
 

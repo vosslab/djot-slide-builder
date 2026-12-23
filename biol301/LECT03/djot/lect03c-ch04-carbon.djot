@@ -40,10 +40,10 @@ OpenStax, _Biology 2e_, section 2.3.
 @body
 
 - Living matter consists mainly of carbon, oxygen, hydrogen, and nitrogen, with smaller amounts of sulfur and phosphorus.
-- These elements are linked by strong covalent bonds.
-- Non-covalent bonds and interactions have important roles in biological molecules.
-- Carbon with its four covalent bonds is the basic building block in molecular architecture.
-- The great diversity of organic molecules with their special properties emerge from the unique arrangement of the carbon skeleton and the functional groups attached to the skeleton.
+- Strong covalent bonds link these elements.
+- Noncovalent bonds and interactions also play important roles in biological molecules.
+- Carbon forms four covalent bonds, supporting diverse organic molecules.
+- Carbon skeletons and attached functional groups give organic molecules varied structures and properties.
 
 === layout: one-panel
 
@@ -51,9 +51,9 @@ OpenStax, _Biology 2e_, section 2.3.
 
 @body
 
-- Living organisms consist mostly of carbon-based compounds
-- Carbon is unparalleled in its ability to form large, complex, and varied molecules
-- Proteins, DNA, carbohydrates, and other molecules that distinguish living matter are all composed of carbon compounds
+- Living organisms consist mostly of carbon-based compounds.
+- Carbon can form large, complex, and varied molecules.
+- Proteins, DNA, carbohydrates, and other molecules found in living matter are carbon compounds.
 
 === layout: two-panels
 
@@ -129,8 +129,8 @@ Carbon can form four covalent bonds to other atoms or groups, supporting a wide 
 @body
 
 - Carbon chains form the skeletons of most organic molecules.
-- The skeletons may vary in [*length*]{underline=true} and may be [*straight*]{underline=true}, [*branched*]{underline=true}, or arranged in closed [*rings*]{underline=true}.
-- The carbon skeletons may also include [*double bonds*]{underline=true}.
+- These skeletons vary in [*length*]{underline=true}. They can be [*straight*]{underline=true}, [*branched*]{underline=true}, or closed into [*rings*]{underline=true}.
+- A carbon skeleton can also contain [*double bonds*]{underline=true}.
 
 === layout: big-image
 
@@ -180,12 +180,12 @@ Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hyd
 
 @body
 
-- From the formula C~6~H~12~O~6~, which property can you calculate directly?
+- Which property can you calculate directly from the formula C~6~H~12~O~6~?
   - A) Structure
   - B) Molecular mass
   - C) Solubility in water
   - D) Smell
-- On paper, record one letter and one sentence explaining what the formula tells you. Commit before discussing.
+- Write one letter and one sentence explaining what the formula tells you. Commit before discussing.
 - Take 30 seconds to decide, compare reasoning with a partner for 60 seconds, then revise or keep your answer.
 
 => appear
@@ -197,9 +197,9 @@ Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hyd
 
 @body
 
-- A molecular formula gives the number and kinds of atoms, so it determines molecular mass.
-- The formula alone does not determine how atoms are connected or arranged in 3D.
-- Those structures can differ in properties such as solubility. If you assume a particular structure, you may predict a property; the formula by itself is not enough.
+- A molecular formula gives the number and kinds of atoms, so you can calculate molecular mass.
+- The formula alone does not show how atoms connect or how the molecule is arranged in 3D.
+- Different structures can have different properties, such as solubility. To predict a property, you need a structure as well as the formula.
 
 === layout: one-panel
 
@@ -261,10 +261,14 @@ Adipose tissue stores fat droplets; the diagram shows one fat molecule with thre
 
 @body
 
-- *Isomers* are compounds with the same molecular formula but different structures and properties
-  - *Structural isomers* have different covalent arrangements of their atoms, also constitutional isomers
-  - *_Cis-trans_* *isomers* have the same covalent bonds but differ in spatial arrangements, also geometric isomers
-  - *Enantiomers* are isomers that are mirror images of each other, also stereoisomers
+- *Isomers* share a molecular formula but differ in structure; they may have different properties.
+
+{table-style=comparison}
+| Isomer type | What differs? |
+| --- | --- |
+| Structural | Covalent connections between atoms |
+| _Cis-trans_ | Spatial arrangement of groups with the same connections |
+| Enantiomers | Non-superimposable mirror-image arrangement |
 
 === layout: big-image
 
@@ -274,7 +278,7 @@ Adipose tissue stores fat droplets; the diagram shows one fat molecule with thre
 
 @caption
 
-Pentane and 2-methylbutane both have formula C~5~H~12~, but their carbon connections differ: they are structural isomers.
+Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect differently, so they are structural isomers.
 
 === layout: big-image
 
@@ -284,7 +288,7 @@ Pentane and 2-methylbutane both have formula C~5~H~12~, but their carbon connect
 
 @caption
 
-Cis-trans isomers share covalent partners but differ in position around a double bond, which prevents free rotation. The X groups are on the same side in cis and opposite sides in trans.
+Cis-trans isomers have the same covalent partners but differ in the groups' positions around a double bond. The double bond prevents free rotation. The X groups are on the same side in cis and opposite sides in trans.
 
 === layout: big-image
 
@@ -349,7 +353,7 @@ Use these as comparisons of stereoselective biological effects, not as treatment
 
 @question
 
-Keeping six carbons in the molecule, while allowing hydrogen count, rings, and multiple bonds to vary, how many distinct molecular structures can be made? Write one letter and one reason on paper in 45 seconds; compare with a neighbor for 45 seconds and revise if needed.
+How many distinct structures can six-carbon molecules have if hydrogen count, rings, and multiple bonds can vary? Write one letter and reason (45 s); compare with a neighbor (45 s), then revise if needed.
 
 - A) 1
 - B) 2
@@ -439,7 +443,7 @@ A carbonyl group (>C=O) occurs in ketones and aldehydes. Sugars with these group
 
 @caption
 
-The carboxyl group (-COOH) can donate H+ and become the negatively charged carboxylate form (-COO-). Acetic acid gives vinegar its sour taste.
+The carboxyl group (-COOH) can donate H+ and become a negatively charged carboxylate group (-COO-). Acetic acid gives vinegar its sour taste.
 
 === layout: big-image
 
@@ -459,7 +463,7 @@ The amino group (-NH~2~) can accept H+ to form -NH~3~+. Glycine also contains a 
 
 @caption
 
-The sulfhydryl group (-SH), also called a thiol, can form cross-links between cysteine residues that help stabilize protein structure.
+The sulfhydryl group (-SH), also called a thiol, can form cross-links between cysteine residues. These links help stabilize protein structure.
 
 === layout: big-image
 
@@ -546,9 +550,9 @@ On paper, record one letter and one reason in 30 seconds, then compare with a ne
 
 @right
 
-- ATP is adenosine attached to three phosphate groups.
-- ATP reacts with water; the simplified diagram shows ADP and inorganic phosphate as products.
-- Energy released by the reaction can be coupled to cellular work.
+- ATP consists of adenosine attached to three phosphate groups.
+- ATP reacts with water to form ADP and inorganic phosphate, as shown in the simplified diagram.
+- The cell can couple energy released by this reaction to cellular work.
 
 === layout: two-panels
 
@@ -564,8 +568,8 @@ Read the reaction from left to right:
 
 - Reactants: ATP and water.
 - Products: ADP and inorganic phosphate (P~i~).
-- ATP has three phosphates; ADP has two. The released phosphate can be transferred to another molecule.
-- The reaction releases energy that the cell can couple to cellular work.
+- ATP has three phosphates; ADP has two. The released phosphate can attach to another molecule.
+- The cell can couple energy released by the reaction to cellular work.
 
 === layout: two-panels
 

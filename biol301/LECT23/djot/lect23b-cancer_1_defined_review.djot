@@ -20,9 +20,9 @@ color-theme: genetics
 
 By the end of this review, you can:
 
-- Define cancer as a class of diseases involving uncontrolled growth by a group of cells.
-- Connect the nine hallmarks to evidence in a cell-group description, and distinguish capabilities from enabling conditions.
-- Identify why one unusual cell feature alone does not establish the course definition of cancer.
+- Use evidence from a group of cells to explain behavior linked to cancer.
+- Apply the course definition and explain why one unusual cell feature is not enough.
+- Use the nine hallmarks to organize evidence, with enabling conditions as context.
 
 @citation
 
@@ -55,20 +55,23 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 @body
 
-- In 2019-2021, cancer was the second leading cause of death in the United States
-- SEER estimates that 39.2% of people will be diagnosed with cancer in their lifetime (about 2 in 5)
-- Cancer is not a single disease
-    - more than 100 specific diseases are lumped together under the term cancer
-- Cancer is a class of diseases in which a group of cells display [uncontrolled]{underline=true} (and often rapid) growth
-    - Immune cells can eliminate abnormal cells, but some cancer cells evade immune detection or elimination
+- Cancer ranked second among U.S. causes of death in 2019-2021.
+- Cancer includes more than 100 diseases. Here, it means [uncontrolled]{underline=true} growth by a group of cells.
+- Some cancer cells evade immune detection or elimination.
+
+{table-style=standard}
+| Measure | U.S. estimate |
+| --- | --- |
+| Cancer's rank among causes of death (2024) | Second |
+| Lifetime chance of cancer diagnosis (SEER, 2021-2023) | 39.2% (about 2 in 5) |
 
 @citation
 
-CDC, U.S. leading causes of death (2019-2021). NCI SEER, lifetime cancer risk (2021-2023).
+[CDC, 2024 deaths](https://www.cdc.gov/nchs/fastats/leading-causes-of-death.htm) &#183; [SEER, lifetime diagnosis](https://seer.cancer.gov/statfacts/html/all.html)
 
 @speaker-notes
 
-The lifetime estimate is the SEER 2021-2023 estimate (39.2%, about 2 in 5). Cancer was the second leading cause of death in 2019-2021. Do not imply that all abnormal cells are cancers or that immune elimination always succeeds. Sources: https://seer.cancer.gov/statfacts/html/all.html and https://www.cdc.gov/nchs/data/nvsr/nvsr73/nvsr73-04.pdf.
+Ask: "Does 39.2% describe deaths?" No: it is the estimated lifetime chance of receiving a cancer diagnosis; the 2019-2021 and 2024 figures describe cancer's rank among causes of death. Do not imply that all abnormal cells are cancers or that immune elimination always succeeds. Sources: https://seer.cancer.gov/statfacts/html/all.html, https://www.cdc.gov/nchs/data/nvsr/nvsr73/nvsr73-04.pdf, and https://www.cdc.gov/nchs/fastats/leading-causes-of-death.htm.
 
 === layout: one-panel
 
@@ -76,17 +79,15 @@ The lifetime estimate is the SEER 2021-2023 estimate (39.2%, about 2 in 5). Canc
 
 @body
 
-*Claim to check:* "Any single unusual-looking cell means the group has cancer."
+*Claim:* "One unusual-looking cell proves that the group has cancer."
 
-*Think and commit (60 seconds):* On paper, write *agree* or *revise*. Then write one sentence using the cancer definition from the previous slide to correct or support the claim. Writing first makes your reasoning visible before discussion.
-
-*Compare or check solo (30 seconds):* Explain your evidence to a partner. If working solo, reread the definition and mark its group and growth criteria. Listen or look for the difference between one unusual cell and a group showing uncontrolled growth.
-
-*Revise (30 seconds):* Add or change one phrase in your answer. Keep your first and revised versions.
+- *Think (60 s):* Agree or revise. Use the definition in one sentence.
+- *Compare (30 s):* Explain your choice. Solo? Check for a group and its growth.
+- *Revise (30 s):* Keep your first answer and mark one change.
 
 @speaker-notes
 
-Collect a written commitment before partner talk. Invite students to point to the group-level growth criterion, not to guess from appearance or offer a diagnosis. Take one minute to explain that an unusual feature may be relevant evidence later in the lecture, but this definition requires uncontrolled growth by a group of cells.
+Invite students to use the definition rather than diagnose from appearance. An unusual feature may be evidence to interpret, but the course definition requires uncontrolled growth by a group of cells.
 
 === layout: one-panel
 
@@ -94,14 +95,13 @@ Collect a written commitment before partner talk. Invite students to point to th
 
 @body
 
-- *Best correction:* One unusual-looking cell alone is not enough to meet the course definition.
-- *Evidence to name:* The definition describes a *group of cells* displaying *uncontrolled growth*.
-- *Why the distinction matters:* A visible difference is a feature to describe; the course definition requires evidence about growth in a group.
-- *Quick self-check:* Underline the phrase in your revision that identifies group-level uncontrolled growth.
+- One unusual-looking cell does not establish cancer.
+- The course definition requires evidence of a *group of cells* with *uncontrolled growth*.
+- What evidence shows both the group and its growth? Appearance alone cannot answer that.
 
 @speaker-notes
 
-After students revise, show the feedback. Ask them to check whether their answer included both the group and growth criteria. If not, give them 15 seconds to add the missing criterion.
+After revision, show the feedback. Give students a moment to add either missing part of the evidence.
 
 === layout: one-panel
 
@@ -126,9 +126,9 @@ This slide introduces the original six hallmarks as a conceptual framework. The 
 @body
 
 - [Self-sufficiency in growth signals]{color=blue}
-  - Normal cells generally require growth signals to proliferate; many cancers can sustain growth signaling without the usual external cues
+  - Normal cells generally need growth signals to proliferate. Many cancers can keep growth signaling active without the usual external cues.
 - [Insensitivity to antigrowth signals]{color=#00A933}
-  - Normal tissues use inhibitory signals to limit proliferation; cancer cells may resist some of these signals
+  - Normal tissues use inhibitory signals to limit proliferation. Cancer cells may resist some of those signals.
 
 @speaker-notes
 
@@ -141,9 +141,9 @@ Present the six hallmarks as a classical model for organizing cancer-associated 
 @body
 
 - [Avoid apoptosis]{color=purple}
-  - Apoptosis can prevent damaged or defective cells from continuing to divide; cancer cells may disrupt this cell-death response
+  - Apoptosis can stop damaged or defective cells from continuing to divide. Cancer cells may disrupt this cell-death response.
 - [Limitless replicative potential]{color=#FF4000}
-  - Some cancers gain extended replicative potential by activating telomerase or other mechanisms that maintain telomeres
+  - Some cancers maintain telomeres with telomerase or other mechanisms, allowing cells to keep dividing.
 
 === layout: one-panel
 
@@ -152,9 +152,9 @@ Present the six hallmarks as a classical model for organizing cancer-associated 
 @body
 
 - [Sustained angiogenesis]{color=#800080}
-  - Tumors can stimulate angiogenesis, and new vessels can support tumor growth; tumors may also access existing vessels
+  - Tumors can stimulate angiogenesis. New vessels can support tumor growth, and tumors may also use vessels already there.
 - [Tissue invasion and metastasis]{color=#B47804}
-  - Some cancer cells invade nearby tissues and can spread to distant sites; not every cancer metastasizes
+  - Some cancer cells invade nearby tissues and spread to distant sites. Not every cancer metastasizes.
 
 === layout: two-panels
 
@@ -183,17 +183,20 @@ Present the six hallmarks as a classical model for organizing cancer-associated 
 
 @body
 
-In one fictional tumor, match each clue to *immune evasion*, *metabolic rewiring* or *phenotypic plasticity*.
+In this fictional tumor, explain what each clue suggests the cells are doing. Use plain words; hold hallmark names.
 
-- *A.* More glucose carbon goes into new cell material instead of being oxidized.
-- *B.* A tumor signal quiets a T cell that already recognizes its target.
-- *C.* The same cells lose specialized features, then regain them.
+{table-style=standard}
+| Observation | Clue |
+| --- | --- |
+| A | More glucose carbon goes into new cell material instead of being oxidized. |
+| B | A tumor signal quiets a T cell that already recognizes its target. |
+| C | The same cells lose specialized features, then regain them. |
 
-Write for 45 s. Compare clues for 45 s. Revise for 30 s.
+Write for 45 s. Compare for 45 s. Revise for 30 s.
 
 @speaker-notes
 
-Keep the three labels out of the discussion until students have revised. After the 45/45/30 sequence, ask for one reason per match. If working solo, have students annotate each reason. Listen for glucose carbon going to new cell material in A, a quieted T cell that already recognizes its target in B, and loss then recovery of specialized features in C.
+Keep the hallmark labels out of view until students have revised. After the 45/45/30 sequence, ask students to point to evidence for each explanation. If working solo, have students annotate each reason. Listen for glucose carbon going to new cell material in A, a quieted T cell that already recognizes its target in B, and loss then recovery of specialized features in C.
 
 === layout: one-panel
 
@@ -201,11 +204,14 @@ Keep the three labels out of the discussion until students have revised. After t
 
 @body
 
-- *A. Metabolism.* The cells redirect glucose carbon into building blocks.
-- *B. Immune evasion.* The T cell recognizes the target, yet its response falls.
-- *C. Plasticity.* The same cells change state and switch back. A single snapshot would miss the switch.
+{table-style=standard}
+| Evidence | Hallmark |
+| --- | --- |
+| Glucose carbon goes into building blocks. | Metabolic reprogramming |
+| A recognized target does not prevent a weaker T-cell response. | Evading immune destruction |
+| The same cells lose and regain specialized features. | Phenotypic plasticity |
 
-*Genome instability* creates variation. Is that a capability or an enabler?
+These are three additions to the original six hallmarks.
 
 @citation
 
@@ -213,7 +219,7 @@ Framework: [Hanahan, Cell (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
 
 @speaker-notes
 
-Genomic instability is an enabler, not a cancer capability; the variation it creates can make new capabilities more likely. The original six hallmarks date to 2000. Metabolic reprogramming and evading immune destruction were added in 2011; phenotypic plasticity was proposed in 2022. The 2026 framework covers all nine hallmarks. Enabling conditions and the environment can influence which capabilities a tumor develops. What if observation C were one photograph of different cells instead? It would not prove state switching.
+Genomic instability is an enabling condition that can create variation and make new capabilities more likely. It is context for the nine hallmarks. The original six hallmarks date to 2000. Metabolic reprogramming and evading immune destruction were added in 2011, and phenotypic plasticity was proposed in 2022. The 2026 framework covers all nine hallmarks. Enabling conditions and the environment can influence which capabilities a tumor develops. What if observation C were one photograph of different cells instead? It would not prove that the same cells changed state.
 
 === layout: one-panel
 
@@ -221,12 +227,12 @@ Genomic instability is an enabler, not a cancer capability; the variation it cre
 
 @body
 
-- Cancer can be caused by mutations to genes that regulate cell growth and division
-- Tumor viruses can cause cancer in animals including humans
-- Two Mechanisms to Develop Cancer
+- Mutations in genes that regulate cell growth and division can cause cancer.
+- Tumor viruses can cause cancer in animals, including humans.
+- Two types of genes are involved:
   - [*Proto-oncogenes*]{color=red underline=true}
   - [*Tumor-suppressor genes*]{color=blue underline=true}
-- When [both]{underline=true} the tumor suppressor genes and proto-oncogenes in the same cell are altered, the result could be cancer
+- Alterations to [both]{underline=true} proto-oncogenes and tumor-suppressor genes in the same cell can lead to cancer.
 
 === layout: one-panel
 
@@ -234,10 +240,10 @@ Genomic instability is an enabler, not a cancer capability; the variation it cre
 
 @body
 
-- [*Proto-oncogenes*]{color=red} can be converted to *oncogenes* by
-  - Movement of DNA within the genome\: if it ends up near an active promoter, transcription may increase
-  - Amplification of a proto-oncogene\: increases the number of copies of the gene
-  - Point mutations can increase the amount or activity of the gene product
+- [*Proto-oncogenes*]{color=red} can become *oncogenes* in several ways:
+  - DNA moves near an active promoter, which may increase transcription.
+  - A proto-oncogene is amplified, increasing the number of gene copies.
+  - A point mutation increases the amount or activity of the gene product.
 
 === layout: one-panel
 
@@ -258,25 +264,25 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 *Translocation or transposition*
 
-A new promoter can increase expression. The figure labels the product as normal growth-stimulating protein in excess.
+A new promoter can increase expression. The figure shows excess normal growth-stimulating protein.
 
 @top-right
 
 *Gene amplification*
 
-More copies produce normal growth-stimulating protein in excess.
+More gene copies produce excess normal growth-stimulating protein.
 
 @bottom-left
 
 *Point mutation within a control element*
 
-Expression increases; the figure labels normal growth-stimulating protein in excess.
+Expression increases, producing excess normal growth-stimulating protein.
 
 @bottom-right
 
 *Point mutation within the gene*
 
-The figure labels a hyperactive or degradation-resistant protein.
+The mutation can produce a hyperactive or degradation-resistant protein.
 
 @speaker-notes
 
@@ -299,15 +305,14 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- *1-3: Signal input and Ras* - A growth factor binds its receptor. The receptor activates the Ras G protein; Ras is the proto-oncogene shown in the figure. The label GTP marks the active Ras state.
-- *Mutation* - The figure labels a hyperactive Ras protein that is the product of an oncogene and issues signals on its own.
-- *4: Protein kinases* - A phosphorylation cascade carries the signal toward the nucleus.
-- *5: Transcription factor* - An activator acts at DNA; gene expression produces a protein that stimulates the cell cycle.
-- *(a) Cell cycle-stimulating pathway* - This is the label for the complete pathway.
+- *1-3: Input and Ras* - A growth factor activates its receptor, then Ras. GTP marks active Ras; the figure labels Ras a proto-oncogene.
+- *Mutation* - Hyperactive Ras, made from an oncogene, signals on its own.
+- *4-5: Signal to gene expression* - Protein kinases carry the signal to a transcription factor, which acts at DNA. Gene expression produces a cell-cycle-stimulating protein.
+- *(a)* labels the full cell-cycle-stimulating pathway.
 
 @speaker-notes
 
-Read the sequence alongside the retained Ras illustration. The native text restores the PDF's 23 labels as a process key while keeping the original image in place. Point from the growth factor and receptor through Ras and protein kinases to the transcription factor, DNA, gene expression, and the cell-cycle-stimulating protein.
+Trace the figure from growth factor and receptor through Ras and protein kinases to DNA and the cell-cycle-stimulating protein. GTP marks active Ras. The mutation shown lets Ras signal on its own.
 
 === layout: one-panel
 
@@ -372,10 +377,9 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @left
 
-- [Telomeres]{underline=true} are tiny pieces of DNA located at the tips of chromosomes
-  - each time a cell replicates, a little bit of the telomere is snipped off
-  - many cell types limit division as telomeres shorten
-- Some cancers activate [telomerase]{underline=true} or other telomere-maintenance mechanisms, which can support continued division
+- [Telomeres]{underline=true} are DNA at chromosome ends.
+- In many dividing cells, telomeres shorten over time and limit division.
+- Some cancers maintain telomeres with [telomerase]{underline=true} or other mechanisms, supporting continued division.
 
 @speaker-notes
 
@@ -403,9 +407,9 @@ Avoid implying that every cancer activates telomerase or that telomerase alone m
 
 @body
 
-- Use the group-level uncontrolled-growth definition when evaluating a claim about cancer.
-- Treat unusual cell features as evidence to interpret, not as a complete definition.
-- A change in a growth gene or in telomere maintenance can support a capability. The nine hallmarks describe what a cancer can do.
+- Use evidence about a group of cells to decide whether its behavior fits the course definition of cancer.
+- Treat unusual cell features as clues. One feature alone does not show uncontrolled growth across a group.
+- Use the nine hallmarks to organize cancer-associated behaviors. Enabling conditions can influence which ones develop.
 
 === layout: theend
 

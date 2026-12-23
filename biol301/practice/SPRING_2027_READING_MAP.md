@@ -1,10 +1,10 @@
 # BIOL 301 Spring 2027 reading map
 
-Use the OpenStax links to find each section. Each number in the Practice page column refers to a page in the separate 63-page BIOL 301 Spring 2027 Practice packet. Match the activity by case ID in the unit's student practice file. Printed section numbers still work when you are offline.
+Open the linked OpenStax sections online, or use their section numbers in your copy of Biology 2e. Each Practice page number points to a page in the 63-page BIOL 301 Spring 2027 Practice packet; find the activity by case ID in the unit's student practice file.
 
 ## Unit 1
 
-Student practice: [Unit 1 practice](UNIT_1_STUDENT.md). Match by case ID. Practice page numbers refer to the separate 63-page BIOL 301 Spring 2027 Practice packet.
+Student practice: [Unit 1 practice](UNIT_1_STUDENT.md).
 
 | Date | Lecture and topic | OpenStax Biology 2e | Practice page |
 | --- | --- | --- | ---: |
@@ -29,7 +29,7 @@ Student practice: [Unit 1 practice](UNIT_1_STUDENT.md). Match by case ID. Practi
 
 ## Unit 2
 
-Student practice: [Unit 2 practice](UNIT_2_STUDENT.md). Match by case ID. Practice page numbers refer to the separate 63-page BIOL 301 Spring 2027 Practice packet.
+Student practice: [Unit 2 practice](UNIT_2_STUDENT.md).
 
 | Date | Lecture and topic | OpenStax Biology 2e | Practice page |
 | --- | --- | --- | ---: |
@@ -54,7 +54,7 @@ Student practice: [Unit 2 practice](UNIT_2_STUDENT.md). Match by case ID. Practi
 
 ## Unit 3
 
-Student practice: [Unit 3 practice](UNIT_3_STUDENT.md). Match by case ID. Practice page numbers refer to the separate 63-page BIOL 301 Spring 2027 Practice packet.
+Student practice: [Unit 3 practice](UNIT_3_STUDENT.md).
 
 | Date | Lecture and topic | OpenStax Biology 2e | Practice page |
 | --- | --- | --- | ---: |

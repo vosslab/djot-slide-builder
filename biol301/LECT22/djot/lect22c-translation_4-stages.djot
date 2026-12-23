@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Trace how tRNAs and the growing polypeptide move through the ribosome during elongation.
-- Explain how a stop codon and release factor end translation and free the polypeptide.
-- Relate the sequence of translation events to the energy used to build a polypeptide.
+- Explain how a stop codon and release factor end translation and release the polypeptide.
+- Connect the steps of translation with the energy needed to build a polypeptide.
 
 @citation
 
@@ -109,11 +109,14 @@ Copyright 2014 Pearson Education, Inc.
 
 @body
 
-- A ribosome has three binding sites for tRNA\:
-  - The *A site*  holds the tRNA that carries the next amino  acid to be added to the chain
-  - The *P site* holds the tRNA that carries the growing polypeptide chain
-  - The *E site* is the exit site, where discharged or empty tRNAs leave the ribosome
-- Remember &#8220;APE&#8221;
+{table-style=comparison}
+| Site | Role during translation |
+| --- | --- |
+| A | Accepts the charged tRNA carrying the next amino acid. |
+| P | Holds the tRNA attached to the growing polypeptide. |
+| E | Releases the empty tRNA from the ribosome. |
+
+Remember the order: A, P, E.
 
 === layout: big-image
 
@@ -135,11 +138,11 @@ The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 
 @body
 
-- The three stages of translation\:
+- Translation has three stages\:
   - Initiation
   - Elongation
   - Termination (Release)
-- All three stages require protein &#8220;factors&#8221; that aid in the translation process
+- Protein factors help carry out all three stages.
 
 === layout: two-panels
 
@@ -162,10 +165,9 @@ The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 
 @body
 
-- The initiation stage of translation brings together mRNA, a tRNA with the first amino acid, and the two ribosomal subunits
-- First, a small ribosomal subunit binds with mRNA and a special initiator tRNA
-- In eukaryotes, the 40S subunit generally scans mRNA to an AUG start codon; in many bacteria, the 30S subunit is positioned at the start codon by pairing between the Shine-Dalgarno sequence and complementary rRNA
-- Proteins called initiation factors bring in the large subunit that completes the translation initiation complex
+- The small subunit binds mRNA and initiator tRNA carrying the first amino acid.
+- Eukaryotic 40S generally scans to an AUG start codon. In many bacteria, Shine-Dalgarno pairing positions the 30S subunit.
+- Initiation factors help the large subunit join and complete the complex.
 
 === layout: one-panel
 
@@ -173,12 +175,11 @@ The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 
 @body
 
-- mRNA (processed in eukaryotes)
-  - with a start codon and, in many bacteria, a Shine-Dalgarno sequence
-- bacterial initiator tRNA charged with fMet; cytosolic eukaryotic initiator tRNA charged with Met
-- small subunit: 30S in bacteria; 40S in eukaryotes
-- large subunit: 50S in bacteria; 60S in eukaryotes
-- Initiation factors?
+- mRNA (processed in eukaryotes), with a start codon and, in many bacteria, a Shine-Dalgarno sequence
+- Initiator tRNA: charged with fMet in bacteria or Met in the eukaryotic cytosol
+- Small subunit: 30S in bacteria; 40S in eukaryotes
+- Large subunit: 50S in bacteria; 60S in eukaryotes
+- Initiation factors help assemble the initiation complex.
 
 === layout: one-panel
 
@@ -403,11 +404,9 @@ Copyright 2014 Pearson Education, Inc.
 
 === layout: one-panel
 
-# How often is a protein error-free?
+# Illustrative model: Error-free probability
 
 @body
-
-Probability of no errors in the complete protein:
 
 {table-style=comparison}
 | Error rate per residue | 100 residues | 300 residues | 1,000 residues |
@@ -417,7 +416,7 @@ Probability of no errors in the complete protein:
 | 10^-4^ | 0.990 | 0.970 | 0.905 |
 | 10^-5^ | 0.999 | 0.997 | 0.990 |
 
-At the same error rate of 10^-4^, how does the chance of zero errors change from 100 to 1,000 residues? Why?
+At 10^-4^ per residue, why is the chance of zero errors different for 100 and 1,000 residues?
 
 @citation
 
@@ -425,22 +424,22 @@ Adapted from Biochemistry: A Short Course, 2nd ed. Copyright 2013 W. H. Freeman 
 
 @speaker-notes
 
-The model assumes independent outcomes at each residue. Here, e is the probability that an incorrect amino acid is inserted at one position, and the probability of no errors in a chain of n residues is (1 - e)^n^. For e = 10^-4^, each residue has a 0.9999 chance of being correct. Values are rounded to three decimal places; for 10^-2^ and 1,000 residues, the probability is below 0.001 and is shown as <0.001 instead of rounding to 0.000. Keep the preceding teaching context in view: an error frequency of 10^-4^ is described as allowing accurate synthesis of large proteins at a very rapid rate. This table models error-free probability; it does not measure synthesis rate.
+This illustrative model assumes independent outcomes at each residue. Here, e is the probability that an incorrect amino acid is inserted at one position, and the probability of no errors in a chain of n residues is (1 - e)^n^. For e = 10^-4^, each residue has a 0.9999 chance of being correct. Values are rounded to three decimal places; for 10^-2^ and 1,000 residues, the probability is below 0.001 and is shown as <0.001 instead of rounding to 0.000. The preceding teaching context describes an error frequency of 10^-4^ as allowing accurate synthesis of large proteins at a very rapid rate. This table illustrates error-free probability; it does not measure synthesis rate.
 
 === layout: one-panel
 
-# More Residues, More Chances for Error
+# Illustrative Example: More Residues, More Chances for Error
 
 @body
 
-- Each residue has a 0.9999 chance of being correct.
+- In this example, each residue has a 0.9999 chance of being correct.
 - 100 residues: 0.9999^100^ is about 0.990.
 - 1,000 residues: 0.9999^1000^ is about 0.905.
 - A longer chain offers more chances for a mistake. Errors can arise during tRNA charging or codon recognition.
 
 @speaker-notes
 
-Ask students to explain the decrease using the independent-outcome model. The per-residue error rate includes errors from attaching the wrong amino acid to tRNA during charging and from matching the tRNA anticodon to the mRNA codon during decoding. The table summarizes the combined probability and does not distinguish the contributions of these two steps.
+Ask students to explain the decrease using this illustrative independent-outcome model. The per-residue error rate includes errors from attaching the wrong amino acid to tRNA during charging and from matching the tRNA anticodon to the mRNA codon during decoding. The table summarizes the combined probability and does not distinguish the contributions of these two steps.
 
 === layout: two-panels
 
@@ -595,37 +594,35 @@ Copyright 2014 Pearson Education, Inc.
 
 @body
 
-Use this simple bacterial model:
+Use this illustrative, simplified bacterial model:
 
-- 100 amino-acid activations cost 2 ATP equivalents each (ATP -> AMP).
+- 100 amino-acid activations cost 2 ATP equivalents each.
 - Count each GTP as 1 ATP equivalent.
 - Initiation costs 1 GTP.
-- 99 charged-tRNA deliveries and 99 translocations cost 1 GTP each.
+- 99 charged-tRNA deliveries and 99 translocations each cost 1 GTP.
 - One modeled termination-factor cycle costs 1 GTP.
 
-The first tRNA enters during initiation; count only 99 later deliveries.
+The first tRNA enters during initiation; count 99 later deliveries.
 
 @speaker-notes
 
-Solution: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents. The 100 activation costs include charging the first tRNA used in initiation, so elongation has 99 charged-tRNA deliveries. Peptide-bond formation adds 0 ATP equivalents; it draws on the high-energy bond in charged tRNA. This is a simplified bacterial model with one modeled termination-factor cycle.
+Solution for this illustrative model: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents. The 100 activation costs include charging the first tRNA used in initiation, so elongation has 99 charged-tRNA deliveries. Peptide-bond formation adds 0 ATP equivalents; it draws on the high-energy bond in charged tRNA. This is a simplified bacterial model with one modeled termination-factor cycle.
 
 === layout: one-panel
 
-# 400 ATP equivalents for 100 residues
+# Example: 100 residues cost 400 ATP equivalents
 
 @body
 
 {table-style=standard}
-| Translation event | Per event | ATP equivalents |
+| Event | Cost | ATP eq. |
 | --- | --- | --- |
-| 100 amino-acid activations: ATP -> AMP | 2 ATP eq each | 200 |
+| 100 activations | 2 each | 200 |
 | Initiation | 1 GTP | 1 |
-| 99 charged-tRNA deliveries to A site | 1 GTP each | 99 |
+| 99 deliveries + 99 translocations | 1 GTP each | 198 |
 | 99 peptide bonds | 0 added | 0 |
-| 99 translocations (A -> P) | 1 GTP each | 99 |
-| One modeled termination-factor cycle | 1 GTP | 1 |
-| Total for 100 residues |  | 400 |
-| Average per residue |  | 4 |
+| 1 termination-factor cycle | 1 GTP | 1 |
+| Total |  | 400 |
 
 @citation
 
@@ -633,7 +630,7 @@ Simplified accounting; [energy equivalents](https://pmc.ncbi.nlm.nih.gov/article
 
 @speaker-notes
 
-This simplified model counts 100 amino-acid activations at two ATP equivalents each (ATP is converted to AMP), then 1 GTP for initiation, 99 for charged-tRNA delivery, none added at peptide-bond formation, 99 for translocation, and one modeled bacterial RF3 GTPase cycle during factor recycling. The GTP cycle is distinct from peptide release: hydrolysis of the peptidyl-tRNA bond frees the polypeptide and is not the reaction charged as that GTP cost. This model excludes other costs and variation among organisms.
+This illustrative, simplified model counts 100 amino-acid activations at two ATP equivalents each (ATP is converted to AMP), then 1 GTP for initiation, 99 for charged-tRNA delivery, none added at peptide-bond formation, 99 for translocation, and one modeled bacterial RF3 GTPase cycle during factor recycling. The average is 4 ATP equivalents per residue. The GTP cycle is distinct from peptide release: hydrolysis of the peptidyl-tRNA bond frees the polypeptide and is not the reaction charged as that GTP cost. The example excludes other costs and variation among organisms.
 
 === layout: section
 
@@ -680,7 +677,7 @@ Copyright 2014 Pearson Education, Inc.
 
 @speaker-notes
 
-Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching tRNA. It binds a specific amino acid and ATP. The enzyme first activates the amino acid, forming aminoacyl-AMP and pyrophosphate (PPi); the tRNA's 3&#8242; end then attacks this aminoacyl-AMP intermediate, yielding aminoacyl-tRNA and AMP. Thus the amino acid is joined to tRNA, not to AMP. The synthetase must recognize the correct tRNA through its identity elements (often including the anticodon and acceptor stem) so it attaches the matching amino acid.
+Instructor key: An aminoacyl-tRNA synthetase attaches the correct amino acid to its matching tRNA. It binds a specific amino acid and ATP. First, the enzyme activates the amino acid, forming aminoacyl-AMP and pyrophosphate (PPi). Then the tRNA's 3&#8242; end attacks the aminoacyl-AMP intermediate, producing aminoacyl-tRNA and AMP. The amino acid joins the tRNA, not the AMP. The synthetase recognizes features of the correct tRNA, often including its anticodon and acceptor stem.
 
 === layout: one-panel
 
@@ -688,7 +685,7 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @body
 
-- The [final product]{underline=true} of an expressed gene can be which of the following? _Find all of the correct choices._
+- Which of the following can be the [final product]{underline=true} of an expressed gene? _Choose all correct answers._
 
 - A. mRNA
 - B. rRNA
@@ -703,6 +700,8 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 # Sort: DNA Replication (R), mRNA Transcription (T), Protein Translation (L)
 
 @left
+
+Sort each item as R, T, or L:
 
 - 1 origin
 - 2 stop codon
@@ -726,19 +725,25 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @left
 
-- [1 R]{color=red} origin
-- [2 L]{color=#007826} stop codon
-- [3 T]{color=blue} bacterial -35 and -10 promoter elements
-- [4 L]{color=#007826} P site
-- [5 L]{color=#007826} aminoacyl-tRNA synthetase
+{table-style=standard}
+| Item | Class |
+| --- | --- |
+| 1 origin | R |
+| 2 stop codon | L |
+| 3 bacterial -35 and -10 promoter elements | T |
+| 4 P site | L |
+| 5 aminoacyl-tRNA synthetase | L |
 
 @right
 
-- [6 L]{color=#007826} anticodon
-- [7 L]{color=#007826} translation initiation factors
-- [8 T]{color=blue} terminator
-- [9 L]{color=green} ribosome
-- [10 R]{color=red} Okazaki fragments
+{table-style=standard}
+| Item | Class |
+| --- | --- |
+| 6 anticodon | L |
+| 7 initiation factors | L |
+| 8 terminator | T |
+| 9 ribosome | L |
+| 10 Okazaki fragments | R |
 
 
 
@@ -747,6 +752,8 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 # Sort: RNA Transcription (T), RNA Processing (P), Protein Translation (L)
 
 @left
+
+Sort each item as T, P, or L:
 
 - 1 *TATA* box
 - 2 RNA polymerase
@@ -770,19 +777,25 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @left
 
-- [1 T]{color=#006699} *TATA* box
-- [2 T]{color=blue} RNA polymerase
-- [3 P]{color=orange} 5&prime; cap
-- [4 L]{color=#007826} start codon
-- [5 P]{color=orange} poly-A tail
+{table-style=standard}
+| Item | Class |
+| --- | --- |
+| 1 *TATA* box | T |
+| 2 RNA polymerase | T |
+| 3 5&prime; cap | P |
+| 4 start codon | L |
+| 5 poly-A tail | P |
 
 @right
 
-- [6 P]{color=orange} intron
-- [7 L]{color=#007826} ribosome large subunit
-- [8 L]{color=#007826} release factor
-- [9 L]{color=#007826} Shine-Dalgarno sequence
-- [10 P]{color=orange} spliceosome
+{table-style=standard}
+| Item | Class |
+| --- | --- |
+| 6 intron | P |
+| 7 ribosome large subunit | L |
+| 8 release factor | L |
+| 9 Shine-Dalgarno sequence | L |
+| 10 spliceosome | P |
 
 
 
@@ -792,10 +805,10 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @body
 
-- Describe the contributions made by Garrod, Beadle, and Tatum to our understanding of the relationship between genes and enzymes
-- Briefly explain how information flows from gene to protein
-- Compare transcription and translation in bacteria and eukaryotes
-- Explain what it means to say that the genetic code is redundant and unambiguous
+- Describe how Garrod, Beadle, and Tatum helped establish the relationship between genes and enzymes.
+- Explain how information flows from a gene to a protein.
+- Compare transcription and translation in bacteria and eukaryotes.
+- Explain what it means for the genetic code to be redundant and unambiguous.
 
 === layout: one-panel
 
@@ -803,8 +816,8 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @body
 
-- Include the following terms in a description of transcription\: mRNA, RNA polymerase, the promoter, the terminator, the transcription unit, initiation, elongation, termination, and introns
-- Include the following terms in a description of translation\: tRNA, ribosomes, initiation, elongation, and termination
+- Describe transcription using these terms: mRNA, RNA polymerase, promoter, terminator, transcription unit, initiation, elongation, termination, and introns.
+- Describe translation using these terms: tRNA, ribosomes, initiation, elongation, and termination.
 
 === layout: bookend
 
@@ -812,9 +825,14 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @body
 
-- During elongation, charged tRNAs enter at A, the growing chain is transferred, and tRNAs shift through P and E as the ribosome advances along mRNA.
-- At a stop codon in A, a release factor helps free the completed polypeptide; the translation components then dissociate.
-- Translation uses GTP during tRNA entry and ribosome translocation, while peptide-bond formation draws on the high-energy bond in charged tRNA.
+{table-style=standard}
+| Stage | Key event |
+| --- | --- |
+| Initiation | Start codon and first tRNA assemble with the ribosome. |
+| Elongation | tRNAs move A -> P -> E as the chain grows. |
+| Termination | A stop codon recruits a release factor; the polypeptide is freed. |
+
+GTP powers tRNA delivery and translocation; peptide bonds use energy stored in charged tRNA.
 
 === layout: bookend
 
@@ -822,9 +840,9 @@ Instructor key: Aminoacyl-tRNA synthetase charges (aminoacylates) its matching t
 
 @body
 
-- Track codon reading, tRNA position, and the growing chain together.
-- A stop codon recruits a release factor, not a tRNA, and ends polypeptide synthesis.
-- Energy use is tied to tRNA charging, tRNA entry, and translocation.
+- Track the codon, tRNA sites, and growing polypeptide together.
+- A stop codon recruits a release factor to end synthesis.
+- Translation uses energy to charge tRNAs, deliver them, and move the ribosome.
 
 === layout: theend
 

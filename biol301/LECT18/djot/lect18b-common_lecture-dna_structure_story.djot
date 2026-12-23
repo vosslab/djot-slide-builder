@@ -33,12 +33,12 @@ OpenStax, _Biology 2e_, sections 14.1 and 14.2.
 
 @speaker-notes
 
-Give students a reason to follow the story: keep the question open until chemical composition and diffraction evidence are connected to a physical model.
+Keep the opening question in view as the evidence builds. The story connects DNA's chemical composition and X-ray diffraction patterns to a physical model.
 
 @body
 
-- *Opening question:* How could scientists infer the shape of a molecule they could not see directly?
-- Keep one possible clue in mind as the story moves from DNA's composition to X-ray patterns and model building.
+- *Opening question:* How could scientists work out the shape of a molecule they could not see directly?
+- Sketch one possible clue. Revise your sketch as evidence appears.
 
 === layout: two-panels
 
@@ -86,8 +86,8 @@ Give students a reason to follow the story: keep the question open until chemica
 
 @body
 
-- Since around 1937, it was known that [DNA is a polymer of nucleotides]{color=red}, each consisting of a nitrogenous base, a sugar, and a phosphate group
-- As of 1944, it was also known (though not everyone was convinced) that [DNA was the molecule of heredity]{color=red}
+- By about 1937, scientists knew DNA is a polymer of nucleotides: each has a base, sugar, and phosphate.
+- By 1944, evidence supported DNA as hereditary material, though debate continued.
 
 === layout: one-panel
 
@@ -95,17 +95,20 @@ Give students a reason to follow the story: keep the question open until chemica
 
 @body
 
-- In 1950, Erwin Chargaff reported that DNA composition varies from one species to the next
-  - This evidence of diversity made DNA a more credible candidate for the genetic material
-- Chargaff&#8217;s rules state that in any species there is\:
-  - an [equal number of A and T]{color=red underline=true} bases, and
-  - an [equal number of G and C]{color=red underline=true} bases
+- In 1950, Erwin Chargaff found that DNA composition varies among species.
+- Within a species, [A = T]{color=red underline=true} and [G = C]{color=red underline=true}.
+- These patterns strengthened the case for DNA as genetic material.
+- If double-stranded DNA is 32% A, predict the amount of T.
+
+@speaker-notes
+
+Expected answer: 32% T, because A = T in double-stranded DNA.
 
 === layout: multiple-choice
 
 @question
 
-A double-stranded DNA sample is 32% adenine (A). Which set of percentages for the other bases follows Chargaff's rules? Commit to one answer on paper and show your arithmetic before discussing with a partner so your partner can see your independent reasoning.
+A double-stranded DNA sample is 32% adenine (A). Which set of percentages for the other bases follows Chargaff's rules? Choose one answer and show your arithmetic on paper. Then compare your reasoning with a partner.
 
 - A. T = 32%, G = 18%, C = 18%
 - B. T = 18%, G = 32%, C = 18%
@@ -122,7 +125,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to calculate and write one complete set of percentages on paper before they compare with a partner for 45 seconds. Give them 30 seconds to revise. Ask them to point to the equality that constrains each pair, then reveal the answer and ask what an equal split of the remaining 36% would get wrong.
+Give students 60 seconds to calculate and write the four percentages. Then have them compare with a partner for 45 seconds and revise for 30 seconds. Ask which equality constrains each pair. After revealing the answer, ask why the remaining 36% is split equally between G and C.
 
 === layout: one-panel
 
@@ -160,9 +163,9 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 @body
 
-- After most biologists became convinced that DNA was the genetic material, the challenge was to determine how its structure accounts for its role
-- [Maurice Wilkins and Rosalind Franklin]{color=red} were using a technique called [X-ray diffraction]{color=red} to study molecular structure
-- Franklin produced a picture of the DNA molecule using this technique
+- Once most biologists accepted DNA as the genetic material, the next challenge was to explain how its structure supported that role.
+- [Maurice Wilkins and Rosalind Franklin]{color=red} used [X-ray diffraction]{color=red} to study molecular structure.
+- Franklin used this technique to produce an image of DNA.
 
 === layout: one-panel
 
@@ -170,10 +173,10 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 @body
 
-- Rosalind Franklin was working with Maurice Wilkins but the two of them had a pretty bad working relationship.
-- Franklin thought that she was being brought to King&#8217;s College London as an [independent investigator]{color=red} who would be [in charge of her own research]{color=red}.
-- Wilkins thought that she was being brought in as [an assistant]{color=red}, and
-- Eventually the relationship grew so fraught that Franklin stopped showing him her data and she planned to move to Birkbeck College
+- Rosalind Franklin and Maurice Wilkins had a strained working relationship.
+- Franklin understood that she was joining King&#8217;s College London as an [independent investigator]{color=red}, [in charge of her own research]{color=red}.
+- Wilkins understood that she was joining as [an assistant]{color=red}.
+- The relationship became so strained that Franklin stopped showing him her data and planned to move to Birkbeck College.
 
 === layout: one-panel
 
@@ -188,13 +191,9 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 @body
 
-- May 6, 1952
-- Franklin minimized how much the X-rays scattered off the air by [pumping hydrogen gas]{color=red} around the crystal
-  - Hydrogen with one electron does not scatter X-rays well.
-- She pumped the hydrogen gas through a [salt solution to keep the DNA moist]{color=red}
-  - Franklin tuned the salt concentration of the solution and the humidity surrounding the crystal to keep DNA entirely in the B-Form.
-- [Franklin exposed the DNA fibers to X-rays for a total of sixty-two (62) hours!!!]{color=red}
-  - the resulting diffraction pattern was label &#8220;Number 51&#8221;
+- *May 6, 1952:* Franklin developed Photo 51 after 62 hours of X-ray exposure.
+- Hydrogen around the crystal reduced scattering from air; hydrogen has one electron.
+- Salt solution kept the DNA moist. Franklin adjusted salt and humidity to maintain B-form DNA.
 
 === layout: two-panels
 
@@ -229,10 +228,9 @@ Rosalind Franklin and her X-ray diffraction photograph of DNA.
 
 @body
 
-- Franklin&#8217;s X-ray crystallographic images of DNA (and her public lectures) enabled Watson to deduce that DNA was helical
-- The X-ray images also enabled [Watson and Crick]{color=red} to deduce the width of the helix and the spacing of the nitrogenous bases
-- The width (calculated by Franklin) suggested that the DNA molecule was made up of two strands, forming a [*double helix*]{color=red}
-  - _Franklin had already derived this in her notebook_
+- Franklin's X-ray images and lectures helped Watson infer a helical shape.
+- Her measurements constrained helix width and base spacing.
+- Franklin had already concluded that DNA had two strands: a [*double helix*]{color=red}.
 
 === layout: one-panel
 
@@ -240,19 +238,21 @@ Rosalind Franklin and her X-ray diffraction photograph of DNA.
 
 @body
 
-- Gosling\: I took it down the corridor and gave it to him \[Wilkins\] because it had reached the stage now when Rosalind was going to leave, so she suggested that I go down the corridor and give this beautiful structure B pattern, this photo 51, to Maurice.
-- Maurice couldn&#8217;t believe it when I offered it to him.
-  - He couldn&#8217;t believe that I hadn&#8217;t stolen it from her desk.
-  - He didn&#8217;t think that she could ever offer him something as interesting as this.
-- He&#8217;d only had it for two or three days when Watson chipped up.
+- Gosling recalled that Franklin suggested he give Photo 51 to Wilkins before she left.
+- Wilkins said he couldn't believe Gosling hadn't stolen it from Franklin's desk.
+- Gosling said Watson saw the image two or three days later.
+
+@speaker-notes
+
+Full Gosling quotation, preserved from the source slide: "I took it down the corridor and gave it to him [Wilkins] because it had reached the stage now when Rosalind was going to leave, so she suggested that I go down the corridor and give this beautiful structure B pattern, this photo 51, to Maurice. Maurice couldn't believe it when I offered it to him. He couldn't believe that I hadn't stolen it from her desk. He didn't think that she could ever offer him something as interesting as this. He'd only had it for two or three days when Watson chipped up."
 
 === layout: one-panel
 
 @body
 
-- In the Watson and Crick paper, Photo 51 is not credited.
-- Watson and Crick say they were stimulated by a general knowledge of the unpublished results of Wilkins and Franklin.
-- Franklin and Gosling's April 25, 1953 Nature paper reports that Photo 51 supports a helical structure; their paper appeared in the same issue as the Watson-Crick model.
+- Watson and Crick's paper does not credit Photo 51.
+- It says unpublished results from Wilkins and Franklin stimulated their work.
+- Franklin and Gosling's April 25, 1953, *Nature* paper says Photo 51 supports a helix. It appeared in the same issue.
 
 @citation
 
@@ -264,10 +264,12 @@ Nature 171 (1953), 740-741. https://www.nature.com/articles/171740a0
 
 @body
 
-- DNA molecular composition
-- Franklin: helix diameter, base spacing, pitch, angle, and antiparallel strands
-- Chargaff: A = T and G = C
-- Correct protonation state of nucleic acids
+| Evidence | Constraint on the model |
+| --- | --- |
+| DNA composition | Chemical building blocks |
+| Franklin's X-ray work | Diameter, spacing, pitch, angle, strand orientation |
+| Chargaff's rules | A = T; G = C |
+| Base protonation | Correct pairing geometry |
 
 === layout: one-panel
 
@@ -592,19 +594,20 @@ How was the structure of DNA determined?
 
 @speaker-notes
 
-Separate the documented record from conclusions about consent or hypothetical prize eligibility. In the 1953 Nature issue, Watson and Crick described being stimulated by general knowledge of unpublished results from Wilkins and Franklin; their paper did not credit Photo 51. Franklin and Gosling's report in that same issue presented their X-ray findings and said Photo 51 supported a helical structure. Nature's later historical account describes an MRC report containing Franklin's data that Max Perutz made available to Cambridge researchers. These facts establish routes by which results were shared, but do not by themselves settle what permission was given or how each person understood the exchanges. Watson's 1968 memoir, *The Double Helix*, helped shape later public accounts; its portrayal of Franklin and the episode was disputed, and it is not the first evidence that others knew of her work. Franklin and Gosling had published their findings in 1953. Later recognition of Franklin's contribution has been uneven.
+Keep the documented record separate from claims about consent or hypothetical prize eligibility. In the 1953 *Nature* issue, Watson and Crick wrote that general knowledge of unpublished results from Wilkins and Franklin had stimulated their work. Their paper did not credit Photo 51. Franklin and Gosling's report in the same issue presented their X-ray findings and said that Photo 51 supported a helical structure. A later historical account in *Nature* describes an MRC report containing Franklin's data that Max Perutz made available to Cambridge researchers. These records show how results were shared, but do not establish what permission was given or how each person understood the exchanges.
 
-The 1962 Nobel Prize in Physiology or Medicine was awarded to Watson, Crick, and Wilkins for discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material. Franklin died in 1958. The Nobel Foundation's posthumous-award policy changed in 1974; before then a person could be awarded posthumously, so Franklin's death alone does not establish why the 1962 committee selected three laureates. Do not infer hypothetical eligibility or a counterfactual award. In 2011, Ralph M. Steinman was announced as a laureate after the Nobel Assembly learned that he had died three days earlier; the Foundation treated this as an exception made in good faith, not as a change to the general rule. The Nobel Prize is shared by at most three people.
+Watson's 1968 memoir, *The Double Helix*, influenced later public accounts. Readers disputed its portrayal of Franklin and the episode; the memoir is not the first evidence that other researchers knew of her work. Franklin and Gosling published their findings in 1953. Franklin's contribution later received uneven recognition.
+
+The 1962 Nobel Prize in Physiology or Medicine went to Watson, Crick, and Wilkins for discoveries about the molecular structure of nucleic acids and its significance for information transfer in living material. Franklin died in 1958. The Nobel Foundation changed its posthumous-award policy in 1974. Before that change, a person could receive a prize posthumously, so Franklin's death alone does not establish why the 1962 committee selected three laureates. Do not infer hypothetical eligibility or a counterfactual award. In 2011, the Nobel Assembly announced Ralph M. Steinman as a laureate after learning that he had died three days earlier. The Foundation treated this as an exception made in good faith, not a change to the general rule. No more than three people can share a Nobel Prize.
 
 Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-01313-5); Watson and Crick, Nature 171 (1953), 737-738 (https://www.nature.com/articles/171737a0); Franklin and Gosling, Nature 171 (1953), 740-741 (https://www.nature.com/articles/171740a0); Nobel Prize facts and posthumous-award policy (https://www.nobelprize.org/prizes/facts/nobel-prize-facts/); Nobel Prize, Ralph M. Steinman (https://www.nobelprize.org/prizes/medicine/2011/steinman/facts/).
 
 @body
 
-- The 1962 Nobel Prize for work on nucleic-acid structure went to three laureates: Watson, Crick, and Wilkins.
-- Franklin died in 1958, before the prize was awarded.
-- Franklin and Gosling's X-ray findings were published alongside the Watson-Crick model in 1953.
-- Photo 51 and Franklin's data reached other researchers through documented exchanges; the record does not by itself settle questions of permission or consent.
-- Later accounts, including Watson's 1968 memoir, shaped public discussion, while Franklin's contribution received uneven recognition.
+- The 1962 prize for nucleic-acid structure went to Watson, Crick, and Wilkins.
+- Franklin died in 1958. Franklin and Gosling's X-ray findings appeared beside the model in 1953.
+- Documented exchanges show how Photo 51 and Franklin's data reached researchers. They do not settle questions of consent.
+- Later accounts shaped public discussion; Franklin's contribution received uneven recognition.
 
 === layout: section
 
@@ -616,11 +619,11 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-- Notebook entries show that Rosalind Franklin
-  - (a) recognized that the B form of DNA was likely to have a two-chained helix;
-  - (b) was aware of the Chargaff ratios;
-  - (c) knew that most, if not all, of the nitrogenous bases in DNA were in the keto configuration
-  - (d) determined that the backbone chains of A-form DNA are antiparallel.
+- Franklin's notebook records show she recognized:
+  - B-form DNA likely had two strands;
+  - Chargaff's ratios;
+  - most DNA bases were in the keto form; and
+  - A-form backbones were antiparallel.
 
 === layout: one-panel
 
@@ -664,14 +667,17 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-- [1866]{color=#009933} &#8211; Mendel publishes plant hybridization
-- [1869]{color=#009933} &#8211; Miescher isolates nuclein
-- [1889]{color=#009933} &#8211; de Vries proposes pangenes
-- [1900]{color=#009933} &#8211; Mendel's work is rediscovered
-- [1909]{color=#009933} &#8211; Johannsen coins the word &#8220;gene&#8221;
-- [1910]{color=#009933} &#8211; Morgan places genes on chromosomes
-- [1913]{color=#009933} &#8211; Sturtevant maps a chromosome gene
-- [1919]{color=#009933} &#8211; Levene describes the nucleotide unit
+{table-style=standard}
+| Year | Finding |
+| --- | --- |
+| 1866 | Mendel publishes work on plant hybridization |
+| 1869 | Miescher isolates nuclein |
+| 1889 | de Vries proposes pangenes |
+| 1900 | Researchers rediscover Mendel's work |
+| 1909 | Johannsen coins "gene" |
+| 1910 | Morgan places genes on chromosomes |
+| 1913 | Sturtevant maps a gene |
+| 1919 | Levene describes the nucleotide unit |
 
 === layout: one-panel
 
@@ -679,11 +685,14 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-- [1928]{color=#009933} &#8211; Griffith shows genes can be transferred
-- [1933]{color=#009933} &#8211; Brachet finds DNA in chromosomes; Morgan receives the Nobel Prize
-- [1938]{color=#009933} &#8211; Astbury and Florence Bell publish DNA X-ray data
-- [1941]{color=#009933} &#8211; Beadle and Tatum link genes to enzymes; DNA is not yet identified as the gene material
-- [1944]{color=#009933} &#8211; Avery, MacLeod, and McCarty identify DNA as genetic material
+{table-style=standard}
+| Year | Finding |
+| --- | --- |
+| 1928 | Griffith shows genes can be transferred |
+| 1933 | Brachet finds DNA in chromosomes; Morgan receives Nobel Prize |
+| 1938 | Astbury and Bell publish X-ray data on DNA |
+| 1941 | Beadle and Tatum link genes to enzymes; DNA's role remains unknown |
+| 1944 | Avery, MacLeod, and McCarty identify DNA as genetic material |
 
 === layout: one-panel
 
@@ -691,15 +700,19 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-- [1950]{color=#009933} &#8211; Chargaff reports base proportions
-- [1952]{color=#009933} &#8211; Hershey and Chase show phage genetic information is DNA
-- [May 2-6, 1952]{color=#009933} &#8211; Franklin and Gosling expose Photo 51 May 2; it is developed May 6
-- [1953]{color=#009933} &#8211; Watson and Crick publish the double-helix structure
-- [1958]{color=#009933} &#8211; Meselson and Stahl explain DNA replication; Franklin dies
-- [1958]{color=#007826} &#8211; Nobel Prize for Beadle and Tatum
-- [1961-1966]{color=#009933} &#8211; Researchers decipher the genetic code
-- [1962]{color=#009933} &#8211; Nobel Prize for DNA structure: Crick, Watson, and Wilkins
-- [1968-1969]{color=#009933} &#8211; Nobel Prizes for genetic code (Holley, Nirenberg, Khorana) and phage genetics (Hershey, Luria, Delbruck)
+{table-style=standard}
+| Year | Finding |
+| --- | --- |
+| 1950 | Chargaff reports DNA base proportions |
+| 1952 | Hershey-Chase: phage DNA; Franklin-Gosling: Photo 51 |
+| 1953 | Watson-Crick publish a double-helix model |
+| 1958 | Replication explained; Franklin dies; Beadle-Tatum win Nobel |
+| 1961-1966 | Researchers decipher the genetic code |
+| 1962-1969 | Nobel prizes recognize DNA structure, genetic code, phage genetics |
+
+@speaker-notes
+
+In 1952, Alfred Hershey and Martha Chase showed that phage genetic information is DNA. Rosalind Franklin and Raymond Gosling exposed Photo 51 on May 2; Gosling developed it on May 6. In 1953, James Watson and Francis Crick published their double-helix model. In 1958, Matthew Meselson and Franklin Stahl explained DNA replication; Franklin died, and George Beadle and Edward Tatum received the Nobel Prize. Researchers deciphered the genetic code from 1961 to 1966. Nobel awards followed: 1962, Francis Crick, James Watson, and Maurice Wilkins for DNA structure; 1968, Robert Holley, Har Gobind Khorana, and Marshall Nirenberg for the genetic code; 1969, Max Delbruck, Alfred Hershey, and Salvador Luria for phage genetics.
 
 === layout: one-panel
 
@@ -707,12 +720,17 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-- [1977]{color=#009933} &#8211; Sanger, Gilbert, and Maxam sequence DNA; Sanger and Gilbert receive the 1980 Nobel Prize
-- [1983]{color=#009933} &#8211; Mullis invents PCR; he receives the 1993 Nobel Prize
-- [1995]{color=#009933} &#8211; First bacterial genome is published
-- [2001]{color=#009933} &#8211; Human genome draft is published
-- [2003]{color=#009933} &#8211; Human Genome Project declared complete at about 92% of the genome
-- [2022]{color=#009933} &#8211; Telomere-to-Telomere Consortium publishes a gapless human genome reference
+{table-style=standard}
+| Year | Finding |
+| --- | --- |
+| 1977 | Sanger, Gilbert, and Maxam sequence DNA |
+| 1983 | Mullis invents PCR |
+| 1995 | Researchers publish the first bacterial genome |
+| 2001 | Researchers publish a draft human genome |
+| 2003 | Human Genome Project ends with about 92% included |
+| 2022 | Telomere-to-Telomere Consortium publishes a gapless reference |
+
+Sanger and Gilbert received the 1980 Nobel Prize; Mullis received the 1993 prize.
 
 === layout: two-panels
 
@@ -724,9 +742,9 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @right
 
-- *Archival claim:*
+- *Claim in the archive:*
   - `1952 May 02 | Photo 51 is produced`
-- What does *produced* conflate?
+- What steps does *produced* combine?
 - Whose work is missing?
 
 @speaker-notes
@@ -741,8 +759,8 @@ Use the archive's wording as a source-criticism prompt, not as a settled account
 
 - *1950:* Chargaff reports that DNA base proportions vary among species.
 - *1950-1951:* Franklin is recruited to King's College London and begins X-ray work there in January 1951.
-- *1951:* Watson joins Crick at Cambridge. At King's, Franklin presents X-ray evidence for a helical structure and phosphates on the outside; Watson's early model incorrectly put phosphates inside.
-- *May 1952:* Franklin and Gosling expose Photo 51 on May 2; it is developed on May 6.
+- *1951:* Watson joins Crick at Cambridge. At King's, Franklin presents X-ray evidence for a helical structure with phosphates on the outside. Watson's early model puts the phosphates inside.
+- *May 1952:* Franklin and Gosling expose Photo 51 on May 2; they develop it on May 6.
 
 @citation
 
@@ -754,10 +772,10 @@ Use the archive's wording as a source-criticism prompt, not as a settled account
 
 @body
 
-- Wilkins shows Watson Photo 51; it supports a helix but alone does not establish strand number.
+- Wilkins shows Watson Photo 51. The image supports a helical structure but does not, by itself, establish the number of strands.
 - Pauling and Corey propose a three-strand model.
 - Franklin's MRC data help constrain the Watson-Crick model.
-- On April 25, Nature publishes the model alongside two X-ray reports.
+- On April 25, *Nature* publishes the model alongside two X-ray reports.
 
 @citation
 
@@ -765,7 +783,7 @@ Nature 171 (1953). King's College London. NHGRI.
 
 @speaker-notes
 
-Keep the chronology cautious: the retained archive's precise handoff and submission dates are unreliable. Watson saw Photo 51 at King's after Wilkins showed it to him; the image supports a helical structure, while the two-strand inference also depends on other evidence. Pauling and Corey proposed a competing three-strand model. Franklin's measurements in the MRC report helped constrain model building; Max Perutz made the report available to Cambridge researchers. Franklin and Gosling continued the X-ray analysis, prepared their report, and Franklin later moved to Birkbeck. Nature's April 25 issue included three papers: the Watson-Crick model, the Wilkins-Stokes-Wilson X-ray study, and the Franklin-Gosling X-ray report.
+Keep the chronology cautious: the archive's exact handoff and submission dates are unreliable. After Wilkins showed Watson Photo 51 at King's, Watson saw an image that supports a helical structure. Other evidence was also needed to infer two strands. Pauling and Corey proposed a competing three-strand model. Franklin's measurements in the MRC report helped constrain model building; Max Perutz made the report available to Cambridge researchers. Franklin and Gosling continued the X-ray analysis and prepared their report, and Franklin later moved to Birkbeck. The April 25 issue of *Nature* included three papers: the Watson-Crick model, the Wilkins-Stokes-Wilson X-ray study, and the Franklin-Gosling X-ray report.
 
 Sources: King's College London, Photo 51 (https://www.kcl.ac.uk/the-story-behind-photograph-51); King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-franklin); Nature, MRC report history (https://www.nature.com/articles/d41586-023-01313-5); NHGRI, competing model (https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix); Watson and Crick, Nature 171 (1953), 737-738 (https://www.nature.com/articles/171737a0); Wilkins, Stokes, and Wilson, Nature 171 (1953), 738-740 (https://www.nature.com/articles/171738a0); Franklin and Gosling, Nature 171 (1953), 740-741 (https://www.nature.com/articles/171740a0).
 
@@ -775,10 +793,10 @@ Sources: King's College London, Photo 51 (https://www.kcl.ac.uk/the-story-behind
 
 @body
 
-- *1956:* Franklin is diagnosed with ovarian cancer.
+- *1956:* Franklin receives a diagnosis of ovarian cancer.
 - *1958:* Franklin dies in London.
-- *1962:* Watson, Crick, and Wilkins receive the Nobel Prize for work on the structure of nucleic acids.
-- Nature published the model alongside X-ray reports by Franklin and Gosling and by Wilkins, Stokes, and Wilson.
+- *1962:* Watson, Crick, and Wilkins receive the Nobel Prize for work on nucleic-acid structure.
+- *Nature* published the model alongside X-ray reports by Franklin and Gosling and by Wilkins, Stokes, and Wilson.
 
 @citation
 
@@ -816,7 +834,7 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 @right
 
 - &#8220;_Rosalind Franklin\: The Dark Lady of DNA_&#8221; by Brenda Maddox
-- Franklin's X-ray data and photographs formed part of the evidence record published alongside the Watson-Crick model in 1953; later recognition of her contribution was uneven.
+- Franklin's X-ray data and photographs were part of the evidence published alongside the Watson-Crick model in 1953. Her contribution later received uneven recognition.
   - [https\://www.amazon.com/dp/0060985089/](https://www.amazon.com/dp/0060985089/?tag=vossvolvox-20)
 
 === layout: two-panels
@@ -829,8 +847,8 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 
 @right
 
-- Watson's 1968 memoir offers an influential personal account of the race to describe DNA's structure.
-- Its portrayal of Franklin and the events was later disputed; Franklin and Gosling had published their X-ray findings in 1953.
+- Watson's 1968 memoir gives a personal account of the race to describe DNA's structure and influenced later discussion.
+- Readers later disputed its portrayal of Franklin and the events. Franklin and Gosling had published their X-ray findings in 1953.
 - [https\://www.amazon.com/dp/074321630X/](https://www.amazon.com/dp/074321630X/?tag=voosvolvox-20)
 
 === layout: two-panels
@@ -860,8 +878,8 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 
 @right
 
-- A dramatization of the story of the race to the double helix of DNA between two scientists at Cambridge, Jim Watson and Francis Crick.
-- Jeff Goldblum plays Jim Watson
+- A dramatization of the race to describe DNA's double helix, centered on Cambridge scientists Jim Watson and Francis Crick.
+- Jeff Goldblum plays Jim Watson.
 
 - [https\://www.imdb.com/title/tt0093815/](https://www.imdb.com/title/tt0093815/)
 - [https\://en.wikipedia.org/wiki/Life\_Story\_(film)](https://en.wikipedia.org/wiki/Life_Story_%28film%29)
@@ -913,12 +931,17 @@ hidden: true
 
 @body
 
-- DNA is a polymer of nucleotides and the molecule of heredity.
-- Chargaff showed A = T and G = C, suggesting base pairing.
-- Photo 51 supported a helical structure; Franklin's other measurements and evidence from collaborators constrained strand number and dimensions.
-- Watson and Crick proposed the double helix with antiparallel strands.
-- Correct pairing is purine with pyrimidine to maintain constant width.
-- Franklin and Gosling published their X-ray findings alongside the model; Franklin's contributions received uneven recognition and were often obscured.
+- DNA is a nucleotide polymer and hereditary material.
+- Chargaff's A = T and G = C patterns constrain base pairing.
+- Photo 51 supported a helix; Franklin's measurements and others' evidence constrained its dimensions and strands.
+- Watson and Crick proposed an antiparallel double helix.
+- Purine-pyrimidine pairs keep its width consistent.
+- Franklin and Gosling published X-ray findings beside the model. Franklin's contribution later received uneven recognition.
+- Check: Which evidence supports a helix, and what explains its consistent width?
+
+@speaker-notes
+
+Expected answer: Franklin's X-ray diffraction evidence supported a helix, and purine-pyrimidine pairing keeps the helix width consistent. Students may also name Franklin's measurements as constraints on the model's dimensions.
 
 === layout: bookend
 
@@ -926,11 +949,10 @@ hidden: true
 
 @body
 
-- DNA's changing composition among species supported its role as hereditary material.
-- Chargaff found A = T and G = C; these equalities constrain base percentages in double-stranded DNA.
-- Franklin's diffraction evidence supported a helical, two-strand structure with a consistent diameter.
-- Complementary purine-pyrimidine pairing explains the uniform width, while opposite strand orientation completes the model.
-- Scientific models grow from evidence and from the work of multiple researchers; credit and recognition are part of this story.
+- DNA composition varies among species. Chargaff found A = T and G = C.
+- Franklin's diffraction evidence supported a two-strand helix with consistent diameter.
+- Complementary purine-pyrimidine pairs preserve width; the strands run in opposite directions.
+- Models draw on many researchers' evidence. Credit and recognition matter.
 
 === layout: theend
 

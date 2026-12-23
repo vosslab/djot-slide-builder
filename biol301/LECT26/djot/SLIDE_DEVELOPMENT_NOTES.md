@@ -152,23 +152,27 @@ licenses were not independently audited.
 
 ## [lect26e-cotagion-edit.djot](lect26e-cotagion-edit.djot)
 
-The stated OpenStax context is Sections 21.1-21.3: viral evolution/morphology/classification,
-virus infections/hosts, and prevention/treatment. Section 21.1 is named again on the historical
-case slide. These sections provide biology background only; they do not verify the deck's dated
+The stated OpenStax context is Sections 21.1-21.3: viral evolution, morphology and classification;
+virus infections and hosts; and prevention and treatment. Section 21.1 is named again on the
+historical case slide. These sections provide biology background; they do not verify the deck's
 2020 reports, estimates, headlines, fictional scenes, or historical treatment claims. The deck
-labels these as historical examples and says they are not current medical information. Its film
-critique asks what a fictional scene asserts and what evidence could test that claim; fictional
-MEV-1 values and two anonymized archived student perspectives remain fiction and opinion, not
-scientific evidence or a record of current COVID-19 conditions.
+labels these as historical examples, not current medical information. Its film critique asks what
+a fictional scene asserts and what evidence could test that claim. MEV-1 values are fictional, and
+two anonymized archived student perspectives are opinions; neither is scientific evidence or a
+record of current COVID-19 conditions.
 
-The opening definitions now follow the CDC distinction: an epidemic is above expected levels for
-the population, place, and time; an outbreak is a similar event often in a smaller area; a pandemic
-spreads across countries or continents and usually affects many people. The class prompt about a
-headline reporting 40 cases asks what baseline/context is missing; speaker notes give the expected
-comparison. Virus and disease names are paired with their naming organizations and the February 11,
-2020 announcement date, based on WHO's naming page; the original Coronavirus Study Group DOI is
-retained in the visible citation. The March 11, 2020 pandemic statement now links to the WHO
-Director-General briefing itself rather than an unrelated CDC page.
+The opening definitions follow the CDC distinction: an epidemic exceeds expected levels for a
+population, place, and time; an outbreak is a similar event, often in a smaller area; a pandemic
+spreads across countries or continents and usually affects many people. The class prompt asks what
+baseline or context is missing from a headline reporting 40 cases; speaker notes give the expected
+comparison. The naming slide dates both announcements to February 11, 2020, but keeps the
+organizations distinct: WHO announced the disease name COVID-19, while the Coronavirus Study Group
+named the virus SARS-CoV-2. The slide retains the group's DOI. The March 11, 2020 pandemic
+statement links to the WHO Director-General briefing itself.
+
+The slide separates the fictional MEV-1 origin story from the question of SARS-CoV-2's origin. Its
+origin statement cites the WHO SAGO assessment published in 2025; keep the claim tied to that dated
+source and do not present the assessment as establishing a direct bat-to-human route.
 
 "What Does Each Source Let Us Say?" takes 3 minutes individually, 2 minutes in pairs (or a written
 alternative when working alone), and 2 minutes to revise. The adjacent feedback distinguishes

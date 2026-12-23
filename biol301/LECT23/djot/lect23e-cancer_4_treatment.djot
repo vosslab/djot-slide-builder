@@ -54,7 +54,7 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 @top-left
 
-Archived PubMed count, 2015-20: 792,367 cancer records.
+Archived PubMed count for 2015-20: 792,367 cancer records.
 
 Six years, 2,192 days. About 361 per day.
 
@@ -88,9 +88,9 @@ BIOL 301 archive, 2024. Database and search terms for this chart are unknown.
 
 @speaker-notes
 
-Prompt: What is the trend and can the graph explain why? The archived series rises overall, with a slight dip near 2015-17; the cause is unknown. A separate specific PubMed search for 2015-20 returned 792,367 cancer records: [PubMed cancer search by publication date](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+Ask: What trend do you see? Can this graph explain why? The archived series rises overall, with a slight dip around 2015-17. The cause is unknown. A separate PubMed search for 2015-20 returned 792,367 cancer records: [PubMed cancer search by publication date](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
 
-What would a reader need to reproduce the count (database, search definition, and date)?
+To reproduce a count, what details would a reader need? (Database, search terms, and dates.)
 
 === layout: two-panels
 
@@ -167,10 +167,10 @@ Key: No. Open-data availability describes whether data were shared, not whether 
 
 @left
 
-- Screening checks for cancer before symptoms appear.
-- Abnormal results need follow-up.
+- Screening looks for cancer before symptoms appear.
+- An abnormal result needs follow-up; it is not a diagnosis.
 
-Imaging, tumor markers and genetic tests answer different questions.
+Imaging, tumor-marker, and genetic tests answer different questions.
 
 Treatment varies by cancer and stage.
 
@@ -196,7 +196,7 @@ Symptoms may prompt evaluation; screening is for people without symptoms in some
   - Mammography for breast cancer
   - Colonoscopy for colorectal cancer
   - PSA testing for prostate cancer
-- These examples are not interchangeable; screening approaches depend on context.
+- The right approach depends on context; these tests are not interchangeable.
 
 @citation
 
@@ -260,27 +260,18 @@ Both normal prostate cells and prostate cancer cells produce PSA. The legacy tab
 
 # Cancer Treatment
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Approaches to Cancer Treatment*
 
-@left
+@body
 
-*Local action*
-
-- Acts at a defined site, such as a primary tumor or a metastatic site.
-- Surgery removes a tumor in the treated area; external-beam radiation directs treatment to a target area.
-
-@right
-
-*Systemic action*
-
-- Some treatments travel through the blood and can reach cells in multiple locations.
-- Some chemotherapy, hormone, targeted, and immune therapies act systemically.
-
-*A separate role: restoration*
-
-- Blood stem cell transplant restores blood-cell production, often after intensive treatment.
+{table-style=standard}
+| Scope or purpose | Example |
+| --- | --- |
+| Local action at a defined site: a primary or metastatic tumor | Surgery removes a tumor; external-beam radiation targets an area. |
+| Systemic action: some treatments travel in blood and reach multiple locations | Some chemotherapy, hormone, targeted, and immune therapies. |
+| Restoration of blood-cell production, often after intensive treatment | Blood stem cell transplant. |
 
 @citation
 
@@ -385,9 +376,9 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @left
 
-- A killer T cell is an immune cell.
-- Its receptor can recognize a displayed fragment (antigen) from a tumor cell.
-- An immune checkpoint can still weaken the T cell response.
+- A T cell is an immune cell with receptors on its surface.
+- One receptor can recognize a matching target displayed by a tumor cell.
+- A separate contact can send a signal that weakens the T cell response.
 
 @right
 
@@ -399,13 +390,13 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @speaker-notes
 
-A T cell can recognize a tumor cell and still be held back.
+Start with a familiar idea: a receptor binds a matching partner. One T-cell receptor recognizes a target shown by the tumor cell. A second contact can weaken the T cell's response. The T cell may recognize its target and still be held back.
 
-In this model, the T-cell receptor recognizes a tumor-derived protein fragment displayed with MHC class I, the display protein on the tumor cell. The fragment is the target; MHC class I is the protein showing it. PD-L1 is a separate protein on the tumor cell. It binds PD-1, a receptor on the T cell, and can weaken the response. This checkpoint normally limits immune activity and helps limit harm to healthy tissues. Recognition does not guarantee an attack.
+Optional detail: the T-cell receptor recognizes a tumor-derived protein fragment displayed with MHC class I, a protein on the tumor cell. PD-L1 is a separate tumor-cell protein. It binds PD-1, a receptor on the T cell, and can weaken the response. This checkpoint normally limits immune activity and helps limit harm to healthy tissues. Recognition does not guarantee an attack.
 
-Treatment vaccines aim to help the immune system recognize or respond to cancer; they are different from vaccines that prevent some infections or infection-related cancers. Interferons are immune-system modulators that can affect immune responses; they are another approach, not a synonym for checkpoint blockade.
+Optional reference. Treatment vaccines aim to help the immune system recognize or respond to cancer. They differ from vaccines that prevent some infections or infection-related cancers. Interferons can affect immune responses and are another approach, not a synonym for checkpoint blockade.
 
-The archived cycle image is retained at assets/lect23e-cancer_4_treatment/image_016.png. It showed antigen presentation, immune-cell recruitment, and cancer-cell recognition around a central tumor environment. This diagram isolates the contact.
+The archived cycle image remains at assets/lect23e-cancer_4_treatment/image_016.png. It showed antigen presentation, immune-cell recruitment, and cancer-cell recognition around a tumor. This diagram focuses on the cell contacts.
 
 === layout: one-panel
 
@@ -421,7 +412,9 @@ The archived cycle image is retained at assets/lect23e-cancer_4_treatment/image_
 
 @speaker-notes
 
-Recognition stays the same in both panels: the T cell still recognizes the displayed tumor target. PD-1 is a receptor on the T cell; PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues. A blocking antibody is a binding protein that reduces this signal, so immune activity may recover, though this is not guaranteed. Removing a normal restraint can also inflame healthy tissue.
+Ask students to follow the same target in both panels. The T cell recognizes it in each. Which second contact changed? An antibody is a protein that binds a particular target. Here, a blocking antibody binds the receptor involved in the restraining contact, reducing that signal. Target recognition stays the same. T-cell activity may recover, but a response is not guaranteed. Removing a normal restraint can also inflame healthy tissue.
+
+Optional reference. PD-1 is a receptor on the T cell. PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues.
 
 If asked: If the tumor cell stops displaying the fragment this T cell recognizes, would blocking PD-1 restore that recognition? In this model, no: removing the inhibitory signal cannot supply the missing target.
 
@@ -431,10 +424,9 @@ If asked: If the tumor cell stops displaying the fragment this T cell recognizes
 
 @left
 
-- A *chimeric antigen receptor (CAR)* changes what a T cell recognizes.
-- The CAR binds a surface target directly and can trigger a response.
-- Some healthy cells share the target.
-- CAR T cells treat some leukemias and lymphomas. Responses vary.
+- A T cell can be given a new receptor that recognizes a marker on a cell's surface.
+- The new receptor can help the T cell respond to cells with that marker.
+- Some healthy cells share the marker, and responses vary.
 
 @right
 
@@ -446,7 +438,7 @@ If asked: If the tumor cell stops displaying the fragment this T cell recognizes
 
 @speaker-notes
 
-CAR means chimeric antigen receptor, a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a target on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a target shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some blood cancers; this overview describes the concept, not a procedure.
+CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a marker on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a marker shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some leukemias and lymphomas.
 
 === layout: one-panel
 
@@ -454,12 +446,12 @@ CAR means chimeric antigen receptor, a new receptor displayed on the T-cell surf
 
 @body
 
-90 seconds: 30 write, 30 compare, 30 revise.
+90 seconds: write 30, compare 30, revise 30.
 
-- *A.* A T cell already recognizes a cell; an antibody blocks PD-1.
-- *B.* A CAR lets a T cell recognize a surface marker on tumor and healthy cells.
+- *A.* A T cell already recognizes its target. An antibody blocks the separate signal that restrains it.
+- *B.* A new receptor lets a T cell recognize a marker shared by tumor and healthy cells.
 
-Which case changes recognition, and which reduces inhibition? Name one risk shown by the evidence.
+For each, say what changes. In B, predict an effect on healthy cells. What remains uncertain?
 
 @citation
 
@@ -471,9 +463,9 @@ Which case changes recognition, and which reduces inhibition? Name one risk show
 
 @body
 
-- Blocking PD-1 reduces an inhibitory signal; the T cell's target recognition remains the same.
-- A CAR changes what the T cell can recognize by adding a receptor for a surface marker.
-- A healthy cell bearing the same marker can also be attacked. Neither strategy guarantees a response.
+- *A:* The antibody blocks a restraining signal; the T cell's target stays the same.
+- *B:* The new receptor lets the T cell recognize a surface marker.
+- Healthy cells with that marker may also be attacked. Neither approach guarantees a response.
 
 @citation
 
@@ -481,7 +473,7 @@ Which case changes recognition, and which reduces inhibition? Name one risk show
 
 @speaker-notes
 
-The first case changes inhibition, not recognition: blocking PD-1 reduces one brake on an already recognizing T cell. The second changes recognition because the CAR can bind a new surface target. PD-1 blockade cannot give the T cell an entirely new target; it changes the strength of an inhibitory signal, and responses remain variable.
+The first case changes the strength of a restraining signal while the T cell keeps recognizing the same target. The second adds a receptor that can recognize a surface marker. A healthy cell with that marker may also be attacked. Responses vary in both cases.
 
 === layout: two-panels
 
@@ -516,14 +508,17 @@ The first case changes inhibition, not recognition: blocking PD-1 reduces one br
 
 @left
 
-- Targets specific molecular changes in cancer cells
-- May affect some normal cells less than some chemotherapy drugs; toxicity still varies.
-- Examples\: Tyrosine kinase inhibitors, monoclonal antibodies
-- Resistance may develop over time
+- Some cancer cells have too many growth receptors and receive stronger growth signals.
+- A targeted drug can block a receptor or its signal in some cancers.
+- Healthy cells can also be affected, and responses vary.
 
 @right
 
 ![A labeled cancer cell diagram shows molecular targets at its surface and inside the cell](assets/lect23e-cancer_4_treatment/image_020.png)
+
+@speaker-notes
+
+OpenStax gives an example of some breast cancers with excess EGFR, a receptor that can activate growth-related signals. A drug that blocks EGFR can target this change. EGFR is a receptor tyrosine kinase. Some targeted drugs are tyrosine kinase inhibitors, and others are monoclonal antibodies. These names are optional. A target can also be present in healthy cells, and resistance or side effects can occur.
 
 === layout: two-panels
 
@@ -553,9 +548,9 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @left
 
-- Tailoring treatment to each patient
-- Transcriptome analysis to determine gene expression in tumor cells
-- A 21-gene assay can inform recurrence risk for specific breast cancers.
+- Treatment can be tailored to the patient.
+- Transcriptome analysis measures gene expression in tumor cells.
+- For some breast cancers, a 21-gene assay can help estimate recurrence risk.
 
 @right
 
@@ -581,8 +576,8 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 @left
 
 - The Cancer Genome Atlas characterized more than 20,000 primary and matched normal samples across 33 cancer types.
-- Tailoring treatment based on gene expression patterns
-- DNA sequencing to identify disease predisposition
+- Gene-expression patterns can help guide treatment choices.
+- DNA sequencing can help identify disease predisposition.
 
 @right
 
@@ -595,8 +590,8 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 @left
 
 - Steve Jobs was diagnosed with a pancreatic neuroendocrine tumor in 2003.
-- He underwent surgery in 2004, as reported at the time.
-- This history cannot establish why he died or whether a different treatment timeline would have changed the outcome.
+- Reports at the time said he had surgery in 2004.
+- This history cannot show why he died or whether a different treatment timeline would have changed the outcome.
 
 @right
 
@@ -608,8 +603,8 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @left
 
-- Later press accounts described additional treatment for Jobs' pancreatic neuroendocrine tumor.
-- This case does not show that a treatment extended his life or that a delay caused his death.
+- Later press accounts described more treatment for Jobs' pancreatic neuroendocrine tumor.
+- This case cannot show that treatment extended his life or that a delay caused his death.
 
 @right
 
@@ -660,7 +655,7 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @speaker-notes
 
-Some viruses can infect or damage tumor cells, but selectivity is not guaranteed. A 1951 case report described temporary leukemia remission after chickenpox; the leukemia later returned, so one case cannot establish treatment efficacy. Later work explored modified herpes viruses as possible cancer treatments; results depend on the virus and tumor. The New York Times article linked above is the source retained for this historical example and later research.
+Some viruses can infect or damage tumor cells, but selectivity is not guaranteed. A 1951 case report described temporary leukemia remission after chickenpox; the leukemia later returned. One case cannot establish treatment efficacy. Later studies explored modified herpes viruses as cancer treatments. Results depend on the virus and tumor. The linked New York Times article covers this history and later research.
 
 === layout: two-panels
 
@@ -668,10 +663,10 @@ Some viruses can infect or damage tumor cells, but selectivity is not guaranteed
 
 @left
 
-- Oncolytic viruses can infect and kill some tumor cells.
+- Oncolytic viruses can infect and kill some tumor cells. Lysis means a cell bursts.
 - They may also affect healthy cells; selectivity and toxicity vary.
 - Examples\: Reovirus, adenovirus, and herpes simplex virus
-- Can be combined with other treatments
+- Oncolytic viruses may be combined with other treatments.
 
 @right
 
@@ -683,20 +678,24 @@ Some viruses can infect or damage tumor cells, but selectivity is not guaranteed
 
 @left
 
-In a *fictional classroom model*, equal groups of 10 cells received the same test exposure:
+Fictional counts after the same exposure. Lysis means a cell bursts.
 
-- Dividing cells: 8 infected; 6 lysed.
-- Non-dividing cells: 1 infected; 0 lysed.
-
-These counts are invented for reasoning practice. They are not patient data.
+{table-style=standard}
+| Cells | Infected | Lysed (burst) |
+| --- | --- | --- |
+| Dividing | 8 of 10 | 6 of 10 |
+| Non-dividing | 1 of 10 | 0 of 10 |
 
 @right
 
-On paper, write one conclusion supported by these observations and one conclusion the observations do not support. Work alone for 2 minutes. Keep your first answer visible so you can compare it with any revision. Then discuss with a partner for 2 minutes and revise or defend your answer for 1 minute.
+- Write one supported conclusion and one the observations do not support.
+- Work alone for 2 minutes. Keep your first answer visible.
+- Compare with a partner for 2 minutes.
+- Revise or defend your answer for 1 minute.
 
 @speaker-notes
 
-Give students 2 minutes to commit before they speak with a partner. Ask them to distinguish infection from lysis and to use the comparison rather than repeat a treatment claim. The example is invented and makes no claim about actual viruses or treatment outcomes.
+Give students 2 minutes to commit before they speak with a partner. Ask them to distinguish infection from lysis and to use the comparison rather than repeat a treatment claim. Equal groups of 10 cells received the same test exposure. The counts are invented for reasoning practice, not patient data. The example makes no claim about actual viruses or treatment outcomes.
 
 === layout: one-panel
 
@@ -704,9 +703,9 @@ Give students 2 minutes to commit before they speak with a partner. Ask them to 
 
 @body
 
-- Supported: In this fictional sample, infection and lysis were observed more often in the dividing-cell group than in the non-dividing-cell group.
-- Not established: The observations do not explain why the groups differed or show how any real treatment would behave.
-- Check your reasoning: Infection and lysis are separate observations; fewer infections do not by themselves explain the lysis counts.
+- Supported: In this fictional sample, more dividing cells were infected (8 vs. 1) and lysed (6 vs. 0).
+- Not established: Why the groups differed, why some infected cells lysed, or how a real treatment would behave.
+- Infection and lysis are separate observations.
 
 @speaker-notes
 
@@ -806,9 +805,9 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 @body
 
 - [Self-sufficiency in growth signals]{color=blue}
-  - Normal cells require growth signals to proliferate; cancer cells can escape this requirement.
+  - Normal cells need growth signals; cancer cells can escape this requirement.
 - [Insensitivity to antigrowth signals]{color=#00A933}
-  - Normal cells stop growing in response to inhibitory signals; cancer cells may be less responsive to these signals.
+  - Normal cells respond to inhibitory signals; cancer cells may respond less.
 
 @citation
 
@@ -821,7 +820,7 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 @body
 
 - [Avoid apoptosis]{color=purple}
-  - Apoptosis can remove damaged cells. A cell that evades this signal can survive despite the damage.
+  - Apoptosis can remove damaged cells; evading it can let a cell survive.
 - [Limitless replicative potential]{color=#FF4000}
   - Telomeres shorten in many normal somatic cells; some cancers use telomerase or other mechanisms to maintain them.
 
@@ -831,14 +830,17 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @body
 
-- [Sustained angiogenesis]{color=#800080}
-  - Solid tumors can recruit new blood vessels; diffusion limits are approximate and depend on context.
-- [Tissue invasion and metastasis]{color=#B47804}
-  - Reduced adhesion can aid invasion. Some cells travel through blood or lymph, yet few form tumors at distant sites.
+{table-style=standard}
+| Hallmark | Why it fits |
+| --- | --- |
+| Sustained angiogenesis | Solid tumors can recruit new blood vessels. |
+| Tissue invasion and metastasis | Reduced adhesion can aid invasion; few traveling cells form distant tumors. |
+
+Does invasion alone prove distant spread?
 
 @speaker-notes
 
-In the classical model, a few millimeters is an approximate scale at which diffusion alone may limit growth, not a universal cutoff. Solid tumors can recruit new vessels. Reduced adhesion may help cells invade nearby tissue, but local invasion does not mean distant metastasis will occur.
+Answer: No. In the classical model, a few millimeters is an approximate scale at which diffusion alone may limit growth, not a universal cutoff. Solid tumors can recruit new vessels. Reduced adhesion may help cells invade nearby tissue, but local invasion does not mean distant metastasis will occur.
 
 === layout: one-panel
 
@@ -846,11 +848,10 @@ In the classical model, a few millimeters is an approximate scale at which diffu
 
 @body
 
-- Cancer can involve disrupted controls on cell growth and gene expression.
-- Treatment approaches in this lecture differ in their targets and cellular processes.
-- The classical model names six hallmarks. A newer framework also discusses altered metabolism, immune evasion, and phenotypic plasticity.
-- Checkpoint blockade can reduce inhibition of an already recognizing T cell; CARs can change what a T cell recognizes.
-- A claim about selectivity should be tied to the observations that support it; a model does not establish an unobserved mechanism.
+- Cancer can disrupt controls on cell growth and gene expression.
+- Treatments affect different processes. Some chemotherapy targets fast-growing cells; targeted drugs can block growth signals in some cancers.
+- Checkpoint blockade reduces a restraining signal; a CAR adds a receptor that changes what a T cell recognizes.
+- Healthy cells can share targets. Use observations to judge selectivity; models cannot establish unobserved causes or predict real treatment outcomes.
 
 @citation
 
@@ -862,11 +863,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Hanaha
 
 @body
 
-- Cell-cycle checkpoints and gene regulation help constrain cell growth.
-- Treatment approaches address different cellular targets and processes.
-- Cancer capabilities include the classical six and additional traits such as altered metabolism, immune evasion, and phenotypic plasticity.
-- Checkpoint blockade reduces inhibition; CAR T cells can change recognition. Neither guarantees a response.
-- Separate what an observation shows from what it leaves unresolved.
+- Cells regulate growth and division; cancer can disrupt these controls.
+- Treatments can affect fast-growing cells, block growth signals, or change T-cell recognition.
+- Healthy cells can share targets. Responses vary; observations leave some uncertainty about selectivity.
 
 === layout: theend
 

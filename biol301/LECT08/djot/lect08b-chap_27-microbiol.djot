@@ -14,7 +14,7 @@ color-theme: genetics
 
 @speaker-notes
 
-Prepare Google Slides.
+Prepare the Google Slides deck.
 
 === layout: bookend
 
@@ -22,7 +22,7 @@ Prepare Google Slides.
 
 @body
 
-- Distinguish bacteria from archaea and recognize common bacterial shapes and habitats
+- Distinguish bacteria from archaea, and recognize common bacterial shapes and habitats
 - Explain how cell-wall structure relates to Gram staining
 - Connect selected bacterial structures with their functions
 - Classify bacteria by energy and carbon sources, and describe basic genome organization
@@ -53,7 +53,7 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 @body
 
 - Bacteria and archaea occur in a wide range of habitats, including places too acidic, salty, cold, or hot for many other organisms
-- Prokaryotic cells are usually microscopic, yet they are abundant across Earth's habitats
+- Prokaryotic cells are usually microscopic, but they are abundant across Earth's habitats
 - Prokaryotic diversity is vast, and many species remain undescribed
 - Prokaryotes are divided into two domains\: bacteria and archaea
 
@@ -63,11 +63,11 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 
 @left
 
-- Bacterial diversity is vast, but the total number of bacterial species is uncertain
-- found in the ground, water, air, and inside animals
+- Bacteria are extremely diverse, and we do not know how many species there are
+- They live in soil, water, and air, and inside animals
   - smaller than eukaryotic cells
   - no membrane-bound nucleus; DNA occupies a nucleoid region
-- They have an astonishing genetic diversity
+- Their genetic diversity is vast
 
 @right
 
@@ -77,9 +77,9 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 
 @body
 
-- Most prokaryotes are unicellular, although some species form colonies
-- Most prokaryotic cells are 0.5&#8211;5 &#181;m, much smaller than the 10&#8211;100 &#181;m of many eukaryotic cells
-- Prokaryotic cells have a variety of shapes
+- Most prokaryotes are single cells, though some form colonies
+- Most prokaryotic cells are 0.5&#8211;5 &#181;m across. Many eukaryotic cells are 10&#8211;100 &#181;m across.
+- Prokaryotic cells come in many shapes
 
 === layout: big-image
 
@@ -89,7 +89,7 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 
 @caption
 
-What do the two equal intervals from 100 nm to 10 &micro;m mean for size on this logarithmic scale?
+The two intervals from 100 nm to 10 &micro;m look equal. What does each interval mean for cell size?
 
 @citation
 
@@ -97,7 +97,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Invite a quick reasoned answer. The two equal intervals are 100 nm to 1 micrometer and 1 micrometer to 10 micrometers. Each is a factor of 10, so the full span is 100 times larger.
+Ask students to explain their answer. The intervals are 100 nm to 1 micrometer and 1 micrometer to 10 micrometers. Each is a tenfold increase, so the full span is 100-fold.
 
 === layout: two-panels
 
@@ -105,7 +105,7 @@ Invite a quick reasoned answer. The two equal intervals are 100 nm to 1 micromet
 
 @left
 
-- Bacteria are classified by
+- Scientists classify bacteria by
   - shape
   - environment
   - staining
@@ -165,11 +165,11 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @left
 
-- The shape of bacteria falls into three broad categories
+- Bacterial shapes fall into three broad groups
   - *spherical* (cocci)
-  - *rod-shaped* (bacillus)
-    - rod-shaped cells can be oval, tapered, or curved
-  - *spirochetes* are long rod-shaped bacterial cells that twist about their long axis (Lyme disease)
+  - *rod-shaped* (bacilli)
+    - Rod-shaped cells can be oval, tapered, or curved.
+  - *spirochetes* are long, flexible cells that twist as they move. Some cause Lyme disease.
 
 @right
 
@@ -207,11 +207,11 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- A) Thermophile\: Microorganisms that thrive in high temperatures (above 45&#176;C)
-- B) Alkaliphile\: Microorganisms that thrive in high pH (above pH 8.5)
-- C) Acidophile\: Microorganisms that thrive in low pH (below pH 4.0)
-- D) Halophile\: Microorganisms that thrive in high salt concentrations
-- E) _Deinococcus radiodurans_\: a radiation-resistant bacterium
+- A) Thermophile\: thrives above 45&#176;C
+- B) Alkaliphile\: thrives above pH 8.5
+- C) Acidophile\: thrives below pH 4.0
+- D) Halophile\: thrives in high salt
+- E) _Deinococcus radiodurans_\: a bacterium known for radiation resistance
 
 => appear
 - [Answer\: E]{color=red}
@@ -222,12 +222,11 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- Prokaryotes that live in extreme environments
-  - Halophile &#8211; high salt
-    - thrive in salinities that dehydrate and kill other cells
-  - Thermophile &#8211; high temperature
-  - _Deinococcus radiodurans_ is known for radiation resistance
-- Useful in biochemistry, because their enzymes are much more durable than human enzymes
+- Some prokaryotes live in extreme environments
+  - Halophiles thrive in high salt concentrations that dehydrate many other cells.
+  - Thermophiles thrive at high temperatures.
+- _Deinococcus radiodurans_ is known for its resistance to radiation.
+- Some extremophile enzymes are useful in biochemistry because they remain active under conditions that damage many other enzymes.
 
 === layout: two-panels
 
@@ -235,8 +234,8 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @left
 
-- Historical mean salinity is about 25% in north Gunnison Bay and 12% in south Gilbert Bay.
-- Pink water can reflect pigments from halophiles and algae.
+- Mean salinity has historically been about 25% in north Gunnison Bay and 12% in south Gilbert Bay.
+- Pigments from halophiles and algae can make the water look pink.
 
 @right
 
@@ -336,9 +335,9 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @body
 
-- An important feature of nearly all prokaryotic cells is their cell wall
-  - which maintains cell shape, protects the cell, and prevents it from bursting in a hypotonic environment
-  - Eukaryote cell walls are made of cellulose or chitin
+- Nearly all prokaryotic cells have a cell wall.
+  - The wall helps maintain cell shape, protects the cell, and prevents it from bursting in a hypotonic environment.
+  - Plant cell walls contain cellulose; fungal cell walls contain chitin.
 
 === layout: two-panels
 
@@ -346,10 +345,9 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @left
 
-- *Bacterial* cell walls contain [*peptidoglycan*]{underline=true}
-  - a network of sugar polymers cross-linked by polypeptides
-  - Many antibiotics target peptidoglycan and damage bacterial cell walls
-- *Archaea* contain polysaccharides and proteins but *lack peptidoglycan*
+- *Bacterial* cell walls contain [*peptidoglycan*]{underline=true}, a network of sugar polymers cross-linked by short peptides.
+  - Many antibiotics target peptidoglycan and damage bacterial cell walls.
+- *Archaea* have cell walls made of other polysaccharides or proteins; they *lack peptidoglycan*.
 
 @right
 
@@ -361,10 +359,10 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @body
 
-- Scientists use the *Gram stain* to classify bacteria by cell wall composition
-- *Gram-positive* bacteria have simpler walls with a large amount of peptidoglycan
-- *Gram-negative* bacteria have less peptidoglycan and an outer membrane that can be toxic
-  - and they are more likely to be antibiotic resistant
+- The *Gram stain* separates bacteria by differences in cell-wall structure.
+- *Gram-positive* bacteria have a thick peptidoglycan layer.
+- *Gram-negative* bacteria have a thinner peptidoglycan layer and an outer membrane.
+  - The outer membrane can contain toxic molecules. It can also make some antibiotics less effective.
 
 === layout: one-panel
 
@@ -379,10 +377,10 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @left
 
-- [gram-positive bacteria]{color=#9933FF} retain a purple color from the gram stain
-  - [Staphylococcus aureus]{color=#9900FF} (staph infections) and [Streptococcus pneumoniae]{color=#9900FF} (strep infections) are both gram-positive
-- [gram-negative bacteria]{color=#FF3333} pick up a red dye, safranin, in the gram staining process
-  - [E. coli]{color=#FF3333} are gram-negative
+- [Gram-positive bacteria]{color=#9933FF} retain the purple stain.
+  - [Staphylococcus aureus]{color=#9900FF} (staph infections) and [Streptococcus pneumoniae]{color=#9900FF} (some cases of pneumonia) are Gram-positive.
+- [Gram-negative bacteria]{color=#FF3333} take up the red counterstain, safranin.
+  - [E. coli]{color=#FF3333} is Gram-negative.
 
 @right
 
@@ -413,7 +411,7 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 @top-left
 
 - _Actinomycetes_ decompose organic matter in soil.
-- _Mycoplasmas_ are tiny and wall-less, so Gram staining cannot classify them.
+- _Mycoplasmas_ lack a cell wall, so Gram staining does not classify them.
 
 @top-right
 
@@ -442,10 +440,10 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @right
 
-- _Bartonella henselae_ &#8211; cat-scratch disease; _Campylobacter_ &#8211; bloody diarrhea
-- _Enterobacter_ &#8211; pneumonia, UTI; _E. coli_ &#8211; UTI, traveler's diarrhea, neonatal meningitis
-- _Helicobacter_ &#8211; peptic ulcer, gastritis; _Salmonella_ &#8211; typhoid fever, enterocolitis
-- _Shigella_ &#8211; dysentery; _Vibrio_ &#8211; watery diarrhea
+- _Bartonella henselae_ can cause cat-scratch disease; _Campylobacter_ can cause bloody diarrhea.
+- _Enterobacter_ can cause pneumonia or UTIs; _E. coli_ can cause UTIs, traveler's diarrhea, or neonatal meningitis.
+- _Helicobacter_ can cause gastritis and peptic ulcers; _Salmonella_ can cause typhoid fever or enterocolitis.
+- _Shigella_ can cause dysentery; _Vibrio_ can cause watery diarrhea.
 
 === layout: section
 
@@ -457,9 +455,9 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @body
 
-- A polysaccharide or protein layer called a *capsule* covers many prokaryotes
-- Some prokaryotes have *fimbriae*, which allow them to stick to their substrate or other individuals in a colony
-- *Pili* (or *sex pili*) are longer than fimbriae and allow prokaryotes to exchange DNA
+- Many prokaryotes have a *capsule*, a covering made of polysaccharides or proteins.
+- Some prokaryotes have *fimbriae*, short structures that help them attach to surfaces or other cells in a colony.
+- *Pili* (or *sex pili*) are longer than fimbriae and help cells exchange DNA.
 
 === layout: two-panels
 
@@ -471,7 +469,7 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 - *Bacterial cell wall*; *bacterial capsule*; *tonsil cell*. Scale: *200 nm*.
 
-- A polysaccharide or protein layer called a capsule covers many prokaryotes
+- A capsule is a covering made of polysaccharides or proteins. Many prokaryotes have one.
 
 === layout: big-image
 
@@ -481,7 +479,7 @@ A Yellowstone hot spring shows a geothermal habitat where thermophiles may live.
 
 @caption
 
-Fimbriae help some prokaryotes attach to a substrate or to other cells in a colony. Scale bar: *200 nm*.
+Fimbriae help some prokaryotes attach to a surface or to other cells in a colony. Scale bar: *200 nm*.
 
 === layout: big-image
 
@@ -491,11 +489,11 @@ Fimbriae help some prokaryotes attach to a substrate or to other cells in a colo
 
 @caption
 
-The scale bar in this image is *1 &#181;m*. Compared with the previous image's *200 nm* bar, how many nanometers does this bar represent? Can apparent width on screen alone tell you the real size?
+This image's scale bar is *1 &#181;m*. How many nanometers is that? Compare it with the previous image's *200 nm* bar. Can screen width alone tell you an object's real size?
 
 @speaker-notes
 
-1 &#181;m is 1,000 nm, five times 200 nm. Screen width alone does not show real size; use the scale bar for a size reference.
+1 &#181;m is 1,000 nm, five times 200 nm. Screen width alone does not give real size; use the scale bar as a reference.
 
 === layout: two-panels
 
@@ -523,8 +521,8 @@ The scale bar in this image is *1 &#181;m*. Compared with the previous image's *
 
 @body
 
-- Most motile bacteria propel themselves by flagella that are structurally and functionally different from eukaryotic flagella
-- In a heterogeneous environment, many bacteria exhibit *taxis*, the ability to move toward or away from certain stimuli
+- Many motile bacteria move using flagella. Bacterial flagella differ in structure and function from eukaryotic flagella.
+- Many bacteria show *taxis*: movement toward or away from a stimulus.
 
 === layout: big-image
 
@@ -534,7 +532,7 @@ The scale bar in this image is *1 &#181;m*. Compared with the previous image's *
 
 @caption
 
-The filament connects through a hook to the basal motor, which crosses the cell envelope.
+The filament connects to a hook and then to a basal motor that crosses the cell envelope.
 
 === layout: one-panel
 
@@ -542,14 +540,14 @@ The filament connects through a hook to the basal motor, which crosses the cell 
 
 @body
 
-- Match each structure (A-C) to a function (1-3); write pairs on paper.
+- Match each structure (A-C) to a function (1-3). Write each pair on paper.
 - A. Short bristles (*fimbriae*)
 - B. A pilus connecting two cells (*sex pilus*)
 - C. A flagellum
 - 1. Movement
 - 2. Surface attachment
 - 3. DNA transfer to a neighboring cell
-- 60 seconds solo; 90 seconds compare; revise one match with evidence.
+- Work alone for 60 seconds, then compare with a partner for 90 seconds. Revise one match and give your evidence.
 
 @citation
 
@@ -557,7 +555,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to write individually, 90 seconds to compare with a partner, then ask them to revise one match. The individual commitment makes each student's initial evidence-based reasoning available for comparison. Ask students to point to the observation behind each match. Keep the answer for the adjacent feedback slide. The sample is a classification clue set, not a complete description of every bacterial cell.
+Give students 60 seconds to write individually, then 90 seconds to compare with a partner. Ask them to revise one match and point to the evidence for each choice. Keep the answer for the next slide. These structures are clues for classification, not a complete description of every bacterial cell.
 
 === layout: one-panel
 
@@ -565,14 +563,14 @@ Give students 60 seconds to write individually, 90 seconds to compare with a par
 
 @body
 
-- Surface attachment: *fimbriae*; the short appendages help cells stick to surfaces or other cells.
-- DNA transfer to a neighboring cell: *sex pilus*; the longer connection permits exchange between cells.
-- Movement: *flagellum*; bacterial flagella provide motility.
-- A cell may lack one or more of these structures; do not infer that every bacterium has all three.
+- *Fimbriae* help cells attach to surfaces or other cells.
+- A *sex pilus* connects cells and helps them exchange DNA.
+- A *flagellum* helps a bacterium move.
+- A cell may lack one or more of these structures. Do not assume every bacterium has all three.
 
 @speaker-notes
 
-Ask students to revise their written matches in a different color or with a brief correction note. Connect the evidence-to-function reasoning to the classification activity later in the lecture.
+Ask students to revise their matches in a different color or add a brief correction. Return to this structure-and-function reasoning in the classification activity later in the lecture.
 
 === layout: one-panel
 
@@ -580,9 +578,9 @@ Ask students to revise their written matches in a different color or with a brie
 
 @body
 
-- Prokaryotic cells generally have less internal compartmentalization than eukaryotic cells
-- They lack a membrane-bound nucleus; their DNA is located in a nucleoid region
-- Some prokaryotes have specialized internal membranes that perform metabolic functions
+- Prokaryotic cells generally have fewer internal compartments than eukaryotic cells.
+- They lack a membrane-bound nucleus. Their DNA lies in a region called the nucleoid.
+- Some prokaryotes have specialized internal membranes for metabolic processes.
   - Respiratory membranes support energy-yielding electron transport.
   - Photosynthetic membranes capture light energy.
 
@@ -627,11 +625,11 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- Prokaryotes can be categorized by how they obtain energy and carbon
-  - [*Phototrophs*]{color=red} obtain energy from light
-  - [*Chemotrophs*]{color=red} obtain energy from chemicals
-  - [*Autotrophs*]{color=red} require CO~2~ as a carbon source
-  - [*Heterotrophs*]{color=red} require an organic nutrient to make organic compounds
+- We can classify prokaryotes by two separate sources: energy and carbon.
+  - [*Phototrophs*]{color=red} get energy from light.
+  - [*Chemotrophs*]{color=red} get energy from chemicals.
+  - [*Autotrophs*]{color=red} use CO~2~ as their carbon source.
+  - [*Heterotrophs*]{color=red} use organic compounds as their carbon source.
 
 === layout: two-panels
 
@@ -639,12 +637,8 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @left
 
-- *Autotroph*
-  - (self-feeding) or _producer_
-  - uses carbon dioxide as its carbon source to make organic compounds
-- *Heterotroph*
-  - (other-feeding) or _consumer_
-  - uses organic compounds as its carbon source
+- An *autotroph* ("self-feeding"; a _producer_) uses carbon dioxide as its carbon source to make organic compounds.
+- A *heterotroph* ("other-feeding"; a _consumer_) uses organic compounds as its carbon source.
 
 @right
 
@@ -656,10 +650,8 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- *Chemotroph*
-  - obtains energy from chemical compounds by oxidation.
-- *Phototroph*
-  - obtains energy from light; some phototrophs do not fix carbon.
+- A *chemotroph* gets energy by oxidizing chemical compounds.
+- A *phototroph* gets energy from light. Some phototrophs do not fix carbon.
 
 === layout: one-panel
 
@@ -667,10 +659,8 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- *Lithotroph*
-  - uses an [inorganic]{color=#D99116} electron donor.
-- *Organotroph*
-  - uses an [organic]{color=red} electron donor, such as a sugar, protein, or fat.
+- A *lithotroph* uses an [inorganic]{color=#D99116} electron donor.
+- An *organotroph* uses an [organic]{color=red} electron donor, such as a sugar, protein, or fat.
 
 === layout: one-panel
 
@@ -696,7 +686,7 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @caption
 
-The table separates energy source, electron donor, and carbon source. For related terminology, see [Microbial metabolism](https://en.wikipedia.org/wiki/Microbial_metabolism).
+The table lists energy source, electron donor, and carbon source as separate features. Classify a microbe by answering two questions: Does it get energy from light or chemicals? Does it use CO~2~ or organic compounds as its carbon source? For related terminology, see [Microbial metabolism](https://en.wikipedia.org/wiki/Microbial_metabolism).
 
 === layout: multiple-choice
 
@@ -724,14 +714,14 @@ Where do heterotrophs obtain carbon?
 
 @body
 
-- The prokaryotic genome has less DNA than the eukaryotic genome
+- Most prokaryotes have less DNA than eukaryotes.
   - _E. coli_: about 4.6 million base pairs
   - S. cerevisiae (yeast)\: 12 million bp
   - C. elegans (tiny worm)\: 100 million bp
   - Human\: 3 billion bp
-- Most of the genome consists of a single [circular chromosome]{underline=true}
-  - The typical prokaryotic genome is a ring of DNA that is not surrounded by a membrane and that is located in a [nucleoid region]{underline=true}
-- Some species of bacteria also have smaller rings of DNA called [plasmids]{underline=true}
+- Most of the genome is in one [circular chromosome]{underline=true}.
+  - This ring of DNA is not surrounded by a membrane. It lies in the [nucleoid region]{underline=true}.
+- Some bacteria also have smaller rings of DNA called [plasmids]{underline=true}.
 
 === layout: big-image
 
@@ -741,7 +731,7 @@ Where do heterotrophs obtain carbon?
 
 @caption
 
-Selected viruses are compared by gene count and genome size. Viral genomes may be RNA or DNA; the influenza entry's eight are RNA segments. Viruses have no cellular organelles.
+This table compares selected viruses by gene count and genome size. Viral genomes may be RNA or DNA; the influenza entry's eight are RNA segments. Viruses have no cellular organelles.
 
 === layout: big-image
 
@@ -751,7 +741,7 @@ Selected viruses are compared by gene count and genome size. Viral genomes may b
 
 @caption
 
-Selected prokaryotes and eukaryotic organelles are compared by gene count and genome size. Mitochondria and chloroplasts are eukaryotic organelles with their own genomes, not prokaryotic cells.
+This table compares selected prokaryotes and eukaryotic organelles by gene count and genome size. Mitochondria and chloroplasts are eukaryotic organelles with their own genomes, not prokaryotic cells.
 
 === layout: one-panel
 
@@ -769,16 +759,16 @@ Selected prokaryotes and eukaryotic organelles are compared by gene count and ge
 
 @caption
 
-An electron micrograph shows a bacterial chromosome, plasmids, and a 1 &#181;m scale bar. The figure retains its Pearson credit.
+The electron micrograph shows a bacterial chromosome and plasmids. The scale bar is 1 &#181;m. The figure retains its Pearson credit.
 
 === layout: two-panels
 
 @left
 
-- This picture shows an _E. coli_ bacterium with its genomic DNA extruded onto an electron microscope slide.
-  - The _E. coli_ cell is about 1-2 microns long.
-  - Its circular genome is about 4.6 million base pairs, with a contour length of about 1.6 mm: roughly 1,000 times the cell's 1-2 micrometer length.
-- The mass in the center is what's left of the E. coli bacterium after lysis.
+- This image shows an _E. coli_ cell with its genomic DNA spread out on an electron microscope slide.
+  - The cell is about 1-2 micrometers long.
+  - Its circular genome has about 4.6 million base pairs and a contour length of about 1.6 mm. That is roughly 1,000 times the cell's length.
+- The mass in the center is what remains of the _E. coli_ cell after lysis.
 
 @right
 
@@ -832,9 +822,9 @@ An electron micrograph shows a bacterial chromosome, plasmids, and a 1 &#181;m s
 
 @right
 
-Over the past couple of years I've patiently explained that previously-unknown viruses are common; I discovered one by accident as an undergrad.
+For the past couple of years, I've patiently explained that previously unknown viruses are common. I discovered one by accident as an undergrad.
 
-I love media articles that say "scientists found half a million new species of viruses in <a sample of some common thing that has been sampled many times before but there are just too many different damn viruses out there>".
+I love media articles that say, "Scientists found half a million new species of viruses in <a sample of some common thing that has been sampled many times before but there are just too many different damn viruses out there>."
 
 === layout: section
 
@@ -848,7 +838,7 @@ I love media articles that say "scientists found half a million new species of v
 
 ![Two-column table lists bacterial names for a prompt asking students to find a non-organism entry](assets/lect08b-chap_27-microbiol/image_052.png)
 
-- Which entry names a disease rather than an organism?
+- Which entry names a disease, not an organism?
 
 === layout: two-panels
 
@@ -856,7 +846,7 @@ I love media articles that say "scientists found half a million new species of v
 
 @left
 
-- Compare selected bacteria by overall shape, cell size, genome size, environment, Gram stain, cellular features, pathogenicity, oxygen use, energy source, and carbon source.
+- Compare shape, cell and genome size, habitat, Gram stain, cell structures, pathogenicity, oxygen use, energy source, and carbon source.
 
 @right
 
@@ -864,7 +854,7 @@ I love media articles that say "scientists found half a million new species of v
 
 @speaker-notes
 
-Keep the disease feedback adjacent to the list prompt. Preserve the comparison criteria for the later bacterial classification task.
+Keep this feedback next to the list prompt. Use the same comparison criteria in the later bacterial classification task.
 
 === layout: one-panel
 
@@ -872,10 +862,13 @@ Keep the disease feedback adjacent to the list prompt. Preserve the comparison c
 
 @body
 
-- Source A: OpenStax says bacteria are used to make yogurt.
-- Source B: *Streptococcus thermophilus* and *Lactobacillus delbrueckii* subsp. *bulgaricus* together turn milk lactose into lactic acid.
-- On paper, choose which source supports a species-level metabolism claim and explain why the other does not (2 min).
-- Commit so a classmate can check your evidence; compare with a partner (2 min) or revise solo. Post to the class wall or keep it on paper.
+{table-style=comparison}
+| Source | Evidence |
+| --- | --- |
+| A: OpenStax | Bacteria are used to make yogurt. |
+| B: Review | Two named species work together to turn milk lactose into lactic acid. |
+
+Which source supports a species-level metabolism claim? Explain the limit of the other source (2 min). Record your choice. Compare for 2 min, then revise if needed. Post to the class wall or keep your work on paper.
 
 @citation
 
@@ -883,7 +876,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Sfakia
 
 @speaker-notes
 
-Source B supports the species-level metabolism claim because it names both bacteria and says they work together to turn lactose into lactic acid. The evidence is about the pair acting together; it does not establish that either species alone performs the whole conversion. Source A supports only the general claim that yogurt production uses bacteria: it names no species and gives no metabolism. If the class wall is unavailable, students write on paper, compare with a partner, or revise solo. No new online research is required. The Spring 2023 and Spring 2024 links in the full deck are optional archived examples. Full source URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
+Source B supports the species-level metabolism claim. It names both bacteria and describes their combined conversion of lactose to lactic acid; it does not show either species acts alone. Source A supports only the general claim that bacteria are used to make yogurt. It names no species or metabolism. If the class wall is unavailable, students can work on paper. No online search is needed. The Spring 2023 and 2024 links are optional archived examples. Full source URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
 
 === layout: one-panel
 
@@ -891,10 +884,11 @@ Source B supports the species-level metabolism claim because it names both bacte
 
 @body
 
-- Claim: Yogurt production uses bacteria.
-- Support: OpenStax says yogurt is among foods made with bacteria.
-- Limit: This passage names no yogurt bacterium and supports no species-level metabolism claim.
-- By contrast, the supplied review names *S. thermophilus* and *L. delbrueckii* subsp. *bulgaricus* and attributes lactose-to-lactic-acid conversion to them together, not to either species alone.
+{table-style=comparison}
+| Source | Supports | Limit |
+| --- | --- | --- |
+| OpenStax | Bacteria are used to make yogurt. | Names no species or metabolism. |
+| Review | *S. thermophilus* and *L. delbrueckii* subsp. *bulgaricus* convert lactose to lactic acid as a pair. | Does not show either species acts alone. |
 
 @citation
 
@@ -902,7 +896,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Sfakia
 
 @speaker-notes
 
-Use this as a worked example of matching claim scope to source scope. OpenStax section 22.5 supports the general food-production claim but names no yogurt bacterium. The review supports a paired metabolism claim because it names both species and describes their combined action; it does not show either species alone performs that conversion. Students should keep their committed claim and source in view and revise if the source does not support the claim at that level. Full source URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
+Match each claim's scope to its source. OpenStax supports a general food-production claim but names no yogurt bacterium. The review supports a claim about the pair's metabolism, not either species alone. Ask students to revise claims that exceed their source. Full source URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
 
 === layout: one-panel
 
@@ -924,9 +918,15 @@ Use this as a worked example of matching claim scope to source scope. OpenStax s
 
 @body
 
-- Distinguish between the cell walls of gram-positive and gram-negative bacteria
-- State the function of the following features\: capsule, fimbriae, sex pilus, nucleoid, and plasmid
-- Classify bacteria using shape, environment, staining, cellular structure, energy source, carbon source, and genetic features
+Choose one feature and classify an example from the lecture, aloud or in writing. State the feature and your evidence.
+
+- Gram-positive or Gram-negative cell wall
+- Capsule, fimbria, sex pilus, nucleoid, or plasmid
+- Shape, habitat, stain, structure, energy, carbon, or genetic feature
+
+@speaker-notes
+
+Feedback cue: name the example and the feature used to classify it, then point to the supporting observation or function from lecture. Accept any accurate example discussed in class.
 
 === layout: one-panel
 
@@ -934,7 +934,7 @@ Use this as a worked example of matching claim scope to source scope. OpenStax s
 
 @body
 
-- Extra Material\:
+- Extra material:
   - [https\://www.khanacademy.org/v/bacteria](https://www.khanacademy.org/v/bacteria)
 
 === layout: bookend
@@ -943,10 +943,10 @@ Use this as a worked example of matching claim scope to source scope. OpenStax s
 
 @body
 
-- Bacteria and archaea are widespread, diverse prokaryotes with varied shapes, habitats, and metabolisms.
-- Gram staining reflects differences in bacterial cell-wall structure.
-- Cell structures provide evidence about functions such as protection, attachment, DNA exchange, and movement.
-- Classification combines several features; no single feature describes all bacteria.
+- Bacteria and archaea are widespread and diverse in shape, habitat, and metabolism.
+- Gram staining reveals differences in bacterial cell walls.
+- Cell structures protect, attach, transfer DNA, or move.
+- Several features are needed to classify bacteria.
 
 === layout: theend
 

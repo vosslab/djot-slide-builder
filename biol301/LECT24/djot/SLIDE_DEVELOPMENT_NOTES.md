@@ -19,7 +19,7 @@ key.
 
 No close Biology Problems question matches this operon focus; no BPQ item is adapted. The legacy
 figures were checked against
-[lect24b-prok_gene_expression.pdf](../../old/Current-Unit_3-Spring_2024/lect24b-prok_gene_expression.pdf).
+`../../old/Current-Unit_3-Spring_2024/lect24b-prok_gene_expression.pdf`.
 Recovered single-figure SVGs map to PDF pages 8, 9, 18, 19, 39, 40, 54, and 59; the active _trp_ and
 CAP activation crops preserve labels and leaders from pages 53 and 58. Existing visible Pearson
 credits remain. The legacy figures' exact source edition and reuse license are unverified, so no new
@@ -69,7 +69,7 @@ copied. The standalone transfer task and key are in
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md).
 
 Recovered figures come from
-[lect24c-euk_gene_expression_1.pdf](../../old/Current-Unit_3-Spring_2024/lect24c-euk_gene_expression_1.pdf):
+`../../old/Current-Unit_3-Spring_2024/lect24c-euk_gene_expression_1.pdf`:
 physical pages 3-5, 13, 25-27, 37-40, 45-49, 55-56, and 60-64. The page 38-40 crops retain their
 printed Pearson credits; complete page 38 and 39 crops preserve outcome labels, and page 40 includes
 a thin remnant of the source-page gradient at the outer edges. Page 37 has no visible source credit,
@@ -97,13 +97,13 @@ the order of enhancer elements and leads into the simplified matching model on s
 the image's printed Pearson credit. Slide 60 replaces a cartoon that said introns are always discarded
 with OpenStax Figure 16.12, extracted from
 `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member
-`word/media/rId28.so` (JPEG, 800 × 760; SHA-256
+`word/media/rId28.so` (JPEG, 800 x 760; SHA-256
 `2dfb02c27dd8c52d57ae124034ab3e0275c94024567369993e5227bad155cc4d`), matching
 `_temp/biol301_refresh/book-contact/figure_index.tsv`. The slide asks students to compare exon
 skipping in the top pair and intron retention in the bottom pair, connecting alternative splicing to
 Lecture 20C's RNA-processing sequence. It does not ask students to memorize the five modes or infer
-protein products. Visible credit: “OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at
-openstax.org.”
+protein products. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at
+openstax.org."
 
 ## Teaching sources and scope
 

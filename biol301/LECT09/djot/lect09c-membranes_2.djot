@@ -18,10 +18,16 @@ color-theme: genetics
 
 @body
 
-- Predict how a concentration gradient affects passive transport across a membrane.
-- Explain how osmosis and tonicity predict the direction of water movement.
-- Compare facilitated diffusion, active transport, and vesicle-mediated transport.
-- Trace how a proton gradient can drive sucrose uptake by cotransport.
+- Predict how gradients affect passive membrane transport.
+- Use osmosis and tonicity to predict water movement.
+- Compare facilitated diffusion, active transport, and vesicle transport.
+- Trace proton-gradient-driven sucrose cotransport.
+
+Sketch an arrow for a molecule moving down its concentration gradient. Does the cell supply energy?
+
+@speaker-notes
+
+Expected: net movement is from higher to lower concentration; passive transport does not require energy supplied by the cell.
 
 @citation
 
@@ -39,8 +45,8 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @left
 
-- Membranes have distinct inside and outside faces
-- The uneven distribution of proteins, lipids, and carbohydrates in the plasma membrane is built by the ER and Golgi.
+- Membranes have distinct inner and outer faces.
+- The ER and Golgi help establish the uneven distribution of proteins, lipids, and carbohydrates in the plasma membrane.
 
 @right
 
@@ -72,9 +78,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus
 
 @body
 
-- Hydrophobic (nonpolar) molecules, such as hydrocarbons, can dissolve in the lipid bilayer and pass through the membrane rapidly
-  - Many hormones are hydrophobic steroids that pass directly through the membrane
-- Polar molecules, such as sugars, do not cross the membrane easily
+- Hydrophobic (nonpolar) molecules, such as hydrocarbons, dissolve in the lipid bilayer and cross it readily.
+  - Many steroid hormones are hydrophobic and pass directly through the membrane.
+- Polar molecules, such as sugars, do not cross the lipid bilayer easily.
 
 === layout: one-panel
 
@@ -90,8 +96,14 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus
 
 @body
 
-- *Diffusion* is the tendency for molecules to spread out evenly into the available space
-- During diffusion of a population of molecules, the random movement of individual molecules can lead to a collective migration in a single direction.
+- *Diffusion* is the net spread of molecules through the space available to them.
+- Individual molecules move randomly, but together they move from where they are more concentrated to where they are less concentrated.
+
+Sketch two regions with unequal concentration. Draw the direction of net diffusion.
+
+@speaker-notes
+
+Expected: molecules still move randomly in both directions, but net movement is from higher to lower concentration.
 
 === layout: one-panel
 
@@ -114,8 +126,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @right
 
-- The membrane is a [semipermeable]{underline=true} barrier that allows nutrients to enter the cell and waste products to exit it
-- Movement across the membrane can be either [passive]{underline=true} or [active]{underline=true}
+- The [semipermeable]{underline=true} membrane lets some substances cross but blocks others. Nutrients can enter, and wastes can leave.
+- Movement across the membrane can be [passive]{underline=true} or [active]{underline=true}.
 
 === layout: one-panel
 
@@ -124,9 +136,18 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 @body
 
 - A [*concentration gradient*]{color=red} is a difference in the concentration of a substance between two areas.
-- Substances readily diffuse down their [*concentration gradient.*]{color=red}
-  - No work must be done to move substances down the concentration gradient
-- The diffusion of a substance across a biological membrane is [*passive transport*]{color=green} because it requires no energy from the cell to make it happen
+- Net diffusion is down the gradient, from higher to lower concentration.
+- Diffusion across a membrane is [*passive transport*]{color=green}; the cell supplies no energy for it.
+
+{table-style=standard}
+| Gradient | Net diffusion |
+| --- | --- |
+| Unequal concentrations | Higher to lower |
+| Equal concentrations | No net movement; molecules still move |
+
+@speaker-notes
+
+Ask what changes at equal concentrations. Net diffusion stops, but molecules continue moving randomly in both directions.
 
 === layout: one-panel
 
@@ -134,6 +155,10 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 @body
 
 ![Two solutes diffuse independently across a permeable barrier until each reaches equilibrium.](assets/lect09c-membranes_2/refreshed/legacy-two-solute-diffusion.svg)
+
+@speaker-notes
+
+Ask students to trace each solute separately. Which way is its net movement before equilibrium, and what changes when the concentrations become equal?
 
 === layout: section
 
@@ -145,8 +170,14 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @body
 
-- *Osmosis* is the diffusion of water across a selectively permeable membrane
-- Water diffuses across a membrane from the region of lower [solute]{color=red} concentration to the region of higher [solute]{color=red} concentration
+- *Osmosis* is water diffusion across a selectively permeable membrane.
+- Water moves toward the higher [solute]{color=red} concentration.
+
+Sketch a cell in solutions with lower and higher solute concentrations. Add water arrows and predict cell volume.
+
+@speaker-notes
+
+Expected: water moves toward the higher solute concentration. The cell gains water in the lower-solute solution and loses water in the higher-solute solution.
 
 === layout: stacked-panels
 
@@ -195,12 +226,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- *Isotonic* solution\:
-  - Solute concentration is the same as that inside the cell; no net water movement across the plasma membrane
-- *Hypertonic* solution\:
-  - Solute concentration is greater than that inside the cell; cell loses water
-- *Hypotonic* solution\:
-  - Solute concentration is less than that inside the cell; cell gains water
+- An *isotonic* solution has the same solute concentration as the cell. There is no net water movement across the plasma membrane.
+- A *hypertonic* solution has a higher solute concentration than the cell. The cell loses water.
+- A *hypotonic* solution has a lower solute concentration than the cell. The cell gains water.
 
 === layout: two-panels
 
@@ -230,8 +258,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @left
 
-- Jennifer Strange, a 28-year-old mother of three, died of acute water intoxication on January 12, 2007
-- Jennifer Strange drank nearly 2 gallons (7.6 liters) of water in an attempt to win a Nintendo Wii.
+- Jennifer Strange, a 28-year-old mother of three, died of acute water intoxication on January 12, 2007.
+- She had drunk nearly 2 gallons (7.6 liters) of water while trying to win a Nintendo Wii.
 
 @right
 
@@ -247,10 +275,10 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @right
 
-- The KDND radio station held an on-air contest entitled "_Hold Your Wee for a Wii_"
-  - contestants were asked to drink as much water as they could without urinating.
-  - The DJs were made aware of the dangers, but did not inform the contestants.
-  - KDND had to pay \$16,577,118 in damages to Strange's family
+- KDND radio held an on-air contest called "_Hold Your Wee for a Wii_."
+  - Contestants were asked to drink as much water as they could without urinating.
+  - The DJs knew about the dangers but did not warn the contestants.
+  - KDND had to pay \$16,577,118 in damages to Strange's family.
 
 === layout: two-panels
 
@@ -258,10 +286,10 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @left
 
-- Overhydration can dilute blood sodium (hyponatremia).
-- Water then enters cells by osmosis.
+- Drinking too much water can dilute the sodium in the blood, causing hyponatremia.
+- Water then moves into cells by osmosis.
 - Swelling in the brain can cause headache or confusion.
-- During exercise, kidneys may not keep up with rapid water intake.
+- During exercise, the kidneys may not remove water as quickly as a person drinks it.
 
 @right
 
@@ -277,8 +305,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @right
 
-- *Cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.01 M fructose
+- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.01 M fructose
 
 Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
 
@@ -294,8 +322,8 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 @right
 
-- *Cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.08 M fructose
+- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.08 M fructose
 
 Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
 
@@ -311,8 +339,8 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 @right
 
-- *Cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside*: 0.01 M sucrose, 0.01 M glucose, 0.02 M CaCl~2~
+- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
+- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.02 M CaCl~2~
 
 Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissociates, is the outside solution isotonic, hypotonic, or hypertonic?
 
@@ -331,37 +359,44 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Image: NIH; scale-bar data: Matt Russe
 
 @bottom
 
-- The protist _Paramecium,_ which is hypertonic to its pond water environment, has a contractile vacuole that acts as a pump
+- The protist _Paramecium_ is hypertonic to its pond water. Its contractile vacuole pumps excess water out of the cell.
 
 === layout: one-panel
 
-# *Osmolality*
+# *Osmolarity and Osmolality*
 
 @body
 
-- Different from molarity, [two solutions can have the same molarity but different]{underline=true} [_osmolalities_]{underline=true}[.]{underline=true}
-- If osmolality is defined as\:
-  - (OsM) = # particles per mole x # moles per liter
-- then the osmolality of 1&#160;M glucose would be\:
-  - ???
-- and the osmolality of 1&#160;M NaCl would be\:
-  - ???
-- The osmolality of body fluids is around 300&#160;mOsm.
+- Predict the osmolarity of each solution. Use molarity x particles per formula unit.
+
+{table-style=standard table-group=osmolarity-example}
+| Solution | Molarity (mol/L) | Particles per formula unit | Your prediction (osmoles/L) |
+| --- | --- | --- | --- |
+| 1&#160;M glucose | 1 | 1 |  |
+| 1&#160;M NaCl | 1 | 2 |  |
+
+- Body-fluid osmolarity is approximately 300&#160;mOsm/L.
 
 === layout: one-panel
 
-# *Osmolality*
+# *Osmolarity and Osmolality*
 
 @body
 
-- Different from molarity, [two solutions can have the same molarity but different]{underline=true} [_osmolalities_]{underline=true}[.]{underline=true}
-- If osmolality is defined as\:
-  - (OsM) = # particles per mole x # moles per liter
-- then the osmolality of 1&#160;M glucose would be\:
-  - OsM of 1&#160;M glucose = 1&#160;particle/mole x 1&#160;mole/Liter = [1&#160;OsM]{underline=true}
-- and the osmolality of 1&#160;M NaCl would be\:
-  - OsM of 1&#160;M NaCl = 2&#160;particles/mole x 1&#160;mole/Liter = [2&#160;OsM]{underline=true}
-- The osmolality of body fluids is around 300&#160;mOsm.
+- Osmolarity = molarity x particles per formula unit.
+
+{table-style=standard table-group=osmolarity-example}
+| Solution | Molarity (mol/L) | Particles per formula unit | Osmolarity (osmoles/L) |
+| --- | --- | --- | --- |
+| 1&#160;M glucose | 1 | 1 | [1]{underline=true} |
+| 1&#160;M NaCl | 1 | 2 | [2]{underline=true} |
+
+- The NaCl value assumes complete dissociation; real solutions are not perfectly ideal.
+- Body-fluid osmolarity is approximately 300&#160;mOsm/L.
+
+@speaker-notes
+
+Osmolarity is the number of osmoles per liter of solution. Osmolality is the number of osmoles per kilogram of solvent. These definitions follow NLM MeSH, "Osmolar Concentration." The 1&#160;M NaCl value is an ideal estimate because NaCl does not behave as a perfectly ideal solution at this concentration.
 
 === layout: section
 
@@ -373,12 +408,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Image: NIH; scale-bar data: Matt Russe
 
 @body
 
-- Osmosis is a process in which solvent molecules flow through a semipermeable membrane.
-- This membrane allows the passage of the solvent, but not the solutes.
-- Water flows\:
-  - from the region of low solute concentration (hypotonic)
-  - to high solute concentration (hypertonic).
-- Osmosis depends on the concentrations of the solutes, but not the identity of the solutes.
+- In osmosis, water crosses a semipermeable membrane that blocks the solutes.
+- Net water movement is\:
+  - from the side with lower solute concentration (hypotonic)
+  - toward the side with higher solute concentration (hypertonic).
+- For solutes that cannot cross the membrane, water movement depends on their concentration, not their identity.
 
 === layout: two-panels
 
@@ -438,11 +472,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @body
 
-- In *facilitated diffusion*, transport proteins speed the passive movement of molecules across the plasma membrane
-- Channel proteins provide corridors that allow a specific molecule or ion to cross the membrane
-- Channel proteins include
-  - Aquaporins, for facilitated diffusion of water
-  - *Ion channels* that open or close in response to a stimulus (*gated channels*)
+- In *facilitated diffusion*, transport proteins help molecules cross the plasma membrane by passive transport.
+- Channel proteins form pathways for particular molecules or ions.
+- Channel proteins include:
+  - aquaporins, which help water cross the membrane
+  - *ion channels*, which open or close in response to a stimulus (*gated channels*)
 
 === layout: one-panel
 
@@ -490,9 +524,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-- [Facilitated diffusion]{underline=true} is still [passive]{underline=true} because the solute moves down its concentration gradient
-- Some transport proteins, however, can move solutes against their concentration gradients
-  - This is called Active transport
+- [Facilitated diffusion]{underline=true} is [passive]{underline=true}: the solute moves down its concentration gradient.
+- Other transport proteins move solutes against their concentration gradients.
+  - This is called active transport.
 
 === layout: one-panel
 
@@ -512,17 +546,17 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-- *Active transport* moves substances against their concentration gradient
-- Active transport requires energy, usually in the form of ATP
-- Active transport is performed by specific proteins embedded in the membranes
+- *Active transport* moves substances against their concentration gradients.
+- It requires energy, usually from ATP.
+- Specific membrane proteins carry out active transport.
 
 === layout: one-panel
 
 
 @body
 
-- Active transport allows cells to maintain concentration gradients that differ from their surroundings
-- The *sodium-potassium pump* is one type of active transport system
+- Active transport lets cells maintain concentration gradients that differ from their surroundings.
+- The *sodium-potassium pump* is one example.
 
 === layout: one-panel
 
@@ -610,18 +644,18 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-- Two combined forces, collectively called the *electrochemical gradient*, drive the diffusion of ions across a membrane\:
-  - A chemical force (the ion's concentration gradient)
-  - An electrical force (the effect of the membrane potential on the ion's movement)
+- Two forces make up an ion's *electrochemical gradient* and drive its movement across a membrane:
+  - the chemical force from its concentration gradient
+  - the electrical force from the membrane potential
 
 === layout: one-panel
 
 
 @body
 
-- An *electrogenic pump* is a transport protein that generates voltage across a membrane
-- The sodium-potassium pump is the major electrogenic pump of animal cells
-- The main electrogenic pump of plants, fungi, and bacteria is a *proton pump*
+- An *electrogenic pump* is a transport protein that creates a voltage across a membrane.
+- The sodium-potassium pump is the main electrogenic pump in animal cells.
+- Plants, fungi, and bacteria mainly use a *proton pump*.
 
 === layout: one-panel
 
@@ -649,7 +683,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). A
 
 @speaker-notes
 
-Ask students to predict which side has the lower pH and commit to an answer before discussion. The proton pump moves H^+^ from the cytoplasm to the extracellular fluid, so the extracellular fluid has the higher H^+^ concentration and lower pH.
+Ask students to choose a side and commit before they discuss. The pump moves H^+^ from the cytoplasm to the extracellular fluid. That raises the H^+^ concentration outside, so the extracellular fluid has the lower pH.
 
 === layout: one-panel
 
@@ -659,9 +693,9 @@ Ask students to predict which side has the lower pH and commit to an answer befo
 
 - In a dilute aqueous solution at 25&#176;C, the water ion product is constant:
   - \[H^+^\]\[OH^&#8211;^\] = 10^&#8211;14^ M^2^
-- The *pH* of a solution is the negative base-10 logarithm of its H^+^ concentration in mol/L.
-- For a neutral dilute aqueous solution at 25&#176;C, \[H^+^\] = 10^&#8211;7^ M, so pH = &#8211;log~10~(10^&#8211;7^) = 7.
-- The proton pump moves H^+^ from the cytoplasm to the extracellular fluid, making extracellular \[H^+^\] higher and its pH lower.
+- *pH* = &#8211;log~10~\[H^+^\], where \[H^+^\] is in mol/L.
+- At 25&#176;C, a neutral dilute solution has \[H^+^\] = 10^&#8211;7^ M and pH = 7.
+- The pump raises extracellular \[H^+^\], so extracellular pH is lower.
 
 === layout: one-panel
 
@@ -669,8 +703,8 @@ Ask students to predict which side has the lower pH and commit to an answer befo
 
 @body
 
-- *Cotransport* occurs when active transport of a solute indirectly drives transport of another solute
-- Plants commonly use the gradient of hydrogen ions generated by proton pumps to drive active transport of nutrients into the cell
+- In *cotransport*, active transport of one solute indirectly drives transport of another.
+- Plants often use the H^+^ gradient made by proton pumps to move nutrients into the cell.
 
 === layout: one-panel
 
@@ -700,13 +734,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). A
 
 @left
 
-An ATP-powered proton pump moves H^+^ out of a plant cell, creating a higher H^+^ concentration outside. A sucrose-H^+^ cotransporter brings both substrates back into the cell.
-
-Which substrate moves down its own concentration gradient? Which moves against its gradient, and what supplies the driving force?
+An ATP-powered pump moves H^+^ out of a plant cell. The H^+^/sucrose cotransporter brings both back in.
 
 @right
 
-Commit on paper before hearing a partner's answer: draw and label both substrate arrows, mark each as down or against its gradient, and name the driving force (45 seconds). Compare explanations with a partner (60 seconds), then revise or defend your answer (15 seconds).
+Draw and label both arrows. Mark down or against each gradient; name the driving force (45 s). Compare (60 s), then revise or defend (15 s).
 
 @citation
 
@@ -714,27 +746,25 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask students to separate the ATP-powered pump from the cotransporter. The H^+^ gradient supplies the immediate driving force for sucrose movement; the cotransporter itself does not split ATP.
+Have students distinguish the ATP-powered pump from the cotransporter. The H^+^ gradient directly drives sucrose movement; the cotransporter itself does not split ATP.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# How The H+ Gradient Drives Sucrose Uptake
+# How Sucrose Enters the Cell
 
-@left
+@body
 
-- H^+^ enters down its gradient; sucrose enters against its gradient.
-- H^+^ movement down its gradient drives sucrose uptake.
-- Unlike O~2~ in 09B, sucrose needs a transporter and a gradient.
+{table-style=standard}
+| Protein | What moves? |
+| --- | --- |
+| Pump | ATP moves H^+^ out of the cell. |
+| Cotransporter | H^+^ moves downhill; sucrose moves uphill into the cell. |
 
-@right
-
-The proton pump hydrolyzes ATP to build the gradient. The cotransporter does not hydrolyze ATP directly; H^+^ moving down that gradient indirectly drives sucrose movement.
-
-An intact transporter cannot maintain this uptake by itself once its driving gradient is gone.
+Predict whether sucrose can keep moving uphill if the H^+^ gradient dissipates. Which protein uses ATP directly?
 
 @speaker-notes
 
-Return to students' arrows. Distinguish primary active transport (the ATP-powered pump) from secondary active transport (sucrose cotransport powered by the H^+^ gradient). Invite students to revise one phrase if their first answer treated the transporter as an ATPase.
+The pump uses ATP directly (primary active transport) to move H^+^ out. H^+^ then moves down its gradient through the cotransporter and drives sucrose against its gradient (secondary active transport). If the H^+^ gradient dissipates, sucrose uptake cannot continue uphill. The cotransporter does not hydrolyze ATP directly; it depends on the gradient maintained by the pump. Ask students to revise any answer that calls the cotransporter an ATPase.
 
 === layout: section
 
@@ -762,9 +792,9 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 @left
 
-- Active transport can move atoms, ions, or molecules into or out of the cell
-- in [*endocytosis*]{color=red underline=true}, extracellular molecules and particles are taken into the cell via vesicle formation
-- [*exocytosis*]{color=#000080 underline=true} is used to remove secretory products or waste products from the cell
+- Cells move substances into or out of the cell in different ways.
+- In [*endocytosis*]{color=red underline=true}, the plasma membrane forms a vesicle around material outside the cell and brings it in.
+- In [*exocytosis*]{color=#000080 underline=true}, a vesicle fuses with the plasma membrane and releases its contents outside.
 
 @top-right
 
@@ -784,9 +814,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Both figures: modification of work by 
 
 @body
 
-- Small molecules and water enter or leave the cell through the lipid bilayer or by transport proteins
-- Large molecules, such as polysaccharides and proteins, cross the membrane in bulk via vesicles
-- Bulk transport requires energy
+- Small molecules and water cross through the lipid bilayer or with help from transport proteins.
+- Large molecules, such as polysaccharides and proteins, move in bulk inside vesicles.
+- Bulk transport requires energy.
 
 === layout: one-panel
 
@@ -794,8 +824,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Both figures: modification of work by 
 
 @body
 
-- In *exocytosis*, transport vesicles migrate to the membrane, fuse with it, and release their contents
-- Many secretory cells use exocytosis to export their products
+- In *exocytosis*, a transport vesicle moves to the membrane, fuses with it, and releases its contents outside the cell.
+- Many secretory cells use exocytosis to release their products.
 
 === layout: one-panel
 
@@ -815,9 +845,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @body
 
-- In *endocytosis*, the cell takes in macromolecules by forming vesicles from the plasma membrane
-- Endocytosis is a reversal of exocytosis, involving different proteins
-- There are three types of endocytosis\:
+- In *endocytosis*, the plasma membrane folds inward to bring material into the cell in a vesicle.
+- Endocytosis and exocytosis move material in opposite directions and use different proteins.
+- The three types of endocytosis are:
   - [Phagocytosis]{underline=true} ("cellular eating")
   - [Pinocytosis]{underline=true} ("cellular drinking")
   - [Receptor-mediated endocytosis]{underline=true}
@@ -827,8 +857,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @body
 
-- In *phagocytosis* a cell engulfs a particle in a vacuole
-- The vacuole fuses with a lysosome to digest the particle
+- In *phagocytosis*, a cell engulfs a particle in a vesicle.
+- The vesicle fuses with a lysosome, where the particle is digested.
 
 === layout: one-panel
 
@@ -847,8 +877,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @body
 
-- In *receptor-mediated endocytosis*, binding of ligands to receptors triggers vesicle formation
-- A *ligand* is any molecule that binds specifically to a receptor site of another molecule
+- In *receptor-mediated endocytosis*, ligands bind to receptors and trigger vesicle formation.
+- A *ligand* is a molecule that binds specifically to a receptor on another molecule.
 
 === layout: one-panel
 
@@ -908,12 +938,12 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus
 
 @question
 
-Which of the following molecules will diffuse most quickly across a lipid bilayer membrane?
+Which molecule will diffuse most quickly through the lipid bilayer?
 
-- A. H~2~O &#8211; polar, O more electronegative than H
+- A. H~2~O &#8211; polar; oxygen attracts electrons more strongly than hydrogen
 - [B. O]{color=#B47804}[~2~]{color=#B47804} [&#8211; non-polar, atoms share electrons equally]{color=#B47804}
 - C. H~2~PO~4~^&#8211;^ &#8211;&#160;negatively charged ion
-- D. glucose &#8211;&#160;sugars have lots of OH polar groups
+- D. glucose &#8211;&#160;sugars have many polar OH groups
 - E. Na^+^ &#8211;&#160;positively charged ion
 
 @answer
@@ -965,14 +995,16 @@ Both phagocytosis and pinocytosis require energy. In class, explain that phagocy
 
 @body
 
-- Lipid bilayers are selectively permeable; diffusion moves substances down concentration gradients, and aquaporins facilitate water diffusion.
-- Osmosis, tonicity, and osmolality help predict water movement and cell-volume change.
-- Channels and carriers facilitate transport. Pumps use energy to maintain gradients; cotransport can use those gradients indirectly.
-- Vesicles move larger cargo into and out of cells. Membrane fluidity also depends on temperature and membrane composition, as reviewed in the membrane-structure material.
+- Bilayers are selective; diffusion moves substances down gradients.
+- Osmosis, tonicity, osmolality, and aquaporins explain water movement and cell volume.
+- Channels, carriers, pumps, and cotransport move solutes across membranes.
+- Vesicles move bulk cargo; fluidity depends on temperature and membrane composition.
+
+Sketch two charged-tracer routes. Mark which crosses a plasma membrane.
 
 @speaker-notes
 
-During the ordinary summary, invite a 1-minute choice: sketch or describe a charged tracer entering a cell through a suitable membrane protein versus slipping between two cells where a tight junction has failed. Mark which route crosses a plasma membrane and give a reason. Teacher feedback: "The protein route crosses the plasma membrane through a membrane protein; the failed-junction route passes between cells without crossing a plasma membrane. Intact tight junctions restrict paracellular movement to varying degrees; they do not block every solute in every tissue." This connects 07D's tracer-leak evidence to 09B's bilayer-permeability contrast and 09C's protein-mediated transport.
+Allow one minute. Feedback: the protein route crosses a plasma membrane through a membrane protein. The failed-junction route passes between cells without crossing a plasma membrane. Intact tight junctions restrict paracellular movement to varying degrees; they do not block every solute in every tissue. Connect this to 07D's tracer-leak evidence and 09B/09C transport.
 
 === layout: theend
 

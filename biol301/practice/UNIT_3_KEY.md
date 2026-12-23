@@ -1,80 +1,78 @@
 # BIOL 301 Unit 3 worked key
 
-Use the worked reasoning to review each case after an individual commitment and partner discussion
-or solo revision. Focus feedback on evidence, the named misconception, and the limits of each
-conclusion.
+Use these examples after students have answered and compared their reasoning, alone or with a
+partner. Keep feedback focused on the evidence, the likely misunderstanding, and what each answer
+can support.
 
 ## 17B - Does more DNA mean more genes?
 
-### Worked sample response
+### Worked answer
 
-Norway spruce has much more DNA than soybean (19,600 vs. 1,115 Mbp) but fewer listed genes (28,354
-vs. 46,430), so this pair shows that more DNA does not always mean more listed genes. The table
-reports DNA amount and listed gene count, but it does not explain the difference or measure
-organismal complexity.
+Norway spruce has much more DNA than soybean (19,600 vs. 1,115 Mbp), but fewer listed genes (28,354
+vs. 46,430). So more DNA does not always mean more listed genes. The table gives DNA amount and gene
+count; it does not explain the difference or measure organismal complexity.
 
-The reverse contrast also works. Soybean has far more DNA than yeast (1,115 vs. 12 Mbp) and more
-listed genes (46,430 vs. 6,294), but this pair alone cannot establish a general rule or causal link.
+Another useful comparison is soybean and yeast. Soybean has more DNA (1,115 vs. 12 Mbp) and more
+listed genes (46,430 vs. 6,294). One pair cannot establish a general rule or explain why the counts
+differ.
 
 ### Likely error
 
-"Norway spruce is more complex because it has the most DNA." The table measures DNA amount and
-listed genes, not a defined measure of organismal complexity. Another error is to conclude that one
-example proves all large genomes have fewer genes.
+"Norway spruce is more complex because it has the most DNA." The table gives DNA amount and gene
+count, not a measure of organismal complexity. One example also cannot show that every large genome
+has fewer genes.
 
-### Targeted feedback
+### Feedback question
 
-Ask the student to name the two values in each measure before making a claim. Then ask whether
-complexity appears as a measured column. Affirm a conclusion limited to the comparison. The data
-reject a simple guaranteed relationship between DNA amount and gene count, while providing no direct
-measure of whole-organism complexity.
+Ask, "What do the DNA values and gene counts show? Where does the table measure organismal
+complexity?" DNA amount does not reliably predict gene count in every comparison, and the table does
+not measure whole-organism complexity.
 
 ## 17C - Which molecule carries the trait?
 
-### Worked sample response
+### Worked answer
 
-DNA is the best-supported carrier of the capsule-producing trait because destroying DNA eliminated
-the trait transfer, while destroying protein or RNA did not. The intact preparation confirms that
-transfer can occur. These results support DNA as the relevant material in this case, but the table
-alone does not show the molecular mechanism or rule out every limitation of the comparison.
+DNA is the best-supported carrier of the capsule-producing trait. Destroying DNA stopped transfer,
+while destroying protein or RNA did not. The complete preparation shows that transfer can occur.
+These results support DNA in this case, but do not show the molecular mechanism or rule out every
+limitation of the comparison.
 
 ### Likely error
 
 "The complete cell material produced the trait, so DNA, protein, and RNA could each be responsible."
-This ignores the comparisons where one candidate is destroyed and the outcome is checked.
+This overlooks the preparations where researchers destroyed one candidate and checked whether the
+trait still transferred.
 
-### Targeted feedback
+### Feedback question
 
-Ask which single change removes the trait-transfer result and which candidate-removal conditions
-leave it in place. Students should use the loss after DNA destruction, alongside continued transfer
-after protein or RNA destruction, to distinguish the candidates. Do not describe the case as proof
-about every organism or every possible genetic system.
+Ask, "Which treatment stopped transfer, and which left it intact?" DNA destruction stopped transfer;
+protein or RNA destruction did not. This result supports DNA in this case, not every organism.
 
 ## 18B - DNA percentages and base pairing
 
-### Worked sample response
+### Worked answer
 
-Given G = 22%, Chargaff's rule gives C = 22%. Together G + C = 44%, leaving 100% - 44% = 56% for A
-and T. Since A = T, each is 56% / 2 = 28%.
+If G = 22%, then C = 22% too. Together they make up 44%, leaving 56% for A and T. Since A = T,
+each is 56% / 2 = 28%.
 
 The complete answer is A = 28%, T = 28%, G = 22%, C = 22%. The values sum to 100%, and each
 complementary pair is equal.
 
 ### Likely error
 
-A student may subtract only the given G value from 100% and split 78% across A, T, and C. That
-overlooks the required matching C percentage.
+A student may subtract only G from 100% and split the remaining 78% among A, T, and C. This misses
+the fact that C must equal G.
 
-### Targeted feedback
+### Feedback question
 
-Ask, "If G is 22%, what must its partner C be?" Have the student subtract both G and C before
-dividing the remainder equally between A and T. Check the sum and both pair equalities.
+Ask, "If G is 22%, what is C, and how much remains for A and T?" Subtract G and C from 100%, then
+split what remains equally between A and T; check the total and both pair equalities.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 18C - Replication fork triage
 
-### Worked sample response
+### Worked answer
 
 | Cell line | Protein | Reason |
 | --- | --- | --- |
@@ -83,15 +81,18 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 | C | Primase | Primase makes the RNA primers that provide a starting point for DNA synthesis. |
 | D | DNA ligase | Ligase seals the remaining joins between Okazaki fragments. |
 
-### Likely error and targeted feedback
+### Likely error
 
 A common error is assigning primase to line D because both primers and Okazaki fragments occur on
-the lagging strand. Ask, "Is the start of a fragment missing, or is the join between two fragments
-missing?" Primase starts synthesis, while ligase seals joins after fragments have been made.
+the lagging strand. Another error is choosing helicase for line B.
 
-Another error is choosing helicase for line B. Ask students to distinguish opening the helix from
-keeping the separated strands stable. Helicase opens the parental duplex, while single-strand
-binding protein stabilizes the open strands.
+### Feedback question
+
+Ask, "Is the fragment missing a start, or are two fragments still unjoined?" Primase starts
+synthesis; ligase seals the joins between fragments.
+
+Ask, "What opens the helix, and what keeps the separated strands from pairing again?" Helicase
+opens the parental DNA; single-strand binding protein holds the strands apart.
 
 ### Sources
 
@@ -102,110 +103,111 @@ Adapted with background from OpenStax, [Biology 2e](https://openstax.org/details
 
 ## 18D - Packaging is not more DNA
 
-### Sample response
+### Worked answer
 
-The DNA amount in this chromosome did not increase between the observations because replication was
-already complete and no DNA synthesis occurred. The chromosome became more compact as DNA associated
-with proteins and folded into higher levels of chromatin organization. Its thicker appearance
-reflects packaging, not added DNA.
+The chromosome contains the same amount of DNA in both observations: replication was complete, and
+no DNA synthesis occurred between them. The DNA became more tightly packed with proteins for
+mitosis. That packing makes the chromosome look thicker; it does not add DNA.
 
-### Likely error and feedback
+### Likely error
 
-Likely error. A thicker metaphase chromosome must contain more DNA. Ask the student to identify when
-the prompt says DNA replication occurred and to compare that time with the two observations.
-Reinforce that DNA amount can increase during S phase, but the prompt compares two later states of
-the same already-copied chromosome.
+"A thicker metaphase chromosome must contain more DNA." DNA amount can increase during S phase, but
+this case compares two later states of the same copied chromosome.
+
+### Feedback question
+
+Ask, "When did replication happen, and when were the two observations made?"
 
 ## 19B - Trace a pigment pathway block
 
-### Worked sample response
+### Worked answer
 
-Mutant X most likely blocks the conversion A -> B. Supplying A does not bypass that block, while
-supplying B or C provides a downstream molecule and restores access to pigment C.
+Mutant X most likely blocks A -> B. Adding A does not help, but adding B or C bypasses the block and
+restores pigment production.
 
-### Likely error and targeted feedback
+### Likely error
 
-"The block must be B -> C because the pigment is C." Ask what happens when B is supplied. Since B
-restores pigment production, the cell can still convert B to C. The blocked step is earlier, A -> B.
-Supplying C also bypasses the pathway, so rescue by C alone would not locate the block precisely.
-Have students name the intermediate that bypasses the blocked step and explain why.
+"The block must be B -> C because the pigment is C." Adding C restores pigment, but that result
+alone would not locate the block.
+
+### Feedback question
+
+Ask, "What happens when B is added, and which intermediate bypasses the blocked step?" B restores
+pigment production, so the cell can still convert B to C; the block is earlier, at A -> B.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 19C - Identify the transcription template
 
-### Worked sample response
+### Worked answer
 
-The bottom strand is the template because it runs 3' to 5' from left to right, the direction RNA
-polymerase reads. The RNA is complementary and antiparallel, so the product is 5'-A C U G-3'. The
-top strand is the coding strand. Read 5' to 3', it has the same bases as RNA except T replaces U.
+The bottom strand is the template: it runs 3' to 5' from left to right, the direction RNA polymerase
+reads. Its complementary RNA product is 5'-A C U G-3'. The top strand is the coding strand; read
+5' to 3', it matches the RNA except that it has T where the RNA has U.
 
 ### Likely error
 
-A student may choose the top strand because it is listed first, or copy the template sequence into
-RNA without reversing its polarity.
+A student may choose the top strand because it appears first, or copy the template bases into RNA
+without accounting for the strands' opposite directions.
 
-### Targeted feedback
+### Feedback question
 
-Have the student point to the left-to-right direction and mark 3' to 5' on the strand read by
-polymerase. Then pair each template base with its RNA partner while building the RNA 5' to 3'. Ask
-them to check that U, not T, appears in RNA.
+Ask, "Which strand runs 3' to 5' in the direction polymerase moves, and what RNA sequence pairs
+with it 5' to 3'?" Check that RNA has U, not T.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 20B - A seed proposal under review
 
-### Worked sample response
+### Worked answer
 
-"Study A reports fewer pest-damaged leaves at 4 of 5 farms in one season, while Study B reports
-variable damage and no consistent difference across 20 farms in three regions over two seasons. The
-evidence does not establish greater reliability, so the association should ask how the four-year
-purchase requirement and first-year-only training affect farmers and who bears uncertainty."
+"Study A found fewer pest-damaged leaves at 4 of 5 farms in one season, while Study B found variable
+damage and no consistent difference across 20 farms in three regions and two seasons, so these
+results do not establish greater reliability. The association should ask how the four-year purchase
+requirement and first-year-only training affect farmers, and who carries the uncertainty."
 
-The first sentence names the measured outcome and its scope, and distinguishes it from the company's
-broader reliability claim. The second raises a social question grounded in the case without assuming
-that the arrangement is good or bad.
+The response names the outcome each study measured and its limits. It separates those results from
+the company's broader reliability claim and asks who bears the risk without assuming the deal is
+good or bad.
 
 ### Likely error
 
-Students may select Study A because 4 of 5 farms reported fewer damaged leaves, then generalize to
-all small farms or to reliable harvests. They may treat training as proof that the purchase
-arrangement is beneficial, or assume recurring purchases necessarily harm farmers.
+Students may use Study A's 4 of 5 farms to make a claim about all small farms or reliable harvests.
+They may also treat training as proof that the deal helps farmers, or assume repeat purchases must
+harm them.
 
-### Targeted feedback
+### Feedback question
 
-Ask, "What did the studies measure? Which group and time period do those results cover? What would
-you need to know before using 'reliable' as the conclusion?" Then ask students to distinguish the
-4 of 5 farms in Study A from the 20 farms in Study B and separate the crop claim from the
-association's practical questions.
+Ask, "What did each study measure, where and when, and what else would you need to know before
+calling the seed reliable?" Compare the pest-damage results separately from questions about the
+purchase agreement.
 
 ## 20C - Exon order in a processed message
 
-### Worked sample response
+### Worked answer
 
-Product B is impossible because it places M before L, reversing that pair's order in the pre-mRNA.
-A, C, and D preserve the order among retained internal exons; C omits L and D omits K and M, which
-are allowed in this simple exon-skipping model. Every choice also retains the fixed terminal exons.
-The prompt does not establish whether any candidate would produce a functional protein.
+Product B is impossible: M comes before L, reversing their order in the pre-mRNA. A, C, and D keep
+the retained internal exons in order. C skips L, while D skips K and M; both choices are allowed in
+this model. Every product keeps the fixed terminal exons. The prompt does not tell us whether any
+product would make a working protein.
 
 ### Likely error
 
-A student may reject C or D because they omit one or more exons, treating alternative splicing as if
-every mature mRNA must retain every optional internal exon.
+A student may reject C or D because they skip exons, assuming every mature mRNA must keep all
+optional internal exons.
 
-### Targeted feedback
+### Feedback question
 
-Ask the student to mark the retained internal exon labels from left to right in each option and
-compare them with K, L, M, N in the pre-mRNA. Removing introns joins retained exons and does not move
-them. In B, M and L are reversed; C and D only omit exons. Remind the student that possible
-processing does not guarantee a functional protein.
+Ask, "Which products keep the retained exons in K, L, M, N order?" Splicing can skip exons, but it
+does not move them: B reverses M and L; C and D only skip exons. A possible product is not
+automatically a functional one.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). This independent transfer keeps the source's exon-order constraint, uses different exon labels and a different reversed pair, and avoids claiming that all exons must be retained.
 
 
 ## 21B - Follow the reading frame
 
-### Worked sample response
+### Worked answer
 
 - Reference, `AUG | GCU | UAA | CCG`, gives Met-Ala, then stop. Translation ends at UAA, and CCG
   is downstream of the stop.
@@ -219,76 +221,72 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 Students may reuse the reference grouping after the deletion and predict Met-Ala-stop for the
 altered message, or treat the final two bases `CG` as a codon.
 
-### Targeted feedback
+### Feedback question
 
-Have the student mark AUG first, then make consecutive groups of three from the next base. Ask them
-to circle any complete stop codon in the altered frame. The frame begins at AUG. After a one-base
+Ask, "Starting at AUG, what complete stop codon appears in the altered frame?" After a one-base
 deletion, downstream bases fall into new codon groups.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 21C - Diagnose a translation error
 
-### Worked sample response
+### Worked answer
 
-The table reports that the altered tRNA was charged with phenylalanine despite having the same
-anticodon as the leucine tRNA. The table supports a difference in amino-acid attachment, but does not
-identify why the altered tRNA received phenylalanine or establish how often such errors occur. If an
-accepted tRNA pairs with the CUA codon, its attached amino acid is the one it contributes to the
-polypeptide.
+The altered tRNA carries phenylalanine even though it has the same anticodon as the leucine tRNA.
+The table shows different amino-acid attachments, but not why the altered tRNA received
+phenylalanine or how often this happens. If a tRNA pairs with CUA and is accepted, it adds its
+attached amino acid to the polypeptide.
 
 ### Likely error
 
-Students may claim that sharing an anticodon guarantees the same amino-acid attachment. The evidence
-shows that these two tRNAs with the same anticodon received different amino acids in this comparison.
+Students may assume that two tRNAs with the same anticodon carry the same amino acid. This table
+shows different attachments in this comparison.
 
-### Targeted feedback
+### Feedback question
 
-Ask students to point to the table before explaining what charging evidence it contains. Then ask
-them to separate amino-acid attachment by a synthetase from codon-anticodon recognition at the
-ribosome. The case tests one reported comparison and does not establish the cause of the altered
-tRNA result.
+Ask, "What amino acid is attached to each tRNA, and what does the anticodon pair with?" Charging by
+a synthetase and codon-anticodon pairing at the ribosome are separate; this comparison does not
+explain why the altered tRNA received phenylalanine.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 22B - Route a secreted protein
 
-### Worked sample response
+### Worked answer
 
-The polypeptide is made by a ribosome. Its signal sequence directs the ribosome to an ER membrane
-channel, and the growing polypeptide enters the ER while translation continues. This supports
-translation at an ER-bound ribosome for the secreted protein. The case does not imply that all
-eukaryotic ribosomes stay attached to the ER.
+The ribosome makes the polypeptide. A signal sequence directs it to an ER channel, and the growing
+protein enters the ER as translation continues. So this protein is made by an ER-bound ribosome.
+Other eukaryotic ribosomes can work in the cytoplasm.
 
 ### Likely error
 
-Students may say that all eukaryotic ribosomes stay attached to the ER, or that proteins are made
-first in the ER and then transferred there.
+Students may say that all eukaryotic ribosomes stay on the ER, or that the protein is made elsewhere
+and moved into the ER afterward.
 
-### Targeted feedback
+### Feedback question
 
-Ask students first to state the ribosome's role in making a polypeptide. Then have them connect the
-signal sequence and ER channel to the protein's destination during synthesis. Eukaryotic ribosomes
-also occur in the cytoplasm, so the conclusion applies to the secreted protein in this case.
+Ask, "Where is this protein made, and what directs it into the ER as translation continues?" This
+conclusion applies to the secreted protein; other ribosomes work in the cytoplasm.
 
 Adapted with background from OpenStax, [Biology 2e, section 15.5](https://openstax.org/details/books/biology-2e) (CC BY-NC-SA 4.0).
 
 ## 22C - Translation accuracy transfer
 
-### Worked sample response
+### Worked answer
 
-Neither candidate can deliver the specified amino acid correctly: tRNA A pairs with the codon but
-carries the wrong amino acid, while tRNA B carries the correct amino acid but cannot pair with the
-codon. The prompt says that an accepted tRNA contributes its attached amino acid, so accepting A
-would still add the wrong one. Correct delivery requires both codon-anticodon pairing and the
-correct amino acid attached to the tRNA, so neither candidate meets both conditions.
+Neither tRNA can deliver the correct amino acid. A pairs with the codon but carries the wrong amino
+acid; B carries the right amino acid but cannot pair with the codon. Since an accepted tRNA adds its
+attached amino acid, A would still add the wrong one. The correct tRNA needs both a matching
+anticodon and the right amino acid.
 
-### Likely error and targeted feedback
+### Likely error
 
-Students may choose tRNA A because it pairs with the codon, without using the premise that an
-accepted tRNA contributes its attached amino acid. Ask them to trace both requirements separately.
-Then ask which candidate satisfies neither full requirement and what properties the needed tRNA must
-have.
+Students may choose A because its anticodon pairs with the codon.
+
+### Feedback question
+
+Ask, "Does the tRNA both pair with the codon and carry the correct amino acid?" Neither candidate
+passes both checks.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -296,70 +294,63 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Worked answer
 
-The reference peptide is Met-Gly-Ser-Trp; UAA then signals termination. A also yields
-Met-Gly-Ser-Trp because UCU and UCC both encode Ser, so A is silent relative to the reference. B
-yields Met-Gly-Thr-Trp, a missense change because ACU encodes Thr instead of Ser. C yields
-Met-Gly-Ser, then UAG signals termination before Trp, so C is nonsense. Stop is a signal rather
-than an amino acid. These sequences show peptide outcomes only. They do not measure expression,
-folding, or function.
+The reference gives Met-Gly-Ser-Trp, then stops at UAA. A gives the same peptide because UCU and UCC
+both code for serine, so A is silent. B changes serine to threonine, so it is missense. C stops at
+UAG before tryptophan, so it is nonsense. `Stop` is a signal, not an amino acid. These sequences
+show peptide outcomes, not expression, folding, or function.
 
 ### Likely error
 
-Calling A missense because the codon changed, or saying B must be nonfunctional.
+Calling A missense just because its codon changed, or claiming B cannot function.
 
 ### Feedback question
 
-Ask, "Which codon changed, what amino acid does each codon specify, and what does this table leave
-unmeasured?" Have the student revise the sequence classification separately from any function
-prediction.
+Ask, "Which codon changed? What amino acid does each codon specify? What does the table not
+measure?" Keep the sequence classification separate from any claim about function.
 
 ## 22E - Track a checkpoint response
 
-### Sample response
+### Worked answer
 
-Population B has a weakened regulatory response. It continues dividing after the stop signal, and
-later cells still carry the damage. These observations indicate that the signal did not lead to the
-normal pause and repair-or-apoptosis response. Continued division can pass the damage to descendant
-cells, allowing damaged cells to accumulate.
-
-### Likely error and feedback question
-
-Likely error is to claim a particular mutation caused the pattern. Ask, "Which two observations show
-that the response is weaker, and what specific cause would need separate evidence?" Continued
-division after the stop signal and damage in later cells support weakened regulation. The case does
-not identify a mutation. Damage may be passed to descendants, but this evidence does not establish a
-later outcome.
-
-## 23B - Apply a group-level definition
-
-### Worked sample response
-
-Sample B supports applying the course definition more directly: the group continues dividing after
-the tissue's stop signal and grows from 100 to 160 to 240 cells over equal intervals, with no new
-cells entering. Those observations support uncontrolled group growth. Sample A shows one oddly
-shaped cell but gives no cell counts over time, so it does not show group growth. The toy
-observations are not a clinical diagnosis or evidence of a named mutation. A separate photograph of
-two cell shapes would not establish phenotypic plasticity: it does not show that the same cell
-changed state over time. Evidence would need to follow the same cells and record a state change;
-percentages or proportions of shapes alone cannot show that individual cells changed.
+Population B has a weaker response: it keeps dividing after the stop signal, and later cells still
+have damage. The signal did not lead to the usual pause and repair-or-apoptosis response. Continued
+division could pass damage to descendant cells and allow damaged cells to accumulate.
 
 ### Likely error
 
-Treating a cell's shape or a change in the proportions of two shapes as proof that an individual
-cell changed state.
+Claiming a particular mutation caused the pattern. Continued division and damage in later cells
+support a weakened response, but the case gives no cause. Damage could pass to descendant cells; the
+evidence does not show what happens later.
 
 ### Feedback question
 
-Sample B addresses both parts of the course definition: group-level growth and loss of expected
-control. Sample A is a single snapshot, with no group counts over time. For an unrelated image of
-two cell shapes, ask: "If the proportions of two shapes change, how could you tell whether any
-individual cell actually changed state?" Evidence for phenotypic plasticity would follow the same
-cells over time and show their state changing; a changing mix of cells in a population would not
-establish that.
+Ask, "Which two observations show the weaker response? What evidence would identify its cause?"
+
+## 23B - Apply a group-level definition
+
+### Worked answer
+
+Sample B fits the exercise's definition better. The group keeps dividing after the tissue's stop
+signal and grows from 100 to 160 to 240 cells over equal intervals, with no new cells entering.
+Sample A shows one oddly shaped cell, but there are no counts over time to show what the group does.
+The evidence in B supports uncontrolled growth by a group of cells. It does not identify a cause or
+diagnose a real person. The separate photograph of two cell shapes also cannot show phenotypic
+plasticity: it does not follow the same cell as its state changes. To test that idea, observations
+would need to track the same cells over time. A change in the mix of cell shapes is not enough.
+
+### Likely error
+
+Treating a cell's shape, or a change in the mix of shapes, as proof that one cell changed state.
+
+### Feedback question
+
+Ask, "What evidence shows group growth in B, and what would you need to observe to show one cell
+changed state?" Sample A is one snapshot; the photo does not track the same cells over time. A
+different mix of cell shapes does not show one cell changing state.
 
 ## 23C - Read a tissue model of cancer spread
 
-### Worked sample response
+### Worked answer
 
 - Blue -> Gold -> Green -> Red.
 - Blue = localized growth within the original epithelial layer.
@@ -373,60 +364,63 @@ establish that.
 
 Calling Green a secondary tumor because cancer cells are visible in a vessel.
 
-### Targeted feedback
+### Feedback question
 
-Ask what structure is shown in Green. A vessel is a transport route, while Red provides evidence of
-growth in distant tissue. Invite the student to revise the order and explain which evidence changed
-their decision.
+Ask, "What does Green show, and what evidence makes Red a secondary tumor?" The vessel carries
+cells; Red shows growth in distant tissue.
 
 ## 23D - Classify by cell of origin
 
 ### Worked answer
 
-A is carcinoma because epithelial origin is stated. B is lymphoma because its origin is lymphocytes.
-C is leukemia because it begins in blood-forming cells. D is sarcoma because it begins in
-supporting tissue. E is not enough information. The card names melanoma but gives no cell-of-origin
-clue, so the broad class cannot be selected from this prompt.
+| Card | Category | Clue |
+| --- | --- | --- |
+| A | Carcinoma | The tumor began in epithelial tissue. |
+| B | Lymphoma | The tumor began in lymphocytes. |
+| C | Leukemia | The tumor began in blood-forming cells. |
+| D | Sarcoma | The tumor began in supporting tissue. |
+| E | Not enough information | A mass in a lung could come from different tissues or cells; the card does not say which. |
+
+These clues support broad classification only; they do not diagnose anyone.
 
 ### Likely error
 
-Classifying E as carcinoma from the word "skin" alone.
+Classifying E from the organ location alone, without evidence about the tissue or cells involved.
 
 ### Feedback question
 
-Ask, "Which supplied origin clue connects this card to a class?" For E, the prompt supplies no such
-clue. Keep the class definitions tied to cell or tissue origin and accept "not enough information"
-when the evidence is incomplete.
+Ask, "What does the card tell you about the tissue or cells where the mass began?" For E, it gives
+only a location, so the origin is unknown. The tissue or cell clues support the other categories.
+Accept "not enough information" when a card gives no origin clue.
 
 ## 23E - Compare treatment selectivity
 
 ### Worked answer
 
-Dividing cells show higher affected fractions than resting cells in both models. The tumor model
-has 70% versus 20% affected, and the healthy model has 55% versus 15%. The tumor model has a higher fraction than
-the healthy model in each state. This one-exposure comparison suggests a difference in response,
-but healthy dividing cells are affected too. It does not establish a mechanism, durable effect, or
-overall treatment outcome.
+Dividing cells have higher affected fractions than resting cells in both models: 70% versus 20% in
+the tumor model and 55% versus 15% in the healthy model. The tumor-model fraction is higher in both
+states, but many healthy dividing cells are affected too. These fictional results from one exposure
+suggest different response levels. They do not show how the treatment works, how long the effect
+lasts, or what the overall outcome would be.
 
-In the separate transfer example, the antibody prevents PD-1 on the T cell from binding PD-L1, a
-contact that normally restrains the response. The T cell still binds the same target, so the
-recognition target has not changed; the interaction that limits the response has been interrupted.
-A CAR binds a new surface marker and can change which target the T cell recognizes. The table's
-percentages show affected fractions only, so they cannot distinguish these interactions or predict
-an individual's outcome.
+In the first transfer case, the T cell keeps recognizing the same target, but the signal that slows
+its response is blocked. Recognition stays the same while response control changes. In the second
+case, a new receptor recognizes a different target, so recognition changes. The table reports only
+affected fractions; it cannot tell us which of these changes happened. To distinguish them, we would
+need evidence about what target the T cell recognizes and how it responds after recognition.
 
 ### Likely error
 
-Claiming the treatment targets only tumor cells because its effect is larger in the tumor model.
+Claiming that only tumor cells are affected because the tumor-model fraction is higher.
 
 ### Feedback question
 
-Ask, "What fraction of healthy dividing cells is affected, and what does one exposure leave
-unknown?" Include the healthy-cell result and limit the conclusion to these invented observations.
+Ask, "How many healthy dividing cells are affected? What can one exposure tell you about how the
+treatment works or what happens later?" Keep the conclusion tied to these fictional observations.
 
 ## 24B - Compare operon output patterns
 
-### Worked sample response
+### Worked answer
 
 Operon R is more consistent with a repressible pattern because output falls from 7 units to 1 when
 the pathway's end product is present, matching feedback that turns synthesis down when enough
@@ -446,124 +440,124 @@ R drops from 7 to 1, while S rises from 1 to 8. Relative output does not prove b
 
 ## 24C - Same genes, different activators
 
-### Worked sample response
+### Worked answer
 
-- Cell X has gene A on. A has teal and gold, both available. B and C need violet, which is missing.
-- Cell Y has gene B on. B has teal and violet, both available. A and C need gold, which is missing.
-- Genes A and B differ between the cells. They contain the same genes, but the cells have
-  different activator sets, so the simplified model predicts different enhancer matches.
-The model omits other regulatory steps.
+- Cell X: A is on because teal and gold are available. B and C need violet, which is missing.
+- Cell Y: B is on because teal and violet are available. A and C need gold, which is missing.
+- A and B differ between the cells. They have the same genes but different activators, so the model
+  predicts different expression. It leaves out other regulatory steps.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
-### Likely error and feedback question
+### Likely error
 
-A student may mark C on because one required element is present. Ask, "Are both enhancer elements
-matched in this cell?" One missing match predicts off in this simplified model.
+A student may turn C on because one required element is present. In this model, one missing match
+keeps the gene off.
+
+### Feedback question
+
+Ask, "Does this cell have both required activators?"
 
 ## 25B - Separate abundance from activity
 
-### Worked sample response
+### Worked answer
 
-- *P.* Abundance stays at 100 per cell, while activity per equal amount rises from 40 to 90. The
-  measured difference is activity.
-- *Q.* Abundance falls from 80 to 40 per cell, while activity per equal amount stays at 12. The
-  measured difference is amount. A higher tagged fraction fits increased degradation as one
-  explanation, but does not establish that tagging caused the lower abundance or rule out reduced
-  production.
+- *P.* Amount stays at 100 per cell, while activity per equal amount rises from 40 to 90. Activity
+  changed.
+- *Q.* Amount falls from 80 to 40 per cell, while activity per equal amount stays at 12. Amount
+  changed. More Q is tagged in condition B, which is consistent with increased degradation. It does
+  not show that tagging caused the lower amount or rule out reduced production.
 
 ### Likely error
 
-Confusing total abundance with activity per equal amount, or treating Q's tags as proof of
-degradation.
+Confusing amount per cell with activity per equal amount, or treating Q's tags as proof that
+degradation caused the lower amount.
 
-### Targeted feedback
+### Feedback question
 
-Ask, "Which measurement changed, and what does Q's tag evidence support without proving?"
+Ask, "Which measurement changed? What do Q's tags suggest, and what do they not prove?"
 
 ## 25C - Interpret a lineage record
 
-### Sample response
+### Worked answer
 
-The record shows that descendants of A and B form different specialized tissues and express
-different tissue-specific proteins. It does not show whether either precursor was committed at the
-start or whether the regions caused the difference. The observed pattern is an association among
-region, expression, and later fate.
+Descendants of A and B form different tissues and express different tissue-specific proteins. The
+record does not show whether either precursor was committed from the start or whether the region
+caused its fate. It shows an association between region, expression, and later fate.
 
-### Likely error and targeted feedback
+### Likely error
 
-*Likely error.* Treating the observed destination as proof that the precursor was committed before
-the lineage was followed.
+Treating a cell's later destination as proof it was committed from the start.
 
-*Feedback question.* Ask, "What evidence tests whether a precursor could develop differently in
-another environment?" None is supplied, so do not treat lineage or region as proof of commitment
-or cause.
+### Feedback question
+
+Ask, "Could the precursor develop differently in another environment? What evidence would tell
+us?" The record does not test this, so it cannot show commitment or cause.
 
 ## 26B - Classify virus records
 
-### Worked sample response
+### Worked answer
 
 | Record | Supported classification feature | Useful unknown |
 | --- | --- | --- |
 | A | Double-stranded DNA, icosahedral capsid, envelope present, animal host | Is the DNA linear or circular? |
 | B | Single-stranded RNA, helical capsid, no envelope, plant host | Is the RNA positive-sense or negative-sense? |
 
-The records allow several independent classification labels. They do not identify a named virus or
-establish what disease it causes.
+Each record supports several classification features, but neither identifies a virus or tells us
+what disease it causes.
 
 ### Likely error
 
-A student may infer a specific virus or disease from the combination of structure and host, or treat
-the absence of a reported feature as proof that the feature is absent.
+A student may guess a virus or disease from its structure and host, or mistake an unreported feature
+for an absent one.
 
-### Targeted feedback
+### Feedback question
 
-Ask which exact record detail supports the label. A missing report is an unknown, not a negative
-result. Genome, capsid shape, envelope, and host are different classification features.
+Ask which detail supports each label. If a feature is not reported, call it unknown. Genome, capsid
+shape, envelope, and host describe different parts of the virus.
 
 ## 26C - Follow a viral entry sequence
 
-### Worked sample response
+### Worked answer
 
-1. Attachment, viral surface proteins bind the receptor on the first cell type.
-2. Entry, the viral envelope merges with that cell's membrane.
-3. Assembly, new particles form in the cell.
-4. Release, particles bud from the cell, taking membrane with them.
+1. Attachment: viral surface proteins bind the receptor on the first cell type.
+2. Entry: the viral envelope merges with the cell membrane.
+3. Assembly: new virus particles form inside the cell.
+4. Release: particles bud from the cell, taking membrane with them.
 
-The receptor clue supports an inference of cell specificity because the second cell lacks that
-receptor. The observation is that the first cell has a receptor that binds the viral surface
-protein. One-at-a-time release with a membrane supports the inference of budding. The direct
-observation is that complete particles leave surrounded by membrane.
-
-### Likely error and feedback question
-
-Students may infer that an envelope determines cell specificity or call membrane merging budding.
-Ask, "Which observation supports receptor-based specificity, and which describes release?"
-
-## 26D - Classify structural evidence
-
-### Worked sample response
-
-A is cellular because membrane, cytoplasm, and ribosomes are observed. B is acellular because the
-record explicitly says cytoplasm and ribosomes are absent. C is acellular because the cell,
-cytoplasm, and ribosomes are reported absent. Whether C has a protein coat is unknown. D is
-acellular because the record describes a protein-only agent and explicitly reports DNA, RNA, cell,
-cytoplasm, and ribosomes absent.
+The first cell has a receptor that binds the viral surface protein, while the second cell lacks the
+receptor. This supports the inference that the receptor helps determine which cells the virus can
+enter. The particles leave one at a time, each wrapped in membrane; this supports budding.
 
 ### Likely error
 
-A student may classify B as cellular because it contains genetic material, or call a feature absent
-when the record simply does not report it.
+Students may say the envelope determines cell specificity or confuse membrane merging with budding.
 
-### Targeted feedback
+### Feedback question
 
-Ask, "Which record explicitly reports the feature as absent, and which leaves it unreported?" A
-genome alone does not establish a cell. Use evidence of cell organization and keep unknowns distinct
-from explicit absences.
+Ask, "Which clue is about cell entry, and which describes how particles leave?"
+
+## 26D - Classify structural evidence
+
+### Worked answer
+
+A is cellular: it has a membrane, cytoplasm, and ribosomes. B and C are acellular because their
+records say they lack cytoplasm and ribosomes. C's protein coat is unknown. D is acellular: it is a
+protein-only agent with no DNA, RNA, cell, cytoplasm, or ribosomes.
+
+### Likely error
+
+A student may call B cellular because it has genetic material, or treat an unreported feature as
+absent.
+
+### Feedback question
+
+Ask, "Does the record say the feature is absent, or leave it unreported?" Genetic material alone
+does not make something a cell. Keep unknowns separate from stated absences.
 
 ## 26E - Sort claims by evidence type
 
-### Worked sample
+### Worked answer
 
 | Card | Category | Supported claim | Cannot establish |
 | --- | --- | --- | --- |
@@ -574,9 +568,12 @@ from explicit absences.
 
 ### Likely error
 
-A likely error is treating the MEV-1 scene as evidence about COVID-19 or the 5.1-day median as each person's incubation period.
+A likely error is treating the MEV-1 scene as evidence about COVID-19 or assuming every person in
+the study had the 5.1-day median incubation period.
 
-### Targeted feedback
+### Feedback question
 
-Ask, "Which card tells when WHO classified the pandemic, and which gives a median incubation estimate?" The date identifies when WHO made a classification; it does not answer an incubation question. The median summarizes the study's COVID-19 sample; it does not describe every person or the fictional MEV-1. Revise "Every person in the study had a 5.1-day incubation" to "The study estimated a 5.1-day median incubation period for COVID-19 in its sample."
+Ask, "Which card gives the date of WHO's classification, and which reports an incubation estimate?"
+The date does not answer an incubation question. The median summarizes the study's sample; it does
+not describe every person or the fictional MEV-1.
 

@@ -24,6 +24,24 @@ appears in the source; the page 84 crop excludes its obsolete figure number. The
 2009 speaker portraits remain in their source order. Source credit is not a blanket reuse
 license.
 
+Slide 42's electromagnetic spectrum diagram is retained from Spring 2024 PDF page 40. Its
+original SVG has black text that disappears against the black background in the exported slide,
+so the deck uses a white-backed PNG rasterized from that SVG; the original SVG remains intact.
+This legacy source provenance does not establish blanket reuse rights.
+
+Slides 78-82 replace the five broken small-subunit assembly figures with a new five-scene
+schematic progression. Scenes 1-5 use `fold-1.drawn.svg` through `fold-5.drawn.svg`, based on
+original Spring 2024 PDF pages 71-75. The older recovered and archival assets remain available;
+the new drawings are the in-deck replacements. The figures are conceptual comparisons, not a
+claim about assembly timing, order, binding sites, or experimental procedure. Their dots are
+representative proteins, not a protein count. The E. coli 30S teaching model uses one 16S rRNA
+of 1542 nucleotides and 21 proteins, credited on slides 78 and 82 to
+[BioNumbers BNID 101439](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101439) and
+[Thomas Steitz's Nobel lecture, slide 4](https://www.nobelprize.org/uploads/2018/06/steitz-lecture-slides.pdf#page=4).
+The adjacent archival comparison table lists 22 small-subunit proteins; its basis is unresolved
+here and it is not the count used by this 21-protein core model. Section 15.5 supports the
+small subunit's mRNA-binding role.
+
 ## [lect22c-translation_4-stages.djot](lect22c-translation_4-stages.djot)
 
 The editable protein-accuracy table on slide 41 replaces the retained source image with the
@@ -84,14 +102,18 @@ or to any other source material.
 
 ## [lect22e-cancer_1_defined.djot](lect22e-cancer_1_defined.djot)
 
-Sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," support cell
-cycle control and gene-regulation context. They do not establish that one mutation, one pathway,
-or a fixed mutation count defines every cancer. The five-minute "Follow the Lost Signal" case
-asks students to identify the cell with failed control and cite two observations: 2 minutes
-alone, 2 minutes with a partner, and 1 minute revising. Feedback bounds the inference to a
-failed stop response and persistent damage; it names no specific mutation and predicts no
-individual outcome. No BPQ material was used. The standalone transfer is 22E, "Track a checkpoint
-response," in the linked practice.
+OpenStax sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," give
+cell-cycle and gene-regulation context. They do not establish that one mutation, pathway, or
+fixed mutation count defines every cancer. In the live route, LIVE 60 compares cell counts;
+LIVE 61-63 group the six classical hallmarks in pairs; LIVE 64-65 introduce the broader
+nine-capability framework. LIVE 76-77 return to evidence: cell B keeps dividing after a stop
+signal, and later cells retain damage. Students identify the failed response and cite both
+observations; the example names no mutation or individual outcome. The standalone transfer is
+22E, "Track a checkpoint response," in the linked practice. No BPQ material was used.
+
+The opening cancer slide distinguishes SEER's 39.2% lifetime diagnosis estimate (2021-2023) from
+annual mortality rank: cancer ranked second in 2024, with 619,876 deaths versus 683,491 from heart
+disease. Sources: CDC NCHS FastStats, "Leading Causes of Death"; NCI SEER, "Cancer of Any Site."
 
 Slides 12-15 retain the six concepts from the historical 2000 framework, then give their current
 2026 terms: sustaining proliferative signaling, evading growth suppressors, resisting cell death,
@@ -100,16 +122,14 @@ metastasis. Both Hanahan and Weinberg (2000) and Hanahan (2026) are cited on the
 slides. The image on slide 12 has unconfirmed origin, so its citation does not attribute the
 artwork to Hanahan and Weinberg.
 
-Slides 16-17 bridge the original six to the 2026 nine-capability framework. Slide 16 reproduces Hanahan, *Cell*
-(2026), Figure 1, under CC BY 4.0; it names all nine capabilities in accessible alt text and
-speaker notes point out metabolism, immune evasion, and phenotypic plasticity. Slide 17 explains
-the three capabilities newly covered after the original six: reprogrammed metabolism, immune
-evasion, and phenotypic plasticity. The timeline distinguishes the 2011 additions from the
-plasticity proposal in 2022 and the consolidated 2026 framework. Slide 17 visibly distinguishes
-capabilities from enabling characteristics, with genome instability as an example; notes retain
-the five enabler names and the two contexts (cells in the tumor environment and systemic
-interactions). Capabilities are presented as functions, not a universal diagnostic checklist or a
-sequence.
+Slides 16-17 bridge the original six to Hanahan's 2026 nine-capability framework. Slide 16
+reproduces Hanahan, *Cell* (2026), Figure 1, under CC BY 4.0; accessible alt text names all nine
+capabilities, and speaker notes point out metabolism, immune evasion, and phenotypic plasticity.
+Slide 17 covers those three additions, distinguishes capabilities from enabling characteristics,
+and gives the history: metabolism and immune evasion were added in 2011, phenotypic plasticity
+was proposed in 2022, and the 2026 framework consolidates nine. Speaker notes retain the five
+enabling-characteristic names and both contexts (the tumor environment and systemic
+interactions). Capabilities describe functions, not a universal diagnostic checklist or sequence.
 
 Later slides connect the framework to course biology. Slide 18 distinguishes less differentiated
 appearance from evidence of an actual cell-state switch. The apoptosis discussion qualifies

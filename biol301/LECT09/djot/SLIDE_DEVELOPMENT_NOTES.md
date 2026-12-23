@@ -54,6 +54,10 @@ Import record. `assets/lect09c-membranes_2/import_report.json`.
   `problems/biochemistry-problems/membranes/identify_transporter_type.pgml` and driving force in
   `problems/biochemistry-problems/membranes/driving_force_from_gradient.pgml`. The more advanced
   `coupled_transport_perturbation.pgml` was not used.
+- Osmolarity activity. Students calculate osmolarity in osmoles per liter from molarity and
+  particles per formula unit. The speaker notes distinguish osmolarity (per liter of solution)
+  from osmolality (per kilogram of solvent); the NaCl calculation assumes complete dissociation
+  and is an ideal estimate.
 - The pH prediction on slides 59-60 asks which side has lower pH, then answers that the
   extracellular fluid has higher H+ concentration and therefore lower pH. It is separate from
   the cotransport-gradient exercise on slides 64-65. Slide 64 gives 45 seconds for an individual

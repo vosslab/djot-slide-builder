@@ -74,7 +74,7 @@ transfer task with supplied results: 2 minutes alone, then 2 minutes comparing a
 solo alternative). The key limits the conclusion to the supplied case.
 
 No close BPQ match is listed; no Biology Problems project path or adapted BPQ credit applies.
-Recovered Griffith stages are [griffith-stage-1.svg](assets/lect17c-dna_major_experiments/griffith-stage-1.svg)
+Recovered Griffith stages are `assets/lect17c-dna_major_experiments/griffith-stage-1.svg`
 through `griffith-stage-5.svg`, built from the retained `image_001.jpg`. The five placements retain
 the printed `Copyright 2011 Pearson Education, Inc.` line. The T2-cycle art is
 `assets/lect17c-dna_major_experiments/image_002.png`; its source is the legacy 2024 lecture deck,

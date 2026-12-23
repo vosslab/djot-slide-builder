@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Compare apoptosis and necrotic cell-death patterns with autophagy, a recycling process that can support survival.
+- Compare apoptosis and necrosis with autophagy, a recycling process that can support survival.
 - Explain how signaling can activate apoptosis and protect nearby cells.
 - Use developmental evidence to explain how cell death can shape an organism.
 
@@ -36,10 +36,9 @@ OpenStax, _Biology 2e_, section 9.3. See also 10.4.
 
 @left
 
-- Cell death is the event of a biological cell ceasing to carry out its functions.
-- This may be the result of the natural process of old cells dying and being replaced by new ones
-- may result from such factors as\:
-  - disease, localized injury, or the death of the organism of which the cells are part.
+- A cell dies when it can no longer carry out its functions.
+- Cells also die as part of normal turnover: old cells die and new ones replace them.
+- Disease or local injury can also cause cell death. Cells die when the organism they are part of dies.
 
 @right
 
@@ -51,11 +50,16 @@ OpenStax, _Biology 2e_, section 9.3. See also 10.4.
 
 @body
 
-- Cell death can follow regulated processes or accidental damage.
-- In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. These labels do not make autophagy itself a death process.
-- [Apoptosis]{color=purple} (historically type I cell death) &#8211; a regulated cell-death process with characteristic cell changes
-- [Autophagy]{color=red} (historically linked with type II cell death) &#8211; cytoplasmic recycling that can support survival; it is not by itself proof of cell death
-- [Necrosis]{color=green} &#8211; a cell-death morphology that can be accidental or regulated
+{table-style=comparison}
+| Term | What it describes |
+| --- | --- |
+| [Apoptosis]{color=purple} | Regulated cell death with characteristic changes; signals activate organized dismantling. |
+| [Autophagy]{color=red} | Recycling of cytoplasmic contents that can support survival; autophagy alone is not proof of cell death. |
+| [Necrosis]{color=green} | A pattern of cell death that can follow accidental injury or regulated death. |
+
+@speaker-notes
+
+In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. The label does not mean that autophagy itself is cell death.
 
 @citation
 
@@ -67,9 +71,9 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @body
 
-- [Autophagy]{color=red underline=true} is a process in the [cytoplasm]{color=red} that recycles cell contents, including organelles, and often helps cells survive.
-- Autophagic vacuoles form as cell contents are enclosed and delivered to lysosomes for breakdown and recycling.
-- Vacuoles alone do not show that autophagy caused cell death. Autophagy-dependent cell death requires evidence that the autophagy machinery is necessary for the death.
+- [Autophagy]{color=red underline=true} recycles cell contents, including organelles, in the [cytoplasm]{color=red}. It often helps cells survive.
+- Autophagic vacuoles enclose cell contents and deliver them to lysosomes for breakdown and recycling.
+- Vacuoles alone do not show that autophagy caused cell death. To call cell death autophagy-dependent, there must be evidence that the autophagy machinery is necessary for the death.
 
 === layout: big-image
 
@@ -101,7 +105,7 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @speaker-notes
 
-Separate three claims. Vacuoles are a static observation; they do not establish ongoing autophagy flux. A change in cell death when autophagy machinery is reduced is evidence about dependence, especially when a restoration comparison supports the same interpretation. Neither vacuoles nor one perturbation alone proves the full mechanism.
+Keep three claims separate. Seeing vacuoles does not establish ongoing autophagy flux. If cell death changes when autophagy machinery is reduced, that is evidence about dependence; a restoration comparison can strengthen that interpretation. Neither vacuoles nor one perturbation alone proves the full mechanism.
 
 === layout: two-panels
 
@@ -143,8 +147,8 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 @right
 
 - [*Apoptosis*]{color=purple underline=true} is regulated cell death: signals activate pathways that dismantle a cell in an organized way.
-- The cell breaks into [membrane-bound fragments called apoptotic bodies]{color=purple}; [scavenger cells]{color=purple} take them up and digest them.
-- Keeping cell contents enclosed until uptake [limits enzyme leakage]{color=purple underline=true} and reduces damage to nearby cells.
+- The cell breaks into [membrane-bound fragments called apoptotic bodies]{color=purple}. [Scavenger cells]{color=purple} take up and digest these fragments.
+- Enclosing cell contents until scavenger cells take them up [limits enzyme leakage]{color=purple underline=true} and reduces damage to nearby cells.
 
 === layout: big-image
 
@@ -172,9 +176,9 @@ Original figure scale: 2 micrometres.
 
 @body
 
-- Apoptosis is important in shaping an organism during embryonic development
-- The role of apoptosis in embryonic development was studied in _Caenorhabditis elegans_
-- In _C. elegans_, apoptosis results when proteins that &#8220;accelerate&#8221; apoptosis override those that &#8220;put the brakes&#8221; on apoptosis
+- Apoptosis helps shape organisms during embryonic development.
+- Researchers have studied this role in _Caenorhabditis elegans_.
+- In _C. elegans_, apoptosis occurs when proteins that &#8220;accelerate&#8221; it override proteins that &#8220;put the brakes&#8221; on it.
 
 === layout: big-image
 
@@ -202,8 +206,8 @@ A death signal activates the Ced pathway and its downstream proteases and nuclea
 
 @body
 
-- *Caspases* are the main proteases (enzymes that cut up proteins) that carry out apoptosis
-- Apoptosis can be triggered by
+- *Caspases* are the main proteases (enzymes that cut proteins) that carry out apoptosis.
+- Apoptosis can be triggered by:
   - An extracellular death-signaling ligand
   - DNA damage in the nucleus
   - Protein misfolding in the endoplasmic reticulum
@@ -214,8 +218,8 @@ A death signal activates the Ced pathway and its downstream proteases and nuclea
 
 @body
 
-- Apoptosis evolved early in animal evolution and is essential for the development and maintenance of all animals
-- Apoptosis may be involved in some diseases (for example, Parkinson&#8217;s and Alzheimer&#8217;s); interference with apoptosis may contribute to some cancers
+- Apoptosis evolved early in animal evolution and is essential for animal development and maintenance.
+- Apoptosis may be involved in diseases such as Parkinson&#8217;s and Alzheimer&#8217;s. Interference with apoptosis may contribute to some cancers.
 
 === layout: big-image
 
@@ -231,7 +235,7 @@ Interdigital tissue, cells undergoing apoptosis, and separated digits; scale bar
 
 @body
 
-- Apoptosis is a normal part of the development of hands and feet in humans and paws in other mammals.
+- Apoptosis normally helps shape hands and feet in humans and paws in other mammals.
 
 === layout: one-panel
 
@@ -239,13 +243,13 @@ Interdigital tissue, cells undergoing apoptosis, and separated digits; scale bar
 
 @body
 
-- *Observe:* The images show tissue between developing digits, cells undergoing apoptosis, and separated digits.
-- *Commit individually - 2 minutes:* On paper, write one claim about how apoptosis contributes to digit development. Cite one visible observation and state one conclusion these images alone cannot establish.
-- *Compare and revise - 3 minutes:* Explain your evidence to a partner, then revise or defend your claim in a second sentence. Commit first so your reasoning is visible before discussion.
+- *Observe:* Tissue between developing digits, apoptotic cells, then separated digits.
+- *Commit - 2 min:* Claim how apoptosis helps digit development. Cite one observation and one conclusion these images cannot establish.
+- *Compare and revise - 3 min:* Explain your evidence. Revise your claim or defend it in a second sentence. Write first.
 
 @speaker-notes
 
-Pause for individual writing before pairing. Listen for claims that the pictures identify a specific signal or prove the entire developmental mechanism. Ask students to separate the visible sequence from the broader signaling explanation.
+Give students time to write before they pair up. Listen for claims that the images identify a specific signal or prove the full developmental mechanism. Ask them to separate the visible sequence from the broader signaling explanation.
 
 === layout: one-panel
 
@@ -253,14 +257,14 @@ Pause for individual writing before pairing. Listen for claims that the pictures
 
 @body
 
-- *Supported claim:* Apoptosis removes cells in the tissue between developing digits, helping the digits separate.
-- *Evidence:* The sequence shows interdigital tissue, cells undergoing apoptosis, and a later space between digits.
-- *Limit:* The images do not identify the signal or pathway that initiates cell death. OpenStax describes a cell-signaling mechanism, but this image sequence alone does not test that mechanism.
-- *Revise:* Keep the claim about the role of apoptosis; do not name an unshown trigger.
+- *Claim:* Apoptosis removes cells between developing digits, helping them separate.
+- *Evidence:* The sequence shows tissue between digits, apoptotic cells, then a gap.
+- *Limit:* These images do not identify the signal or pathway that starts cell death.
+- *Revise:* Keep the supported role; do not name an unseen trigger.
 
 @speaker-notes
 
-Connect the evidence to the developmental example in OpenStax section 9.3. Emphasize that a useful biological claim can be well supported while remaining narrower than the full mechanism.
+Connect the evidence to the developmental example in OpenStax section 9.3. A claim can be well supported even when it covers less than the full mechanism.
 
 === layout: multiple-choice
 
@@ -303,25 +307,25 @@ One of the important outcomes of apoptosis is protection of neighboring cells. W
 
 @body
 
-- Describe the nature of a ligand-receptor interaction and state how such interactions initiate a signal-transduction system
-- Compare and contrast G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels
-- List two advantages of a multistep pathway in the transduction stage of cell signaling
-- Explain how an original signal molecule can produce a cellular response when it may not even enter the target cell
+- Describe how a ligand binds a receptor and how that interaction starts signal transduction.
+- Compare G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels.
+- Name two advantages of a multistep pathway in signal transduction.
+- Explain how a signal molecule can trigger a response without entering the target cell.
 
 === layout: one-panel
 
 
 @body
 
-- Define the term _second messenger_; briefly describe the role of these molecules in signaling pathways
-- Explain why different types of cells may respond differently to the same signal molecule
-- Describe the role of apoptosis in normal development and degenerative disease in vertebrates
+- Define _second messenger_ and describe its role in a signaling pathway.
+- Explain why different cell types may respond differently to the same signal molecule.
+- Describe the role of apoptosis in normal development and degenerative disease in vertebrates.
 
 === layout: multiple-choice
 
 @question
 
-Which of the following best describes a signal transduction pathway?
+Which description best fits a signal transduction pathway?
 
 - A. binding of a signal molecule to a cell protein
 - B. catalysis mediated by an enzyme
@@ -412,10 +416,10 @@ Which type of cell signaling involves the release of signaling molecules, known 
 
 @body
 
-- Apoptosis is regulated cell death that can remove damaged, unnecessary, or potentially dangerous cells while limiting damage to neighboring cells.
-- Signaling and internal checkpoints can initiate apoptosis; caspases carry out much of the dismantling.
-- During development, apoptosis removes cells between forming digits. Necrosis often includes cell swelling and membrane rupture, but it can be accidental or regulated.
-- Autophagy recycles cell contents and often supports survival. Call cell death autophagy-dependent only when the death requires autophagy machinery.
+- Apoptosis is regulated cell death that can remove damaged or unnecessary cells while limiting harm nearby.
+- Signals and internal checkpoints can start apoptosis; caspases dismantle the cell.
+- During development, apoptosis removes cells between forming digits. Necrosis often involves swelling and rupture, after injury or regulated death.
+- Autophagy recycles cell contents and often supports survival. Call death autophagy-dependent only when it requires autophagy machinery.
 
 === layout: bookend
 
@@ -424,8 +428,8 @@ Which type of cell signaling involves the release of signaling molecules, known 
 @body
 
 - Ask what evidence distinguishes regulated apoptosis from cell death after injury.
-- Connect cell death to its signal, cellular changes, and effects on neighboring cells.
-- In developmental examples, distinguish the observed role of apoptosis from an untested molecular trigger.
+- Connect cell death with its signal, the changes in the cell, and effects on nearby cells.
+- In developmental examples, separate the observed role of apoptosis from an untested molecular trigger.
 
 === layout: theend
 

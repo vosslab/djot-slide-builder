@@ -97,30 +97,34 @@ The body inset locates the colon; the enlargement shows its normal epithelial li
 @left
 
 - Cancers arise from our own cells
-- A killer T cell is an immune cell
-- Its receptor can recognize a protein fragment displayed on a tumor cell's surface
+- A T cell is an immune cell that can recognize and kill some abnormal cells
+- A receptor is a protein that recognizes a particular target
+- This T cell's receptor can recognize a protein fragment displayed on a tumor cell
+- About how many 1 &micro;m scale bars fit across this cell?
 
 @right
 
-![A magnified image shows several rounded, textured yellow cells clustered together](assets/lect23c-cancer_2_spread/image_005.jpg)
+![A scanning electron micrograph shows a round, textured T lymphocyte about 520 image units wide across its center; the 86-unit scale bar equals 1 &micro;m](assets/lect23c-cancer_2_spread/openstax-42-9-t-lymphocyte.jpg)
 
 @citation
 
-OpenStax, _Biology 2e_, 42.2, "Adaptive Immune Response"; [National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+OpenStax, _Biology 2e_ 42.9 (CC BY-NC-SA 4.0). Adapted from [NCI](https://www.cancer.gov/about-cancer/understanding/what-is-cancer); scale: Matt Russell. Access for free at openstax.org.
 
 @speaker-notes
 
-Some fragments differ from normal ones, and some are shared. Not all cancer cells display unique foreign markers. The receptor recognizes the fragment together with its display protein, MHC class I; students do not need to memorize that name. This photo alone cannot identify an antigen.
+Debrief: about six 1 &micro;m bars fit across the cell, so it is roughly 6 &micro;m wide. Its surface texture alone cannot reveal what target the T cell recognizes. Some fragments differ from normal ones, and some are shared; not all cancer cells display unique foreign markers. The receptor recognizes a fragment together with its display protein, MHC class I; students do not need to memorize that name.
+
+Source: [National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
-# *Recognition Can Still End in a Stop Signal*
+# *Recognition Does Not Guarantee Killing*
 
 @left
 
-- An immune checkpoint helps protect healthy tissue by limiting responses
-- Some tumor cells display PD-L1, which can bind PD-1 and weaken a T-cell response despite recognition
-- The photo shows contact. Can it show which signal passed?
+- A T cell can recognize a tumor cell and still have its response weakened
+- A signal from the tumor cell can reduce the T cell's response
+- The photo shows contact. Can it show whether the T cell's response was weakened?
 
 @right
 
@@ -132,7 +136,7 @@ Some fragments differ from normal ones, and some are shared. Not all cancer cell
 
 @speaker-notes
 
-The cell-cycle checkpoint from Lecture 22E regulates cell division; an immune checkpoint regulates an immune response. Does contact in this picture prove killing? No. Contact is observable, but the outcome is not.
+The cell-cycle checkpoint from Lecture 22E regulates cell division. An immune checkpoint regulates a T cell response. Some tumor cells display PD-L1, which can bind PD-1 on a T cell and weaken its response despite recognition. Does contact in this picture prove killing? No. Contact is observable, but the outcome is not.
 
 === layout: two-panels
 
@@ -151,9 +155,9 @@ The cell-cycle checkpoint from Lecture 22E regulates cell division; an immune ch
 
 @left
 
-- Accumulation of mutations
-- Subpopulations of cancer cells
-- Heterogeneity within a tumor
+- Mutations can make cancer cells differ from one another
+- If a variant cell divides more or survives longer, its descendants can become a larger share of the tumor
+- This can produce distinct subpopulations and variation within a tumor
 
 @right
 
@@ -217,11 +221,11 @@ About 1 million cells or 1-2 mm is a traditional rough example, not a universal 
 
 @left
 
-- [Benign tumors]{color=red} remain localized
-  - localized growth, slow expansion
-- [Malignant tumors]{color=red} can invade nearby tissue; growth rates vary
+- [Benign tumors]{color=red} remain localized and do not invade nearby tissue
+- [Malignant tumors]{color=red} can invade nearby tissue
   - They can spread to other parts of the body (metastasize)
   - A distant growth may form a secondary tumor
+- Growth speed and cell appearance vary and do not by themselves show whether a tumor is benign or malignant
 
 @right
 
@@ -233,7 +237,7 @@ About 1 million cells or 1-2 mm is a traditional rough example, not a universal 
 
 @speaker-notes
 
-Compare the labeled cell features: the benign cells are more uniform, while the malignant cells differ in appearance.
+The benign cells look more uniform. Malignant cells differ in appearance, but appearance alone does not determine whether a tumor is benign or malignant. Invasion into nearby tissue distinguishes malignant growth.
 
 === layout: one-panel
 
@@ -310,8 +314,8 @@ Follow the labeled epithelial progression from a genetically altered cell throug
 
 @left
 
-- Cancer cells invade tissues such as skin, bone, lungs, liver, and intestine; a primary tumor forms.
-- Cells break away and travel through blood or lymph; secondary tumors may form and keep growing after the primary tumor is removed or killed.
+- A primary tumor forms where cancer began, then may invade nearby tissue.
+- Some cells break away, travel through blood or lymph, and establish growth at a distant site.
 
 @right
 
@@ -319,7 +323,7 @@ Follow the labeled epithelial progression from a genetically altered cell throug
 
 @speaker-notes
 
-Sequence: cancer cells invade tissues (including skin, bone, lungs, liver, and intestine), a primary tumor forms, cells break away and travel through the bloodstream or lymphatic system, and secondary metastatic tumors may continue growing even after the primary tumor is killed or removed.
+A primary tumor forms where the cancer began. Then some cancer cells invade nearby tissue, break away, and travel through the bloodstream or lymphatic system. Some survive, leave the circulation, and establish growth at a distant site as a secondary tumor. A secondary tumor may continue growing even after the primary tumor is removed or killed.
 
 === layout: two-panels
 
@@ -327,9 +331,9 @@ Sequence: cancer cells invade tissues (including skin, bone, lungs, liver, and i
 
 @left
 
-- 1. Invading tissues, entering bloodstream
-- 2. Transported by circulatory system
-- 3. Exiting circulation, forming metastases in organs
+- 1. A primary tumor forms where the cancer began.
+- 2. Some cells invade nearby tissue and enter blood or lymph.
+- 3. Some travel, leave circulation, and establish growth at a distant site.
 
 @right
 
@@ -341,13 +345,16 @@ Sequence: cancer cells invade tissues (including skin, bone, lungs, liver, and i
 
 @left
 
-- A: cancer cells detected in a blood sample.
-- B: a growing distant mass matches the original tumor.
-- C: cancer cells cross a boundary beside the primary tumor.
+{table-style=standard}
+| Observation | Finding |
+| --- | --- |
+| C | Cancer cells cross a boundary beside the primary tumor. |
+| A | Cancer cells are detected in a blood sample. |
+| B | A growing distant mass matches the original tumor. |
 
 @right
 
-What possible route do these findings support? Write your order and reason before comparing (60 sec). Then compare with a partner or revise solo (60 sec). Why don't cancer cells in a blood sample alone show that metastasis succeeded?
+Order the findings and give a reason (60 s). Compare or revise (60 s). Why don't cells in blood alone show successful metastasis?
 
 @speaker-notes
 
@@ -359,13 +366,18 @@ Give students 60 seconds to commit an order and a reason individually on paper. 
 
 @body
 
-- The possible route is C -> A -> B: C shows invasion across tissue beside the primary tumor; A shows cells in circulation; B shows a growing mass at a distant site that matches the original tumor.
-- B is the first observation here that supports an established secondary tumor. A blood sample shows circulating cells, but not that they survived, left circulation, or grew at another site.
-- A matching, growing distant mass is evidence of metastasis; cells in blood alone show transport, not an established secondary growth.
+{table-style=standard}
+| Order | What the observation shows |
+| --- | --- |
+| C | Cancer cells invade tissue beside the primary tumor. |
+| A | Cancer cells are in circulation. This shows transport, not successful spread. |
+| B | A matching mass is growing at a distant site, supporting an established secondary tumor. |
+
+Route: C -> A -> B. Cells in blood alone do not show survival, exit from circulation, or growth elsewhere.
 
 @speaker-notes
 
-Use C -> A -> B to distinguish local invasion, transport, and establishment at a distant site. Emphasize that circulating cells alone do not establish that metastasis succeeded. Have students revise their original order or reasoning before moving on.
+Use C -> A -> B to distinguish local invasion, transport, and growth at a distant site. Blood-borne cells alone do not show that metastasis succeeded. Have students revisit their first answer before moving on.
 
 === layout: two-panels
 
@@ -377,10 +389,10 @@ Use C -> A -> B to distinguish local invasion, transport, and establishment at a
 
 @right
 
-- 1. A tumor grows from one cancer cell.
-- 2. Cancer cells invade nearby glandular tissue.
-- 3. Cells travel through blood or lymph vessels.
-- 4. Cells may survive and form a distant metastatic tumor.
+- 1. A primary tumor grows where the cancer began.
+- 2. Some cancer cells invade nearby glandular tissue.
+- 3. Some cells travel through blood or lymph vessels.
+- 4. Some cells survive and establish a distant metastatic tumor.
 
 @citation
 
@@ -412,16 +424,14 @@ Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 === layout: one-panel
 
-# *Summary*
+# *Check: Do all cells in a tumor behave alike?*
 
 @body
 
-- Cancer development\: multistep model
-- Multiple genetic changes can contribute; no universal mutation count defines cancer
-- Oncogenes and tumor-suppressor genes
-- Cancer cell evolution and heterogeneity
-- Immune system's role in targeting cancer cells
-- Cancer cells evade immune system
+- Predict: Could tumor cells differ in how they respond to immune defenses?
+- Cancer develops through multiple steps; no mutation count defines it.
+- Oncogenes and tumor-suppressor genes can contribute to cancer.
+- Tumors evolve; cells may differ and evade immune elimination.
 
 === layout: one-panel
 
@@ -429,12 +439,9 @@ Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 @body
 
-- Benign vs. malignant tumors
-- Malignant tumors can invade nearby tissue and may metastasize; rates of growth and spread vary
-- Carcinogenesis\: cancer cells outcompete normal cells
-- Angiogenesis\: formation of new blood vessels
-- Blood vessels supply oxygen and nutrients that support further tumor growth
-- Replicative immortality is distinct from angiogenesis and blood supply
+- Benign tumors stay at their original site; malignant tumors invade and may metastasize.
+- Cancer-cell growth and spread vary. Cancer cells can outcompete normal cells.
+- Angiogenesis forms vessels that supply a tumor; replicative immortality is a separate capability.
 
 === layout: one-panel
 
@@ -442,11 +449,8 @@ Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 @body
 
-- Cancer progression\: metastasis
-- Primary and secondary tumor formation
-- Steps of metastasis\: invasion, transport, new metastases
-- Metastasis influenced by blood flow patterns
-- Hostile bloodstream environment\: few cells survive
+- Metastasis can establish a secondary tumor after invasion and transport.
+- Blood flow can influence where cells travel; few survive the bloodstream.
 
 === layout: bookend
 
@@ -454,9 +458,8 @@ Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 @body
 
-- Tumor growth and spread are related stages of cancer progression.
-- Invasion crosses into nearby tissue; successful spread can establish a secondary tumor.
-- Track the evidence: location, movement, and growth at a new site.
+- Invasion enters nearby tissue; successful metastasis establishes distant growth.
+- Track location, movement, and growth at a new site.
 
 === layout: theend
 

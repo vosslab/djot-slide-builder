@@ -114,7 +114,7 @@ How many chromosomes do humans have in diploid cells?
 - Crucian carp\: 100
 
 @speaker-notes
-These are chromosome counts per cell. E. coli has one chromosome; the eukaryotic counts shown here are diploid counts. The old course list said "Carp: 104" without naming a species; carp counts vary by species. Crucian carp has 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
+These counts are per cell. E. coli has one chromosome; the eukaryotic counts shown here are diploid. The earlier course list gave "Carp: 104" without naming a species. Carp counts vary by species; crucian carp has 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
 
 === layout: one-panel
 
@@ -131,7 +131,7 @@ These are chromosome counts per cell. E. coli has one chromosome; the eukaryotic
 - Crucian carp\: 100
 
 @speaker-notes
-The earlier course list said "Carp: 104" without naming a species. Carp chromosome counts vary by species; this entry names crucian carp, with 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
+The earlier course list gave "Carp: 104" without naming a species. Counts vary by species; this entry names crucian carp, which has 100 chromosomes. See https://pmc.ncbi.nlm.nih.gov/articles/PMC3833740/.
 
 === layout: section
 
@@ -290,13 +290,13 @@ About how many base pairs are in one haploid copy of a human genome?
 
 @body
 
-- The goals of the Human Genome Project include
-  - identifying all the genes in human DNA
-  - determining the sequences of the more than 3 billion base pairs in human DNA
-  - storing this information in databases
-  - improving tools for data analysis
-  - transferring related technologies to the private sector
-  - addressing the ethical, legal, and social issues that would arise from this knowledge
+- The Human Genome Project set out to:
+  - identify all the genes in human DNA
+  - determine the sequences of more than 3 billion base pairs in human DNA
+  - store the information in databases
+  - improve tools for data analysis
+  - transfer related technologies to the private sector
+  - address the ethical, legal, and social issues raised by this knowledge
 
 === layout: one-panel
 
@@ -332,7 +332,7 @@ About how many base pairs are in one haploid copy of a human genome?
 - South American lungfish\: about 91,000 Mbp (about 91 Gbp)
 
 @speaker-notes
-The values compare one haploid genome copy. The South American lungfish estimate is about 91,000 Mbp, or 91 Gbp. See https://www.nature.com/articles/s41586-024-07830-1.
+Each value is for one haploid genome copy. The South American lungfish estimate is about 91,000 Mbp, or 91 Gbp. See https://www.nature.com/articles/s41586-024-07830-1.
 
 === layout: one-panel
 
@@ -632,10 +632,14 @@ Spring 2024 BIOL 301 Lecture 17B, "Number of Genes" (slide 49).
 
 @body
 
-- Human: 3,080 Mbp and 20,338 genes
-- Corn: 2,300 Mbp and 39,656 genes
-- Rice: 420 Mbp and 32,000 genes
-- Choose one comparison. On paper or in a typed note, name the two rows and write one sentence judging the claim. Commit in 45 seconds so your first reasoning is visible.
+{table-style=standard}
+| Organism | DNA amount (Mbp) | Genes |
+| --- | --- | --- |
+| Human | 3,080 | 20,338 |
+| Corn | 2,300 | 39,656 |
+| Rice | 420 | 32,000 |
+
+- Choose two rows and write one sentence judging the claim, on paper or in a typed note. Commit within 45 seconds so your first reasoning is visible.
 - Compare with a partner for 60 seconds. Revise your sentence in 20 seconds and mark what changed.
 
 @citation
@@ -651,10 +655,15 @@ The local spreadsheet labels DNA amount as base pairs while its values are in mi
 
 @body
 
-- Corn has less DNA than humans in this dataset (2,300 vs. 3,080 Mbp) but more listed genes (39,656 vs. 20,338).
-- Rice also has less DNA than humans (420 Mbp) and more listed genes (32,000).
-- These comparisons reject a simple rule that more DNA means more genes. They do not measure whole-organism complexity.
-- Protein-coding gene counts are approximate and do not measure all genes or protein diversity. OpenStax notes that cells in a multicellular organism share the genome while different tissues produce different protein sets; gene expression helps determine that difference.
+{table-style=standard}
+| Comparison | DNA amount | Listed genes |
+| --- | --- | --- |
+| Corn vs. humans | 2,300 vs. 3,080 Mbp | 39,656 vs. 20,338 |
+| Rice vs. humans | 420 vs. 3,080 Mbp | 32,000 vs. 20,338 |
+
+- These data reject a simple rule: more DNA means more genes.
+- They do not measure organismal complexity. Counts are approximate; they cover protein-coding genes, not all genes or protein diversity.
+- Cells can share a genome yet produce different proteins as gene expression varies by tissue.
 
 @citation
 
@@ -772,9 +781,9 @@ This retained graphic presents an alternate historical grouping of genome-sequen
 @body
 
 - Chromosome number, DNA amount, and gene count describe different properties.
-- A larger genome does not necessarily contain more protein-coding genes.
-- Genome size and gene count do not, by themselves, measure biological complexity.
-- Gene expression and protein production help explain how cells with the same genome can differ.
+- A larger genome does not always contain more protein-coding genes.
+- Genome size and gene count alone do not measure biological complexity.
+- Gene expression helps cells with the same genome produce different proteins.
 
 === layout: theend
 

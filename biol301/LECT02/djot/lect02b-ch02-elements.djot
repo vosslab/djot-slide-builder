@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Distinguish an element, atom, isotope, ion, and compound.
-- Use protons, neutrons, and electrons to describe atomic identity, mass, and charge.
-- Predict how valence electrons shape bonding and molecular form.
-- Distinguish covalent, ionic, hydrogen-bond, and van der Waals attractions.
-- Track atoms as chemical reactions rearrange them into new molecules.
+- Distinguish elements, atoms, isotopes, ions, and compounds.
+- Use subatomic particles to describe atomic identity, mass, and charge.
+- Predict how valence electrons shape bonds and molecules.
+- Compare covalent, ionic, hydrogen-bond, and van der Waals attractions.
+- Track atoms as reactions rearrange them.
 
 @citation
 
@@ -34,9 +34,7 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @body
 
-- Sections 2.1, 2.2, and 2.3 review atoms and bonds, water, and carbon.
-- We will build on these ideas throughout the course.
-- You do not need to remember every detail now. This review helps you see what may be useful to revisit.
+- Quick check: Name one idea you can explain and one to revisit.
 
 === layout: two-panels
 
@@ -44,13 +42,13 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @left
 
-- 2.1 Atoms, isotopes, ions, molecules, and bonds: essential elements; atomic structure and periodic table; tracers; covalent, ionic, hydrogen bonds; van der Waals; shape; reactions
-- 2.2 Water: polarity; hydrogen bonds; hydrophilic and hydrophobic substances; solutes, solvents, solutions; pH and buffers
+- 2.1 Atoms and bonds: structure, isotopes, tracers, shape, reactions
+- 2.2 Water: polarity, hydrogen bonds, solutions, pH, buffers
 
 @right
 
-- 2.3 Carbon: organic compounds and chains; structural and geometric isomers; enantiomers; functional groups; ATP as energy
-- LECT02B focuses on Section 2.1; LECT02C develops Section 2.2; LECT03C develops Section 2.3.
+- 2.3 Carbon: organic compounds, chains, isomers, functional groups, ATP
+- LECT02B covers 2.1; LECT02C covers 2.2; LECT03C covers 2.3.
 
 === layout: section
 
@@ -67,9 +65,9 @@ OpenStax, _Biology 2e_, section 2.1.
 @body
 
 - Matter has mass and occupies space.
-- An element is a substance that ordinary chemical reactions cannot break down into simpler substances.
-- A compound contains two or more elements in a fixed ratio.
-- A compound can have properties unlike those of its component elements.
+- Chemical reactions cannot break elements into simpler substances.
+- Compounds contain two or more elements in fixed ratios.
+- Their properties can differ from those of their component elements.
 
 === layout: one-panel
 
@@ -945,7 +943,7 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @body
 
-- Classify each connection and give one reason. 90 seconds.
+- Classify each connection and give one reason (90 s).
   - O-H within one water molecule
   - C-C within ethane (C~2~H~6~)
   - Na^+^ attracted to Cl^-^ in a salt crystal
@@ -957,7 +955,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Have students record and commit their first answers on paper (90 seconds), compare particles and connections with a partner (60 seconds), then revise and mark one change (30 seconds). Emphasize that O-H within one water molecule is covalent, while the dotted attraction joins two molecules. A salt crystal is an ionic lattice, not a set of NaCl molecules. Invite a pair to explain one revision before showing the feedback.
+Have students record answers (90 s), compare (60 s), then revise and mark one change (30 s). O-H within water is covalent; the dotted attraction joins molecules. A salt crystal is an ionic lattice, not separate NaCl molecules. Invite one pair to explain a revision.
 
 === layout: two-panels
 
@@ -965,14 +963,14 @@ Have students record and commit their first answers on paper (90 seconds), compa
 
 @left
 
-- Within one water molecule, O-H is *polar covalent*: oxygen and hydrogen share electrons unequally.
-- Within ethane, C-C is *nonpolar covalent*: the atoms share electrons.
+- Within water, O-H is *polar covalent*: electrons are shared unequally.
+- Within ethane, C-C is *nonpolar covalent*: electrons are shared nearly equally.
 
 @right
 
-- Between Na^+^ and Cl^-^ ions in a salt crystal, the attraction is *ionic*.
-- Between water molecules, O-H &middot;&middot;&middot;&middot; O is a *hydrogen bond*. The dots mark an attraction between molecules, not a second covalent bond.
-- Van der Waals interactions are also between nearby particles, but they arise from temporary or induced charge differences.
+- Na^+^ and Cl^-^ attract ionically in a salt crystal.
+- O-H &middot;&middot;&middot;&middot; O between waters is a *hydrogen bond*, not a covalent bond.
+- Van der Waals interactions arise from temporary or induced charge differences.
 
 === layout: section
 
@@ -984,9 +982,9 @@ Have students record and commit their first answers on paper (90 seconds), compa
 
 @body
 
-- A molecule&#8217;s shape is usually very important to its function
-- A molecule&#8217;s shape is determined by the positions of its atoms&#8217; orbitals
-- In a covalent bond, the _s_ and _p_ orbitals may hybridize, creating specific molecular shapes
+- A molecule's shape often affects its function.
+- The positions of its atoms' orbitals help determine its shape.
+- In covalent bonds, _s_ and _p_ orbitals may hybridize to form orbitals with specific shapes.
 
 === layout: big-image
 
@@ -1084,9 +1082,9 @@ Give students 20 seconds to count the labeled H and O atoms on each side before 
 
 @question
 
-A historical iron-deficiency example: which choice names a plant source of nonheme iron?
+A historical iron-deficiency example: which is a plant source of nonheme iron?
 
-- A) Historical distractor: mix fine metallic iron filings into cereal.
+- A) Historical distractor: mix fine iron filings into cereal.
 - B) Historical distractor: suck on rusty nails.
 - C) Cast-iron cookware and spinach, a plant source of nonheme iron.
 - D) Red meat, a source of heme iron.
@@ -1100,7 +1098,7 @@ A historical iron-deficiency example: which choice names a plant source of nonhe
 
 @body
 
-- Water is a polar molecule because of the presence of polar \_\_\_\_\_\_\_\_\_\_\_ bonds.
+- Water is polar because its \_\_\_\_\_\_\_\_\_\_\_ bonds are polar.
   - A) ionic
   - B) covalent
   - C) hydrogen
@@ -1108,17 +1106,18 @@ A historical iron-deficiency example: which choice names a plant source of nonhe
 
 => appear
 - [Answer\: B]{color=red}
+- Water's O-H bonds are polar covalent. Its bent shape keeps their dipoles from canceling, so the molecule is polar.
 
 === layout: one-panel
 
 
 @body
 
-- Living systems differ from non-living systems in that
-  - A) living systems are composed largely of unusual  elements.
+- Which statement best describes elemental composition and organization in living systems?
+  - A) living systems are composed largely of unusual elements.
   - B) living systems are composed largely of elements with large (high) atomic numbers.
   - C) living systems contain large percentages (greater than 10%) of nine elements.
-  - D) living systems combine simple elements in unique combinations.
+  - D) living systems combine common elements in characteristic ways.
 
 => appear
 - [Answer\: D]{color=red}
@@ -1133,13 +1132,13 @@ A historical iron-deficiency example: which choice names a plant source of nonhe
 
 @left
 
-- 2.1 Atoms, isotopes, ions, molecules, and bonds: essential elements; atomic structure and periodic table; tracers; covalent, ionic, hydrogen bonds; van der Waals; shape; reactions
-- 2.2 Water: polarity; hydrogen bonds; hydrophilic and hydrophobic substances; solutes, solvents, solutions; pH and buffers
+- 2.1 Atoms and bonds: structure, isotopes, tracers, shape, reactions
+- 2.2 Water: polarity, hydrogen bonds, solutions, pH, buffers
 
 @right
 
-- 2.3 Carbon: organic compounds and chains; structural and geometric isomers; enantiomers; functional groups; ATP as energy
-- LECT02B focuses on Section 2.1; LECT02C develops Section 2.2; LECT03C develops Section 2.3.
+- 2.3 Carbon: organic compounds, chains, isomers, functional groups, ATP
+- LECT02B covers 2.1; LECT02C covers 2.2; LECT03C covers 2.3.
 
 === layout: bookend
 
@@ -1147,10 +1146,11 @@ A historical iron-deficiency example: which choice names a plant source of nonhe
 
 @body
 
-- An element is defined by its protons; isotopes differ in neutrons, and ions differ in electrons.
-- Valence electrons help predict an atom's bonding and chemical behavior.
-- Covalent bonds share electrons; ionic attractions join oppositely charged ions; hydrogen bonds and van der Waals interactions act between nearby particles.
-- Chemical reactions rearrange atoms as bonds break and form.
+- Protons define an element; isotopes differ in neutrons, ions in electrons.
+- Valence electrons help predict bonding and chemical behavior.
+- Covalent bonds share electrons; ionic attractions join oppositely charged ions.
+- Hydrogen bonds and van der Waals interactions act between nearby particles.
+- Reactions rearrange atoms as bonds break and form.
 
 === layout: theend
 

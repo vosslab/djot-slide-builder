@@ -116,7 +116,9 @@ word in the prior rendering. Summary and key takeaways now distinguish polysacch
 monosaccharides and disaccharides when describing polymers.
 
 The dehydration question was checked against the source answer D and now identifies nucleic
-acids, with phosphodiester linkage and paired phosphate release rather than water. The
-macromolecule table distinguishes carbohydrate family from polymer and describes glycerol and
+acids, with phosphodiester linkage and paired phosphate release rather than water. The labeling
+question distinguishes guanine, which can label both DNA and RNA but not phospholipids, from
+thymidine, which labels DNA but not RNA. The macromolecule table distinguishes the carbohydrate
+family from polymers and describes glycerol and
 fatty acids as fat components rather than universal lipid monomers. It also qualifies the
 simple-carbohydrate formula and lipid element statements to avoid overgeneralizing.

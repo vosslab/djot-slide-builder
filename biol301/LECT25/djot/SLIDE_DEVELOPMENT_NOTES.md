@@ -23,7 +23,7 @@ establishes.
 The Unit 3 Biology Problems match review found no close ready-to-use match for this
 post-translational regulation topic. No BPQ material was adapted. Recovered artwork was compared
 with
-[lect25b-post-translation.pdf](../../old/Current-Unit_3-Spring_2024/lect25b-post-translation.pdf):
+`../../old/Current-Unit_3-Spring_2024/lect25b-post-translation.pdf`:
 the regulation diagram is from page 2, the precursor-cleavage figure from page 8, and the proteasome
 diagram from page 20. The page 18 proteasome-complex figure precedes the page 19 degradation-process
 figure in the preserved sequence. The page 12 figure label is masked while its source text and
@@ -33,11 +33,12 @@ legacy illustrations is unverified; no new license claim is made.
 ## [lect25c-develop_biology.djot](lect25c-develop_biology.djot)
 
 OpenStax, *Biology 2e*, sections 16.4, 43.6-43.7, and 27.2 provide limited support: 16.4 covers
-transcriptional control; 43.6 and 43.7 support parts of early development, differentiation,
-signaling, and axes; 27.2 supplies anterior/posterior terminology. The deck does not cover all of
-43.6-43.7. Maternal cytoplasmic determinants and localized mRNA are retained as course material but
-are not established by those cited OpenStax passages. The legacy time-sequence image illustrates
-developmental stages, not head-to-tail position or a specific signaling gradient.
+transcriptional control; 43.6 and 43.7 cover parts of early development, differentiation, signaling,
+and axes; 27.2 supplies anterior/posterior terminology. The deck does not cover all of 43.6-43.7.
+The cited passages do not establish the retained course material on maternal cytoplasmic
+determinants and localized mRNA. The legacy time-sequence image shows developmental stages, not an
+embryo's head-to-tail axis or a specific signaling gradient; the slide introduces positional cues
+separately.
 
 "Read A Cell Lineage Carefully" asks students to decide whether observed descendants prove that a
 precursor was already committed. Individual response takes 90 seconds, partner comparison 2 minutes,
@@ -51,7 +52,7 @@ development. The related transfer case and key are in
 
 No developmental-biology BPQ match was found; no BPQ content was adapted. Recovered figures were
 checked against
-[lect25c-develop_biology.pdf](../../old/Current-Unit_3-Spring_2024/lect25c-develop_biology.pdf): the
+`../../old/Current-Unit_3-Spring_2024/lect25c-develop_biology.pdf`: the
 cytoplasmic-determinants diagram is page 9, induction is page 13, and the three MyoD stages are
 pages 16-18. Integrated labels, leaders, and printed Pearson credits are retained. OpenStax text
 credit is separate on slides that combine it with Pearson art. The embryo photograph on slide 4 is

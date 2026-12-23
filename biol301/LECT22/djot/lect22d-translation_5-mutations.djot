@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Distinguish substitutions, insertions, and deletions by their effects on an amino-acid sequence
-- Classify silent, missense, nonsense, and frameshift outcomes from supplied evidence
-- Separate a change in protein sequence from evidence about protein function
+- Classify substitutions, insertions, and deletions by their sequence effects.
+- Use evidence to identify silent, missense, nonsense, and frameshift outcomes.
+- Separate a protein-sequence change from evidence about function.
 
 @citation
 
@@ -46,9 +46,9 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 
 @body
 
-- *Mutations* are changes in the genetic material of a cell or virus
-- *Point mutations* are chemical changes in just one base pair of a gene
-- The change of a single nucleotide in a DNA template strand can lead to the production of an abnormal protein
+- A *mutation* changes genetic material in a cell or virus.
+- A *point mutation* changes one base pair in a gene.
+- A nucleotide change can alter the protein sequence.
 
 === layout: two-panels
 
@@ -148,10 +148,10 @@ True or False? A mutation always causes a mutant phenotype.
 
 @body
 
-- A *base-pair substitution* replaces one nucleotide and its partner with another pair of nucleotides. There are three types\:
-- [*Silent mutations*]{color=green} have no effect on the amino acid produced by a codon because of redundancy in the genetic code
-- [*Missense mutations*]{color=purple} change the amino acid specified by a codon to another amino acid
-- [*Nonsense mutations*]{color=red} change an amino-acid codon to a stop codon, ending translation early in the sequence shown
+- A *base-pair substitution* replaces one base pair with another. It can:
+- [*Silent*]{color=green}: leave the codon's amino acid unchanged
+- [*Missense*]{color=purple}: change the amino acid
+- [*Nonsense*]{color=red}: create a stop codon and end translation early
 
 @speaker-notes
 
@@ -236,16 +236,16 @@ Stop codons terminate translation. A shortened sequence often disrupts protein f
 
 @question
 
-Accuracy in translation of mRNA into a polypeptide depends on which combination of steps?
+Which steps both help translation add the correct amino acid?
 
-- A) pairing of the mRNA codon with the tRNA anticodon only
-- B) attachment of an amino acid to a tRNA only
-- C) pairing of the mRNA codon with the tRNA anticodon and attachment of the correct amino acid to that tRNA
-- D) formation of a peptide bond only
+- A) Codon-anticodon pairing only
+- B) Amino-acid attachment to tRNA only
+- C) Codon-anticodon pairing and correct amino-acid attachment
+- D) Peptide-bond formation only
 
 @answer
 
-C. Both codon-anticodon pairing and attachment of the correct amino acid to the tRNA matter.
+C. Both codon-anticodon pairing and correct amino-acid attachment matter.
 
 @citation
 
@@ -257,16 +257,17 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @body
 
-No function data are available.
+{table-style=comparison column-widths="1,2,3"}
+| Case | Change | Sequence |
+| --- | --- | --- |
+| Ref. | Reference | Met-Gly-Ser-Trp-Stop |
+| A | 1-base substitution | Met-Gly-Ser-Trp-Stop |
+| B | 1-base substitution | Met-Gly-Thr-Trp-Stop |
+| C | 1-base substitution | Met-Gly-Ser-Stop |
+| D | Insert 1 base after codon 2 | First 2 residues match; downstream differs |
 
-- Reference: Met-Gly-Ser-Trp-Stop
-- A, one-base substitution: Met-Gly-Ser-Trp-Stop
-- B, one-base substitution: Met-Gly-Thr-Trp-Stop
-- C, one-base substitution: Met-Gly-Ser-Stop
-- D, one-base insertion after codon 2: First two residues match; downstream sequence differs.
-
-*Write first (2 min):* Classify A-D and mark a limit on function claims so you can check your reasoning.
-*Compare evidence (3 min)* in pairs or solo. *Revise one line (1 min).*
+*Write (2 min):* Classify A-D; mark what sequences cannot show. *Compare (3 min); revise (1 min).*
+Sequence outcomes alone do not show protein function.
 
 @speaker-notes
 
@@ -278,12 +279,12 @@ Students classify from observed outcomes, not assumed disease effects. A is unch
 
 @body
 
-- A: The observed sequence matches the reference (silent outcome); this does not prove expression or function is unchanged.
-- B: Thr replaces Ser (missense); this sequence alone does not establish a functional effect.
-- C: Translation ends earlier (nonsense); function may be disrupted, but no functional result is supplied.
-- D: The insertion shifts the downstream reading frame. Function may be affected, but is not measured.
+- A: The sequence matches the reference (silent outcome); expression or function may still differ.
+- B: Thr replaces Ser (missense); sequence alone does not show the functional effect.
+- C: Translation ends early (nonsense); function may be disrupted, but it was not measured.
+- D: The insertion shifts the downstream frame; its functional effect was not measured.
 
-The evidence supports different sequence outcomes. Protein function requires separate evidence.
+Sequence outcomes and protein function require separate evidence.
 
 @speaker-notes
 
@@ -295,10 +296,10 @@ Ask what the table directly shows before discussing what might follow. Correct a
 
 @body
 
-- *Insertions* and *deletions* are additions or losses of nucleotide pairs in a gene
-- The effect on the translated sequence depends partly on how many nucleotides are added or removed
-- A change not divisible by three shifts the [_reading frame_]{underline=true} downstream; a multiple of three changes sequence length without shifting the remaining frame
-- Sequence changes alone do not show whether protein function changes
+- An *insertion* adds nucleotide pairs; a *deletion* removes them.
+- If the number added or removed is not divisible by three, the [_reading frame_]{underline=true} shifts downstream.
+- A change of three or a multiple of three changes sequence length without shifting the remaining frame.
+- A sequence change alone does not show whether protein function changes.
 
 === layout: big-image
 
@@ -449,10 +450,10 @@ Types of point mutations diagram
 
 @body
 
-- Describe the understanding of the relationship between genes and enzymes
-- Briefly explain how information flows from gene to protein
-- Compare transcription and translation in bacteria and eukaryotes
-- Explain what it means to say that the genetic code is redundant and unambiguous
+- Describe how research by Garrod, Beadle, and Tatum helped explain the relationship between genes and enzymes.
+- Briefly explain how information flows from a gene to a protein.
+- Compare transcription and translation in bacteria and eukaryotes.
+- Explain what it means for the genetic code to be redundant and unambiguous.
 
 === layout: one-panel
 
@@ -471,8 +472,8 @@ Types of point mutations diagram
 
 @body
 
-- Include the following terms in a description of [transcription]{underline=true}\: mRNA, RNA polymerase, exons, poly A tail, 5&prime; cap, the promoter, the terminator, the transcription unit, initiation, elongation, termination, and introns
-- Include the following terms in a description of [translation]{underline=true}\: tRNA, ribosomes, initiation, elongation, and termination
+- Describe [transcription]{underline=true} using these terms: mRNA, RNA polymerase, exons, poly-A tail, 5&prime; cap, promoter, terminator, transcription unit, initiation, elongation, termination, and introns.
+- Describe [translation]{underline=true} using these terms: tRNA, ribosomes, initiation, elongation, and termination.
 
 === layout: two-panels
 
@@ -572,10 +573,10 @@ A point mutation that changes a codon specifying an amino acid into a stop codon
 
 @body
 
-- A mutation describes a change in DNA; its translation outcome depends on codons and the reading frame.
-- Substitutions can leave the amino-acid sequence unchanged, replace an amino acid, or create an early stop.
-- A one-base insertion or deletion can shift the reading frame; a three-base deletion can remove one amino acid without shifting the rest.
-- A sequence change and a change in protein function are related but distinct claims.
+- A mutation changes DNA; its translation outcome depends on codons and reading frame.
+- Substitutions can leave a sequence unchanged, replace an amino acid, or create an early stop.
+- One-base insertions or deletions can shift the frame; three-base insertions or deletions change sequence length without shifting it.
+- Sequence changes and changes in protein function are distinct claims.
 
 === layout: theend
 

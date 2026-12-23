@@ -36,7 +36,7 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- Cells process signals through three steps\:
+- Cells process signals in three steps\:
   - *Reception* &#8211; receive the signal
   - *Transduction* &#8211; amplify and transmit the signal
   - *Response* &#8211; react to the signal
@@ -68,14 +68,11 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- Intracellular
-  - Nuclear receptor: Which response can follow ligand binding here? Gene expression.
-  - Ligand-bound cytoplasmic receptors can move into the nucleus.
-  - Some cytoplasmic-receptor pathways support immune responses.
-- Cell surface (transmembrane proteins)
-  - G-protein coupled receptors (GPCR)
-  - Receptor tyrosine kinases (RTK)
-  - Ligand-gated ion channels (LGIC)
+{table-style=standard}
+| Receptor location | Examples |
+| --- | --- |
+| Intracellular | Nuclear and cytoplasmic receptors |
+| Cell surface | G-protein-coupled receptors (GPCRs); receptor tyrosine kinases (RTKs); ligand-gated ion channels (LGICs) |
 
 === layout: section
 
@@ -87,10 +84,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that are transported to [distant organs]{color=red} to regulate physiology and behavior.
-  - Hormones are required for the correct development of animals, plants and fungi.
-- In vertebrates, [endocrine glands]{color=red} are specialized organs that secrete hormones into the [endocrine signaling system]{color=red}.
-- This vague definition of a hormone means many different classes of molecule can be defined as hormones
+- In endocrine signaling, [*hormones*]{color=red underline=true} are [signaling molecules]{color=red} that travel to [distant target cells]{color=red} and regulate physiology and behavior.
+  - Hormones are needed for normal development in animals, plants, and fungi.
+- In vertebrates, [endocrine glands]{color=red} secrete hormones into the blood for transport to distant targets.
 
 === layout: one-panel
 
@@ -101,8 +97,8 @@ OpenStax, _Biology 2e_, section 9.1.
 - [eicosanoids]{color=red} (e.g. prostaglandins and thromboxanes)
 - [steroids]{color=red} (e.g. oestrogen and brassinosteroid)
 - [amino acid derivatives]{color=red} (e.g. epinephrine and auxin)
-- [protein / peptides]{color=red} (e.g. insulin and CLE peptides)
-- [gases]{color=red} (e.g ethylene and nitric oxide)
+- [proteins and peptides]{color=red} (e.g., insulin and CLE peptides)
+- [gases]{color=red} (e.g., ethylene and nitric oxide)
 
 === layout: one-panel
 
@@ -110,13 +106,8 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- Eicosanoids are signaling molecules made by the oxidation of polyunsaturated fatty acids (PUFAs) that are, similar to arachidonic acid, 20 carbon units in length
-- Eicosanoids function in diverse physiological systems\:
-  - inflammation, allergy, fever;
-  - abortion and normal childbirth;
-  - perception of pain;
-  - regulating cell growth;
-  - controlling blood pressure
+- Eicosanoids form when polyunsaturated fatty acids (PUFAs) are oxidized. Arachidonic acid and related eicosanoids have 20 carbon atoms.
+- Eicosanoids affect inflammation, allergy, fever, abortion and childbirth, pain, cell growth, and blood pressure.
 
 === layout: one-panel
 
@@ -131,12 +122,12 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- A [steroid]{color=red} is a biologically active organic compound with four rings arranged in a specific molecular configuration.
+- A [steroid]{color=red} is a biologically active organic compound with four rings arranged in a specific pattern.
 - Animal steroids include
   - [Sex hormones]{color=#00A933}\: influence sex differences and support reproduction
   - [Glucocorticoids]{color=#00A933}\: regulate metabolism and immune function
-  - [Mineralocorticoids]{color=#00A933}\: maintain blood volume and control electrolyte excretion
-  - [Anabolic steroids]{color=#00A933}\: interact with androgen receptors to increase muscle and bone synthesis
+  - [Mineralocorticoids]{color=#00A933}\: help maintain blood volume and regulate electrolyte excretion
+  - [Anabolic steroids]{color=#00A933}\: interact with androgen receptors and can increase muscle and bone synthesis
 
 === layout: one-panel
 
@@ -151,9 +142,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- [Steroids]{color=#00A933} &#8211; Anabolic&#8211;androgenic steroids (AAS) include natural [testosterone]{color=#00A933} and synthetic androgens with similar effects.
-- [HGH]{color=#800080} &#8211; Human growth hormone &#8211; a peptide hormone that stimulates [growth, cell reproduction, and cell regeneration]{color=#800080}.
-- [EPO]{color=red} &#8211; Erythropoietin protein stimulates [red blood cell production]{color=red} (erythropoiesis) in the bone marrow.
+- [Steroids]{color=#00A933} &#8211; Anabolic-androgenic steroids (AAS) include natural [testosterone]{color=#00A933} and synthetic androgens with similar effects.
+- [HGH]{color=#800080} &#8211; Human growth hormone is a peptide hormone that stimulates [growth, cell reproduction, and cell regeneration]{color=#800080}.
+- [EPO]{color=red} &#8211; Erythropoietin is a protein that stimulates [red blood cell production]{color=red} (erythropoiesis) in bone marrow.
 
 === layout: one-panel
 
@@ -161,11 +152,11 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- AAS are steroidal androgens: natural [testosterone]{color=red} and similar synthetic androgens.
-  - [Anabolic]{color=red}: builds complex molecules. [Androgenic]{color=red}: develops male traits, including body hair, genital organs, and muscle mass.
-- Synthesized in the 1930s, AAS are used to stimulate muscle growth and appetite.
+- AAS are steroidal androgens, including natural [testosterone]{color=red} and similar synthetic compounds.
+  - [Anabolic]{color=red}: builds complex molecules. [Androgenic]{color=red}: develops male traits such as body hair, genital organs, and muscle mass.
+- Synthesized in the 1930s, AAS can stimulate muscle growth and appetite.
 - A historical estimate found that 2.9-4.0 million Americans aged 13-50 had used AAS.
-- Long-acting HRT forms include testosterone cypionate (TC) and enanthate (TE).
+- Long-acting hormone replacement therapy (HRT) forms include testosterone cypionate (TC) and enanthate (TE).
 
 @citation
 
@@ -198,7 +189,7 @@ This is a historical estimate, not a current prevalence figure. AAS interact wit
 
 @bottom-right
 
-- The "duchess" cocktail in the Russian Sochi Olympic doping scheme included [oxandrolone]{color=red}, [metenolone]{color=red}, and [trenbolone]{color=red}.
+- The "duchess" cocktail used in the Russian Sochi Olympic doping scheme included [oxandrolone]{color=red}, [metenolone]{color=red}, and [trenbolone]{color=red}.
 
 @citation
 
@@ -307,10 +298,10 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @body
 
-- Some receptor proteins are intracellular, found in the cytosol or nucleus of target cells
-- Small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
+- Some receptor proteins are inside target cells, in the cytosol or nucleus.
+- Small or hydrophobic chemical messengers can cross the plasma membrane and bind these receptors.
   - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
-- An activated hormone-receptor complex can act as a [*transcription factor, turning on specific genes*]{underline=true}
+- An activated hormone-receptor complex can act as a [*transcription factor that turns on specific genes*]{underline=true}.
 
 === layout: big-image
 
@@ -342,8 +333,8 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @body
 
-- Most water-soluble signal molecules bind to specific sites on receptor proteins on [*the plasma membrane*]{underline=true}
-- There are three main examples of membrane receptors\:
+- Most water-soluble signaling molecules bind to specific sites on receptor proteins in [*the plasma membrane*]{underline=true}.
+- Three major types of membrane receptor are\:
   - G-protein coupled receptors (GPCR)
   - Receptor tyrosine kinases (RTK)
   - Ligand-gated ion channels (LGIC)
@@ -388,7 +379,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @left
 
-- We must review GPCRs, but many senses involve signal transduction via GPCRs
+- Many senses use GPCRs, so we will review how these receptors work.
 
 @right
 
@@ -400,8 +391,8 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @body
 
-- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that works with the help of a *G protein*
-- The G protein acts as an on/off switch\: If GDP is bound to the G protein, the G protein is inactive
+- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that signals through a *G protein*.
+- The G protein acts as an on/off switch\: it is inactive when GDP is bound.
 
 === layout: big-image
 
@@ -461,12 +452,9 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 @body
 
-- Smelling = Olfaction
-  - occurs in the upper chambers of the nasal passages
-- A Wide Variety of Organic Compounds Are Detected by Olfaction
-  - Sensory receptors respond to specific chemicals dissolved in the mucus lying over them
-- When a receptor binds its specific odor molecule, a sensory impulse is sent to the olfactory bulb and on to the brain
-  - Neural connections between the olfactory bulb and the limbic system explain why smells trigger memories and emotions
+- Smell is also called olfaction.
+- Olfactory receptors in the upper nasal cavity detect many organic compounds. Each responds to specific chemicals dissolved in mucus.
+- Odorant binding triggers sensory signals to the olfactory bulb, then the brain. Bulb connections to the limbic system help explain smell-linked memories and emotions.
 
 === layout: big-image
 
@@ -556,8 +544,8 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 @left
 
-- a system that released odor during the projection of a film so that the viewer could "smell" what was happening in the movie.
-- first appearance in the 1960 film &#8220;Scent of Mystery&#8221;
+- Smell-O-Vision released odors during a film so viewers could "smell" what was happening on screen.
+- It first appeared in the 1960 film &#8220;Scent of Mystery.&#8221;
 
 @right
 
@@ -574,56 +562,57 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 @right
 
 - 4D action-adventure family film
-- uses "Aromascope" that allows people to smell odors and aromas from the film via scratch & sniff cards
+- The film uses "Aromascope," with scratch-and-sniff cards that let viewers smell odors from the film.
 
 === layout: one-panel
 
-# *Place the Following Steps in Order*
+# *Order These GPCR Steps*
 
 @body
 
-- 1. GPCR binds G-protein
-- 2. G-protein binds secondary enzyme
-- 3. G-protein dissociates from GPCR
-- 4. G-protein exchanges GDP for GTP
-- 5. G-protein hydrolyzes GTP into GDP
-- 6. Secondary enzyme is activated
-- 7. Secondary enzyme is deactivated
-- 8. Signaling molecule binds GPCR
-- 9. Signal is stopped
+From ligand binding to signal stop:
+
+1. GPCR binds G protein
+2. G protein binds secondary enzyme
+3. G protein dissociates from GPCR
+4. G protein exchanges GDP for GTP
+5. G protein hydrolyzes GTP to GDP
+6. Secondary enzyme is activated
+7. Secondary enzyme is deactivated
+8. Signal molecule binds GPCR
+9. Signal stops
 
 === layout: one-panel
 
-# *Place the Following Steps in Order*
+# *Reveal: GPCR Sequence*
 
 @body
 
-- \*1. Signaling molecule binds GPCR
-- \*2. GPCR binds G-protein
-- \*3. G-protein exchanges GDP for GTP (turns on)
-- \*4. G-protein dissociates from GPCR
-- \*5. G-protein binds secondary enzyme
-- \*6. Secondary enzyme is activated
-- \*7. G-protein hydrolyzes GTP into GDP (turns off)
-- \*8. Secondary enzyme is deactivated
-- \*9. Signal is stopped
+1. Signal molecule binds GPCR
+2. GPCR binds G protein
+3. G protein exchanges GDP for GTP (on)
+4. G protein dissociates from GPCR
+5. G protein binds secondary enzyme
+6. Secondary enzyme is activated
+7. G protein hydrolyzes GTP to GDP (off)
+8. Secondary enzyme is deactivated
+9. Signal stops
 
 === layout: one-panel
 
-# [*Steps in the Correct Order*]{color=red}
+# [*Key: Original List Numbers*]{color=red}
 
 @body
 
-- 8. Signaling molecule binds GPCR
-- 1. GPCR binds G-protein
-- 4. G-protein exchanges GDP for GTP
-- 3. G-protein dissociates from GPCR
-- 2. G-protein binds secondary enzyme
-- 6. Secondary enzyme is activated
-- &#8230; time passes ...
-- 5. G-protein hydrolyzes GTP into GDP
-- 7. Secondary enzyme is deactivated
-- 9. Signal is stopped
+Sequence: *8, 1, 4, 3, 2, 6, 5, 7, 9*
+
+Allow time between enzyme activation and GTP hydrolysis.
+
+{table-style=standard}
+| Switch | G-protein state |
+| --- | --- |
+| On | GDP exchanged for GTP |
+| Off | GTP hydrolyzed to GDP |
 
 === layout: one-panel
 
@@ -644,8 +633,8 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 @body
 
-- *Receptor tyrosine kinases* are membrane receptors that attach phosphates to tyrosines
-- A receptor tyrosine kinase can trigger multiple signal transduction pathways at once
+- *Receptor tyrosine kinases* are membrane receptors that phosphorylate tyrosines.
+- One receptor tyrosine kinase can trigger multiple signaling pathways.
 
 === layout: big-image
 
@@ -707,8 +696,8 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 @body
 
-- A *ligand-gated ion channel* receptor acts as a gate when the receptor changes shape
-- When a signal molecule binds as a ligand to the receptor, the gate allows specific ions, such as Na^+^ or Ca^2+^, through a channel in the receptor
+- A *ligand-gated ion channel* changes shape when a ligand binds.
+- The shape change opens the channel, allowing specific ions, such as Na^+^ or Ca^2+^, to cross the membrane.
 
 === layout: big-image
 
@@ -742,16 +731,16 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 === layout: one-panel
 
-# Predict The Receptor's First Move
+# Predict the Receptor's First Move
 
 @body
 
-- Record your match and one prediction on paper. Work alone for 90 seconds.
-- A: Ligand binding activates a nearby protein that exchanges GDP for GTP.
-- B: Ligand binding brings two receptor proteins together; tyrosines become phosphorylated.
-- C: Ligand binding opens a pore and ions cross the plasma membrane.
-- Match A-C to GPCR, RTK, or LGIC. Predict the first event you would measure.
-- Commit before talking so your explanation shows which clue guided your choice.
+- Match clues to receptors in the bank: LGIC / GPCR / RTK (90 seconds).
+- Predict one measurable event; underline one clue.
+- A: A nearby relay protein releases GDP.
+- B: Ligand binding brings two receptors together.
+- C: Ligand binding opens a membrane pore.
+- Compare with a partner; revise one answer (60 seconds).
 
 @citation
 
@@ -763,14 +752,16 @@ Give students 90 seconds to write a three-part match and a measurable prediction
 
 === layout: one-panel
 
-# *Feedback: Match The Activation Event*
+# *Feedback: Match the Activation Event*
 
 @body
 
-- A = GPCR: receptor activation promotes GDP-GTP exchange on a nearby G protein.
-- B = RTK: ligand binding promotes dimerization and tyrosine phosphorylation.
-- C = LGIC: ligand binding opens the channel, allowing selected ions to cross.
-- Measure the event named by the clue: GTP-bound G protein, phosphorylated receptor, or ion movement.
+{table-style=standard}
+| Clue | Receptor | Observable first event |
+| --- | --- | --- |
+| A | GPCR | G protein binds GTP |
+| B | RTK | Receptors dimerize; tyrosines are phosphorylated |
+| C | LGIC | Channel opens; selected ions cross |
 
 @speaker-notes
 

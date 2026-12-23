@@ -120,7 +120,7 @@ hidden: true
 @right
 
 - *requires 3 enzymes and 5 coenzymes*
-- *BUT it is actually 1 complex!*
+- These enzymes and coenzymes work together in one complex.
 
 === layout: section
 
@@ -164,10 +164,9 @@ hidden: true
 
 @body
 
-- The citric acid cycle has [eight steps]{underline=true}, each catalyzed by a specific enzyme
-- Pyruvate is converted to acetyl-CoA before the cycle.
-  - Acetyl-CoA combines with oxaloacetate to form citrate.
-- The next seven steps decompose the citrate back to oxaloacetate, making the process a [_cycle_]{underline=true}
+- The citric acid cycle has [eight steps]{underline=true}, each catalyzed by a specific enzyme.
+- Before the cycle, pyruvate becomes acetyl-CoA. Acetyl-CoA joins oxaloacetate to form citrate.
+- Seven more steps return citrate-derived intermediates to oxaloacetate, completing the [_cycle_]{underline=true}.
 
 === layout: one-panel
 
@@ -277,46 +276,44 @@ One 6-carbon glucose splits into two 3-carbon pyruvate molecules. Per glucose, g
 
 @body
 
-- Per 1 glucose, glycolysis yields 2 pyruvate, 2 net ATP, and 2 NADH.
-- Pyruvate oxidation yields 2 acetyl-CoA, 2 CO2, and 2 NADH.
-- The 2 acetyl-CoA make 2 citric acid cycle turns. Each turn yields 2 CO2, 3 NADH, 1 FADH2, and 1 ATP (or GTP) equivalent.
-- Both turns yield 4 CO2, 6 NADH, 2 FADH2, and 2 ATP (or GTP) equivalents from the cycle.
-- Total before oxidative phosphorylation: 10 NADH (2 + 2 + 6) and 2 FADH2.
+{table-style=standard}
+| Per glucose | Main products |
+| --- | --- |
+| Glycolysis | 2 pyruvate, 2 net ATP, 2 NADH |
+| Pyruvate oxidation | 2 acetyl-CoA, 2 CO~2~, 2 NADH |
+| Citric acid cycle: 2 turns | 4 CO~2~, 6 NADH, 2 FADH~2~, 2 ATP or GTP equivalents |
+| Before oxidative phosphorylation | 10 NADH (2 + 2 + 6), 2 FADH~2~ |
 
 === layout: one-panel
 
-# *Flow of Electron Capture*
+# *Electron Capture*
 
 @body
 
-- Glycolysis (per glucose)\:
-  - 2 NAD+ &#8594; 2 NADH
-- CAC Preparation (per pyruvate)\:
-  - 1 NAD+ &#8594; 1 NADH
-- Citric Acid Cycle (per acetyl-CoA)\:
-  - 3 NAD+ &#8594; 3 NADH
-  - 1 FAD &#8594; 1 FADH~2~
+{table-style=standard}
+| Stage | Carrier change |
+| --- | --- |
+| Glycolysis (per glucose) | 2 NAD^+^ &#8594; 2 NADH |
+| Pyruvate oxidation (per pyruvate) | 1 NAD^+^ &#8594; 1 NADH |
+| Citric acid cycle (per acetyl-CoA) | 3 NAD^+^ &#8594; 3 NADH; 1 FAD &#8594; 1 FADH~2~ |
 
 === layout: one-panel
 
-# *Flow of Electron Capture*
+# *Electron Capture*
 
 @body
 
-- Glycolysis (per glucose)\:
-  - 2 NAD+ &#8594; 2 NADH
-- CAC Preparation (per glucose)\:
-  - 2 NAD+ &#8594; 2 NADH
-- Citric Acid Cycle (per glucose)\:
-  - 6 NAD+ &#8594; 6 NADH
-  - 2 FAD &#8594; 2 FADH~2~
-- Total (per glucose)\:
-  - 10 NAD+ &#8594; 10 NADH
-  - 2 FAD &#8594; 2 FADH~2~
+{table-style=standard}
+| Stage (per glucose) | Carrier change |
+| --- | --- |
+| Glycolysis | 2 NAD^+^ &#8594; 2 NADH |
+| Pyruvate oxidation | 2 NAD^+^ &#8594; 2 NADH |
+| Citric acid cycle | 6 NAD^+^ &#8594; 6 NADH; 2 FAD &#8594; 2 FADH~2~ |
+| Total | 10 NAD^+^ &#8594; 10 NADH; 2 FAD &#8594; 2 FADH~2~ |
 
 === layout: section
 
-# *Oxidative Phosphorylation* (a) Electron transport (b) Chemiosmosis
+# *Oxidative Phosphorylation*: (a) electron transport, (b) chemiosmosis
 
 === layout: section
 
@@ -328,10 +325,10 @@ One 6-carbon glucose splits into two 3-carbon pyruvate molecules. Per glucose, g
 
 @body
 
-- The *electron transport chain* creates an electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
-  - Electrons are transferred from NADH or FADH~2~ to the electron transport chain
-  - Electrons are passed through a number of proteins including *cytochromes* (each with an iron atom) to O~2~
-  - The electron transport chain generates *no ATP*
+- The *electron transport chain* pumps H^+^ (protons) from the mitochondrial matrix into the intermembrane space, building an electrochemical gradient.
+  - NADH and FADH~2~ donate electrons to the chain.
+  - Electrons pass through several proteins, including *cytochromes* (each with an iron atom), before reaching O~2~.
+  - The electron transport chain makes *no ATP*.
 
 === layout: one-panel
 
@@ -408,8 +405,8 @@ For the electron transport chain specifically, NADH donates electrons at Complex
 
 @body
 
-- Representative standard reduction potentials are in volts at pH 7 and 30 C (BioNumbers, Table 2.2). They do not form a steadily increasing ladder because each couple's potential depends on its chemical environment. Cytochrome c~1~ hands electrons to cytochrome c in Complex III, but no c~1~ value is listed.
-- From NADH donor to oxygen acceptor, the standard potential difference is acceptor minus donor: +0.818 V - (-0.320 V) = +1.138 V. Do not divide voltage by electron count; actual potential differences vary with conditions.
+- These representative standard reduction potentials are in volts at pH 7 and 30 C (BioNumbers, Table 2.2). Potentials depend on chemical environment, so the listed couples do not form a steady ladder. Complex III passes electrons from cytochrome c~1~ to cytochrome c; no c~1~ value is listed.
+- From NADH to oxygen, &#916;E&#176;&#8242; = acceptor - donor = +0.818 V - (-0.320 V) = +1.138 V. Do not divide voltage by electron count. Actual values vary with conditions.
 
 === layout: one-panel
 
@@ -424,12 +421,10 @@ For the electron transport chain specifically, NADH donates electrons at Complex
 
 @body
 
-- Protons pumped per NADH oxidized\:
-  - Complex I   4
-  - Complex III  4
-  - Complex IV  2
-- Total\:    10 protons per NADH
-- Total\:    6 protons per FADH~2~
+- H^+^ pumped per NADH oxidized\:
+  - Complex I: 4; Complex III: 4; Complex IV: 2
+- Total\: 10 H^+^ per NADH
+- Total\: 6 H^+^ per FADH~2~
 
 === layout: section
 
@@ -441,9 +436,9 @@ For the electron transport chain specifically, NADH donates electrons at Complex
 
 @body
 
-- protons (H^+^) in the intermembrane space move back across the membrane, passing through channels in *ATP synthase*
-- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ADP to form ATP
-- This is an example of *chemiosmosis*, the use of energy in a H^+^ gradient to drive cellular work
+- H^+^ flows from the intermembrane space through *ATP synthase*.
+- This energy-releasing flow drives phosphate addition to ADP, making ATP.
+- *Chemiosmosis* uses energy stored in an H^+^ gradient to drive cellular work.
 
 === layout: two-panels
 
@@ -504,13 +499,13 @@ The leak bypasses ATP synthase; it does not directly block the electron transpor
 
 @body
 
-- Protons pumped per NADH oxidized\:
+- H^+^ pumped per NADH oxidized\:
   - Complex I    4
   - Complex III   4
   - Complex IV   2
-  - Total\:        10 protons per NADH
+- Total\: 10 H^+^ per NADH
 - About 4 protons per ATP synthesized\:  4\*
-- Estimated yield\: 10/4 &#8776; [2.5]{color=red} ATP per NADH; 6/4 &#8776; [1.5]{color=red} ATP per FADH~2~
+- Estimated yield\: 10/4 &#8776; [2.5]{color=red} ATP per NADH and 6/4 &#8776; [1.5]{color=red} ATP per FADH~2~.
 - \* In this approximate accounting, about 3&#160;protons pass through ATP synthase per ATP, and about 1&#160;proton equivalent supports phosphate import.
 - The proton cost and ATP yield vary with coupling conditions; 4 is an estimate, not a universal ratio.
 

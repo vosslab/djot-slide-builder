@@ -70,9 +70,9 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-- Carbon enters the cycle as CO~2~ and leaves as a sugar named *glyceraldehyde-3-phosphate (G3P)*
-- For net synthesis of 1 G3P, the cycle must take place three times, fixing 3 molecules of CO~2~
-- Light-independent does not mean night-only: the cycle uses ATP and NADPH supplied by the light reactions.
+- Carbon enters the cycle as CO~2~. Its net sugar product is *glyceraldehyde-3-phosphate (G3P)*.
+- One net G3P requires three turns of the cycle, fixing 3 molecules of CO~2~.
+- Light-independent does not mean night-only. The cycle uses ATP and NADPH from the light reactions.
 - The Calvin cycle has three phases\:
   - *Carbon fixation* (catalyzed by *RuBisCO*)
   - *Reduction*
@@ -109,8 +109,8 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @right
 
-- Ribulose-1,5-bisphosphate carboxylase oxygenase = RuBisCO
-- Most important enzyme in biology - makes carbon-carbon bonds
+- RuBisCO stands for ribulose-1,5-bisphosphate carboxylase-oxygenase.
+- RuBisCO makes carbon-carbon bonds and is the most important enzyme in biology.
 
 === layout: two-panels
 
@@ -122,9 +122,9 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @right
 
-- *Rubisco* adds one CO~2~ to one five-carbon RuBP.
+- *RuBisCO* adds one CO~2~ to one five-carbon RuBP.
 - The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
-- Across three turns: 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
+- Across three turns, 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
 - Carbon is conserved: 3 + 15 = 6 x 3.
 
 === layout: one-panel
@@ -145,9 +145,9 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @right
 
-- Six 3-PGA molecules are converted to six G3P molecules.
-- This reduction uses 6 ATP and 6 NADPH, producing ADP and NADP^+^.
-- Only one G3P leaves as net product; the other five remain in the cycle.
+- In the reduction phase, 6 3-PGA become 6 G3P.
+- This step uses 6 ATP and 6 NADPH and produces ADP and NADP^+^.
+- One of the six G3P leaves as the net product. The other five stay in the cycle.
 
 === layout: two-panels
 
@@ -159,10 +159,10 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @right
 
-- The five G3P kept in the cycle contain 15 carbon atoms.
+- The five G3P that stay in the cycle contain 15 carbon atoms.
 - They are rearranged into three five-carbon RuBP molecules: 5 x 3 C = 3 x 5 C.
-- Regeneration uses 3 ATP.
-- Without regenerated RuBP, the cycle has no acceptor for the next CO~2~ input.
+- Regenerating RuBP uses 3 ATP.
+- The cycle needs RuBP to accept the next CO~2~ input.
 
 === layout: one-panel
 
@@ -177,9 +177,9 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-- 9 (ATP &#8594; ADP)
-- 6 (NADPH &#8594; NADP+)
-- 3 CO~2~ &#8594; 1 G3P (sugar)
+- Per net G3P: 3 turns fix 3 CO~2~ and use 9 ATP and 6 NADPH.
+- The six G3P made in reduction split into two groups: one leaves; five stay.
+- The five retained G3P (15 C) regenerate three RuBP (15 C), using 3 ATP.
 
 === layout: one-panel
 
@@ -236,7 +236,7 @@ Cyclic electron flow through photosystem I returns electrons to the electron tra
 
 @question
 
-Which of the following statements best describes the relationship between photosynthesis and respiration?
+Which statement best describes the relationship between photosynthesis and respiration?
 
 - A) Respiration is the reversal of the biochemical pathways of photosynthesis.
 - B) Photosynthesis stores energy in complex organic molecules, while respiration releases it.
@@ -256,7 +256,7 @@ Which of the following statements best describes the relationship between photos
 
 - Different cell types have different numbers of mitochondria.
 - Almost all cells have mitochondria.
-- For instance, mature red blood cells have none at all, whereas liver and muscles cells can have more than 2,000.
+- Mature red blood cells have none, while liver and muscle cells can have more than 2,000.
 - Both animal and plant cells have mitochondria, but only plant cells have chloroplasts.
 
 === layout: section
@@ -269,10 +269,10 @@ Which of the following statements best describes the relationship between photos
 
 @body
 
-- Sunlight energy is stored as chemical energy in organic molecules
-- Sugar made in the chloroplasts supplies chemical energy and carbon skeletons to other parts of the cell
-- Excess sugar stored as starch in roots, tubers, seeds, and fruits
-- Photosynthesis produces O~2~ in addition to food
+- Chloroplasts store sunlight energy as chemical energy in organic molecules.
+- Sugar made in chloroplasts supplies chemical energy and carbon skeletons to other parts of the cell.
+- Plants store extra sugar as starch in roots, tubers, seeds, and fruits.
+- Photosynthesis produces O~2~ as well as food.
 
 === layout: two-panels
 
@@ -285,7 +285,7 @@ Which of the following statements best describes the relationship between photos
 @right
 
 - *Light reactions* split water, release oxygen and produce ATP and NADPH.
-- In the stroma, 3 CO~2~ yield one net G3P.
+- In the stroma, fixing 3 CO~2~ yields one net G3P after three turns of the cycle.
 - ADP and NADP^+^ return to the light reactions.
 
 @citation
@@ -319,15 +319,15 @@ Trace H~2~O to NADPH; mark the ATP-driving gradient.
 
 @right
 
-Draw the five labels. Start with 3 RuBP (5 C each) and add 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
+Draw five labels. Start with 3 RuBP (5 C each) + 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
 
-How many G3P can leave? How many must stay to rebuild the RuBP? Show carbon totals.
+How many G3P leave? How many stay to rebuild RuBP for the next batch? Show the carbon totals.
 
 Write for 60 s, compare for 45 s, revise for 30 s.
 
 @speaker-notes
 
-Ask each student to record a first answer before pair talk. Give 60 seconds for the ledger, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The commitment makes initial reasoning visible so students compare carbon totals rather than copy a partner.
+Ask each student to record a first answer before pair talk. Give 60 seconds to track the carbon, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The first answer lets students compare their carbon totals rather than copy a partner.
 
 === layout: two-panels
 
@@ -339,13 +339,13 @@ Ask each student to record a first answer before pair talk. Give 60 seconds for 
 
 @right
 
-- 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
-- One G3P (3 C) leaves; five G3P (15 C) stay.
-- Those five rebuild 3 RuBP (15 C), using 3 ATP; the cycle can continue.
+- Across three turns, 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
+- One G3P (3 C) leaves as the net product; five G3P (15 C) stay.
+- Those five regenerate 3 RuBP (15 C), using 3 ATP, so the next batch of CO~2~ can enter.
 
 @speaker-notes
 
-Five G3P remain: their 15 C rebuild three five-carbon RuBP molecules. The cycle must regenerate RuBP to accept more CO~2~; this uses 3 ATP.
+Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
 
 === layout: big-image
 
@@ -359,7 +359,7 @@ The six 3-carbon molecules appear before reduction here. What changes during red
 
 @speaker-notes
 
-Six three-carbon 3-PGA molecules become six three-carbon G3P molecules during reduction, using ATP and NADPH. The carbon total is 18 before branching and remains 18 during reduction. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). Then one G3P (3 C) leaves and five (15 C) remain; those five rebuild three five-carbon RuBP molecules. The cycle must regenerate RuBP to accept more CO~2~; this uses 3 ATP.
+During reduction, six three-carbon 3-PGA molecules become six three-carbon G3P molecules, using ATP and NADPH. The carbon total is 18 before reduction and remains 18 after it. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product; five (15 C) remain to regenerate three five-carbon RuBP molecules. Regeneration uses 3 ATP, and the RuBP can accept the next batch of CO~2~.
 
 === layout: one-panel
 
@@ -375,10 +375,10 @@ Six three-carbon 3-PGA molecules become six three-carbon G3P molecules during re
 
 @body
 
-- Describe the structure of a chloroplast
-- Trace the movement of electrons in linear electron flow
-- Describe the similarities and differences  between oxidative phosphorylation in  mitochondria and photophosphorylation in  chloroplasts
-- Describe the role of ATP and NADPH in the  Calvin cycle
+- Describe the structure of a chloroplast.
+- Trace electron movement in linear electron flow.
+- Compare oxidative phosphorylation in mitochondria with photophosphorylation in chloroplasts.
+- Describe how ATP and NADPH support the Calvin cycle.
 
 === layout: bookend
 

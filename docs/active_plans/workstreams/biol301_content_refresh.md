@@ -1,115 +1,58 @@
-# BIOL 301 content refresh ledger
+# BIOL 301 Spring 2027 content refresh closeout
 
-Plan: instructor-approved Spring 2027 BIOL 301 refresh; execution window 2026-12-23 05:48-15:48 UTC.
-Baseline: [Spring 2027 base review](../../../biol301/SPRING_2027_BASE_REVIEW.md).
+The instructor-approved refresh closed within its 10-hour window, 2026-12-23 05:48-15:48 UTC. There was no grading or policy change. The [course inventory](../../../biol301/SPRING_2027_INVENTORY.md), [teaching guide](../../../biol301/SPRING_2027_TEACHING_GUIDE.md), and [reading map](../../../biol301/practice/SPRING_2027_READING_MAP.md) are the current instructor references.
 
-## Workstreams
+## Workstream closeout
 
-| Task | Owner | Status | Dependencies and questions | Verification and evidence |
-| --- | --- | --- | --- | --- |
-| Baseline snapshot | Fresh course_snapshot agent | Complete | First; capture existing inventory before edits. | `_temp/biol301_refresh/before_native.log`: 89 sources, 3,669 slides, 2,087 images. `_temp/biol301_refresh/before_LECT01_capacity.log` through `before_LECT26_capacity.log`: 549 content concerns plus the same 26 repeated evergreen instructor-contact concerns. Source audits, old-view evidence maps, and BPQ maps are ready locally. |
-| OpenStax audit | Fresh openstax_materials agent | Complete | Independent local-source audit; favor compatible Creative Commons material. | `_temp/biol301_refresh/openstax/openstax_source_map.md`; source and credit evidence is available for local review. |
-| BPQ audit | Fresh bpq_301_match agent | Complete | Independent local-source audit; map worked BPQ practice to current topics. | `_temp/biol301_refresh/bpq/SPRING_2027_MATCHES.md` and `_temp/biol301_refresh/bpq/GENERATORS.md` are ready. |
-| Course inventory | Manager and assigned fresh agents | Complete | Use baseline plus both source audits. | Current inventory, teaching guide, and offline HTML course view are ready; 25 dated paths are present through live19. The inventory includes 63 independently checked reading rows and 22 BPQ adaptations. |
-| Three unit refreshes | Manager-routed fresh agents | In progress | Apply D1-D5 with local Update File patches only. | Changed-deck native files, exports, and manager visuals reached resolve111. Final revisions, targeted reviews, and reruns remain open, including the 05D table-fit retry and post-111 work. |
-| Standalone BPQ practice | Manager-routed fresh agent | In progress | Keep student tasks separate from keys; solve and transfer approved material. | Two 63-page print packets contain 22 BPQ tasks each; each has 66 bookmarks and 46 links. All 63 reading rows were independently checked; 22D was corrected. Final revisions, review, and reruns remain open. |
-| Optional live routes | Manager and route owners | In progress | Preserve the complete source library; make date-specific optional selections. | Twenty-five dated paths are present through live19. The tRNA change is specifically on day 21, not a count of 21 decks. Final revisions, reviews, and reruns remain open. |
-| Source tracking | Manager | In progress | Accumulate evidence from source audits and edits. | Tracking remains in progress for source path, license, reuse/adaptation, and slide credit location. |
-| Specification review | Fresh independent reviewer | In progress | Review chapter drafts against D1-D5 and resolve findings before quality review. | Changed-deck reviews reached resolve111; final revisions and targeted review remain open. Earlier all-selection passes are historical checkpoints, not completion evidence for current revisions. |
-| Quality review | Different fresh reviewer | In progress | Recheck targeted upgrades after edits finish. | Manager visuals and changed-deck quality review reached resolve111; final review and reruns remain open, including the 05D table-fit retry. |
-| Integration and verification | Manager; fresh end-to-end reviewer | In progress | Finish chapter metadata, resolve deck findings, then complete escalated full-course verification. | Native files, exports, and visuals reached resolve111. Full-course verification and current rerun remain pending; `tests2.log` remains historical (10,125 passed, 10 failed). |
+| Workstream and owner | Dependency | Outcome and review evidence |
+| --- | --- | --- |
+| Baseline and source audits, manager with fresh audit owners | Starting course snapshot and local OpenStax and BPQ evidence | Baseline was 89 sources, 3,669 slides, and 2,087 images. Final native scan was 89 sources, 4,117 slides, and 2,150 images in `_temp/biol301_refresh/end_native.log`. Local source audits informed the inventory, credits, reuse choices, and practice. |
+| Inventory, guide, and offline course view, manager | Baseline and source audits | Inventory and teaching route cover 63 academic decks and 25 optional `LIVE` selections. The reading map has 130 links to 78 distinct OpenStax targets. The offline calendar has 636 links, including 610 local file references and 250 local book references verified against the outline, and was checked at 375px and desktop. Schedule notes retain provisional Feb 18 and Mar 25 exam dates without adding lecture numbers, Mar 11 scheduled pending confirmation, and a May 4 finals-week start with the final slot unconfirmed. |
+| Unit refreshes and chapter metadata, manager with unit owners | D1-D5 and independently checked OpenStax mapping | All 63 academic slide-two readings map to OpenStax Biology 2e. Content grew from 3,175 to 3,623 academic slides, including six hidden slides. Academic flags fell from 1,205 to zero and fit concerns from 549 to zero. The only remaining capacity issue is shared `evergreen/instructor_contact.djot:48` at 19.5pt against 20pt, repeated 26 times. All 26 announcement drafts retain intentional date-specific templates with 234 prompts. SPEC and QUALITY rounds completed, followed by targeted revisions and independent closeout review. |
+| Optional routes and practice, manager with route and practice owners | Completed lecture sources and answer-separation rules | All 25 optional routes are available in editable ODP and PDF teaching forms, with 1,270 source-matched slides, 1,965 teaching minutes, and 12 Thursday breaks. The full decks contain 180 click reveals, including one on a hidden slide. The LIVE decks use 39 of these reveals. Exported PDFs display the answers. The student practice and worked key contain 63 pages each, with 22 BPQ adaptations across units 1, 2, and 3 in an 8/5/9 split. BPQ has 31 slide credits in 28 decks. |
+| Figure, credit, and rendering review, manager with figure owners | Source and reuse audit plus full-course rendering | Across 2,020 academic image placements, 66 match 54 distinct OpenStax assets byte for byte and 50 use fresh drawings. The `LIVE` selections contain 591 placements. The refresh favored verified CC artwork. Older classroom artwork has no blanket reuse clearance. The private 17B examples remain only in the full local source and deck, outside `LIVE` and practice. Render evidence covers 114 decks, 5,381 PDF pages, and 2,730 image frames. There are no flagged empty regions after repairing the 22B spectrum and five RNA drawings. |
+| Cancer teaching reference, manager | Cancer sequence, supplemental scholarship, and mechanism comparison | The one-page instructor guide teaches nine capabilities and five separate enablers in the 2026 Hanahan framework. It uses NCI sources to distinguish checkpoint blockade from CAR recognition and is linked from the inventory. |
+| Course integration and quality acceptance, manager and fresh independent Luna 6 reviewer | Refreshed content, route, schedule, privacy, cancer, and render evidence | Independent `endbiol301integration` PASS covered the Jan 21 and Mar 9 lecture checks, private 17B handling, cancer material, and schedule. The manager accepted the integrated course. The local Git-free inventory test run recorded 10,288 passed and eight unrelated Markdown-link failures in `_temp/biol301_refresh/tests5.log`. The eight failures involve seven distinct paths, all verified physically present on disk but omitted by local discovery. This is not a full green-suite claim. |
 
-## Decisions and propagation
+## Decisions retained
 
-- **D1 - Preserve existing teaching in order; add and repair with evidence.** Preserve original
-  content, figure sequence and repeated placements, speaker notes, questions, reveals, hidden
-  states, and slide purposes in their original order. Do not delete or rewrite existing slides;
-  make local Update File patches only. Additions are allowed at the appropriate points, including
-  new bookends, activities and feedback, teaching, and evidence-led repairs; there is no fixed
-  count. Keep the existing course topics, schedule, useful assets, credits, and role. Required
-  additions include Learning Objectives in position 2, a meaningful opening section when absent,
-  activities and feedback, Summary, and Key Takeaways as the penultimate slide. Repair the original
-  `THE END` slide in place as the one final native `theend` closing slide; do not add a duplicate.
-  Preserve order and purpose while inserting additions. Explain additions and repairs in `notes.md`.
-  Use verified original-PDF
-  page mappings from the oldviews evidence maps, never inferred mappings from Djot line numbers.
-  Keep `import_report.json` beside the deck assets.
-  Citation syntax is an `@citation` line after visible content, then a blank line and the credit text.
-  Djot must not contain bare `[text]`, Markdown `**` emphasis, or inline Markdown backticks.
-- **D2 - Teach actively and protect answer separation.** Use active learning and worked BPQ practice;
-  keep student tasks and keys separate, place prompts before answers, and provide feedback.
-- **D3 - Keep verification centralized.** Only the manager runs repository builds or tests, with
-  explicit escalation. No agent stages changes or performs Git operations. Two read-only violations
-  were disclosed to the owner: `signals_15b` ran `git status`, and `case26eorder` ran `git diff`
-  with no output. No writes are known; keep agent work to explicitly enumerated local commands.
-- **D4 - Use OpenStax Biology 2e chapter numbering.** Replace Campbell chapter numbers with the
-  corresponding OpenStax Biology 2e chapter numbers in refreshed lecture material. Preserve
-  lecture IDs and dates, file names and paths, and figure source credits. Use the exact visible cover
-  heading `## Chapter N` or `## Chapters N and M`, without an `OpenStax` prefix. Slide 2 names the
-  mapped OpenStax Biology 2e section or sections. The centralized finish pass applies these
-  references, and reviewers verify them against the crosswalk.
-- **D5 - Preserve legacy figure material while improving it responsibly.** Retain credit-preserving
-  single-figure and label recovery as legacy classroom material. Prefer verified open artwork only
-  when it is a genuinely equivalent or improved replacement; retain the legacy figure and credit
-  otherwise.
-- **D6 - Keep optional live routes separate from the full library.** Make a dated route for each of
-  the 25 meetings across the 63 source decks. Keep selected source blocks in original order and
-  include at least one timed exercise with feedback per date. Budget 45 teaching minutes plus 5 for
-  Tuesday administration; budget Thursday as 70 plus 5, then 45 plus 5. Preserve every source deck.
+- **D1 Preserve teaching and order.** Keep existing content, figure sequence and repeated placements, notes, questions, reveals, hidden states, and slide purposes in order. Use local Update File patches. Add required objectives in position 2, a meaningful opening where absent, activities with feedback, Summary, and penultimate Key Takeaways. Repair the original `THE END` in place as the single final native `theend` slide. Explain changes in `SLIDE_DEVELOPMENT_NOTES.md`. Use verified old-PDF mappings, never Djot line-number guesses, and retain `import_report.json` with deck assets. Put an `@citation` line after visible content, then a blank line and credit text. Avoid bare `[text]`, Markdown `**` emphasis, and inline Markdown backticks in Djot.
+- **D2 Teach actively and separate answers.** Keep student tasks apart from keys, put prompts before answers, and give feedback. The practice pages and instructor key remain separate.
+- **D3 Centralize verification.** The manager owns repository builds and tests, with required escalation. Two agents ran read-only Git commands against instructions. `signals_15b` ran `git status` and `case26eorder` ran `git diff` with no output. Both incidents were disclosed. No staging is known.
+- **D4 Use OpenStax Biology 2e numbering.** Replace Campbell numbers in refreshed material while preserving lecture IDs, dates, paths, filenames, and figure credits. Use `## Chapter N` or `## Chapters N and M` without an `OpenStax` prefix. Slide 2 names mapped sections, checked against the crosswalk. The mapped ranges are chapters 6-9 for 16C and chapters 21-24 for 26D.
+- **D5 Preserve legacy figure evidence.** Retain credit-preserving recovered figures and labels. Replace with verified open art only when genuinely equivalent or better. No blanket licensing claim is made for older classroom art.
+- **D6 Keep optional routes separate.** Preserve the full library and provide dated selections for all 25 meetings across 63 source decks. Keep selected blocks in source order and include a timed exercise with feedback per date. Tuesday has 45+5 minutes and Thursday has 70+5 followed by 45+5 minutes.
 
-| Decision | Affected task | Brief and resulting constraint | Restatement, application, and verification | Next-action owner |
-| --- | --- | --- | --- | --- |
-| D1 | Inventory, unit refreshes, source tracking | Preserve existing content, figure order and repeated placements, notes, questions, reveals, hidden states, and slide purposes in order; local Update File patches only. Allow insertions for bookends, teaching, activities/feedback, and evidence-led repairs at appropriate points; no fixed count. Repair original `THE END` in place as the single final native `theend` slide. | Approved brief remains `_temp/biol301_refresh/DECK_BRIEF.md`. Changed-deck native files, exports, and manager visuals reached resolve111; final revisions, targeted reviews, and reruns remain open. | Task owners; reviewers verify. |
-| D2 | Unit refreshes, standalone practice | This ledger; disjoint decks, student tasks separate from keys, prompts before answers, feedback. | Practice packets have 22 BPQ tasks each, 66 bookmarks and 46 links each. All 63 reading rows were independently checked; 22D was corrected. Final revisions, review, and reruns remain open. | Practice owner and manager. |
-| D3 | All verification | This ledger; manager alone runs repo builds/tests with explicit escalation; no Git/staging. | `tests2.log` is historical (10,125 passed, 10 failed), not final green. Two read-only Git-command violations were disclosed to the owner, with no known writes. Current rerun and escalated full-course verification remain pending. | Manager. |
-| D4 | Unit refreshes and centralized finishing pass | Use OpenStax Biology 2e chapter numbers in place of Campbell numbers. Keep lecture IDs/dates, paths/names, and figure source credits. Apply exact visible cover headings and mapped reading sections. | All 63 crosswalk rows were checked against publisher contents and section headings. The visible cover heading is `## Chapter N` or `## Chapters N and M`, with no `OpenStax` prefix. Slide 2 names each mapped OpenStax section; 2.1 is the example for 02B only. | Manager-appointed finish owners. |
-| D6 | Optional live routes | The complete lecture and announcement library remains intact; each date has a concise selection table. | Twenty-five dated paths are present through live19. The tRNA change is on day 21; this is not a count of 21 decks. Final revisions, review, and reruns remain open. | Manager and route owners. |
-| D5 | Unit refreshes and figure work | Preserve credit with legacy single-figure/label recovery; use verified open art for a genuinely equivalent or improved replacement. | Figure and deck changes are included in native/export/visual review through resolve111. Final revisions and targeted review remain open; no final course-build result is claimed. | Manager-appointed figure owners. |
+## Export and reuse limits
 
-## Execution notes
+Lossless compression reduced export sizes without changing the generator. Of the 63 complete academic PDFs, 42 are below 1 MiB. Of 25 `LIVE` PDFs, 21 are below 1 MiB. The four larger `LIVE` files are 04, 15, 18, and 22. Static PDFs expose answers, so use editable `LIVE` decks for instruction. Figure-specific rights still require source-level review where not established.
 
-Checkpoint 2026-12-23 11:40 UTC: The current inventory, teaching guide, and offline HTML course
-view are ready. Twenty-five dated paths are present through live19. The tRNA change is specifically
-on day 21, not a count of 21 decks. The inventory maps readings for all 63 lecture rows, independently
-checked against publisher contents and headings. Its visible chapter heading rule is `## Chapter N`
-or `## Chapters N and M`; slide 2 names the mapped OpenStax Biology 2e section(s).
+No later test or build result is claimed here. The final evidence references are `_temp/biol301_refresh/end_native.log`, `_temp/biol301_refresh/end_LECT01_capacity.log`, and `_temp/biol301_refresh/tests5.log`.
 
-Changed-deck native files, exports, and manager visuals reached resolve111. Final revisions,
-targeted reviews, and reruns remain open, including the 05D table-fit retry and post-111 work.
-No complete course build or current green test result is claimed. The verified book-image digest
-at 11:35 UTC was 45 unique images across 54 placements; that checkpoint count is not asserted as
-current after 11:35.
+## Accepted teaching milestone
 
-Two 63-page print packets contain 22 BPQ tasks each and have 66 bookmarks and 46 links each. All
-63 reading rows were independently checked; the 22D correction is included. Final revision, review,
-and reruns remain pending.
+The manager accepted the teaching-level refresh against OpenStax Biology 2e for 63 academic decks,
+with 3,623 slides and 3,617 visible slides. The 25 optional `LIVE` routes use 1,270 slides and
+include 12 Thursday breaks. Display text over 70 words moved from slides to notes: academic decks
+fell from 196 to 67 such slides, and `LIVE` decks fell from 125 to 40. Native tables grew from 26
+to 145 academic slides and from 12 to 102 `LIVE` slides. `deck_tools.py stats` flags of 4 or more
+fell from 61 to 26 academic slides and from 42 to 12 `LIVE` slides; remaining flags include real
+activities. The 1,129 edited blocks retained all image placements. Private 17B material stayed
+protected, all 26 announcement drafts remain, and 13D gained a pigment response.
 
-Historical test evidence: `tests2.log` records 10,125 passed and 10 failed; it is not a final green
-result. One failure was a raw prime in 22C, corrected afterward; one was the 20 GiB checkout budget
-(20.0 GiB reported); eight concerned unrelated Markdown targets verified present but excluded by
-no-Git test discovery. `tests1.log` is earlier history (10,059 passed, 76 failed: 62 cover-format
-and 14 link-document failures). Current rerun and escalated full-course verification are pending.
+All 88 required escalated native `lint --require-native`, capacity, and `build --format all`
+checks passed in `_temp/biol301_refresh/level*.djot.{lint,capacity,build}`. Timings, 636 index
+links, and 249 PDF tables were checked. Independent SPEC and QUALITY reviews passed after repairs
+to the missing answer bank, a cut word in 09C, an isotope overlap, nine labels on 22E16, and
+answer limits on 26E18. Tests and integration remain pending at this milestone.
 
-Actual render evidence overrides a green capacity result. Further visual review and rerun are pending.
-Legacy figure rights are not fully known; make no claim that all material is CC-licensed. The
-manager owns repository builds, tests, and evidence. Two read-only Git-command violations were
-disclosed to the owner: `signals_15b` used `git status`, and `case26eorder` used `git diff` with no
-output. No writes are known. Restrict agent work to explicitly enumerated local commands.
-Specification acceptance criteria for D1 include checking each submitted deck: original content,
-figure sequence/repeated placements, notes, questions, reveals, hidden states, and slide purposes
-remain in order; only local Update File patches are used; permitted insertions occur at appropriate
-points; slide 2 objectives, meaningful opening, purposeful activities and feedback, Summary,
-penultimate Key Takeaways, final native `theend`, no fixed count, explanation of additions, valid citation placement,
-exact education-section evidence, mapped rather than inferred legacy PDF pages, the single repaired
-original closer, and student-visible chapter references matching D4. First-cycle review has passed
-for all 63 decks; targeted upgrade rechecks and final visual inspections remain open as recorded
-above. Keep D5 credit with recovered legacy figures unless verified open art is genuinely
-equivalent or improved.
-The baseline review reports 63 lecture sources, 26 skeletons, 1,205 content flags, 234 skeleton
-prompts, and six hidden content slides. These are starting counts, not refresh results. Earlier native
-checks recorded 89 sources, 3,669 slides, and 2,087 images; those are historical baseline counts,
-not current course totals. Preserve the 10-hour window. The manager routes independent work to fresh
-`gpt-6-luna` agents at the smallest capable requested model, following the manager contract. Each
-brief states its single outcome, owned files, dependencies, evidence required, and an invitation to
-raise a clarification, challenge, decision, or escalation. Resolve premise and source questions from
-local evidence where possible; leave unsupported status or content pending.
+The artwork review for possible recording is open. Keep private teaching materials local and make
+no uploads. Begin with 591 `LIVE` placements across 25 meetings; 521 remain unresolved by the
+current index. No public-release readiness is established.
+
+## General biology level review
+
+The only pending content review is calibration of all 25 meetings to local OpenStax objectives and
+critical thinking while preserving course scope and presentation time. Reviewers are assigned across
+meetings 02-05, 06-09, 10-12, 13-16, 17-20, and 21-22 plus 24-26, including 22E/23B, 23C/D, and
+23E. No results are recorded yet.

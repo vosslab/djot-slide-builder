@@ -40,9 +40,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- What importance does chemical signaling have in nature?
-  - It provides the means by which organisms interact with their environment
-  - Interpretation of environmental &#8220;cues&#8221; can be described at the cellular and sub-cellular levels
+- Why is chemical signaling important in nature?
+  - It lets organisms respond to their environment.
+  - Cells interpret environmental cues at the cellular and subcellular levels.
 
 === layout: one-panel
 
@@ -50,10 +50,10 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- Properties of signal transduction pathways (cascades)
-  - Rapid amplification of an initially small signal
-  - Multiple enzymes can be regulated by a single molecule
-  - Specificity of response by cell type
+- Signal transduction pathways (cascades) can:
+  - rapidly amplify an initially small signal;
+  - regulate multiple enzymes through a single molecule; and
+  - produce a response specific to the cell type.
 
 === layout: one-panel
 
@@ -61,10 +61,15 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- How to send the signal.
-- How to receive the signal.
-- How to relay the signal from the receiver to the responder.
-- How to respond to signal.
+- Sketch a pathway; label:
+  - How is the signal sent?
+  - What detects it?
+  - How is it relayed?
+  - What changes in the target?
+
+@speaker-notes
+
+Sample pathway: a sender releases a ligand; it binds a matching receptor; intracellular proteins relay the signal; the target changes gene expression, metabolism, or cell shape.
 
 === layout: section
 
@@ -76,9 +81,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-- Type may depend on stability and solubility of ligand, location of target cells
-  - [*Type of molecule transferred*]{underline=true} &#8211; Hydrophobic and hydrophilic
-  - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
+- The signaling route depends in part on ligand stability and solubility, and on where target cells are located.
+  - [*Type of molecule transferred*]{underline=true} &#8211; hydrophobic or hydrophilic
+  - [*Distance the signal travels*]{underline=true} &#8211; related to how many cells it can reach
 
 === layout: two-panels
 
@@ -91,8 +96,8 @@ OpenStax, _Biology 2e_, section 9.1.
 @right
 
 - *Local signaling* reaches nearby cells or a directly connected cell.
-  - Autocrine signals target the signaling cell; gap-junction signals pass to a connected cell; paracrine signals reach nearby cells.
-- *Long-distance signaling* reaches distant cells through the bloodstream (endocrine signaling).
+  - Autocrine signals target the signaling cell; gap-junction signals pass to connected cells; paracrine signals reach nearby cells.
+- *Long-distance signaling* carries signals through the bloodstream to distant cells (endocrine signaling).
 
 @citation
 
@@ -152,12 +157,11 @@ Hormone travels through blood to distant target cells that bind it.
 
 @body
 
-- An endocrine cell releases a hormone into the bloodstream. Two distant tissues are exposed, but only tissue A responds. Which explanation best fits?
+- A hormone enters the bloodstream and reaches two distant tissues. Only tissue A responds. Which explanation fits?
   - A. The hormone travels only as far as tissue A.
   - B. Both tissues may be exposed, but only tissue A has a matching receptor.
   - C. Tissue A must be closer to the endocrine cell.
-- Write one choice and one sentence of evidence on paper in 60 seconds. Commit before comparing so your reasoning shows whether you separate reach from reception.
-- Explain your reasoning to a partner; then revise your choice or explanation if needed (45 seconds).
+- In 60 seconds, write one choice and one piece of evidence. Then compare with a partner for 45 seconds; revise if needed.
 
 @speaker-notes
 
@@ -169,9 +173,9 @@ Give a full minute for a private written choice before pairs talk. Collect a sec
 
 @body
 
-- *B* is best supported: a bloodstream signal can travel far, while cells respond only when they have a receptor that binds that signal.
+- *B* is best supported: the hormone can reach both tissues, but only tissue A has a matching receptor.
 - Exposure alone does not establish that a cell will respond.
-- Revise your explanation to name both the signal's route and the receptor difference.
+- Name both the signal's route and the receptor difference in your explanation.
 
 @speaker-notes
 
@@ -183,9 +187,9 @@ Ask one pair to explain why A and C confuse signal travel with target-cell selec
 
 @body
 
-- *Signal range* describes how far a signal travels: nearby cells or distant parts of an organism.
-- *Reception* depends on whether a target cell has a receptor that binds the signal.
-- A cell can encounter a signal without responding to it.
+- *Signal range* describes whether a signal travels locally or reaches distant cells.
+- *Reception* requires a target cell with a receptor that binds the signal.
+- A cell can encounter a signal without responding.
 
 @speaker-notes
 
@@ -225,9 +229,9 @@ Water-soluble hormones bind cell-surface receptors; cAMP and protein kinases rel
 
 @right
 
-- The yeast _Saccharomyces cerevisiae_ is a simple single celled eukaryote with both a diploid and haploid mode of existence.
-- The mating of yeast only occurs between haploids, which can be either the a or &#945; (_alpha_) mating type
-- haploid yeast can switch mating type as often as every cell cycle.
+- The yeast _Saccharomyces cerevisiae_ is a single-celled eukaryote that can live as either a haploid or a diploid.
+- Yeast mate only as haploids. The two mating types are _a_ and &#945; (_alpha_).
+- Haploid yeast can switch mating type as often as once per cell cycle.
 
 === layout: big-image
 

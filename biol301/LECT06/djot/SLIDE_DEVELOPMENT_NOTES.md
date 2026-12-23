@@ -7,8 +7,10 @@
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), sections 4.1,
   "Studying Cells," and 4.2, "Prokaryotic Cells," subsection "Cell Size." These support cell
   theory context, the approximate 8 um red-cell diameter, and square-cube surface-area scaling.
-  The surface-area ratio is not a measured transport rate. Historical largest/smallest human-cell
-  rankings remain unverified and are not stated as fact.
+  The surface-area ratio is not a measured transport rate. The size examples distinguish width
+  from length: sperm head width is 3.5 um and whole-sperm length is 55 um, following ICRP
+  Publication 89, paragraph 358. These measurements are examples, not a ranking of human-cell
+  sizes.
 - Activity. "Cell Size and Waste Removal," 60 seconds to choose and calculate, followed by pair
   comparison in speaker notes and adjacent worked feedback. The task uses the surface-area and
   volume values in the original course handout and the assigned BPQ source
@@ -77,6 +79,13 @@
   and 2011 Pearson credit beside the stacked green micrographs. `superresolution-scaled-pair.svg`
   restores that bounded component; the prior four-panel slide's schematic and microscope photo
   remain on the right in their original order.
+- Prokaryotic-cell correction: removed absolute claims that these cells have no internal
+  compartments or membrane-bound organelles. The slides now identify the missing nucleus,
+  mitochondria, and ER found in typical eukaryotic cells, while noting less overall
+  compartmentalization and specialized internal membranes in some bacteria. The cutaway prompt
+  directs students to DNA in the nucleoid; speaker notes preview the cyanobacterial thylakoid
+  membranes revisited in 08B and distinguish them from chloroplasts. Concept review:
+  ["Structure, biogenesis, and evolution of thylakoid membranes"](https://pmc.ncbi.nlm.nih.gov/articles/PMC11448915/).
 
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
 

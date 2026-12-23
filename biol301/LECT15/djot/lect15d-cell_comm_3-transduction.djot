@@ -37,9 +37,9 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @body
 
-- Reception starts a chain of intracellular events that carries information toward a response.
-- Most relay molecules are proteins. A receptor can activate one protein, which activates another, until a response-producing protein changes cell activity.
-- At each step, the signal takes a new molecular form, often a change in a protein's shape or activity.
+- Reception starts intracellular events that carry information toward a response.
+- Most relays are proteins: a receptor activates one, then another, until a target protein changes cell activity.
+- Each step changes the signal's molecular form, often a protein's shape or activity.
 
 === layout: two-panels
 
@@ -90,7 +90,7 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @caption
 
-*Relay begins:* compared with receptor binding alone, the activated receptor now turns on protein kinase 1.
+*Relay begins:* after the signal binds, the activated receptor turns on protein kinase 1.
 
 @speaker-notes
 
@@ -104,7 +104,7 @@ Trace the arrows from the bound signaling molecule through the receptor and acti
 
 @caption
 
-*Amplification:* beyond the first kinase step, active kinases 1 and 2 relay phosphorylation; kinase 2 can activate multiple kinase 3 molecules.
+*Amplification:* active kinases 1 and 2 pass the signal along by phosphorylation. Kinase 2 can activate several kinase 3 molecules.
 
 @speaker-notes
 
@@ -118,7 +118,7 @@ Point out ATP-to-ADP conversion and phosphate marks beside the active kinases as
 
 @caption
 
-*Target response:* beyond the kinase cascade, active kinase 3 phosphorylates a target protein that contributes to a cellular response.
+*Target response:* active kinase 3 phosphorylates a target protein, which contributes to a cellular response.
 
 @speaker-notes
 
@@ -133,7 +133,10 @@ Follow the active kinase 3 arrow to ATP/ADP and the phosphate mark on the target
 - The extracellular signal that binds a receptor is often called the *first messenger*.
 - *Second messengers* are small intracellular molecules or ions that spread a signal through the cell.
 - Examples include cAMP, Ca^2+^, IP~3~, DAG, cGMP, NO, and PIP~3~.
-- A hormone such as epinephrine is a first messenger; it is not itself the second messenger in the pathway shown next.
+
+@speaker-notes
+
+Keep examples such as epinephrine as a first messenger and cAMP as a second messenger for the sorting feedback.
 
 === layout: two-panels
 
@@ -141,18 +144,18 @@ Follow the active kinase 3 arrow to ATP/ADP and the phosphate mark on the target
 
 @left
 
-On paper, assign each item to one role: *first messenger*, *receptor*, *activated relay*, or *second messenger*.
+Sort each item on paper: *first messenger*, *receptor*, *activated relay*, or *second messenger*.
 
 - cAMP
 - G protein with GTP bound
 - Epinephrine
 - Beta-adrenergic receptor
 
-Write one sentence explaining what moves the signal from the receptor to cAMP.
+Then link receptor activation to cAMP in one sentence.
 
 @right
 
-Commit to your own classification for 60 seconds. Then compare with a partner for 60 seconds and revise one answer if needed. Keep both versions; the first answer shows your starting model.
+Work alone for 60 seconds. Compare with a partner for 60 seconds, then revise one answer.
 
 @citation
 
@@ -168,18 +171,19 @@ Allow 1 minute for each student to record all four roles and a one-sentence caus
 
 @left
 
-- *Epinephrine* is the first messenger: it binds the receptor.
-- The *beta-adrenergic receptor* receives that signal at the membrane.
-- The *G protein with GTP bound* is an activated relay.
-- *cAMP* is the second messenger made inside the cell.
+{table-style=standard}
+| Item | Role |
+| --- | --- |
+| Epinephrine | First messenger |
+| Beta-adrenergic receptor | Receptor |
+| G protein with GTP bound | Activated relay |
+| cAMP | Second messenger |
 
 @right
 
-The sequence is:
+Epinephrine -> beta-adrenergic receptor -> activated G protein -> adenylyl cyclase -> cAMP -> PKA -> target phosphorylation
 
-Epinephrine -> receptor -> activated G protein -> adenylyl cyclase -> cAMP
-
-cAMP can activate protein kinase A (PKA), which phosphorylates targets. Notice that the messenger name depends on the pathway step: a ligand starts the message, while cAMP spreads it inside this cell.
+Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosphorylates target proteins.
 
 === layout: two-panels
 
@@ -254,7 +258,7 @@ The ligand alone does not identify every intracellular step. Receptor subtype an
 
 @speaker-notes
 
-This slide focuses on common teaching examples and avoids presenting the old table as a universal list. The legacy source table also listed ACTH, CRH, dopamine, FSH, histamine, LH, MSH, parathyroid hormone, prostaglandins, serotonin, somatostatin, tastants, and TSH. Treat those as historical examples, not claims that every receptor for each ligand raises cAMP: receptor subtypes can couple to different routes, as the original table's footnote itself cautioned. The old table's odorant entry was broad; here the cAMP claim is qualified to the typical olfactory pathway. Olfaction reference: https://www.ncbi.nlm.nih.gov/books/NBK11039/.
+This slide uses common teaching examples and does not present the old table as a universal list. The source table also listed ACTH, CRH, dopamine, FSH, histamine, LH, MSH, parathyroid hormone, prostaglandins, serotonin, somatostatin, tastants, and TSH. These are historical examples, not claims that every receptor for each ligand raises cAMP. Receptor subtypes can use different routes, as the original table's footnote cautioned. The source table's odorant entry was broad; here, the cAMP claim applies to a typical olfactory pathway. Olfaction reference: https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
 === layout: one-panel
 
@@ -334,6 +338,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
+{table-style=standard}
 | Signal and receptor context | Messenger change or next step |
 | --- | --- |
 | Light in a rod photoreceptor | cGMP falls |
@@ -342,11 +347,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 | Vasopressin at V2 receptor | cAMP rises |
 | Vasopressin at V1a receptor | PLC/IP~3~ pathway; intracellular Ca^2+^ rises |
 
-Which signal appears twice with different receptor routes? Name each route before its messenger.
+Which signal appears twice with different receptor routes? Name each route, then its messenger.
 
 @speaker-notes
 
-This compact retrieval check replaces the legacy comparison diagram. Vasopressin is not one route: V2 signals through Gs and raises cAMP, whereas V1a uses PLC and IP~3~/Ca^2+. The canonical mammalian sweet-taste pathway is summarized here; avoid turning it into a claim about every taste receptor or organism. The olfactory row describes the typical cAMP route and does not imply every odorant receptor uses it. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
+Use this retrieval check to compare the routes. Vasopressin can signal by two routes: V2 signals through Gs and raises cAMP, while V1a uses PLC and IP~3~/Ca^2+^. This summarizes the canonical mammalian sweet-taste pathway; it does not describe every taste receptor or organism. The olfactory row shows a typical cAMP route, but not every odorant receptor uses it. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
 === layout: section
 

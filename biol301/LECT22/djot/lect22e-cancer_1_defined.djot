@@ -32,13 +32,17 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 @body
 
-- Cells use signals and cell-cycle controls to regulate when division proceeds.
-- Cancer can develop when changes disrupt those controls.
-- As you follow the examples, track the signal, the cell's response, and the result for the tissue.
+- Each period starts with 100 cells. How many remain after each period? What changed?
+
+{table-style=standard}
+| Period | Added by division | Died by apoptosis |
+| --- | --- | --- |
+| 1 | 8 | 8 |
+| 2 | 8 | 2 |
 
 @speaker-notes
 
-Ask students to keep the question "What control changed?" in mind as they work through this lecture. The later evidence problem asks them to connect a lost stop signal with continued division.
+Ask students to keep "What control changed?" in mind. Each period starts with 100 cells. In period 1, 100 + 8 - 8 = 100 cells remain. In period 2, 100 + 8 - 2 = 106 remain. The cell count alone does not diagnose cancer: it does not show whether division, cell death, or another process changed. Later, students will connect a failed stop response with continued division.
 
 === layout: one-panel
 
@@ -67,16 +71,18 @@ Ask students to keep the question "What control changed?" in mind as they work t
 
 @body
 
-- Cancer ranked second among U.S. causes of death in 2019-2021.
-- SEER estimates about 2 in 5 people will be diagnosed with cancer in their lifetime (2021-2023 data).
-- Cancer is not a single disease
-    - more than 100 specific diseases are lumped together under the term cancer
-- Cancer is a group of diseases in which some cells grow and divide without normal control
-- Cancer cells can evade immune surveillance and can become less differentiated
+- Cancer ranked second among U.S. causes of death in 2019-2021 and in 2024.
+- About 2 in 5 people in the U.S. will receive a cancer diagnosis in their lifetime (SEER, 2021-2023).
+- Cancer includes more than 100 diseases. In this course, it means uncontrolled growth by a group of cells.
+- Cancer cells may evade immune detection or elimination and may become less differentiated.
 
 @citation
 
-NCI SEER, All Cancer Sites, 2021-2023.
+[CDC, 2024 deaths](https://www.cdc.gov/nchs/fastats/leading-causes-of-death.htm) &#183; [SEER, lifetime diagnosis](https://seer.cancer.gov/statfacts/html/all.html)
+
+@speaker-notes
+
+Ask, "Can we conclude two in five die of cancer?" No: SEER's 39.2% estimates lifetime diagnosis, while the rank counts deaths in one year. In 2024, cancer caused 619,876 deaths versus 683,491 from heart disease. These population statistics do not predict an individual's prognosis.
 
 === layout: two-panels
 
@@ -206,10 +212,13 @@ The death count is the number of deaths; the age-adjusted rate is a comparison p
 
 @body
 
-- [Sustain proliferative signaling]{color=blue}
-  - Cancer cells can maintain signals that promote cell growth and division
-- [Evade growth suppressors]{color=#00A933}
-  - Cancer cells can become less responsive to signals that restrain cell division
+{table-style=standard}
+| Cell-control signal | Normal role | Cancer-associated capability |
+| --- | --- | --- |
+| Growth signal | Tells cells to grow and divide | [Sustain proliferative signaling]{color=blue}: keep the go signal active |
+| Growth suppressor | Tells cells to slow or stop dividing | [Evade growth suppressors]{color=#00A933}: respond less to the stop signal |
+
+Which change keeps division going: a stronger go signal, a weaker stop signal, or either one?
 
 @citation
 
@@ -221,10 +230,13 @@ The death count is the number of deaths; the age-adjusted rate is a comparison p
 
 @body
 
-- [Resist cell death]{color=purple}
-  - Apoptosis is one form of programmed cell death; cancer cells can acquire changes that help them avoid it
-- [Enable replicative immortality]{color=#FF4000}
-  - Many normal cells have limited replicative potential; some cancer cells maintain telomeres through telomerase or other mechanisms
+{table-style=standard}
+| Cell-control process | Normal role | Cancer-associated capability |
+| --- | --- | --- |
+| Apoptosis | Controlled cell death | [Resist cell death]{color=purple}: avoid this response |
+| Replicative limit | Many normal cells divide a limited number of times | [Enable replicative immortality]{color=#FF4000}: keep dividing beyond that usual limit |
+
+How do these capabilities affect cell number in different ways?
 
 @citation
 
@@ -236,20 +248,37 @@ The death count is the number of deaths; the age-adjusted rate is a comparison p
 
 @body
 
-- [Induce or access vasculature]{color=#800080}
-  - A growing tumor needs oxygen and nutrients; it can promote new vessel growth or use existing vessels
-- [Activate invasion and metastasis]{color=#B47804}
-  - Some cancer cells invade nearby tissues and can spread through blood or lymph to form tumors elsewhere
+{table-style=standard}
+| Need or process | Cancer-associated capability |
+| --- | --- |
+| A growing tumor needs oxygen and nutrients. | [Induce or access vasculature]{color=#800080}: promote new blood vessels or use nearby ones |
+| Some cancer cells enter nearby tissue and travel through blood or lymph. | [Activate invasion and metastasis]{color=#B47804}: form tumors elsewhere |
+
+Which capability helps a tumor get resources? Which can move cancer cells to another site?
 
 @citation
 
 [Original six (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/) &#183; [Current terms (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
 
-=== layout: one-panel
+=== layout: two-panels
 
-@body
+# Which Three Did We Leave Out?
+
+@left
 
 ![Nine cancer capabilities: keep growth signals active; ignore growth-suppressing signals; avoid programmed cell death; keep dividing; grow new blood vessels or use existing ones; invade nearby tissue and spread; avoid immune-cell attack; change how cell metabolism works; and switch between cell states](assets/lect22e-cancer_1_defined/hanahan-2026-capabilities.jpg)
+
+@right
+
+1. Keep growth signals on
+2. Avoid cell death
+3. Access blood vessels
+4. Switch cell states
+5. Invade and spread
+6. Evade immune attack
+7. Change metabolism
+8. Keep dividing
+9. Ignore stop signals
 
 @citation
 
@@ -257,9 +286,11 @@ The death count is the number of deaths; the age-adjusted rate is a comparison p
 
 @speaker-notes
 
-The six classic capabilities come in three pairs: keep growth signals on and ignore signals that slow division; resist programmed cell death and keep dividing beyond normal limits; gain access to blood vessels and invade or spread. These are capabilities, not a checklist every cancer must satisfy. Which three capabilities are left over on the figure?
+Use the numbered list so students never need to read the tiny labels. Trace clockwise from the top: (1) keep growth signals on; (2) avoid cell death; (3) access blood vessels; (4) switch cell states; (5) invade and spread; (6) evade immune attack; (7) change metabolism; (8) keep dividing; (9) ignore stop signals. Point to each position on the wheel as you read the list.
 
-Point to the metabolism capability at the lower left, immune evasion just left of the bottom center, and phenotypic plasticity at the lower right. The six original hallmarks were introduced in 2000. Reprogramming energy metabolism and evading immune destruction were added in 2011; phenotypic plasticity was proposed as a hallmark in 2022. The 2026 framework consolidates these into nine capabilities. Treat them as functional capabilities, not a universal diagnostic checklist or a required sequence.
+The previous slides covered three pairs: keep growth signals on or ignore signals that slow division; avoid controlled cell death or keep dividing beyond usual limits; gain access to blood vessels or invade and spread. These are capabilities, not a checklist every cancer must satisfy.
+
+The three capabilities not covered in the previous slides are metabolism at lower left, immune evasion near the bottom center, and phenotypic plasticity at lower right. Point to those exact positions. Hanahan and Weinberg introduced the six original hallmarks in 2000. Reprogramming energy metabolism and evading immune destruction were added in 2011; phenotypic plasticity was proposed in 2022. The 2026 framework groups nine capabilities. They describe functions; they are not a diagnostic checklist or a required sequence.
 
 === layout: one-panel
 
@@ -267,9 +298,9 @@ Point to the metabolism capability at the lower left, immune evasion just left o
 
 @body
 
-- Reprogram metabolism: redirect carbon supplies toward cell building blocks while still generating ATP.
-- Evade immune destruction: inhibit responding T cells so they are less able to kill cancer cells.
-- Unlock phenotypic plasticity: switch cell states by changing gene expression.
+- Rework metabolism so glucose carbon can supply materials for cell growth.
+- Weaken immune responses that can kill cancer cells.
+- Switch cell states by changing which genes are expressed, and how much.
 
 *Five enabling characteristics* help these capabilities arise; genome instability, for example, creates variation on which selection can act.
 
@@ -279,7 +310,7 @@ Point to the metabolism capability at the lower left, immune evasion just left o
 
 @speaker-notes
 
-Ask: What can change in a cancer cell without a new DNA mutation? Answer: its gene-expression pattern and resulting cell state can change, producing phenotypic plasticity. Distinguish this capability from genome instability, which is an enabler that can increase genetic variation. The framework also considers capabilities in cells in the tumor environment and systemic interactions beyond the tumor. Five enablers discussed in the 2026 framework are genome instability, nonmutational epigenetic changes, tumor-promoting inflammation, microbiome variation, and innervation.
+Ask: What can change in a cancer cell without a new DNA mutation? Its pattern of gene expression can change, shifting the cell's state. This ability to switch states is called phenotypic plasticity. Name the three capabilities on the slide: reprogramming energy metabolism, evading immune destruction, and phenotypic plasticity. Contrast them with the framework's five enabling characteristics: genome instability, nonmutational epigenetic changes, tumor-promoting inflammation, microbiome variation, and innervation. The framework also considers cells in the tumor environment and interactions beyond the tumor.
 
 === layout: two-panels
 
@@ -287,7 +318,7 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 @left
 
-- Many show reduced differentiation and do not perform specialized tissue functions normally.
+- Many are less differentiated and do not perform their tissue's specialized functions normally.
 - A less differentiated appearance alone does not show that a cell actually switched states; evidence of a state change is needed to infer phenotypic plasticity.
 - Growth can disrupt tissue homeostasis.
 - Cancer cells can have abnormal nuclei and chromosomes.
@@ -342,8 +373,8 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 @body
 
-- Cancer is uncontrolled cell growth after normal regulation breaks down.
-- Cancer cells can evade normal limits on replication or respond abnormally to signals that regulate division and cell death.
+- A tissue stays organized when cell division, cell death, and specialization stay in balance.
+- Cancer can develop when cells divide too much, fail to die when needed, or respond abnormally to signals that control these processes.
 
 === layout: one-panel
 
@@ -351,9 +382,15 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 @body
 
-- Simplified model: when a basal-layer cell divides, one daughter differentiates while the other remains able to divide.
-- This arrangement can maintain the pool of dividing cells while adding specialized cells.
-- If control changes, a division may produce two cells that remain able to divide, increasing that pool.
+The basal layer is the bottom row, next to the supporting layer.
+
+{table-style=standard}
+| Daughter | Fate |
+| --- | --- |
+| One | Differentiates (specializes) for a tissue job. |
+| Other | Can still divide, maintaining a pool. |
+
+If both daughters keep dividing, the pool grows.
 
 === layout: one-panel
 
@@ -363,17 +400,21 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 === layout: two-panels
 
-# *Cancer Apoptosis*
+# *Apoptosis Removes Damaged Cells*
 
 @left
 
-- Severe DNA damage can trigger *apoptosis*, a form of programmed cell death.
-- A cancer cell that resists this signal can survive despite the damage.
-- A separate capability, *replicative immortality*, lets a lineage keep dividing.
+- Cell number can rise if fewer cells die, even when division does not speed up.
+- *Apoptosis* is controlled cell death that can remove a cell with severe DNA damage.
+- A cell that avoids apoptosis may survive and divide despite damage.
 
 @right
 
 ![A textured spherical cell sits beside a clustered group of smaller round cells](assets/lect22e-cancer_1_defined/image_009.jpg)
+
+@speaker-notes
+
+Connect this to the tissue example: fewer deaths can raise cell number. Keep *replicative immortality* separate: it lets a lineage divide beyond usual limits.
 
 === layout: one-panel
 
@@ -398,10 +439,10 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 @body
 
-- Changes to genes that regulate cell growth and division can contribute to cancer.
-- Some tumor viruses can also contribute to cancer in animals, including humans.
+- Changes to genes that regulate growth signals, cell division, or cell death can contribute to cancer.
+- Some viruses that cause tumors can contribute to cancer in animals, including humans.
 - Two important gene classes are [*proto-oncogenes*]{underline=true} and [*tumor-suppressor genes*]{underline=true}.
-- Changes to either class can contribute; many cancers involve changes in both, but no fixed mutation pair defines every cancer.
+- Changes in either class can contribute. Many cancers involve both classes, but no single mutation pair defines every cancer.
 
 === layout: section
 
@@ -413,8 +454,8 @@ Ask: What can change in a cancer cell without a new DNA mutation? Answer: its ge
 
 @body
 
-- [Proto-oncogenes]{underline=true} are normal genes that help regulate cell growth and division.
-- An altered proto-oncogene can become an [oncogene]{underline=true}, promoting excess growth.
+- [Proto-oncogenes]{underline=true} are normal genes that help a cell respond to signals to grow and divide.
+- If an altered proto-oncogene sends too much of a growth signal, it can become an [oncogene]{underline=true} that promotes excess growth.
 
 | Change | What increases? |
 | --- | --- |
@@ -433,10 +474,9 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- *Proto-oncogenes* can become *oncogenes* through changes such as:
-  - Movement within the genome: relocation near an active promoter can increase transcription and protein amount.
-  - Gene amplification: additional proto-oncogene copies can increase protein amount.
-  - A point mutation in a control region can change transcription and amount; one in the coding region can change protein activity.
+- A cell can receive too much growth signaling in several ways:
+  - A gene can move next to an active control region, or the cell can gain extra gene copies. Both changes can increase protein amount.
+  - A change in the gene's instructions can make each protein more active.
 
 === layout: one-panel
 
@@ -451,8 +491,8 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- Mutations in the _ras_ proto-oncogene are common in human cancers
-- Mutations in the *_ras_* *gene* can lead to production of a hyperactive Ras protein and increased cell division
+- Mutations in the _ras_ proto-oncogene are common in human cancers.
+- A mutation in the *_ras_* *gene* can produce hyperactive Ras and increase cell division.
 
 === layout: one-panel
 
@@ -471,13 +511,9 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- *Tumor-suppressor genes* help prevent uncontrolled cell growth
-- Mutations that [destroy]{underline=true} tumor-suppressor genes may contribute to cancer onset
-    - such mutations are referred to as &#8220;loss-of function&#8221; mutations
-- Tumor-suppressor proteins
-  - Repair damaged DNA
-  - Control cell adhesion
-  - Inhibit the cell cycle in the cell-signaling pathway
+- *Tumor-suppressor genes* help prevent excess growth. They can slow division, repair DNA, or help remove damaged cells.
+- A change that weakens or removes one of these functions is a loss-of-function change.
+- Without the working protein, a cell may divide when it should pause, fail to repair damage, or survive when it should die.
 
 === layout: one-panel
 
@@ -485,9 +521,8 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- Tumor-suppressor genes include [*gatekeepers*]{underline=true}
-    - their loss directly opens the gates to excessive proliferation and formation of tumors
-- They also include [*caretakers*]{underline=true}, which maintain genetic stability through DNA repair and chromosome sorting rather than directly controlling proliferation
+- Tumor-suppressor genes include [*gatekeepers*]{underline=true}. Their loss can directly allow excessive cell division and tumor formation.
+- They also include [*caretakers*]{underline=true}, which maintain genetic stability through DNA repair and chromosome sorting rather than directly controlling division.
 
 === layout: two-panels
 
@@ -497,7 +532,8 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 - The human *TP53* gene codes for the p53 tumor-suppressor protein.
   - OpenStax reports *TP53* alterations in over 50% of cancers.
-- p53 can pause the cell cycle to allow DNA repair and can contribute to apoptosis if damage cannot be repaired.
+- When p53 detects DNA damage, it can pause division while the cell repairs the damage.
+- If the damage cannot be repaired, p53 can help trigger apoptosis and remove the cell.
 
 @right
 
@@ -513,7 +549,7 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 === layout: section
 
-# TP53 is an important tumor-suppressor gene. Is it a (A) gatekeeper or a (B) caretaker?
+# *TP53* is an important tumor-suppressor gene. Is it (A) a gatekeeper or (B) a caretaker?
 
 === layout: one-panel
 
@@ -521,8 +557,8 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- The *TP53* gene is a gatekeeper; its p53 protein can pause cell-cycle progression and, when damage cannot be repaired, contribute to apoptosis.
-- This control can help prevent cells from passing DNA damage to descendants.
+- The *TP53* gene is a gatekeeper. Its p53 protein can pause the cell cycle and help trigger apoptosis if damage cannot be repaired.
+- This control can keep cells from passing DNA damage to descendants.
 - Loss-of-function changes in *TP53* can weaken this control.
 
 === layout: one-panel
@@ -531,15 +567,17 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-- A cell receives a stop signal when DNA damage is detected.
-- *Cell A:* after the signal, division pauses; the damage is repaired, or the cell undergoes apoptosis if repair fails.
-- *Cell B:* after the same signal, division continues; later cells still carry the damage.
+- Both cells receive a stop signal after DNA damage.
 
-1. Solo, 2 min: Name the cell and capability supported by the evidence; cite two observations and write your first reason.
-2. Pair, 2 min: Compare explanations. How could the lost response change the number of damaged cells?
-3. Revise, 1 min: Keep your first answer visible and mark one change.
+{table-style=standard}
+| Cell | Response to the stop signal | What happens to the damage? |
+| --- | --- | --- |
+| A | Division pauses. | Damage is repaired, or the cell undergoes apoptosis if repair fails. |
+| B | Division continues. | Descendants still carry the damage. |
 
-Commit first so your partner can compare your reasoning, not just your answer.
+1. Solo, 2 min: What control failed? Cite two observations and give a reason.
+2. Pair, 2 min: How could this increase damaged cells?
+3. Revise, 1 min: Keep your first answer. Mark one change and name the capability.
 
 @citation
 
@@ -547,7 +585,7 @@ OpenStax, *Biology 2e*, Sections 10.4 and 16.7 (CC BY-NC-SA 4.0). Access for fre
 
 @speaker-notes
 
-Pause for the individual commitment before inviting pair discussion. Do not frame this hypothetical as a clinical case. Ask students to separate the observed response (continued division despite the signal) from the consequence (more damaged descendants can accumulate). Then advance to the feedback slide.
+Pause for the individual commitment before inviting pair discussion. Do not frame this hypothetical as a clinical case. Ask students to identify both observations: cell B continues dividing after the stop signal, and later cells still carry the damage. Cell A pauses; its damage is repaired or the cell dies by apoptosis if repair fails. Ask students to separate the observed response from its consequence: more damaged descendants can accumulate when damaged cells keep dividing. Then advance to the feedback slide.
 
 === layout: one-panel
 
@@ -555,10 +593,10 @@ Pause for the individual commitment before inviting pair discussion. Do not fram
 
 @body
 
-- *Claim:* Cell B has lost an effective response to the stop signal, showing the capability of evading growth suppressors.
-- *Evidence:* division continues after the signal, and later cells still carry the damage.
-- *Reasoning:* if damaged cells continue dividing, they can pass that damage to descendant cells instead of pausing for repair or entering apoptosis.
-- The evidence supports this functional capability; it does not identify a specific mutation or predict an individual outcome.
+- *Claim:* Cell B has lost an effective response to the stop signal. This shows the capability of evading growth suppressors.
+- *Evidence:* Cell B keeps dividing after the signal; its descendants carry the damage.
+- *Reasoning:* Damaged cells pass that damage on instead of pausing for repair or entering apoptosis.
+- This supports a functional capability, not a specific mutation or an individual's outcome.
 
 @citation
 
@@ -630,11 +668,9 @@ The genes and pathways shown can contribute to one or more of the nine functiona
 
 @body
 
-- Track the signal, the cell response, and the consequence for cell number.
-- Proto-oncogenes can become oncogenes when changes increase growth-promoting activity.
-- Tumor-suppressor genes help restrain cell division; losing their function can weaken that restraint.
-- Evidence about continued division and cell fate can support an explanation of disrupted regulation.
-- The nine capabilities describe functions cancer cells can acquire; identify them from evidence about cell behavior, not from a single mutation.
+- Track the signal a cell receives, its response, and the change in cell number.
+- Excess growth signaling can increase division. Ignoring a stop signal or avoiding apoptosis can let damaged cells survive and produce descendants.
+- A cell count alone cannot show which control changed. Cell behavior can support a capability without identifying a mutation or diagnosing cancer.
 
 === layout: theend
 

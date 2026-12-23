@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Identify carbohydrates, lipids, proteins, and nucleic acids from structural evidence and course examples.
-- Explain how dehydration reactions form biological linkages and why molecular structure matters.
-- Correct a macromolecule claim by using several clues rather than one functional group.
+- Use structural evidence and course examples to identify carbohydrates, lipids, proteins, and nucleic acids.
+- Explain how dehydration reactions form biological linkages and how molecular structure affects a molecule's properties.
+- Use several structural clues to correct a claim about a macromolecule.
 
 @citation
 
@@ -162,7 +162,7 @@ Nucleic acids are polynucleotides made from nucleotide monomers; each nucleotide
 
 @body
 
-- If you want to selectively label all polynucleotides being synthesized by cells, what radioactive compound would you add to the medium?
+- To selectively label all polynucleotides that cells are making, what radioactive compound would you add to the medium?
   - A) ^35^S-labeled sulfate
   - B) ^32^P-labeled phosphate
   - C) ^14^C-labeled leucine
@@ -178,7 +178,7 @@ Nucleic acids are polynucleotides made from nucleotide monomers; each nucleotide
 
 @question
 
-Which group of biological molecules grows a backbone by forming phosphodiester bonds, releasing two joined phosphate groups rather than water?
+Which group of biological molecules builds a backbone through phosphodiester bonds, releasing pyrophosphate (two joined phosphate groups) instead of water?
 
 - A) polysaccharides
 - B) lipids
@@ -199,8 +199,8 @@ Nucleic-acid backbones grow through phosphodiester-bond formation. The reaction 
 
 @top
 
-- In a fat, three fatty acids are joined to glycerol by ester linkages, creating a triacylglycerol, or triglyceride.
-- Each linkage forms by a dehydration reaction; three H~2~O molecules are released.
+- In a fat, three fatty acids join to glycerol through ester linkages. The product is a triacylglycerol, or triglyceride.
+- Each linkage forms by a dehydration reaction. Three H~2~O molecules are released in total.
 
 @bottom
 
@@ -208,13 +208,13 @@ Nucleic-acid backbones grow through phosphodiester-bond formation. The reaction 
 
 @speaker-notes
 
-One of three fatty acids joins glycerol in this reaction; the fatty acid shown is palmitic acid. The reaction releases water, and repeating it three times produces a triacylglycerol.
+One fatty acid joins glycerol in this reaction; the fatty acid shown is palmitic acid. The reaction releases water. Repeat it three times to produce a triacylglycerol.
 
 === layout: multiple-choice
 
 @question
 
-Why are human enzymes that digest starch unable to digest cellulose?
+Why can't human enzymes that digest starch also digest cellulose?
 
 - A) Cellulose is made of amino-containing sugars that cannot be metabolized.
 - B) Cellulose contains L-glucose instead of D-glucose; starch-digesting enzymes are specific for polymers of D-glucose.
@@ -229,7 +229,7 @@ Why are human enzymes that digest starch unable to digest cellulose?
 
 @question
 
-Which type of biological polymer has the least diversity in physicochemical properties and structure?
+Which polymer usually keeps the same double helix even as its sequence changes?
 
 - A) polysaccharides
 - B) polypeptides
@@ -373,7 +373,7 @@ Use whole structures.
 
 @speaker-notes
 
-E is a triglyceride: three fatty-acid chains attached to glycerol. F and G are fatty acids. Ask students to classify each whole structure, rather than relying on one visible group.
+E is a triglyceride: three fatty-acid chains attached to glycerol. F and G are fatty acids. Ask students to classify each whole structure using all its parts, not just one visible group.
 
 === layout: one-panel
 
@@ -381,11 +381,11 @@ E is a triglyceride: three fatty-acid chains attached to glycerol. F and G are f
 
 @body
 
-- [Carbohydrates]{color=#E8A202} (sugars) often have about one oxygen per carbon, approximated by CH~2~O per carbon.
-- [Amino acids]{color=blue} (protein) have nitrogen in the amino group (NH~3~^+^) and a carboxyl group (COO^-^) as well as varied side chains
-- [Nucleic acids]{color=#F10D0C} have carbon rings with nitrogens in the ring.
-- [Lipids]{color=green} are a diverse group; many are rich in carbon and hydrogen, and some contain oxygen, phosphorus, or nitrogen.
-- [Phosphates]{color=#5B277D} (PO~4~) can occur in more than one macromolecule class, so do not use phosphate alone to classify a molecule.
+- [Carbohydrates]{color=#E8A202} often have about one oxygen per carbon (CH~2~O).
+- [Proteins]{color=blue} are amino-acid polymers with amino, carboxyl, and variable side-chain groups.
+- [Nucleic acids]{color=#F10D0C} have nitrogen-containing carbon rings.
+- [Lipids]{color=green} vary. Many are rich in carbon and hydrogen; some also contain oxygen, phosphorus, or nitrogen.
+- [Phosphate groups]{color=#5B277D} occur in several classes. Do not classify a molecule from phosphate alone.
 
 === layout: one-panel
 
@@ -393,11 +393,16 @@ E is a triglyceride: three fatty-acid chains attached to glycerol. F and G are f
 
 @body
 
-*A* has amino-acid subunits joined into a polypeptide. *B* has glucose subunits joined by glycosidic linkages. *C* has glycerol, two fatty-acid tails, and a phosphate-containing head; it forms part of a membrane bilayer. *D* has a sugar-phosphate backbone with nitrogenous bases.
+{table-style=standard}
+| Card | Structural evidence |
+| --- | --- |
+| *A* | Amino acids joined into a polypeptide |
+| *B* | Glucose units joined by glycosidic linkages |
+| *C* | Glycerol, two fatty-acid tails, and a phosphate head; part of a membrane bilayer |
+| *D* | Sugar-phosphate backbone and nitrogenous bases |
 
-Match A-D to protein, carbohydrate, lipid, or nucleic acid. Then revise this claim: "C contains phosphate, so C must be a nucleic acid."
-
-Write all four matches and a correction on paper or type them (90 seconds). Commit before comparing so everyone has an initial explanation. Compare with a partner for 2 minutes, then revise for 30 seconds.
+Match A-D to the four classes and correct the claim that phosphate makes C a nucleic acid.
+Write or type both; commit before comparing (90 seconds), discuss with a partner (2 minutes), then revise (30 seconds).
 
 @citation
 
@@ -413,12 +418,13 @@ Ask students to name the full structural clue for each class. Point out that pho
 
 @body
 
-- *A is a protein:* amino acids are joined into a polypeptide.
-- *B is a carbohydrate:* glucose units are joined by glycosidic linkages.
-- *C is a lipid:* glycerol and two fatty-acid tails identify a phospholipid. Its phosphate-containing head does not make it a nucleic acid.
-- *D is a nucleic acid:* nitrogenous bases and a sugar-phosphate backbone identify a polynucleotide.
-
-Revised claim: "Phosphate occurs in both nucleic acids and phospholipids. C is a phospholipid because it has glycerol and two fatty-acid tails; D is a nucleic acid because it has bases and a sugar-phosphate backbone."
+{table-style=standard}
+| Card | Class | Evidence |
+| --- | --- | --- |
+| *A* | Protein | Amino acids form polypeptide |
+| *B* | Carbohydrate | Glucose units form glycosidic links |
+| *C* | Lipid | Glycerol + two fatty-acid tails |
+| *D* | Nucleic acid | Bases + sugar-phosphate backbone |
 
 === layout: section
 
@@ -430,10 +436,11 @@ Revised claim: "Phosphate occurs in both nucleic acids and phospholipids. C is a
 
 @body
 
-- Polysaccharides, proteins, and nucleic acids are polymers; carbohydrates also include monosaccharides and disaccharides. Lipids are a varied class that includes fats, phospholipids, and steroids.
-- Dehydration reactions form many biological linkages, including peptide, glycosidic, and ester linkages.
-- DNA and RNA are nucleotide polymers with distinct roles in storing and using genetic information.
-- Classify a molecule from its full structural pattern. Phosphate alone does not distinguish nucleic acids from phospholipids.
+- Polysaccharides, proteins, and nucleic acids are polymers; carbohydrates also include mono- and disaccharides.
+- Lipids include fats, phospholipids, and steroids; they are not generally polymers.
+- Dehydration forms peptide, glycosidic, and ester linkages.
+- DNA and RNA are nucleotide polymers with different roles in genetic information.
+- Classify molecules from full structure; phosphate alone cannot distinguish nucleic acids from phospholipids.
 
 === layout: bookend
 
@@ -441,9 +448,9 @@ Revised claim: "Phosphate occurs in both nucleic acids and phospholipids. C is a
 
 @body
 
-- Polysaccharides, proteins, and nucleic acids are polymers; carbohydrates also include monosaccharides and disaccharides. Lipids include diverse molecules and are not generally polymers.
-- Dehydration builds many biological linkages. Structure explains differences such as starch versus cellulose.
-- Classify from a pattern of evidence; phosphate alone is not a macromolecule identifier.
+- Polysaccharides, proteins, and nucleic acids are polymers. Carbohydrates also include monosaccharides and disaccharides. Lipids include diverse molecules and are not generally polymers.
+- Dehydration reactions form many biological linkages. Structure explains differences such as starch versus cellulose.
+- Use a pattern of evidence to classify molecules. Phosphate alone does not identify a macromolecule class.
 
 === layout: theend
 

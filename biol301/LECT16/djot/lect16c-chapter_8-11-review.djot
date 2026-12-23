@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Explain how free energy and ATP connect energy-releasing reactions to cellular work.
-- Trace how cells harvest energy from glucose and how fermentation helps glycolysis continue without oxygen.
-- Compare the light reactions and Calvin cycle, including their locations and energy carriers.
-- Trace a cell signal from ligand binding through transduction to a response, and distinguish apoptosis from other cell-death patterns.
-- Use evidence from a case to connect energy transfer, reaction pathways, and cell communication.
+- Explain how free energy and ATP help cells do work.
+- Trace energy transfer from glucose; explain how fermentation lets glycolysis continue without oxygen.
+- Compare the locations and energy carriers of the light reactions and Calvin cycle.
+- Trace cell signaling and distinguish apoptosis from other cell death.
+- Use case evidence to connect energy transfer, pathways, and cell signaling.
 
 @citation
 
@@ -44,15 +44,14 @@ OpenStax, _Biology 2e_, selected topics from chapters 6-9.
 
 @body
 
-- Distinguish between the following pairs of terms\:
+- Distinguish these pairs of terms\:
   - catabolic and anabolic pathways
   - kinetic and potential energy
   - exergonic and endergonic reactions
-- Two _Laws of Thermodynamics_ and their relation to living organisms
-- Free energy and how cells obtain energy for cellular work
-- The role of ATP in cellular work
-- The importance of activation energy and mechanisms by which enzymes lower activation energy
-- How allosteric regulators can either inhibit or stimulate the activity of an enzyme.
+- Explain the two _Laws of Thermodynamics_ and how they apply to living organisms.
+- Explain how free energy and ATP help cells do work.
+- Explain why reactions need activation energy and how enzymes lower that barrier.
+- Explain how allosteric regulators inhibit or stimulate enzymes.
 
 === layout: one-panel
 # *Anabolic Pathways*
@@ -91,9 +90,9 @@ The image's original label equating bond breaking with energy release is mislead
 
 @body
 
-- [*Anabolic pathways*]{color=#3333FF underline=true} consume energy to build complex molecules from simpler ones
+- [*Anabolic pathways*]{color=#3333FF underline=true} use energy to build complex molecules from simpler ones
   - The synthesis of protein from amino acids is an example of anabolism
-- [*Catabolic pathways*]{color=#990000 underline=true} can release free energy overall as complex molecules are transformed into simpler compounds
+- [*Catabolic pathways*]{color=#990000 underline=true} can release free energy overall as they break complex molecules into simpler compounds
   - Cellular respiration, the breakdown of glucose in the presence of oxygen, is an example of a pathway of catabolism
 
 === layout: one-panel
@@ -106,14 +105,14 @@ The image's original label equating bond breaking with energy release is mislead
   - Energy can be neither created nor destroyed. It can only change forms.
   - [Conservation of Energy]{underline=true}
 - [Second Law of Thermodynamics\:]{underline=true}
-  - The total entropy of the universe increases in spontaneous processes; local order can increase when a cell transfers energy and matter to its surroundings.
+  - In a spontaneous process, the universe's total entropy increases. A cell can become more ordered by transferring energy and matter to its surroundings.
 
 === layout: one-panel
 # *Free Energy*
 
 @body
 
-- The change in [free energy]{underline=true} (&#8710;_G_) during a process is related to the change in [enthalpy]{color=red underline=true}, or change in total energy (&#8710;_H_), change in [entropy]{color=blue underline=true} (&#8710;_S_), and temperature in Kelvin _(T)_\:
+- Free-energy change (&#8710;_G_) depends on enthalpy change (&#8710;_H_), entropy change (&#8710;_S_), and temperature in Kelvin _(T)_\:
 - 			 &#8710;G = &#8710;H &#8211; T\*&#8710;S
 - At constant temperature and pressure, a negative &#8710;_G_ means a process is thermodynamically spontaneous; this does not say how fast it happens.
 - Spontaneous processes can be harnessed to [perform work]{underline=true}
@@ -136,16 +135,24 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- The concept of free energy can be applied to the chemistry of life&#8217;s processes
-- An [*exergonic reaction*]{color=red underline=true} proceeds with a net release of free energy and is spontaneous
-- An [*endergonic reaction*]{color=blue underline=true} absorbs free energy from its surroundings and is non-spontaneous
+Compare the net free-energy change for each reaction:
+
+{table-style=standard}
+| Reaction | Free-energy change | Direction and spontaneity |
+| --- | --- | --- |
+| [*Exergonic*]{color=red underline=true} | &#916;_G_ < 0 | Releases free energy; spontaneous under those conditions. |
+| [*Endergonic*]{color=blue underline=true} | &#916;_G_ > 0 | Takes in free energy; nonspontaneous under those conditions. |
+
+@speaker-notes
+
+Spontaneity depends on conditions, including temperature and concentrations. A spontaneous reaction may still need activation energy and may proceed slowly.
 
 === layout: two-panels
 # *Point of Clarification*
 
 @left
 
-- [Building pathways]{color=blue}
+- [Building molecules]{color=blue}
   - Anabolic
   - Often use dehydration synthesis to build polymers
   - Net process requires energy input
@@ -153,7 +160,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-- [Breakdown pathways]{color=red}
+- [Breaking down molecules]{color=red}
   - Catabolic
   - Often use hydrolysis to break polymers
   - Net process releases free energy
@@ -161,7 +168,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-Dehydration synthesis and hydrolysis are common examples for polymer building and breakdown, not definitions for every pathway step. Use the net free-energy change to classify a pathway under the stated conditions.
+Dehydration synthesis and hydrolysis are common ways to build and break down polymers; they do not define every step in a pathway. Classify the pathway by its net free-energy change under the stated conditions.
 
 === layout: one-panel
 
@@ -169,11 +176,11 @@ Dehydration synthesis and hydrolysis are common examples for polymer building an
 
 @body
 
-- A cell does three main kinds of work\:
-  - [*Mechanical work*]{underline=true}, beating of cilia, contraction of muscle cells, and movement of chromosomes.
-  - [*Transport work*]{underline=true}, pumping substances across membranes against the direction of spontaneous movement.
-  - [*Chemical work*]{underline=true}, driving endergonic reactions such as the synthesis of polymers from monomers.
-- To do work, cells manage energy resources by [energy coupling]{underline=true}, the use of an exergonic process to drive an endergonic one
+- Cells do three main kinds of work\:
+  - [*Mechanical work*]{underline=true}: beating cilia, contracting muscles, and moving chromosomes.
+  - [*Transport work*]{underline=true}: pumping substances across membranes against their spontaneous movement.
+  - [*Chemical work*]{underline=true}: driving endergonic reactions, such as building polymers from monomers.
+- Cells use [energy coupling]{underline=true} to make an exergonic process drive an endergonic one.
 
 === layout: one-panel
 
@@ -225,13 +232,14 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- [Substrate]{underline=true} &#8211; reactant acted on by an enzyme
-- [Ligand]{underline=true} &#8211; a molecule or ion that binds to a target, such as an enzyme or receptor
-  - [Ligand binding site]{underline=true} &#8211; location on biomolecule where ligand binds
-- [Cofactor]{underline=true} &#8211; a non-protein helper required for a protein's activity; a coenzyme is an organic cofactor
-- [Enzyme]{underline=true} &#8211; biological catalyst, usually a protein; catalytic RNA also acts as an enzyme
-  - [Ribozyme]{underline=true} &#8211; catalytic RNA
-- [Active site]{underline=true} &#8211; part of an enzyme where substrates bind and undergo a chemical reaction
+{table-style=standard}
+| Term | Meaning |
+| --- | --- |
+| [Substrate]{underline=true} | Reactant acted on by an enzyme. |
+| [Ligand and binding site]{underline=true} | A ligand binds a target; its binding site is the location on that biomolecule. |
+| [Cofactor]{underline=true} | Non-protein helper required for protein activity; a coenzyme is an organic cofactor. |
+| [Enzyme and ribozyme]{underline=true} | Biological catalysts, usually proteins; a ribozyme is catalytic RNA. |
+| [Active site]{underline=true} | Enzyme region where substrates bind and react. |
 
 === layout: one-panel
 
@@ -334,16 +342,11 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Distinguish between the following pairs of terms\:
-  - catabolic and anabolic pathways
-  - kinetic and potential energy
-  - exergonic and endergonic reactions
-- 2 Laws of Thermodynamics and their relation to living organisms
-- How cells obtain the energy to do cellular work (Free energy)
-- How ATP performs cellular work
-- Activation energy is necessary to initiate a spontaneous reaction
-- Mechanisms by which enzymes lower activation energy
-- Allosteric regulators can inhibit or stimulate the activity of an enzyme
+- Compare catabolic and anabolic pathways, kinetic and potential energy, and exergonic and endergonic reactions.
+- Explain the two laws of thermodynamics and how they apply to living things.
+- Explain how free energy and ATP help cells do work.
+- Explain why spontaneous reactions still need activation energy and how enzymes lower it.
+- Explain how allosteric regulators inhibit or stimulate enzymes.
 
 === layout: one-panel
 
@@ -351,9 +354,9 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Distinguish between the following pairs of terms\: catabolic and anabolic pathways; kinetic and potential energy; open and closed systems; exergonic and endergonic reactions
-- In your own words, explain the second law of thermodynamics and explain why it is not violated by living organisms
-- Explain in general terms how cells obtain the energy to do cellular work
+- Compare catabolic and anabolic pathways, kinetic and potential energy, open and closed systems, and exergonic and endergonic reactions.
+- Explain the second law of thermodynamics and why living organisms do not violate it.
+- Explain how cells get energy to do work.
 
 === layout: one-panel
 
@@ -361,10 +364,13 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Explain how ATP performs cellular work
-- Explain why an investment of activation energy is necessary to initiate a spontaneous reaction
-- Describe the mechanisms by which enzymes lower activation energy
-- Describe how allosteric regulators may inhibit or stimulate the activity of an enzyme
+Sketch how ATP can couple an exergonic reaction to an endergonic cell task.
+Label the free-energy direction and show where an enzyme lowers activation energy.
+Check your sketch: does the enzyme change &#916;_G_?
+
+@speaker-notes
+
+ATP hydrolysis can drive an endergonic process when the reactions are coupled. Label the exergonic reaction with &#916;_G_ < 0 and the endergonic reaction with &#916;_G_ > 0. Enzymes lower activation energy; they do not change &#916;_G_. Allosteric regulators can inhibit or stimulate enzymes by changing enzyme activity.
 
 === layout: section
 
@@ -378,10 +384,10 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Cellular respiration has three (3) stages\:
-  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
-  - *Pyruvate oxidation and citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
-  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis)
+- Cellular respiration has three stages:
+  - *Glycolysis*: glucose splits into two pyruvate molecules.
+  - *Pyruvate oxidation and the citric acid cycle*: pyruvate becomes acetyl-CoA, which enters the cycle.
+  - *Oxidative phosphorylation*: most cellular-respiration ATP is made here.
 
 === layout: one-panel
 
@@ -389,8 +395,7 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Cells extract usable energy through redox reactions as electrons move to lower-energy states, not by simply breaking bonds.
-- Redox reactions change the electron state of molecules.
+- In redox reactions, electrons move between molecules. Cells capture usable energy as electrons move to lower-energy states; breaking bonds alone does not release usable energy.
 
 === layout: one-panel
 
@@ -398,9 +403,17 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Chemical reactions that transfer electrons between reactants are called oxidation-reduction reactions, or *redox reactions*
-- LEO\: In *oxidation*, a substance [loses electrons]{underline=true}, or is oxidized
-- GER\: In *reduction*, a substance [gains electrons]{underline=true}, or is reduced (the amount of positive charge is reduced)
+Electron transfer makes a reaction an oxidation-reduction, or *redox*, reaction:
+
+{table-style=standard}
+| Process | Electron change |
+| --- | --- |
+| *Oxidation* (LEO) | Loses electrons |
+| *Reduction* (GER) | Gains electrons |
+
+@speaker-notes
+
+LEO says lose electrons; GER says gain electrons. Gaining electrons reduces positive charge.
 
 === layout: one-panel
 
@@ -408,12 +421,9 @@ Source: BIOL 301 Spring 2024 review slide.
 
 @body
 
-- Typically, oxidation involves creating X-O bonds
-  - such as C-O or C=O bonds
-  - Example\: C-H to C-OH or C-OH to C=O
-- Reduction involves creating X-H bonds
-  - such as C-H or O-H bonds
-  - Example\: C-OH to C-H, C=O to C-OH
+- Oxidation often forms X-O bonds, such as C-O or C=O.
+- Reduction often forms X-H bonds, such as C-H or O-H.
+- Examples: C-H to C-OH or C-OH to C=O; C-OH to C-H or C=O to C-OH.
 
 === layout: two-panels
 # *Sources of Cellular Energy*
@@ -486,7 +496,7 @@ OpenStax, _Biology 2e_, Section 7.4, "Oxidative Phosphorylation"; see also Lectu
 
 @speaker-notes
 
-Use about 30 ATP for complete aerobic oxidation of glucose in animal cells. The precise yield depends in part on the shuttle and accounting assumptions; OpenStax Section 7.4 describes this variability. The inherited 36/38 ATP figure reflects an older accounting model. Lecture 12C and Lecture 6D use the modern approximate value. Fermentation regenerates NAD^+^ and does not add ATP beyond glycolysis.
+Use about 30 ATP for complete aerobic oxidation of glucose in animal cells. The yield varies with the electron shuttle and accounting assumptions; OpenStax Section 7.4 explains why. The 36/38 ATP figure comes from an older accounting model. Fermentation regenerates NAD^+^ but adds no ATP beyond glycolysis.
 
 
 === layout: one-panel
@@ -589,10 +599,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- The *electron transport chain* creates an electrochemical gradient by pumping H^+^ (protons) from the mitochondrial matrix to the intermembrane space
-  - Electrons are transferred from NADH or FADH~2~ to the electron transport chain
-  - Electrons are passed through a number of proteins including *cytochromes* (each with an iron atom) to O~2~
-  - The electron transport chain generates *no ATP*
+- The *electron transport chain* passes electrons from NADH and FADH~2~ to O~2~.
+  - Electron transfer powers H^+^ pumping from the mitochondrial matrix into the intermembrane space.
+  - The chain makes *no ATP*; the H^+^ gradient powers ATP synthase.
 
 === layout: one-panel
 
@@ -607,11 +616,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- Electrons start in [NADH]{underline=true} or [FADH2]{underline=true}.
-  - [NADH]{underline=true} passes its electrons to [Complex&#160;I]{underline=true} and [FADH2]{underline=true} pass them to [Complex&#160;II]{underline=true}
-- Electrons are carried from either [Complex&#160;I]{underline=true} or [Complex&#160;II]{underline=true} to [Complex&#160;III]{underline=true} by Coenzyme Q
-  - Coenzyme Q is called CoQ or Q or ubiquinone, because of its ubiquity in the respiring organisms.
-- Then they are passed from [Complex&#160;III]{underline=true} to [Complex&#160;IV]{underline=true} by the peripheral membrane protein cytochrome&#160;c.
+- [NADH]{underline=true} passes electrons to [Complex I]{underline=true}; [FADH2]{underline=true} passes them to [Complex II]{underline=true}.
+- Coenzyme Q (CoQ, Q, or ubiquinone) carries electrons from Complex I or II to [Complex III]{underline=true}.
+- Cytochrome c carries them from Complex III to [Complex IV]{underline=true}.
 
 === layout: one-panel
 
@@ -619,9 +626,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-- Protons (H^+^) move from the intermembrane space back into the mitochondrial matrix through *ATP synthase*
-- ATP synthase uses the exergonic flow of H^+^ to drive phosphorylation of ADP to form ATP
-- This is an example of *chemiosmosis*, the use of energy in a H^+^ gradient to drive cellular work
+- H^+^ flows through *ATP synthase* from the intermembrane space back into the matrix.
+- ATP synthase uses this flow to add phosphate to ADP and make ATP.
+- *Chemiosmosis* uses energy stored in an H^+^ gradient to drive cellular work.
 
 === layout: one-panel
 
@@ -673,7 +680,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-Native text restored from the source slide; the imported solid-black bitmap did not contain its visible content.
+Ask which pathway releases more free energy: glucose to lactate or glucose to CO~2~. The second pathway releases much more.
 
 === layout: one-panel
 
@@ -777,9 +784,9 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-- Photosynthesis consists of\:
-  - *Light reactions* (the _photo_ part)
-  - *Calvin cycle* (the _synthesis_ part)
+- Photosynthesis has two stages\:
+  - *Light reactions* capture light energy.
+  - The *Calvin cycle* uses ATP and NADPH to build sugar precursors.
 
 === layout: two-panels
 # *Light reactions*
@@ -824,7 +831,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
-Point to the stroma outside the green thylakoid stacks for the Calvin cycle; the light reactions occur in the thylakoid membrane.
+Point to the stroma outside the thylakoid stacks: the Calvin cycle happens there. The light reactions happen in the thylakoid membrane.
 
 === layout: one-panel
 
@@ -874,12 +881,10 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- There are two photosystems in the electron transport chain (by order of discovery)
-  - [*Photosystem II (PS II/P680)*]{underline=true} is first and is best at absorbing a wavelength of 680&#160;nm
-  - [*Photosystem I (PS I/P700)*]{underline=true}  is best at absorbing a  wavelength of 700 nm
-- Each photosystem consists of\:
-  - a reaction-center complex (a type of protein complex) surrounded by light-harvesting complexes
-  - The light-harvesting complexes (pigment molecules bound to proteins) funnel the energy of photons to the reaction center
+- The electron transport chain uses two photosystems, named by discovery order:
+  - [*Photosystem II (PS II/P680)*]{underline=true} acts first; it best absorbs 680 nm.
+  - [*Photosystem I (PS I/P700)*]{underline=true} best absorbs 700 nm.
+- Each has a reaction-center complex surrounded by light-harvesting complexes. Pigments bound to proteins funnel photon energy to the reaction center.
 
 === layout: one-panel
 
@@ -921,7 +926,7 @@ Electron transfer builds a proton gradient; proton flow through ATP synthase, no
 
 @speaker-notes
 
-The first lift represents light exciting an electron in Photosystem II; its downhill transfer through the electron-transport chain helps build the proton gradient that drives ATP synthase. The second lift represents light re-exciting the electron in Photosystem I; it ultimately helps reduce NADP+ to NADPH. In the real chloroplast, proton flow through ATP synthase drives ATP formation; the turbine is an analogy, not the electron itself making ATP. The original illustration and its &#169; 2008 Pearson credit are retained in the image.
+The first lift represents light exciting an electron in Photosystem II. As the electron moves down the electron-transport chain, energy helps build the proton gradient that drives ATP synthase. Light excites the electron again in Photosystem I; it eventually helps reduce NADP+ to NADPH. In a chloroplast, proton flow through ATP synthase drives ATP formation. The turbine is an analogy; electrons do not directly make ATP.
 
 
 === layout: one-panel
@@ -991,10 +996,10 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Sunlight energy is stored as chemical energy in organic molecules
-- Sugar made in the chloroplasts supplies chemical energy and carbon skeletons to other parts of the cell
-- Excess sugar stored as starch in roots, tubers, seeds, and fruits
-- Photosynthesis produces O~2~ in addition to food
+- Photosynthesis stores sunlight energy as chemical energy in organic molecules.
+- Sugars made in chloroplasts supply chemical energy and carbon skeletons to the rest of the cell.
+- Plants store excess sugar as starch in roots, tubers, seeds, and fruits.
+- Photosynthesis produces O~2~ as well as food.
 
 === layout: one-panel
 
@@ -1029,13 +1034,17 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Photosynthesis
+- *Photosynthesis*
   - Rubisco fixes CO~2~ in most plants (C3 plants)
-  - Forms 3-carbon sugar
-- Photorespiration
-  - occurs when CO~2~ is low and O~2~ is high
-  - Rubisco adds O~2~ instead of CO~2~, forms 2-carbon compound
-  - consumes O~2~ and organic fuel, releases CO~2~ (no ATP/sugar)
+  - The unstable 6-carbon intermediate splits into two 3-PGA molecules.
+- *Photorespiration*
+  - Occurs when CO~2~ is low and O~2~ is high.
+  - Rubisco adds O~2~ instead of CO~2~; the reaction forms a 2-carbon compound.
+  - The pathway consumes O~2~ and organic fuel and releases CO~2~. It makes no ATP or sugar.
+
+@speaker-notes
+
+Rubisco adds CO~2~ to RuBP, forming an unstable 6-carbon intermediate. It splits into two 3-PGA molecules; these are reduced later to G3P.
 
 === layout: one-panel
 
@@ -1064,10 +1073,10 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- How to send the signal.
-- How to receive the signal.
-- How to relay the signal from the receiver to the responder.
-- How to respond to signal.
+- How does a cell send a signal?
+- How does a target cell receive it?
+- How does the cell relay the signal?
+- How does the cell respond?
 
 === layout: one-panel
 
@@ -1075,9 +1084,9 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Type may depend on stability and solubility of ligand, location of target cells
-  - [*Type of molecule transferred*]{underline=true} &#8211; Hydrophobic and hydrophilic
-  - [*Distance signal has to travel*]{underline=true} &#8211; related to how many cells receive signal
+- Signaling type depends in part on ligand stability, ligand solubility, and target-cell location.
+  - [*Molecule transferred*]{underline=true}: hydrophobic or hydrophilic
+  - [*Distance traveled*]{underline=true}: local or long-distance signaling
 
 === layout: section
 
@@ -1091,10 +1100,10 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Cells process signals through three steps\:
-  - *Reception* &#8211; receive the signal
-  - *Transduction* &#8211; amplify and transmit the signal
-  - *Response* &#8211; react to the signal
+- Cells process signals in three steps\:
+  - *Reception*: the signal binds its receptor.
+  - *Transduction*: the cell relays and may amplify the signal.
+  - *Response*: the cell changes its activity.
 
 === layout: one-panel
 # Three Stages of Cell Signaling
@@ -1111,14 +1120,8 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Intracellular
-  - Nuclear receptor: Which response can follow ligand binding here? Gene expression.
-  - Ligand-bound cytoplasmic receptors can move into the nucleus.
-  - Some cytoplasmic-receptor pathways support immune responses.
-- Cell surface (transmembrane proteins)
-  - G-protein coupled receptors (GPCR)
-  - Receptor tyrosine kinases (RTK)
-  - Ligand-gated ion channels (LGIC)
+- *Intracellular receptors* are in the cytosol or nucleus. Ligand binding can change gene expression; some ligand-bound receptors move into the nucleus. Some pathways support immune responses.
+- *Cell-surface receptors* are transmembrane proteins: G-protein coupled receptors (GPCR), receptor tyrosine kinases (RTK), and ligand-gated ion channels (LGIC).
 
 === layout: one-panel
 
@@ -1126,10 +1129,9 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} that is transported to [distant organs]{color=red} to regulate physiology and behavior.
-  - Hormones are required for the correct development of animals, plants and fungi.
-- In vertebrates, [endocrine glands]{color=red} are specialized organs that secrete hormones into the [endocrine signaling system]{color=red}.
-- This vague definition of a hormone means many different classes of molecule can be defined as hormones
+- A [*hormone*]{color=red underline=true} is a [signaling molecule]{color=red} carried to [distant organs]{color=red} to regulate physiology and behavior.
+- Hormones support normal development in animals, plants, and fungi.
+- In vertebrates, [endocrine glands]{color=red} secrete hormones into the bloodstream, which carries them to distant target organs.
 
 === layout: one-panel
 
@@ -1137,10 +1139,17 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Some receptor proteins are intracellular, found in the cytosol or nucleus of target cells
-- Some small or hydrophobic chemical messengers can readily cross the membrane and activate receptors
-  - Examples of hydrophobic messengers are the steroid and thyroid hormones of animals
-- An activated hormone-receptor complex can act as a [*transcription factor, turning on specific genes*]{underline=true}
+Compare where each receptor binds its ligand and how signaling begins:
+
+{table-style=standard}
+| Receptor class | Ligand access and first response |
+| --- | --- |
+| *Intracellular* | Small or hydrophobic messengers cross the membrane and bind receptors in the cytosol or nucleus; the complex can regulate gene expression. |
+| *Cell-surface* | Water-soluble signals bind transmembrane receptors; the receptor relays the signal into the cell. |
+
+@speaker-notes
+
+Some ligand-bound intracellular receptors move into the nucleus and act as transcription factors. Cell-surface receptors include GPCRs, receptor tyrosine kinases, and ligand-gated ion channels.
 
 === layout: one-panel
 
@@ -1148,11 +1157,7 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- Most water-soluble signal molecules bind to specific sites on receptor proteins on [*the plasma membrane*]{underline=true}
-- There are three main examples of membrane receptors\:
-  - G protein-coupled receptors
-  - Receptor tyrosine kinases
-  - Ion channel receptors
+- Most water-soluble signals bind specific [*plasma-membrane receptors*]{underline=true}: G protein-coupled receptors, receptor tyrosine kinases, or ion channel receptors.
 
 === layout: one-panel
 
@@ -1160,8 +1165,8 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @body
 
-- A [*G protein-coupled receptor*]{color=red} is a plasma membrane receptor that works with the help of a *G protein*
-- The G protein acts as an on/off switch\: If GDP is bound to the G protein, the G protein is inactive
+- A [*G protein-coupled receptor*]{color=red} activates a *G protein* at the plasma membrane.
+- The G protein acts as an on/off switch; GDP-bound G protein is inactive.
 
 === layout: one-panel
 # G Protein-Coupled Receptor Signaling
@@ -1280,7 +1285,7 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @speaker-notes
 
-Ask students which routes use ATP directly and which depend on voltage. Plasma membrane pumps export Ca^2+^ and ER pumps return it to the ER using ATP; mitochondrial uptake is driven by the inner membrane potential. These routes preserve low resting cytosolic Ca^2+^, allowing a rise to function as a signal.
+Ask which routes use ATP directly and which depend on voltage. Plasma-membrane pumps export Ca^2+^, and ER pumps return it to the ER; both use ATP. Mitochondrial uptake depends on the inner-membrane potential. These routes keep resting cytosolic Ca^2+^ low so a rise can act as a signal.
 
 
 === layout: one-panel
@@ -1292,7 +1297,7 @@ Ask students which routes use ATP directly and which depend on voltage. Plasma m
 
 @speaker-notes
 
-Ask which way calcium moves when the channel opens and what restores the resting distribution. Answer into cytosol, pumps restore low cytosolic calcium.
+Ask where Ca^2+^ moves when the channel opens and what restores its resting distribution. It enters the cytosol; pumps lower cytosolic Ca^2+^ again.
 
 
 === layout: section
@@ -1341,10 +1346,8 @@ Point out the three panels: signal divergence, signal convergence, and pathway c
 
 @left
 
-- Cell death is the event of a biological cell ceasing to carry out its functions.
-- This may be the result of the natural process of old cells dying and being replaced by new ones
-- may result from such factors as\:
-  - disease, localized injury, or the death of the organism of which the cells are part.
+- A cell dies when it stops carrying out its functions.
+- Cell death can be part of normal tissue renewal or result from disease, local injury, or death of the organism.
 
 @right
 
@@ -1356,11 +1359,10 @@ Point out the three panels: signal divergence, signal convergence, and pathway c
 
 @body
 
-- Cell death can follow regulated processes or accidental damage.
-- In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. These labels do not make autophagy itself a death process.
-- [Apoptosis]{color=purple} (historically type I cell death) &#8211; a regulated cell-death process with characteristic cell changes
-- [Autophagy]{color=red} (historically linked with type II cell death) &#8211; a cytoplasmic recycling process that can support survival; it is not by itself proof of cell death
-- [Necrosis]{color=green} describes a cell-death morphology that can be accidental or regulated.
+- Older type I/type II labels grouped apoptosis as type I and autophagy-associated death as type II. Autophagy itself is not cell death.
+- [Apoptosis]{color=purple}: regulated cell death with characteristic changes.
+- [Autophagy]{color=red}: recycling cell contents; it can support survival and does not by itself show cell death.
+- [Necrosis]{color=green}: a cell-death pattern that can follow accidental injury or regulated processes.
 
 @citation
 
@@ -1372,9 +1374,9 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @left
 
-- [Autophagy]{color=red underline=true} is a process in the [cytoplasm]{color=red} that recycles cell contents, including organelles, and often helps cells survive.
-- Vacuoles alone establish neither ongoing autophagic flux nor that autophagy caused cell death.
-- Use _autophagy-dependent cell death_ only when evidence shows that the autophagy machinery is necessary for the death.
+- [Autophagy]{color=red underline=true} recycles cell contents, including organelles, in the [cytoplasm]{color=red}. It often helps cells survive.
+- Vacuoles alone do not show ongoing autophagy or prove that autophagy caused cell death.
+- Call it _autophagy-dependent cell death_ only when evidence shows that the autophagy machinery is necessary for cell death.
 
 @right
 
@@ -1394,8 +1396,8 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @right
 
-- Necrosis often includes cell swelling and membrane rupture; this morphology can follow accidental injury or regulated cell death.
-- Rupture releases cell contents, which can cause inflammation in nearby cells.
+- Necrotic cells often swell and rupture. This pattern can follow accidental injury or regulated cell death.
+- Rupture releases cell contents and can cause inflammation nearby.
 
 === layout: two-panels
 
@@ -1408,8 +1410,8 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 @right
 
 - [*Apoptosis*]{color=purple underline=true} is a regulated cell-death process.
-- A cell is [chopped and packaged into vesicles]{color=purple} that are digested by scavenger cells
-- Apoptosis [*prevents enzymes from leaking out*]{color=purple underline=true} of a dying cell and [*damaging neighboring cells*]{color=purple underline=true}
+- The cell is [chopped into membrane-bound fragments]{color=purple} that scavenger cells digest.
+- Apoptosis [*keeps cell contents from leaking out*]{color=purple underline=true} and [*damaging neighboring cells*]{color=purple underline=true}.
 
 === layout: one-panel
 
@@ -1417,8 +1419,8 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @body
 
-- Apoptosis evolved early in animals and supports development and maintenance.
-- Apoptosis may contribute to Parkinson's or Alzheimer's; reduced apoptosis may contribute to some cancers.
+- Apoptosis evolved early in animals and supports development and tissue maintenance.
+- Changes in apoptosis may contribute to Parkinson's or Alzheimer's; reduced apoptosis may contribute to some cancers.
 
 === layout: section
 
@@ -1430,19 +1432,19 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @body
 
-- Describe the nature of a ligand-receptor interaction and state how such interactions initiate a signal-transduction system
-- Compare and contrast G protein-coupled receptors, tyrosine kinase receptors, and ligand-gated ion channels
-- List two advantages of a multistep pathway in the transduction stage of cell signaling
-- Explain how an original signal molecule can produce a cellular response when it may not even enter the target cell
+- Trace ligand binding through a receptor to a signaling pathway.
+- Compare GPCRs, receptor tyrosine kinases, and ligand-gated ion channels.
+- Give two advantages of multistep signal transduction.
+- Explain how a signal triggers a response without entering the target cell.
 
 === layout: one-panel
 
 
 @body
 
-- Define the term _second messenger_; briefly describe the role of these molecules in signaling pathways
-- Explain why different types of cells may respond differently to the same signal molecule
-- Explain apoptosis in development and degenerative disease.
+- Define _second messenger_ and describe its role.
+- Explain why cell types can respond differently to one signal.
+- Relate apoptosis to development and degenerative disease.
 
 === layout: one-panel
 
@@ -1450,12 +1452,15 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @body
 
-On paper, mark A-C *accurate* or *needs repair* and add a causal link for each. For D, identify the first and second messengers and justify by location. Record your own reasoning before comparing. (4 min individual; 3 min with a partner to explain the evidence and causal links.)
+A-C: mark *accurate* or *needs repair*; give one causal link each. D: name both messengers by location. Work alone 4 min; compare evidence 3 min.
 
-- A. An enzyme makes a reaction with negative &#916;_G_ more spontaneous by making &#916;_G_ more negative.
-- B. In aerobic respiration, electron transport builds an H^+^ gradient; H^+^ flow through ATP synthase supports ATP synthesis.
-- C. Light reactions split water and produce ATP and NADPH; the Calvin cycle uses ATP and NADPH to fix CO~2~.
-- D. Epinephrine binds a GPCR, then intracellular cAMP rises. Identify the first and second messengers; justify by location.
+{table-style=standard}
+| Item | Claim |
+| --- | --- |
+| A | Enzymes make a reaction with negative &#916;_G_ more spontaneous by making &#916;_G_ more negative. |
+| B | Electron transport builds an H^+^ gradient; H^+^ flow through ATP synthase supports ATP synthesis. |
+| C | Light reactions split water and make ATP/NADPH; the Calvin cycle uses both to reduce fixed carbon to G3P. |
+| D | Epinephrine binds a GPCR, then cAMP rises inside the cell. |
 
 @citation
 
@@ -1463,7 +1468,7 @@ Item D adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give 4 minutes for independent written judgments and evidence, then 3 minutes for partners to explain their reasoning before the reveal. Accept plain text or a paper grid; nobody has to speak to participate. For a short Tuesday meeting, use this as the cumulative check after selecting only the topic slides students most need.
+Give students 4 minutes to write their judgments and evidence, then 3 minutes to compare with a partner before the reveal. They can write in any format; speaking is optional. In a short Tuesday meeting, use this cumulative check after choosing the topic slides students most need.
 
 === layout: one-panel
 
@@ -1471,16 +1476,16 @@ Give 4 minutes for independent written judgments and evidence, then 3 minutes fo
 
 @body
 
-- A. *Needs repair.* Enzymes lower activation energy; they do not change &#916;_G_.
-- B. *Accurate.* Electron transfer powers proton pumping; the gradient drives ATP synthase.
-- C. *Accurate.* Thylakoid light reactions make ATP and NADPH; the stroma Calvin cycle uses them to fix carbon.
-- D. *Epinephrine* is the extracellular first messenger; *cAMP* is the intracellular second messenger.
+- A. *Needs repair.* Enzymes lower activation energy, not &#916;_G_.
+- B. *Accurate.* Electron transfer powers proton pumping; proton flow drives ATP synthase.
+- C. *Accurate.* Thylakoid light reactions make ATP/NADPH; the Calvin cycle reduces fixed carbon to G3P in the stroma.
+- D. *Epinephrine* is the first messenger outside; *cAMP* is the second inside.
 
-After reviewing the feedback, revise one answer and name the study move you will use next (2 min). Choose the move linked to a claim you missed.
+Revise one answer; choose its linked study move (2 min).
 
 @speaker-notes
 
-During the 2-minute revision, point students to the study move linked to a missed item: A, sketch a free-energy profile and label activation energy and &#916;_G_; B, trace NADH to the proton gradient to ATP synthase; C, draw the thylakoid and stroma and label exchanged carriers; D, order ligand, GPCR, G protein, adenylyl cyclase, cAMP, and response. Afterward, ask which link needs another pass and use that response to choose the next example or study prompt.
+During the 2-minute revision, direct students to the matching study move: A, sketch a free-energy profile and label activation energy and &#916;_G_; B, trace NADH to the proton gradient and ATP synthase; C, draw the thylakoid and stroma and label the carriers; D, order ligand, GPCR, G protein, adenylyl cyclase, cAMP, and response. Then ask which link needs another pass and use their answers to choose the next example or study prompt.
 
 === layout: section
 
@@ -1492,11 +1497,11 @@ During the 2-minute revision, point students to the study move linked to a misse
 
 @body
 
-- A reaction's &#916;_G_ describes its free-energy change; enzymes lower activation energy without changing &#916;_G_.
-- Respiration moves energy from glucose through electron carriers and a proton gradient to ATP; fermentation regenerates NAD^+^ when oxygen is unavailable.
-- Photosynthesis uses light reactions to make ATP and NADPH, then uses those carriers to build carbohydrates from CO~2~.
-- Cell signals change form from ligand binding to intracellular relay and response; cAMP is one possible second messenger.
-- When an answer feels uncertain, draw the locations and arrows in the process before memorizing a term list.
+- &#916;_G_ is a reaction's free-energy change; enzymes lower activation energy, not &#916;_G_.
+- Respiration transfers glucose energy through electron carriers and an H^+^ gradient to ATP. Fermentation regenerates NAD^+^ without oxygen.
+- Light reactions make ATP and NADPH; the Calvin cycle uses them to make G3P from CO~2~.
+- Cell signals pass from ligand through an intracellular relay to a response; cAMP can be a second messenger.
+- If unsure, draw the process, mark where each step happens, and add arrows for what moves.
 
 === layout: theend
 

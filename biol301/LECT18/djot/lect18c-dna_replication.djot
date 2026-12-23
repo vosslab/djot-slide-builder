@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Compare conservative, semiconservative, and dispersive replication models and interpret the evidence from Meselson and Stahl.
-- Explain how complementary base pairing lets each parental DNA strand guide a new strand.
-- Trace replication at a fork and justify leading- and lagging-strand synthesis from strand polarity and the direction DNA polymerase can extend.
-- Describe the roles of replication proteins and explain how proofreading and repair protect DNA sequence information.
+- Compare three replication models using Meselson-Stahl's evidence.
+- Explain how each parental strand guides a complementary new strand.
+- Trace fork synthesis using strand polarity and polymerase direction.
+- Describe replication proteins, proofreading, and repair.
 
 @citation
 
@@ -36,13 +36,10 @@ OpenStax, _Biology 2e_, sections 14.3-14.6.
 
 @body
 
-- The next 20 years were devoted to discovering the three major events in what would become known as the Central Dogma\:
-  - DNA Replication
-  - RNA Transcription
-  - Protein Translation
-- [*DNA replication*]{underline=true} and segregation is the molecular basis of genetic inheritance (see previous)
-- Genes provide the instructions - the genetic code - for making specific proteins (Marshall Nirenberg)
-- The bridge between DNA and protein synthesis is RNA (Francis Crick and Leslie Orgel)
+- The Central Dogma describes three processes: DNA replication, RNA transcription, and protein translation.
+- Replication and segregation underlie genetic inheritance.
+- Genes encode instructions for making proteins; RNA links DNA to protein synthesis.
+- Marshall Nirenberg studied the genetic code; Francis Crick and Leslie Orgel studied RNA's role.
 
 === layout: two-panels
 
@@ -180,10 +177,10 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. A
 
 @body
 
-- It takes _E_. _coli_ [less than an hour]{underline=true} to copy each of the 5&#160;million base pairs in its single chromosome and divide to form two identical daughter cells.
-- A human cell can copy its 6&#160;billion base pairs and divide into daughter cells in only a few hours.
-- This process is remarkably accurate, with only [one error per billion nucleotides]{underline=true}.
-- More than a dozen enzymes and other proteins participate in DNA replication.
+- _E. coli_ copies 5 million base pairs and divides in less than an hour.
+- A human cell copies 6 billion base pairs and divides in a few hours.
+- Replication averages about one error per billion nucleotides.
+- More than a dozen enzymes and proteins participate.
 
 === layout: one-panel
 
@@ -228,9 +225,9 @@ Multiple origins allow eukaryotic chromosomes to be copied in parallel.
 
 @body
 
-- 1. *I*nitiation &#8211; getting things starts
-- 2. *E*longation &#8211; making a longer DNA
-- 3. *T*ermination &#8211; finishing up the copy
+- 1. *I*nitiation &#8211; starting replication
+- 2. *E*longation &#8211; extending the new DNA strands
+- 3. *T*ermination &#8211; finishing replication
 
 === layout: section
 
@@ -266,11 +263,9 @@ Helicase opens the fork; topoisomerase, primase, and single-strand binding prote
 
 @body
 
-- DNA polymerases cannot initiate synthesis of a polynucleotide
-  - They can [*only add nucleotides*]{underline=true} to the 3&prime; end
-  - The initial nucleotide strand is a [*short RNA*]{underline=true} [*primer*]{underline=true}
-- An enzyme called [primase]{underline=true} can start an RNA chain from scratch and adds RNA nucleotides one at a time using the parental DNA as a template
-  - The primer is short (5&#8211;10 nucleotides long), and the 3&prime; end serves as the starting point for the new DNA strand
+- DNA polymerase cannot start a strand; it adds nucleotides to a free 3&prime; end.
+- Primase builds a short RNA primer (5-10 nucleotides) using parental DNA as template.
+- DNA synthesis starts from the primer's 3&prime; end.
 
 === layout: big-image
 
@@ -378,7 +373,12 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. A
 
 @left
 
-The fork moves right. Draw on paper or type a new strand along each template, with arrows for polymerase movement. Mark each new strand's 5&prime; and 3&prime; ends; label leading and lagging. Work alone for 2 minutes and keep your first answer. Compare with a partner for 2 minutes; revise in a second color or mark each change. Be ready to point to polymerase direction.
+- The fork moves right.
+- Draw each new strand and polymerase arrow.
+- Mark each new strand's 5&prime; and 3&prime; ends; label leading and lagging.
+- Work alone for 2 minutes. Keep your first answer.
+- Compare for 2 minutes; mark revisions.
+- Be ready to explain polymerase direction.
 
 @right
 
@@ -398,7 +398,10 @@ Pause before the reveal. Require students to use the 5&prime; to 3&prime; synthe
 
 @left
 
-Polymerase reads each template 3&prime; to 5&prime; while extending a new strand 5&prime; to 3&prime;; the strands are antiparallel. On the upper template, synthesis runs right, toward the fork, so the leading strand is continuous. On the lower template, synthesis runs left, away from the fork, as Okazaki fragments. Common error: labeling by template direction alone. Check both arrows against fork movement.
+- Polymerase reads each template 3&prime; to 5&prime; and extends 5&prime; to 3&prime;.
+- Upper-strand synthesis moves right, toward the fork: leading and continuous.
+- Lower-strand fragments grow left, away from the fork.
+- Check both arrows against fork movement.
 
 @right
 
@@ -901,9 +904,9 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. A
 
 @body
 
-- Semi-conservative replication\: each daughter DNA molecule has one old and one new strand.
-- Enzymes\: helicase separates strands, primase adds RNA primers, polymerase adds nucleotides, ligase seals gaps.
-- Replication steps\: unwinding by helicase, RNA primer addition by primase, nucleotide addition by DNA polymerase, sealing of gaps by ligase.
+- In semiconservative replication, each daughter DNA molecule contains one parental strand and one new strand.
+- Helicase separates the strands, primase adds RNA primers, DNA polymerase adds nucleotides, and ligase seals gaps.
+- The steps are strand unwinding by helicase, primer addition by primase, DNA synthesis by DNA polymerase, and gap sealing by ligase.
 
 === layout: big-image
 
@@ -921,10 +924,13 @@ Semiconservative replication predicts one old strand and one new strand in each 
 
 @body
 
-- Grow E. coli in ^15^N medium until its DNA is heavy; then shift cells to ^14^N medium.
-- After one replication round, DNA forms one intermediate-density band, ruling out conservative replication.
-- After two rounds, DNA forms intermediate-density and light (^14^N) bands.
-- The two bands rule out dispersive replication and support semiconservative replication.
+Grow _E. coli_ in ^15^N, then shift cells to ^14^N.
+
+{table-style=standard}
+| Replication rounds | DNA bands | Evidence |
+| --- | --- | --- |
+| 1 | One intermediate-density band | Rules out conservative model |
+| 2 | Intermediate and light (^14^N) bands | Rules out dispersive; supports semiconservative |
 
 @citation
 
@@ -936,9 +942,9 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- DNA polymerases extend a new strand by adding nucleotides at its growing 3&prime; end.
-- A proofreading polymerase can remove a mismatched nucleotide from that end with 3&prime; to 5&prime; exonuclease activity.
-- The polymerase then resumes DNA synthesis in the 5&prime; to 3&prime; direction.
+- DNA polymerase extends the new strand at its 3&prime; end.
+- Proofreading removes a mismatch with 3&prime; to 5&prime; exonuclease activity.
+- Synthesis then resumes 5&prime; to 3&prime;.
 
 @citation
 
@@ -950,9 +956,9 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Copying errors can arise during replication; DNA damage from UV light or chemicals can also alter DNA independently of copying.
-- Mismatch repair corrects some replication mismatches after synthesis; nucleotide excision repair removes damaged DNA segments, such as UV-induced lesions.
-- If copying errors or DNA damage remain unrepaired, they can contribute to mutations.
+- Copying errors occur during replication; UV light and chemicals can damage DNA separately.
+- Mismatch repair corrects some copying mismatches. Nucleotide excision repair removes damaged segments, including some UV lesions.
+- Unrepaired errors or damage can contribute to mutations.
 
 @citation
 
@@ -964,9 +970,9 @@ Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Semiconservative replication gives each daughter DNA molecule one parental strand and one newly synthesized strand.
-- At each replication fork, complementary base pairing and DNA polymerase's 5&prime; to 3&prime; rule shape continuous leading-strand synthesis and discontinuous lagging-strand synthesis.
-- Primase starts synthesis, polymerases extend DNA, and ligase joins fragments. Proofreading removes some mismatched 3&prime; ends during replication; mismatch repair and nucleotide excision repair address different problems.
+- Semiconservative replication gives each daughter molecule one parental and one new strand.
+- Polymerase extends 5&prime; to 3&prime;, producing continuous leading and discontinuous lagging strands.
+- Primase starts synthesis; polymerases extend; ligase joins fragments. Proofreading, mismatch repair, and nucleotide excision repair address different errors.
 
 === layout: theend
 

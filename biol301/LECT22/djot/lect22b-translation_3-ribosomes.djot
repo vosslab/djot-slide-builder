@@ -495,7 +495,7 @@ OpenStax, _Biology 2e_, section 15.5.
 
 @left
 
-![Labeled electromagnetic spectrum](assets/lect22b-translation_3-ribosomes/archival-40-spectrum.svg)
+![Electromagnetic spectrum labels radio through gamma rays by wavelength and approximate scale, placing X-rays near atomic scale](assets/lect22b-translation_3-ribosomes/archival-40-spectrum-white.png)
 
 @right
 
@@ -849,68 +849,79 @@ Harry Noller
 
 @right
 
-- Translates the mRNA
+- Binds mRNA and helps match its codons to tRNAs
 
 === layout: two-panels
 
-# *Small Subunit*
+# *Small Subunit: The Parts*
 
 @left
 
-![Small-subunit rRNA and proteins, archive page 71](assets/lect22b-translation_3-ribosomes/archival-71-small-subunit-assembly.svg)
+![A separate orange rRNA strand and representative purple protein dots](assets/lect22b-translation_3-ribosomes/fold-1.drawn.svg)
 
 @right
 
-- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nucleotides).
+- E. coli 30S model: one 16S rRNA, 1542 nucleotides, and 21 proteins.
+- Key: orange line = rRNA; purple dots = proteins. Dots are representative, not a count.
+
+@citation
+
+[BioNumbers, BNID 101439](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101439); [Thomas Steitz, Nobel lecture, slide 4](https://www.nobelprize.org/uploads/2018/06/steitz-lecture-slides.pdf#page=4).
 
 === layout: two-panels
 
-# *Small Subunit*
+# *Predict: What Changes?*
 
 @left
 
-![Small-subunit rRNA and proteins, archive page 72](assets/lect22b-translation_3-ribosomes/archival-72-small-subunit-assembly.svg)
+![Some representative purple protein dots touch the orange rRNA strand](assets/lect22b-translation_3-ribosomes/fold-2.drawn.svg)
 
 @right
 
-- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nucleotides).
+- Use the E. coli 30S model: one 16S rRNA and 21 proteins.
+- If this same RNA folds into a smaller space, must it lose nucleotides? Predict what changes and what stays the same.
 
 === layout: two-panels
 
-# *Small Subunit*
+# *Check the Prediction*
 
 @left
 
-- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
-- proteins
+![The orange rRNA strand folds while the same purple protein dots remain nearby](assets/lect22b-translation_3-ribosomes/fold-3.drawn.svg)
 
 @right
 
-![A simple black outline traces an irregular ribosomal subunit silhouette](assets/lect22b-translation_3-ribosomes/image_073_recovered.png)
+- The 16S rRNA remains 1,542 nucleotides; folding changes its shape and compactness.
+- The purple dots represent proteins; they do not show protein count or binding sites.
 
 === layout: two-panels
 
-# *Small Subunit*
+# *Evaluate the Claim*
 
 @left
 
-- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
+![Representative protein dots are associated with the compact folded orange rRNA](assets/lect22b-translation_3-ribosomes/fold-4.drawn.svg)
 
 @right
 
-![A simple black outline traces an irregular ribosomal subunit silhouette](assets/lect22b-translation_3-ribosomes/image_073_recovered.png)
+- A classmate counts eight purple dots and says this subunit has eight proteins. Use the key to evaluate that claim.
 
 === layout: two-panels
 
-# *Small Subunit*
+# *The 30S Small Subunit*
 
 @left
 
-- A common E. coli small-subunit model has 21 proteins and one 16S rRNA (1542 nt).
+![The folded orange rRNA and representative purple proteins sit within a 30S silhouette](assets/lect22b-translation_3-ribosomes/fold-5.drawn.svg)
 
 @right
 
-![A black outline depicts a taller irregular ribosomal subunit shape with several lobes](assets/lect22b-translation_3-ribosomes/image_074.png)
+- The dots stand for proteins. In this E. coli model, 21 proteins associate with one 16S rRNA (1,542 nt).
+- The 30S small subunit binds mRNA during translation.
+
+@citation
+
+[BioNumbers, BNID 101439](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101439); [Thomas Steitz, Nobel lecture, slide 4](https://www.nobelprize.org/uploads/2018/06/steitz-lecture-slides.pdf#page=4).
 
 === layout: two-panels
 
@@ -918,7 +929,7 @@ Harry Noller
 
 @left
 
-- Covalently attaches amino acids together
+- Catalyzes peptide bonds between amino acids
 
 @right
 
@@ -955,13 +966,13 @@ Harry Noller
 
 @body
 
-- *Commit (2 minutes):* On paper or in a typed response, use the labeled subunit snapshot on the next slide to mark which drawing is small and which is large. Match each to its role: binding mRNA or joining amino acids. Cite one label or size clue.
-- *Compare (2 minutes):* Explain your matches to a partner. Keep the first response visible.
-- *Revise (1 minute):* Keep or change each match and add one reason.
+- *Commit (2 minutes):* On paper or typed, label each subunit small or large, match its role (mRNA binding or joining amino acids), and cite one subunit label or structural clue.
+- *Compare (2 minutes):* Explain your matches to a partner; keep your response visible.
+- *Revise (1 minute):* Keep or change each match; add one reason.
 
 @speaker-notes
 
-Advance to the labeled snapshot and leave it visible for the full 5-minute response and discussion. Ask students to use the 30S/40S and 50S/60S labels as evidence for relative size. The labels are Svedberg values, so do not add them as ordinary arithmetic. Invite students to connect the small subunit with mRNA binding and the large subunit with peptide-bond formation.
+Advance to the labeled snapshot and leave it visible for the full 5-minute response and discussion. Treat 30S/40S and 50S/60S as labels identifying the subunits and their sedimentation values, not as measurements of subunit size. Do not add the S values as ordinary arithmetic. Invite students to connect the small subunit with mRNA binding and the large subunit with peptide-bond formation.
 
 === layout: one-panel
 
@@ -976,10 +987,10 @@ Advance to the labeled snapshot and leave it visible for the full 5-minute respo
 
 @body
 
-- The 30S/40S drawing is the small subunit; the 50S/60S drawing is the large subunit.
-- The small subunit binds the mRNA template. The large subunit catalyzes peptide-bond formation as amino acids are joined.
-- The S values describe sedimentation behavior, so 30S + 50S is not an arithmetic sum.
-- OpenStax Biology 2e section 15.5, "Ribosomes and Protein Synthesis," describes these subunit roles and the 30S/50S and 40S/60S examples.
+- 30S/40S is the small subunit; 50S/60S is the large subunit.
+- The small subunit binds mRNA; the large subunit catalyzes peptide-bond formation.
+- S values describe sedimentation, not size arithmetic: 30S + 50S is not 80S.
+- OpenStax Biology 2e section 15.5 describes these roles and examples.
 
 @citation
 
@@ -994,14 +1005,14 @@ Have students compare the feedback with their first marks. Reinforce the structu
 
 @body
 
-![A table of ribosome features sits beside green diagrams of two subunit arrangements](assets/lect22b-translation_3-ribosomes/image_077.png)
+![An archived comparison table lists 22 small-subunit proteins and 1542 rRNA nucleotides for E. coli, and 32 small-subunit proteins and 1870 rRNA nucleotides for human](assets/lect22b-translation_3-ribosomes/image_077.png)
 
 === layout: one-panel
 
 
 @body
 
-![Green diagrams compare two ribosomes built from large and small subunit components](assets/lect22b-translation_3-ribosomes/image_078.png)
+![A schematic compares bacterial 70S (30S/50S) and eukaryotic 80S (40S/60S) ribosomes. The bacterial small subunit shows 21 proteins and a 16S rRNA of about 1540 nucleotides; the eukaryotic small subunit shows about 33 proteins. RNA lengths are rounded](assets/lect22b-translation_3-ribosomes/image_078.png)
 
 === layout: one-panel
 
@@ -1009,11 +1020,14 @@ Have students compare the feedback with their first marks. Reinforce the structu
 
 @body
 
-- Bacteria and eukaryotes differ in their RNA polymerases, termination of transcription and ribosomes.
-  - Bacteria can simultaneously transcribe and translate the same gene
-  - In eukaryotes, transcription and translation are separated by the nuclear envelope
-- The table lists 22 small-subunit proteins for E. coli; a common core model has 21.
-- Eukaryote protein counts vary; the adjacent schematic gives approximate values.
+{table-style=comparison}
+| Feature | Bacteria | Eukaryotes |
+| --- | --- | --- |
+| Transcription and translation | Occur in cytoplasm; can be coupled | Transcription occurs in nucleus; translation occurs in cytoplasm |
+| Small subunit | E. coli: 21 proteins, 16S rRNA | About 33 proteins in diagram |
+| rRNA length | 16S, about 1,540 nt | About 1,870 nt |
+
+Eukaryotic protein counts vary.
 
 @citation
 
@@ -1040,11 +1054,11 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- Ribosomes contain a small and a large subunit built from rRNA and proteins.
-- The small subunit binds mRNA; the large subunit helps form peptide bonds.
-- Crystallography provided evidence about ribosome structure, and comparisons show that ribosomes differ across organisms.
-- Bacteria can couple transcription and translation; the nuclear envelope separates these processes in eukaryotic cells.
-- This lecture aligns with OpenStax Chapter 15, especially section 15.5, "Ribosomes and Protein Synthesis."
+- Ribosomes have small and large subunits made of rRNA and proteins.
+- The small subunit binds mRNA; the large subunit catalyzes peptide bonds.
+- Crystallography revealed ribosome structure, which differs among organisms.
+- Bacteria can transcribe and translate together. In eukaryotes, the nuclear envelope separates the processes.
+- Review OpenStax Biology 2e, section 15.5.
 
 === layout: bookend
 
@@ -1052,9 +1066,9 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 
 @body
 
-- Read a ribosome diagram by connecting labeled subunits to their functions.
-- Treat bacterial and eukaryotic ribosome compositions as distinct, not interchangeable.
-- Use cellular context to reason about where transcription and translation can occur.
+- Connect each labeled ribosome subunit with its function.
+- Compare bacterial and eukaryotic ribosome composition without treating them as interchangeable.
+- Use cell structure to identify where transcription and translation can occur.
 
 === layout: theend
 

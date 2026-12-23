@@ -38,20 +38,23 @@ asset is `assets/lect15b-cell_comm_1-intro/openstax-9-1-forms-of-signaling.jpg`,
 ## [lect15c-cell_comm_2-reception.djot](lect15c-cell_comm_2-reception.djot)
 
 Section 9.1 supports ligand specificity, intracellular receptors, transcription effects, and
-GPCR, RTK, and LGIC activation. "Predict The Receptor's First Move" asks for a paper match and
-measurable prediction (90 seconds individual, 60 seconds pair comparison and revision). Adjacent
-feedback addresses the first activation event.
+GPCR, RTK, and LGIC activation. The hormone material frames hormones as signals carried to
+distant target cells; in vertebrates, endocrine glands release them into the blood. A target's
+receptors determine whether it responds. "Predict The Receptor's First Move" asks for a paper
+match and measurable prediction (90 seconds individual, 60 seconds pair comparison and
+revision). Adjacent feedback addresses the first activation event.
 
 The adapted receptor-clue material is from
 `problems/matching_sets/cell_biology/cell_receptors.yml` in the Biology Problems
 repository and is visibly credited as Neil R. Voss, *Biology Problems* (CC BY 4.0). It supports
 receptor activation comparisons, not the retained steroid, odor, sports, or other examples.
 The receptor summary was corrected: ligand-bound cytoplasmic receptors can move to the nucleus
-and regulate gene expression. Receptor location alone does not determine outcome. Twenty
-big-image captions were condensed, mixed image/text slots separated, and 31 mapped repair flags
-addressed. Nineteen recovered components restore diagrams. Original source assets remain. The
-2024 PDF prints figure IDs 11.8ca, 11.8cb, 11.8cc, and 11.8cd on pages 56-59, the archived
-composite figure 11.8c on page 60, and 11.8d-1, 11.8d-2, and 11.8d-3 on pages 63-65. Those IDs
+and regulate gene expression. Receptor location alone does not determine outcome. Captions on
+20 image-heavy slides were condensed, mixed image/text slots were separated, and all 31 mapped
+repair flags were addressed. Nineteen recovered components restore diagrams. Original source
+assets remain. The 2024 PDF prints figure IDs 11.8ca, 11.8cb, 11.8cc, and 11.8cd on pages
+56-59, the archived composite figure 11.8c on page 60, and 11.8d-1, 11.8d-2, and 11.8d-3 on
+pages 63-65. Those IDs
 are not visible in the recovered SVG artwork;
 they are recorded as source provenance in SVG metadata. Existing Pearson and W. H. Freeman
 credits remain with the olfaction figures. No credit was invented. Compare art with the original PDF at

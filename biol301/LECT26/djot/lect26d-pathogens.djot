@@ -38,9 +38,9 @@ OpenStax, _Biology 2e_, selected topics from chapters 21-24.
 
 @body
 
-- A disease may be caused by external factors such as pathogens or by internal dysfunctions
-- [*Infectious diseases*]{color=green underline=true} or pathogenic diseases are diseases caused by biological agents ([*pathogens*]{color=red}) which can be transmitted to others
-  - rather than by genetic, physical, or chemical agents.
+- Disease can result from an outside cause, such as a pathogen, or from a problem within the body.
+- [*Infectious diseases*]{color=green underline=true} are caused by biological agents called [*pathogens*]{color=red} and can spread between people.
+- Genetic, physical, and chemical causes can produce disease without making it infectious.
 
 === layout: two-panels
 
@@ -48,16 +48,18 @@ OpenStax, _Biology 2e_, selected topics from chapters 21-24.
 
 @left
 
-- Koch's postulates are historical reasoning for linking a microorganism to a disease.
-- The proposed agent should be associated with cases, distinguishable from health, and linked to the same disease in a host.
-- A matching agent should then be found again in the diseased host.
+- Historical evidence question: does one microorganism consistently occur with a disease and appear again in diseased hosts?
+- Such evidence can support a link between an agent and a disease.
 
 @right
 
-- These postulates are not a universal test for causation.
-- Some people can carry a pathogen without symptoms.
-- Some agents cannot be grown in pure culture, and one disease can have more than one cause.
-- Treat the postulates as a starting framework with known limits, not a lab protocol.
+- A healthy person carries the agent without symptoms. Which assumption fails?
+- Some agents cannot grow in pure culture; one disease can have several causes.
+- This historical framework is not a universal test of causation.
+
+@speaker-notes
+
+Expected inference: the first postulate's assumed link between the microorganism and disease fails when healthy people can carry the agent. This does not by itself rule out a causal role. Pure-culture limits and diseases with multiple causes also restrict the framework; it is not a universal test.
 
 === layout: one-panel
 
@@ -65,8 +67,8 @@ OpenStax, _Biology 2e_, selected topics from chapters 21-24.
 
 @body
 
-- A pathogen is anything that can produce disease.
-  - A pathogen may also be referred to as an infectious agent, or simply a germ.
+- A pathogen is an agent that can produce disease.
+- Pathogen, infectious agent, and germ are often used for the same idea.
 
 === layout: one-panel
 
@@ -74,10 +76,17 @@ OpenStax, _Biology 2e_, selected topics from chapters 21-24.
 
 @body
 
-- Look for cellular organization: a membrane enclosing cytoplasm with cellular machinery such as ribosomes.
-- Viruses are noncellular particles with genetic material and a protein coat.
-- Viroids are RNA without a cell; prions are infectious proteins without DNA or RNA.
-- Ask what structure is present, not whether a familiar organism is "alive" or "nonliving."
+- Compare the basic structures:
+
+{table-style=standard}
+| Agent | Basic structure |
+| --- | --- |
+| Cell | Membrane, cytoplasm, and cellular machinery such as ribosomes |
+| Virus | DNA or RNA inside a protein coat; not a cell |
+| Viroid | RNA without a protein coat |
+| Prion | Infectious protein; no DNA or RNA |
+
+- Classify by structure, not by whether an agent seems "alive" or "nonliving."
 
 @citation
 
@@ -89,14 +98,17 @@ OpenStax, *Biology 2e*, Sections 21.1 and 21.4 (CC BY-NC-SA 4.0). Access for fre
 
 @body
 
-For each evidence card, write *cellular* or *acellular* and underline the clue that supports your choice.
+Classify each agent as *cellular* or *acellular*. Mark the structural evidence.
 
-- A: Genetic material is enclosed by a protein coat; no cytoplasm or ribosomes are present.
-- B: A membrane surrounds cytoplasm containing DNA and ribosomes.
-- C: A small circular RNA molecule is present; no cell or protein coat is described.
-- D: The infectious agent is a protein form; no DNA or RNA is present.
+{table-style=standard}
+| Card | Evidence | Class |
+| --- | --- | --- |
+| A | Genetic material in a protein coat; no cytoplasm or ribosomes | ? |
+| B | Membrane, cytoplasm, DNA, and ribosomes | ? |
+| C | Circular RNA; no cell or protein coat | ? |
+| D | Infectious protein; no DNA or RNA | ? |
 
-Work alone for 2 minutes and record all four choices on paper. Commit before comparing so you can see where your first reasoning holds or needs revision.
+Work alone for 2 minutes. Record four choices before comparing.
 
 @speaker-notes
 
@@ -108,7 +120,8 @@ Give two quiet minutes. Ask students to write one structural clue per card, not 
 
 @body
 
-Compare one choice with a partner for 2 minutes. Name the clue that decided it; revise any answer that the evidence does not support. Record one revision or one reason you kept your original classification.
+Compare one choice with a partner for 2 minutes. Name its structural clue.
+Revise an unsupported answer, or explain why you kept it.
 
 @speaker-notes
 
@@ -120,12 +133,9 @@ Give partners two minutes to compare. Ask them to name the structural clue, not 
 
 @body
 
-- A is *acellular*: a genome and protein coat do not make a cell.
-- B is *cellular*: the evidence explicitly gives a membrane, cytoplasm, and ribosomes.
-- C is *acellular*: a viroid is RNA, not a cell.
-- D is *acellular*: a prion is a protein agent, not a cell.
-
-The classification follows the stated structure, not the disease name or host relationship.
+- A, C, and D are *acellular*: a coat, RNA, or protein is not a cell.
+- B is *cellular*: it has a membrane, cytoplasm, and ribosomes.
+- Disease names and host relationships do not establish cellular structure.
 
 @speaker-notes
 
@@ -166,7 +176,7 @@ Take one disagreement before summarizing the key distinction. Ask which feature 
 
 @left
 
-These legacy labels are not a mutually exclusive cell-type classification. *Parasite* describes a relationship to a host; it does not tell us whether an agent is cellular. The seven labels are viruses, bacteria, viroids, protozoa, parasites, fungi, and prions.
+These traditional labels do not all describe mutually exclusive cell types. *Parasite* describes an agent's relationship with a host; it does not tell us whether the agent is cellular. The seven labels are viruses, bacteria, viroids, protozoa, parasites, fungi, and prions.
 
 @right
 
@@ -194,10 +204,10 @@ The second image shows viroid RNA. Treat the source's living/nonliving contrast 
 
 @left
 
-- Fungi are eukaryotes; many are decomposers.
-- Examples include athlete's foot and yeast infections. Aspergillosis often affects lungs; mucormycosis can affect several sites.
-- Fungal outbreaks can occur; environmental exposure can play a role.
-- The Last of Us Cordyceps is fiction.
+- Fungi are eukaryotes, and many are decomposers.
+- Fungal diseases include athlete's foot and yeast infections. Aspergillosis often affects the lungs; mucormycosis can affect several sites.
+- Fungal outbreaks can occur, and environmental exposure can play a role.
+- The Cordyceps story in _The Last of Us_ is fiction.
 
 @right
 
@@ -213,7 +223,7 @@ The second image shows viroid RNA. Treat the source's living/nonliving contrast 
 
 @right
 
-- Amoeba and paramecium are protists
+- Amoebas and paramecia are protists.
 - The protist *Entamoeba histolytica* can cause amoebic dysentery.
 - Outbreaks can occur where sanitation is inadequate.
 
@@ -227,9 +237,9 @@ The second image shows viroid RNA. Treat the source's living/nonliving contrast 
 
 @right
 
-- *Giardia* lives in the intestines of infected humans or other animals.
-- Infection can follow swallowing *Giardia* from contaminated water, food, surfaces, or objects.
-- Some infections have no symptoms. Others can cause diarrhea, gas, abdominal cramps, or nausea.
+- *Giardia* lives in the intestines of infected people and other animals.
+- Infection can occur when someone swallows *Giardia* from contaminated water, food, surfaces, or objects.
+- Some infections cause no symptoms. Others can cause diarrhea, gas, abdominal cramps, or nausea.
 
 === layout: two-panels
 
@@ -243,7 +253,7 @@ The second image shows viroid RNA. Treat the source's living/nonliving contrast 
 
 - *Trypanosoma brucei* causes African sleeping sickness.
 - *Trypanosoma cruzi* causes Chagas disease.
-- These are different species and diseases.
+- These are two different species that cause different diseases.
 
 === layout: two-panels
 
@@ -251,10 +261,10 @@ The second image shows viroid RNA. Treat the source's living/nonliving contrast 
 
 @left
 
-- WHO estimated 282 million cases and 610,000 deaths worldwide in 2024.
+- WHO estimated 282 million malaria cases and 610,000 deaths worldwide in 2024.
   - *Plasmodium* protists cause malaria.
-  - Infected female *Anopheles* mosquitoes transmit it during bites; the parasite is in their saliva.
-  - Risk is concentrated where competent mosquito vectors occur.
+  - Infected female *Anopheles* mosquitoes transmit the parasites in their saliva when they bite.
+  - Risk is concentrated in places where mosquito vectors can transmit the parasite.
 
 @right
 
@@ -270,7 +280,7 @@ World Health Organization, *World malaria report 2025*, executive summary, "Mala
 
 @left
 
-- Dr Seuss made this malaria comic (starring Ann, an Anopheles mosquito) for the United States Army Orientation Course, overseas edition in 1943, which was published for GIs in the tropics.
+- Dr. Seuss made this malaria comic for the 1943 overseas edition of the United States Army Orientation Course. It stars Ann, an *Anopheles* mosquito, and was published for GIs in the tropics.
 
 @top-right
 
@@ -293,9 +303,9 @@ World Health Organization, *World malaria report 2025*, executive summary, "Mala
 
 @left
 
-- *Prions* are infectious misfolded proteins that convert normal proteins into prion forms.
-- They cause diseases such as scrapie, mad cow disease, and Creutzfeldt-Jakob disease.
-- Alzheimer's involves protein aggregation but is not classified as a transmissible prion disease.
+- *Prions* are infectious, misfolded proteins that convert normal proteins into prion forms.
+- Prions cause diseases such as scrapie, mad cow disease, and Creutzfeldt-Jakob disease.
+- Alzheimer's disease involves protein aggregation, but it is not classified as a transmissible prion disease.
 
 @right
 
@@ -335,7 +345,7 @@ The left structure is labeled alpha-helix in the source; the right is beta-sheet
 @right
 
 - Kuru was a historical epidemic among Fore people in Papua New Guinea.
-- It was linked to mortuary practices and prion transmission.
+- Researchers linked it to mortuary practices and prion transmission.
 - This is a historical account, not a description of Fore people today.
 
 === layout: two-panels
@@ -344,13 +354,13 @@ The left structure is labeled alpha-helix in the source; the right is beta-sheet
 
 @left
 
-- viruses
-- bacteria: *E. coli*, *Salmonella*, some *Streptococcus* (strep throat)
-- viroids: RNA, no protein coat
-- protozoa: malaria, *Giardia*
-- parasites: roundworms, tapeworms
-- fungi: athlete's foot, jock itch, yeast infections
-- prions: mad cow disease, Creutzfeldt-Jakob disease
+- Viruses
+- Bacteria: *E. coli*, *Salmonella*, and some *Streptococcus* (strep throat)
+- Viroids: RNA without a protein coat
+- Protozoa: malaria, *Giardia*
+- Parasites: roundworms and tapeworms
+- Fungi: athlete's foot, jock itch, and yeast infections
+- Prions: mad cow disease and Creutzfeldt-Jakob disease
 
 @right
 
@@ -362,9 +372,9 @@ The left structure is labeled alpha-helix in the source; the right is beta-sheet
 
 @body
 
-- Classify an agent by the structural evidence: a cell has cellular organization; an acellular agent does not.
-- Viruses, viroids, and prions are distinct acellular agents: genetic material with a protein coat, RNA, and infectious protein, respectively.
-- A host relationship such as parasitism is a different kind of label from cellular or acellular structure.
+- Use structural evidence to classify an agent: a cell has cellular organization; an acellular agent does not.
+- Viruses, viroids, and prions are distinct acellular agents: viruses have genetic material in a protein coat, viroids are RNA, and prions are infectious proteins.
+- A host relationship such as parasitism describes something different from cellular or acellular structure.
 
 === layout: bookend
 
@@ -372,9 +382,9 @@ The left structure is labeled alpha-helix in the source; the right is beta-sheet
 
 @body
 
-- Look for evidence of a cell before labeling an agent cellular.
-- A list of pathogen types can combine different kinds of categories.
-- Structural evidence supports a classification; it does not give a diagnosis.
+- Look for evidence of cellular organization before calling an agent cellular.
+- A list of pathogen types can mix labels that describe different things.
+- Structural evidence can classify an agent, but it does not diagnose disease.
 
 === layout: theend
 

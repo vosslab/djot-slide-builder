@@ -134,9 +134,8 @@ Each light input raises electron energy; transfer between photosystems releases 
 
 @body
 
-- During the light reactions, there are two possible routes for electron flow\: cyclic and linear
-- *Linear electron flow* is what we just talked about.
-- This is the primary pathway, involves both photosystems and produces ATP and NADPH using light energy
+- Light-reaction electrons can follow cyclic or linear routes.
+- *Linear electron flow* uses both photosystems. It is the primary route; light drives electron flow and ATP and NADPH production.
 
 - _like cellular respiration_
 - _(it is a complete process)_
@@ -151,9 +150,9 @@ Each light input raises electron energy; transfer between photosystems releases 
 
 @body
 
-Electrons excited at PS I loop through cytochromes back to PS I. PS II and NADP^+^ reduction are bypassed. Which outputs can this route sustain?
+PS I-excited electrons pass through cytochromes and return to PS I. This route bypasses PS II and NADP^+^ reduction. Which output can it sustain?
 
-For 45 seconds, record one choice and one reason on paper. Commit before an explanation so you can compare your reasoning with a partner. Discuss for 60 seconds, then take 30 seconds to revise or defend your choice.
+Record a choice and reason for 45 seconds. Commit first. Compare with a partner for 60 seconds; revise or defend your choice for 30 seconds.
 
 - A) ATP, NADPH, and O~2~
 - B) ATP only
@@ -170,12 +169,12 @@ Have students record a choice and one reason individually for 45 seconds, then c
 
 @body
 
-- Electron transfer through cytochromes supports a proton gradient that can drive ATP synthesis.
-- The route bypasses PS II water splitting and does not reduce NADP^+^, so it produces neither O~2~ nor NADPH.
+- Electron transfer through cytochromes builds a proton gradient that can drive ATP synthesis.
+- This route bypasses water splitting at PS II and NADP^+^ reduction. It makes neither O~2~ nor NADPH.
 
 @speaker-notes
 
-After students commit and discuss, reveal B. Ask students to connect electron transfer through cytochromes to the proton gradient and ATP synthesis. The route bypasses PS II water splitting, so it releases no O~2~, and electrons return to PS I instead of reducing NADP^+^ to NADPH. The proton-gradient mechanism is developed in Lecture 14C.
+After students commit and discuss, reveal B. Ask how electron transfer through cytochromes can support ATP synthesis. Students should connect that transfer to the proton gradient. This route bypasses water splitting at PS II, so it releases no O~2~. Electrons return to PS I instead of reducing NADP^+^ to NADPH. Lecture 14C develops how the proton gradient drives ATP synthesis.
 
 === layout: one-panel
 
@@ -183,14 +182,14 @@ After students commit and discuss, reveal B. Ask students to connect electron tr
 
 @body
 
-- *Cyclic electron flow* uses only photosystem I  and produces ATP, but not NADPH
-- Cyclic electron flow generates surplus ATP, satisfying the higher demand in the Calvin cycle
+- *Cyclic electron flow* uses only photosystem I. It makes ATP, not NADPH.
+- It can supply extra ATP for the Calvin cycle's higher ATP demand.
 
-- Like fermentation recycles NAD^+^ to sustain glycolysis, cyclic flow returns electrons to PS I to sustain a proton gradient for ATP production.
+- Fermentation recycles NAD^+^ so glycolysis can continue. Cyclic flow returns electrons to PS I and supports ATP production.
 
 @speaker-notes
 
-Keep the comparison limited: fermentation recycles NAD^+^ and supports ATP production through glycolysis, while cyclic electron flow returns electrons through photosynthetic carriers and supports ATP production through a proton gradient and ATP synthase.
+Keep the comparison focused: fermentation recycles NAD^+^ so glycolysis can continue making ATP. Cyclic electron flow returns electrons through photosynthetic carriers and supports ATP production through a proton gradient and ATP synthase.
 
 === layout: big-image
 
@@ -206,7 +205,7 @@ Cyclic flow returns electrons from Fd through Pq, the cytochrome complex, and Pc
 
 @question
 
-7) When oxygen is released as a result of photosynthesis, it is a by-product of which of the following?
+7) When photosynthesis releases oxygen, which process produces it?
 
 - A) reducing NADP+
 - B) splitting the water molecules
@@ -256,11 +255,11 @@ Why is PSI's reaction-center pigment called P700?
 
 Which statement describes the functioning of photosystem II?
 
-- A) Light energy excites electrons in the electron transport chain in a photosynthetic unit.
-- B) The excitation is passed along to a molecule of P700 chlorophyll in the photosynthetic unit.
-- C) The P680 chlorophyll donates a pair of protons to NADPH, which is thus converted to NADP+.
-- D) The electron vacancies in P680 are filled by electrons derived from water.
-- E) The splitting of water yields molecular carbon dioxide as a by-product.
+- A) Light excites electrons in PS II.
+- B) Excitation passes to P700 chlorophyll.
+- C) P680 transfers protons to NADPH, converting it to NADP+.
+- D) Water-derived electrons replace those lost by P680.
+- E) Water splitting releases carbon dioxide.
 
 @answer
 

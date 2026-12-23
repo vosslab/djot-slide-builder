@@ -2,6 +2,26 @@
 
 ### BIOL 301 Spring 2027 refresh
 
+- Accepted the teaching-level milestone against OpenStax Biology 2e for all 63 refreshed
+  academic decks: 3,623 slides, including 3,617 visible slides. The 25 optional `LIVE` routes use
+  1,270 slides and include 12 Thursday breaks. Moved display text over 70 words from slides to
+  notes; academic decks fell from 196 to 67 such slides, and `LIVE` decks fell from 125 to 40.
+  Native tables grew from 26 to 145 academic slides and from 12 to 102 `LIVE` slides.
+- The 1,129 edited blocks retained all image placements. Private 17B material stayed protected,
+  all 26 announcement drafts remained, and 13D gained a pigment response.
+- `deck_tools.py stats` reports inspection flags of 4 or more on 26 academic slides, down from 61,
+  and 12 `LIVE` slides, down from 42. Remaining flags include real activities. Cancer materials
+  include the nine-capability model and paired comparisons of checkpoint blockade and CAR T-cell
+  therapy.
+- All 88 required escalated `deck_tools.py lint --require-native`, `deck_tools.py capacity`, and
+  `deck_tools.py build --format all` checks passed. Checked all timings, 636 index links, and 249 PDF
+  tables. Independent SPEC and QUALITY reviews passed
+  after repairs to the answer bank, a cut word, an isotope overlap, nine labels on 22E16, and the
+  answer limits on 26E18. Tests and integration remain pending at this milestone.
+- The artwork review for possible recording remains open. Private teaching materials stay local and
+  no uploads are planned. The review starts with 591 `LIVE` image placements across 25 meetings;
+  the current index leaves 521 unresolved. This review does not establish public-release readiness.
+
 - Crosswalk the unchanged BIOL 301 content sequence across 63 academic decks to OpenStax Biology 2e
   sections, with 25 optional compact live routes and mapped source slides in the
   [instructor inventory](../biol301/SPRING_2027_INVENTORY.md) and [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md).
