@@ -810,7 +810,6 @@ Native reconstruction needed: 28 positioned diagram labels.
   - Unequal sharing of electrons causes a partial positive or negative charge for each atom or molecule
 
 === layout: two-panels
-@replaceme
 
 # *Which of the following bonds are polar covalent bonds?*
 
@@ -819,17 +818,23 @@ Native reconstruction needed: 28 positioned diagram labels.
 - A. Na&#8211;Cl (salt)
 - B. H&#8211;OH (water)
 - C. H&#8211;CH~3~ (methane)
-- D. H&#8211;NH~3~ (ammonia)
+- D. H&#8211;NH~2~ (ammonia)
 - E. H&#8211;H (hydrogen gas)
 - F. H&#8211;Cl (hydrochloric acid)
-- G. O&#8211;O (oxygen gas)
+- G. O=O (oxygen gas)
 - H. O=C=O (carbon dioxide)
 
 @right
 
+=> appear
+
 ![Slide image 40](assets/lect02b-ch02-elements/image_040.png)
 
 ![Slide image 41](assets/lect02b-ch02-elements/image_041.png)
+
+@speaker-notes
+
+Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar. Carbon dioxide has polar C=O bonds, but the molecule is nonpolar overall because its linear shape makes the bond dipoles cancel.
 
 === layout: one-panel
 @replaceme

@@ -30,6 +30,12 @@ reaction is treated as a net conversion, so the equilibrium ratio is [G6P]/[G1P]
 reaction/free-energy plots, equations, and worked questions remain because their distinct data,
 annotations, and instructional sequences are retained directly.
 
+Physical slides 28 and 29 use `exergonic.drawn.svg` and `endergonic.drawn.svg` for free-energy
+sign predictions. Their original `image_011.jpg` and `image_012.jpg` files remain. The figures use
+the existing `svg-creative-tools` energetics recipe. Slide 34 keeps the reaction scheme in
+`image_013.png`, removes its repeated equation, and prompts students to predict how product
+accumulation changes Q.
+
 ## `lect05d-kinetics_intro.djot`
 
 [Import report](assets/lect05d-kinetics_intro/import_report.json): 15 slides, no hidden slides. Ordinal 8 slot 2 and ordinal 14 slot 2:
@@ -55,5 +61,5 @@ out="$PWD/_temp/enzyme_fit"
 
 ```sh
 out="$PWD/_temp/energetics"
-(cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.energetics.build --output-dir "$out")
+(cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.energetics.delta_g --output-dir "$out")
 ```

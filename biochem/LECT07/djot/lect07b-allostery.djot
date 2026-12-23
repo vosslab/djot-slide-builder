@@ -32,106 +32,47 @@ color-theme: biochemistry
 ![Slide image 1](assets/lect07b-allostery/image_001.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Feedback Inhibition*
 
 @body
 
-- The goal of this hypothetical metabolic pathway is to produce chemical D from A.
-
-- [Enzyme regulation by negative feedback inhibition is similar to the thermostat example. As an enzyme's product accumulates, it turns off the enzyme just as heat causes a thermostat to turn off the production of heat.]{color=#000099}
-
-- B and C are intermediates.
-
-- The next several slides will show how feedback inhibition regulates the amount of D produced.
-
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
+- Like a thermostat, feedback inhibition responds to an accumulating product: D inhibits enzyme 1, which catalyzes A &#8594; B.
+- As D rises, what do you predict will happen to production of intermediates B and C?
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
 
 - Enzyme 1 is structured in a way that causes it to interact with D. When the amount of D increases, the enzyme stops functioning.
 
-- C and D will decrease because
-- &#8226; B is needed to produce C and
-- &#8226; C is needed to produce D.
-
-- The amount of B in the cell will decrease if enzyme 1 is inhibited.
+- Inhibition of enzyme 1 reduces production of B. As existing B and C are consumed to make downstream products, production of C and D also falls.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- When the amount of D drops, enzyme 1 will no longer be inhibited by it.
+- A &#8594; B &#8594; C &#8594; D
+- D inhibits enzyme 1, which converts A to B. What happens to this pathway as the cell uses up D?
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
-
-- B, C, and D can now be synthesized.
+=> appear
+- Enzyme 1 becomes active again. Production of B resumes, supplying the later steps that make C and D.
 
 === layout: one-panel
-@replaceme
 
 # *Feedback Inhibition*
 
 @body
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
 
 - As D begins to increase, it inhibits enzyme 1 again and the cycle repeats itself.
 
@@ -172,111 +113,44 @@ Native reconstruction needed: 16 positioned diagram labels.
   - Michaelis-Menten enzymes facilitate the remaining steps.
 
 === layout: one-panel
-@replaceme
 
 # *Committed Step*
 
 @body
 
-- A
-
-- B
-
-- C
-
-- D
-
-- E
-
-- F
+- A &#8594; B &#8594; C &#8594; D &#8594; E &#8594; F
+- A &#8594; B is the committed step: once A becomes B, B proceeds through the pathway to F.
 
 === layout: one-panel
-@replaceme
 
 # *Enzyme Catalyzed*
 
 @body
 
-- A
-
-- B
-
-- C
-
-- D
-
-- E
-
-- F
-
-- e~1~
-
-- e~2~
-
-- e~3~
-
-- e~4~
-
-- e~5~
+- A &#8594; B &#8594; C &#8594; D &#8594; E &#8594; F
+- Enzymes e~1~ through e~5~ catalyze the steps in order.
 
 === layout: one-panel
-@replaceme
 
-# *Too Much Product F inhibits enzyme e**~1~*
+# *What happens when F accumulates?*
 
 @body
 
-- A
+- A &#8594; B &#8594; C &#8594; D &#8594; E &#8594; F
+- Enzymes e~1~ through e~5~ catalyze the steps in order.
+- F is the end product and can inhibit e~1~ at a regulatory site. What happens to the pathway when F accumulates?
 
-- B
-
-- C
-
-- D
-
-- E
-
-- F
-
-- e~1~
-
-- e~2~
-
-- e~3~
-
-- e~4~
-
-- e~5~
+=> appear
+- F inhibits e~1~, reducing pathway activity.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- A
-
-- B
-
-- C
-
-- D
-
-- E
-
-- F
-
-- e~1~
-
-- e~2~
-
-- e~3~
-
-- e~4~
-
-- e~5~
-
-- *No More Product F enzyme e**~1~* *is active again*
+- A &#8594; B &#8594; C &#8594; D &#8594; E &#8594; F
+- Enzymes e~1~ through e~5~ catalyze the steps in order.
+- With less F, e~1~ is active again and the pathway can produce F.
 
 === layout: one-panel
 

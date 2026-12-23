@@ -606,52 +606,48 @@ The reason for differences in the sets of proteins expressed in a nerve and a pa
 
 - *Gene 1*
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Cell 1\: Black, Orange, Blue, Green Which of the following genes will be expressed? Check all that apply.*
+# Cell 1: Which genes turn on? Check all that apply.
 
-@body
-
-![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
-
-- *Enhancer*
-
-- *Promoter*
-
-- *Gene 3*
-
-- *Gene 4*
-
-- *Gene 5*
-
-- *Gene 2*
-
-- *Gene 1*
-
-=== layout: one-panel
-@replaceme
-
-# *Cell 2\: Black, Red, Blue, Purple Which of the following genes will be expressed? Check all that apply.*
-
-@body
+@left
 
 ![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
 
-- *Enhancer*
+@right
 
-- *Promoter*
+- Available activators: black, orange, blue, green.
+- A gene turns on when all its enhancer colors have matching activators.
+- Identify genes by their top-to-bottom order.
 
-- *Gene 3*
+=> appear
 
-- *Gene 4*
+- Genes 1, 2, and 4
 
-- *Gene 5*
+@speaker-notes
 
-- *Gene 2*
+Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
+=== layout: two-panels
 
-- *Gene 1*
+# Cell 2: Which genes turn on? Check all that apply.
 
+@left
+
+![Slide image 27](assets/lect24c-euk_gene_expression_1/image_027.jpg)
+
+@right
+
+- Available activators: black, red, blue, purple.
+- A gene turns on when all its enhancer colors have matching activators.
+- Identify genes by their top-to-bottom order.
+
+=> appear
+
+- Genes 3 and 5
+
+@speaker-notes
+
+Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, black, purple, blue; 4 orange, blue, green; 5 purple, blue, red.
 === layout: one-panel
 
 

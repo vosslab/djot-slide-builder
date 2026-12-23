@@ -133,10 +133,15 @@ or a folding cycle. From the slide-builder root, the documented command is:
 ```
 
 Downloading the input requires network access if the file is absent.
-This writes 500 unique 640 × 640 frames at 25 fps for a 20-second turn. FFmpeg must include
-`libwebp_anim`. It writes frames and `output/biochem_groel/animation.webp`. Copy the reviewed animation to the
-lecture asset path in the [LECT03 notes](../../biochem/LECT03/djot/SLIDE_DEVELOPMENT_NOTES.md).
-Review the motion at presentation size and label what it does and does not represent.
+This writes 500 unique 640 × 640 frames at 25 fps (40 ms each) for a 20-second turn, preserving
+the native coordinates. FFmpeg must include `libwebp_anim`; the recipe encodes a lossy animation
+with quality 82 and an infinite loop. It writes frames and
+`output/biochem_groel/animation.webp`. Copy the reviewed animation to the lecture asset path in
+the [LECT03 notes](../../biochem/LECT03/djot/SLIDE_DEVELOPMENT_NOTES.md). In the current course
+copy, the animation is 22,911,008 bytes (21.85 MiB), down from 76,006,976 bytes. The original PNG
+frames remain available in the generator output. This optional viewing aid is for slide 27 and is
+not embedded in the Djot slide. Review it at presentation size and label what it does and does not
+represent.
 
 ## Biology teaching diagrams
 

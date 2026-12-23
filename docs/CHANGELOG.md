@@ -1,3 +1,13 @@
+## 2026-12-23
+
+### Biochemistry course closeout
+
+- Repair 117 failed metafile conversions on 82 physical slides across 14 BCHM decks by rebuilding diagrams and using existing figures, native equations, or text as appropriate.
+- Re-export both courses: 150 ODP files and 6,351 slides. Record 268 interaction pages (139 multiple-choice and 129 with `=> appear`, including two hidden pages) and 271 click steps. All active prompt clicks have zero banners. Single-panel answer lists reveal independently of their prompt.
+- Current native lint covers 150 sources, 6,351 slides, and 4,094 images. Actual open flags are 1,208 for BIOL 301 and 740 for BCHM. Capacity diagnostics across all 38 folders returned status 1 and recorded 576 BIOL and 258 BCHM concerns. All 15 BIOL and 27 BCHM lecture PDFs are flat. Five BIOL and six BCHM PDFs exceed 1 MiB.
+- Reconcile the image assessment after activity repair: 2,009 placements (1,949 content, including five hidden, and 60 announcements) across 1,557 exact-byte images. The earlier 1,967-placement/1,519-image count was a prior snapshot; the three artwork maps still cover 338 placements on 262 slides in 41 decks. Two additional matched ΔG prediction diagrams on 05C slides 28–29 use the existing `svg-creative-tools` recipe and sit outside those maps. See the [05C notes](../biochem/LECT05/djot/SLIDE_DEVELOPMENT_NOTES.md).
+- Record the GroEL quality-82 animation at 22,911,008 bytes, down from 76,006,976, with 500 distinct 640 x 640 frames over 20 seconds. Five sampled views have MAE 1.74-1.90 /255, with minor smoothing; fresh native replay is byte-identical. Keep reaction movement optional, and retain the 05D G6P/G1P exercise and solo/peer revision.
+
 ## 2026-12-22
 
 ### Additions and New Features
@@ -15,7 +25,7 @@
 - Renew carbohydrate artwork in lectures 08B, 08C, 08D, 09B and 09B2. Record 126 placement changes across 72 slides, restore 39 original 08B placements, and verify the 89-page proof and all 170 page images.
 
 - Recover the nine Spring 2027 imports: both courses now have complete 63/63 and 49/49 lecture coverage, plus 38 announcement skeletons. Add the biochemistry image-tools guide and an animated-WebP review folder.
-- Complete the reaction-artwork pass across 78 placements, and update the biochemistry artwork records with 49 content decks and 12 skeletons. The assessment records 1,967 image placements across 1,519 distinct images by SHA-256.
+- Complete the reaction-artwork pass across 78 placements, and update the biochemistry artwork records with 49 content decks and 12 skeletons. The assessment snapshot then recorded 1,967 image placements across 1,519 distinct images by SHA-256; later activity repair changed the inventory.
 
 ## 2026-12-15
 

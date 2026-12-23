@@ -183,9 +183,6 @@ Native reconstruction needed: 21 positioned diagram labels.
 # What is the equation for cellular respiration?
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
 - Photosynthesis can be summarized as the following equation\:
@@ -193,50 +190,34 @@ Native reconstruction needed: 21 positioned diagram labels.
 - 6 CO~2~ + 12 H~2~O + Light energy
   - &#8594;  C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
 
-=== layout: stacked-panels
-@replaceme
+@speaker-notes
 
+The equation is the full photosynthesis equation, including water on both sides. See Fig. 10.UN01 for the reactant/product atom-count diagram used in the next slides.
 
-@top
+=== layout: one-panel
+@body
 
-![Slide image 10](assets/lect13b-photo1-intro/image_010.jpg)
+6 CO~2~ + 12 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
 
-- *Reactants\:*
+Which reactant is being reduced?
 
-- *Products\:*
-
-- *6* [*CO*]{color=#EB008A}[*~2~*]{color=#EB008A}
-
-- *6* [*H*]{color=#0F90D1}[*~2~*]{color=#0F90D1}[*O*]{color=#EB008A}
-
-- *6* [*O*]{color=#0F90D1}[*~2~*]{color=#0F90D1}
-
-- *12* [*H*]{color=#0F90D1}[*~2~*]{color=#0F90D1}[*O*]{color=#0F90D1}
-
-- [*C*]{color=#EB008A}[*~6~*]{color=#EB008A}[*H*]{color=#0F90D1}[*~12~*]{color=#0F90D1}[*O*]{color=#EB008A}[*~6~*]{color=#EB008A}
-
-@bottom
-
-- Which reactant is being reduced?
 - A. Carbon dioxide (CO~2~)
 - B. Water (H~2~O)
 
+@speaker-notes
+
+Ask students to compare the complete reactants and products. Fig. 10.UN01 illustrates the atom tracking.
+
 === layout: one-panel
-@replaceme
-
-# Figure 10.UN01
-
 @body
 
-![Slide image 11](assets/lect13b-photo1-intro/image_011.jpg)
+6 CO~2~ + 6 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~
 
-- *Energy   &#61483;   6 CO**~2~*   *&#61483;   6 H**~2~**O*
+CO~2~ is reduced to sugar; H~2~O is oxidized to O~2~.
 
-- *C**~6~* *H**~12~* *O**~6~* *&#61483;   6 O**~2~*
+@speaker-notes
 
-- [*becomes reduced*]{color=#0F90D1}
-
-- [*becomes oxidized*]{color=#0F90D1}
+Fig. 10.UN01. CO~2~ gains electrons as it is converted to sugar; water loses electrons as it forms O~2~. This net equation omits the water that appears on both sides of the full equation.
 
 === layout: one-panel
 

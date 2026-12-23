@@ -14,6 +14,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   animations may exceed 1 MiB. For large SVG artwork,
   retain the original SVG and use export-only WebP rasterization. Use Ferrum for Fischer projections
   and Haworth projections (December 22, 2026).
+- I prefer smaller animated WebPs and aim to keep them clear of the 50 MiB warning, without treating
+  that warning as a hard size limit (December 22, 2026).
 - Use librsvg's `rsvg-convert` for SVG rendering. Never use Inkscape (December 22, 2026).
 - I teach biochemistry with an emphasis on energetics. For animated reactions, start with the
   substrate and let it become the product in place. Leave out the reaction arrow and keep the

@@ -346,74 +346,91 @@ Native reconstruction needed: 15 positioned diagram labels.
 
 # Summary
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# *Adding a Nucleotide*
 
-@body
-
-- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+@left
 
 ![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
 
-- 1. Where do we add next nucleotide?
-- A. new strand 5&prime; end
-- B. new strand 3&prime; end
-- C. template strand 5&prime; end
-- D. template strand 3&prime; end
+@right
 
-=== layout: one-panel
-@replaceme
+Where do we add the next nucleotide?
 
+- A. New strand 5&prime; end
+- B. New strand 3&prime; end
+- C. Template strand 5&prime; end
+- D. Template strand 3&prime; end
 
-@body
+=> appear
 
-- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+*Answer\: B.* DNA polymerase adds the nucleotide to the free 3&prime; OH on the new strand.
+
+=== layout: two-panels
+
+# *Choosing the Next Base*
+
+@left
 
 ![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
 
-- 2. What nucleotide do we add
-- to the 3&prime; end on the new strand?
+@right
+
+Which base pairs with the next template A?
+
 - A. Adenine (A)
 - B. Cytosine (C)
 - C. Guanine (G)
 - D. Thymine (T)
 - E. Uracil (U)
 
-=== layout: one-panel
-@replaceme
+=> appear
 
+*Answer\: D.* A pairs with thymine in DNA.
 
-@body
+=== layout: two-panels
 
-- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+# *The Nucleotide Substrate*
+
+@left
 
 ![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
 
-- 2. What nucleotide do we add
-- to the 3&prime; end on the new strand?
+@right
+
+Which substrate does DNA polymerase use opposite A?
+
 - A. Thymine nucleobase
 - B. Thymine nucleoside, thymidine
 - C. Thymine nucleotide, TMP
-- D. deoxy-Thymine  triphosphate (dTTP)
+- D. Deoxythymidine triphosphate (dTTP)
 
-=== layout: one-panel
-@replaceme
+=> appear
 
+*Answer\: D.* dTTP is the incoming substrate; DNA incorporates its dTMP unit.
 
-@body
+=== layout: two-panels
 
-- *Where and how is a new nucleotide added to the DNA strand during replication? What enzyme is needed?*
+# *The Replication Enzyme*
+
+@left
 
 ![Slide image 22](assets/lect18d-telomeres_packaging/image_022.jpg)
 
-- 3. What is the name of the enzyme
-- that would add the dTTP nucleotide?
+@right
+
+In *E. coli*, which enzyme carries out the main DNA replication elongation?
+
 - A. Primase
 - B. DNA Polymerase I
 - C. DNA Polymerase III
 - D. DNA Ligase
 - E. Helicase
+
+=> appear
+
+*Answer\: C.* In *E. coli*, DNA polymerase III is the main replication elongation enzyme.
 
 === layout: multiple-choice
 

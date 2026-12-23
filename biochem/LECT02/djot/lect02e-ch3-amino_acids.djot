@@ -121,32 +121,32 @@ color-theme: biochemistry
 
 - CORN
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Which one is natural?*
+# *Which isomer do ribosomes normally use?*
 
-@body
+@left
 
 ![Slide image 9](assets/lect02e-ch3-amino_acids/image_009.jpg)
 
-- A
+@right
 
-- B
+- A. Left (L)
+- B. Right (D)
+- Compare where the amino group sits.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Amino acids are chiral molecules*
 
-@body
+@left
 
 ![Slide image 9](assets/lect02e-ch3-amino_acids/image_009.jpg)
 
-- [CORN]{color=#00A933}
+@right
 
-- Each amino acid (except glycine) has a chiral center at the &#945; &#8211; carbon
-- L-isomer is the only one found in natural proteins
+- A (left) is the L isomer; ribosomes normally use L-amino acids to build proteins.
+- Glycine is achiral and has no L or D isomer.
 
 === layout: one-panel
 @replaceme
@@ -550,95 +550,116 @@ color-theme: biochemistry
 
 - continued&#8230;
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
 
 # *Matching*
 
-@body
+@top-left
 
-![Slide image 48](assets/lect02e-ch3-amino_acids/image_048.png)
+![Molecule at top left](assets/lect02e-ch3-amino_acids/image_048.png)
 
-![Slide image 49](assets/lect02e-ch3-amino_acids/image_049.png)
+@top-right
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_050.png)
+![Molecule at top right](assets/lect02e-ch3-amino_acids/image_049.png)
 
-- which molecule is which?
-- aspartic acid?
-- asparagine?
-- aspartate?
+@bottom-left
 
-=== layout: one-panel
-@replaceme
+![Molecule at bottom left](assets/lect02e-ch3-amino_acids/image_050.png)
+
+@bottom-right
+
+Match aspartic acid, asparagine, and aspartate to the three positions by comparing their side chains. Predict privately before revealing the answers.
+
+=== layout: four-panels
 
 # *Matching*
 
-@body
+@top-left
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_048.png)
+![Molecule at top left](assets/lect02e-ch3-amino_acids/image_048.png)
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_049.png)
+@top-right
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_050.png)
+![Molecule at top right](assets/lect02e-ch3-amino_acids/image_049.png)
 
-- Which molecule is this?
+@bottom-left
+
+![Molecule at bottom left](assets/lect02e-ch3-amino_acids/image_050.png)
+
+@bottom-right
+
+- Which molecule is at the top left?
 - A. aspartic acid
 - B. asparagine
 - C. aspartate
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
 
 # *Matching*
 
-@body
+@top-left
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_048.png)
+![Molecule at top left](assets/lect02e-ch3-amino_acids/image_048.png)
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_049.png)
+@top-right
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_050.png)
+![Molecule at top right](assets/lect02e-ch3-amino_acids/image_049.png)
 
-- Which molecule is this?
+@bottom-left
+
+![Molecule at bottom left](assets/lect02e-ch3-amino_acids/image_050.png)
+
+@bottom-right
+
+- Which molecule is at the top right?
 - A. aspartic acid
 - B. asparagine
 - C. aspartate
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
 
 # *Matching*
 
-@body
+@top-left
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_048.png)
+![Molecule at top left](assets/lect02e-ch3-amino_acids/image_048.png)
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_049.png)
+@top-right
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_050.png)
+![Molecule at top right](assets/lect02e-ch3-amino_acids/image_049.png)
 
-- Which molecule is this?
+@bottom-left
+
+![Molecule at bottom left](assets/lect02e-ch3-amino_acids/image_050.png)
+
+@bottom-right
+
+- Which molecule is at the bottom left?
 - A. aspartic acid
 - B. asparagine
 - C. aspartate
 
-=== layout: one-panel
-@replaceme
+=== layout: four-panels
 
 # *Matching*
 
-@body
+@top-left
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_048.png)
+![Molecule at top left](assets/lect02e-ch3-amino_acids/image_048.png)
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_049.png)
+@top-right
 
-![Slide image 50](assets/lect02e-ch3-amino_acids/image_050.png)
+![Molecule at top right](assets/lect02e-ch3-amino_acids/image_049.png)
 
-- Answers
-- 1. [asparagine]{color=red}
-- 2. [aspartic acid]{color=purple}
-- 3. [aspartate]{color=green}
+@bottom-left
+
+![Molecule at bottom left](assets/lect02e-ch3-amino_acids/image_050.png)
+
+@bottom-right
+
+- Top left: [asparagine]{color=red} — side-chain amide (–CONH₂)
+- Top right: [aspartic acid]{color=purple} — side-chain carboxylic acid (–COOH)
+- Bottom left: [aspartate]{color=green} — side-chain carboxylate (–COO⁻)
 
 === layout: multiple-choice
 
@@ -655,8 +676,6 @@ color-theme: biochemistry
 [Answer\: B. Aspartate and Lysine]{color=red}
 
 === layout: stacked-panels
-@replaceme
-
 
 @top
 
@@ -669,6 +688,7 @@ color-theme: biochemistry
 @bottom
 
 - [Answer\: B. Aspartate and Lysine]{color=red}
+- At neutral pH, aspartate's side chain is negatively charged and lysine's is positively charged, so their opposite charges can attract.
 
 === layout: one-panel
 @replaceme

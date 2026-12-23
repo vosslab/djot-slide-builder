@@ -37,7 +37,6 @@ color-theme: biochemistry
 # What is a transition state?
 
 === layout: one-panel
-@replaceme
 
 # *Transition States*
 
@@ -45,9 +44,8 @@ color-theme: biochemistry
 
 ![Slide image 1](assets/lect05d-kinetics_intro/image_001.jpg)
 
-- [*Inhibitor*]{color=red}
-
-- Transition state &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- A transition state is the configuration at the top of a reaction barrier.
+- The analog in B can [*inhibit*]{color=red} the enzyme by binding tightly to its active site.
 
 === layout: one-panel
 
@@ -155,7 +153,7 @@ Debrief cards
 
 @top-right
 
-- Enzymes lower the activation barrier by stabilizing the [transition state]{underline=true}, a short-lived, high-energy intermediate before product forms
+- Enzymes lower the activation barrier by stabilizing the [transition state]{underline=true} relative to the reactants, lowering the activation free energy.
 
 @bottom-right
 

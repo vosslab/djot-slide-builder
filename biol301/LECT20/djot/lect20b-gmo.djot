@@ -100,30 +100,8 @@ color-theme: genetics
 ![Slide image 6](assets/lect20b-gmo/image_006.png)
 
 === layout: two-panels
-@replaceme
 
-# *Which of the following products are GMO?*
-
-@left
-
-- A. [Blood Oranges]{color=red}
-- B. [Canola Oil]{color=#B47804}
-- C. [Clementines]{color=orange}
-- D. [CalRose Sushi Rice]{color=#ACB20C}
-- E. [Low-Sodium Chesapeake Bay Oysters]{color=#1E6A39}
-
-@right
-
-- F. [Insulin]{color=#468A1A}
-- G. [Omega-3 Enriched Eggs]{color=#706E0C}
-- H. [Rainbow Papaya]{color=#BE480A}
-- I. [Seedless Watermelon]{color=#861141}
-- J. [Tofu]{color=#784B04}
-
-=== layout: two-panels
-@replaceme
-
-# *Which of the following products are GMO? Only 4 are GMO.*
+# *Which of these products are made using genetic engineering in the examples covered in this lecture?*
 
 @left
 
@@ -142,9 +120,28 @@ color-theme: genetics
 - J. [Tofu]{color=#784B04}
 
 === layout: two-panels
-@replaceme
 
-# *Only These are GMO!*
+# *Which of these products are made using genetic engineering in the examples covered in this lecture? Four are.*
+
+@left
+
+- A. [Blood Oranges]{color=red}
+- B. [Canola Oil]{color=#B47804}
+- C. [Clementines]{color=orange}
+- D. [CalRose Sushi Rice]{color=#ACB20C}
+- E. [Low-Sodium Chesapeake Bay Oysters]{color=#1E6A39}
+
+@right
+
+- F. [Insulin]{color=#468A1A}
+- G. [Omega-3 Enriched Eggs]{color=#706E0C}
+- H. [Rainbow Papaya]{color=#BE480A}
+- I. [Seedless Watermelon]{color=#861141}
+- J. [Tofu]{color=#784B04}
+
+=== layout: two-panels
+
+# *These Four Products Are Made Using Genetic Engineering in This Lecture’s Examples*
 
 @left
 
@@ -159,8 +156,8 @@ color-theme: genetics
 - [F. Insulin]{color=red}
 - [G. Omega-3 Enriched Eggs]{color=#CCCCCC}
 - [H. Rainbow Papaya]{color=red}
-- [J. Seedless Watermelon]{color=#CCCCCC}
-- [K. Tofu]{color=red}
+- [I. Seedless Watermelon]{color=#CCCCCC}
+- [J. Tofu]{color=red}
 
 === layout: one-panel
 

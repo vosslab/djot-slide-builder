@@ -111,7 +111,7 @@ report records source-slide mapping, original image slots, and review findings.
   `biochem/LECT03/djot/assets/lect03e-protein_4-fold/image_002.webp`. The delivered canvas is
   1800 × 1220 px to preserve the original scene framing without scaling or changing the
   transparent padding. The downloaded CIF and intermediate files belong in `_temp/`.
-- The [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) is an optional viewing aid for slide 27; the Djot slide does not embed it. Its 500 unique 640 × 640 frames at 25 fps show deposited 1OEL assembly 1 as two heptameric rings during a slow 20-second rigid viewpoint turn. It shows no conformational change, GroES, ATP, or folding cycle. Reproduce it from `~/nsh/protein-structure-animator`:
+- The [GroEL rotation aid](assets/lect03e-protein_4-fold/groel_rotation.animated.webp) is an optional viewing aid for slide 27; the Djot slide does not embed it. Its 500 unique 640 × 640 frames (40 ms each) show deposited 1OEL assembly 1 as two heptameric rings during a slow 20-second rigid viewpoint turn, preserving native coordinates. It shows no conformational change, GroES, ATP, or folding cycle. The course copy is 22,911,008 bytes (21.85 MiB), down from 76,006,976 bytes with lossy WebP encoding; the original PNG frames remain in the generator output. Reproduce it from `~/nsh/protein-structure-animator`:
 
   ```bash
   bash examples/download_inputs.sh
@@ -119,5 +119,5 @@ report records source-slide mapping, original image slots, and review findings.
     --illustrate ../RUST/goodsell-oxillustrate-rs/target/release/illustrate
   ```
 
-  The command writes frames and `output/biochem_groel/animation.webp`; copy that file to the asset path above.
+  The command writes PNG frames and `output/biochem_groel/animation.webp`; copy that file to the asset path above.
 - [Import report](assets/lect03e-protein_4-fold/import_report.json).

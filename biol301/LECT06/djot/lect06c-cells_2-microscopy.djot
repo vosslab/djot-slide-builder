@@ -399,18 +399,24 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 - [GOES THROUGH THE SAMPLE]{color=green}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Which Image is SEM?*
+# *Which Image Is SEM?*
 
-@body
+@left
 
 ![Slide image 23](assets/lect06c-cells_2-microscopy/image_023.png)
 
-- A.
+@right
 
-- B.
+Which image shows a scanning electron micrograph (SEM)?
+
+- A. Left
+- B. Right
+
+=> appear
+
+*Answer\: B.* The right image shows surface texture; the left image is a thin section.
 
 === layout: one-panel
 

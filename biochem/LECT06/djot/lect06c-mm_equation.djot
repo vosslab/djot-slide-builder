@@ -151,16 +151,29 @@ Unfortunately, things are not so simple...
   - enzyme concentration \[E\] is held constant
 - The [*initial velocity*]{color=red underline=true} is determined by measuring product formation as a function of time, and then determining the velocity soon after the reaction has started.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Graph \[S\], \[P\], \[E\]**~Total~**, \[E\]**~free~**, and \[ES\] as a function of time*
+# Sketch concentration versus time
 
-@body
+@left
+
+Sketch concentration over time for:
+
+- Substrate, \[S\]
+- Product, \[P\]
+- Free enzyme, \[E\]
+- Enzyme-substrate complex, \[ES\]
+- Total enzyme, \[E~T~\]
+
+@right
+
+=> appear
 
 ![Slide image 10](assets/lect06c-mm_equation/image_010.png)
 
-- ?
+@speaker-notes
+
+The plot shows substrate, product, free enzyme, and enzyme-substrate complex. Total enzyme stays constant because enzyme molecules shift between the free and substrate-bound forms: \[E~T~\] = \[E\] + \[ES\]. Invite students to add the constant total-enzyme line to the graph.
 
 === layout: one-panel
 
@@ -170,20 +183,25 @@ Unfortunately, things are not so simple...
 
 ![Slide image 10](assets/lect06c-mm_equation/image_010.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Measure the change in \[P\]*
 
-@body
+@left
 
 ![Slide image 10](assets/lect06c-mm_equation/image_010.png)
 
-- [10s]{color=#D4711A}
+@right
 
-- [80mmol]{color=#D4711A}
+If 80 mmol of product forms during the first 10 seconds, what is the average rate over this interval?
 
-- [V]{color=#D4711A}[~0~]{color=#D4711A}[=80mmol/10s = 8 mmol/s]{color=#D4711A}
+=> appear
+
+80 mmol ÷ 10 s = 8 mmol/s.
+
+@speaker-notes
+
+The amount is given separately from the unlabeled, illustrative concentration plot; use the supplied 80 mmol and 10 s to calculate the average rate.
 
 === layout: two-panels
 @replaceme

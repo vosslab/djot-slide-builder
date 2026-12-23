@@ -708,45 +708,36 @@ hidden: true
 - Contains the exceptionally rare &#969;-7 fatty acid
 
 === layout: two-panels
-@replaceme
 
 # *Challenge Question*
 
 @left
 
-- [Write the omega nomenclature of DHA.]{color=#A3238E}
-- DHA (docosahexaenoic acid) is an omega-3 fatty acid found in fish oil and is a primary structural component of the human brain, cerebral cortex, skin, and retina.
-- DHA has 22 carbons, C~21~H~31~CO~2~H and 6 double bounds, giving it the delta nomenclature of all cis &#916;^4,7,10,13,16,19^-hexaenoic acid.
-  - Giving it a numerical representation of 22\:6.
-  - It has a molecular weight of 328.49 Da and a melting point of &#8211;44&#176;C.
+- Find all methyl-end (ω) double-bond positions in DHA.
+- DHA has 22 carbons and 6 double bonds: 22:6, all-cis Δ4,7,10,13,16,19.
 
 @right
 
 ![Slide image 38](assets/lect10b-lipids_1-fatty_acids/image_038.png)
 
-=== layout: stacked-panels
-@replaceme
+@speaker-notes
+
+DHA formula: C~21~H~31~CO~2~H. Molecular weight: 328.49 Da; melting point: −44°C. DHA is a major structural component of the brain, cerebral cortex, skin, and retina.
+
+=== layout: two-panels
 
 # *Challenge Question*
 
-@top
+@left
 
-- [Write the omega nomenclature of DHA.]{color=#A3238E}
-  - [all cis &#969;]{color=orange}[^3,6,9,12,15,18^]{color=orange} [fatty acid]{color=orange}
+- The last double bond is at Δ19 in a 22-carbon chain.
+- Calculate the methyl-end position: 22 − 19 = 3.
+- The remaining positions are 3 + 3n: 3, 6, 9, 12, 15, 18.
+- Therefore, DHA is an ω-3 fatty acid.
 
-@bottom
+@right
 
 ![Slide image 39](assets/lect10b-lipids_1-fatty_acids/image_039.png)
-
-- [6]{color=orange}
-
-- [9]{color=orange}
-
-- [12]{color=orange}
-
-- [15]{color=orange}
-
-- [18]{color=orange}
 
 === layout: section
 @replaceme

@@ -82,7 +82,6 @@ color-theme: biochemistry
 ![Slide image 4](assets/lect06f-chymotrypsin-mini/image_004.jpg)
 
 === layout: stacked-panels
-@replaceme
 
 # *Which Peptide Bond will be Cut?*
 
@@ -90,19 +89,14 @@ color-theme: biochemistry
 
 ![Slide image 5](assets/lect06f-chymotrypsin-mini/image_005.png)
 
-- [A]{color=orange}
-
-- [B]{color=orange}
-
-- [C]{color=orange}
-
-- [C]{color=orange}
-
-- [D]{color=orange}
-
 @bottom
 
-- *Bonus*\: put the peptide sequence in the chat.
+- Label the four peptide bonds A–D from left to right. Which does chymotrypsin cut?
+- Bonus: Write the sequence in the chat.
+
+=> appear
+
+- A. Cut after tryptophan. The sequence is WAGER.
 
 === layout: one-panel
 
@@ -199,13 +193,9 @@ color-theme: biochemistry
 | *Covalent Bonding* | Forms a temporary covalent bond with substrate | Ser195 forms acyl-enzyme intermediate |
 
 === layout: section
-@replaceme
-
-# Can you remember the [Four (4) Active-Site Catalytic Strategies]{color=#BF0041}?
+# Can you remember the Four (4) Active-Site Catalytic Strategies?
 
 === layout: one-panel
-@replaceme
-
 # [*Four Active-Site Catalytic Strategies*]{color=#BF0041}
 
 @body

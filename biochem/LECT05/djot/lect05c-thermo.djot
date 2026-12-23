@@ -260,69 +260,46 @@ Native reconstruction needed: 17 positioned diagram labels.
 - Exergonic reaction
 
 === layout: one-panel
-@replaceme
 
-
-@body
-
-![Slide image 11](assets/lect05c-thermo/image_011.jpg)
-
-- *Energy*
-
-- *(a) Exergonic reaction\: energy released*
-
-- *Progress of the reaction*
-
-- *Free energy*
-
-- *Products*
-
-- *Amount of*
-- *energy*
-- *released*
-- *(&#8710;**_G_* *< 0)*
-
-- *Reactants*
-
-=== layout: one-panel
-@replaceme
-
+# What is the sign of ΔG?
 
 @body
 
-![Slide image 12](assets/lect05c-thermo/image_012.jpg)
+![Energy profile with reactants at higher free energy than products](assets/lect05c-thermo/exergonic.drawn.svg)
 
-- *Energy*
-
-- *(b) Endergonic reaction\: energy required*
-
-- *Progress of the reaction*
-
-- *Free energy*
-
-- *Products*
-
-- *Amount of*
-- *energy*
-- *required*
-- *(&#8710;**_G_* *> 0)*
-
-- *Reactants*
+=> appear
+- Exergonic: ΔG < 0. The products have lower free energy.
 
 === layout: one-panel
-@replaceme
+
+# What is the sign of ΔG?
+
+@body
+
+![Energy profile with reactants at lower free energy than products](assets/lect05c-thermo/endergonic.drawn.svg)
+
+=> appear
+- Endergonic: ΔG > 0. The products have higher free energy.
+
+=== layout: two-panels
 
 # *Will Reaction Occur Spontaneously?*
 
-@body
+@left
 
-![Slide image 13](assets/lect05c-thermo/image_013.png)
+![Free energy and reaction direction](assets/lect05c-thermo/image_013.png)
 
-- &#8710;G = &#8710;H &#8211; T\*&#8710;S
-- When\:
-  - &#8710;G is negative, forward reaction tends to occur
-  - &#8710;G is positive, back reaction tends to occur
-  - &#8710;G is zero, system is at equilibrium
+$$\Delta G = \Delta H - T\Delta S$$
+
+- ΔG < 0: the forward reaction is favored.
+- ΔG = 0: the system is at equilibrium.
+- ΔG > 0: the reverse reaction is favored.
+
+@right
+
+- ΔG describes reaction direction toward equilibrium.
+- Kinetics describes how fast equilibrium is approached.
+- Enzymes change reaction rate, not ΔG or the equilibrium position.
 
 === layout: one-panel
 
@@ -353,34 +330,29 @@ $$\Delta G^{\circ\prime} = -RT \ln K'_{\mathrm{eq}}$$
 - It [provides a standard reference point]{color=red}, allowing scientists to predict the direction and stability of a reaction.
 - &#916;G&#176;' allows scientists to [compare stabilities]{color=red} of different reactions.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Will Reaction Occur Spontaneously?*
 
-@body
+@left
 
-- What determines &#8710;_G?_
+![Free energy reaction quotient diagram](assets/lect05c-thermo/image_013.png)
 
-- &#8710;G&#176;&#8217; = biochemical standard free energy change,
-- R = gas constant,
-- T&#160;= temp in &#176;K (usually 298K)
-- \[A\] and \[B\] are conc. of substrates,
-- \[C\] and \[D\] are conc. of products
+$$Q = \frac{[C][D]}{[A][B]}$$
 
-![Slide image 14](assets/lect05c-thermo/image_013.png)
+If products accumulate, how does Q change?
 
-- \[C\] \[D\]
+@right
 
-- \[A\] \[B\]
+$$\Delta G = \Delta G^{\circ\prime} + RT \ln Q$$
 
-  - &#8710;_G_ = &#8710;_G&#176;&#8217;_ + R T  ln
+At equilibrium, Q = K'~eq~ and ΔG = 0:
 
-- \[C\] \[D\]
+$$0 = \Delta G^{\circ\prime} + RT \ln K'_{\mathrm{eq}}$$
 
-- \[A\] \[B\]
+@speaker-notes
 
-- _K'_*~eq~* =
+As product concentrations rise, the numerator of Q rises. Compare Q with K'~eq~ to decide which direction the net reaction proceeds.
 
 === layout: one-panel
 @replaceme

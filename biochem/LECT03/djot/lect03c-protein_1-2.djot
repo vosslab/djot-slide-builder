@@ -721,17 +721,22 @@ color-theme: biochemistry
 
 ![Slide image 51](assets/lect03c-protein_1-2/image_051.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Anti-parallel &#946;-sheet*
+# *Which way do the strands run?*
 
-@body
+@left
 
 ![Slide image 52](assets/lect03c-protein_1-2/image_052.png)
 
-- *(A) Parallel or (B) anti-parallel?*
+@right
 
+- A. Parallel
+- B. Antiparallel
+
+=> appear
+
+- B. The arrows point in opposite directions.
 === layout: one-panel
 
 # *Parallel &#946;-sheet*

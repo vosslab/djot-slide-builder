@@ -70,43 +70,42 @@ color-theme: genetics
 
 ![Slide image 2](assets/lect11b-enzymes/image_002.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
-# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
 
-@body
+@top-left
 
 ![Slide image 3](assets/lect11b-enzymes/image_003.png)
 
+@top-right
+
 ![Slide image 4](assets/lect11b-enzymes/image_004.png)
+
+@bottom
+
+Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 - A. Yes
 - B. No
 - C. Only on Tuesday
 
-- C~4~H~10~
+=== layout: two-over-one-panels
 
-- C~4~H~10~
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
 
-=== layout: one-panel
-@replaceme
-
-# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
-
-@body
+@top-left
 
 ![Slide image 4](assets/lect11b-enzymes/image_003.png)
 
+@top-right
+
 ![Slide image 4](assets/lect11b-enzymes/image_004.png)
 
-- [A. Yes]{color=red}
-- B. No
-- C. Only on Tuesday
+@bottom
 
-- C~4~H~10~
-
-- C~4~H~10~
+- [A. Yes]{color=red} Both have the formula C~4~H~10~.
+- The carbon atoms are connected differently. A bond must break and a new one must form.
 
 === layout: one-panel
 @replaceme
@@ -982,106 +981,47 @@ You have discovered an enzyme that can catalyze two different chemical reactions
 ![Slide image 43](assets/lect11b-enzymes/image_043.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *Feedback Inhibition*
 
 @body
 
-- The goal of this hypothetical metabolic pathway is to produce chemical D from A.
-
-- [Enzyme regulation by negative feedback inhibition is similar to the thermostat example. As an enzyme's product accumulates, it turns off the enzyme just as heat causes a thermostat to turn off the production of heat.]{color=#000099}
-
-- B and C are intermediates.
-
-- The next several slides will show how feedback inhibition regulates the amount of D produced.
-
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
+- Like a thermostat, feedback inhibition responds to an accumulating product: D inhibits enzyme 1, which catalyzes A &#8594; B.
+- As D rises, what do you predict will happen to production of intermediates B and C?
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
 
 - Enzyme 1 is structured in a way that causes it to interact with D. When the amount of D increases, the enzyme stops functioning.
 
-- C and D will decrease because
-- &#8226; B is needed to produce C and
-- &#8226; C is needed to produce D.
-
-- The amount of B in the cell will decrease if enzyme 1 is inhibited.
+- Inhibition of enzyme 1 reduces production of B. As existing B and C are consumed to make downstream products, production of C and D also falls.
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-- When the amount of D drops, enzyme 1 will no longer be inhibited by it.
+- A &#8594; B &#8594; C &#8594; D
+- D inhibits enzyme 1, which converts A to B. What happens to this pathway as the cell uses up D?
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
-
-- B, C, and D can now be synthesized.
+=> appear
+- Enzyme 1 becomes active again. Production of B resumes, supplying the later steps that make C and D.
 
 === layout: one-panel
-@replaceme
 
 # *Feedback Inhibition*
 
 @body
 
-- enzyme 1
-
-- enzyme 2
-
-- enzyme 3
-
-- A
-
-- B
-
-- C
-
-- D
+- A &#8594; B &#8594; C &#8594; D
+- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
 
 - As D begins to increase, it inhibits enzyme 1 again and the cycle repeats itself.
 

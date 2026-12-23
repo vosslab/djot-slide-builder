@@ -666,14 +666,15 @@ Which of the following types of reactions would decrease the entropy within a ce
 
 # ATP Energy
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *What type of Macromolecule is this?*
+# *Which polymer can use this building block?*
 
-@body
+@left
 
 ![Slide image 24](assets/lect10b-energy/image_024.png)
+
+@right
 
 - A. Nucleic Acid
 - B. Protein
@@ -681,20 +682,18 @@ Which of the following types of reactions would decrease the entropy within a ce
 - D. Lipid
 - E. None
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Nucleic Acid\: ATP*
+# *ATP is a building block of RNA*
 
-@body
+@left
 
 ![Slide image 24](assets/lect10b-energy/image_024.png)
 
-- *Phosphate groups*
+@right
 
-- *Ribose*
-
-- *Adenine*
+- A. Nucleic acids
+- ATP is a ribonucleotide with adenine, ribose and three phosphates.
 
 === layout: one-panel
 @replaceme

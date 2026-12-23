@@ -157,30 +157,25 @@ $$K_M=\frac{k_{-1}+k_2}{k_1}$$
 - [K]{color=#333399}[~M~]{color=#333399} [is the point where V]{color=#333399}[~0~]{color=#333399} [= V]{color=#333399}[~max~]{color=#333399}[/2]{color=#333399}
 
 === layout: two-panels
-@replaceme
-
 
 @left
 
-- For an [*efficiently*]{color=#BF0041} fast enzyme is it better to have\:
+- At equal k~cat~ and enzyme concentration, which has the higher initial rate at the same low substrate concentration?
   - A. Larger K~M~
   - B. Smaller K~M~
-  - C. Who cares
-  - D. &#129322;
+  - C. Both have the same rate
+  - D. Not enough information
 
 @right
 
 ![Slide image 5](assets/lect06b-mm_kinetics/image_005.jpg)
 
 === layout: two-panels
-@replaceme
-
 
 @left
 
-- For an efficiently fast enzyme is it better to have\:
-  - A. Larger K~M~
-  - [B. Smaller K]{color=red}[~M~]{color=red}
+- [Answer\: B. Smaller K]{color=red}[~M~]{color=red}
+- Both enzymes have the same V~max~. At low substrate concentration, the enzyme with lower K~M~ runs faster.
 
 @right
 

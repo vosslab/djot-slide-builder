@@ -1,3 +1,5 @@
+color-theme: biochemistry
+
 === layout: one-panel
 
 # *Lecture 5B*
@@ -40,43 +42,42 @@ $$A + B \rightarrow C + D$$
 - Chemical reactions must be distinguished from physical changes.
   - When a physical change occurs, the physical properties of a substance will change (ice &#8594; water), but [its chemical identity will remain the same.]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
-# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
 
-@body
+@top-left
 
 ![Slide image 1](assets/lect05b-enzymes/image_001.png)
 
+@top-right
+
 ![Slide image 2](assets/lect05b-enzymes/image_002.png)
+
+@bottom
+
+Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 - A. Yes
 - B. No
 - C. Only on Thursday
 
-- C~4~H~10~
+=== layout: two-over-one-panels
 
-- C~4~H~10~
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
 
-=== layout: one-panel
-@replaceme
-
-# *Is this a chemical reaction? it&#8217;s the same chemical formula before and after*
-
-@body
+@top-left
 
 ![Slide image 2](assets/lect05b-enzymes/image_001.png)
 
+@top-right
+
 ![Slide image 2](assets/lect05b-enzymes/image_002.png)
 
-- [A. Yes]{color=red}
-- B. No
-- C. Only on Tuesday
+@bottom
 
-- C~4~H~10~
-
-- C~4~H~10~
+- [A. Yes]{color=red} Both have the formula C~4~H~10~.
+- The carbon atoms are connected differently. A bond must break and a new one must form.
 
 === layout: one-panel
 
@@ -731,7 +732,7 @@ The original figure labels the species glycine, pyruvate, formate, and alanine. 
 - [Reagent]{underline=true} &#8211; a molecule that goes through a chemical reaction
 - [Reactant]{underline=true} &#8211; a molecule that is consumed by a chemical reaction
 - [Product]{underline=true} &#8211; something manufactured by an enzyme from its substrate
-- [Transition state]{underline=true} &#8211; intermediate, short-lived, high energy state of the substrate before forming the product
+- [Transition state]{underline=true} &#8211; the configuration at the top of a reaction barrier
 - A [catalyst]{underline=true} is a chemical agent that speeds up a reaction without being consumed by the reaction
 
 === layout: one-panel

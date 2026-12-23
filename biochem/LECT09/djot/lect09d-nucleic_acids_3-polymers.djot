@@ -243,20 +243,27 @@ color-theme: biochemistry
 
 ![Slide image 23](assets/lect09d-nucleic_acids_3-polymers/image_023.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
 # *Melting Temp*
 
-@body
+@top-left
 
 ![Slide image 23](assets/lect09d-nucleic_acids_3-polymers/image_012.jpg)
 
+@top-right
+
 ![Slide image 24](assets/lect09d-nucleic_acids_3-polymers/image_024.png)
 
-- Which line corresponds to mostly G-C sequence
-- A. cyan/blue, \~83&#176;C
-- B. magenta/red, \~85C
+@bottom
+
+- Same length and salt conditions. Which duplex has more G-C pairs?
+- A. Blue, about 83&#176;C
+- B. Red, about 85&#176;C
+
+=> appear
+
+- B. More G-C pairs usually raise the melting temperature.
 
 === layout: two-panels
 
@@ -568,55 +575,50 @@ Which of the following most accurately describes the charge state of DNA under p
   - as they would be in B-form DNA double helix
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 53](assets/lect09d-nucleic_acids_3-polymers/image_053.png)
+![Adenine-thymine base pair with its two hydrogen bonds, viewed from the major and minor groove sides.](assets/lect09d-nucleic_acids_3-polymers/image_053.png)
 
-- Where is the major groove? A. top B. bottom
+Where is the major groove in this picture: top or bottom?
+
+=> appear
+
+The major groove is at the top; the minor groove is at the bottom.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 54](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
+![Adenine-thymine base pair with its two hydrogen bonds, viewed from the major and minor groove sides.](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
 
-- [Major Groove]{color=red}
-
-- [Minor Groove]{color=red}
-
-- Circle any hydrogen bond donors (3)
-- Put a square around any
-- hydrogen bond acceptors (5)
+- Top: major groove. Bottom: minor groove.
+- On your A–T drawing, circle three donor hydrogens and box five hydrogen-bond acceptor atoms.
+- Compare your markings with a partner or check each base on your own.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 54](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
+![Adenine-thymine base pair with its two hydrogen bonds, viewed from the major and minor groove sides.](assets/lect09d-nucleic_acids_3-polymers/image_054.png)
 
-- [Major Groove]{color=red}
-
-- [Minor Groove]{color=red}
+=> appear
+- Circle both H atoms on adenine’s NH~2~ and the H on thymine’s ring NH.
+- Box adenine’s three ring N atoms without a sugar bond and both thymine carbonyl O atoms.
 
 === layout: one-panel
-@replaceme
 
 # *G-C Version*
 
 @body
 
-![Slide image 55](assets/lect09d-nucleic_acids_3-polymers/image_055.png)
+![Guanine-cytosine base pair with its three hydrogen bonds, viewed from the major and minor groove sides.](assets/lect09d-nucleic_acids_3-polymers/image_055.png)
 
-- [Major Groove]{color=red}
+Trace the three hydrogen bonds between guanine and cytosine. Which groove is at the top of the picture, and which is at the bottom?
 
-- [Minor Groove]{color=red}
+=> appear
+
+The major groove is at the top of the picture; the minor groove is at the bottom.
 
 === layout: one-panel
 

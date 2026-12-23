@@ -783,18 +783,19 @@ Native reconstruction needed: 26 positioned diagram labels.
 => appear
 - [Answer\: B, C, and D]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Of the following, which pertain to*  [*DNA Replication,*]{color=red} [*mRNA Transcription,*]{color=blue} *or* [*Protein Translation*]{color=#009933}*?*
+# Sort: DNA Replication (R), mRNA Transcription (T), Protein Translation (L)
 
-@body
+@left
 
 - 1 origin
 - 2 stop codon
-- 3 -35 and -10
+- 3 bacterial -35 and -10 promoter elements
 - 4 P site
-- 5 synthetase
+- 5 aminoacyl-tRNA synthetase
+
+@right
 
 - 6 anticodon
 - 7 initiation factors
@@ -802,66 +803,73 @@ Native reconstruction needed: 26 positioned diagram labels.
 - 9 ribosome
 - 10 Okazaki fragments
 
-=== layout: one-panel
-@replaceme
 
-# *Of the following, which pertain to*  [*DNA Replication,*]{color=red} [*mRNA Transcription,*]{color=blue} *or* [*Protein Translation*]{color=#009933}*?*
-
-@body
-
-- [1 origin]{color=red}
-- [2 stop codon]{color=#007826}
-- [3 -35 and -10]{color=blue}
-- [4 P site]{color=#007826}
-- [5 synthetase]{color=#007826}
-
-- [6 anticodon]{color=#007826}
-- [7 initiation factors]{color=#007826}
-- [8 terminator]{color=blue}
-- [9 ribosome]{color=green}
-- [10 Okazaki fragments]{color=red}
 
 === layout: two-panels
-@replaceme
 
-# *Of the following, which pertain to* [*RNA Transcription*]{color=#006699}*,* [*RNA Processing*]{color=orange}*,*  [*Protein Translation*]{color=#007826}*?*
+# Sort: R = DNA Replication, T = mRNA Transcription, L = Protein Translation
+
+@left
+
+- [1 R]{color=red} origin
+- [2 L]{color=#007826} stop codon
+- [3 T]{color=blue} bacterial -35 and -10 promoter elements
+- [4 L]{color=#007826} P site
+- [5 L]{color=#007826} aminoacyl-tRNA synthetase
+
+@right
+
+- [6 L]{color=#007826} anticodon
+- [7 L]{color=#007826} translation initiation factors
+- [8 T]{color=blue} terminator
+- [9 L]{color=green} ribosome
+- [10 R]{color=red} Okazaki fragments
+
+
+
+=== layout: two-panels
+
+# Sort: RNA Transcription (T), RNA Processing (P), Protein Translation (L)
 
 @left
 
 - 1 `TATA` box
 - 2 RNA polymerase
-- 3 5&prime;-cap
+- 3 5&prime; cap
 - 4 start codon
 - 5 poly-A tail
 
 @right
 
 - 6 intron
-- 7 large subunit
+- 7 ribosome large subunit
 - 8 release factor
-- 9 Shine-Delgarno
+- 9 Shine-Dalgarno sequence
 - 10 spliceosome
 
-=== layout: two-panels
-@replaceme
 
-# *Of the following, which pertain to* [*RNA Transcription*]{color=#006699}*,* [*RNA Processing*]{color=orange}*,*  [*Protein Translation*]{color=#007826}*?*
+
+=== layout: two-panels
+
+# Sort: T = RNA Transcription, P = RNA Processing, L = Protein Translation
 
 @left
 
-- [1 `TATA` box]{color=#006699}
-- [2 RNA polymerase]{color=blue}
-- [3 5&prime;-cap]{color=orange}
-- [4 start codon]{color=#007826}
-- [5 poly-A tail]{color=orange}
+- [1 T]{color=#006699} `TATA` box
+- [2 T]{color=blue} RNA polymerase
+- [3 P]{color=orange} 5&prime; cap
+- [4 L]{color=#007826} start codon
+- [5 P]{color=orange} poly-A tail
 
 @right
 
-- [6 intron]{color=orange}
-- [7 large subunit]{color=#007826}
-- [8 release factor]{color=#007826}
-- [9 Shine-Delgarno]{color=#007826}
-- [10 spliceosome]{color=orange}
+- [6 P]{color=orange} intron
+- [7 L]{color=#007826} ribosome large subunit
+- [8 L]{color=#007826} release factor
+- [9 L]{color=#007826} Shine-Dalgarno sequence
+- [10 P]{color=orange} spliceosome
+
+
 
 === layout: one-panel
 
