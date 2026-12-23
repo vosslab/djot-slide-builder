@@ -25,9 +25,10 @@ art and review questions remain in place.
 
 ## `lect07xe-ligand_binding.djot`
 
-[Import report](assets/lect07xe-ligand_binding/import_report.json): 28 slides, no hidden slides. No image slots changed. `image_001.jpg` and
-its quantitative ligand-binding plot remain linked; affinity equations, plots, and drug examples are
-retained as the deck's evidence and applications.
+[Import report](assets/lect07xe-ligand_binding/import_report.json): 28 slides, no hidden slides.
+`image_001.jpg` and its quantitative ligand-binding plot remain linked; affinity equations, plots,
+and drug examples are retained as the deck's evidence and applications. Slide 23's reaction image
+replacement is documented below.
 
 ## Recipes
 
@@ -42,3 +43,10 @@ out="$PWD/_temp/allostery"
 out="$PWD/_temp/modification"
 (cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.modification.build --output-dir "$out")
 ```
+
+## `lect07xe-ligand_binding.djot`
+
+Deck slide 23 replaces `image_019.png` with the shared `image_019.drawn.svg`
+Michaelis–Menten rate scheme (`E + S ⇌ ES ⇌ E + P`). Both reversible arrow pairs
+are drawn; k₋₂ is omitted from the labels. Slides 20–21 retain their original
+equation artwork as separate examples. See the [reaction placement map](../../../output/biochem_reactions.tsv).

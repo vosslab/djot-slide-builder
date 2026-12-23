@@ -22,8 +22,13 @@ in native Djot text boxes. Do not convert a complete slide into a bitmap to pres
 - Use simple shapes and paths. Add a text outline only when it improves readability.
 - Keep leaders and arrows as vector paths. Use stable group and element IDs where useful.
 - Use static, self-contained content; external resources, scripts, and foreign objects are rejected.
-- The ODP contains the original SVG bytes with `image/svg+xml` MIME type. Sizing reads the SVG
-  viewport directly; there is no PNG conversion step. LibreOffice produces the PDF.
+- Keep original SVG files in the deck assets. For a source SVG at least 128 KiB, or at least
+  12 KiB when it uses linear or radial gradients, ODP export embeds a generated transparent WebP
+  at quality 90 and targets a 1600-pixel long edge, subject to rounding. This supports the goal of
+  keeping generated PDFs under 1 MiB. The source SVG remains intact. Generated math SVGs follow
+  their normal export path.
+- SVG sizing reads the viewport directly. LibreOffice produces the PDF with image resolution
+  reduced to 80 dpi. The pypdf bookmark pass merges duplicate PDF objects.
 
 An embedded bitmap retains its original resolution; wrapping it in SVG does not add detail.
 

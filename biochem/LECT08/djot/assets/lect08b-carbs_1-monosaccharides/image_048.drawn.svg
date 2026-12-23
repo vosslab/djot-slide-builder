@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 83 548 345">
+  <g fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 205 L300 130 L440 205"/>
+    <circle cx="300" cy="130" r="18" stroke="none" fill="white"/><text x="300" y="143" text-anchor="middle" font-family="Arial" font-size="36" fill="black" stroke="none">O</text>
+    <path d="M160 205 L222 300 L238 300 Z" fill="#000" stroke="none"/>
+    <path d="M440 205 L362 300 L378 300 Z" fill="#000" stroke="none"/>
+    <path d="M230 300 L370 300" stroke-width="14"/>
+    <path d="M160 205 L160 155 M440 205 L440 155 M160 205 L160 258 M440 205 L440 258 M230 300 L230 250 M230 300 L230 354 M370 300 L370 250 M370 300 L370 354"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="33" fill="#000">
+    <text x="147" y="144">H</text><text x="427" y="144">H</text>
+    <text x="172" text-anchor="end" y="288">HOH₂C</text><text x="427" y="288">OH</text>
+    <text x="217" y="232">OH</text><text x="357" y="232">H</text>
+    <text x="217" y="394">H</text><text x="357" y="394">OH</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="23" fill="#000" text-anchor="middle">
+    <text x="463" y="213">1</text><text x="394" y="331">2</text><text x="253" y="331">3</text>
+    <text x="132" y="213">4</text><text x="150" y="320">5</text>
+  </g>
+</svg>

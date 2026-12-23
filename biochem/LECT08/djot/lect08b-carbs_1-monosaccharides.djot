@@ -200,7 +200,7 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
+![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
@@ -240,7 +240,7 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
+![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
@@ -280,7 +280,7 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.png)
+![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
@@ -297,7 +297,6 @@ color-theme: biochemistry
 *D*
 
 === layout: two-panels
-@replaceme
 
 # *Fischer Projection*
 
@@ -305,7 +304,7 @@ color-theme: biochemistry
 
 ![Slide image 9](assets/lect08b-carbs_1-monosaccharides/image_009.png)
 
-![Slide image 10](assets/lect08b-carbs_1-monosaccharides/image_010.png)
+![Slide image 10](assets/lect08b-carbs_1-monosaccharides/image_010.drawn.svg)
 
 @right
 
@@ -377,7 +376,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 16](assets/lect08b-carbs_1-monosaccharides/image_016.png)
+![Slide image 16](assets/lect08b-carbs_1-monosaccharides/image_016.drawn.svg)
 
 - There are only three possible trioses
 
@@ -420,93 +419,65 @@ color-theme: biochemistry
 
 # Aldoses and Ketoses
 
-=== layout: stacked-panels
+=== layout: two-panels
 
 # *Carbohydrate Structure*
 
-@top
+@left
 
-![Slide image 18](assets/lect08b-carbs_1-monosaccharides/image_018.png)
+![Slide image 18](assets/lect08b-carbs_1-monosaccharides/image_018.drawn.svg)
 
-@bottom
+@right
 
 ![Slide image 19](assets/lect08b-carbs_1-monosaccharides/image_019.jpg)
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 20](assets/lect08b-carbs_1-monosaccharides/image_020.jpg)
+![Slide image 20](assets/lect08b-carbs_1-monosaccharides/image_020.drawn.svg)
 
-- *Dihydroxyacetone*
-
-- *Ribulose*
-
-- *Fructose*
-
-- *Glyceraldehyde*
-
-- *Ribose*
-
-- *Glucose*
-
-- *Galactose*
-
-- *Hexoses (C**~6~**H**~12~**O**~6~**)*
-
-- *Pentoses (C**~5~**H**~10~**O**~5~**)*
-
-- *Trioses (C**~3~**H**~6~**O**~3~**)*
-
-- *Ketoses*
-
-- *Aldoses*
-
-=== layout: one-panel
-@replaceme
+=== layout: two-over-one-panels
 
 # [*Aldoses*]{color=red} *and* [*Ketoses*]{color=#800080}
 
-@body
+@top-left
 
-![Slide image 21](assets/lect08b-carbs_1-monosaccharides/image_021.png)
+![Slide image 21](assets/lect08b-carbs_1-monosaccharides/image_021.drawn.svg)
 
-![Slide image 22](assets/lect08b-carbs_1-monosaccharides/image_022.png)
+D-Xyl[ose]{color=red}
 
-- An alternative nomenclature uses the suffix
-  - '-[ose]{color=red}' for [aldoses]{color=red}
-  - '-[ulose]{color=#800080}' for [ketoses]{color=#800080}
-- For example\:
-  - D-Xyl[ose]{color=red} = [aldose]{color=red}
-  - D-Xyl[ulose]{color=#800080} = [ketose]{color=#800080}
+@top-right
 
-- D-Xyl[ose]{color=red}
+![Slide image 22](assets/lect08b-carbs_1-monosaccharides/image_022.drawn.svg)
 
-- D-Xyl[ulose]{color=#800080}
+D-Xyl[ulose]{color=#800080}
+
+@bottom
+
+- An [aldose]{color=red} can use the suffix [-ose]{color=red}, as in D-xylose.
+- The corresponding [ketose]{color=#800080} uses [-ulose]{color=#800080}, as in D-xylulose.
 
 === layout: two-panels
-@replaceme
 
-# *3+ Ketoses*
+# 3+ Ketoses
 
 @left
 
-- Most ketoses found in nature have the carbonyl in position 2;
-  - when that is not the case, one uses a numeric prefix to indicate the carbonyl's position
-- Thus for example,
-  - aldopentose means H(C=O)(CHOH)~5~H
+- Most natural ketoses have a carbonyl at C2.
+- A number marks a different position.
+- Examples:
+  - aldopentose means H(C=O)(CHOH)~4~H
   - ketopentose means H(CHOH)(C=O)(CHOH)~3~H
   - 3-ketopentose means H(CHOH)~2~(C=O)(CHOH)~2~H
 
 @right
 
-![Slide image 23](assets/lect08b-carbs_1-monosaccharides/image_023.png)
+![Slide image 23](assets/lect08b-carbs_1-monosaccharides/image_023.drawn.svg)
 
-![Slide image 24](assets/lect08b-carbs_1-monosaccharides/image_024.png)
+![Slide image 24](assets/lect08b-carbs_1-monosaccharides/image_024.drawn.svg)
 
-![Slide image 25](assets/lect08b-carbs_1-monosaccharides/image_025.png)
+![Slide image 25](assets/lect08b-carbs_1-monosaccharides/image_025.drawn.svg)
 
 === layout: one-panel
 
@@ -514,137 +485,145 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 26](assets/lect08b-carbs_1-monosaccharides/image_026.png)
+![Slide image 26](assets/lect08b-carbs_1-monosaccharides/image_026.drawn.svg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Haworth\: Aldose vs. Ketose*
 
-@body
+@left
 
 ![Slide image 27](assets/lect08b-carbs_1-monosaccharides/image_027.png)
 
+- [aldose]{color=green}
+- [only -OH on anomeric carbon]{color=green}
+
+@right
+
 ![Slide image 28](assets/lect08b-carbs_1-monosaccharides/image_028.png)
 
-- [only]{color=green}
-- [-OH on]{color=green}
-- [anomeric]{color=green}
-- [carbon]{color=green}
-
-- [extra]{color=red}
-- [CH]{color=red}[~2~]{color=red}[OH off]{color=red}
-- [anomeric]{color=red}
-- [carbon]{color=red}
-
 - [ketose]{color=red}
+- [extra CH~2~OH off anomeric carbon]{color=red}
 
-- [aldose]{color=green}
-
-=== layout: one-panel
-@replaceme
-
-# *Haworth\: Which ones are Ketoses?*
-
-@body
-
-![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.png)
-
-![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.png)
-
-![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.png)
-
-![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032.png)
-
-![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033.png)
-
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.png)
-
-- A
-
-- B
-
-- C
-
-- D
-
-- E
-
-- F
-
-=== layout: one-panel
-@replaceme
+=== layout: six-panels
 
 # *Haworth\: Aldose vs. Ketose Which are ketoses?*
 
-@body
+@top-left
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_029.png)
+![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_030.png)
+A
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_031.png)
+@top-center
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_032.png)
+![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_033.png)
+B
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.png)
+@top-right
 
-- A
+![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
-- B
+C
 
-- C
+@bottom-left
 
-- D
+![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
 
-- E
+D
 
-- F
+@bottom-center
 
-=== layout: one-panel
-@replaceme
+![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
+
+E
+
+@bottom-right
+
+![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+
+F
+
+=== layout: six-panels
+
+# *Haworth\: Which ones are Ketoses?*
+
+@top-left
+
+![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029_hint.drawn.svg)
+
+A
+
+@top-center
+
+![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030_hint.drawn.svg)
+
+B
+
+@top-right
+
+![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031_hint.drawn.svg)
+
+C
+
+@bottom-left
+
+![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032_hint.drawn.svg)
+
+D
+
+@bottom-center
+
+![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033_hint.drawn.svg)
+
+E
+
+@bottom-right
+
+![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034_hint.drawn.svg)
+
+F
+
+=== layout: six-panels
 
 # *Haworth\: Aldose vs. Ketose*
 
-@body
+@top-left
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_029.png)
+![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_030.png)
+[A. Aldose]{color=green}
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_031.png)
+@top-center
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_032.png)
+![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_033.png)
+[B. Ketose]{color=red}
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.png)
+@top-right
 
-- A
+![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
-- B
+[C. Ketose]{color=red}
 
-- C
+@bottom-left
 
-- D
+![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
 
-- E
+[D. Aldose]{color=green}
 
-- F
+@bottom-center
 
-- [ketose]{color=red}
+![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
 
-- [ketose]{color=red}
+[E. Ketose]{color=red}
 
-- [ketose]{color=red}
+@bottom-right
 
-- [aldose]{color=green}
+![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
 
-- [aldose]{color=green}
-
-- [aldose]{color=green}
+[F. Aldose]{color=green}
 
 === layout: one-panel
 
@@ -663,90 +642,89 @@ color-theme: biochemistry
 
 # Stereoisomers of Monosaccharides D or L configuration
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Stereoisomers of Sugars*
+# Stereoisomers of Sugars
 
-@body
+@left
 
-![Slide image 35](assets/lect08b-carbs_1-monosaccharides/image_035.png)
+![Slide image 35](assets/lect08b-carbs_1-monosaccharides/image_035.drawn.svg)
 
-- The [D and L configuration]{color=red} refer to the absolute configuration of the asymmetric carbon
-  - next-to-last carbon or penultimate carbon that is farthest from the aldehyde or keto group
+@right
 
-=== layout: one-panel
-@replaceme
+- The [D or L designation]{color=red} depends on the chiral carbon farthest from the carbonyl group.
+- In these sugars, it is the next-to-last carbon.
+=== layout: two-panels
 
-# *Enantiomers of Glucose*
+# Enantiomers of Glucose
 
-@body
+@left
 
-![Slide image 36](assets/lect08b-carbs_1-monosaccharides/image_036.png)
+![Slide image 36](assets/lect08b-carbs_1-monosaccharides/image_036.drawn.svg)
 
-- The [D and L configuration]{color=red} refer to the absolute configuration of the asymmetric carbon
-  - next-to-last carbon or penultimate carbon that is farthest from the aldehyde or keto group
+@right
 
-=== layout: one-panel
-@replaceme
-
-# *Enantiomers of Glucose*
-
-@body
-
-![Slide image 37](assets/lect08b-carbs_1-monosaccharides/image_037.png)
-
-![Slide image 38](assets/lect08b-carbs_1-monosaccharides/image_038.png)
-
-![Slide image 39](assets/lect08b-carbs_1-monosaccharides/image_039.png)
-
-- *D-glucose*
-
-- *L-glucose*
-
-- *L-idose*
-
-- *D-idose*
-
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.png)
-
-=== layout: one-panel
-@replaceme
+- The [D or L designation]{color=red} depends on the chiral carbon farthest from the carbonyl group.
+- In these sugars, it is the next-to-last carbon.
+=== layout: four-panels
 
 # *Enantiomers of Glucose*
 
-@body
+@top-left
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_037.png)
+![Slide image 37](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_038.png)
+*D-glucose*
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_039.png)
+@top-right
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.png)
+![Slide image 38](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
 
-- [mirror]{color=#182F7C}
-- [plane]{color=#182F7C}
+*L-glucose*
 
-- [flip]{color=#F04E4D}
-- [only]{color=#F04E4D}
-- [the]{color=#F04E4D}
-- [chiral]{color=#F04E4D}
-- [carbon]{color=#F04E4D}
+@bottom-left
 
-- [flip]{color=#F04E4D}
-- [only]{color=#F04E4D}
-- [the]{color=#F04E4D}
-- [chiral]{color=#F04E4D}
-- [carbon]{color=#F04E4D}
+![Slide image 39](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
 
-- *D-glucose*
+*L-idose*
 
-- *L-glucose*
+@bottom-right
 
-- *L-idose*
+![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
 
-- *D-idose*
+*D-idose*
+
+=== layout: four-panels
+
+# *Enantiomers of Glucose*
+
+@top-left
+
+![Slide image 37](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
+
+*D-glucose*
+
+@top-right
+
+![Slide image 38](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
+
+*L-glucose*
+
+@bottom-left
+
+![Slide image 39](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
+
+*L-idose*
+
+@bottom-right
+
+![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
+
+*D-idose*
+
+@citation
+
+Mirror pairs run across each row. Only the lowest chiral center changes down each column.
 
 === layout: one-panel
 
@@ -773,20 +751,16 @@ color-theme: biochemistry
 - [*_1_*]{color=red}[*_^st^_*]{color=red} [*_chiral center_*]{color=red}
 - [*_assigns D- or L-_*]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-
-@body
+@left
 
 ![Slide image 43](assets/lect08b-carbs_1-monosaccharides/image_043.jpg)
 
-- [*_2_*]{color=red}[*_^nd^_*]{color=red} [*_chiral center_*]{color=red}
-- [*_changes name_*]{color=red}
+@right
 
-- [*_1_*]{color=#D62E4E}[*_^st^_*]{color=#D62E4E} [*_chiral center_*]{color=#D62E4E}
-- [*_assigns D- or L-_*]{color=#D62E4E}
-
+- [At C3, the OH position distinguishes ribulose from xylulose.]{color=red}
+- [At C4, it determines D or L.]{color=#D62E4E}
 === layout: one-panel
 
 
@@ -795,19 +769,16 @@ color-theme: biochemistry
 ![Slide image 44](assets/lect08b-carbs_1-monosaccharides/image_044.jpg)
 
 === layout: one-panel
-@replaceme
 
-# *Some Common Monosaccharides*
+# Some Common Monosaccharides
 
 @body
 
-![Slide image 45](assets/lect08b-carbs_1-monosaccharides/image_045.png)
+![Slide image 45](assets/lect08b-carbs_1-monosaccharides/image_045.drawn.svg)
 
-- ketohexose
-
-- aldohexose
-
-- aldopentose
+- D-fructose (ketohexose)
+- D-glucose (aldohexose)
+- D-ribose (aldopentose)
 
 === layout: two-panels
 
@@ -815,97 +786,109 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_046.png)
+![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_046.drawn.svg)
 
 @right
 
-- On a Fischer projection, the penultimate (next-to-last) carbon of D sugars are depicted with hydrogen on the left and hydroxyl on the right.
-- L sugars will be shown with the hydrogen on the right and the hydroxyl on the left.
+- Look at the next-to-last carbon in each Fischer projection.
+- In D sugars, the OH is on the right.
+- In L sugars, the OH is on the left.
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Haworth\: D- vs. L-*
 
-@body
+@left
 
-![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_029.png)
+![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-- [L-sugar]{color=#EA7500}
+[D-sugar has the 6-carbon above the ring]{color=blue}
 
-- [D-sugar]{color=blue}
+@right
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.png)
+![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
-- [L-sugar has the]{color=#EA7500}
-- [6-carbon below]{color=#EA7500}
-- [the ring]{color=#EA7500}
+[L-sugar has the 6-carbon below the ring]{color=#EA7500}
 
-- [D-sugar has the]{color=blue}
-- [6-carbon above]{color=blue}
-- [the ring]{color=blue}
-
-=== layout: one-panel
-@replaceme
+=== layout: six-panels
 
 # *Haworth\: Which ones are in the L configuration (carbon below the ring)?*
 
-@body
+@top-left
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_029.png)
+![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_030.png)
+A
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_031.png)
+@top-center
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.png)
+![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.png)
+B
 
-- A
+@top-right
 
-- B
+![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
-- C
+C
 
-- D
+@bottom-left
 
-- E
+![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
-- F
+D
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_034.png)
+@bottom-center
 
-=== layout: one-panel
-@replaceme
+![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
+
+E
+
+@bottom-right
+
+![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+
+F
+
+=== layout: six-panels
 
 # *Haworth\: D- vs. L-*
 
-@body
+@top-left
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_029.png)
+![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_030.png)
+[A. D-sugar]{color=blue}
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_031.png)
+@top-center
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_047.png)
+![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.png)
+[B. D-sugar]{color=blue}
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_034.png)
+@top-right
 
-- [D-sugar]{color=blue}
+![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
-- [D-sugar]{color=blue}
+[C. D-sugar]{color=blue}
 
-- [D-sugar]{color=blue}
+@bottom-left
 
-- [D-sugar]{color=blue}
+![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
-- [L-sugar]{color=#EA7500}
+[D. L-sugar]{color=#EA7500}
 
-- [L-sugar]{color=#EA7500}
+@bottom-center
+
+![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
+
+[E. L-sugar]{color=#EA7500}
+
+@bottom-right
+
+![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+
+[F. D-sugar]{color=blue}
 
 === layout: one-panel
 @replaceme
@@ -960,20 +943,27 @@ color-theme: biochemistry
 
 === layout: stacked-panels
 
-# *The chemical basis for ring formation is that an aldehyde can react with an alcohol to form a hemiacetal, while a ketone can react with an alcohol to form a hemiketal.*
+# How Sugar Rings Form
 
 @top
 
-![Slide image 50](assets/lect08b-carbs_1-monosaccharides/image_050.png)
+![Ketone and alcohol form a hemiketal](assets/lect08b-carbs_1-monosaccharides/image_050.drawn.svg)
 
 @bottom
 
-![Slide image 51](assets/lect08b-carbs_1-monosaccharides/image_051.png)
+![Aldehyde and alcohol form a hemiacetal](assets/lect08b-carbs_1-monosaccharides/image_051.drawn.svg)
 
-=== layout: title-only
-@replaceme
+@speaker-notes
+
+The chemical basis for ring formation is that an aldehyde can react with an alcohol to form a hemiacetal, while a ketone can react with an alcohol to form a hemiketal.
+
+=== layout: one-panel
 
 # *Cyclic Forms of Sugars*
+
+@body
+
+![Recovered R01](assets/lect08b-carbs_1-monosaccharides/recovered_01.gif)
 
 === layout: one-panel
 
@@ -1067,29 +1057,41 @@ color-theme: biochemistry
 
 ![Slide image 56](assets/lect08b-carbs_1-monosaccharides/image_056.png)
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
-# *-OH is trans with CH**~2~**OH*
+# *-OH is trans with CH~2~OH*
 
-=== layout: title-only
-@replaceme
+@body
 
-# *-OH is cis with CH**~2~**OH*
+![Recovered R02](assets/lect08b-carbs_1-monosaccharides/recovered_02.png)
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+# *-OH is cis with CH~2~OH*
+
+@body
+
+![Recovered R03](assets/lect08b-carbs_1-monosaccharides/recovered_03.png)
+
+=== layout: one-panel
+
+@body
+
+![Recovered R04](assets/lect08b-carbs_1-monosaccharides/recovered_04.png)
 
 === layout: two-over-one-panels
-@replaceme
 
 # *Enantiomers of Glucose*
 
 @top-left
 
+![Recovered R05](assets/lect08b-carbs_1-monosaccharides/recovered_05_hint.drawn.svg)
+
 - [*&#945;-L-glucose (mirror)*]{color=#0099FF}
 
 @top-right
+
+![Recovered R06](assets/lect08b-carbs_1-monosaccharides/recovered_06_hint.drawn.svg)
 
 - [*&#945;-D-glucose*]{color=#0099FF}
 
@@ -1097,33 +1099,45 @@ color-theme: biochemistry
 
 - [The D and L refer to the absolute configuration of the asymmetric carbon]{color=#333399} [farthest from the aldehyde or keto group]{color=#333399 underline=true}
 
-=== layout: two-panels
-@replaceme
+=== layout: four-panels
 
 # *Enantiomers of Glucose*
 
-@left
+@top-left
+
+![Recovered R06](assets/lect08b-carbs_1-monosaccharides/recovered_06.drawn.svg)
 
 - *D-glucose*
 
-- *L-idose*
+@top-right
 
-@right
+![Recovered R05](assets/lect08b-carbs_1-monosaccharides/recovered_05.drawn.svg)
 
 - *L-glucose*
 
+@bottom-left
+
+![Recovered R07](assets/lect08b-carbs_1-monosaccharides/recovered_07.drawn.svg)
+
+- *L-idose*
+
+@bottom-right
+
+![Recovered R08](assets/lect08b-carbs_1-monosaccharides/recovered_08.drawn.svg)
+
 - *D-idose*
 
-=== layout: blank
-@replaceme
-
 === layout: one-panel
-@replaceme
-
 
 @body
 
-- -OH is cis with CH~2~OH
+![Recovered 837](assets/lect08c-carbs_2-monomer_exercises/image_039.png)
+
+=== layout: one-panel
+
+@body
+
+![Recovered R09](assets/lect08b-carbs_1-monosaccharides/recovered_09.jpg)
 
 - -OH is cis with CH~2~OH
 
@@ -1144,50 +1158,68 @@ color-theme: biochemistry
 
 # Cyclic Forms of Monosaccharides number of ring members\: pyranose and furanose
 
-=== layout: title-only
-@replaceme
+=== layout: two-panels
 
 # *Two Common Types of Monosaccharide Rings*
 
-=== layout: one-panel
-@replaceme
+@left
+
+![Recovered 835](assets/lect08c-carbs_2-monomer_exercises/image_035.drawn.svg)
+
+@right
+
+![Recovered 836](assets/lect08c-carbs_2-monomer_exercises/image_036.drawn.svg)
+
+=== layout: two-panels
 
 # *Ring Naming*
 
-@body
+@left
 
-- "furan" for a 5-atom ring
-- "pyran" for 6-atom ring
-- ["septan" for 7-atom ring &#8592; not natural]{color=#7B3D00}
+![Recovered R10](assets/lect08b-carbs_1-monosaccharides/recovered_10.png)
 
-=== layout: one-panel
-@replaceme
+- septan for a 7-atom ring (not natural)
+
+@right
+
+![Recovered R11](assets/lect08b-carbs_1-monosaccharides/recovered_11.png)
+
+- furan for a 5-atom ring
+- pyran for a 6-atom ring
+
+=== layout: two-panels
 
 # *Quick Question*
 
-@body
+@left
 
-- Fructose can cyclize to\:
+![Recovered R12](assets/lect08b-carbs_1-monosaccharides/recovered_12.drawn.svg)
+
+@right
+
+- Fructose can cyclize to:
   - A) only pyranose (6) ring
   - B) only furanose (5) ring
   - C) both ring forms
   - D) neither form
 
 === layout: one-panel
-@replaceme
 
 # *C) both pyranose and furanose ring forms.*
 
 @body
 
+![Recovered R13](assets/lect08b-carbs_1-monosaccharides/recovered_13.png)
+
 - In theory, any -OH group can react with carbonyl group >=O
 
 === layout: one-panel
-@replaceme
 
 # *Both pyranose and furanose ring forms*
 
 @body
+
+![Recovered R14](assets/lect08b-carbs_1-monosaccharides/recovered_14.png)
 
 - In theory, any -OH group can react with carbonyl group >=O
 
@@ -1195,266 +1227,180 @@ color-theme: biochemistry
 
 # Number of Carbon Atoms
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *How Many Carbons?*
 
+@body
+
+![Recovered 820](assets/lect08c-carbs_2-monomer_exercises/image_008.svg)
+
 === layout: one-panel
-@replaceme
 
 # *Haworth Projections of Fructose (ketohexose)*
 
 @body
 
+![Recovered 820](assets/lect08c-carbs_2-monomer_exercises/image_008.svg)
+
 - [6]{color=red}
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *How Many Carbons?*
 
+@body
+
+![Recovered R16](assets/lect08b-carbs_1-monosaccharides/recovered_16.png)
+
 === layout: one-panel
-@replaceme
 
 # *Haworth Projections of Tagatose? (ketohexose)*
 
 @body
 
+![Recovered R16](assets/lect08b-carbs_1-monosaccharides/recovered_16.png)
+
 - [6]{color=red}
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *How Many Carbons?*
 
+@body
+
+![Recovered 814](assets/lect08c-carbs_2-monomer_exercises/image_002.svg)
+
 === layout: one-panel
-@replaceme
 
 # *Haworth Projections of Ribose (aldopentose)*
 
 @body
 
+![Recovered 814](assets/lect08c-carbs_2-monomer_exercises/image_002.svg)
+
 - [5]{color=red}
 
-=== layout: title-only
-@replaceme
+=== layout: one-panel
 
 # *How Many Carbons?*
 
-=== layout: one-panel
-@replaceme
+@body
+
+![Recovered R18](assets/lect08b-carbs_1-monosaccharides/recovered_18.png)
+
+=== layout: two-panels
 
 # *Haworth Projections of Galactose (aldohexose)*
 
-@body
+@left
+
+![Recovered R18](assets/lect08b-carbs_1-monosaccharides/recovered_18.png)
+
+@right
 
 - [6]{color=red}
-
+- The two lower rings are furanose forms. Each has two carbons outside the ring.
 === layout: section
 
 # Convert Fischer to Haworth Problems
 
-=== layout: blank
-@replaceme
+=== layout: one-panel
+
+@body
+
+![Recovered 769](assets/lect08b-carbs_1-monosaccharides/image_013.png)
 
 === layout: section
 
 # Convert Fischer to Pyranose Haworth
 
-=== layout: blank
-@replaceme
-
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
+![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_94.drawn.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
-
-- [need 5 carbons (1,2,3,4,5)]{color=red}
-- [in ring to make pyranose]{color=red}
+![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_95.drawn.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
+![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_96.drawn.svg)
 
-- [5]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [1]{color=red}
-
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
-
-- [6]{color=#FFA6A6}
-
-- [6]{color=#FFA6A6}
+[need 5 carbons (1,2,3,4,5) in ring to make pyranose]{color=red}
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
+![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_97.drawn.svg)
 
-- [5]{color=red}
+=== layout: one-panel
+@body
 
-- [3]{color=red}
+Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-- [4]{color=red}
+![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_98.drawn.svg)
 
-- [1]{color=red}
-
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
-
-- [special]{color=#00A933}
-
-- [6]{color=#FFA6A6}
-
-- [6]{color=#FFA6A6}
+[special]{color=#00A933}
 
 === layout: section
 
 # Convert Fischer to Furanose Haworth
 
-=== layout: blank
-@replaceme
-
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
-
-- [3]{color=red}
-
-- [4]{color=red}
-
-- [5]{color=red}
-
-- [6]{color=red}
-
-- [need 4 carbons (2,3,4,5)]{color=red}
-- [in ring to make furanose]{color=red}
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_101.drawn.svg)
 
 === layout: one-panel
-@replaceme
-
-
 @body
 
-- [1]{color=red}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [2]{color=red}
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_102.drawn.svg)
 
-- [3]{color=red}
+[need 4 carbons (2,3,4,5) in ring to make furanose]{color=red}
 
-- [4]{color=red}
+=== layout: one-panel
+@body
 
-- [5]{color=red}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [6]{color=red}
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_103.drawn.svg)
 
-- [2]{color=red}
+=== layout: one-panel
+@body
 
-- [3]{color=red}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [4]{color=red}
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
-- [5]{color=red}
+=== layout: one-panel
+@body
 
-- [6]{color=#FFA6A6}
+Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-- [6]{color=#FFA6A6}
-
-- [1]{color=#FFA6A6}
-
-- [1]{color=#FFA6A6}
-
-=== layout: blank
-@replaceme
-
-=== layout: blank
-@replaceme
+![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
 === layout: section
 @replaceme

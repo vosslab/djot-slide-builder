@@ -1,10 +1,32 @@
 """Intrinsic sizing for self-contained SVG component images."""
 
+import io
 import math
 import pathlib
 import re
+import subprocess
+
+import PIL.Image
 
 import slide_lib.odf_package
+
+
+LARGE_SVG_CUTOFF_BYTES = 128 * 1024
+GRADIENT_SVG_CUTOFF_BYTES = 12 * 1024
+SVG_WEBP_LONG_EDGE_PX = 1600
+SVG_WEBP_QUALITY = 90
+
+
+def should_rasterize(blob: bytes) -> bool:
+	"""Select large SVGs and gradient SVGs that expand in PDF export."""
+	if len(blob) >= LARGE_SVG_CUTOFF_BYTES:
+		return True
+	if len(blob) < GRADIENT_SVG_CUTOFF_BYTES:
+		return False
+	# Ignore commented examples so they do not trigger the smaller gradient cutoff.
+	active_markup = re.sub(rb"<!--.*?-->", b"", blob, flags=re.DOTALL)
+	return re.search(rb"<(?:[A-Za-z_][\w.-]*:)?(?:linearGradient|radialGradient)\b",
+		active_markup) is not None
 
 
 def dimensions(path: pathlib.Path) -> tuple[float, float]:
@@ -52,6 +74,30 @@ def dimensions_blob(blob: bytes, source: str) -> tuple[float, float]:
 	if any(not math.isfinite(value) or value <= 0 for value in result):
 		raise ValueError(f"{path}: SVG dimensions must be finite and positive")
 	return result
+
+
+def rasterize_webp(blob: bytes, source: str) -> bytes:
+	"""Validate and render an admitted SVG to a bounded transparent WebP."""
+	dimensions_blob(blob, source)
+	command = ["rsvg-convert", "--width", str(SVG_WEBP_LONG_EDGE_PX),
+		"--height", str(SVG_WEBP_LONG_EDGE_PX), "--keep-aspect-ratio", "-"]
+	try:
+		result = subprocess.run(command, input=blob, capture_output=True, check=False)
+	except OSError as error:
+		raise ValueError(f"cannot render SVG {source}: rsvg-convert could not start: {error}") \
+			from error
+	if result.returncode != 0:
+		detail = result.stderr.decode("utf-8", errors="replace").strip()
+		if not detail:
+			detail = f"exit status {result.returncode}"
+		raise ValueError(f"cannot render SVG {source}: rsvg-convert failed: {detail}")
+	try:
+		with PIL.Image.open(io.BytesIO(result.stdout)) as image:
+			webp = io.BytesIO()
+			image.convert("RGBA").save(webp, format="WEBP", quality=SVG_WEBP_QUALITY)
+	except (OSError, ValueError) as error:
+		raise ValueError(f"cannot encode SVG render as WebP for {source}: {error}") from error
+	return webp.getvalue()
 
 
 def _check_css_resources(value: str, path: str) -> None:

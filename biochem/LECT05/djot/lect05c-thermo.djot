@@ -513,7 +513,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.png)
+![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -524,13 +524,12 @@ Native reconstruction needed: 17 positioned diagram labels.
 - What is &#8710;G&#176;&#697;?
 
 === layout: two-panels
-@replaceme
 
 # *Sample Question #2*
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.png)
+![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -538,15 +537,16 @@ Native reconstruction needed: 17 positioned diagram labels.
   - \[G1P\] = 0.01 M
   - \[G6P\] = 0.19 M
 - What is K'~eq~?
+
+$$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 === layout: two-panels
-@replaceme
 
 # *Sample Question #2*
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.png)
+![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -554,15 +554,18 @@ Native reconstruction needed: 17 positioned diagram labels.
   - \[G1P\] = 0.01 M
   - \[G6P\] = 0.19 M
 - What is K'~eq~?
+
+$$K'_{\mathrm{eq}} = \frac{[C][D]}{[A][B]}$$
+
+$$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 === layout: two-panels
-@replaceme
 
 # *Sample Question #2*
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.png)
+![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -570,15 +573,18 @@ Native reconstruction needed: 17 positioned diagram labels.
   - \[G1P\] = 0.01 M
   - \[G6P\] = 0.19 M
 - What is K'~eq~?
+
+$$K'_{\mathrm{eq}} = \frac{[\mathrm{G6P}]}{[\mathrm{G1P}]} = \frac{0.19\,\mathrm{M}}{0.01\,\mathrm{M}} = 19$$
+
+$$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 === layout: two-panels
-@replaceme
 
 # *Sample Question #2*
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.png)
+![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -586,6 +592,19 @@ Native reconstruction needed: 17 positioned diagram labels.
   - \[G1P\] = 0.01 M
   - \[G6P\] = 0.19 M
 - What is K'~eq~?
+
+$$
+\begin{aligned}
+K'_{\mathrm{eq}} &= 19\\
+\Delta G^{\circ\prime} &= -2.47 \ln K'_{\mathrm{eq}}\\
+&= -2.47 \ln 19\\
+&\approx -7.27\,\mathrm{kJ}
+\end{aligned}
+$$
+
+@speaker-notes
+
+The source slide gives the final value as -7.2 kJ; evaluating -2.47 ln(19) gives approximately -7.27 kJ.
 
 === layout: one-panel
 
@@ -595,10 +614,9 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 - K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
 
-![Slide image 18](assets/lect05c-thermo/image_018.png)
+![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
-@replaceme
 
 # *Sample Question #3*
 
@@ -606,7 +624,14 @@ Native reconstruction needed: 17 positioned diagram labels.
 
 - K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
 
-![Slide image 18](assets/lect05c-thermo/image_018.png)
+$$
+\begin{aligned}
+\Delta G^{\circ\prime} &= -2.47 \ln K'_{\mathrm{eq}}\\
+&= -2.47 \ln 0.0475 = +7.53\,\mathrm{kJ}
+\end{aligned}
+$$
+
+![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -618,7 +643,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 - Reaction\: \[DHAP\] &#8594; \[GAP\]
 - In vivo, \[DHAP\] is 200 &#181;M and \[GAP\] is 70 &#181;M, What is &#8710;G&#176;&#697;?
 
-![Slide image 18](assets/lect05c-thermo/image_018.png)
+![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -630,7 +655,7 @@ Native reconstruction needed: 17 positioned diagram labels.
 - K'~eq~ = \[GAP\]/\[DHAP\] = 70/200 = 0.35
 - &#8710;G&#176;&#697; = &#8211;2.47 ln(0.35) = +2.59 kJ
 
-![Slide image 18](assets/lect05c-thermo/image_018.png)
+![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 @replaceme

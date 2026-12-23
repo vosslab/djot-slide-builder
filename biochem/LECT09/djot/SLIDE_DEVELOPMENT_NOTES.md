@@ -2,6 +2,9 @@
 
 ## `lect09b-nucleic_acids_1-nucleotides.djot`
 
+- 09B includes a neutral `image_011` and DNA and RNA highlight variants paired with 09B2. CDML
+  renders may need cropping and label finishing, and some shipped figures include separately
+  finished labels or geometry. Keep the original images.
 - Slides 29–30: `image_017.png` → `nucleoside-vs-nucleotide.drawn.svg` (both placements). Slides 45–50:
   `image_033.png`–`image_038.png` → matching `image_033.drawn.svg`–`image_038.drawn.svg`.
 - The
@@ -18,6 +21,7 @@
 
 ## `lect09b2-nucleic_acids_1-mini-review.djot`
 
+- Pair the accepted `image_011` DNA and RNA highlight variants from 09B with 09B2 where the matching source figure occurs. Preserve the original image files.
 - Slide 5: `image_004.png` → `nucleoside-vs-nucleotide.drawn.svg`. Slides 7–12:
   `image_005.png`–`image_010.png` → matching `image_005.drawn.svg`–`image_010.drawn.svg`; order
   and answer wording match 09B, including qualified hypoxanthine fifth and guanine last.
@@ -38,6 +42,8 @@
 
 ## Reproduction
 
+The broader image decisions are recorded in [the carbohydrate placement map](../../../output/biochem_carb_projections.tsv).
+
 Run recipe builds from the slide-builder root; they write under `_temp/`:
 
 ```sh
@@ -46,8 +52,8 @@ out="$PWD/_temp/nucleic_schemes"
 (cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.nucleic_schemes.build --output-dir "$out")
 ```
 
-For an individual figure, use its adjacent CDML sidecar as Ferrum input and write the raw render
-under `_temp/`:
+An individual figure's adjacent CDML sidecar can produce a raw Ferrum render under `_temp/`.
+Shipped SVGs may include separately finished labels, geometry, or crop settings:
 
 ```sh
 mkdir -p _temp

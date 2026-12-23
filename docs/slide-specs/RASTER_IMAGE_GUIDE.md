@@ -45,10 +45,11 @@ Both scripts save transparent WebP at quality 95. Use them on instructor-owned a
 
 Name instructor-owned animated WebP sources with the `.animated.webp` suffix. To include an Impress
 fallback, place two consecutive slides with image links such as `assets/motion.animated.webp`
-and `assets/motion.animated.gif`. When the GIF is absent, the
-build detects the matching animated WebP and encodes the GIF directly into the ODP. The PDF
-export is static. LibreOffice 26.8.3 renders the GIF opening frame and leaves the animated
-WebP image blank.
+and `assets/motion.animated.gif`. When the GIF is absent, the build detects the matching animated
+WebP and encodes the GIF directly into the ODP. PDF export is static. For PDF conversion, the
+build stages a copy of the ODP and replaces each animated WebP in that copy with a still of its
+opening frame. The authored ODP keeps its animations. A GIF fallback continues to show its
+opening frame in the PDF. Playback support for animated assets varies by viewer.
 
 ## Review on the slide
 

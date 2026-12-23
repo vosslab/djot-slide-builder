@@ -209,25 +209,24 @@ color-theme: biochemistry
 
 ![Slide image 18](assets/lect07xe-ligand_binding/image_018.png)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Enzyme Kinetics Assumptions
 
-@body
+@left
 
-- *1. k**~-2~* *insignificant*
-- [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
-- *2. V = k**~2~* *\[ES\]*
+![Michaelis-Menten mechanism: E plus S forms ES, then E plus P](assets/lect07xe-ligand_binding/image_019.drawn.svg)
+
+@right
+
+- *1. k**~-2~* *is insignificant.*
+  - [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
+- *2. V = k**~2~* *\[ES\].*
   - [Hard to measure k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C} [or \[ES\]]{color=#4C4C4C}
-- *3. Steady state assumption*
-  - [\[ES\] is does not change\:]{color=#4C4C4C}
-    - [rate of formation of ES = rate of breakdown to E+P or E+S]{color=#4C4C4C}
-    - [d\[ES\]/dt &#8776; 0]{color=#4C4C4C}
+- *3. Steady-state assumption.*
+  - [\[ES\] does not change: rate of formation of ES = rate of breakdown to E+P or E+S.]{color=#4C4C4C}
+  - [d\[ES\]/dt &#8776; 0]{color=#4C4C4C}
 - [Key terms\:]{color=red} \[S\], V*~max~*, K*~M~*, k*~cat~*
-
-- *Summary Assumptions in Enzyme Kinetics*
-
-![Slide image 19](assets/lect07xe-ligand_binding/image_019.png)
 
 === layout: stacked-panels
 

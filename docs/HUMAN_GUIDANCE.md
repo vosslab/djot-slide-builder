@@ -10,6 +10,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 
 - Only the ODP files need to be editable. For chemical structures and figure SVGs, use the tool's
   natural output. Don't spend extra effort adding or removing editability (December 22, 2026).
+- Aim to keep generated PDFs under 1 MiB, without imposing a hard cap. Files that contain
+  animations may exceed 1 MiB. For large SVG artwork,
+  retain the original SVG and use export-only WebP rasterization. Use Ferrum for Fischer projections
+  and Haworth projections (December 22, 2026).
+- Use librsvg's `rsvg-convert` for SVG rendering. Never use Inkscape (December 22, 2026).
 
 - Use fixed palette hues across figures. Keep a consistent hue and choose from extra light,
   light, medium, dark, and extra dark as the figure requires (November 18, 2026).

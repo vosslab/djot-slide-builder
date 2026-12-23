@@ -13,7 +13,8 @@ presentations and ODP-derived PDFs. Run commands from the repository root.
 - Packages declared in `pip_requirements.txt`, including Pillow, fonttools, and yt-dlp for the
   explicit YouTube-slide tool.
 
-`Brewfile` declares Python 3.12, Node.js, Poppler, and LibreOffice. The normal compiler uses
+`Brewfile` declares Python 3.12, Node.js, Poppler, librsvg, and LibreOffice. `rsvg-convert` from
+librsvg rasterizes large SVG components for ODP export. The normal compiler uses
 saved local assets and does not need network access. The YouTube, weather, and podcast helpers
 fetch external content only when explicitly invoked.
 

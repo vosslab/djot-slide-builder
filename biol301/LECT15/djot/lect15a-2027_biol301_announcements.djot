@@ -18,6 +18,8 @@ color-theme: genetics
 
 @body
 
+*BIOL 301-20A* · SCH 612 · 9:30–10:45 a.m. and 11:00–11:50 a.m.
+
 REPLACEME: Add the current lecture topics and scheduled activities.
 
 === layout: one-panel
@@ -62,13 +64,21 @@ REPLACEME: Add concrete sample responses and participation cues.
 
 @body
 
-REPLACEME: Add the next class date, topics, quiz status, and homework due from the current schedule.
+Next class: Tuesday, March 23, 2027.
 
-=== layout: section
-
-# Informational Slides
+REPLACEME: Add the topics, quiz status, and homework due from the current schedule.
 
 === include: repo:evergreen/youtube_channel.djot
+
+=== layout: one-panel
+
+@replaceme
+
+# Stump the Vibe Coder
+
+@body
+
+REPLACEME: Replace this slide with the selected episode from shared/stump_the_vibe_coder/.
 
 === include: repo:evergreen/instructor_contact.djot
 

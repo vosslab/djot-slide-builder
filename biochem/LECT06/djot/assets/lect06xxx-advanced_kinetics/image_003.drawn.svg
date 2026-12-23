@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="313" height="187" viewBox="0 0 313 187" role="img" aria-labelledby="title-589 desc-589" data-source-slide="lect06xxx-advanced_kinetics:11">
+<title id="title-589">Reversible protein folding scheme</title>
+<desc id="desc-589">Native protein N and denatured protein D interconvert reversibly; k1 labels N to D and k minus 1 labels D to N.</desc>
+<g id="states-589"><text x="62" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" fill="#17324D">N</text><text x="251" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" fill="#17324D">D</text></g>
+<g id="arrows-589-folding" fill="#087481" stroke="#087481" stroke-width="4.5" stroke-linecap="butt">
+<line x1="108" y1="84" x2="187" y2="84" />
+<path d="M 187 74.64 L 205 84 L 187 93.36 Z" />
+<line x1="126" y1="110" x2="205" y2="110" />
+<path d="M 126 100.64 L 108 110 L 126 119.36 Z" />
+</g>
+<g id="rate-589-k1" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="154.5" y="47" text-anchor="end" font-size="46">k</text>
+<text x="157.5" y="61" text-anchor="start" font-size="32">1</text>
+</g>
+<g id="rate-589-kminus1" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="151.5" y="151" text-anchor="end" font-size="46">k</text>
+<text x="153.5" y="164" text-anchor="start" font-size="32">−1</text>
+</g>
+</svg>

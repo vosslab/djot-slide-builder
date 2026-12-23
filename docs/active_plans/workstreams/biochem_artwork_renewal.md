@@ -25,6 +25,30 @@ Manager audit records production, independent quality PASS, and manager verifica
 | M6.10 | LECT11 transport / `transport_art`, `lipid_packing` | 9 | PASS; direction, gradients and context checked. |
 | M6.11 | LECT12 senses / `senses_chem`, `bitter_senses`, `gpcr_cycle`, `sensory_geometry` | 12 | PASS; chemistry and anatomy checked. `carvone_pair.drawn.svg` is integrated on 12B source slides 27 and 28; scent names are withheld on 27 and revealed with the photos on 28. |
 
+## Carbohydrate follow-up
+
+Manager verification covers lectures 08B, 08C, 08D, 09B and 09B2. Across 45 content decks, 89
+slides changed and 2,133 stayed byte-identical. There are 126 changed placements across 72 slides:
+87 replacements and 39 recoveries from original 08B across 33 slides, including an 11-frame
+animation. Another 17 slides received text or layout changes. The work uses 64 distinct drawn SVG
+paths, including two existing C pyran and furan illustrations, and 47 associated CDML files.
+Ferrum core validation reported zero diagnostics. Eighty `@replaceme` flags were removed; 40
+unrelated flags remain in these five files.
+
+All 170 proof images match their individual lecture ODP hashes by page. The 89-page review PDF has
+no `REPLACE` text. Body text is 19.75 pt on proof page 59 against the 20 pt guideline. Strict repo
+lint passed for 141 Spring sources, 5,855 slides and 3,705 images; 203 selected regression tests
+passed. Fresh `verify_live_specs`, `quality_carb_live`, `spec_cutoff` and `quality_cutoff` reviews
+passed. Fresh integration review by `integration_named_examples` passed. The generator dry run
+passed all six cutoff checks. All 202 selected files out of 861 referenced SVGs rasterized and
+decoded successfully without changing source bytes. Lecture 08B totals 1,607,880 bytes, which is
+559,304 bytes over 1 MiB. The other four lecture PDFs are under goal. The 1,458,331-byte review
+PDF keeps graphics and text legible. The 08C slides 3–18 source series remains because substitute
+labels are crowded. Across both passes, there are 260 distinct mapped placements on 191 slides in
+37 decks.
+
+See the [projection ledger](../../../output/biochem_carb_projections.tsv), [image assessment](../../../output/biochem_image_assessment.md), [editable proof](../../../output/odp/biochem_carb_projections.odp) and [PDF proof](../../../output/pdf/biochem_carb_projections.pdf).
+
 Counts in [`output/biochem_artwork_renewal.tsv`](../../../output/biochem_artwork_renewal.tsv) show 131 snapshot slot changes plus three pre-snapshot additions (one 03E and two 11B), for 134 revised placements. The eight 03B alanine placements are included in the 03 total, not the pre-snapshot additions. There are 107 retained original paths and 122 revised slides across 36 decks. The placements comprise 102 shipped static paths with 93 content hashes, 64 toolkit SVGs with 21 recipes rebuilt and pyflakes-clean, 34 Ferrum `.drawn.svg`/CDML pairs, and 4 PDB WebPs. Ferrum CLI core validation had zero diagnostics. All 34 were rendered and matched 700 px rasters, preserving crops, four histidine dotted overlays and two live captions. Manager verification covered all 169 proof image references against source hashes per page, the revised placements, new assets and slot links, and byte matches for all 64 toolkit SVGs.
 
 ## Closed decisions
@@ -57,3 +81,13 @@ source source_me.sh && python3 deck_tools.py build _temp/art_review/review.djot 
 - [LECT10](../../../biochem/LECT10/djot/SLIDE_DEVELOPMENT_NOTES.md)
 - [LECT11](../../../biochem/LECT11/djot/SLIDE_DEVELOPMENT_NOTES.md)
 - [LECT12](../../../biochem/LECT12/djot/SLIDE_DEVELOPMENT_NOTES.md)
+
+## Reaction and motion follow-up
+
+This follow-up records the later Spring reaction pass and motion trials separately from the earlier artwork first pass and carbohydrate follow-up above. The [reaction placement map](../../../output/biochem_reactions.tsv) records 78 changed placements across 71 slides in 11 decks: 33 distinct replacement SVGs, with 14 companion CDML graph files. The graph files are construction companions; their presence does not mean each is a finished SVG. Originals remain in place as source evidence. Together with the earlier first pass and carbohydrate follow-up, the three maps cover 338 placements on 262 distinct slides in 41 decks.
+
+The later corrections address significant chemistry and layout issues in 02D/27, 05B/41, 05C/49, and 06xxx/20–21. In the reaction pass, 60 replacement markers were cleared and 63 equation screenshot placements were typeset. See the [LECT05 notes](../../../biochem/LECT05/djot/SLIDE_DEVELOPMENT_NOTES.md), [LECT06 notes](../../../biochem/LECT06/djot/SLIDE_DEVELOPMENT_NOTES.md), and [LECT08 notes](../../../biochem/LECT08/djot/SLIDE_DEVELOPMENT_NOTES.md) for placement-specific context.
+
+At completion of the reaction pass, before further imports, native lint inventoried 142 sources (including the four-slide prototype) and 5,859 slides. Manager final checks passed: 11 decks rebuilt; 13 reveal targets on 71 pages and the packaged artwork matched. Seventy visible proof-to-live PDF comparisons matched except for the first timestamp; one hidden answer was checked. Ten static PDFs are each under 1 MiB. The 08B deck has an unrelated animation, and 52 capacity warnings remain on untouched pages. These checks used source/XML/PDF evidence; there was no GUI review or student study.
+
+The motion prototype is a separate teaching trial, not an automatic rollout. It provides three offline HTML modes and real GIF motion in ODP, with static pages in PDF. The two user trials remain standalone. The [prototype deck source](../../../prototype/biochem_reaction_motion.djot) holds the content. The trial supports one-pass oxygen tracking for the hemiacetal and simultaneous cues for enolase; retain these as teaching options for their respective mechanisms. Ferrum graph files provide structural depictions, while final typography and callouts are in SVG. Review the [HTML](../../../output/biochem_reaction_motion.html), [editable ODP](../../../output/odp/biochem_reaction_motion.odp), [motion PDF](../../../output/pdf/biochem_reaction_motion.pdf), [reaction PDF](../../../output/pdf/biochem_reactions.pdf), and [reaction ODP](../../../output/odp/biochem_reactions.odp).

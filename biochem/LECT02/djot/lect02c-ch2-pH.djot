@@ -305,9 +305,13 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
 
 - Acids ionize to produce a proton and a base.
 - Bases protonate to produce an acid.
-- Acetic acid and acetate ion are a conjugate acid&#8211;base pair\:
+- Acetic acid and acetate ion are a conjugate acid-base pair:
 
-![Slide image 16](assets/lect02c-ch2-pH/image_016.png)
+![Acetic acid and acetate equilibrium](assets/lect02c-ch2-pH/image_016.drawn.svg)
+
+@speaker-notes
+
+Acetic acid donates a proton; acetate is its conjugate base. The reverse reaction protonates acetate.
 
 === layout: two-over-one-panels
 @replaceme
@@ -701,7 +705,6 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
 # Sample Problems
 
 === layout: one-panel
-@replaceme
 
 # *Protonation*
 
@@ -709,27 +712,38 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
 
 - Acetic acid has a pK~a~ of 4.76. What is its most abundant form at pH 7?
 
-![Slide image 25](assets/lect02c-ch2-pH/image_023.png)
+![Henderson-Hasselbalch equation](assets/lect02c-ch2-pH/image_023.png)
 
-![Slide image 25](assets/lect02c-ch2-pH/image_016.png)
+![Acetic acid and acetate equilibrium](assets/lect02c-ch2-pH/image_016.drawn.svg)
 
-- [B. this side]{color=red}
+- [A. Acetic acid (HA), the left side]{color=red}
+- [B. Acetate (A^&#8722;^), the right side]{color=red}
 
-- [A. this side]{color=red}
+@speaker-notes
 
-=== layout: one-panel
-@replaceme
+Ask which side has the more abundant species at pH 7. Choice A is acetic acid on the left; choice B is acetate on the right.
+
+=== layout: two-panels
 
 # *Protonation*
 
-@body
+@left
 
-- Acetic acid has a pK~a~ of 4.76. What is its most common species at pH 7?
-- [pH > pK]{color=red}[~a~]{color=red} [&#8594; \[A]{color=red}[^&#8211;^]{color=red}[\] > \[HA\]]{color=red}
+- Acetic acid has a pK~a~ of 4.76.
+- What is its most common species at pH 7?
 
-![Slide image 25](assets/lect02c-ch2-pH/image_016.png)
+![Acetic acid and acetate equilibrium](assets/lect02c-ch2-pH/image_016.drawn.svg)
 
-![Slide image 26](assets/lect02c-ch2-pH/image_026.png)
+@right
+
+![Acetic acid and acetate structures](assets/lect02c-ch2-pH/image_026.drawn.svg)
+
+- [pH > pK~a~ means \[A^&#8722;^\] > \[HA\].]{color=red}
+- Acetate is more abundant on the right side of the equilibrium.
+
+@speaker-notes
+
+At pH 7, pH is greater than pKa 4.76, so the deprotonated conjugate base, acetate, is more abundant than acetic acid.
 
 === layout: one-panel
 @replaceme
@@ -769,24 +783,31 @@ What is the hydrogen ion concentration&#160;\[H^+^\] of a urine sample that has 
   - Which one is the conjugate acid (HA) and which one is the conjugate base (A-)?
   - What other information do you need?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
+
+# *Acetate Buffer Ratio*
+
+@left
+
+- At pH 5.3, calculate the acetate:acetic acid ratio.
+- Which is the conjugate acid and which is the conjugate base?
+  - HA = acetic acid; A^&#8722;^ = acetate.
+- What other information do you need?
+  - pK~a~ = 4.76.
 
 
-@body
+@right
 
-- Calculate the ratio of acetate\:acetic acid in buffer at pH = 5.3.
-  - Which one is the conjugate acid and which one is the conjugate base?
-    - HA = acetic acid
-    - A^&#8211;^ = acetate
-  - What other information do you need?
-    - pK~a~ = 4.76
+![Henderson-Hasselbalch equation](assets/lect02c-ch2-pH/image_023.png)
 
-- [Answer\: 10]{color=red}[^5.30&#8211;4.76^]{color=red} [= 10]{color=red}[^0.54^]{color=red} [= 3.5 times more acetate than acetic acid]{color=red}
+![Acetic acid and acetate structures](assets/lect02c-ch2-pH/image_026.drawn.svg)
 
-![Slide image 27](assets/lect02c-ch2-pH/image_023.png)
+=> appear
+- [Answer: 10^5.30&#8722;4.76^ = 10^0.54^ = 3.5 times more acetate than acetic acid.]{color=red}
 
-![Slide image 27](assets/lect02c-ch2-pH/image_026.png)
+@speaker-notes
+
+The displayed answer is revealed on click. The acetate-to-acetic-acid ratio is 10 to the power of the difference between 5.30 and 4.76, which equals 10 to the power of 0.54, approximately 3.5. Thus acetate is about 3.5 times more abundant than acetic acid.
 
 === layout: one-panel
 @replaceme
@@ -873,7 +894,6 @@ Native reconstruction needed: 31 positioned diagram labels.
   - [\[H]{color=red}[^+^]{color=red}[\] is 10]{color=red}[^&#8211;7^]{color=red} [= &#8211;(&#8211;7) = 7]{color=red}
 
 === layout: one-panel
-@replaceme
 
 # *Conjugate Acid-Base Pairs*
 
@@ -881,9 +901,13 @@ Native reconstruction needed: 31 positioned diagram labels.
 
 - Acids ionize to produce a proton and a base.
 - Bases protonate to produce an acid.
-- Acetic acid and acetate ion are a conjugate acid&#8211;base pair\:
+- Acetic acid and acetate ion are a conjugate acid-base pair:
 
-![Slide image 28](assets/lect02c-ch2-pH/image_016.png)
+![Acetic acid and acetate equilibrium](assets/lect02c-ch2-pH/image_016.drawn.svg)
+
+@speaker-notes
+
+Acetic acid donates a proton; acetate is its conjugate base. The reverse reaction protonates acetate.
 
 === layout: one-panel
 @replaceme

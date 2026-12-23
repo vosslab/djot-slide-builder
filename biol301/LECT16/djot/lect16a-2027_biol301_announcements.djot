@@ -18,6 +18,8 @@ color-theme: genetics
 
 @body
 
+*BIOL 301-20A* · SCH 612 · 11:00–11:50 a.m.
+
 REPLACEME: Add the current lecture topics and scheduled activities.
 
 === layout: one-panel
@@ -62,13 +64,23 @@ REPLACEME: Add concrete sample responses and participation cues.
 
 @body
 
-REPLACEME: Add the next class date, topics, quiz status, and homework due from the current schedule.
+Tentative Exam 2 on Thursday, March 25.
 
-=== layout: section
+Next regular lecture: Tuesday, March 30, 2027.
 
-# Informational Slides
+REPLACEME: Add the topics, quiz status, and homework due from the current schedule.
 
 === include: repo:evergreen/youtube_channel.djot
+
+=== layout: one-panel
+
+@replaceme
+
+# Stump the Vibe Coder
+
+@body
+
+REPLACEME: Replace this slide with the selected episode from shared/stump_the_vibe_coder/.
 
 === include: repo:evergreen/instructor_contact.djot
 
@@ -94,7 +106,7 @@ REPLACEME: Add current course-specific communication and support details.
 
 @body
 
-REPLACEME: Planning estimate from the Spring 2024 exam-week pattern: Exam 2 is Thursday, March 25, between Unit 2 lecture 16 and Unit 3 lecture 17. The exam replaces the longer lecture; it has no lecture deck or number. Confirm the date and add instructions.
+REPLACEME: Planning estimate from the Spring 2024 schedule. Exam 2 replaces the longer Thursday lecture on March 25, between lectures 16 and 17. Confirm the date and add instructions.
 
 === layout: section
 

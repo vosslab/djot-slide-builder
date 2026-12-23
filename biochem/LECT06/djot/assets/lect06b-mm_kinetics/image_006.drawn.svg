@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="72" viewBox="0 0 1480 72" role="img" aria-labelledby="title-440 desc-440" data-source-slide="lect06b-mm_kinetics:18">
+<title id="title-440">Enzyme reaction pathway</title>
+<desc id="desc-440">E plus S reversibly forms ES, then EX, then EP, before reversible release as E plus P.</desc>
+<g id="states-440"><text x="89" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#17324D">E + S</text><text x="433" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#17324D">ES</text><text x="737.5" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#17324D">EX</text><text x="1044.5" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#17324D">EP</text><text x="1391.5" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#17324D">E + P</text></g>
+<g id="arrows-440-step1" fill="#087481" stroke="#087481" stroke-width="4" stroke-linecap="butt">
+<line x1="180" y1="22" x2="369" y2="22" />
+<path d="M 369 13.68 L 385 22 L 369 30.32 Z" />
+<line x1="196" y1="44" x2="385" y2="44" />
+<path d="M 196 35.68 L 180 44 L 196 52.32 Z" />
+</g>
+<g id="arrows-440-step2" fill="#087481" stroke="#087481" stroke-width="4" stroke-linecap="butt">
+<line x1="481.5" y1="22" x2="670.5" y2="22" />
+<path d="M 670.5 13.68 L 686.5 22 L 670.5 30.32 Z" />
+<line x1="497.5" y1="44" x2="686.5" y2="44" />
+<path d="M 497.5 35.68 L 481.5 44 L 497.5 52.32 Z" />
+</g>
+<g id="arrows-440-step3" fill="#087481" stroke="#087481" stroke-width="4" stroke-linecap="butt">
+<line x1="788.5" y1="22" x2="977.5" y2="22" />
+<path d="M 977.5 13.68 L 993.5 22 L 977.5 30.32 Z" />
+<line x1="804.5" y1="44" x2="993.5" y2="44" />
+<path d="M 804.5 35.68 L 788.5 44 L 804.5 52.32 Z" />
+</g>
+<g id="arrows-440-step4" fill="#087481" stroke="#087481" stroke-width="4" stroke-linecap="butt">
+<line x1="1095.5" y1="22" x2="1284.5" y2="22" />
+<path d="M 1284.5 13.68 L 1300.5 22 L 1284.5 30.32 Z" />
+<line x1="1111.5" y1="44" x2="1300.5" y2="44" />
+<path d="M 1111.5 35.68 L 1095.5 44 L 1111.5 52.32 Z" />
+</g>
+</svg>

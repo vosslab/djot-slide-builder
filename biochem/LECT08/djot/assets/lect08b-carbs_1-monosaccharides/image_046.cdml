@@ -1,0 +1,720 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <standard font_family="Atkinson Hyperlegible Next" font_size="34" line_color="#111111" line_width="3.2px" area_color="none" />
+  <paper type="custom" orientation="landscape" size_x="395.111" size_y="493.889" crop_svg="1" crop_margin="28" />
+  <text id="802-title">
+    <font family="Atkinson Hyperlegible Next" size="42" color="#111111" />
+    <point x="620.0" y="62.0" z="0" />
+    <ftext>D-aldohexoses</ftext>
+  </text>
+  <molecule id="802-1">
+    <atom id="802-1-c1" name="C" show="yes">
+      <point x="210.0" y="195.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-c2" name="C" show="yes">
+      <point x="210.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-c3" name="C" show="yes">
+      <point x="210.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-c4" name="C" show="yes">
+      <point x="210.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-c5" name="C" show="yes">
+      <point x="210.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <compact-group id="802-1-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="210.0" y="460.0" />
+    </compact-group>
+    <atom id="802-1-o-carbonyl" name="O" show="yes">
+      <point x="265.0" y="147.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-h-aldehyde" name="H" show="yes">
+      <point x="152.0" y="152.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-h2" name="H" show="yes">
+      <point x="132.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-h3" name="H" show="yes">
+      <point x="132.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-h4" name="H" show="yes">
+      <point x="132.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-1-h5" name="H" show="yes">
+      <point x="132.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="802-1-b0" start="802-1-c1" end="802-1-c2" type="n1" />
+    <bond id="802-1-b1" start="802-1-c2" end="802-1-c3" type="n1" />
+    <bond id="802-1-b2" start="802-1-c3" end="802-1-c4" type="n1" />
+    <bond id="802-1-b3" start="802-1-c4" end="802-1-c5" type="n1" />
+    <bond id="802-1-b4" start="802-1-c5" end="802-1-ch2oh-6" type="n1" />
+    <bond id="802-1-b5" start="802-1-c1" end="802-1-o-carbonyl" type="n2" />
+    <bond id="802-1-b6" start="802-1-c1" end="802-1-h-aldehyde" type="n1" />
+    <bond id="802-1-b7" start="802-1-c2" end="802-1-o2" type="n1" />
+    <bond id="802-1-b8" start="802-1-c2" end="802-1-h2" type="n1" />
+    <bond id="802-1-b9" start="802-1-c3" end="802-1-o3" type="n1" />
+    <bond id="802-1-b10" start="802-1-c3" end="802-1-h3" type="n1" />
+    <bond id="802-1-b11" start="802-1-c4" end="802-1-o4" type="n1" />
+    <bond id="802-1-b12" start="802-1-c4" end="802-1-h4" type="n1" />
+    <bond id="802-1-b13" start="802-1-c5" end="802-1-o5" type="n1" />
+    <bond id="802-1-b14" start="802-1-c5" end="802-1-h5" type="n1" />
+  </molecule>
+  <text id="802-1-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="136.6" y="520.0" z="0" />
+    <ftext>D-allose</ftext>
+  </text>
+  <molecule id="802-2">
+    <atom id="802-2-c1" name="C" show="yes">
+      <point x="555.0" y="195.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-c2" name="C" show="yes">
+      <point x="555.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-c3" name="C" show="yes">
+      <point x="555.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-c4" name="C" show="yes">
+      <point x="555.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-c5" name="C" show="yes">
+      <point x="555.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <compact-group id="802-2-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="555.0" y="460.0" />
+    </compact-group>
+    <atom id="802-2-o-carbonyl" name="O" show="yes">
+      <point x="610.0" y="147.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-h-aldehyde" name="H" show="yes">
+      <point x="497.0" y="152.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="477.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-h2" name="H" show="yes">
+      <point x="633.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="633.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-h3" name="H" show="yes">
+      <point x="477.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="633.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-h4" name="H" show="yes">
+      <point x="477.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="633.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-2-h5" name="H" show="yes">
+      <point x="477.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="802-2-b0" start="802-2-c1" end="802-2-c2" type="n1" />
+    <bond id="802-2-b1" start="802-2-c2" end="802-2-c3" type="n1" />
+    <bond id="802-2-b2" start="802-2-c3" end="802-2-c4" type="n1" />
+    <bond id="802-2-b3" start="802-2-c4" end="802-2-c5" type="n1" />
+    <bond id="802-2-b4" start="802-2-c5" end="802-2-ch2oh-6" type="n1" />
+    <bond id="802-2-b5" start="802-2-c1" end="802-2-o-carbonyl" type="n2" />
+    <bond id="802-2-b6" start="802-2-c1" end="802-2-h-aldehyde" type="n1" />
+    <bond id="802-2-b7" start="802-2-c2" end="802-2-o2" type="n1" />
+    <bond id="802-2-b8" start="802-2-c2" end="802-2-h2" type="n1" />
+    <bond id="802-2-b9" start="802-2-c3" end="802-2-o3" type="n1" />
+    <bond id="802-2-b10" start="802-2-c3" end="802-2-h3" type="n1" />
+    <bond id="802-2-b11" start="802-2-c4" end="802-2-o4" type="n1" />
+    <bond id="802-2-b12" start="802-2-c4" end="802-2-h4" type="n1" />
+    <bond id="802-2-b13" start="802-2-c5" end="802-2-o5" type="n1" />
+    <bond id="802-2-b14" start="802-2-c5" end="802-2-h5" type="n1" />
+  </molecule>
+  <text id="802-2-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="472.4" y="520.0" z="0" />
+    <ftext>D-altrose</ftext>
+  </text>
+  <molecule id="802-3">
+    <atom id="802-3-c1" name="C" show="yes">
+      <point x="900.0" y="195.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-c2" name="C" show="yes">
+      <point x="900.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-c3" name="C" show="yes">
+      <point x="900.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-c4" name="C" show="yes">
+      <point x="900.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-c5" name="C" show="yes">
+      <point x="900.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <compact-group id="802-3-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="900.0" y="460.0" />
+    </compact-group>
+    <atom id="802-3-o-carbonyl" name="O" show="yes">
+      <point x="955.0" y="147.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-h-aldehyde" name="H" show="yes">
+      <point x="842.0" y="152.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="978.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-h2" name="H" show="yes">
+      <point x="822.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="822.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-h3" name="H" show="yes">
+      <point x="978.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="978.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-h4" name="H" show="yes">
+      <point x="822.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="978.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-3-h5" name="H" show="yes">
+      <point x="822.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <bond id="802-3-b0" start="802-3-c1" end="802-3-c2" type="n1" color="#236B9B" />
+    <bond id="802-3-b1" start="802-3-c2" end="802-3-c3" type="n1" color="#236B9B" />
+    <bond id="802-3-b2" start="802-3-c3" end="802-3-c4" type="n1" color="#236B9B" />
+    <bond id="802-3-b3" start="802-3-c4" end="802-3-c5" type="n1" color="#236B9B" />
+    <bond id="802-3-b4" start="802-3-c5" end="802-3-ch2oh-6" type="n1" color="#236B9B" />
+    <bond id="802-3-b5" start="802-3-c1" end="802-3-o-carbonyl" type="n2" color="#236B9B" />
+    <bond id="802-3-b6" start="802-3-c1" end="802-3-h-aldehyde" type="n1" color="#236B9B" />
+    <bond id="802-3-b7" start="802-3-c2" end="802-3-o2" type="n1" color="#236B9B" />
+    <bond id="802-3-b8" start="802-3-c2" end="802-3-h2" type="n1" color="#236B9B" />
+    <bond id="802-3-b9" start="802-3-c3" end="802-3-o3" type="n1" color="#236B9B" />
+    <bond id="802-3-b10" start="802-3-c3" end="802-3-h3" type="n1" color="#236B9B" />
+    <bond id="802-3-b11" start="802-3-c4" end="802-3-o4" type="n1" color="#236B9B" />
+    <bond id="802-3-b12" start="802-3-c4" end="802-3-h4" type="n1" color="#236B9B" />
+    <bond id="802-3-b13" start="802-3-c5" end="802-3-o5" type="n1" color="#236B9B" />
+    <bond id="802-3-b14" start="802-3-c5" end="802-3-h5" type="n1" color="#236B9B" />
+  </molecule>
+  <text id="802-3-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="817.4" y="520.0" z="0" />
+    <ftext>D-glucose</ftext>
+  </text>
+  <molecule id="802-4">
+    <atom id="802-4-c1" name="C" show="yes">
+      <point x="1245.0" y="195.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-c2" name="C" show="yes">
+      <point x="1245.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-c3" name="C" show="yes">
+      <point x="1245.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-c4" name="C" show="yes">
+      <point x="1245.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-c5" name="C" show="yes">
+      <point x="1245.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <compact-group id="802-4-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="1245.0" y="460.0" />
+    </compact-group>
+    <atom id="802-4-o-carbonyl" name="O" show="yes">
+      <point x="1300.0" y="147.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-h-aldehyde" name="H" show="yes">
+      <point x="1187.0" y="152.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1167.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-h2" name="H" show="yes">
+      <point x="1323.0" y="248.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1167.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-h3" name="H" show="yes">
+      <point x="1323.0" y="301.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1323.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-h4" name="H" show="yes">
+      <point x="1167.0" y="354.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1323.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-4-h5" name="H" show="yes">
+      <point x="1167.0" y="407.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <bond id="802-4-b0" start="802-4-c1" end="802-4-c2" type="n1" color="#236B9B" />
+    <bond id="802-4-b1" start="802-4-c2" end="802-4-c3" type="n1" color="#236B9B" />
+    <bond id="802-4-b2" start="802-4-c3" end="802-4-c4" type="n1" color="#236B9B" />
+    <bond id="802-4-b3" start="802-4-c4" end="802-4-c5" type="n1" color="#236B9B" />
+    <bond id="802-4-b4" start="802-4-c5" end="802-4-ch2oh-6" type="n1" color="#236B9B" />
+    <bond id="802-4-b5" start="802-4-c1" end="802-4-o-carbonyl" type="n2" color="#236B9B" />
+    <bond id="802-4-b6" start="802-4-c1" end="802-4-h-aldehyde" type="n1" color="#236B9B" />
+    <bond id="802-4-b7" start="802-4-c2" end="802-4-o2" type="n1" color="#236B9B" />
+    <bond id="802-4-b8" start="802-4-c2" end="802-4-h2" type="n1" color="#236B9B" />
+    <bond id="802-4-b9" start="802-4-c3" end="802-4-o3" type="n1" color="#236B9B" />
+    <bond id="802-4-b10" start="802-4-c3" end="802-4-h3" type="n1" color="#236B9B" />
+    <bond id="802-4-b11" start="802-4-c4" end="802-4-o4" type="n1" color="#236B9B" />
+    <bond id="802-4-b12" start="802-4-c4" end="802-4-h4" type="n1" color="#236B9B" />
+    <bond id="802-4-b13" start="802-4-c5" end="802-4-o5" type="n1" color="#236B9B" />
+    <bond id="802-4-b14" start="802-4-c5" end="802-4-h5" type="n1" color="#236B9B" />
+  </molecule>
+  <text id="802-4-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="1162.4" y="520.0" z="0" />
+    <ftext>D-mannose</ftext>
+  </text>
+  <molecule id="802-5">
+    <atom id="802-5-c1" name="C" show="yes">
+      <point x="210.0" y="660.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-c2" name="C" show="yes">
+      <point x="210.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-c3" name="C" show="yes">
+      <point x="210.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-c4" name="C" show="yes">
+      <point x="210.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-c5" name="C" show="yes">
+      <point x="210.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <compact-group id="802-5-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="210.0" y="925.0" />
+    </compact-group>
+    <atom id="802-5-o-carbonyl" name="O" show="yes">
+      <point x="265.0" y="612.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-h-aldehyde" name="H" show="yes">
+      <point x="152.0" y="617.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-h2" name="H" show="yes">
+      <point x="132.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-h3" name="H" show="yes">
+      <point x="132.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="132.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-h4" name="H" show="yes">
+      <point x="288.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="288.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-5-h5" name="H" show="yes">
+      <point x="132.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="802-5-b0" start="802-5-c1" end="802-5-c2" type="n1" />
+    <bond id="802-5-b1" start="802-5-c2" end="802-5-c3" type="n1" />
+    <bond id="802-5-b2" start="802-5-c3" end="802-5-c4" type="n1" />
+    <bond id="802-5-b3" start="802-5-c4" end="802-5-c5" type="n1" />
+    <bond id="802-5-b4" start="802-5-c5" end="802-5-ch2oh-6" type="n1" />
+    <bond id="802-5-b5" start="802-5-c1" end="802-5-o-carbonyl" type="n2" />
+    <bond id="802-5-b6" start="802-5-c1" end="802-5-h-aldehyde" type="n1" />
+    <bond id="802-5-b7" start="802-5-c2" end="802-5-o2" type="n1" />
+    <bond id="802-5-b8" start="802-5-c2" end="802-5-h2" type="n1" />
+    <bond id="802-5-b9" start="802-5-c3" end="802-5-o3" type="n1" />
+    <bond id="802-5-b10" start="802-5-c3" end="802-5-h3" type="n1" />
+    <bond id="802-5-b11" start="802-5-c4" end="802-5-o4" type="n1" />
+    <bond id="802-5-b12" start="802-5-c4" end="802-5-h4" type="n1" />
+    <bond id="802-5-b13" start="802-5-c5" end="802-5-o5" type="n1" />
+    <bond id="802-5-b14" start="802-5-c5" end="802-5-h5" type="n1" />
+  </molecule>
+  <text id="802-5-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="136.6" y="985.0" z="0" />
+    <ftext>D-gulose</ftext>
+  </text>
+  <molecule id="802-6">
+    <atom id="802-6-c1" name="C" show="yes">
+      <point x="555.0" y="660.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-c2" name="C" show="yes">
+      <point x="555.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-c3" name="C" show="yes">
+      <point x="555.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-c4" name="C" show="yes">
+      <point x="555.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-c5" name="C" show="yes">
+      <point x="555.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <compact-group id="802-6-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="555.0" y="925.0" />
+    </compact-group>
+    <atom id="802-6-o-carbonyl" name="O" show="yes">
+      <point x="610.0" y="612.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-h-aldehyde" name="H" show="yes">
+      <point x="497.0" y="617.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="477.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-h2" name="H" show="yes">
+      <point x="633.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="633.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-h3" name="H" show="yes">
+      <point x="477.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="477.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-h4" name="H" show="yes">
+      <point x="633.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="633.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-6-h5" name="H" show="yes">
+      <point x="477.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="802-6-b0" start="802-6-c1" end="802-6-c2" type="n1" />
+    <bond id="802-6-b1" start="802-6-c2" end="802-6-c3" type="n1" />
+    <bond id="802-6-b2" start="802-6-c3" end="802-6-c4" type="n1" />
+    <bond id="802-6-b3" start="802-6-c4" end="802-6-c5" type="n1" />
+    <bond id="802-6-b4" start="802-6-c5" end="802-6-ch2oh-6" type="n1" />
+    <bond id="802-6-b5" start="802-6-c1" end="802-6-o-carbonyl" type="n2" />
+    <bond id="802-6-b6" start="802-6-c1" end="802-6-h-aldehyde" type="n1" />
+    <bond id="802-6-b7" start="802-6-c2" end="802-6-o2" type="n1" />
+    <bond id="802-6-b8" start="802-6-c2" end="802-6-h2" type="n1" />
+    <bond id="802-6-b9" start="802-6-c3" end="802-6-o3" type="n1" />
+    <bond id="802-6-b10" start="802-6-c3" end="802-6-h3" type="n1" />
+    <bond id="802-6-b11" start="802-6-c4" end="802-6-o4" type="n1" />
+    <bond id="802-6-b12" start="802-6-c4" end="802-6-h4" type="n1" />
+    <bond id="802-6-b13" start="802-6-c5" end="802-6-o5" type="n1" />
+    <bond id="802-6-b14" start="802-6-c5" end="802-6-h5" type="n1" />
+  </molecule>
+  <text id="802-6-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="490.7" y="985.0" z="0" />
+    <ftext>D-idose</ftext>
+  </text>
+  <molecule id="802-7">
+    <atom id="802-7-c1" name="C" show="yes">
+      <point x="900.0" y="660.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-c2" name="C" show="yes">
+      <point x="900.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-c3" name="C" show="yes">
+      <point x="900.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-c4" name="C" show="yes">
+      <point x="900.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-c5" name="C" show="yes">
+      <point x="900.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <compact-group id="802-7-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="900.0" y="925.0" />
+    </compact-group>
+    <atom id="802-7-o-carbonyl" name="O" show="yes">
+      <point x="955.0" y="612.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-h-aldehyde" name="H" show="yes">
+      <point x="842.0" y="617.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="978.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-h2" name="H" show="yes">
+      <point x="822.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="822.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-h3" name="H" show="yes">
+      <point x="978.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="822.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-h4" name="H" show="yes">
+      <point x="978.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="978.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <atom id="802-7-h5" name="H" show="yes">
+      <point x="822.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#236B9B" />
+    </atom>
+    <bond id="802-7-b0" start="802-7-c1" end="802-7-c2" type="n1" color="#236B9B" />
+    <bond id="802-7-b1" start="802-7-c2" end="802-7-c3" type="n1" color="#236B9B" />
+    <bond id="802-7-b2" start="802-7-c3" end="802-7-c4" type="n1" color="#236B9B" />
+    <bond id="802-7-b3" start="802-7-c4" end="802-7-c5" type="n1" color="#236B9B" />
+    <bond id="802-7-b4" start="802-7-c5" end="802-7-ch2oh-6" type="n1" color="#236B9B" />
+    <bond id="802-7-b5" start="802-7-c1" end="802-7-o-carbonyl" type="n2" color="#236B9B" />
+    <bond id="802-7-b6" start="802-7-c1" end="802-7-h-aldehyde" type="n1" color="#236B9B" />
+    <bond id="802-7-b7" start="802-7-c2" end="802-7-o2" type="n1" color="#236B9B" />
+    <bond id="802-7-b8" start="802-7-c2" end="802-7-h2" type="n1" color="#236B9B" />
+    <bond id="802-7-b9" start="802-7-c3" end="802-7-o3" type="n1" color="#236B9B" />
+    <bond id="802-7-b10" start="802-7-c3" end="802-7-h3" type="n1" color="#236B9B" />
+    <bond id="802-7-b11" start="802-7-c4" end="802-7-o4" type="n1" color="#236B9B" />
+    <bond id="802-7-b12" start="802-7-c4" end="802-7-h4" type="n1" color="#236B9B" />
+    <bond id="802-7-b13" start="802-7-c5" end="802-7-o5" type="n1" color="#236B9B" />
+    <bond id="802-7-b14" start="802-7-c5" end="802-7-h5" type="n1" color="#236B9B" />
+  </molecule>
+  <text id="802-7-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="799.0" y="985.0" z="0" />
+    <ftext>D-galactose</ftext>
+  </text>
+  <molecule id="802-8">
+    <atom id="802-8-c1" name="C" show="yes">
+      <point x="1245.0" y="660.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-c2" name="C" show="yes">
+      <point x="1245.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-c3" name="C" show="yes">
+      <point x="1245.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-c4" name="C" show="yes">
+      <point x="1245.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-c5" name="C" show="yes">
+      <point x="1245.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <compact-group id="802-8-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="1245.0" y="925.0" />
+    </compact-group>
+    <atom id="802-8-o-carbonyl" name="O" show="yes">
+      <point x="1300.0" y="612.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-h-aldehyde" name="H" show="yes">
+      <point x="1187.0" y="617.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1167.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-h2" name="H" show="yes">
+      <point x="1323.0" y="713.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1167.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-h3" name="H" show="yes">
+      <point x="1323.0" y="766.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1167.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-h4" name="H" show="yes">
+      <point x="1323.0" y="819.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1323.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <atom id="802-8-h5" name="H" show="yes">
+      <point x="1167.0" y="872.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="802-8-b0" start="802-8-c1" end="802-8-c2" type="n1" />
+    <bond id="802-8-b1" start="802-8-c2" end="802-8-c3" type="n1" />
+    <bond id="802-8-b2" start="802-8-c3" end="802-8-c4" type="n1" />
+    <bond id="802-8-b3" start="802-8-c4" end="802-8-c5" type="n1" />
+    <bond id="802-8-b4" start="802-8-c5" end="802-8-ch2oh-6" type="n1" />
+    <bond id="802-8-b5" start="802-8-c1" end="802-8-o-carbonyl" type="n2" />
+    <bond id="802-8-b6" start="802-8-c1" end="802-8-h-aldehyde" type="n1" />
+    <bond id="802-8-b7" start="802-8-c2" end="802-8-o2" type="n1" />
+    <bond id="802-8-b8" start="802-8-c2" end="802-8-h2" type="n1" />
+    <bond id="802-8-b9" start="802-8-c3" end="802-8-o3" type="n1" />
+    <bond id="802-8-b10" start="802-8-c3" end="802-8-h3" type="n1" />
+    <bond id="802-8-b11" start="802-8-c4" end="802-8-o4" type="n1" />
+    <bond id="802-8-b12" start="802-8-c4" end="802-8-h4" type="n1" />
+    <bond id="802-8-b13" start="802-8-c5" end="802-8-o5" type="n1" />
+    <bond id="802-8-b14" start="802-8-c5" end="802-8-h5" type="n1" />
+  </molecule>
+  <text id="802-8-caption">
+    <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    <point x="1171.6" y="985.0" z="0" />
+    <ftext>D-talose</ftext>
+  </text>
+  <text id="802-carbon-number-1">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="183.0" z="0" />
+    <ftext>1</ftext>
+  </text>
+  <text id="802-carbon-number-2">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="236.0" z="0" />
+    <ftext>2</ftext>
+  </text>
+  <text id="802-carbon-number-3">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="289.0" z="0" />
+    <ftext>3</ftext>
+  </text>
+  <text id="802-carbon-number-4">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="342.0" z="0" />
+    <ftext>4</ftext>
+  </text>
+  <text id="802-carbon-number-5">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="395.0" z="0" />
+    <ftext>5</ftext>
+  </text>
+  <text id="802-carbon-number-6">
+    <font family="Atkinson Hyperlegible Next" size="32" color="#111111" />
+    <point x="72.0" y="448.0" z="0" />
+    <ftext>6</ftext>
+  </text>
+</cdml>

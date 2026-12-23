@@ -64,57 +64,54 @@ hidden: true
 
 @top-right
 
-![Slide image 3](assets/lect08d-carbs_3-oligosaccharides/image_003.jpg)
+![Slide image 3](assets/lect08d-carbs_3-oligosaccharides/image_003.drawn.svg)
 
 @bottom-right
 
 ![Slide image 4](assets/lect08d-carbs_3-oligosaccharides/image_004.jpg)
 
 === layout: one-panel
-@replaceme
 
 # [*Sucrose Glc(&#945;1&#8594;&#946;2)Fru*]{color=#0099FF}
 
 @body
 
-![Slide image 5](assets/lect08d-carbs_3-oligosaccharides/image_005.jpg)
+![Slide image 5](assets/lect08d-carbs_3-oligosaccharides/image_005.drawn.svg)
 
 === layout: one-panel
-@replaceme
 
 # [*Lactose Gal(&#946;1&#8594;4)Glc*]{color=#0099FF}
 
 @body
 
-![Slide image 6](assets/lect08d-carbs_3-oligosaccharides/image_006.jpg)
+![Slide image 6](assets/lect08d-carbs_3-oligosaccharides/image_006.drawn.svg)
 
 === layout: one-panel
-@replaceme
 
 # [*Maltose Glc(&#945;1&#8594;4)Glc*]{color=#0099FF}
 
 @body
 
-![Slide image 7](assets/lect08d-carbs_3-oligosaccharides/image_007.jpg)
+![Slide image 7](assets/lect08d-carbs_3-oligosaccharides/image_007.drawn.svg)
 
 === layout: section
 
 # Sugar Drawing Activity Part 2\: Draw the disaccharides
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Take a Minute to Draw Some Sugar*
 
-@body
+@left
 
-![Slide image 8](assets/lect08d-carbs_3-oligosaccharides/image_008.png)
-
-![Slide image 9](assets/lect08d-carbs_3-oligosaccharides/image_009.png)
+![Slide image 8](assets/lect08d-carbs_3-oligosaccharides/image_008.drawn.svg)
 
 - sucrose
-
 - [needs to be flipped]{color=blue}
+
+@right
+
+![Slide image 9](assets/lect08d-carbs_3-oligosaccharides/image_009.drawn.svg)
 
 - lactose
 
@@ -128,7 +125,11 @@ hidden: true
 
 @body
 
-![Slide image 10](assets/lect08d-carbs_3-oligosaccharides/image_010.jpg)
+![Slide image 10](assets/lect08d-carbs_3-oligosaccharides/image_010.drawn.svg)
+
+@speaker-notes
+
+The copper labels show changes in oxidation state. Two Cu(I) ions contribute to each Cu₂O formula unit. Use the diagram to trace the redox changes. It omits stoichiometric coefficients.
 
 === layout: one-panel
 
@@ -136,7 +137,7 @@ hidden: true
 
 @body
 
-![Slide image 11](assets/lect08d-carbs_3-oligosaccharides/image_011.png)
+![Slide image 11](assets/lect08d-carbs_3-oligosaccharides/image_011.drawn.svg)
 
 === layout: one-panel
 
@@ -382,118 +383,128 @@ hidden: true
 
 - Answer\: E
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+@left
 
-@body
+![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_031.drawn.svg)
 
+@right
+
+- What disaccharide is this?
+- (A) Glucose, (B) Sucrose, (C) Maltose
+- (D) Fructose, (E) Galactose, (F) Lactose
+
+=> appear
 - Maltose
 
-![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_031.png)
+=== layout: two-panels
+
+@left
+
+![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_008.drawn.svg)
+
+@right
 
 - What disaccharide is this?
 - (A) Glucose, (B) Sucrose, (C) Maltose
 - (D) Fructose, (E) Galactose, (F) Lactose
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
+=> appear
 - Sucrose
 
-![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_008.png)
+=== layout: two-panels
+
+@left
+
+![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_009.drawn.svg)
+
+@right
 
 - What disaccharide is this?
 - (A) Glucose, (B) Sucrose, (C) Maltose
 - (D) Fructose, (E) Galactose, (F) Lactose
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
+=> appear
 - Lactose
-
-![Slide image 31](assets/lect08d-carbs_3-oligosaccharides/image_009.png)
-
-- What disaccharide is this?
-- (A) Glucose, (B) Sucrose, (C) Maltose
-- (D) Fructose, (E) Galactose, (F) Lactose
 
 === layout: section
 
 # Glycosidic Bond Review
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
-@body
+@left
 
 ![Slide image 32](assets/lect08d-carbs_3-oligosaccharides/image_032.png)
 
-- &#945;1&#8594;4
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
 
-=== layout: one-panel
-@replaceme
+=> appear
+- &#945;1&#8594;4
+
+=== layout: two-panels
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
-@body
+@left
 
 ![Slide image 33](assets/lect08d-carbs_3-oligosaccharides/image_033.png)
 
-- &#946;1&#8594;4
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
 
-=== layout: one-panel
-@replaceme
+=> appear
+- &#946;1&#8594;4
+
+=== layout: two-panels
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
-@body
+@left
 
 ![Slide image 34](assets/lect08d-carbs_3-oligosaccharides/image_034.png)
 
-- &#945;1&#8594;6
+melibiose
 
-- melibiose
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
 
-=== layout: one-panel
-@replaceme
+=> appear
+- &#945;1&#8594;6
+
+=== layout: two-panels
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
-@body
+@left
 
 ![Slide image 35](assets/lect08d-carbs_3-oligosaccharides/image_035.png)
 
-- &#946;1&#8594;4
+lactose
 
-- lactose
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
 
+=> appear
+- &#946;1&#8594;4
+
 === layout: two-panels
-@replaceme
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
@@ -501,36 +512,39 @@ hidden: true
 
 ![Slide image 36](assets/lect08d-carbs_3-oligosaccharides/image_036.png)
 
-- &#945;1&#8594;&#945;1
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
 
-@right
+=> appear
+- &#945;1&#8594;&#945;1
 
-- [glucose]{color=red}
-- [is spun]{color=red}
-- [around]{color=red}
+=> appear
+- [glucose is spun around]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *What type of glycosidic bond? &#945; or &#946;*
 
-@body
+@left
 
 ![Slide image 37](assets/lect08d-carbs_3-oligosaccharides/image_037.png)
 
-- &#945;1&#8594;&#946;2
+sucrose
 
-- [cis &#8594; &#946;]{color=red}
-
-- sucrose
+@right
 
 - What glycosidic bond is this?
 - (A) &#945;, (B) &#946;,
 - (C) 1->4, (D) 1->6, (E) other
+
+=> appear
+- &#945;1&#8594;&#946;2
+
+=> appear
+- [cis &#8594; &#946;]{color=red}
 
 === layout: section
 @replaceme

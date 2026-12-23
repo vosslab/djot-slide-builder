@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <standard font_family="Atkinson Hyperlegible Next" font_size="38" line_color="#111111" line_width="3.2px" area_color="none" />
+  <paper type="custom" orientation="landscape" size_x="292.806" size_y="486.833" crop_svg="1" crop_margin="28" />
+  <rect id="792-blue-frame" x1="72.0" y1="100.0" x2="1320.0" y2="790.0" width="7.0" line_color="#83C0F2" />
+  <rect id="792-d-highlight-oh" x1="409.0" y1="527.0" x2="477.0" y2="581.0" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <molecule id="792-d">
+    <atom id="792-d-c1" name="C" show="yes">
+      <point x="365.0" y="202.0" z="0" />
+    </atom>
+    <atom id="792-d-c2" name="C" show="yes">
+      <point x="365.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-d-c3" name="C" show="yes">
+      <point x="365.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-d-c4" name="C" show="yes">
+      <point x="365.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-d-c5" name="C" show="yes">
+      <point x="365.0" y="554.0" z="0" />
+    </atom>
+    <compact-group id="792-d-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="365.0" y="642.0" />
+    </compact-group>
+    <atom id="792-d-o-carbonyl" name="O" show="yes">
+      <point x="420.0" y="154.0" z="0" />
+    </atom>
+    <atom id="792-d-h-aldehyde" name="H" show="yes">
+      <point x="307.0" y="159.0" z="0" />
+    </atom>
+    <atom id="792-d-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="443.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-d-h2" name="H" show="yes">
+      <point x="287.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-d-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="287.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-d-h3" name="H" show="yes">
+      <point x="443.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-d-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="443.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-d-h4" name="H" show="yes">
+      <point x="287.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-d-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="443.0" y="554.0" z="0" />
+    </atom>
+    <atom id="792-d-h5" name="H" show="yes">
+      <point x="287.0" y="554.0" z="0" />
+    </atom>
+    <bond id="792-d-b0" start="792-d-c1" end="792-d-c2" type="n1" />
+    <bond id="792-d-b1" start="792-d-c2" end="792-d-c3" type="n1" />
+    <bond id="792-d-b2" start="792-d-c3" end="792-d-c4" type="n1" />
+    <bond id="792-d-b3" start="792-d-c4" end="792-d-c5" type="n1" />
+    <bond id="792-d-b4" start="792-d-c5" end="792-d-ch2oh-6" type="n1" />
+    <bond id="792-d-b5" start="792-d-c1" end="792-d-o-carbonyl" type="n2" />
+    <bond id="792-d-b6" start="792-d-c1" end="792-d-h-aldehyde" type="n1" />
+    <bond id="792-d-b7" start="792-d-c2" end="792-d-o2" type="n1" />
+    <bond id="792-d-b8" start="792-d-c2" end="792-d-h2" type="n1" />
+    <bond id="792-d-b9" start="792-d-c3" end="792-d-o3" type="n1" />
+    <bond id="792-d-b10" start="792-d-c3" end="792-d-h3" type="n1" />
+    <bond id="792-d-b11" start="792-d-c4" end="792-d-o4" type="n1" />
+    <bond id="792-d-b12" start="792-d-c4" end="792-d-h4" type="n1" />
+    <bond id="792-d-b13" start="792-d-c5" end="792-d-o5" type="n1" />
+    <bond id="792-d-b14" start="792-d-c5" end="792-d-h5" type="n1" />
+  </molecule>
+  <text id="792-d-caption" background-color="#FFF200">
+    <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
+    <point x="267.8" y="700.0" z="0" />
+    <ftext>D-glucose</ftext>
+  </text>
+  <rect id="792-l-highlight-oh" x1="903.0" y1="527.0" x2="971.0" y2="581.0" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <molecule id="792-l">
+    <atom id="792-l-c1" name="C" show="yes">
+      <point x="1015.0" y="202.0" z="0" />
+    </atom>
+    <atom id="792-l-c2" name="C" show="yes">
+      <point x="1015.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-l-c3" name="C" show="yes">
+      <point x="1015.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-l-c4" name="C" show="yes">
+      <point x="1015.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-l-c5" name="C" show="yes">
+      <point x="1015.0" y="554.0" z="0" />
+    </atom>
+    <compact-group id="792-l-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="1015.0" y="642.0" />
+    </compact-group>
+    <atom id="792-l-o-carbonyl" name="O" show="yes">
+      <point x="1070.0" y="154.0" z="0" />
+    </atom>
+    <atom id="792-l-h-aldehyde" name="H" show="yes">
+      <point x="957.0" y="159.0" z="0" />
+    </atom>
+    <atom id="792-l-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="937.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-l-h2" name="H" show="yes">
+      <point x="1093.0" y="290.0" z="0" />
+    </atom>
+    <atom id="792-l-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1093.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-l-h3" name="H" show="yes">
+      <point x="937.0" y="378.0" z="0" />
+    </atom>
+    <atom id="792-l-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="937.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-l-h4" name="H" show="yes">
+      <point x="1093.0" y="466.0" z="0" />
+    </atom>
+    <atom id="792-l-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="937.0" y="554.0" z="0" />
+    </atom>
+    <atom id="792-l-h5" name="H" show="yes">
+      <point x="1093.0" y="554.0" z="0" />
+    </atom>
+    <bond id="792-l-b0" start="792-l-c1" end="792-l-c2" type="n1" />
+    <bond id="792-l-b1" start="792-l-c2" end="792-l-c3" type="n1" />
+    <bond id="792-l-b2" start="792-l-c3" end="792-l-c4" type="n1" />
+    <bond id="792-l-b3" start="792-l-c4" end="792-l-c5" type="n1" />
+    <bond id="792-l-b4" start="792-l-c5" end="792-l-ch2oh-6" type="n1" />
+    <bond id="792-l-b5" start="792-l-c1" end="792-l-o-carbonyl" type="n2" />
+    <bond id="792-l-b6" start="792-l-c1" end="792-l-h-aldehyde" type="n1" />
+    <bond id="792-l-b7" start="792-l-c2" end="792-l-o2" type="n1" />
+    <bond id="792-l-b8" start="792-l-c2" end="792-l-h2" type="n1" />
+    <bond id="792-l-b9" start="792-l-c3" end="792-l-o3" type="n1" />
+    <bond id="792-l-b10" start="792-l-c3" end="792-l-h3" type="n1" />
+    <bond id="792-l-b11" start="792-l-c4" end="792-l-o4" type="n1" />
+    <bond id="792-l-b12" start="792-l-c4" end="792-l-h4" type="n1" />
+    <bond id="792-l-b13" start="792-l-c5" end="792-l-o5" type="n1" />
+    <bond id="792-l-b14" start="792-l-c5" end="792-l-h5" type="n1" />
+  </molecule>
+  <text id="792-l-caption" background-color="#FFF200">
+    <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
+    <point x="917.8" y="700.0" z="0" />
+    <ftext>L-glucose</ftext>
+  </text>
+</cdml>

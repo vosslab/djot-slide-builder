@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="490" viewBox="0 0 1120 490" role="img" aria-labelledby="title-638 desc-638" data-source-slide="lect06xxx-advanced_kinetics:50-51">
+<title id="title-638">Protonation states in the enzyme reaction</title>
+<desc id="desc-638">Three aligned vertical columns show E, EH, and EH₂; X, XH, and XH₂; and E, EH, and EH₂. The horizontal equilibria are EH plus S ⇌ XH ⇌ EH plus P, with k₁ and k₋₁ on the first pair and k₂ and k₋₂ on the second.</desc>
+<g fill="#17324D" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" font-size="46" font-weight="400">
+<text x="200" y="82" text-anchor="middle">E</text><text x="200" y="267" text-anchor="middle">EH</text><text x="200" y="447" text-anchor="middle">EH</text><text x="233" y="461" font-size="30">2</text>
+<text x="560" y="82" text-anchor="middle">X</text><text x="560" y="267" text-anchor="middle">XH</text><text x="560" y="447" text-anchor="middle">XH</text><text x="596" y="461" font-size="30">2</text>
+<text x="920" y="82" text-anchor="middle">E</text><text x="920" y="267" text-anchor="middle">EH</text><text x="920" y="447" text-anchor="middle">EH</text><text x="953" y="461" font-size="30">2</text>
+<text x="311" y="267" text-anchor="middle">+ S</text><text x="1031" y="267" text-anchor="middle">+ P</text>
+</g>
+<g fill="#087481" stroke="#087481" stroke-width="4" stroke-linecap="butt">
+<!-- Six separated reversible vertical pairs; shaft lines stop at the filled triangle bases. -->
+<line x1="189" y1="207" x2="189" y2="109"/><path d="M 182 109 L 189 99 L 196 109 Z"/>
+<line x1="211" y1="99" x2="211" y2="197"/><path d="M 204 197 L 211 207 L 218 197 Z"/>
+<line x1="549" y1="207" x2="549" y2="109"/><path d="M 542 109 L 549 99 L 556 109 Z"/>
+<line x1="571" y1="99" x2="571" y2="197"/><path d="M 564 197 L 571 207 L 578 197 Z"/>
+<line x1="909" y1="207" x2="909" y2="109"/><path d="M 902 109 L 909 99 L 916 109 Z"/>
+<line x1="931" y1="99" x2="931" y2="197"/><path d="M 924 197 L 931 207 L 938 197 Z"/>
+<line x1="189" y1="390" x2="189" y2="296"/><path d="M 182 296 L 189 286 L 196 296 Z"/>
+<line x1="211" y1="286" x2="211" y2="380"/><path d="M 204 380 L 211 390 L 218 380 Z"/>
+<line x1="549" y1="390" x2="549" y2="296"/><path d="M 542 296 L 549 286 L 556 296 Z"/>
+<line x1="571" y1="286" x2="571" y2="380"/><path d="M 564 380 L 571 390 L 578 380 Z"/>
+<line x1="909" y1="390" x2="909" y2="296"/><path d="M 902 296 L 909 286 L 916 296 Z"/>
+<line x1="931" y1="286" x2="931" y2="380"/><path d="M 924 380 L 931 390 L 938 380 Z"/>
+<!-- Horizontal equilibria aligned around the center of the reaction labels. -->
+<line x1="375" y1="239" x2="475" y2="239"/><path d="M 475 231 L 491 239 L 475 247 Z"/>
+<line x1="391" y1="261" x2="491" y2="261"/><path d="M 391 253 L 375 261 L 391 269 Z"/>
+<line x1="629" y1="239" x2="849" y2="239"/><path d="M 849 231 L 865 239 L 849 247 Z"/>
+<line x1="645" y1="261" x2="865" y2="261"/><path d="M 645 253 L 629 261 L 645 269 Z"/>
+</g>
+<g fill="#17324D" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" font-style="italic">
+<text x="420" y="193" text-anchor="end" font-size="32">k</text><text x="424" y="203" font-size="23">1</text>
+<text x="420" y="296" text-anchor="end" font-size="32">k</text><text x="424" y="306" font-size="23">−1</text>
+<text x="700" y="193" text-anchor="end" font-size="32">k</text><text x="704" y="203" font-size="23">2</text>
+<text x="700" y="296" text-anchor="end" font-size="32">k</text><text x="704" y="306" font-size="23">−2</text>
+</g>
+</svg>

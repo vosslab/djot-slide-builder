@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <standard font_family="Atkinson Hyperlegible Next" font_size="38" line_color="#111111" line_width="3.2px" area_color="none" />
+  <paper type="custom" orientation="landscape" size_x="246.944" size_y="479.778" crop_svg="1" crop_margin="28" />
+  <text id="782-title">
+    <font family="Atkinson Hyperlegible Next" size="42" color="#372C78" />
+    <point x="540.0" y="78.0" z="0" />
+    <ftext>3-Ketohexoses</ftext>
+  </text>
+  <molecule id="782-1">
+    <compact-group id="782-1-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+      <point x="190.0" y="160.0" />
+    </compact-group>
+    <atom id="782-1-c2" name="C" show="yes">
+      <point x="190.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-1-c3" name="C" show="yes">
+      <point x="190.0" y="314.0" z="0" />
+    </atom>
+    <atom id="782-1-c4" name="C" show="yes">
+      <point x="190.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-1-c5" name="C" show="yes">
+      <point x="190.0" y="468.0" z="0" />
+    </atom>
+    <compact-group id="782-1-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="190.0" y="545.0" />
+    </compact-group>
+    <atom id="782-1-o-carbonyl" name="O" show="yes">
+      <point x="272.0" y="314.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
+    </atom>
+    <atom id="782-1-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="268.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-1-h2" name="H" show="yes">
+      <point x="112.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-1-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="268.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-1-h4" name="H" show="yes">
+      <point x="112.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-1-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="268.0" y="468.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#E23A32" />
+    </atom>
+    <atom id="782-1-h5" name="H" show="yes">
+      <point x="112.0" y="468.0" z="0" />
+    </atom>
+    <bond id="782-1-b0" start="782-1-ch2oh-1" end="782-1-c2" type="n1" />
+    <bond id="782-1-b1" start="782-1-c2" end="782-1-c3" type="n1" />
+    <bond id="782-1-b2" start="782-1-c3" end="782-1-c4" type="n1" />
+    <bond id="782-1-b3" start="782-1-c4" end="782-1-c5" type="n1" />
+    <bond id="782-1-b4" start="782-1-c5" end="782-1-ch2oh-6" type="n1" />
+    <bond id="782-1-b5" start="782-1-c3" end="782-1-o-carbonyl" type="n2" />
+    <bond id="782-1-b6" start="782-1-c2" end="782-1-o2" type="n1" />
+    <bond id="782-1-b7" start="782-1-c2" end="782-1-h2" type="n1" />
+    <bond id="782-1-b8" start="782-1-c4" end="782-1-o4" type="n1" />
+    <bond id="782-1-b9" start="782-1-c4" end="782-1-h4" type="n1" />
+    <bond id="782-1-b10" start="782-1-c5" end="782-1-o5" type="n1" />
+    <bond id="782-1-b11" start="782-1-c5" end="782-1-h5" type="n1" />
+  </molecule>
+  <molecule id="782-2">
+    <compact-group id="782-2-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+      <point x="520.0" y="160.0" />
+    </compact-group>
+    <atom id="782-2-c2" name="C" show="yes">
+      <point x="520.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-2-c3" name="C" show="yes">
+      <point x="520.0" y="314.0" z="0" />
+    </atom>
+    <atom id="782-2-c4" name="C" show="yes">
+      <point x="520.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-2-c5" name="C" show="yes">
+      <point x="520.0" y="468.0" z="0" />
+    </atom>
+    <compact-group id="782-2-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="520.0" y="545.0" />
+    </compact-group>
+    <atom id="782-2-o-carbonyl" name="O" show="yes">
+      <point x="602.0" y="314.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
+    </atom>
+    <atom id="782-2-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="442.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-2-h2" name="H" show="yes">
+      <point x="598.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-2-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="598.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-2-h4" name="H" show="yes">
+      <point x="442.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-2-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="598.0" y="468.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#E23A32" />
+    </atom>
+    <atom id="782-2-h5" name="H" show="yes">
+      <point x="442.0" y="468.0" z="0" />
+    </atom>
+    <bond id="782-2-b0" start="782-2-ch2oh-1" end="782-2-c2" type="n1" />
+    <bond id="782-2-b1" start="782-2-c2" end="782-2-c3" type="n1" />
+    <bond id="782-2-b2" start="782-2-c3" end="782-2-c4" type="n1" />
+    <bond id="782-2-b3" start="782-2-c4" end="782-2-c5" type="n1" />
+    <bond id="782-2-b4" start="782-2-c5" end="782-2-ch2oh-6" type="n1" />
+    <bond id="782-2-b5" start="782-2-c3" end="782-2-o-carbonyl" type="n2" />
+    <bond id="782-2-b6" start="782-2-c2" end="782-2-o2" type="n1" />
+    <bond id="782-2-b7" start="782-2-c2" end="782-2-h2" type="n1" />
+    <bond id="782-2-b8" start="782-2-c4" end="782-2-o4" type="n1" />
+    <bond id="782-2-b9" start="782-2-c4" end="782-2-h4" type="n1" />
+    <bond id="782-2-b10" start="782-2-c5" end="782-2-o5" type="n1" />
+    <bond id="782-2-b11" start="782-2-c5" end="782-2-h5" type="n1" />
+  </molecule>
+  <molecule id="782-3">
+    <compact-group id="782-3-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+      <point x="850.0" y="160.0" />
+    </compact-group>
+    <atom id="782-3-c2" name="C" show="yes">
+      <point x="850.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-3-c3" name="C" show="yes">
+      <point x="850.0" y="314.0" z="0" />
+    </atom>
+    <atom id="782-3-c4" name="C" show="yes">
+      <point x="850.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-3-c5" name="C" show="yes">
+      <point x="850.0" y="468.0" z="0" />
+    </atom>
+    <compact-group id="782-3-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="850.0" y="545.0" />
+    </compact-group>
+    <atom id="782-3-o-carbonyl" name="O" show="yes">
+      <point x="932.0" y="314.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
+    </atom>
+    <atom id="782-3-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="928.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-3-h2" name="H" show="yes">
+      <point x="772.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-3-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="772.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-3-h4" name="H" show="yes">
+      <point x="928.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-3-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="928.0" y="468.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#E23A32" />
+    </atom>
+    <atom id="782-3-h5" name="H" show="yes">
+      <point x="772.0" y="468.0" z="0" />
+    </atom>
+    <bond id="782-3-b0" start="782-3-ch2oh-1" end="782-3-c2" type="n1" />
+    <bond id="782-3-b1" start="782-3-c2" end="782-3-c3" type="n1" />
+    <bond id="782-3-b2" start="782-3-c3" end="782-3-c4" type="n1" />
+    <bond id="782-3-b3" start="782-3-c4" end="782-3-c5" type="n1" />
+    <bond id="782-3-b4" start="782-3-c5" end="782-3-ch2oh-6" type="n1" />
+    <bond id="782-3-b5" start="782-3-c3" end="782-3-o-carbonyl" type="n2" />
+    <bond id="782-3-b6" start="782-3-c2" end="782-3-o2" type="n1" />
+    <bond id="782-3-b7" start="782-3-c2" end="782-3-h2" type="n1" />
+    <bond id="782-3-b8" start="782-3-c4" end="782-3-o4" type="n1" />
+    <bond id="782-3-b9" start="782-3-c4" end="782-3-h4" type="n1" />
+    <bond id="782-3-b10" start="782-3-c5" end="782-3-o5" type="n1" />
+    <bond id="782-3-b11" start="782-3-c5" end="782-3-h5" type="n1" />
+  </molecule>
+  <molecule id="782-4">
+    <compact-group id="782-4-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+      <point x="1180.0" y="160.0" />
+    </compact-group>
+    <atom id="782-4-c2" name="C" show="yes">
+      <point x="1180.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-4-c3" name="C" show="yes">
+      <point x="1180.0" y="314.0" z="0" />
+    </atom>
+    <atom id="782-4-c4" name="C" show="yes">
+      <point x="1180.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-4-c5" name="C" show="yes">
+      <point x="1180.0" y="468.0" z="0" />
+    </atom>
+    <compact-group id="782-4-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <point x="1180.0" y="545.0" />
+    </compact-group>
+    <atom id="782-4-o-carbonyl" name="O" show="yes">
+      <point x="1262.0" y="314.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
+    </atom>
+    <atom id="782-4-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1102.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-4-h2" name="H" show="yes">
+      <point x="1258.0" y="237.0" z="0" />
+    </atom>
+    <atom id="782-4-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1102.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-4-h4" name="H" show="yes">
+      <point x="1258.0" y="391.0" z="0" />
+    </atom>
+    <atom id="782-4-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="1258.0" y="468.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="38" color="#E23A32" />
+    </atom>
+    <atom id="782-4-h5" name="H" show="yes">
+      <point x="1102.0" y="468.0" z="0" />
+    </atom>
+    <bond id="782-4-b0" start="782-4-ch2oh-1" end="782-4-c2" type="n1" />
+    <bond id="782-4-b1" start="782-4-c2" end="782-4-c3" type="n1" />
+    <bond id="782-4-b2" start="782-4-c3" end="782-4-c4" type="n1" />
+    <bond id="782-4-b3" start="782-4-c4" end="782-4-c5" type="n1" />
+    <bond id="782-4-b4" start="782-4-c5" end="782-4-ch2oh-6" type="n1" />
+    <bond id="782-4-b5" start="782-4-c3" end="782-4-o-carbonyl" type="n2" />
+    <bond id="782-4-b6" start="782-4-c2" end="782-4-o2" type="n1" />
+    <bond id="782-4-b7" start="782-4-c2" end="782-4-h2" type="n1" />
+    <bond id="782-4-b8" start="782-4-c4" end="782-4-o4" type="n1" />
+    <bond id="782-4-b9" start="782-4-c4" end="782-4-h4" type="n1" />
+    <bond id="782-4-b10" start="782-4-c5" end="782-4-o5" type="n1" />
+    <bond id="782-4-b11" start="782-4-c5" end="782-4-h5" type="n1" />
+  </molecule>
+</cdml>

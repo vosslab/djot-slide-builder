@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="126 72 448 353">
+  <g fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 200 L280 130 L400 130 L480 200"/>
+    <circle cx="400" cy="130" r="18" stroke="none" fill="white"/><text x="400" y="143" text-anchor="middle" font-family="Arial" font-size="36" fill="black" stroke="none">O</text>
+    <path d="M200 200 L272 300 L288 300 Z" fill="#000" stroke="none"/>
+    <path d="M480 200 L392 300 L408 300 Z" fill="#000" stroke="none"/>
+    <path d="M280 300 L400 300" stroke-width="14"/>
+    <path d="M480 200 L480 152 M400 300 L400 358 M280 300 L280 263 M200 200 L200 258 M280 130 L280 162"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="33" fill="#000">
+    <text x="467" y="146">OH</text>
+    <text x="387" y="390">OH</text>
+    <text x="267" y="257">OH</text>
+    <text x="187" y="290">OH</text>
+    <text x="267" y="193">CH₂OH</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="23" fill="#000" text-anchor="middle">
+    <text x="498" y="221">1</text><text x="372" y="330">2</text><text x="259" y="332">3</text>
+    <text x="169" y="208">4</text><text x="264" y="111">5</text><text x="251" y="194">6</text>
+  </g>
+</svg>

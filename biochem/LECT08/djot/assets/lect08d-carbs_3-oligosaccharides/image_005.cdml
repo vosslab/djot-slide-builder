@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <paper type="custom" orientation="landscape" size_x="210" size_y="410" crop_svg="1" crop_margin="28" />
+  <molecule id="sucrose">
+    <atom id="g_o5" name="O"><point x="320" y="130"/><font family="Atkinson Hyperlegible Next" size="36" color="#111111"/></atom>
+    <atom id="g_c1" name="C"><point x="420" y="190"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_c2" name="C"><point x="390" y="320"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_c3" name="C"><point x="260" y="320"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_c4" name="C"><point x="200" y="190"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_c5" name="C"><point x="260" y="130"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_c6" name="C"><point x="260" y="65"/><font size="0.01" color="#111111"/></atom>
+    <atom id="g_o6" name="O" hydrogens="on" explicit_hydrogens="1"><point x="190" y="65"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_o5" name="O"><point x="880" y="130"/><font family="Atkinson Hyperlegible Next" size="36" color="#111111"/></atom>
+    <atom id="f_c2" name="C"><point x="760" y="190"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_c3" name="C"><point x="800" y="320"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_c4" name="C"><point x="930" y="320"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_c5" name="C"><point x="970" y="190"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_c1" name="C"><point x="760" y="105"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_o1" name="O" hydrogens="on" explicit_hydrogens="1"><point x="690" y="105"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_c6" name="C"><point x="970" y="265"/><font size="0.01" color="#111111"/></atom>
+    <atom id="f_o6" name="O" hydrogens="on" explicit_hydrogens="1"><point x="1040" y="265"/><font size="0.01" color="#111111"/></atom>
+    <atom id="bridge_o" name="O"><point x="595" y="340"/><font family="Atkinson Hyperlegible Next" size="36" color="#111111"/></atom>
+    <atom id="g_h1" name="H"><point x="420" y="135"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_h2" name="H"><point x="390" y="268"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_o2" name="O" hydrogens="on" explicit_hydrogens="1"><point x="390" y="385"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_o3" name="O" hydrogens="on" explicit_hydrogens="1"><point x="260" y="260"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_h3" name="H"><point x="260" y="390"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_h4" name="H"><point x="200" y="140"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_o4" name="O" hydrogens="on" explicit_hydrogens="1"><point x="200" y="265"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="g_h5" name="H"><point x="260" y="185"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="f_h3" name="H"><point x="800" y="265"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="f_o3" name="O" hydrogens="on" explicit_hydrogens="1"><point x="800" y="390"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="f_o4" name="O" hydrogens="on" explicit_hydrogens="1"><point x="930" y="265"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="f_h4" name="H"><point x="930" y="390"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <atom id="f_h5" name="H"><point x="970" y="135"/><font family="Atkinson Hyperlegible Next" size="34" color="#111111"/></atom>
+    <bond id="g_01" start="g_o5" end="g_c1" type="n1" haworth_position="back"/>
+    <bond id="g_12" start="g_c1" end="g_c2" type="w1" haworth_position="front"/>
+    <bond id="g_23" start="g_c2" end="g_c3" type="q1" haworth_position="front"/>
+    <bond id="g_34" start="g_c3" end="g_c4" type="w1" haworth_position="front"/>
+    <bond id="g_45" start="g_c4" end="g_c5" type="n1" haworth_position="back"/>
+    <bond id="g_50" start="g_c5" end="g_o5" type="n1" haworth_position="back"/>
+    <bond id="g_56" start="g_c5" end="g_c6" type="n1"/>
+    <bond id="g_6o" start="g_c6" end="g_o6" type="n1"/>
+    <bond id="f_02" start="f_o5" end="f_c2" type="n1" haworth_position="back"/>
+    <bond id="f_23" start="f_c2" end="f_c3" type="w1" haworth_position="front"/>
+    <bond id="f_34" start="f_c3" end="f_c4" type="q1" haworth_position="front"/>
+    <bond id="f_45" start="f_c4" end="f_c5" type="w1" haworth_position="front"/>
+    <bond id="f_50" start="f_c5" end="f_o5" type="n1" haworth_position="back"/>
+    <bond id="f_21" start="f_c2" end="f_c1" type="n1"/>
+    <bond id="f_1o" start="f_c1" end="f_o1" type="n1"/>
+    <bond id="f_56" start="f_c5" end="f_c6" type="n1"/>
+    <bond id="f_6o" start="f_c6" end="f_o6" type="n1"/>
+    <bond id="g_1bridge" start="g_c1" end="bridge_o" type="n1"/>
+    <bond id="bridge_f2" start="bridge_o" end="f_c2" type="n1"/>
+    <bond id="g_c1_h" start="g_c1" end="g_h1" type="n1"/>
+    <bond id="g_c2_h" start="g_c2" end="g_h2" type="n1"/>
+    <bond id="g_c2_o" start="g_c2" end="g_o2" type="n1"/>
+    <bond id="g_c3_o" start="g_c3" end="g_o3" type="n1"/>
+    <bond id="g_c3_h" start="g_c3" end="g_h3" type="n1"/>
+    <bond id="g_c4_h" start="g_c4" end="g_h4" type="n1"/>
+    <bond id="g_c4_o" start="g_c4" end="g_o4" type="n1"/>
+    <bond id="g_c5_h" start="g_c5" end="g_h5" type="n1"/>
+    <bond id="f_c3_h" start="f_c3" end="f_h3" type="n1"/>
+    <bond id="f_c3_o" start="f_c3" end="f_o3" type="n1"/>
+    <bond id="f_c4_o" start="f_c4" end="f_o4" type="n1"/>
+    <bond id="f_c4_h" start="f_c4" end="f_h4" type="n1"/>
+    <bond id="f_c5_h" start="f_c5" end="f_h5" type="n1"/>
+  </molecule>
+  <text id="f_ho1"><font family="Atkinson Hyperlegible Next" size="31" color="#111111"/><point x="655" y="105"/><ftext>HOCH2</ftext></text>
+  <text id="g_c6_label"><font family="Atkinson Hyperlegible Next" size="30" color="#111111"/><point x="150" y="65"/><ftext>CH2OH</ftext></text>
+  <text id="f_c6_label"><font family="Atkinson Hyperlegible Next" size="30" color="#111111"/><point x="1055" y="265"/><ftext>CH2OH</ftext></text>
+  <text id="g_num1"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="470" y="205"/><ftext>1</ftext></text>
+  <text id="g_num2"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="430" y="345"/><ftext>2</ftext></text>
+  <text id="g_num3"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="245" y="350"/><ftext>3</ftext></text>
+  <text id="g_num4"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="160" y="205"/><ftext>4</ftext></text>
+  <text id="g_num5"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="235" y="115"/><ftext>5</ftext></text>
+  <text id="g_num6"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="130" y="32"/><ftext>6</ftext></text>
+  <text id="f_num1"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="760" y="80"/><ftext>1</ftext></text>
+  <text id="f_num2"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="720" y="210"/><ftext>2</ftext></text>
+  <text id="f_num3"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="780" y="350"/><ftext>3</ftext></text>
+  <text id="f_num4"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="950" y="350"/><ftext>4</ftext></text>
+  <text id="f_num5"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="990" y="200"/><ftext>5</ftext></text>
+  <text id="f_num6"><font family="Atkinson Hyperlegible Next" size="22" color="#111111"/><point x="1065" y="305"/><ftext>6</ftext></text>
+  <text id="glucose_caption"><font family="Atkinson Hyperlegible Next" size="34" color="#111111" weight="bold"/><point x="325" y="475"/><ftext>Glucose</ftext></text>
+  <text id="fructose_caption"><font family="Atkinson Hyperlegible Next" size="34" color="#111111" weight="bold"/><point x="870" y="475"/><ftext>Fructose</ftext></text>
+  <text id="sucrose_caption"><font family="Atkinson Hyperlegible Next" size="36" color="#111111" weight="bold"/><point x="600" y="540"/><ftext>Sucrose</ftext></text>
+</cdml>

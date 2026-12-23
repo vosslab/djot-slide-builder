@@ -9,9 +9,22 @@ corresponding fitted pocket preserve the source's binding geometry; the open ind
 wider/flatter. Other images remain, including enzyme classification/reference imagery and examples
 whose photographic or detailed chemical context is useful.
 
+### Approved reaction redraws
+
+- Slides 37-43 replace reaction figures with Ferrum CDML redraws and companion graphs
+  (`image_006` through `image_012`); the original PNGs and editable CDML files remain alongside
+  the SVGs. The native multiple-choice question and answer states are retained. Slide 41's speaker
+  notes record that the original labels glycine, pyruvate, formate, and alanine conflict with the
+  apparent two-carbon lower-left product if R1 = H. The redraw uses generic R1/R2 labels and does
+  not resolve that source ambiguity. See the [reaction placement map](../../../output/biochem_reactions.tsv).
+- The enolase motion study is a separate prototype; it is not a production slide animation.
+
 ## `lect05c-thermo.djot`
 
-[Import report](assets/lect05c-thermo/import_report.json): 66 slides, no hidden slides. No image slots changed. Existing
+[Import report](assets/lect05c-thermo/import_report.json): 66 slides, no hidden slides. Slides 45-53 use Ferrum CDML redraws with companion graphs for the G1P/G6P and DHAP/GAP
+reaction figures; original PNGs and CDML files remain. On slide 49, the displayed calculation
+`-2.47 ln(19)` is approximately -7.27 kJ; the source slide reports -7.2 kJ. The G1P to G6P
+reaction is treated as a net conversion, so the equilibrium ratio is [G6P]/[G1P] = 19. Other
 reaction/free-energy plots, equations, and worked questions remain because their distinct data,
 annotations, and instructional sequences are retained directly.
 

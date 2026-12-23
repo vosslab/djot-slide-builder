@@ -2,7 +2,15 @@
 
 ### Additions and New Features
 
+- Stage animated WebP opening frames in a temporary ODP copy for static PDF export while preserving
+  the authored ODP animations.
+
+- Optimize SVG-heavy deck exports while retaining source SVGs: meiosis fell from 3,483,364 to
+  844,398 bytes and polyploidy from 6,711,476 to 1,043,756 bytes.
+
 - Refresh Spring 2027 BCHM artwork across 36 content decks with 134 placements on 122 slides: add four PDB-based WebPs, 34 CDML/SVG pairs, and 64 toolkit SVGs. Deliver GroEL as a separate aid and record source and keep decisions for all 45 decks.
+
+- Renew carbohydrate artwork in lectures 08B, 08C, 08D, 09B and 09B2. Record 126 placement changes across 72 slides, restore 39 original 08B placements, and verify the 89-page proof and all 170 page images.
 
 ## 2026-12-15
 

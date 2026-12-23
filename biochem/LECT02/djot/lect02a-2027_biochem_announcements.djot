@@ -18,6 +18,8 @@ color-theme: biochemistry
 
 @body
 
+*BCHM 355-20 and BCHM 455-20* · SCH 612 · 2:00–4:30 p.m.
+
 REPLACEME: Add the current lecture topics and scheduled activities.
 
 === layout: one-panel
@@ -62,13 +64,21 @@ REPLACEME: Add concrete sample responses and participation cues.
 
 @body
 
-REPLACEME: Add the next class date, topics, quiz status, and homework due from the current schedule.
+Next regular lecture: Thursday, February 4, 2027.
 
-=== layout: section
-
-# Informational Slides
+REPLACEME: Add the topics, quiz status, and homework due from the current schedule.
 
 === include: repo:evergreen/youtube_channel.djot
+
+=== layout: one-panel
+
+@replaceme
+
+# Stump the Vibe Coder
+
+@body
+
+REPLACEME: Replace this slide with the selected episode from shared/stump_the_vibe_coder/.
 
 === include: repo:evergreen/instructor_contact.djot
 

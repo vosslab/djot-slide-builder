@@ -26,26 +26,29 @@ hidden: true
 
 # Implications of the M-M Equation
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
+# Enzyme Kinetics Assumptions
 
-@body
+@left
 
-- *1. EP complex is short lived and does not affect reaction rate*
-- *2. k**~-2~* *insignificant*
-- [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
-- *3. V**~0~* *= k**~2~* *\[ES\]; k**~2~* *\[E\]**~total~* *= V**~max~*
+![Michaelis-Menten mechanism: E plus S forms ES, then E plus P](assets/lect06b-mm_kinetics/image_001.drawn.svg)
+
+- *1. EP complex is short-lived and does not affect reaction rate.*
+- *2. k**~-2~* *is insignificant.*
+  - [\[P\] is low early in the reaction, so k]{color=#4C4C4C}[~-2~]{color=#4C4C4C} [&#8776; 0]{color=#4C4C4C}
+
+@right
+
+- *3. V~0~ = k~2~\[ES\]; k~2~\[E\]~total~ = V~max~.*
   - [Hard to measure k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C} [or \[ES\]]{color=#4C4C4C}
-- *4. Steady state assumption*
-  - [\[ES\] is does not change\:]{color=#4C4C4C}
-    - [rate of formation of ES = rate of breakdown to E+P or E+S]{color=#4C4C4C}
-    - [&#120491;\[ES\]/&#120491;t &#8776; 0]{color=#4C4C4C}
+
+$$V_0=V_{\max}\frac{[S]}{[S]+K_M}$$
+
+- *4. Steady-state assumption.*
+  - [\[ES\] does not change: rate of formation of ES = rate of breakdown to E+P or E+S.]{color=#4C4C4C}
+  - [&#120491;\[ES\]/&#120491;t &#8776; 0]{color=#4C4C4C}
 - [Key terms\:]{color=red} \[S\], V*~max~*, K*~M~*, k*~cat~*
-
-- *Summary Assumptions in Enzyme Kinetics*
-
-![Slide image 1](assets/lect06b-mm_kinetics/image_001.png)
 
 === layout: one-panel
 @replaceme
@@ -125,7 +128,6 @@ hidden: true
 # What is K~M~? And what does it mean?
 
 === layout: one-panel
-@replaceme
 
 # *The K**~M~*
 
@@ -133,9 +135,12 @@ hidden: true
 
 - [*Remember its definition, but it's not really helpful*]{color=red}
 
-![Slide image 3](assets/lect06b-mm_kinetics/image_001.png)
+![Michaelis-Menten mechanism: E plus S forms ES, then E plus P](assets/lect06b-mm_kinetics/image_001.drawn.svg)
 
-![Slide image 4](assets/lect06b-mm_kinetics/image_004.png)
+$$K_M=\frac{k_{-1}+k_2}{k_1}$$
+
+=> appear
+![Initial velocity equation and the half-maximum condition](assets/lect06b-mm_kinetics/image_004.png)
 
 === layout: one-panel
 @replaceme
@@ -178,7 +183,6 @@ hidden: true
 ![Slide image 5](assets/lect06b-mm_kinetics/image_005.jpg)
 
 === layout: one-panel
-@replaceme
 
 # [*Meaning of K*]{color=#333399}[*~M~*]{color=#333399} [*and V*]{color=#333399}[*~max~*]{color=#333399} [*varies*]{color=#333399}
 
@@ -186,11 +190,12 @@ hidden: true
 
 - Michaelis-Menten kinetics does not necessarily mean that a 2-step mechanism is used
 - For mechanisms other than Michaelis-Menten, the K*~m~* becomes very complex
+
+![E plus S through ES, EX, and EP to E plus P](assets/lect06b-mm_kinetics/image_006.drawn.svg)
+
 - But it&#8217;s always true for M-M enzymes that\:
 
-![Slide image 5](assets/lect06b-mm_kinetics/image_004.png)
-
-![Slide image 6](assets/lect06b-mm_kinetics/image_006.png)
+![Initial velocity equation and the half-maximum condition](assets/lect06b-mm_kinetics/image_004.png)
 
 === layout: one-panel
 
@@ -201,7 +206,6 @@ hidden: true
 ![Slide image 7](assets/lect06b-mm_kinetics/image_007.jpg)
 
 === layout: one-panel
-@replaceme
 
 # *acetaldehyde dehydrogenase*
 
@@ -209,11 +213,11 @@ hidden: true
 
 - Two enzymes play a key role in the metabolism of alcohol.
 
-![Slide image 9](assets/lect06b-mm_kinetics/image_009.png)
+![Ethanol to acetaldehyde, catalyzed by alcohol dehydrogenase](assets/lect06b-mm_kinetics/image_009.drawn.svg)
 
-![Slide image 10](assets/lect06b-mm_kinetics/image_010.png)
+![Acetaldehyde to acetate, catalyzed by aldehyde dehydrogenase](assets/lect06b-mm_kinetics/image_010.drawn.svg)
 
-![Slide image 8](assets/lect06b-mm_kinetics/image_008.png)
+![Clinical insight: variations in KM can have physiological consequences](assets/lect06b-mm_kinetics/image_008.png)
 
 === layout: one-panel
 @replaceme
@@ -241,7 +245,6 @@ hidden: true
 # What is V~max~? And what does it mean?
 
 === layout: one-panel
-@replaceme
 
 # *Maximum Velocity (V**~max~**)*
 
@@ -253,7 +256,7 @@ hidden: true
 - [k]{color=#333399}[*~cat~*]{color=#333399} = Rate constant for rate-limiting step
   - [In this case,]{color=#4C4C4C} [k]{color=#333399}[*~cat~*]{color=#333399} [is the same as k]{color=#4C4C4C}[*~2~*]{color=#4C4C4C}
 
-![Slide image 11](assets/lect06b-mm_kinetics/image_001.png)
+![Michaelis-Menten mechanism: E plus S forms ES, then E plus P](assets/lect06b-mm_kinetics/image_001.drawn.svg)
 
 === layout: one-panel
 

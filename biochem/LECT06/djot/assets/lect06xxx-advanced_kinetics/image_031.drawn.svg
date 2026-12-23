@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1168" height="224" viewBox="0 0 1168 224" role="img" aria-labelledby="title-512 desc-512" data-source-slide="lect06c-mm_equation:31">
+<title id="title-512">Reversible enzyme kinetics scheme</title>
+<desc id="desc-512">Enzyme and substrate reversibly form ES, and ES reversibly forms enzyme plus product. The four rate constants are k1, k minus 1, k2, and k minus 2.</desc>
+<g id="states-512"><text x="115" y="151" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="400" fill="#17324D">E + S</text><text x="585" y="151" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="400" fill="#17324D">ES</text><text x="1051" y="151" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="400" fill="#17324D">E + P</text></g>
+<g id="arrows-512-bind" fill="#087481" stroke="#087481" stroke-width="5" stroke-linecap="butt">
+<line x1="245" y1="96" x2="457" y2="96" />
+<path d="M 457 86.64 L 475 96 L 457 105.36 Z" />
+<line x1="263" y1="126" x2="475" y2="126" />
+<path d="M 263 116.64 L 245 126 L 263 135.36 Z" />
+</g>
+<g id="arrows-512-release" fill="#087481" stroke="#087481" stroke-width="5" stroke-linecap="butt">
+<line x1="697" y1="96" x2="909" y2="96" />
+<path d="M 909 86.64 L 927 96 L 909 105.36 Z" />
+<line x1="715" y1="126" x2="927" y2="126" />
+<path d="M 715 116.64 L 697 126 L 715 135.36 Z" />
+</g>
+<g id="rate-512-k1" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="358" y="59" text-anchor="end" font-size="46">k</text>
+<text x="361" y="73" text-anchor="start" font-size="32">1</text>
+</g>
+<g id="rate-512-kminus1" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="355" y="184" text-anchor="end" font-size="46">k</text>
+<text x="357" y="198" text-anchor="start" font-size="32">−1</text>
+</g>
+<g id="rate-512-k2" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="810" y="59" text-anchor="end" font-size="46">k</text>
+<text x="813" y="73" text-anchor="start" font-size="32">2</text>
+</g>
+<g id="rate-512-kminus2" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-style="italic">
+<text x="807" y="184" text-anchor="end" font-size="46">k</text>
+<text x="809" y="198" text-anchor="start" font-size="32">−2</text>
+</g>
+</svg>

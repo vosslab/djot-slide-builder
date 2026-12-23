@@ -30,6 +30,7 @@ def write_outline(source: pathlib.Path, destination: pathlib.Path,
 				section = writer.add_outline_item(title=slide.title, page_number=page_number)
 			elif layout == "subsection" and slide.title:
 				writer.add_outline_item(title=slide.title, page_number=page_number, parent=section)
+		writer.compress_identical_objects()
 		writer.write(destination)
 	except (OSError, pypdf.errors.PyPdfError) as exc:
 		raise slide_lib.libreoffice.LibreOfficeError(

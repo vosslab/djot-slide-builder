@@ -33,74 +33,92 @@ hidden: true
 
 # Reaction Rates
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Reaction Velocity*
+# Reaction Velocity
 
-@body
+@left
 
-- Consider a simple reaction\:
-- The velocity (V) or rate of the reaction is determined by measuring how much the substrate (A) disappears as a function of time or how much product (P) appears as a function of time.
+Consider a simple reaction:
 
-![Slide image 1](assets/lect06c-mm_equation/image_001.png)
+The velocity (V) or rate of the reaction is determined by measuring how much the substrate (A)
+disappears as a function of time or how much product (P) appears as a function of time.
 
-![Slide image 2](assets/lect06c-mm_equation/image_002.png)
+@right
 
-=== layout: one-panel
-@replaceme
+![A converts to P](assets/lect06c-mm_equation/image_001.drawn.svg)
 
-# *Reaction Velocity*
+$$V = -\frac{\Delta [A]}{\Delta t} = \frac{\Delta [P]}{\Delta t}$$
 
-@body
+=== layout: two-panels
 
-- The simple reaction\:
-- Suppose that we measure the disappearance of A. The velocity of the reaction is given by the formula below, where k is a proportionality constant.
-- When the velocity of a reaction is directly proportional to substrate concentration, the reaction is called a first-order reaction and the proportionality constant has the units of inverse seconds, s^-1^.
+# Reaction Velocity
 
-![Slide image 2](assets/lect06c-mm_equation/image_001.png)
+@left
 
-![Slide image 3](assets/lect06c-mm_equation/image_003.png)
+Measure how fast A disappears.
 
-=== layout: one-panel
-@replaceme
+In a first-order reaction, velocity is directly proportional to the substrate concentration.
 
-# *Reaction Rates*
+The proportionality constant k has units of inverse seconds (s^-1^).
 
-@body
+@right
 
-- Many important biochemical reactions are 2^nd^-order reactions.
-- or
-- The rate equations for these reactions are\:
-- and
-- The proportionality constant for 2^nd^-order reactions has the units M^-1^ &#215; s^-1^.
+![A converts to P](assets/lect06c-mm_equation/image_001.drawn.svg)
 
-![Slide image 4](assets/lect06c-mm_equation/image_004.png)
+$$V = k[A]$$
 
-![Slide image 5](assets/lect06c-mm_equation/image_005.png)
+=== layout: one-plus-two-panels
 
-![Slide image 6](assets/lect06c-mm_equation/image_006.png)
+# Reaction Rates
 
-![Slide image 7](assets/lect06c-mm_equation/image_007.png)
+@left
+
+Many important biochemical reactions are 2^nd^-order reactions.
+
+The rate equations for these reactions are:
+
+The proportionality constant for 2^nd^-order reactions has the units M^-1^ &#215; s^-1^.
+
+@top-right
+
+![Two A molecules form P](assets/lect06c-mm_equation/image_004.drawn.svg)
+
+$$V = k[A]^2$$
+
+@bottom-right
+
+or
+
+![A and B form P](assets/lect06c-mm_equation/image_005.drawn.svg)
+
+$$V = k[A][B]$$
 
 === layout: section
 
 # Enzyme Kinetics
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
-# *Enzymes Alter the Kinetics*
+# Enzymes Alter the Kinetics
 
-@body
+@left
 
-- Under normal kinetics, the product forms from the substrate\:
-- But we now introduce an enzyme\:
-- Unfortunately, things are not so simple...
+Under normal kinetics, the product forms from the substrate:
 
-![Slide image 8](assets/lect06c-mm_equation/image_008.png)
+![Substrate forms product](assets/lect06c-mm_equation/image_008.drawn.svg)
 
-![Slide image 9](assets/lect06c-mm_equation/image_009.png)
+@right
+
+But we now introduce an enzyme:
+
+Unfortunately, things are not so simple...
+
+![Enzyme and substrate form enzyme and product](assets/lect06c-mm_equation/image_009.drawn.svg)
+
+=> appear
+
+[× {-E + S → E + P-}]{color=red}
 
 === layout: one-panel
 
@@ -306,34 +324,28 @@ hidden: true
 [*× EP — Omit the short-lived enzyme–product complex from the rate model.*]{color=red}
 
 === layout: one-panel
-@replaceme
 
-# *&#8220;Typical&#8221; enzyme process*
+# "Typical" Enzyme Process
 
 @body
 
-![Slide image 18](assets/lect06c-mm_equation/image_018.png)
+![Typical enzyme process: substrate binding is reversible, followed by a catalytic step that produces E + P](assets/lect06c-mm_equation/image_018.drawn.svg)
 
 === layout: section
 
 # The Michaelis-Menten Equation
 
 === layout: one-panel
-@replaceme
 
-# *Enzyme Kinetics*
+# Enzyme Kinetics
 
 @body
 
-![Slide image 19](assets/lect06c-mm_equation/image_019.png)
+![Enzyme kinetics scheme: E + S and ES interconvert with rate constants k1 and k-1; ES and E + P interconvert with rate constants k2 and k-2](assets/lect06c-mm_equation/image_019.drawn.svg)
 
-- Substrate
-- Binding
-
-- Catalytic
-- Step
-
-- After forming the ES complex, ES can go backward k~-1~ or forward k~2~
+- Substrate Binding
+- Catalytic Step
+- After forming the ES complex, ES can go backward k~-1~ or forward k~2~.
 
 === layout: one-panel
 
@@ -344,19 +356,22 @@ hidden: true
 ![Slide image 19](assets/lect06c-mm_equation/image_010.png)
 
 === layout: one-panel
-@replaceme
 
-# *Assumptions in Enzyme Kinetics*
+# Assumptions in Enzyme Kinetics
 
 @body
 
-![Slide image 19](assets/lect06c-mm_equation/image_019.png)
+![Enzyme kinetics scheme with the reverse product step k-2](assets/lect06c-mm_equation/image_019.drawn.svg)
 
 - k~-2~ insignificant
   - \[P\] is low early in the reaction, we are looking at V~0~
-  - So, since \[P\] &#8776; 0 and,
-  - rate of E+P &#8594; ES, is also 0,
-  - so k~-2~ &#8776; 0
+  - So, since \[P\] ≈ 0 and,
+  - rate of E+P → ES, is also 0,
+  - so k~-2~ ≈ 0
+
+=> appear
+
+[× {-k~-2~-}]{color=red}
 
 === layout: one-panel
 @replaceme
@@ -368,21 +383,20 @@ hidden: true
 - k~-2~ is insignificant
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 20](assets/lect06c-mm_equation/image_020.png)
+![Enzyme kinetics reaction scheme](assets/lect06c-mm_equation/image_020.drawn.svg)
 
-- First, express the initial velocity (V~0~) in terms of
-- concentrations
+First, express the initial velocity (V~0~) in terms of concentrations.
 
-![Slide image 21](assets/lect06c-mm_equation/image_021.png)
+$$V_0 = k_2[ES]$$
 
-- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else.
 
-![Slide image 22](assets/lect06c-mm_equation/image_022.png)
+$$\text{rate of forming }[ES] = k_1[E][S]$$
+
+$$\text{rate of breaking }[ES] = k_{-1}[ES] + k_2[ES]$$
 
 === layout: one-panel
 @replaceme
@@ -395,141 +409,136 @@ hidden: true
 - concentration of the enzyme-substrate complex \[ES\] is constant
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 22](assets/lect06c-mm_equation/image_020.png)
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
 
-- Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else
+Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else.
 
-![Slide image 22](assets/lect06c-mm_equation/image_022.png)
+$$\text{rate of forming }[ES] = k_1[E][S]$$
 
-- Assume [*steady state kinetics*]{underline=true}, where no change in \[ES\]
+$$\text{rate of breaking }[ES] = k_{-1}[ES] + k_2[ES]$$
 
-![Slide image 23](assets/lect06c-mm_equation/image_023.png)
+Assume [*steady state kinetics*]{underline=true}, where no change in \[ES\]
 
-- There we can set the above equations equal
+$$\frac{\Delta[ES]}{\Delta t} = 0$$
 
-![Slide image 24](assets/lect06c-mm_equation/image_024.png)
+We can set the above equations equal:
 
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 24](assets/lect06c-mm_equation/image_020.png)
-
-- There we can the above equations equal
-
-![Slide image 24](assets/lect06c-mm_equation/image_024.png)
-
-- Rearranging the above equation gives\:
-
-![Slide image 25](assets/lect06c-mm_equation/image_025.png)
-
-- Then Michaelis-Menten defined a new constant\:
-
-![Slide image 26](assets/lect06c-mm_equation/image_026.png)
-
-- _Note\:_ K~M~ has units of concentration and is independent of enzyme and substrate concentrations
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 26](assets/lect06c-mm_equation/image_020.png)
-
-- Rearranging the above equation gives\:
-
-![Slide image 26](assets/lect06c-mm_equation/image_025.png)
-
-- Then Michaelis-Menten defined a new constant\:
-
-![Slide image 27](assets/lect06c-mm_equation/image_027.png)
-
-- Combine equations and solve for \[ES\]\:
-
-![Slide image 28](assets/lect06c-mm_equation/image_028.png)
-
-=== layout: one-panel
-@replaceme
-
-
-@body
-
-![Slide image 28](assets/lect06c-mm_equation/image_020.png)
-
-- Combine equations and solve for \[ES\]\:
-
-![Slide image 28](assets/lect06c-mm_equation/image_028.png)
-
-- Define Total enzyme
-- E~T~ = Bound enzyme ES + Free enzyme E
-
-![Slide image 29](assets/lect06c-mm_equation/image_029.png)
-
-- Substituting\:
-
-![Slide image 31](assets/lect06c-mm_equation/image_031.png)
-
-![Slide image 30](assets/lect06c-mm_equation/image_030.png)
+$$k_1[E][S] = (k_{-1} + k_2)\cdot[ES]$$
 
 === layout: one-panel
 
-
 @body
 
-![Slide image 31](assets/lect06c-mm_equation/image_020.png)
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
 
-- Substituting\:
+We can set the above equations equal:
 
-![Slide image 32](assets/lect06c-mm_equation/image_032.png)
+$$k_1[E][S] = (k_{-1} + k_2)\cdot[ES]$$
 
-- Solve for \[ES\]\:
+Rearranging the above equation gives:
 
-![Slide image 33](assets/lect06c-mm_equation/image_033.png)
+$$\frac{[E][S]}{[ES]} = \frac{k_{-1} + k_2}{k_1}$$
+
+Then Michaelis-Menten defined a new constant:
+
+$$K_M = \frac{k_{-1} + k_2}{k_1}$$
+
+_Note:_ K~M~ has units of concentration and is independent of enzyme and substrate concentrations.
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 33](assets/lect06c-mm_equation/image_020.png)
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
 
-- Solve for \[ES\]\:
+Rearranging the above equation gives:
 
-![Slide image 34](assets/lect06c-mm_equation/image_034.png)
+$$\frac{[E][S]}{[ES]} = \frac{k_{-1} + k_2}{k_1}$$
 
-- Substitute our original equation with new \[ES\]
+Then Michaelis-Menten defined a new constant:
 
-![Slide image 35](assets/lect06c-mm_equation/image_035.png)
+$$K_M = \frac{k_{-1} + k_2}{k_1}$$
 
-- Maximum velocity, Vmax occurs when all enzyme is working,
-- \[E\]~T~ = \[ES\], thus\:
+Combine equations and solve for \[ES\]:
 
-![Slide image 36](assets/lect06c-mm_equation/image_036.png)
-
-- One last substitution yields\:
-
-![Slide image 37](assets/lect06c-mm_equation/image_037.png)
+$$[ES] = \frac{[E][S]}{K_M}$$
 
 === layout: one-panel
-@replaceme
-
 
 @body
 
-![Slide image 37](assets/lect06c-mm_equation/image_020.png)
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
 
-- *This is the Michaelis-Menten Equation\:*
+Combine equations and solve for \[ES\]:
 
-![Slide image 38](assets/lect06c-mm_equation/image_038.png)
+$$[ES] = \frac{[E][S]}{K_M}$$
+
+Define total enzyme E~T~, bound enzyme ES, and free enzyme E.
+
+$$[E_T] = [E] + [ES]$$
+
+$$[E] = [E_T] - [ES]$$
+
+Substituting:
+
+$$[ES] = \frac{([E_T] - [ES])\cdot[S]}{K_M}$$
+
+=== layout: one-panel
+
+@body
+
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+
+Substituting:
+
+$$
+[ES] = \frac{([E_T] - [ES])\cdot[S]}{K_M} = [E_T]\frac{[S]}{K_M} - [ES]\frac{[S]}{K_M}
+$$
+
+Solve for \[ES\]:
+
+$$
+[ES] = \frac{\frac{[E_T][S]}{K_M}}{1 + \frac{[S]}{K_M}} = [E_T]\frac{[S]}{[S] + K_M}
+$$
+
+=== layout: two-panels
+
+@left
+
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+
+Solve for \[ES\]:
+
+$$[ES] = [E_T]\frac{[S]}{[S] + K_M}$$
+
+Substitute our original equation with new \[ES\].
+
+$$V_0 = k_2[ES] = k_2[E_T]\frac{[S]}{[S] + K_M}$$
+
+@right
+
+Maximum velocity, Vmax occurs when all enzyme is working,
+
+\[E\]~T~ = \[ES\], thus:
+
+$$V_{\max} = k_2[E_T]$$
+
+One last substitution yields:
+
+$$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
+
+=== layout: one-panel
+
+@body
+
+![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+
+This is the Michaelis-Menten Equation:
+
+$$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
 
 === layout: section
 @replaceme

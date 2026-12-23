@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1040" viewBox="0 140 980 1040">
+<title>Glucose 1-phosphate to glucose 6-phosphate</title>
+<desc>Two stacked Haworth projections show the net change in phosphate position from carbon 1 to carbon 6. Source: lecture 05C, slides 45–49, original panel biochem/LECT05/djot/assets/lect05c-thermo/image_017.png.</desc>
+<g id="phosphate-highlights" fill-opacity="0.72" stroke="none"><rect x="694" y="315" width="188" height="250" rx="5" fill="#F0D5E4"/><rect x="20" y="622" width="220" height="218" rx="5" fill="#DDEFD8"/></g>
+<g id="glucose-1-phosphate" aria-label="Glucose 1-phosphate">
+<line x1="307" y1="280" x2="456" y2="280" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-ring-oxygen" x="470" y="292" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="486" y1="284" x2="610" y2="356" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="610" y1="360" x2="520" y2="480" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="520" y1="480" x2="290" y2="480" stroke="#1A1D20" stroke-width="8" stroke-linecap="round"/>
+<line x1="290" y1="480" x2="190" y2="360" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="190" y1="360" x2="293" y2="284" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="610" y1="346" x2="610" y2="323" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c1-h" x="610" y="304" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<path d="M619 369 L650 421" fill="none" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="top-c1-ester-oxygen" x="665" y="448" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="682" y1="434" x2="741" y2="434" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-phosphorus" x="755" y="448" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">P</text>
+<line x1="751" y1="414" x2="751" y2="368" stroke="#1A1D20" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="759" y1="414" x2="759" y2="368" stroke="#1A1D20" stroke-width="3.4" stroke-linecap="round"/>
+<text id="top-phosphoryl-oxygen" x="755" y="352" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="755" y1="459" x2="755" y2="509" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-phosphate-oxide-a" x="755" y="548" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="46px" font-weight="400" fill="#101214">O⁻</text>
+<line x1="773" y1="434" x2="826" y2="434" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-phosphate-oxide-b" x="849" y="448" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="46px" font-weight="400" fill="#101214">O⁻</text>
+<line x1="520" y1="466" x2="520" y2="441" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c2-h" x="520" y="421" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="520" y1="494" x2="520" y2="526" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c2-oh" x="520" y="562" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">OH</text>
+<line x1="290" y1="466" x2="290" y2="438" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c3-oh" x="290" y="420" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">OH</text>
+<line x1="290" y1="494" x2="290" y2="524" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c3-h" x="290" y="558" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="190" y1="345" x2="190" y2="324" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c4-h" x="190" y="305" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="190" y1="375" x2="190" y2="409" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c4-oh" x="190" y="448" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">HO</text>
+<line x1="300" y1="296" x2="300" y2="328" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="top-c5-h" x="300" y="366" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<path d="M307 272 L358 207" fill="none" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="top-c6-hydroxymethyl" x="366" y="210" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34px" font-weight="400" fill="#101214">CH₂OH</text>
+<text id="top-caption" x="570" y="617" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34px" font-weight="600" fill="#101214">Glucose 1-phosphate</text>
+</g>
+<path d="M846 590 L846 790" fill="none" stroke="#008C95" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830 790 L846 810 L862 790 Z" fill="#008C95"/>
+<g id="glucose-6-phosphate" aria-label="Glucose 6-phosphate" transform="translate(0 70)">
+<line x1="377" y1="710" x2="526" y2="710" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-ring-oxygen" x="540" y="722" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="556" y1="714" x2="680" y2="786" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="680" y1="790" x2="590" y2="910" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="590" y1="910" x2="360" y2="910" stroke="#1A1D20" stroke-width="8" stroke-linecap="round"/>
+<line x1="360" y1="910" x2="260" y2="790" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="260" y1="790" x2="363" y2="714" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="680" y1="776" x2="680" y2="753" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c1-h" x="680" y="734" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="680" y1="804" x2="680" y2="838" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c1-oh" x="680" y="881" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">OH</text>
+<path d="M270 680 L370 710" fill="none" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="bottom-c6-methylene" x="260" y="674" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34px" font-weight="400" fill="#101214">CH₂</text>
+<line x1="235" y1="661" x2="252" y2="661" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c6-ester-oxygen" x="220" y="674" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="154" y1="661" x2="205" y2="661" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-phosphorus" x="140" y="674" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">P</text>
+<line x1="136" y1="640" x2="136" y2="612" stroke="#1A1D20" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="144" y1="640" x2="144" y2="612" stroke="#1A1D20" stroke-width="3.4" stroke-linecap="round"/>
+<text id="bottom-phosphoryl-oxygen" x="140" y="596" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">O</text>
+<line x1="140" y1="685" x2="140" y2="708" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-phosphate-oxide-a" x="140" y="748" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="46px" font-weight="400" fill="#101214">O⁻</text>
+<line x1="123" y1="661" x2="78" y2="661" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-phosphate-oxide-b" x="55" y="674" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="46px" font-weight="400" fill="#101214">O⁻</text>
+<line x1="590" y1="896" x2="590" y2="871" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c2-h" x="590" y="851" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="590" y1="924" x2="590" y2="956" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c2-oh" x="590" y="992" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">OH</text>
+<line x1="360" y1="896" x2="360" y2="868" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c3-oh" x="360" y="850" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">OH</text>
+<line x1="360" y1="924" x2="360" y2="954" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c3-h" x="360" y="989" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="260" y1="775" x2="260" y2="754" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c4-h" x="260" y="735" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<line x1="260" y1="805" x2="260" y2="839" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c4-oh" x="260" y="878" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">HO</text>
+<line x1="370" y1="726" x2="370" y2="758" stroke="#1A1D20" stroke-width="5.2" stroke-linecap="round"/>
+<text id="bottom-c5-h" x="370" y="796" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36px" font-weight="400" fill="#101214">H</text>
+<text id="bottom-caption" x="500" y="1080" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34px" font-weight="600" fill="#101214">Glucose 6-phosphate</text>
+</g>
+</svg>

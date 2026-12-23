@@ -1,10 +1,13 @@
 """Editable figure and definition contracts across the native pipeline."""
 
+import hashlib
+import io
 import pathlib
 import zipfile
 
 import pytest
 import lxml.etree
+import PIL.Image
 
 import slide_lib.importers.odp_geometry
 import slide_lib.djot_parser
@@ -58,6 +61,42 @@ def test_svg_payload_and_aspect_survive_comparison_export(tmp_path: pathlib.Path
 		assert any("Editable label" in parse_test_xml(archive.read(name)).itertext() for name in members)
 		assert b'image/svg+xml' in archive.read('META-INF/manifest.xml')
 		assert b'With full chromosome' in archive.read('content.xml')
+
+
+#============================================
+def test_large_svg_is_packaged_as_hashed_transparent_webp(tmp_path: pathlib.Path) -> None:
+	"""Large vector input becomes one intact, transparent raster package asset."""
+	svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100">'
+		'<circle cx="60" cy="50" r="30" fill="#e02020"/></svg>')
+	original = (svg[:-6] + '<!--' + ' padding' * 140000 + '--></svg>').encode()
+	figure = tmp_path / "large-figure.svg"
+	figure.write_bytes(original)
+	source = tmp_path / "large-figure.djot"
+	source.write_text('=== layout: one-panel\n\n@body\n\n![Large figure](large-figure.svg)\n')
+	theme = slide_lib.presentation_theme.default_theme()
+	plan = slide_lib.layout_engine.compile_layout_deck(
+		slide_lib.djot_parser.parse_deck(source), theme).plan
+	output = slide_lib.odp_export.write_odp(plan, theme, tmp_path / "large-figure.odp")
+	with zipfile.ZipFile(output) as archive:
+		pictures = [name for name in archive.namelist() if name.startswith("Pictures/")]
+		assert len(pictures) == 1
+		member = pictures[0]
+		assert member.endswith(".webp")
+		payload = archive.read(member)
+		assert member == f"Pictures/{hashlib.sha256(payload).hexdigest()[:24]}.webp"
+		manifest = parse_test_xml(archive.read("META-INF/manifest.xml"))
+		entries = [element for element in manifest.iter()
+			if element.get("{urn:oasis:names:tc:opendocument:xmlns:manifest:1.0}full-path") == member]
+		assert len(entries) == 1
+		assert entries[0].get("{urn:oasis:names:tc:opendocument:xmlns:manifest:1.0}media-type") == "image/webp"
+	with PIL.Image.open(io.BytesIO(payload)) as image:
+		assert image.format == "WEBP"
+		assert image.width / image.height == pytest.approx(2)
+		assert image.mode == "RGBA"
+		assert image.getpixel((0, 0))[3] == 0
+		red = image.getpixel((round(image.width * 0.3), image.height // 2))
+		assert red[0] > 180 and red[1] < 80 and red[2] < 80 and red[3] > 200
+	assert figure.read_bytes() == original
 
 
 def test_definition_emphasis_survives_import_and_export_without_leaking(

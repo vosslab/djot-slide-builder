@@ -4,9 +4,14 @@
 import collections.abc
 import dataclasses
 import datetime
+import io
 import os
 import pathlib
 import tempfile
+import zipfile
+
+# PIP3 modules
+import PIL.Image
 
 # Local Modules
 import slide_lib.djot_parser
@@ -17,6 +22,7 @@ import slide_lib.layout_engine
 import slide_lib.layout_model
 import slide_lib.libreoffice
 import slide_lib.native_model
+import slide_lib.odf_package
 import slide_lib.odp_export
 import slide_lib.pdf_outline
 import slide_lib.presentation_theme
@@ -131,9 +137,11 @@ def convert_odps_to_pdfs(input_paths: collections.abc.Sequence[pathlib.Path],
 		output_path.parent.mkdir(parents=True, exist_ok=True)
 	with tempfile.TemporaryDirectory(prefix=".libreoffice.", dir=output_root) as temporary_value:
 		temporary_root = pathlib.Path(temporary_value)
+		staging_root = temporary_root / "staged"
+		staged_inputs = tuple(_stage_animated_webp_input(path, staging_root) for path in inputs)
 		conversion_path = temporary_root / "converted"
 		conversion_path.mkdir()
-		converted_paths = slide_lib.libreoffice.convert_files(inputs, conversion_path, "pdf")
+		converted_paths = slide_lib.libreoffice.convert_files(staged_inputs, conversion_path, "pdf")
 		if plans is not None:
 			outlined_path = temporary_root / "outlined"
 			outlined_path.mkdir()
@@ -144,6 +152,38 @@ def convert_odps_to_pdfs(input_paths: collections.abc.Sequence[pathlib.Path],
 		# ASVS 2.3.3: conversion completes for the whole batch before any final PDF changes.
 		for converted_path, output_path in zip(converted_paths, outputs, strict=True):
 			os.replace(converted_path, output_path)
+
+
+#============================================
+def _stage_animated_webp_input(input_path: pathlib.Path,
+		staging_root: pathlib.Path) -> pathlib.Path:
+	"""Replace animated WebP media only in a temporary PDF conversion copy."""
+	try:
+		members = slide_lib.odf_package.validate_package(input_path, ".odp",
+			slide_lib.odf_package.ODP_MIMETYPE,
+			slide_lib.odf_package.REQUIRED_ODP_MEMBERS)
+		payloads: dict[str, bytes] = {}
+		with zipfile.ZipFile(input_path) as archive:
+			for member in members:
+				name = member.filename
+				if name.startswith("Pictures/") and name.endswith(".webp"):
+					with PIL.Image.open(io.BytesIO(archive.read(member))) as image:
+						if image.format == "WEBP" and image.is_animated:
+							image.seek(0)
+							frame = image.convert("RGBA")
+							buffer = io.BytesIO()
+							frame.save(buffer, format="WEBP", lossless=True)
+							payloads[name] = buffer.getvalue()
+			if not payloads:
+				return input_path
+			for member in members:
+				if member.filename not in payloads:
+					payloads[member.filename] = archive.read(member)
+		staged_path = staging_root / input_path.name
+		return slide_lib.odf_package.publish_odp(staged_path, payloads)
+	except (OSError, ValueError, zipfile.BadZipFile, PIL.Image.DecompressionBombError) as error:
+		raise slide_lib.libreoffice.LibreOfficeError(
+			f"Could not stage ODP media for PDF conversion: {input_path}: {error}") from error
 
 
 #============================================

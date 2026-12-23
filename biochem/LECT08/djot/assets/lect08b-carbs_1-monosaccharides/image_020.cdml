@@ -1,0 +1,708 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cdml xmlns="urn:ferrum:cdml" xmlns:fdoc="urn:ferrum:document-object:v1" version="26.07">
+  <paper type="custom" orientation="portrait" crop_svg="0" crop_margin="0" size_x="215.0" size_y="130.0" />
+  <standard font_family="Atkinson Hyperlegible Next" font_size="12" font_color="#171717" line_color="#171717" line_width="1.2" />
+  <rect id="t776-body-background" x1="77.000" y1="41.000" x2="532.000" y2="363.000" width="0.1" area_color="#FFF0C8" line_color="#FFF0C8" fdoc:id="ferrum-document-object-v1/2fd3319879c364094b96c76f756490be" />
+  <rect id="t776-triose-header-background" x1="119.000" y1="9.000" x2="223.000" y2="41.000" width="0.1" area_color="#FFE0A6" line_color="#FFE0A6" fdoc:id="ferrum-document-object-v1/a69d25ddc11fc3f1b6ee1bac3cc06274" />
+  <rect id="t776-pentose-header-background" x1="223.000" y1="9.000" x2="326.000" y2="41.000" width="0.1" area_color="#FFE0A6" line_color="#FFE0A6" fdoc:id="ferrum-document-object-v1/3df6b03c4194fcf04f63b4f107d648b1" />
+  <rect id="t776-hexose-header-background" x1="326.000" y1="9.000" x2="532.000" y2="41.000" width="0.1" area_color="#FFE0A6" line_color="#FFE0A6" fdoc:id="ferrum-document-object-v1/5200bc68a78cda7d02be4f20dc6f644b" />
+  <rect id="t776-glyceraldehyde-carbonyl-highlight" x1="165.800" y1="55.360" x2="192.320" y2="77.200" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/bc05009026b66c7de3d025d264f45e0c" />
+  <rect id="t776-ribose-carbonyl-highlight" x1="269.300" y1="55.360" x2="295.820" y2="77.200" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/3923eecb30ef16ea402de6438e0d1be5" />
+  <rect id="t776-glucose-carbonyl-highlight" x1="372.300" y1="55.360" x2="398.820" y2="77.200" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/2567ba0f4dfbf889087068a721ed74c8" />
+  <rect id="t776-galactose-carbonyl-highlight" x1="475.300" y1="55.360" x2="501.820" y2="77.200" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/fa463062654f64f50d19b8965cad56dd" />
+  <rect id="t776-dihydroxyacetone-carbonyl-highlight" x1="165.800" y1="242.480" x2="197.000" y2="252.880" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/2147acd4919fd3e1df24596a62ab308d" />
+  <rect id="t776-ribulose-carbonyl-highlight" x1="269.300" y1="242.480" x2="300.500" y2="252.880" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/1462df3134585bc55ef23dea85791448" />
+  <rect id="t776-fructose-carbonyl-highlight" x1="423.800" y1="242.480" x2="455.000" y2="252.880" width="0.1" area_color="#F18A78" line_color="#F18A78" fdoc:id="ferrum-document-object-v1/8f64fb04ac05bc4b83bb3a4c5221ef25" />
+  <rect id="t776-glucose-c4-epimer-highlight" x1="352.000" y1="120.340" x2="403.000" y2="129.740" width="0.1" area_color="#B8AEDF" line_color="#B8AEDF" fdoc:id="ferrum-document-object-v1/9ad595f4031856198b3001a71faafcc8" />
+  <rect id="t776-galactose-c4-epimer-highlight" x1="455.000" y1="120.340" x2="506.000" y2="129.740" width="0.1" area_color="#B8AEDF" line_color="#B8AEDF" fdoc:id="ferrum-document-object-v1/2d2c2edc41255b58363f02cf329f9e9a" />
+  <molecule id="t776-glyceraldehyde" fdoc:id="ferrum-document-object-v1/303d0323b7b1c330af3e6987695b5619">
+    <atom id="t776-glyceraldehyde-atom-0" name="C" fdoc:id="ferrum-document-object-v1/eeb2267c907f950bd1e36e10a9ac6593" show="yes">
+      <point x="171.000" y="72.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-1" name="C" fdoc:id="ferrum-document-object-v1/5f6d4faec805e184d5ad699a5dc4bb13" show="yes">
+      <point x="171.000" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-2" name="C" fdoc:id="ferrum-document-object-v1/86be6002897cf34cfc9df981ab98c8a4" show="yes">
+      <point x="171.000" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-3" name="O" fdoc:id="ferrum-document-object-v1/939f4f9dcd7d32a4a0a2328f2ce14e75" show="yes">
+      <point x="187.120" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-4" name="H" fdoc:id="ferrum-document-object-v1/c89ab40f8598b9303b3289a5ddeeeb57" show="yes">
+      <point x="154.880" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-5" name="O" fdoc:id="ferrum-document-object-v1/88d899a57ebdda17896ce7a72e849ca7" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="191.800" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-6" name="H" fdoc:id="ferrum-document-object-v1/b8ce2d64af0f767976b75ce1e9eafb4a" show="yes">
+      <point x="150.200" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-7" name="O" fdoc:id="ferrum-document-object-v1/5fa704ff557d938278a54fa9d3d3179c" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="191.800" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glyceraldehyde-atom-8" name="H" show="yes" fdoc:id="ferrum-document-object-v1/5bdfaa97b98009599101c827859e1d7f">
+      <point x="171.000" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-glyceraldehyde-bond-0" start="t776-glyceraldehyde-atom-0" end="t776-glyceraldehyde-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/3167cc469dde61e172fea7afeb215467" />
+    <bond id="t776-glyceraldehyde-bond-1" start="t776-glyceraldehyde-atom-1" end="t776-glyceraldehyde-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/0385d7d7f5b5b9009f3fe56fb6690436" />
+    <bond id="t776-glyceraldehyde-bond-2" start="t776-glyceraldehyde-atom-0" end="t776-glyceraldehyde-atom-3" type="n2" fdoc:id="ferrum-document-object-v1/03af160be39811189df3aafe8df0dc70" />
+    <bond id="t776-glyceraldehyde-bond-3" start="t776-glyceraldehyde-atom-0" end="t776-glyceraldehyde-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/e99117974380d1f191e0efec1b8061bd" />
+    <bond id="t776-glyceraldehyde-bond-4" start="t776-glyceraldehyde-atom-1" end="t776-glyceraldehyde-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/8ff221f6ee4924e417cb121e6596b7ed" />
+    <bond id="t776-glyceraldehyde-bond-5" start="t776-glyceraldehyde-atom-1" end="t776-glyceraldehyde-atom-6" type="n1" fdoc:id="ferrum-document-object-v1/cce32be71cb185356e427e99679053c6" />
+    <bond id="t776-glyceraldehyde-bond-6" start="t776-glyceraldehyde-atom-2" end="t776-glyceraldehyde-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/4a3c0e41a4be2b26134ca5991840cc06" />
+    <bond id="t776-glyceraldehyde-bond-7" start="t776-glyceraldehyde-atom-2" end="t776-glyceraldehyde-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/a381cad960db1063d59aacfa7c0365f0" />
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,5,6" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <molecule id="t776-ribose" fdoc:id="ferrum-document-object-v1/2506779d967740aec72f5f5dfb1220bd">
+    <atom id="t776-ribose-atom-0" name="C" fdoc:id="ferrum-document-object-v1/01f7c9df76df638742e4ab4b3ef3addf" show="yes">
+      <point x="274.500" y="72.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-1" name="C" fdoc:id="ferrum-document-object-v1/02d50c572e76e3a8520c11bec5855ad0" show="yes">
+      <point x="274.500" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-2" name="C" fdoc:id="ferrum-document-object-v1/00ff7993d663bd90d46e4184801965b3" show="yes">
+      <point x="274.500" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-3" name="C" fdoc:id="ferrum-document-object-v1/fc39918a7545f0f4a67d65ebec2a5514" show="yes">
+      <point x="274.500" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-4" name="C" fdoc:id="ferrum-document-object-v1/73ec0c8aa09248210d59e0b393a2c560" show="yes">
+      <point x="274.500" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-5" name="O" fdoc:id="ferrum-document-object-v1/45f1596868615f8e74baac13cedea46c" show="yes">
+      <point x="290.620" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-6" name="H" fdoc:id="ferrum-document-object-v1/79cacc88250a76a03f51dcacc9090d69" show="yes">
+      <point x="258.380" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-7" name="O" fdoc:id="ferrum-document-object-v1/a54a136ed864b097fd39b015e78dd4f6" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-8" name="H" fdoc:id="ferrum-document-object-v1/26a2efadad705189572298f8df40ed51" show="yes">
+      <point x="253.700" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-9" name="O" fdoc:id="ferrum-document-object-v1/a10c04f1f825e286ae188a8cd1fe8322" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-10" name="H" fdoc:id="ferrum-document-object-v1/c848e6fe7601a7a5b5101489558745d4" show="yes">
+      <point x="253.700" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-11" name="O" fdoc:id="ferrum-document-object-v1/8308124098022475ec7ea3a3f815ca51" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-12" name="H" fdoc:id="ferrum-document-object-v1/9eefb6278aec46998dfbafb0b974e628" show="yes">
+      <point x="253.700" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-13" name="O" fdoc:id="ferrum-document-object-v1/a967c1c8a0376f298d5b4185661aacbc" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribose-atom-14" name="H" show="yes" fdoc:id="ferrum-document-object-v1/740de2a796dd0ec4ffada35071500408">
+      <point x="274.500" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-ribose-bond-0" start="t776-ribose-atom-0" end="t776-ribose-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/0f12798fa2b74bd58d3ef30a0db196ec" />
+    <bond id="t776-ribose-bond-1" start="t776-ribose-atom-1" end="t776-ribose-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/c177e3ea4a17e305f64aee9b1825d081" />
+    <bond id="t776-ribose-bond-2" start="t776-ribose-atom-2" end="t776-ribose-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/95a2cc3b119474f1931ea63f9e08f1ab" />
+    <bond id="t776-ribose-bond-3" start="t776-ribose-atom-3" end="t776-ribose-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/e048a543a89b977def50c3e9326456ad" />
+    <bond id="t776-ribose-bond-4" start="t776-ribose-atom-0" end="t776-ribose-atom-5" type="n2" fdoc:id="ferrum-document-object-v1/0eff5b1ace23094be907adc53acde9b7" />
+    <bond id="t776-ribose-bond-5" start="t776-ribose-atom-0" end="t776-ribose-atom-6" type="n1" fdoc:id="ferrum-document-object-v1/f623640439bf98b0fa1af8d5f124a661" />
+    <bond id="t776-ribose-bond-6" start="t776-ribose-atom-1" end="t776-ribose-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/e3090d3e73ef2d45faa365653d2816fb" />
+    <bond id="t776-ribose-bond-7" start="t776-ribose-atom-1" end="t776-ribose-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/8d16dd0808bd76d622289fc2a98cf539" />
+    <bond id="t776-ribose-bond-8" start="t776-ribose-atom-2" end="t776-ribose-atom-9" type="n1" fdoc:id="ferrum-document-object-v1/2814e151142887e85abf8ae056fe922f" />
+    <bond id="t776-ribose-bond-9" start="t776-ribose-atom-2" end="t776-ribose-atom-10" type="n1" fdoc:id="ferrum-document-object-v1/beaf573a2cb801767c83cd1615c65f19" />
+    <bond id="t776-ribose-bond-10" start="t776-ribose-atom-3" end="t776-ribose-atom-11" type="n1" fdoc:id="ferrum-document-object-v1/8c210c0d9fa57ab2f41ace4c2b2bb789" />
+    <bond id="t776-ribose-bond-11" start="t776-ribose-atom-3" end="t776-ribose-atom-12" type="n1" fdoc:id="ferrum-document-object-v1/f5db224b1ec111ffc1ba5710ab4ab993" />
+    <bond id="t776-ribose-bond-12" start="t776-ribose-atom-4" end="t776-ribose-atom-13" type="n1" fdoc:id="ferrum-document-object-v1/4999600756fee9917261789e0a613b8c" />
+    <bond id="t776-ribose-bond-13" start="t776-ribose-atom-4" end="t776-ribose-atom-14" type="n1" fdoc:id="ferrum-document-object-v1/5d7f04627c8e47ffbbee633f27a5981a" />
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,7,8" parity="clockwise" />
+      <tetrahedral center="2" ligands="1,3,9,10" parity="clockwise" />
+      <tetrahedral center="3" ligands="2,4,11,12" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <molecule id="t776-glucose" fdoc:id="ferrum-document-object-v1/9e49e0fae3a0a11ffe78c7752ee21df8">
+    <atom id="t776-glucose-atom-0" name="C" fdoc:id="ferrum-document-object-v1/4309760f19599d8cc70e4be22931b1e3" show="yes">
+      <point x="377.500" y="72.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-1" name="C" fdoc:id="ferrum-document-object-v1/2b4aba7171c78730926f90e9c5178ff5" show="yes">
+      <point x="377.500" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-2" name="C" fdoc:id="ferrum-document-object-v1/f28ebe664279e84ce8243fd59a8750af" show="yes">
+      <point x="377.500" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-3" name="C" fdoc:id="ferrum-document-object-v1/5bc08fb540d1a8f7a7e925a5e21dddba" show="yes">
+      <point x="377.500" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-4" name="C" fdoc:id="ferrum-document-object-v1/6fab0f0c1cccf7289bfe17f0c61d5d05" show="yes">
+      <point x="377.500" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-5" name="C" fdoc:id="ferrum-document-object-v1/5237878495937e8c6b9ef9d12eedd870" show="yes">
+      <point x="377.500" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-6" name="O" fdoc:id="ferrum-document-object-v1/a5c57815bbe3625c23e67d992a2c84fd" show="yes">
+      <point x="393.620" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-7" name="H" fdoc:id="ferrum-document-object-v1/5e9baee6667efc699b6f3a0bb071d54d" show="yes">
+      <point x="361.380" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-8" name="H" fdoc:id="ferrum-document-object-v1/547ab86078d184430108a1e68e902ef1" show="yes">
+      <point x="356.700" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-9" name="H" fdoc:id="ferrum-document-object-v1/a75ff95968c93480142772d23984359a" show="yes">
+      <point x="377.500" y="178.080" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-10" name="O" fdoc:id="ferrum-document-object-v1/03d7441be00dddb6eb2ded075cade720" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="398.300" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-11" name="O" fdoc:id="ferrum-document-object-v1/0e5cc85e08d0e3ee8591a11db917bc11" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="398.300" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-12" name="H" fdoc:id="ferrum-document-object-v1/07329598d990d97cbcee4c0e6d074d54" show="yes">
+      <point x="356.700" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-13" name="O" fdoc:id="ferrum-document-object-v1/12c016a7c54e04acb28802886132af87" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="356.700" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-14" name="H" fdoc:id="ferrum-document-object-v1/d0d18e0cff1d4a20408e97f334583dc8" show="yes">
+      <point x="398.300" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-15" name="O" fdoc:id="ferrum-document-object-v1/09085d20d82b2f1901ccfa6dadc18cfc" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="398.300" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-16" name="H" fdoc:id="ferrum-document-object-v1/8e5b68b2d79b3a748a006a29054cd34b" show="yes">
+      <point x="356.700" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-17" name="O" fdoc:id="ferrum-document-object-v1/7932c94d861ada2d4e5bb99310d4d4c5" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="398.300" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-glucose-atom-18" name="H" fdoc:id="ferrum-document-object-v1/d6029e3488a4c5cb5612da174d2bccea" show="yes">
+      <point x="356.700" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-glucose-bond-0" start="t776-glucose-atom-0" end="t776-glucose-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/ebb050c78cc187144278f3d6ddb9e157" />
+    <bond id="t776-glucose-bond-1" start="t776-glucose-atom-1" end="t776-glucose-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/ba309b83ace9c0db44825dd0a9baf3e3" />
+    <bond id="t776-glucose-bond-2" start="t776-glucose-atom-2" end="t776-glucose-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/33c3e289127c527512d0f8be32e50a08" />
+    <bond id="t776-glucose-bond-3" start="t776-glucose-atom-3" end="t776-glucose-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/484efae82a101d565ec1ea73122a8b0d" />
+    <bond id="t776-glucose-bond-4" start="t776-glucose-atom-4" end="t776-glucose-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/fa444fd42d88eff468219831a536a9d9" />
+    <bond id="t776-glucose-bond-5" start="t776-glucose-atom-0" end="t776-glucose-atom-6" type="n2" fdoc:id="ferrum-document-object-v1/adb4f8afa80870de81636ee7266f7b46" />
+    <bond id="t776-glucose-bond-6" start="t776-glucose-atom-0" end="t776-glucose-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/17925300a3121a790bdaa246b549d5d2" />
+    <bond id="t776-glucose-bond-7" start="t776-glucose-atom-5" end="t776-glucose-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/395b86ef528ede267f475ea1d2ed5a77" />
+    <bond id="t776-glucose-bond-8" start="t776-glucose-atom-5" end="t776-glucose-atom-9" type="n1" fdoc:id="ferrum-document-object-v1/137b630316c30b113c395fa30a13d530" />
+    <bond id="t776-glucose-bond-9" start="t776-glucose-atom-5" end="t776-glucose-atom-10" type="n1" fdoc:id="ferrum-document-object-v1/98c2cfa0729dbbeae58a13e6f871f3c0" />
+    <bond id="t776-glucose-bond-10" start="t776-glucose-atom-1" end="t776-glucose-atom-11" type="n1" fdoc:id="ferrum-document-object-v1/c9e0c1aa298fb101373072e84013ead3" />
+    <bond id="t776-glucose-bond-11" start="t776-glucose-atom-1" end="t776-glucose-atom-12" type="n1" fdoc:id="ferrum-document-object-v1/c16e274c286b1f01dd9eb0de5487f114" />
+    <bond id="t776-glucose-bond-12" start="t776-glucose-atom-2" end="t776-glucose-atom-13" type="n1" fdoc:id="ferrum-document-object-v1/b363c0a816efb4ca0d7617a5ccf24a1f" />
+    <bond id="t776-glucose-bond-13" start="t776-glucose-atom-2" end="t776-glucose-atom-14" type="n1" fdoc:id="ferrum-document-object-v1/8b202af1bd0ee84a7fc68fafbbfc6aa3" />
+    <bond id="t776-glucose-bond-14" start="t776-glucose-atom-3" end="t776-glucose-atom-15" type="n1" fdoc:id="ferrum-document-object-v1/c9d05e29a3c66788c3edc8d971a84738" />
+    <bond id="t776-glucose-bond-15" start="t776-glucose-atom-3" end="t776-glucose-atom-16" type="n1" fdoc:id="ferrum-document-object-v1/2e8e856c4617c232569767886429fea2" />
+    <bond id="t776-glucose-bond-16" start="t776-glucose-atom-4" end="t776-glucose-atom-17" type="n1" fdoc:id="ferrum-document-object-v1/120d2087cc6050f65b3dad25f0ec0be1" />
+    <bond id="t776-glucose-bond-17" start="t776-glucose-atom-4" end="t776-glucose-atom-18" type="n1" fdoc:id="ferrum-document-object-v1/e54c970cac155f799d646344a5fb7db4" />
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,11,12" parity="clockwise" />
+      <tetrahedral center="2" ligands="1,3,13,14" parity="counterClockwise" />
+      <tetrahedral center="3" ligands="2,4,15,16" parity="clockwise" />
+      <tetrahedral center="4" ligands="3,5,17,18" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <molecule id="t776-galactose" fdoc:id="ferrum-document-object-v1/5baa190981353e55fc75603d025001e5">
+    <atom id="t776-galactose-atom-0" name="C" fdoc:id="ferrum-document-object-v1/dcf1656e6f160b7da27b7bac5e87ebd3" show="yes">
+      <point x="480.500" y="72.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-1" name="C" fdoc:id="ferrum-document-object-v1/d9fcf7324b315bb1367273245f8b9fff" show="yes">
+      <point x="480.500" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-2" name="C" fdoc:id="ferrum-document-object-v1/16ba0bcbf2c7e436f6a754cbc8e397b5" show="yes">
+      <point x="480.500" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-3" name="C" fdoc:id="ferrum-document-object-v1/923e01811477af70124403f828d1341e" show="yes">
+      <point x="480.500" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-4" name="C" fdoc:id="ferrum-document-object-v1/31f71b8197fdbdc37a538d9e3ddee04f" show="yes">
+      <point x="480.500" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-5" name="C" fdoc:id="ferrum-document-object-v1/20d058147e5e50f63b75b93e3aab50c1" show="yes">
+      <point x="480.500" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-6" name="O" fdoc:id="ferrum-document-object-v1/ed9a344503fbbf9e7230c231758fad8a" show="yes">
+      <point x="496.620" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-7" name="H" fdoc:id="ferrum-document-object-v1/ee9919a725140200fc0c26b8cd28323b" show="yes">
+      <point x="464.380" y="60.560" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-8" name="H" fdoc:id="ferrum-document-object-v1/013b8c702ea1ff390833742cfb702492" show="yes">
+      <point x="459.700" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-9" name="H" fdoc:id="ferrum-document-object-v1/a6c7dd399432036fa684d51813a8bcaa" show="yes">
+      <point x="480.500" y="178.080" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-10" name="O" fdoc:id="ferrum-document-object-v1/ac406fba0df45458dded3d960136dcbd" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="501.300" y="160.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-11" name="O" fdoc:id="ferrum-document-object-v1/8eeaae4fe60b6fe5149f0c5178d6687b" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="501.300" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-12" name="H" fdoc:id="ferrum-document-object-v1/9a5fa7549f75da261c29a8382376970e" show="yes">
+      <point x="459.700" y="89.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-13" name="O" fdoc:id="ferrum-document-object-v1/9c0a53545429b4809c21e7e5091bc4fc" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="459.700" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-14" name="H" fdoc:id="ferrum-document-object-v1/3e8abe4fcd512d59ab351b8e64eedc8d" show="yes">
+      <point x="501.300" y="107.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-15" name="O" fdoc:id="ferrum-document-object-v1/8ae4cc1269a77ce74153043f2dedc2aa" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="459.700" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-16" name="H" fdoc:id="ferrum-document-object-v1/b1728dc86f6f88c1858c262e85404f70" show="yes">
+      <point x="501.300" y="125.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-17" name="O" fdoc:id="ferrum-document-object-v1/25ba166f48e2c87d4e378a621675260c" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="501.300" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-galactose-atom-18" name="H" fdoc:id="ferrum-document-object-v1/4fdc39c5e5a4d473d41e36fc6c3815ef" show="yes">
+      <point x="459.700" y="142.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-galactose-bond-0" start="t776-galactose-atom-0" end="t776-galactose-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/aa52ab5a13adb03815506e56133f7c64" />
+    <bond id="t776-galactose-bond-1" start="t776-galactose-atom-1" end="t776-galactose-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/daca58da6b6942016ad66eaadd8f350c" />
+    <bond id="t776-galactose-bond-2" start="t776-galactose-atom-2" end="t776-galactose-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/891466b4f78e73fcd276b191fc9b0794" />
+    <bond id="t776-galactose-bond-3" start="t776-galactose-atom-3" end="t776-galactose-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/d598be633a7d0eb4515ca17ce4c867a3" />
+    <bond id="t776-galactose-bond-4" start="t776-galactose-atom-4" end="t776-galactose-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/7835c3f47e8f9fa3e70eb3b7eae25f2c" />
+    <bond id="t776-galactose-bond-5" start="t776-galactose-atom-0" end="t776-galactose-atom-6" type="n2" fdoc:id="ferrum-document-object-v1/08524b5e8e1cf91eb4e6fd4b687c231d" />
+    <bond id="t776-galactose-bond-6" start="t776-galactose-atom-0" end="t776-galactose-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/24a052669d04eb51d916ce960ab10fca" />
+    <bond id="t776-galactose-bond-7" start="t776-galactose-atom-5" end="t776-galactose-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/71744577b6e9d261ea5175f5f0d08968" />
+    <bond id="t776-galactose-bond-8" start="t776-galactose-atom-5" end="t776-galactose-atom-9" type="n1" fdoc:id="ferrum-document-object-v1/e337b436f76352d860e95650e343f669" />
+    <bond id="t776-galactose-bond-9" start="t776-galactose-atom-5" end="t776-galactose-atom-10" type="n1" fdoc:id="ferrum-document-object-v1/071acabc1939f528569559888ff50526" />
+    <bond id="t776-galactose-bond-10" start="t776-galactose-atom-1" end="t776-galactose-atom-11" type="n1" fdoc:id="ferrum-document-object-v1/36c08afbfc1b1116b3939275bdfe40b5" />
+    <bond id="t776-galactose-bond-11" start="t776-galactose-atom-1" end="t776-galactose-atom-12" type="n1" fdoc:id="ferrum-document-object-v1/e1d895dfbfa449d0416b4334f06ae685" />
+    <bond id="t776-galactose-bond-12" start="t776-galactose-atom-2" end="t776-galactose-atom-13" type="n1" fdoc:id="ferrum-document-object-v1/4472903c842b2ae0278f9b168606b378" />
+    <bond id="t776-galactose-bond-13" start="t776-galactose-atom-2" end="t776-galactose-atom-14" type="n1" fdoc:id="ferrum-document-object-v1/193728163d7e4b9951cff56491098db1" />
+    <bond id="t776-galactose-bond-14" start="t776-galactose-atom-3" end="t776-galactose-atom-15" type="n1" fdoc:id="ferrum-document-object-v1/b5e70ce9dccf17be3cf4638049b1d592" />
+    <bond id="t776-galactose-bond-15" start="t776-galactose-atom-3" end="t776-galactose-atom-16" type="n1" fdoc:id="ferrum-document-object-v1/6c769c4d7c527587e79bfb925f290620" />
+    <bond id="t776-galactose-bond-16" start="t776-galactose-atom-4" end="t776-galactose-atom-17" type="n1" fdoc:id="ferrum-document-object-v1/4e792b873b1d6f2773d070398d652066" />
+    <bond id="t776-galactose-bond-17" start="t776-galactose-atom-4" end="t776-galactose-atom-18" type="n1" fdoc:id="ferrum-document-object-v1/c1f0b133e92e28ec9d2ab0993ec1d3a0" />
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,11,12" parity="clockwise" />
+      <tetrahedral center="2" ligands="1,3,13,14" parity="counterClockwise" />
+      <tetrahedral center="3" ligands="2,4,15,16" parity="counterClockwise" />
+      <tetrahedral center="4" ligands="3,5,17,18" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <molecule id="t776-dihydroxyacetone" fdoc:id="ferrum-document-object-v1/58c53d322ce7bf0c0bba921bef365f4b">
+    <atom id="t776-dihydroxyacetone-atom-0" name="C" fdoc:id="ferrum-document-object-v1/7a1917015aa2607085298c232720dd18" show="yes">
+      <point x="171.000" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-1" name="C" fdoc:id="ferrum-document-object-v1/60b838a15ce97f0422bcb005b4cbccd8" show="yes">
+      <point x="171.000" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-2" name="C" fdoc:id="ferrum-document-object-v1/d5590ba48d6b5b1ae03a31f4db1f2bba" show="yes">
+      <point x="171.000" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-3" name="H" fdoc:id="ferrum-document-object-v1/0d281cc57fa50aa888512c9bbd5e10d0" show="yes">
+      <point x="150.200" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-4" name="H" fdoc:id="ferrum-document-object-v1/45635db28b57becd8150c2c926725e54" show="yes">
+      <point x="171.000" y="212.320" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-5" name="O" fdoc:id="ferrum-document-object-v1/106ae234865cfa40a7033ad4661b5a5e" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="191.800" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-6" name="O" fdoc:id="ferrum-document-object-v1/59b188e74f557f36c95e497a208e6d8b" show="yes">
+      <point x="191.800" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-7" name="O" fdoc:id="ferrum-document-object-v1/56a5bf8541ceb267b7abb0fd0130404a" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="191.800" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-dihydroxyacetone-atom-8" name="H" show="yes" fdoc:id="ferrum-document-object-v1/d66ec720e8f67afda29a1370407297d1">
+      <point x="171.000" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-dihydroxyacetone-bond-0" start="t776-dihydroxyacetone-atom-0" end="t776-dihydroxyacetone-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/580e573a9949ea204e74b90f19e74089" />
+    <bond id="t776-dihydroxyacetone-bond-1" start="t776-dihydroxyacetone-atom-1" end="t776-dihydroxyacetone-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/61cc1bcd3b7ea335f108df5b34f3039b" />
+    <bond id="t776-dihydroxyacetone-bond-2" start="t776-dihydroxyacetone-atom-0" end="t776-dihydroxyacetone-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/b16a14f0a4eb9d31e009673e701f4040" />
+    <bond id="t776-dihydroxyacetone-bond-3" start="t776-dihydroxyacetone-atom-0" end="t776-dihydroxyacetone-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/caa91ce0f1be06976059bfd8014e40d3" />
+    <bond id="t776-dihydroxyacetone-bond-4" start="t776-dihydroxyacetone-atom-0" end="t776-dihydroxyacetone-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/abd6c0764ebabc581db612c0f244a6f9" />
+    <bond id="t776-dihydroxyacetone-bond-5" start="t776-dihydroxyacetone-atom-1" end="t776-dihydroxyacetone-atom-6" type="n2" fdoc:id="ferrum-document-object-v1/90753a28894f7a0afa8894cea3b4a78f" />
+    <bond id="t776-dihydroxyacetone-bond-6" start="t776-dihydroxyacetone-atom-2" end="t776-dihydroxyacetone-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/3a78aa8287c2752667aeb6e3b39e1b49" />
+    <bond id="t776-dihydroxyacetone-bond-7" start="t776-dihydroxyacetone-atom-2" end="t776-dihydroxyacetone-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/d2a0c0cc8253016399320f740a0f2525" />
+  </molecule>
+  <molecule id="t776-ribulose" fdoc:id="ferrum-document-object-v1/32a9b6efa3807f550d1c550213da7471">
+    <atom id="t776-ribulose-atom-0" name="C" fdoc:id="ferrum-document-object-v1/d224021485856d8e9088f253abfed1af" show="yes">
+      <point x="274.500" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-1" name="C" fdoc:id="ferrum-document-object-v1/ed3c47e7eb6cdec38cf69c4d7530c554" show="yes">
+      <point x="274.500" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-2" name="C" fdoc:id="ferrum-document-object-v1/3df155dc1b241f41ea008733eb036223" show="yes">
+      <point x="274.500" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-3" name="C" fdoc:id="ferrum-document-object-v1/d25af13209fb62ab48b0686d7b103336" show="yes">
+      <point x="274.500" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-4" name="C" fdoc:id="ferrum-document-object-v1/cfac229148679274b992722ac7dfb8d4" show="yes">
+      <point x="274.500" y="300.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-5" name="H" fdoc:id="ferrum-document-object-v1/81ccf074dd7ee633d0c2c7ef57f8b5e1" show="yes">
+      <point x="253.700" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-6" name="H" fdoc:id="ferrum-document-object-v1/a596e2de1d677825636cc325fff0af98" show="yes">
+      <point x="274.500" y="212.320" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-7" name="O" fdoc:id="ferrum-document-object-v1/f5ade532d58ecd0548b80f80ad06286b" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-8" name="O" fdoc:id="ferrum-document-object-v1/c5f62f27d2b095936d839c952396571a" show="yes">
+      <point x="295.300" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-9" name="O" fdoc:id="ferrum-document-object-v1/336493e76825d6826079f374b1e1f67e" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-10" name="H" fdoc:id="ferrum-document-object-v1/5ee8b819dd98142e9f6f7ebc07a1599d" show="yes">
+      <point x="253.700" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-11" name="O" fdoc:id="ferrum-document-object-v1/3786fe40c58bc57b9f1203b45201dc41" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-12" name="H" fdoc:id="ferrum-document-object-v1/060d2b024f2987cc998e1a7a6236731c" show="yes">
+      <point x="253.700" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-13" name="O" fdoc:id="ferrum-document-object-v1/1784cbde9cc4c9e365a259ffe94c9750" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="295.300" y="300.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-ribulose-atom-14" name="H" show="yes" fdoc:id="ferrum-document-object-v1/298c1b80119f5ad03462b4982ee2d8f3">
+      <point x="274.500" y="318.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-ribulose-bond-0" start="t776-ribulose-atom-0" end="t776-ribulose-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/6b04d12f2a14a7105227c63c55e43b42" />
+    <bond id="t776-ribulose-bond-1" start="t776-ribulose-atom-1" end="t776-ribulose-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/6d5f7879fdfa9b510c22cd024ffe8080" />
+    <bond id="t776-ribulose-bond-2" start="t776-ribulose-atom-2" end="t776-ribulose-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/ccadddd87185f1c79029186a263217b5" />
+    <bond id="t776-ribulose-bond-3" start="t776-ribulose-atom-3" end="t776-ribulose-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/1007ab510b00c7eb8d6f805f69800e0d" />
+    <bond id="t776-ribulose-bond-4" start="t776-ribulose-atom-0" end="t776-ribulose-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/120b898cdf3e4ef7ff2db6c035d80cb4" />
+    <bond id="t776-ribulose-bond-5" start="t776-ribulose-atom-0" end="t776-ribulose-atom-6" type="n1" fdoc:id="ferrum-document-object-v1/e9b631db36a9f713607366b763139476" />
+    <bond id="t776-ribulose-bond-6" start="t776-ribulose-atom-0" end="t776-ribulose-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/68b51e62a8556e8c23163546d0cb24bf" />
+    <bond id="t776-ribulose-bond-7" start="t776-ribulose-atom-1" end="t776-ribulose-atom-8" type="n2" fdoc:id="ferrum-document-object-v1/b4cfa43303ba9115266d3c7f6e6d7c2b" />
+    <bond id="t776-ribulose-bond-8" start="t776-ribulose-atom-2" end="t776-ribulose-atom-9" type="n1" fdoc:id="ferrum-document-object-v1/176c3fede73f6c8e326c0aaa039ffaa0" />
+    <bond id="t776-ribulose-bond-9" start="t776-ribulose-atom-2" end="t776-ribulose-atom-10" type="n1" fdoc:id="ferrum-document-object-v1/dfc49be12c2d1f2706cc627637d64405" />
+    <bond id="t776-ribulose-bond-10" start="t776-ribulose-atom-3" end="t776-ribulose-atom-11" type="n1" fdoc:id="ferrum-document-object-v1/8bff821e6254f92a84f2a6f281ca4ae1" />
+    <bond id="t776-ribulose-bond-11" start="t776-ribulose-atom-3" end="t776-ribulose-atom-12" type="n1" fdoc:id="ferrum-document-object-v1/b53a751f552afe9b03e0b417a5b68704" />
+    <bond id="t776-ribulose-bond-12" start="t776-ribulose-atom-4" end="t776-ribulose-atom-13" type="n1" fdoc:id="ferrum-document-object-v1/b5bad10b38c86b6dd9327c84346eec38" />
+    <bond id="t776-ribulose-bond-13" start="t776-ribulose-atom-4" end="t776-ribulose-atom-14" type="n1" fdoc:id="ferrum-document-object-v1/669f55e81382ceee655a3dd5a9de395d" />
+    <stereoSemantics>
+      <tetrahedral center="2" ligands="1,3,9,10" parity="clockwise" />
+      <tetrahedral center="3" ligands="2,4,11,12" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <molecule id="t776-fructose" fdoc:id="ferrum-document-object-v1/1a03740831a27817d711e02b2796968c">
+    <atom id="t776-fructose-atom-0" name="C" fdoc:id="ferrum-document-object-v1/7d7f7aa1b7af65f3f3b76709a8560310" show="yes">
+      <point x="429.000" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-1" name="C" fdoc:id="ferrum-document-object-v1/74a600cf5e76a24c8d87212762b4eeef" show="yes">
+      <point x="429.000" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-2" name="C" fdoc:id="ferrum-document-object-v1/d8ece97ce2379b38effc04096f00eb2d" show="yes">
+      <point x="429.000" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-3" name="C" fdoc:id="ferrum-document-object-v1/c0ed0d9de21438f207fda3e49855b1a4" show="yes">
+      <point x="429.000" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-4" name="C" fdoc:id="ferrum-document-object-v1/677f0bbc6f33e965e34681d4e90d0a52" show="yes">
+      <point x="429.000" y="300.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-5" name="C" fdoc:id="ferrum-document-object-v1/85fbc9534eb7a2c90125f76f5db74d5b" show="yes">
+      <point x="429.000" y="318.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-6" name="H" fdoc:id="ferrum-document-object-v1/d036329427ac33e5ce65f81f466a4453" show="yes">
+      <point x="408.200" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-7" name="H" fdoc:id="ferrum-document-object-v1/806e0351b8829e86c51f27100d489862" show="yes">
+      <point x="429.000" y="212.320" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-8" name="O" fdoc:id="ferrum-document-object-v1/0e7ee72fa1f13ad8072bc24c6e2496fe" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="449.800" y="230.000" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-9" name="O" fdoc:id="ferrum-document-object-v1/37956348a0c38689c00fe12f0935cd3b" show="yes">
+      <point x="449.800" y="247.680" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-10" name="H" fdoc:id="ferrum-document-object-v1/f65273a972aad621d8f376e0840b0d3a" show="yes">
+      <point x="408.200" y="318.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-11" name="H" fdoc:id="ferrum-document-object-v1/a69dae1f3749cf30efd056c995a14b53" show="yes">
+      <point x="429.000" y="336.080" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-12" name="O" fdoc:id="ferrum-document-object-v1/8d7119087e953486d3db38759ebc2694" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="449.800" y="318.400" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-13" name="O" fdoc:id="ferrum-document-object-v1/9a164cc5736511c5fd9707b242c9d242" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="408.200" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-14" name="H" fdoc:id="ferrum-document-object-v1/1647750667e75d4017f6c09428e12038" show="yes">
+      <point x="449.800" y="265.360" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-15" name="O" fdoc:id="ferrum-document-object-v1/1768b66bc495b608efb09fd790224b7a" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="449.800" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-16" name="H" fdoc:id="ferrum-document-object-v1/ded370e206645bfceb5e9c83c8014cad" show="yes">
+      <point x="408.200" y="283.040" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-17" name="O" fdoc:id="ferrum-document-object-v1/ed85b5957e180203d79c92e965b7b412" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <point x="449.800" y="300.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <atom id="t776-fructose-atom-18" name="H" fdoc:id="ferrum-document-object-v1/2cd33c2ee2336c64735ef4f8a5ad6943" show="yes">
+      <point x="408.200" y="300.720" z="0" />
+      <font size="8.840" color="#171717" />
+    </atom>
+    <bond id="t776-fructose-bond-0" start="t776-fructose-atom-0" end="t776-fructose-atom-1" type="n1" fdoc:id="ferrum-document-object-v1/68d90e3460582ef73915012b3699c63a" />
+    <bond id="t776-fructose-bond-1" start="t776-fructose-atom-1" end="t776-fructose-atom-2" type="n1" fdoc:id="ferrum-document-object-v1/06cc1122865459ea45a08a201753907c" />
+    <bond id="t776-fructose-bond-2" start="t776-fructose-atom-2" end="t776-fructose-atom-3" type="n1" fdoc:id="ferrum-document-object-v1/c3b6b7c80e02573c46f7165fdb051ccd" />
+    <bond id="t776-fructose-bond-3" start="t776-fructose-atom-3" end="t776-fructose-atom-4" type="n1" fdoc:id="ferrum-document-object-v1/99ad5e7c23e5ff42f0718b1a263c3831" />
+    <bond id="t776-fructose-bond-4" start="t776-fructose-atom-4" end="t776-fructose-atom-5" type="n1" fdoc:id="ferrum-document-object-v1/6e4bf46cafb5f187edebb2eb9053acb5" />
+    <bond id="t776-fructose-bond-5" start="t776-fructose-atom-0" end="t776-fructose-atom-6" type="n1" fdoc:id="ferrum-document-object-v1/1c5edd917fbe541513a5d9074c8e7451" />
+    <bond id="t776-fructose-bond-6" start="t776-fructose-atom-0" end="t776-fructose-atom-7" type="n1" fdoc:id="ferrum-document-object-v1/81f3452e58737ee81ab2ae0135e8b6b1" />
+    <bond id="t776-fructose-bond-7" start="t776-fructose-atom-0" end="t776-fructose-atom-8" type="n1" fdoc:id="ferrum-document-object-v1/9b2a7a8209b0d6d088b14ea787541ada" />
+    <bond id="t776-fructose-bond-8" start="t776-fructose-atom-1" end="t776-fructose-atom-9" type="n2" fdoc:id="ferrum-document-object-v1/346ab4185ac854923b657a27d2e4bb6e" />
+    <bond id="t776-fructose-bond-9" start="t776-fructose-atom-5" end="t776-fructose-atom-10" type="n1" fdoc:id="ferrum-document-object-v1/65562a3472cb66dad0f4d463d38f911a" />
+    <bond id="t776-fructose-bond-10" start="t776-fructose-atom-5" end="t776-fructose-atom-11" type="n1" fdoc:id="ferrum-document-object-v1/476d1e651746bca77e2ed456626f0e7e" />
+    <bond id="t776-fructose-bond-11" start="t776-fructose-atom-5" end="t776-fructose-atom-12" type="n1" fdoc:id="ferrum-document-object-v1/7984821b6ba91d550dd66d2f68babfc0" />
+    <bond id="t776-fructose-bond-12" start="t776-fructose-atom-2" end="t776-fructose-atom-13" type="n1" fdoc:id="ferrum-document-object-v1/d8760cedfabb4cfdbc5105c1c7861807" />
+    <bond id="t776-fructose-bond-13" start="t776-fructose-atom-2" end="t776-fructose-atom-14" type="n1" fdoc:id="ferrum-document-object-v1/ef8943da513a70cd9f17ba1ca2b8daf3" />
+    <bond id="t776-fructose-bond-14" start="t776-fructose-atom-3" end="t776-fructose-atom-15" type="n1" fdoc:id="ferrum-document-object-v1/dd0139cecc71e26106d985a288c2263b" />
+    <bond id="t776-fructose-bond-15" start="t776-fructose-atom-3" end="t776-fructose-atom-16" type="n1" fdoc:id="ferrum-document-object-v1/a3d15a88a78b85940bf4defa045fb791" />
+    <bond id="t776-fructose-bond-16" start="t776-fructose-atom-4" end="t776-fructose-atom-17" type="n1" fdoc:id="ferrum-document-object-v1/95ab6636af48094349825e1c6614d3cc" />
+    <bond id="t776-fructose-bond-17" start="t776-fructose-atom-4" end="t776-fructose-atom-18" type="n1" fdoc:id="ferrum-document-object-v1/659336954d0afe05bd78813abc51238f" />
+    <stereoSemantics>
+      <tetrahedral center="2" ligands="1,3,13,14" parity="counterClockwise" />
+      <tetrahedral center="3" ligands="2,4,15,16" parity="clockwise" />
+      <tetrahedral center="4" ligands="3,5,17,18" parity="clockwise" />
+    </stereoSemantics>
+  </molecule>
+  <text id="t776-triose-heading" pos="center" fdoc:id="ferrum-document-object-v1/0909d5d723843442d9688212e9c410d1">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="171.000" y="25.000" z="0" />
+    <ftext>Trioses (C&lt;sub&gt;3&lt;/sub&gt;H&lt;sub&gt;6&lt;/sub&gt;O&lt;sub&gt;3&lt;/sub&gt;)</ftext>
+  </text>
+  <text id="t776-pentose-heading" pos="center" fdoc:id="ferrum-document-object-v1/9c3c9c0a43af7ed5a1ea95ff184fdf61">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="274.500" y="25.000" z="0" />
+    <ftext>Pentoses (C&lt;sub&gt;5&lt;/sub&gt;H&lt;sub&gt;10&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;)</ftext>
+  </text>
+  <text id="t776-hexose-heading" pos="center" fdoc:id="ferrum-document-object-v1/7b56bfb4567246f9ed770b0bb77b64d7">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="429.000" y="25.000" z="0" />
+    <ftext>Hexoses (C&lt;sub&gt;6&lt;/sub&gt;H&lt;sub&gt;12&lt;/sub&gt;O&lt;sub&gt;6&lt;/sub&gt;)</ftext>
+  </text>
+  <text id="t776-sugar-name-1" pos="center" fdoc:id="ferrum-document-object-v1/7d85a53bfad8107800769a7549b6e6a0">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="171.000" y="138.000" z="0" />
+    <ftext>Glyceraldehyde</ftext>
+  </text>
+  <text id="t776-sugar-name-2" pos="center" fdoc:id="ferrum-document-object-v1/03c3b4c20953ea3c333c986b6de05582">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="274.500" y="173.000" z="0" />
+    <ftext>Ribose</ftext>
+  </text>
+  <text id="t776-sugar-name-3" pos="center" fdoc:id="ferrum-document-object-v1/77938800d8c2cc48b88a9afa560a1ae1">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="377.500" y="188.000" z="0" />
+    <ftext>Glucose</ftext>
+  </text>
+  <text id="t776-sugar-name-4" pos="center" fdoc:id="ferrum-document-object-v1/1484be007cbdf18553a97165c15f8e8b">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="480.500" y="188.000" z="0" />
+    <ftext>Galactose</ftext>
+  </text>
+  <text id="t776-sugar-name-5" pos="center" fdoc:id="ferrum-document-object-v1/132fcfad9510839c98aa49e58fd2b4f4">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="171.000" y="302.000" z="0" />
+    <ftext>Dihydroxyacetone</ftext>
+  </text>
+  <text id="t776-sugar-name-6" pos="center" fdoc:id="ferrum-document-object-v1/ed2c7c3059ddaa451febbc001bdf0bc8">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="274.500" y="336.000" z="0" />
+    <ftext>Ribulose</ftext>
+  </text>
+  <text id="t776-sugar-name-7" pos="center" fdoc:id="ferrum-document-object-v1/2b0902b40bc7be4ef11e533eeed32c6d">
+    <font family="Atkinson Hyperlegible Next" size="10.5" color="#171717" weight="bold" />
+    <point x="429.000" y="350.000" z="0" />
+    <ftext>Fructose</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-1" pos="center" fdoc:id="ferrum-document-object-v1/f414a74169b86b70e7081b49f68a6d7b">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="86.500" z="0" />
+    <ftext>A</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-2" pos="center" fdoc:id="ferrum-document-object-v1/cb627a99f8cbfe8d69351df66a958e5a">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="98.500" z="0" />
+    <ftext>l</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-3" pos="center" fdoc:id="ferrum-document-object-v1/748ad8598bed66576a678531d581b5fa">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="110.500" z="0" />
+    <ftext>d</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-4" pos="center" fdoc:id="ferrum-document-object-v1/714c94dc06ef9739ac069421f1a06948">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="122.500" z="0" />
+    <ftext>o</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-5" pos="center" fdoc:id="ferrum-document-object-v1/182656971b3f77f2f6a1c0316ba61577">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="134.500" z="0" />
+    <ftext>s</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-6" pos="center" fdoc:id="ferrum-document-object-v1/4c1f9305e8667e99535d4942b4204cdf">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="146.500" z="0" />
+    <ftext>e</ftext>
+  </text>
+  <text id="t776-aldoses-vertical-7" pos="center" fdoc:id="ferrum-document-object-v1/69c928d9f0e3e41aa6d434b73cec8153">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="158.500" z="0" />
+    <ftext>s</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-1" pos="center" fdoc:id="ferrum-document-object-v1/095531590386630d05cc7173099a58df">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="247.500" z="0" />
+    <ftext>K</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-2" pos="center" fdoc:id="ferrum-document-object-v1/358f670ce8dc9cb6439da4c0915932d6">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="259.500" z="0" />
+    <ftext>e</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-3" pos="center" fdoc:id="ferrum-document-object-v1/b452cb94ebf7e206af143c1f546e7535">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="271.500" z="0" />
+    <ftext>t</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-4" pos="center" fdoc:id="ferrum-document-object-v1/634242eb5756aea776f3e6a6ae4818aa">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="283.500" z="0" />
+    <ftext>o</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-5" pos="center" fdoc:id="ferrum-document-object-v1/77ea5a89668d7c4834354f04c0f3e11d">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="295.500" z="0" />
+    <ftext>s</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-6" pos="center" fdoc:id="ferrum-document-object-v1/87a968c9e488fd6d935095e8bdb8c7cf">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="307.500" z="0" />
+    <ftext>e</ftext>
+  </text>
+  <text id="t776-ketoses-vertical-7" pos="center" fdoc:id="ferrum-document-object-v1/ac79a210ede613338f580e06cb928c3b">
+    <font family="Atkinson Hyperlegible Next" size="12.0" color="#171717" weight="bold" />
+    <point x="98.000" y="319.500" z="0" />
+    <ftext>s</ftext>
+  </text>
+  <rect id="t776-vline-77" x1="76.300" y1="41.000" x2="77.700" y2="363.000" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/8e8dca8c4a9fa1d33d6389db91c57e58" />
+  <rect id="t776-vline-119" x1="118.300" y1="9.000" x2="119.700" y2="363.000" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/056492344ebb0a7575f0537d0f5536d9" />
+  <rect id="t776-vline-223" x1="222.300" y1="9.000" x2="223.700" y2="363.000" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/9a643a43d83757fa5b3a3250673af426" />
+  <rect id="t776-vline-326" x1="325.300" y1="9.000" x2="326.700" y2="363.000" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/216e4990c2c427c444871756bc08c756" />
+  <rect id="t776-vline-532" x1="531.300" y1="9.000" x2="532.700" y2="363.000" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/bdba13d407a73855b71679f69911462f" />
+  <rect id="t776-hline-41" x1="77.000" y1="40.300" x2="532.000" y2="41.700" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/ed4c9fe8f6f921ff3c4f5a00075d6322" />
+  <rect id="t776-hline-204" x1="77.000" y1="203.300" x2="532.000" y2="204.700" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/6b4533e573786d8e25166136a26765bf" />
+  <rect id="t776-hline-363" x1="77.000" y1="362.300" x2="532.000" y2="363.700" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/e5501291bf585dc646ac8283e774d2b4" />
+  <rect id="t776-header-top-line" x1="119.000" y1="8.300" x2="532.000" y2="9.700" width="0.1" area_color="#EBC15F" line_color="#EBC15F" fdoc:id="ferrum-document-object-v1/2a7716e2c234cd823d97d08d20d9c8fb" />
+</cdml>

@@ -361,154 +361,149 @@ color-theme: biochemistry
 
 ![Slide image 5](assets/lect05b-enzymes/image_004.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: multiple-choice
 
-# *Classify the Reaction*
+@question
 
-@body
+![Slide image 6](assets/lect05b-enzymes/image_006.drawn.svg)
 
-- (1) Oxidoreductase
-- (2) Transferase
-- (3) Hydrolase
 
-- (4) Lyase
-- (5) Isomerase
-- (6) Ligase
-
-- [*Answer\:*]{color=red}
-- [*(5) Isomerase*]{color=red}
-
-![Slide image 6](assets/lect05b-enzymes/image_006.png)
-
-=== layout: one-panel
-@replaceme
-
-# *Classify the Reaction*
-
-@body
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-- [*Answer\:*]{color=red}
-- [*(1) Oxidoreductase*]{color=red}
+@answer
 
-![Slide image 7](assets/lect05b-enzymes/image_007.png)
+[Answer: (5) Isomerase]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: multiple-choice
 
-# *Classify the Reaction*
+@question
 
-@body
+![Slide image 7](assets/lect05b-enzymes/image_007.drawn.svg)
+
+
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-- [*Answer\:*]{color=red}
-- [*(4) Lyase*]{color=red}
+@answer
 
-![Slide image 8](assets/lect05b-enzymes/image_008.png)
+[Answer: (1) Oxidoreductase]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: multiple-choice
 
-# *Classify the Reaction*
+@question
 
-@body
+![Slide image 8](assets/lect05b-enzymes/image_008.drawn.svg)
+
+
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-![Slide image 9](assets/lect05b-enzymes/image_009.png)
+@answer
 
-- [*Answer\:*]{color=red}
-- [*(5) Isomerase*]{color=red}
+[Answer: (4) Lyase]{color=red}
 
-=== layout: one-panel
-@replaceme
+=== layout: multiple-choice
 
-# *Classify the Reaction*
+@question
 
-@body
+![Slide image 9](assets/lect05b-enzymes/image_009.drawn.svg)
+
+
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-- [*Answer\:*]{color=red}
-- [*(2) Transferase*]{color=red}
-- [*2.6.1*]{color=red}
+@answer
 
-![Slide image 10](assets/lect05b-enzymes/image_010.png)
+[Answer: (5) Isomerase]{color=red}
 
-- glycine
+=== layout: multiple-choice
 
-- pyruvate
+@question
 
-- formate
+![Slide image 10](assets/lect05b-enzymes/image_010.drawn.svg)
 
-- alanine
 
-=== layout: one-panel
-@replaceme
-
-# *Classify the Reaction*
-
-@body
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-![Slide image 11](assets/lect05b-enzymes/image_011.png)
+@answer
 
-- [*Answer\:*]{color=red}
-- [*(6) Ligase*]{color=red}
+[Answer: (2) Transferase; EC 2.6.1]{color=red}
 
-=== layout: one-panel
-@replaceme
+@speaker-notes
 
-# *Classify the Reaction*
+The original figure labels the species glycine, pyruvate, formate, and alanine. The lower-left product appears to contain two carbons, which conflicts with the label “formate” when R~1~ = H.
 
-@body
+=== layout: multiple-choice
+
+@question
+
+![Slide image 11](assets/lect05b-enzymes/image_011.drawn.svg)
+
+
+*Classify the Reaction*
 
 - (1) Oxidoreductase
 - (2) Transferase
 - (3) Hydrolase
-
 - (4) Lyase
 - (5) Isomerase
 - (6) Ligase
 
-- [*Answer\:*]{color=red}
-- [*(3) Hydrolase*]{color=red}
+@answer
 
-![Slide image 12](assets/lect05b-enzymes/image_012.png)
+[Answer: (6) Ligase]{color=red}
+
+=== layout: multiple-choice
+
+@question
+
+![Slide image 12](assets/lect05b-enzymes/image_012.drawn.svg)
+
+
+*Classify the Reaction*
+
+- (1) Oxidoreductase
+- (2) Transferase
+- (3) Hydrolase
+- (4) Lyase
+- (5) Isomerase
+- (6) Ligase
+
+@answer
+
+[Answer: (3) Hydrolase]{color=red}
 
 === layout: section
 

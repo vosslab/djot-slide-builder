@@ -21,6 +21,14 @@ Build all eligible Djot decks below a lecture folder as ODP and PDF:
 Outputs are written under `output/odp/` and `output/pdf/`. Open the ODP in LibreOffice Impress
 to edit it. Run the build outside an agent sandbox because PDF output invokes LibreOffice.
 
+Aim to keep generated PDFs under 1 MiB, without imposing a hard cap. Files that retain animation
+may exceed that size. Keep original SVG files in the deck assets. ODP export may embed a generated
+transparent WebP for a source SVG at least
+128 KiB, or at least 12 KiB when it uses linear or radial gradients. These export-only images use
+quality 90 and target a 1600-pixel long edge, subject to rounding. SVG originals remain intact,
+generated math SVGs keep their normal path, and slide text stays native. PDF export downsamples
+images to 80 dpi. The bookmark pass uses pypdf to merge duplicate PDF objects.
+
 Builds read Djot and assets directly from the working tree, including ignored local files.
 Staging is never required. Keep third-party images and all PNGs local as described in
 [slide-specs/RASTER_IMAGE_GUIDE.md](slide-specs/RASTER_IMAGE_GUIDE.md).

@@ -48,22 +48,26 @@ color-theme: biochemistry
 
 ![Slide image 3](assets/lect02d-ch2-buffers/image_003.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Resisting Change in pH*
 
-@body
+@left
 
-![Slide image 4](assets/lect02d-ch2-buffers/image_004.png)
+![Acetic acid titration curve](assets/lect02d-ch2-buffers/image_004.png)
 
-- An acid&#8211;base conjugate pair (such as acetic acid and acetate ion) has an important property\:
-  - it resists changes in the pH of a solution.
-  - In other words, it acts as a buffer.
-- Consider the addition of OH&#8722; to a solution of acetic acid (HA)\:
-- A plot of how the pH of this solution changes with the amount of OH&#8722; added is called a titration curve
+@right
 
-![Slide image 5](assets/lect02d-ch2-buffers/image_005.png)
+- Acetic acid and acetate form a buffer that resists changes in pH.
+- Adding OH^&#8722;^ converts acetic acid (HA) to acetate.
+
+![Hydroxide converts acetic acid to acetate](assets/lect02d-ch2-buffers/image_005.drawn.svg)
+
+The titration curve shows how solution pH changes as OH^&#8722;^ is added.
+
+@speaker-notes
+
+Point from HA to A- as hydroxide accepts the proton. Connect that reaction to the buffering region in the titration curve.
 
 === layout: two-panels
 
@@ -207,22 +211,29 @@ color-theme: biochemistry
 
 - Which organ in our bodies is responsible for controlling the pH of our blood?
 
-=== layout: one-panel
-@replaceme
+=== layout: two-panels
 
 # *Buffering of Blood pH*
 
-@body
+@left
 
-- In the aerobic biochemical consumption of fuels, carbon dioxide (CO~2~) is produced
-- The carbon dioxide reacts with water to produce a weak acid, carbonic acid\:
-- The carbonic acid readily dissociates into a proton and bicarbonate ion\:
-- The conjugate acid&#8211;base pair of H~2~CO~3~/HCO~3~^&#8722;^ acts as a buffer.
-  - Protons released by an added acid will combine with bicarbonate ion, thus having little effect on the pH.
+- In the aerobic biochemical consumption of fuels, carbon dioxide (CO~2~) is produced.
+- The carbon dioxide reacts with water to produce a weak acid, carbonic acid:
 
-![Slide image 14](assets/lect02d-ch2-buffers/image_014.png)
+![Carbon dioxide and water form carbonic acid](assets/lect02d-ch2-buffers/image_014.drawn.svg)
 
-![Slide image 15](assets/lect02d-ch2-buffers/image_015.png)
+@right
+
+- The carbonic acid readily dissociates into a proton and bicarbonate ion:
+
+![Carbonic acid dissociates into a proton and bicarbonate](assets/lect02d-ch2-buffers/image_015.drawn.svg)
+
+- The conjugate acid-base pair of H~2~CO~3~/HCO~3~^&#8722;^ acts as a buffer.
+  - Protons released by an added acid combine with bicarbonate, having little effect on pH.
+
+@speaker-notes
+
+Connect the two equilibria: dissolved carbon dioxide forms carbonic acid, which dissociates into the bicarbonate buffer pair.
 
 === layout: section
 
@@ -343,18 +354,22 @@ color-theme: biochemistry
 # THE END
 
 === layout: one-panel
-@replaceme
 hidden: true
-
 
 @body
 
 - 22. Blood pH.
-  - Following a bout of intense exercise, the pH of the exerciser&#8217;s blood was found to be 7.1.
+  - Following a bout of intense exercise, the pH of the exerciser's blood was found to be 7.1.
   - If the HCO~3~^&#8722;^ concentration is 8 mM, and the pK~a~ for HCO~3~^&#8722;^ is 6.1, what is the concentration of CO~2~ in the blood?
 
-- [Answer\: X]{color=red}
+![Carbon dioxide and water form carbonic acid](assets/lect02d-ch2-buffers/image_014.drawn.svg)
 
-![Slide image 19](assets/lect02d-ch2-buffers/image_014.png)
+![Carbonic acid dissociates into a proton and bicarbonate](assets/lect02d-ch2-buffers/image_015.drawn.svg)
 
-![Slide image 19](assets/lect02d-ch2-buffers/image_015.png)
+=> appear
+- [Answer: 0.8 mM CO~2~]{color=red}
+
+@speaker-notes
+
+The source slide marks the answer as X. Using the Henderson-Hasselbalch equation, carbon dioxide concentration equals 8 mM divided by 10 to the power of the difference between pH 7.1 and pKa 6.1, which equals 0.8 mM.
+

@@ -102,6 +102,32 @@ def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: path
 			assert frame.getbbox() == image.getbbox()
 			assert frame.getpixel((4 + 12*index, 4)) == image.getpixel((4 + 12*index, 4))
 			assert animation.info["duration"] == delay
+	original_odp = odp.read_bytes()
+	def inspect_conversion(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
+			output_format: str) -> tuple[pathlib.Path, ...]:
+		assert len(input_paths) == 1 and input_paths[0].suffix == ".odp"
+		assert output_format == "pdf"
+		with zipfile.ZipFile(input_paths[0]) as archive:
+			root = slide_lib.odf_package.parse_xml(archive.read("content.xml"), "content.xml")
+			first, fallback = root.findall(".//draw:page//draw:image", ODF_NAMESPACES)
+			href = f"{{{slide_lib.odp_export.XLINK_NS}}}href"
+			frame_bytes = archive.read(first.attrib[href])
+			assert pathlib.PurePosixPath(first.attrib[href]).suffix == ".webp"
+			assert frame_bytes != webp.read_bytes()
+			assert archive.read(fallback.attrib[href]) == gif
+		with PIL.Image.open(io.BytesIO(frame_bytes)) as frame:
+			assert frame.format == "WEBP" and frame.n_frames == 1
+			assert frame.mode == "RGBA"
+			assert frame.size == start.size and frame.tobytes() == start.tobytes()
+		converted = output_directory / f"{input_paths[0].stem}.pdf"
+		writer = pypdf.PdfWriter()
+		writer.add_blank_page(width=24, height=16)
+		writer.write(converted)
+		return (converted,)
+	with mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",
+			side_effect=inspect_conversion):
+		slide_lib.native_export.convert_odp_to_pdf(odp, tmp_path / "deck.pdf", tmp_path)
+	assert odp.read_bytes() == original_odp
 
 
 #============================================
@@ -165,8 +191,11 @@ def test_pdf_batch_failure_preserves_existing_destinations(tmp_path: pathlib.Pat
 	"""A failed staged conversion leaves every previously published classroom PDF intact."""
 	inputs = tuple(tmp_path / f"{name}.odp" for name in ("alpha", "beta"))
 	outputs = tuple(tmp_path / "output" / "pdf" / f"{path.stem}.pdf" for path in inputs)
+	source = write_deck(tmp_path, "=== layout: title-only\n\n# Batch conversion\n")
+	deck = slide_lib.native_export.parse_deck(source)
+	minimal_odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "minimal.odp").read_bytes()
 	for input_path, output_path in zip(inputs, outputs, strict=True):
-		input_path.write_bytes(b"odp")
+		input_path.write_bytes(minimal_odp)
 		output_path.parent.mkdir(parents=True, exist_ok=True)
 		output_path.write_bytes(f"old-{input_path.stem}".encode("ascii"))
 	with mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",

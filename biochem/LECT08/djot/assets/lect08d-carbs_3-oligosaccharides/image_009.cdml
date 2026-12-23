@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <paper type="A4" orientation="portrait" crop_svg="1" crop_margin="12" />
+  <molecule id="lactose-haworth-rings">
+    <atom id="L-O5" name="O"><point x="166" y="78" z="0" /></atom>
+    <atom id="L-C1" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="210" y="130" z="0" /></atom>
+    <atom id="L-C2" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="192" y="182" z="0" /></atom>
+    <atom id="L-C3" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="138" y="182" z="0" /></atom>
+    <atom id="L-C4" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="105" y="130" z="0" /></atom>
+    <atom id="L-C5" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="138" y="78" z="0" /></atom>
+    <bond id="L-b0" start="L-O5" end="L-C1" type="n1" haworth_position="back" />
+    <bond id="L-b1" start="L-C1" end="L-C2" type="w1" haworth_position="front" />
+    <bond id="L-b2" start="L-C2" end="L-C3" type="q1" haworth_position="front" />
+    <bond id="L-b3" start="L-C4" end="L-C3" type="w1" haworth_position="front" />
+    <bond id="L-b4" start="L-C4" end="L-C5" type="n1" haworth_position="back" />
+    <bond id="L-b5" start="L-C5" end="L-O5" type="n1" haworth_position="back" />
+    <atom id="R-O5" name="O"><point x="459" y="78" z="0" /></atom>
+    <atom id="R-C1" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="503" y="130" z="0" /></atom>
+    <atom id="R-C2" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="485" y="182" z="0" /></atom>
+    <atom id="R-C3" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="431" y="182" z="0" /></atom>
+    <atom id="R-C4" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="398" y="130" z="0" /></atom>
+    <atom id="R-C5" name="C" hydrogens="on" explicit_hydrogens="1"><font size="0.01" color="#000000" /><point x="431" y="78" z="0" /></atom>
+    <bond id="R-b0" start="R-O5" end="R-C1" type="n1" haworth_position="back" />
+    <bond id="R-b1" start="R-C1" end="R-C2" type="w1" haworth_position="front" />
+    <bond id="R-b2" start="R-C2" end="R-C3" type="q1" haworth_position="front" />
+    <bond id="R-b3" start="R-C4" end="R-C3" type="w1" haworth_position="front" />
+    <bond id="R-b4" start="R-C4" end="R-C5" type="n1" haworth_position="back" />
+    <bond id="R-b5" start="R-C5" end="R-O5" type="n1" haworth_position="back" />
+  </molecule>
+</cdml>

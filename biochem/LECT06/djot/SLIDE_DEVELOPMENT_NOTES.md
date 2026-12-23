@@ -8,7 +8,10 @@ per deck. The imported announcement deck is intentionally omitted.
 [Import report](assets/lect06b-mm_kinetics/import_report.json). Slides 1–54: kinetic constants, substrate preference, turnover, specificity and
 Lineweaver–Burk analysis. Keep the acetaldehyde-dehydrogenase examples (20–21), substrate-preference
 data (34), car analogy (35), and the practice/summary sequence (48–54); none is interchangeable with
-the catalytic-cycle artwork used in neighboring decks. No art replacement.
+the catalytic-cycle artwork used in neighboring decks. The rate and alcohol-dehydrogenase schemes
+are replaced with same-stem drawn SVGs at slides 4 (`image_001`), 14 (`image_001`), 18
+(`image_006`), 20 (`image_009` and `image_010`), and 24 (`image_001`). The source rasters remain
+available as import evidence. See [the reaction placement map](../../../output/biochem_reactions.tsv).
 
 ## `lect06c-mm_equation.djot`
 
@@ -16,8 +19,18 @@ the catalytic-cycle artwork used in neighboring decks. No art replacement.
 `assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg`, retaining all four labeled states, arrows, pocket change and substrate/product
 geometry. Slide 28 repeats that same replacement and reveals the native red `× EP` cue in the same click; it explicitly marks EP omitted from the rate model while the complete cycle
 remains visible. Keep the repeated cycle because the second placement teaches a different point.
-Source mapping: both placements were `image_017.png` (census IDs 626 and 627); the similarly
-numbered rate-constant equation `image_019.png` remains untouched.
+Source mapping: both placements were `image_017.png` (census IDs 626 and 627); the original raster
+remains in the asset folder. Slides 5 and 6 use `image_001.drawn.svg` for A → P and its first-order
+rate equation; slide 7 uses `image_004.drawn.svg` and `image_005.drawn.svg` for the second-order
+rate schemes. Slide 9 replaces `image_008.png` and `image_009.png` with their same-stem drawn SVGs;
+its red click crosses out the oversimplified E + S → E + P proposal. The rate-constant equation
+`image_019.png` also remains in the asset folder, while slides 31 and 33 display
+`image_019.drawn.svg` in its place. Slide 33's red click crosses out the reverse product step
+`k~-2~`.
+The kinetic equations are authored as Djot math in the slide source; the
+reaction schemes are maintained as `image_018.drawn.svg`–`image_020.drawn.svg`
+in the deck's assets. The red `× EP` is a native Djot `=> appear` cue on the
+second cycle placement, paired with the speaker's omission explanation.
 
 Run the recipe from the slide-builder root. It writes one SVG for the rate equation and two for catalytic strategies under `_temp/`.
 
@@ -61,7 +74,7 @@ repeat those same three mappings in order. Preserve the teal substrate/complemen
 distinct magenta competitive inhibitor, blue inhibitor at the ES shoulder pocket, and orange
 noncompetitive inhibitor in a side pocket that widens the active site while leaving substrate
 clearance. Keep the reversible inhibition comparison, Lineweaver–Burk plot (16), clinical methanol
-example (19), and practice sequence (26): their order moves from model to kinetics and application.
+example (20), and practice sequence (26): their order moves from model to kinetics and application.
 
 Regenerate from the slide-builder root; this recipe writes four flat SVG files into the output
 directory:
@@ -101,10 +114,19 @@ delivered `serine_proteases_aligned.cif` and `serine_proteases.scene.json` are t
 `image_029.png` remains in the asset directory.
 
 ## `lect06xxx-advanced_kinetics.djot`
+Slides 50–51 use the same symbolic E/X/E protonation redraw; original `image_057.jpg` is preserved and rates are unchanged.
+
 
 [Import report](assets/lect06xxx-advanced_kinetics/import_report.json). Slides 1–108 keep the extended kinetics sequence: unimolecular
 reaction/equilibrium (8–24), Michaelis–Menten and inhibition (26–74), then ligand
 binding/cooperativity (76–107). Keep the derivation examples and sequential/concerted model
-comparison; this is the broad reference deck, not a duplicate to trim. Its
-`image_017`–`image_019` kinetic equations are not enzyme-cycle artwork and remain
-unchanged.
+comparison; this is the broad reference deck, not a duplicate to trim. Its original
+`image_017`–`image_019` raster files are retained as source evidence; the live equations on
+slides 20–21 are Djot math, including the corrected equilibrium offset below. These equations
+are distinct from the catalytic-cycle artwork used in 06C.
+
+Slides 20–21 typeset the N(t) equations in Djot math. The equilibrium offset is
+`[P]/(1 + K_fold)`: here `K_fold = [D]/[N]` and `[P] = [N] + [D]`, so
+`[N] = [P]/(1 + K_fold)`. `f_fold` in the earlier equation is the fraction
+unfolded, `[D]/([N]+[D])`. The slide images are retained as source evidence;
+the corrected equation is live text, not a redraw dependency.

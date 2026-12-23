@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="400" viewBox="0 0 1700 400">
+  <title>Peptide bond hydrolysis</title>
+  <desc>Redraw of image 393, biochemistry lecture 05B, slide 43, Classify the Reaction. A polypeptide plus water yields two ionic peptide fragments.</desc>
+  <g fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 186 C26 169 34 169 42 186 S58 203 66 186" />
+    <path d="M66 186 L68 186" />
+    <path d="M99 184 L146 157 L208 190 L254 170" />
+    <path d="M83 211 L83 216" />
+    <path d="M267 141 L267 150" />
+    <path d="M284 169 L333 190 L394 164 L413 176" />
+    <path d="M204 194 L204 249 M212 194 L212 249" />
+    <path d="M390 160 L390 106 M398 160 L398 106" />
+    <path d="M413 176 C421 159 429 159 437 176 S453 193 461 176" />
+    <path d="M1014 186 C1022 169 1030 169 1038 186 S1054 203 1062 186" />
+    <path d="M1062 186 L1071 186" />
+    <path d="M1107 184 L1158 157 L1215 190 L1255 183" />
+    <path d="M1088 211 L1088 216" />
+    <path d="M1211 194 L1211 249 M1219 194 L1219 249" />
+    <path d="M1494 168 L1545 190 L1615 164 L1638 176" />
+    <path d="M1611 160 L1611 106 M1619 160 L1619 106" />
+    <path d="M1638 176 C1646 159 1654 159 1662 176 S1678 193 1686 176" />
+    <path d="M729 168 L934 168" />
+  </g>
+  <path d="M930 157 L951 168 L930 179 Z" fill="#111111" />
+  <path d="M146 157 L140 110 L152 110 Z" fill="#111111" />
+  <path d="M1158 157 L1152 110 L1164 110 Z" fill="#111111" />
+  <g fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="butt">
+    <path d="M333 198 L329 207 M333 209 L325 219 M333 220 L322 231 M333 231 L319 243" />
+    <path d="M1545 198 L1541 207 M1545 209 L1537 219 M1545 220 L1534 231 M1545 231 L1531 243" />
+  </g>
+  <g fill="#111111" font-family="Atkinson Hyperlegible Next" text-anchor="middle">
+    <text x="83" y="207" font-size="36">N</text>
+    <text x="83" y="241" font-size="34">H</text>
+    <text x="146" y="100" font-size="34">R</text>
+    <text x="208" y="279" font-size="34">O</text>
+    <text x="267" y="178" font-size="36">N</text>
+    <text x="267" y="138" font-size="34">H</text>
+    <text x="333" y="277" font-size="34">R′</text>
+    <text x="394" y="100" font-size="34">O</text>
+    <text x="546" y="181" font-size="38">+</text>
+    <text x="625" y="179" font-size="36">H₂O</text>
+    <text x="1088" y="207" font-size="36">N</text>
+    <text x="1088" y="241" font-size="34">H</text>
+    <text x="1158" y="100" font-size="34">R</text>
+    <text x="1215" y="279" font-size="34">O</text>
+    <text x="1275" y="183" font-size="34">O⁻</text>
+    <text x="1357" y="184" font-size="38">+</text>
+    <text x="1450" y="170" font-size="34">H₃N⁺</text>
+    <text x="1545" y="277" font-size="34">R′</text>
+    <text x="1615" y="100" font-size="34">O</text>
+  </g>
+  <g fill="#111111" font-family="Atkinson Hyperlegible Next" text-anchor="middle">
+    <text x="240" y="386" font-size="36">Polypeptide</text>
+    <text x="1355" y="386" font-size="36">Polypeptide fragments</text>
+  </g>
+</svg>

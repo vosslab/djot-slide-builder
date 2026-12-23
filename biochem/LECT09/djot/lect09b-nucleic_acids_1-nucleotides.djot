@@ -209,12 +209,11 @@ color-theme: biochemistry
 # So we have DNA = deoxyribose and RNA = ribose where are we missing the oxygen?
 
 === layout: one-panel
-@replaceme
 
 
 @body
 
-![Slide image 11](assets/lect09b-nucleic_acids_1-nucleotides/image_011.jpg)
+![Ribose and deoxyribose comparison](assets/lect09b-nucleic_acids_1-nucleotides/image_011.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -224,29 +223,33 @@ color-theme: biochemistry
 
 ![Slide image 12](assets/lect09b-nucleic_acids_1-nucleotides/image_012.jpg)
 
-=== layout: one-panel
-@replaceme
+=== layout: one-plus-two-panels
 
 # *DNA building blocks*
 
-@body
+@left
 
-![Slide image 13](assets/lect09b-nucleic_acids_1-nucleotides/image_013.png)
+![DNA nucleotide examples](assets/lect09b-nucleic_acids_1-nucleotides/image_013.png)
 
-![Slide image 14](assets/lect09b-nucleic_acids_1-nucleotides/image_014.png)
+@top-right
 
-![Slide image 15](assets/lect09b-nucleic_acids_1-nucleotides/image_015.jpg)
+![3′-dGMP](assets/lect09b-nucleic_acids_1-nucleotides/image_014.png)
 
-=== layout: one-panel
-@replaceme
+@bottom-right
+
+![DNA sugar comparison with deoxyribose outlined](assets/lect09b-nucleic_acids_1-nucleotides/image_011.dna-highlight.drawn.svg)
+
+=== layout: two-panels
 
 # *RNA building blocks*
 
-@body
+@left
 
-![Slide image 16](assets/lect09b-nucleic_acids_1-nucleotides/image_016.png)
+![RNA nucleotide examples](assets/lect09b-nucleic_acids_1-nucleotides/image_016.png)
 
-![Slide image 16](assets/lect09b-nucleic_acids_1-nucleotides/image_015.jpg)
+@right
+
+![RNA sugar comparison with ribose outlined](assets/lect09b-nucleic_acids_1-nucleotides/image_011.rna-highlight.drawn.svg)
 
 === layout: section
 

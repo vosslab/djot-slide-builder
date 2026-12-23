@@ -16,7 +16,7 @@ IMPRESS_PDF_EXPORT = (
 	'pdf:impress_pdf_Export:{'
 	'"Quality":{"type":"long","value":"70"},'
 	'"ReduceImageResolution":{"type":"boolean","value":"true"},'
-	'"MaxImageResolution":{"type":"long","value":"100"},'
+	'"MaxImageResolution":{"type":"long","value":"80"},'
 	'"ExportHiddenSlides":{"type":"boolean","value":"false"},'
 	'"ExportNotes":{"type":"boolean","value":"false"},'
 	'"ExportNotesPages":{"type":"boolean","value":"false"},'

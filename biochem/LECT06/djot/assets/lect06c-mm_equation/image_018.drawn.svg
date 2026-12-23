@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="407" viewBox="0 0 1074 407" role="img" aria-labelledby="title-511 desc-511" data-source-slide="lect06c-mm_equation:29">
+<title id="title-511">Enzyme-catalyzed conversion</title>
+<desc id="desc-511">E plus S reversibly binds as ES; the catalytic step converts ES to E plus P. Substrate binding and catalysis are labeled by brackets.</desc>
+<g id="states-511"><text x="145" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="400" fill="#17324D">E + S</text><text x="524" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="400" fill="#17324D">ES</text><text x="920" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="400" fill="#17324D">E + P</text></g>
+<g id="arrows-511-bind" fill="#087481" stroke="#087481" stroke-width="4.5" stroke-linecap="butt">
+<line x1="263" y1="190" x2="440" y2="190" />
+<path d="M 440 180.64 L 458 190 L 440 199.36 Z" />
+<line x1="281" y1="217" x2="458" y2="217" />
+<path d="M 281 207.64 L 263 217 L 281 226.36 Z" />
+</g>
+<g id="arrow-511-catalysis" fill="#087481" stroke="#087481" stroke-width="4.5" stroke-linecap="butt">
+<line x1="598" y1="203" x2="803" y2="203" />
+<path d="M 803 192.6 L 823 203 L 803 213.4 Z" />
+</g>
+<g id="brackets" fill="none" stroke="#17324D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+<path d="M 524 123 V 102 H 1015 V 123" />
+<path d="M 100 283 V 305 H 524 V 283" />
+</g>
+<g id="step-labels" fill="#17324D" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600">
+<text x="802.5" y="69" text-anchor="middle">Catalytic step</text>
+<text x="262.5" y="361" text-anchor="middle">Substrate binding</text>
+</g>
+</svg>

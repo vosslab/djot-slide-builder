@@ -21,6 +21,7 @@ import slide_lib.odp_math
 import slide_lib.odp_text
 import slide_lib.odf_package
 import slide_lib.presentation_theme
+import slide_lib.svg_images
 
 
 OFFICE_NS = "urn:oasis:names:tc:opendocument:xmlns:office:1.0"
@@ -647,17 +648,19 @@ def _picture_payloads(deck: slide_lib.layout_model.LayoutDeck) -> tuple[dict[str
 	"""Read bounded compiler-approved images into deterministic package members."""
 	payloads: dict[str, bytes] = {}
 	members: dict[tuple[str, str], str] = {}
+	svg_webp_cache: dict[pathlib.Path, bytes] = {}
 	for slide in deck.slides:
 		for item in slide.objects:
-			sources = [(item.object_id, item.content.source_path, item.content.gif_fallback)] \
+			sources = [(item.object_id, item.content.source_path, item.content.gif_fallback, svg_webp_cache)] \
 				if isinstance(item.content, slide_lib.layout_content.PictureContent) else []
-			sources.extend((f"{item.object_id}-math-{index}", placed.image_path, False)
+			sources.extend((f"{item.object_id}-math-{index}", placed.image_path, False, None)
 				for index, placed in enumerate(slide_lib.odp_math.positioned_runs(item.content))
 				if placed.image_path is not None)
-			for object_id, source_path, gif_fallback in sources:
+			for object_id, source_path, gif_fallback, source_cache in sources:
 				try:
 					_package_picture(deck, slide.identity.slide_id, object_id, source_path,
-						payloads, members, gif_fallback=gif_fallback)
+						payloads, members, gif_fallback=gif_fallback,
+						svg_webp_cache=source_cache)
 				except (OSError, ValueError) as error:
 					if not gif_fallback or item.source is None:
 						raise
@@ -667,23 +670,33 @@ def _picture_payloads(deck: slide_lib.layout_model.LayoutDeck) -> tuple[dict[str
 
 def _package_picture(deck: slide_lib.layout_model.LayoutDeck, slide_id: str,
 		object_id: str, source_path: str, payloads: dict[str, bytes],
-		members: dict[tuple[str, str], str], *, gif_fallback: bool = False) -> None:
-	"""Package ordinary component images and generated equations identically."""
+		members: dict[tuple[str, str], str], *, gif_fallback: bool = False,
+		svg_webp_cache: dict[pathlib.Path, bytes] | None = None) -> None:
+	"""Package images, rasterizing admitted SVGs when export size warrants it."""
 	path = pathlib.Path(source_path)
 	if not path.is_absolute():
 		path = deck.identity.source_path.parent / path
 	path = path.resolve()
 	if not path.is_file():
 		raise ValueError(f"planned picture source is missing: {source_path}")
-	if path.stat().st_size > slide_lib.odf_package.MAX_MEMBER_BYTES:
+	source_size = path.stat().st_size
+	if source_size > slide_lib.odf_package.MAX_MEMBER_BYTES:
 		raise ValueError(f"planned picture exceeds package member limit: {source_path}")
-	content = path.read_bytes()
 	suffix = path.suffix.lower()
+	content = path.read_bytes()
 	if not suffix or mimetypes.guess_type(path.name)[0] is None:
 		raise ValueError(f"planned picture has an unsupported file type: {source_path}")
 	if gif_fallback:
 		content = slide_lib.animated_webp.to_gif(content)
 		suffix = ".gif"
+	elif svg_webp_cache is not None and suffix == ".svg" \
+			and slide_lib.svg_images.should_rasterize(content):
+		webp_content = svg_webp_cache.get(path)
+		if webp_content is None:
+			webp_content = slide_lib.svg_images.rasterize_webp(content, str(path))
+			svg_webp_cache[path] = webp_content
+		content = webp_content
+		suffix = ".webp"
 	digest = hashlib.sha256(content).hexdigest()
 	member_name = f"Pictures/{digest[:24]}{suffix}"
 	payloads[member_name] = content

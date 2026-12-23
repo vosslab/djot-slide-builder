@@ -3,4 +3,5 @@
 brew "python@3.12"
 brew "poppler"
 brew "node"
+brew "librsvg"
 cask "libreoffice-still"
