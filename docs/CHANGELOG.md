@@ -25,6 +25,11 @@
 
 ### Fixes and Maintenance
 
+- Rebuild BIOL 301 chromatin comparisons from four editable SVGs informed by PDB 1KX5.
+  Show acetyl groups only after acetylation. Credit the separate Goodsell nucleosome in 18D
+  and 24C and correct the 22D hemoglobin artwork to OpenStax Figure 3.26.
+  Group 1,600 distinct academic images for [recording review](../biol301/SPRING_2027_INVENTORY.md#recording-review).
+
 - Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.
 
 - The biochemistry closeout below is a checkpoint. Later cleanup added 12 Servier SVGs and three BPQ gel questions with a separate student handout, repaired title metadata and scientific escapes, and updated the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md). The image catalog now records 2,009 placements across 1,558 unique images. Both current course reviews cover 150 course pairs and 6,351 slides, 4,096 source image references, 271 interaction pages, 274 click steps, and 124 PDFs under 1 MiB: [BIOL 301 review](../biol301/SPRING_2027_BASE_REVIEW.md) and [Biochemistry review](../biochem/SPRING_2027_BASE_REVIEW.md). The full pytest suite passed all 10,250 tests after repairs.

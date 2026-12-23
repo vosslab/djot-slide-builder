@@ -8,10 +8,10 @@ import rdkit.Chem.Draw.rdMolDraw2D
 
 HERE = pathlib.Path(__file__).resolve().parent
 SIZES = {
-    "hydrocortisone_acetate": (720, 520),
-    "tripalmitin": (1200, 420),
-    "linoleic_acid": (1100, 380),
-    "propanoic_acid": (520, 340),
+	"hydrocortisone_acetate": (720, 520),
+	"tripalmitin": (1200, 420),
+	"linoleic_acid": (1100, 380),
+	"propanoic_acid": (520, 340),
 }
 
 def parse_args() -> argparse.Namespace:

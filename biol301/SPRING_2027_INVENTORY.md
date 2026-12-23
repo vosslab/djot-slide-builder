@@ -34,6 +34,24 @@ label, local OpenStax figure matches, file digests, and verification notes.
 A digest match can help identify a local OpenStax figure but does not clear reuse rights. The
 one-page `../output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf` covers the cancer sequence.
 
+## Recording review
+
+Use `../output/biol301_recording_review.tsv` to review each distinct academic image once.
+It groups 1,900 placements by file content into 1,600 rows, including hidden slides.
+Each placement gives the deck, source slide and image number. The 26 announcement drafts
+are outside this review. Treat slide credits as leads. A reading credit can refer to the
+concept or a neighboring image. Check the linked lecture notes before recording.
+
+- All 88 outputs from 13 BIOL 301 SVG recipes match course assets. The replisome drawing
+  appears first beside text and then full size in 18C, so the two files have identical content.
+- The local OpenStax index matches 98 distinct files in 168 placements. All these slides
+  carry the NC credit. Review the 52 matched files with separate printed credits first.
+  Keep the creator names, sources, license links and changes with each recording.
+- The [18B notes](LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) distinguish the CC BY-NC Photo 51
+  crop from original diagrams. The [24B notes](LECT24/djot/SLIDE_DEVELOPMENT_NOTES.md)
+  flag the inherited operon art for ownership review. The index alone cannot establish
+  permission for publication.
+
 17B source slides 37-46 use fictional examples in place of the personal material in the earlier
 version. Student practice uses separate genome-size comparisons.
 
