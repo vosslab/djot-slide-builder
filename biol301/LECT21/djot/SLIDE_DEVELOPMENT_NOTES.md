@@ -29,7 +29,7 @@
   [1GFL coordinate data](https://www.rcsb.org/structure/1GFL), and openly states that the
   chromophore is mostly hidden by the barrel. It teaches whole-protein identity and the shared
   code. It does not ask students to identify the chromophore in this view.
-- **21C cloverleaf.** `tr21-cloverleaf-answer.drawn.svg` is original course artwork. The explicit
+- **21C cloverleaf.** Neil Voss created the original BIOL 301 `tr21-` SVG diagrams, as recorded in `_temp/biol301_refresh/public/full/21C/notes.md`. `tr21-cloverleaf-answer.drawn.svg` is original course artwork. The explicit
   CC BY 4.0 notice applies at both "Check the Two Working Ends" and "One tRNA, Two Ways to Draw
   It." The separate molecular view in the latter was rendered with Goodsell Oxillustrate from
   CC0 1.0 [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data. No additional license is asserted
@@ -84,8 +84,21 @@ OpenStax *Biology 2e* section 15.5, "Ribosomes and Protein Synthesis," supports 
 "Commit: Pairing Is Not Charging" takes 4 minutes: 2 individual and 2 partner comparison, followed by feedback. Students distinguish codon-anticodon matching from amino-acid attachment. It adapts the translation-accuracy statement bank at `problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml` in the Biology Problems project and visibly credits Neil R. Voss, Biology Problems (CC BY 4.0). The transfer case and key are [21C - Diagnose a translation error](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#21c---diagnose-a-translation-error).
 
 Repairs: on original PDF p. 4, the imported A, C, C labels were detached from the cloverleaf. The slide now explains the single RNA strand, how it folds, and its 3' CCA tail in sequence order. On p. 6, figure labels had become orphan bullets; the answer slide now repeats the preceding cloverleaf image and locates both termini at the top of the acceptor stem (5' G at upper right; unpaired 3' CCA tail at upper left, ending in the amino-acid attachment site A). It also identifies paired stems, loops, and the anticodon opposite the acceptor stem. The repeated image keeps the question linked to its answer; no new figure was recovered. On the charging stages slide, stage numbers were removed because they made tRNA recognition look like a universal step in the same temporal sequence as the two chemical reactions. Synthetase recognition is now described as a specificity feature. The two chemical events remain ordered: ATP activation forms aminoacyl-AMP and pyrophosphate; transfer to the terminal A of the 3' CCA tail releases AMP and forms charged tRNA. The tyrosyl-tRNA example is specific to a synthetase that recognizes several features, including the anticodon. The wobble graphic remains, with an explanation that 3'-GCI-5' can pair with CGA, CGU, or CGC through inosine pairing to A, U, or C at the codon's third base. The codon-table slide gives a left/top/right reading cue in 5' to 3' order. On the proofreading slide, the synthetase removes the wrong amino acid by hydrolyzing the amino-acid-to-tRNA bond; the tRNA stays intact. Active 21C course diagrams are grouped at slides 4-10, 12, 14, 17-19, 24, and 28-33. They are
-original course figures. No third-party figure source or personal byline is asserted for these
-course drawings. The annotated cloverleaf has its own CC BY 4.0 notice.
+original course figures created by Neil Voss. The annotated cloverleaf has its own CC BY 4.0 notice; no additional license is asserted for the other diagrams.
 The active RCSB PDB views on slides 11, 13, and 20-23 are distinct coordinate-based renderings
 documented below; PDB supplies the structural data, while Goodsell Oxillustrate supplies the
 rendered artwork. Retained legacy files are not active figures.
+
+### Adaptor pairing illustration repair (December 23, 2026)
+
+“Match a Codon and Carry an Amino Acid” now uses `tr21-adaptor-pairing-revised.drawn.svg`,
+created by Codex as a course adaptation of Neil Voss's original `tr21-adaptor-pairing.drawn.svg`;
+the original remains alongside it. The original rendered with a disconnected alanine and an
+anticodon detached from the loop. The revised conceptual cloverleaf connects alanine to terminal A
+of the 3′ CCA tail and places 3′ CGG 5′ in the anticodon loop, paired antiparallel to mRNA
+5′ GCC 3′. The link indicates attachment rather than depicting atomic chemistry; the cloverleaf
+is a secondary-structure model, not a three-dimensional or sequence-complete structure. OpenStax
+*Biology 2e* 15.5 supports the adaptor and attachment relationships; the standard genetic code
+assigns GCC to alanine. No separate license is asserted for this adapted course artwork. The
+visible course-diagram credit remains. Source and normalized replacement were rendered and
+compared with librsvg; assembled slide exports still require review.

@@ -85,15 +85,15 @@ This is density separation of DNA molecules, not a readout of DNA length. We nee
 
 @image
 
-![Replication model predictions](assets/lect18c-dna_replication/meselson-stahl-predictions.drawn.svg)
+![Predicted density bands. Conservative: light and heavy in both rounds. Semiconservative: intermediate in round 1, then light and intermediate in round 2. Dispersive: intermediate in round 1, then one band between intermediate and light in round 2.](assets/lect18c-dna_replication/meselson-stahl-density-predictions.drawn.svg)
 
 @caption
 
-**Read the Three Predictions.** After each round, compare the number and positions of bands predicted by each model.
+**Read the Three Predictions.** Compare how many DNA density bands each model predicts and where they appear after each round.
 
 @citation
 
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
+Original course schematic. Model context: [OpenStax, _Biology 2e_, §14.3](https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication).
 
 === layout: two-panels
 
@@ -128,12 +128,12 @@ Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: wri
 @left
 
 - **Round 1:** Conservative copying predicts separate heavy and light bands. Only an intermediate band appears.
-- **Round 2:** Dispersive copying predicts one lighter intermediate band. An intermediate band and a separate light band appear.
+- **Round 2:** Dispersive copying predicts one band shifted toward light. The intermediate band stays put and a separate light band appears.
 - Semiconservative copying fits both rounds. Each daughter duplex gets one strand from its immediate parent.
 
 @right
 
-![DNA strand labels and density bands show the observed shift from heavy to hybrid, then hybrid plus light DNA.](assets/lect18c-dna_replication/meselson-stahl-evidence.drawn.svg)
+![Simplified observations show heavy DNA before copying, intermediate after round 1, and light and intermediate after round 2. The strand model shows two example round-2 duplexes: a hybrid with one heavy and one light strand, and an all-light duplex with two light strands.](assets/lect18c-dna_replication/meselson-stahl-bands-and-duplexes.drawn.svg)
 
 @citation
 
@@ -141,7 +141,7 @@ Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: wri
 
 @speaker-notes
 
-In round two, only the hybrid duplexes still contain strands from the original heavy DNA. Follow old strand identity separately from old relative to the most recent replication round.
+The band positions summarize the paper's data near rounds one and two. The duplexes show one example molecule from each round-two band under the semiconservative model. Both bands contain light strands, but only the intermediate band contains DNA with a strand from the original heavy DNA. One light strand in the all-light duplex was already present before round two.
 
 === layout: subsection
 

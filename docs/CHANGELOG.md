@@ -29,8 +29,8 @@
   The local figure index, `../output/biol301_spring_2027_figures.tsv`, records credits and source
   matches. The OpenStax Biology 2e textbook is licensed CC BY-NC-SA 4.0; slide figures and other
   sources have separate terms. Check each source's terms before reuse.
-- First-pass table inventory: 208 native tables across 202 visible pages. The wording review kept
-  intentional `REPLACEME` prompts.
+- The first-pass table inventory had 208 native tables across 202 visible pages. The wording review
+  kept intentional `REPLACEME` prompts.
 - Prepare the active BIOL 301 slide sources for the Spring 2027 course.
   Replace editorial status labels across the active slide sources. Keep all 260 announcement
   `REPLACEME` tokens and flag one unconfirmed video due date on hidden slide 18B74.
@@ -39,6 +39,9 @@
 - Add shared, course-drawn contact and channel art.
 
 ### Fixes and Maintenance
+
+- In BIOL 301, qualify 11B's cat temperature-response curve as an illustration, put bread-dough evidence before the fermentation pathway in 12C, and defer 13B's full oxygen-source pathway diagrams until after 13D's isotope evidence.
+- Give 22B one concise live route, with an image-based ribosome task and an independent reasoning check; keep the optional history and research gallery for later study. Timing remains a planning estimate, not a measured result.
 
 - Rebuild BIOL 301 chromatin comparisons from four editable SVGs informed by PDB 1KX5.
   Show acetyl groups only after acetylation. Credit the separate Goodsell nucleosome in 18D
@@ -59,6 +62,9 @@
   in 17B.
 
 ### Developer Tests and Notes
+
+- Test that public figure credits omit hidden slides, private notes, and partly cleared images.
+  Keep the remaining rebuild checks local to this review.
 
 Biochemistry course closeout checkpoint:
 

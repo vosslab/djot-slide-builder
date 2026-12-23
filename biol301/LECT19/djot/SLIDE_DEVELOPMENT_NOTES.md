@@ -65,3 +65,24 @@ are separate from image authorship and license statements. These are simplified 
 and do not show detailed binding chemistry. The OpenStax CC BY-NC-SA 4.0 notice identifies the
 cited reading; it is not the license for these separate figures. No individual creator byline
 is asserted.
+
+
+## April 6 course-design pass
+
+Slide numbers above describe the art-integration source order. Find live items by heading.
+
+- **19B, Where Is the Block?** An editable display of the historical *Neurospora* rescue pattern
+  replaces the staged matrix as the first live task. The compact interpretation assumes a linear
+  path and one blocked interval per class. The historical arginine evidence comes from
+  [Srb and Horowitz (1944)](https://authors.library.caltech.edu/records/p0r1d-b3g19), building on
+  Beadle and Tatum. Multiple genes and reactions can fall within one landmark interval.
+  The complete course rescue image and pathway illustrations remain live or in Study Reference.
+  The BPQ problem and rationale remain in the teaching route with 2 minutes each for private
+  work and comparison or solo revision.
+- **19C, Practice: Follow Strand Polarity** retains the original rightward problem, credit,
+  five-minute response cycle, and immediate answer. **Now Polymerase Moves Left** reverses travel
+  on the same displayed duplex. Students place the growing 3-prime end and read the new RNA from
+  its 5-prime end. The continuing promoter and transcription-stage pictures keep the sequence in
+  view. The 6CA0, 7MKO, 5FLM, 1K83, 1I6V and compound images retain separate course and source-data
+  credits in Study Reference. Compact clickable credits preserve attribution, authorship,
+  accessions, and coordinate status. No art bytes or rights classifications changed.

@@ -97,3 +97,20 @@
 ## Recording evidence update (2026-12-23)
 
 07B source slide 4 is byte-identical (SHA-256 `85890c6caf0aac72cff9100a554cced360cca503e43320549acc281662a0dc43`) to Gerry Shaw's [Commons original](https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_antibody_to_actin_(green)_,_vimentin_(red)_and_DNA_(blue).jpg), CC BY-SA 3.0; no changes. 07C source slide 7 uses the illustration in [Biology 2e section 22.2](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea), CC BY-NC-SA 4.0. The local JPEG and current web rendition have the same 544 x 381 dimensions and matching composition; the JPEG was re-encoded. Exact earlier processing is not documented.
+
+## Evidence for the revised teaching sequence
+
+Slide numbers above refer to the earlier source order. Use slide headings for the revised order.
+
+- 07B opens with the intact Howard and Connolly micrograph at `Microvilli Increase Surface Area`.
+  `Actin Bundles Support Microvilli` follows with the existing course schematic. The photo shows
+  the exposed edge; the schematic supplies the support mechanism. The structural failure and
+  nucleus drift models give two different applications of the three-filament comparison.
+- 07C uses the existing fluid-flow and free-sliding drawings to set up a comparison of intact
+  and severed cross-links with the base anchor held fixed. `Support Outside the Cell` reuses the
+  two course drawings `wall-cross-section.drawn.svg` and `ecm-linkage.drawn.svg` side by side.
+  The source study images, hidden review question and bacterial re-encoding credit are retained.
+- 07D starts with the three tissue observations and reveals their functions in the same row
+  order. The animal diagrams follow in exposed-edge-to-basal orientation. The OpenStax figures
+  keep the existing figure credits with shorter linked labels. The Leijon et al. poplar image
+  remains a local transport comparison with the two original scale bars retained.

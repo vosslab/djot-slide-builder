@@ -74,11 +74,13 @@ Same trypsin, three views. The ribbon traces the fold, the surface shows its sha
 
 @citation
 
-RCSB Protein Data Bank, 3PTB (trypsin-benzamidine complex); rendered with Mol*.
+BIOL 301 Mol* renderings. RCSB PDB 3PTB data (CC0 1.0), Marquart et al. (1983).
 
 @speaker-notes
 
 The ribbon is useful for the backbone path, the surface for pocket shape, and the wireframe for particular atomic contacts. The bound molecule is benzamidine, an inhibitor; this model gives a view of binding geometry and does not show binding in motion. Use the pocket as a visual clue for the receptor model. The two proteins are different examples.
+
+The course used [Mol*](https://doi.org/10.1093/nar/gkab314) to render three views of [3PTB](https://www.rcsb.org/structure/3PTB) from RCSB Protein Data Bank. [Marquart et al. (1983)](https://doi.org/10.1107/S010876818300275X) is the structure paper. The wireframe enlarges the pink ligand for visibility and preserves its position.
 
 === layout: section
 
@@ -263,16 +265,18 @@ A's coiled ribbons are helices; B's adjacent arrows represent strands in a sheet
 
 @body
 
-![A four-subunit hemoglobin model and a three-chain collagen-like peptide model](assets/lect04e-protein/quaternary-examples.image.svg)
+![Left, four-subunit deoxyhemoglobin. Right, three chains of a short collagen-like peptide wind into a triple helix.](assets/lect04e-protein/quaternary-examples.image.svg)
 
 
-Hemoglobin has four subunits. A collagen-like peptide model shows how three chains wind together like a rope.
+Hemoglobin has four subunits. A short collagen-like peptide shows how three chains wind together like a rope.
 
 @citation
 
-Structures from RCSB Protein Data Bank entries 2HHB and 1BKV (CC0 1.0); rendered with Goodsell Oxillustrate.
+BIOL 301 Goodsell Oxillustrate renderings. RCSB PDB data (CC0 1.0), 2HHB (Fermi et al.) and 1BKV (Kramer et al.).
 
+@speaker-notes
 
+Course renderings use assembly 1 of [2HHB](https://www.rcsb.org/structure/2HHB), human deoxyhemoglobin, and [1BKV](https://www.rcsb.org/structure/1BKV), a short collagen-like peptide. 2HHB colors each globin chain separately and highlights heme. 1BKV colors the three peptide chains separately. See [Fermi et al. (1984)](https://doi.org/10.1016/0022-2836(84)90472-8), [Kramer et al. (1999)](https://doi.org/10.1038/8259) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
 
 === layout: one-panel
 
@@ -342,7 +346,11 @@ The new structural observation favors a change in the fold of one chain over sub
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Rao, Tag, Ryan & Fletcher. OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Figure 3.26 by A. Rao, A. Tag, K. Ryan and S. Fletcher, Department of Biology, Texas A&M University. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/3-4-proteins), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -492,7 +500,7 @@ This original schematic uses two successive poses to show a step; it is not a mo
 
 @image
 
-![OpenStax generalized amino-acid diagram with the alpha carbon highlighted](assets/lect04e-protein/alpha-carbon-focus.drawn.svg)
+![Course schematic of a generalized amino acid with its central alpha carbon circled](assets/lect04e-protein/alpha-carbon-focus.drawn.svg)
 
 @caption
 
@@ -500,7 +508,7 @@ This original schematic uses two successive poses to show a step; it is not a mo
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+Original BIOL 301 schematic.
 
 === layout: one-panel
 
@@ -874,17 +882,19 @@ Stage 3: the cap opens and releases the folded protein.
 
 @image
 
-![A labeled chaperonin complex identifying the hollow cylinder and cap](assets/lect04e-protein/groes_1aon.webp)
+![Two stacked GroEL rings in warm colors form a chamber closed at one end by a teal GroES cap](assets/lect04e-protein/groes_1aon.webp)
 
 @caption
 
-The hollow chamber encloses a polypeptide during folding; a cap closes the chamber temporarily.
+The teal GroES cap temporarily closes the GroEL chamber around a folding polypeptide.
 
 @citation
 
-RCSB PDB 1AON, assembly 1 (CC0 1.0); Goodsell Oxillustrate. GroES is teal.
+BIOL 301 Goodsell Oxillustrate rendering. RCSB PDB 1AON data (CC0 1.0), Xu et al. (1997).
 
+@speaker-notes
 
+The course rendering uses RCSB PDB [1AON](https://www.rcsb.org/structure/1AON), assembly 1. Teal identifies the GroES cap. The view shows the protein assembly with water and nucleotide ligands omitted. See [Xu, Horwich and Sigler (1997)](https://doi.org/10.1038/41944) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
 
 === layout: one-panel
 

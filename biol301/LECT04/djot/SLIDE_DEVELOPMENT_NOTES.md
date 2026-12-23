@@ -49,8 +49,12 @@ and amylopectin; the answer key names both rather than forcing a one-to-one matc
 The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04c-carbs.pdf` provides
 concept and sequence context for sugar classes, disaccharide synthesis, starch and glycogen,
 alpha/beta glucose, cellulose, and chitin (pages 12, 19, 26, 28, 30, 32, 33, 36, and 39). Current
-slide art is linked directly in the Djot source. OpenStax Figure 3.10 is used on the cellulose
-microfibril slide; its source is OpenStax *Biology 2e*, Section 3.2, [Carbohydrates](https://openstax.org/books/biology-2e/pages/3-2-carbohydrates). The caption credits Ryan, Rao, and Hawkins, Department of Biology, Texas A&M University; the slide credit reads "Ryan, Rao, and Hawkins (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org."
+slide art is linked directly in the Djot source. On *Cellulose Forms Microfibrils*,
+`openstax-3-10.jpg` presents Figure 3.10 from OpenStax *Biology 2e*, Section 3.2,
+[Carbohydrates](https://openstax.org/books/biology-2e/pages/3-2-carbohydrates). The caption
+credits K. Ryan, A. Rao and A. Hawkins, Department of Biology, Texas A&M University. The figure
+is CC BY-NC-SA 4.0 and has no documented course-side image changes. The slide credits the
+artists and OpenStax and gives the free-access line.
 
 The accompanying explanation says long, unbranched chains align and hydrogen-bond into plant
 cell-wall microfibrils. The 0.5 micrometre scale-bar statement belongs to the historical source
@@ -134,6 +138,48 @@ background: `illustrate --pdb 1mbn --assembly 1 --output myoglobin.webp`. The PD
 are CC0 1.0; the resulting course rendering is separate from the source data. Default scene and
 remote coordinates are not pinned; a saved CIF and scene would improve reproducibility.
 
+### Alpha-carbon and molecular models
+
+In `assets/lect04e-protein/`, `alpha-carbon-focus.drawn.svg` is an original course schematic of
+a generalized amino acid. A red ring identifies the central carbon. The SVG contains its own
+vector drawing and text. The separate *Locate the Shared Parts* slide uses OpenStax Figure 3.22.
+
+The deposited coordinates cited below are CC0 1.0 under the [RCSB PDB usage policy](https://www.rcsb.org/pages/usage-policy).
+The images are course-created renderings. RCSB's [citation policy](https://www.rcsb.org/pages/policies)
+gives credit guidance for renders made with PDB data.
+
+- *Trypsin Models* uses `trypsin-models.image.svg`, a panel of three course-created
+  [Mol* views](https://doi.org/10.1093/nar/gkab314) of bovine beta-trypsin chain A with
+  benzamidine from [RCSB PDB 3PTB](https://www.rcsb.org/structure/3PTB), deposited by
+  W. Bode, P. Schwager and J. Walter. The views share an orientation and show ribbon,
+  space-filling and wireframe representations. For the wireframe, the bound ligand was shown
+  in pink and drawn slightly larger for visibility. Its coordinates were kept. The course
+  tightened the three PNG frames and embedded them in one SVG.
+  [Marquart et al. (1983), *Acta Crystallographica B* 39, 480-490](https://doi.org/10.1107/S010876818300275X).
+- *Quaternary Structure Examples* uses `quaternary-examples.image.svg`, which embeds two
+  course Goodsell Oxillustrate WebP renderings of biological assembly 1. The left image,
+  `hbcoll_hemoglobin_2hhb.webp`, uses human deoxyhemoglobin from
+  [RCSB PDB 2HHB](https://www.rcsb.org/structure/2HHB), deposited by G. Fermi and M. F. Perutz.
+  The two alpha and two beta chains use separate colors. The renderer highlights heme.
+  The right image, `hbcoll_collagen_1bkv.webp`, uses a short, three-chain collagen-like
+  peptide from [RCSB PDB 1BKV](https://www.rcsb.org/structure/1BKV), deposited by R. Z. Kramer,
+  J. Bella, P. Mayville, B. Brodsky and H. M. Berman. It represents a segment of a
+  collagen triple helix with a color for each chain.
+  [Fermi et al. (1984), *J. Mol. Biol.* 175, 159-174](https://doi.org/10.1016/0022-2836(84)90472-8)
+  and [Kramer et al. (1999), *Nat. Struct. Biol.* 6, 454-457](https://doi.org/10.1038/8259).
+- The chaperonin slide uses `groes_1aon.webp`, a course Goodsell Oxillustrate rendering of
+  [RCSB PDB 1AON](https://www.rcsb.org/structure/1AON), biological assembly 1, deposited
+  by Z. Xu, A. L. Horwich and P. B. Sigler. The complex contains two seven-subunit GroEL
+  rings and a seven-subunit GroES cap. The rendering colors GroEL in warm hues and GroES
+  teal and omits water and nucleotide ligands to show the protein assembly.
+  [Xu, Horwich and Sigler (1997), *Nature* 388, 741-750](https://doi.org/10.1038/41944).
+
+The scene JSON files for the three Goodsell Oxillustrate WebPs sit alongside the renders.
+Download each coordinate entry in CIF format and run `illustrate <entry>.cif --assembly 1
+--scene <model>.scene.json --output <model>.webp` to reapply the scene. The original render
+notes record that the scene renders are transparent.
+[Goodsell, Autin and Olson (2019), *Structure* 27, 1716-1720.e1](https://doi.org/10.1016/j.str.2019.08.011).
+
 The 04C glucose anomers use `glucose-anomers-repaired.drawn.svg`: a targeted repair of the
 original course Ferrum output, retained as `glucose-anomers.drawn.svg`. Both panels use the
 original alpha Haworth geometry; beta exchanges the C1 H and OH positions and bond endpoints.
@@ -158,11 +204,14 @@ gray lines were darkened and thickened for contrast at slide size. The egg/egg-w
 ovalbumin in the white) and hormone-release cell are original schematic drawings made for these
 panels.
 
-Unchanged OpenStax Figures 3.26, 3.28, 3.29, and 3.30 are credited on-slide under CC BY-NC-SA
-4.0. They respectively show sickle-cell hemoglobin sequence/aggregation, secondary backbone
-folds, tertiary side-chain interactions, and the four levels of protein structure. The source
-names A. Rao, K. Ryan, S. Fletcher, and A. Tag (Texas A&M) for Figure 3.28, and A. Rao,
-K. Ryan, and A. Tag for Figure 3.30. Their source credits remain visible on the slides.
+Unchanged OpenStax Figures 3.26, 3.28, 3.29, and 3.30 from [Section 3.4, Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins)
+are credited on-slide under CC BY-NC-SA 4.0. They respectively show sickle-cell hemoglobin
+sequence and aggregation, secondary backbone folds, tertiary side-chain interactions, and
+the four levels of protein structure. Figure 3.26 credits A. Rao, A. Tag, K. Ryan and
+S. Fletcher, Department of Biology, Texas A&M University, on *A One-Residue Change Can
+Reshape a Cell*. The source names A. Rao, K. Ryan, S. Fletcher and A. Tag (Texas A&M)
+for Figure 3.28, and A. Rao, K. Ryan and A. Tag for Figure 3.30. Their source credits
+remain visible on the slides.
 
 ### Evidence-first teaching pass
 

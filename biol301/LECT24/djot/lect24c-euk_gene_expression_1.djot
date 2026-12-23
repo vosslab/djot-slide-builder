@@ -37,7 +37,7 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
 
 @body
 
-Liver, pancreas, and embryonic stem cells generally share the same genome.
+Cell types in one person generally share the same genome.
 
 - Next: compare the most abundant mRNAs in samples of these cells.
 - What differs? Does the comparison show that a gene was lost?
@@ -53,7 +53,7 @@ Ask for a claim before showing the table. Cell types can differ in RNA abundance
 
 @body
 
-Top encoded proteins; values are % of each sample's mRNA.
+Top encoded proteins; values are % of each sample's mRNA. The columns come from separate studies.
 
 | Rank | Pancreas | Liver | Embryonic stem cells |
 | --- | --- | --- | --- |
@@ -63,7 +63,11 @@ Top encoded proteins; values are % of each sample's mRNA.
 
 @citation
 
-Sources: Velculescu et al. (1995); Yamashita et al. (2000); Richards et al. (2004).
+Berg et al., _Biochemistry_, Table 33.1: pancreas, Velculescu et al. (1995); liver, Yamashita et al. (2000); stem cells, Richards et al. (2004).
+
+@speaker-notes
+
+The pancreas and liver columns are tissue samples; the third is embryonic stem cells. These are separate studies, not a controlled cross-sample comparison or evidence that samples came from one person or are replicates.
 
 === layout: one-panel
 
@@ -1057,7 +1061,7 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @caption
 
-Now compare the order of matching enhancer elements across rows; use the shared promoter and gene regions as a reference for the matching model next.
+Look back at the matching model: compare the enhancer elements across rows with the shared promoter and gene regions.
 
 @citation
 
@@ -1065,7 +1069,7 @@ Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problem
 
 @speaker-notes
 
-Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Use the order to set up the activator-matching task on the next slide.
+Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Recall how the earlier activator-matching task used these element sets; this study-route figure is a reference, and the next slide begins the summary.
 
 === layout: section
 

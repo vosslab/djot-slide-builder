@@ -26,7 +26,8 @@ The 25B refresh drew the signal routing, translation termini, N-terminal process
 ABO schematics for BIOL 301. The N-linked glycan uses asparagine attachment and a GlcNAc core.
 The ABO examples distinguish the residual H scaffold from the added carbohydrate groups that
 form A and B antigens on red cells. Scientific references for these schematics are
-[Frottin et al. (2006)](https://pubmed.ncbi.nlm.nih.gov/16561006/),
+[Frottin et al. (2006)](https://pubmed.ncbi.nlm.nih.gov/16963780/),
+[Giglione et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906754/),
 [Rudd et al. (PMC3901393)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3901393/),
 [Cooling (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4475644/), and
 [Australian Red Cross Lifeblood](https://www.lifeblood.com.au/blood/learn-about-blood/blood-types).
@@ -131,7 +132,7 @@ with the lecture for source history.
 ## Teaching-design references
 
 Barkley and Major, *Interactive Lecturing* (2018), “Asking Students Questions,” supports the
-sequence of individual response, peer discussion, revision, and feedback. Bridges et al.,
+sequence of individual response, peer discussion, revision, and feedback. Lovett et al.,
 *How Learning Works*, 2nd ed. (2023), chapters 2 and 6, supports cued retrieval of the 06D/22B
 secretory route and practice with feedback targeted to the student's claim. Choice of these
 particular cases, timing, and section cuts are design decisions. The lecture models use constructed

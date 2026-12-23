@@ -52,7 +52,7 @@ Which value is the gross payoff, which is the cost, and how should you combine t
 
 ### Worked answer
 
-B has the proton leak: electron flow and O<sub>2</sub> use are high, the gradient is shallow, and ATP output is low. C has the electron-transport block; all three measurements are low. In B, H<sup>+</sup> bypasses ATP synthase, so electron transport continues while the gradient fades. In C, little electron flow remains to build a gradient.
+B fits the proton leak: O<sub>2</sub> use is high, the gradient is shallow, and ATP output is low. C fits the electron-transport block; all three measurements are low. In B, H<sup>+</sup> returns to the matrix around ATP synthase, weakening the gradient while electron transfer to O<sub>2</sub> continues. In C, little electron flow remains to build a gradient. This is a model of the bypass used by UCP1 in brown fat, not a prediction that every leak raises O<sub>2</sub> use.
 
 ### Likely error
 
@@ -90,19 +90,19 @@ Drawing light as the source of carbon or assigning all new biomass to CO<sub>2</
 
 Which input supplies atoms, and which supplies energy?
 
-## 13C - What light does a leaf absorb?
+## 13C - What does the leaf do with light?
 
 ### Worked answer
 
-Absorption equals 100% minus transmission. At 430 nm, the leaf absorbs 82%, the highest value in the table. At 550 nm, it transmits 76% and absorbs 24%. In this simplified setup, the leaf looks green because more green light leaves it than blue-violet or red light.
+Blue: 100 - 15 - 25 = 60 photons absorbed; 9/60 = 0.15 uptake units per absorbed photon. Green: 100 - 20 - 40 = 40 absorbed; 6/40 = 0.15. Blue has higher uptake per incident photon (9/100 versus 6/100). Green is absorbed and supports net uptake in this model. Neither result establishes growth under other conditions.
 
 ### Likely error
 
-Assuming the leaf absorbs green most because it looks green.
+Subtracting transmitted photons alone, or treating absorption as a direct measurement of carbon uptake.
 
 ### Feedback question
 
-Which wavelength has the highest measured transmission, and what does that tell you when reflection is negligible?
+Where did the reflected photons go, and which column measures uptake?
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -124,7 +124,7 @@ Which report identifies the labeled molecule, and what else could contain oxygen
 
 ### Worked answer
 
-B uses cyclic electron flow around PS I. It makes ATP, but not NADPH, because the electrons return to PS I instead of reducing NADP<sup>+</sup>. It makes no O<sub>2</sub> because PS II is blocked and water is not split. ATP by itself therefore does not show that electrons reached NADP<sup>+</sup>.
+B uses cyclic electron flow around PS I. Carrier electron transfer helps build the H<sup>+</sup> gradient, and return through ATP synthase drives ATP formation. The route makes no NADPH because electrons return to PS I instead of reducing NADP<sup>+</sup>. It makes no O<sub>2</sub> because PS II is blocked and water is not split. ATP alone does not show that electrons reached NADP<sup>+</sup>.
 
 ### Likely error
 
@@ -197,11 +197,11 @@ Treating arrival or receptor presence as proof of a response.
 
 What shows how far M travels, what shows reception, and what evidence would show a response?
 
-## 15C - Predict the first receptor event
+## 15C - Predict receptor readouts
 
 ### Worked answer
 
-P binds an intracellular receptor, so blocking that binding should reduce the increase in target mRNA. Q binds a cell-surface GPCR. Blocking Q binding should reduce the nearby G protein's switch from GDP-bound to GTP-bound.
+P binds an intracellular receptor, so blocking that binding should reduce the stated increase in target mRNA. Q binds a cell-surface GPCR. Blocking Q binding should reduce the nearby G protein's switch from GDP-bound to GTP-bound. The mRNA measurement is downstream, not necessarily the first event after P binds.
 
 ### Likely error
 
@@ -247,7 +247,7 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Worked answer
 
-These results support autophagy-dependent death in this stressed-cell case. With normal machinery, death is 40% and the readout is 6. Inhibiting autophagy or reducing ATG5 lowers death to 18-20% and the readout to 2. Restoring ATG5 brings them back up to 38% and 5. The data do not show that all cell death depends on autophagy, or that other cell types would respond the same way.
+These results support a contribution of autophagy machinery to death in this stressed-cell case. With normal machinery, death is 40% and the readout is 6. Inhibiting autophagy or reducing ATG5 lowers death to 18-20% and the readout to 2. Restoring ATG5 brings them back up to 38% and 5, strengthening the causal inference. Other effects of the interventions remain possible; the results do not show that all death depends on autophagy or that other cells respond the same way.
 
 ### Likely error
 
@@ -257,16 +257,18 @@ Taking a high autophagy readout in dying cells as proof of cause.
 
 What changed after the two disruptions, and what happened when ATG5 was restored?
 
-## 16C - Locate the signal relay block
+## 16C - Diagnose the causal link
 
 ### Worked answer
 
-The pathway is L -> R -> G protein -> adenylyl cyclase -> cAMP -> PKA -> phosphorylated targets -> response. L is the first messenger; cAMP is the second. ATP helps make cAMP and powers target phosphorylation. Since L still binds R but cAMP does not rise, the drug blocks the relay at adenylyl cyclase, after reception and before cAMP-dependent events.
+A needs repair: a catalyst lowers the barrier but does not change the endpoints or net &Delta;G. B is accurate: electrons can still reach O<sub>2</sub> while H<sup>+</sup> bypasses ATP synthase, weakening the gradient and lowering ATP. C needs repair: CO<sub>2</sub> supplies carbon; ATP supplies energy and NADPH supplies reducing power for making G3P from fixed carbon. D is accurate: L is the first messenger and cAMP the second. PKA phosphorylates target proteins; a response requiring active PKA cannot occur if PKA remains inactive. Other cAMP targets are not ruled out.
 
 ### Likely error
 
-Calling ATP the second messenger or placing the block at ligand binding.
+Assuming oxygen consumption guarantees ATP output, or assuming ligand binding guarantees a downstream response.
 
 ### Feedback question
 
-What still happens in the drug-treated sample, and what is the first measured step that fails?
+What connects electron flow to ATP production? What step does the specified response require after cAMP rises?
+
+Messenger roles in D adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).

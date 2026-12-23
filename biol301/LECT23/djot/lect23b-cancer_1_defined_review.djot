@@ -20,7 +20,7 @@ color-theme: genetics
 
 - Use observed cell behavior to distinguish uncontrolled growth from a normal increase in cell number.
 - Connect examples of cancer capabilities to signals, division, and cell death.
-- Distinguish a functional clue from the molecular cause it may suggest.
+- Use the hallmark framework to connect a functional clue to a capability and consider what enabled it.
 
 @speaker-notes
 
@@ -65,9 +65,9 @@ Ask why an unusual cell shape or a brief rise in cell number would be weaker evi
 
 Fictional teaching case, observation 1 continued. Separate follow-up observations of the same lineage:
 
-1. Carbon from glucose ends up in more material used to build new cells.
+1. For the same number of cells, a larger share of glucose carbon goes into new cell material.
 2. A T cell recognizes a marker, but another signal weakens its response.
-3. Some cells change which genes they express and switch cell states.
+3. Some tracked cells lose specialized features and later regain them.
 
 Match each to *metabolic rewiring*, *immune evasion*, or *plasticity*. Write (45 s), compare or check one reason (45 s), and revise (30 s).
 
@@ -83,7 +83,7 @@ Ask students to underline the behavior in each clue. The three terms describe di
 
 1. *Metabolic rewiring:* Glucose carbon is used differently.
 2. *Immune evasion:* The T cell's response is weakened after recognition.
-3. *Plasticity:* Cells can switch state as their patterns of gene expression change.
+3. *Plasticity:* Tracked cells switch state. Changing gene expression can help explain a shift in state.
 
 These observations help us describe what cells can do. Next, where did their descendants go?
 
@@ -129,6 +129,23 @@ In class, close on Key Takeaways. These next pages are for independent reading a
 @citation
 
 Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation).
+
+=== layout: one-panel
+
+# A Response to Damaged DNA
+
+
+@body
+
+![DNA damage can activate p53, pause cell-cycle progression, and lead to repair or cell death depending on context](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-p53-checkpoint.drawn.svg)
+
+@speaker-notes
+
+This simplified G1/S checkpoint pathway shows possible p53 responses; cell outcomes depend on context.
+
+@citation
+
+Concept context: [OpenStax, _Biology 2e_, §10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle).
 
 === layout: one-panel
 

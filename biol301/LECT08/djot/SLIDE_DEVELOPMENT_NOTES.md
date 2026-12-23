@@ -68,9 +68,19 @@ External figures, grouped by source slide (direct source, license, and changes):
 - 15: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged; a diagram, not microscopy evidence.
 - 21-22: NASA ISS040-E-043230 via USGS, [source](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain; resized and repeated as one habitat example.
 - 23: UN cartography, [map](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), public domain; Eric Gaba / NordNordWest, [terrain map](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), CC BY-SA 3.0; Juandev, [shore photo](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), CC BY-SA 3.0; Jan Helebrant, [salt-crystal photo](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_%2852794304148%29.jpg), CC0 1.0. Files are unchanged; the terrain map has no city labels.
-- 24: Supercarwaar, Yellowstone spring, [source](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0; unchanged.
-- 25: Jim Peaco / NPS, Grand Prismatic aerial, [source](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain; original file unchanged.
-- 26: W. R. Normark and Dudley Foster / USGS, hydrothermal vent, [source](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain; unchanged, habitat context only.
+- 24: Supercarwaar, *Grand Prismatic Spring from the boardwalk* (2015),
+  [source](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg),
+  CC BY-SA 4.0. The local file is a 1280 x 851 rendition of the larger source image.
+  Further course edits and the exact download route are undocumented.
+- 25: Jim Peaco, National Park Service, *Grand Prismatic Spring aerial view* (July 2001),
+  [source](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), U.S. public domain.
+  Original 1999 x 1277 rendition. No course alteration documented.
+- 26: W. R. Normark and Dudley Foster, USGS, *Black smoker, East Pacific Rise at 21 degrees north*
+  (1981), [source](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), U.S. public domain.
+  The local file is a 1280 x 854 rendition. The Commons file history records an enhanced
+  version, and the exact downloaded version is unconfirmed. Use for habitat context. The
+  identification of _Thermus thermophilus_ comes from a Guaymas Basin vent sample reported by
+  [Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123).
 - 27: Jesse Allen / NASA Earth Observatory, Chernobyl satellite view, [source](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain; and Michael Daly laboratory / USU / DOE, _Deinococcus radiodurans_ TEM, [source](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain; both unchanged.
 - 34: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
 - 35: CDC / Dr. W. A. Clark, _Haemophilus aegyptius_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:18441_lores.jpg), CC0 1.0; unchanged, no scale stated.

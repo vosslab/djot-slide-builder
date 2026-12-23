@@ -50,7 +50,7 @@ _Biology 2e_. Slide 15 uses source Figure 16.4, extracted from `word/media/rId28
 (`3d88f9902c6caa14bad246009f34f879d7dd569c31f1061f24cf9df4f0e041d8`). Both SHA-256 digests match
 `_temp/biol301_refresh/book-contact/figure_index.tsv`. The local OpenStax 2026 PDF identifies the
 textbook content as CC BY-NC-SA 4.0; both slides retain a visible OpenStax attribution, license, and
-free-access credit. The captions carry no separate third-party figure credit. The slide 15 guide
+free-access credit, plus an unchanged-extraction notice. The captions carry no separate third-party figure credit. The slide 15 guide
 follows the source image's top-to-bottom order: tryptophan activates the repressor as a corepressor,
 then its absence leaves the repressor inactive and transcription unblocked. The slide 33 guide
 separates allolactose relief of repression from CAP-cAMP support for transcription, and notes that
@@ -98,5 +98,4 @@ The matching-gene diagram is reused in the live matching exercise and the study 
 credit now separates artwork by OpenAI Codex for BIOL 301 from Neil R. Voss, Biology Problems,
 CC BY 4.0 exercise data. The assets and their bytes are unchanged. The OpenStax isoleucine feedback
 image credit retains the five named Texas A&M authors and CC BY-NC-SA 4.0 with a shortened link.
-The cell-type mRNA table moved near the opening and is revisited at the end; its original sources
-remain in the slide, while independent verification of underlying sample comparisons remains pending.
+The historical mRNA table moved near the opening and is revisited at the end. Berg et al., _Biochemistry_ (2019), Table 33.1 attributes pancreas to Velculescu et al. (1995), liver to Yamashita et al. (2000), and embryonic stem cells to Richards et al. (2004). The first two are tissue samples and the third is a stem-cell sample; these separate studies are not a controlled cross-sample experiment, same-person comparison, or replicates. The numbers are within-sample mRNA proportions, not protein quantities. The study-route enhancer figure looks back to the earlier matching tasks; it precedes the summary.

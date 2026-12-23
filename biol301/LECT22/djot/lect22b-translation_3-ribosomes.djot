@@ -80,6 +80,8 @@ Walter and Blobel compared translating complexes in a cell-free system:
 
 What does this result support? What does it not show about a ribosome's permanent identity?
 
+Write or type (30 sec), then compare or check alone (30 sec).
+
 @citation
 
 [Walter and Blobel (1981), *Journal of Cell Biology*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2111991/).
@@ -98,26 +100,6 @@ Give 30 seconds to write or type and 30 seconds to compare or check alone. Feedb
 - The result does not follow one ribosome over time or establish permanent ribosome types.
 
 
-=== layout: two-panels
-
-# *Translation Outline*
-
-@left
-
-![Historical bacterial 30S small-subunit structure: rRNA orange and ribosomal proteins blue](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-schluenzen-30s.webp)
-
-@right
-
-- Transfer RNA: structure, synthetase and charging, codon/anticodon
-- *Ribosome*: crystallography, history of structure, structure, eukaryotes vs. prokaryotes
-- Stages of Translation: initiation, elongation, termination
-- Energy of Translation
-
-@citation
-
-Course render using Goodsell Oxillustrate; [PDB 1FKA](https://www.rcsb.org/structure/1FKA), Schluenzen et al. (2000), wwPDB coordinate data CC0.
-
-
 === layout: one-panel
 
 # *Ribosomes*
@@ -126,26 +108,6 @@ Course render using Goodsell Oxillustrate; [PDB 1FKA](https://www.rcsb.org/struc
 
 - Ribosomes facilitate specific coupling of tRNA anticodons with mRNA codons in protein synthesis.
 - The two ribosomal subunits (large and small) are made of proteins and *ribosomal RNA (rRNA)*.
-
-
-=== layout: two-panels
-
-# *Translation Outline*
-
-@left
-
-![Historical 50S large-subunit structure: rRNA orange and ribosomal proteins blue](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
-
-@right
-
-- Transfer RNA: structure, synthetase and charging, codon/anticodon
-- [Ribosome]{color=#FF33FF}: [crystallography]{color=#FF33FF}, history of structure, structure, eukaryotes vs. prokaryotes
-- Stages of Translation: initiation, elongation, termination
-- Energy of Translation
-
-@citation
-
-Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
 
 
 === layout: one-panel
@@ -172,6 +134,438 @@ The unit cell repeats in three dimensions.
 @speaker-notes
 
 Perspective is schematic; spacing and crystal contents are illustrative, not measured.
+
+
+=== layout: one-panel
+
+# From Diffraction to Electron Density
+
+@body
+
+![Electron-density contours at 1 sigma around highlighted protein residues; structure solved to 2.7 angstrom resolution](assets/lect22b-diff22/diff22-electron-density.png)
+
+@citation
+
+Bassophile, "Example of electron density map" (CC BY 2.5).
+
+@speaker-notes
+
+Historically, an inverse Fourier transform of diffraction data was used to produce an electron-density map. The map estimates density from diffraction data and phase information; it does not directly give every atom's position. Resolution limits how much detail the map can show.
+
+=== layout: big-image
+
+@image
+
+![Original conceptual density estimate in A and the same contour with a fitted illustrative atomic model in B](assets/lect22b-diff22/diff22-map-fit.svg)
+
+@caption
+
+What stays the same in B, and what has been added?
+
+@citation
+
+Original BIOL 301 teaching illustration.
+
+@speaker-notes
+
+Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh and overlays an atomic model fitted to it. A fit helps interpret the density but does not uniquely prove every detail of the model.
+
+=== layout: two-panels
+
+# Early model building turned density into a shape
+
+@left
+
+![John Kendrew stands among the rods of a large myoglobin model](assets/lect22b-translation_3-ribosomes/hist22-kendrew-model.jpg)
+
+@right
+
+- X-ray diffraction produced density maps, not a ready-made atomic structure.
+- Kendrew's group used a large physical model to interpret the evidence.
+- The first protein structure, myoglobin, was reported in 1960.
+
+@citation
+
+[MRC Laboratory of Molecular Biology photo](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5; photographer and date unlisted. Kendrew et al. (1960).
+
+=== layout: two-panels
+
+# Early Micrographs Show Ribosome Shape
+
+@left
+
+![Negative-stain electron micrograph of rat liver ribosomes with the original 0.1 micrometer scale bar](assets/lect22b-historical-structures/22b-haga-rat-ribosomes-1970.jpg)
+
+@right
+
+- In 1960, Huxley and Zubay saw a cleft between unequal subunits in *E. coli* ribosomes.
+- This 1970 micrograph shows rat liver ribosomes. The arrows marked *d* point to dark spots in the furrow.
+
+@citation
+
+[Haga et al. (1970), Fig. 3](https://doi.org/10.1083/jcb.47.1.211), © 1970 Rockefeller University Press, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unchanged.
+
+@speaker-notes
+
+These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0022-2836%2860%2980003-4) studied bacteria. The figure is period evidence of what negative-stain microscopy showed for rat liver ribosomes. Find the furrow and the scale bar. Which features can you infer from these images? Return to the question when we compare the density maps.
+
+
+=== layout: two-panels
+
+# Coarse Models Show How Subunits Fit
+
+@left
+
+![Smoothed coordinate-based rendering of the small blue and large gold E. coli subunits separated for display](assets/lect22b-historical-structures/22b-7k00-coarse-separated.webp)
+
+@right
+
+- In 1976, James Lake inferred 3D subunit shapes from electron microscope images of *E. coli* ribosomes.
+- His plaster models gave researchers shapes they could hold and compare.
+- This modern model shows the 30S subunit in blue and the 50S in gold.
+
+@citation
+
+[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X); model: [7K00](https://www.rcsb.org/structure/7K00), CC0 data. Bar 50 Å.
+
+@speaker-notes
+
+Ask students which features they could match from a side view and a front view. The illustration uses a modern atomic model of the same organism, with detail removed to make the overall shapes easier to compare. It does not reproduce the exact contours of Lake's plaster models.
+
+
+=== layout: two-panels
+
+# How Ribosome Structures Came Into View
+
+@left
+
+![Smoothed coordinate-based rendering of the assembled E. coli ribosome with the small blue subunit above the large gold subunit](assets/lect22b-historical-structures/22b-7k00-coarse-assembled.webp)
+
+@right
+
+- The bacterial 70S ribosome brings together a 30S small subunit and a 50S large subunit.
+- What evidence let researchers move from the overall shape to an atomic model?
+
+@citation
+
+Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.org/structure/7K00), data CC0. Bar 50 Å.
+
+
+=== layout: two-panels
+
+# 1980: Yonath Grows Ribosome Crystals
+
+@left
+
+![Schematic crystal linked to a plot of one plane of later 1FFK measured X-ray reflections](assets/lect22b-historical-structures/22b-crystal-diffraction.image.svg)
+
+@right
+
+- Ada Yonath and colleagues grew the first crystals of bacterial 50S subunits.
+- Crystals diffract X-rays into spots that carry information about structure.
+- The plot uses later 1FFK data from *Haloarcula marismortui* 50S crystals.
+
+@citation
+
+[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse Å.
+
+@speaker-notes
+
+The first published crystals used bacterial large subunits. The plot uses later public data from archaeal large subunits, which are also 50S. The crystal is a schematic, not a historical photograph. The plotted reciprocal-space plane uses the later 1FFK observed amplitudes. Symmetry-related positions were duplicated to complete the display; these are not separate independent measurements. This is a constructed plot, not a detector image. Brighter and larger dots encode stronger measured amplitudes. Ask how these reflections can be connected to an electron-density map.
+
+
+=== layout: two-panels
+
+# 1998: A 9 Å Map of the 50S Subunit
+
+@left
+
+![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 Å](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
+
+@right
+
+- Ban and colleagues found long, branching features consistent with double-helical rRNA.
+- This is later 1FFK model-weighted electron density, filtered to 9 Å.
+
+@citation
+
+[Ban et al. (1998)](https://pubmed.ncbi.nlm.nih.gov/9657144/). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+
+@speaker-notes
+
+The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 Å does to the detail. Ask students to pick a landmark they can track on the next slide.
+
+
+=== layout: two-panels
+
+# 1999: A 5 Å Map of the 50S Subunit
+
+@left
+
+![The same H. marismortui 50S X-ray electron-density map rendered at a 5 Å cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
+
+@right
+
+- The finer map let the team fit known protein and RNA structures into the density.
+- This is the same later 1FFK model-weighted electron density, filtered to 5 Å. Which features look clearer?
+
+@citation
+
+[Ban et al. (1999)](https://doi.org/10.1038/23641). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
+
+@speaker-notes
+
+Compare the same region at 9 and 5 Å. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 Å coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
+
+
+=== layout: two-panels
+
+# *2000: The 50S Structure at 2.4 A*
+
+@left
+
+![Front view of the 50S large subunit from PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
+
+@right
+
+![Opposite view of the 50S large subunit from PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b66-ban-1ffk-back.webp)
+
+@citation
+
+Course renders using Goodsell Oxillustrate; PDB 1FFK, Ban et al. (2000), 2.4 A; wwPDB coordinate data CC0.
+
+=== layout: two-panels
+
+# *2001: Both Subunits with mRNA and tRNAs*
+
+@left
+
+![70S ribosome with mRNA and A-, P-, and E-site tRNAs, PDB 4V42](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
+
+@right
+
+Yusupov and colleagues reported the 70S structure at 5.5 A resolution.
+
+@citation
+
+PDB 4V42; Yusupov et al. (2001), 5.5 A; CC0.
+
+=== layout: two-panels
+
+# *2009 Nobel Prize in Chemistry*
+
+@left
+
+- Ada E. Yonath
+- Venkatraman Ramakrishnan
+- Thomas A. Steitz
+
+@right
+
+The prize recognized their studies of ribosome structure and function.
+
+@citation
+
+Nobel Prize, 2009.
+
+=== layout: section
+
+# Note: X-ray Crystallography Is Not on the Exam or Quiz
+
+=== layout: two-panels
+
+# *The Small Ribosomal Subunit*
+
+@left
+
+![30S small-subunit model, PDB 1FJG](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-wimberly-30s.webp)
+
+@right
+
+- Binds mRNA and helps match its codons to tRNAs.
+- In bacteria the small subunit is 30S; in eukaryotes it is 40S.
+
+@citation
+
+[RCSB PDB 1FJG](https://www.rcsb.org/structure/1FJG)
+
+=== layout: two-panels
+
+# *Large Ribosomal Subunit*
+
+@left
+
+- Catalyzes peptide bonds between amino acids.
+- Ribosomal RNA forms the catalytic center for peptide-bond formation.
+- Bacterial large subunit: 50S; eukaryotic large subunit: 60S.
+
+@right
+
+![Isolated 50S large-subunit model, PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
+
+@citation
+
+Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
+
+=== layout: section
+
+# Prokaryotic and Eukaryotic Ribosomes
+
+=== layout: one-panel
+
+# Ribosomes Across Three Domains
+
+@body
+
+![Schematic large-subunit outlines above small-subunit outlines for Bacteria, Archaea, and Eukaryota](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-domain-subunits.drawn.svg)
+
+Schematic outlines, not to scale. The upper row shows large subunits; the lower row shows small subunits.
+
+@citation
+
+OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
+
+=== layout: two-panels
+
+# Ribosome Snapshot: Match Form to Function
+
+@left
+
+![Large-subunit ridge, bulge, gap, lobe, central protuberance and L7/L12 stalk; small-subunit head, bill, platform, body and lobes; 50S/60S and 30S/40S labels](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-landmarks.drawn.svg)
+
+@right
+
+Match each subunit to mRNA binding or joining amino acids. Cite a label or structural clue.
+
+- *2 min:* Write or type your matches and reasons.
+- *2 min:* Compare with a partner, or check each reason against the labels and your notes.
+- *1 min:* Revise and explain one match.
+
+@speaker-notes
+
+Leave this slide visible throughout the five minutes. For the solo check, ask whether each match is supported by the subunit labels and prior slides; then revisit it on the reasoning check. The labels identify subunits and sedimentation values, not arithmetic measures of size. Do not disclose the roles until the reasoning check.
+
+=== layout: one-panel
+
+# Ribosome Snapshot: Reasoning Check
+
+@body
+
+- 30S/40S is the small subunit; 50S/60S is the large subunit.
+- The small subunit binds mRNA; the large subunit catalyzes peptide-bond formation.
+- S values describe sedimentation, not size arithmetic: 30S + 50S is not 80S.
+- OpenStax Biology 2e section 15.5 describes these roles and examples.
+
+@citation
+
+OpenStax Biology 2e, section 15.5 (CC BY-NC-SA 4.0).
+
+@speaker-notes
+
+Have students compare the feedback with their first marks. Reinforce the structure-function match without sequencing initiation, elongation, or termination; those stages are covered in the next deck.
+
+=== layout: two-panels
+
+# Prokaryotic and Eukaryotic Ribosomes
+
+@left
+
+![Schematic comparison of bacterial 70S and eukaryotic 80S ribosomes](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-ribosome-pair.drawn.svg)
+
+@right
+
+| Feature | Bacteria | Eukaryotes |
+|---|---|---|
+| Whole ribosome | 70S (30S + 50S) | 80S (40S + 60S) |
+| Small-subunit proteins | About 21 in this E. coli model | About 33 in this schematic |
+| Small-subunit rRNA | 16S, about 1,540 nt | 18S, about 1,870 nt |
+
+@speaker-notes
+
+Counts are examples, not universal values. S values are sedimentation coefficients and do not add arithmetically.
+
+@citation
+
+OpenStax Biology 2e §15.5; PMC11163846; PMC3585428 (CC BY-NC-SA 4.0).
+
+=== layout: one-panel
+
+# Transcription and Translation Can Be Coupled
+
+@body
+
+![Original schematic: bacterial transcription produces an mRNA that ribosomes translate before transcription ends](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-coupled-expression-labeled.drawn.svg)
+
+@citation
+
+OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
+
+=== layout: bookend
+
+# Summary
+
+@body
+
+- Ribosomes have small and large subunits made of rRNA and proteins.
+- The small subunit binds mRNA; the large subunit catalyzes peptide bonds.
+- Crystallography revealed ribosome structure, which differs among organisms.
+- Bacteria can transcribe and translate together. In eukaryotes, the nuclear envelope separates the processes.
+- Review OpenStax Biology 2e, section 15.5.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Connect each labeled ribosome subunit with its function.
+- Compare bacterial and eukaryotic ribosome composition without treating them as interchangeable.
+- Use cell structure to identify where transcription and translation can occur.
+
+=== layout: section
+
+# Study Reference: Stop Live Here
+
+## End 22B after Key Takeaways. The following slides are optional reference; continue live with Lecture 22C.
+
+=== layout: two-panels
+
+# *Translation Outline*
+
+@left
+
+![Historical bacterial 30S small-subunit structure: rRNA orange and ribosomal proteins blue](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-schluenzen-30s.webp)
+
+@right
+
+- Transfer RNA: structure, synthetase and charging, codon/anticodon
+- *Ribosome*: crystallography, history of structure, structure, eukaryotes vs. prokaryotes
+- Stages of Translation: initiation, elongation, termination
+- Energy of Translation
+
+@citation
+
+Course render using Goodsell Oxillustrate; [PDB 1FKA](https://www.rcsb.org/structure/1FKA), Schluenzen et al. (2000), wwPDB coordinate data CC0.
+
+
+=== layout: two-panels
+
+# *Translation Outline*
+
+@left
+
+![Historical 50S large-subunit structure: rRNA orange and ribosomal proteins blue](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
+
+@right
+
+- Transfer RNA: structure, synthetase and charging, codon/anticodon
+- [Ribosome]{color=#FF33FF}: [crystallography]{color=#FF33FF}, history of structure, structure, eukaryotes vs. prokaryotes
+- Stages of Translation: initiation, elongation, termination
+- Energy of Translation
+
+@citation
+
+Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
 
 
 === layout: two-panels
@@ -423,40 +817,6 @@ Original BIOL 301 teaching illustration.
 
 No image on this section divider.
 
-=== layout: one-panel
-
-# From Diffraction to Electron Density
-
-@body
-
-![Electron-density contours at 1 sigma around highlighted protein residues; structure solved to 2.7 angstrom resolution](assets/lect22b-diff22/diff22-electron-density.png)
-
-@citation
-
-Bassophile, "Example of electron density map" (CC BY 2.5).
-
-@speaker-notes
-
-Historically, an inverse Fourier transform of diffraction data was used to produce an electron-density map. The map estimates density from diffraction data and phase information; it does not directly give every atom's position. Resolution limits how much detail the map can show.
-
-=== layout: big-image
-
-@image
-
-![Original conceptual density estimate in A and the same contour with a fitted illustrative atomic model in B](assets/lect22b-diff22/diff22-map-fit.svg)
-
-@caption
-
-What stays the same in B, and what has been added?
-
-@citation
-
-Original BIOL 301 teaching illustration.
-
-@speaker-notes
-
-Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh and overlays an atomic model fitted to it. A fit helps interpret the density but does not uniquely prove every detail of the model.
-
 === layout: big-image
 
 @image
@@ -486,24 +846,6 @@ The 1.0 angstrom panel (top left) resolves the finest detail; 3.0 angstroms (bot
 @citation
 
 Original BIOL 301 teaching illustration; simplified schematic.
-
-=== layout: two-panels
-
-# Early model building turned density into a shape
-
-@left
-
-![John Kendrew stands among the rods of a large myoglobin model](assets/lect22b-translation_3-ribosomes/hist22-kendrew-model.jpg)
-
-@right
-
-- X-ray diffraction produced density maps, not a ready-made atomic structure.
-- Kendrew's group used a large physical model to interpret the evidence.
-- The first protein structure, myoglobin, was reported in 1960.
-
-@citation
-
-[MRC Laboratory of Molecular Biology photo](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5; photographer and date unlisted. Kendrew et al. (1960).
 
 === layout: one-panel
 
@@ -611,51 +953,6 @@ The map is an estimate from diffraction data. The atomic trace is an interpretat
 
 === layout: two-panels
 
-# Early Micrographs Show Ribosome Shape
-
-@left
-
-![Negative-stain electron micrograph of rat liver ribosomes with the original 0.1 micrometer scale bar](assets/lect22b-historical-structures/22b-haga-rat-ribosomes-1970.jpg)
-
-@right
-
-- In 1960, Huxley and Zubay saw a cleft between unequal subunits in *E. coli* ribosomes.
-- This 1970 micrograph shows rat liver ribosomes. The arrows marked *d* point to dark spots in the furrow.
-
-@citation
-
-[Haga et al. (1970), Fig. 3](https://doi.org/10.1083/jcb.47.1.211), © 1970 Rockefeller University Press, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unchanged.
-
-@speaker-notes
-
-These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0022-2836%2860%2980003-4) studied bacteria. The figure is period evidence of what negative-stain microscopy showed for rat liver ribosomes. Find the furrow and the scale bar. Which features can you infer from these images? Return to the question when we compare the density maps.
-
-
-=== layout: two-panels
-
-# Coarse Models Show How Subunits Fit
-
-@left
-
-![Smoothed coordinate-based rendering of the small blue and large gold E. coli subunits separated for display](assets/lect22b-historical-structures/22b-7k00-coarse-separated.webp)
-
-@right
-
-- In 1976, James Lake inferred 3D subunit shapes from electron microscope images of *E. coli* ribosomes.
-- His plaster models gave researchers shapes they could hold and compare.
-- This modern model shows the 30S subunit in blue and the 50S in gold.
-
-@citation
-
-[Lake (1976)](https://doi.org/10.1016/0022-2836%2876%2990200-X); model: [7K00](https://www.rcsb.org/structure/7K00), CC0 data. Bar 50 Å.
-
-@speaker-notes
-
-Ask students which features they could match from a side view and a front view. The illustration uses a modern atomic model of the same organism, with detail removed to make the overall shapes easier to compare. It does not reproduce the exact contours of Lake's plaster models.
-
-
-=== layout: two-panels
-
 # Neutron Scattering Constrained Protein Locations
 
 @left
@@ -671,24 +968,6 @@ Ask students which features they could match from a side view and a front view. 
 @citation
 
 [Engelman et al. (1975)](https://doi.org/10.1016/0022-2836(75)90374-5), J. Mol. Biol.; [Langer et al. (1978)](https://doi.org/10.1016/0022-2836(78)90197-3), J. Mol. Biol.
-
-
-=== layout: two-panels
-
-# How Ribosome Structures Came Into View
-
-@left
-
-![Smoothed coordinate-based rendering of the assembled E. coli ribosome with the small blue subunit above the large gold subunit](assets/lect22b-historical-structures/22b-7k00-coarse-assembled.webp)
-
-@right
-
-- The bacterial 70S ribosome brings together a 30S small subunit and a 50S large subunit.
-- What evidence let researchers move from the overall shape to an atomic model?
-
-@citation
-
-Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.org/structure/7K00), data CC0. Bar 50 Å.
 
 
 === layout: two-panels
@@ -712,89 +991,6 @@ Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.o
 
 Have students look at the middle row and find the cleft labeled c. The panel shows representative views of different particles from the same sample. The views and sketches are from a separate study using eukaryotic cytoplasmic 80S ribosomes. Lake studied bacterial 70S ribosomes. The original figure reports a print magnification of 300,000 times, which does not apply to the projected image.
 
-
-=== layout: two-panels
-
-# 1980: Yonath Grows Ribosome Crystals
-
-@left
-
-![Schematic crystal linked to a plot of one plane of later 1FFK measured X-ray reflections](assets/lect22b-historical-structures/22b-crystal-diffraction.image.svg)
-
-@right
-
-- Ada Yonath and colleagues grew the first crystals of bacterial 50S subunits.
-- Crystals diffract X-rays into spots that carry information about structure.
-- The plot uses later 1FFK data from *Haloarcula marismortui* 50S crystals.
-
-@citation
-
-[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse Å.
-
-@speaker-notes
-
-The first published crystals used bacterial large subunits. The plot uses later public data from archaeal large subunits, which are also 50S. The crystal is a schematic, not a historical photograph. The plotted reciprocal-space plane uses the later 1FFK observed amplitudes. Symmetry-related positions were duplicated to complete the display; these are not separate independent measurements. This is a constructed plot, not a detector image. Brighter and larger dots encode stronger measured amplitudes. Ask how these reflections can be connected to an electron-density map.
-
-
-=== layout: two-panels
-
-# 1998: A 9 Å Map of the 50S Subunit
-
-@left
-
-![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 Å](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
-
-@right
-
-- Ban and colleagues found long, branching features consistent with double-helical rRNA.
-- This is later 1FFK model-weighted electron density, filtered to 9 Å.
-
-@citation
-
-[Ban et al. (1998)](https://pubmed.ncbi.nlm.nih.gov/9657144/). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
-
-@speaker-notes
-
-The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 Å does to the detail. Ask students to pick a landmark they can track on the next slide.
-
-
-=== layout: two-panels
-
-# 1999: A 5 Å Map of the 50S Subunit
-
-@left
-
-![The same H. marismortui 50S X-ray electron-density map rendered at a 5 Å cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
-
-@right
-
-- The finer map let the team fit known protein and RNA structures into the density.
-- This is the same later 1FFK model-weighted electron density, filtered to 5 Å. Which features look clearer?
-
-@citation
-
-[Ban et al. (1999)](https://doi.org/10.1038/23641). Rendering from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 50 Å.
-
-@speaker-notes
-
-Compare the same region at 9 and 5 Å. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 Å coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
-
-
-=== layout: two-panels
-
-# *2000: The 50S Structure at 2.4 A*
-
-@left
-
-![Front view of the 50S large subunit from PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
-
-@right
-
-![Opposite view of the 50S large subunit from PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b66-ban-1ffk-back.webp)
-
-@citation
-
-Course renders using Goodsell Oxillustrate; PDB 1FFK, Ban et al. (2000), 2.4 A; wwPDB coordinate data CC0.
 
 === layout: two-panels
 
@@ -828,22 +1024,6 @@ Carter and colleagues reported this structure. Wimberly is a coauthor; 1FJG is n
 
 PDB 1FJG; Carter et al. (2000), 3.0 A; CC0.
 
-=== layout: two-panels
-
-# *2001: Both Subunits with mRNA and tRNAs*
-
-@left
-
-![70S ribosome with mRNA and A-, P-, and E-site tRNAs, PDB 4V42](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
-
-@right
-
-Yusupov and colleagues reported the 70S structure at 5.5 A resolution.
-
-@citation
-
-PDB 4V42; Yusupov et al. (2001), 5.5 A; CC0.
-
 === layout: one-panel
 
 # *Harry Noller*
@@ -869,24 +1049,6 @@ Yusupov et al. (2001).
 
 NIGMS, 2009.
 
-=== layout: two-panels
-
-# *2009 Nobel Prize in Chemistry*
-
-@left
-
-- Ada E. Yonath
-- Venkatraman Ramakrishnan
-- Thomas A. Steitz
-
-@right
-
-The prize recognized their studies of ribosome structure and function.
-
-@citation
-
-Nobel Prize, 2009.
-
 === layout: one-panel
 
 # *Peter Moore*
@@ -911,10 +1073,6 @@ Harry Noller received the Gairdner International Award in 2007 and the Breakthro
 
 Gairdner (2007); Breakthrough (2017).
 
-=== layout: section
-
-# Note: X-ray Crystallography Is Not on the Exam or Quiz
-
 === layout: two-panels
 
 # *Translation Outline*
@@ -933,23 +1091,6 @@ Gairdner (2007); Breakthrough (2017).
 @citation
 
 [RCSB PDB 4V42](https://www.rcsb.org/structure/4V42)
-
-=== layout: two-panels
-
-# *The Small Ribosomal Subunit*
-
-@left
-
-![30S small-subunit model, PDB 1FJG](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-wimberly-30s.webp)
-
-@right
-
-- Binds mRNA and helps match its codons to tRNAs.
-- In bacteria the small subunit is 30S; in eukaryotes it is 40S.
-
-@citation
-
-[RCSB PDB 1FJG](https://www.rcsb.org/structure/1FJG)
 
 === layout: two-panels
 
@@ -1025,24 +1166,6 @@ Gairdner (2007); Breakthrough (2017).
 
 === layout: two-panels
 
-# *Large Ribosomal Subunit*
-
-@left
-
-- Catalyzes peptide bonds between amino acids.
-- Ribosomal RNA forms the catalytic center for peptide-bond formation.
-- Bacterial large subunit: 50S; eukaryotic large subunit: 60S.
-
-@right
-
-![Isolated 50S large-subunit model, PDB 1FFK](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/intro22-ban-50s.webp)
-
-@citation
-
-Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/structure/1FFK), Ban et al. (2000), wwPDB coordinate data CC0.
-
-=== layout: two-panels
-
 # *Translation Outline*
 
 @left
@@ -1060,63 +1183,6 @@ Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/struc
 
 [RCSB PDB 4V42](https://www.rcsb.org/structure/4V42)
 
-=== layout: section
-
-# Prokaryotic and Eukaryotic Ribosomes
-
-=== layout: one-panel
-
-# Ribosomes Across Three Domains
-
-@body
-
-![Schematic large-subunit outlines above small-subunit outlines for Bacteria, Archaea, and Eukaryota](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-domain-subunits.drawn.svg)
-
-Schematic outlines, not to scale. The upper row shows large subunits; the lower row shows small subunits.
-
-@citation
-
-OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
-
-=== layout: one-panel
-
-# Ribosome Snapshot: Match Form to Function
-
-@body
-
-- *Commit (2 minutes):* On paper or typed, label each subunit small or large, match its role (mRNA binding or joining amino acids), and cite one subunit label or structural clue.
-- *Compare (2 minutes):* Explain your matches to a partner; keep your response visible.
-- *Revise (1 minute):* Keep or change each match; add one reason.
-
-@speaker-notes
-
-Advance to the labeled snapshot and leave it visible for the full 5-minute response and discussion. Treat 30S/40S and 50S/60S as labels identifying the subunits and their sedimentation values, not as measurements of subunit size. Do not add the S values as ordinary arithmetic. Invite students to connect the small subunit with mRNA binding and the large subunit with peptide-bond formation.
-
-=== layout: one-panel
-
-@body
-
-![Large-subunit ridge, bulge, gap, lobe, central protuberance and L7/L12 stalk; small-subunit head, bill, platform, body and lobes; 50S/60S and 30S/40S labels](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-landmarks.drawn.svg)
-
-=== layout: one-panel
-
-# Ribosome Snapshot: Reasoning Check
-
-@body
-
-- 30S/40S is the small subunit; 50S/60S is the large subunit.
-- The small subunit binds mRNA; the large subunit catalyzes peptide-bond formation.
-- S values describe sedimentation, not size arithmetic: 30S + 50S is not 80S.
-- OpenStax Biology 2e section 15.5 describes these roles and examples.
-
-@citation
-
-OpenStax Biology 2e, section 15.5 (CC BY-NC-SA 4.0).
-
-@speaker-notes
-
-Have students compare the feedback with their first marks. Reinforce the structure-function match without sequencing initiation, elongation, or termination; those stages are covered in the next deck.
-
 === layout: one-panel
 
 # Ribosomal RNA and Protein Counts
@@ -1133,30 +1199,6 @@ The archival table's reason for listing 22 E. coli proteins is not established h
 @citation
 
 Arnold & Reilly (1999); Nakao et al. (2004), Ribosomal Protein Database.
-
-=== layout: two-panels
-
-# Prokaryotic and Eukaryotic Ribosomes
-
-@left
-
-![Schematic comparison of bacterial 70S and eukaryotic 80S ribosomes](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-ribosome-pair.drawn.svg)
-
-@right
-
-| Feature | Bacteria | Eukaryotes |
-|---|---|---|
-| Whole ribosome | 70S (30S + 50S) | 80S (40S + 60S) |
-| Small-subunit proteins | About 21 in this E. coli model | About 33 in this schematic |
-| Small-subunit rRNA | 16S, about 1,540 nt | 18S, about 1,870 nt |
-
-@speaker-notes
-
-Counts are examples, not universal values. S values are sedimentation coefficients and do not add arithmetically.
-
-@citation
-
-OpenStax Biology 2e §15.5; PMC11163846; PMC3585428 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -1180,45 +1222,11 @@ PMC11163846; PMC3585428; OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 
 A common E. coli core model includes 21 proteins and one 16S rRNA (1,542 nt). Preserve the archival table's separate report of 22 proteins without guessing why its count differs.
 
-=== layout: one-panel
-
-# Transcription and Translation Can Be Coupled
-
-@body
-
-![Original schematic: bacterial transcription produces an mRNA that ribosomes translate before transcription ends](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-coupled-expression-labeled.drawn.svg)
-
-@citation
-
-OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
-
-=== layout: bookend
-
-# Summary
-
-@body
-
-- Ribosomes have small and large subunits made of rRNA and proteins.
-- The small subunit binds mRNA; the large subunit catalyzes peptide bonds.
-- Crystallography revealed ribosome structure, which differs among organisms.
-- Bacteria can transcribe and translate together. In eukaryotes, the nuclear envelope separates the processes.
-- Review OpenStax Biology 2e, section 15.5.
-
-=== layout: bookend
-
-# Key Takeaways
-
-@body
-
-- Connect each labeled ribosome subunit with its function.
-- Compare bacterial and eukaryotic ribosome composition without treating them as interchangeable.
-- Use cell structure to identify where transcription and translation can occur.
-
 === layout: section
 
 # Study Reference: Crystal Formation
 
-## Skip this sequence in the live 23-minute block.
+## Optional material for study after the live lecture.
 
 === layout: big-image
 

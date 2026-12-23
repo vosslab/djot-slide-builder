@@ -80,8 +80,8 @@ Other locally drawn course diagrams are referenced by their current Djot asset p
 5-8 use `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`, `mrna-export.drawn.svg`,
 and `translation-ribosome.drawn.svg`, conceptually based on archived course PDF pages 4-6;
 slide 23 uses `modified-bases.drawn.svg`, whose molecular structures were manually laid out
-from Ferrum structures and checked against the previous archive; slide 25 uses
-`strand-direction-prompt.drawn.svg`, slide 28 uses `phosphodiester-linkage.drawn.svg`, slide 30
+from Ferrum structures and checked against the previous archive; the strand-direction prompt uses
+`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`), slide 28 uses `phosphodiester-linkage.drawn.svg`, slide 30
 uses `base-pairs-attached.drawn.svg`, slide 32 uses `antiparallel-dna-correct.drawn.svg`, and
 slide 34 uses `dna-and-trna.drawn.svg`. The course PDF pages 21 and 24-28 provide chain-direction,
 base-pairing, and antiparallel-strand concept references; page 29 provides the DNA/tRNA
@@ -99,11 +99,20 @@ to this figure.
 ## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
 
 Course redesign (December 23, 2026): 05C opens with the existing 04D course-original
-`../LECT04` phospholipid structure schematic (actual path
+phospholipid structure schematic (original
 `biol301/LECT04/djot/assets/lect04d-lipid/phospholipid-structure-course.drawn.svg`) and the
 unchanged OpenStax nucleotide figure already used in 05C. The image bytes are unchanged;
-the OpenStax credit is visible at the new placement. The diagram is an instructional comparison,
+the local 05C copy `assets/lect05c-nucleic/phospholipid-structure-course.drawn.svg` has SHA-256
+`62b944643b5f5cb97787c2dd08a47dceff0e6506d1e46adeddc70d7348692d56`; its visible credit names
+course artwork. The OpenStax credit is visible at the new placement. The diagram is an instructional comparison,
 not a new composite asset. Existing corrected nucleobase and sugar art remains in place.
+
+December 23 repair: `assets/lect05c-nucleic/strand-direction-connected.drawn.svg` adapts the
+original course `strand-direction-prompt.drawn.svg`, preserving the sugar orientation. It joins
+the two broken backbone connectors to the existing sugar bonds, connects the terminal 3' OH,
+and removes an extraneous dangling stroke at the first phosphate. Normalization reported no
+changes; rsvg renders were inspected. The diagram is a simplified teaching model, not a complete
+structural formula. The original remains available.
 
 This summary deck maps to OpenStax Chapter 3 Sections 3.1 "Synthesis of Biological
 Macromolecules," 3.2 "Carbohydrates," 3.3 "Lipids," 3.4 "Proteins," and 3.5 "Nucleic Acids."

@@ -133,113 +133,6 @@ The table does not locate X. A binding or structural assay comparing X with subs
 
 # What Do Enzymes Do?
 
-=== layout: big-image
-
-@image
-
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
-
-@caption
-
-*Chemical reaction:* A chemical reaction rearranges the constituent atoms of a substance to create different substances.
-
-=== layout: section
-
-# How do we differentiate a chemical reaction from a physical reaction?
-
-=== layout: big-image
-
-@image
-
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
-
-@caption
-
-*Chemical reaction:* Bonds form or break, changing atom connections. A physical change, such as melting, leaves chemical identity unchanged.
-
-=== layout: two-over-one-panels
-
-# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
-
-@top-left
-
-![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
-
-@top-right
-
-![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
-
-@bottom
-
-Does converting one C~4~H~10~ isomer into the other require a reaction?
-
-- A. Yes
-- B. No
-- C. Only on Tuesday
-
-=== layout: two-over-one-panels
-
-# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
-
-@top-left
-
-![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
-
-@top-right
-
-![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
-
-@bottom
-
-- [A. Yes]{color=red} Both have the formula C~4~H~10~.
-- The carbon atoms are connected differently. A bond must break and a new one must form.
-
-=== layout: big-image
-
-@image
-
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
-
-@caption
-
-*Chemical reaction:* Chemical reactions involve forming and breaking bonds, rearranging atoms to create different substances. Isomerizations are chemical reactions.
-
-=== layout: big-image
-
-@image
-
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
-
-@caption
-
-*Chemical reaction:* A reaction breaks and forms bonds to rearrange atoms. What are A + B and C + D called?
-
-=== layout: one-panel
-
-# *Chemistry Definitions*
-
-@body
-
-- [*Reactant*]{underline=true} &#8211; a substance consumed by a chemical reaction
-- [*Product*]{underline=true} &#8211; a substance formed by a chemical reaction
-- Reactants and products can be molecules, ions, or elements.
-
-=== layout: section
-hidden: true
-
-# What is the difference between a reagent and a reactant?
-
-=== layout: one-panel
-hidden: true
-
-# *Chemistry Definitions*
-
-@body
-
-- [Reagent]{underline=true} &#8211; a substance [used to carry out]{color=red} a chemical reaction
-- [Reactant]{underline=true} &#8211; a substance that is [consumed by]{color=red} a chemical reaction
-- A catalyst or solvent can be a reagent without being consumed.
-
 === layout: section
 
 # What do we call a reactant in biochemistry?
@@ -653,10 +546,13 @@ Heat unfolds proteins; recovery varies. Some proteins refold, while cooked egg a
 
 @top-right
 
+*Example enzyme response*
+
 ![Temperature effect on enzyme activity](assets/lect11b-enzymes/temperature-optimum.drawn.svg)
 
 @bottom
 
+- The curve is an illustration, not measurements on this cat.
 - Point coloration involves a tyrosinase variant in melanin production.
 - This variant has less activity in warmer skin than in cooler skin.
 - Test the mechanism with an enzyme assay at different temperatures.
@@ -694,7 +590,7 @@ Return to the opening predictions. Point coloration is a form of partial albinis
 - *Cofactors* are non-protein enzyme helpers
 - Cofactors may be inorganic (such as a metal in ionic form) or organic
   - An organic cofactor is called a *coenzyme*
-  - Coenzymes include vitamins
+  - Many vitamins are precursors of coenzymes
 
 === layout: one-panel
 
@@ -853,72 +749,6 @@ In this four-subunit enzyme, an activator stabilizes the active form; an inhibit
 
 Which ligand stabilizes the active form? Which stabilizes the inactive form?
 
-=== layout: big-image
-
-@image
-
-![A simple enzyme has a hyperbolic rate response, while an allosteric enzyme has a sigmoidal response, plotted against substrate concentration](assets/lect11b-enzymes/allosteric-cooperativity-source-labels.drawn.svg)
-
-@caption
-
-*Allosteric cooperativity:* Substrate binding at one active site can favor conformational changes that increase binding at other subunits.
-
-Use the curves: how does substrate binding change as concentration rises?
-
-=== layout: big-image
-
-@image
-
-![Cooperativity stabilizes the active enzyme form](assets/lect11b-enzymes/cooperative-binding.drawn.svg)
-
-@caption
-
-*Cooperativity:* Substrate binding shifts the enzyme toward its active form, making binding at other subunits more favorable.
-
-=== layout: one-panel
-
-# *Identification of Allosteric Regulators*
-
-@body
-
-- Allosteric regulators are candidates for controlling enzyme activity.
-- Inhibiting proteolytic caspases may help manage inappropriate inflammatory responses.
-
-=== layout: big-image
-
-@image
-
-![An activator and an inhibitor bind at separate regulatory sites and favor different enzyme conformations](assets/lect11b-enzymes/allosteric-regulator-states.drawn.svg)
-
-@caption
-
-Compare the active caspase with the inhibitor-bound form. What changed? The figure is a schematic.
-
-=== layout: big-image
-
-@image
-
-![Schematic caspase-1 states compare procaspase-1, an active-site ligand complex, and an engineered allosteric inhibitor complex](assets/lect11b-enzymes/caspase-states-v2.drawn.svg)
-
-@caption
-
-Compare active caspase 1, inhibitor-bound caspase 1, and the inactive form. Which forms resemble each other? The figure is a schematic.
-
-=== layout: multiple-choice
-
-@question
-
-One enzyme catalyzes two reactions. Which is most likely?
-
-- A) It contains &#945;-helices and &#946;-pleated sheets.
-- B) It is competitively inhibited and allosterically regulated.
-- C) Different allosteric molecules activate and inhibit it.
-- D) It has two active sites, or the reactants are similar in size and shape.
-
-@answer
-
-[Answer\: D]{color=red}
-
 === layout: section
 
 # Feedback Inhibition
@@ -997,6 +827,10 @@ Response reduces the original deviation and returns the condition toward its reg
 
 Dashed red loops mark end-product inhibition of earlier pathway enzymes.
 
+@speaker-notes
+
+Show the next isoleucine figure, then jump to Key Takeaways. The Study Route gathers the chemical-reaction review, cooperativity extensions, and extra summary figures for later.
+
 === layout: big-image
 
 @image
@@ -1010,6 +844,187 @@ The pathway diagram shows how end-product feedback limits further production of 
 @citation
 
 A. Rao, K. Ryan, A. Tag, J. Hawkins, and S. Fletcher, Texas A&M; OpenStax, _Biology 2e_, CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+=== layout: section
+
+# Study Route: Enzyme Extensions
+
+@speaker-notes
+
+These figures and examples support independent review. Continue to Key Takeaways for the live close.
+
+=== layout: big-image
+
+@image
+
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
+
+@caption
+
+*Chemical reaction:* A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+
+=== layout: section
+
+# How do we differentiate a chemical reaction from a physical reaction?
+
+=== layout: big-image
+
+@image
+
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
+
+@caption
+
+*Chemical reaction:* Bonds form or break, changing atom connections. A physical change, such as melting, leaves chemical identity unchanged.
+
+=== layout: two-over-one-panels
+
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
+
+@top-left
+
+![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
+
+@top-right
+
+![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
+
+@bottom
+
+Does converting one C~4~H~10~ isomer into the other require a reaction?
+
+- A. Yes
+- B. No
+- C. Only on Tuesday
+
+=== layout: two-over-one-panels
+
+# *Is this a chemical reaction? It&#8217;s the same chemical formula before and after*
+
+@top-left
+
+![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
+
+@top-right
+
+![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
+
+@bottom
+
+- [A. Yes]{color=red} Both have the formula C~4~H~10~.
+- The carbon atoms are connected differently. A bond must break and a new one must form.
+
+=== layout: big-image
+
+@image
+
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
+
+@caption
+
+*Chemical reaction:* Chemical reactions involve forming and breaking bonds, rearranging atoms to create different substances. Isomerizations are chemical reactions.
+
+=== layout: big-image
+
+@image
+
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
+
+@caption
+
+*Chemical reaction:* A reaction breaks and forms bonds to rearrange atoms. What are A + B and C + D called?
+
+=== layout: one-panel
+
+# *Chemistry Definitions*
+
+@body
+
+- [*Reactant*]{underline=true} &#8211; a substance consumed by a chemical reaction
+- [*Product*]{underline=true} &#8211; a substance formed by a chemical reaction
+- Reactants and products can be molecules, ions, or elements.
+
+=== layout: section
+hidden: true
+
+# What is the difference between a reagent and a reactant?
+
+=== layout: one-panel
+hidden: true
+
+# *Chemistry Definitions*
+
+@body
+
+- [Reagent]{underline=true} &#8211; a substance [used to carry out]{color=red} a chemical reaction
+- [Reactant]{underline=true} &#8211; a substance that is [consumed by]{color=red} a chemical reaction
+- A catalyst or solvent can be a reagent without being consumed.
+
+=== layout: big-image
+
+@image
+
+![A simple enzyme has a hyperbolic rate response, while an allosteric enzyme has a sigmoidal response, plotted against substrate concentration](assets/lect11b-enzymes/allosteric-cooperativity-source-labels.drawn.svg)
+
+@caption
+
+*Allosteric cooperativity:* Substrate binding at one active site can favor conformational changes that increase binding at other subunits.
+
+Use the curves: how does substrate binding change as concentration rises?
+
+=== layout: big-image
+
+@image
+
+![Cooperativity stabilizes the active enzyme form](assets/lect11b-enzymes/cooperative-binding.drawn.svg)
+
+@caption
+
+*Cooperativity:* Substrate binding shifts the enzyme toward its active form, making binding at other subunits more favorable.
+
+=== layout: one-panel
+
+# *Identification of Allosteric Regulators*
+
+@body
+
+- Allosteric regulators are candidates for controlling enzyme activity.
+- Inhibiting proteolytic caspases may help manage inappropriate inflammatory responses.
+
+=== layout: big-image
+
+@image
+
+![An activator and an inhibitor bind at separate regulatory sites and favor different enzyme conformations](assets/lect11b-enzymes/allosteric-regulator-states.drawn.svg)
+
+@caption
+
+Compare the active caspase with the inhibitor-bound form. What changed? The figure is a schematic.
+
+=== layout: big-image
+
+@image
+
+![Schematic caspase-1 states compare procaspase-1, an active-site ligand complex, and an engineered allosteric inhibitor complex](assets/lect11b-enzymes/caspase-states-v2.drawn.svg)
+
+@caption
+
+Compare active caspase 1, inhibitor-bound caspase 1, and the inactive form. Which forms resemble each other? The figure is a schematic.
+
+=== layout: multiple-choice
+
+@question
+
+One enzyme catalyzes two reactions. Which is most likely?
+
+- A) It contains &#945;-helices and &#946;-pleated sheets.
+- B) It is competitively inhibited and allosterically regulated.
+- C) Different allosteric molecules activate and inhibit it.
+- D) It has two active sites, or the reactants are similar in size and shape.
+
+@answer
+
+[Answer\: D]{color=red}
 
 === layout: section
 

@@ -180,20 +180,13 @@ The former photo was illustrative: it did not document either study and showed a
 
 Ask which comparison students are describing before they call the studies contradictory. Cotton yield and seller profit are different outcomes. Treat the grower estimate as an estimate from the sampled analysis, and the aggregate study as a different level of evidence.
 
-=== layout: one-plus-two-panels
+=== layout: one-panel
 
 # Selective Breeding in Poultry
 
-@left
+@body
 
-- *Turkeys (top):* Selection for larger breasts changed body shape. Natural mating can be difficult, but it remains possible.
-- *Broiler chickens (bottom):* The lines ate the same type of diet in the 2014 study. How many times as heavy was the 2005 line as the 1957 line at 56 days?
-
-@top-right
-
-![Original turkey silhouettes compare selected body size across 1929, 1960, and 2007.](assets/lect20b-gmo/crop20c-46.svg)
-
-@bottom-right
+Three broiler lines ate the same type of diet. How many times as heavy was the 2005 line as the 1957 line at 56 days?
 
 {table-style=comparison}
 | Breeding line | Mean mass at 56 days (both sexes) |
@@ -203,10 +196,12 @@ Ask which comparison students are describing before they call the studies contra
 | 2005 | 4,202 g |
 
 @citation
-Turkey diagram: ChatGPT (OpenAI), CC BY 4.0. Broiler data: Zuidhof et al., Poultry Science 93 (2014), doi:10.3382/ps.2014-04291.
+
+[Zuidhof et al. (2014)](https://doi.org/10.3382/ps.2014-04291). Mean values: [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html).
+
 @speaker-notes
 
-Keep the turkey silhouettes and broiler data distinct. Turkey body shape is illustrative. Give students a minute for a ratio estimate. The 1957 and 1978 lines were maintained without further selection; the 2005 line was commercial. The years label the lines, not the year each measurement was made.
+Give one minute for a ratio estimate. The 1957 and 1978 lines were maintained without further selection; the 2005 line was commercial. The years label the lines rather than the collection dates. All three were compared contemporaneously. Ask what the common age and diet help us compare.
 
 === layout: one-panel
 
@@ -246,16 +241,15 @@ Accept a four- to fivefold mental estimate. Ask whether the three lines identify
 {table-style=standard}
 | Example | What you know |
 | --- | --- |
-| Ruby Red grapefruit | One branch of an existing tree began making fruit with redder flesh. |
-| Broiler line | Breeders chose which birds reproduced over generations. |
-| Human insulin sold as medicine | The manufacturer reports using microbes carrying a human insulin gene. |
+| Ruby Red grapefruit | One branch began making redder fruit. |
+| Broiler line | Breeders chose which birds reproduced. |
+| Human insulin medicine | Microbes carrying a human insulin gene make it. |
 
-- Match each to spontaneous variation, selective breeding, or genetic engineering.
-- Which example involves a product made by a genetically engineered organism?
+- Identify each origin: spontaneous variation, selective breeding, or genetic engineering. Which is a product of an engineered organism?
 
 @citation
 
-Ruby Red history: UC Riverside Citrus Variety Collection. https://webarchive.ucr.edu/citrusvariety.ucr.edu/crc2850.html
+Ruby Red history: [UC Riverside Citrus Variety Collection](https://webarchive.ucr.edu/citrusvariety.ucr.edu/crc2850.html).
 
 @speaker-notes
 
@@ -290,15 +284,17 @@ The flesh is visibly pink. The cultivar and the history of the pictured fruit ar
 
 [Evan-Amos](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/); resized.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Microbes Make Human Insulin
 
-@body
+@left
 
 Human insulin is a protein product. Microbes produce it by expressing the human insulin gene.
 
 ![A schematic fermentation vessel sits beside an illustrated bacterium.](assets/lect20b-gmo/crop20a-insulin-production.svg)
+
+@right
 
 ![Human insulin structure from PDB 3I40, chains A and B; rendered from coordinates.](assets/lect20b-gmo/fold20b-15-human-insulin.webp)
 
@@ -419,14 +415,13 @@ Solicit a reasoned decision first. Agreement can also be defensible when student
 | U.S. agency | Example of its role |
 | --- | --- |
 | FDA | Food and feed safety |
-| EPA | Safety of pesticides, including certain substances expressed by crops to protect against pests |
+| EPA | Pesticide safety, including some pest-protection substances made by crops |
 | USDA APHIS | Plant health oversight |
 | USDA AMS | Bioengineered food disclosure |
 
 @citation
 
-FDA, How GMOs Are Regulated in the United States. https://www.fda.gov/food/agricultural-biotechnology/how-gmos-are-regulated-united-states
-USDA, National Bioengineered Food Disclosure Standard. https://www.ams.usda.gov/rules-regulations/be
+[FDA overview of U.S. oversight](https://www.fda.gov/food/agricultural-biotechnology/how-gmos-are-regulated-united-states). [USDA food disclosure standard](https://www.ams.usda.gov/rules-regulations/be).
 
 @speaker-notes
 
@@ -545,6 +540,20 @@ Source: FAO/IAEA Mutant Variety Database, https://nucleus.iaea.org/Pages/mvd.asp
 @citation
 
 Original course illustration (2026).
+
+=== layout: big-image
+
+@image
+
+![Original turkey silhouettes compare selected body size across 1929, 1960, and 2007.](assets/lect20b-gmo/crop20c-46.svg)
+
+@caption
+
+Turkey silhouettes illustrate how selection for larger breasts changed body shape.
+
+@citation
+
+Turkey diagram: ChatGPT (OpenAI), CC BY 4.0.
 
 === layout: reference
 

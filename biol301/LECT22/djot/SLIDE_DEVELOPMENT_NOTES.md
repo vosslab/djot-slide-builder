@@ -25,7 +25,7 @@ Slide numbers follow the current Djot files. Entries group artwork that shares o
 
 | Deck / source slide | Active artwork, source, and license | Changes and shared use |
 | --- | --- | --- |
-| 22B 4, 9 | PDB 1FKA, Schluenzen et al. (2000), and PDB 1FFK, Ban et al. (2000); [RCSB 1FKA](https://www.rcsb.org/structure/1FKA), [RCSB 1FFK](https://www.rcsb.org/structure/1FFK). Deposited coordinate data are CC0 1.0. | Local renders use Goodsell Oxillustrate. The software's license does not establish figure terms; verify the render's authorship and rights separately. |
+| 22B 4, 9 | PDB 1FKA, Schluenzen et al. (2000), and PDB 1FFK, Ban et al. (2000); [RCSB 1FKA](https://www.rcsb.org/structure/1FKA), [RCSB 1FFK](https://www.rcsb.org/structure/1FFK). Deposited coordinate data are CC0 1.0. | Local course renders use Goodsell Oxillustrate. The individual operator and full edit history are unknown; the software license does not establish figure terms. |
 | 22B 6 | Original BIOL 301 coordinate projections of the 70S structure PDB 4V42, Yusupov et al. (2001), [RCSB](https://www.rcsb.org/structure/4V42); coordinates CC0 1.0. | Simulated X-ray-coordinate views are labeled as such, not electron micrographs. The 1960 historical claim is cited to Huxley and Zubay; Moore (2007) provides historical context. |
 | 22B 7 | Existing BIOL 301 schematic of approximate 50S and 30S plaster-model shapes; historical context: Moore (2007), [review](https://doi.org/10.1128/ecosalplus.2.5.1). | The mid-1970s date replaces the unsupported 1972 date. The schematic is not a photograph or a measured atomic structure. |
 | 22B 8 | Original BIOL 301 conceptual 30S outline; published pair-distance values from Engelman, Moore, and Schoenborn (1975), with later location-mapping context from Langer, Engelman, and Moore (1978). | Generic diagram markers do not identify the proteins in the cited measurements. Published center-to-center values are kept separate from the not-to-scale schematic. |
@@ -40,7 +40,7 @@ Slide numbers follow the current Djot files. Entries group artwork that shares o
 | 22B 53 | John Kendrew with myoglobin model: MRC Laboratory of Molecular Biology, photographer and capture date not stated; [Commons record](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5. | Used as the source photograph; no image edit recorded. Commons upload date is not the capture date. |
 | 22B 54-55 | Goodsell / RCSB PDB 101, [myoglobin](https://pdb101.rcsb.org/motm/001), coordinates [PDB 1MBN](https://www.rcsb.org/structure/1MBN) and [PDB 1PMB](https://www.rcsb.org/structure/1PMB); [hemoglobin](https://pdb101.rcsb.org/motm/41), coordinates [PDB 2DHB](https://www.rcsb.org/structure/2DHB). Goodsell illustrations CC BY 4.0. | Myoglobin JPEG converted to WebP without crop. Hemoglobin GIF first frame converted to WebP; source GIF retained. The Goodsell artwork is CC BY 4.0; PDB coordinates are CC0 1.0. These are later coordinate-based models, not Kendrew's original physical model. |
 | 22B 56-60 | Original course diagrams based on Kendrew et al. (1960), [DOI](https://doi.org/10.1038/185422a0); slide 56 also follows the [1968 Richards box public-domain photo record](https://commons.wikimedia.org/wiki/File:Original_Richards_box_photo.jpg). | Independently drawn diagrams, not reproductions of the historical data plates. The Richards box photo download returned HTTP 429; no photo is placed. |
-| 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81454-3), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
+| 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81455-5), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
 | 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 A model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
 | 22B 78-82, 86, 88, 91, 93 | Original BIOL 301 schematics; slides 78-82 preserve the five-part course learning sequence. Slide 90 is an editable table, not artwork. | Course diagrams are schematic and not-to-scale where the notes say so. No external figure is copied. |
 | 22C image placements 5, 7-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 48-52, 54, 58-59 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is background text only. | No OpenStax figure is used; no external image license applies to these diagrams. Repeated source art remains grouped by placement in the Djot map. |
@@ -75,8 +75,7 @@ units across crystal cells. Their geometry is conceptual, not protein structure 
 interface and crystal-contact marks do not establish natural oligomerization.
 
 For slides 4 and 9, and later coordinate-based PDB placements, the RCSB deposited coordinates are
-CC0 1.0. Cite the structure entry and preserve the Goodsell Oxillustrate rendering credit. Software
-terms do not establish the render's license. Slides 66-69 and 77, 83-84 use the entries and render
+CC0 1.0. Cite the structure entry and identify Goodsell Oxillustrate as the rendering software. These are course renderings; software terms do not establish their license. Slides 66-69 and 77, 83-84 use the entries and render
 details recorded in the artwork table; verify authorship and figure terms separately.
 
 Section 15.5, "Ribosomes and Protein Synthesis," supports the small subunit's mRNA-binding role,
@@ -226,3 +225,37 @@ Standalone student prompts and worked feedback are in [UNIT_3_STUDENT.md](../../
 and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). Use the student file for the prompt and the
 key for the supported answer, likely error, and feedback; neither file replaces the in-class
 slides or speaker notes.
+
+### Reproduce the ribosome-history artwork
+
+The recipes are optional, independent of the normal slide build. From the repository root, place
+these source files in an input directory using the filenames below. The first four are PDB 1FFK
+(coordinates, validation coefficients, and structure factors) and 7K00 (coordinates); the last two
+are the source articles for the unchanged EM figure extractions. Compare downloaded files against
+`artwork_recipes/ribosome_history/input-sha256.txt` from within that input directory. Archive files
+can change; a mismatch requires review before claiming the recorded output was reproduced.
+
+| Input filename | Stable source |
+| --- | --- |
+| `1ffk.cif.gz` | [PDB 1FFK coordinates](https://files.rcsb.org/download/1FFK.cif.gz) |
+| `1ffk-2fofc.cif.gz` | [1FFK validation map coefficients](https://files.rcsb.org/pub/pdb/validation_reports/ff/1ffk/1ffk_validation_2fo-fc_map_coef.cif.gz) |
+| `1ffk-sf.cif.gz` | [1FFK structure factors](https://files.rcsb.org/download/1FFK-sf.cif.gz) |
+| `7k00.cif.gz` | [PDB 7K00 coordinates](https://files.rcsb.org/download/7K00.cif.gz) |
+| `rat-s3.pdf` | [Haga et al., PMC2108390 article PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC2108390.1/PMC2108390.1.pdf) |
+| `paramecium-s3.pdf` | [Tait and Knowles, PMC2109905 article PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC2109905.1/PMC2109905.1.pdf) |
+
+Install Gemmi 0.7.5, NumPy, SciPy and Pillow in an optional environment. With files in
+`_temp/ribosome-input` and a writable `_temp/ribosome-output`, run:
+
+```bash
+recipe=biol301/LECT22/djot/artwork_recipes/ribosome_history
+source source_me.sh && python3 -B "$recipe/render_maps.py" _temp/ribosome-input _temp/ribosome-output
+source source_me.sh && python3 -B "$recipe/render_model.py" _temp/ribosome-input _temp/ribosome-output
+source source_me.sh && python3 -B "$recipe/render_diffraction.py" _temp/ribosome-input _temp/ribosome-output
+source source_me.sh && python3 -B "$recipe/make_figure.py" _temp/ribosome-output _temp/ribosome-output
+```
+
+Each script takes `input_dir output_dir`. `make_figure.py` reads the diffraction script's
+`22b-1ffk-measured-reflections.webp` from its input directory and writes the combined SVG. The
+article images are extracted separately; the method and page numbers are recorded in the artwork
+integration notes above and `_temp/recording/ribohistory/report.md`.

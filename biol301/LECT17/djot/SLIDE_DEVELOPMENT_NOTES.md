@@ -91,10 +91,10 @@ Those criteria differ, so students may compare the reported values without infer
   CC BY-SA 4.0. Scaled on slide, no additional edits. [Schartl et al. (2024)](https://www.nature.com/articles/s41586-024-07830-1)
   estimate 91 Gbp and identify repeat-rich intervening regions and introns as drivers of the
   unusually large genome. The photo identifies the species and does not measure genome size.
-- `species-myrmecia-pilosula.jpg`, *One Ant, One Chromosome Set*. Thouny, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jack_jumper_in_anthill_1.JPG),
-  CC BY-SA 3.0. Scaled on slide, no additional edits. The photo illustrates the species complex.
-  The low chromosome count from [Crosland and Crozier (1986)](https://pubmed.ncbi.nlm.nih.gov/17839565/)
+- *One Ant, One Chromosome Set*. The low chromosome count from [Crosland and Crozier (1986)](https://pubmed.ncbi.nlm.nih.gov/17839565/)
   is now assigned to _M. croslandi_ in [Taylor's species description](https://zenodo.org/record/24844/files/2836.pdf).
+  The former photo depicts a relative in the species complex. It remains a source asset and the
+  new slide omits it to keep the exact species unambiguous.
 
 The named study slides retain the 1995 bacterial-genome and 1990–2003 Human Genome Project
 milestones and distinguish approximate human identity estimates (single-base agreement versus

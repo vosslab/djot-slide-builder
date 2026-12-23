@@ -2,13 +2,75 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## April 20, 2027 teaching sequence
+
+Use one fictional colon epithelial lineage throughout. 22E starts its record with division and
+apoptosis counts and a separate test of the damage-triggered stop response. On April 20, 23B
+retrieves what that evidence supports, 23C follows the lineage from a crossed boundary to
+established liver growth, 23D classifies it by origin, and 23E compares final counts from tumor
+and healthy cells with matched untreated groups. These invented observations are classroom data.
+The actual T-cell and tissue micrographs and the historical population datasets are identified
+separately. Teach through Key Takeaways. The same decks then provide the named Study Pages.
+
+- **23B, 9 minutes.** Two-Minute Definition Check and its feedback distinguish increased net
+  growth from a finding of malignant invasion. One Lineage, Three New Clues retains the short
+  45/45/30-second interpretation cycle for metabolism, immune evasion, and plasticity. Growth
+  Control study pages show Ras signaling, the damage response, and telomere maintenance.
+- **23C, 12 minutes.** Read the Route preserves C → A → B, with 60 seconds to order and justify
+  and 60 seconds to compare or revise individually. Angiogenesis and clonal variation remain
+  distinct from successful establishment of distant growth. Read the scale question before
+  advancing to the feedback. The final live visual separates immune recognition and inhibition.
+- **23D, 9 minutes.** Preserve the seven classification clues and the 2/2/1-minute exercise.
+  The 2021 historical incidence table is the separate rate/count transfer. Its denominator,
+  populations, and time windows remain visible. The study pages retain the corresponding
+  mortality and stage comparisons, inherited or environmental evidence, Rous's chicken sarcoma
+  observation, breast histology, HPV, HeLa, and the Henrietta Lacks discussion.
+- **23E, 15 minutes.** The new matched-count example shows 70 and 20 fewer cells, with no
+  observed change in matched untreated groups. Those totals cannot distinguish lower division
+  from greater loss. Distinguish local from systemic reach and recognition from immune
+  inhibition. Preserve the 30/30/30-second recognition exercise and the full five-minute
+  dividing/non-dividing transfer using the original 8/10 vs 1/10 infected and 6/10 vs 0/10 lysed.
+  The independent pages summarize treatment mechanisms, earlier detection, and reproducibility.
+
+## Current artwork changes and rights
+
+- **23C, How Wide Is This T Cell?** Chen et al., *A magneto-activated nanoscale cytometry
+  platform for molecular profiling of small extracellular vesicles*, *Nature Communications*
+  14, 5576 (2023), [article and Figure 6a](https://doi.org/10.1038/s41467-023-41285-8),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source is the upper-left
+  **T cell only** scanning electron micrograph in the [publisher's full Figure 6 PNG](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-023-41285-8/MediaObjects/41467_2023_41285_Fig6_HTML.png).
+  `chen-fig6a-t-cell-only.image.svg` displays native source pixels from the 327 × 289 window
+  with top-left coordinate (174, 60) in the 2003 × 2385 source. The display contains the whole
+  CD8+ cell and original white 1 µm bar, with no recoloring or retouching. The article's caption
+  supplies the scale. The approximate horizontal width and bar length are 260 and 43 source
+  pixels, giving about 6 µm in this SEM projection. Keep that answer on the next slide. The old
+  OpenStax SEM stays in the source assets. Independent NCI original and scale calibration were
+  unresolved for that image, and the active deck uses the verified licensed Chen panel.
+- **23E, Which Tissues Can a Drug Reach?** `care23-systemic-chemotherapy-circulation.drawn.svg`
+  adapts the preexisting BIOL 301 course SVG created with Codex during the public lecture refresh.
+  Move the four blue connections behind the opaque center node and darken its secondary label.
+  The original source SVG is preserved. The normalized viewport preserves the four same tissue
+  labels and relationships. The [NCI chemotherapy page](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
+  supports the concept. The figure is course artwork.
+- **23B, Why Telomeres Matter, and 22E and 18D reuse.** The unchanged photo is by Hesed
+  Padilla-Nash and Thomas Ried, NCI, [gallery item 2626](https://www.nigms.nih.gov/image-gallery/2626).
+  The [NIGMS gallery](https://www.nigms.nih.gov/image-gallery) assigns [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+  The companion mechanism diagram is original BIOL 301 artwork. OpenStax 14.5 provides concept
+  context.
+
+## Historical refresh records
+
+The remaining credit and development records refer to pre-redesign slide numbers. They preserve
+the production and rights history of both retained artwork and figures that are now out of the
+teaching sequence. The active source placements and teaching decisions are described above.
+
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
 (2018), CC BY-NC-SA 4.0. The cited passages support cancer cell-cycle and gene-regulation
 context, not every classification, spread, treatment, or figure claim below. The OpenStax license applies only to the material identified with it; it does not grant rights to other artwork.
 
-## Active artwork credit inventory
+## Historical artwork credit inventory
 
-Slide numbers below follow the current Djot slide order. Concept and data sources are listed separately from artwork sources. Course diagrams with no documented individual creator or license are identified as original course artwork without an invented byline or license grant.
+Slide numbers below follow the earlier Djot slide order. Concept and data sources are listed separately from artwork sources. Course diagrams with no documented individual creator or license are identified as original course artwork.
 
 - **23B:** Original BIOL 301 course diagrams are on slides 8, 12, 18, 20, 23, 25, and 26 (second placement); slides 18, 20, and 23 reuse course drawings recorded in the refresh notes. Slide 8's six-capability diagram summarizes the original 2000 framework of Hanahan and Weinberg; the article is its concept source, not copied artwork. Slide 26's telomere micrograph is by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/); it is used unaltered for noncommercial teaching. The telomerase mechanism diagram on slide 26 is original course artwork; OpenStax §14.5 is concept context under CC BY-NC-SA 4.0 (NonCommercial), not its artwork source.
 - **23C:** Original course diagrams: slides 5-7, 9-16, 18-22, and 25-26. Slide 8 uses OpenStax, *Biology 2e*, §42.2, Figure 42.9, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (NonCommercial); the printed source credit names NCI and scale-bar data from Matt Russell. Slide 17 uses Mikael Haggstrom's invasive squamous-cell carcinoma micrograph, [direct source page](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), CC0 1.0; it is copied unchanged. The cited NCI pages on cancer, checkpoint inhibitors, and angiogenesis support concepts, not diagram artwork.

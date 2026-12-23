@@ -152,3 +152,30 @@ Pearson table on slide 59 is retyped and attributed to the cited source; its pix
 The capping and 3' end-processing slides distinguish early 5' capping from later, overlapping splicing and 3' end processing; cleavage, poly(A) addition, and transcription termination are separate events. This timing reflects evidence that splicing can occur co-transcriptionally and that cleavage/polyadenylation and splicing are coupled in multiple orders, rather than a universal sequence in which all capping and tailing precede splicing: [PMC2241648](https://pmc.ncbi.nlm.nih.gov/articles/PMC2241648/), [PMC7614299](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614299/).
 
 The historical human gene-count graph retains its original image and shows changing estimates over time, not genes disappearing. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. The #50 alternative-splicing example replaces a diagram that said introns are always discarded with OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplements the lecture's core OpenStax section 15.4 mapping.
+
+
+## April 8 course-design pass
+
+Slide numbers above refer to the art-integration source order. Find live items by heading.
+
+- **20B, Commit to a Conclusion** brings the previous two fictional studies together in a native
+  comparator table. The historical Grullon plot follows, retaining both scales, date scope,
+  approximate redraw, and citation. **Selective Breeding in Poultry** gives the broiler table
+  a full slide with mixed-sex means, one age and a common contemporary diet. The numerical source
+  remains [Zuidhof et al. (2014)](https://doi.org/10.3382/ps.2014-04291) with the exact 56-day means
+  independently stated by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html).
+  The earlier broiler photo remains inactive. The distinct illustrative turkey graphic retains its
+  ChatGPT (OpenAI), CC BY 4.0 credit in Study Reference. The original selection schematic remains
+  on **Mutational Breeding**. Unverified database counts remain inactive. The Pennsylvania photo
+  retains its Rivadavia.vila and CC0 attribution on one study slide where the task is to say what
+  a field photo can establish. The duplicate future-technology placement was retired.
+- **20C, One Gene, Two Junction Patterns** uses an editable table derived from the reported tissue
+  forms of *CALCA*, with the comparison and source printed. The thyroid message includes 1–2–3–4 and
+  the neural message includes 1–2–3–5–6. Splicing and 3-prime-end choice both differ. See the
+  introduction and Figure 1 in [Zhou, Baraniak, and Lou (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
+  The earlier course schematic gives a four-exon precursor and fewer retained blocks for these
+  named products. Its bytes remain archived. The cited native table replaces its active use.
+  The Neil R. Voss credit remains visible on every reused affected course schematic. Both actual
+  OpenStax figures retain their visible terms and access sentence. The Yi micrograph interpretation
+  and its cropped source photo remain separately credited in Study Reference; the 1X8W
+  structure-data credit also remains. No image bytes or rights classifications changed.

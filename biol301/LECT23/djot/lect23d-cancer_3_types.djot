@@ -51,7 +51,7 @@ Pause before advancing. A student might choose 'liver' because the growth is the
 | Carcinoma | Epithelial cells: linings and glands |
 | Sarcoma | Connective or supporting tissue: bone and muscle |
 | Leukemia | Blood-forming tissue |
-| Lymphoma | Lymphocytes or lymphatic tissue |
+| Lymphoma | Lymphocytes, often in lymphatic tissue |
 
 A cancer's *site* tells where it is found; its *cell or tissue of origin* identifies its class.
 
@@ -88,15 +88,15 @@ Which words identify cell or tissue origin? Which only name a place?
 
 @body
 
-{table-style=standard}
-| Clue | Class | Tissue evidence |
-| --- | --- | --- |
-| A, E, F | *Carcinoma* | Duct and bronchial linings are epithelium; colon glands are epithelial (adenocarcinoma). |
-| B, G | *Sarcoma* | Bone-forming tumor (osteosarcoma); fibrous connective tissue. |
-| C | *Leukemia* | Blood-forming cells in marrow. |
-| D | *Lymphoma* | B lymphocytes growing in lymphatic tissue. |
+- A, E, F: *Carcinoma* (duct, colon gland, or bronchial epithelium).
+- B, G: *Sarcoma* (bone-forming or fibrous connective tissue).
+- C: *Leukemia* (blood-forming cells).
+- D: *Lymphoma* (B lymphocytes).
+- *Case note 3:* The liver growth is a metastatic carcinoma from colon epithelium.
 
-Keep one line in your case notes: *3. Our liver growth is a metastatic carcinoma from colon epithelium.*
+@speaker-notes
+
+Have students add the last line to their case notes after checking the seven answers.
 
 === layout: one-panel
 
@@ -111,11 +111,9 @@ Keep one line in your case notes: *3. Our liver growth is a metastatic carcinoma
 | Lung and bronchus | Both sexes | 58.4 | 235,760 |
 | Prostate | Male | 104.6 | 248,530 |
 
-U.S. rate per 100,000 people in the stated sex group, 2013-2017. Projected U.S. invasive cases in 2021, rounded to the nearest 10.
+U.S. rates per 100,000, 2013-2017. Projected invasive cases, 2021.
 
-Circle three things before comparing: the groups, the period, and the rate denominator.
-
-Check: 126.0 per 100,000 applies to the female group in 2013-2017. The projected 2021 cases use a different period and depend on population size and age structure.
+Mark the groups, years, and rate denominator.
 
 @citation
 
@@ -123,7 +121,21 @@ Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-
 
 @speaker-notes
 
-The article appeared in the January 2021 print issue. Compare the denominators before interpreting the values: a rate describes events relative to the stated sex-group population, while the projected count depends on the number and age distribution of people in that population. The female breast and male prostate rates are sex-specific; the lung and bronchus rate covers both sexes. The age-adjusted historical rates and projected 2021 counts have different time references, and their values are not interchangeable.
+Have students mark their choices on paper or in writing. The female breast and male prostate rates use their stated sex groups, and the lung and bronchus rate uses both sexes. Projected U.S. invasive cases for 2021 are rounded to the nearest 10. Population size and age structure affect these counts.
+
+=== layout: one-panel
+
+# Feedback: Compare the Denominators
+
+@body
+
+- The female breast rate is 126.0 per 100,000 females in 2013-2017. The lung and bronchus rate uses both sexes.
+- The table's counts project cases for 2021. They depend on population size and age structure.
+- Which measure would you use to estimate the total number of diagnoses across the country?
+
+@speaker-notes
+
+Projected counts answer the question about total diagnoses. Verify students have not read the years, population groups, or units as interchangeable.
 
 === layout: bookend
 
@@ -244,7 +256,7 @@ Relate exposures to the mutation unit and inherited variation to time: germline 
 
 === layout: two-panels
 
-# A Family Pattern of Risk
+# Inherited Variants in Sampled Cases
 
 @left
 
@@ -263,7 +275,7 @@ Lu et al., _Nature Communications_ 6, 10086 (2015), Fig. 1c: [Lu et al. (2015), 
 
 @speaker-notes
 
-Each bar is the percentage of sampled cases within that cancer group that carried at least one rare inherited protein-truncating variant among 114 cancer susceptibility genes. These results describe the studied cases; they are not individual cancer risks, population incidence, or proof that a detected variant caused a person's cancer. Worked comparison: ovarian cancer has the highest displayed value (19%); glioblastoma and AML share the lowest (4% each). The lung squamous cell carcinoma group is 8%; the lung adenocarcinoma group is 7%. The NCI's 5-10% estimate on the previous slide concerns cancers attributed to inherited genetic changes, a different quantity and question.
+Each bar is the share of that sampled cancer group with at least one qualifying inherited variant. Ovarian cancer has the highest displayed value (19%). Glioblastoma and acute myeloid leukemia share the lowest (4% each). These data describe sampled cases. Estimating risk would require data on the wider population, including people without cancer.
 
 === layout: one-panel
 
@@ -286,6 +298,24 @@ A mutagen can cause mutations; a carcinogen can contribute to cancer. A mutation
 
 [NCI: Benzene](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/benzene); [NCI: Aflatoxins](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/aflatoxins); [NCI: Acrylamide](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/acrylamide-fact-sheet).
 
+=== layout: big-image
+
+@image
+
+![Per-capita cigarette consumption peaks before the historical male age-adjusted lung-cancer death rate](assets/lect23d-cancer_3_types/site23-tobacco-history.svg)
+
+@caption
+
+Compare when the two measures peaked. What can we say when the units differ?
+
+@citation
+
+ACS, _Cancer Facts & Figures 2014_; historical points digitized approximately.
+
+@speaker-notes
+
+Compare timing. The series have different units and age-adjustment applies to rates, not consumption. The historical plot does not give an individual's outcome or establish a causal relationship on its own.
+
 === layout: one-panel
 
 # What Did Rous Learn From Chickens?
@@ -306,7 +336,7 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @left
 
-![Colorized electron micrograph shows HPV virus particles purified from cell culture.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-hpv-micrograph.jpg)
+![Colorized electron micrograph shows human papillomavirus particles.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-hpv-micrograph.jpg)
 
 @right
 
@@ -317,7 +347,45 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @citation
 
-NIAID, colorized HPV electron micrograph, CC BY 2.0; unchanged.
+[NIAID, colorized HPV electron micrograph](https://www.flickr.com/photos/niaid/53567688323/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), unchanged.
+
+=== layout: two-panels
+
+# Compare Tissue Organization
+
+@left
+
+![Normal breast tissue, H&E stained, with ducts and lobules visible](assets/lect23d-cancer_3_types/site23-breast-normal.jpg)
+
+![Basal-like breast cancer tissue, H&E stained](assets/lect23d-cancer_3_types/site23-breast-cancer.jpg)
+
+@right
+
+- Top: breast tissue with ducts and lobules. Bottom: basal-like breast cancer.
+- Find a boundary around an organized cluster of cells in the top image. How does the pattern change in the bottom image?
+- These views come from different specimens. A time series would answer how one lineage changed.
+
+@citation
+
+[Top: Haggstrom and de Bel et al., CC BY 4.0](https://commons.wikimedia.org/wiki/File:Normal_breast_histology.png). [Bottom: Haggstrom, CC0](https://commons.wikimedia.org/wiki/File:Histopathology_of_basal-like_breast_cancer.jpg). Both resized.
+
+=== layout: two-panels
+
+# A Cell Line Outlived Its Donor
+
+@left
+
+- In 1951, cells from Henrietta Lacks' cervical cancer became the HeLa cell line.
+- The cells could keep dividing over many generations and became widely used in research.
+- Parts labeled with fluorescence are DNA (cyan), microtubules (green), and the Golgi (orange).
+
+@right
+
+![Fluorescence image of cultured HeLa cells with DNA in cyan, microtubules in green, and the Golgi in orange](assets/lect23d-cancer_3_types/ethics23-hela-micrograph.jpg)
+
+@citation
+
+[NIH, HeLa-I](https://commons.wikimedia.org/wiki/File:HeLa-I.jpg), public domain in the U.S.
 
 === layout: two-panels
 

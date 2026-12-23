@@ -106,7 +106,18 @@
   CC BY-NC 4.0; Fernan Federici, _Arabidopsis_, [Wellcome source](https://wellcomecollection.org/works/gwmfux6b),
   CC BY 4.0; and Poiriera et al., _Chlamydomonas priscuii_,
   [paper](https://doi.org/10.1080/15592324.2023.2184588), CC BY 4.0. Existing source images are
-  composed without changing their pixels; the yeast source ruler, labels, and 10 um bar are retained.
+  composed without changing their pixels. The yeast panel retains its numbered source ruler.
+  The Chlamydomonas panel retains its original 10 um bar. The yeast question measures the round,
+  dark-rimmed cell just below the long tick for 6, slightly to its right. The visible width is
+  about six small spaces. Thumbnails and the slide composite preserve the ruler-to-cell ratio.
+  The photographer's source identifies 11 um between numbered ticks. There are ten small
+  spaces per interval, so 0.6 x 11 um gives roughly 7 um. The cell edge supports an estimate.
+  Both counts are supplied as native text. Adjacent feedback follows the 45 s individual
+  estimate and 30 s comparison or self-check.
+
+- The 06D endosymbiosis prediction now precedes the explanation and diagram. Students use the
+  broader occurrence of mitochondria and the narrower occurrence of chloroplasts to propose an
+  order; the explanation and diagram provide feedback. Update the guide's route accordingly.
 - Course-created schematics by source slide: 19 `confocal-result-model.drawn.svg`; 20
   `confocal-pinhole.drawn.svg`; 21 `superresolution-model.drawn.svg` and
   `superresolution-system.drawn.svg`; 22 `toy-microscope.drawn.svg`; 25

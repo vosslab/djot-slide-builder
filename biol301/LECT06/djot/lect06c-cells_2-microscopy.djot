@@ -94,11 +94,11 @@ Invite a revision based on the actual spacing and record conditions. The listed 
 
 @image
 
-![Calibrated microscopy examples: yeast with numbered 11 micrometre ruler intervals, animal rat neurons, Arabidopsis leaf cells, and Chlamydomonas](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
+![Calibrated yeast, rat neurons, Arabidopsis leaf cells, and Chlamydomonas. In the yeast panel, a dark-rimmed cell below tick 6 is about six small ruler spaces wide.](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
 
 @caption
 
-*Measure a yeast cell.* At this rendition, one cell is about 72 pixels wide; an 11 &micro;m ruler interval spans 178 pixels. Estimate its width. Write the ratio for 45 seconds; compare or self-check for 30 seconds.
+*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m and write your ruler reasoning (45 s). Compare or self-check (30 s).
 
 @citation
 
@@ -106,7 +106,9 @@ Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4
 
 @speaker-notes
 
-Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; the source says 0.038 &micro;m per full-resolution pixel and numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The yeast, animal, and plant examples have different fields of view, so compare cell roles and evidence, not apparent image sizes. The yeast cell near the upper-left quadrant of the yeast micrograph is about 72 pixels wide at the 1280-pixel rendition; the numbered ruler interval is about 178 pixels and represents 11 &micro;m. 72/178 &times; 11 gives about 4.5 &micro;m. The original source calibration is 0.038 &micro;m per pixel at 2222-pixel width. The original micrographs are unchanged; only a comparison layout was composed.
+In the left panel, point below the lower end of the long tick labeled 6, slightly to its right. Use the widest horizontal part of that round, dark-rimmed cell. Read the two ruler counts aloud and take an estimate before advancing. The panels have different fields of view, so use each panel's calibration when comparing sizes.
+
+Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The comparison layout preserves the source micrographs.
 
 === layout: one-panel
 
@@ -114,13 +116,13 @@ Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikime
 
 @body
 
-72 / 178 x 11 &micro;m = about 4.5 &micro;m across.
+*Roughly 7 &micro;m across.* The cell spans about 6 of 10 spaces, or 0.6 of a numbered interval. 0.6 &times; 11 &micro;m is about 6.6 &micro;m.
 
 The ruler measures width in this image. It does not establish whether two closer features could be resolved, and a single still does not show motion.
 
 @speaker-notes
 
-The supplied pixel widths refer to the same rendition, so their ratio is preserved by uniform display enlargement. The source identifies this as a live yeast light micrograph; a time series would be needed to observe movement.
+Ask students to revise their estimate using the ruler. One small space is about 1.1 &micro;m, so six spaces give roughly 7 &micro;m. An estimate of 0.7 &micro;m is smaller than one small space. An estimate of 70 &micro;m spans more than six numbered intervals. The cell rim is fuzzy, so report an approximate width.
 
 === layout: section
 

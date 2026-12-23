@@ -120,7 +120,7 @@ Let someone give the rice comparison first if it comes up. A yeast-versus-plant 
 
 @citation
 
-Study: [Schartl et al. (2024), _Nature_](https://www.nature.com/articles/s41586-024-07830-1). Photo: [JSutton93, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_American_lungfish_(Lepidosiren_paradoxa).jpg), CC BY-SA 4.0 (scaled for the slide).
+Study: [Schartl et al. (2024), _Nature_](https://www.nature.com/articles/s41586-024-07830-1). Photo: [JSutton93, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_American_lungfish_%28Lepidosiren_paradoxa%29.jpg), CC BY-SA 4.0 (scaled for the slide).
 
 @speaker-notes
 
@@ -259,12 +259,10 @@ Hear one pair and both measures. Hold the second question for Griffith. Point st
 
 @body
 
-| Organism | Reference assembly | Annotation snapshot |
-| --- | --- | --- |
-| Budding yeast (*S. cerevisiae*) | S288C, R64-1-1, GCA_000146045.2 | [Ensembl Fungi release 63 (2026)](https://jun2026-fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Annotation) |
-| Japonica rice (*O. sativa*) | Nipponbare, IRGSP-1.0 | [RefSeq release 101 (2016)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Oryza_sativa_Japonica_Group/101/) |
-| Corn (*Z. mays*) | B73 RefGen_v4 | [RefSeq release 101 (2017)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Zea_mays/101/) |
-| Human (*H. sapiens*) | GRCh38.p14 Primary Assembly | [RefSeq release 110 (2022)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Homo_sapiens/110/) |
+- Budding yeast, S288C R64-1-1. [Ensembl Fungi release 63 (2026)](https://jun2026-fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Annotation).
+- Japonica rice, Nipponbare IRGSP-1.0. [RefSeq release 101 (2016)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Oryza_sativa_Japonica_Group/101/).
+- Corn, B73 RefGen\_v4. [RefSeq release 101 (2017)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Zea_mays/101/).
+- Human, GRCh38.p14 Primary Assembly. [RefSeq release 110 (2022)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Homo_sapiens/110/).
 
 The DNA column rounds the named reference sequence lengths, which can include gaps. The gene column counts features listed as protein-coding in these reports. Assembly choices, evidence, and annotation methods differ. These are reference snapshots from different years.
 
@@ -286,13 +284,11 @@ The lecture uses a named human assembly and annotation so someone else can find 
 
 @body
 
-![Jack jumper ant, Myrmecia pilosula.](assets/lect17b-genome_sizes/species-myrmecia-pilosula.jpg)
-
-In one species of the Australian jack jumper ant complex, _Myrmecia croslandi_, females have one pair and haploid males have one chromosome. The comparison is one set versus two sets, an example of haplodiploidy. The photo shows a relative from the same species complex.
+In one species of the Australian jack jumper ant complex, _Myrmecia croslandi_, females have one pair and haploid males have one chromosome. The comparison is one set versus two sets, an example of haplodiploidy.
 
 @citation
 
-Photo: [Thouny, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jack_jumper_in_anthill_1.JPG), CC BY-SA 3.0 (scaled for the slide). Report: [Crosland and Crozier (1986)](https://pubmed.ncbi.nlm.nih.gov/17839565/).
+Original report: [Crosland and Crozier (1986)](https://pubmed.ncbi.nlm.nih.gov/17839565/). Species description: [Taylor (1991)](https://zenodo.org/record/24844/files/2836.pdf).
 
 === layout: reference
 

@@ -36,7 +36,32 @@ Source evidence is the original 84-page 2024 PDF, four old-view sheets, imported
 - OpenStax figures retained from the source chapter: Figure 5.2 (slide 4); 5.8 (slides 8 and 10); 5.11 (slides 11 and 17); 5.12 (slide 22); 5.18 (slide 53); 5.9 (slide 55); and Figure 4.18 (slides 6 and 79). The unchanged extracted figures are scaled for placement. Their slide citations give the source sections, contributor credits, CC BY-NC-SA 4.0 including NonCommercial, and OpenStax access attribution.
 - Caption credits: Figure 4.18, modification of work by Magnus Manske; 5.8, modification of work by Mariana Ruiz Villareal; 5.12, Tag, Rao, Hawkins, and Fletcher (Texas A&M); 5.18, modification of Lupask/Wikimedia Commons; 5.9, Rao, Ryan, Tag, and Fletcher (Texas A&M). Figure 5.18's source is [Lupask's CC0 Wikimedia original](https://commons.wikimedia.org/wiki/File:Porters.PNG).
 - Slide 29: unmodified [Paramecium optical micrograph](https://commons.wikimedia.org/wiki/File:Paramecium.jpg) by Barfooz, CC BY-SA 3.0, replaces OpenStax Figure 5.15. The Commons source describes the two bright bubbles as contractile vacuoles. No scale is claimed: the source photo has none, and the separate provenance of the OpenStax scale-bar data was not established. OpenStax credits NIH for its visually matching micrograph, which conflicts with the Commons attribution; this slide uses the independently licensed Commons photo directly.
-- Slide 76: unmodified [Endocytosis types](https://commons.wikimedia.org/wiki/File:Endocytosis_types.svg), an original public-domain diagram by Mariana Ruiz Villareal, replaces OpenStax Figure 5.23. The right panel shows selective binding, a coated pit, and a coated vesicle; adjacent panels compare other uptake modes. This is an independently licensed image, not a claim to have identified the exact source of OpenStax's adaptation.
+- Earlier slide 76: [Endocytosis types](https://commons.wikimedia.org/wiki/File:Endocytosis_types.svg), an original public-domain diagram by Mariana Ruiz Villareal, replaces OpenStax Figure 5.23. The right panel shows selective binding, a coated pit, and a coated vesicle; adjacent panels compare other uptake modes. The exact Commons download is preserved as `ruiz-endocytosis-types.svg`. The active `ruiz-endocytosis-types-normalized.svg` removes the SVG 1.1 DTD declaration so the deck compiler can read it. The drawing and viewBox are unchanged. The normalized copy was inspected after rendering at 720 pixels with librsvg. This independent replacement does not establish the exact source of OpenStax's adaptation.
+
+### Evidence for the revised teaching sequence
+
+- 09B uses the existing 04D course-created `bilayer-course.drawn.svg` at `Feedback: The
+  Bilayer's Hydrophobic Interior` via its canonical `repo:` path. It provides the same
+  head, tail, water and interior orientation as Lecture 04D. No change was made to the bytes.
+  The existing course illustration at `Membrane Protein Mixing` summarizes L. D. Frye and
+  M. Edidin (1970), *Journal of Cell Science* 7:319–335. The assignment remains OpenStax
+  Biology 2e section 5.1. Historical references and the old case documentation above use
+  the earlier slide order.
+- `β-Barrel Bacterial Pore`, in the 09B study block, uses `porin-endon.image.svg` (SHA-256
+  `945f03ffae59a658e5bad929c29e0fbcfef143115f758a4341297add8c053725`). The right-hand view is the
+  end-on molecular rendering of [PDB 1PRN, chain A](https://www.rcsb.org/structure/1PRN), deposited
+  by Andreas Kreusch and Georg E. Schulz. The extracted chain input's SHA-256 is
+  `2bea893ad2aba42c148b68db539a7cb78ab84274553234668f053873587978c4`. The course production
+  embedded the generated PNG in a labeled SVG wrapper. The [wwPDB usage policy](https://www.rcsb.org/pages/usage-policy)
+  applies CC0 1.0 to the source data. The view and wrapper are course work. The production
+  record identifies the course and rendering tool. Individual wrapper authorship is unresolved.
+- 09C opens with dynamic equilibrium and then the exact Barfooz photo at `Why Does a Pond
+  Cell Need a Water Outlet?`. That placement keeps its visible Commons attribution and adds
+  no scale. A still photo shows the positions of the vacuoles. Their water-expulsion function
+  comes from OpenStax Biology 2e section 5.2. The sodium-potassium pump still uses all six
+  hand-advanced illustrations. `Proton Pump And The H+ Gradient` and `Follow the H+ Return
+  Path` retain the same left-outside/right-inside sucrose diagram and trace the immediate
+  driving force separately from ATP. The nitrate BPQ remains a distinct timed practice task.
 - Original course drawings: slides 5, 13, 18, 21, 25-28, 36, 39-40, 44, 47-52, 58-63, 68, 71, and 74; these include lateral/flip-flop motion, diffusion, aquaporin, tonicity, water balance, carriers, active transport, six pump stages, cotransport, and vesicle transport. The water-intoxication diagram on slide 25 is an original 2026 course diagram. Repeated problem slides share a generic cell diagram; changing concentrations remain editable question text. No outside artwork or separate license is claimed for course drawings.
 - Slides 34-35: `celery-blue-servier.svg` and `celery-yellow-servier.svg` adapt [Servier Medical Art's beaker via Bioicons](https://bioicons.com/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg), CC BY 3.0. The public SVG matched the local Bioicons copy at SHA-256 `6f76f55a3905858cc64ac90e3018b9b3bb57af84e5e4965074c59330faa0935d` on 2026-12-23. Servier's current beaker page labels its current service CC BY 4.0; the version used here is the Bioicons CC BY 3.0 copy. Course additions remove graduations/sticker and add liquid, enlarged celery cells, walls, protoplasts, water labels, and directional arrows. The first shows a distended protoplast in distilled water with arrows inward; the second shows a shrunken protoplast in saltwater with arrows outward.
 

@@ -1,450 +1,493 @@
 # BIOL 301 Spring 2027 teaching guide
 
-## Using the guide
+BIOL 301-20A meets in SCH 612. Tuesdays teach 11:00-11:45 a.m., with logistics through 11:50.
+Thursdays teach 9:30-10:40 a.m., use 10:40-10:45 for logistics, and break until 11:00. Teach
+again 11:00-11:45, with logistics through 11:50. The minutes below are planning estimates and
+include student work, feedback, and deck changes. Spring Break is Mar 1-7. Feb 18 and Mar 25 are
+provisional exam dates. Finals begin May 4, and the BIOL 301 final date and time are pending.
+See [SPRING_2027_INVENTORY.md](SPRING_2027_INVENTORY.md) for the full schedule and orientation.
 
-Use the original lecture decks listed below. Deck labels identify the lecture source, and slide numbers refer to the original ODP, including hidden-slide positions. `Min` gives estimated teaching time. `16B4` and `16B5` distinguish the Response Part 4 and Cell Death Part 5 decks, which share the Lecture 16B title.
+Follow the named slide headings in order. Jump over study sections during class and pick up at
+`Key Takeaways` unless a day names another stop. For each class decision, start with a private
+written or typed answer, then let students compare reasons or check solo and mark what they would
+change. Pause on the prompt when recording and show the feedback after the pause. If time runs
+short, drop a supporting example and keep the decision and feedback together.
 
-Use the student practice handout and its worked key for class facilitation. Its reading map source is [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md). `Practice p.` points to the matching page in both PDFs. The six Markdown practice sources are [UNIT_1_STUDENT.md](practice/UNIT_1_STUDENT.md), [UNIT_1_KEY.md](practice/UNIT_1_KEY.md), [UNIT_2_STUDENT.md](practice/UNIT_2_STUDENT.md), [UNIT_2_KEY.md](practice/UNIT_2_KEY.md), [UNIT_3_STUDENT.md](practice/UNIT_3_STUDENT.md), and [UNIT_3_KEY.md](practice/UNIT_3_KEY.md).
+Practice IDs match deck labels. Pages are numbered across all three units in both the student
+set and the key. See [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md) for assigned
+OpenStax Biology 2e sections and the page lookup.
 
-BIOL 301-20A meets in SCH 612. Tuesday class runs 11:00-11:50 a.m.: 45 minutes of teaching and 5 minutes for transitions and administration. Thursday class runs 9:30-10:45 a.m. and 11:00-11:50 a.m.: 70 teaching minutes plus 5 minutes for transitions and administration, then 45 teaching minutes plus 5 minutes for logistics. Spring Break is Mar 1-7. The Jan 19 announcement has prompts for date-specific details. Feb 18 and Mar 25 are provisional exam dates, inferred from the 2024 schedule and the 2027 sequence; neither is confirmed. Finals begin May 4. The BIOL 301 final exam date and time are not assigned.
+| Unit | Student practice | Worked key |
+| --- | --- | --- |
+| 1 | [UNIT_1_STUDENT.md](practice/UNIT_1_STUDENT.md) | [UNIT_1_KEY.md](practice/UNIT_1_KEY.md) |
+| 2 | [UNIT_2_STUDENT.md](practice/UNIT_2_STUDENT.md) | [UNIT_2_KEY.md](practice/UNIT_2_KEY.md) |
+| 3 | [UNIT_3_STUDENT.md](practice/UNIT_3_STUDENT.md) | [UNIT_3_KEY.md](practice/UNIT_3_KEY.md) |
 
-See the [Spring 2027 inventory](SPRING_2027_INVENTORY.md) for the course sequence, source notes, and open schedule questions.
-
-## Unit 1
+## Unit 1 | What does structure let us predict?
 
 ### 02 - Thu Jan 21
 
-What particles are joined by a dotted O-H...O connection?
-
-**Open** On 02B slide 26, introduce Van der Waals attractions between nearby particles. Point to the gecko's toe pads on 02B slide 27 and ask what might explain its grip. On 02B slide 28, ask students to sort connections within a molecule from attractions between particles.
-
-**Ask** Give students 90 seconds to classify the four connections on 02B slide 28 and give a reason for each. Let them compare with a partner for 60 seconds, then revise and mark one change for 30 seconds. Collect both sets of labels or listen for students to name the atoms or ions before describing the interaction.
-
-**Check** 02B slide 29 labels polar covalent O-H and nonpolar covalent C-C bonds within molecules, ionic attraction in a salt lattice, and hydrogen bonds between water molecules. If students call the dotted attraction a second covalent bond, ask which connection joins different water molecules. Then move to molecular shape.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 02B | 50 | 1 |
-| 02C | 65 | 2 |
-
-Thursday split. Stop after 02C slide 23, at 70 teaching minutes. Resume at 02C slide 30 at 11:00 for 45 teaching minutes.
+- **9:30 | 02B, 50 min | 02B p. 1.** Start with `Two Ice Cubes, One Glass`. Keep both predictions
+  (35 s solo, 45 s compare, 15 s revise). Use proton, neutron and electron counts, then reveal
+  `Which Cube Floats?`. Compare each solid with the same liquid. Ordinary ice floats and D2O ice
+  sinks in ordinary liquid water. At `Inside Or Between Particles?` (BPQ), give 90 s to sort,
+  60 s to compare and 30 s to revise. At `Feedback: Identify The Particles First`, ask which two
+  particles the dotted line joins. Use one isotope application and the gecko. Jump past
+  `Study Route: Atoms, Bonds, And Tracers`.
+- **9:30 continued | 02C, 20 min | 02C p. 2.** Use the strider, a plant, and sweating to connect
+  water's attractions to surface behavior and heat. Use `Why Ice Floats` and
+  `Same Glass, Two Density Comparisons` to revisit the first answers. **Stop at `If Pond Ice
+  Sank`.** Leave the open ice lattice on the board for 11:00.
+- **11:00 | 02C, 45 min.** Resume at `Which End Of Water Faces Each Ion?` (30/30/15 s). Check
+  O toward the cation, H toward the anion, then use polarity to explain what dissolves. Hold at
+  `Why Does Lower pH Mean More H+?` (90/90/30 s). Reveal `Feedback: Compare The Exponents`.
+  pH 5 gives 100 times the H+ concentration of pH 7. Comparing total H+ also takes volumes.
+  Read the buffer curve and ask where the reserve runs down before `Feedback: The Reserve Runs
+  Down`. Skip `Study Route: Water In Other Settings`. Carry the importance of molecular shape
+  and charge into 03C.
 
 ### 03 - Tue Jan 26
 
-What can C6H12O6 tell you without its structure?
-
-**Open** Point to methane, ethane, and ethene on 03C slide 8. Their formulas give atom counts; the models show connections and bond order. Bring that distinction to 03C slide 9. Which property can students calculate from atom counts, and which needs structural evidence?
-
-**Ask** On 03C slide 9, give students 30 seconds to write one letter and explain it in a sentence. Let them compare answers for 60 seconds, then revise or keep their choice. Listen for claims that the formula alone tells us solubility.
-
-**Check** 03C slide 10 shows that atom types and counts let us calculate molecular mass. A formula gives atom counts, but structure and solubility need more evidence. If students read the familiar glucose formula as one specific arrangement, ask which part of the formula shows how atoms connect. Then introduce isomers: compounds with the same formula but different structures.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 03C | 45 | 3 |
+- **03C, 45 min | 03C p. 3.** At `Which Five-Carbon Skeleton Fits?`, mark a carbon with the
+  most carbon neighbors (45 s solo, 45 s compare). Use `Follow the Carbon Neighbors` to check
+  C has four, B has three, and A has at most two. Compare what a formula lets you calculate
+  (mass) with what needs a structure (connectivity). Use cis/trans butene and the alanine mirror
+  pair, then keep the six-carbon problem (45/45 s, E) and the functional-group BPQ (60/60 s).
+  Have students distinguish carboxyl from a simpler carbonyl in structure C. End by tracing the
+  terminal phosphate in ATP hydrolysis. Jump past `Carbon and Functional Groups for Review`.
+  Keep the water on the board for 04B.
 
 ### 04 - Thu Jan 28
 
-When starch is hydrolyzed, where do water's parts go?
-
-**Open** Recall maltose formation and hydrolysis on 04B slides 10 and 11. On 04B slide 12, point to the cut between C and D. Each letter marks a glucose unit; focus students on the two new ends.
-
-**Ask** Give students 45 seconds to write both products, placing H and OH at the new ends. Keep the first answer visible. Partners compare for 60 seconds and explain where each unit and water part goes. Give 30 seconds to check and revise. Collect the marked products or listen for five units and water parts at both ends.
-
-**Check** 04B slide 13 shows HO-A-B-C-H plus HO-D-E-H: three units on one fragment and two on the other, with capped ends opposite each other. If both water parts land on one fragment or a unit disappears, ask students to trace both ends and count A through E. Then move to how biological linkages form and break. In 04C, have students classify all four polymers by structural clue and use: structural support, plant energy storage, or animal energy storage. Amylose and amylopectin are the two polymers in potato starch.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 04B | 22 | 4 |
-| 04C | 48 | 5 |
-| 04D | 20 | 6 |
-| 04E | 25 | 7 |
-
-Thursday split. Stop after 04C slide 46 after 70 teaching minutes. Resume at 04D slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 04B, 22 min | 04B p. 4.** Open on `What Happens to the Cut Ends?`. Keep the lipid
+  exception in the polymer discussion, then stop at `Predict the Products of Hydrolysis`
+  (45 s solo, 60 s compare, 30 s revise). On `Worked Feedback: Count Units and Track Water`,
+  count A through E, with H on C and OH on D. Reverse the split and check it against the maltose
+  structures. Carry the glucose link to 04C.
+- **9:30 continued | 04C, 48 min | 04C p. 5.** Start with a starch granule and a cellulose fiber.
+  Use the glucose ring and maltose linkage, then draw a coil, a branch and a fiber. Stop at
+  `Think: Which Polysaccharide Fits?` (BPQ, 60/90/30 s). Check both potato starch answers
+  (amylose and amylopectin), the wall fiber (cellulose), and animal storage (glycogen). Ask which
+  bonds run along a chain and which contacts help hold chains together. Jump past
+  `Sugar Structures for Review`, show the takeaways, and **stop at `What Lines Up?`**.
+- **11:00 | 04D, 20 min | 04D p. 6.** Resume at `Which Tails Pack Closely?`, with cellulose still
+  on the board. At `Find the Tail That Bends` (45/45 s), check which shapes let tails pack closely.
+  Keep `Which Is Which?` (butter/margarine BPQ, 30/60 s), one ester-link example, and the bilayer.
+  At `Which Of These Molecules Are Lipids?` (BPQ), take a quick sample response and go to the A-G
+  key. Skip `Lipid Structures for Review`. Carry the effect of shape to protein binding.
+- **11:00 continued | 04E, 25 min | 04E p. 7.** Start with `Same Sequence, Less Binding`; use the
+  peptide-bond frames and three ribbon models. At `Diagnose the Structural Change` (BPQ, 2 min
+  solo, 1 min compare), ask which level each observation addresses. Reveal `Feedback: Trace The
+  Level And The Consequence`. Follow with the ceviche question about loss of fold and activity
+  while the chain remains intact. Skip `Protein Structures for Review`.
 
 ### 05 - Tue Feb 2
 
-Does phosphate alone identify a nucleic acid?
-
-**Open** 05C slide 27 shows a triacylglycerol, not a phospholipid. On 05C slide 28, compare cards C and D: both contain phosphate, but they belong to different macromolecule classes.
-
-**Ask** Ask students to match all four cards and correct the claim about C. Give them 90 seconds to write or type their answers, 2 minutes to compare, then 30 seconds to revise. Collect the matches and correction, or listen for the structural evidence they use for C and D.
-
-**Check** 05C slide 29 identifies A as protein, built from amino acids; B as carbohydrate, built from glucose; C as phospholipid, with glycerol and two fatty-acid tails; and D as nucleic acid, with a sugar-phosphate backbone and bases. If students think only nucleic acids contain phosphate, ask what else appears with it on each card. Use the full structures to wrap up the macromolecule comparison.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 05C | 28 | 8 |
-| 05D | 17 | 9 |
+- **05C, 28 min | 05C p. 8.** At `Two Samples, One Shared Clue`, take a phosphate prediction and
+  hold it through the nucleotide-parts check. At `Feedback: Identify The Parts In Each Clue`,
+  locate sugar and base on one side, glycerol and tails on the other. Keep the sample-label BPQ.
+  At `Predict A Partner Strand`, give 1 min to write both ends and bases. On `Feedback: Read Both
+  Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Use one DNA-to-RNA-to-protein map.
+- **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (90 s solo, 2 min
+  compare, 30 s revise). On `Feedback: Use the Whole Structure`, check A protein, B carbohydrate,
+  C phospholipid and D nucleic acid. If phosphate seems decisive, ask what else appears on C and
+  D. Give 1 min to the overview, 3 min to the tracer and a bond/fat example, 4 min to the two
+  `Which of These Structures Are Lipids?` card pages and their key, and 4 min to starch versus
+  cellulose and closure. Leave the role tables and extra multiple-choice checks for study. Ask
+  which molecules will make the cell's boundaries in 06.
 
 ### 06 - Thu Feb 4
 
-How does a cell keep exchange quick as it grows?
-
-**Open** Compare cell sizes on 06B slide 19. Use 06B slide 20 to check the ratios, then show the equal-volume cubes on 06B slide 21. One large cube and 27 small cubes have different total surface areas. Connect this exchange question to microscopy, then ask how compartments organize cell work.
-
-**Ask** On 06B slide 19, give students 60 seconds to choose and record the cell with the greatest surface-area-to-volume ratio. Have them calculate the ratios, compare for 60 seconds, and revise. Listen for area divided by volume. Check the results on 06B slide 20.
-
-**Check** Cell 2 has the highest ratio at 3.04, followed by Cell 1 at 2.85 and Cell 3 at 2.31. Students may pick Cell 3 because it has more total area. Ask, "Which cell has more membrane area per unit volume?" The ratio estimates exchange capacity; waste-removal rate needs separate evidence.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 06B | 18 | 10 |
-| 06C | 52 | 11 |
-| 06D | 45 | 12 |
-
-Thursday split. Stop after 06C slide 56 after 70 teaching minutes. Resume at 06D slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 06B, 18 min | 06B p. 10.** Pair `Same Volume, Different Surface` with the cube reveal.
+  At `Cell Size and Waste Removal` (BPQ, 60 s solo, 60 s compare), rank by area per volume and
+  then show `Working Out the Surface-Area-to-Volume Ratios`. Cell 2 wins. Ask for the denominator
+  when someone chooses the greatest total area. A ratio gives capacity for exchange; a rate
+  requires more evidence. Keep the quick clay check if time allows.
+- **9:30 continued | 06C, 52 min | 06C p. 11.** At `A Bigger Image Is Not More Detail`, choose a
+  record for resolving features and another for seeing motion (45/60/30 s). `Check the Image
+  Claims` distinguishes enlargement from resolution and a fixed specimen from live observation.
+  Estimate the width of the dark-rimmed yeast cell below ruler mark 6. Use the stated calibration
+  and `Check the Yeast Measurement` (about 7 micrometres). Show one matched light-microscopy
+  comparison, one fluorescence example, one optical section, the surface and section views of
+  cilia, and one serial tissue comparison. Use one prokaryote/eukaryote comparison and one membrane
+  image. Leave equipment, extra modality images, and the full stack for study. **Stop at `THE END`.**
+- **11:00 | 06D, 45 min | 06D p. 12.** Resume with `A Cell Is a Set of Working Compartments`.
+  At `Two Protein Destinations`, give 60 s to trace each cargo, 60 s to compare, then use
+  `Feedback: Follow the Cargo`. Give the organelle task 3 min to prepare and take two reports.
+  Follow ER and Golgi, then contrast uptake and lysosomal routing with the vacuole. At
+  `Predict the Two Endosymbioses`, collect the proposed order before the explanation and diagram.
+  Mitochondria have a wider eukaryotic distribution than chloroplasts, supporting the order in
+  the model. Show one organelle comparison and `Where Does the Golgi Fit?`. Leave the extended
+  catalog for study and save the secreted cargo route for 22B.
 
 ### 07 - Tue Feb 9
 
-What structural clue helps identify the job a cell connection performs?
-
-**Open** 07B slide 6 shows actin bundles supporting microvilli, which add membrane surface. Ask how structure shapes function as you move to cilia, where microtubules bend, and to junctions, which seal, anchor, or connect cells.
-
-**Ask** On 07D slide 30, have students match each failure report to a lost function and record evidence for all three. Give them 90 seconds to commit, then 2 minutes to compare and revise one answer. Listen for leakage, separation under stress, or a stopped signal. 07D slide 31 gives the diagnosis.
-
-**Check** Leakage points to tight-junction failure. Separation under stress points to failed desmosome anchoring. A stopped electrical signal between attached heart cells points to gap-junction failure. Students may call any separation a sealing failure. Ask whether fluid leaks between cells or the cells pull apart. If needed, ask which junction connects cells to intermediate filaments that resist stress.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 07B | 11 | 13 |
-| 07C | 14 | 14 |
-| 07D | 20 | 15 |
+- **07B, 11 min | 07B p. 13.** Start with `Microvilli Increase Surface Area`. Have students
+  count both sides of a fold, then locate the actin bundles. Compare tension, anchorage and
+  compression. At `Structural Failure Diagnosis` (30 s solo, 45 s compare), ask for a clue to
+  nuclear anchorage failure. Use `The Nucleus Drifts` to distinguish anchorage from cargo travel.
+- **07C, 14 min | 07C p. 14.** At `Predict: Sliding or Bending?` (45/45 s), keep the base anchor
+  fixed and ask what removing links does. Check that linked doublets bend as dynein slides them.
+  Contrast bending with bacterial rotation, then compare plant wall and animal matrix support.
+- **07D, 20 min | 07D p. 15.** At `Diagnose The Junction From The Evidence` (90 s solo, 2 min
+  compare/revise), have students mark seal, anchor and signal. Leakage picks tight junction,
+  separation under stress picks desmosome, and a stopped signal between attached cells picks gap
+  junction. Use one image per mechanism, then compare plant channels. Finish at `Mark the Route
+  Between Cells` and save that route for 09B. In each 07 deck, skip `Study Reference` live.
 
 ### 08 - Thu Feb 11
 
-What can an external structure tell you about a bacterium's role?
-
-**Open** On 08B slide 37, point to the labeled filament, hook, and basal motor. Ask, "What does the basal motor turn? Why can't this image tell us the bacterium's carbon source?" Use the diagram to show how visible structure can support a claim about function. Leave the carbon-source question open until there is evidence.
-
-**Ask** On 08B slide 38, give students 60 seconds to match structures A-C with functions 1-3 on paper. Let them compare for 90 seconds, then revise one match. Ask what visible feature supports each function. 08B slide 39 gives feedback; listen for students to connect the structure they see to its function.
-
-**Check** 08B slide 39 matches A-2, B-3, and C-1: fimbriae attach to a surface, the sex pilus transfers DNA between cells, and the flagellum drives movement. A bacterium may lack some of these structures. Ask, "Which feature do you see, and what function does it support?" The structure supports a function claim; this classification does not tell us the bacterium's carbon source.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 08B | 115 | 16 |
-
-Thursday split. Stop after 08B slide 53 after 70 teaching minutes. Resume at 08B slide 54 at 11:00 for 45 teaching minutes.
+- **9:30 | 08B, 70 min | 08B p. 16.** Open on `A Motile Bacterium`. Use one shape/scale example
+  and `Why Is the Water Pink?`. Color and shape leave species identity open. Do `An Envelope
+  Clue` before the Gram comparison and reveal. At `Use Structure to Classify a Bacterium`
+  (BPQ, 60 s solo, 90 s compare), identify fimbriae for attachment, sex pilus for DNA transfer,
+  and flagellum for movement. Ask what establishes each function, then what evidence would tell
+  us the cell's carbon source. **Stop after `Internal Organization`.**
+- **11:00 | 08B, 45 min.** Jump to `Return to the Carbon Question`. Have students name the
+  separate clues for energy and carbon before classifying. Use one ecological example, one
+  nucleoid/plasmid comparison, and `Yogurt Bacterium Source Challenge` (2 min individual, 2 min
+  compare, 3 min debrief). On `Worked Source Check: Yogurt`, distinguish a bacterium from a
+  disease or a product claim. Leave extra habitat examples, full tables, and archived links for
+  study. Reuse the wall-versus-membrane distinction in 09.
 
 ### 09 - Tue Feb 16
 
-Why does a bilayer let some substances cross more readily than others?
+- **09B, 15 min | 09B p. 17.** Reopen 07D's seam at `Where Did the Tracer Go?`. At
+  `Predict: What Crosses A Protein-Free Bilayer?` (BPQ, 30/60/30 s), choose oxygen or sodium and
+  cite what it meets in the middle. At `Feedback: The Bilayer's Hydrophobic Interior`, check the
+  charge argument if students chose sodium for its size. Use one packing and one topology example.
+- **09C, 30 min | 09C p. 18.** Start with `Do Molecules Stop at Equilibrium?`. Check continuing
+  crossings, then predict the water arrow for a pond cell. Run the sodium-potassium pump with
+  fixed sides (3 Na+ out, 2 K+ in, 1 ATP). At `Track The Cotransport Gradients` (BPQ, 45/60/15 s),
+  draw H+ downhill and sucrose uphill before the reveal. Use one bulk-transport comparison. End
+  on `Follow the H+ Return Path`, and save the two sides and return arrow for 12B and 14C.
+  Skip `Study Reference` in both decks. Use the separate nitrate practice after class.
 
-**Open** On 09B slide 5, trace a phospholipid from its water-facing head to its tails. Hydrophobic tails fill the bilayer's middle, so a crossing substance meets different chemical environments. Use this to set up the permeability prediction and move to transport.
-
-**Ask** On 09B slide 6, ask whether nonpolar oxygen or a sodium ion crosses a protein-free bilayer more readily. Have students write one reason. Give them 30 seconds to answer, 60 seconds to compare, and 30 seconds to revise or keep their choice. Listen for charge or the hydrophobic core before 09B slide 7 feedback.
-
-**Check** Small, nonpolar oxygen crosses the lipid interior more readily. Charged sodium needs a suitable protein. Students may assume anything small can pass. Ask, "What chemical environment would the ion enter at the bilayer's center?" This comparison focuses on the membrane's lipid portion. Other routes go through proteins.
-
-Optional 1-minute summary at 09C slide 85: contrast a charged tracer crossing through a membrane protein with one passing between cells through a failed tight junction. The first route crosses a plasma membrane; the paracellular route does not.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 09B | 15 | 17 |
-| 09C | 30 | 18 |
-
-## Unit 2
+## Unit 2 | Where did the energy go?
 
 ### 10 - Tue Feb 23
 
-How can a cell tell whether a reaction releases usable free energy?
-
-**Open** Follow the pathway-building and breakdown slides to the free-energy diagram on 10B slide 17. The products sit lower than the reactants, but an activation barrier remains. Use the diagram to connect energy forms with reaction direction, then with cellular work.
-
-**Ask** On 10B slide 19, give students 90 seconds to classify the three delta G cases and say whether the sign predicts reaction rate. Have partners compare for 90 seconds and mark any revision. Collect the revised statements. Listen for a distinction between net direction and speed.
-
-**Check** 10B slide 20 labels the cases exergonic, endergonic, and coupled-exergonic. Delta G describes net energy change; activation barriers affect reaction rate. Ask which value describes the net energy change and what evidence would tell us the rate. Carry the ATP-coupled example into the cellular work slides.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 10B | 45 | 19 |
+- **10B, 45 min | 10B p. 19.** Start on `Same Endpoints, Two Paths`: predict which barrier is
+  lower, then explain what stays fixed. Use the bounce to set a system boundary and account for
+  heat. At `Commit: Classify the Net Energy Change` (BPQ, 90 s solo, 90 s compare, 30 s revise),
+  sort by sign and say whether the sign sets the rate. At `Feedback: Direction and Rate`, point
+  back to the two barriers with the same endpoints. Trace the shared phosphate in glutamine
+  synthesis, then give 1 min to predict whether ATP can power the ion pump and 2 min to compare
+  the mechanism. Use `Feedback: The Pump Links Both Changes` to show the coupling, then send the
+  two `Study Check` cases to practice. Ask how an enzyme could change the rate without changing
+  the endpoints.
 
 ### 11 - Thu Feb 25
 
-Where does glycolysis put its carbon and ATP before the payoff phase?
-
-**Open** Connect enzyme control to the glycolysis map. Regulation changes pathway flow; the ledger tracks matter and energy carriers. On 11C slide 60, pause at the first-half prompt and ask what remains after the investment phase.
-
-**Ask** On 11B slide 68, give students 3 minutes to correct the claim about 3 glucose and record ATP used, ATP formed, net ATP, NADH, and pyruvate. Let them compare for 3 minutes, then revise one line for 2 minutes. Collect all five totals. Listen for students counting ATP investment as a gain.
-
-**Check** 11C slide 69 gives 6 ATP used, 12 formed, 6 net ATP, 6 NADH, and 6 pyruvate. Subtract the investment from the payoff. Students may add ATP used to ATP formed. Ask whether each entry shows ATP going in or coming out. Both GAP carry the glucose carbons forward.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 11B | 70 | 20 |
-| 11C | 45 | 21 |
-
-Thursday split. Stop after 11B slide 93 after 70 teaching minutes. Resume at 11C slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 11B, 70 min | 11B p. 20.** Get an early reason for `Where is the cat dark and light?`.
+  At `Diagnose The Inhibitor` (BPQ, 1 min solo and 1 min comparison), have students cite the two
+  substrate concentrations. The model fits competition. `What Would Locate X?` asks for separate
+  binding evidence. Use the active-site cycle and barrier diagram to distinguish rate from free
+  energy. Return to the cat after temperature and pH. Label the example curve as an illustration.
+  Teach cofactor, allostery and the branched pathway through `Feedback Inhibition In A Pathway`
+  and its isoleucine figure, then jump over `Study Route: Enzyme Extensions` to `Key Takeaways`.
+  **Stop at `THE END`.**
+- **11:00 | 11C, 45 min | 11C p. 21.** Resume at the 11C title and `One Glucose, Two Branches`.
+  Set up the carbon, electron and ATP ledger, check the investment first, then show the payoff
+  and GAPDH. Protect **8 min** for `Check the Glycolysis ATP Balance` and **2 min** for the
+  adjacent `Glycolysis ATP Balance: Feedback`. Students write all five totals for three glucose:
+  6 ATP used, 12 formed, 6 net, 6 NADH, and 6 pyruvate. If used ATP gets added, ask which column
+  spends it. Test the ledger with one missing branch, and hand off the carriers to 12B. Jump from
+  the next-quiz slide over `Study Route: Redox and Glycolysis Steps` to `Key Takeaways`. Assign the
+  study route for the full structure sequence and matching activity.
 
 ### 12 - Tue Mar 9
 
-How can electron transport continue when its proton gradient leaks away?
-
-**Open** Use the electron transport and ATP synthase diagrams to place the proton gradient between electron flow and ATP production. 12B slide 46 names chemiosmosis; 12B slide 47 tests what happens when protons bypass ATP synthase. Carry this distinction into fermentation's role in supplying glycolysis with NAD+.
-
-**Ask** On 12B slide 47, give students 45 seconds to predict what happens to the gradient, electron flow to oxygen, and ATP output. Ask them to name one measurement that would show uncoupling. Partners compare for 60 seconds and revise for 30. Collect the predictions and listen for three distinct outcomes.
-
-**Check** 12B slide 14 shows a leak that dissipates the gradient and lowers ATP output, while electron flow may continue or rise. Students may say the leak stops the chain. Ask what the leak bypasses. Low ATP alongside oxygen use supports uncoupling. Then ask how fermentation replenishes NAD+ so glycolysis can continue.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 12B | 22 | 22 |
-| 12C | 23 | 23 |
+- **12B, 22 min | 12B p. 22.** Open with `Which Sample Still Uses Oxygen?` and hold the diagnosis.
+  Use `What is the score?` to count carbon, electron carriers and direct ATP/GTP. Redraw 09C's
+  downhill H+ arrow with mitochondrial labels. At `A Proton Leak Separates Electron Flow From ATP`
+  (BPQ, 45/60/30 s), make three predictions and pick X or Y. Reveal the two return routes at
+  `Feedback: The Gradient Couples Both Processes`. X still uses O2 despite weaker gradient and
+  low ATP, while Y fits a block. Ask for a heat measurement before discussing brown fat. At
+  `What If Oxygen Is Unavailable?`, jump to 12C. Leave `Study Route: From Pyruvate To The Chain`
+  for later.
+- **12C, 23 min | 12C p. 23.** Use bread dough and Buchner's evidence to set up the carrier
+  question. At `Where Does ATP Come From?`, give 1 min each to write, compare/check, and revise.
+  On `Check the Balance`, trace where glycolysis makes ATP and where fermentation returns NAD+.
+  If the fermentation step gets an ATP arrow, have students point to the ATP-producing reaction.
+  Compare lactate and an electron transport chain with another acceptor, then use the muscle
+  transfer. Leave the two study cards for later. Bring the carrier arrows back for photosynthesis.
 
 ### 13 - Thu Mar 11
 
-Which molecule supplies the oxygen atoms released during photosynthesis?
-
-**Open** Follow the photosynthesis equation from the leaf and chloroplast to the two stages. Light reactions in the thylakoid split water and release oxygen. The Calvin cycle uses carbon dioxide to build sugar. Keep tracking matter as light energy moves through pigments to the reaction center.
-
-**Ask** On 13D slide 21, give students 2 minutes to write a claim and evidence sentence about the two oxygen-18 treatments. Have them compare with a partner, then revise in a different color for 2 minutes. Collect the claims. Listen for a source molecule linked to the treatment that labels the released gas.
-
-**Check** 13D slide 22 shows O-18 in the released gas only when the water is labeled. The experiment tracks oxygen atoms from water or CO2; it does not track carbon movement. Ask which treatment puts the isotope in the gas. Then distinguish the source of oxygen atoms from the destination of electrons as the light-reaction sequence continues.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 13B | 28 | 24 |
-| 13C | 42 | 25 |
-| 13D | 45 | 26 |
-
-Thursday split. Stop after 13C slide 33 after 70 teaching minutes. Resume at 13D slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 13B, 28 min | 13B p. 24.** At `How Does A Leaf Turn Light Into Sugar?`, take separate
+  predictions for the carbon in sugar, the energy input, and the source of released oxygen.
+  Explain carbon from CO2 and contrast a light user with a vent chemoautotroph. Sketch the leaf
+  to chloroplast route and trace thylakoid/stroma and the return carriers. **Keep the oxygen-source
+  prediction unresolved.** Jump over `Study The Leaf And Chloroplast` to `Key Takeaways`, and
+  defer `Why Does Water Appear Twice?` and `Follow All Four Stages` until after the 13D reveal.
+- **9:30 continued | 13C, 42 min | 13C p. 25.** At `Which Peaks Line Up?`, have students cite
+  a wavelength and the kind of measurement. Distinguish absorption, action and photon energy.
+  Use red/green transmission and Engelmann's indirect evidence. Stop on the reddish-yellow leaf
+  multiple-choice (BPQ, 30 s solo and 45 s compare) before the clicked answer, blue and violet.
+  Ask what a reflection or transmission measurement would test. Skip
+  `Study Wavelength, Pigments, And Engelmann`. **Stop at `Before The Break`** with the oxygen
+  prediction still on the board.
+- **11:00 | 13D, 45 min | 13D p. 26.** Resume with `Which Molecule Supplies Released O2?`.
+  Give 2 min to mark the competing isotope predictions and 2 min to compare the evidence before
+  `Isotope Evidence: Feedback`. Released O2 follows the water label. Use the antenna comparison
+  and the two photosystems to distinguish transfer of excitation energy from transfer of electrons.
+  Trace oxygen, ATP and NADPH separately. Use the crop-energy estimate to distinguish seasonal
+  biomass from photon absorption. Skip `Study Pigments, Fluorescence, And Photosystems` live.
+  Return to the 13B whole-process figure after this reveal or assign it for later.
 
 ### 14 - Tue Mar 16
 
-How does the Calvin cycle keep accepting carbon while producing sugar?
-
-**Open** On 14B slide 4, trace water and PS II electrons through PS I to NADPH. On 14B slide 5, ask which outputs cyclic flow can sustain, using linear flow's ATP and NADPH as the comparison. Keep the choice visible until 14B slide 6 feedback. Use the membrane comparison on 14C slide 5 to locate proton buildup in the thylakoid and ATP production on the stroma side. Carry ATP and NADPH into carbon fixation, then point to the cycle on 14D slide 27.
-
-**Ask** On 14D slide 22, give students 60 seconds to mark carbon totals for three turns and show what leaves and what stays. Keep each first ledger visible. Let partners compare for 45 seconds, then revise or defend their answers for 30 seconds. Collect both versions. Listen for students tracking all 18 carbons.
-
-**Check** 14E slide 23 shows six G3P produced. One 3-carbon G3P leaves; the other five keep 15 carbons and rebuild three RuBP. Students may send all six G3P out. If they do, ask how the next CO2 could enter without regenerated RuBP. Use the mismatch in their ledger to revisit regeneration before C4 and CAM strategies.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 14B | 11 | 27 |
-| 14C | 9 | 28 |
-| 14D | 13 | 29 |
-| 14E | 12 | 30 |
+- **14B, 11 min | 14B p. 27.** Follow the electron in each route. At `Which outputs can this route
+  sustain?` (45/60/30 s), ask where the cyclic electron ends. Reveal `Feedback: B) ATP only` and
+  contrast the products of linear flow. Skip `Study The Electron Carriers`.
+- **14C, 9 min | 14C p. 28.** At `Trace The Proton Route Backward` (45/60/30 s), correct both
+  arrows. Use `Follow Protons To The ATP Side` to check matrix and stroma. Ask how a lit thylakoid
+  with a leak can still pass electrons yet make less ATP. Skip `Study The Thylakoid Membrane`.
+- **14D, 13 min | 14D p. 29.** At `Carbon-Balance Check: What Must Stay In The Cycle?`, give
+  60 s solo, 45 s to compare counts, 30 s to revise. Reveal `Feedback: Five G3P Rebuild Three RuBP`.
+  One G3P leaves (3 C), five stay (15 C). If all six leave, ask what the next CO2 can attach to.
+  Account separately for 6 ATP and 6 NADPH in reduction and 3 ATP in regeneration. Skip
+  `Study Fixation, Reduction, And Regeneration`.
+- **14E, 12 min | 14E p. 30.** Ask what happens when a hot leaf closes its stomata. Use the maize
+  and saguaro examples, then stop at `Choose a Strategy for Each Garden Plot` before checking
+  `Which Strategy Fits Each Plot?`. Listen for C4 separating steps in space and CAM in time. Ask
+  when C3 would fit, then skip `Study The Whole Plant`. Carry the idea of opening or closing a
+  route into 15C.
 
 ### 15 - Thu Mar 18
 
-What evidence tells you how a cell-surface receptor starts a signal?
-
-**Open** Use yeast mating on 15B slide 12. Haploid cells release factors that bind receptors on the opposite mating type before the cells fuse. Connect the signal route and receptor match to receptor activation.
-
-**Ask** On 15C slide 68, give students 90 seconds to match A-C with GPCR, RTK, or LGIC, predict a measurable event, and underline a clue. Let partners compare and revise one answer for 60 seconds before 15C slide 69 feedback. Collect both versions. Listen for GTP exchange, receptor phosphorylation, or ion movement.
-
-**Check** 15C slide 69 matches A with GPCR, B with RTK, and C with LGIC. Students may assume all cell-surface receptors activate the same way. If their answers blur together, ask which observation would distinguish two receptor classes in a sample. Use their answer to guide a short mechanism review.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 15B | 16 | 31 |
-| 15C | 72 | 32 |
-| 15D | 27 | 33 |
-
-Thursday split. Stop after 15C slide 32 after 70 teaching minutes. Resume at 15C slide 35 at 11:00 for 45 teaching minutes.
+- **9:30 | 15B, 16 min | 15B p. 31.** Start from the yeast mating projection. At `Which Cells Can
+  Sense the Factor?` (60 s solo, 45 s compare), ask which cell can receive it and what response
+  would establish reception. Use `Feedback: Reach Is Not Reception`, compare the signal routes,
+  and jump after `Read the Rest of the Route`.
+- **9:30 continued | 15C, 54 min | 15C p. 32.** Keep a membrane sketch with the ligand and what
+  crosses it. Compare aldosterone, GPCR, RTK and an ion channel. **Stop on `Predict the Receptor's
+  First Move`** (BPQ, 90 s solo, 60 s compare) after students mark their three answers. Keep the
+  feedback closed across the break.
+- **11:00 | 15C, 18 min.** Resume at `What Changed First?`. Revise A to GPCR (more GTP-bound
+  G protein), B to RTK (receptor phosphorylation), and C to the channels' ion flux in this
+  prompt. Use the olfactory case to show an ion channel that opens later in a GPCR pathway.
+  Keep the GPCR ordering prompt and keys. Skip `Study Figures and Practice for Reception`.
+- **11:00 continued | 15D, 27 min | 15D p. 33.** Compare phosphorylation states and sketch a kinase
+  relay. Hold `Sort the Signal Pathway Roles` (BPQ, 60/60 s), then use `Feedback: Follow the Signal
+  Inward`. At `Where Does the Calcium Signal Stop?` (60/45 s), have students mark where the ER
+  calcium signal fails. On `Follow Both Products`, show both IP3 and DAG present while the calcium
+  peak fails. Ask what has to reset and leave `Study Figures for Transduction` for later.
 
 ### 16 - Tue Mar 23
 
-How can an enzyme lower an activation-energy barrier without changing delta G?
+- **16B4, 12 min | 16B4 p. 34.** At `Which Cell Responds Longer?`, mark the first divergent
+  readout. Both receptor signals return to baseline, while cAMP can last. Map the pathway in 60 s,
+  ask where one-to-many amplification occurs, then apply the same signal to two cell types.
+  Skip `Study Figures for Response`.
+- **16B5, 13 min | 16B5 p. 35.** At `Developmental Cell Death: Read the Evidence`, give 2 min solo
+  and 3 min to compare/check the foot photo and model. In `Feedback: What the Developmental
+  Images Support`, separate a visible tissue change from evidence of apoptosis. Compare triggers
+  and organized dismantling, then distinguish recycling from a causal claim about death. Skip
+  `Study Figures and Practice for Cell Death`. Save the cell-count question for 22E.
+- **16C, 20 min | 16C p. 36.** Start at `Four Claims to Check` (4 min solo, 3 min compare or
+  underline evidence, with a BPQ-adapted messenger item). Tally A, B and D before `Repair the
+  Causal Links`. An enzyme lowers a barrier, O2 use can continue while ATP falls, light supplies
+  ATP and NADPH for reduction, and the specified response requires active PKA. Give the most
+  missed mechanism five minutes using one figure from `Study References by Topic`. Have each
+  student start one task from `Choose One Study Move`.
 
-**Open** At 16B4 slide 31, ask what might happen if a signal stays bound and name a second way to stop a response. Debrief with 16B4 slide 32. Keep the digit-development images at 16B5 slide 20 visible and ask what they show about apoptosis; leave its trigger open. Optionally recall day 10's 16B5 slide 22, then use 16C slide 12, 16C slide 21 to review activation energy and delta G.
-
-**Ask** On 16B4 slide 31, give students four minutes to judge A-C and explain the causal links, then locate D's messengers. Keep their answers visible. Let partners compare for three minutes. Collect the judgments and listen for claims that enzymes change delta G.
-
-**Check** Slide 16B4 slide 32 identifies A as the statement to fix: enzymes lower activation energy but do not change delta G. B and C are accurate. Epinephrine is the first messenger; cAMP is the second. Give students two minutes to revise and choose a study move. If they missed A, sketch an energy profile and ask which feature changes. Return to 16B5 slide 17 and ask what the apoptosis images support.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 16B4 | 12 | 34 |
-| 16B5 | 13 | 35 |
-| 16C | 20 | 36 |
-
-## Unit 3
+## Unit 3 | Same DNA, different result. What changed?
 
 ### 17 - Tue Mar 30
 
-What can genome comparisons show about DNA amount and protein-coding gene count?
-
-**Open** On 17B slides 4-6, separate chromosome number, DNA amount, and gene count. 17B slide 7 asks whether one predicts another. Then move to Griffith, Avery, and phage evidence.
-
-**Ask** On 17B slide 7, ask students to choose two rows and write one sentence about the claim that more DNA means more genes. Give them 45 seconds alone, 60 seconds to compare, and 20 seconds to revise. Collect the marked sentence or listen for a comparison that uses both measures.
-
-**Check** On 17B slide 7, corn has less DNA than humans but more listed genes. These comparisons do not support the claim that more DNA means more genes. Ask what could add DNA without adding protein-coding genes. Optional Brown connection: yeast's compact genome and maize's repeat-rich DNA show different kinds of genome organization. Then turn to experiments on inherited information.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 17B | 12 | 37 |
-| 17C | 33 | 38 |
+- **17B, 12 min | 17B p. 37.** Open on `Two Claims About DNA`. At `Test the Claim: More DNA,
+  More Genes?` (45 s solo, 60 s compare, 20 s revise), choose two rows and write a claim. Use
+  `Feedback: More DNA, Fewer Genes` to separate base counts from listed genes. Use one lungfish
+  or chromosome-fusion example and the denominator question to distinguish a count from a
+  fraction. Skip `Study References` and ask what shows which molecule carries an inherited trait.
+- **17C, 33 min | 17C p. 38.** Start on `Where Did the Trait Come From?`, then stop at
+  `Unexpected Result` before revealing `The Trait Outlasted the Mixture`. At `Which Molecule
+  Carried the Trait?` (45/45 s), ask which comparison rules out a candidate. Follow one historical
+  label comparison and `Follow the Next Generation`; have students separate where a label is from
+  what descendants inherit. End with `Three Results, Three Claims` and ask what a DNA model
+  still needs to explain.
 
 ### 18 - Thu Apr 1
 
-How does strand direction shape DNA copying at a replication fork?
-
-**Open** Apply the antiparallel model to the right-moving fork on 18C slide 38. The upper template runs 3-prime to 5-prime toward the fork; the lower runs 5-prime to 3-prime. Ask how polymerase's 5-prime to 3-prime rule shapes each new strand.
-
-**Ask** On 18C slide 38, have students draw a new strand along each template, mark the ends, and label it leading or lagging. Give them two minutes alone, then two minutes to compare and revise in a second color. Keep first drawings visible. Listen for arrows that match template direction and fork movement.
-
-**Check** The upper new strand grows continuously toward the fork; the lower grows in fragments away from it. If both arrows point toward the fork, ask students to mark each growing 3-prime end and trace polymerase along its template. 18C slide 39 confirms the directions.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 18B | 23 | 39 |
-| 18C | 68 | 40 |
-| 18D | 24 | 41 |
-
-Thursday split. Stop after 18C slide 38 after 70 teaching minutes. Resume at 18C slide 40 at 11:00 for 45 teaching minutes.
+- **9:30 | 18B, 23 min | 18B p. 39.** Compare Chargaff's measured near-equalities with the exact
+  pairing model. Hold the BPQ asking for base percentages given 32% adenine before `Check the
+  Pairing Logic` (32% T, 18% C, 18% G). On `Franklin Had Mad Skills` and `Which Model Fits the
+  Width?`, use Photo 51 and the chemical models for separate claims about helix, width, and base
+  pairing. Name who produced the evidence. Save a labeled antiparallel duplex, then skip
+  `Historical Reading`.
+- **9:30 continued | 18C, 47 min | 18C p. 40.** Hold each model's band predictions before showing
+  the next observed round. One intermediate band rules out conservative copying in round one.
+  Intermediate and light bands rule out the dispersive prediction in round two. Use origin,
+  primer and dTTP to build the fork. **Stop on `Predict the New-Strand Directions`** after 2 min
+  solo and 2 min compare/revise. Keep the drawing and leave the answer closed.
+- **11:00 | 18C, 21 min.** Resume at `Return: Fix the Growing-End Arrows`. Ask students to mark
+  the growing 3' end before `What If the Fork Moves Left?`. The other strand leads. At `Which
+  Fork Job Failed?` (BPQ), keep priming, extending and joining as distinct jobs. Compare a mismatch
+  at the growing end, one left inside the copy, and a damaged region. Skip `Study the Fork and Repair`.
+- **11:00 continued | 18D, 24 min | 18D p. 41.** At `What Does Polymerase Need at the End?`, mark
+  the gap after the final primer and ask where an extendable 3' end would come from. Show how
+  telomerase extends a template and what the FISH image locates. Compare the same DNA before and
+  after packing. Skip `Study the Models and Data`. Keep accessibility for 24C and telomere
+  maintenance for 22E.
 
 ### 19 - Tue Apr 6
 
-How can pathway rescue and strand polarity reveal gene function?
-
-**Open** Use the rescue table to see how ornithine, citrulline, and arginine restore growth in more and more mutant classes. The pattern orders the pathway and locates blocks. Bring this outcome-based reasoning into transcription.
-
-**Ask** On 19C slide 23, ask students to identify the template and write the RNA 5-prime to 3-prime. Give them 2 minutes alone, 2 minutes to compare, and 1 minute to revise. Collect the first answer and revision. Listen for a reason based on strand direction as polymerase moves right.
-
-**Check** The bottom strand is the template; the RNA is A C U G. Students may choose the top strand because it matches the RNA. Ask which strand runs 3-prime to 5-prime in the direction polymerase moves. 19C slide 24 confirms the base pairing and coding-strand relationship before the transcription stages.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 19B | 25 | 42 |
-| 19C | 20 | 43 |
+- **19B, 25 min | 19B p. 42.** At `Where Is the Block?` (2 min solo, 1 min compare), draw the
+  pathway and explain why citrulline rescues Class II when ornithine does not. Follow with
+  `Infer the Block from Rescue` (BPQ, 2/2 min) and the separate feedback. Ask which working step
+  lets a later product bypass the block. Connect one-step models to gene products and `Where the
+  RNA Goes`. Leave historical tables and extra pathway questions under `Study Reference`.
+- **19C, 20 min | 19C p. 43.** At `Practice: Follow Strand Polarity` (BPQ, 2 min solo, 2 min
+  compare, 1 min revise), write the template and transcript with both ends labeled. Check against
+  `Feedback: Follow Strand Polarity`, then reverse travel at `Now Polymerase Moves Left`. Read
+  the template 3' to 5' in the direction of travel, growing the RNA 5' to 3'. Use the three stage
+  frames and `What Would Stop If Pol II Stopped?` to separate direct products from effects on
+  existing messages. Skip `Study Reference` and carry those messages into 20C.
 
 ### 20 - Thu Apr 8
 
-How much do the two fictional seed studies support the company's claim?
-
-**Open** 20B slide 26 shows a historical inverse association: insecticide use (kg/ha, left) and the share of corn hectares planted with Bt corn (right). Have students read both axes and describe the pattern without saying Bt corn caused it. 20B slide 96 then gives data from two fictional seed studies. 20B slide 97 states the case and asks for a conclusion; 20B slide 98 gives feedback, including that Study B names no comparator. Ask what each study measured and which setting the company claim covers.
-
-**Ask** On 20B slide 97, give students two minutes alone to write the strongest conclusion and one limitation. Then give them two minutes to compare which study best fits the claim and revise. Collect both parts. Listen for the measured outcome, the setting, and a limit on generalizing.
-
-**Check** 20B slide 98 reports fewer pest-damaged leaves than the prior year on five of six Study A farms. Study B reports variable results, no consistent difference, and no named comparator. These fictional studies do not establish a general effect on small farms. If students infer higher yield, ask which row measures yield. Return to the historical pattern on 20B slide 26; it does not test cause. Continue with regulation at 20B slides 101-105, 20B slide 112. After the break, start RNA processing at 20C slide 1.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 20B | 70 | 44 |
-| 20C | 45 | 45 |
-
-At 11:00, resume with 20C slide 1. After the alternative-splicing BPQ, use 20C slide 50 (OpenStax Figure 16.11) as a brief exit check. Compare 1-2-3 and 1-3-4 with 1-2-3-4. Name the missing exons 4 and 2, respectively, and keep the retained exons in order.
-
-Thursday split. Stop after 20B slide 112 after 70 teaching minutes. Resume at 20C slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 20B, 70 min | 20B p. 44.** At `Commit to a Conclusion` (2 min write, 2 min compare),
+  ask for one supported statement and one missing comparison. On `Feedback: Keep the Claim Within
+  the Evidence`, check pest damage against a matched comparator. Use the historical corn plot and
+  two scales of cotton evidence, then `Two Lines, One Association` to separate poultry measurements
+  from line history. Keep the GMO origin game and `Who Carries the Risk?` (2/2/1 min) before the
+  guarantee feedback. Leave the cultivar and labeling history in `Study Reference`. **Stop at
+  `Stop and Carry One Question Forward`.**
+- **11:00 | 20C, 45 min | 20C p. 45.** Resume with `One Gene, Two Junction Patterns` (2 min draw,
+  1 min compare). Trace the 3-to-5 join in the CALCA case. Follow one precursor through cap, tail,
+  UTRs and the spliceosome. At `Which Processed mRNA Is Impossible?` (BPQ, 2/2/1 min), make
+  students cite an exon order before `Feedback: Exons Stay in Order`. Separate transcript evidence
+  from protein stability in the SMN case. Use `Which Exon Was Skipped?`, then skip `Study Reference`
+  and carry the mature message to 21B.
 
 ### 21 - Tue Apr 13
 
-How does a tRNA connect a codon to its amino acid?
-
-**Open** On 21B slides 15-16, point to GAG. As an mRNA codon, GAG specifies glutamate. As an anticodon paired with CUC, it belongs to the tRNA carrying leucine. Recall AUG on 21B slide 25 and shift from message to adaptor. Use the tRNA model question and answer on 21C slides 7 and 8. Have students find the anticodon loop and the CCA attachment end opposite it. On 21B slide 23, point to the tRNA-Ala anticodon 3'-CGG-5' paired with 5'-GCC-3'.
-
-**Ask** On 21C slide 26, give students 2 minutes to answer the CUA case on paper, then 2 minutes to compare and revise with their first answers visible. Collect the explanations. Listen for a correctly paired codon and a tRNA charged with the wrong amino acid.
-
-**Check** 21C slide 27 pairs 5'-CUA-3' with 3'-GAU-5'. The tRNA carries phenylalanine instead of leucine, so charging failed and phenylalanine is added. If students assume the ribosome checks the amino acid cargo, ask which check succeeded and which failed. Slide 21C slide 32 shows inosine at the anticodon's 5' end pairing with A, U, or C at the codon's third base.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 21B | 20 | 46 |
-| 21C | 25 | 47 |
+- **21B, 20 min | 21B p. 46.** Start with `The Message and the Product Disagree`. At
+  `Commit: Translate From the Start` (BPQ, 60/60/30 s), mark AUG and stop, then return to the
+  unmarked `Standard Genetic Code` for the lookup. `Feedback: Begin at AUG` gives Met-Leu.
+  A single wrong residue leaves frame and cargo as separate things to check. Compare insertion
+  and restored frame, then one shared-code example and one organelle exception. Leave the BPQ
+  `Try a Different Message` and its answer under `Practice and Review` for study.
+- **21C, 25 min | 21C p. 47.** At `Find the Anticodon and the Attachment Site`, orient both
+  ends before showing charging and editing. Give the full 2 min solo and 2 min compare/revise at
+  `Which Check Failed?` (BPQ). On `Feedback: Two Checks, Two Outcomes`, CUA pairs with GAU,
+  but the accepted tRNA carries Phe. If students fix the base pairing, ask them to read the
+  cargo row separately. Use `Which Codons Can One tRNA Read?` to check the third codon base, then
+  skip `Study the Adaptor` and hand the charged tRNA to 22C.
 
 ### 22 - Thu Apr 15
 
-What remains attached if release-factor binding occurs but hydrolysis fails?
-
-**Open** 22B slides 88-89 show ribosome subunits binding mRNA and forming peptide bonds. Trace translation, then connect the mutation examples to growth controls. At 22E slide 3, have students compare the cell counts 100+8-8 and 100+8-2. 22E slides 13-15 group the classic six hallmarks into pairs; 22E slides 16-17 add Hanahan's nine functions.
-
-**Ask** At 22C slide 46, give students 1 minute to predict what stays attached if a release factor binds but hydrolysis fails. Give them 1 minute to compare or check alone, then 1 minute to revise. Listen for the polypeptide remaining on the P-site tRNA. Separate mutation evidence from analogy. Then ask what cell behavior each growth-control example supports.
-
-**Check** 22C slide 47 shows a release factor binding in the A site; hydrolysis frees the chain from the P-site tRNA. 22C slides 41-42 estimate the chance of an error-free product, not the synthesis rate. Resume at 22C slides 55-56 for the 400 ATP-equivalent cost of 100 residues. At 22D slides 19-20, Case A matches the reference sequence. At 22D slide 22, 22D slide 24, the chair is an analogy; Case B shows a sequence change but no measured function. 22D slides 28-29 compare a one-base deletion, which shifts the reading frame, with a three-base deletion, which removes one residue without shifting the frame. At 22E slides 43-44, stick to the evidence: the stop response failed, damage persisted, and cells kept dividing. These slides do not identify a mutation or predict an outcome.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 22B | 23 | 48 |
-| 22C | 52 | 49 |
-| 22D | 17 | 50 |
-| 22E | 23 | 51 |
-
-Thursday split. Teach 22B for 23 minutes, then teach 22C through 22C slide 48 for 47 minutes. Keep 5 minutes for transitions and administration. Stop after 70 teaching minutes. Resume at 11:00 on 22C slide 55 for the 5-minute energy calculation. Teach 22D for 17 minutes and 22E for 23 minutes. Keep 5 minutes for logistics, for 45 teaching minutes total. Keep the timed cycles at 22B slides 87-89, 35-36, 50-51, and 76-77.
+- **9:30 | 22B, 23 min | 22B p. 48.** Start at `Where Does a Secreted Protein Begin?` (1 min
+  each to write, compare and revise). Return to the cargo from 06D: translation starts free in
+  the cytosol, and the emerging signal routes the complex to the ER. Use `Evidence: Which
+  Ribosomes Bind Membranes?` (30/30 s) to check the evidence for cargo-dependent targeting. Use
+  one view of the evidence behind a structure model and the subunit pairing. Protect 5 min
+  (2/2/1) for `Ribosome Snapshot: Match Form to Function` and its labeled figure, then show
+  `Ribosome Snapshot: Reasoning Check`. Small subunit binds mRNA, large subunit joins amino acids.
+  Finish at `Key Takeaways`. Leave the extended crystallography, model history and extra
+  comparisons in `Study Reference: Stop Live Here`.
+- **9:30 continued | 22C, 47 min | 22C p. 49.** Use the oriented initiation, elongation, and
+  termination frames. Follow the chain through the A, P, and E sites and compare one polysome
+  view with its model. At `Predict: Failed Release`, give the 3-minute decision before
+  `Feedback: Release the Polypeptide`. **Stop after the hydrolysis image under
+  `Release: Water Frees the Polypeptide`**, before 10:40 logistics. Save dissociation and reuse
+  for study.
+- **11:00 | 22C, 5 min.** Reopen at the second `How many ATP equivalents does a 100-residue
+  polypeptide require?` page, the one with the counting assumptions. Protect 2 min solo, 2 min
+  compare, and 1 min revise. Show `Example: 100 residues cost 400 ATP equivalents` as the handoff
+  to 22D. The model counts 200 for charging and 200 GTP equivalents. Use one sentence to distinguish
+  release hydrolysis from the modeled GTP cost.
+- **11:00 continued | 22D, 17 min | 22D p. 50.** At `Interpret the Observed Protein Sequences`,
+  classify A unchanged, B missense, C nonsense, D frameshift before the `Feedback: Sequence
+  Effect and Function Are Different Claims` reveal. Keep the BPQ beginning `Which steps both help
+  translation add the correct amino acid?` closed until a choice and reason. Reveal C, pairing
+  and correct attachment. Use the one- versus three-base deletion figures, then go straight to
+  the takeaways. Ask what measured result would show an effect in the cell.
+- **11:00 continued | 22E, 23 min | 22E p. 51.** Start the fictional colon epithelial lineage at
+  `When Should a Cell Divide?`. Compare division and loss before `The Difference Was Cell Loss`.
+  At `Cell-Division Control: Read the Evidence`, use the full 2/2/1 min before `Feedback: Follow
+  the Lost Signal`. The observations support a failed stop response, leaving the molecular cause
+  open. End with `The Cell Count Went Up. Show Me Why.` and carry the claim to 23B. Leave
+  `Study Pages: From Signals to Capabilities` for later.
 
 ### 23 - Tue Apr 20
 
-What evidence shows that a tumor has spread beyond its original site?
-
-**Open** Use 23B slides 14-15 to connect metabolism, immune evasion, and plasticity to the original six hallmarks. Ask how genome instability can help a tumor change. On 23C slides 8-9, point to what the T cell recognizes and ask how another signal can weaken that response. 23C slide 22 introduces invasion.
-
-**Ask** Give students 2 minutes for the definition check at 23B slide 6, then debrief with 23B slide 7. At 23B slide 14, give them 45 seconds alone, 45 to compare, and 30 to revise. At 23C slide 23, allow 60 seconds to order the evidence and explain why, then 60 seconds to compare or revise alone. Check 23C slide 24 and keep both answers. Reserve 5 minutes for classification at 23D slide 8, then debrief with 23D slide 9. At 23E slide 28, give students 30 seconds each to write, compare, and revise the PD-1 and CAR cases.
-
-**Check** At 23B slide 15, match glucose carbon used for growth with metabolism, a quieted T cell with immune evasion, and cells switching states with plasticity. At 23C slide 24, C -> A -> B traces invasion, circulation, and growth at a distant site. Tumor cells in the blood alone do not prove metastasis. At 23E slides 26-29, blocking PD-1 removes a brake on T cells and may cause inflammation. A CAR changes what a T cell recognizes; it can also target healthy cells with the same marker. Keep immune inhibition separate from a cell-cycle checkpoint. Allow 5 minutes at 23E slides 43-44. The fictional counts show more infection and cell lysis in the dividing group. They do not show why the groups differ or predict a treatment response.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 23B | 9 | 52 |
-| 23C | 12 | 53 |
-| 23D | 9 | 54 |
-| 23E | 15 | 55 |
-
-The route totals 9 + 12 + 9 + 15 = 45 teaching minutes. Keep all 5 minutes for the selectivity exercise at 23E slides 43-44, introduced at 23E slide 42.
+- **23B, 9 min | 23B p. 52.** Retrieve the same lineage at `Two-Minute Definition Check`. Ask what
+  observation would support invasion. At `One Lineage, Three New Clues` (45/45/30 s), distinguish
+  changed metabolism, evasion and reversible change in cell state. Ask whether the record follows
+  individual cells as their states change. Continue the same case in 23C.
+- **23C, 12 min | 23C p. 53.** At `Read the Route: Invasion and Metastasis` (60/60 s), have
+  students order C, A, B and defend a step before `Feedback: Invasion Is One Step in Spread`.
+  Crossing into adjacent tissue, moving in circulation and growing elsewhere give different
+  evidence. Keep one new-vessel example and `How Wide Is This T Cell?` (about 6 micrometres) before
+  the immune recognition contrast. Carry the secondary site and the original site to 23D.
+- **23D, 9 min | 23D p. 54.** Open at `Where Is It? Where Did It Start?`. Keep the full 2/2/1 min
+  for all seven `Classify by Tissue of Origin` clues, then use `Classification Feedback`. The new
+  liver site still has colon origin. Compare the historical age-adjusted incidence rate and
+  estimated count on their own denominators.
+- **23E, 15 min | 23E p. 55.** On `Which Cells Changed?`, compare matched groups before the
+  reveal. Fewer cells could reflect less division or more cell loss. Distinguish treatment reach
+  from recognition and inhibition. Keep 5 min at `Practice: Interpret a Selectivity Observation`
+  and show `Feedback: What the Model Shows`. Read the denominators and keep the measured outcomes
+  separate. Use one quick recognition check if time allows. Leave `Study Pages` in all four
+  decks for later, including the dated cases on risk, survival, and screening.
 
 ### 24 - Thu Apr 22
 
-What can a change in transcription output tell us about a regulator?
-
-**Open** Use the relative output on 24B slide 17 to move from operon parts to regulatory logic. With P absent, output is 8 units; with P present, it is 1. Ask students to compare both conditions before naming a molecule's role.
-
-**Ask** Follow the slide's one-minute individual choice and one-minute partner comparison. Have students choose A or B, cite the high-to-low pattern, then revise or defend the claim. Keep their first answer. Listen for evidence from both conditions and a reason tied to P.
-
-**Check** 24B slide 18 identifies B as the corepressor pattern: transcription is higher without P and lower with it. Students may call every regulator an inducer. Ask how output changes when P appears, then connect the pattern to tryptophan in the repressible trp model. The output supports a relationship; direct binding needs more evidence.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 24B | 70 | 56 |
-| 24C | 45 | 57 |
-
-At 11:00, say, "Bacteria regulate a shared operon. How do cells with the same genome select different genes?" Keep both cell-matching decisions at 24C slides 46-47. At 24C slide 49, move from enhancer matching to nuclear processing. At 24C slide 60, compare exon skipping with intron retention. Follow processed mRNA toward degradation or translation at 24C slide 64. At 24C slide 68, ask how cells with the same DNA can make different proteins. Chromatin accessibility is one example: it can change transcription and pre-mRNA output. This links gene regulation to protein processing in 25B. The 11:00 block is 45 teaching minutes: 7 min shared-genome context, 8 min chromatin access, 11 min enhancer-to-promoter coordination, 12 min for both complete matching cycles, and 7 min processing, mRNA fate, and synthesis.
-
-Thursday split. Stop after 24B slide 66 after 70 teaching minutes. Resume at 24C slide 1 at 11:00 for 45 teaching minutes.
+- **9:30 | 24B, 70 min | 24B p. 56.** Start at `Use Output as Evidence` and check
+  `Feedback: A Corepressor Pattern`. Use trp to predict decreased output when product is abundant,
+  then lac to separate removal of repression from activation. Keep the four-condition prediction
+  before `Regulatory cues across four lac conditions`. Read the plate as a reporter of enzyme
+  activity. At `Return to the Output Pattern`, ask what the readout would tell you and what
+  would still need binding evidence. Skip `Study Reference: The Color Readout`. **Stop at `THE END`**
+  after `Key Takeaways`.
+- **11:00 | 24C, 45 min | 24C p. 57.** Resume at the 24C title, then `Same DNA, Different Cells?`
+  and `Different Cells, Different RNA`. Read the figures as percentages of RNA in separately
+  sampled material. Compare access and pre-mRNA in the constructed example, then set up the full
+  matching rule. Keep **6 min for each BPQ enhancer cycle**, including its own reveal and debrief.
+  `Cell 1: Which genes turn on? Check all that apply.` (90/60/30 s) gives 1, 2, 4.
+  `Cell 2: Which genes turn on? Check all that apply.` (60/60/30 s) gives 3, 5. For a partial match,
+  ask learners to name one required activator that's missing. Use one processing/fate comparison,
+  then `Return to the Cell Comparison`. Skip `Study Reference: Additional Regulation`. Ask what
+  might change after the same amount of protein is made.
 
 ### 25 - Tue Apr 27
 
-What can a cell lineage tell us about a precursor's fate?
-
-**Open** Trace the MyoD sequence on 25C slides 17-19, from an embryonic precursor to a muscle gene program. The sequence shows one route to specialized gene expression. Ask whether the later outcome alone tells us the precursor's earlier state.
-
-**Ask** Keep the 90-second individual claim, two-minute partner comparison, and 45-second revision on 25C slide 20. Have students answer yes or no and cite the lineage evidence. Keep first claims visible through 25C slide 21. Listen for evidence about the precursor's commitment, as well as the descendants' outcomes.
-
-**Check** 25C slide 21 shows ancestry and outcome in this embryo. By itself, the lineage cannot show that the precursor was already committed. Students may infer an earlier fixed fate from where descendants end up. Ask what evidence would distinguish commitment from an outcome in one environment. MyoD expression and muscle-specific proteins support the developing program.
-
-Optional 1-minute summary at 25C slide 28: ask whether equal amounts of MyoD protein require equal muscle-gene transcription. No. Equal abundance does not prove equal activity; regulatory partners could affect transcription.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 25B | 21 | 58 |
-| 25C | 24 | 59 |
+- **25B, 21 min | 25B p. 58.** Reuse the cargo route from 06D and 22B. At `What Changed: Protein
+  Amount or Activity?`, give 90 s solo, 90 s to compare and 2 min for feedback. Equal amounts with
+  different activity leave several possible changes in protein state. Compare two ways to cleave
+  a precursor and one phosphorylation. Predict the effect of a missing tag before the proteasome
+  frames. Close at `Can We Tell Why Less Protein Remains?` by asking how to separate production
+  and removal. Jump from `Key Takeaways` to `THE END`.
+- **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
+  revise), separate ancestry and outcome from the time of commitment. On `Feedback: Lineage Shows
+  Ancestry and Outcome`, ask what changing the surroundings of equivalent precursors would test.
+  Use one germ-layer example, `From MyoD to Muscle Proteins`, and the fish axes before comparing
+  the newt organizer observations. Ask which tissue the host contributes. Jump from
+  `Key Takeaways` to `THE END`.
 
 ### 26 - Thu Apr 29
 
-What does a virus image let us conclude about the particle?
-
-**Open** Compare capsid structures on 26B slide 33. On 26B slide 34, use the T=4 image beside the classmate's claim. Ask what the image supports, and keep capsid shape separate from genome type and host.
-
-**Ask** Use the built-in 45-second individual choice, 60-second partner comparison, and 30-second revision on 26B slide 34. Have students assess the classmate's claim about genome and host, give one reason, then revise or defend it. Keep the first choice visible. Listen for evidence from the image.
-
-**Check** 26C slide 17 supports a claim about morphology: the T=4 image shows capsid structure, but does not identify the genome type or host. Ask what the capsid shape establishes and what evidence could identify the genome or host.
-
-| Lecture deck | Min | Practice p. |
-| --- | ---: | ---: |
-| 26B | 35 | 60 |
-| 26C | 35 | 61 |
-| 26D | 20 | 62 |
-| 26E | 25 | 63 |
-
-Thursday split. Stop after 26C slide 78, at 70 teaching minutes. Resume at 26D slide 1 at 11:00 for 45 teaching minutes.
-
-
-## Optional source notes
-
-These references support instructor cues and add no assigned reading.
-
-- **07** Desmosomes connect neighboring cells to intermediate filaments, which reinforce cells under mechanical stress (Pollard, Earnshaw, and Lippincott-Schwartz, *Cell Biology*, 2nd ed. (2007), chapter 31).
-- **09** Tight junctions restrict diffusion between cells while membrane proteins provide transmembrane routes (Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 20.2).
-- **17** Genome size can increase through repeated and noncoding DNA while protein-coding gene counts stay similar (T. A. Brown, *Genomes*, 2002, section 2.1.1).
-- **21** A tRNA can pair with the codon correctly and still carry the wrong amino acid (Robert F. Weaver, *Molecular Biology*, 5th ed. (2012), section 19.2).
-- **25** MyoD partner combinations affect transcriptional behavior, so equal protein abundance need not imply equal activity (Benjamin Lewin, *Genes IX* (2008), chapter 25, section 25.15).
+- **9:30 | 26B, 35 min | 26B p. 60.** At `A Picture Has Limits`, compare the two micrographs.
+  Give students a private decision at `What Does The Evidence Establish?` before
+  `Feedback: Picture Versus Information`. Ask which conclusions use the pictured shape, the
+  calibrated scale, or separately supplied information. Apply criteria for life, compare
+  particle forms, and use `One Image, Two Kinds Of Information`. Carry the shell shape to 26C.
+- **9:30 continued | 26C, 35 min | 26C p. 61.** Keep 4 response minutes at `Predict: Count A T=4
+  Shell`. Check 80 triangles and 240 subunits in the stated model. At `What Does This Capsid
+  Tell Us?`, ask which conclusion follows from geometry. Use `Feedback: Match A Claim To Its
+  Evidence` to leave genome and host open. Separate capsid from envelope and put the broad
+  events in order before the general model. Use the retrovirus example to revisit the direction
+  of information flow. **Stop at `THE END`.**
+- **11:00 | 26D, 20 min | 26D p. 62.** Resume at `After The Break: Follow The Structure`. Keep
+  `Commit To A Classification`, `Compare, Then Revise` and `Feedback: Follow The Structure`
+  together. Ask students to cite which features support cell, particle, viroid or prion and mark
+  any unreported feature as unknown. Keep the parasite pun, then connect prions to protein form.
+- **11:00 continued | 26E, 25 min | 26E p. 63.** Use the film as one of four records in
+  `Activity: What Does Each Source Let Us Say?` and collect a claim and a limit before the reveal.
+  At `A Claim Travels Further Than Its Evidence`, have students restore the date, population and
+  denominator before `Feedback: Keep The Denominator`. Finish at `The Course In One Question`.
+  Ask for one claim students can defend from a picture, model or record and one observation
+  they'd still need. Keep the source comparison in the historical context given on the slides.

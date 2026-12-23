@@ -30,6 +30,7 @@ DIGEST = re.compile(r"[0-9a-f]{64}")
 CC_LICENSE = re.compile(r"CC-(BY(?:-NC)?(?:-SA|-ND)?)-(1\.0|2\.0|2\.5|3\.0|4\.0)")
 PLACEHOLDERS = {"", "unknown", "unclear", "unverified", "unconfirmed", "n/a"}
 BOOK_URL = "https://openstax.org/details/books/biology-2e"
+OPENSTAX_HOSTS = {"openstax.org", "www.openstax.org"}
 REPORT_MARKER = "<!-- djot-slide-builder image credits for {}/{} -->"
 # These two masters share a title-page number and have distinct inventory IDs.
 DECK_IDS = {
@@ -39,7 +40,7 @@ DECK_IDS = {
 
 # Keep course service URLs and local paths out of the public attribution fields.
 PRIVATE_HOSTS = re.compile(
-	r"(?:zoom\.(?:us|com)|discord\.(?:com|gg)|brightspace\.com|instructure\.com|"
+	r"\b(?:zoom\.(?:us|com)|discord\.(?:com|gg)|brightspace\.com|instructure\.com|"
 	r"blackboard\.com|(?:classroom|docs|drive|meet)\.google\.com)\b", re.IGNORECASE)
 PRIVATE_TEXT = re.compile(
 	r"(?:\b(?:https?|file|mailto):|\bwww\.|\{\{course_url:|"
@@ -166,7 +167,7 @@ def deck_placements(path: pathlib.Path,
 #============================================
 def image_placements(deck: slide_lib.native_model.Deck,
 		digests: dict[pathlib.Path, tuple[str, str]]) -> list[Placement]:
-	"""Enumerate placements in an already parsed academic deck."""
+	"""Enumerate image locations in a parsed deck."""
 	placements = []
 	visible_slide = 0
 	for source_slide, slide in enumerate(deck.slides, 1):
@@ -267,7 +268,7 @@ def evidence_problem(row: Evidence) -> str:
 #============================================
 def evidence_review(rows: list[Evidence]) -> Review:
 	"""Require one consistent decision across every component of a digest."""
-	labels = {html.unescape(row.component).casefold() for row in rows}
+	labels = {html.unescape(row.component).strip().casefold() for row in rows}
 	if len({row.asset for row in rows}) != 1 or len(labels) != len(rows):
 		return Review("review", "conflicting evidence rows for digest")
 	if len(rows) > 1 and "" in labels:
@@ -286,14 +287,13 @@ def evidence_review(rows: list[Evidence]) -> Review:
 
 
 #============================================
-def placement_review(placement: Placement, by_digest: dict[str, Review],
-		example_digests: dict[str, set[str]]) -> Review:
+def placement_review(placement: Placement, by_digest: dict[str, Review], examples: set[str]) -> Review:
 	"""Trust exact asset bytes and distinguish changed exemplars from entirely new images."""
 	if placement.problem:
 		return Review("review", placement.problem)
 	if placement.sha256 in by_digest:
 		return by_digest[placement.sha256]
-	if placement.asset in example_digests:
+	if placement.asset in examples:
 		return Review("review", "asset bytes changed since evidence was recorded")
 	return Review("review", "no evidence for asset digest")
 
@@ -301,7 +301,7 @@ def placement_review(placement: Placement, by_digest: dict[str, Review],
 #============================================
 def public_text(value: str) -> str:
 	"""Quote curated text as Markdown prose with its original visible characters."""
-	return re.sub(r"([\\`*_\[\]<>&#])", r"\\\1", html.unescape(value))
+	return re.sub(r"([\\`*_\[\]<>&#!])", r"\\\1", html.unescape(value))
 
 
 #============================================
@@ -347,14 +347,20 @@ def component_credit(row: Evidence) -> str:
 
 
 #============================================
+def openstax_material(row: Evidence) -> bool:
+	"""Use the credited source or an explicit OpenStax attribution."""
+	return row.origin != "course" and (urllib.parse.urlsplit(row.source).hostname in OPENSTAX_HOSTS
+		or any(re.match(r"OpenStax\b", text, re.IGNORECASE) for text in (row.title, row.creator)))
+
+
+#============================================
 def openstax_biology_2e(row: Evidence) -> bool:
-	"""Identify the edition from its original OpenStax landing page."""
+	"""Identify the edition from its original source or an explicit credit title."""
 	if row.origin == "course":
 		return False
 	url = urllib.parse.urlsplit(row.source)
-	return url.hostname in {"openstax.org", "www.openstax.org"} and (
-		url.path.rstrip("/") in {"/books/biology-2e", "/details/books/biology-2e"}
-		or url.path.startswith("/books/biology-2e/"))
+	return (url.hostname in OPENSTAX_HOSTS and "biology-2e" in url.path.split("/")) or (
+		"openstax biology 2e" in row.title.casefold())
 
 
 #============================================
@@ -370,25 +376,20 @@ def slide_credit(places: list[Placement]) -> str:
 
 
 #============================================
-def deck_masthead(course_title: str, deck: slide_lib.native_model.Deck) -> list[str]:
-	"""Identify the master and use its visible title-slide subtitle as the topic."""
-	stem = deck.path.stem
+def deck_masthead(course_name: str, stem: str) -> list[str]:
+	"""Identify the master without copying any authored slide content."""
+	match = re.fullmatch(r"([a-z]+)([0-9]+)", course_name)
+	course_title = f"{match[1].upper()} {match[2]}" if match else course_name.replace("_", " ").title()
 	short_id = stem.split("-", 1)[0][4:].upper()
 	lecture = DECK_IDS.get(stem, short_id)
-	lines = [f"# {course_title} Open Lecture Content image credits for Lecture {lecture}",
-		"", REPORT_MARKER.format(stem), ""]
-	opening_slide = next((slide for slide in deck.slides if not slide.hidden), None)
-	if opening_slide is not None and opening_slide.layout_class == "title-slide":
-		subtitle = next((slide_lib.djot_parser.visible_text(block.inlines) for block in opening_slide.blocks
-			if isinstance(block, slide_lib.native_model.Heading) and block.level == 2), "")
-		if usable_public_text(subtitle):
-			lines.extend([public_text(subtitle), ""])
-	lines.extend([f"Deck `{stem}`", ""])
+	lines = [REPORT_MARKER.format(course_name, stem), "",
+		f"# {course_title} Open Lecture Content image credits for Lecture {lecture}",
+		"", f"Deck `{stem}`", ""]
 	return lines
 
 
 #============================================
-def markdown(course_title: str, deck: slide_lib.native_model.Deck, reviewed: list[tuple[Placement, Review]]) -> str:
+def markdown(course_name: str, stem: str, reviewed: list[tuple[Placement, Review]]) -> str:
 	"""Render only visible, approved attributions. Keep course evidence in the local index."""
 	groups: dict[str, list[Placement]] = {}
 	credits: dict[str, tuple[Evidence, ...]] = {}
@@ -401,19 +402,20 @@ def markdown(course_title: str, deck: slide_lib.native_model.Deck, reviewed: lis
 			credits[placement.sha256] = review.credits
 		else:
 			unresolved += 1
-	lines = deck_masthead(course_title, deck)
+	lines = deck_masthead(course_name, stem)
 	if unresolved == 1:
 		lines.extend(["One visible image placement requires review.", ""])
 	elif unresolved:
 		lines.extend([f"{unresolved} visible image placements require review.", ""])
 	if not groups and not unresolved:
 		lines.extend(["No visible image placements.", ""])
-	if any("-NC" in row.license for rows in credits.values() for row in rows):
+	all_credits = [row for rows in credits.values() for row in rows]
+	if any("-NC" in row.license for row in all_credits):
 		lines.extend(["Images marked NC carry a NonCommercial license.", ""])
-	openstax_rows = [row for rows in credits.values() for row in rows if openstax_material(row)]
-	if openstax_rows:
+	biology_2e = any(openstax_biology_2e(row) for row in all_credits)
+	if biology_2e or any(openstax_material(row) for row in all_credits):
 		lines.append("Access for free at openstax.org.")
-		if any(openstax_biology_2e(row) for row in openstax_rows):
+		if biology_2e:
 			lines.append(markdown_link("OpenStax Biology 2e", BOOK_URL))
 		lines.append("")
 	for digest, places in groups.items():
@@ -462,41 +464,23 @@ def stale_evidence(evidence: dict[str, list[Evidence]],
 
 
 #============================================
-def generated_deck_report(path: pathlib.Path, course_title: str) -> bool:
-	"""Identify this tool's marked reports and its earlier fixed masthead."""
+def generated_deck_report(path: pathlib.Path, course_name: str) -> bool:
+	"""Identify credits generated for this course and filename."""
 	if path.is_symlink() or not path.is_file():
 		return False
 	with path.open(encoding="utf-8", errors="replace") as report:
-		heading = report.readline(1024).rstrip("\n")
-		report.readline(1024)
-		third_line = report.readline(1024).rstrip("\n")
-	prefix = f"# {course_title} Open Lecture Content image credits"
-	if heading.startswith(f"{prefix} for Lecture "):
-		return third_line == REPORT_MARKER.format(path.stem)
-	return heading == prefix and third_line == f"Lecture {path.stem[4:6]}."
+		return report.readline().rstrip("\n") == REPORT_MARKER.format(course_name, path.stem)
 
 
 #============================================
-def warn_stale_reports(output: pathlib.Path, course_title: str, current: set[str]) -> None:
-	"""Flag previous deck credits that have no corresponding master in this run."""
-	for path in sorted(output.glob("*.md")):
-		if (path.stem not in current and ACADEMIC_STEM.fullmatch(path.stem)
-				and generated_deck_report(path, course_title)):
-			print(f"Stale generated report {path} has no current academic master. "
-				"Use a fresh output directory for a current-only report set.", file=sys.stderr)
-
-
-#============================================
-def validate_output(output: pathlib.Path, course_title: str, stems: set[str]) -> None:
-	"""Reject unsafe output paths and files before creating or changing any reports."""
-	path = output.absolute()
-	for component in reversed((path, *path.parents)):
-		if component.is_symlink() or (component.exists() and not component.is_dir()):
-			raise ValueError(f"Unsafe output directory: {component}")
+def validate_output(root: pathlib.Path, output: pathlib.Path, course_name: str, stems: set[str]) -> None:
+	"""Check report ownership and destination paths before writing any files."""
+	if output.is_symlink() or (output.is_relative_to(root) and output.resolve() != output):
+		raise ValueError(f"Redirected output directory: {output}")
 	for stem in stems:
 		path = output / f"{stem}.md"
-		if (path.is_symlink() or (path.exists() and
-				(not generated_deck_report(path, course_title) or path.stat().st_nlink != 1))):
+		if path.is_symlink() or (path.exists() and (
+				not generated_deck_report(path, course_name) or path.stat().st_nlink != 1)):
 			raise ValueError(f"Refusing to overwrite unrelated or unsafe report: {path}")
 	path = output / "placement_audit.tsv"
 	if path.is_symlink() or (path.exists() and (not path.is_file() or path.stat().st_nlink != 1)):
@@ -504,8 +488,11 @@ def validate_output(output: pathlib.Path, course_title: str, stems: set[str]) ->
 	if path.exists():
 		with path.open(encoding="utf-8", errors="replace", newline="") as audit_file:
 			header = tuple(next(csv.reader(audit_file, delimiter="\t"), ()))
-		if header not in (AUDIT_FIELDS, AUDIT_FIELDS[:-2]):
+		if header != AUDIT_FIELDS:
 			raise ValueError(f"Refusing to overwrite unrelated audit: {path}")
+	for path in sorted(output.glob("*.md")):
+		if path.stem not in stems and generated_deck_report(path, course_name):
+			print(f"Stale generated report {path}. Use a fresh output directory.", file=sys.stderr)
 
 
 #============================================
@@ -514,29 +501,17 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 	"""Join the current source placements to evidence before creating any output files."""
 	evidence = read_evidence(evidence_path)
 	reviews = {digest: evidence_review(rows) for digest, rows in evidence.items()}
-	example_digests: dict[str, set[str]] = collections.defaultdict(set)
-	for digest, rows in evidence.items():
-		for row in rows:
-			example_digests[row.asset].add(digest)
+	examples = {row.asset for rows in evidence.values() for row in rows}
 	deck_reports: dict[str, str] = {}
 	audit = []
 	digests: dict[pathlib.Path, tuple[str, str]] = {}
 	used = set()
 	visible = 0
 	unresolved = 0
-	numbered = re.fullmatch(r"([a-z]+)([0-9]+)", course.name)
-	course_title = course.name.replace("_", " ").title()
-	if numbered:
-		course_title = f"{numbered[1].upper()} {numbered[2]}"
-	decks = academic_decks(course, allow_empty=True)
-	warn_stale_reports(output, course_title, {path.stem for path in decks})
-	if not decks:
-		raise ValueError(f"No academic decks found under {course}")
-	for path in decks:
-		deck = slide_lib.djot_parser.parse_deck(path, expand_course_links=False)
-		placements = image_placements(deck, digests)
-		reviewed = [(place, placement_review(place, reviews, example_digests)) for place in placements]
-		deck_reports[path.stem] = markdown(course_title, deck, reviewed)
+	for path in academic_decks(course):
+		placements = deck_placements(path, digests)
+		reviewed = [(place, placement_review(place, reviews, examples)) for place in placements]
+		deck_reports[path.stem] = markdown(course.name, path.stem, reviewed)
 		audit.extend(audit_placement(place, review) for place, review in reviewed)
 		used.update(place.sha256 for place in placements if place.sha256)
 		visible += sum(place.visible_slide is not None for place in placements)
@@ -544,7 +519,8 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 			for place, review in reviewed)
 	placement_count = len(audit)
 	stale = stale_evidence(evidence, digests, root, used)
-	validate_output(output, course_title, set(deck_reports))
+	output = pathlib.Path(os.path.abspath(output))
+	validate_output(root, output, course.name, set(deck_reports))
 	output.mkdir(parents=True, exist_ok=True)
 	for stem, report in deck_reports.items():
 		(output / f"{stem}.md").write_text(report, encoding="utf-8")

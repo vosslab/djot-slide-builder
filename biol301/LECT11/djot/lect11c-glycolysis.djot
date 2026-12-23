@@ -105,39 +105,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
-hidden: true
-@body
-
-![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-hidden: true
-@body
-
-![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
 === layout: section
 
 # Review of Redox Reactions
-
-=== layout: one-panel
-
-# *Redox Energy*
-
-@body
-
-- Breaking bonds requires energy; forming bonds releases energy. Net free-energy change counts all bond and electron changes.
-- Redox reactions can lower free energy overall when electrons transfer to a more stable chemical state.
-- Redox reactions change the electron state of molecules.
 
 === layout: one-panel
 
@@ -155,7 +125,248 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 - Oxidation is loss of electrons (LEO).
 - Reduction is gain of electrons (GER).
 
-On the previous slide, which substance loses an electron?
+In the next reaction, identify the substance that loses electrons.
+
+=== layout: big-image
+
+@image
+
+![NAD+ accepts electrons and a hydrogen to form NADH as an organic substrate is oxidized](assets/lect11c-glycolysis/openstax-nad-redox.jpeg)
+
+@caption
+
+The organic substrate is oxidized as NAD^+^ accepts electrons and is reduced to NADH.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+
+@body
+
+- Electrons from organic compounds are transferred to NAD^+^, a coenzyme.
+- As an electron acceptor, NAD^+^ functions as an oxidizing agent during cellular respiration
+- NADH carries those high-energy electrons to the electron transport chain. Their transfer releases energy that helps power ATP synthesis; NADH is an electron carrier, not ATP.
+
+=== layout: section
+
+# Glycolysis
+
+=== layout: one-panel
+
+# *Importance of Glycolysis*
+
+@body
+
+- Glycolysis is the first step in energy production from glucose
+  - Specifically, it converts glucose into 2 pyruvate molecules
+- Central energy-yielding pathway
+  - Overlaps with pyruvate &#8594; glucose pathway
+- Provides precursors for many biosynthetic pathways
+- Illustrates enzyme catalysis and regulatory mechanisms
+- Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
+
+=== layout: one-panel
+@body
+
+![Step 1 transfers ATP phosphate to glucose to form glucose-6-phosphate](assets/lect11c-glycolysis/openstax-stage01-focus.image.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+
+@body
+
+![The first half of glycolysis spends two ATP as one six-carbon glucose is converted and split](assets/lect11c-glycolysis/openstax-glycolysis-first-half.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# Phosphofructokinase Regulates Glycolysis
+
+@body
+
+- Phosphofructokinase (PFK) catalyzes step 3, the pathway's main rate-limiting control step.
+- High ATP slows PFK; high ADP signals energy demand and favors PFK activity.
+
+@speaker-notes
+
+Connect this control point to the second ATP investment. The pathway can slow when the cell already has abundant ATP.
+
+=== layout: one-panel
+
+# End of Part 1: What Were the Total Inputs and Outputs?
+
+@body
+
+- Predict the first-half ledger: glucose + ?? &#8594; 2 GAP + ??
+- Record the carbon and ATP/ADP totals before the answer appears.
+
+=> appear
+- Glucose + 2 ATP &#8594; 2 GAP + 2 ADP.
+- This simplified ledger tracks carbon and ATP/ADP only; it does not balance protons.
+- Steps 1 and 3 use 2 ATP. All 6 carbons are now in two 3-carbon GAP molecules. No payoff ATP has formed yet, and both GAP molecules continue through the pathway.
+
+=== layout: one-panel
+
+@body
+
+![The second half of glycolysis oxidizes two three-carbon molecules and produces ATP and NADH](assets/lect11c-glycolysis/openstax-glycolysis-second-half.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+@body
+
+![Step 6 oxidizes two GAP molecules and reduces two NAD+ molecules to NADH](assets/lect11c-glycolysis/openstax-stage06-focus.image.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *GAPDH*
+
+@body
+
+![Step 6 oxidizes GAP and reduces NAD+ to NADH](assets/lect11c-glycolysis/openstax-stage06-focus.image.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# GAPDH in BIOL 301
+
+@body
+
+Glyceraldehyde-3-phosphate dehydrogenase is also called GAPDH. It is a protein example used in the BIOL 301 semester-long sequencing project.
+
+=== layout: one-panel
+
+# Glycolysis Investment And Payoff
+
+@body
+
+{table-style=standard}
+| Per glucose | ATP used | ATP formed | NADH formed | Pyruvate formed |
+| --- | --- | --- | --- | --- |
+| Investment phase | 2 | 0 | 0 | 0 |
+| Payoff phase | 0 | 4 | 2 | 2 |
+| Overall totals | 2 | 4 | 2 | 2 |
+
+- Net ATP gain: 4 formed - 2 used = 2 ATP.
+- Carbon: glucose &#8594; 2 pyruvate. Water is also formed.
+- Carrier balance: 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^.
+
+=== layout: one-panel
+
+# Check the Glycolysis ATP Balance
+
+@body
+
+A lab team tracks 3 glucose molecules entering glycolysis. A student says: "The 6 ATP invested plus the 12 ATP formed means 18 net ATP." Correct the claim. For all 3 glucose, show ATP used, ATP formed, net ATP, NADH formed, and pyruvate formed. Explain why you subtract the ATP investment.
+
+Write all five totals (3 min). Compare with a partner, or check each total solo (3 min). Revise one line (2 min).
+
+@speaker-notes
+
+Ask every student to write the five totals before pairing. Listen for students adding ATP used to ATP formed; the sign on the investment is the key error to address. This activity takes 8 minutes.
+
+=== layout: one-panel
+
+# Glycolysis ATP Balance: Feedback
+
+@body
+
+{table-style=standard}
+| For 3 glucose | ATP used | ATP formed | Net ATP | NADH formed | Pyruvate formed |
+| --- | --- | --- | --- | --- | --- |
+| Total | 6 | 12 | 6 | 6 | 6 |
+
+Subtract ATP used from ATP formed: 12 - 6 = 6 net ATP. Do not add the investment to the payoff.
+
+@speaker-notes
+
+Have students revise their first line. Then connect the six NADH to oxidation of two glyceraldehyde-3-phosphate molecules per glucose during the payoff phase.
+
+=== layout: one-panel
+
+# What If One Branch Is Missing?
+
+@body
+
+A model starts with one glucose and spends 2 ATP. Only one of its two GAP branches completes the payoff reactions. Assume that branch produces 2 ATP, 1 NADH, and 1 pyruvate; the other GAP remains unprocessed.
+
+- What are the net ATP and carbon products in this model?
+- Write a prediction (1 minute); compare or revise solo (1 minute).
+
+=> appear
+
+- 2 ATP formed - 2 used = 0 net ATP; 1 NADH forms.
+- One 3-carbon pyruvate and one 3-carbon GAP retain all 6 carbons.
+
+@speaker-notes
+
+This is a bookkeeping model, not a claim that cells normally stop exactly one branch. Ask where the remaining three carbons went before revealing the answer.
+
+=== layout: section
+
+# For next quiz, you must know the order of the 11 molecules in glycolysis
+
+@speaker-notes
+
+The Study Route immediately following this cue contains the full redox review, each of the ten glycolysis steps, and the structure-matching activity. Assign it for quiz preparation. For the live close, jump to Summary.
+
+=== layout: section
+
+# Study Route: Redox and Glycolysis Steps
+
+@speaker-notes
+
+These are the full redox review, individual pathway steps, and molecule-matching activity for independent study. Jump to Summary for the live close.
+
+=== layout: one-panel
+hidden: true
+@body
+
+![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+hidden: true
+@body
+
+![The stages of cellular respiration connect glycolysis to later energy-yielding pathways](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Redox Energy*
+
+@body
+
+- Breaking bonds requires energy; forming bonds releases energy. Net free-energy change counts all bond and electron changes.
+- Redox reactions can lower free energy overall when electrons transfer to a more stable chemical state.
+- Redox reactions change the electron state of molecules.
 
 === layout: one-panel
 
@@ -337,49 +548,6 @@ K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4
 
 K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: big-image
-
-@image
-
-![NAD+ accepts electrons and a hydrogen to form NADH as an organic substrate is oxidized](assets/lect11c-glycolysis/openstax-nad-redox.jpeg)
-
-@caption
-
-Here the organic substrate is X and NAD^+^ is Y: the substrate is oxidized as NAD^+^ accepts electrons and is reduced to NADH.
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-- Electrons from organic compounds are transferred to NAD^+^, a coenzyme.
-- As an electron acceptor, NAD^+^ functions as an oxidizing agent during cellular respiration
-- NADH carries those high-energy electrons to the electron transport chain. Their transfer releases energy that helps power ATP synthesis; NADH is an electron carrier, not ATP.
-
-=== layout: one-panel
-@body
-
-![NAD+ gains electrons and hydrogen to become NADH](assets/lect11c-glycolysis/openstax-nad-redox.jpeg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-![NAD+ accepts electrons to become NADH, which carries them to later reactions before returning as NAD+](assets/lect11c-glycolysis/openstax-nad-redox.jpeg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
 === layout: one-panel
 
 # Where Does the Second Hydrogen Go?
@@ -522,55 +690,6 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
-# Glycolysis
-
-=== layout: one-panel
-
-# *Importance of Glycolysis*
-
-@body
-
-- Glycolysis is the first step in energy production from glucose
-  - Specifically, it converts glucose into 2 pyruvate molecules
-- Central energy-yielding pathway
-  - Overlaps with pyruvate &#8594; glucose pathway
-- Provides precursors for many biosynthetic pathways
-- Illustrates enzyme catalysis and regulatory mechanisms
-- Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
-
-=== layout: one-panel
-@body
-
-![Step 1 transfers ATP phosphate to glucose to form glucose-6-phosphate](assets/lect11c-glycolysis/openstax-stage01-focus.image.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-![The first half of glycolysis spends two ATP as one six-carbon glucose is converted and split](assets/lect11c-glycolysis/openstax-glycolysis-first-half.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-
-@body
-
-![The second half of glycolysis oxidizes two three-carbon molecules and produces ATP and NADH](assets/lect11c-glycolysis/openstax-glycolysis-second-half.jpg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: section
-
 # Glycolysis, Step 1 Glucose &#8594; G6P
 
 === layout: one-panel
@@ -628,19 +747,6 @@ The enzyme speeds glucose-fructose interconversion without changing the equilibr
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
-
-# Phosphofructokinase Regulates Glycolysis
-
-@body
-
-- Phosphofructokinase (PFK) catalyzes step 3, the pathway's main rate-limiting control step.
-- High ATP slows PFK; high ADP signals energy demand and favors PFK activity.
-
-@speaker-notes
-
-Connect this control point to the second ATP investment. The pathway can slow when the cell already has abundant ATP.
-
 === layout: section
 
 # Glycolysis, Step 4 F1,6BP &#8594; DHAP + GAP
@@ -681,52 +787,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
-
-# End of Part 1: What Were the Total Inputs and Outputs?
-
-@body
-
-- Predict the first-half ledger: glucose + ?? &#8594; 2 GAP + ??
-- Record the carbon and ATP/ADP totals before the answer appears.
-
-=> appear
-- Glucose + 2 ATP &#8594; 2 GAP + 2 ADP.
-- This simplified ledger tracks carbon and ATP/ADP only; it does not balance protons.
-- Steps 1 and 3 use 2 ATP. All 6 carbons are now in two 3-carbon GAP molecules. No payoff ATP has formed yet, and both GAP molecules continue through the pathway.
-
 === layout: section
 
 # Glycolysis, Step 6 GAP &#8594; 1,3-BPG GAP + NAD^+^ + P~i~ &#8594; 1,3-BPG + NADH
-
-=== layout: one-panel
-@body
-
-![Step 6 oxidizes two GAP molecules and reduces two NAD+ molecules to NADH](assets/lect11c-glycolysis/openstax-stage06-focus.image.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# *GAPDH*
-
-@body
-
-![Step 6 oxidizes GAP and reduces NAD+ to NADH](assets/lect11c-glycolysis/openstax-stage06-focus.image.svg)
-
-@citation
-
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# GAPDH in BIOL 301
-
-@body
-
-Glyceraldehyde-3-phosphate dehydrogenase is also called GAPDH. It is a protein example used in the BIOL 301 semester-long sequencing project.
 
 === layout: section
 hidden: true
@@ -899,78 +962,6 @@ During glycolysis, for each mole of glucose oxidized to pyruvate
 @citation
 
 A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
-
-=== layout: one-panel
-
-# Glycolysis Investment And Payoff
-
-@body
-
-{table-style=standard}
-| Per glucose | ATP used | ATP formed | NADH formed | Pyruvate formed |
-| --- | --- | --- | --- | --- |
-| Investment phase | 2 | 0 | 0 | 0 |
-| Payoff phase | 0 | 4 | 2 | 2 |
-| Overall totals | 2 | 4 | 2 | 2 |
-
-- Net ATP gain: 4 formed - 2 used = 2 ATP.
-- Carbon: glucose &#8594; 2 pyruvate. Water is also formed.
-- Carrier balance: 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^.
-
-=== layout: one-panel
-
-# Check the Glycolysis ATP Balance
-
-@body
-
-A lab team tracks 3 glucose molecules entering glycolysis. A student says: "The 6 ATP invested plus the 12 ATP formed means 18 net ATP." Correct the claim. For all 3 glucose, show ATP used, ATP formed, net ATP, NADH formed, and pyruvate formed. Explain why you subtract the ATP investment.
-
-Write all five totals (3 min). Compare with a partner, or check each total solo (3 min). Revise one line (2 min).
-
-@speaker-notes
-
-Ask every student to write the five totals before pairing. Listen for students adding ATP used to ATP formed; the sign on the investment is the key error to address. This activity takes 8 minutes.
-
-=== layout: one-panel
-
-# Glycolysis ATP Balance: Feedback
-
-@body
-
-{table-style=standard}
-| For 3 glucose | ATP used | ATP formed | Net ATP | NADH formed | Pyruvate formed |
-| --- | --- | --- | --- | --- | --- |
-| Total | 6 | 12 | 6 | 6 | 6 |
-
-Subtract ATP used from ATP formed: 12 - 6 = 6 net ATP. Do not add the investment to the payoff.
-
-@speaker-notes
-
-Have students revise their first line. Then connect the six NADH to oxidation of two glyceraldehyde-3-phosphate molecules per glucose during the payoff phase.
-
-=== layout: one-panel
-
-# What If One Branch Is Missing?
-
-@body
-
-A model starts with one glucose and spends 2 ATP. Only one of its two GAP branches completes the payoff reactions. Assume that branch produces 2 ATP, 1 NADH, and 1 pyruvate; the other GAP remains unprocessed.
-
-- What are the net ATP and carbon products in this model?
-- Write a prediction (1 minute); compare or revise solo (1 minute).
-
-=> appear
-
-- 2 ATP formed - 2 used = 0 net ATP; 1 NADH forms.
-- One 3-carbon pyruvate and one 3-carbon GAP retain all 6 carbons.
-
-@speaker-notes
-
-This is a bookkeeping model, not a claim that cells normally stop exactly one branch. Ask where the remaining three carbons went before revealing the answer.
-
-=== layout: section
-
-# For next quiz, you must know the order of the 11 molecules in glycolysis
 
 === layout: section
 

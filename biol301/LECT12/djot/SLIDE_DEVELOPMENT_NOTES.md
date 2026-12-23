@@ -123,8 +123,9 @@ continues to apply where the figures are used in the new sequence.
 
 ### December 2026 fresh course pass
 
-- The opening uses an existing course yeast schematic and separates a dough
-  observation from evidence of cell-free fermentation. [Buchner's 1907 Nobel
+- The opening uses native text for the dough observation and holds the pathway
+  art for the feedback. It separates a dough observation from evidence of
+  cell-free fermentation. [Buchner's 1907 Nobel
   lecture, pages 10–11 of the PDF](https://www.nobelprize.org/uploads/2018/06/buchner-lecture.pdf#page=10)
   describes ethanol and carbon dioxide production and the controls for intact
   yeast. The slide does not reproduce the lecture's artwork or wording.

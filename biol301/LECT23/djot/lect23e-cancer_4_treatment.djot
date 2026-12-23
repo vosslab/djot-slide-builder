@@ -51,7 +51,7 @@ Recap the colon lineage, now growing in the liver in the case. Treatment X is de
 
 - Tumor group: 70 fewer cells. Healthy group: 20 fewer.
 - The untreated groups stayed at 100 over the same interval.
-- This is a larger effect on the tumor group in this model. There is also an effect on healthy cells.
+- This is a larger effect on the tumor group in this model. The healthy group also changed.
 
 Keep one line in your case notes: *4. The counts show a difference in selectivity.* What would distinguish slower division from increased death?
 
@@ -80,6 +80,28 @@ Find two healthy tissues in the diagram that a circulating drug can reach.
 @speaker-notes
 
 Ask for gut lining, hair follicles, or blood-forming cells. Local treatment acts in a defined region. Drug exposure and cellular response are separate and can differ between tissue types.
+
+=== layout: two-panels
+
+# Local Treatment Has a Field
+
+@left
+
+External-beam radiation can damage DNA in a defined area. Cells in the field, including nearby healthy cells, can be affected.
+
+Compare this with the circulation diagram. Where would you look for a change in healthy cells in each model?
+
+@right
+
+![External-beam radiation is aimed at a target, with healthy cells nearby in the field](assets/lect23e-cancer_4_treatment/care23-radiation-field.drawn.svg)
+
+@citation
+
+[NCI, Radiation Therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy).
+
+@speaker-notes
+
+Read the answer from the visual: nearby cells in the radiation field versus potentially multiple exposed tissues in systemic treatment. Spend 45 seconds.
 
 === layout: section
 
@@ -190,7 +212,7 @@ Give students 2 minutes to commit before they speak with a partner. Ask them to 
 @body
 
 - Supported: In this fictional sample, more dividing cells were infected (8 vs. 1) and lysed (6 vs. 0).
-- Not established: Why the groups differed, why some infected cells lysed, or how a real treatment would behave.
+- Still open: Why infection and lysis differed, and how a real treatment would behave.
 - Infection and lysis are separate observations.
 
 @citation
@@ -272,6 +294,24 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a marker on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a marker shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some leukemias and lymphomas.
 
+=== layout: two-panels
+
+# Blocking a Growth Signal
+
+@left
+
+- A cell may divide after a growth signal is relayed from a receptor.
+- Some targeted drugs can interrupt a receptor or its signal.
+- A normal cell can carry the same target. Ask which cells were exposed and which cells responded.
+
+@right
+
+![A model shows receptor and internal cellular targets for different treatment approaches](assets/lect23e-cancer_4_treatment/immun23-targeted.drawn.svg)
+
+@citation
+
+[NCI, Targeted Therapy](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies).
+
 === layout: one-panel
 
 # Other Targets in the Same Framework
@@ -290,6 +330,23 @@ CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cel
 @speaker-notes
 
 Treat the examples as conceptual distinctions in cell biology. The infection and lysis exercise uses fictional counts and addresses what can be inferred separately from each outcome.
+
+=== layout: two-panels
+
+# Restoring Blood-Cell Production
+
+@left
+
+![Donor blood-forming cells are infused and can restore production in the recipient.](assets/lect23e-cancer_4_treatment/care23-stem-cell-transplant.drawn.svg)
+
+@right
+
+- Used with chemotherapy or high-dose radiation
+- A blood-forming stem cell transplant can restore blood-cell production after intensive treatment.
+
+@citation
+
+[NCI: stem cell transplant](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant)
 
 === layout: one-panel
 

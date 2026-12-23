@@ -8,45 +8,46 @@ can support.
 
 ### Worked answer
 
-Norway spruce has much more DNA than soybean (19,600 vs. 1,115 Mbp), but fewer listed genes (28,354
-vs. 46,430). So more DNA does not always mean more listed genes. The table gives DNA amount and gene
-count; it does not explain the difference or measure organismal complexity.
+"Norway spruce has more DNA than soybean (19,600 vs. 1,115 Mbp) and fewer reported loci (28,354
+vs. 46,430). The reports use different counting criteria, so these numbers alone cannot settle
+which species has more protein-coding genes under a common definition."
 
-Another useful comparison is soybean and yeast. Soybean has more DNA (1,115 vs. 12 Mbp) and more
-listed genes (46,430 vs. 6,294). One pair cannot establish a general rule or explain why the counts
-differ.
+Also accept that the table has no measure of complexity or test of what caused the difference.
+Soybean vs. yeast (1,115 vs. about 12 Mbp and 46,430 vs. 5,885) follows the proposed trend, so it
+cannot serve as the counterexample.
 
 ### Likely error
 
-"Norway spruce is more complex because it has the most DNA." The table gives DNA amount and gene
-count, not a measure of organismal complexity. One example also cannot show that every large genome
-has fewer genes.
+Treating the reports as a single gene census. Soybean's value includes predicted genes. The
+spruce study used a higher evidence threshold for its 28,354 well-supported loci.
 
 ### Feedback question
 
-Ask, "What do the DNA values and gene counts show? Where does the table measure organismal
-complexity?" DNA amount does not reliably predict gene count in every comparison, and the table does
-not measure whole-organism complexity.
+Ask which part of the claim might change if both species used the same evidence threshold.
 
-## 17C - Which molecule carries the trait?
+Sources for these readings: [Goffeau et al. (1996)](https://pubmed.ncbi.nlm.nih.gov/8849441/),
+[Schmutz et al. (2010)](https://www.ars.usda.gov/research/publications/publication/?seqNo115=246548),
+[Ensembl Plants 63 soybean size estimate](https://jun2026-plants.ensembl.org/Glycine_max/Info/Index),
+and [Nystedt et al. (2013)](https://doi.org/10.1038/nature12211).
+
+## 17C - Did the color change last?
 
 ### Worked answer
 
-DNA is the best-supported carrier of the capsule-producing trait. Destroying DNA stopped transfer,
-while destroying protein or RNA did not. The complete preparation shows that transfer can occur.
-These results support DNA in this case, but do not show the molecular mechanism or rule out every
-limitation of the comparison.
+Group A gives stronger evidence for a heritable change. All 20 cells initially turned blue in
+both groups, but 40 of 40 descendants stayed blue in A and 0 of 40 did in B. Color persisting
+through two generations supports inheritance in this model. The records do not identify DNA or
+any other molecule as the carrier, or show whether the change would persist longer.
 
 ### Likely error
 
-"The complete cell material produced the trait, so DNA, protein, and RNA could each be responsible."
-This overlooks the preparations where researchers destroyed one candidate and checked whether the
-trait still transferred.
+Treating the first color change as evidence for both inheritance and its molecular cause. Both
+lines changed color early. Only A's change persisted in the observations.
 
 ### Feedback question
 
-Ask, "Which treatment stopped transfer, and which left it intact?" DNA destruction stopped transfer;
-protein or RNA destruction did not. This result supports DNA in this case, not every organism.
+Ask, "Which column tells you the color persisted? What kind of evidence would tell you what
+carried the trait?" The two questions call for different observations, as in Lecture 17C.
 
 ## 18B - DNA percentages and base pairing
 
@@ -58,6 +59,9 @@ each is 56% / 2 = 28%.
 The complete answer is A = 28%, T = 28%, G = 22%, C = 22%. The values sum to 100%, and each
 complementary pair is equal.
 
+The second report also sums to 100%, but A = 29% and T = 27% are unequal. That report fails the
+pairing check for fully paired double-stranded DNA.
+
 ### Likely error
 
 A student may subtract only G from 100% and split the remaining 78% among A, T, and C. This misses
@@ -65,8 +69,7 @@ the fact that C must equal G.
 
 ### Feedback question
 
-Ask, "If G is 22%, what is C, and how much remains for A and T?" Subtract G and C from 100%, then
-split what remains equally between A and T; check the total and both pair equalities.
+Ask, "Which check catches a report that adds to 100% but gives unequal partners?"
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -81,6 +84,9 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 | C | Primase | Primase makes the RNA primers that provide a starting point for DNA synthesis. |
 | D | DNA ligase | Ligase seals the remaining joins between Okazaki fragments. |
 
+DNA polymerase adds the first DNA nucleotide to the primer's free 3' end. The new strand grows
+5' to 3', whether it is made continuously or in short fragments.
+
 ### Likely error
 
 A common error is assigning primase to line D because both primers and Okazaki fragments occur on
@@ -88,8 +94,8 @@ the lagging strand. Another error is choosing helicase for line B.
 
 ### Feedback question
 
-Ask, "Is the fragment missing a start, or are two fragments still unjoined?" Primase starts
-synthesis; ligase seals the joins between fragments.
+Ask, "Is the fragment missing its starting 3' end, or did synthesis leave two fragments to
+join?" Primase supplies the starting end. Ligase seals the join afterward.
 
 Ask, "What opens the helix, and what keeps the separated strands from pairing again?" Helicase
 opens the parental DNA; single-strand binding protein holds the strands apart.
@@ -105,35 +111,35 @@ Adapted with background from OpenStax, [Biology 2e](https://openstax.org/details
 
 ### Worked answer
 
-The chromosome contains the same amount of DNA in both observations: replication was complete, and
-no DNA synthesis occurred between them. The DNA became more tightly packed with proteins for
-mitosis. That packing makes the chromosome look thicker; it does not add DNA.
+"DNA amount doubled from 1 to 2 between A and B, across S phase, while the chromosome stayed
+loosely packed. Between B and C the amount stayed at 2 as the replicated chromosome packed
+more tightly with proteins for mitosis."
 
 ### Likely error
 
-"A thicker metaphase chromosome must contain more DNA." DNA amount can increase during S phase, but
-this case compares two later states of the same copied chromosome.
+Using visible thickness as a measure of how much DNA is present. B and C have equal DNA amounts
+and look different.
 
 ### Feedback question
 
-Ask, "When did replication happen, and when were the two observations made?"
+Ask, "Which rows show equal DNA amounts at different levels of compaction?"
 
 ## 19B - Trace a pigment pathway block
 
 ### Worked answer
 
-Mutant X most likely blocks A -> B. Adding A does not help, but adding B or C bypasses the block and
-restores pigment production.
+P blocks A -> B, and Q blocks B -> C. B restores blue in P, while Q needs C or D. The B row
+distinguishes the two blocks. Both lines can use C, so both still have the C-to-D step.
 
 ### Likely error
 
-"The block must be B -> C because the pigment is C." Adding C restores pigment, but that result
-alone would not locate the block.
+Using the D row to locate either block. Supplying the final pigment can produce color regardless
+of which step is blocked.
 
 ### Feedback question
 
-Ask, "What happens when B is added, and which intermediate bypasses the blocked step?" B restores
-pigment production, so the cell can still convert B to C; the block is earlier, at A -> B.
+Ask, "If C could not turn into D, how would supplying C make the cell blue?" The single-pathway
+model lets us locate a block. The result leaves open which gene is responsible.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -141,19 +147,19 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 
 ### Worked answer
 
-The bottom strand is the template: it runs 3' to 5' from left to right, the direction RNA polymerase
-reads. Its complementary RNA product is 5'-A C U G-3'. The top strand is the coding strand; read
-5' to 3', it matches the RNA except that it has T where the RNA has U.
+- Left promoter, moving right: bottom template read `CGTTA` from 3' to 5'. Product `5'-GCAAU-3'`.
+  The RNA's growing 3' end is on the right.
+- Right promoter, moving left: top template read `TAACG` from 3' to 5'. Product `5'-AUUGC-3'`.
+  The RNA's growing 3' end is on the left.
 
 ### Likely error
 
-A student may choose the top strand because it appears first, or copy the template bases into RNA
-without accounting for the strands' opposite directions.
+Complementing the correct strand in the order it is printed, even when polymerase travels left.
 
 ### Feedback question
 
-Ask, "Which strand runs 3' to 5' in the direction polymerase moves, and what RNA sequence pairs
-with it 5' to 3'?" Check that RNA has U, not T.
+Ask, "Which template base does the leftward polymerase reach first?" The first RNA base pairs
+with that T, so the 5' end of the leftward product starts with A.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 

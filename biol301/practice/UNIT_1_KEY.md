@@ -101,14 +101,16 @@ connection than units. Use the spaces between neighbors to check the count.
 
 ### Worked answer
 
-| Use | Classification and structural evidence |
+| Sample | Polymer, use, and structural evidence |
 | --- | --- |
-| Plant structural support | Cellulose: beta (1-4) chains hydrogen-bond into strong fibers in plant cell walls. |
-| Plant energy storage | Amylose: mostly unbranched alpha (1-4) glucose chains; amylopectin: alpha (1-4) chains with alpha (1-6) branches. Both are starch polymers in potato. |
-| Animal energy storage | Glycogen: highly branched, alpha-linked glucose polymer in animal liver and muscle. |
+| A | Amylose, plant storage: mostly unbranched alpha (1-4) chains in starch. |
+| B | Amylopectin, plant storage: alpha (1-4) chains with alpha (1-6) branches in starch. |
+| C | Cellulose, plant support: beta (1-4) chains align and hydrogen-bond into wall fibers. |
+| D | Glycogen, animal storage: highly branched alpha-linked chains in liver and muscle. |
 
-Amylose and amylopectin differ in branching but both contribute to plant energy storage as starch.
-
+A and B differ in branching but are both plant storage polymers in potato starch. Amylase can
+cut alpha (1-4) bonds in A, B, and D; it does not cut the beta (1-4) bonds in C. The stated
+rule does not say that amylase cuts the alpha (1-6) branch points.
 ### Likely error
 
 Classify amylose and amylopectin as different uses because their branching differs.
@@ -254,10 +256,13 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 | Fixed cell, surface texture | SEM; scans a specimen's surface. | Preparation kills it. |
 | Fixed cell, internal structures | TEM; electrons pass through a thin specimen. | Preparation kills it. |
 
+The 150 nm separation is below the stated 200 nm light-microscope resolution limit, so the
+marks cannot be resolved as two. Enlarging the same image does not recover missing detail.
+
 ### Likely error
 
-Select TEM for all specimens because electron microscopes offer high
-resolution.
+Select TEM for all specimens because electron microscopes offer high resolution, or confuse
+display enlargement with resolution.
 
 ### Feedback question
 

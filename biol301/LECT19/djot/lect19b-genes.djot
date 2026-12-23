@@ -112,12 +112,9 @@ The complete table shows the wild-type assignments and all three mutant-class in
 - A &#8594; B &#8594; C. The cell needs C to grow.
 
 {table-style=standard}
-| Supplement | Mutant X growth |
-| --- | --- |
-| None | No |
-| A | No |
-| B | Yes |
-| C | Yes |
+| Supplement | None | A | B | C |
+| --- | --- | --- | --- | --- |
+| Mutant X grows | No | No | Yes | Yes |
 
 - Individual (2 min): identify the blocked conversion. Explain why B and C rescue, but A does not.
 - Compare or revise on your own (2 min): explain how a supplement bypasses the block. Keep your first arrow.
@@ -178,12 +175,12 @@ Some genes encode functional RNAs. Alternative splicing can give one gene more t
 
 @question
 
-Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme hypothesis?
+Which example shows that one gene can yield more than one polypeptide?
 
 - A) A mutation in a single gene can result in a defective protein.
 - B) Alkaptonuria results when individuals lack a single enzyme involved in the catalysis of homogentisic acid.
-- C) Sickle-cell anemia results in defective hemoglobin.
-- D) A single antibody gene can code for different related proteins, depending on the splicing that takes place post-transcriptionally.
+- C) Sickle cell anemia involves a hemoglobin variant.
+- D) Different mRNAs from one antibody heavy-chain gene can specify different forms of its polypeptide.
 
 @answer
 
@@ -380,13 +377,9 @@ Molecule C is the only molecule required for growth.
 - A &#8212;(enzyme X)&#8594; B &#8212;(enzyme Y)&#8594; C &#8212;(enzyme Z)&#8594; D
 - Molecule D is the only molecule required for growth.
 - A mutant in the [gene for enzyme Y]{color=#BF0041} receives which supplement(s) to restore growth?
-  - A) nutrient D only
-  - B) either nutrients A or D
-  - C) either nutrients B or D
-  - D) either nutrients C or D
-  - E) either nutrients B, C, or D
-  - F) either nutrients A, B, or D
-  - G) either nutrients A, C, or D
+- Try each supplement separately. Which restore growth?
+- A) D only. B) A or D. C) B or D. D) C or D.
+- E) B, C, or D. F) A, B, or D. G) A, C, or D.
 
 => appear
 - [Answer\: D]{color=red}

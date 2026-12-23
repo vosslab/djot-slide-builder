@@ -1,6 +1,6 @@
 # BIOL 301 Spring 2027 reading map
 
-Open the linked OpenStax sections online, or use their section numbers in your copy of Biology 2e. Each Practice page number points to a page in the 63-page BIOL 301 Spring 2027 Practice packet; find the activity by case ID in the unit's student practice file.
+Open the linked OpenStax sections online, or use their section numbers in your copy of Biology 2e. Rows marked context, background, or review point to supporting or previously assigned sections. Each Practice page number points to a page in the 63-page BIOL 301 Spring 2027 Practice packet; find the activity by case ID in the unit's student practice file.
 
 ## Unit 1
 
@@ -44,7 +44,7 @@ Student practice: [Unit 2 practice](UNIT_2_STUDENT.md).
 | Mar 16 | **14B** Electron flow | [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) | 27 |
 | Mar 16 | **14C** Photosynthetic ATP production | [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) | 28 |
 | Mar 16 | **14D** Calvin cycle | [8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules) | 29 |
-| Mar 16 | **14E** C3, C4, and CAM plants | [8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules) (context) | 30 |
+| Mar 16 | **14E** C3, C4, and CAM plants | [8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules) (Calvin-cycle context; C3, C4, and CAM in slides) | 30 |
 | Mar 18 | **15B** Cell signaling | [9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors) | 31 |
 | Mar 18 | **15C** Receptor reception | [9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors) | 32 |
 | Mar 18 | **15D** Signal transduction | [9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal) | 33 |
@@ -73,17 +73,17 @@ Student practice: [Unit 3 practice](UNIT_3_STUDENT.md).
 | Apr 15 | **22C** Stages of translation | [15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis) | 49 |
 | Apr 15 | **22D** Mutations, part 2 | [14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair); [15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code) (see also) | 50 |
 | Apr 15 | **22E** Cancer, part 1: what is cancer? | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 51 |
-| Apr 20 | **23B** Cancer, part 1 review | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 52 |
-| Apr 20 | **23C** Cancer, part 2: spread of cancer cells | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 53 |
-| Apr 20 | **23D** Cancer, part 3: types of cancer | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 54 |
-| Apr 20 | **23E** Cancer, part 4: cancer treatment | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 55 |
+| Apr 20 | **23B** Cancer, part 1 review | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (review from 22E) | 52 |
+| Apr 20 | **23C** Cancer, part 2: spread of cancer cells | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (background) | 53 |
+| Apr 20 | **23D** Cancer, part 3: types of cancer | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (background) | 54 |
+| Apr 20 | **23E** Cancer, part 4: cancer treatment | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (background) | 55 |
 | Apr 22 | **24B** Prokaryotic gene expression | [16.1](https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression), [16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) | 56 |
 | Apr 22 | **24C** Eukaryotic gene expression, part 1 | [16.1](https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression), [16.3](https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation), [16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation), [16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation) | 57 |
 | Apr 27 | **25B** Post-translation modification | [16.6](https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) | 58 |
 | Apr 27 | **25C** Developmental biology | [16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation), [43.6](https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development), [43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation); [27.2](https://openstax.org/books/biology-2e/pages/27-2-features-used-to-classify-animals) (axis vocabulary context) | 59 |
 | Apr 29 | **26B** Viruses, part 1 | [21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification), [21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts) | 60 |
 | Apr 29 | **26C** Viruses, part 2 | [21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification), [21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts); [21.3](https://openstax.org/books/biology-2e/pages/21-3-prevention-and-treatment-of-viral-infections) (vaccine and treatment context) | 61 |
-| Apr 29 | **26D** Other pathogens | Selected topics, chapters [21](https://openstax.org/books/biology-2e/pages/21-introduction), [22](https://openstax.org/books/biology-2e/pages/22-introduction), [23](https://openstax.org/books/biology-2e/pages/23-introduction), [24](https://openstax.org/books/biology-2e/pages/24-introduction); [21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification) and [21.4](https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids) cited in deck | 62 |
+| Apr 29 | **26D** Other pathogens | [21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification), [21.4](https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids) (context) | 62 |
 | Apr 29 | **26E** COVID-19 virus content | [21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification), [21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts), [21.3](https://openstax.org/books/biology-2e/pages/21-3-prevention-and-treatment-of-viral-infections) (context) | 63 |
 
 OpenStax Biology 2e, Rice University. Access for free at [openstax.org](https://openstax.org).

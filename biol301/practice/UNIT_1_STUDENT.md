@@ -1,8 +1,8 @@
 # BIOL 301 Unit 1 practice
 
-Start each case on your own. Write an answer and the evidence for it before you discuss.
-Then compare with a partner or review your reasoning solo. Revise or defend your first answer,
-and keep both versions visible.
+Start each case on your own. Write or type an answer and its evidence before comparing with a
+partner or checking the worked key on your own. Revise or defend your answer, and keep both
+versions visible. You may describe a drawing in words or type labeled arrows instead.
 
 ## 02B - Four attractions in a sample
 
@@ -19,7 +19,7 @@ Hydrogen bonds attract a hydrogen bonded to N or O to another N or O.
 
 Work alone for 4 minutes. Name each attraction, say whether it is within a molecule or between
 particles, and give one clue. Then explain what A and B share and how C and D differ. Compare
-answers for 2 minutes. Revise alone for 2 minutes in a second color. Keep your first choices
+answers with a partner or the key for 2 minutes. Revise alone for 2 minutes, marking changes. Keep your first choices
 visible so you can see which clue led you to change an answer.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
@@ -38,7 +38,7 @@ tube.
 | B | 5.0 |
 
 Work alone for 2 minutes. Calculate `[H+]` for both tubes with units. Name the tube with the
-higher concentration and give the fold difference. Compare for 2 minutes, including how the
+higher concentration and give the fold difference. Compare with a partner or the key for 2 minutes, including how the
 negative sign affects the comparison. Revise alone for 1 minute without erasing your first
 answer. Keep both versions visible and check that you used the logarithmic definition of pH.
 
@@ -57,7 +57,7 @@ phosphate.
 
 Work alone for 4 minutes. Match each card to a group and give a structural clue. Use the charge
 result to explain C. Name the group found in ATP-derived material, and explain why C=O alone
-does not identify C. Compare with a partner for 3 minutes. Then revise or defend one answer
+does not identify C. Compare with a partner or the key for 3 minutes. Then revise or defend one answer
 alone for 2 minutes. Keep both versions visible and mark the evidence behind any change.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
@@ -69,29 +69,29 @@ G2, G3, and G4. Each bond forms between neighboring units by dehydration synthes
 one water molecule. Ignore branches and sugar-ring details. Show every unit and connection so
 someone can check your count in the drawing.
 
-Work alone for 1 minute. Draw or list the chain, count its bonds, and state how many
-H<sub>2</sub>O molecules are released. Compare with a partner for 1 minute; point to each
+Work alone for 1 minute. Draw or type the chain, count its bonds, and state how many
+H<sub>2</sub>O molecules are released. Compare with a partner or the key for 1 minute; point to each
 connection as you explain the water count. If working solo, write the explanation yourself.
 Revise for 30 seconds, marking any change or explaining why your count stands. Keep your first
 answer visible and check that you counted connections, not glucose units.
 
 ## 04C - Choose a biopolymer for the job
 
-Classify each glucose polymer by its structural clue and use: plant structural support, plant
-energy storage, or animal energy storage. Two of these polymers occur together in potato starch.
+A lab describes four glucose polymers. Match each sample to amylose, amylopectin, cellulose,
+or glycogen; then classify its use as plant support, plant storage, or animal storage. Human
+amylase cuts alpha (1-4) bonds but not beta (1-4) bonds.
 
-| Material | Structural clue and context |
+| Sample | Structural clue and location |
 | --- | --- |
-| Amylose | Mostly unbranched alpha (1-4) glucose chains; a starch polymer in plants |
-| Amylopectin | Alpha (1-4) glucose chains with alpha (1-6) branches; a starch polymer in plants |
-| Cellulose | Beta (1-4) glucose chains; neighboring chains hydrogen-bond into strong fibers in plant cell walls |
-| Glycogen | Highly branched, alpha-linked glucose polymer; an energy reserve in animal liver and muscle |
+| A | Mostly unbranched alpha (1-4) chains in potato starch |
+| B | Alpha (1-4) chains with alpha (1-6) branches in potato starch |
+| C | Beta (1-4) chains that align and hydrogen-bond into fibers in plant cell walls |
+| D | Highly branched alpha-linked chains stored in animal liver and muscle |
 
-Work alone for 2 minutes. Classify all four materials by use and give a structural clue for
-each. Identify the two polymers in potato starch. Compare for 3 minutes, then revise or defend
-one classification alone for 1 minute. Keep your first choices visible and mark the evidence
-behind any change.
-
+Work alone for 3 minutes. Name each polymer and its use, citing a clue. Explain how the chains
+in C help the wall. Predict which samples contain bonds amylase can cut, and cite the bonds.
+Compare with a partner or check the key for 2 minutes, then revise or defend one answer for 1 minute. Keep your
+first choices visible.
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## 04D - Chill, pack, explain
@@ -107,8 +107,7 @@ exact melting point or prove that either mixture is solid.
 | A | Mostly saturated |
 | B | Mostly cis-unsaturated |
 
-Work alone for 1 minute. Choose the batch more likely to pack closely and give a reason. Sketch
-one chain from each batch. Compare with a partner or challenge your explanation solo for 2
+Work alone for 2 minutes. Choose the batch more likely to pack closely and give a reason. Sketch or describe one chain from each batch. Compare with a partner or challenge your explanation solo for 2
 minutes, then revise or defend it. Use the final minute to write a two-sentence claim and
 explanation. Keep your first choice visible. Check whether your model accounts for the cis bend;
 a double bond does not automatically make a chain pack more tightly.
@@ -131,8 +130,8 @@ structure).
 | Receptor association | A and B associated falls from 95% to 48%; each isolated subunit remains folded |
 
 Work alone for 4 minutes. Make a four-row table with the measured clue, structure level, and a
-possible effect on binding. Circle the observation that most directly explains reduced
-association. Compare with a partner for 3 minutes, then revise or defend one row alone for 2
+possible effect on binding. Mark the observation that most directly measures reduced
+association. Compare with a partner or the key for 3 minutes, then revise or defend one row alone for 2
 minutes. Keep your first table visible. Mark each statement as a measurement or a possible
 consequence; do not present an explanation as an observation.
 
@@ -152,7 +151,7 @@ is not a DNA or RNA polymer.
 | D | Six repeating sugar-phosphate units with bases attached; sugar type unrecorded |
 
 Work alone for 4 minutes. For each card, give a label and clue. Classify it as DNA-type,
-RNA-type, either, or not enough evidence. Compare with a partner for 3 minutes, then revise or
+RNA-type, either, or not enough evidence. Compare with a partner or the key for 3 minutes, then revise or
 defend one choice alone for 2 minutes. Keep your first response visible. Check how phosphate
 distinguishes nucleosides from nucleotides, and how missing evidence limits D's classification.
 
@@ -171,7 +170,7 @@ A technician tested four fractions from a cell-surface preparation. Here are the
 
 A note claims, "Fraction C contains phosphate, so it must be a nucleic acid." Work alone for
 3 minutes. Classify each fraction as protein, carbohydrate, lipid, or nucleic acid. Identify the
-fraction that forms the bilayer and correct the note with two clues from the table. Compare for
+fraction that forms the bilayer and correct the note with two clues from the table. Compare with a partner or the key for
 2 minutes, then revise or defend your correction alone for 1 minute. Keep your first answer
 visible. Check that you used the full composition and observed behavior, since phosphate alone
 does not identify a nucleic acid.
@@ -192,7 +191,7 @@ with internal volume; it does not directly measure transport rate.
 | B | 8 &#181;m |
 
 Work alone for 2 minutes. Calculate each cell's surface area, volume, and ratio with units. Say
-which has more membrane area per unit volume. Compare for 2 minutes and check your squared and
+which has more membrane area per unit volume. Compare with a partner or the key for 2 minutes and check your squared and
 cubed dimensions. Revise alone for 1 minute: explain what the ratio does and does not tell you
 about transport. Keep your first calculations visible and check whether total area alone hid the
 larger cell's greater volume.
@@ -204,8 +203,7 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC
 An aquatic biology team has three pond specimens. A light microscope resolves details about
 200 nm apart and can show living cells. A scanning electron microscope (SEM) scans a specimen's
 surface. Preparation kills it. A transmission electron microscope (TEM) sends electrons through
-a thin specimen to show internal structure. Its preparation also kills the specimen. Choose a
-tool for each question, considering whether the specimen is alive and which view is needed.
+a thin specimen to show internal structure. Its preparation also kills the specimen.
 
 | Specimen | Feature needed |
 | --- | --- |
@@ -213,12 +211,10 @@ tool for each question, considering whether the specimen is alive and which view
 | Fixed microbial cell | Surface texture |
 | Fixed microbial cell | Internal structures |
 
-Work alone for 3 minutes. Make a three-row plan with the specimen, microscope, supporting
-evidence, and one limitation. Compare with a partner for 3 minutes. Point out whether life,
-surface, internal view, or size matters for each choice. Then revise or defend one choice alone
-for 1 minute. Keep your first plan visible and check whether resolution made you overlook the
-living specimen or the difference between surface and internal imaging.
-
+Work alone for 4 minutes. For each specimen, name a microscope, cite a clue, and give a limitation.
+In a separate light image, two marks are 150 nm apart. Could the stated microscope resolve them?
+Would enlarging that image on screen help? Explain. Compare with a partner or check the key for
+3 minutes; revise or defend one answer for 1 minute. Keep your first plan visible.
 ## 06D - Lysosomal cargo routing
 
 A cell makes a digestive enzyme that must work inside a lysosome. The protein begins synthesis
@@ -229,10 +225,8 @@ The Golgi sorts cargo into vesicles for different destinations. Lysosomes contai
 digest macromolecules. A secretory vesicle can instead fuse with the plasma membrane and release
 cargo outside the cell.
 
-Work alone for 2 minutes. Draw the enzyme's route from ribosome to lysosome. Label rough ER,
-both Golgi faces, and each vesicle. Explain its sorting in one sentence. Compare routes with a
-partner for 2 minutes and point to evidence for one arrow. Revise alone for 1 minute and mark a
-changed arrow. Keep your first route visible and check whether you assumed that all cargo leaving
+Work alone for 2 minutes. Draw or type the enzyme's route from ribosome to lysosome. Label rough ER,
+both Golgi faces, and each vesicle. Explain its sorting in one sentence. Compare routes with a partner or the key for 2 minutes and point to evidence for one arrow. Revise or defend one arrow alone for 1 minute. Keep your first route visible and check whether you assumed that all cargo leaving
 the Golgi is secreted.
 
 ## 07B - Nuclear anchor failure
@@ -245,9 +239,9 @@ tension. Intermediate filaments support cell shape and anchor the nucleus and ot
 Microtubules are hollow tubulin rods that support the cell interior, guide vesicle traffic, and
 separate chromosomes during division.
 
-Work alone for 3 minutes. Choose the fiber to restore. Draw the cell before the change, after the
+Work alone for 3 minutes. Choose the fiber to restore. Draw or describe the cell before the change, after the
 change, and after restoration, with the nucleus labeled. Connect your choice to an observation.
-Compare with a partner for 2 minutes: does the evidence point to movement along tracks or stable
+Compare with a partner or the key for 2 minutes: does the evidence point to movement along tracks or stable
 anchorage? Revise or defend alone for 1 minute. Keep your first sketch visible and check that
 you matched the specific failure, not just a general support role.
 
@@ -264,9 +258,8 @@ doublets move relative to one another, not every detail of a living cilium's bea
 | B | Present | Absent | No anchor |
 | C | Absent | Intact | Anchored |
 
-Work alone for 2 minutes. For each model, sketch whether doublets bend, slide without coordinated
-bending, or show no active dynein-driven movement. Explain each prediction. Compare with a
-partner for 2 minutes, then revise or defend one prediction in a second color. Finish with an
+Work alone for 2 minutes. For each model, sketch or describe whether doublets bend, slide without coordinated
+bending, or show no active dynein-driven movement. Explain each prediction. Compare with a partner or the key for 2 minutes, then take 1 minute to revise or defend one prediction, marking changes. Finish with an
 annotated comparison of A, B, and C. Keep your first sketches visible and identify the motor,
 energy source, tracks, and constraints that turn sliding into bending.
 
@@ -283,7 +276,7 @@ pass signals. This project puts barrier integrity first.
 
 Work alone for 3 minutes. Match each culture to a likely affected function and cite the
 evidence. Choose which to investigate first under the project's priority and name a measure to
-confirm your choice. Compare for 3 minutes, then revise or defend your priority alone for 2
+confirm your choice. Compare with a partner or the key for 3 minutes, then revise or defend your priority alone for 2
 minutes. Mark which observation shows leakage, separation, or lost communication.
 
 ## 08B - Classify bacteria from cell-wall evidence
@@ -299,7 +292,7 @@ not identify a species, show disease status, or describe unmeasured traits.
 | B | Thin peptidoglycan layer; outer membrane; pink-red counterstain |
 
 Work alone for 2 minutes. Classify each isolate and cite two observations. Add one limitation of
-the evidence. Compare for 3 minutes and identify the most useful observation for each
+the evidence. Compare with a partner or the key for 3 minutes and identify the most useful observation for each
 classification. Then revise or defend one answer alone for 1 minute. Keep your first table
 visible and check that you used the full pattern of wall and stain evidence, not just the
 presence of peptidoglycan.
@@ -318,7 +311,7 @@ antigen. Rh and other compatibility tests are excluded.
 | O | Neither A nor B antigens |
 
 Work alone for 4 minutes. Make a two-row table predicting whether anti-A binds cells from each
-donor. Connect one result to membrane carbohydrates. Compare for 3 minutes, then revise or
+donor. Connect one result to membrane carbohydrates. Compare with a partner or the key for 3 minutes, then revise or
 defend your explanation alone for 2 minutes. Keep your first prediction visible and check the
 antigen-antibody match. This model does not guide donor selection; real transfusions require
 clinical compatibility testing.
@@ -336,9 +329,10 @@ nitrate uptake, and which transport protein uses ATP.
 | Proton pump | Uses ATP to move H<sup>+</sup> out of the cell |
 | H<sup>+</sup>/NO<sub>3</sub><sup>-</sup> cotransporter | Brings both solutes in; does not split ATP |
 
-Work alone for 3 minutes. Draw an arrow for each solute through the cotransporter. Decide
-whether each moves down or against its relevant gradient. Name the force that directly drives
-nitrate uptake and identify which protein uses ATP. Compare for 3 minutes and explain how the
+Work alone for 3 minutes. Draw or type an arrow for each solute through the cotransporter. Decide
+whether H<sup>+</sup> moves down or against its electrochemical gradient and nitrate moves
+down or against its concentration gradient. Name the force that directly drives
+nitrate uptake and identify which protein uses ATP. Compare with a partner or the key for 3 minutes and explain how the
 pump differs from the cotransporter. Then revise or defend your reasoning alone for 1 minute.
 Keep your first arrows visible and mark the evidence behind any change.
 
