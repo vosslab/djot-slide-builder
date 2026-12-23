@@ -82,7 +82,7 @@ Optional historical and expert context: photorespiration may be an evolutionary 
 
 @right
 
-![C4 pathway illustration](assets/lect14e-photo7-c3_c4_plants/image_001.png)
+![C4 photosynthesis: mesophyll cells capture CO2 in a four-carbon compound; bundle-sheath cells release CO2 to the Calvin cycle.](assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg)
 
 === layout: two-panels
 
@@ -97,14 +97,17 @@ Optional historical and expert context: photorespiration may be an evolutionary 
 
 @right
 
-![C4 pathway illustration](assets/lect14e-photo7-c3_c4_plants/image_001.png)
+![C4 photosynthesis: mesophyll cells capture CO2 in a four-carbon compound; bundle-sheath cells release CO2 to the Calvin cycle.](assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![C4 plant comparison figure](assets/lect14e-photo7-c3_c4_plants/image_002.png)
+![400x microscope image of a maize leaf cross-section showing vascular bundles surrounded by bundle-sheath cells.](assets/lect14e-photo7-c3_c4_plants/zea-leaf-bundle-sheath-400x-bcc.jpg)
 
+@citation
+
+Berkshire Community College Bioscience Image Library, "Bundle Sheaths in Zea Leaf," 400x. CC0.
 @speaker-notes
 
 Keep this original visual in sequence. Invite students to trace where CO~2~ enters and where the Calvin cycle receives it.
@@ -142,21 +145,25 @@ Keep this original visual in sequence. Invite students to trace where CO~2~ ente
 
 @right
 
-![Succulents illustrating CAM plants](assets/lect14e-photo7-c3_c4_plants/image_003_recovered.png)
+![Cacti illustrating CAM plants.](assets/lect14e-photo7-c3_c4_plants/openstax-8-20-cam-cacti.jpg)
 
+@citation
+
+Piotr Wojtkowski. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 === layout: two-panels
 
 # C4 and CAM Plants
 
 @left
 
-![C4 and CAM photosynthesis comparison, showing sugarcane and pineapple and the numbered carbon-capture and Calvin-cycle pathways](assets/lect14e-photo7-c3_c4_plants/image_004_recovered.svg)
+![Original comparison diagram: C4 separates carbon capture by cell type; CAM separates it by time of day.](assets/lect14e-photo7-c3_c4_plants/c4-cam-when-where.drawn.svg)
 
 @right
 
 - *C4:* mesophyll cells capture CO~2~; bundle-sheath cells supply it to the Calvin cycle.
 - *CAM:* capture CO~2~ at night; release it for the Calvin cycle by day.
 - Both use organic acids: *1* capture CO~2~; *2* release it for the Calvin cycle.
+- Either strategy can reduce water loss but carries costs.
 
 === layout: two-panels
 
@@ -172,8 +179,11 @@ Keep this original visual in sequence. Invite students to trace where CO~2~ ente
 
 @right
 
-![Succulents illustrating CAM plants](assets/lect14e-photo7-c3_c4_plants/image_003_recovered.png)
+![Cacti illustrating CAM plants.](assets/lect14e-photo7-c3_c4_plants/openstax-8-20-cam-cacti.jpg)
 
+@citation
+
+Piotr Wojtkowski. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @speaker-notes
 
 Commit before discussion so students can notice whether evidence changes their prediction. Ask partners to name a mechanism and trade-off. The case supplies no comparative yield data; a conditional answer is appropriate.
@@ -209,8 +219,11 @@ Commit before discussion so students can notice whether evidence changes their p
 
 @left
 
-![Photosynthesis overview, connecting leaf gas exchange with light reactions and the Calvin cycle](assets/lect14e-photo7-c3_c4_plants/image_005_recovered.svg)
+![OpenStax Biology 2e overview linking light reactions and the Calvin cycle.](assets/lect14e-photo7-c3_c4_plants/openstax-8-7-photosynthesis.jpg)
 
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @right
 
 - Stomata admit CO~2~; roots supply H~2~O.
@@ -224,19 +237,22 @@ Commit before discussion so students can notice whether evidence changes their p
 
 @body
 
-| Light reactions | Calvin cycle |
-| --- | --- |
-| *Location:* thylakoid membranes | *Location:* stroma |
-| *Inputs:* light, H~2~O, ADP, phosphate, NADP^+^ | *Inputs:* CO~2~, ATP, NADPH |
-| *Products:* O~2~, ATP, NADPH | *Products:* G3P, ADP, phosphate, NADP^+^ (returned to light reactions) |
+| Stage | Where it occurs | Main inputs | Main outputs |
+| --- | --- | --- | --- |
+| Light reactions | Thylakoid membranes | Light, H~2~O, ADP + P~i~, NADP^+^ | O~2~, ATP, NADPH |
+| Calvin cycle | Stroma | CO~2~, ATP, NADPH | G3P, ADP + P~i~, NADP^+^ |
 
-Which molecules carry energy and reducing power from left to right?
+Which molecules carry energy and reducing power from the light reactions to the Calvin cycle?
 
-*Adapted from Pearson Education, Inc., 2014.*
+@citation
+
+OpenStax, _Biology 2e_, §§ 8.2-8.3 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
-ATP carries energy and NADPH carries reducing power from the light reactions to the Calvin cycle. ADP, phosphate, and NADP^+^ return to the light reactions.
+Adapted from the process descriptions in OpenStax, _Biology 2e_, sections 8.2 and 8.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+ATP carries usable energy and NADPH carries reducing power from the light reactions to the Calvin cycle. ADP, P~i~, and NADP^+^ return to the light reactions.
 
 === layout: two-panels
 
@@ -244,8 +260,11 @@ ATP carries energy and NADPH carries reducing power from the light reactions to 
 
 @left
 
-![Numbered cell systems diagram linking photosynthesis, respiration, membrane movement, energy transformations, and an ATP-powered transport pump](assets/lect14e-photo7-c3_c4_plants/image_007_recovered.svg)
+![OpenStax Biology 2e overview of photosynthesis, cellular respiration, and cellular energy flow.](assets/lect14e-photo7-c3_c4_plants/openstax-8-21-cell-energy-flow.png)
 
+@citation
+
+Rao, Ryan, and Tag (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 @right
 
 - Chloroplast photosynthesis *7* stores light energy in sugar and releases O~2~.

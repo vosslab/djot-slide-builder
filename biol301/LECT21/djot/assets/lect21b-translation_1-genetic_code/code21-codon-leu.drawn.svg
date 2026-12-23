@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="537" height="613" viewBox="42 6 537 613" role="img" aria-labelledby="title desc">
+  <title id="title">Leucine tRNA anticodon paired with the CUC mRNA codon</title>
+  <desc id="desc">A simplified tRNA cloverleaf shows leucine attached at the 3-prime end of the acceptor stem at upper left. The T loop is on the left and the D loop on the right. Below, the tRNA anticodon reads 3-prime G A G 5-prime from left to right, antiparallel to the mRNA codon 5-prime C U C 3-prime. Each base is paired with its complement.</desc>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#15232e">
+    <rect x="226" y="18" width="88" height="48" rx="24" fill="#f2d5a5" stroke="#80541e" stroke-width="3"/>
+    <text x="270" y="51" font-size="29" font-weight="700">Leu</text>
+    <text x="420" y="48" font-size="23" font-weight="700">amino acid</text>
+    <text x="232" y="101" font-size="25" font-weight="700">3&#8242;</text>
+    <text x="388" y="125" font-size="25" font-weight="700">5&#8242;</text>
+    <text x="452" y="149" font-size="30" font-weight="700" fill="#087f72">tRNA</text>
+
+    <text x="82" y="239" font-size="20" font-weight="700">T loop</text>
+    <text x="538" y="239" font-size="20" font-weight="700">D loop</text>
+
+    <text x="310" y="405" font-size="24" font-weight="700" fill="#087f72">tRNA anticodon</text>
+    <text x="136" y="475" font-size="24" font-weight="700">3&#8242;</text>
+    <text x="484" y="475" font-size="24" font-weight="700">5&#8242;</text>
+    <text x="222" y="475" font-size="34" font-weight="700" fill="#087f72">G</text>
+    <text x="310" y="475" font-size="34" font-weight="700" fill="#087f72">A</text>
+    <text x="398" y="475" font-size="34" font-weight="700" fill="#087f72">G</text>
+    <text x="222" y="548" font-size="34" font-weight="700" fill="#245b9e">C</text>
+    <text x="310" y="548" font-size="34" font-weight="700" fill="#245b9e">U</text>
+    <text x="398" y="548" font-size="34" font-weight="700" fill="#245b9e">C</text>
+    <text x="136" y="548" font-size="24" font-weight="700">5&#8242;</text>
+    <text x="484" y="548" font-size="24" font-weight="700">3&#8242;</text>
+    <text x="310" y="608" font-size="24" font-weight="700" fill="#245b9e">mRNA codon</text>
+  </g>
+
+  <g fill="none" stroke="#087f72" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- One backbone runs from the 5&#8242; end through the D and anticodon arms, then the T arm to the attached 3&#8242; end. -->
+    <path d="M347 116 V190 C375 188 391 188 405 204 C423 224 415 253 393 264 C379 271 363 263 347 252 V320 C347 350 333 365 310 372 C287 365 273 350 273 320 V252 C257 263 241 271 227 264 C205 253 197 224 215 204 C229 188 245 188 273 190 V66"/>
+  </g>
+  <g fill="none" stroke="#8fd3c8" stroke-width="2.5" stroke-linecap="round">
+    <path d="M280 136 H340 M280 152 H340 M280 168 H340"/>
+    <path d="M280 270 H340 M280 287 H340 M280 304 H340"/>
+  </g>
+  <g fill="none" stroke="#15232e" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round">
+    <path d="M222 487 V518 M310 487 V518 M398 487 V518"/>
+  </g>
+  <path d="M175 562 H445" stroke="#245b9e" stroke-width="8" stroke-linecap="round"/>
+</svg>

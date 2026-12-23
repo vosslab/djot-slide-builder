@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="935" height="408" viewBox="91 96 935 408" role="img" aria-labelledby="desc">
+  <title id="desc">Pre-mRNA processing produces mature mRNA with a 5 prime cap and poly-A tail</title>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
+    <text x="100" y="125" font-size="28" font-weight="700">Pre-mRNA</text>
+    <path d="M225 185H900" stroke="#A84B4B" stroke-width="12" stroke-linecap="round"/>
+    <rect x="320" y="158" width="130" height="54" rx="12" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
+    <rect x="560" y="158" width="125" height="54" rx="12" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
+    <text x="385" y="194" text-anchor="middle" font-size="22">exon</text><text x="622" y="194" text-anchor="middle" font-size="22">exon</text>
+    <rect x="450" y="158" width="110" height="54" rx="12" fill="#E8EDF0" stroke="#617985" stroke-width="3" stroke-dasharray="7 5"/>
+    <text x="505" y="194" text-anchor="middle" font-size="22">intron</text>
+    <path d="M550 255V315" stroke="#42657B" stroke-width="5"/>
+    <path d="M535 300L550 320L565 300" fill="none" stroke="#42657B" stroke-width="5"/>
+    <text x="620" y="294" font-size="23">spliceosome removes intron; exons join</text>
+    <text x="100" y="405" font-size="28" font-weight="700">Mature mRNA</text>
+    <path d="M300 425H820" stroke="#A84B4B" stroke-width="12" stroke-linecap="round"/>
+    <path d="M285 405L300 425L285 445L270 425Z" fill="#E8C85B" stroke="#8D762B" stroke-width="3"/>
+    <text x="300" y="490" text-anchor="middle" font-size="22">5&#8242; cap</text>
+    <text x="845" y="438" font-size="23" fill="#8D762B">AAAAAA</text>
+    <text x="830" y="490" text-anchor="middle" font-size="22">poly-A tail at 3&#8242; end</text>
+  </g>
+</svg>

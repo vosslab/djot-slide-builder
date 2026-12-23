@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:cdml xmlns:ns0="urn:ferrum:cdml" version="26.07"><ns0:standard font_family="Atkinson Hyperlegible Next" font_size="38" line_color="#111111" line_width="3.2px" area_color="none" />
+  <ns0:paper type="custom" orientation="landscape" size_x="292.806" size_y="486.833" crop_svg="1" crop_margin="28" />
+  <ns0:molecule id="792-d">
+    <ns0:atom id="792-d-c1" name="C" show="yes">
+      <ns0:point x="365.0" y="202.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-c2" name="C" show="yes">
+      <ns0:point x="365.0" y="290.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-c3" name="C" show="yes">
+      <ns0:point x="365.0" y="378.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-c4" name="C" show="yes">
+      <ns0:point x="365.0" y="466.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-c5" name="C" show="yes">
+      <ns0:point x="365.0" y="554.0" z="0" />
+    </ns0:atom>
+    <ns0:compact-group id="792-d-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+      <ns0:point x="365.0" y="642.0" />
+    </ns0:compact-group>
+    <ns0:atom id="792-d-o-carbonyl" name="O" show="yes">
+      <ns0:point x="420.0" y="154.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-h-aldehyde" name="H" show="yes">
+      <ns0:point x="307.0" y="159.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-o2" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <ns0:point x="443.0" y="290.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-h2" name="H" show="yes">
+      <ns0:point x="287.0" y="290.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-o3" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <ns0:point x="287.0" y="378.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-h3" name="H" show="yes">
+      <ns0:point x="443.0" y="378.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-o4" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <ns0:point x="443.0" y="466.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-h4" name="H" show="yes">
+      <ns0:point x="287.0" y="466.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-o5" name="O" show="yes" hydrogens="on" explicit_hydrogens="1">
+      <ns0:point x="443.0" y="554.0" z="0" />
+    </ns0:atom>
+    <ns0:atom id="792-d-h5" name="H" show="yes">
+      <ns0:point x="287.0" y="554.0" z="0" />
+    </ns0:atom>
+    <ns0:bond id="792-d-b0" start="792-d-c1" end="792-d-c2" type="n1" />
+    <ns0:bond id="792-d-b1" start="792-d-c2" end="792-d-c3" type="n1" />
+    <ns0:bond id="792-d-b2" start="792-d-c3" end="792-d-c4" type="n1" />
+    <ns0:bond id="792-d-b3" start="792-d-c4" end="792-d-c5" type="n1" />
+    <ns0:bond id="792-d-b4" start="792-d-c5" end="792-d-ch2oh-6" type="n1" />
+    <ns0:bond id="792-d-b5" start="792-d-c1" end="792-d-o-carbonyl" type="n2" />
+    <ns0:bond id="792-d-b6" start="792-d-c1" end="792-d-h-aldehyde" type="n1" />
+    <ns0:bond id="792-d-b7" start="792-d-c2" end="792-d-o2" type="n1" />
+    <ns0:bond id="792-d-b8" start="792-d-c2" end="792-d-h2" type="n1" />
+    <ns0:bond id="792-d-b9" start="792-d-c3" end="792-d-o3" type="n1" />
+    <ns0:bond id="792-d-b10" start="792-d-c3" end="792-d-h3" type="n1" />
+    <ns0:bond id="792-d-b11" start="792-d-c4" end="792-d-o4" type="n1" />
+    <ns0:bond id="792-d-b12" start="792-d-c4" end="792-d-h4" type="n1" />
+    <ns0:bond id="792-d-b13" start="792-d-c5" end="792-d-o5" type="n1" />
+    <ns0:bond id="792-d-b14" start="792-d-c5" end="792-d-h5" type="n1" />
+  </ns0:molecule>
+  </ns0:cdml>

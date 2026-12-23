@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<title>Light lifts electrons to a higher energy state</title>
+<desc>An original staircase analogy: two light inputs raise an electron marker, and carrier steps take it downhill toward NADPH. The drawing is qualitative.</desc>
+<rect width="1200" height="640" fill="#ffffff" />
+<path d="M105 495H245V180H390L520 310H650V155H800L930 440H1080" fill="none" stroke="#6d5a8f" stroke-width="15" stroke-linejoin="round" />
+<g fill="#f3c64e" stroke="#8d6800" stroke-width="4"><circle cx="180" cy="495" r="26" /><circle cx="330" cy="180" r="26" /><circle cx="580" cy="310" r="26" /><circle cx="720" cy="155" r="26" /><circle cx="1000" cy="440" r="26" /></g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324a" text-anchor="middle"><text x="180" y="555">water</text><text x="330" y="240">PS II</text><text x="580" y="370">carrier transfer</text><text x="720" y="215">PS I</text><text x="1000" y="505">NADPH</text></g>
+<g stroke="#bd7900" stroke-width="7" fill="none"><path d="M180 450V205" /><path d="M580 265V180" /></g>
+<g fill="#bd7900"><path d="M168 209l12-24 12 24z" /><path d="M568 184l12-24 12 24z" /></g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#bd7900" text-anchor="middle"><text x="180" y="330">light input</text><text x="580" y="170">light input</text></g>
+<g font-family="Arial,sans-serif" font-size="18" fill="#17324a" text-anchor="middle"><text x="450" y="240">energy released</text><text x="860" y="340">energy released</text></g>
+</svg>

@@ -2,6 +2,16 @@
 
 [IMAGE_REPLACEMENT_CHECKLIST.md](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Active artwork credit inventory
+
+Slide numbers follow current Djot order. Artwork credits identify image sources; concept readings, activity data, and factual references remain separate. Course diagrams without documented individual creator or license are credited as course artwork only.
+
+- **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The matching trp/lac schematic set derives from existing course artwork with no documented individual creator; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
+- **24B external artwork:** Slides 8 and 11 use OpenStax Figure 6.21; slide 15 uses Figure 16.4; slide 33 uses Figure 16.6. Each source is OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
+- **24C course diagrams:** Slides 6-7, 10, 14-20, 23, 27-34, 40-44, 46-47, 49-53, 59-62, and 64-68 use original course diagrams. The matching-image placements on slides 43-44 and 46-47 repeat the same course diagram. Current records do not establish an individual artist credit or a license grant for these diagrams. OpenStax citations on these slides support concepts; the enhancer exercise uses data from Neil R. Voss, Biology Problems, [exercise](https://biologyproblems.org/) and [license](https://biologyproblems.org/license/), CC BY 4.0. The data source does not establish the artwork creator.
+- **24C external artwork:** Slide 13 uses Robert P. Goodsell's nucleosome illustration, RCSB PDB entry 1KX5, [direct source](https://www.rcsb.org/structure/1KX5), CC BY 4.0. Current refresh records identify the other placed diagrams as original course artwork; OpenStax is cited for concepts, not as their artist or licensor. No active Pearson figure placement is established by the current Djot map; the older notes about Pearson credits on slides 43-44 and legacy images on slides 50-53 are superseded.
+
+
 ## [lect24b-prok_gene_expression.djot](lect24b-prok_gene_expression.djot)
 
 OpenStax, *Biology 2e*, sections 16.1 and 16.2 supports regulation of gene expression, operons,
@@ -17,15 +27,7 @@ relationship alone does not establish direct molecular binding.
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) contain the related transfer practice and instructor
 key.
 
-No close Biology Problems question matches this operon focus; no BPQ item is adapted. The legacy
-figures were checked against
-`../../old/Current-Unit_3-Spring_2024/lect24b-prok_gene_expression.pdf`.
-Recovered single-figure SVGs map to PDF pages 8, 9, 18, 19, 39, 40, 54, and 59; the active _trp_ and
-CAP activation crops preserve labels and leaders from pages 53 and 58. Existing visible Pearson
-credits remain. The legacy figures' exact source edition and reuse license are unverified, so no new
-reuse claim is made.
-
-The full credit for Fig 18-2 remains visible on slide 11 alongside the complete recovered drawing.
+No close Biology Problems question matches this operon focus; no BPQ item is adapted. Current 24B image placements and source-specific credits are listed above. Earlier Pearson figure and Fig. 18-2 credit notes refer to the archived slide source and do not describe the active artwork inventory.
 
 Slide 8 replaces its incomplete Pearson feedback figure with the unchanged OpenStax Figure 6.21
 already taught in Lecture 11B. The local JPEG copy matches the 11B image byte for byte; both slides
@@ -68,42 +70,11 @@ copied. The standalone transfer task and key are in
 [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md).
 
-Recovered figures come from
-`../../old/Current-Unit_3-Spring_2024/lect24c-euk_gene_expression_1.pdf`:
-physical pages 3-5, 13, 25-27, 37-40, 45-49, 55-56, and 60-64. The page 38-40 crops retain their
-printed Pearson credits; complete page 38 and 39 crops preserve outcome labels, and page 40 includes
-a thin remnant of the source-page gradient at the outer edges. Page 37 has no visible source credit,
-so none was added. Other recovered Pearson figures retain their printed credits. The legacy figures'
-exact source edition and reuse license are unverified.
+Older archive comparisons traced some previous 24C figures to Pearson pages, but those source-page crops are not the active course diagrams documented above. Current active artwork and source gaps are described in the credit inventory.
 
-Slides 49, 64, and 68 replace label-free legacy diagrams on physical PDF pages 45, 60, and 64,
-respectively. The imported artwork lost its labels, so it no longer communicated the stages and
-outcomes needed for the lesson. Legacy page 45 emphasized RNA processing; page 60 emphasized mRNA
-degradation and translation; page 64 gave an overall summary of regulation. Slide 49 now uses the
-original `processing-focus.drawn.svg` sequence: chromatin modification, transcription, and highlighted
-RNA processing in the nucleus. Slide 64 uses `message-fates.drawn.svg`: a processed cytoplasmic mRNA
-can be degraded or translated, with protein processing and later degradation on the translation path.
-Slide 68 uses the original `expression-summary.drawn.svg` to connect chromatin access, transcription,
-RNA processing, mRNA degradation or translation, protein processing, and protein degradation. It asks
-how two cells with the same DNA can make different proteins; one answer is that different chromatin
-accessibility can change transcription and pre-mRNA output. These diagrams are schematic: ordering
-organizes the concepts, while regulatory and molecular activities can overlap. The archive pages have
-no separate visible credit; the source lineage traces to Pearson, but the exact edition and reuse
-license are unverified. No Pearson credit is added to the original replacement artwork.
+Slides 49, 64, and 68 use the active course diagrams `splice24-nuclear-stages.svg`, `splice24-mrna-fates.svg`, and `splice24-regulation-summary.svg`. They connect chromatin access, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation. The figures are schematic: ordering organizes concepts while regulatory and molecular activities can overlap. Their individual creator and license are not established; earlier Pearson figure references describe archival images, not these active diagrams.
 
-Slides 43 and 44 intentionally repeat the five-gene enhancer image: slide 43 asks students to compare
-the shared promoter and gene regions with the varying enhancer elements; slide 44 asks them to compare
-the order of enhancer elements and leads into the simplified matching model on slide 45. Both retain
-the image's printed Pearson credit. Slide 60 replaces a cartoon that said introns are always discarded
-with OpenStax Figure 16.12, extracted from
-`biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member
-`word/media/rId28.so` (JPEG, 800 x 760; SHA-256
-`2dfb02c27dd8c52d57ae124034ab3e0275c94024567369993e5227bad155cc4d`), matching
-`_temp/biol301_refresh/book-contact/figure_index.tsv`. The slide asks students to compare exon
-skipping in the top pair and intron retention in the bottom pair, connecting alternative splicing to
-Lecture 20C's RNA-processing sequence. It does not ask students to memorize the five modes or infer
-protein products. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at
-openstax.org."
+Slides 43-44 repeat the course enhancer-matching diagram; slides 46-47 reuse it for the related student task. The pattern data come from the cited Biology Problems exercise under CC BY 4.0; the diagram artwork has no established individual creator credit or license. Slide 60 uses the course diagram `splice24-splice-comparisons.svg` to compare exon skipping and intron retention. OpenStax section 16.5 supports the concept, but is not the artwork source.
 
 ## Teaching sources and scope
 

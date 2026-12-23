@@ -27,13 +27,10 @@ retained lipid question adapts the clue from
 `problems/matching_sets/biochemistry/macromolecules-biol301.yml`. Its following explanation
 identifies the preceding BPQ-derived question. OpenStax Figures 3.2 and 3.3 are new, unchanged
 images showing glucose dehydration to maltose and maltose hydrolysis to glucose. Their visible
-credits retain the OpenStax CC BY-NC-SA 4.0 attribution. The two older imported figures remain,
-including the nutrition label and generic polymer illustration whose creators and rights are not
-established in the local record. The 2024 source
-`biol301/old/Current-Unit_1-Spring_2024/lect04b-polymers.pdf`, pages 4-5 and
-8-9, supports those retained figures and the restored Pearson dehydration/hydrolysis chain
-diagrams.
-The Pearson footer reads Copyright 2011 Pearson Education, Inc.
+credits retain the OpenStax CC BY-NC-SA 4.0 attribution. The nutrition-label screenshot and generic polymer illustration are no longer placed; their
+legacy files remain as source history only. The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04b-polymers.pdf`, pages 4-5
+and 8-9, provides concept and sequence context for dehydration synthesis and hydrolysis. Current
+placements are the course drawings and OpenStax figures referenced in the Djot deck above.
 
 The wording no longer implies that every carbohydrate is a polymer. The hydrolysis feedback
 tracks water-derived H and OH onto the two exposed ends. The final count conserves all five
@@ -49,31 +46,15 @@ revision. It adapts
 `problems/matching_sets/biochemistry/polysaccharides.yml`. Potato starch contains both amylose
 and amylopectin; the answer key names both rather than forcing a one-to-one match.
 
-The 2024 source is the archived
-`biol301/old/Current-Unit_1-Spring_2024/lect04c-carbs.pdf`. Pages 12, 19, 26,
-28, 30, 32, 33, 36, and 39 support recovered figures for sugar classes
-(Figure 5.3), disaccharide synthesis (5.5), starch and glycogen (5.6a-c), alpha/beta glucose
-(5.7a), starch/cellulose linkages (5.7b, including c), cellulose microfibrils (5.6c), and chitin
-(5.8). The source figure sequence and labels are retained in the recovered crops. Those crops
-carry the visible credit "Campbell Biology; Pearson." All 25 original image files remain. Nine
-original placements were mapped to corresponding recovered labeled figures; eight still use
-those recovered crops and the cellulose microfibril placement now uses OpenStax Figure 3.10.
-The replaced recovered crop `assets/lect04c-carbs/recovered-figure-5.6c.svg` and original
-imported image `assets/lect04c-carbs/image_021.jpg` remain in the assets folder. OpenStax Figure
-3.10 replaces the p37 micrograph with a diagram of aligned cellulose chains, hydrogen bonds,
-and bundling into a microfibril. Its image data comes from
-`biol301/old/OpenStax/biology-2e/3-2-carbohydrates.docx`, member `word/media/rId65.so`.
-OpenStax Biology 2e, section 3.2, "Carbohydrates":
-https://openstax.org/books/biology-2e/pages/3-2-carbohydrates. The source caption credits
-Ryan, K., Rao, A., and Hawkins, A., Department of Biology, Texas A&M University. The printed
-credit reads "Ryan, Rao, and Hawkins (Texas A&M University); OpenStax, Biology 2e (CC
-BY-NC-SA 4.0). Access for free at openstax.org."
+The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04c-carbs.pdf` provides
+concept and sequence context for sugar classes, disaccharide synthesis, starch and glycogen,
+alpha/beta glucose, cellulose, and chitin (pages 12, 19, 26, 28, 30, 32, 33, 36, and 39). Current
+slide art is linked directly in the Djot source. OpenStax Figure 3.10 is used on the cellulose
+microfibril slide; its source is OpenStax *Biology 2e*, Section 3.2, [Carbohydrates](https://openstax.org/books/biology-2e/pages/3-2-carbohydrates). The caption credits Ryan, Rao, and Hawkins, Department of Biology, Texas A&M University; the slide credit reads "Ryan, Rao, and Hawkins (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org."
 
 The accompanying explanation says long, unbranched chains align and hydrogen-bond into plant
-cell-wall microfibrils. The original `image_021.jpg` micrograph remains in the assets folder
-with its "Campbell Biology; Pearson" credit, along with the replaced recovered crop. Its 0.5
-micrometre scale bar measures the micrograph field, not a cellulose fibril. The adjacent p36
-molecular diagram remains in place. The sugar ratio statement is qualified for many simple
+cell-wall microfibrils. The 0.5 micrometre scale-bar statement belongs to the historical source
+micrograph, not a cellulose fibril. The sugar-ratio statement is qualified for many simple
 carbohydrates. The alpha/beta and starch-enzyme/cellulose comparisons were corrected from the
 section text and source diagrams.
 
@@ -92,12 +73,11 @@ partner comparison. The next saturation/packing slides provide feedback. "Which 
 Molecules Are Lipids?" retains its A-G stimulus and following classification feedback. Both BPQ
 adaptations use `problems/matching_sets/biochemistry/macromolecules-biol301.yml`.
 
-The 2024 source is the archived
-`biol301/old/Current-Unit_1-Spring_2024/lect04d-lipid.pdf`. It was checked against
-the 41-slide import. Recovered labeled components show glycerol/fatty-acid dehydration (source
-slide 5), saturated/unsaturated fat (slide 10), phospholipid structure (slide 25), and bilayer
-(slide 27). Slides 27 and 31 now use unchanged OpenStax Figures 3.19 and 3.20, respectively, to
-connect the molecular views with bilayer orientation in sequence. Figure
+The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04d-lipid.pdf` provides
+concept and sequence context for glycerol/fatty-acid dehydration (source slide 5),
+saturated/unsaturated fat (slide 10), phospholipid structure (slide 25), and bilayer (slide 27).
+Current slides 27 and 31 use OpenStax Figures 3.19 and 3.20, respectively, to connect the molecular
+views with bilayer orientation in sequence. Figure
 3.19's R is generalized; the slide explicitly identifies choline as the phosphate-attached group
 in the class phosphatidylcholine example and retains the original identifiers for phosphate,
 glycerol, fatty-acid tails, the cis-bond bend, hydrophilic head, hydrophobic tails, structural
@@ -109,21 +89,13 @@ The figure assets were extracted byte-for-byte from
 `assets/lect04d-lipid/openstax-3-19.png` (SHA-256
 `90a16a6b03fc061688b920ecb51946f416057fc4669ce14d44739424372f6440`) and
 `word/media/rId79.so` became `assets/lect04d-lipid/openstax-3-20.jpg` (SHA-256
-`54347a68bd709e71d059a2e2c804869b9cbf1ae45ebe53c083cc41faf60d57e`). Both hashes match
-`_temp/biol301_refresh/book-contact/figure_index.tsv`. The 2026 OpenStax PDF, pages 3-4, verifies
+`54347a68bd709e71d059a2e2c804869b9cbf1ae45ebe53c083cc41faf60d57e`). Both hashes match the extracted source media. The 2026 OpenStax PDF, pages 3-4, verifies
 the textbook's CC BY-NC-SA 4.0 terms and the required "Access for free at openstax.org."
 attribution; neither figure caption names an additional creator. The visible slide credit is
 "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org."
 
-The former imported phospholipid-structure image, `assets/lect04d-lipid/image_014.jpg`, remains
-untouched and unused; its footer reads "© Pearson Education, Inc. 2014," and no separate reuse
-license was verified in this source check. The former
-bilayer drawing, `assets/lect04d-lipid/recovered-phospholipid-bilayer.svg`, was a recovered
-component from the 2024 source slide 27 and also remains untouched. All other original assets
-remain. The hydrogenation sequence now says high trans-fat intake increases coronary heart
-disease risk, rather than ranking risk without support. This claim uses the World Health
-Organization's [Trans fat fact sheet](https://www.who.int/news-room/fact-sheets/detail/trans-fat/).
-The feedback notes that margarine formulations vary. No individual health advice is given.
+The hydrogenation sequence says high trans-fat intake increases coronary heart disease risk,
+with support from the World Health Organization's [Trans fat fact sheet](https://www.who.int/news-room/fact-sheets/detail/trans-fat/). The feedback notes that margarine formulations vary. No individual health advice is given.
 
 ## [lect04e-protein.djot](lect04e-protein.djot)
 
@@ -143,25 +115,9 @@ section scopes its 20 standard amino acids to the standard genetic code, consist
 21B, and labels the generalized model as an alpha-amino acid with its shared central-carbon groups
 and variable R group.
 
-The 2024 source is `biol301/old/Current-Unit_1-Spring_2024/lect04e-protein.pdf`.
-Recovered components from source slides 39, 40, 46, 47, 52, 55-57, 59-62, and 65 retain the
-original figures and credits while excluding most slide chrome. Slides 40 and 46 required
-figure-only page crops after the SVG preview lost the A model and rendered blank, respectively.
-The slide 40 notes identify A and B as alpha helices, C and D as beta-sheet arrangements, and E
-as containing alpha helices. The original course-source credits include Copyright 2006 Pearson
-Education, Inc., publishing as Pearson Benjamin Cummings. Slide 47 retains its H. Freeman and
-Company, *Biochemistry: A Short Course*, First Edition (2010) credit. The source slide 66 TEM
-photo has no separate visible creator or license and is identified as an original course-slide
-image without a distinct rights claim. The PDB poster retains its source title, "Molecular
-Machinery: A Tour of the Protein Data Bank."
-
-The recovered TEM particle micrograph on slide 73 comes from slide 67 of
-`biol301/old/Current-Unit_1-Spring_2024/lect04e-protein.odp`, embedded as
-`Pictures/100000000000030000000300FA85D824.png`. Its bytes match the source (SHA-256
-`ad6191b8748a9bea67bc34302afe2e5905382b58fc18d66c318feb03f4355c0c`). The source image is
-unannotated, so students locate repeating particle views themselves rather than relying on marks.
-It has no separate visible creator or license; the on-slide citation does not make a broader
-rights claim.
+The archived `biol301/old/Current-Unit_1-Spring_2024/lect04e-protein.pdf` provides concept
+and sequence context for secondary structure, folding, denaturation, chaperonins, and structure
+determination. Current secondary-structure models are in `assets/lect04e-protein/secondary-structure-models.svg` (slide 41). The TEM instrument photo on slide 72 is `assets/lect04e-protein/cc04-72-tem-microscope.jpg`, credited on-slide to Johannes Schneider under CC BY-SA 4.0. The slide 73 hSVCT1 image is `assets/lect04e-protein/cc04-73-tem-protein-orientations.png`, credited on-slide to Boggavarapu et al., PLOS ONE 8(10): e76427 (2013), Figure 3A, CC BY 4.0; it retains the source annotations and 100 nm scale bar. The PDB poster crops retain their source title, "Molecular Machinery: A Tour of the Protein Data Bank."
 
 Slides 5 and 6 replace the imported protein-role collages with two labeled 2 by 2 icon sets and
 native role bullets. The original `image_001.jpg` and `image_002.jpg` remain in the assets folder.
@@ -180,6 +136,4 @@ panels.
 
 Unchanged OpenStax Figures 3.26, 3.28, 3.29, and 3.30 are credited on-slide under CC BY-NC-SA
 4.0. They respectively show sickle-cell hemoglobin sequence/aggregation, secondary backbone
-folds, tertiary side-chain interactions, and the four levels of protein structure. Rights for
-retained third-party course figures remain tied to their visible original credits. This note
-does not establish broader reuse rights.
+folds, tertiary side-chain interactions, and the four levels of protein structure. Their source credits remain visible on the corresponding slides.

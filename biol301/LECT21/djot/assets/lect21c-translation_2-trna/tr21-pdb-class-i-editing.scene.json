@@ -1,0 +1,66 @@
+{
+  "width": 1800,
+  "height": 1350,
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "framing": {
+    "margin": 72
+  },
+  "fog": {
+    "front": 1,
+    "back": 1
+  },
+  "outlines": {
+    "kernel": 3
+  },
+  "shadows": {
+    "brightness_floor": 0.58
+  },
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.14,
+        0.4,
+        0.66
+      ],
+      "radius": 1.1
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.0,
+        0.48,
+        0.4
+      ],
+      "radius": 0.75
+    },
+    {
+      "selector": {
+        "kind": "polymer"
+      },
+      "omit": true
+    },
+    {
+      "selector": {
+        "kind": "hetero"
+      },
+      "omit": true
+    }
+  ]
+}

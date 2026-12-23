@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<title>Cross-section of a thylakoid membrane</title>
+<desc>Original cross-section: the thylakoid membrane separates stroma from lumen. Photosystems and electron carriers sit in the membrane, while ATP synthase spans it and provides a proton return path.</desc>
+<rect width="1100" height="650" fill="#ffffff" />
+<rect x="65" y="100" width="970" height="155" rx="22" fill="#d9eee9" /><rect x="65" y="255" width="970" height="130" fill="#b7c7cb" stroke="#17324a" stroke-width="3" /><rect x="65" y="385" width="970" height="200" rx="22" fill="#e9e3f3" />
+<text x="92" y="150" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324a">STROMA: lower H+</text><text x="92" y="475" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324a">THYLAKOID LUMEN: higher H+</text>
+<g fill="#ffffff" stroke="#245f86" stroke-width="4"><rect x="185" y="220" width="128" height="200" rx="22" /><rect x="410" y="235" width="110" height="170" rx="18" /><rect x="615" y="220" width="128" height="200" rx="22" /><rect x="835" y="195" width="145" height="250" rx="42" /></g>
+<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle" font-weight="700"><text x="249" y="300" font-size="25">PSII</text><text x="249" y="340" font-size="21">water source</text><text x="465" y="305" font-size="21">cytochrome</text><text x="465" y="338" font-size="21">b6f</text><text x="679" y="300" font-size="25">PSI</text><text x="679" y="340" font-size="21">light input</text><text x="907" y="290" font-size="23">ATP</text><text x="907" y="323" font-size="23">synthase</text></g>
+<path d="M907 500V425" stroke="#167d8d" stroke-width="7" /><path d="M895 430l12-25 12 25z" fill="#167d8d" /><text x="935" y="495" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#17324a">H+ return</text>
+
+</svg>

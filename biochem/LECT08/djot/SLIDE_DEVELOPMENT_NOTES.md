@@ -106,7 +106,7 @@ record each deck's original slide inventory.
 - 08B deck slide 57 places the separate ketone-alcohol hemiketal and
   aldehyde-alcohol hemiacetal figures together. Preserve both as distinct
   structures; the source PNGs remain in the asset folder and the live slide
-  uses the same-stem drawn SVGs. The later hemiacetal motion trial is a separate
+   uses the same-stem drawn SVGs. The later hemiacetal motion example is a separate
   slide and should not be conflated with this paired static comparison.
   `../../../output/biochem_reactions.tsv` records both slots.
 - 08D deck slide 13 uses a drawn SVG for the copper oxidation-state cue and

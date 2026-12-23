@@ -3,8 +3,7 @@
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 Practice materials: [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The revised cover and slide 2 in each deck, and
-the final practice versions, define current scope and task wording.
+[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The current Djot decks and final practice versions define scope and task wording.
 
 ## [lect17a-2027_biol301_announcements.djot](lect17a-2027_biol301_announcements.djot)
 
@@ -23,9 +22,8 @@ OpenStax credit.
 The deck compares chromosome number, DNA amount, and approximate protein-coding-gene counts. Its
 45-second individual / 60-second partner / 20-second revision task tests human, corn, and rice
 values; adjacent feedback supports rejecting a simple DNA-to-gene-count rule and limits inference
-to the reported data. The final standalone task supersedes the earlier draft: use the teaching
-dataset's yeast, soybean, and Norway spruce rows; write two sentences; work alone 2 minutes,
-compare 2 minutes, then revise 1 minute. The key's feedback rejects complexity rankings and causal
+to the reported data. The final standalone task uses the teaching dataset's yeast, soybean, and Norway spruce rows;
+write two sentences; work alone 2 minutes, compare 2 minutes, then revise 1 minute. The key's feedback rejects complexity rankings and causal
 claims. Values are historical teaching data, not current database estimates.
 
 Slides 52-53 keep two source records distinct. Slide 52 credits Spring 2024 BIOL 301 Lecture 17B,
@@ -37,9 +35,21 @@ _Genome Size Spreadsheet_ (Sheet1), whose rows supply human (3,080 Mbp, 20,338 g
 activity therefore preserve distinct source records and purposes.
 
 No close Biology Problems question is listed for genome-size or gene-count comparisons in the
-Spring 2027 match map. No BPQ content or project path applies. Retained artwork is in
-`assets/lect17b-genome_sizes/`; no new figure was added or recovered, and existing embedded credits
-remain. Source artwork rights were not newly verified.
+Spring 2027 match map. No BPQ content or project path applies. ## Active image provenance
+
+- Slides 6, 14-18, 23, 29-30, 35-36, 48, 50, 52, and 60 use original course diagrams and charts. Creator: Codex, using instructor-provided lecture wording and values. No external image source was used. Slide 18 is a count-based schematic, not an evidence-based species karyotype; the source and data behind the detailed band patterns in the earlier figure are not recorded.
+- Slides 37-46 use fictional instructional schematics and synthetic examples. They contain no real personal information and cite no external image source.
+- Slides 19, 20, 22, 28, and 32 use externally sourced photographs. Each was scaled only; no other image edits are recorded. No image in this group has a NonCommercial (NC) license.
+
+| Slide | Creator | Source | License |
+| --- | --- | --- | --- |
+| 19 | Thouny | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Jack_jumper_in_anthill_1.JPG) | CC BY-SA 3.0 |
+| 20 | Yercaud-elango | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Ophioglossum_reticulatum-fern-yercaud-salem-India.JPG) | CC BY-SA 4.0 |
+| 22 | Microman12345 | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Haemophilus_influenzae_sputum_1000x_edited.jpg) | CC BY-SA 4.0 |
+| 28 | JSutton93 | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:South_American_lungfish_(Lepidosiren_paradoxa).jpg) | CC BY-SA 4.0 |
+| 32 | Alpsdake | [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Paris_japonica_(flower_s5).jpg) | CC BY-SA 4.0 |
+
+The on-slide photo credits name each creator and license. CC BY-SA applies to these photographs; observe the applicable attribution and ShareAlike terms when reusing or adapting them.
 
 Slides 6 and 30 define a genome as the complete DNA set, including noncoding regions, and avoid
 implying that every human cell has a diploid nucleus. The Human Genome Project began in October
@@ -50,13 +60,9 @@ reference when structural variation is included ([NHGRI, Human Genomic Variation
 Slide 36's retained cross-species graphic gives gene-sharing percentages without a comparison
 method in the slide material, so it is not evidence for the same whole-genome identity measure.
 
-Slides 37-45 retain historical consumer-genotyping and personal-report examples for instructor-led
-local use. They describe selected-marker reports, not whole-genome sequencing; do not ask students
-to submit specimens or personal reports. Treat legacy health-result screens as examples, not
-medical guidance or diagnosis. Slides 56-60 preserve historical estimates: the roughly 1.5% value
-is protein-coding sequence, not a fraction of genes or all functional DNA. The two retained
-category breakdowns use different groupings, and the source for the text breakdown is not
-identified in the retained slide material.
+Slides 56-60 preserve historical estimates: the roughly 1.5% value is protein-coding sequence, not
+a fraction of genes or all functional DNA. The two retained category breakdowns use different
+groupings, and the source for the text breakdown is not identified in the retained slide material.
 
 ## [lect17c-dna_major_experiments.djot](lect17c-dna_major_experiments.djot)
 
@@ -74,11 +80,12 @@ transfer task with supplied results: 2 minutes alone, then 2 minutes comparing a
 solo alternative). The key limits the conclusion to the supplied case.
 
 No close BPQ match is listed; no Biology Problems project path or adapted BPQ credit applies.
-Recovered Griffith stages are `assets/lect17c-dna_major_experiments/griffith-stage-1.svg`
-through `griffith-stage-5.svg`, built from the retained `image_001.jpg`. The five placements retain
-the printed `Copyright 2011 Pearson Education, Inc.` line. The T2-cycle art is
-`assets/lect17c-dna_major_experiments/image_002.png`; its source is the legacy 2024 lecture deck,
-slide 18 / PDF page 18, but its creator and license are unknown. The electron micrograph
-`image_003.jpg` and Hershey-Chase figures `image_004.jpg` through `image_006.jpg` retain Pearson
-copyright lines. These are inherited materials; visible credit does not establish reuse permission.
+
+## Active image provenance
+
+- Slides 9-13 use independently drawn course vector figures by Codex, based on the Griffith experiment in OpenStax, *Biology 2e*, section 14.1, Figure 14.3, [Historical Basis of Modern Understanding](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding). The five cumulative stages preserve experiment order and reveal timing. They contain no embedded images and reuse no Pearson artwork. The visible OpenStax credit identifies the source and CC BY-NC-SA 4.0 license; the NonCommercial condition applies.
+- Slides 29-31 use course-created Hershey-Chase figures by Codex, based on OpenStax, *Biology 2e*, section 14.1, Figure 14.4, [Historical Basis of Modern Understanding](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding). License: CC BY-NC-SA 4.0; the NonCommercial condition applies. The three cumulative figures preserve experiment order and reveal timing.
+- Slide 23 uses an original four-stage lytic-cycle schematic based on OpenStax, *Biology 2e*, section 21.2, Figure 21.10: [Virus Infections and Hosts](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts). License: CC BY-NC-SA 4.0; the NonCommercial condition applies. Changes: the lytic branch is simplified to attachment, DNA entry, copying and protein production, and assembly and release.
+- Slide 24 uses the T2 phage micrograph by SnaxMikn: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg). License: CC BY-SA 4.0. The JPEG is unchanged; its 100 nm scale bar remains visible. This license has no NonCommercial condition.
+
 

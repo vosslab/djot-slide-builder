@@ -257,7 +257,7 @@ the graduation notice's first-two-weeks window for these assignments.
   `source source_me.sh && python3 -m slide_lib.refresh_weather PATH_TO_ANNOUNCEMENT_DECK.djot`,
   review the diff, then run the same command with `--write` to save it. Use the generated
   `big-image` slides as written, with one published NWS graphic and its complete description as
-  the editable caption on each slide. Verify that the slides are visible immediately before the
+  the Djot caption on each slide. Verify that the slides are visible immediately before the
   icebreaker and that each separate NWS citation records today's retrieval date. The helper saves
   quality-90 WebP snapshots at the original PNG dimensions in `shared/assets/weather_story/`.
   The weekly master pins those snapshots and builds use the saved files offline.
@@ -280,7 +280,7 @@ the graduation notice's first-two-weeks window for these assignments.
   `{{course_url:key}}`. Show the complete clickable URL on the slide and place any explanatory
   label beside it. Run `source source_me.sh && python3 -m pytest tests/test_djot_visible_urls.py`
   to catch links that hide their destinations in weekly announcements and shared episode slides.
-- Lint, build editable ODP and PDF, inspect changed slides, and verify order and hidden groups.
+- Lint, build ODP and PDF, inspect changed slides, and verify order and hidden groups.
   Record the source schedule, changed visibility, build warnings, and verification in the
   lecture review. Run Python with `source source_me.sh && python3`; run every LibreOffice build
   outside the sandbox. Use root `_temp/` for review artifacts.

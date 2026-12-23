@@ -103,7 +103,7 @@ Ask, "Can we conclude two in five die of cancer?" No: SEER's 39.2% estimates lif
 
 @right
 
-![A yellow cartoon hand raises two fingers beside a large number two](assets/lect22e-cancer_1_defined/image_001.png)
+![An original bar chart compares 2019 deaths from heart disease and cancer](assets/lect22e-cancer_1_defined/c22e-2019-leading-causes.drawn.svg)
 
 @citation
 
@@ -179,7 +179,7 @@ Chronic lung disease refers to chronic lower respiratory diseases (CLRD).
 
 @image
 
-![Age-adjusted death rates for leading causes in 2019 and 2020; cancer declines from 146.2 to 144.1 deaths per 100,000 standard population](assets/lect22e-cancer_1_defined/image_002.png)
+![Two panels compare U.S. cancer death counts and age-adjusted rates in 2019 and 2020](assets/lect22e-cancer_1_defined/c22e-rate-vs-count.drawn.svg)
 
 @caption
 
@@ -200,11 +200,11 @@ The death count is the number of deaths; the age-adjusted rate is a comparison p
 
 @body
 
-![A central cell cluster is surrounded by colored arrows naming cancer-associated traits](assets/lect22e-cancer_1_defined/image_003.jpg)
+![Six labeled boxes summarize the original cancer-associated capabilities described in 2000](assets/lect22e-cancer_1_defined/c22e-original-six.drawn.svg)
 
 @citation
 
-[Hanahan and Weinberg, Cell (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/) (six concepts; image origin unconfirmed).
+Original course schematic based on [Hanahan and Weinberg, _Cell_ (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/).
 
 === layout: one-panel
 
@@ -325,7 +325,11 @@ Ask: What can change in a cancer cell without a new DNA mutation? Its pattern of
 
 @right
 
-![A crowded blue cell mass rises through an orderly layer of pink epithelial cells](assets/lect22e-cancer_1_defined/image_004.png)
+![H&E histology shows invasive dermal nests of squamous-cell carcinoma with keratinization](assets/lect22e-cancer_1_defined/c22e-invasive-histology.jpg)
+
+@citation
+
+Mikael Häggström, CC0 1.0.
 
 === layout: two-panels
 
@@ -335,7 +339,15 @@ Ask: What can change in a cancer cell without a new DNA mutation? Its pattern of
 
 @right
 
-![A person makes an exaggerated open-mouthed expression beneath a movie caption](assets/lect22e-cancer_1_defined/image_005.png)
+![A schematic shows abnormal cell growth forming a mass among surrounding tissue cells](assets/lect22e-cancer_1_defined/c22e-tumor-mass.drawn.svg)
+
+@speaker-notes
+
+A tumor is a mass of abnormal cell growth. A mass can be benign or malignant; leukemia may not form a solid tumor.
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 10.4.
 
 === layout: one-panel
 
@@ -358,14 +370,22 @@ Ask: What can change in a cancer cell without a new DNA mutation? Its pattern of
 
 @right
 
-![A compact round cluster of tumor cells is surrounded by normal cells](assets/lect22e-cancer_1_defined/image_006.png)
+![A compact localized cell mass is surrounded by normal tissue cells](assets/lect22e-cancer_1_defined/c22e-benign-focus.drawn.svg)
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 10.4.
 
 === layout: one-panel
 
 
 @body
 
-![A table compares benign and malignant tumors with rounded and irregular cell-cluster diagrams](assets/lect22e-cancer_1_defined/image_007.jpg)
+![Schematic diagrams compare a localized benign tumor with an invasive malignant growth](assets/lect22e-cancer_1_defined/c22e-benign-malignant.drawn.svg)
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 10.4.
 
 === layout: one-panel
 
@@ -396,7 +416,11 @@ If both daughters keep dividing, the pool grows.
 
 @body
 
-![Side-by-side tissue diagrams contrast orderly layers with an irregular mass above the basal layer](assets/lect22e-cancer_1_defined/image_008.jpg)
+![Side-by-side schematics compare an orderly epithelial basal layer with disrupted tissue growth](assets/lect22e-cancer_1_defined/c22e-tissue-order-and-growth.drawn.svg)
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 10.4.
 
 === layout: two-panels
 
@@ -410,7 +434,11 @@ If both daughters keep dividing, the pool grows.
 
 @right
 
-![A textured spherical cell sits beside a clustered group of smaller round cells](assets/lect22e-cancer_1_defined/image_009.jpg)
+![A schematic compares a damaged cell that undergoes apoptosis with one that survives and divides](assets/lect22e-cancer_1_defined/c22e-apoptosis-fates.drawn.svg)
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, sections 10.4 and 16.7.
 
 @speaker-notes
 
@@ -483,7 +511,11 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-![Oncogene activation mechanisms](assets/lect22e-cancer_1_defined/oncogene_activation.svg)
+![Oncogene activation mechanisms](assets/lect22e-cancer_1_defined/c22e-oncogene-activation.drawn.svg)
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 16.7.
 
 === layout: one-panel
 
@@ -499,7 +531,15 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @body
 
-![Ras signaling pathway](assets/lect22e-cancer_1_defined/ras_signaling.svg)
+![Ras signaling pathway](assets/lect22e-cancer_1_defined/c22e-ras-signaling.drawn.svg)
+
+@speaker-notes
+
+This simplified diagram traces a growth cue through Ras and relay proteins to gene expression and cell division. Hyperactive Ras can keep the relay active after the cue; the pathway is not a specific cancer case.
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 16.7.
 
 === layout: section
 
@@ -526,7 +566,6 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 === layout: two-panels
 
-# [*TP53 and p53*]{color=#C0504D}
 
 @left
 
@@ -537,15 +576,26 @@ Expected answer: The second row: a coding change makes each protein molecule mor
 
 @right
 
-![A three-dimensional protein complex is shown in contact with a short DNA helix](assets/lect22e-cancer_1_defined/image_012.png)
+![A schematic traces the TP53 gene to p53 protein binding regulatory DNA](assets/lect22e-cancer_1_defined/c22e-tp53-to-p53.drawn.svg)
+
+@citation
+
+OpenStax, _Biology 2e_, section 10.4 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
-# *How p53 Helps Control the Cell Cycle*
 
 @body
 
-![p53 cell-cycle checkpoint pathway](assets/lect22e-cancer_1_defined/p53_checkpoint.svg)
+![p53 cell-cycle checkpoint pathway](assets/lect22e-cancer_1_defined/c22e-p53-checkpoint.drawn.svg)
+
+@speaker-notes
+
+This simplified G1/S checkpoint pathway shows possible p53 responses. Cell outcomes depend on context.
+
+@citation
+
+Original course figure; OpenStax, _Biology 2e_, section 10.4.
 
 === layout: section
 
@@ -608,23 +658,22 @@ Ask students to compare their initial claim and evidence with the sample reasoni
 
 === layout: stacked-panels
 
-# *Hallmarks of Cancer*
 
 @top
 
-![Cancer gene effects](assets/lect22e-cancer_1_defined/cancer_gene_effects.svg)
+![A course-authored map connects gene-regulated processes to effects on cell behavior](assets/lect22e-cancer_1_defined/c22e-gene-effects.drawn.svg)
+
+@citation
+
+Hanahan, _Cell_ (2026).
 
 @bottom
 
 How can telomere maintenance help a cancer cell keep dividing?
 
-@citation
-
-Figure: Copyright 2006 Pearson Education, Inc. Framework: [Hanahan, Cell (2026)](https://doi.org/10.1016/j.cell.2025.12.049).
-
 @speaker-notes
 
-Full figure credit: Spring 2024 course PDF, p. 39; Copyright (c) 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course figure. Framework: [Hanahan, _Cell_ (2026)](https://doi.org/10.1016/j.cell.2025.12.049).
 The genes and pathways shown can contribute to one or more of the nine functional capabilities in the 2026 framework; a gene effect is not itself a capability or a complete cancer diagnosis. Ask students to connect telomere maintenance with replicative immortality. Expected answer: maintaining chromosome ends can help a cell keep dividing beyond typical limits; it is one contribution, not a sufficient condition for cancer.
 
 === layout: one-plus-two-panels
@@ -638,15 +687,19 @@ The genes and pathways shown can contribute to one or more of the nine functiona
 
 @top-right
 
-![Bright points mark the ends of pale chromosome-like structures against a dark field](assets/lect22e-cancer_1_defined/image_015.png)
+![Bright points mark the ends of pale chromosome-like structures against a dark field](assets/lect22e-cancer_1_defined/c22e-telomere-fish.jpg)
 
 @bottom-right
 
-![A large enzyme complex surrounds a chromosome end with a short template and added building blocks](assets/lect22e-cancer_1_defined/image_016.png)
+![An original schematic shows telomerase RNA guiding extension of a chromosome-end repeat](assets/lect22e-cancer_1_defined/c22e-telomerase-mechanism.drawn.svg)
 
 @citation
 
-[Douglas Hanahan, Cell (2026)](https://doi.org/10.1016/j.cell.2025.12.049).
+[Padilla-Nash & Ried, NCI](https://www.nigms.nih.gov/image-gallery/2626), [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Diagram: BIOL 301, after OpenStax 14.5.
+
+@speaker-notes
+
+Photo: Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/); used unaltered for noncommercial teaching. Schematic: original course figure; concept checked against OpenStax, _Biology 2e_, section 14.5. Framework reference: [Douglas Hanahan, _Cell_ (2026)](https://doi.org/10.1016/j.cell.2025.12.049).
 
 === layout: section
 

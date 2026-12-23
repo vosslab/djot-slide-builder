@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc"><title id="title">Energy shifts through a roller coaster</title><desc id="desc">Four positions on a roller coaster are paired with qualitative potential and kinetic energy bars, not numerical measurements.</desc><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
+<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
+</defs>
+<path d="M45 250Q175 250 230 80Q280 250 390 250Q500 250 560 120Q625 250 715 250Q820 250 910 78" fill="none" stroke="#496f9d" stroke-width="12" stroke-linecap="round"/>
+<g fill="#bd7312" stroke="#263746" stroke-width="4"><circle cx="135" cy="231" r="12"/><circle cx="230" cy="80" r="12"/><circle cx="440" cy="237" r="12"/><circle cx="910" cy="78" r="12"/></g>
+<text class="small center" x="135" y="205">1</text><text class="small center" x="230" y="49">2</text><text class="small center" x="440" y="210">3</text><text class="small center" x="910" y="47">4</text>
+<text class="body" x="54" y="323">Potential</text><text class="body" x="54" y="374">Kinetic</text>
+<g fill="#496f9d"><rect x="200" y="300" width="120" height="22"/><rect x="380" y="270" width="120" height="52"/><rect x="560" y="300" width="120" height="22"/><rect x="740" y="270" width="120" height="52"/></g>
+<g fill="#087f8c"><rect x="200" y="326" width="120" height="52"/><rect x="380" y="356" width="120" height="22"/><rect x="560" y="326" width="120" height="52"/><rect x="740" y="356" width="120" height="22"/></g>
+<text class="small center" x="260" y="420">qualitative model</text><text class="small center" x="620" y="420">height and speed trade off</text></svg>

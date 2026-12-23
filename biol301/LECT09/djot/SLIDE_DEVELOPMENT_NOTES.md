@@ -4,109 +4,38 @@
 
 ## [lect09b-membranes_1.djot](lect09b-membranes_1.djot)
 
-- Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), section
-  5.1, "Components and Structure." It supports the fluid mosaic model, phospholipid/protein/
-  carbohydrate organization, membrane fluidity, recognition, and receptors. The assigned BPQ is
-  `problems/multiple_choice_statements/cell_biology/membrane_diffusion.yml`. The slide adapts
-  only the O2 versus Na+ bilayer-permeability contrast and limits the question to an intact
-  protein-free bilayer. Water and ethanol are omitted because their permeability is relative.
-- Activity. "Predict: What Crosses A Protein-Free Bilayer?" Students choose and record a reason
-  individually for 30 seconds, compare for 60 seconds, and revise for 30 seconds before adjacent
-  feedback. Barkley and Major (2018), Chapter 2, "Integrating Lectures and Active Learning,"
-  section "Asking Students Questions," informs the individual-then-peer response pattern.
-- The original membrane sequence, questions and reveal behavior, 29 image assets, and credits
-  remain. On p11, OpenStax Figure 5.2 replaced the original `image_004.jpg` placement. The
-  original image remains in the assets folder with its embedded Pearson credit. The replacement
-  image data comes from `word/media/rId23.so` in
-  `biol301/old/OpenStax/biology-2e/5-1-components-and-structure.docx`. OpenStax Biology 2e,
-  section 5.1, "Components and Structure":
-  https://openstax.org/books/biology-2e/pages/5-1-components-and-structure. The source caption
-  credits Rao, A., Ryan, K., Fletcher, S., Hawkins, A., and Tag, A., Department of Biology,
-  Texas A&M University. The printed credit reads "Rao, Ryan, Fletcher, Hawkins, and Tag (Texas
-  A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org."
-  The labeled integral protein shows a hydrophobic region against the bilayer interior and
-  hydrophilic regions extending into fluid on both sides.
-  The 2024 PDF and oldviews confirm source pages 7-16, 21-24, 26, 29-30, 33, and 40-43.
-  Figure-specific anchors include the repaired phospholipid bilayer at source slide 6, Frye-Edidin
-  mixing at source slide 7, the self-labeled protein figure at source slide 21, cell recognition
-  at source slide 40, and the ABO / HIV-CCR5 examples at source slides 42-43. Pearson credits
-  embedded in the original figures remain except the p11 placement, which uses the recorded
-  OpenStax Figure 5.2 replacement described above.
-- Import repair. The original phospholipid diagram's head/tail relationship is restored as
-  editable text. "Scamblase" is corrected to "Scramblase" and "more fluid that" to "more fluid
-  than." Source slide 42's universal wording is limited to packed red-cell ABO antigens, with
-  plasma-antibody compatibility restored to the explanation. Source slide 43 qualifies the
-  CCR5 claim so receptor absence is not presented as a universal guarantee of HIV resistance.
-  The He Jiankui panel was shortened while retaining the source image and link. Speaker notes
-  keep the December 2019 sentence and fine details. The [Supreme People's Court of China notice](https://english.court.gov.cn/2019-12/31/c_761907.htm)
-  supports the sentence and fine. Historical import flags in `import_report.json` remain as
-  records. The source notes that the flagged content was compared against the 2024 PDF. The
-  source PDF comparison retains the He Jiankui image and timeline context.
+- Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), section 5.1, "Components and Structure." It supports the fluid mosaic model, phospholipid/protein/carbohydrate organization, membrane fluidity, recognition, and receptors. The assigned BPQ is `problems/multiple_choice_statements/cell_biology/membrane_diffusion.yml`. The slide adapts only the O2 versus Na+ bilayer-permeability contrast and limits the question to an intact protein-free bilayer. Water and ethanol are omitted because their permeability is relative.
+- Activity. "Predict: What Crosses A Protein-Free Bilayer?" Students choose and record a reason individually for 30 seconds, compare for 60 seconds, and revise for 30 seconds before adjacent feedback. Barkley and Major (2018), Chapter 2, "Integrating Lectures and Active Learning," section "Asking Students Questions," informs the individual-then-peer response pattern.
+- The membrane sequence, questions, reveals, and answer timing remain. The active figures and provenance are recorded by source slide below; obsolete Pearson-era image descriptions do not describe the current original course drawings.
+
+### Active figure provenance by source slide
+
+- Slide 5: OpenStax Figure 5.2, extracted from the local Biology 2e section 5.1 DOCX. Its bytes match the indexed source image (SHA-256 `6833112e70dc787e405fb80b6857843724bfdbb84d4bcb8e32ba5a7df28827db`). Source: [OpenStax Biology 2e, section 5.1](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure). The printed credit names Rao, Ryan, Fletcher, Hawkins, and Tag, Department of Biology, Texas A&M University. Credit states CC BY-NC-SA 4.0, including NonCommercial, and OpenStax access attribution. This is textbook figure artwork.
+- Slide 7: OpenStax Figure 5.4, same source page. Printed caption says modification of work by Mariana Ruiz Villareal. Credit states CC BY-NC-SA 4.0, including NonCommercial, and OpenStax access attribution.
+- Slide 10: `course_marker_mixing.svg`, original BIOL 301 course diagram; no external visual source is claimed.
+- Slides 11-20, 25-28, 31-33, 35-39, and 43-48: original course drawings by Neil R. Voss, created for this lecture. They cover protein orientation, freeze fracture, lipid motion and scramblase, tail packing and cholesterol, protein topology, channels, signaling, recognition, ABO antigen/antibody patterns, HIV entry, and the He Jiankui case. These are original explanatory diagrams, not OpenStax figure art; OpenStax section 5.1 is a conceptual reading source. Slide 34 has two distinct views: an original side-view schematic by Neil R. Voss and a molecular end-on view of PDB 1PRN chain A.
+- Slide 34 end-on view: structure data from [RCSB PDB 1PRN](https://www.rcsb.org/structure/1PRN), under [wwPDB usage policy, CC0 1.0](https://www.rcsb.org/pages/usage-policy), rendered with `goodsell-oxillustrate-rs` under CC BY 4.0. It shows the open central pore; the side view is separately labeled as course artwork. No unrelated OpenStax credit applies to either course diagram.
+
+The local 2024 PDF and old views support the sequence and historical source-slide anchors. Original legacy image files remain in the assets folder as records and are not active replacements. The 2018 embryo-editing panel retains its source context and link. Speaker notes keep the December 2019 sentence and fine; the [Supreme People's Court of China notice](https://english.court.gov.cn/2019-12/31/c_761907.htm) supports the sentence and fine. Historical import flags remain records, not claims about current figure provenance.
+
+- Import repair. The phospholipid diagram's head/tail relationship is editable text. "Scamblase" is corrected to "Scramblase" and "more fluid that" to "more fluid than." Source slide 42 limits universal wording to packed red-cell ABO antigens and restores plasma-antibody compatibility to the explanation. Source slide 43 qualifies the CCR5 claim so receptor absence is not presented as a universal guarantee of HIV resistance. The source image and timeline context for He Jiankui remain.
 
 ## [lect09c-membranes_2.djot](lect09c-membranes_2.djot)
 
-Import record. `assets/lect09c-membranes_2/import_report.json`.
+Import record: `assets/lect09c-membranes_2/import_report.json`.
 
-- Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), sections
-  5.2, "Passive Transport," 5.3, "Active Transport," and 5.4, "Bulk Transport." These support
-  diffusion/osmosis, active and secondary transport, and vesicular movement. The BPQ match map
-  and source identify transporter type in
-  `problems/biochemistry-problems/membranes/identify_transporter_type.pgml` and driving force in
-  `problems/biochemistry-problems/membranes/driving_force_from_gradient.pgml`. The more advanced
-  `coupled_transport_perturbation.pgml` was not used.
-- Osmolarity activity. Students calculate osmolarity in osmoles per liter from molarity and
-  particles per formula unit. The speaker notes distinguish osmolarity (per liter of solution)
-  from osmolality (per kilogram of solvent); the NaCl calculation assumes complete dissociation
-  and is an ideal estimate.
-- The pH prediction on slides 59-60 asks which side has lower pH, then answers that the
-  extracellular fluid has higher H+ concentration and therefore lower pH. It is separate from
-  the cotransport-gradient exercise on slides 64-65. Slide 64 gives 45 seconds for an individual
-  paper commitment, 60 seconds to compare, and 15 seconds to revise or defend; feedback follows on
-  slide 65. The standalone "A Root Cell's Nitrate Cotransport" task uses 3 minutes individual,
-  3 minutes partner comparison, and 1 minute revision. Its evidence distinguishes H+ moving down
-  its gradient from nitrate moving against its gradient. The H+ gradient is the immediate driving
-  force. Barkley and Major (2018), Part 3, Chapter 13, "Asking and Answering Questions," section
-  "Peer Instruction," informs the response sequence.
-- Summary bridge. The one-minute choice links 07D's tracer-leak evidence to 09B's bilayer
-  permeability and 09C's protein-mediated transport while distinguishing transmembrane from
-  paracellular routes. Instructor inspiration: Lodish et al., _Molecular Cell Biology_, 9th ed.
-  (2021), section 20.2, "Tight Junctions Seal Off Body Cavities and Restrict Diffusion of
-  Membrane Components" (local copy: `../../old/cell_biology/Molecular_Cell_Biology-2021.md`).
-- Source evidence. The original 84-page 2024 PDF, four oldview sheets, imported baseline, and
-  import report. The six sodium-potassium pump stages checked against PDF pages 46-51 remain in
-  order. Three recovered figures from pages 4 and 12 and pump pages 46-51 retain their embedded
-  Pearson marks. The original Servier celery pair remains on slides 33-34. New OpenStax art
-  includes figures 4.18, 5.8-5.13, 5.15, 5.17-5.18, 5.20-5.21, and 5.23-5.24. These IDs are
-  recorded here for provenance. They were removed from live slide citations. OpenStax credits
-  retain creator/modification attribution and the required access phrase. The tonicity figures
-  retain all artist attributions, including the Texas A&M affiliation for Tag, Rao, Hawkins, and
-  Fletcher. The live short credit uses "M. Ruiz Villareal" for space.
-- Figure choices preserve original repeated animal/plant tonicity placements, the red-cell
-  figure, and the original Pearson pump diagrams. Figures and explanatory text use separate
-  slots. The diagram sequence retains the individual sodium-potassium pump stages and existing
-  question/reveal behavior. The source notes preserve each original pump stage and its position.
-- The water-intoxication explanation now describes dilutional hyponatremia, osmotic water entry,
-  possible brain-swelling symptoms, and the risk of rapid intake exceeding kidney handling. It
-  no longer supplies an unsupported universal hourly threshold. Sources checked were the
-  [Mayo Clinic, "Hyponatremia - Symptoms and causes"](https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711)
-  and the [CDC Yellow Book, "Heat and Cold Illness in Travelers"](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html).
-  Jennifer Strange and the "Hold Your Wee for a Wii" case remain in instructor notes. Prevention
-  guidance avoids a universal intake rate.
-- Updated and recovered art is locally stored under `assets/lect09c-membranes_2/refreshed/`.
-  Existing original figure files remain. No source-wide reuse assertion is made for Pearson or
-  other inherited classroom art.
+- Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), sections 5.2, "Passive Transport," 5.3, "Active Transport," and 5.4, "Bulk Transport." These support diffusion/osmosis, active and secondary transport, and vesicular movement. The BPQ match map and source identify transporter type in `problems/biochemistry-problems/membranes/identify_transporter_type.pgml` and driving force in `problems/biochemistry-problems/membranes/driving_force_from_gradient.pgml`. The more advanced `coupled_transport_perturbation.pgml` was not used.
+- Osmolarity activity. Students calculate osmolarity in osmoles per liter from molarity and particles per formula unit. Speaker notes distinguish osmolarity (per liter of solution) from osmolality (per kilogram of solvent); the NaCl calculation assumes complete dissociation and is an ideal estimate.
+- The pH prediction on slides 59-60 asks which side has lower pH, then answers that the extracellular fluid has higher H+ concentration and therefore lower pH. It is separate from the cotransport-gradient exercise on slides 64-65. Slide 64 gives 45 seconds for an individual paper commitment, 60 seconds to compare, and 15 seconds to revise or defend; feedback follows on slide 65. The standalone "A Root Cell's Nitrate Cotransport" task uses 3 minutes individual, 3 minutes partner comparison, and 1 minute revision. Its evidence distinguishes H+ moving down its gradient from nitrate moving against its gradient. The H+ gradient is the immediate driving force. Barkley and Major (2018), Part 3, Chapter 13, "Asking and Answering Questions," section "Peer Instruction," informs the response sequence.
+- Summary bridge. The one-minute choice links 07D's tracer-leak evidence to 09B's bilayer permeability and 09C's protein-mediated transport while distinguishing transmembrane from paracellular routes. Instructor inspiration: Lodish et al., _Molecular Cell Biology_, 9th ed. (2021), section 20.2, "Tight Junctions Seal Off Body Cavities and Restrict Diffusion of Membrane Components" (local copy: `../../old/cell_biology/Molecular_Cell_Biology-2021.md`).
 
-### Current Servier artwork
+### Active figure provenance by source slide
 
-- Slides 33 and 34 use the matching celery-cell figures `celery-blue-servier.svg` and
-  `celery-yellow-servier.svg`. Slide 33 shows a distended protoplast in distilled water with water
-  arrows pointing in. Slide 34 shows a shrunken protoplast in saltwater with arrows pointing out.
-  The SVG metadata records both source slides and the shared edits.
-- Both figures adapt the local
-  `../../../OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg`
-  Servier icon. The source composition removes graduations and a sticker, then adds clear liquid,
-  the enlarged celery cell, its rigid wall and protoplast, a water label, and directional arrows.
-- Each slide has an editable `@citation` block crediting the adapted beaker to Servier Medical Art
-  via Bioicons under CC BY 3.0. The slide text and explanation remain editable in Djot.
-- For normalized visual comparison, render the local icon and each live composite at 900 px on
-  white with `rsvg-convert --width 900 --background-color white`.
+Source evidence is the original 84-page 2024 PDF, four old-view sheets, imported baseline, and import report. The six sodium-potassium pump stages checked against PDF pages 46-51 remain in order as original course drawings; the old Pearson-marked pump panels are not active. The current celery pair uses `celery-blue-servier.svg` and `celery-yellow-servier.svg` at source slides 33-34; each adapts the beaker icon from Servier Medical Art via Bioicons, credited on-slide under CC BY 3.0.
+
+- OpenStax figures retained from the source chapter: Figure 5.2 (slide 4); 5.8 (slides 8 and 10); 5.11 (slides 11 and 17); 5.12 (slide 22); 5.15 (slide 29); 5.18 (slide 53); 5.9 (slide 55); 5.23 (slide 76); and Figure 4.18 (slide 6 and repeated on slide 79). Figures are source images from [section 4.4](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins), [section 5.1](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure), [section 5.2](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), [section 5.3](https://openstax.org/books/biology-2e/pages/5-3-active-transport), and [section 5.4](https://openstax.org/books/biology-2e/pages/5-4-bulk-transport). These are extracted source images; no figure alteration is recorded beyond placement scaling or repeated use. Slide citations state CC BY-NC-SA 4.0, including NonCommercial, and the OpenStax access attribution.
+- Caption credits: Figure 4.18, modification of work by Magnus Manske; 5.8 and 5.23, modifications by Mariana Ruiz Villareal; 5.12, Tag, Rao, Hawkins, and Fletcher (Texas A&M); 5.15, modification of NIH work, scale-bar data from Matt Russell; 5.18, modification of Lupask/Wikimedia Commons; 5.9 and 5.11 have no separate figure-art credit in their supplied captions. Figure 5.18's source is [Lupask's public-domain Wikimedia original](https://commons.wikimedia.org/wiki/File:Porters.PNG). The local index records source bytes, but its textbook-level license statement does not establish separate rights for each credited third-party work.
+- Original course drawings: slides 5, 13, 18, 21, 25-28, 36, 39-40, 44, 47-52, 58-63, 68, 71, and 74; these include lateral/flip-flop motion, diffusion, aquaporin, tonicity, water balance, carriers, active transport, six pump stages, cotransport, and vesicle transport. The water-intoxication diagram on slide 25 is an original 2026 course diagram. Repeated problem slides share a generic cell diagram; changing concentrations remain editable question text. No outside artwork or separate license is claimed for course drawings.
+- Slides 33-34: `celery-blue-servier.svg` and `celery-yellow-servier.svg` adapt the local Servier Medical Art beaker icon through Bioicons, CC BY 3.0. They remove graduations/sticker and add liquid, enlarged celery cells, walls, protoplasts, water labels, and directional arrows. Slide 33 shows a distended protoplast in distilled water with arrows inward; slide 34 shows a shrunken protoplast in saltwater with arrows outward. Existing slide citations credit Servier Medical Art via Bioicons.
+
+The unsupported historical images on slides 23-24 were removed because no reusable source was established. Water intoxication explanation describes dilutional hyponatremia, osmotic water entry, possible brain-swelling symptoms, and risk of rapid intake exceeding kidney handling, with sources [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711) and [CDC Yellow Book](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html). The historical Jennifer Strange case and "Hold Your Wee for a Wii" remain in instructor notes; prevention guidance avoids a universal intake rate. No source-wide reuse assertion is made for inherited Pearson or other classroom art.

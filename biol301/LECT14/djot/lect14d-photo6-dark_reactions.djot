@@ -80,37 +80,61 @@ OpenStax, _Biology 2e_, section 8.3.
 
 === layout: one-panel
 
+# Carbon Leaves The Cycle As G3P
 
 @body
 
-![A pathway map connects triose phosphates with sugars, pentoses, and cellular intermediates beside a flower photo.](assets/lect14d-photo6-dark_reactions/image_001.jpg)
+![Net G3P from the Calvin cycle can contribute carbon to sucrose, starch, cellulose, and other cell molecules.](assets/lect14d-photo6-dark_reactions/g3p-carbon-fates.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![A three-stage Calvin cycle diagram links fixation, reduction, and regeneration with arrows, ATP, and NADPH.](assets/lect14d-photo6-dark_reactions/image_002.jpg)
+![Calvin-cycle overview: three CO2 inputs, three phases, and one net G3P output.](assets/lect14d-photo6-dark_reactions/calvin-overview.png)
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: one-panel
 
 
 @body
 
-![A detailed Calvin cycle map traces carbon compounds around RuBisCO fixation, with ATP and NADPH inputs and outputs.](assets/lect14d-photo6-dark_reactions/image_003.png)
+![Fixation detail: CO2 enters as RuBP is converted to 3-phosphoglycerate.](assets/lect14d-photo6-dark_reactions/calvin-fixation-detail.png)
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: two-panels
 
 # *RuBisCO*
 
 @left
 
-![A large multimeric protein structure appears as intertwined green ribbon strands arranged around a central opening.](assets/lect14d-photo6-dark_reactions/image_004.png)
+![Spinach RuBisCO assembly 1RCX: eight large subunits in blue and eight small subunits in orange.](assets/lect14d-photo6-dark_reactions/rubisco-spinach-1rcx.webp)
 
 @right
 
-- RuBisCO stands for ribulose-1,5-bisphosphate carboxylase-oxygenase.
-- RuBisCO makes carbon-carbon bonds and is the most important enzyme in biology.
+- RuBisCO (ribulose-1,5-bisphosphate carboxylase-oxygenase) catalyzes carbon fixation.
+- This spinach complex has eight large subunits (blue) and eight small subunits (orange).
+- The active sites are on the large subunits.
+
+@citation
+
+RCSB PDB 1RCX; Taylor & Andersson (1997); Goodsell OXillustrate.
+
+@speaker-notes
+
+Full credit: Spinach RuBisCO structure: Taylor and Andersson (1997), RCSB PDB 1RCX, https://doi.org/10.2210/pdb1rcx/pdb. Rendered with Goodsell OXillustrate.
 
 === layout: two-panels
 
@@ -133,7 +157,7 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-![A reaction diagram shows RuBP combining with CO2, forming an unstable intermediate that splits into two 3-phosphoglycerate molecules.](assets/lect14d-photo6-dark_reactions/image_006.jpg)
+![One carbon fixation event: 5-carbon RuBP and 1-carbon CO2 yield two 3-carbon 3-PGA molecules.](assets/lect14d-photo6-dark_reactions/calvin-fixation.drawn.svg)
 
 === layout: two-panels
 
@@ -169,8 +193,15 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-![A numbered cycle diagram tracks three CO2 inputs, ATP and NADPH use, and one G3P leaving the cycle.](assets/lect14d-photo6-dark_reactions/image_009.jpg)
+![Five G3P remain in the cycle and are rearranged into three RuBP; this phase uses ATP.](assets/lect14d-photo6-dark_reactions/calvin-regeneration-detail.png)
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: one-panel
 
 # *The Score*
@@ -186,8 +217,15 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-![A circular pathway map labels carbon intermediates and highlights fructose 6-phosphate within the Calvin cycle.](assets/lect14d-photo6-dark_reactions/image_010.jpg)
+![Calvin-cycle energy inputs: ATP supports reduction and RuBP regeneration; NADPH supports reduction.](assets/lect14d-photo6-dark_reactions/calvin-energy-inputs.png)
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 === layout: multiple-choice
 
 @question
@@ -223,14 +261,22 @@ Cyclic electron flow through photosystem I returns electrons to the electron tra
 
 @top-right
 
-![A chloroplast cross-section shows nested membranes surrounding stroma and stacks of internal disc-shaped compartments.](assets/lect14d-photo6-dark_reactions/image_011.jpg)
+![OpenStax Biology 2e chloroplast cross-section with stroma and thylakoids.](assets/lect14d-photo6-dark_reactions/openstax-8-6-chloroplast.png)
 
 @bottom-right
 
-![A mitochondrion cutaway labels its folded inner membrane, outer membrane, matrix, and intermembrane space.](assets/lect14d-photo6-dark_reactions/image_012.png)
+![OpenStax Biology 2e overview showing chloroplast and mitochondrial energy conversion.](assets/lect14d-photo6-dark_reactions/openstax-8-21-cell-energy-flow.png)
 
 => appear
 - [Answer\: A,E]{color=red}
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figures 8.6 and 8.21; Figure 8.21 credit: Rao, Ryan, and Tag (Texas A&M).
 
 === layout: multiple-choice
 
@@ -290,7 +336,11 @@ Which statement best describes the relationship between photosynthesis and respi
 
 @citation
 
-Rao, Ryan, Fletcher, Hawkins, Tag (Texas A&M). OpenStax Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
+@speaker-notes
+
+Full credit: Rao, Ryan, Fletcher, Hawkins, Tag (Texas A&M). OpenStax Biology 2e (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 
 === layout: big-image
 
@@ -351,13 +401,19 @@ Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules
 
 @image
 
-![Calvin cycle carbon balance from three CO~2~ molecules to one net G3P](assets/lect14d-photo6-dark_reactions/calvin_cycle_carbon_balance.svg)
+![One net G3P exits after three turns; five G3P remain to regenerate RuBP.](assets/lect14d-photo6-dark_reactions/calvin-net-output.png)
 
 @caption
 
 The six 3-carbon molecules appear before reduction here. What changes during reduction, and what stays constant?
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+
 @speaker-notes
+
+Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 
 During reduction, six three-carbon 3-PGA molecules become six three-carbon G3P molecules, using ATP and NADPH. The carbon total is 18 before reduction and remains 18 after it. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product; five (15 C) remain to regenerate three five-carbon RuBP molecules. Regeneration uses 3 ATP, and the RuBP can accept the next batch of CO~2~.
 

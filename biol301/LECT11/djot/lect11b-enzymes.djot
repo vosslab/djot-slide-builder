@@ -43,7 +43,7 @@ OpenStax, _Biology 2e_, section 6.5.
 
 @image
 
-![An enzyme binds two substrates, joins them, releases the product, and is ready to act again](assets/lect11b-enzymes/image_001.png)
+![Maltase binds maltose, releases two glucose products, and can act again](assets/lect11b-enzymes/maltase-cycle.drawn.svg)
 
 @caption
 
@@ -57,7 +57,7 @@ Part 2: Enzymes
 
 @image
 
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/image_002.png)
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
 
 @caption
 
@@ -71,7 +71,7 @@ Part 2: Enzymes
 
 @image
 
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/image_002.png)
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
 
 @caption
 
@@ -83,11 +83,11 @@ Part 2: Enzymes
 
 @top-left
 
-![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/image_003.png)
+![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
 
 @top-right
 
-![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/image_004.png)
+![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
 
 @bottom
 
@@ -103,11 +103,11 @@ Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 @top-left
 
-![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/image_003.png)
+![A branched four-carbon molecule is labeled isobutane](assets/lect11b-enzymes/isobutane.drawn.svg)
 
 @top-right
 
-![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/image_004.png)
+![A straight-chain four-carbon molecule is labeled n-butane](assets/lect11b-enzymes/n-butane.drawn.svg)
 
 @bottom
 
@@ -118,7 +118,7 @@ Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 @image
 
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/image_002.png)
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
 
 @caption
 
@@ -128,7 +128,7 @@ Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 @image
 
-![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/image_002.png)
+![The abstract equation shows two reactants becoming two products](assets/lect11b-enzymes/chemical-reaction.drawn.svg)
 
 @caption
 
@@ -215,7 +215,7 @@ Maltose is the substrate. It binds at maltase's active site. Maltase hydrolyzes 
 
 @image
 
-![Maltase binds maltose, releases glucose products, and is ready to act again](assets/lect11b-enzymes/image_005.png)
+![Maltase binds maltose, releases glucose products, and is ready to act again](assets/lect11b-enzymes/maltase-cycle.drawn.svg)
 
 @caption
 
@@ -264,15 +264,12 @@ Binding alone does not mean a reaction occurs. Cofactors can be inorganic ions o
 
 @image
 
-![Sucrase hydrolyzes sucrose](assets/lect11b-enzymes/sucrase-figure.svg)
+![Sucrase hydrolyzes sucrose](assets/lect11b-enzymes/sucrose-sucrase.drawn.svg)
 
 @caption
 
 Sucrase catalyzes sucrose hydrolysis, producing glucose and fructose. The adjacent cycle shows the enzyme reused after product release.
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: section
 
@@ -329,11 +326,8 @@ The given negative &#8710;G means oxidation releases free energy overall. It doe
 
 @body
 
-![Activation energy and free energy](assets/lect11b-enzymes/activation-energy-figure.svg)
+![Activation energy and free energy](assets/lect11b-enzymes/energy-barrier.drawn.svg)
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -347,18 +341,15 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-![Enzyme-catalyzed and uncatalyzed reaction energy](assets/lect11b-enzymes/enzyme-catalyzed-energy-graph.svg)
+![Enzyme-catalyzed and uncatalyzed reaction energy](assets/lect11b-enzymes/energy-paired.drawn.svg)
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
 
 @body
 
-![Substrates bind at an enzyme active site, react, and leave as products](assets/lect11b-enzymes/image_009.png)
+![Maltose binds maltase, is hydrolyzed, and leaves as two glucose molecules](assets/lect11b-enzymes/maltase-cycle.drawn.svg)
 
 === layout: multiple-choice
 
@@ -382,7 +373,7 @@ Reaction: Delta G = -20 kcal/mol. If enzyme amount doubles, what is Delta G?
 
 @left
 
-![The catalyzed curve has a lower peak, while both curves start and end at the same energy](assets/lect11b-enzymes/image_010.jpg)
+![The catalyzed curve has a lower peak, while both curves start and end at the same energy](assets/lect11b-enzymes/energy-lettered.drawn.svg)
 
 @right
 
@@ -398,7 +389,9 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 @body
 
-![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/image_011.jpg)
+![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/product-formation.drawn.svg)
+
+The curves are conceptual: enzyme speeds product formation, while both reactions approach a similar plateau.
 
 === layout: two-over-one-panels
 
@@ -406,11 +399,11 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 @top-left
 
-![The catalyzed reaction has a lower activation-energy peak and the same overall free-energy change](assets/lect11b-enzymes/image_012.png)
+![The catalyzed reaction has a lower activation-energy peak and the same overall free-energy change](assets/lect11b-enzymes/energy-paired.drawn.svg)
 
 @top-right
 
-![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/image_013.png)
+![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/product-formation.drawn.svg)
 
 @bottom
 
@@ -421,7 +414,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 @image
 
-![A red substrate is shown outside a blue enzyme and seated in its active-site cleft](assets/lect11b-enzymes/image_014.jpg)
+![A red substrate is shown outside a blue enzyme and seated in its active-site cleft](assets/lect11b-enzymes/substrate-approaches.drawn.svg)
 
 @caption
 
@@ -433,7 +426,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 @left
 
-![Sucrose sits in the sucrase active site with a labeled bond positioned near the enzyme surface](assets/lect11b-enzymes/image_015.png)
+![Sucrose sits in the sucrase active site with a labeled bond positioned near the enzyme surface](assets/lect11b-enzymes/sucrose-sucrase.drawn.svg)
 
 @right
 
@@ -447,40 +440,24 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 === layout: one-panel
 @body
 
-![Enzyme catalytic cycle, stage 1](assets/lect11b-enzymes/enzyme-cycle-stage-1.svg)
-
-@citation
-
-Legacy BIOL 301 course figure (2024).
+![A two-part substrate approaches the complementary active-site cleft of a reusable enzyme](assets/lect11b-enzymes/cycle-owned-stage-1.drawn.svg)
 
 === layout: one-panel
 @body
 
-![Enzyme catalytic cycle, stage 2](assets/lect11b-enzymes/enzyme-cycle-stage-2.svg)
-
-@citation
-
-Legacy BIOL 301 course figure (2024).
+![The substrate binds in the enzyme's active site, with the target bond highlighted](assets/lect11b-enzymes/cycle-owned-stage-2.drawn.svg)
 
 === layout: one-panel
 @body
 
-![Enzyme catalytic cycle, stage 3](assets/lect11b-enzymes/enzyme-cycle-stage-3.svg)
-
-@citation
-
-Legacy BIOL 301 course figure (2024).
+![The substrate bond is split in the active site, leaving two products](assets/lect11b-enzymes/cycle-owned-stage-3.drawn.svg)
 
 === layout: one-panel
 # *The Enzyme Cycle*
 
 @body
 
-![Enzyme catalytic cycle, stage 4](assets/lect11b-enzymes/enzyme-cycle-stage-4.svg)
-
-@citation
-
-Legacy BIOL 301 course figure (2024).
+![Two products leave the active site, leaving the enzyme ready for another cycle](assets/lect11b-enzymes/cycle-owned-stage-4.drawn.svg)
 
 === layout: section
 
@@ -491,15 +468,12 @@ Legacy BIOL 301 course figure (2024).
 
 @left
 
-![Enzyme activity across temperature and pH](assets/lect11b-enzymes/temperature-ph-effect-graphs.svg)
+![Enzyme activity across temperature and pH](assets/lect11b-enzymes/temperature-ph.drawn.svg)
 
 @right
 
 - Both temperature and pH affect the reaction rate of an enzyme
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -517,13 +491,13 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![Pepsin activity peaks near pH 2, while chymotrypsin peaks near pH 8](assets/lect11b-enzymes/image_021.jpg)
+![Pepsin activity peaks near pH 2, while chymotrypsin peaks near pH 8](assets/lect11b-enzymes/pepsin-chymotrypsin-ph.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![The bell-shaped pH curve reaches its marked optimum near pH 6](assets/lect11b-enzymes/image_022.png)
+![The bell-shaped pH curve reaches its marked optimum near pH 6](assets/lect11b-enzymes/ph-optimum.drawn.svg)
 
 @caption
 
@@ -544,7 +518,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @image
 
-![Enzyme activity rises with temperature to a peak, then drops sharply](assets/lect11b-enzymes/image_023.jpg)
+![Enzyme activity rises with temperature to a peak, then drops sharply](assets/lect11b-enzymes/temperature-optimum.drawn.svg)
 
 @caption
 
@@ -556,7 +530,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![Activity peaks near 40 degrees Celsius, then falls as the graph enters its denatured region](assets/lect11b-enzymes/image_024.png)
+![Enzyme activity rises with temperature, reaches an optimum, then drops sharply as the protein denatures](assets/lect11b-enzymes/temperature-denaturation.drawn.svg)
 
 @right
 
@@ -570,13 +544,15 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![A sequence shows albumen changing from clear and watery to opaque and firm as it cooks](assets/lect11b-enzymes/image_025.png)
+![Five stages show albumen becoming cloudy, coagulated, set, and cooked as it is heated](assets/lect11b-enzymes/albumen-denaturation-sequence.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![The diagrams contrast an unfolded protein that stays inactive with one that can refold](assets/lect11b-enzymes/image_026.png)
+![One unfolded protein remains inactive while another can refold and restore its active site](assets/lect11b-enzymes/protein-refolding.drawn.svg)
+
+Heat unfolds proteins; recovery varies. Some proteins refold, while cooked egg albumen remains denatured.
 
 === layout: section
 
@@ -588,7 +564,9 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/image_027.jpg)
+![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/point-coloration.drawn.svg)
+
+Cooler body regions develop darker coat color.
 
 @right
 
@@ -600,11 +578,11 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @top-left
 
-![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/image_027.jpg)
+![A pale cat has dark fur on its face, ears, paws, and tail](assets/lect11b-enzymes/point-coloration.drawn.svg)
 
 @top-right
 
-![Temperature effect on enzyme activity](assets/lect11b-enzymes/image_023.jpg)
+![Temperature effect on enzyme activity](assets/lect11b-enzymes/temperature-optimum.drawn.svg)
 
 @bottom
 
@@ -638,25 +616,50 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
   - An organic cofactor is called a *coenzyme*
   - Coenzymes include vitamins
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# B Vitamins and Coenzymes
 
-![A table lists B vitamins, their coenzyme forms, and biochemical functions](assets/lect11b-enzymes/image_028.png)
+@body
 
-@caption
+{table-style=standard}
+| Vitamin | Coenzyme(s) and role |
+| --- | --- |
+| B~1~ | TPP, ThTP, AThTP: aldehyde transfer |
+| B~2~ | FAD, FMN: electron transport |
+| B~3~ | NAD, NADP: electron transport |
+| B~5~ | CoA: acyl transfer |
+| B~6~ | PLP, PMP: amine transfer |
+| B~7~ | Biotin: CO~2~ transfer |
+| B~9~ | THF: carbon transfer |
+| B~12~ | MeB~12~, adoB~12~: methyl transfer, cyanide removal |
 
-*The B vitamins:* An official definition of a vitamin is that it is essential and required for normal human growth.
+@speaker-notes
 
-=== layout: big-image
+Full forms and source details: B1, thiamine pyrophosphate (TPP), thiamine triphosphate (ThTP), and adenosine thiamine triphosphate (AThTP); B2, flavin adenine dinucleotide (FAD) and flavin mononucleotide (FMN); B3, nicotinamide adenine dinucleotide (NAD) and nicotinamide adenine dinucleotide phosphate (NADP); B5, coenzyme A (CoA); B6, pyridoxal phosphate (PLP) and pyridoxamine phosphate (PMP); B9, tetrahydrofolate (THF); B12, methyl-, cyano-, and hydroxocobalamin, including methylcobalamin (MeB12) and adenosylcobalamin (adoB12). The listed functions are aldehyde transfer, electron transport, acyl transfer, amine transfer, CO2 transfer, carbon transfer, and methyl transfer/cyanide removal, respectively.
 
-@image
+=== layout: one-panel
 
-![A supplement facts panel lists B vitamins and amounts per tablet](assets/lect11b-enzymes/image_029.png)
+# Supplement Facts: B-Complex Example
 
-@caption
+@body
 
-Super B Complex Vitamins
+{table-style=standard padding="2pt 4pt"}
+| Vitamin | Amount | Daily Value |
+| --- | --- | --- |
+| Vitamin C | 60 mg | 100% |
+| Thiamin | 25 mg | 1,677% |
+| Riboflavin | 20 mg | 1,176% |
+| Niacin | 25 mg | 125% |
+| Vitamin B-6 | 5 mg | 250% |
+| Folic acid | 400 mcg | 100% |
+| Vitamin B-12 | 100 mcg | 1,667% |
+| Biotin | 1,000 mcg | 333% |
+| Pantothenic acid | 5.5 mg | 55% |
+
+@speaker-notes
+
+Example Supplement Facts values per tablet; 150 servings per container. The source lists vitamin C as ascorbic acid; thiamin as thiamin mononitrate; niacin as niacinamide; vitamin B-6 as pyridoxine hydrochloride; vitamin B-12 as cyanocobalamin; biotin as d-biotin; and pantothenic acid as d-calcium pantothenate. Amounts and Daily Values are reproduced in the table.
 
 === layout: two-over-one-panels
 
@@ -668,7 +671,7 @@ Super B Complex Vitamins
 
 @top-right
 
-![A blue molecule occupies the enzyme active site while a yellow substrate approaches](assets/lect11b-enzymes/image_030.png)
+![A blue molecule occupies the enzyme active site while a yellow substrate approaches](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
 
 @bottom
 
@@ -693,7 +696,7 @@ Which inhibitor competes with substrate at the active site?
 
 @left
 
-![A green substrate shape is aligned above a matching pocket in the yellow enzyme](assets/lect11b-enzymes/image_031.jpg)
+![A maltose-shaped substrate approaches a matching active-site pocket](assets/lect11b-enzymes/substrate-approaches.drawn.svg)
 
 @right
 
@@ -720,7 +723,7 @@ Ask for a written claim before discussion. Interpret the supplied pattern; do no
 
 @image
 
-![A pink molecule occupies the enzyme active-site pocket](assets/lect11b-enzymes/image_032.jpg)
+![A pink molecule occupies the enzyme active-site pocket](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
 
 @caption
 
@@ -735,13 +738,15 @@ Ask students to revise their claim, separating what the rate data show from the 
 
 @body
 
-![A pink molecule binds at a separate enzyme site while the green substrate remains in the active site](assets/lect11b-enzymes/image_033.jpg)
+![A regulatory ligand binds at a separate site from the enzyme active site](assets/lect11b-enzymes/allosteric-site.drawn.svg)
+
+A ligand binds at a regulatory site and changes enzyme function at the separate active site.
 
 === layout: big-image
 
 @image
 
-![Three panels show substrate binding, a molecule in the active-site pocket, and a molecule at another site](assets/lect11b-enzymes/image_034.jpg)
+![Three panels show substrate binding, a molecule in the active-site pocket, and a molecule at another site](assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
 
 @caption
 
@@ -762,17 +767,17 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 
 @right
 
-![A cartoon book cover shows a startled scientist amid bubbling laboratory glassware](assets/lect11b-enzymes/image_035.png)
+![A diagram shows cells controlling enzyme supply and activity to regulate pathway flux](assets/lect11b-enzymes/pathway-regulation.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![A dense metabolic pathway map uses colored routes and labels across the page](assets/lect11b-enzymes/image_036.png)
+![A course pathway map links glucose, glycolysis, pyruvate, acetyl-CoA, the TCA cycle, ATP, and biosynthetic branches](assets/lect11b-enzymes/metabolic-network-v2.drawn.svg)
 
 @caption
 
-*Complete set of metabolic pathways:* See the [KEGG map](https://www.genome.jp/kegg/pathway/map/map01100.html).
+*Metabolic pathways:* Explore the complete KEGG map at [KEGG](https://www.genome.jp/kegg/pathway/map/map01100.html).
 
 === layout: two-panels
 
@@ -785,7 +790,7 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 
 @right
 
-![Two differently shaped proteins associate, then a small molecule binds and changes their fit](assets/lect11b-enzymes/image_037.png)
+![Two protein subunits associate, then a regulatory ligand binds and changes protein shape](assets/lect11b-enzymes/protein-association-allosteric.drawn.svg)
 
 === layout: one-panel
 
@@ -802,7 +807,7 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 
 @image
 
-![Four-subunit enzyme models show an activator and inhibitor stabilizing different conformations](assets/lect11b-enzymes/image_038.jpg)
+![Four-subunit enzyme models show an activator and inhibitor stabilizing different conformations](assets/lect11b-enzymes/allosteric-states.drawn.svg)
 
 @caption
 
@@ -814,7 +819,7 @@ Which ligand stabilizes the active form? Which stabilizes the inactive form?
 
 @image
 
-![The simple rate curve rises smoothly, while the allosteric curve is S-shaped](assets/lect11b-enzymes/image_039.png)
+![A simple enzyme has a hyperbolic rate response, while an allosteric enzyme has a sigmoidal response, plotted against substrate concentration](assets/lect11b-enzymes/allosteric-cooperativity-source-labels.drawn.svg)
 
 @caption
 
@@ -826,7 +831,7 @@ Use the curves: how does substrate binding change as concentration rises?
 
 @image
 
-![Cooperativity stabilizes the active enzyme form](assets/lect11b-enzymes/image_040.jpg)
+![Cooperativity stabilizes the active enzyme form](assets/lect11b-enzymes/cooperative-binding.drawn.svg)
 
 @caption
 
@@ -845,21 +850,21 @@ Use the curves: how does substrate binding change as concentration rises?
 
 @image
 
-![Two small ligands bind at separate sites as the enzyme shifts between two shapes](assets/lect11b-enzymes/image_041.jpg)
+![An activator and an inhibitor bind at separate regulatory sites and favor different enzyme conformations](assets/lect11b-enzymes/allosteric-regulator-states.drawn.svg)
 
 @caption
 
-Compare the active caspase with the inhibitor-bound form. What changed?
+Compare the active caspase with the inhibitor-bound form. What changed? The figure is a schematic.
 
 === layout: big-image
 
 @image
 
-![Caspase 1 active, inhibited, and inactive forms](assets/lect11b-enzymes/image_042.jpg)
+![Schematic caspase-1 states compare procaspase-1, an active-site ligand complex, and an engineered allosteric inhibitor complex](assets/lect11b-enzymes/caspase-states-v2.drawn.svg)
 
 @caption
 
-Compare active caspase 1, inhibitor-bound caspase 1, and the inactive form. Which forms resemble each other?
+Compare active caspase 1, inhibitor-bound caspase 1, and the inactive form. Which forms resemble each other? The figure is a schematic.
 
 === layout: multiple-choice
 
@@ -891,10 +896,13 @@ One enzyme catalyzes two reactions. Which is most likely?
 
 === layout: one-panel
 
+# *Homeostatic Feedback Control*
 
 @body
 
-![A feedback loop connects receptors, a control center, effectors, and a response](assets/lect11b-enzymes/image_043.jpg)
+![A feedback loop connects receptors, a control center, effectors, and a response](assets/lect11b-enzymes/feedback-control.drawn.svg)
+
+Response reduces the original deviation and returns the condition toward its regulated range.
 
 === layout: one-panel
 
@@ -947,7 +955,9 @@ One enzyme catalyzes two reactions. Which is most likely?
 
 @body
 
-![A hand-drawn pathway branches from O toward P and R, with red return arrows over earlier steps](assets/lect11b-enzymes/image_044.jpg)
+![A hand-drawn pathway branches from O toward P and R, with red return arrows over earlier steps](assets/lect11b-enzymes/branched-feedback.drawn.svg)
+
+Dashed red loops mark end-product inhibition of earlier pathway enzymes.
 
 === layout: big-image
 
@@ -961,7 +971,7 @@ The pathway diagram shows how end-product feedback limits further production of 
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Rao et al., OpenStax, _Biology 2e_, figure 6.21. CC BY-NC-SA 4.0. https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 === layout: section
 
@@ -971,21 +981,21 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![A dense metabolic map fills the page with many colored pathways and a circled region](assets/lect11b-enzymes/image_046.png)
+![A schematic shows glycolysis feeding fermentation or aerobic respiration, with different carbon and electron outcomes](assets/lect11b-enzymes/metabolic-network-organisms-v2.drawn.svg)
 
 @caption
 
-*Complete set of metabolic pathways - all organisms:* [KEGG map](https://www.genome.jp/pathway/map01100).
+*Metabolic pathways across organisms:* Explore the complete map at [KEGG](https://www.genome.jp/pathway/map01100).
 
 === layout: big-image
 
 @image
 
-![A dense green metabolic pathway map shows many connected routes across the page](assets/lect11b-enzymes/image_047.png)
+![A human central-metabolism schematic connects glucose, glycolysis, pyruvate, acetyl-CoA, the TCA cycle, amino acids, fatty acids, carriers, and ATP](assets/lect11b-enzymes/metabolic-network-human-v2.drawn.svg)
 
 @caption
 
-*Complete set of metabolic pathways - human only:* [KEGG map](https://www.genome.jp/kegg/pathway/map/map01100).
+*Human metabolic pathways:* Explore the full map at [KEGG](https://www.genome.jp/pathway/hsa01100).
 
 === layout: one-panel
 

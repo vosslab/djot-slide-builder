@@ -1,51 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="water-count-title water-count-description">
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1125.750" height="306.000" viewBox="46.500 24.000 1125.750 306.000" role="img" aria-labelledby="water-count-title water-count-description">
   <title id="water-count-title">Atoms rearrange to form water</title>
   <desc id="water-count-description">Two hydrogen molecules and one oxygen molecule react to form two bent water molecules. Each atom is shown as a labeled circle. Hydrogen atoms are pale blue with dark labels; oxygen atoms are deep coral with white labels. A single arrow points from reactants to products.</desc>
   <defs>
     <marker id="reaction-arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M 0 0 L 12 6 L 0 12 z" fill="#17324D"/>
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#17324D" />
     </marker>
   </defs>
   <g id="hydrogen-molecule-one" aria-label="first hydrogen molecule">
-    <line x1="104" y1="92" x2="196" y2="92" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="96" cy="92" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
-    <circle cx="204" cy="92" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
+    <line x1="104" y1="92" x2="196" y2="92" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <circle cx="96" cy="92" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
+    <circle cx="204" cy="92" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
     <text x="96" y="101" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#10263A">H</text>
     <text x="204" y="101" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#10263A">H</text>
   </g>
   <g id="hydrogen-molecule-two" aria-label="second hydrogen molecule">
-    <line x1="104" y1="268" x2="196" y2="268" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="96" cy="268" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
-    <circle cx="204" cy="268" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
+    <line x1="104" y1="268" x2="196" y2="268" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <circle cx="96" cy="268" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
+    <circle cx="204" cy="268" r="35" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
     <text x="96" y="277" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#10263A">H</text>
     <text x="204" y="277" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#10263A">H</text>
   </g>
   <text x="286" y="193" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="42" font-weight="700" fill="#17324D">+</text>
   <g id="oxygen-molecule" aria-label="one oxygen molecule with a double bond">
-    <line x1="380" y1="167" x2="472" y2="167" stroke="#17324D" stroke-width="7" stroke-linecap="round"/>
-    <line x1="380" y1="183" x2="472" y2="183" stroke="#17324D" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="372" cy="175" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4"/>
-    <circle cx="480" cy="175" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4"/>
+    <line x1="380" y1="167" x2="472" y2="167" stroke="#17324D" stroke-width="7" stroke-linecap="round" />
+    <line x1="380" y1="183" x2="472" y2="183" stroke="#17324D" stroke-width="7" stroke-linecap="round" />
+    <circle cx="372" cy="175" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4" />
+    <circle cx="480" cy="175" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4" />
     <text x="372" y="184" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
     <text x="480" y="184" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
   </g>
-  <line id="reaction-arrow" x1="554" y1="175" x2="690" y2="175" stroke="#17324D" stroke-width="9" stroke-linecap="round" marker-end="url(#reaction-arrowhead)"/>
+  <line id="reaction-arrow" x1="554" y1="175" x2="690" y2="175" stroke="#17324D" stroke-width="9" stroke-linecap="round" marker-end="url(#reaction-arrowhead)" />
   <g id="water-molecule-one" aria-label="first bent water molecule">
-    <line x1="890" y1="73" x2="850" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <line x1="890" y1="73" x2="930" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="890" cy="73" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4"/>
-    <circle cx="842" cy="132" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
-    <circle cx="938" cy="132" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
+    <line x1="890" y1="73" x2="850" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <line x1="890" y1="73" x2="930" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <circle cx="890" cy="73" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4" />
+    <circle cx="842" cy="132" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
+    <circle cx="938" cy="132" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
     <text x="890" y="82" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
     <text x="842" y="140" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#10263A">H</text>
     <text x="938" y="140" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#10263A">H</text>
   </g>
   <g id="water-molecule-two" aria-label="second bent water molecule">
-    <line x1="1080" y1="227" x2="1040" y2="276" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <line x1="1080" y1="227" x2="1120" y2="276" stroke="#17324D" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="1080" cy="227" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4"/>
-    <circle cx="1032" cy="286" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
-    <circle cx="1128" cy="286" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4"/>
+    <line x1="1080" y1="227" x2="1040" y2="276" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <line x1="1080" y1="227" x2="1120" y2="276" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
+    <circle cx="1080" cy="227" r="35" fill="#C84536" stroke="#7E241D" stroke-width="4" />
+    <circle cx="1032" cy="286" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
+    <circle cx="1128" cy="286" r="30" fill="#DCEEFF" stroke="#17324D" stroke-width="4" />
     <text x="1080" y="236" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
     <text x="1032" y="294" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#10263A">H</text>
     <text x="1128" y="294" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#10263A">H</text>

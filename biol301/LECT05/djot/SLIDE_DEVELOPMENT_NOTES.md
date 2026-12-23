@@ -36,42 +36,49 @@ nucleoside, base, sugar, and phosphate. The following caption makes those distin
 and explains that an incoming nucleotide's 5' phosphate joins the growing chain's 3' hydroxyl
 with two phosphates released as pyrophosphate.
 
-Slides 20-21 retain the original sugar comparison from old PDF page 16 (source slide 16), with
-the deoxyribose and ribose image order switched between slides to prompt attention to the 2'
-group (H versus OH). Slide 21 asks students to compare ten free ribose molecules with ten free
-deoxyribose molecules and identify which set has more oxygen atoms and by how many. The original
-`image_009.jpg` and `image_010.jpg` remain in the asset folder.
-The import report identifies the figure as Figure 5.24c; no new source attribution is inferred.
+Slides 20-21 use locally drawn Haworth-style SVGs, `dna-rna-sugars-correct.drawn.svg` and
+`dna-rna-sugars-reversed-correct.drawn.svg`. They show deoxyribose and ribose with the base at
+C1', the 5' hydroxymethyl group attached at C4', and the difference at C2' (H versus OH). Their
+concept references are the sugar comparison in the archived course PDF, page 16 (source slide
+16), and OpenStax *Biology 2e*, Figure 3.31. Both slides cite OpenStax *Biology 2e* (CC
+BY-NC-SA 4.0) as the concept source. The order switches between slides to prompt attention to
+the C2' group. Slide 21 asks students to compare ten free ribose molecules with ten
+free deoxyribose molecules and identify which set has more oxygen atoms and by how many. `image_009.jpg` and `image_010.jpg` are not used by these slide blocks.
 
-Slide 22 replaces the original nomenclature-table image (`image_011.jpg`, retained in the asset
-folder) with an editable four-column table preserving its original facts. Synonyms are in teacher
-notes.
+Slide 22 uses an editable four-column nomenclature table preserving its facts. Synonyms are in
+teacher notes.
 
-Slide 23 keeps the ATP image at the bottom unchanged. The uncredited inherited top image
-`image_012.jpg` is retained in the asset folder and replaced on the slide by the original
-`modified-bases.drawn.svg` artwork. Its manually laid-out molecular graphs, derived from Ferrum,
-show N6-methyladenine, N2-methylguanine, 5-methylcytosine, and 5-hydroxymethylcytosine; magenta
-groups mark modification sites. The structures were checked against the previous archive.
+Slide 23 uses the original `modified-bases.drawn.svg` artwork for manually laid-out molecular
+graphs derived from Ferrum: N6-methyladenine, N2-methylguanine, 5-methylcytosine, and
+5-hydroxymethylcytosine. Magenta groups mark modification sites. The structures were checked
+against the previous archive.
 
-The unchanged OpenStax Figure 3.31 on the nucleotide slide is the exact `word/media/rId28.so`
-member from `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`. The replaced crop,
-`nucleotide-components-openstax.svg`, remains in the asset folder. The visible credit is OpenStax,
+The OpenStax Figure 3.31 images on slides 15 and 26 use the exact
+`word/media/rId28.so` member from `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`,
+sourced from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
+Its CC BY-NC-SA 4.0 license includes the NonCommercial term. The visible credit is OpenStax,
 *Biology 2e* (CC BY-NC-SA 4.0); the figure number is recorded here for provenance, not on the
-slide. `image_017` is the separate antiparallel-strand diagram retained in its existing placements.
-The sugar-comparison sequence and slides 22-23 are documented above.
+slides.
 
-The ATP slide replaces the inherited bottom-right `image_013.jpg` with an unchanged copy of
-OpenStax *Biology 2e*, section 6.4, Figure 6.13. Its source path is
-`biol301/LECT10/djot/assets/lect10b-energy/openstax-atp-figure-6-13.jpg`; SHA-256 is
-`fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`. The source is recorded as
-Figure 6.13 in `_temp/biol301_refresh/os_text/figure_media.tsv` (row 378), described as ATP with
-an adenosine backbone and three phosphate groups. It is also listed in
-`_temp/biol301_refresh/book-contact/figure_index.tsv` (row 152) with the same digest. The visible
-ATP citation applies to this bottom-right figure. The replaced `image_013.jpg` itself prints
-"Figure 4-6 part 1," *Biochemistry, Sixth Edition*, and identifies 2007 W.H. Freeman and Company
-as the copyright holder. The top-right `image_012.jpg` comes from the course archive; it has no
-legible source credit, and its reuse rights are unverified. The ATP citation applies only to the
-bottom figure and does not credit the archived top image or the new modified-bases artwork.
+Other locally drawn course diagrams are referenced by their current Djot asset paths: slides
+5-8 use `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`, `mrna-export.drawn.svg`,
+and `translation-ribosome.drawn.svg`, conceptually based on archived course PDF pages 4-6;
+slide 23 uses `modified-bases.drawn.svg`, whose molecular structures were manually laid out
+from Ferrum structures and checked against the previous archive; slide 25 uses
+`strand-direction-prompt.drawn.svg`, slide 28 uses `phosphodiester-linkage.drawn.svg`, slide 30
+uses `base-pairs-attached.drawn.svg`, slide 32 uses `antiparallel-dna-correct.drawn.svg`, and
+slide 34 uses `dna-and-trna.drawn.svg`. The course PDF pages 21 and 24-28 provide chain-direction,
+base-pairing, and antiparallel-strand concept references; page 29 provides the DNA/tRNA
+comparison reference. These are local course drawings; no external creator or license is inferred for them. The
+current Djot slide blocks do not use `image_017.jpg`.
+
+The ATP image on slide 23 is an unchanged copy of OpenStax *Biology 2e*, Section 6.4, Figure
+6.13. Its source path is `biol301/LECT10/djot/assets/lect10b-energy/openstax-atp-figure-6-13.jpg`; SHA-256
+is `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`. The figure shows ATP
+with an adenosine backbone and three phosphate groups. OpenStax, *Biology 2e*, Section 6.4,
+Figure 6.13, is the source (https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate);
+CC BY-NC-SA 4.0 applies, including the NonCommercial term. The visible ATP citation applies only
+to this figure.
 
 ## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
 
@@ -91,29 +98,16 @@ identify the flawed claim, compare, and revise. Its source is
 slide. The new Summary reviews family structure/function, common linkages, DNA/RNA roles, and
 classification from multiple clues.
 
-The local source is the archived
-`biol301/old/Current-Unit_1-Spring_2024/lect05d-chap5_summary.pdf`.
-Page 11 supports the restored glycerol/palmitic-acid triglyceride reaction labels. Pages 15-16
-show A-G and identify A/C/D as glucose, B as steroid, E as fat/triglyceride, and F/G as fatty
-acids. The A-G image sequence and all 14 prompt/feedback placements are retained. The four small
-legacy summary-table screenshots were replaced with native Djot tables so the text is readable:
-`image_001.jpg` remains in the asset folder as provenance for the carbohydrate table,
-`image_002.jpg` for lipids, `image_003.jpg` for proteins, and `image_004.jpg` for nucleic acids.
-The carbohydrate table retains glucose and fructose, lactose and sucrose, and the examples and
-roles of cellulose, starch, glycogen, and chitin. The lipid table retains fats/oils,
-phospholipids, and steroids, including the membrane bilayer role and amphipathic head/tail
-pattern. The protein table retains the 20 amino-acid types, all six example groups, and their
-functions. The nucleic-acid table retains DNA/RNA sugars, bases, usual strandedness, and roles.
-Each replacement cites OpenStax *Biology 2e* section 3.2, 3.3, 3.4, or 3.5, respectively.
-
-The source notes associate `image_001.jpg` through `image_004.jpg` with legacy textbook IDs
-5.UN03-5.UN06; the historical publisher is unverified. The source PDF shows no visible reuse or
-license credit. No new OpenStax figure was added, and no new OpenStax image credit was asserted
-for those legacy images.
-Their original figure rights remain unconfirmed. The two macromolecule comparison tables now
-share their column widths, and the carbohydrate monomer label is singular, avoiding the split
-word in the prior rendering. Summary and key takeaways now distinguish polysaccharides from
-monosaccharides and disaccharides when describing polymers.
+The 05D Djot has 27 slide blocks. Its A-G sequence has 14 structure placements across the two
+prompt and two feedback slides. The archived
+`biol301/old/Current-Unit_1-Spring_2024/lect05d-chap5_summary.pdf` provides
+content context: page 11 for the glycerol/palmitic-acid triglyceride reaction, and pages 15-16 for
+the A-G structure examples.
+The four summary tables use native Djot text and cite OpenStax *Biology 2e* sections 3.2, 3.3,
+3.4, and 3.5, respectively. They retain the carbohydrate, lipid, protein, and nucleic-acid
+examples and roles. The two macromolecule comparison tables share their column widths, and the
+carbohydrate monomer label is singular. Summary and key takeaways distinguish polysaccharides
+from monosaccharides and disaccharides when describing polymers.
 
 The dehydration question was checked against the source answer D and now identifies nucleic
 acids, with phosphodiester linkage and paired phosphate release rather than water. The labeling

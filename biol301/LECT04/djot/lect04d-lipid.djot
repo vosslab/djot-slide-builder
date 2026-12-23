@@ -67,9 +67,9 @@ All lipids
 
 @bottom
 
-![Long zigzag hydrocarbon chain ending in a carboxyl group](assets/lect04d-lipid/image_001.png)
+![Fatty acid schematic with a carboxyl group and hydrocarbon chain](assets/lect04d-lipid/fatty-acid-course.drawn.svg)
 
-![Three-carbon backbone with a hydroxyl group attached to each carbon](assets/lect04d-lipid/image_002.png)
+![Glycerol schematic with three carbons, each bearing a hydroxyl group](assets/lect04d-lipid/glycerol-course.drawn.svg)
 
 === layout: stacked-panels
 
@@ -80,7 +80,7 @@ All lipids
 
 @bottom
 
-![Glycerol and fatty acid dehydration reaction](assets/lect04d-lipid/recovered-fatty-acid-synthesis.svg)
+![Glycerol and three fatty acids form a triacylglycerol and release three water molecules](assets/lect04d-lipid/triacylglycerol-formation.drawn.svg)
 
 === layout: one-panel
 
@@ -88,11 +88,9 @@ All lipids
 
 @body
 
-![Glycerol backbone joined by ester linkages to three long fatty acid chains](assets/lect04d-lipid/image_004.jpg)
+![RDKit triacylglycerol structure with glycerol joined by three ester linkages to fatty-acid chains](assets/lect04d-lipid/classify-E-triacylglycerol.drawn.svg)
 
-- *Ester linkage*
-
-- *(b) Fat molecule (triacylglycerol)*
+- Three ester linkages connect the glycerol backbone to three fatty-acid chains.
 
 === layout: one-panel
 
@@ -100,7 +98,7 @@ All lipids
 
 @body
 
-![Colored glycerol backbone attached to three long fatty acid chains](assets/lect04d-lipid/image_005.jpg)
+![Triacylglycerol schematic with three fatty acid chains joined to glycerol by ester linkages](assets/lect04d-lipid/triacylglycerol-course.drawn.svg)
 
 === layout: one-panel
 
@@ -121,7 +119,7 @@ Have students distinguish the defining chemical feature (carbon-carbon double bo
 
 @top-left
 
-![Block of butter resting in a glass dish](assets/lect04d-lipid/image_006.jpg)
+![Original course icon of a block of butter as a solid fat](assets/lect04d-lipid/butter-course-icon.drawn.svg)
 
 @bottom-left
 
@@ -130,7 +128,7 @@ Have students distinguish the defining chemical feature (carbon-carbon double bo
 
 @right
 
-![Bottle of golden oil beside several olives](assets/lect04d-lipid/image_007.jpg)
+![Original course icon of vegetable oil as a liquid fat](assets/lect04d-lipid/oil-course-icon.drawn.svg)
 
 @citation
 
@@ -142,7 +140,11 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @body
 
-![Saturated and unsaturated fats](assets/lect04d-lipid/recovered-saturated-unsaturated-fats.svg)
+![OpenStax compares saturated stearic acid with cis and trans oleic acids](assets/lect04d-lipid/openstax-3-16.jpg)
+
+@citation
+
+OpenStax, Biology 2e, Figure 3.16 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -160,7 +162,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @body
 
-![Three fatty acid structures labeled alpha-linolenate, EPA, and DHA show differing numbers of double bonds](assets/lect04d-lipid/image_009.jpg)
+![RDKit structures of ALA 18:3, EPA 20:5, and DHA 22:6 omega-3 fatty acids](assets/lect04d-lipid/omega3-comparison.drawn.svg)
 
 @speaker-notes
 
@@ -175,7 +177,7 @@ What structural difference could change how these fatty acids pack?
 
 @body
 
-![Omega-3 fatty acid structure marks the omega carbon and a double bond near that end](assets/lect04d-lipid/image_010.jpg)
+![Omega carbon and first double bond between carbons 3 and 4 counted from the omega end](assets/lect04d-lipid/omega3-end-labels.drawn.svg)
 
 === layout: one-panel
 
@@ -230,7 +232,7 @@ Compared to tropical fish, arctic fish oils have
 
 @left
 
-![Butter and margarine packages sit on opposite sides of the word VS](assets/lect04d-lipid/image_011.png)
+![Original course drawings compare butter and a generic vegetable-oil spread](assets/lect04d-lipid/butter-margarine-comparison.drawn.svg)
 
 @right
 
@@ -258,7 +260,9 @@ Compared to tropical fish, arctic fish oils have
 
 @right
 
-![Illustration shows a drop of oil falling from corn onto a block of butter](assets/lect04d-lipid/image_012.png)
+![A cis fatty acid has both carbon-chain segments on the same side of its double bond and bends; a trans fatty acid has them on opposite sides and stays straighter. Both have a carbon-carbon double bond.](assets/lect04d-lipid/cis-trans-fatty-acids.drawn.svg)
+
+Both forms have a carbon-carbon double bond; the geometry differs.
 
 === layout: one-panel
 
@@ -283,7 +287,7 @@ Compared to tropical fish, arctic fish oils have
 
 @right
 
-![Phospholipid symbol has a round head and two wavy tails](assets/lect04d-lipid/image_013.png)
+![Phospholipid symbol with a hydrophilic head and two hydrophobic tails](assets/lect04d-lipid/phospholipid-symbol-course.drawn.svg)
 
 === layout: big-image
 
@@ -297,7 +301,7 @@ Trace the polar head and two hydrophobic tails across all three views. In phosph
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e, Figure 3.19 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -309,7 +313,7 @@ Point out the same two-tail shape in all three views. The generalized diagram us
 
 @body
 
-![Diagram connects glycerol to two fatty acid chains and a phosphate-alcohol head group](assets/lect04d-lipid/image_015.jpg)
+![Phospholipid schematic labels phosphate-containing head, glycerol, and two fatty-acid tails](assets/lect04d-lipid/phospholipid-structure-course.drawn.svg)
 
 === layout: two-panels
 
@@ -322,7 +326,7 @@ Point out the same two-tail shape in all three views. The generalized diagram us
 
 @right
 
-![Phospholipid symbol with labeled parts](assets/lect04d-lipid/recovered-phospholipid-symbol.svg)
+![Phospholipid symbol with a hydrophilic head and two hydrophobic tails](assets/lect04d-lipid/phospholipid-symbol-course.drawn.svg)
 
 === layout: one-panel
 
@@ -330,7 +334,7 @@ Point out the same two-tail shape in all three views. The generalized diagram us
 
 @body
 
-![Space-filling phospholipid bilayer has rounded head groups on both surfaces and tails facing inward](assets/lect04d-lipid/image_016.jpg)
+![Course-original phospholipid bilayer with heads facing water and tails facing inward](assets/lect04d-lipid/bilayer-course.drawn.svg)
 
 === layout: big-image
 
@@ -344,7 +348,7 @@ Point out the same two-tail shape in all three views. The generalized diagram us
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e, Figure 3.20 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -356,7 +360,7 @@ Trace from the aqueous solution on either side toward the center: heads meet wat
 
 @body
 
-![Molecular bilayer model shows head groups along both outer surfaces and tails toward the center](assets/lect04d-lipid/image_018.gif)
+![Animated course diagram shows bilayer heads facing water and tails flexing toward the interior](assets/lect04d-lipid/bilayer-motion-course.webp)
 
 === layout: section
 
@@ -381,39 +385,42 @@ Trace from the aqueous solution on either side toward the center: heads meet wat
 
 @body
 
-![Four connected carbon rings form a steroid nucleus](assets/lect04d-lipid/image_019.jpg)
+![RDKit cholesterol structure shows the four fused-ring steroid nucleus](assets/lect04d-lipid/cholesterol-four-rings.drawn.svg)
+
+=== layout: one-panel
+
+# Steroid Nucleus
+
+@body
+
+![Four fused rings labeled A through D form the steroid nucleus](assets/lect04d-lipid/steroid-ring-map.drawn.svg)
+
+The steroid nucleus has three six-membered rings and one five-membered ring.
 
 === layout: one-panel
 
 
 @body
 
-![Four connected rings are labeled A through D](assets/lect04d-lipid/image_020.jpg)
+![RDKit cholesterol structure with four fused rings, hydroxyl group, and branched hydrocarbon tail](assets/lect04d-lipid/steroid-cholesterol.drawn.svg)
+
+- Identify the four fused rings, hydroxyl group, and hydrocarbon tail.
 
 === layout: one-panel
 
 
 @body
 
-![Four fused rings with a hydroxyl group and branched hydrocarbon tail](assets/lect04d-lipid/image_021.jpg)
-
-- *Cholesterol*
+![Cholesterol shown as a line structure and a space-filling model](assets/lect04d-lipid/cholesterol-views.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Numbered four-ring structure and space-filling model show the same molecule](assets/lect04d-lipid/image_022.jpg)
+![Four labeled steroid structures: cholesterol, estradiol, testosterone, and cortisol](assets/lect04d-lipid/steroid-examples.drawn.svg)
 
-=== layout: one-panel
-
-
-@body
-
-![Four steroid structures labeled A through D are paired with small photos of related products or a person](assets/lect04d-lipid/image_023.jpg)
-
-- Anti-itch cream
+- Compare the shared four-ring core and the different attached groups.
 
 === layout: one-plus-two-panels
 
@@ -427,11 +434,11 @@ Trace from the aqueous solution on either side toward the center: heads meet wat
 
 @top-right
 
-![Box of anti-itch ointment labeled Cortizone-10](assets/lect04d-lipid/image_025.png)
+![Original course drawing of a generic topical hydrocortisone cream tube](assets/lect04d-lipid/hydrocortisone-course-icon.drawn.svg)
 
 @bottom-right
 
-![Black-and-white photo of a muscular man flexing with his arms raised](assets/lect04d-lipid/image_024.png)
+![Original course silhouette cues muscle growth from anabolic steroids](assets/lect04d-lipid/anabolic-steroid-course-icon.drawn.svg)
 
 === layout: stacked-panels
 
@@ -439,21 +446,21 @@ Trace from the aqueous solution on either side toward the center: heads meet wat
 
 @top
 
-![Cyclic molecule drawn in a chair shape with several hydroxyl groups](assets/lect04d-lipid/image_027.png)
+![A, beta-D-glucose in chair projection](assets/lect04d-lipid/quiz-A-glucose.drawn.svg)
 
-![Four fused carbon rings with oxygen-containing side groups and methyl branches](assets/lect04d-lipid/image_032.png)
+![B, cholesterol with four fused rings and a hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
 
-![Six-membered ring structure with several hydroxyl groups and a side chain](assets/lect04d-lipid/image_028.png)
+![C, beta-D-glucose in Haworth projection](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
 
-![Vertical carbon chain with hydroxyl groups and an aldehyde group at one end](assets/lect04d-lipid/image_029.png)
+![D, D-glucose in Fischer projection](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
 
 @bottom
 
-![Glycerol backbone linked to three long hydrocarbon chains](assets/lect04d-lipid/image_026.png)
+![E, triacylglycerol with three fatty-acid chains esterified to glycerol](assets/lect04d-lipid/quiz-E-triacylglycerol.drawn.svg)
 
-![Long hydrocarbon chain with several double bonds and a terminal carboxyl group](assets/lect04d-lipid/image_031.png)
+![F, long polyunsaturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-F-fatty-acid.drawn.svg)
 
-![Straight four-carbon chain ending in a carboxyl group](assets/lect04d-lipid/image_030.png)
+![G, four-carbon saturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-G-butyrate.drawn.svg)
 
 @citation
 
@@ -475,21 +482,21 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @top
 
-![Cyclic molecule drawn in a chair shape with several hydroxyl groups](assets/lect04d-lipid/image_027.png)
+![A, beta-D-glucose in chair projection](assets/lect04d-lipid/quiz-A-glucose.drawn.svg)
 
-![Four fused carbon rings with oxygen-containing side groups and methyl branches](assets/lect04d-lipid/image_032.png)
+![B, cholesterol with four fused rings and a hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
 
-![Six-membered ring structure with several hydroxyl groups and a side chain](assets/lect04d-lipid/image_028.png)
+![C, beta-D-glucose in Haworth projection](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
 
-![Vertical carbon chain with hydroxyl groups and an aldehyde group at one end](assets/lect04d-lipid/image_029.png)
+![D, D-glucose in Fischer projection](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
 
 @bottom
 
-![Glycerol backbone linked to three long hydrocarbon chains](assets/lect04d-lipid/image_026.png)
+![E, triacylglycerol with three fatty-acid chains esterified to glycerol](assets/lect04d-lipid/quiz-E-triacylglycerol.drawn.svg)
 
-![Long hydrocarbon chain with several double bonds and a terminal carboxyl group](assets/lect04d-lipid/image_031.png)
+![F, long polyunsaturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-F-fatty-acid.drawn.svg)
 
-![Straight four-carbon chain ending in a carboxyl group](assets/lect04d-lipid/image_030.png)
+![G, four-carbon saturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-G-butyrate.drawn.svg)
 
 @citation
 

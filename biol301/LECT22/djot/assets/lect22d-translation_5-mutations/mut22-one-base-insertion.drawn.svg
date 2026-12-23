@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="450" viewBox="60 70 970 450" role="img" aria-labelledby="desc">
+  <title id="desc">One-base insertion shifts downstream grouping and creates an early stop in the example</title>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
+    <text x="70" y="100" font-size="27" font-weight="700">Reference</text>
+    <text x="70" y="182" font-size="24">mRNA</text>
+    <text x="250" y="182" font-family="Atkinson Hyperlegible Mono, monospace" font-size="30">AUG | AAG | UUU | GGC | UAA</text>
+    <text x="70" y="243" font-size="24">Protein</text>
+    <text x="250" y="243" font-size="30">Met | Lys | Phe | Gly | STOP</text>
+    <path d="M250 280H1020" stroke="#7894A3" stroke-width="4" stroke-dasharray="10 10"/>
+    <text x="70" y="350" font-size="27" font-weight="700">After insertion of U after codon 1</text>
+    <text x="70" y="432" font-size="24">mRNA</text>
+    <text x="250" y="432" font-family="Atkinson Hyperlegible Mono, monospace" font-size="30">AUG | <tspan fill="#A84B4B" font-weight="700">U</tspan>AA | GUU | UGG | CUA | &#8230;</text>
+    <text x="70" y="493" font-size="24">Protein</text>
+    <text x="250" y="493" font-size="30">Met | STOP</text>
+  </g>
+</svg>

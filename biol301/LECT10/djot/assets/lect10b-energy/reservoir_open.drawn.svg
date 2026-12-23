@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="title desc"><title id="title">Open hydroelectric system</title><desc id="desc">Incoming water replenishes the elevated reservoir; flow turns a turbine connected to a generator before water exits downstream.</desc><defs>
+<marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#087f8c"/></marker>
+<marker id="g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#bd7312"/></marker>
+<marker id="h" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#b84731"/></marker>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#192b3a}.head{font-size:48px;font-weight:700}.lab{font-size:43px;font-weight:700}.body{font-size:37px}.sm{font-size:31px}.center{text-anchor:middle}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#a)}.energy{fill:none;stroke:#bd7312;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#g)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#h)}.ink{fill:none;stroke:#263746;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.water{fill:#8ac7dc;stroke:#496f9d;stroke-width:5}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:5}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:5}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:5}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:5}</style>
+</defs>
+<rect x="12" y="14" width="576" height="402" rx="24" fill="#f5f8fa" stroke="#c6d2d9" stroke-width="3"/>
+<path class="flow" d="M117 52V105"/><text class="body center" x="117" y="46">input</text>
+<path class="water" d="M43 112H180V278H43Z"/><line x1="43" y1="154" x2="180" y2="154" stroke="#496f9d" stroke-width="6"/>
+<path class="flow" d="M180 250H242"/><circle cx="274" cy="250" r="30" class="gold"/><path class="ink" d="M274 220V280M244 250H304M253 229L295 271M295 229L253 271"/>
+<path class="flow" d="M304 250H348V330H370"/><path d="M370 330H555V385H370Z" fill="#8ac7dc" stroke="#496f9d" stroke-width="5"/><text class="body center" x="462" y="370">lower pool</text>
+<path d="M274 219V180H409" fill="none" stroke="#263746" stroke-width="6"/><rect class="blue" x="409" y="142" width="132" height="76" rx="18"/><text class="sm center" x="475" y="190">generator</text>
+<path class="energy" d="M475 226V272"/><text class="body center" x="475" y="315">work</text>
+<text class="body center" x="284" y="365">turbine</text></svg>

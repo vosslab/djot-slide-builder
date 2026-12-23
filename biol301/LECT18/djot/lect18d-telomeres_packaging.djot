@@ -32,10 +32,12 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 
 === layout: one-panel
 
+# *A Chromosome Can Be Circular or Linear*
 
 @body
 
-![Prokaryotic circular DNA and eukaryotic nuclear chromosomes are shown with associated proteins and packaging.](assets/lect18d-telomeres_packaging/image_001.png)
+![A circular bacterial chromosome and several linear eukaryotic chromosomes are shown with associated proteins.](assets/lect18d-telomeres_packaging/chrom18-topology.drawn.svg)
+
 
 === layout: one-panel
 
@@ -55,11 +57,11 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 
 @body
 
-![End replication on a linear chromosome](assets/lect18d-telomeres_packaging/telomere-end-replication.svg)
+![A lagging-strand fragment reaches a chromosome end while the terminal RNA primer remains in place.](assets/lect18d-telomeres_packaging/telomere18-06-primer.svg)
 
 @speaker-notes
 
-Ask students where the gap remains after the last RNA primer is removed.
+Ask students to predict where the gap will remain after the terminal RNA primer is removed. Have them use the strand directions to justify their prediction.
 
 === layout: two-panels
 
@@ -67,15 +69,19 @@ Ask students where the gap remains after the last RNA primer is removed.
 
 @left
 
-![End replication on a linear chromosome](assets/lect18d-telomeres_packaging/telomere-end-replication.svg)
+![After the terminal RNA primer is removed, a gap remains at the new strand's 5-prime end.](assets/lect18d-telomeres_packaging/telomere18-07-gap.svg)
 
 @right
 
-The terminal gap is at the new strand's 5' end. Unlike an internal gap, it has no upstream 3' OH for DNA polymerase to extend from, so it cannot be filled. Repeated rounds leave chromosome ends shorter.
+Where does the gap remain after the last RNA primer is removed, and why can DNA polymerase not fill it?
+
+=> appear
+
+The gap is at the new strand's 5' end. Unlike an internal gap, it has no upstream 3' OH for DNA polymerase to extend from, so it cannot be filled. Repeated rounds leave chromosome ends shorter.
 
 @speaker-notes
 
-Point to the three pairs of strand-end labels in the source figure. The final primer cannot be replaced because no upstream 3' end is available at the chromosome end.
+Before the reveal, have students point to the strand polarities and predict which end cannot be extended after primer removal. After the reveal, connect the missing upstream 3' OH to the terminal gap.
 
 === layout: one-panel
 
@@ -83,7 +89,7 @@ Point to the three pairs of strand-end labels in the source figure. The final pr
 
 @body
 
-![Shortening of daughter molecules over replication rounds](assets/lect18d-telomeres_packaging/telomere-shortening-rounds.svg)
+![Successive replication rounds without replenishment show terminal repeat buffers becoming shorter; the diagram is schematic, not measured.](assets/lect18d-telomeres_packaging/telomere18-08-rounds.svg)
 
 === layout: two-panels
 
@@ -98,21 +104,22 @@ Point to the three pairs of strand-end labels in the source figure. The final pr
 
 @right
 
-![Chromosome ends are marked as telomeres, alongside an illustration comparing younger and older adult figures.](assets/lect18d-telomeres_packaging/image_004.png)
+![Telomeric repeats extend beyond a nearby gene at both ends of a linear chromosome; spacing is schematic.](assets/lect18d-telomeres_packaging/telomere18-09-gene-buffer.svg)
 
 @speaker-notes
 
-Point to the two age labels. Ask students to sketch two overlapping ranges of telomere lengths, one for each age group. Mark one length that could fit either group. The cartoon suggests a trend toward shorter telomeres with age but hides the variation within each group. A shared length cannot tell us which donor is older.
+Point to the terminal repeat regions and nearby gene. Ask how the repeats buffer genes as chromosome ends shorten without replenishment. Remind students that telomere length alone does not identify a person's age.
 
 === layout: big-image
 
 @image
 
-![Bright telomere signals on blue chromosome bodies, with a 1 micrometer scale bar](assets/lect18d-telomeres_packaging/chromosomes-telomere-signals-scale.jpg)
+![Fluorescence microscopy image of human metaphase chromosomes stained blue, with white telomere signals at their ends.](assets/lect18d-telomeres_packaging/chrom18-telomere-fish.jpg)
 
 @caption
 
 Where are the bright signals relative to the blue chromosome bodies? Describe the pattern you can see.
+
 
 @speaker-notes
 
@@ -120,14 +127,23 @@ Invite students to locate the bright signals before naming them. Feedback: the s
 
 @citation
 
-Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived Spring 2024 BIOL 301 Lecture 18D, page 8.
+Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626); [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
 === layout: one-panel
 
+# *Lymphocyte Telomere Length Varies Across Age*
 
 @body
 
-![Lymphocyte graph shows percentile curves declining in telomere length across the age axis.](assets/lect18d-telomeres_packaging/image_006.png)
+![Measured lymphocyte telomere lengths and modeled percentile curves by age; telomere length is in kilobases, age is in years, and n equals 835 healthy individuals.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-percentile-curves.png)
+
+Horizontal axis: age (years).
+
+Figure: Aubert et al. (2012), CC BY 4.0.
+
+@citation
+
+Aubert et al., PLoS Genetics 8:e1002696 (2012), Figure 2A; CC BY 4.0.
 
 === layout: two-panels
 
@@ -135,7 +151,8 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @left
 
-![Successive chromosome diagrams show telomeres shortening until terminal DNA fragments are lost.](assets/lect18d-telomeres_packaging/image_007.jpg)
+![Successive chromosome diagrams show telomere repeats shortening and nearby DNA becoming exposed.](assets/lect18d-telomeres_packaging/chrom18-critical-shortening.drawn.svg)
+
 
 @right
 
@@ -153,7 +170,7 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![A telomerase diagram pairs an RNA template with DNA at a chromosome end.](assets/lect18d-telomeres_packaging/image_008.png)
+![Telomerase uses its internal RNA template to add DNA repeats at the chromosome's 3-prime end.](assets/lect18d-telomeres_packaging/telomere18-13-telomerase.svg)
 
 === layout: two-panels
 
@@ -167,7 +184,10 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![Schematic plots telomere length against cell divisions, with separate trajectories for germline, stem, and somatic cells.](assets/lect18d-telomeres_packaging/image_009.png)
+![Conceptual trajectories show distinct telomere-length patterns across germline, stem-cell, and somatic-cell divisions.](assets/lect18d-telomeres_packaging/chrom18-cell-lineage-trajectories.drawn.svg)
+
+These are conceptual trajectories; telomere-length patterns and rates vary by cell type and individual.
+
 
 === layout: two-panels
 
@@ -180,7 +200,8 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![Two rows contrast chromosome telomere changes and cell outcomes in normal and cancer cells.](assets/lect18d-telomeres_packaging/image_010.png)
+![A qualitative plot contrasts telomere shortening in many somatic cells with possible telomere maintenance in cancer cells.](assets/lect18d-telomeres_packaging/chrom18-telomeres-cancer.drawn.svg)
+
 
 === layout: section
 
@@ -198,7 +219,12 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![A comparison table lists chromosome features for prokaryotic and eukaryotic cells.](assets/lect18d-telomeres_packaging/image_011.png)
+{table-style=standard}
+| Feature | Bacteria | Eukaryotes |
+| --- | --- | --- |
+| Shape | Circular | Linear |
+| Chromosomes | Usually one main | Multiple |
+| Packaging | Supercoiled, few proteins | DNA with many proteins |
 
 === layout: two-panels
 
@@ -213,7 +239,9 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![DNA wraps around histone proteins to form a nucleosome, followed by a beads-on-a-string fiber.](assets/lect18d-telomeres_packaging/image_012.png)
+![Goodsell's molecular view shows DNA wrapped around the histone octamer in a nucleosome, with flexible histone tails extending outward.](assets/lect18d-telomeres_packaging/chrom18-goodsell-nucleosome.tif)
+
+Goodsell, RCSB PDB; CC BY 4.0.
 
 === layout: two-panels
 
@@ -228,7 +256,10 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @right
 
-![A chromosome organization diagram connects nuclear territories and loops to domains, cohesin, and nucleosomes.](assets/lect18d-telomeres_packaging/image_013.png)
+![An interphase chromosome territory is connected to looped domains and a chain of nucleosomes.](assets/lect18d-telomeres_packaging/chrom18-territory-loops.drawn.svg)
+
+Scaffold loops are part of a classic teaching model; chromatin architecture varies.
+
 
 === layout: two-panels
 
@@ -236,7 +267,8 @@ Image credit: Copyright (c) 2011 Pearson Education, Inc. Recovered from archived
 
 @left
 
-![A scale illustration shows DNA, nucleosomes, and increasingly compact chromatin fibers.](assets/lect18d-telomeres_packaging/image_014.jpg)
+![The classic packaging model compares DNA, nucleosomes, a 30-nanometer fiber, looped domains, and a chromatid.](assets/lect18d-telomeres_packaging/chrom18-classic-scale-model.drawn.svg)
+
 
 @right
 
@@ -254,7 +286,8 @@ These sizes describe a teaching model, not a universal series observed in every 
 
 @left
 
-![The classic model traces a chromatin fiber through loops and condensed chromatids, with micrograph insets.](assets/lect18d-telomeres_packaging/image_015.jpg)
+![A classic looped-domain model traces paired chromatin loops along an axial scaffold.](assets/lect18d-telomeres_packaging/chrom18-scaffold-loop-model.drawn.svg)
+
 
 @right
 
@@ -273,7 +306,8 @@ Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
 
 @left
 
-![A sequence of diagrams and micrographs depicts DNA packaging from the double helix to a metaphase chromosome.](assets/lect18d-telomeres_packaging/image_016.png)
+![A classic model follows DNA from a double helix through nucleosomes, fibers, loops, a chromatid, and a metaphase chromosome.](assets/lect18d-telomeres_packaging/chrom18-packing-pathway.drawn.svg)
+
 
 @right
 
@@ -327,17 +361,25 @@ Ask students to revise their reason using the timing evidence. DNA amount can do
 - DNA must be efficiently packed into the nucleus
 - Only 1.5% of the human genome encodes protein
 - Mechanisms exist to control which parts of the genome are used
+- In bacteria, transcription and translation may coincide; chromatin packing affects eukaryotic DNA access
 
 @right
 
-![A two-column table compares features of prokaryotic and eukaryotic chromosomes.](assets/lect18d-telomeres_packaging/image_017.png)
+{table-style=standard}
+| Feature | Bacteria | Eukaryotes |
+| --- | --- | --- |
+| Main chromosome | Circular | Linear, nuclear |
+| Packaging | Supercoiled; few proteins | Histone chromatin |
 
 === layout: one-panel
 
 
 @body
 
-![Histone proteins form a nucleosome core wrapped by DNA, shown as beads along a DNA strand.](assets/lect18d-telomeres_packaging/image_018.png)
+![DNA makes about 1.7 turns around the nucleosome core, with linker DNA connecting beads and histone tails projecting outward.](assets/lect18d-telomeres_packaging/chrom18-beads-on-string.drawn.svg)
+
+Histone tails project from the nucleosome core. Linker DNA connects neighboring nucleosomes.
+
 
 === layout: two-panels
 
@@ -350,21 +392,26 @@ Ask students to revise their reason using the timing evidence. DNA amount can do
 
 @right
 
-![A diagram follows DNA from its double helix through histones and chromatin loops to a chromosome.](assets/lect18d-telomeres_packaging/image_019.png)
+![Looped chromatin domains are arranged along the axial scaffold in the classic packaging model.](assets/lect18d-telomeres_packaging/chrom18-scaffold-loop-model.drawn.svg)
+
 
 === layout: one-panel
 
+# *Chromatin Changes During the Cell Cycle*
 
 @body
 
-![Chromatin and chromosome during mitosis](assets/lect18d-telomeres_packaging/chromatin-and-chromosome.svg)
+![The cell-cycle sequence separates DNA replication in S phase from chromatin condensation before mitosis.](assets/lect18d-telomeres_packaging/chrom18-cell-cycle-packaging.drawn.svg)
+
 
 === layout: one-panel
 
+# *A Human Karyotype*
 
 @body
 
-![A karyotype arranges paired chromosome images in numbered groups, with sex chromosomes at the end.](assets/lect18d-telomeres_packaging/image_021.png)
+![Schematic human karyotype with 22 autosome pairs and one XY pair, arranged approximately by decreasing size.](assets/lect18d-telomeres_packaging/chrom18-human-karyotype.drawn.svg)
+
 
 === layout: section
 
@@ -376,7 +423,7 @@ Ask students to revise their reason using the timing evidence. DNA amount can do
 
 @left
 
-![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
+![An antiparallel DNA ladder labels the orange new strand and blue template strand, with 5-prime and 3-prime ends marked.](assets/lect18d-telomeres_packaging/extend18-r3-31.svg)
 
 @right
 
@@ -397,7 +444,7 @@ Where do we add the next nucleotide?
 
 @left
 
-![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A blue template adenine sits opposite a clearly outlined open site below the orange growing-strand end.](assets/lect18d-telomeres_packaging/extend18-r3-32.svg)
 
 @right
 
@@ -419,7 +466,7 @@ Which base pairs with the next template A?
 
 @left
 
-![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
+![A thymine base and question mark appear near the open site opposite template adenine; the substrate configuration is unknown.](assets/lect18d-telomeres_packaging/extend18-r3-33.svg)
 
 @right
 
@@ -440,7 +487,7 @@ Which substrate does DNA polymerase use opposite A?
 
 @left
 
-![A DNA diagram labels paired bases, sugar-phosphate backbones, and the 3-prime and 5-prime strand ends.](assets/lect18d-telomeres_packaging/image_022.jpg)
+![One translucent enzyme shape sits behind the DNA near the new strand 3-prime end and the open site opposite template adenine.](assets/lect18d-telomeres_packaging/extend18-r3-34.svg)
 
 @right
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="100 120 1000 450" role="img" aria-labelledby="title desc">
+<title id="title">The alpha carbon in a generalized amino acid</title>
+<desc id="desc">An original schematic shows a central carbon bonded to an amino group, carboxyl group, hydrogen, and variable R group. A red ring identifies the alpha carbon.</desc>
+<rect width="1200" height="650" rx="20" fill="#fbfcff"/>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18243a}.group{font-size:42px;font-weight:600}.small{font-size:27px}.bond{stroke:#34445a;stroke-width:8;stroke-linecap:round}</style>
+
+<line x1="600" y1="285" x2="600" y2="200" class="bond"/>
+<line x1="545" y1="340" x2="420" y2="410" class="bond"/>
+<line x1="655" y1="340" x2="780" y2="410" class="bond"/>
+<line x1="600" y1="395" x2="600" y2="480" class="bond"/>
+<text x="600" y="168" text-anchor="middle" class="group">H</text>
+<text x="360" y="445" text-anchor="middle" class="group">H&#8322;N</text>
+<text x="840" y="445" text-anchor="middle" class="group">COOH</text>
+<text x="600" y="355" text-anchor="middle" class="group">C</text>
+<text x="600" y="530" text-anchor="middle" class="group">R</text>
+<ellipse cx="600" cy="340" rx="72" ry="65" fill="none" stroke="#d1495b" stroke-width="10"/>
+
+
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1174" height="602" viewBox="53 59 1174 602"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#243244}.label{font-size:27px;font-weight:700}.outcome{font-size:30px;font-weight:700}</style>
+<rect x="64" y="70" width="1152" height="580" rx="30" fill="#f8fafc" stroke="#d2dce4" stroke-width="2"/>
+<text class="label" x="343" y="145" text-anchor="middle">Bacterial-cell fraction</text><text class="label" x="925" y="145" text-anchor="middle">Phage-coat fraction</text>
+<rect x="180" y="235" width="300" height="190" rx="50" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M228 282c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
+<circle cx="330" cy="340" r="36" fill="#378363"/><text x="330" y="348" text-anchor="middle" font-size="22" font-weight="700" fill="#fff"><tspan baseline-shift="super" font-size="70%">32</tspan>P</text>
+<g transform="translate(925 340) scale(.7)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
+<circle cx="990" cy="285" r="28" fill="#e2aa28"/><text x="990" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#fff"><tspan baseline-shift="super" font-size="70%">35</tspan>S</text>
+<rect x="105" y="510" width="450" height="82" rx="24" fill="#e6f4ec" stroke="#378363" stroke-width="3"/><text class="outcome" x="330" y="563" text-anchor="middle">Most <tspan baseline-shift="super" font-size="70%">32</tspan>P: with cells</text>
+<rect x="700" y="510" width="450" height="82" rx="24" fill="#fff2c8" stroke="#e2aa28" stroke-width="3"/><text class="outcome" x="925" y="563" text-anchor="middle">Most <tspan baseline-shift="super" font-size="70%">35</tspan>S: with coats</text>
+</svg>

@@ -35,8 +35,11 @@ OpenStax, _Biology 2e_, sections 16.6 and 16.7.
 
 @body
 
-![Regulation of protein production and abundance](assets/lect25b-post-translation/figure-regulation-overview.svg)
+![Protein abundance and activity can be regulated at different steps](assets/lect25b-post-translation/mod25-regulation-overview.svg)
 
+@citation
+
+Original BIOL 301 diagram by ChatGPT; OpenStax, Biology 2e, §16.6.
 @speaker-notes
 
 This figure reviews several ways eukaryotic cells regulate gene expression.
@@ -55,16 +58,22 @@ This figure reviews several ways eukaryotic cells regulate gene expression.
 
 @right
 
-![A central protein branches to examples of post-translational changes, including glycosylation, phosphorylation, and ubiquitination](assets/lect25b-post-translation/image_002.png)
+![A polypeptide can receive sugar, phosphate, or ubiquitin after translation](assets/lect25b-post-translation/mod25-posttrans-branches.svg)
 
+@citation
+
+OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
 === layout: one-panel
 
 # *Translation Start*
 
 @body
 
-![A codon diagram marks translation start and stop positions and the polypeptide termini](assets/lect25b-post-translation/image_003.png)
+![Start and stop codons define a translated polypeptide with N and C termini](assets/lect25b-post-translation/mod25-start-stop.svg)
 
+@citation
+
+OpenStax, Biology 2e, §§3.4, 16.6 (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 # *N-terminus Processing*
@@ -76,12 +85,11 @@ This figure reviews several ways eukaryotic cells regulate gene expression.
 
 @right
 
-![In E. coli, removal of the N-terminal formyl group precedes either retention or removal of methionine](assets/lect25b-post-translation/image_004.png)
+![In E. coli, formyl removal precedes possible removal of initiator methionine](assets/lect25b-post-translation/mod25-nterminus-processing.svg)
 
 @citation
 
-[E. coli deformylation](https://pubmed.ncbi.nlm.nih.gov/10395817/); [conditional initiator methionine removal](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906754/).
-
+Frottin et al. (2006); Giglione et al. (2010).
 === layout: two-panels
 
 # *Post-translational processing (continued)*
@@ -93,17 +101,20 @@ This figure reviews several ways eukaryotic cells regulate gene expression.
 
 @right
 
-![A membrane diagram contrasts retained signal sequences with a cleaved signal peptide and a released lumenal protein](assets/lect25b-post-translation/image_005.png)
+![Signal sequences can remain in a membrane or be cleaved from a secreted protein](assets/lect25b-post-translation/mod25-signal-routing.svg)
 
+@citation
+
+OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 # *Protein Processing*
 
 @left
 
-![Trypsinogen activation](assets/lect25b-post-translation/figure-precursor-cleavage.svg)
+![Trypsinogen activation by cleavage removes an inhibitory peptide segment](assets/lect25b-post-translation/mod25-trypsinogen-cleavage.svg)
 
-![Insulin cleavage](assets/lect25b-post-translation/image_007.png)
+![Proinsulin processing removes the connecting peptide to form insulin](assets/lect25b-post-translation/mod25-proinsulin-cleavage.svg)
 
 @right
 
@@ -111,13 +122,16 @@ This figure reviews several ways eukaryotic cells regulate gene expression.
 
 - Insulin is cut to form two peptides.
 
+@citation
+
+Adapted BIOL 301 course diagram.
 === layout: two-panels
 
 # *Protein processing*
 
 @left
 
-![An enzyme and modifier add a functional group to a target protein, producing a modified protein](assets/lect25b-post-translation/image_008.png)
+![An enzyme transfers a modifier to a target protein through a covalent bond](assets/lect25b-post-translation/mod25-covalent-modification.svg)
 
 @right
 
@@ -127,18 +141,24 @@ This figure reviews several ways eukaryotic cells regulate gene expression.
   - Proteins - Ubiquitination
   - Chemical group - Phosphorylation
 
+@citation
+
+OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 # *Glycosylation*
 
 @left
 
-![A folded polypeptide is decorated with branched N-glycans and a GPI glycan anchor](assets/lect25b-post-translation/image_009.png)
+![A folded protein bears N-linked glycans and a GPI membrane anchor](assets/lect25b-post-translation/mod25-glycoprotein.svg)
 
 @right
 
-![A branched sugar chain attaches to an asparagine residue on a protein backbone](assets/lect25b-post-translation/image_010.png)
+![The N-linked glycan core attaches through GlcNAc to asparagine](assets/lect25b-post-translation/mod25-nglycan.svg)
 
+@citation
+
+N-glycan core: PMC3901393; OpenStax, Biology 2e, §3.4.
 @speaker-notes
 
 Point out that cells can process proteins after translation by cutting them or adding chemical groups.
@@ -149,7 +169,7 @@ Point out that cells can process proteins after translation by cutting them or a
 
 @left
 
-![Blood types](assets/lect25b-post-translation/image_011.jpg)
+![O red cells retain H antigen; A and B red cells carry distinct added carbohydrate antigens](assets/lect25b-post-translation/mod25-blood-antigens.svg)
 
 @right
 
@@ -159,22 +179,24 @@ Point out that cells can process proteins after translation by cutting them or a
 
 @citation
 
-[Lifeblood, Matching blood groups](https://www.lifeblood.com.au/patients-recipients/blood-plasma-platelets/blood-for-transfusion/matching-blood-groups)
-
+Lifeblood, Matching blood groups.
 === layout: one-panel
 
 
 @body
 
-![O, A, and B blood antigen chains](assets/lect25b-post-translation/figure-blood-antigen-chains.svg)
+![O A and B antigens share an H-antigen scaffold; A adds GalNAc and B adds galactose](assets/lect25b-post-translation/mod25-abo-sugars.svg)
 
+@citation
+
+Cooling (2015), ASM Reviews; Lifeblood.
 === layout: two-panels
 
 # *Phosphorylation*
 
 @left
 
-![The diagram contrasts ATP-driven phosphate addition to protein with water-mediated phosphate removal](assets/lect25b-post-translation/image_013.jpg)
+![Kinase transfers phosphate from ATP to a protein; phosphatase removes it with water](assets/lect25b-post-translation/mod25-phosphorylation-cycle.svg)
 
 @right
 
@@ -183,13 +205,16 @@ Point out that cells can process proteins after translation by cutting them or a
 - Phosphorylation can activate or deactivate an enzyme, often by changing its shape.
 - Cells use phosphorylation in signal transduction.
 
+@citation
+
+OpenStax, Biology 2e, §16.6 (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 # *Protein Kinases*
 
 @left
 
-![A folded kinase ribbon structure displays colored segments and a bound ligand within the protein](assets/lect25b-post-translation/image_014.png)
+![Goodsell-style molecular rendering of the PKA catalytic subunit with bound nucleotide and peptide inhibitor, PDB 1ATP](assets/lect25b-post-translation/mod25-kinase.webp)
 
 @right
 
@@ -198,6 +223,9 @@ Point out that cells can process proteins after translation by cutting them or a
 - Major groups include serine/threonine kinases and tyrosine kinases.
 - Misregulated kinases are linked to diseases, including cancer.
 
+@citation
+
+PKA catalytic subunit: RCSB PDB 1ATP (CC0 1.0).
 @speaker-notes
 
 Edwin Krebs and Edmond Fischer received the 1992 Nobel Prize for their work on reversible protein phosphorylation. Kinases may modify about 30% of human proteins. Misregulated kinases are linked to diseases, including cancer.
@@ -277,7 +305,7 @@ Remind students that activity is compared at equal protein amounts. Q's lower ab
 
 @left
 
-![Ubiquitin appears as a compact folded protein with a highlighted residue near its surface](assets/lect25b-post-translation/image_015.png)
+![Goodsell-style molecular rendering of the 76-residue ubiquitin protein, PDB 1UBQ](assets/lect25b-post-translation/mod25-ubiquitin.webp)
 
 @right
 
@@ -286,6 +314,9 @@ Remind students that activity is compared at equal protein amounts. Q's lower ab
 - Human and yeast ubiquitin are 96% identical.
 - Ubiquitin is found in eukaryotes, not prokaryotes.
 
+@citation
+
+Ubiquitin: RCSB PDB 1UBQ (CC0 1.0).
 @speaker-notes
 
 Human and yeast ubiquitin differ at three of 76 amino acids. Ubiquitin can attach through any of its seven lysine residues; Lys48 and Lys63 are common sites.
@@ -302,34 +333,48 @@ Human and yeast ubiquitin differ at three of 76 amino acids. Ubiquitin can attac
 
 @right
 
-![Two folded ubiquitin proteins meet at a highlighted lysine 48 linkage site](assets/lect25b-post-translation/image_016.png)
+![Two ubiquitin molecules meet at the Lys48 linkage site](assets/lect25b-post-translation/mod25-ubiquitin-linkage.svg)
 
-![Several ubiquitin molecules form a chain attached to a substrate protein](assets/lect25b-post-translation/image_017.png)
+![A Lys48-linked ubiquitin chain attaches to a substrate protein](assets/lect25b-post-translation/mod25-ubiquitin-chain.svg)
 
+@citation
+
+Adapted BIOL 301 course diagram.
 === layout: one-panel
 
 
 @body
 
-![20S core and complete proteasome with its 19S regulatory particle](assets/lect25b-post-translation/image_018.jpg)
+![Molecular structure views of the human 20S proteasome core and 26S proteasome](assets/lect25b-post-translation/mod25-proteasome-structures.svg)
 
+*Human 20S core (left); human 26S proteasome (right).*
+
+@citation
+
+Human proteasomes: RCSB PDB 5LE5, 5GJR (CC0 1.0).
 === layout: one-panel
 
 
 @body
 
-![Ubiquitinated protein degradation](assets/lect25b-post-translation/figure-proteasome-overview.svg)
+![OpenStax Figure 16.15: ubiquitinated protein targeted to a proteasome for degradation](assets/lect25b-post-translation/mod25-openstax-16.15.png)
 
+@citation
+
+OpenStax, Biology 2e, Figure 16.15 (CC BY-NC-SA 4.0).
 === layout: big-image
 
 @image
 
-![Ubiquitin tags a protein for entry into the proteasome, which unfolds and cuts it into peptides while ubiquitin is released for reuse](assets/lect25b-post-translation/figure-proteasome-degradation.svg)
+![A ubiquitinated protein is recognized, unfolded, cleaved into peptides, and ubiquitin is released](assets/lect25b-post-translation/mod25-proteasome-degradation.svg)
 
 @caption
 
 *Protein degradation.* Which components return for reuse? Proteasomes break the tagged protein into peptides, while ubiquitin is released for reuse.
 
+@citation
+
+OpenStax, Biology 2e, §16.6; adapted BIOL 301 course art.
 @speaker-notes
 
 The proteasome and ubiquitin can be reused. The target protein is cut into peptides.

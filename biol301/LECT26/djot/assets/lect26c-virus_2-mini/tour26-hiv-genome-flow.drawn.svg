@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">HIV genome flow</title>
+  <desc id="desc">A simplified sequence shows HIV RNA copied into DNA, the DNA joined to host DNA, and the host cell producing viral RNA and proteins.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#244c70"/></marker>
+    <style>
+      .box { fill:#edf4f8; stroke:#244c70; stroke-width:4; rx:24; }
+      .head { font:700 30px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; text-anchor:middle; }
+      .small { font:400 24px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; text-anchor:middle; }
+      .line { fill:none; stroke:#244c70; stroke-width:6; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect class="box" x="32" y="95" width="240" height="180"/>
+  <text class="head" x="152" y="165">HIV RNA</text>
+  <text class="small" x="152" y="211">viral genome</text>
+  <path class="line" d="M280 185 H365"/>
+  <rect class="box" x="382" y="95" width="250" height="180"/>
+  <text class="head" x="507" y="165">DNA copy</text>
+  <text class="small" x="507" y="211">reverse transcription</text>
+  <path class="line" d="M640 185 H725"/>
+  <rect class="box" x="742" y="95" width="420" height="180"/>
+  <text class="head" x="952" y="155">Host DNA includes</text>
+  <text class="head" x="952" y="196">viral DNA</text>
+  <text class="small" x="952" y="238">viral RNA and proteins can be made</text>
+</svg>

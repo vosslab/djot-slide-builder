@@ -111,7 +111,11 @@ Ask, "Which cell receives each signal?" Use the figure to compare local routes w
 
 @image
 
-![Direct cell connections and recognition](assets/lect15b-cell_comm_1-intro/figure_direct_connections.svg)
+![Gap junctions, plasmodesmata, and cell recognition](assets/lect15b-cell_comm_1-intro/refresh/direct-connections.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, section 9.1 (CC BY-NC-SA 4.0).
 
 @caption
 
@@ -122,7 +126,11 @@ Gap junctions connect animal cells; plasmodesmata connect plant cells. Surface m
 
 @image
 
-![Paracrine signaling](assets/lect15b-cell_comm_1-intro/figure_paracrine.svg)
+![Paracrine signaling](assets/lect15b-cell_comm_1-intro/refresh/paracrine.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, section 9.1 (CC BY-NC-SA 4.0).
 
 @caption
 
@@ -133,7 +141,11 @@ Local regulators from a secreting cell diffuse to nearby target cells.
 
 @image
 
-![Synaptic signaling](assets/lect15b-cell_comm_1-intro/figure_synaptic.svg)
+![Synaptic signaling](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, Figure 9.3 (CC BY-NC-SA 4.0).
 
 @caption
 
@@ -144,7 +156,11 @@ An electrical signal triggers neurotransmitter release across the synapse to a t
 
 @image
 
-![Endocrine signaling](assets/lect15b-cell_comm_1-intro/figure_endocrine.svg)
+![Endocrine signaling](assets/lect15b-cell_comm_1-intro/refresh/endocrine.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, Figure 9.2 (CC BY-NC-SA 4.0).
 
 @caption
 
@@ -199,21 +215,33 @@ Use this distinction to bridge the signaling routes in this deck to the receptor
 
 @image
 
-![Steroid hormone signaling](assets/lect15b-cell_comm_1-intro/image_006.jpg)
+![Intracellular receptor signaling by a lipid-soluble ligand](assets/lect15b-cell_comm_1-intro/openstax-9-4-intracellular-receptor.jpg)
 
 @caption
 
-Steroid hormones can change cell activity by increasing synthesis of new proteins.
+Lipid-soluble ligands cross the plasma membrane and bind intracellular receptors that can regulate gene expression.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Non-steroid hormone signaling](assets/lect15b-cell_comm_1-intro/image_007.jpg)
+![A water-soluble ligand activates a G-protein and cAMP pathway at the cell surface](assets/lect15b-cell_comm_1-intro/refresh/nonsteroid-camp-pathway.drawn.svg)
 
 @caption
 
-Water-soluble hormones bind cell-surface receptors; cAMP and protein kinases relay the signal.
+Water-soluble ligands bind cell-surface receptors. Here, a G protein relays receptor activation to a cell response; cAMP and protein kinases provide another intracellular relay route.
+
+@citation
+
+Voss, based on OpenStax, _Biology 2e_, Figures 9.6 and 9.12 (CC BY-NC-SA 4.0).
+
+@speaker-notes
+
+Pathway based on OpenStax, _Biology 2e_, Figures 9.6 and 9.12 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -225,7 +253,7 @@ Water-soluble hormones bind cell-surface receptors; cAMP and protein kinases rel
 
 @left
 
-![A yeast cell sends a mating signal toward a nearby cell](assets/lect15b-cell_comm_1-intro/image_008.png)
+![Budding cells of Saccharomyces cerevisiae, a yeast model organism](assets/lect15b-cell_comm_1-intro/refresh/saccharomyces-cerevisiae-sem.jpg)
 
 @right
 
@@ -233,11 +261,23 @@ Water-soluble hormones bind cell-surface receptors; cAMP and protein kinases rel
 - Yeast mate only as haploids. The two mating types are _a_ and &#945; (_alpha_).
 - Haploid yeast can switch mating type as often as once per cell cycle.
 
+@citation
+
+Murtey and Ramasamy, budding yeast SEM (CC BY 3.0), via Wikimedia Commons. No changes.
+
+@speaker-notes
+
+Mogana Das Murtey and Patchamuthu Ramasamy, scanning electron micrograph of budding _Saccharomyces cerevisiae_ (CC BY 3.0), via Wikimedia Commons. No changes.
+
 === layout: big-image
 
 @image
 
-![Yeast mating factor exchange](assets/lect15b-cell_comm_1-intro/figure_yeast_signal_exchange.svg)
+![Opposite haploid yeast types exchange mating factors that bind opposite-type receptors](assets/lect15b-cell_comm_1-intro/refresh/yeast-factor-exchange.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
 
 @caption
 
@@ -248,11 +288,15 @@ Haploid yeast cells of mating types a and alpha exchange factors that bind recep
 
 @image
 
-![Yeast mating and cell fusion](assets/lect15b-cell_comm_1-intro/figure_yeast_fusion.svg)
+![Mating-factor responses polarize haploid yeast cells toward contact](assets/lect15b-cell_comm_1-intro/refresh/yeast-contact.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
 
 @caption
 
-After mating factor exchange, the haploid cells fuse.
+Mating-factor responses polarize each haploid cell toward its partner. The cells meet before their membranes and cytoplasm fuse.
 
 
 
@@ -260,23 +304,39 @@ After mating factor exchange, the haploid cells fuse.
 
 @image
 
-![Yeast mating produces a diploid cell](assets/lect15b-cell_comm_1-intro/figure_yeast_diploid.svg)
+![Fusion of haploid yeast genomes produces a diploid cell](assets/lect15b-cell_comm_1-intro/refresh/yeast-diploid.drawn.svg)
+
+@citation
+
+Based on OpenStax, _Biology 2e_, section 9.4 (CC BY-NC-SA 4.0).
 
 @caption
 
-Fusion produces a new diploid cell.
+Fusion brings both haploid genomes together in one diploid cell.
 
 
 
-=== layout: big-image
+=== layout: two-panels
 
-@image
+# *Myxococcus xanthus* Fruiting Bodies
 
-![Bacterial aggregation and fruiting body](assets/lect15b-cell_comm_1-intro/figure_bacterial_aggregation.svg)
+@left
 
-@caption
+![Myxococcus xanthus fruiting body with spores, a close view of the multicellular structure](assets/lect15b-cell_comm_1-intro/refresh/myxococcus-xanthus-fruiting-body.png)
 
-Soil-dwelling bacteria use chemical signals to share information about nutrient availability. When food is scarce, starving cells secrete a molecule that stimulates neighboring cells to aggregate. The cells form a fruiting body capable of surviving until the environment improves.
+@right
+
+- Starving cells release A-signal, which helps assess whether the local population is large enough to develop.
+- Later, cell-surface C-signal helps coordinate movement and aggregation.
+- Aggregates form fruiting bodies; some cells become stress-resistant spores.
+
+@citation
+
+Vos (2005), [_PLoS Biology_](https://doi.org/10.1371/journal.pbio.0030398), CC BY 2.5; Kaiser et al. (2004), [_Annual Review of Microbiology_](https://doi.org/10.1146/annurev.micro.58.030603.123620).
+
+@speaker-notes
+
+Michiel Vos, fruiting body with spores, from "Antisocial Behavior in Cooperative Bacteria," _PLoS Biology_ 3(11) (2005), https://doi.org/10.1371/journal.pbio.0030398; via Wikimedia Commons, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/. No changes. A-signal and C-signal roles: Kaiser, _Annual Review of Microbiology_ 58:75-98 (2004), https://doi.org/10.1146/annurev.micro.58.030603.123620.
 
 
 === layout: section

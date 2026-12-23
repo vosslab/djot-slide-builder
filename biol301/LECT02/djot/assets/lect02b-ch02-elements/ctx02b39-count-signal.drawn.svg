@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="938.125" height="558.750" viewBox="14.375 60.625 938.125 558.750">
+  <title>Illustrative count signal across a temperature series</title>
+  <desc>Original classroom model curve, not measured data. The signal rises from a low baseline to a peak and then falls over a temperature range of 10 to 50 degrees Celsius.</desc>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #18252f; }
+    .axis, .tick { stroke: #263746; stroke-width: 3; fill: none; }
+    .tick-label { font-size: 22px; }
+    .axis-label { font-size: 26px; font-weight: 600; }
+  </style>
+  <path class="axis" d="M150 520 V100 M150 520 H930" />
+  <text class="axis-label" x="540" y="605" text-anchor="middle">Temperature (&#176;C)</text>
+  <text class="axis-label" x="45" y="310" text-anchor="middle" transform="rotate(-90 45 310)">Count signal (thousands of counts min&#8315;&#185;)</text>
+  <g class="tick-label" text-anchor="middle">
+    <path class="tick" d="M150 520 v12 M345 520 v12 M540 520 v12 M735 520 v12 M930 520 v12" />
+    <text x="150" y="558">10</text><text x="345" y="558">20</text><text x="540" y="558">30</text><text x="735" y="558">40</text><text x="930" y="558">50</text>
+  </g>
+  <g class="tick-label" text-anchor="end">
+    <path class="tick" d="M138 520 h12 M138 380 h12 M138 240 h12 M138 100 h12" />
+    <text x="124" y="528">0</text><text x="124" y="388">10</text><text x="124" y="248">20</text><text x="124" y="108">30</text>
+  </g>
+  <path d="M150 506 L248 492 L345 506 L443 422 L540 296 L638 128 L735 268 L833 380 L930 506" stroke="#526C8A" stroke-width="6" fill="none" />
+  <g fill="#526C8A">
+    <circle cx="150" cy="506" r="8" /><circle cx="248" cy="492" r="8" /><circle cx="345" cy="506" r="8" />
+    <circle cx="443" cy="422" r="8" /><circle cx="540" cy="296" r="8" /><circle cx="638" cy="128" r="8" />
+    <circle cx="735" cy="268" r="8" /><circle cx="833" cy="380" r="8" /><circle cx="930" cy="506" r="8" />
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="470" viewBox="0 0 740 470">
+<title>Schematic icosahedral capsid and genome</title>
+<desc>A faceted protein shell surrounds a coiled genome strand.</desc>
+<defs><clipPath id="shell"><circle cx="370" cy="235" r="155"/></clipPath></defs>
+<circle cx="370" cy="235" r="158" fill="#D5EAFF" fill-opacity=".20" stroke="#24578F" stroke-width="4"/>
+<g clip-path="url(#shell)" stroke="#24578F" stroke-width="2">
+<path d="M215 235L270 140 370 95 470 140 525 235 470 330 370 375 270 330Z" fill="#8EBBE8" fill-opacity=".42"/>
+<path d="M215 235L270 140 370 235 270 330Z M270 140L370 95 370 235Z M370 95L470 140 370 235Z M470 140L525 235 370 235Z M525 235L470 330 370 235Z M470 330L370 375 370 235Z M370 375L270 330 370 235Z" fill="#B8DCFF" fill-opacity=".72"/>
+<path d="M215 235H525 M270 140L470 330 M470 140L270 330 M370 95V375" fill="none" opacity=".86"/>
+</g>
+<path d="M307 219c20-35 48 35 69 0s48 35 69 0m-138 31c20-35 48 35 69 0s48 35 69 0m-119 31c14-22 33 22 48 0s34 22 48 0" fill="none" stroke="#B9436B" stroke-width="7" stroke-linecap="round"/>
+<circle cx="370" cy="235" r="155" fill="none" stroke="#24578F" stroke-width="4"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="503" viewBox="54 57 900 503">
+<title>Nucleus and envelope overview</title>
+<desc>Original schematic shows a nucleus in a eukaryotic cell and enlarges the double nuclear envelope. Internal features and sizes are simplified and not to scale.</desc>
+<defs><style>.t{font:600 25px 'Atkinson Hyperlegible Next',sans-serif;fill:#202a32}.s{font:500 21px 'Atkinson Hyperlegible Next',sans-serif;fill:#374650}.l{stroke:#384d56;stroke-width:3;fill:none}</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#4e8583"/></marker></defs>
+<path d="M85 257 C109 146 263 105 372 165 C458 212 456 355 382 430 C291 524 116 469 82 365 C71 330 75 288 85 257Z" fill="#dcefeb" stroke="#577e7b" stroke-width="6"/>
+<path d="M210 254 C238 207 305 200 343 232 C382 264 378 325 346 351 C309 382 247 368 222 340 C204 322 199 277 210 254Z" fill="#dddaf0" stroke="#6c79aa" stroke-width="6"/>
+<ellipse cx="300" cy="282" rx="21" ry="27" fill="#b97174" stroke="#824d63" stroke-width="2"/>
+<text x="105" y="489" class="s">Cell</text><path d="M143 475 L177 435" class="l"/>
+<text x="247" y="398" class="s">Nucleus</text><path d="M278 380 L293 359" class="l"/>
+<path d="M377 272 C469 242 497 238 568 255" fill="none" stroke="#4e8583" stroke-width="8" marker-end="url(#arr)"/>
+<rect x="575" y="122" width="353" height="373" rx="28" fill="#eef1fa" stroke="#647b9d" stroke-width="12"/>
+<rect x="588" y="135" width="327" height="347" rx="23" fill="none" stroke="#e8b36f" stroke-width="5"/>
+<path d="M618 252 C662 220 694 278 742 246 S824 275 879 244" class="l" stroke="#9a6592" stroke-width="7"/>
+<ellipse cx="752" cy="345" rx="53" ry="37" fill="#b97174" stroke="#824d63" stroke-width="3"/>
+<path d="M668 132 C669 102 698 82 728 82 H868 C897 82 921 102 929 132" fill="none" stroke="#6b9a9b" stroke-width="13"/>
+<g fill="#354e58"><circle cx="715" cy="84" r="6"/><circle cx="741" cy="82" r="6"/><circle cx="767" cy="82" r="6"/><circle cx="793" cy="82" r="6"/><circle cx="819" cy="82" r="6"/><circle cx="845" cy="84" r="6"/></g>
+<text x="598" y="537" class="t">Double nuclear envelope</text>
+</svg>

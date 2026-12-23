@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512.856" height="298.123" viewBox="125.105 91.411 512.856 298.123">
+<title>Water polarity and hydrogen bonding</title><desc>Two bent water molecules show polar covalent O-H bonds and a dashed hydrogen bond between the partially positive hydrogen of one and the partially negative oxygen of the other.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#30445c" /></marker></defs>
+<rect width="760" height="480" fill="#fff" opacity="0" />
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45">
+<g stroke="#34495e" stroke-width="7" stroke-linecap="round">
+<path d="M250 242L170 152M250 242L175 327M505 242L585 152M505 242L580 327" />
+</g>
+<g fill="#df604f" stroke="#9d3a35" stroke-width="3"><circle cx="250" cy="242" r="47" /><circle cx="505" cy="242" r="47" /></g>
+<g fill="#f6f3ed" stroke="#66717c" stroke-width="3"><circle cx="170" cy="152" r="26" /><circle cx="175" cy="327" r="26" /><circle cx="585" cy="152" r="26" /><circle cx="580" cy="327" r="26" /></g>
+<g font-size="25" font-weight="700"><text x="239" y="250" fill="white">O</text><text x="494" y="250" fill="white">O</text><text x="160" y="160">H</text><text x="165" y="335">H</text><text x="575" y="160">H</text><text x="570" y="335">H</text></g>
+<g font-size="29" font-weight="700"><text x="212" y="165">&#948;&#8722;</text><text x="130" y="118">&#948;+</text><text x="130" y="383">&#948;+</text><text x="467" y="165">&#948;&#8722;</text><text x="598" y="118">&#948;+</text><text x="596" y="383">&#948;+</text></g>
+<path d="M201 172L223 197" stroke="#30445c" stroke-width="3" marker-end="url(#arrow)" /><path d="M550 172L530 197" stroke="#30445c" stroke-width="3" marker-end="url(#arrow)" />
+<path d="M205 327C300 375 410 325 463 250" fill="none" stroke="#347f9f" stroke-width="5" stroke-dasharray="9 10" />
+<text x="271" y="305" font-size="19" fill="#fff">&#948;&#8722;</text></g></svg>

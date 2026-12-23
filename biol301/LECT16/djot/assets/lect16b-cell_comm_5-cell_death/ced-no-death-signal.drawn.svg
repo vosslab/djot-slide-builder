@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="558" viewBox="56 56 1088 558">
+<title>Ced pathway without a death signal</title><desc>Schematic model: without a death signal, active Ced-9 inhibits Ced-4, leaving Ced-3 inactive.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#34364a"/></marker></defs>
+<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#25263a} .head{font-size:30px;font-weight:700} .label{font-size:25px} .small{font-size:21px} .line{stroke:#34364a;stroke-width:4;fill:none;marker-end:url(#arrow)} .thin{stroke:#34364a;stroke-width:3;fill:none}</style>
+
+<rect x="70" y="70" width="1060" height="530" rx="170" fill="#fff3df" stroke="#d2a34c" stroke-width="8"/><text x="100" y="125" class="small">CELL INTERIOR</text>
+<g id="receptor"><path d="M115 300h50v-70q0-25 25-25t25 25v70q0 25-25 25t-25-25" fill="#7869aa" stroke="#40385e" stroke-width="4"/><text x="80" y="390" class="small">death-signal</text><text x="115" y="420" class="small">receptor</text><text x="100" y="480" class="small">No signal bound</text></g>
+<path d="M250 300H380" class="line"/><g id="ced9"><ellipse cx="470" cy="300" rx="88" ry="55" fill="#e88962" stroke="#8a4b38" stroke-width="5"/><text x="432" y="310" class="head">Ced-9</text><text x="412" y="390" class="label">active</text></g>
+<path d="M560 300H700" stroke="#34364a" stroke-width="4" fill="none"/><g id="inhibition"><circle cx="770" cy="245" r="52" fill="#85c6ac" stroke="#356b61" stroke-width="5"/><circle cx="920" cy="355" r="52" fill="#85c6ac" stroke="#356b61" stroke-width="5"/><text x="734" y="254" class="head">Ced-4</text><text x="884" y="364" class="head">Ced-3</text><path d="M700 270V330" stroke="#b24b4b" stroke-width="7"/><path d="M770 300V335H866" class="thin"/><path d="M850 335H878" stroke="#34364a" stroke-width="4"/><text x="720" y="445" class="label">Ced-4 and Ced-3</text><text x="735" y="478" class="label">inactive</text></g>
+
+</svg>

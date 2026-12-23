@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="545" viewBox="115 20 1040 545" role="img" aria-labelledby="title desc">
+  <title id="title">Sucrose Haworth projection</title>
+  <desc id="desc">Glucose and fructose rings linked through alpha one to beta two glycosidic oxygen.</desc>
+  <g fill="none" stroke="#17191c" stroke-linecap="round" stroke-linejoin="round">
+    <g id="glucose-ring" stroke-width="3.4">
+      <path d="M335 139 L420 190"/>
+      <path d="M200 190 L260 130 L302 130"/>
+    </g>
+    <g id="glucose-front" stroke-width="5.5">
+      <path d="M420 190 L390 320 L260 320 L200 190"/>
+    </g>
+    <g id="fructose-ring" stroke-width="3.4">
+      <path d="M865 139 L760 190 M970 190 L895 139"/>
+    </g>
+    <g id="fructose-front" stroke-width="5.5">
+      <path d="M760 190 L800 320 L930 320 L970 190"/>
+    </g>
+    <g id="sugar-substituent-stems" stroke-width="3.2">
+      <path d="M420 190 L420 130"/>
+      <path d="M390 320 L390 268 M390 320 L390 386"/>
+      <path d="M260 320 L260 258 M260 320 L260 386"/>
+      <path d="M200 190 L200 132 M200 190 L200 252"/>
+      <path d="M260 130 L260 89 M260 130 L260 185"/>
+      <path d="M760 190 L760 112"/>
+      <path d="M800 320 L800 265 M800 320 L800 386"/>
+      <path d="M930 320 L930 265 M930 320 L930 386"/>
+      <path d="M970 190 L970 132 M970 190 L970 260 L1026 260"/>
+    </g>
+    <g id="glycosidic-bridge" stroke-width="3.6">
+      <path d="M420 190 C425 270 486 335 584 340"/>
+      <path d="M606 340 C702 335 751 268 760 190"/>
+    </g>
+  </g>
+  <g fill="#17191c" font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle">
+    <g font-size="31" font-weight="600">
+      <text x="320" y="140">O</text>
+      <text x="880" y="140">O</text>
+      <text x="595" y="351">O</text>
+      <text x="420" y="123">H</text>
+      <text x="390" y="260">H</text>
+      <text x="390" y="416">OH</text>
+      <text x="260" y="250">OH</text>
+      <text x="260" y="416">H</text>
+      <text x="200" y="124">H</text>
+      <text x="200" y="282">OH</text>
+      <text x="260" y="199">H</text>
+      <text x="800" y="258">H</text>
+      <text x="800" y="416">OH</text>
+      <text x="930" y="258">OH</text>
+      <text x="930" y="416">H</text>
+      <text x="970" y="124">H</text>
+    </g>
+    <g font-size="20" font-weight="600">
+      <text x="475" y="213">1 (<tspan font-family="DejaVu Sans">&#945;</tspan>)</text>
+      <text x="425" y="350">2</text>
+      <text x="242" y="350">3</text>
+      <text x="160" y="205">4</text>
+      <text x="238" y="117">5</text>
+      <text x="236" y="60">6</text>
+      <text x="760" y="82">1</text>
+      <text x="708" y="216">2 (<tspan font-family="DejaVu Sans">&#946;</tspan>)</text>
+      <text x="780" y="350">3</text>
+      <text x="950" y="350">4</text>
+      <text x="992" y="205">5</text>
+      <text x="1060" y="304">6</text>
+    </g>
+    <g font-size="30" font-weight="600">
+      <text x="249" y="82" text-anchor="start">CH&#8322;OH</text>
+      <text x="818" y="108" text-anchor="end">HOCH&#8322;</text>
+      <text x="1080" y="276">CH&#8322;OH</text>
+    </g>
+    <g font-size="31" font-weight="700">
+      <text x="325" y="474">Glucose</text>
+      <text x="870" y="474">Fructose</text>
+    </g>
+    <text x="600" y="540" font-size="34" font-weight="700">Sucrose</text>
+  </g>
+</svg>

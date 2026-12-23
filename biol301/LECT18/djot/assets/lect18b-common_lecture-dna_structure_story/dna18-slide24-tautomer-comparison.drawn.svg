@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="450" viewBox="8 38 804 352"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#17212B}.h{font-size:20px;font-weight:700}.l{font-size:17px;font-weight:700}.s{font-size:15px;fill:#506273}</style>
+<text x="200" y="68" text-anchor="middle" class="h">GUANINE</text><text x="610" y="68" text-anchor="middle" class="h">THYMINE</text>
+<text x="200" y="94" text-anchor="middle" class="s">keto major &#8594; enol rare</text><text x="610" y="94" text-anchor="middle" class="s">keto major &#8594; enol rare</text>
+<rect x="28" y="112" width="344" height="300" rx="16" fill="#D8EEE8" stroke="#17324D" stroke-width="3" /><rect x="448" y="112" width="344" height="300" rx="16" fill="#FFF1B8" stroke="#17324D" stroke-width="3" />
+<text x="200" y="145" text-anchor="middle" class="s">keto</text><text x="200" y="290" text-anchor="middle" class="s">enol</text><text x="610" y="145" text-anchor="middle" class="s">keto</text><text x="610" y="290" text-anchor="middle" class="s">enol</text>
+<rect x="55" y="160" width="128" height="58" rx="10" fill="#FFF1B8" stroke="#17324D" stroke-width="2" /><text x="119" y="184" text-anchor="middle" class="l">O6</text><text x="119" y="205" text-anchor="middle" class="s">acceptor</text>
+<rect x="217" y="160" width="128" height="58" rx="10" fill="white" stroke="#17324D" stroke-width="2" /><text x="281" y="184" text-anchor="middle" class="l">N1&#8211;H</text><text x="281" y="205" text-anchor="middle" class="s">donor</text>
+<text x="200" y="248" text-anchor="middle" class="l">proton moves N1 &#8594; O6</text>
+<rect x="55" y="305" width="128" height="58" rx="10" fill="#FFF1B8" stroke="#17324D" stroke-width="2" /><text x="119" y="329" text-anchor="middle" class="l">O6&#8211;H</text><text x="119" y="350" text-anchor="middle" class="s">donor</text>
+<rect x="217" y="305" width="128" height="58" rx="10" fill="white" stroke="#17324D" stroke-width="2" /><text x="281" y="329" text-anchor="middle" class="l">N1</text><text x="281" y="350" text-anchor="middle" class="s">acceptor</text>
+<rect x="475" y="160" width="128" height="58" rx="10" fill="white" stroke="#17324D" stroke-width="2" /><text x="539" y="184" text-anchor="middle" class="l">O4</text><text x="539" y="205" text-anchor="middle" class="s">acceptor</text>
+<rect x="637" y="160" width="128" height="58" rx="10" fill="#FFF1B8" stroke="#17324D" stroke-width="2" /><text x="701" y="184" text-anchor="middle" class="l">N3&#8211;H</text><text x="701" y="205" text-anchor="middle" class="s">donor</text>
+<text x="610" y="248" text-anchor="middle" class="l">proton moves N3 &#8594; O4</text>
+<rect x="475" y="305" width="128" height="58" rx="10" fill="#FFF1B8" stroke="#17324D" stroke-width="2" /><text x="539" y="329" text-anchor="middle" class="l">O4&#8211;H</text><text x="539" y="350" text-anchor="middle" class="s">donor</text>
+<rect x="637" y="305" width="128" height="58" rx="10" fill="white" stroke="#17324D" stroke-width="2" /><text x="701" y="329" text-anchor="middle" class="l">N3</text><text x="701" y="350" text-anchor="middle" class="s">acceptor</text>
+</svg>

@@ -33,7 +33,11 @@ OpenStax, _Biology 2e_, sections 3.1 and 3.2.
 
 - *Carbohydrates*
 
-![Two six-membered sugar rings connect through an oxygen bridge, with hydroxyl groups arranged around each ring.](assets/lect04c-carbs/image_001.svg)
+![Two disaccharide structures show linked sugar rings.](assets/lect04c-carbs/openstax-3.8.jpg)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -85,18 +89,24 @@ Photosynthesis reduces carbon from CO~2~ into glucose. Oxygen gas is also produc
 
 === layout: two-panels
 
-# *Produce from Carbon Fixation*
+# *Net Primary Production on Land and at Sea*
 
 @left
 
-![A blue arrow for marine organisms is longer than green arrows for terrestrial vegetation; text lists carbon fixed annually.](assets/lect04c-carbs/image_002.png)
+![Land and ocean net primary production are compared on a shared scale in billions of metric tons of carbon per year.](assets/lect04c-carbs/carbvis-npp-comparison.drawn.svg)
 
 @right
 
-- [Carbon fixation]{color=red} is the process of converting carbon dioxide to organic compounds by living organisms.
-  - Approximately 258 billion tons of CO~2~ are converted by photosynthesis annually.
+- Net primary production (NPP) is photosynthetic carbon production minus the carbon producers use in respiration.
+- Field et al. estimated nearly equal annual NPP on land and in the ocean: 56.4 and 48.5 billion metric tons of carbon, respectively.
 
-- [https\://en.wikipedia.org/wiki/Carbon\_fixation#/media/File\:CO2FixnData.png](https://en.wikipedia.org/wiki/Carbon_fixation#/media/File:CO2FixnData.png)
+@citation
+
+Field et al., _Science_ 281, 237-240 (1998), Table 1; annual NPP estimates.
+
+@speaker-notes
+
+The values are annual global NPP estimates from Field et al. (1998), not gross carbon fixation or CO2 emissions. Their estimates use satellite/model data averaged over 1982-1990 for land and 1978-1983 for ocean. NPP is the difference between autotrophic photosynthesis and respiration.
 
 === layout: section
 
@@ -131,19 +141,25 @@ Photosynthesis reduces carbon from CO~2~ into glucose. Oxygen gas is also produc
 
 @body
 
-![Sugar classification by carbonyl position and carbon count](assets/lect04c-carbs/recovered-figure-5.3.png)
+![Sugar structures are classified by carbonyl position and carbon number.](assets/lect04c-carbs/openstax-3.4.jpg)
 
 @citation
 
-Campbell Biology; Pearson.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Sugar Structure Gets Advanced Quickly*
+# *Sugar Structures Can Be Stereoisomers*
 
 @body
 
-![A classification chart separates structural isomers from stereoisomers, then groups sugar examples by mirror-image and carbon-position differences.](assets/lect04c-carbs/image_004.jpg)
+![Fischer projections compare monosaccharide stereoisomers.](assets/lect04c-carbs/openstax-3.5.png)
+
+- Sugars with the same formula can differ in the arrangement of groups around a chiral carbon.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -151,9 +167,13 @@ Campbell Biology; Pearson.
 
 @body
 
-![A linear glucose chain is paired with a ring structure, with colored atoms marking the bond changes during ring formation.](assets/lect04c-carbs/image_005.jpg)
+![Glucose is shown in its open-chain and ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
 
 - Many sugars are drawn as linear chains, but in water they often form rings.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -161,9 +181,13 @@ Campbell Biology; Pearson.
 
 @body
 
-![An open-chain glucose structure connects to alpha and beta ring forms that differ in the orientation of one hydroxyl group.](assets/lect04c-carbs/image_006.jpg)
+![Ferrum Haworth projections show alpha-D-glucose with C1 OH down and beta-D-glucose with C1 OH up.](assets/lect04c-carbs/glucose-anomers.drawn.svg)
 
-- In water, glucose can form alpha and beta rings that differ in the orientation of one hydroxyl group.
+- In water, glucose forms alpha and beta rings that differ in the orientation of the hydroxyl group on carbon 1.
+
+@citation
+
+Original course figure; structures rendered with Ferrum Chemical Forge.
 
 === layout: section
 
@@ -179,48 +203,81 @@ Campbell Biology; Pearson.
 
 @bottom
 
-![Two ring diagrams show different orientations of the hydroxyl group attached to the same carbon in glucose.](assets/lect04c-carbs/image_007.png)
-
-=== layout: one-panel
-
-# *Glycosides: Di- and Polysaccharides*
-
-@body
-
-![Two glucose rings join through an oxygen bridge as water is removed, and a reverse arrow shows hydrolysis.](assets/lect04c-carbs/image_008.jpg)
-
-=== layout: one-panel
-
-# *Glycosidic Linkages Join Sugars*
-
-@body
-
-![Two glucose molecules make maltose. Glucose and fructose make sucrose. Both diagrams label the linkage and show water released.](assets/lect04c-carbs/recovered-figure-5.5.svg)
+![OpenStax shows alpha- and beta-glucose ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
 
 @citation
 
-Campbell Biology; Pearson.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
+# *Glycosidic Bonds Join Sugars*
 
 @body
 
-![A glucose ring and a fructose ring connect through an oxygen bridge, with their ring positions labeled.](assets/lect04c-carbs/image_010.jpg)
+![OpenStax shows glucose and fructose joining to form sucrose through a glycosidic bond.](assets/lect04c-carbs/openstax-3.7.jpg)
+
+- A dehydration reaction forms the bond; hydrolysis uses water to break it.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
+# *Maltose Forms by Dehydration*
 
 @body
 
-![Galactose and glucose rings connect through an oxygen bridge, with the linkage positions marked on both sugars.](assets/lect04c-carbs/image_011.jpg)
+![OpenStax shows the actual maltose structure, with two glucose units joined through an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
+
+- Two glucose units form an alpha(1-4) glycosidic linkage; an H and an OH leave as H~2~O.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
+# *Sucrose Links Glucose and Fructose*
 
 @body
 
-![Two glucose rings connect through an oxygen bridge, with the linkage drawn from carbon 1 to carbon 4.](assets/lect04c-carbs/image_012.jpg)
+![Sucrose links glucose and fructose through an alpha(1-2)beta glycosidic bond.](assets/lect04c-carbs/openstax-3.8-sucrose.jpg)
+
+- Sucrose joins glucose and fructose through an alpha(1-2)beta linkage.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Lactose Joins Galactose and Glucose*
+
+@body
+
+![Lactose links galactose and glucose through a beta(1-4) glycosidic bond.](assets/lect04c-carbs/openstax-3.8-lactose.jpg)
+
+- Lactose joins galactose and glucose through a beta(1-4) linkage.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: one-panel
+
+# *Maltose Joins Two Glucose Units*
+
+@body
+
+![Maltose links two glucose units through an alpha(1-4) glycosidic bond.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
+
+- Maltose joins two glucose units through an alpha(1-4) linkage.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -251,11 +308,13 @@ Campbell Biology; Pearson.
 
 @body
 
-![Starch in a plant cell](assets/lect04c-carbs/recovered-figure-5.6a.svg)
+![A plastid stores starch as a compact granule of glucose units.](assets/lect04c-carbs/starch-in-plant.drawn.svg)
+
+Plants store starch as compact granules of glucose units in plastids.
 
 @citation
 
-Campbell Biology; Pearson.
+Original course diagram.
 
 === layout: one-panel
 
@@ -272,11 +331,13 @@ Campbell Biology; Pearson.
 
 @body
 
-![Glycogen in muscle](assets/lect04c-carbs/recovered-figure-5.6b.svg)
+![A compact glycogen reserve sits in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
+
+Glycogen is a compact glucose reserve in liver and muscle cells.
 
 @citation
 
-Campbell Biology; Pearson.
+Original course diagram.
 
 === layout: one-panel
 
@@ -284,7 +345,11 @@ Campbell Biology; Pearson.
 
 @body
 
-![A glucose-chain diagram has many alpha-linked branches, with arrows marking reducing and non-reducing ends.](assets/lect04c-carbs/image_015.png)
+![Glycogen has many branches, which create many non-reducing ends.](assets/lect04c-carbs/openstax-3.9-glycogen.png)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -292,11 +357,11 @@ Campbell Biology; Pearson.
 
 @body
 
-![Starch and glycogen storage polysaccharides](assets/lect04c-carbs/recovered-figure-5.6.svg)
+![OpenStax compares unbranched amylose, branched amylopectin, and more highly branched glycogen.](assets/lect04c-carbs/openstax-3.9.png)
 
 @citation
 
-Campbell Biology; Pearson.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -314,23 +379,23 @@ Campbell Biology; Pearson.
 
 @body
 
-![Alpha and beta glucose](assets/lect04c-carbs/recovered-figure-5.7a.svg)
+![Open-chain glucose can form alpha and beta ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
 
 @citation
 
-Campbell Biology; Pearson.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
-# *Linkages Shape the Glucose Chains*
+# *Alpha and Beta Linkages Shape Chains*
 
 @body
 
-![Alpha and beta glucose linkages](assets/lect04c-carbs/recovered-figure-5.7bc.svg)
+![OpenStax contrasts alpha(1-4) maltose with beta(1-4) lactose.](assets/lect04c-carbs/openstax-3.8-linkages.jpg)
 
 @citation
 
-Campbell Biology; Pearson.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -343,17 +408,25 @@ Campbell Biology; Pearson.
 
 @right
 
-![A molecular model shows a coiled sugar chain with atoms arranged around its helical path.](assets/lect04c-carbs/image_019.jpg)
+![Amylose is an alpha-linked glucose chain that coils into a helix.](assets/lect04c-carbs/openstax-3.9-amylose.png)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Several long glucose chains align side by side, with dashed links between neighboring chains.](assets/lect04c-carbs/image_020.jpg)
+![Parallel beta-linked cellulose chains hydrogen-bond and form a microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
 
 @caption
 
 Hydrogen bonds between parallel cellulose chains help hold them together.
+
+@citation
+
+Original course diagram.
 
 === layout: two-panels
 
@@ -369,23 +442,27 @@ Long, unbranched cellulose chains align side by side. Hydrogen bonds between cha
 
 @citation
 
-Ryan, Rao, and Hawkins (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Ryan, Rao & Hawkins.
 
 @speaker-notes
 
-The retained original micrograph and 0.5 micrometre scale bar are in image_021.jpg; Campbell Biology; Pearson. The bar is not fibril size.
+Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); figure credit: Ryan, Rao, and Hawkins, Department of Biology, Texas A&M University. Access for free at https://openstax.org.
 
 === layout: two-panels
 
 @left
 
-![A cow feeding is paired with a magnified image of rod-shaped microbes, illustrating microbial digestion in the animal.](assets/lect04c-carbs/image_022.jpg)
+![A rumen and cellulose-digesting microbes are shown as a schematic.](assets/lect04c-carbs/rumen-microbes.drawn.svg)
 
 @right
 
 - Human enzymes can hydrolyze alpha linkages in starch but not beta linkages in cellulose.
 - Cellulose in human food passes through us as insoluble fiber (_dietary fiber_)
 - Some microbes (like in cow stomachs) use separate enzymes to digest cellulose
+
+@citation
+
+Original course diagram.
 
 === layout: two-panels
 
@@ -397,7 +474,11 @@ The retained original micrograph and 0.5 micrometre scale bar are in image_021.j
 
 @right
 
-![A brown crab is shown from above with its broad shell, jointed legs, and pincers visible.](assets/lect04c-carbs/image_023.png)
+![A honeybee illustrates an arthropod with a chitin-containing exoskeleton.](assets/lect04c-carbs/openstax-3.11.jpg)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); photo credit: Louise Docker. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -405,11 +486,13 @@ The retained original micrograph and 0.5 micrometre scale bar are in image_021.j
 
 @body
 
-![A chitin monomer diagram appears beside an arthropod shedding its exoskeleton and a surgeon using suture thread.](assets/lect04c-carbs/recovered-figure-5.8.svg)
+![Chitin is a polymer of N-acetylglucosamine units that supports arthropod exoskeletons and fungal cell walls.](assets/lect04c-carbs/chitin-roles.drawn.svg)
+
+Chitin is a structural polysaccharide in arthropod exoskeletons and fungal cell walls.
 
 @citation
 
-Campbell Biology; Pearson.
+Original course diagram.
 
 === layout: two-panels
 
@@ -426,7 +509,11 @@ Campbell Biology; Pearson.
 
 @right
 
-![Branched glucose chains are compared with straight parallel chains, showing contrasting polysaccharide architectures.](assets/lect04c-carbs/image_025.png)
+![Course diagram contrasts branched storage polymers with straight, parallel cellulose chains.](assets/lect04c-carbs/polysaccharide-architectures.drawn.svg)
+
+@citation
+
+Original course diagram.
 
 === layout: one-panel
 

@@ -4,7 +4,7 @@
 
 ## [lect20b-gmo.djot](lect20b-gmo.djot)
 
-Slide 46, "Selective Breeding in Poultry," distinguishes the turkey illustration from the lower broiler-chicken comparison. The lower image is cropped from Fig. 1 of Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 (CC BY-NC 3.0); it shows 56-day-old chickens from the three breeding lines. The upper turkey artwork's source and reuse rights remain unverified. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
+Slide 46, "Selective Breeding in Poultry," distinguishes the original course turkey illustration from the lower broiler-chicken comparison. The lower image is cropped from Fig. 1 of Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 (CC BY-NC 3.0); it retains all three age rows (0, 28, and 56 days) and the three breeding-line columns (1957, 1978, and 2005). Compare birds within an age row; the slide directs attention to the 56-day row. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
 
 OpenStax *Biology 2e* sections 17.1, "Biotechnology," and 17.4, "Applying Genomics," provide biotechnology and genomics context. Section 17.4 motivates questions about evidence scope and stakeholders; it is not evidence for the deck's claims about crop safety, pesticide outcomes, or regulation. The lecture's current evidence claims cite their named sources on-slide.
 
@@ -14,12 +14,72 @@ Slides 6-7 present possible goals and examples, not guaranteed outcomes: Golden 
 
 "What Does This Evidence Support?" uses explicitly fictional study data, identified as fictional before the slide 96 table. Slide 97 repeats the essential evidence in two bullets because slide 96's table is not visible there: Study A covers six farms in one region and one season, with five reporting fewer pest-damaged leaves than the year before; Study B covers 24 farms in three regions over two seasons, with variable results and no consistent difference. The 2-minute individual conclusion and limitation response precedes a 2-minute pair comparison and revision; slide 98 feedback states the evidence scope and notes that Study B does not name its comparator, limiting interpretation. There is no close BPQ match for LECT20B in the spring match map, and no BPQ content is claimed for this activity. The matching transfer and answer guidance are [20B - A seed proposal under review](../../practice/UNIT_3_STUDENT.md#20b---a-seed-proposal-under-review) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#20b---a-seed-proposal-under-review).
 
-The labeled crop illustration was recovered from page 12 of the Spring 2024 source PDF
-(`../../old/Current-Unit_3-Spring_2024/lect20b-gmo.pdf`). The crop retains its `GMO Answers` source
-line and labels Potato, Sugar Beets, Squash, Alfalfa, Corn, Soybean, Papaya, Canola, and Cotton; the
-PDF does not establish a reuse license. The source image and added label component are not OpenStax
-artwork. Other original images remain in sequence. Use the local classroom copy under
-[CLASSROOM_SLIDE_FAIR_USE.md](../../../docs/CLASSROOM_SLIDE_FAIR_USE.md).
+Current 20B figure mapping: original course schematic artwork occupies slides 4-6, 8-9, 14-15,
+18, 20-22, 25, 27-28, 31-32, 37, 39-43, 45-46, 47-58, 63-64, 66, 70-73, 78, 86, and 90. Slides
+26, 60-61, 89, 101, and 105 are new data-chart drawings, documented with their data sources below.
+These figures illustrate the claims or data named in slide text; they do not reproduce the Spring
+2024 crop infographic or OpenStax artwork. No external image source, creator byline, or license is
+asserted for this original course art.
+
+External 20B figures remain separately credited: slides 7, 13, 16, 23-24, 30, and 46 use the
+photographs and licenses documented above; slides 15 and 33 use PDB coordinate renders; slide 26
+is an approximate redraw of Grullon's historical chart, and slides 60-61 use the dated FAO/IAEA
+Mutant Variety Database record counts. Slide 62 is a public-domain whole/split grapefruit photo
+by Evan Amos ([Commons file](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg));
+it was resized by Wikimedia's thumbnail service. The mutational-breeding photo examples on slides
+65, 67-68, 74-75, 77, and 79 are individually credited in their slide captions with direct Commons
+file links and license; the listed images are resized. Slides 80, 82-85, 87-88, 91, 93-95, 102-104,
+107-108, and 110 likewise retain their named creator, direct source page, license, and resize
+change in the active Djot credit or in the detailed source record summarized below. CC BY-NC 3.0
+applies to the slide 46 broiler comparison; the other figures in these groups are CC BY, CC BY-SA,
+CC0, or U.S. government public-domain work as named per placement. These licenses are figure
+specific; no blanket license is implied. No external figure in the list carries an NC term except
+slide 46.
+
+### Exact image-source register
+
+| Slides | Creator and direct source | Terms | Placed change |
+| --- | --- | --- | --- |
+| 7 | International Rice Research Institute, [Golden Rice.jpg](https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg) | CC BY 2.0 | Proportional resize; no crop. |
+| 13 | Nas2, [Canola field.jpg](https://commons.wikimedia.org/wiki/File:Canola_field.jpg) | CC0 1.0 | Proportional resize; no crop. |
+| 16 | Aliva Sahoo, [Colorful GloFish display](https://commons.wikimedia.org/wiki/File:Colorful_GloFish_(Fluorescent_Aquarium_Fish)_Display.jpg) | CC BY-SA 4.0 | Proportional resize; no crop. |
+| 23 | Forest and Kim Starr, [papaya fruit at Lahaina](https://commons.wikimedia.org/wiki/File:Starr-010404-0611-Carica_papaya-fruit-Lahaina-Maui_(24532156625).jpg) | CC BY 3.0 US | Proportional resize; photo does not identify the Rainbow cultivar. |
+| 24 | Kapteinkos, [Honey bee on a flower](https://commons.wikimedia.org/wiki/File:Honey_bee_on_a_flower.jpg) | CC BY-SA 4.0 | Proportional resize; no crop. |
+| 30 | USDA photo by Bob Nichols, [Corn shows the effect of drought](https://commons.wikimedia.org/wiki/File:Corn_shows_the_effect_of_drought.jpg) | U.S. government public domain | Proportional resize; illustrates drought damage, not a GMO trait. |
+| 46 | Zuidhof et al., [Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/83da/4988556/d7ccf3a6e00b/PS4291-f1.jpg), paper [record](https://pmc.ncbi.nlm.nih.gov/articles/PMC4988556/) | CC BY-NC 3.0; NC applies | Cropped from the study figure and resized; retains strain, year, and age comparison. |
+| 62 | Evan-Amos, [whole and split grapefruit](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg) | Public domain | Resized by Wikimedia thumbnail service. |
+| 65 | Matthew Paul Argall, [Fruit and vegetable market](https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_market.jpg) | CC BY 2.0 | Resized by Wikimedia thumbnail service. |
+| 67 | Mx. Granger, [Botan Calrose rice](https://commons.wikimedia.org/wiki/File:Botan_Calrose_rice_1.jpg) | CC0 1.0 | Resized; cooked rice, not a varietal comparison. |
+| 68 | Nesnad, [sliced watermelon in Tokyo](https://commons.wikimedia.org/wiki/File:Slices_of_watermelon_in_Tokyo_area_-_Sep_1_2019.jpeg) | CC BY 4.0 | Resized by Wikimedia thumbnail service. |
+| 74 | Muffet, [Clementinee.jpg](https://commons.wikimedia.org/wiki/File:Clementinee.jpg) | CC BY 2.0 | Resized by Wikimedia thumbnail service. |
+| 75 | Fumikas Sagisavas, [whole and sliced blood orange](https://commons.wikimedia.org/wiki/File:Blood_orange_whole_and_sliced.jpg) | CC0 1.0 | Resized by Wikimedia thumbnail service. |
+| 77 | Frankie Foungtain, [Apple varieties](https://commons.wikimedia.org/wiki/File:Apple_varieties.jpg) | CC BY 4.0 | Resized by Wikimedia thumbnail service. |
+| 79 | Gerda Arendt, [Apple orchard overlooking Idstein](https://commons.wikimedia.org/wiki/File:Apple_orchard_overlooking_Idstein.jpg) | CC0 1.0 | Resized; contextual orchard, not a University of Minnesota site. |
+| 80 | Infrogmation of New Orleans, [AntiMonsanto March GMO Corn](https://commons.wikimedia.org/wiki/File:AntiMonsanto_March_GMO_Corn.jpg) | CC BY 2.0 | Commons thumbnail resize; no crop. |
+| 82 | Tiia Monto, [Vegetables in supermarket](https://commons.wikimedia.org/wiki/File:Vegetables_in_supermarket.jpg) | CC BY-SA 3.0 | Commons thumbnail resize; no crop. |
+| 83 | William Murphy, [Protesting Against Monsanto and GMO](https://commons.wikimedia.org/wiki/File:Protesting_Against_Monsanto_and_GMO.jpg) | CC BY-SA 2.0 | Commons thumbnail resize; no crop. |
+| 84 | Smaack, [Organic farming in a community](https://commons.wikimedia.org/wiki/File:Organic_farming_in_a_community_-_Smaack_-_201508.jpg) | CC BY-SA 4.0 | Commons thumbnail resize; no crop. |
+| 85 | Devmani Tripathi, [Farming field](https://commons.wikimedia.org/wiki/File:Farming_field.jpg) | CC BY 4.0 | Commons thumbnail resize; contextual farm photo. |
+| 87 | Arul Prasad, [Farmers harvesting paddy](https://commons.wikimedia.org/wiki/File:Farmers_harvesting_paddy.jpg) | CC BY 2.0 | Commons thumbnail resize; no crop. |
+| 88 | Donna Cleveland, [March Against Monsanto San Francisco 1](https://commons.wikimedia.org/wiki/File:March_Against_Monsanto_San_Francisco_1.jpg) | CC BY 2.0 | Commons thumbnail resize; protest context. |
+| 91 | FranHogan, [Farmer plowing with oxen](https://commons.wikimedia.org/wiki/File:Farmer_plowing_with_oxen.jpg) | CC BY-SA 4.0 | Commons thumbnail resize; no crop. |
+| 93 | Rickproser, [Seed variety](https://commons.wikimedia.org/wiki/File:Seed_variety.jpg) | CC BY-SA 3.0 | Commons thumbnail resize; seeds are not a measure of field biodiversity. |
+| 94 | Karen and Brad Emerson, [2014 seed library USA](https://commons.wikimedia.org/wiki/File:2014_seed_library_USA_15210065125.jpg) | CC BY 2.0 | Commons thumbnail resize; no crop. |
+| 95 | McKay Savage, [Women Harvesting Rice Paddy](https://commons.wikimedia.org/wiki/File:Women_Harvesting_Rice_Paddy.jpg) | CC BY 2.0 | Commons thumbnail resize; contextual photo only. |
+| 102 | FDA photo by Michael J. Ermarth, [Testing for Arsenic in Rice](https://commons.wikimedia.org/wiki/File:Testing_for_Arsenic_in_Rice_(6776)_(8755697434).jpg) | U.S. government public domain | Resized; caption says arsenic analysis, not genetic-engineering assessment. |
+| 103 | USDA photo by Preston Keres, [greenhouse lettuce](https://commons.wikimedia.org/wiki/File:20180927-FPAC-PJK-0248_TONED.jpg) | U.S. government public domain | Resized; caption says this is not a genetically engineered crop. |
+| 104 | Malcomburetta, [Food label from The Co-operative Food Sausages](https://commons.wikimedia.org/wiki/File:Food_label_from_the_Co-operative_Food_Sausages.jpg) | CC0 1.0 | Resized; UK nutrition/ingredients label, not a U.S. bioengineered disclosure. |
+| 107 | Rivadavia.vila, [Field growing crops in Pennsylvania](https://commons.wikimedia.org/wiki/File:Field_growing_crops_in_Pennsylvania.jpg) | CC0 1.0 | Resized; general crop-field context. |
+| 110 | Arkadiusz Zet, [Farm Field (Unsplash)](https://commons.wikimedia.org/wiki/File:Farm_Field_(Unsplash).jpg) | CC0 1.0 | Resized; no crop. |
+
+Slide 26's SVG redraw is approximate chart data from Grullon's "Infographic: Pesticide planet,"
+*Science* 341 (2013), DOI [10.1126/science.341.6147.730](https://doi.org/10.1126/science.341.6147.730);
+its geometry is new, and approximate values and unreported years are identified in the data notes.
+Slides 60-61 plot attributed records from the FAO/IAEA Mutant Variety Database
+([search](https://nucleus.iaea.org/sites/mvd/SitePages/MVDSearch.aspx),
+[description](https://nucleus.iaea.org/Pages/mvd.aspx)); no database artwork is reused and no
+license statement was found. Those counts are a dated database snapshot, not a census of every
+mutant variety. No unresolved image-source gap remains in the active 20B figure map.
 
 The grapefruit example separates Ruby Red's spontaneous bud sport from chemical mutagenesis. The
 title, "What Does Fruit Color Tell Us?", introduces the visual example; it makes no count claim
@@ -29,24 +89,51 @@ about grapefruit varieties.
 
 OpenStax *Biology 2e* section 15.4, "RNA Processing in Eukaryotes," supports 5' capping, 3' poly-A addition, intron removal, exon joining, and the RNA/protein composition of spliceosomes. The lecture does not use the reading to claim every alternatively spliced product is functional.
 
-The end-modification diagram's right panel labels the top pre-mRNA and bottom mRNA, orients the cap at the left 5' end and poly-A tail at the right 3' end, and identifies its yellow marks as schematic. It states that intron removal and exon joining are not shown. The diagram and embedded 2008 Pearson credit are retained from page 13 of the Spring 2024 source PDF.
+The active end-modification diagram is the original course schematic `proc20-15-end-modifications.svg`,
+with an editable credit under CC BY 4.0. Its right panel labels the top pre-mRNA and bottom mRNA,
+orients the cap at the left 5' end and poly-A tail at the right 3' end, identifies its yellow marks
+as schematic, and states that intron removal and exon joining are not shown. The old Pearson image
+is not active.
 
 "Which Processed mRNA Is Impossible?" gives students 2 minutes to commit, 2 minutes to compare with a partner, and 1 minute to revise; feedback follows. It adapts `problems/molecular_biology-problems/exon_splicing.py` from the Biology Problems project: retained exons keep their original order, while exon omission may be possible. The activity now specifies a simple model with fixed terminal exons containing the UTRs and three optional internal exons, avoiding the ambiguity of omitting a numbered terminal exon while holding the UTRs constant. Feedback identifies D's reversed 2-1 order and limits A-C as patterns allowed by this model, without claiming any produces a functional protein. Visible credit names Neil R. Voss, Biology Problems (CC BY 4.0). The matching transfer is [20C - Exon order in a processed message](../../practice/UNIT_3_STUDENT.md#20c---exon-order-in-a-processed-message), with [instructor feedback](../../practice/UNIT_3_KEY.md#20c---exon-order-in-a-processed-message). The standalone transfer uses K-L-M-N and makes B invalid by reversing L-M, so it practices the same rule independently. OpenStax *Biology 2e* sections 15.4 and 16.5 support the eukaryotic RNA-processing and alternative-splicing context; see https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes and https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation. Cassette exon skipping illustrates that selected exons can be omitted while retained ones remain in transcript order: https://pmc.ncbi.nlm.nih.gov/articles/PMC4360811/. Many bacterial mRNAs can be translated directly, but some are processed; see https://pmc.ncbi.nlm.nih.gov/articles/PMC3997798/.
 
-Three figure components recovered from pages 34-36 of the Spring 2024 source PDF
-(`../../old/Current-Unit_3-Spring_2024/lect20c-rna_processing.pdf`) retain the original 2008 Pearson
-credit and show successive RNA-splicing stages. Legacy identifiers were omitted from those crops.
-The p17 replacement is OpenStax Figure 15.11. Its image data comes from
-`biol301/old/OpenStax/biology-2e/15-4-rna-processing-in-eukaryotes.docx`, member `word/media/rId22.so`.
-OpenStax Biology 2e, section 15.4, "RNA Processing in Eukaryotes":
-https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes. The source caption
-credits Rao, A., Ryan, K., Fletcher, S., and Tag, A., Department of Biology, Texas A&M University.
-The printed credit reads "Rao, Ryan, Fletcher, and Tag (Texas A&M University); OpenStax, Biology 2e
-(CC BY-NC-SA 4.0). Access for free at openstax.org." The figure shows intron removal and exon
-joining while the 5' cap, UTRs, and poly-A tail remain. The original assets remain. The Spring 2024
-PDF does not establish a reuse license for the recovered figures.
+Current 20C figure provenance: original course diagrams on slides 4, 8, 11, 14-16, 18-19,
+21, 23, 26-27, 29, 31-33, 35-38, 40-41, 45, 48, and 52, and 57-59 are not OpenStax or Pearson
+figures. Their visible credit is CC BY 4.0. Slides 7-9 pair licensed micrograph evidence with a
+separate course interpretation: slide 7 uses the *Chironomus pallidivittatus* rRNA transcription
+micrograph by Hans-Heinrich Trepte, annotated by Opabinia regalis, from
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Transcription_label_en.jpg), CC BY-SA
+3.0, unchanged; slide 8's branch-length interpretation is course artwork; slide 9 combines the
+polysome micrograph from Yi et al. (2019), [Figure 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6364765/),
+CC BY 4.0, with a visibly separate course schematic. Slide 9's crop removes the panel heading and
+retains the 200 nm scale. The micrograph shows polysome clusters, not individually resolved mRNA
+strands.
 
-The labeled mature-mRNA diagram on Spring 2024 source page 17 was recovered as `lect20c-mrna-ends.svg`, retaining its Copyright 2008 Pearson Education credit and omitting slide framing. Its labels distinguish the 5' cap, 5' UTR, coding segment, 3' UTR with the AAUAAA signal, and downstream poly-A tail. The gene-to-protein-domain diagram on source page 48 was recovered as `lect20c-exon-domains.svg`; its Pearson credit remains, and the historical `Fig. 17-12` identifier and slide framing were omitted. The slide text describes the three exon-domain correspondences as an illustration and notes that exons can include UTRs. The Spring 2024 PDF does not establish a reuse license for either figure.
+Slides 17 and 50 are actual OpenStax *Biology 2e* figures: Figure 15.11 by A. Rao, K. Ryan,
+S. Fletcher, and A. Tag, Texas A&M University ([section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes));
+Figure 16.11 ([section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation)).
+Both are CC BY-NC-SA 4.0; the NC term is shown in the visible credit. Figure 16.11 illustrates
+exon omission while retained exons stay ordered; it does not establish that every product is
+functional.
+
+Slide 34 pairs an original course schematic with a Goodsell Oxillustrate rendering of RCSB PDB
+[1X8W](https://www.rcsb.org/structure/1X8W), the *Tetrahymena thermophila* group I ribozyme
+(Guo, Gooding, and Cech, 2004, [DOI](https://doi.org/10.1016/j.molcel.2004.10.003)). PDB coordinates
+are CC0 1.0 under the [wwPDB policy](https://www.rcsb.org/pages/usage-policy); the renderer is CC
+BY 4.0. Highlighted omegaG is the intron's terminal guanosine, not the exogenous substrate. Slide
+39 uses a Goodsell Oxillustrate view of the human Bact spliceosome, RCSB PDB
+[6FF7](https://www.rcsb.org/structure/6FF7), Haselbach et al. (2018),
+[DOI](https://doi.org/10.1016/j.cell.2018.01.010). Coordinates are CC0 1.0; RNA and proteins use
+separate colors. This is the activated Bact state before the first catalytic step, not a complete
+reaction sequence. In both cases, the PDB supplies coordinate data and the renderer supplies the
+artwork.
+
+Slide 43 is a course-authored estimate plot based on Pertea and Salzberg, "Between a chicken and
+a grape: estimating the number of human genes," *Genome Biology* 11:206 (2010),
+[article](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-5-206), CC BY 2.0.
+It plots selected estimates and ranges with an axis break above 100,000; this is a data redraw,
+not copied figure artwork. Slides 14, 31-32, 40, and 59 use editable tables, not images. The former
+Pearson table on slide 59 is retyped and attributed to the cited source; its pixels are not reused.
 
 The capping and 3' end-processing slides distinguish early 5' capping from later, overlapping splicing and 3' end processing; cleavage, poly(A) addition, and transcription termination are separate events. This timing reflects evidence that splicing can occur co-transcriptionally and that cleavage/polyadenylation and splicing are coupled in multiple orders, rather than a universal sequence in which all capping and tailing precede splicing: [PMC2241648](https://pmc.ncbi.nlm.nih.gov/articles/PMC2241648/), [PMC7614299](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614299/).
 

@@ -254,7 +254,8 @@ Embed an accepted vector with a relative Djot path and useful alt text, for exam
 Use `.drawn.svg` for vector-only artwork and
 `.image.svg` when the SVG embeds raster artwork. Keep the editable source (CDML, drawing recipe,
 scene, or coordinate file) and provenance beside the asset or in the lecture development notes.
-An image can be static while slide text remains editable. Only the ODP itself must be editable.
+Use the tool's natural output for images. In ODP, keep authored slide text editable above
+transparent objects and slide objects movable; labels integral to a figure can remain in its image.
 
 Check scientific evidence and the final crop at classroom size. Build the ODP and its PDF, then
 inspect both, including a static PDF view of any animated asset. Keep generated previews and

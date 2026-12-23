@@ -44,8 +44,10 @@ membranes and cells. Available setup links are provided there; setup instruction
 for every tool. Finished artwork can be copied into this checkout without installing those tools.
 Use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) when selecting
 artwork for a deck.
-Figures do not have to be editable; the ODP presentation is the editable deliverable. The slide
-build itself still needs the requirements above, including librsvg for large SVG components.
+Use figures in their tools' natural output. In ODP, keep authored slide text editable above
+transparent objects and slide objects movable; labels integral to a figure can remain in its image.
+PDF is for viewing. The slide build itself still needs the requirements above, including librsvg
+for large SVG components.
 
 Install all four faces of Atkinson Hyperlegible Next and Mono if you view or export artwork
 that uses these fonts. The bundled TTFs and their notices remain in

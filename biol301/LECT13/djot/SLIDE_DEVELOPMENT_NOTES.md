@@ -30,10 +30,8 @@
   Calvin-cycle stroma explicit. OpenStax *Biology 2e*, Section 8.1, Figure 8.7 supplied
   factual guidance for the stage relationships; no book artwork or figure text was copied.
   The former extracted images and `image_019.svg` remain on disk as legacy course files.
-  Existing Pearson credits remain with retained art. The plant-cell micrograph keeps only
-  its original "wikipedia" label. No author, page, or reuse license was identified for
-  that micrograph, so that source limitation remains explicit. The cover maps from Campbell
-  Chapter 10 to OpenStax Chapter 8.
+  The active artwork and credits are listed below. The cover maps from Campbell Chapter 10
+  to OpenStax Chapter 8.
 
 ## [lect13c-photo2-light.djot](lect13c-photo2-light.djot)
 
@@ -60,43 +58,20 @@
   oxygen-seeking bacteria as indirect evidence of relative oxygen release, not bacterial growth
   (https://www.life.illinois.edu/govindjee/Part3/35_HangarterStarchPics.pdf;
   https://onlinelibrary.wiley.com/doi/10.1002/lob.10470).
-- Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect13c-photo2-light.pdf`
-  supports the original 30-slide order and question/reveal sequence. The recovered
-  `assets/lect13c-photo2-light/pigment-transmittance-figure.svg` comes from PDF page 18 and
-  retains its Pearson credit, "Copyright (c) 2008 Pearson Education, Inc., publishing as
-  Pearson Benjamin Cummings." Legacy textbook identifiers were removed from live material.
-  The recovered art is course-source material, not an OpenStax figure. Repaired the spectrum
-  slide's malformed scale examples as approximate values in increasing wavelength order and
-  made the visible-color ranges explicitly approximate. Replaced the unlabeled imported
-  spectrum image with OpenStax Figure 8.13, an adaptation of NASA's chart. Its image data comes
-  from `biol301/old/OpenStax/biology-2e/8-2-the-light-dependent-reactions-of-photosynthesis.docx`,
-  member `word/media/rId46.so`. OpenStax Biology 2e, section 8.2:
-  https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis.
-  NASA's spectrum chart is at https://imagine.gsfc.nasa.gov/science/toolbox/spectrum_chart.html.
-  The figure labels visible colors, wavelength, and energy direction. Its printed credit reads
-  "OpenStax, Biology 2e (CC BY-NC-SA 4.0), modified from NASA. Access for free at openstax.org."
-  It omits the figure number. Slide prose gives approximate color ranges from 380 to 750 nm,
-  while the image labels endpoints at about 400 and 700 nm. The 14 original media assets remain
-  unchanged.
-  The cover and internal label map to OpenStax Chapter 8 and Section 8.2.
+- Figures and decisions - The Spring 2024 PDF was consulted for teaching order. The
+  recovered Pearson transmittance figure is not referenced by current Djot. Current spectra
+  artwork is listed below; OpenStax Figure 8.13 is the figure used for the visible spectrum.
+  The Djot's approximate wavelength labels and the OpenStax image endpoints are preserved as
+  described above.
 - Transfer - "13C - What light does a leaf absorb?" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its supplied transmittance data support a
   pigment inference, not a photosynthetic-rate claim. Its stages total 5 minutes.
-- Figure recovery - slide 22 uses `assets/lect13c-photo2-light/engelman-spectra.svg`, a single
-  recovered component from page 20 of `biol301/old/Current-Unit_2-Spring_2024/lect13c-photo2-light.pdf`.
-  The manual bounds retain the three original plots, their labels, 400-700 nm wavelength scale,
-  and Pearson credit while excluding the old figure number and page background. The underlying
-  curve data and the Engelmann bacteria distribution remain source artwork; no values were
-  estimated or redrawn. The in-class comparison asks students to find one wavelength or short
-  range with strong pigment absorption and high relative oxygen output. Blue around 440-450 nm
-  and red around 660-680 nm are both supported by the upper panels: chlorophyll a and b absorb
-  strongly in the blue, chlorophyll a absorbs in the red, and the action spectrum shows high
-  relative oxygen output in both regions. Absorption
-  measures light captured by pigments; the action spectrum measures relative photosynthetic
-  output by O2 release. Aerobic bacteria cluster where algal oxygen release supports respiration,
-  so their distribution is an indirect oxygen indicator. This figure is third-party Pearson
-  course material and retains its visible 2008 credit.
+- Active spectra artwork - Current Djot slides 15 and 21-22, 28-29 use OpenStax images
+  `assets/lect13c-photo2-light/openstax-8-13.jpg` and
+  `openstax-8-14-absorption-spectra.jpg`, plus course-drawn comparisons. The former recovered
+  Pearson transmittance figure is not referenced. The OpenStax and Plants in Action credits
+  and data limits are recorded below.
 
 ## [lect13d-photo3-light_reactions.djot](lect13d-photo3-light_reactions.djot)
 
@@ -126,17 +101,47 @@
   absorption. The primary citation is Ort, Merchant, Alric, et al. (2015), "Redesigning
   photosynthesis to sustainably meet global food and bioenergy demand," *PNAS* 112(28),
   8529-8536, [doi:10.1073/pnas.1424031112](https://doi.org/10.1073/pnas.1424031112).
-- Figures and decisions - source PDF
-  `biol301/old/Current-Unit_2-Spring_2024/lect13d-photo3-light_reactions.pdf` supports the
-  original 23-slide sequence, which remains in order, with 15 image
-  placements. `assets/lect13d-photo3-light_reactions/photosystem-ii-labeled.svg` restores the
-  labeled PS II figure from PDF page 15 and retains its
-  Pearson credit. OpenStax Figure 8.16, "How a Photosystem Harvests Light," was added after
-  the photosystem-complex explanation. Its asset is
-  `assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png` and
-  retains the Rao, Ryan, Fletcher, and Hawkins
-  credit and its slide uses the CC BY-NC-SA 4.0 OpenStax credit. The original chlorophyll
-  figures retain their Pearson credits. No legacy figure number remains on live material.
+- Figures and decisions - The Spring 2024 PDF was checked for historical sequence and positions.
+  Current Djot uses the assets listed in the inventory below; the recovered
+  `photosystem-ii-labeled.svg` is not an active reference. OpenStax Figure 8.16 remains on
+  current source slides 15 and 19 as recorded in the refresh inventory, with its printed source
+  credit and CC BY-NC-SA 4.0 attribution. The archive-PDF figure and crop descriptions are not
+  used to characterize current placements.
+### Active artwork credits
+
+- 13B OpenStax images: Figure 8.2 (source slide 4), Figure 4.8b (slide 8), and Figure 8.6 (slides 10 and repeated placements 13 and 22) are credited OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Figure 8.2 retains its source panel credits: Steve Hillebrand/USFWS; "eutrophication&hypoxia"/Flickr; NASA; University of Washington/NOAA; Mark Amend/UAF/NOAA. These extracted images are unchanged. Figure 8.6 was extracted from the local figure source and is unmodified. Other external 13B images used unchanged: Juan Carlos Fonseca Mata, Elodea chloroplast micrograph, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg), CC BY-SA 4.0 (slide 7); and3k and caper437, Anemone chloroplast TEM, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png), CC BY-SA 3.0 (slides 12-13); KarlGaff, Canadian Pond Weed Leaf Tip, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg), CC BY 4.0 (slide 27). The slide 13 composite pairs unchanged source images; the composite layout is course artwork.
+- 13B course drawings: current Djot slides 6, 9, and 11 use `leaf-cutaway.drawn.svg`,
+  `leaf-to-chloroplast.drawn.svg`, and `granum-detail.drawn.svg`; slides 25-26 and 28-29 use
+  `photosynthesis-stage-1.drawn.svg` through `photosynthesis-stage-4.drawn.svg`. The inventory
+  lists these as new drawings, which is the evidence for treating these placements as course
+  diagrams; OpenStax section 8.1 informed facts only.
+- 13C external artwork: current Djot slide 15 uses unchanged OpenStax Figure 8.13, adapted
+  from NASA; current slides 21-22 and 28-29 use unchanged OpenStax Figure 8.14, CC BY-NC-SA
+  4.0 including NonCommercial. Sources: [section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
+  and [NASA spectrum chart](https://imagine.gsfc.nasa.gov/science/toolbox/spectrum_chart.html).
+  Plants in Action 2e section 1.2.2, [source page](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html),
+  supplies reported peak locations for course-drawn graphics; no graph artwork or continuous
+  data is copied. Current Djot course graphics include `wave-properties.drawn.svg`,
+  `wavelength-energy.drawn.svg`, `red-light-leaf.drawn.svg`, `green-light-leaf.drawn.svg`,
+  `chloroplast-light-paths.drawn.svg`, `transmittance-method.drawn.svg`,
+  `three-panel-wavelength-evidence.drawn.svg`, and `engelmann-filament.drawn.svg` (slides
+  10, 13, 17-18, 20-22, 24-26, and 28-30). The inventory's `New drawing` labels are the
+  evidence for identifying these as new course diagrams. Their reported values/locations are
+  qualitative comparisons, not a newly measured continuous curve.
+- 13D external artwork: the current source inventory includes OpenStax figures in
+  `assets/lect13d-photo3-light_reactions/` and the NASA Arecibo photograph at source slide 26.
+  OpenStax images retain their printed source credits and CC BY-NC-SA 4.0 attribution; source
+  sections are [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
+  and [7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
+  Arecibo source record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg).
+  Current Djot course diagrams include `fluorescence-energy.drawn.svg`,
+  `blue-green-fluorescence.drawn.svg`, `excitation-state.drawn.svg`,
+  `electron-linear.drawn.svg`, `psii-membrane-cross-section.drawn.svg`,
+  `psii-structural-context.drawn.svg`, `antenna-energy-transfer.drawn.svg`,
+  `dish-receiver.drawn.svg`, and `pigment-cluster-capture.drawn.svg` at the mapped source
+  positions. Inventory records labeled `New drawing` support identifying these as new; no
+  personal byline is asserted. The recovered labeled PS II vector is absent from current Djot.
+
 - Transfer - "13D - Trace the oxygen isotope" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its individual, comparison, and revision

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<title>Proton gradients in mitochondria and chloroplasts</title>
+<desc>In mitochondria, electron transport moves protons from matrix to intermembrane space and ATP synthase returns them to the matrix. In chloroplasts, electron transport moves protons from stroma to thylakoid lumen and ATP synthase returns them to the stroma.</desc>
+<rect width="1200" height="700" fill="#ffffff" />
+<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle"><text x="320" y="94" font-size="27" font-weight="700">MITOCHONDRION</text><text x="320" y="124" font-size="18" font-weight="700">INNER MEMBRANE</text><text x="880" y="94" font-size="27" font-weight="700">CHLOROPLAST</text><text x="880" y="124" font-size="18" font-weight="700">THYLAKOID MEMBRANE</text></g>
+<g fill="#d9eee9"><rect x="70" y="140" width="500" height="120" rx="18" /><rect x="630" y="140" width="500" height="120" rx="18" /></g>
+<g fill="#e9e3f3"><rect x="70" y="415" width="500" height="155" rx="18" /><rect x="630" y="415" width="500" height="155" rx="18" /></g>
+<g font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#17324a" text-anchor="middle"><text x="320" y="190">INTERMEMBRANE SPACE</text><text x="320" y="230">higher H+</text><text x="880" y="190">THYLAKOID LUMEN</text><text x="880" y="230">higher H+</text><text x="320" y="480">MATRIX</text><text x="320" y="520">lower H+</text><text x="880" y="480">STROMA</text><text x="880" y="520">lower H+</text></g>
+<rect x="70" y="300" width="500" height="82" fill="#b7c7cb" stroke="#17324a" stroke-width="3" /><rect x="630" y="300" width="500" height="82" fill="#b7c7cb" stroke="#17324a" stroke-width="3" />
+<g fill="#ffffff" stroke="#245f86" stroke-width="4"><rect x="150" y="282" width="140" height="118" rx="16" /><rect x="385" y="278" width="125" height="126" rx="30" /><rect x="710" y="282" width="140" height="118" rx="16" /><rect x="945" y="278" width="125" height="126" rx="30" /></g>
+<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle" font-size="20" font-weight="700"><text x="220" y="330">electron</text><text x="220" y="355">transport</text><text x="447" y="330">ATP</text><text x="447" y="355">synthase</text><text x="780" y="330">electron</text><text x="780" y="355">transport</text><text x="1007" y="330">ATP</text><text x="1007" y="355">synthase</text></g>
+<g stroke="#167d8d" stroke-width="6" fill="none"><path d="M220 285V220" /><path d="M780 285V220" /></g><g fill="#167d8d"><path d="M208 225l12-24 12 24z" /><path d="M768 225l12-24 12 24z" /></g>
+<g stroke="#b74432" stroke-width="7" fill="none"><path d="M447 245V420" /><path d="M1007 245V420" /></g><g fill="#b74432"><path d="M435 408l12 24 12-24z" /><path d="M995 408l12 24 12-24z" /></g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324a" text-anchor="middle"><text x="447" y="605">ATP forms in the matrix</text><text x="1007" y="605">ATP forms in the stroma</text></g>
+
+</svg>

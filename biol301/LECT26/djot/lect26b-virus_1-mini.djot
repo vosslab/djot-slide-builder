@@ -215,7 +215,7 @@ Continue sorting bacteria from illnesses they can cause. Some conditions have no
 
 @right
 
-![Illustration of hands holding colorful capsules above text about antibiotics and colds](assets/lect26b-virus_1-mini/image_001.png)
+![Illustration of hands holding colorful capsules above text about antibiotics and colds](assets/lect26b-history-26b/history-26b-antibiotics-not-virus.svg)
 
 === layout: section
 
@@ -227,7 +227,8 @@ Continue sorting bacteria from illnesses they can cause. Some conditions have no
 
 @top-left
 
-![Timeline table of early virus research, with dates, researchers, and brief findings](assets/lect26b-virus_1-mini/image_002.png)
+- Rous and Bittner: tumor-associated viruses (1911, 1936).
+- Later work connected cancer research to DNA and mutagenesis.
 
 @bottom-left
 
@@ -235,7 +236,18 @@ Continue sorting bacteria from illnesses they can cause. Some conditions have no
 
 @right
 
-![Timeline table of later virus research, with dates, researchers, and brief findings](assets/lect26b-virus_1-mini/image_003.png)
+- 1969: G. J. Todaro, R. J. Huebner, and H. Temin proposed the oncogene hypothesis.
+- 1970: D. Baltimore, H. Temin, and S. Mizutani reported reverse transcriptase discovery.
+- 1976: D. Stehelin, H. E. Varmus, J. M. Bishop, and P. K. Vogt reported oncogene discovery.
+- 1980: B. J. Poiesz, F. W. Ruscetti, M. S. Reitz, V. S. Kalyanaraman, and R. C. Gallo reported HTLV-I isolation.
+
+@citation
+
+Historical chronology transcribed from BIOL 301, Spring 2024 slides.
+
+@speaker-notes
+
+Full chronology retained from the source: 1911 Peyton Rous (transmissible agent associated with fowl sarcoma); 1927 H. J. Muller (ionizing radiation mutagenic in _Drosophila_); 1936 J. J. Bittner (mouse mammary tumor virus); 1944 O. T. Avery, C. N. MacLeod, and M. McCarty (bacterial genetic information carried in DNA); 1951/1957 L. Gross and C. Friend (murine leukemia viruses); 1962 J. D. Watson, F. H. C. Crick, and M. H. F. Wilkins (DNA structure and genetic-code research); 1963 M. Vogt and R. Dulbecco (virus-associated cell transformation).
 
 === layout: section
 
@@ -247,7 +259,11 @@ Continue sorting bacteria from illnesses they can cause. Some conditions have no
 
 @body
 
-![Size comparison showing a red blood cell, a bacterium, and several smaller virus particles](assets/lect26b-virus_1-mini/image_004.png)
+![OpenStax electron micrographs compare a bacteriophage with a bacterial cell and bacteria with a colon cell](assets/lect26b-history-26b/history-26b-openstax-21-2.webp)
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 21.2 (CC BY-NC-SA 4.0).
 
 === layout: two-panels
 
@@ -260,7 +276,11 @@ Continue sorting bacteria from illnesses they can cause. Some conditions have no
 
 @right
 
-![Diagram of two filter flasks comparing material that passes through and remains above](assets/lect26b-virus_1-mini/image_005.png)
+![Original chronology summary: 1886 plant-disease evidence, 1892 filter-passing evidence, later structural evidence](assets/lect26b-history-26b/history-26b-filter-evidence.svg)
+
+@citation
+
+Chronology adapted from OpenStax, _Biology 2e_, section 21.1.
 
 @speaker-notes
 
@@ -288,11 +308,15 @@ Frame the historical diagram as evidence about a filter-passing, disease-associa
 
 @image
 
-![Tobacco mosaic virus particle illustration](assets/lect26b-virus_1-mini/image_007.jpg)
+![OpenStax Figure 21.1 shows a tobacco mosaic virus micrograph beside diseased orchid leaves](assets/lect26b-history-26b/history-26b-openstax-21-1.webp)
 
 @caption
 
 Later structural evidence identified the tobacco mosaic disease agent as a virus particle; the earlier filter observation only supported a size comparison.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 21.1 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
@@ -360,9 +384,15 @@ Invite one pair to explain how the filter result supports a size comparison. If 
 
 - Viruses lead _&#8220;a kind of borrowed life&#8221;_ between life-forms and chemicals
 
+Definitions change as evidence improves.
+
 @bottom-right
 
-![Computer dialog announces that an older virus definition file is available for updating](assets/lect26b-virus_1-mini/image_008.png)
+![Original concept card about a virus definition](assets/lect26b-history-26b/history-26b-definition-concept.svg)
+
+@speaker-notes
+
+The definition card is a generic digital-card metaphor; it does not depict software.
 
 === layout: two-panels
 
@@ -375,13 +405,15 @@ Invite one pair to explain how the filter result supports a size comparison. If 
   - Giant-virus genomes can exceed 2 Mbp, and viral and cellular size ranges overlap.
 - Particle sizes also span about 100-fold in these examples.
 
-@citation
-
-Giant-virus genomes and virus-cell size overlap: [PMC8483706](https://pmc.ncbi.nlm.nih.gov/articles/PMC8483706/); [PubMed 30635076](https://pubmed.ncbi.nlm.nih.gov/30635076/).
-
 @right
 
-![Scale diagram compares a bacterium with markers for genome and particle sizes in several viruses](assets/lect26b-virus_1-mini/image_009.png)
+![Original scale graphic compares genome-length and particle-diameter examples](assets/lect26b-history-26b/history-26b-scale-ranges.svg)
+
+The rows use independent scales.
+
+@citation
+
+Genome-size and overlap references: PMC8483706; PMID 30635076.
 
 === layout: two-panels
 
@@ -396,11 +428,11 @@ Giant-virus genomes and virus-cell size overlap: [PMC8483706](https://pmc.ncbi.n
 
 @right
 
-![Labeled drawing of a herpesvirus particle beside a cutaway of its geometric nucleocapsid](assets/lect26b-virus_1-mini/image_010.png)
+![OpenStax Figure 21.3 shows helical, icosahedral, and complex virus morphology examples](assets/lect26b-history-26b/history-26b-openstax-21-3.webp)
 
 @citation
 
-Diagram from BIOL 301, Spring 2024, p. 21. Original artist unverified.
+OpenStax, _Biology 2e_, Fig. 21.3 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -430,7 +462,7 @@ Accept either classification when the student names a criterion and connects it 
 
 @right
 
-![Colorful molecular rendering of a roughly spherical virus particle with a textured outer surface](assets/lect26b-virus_1-mini/image_011.png)
+![Original schematic of a virus particle with a genome and protein capsid](assets/lect26b-history-26b/history-26b-virus-particle.svg)
 
 === layout: two-panels
 
@@ -446,11 +478,11 @@ Accept either classification when the student names a criterion and connects it 
 
 @right
 
-![Cartoon virus with the speech bubble, "If I&#8217;m not alive, why does everyone want me dead?", on a black background](assets/lect26b-virus_1-mini/image_012.png)
+![Original conceptual comparison of a virus particle and a living cell](assets/lect26b-history-26b/history-26b-virus-dependence.svg)
 
-@citation
+This comparison does not show a life cycle.
 
-Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
+
 
 === layout: one-panel
 
@@ -469,7 +501,9 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @body
 
-![Two labeled animal virus diagrams compare an angular particle with an enveloped rounded particle](assets/lect26b-virus_1-mini/image_013.png)
+![Original labeled diagram of a viral genome inside a protein capsid](assets/lect26b-history-26b/history-26b-virus-particle.svg)
+
+Some viruses have an outer envelope.
 
 === layout: two-panels
 
@@ -483,7 +517,9 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @right
 
-![Cell diagram containing viral material and particles, with additional particles drawn outside](assets/lect26b-virus_1-mini/image_014.png)
+![Original conceptual comparison of a virus particle and a living cell](assets/lect26b-history-26b/history-26b-virus-dependence.svg)
+
+This comparison does not show a life cycle.
 
 === layout: one-panel
 
@@ -491,7 +527,9 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @body
 
-![Electron micrograph of a cell interior containing many rounded dark particles](assets/lect26b-virus_1-mini/image_015.png)
+![Conceptual illustration of multiple virus particles within a cell](assets/lect26b-history-26b/history-26b-infected-cell-concept.svg)
+
+Cells can contain many assembled virus particles; this conceptual illustration does not imply scale.
 
 === layout: section
 
@@ -511,7 +549,9 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @right
 
-![Two photos of sorted toy bricks compare arrangements by color and by element](assets/lect26b-virus_1-mini/image_016.png)
+![Generic toy-brick illustration groups pieces by color and shape](assets/lect26b-history-26b/history-26b-generic-bricks.svg)
+
+The same objects can be classified by color or shape.
 
 === layout: one-panel
 
@@ -551,7 +591,17 @@ Cartoon from BIOL 301, Spring 2024, p. 24. Original artist unverified.
 
 @right
 
-![Classification diagram arranges genome forms around transcription and replication labels](assets/lect26b-virus_1-mini/image_017.png)
+- I: double-stranded DNA
+- II: single-stranded DNA
+- III: double-stranded RNA
+- IV: positive-sense single-stranded RNA
+- V: negative-sense single-stranded RNA
+- VI: single-stranded RNA with reverse transcriptase
+- VII: double-stranded DNA with reverse transcriptase
+
+@citation
+
+OpenStax, _Biology 2e_, Table 21.3 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -601,21 +651,45 @@ Ask students to point to the exact record feature supporting each label. The mis
 
 @body
 
-![Three-column table organizes categories for protein translation, RNA polymerase, and viral genome](assets/lect26b-virus_1-mini/image_018.png)
+| Protein translation | RNA polymerase | Viral genome |
+| --- | --- | --- |
+| Sense | Non-template | Positive-sense RNA |
+| Antisense | Template | Negative-sense RNA |
+
+@citation
+
+OpenStax, _Biology 2e_, section 21.1 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
 
 @body
 
-![Textbook table groups virus examples by genome class and shows an envelope-status column](assets/lect26b-virus_1-mini/image_019.jpg)
+| Baltimore group | Genome | Example |
+| --- | --- | --- |
+| I | Double-stranded DNA | Herpes simplex virus |
+| II | Single-stranded DNA | Canine parvovirus |
+| III | Double-stranded RNA | Rotavirus |
+| IV | Positive-sense single-stranded RNA | Picornavirus |
+
+@citation
+
+OpenStax, _Biology 2e_, Table 21.3 (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
 
 @body
 
-![Continuation of a textbook table grouping virus examples by genome class and envelope status](assets/lect26b-virus_1-mini/image_020.jpg)
+| Baltimore group | Genome | Example |
+| --- | --- | --- |
+| V | Negative-sense single-stranded RNA | Rabies virus |
+| VI | Single-stranded RNA with reverse transcriptase | HIV |
+| VII | Double-stranded DNA with reverse transcriptase | Hepatitis B virus |
+
+@citation
+
+OpenStax, _Biology 2e_, Table 21.3 (CC BY-NC-SA 4.0).
 
 === layout: section
 
@@ -681,7 +755,7 @@ influenza's helical nucleocapsid from the comparison diagram.
 
 @body
 
-![Comparison of tobacco mosaic virus, adenoviruses, influenza viruses, and bacteriophage T4](assets/lect26b-virus_1-mini/shapes-45.svg)
+![Comparison of tobacco mosaic virus, adenoviruses, influenza viruses, and bacteriophage T4](assets/lect26b-virus_1-mini/shapes26-morphology.svg)
 
 @speaker-notes
 
@@ -715,17 +789,23 @@ diagram.
 
 @body
 
-![Four structural drawings above corresponding color micrographs compare distinct virus particle shapes](assets/lect26b-virus_1-mini/image_021.jpg)
+![OpenStax Figure 21.3 pairs structural drawings with matching color micrographs](assets/lect26b-virus_1-mini/shapes26-openstax-21-3.jpg)
+
+@citation
+OpenStax Fig. 21.3; micrographs: USDA ARS, U.S. DOE; CC BY-NC-SA 4.0.
 
 === layout: big-image
 
 @image
 
-![Four shape diagrams above the corresponding micrographs](assets/lect26b-virus_1-mini/image_022.jpg)
+![Four shape diagrams above the corresponding micrographs](assets/lect26b-virus_1-mini/shapes26-openstax-21-7.jpg)
 
 @caption
 
-Choose a column. What shape does the drawing share with the micrograph? Can you infer size without a scale?
+Compare a drawing with its paired micrograph: what shape or feature appears in both? What does the image show about relative form, and what can't you infer without a scale bar?
+
+@citation
+OpenStax Fig. 21.7: F. Murphy, S. Whitfield, L. Gross, USDA ARS, L. Stannard/NASA; CC BY-NC-SA 4.0.
 
 @speaker-notes
 
@@ -742,7 +822,9 @@ Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail
 
 @body
 
-![Microscopy images compare a pale strand, yellow subunits, and two intertwined strands](assets/lect26b-virus_1-mini/image_023.png)
+A helical capsid is built from repeated protein subunits. The genome follows the spiral inside the elongated particle.
+
+![Helical capsid model showing repeated subunits around a genome](assets/lect26b-virus_1-mini/shapes26-helical-model.svg)
 
 === layout: one-panel
 
@@ -750,7 +832,7 @@ Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail
 
 @body
 
-![Tobacco mosaic virus structure](assets/lect26b-virus_1-mini/shapes-48.svg)
+![Tobacco mosaic virus structure](assets/lect26b-virus_1-mini/shapes26-tmv-structure.svg)
 
 
 === layout: one-panel
@@ -759,7 +841,9 @@ Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail
 
 @body
 
-![Tobacco mosaic virus RNA and protein subunits](assets/lect26b-virus_1-mini/shapes-49.svg)
+![Tobacco mosaic virus RNA and protein subunits](assets/lect26b-virus_1-mini/shapes26-tmv-rna-protein.svg)
+
+Protein subunits surround RNA; the cross-section shows RNA inside the particle.
 
 === layout: one-panel
 
@@ -767,7 +851,7 @@ Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail
 
 @body
 
-![Tobacco mosaic and vesicular stomatitis virus nucleocapsid diagrams](assets/lect26b-virus_1-mini/shapes-50.svg)
+![Tobacco mosaic and vesicular stomatitis virus nucleocapsid diagrams](assets/lect26b-virus_1-mini/shapes26-helical-nucleocapsids.svg)
 
 === layout: four-panels
 
@@ -779,15 +863,18 @@ Look for shared long/helical, many-sided, rounded-with-a-layer, or head-and-tail
 
 @top-right
 
-![Fluorescence micrograph showing a bright, winding filament against a green background](assets/lect26b-virus_1-mini/image_030.png)
+![Fluorescence micrograph showing a bright, winding filament against a green background](assets/lect26b-virus_1-mini/shapes26-ebola-micrograph-cc-by-4.jpg)
 
 @bottom-left
 
-![Labeled structural illustration of a long, curved virus particle with a coiled interior](assets/lect26b-virus_1-mini/image_032.jpg)
+![Labeled structural illustration of a long, curved virus particle with a coiled interior](assets/lect26b-virus_1-mini/shapes26-ebola-cross-section.svg)
 
 @bottom-right
 
-![Green regional map and inset appear beside a close-up of skin with scattered red spots](assets/lect26b-virus_1-mini/image_031.png)
+![Map of reported Ebola cases and deaths from December 2013 to April 2016](assets/lect26b-virus_1-mini/shapes26-ebola-map-2013-2016.jpg)
+
+@citation
+Micrograph: BernbaumJG (CC BY 4.0); map: Rnmgln, 2013-2016 (CC BY-SA 4.0).
 
 @speaker-notes
 
@@ -811,13 +898,16 @@ Ebola can spread through direct contact with blood or other bodily fluids of a p
 
 @right
 
-![Colorized micrograph of several rounded particles along the surface of a larger cell](assets/lect26b-virus_1-mini/image_033.png)
+![Colorized micrograph of several rounded particles along the surface of a larger cell](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
+@citation
+
+G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0).
 === layout: big-image
 
 @image
 
-![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/openstax-21-9.jpg)
+![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
 @caption
 
@@ -825,7 +915,7 @@ The scale bar supports a relative-size comparison between the host cell and atta
 
 @citation
 
-TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+G. Beards (CC BY-SA 3.0), scale M. Russell; OpenStax (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -833,25 +923,33 @@ TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-N
 
 @body
 
-![Paired two-dimensional and three-dimensional diagrams label parts of a bacteriophage](assets/lect26b-virus_1-mini/image_035.png)
+![Paired two-dimensional and three-dimensional diagrams label parts of a bacteriophage](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
+
+Course-original morphology schematic.
 === layout: one-panel
 
-# *Bacteriophage T4 Structure And Micrograph*
+# *Bacteriophage T4 Structure*
 
 @body
 
-![Bacteriophage T4 structure and micrograph](assets/lect26b-virus_1-mini/shapes-56.svg)
+![Course-original schematic of bacteriophage T4 morphology](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
+
+Course-original morphology schematic.
 === layout: one-panel
 
 # *Two Views Of Bacteriophage Structure*
 
 @body
 
-![Two-dimensional and three-dimensional bacteriophage representations](assets/lect26b-virus_1-mini/image_038.jpg)
+![Two-dimensional and three-dimensional bacteriophage representations](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
 
+Course-original morphology schematic.
 === layout: two-panels
 
 # *Bacteriophage*
@@ -865,13 +963,13 @@ TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-N
 
 @right
 
-![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/openstax-21-9.jpg)
+![Grayscale transmission electron micrograph of phages attached to a bacterial cell, with a 100 nm scale bar](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
-![Colorized phage structural illustration](assets/lect26b-virus_1-mini/image_040.jpg)
+![Colorized phage structural illustration](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
 @citation
 
-TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Course-original schematic; TEM: G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0).
 
 === layout: section
 
@@ -883,67 +981,87 @@ TEM: G. Beards (CC BY-SA 3.0), scale M. Russell. OpenStax, _Biology 2e_ (CC BY-N
 
 @left
 
-![Schematic sequence of phage shapes beside a bacterial cell boundary and thin internal lines](assets/lect26b-virus_1-mini/image_041.png)
+![Schematic sequence of phage shapes beside a bacterial cell boundary and thin internal lines](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
 @right
 
-![Grayscale electron micrograph of phage particles positioned at a bacterial cell surface](assets/lect26b-virus_1-mini/image_042.png)
+![Grayscale electron micrograph of phage particles positioned at a bacterial cell surface](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
+@citation
+
+TEM: G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0); course-original schematic.
 === layout: one-panel
 
 # *Bacteriophage p22*
 
 @body
 
-![Molecular rendering of a blue spherical structure with a gold angular network and orange appendage](assets/lect26b-virus_1-mini/image_043.jpg)
+![Schematic morphology of a P22-like phage particle](assets/lect26b-virus_1-mini/phage26-p22-morphology.svg)
 
+@citation
+
+Course-original morphology schematic.
 === layout: one-panel
 
 # *Phage Tail Assembly*
 
 @body
 
-![Phage tail assembly with particle count, resolution, and scale shown](assets/lect26b-virus_1-mini/image_044.jpg)
+![Phage tail assembly with particle count, resolution, and scale shown](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
+
+Course-original morphology schematic.
 === layout: one-panel
 
 # *Molecular View Of A Phage Tail*
 
 @body
 
-![Colorized molecular structure of a phage tail protein](assets/lect26b-virus_1-mini/image_045.jpg)
+![Colorized molecular structure of a phage tail protein](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
+
+Course-original morphology schematic.
 === layout: one-panel
 # A polysaccharide or protein layer called a *capsule* covers many prokaryotes
 
 @body
 
-![Capsule on a prokaryotic cell, with scale bar](assets/lect26b-virus_1-mini/compare-01.svg)
+![Capsule on a prokaryotic cell, with scale bar](assets/lect26b-virus_1-mini/phage26-capsule.svg)
 
+@citation
 
+Course-original morphology schematic.
 === layout: one-panel
 
 # *Phage And Host Surface*
 
 @body
 
-![Bacteriophage structure beside an electron micrograph of a bacterial surface](assets/lect26b-virus_1-mini/image_047.png)
+![Bacteriophage structure beside an electron micrograph of a bacterial surface](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
-![Bacteriophage structure illustration](assets/lect26b-virus_1-mini/image_037.png)
+![Bacteriophage structure illustration](assets/lect26b-virus_1-mini/phage26-t4-morphology.svg)
 
+@citation
+
+TEM: G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0); course-original schematic.
 === layout: one-panel
 
 # *Phage Particles Inside A Bacterial Cell*
 
 @body
 
-![Electron micrograph showing phage particles in a bacterial cell](assets/lect26b-virus_1-mini/image_015.png)
+![Electron micrograph showing phage particles in a bacterial cell](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
+@citation
+
+G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0).
 === layout: big-image
 
 @image
 
-![Historical phage morphology groups and tail forms](assets/lect26b-virus_1-mini/compare-02.svg)
+![Historical phage morphology groups and tail forms](assets/lect26b-virus_1-mini/phage26-tail-morphologies.svg)
 
 @caption
 
@@ -951,7 +1069,7 @@ Podoviridae, Siphoviridae, and Myoviridae are legacy morphology-based group name
 
 @citation
 
-International Committee on Taxonomy of Viruses, Bacterial viruses taxonomy proposal, p. 32.
+Course-original diagram; ICTV, Bacterial viruses taxonomy proposal, p. 32.
 
 @speaker-notes
 
@@ -962,21 +1080,24 @@ Use the three names as historical morphology labels. The classic families were a
 
 @body
 
-![Electron micrographs of phages in the source grouping](assets/lect26b-virus_1-mini/compare-03.svg)
+![Electron micrographs of phages in the source grouping](assets/lect26b-virus_1-mini/phage26-openstax-21-9.jpg)
 
+@citation
+
+G. Beards (CC BY-SA 3.0); OpenStax (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 @left
 
-![Corn dog illustration used as a visual mnemonic](assets/lect26b-virus_1-mini/image_059.png)
+![Corn dog illustration used as a visual mnemonic](assets/lect26b-virus_1-mini/phage26-corn-dog.svg)
 
 @right
 
-![Cluster O phage micrographs and gel image](assets/lect26b-virus_1-mini/image_060.png)
+![Cluster O mycobacteriophage electron micrographs with a 100 nm scale bar and protein gel](assets/lect26b-virus_1-mini/phage26-cluster-o-fig2.png)
 
 @citation
 
-PhagesDB, https://phagesdb.org/.
+Cresawn et al., PLOS ONE 10(3), 2015, Fig. 2 (CC BY 4.0).
 
 === layout: section
 
@@ -1005,32 +1126,60 @@ PhagesDB, https://phagesdb.org/.
 - Bacteria have defenses against phages, including *restriction enzymes* that recognize and cut up certain phage DNA
 
 === layout: one-panel
+
+# Lytic Cycle: Attachment
+
 @body
 
-![Lytic-cycle stage 1: attachment](assets/lect26b-virus_1-mini/cycle-01.svg)
+![Lytic-cycle attachment stage in a bacterial cell](assets/lect26b-virus_1-mini/tracks26-lytic-stage-1.svg)
 
+@citation
+
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 === layout: one-panel
+
+# Lytic Cycle: Entry
+
 @body
 
-![Lytic-cycle stage 2: attachment and entry](assets/lect26b-virus_1-mini/cycle-02.svg)
+![Lytic-cycle entry stage in a bacterial cell](assets/lect26b-virus_1-mini/tracks26-lytic-stage-2.svg)
 
+@citation
+
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 === layout: one-panel
+
+# Lytic Cycle: Synthesis
+
 @body
 
-![Lytic-cycle stage 3: synthesis](assets/lect26b-virus_1-mini/cycle-03.svg)
+![Lytic-cycle synthesis stage in a bacterial cell](assets/lect26b-virus_1-mini/tracks26-lytic-stage-3.svg)
 
+@citation
+
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 === layout: one-panel
+
+# Lytic Cycle: Assembly
+
 @body
 
-![Lytic-cycle stage 4: assembly](assets/lect26b-virus_1-mini/cycle-04.svg)
+![Lytic-cycle assembly stage in a bacterial cell](assets/lect26b-virus_1-mini/tracks26-lytic-stage-4.svg)
 
+@citation
 
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 === layout: one-panel
+
+# Lytic Cycle: Release
+
 @body
 
-![Lytic-cycle stage 5: release](assets/lect26b-virus_1-mini/cycle-05.svg)
+![Lytic-cycle release stage in a bacterial cell](assets/lect26b-virus_1-mini/tracks26-lytic-stage-5.svg)
 
+@citation
 
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 === layout: one-panel
 
 # *_The Lysogenic Cycle_*
@@ -1045,19 +1194,31 @@ PhagesDB, https://phagesdb.org/.
 === layout: one-panel
 @body
 
-![Diagram comparing the lytic and lysogenic phage cycles](assets/lect26b-virus_1-mini/cycle-06.svg)
+- Lytic reproduction makes new phages and releases them when the host cell breaks open.
+- Lysogenic persistence copies the prophage with the bacterial chromosome as the host divides.
+- A temperate phage can later switch from lysogeny to lytic reproduction.
 
 === layout: one-panel
 
 
+
+# Two Reproductive Paths for a Temperate Phage
+
 @body
 
-![Flow diagram with two circular pathways connecting simplified bacterial cell drawings](assets/lect26b-virus_1-mini/image_067.jpg)
+![Phage DNA enters a host and branches to lysogenic persistence or lytic reproduction](assets/lect26b-virus_1-mini/tracks26-cycle-summary.svg)
+
+@citation
+
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 
 === layout: one-panel
+
+# Two Phage Reproductive Cycles
+
 @body
 
-![Detailed diagram of lytic and lysogenic pathways](assets/lect26b-virus_1-mini/cycle-07.svg)
+![Comparison of lysogenic persistence and lytic reproduction](assets/lect26b-virus_1-mini/tracks26-cycle-comparison.svg)
 
 
 
@@ -1080,7 +1241,11 @@ The image shows how a phage genome can persist with a host cell and, later, ente
 
 @right
 
-![Conceptual overview of lysogenic and lytic phage cycles](assets/lect26b-virus_1-mini/image_069.jpg)
+![Original side-by-side comparison of lysogenic persistence and lytic reproduction](assets/lect26b-virus_1-mini/tracks26-cycle-comparison.svg)
+
+@citation
+
+Conceptual source: OpenStax, *Biology 2e*, section 21.2.
 
 
 === layout: two-panels
@@ -1089,15 +1254,26 @@ The image shows how a phage genome can persist with a host cell and, later, ente
 
 @left
 
-- In temperate phages, viral repressors control lysogeny. Animal-virus latency can depend on host and viral factors; some infections later reactivate.
+*Temperate phage lysogeny*
+
+- Phage DNA persists and is copied with the bacterial chromosome.
+- Viral repressors maintain lysogeny; a signal can lead into the lytic cycle.
 
 @right
 
-![Textbook table lists virus examples in one column and associated site categories in another](assets/lect26b-virus_1-mini/image_070.png)
+*Animal-virus latency*
+
+- Viral material persists in host cells; activity may be limited.
+- Viral and host factors contribute, and mechanisms vary.
+- Some infections later reactivate; outcomes vary.
+
+@citation
+
+Source: OpenStax, *Biology 2e*, section 21.2.
 
 @speaker-notes
 
-Compare only the general distinction: in temperate phages, virally encoded repressors can suppress lytic replication and maintain lysogeny. Animal-virus latency involves both viral programs and host-cell factors, and the mechanisms vary among viruses. Some latent infections can later reactivate; this is not a universal course for every animal virus. The original slide's herpesvirus example described lifelong latency with periodic episodes, which is an example rather than a general rule. Context: https://pmc.ncbi.nlm.nih.gov/articles/PMC3809354/.
+Compare only the general distinction: in temperate phages, viral repressors can maintain lysogeny, and a later signal can precede entry into the lytic cycle. Animal-virus latency involves viral and host-cell factors; the mechanisms and outcomes vary. Some latent infections later reactivate, but this is not a universal course for every animal virus. Examples retained from the inherited lecture table for instructor context (the old table's source was not identified): herpes simplex viruses 1 and 2 and varicella-zoster virus were associated with dorsal-root-ganglion neurons; Epstein-Barr virus with B lymphocytes; cytomegalovirus with lymphocytes and possibly macrophages; human herpesvirus 6 with probably lymphocytes; hepatitis B with hepatocytes; papillomavirus with epithelium; endogenous oncornaviruses with somatic and germ cells; and HIV with T lymphocytes, macrophages, and brain cells. These are examples from the legacy slide, not claims derived from OpenStax. The visible comparison is supported at the general level by OpenStax, *Biology 2e*, section 21.2. Context on herpesvirus latency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3809354/.
 
 === layout: section
 

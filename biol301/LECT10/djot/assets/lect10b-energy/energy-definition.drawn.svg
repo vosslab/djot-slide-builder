@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-labelledby="title desc"><title id="title">Energy changes form</title><desc id="desc">Stored gravitational energy changes into movement and heat as an object descends.</desc><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
+<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
+</defs>
+<rect class="blue" x="36" y="50" width="190" height="120" rx="24"/><text class="label center" x="131" y="103">higher</text><text class="body center" x="131" y="141">position</text>
+<path class="flow" d="M244 109H358"/><rect class="gold" x="380" y="50" width="170" height="120" rx="24"/><text class="label center" x="465" y="102">motion</text><text class="body center" x="465" y="141">kinetic</text>
+<path class="heat" d="M470 181V235"/><text class="label center" x="470" y="288">heat</text>
+<text class="body center" x="130" y="226">potential energy</text><text class="body center" x="130" y="260">stored by position</text></svg>

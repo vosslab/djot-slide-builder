@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="990.259" height="371.026" viewBox="104.741 139.403 990.259 371.026">
+<title>Relative masses of subatomic particles</title><desc>Proton and neutron masses are near one unified atomic mass unit; electron mass is much smaller.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
+
+<g><rect x="115" y="150" width="300" height="350" rx="22" fill="#eaf2f7" /><circle cx="265" cy="255" r="65" fill="#3b83bd" class="atom" /><text class="label" x="215" y="375">proton</text><text class="head" x="220" y="445">&#8776; 1 u</text></g>
+<g><rect x="450" y="150" width="300" height="350" rx="22" fill="#f5f0df" /><circle cx="600" cy="255" r="65" fill="#d6a23a" class="atom" /><text class="label" x="545" y="375">neutron</text><text class="head" x="555" y="445">&#8776; 1 u</text></g>
+<g><rect x="785" y="150" width="300" height="350" rx="22" fill="#edf3ee" /><circle cx="935" cy="255" r="5" fill="#4b8960" stroke="#263746" stroke-width="3" /><text class="label" x="875" y="375">electron</text><text class="head" x="865" y="445">&#8776; 1/1836 u</text></g>
+</svg>

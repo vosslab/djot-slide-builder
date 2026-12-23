@@ -12,4 +12,5 @@ rembg[cpu,cli] # Image background removal
 # === LOCAL DEVELOPMENT DEPENDENCIES === [ADD REPOSITORY-SPECIFIC DEPENDENCIES HERE]
 
 # Development dependencies
+rdkit  # Molecular structure rendering for the LECT05 figure helper
 weasyprint  # Render recovered genetics table assets with the developer helper

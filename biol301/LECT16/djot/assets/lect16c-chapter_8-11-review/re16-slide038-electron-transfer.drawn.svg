@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <title>Electron entry and proton pumping in the mitochondrial respiratory chain</title>
+  <desc>NADH donates electrons to complex I and FADH2 donates electrons to complex II. Both routes feed coenzyme Q, then complex III, cytochrome c, and complex IV, where oxygen is reduced to water. Complexes I, III, and IV pump protons from the matrix to the intermembrane space; complex II does not.</desc>
+  <defs>
+    <marker id="electron-arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0 0 L12 5 L0 10 Z" fill="#b4532a"/>
+    </marker>
+    <marker id="proton-arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0 0 L12 5 L0 10 Z" fill="#176b68"/>
+    </marker>
+  </defs>
+  <rect x="35" y="25" width="1130" height="150" rx="22" fill="#eaf6f4" stroke="#176b68" stroke-width="3"/>
+  <text x="600" y="70" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="27" font-weight="700" fill="#1e293b">INTERMEMBRANE SPACE</text>
+  <text x="600" y="115" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="22" fill="#176b68">H&#8314; accumulates here</text>
+
+  <rect x="35" y="190" width="1130" height="230" rx="14" fill="#d8c69b" stroke="#8d7855" stroke-width="3"/>
+  <text x="455" y="222" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="17" font-weight="700" fill="#1e293b">INNER MITOCHONDRIAL MEMBRANE</text>
+
+  <rect x="65" y="245" width="155" height="145" rx="20" fill="#b9dce5" stroke="#176b68" stroke-width="3"/>
+  <text x="142" y="290" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="26" font-weight="700" fill="#1e293b">I</text>
+  <text x="142" y="325" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="20" fill="#1e293b">pumps H&#8314;</text>
+
+  <rect x="265" y="245" width="155" height="145" rx="20" fill="#d9e5ef" stroke="#176b68" stroke-width="3"/>
+  <text x="342" y="290" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="26" font-weight="700" fill="#1e293b">II</text>
+  <text x="342" y="325" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="20" fill="#1e293b">no H&#8314; pump</text>
+
+  <rect x="495" y="273" width="80" height="70" rx="35" fill="#fff" stroke="#176b68" stroke-width="3"/>
+  <text x="535" y="317" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="25" font-weight="700" fill="#1e293b">Q</text>
+
+  <rect x="625" y="245" width="155" height="145" rx="20" fill="#cbe6d9" stroke="#176b68" stroke-width="3"/>
+  <text x="702" y="290" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="26" font-weight="700" fill="#1e293b">III</text>
+  <text x="702" y="325" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="20" fill="#1e293b">pumps H&#8314;</text>
+
+  <rect x="820" y="273" width="100" height="70" rx="35" fill="#fff" stroke="#176b68" stroke-width="3"/>
+  <text x="870" y="317" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="21" font-weight="700" fill="#1e293b">cyt c</text>
+
+  <rect x="960" y="245" width="155" height="145" rx="20" fill="#f4c95d" stroke="#176b68" stroke-width="3"/>
+  <text x="1037" y="290" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="26" font-weight="700" fill="#1e293b">IV</text>
+  <text x="1037" y="325" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="20" fill="#1e293b">pumps H&#8314;</text>
+
+  <path d="M220 305 H495 M420 355 L495 326 M575 308 H625 M780 308 H820 M920 308 H960" fill="none" stroke="#b4532a" stroke-width="5" marker-end="url(#electron-arrow)"/>
+
+  <path d="M142 245 V165 M702 245 V165 M1037 245 V165" fill="none" stroke="#176b68" stroke-width="5" marker-end="url(#proton-arrow)"/>
+
+  <rect x="35" y="435" width="1130" height="190" rx="22" fill="#f3f6f8" stroke="#176b68" stroke-width="3"/>
+  <text x="90" y="500" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="23" font-weight="700" fill="#b4532a">NADH</text>
+  <path d="M125 480 L145 392" fill="none" stroke="#b4532a" stroke-width="4" marker-end="url(#electron-arrow)"/>
+  <text x="340" y="500" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="23" font-weight="700" fill="#b4532a">FADH&#8322;</text>
+  <path d="M340 480 L342 392" fill="none" stroke="#b4532a" stroke-width="4" marker-end="url(#electron-arrow)"/>
+  <text x="965" y="500" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="21" font-weight="700" fill="#b4532a">O&#8322; &#8594; H&#8322;O</text>
+  <text x="600" y="565" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="27" font-weight="700" fill="#1e293b">MITOCHONDRIAL MATRIX</text>
+</svg>

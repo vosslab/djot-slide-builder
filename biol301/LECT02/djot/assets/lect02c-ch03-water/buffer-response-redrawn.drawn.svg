@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="806.853" height="506.948" viewBox="30.823 61.056 806.853 506.948">
+<title>Adding acid changes the pH of water and sodium acetate buffer</title>
+<desc>Original chart redrawn from approximate data points digitized from Berg, Tymoczko, Gatto, and Stryer, Biochemistry, eighth edition, Figure 1.17. The source figure provides plotted curves, not a tabulated dataset.</desc>
+<rect width="900" height="600" fill="none" />
+<g font-family="sans-serif" fill="#172b45">
+ <path d="M140 480V75M140 480H820" fill="none" stroke="#172b45" stroke-width="4" />
+ <g stroke="#b7c3cc" stroke-width="1.5">
+  <path d="M140 480H820M140 412.5H820M140 345H820M140 277.5H820M140 210H820M140 142.5H820M140 75H820" />
+  <path d="M253 75V480M367 75V480M480 75V480M593 75V480M707 75V480M820 75V480" />
+ </g>
+ <g font-size="18" fill="#172b45" text-anchor="end"><text x="125" y="487">0</text><text x="125" y="419">2</text><text x="125" y="351">4</text><text x="125" y="284">6</text><text x="125" y="216">8</text><text x="125" y="149">10</text><text x="125" y="82">12</text></g>
+ <g font-size="18" fill="#172b45" text-anchor="middle"><text x="140" y="510">0</text><text x="253" y="510">10</text><text x="367" y="510">20</text><text x="480" y="510">30</text><text x="593" y="510">40</text><text x="707" y="510">50</text><text x="820" y="510">60</text></g>
+ <text x="480" y="555" text-anchor="middle" font-size="22">Number of drops of 1 M HCl</text>
+ <text x="55" y="280" text-anchor="middle" font-size="22" transform="rotate(-90 55 280)">pH</text>
+ <rect x="210" y="280" width="470" height="125" fill="#e7e7e7" />
+ <text x="420" y="305" text-anchor="middle" font-size="18" font-weight="700">Gradual pH change</text>
+ <polyline points="140,118 140,263 174,275 253,297 367,318 480,333 593,350 650,365 684,384 707,410 752,442" fill="none" stroke="#bf2475" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+ <polyline points="140,240 146,260 151,310 162,392 174,405" fill="none" stroke="#258bb4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+ <g fill="#bf2475"><circle cx="140" cy="118" r="6" /><circle cx="140" cy="263" r="6" /><circle cx="174" cy="275" r="5" /><circle cx="253" cy="297" r="5" /><circle cx="367" cy="318" r="5" /><circle cx="480" cy="333" r="5" /><circle cx="593" cy="350" r="5" /><circle cx="650" cy="365" r="5" /><circle cx="684" cy="384" r="5" /><circle cx="707" cy="410" r="5" /><circle cx="752" cy="442" r="5" /></g>
+ <g fill="#258bb4"><circle cx="140" cy="240" r="6" /><circle cx="146" cy="260" r="5" /><circle cx="151" cy="310" r="5" /><circle cx="162" cy="392" r="5" /><circle cx="174" cy="405" r="5" /></g>
+ <text x="210" y="135" font-size="18" fill="#a01861">0.1 M Na&#8314;CH&#8323;COO&#8315;</text>
+ <text x="205" y="398" font-size="18" fill="#176d91">Water</text>
+</g></svg>

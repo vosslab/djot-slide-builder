@@ -42,7 +42,9 @@ A familiar icon identifies an object. A diagram explains a relationship. Source 
 
 ## Review the placed figure
 
-- [ ] Native Djot carries text. Use LaTeX/MathJax for equations and native tables for compared values. Keep the ODP editable. PDF and other exports can be flattened.
+- [ ] Djot carries editable text. Use LaTeX/MathJax for equations and native tables for compared
+      values. In ODP, keep authored slide text editable above transparent objects and slide objects
+      movable; labels integral to a figure can remain in its image.
 - [ ] Evidence, data, source, date, labels, orientation, units, and credit remain correct and traceable. Follow [classroom fair-use handling](../CLASSROOM_SLIDE_FAIR_USE.md).
 - [ ] The crop and viewport retain meaningful content. The [image-audit command](../USAGE.md#audit-image-shrinkage) compares identical artwork only when source ODP and Djot slide order match. Inspect transformed or moved figures manually.
 - [ ] Check that the opening ODP view hides the answer and the click reveals it. A static PDF can show the answer immediately. Use separate question and solution pages if a PDF must preserve the pause. Aim for under 1 MiB where practical. Motion may exceed the goal.

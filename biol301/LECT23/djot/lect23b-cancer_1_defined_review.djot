@@ -109,15 +109,15 @@ After revision, show the feedback. Give students a moment to add either missing 
 
 @body
 
-![A central tumor is surrounded by arrows naming growth, survival, blood-vessel, replication, and spread traits](assets/lect23b-cancer_1_defined_review/image_001.jpg)
+![Six original cancer hallmarks are arranged around a central tumor: growth signals, ignored stop signals, cell death avoided, division limit bypassed, blood supply accessed, and invasion and spread](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-original-six.drawn.svg)
 
 @citation
 
-Conceptual framework: [Hanahan and Weinberg, Cell (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/).
+Framework: [Hanahan and Weinberg (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/).
 
 @speaker-notes
 
-This slide introduces the original six hallmarks as a conceptual framework. The provenance of the retained illustration is unverified; do not attribute the artwork to Hanahan and Weinberg.
+This slide introduces the six hallmarks described by Hanahan and Weinberg (2000) as a historical conceptual framework, not a checklist every cancer must satisfy. The diagram is original BIOL 301 course artwork based on that framework; the article is a concept source, not the artwork source.
 
 === layout: one-panel
 
@@ -162,7 +162,7 @@ Present the six hallmarks as a classical model for organizing cancer-associated 
 
 @left
 
-![A blue tumor cell cluster rises within a pink epithelial layer, beside rows of normal cells](assets/lect23b-cancer_1_defined_review/image_002.png)
+![An orderly epithelial layer is compared with disrupted tissue containing irregular growth](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-tissue-order-and-growth.drawn.svg)
 
 @right
 
@@ -172,10 +172,25 @@ Present the six hallmarks as a classical model for organizing cancer-associated 
 
 === layout: one-panel
 
+# *Microscopic Traits: Clues to Interpret*
 
 @body
 
-![A comparison table pairs a compact round cell cluster with a larger irregular cluster and lists microscopic differences](assets/lect23b-cancer_1_defined_review/image_003.jpg)
+Benign to malignant tumor tendencies:
+
+- Nuclear size: smaller -> larger
+- Nucleus-to-cytoplasm ratio: lower -> higher
+- Nuclear shape: more regular -> more irregular
+- Mitotic index: lower -> higher
+- Tissue organization: more organized -> more disrupted
+- Differentiation: more specialized -> less specialized
+- Tumor boundary: more distinct -> less distinct
+
+These are tendencies, not a stand-alone cancer test. Interpret evidence about the group and its growth.
+
+@citation
+
+Context: [OpenStax, _Biology 2e_, §10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle).
 
 === layout: one-panel
 
@@ -215,7 +230,7 @@ These are three additions to the original six hallmarks.
 
 @citation
 
-Framework: [Hanahan, Cell (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
+Framework: [Hanahan, _Cell_ (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
 
 @speaker-notes
 
@@ -250,11 +265,11 @@ Genomic instability is an enabling condition that can create variation and make 
 
 @body
 
-![Oncogene activation routes](assets/lect23b-cancer_1_defined_review/oncogene_activation_recovered.svg)
+![Three routes increase growth signaling: more gene copies, more transcription, or a hyperactive protein](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-oncogene-activation.drawn.svg)
 
 @citation
 
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation).
 
 === layout: four-panels
 
@@ -293,11 +308,15 @@ Use this text key with the preceding retained illustration. Trace the four route
 
 @body
 
-![Ras cell-cycle-stimulating pathway](assets/lect23b-cancer_1_defined_review/ras_pathway_recovered.svg)
+![A simplified pathway links a growth cue through Ras and relay proteins to gene expression and cell division](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-ras-signaling.drawn.svg)
+
+@speaker-notes
+
+Hyperactive Ras can keep the relay active after the cue. This simplified pathway shows signal flow, not one specific cancer case.
 
 @citation
 
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation).
 
 === layout: one-panel
 
@@ -330,15 +349,18 @@ Trace the figure from growth factor and receptor through Ras and protein kinases
 
 === layout: one-panel
 
-# *Mechanism of p53*
 
 @body
 
-![p53 cell-cycle-inhibiting pathway](assets/lect23b-cancer_1_defined_review/p53_pathway_recovered.svg)
+![DNA damage can activate p53, pause cell-cycle progression, and lead to repair or cell death depending on context](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-p53-checkpoint.drawn.svg)
+
+@speaker-notes
+
+This simplified G1/S checkpoint pathway shows possible p53 responses; cell outcomes depend on context.
 
 @citation
 
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Concept context: [OpenStax, _Biology 2e_, §10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle).
 
 === layout: one-panel
 
@@ -357,11 +379,10 @@ Use gatekeeper and caretaker as two tumor-suppressor classes in this teaching mo
 
 === layout: two-panels
 
-# *Hallmarks of Cancer*
 
 @left
 
-![Effects of mutations on cell division](assets/lect23b-cancer_1_defined_review/effects_of_mutations_recovered.svg)
+![One gene effect can influence growth signaling, cell-cycle stops, DNA repair, and cell death](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-gene-effects.drawn.svg)
 
 @right
 
@@ -369,7 +390,7 @@ _but what about the telomeres..._
 
 @citation
 
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Framework: [Hanahan, _Cell_ (2026)](https://doi.org/10.1016/j.cell.2025.12.049).
 
 === layout: one-plus-two-panels
 
@@ -381,17 +402,21 @@ Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummi
 - In many dividing cells, telomeres shorten over time and limit division.
 - Some cancers maintain telomeres with [telomerase]{underline=true} or other mechanisms, supporting continued division.
 
-@speaker-notes
-
-Avoid implying that every cancer activates telomerase or that telomerase alone makes a cell cancerous. The retained illustrations remain in their original order. Source: https://www.cancer.gov/about-cancer/understanding/what-is-cancer.
-
 @top-right
 
-![Fluorescent chromosome-like rods with bright spots at many ends appear against a black background](assets/lect23b-cancer_1_defined_review/image_008.png)
+![Fluorescent chromosome ends show bright telomere signals](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-telomere-fish.jpg)
 
 @bottom-right
 
-![A labeled telomerase complex aligns an RNA template with DNA as colored nucleotides pair along a strand](assets/lect23b-cancer_1_defined_review/image_009.png)
+![Telomerase uses its RNA template to extend chromosome-end DNA](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-telomerase-mechanism.drawn.svg)
+
+@citation
+
+Image: Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/); mechanism: [OpenStax, _Biology 2e_, §14.5](https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes).
+
+@speaker-notes
+
+Avoid implying that every cancer activates telomerase or that telomerase alone makes a cell cancerous. The unaltered telomere photo by Hesed Padilla-Nash and Thomas Ried, NCI, is from the [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/), and is used for noncommercial teaching. The mechanism artwork is informed by OpenStax, _Biology 2e_, §14.5 (https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes). Further context: https://www.cancer.gov/about-cancer/understanding/what-is-cancer.
 
 === layout: section
 

@@ -24,7 +24,7 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 4.6.
+OpenStax Biology 2e, section 4.6. CC BY-NC-SA 4.0.
 
 === layout: section
 
@@ -59,7 +59,7 @@ OpenStax, _Biology 2e_, section 4.6.
 
 @left
 
-![Animal tissue showing tight junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_001.jpg)
+![Schematic animal epithelium showing a tight junction, a desmosome with intermediate filaments, and a gap junction](assets/lect07d-cells_6-junctions/epithelial-junctions.drawn.svg)
 
 @right
 
@@ -91,7 +91,7 @@ Read the figure from the apical surface downward: seal, anchor, communicate. The
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @speaker-notes
 
@@ -103,7 +103,7 @@ The channels cross the cell wall; the cell wall still surrounds each plant cell.
 
 @left
 
-![Diagram of plasmodesmata and movement between plant cells](assets/lect07d-cells_6-junctions/image_002.png)
+![Schematic channel through the wall connecting the cytoplasm of two plant cells](assets/lect07d-cells_6-junctions/plasmodesmata.drawn.svg)
 
 @right
 
@@ -116,12 +116,16 @@ The channels cross the cell wall; the cell wall still surrounds each plant cell.
 
 @left
 
-![Electron micrograph of plasmodesmata between plant cells](assets/lect07d-cells_6-junctions/image_003.jpg)
+![Transmission electron micrographs showing plasmodesmata crossing the cell wall in poplar cells](assets/lect07d-cells_6-junctions/plasmodesmata-tem.jpg)
 
 @right
 
 - The image shows the cell interior on both sides of a shared wall.
-- Scale: 0.5 &#181;m. Plasmodesmata cross the walls, and plasma membranes line the channels.
+- Each panel has a 200 nm scale bar. The wall spans the image; plasmodesmata cross it between the neighboring cells.
+
+@citation
+
+Leijon et al. (2018), Fig. 2. CC BY 4.0.
 
 @speaker-notes
 
@@ -137,11 +141,11 @@ Use the scale bar and the cell wall as landmarks. The small channels connect cyt
 
 @left
 
-![Animal epithelial junction types, including tight junctions, adherens junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_004.jpg)
+![Cross-section locating tight, adherens, desmosome, and gap junctions between cells and hemidesmosomes at the basal surface](assets/lect07d-cells_6-junctions/junction-classes.drawn.svg)
 
 @right
 
-- The diagram also labels adherens junctions and hemidesmosomes. Here we focus on tight junctions, desmosomes, and gap junctions.
+- The diagram also labels adherens junctions and hemidesmosomes. Here we focus on tight junctions, desmosomes, and gap junctions. The basal surface rests on extracellular matrix.
 
 === layout: two-panels
 
@@ -149,7 +153,7 @@ Use the scale bar and the cell wall as landmarks. The small channels connect cyt
 
 @left
 
-![Animal tissue showing tight junctions, desmosomes, and gap junctions](assets/lect07d-cells_6-junctions/image_005.jpg)
+![Three neighboring epithelial cells show apical tight junctions, spot desmosomes, gap channels, and basal extracellular matrix](assets/lect07d-cells_6-junctions/epithelial-tissue.drawn.svg)
 
 @right
 
@@ -173,7 +177,7 @@ Use the scale bar and the cell wall as landmarks. The small channels connect cyt
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -181,7 +185,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Tight-junction proteins join adjacent cell membranes](assets/lect07d-cells_6-junctions/image_006.png)
+![Schematic interlocking proteins sealing the paracellular path between adjacent animal cells](assets/lect07d-cells_6-junctions/tight-junction.drawn.svg)
 
 @right
 
@@ -194,12 +198,12 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Tight junctions between adjoining epithelial cells](assets/lect07d-cells_6-junctions/image_007.jpg)
+![Tight junction close to the apical surface above the lateral and basal regions of adjacent epithelial cells](assets/lect07d-cells_6-junctions/apical-tight-junction.drawn.svg)
 
 @right
 
 - Tight junctions sit near the apical surface of adjoining epithelial cells.
-- The basolateral region lies below the seal.
+- The basolateral region lies below the seal, which closes the paracellular route at the apical edge.
 
 === layout: one-panel
 
@@ -235,7 +239,7 @@ Use the bladder example to make "seal" concrete. The junction controls the route
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @speaker-notes
 
@@ -247,7 +251,7 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @left
 
-![Desmosome structure and intermediate-filament attachments](assets/lect07d-cells_6-junctions/image_008.png)
+![Schematic desmosome linking cadherins between cells to intermediate filaments inside each cell](assets/lect07d-cells_6-junctions/desmosome.drawn.svg)
 
 @right
 
@@ -260,12 +264,12 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @left
 
-![Desmosome proteins connect the plasma membranes and intermediate filaments of neighboring cells](assets/lect07d-cells_6-junctions/image_009.jpg)
+![Cadherins span the space between cells and connect plaques to keratin intermediate filaments](assets/lect07d-cells_6-junctions/desmosome-molecular.drawn.svg)
 
 @right
 
 - Cadherins join across the space between cells and attach to cytoplasmic plaques.
-- Intermediate filaments connect each plaque to the cell interior.
+- Intermediate filaments connect each plaque to the cell interior, distributing pulling forces into the tissue.
 
 === layout: two-panels
 
@@ -273,12 +277,12 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @left
 
-![Desmosome attachments in neighboring cells](assets/lect07d-cells_6-junctions/image_010.png)
+![Three epithelial cells form a sheet with desmosome attachments and intermediate filaments sharing pulling forces](assets/lect07d-cells_6-junctions/desmosome-tissue-load.drawn.svg)
 
 @right
 
 - Desmosomes keep cells in a sheet from being pulled apart by shearing forces.
-- This anchoring helps tissues that stretch, including skin, heart, and muscle.
+- This anchoring helps tissues that stretch, including skin, heart, and muscle. Intermediate filaments distribute pulling forces through linked cell interiors.
 
 === layout: section
 
@@ -300,7 +304,7 @@ Emphasize the mechanical path: one cell's intermediate filaments connect through
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @speaker-notes
 
@@ -323,7 +327,7 @@ The channel connects cytoplasm directly. A gap junction is not simply an open sp
 
 @left
 
-![Gap-junction connexons connect adjacent cell membranes](assets/lect07d-cells_6-junctions/image_011.png)
+![Schematic connexons in adjacent membranes aligned into a channel between cytoplasms](assets/lect07d-cells_6-junctions/gap-junction.drawn.svg)
 
 @right
 
@@ -336,12 +340,12 @@ The channel connects cytoplasm directly. A gap junction is not simply an open sp
 
 @left
 
-![Gap-junction channels between two adjacent cell membranes](assets/lect07d-cells_6-junctions/image_012.jpg)
+![Two aligned connexons span neighboring cell membranes; the end-on inset shows six connexins around the pore](assets/lect07d-cells_6-junctions/gap-junction-cross-section.drawn.svg)
 
 @right
 
 - Gap junction channels connect the cytoplasm of adjacent cells.
-- Ions and small molecules pass through them, allowing the cells to communicate.
+- Ions and small molecules pass through them, allowing the cells to communicate. Each connexon is a ring of six connexins around the pore, shown end-on in the inset.
 
 === layout: multiple-choice
 
@@ -418,7 +422,7 @@ Invite students to revise their three answers in a different color. The evidence
 
 @citation
 
-OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e, section 4.3. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -436,7 +440,7 @@ OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openst
 
 @citation
 
-OpenStax, _Biology 2e_, section 4.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e, section 4.4. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -451,7 +455,7 @@ OpenStax, _Biology 2e_, section 4.4 (CC BY-NC-SA 4.0). Access for free at openst
 
 @citation
 
-OpenStax, _Biology 2e_, section 4.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e, section 4.3. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 

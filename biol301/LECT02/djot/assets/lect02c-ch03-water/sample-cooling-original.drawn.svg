@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="495.857" height="354.305" viewBox="202.017 93.498 495.857 354.305">
+<title>Biological sample prepared for rapid cooling</title>
+<desc>Original schematic shows a small sample on a support above a cooled chamber and a probe. The drawing is not a photograph or experimental evidence.</desc>
+<rect width="900" height="560" fill="none" />
+<g font-family="sans-serif" fill="#172b45" stroke="#315a70">
+ <rect x="210" y="325" width="480" height="115" rx="22" fill="#d8e5eb" stroke-width="5" />
+ <ellipse cx="450" cy="325" rx="185" ry="32" fill="#f4f8fa" stroke-width="5" />
+ <path d="M420 140H480V285H420Z" fill="#a9c6d3" stroke-width="4" />
+ <path d="M450 285V300" stroke="#d67d2c" stroke-width="5" />
+ <path d="M330 318Q450 300 570 318" fill="none" stroke="#267d9d" stroke-width="6" />
+ <path d="M425 311Q450 285 475 311Q450 330 425 311Z" fill="#8fcbe0" stroke="#267d9d" stroke-width="3" />
+ <text x="450" y="115" text-anchor="middle" font-size="22" stroke="none">probe</text>
+ <path d="M450 120V135" stroke="#315a70" stroke-width="2" />
+ <text x="450" y="385" text-anchor="middle" font-size="22" stroke="none">cooling chamber</text>
+ <text x="450" y="270" text-anchor="middle" font-size="20" stroke="none">small sample</text>
+</g></svg>

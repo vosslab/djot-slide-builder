@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="648" viewBox="18 30 950 648" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic animal cell with labeled compartments</title>
+  <desc id="desc">An original simplified animal-cell model identifies the plasma membrane, nucleus, rough and smooth ER, Golgi apparatus, mitochondria, lysosome, peroxisome, ribosomes, centrosome, and cytoskeleton.</desc>
+  <defs>
+    <style>
+      .outline{stroke:#243746;stroke-width:5;stroke-linejoin:round}.leader{fill:none;stroke:#243746;stroke-width:3}.label{font:600 23px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#182a36}.small{font:18px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#38505f}.er{fill:none;stroke:#4f83cc;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}.rib{fill:#293b68;stroke:#eef4ff;stroke-width:2}
+    </style>
+  </defs>
+  <g id="animal-cell">
+    <path id="cytoplasm" class="outline" fill="#f7c977" d="M184 337C197 189 330 111 503 124c139-11 264 69 284 202 25 161-102 259-267 259-185 16-360-83-336-248Z" />
+    <path id="plasma-membrane" fill="none" stroke="#b86131" stroke-width="13" d="M184 337C197 189 330 111 503 124c139-11 264 69 284 202 25 161-102 259-267 259-185 16-360-83-336-248Z" />
+    <path id="nucleus" class="outline" fill="#b9a8e6" d="M373 243c37-69 169-86 230-11 52 64 18 174-70 191-110 21-207-71-160-180Z" />
+    <ellipse id="nucleolus" class="outline" fill="#6e4aa5" cx="517" cy="322" rx="41" ry="31" />
+    <path id="rough-er" class="er" d="M329 290c-55 3-77 47-34 61 48 15 58 25 12 48-34 17-10 51 32 40 42-11 52 20 20 45M614 289c66-4 80 34 40 56-40 21-12 48 29 47 42-1 46 31 3 49" />
+    <path id="smooth-er" fill="none" stroke="#4ab4af" stroke-width="16" stroke-linecap="round" d="M306 475c-54-21-58-66-4-62 55 4 49 46 92 29 42-17 70 20 38 49-33 29 4 54 45 29" />
+    <g id="bound-ribosomes"><circle class="rib" cx="301" cy="283" r="8" /><circle class="rib" cx="329" cy="291" r="8" /><circle class="rib" cx="306" cy="351" r="8" /><circle class="rib" cx="350" cy="360" r="8" /><circle class="rib" cx="338" cy="433" r="8" /><circle class="rib" cx="619" cy="281" r="8" /><circle class="rib" cx="652" cy="342" r="8" /></g>
+    <g id="golgi"><path class="outline" fill="#61b9a7" d="M605 455c33-34 93-28 111-9-32 10-91 12-111 9Zm-12 26c38-31 111-27 134-3-47 15-105 10-134 3Zm7 28c31-25 95-27 119-5-42 17-90 13-119 5Z" /></g>
+    <g id="mitochondria"><path class="outline" fill="#e77d55" d="M260 374c-18-33 22-58 64-44 47 17 41 70 3 84-39 16-55-6-67-40Z" /><path fill="none" stroke="#ffe2aa" stroke-width="7" d="M270 386c18-20 25 20 42 0s22 13 30-7M277 407c15-19 26 15 43-2" /><path class="outline" fill="#e77d55" d="M461 503c-21-31 10-63 55-53 45 12 48 59 11 80-34 19-51-2-66-27Z" /><path fill="none" stroke="#ffe2aa" stroke-width="7" d="M472 489c17 22 25-22 41 1m-31 23c14-20 28 15 40-5" /></g>
+    <g id="vesicles"><circle class="outline" fill="#d96088" cx="650" cy="369" r="19" /><circle class="outline" fill="#f2df63" cx="417" cy="473" r="15" /><circle class="outline" fill="#8ecf94" cx="707" cy="420" r="15" /></g>
+    <g id="centrosome"><rect class="outline" fill="#e7a34f" x="252" y="455" width="19" height="57" rx="9" transform="rotate(-37 261 483)" /><rect class="outline" fill="#e7a34f" x="276" y="449" width="19" height="57" rx="9" transform="rotate(37 285 477)" /></g>
+    <g id="cytoskeleton" stroke="#a15c93" stroke-width="4" opacity=".8"><path d="M285 489 220 541M285 479 223 424M286 470 218 353M282 495 348 552" /></g>
+  </g>
+  <g id="labels">
+    <path class="leader" d="M101 174 228 254" /><text class="label" x="28" y="165">Plasma membrane</text>
+    <path class="leader" d="M682 72 578 258" /><text class="label" x="690" y="65">Nuclear envelope</text>
+    <path class="leader" d="M689 111 555 306" /><text class="label" x="697" y="114">Nucleolus</text>
+    <path class="leader" d="M113 246 307 300" /><text class="label" x="28" y="240">Rough ER +</text><text class="label" x="28" y="268">bound ribosomes</text>
+    <path class="leader" d="M105 542 319 471" /><text class="label" x="28" y="549">Smooth ER</text>
+    <path class="leader" d="M783 510 714 496" /><text class="label" x="790" y="516">Golgi apparatus</text>
+    <path class="leader" d="M78 399 258 399" /><text class="label" x="28" y="393">Mitochondrion</text>
+    <path class="leader" d="M764 334 666 365" /><text class="label" x="770" y="338">Lysosome</text>
+    <path class="leader" d="M777 390 721 418" /><text class="label" x="783" y="395">Peroxisome</text>
+    <path class="leader" d="M105 631 270 486" /><text class="label" x="28" y="636">Centrosome +</text><text class="label" x="28" y="664">cytoskeleton</text>
+  </g>
+</svg>

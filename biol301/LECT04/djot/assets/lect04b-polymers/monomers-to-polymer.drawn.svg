@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img">
+<title>Monomers linked into a polymer</title>
+<desc>Three small monomer units are contrasted with a chain of many linked units.</desc>
+<style>
+.unit{fill:#dcecf5;stroke:#3977a8;stroke-width:4}.bond{stroke:#17324d;stroke-width:5;stroke-linecap:round}
+.label{fill:#17324d;font:600 30px "Atkinson Hyperlegible Next",sans-serif;text-anchor:middle}
+.arrow{fill:none;stroke:#17324d;stroke-width:5;marker-end:url(#arrow)}
+</style><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#17324d"/></marker></defs>
+<circle class="unit" cx="170" cy="280" r="48"/><text class="label" x="170" y="290">M</text>
+<circle class="unit" cx="340" cy="280" r="48"/><text class="label" x="340" y="290">M</text>
+<circle class="unit" cx="510" cy="280" r="48"/><text class="label" x="510" y="290">M</text>
+<path class="arrow" d="M680 280 H815"/>
+<path class="bond" d="M938 280 H952"/><circle class="unit" cx="990" cy="280" r="38"/><path class="bond" d="M1028 280 H1042"/><circle class="unit" cx="1080" cy="280" r="38"/><path class="bond" d="M1118 280 H1132"/><circle class="unit" cx="1170" cy="280" r="38"/><path class="bond" d="M1208 280 H1222"/><circle class="unit" cx="1260" cy="280" r="38"/><path class="bond" d="M1298 280 H1312"/><circle class="unit" cx="1350" cy="280" r="38"/>
+</svg>

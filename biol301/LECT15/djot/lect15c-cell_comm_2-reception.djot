@@ -45,7 +45,7 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @image
 
-![Three stages of cell signaling](assets/lect15c-cell_comm_2-reception/stages-reception-response.svg)
+![Three stages of cell signaling](assets/lect15c-cell_comm_2-reception/stages-reception-response.drawn.svg)
 
 @caption
 
@@ -56,7 +56,7 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-![A receptor relays an external signal through intracellular proteins to alter metabolism, gene expression, or cell shape](assets/lect15c-cell_comm_2-reception/image_002.jpg)
+![A cell-surface receptor relays an external signal to metabolism, gene expression, or cell shape](assets/lect15c-cell_comm_2-reception/receptor-to-response.drawn.svg)
 
 === layout: section
 
@@ -114,7 +114,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-![Six molecular structures are grouped in two rows, with ringed and chain-like forms](assets/lect15c-cell_comm_2-reception/image_003.png)
+![Five representative eicosanoid structures with compound names](assets/lect15c-cell_comm_2-reception/steroid-13-eicosanoids.drawn.svg)
+
+Eicosanoids are related lipid signals whose structures differ in ring and chain features.
 
 === layout: one-panel
 
@@ -134,7 +136,9 @@ OpenStax, _Biology 2e_, section 9.1.
 
 @body
 
-![A branching pathway diagram links cholesterol at the top to several colored groups of steroid structures](assets/lect15c-cell_comm_2-reception/image_004.png)
+![A cholesterol-derived steroid overview with four representative steroid structures](assets/lect15c-cell_comm_2-reception/steroid-15-overview.drawn.svg)
+
+Cholesterol is a precursor for steroid hormones.
 
 === layout: one-panel
 
@@ -171,7 +175,9 @@ This is a historical estimate, not a current prevalence figure. AAS interact wit
 
 @body
 
-![A color-coded pathway map connects steroid structures across several branches and cellular regions](assets/lect15c-cell_comm_2-reception/image_005.png)
+![A simplified steroidogenesis pathway from cholesterol to hormone classes](assets/lect15c-cell_comm_2-reception/steroid-18-pathways.drawn.svg)
+
+Cholesterol is converted to pregnenolone before steroid synthesis branches into androgen and estrogen, glucocorticoid, and mineralocorticoid pathways. Enzyme steps and tissue context shape branch choice; CYP11A1 is in mitochondria, and many steroidogenic enzymes are in smooth ER.
 
 === layout: one-plus-two-panels
 
@@ -185,7 +191,7 @@ This is a historical estimate, not a current prevalence figure. AAS interact wit
 
 @top-right
 
-![A skeletal chemical structure shows four fused rings joined to a long oxygen-containing side chain](assets/lect15c-cell_comm_2-reception/image_006.png)
+![The chemical structure of trenbolone acetate](assets/lect15c-cell_comm_2-reception/steroid-19-trenbolone-acetate.drawn.svg)
 
 @bottom-right
 
@@ -205,16 +211,15 @@ The FDA documents trenbolone acetate use to promote cattle weight gain; McLaren 
 
 @left
 
-![A muscular man stands in a gym among weight machines](assets/lect15c-cell_comm_2-reception/image_007.png)
+![A muscle fiber schematic illustrates protein synthesis as a measurable downstream outcome](assets/lect15c-cell_comm_2-reception/muscle-fiber-schematic.drawn.svg)
 
 - Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
 
 @right
 
-- Fast glycolytic fibers generate short bursts of force and fatigue quickly.
-  - They are typically thicker, with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
+- Fast glycolytic fibers generate short bursts of force and fatigue quickly; they are typically thicker, with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
 - Slow oxidative and fast oxidative-glycolytic fibers are also present.
-- How could androgen-receptor signaling affect muscle-cell protein synthesis?
+- Androgen-receptor signaling can alter gene expression; how could that affect muscle-cell protein synthesis?
 
 @citation
 
@@ -222,9 +227,7 @@ The FDA documents trenbolone acetate use to promote cattle weight gain; McLaren 
 
 @speaker-notes
 
-Connect the bodybuilding photo to the prior AAS example through androgen-receptor signaling, then distinguish the signal from a measurable muscle outcome. Fast fibers are not all glycolytic: fast oxidative-glycolytic fibers also exist. The enanthate name and misuse history are retained in the notes on the preceding trenbolone slide.
-
-Androgen-receptor signaling can change transcription of genes, altering the proteins a muscle cell makes. The photo cannot show receptor activity.
+Connect the bodybuilding example to the prior AAS material through androgen-receptor signaling, then distinguish the signal from a measurable muscle outcome. Fast fibers are not all glycolytic: fast oxidative-glycolytic fibers also exist. The enanthate name and misuse history are retained in the notes on the preceding trenbolone slide. The schematic identifies protein synthesis as a measurable downstream outcome; it does not represent any named athlete.
 
 === layout: two-panels
 
@@ -232,37 +235,36 @@ Androgen-receptor signaling can change transcription of genes, altering the prot
 
 @left
 
-![The four-ring structures of testosterone, estradiol, and cholesterol](assets/lect15c-cell_comm_2-reception/openstax-9-9.jpg)
+![Cholesterol, testosterone, estradiol, and aromatase conversions](assets/lect15c-cell_comm_2-reception/steroid-21-structures-aromatase.drawn.svg)
 
 @right
 
-![Two steroid conversions: androstenedione to estrone and testosterone to estradiol](assets/lect15c-cell_comm_2-reception/image_009.png)
 
 - How does aromatase connect testosterone signaling to estradiol?
 
 @citation
 
-Left: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Structures: PubChem CIDs 5997, 6013, 5757, 6128, 5870; aromatase pathway: NCBI Endotext, "Gynecomastia."
 
 @speaker-notes
 
-The left OpenStax figure shows testosterone, estradiol, and cholesterol as four-ring steroids. The right diagram shows aromatase conversions: androstenedione to estrone, and testosterone to estradiol. Aromatase converts androgens to estrogens; this is a connection between hormone molecules and their signaling pathways, not evidence of a particular response in every tissue. The original image_008.png remains in the asset directory as source material.
+The original combined figure shows cholesterol, testosterone, estradiol, and two aromatase conversions: androstenedione to estrone, and testosterone to estradiol. Aromatase converts androgens to estrogens; this is a connection between hormone molecules and their signaling pathways, not evidence of a particular response in every tissue.
 
-=== layout: two-panels
+=== layout: stacked-panels
 
 # *Gynecomastia*
 
-@left
+@top
 
-![Red horror-show lettering appears beside illustrated red lips on a black background](assets/lect15c-cell_comm_2-reception/image_010.png)
+![Velvet theater curtain, stage lights, and a generic theatrical lips motif](assets/lect15c-cell_comm_2-reception/gynecomastia-theater.drawn.svg)
 
-![A performer plays a saxophone while standing on a stage](assets/lect15c-cell_comm_2-reception/image_011.png)
+![A generic gold saxophone and music notes](assets/lect15c-cell_comm_2-reception/gynecomastia-saxophone.drawn.svg)
 
-![Three film stills show two men embracing, with brief captions in the middle and bottom frames](assets/lect15c-cell_comm_2-reception/image_012.png)
+![A film reel beside neutral scene cards](assets/lect15c-cell_comm_2-reception/gynecomastia-film-reel.drawn.svg)
 
-![A pink bar of soap sits in a metal dish amid white suds](assets/lect15c-cell_comm_2-reception/image_013.png)
+![A plain bar of soap and suds](assets/lect15c-cell_comm_2-reception/gynecomastia-soap.drawn.svg)
 
-@right
+@bottom
 
 - Gynecomastia is growth of glandular breast tissue in males.
 - It may follow stronger estrogen effects relative to androgen effects.
@@ -274,7 +276,7 @@ The left OpenStax figure shows testosterone, estradiol, and cholesterol as four-
 
 @speaker-notes
 
-Define gynecomastia as glandular breast tissue growth in males. A shift toward greater estrogen effects relative to androgen effects can contribute; aromatase converts testosterone to estradiol. Use the film images as historical examples of Meat Loaf's work in _The Rocky Horror Picture Show_ and _Fight Club_. He died in January 2022 at age 74. Do not infer anything about his health, cause of death, or personal opinions from these images or examples.
+Define gynecomastia as glandular breast tissue growth in males. A shift toward greater estrogen effects relative to androgen effects can contribute; aromatase converts testosterone to estradiol. The neutral illustrations retain the analogy to Meat Loaf's work in _The Rocky Horror Picture Show_ and _Fight Club_: theatrical imagery, a saxophone, film scenes, and soap. He died in January 2022 at age 74. Do not infer anything about his health, cause of death, or personal opinions from these references.
 
 === layout: section
 
@@ -290,7 +292,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @right
 
-![A steroid hormone crosses the cell boundary, binds a cytoplasmic receptor, and the complex enters the nucleus](assets/lect15c-cell_comm_2-reception/image_014.png)
+![A steroid hormone crosses the membrane, binds its receptor, and enters the nucleus as a complex](assets/lect15c-cell_comm_2-reception/intracellular-receptor-overview.drawn.svg)
 
 === layout: one-panel
 
@@ -307,7 +309,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Hormone binding an intracellular receptor](assets/lect15c-cell_comm_2-reception/intracellular-receptor-binding.svg)
+![Hormone binding an intracellular receptor](assets/lect15c-cell_comm_2-reception/intracellular-receptor-binding.drawn.svg)
 
 @caption
 
@@ -317,7 +319,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Intracellular receptor regulates gene expression](assets/lect15c-cell_comm_2-reception/intracellular-receptor-response.svg)
+![Intracellular receptor regulates gene expression](assets/lect15c-cell_comm_2-reception/intracellular-receptor-response.drawn.svg)
 
 @caption
 
@@ -343,7 +345,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Reception at a cell-surface receptor](assets/lect15c-cell_comm_2-reception/reception-labeled.svg)
+![Reception at a cell-surface receptor](assets/lect15c-cell_comm_2-reception/surface-reception.drawn.svg)
 
 @caption
 
@@ -353,7 +355,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Reception and transduction](assets/lect15c-cell_comm_2-reception/reception-transduction.svg)
+![Reception and transduction](assets/lect15c-cell_comm_2-reception/surface-transduction.drawn.svg)
 
 @caption
 
@@ -363,7 +365,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Three stages of cell signaling](assets/lect15c-cell_comm_2-reception/reception-transduction-response.svg)
+![Three stages of cell signaling](assets/lect15c-cell_comm_2-reception/surface-response.drawn.svg)
 
 @caption
 
@@ -383,7 +385,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @right
 
-![A membrane diagram shows a receptor, G protein, adenylate cyclase, and a cyclic AMP signaling branch](assets/lect15c-cell_comm_2-reception/image_019.jpg)
+![A GPCR activates a G protein, adenylyl cyclase, and cAMP signaling](assets/lect15c-cell_comm_2-reception/gpcr-second-messenger.drawn.svg)
 
 === layout: one-panel
 
@@ -398,7 +400,7 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![GPCR membrane structure](assets/lect15c-cell_comm_2-reception/gpcr-seven-transmembrane.svg)
+![GPCR membrane structure](assets/lect15c-cell_comm_2-reception/gpcr-seven-transmembrane.drawn.svg)
 
 @caption
 
@@ -408,17 +410,21 @@ Define gynecomastia as glandular breast tissue growth in males. A shift toward g
 
 @image
 
-![Beta2-adrenergic receptor and ligand mimic](assets/lect15c-cell_comm_2-reception/gpcr-beta2-ligand.svg)
+![Goodsell molecular rendering of agonist-bound beta2-adrenergic receptor and Gs from PDB 3SN6](assets/lect15c-cell_comm_2-reception/beta2-gs-3sn6.image.webp)
 
 @caption
 
-*Beta2-adrenergic receptor:* a ligand mimic binds receptors embedded in the plasma membrane.
+*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6):* agonist occupied, nucleotide-free Gs. The crystallization construct includes a lysozyme fusion and bound antibody fragment. Colors distinguish protein components; this is the whole complex, not an isolated receptor chain.
+
+@citation
+
+[RCSB PDB 3SN6](https://www.rcsb.org/structure/3SN6) (CC0 1.0); [Rasmussen et al., Nature 477:549-555 (2011)](https://doi.org/10.1038/nature10361); [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs) (CC BY 4.0).
 
 === layout: big-image
 
 @image
 
-![GPCR activation cycle](assets/lect15c-cell_comm_2-reception/gpcr-activation-cycle.svg)
+![GPCR activation cycle](assets/lect15c-cell_comm_2-reception/gpcr-cycle-summary.drawn.svg)
 
 @caption
 
@@ -433,14 +439,14 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 @body
 
-![A circular diagram shows a G protein switching between GDP-bound and GTP-bound positions](assets/lect15c-cell_comm_2-reception/image_023.jpg)
+![GDP-bound inactive and GTP-bound active G-protein states and their switching cycle](assets/lect15c-cell_comm_2-reception/g-protein-nucleotide-cycle.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![A table lists functions associated with seven-transmembrane receptors, including blood pressure and smell](assets/lect15c-cell_comm_2-reception/image_024.jpg)
+![Examples of GPCR functions in smell, vision, hormones, heart, vessels, and neurons](assets/lect15c-cell_comm_2-reception/gpcr-functions.drawn.svg)
 
 === layout: section
 
@@ -460,7 +466,7 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 @image
 
-![Olfactory sensory neurons in the upper nasal cavity](assets/lect15c-cell_comm_2-reception/image_025.jpg)
+![Olfactory cilia and a sensory neuron carry odor signals toward the olfactory bulb](assets/lect15c-cell_comm_2-reception/olfactory-neuron-overview.drawn.svg)
 
 @caption
 
@@ -471,46 +477,50 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 @body
 
-![Four chemical structure diagrams are arranged in two rows with source labels beneath them](assets/lect15c-cell_comm_2-reception/image_026.png)
+![Four odorant molecular structures for identification](assets/lect15c-cell_comm_2-reception/odor-four-structures.question.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Four chemical structure diagrams are arranged in two rows with source labels beneath them](assets/lect15c-cell_comm_2-reception/image_026.png)
+![Four odorant molecule structures with compound names](assets/lect15c-cell_comm_2-reception/odor-four-molecules.svg)
 
-![Two ridged brown nuts lie against a white background](assets/lect15c-cell_comm_2-reception/image_027.png)
-
-![A small black and white animal stands with its bushy tail raised](assets/lect15c-cell_comm_2-reception/image_028.png)
-
-![A red flower with green leaves is shown against a pale background](assets/lect15c-cell_comm_2-reception/image_029.png)
-
-![Knobby tan roots and several pale cut slices are arranged on white](assets/lect15c-cell_comm_2-reception/image_030.png)
-
-=== layout: one-panel
+![Illustrated almond, skunk, rose, and ginger clues](assets/lect15c-cell_comm_2-reception/odor-four-clues.webp)
 
 
-@body
 
-![Two pairs of molecular diagrams show similar ring structures with differently oriented side groups](assets/lect15c-cell_comm_2-reception/image_031.png)
+
+
+
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Two pairs of molecular diagrams show similar ring structures with differently oriented side groups](assets/lect15c-cell_comm_2-reception/image_031.png)
+![R- and S-carvone molecular structures for comparison](assets/lect15c-cell_comm_2-reception/odor-carvone-structures.question.svg)
 
-![Green leaves rest above a stack of pale green rectangular pieces](assets/lect15c-cell_comm_2-reception/image_032.png)
+=== layout: one-panel
 
-![A pile of small tan seeds with narrow dark stripes fills the frame](assets/lect15c-cell_comm_2-reception/image_033.png)
+
+@body
+
+![R- and S-carvone structures and paired odor identities](assets/lect15c-cell_comm_2-reception/odor-carvone-enantiomers.svg)
+
+![Illustrated spearmint and caraway clues](assets/lect15c-cell_comm_2-reception/odor-mint-caraway-clues.webp)
+
+
+
+
 
 === layout: big-image
 
 @image
 
-![Olfactory pathway](assets/lect15c-cell_comm_2-reception/olfactory-anatomy-labeled.svg)
+![Olfactory pathway](assets/lect15c-cell_comm_2-reception/olfactory-pathway.drawn.svg)
 
 @caption
 
@@ -518,13 +528,13 @@ Follow the arrows across the four panels. The receptor is the switch for GDP-GTP
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original vector illustration by the slide author.
 
 === layout: big-image
 
 @image
 
-![Olfactory signal-transduction cascade](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.svg)
+![Olfactory signal-transduction cascade](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.drawn.svg)
 
 @caption
 
@@ -532,7 +542,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @citation
 
-Copyright 2012 W. H. Freeman and Company.
+Original pathway illustration by the slide author.
 
 @speaker-notes
 
@@ -549,7 +559,7 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 @right
 
-![A black and white archival photo shows two men beside a large machine with rows of circular openings](assets/lect15c-cell_comm_2-reception/image_036.png)
+![An original schematic shows an odor cartridge array that releases scents in timed sequence](assets/lect15c-cell_comm_2-reception/smell-o-vision-machine.drawn.svg)
 
 === layout: two-panels
 
@@ -557,7 +567,7 @@ Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP
 
 @left
 
-![A colorful family adventure film poster shows a group of people, a dog, and a prominent 4D title](assets/lect15c-cell_comm_2-reception/image_037.png)
+![An original schematic of a scratch-and-sniff card with scent patches](assets/lect15c-cell_comm_2-reception/aromascope-scratch-sniff.drawn.svg)
 
 @right
 
@@ -640,7 +650,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Ligand binds RTK monomers](assets/lect15c-cell_comm_2-reception/rtk-receptor-binding.svg)
+![Ligand binds RTK monomers](assets/lect15c-cell_comm_2-reception/rtk-ligand-binding.drawn.svg)
 
 @caption
 
@@ -650,7 +660,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![RTK dimerization](assets/lect15c-cell_comm_2-reception/rtk-dimerization.svg)
+![RTK dimerization](assets/lect15c-cell_comm_2-reception/rtk-dimerization.drawn.svg)
 
 @caption
 
@@ -660,7 +670,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![RTK autophosphorylation](assets/lect15c-cell_comm_2-reception/rtk-autophosphorylation.svg)
+![RTK autophosphorylation](assets/lect15c-cell_comm_2-reception/rtk-autophosphorylation.drawn.svg)
 
 @caption
 
@@ -670,7 +680,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Activated RTK recruits relay proteins](assets/lect15c-cell_comm_2-reception/rtk-recruit-relay-proteins.svg)
+![Activated RTK recruits relay proteins](assets/lect15c-cell_comm_2-reception/rtk-relay-recruitment.drawn.svg)
 
 @caption
 
@@ -680,7 +690,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Four stages of RTK activation](assets/lect15c-cell_comm_2-reception/rtk-four-stage-review.svg)
+![Four stages of RTK activation](assets/lect15c-cell_comm_2-reception/rtk-activation-review.drawn.svg)
 
 @caption
 
@@ -703,7 +713,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Ligand-gated channel closed](assets/lect15c-cell_comm_2-reception/ligand-gated-channel-closed.svg)
+![Ligand-gated channel closed](assets/lect15c-cell_comm_2-reception/lgic-closed-state.drawn.svg)
 
 @caption
 
@@ -713,7 +723,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Ligand opens an ion channel](assets/lect15c-cell_comm_2-reception/ligand-gated-channel-open.svg)
+![Ligand opens an ion channel](assets/lect15c-cell_comm_2-reception/lgic-open-state.drawn.svg)
 
 @caption
 
@@ -723,7 +733,7 @@ Allow time between enzyme activation and GTP hydrolysis.
 
 @image
 
-![Ligand-gated ion channel resets](assets/lect15c-cell_comm_2-reception/ligand-gated-channel-reset.svg)
+![Ligand-gated ion channel resets](assets/lect15c-cell_comm_2-reception/lgic-reset-state.drawn.svg)
 
 @caption
 

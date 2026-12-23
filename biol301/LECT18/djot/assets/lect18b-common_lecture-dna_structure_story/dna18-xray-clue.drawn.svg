@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="230 80 440 440">
+  <rect width="900" height="700" rx="26" fill="#172436" />
+  <circle cx="450" cy="300" r="188" fill="#20364c" stroke="#90a9bd" stroke-width="3" />
+  <g fill="#d4e8f4" opacity=".9">
+    <circle cx="450" cy="117" r="8" /><circle cx="540" cy="139" r="7" /><circle cx="612" cy="198" r="7" /><circle cx="640" cy="300" r="8" /><circle cx="612" cy="402" r="7" /><circle cx="540" cy="461" r="7" />
+    <circle cx="450" cy="483" r="8" /><circle cx="360" cy="461" r="7" /><circle cx="288" cy="402" r="7" /><circle cx="260" cy="300" r="8" /><circle cx="288" cy="198" r="7" /><circle cx="360" cy="139" r="7" />
+    <circle cx="450" cy="184" r="5" /><circle cx="508" cy="242" r="5" /><circle cx="508" cy="358" r="5" /><circle cx="450" cy="416" r="5" /><circle cx="392" cy="358" r="5" /><circle cx="392" cy="242" r="5" />
+  </g>
+  <path d="M315 165 L585 435 M585 165 L315 435" stroke="#f4c66a" stroke-width="7" opacity=".84" />
+  <circle cx="450" cy="300" r="16" fill="#f5f7fa" />
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    </g>
+</svg>

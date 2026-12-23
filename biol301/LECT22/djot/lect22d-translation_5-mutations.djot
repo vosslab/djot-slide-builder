@@ -56,7 +56,7 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 
 @left
 
-![Two hemoglobin panels compare DNA, mRNA and amino acids. One base and the central amino acid differ.](assets/lect22d-translation_5-mutations/image_021.svg)
+![Aligned template DNA, coding DNA, mRNA, and beta-globin residue rows compare wild type with the Glu6Val substitution](assets/lect22d-translation_5-mutations/mut22-hemoglobin-substitution.drawn.svg)
 
 @right
 
@@ -66,7 +66,7 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -78,11 +78,19 @@ Read each row from 5' to 3' or 3' to 5' as labeled. The shown template codon cha
 
 @left
 
-![Normal hemoglobin molecules are dispersed while altered molecules form a curved cluster](assets/lect22d-translation_5-mutations/image_002.png)
+![OpenStax schematic compares normal hemoglobin with sickle-cell hemoglobin and fiber formation](assets/lect22d-translation_5-mutations/mut22-openstax-sickle-hemoglobin.jpg)
 
 @right
 
-![Two large protein structures show highlighted sites within their folded surfaces](assets/lect22d-translation_5-mutations/image_003.png)
+![Goodsell rendering of the hemoglobin tetramer from PDB entry 2HHB](assets/lect22d-translation_5-mutations/mut22-hemoglobin-2hhb.webp)
+
+@citation
+
+OpenStax (Rao, Tag, Ryan, and Fletcher); RCSB PDB 2HHB, David Goodsell.
+
+@speaker-notes
+
+Full credits: OpenStax, _Biology 2e_, Chapter 14; artwork by Rao, Tag, Ryan, and Fletcher (CC BY-NC-SA 4.0). RCSB PDB 2HHB (CC0 1.0); rendered with Oxillustrate by David Goodsell.
 
 === layout: two-panels
 
@@ -90,28 +98,45 @@ Read each row from 5' to 3' or 3' to 5' as labeled. The shown template codon cha
 
 @left
 
-![A rounded red blood cell is shown beside an elongated curved cell](assets/lect22d-translation_5-mutations/image_004.jpg)
+![Schematic compares a flexible disc-shaped red blood cell with a sickled cell](assets/lect22d-translation_5-mutations/mut22-red-cell-comparison.drawn.svg)
 
 @right
 
 - A single amino acid change changes the shape of an important protein and is the cause of sickle cell anemia
 
+@speaker-notes
+
+The cell shapes are schematic. The blood-smear micrograph on the next slide is separate evidence.
+
 === layout: one-panel
 
 @body
 
-![A sickle-shaped cell lies among several rounded red blood cells](assets/lect22d-translation_5-mutations/image_005.png)
+![Bright-field blood-smear micrograph shows sickle-shaped cells among disc-shaped cells](assets/lect22d-translation_5-mutations/mut22-openstax-fig-3-27-sickling-micrograph.jpg)
+
+@citation
+
+Ed Uthman, CC BY 2.0; OpenStax Biology 2e, CC BY-NC-SA 4.0; scale-bar data Matt Russell.
 
 === layout: one-panel
 
 
 @body
 
-![A table compares mutation examples by protein properties, effects, and associated conditions](assets/lect22d-translation_5-mutations/image_006.jpg)
+{table-style=comparison column-widths="1,2,2,2"}
+| Outcome | Example codon change | Amino-acid result | What is shown |
+| --- | --- | --- | --- |
+| Silent | GGC -> GGU | Gly -> Gly | Same amino acid in this example |
+| Missense | GGC -> AGC | Gly -> Ser | One residue is replaced |
+| Nonsense | AAG -> UAG | Lys -> stop | Translation ends at this codon |
+
+@citation
+
+Original BIOL 301 summary; sequence outcomes shown on slides 15-17.
 
 @speaker-notes
 
-Figure: 9_T03. Effects of Mutations in the Hemoglobin Gene.
+Use the rows to distinguish the codon change from the translation result. These examples do not report a protein-function measurement.
 
 === layout: one-panel
 
@@ -163,7 +188,7 @@ These labels describe sequence changes. They do not, by themselves, measure prot
 
 @left
 
-![Silent mutation sequence comparison](assets/lect22d-translation_5-mutations/image_007.jpg)
+![Reference and variant coding DNA, mRNA, and protein rows show GGC changing to GGU while Gly remains Gly](assets/lect22d-translation_5-mutations/mut22-silent-substitution.drawn.svg)
 
 @right
 
@@ -174,7 +199,7 @@ These labels describe sequence changes. They do not, by themselves, measure prot
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -188,7 +213,7 @@ The source diagram labels this a silent mutation because the altered codon still
 
 @left
 
-![Two aligned coding diagrams show one changed position and a different amino-acid label](assets/lect22d-translation_5-mutations/image_008.jpg)
+![Reference and variant coding DNA, mRNA, and protein rows show GGC changing to AGC and Gly to Ser](assets/lect22d-translation_5-mutations/mut22-missense-substitution.drawn.svg)
 
 @right
 
@@ -199,7 +224,7 @@ The source diagram labels this a silent mutation because the altered codon still
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -213,7 +238,7 @@ Point to the same-position amino-acid boxes in the two rows. A missense label de
 
 @left
 
-![Aligned coding diagrams contrast a full translated row with a much shorter row](assets/lect22d-translation_5-mutations/image_009.jpg)
+![Reference and variant rows show a Lys codon changed to a stop codon and translation ending early](assets/lect22d-translation_5-mutations/mut22-nonsense-substitution.drawn.svg)
 
 @right
 
@@ -221,10 +246,11 @@ Point to the same-position amino-acid boxes in the two rows. A missense label de
 - A DNA base substitution changes an mRNA codon to a stop codon
 - Translation stops after Met in the example
 - This is a nonsense mutation and produces a shorter sequence
+- Downstream codons are not translated after the stop codon
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -305,7 +331,7 @@ Ask what the table directly shows before discussing what might follow. Correct a
 
 @image
 
-![Reference sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/chair-reference.drawn.svg)
+![Reference sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/mut22-chair-reference.drawn.svg)
 
 @caption
 
@@ -319,7 +345,7 @@ The left side gives the reference amino-acid sequence; the right side is an imag
 
 @image
 
-![Silent case A sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/chair-silent.drawn.svg)
+![Silent case A sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/mut22-chair-silent.drawn.svg)
 
 @caption
 
@@ -333,7 +359,7 @@ The left sequence for case A matches the reference. Compare it with the right ch
 
 @image
 
-![Missense case B sequence Met-Gly-Thr-Trp beside a toy chair with a broken leg](assets/lect22d-translation_5-mutations/chair-missense.drawn.svg)
+![Missense case B sequence Met-Gly-Thr-Trp beside a toy chair with a broken leg](assets/lect22d-translation_5-mutations/mut22-chair-missense.drawn.svg)
 
 @caption
 
@@ -347,7 +373,7 @@ The left sequence shows Thr replacing Ser; the right toy model has a broken leg.
 
 @image
 
-![Nonsense case C sequence Met-Gly-Ser followed by stop beside a shorter toy stool model](assets/lect22d-translation_5-mutations/chair-stop.drawn.svg)
+![Nonsense case C sequence Met-Gly-Ser followed by stop beside a shorter toy stool model](assets/lect22d-translation_5-mutations/mut22-chair-stop.drawn.svg)
 
 @caption
 
@@ -361,7 +387,7 @@ The left sequence ends at the stop after Met-Gly-Ser; the right stool is a toy a
 
 @image
 
-![Frameshift case D sequence retains its first two residues and differs downstream beside a fanciful rubber duck model](assets/lect22d-translation_5-mutations/chair-frame.drawn.svg)
+![Frameshift case D sequence retains its first two residues and differs downstream beside a fanciful rubber duck model](assets/lect22d-translation_5-mutations/mut22-chair-frame.drawn.svg)
 
 @caption
 
@@ -377,7 +403,7 @@ The left sequence for case D retains its first two residues and differs downstre
 
 @left
 
-![Aligned coding diagrams show altered downstream grouping and a shortened translated row](assets/lect22d-translation_5-mutations/image_015.jpg)
+![Reference and after-insertion mRNA and protein sequences show altered grouping after one added base](assets/lect22d-translation_5-mutations/mut22-one-base-insertion.drawn.svg)
 
 @right
 
@@ -388,7 +414,7 @@ The left sequence for case D retains its first two residues and differs downstre
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -400,7 +426,7 @@ Types of point mutations diagram
 
 @left
 
-![Two coding diagrams show a shifted downstream grouping and changed amino-acid labels](assets/lect22d-translation_5-mutations/image_016.jpg)
+![Reference and after-deletion coding DNA, mRNA, and protein rows show changed downstream grouping](assets/lect22d-translation_5-mutations/mut22-one-base-deletion.drawn.svg)
 
 @right
 
@@ -411,7 +437,7 @@ Types of point mutations diagram
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -423,7 +449,7 @@ Types of point mutations diagram
 
 @left
 
-![Aligned coding rows show one fewer amino-acid label while later group boundaries stay aligned](assets/lect22d-translation_5-mutations/image_017.jpg)
+![Reference and after-deletion sequence rows show one missing codon while later codons remain aligned](assets/lect22d-translation_5-mutations/mut22-three-base-deletion.drawn.svg)
 
 @right
 
@@ -434,7 +460,7 @@ Types of point mutations diagram
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
@@ -479,38 +505,46 @@ Types of point mutations diagram
 
 @left
 
-![An enzyme-shaped form surrounds opened DNA strands as a red strand emerges nearby](assets/lect22d-translation_5-mutations/image_018.jpg)
+![RNA polymerase opens DNA and synthesizes an RNA strand from the template](assets/lect22d-translation_5-mutations/mut22-transcription-recap.drawn.svg)
 
 @right
 
-- What did the green promoter do earlier, and what is gray RNA polymerase doing now?
+- What does the pale-blue promoter do, and what is gray RNA polymerase doing now?
 - Which DNA segment is the transcription unit?
 - Which way are the template strand and new RNA read or built?
 
+@citation
+
+OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
+
 @speaker-notes
 
-The pale-gray shape is RNA polymerase; it opens the blue DNA strands and moves right. The green DNA segment is the promoter, which recruits the transcription machinery. The promoter is distinct from the transcription start site: the start site is downstream, within the DNA transcription unit copied into RNA. The red strand is the RNA transcript. RNA polymerase reads the template strand 3' to 5' and synthesizes RNA 5' to 3'. Source: Figure 17.UN02, Summary figure, Concept 17.2.
+The pale-blue promoter recruits the transcription machinery. Gray RNA polymerase opens the DNA and synthesizes RNA from the template strand. The transcription unit is the downstream DNA segment copied into RNA. RNA polymerase reads the template 3' to 5' and builds the RNA 5' to 3'. The promoter and transcription unit are distinct.
 
 === layout: two-panels
 
 @left
 
-![Two red wavy strands are compared, with yellow additions at opposite ends of the lower strand](assets/lect22d-translation_5-mutations/image_019.jpg)
+![Pre-mRNA processing removes an intron, joins exons, and adds a 5-prime cap and poly-A tail](assets/lect22d-translation_5-mutations/mut22-mrna-processing-recap.drawn.svg)
 
 @right
 
 - What changes between the upper and lower red strands?
 - Which end receives the 5&prime; cap, and which receives the poly-A tail?
 
+@citation
+
+OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
+
 @speaker-notes
 
-The upper red strand is pre-mRNA; the lower is mature mRNA after processing. The yellow addition at its 5' end is the 5' cap, and the addition at its 3' end is the poly-A tail. Both modifications help protect mature mRNA and support its use in translation. Source: Figure 17.UN03, Summary figure, Concept 17.3.
+The exon and intron labels distinguish transcribed regions that remain in mature mRNA from introns removed during processing. The mature mRNA has a 5' cap and a 3' poly-A tail; these modifications support stability and use in translation.
 
 === layout: two-panels
 
 @left
 
-![A ribosome spans a red strand while three teal tRNA-like forms align above it](assets/lect22d-translation_5-mutations/image_020.jpg)
+![A ribosome reads mRNA codons as tRNAs pair through anticodons and carry amino acids](assets/lect22d-translation_5-mutations/mut22-translation-recap.drawn.svg)
 
 @right
 
@@ -518,9 +552,13 @@ The upper red strand is pre-mRNA; the lower is mature mRNA after processing. The
 - How does tRNA match codons and carry amino acids?
 - Match each tRNA to the A, P or E site.
 
+@citation
+
+OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
+
 @speaker-notes
 
-The red strand is mRNA, and each triplet is a codon read 5' to 3' in the brown ribosome. A turquoise tRNA's three-base anticodon pairs with a complementary mRNA codon. The right-hand tRNA in the A (aminoacyl) site carries one purple amino acid; the center tRNA in the P (peptidyl) site carries the growing polypeptide; the empty tRNA at the left leaves the E (exit) site after its amino acid joined the chain. Source: Figure 17.UN04, Summary figure, Concept 17.4.
+The red strand is mRNA, and its three-base units are codons. A tRNA anticodon pairs with a complementary mRNA codon; each tRNA carries an amino acid. Codons are read along mRNA 5' to 3', and the peptide grows from its amino (N) end toward its carboxyl (C) end. The A site receives an aminoacyl-tRNA, the P site holds the tRNA carrying the growing chain, and the E site is where an uncharged tRNA exits.
 
 === layout: multiple-choice
 

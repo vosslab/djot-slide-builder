@@ -60,7 +60,7 @@ their approved paper. W5 follows worksheet items 1-3, the choice between 4a and 
 Discussion for a remaining question, turns that question into a proposed comparison, and then
 turns to each student's half-page proposal for their approved paper.
 
-W07 follows its own drafting advice. Methods and Results come from records, a standard curve,
+W07 follows its own writing advice. Methods and Results come from records, a standard curve,
 and sample Lab 3 reporting. Students may already understand the scientific method but still
 need practice translating an assay and legend into a Methods sentence, finding the supporting
 Methods language, and returning to their own figure. GAPDH opens the full-report review because
@@ -257,8 +257,8 @@ answer sequence comes from slides 2-3 of `awrite05b-W2-find_a_research_paper.odp
 
 | Reading | Application in W7 |
 | --- | --- |
-| Mimi Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), chs. 2-4 and 6-8 | Draft a legend and Results paragraph from Lab 3 data. Return to the opening question and the cited finding in Discussion. |
+| Mimi Zeiger, _Essentials of Writing Biomedical Research Papers_, 2nd ed. (2000), chs. 2-4 and 6-8 | Write a legend and Results paragraph from Lab 3 data. Return to the opening question and the cited finding in Discussion. |
 | Robert Goldbort, _Writing for Science_ (2006), ch. 2 | Reconstruct a Methods paragraph from a notebook entry and identify a condition the writer still needs to look up. |
 | Jennifer Peat, Elizabeth Elliott, Louise Baur, and Victoria Keena, _Scientific Writing: Easy When You Know How_ (2002), ch. 3 | Match each reported measurement and summary with the method used to obtain it. |
-| James G. Paradis and Muriel L. Zimmerman, _The MIT Guide to Science and Engineering Communication_, 2nd ed. (2002), chs. 4-5 | Outline the claim and evidence before drafting, then check paragraph order before editing sentences. |
+| James G. Paradis and Muriel L. Zimmerman, _The MIT Guide to Science and Engineering Communication_, 2nd ed. (2002), chs. 4-5 | Outline the claim and evidence before writing, then check paragraph order before editing sentences. |
 | Jean-Luc Lebrun, _Scientific Writing: A Reader and Writer's Guide_ (2007), chs. 1, 7, and 10-11 | Repair an ambiguous pronoun by repeating the measured trait. Test whether a title promises a rate that was never measured. Finish an abstract that can stand alone. |

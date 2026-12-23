@@ -42,6 +42,8 @@ Keep the opening question in view as the evidence builds. The story connects DNA
 
 === layout: two-panels
 
+# Evidence Constrains a Model
+
 @left
 
 - BBC Horizon\:
@@ -56,9 +58,12 @@ Keep the opening question in view as the evidence builds. The story connects DNA
 
 @right
 
-![Title card with a molecular DNA model beside the words The Race for the Double Helix](assets/lect18b-common_lecture-dna_structure_story/image_001.png)
+![Original evidence-to-model illustration: base composition and X-ray diffraction constrain a testable DNA structure](assets/lect18b-common_lecture-dna_structure_story/dna18-evidence-path.drawn.svg)
+
 
 === layout: two-panels
+
+# X-ray Diffraction Reveals a Helical Pattern
 
 @left
 
@@ -72,7 +77,11 @@ Keep the opening question in view as the evidence builds. The story connects DNA
 
 @right
 
-![Black and white documentary poster titled DNA: Secret of Photo 51, with a portrait and diffraction image](assets/lect18b-common_lecture-dna_structure_story/image_002.png)
+![Original diffraction illustration showing an X-shaped signal as evidence for a helical arrangement; not Photo 51](assets/lect18b-common_lecture-dna_structure_story/dna18-xray-clue.drawn.svg)
+
+@citation
+
+The X-shaped pattern supports a helical arrangement. This is a conceptual illustration, not Photo 51.
 
 === layout: section
 
@@ -148,14 +157,39 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 @body
 
-![A four-column chart compares the proportions of four DNA bases across three biological sources](assets/lect18b-common_lecture-dna_structure_story/image_003.png)
+Selected base proportions in Chargaff, Lipshitz, Green, and Hodes, 1951. Percent of total bases.
 
-=== layout: one-panel
+| DNA source | A | G | C | T |
+| --- | --- | --- | --- | --- |
+| Human | 29.3 | 20.7 | 20.0 | 30.0 |
+| Maize | 26.8 | 22.8 | 23.2 | 27.2 |
+| Octopus | 33.2 | 17.6 | 17.6 | 31.6 |
 
+Across these samples, composition varies by source; within each, A is close to T and G is close to C.
 
-@body
+@citation
 
-![Two captioned black and white portraits show researchers Rosalind Franklin and Maurice Wilkins](assets/lect18b-common_lecture-dna_structure_story/image_004.jpg)
+Chargaff et al. (1951), *Journal of Biological Chemistry* 192:223-230.
+
+=== layout: two-panels
+
+# *Franklin and Wilkins*
+
+@left
+
+![Rosalind Franklin in Paris, an archival portrait from Cold Spring Harbor Laboratory](assets/lect18b-common_lecture-dna_structure_story/hist18-franklin-cc-by-sa.jpg)
+
+Rosalind Franklin
+
+@right
+
+![Maurice Wilkins pictured with a molecular model in an archival portrait](assets/lect18b-common_lecture-dna_structure_story/hist18-wilkins-cc-by-nc.jpg)
+
+Maurice Wilkins
+
+@citation
+
+Franklin: CSHL (CC BY-SA 4.0); Wilkins: Wellcome Collection (CC BY-NC 4.0).
 
 === layout: one-panel
 
@@ -180,10 +214,14 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 === layout: one-panel
 
+# X-ray Diffraction Method
 
 @body
 
-![Schematic associates a DNA crystal with a distinct X-ray diffraction pattern](assets/lect18b-common_lecture-dna_structure_story/image_005.png)
+Aligned fibers scatter X-rays into a pattern that constrains molecular shape.
+
+![Original X-ray method diagram showing an aligned fiber, incident beam, and diffraction pattern](assets/lect18b-common_lecture-dna_structure_story/dna18-xray-method.drawn.svg)
+
 
 === layout: one-panel
 
@@ -203,13 +241,17 @@ Rosalind Franklin and her X-ray diffraction photograph of DNA.
 
 @left
 
-![A black and white portrait sits beside a circular diffraction image with a prominent X-shaped pattern](assets/lect18b-common_lecture-dna_structure_story/image_006.jpg)
+![Rosalind Franklin, portrait by Cold Spring Harbor Laboratory](assets/lect18b-common_lecture-dna_structure_story/hist18-franklin-cc-by-sa.jpg)
 
 @right
 
 - *(a) Rosalind Franklin*
 
 - *(b) Franklin&#8217;s X-ray diffraction        photograph of DNA*
+
+@citation
+
+Rosalind Franklin portrait: CSHL (CC BY-SA 4.0).
 
 === layout: two-panels
 
@@ -220,7 +262,11 @@ Rosalind Franklin and her X-ray diffraction photograph of DNA.
 
 @right
 
-![A diffraction image is paired with a helix diagram annotated for pitch, width, and angle](assets/lect18b-common_lecture-dna_structure_story/image_007.png)
+![Photo 51, X-ray diffraction exposure of B-form DNA made by Rosalind Franklin and Raymond Gosling in May 1952](assets/lect18b-common_lecture-dna_structure_story/wellcome-photo-51.jpg)
+
+@citation
+
+Photo 51: Franklin & Gosling, 1952; King's College London Archives / Wellcome, CC BY-NC 4.0.
 
 === layout: one-panel
 
@@ -256,7 +302,7 @@ Full Gosling quotation, preserved from the source slide: "I took it down the cor
 
 @citation
 
-Nature 171 (1953), 740-741. https://www.nature.com/articles/171740a0
+Franklin and Gosling, *Nature* 171 (1953), 740-741.
 
 === layout: one-panel
 
@@ -271,12 +317,25 @@ Nature 171 (1953), 740-741. https://www.nature.com/articles/171740a0
 | Chargaff's rules | A = T; G = C |
 | Base protonation | Correct pairing geometry |
 
-=== layout: one-panel
+=== layout: two-panels
 
+# *Watson and Crick*
 
-@body
+@left
 
-![Two black and white portraits are captioned James Watson and Francis Crick](assets/lect18b-common_lecture-dna_structure_story/image_008.jpg)
+![James Watson, later-life portrait, National Cancer Institute](assets/lect18b-common_lecture-dna_structure_story/hist18-watson-nci-pd.jpg)
+
+James Watson
+
+@right
+
+![Francis Crick in his office, photograph by Marc Lieberman](assets/lect18b-common_lecture-dna_structure_story/hist18-crick-cc-by-2.5.jpg)
+
+Francis Crick
+
+@citation
+
+Watson: NCI (public domain); Crick: Marc Lieberman (CC BY 2.5).
 
 === layout: stacked-panels
 
@@ -284,11 +343,15 @@ Nature 171 (1953), 740-741. https://www.nature.com/articles/171740a0
 
 @top
 
-![Schematic places the DNA bases and sugars outside phosphate groups bridged by a central magnesium ion](assets/lect18b-common_lecture-dna_structure_story/image_009.png)
+The early model put the bases on the outside and proposed a central magnesium ion between the chains. Its geometry did not fit the later structural evidence.
 
 @bottom
 
-![The proposed model places bases outside two sugar phosphate chains, with hydrogen bond marks in the center](assets/lect18b-common_lecture-dna_structure_story/image_010.png)
+The proposed hydrogen bonds in the center could not rescue the incorrect placement of the bases and backbone.
+
+@citation
+
+Watson and Crick (1953).
 
 === layout: two-panels
 
@@ -296,12 +359,15 @@ Nature 171 (1953), 740-741. https://www.nature.com/articles/171740a0
 
 @left
 
-![A molecular drawing depicts a three strand DNA model with bases projecting outward](assets/lect18b-common_lecture-dna_structure_story/image_011.png)
+*Proposed:* three strands, with bases projecting outward.
 
 @right
 
-- Linus Pauling&#8217;s incorrect model of the DNA fiber
-- Showing DNA consists of three strands with the bases on the outside.
+*Evidence-supported:* two strands, with sugar-phosphate backbones outside and bases paired within.
+
+@citation
+
+Pauling and Corey (1953), *PNAS* 39:84-97; https://doi.org/10.1073/pnas.39.2.84.
 
 === layout: one-panel
 
@@ -321,18 +387,29 @@ Ask students to compare the width of like-with-like pairs with the X-ray constra
 
 @left
 
-![Four molecular diagrams show pairs of matching bases positioned beside each other](assets/lect18b-common_lecture-dna_structure_story/image_012.png)
+![Adenine-thymine and guanine-cytosine pairs each combine one purine with one pyrimidine and show two versus three dotted hydrogen bonds](assets/lect18b-common_lecture-dna_structure_story/strand18-s27-pair-width.svg)
 
 @right
 
-![A DNA double helix drawing shows paired bases between two curving outer strands](assets/lect18b-common_lecture-dna_structure_story/image_013.jpg)
+![Paired bases fit between two antiparallel sugar-phosphate backbones at a consistent width](assets/lect18b-common_lecture-dna_structure_story/dna18-slide31-pair-width-check.drawn.svg)
+
+@citation
+
+Watson and Crick (1953).
 
 === layout: one-panel
 
+# Rare Tautomers Change Pairing Sites
 
 @body
 
-![Structural formulas compare the predominant and alternate tautomer forms of guanine and thymine](assets/lect18b-common_lecture-dna_structure_story/image_014.png)
+![Keto and enol tautomers of guanine and thymine show changes in hydrogen-bond donor and acceptor sites](assets/lect18b-common_lecture-dna_structure_story/dna18-slide24-tautomer-comparison.drawn.svg)
+
+Watson-Crick pairing uses the predominant keto forms.
+
+@citation
+
+Watson and Crick (1953); Donohue (1956).
 
 === layout: two-panels
 
@@ -350,24 +427,31 @@ Full quotation, exactly as shown in the source slide: &#8220;Let&#8217;s face it
 
 @right
 
-![A historical photograph shows a seated researcher beside a ball and stick molecular model](assets/lect18b-common_lecture-dna_structure_story/image_015.png)
+The chemical model mattered: canonical base pairs use the keto forms of the bases. Donohue urged Watson to use these forms when testing pairings.
+
+@citation
+
+Watson and Crick (1953).
 
 === layout: two-panels
 
+# Standard Pairs Fit a Consistent Width
 
 @left
 
-![Four molecular diagrams show pairs of matching bases positioned beside each other](assets/lect18b-common_lecture-dna_structure_story/image_012.png)
+![Adenine-thymine and guanine-cytosine pairs show two versus three dotted hydrogen-bond contacts](assets/lect18b-common_lecture-dna_structure_story/strand18-s30-hydrogen-bonds.svg)
 
 @right
 
-![A DNA double helix drawing shows paired bases between two curving outer strands](assets/lect18b-common_lecture-dna_structure_story/image_013.jpg)
+![Paired bases fit between two antiparallel sugar-phosphate backbones at a consistent width](assets/lect18b-common_lecture-dna_structure_story/dna18-slide31-pair-width-check.drawn.svg)
 
 === layout: two-panels
 
+# Like-with-Like Pairings Miss the Width Constraint
+
 @left
 
-![Colored base shapes compare wide, narrow, and consistent pair widths between vertical guide lines](assets/lect18b-common_lecture-dna_structure_story/image_016.jpg)
+![Purine-purine pairs are too wide, pyrimidine-pyrimidine pairs too narrow, and mixed pairs fit a consistent width](assets/lect18b-common_lecture-dna_structure_story/dna18-slide27-width-classes.drawn.svg)
 
 @right
 
@@ -384,12 +468,18 @@ Full quotation, exactly as shown in the source slide: &#8220;Let&#8217;s face it
 
 @left
 
-![A printed passage about DNA model building appears on a photographed page of text](assets/lect18b-common_lecture-dna_structure_story/image_017.jpg)
+- X-ray reflection spacings constrained the model's dimensions.
+- A purine paired with a pyrimidine keeps the pair width consistent with the diffraction evidence.
+- Compare this constraint with the rejected same-size pairings on the preceding slide.
 
 @right
 
 - [https\://archive.org/details/politicsofwomens00hubb/page/60/mode/2up](https://archive.org/details/politicsofwomens00hubb/page/60/mode/2up)
 - The X-ray reflection spacings constrained the model: one purine plus one pyrimidine keeps each pair a consistent width.
+
+@citation
+
+Hubbard (1989); Watson and Crick (1953).
 
 === layout: one-panel
 
@@ -411,7 +501,7 @@ Point to the matching figure on the next slide to check how the specific partner
 
 @left
 
-![Two molecular base pairs show dotted hydrogen bonds, with two bonds above and three below](assets/lect18b-common_lecture-dna_structure_story/image_018.jpg)
+![Adenine-thymine has two hydrogen-bond contacts and guanine-cytosine has three](assets/lect18b-common_lecture-dna_structure_story/dna18-slide30-watson-crick-pairs.drawn.svg)
 
 @right
 
@@ -422,21 +512,22 @@ Point to the matching figure on the next slide to check how the specific partner
 
 @speaker-notes
 
-Before showing the right-side labels, ask students to count the dotted bonds and identify the bases in each pair.
+For the handout, cover the right-side labels first. Ask students to count the dotted bonds and identify each pair; then uncover the labels and compare the counts.
 
 === layout: one-panel
 
 
 @body
 
-![Structural formulas show adenine paired with thymine and guanine paired with cytosine](assets/lect18b-common_lecture-dna_structure_story/image_019.jpg)
+![Adenine pairs with thymine and guanine pairs with cytosine using standard donor and acceptor sites](assets/lect18b-common_lecture-dna_structure_story/dna18-slide30-watson-crick-pairs.drawn.svg)
 
 === layout: one-panel
 
+# *Antiparallel DNA strands*
 
 @body
 
-![A simplified DNA diagram shows three paired bases between two sugar phosphate backbones](assets/lect18b-common_lecture-dna_structure_story/image_020.jpg)
+![A three-pair antiparallel DNA duplex shows complementary A:T and G:C pairs and two versus three dotted contacts](assets/lect18b-common_lecture-dna_structure_story/strand18-s36-antiparallel.svg)
 
 === layout: two-panels
 
@@ -444,7 +535,7 @@ Before showing the right-side labels, ask students to count the dotted bonds and
 
 @left
 
-![A DNA helix and enlarged chemical diagrams show paired bases and their hydrogen bond geometry](assets/lect18b-common_lecture-dna_structure_story/image_021.jpg)
+![Antiparallel DNA strands show complementary A:T and G:C pairs with two and three dotted hydrogen-bond contacts](assets/lect18b-common_lecture-dna_structure_story/strand18-s37-complementary-sequence.svg)
 
 @right
 
@@ -530,26 +621,42 @@ The DNA strands run in opposite directions. Which sequence, written 5&prime; to 
 
 === layout: one-panel
 
+# Watson and Crick's 1953 model
+
 @speaker-notes
 
 How was the structure of DNA determined?
 
 @body
 
-![Two researchers stand beside a large physical model of the DNA double helix](assets/lect18b-common_lecture-dna_structure_story/image_022.jpg)
+- The model places paired bases between two sugar-phosphate backbones.
+- It connects chemical pairing with dimensions constrained by X-ray diffraction.
+- Read the model as a proposal that had to fit independent evidence.
+- The helix drawing is schematic; its spacing and dimensions are not measured.
+
+![Original double-helix schematic showing how composition, chemistry, and X-ray dimensions constrain a model](assets/lect18b-common_lecture-dna_structure_story/strand18-s44-b-dna-model.svg)
+
+@citation
+
+Watson and Crick (1953).
 
 === layout: two-panels
 
-# *Museum of Science and Industry (MSI)*
+# *A canonical B-DNA model*
 
 @left
 
-- In 2004, Watson donated his double-helix DNA model to the Museum of Science and Industry
-  - Watson often visited the facility while growing up in Chicago
+- In 2004, Watson donated a double-helix model to Chicago's Museum of Science and Industry, which he visited growing up.
+- This rotation shows a separate 12-bp B-DNA structure, PDB 1BNA, not the museum model or the 1953 model.
+- Trace one strand; locate the wide and narrow grooves.
 
 @right
 
-![Rotating DNA model at the Museum of Science and Industry](assets/lect18b-common_lecture-dna_structure_story/msi_dna_model.gif)
+![Goodsell atom rendering of the two strands of the B-DNA dodecamer in PDB entry 1BNA, rotating to show its grooves](assets/lect18b-common_lecture-dna_structure_story/dna18-1bna-atoms.animated.gif)
+
+@citation
+
+RCSB PDB 1BNA (CC0); Drew et al. (1981).
 
 === layout: one-panel
 
@@ -579,14 +686,29 @@ How was the structure of DNA determined?
 
 @body
 
-![Four captioned historical portraits accompany the Nobel Prize topic](assets/lect18b-common_lecture-dna_structure_story/image_023.png)
+| Researcher | Record |
+| --- | --- |
+| Rosalind Franklin | Published X-ray findings with Gosling (1953); died 1958 |
+| James Watson | 1962 Nobel: nucleic-acid structure |
+| Francis Crick | 1962 Nobel: nucleic-acid structure |
+| Maurice Wilkins | 1962 Nobel: nucleic-acid structure |
+
+Franklin was not a 1962 laureate. Keep her published contribution visible without implying otherwise.
+
+@citation
+
+Franklin and Gosling (1953); Nobel Prize (1962).
 
 === layout: one-panel
 
 
 @body
 
-![A Nobel Prize record for 1962 displays a list of laureates and three portrait photographs](assets/lect18b-common_lecture-dna_structure_story/image_024.png)
+The 1962 Nobel Prize in Physiology or Medicine was awarded to Francis Crick, James Watson, and Maurice Wilkins for discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material.
+
+@citation
+
+Nobel Prize, Physiology or Medicine (1962).
 
 === layout: one-panel
 
@@ -611,55 +733,81 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 === layout: section
 
-# Revisitation of the Franklin&#8217;s Notebooks
+# *Franklin's records and published evidence*
 
 === layout: one-panel
 
-# *Revisit of the Franklin&#8217;s Notebooks*
+# *What the records show*
 
 @body
 
-- Franklin's notebook records show she recognized:
-  - B-form DNA likely had two strands;
-  - Chargaff's ratios;
-  - most DNA bases were in the keto form; and
-  - A-form backbones were antiparallel.
+- By early 1953, Franklin's notes treated A-form DNA as likely helical and two-stranded.
+- Her research addressed DNA base composition and chemical forms.
+- The surviving record does not show that she had identified opposite strand directions.
+- Separate dated evidence from later interpretations of the discovery story.
 
-=== layout: one-panel
+@citation
 
-# *B form of DNA was a two-chained helix*
-
-@body
-
-![A handwritten archival note sketches alternatives for the number of DNA chains](assets/lect18b-common_lecture-dna_structure_story/image_025.png)
-
-=== layout: one-panel
-
-# *Franklin aware of the Chargaff ratios*
-
-@body
-
-![A handwritten archival note lists relative amounts for the four DNA bases](assets/lect18b-common_lecture-dna_structure_story/image_026.png)
+Nature (2023); Franklin and Gosling (1953).
 
 === layout: two-panels
 
-# *DNA nucleotides were in the keto configuration*
+# *B-form DNA: diffraction evidence*
 
 @left
 
-![A hand drawn nucleotide structure spans a piece of squared archival notebook paper](assets/lect18b-common_lecture-dna_structure_story/image_027.png)
+What does Photo 51's X-shaped pattern tell us about DNA's shape? What can it not show?
 
 @right
 
-- circles indicate the hydrogen positions that distinguish the keto from the enol form
+![Photo 51, X-ray diffraction exposure of B-form DNA made by Rosalind Franklin and Raymond Gosling in May 1952](assets/lect18b-common_lecture-dna_structure_story/wellcome-photo-51.jpg)
 
+@citation
+
+Photo 51: Franklin & Gosling; King's College London Archives / Wellcome; CC BY-NC 4.0. Franklin and Gosling (1953); Nature (2023).
 === layout: one-panel
 
-# *backbone chains of A-form DNA are antiparallel*
+# *Chargaff's ratios in published data*
 
 @body
 
-![A narrow archival notebook fragment contains a handwritten structural note](assets/lect18b-common_lecture-dna_structure_story/image_028.png)
+- *1950-1951:* Chargaff and colleagues report that DNA base composition varies among biological sources.
+- Within measured double-stranded samples, adenine is close to thymine and guanine is close to cytosine.
+- These relationships do not mean that all four bases occur in equal proportions.
+
+@citation
+
+Chargaff et al. (1950, 1951).
+
+=== layout: two-panels
+
+# *Keto forms and base pairing*
+
+@left
+
+- Standard A-T and G-C pairing in the 1953 model is consistent with keto forms.
+- With a partner, compare the donor and acceptor sites in the two pairs. Which sites match?
+
+@right
+
+![Adenine pairs with thymine and guanine pairs with cytosine using standard donor and acceptor sites](assets/lect18b-common_lecture-dna_structure_story/dna18-slide30-watson-crick-pairs.drawn.svg)
+
+@citation
+
+Watson and Crick (1953); Donohue (1956).
+=== layout: one-panel
+
+# *Strand direction: what the model established*
+
+@body
+
+- X-ray measurements constrained helix form and dimensions, but they did not by themselves label strand direction.
+- Watson and Crick's 1953 model arranged the two chains in opposite directions.
+- Later accounts should distinguish Franklin's measurements from the model's directional interpretation.
+
+@citation
+
+Watson and Crick (1953); Nature (2023).
 
 === layout: one-panel
 
@@ -667,7 +815,6 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-{table-style=standard}
 | Year | Finding |
 | --- | --- |
 | 1866 | Mendel publishes work on plant hybridization |
@@ -685,7 +832,6 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-{table-style=standard}
 | Year | Finding |
 | --- | --- |
 | 1928 | Griffith shows genes can be transferred |
@@ -700,7 +846,6 @@ Sources: Nature, MRC report history (https://www.nature.com/articles/d41586-023-
 
 @body
 
-{table-style=standard}
 | Year | Finding |
 | --- | --- |
 | 1950 | Chargaff reports DNA base proportions |
@@ -720,13 +865,12 @@ In 1952, Alfred Hershey and Martha Chase showed that phage genetic information i
 
 @body
 
-{table-style=standard}
 | Year | Finding |
 | --- | --- |
 | 1977 | Sanger, Gilbert, and Maxam sequence DNA |
 | 1983 | Mullis invents PCR |
 | 1995 | Researchers publish the first bacterial genome |
-| 2001 | Researchers publish a draft human genome |
+| 2001 | Researchers publish an incomplete human genome sequence |
 | 2003 | Human Genome Project ends with about 92% included |
 | 2022 | Telomere-to-Telomere Consortium publishes a gapless reference |
 
@@ -734,18 +878,26 @@ Sanger and Gilbert received the 1980 Nobel Prize; Mullis received the 1993 prize
 
 === layout: two-panels
 
-# *Archival DNA Timeline: Historical Overview*
+# *Archival DNA Timeline*
 
 @left
 
-![An archival timeline table arranges events in DNA history by date from 1950 through 1962](assets/lect18b-common_lecture-dna_structure_story/image_029.png)
+| Date | Record |
+| --- | --- |
+| 1950-1951 | Chargaff: base-pair regularities |
+| 2-6 May 1952 | Franklin and Gosling: Photo 51 |
+| 25 April 1953 | Three DNA papers appear in *Nature* |
+| 1958-1962 | Franklin dies; Watson, Crick, Wilkins win Nobel |
 
 @right
 
-- *Claim in the archive:*
-  - `1952 May 02 | Photo 51 is produced`
-- What steps does *produced* combine?
+- The archived timetable labels May 2: "Photo 51 is produced."
+- Which steps does *produced* combine?
 - Whose work is missing?
+
+@citation
+
+King's College London; *Nature* (1953); Nobel Prize (1962).
 
 @speaker-notes
 
@@ -764,18 +916,24 @@ Use the archive's wording as a source-criticism prompt, not as a settled account
 
 @citation
 
-[King's College London](https://www.kcl.ac.uk/the-story-behind-photograph-51); [Nature, MRC report history](https://www.nature.com/articles/d41586-023-01313-5).
+King's College London; *Nature* historical review (2023).
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Evidence and Competing Models, 1953*
 
-@body
+@left
 
-- Wilkins shows Watson Photo 51. The image supports a helical structure but does not, by itself, establish the number of strands.
-- Pauling and Corey propose a three-strand model.
-- Franklin's MRC data help constrain the Watson-Crick model.
-- On April 25, *Nature* publishes the model alongside two X-ray reports.
+| Proposal | Strands | Evidence and limitation |
+| --- | --- | --- |
+| Pauling and Corey | 3 | Competing model |
+| Watson and Crick | 2 | Model constrained by X-ray dimensions and chemical pairing |
+
+@right
+
+- Before publication, Wilkins showed Watson Photo 51 at King's; it supports a helix, not strand number.
+- Franklin's MRC measurements helped constrain model building; Perutz made the report available to Cambridge researchers.
+- On April 25, *Nature* published the model and two X-ray reports.
 
 @citation
 
@@ -786,7 +944,6 @@ Nature 171 (1953). King's College London. NHGRI.
 Keep the chronology cautious: the archive's exact handoff and submission dates are unreliable. After Wilkins showed Watson Photo 51 at King's, Watson saw an image that supports a helical structure. Other evidence was also needed to infer two strands. Pauling and Corey proposed a competing three-strand model. Franklin's measurements in the MRC report helped constrain model building; Max Perutz made the report available to Cambridge researchers. Franklin and Gosling continued the X-ray analysis and prepared their report, and Franklin later moved to Birkbeck. The April 25 issue of *Nature* included three papers: the Watson-Crick model, the Wilkins-Stokes-Wilson X-ray study, and the Franklin-Gosling X-ray report.
 
 Sources: King's College London, Photo 51 (https://www.kcl.ac.uk/the-story-behind-photograph-51); King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-franklin); Nature, MRC report history (https://www.nature.com/articles/d41586-023-01313-5); NHGRI, competing model (https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix); Watson and Crick, Nature 171 (1953), 737-738 (https://www.nature.com/articles/171737a0); Wilkins, Stokes, and Wilson, Nature 171 (1953), 738-740 (https://www.nature.com/articles/171738a0); Franklin and Gosling, Nature 171 (1953), 740-741 (https://www.nature.com/articles/171740a0).
-
 === layout: one-panel
 
 # *Recognition and the Record, 1956-1962*
@@ -810,46 +967,52 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 
 # Additional Resources
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *PBS NOVA (2003)*
 
-@left
+@body
 
-- The Secret of Photo 51 (2003)
-  - [http\://www.pbs.org/wgbh/nova/photo51](http://www.pbs.org/wgbh/nova/photo51)
+- The Secret of Photo 51 (2003), PBS NOVA.
+- Use the program as a popular account, then compare its claims with the 1953 papers and later historical analysis.
+- [PBS NOVA: The Secret of Photo 51](http://www.pbs.org/wgbh/nova/photo51)
 
-@right
+@citation
 
-![Black and white documentary poster titled DNA: Secret of Photo 51, with a portrait and diffraction image](assets/lect18b-common_lecture-dna_structure_story/image_002.png)
+PBS NOVA (2003); *Nature* (1953).
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Dark Lady of DNA (2003)*
 
-@left
+@body
 
-![Book cover pairs a portrait with the title Rosalind Franklin: The Dark Lady of DNA](assets/lect18b-common_lecture-dna_structure_story/image_030.png)
+Brenda Maddox, *Rosalind Franklin: The Dark Lady of DNA* (2002). This biography discusses Franklin's work and later recognition.
 
-@right
+- Franklin and Gosling published their X-ray findings in the same *Nature* issue as the Watson-Crick model.
+- Compare the 1953 reports with Maddox's later account.
+- [Publisher and edition information](https://www.harpercollins.com/products/rosalind-franklin-brenda-maddox)
 
-- &#8220;_Rosalind Franklin\: The Dark Lady of DNA_&#8221; by Brenda Maddox
-- Franklin's X-ray data and photographs were part of the evidence published alongside the Watson-Crick model in 1953. Her contribution later received uneven recognition.
-  - [https\://www.amazon.com/dp/0060985089/](https://www.amazon.com/dp/0060985089/?tag=vossvolvox-20)
+@citation
 
-=== layout: two-panels
+HarperCollins; *Nature* (1953).
+
+=== layout: one-panel
 
 # *The Double Helix*
 
-@left
+@body
 
-![Book cover for The Double Helix features a colorful three dimensional DNA model](assets/lect18b-common_lecture-dna_structure_story/image_031.png)
+James D. Watson, *The Double Helix* (1968), is a memoir about the work that led to the proposed DNA structure.
 
-@right
+- A memoir presents one participant's recollection, not a complete record of the research.
+- Franklin and Gosling's X-ray report was published alongside the model in 1953.
+- Read the account beside the primary papers and later historical analysis.
+- [Publisher and edition information](https://www.simonandschuster.com/books/The-Double-Helix/James-D-Watson/9780743216302)
 
-- Watson's 1968 memoir gives a personal account of the race to describe DNA's structure and influenced later discussion.
-- Readers later disputed its portrayal of Franklin and the events. Franklin and Gosling had published their X-ray findings in 1953.
-- [https\://www.amazon.com/dp/074321630X/](https://www.amazon.com/dp/074321630X/?tag=voosvolvox-20)
+@citation
+
+Simon & Schuster; *Nature* (1953).
 
 === layout: two-panels
 
@@ -866,7 +1029,11 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 
 @right
 
-![Title card with a molecular DNA model beside the words The Race for the Double Helix](assets/lect18b-common_lecture-dna_structure_story/image_001.png)
+Use the 1974 dramatization as a retelling. Track which scenes compress events or assign motives, then compare those points with the dated records and published papers.
+
+@citation
+
+BBC Horizon, *The Race for the Double Helix* (1974).
 
 === layout: two-panels
 
@@ -874,7 +1041,11 @@ Sources: King's College London, Franklin (https://www.kcl.ac.uk/people/rosalind-
 
 @left
 
-![Drama poster combines a portrait with a molecular model and the words The Race for the Double Helix](assets/lect18b-common_lecture-dna_structure_story/image_032.png)
+![Original comparison diagram: a documented record and a dramatic account can be read side by side](assets/lect18b-common_lecture-dna_structure_story/dna18-dramatization.drawn.svg)
+
+@citation
+
+No film still, actor likeness, or poster art.
 
 @right
 
@@ -919,11 +1090,10 @@ hidden: true
 
 @body
 
-- Due Next Week (Wed, April 17)
+- REPLACEME: Enter the due date before assigning the video.
 - 3 points
 - DNA Structure Evaluation Form
   - [https\://forms.gle/3HsSJPudMn7ufXdNA](https://forms.gle/3HsSJPudMn7ufXdNA)
-- Complete by Next Week.
 
 === layout: one-panel
 

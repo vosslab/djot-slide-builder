@@ -69,14 +69,27 @@ OpenStax, _Biology 2e_, section 2.1.
 - Compounds contain two or more elements in fixed ratios.
 - Their properties can differ from those of their component elements.
 
-=== layout: one-panel
+=== layout: four-panels
 
+@top-left
 
-@body
+![Fresh sodium metal](assets/lect02b-ch02-elements/cc-photo-02b-slide08-sodium.jpg)
 
-![Sodium metal, chlorine gas, and white sodium chloride shown as the product of combining the elements](assets/lect02b-ch02-elements/image_001.jpg)
+@top-right
 
-- From left to right: sodium, chlorine, and sodium chloride.
+![Chlorine gas sealed in a glass sphere](assets/lect02b-ch02-elements/cc-photo-02b-slide08-chlorine.jpg)
+
+@bottom-left
+
+![Sodium chloride crystals](assets/lect02b-ch02-elements/cc-photo-02b-slide08-salt.jpg)
+
+@bottom-right
+
+Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The elements and compound have different properties.
+
+@citation
+
+[Pan w zo&#x0142;tym kapeluszu](https://commons.wikimedia.org/wiki/File:Fresh_sodium_metal.jpg), CC BY-SA 4.0; [W. Oelen](https://commons.wikimedia.org/wiki/File:Chlorine_sphere.jpg), CC BY-SA 3.0; [Stanislav.nevyhosteny](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), CC BY-SA 4.0.
 
 === layout: section
 
@@ -93,7 +106,11 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @right
 
-![Bohr-style diagrams compare hydrogen, oxygen, carbon, and nitrogen atoms by nucleus color and electron-shell arrangement](assets/lect02b-ch02-elements/image_002.png)
+![OpenStax Figure 2.7 compares neutral atoms in selected groups and periods, including hydrogen, carbon, nitrogen, and oxygen](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: section
 
@@ -104,7 +121,17 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @body
 
-![Table lists body-mass percentages for major and trace elements, with oxygen, carbon, hydrogen, and nitrogen totaling 96.3 percent](assets/lect02b-ch02-elements/image_003.jpg)
+{table-style=standard}
+
+| Element | Body mass (%) | Element | Body mass (%) |
+| --- | --- | --- | --- |
+| Oxygen (O) | 65.0 | Carbon (C) | 18.5 |
+| Hydrogen (H) | 9.5 | Nitrogen (N) | 3.3 |
+| Calcium (Ca) | 1.5 | Phosphorus (P) | 1.0 |
+| Potassium (K) | 0.4 | Sulfur (S) | 0.3 |
+| Sodium (Na) | 0.2 | Chlorine (Cl) | 0.2 |
+| Magnesium (Mg) | 0.1 |  |  |
+| Four most abundant | 96.3% total |  |  |
 
 === layout: one-panel
 
@@ -121,7 +148,7 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @body
 
-![Periodic table highlights bulk elements in orange and trace elements in yellow](assets/lect02b-ch02-elements/image_004.jpg)
+![Original periodic-table map highlights the bulk and trace elements used in living matter, with their group and period positions](assets/lect02b-ch02-elements/periodic-life-elements.drawn.svg)
 
 === layout: section
 
@@ -144,7 +171,7 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: section
 
@@ -176,7 +203,15 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-![Newspaper clipping reports James Chadwick's discovery of the neutron in 1932](assets/lect02b-ch02-elements/image_006.png)
+## THE NEW YORK TIMES * SCIENCE * 1932
+
+*DISCOVERS NEUTRON*
+
+*James Chadwick identifies a neutral particle in the atom.*
+
+The discovery helps explain why atomic nuclei have more mass than their protons alone account for.
+
+*An editable, classroom-made newspaper-style reconstruction of the historical event.*
 
 === layout: two-panels
 
@@ -184,7 +219,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Two models of a helium atom](assets/lect02b-ch02-elements/image_007.jpg)
+![Original helium diagrams compare a diffuse electron cloud with a simple electron-shell model; both nuclei contain two protons and two neutrons; Each model: neutral helium, two protons, two neutrons, two electrons.](assets/lect02b-ch02-elements/helium-cloud-shell.drawn.svg)
 
 @right
 
@@ -205,15 +240,32 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-![Equations compare proton, neutron, and electron masses in unified atomic mass units](assets/lect02b-ch02-elements/image_008.png)
+![Original comparison of proton, neutron, and electron relative masses; u = unified atomic mass unit; relative symbol sizes are illustrative](assets/lect02b-ch02-elements/refresh-particle-masses.drawn.svg)
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Atomic Mass*
 
-@body
+@left
 
-![Blue electric Audi e-tron shown as an example of a vehicle powered by a large battery](assets/lect02b-ch02-elements/image_009.png)
+{table-style=standard}
+
+| Particle | Mass (u) |
+| --- | --- |
+| Proton | 1.00727646688(13) |
+| Neutron | 1.00866491560(55) |
+| Electron | 0.00054857990945(24) |
+| Neutral hydrogen atom | 1.0078250 |
+
+1 u is one-twelfth the mass of a neutral carbon-12 atom: 1 u = 1.66053886(28) x 10^-27^ kg.
+
+@right
+
+![Blue Audi e-tron, illustrating the vehicle context for the next battery example](assets/lect02b-ch02-elements/cc-photo-02b-slide22-audi-e-tron.jpg)
+
+@citation
+
+[Johannes Maximilian](https://commons.wikimedia.org/wiki/File:Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg), CC BY-SA 4.0.
 
 === layout: two-over-one-panels
 
@@ -226,7 +278,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @top-right
 
-![Cutaway diagram shows layered cells and connectors inside an electric vehicle battery pack](assets/lect02b-ch02-elements/image_010.png)
+![Original schematic battery pack cutaway distinguishes cell modules, bus bars, and external circuit terminals; Electrons travel through the external circuit; ions move within each cell.](assets/lect02b-ch02-elements/battery-pack-cutaway.drawn.svg)
 
 @bottom
 
@@ -245,14 +297,18 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-![Nuclear models compare hydrogen-1, helium-4, and carbon-12 by proton and neutron counts and approximate radii](assets/lect02b-ch02-elements/image_011.png)
+![Original nucleus-count diagram compares hydrogen-1, helium-4, and carbon-12 by proton and neutron number; Not to scale. Mass number = protons + neutrons.](assets/lect02b-ch02-elements/nucleus-counts.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Hydrogen, deuterium, and tritium models show one proton with zero, one, or two neutrons](assets/lect02b-ch02-elements/image_012.png)
+![OpenStax Figure 2.6 shows one proton and alternative neutron counts for hydrogen isotopes](assets/lect02b-ch02-elements/openstax-figure-2-6.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: one-panel
 
@@ -285,7 +341,7 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @left
 
-![Labeled helium element tile and helium-5 isotope diagram](assets/lect02b-ch02-elements/figure-element-tile.svg)
+![Original helium element tile labels its atomic number, symbol, name, average atomic mass, and a helium-5 nucleus with two protons and three neutrons; Average atomic mass on the tile differs from one isotope's mass number.](assets/lect02b-ch02-elements/element-tile-isotope.drawn.svg)
 
 @right
 
@@ -307,10 +363,14 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @right
 
-![Silicon and carbon in the same periodic-table column](assets/lect02b-ch02-elements/image_015.png)
+![OpenStax Figure 2.7 shows carbon and silicon in the same group](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
 
 => appear
 [Answer\: D]{color=red}
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 === layout: section
 
 # Isotopes
@@ -328,25 +388,30 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @right
 
-![Chart maps stable and radioactive nuclides by proton number and neutron number](assets/lect02b-ch02-elements/image_016.png)
+![Original schematic map of stable and radioactive nuclides by proton and neutron number](assets/lect02b-ch02-elements/refresh-isotope-map.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Ice floats in a glass of water, showing solid water above the liquid](assets/lect02b-ch02-elements/image_017.png)
+![OpenStax Figure 2.14 compares the hydrogen-bond structure of ice with floating ice in liquid water](assets/lect02b-ch02-elements/openstax-figure-2-14.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); figure art: Jane Whitney and Carlos Ponte.
 
 === layout: two-panels
 
 
 @left
 
-![Graph plots neutron number against proton number with isotope points clustered near a rising diagonal](assets/lect02b-ch02-elements/image_018.png)
+![Chart plots neutron number against proton number and marks stable nuclides along a rising band; diagonal guides indicate mass number.](assets/lect02b-ch02-elements/nuclide-stability-guide.drawn.svg)
 
 @right
 
 - The Segre&#768; chart shows stable isotopes as a function of proton number, Z, and neutron number, N.
+- As nuclei get heavier, stable nuclei have a higher neutron-to-proton ratio; diagonal guides show mass number A.
 
 === layout: one-panel
 
@@ -354,7 +419,11 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @body
 
-![Glass of water contains ice cubes](assets/lect02b-ch02-elements/image_019.png)
+![OpenStax Figure 2.14 compares ice structure with ice floating in liquid water](assets/lect02b-ch02-elements/openstax-figure-2-14.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); figure art: Jane Whitney and Carlos Ponte.
 
 === layout: two-panels
 
@@ -362,15 +431,19 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @left
 
-![PET scan shows a bright region against a grayscale image of the torso](assets/lect02b-ch02-elements/image_020.jpg)
+![Whole-body PET/CT scan from a healthy control, Figure 6; Gutschmayer et al. (2025), CC BY 4.0](assets/lect02b-ch02-elements/cc-photo-02b-slide35-pet-healthy.jpg)
 
-![Gadolinium element tile lists atomic number 64, atomic mass 157.25, and electron configuration](assets/lect02b-ch02-elements/image_021.png)
+![Original gadolinium element tile lists atomic number 64, atomic mass 157.25 u, and electron configuration with a xenon core, 4f7 5d1 6s2](assets/lect02b-ch02-elements/gadolinium-tile.drawn.svg)
 
 @right
 
 - Radioactive isotopes are often used as diagnostic tools in medicine
 - Radioactive tracers can be used to track atoms through metabolism
 - They can also be used in combination with sophisticated imaging instruments
+
+@citation
+
+[Gutschmayer et al. (2025), CC BY 4.0](https://www.nature.com/articles/s41597-025-05997-3).
 
 === layout: one-panel
 
@@ -386,7 +459,7 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @body
 
-![Diagram shows a pipette transferring a sample through a series of instruments and into a row of tubes](assets/lect02b-ch02-elements/image_022.jpg)
+![Original lab workflow schematic follows a radiolabeled DNA sample through pipetting, separation, scintillation counting, and count output; The counter reports radiation from labeled material; a count signal is a measurement.](assets/lect02b-ch02-elements/tracer-lab-workflow.drawn.svg)
 
 Prediction: If newly made DNA carries a radioactive label, what could that label tell us about DNA synthesis?
 
@@ -396,7 +469,11 @@ Prediction: If newly made DNA carries a radioactive label, what could that label
 
 @left
 
-![Laboratory worker loads sample tubes into an automated scintillation counter](assets/lect02b-ch02-elements/image_023.jpg)
+![Technician performs quality assurance with a liquid scintillation counter](assets/lect02b-ch02-elements/cc-photo-02b-slide38-scintillation-counter.jpg)
+
+@citation
+
+[Dean Calma / IAEA Imagebank](https://commons.wikimedia.org/wiki/File:Radiation_and_the_International_Atomic_Energy_Agency_(ISEA)_-_liquid_scintillation_counter_(02910242)_(53639618271).jpg), CC BY 2.0.
 
 @right
 
@@ -406,16 +483,17 @@ Prediction: If newly made DNA carries a radioactive label, what could that label
 
 @left
 
-![Count signal remains low, rises to a peak near the middle temperatures, then falls](assets/lect02b-ch02-elements/image_024.jpg)
+![Original illustrative count-signal model, with a low baseline, rise, peak, and fall across 10-50 °C](assets/lect02b-ch02-elements/ctx02b39-count-signal.drawn.svg)
 
 @right
 
 - Horizontal axis: temperature (&#176;C), 10-50. Vertical axis: count signal (counts per minute x 1,000), 0-30.
+- Illustrative classroom model, not measured data.
 - As temperature rises, how does the count signal change?
 
 @speaker-notes
 
-The count signal stays low, rises to a peak, then falls. It is a proxy for newly made DNA, not a direct count of DNA molecules or cells.
+The model signal stays low, rises to a peak near 35&#176;C, then falls. This qualitative classroom curve is not a measured data series. In the radioactive-tracer example, a count signal is a proxy for labeled material associated with newly made DNA; it is not a direct count of DNA molecules or cells.
 
 === layout: section
 
@@ -431,7 +509,7 @@ The count signal stays low, rises to a peak, then falls. It is a proxy for newly
 
 @right
 
-![Shell diagram labels the valence shell, orbitals, and electrons around a nucleus](assets/lect02b-ch02-elements/image_025.jpg)
+![Original carbon shell diagram labeling inner and valence shells; Schematic carbon atom: 2 inner electrons, 4 valence electrons](assets/lect02b-ch02-elements/refresh-valence-shell.drawn.svg)
 
 === layout: two-panels
 
@@ -447,7 +525,7 @@ The count signal stays low, rises to a peak, then falls. It is a proxy for newly
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
@@ -485,9 +563,13 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @right
 
-![Eight carbon structures show diamond, graphite, cage-like forms, and nanotubes](assets/lect02b-ch02-elements/image_027.png)
+![Original eight-panel carbon-allotrope sketch preserves labels a through h and distinguishes diamond networks, graphite layers, fullerene cages, an irregular carbon network, and a nanotube](assets/lect02b-ch02-elements/carbon-allotropes.drawn.svg)
 
-![Carbon atom model shows six protons, six neutrons, and six electrons arranged in shells](assets/lect02b-ch02-elements/image_028.png)
+![OpenStax Figure 2.7 shows the neutral carbon atom and its electron shells](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 === layout: two-panels
 
@@ -495,7 +577,11 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Carbon atom model shows six protons, six neutrons, and six electrons arranged in shells](assets/lect02b-ch02-elements/image_028.png)
+![OpenStax Figure 2.7 shows the neutral carbon atom and its electron shells](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @right
 
@@ -513,7 +599,11 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Nitrogen atom model shows seven protons, seven neutrons, and seven electrons in two shells](assets/lect02b-ch02-elements/image_029.png)
+![OpenStax Figure 2.7 shows the neutral nitrogen atom and its electron shells](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @right
 
@@ -528,7 +618,11 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Oxygen atom model shows eight protons, eight neutrons, and eight electrons in two shells](assets/lect02b-ch02-elements/image_030.png)
+![OpenStax Figure 2.7 shows the neutral oxygen atom and its electron shells](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @right
 
@@ -553,11 +647,15 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @top-right
 
-![Hydrogen atom model shows one proton and one electron](assets/lect02b-ch02-elements/image_031.png)
+![OpenStax Figure 2.7 shows the neutral hydrogen atom and its electron shell](assets/lect02b-ch02-elements/openstax-figure-2-7.png)
 
 @bottom-right
 
-![Glass of water contains ice cubes](assets/lect02b-ch02-elements/image_019.png)
+![OpenStax Figure 2.14 compares ice structure with ice floating in liquid water](assets/lect02b-ch02-elements/openstax-figure-2-14.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); figure art: Jane Whitney and Carlos Ponte.
 
 === layout: section
 
@@ -582,8 +680,9 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @right
 
-{column-widths=1,1}
+{table-style=standard}
 | Bond type | Energy (kcal/mol) |
+| --- | --- |
 | Covalent | 400 |
 | Ionic | 100 |
 | Hydrogen | 12-16 |
@@ -599,7 +698,11 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Oxygen and two hydrogen atoms combine in a diagram to form a water molecule](assets/lect02b-ch02-elements/image_032.jpg)
+![OpenStax Figure 2.9 shows hydrogen and oxygen atoms forming a water molecule](assets/lect02b-ch02-elements/openstax-figure-2-9.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @right
 
@@ -620,7 +723,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Two labeled hydrogen atoms with positive protons and diffuse electron clouds](assets/lect02b-ch02-elements/figure-hydrogen-atoms.svg)
+![Two labeled hydrogen atoms with positive protons and diffuse electron clouds; Each atom has one positive proton and one negative electron; total charge is zero.](assets/lect02b-ch02-elements/hydrogen-atoms-separate.drawn.svg)
 
 @right
 
@@ -633,7 +736,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Hydrogen atoms and the overlap of their electron clouds](assets/lect02b-ch02-elements/figure-hydrogen-sharing.svg)
+![Hydrogen atoms and the overlap of their electron clouds; Each atom contributes one electron to the shared pair.](assets/lect02b-ch02-elements/hydrogen-cloud-sharing.drawn.svg)
 
 @right
 
@@ -646,7 +749,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Two hydrogen atoms forming one molecule with a shared electron cloud](assets/lect02b-ch02-elements/figure-hydrogen-molecule.svg)
+![Two hydrogen atoms forming one molecule with a shared electron cloud; One covalent bond: 2 H atoms share 1 pair of electrons -> H&#x2082;.](assets/lect02b-ch02-elements/hydrogen-molecule.drawn.svg)
 
 @right
 
@@ -667,7 +770,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @right
 
-![Lewis dot diagrams show carbon atoms sharing one, two, or three pairs of electrons](assets/lect02b-ch02-elements/image_036.png)
+![Original Lewis diagrams show two carbon atoms sharing one, two, or three electron pairs in single, double, and triple bonds](assets/lect02b-ch02-elements/carbon-bond-order.drawn.svg)
 
 === layout: two-panels
 
@@ -675,7 +778,11 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Dot diagrams show hydrogen atoms forming H2 and oxygen atoms forming O2 with shared electron pairs](assets/lect02b-ch02-elements/image_037.jpg)
+![OpenStax Figure 2.10 shows oxygen atoms forming O2 with two shared electron pairs](assets/lect02b-ch02-elements/openstax-figure-2-10.png)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0).
 
 @right
 
@@ -704,7 +811,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @right
 
-![Electronegativity table ranks fluorine highest and francium lowest among the listed elements](assets/lect02b-ch02-elements/image_038.png)
+![Original schematic shows electronegativity increasing toward fluorine; Trend illustration; not a complete periodic table or scale](assets/lect02b-ch02-elements/refresh-electronegativity.drawn.svg)
 
 === layout: section
 
@@ -716,7 +823,7 @@ OpenStax, Biology 2e, Figure 2.7.
 
 @left
 
-![Two diagrams contrast an evenly shaded H-H pair with a shaded H-Cl pair](assets/lect02b-ch02-elements/image_039.png)
+![Original comparison of equal electron sharing in H-H and unequal sharing in H-Cl](assets/lect02b-ch02-elements/refresh-polar-covalent.drawn.svg)
 
 @right
 
@@ -743,9 +850,9 @@ OpenStax, Biology 2e, Figure 2.7.
 
 => appear
 
-![Three atom-shell drawings place carbon between oxygen atoms, with electron dots between neighboring atoms](assets/lect02b-ch02-elements/image_040.png)
+![Original answer diagram compares nonpolar chlorine, polar hydrogen chloride, ionic sodium chloride, and polar bonds in linear carbon dioxide](assets/lect02b-ch02-elements/bond-classification-answer.drawn.svg)
 
-![Three particle diagrams show Cl-Cl, H-Cl, and Na-Cl with electron dots and charge markers](assets/lect02b-ch02-elements/image_041.png)
+
 
 @speaker-notes
 
@@ -755,7 +862,7 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 @image
 
-![Four rows compare hydrogen, oxygen, water, and methane as formulas, electron distributions, Lewis and structural formulas, and space-filling models](assets/lect02b-ch02-elements/molecular-representations.svg)
+![Four rows compare hydrogen, oxygen, water, and methane as formulas, electron distributions, Lewis and structural formulas, and space-filling models; Space-filling sizes are schematic; models emphasize different features of the same atoms and bonds.](assets/lect02b-ch02-elements/molecular-representations.drawn.svg)
 
 @caption
 
@@ -786,7 +893,7 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![Sodium's outer electron moving toward a chlorine atom](assets/lect02b-ch02-elements/image_043.jpg)
+![Original neutral sodium and chlorine atom schematic shows sodium's outer electron moving toward chlorine; Schematic atom model; shells and electron paths are not to scale.](assets/lect02b-ch02-elements/refresh-ionic-before.drawn.svg)
 
 @right
 
@@ -800,7 +907,7 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![Electron transfer and ion formation for sodium and chlorine](assets/lect02b-ch02-elements/image_044.jpg)
+![Original sodium and chlorine particle model showing electron transfer and ion formation](assets/lect02b-ch02-elements/refresh-ionic-transfer.drawn.svg)
 
 @right
 
@@ -814,7 +921,11 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![Sodium chloride shown as ions in a crystal and as table salt](assets/lect02b-ch02-elements/image_045.jpg)
+![Microscopic sodium chloride crystals](assets/lect02b-ch02-elements/cc-photo-02b-slide71-nacl-crystals.jpg)
+
+@citation
+
+[Alessandro e Damiano](https://commons.wikimedia.org/wiki/File:Crystals_of_NaCl.jpg), CC BY 4.0.
 
 @right
 
@@ -839,7 +950,13 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![Sodium chloride crystal and repeating ion lattice](assets/lect02b-ch02-elements/image_046.jpg)
+![Sodium chloride crystal photograph](assets/lect02b-ch02-elements/cc-photo-02b-slide73-salt-crystal.jpg)
+
+![Original repeating sodium-chloride ion lattice model; alternating Na&#x207A; and Cl&#x207B; sites form a three-dimensional crystal, not separate NaCl molecules; The repeating crystal is an extended ionic lattice, not separate NaCl molecules.](assets/lect02b-ch02-elements/nacl-lattice.drawn.svg)
+
+@citation
+
+[Stanislav.nevyhosteny](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), CC BY-SA 4.0.
 
 @right
 
@@ -865,7 +982,11 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![Water molecule diagrams show dotted attractions between one molecule's hydrogen and another's oxygen](assets/lect02b-ch02-elements/image_047.png)
+![OpenStax Figure 2.13 shows partial charges and hydrogen bonds between water molecules](assets/lect02b-ch02-elements/openstax-figure-2-13.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); figure art: Rao et al., Texas A&M.
 
 @right
 
@@ -879,7 +1000,7 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @left
 
-![A dotted hydrogen bond between water and ammonia](assets/lect02b-ch02-elements/image_048.jpg)
+![Original water-ammonia schematic showing a hydrogen bond between molecules; Dashed attraction: water H toward ammonia N](assets/lect02b-ch02-elements/refresh-hydrogen-bond.drawn.svg)
 
 @right
 
@@ -893,7 +1014,7 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @body
 
-![Rows show dotted attractions between hydrogen-bearing groups and nitrogen or oxygen atoms](assets/lect02b-ch02-elements/image_049.jpg)
+![Original schematic examples of hydrogen-bond donors and acceptors](assets/lect02b-ch02-elements/refresh-hydrogen-bond-patterns.drawn.svg)
 
 === layout: section
 
@@ -914,7 +1035,11 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @body
 
-![Gecko toe pads press against a textured glass-like surface in a close-up photograph](assets/lect02b-ch02-elements/image_050.jpg)
+![Gecko foot and adhesive toe pads](assets/lect02b-ch02-elements/cc-photo-02b-slide81-gecko-footpads.jpg)
+
+@citation
+
+[Montrealais](https://commons.wikimedia.org/wiki/File:Gecko_footpads.jpg), CC BY 3.0.
 
 === layout: two-panels
 
@@ -928,14 +1053,22 @@ Read across the first two rows. Hydrogen shares one electron pair, shown as one 
 
 @right
 
-![Gecko clings upside down from a narrow bar against a bright green background](assets/lect02b-ch02-elements/image_051.jpg)
+![Gecko clings to a screened window, viewed from below](assets/lect02b-ch02-elements/cc-photo-02b-slide82-gecko-window.jpg)
+
+@citation
+
+[Steve Evans](https://commons.wikimedia.org/wiki/File:Gecko_on_My_Window_1_%2817729541%29.jpg), CC BY 2.0.
 
 === layout: one-panel
 
 
 @body
 
-![Close-up shows gecko toes spread across a textured surface](assets/lect02b-ch02-elements/image_052.jpg)
+![Close-up of gecko toe pads on glass](assets/lect02b-ch02-elements/cc-photo-02b-slide83-gecko-toes.jpg)
+
+@citation
+
+[Bjørn Christian Tørrissen](https://commons.wikimedia.org/wiki/File:Gecko_foot_on_glass.JPG), CC BY-SA 3.0.
 
 === layout: one-panel
 
@@ -990,7 +1123,7 @@ Have students record answers (90 s), compare (60 s), then revise and mark one ch
 
 @image
 
-![Water and methane compared using space-filling, ball-and-stick, and hybrid-orbital models](assets/lect02b-ch02-elements/water-methane-models.svg)
+![Water and methane compared using space-filling, ball-and-stick, and hybrid-orbital models; Methane: four tetrahedral C-H bonds (about 109.5°). Water is bent; oxygen has two bonding and two nonbonding electron pairs.](assets/lect02b-ch02-elements/water-methane-models.drawn.svg)
 
 @caption
 
@@ -1004,15 +1137,15 @@ Compare each molecule across the three columns. The space-filling models emphasi
 
 @image
 
-![Natural endorphin and morphine structures, with boxed regions and both molecules shown binding to endorphin receptors in a brain-cell membrane](assets/lect02b-ch02-elements/endorphin-morphine-receptor.svg)
+![Conceptual endorphin-peptide and morphine comparison with highlighted features and two schematic opioid receptors in a membrane; Conceptual fit analogy. The highlighted regions share a key binding feature; complete structures differ.](assets/lect02b-ch02-elements/endorphin-morphine-receptor.drawn.svg)
 
 @caption
 
-What do the boxed regions help explain about different molecules fitting the same receptor?
+Morphine structure redrawn from PubChem CID 5288826; the endorphin and receptor drawings are schematic. What do the highlighted regions help explain about different molecules fitting the same receptor?
 
 @speaker-notes
 
-The upper comparison shows that natural endorphin and morphine have different overall structures and atom compositions. The key maps carbon to black, hydrogen to white, nitrogen to blue, sulfur to yellow, and oxygen to red. The boxes highlight regions with a similar shape, which can help explain how both molecules fit the same endorphin receptor. In the lower panel, each molecule is shown at an endorphin receptor in a brain-cell membrane. The molecules are not identical; the figure connects a shared shape feature with receptor fit.
+The upper left is a schematic endorphin peptide, not an exact residue-level structure; the morphine structure is drawn from PubChem CID 5288826. The red outlines mark a conceptual shared feature, not a claim that the full molecules have similar structures. The lower diagrams place each ligand in a schematic opioid-receptor pocket in a membrane. They illustrate shape complementarity, not measured docking poses or proof of equal binding.
 
 === layout: two-panels
 
@@ -1020,7 +1153,7 @@ The upper comparison shows that natural endorphin and morphine have different ov
 
 @left
 
-![Chemical structures of morphine and fentanyl with arrows marking nitrogen atoms](assets/lect02b-ch02-elements/image_055.png)
+![Original RDKit structure drawing of morphine and fentanyl marks each molecule's nitrogen atom](assets/lect02b-ch02-elements/morphine-fentanyl.drawn.svg)
 
 @right
 

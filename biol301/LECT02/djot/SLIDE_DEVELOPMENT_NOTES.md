@@ -15,6 +15,18 @@ The dated announcements deck remains a course and schedule deck, not chapter ins
 
 ## [lect02b-ch02-elements.djot](lect02b-ch02-elements.djot)
 
+### Active figure credits and course artwork
+
+OpenStax *Biology 2e* Figures 2.6, 2.7, 2.9, 2.10, and 2.13-2.14 used in the elements deck are CC BY-NC-SA 4.0; the NonCommercial term applies. Figure art is credited on-slide. The new course diagrams (electron and isotope models, atom/bond comparisons, periodic-table and element maps, battery cutaway, and balanced water reaction) are original teaching drawings. Their scientific concepts follow OpenStax and the local 2024 lecture, but neither source is an image credit for those drawings.
+
+| Slide | External image and source | License and change |
+| --- | --- | --- |
+| 8 | [Fresh sodium metal](https://commons.wikimedia.org/wiki/File:Fresh_sodium_metal.jpg), Pan w zo&#x0142;tym kapeluszu; [chlorine sphere](https://commons.wikimedia.org/wiki/File:Chlorine_sphere.jpg), W. Oelen; [sodium chloride crystals](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), Stanislav.nevyhosteny | CC BY-SA 4.0; CC BY-SA 3.0; CC BY-SA 4.0. Separate material/product photographs; labels identify left-to-right roles. |
+| 22 | [Audi e-tron 55 quattro IAA 2019 JM 0496](https://commons.wikimedia.org/wiki/File:Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg), Johannes Maximilian | CC BY-SA 4.0. Vehicle-context photo; battery cutaway on the following slide is original course art. |
+| 35, 38 | Gutschmayer et al., [healthy-control PET/CT, Figure 6](https://www.nature.com/articles/s41597-025-05997-3); Dean Calma / IAEA Imagebank, [liquid scintillation counter](https://commons.wikimedia.org/wiki/File:Radiation_and_the_International_Atomic_Energy_Agency_(ISEA)_-_liquid_scintillation_counter_(02910242)_(53639618271).jpg) | CC BY 4.0; CC BY 2.0. Research scan and instrument QA photo. |
+| 71, 73 | [Crystals of NaCl](https://commons.wikimedia.org/wiki/File:Crystals_of_NaCl.jpg), Alessandro e Damiano; [sodium chloride crystals](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), Stanislav.nevyhosteny | CC BY 4.0; CC BY-SA 4.0. Photos show crystals, not a lattice; the separate lattice is an original course diagram. |
+| 81-83 | [Gecko footpads](https://commons.wikimedia.org/wiki/File:Gecko_footpads.jpg), Montrealais; [Gecko on My Window 1](https://commons.wikimedia.org/wiki/File:Gecko_on_My_Window_1_%2817729541%29.jpg), Steve Evans; [Gecko foot on glass](https://commons.wikimedia.org/wiki/File:Gecko_foot_on_glass.JPG), Bjørn Christian Tørrissen | CC BY 3.0; CC BY 2.0; CC BY-SA 3.0. Footpad, clinging, and toe-pad close-up photos. |
+
 Coverage follows OpenStax 2.1, "Atoms, Isotopes, Ions, and Molecules: The Building Blocks":
 elements and compounds, atomic and subatomic structure, isotopes and tracers, electron shells,
 major elements, bonding, molecular shape, and reactions. The final roadmap previews 2.1-2.3.
@@ -26,38 +38,12 @@ adapted BPQ match is `problems/matching_sets/biochemistry/bond_types.yml`. It di
 intramolecular O-H covalent bond, C-C covalent bond, Na+/Cl- ionic attraction, and an intermolecular
 O-H...O hydrogen bond.
 
-The local source is the 2024 BIOL 301 presentation `lect02b-ch02-elements.pdf`. Pages 26-27
-support the rebuilt electron-shell chart and helium tile. Page 37 restores the complete
-"Technique 3" tracer instruction. Page 41 supports the valence-shell legend. Pages 55-57 support
-recovered hydrogen-atom, electron-sharing, and hydrogen-molecule components. Pages 68-70 and 76
-support the sodium/chlorine transfer, salt lattice, and water/ammonia bond distinction. Pages
-85-87 support restored labels for water/methane models, endorphin/receptor, and morphine/fentanyl.
-New single-component SVGs embed 300 dpi crops of the labeled comparisons from source pages 65, 85, and 86:
-molecular representations (bounds 128,10,557,467), water/methane models (43,18,705,431),
-and endorphin/morphine receptor fit (152,11,488,471), in source-page points. The crops preserve
-the visible formulas, diagrams, legends, leaders, boxes, and receptor panel while removing slide
-gradient outside the figures; the three source pages show no separate visible figure credit.
-Page 8's retained sodium/chlorine/salt images now have explicit left-to-right labels; page 60's
-H-H and O=O examples now explain single versus double bonds and pair each with H2 or O2. Page
-93's detached labels are now a balanced reaction (2 H2 + O2 -> 2 H2O), with reactants,
-products, H/O atom counts, and a tracking prompt. The new original `water-count.drawn.svg` draws two
-H-H molecules and one O=O molecule becoming two bent H2O molecules, with one forward reaction
-arrow and every atom labeled. It replaces the old artwork's detached second arrow and unlabeled
-atoms. The unchanged legacy `image_056.jpg` remains in the assets directory; it bears the source
-credit `© 2011 Pearson Education, Inc.` and is not used by this slide. The new drawing is original
-artwork and has no borrowed publisher figure components. The recovered figure components are labeled by content in Djot. Obsolete Campbell identifiers
-2.9-1 through 2.9-3 were removed from the hydrogen artwork. Retained course-PDF figures have no
-separate visible credit on the cited source pages. At p16, OpenStax Figure 2.2 replaced the
-generic `image_005.png` with a labeled helium-atom schematic. The former image remains in the
-assets folder. The replacement image data comes from
-`biol301/old/OpenStax/biology-2e/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks.docx`,
-member `word/media/rId27.so`. The source is OpenStax Biology 2e, section 2.1:
-https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks.
-The schematic represents two protons and two neutrons in the nucleus and two electrons in an
-orbital, not literal particle paths. The printed credit reads "OpenStax, Biology 2e (CC
-BY-NC-SA 4.0). Access for free at openstax.org." It does not print the figure number. Slide
-18's proton and electron text colors were removed because they reversed the figure's red
-protons and blue electrons; the words and bold emphasis remain.
+The local 2024 BIOL 301 presentation `lect02b-ch02-elements.pdf` provides teaching-sequence
+context for the electron-shell and valence material (pages 26-27 and 41), tracer instruction
+(page 37), hydrogen bonding (pages 55-57), ionic transfer and lattice examples (pages 68-70 and
+76), molecular representations and receptor examples (pages 65 and 85-87), and the water reaction
+(page 93). These page references document concept history; they do not establish the source or
+rights of artwork currently placed in the Djot deck.
 
 Slides 27 and 42 now use wide, full-size electron-shell visuals. Slide 27's original
 `electron-shells-first-18.drawn.svg` names H through Ar, shows neutral-atom electrons as high-contrast
@@ -73,9 +59,7 @@ The preserved oxygen/sulfur statement is separate from the illustrated atoms: ne
 shown; both have six valence electrons. The right-hand bullets distinguish group columns, period
 rows, occupied shell count, and helium's full two-electron first shell. Slide 27's speaker notes
 state that carbon and silicon both have four outer electrons, in the second and third shells,
-respectively. Earlier assets `image_013.jpg`
-and `image_026.jpg` remain in the folder as source history.
-
+respectively.
 The [DOE battery overview](https://www.energy.gov/science/doe-explainsbatteries) supports electron
 flow in the external circuit and ion movement inside a battery. The iron item uses the NIH Office
 of Dietary Supplements'
@@ -83,8 +67,11 @@ of Dietary Supplements'
 for heme/nonheme terminology. The iron choices classify sources and do not make treatment
 recommendations. Existing questions and reveals remain in sequence.
 
-Slides 37-39 retain the tracer diagram, scintillation-counter image, and temperature-response plot in that order from the 2024 BIOL 301 presentation (pp. 36-38); the plot's horizontal temperature and vertical count-signal axes are named in slide text, and the count signal is framed as a proxy for labeled material associated with newly made DNA, not a direct count of DNA molecules or cells.
+Pages 36-38 of the 2024 BIOL 301 presentation support the tracer sequence. Slide 37 uses the original workflow schematic `assets/lect02b-ch02-elements/tracer-lab-workflow.drawn.svg`; slide 38 uses the Dean Calma / IAEA Imagebank instrument photo under CC BY 2.0; and slide 39 uses `assets/lect02b-ch02-elements/ctx02b39-count-signal.drawn.svg`. The latter is an original illustrative model, not measured data. Its signal is a proxy for labeled material associated with newly made DNA, not a direct count of DNA molecules or cells.
 
+### Active figure credits and course artwork
+
+The current water deck uses OpenStax Figures 2.13-2.18 under CC BY-NC-SA 4.0, with the NonCommercial term applying and source figures credited on-slide. The exact creators named by figure captions are retained where supplied. Bhella's cryo-EM images (slide 43) are from Figure 1b and 1e, [*Biophysical Reviews* 11:515-519 (2019)](https://doi.org/10.1007/s12551-019-00571-w), CC BY 4.0; the first is identified as cubic ice, while the second is a near-focus field whose vitreous-phase reading is contextual. The lysozyme surface rendering uses deposited RCSB PDB 1LYZ coordinates ([entry](https://www.rcsb.org/structure/1LYZ)). The Servier beakers on slide 77 are adapted from the [Bioicons Servier Medical Art collection](https://bioicons.com/), CC BY 3.0.
 ## [lect02c-ch03-water.djot](lect02c-ch03-water.djot)
 
 Coverage follows OpenStax 2.2, "Water": polarity and hydrogen bonding, solvent behavior,
@@ -99,31 +86,21 @@ The later pH error-analysis prompt gives 90 seconds for an individual correction
 comparison, 90 seconds for partner discussion, and 30 seconds to revise before adjacent feedback.
 pH is stated as the negative base-10 logarithm of hydrogen-ion concentration in mol/L.
 
-The local source is `biol301/old/Current-Unit_1-Spring_2024/lect02c-ch03-water.pdf`.
-Pages 21 and 24 support the recovered tree/xylem transport figure and water-conducting cell
-micrograph. Page 51 remains the archived source history for the water-polarity diagram; its
-artwork was obscured by a black mask, so slide 53 now uses OpenStax *Biology 2e* Figure 2.13.
-The figure is `assets/lect02c-ch03-water/hydrogen-bonds-openstax-2-13.jpg`, extracted from
-`biol301/old/OpenStax/biology-2e/2-2-water.docx`, member `word/media/rId25.so` (SHA-256
-`b3a4153193d3181f3a532aa7d461a4e27e981b94c98724cc68770c1c8314ee8f`). The printed figure
-credit is Rao, A., Fletcher, S., Ryan, K., Tag, A. and Hawkins, A., Department of Biology,
-Texas A&M University. The slide credits the figure via OpenStax under CC BY-NC-SA 4.0. Page 67
-supports the restored ionization-equilibrium diagram.
-Page 73 supports the recovered beaker figure and page 75 the recovered pH-scale figure. The
-recovered beaker in the PDF is incomplete, so slide 77 replaces it with three matching beakers
-adapted from `OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg`.
-The Servier artwork was normalized and cropped; graduations and the label panel were removed, and
-ion symbols and solution labels were added. Its Servier Medical Art origin and CC BY 3.0 license
-are preserved in the editable slide citation. Page 80 supports the recovered
-buffer-response graph, including its axes, labels, curves, and pH-change region. The source gives
-no visible credit for the newly recovered buffer graph, so the slide identifies the source lecture
-without assigning an unverified creator or license. The Southern California map retains its
-embedded Pearson 2008 credit. Other retained artwork and credits stay with their original assets.
+The archived Spring 2024 source `biol301/old/Current-Unit_1-Spring_2024/lect02c-ch03-water.pdf`
+provides concept and sequence context for plant water transport and conducting cells (pages 21
+and 24), polarity (page 51), ionization (page 67), solutions (page 73), pH (page 75), and buffering
+(page 80). The current plant-water transport and cell-type drawings are original schematics on
+slides 23 and 26: `assets/lect02c-ch03-water/xylem-transport-original.drawn.svg` and
+`assets/lect02c-ch03-water/xylem-cell-types-original.drawn.svg`. Each SVG description identifies it as an original schematic.
 
 The NaCl explanation now describes water-ion orientation as ion-dipole attraction, not hydrogen
-bonding. The water-solvent description says versatile rather than universal. The map labels,
-temperature units, ice captions, and pH equations were made explicit while keeping the source
-examples and answer sequence. The existing pH 6 item and reveal remain.
+bonding. The water-solvent description says versatile rather than universal. Temperature units,
+ice captions, and pH equations were made explicit while keeping the source examples and answer
+sequence. The existing pH 6 item and reveal remain. Slide 79 uses the original course drawing
+`assets/lect02c-ch03-water/ph-ion-balance.drawn.svg`: the pH scale runs from 0 to 14, acidic
+solutions have more H+ than OH-, the concentrations are equal at pH 7 and 25 C, and basic
+solutions have more OH- than H+. The caption asks students to interpret relative abundance as
+pH increases; OpenStax Section 2.2 is concept context, not an image source.
 
 The Hydration Shell slide now limits salt dissolution to saturation: excess solid salt can remain
 while dissolved Na^+^ and Cl^-^ ions have hydration shells. Its polar-solute and protein claims
@@ -131,6 +108,6 @@ are qualified, and speaker notes ask whether salt can remain despite hydrated io
 
 For the 02C water-property revisions, the local source is OpenStax *Biology 2e*, Section 2.2, [Water](https://openstax.org/books/biology-2e/pages/2-2-water). The [USGS Water Science School](https://www.usgs.gov/water-science-school/science/water-density) supports the freshwater density statement, and [OpenStax *College Physics 2e*, Section 14.3](https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat) supports the approximate latent heat of vaporization near 100&#176;C. The pond prompt and solvent-claim discussion are teaching prompts grounded in those water-property descriptions.
 
-The oil/water prediction, hydrophobic-association comparison, and biomolecule-polarity examples restore material from the archived Spring 2024 source, `biol301/old/Current-Unit_1-Spring_2024/lect02c-ch03-water.pdf`, pages 59-63. Page 59 shows oil and water; pages 60-62 compare separated and associated nonpolar molecules with water counts; page 63 identifies polar glucose and glycerol, nonpolar wax, and amphipathic phosphatidylcholine with its polar head and nonpolar tails. `nonpolar-contacts.drawn.svg` is new original teaching artwork: two amber ovals each have seven nearby blue dots in A; an associated pair has nine nearby and five more distant dots in B, keeping fourteen total in either arrangement. The dot positions are schematic, not fixed real-water positions. The explanatory text describes reduced exposed nonpolar surface and potentially less constrained water, not stable rigid cages or water loss.
+The oil/water prediction, hydrophobic-association comparison, and biomolecule-polarity examples use concept context from the archived Spring 2024 source, `biol301/old/Current-Unit_1-Spring_2024/lect02c-ch03-water.pdf`, pages 59-63. Page 59 shows oil and water; pages 60-62 compare separated and associated nonpolar molecules with water counts; page 63 identifies polar glucose and glycerol, nonpolar wax, and amphipathic phosphatidylcholine with its polar head and nonpolar tails. Slides 62-63 use the original schematic `assets/lect02c-ch03-water/nonpolar-contacts.drawn.svg`. Its SVG description specifies the water-marker counts; the dots are schematic, not fixed real-water positions. The explanatory text describes reduced exposed nonpolar surface and potentially less constrained water, not stable rigid cages or water loss.
 
-The Mars comparison uses NASA/JPL-Caltech/University of Arizona PIA12217, [Underground Ice on Mars Exposed by Impact Cratering](https://science.nasa.gov/photojournal/underground-ice-on-mars-exposed-by-impact-cratering/). Both panels show the same 6 m crater, first observed October 18, 2008, and again January 14, 2009; each image is 35 m across. The bright patch became smaller as some ice sublimed and dust obscured the remaining ice. The original JPEG SHA-256 is `37164840e21013786963378ced6a2dbbd7462e1c5b47dba215dee3686c9f6209`. No license is asserted here. The exoplanet context links to NASA's [6,000 confirmed exoplanets announcement](https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/) and the [Webb WASP-96 b observation](https://science.nasa.gov/missions/webb/nasas-webb-reveals-steamy-atmosphere-of-distant-planet-in-detail/). NASA announced 6,000 confirmed exoplanets in September 2025; Kepler led the first detailed census. The January 2024 tally of 5,569 confirmed planets is retained as a dated historical figure only. Water ice at the Martian crater and water vapor in WASP-96 b's atmosphere do not establish life or liquid water on Mars.
+Slide 58 uses the original scale-model drawing `assets/lect02c-ch03-water/mars-ice-comparison-model.drawn.svg`, whose embedded description says it is a diagram rather than NASA imagery. Its reported 6 m crater, 35 m image field, observation dates, and qualitative decrease in bright exposed ice are sourced to NASA/JPL-Caltech/University of Arizona PIA12217, [Underground Ice on Mars Exposed by Impact Cratering](https://science.nasa.gov/photojournal/underground-ice-on-mars-exposed-by-impact-cratering/). No NASA image license or authorship is claimed for the course drawing. The exoplanet context links to NASA's [6,000 confirmed exoplanets announcement](https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/) and the [Webb WASP-96 b observation](https://science.nasa.gov/missions/webb/nasas-webb-reveals-steamy-atmosphere-of-distant-planet-in-detail/). NASA announced 6,000 confirmed exoplanets in September 2025; Kepler led the first detailed census. The January 2024 tally of 5,569 confirmed planets is retained as a dated historical figure only. Water ice at the Martian crater and water vapor in WASP-96 b's atmosphere do not establish life or liquid water on Mars.

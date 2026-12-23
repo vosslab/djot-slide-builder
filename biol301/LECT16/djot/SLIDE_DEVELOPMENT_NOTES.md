@@ -18,14 +18,6 @@ Signal in 60 Seconds" asks students to place three stage labels and identify fou
 response features. Allow 45 seconds alone and 15 seconds for a partner check or revision before
 the labeled answer.
 
-Ten diagrams were recovered with labels from original PDF pages 5-7, 9-11, 18-19, 22, and 24.
-Archive IDs 11.15, 11.15a-b, 11.16a-c, 11.17a-b, 11.18, 14-2B, and 11.6-3 are provenance only.
-No textbook IDs remain in live text. The yeast-mating micrographs on page 12 are isolated from the
-larger figure; their three condition labels are restored in `yeast-actin-shape-comparison.svg`,
-and the Pearson credit is visible below the strip. The integration figure on page 20 retains its
-Pearson credit. No credit was invented
-for recovered pages without one. See the
-`biol301/old/Current-Unit_2-Spring_2024/lect16b-cell_comm_4-response.pdf`.
 
 ## [lect16b-cell_comm_5-cell_death.djot](lect16b-cell_comm_5-cell_death.djot)
 
@@ -45,13 +37,7 @@ compare and revise. Students state what digit images establish and what they can
 about the initiating signal. Adjacent feedback gives the bounded inference. The standalone
 transfer task tests whether perturbation and restoration data support autophagy-dependent death.
 
-Recovered `ced-no-death-signal.svg`, `ced-death-signal.svg`, and `interdigital-apoptosis.svg`
-come from source PDF pages 12, 13, and 16. Labels, arrows, and scale bar were checked against
-those pages. The two micrographs retain their Pearson credits. Ced and interdigital pages show
-no printed credit, so none was added. Autophagy is recycling that often supports survival.
-Vacuole counts alone do not establish flux or causation. Necrosis is morphology that can follow
-accidental damage or regulated signaling. See the
-`biol301/old/Current-Unit_2-Spring_2024/lect16b-cell_comm_5-cell_death.pdf`.
+Autophagy is recycling that often supports survival. Vacuole counts alone do not establish flux or causation. Necrosis is morphology that can follow accidental damage or regulated signaling.
 
 ## [lect16c-chapter_8-11-review.djot](lect16c-chapter_8-11-review.djot)
 
@@ -81,41 +67,14 @@ study move for each missed item. The individual response, peer explanation, and 
 the question sequence described by Barkley and Major (2018), *Interactive Lecturing: A Handbook
 for College Faculty*, "Asking Students Questions."
 
-The imported visual sequence has 64 slots in its original order, including the repeated
-chloroplast image. Source image 024 is a text-only slide in the original PDF, so its equations
-are native Djot text and the sequence has 63 image placements. The 41 restored visual elements
-are 40 integrated diagrams plus those native equations. The durable source locator for the
-diagrams below is `lect16c-Chapter_8-11-REVIEW.pdf` in
-`biol301/old/Current-Unit_2-Spring_2024/`; page numbers are physical PDF pages. Printed credits
-stay with diagrams where the source page shows them. No credit is inferred for figures without
-a printed credit.
-
-| Current image asset(s) | PDF page(s) | Source credit shown on figure |
-| --- | --- | --- |
-| `labelled_001.svg`, `labelled_002.svg`, `labelled_003.svg`, `labelled_004.svg`, `labelled_006.svg`, `labelled_008.svg`, `labelled_010.svg` | 4, 5, 9, 13, 18, 20, 23 | Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings |
-| `labelled_011.svg` | 24 | No printed credit on source page |
-| `labelled_013.svg` | 35 | Copyright 2005 Pearson Prentice Hall, Inc. |
-| `labelled_014.svg`, `labelled_015.svg`, `labelled_016.svg`, `labelled_017.svg`, `labelled_018.svg`, `labelled_020.svg` | 36, 38, 40, 41, 43, 45 | Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings |
-| `labelled_019.svg` | 44 | *Biochemistry: A Short Course*, First Edition. Copyright 2010 W. H. Freeman and Company. |
-| `labelled_023.svg`, `labelled_026.svg`, `labelled_027.svg`, `labelled_028.svg` | 54, 58, 59, 60 | Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings |
-| `labelled_030.svg` | 66 | Copyright 2011 Pearson Education, Inc. |
-| `labelled_034.svg`, `labelled_036.svg`, `labelled_037.svg`, `labelled_038.svg`, `labelled_040.svg`, `labelled_041.svg`, `labelled_042.svg`, `labelled_045.svg` | 72, 75, 78, 80, 82, 84, 85, 90 | Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings |
-| `labelled_047.svg`, `labelled_048.svg`, `labelled_049.svg`, `labelled_050.svg`, `labelled_051.svg`, `labelled_054.svg`, `labelled_055.svg`, `labelled_056.svg`, `labelled_057.svg`, `labelled_059.svg` | 95, 101, 107, 109, 111, 117, 118, 119, 121, 123 | No printed credit on source pages; these are recovered BIOL 301 Spring 2024 review-slide figures |
-| `photosynthesis-mill-analogy.svg` | 81 | Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings |
-
-The page 81 mill analogy is isolated from its source figure without the slide frame or `Fig. 10-14`
-marker. Labels for the two photosystems, photon input, electron transfer, ATP, and NADPH are
-restored over the original illustration; its Pearson credit remains visible. The accompanying
-caption states that proton flow through ATP synthase, rather than electron transfer directly,
-drives ATP formation. Source image 024 maps to page 55; its native text gives
-`Glucose -> 2 lactate, -198 kJ/mol` and
-`Glucose -> 6 CO2, -2833 kJ/mol` under `Delta G standard prime`. The full 134-page PDF supports
-the sequence; pages 71-73 were checked for the Calvin-cycle transition. Galluzzi et al. (2018),
-NCCD recommendations, *Cell Death & Differentiation* 25:486-541,
+The source PDF locator is `lect16c-Chapter_8-11-REVIEW.pdf` in
+`biol301/old/Current-Unit_2-Spring_2024/`. It provides historical slide sequence and source
+context; active image placements and credits are listed in the 2026 reconciliation below.
+Galluzzi et al. (2018), NCCD recommendations, *Cell Death & Differentiation* 25:486-541,
 [terminology review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/), supports the cell-death
 terminology. Autophagy is recycling that often supports survival; vacuole counts alone do not
 establish flux or causation. Necrosis describes morphology that can follow accidental damage or
-regulated signaling. No blanket rights claim is made.
+regulated signaling.
 
 Slide 19 defines a ligand as a molecule or ion binding a target such as an enzyme or receptor.
 Slide 74's chloroplast alt text names the lumen. Slide 121 replaces the mismatched cAMP/calcium
@@ -124,3 +83,10 @@ with voltage-driven mitochondrial uptake and links the 2021
 [Physiological Reviews calcium homeostasis article](https://journals.physiology.org/doi/10.1152/physrev.00041.2020).
 Slide 125's title now describes its divergence, convergence, and crosstalk panels, with a speaker
 note cue to identify them.
+
+## Current 2026 figure provenance reconciliation
+
+- 16B4: Slides 4, 6-14, and 23-29 use original BIOL 301 vector diagrams; no external image files are embedded. Slide 13 is a labeled schematic based on Matheos et al. ([article](https://doi.org/10.1083/jcb.200309089)); this is a scientific source, not copied artwork. OpenStax section 9.3 is also a concept reference. OpenStax's [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms, including NonCommercial, apply to cited OpenStax content, not to the course diagrams.
+- 16B5: Slides 4, 7-9, 12, 16-17, and 30 use original BIOL 301 diagrams. Slides 10, 13, and 14 use Balvan et al.'s TEM Figure 4 ([article](https://doi.org/10.1371/journal.pone.0121674), [figure file](https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0121674.g004&size=large)), CC BY 4.0; slide 10 keeps the six-panel figure, and slides 13-14 crop panels A and D while retaining arrows and scale bars. Slide 20 pairs an original labeled model with OpenStax Figure 9.15, credited to Michal Manas; source [section 9.3](https://openstax.org/books/biology/pages/9-3-response-to-the-signal), [image file](https://openstax.org/apps/image-cdn/v1/f%3Dwebp/apps/archive/20260604.144757/resources/cc7729e557c17ff2a004796b62750b279d562d70), CC BY-NC-SA 4.0 including NonCommercial and ShareAlike. Only placement/resizing changed for the photo; the adjacent course diagram is explicitly a model.
+- 16C: Slides 6-25, 38, 40, 43-48, 51, 54, 57, 60-63, 68-98, 104, 110, 112, 114, 117, 119-126, and 130-132 use original BIOL 301 course artwork, same-course lecture art, or native editable equations. For sibling-course art, direct source slides are 12B39 for 16C54 (exact same SVG bytes, verified hash above), 15D20 for 16C121, and the listed 15C/16B source slides for the copied response diagrams. New diagrams use OpenStax biology as a concept reference; OpenStax is not their artwork source. External OpenStax figure placements in 16C are slides 26 (Figure 6.21; Rao et al.), 36 (Figure 7.2; Ryan, Rao, and Fletcher), 37 (section 7.1 image; figure-level creator credit not established), 43 (Figure 7.7; Rao and Ryan), 51 (Figure 7.14; Rao, Ryan, Fletcher, and Tag), 68 (Figure 8.6; figure-index credit not established), 69 (Figure 8.7; Rao, Ryan, Fletcher, Hawkins, and Tag), 78 (Figure 8.14; Rao, Ryan, Tag, Fletcher, and Hawkins), 81 (Figure 8.16; Rao, Ryan, Fletcher, and Hawkins), 87 (Figure 8.17; Rao, Ryan, and Fletcher), and 91 (Figure 8.19; Rao, Ryan, Tag, Fletcher, and Hawkins). These OpenStax figures are CC BY-NC-SA 4.0, including NonCommercial and ShareAlike; the cited source image files are unchanged at the pixel level, except slide 40 which places Figures 7.7-7.9 together. Check the figure-index row for each exact printed credit. The source artwork's printed creator is not resolved for Figures 7.8-7.9. Slide 128 uses the same cropped panel A from Balvan et al. Figure 4 (CC BY 4.0) described above; the crop retains the source arrow and scale bar. Source links: [6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes), [7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems), [7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis), [7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation), [8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis), [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), and [8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). The OpenStax section citations on course-original art identify concept sources, not copied figures.
+

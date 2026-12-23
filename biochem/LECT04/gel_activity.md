@@ -6,7 +6,7 @@
 
 **Goal** Use both dimensions of a two-dimensional gel to check protein spot labels.
 
-**Situation** Your lab partner drafted a key for spots B, D, and E. The draft reads "B = GFP,
+**Situation** Your lab partner prepared a key for spots B, D, and E. The answer key reads "B = GFP,
 D = elastase II, E = pyruvate kinase." Check it against the gel and protein data below.
 
 ![Lettered six-spot two-dimensional gel](djot/assets/gel_worksheet/bpq_six_spots.drawn.svg)

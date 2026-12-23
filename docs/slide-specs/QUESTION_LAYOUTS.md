@@ -1,6 +1,8 @@
 # Question layouts
 
-Choose the layout for the teaching task. Keep slide text editable in ODP and selectable in PDF.
+Choose the layout for the teaching task. Keep Djot editable. In ODP, keep authored slide text
+editable above transparent objects and slide objects movable; labels integral to a figure can
+remain in its image.
 The [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) layout catalog supplies the complete vocabulary;
 [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md#ask-questions-with-a-purpose) covers teaching sequences.
 

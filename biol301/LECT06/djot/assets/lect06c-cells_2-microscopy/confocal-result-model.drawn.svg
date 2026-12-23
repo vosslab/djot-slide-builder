@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Confocal optical-section model</title><desc id="desc">Original model showing crisp features in one focal plane and blurred features above and below it. This is a concept illustration, not microscopy evidence.</desc>
+<defs><filter id="blur"><feGaussianBlur stdDeviation="6"/></filter><style>.lab{font:700 24px sans-serif;fill:#203d50}.box{fill:#f2f7f8;stroke:#acc1c9;stroke-width:3}</style></defs><rect width="1000" height="520" fill="#fff"/><rect x="36" y="52" width="440" height="410" rx="18" class="box"/><rect x="524" y="52" width="440" height="410" rx="18" class="box"/>
+
+<g fill="#ee9b45" stroke="#975d22" stroke-width="4"><circle cx="128" cy="190" r="26"/><circle cx="254" cy="184" r="31"/><circle cx="364" cy="200" r="24"/><circle cx="148" cy="326" r="32"/><circle cx="268" cy="316" r="26"/><circle cx="380" cy="334" r="31"/></g><g fill="#ee9b45" stroke="#975d22" stroke-width="4" filter="url(#blur)" opacity=".8"><circle cx="620" cy="190" r="26"/><circle cx="744" cy="184" r="31"/><circle cx="856" cy="200" r="24"/><circle cx="640" cy="326" r="32"/><circle cx="756" cy="316" r="26"/><circle cx="870" cy="334" r="31"/></g><rect x="535" y="268" width="420" height="78" fill="#c9eef0" opacity=".65" stroke="#218497" stroke-width="5"/><g fill="#ee9b45" stroke="#975d22" stroke-width="4"><circle cx="620" cy="306" r="19"/><circle cx="744" cy="306" r="22"/><circle cx="856" cy="306" r="18"/></g>
+
+</svg>

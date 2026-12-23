@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" rx="28" fill="#f8fafb"/>
+  <g fill="#fff" stroke="#c3d0d9" stroke-width="3">
+    <rect x="72" y="130" width="300" height="390" rx="15"/><rect x="450" y="130" width="300" height="390" rx="15"/><rect x="828" y="130" width="300" height="390" rx="15"/>
+  </g>
+  <g fill="#0b7285" font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
+    <text x="222" y="195" font-size="25">primary papers</text><text x="600" y="195" font-size="25">memoir</text><text x="978" y="195" font-size="25">later history</text>
+  </g>
+  <g stroke="#d45d4c" stroke-width="5" stroke-linecap="round">
+    <path d="M125 250 H319 M125 283 H290 M125 316 H310 M125 349 H270"/>
+    <path d="M503 250 H697 M503 283 H668 M503 316 H688 M503 349 H648"/>
+    <path d="M881 250 H1075 M881 283 H1046 M881 316 H1066 M881 349 H1026"/>
+  </g>
+  <g fill="#536575" font-family="Arial, sans-serif" text-anchor="middle" font-size="19">
+    <text x="222" y="420">what was published?</text><text x="222" y="453">what did the data show?</text>
+    <text x="600" y="420">whose viewpoint?</text><text x="600" y="453">what is interpretation?</text>
+    <text x="978" y="420">what can be verified?</text><text x="978" y="453">what remains uncertain?</text>
+  </g>
+  <path d="M375 325 H447 M429 308 L447 325 L429 342 M753 325 H825 M807 308 L825 325 L807 342" stroke="#778b9a" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <text x="600" y="595" fill="#607282" font-family="Arial, sans-serif" text-anchor="middle" font-size="18">Original reading framework · no book cover or archival facsimile</text>
+</svg>

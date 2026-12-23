@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Anonymous message form fields</title>
+  <desc id="desc">A clear, unbranded form illustration with the original anonymity acknowledgment, checkbox response, message field, and optional class field.</desc>
+  <defs><filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#183d48" flood-opacity=".13"/></filter></defs>
+  <rect x="86" y="74" width="1428" height="974" rx="35" fill="#f4f8f5" stroke="#315d66" stroke-width="8"/>
+  <path d="M121 75H1479Q1514 75 1514 110V170H86V110Q86 75 121 75Z" fill="#d9ebe5"/>
+  <circle cx="139" cy="123" r="13" fill="#168b86"/><circle cx="183" cy="123" r="13" fill="#e59b39"/><circle cx="227" cy="123" r="13" fill="#d98172"/>
+  <g filter="url(#shadow)">
+    <rect x="142" y="218" width="1316" height="260" rx="24" fill="#fff" stroke="#bfd0cb" stroke-width="4"/>
+    <rect x="142" y="512" width="1316" height="238" rx="24" fill="#fff" stroke="#bfd0cb" stroke-width="4"/>
+    <rect x="142" y="784" width="1316" height="200" rx="24" fill="#fff" stroke="#bfd0cb" stroke-width="4"/>
+  </g>
+  <text x="190" y="277" fill="#20434d" font-family="sans-serif" font-size="30" font-weight="700">I understand that Dr. Voss will have no idea who sent this message</text>
+  <text x="190" y="320" fill="#20434d" font-family="sans-serif" font-size="30" font-weight="700">and cannot reply to any questions.</text>
+  <rect x="192" y="370" width="38" height="38" rx="6" fill="#fff" stroke="#168b86" stroke-width="5"/>
+  <text x="253" y="400" fill="#315d66" font-family="sans-serif" font-size="29">Yes, I understand.</text>
+  <text x="190" y="578" fill="#20434d" font-family="sans-serif" font-size="29" font-weight="700">What do you want to say?</text>
+  <path d="M190 688H1410" stroke="#a9c1bb" stroke-width="4" stroke-linecap="round"/>
+  <text x="190" y="672" fill="#71877f" font-family="sans-serif" font-size="25">Your answer</text>
+  <text x="190" y="850" fill="#20434d" font-family="sans-serif" font-size="29" font-weight="700">What class are you in? (optional)</text>
+  <path d="M190 925H897" stroke="#a9c1bb" stroke-width="4" stroke-linecap="round"/>
+  <text x="190" y="909" fill="#71877f" font-family="sans-serif" font-size="25">Your answer</text>
+  <g transform="translate(1335 1010)"><path d="M0 0H70" stroke="#168b86" stroke-width="6" stroke-linecap="round"/><circle cx="70" cy="0" r="10" fill="#e59b39"/></g>
+</svg>

@@ -30,27 +30,21 @@ compound-name clue was not used. The later functional-group transfer prompt
 asks for an individual answer and reason (30 seconds), a 45-second comparison, and the existing
 reveal with phosphate explanation.
 
-The local 2024 source is the archived
-`biol301/old/Current-Unit_1-Spring_2024/lect03c-ch04-carbon.pdf`. Its pages
-6-7 support the restored carbon models and valence material. Pages 12-15, 20, and 22-27 support
-the carbon skeleton, adipose, and isomer sequence. Page 31 and pages 34-40 support the
-functional-group sequence. Pages 43-44 support the ATP reaction. Page 45 supports amino-acid
-structure. The reconstructed Figure 4.7c
-text identifies L-alanine at left and D-alanine at right, their four substituents, formula
-C3H7NO2, and non-superimposable mirror relationship without assigning unsupported R/S labels.
-Figure 4.8's four labelled space-filling models were recovered from page 27 as
-`enantiomer-models.svg`. The SVG keeps the paired molecular models and their R/S compound labels
-while cropping out the table headings and page framing. The adjacent teaching text retains both
-drug effects and explains their different activity patterns: S-ibuprofen is more directly active
-against inflammation and pain, with some R-to-S conversion in the body; R-albuterol relaxes airway
-muscles, while S-albuterol is less active for that effect. This wording avoids treating an
-enantiomer as absolutely ineffective and is supported by the instructor-verified
-[ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and
-[DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
-The six-carbon question keeps its choices, timing, and reveal, and now states that hydrogen count,
-rings, and multiple bonds may vary; its speaker-note key gives the five C6H14 skeletons plus
-cyclohexane and benzene as examples. Retained figures keep their visible Pearson Education
-credits. No OpenStax figure credit was added.
+### Active figure credits and new course artwork
+
+OpenStax Figures 2.22 and 2.23 are used on slides 18 and 29. Their source is [OpenStax, *Biology 2e*, Section 2.3, Carbon](https://openstax.org/books/biology-2e/pages/2-3-carbon); the figures are credited on-slide under CC BY-NC-SA 4.0, including the NonCommercial term. The adipose-tissue micrograph on slide 24 is Ganimedes, ["Tejido adiposo"](https://commons.wikimedia.org/wiki/File:Tejido_adiposo.JPG), CC BY-SA 3.0; the image is scaled without cropping and its caption names stain and magnification. The OpenStax section informs the lesson, but does not identify or license that separate micrograph.
+
+The new pie-chart jokes on slides 10-11, stereoisomer comparison on slide 30, ATP diagrams on slides 49-50, amino-acid formula on slide 51, and the other new molecular SVGs are course drawings. The molecular drawings use RDKit or Ferrum as recorded in the figure source notes; no third-party image is embedded. Chemical and textbook concepts are references, not image credits.
+
+The archived 2024 source `biol301/old/Current-Unit_1-Spring_2024/lect03c-ch04-carbon.pdf`
+provides concept and sequence context: pages 6-7 for carbon models and valence, pages 12-15, 20,
+and 22-27 for carbon skeletons, adipose, and isomers, page 31 and pages 34-40 for functional
+groups, pages 43-44 for ATP, and page 45 for amino-acid structure. Figure 4.7c's teaching text
+identifies L-alanine and D-alanine, their four substituents, formula C3H7NO2, and non-superimposable
+mirror relationship without assigning unsupported R/S labels.
+
+The current enantiomer comparison is an RDKit drawing in `assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg` (slide 30). The adjacent teaching text retains both drug effects and explains their different activity patterns: S-ibuprofen is more directly active against inflammation and pain, with some R-to-S conversion in the body; R-albuterol relaxes airway muscles, while S-albuterol is less active for that effect. This wording avoids treating an enantiomer as absolutely ineffective and is supported by the instructor-verified [ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and [DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
+The six-carbon question keeps its choices, timing, and reveal, and now states that hydrogen count, rings, and multiple bonds may vary; its speaker-note key gives the five C6H14 skeletons plus cyclohexane and benzene as examples.
 
 The C6H12O6 question now limits the answer to molecular mass: the formula alone does not establish
 connectivity or three-dimensional arrangement, so it cannot determine solubility. The ATP labels

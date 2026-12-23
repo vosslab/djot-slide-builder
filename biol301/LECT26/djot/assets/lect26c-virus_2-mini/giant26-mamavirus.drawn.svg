@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Relative size and form of Mamavirus and Sputnik</title>
+  <desc id="desc">An original schematic shows a large rounded, layered Mamavirus particle with a small Sputnik particle nearby. The relative sizes are illustrative.</desc>
+  <defs>
+    <radialGradient id="core" cx="36%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.7" stop-color="#b9c8d4"/>
+      <stop offset="1" stop-color="#7f95a6"/>
+    </radialGradient>
+    <radialGradient id="sat" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff7e7"/>
+      <stop offset="1" stop-color="#d59239"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(410 330)" stroke-linecap="round">
+    <circle r="217" fill="none" stroke="#526878" stroke-width="7" stroke-dasharray="2 18"/>
+    <circle r="194" fill="#e6edf2" stroke="#405869" stroke-width="13"/>
+    <circle r="167" fill="url(#core)" stroke="#405869" stroke-width="10"/>
+    <circle r="112" fill="#526b7d" opacity=".24"/>
+    <path d="M-145-34 C-95-99 -33-115 22-91 C78-66 124-87 151-121 M-151 72 C-101 30-40 40 8 93 C58 147 110 116 151 74 M-43-159 C-19-121-15-82-40-43 M72 151 C52 108 63 55 110 17" fill="none" stroke="#fff" stroke-width="12" opacity=".7"/>
+  </g>
+  <g transform="translate(850 390)" stroke="#754a20" stroke-width="6">
+    <circle r="50" fill="url(#sat)"/>
+    <circle r="31" fill="none" stroke="#fff3db" stroke-width="5"/>
+    <path d="M-76 0h-22 M76 0h22 M0-76v-22 M0 76v22 M-55-55l-16-16 M55 55l16 16 M55-55l16-16 M-55 55l-16 16" fill="none" stroke-width="8"/>
+  </g>
+</svg>

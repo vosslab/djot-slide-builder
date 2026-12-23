@@ -1,43 +1,45 @@
 ## 2026-12-23
 
-### BIOL 301 Spring 2027 refresh
+### Additions and New Features
 
-- Accepted the teaching-level milestone against OpenStax Biology 2e for all 63 refreshed
-  academic decks: 3,623 slides, including 3,617 visible slides. The 25 optional `LIVE` routes use
-  1,270 slides and include 12 Thursday breaks. Moved display text over 70 words from slides to
-  notes; academic decks fell from 196 to 67 such slides, and `LIVE` decks fell from 125 to 40.
-  Native tables grew from 26 to 145 academic slides and from 12 to 102 `LIVE` slides.
-- The 1,129 edited blocks retained all image placements. Private 17B material stayed protected,
-  all 26 announcement drafts remained, and 13D gained a pigment response.
-- `deck_tools.py stats` reports inspection flags of 4 or more on 26 academic slides, down from 61,
-  and 12 `LIVE` slides, down from 42. Remaining flags include real activities. Cancer materials
-  include the nine-capability model and paired comparisons of checkpoint blockade and CAR T-cell
-  therapy.
-- All 88 required escalated `deck_tools.py lint --require-native`, `deck_tools.py capacity`, and
-  `deck_tools.py build --format all` checks passed. Checked all timings, 636 index links, and 249 PDF
-  tables. Independent SPEC and QUALITY reviews passed
-  after repairs to the answer bank, a cut word, an isotope overlap, nine labels on 22E16, and the
-  answer limits on 26E18. Tests and integration remain pending at this milestone.
-- The artwork review for possible recording remains open. Private teaching materials stay local and
-  no uploads are planned. The review starts with 591 `LIVE` image placements across 25 meetings;
-  the current index leaves 521 unresolved. This review does not establish public-release readiness.
+- Refreshed one set of 63 academic and 26 intro/announcement source decks, with
+  ODP/PDF pairs. The academic set has 3,623 slides, including 3,617 visible slides.
+- Mapped the academic sequence to OpenStax Biology 2e. Added 63 student case prompts with a
+  separate instructor key, including 22 BPQ cases. The cancer sequence teaches nine capabilities
+  and compares checkpoint blockade with CAR T-cell therapy for students in the third general
+  biology course. See the
+  [instructor inventory](../biol301/SPRING_2027_INVENTORY.md) and
+  [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md).
+- Added 84 DNA SVGs. Academic decks contain 1,900 figure placements, of which 1,889 are visible.
+  The local figure index, `../output/biol301_spring_2027_figures.tsv`, records credits and source
+  matches. The OpenStax Biology 2e textbook is licensed CC BY-NC-SA 4.0; slide figures and other
+  sources have separate terms. Check each source's terms before reuse.
+- The decks contain 208 native tables across 202 visible pages. The wording review kept intentional
+  `REPLACEME` prompts.
+- Prepare BIOL 301 slides for Spring 2027 publication.
+  Replace editorial status labels across the active slide sources. Keep all 260 announcement
+  `REPLACEME` tokens and flag one unconfirmed video due date on hidden slide 18B74.
+- Normalize 63 academic cover headings to `Chapter N` or chapter ranges while keeping the
+  OpenStax chapter numbers unchanged.
+- Add shared, course-drawn contact and channel art.
 
-- Crosswalk the unchanged BIOL 301 content sequence across 63 academic decks to OpenStax Biology 2e
-  sections, with 25 optional compact live routes and mapped source slides in the
-  [instructor inventory](../biol301/SPRING_2027_INVENTORY.md) and [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md).
-- Document standalone practice tasks with separate student and instructor key pages, including 22
-  BPQ case pairs.
-- Map the current nine-capability cancer model and compare checkpoint blockade with CAR T-cell
-  therapy in the cancer teaching route.
-
-### Cross-course slide cleanup
+### Fixes and Maintenance
 
 - Update the enolase trial with a brief pull, synchronized bond change, and curved water departure while keeping phosphate fixed.
 
 - The biochemistry closeout below is a checkpoint. Later cleanup added 12 Servier SVGs and three BPQ gel questions with a separate student handout, repaired title metadata and scientific escapes, and updated the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md). The image catalog now records 2,009 placements across 1,558 unique images. Both current course reviews cover 150 course pairs and 6,351 slides, 4,096 source image references, 271 interaction pages, 274 click steps, and 124 PDFs under 1 MiB: [BIOL 301 review](../biol301/SPRING_2027_BASE_REVIEW.md) and [Biochemistry review](../biochem/SPRING_2027_BASE_REVIEW.md). The full pytest suite passed all 10,250 tests after repairs.
 - Clarify image delivery guidance for Ferrum scratch builds, student-safe and instructor-reveal BPQ gel materials, and animation size. Record two optional 9-second WebP reaction trials with directional lightning cues for net heat release and uptake.
+- Escape scientific symbols in the slide sources so they render correctly.
+- Preserve hand-cropped 05D figures by directing fresh RDKit output to `--output-dir`.
 
-### Biochemistry course closeout
+### Decisions and Failures
+
+- Replace the earlier optional short routes with one slide set per topic. Use fictional examples
+  in 17B.
+
+### Developer Tests and Notes
+
+Biochemistry course closeout checkpoint:
 
 - Repair 117 failed metafile conversions on 82 physical slides across 14 BCHM decks by rebuilding diagrams and using existing figures, native equations, or text as appropriate.
 - Re-export both courses: 150 ODP files and 6,351 slides. Record 268 interaction pages (139 multiple-choice and 129 with `=> appear`, including two hidden pages) and 271 click steps. All active prompt clicks have zero banners. Single-panel answer lists reveal independently of their prompt.

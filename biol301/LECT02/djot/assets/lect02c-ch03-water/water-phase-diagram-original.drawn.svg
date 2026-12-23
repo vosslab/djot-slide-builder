@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768.938" height="472.289" viewBox="40.500 62.410 768.938 472.289">
+<title>Pressure and temperature regions for water</title>
+<desc>Original schematic phase diagram labels ice, liquid water, and water vapor, with the triple and critical points marked. The axes and phase boundaries are schematic.</desc>
+<rect width="900" height="560" fill="none" />
+<g font-family="sans-serif" fill="#172b45" stroke="#172b45">
+  <path d="M150 460V80M150 460H800" fill="none" stroke-width="4" />
+  <path d="M150 460C225 390 265 320 320 295C382 268 445 270 520 225C610 170 690 130 760 100" fill="none" stroke="#2887ad" stroke-width="6" />
+  <path d="M320 295C315 250 307 190 300 100" fill="none" stroke="#2887ad" stroke-width="6" />
+  <path d="M320 295C400 325 500 355 600 370C665 382 720 390 760 400" fill="none" stroke="#2887ad" stroke-width="6" />
+  <circle cx="320" cy="295" r="8" fill="#d67d2c" stroke="none" />
+  <circle cx="760" cy="100" r="8" fill="#d67d2c" stroke="none" />
+  <text x="400" y="190" font-size="36" stroke="none">Liquid water</text>
+  <text x="210" y="180" font-size="36" stroke="none">Ice</text>
+  <text x="500" y="420" font-size="36" stroke="none">Water vapor</text>
+  <text x="330" y="282" font-size="22" stroke="none">Triple point</text>
+  <text x="660" y="88" font-size="22" stroke="none">Critical point</text>
+  <text x="455" y="520" text-anchor="middle" font-size="28" stroke="none">Temperature (°C)</text>
+  <text x="320" y="486" text-anchor="middle" font-size="16" stroke="none">0.01</text><text x="520" y="486" text-anchor="middle" font-size="16" stroke="none">100</text><text x="760" y="486" text-anchor="middle" font-size="16" stroke="none">374</text>
+  <text x="138" y="465" text-anchor="end" font-size="16" stroke="none">0.006</text><text x="138" y="295" text-anchor="end" font-size="16" stroke="none">1</text><text x="138" y="105" text-anchor="end" font-size="16" stroke="none">218</text>
+  <text x="70" y="270" text-anchor="middle" font-size="28" transform="rotate(-90 70 270)" stroke="none">Pressure</text>
+</g></svg>

@@ -48,10 +48,13 @@ OpenStax, _Biology 2e_, section 3.5.
 
 === layout: one-panel
 
+# Central Dogma
 
 @body
 
-![Central dogma diagram: DNA replication, transcription to RNA, and translation to protein](assets/lect05c-nucleic/image_001.png)
+![Central dogma diagram showing DNA replication, transcription, and translation](assets/lect05c-nucleic/central-dogma.drawn.svg)
+
+DNA is copied, then its information is read as RNA and protein.
 
 === layout: two-panels
 
@@ -59,7 +62,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @left
 
-![DNA in a eukaryotic nucleus and an mRNA transcript being produced](assets/lect05c-nucleic/image_002.jpg)
+![DNA in a eukaryotic nucleus and an mRNA transcript being produced](assets/lect05c-nucleic/transcription-nucleus.drawn.svg)
 
 @right
 
@@ -73,7 +76,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @left
 
-![mRNA moving through the nuclear envelope into the cytoplasm](assets/lect05c-nucleic/image_003.jpg)
+![mRNA moving through the nuclear envelope into the cytoplasm](assets/lect05c-nucleic/mrna-export.drawn.svg)
 
 @right
 
@@ -87,7 +90,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @left
 
-![mRNA at a ribosome as a polypeptide is assembled from amino acids](assets/lect05c-nucleic/image_004.jpg)
+![mRNA at a ribosome as a polypeptide is assembled from amino acids](assets/lect05c-nucleic/translation-ribosome.drawn.svg)
 
 @right
 
@@ -185,11 +188,15 @@ Common error: calling a base + sugar a nucleotide. Add phosphate to make it one.
 
 @left
 
-![Ribose nucleotide components with phosphate, a pentose sugar, and a purine or pyrimidine base](assets/lect05c-nucleic/image_005.jpg)
+![OpenStax diagram of nucleotide components, five-carbon sugar positions, and DNA and RNA bases](assets/lect05c-nucleic/openstax-3-31.jpg)
 
 @right
 
 - D-ribose in beta-furanose form.
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: multiple-choice
 
@@ -212,7 +219,7 @@ How does RNA differ from DNA?
 
 @left
 
-![Molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/image_006.jpg)
+![RDKit molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/five-bases-rdkit.drawn.svg)
 
 @right
 
@@ -220,17 +227,25 @@ How does RNA differ from DNA?
 - *Pyrimidines:* cytosine (C), thymine (T, in DNA), and uracil (U, in RNA), each with one ring.
 
 
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: two-panels
 
 # Purines: Two Rings
 
 @left
 
-![Adenine and guanine, the two purine bases with two fused rings](assets/lect05c-nucleic/image_007.jpg)
+![RDKit molecular structures of adenine and guanine, the two purine bases](assets/lect05c-nucleic/purines-rdkit.drawn.svg)
 
 @right
 
 - ["Purines: 2 rings" (try saying it with a funny accent)]{color=#333399}
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -238,11 +253,15 @@ How does RNA differ from DNA?
 
 @left
 
-![Cytosine, thymine, and uracil, the three single-ring pyrimidine bases](assets/lect05c-nucleic/image_008.jpg)
+![RDKit molecular structures of cytosine, thymine, and uracil, the three pyrimidine bases](assets/lect05c-nucleic/pyrimidines-rdkit.drawn.svg)
 
 @right
 
 - [pYrimidines: cYtosine, thYmine, uracYl (!)]{color=#333399}
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -250,7 +269,7 @@ How does RNA differ from DNA?
 
 @left
 
-![Deoxyribose and ribose sugar structures differing at carbon 2-prime](assets/lect05c-nucleic/image_009.jpg)
+![Correctly connected Haworth structures of DNA deoxyribose and RNA ribose; base at 1-prime and 5-prime hydroxymethyl group attached to 4-prime](assets/lect05c-nucleic/dna-rna-sugars-correct.drawn.svg)
 
 @right
 
@@ -259,17 +278,25 @@ How does RNA differ from DNA?
 - Ribose has one more oxygen atom than deoxyribose.
 - A nucleoside is a nitrogenous base joined to a sugar.
 
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: one-panel
 
 # Ten Sugars: How Many Extra O Atoms?
 
 @body
 
-![Ribose on the left has OH at carbon 2-prime. Deoxyribose on the right has H there.](assets/lect05c-nucleic/image_010.jpg)
+![Reversed layout of the corrected ribose and deoxyribose Haworth structures, differing at carbon 2-prime](assets/lect05c-nucleic/dna-rna-sugars-reversed-correct.drawn.svg)
 
 @speaker-notes
 
 The sugars switched sides. Ask everyone to compare ten free ribose molecules with ten free deoxyribose molecules. Write which set has more oxygen atoms and by how many. Point to the group that explains the count. Each ribose has one extra oxygen at carbon 2-prime, so ten riboses have ten extra oxygen atoms.
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -329,7 +356,7 @@ Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and 
 
 @left
 
-![Unlabeled polynucleotide strand and nucleotide detail](assets/lect05c-nucleic/image_014.jpg)
+![Three nucleotide sugars connected through phosphate groups, with a free hydroxyl at one end](assets/lect05c-nucleic/strand-direction-prompt.drawn.svg)
 
 @right
 
@@ -370,22 +397,29 @@ Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phospha
 
 @body
 
-![Diagram of a sugar-phosphate backbone with outward-facing base labels](assets/lect05c-nucleic/image_015.jpg)
+![Two nucleotide sugars connected by a phosphodiester linkage from 3-prime oxygen to 5-prime oxygen](assets/lect05c-nucleic/phosphodiester-linkage.drawn.svg)
+
+In each link, phosphate connects the 3' oxygen of one sugar to the 5' oxygen of the next.
 
 === layout: one-panel
 
 
 @body
 
-![Guanine-cytosine and adenine-thymine base pairs joined by hydrogen bonds](assets/lect05c-nucleic/image_016.jpg)
+![OpenStax diagram of complementary nucleic-acid base pairing](assets/lect05c-nucleic/openstax-3-32.jpg)
+
+@citation
+
+OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Credit: Jerome Walker/Dennis Myts. Access for free at openstax.org.
 
 === layout: one-panel
 
 
 @body
 
-![Antiparallel DNA strands with paired bases](assets/lect05c-nucleic/image_017.jpg)
+![Complementary DNA base pairs connected to pentose sugars on linked sugar-phosphate backbones](assets/lect05c-nucleic/base-pairs-attached.drawn.svg)
 
+Complementary bases attach to sugars at the 1' carbon.
 
 === layout: one-panel
 
@@ -403,7 +437,7 @@ Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phospha
 
 @left
 
-![Antiparallel DNA strands with paired bases](assets/lect05c-nucleic/image_017.jpg)
+![Antiparallel DNA strands with linked pentose sugars, complementary base pairs, and 5-prime and 3-prime ends](assets/lect05c-nucleic/antiparallel-dna-correct.drawn.svg)
 
 @right
 
@@ -426,7 +460,7 @@ Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phospha
 
 @left
 
-![DNA strands and folded transfer RNA with paired regions](assets/lect05c-nucleic/image_018.jpg)
+![Schematic DNA duplex and folded transfer RNA with paired regions](assets/lect05c-nucleic/dna-and-trna.drawn.svg)
 
 @right
 

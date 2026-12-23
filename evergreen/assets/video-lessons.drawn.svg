@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Biology video lesson</title>
+  <desc id="desc">An open biology notebook, DNA model, and microscope beside a video player with playback controls.</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e9f3f2"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183b4a"/><stop offset="1" stop-color="#245c68"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#173c48" flood-opacity=".17"/></filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M92 170Q268 130 488 187V713Q280 660 92 716Z" fill="url(#page)" stroke="#315d66" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M488 187Q700 130 883 171V716Q680 661 488 713Z" fill="#f7fbf8" stroke="#315d66" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M488 190V710" stroke="#9ab9b5" stroke-width="7"/>
+  </g>
+  <g fill="none" stroke="#b8d3cf" stroke-width="5" stroke-linecap="round">
+    <path d="M156 269H416M156 309H420M156 349H365M156 505H416M156 545H398M156 585H360"/>
+    <path d="M561 263H805M561 303H779M561 576H803M561 616H744"/>
+  </g>
+  <g aria-label="DNA model" fill="none" stroke-linecap="round">
+    <path d="M612 356C676 379 674 464 612 489C548 514 549 594 612 617" stroke="#168b86" stroke-width="13"/>
+    <path d="M780 356C717 379 717 464 780 489C841 514 841 594 780 617" stroke="#e59b39" stroke-width="13"/>
+    <g stroke="#456f7a" stroke-width="7"><path d="M637 369L755 369M615 402L778 402M602 440L791 440M606 478L786 478M619 516L772 516M638 553L751 553M674 590L716 590"/></g>
+  </g>
+  <g transform="translate(947 120)" filter="url(#shadow)">
+    <rect x="0" y="0" width="555" height="660" rx="35" fill="#fff" stroke="#315d66" stroke-width="8"/>
+    <rect x="27" y="27" width="501" height="465" rx="20" fill="url(#screen)"/>
+    <circle cx="278" cy="255" r="120" fill="#e7f4ed" opacity=".12"/>
+    <path d="M245 196L245 314L342 255Z" fill="#fffdf8"/>
+    <g transform="translate(66 90)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M60 4L117 61M45 18L102 75" stroke="#e7b75c" stroke-width="20"/>
+      <path d="M94 63L164 133L125 172L57 102Z" fill="#e7b75c" stroke="#fff4dc" stroke-width="7"/>
+      <path d="M126 168L212 254M172 125L210 87L249 126L210 165Z" fill="#dce9e7" stroke="#fff" stroke-width="7"/>
+      <path d="M197 247H299M227 211V247M181 277H328" stroke="#eaf4f0" stroke-width="15"/>
+      <path d="M116 117L68 165L105 202L153 154" stroke="#fff4dc" stroke-width="11"/>
+    </g>
+    <rect x="58" y="536" width="439" height="14" rx="7" fill="#dce8e6"/>
+    <rect x="58" y="536" width="272" height="14" rx="7" fill="#168b86"/>
+    <circle cx="330" cy="543" r="14" fill="#e59b39" stroke="#fff" stroke-width="5"/>
+    <g fill="#315d66"><path d="M68 579L68 612L95 595Z"/><rect x="116" y="580" width="9" height="30" rx="3"/><rect x="132" y="580" width="9" height="30" rx="3"/><path d="M174 579L174 612L201 595Z"/></g>
+    <path d="M273 591H478" stroke="#9ab9b5" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(120 750)">
+    <path d="M0 0H704" stroke="#d1dfdc" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="13" fill="#168b86"/><circle cx="704" cy="0" r="13" fill="#e59b39"/>
+  </g>
+</svg>

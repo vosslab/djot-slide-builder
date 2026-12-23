@@ -169,7 +169,7 @@ A technician tested four fractions from a cell-surface preparation. Here are the
 | C | Glycerol, two fatty-acid tails, and a phosphate-containing head | Forms a sheet with tails facing inward in water |
 | D | Nitrogenous bases on a repeating sugar-phosphate backbone | Digestion releases nucleotides |
 
-A draft note says, "Fraction C contains phosphate, so it must be a nucleic acid." Work alone for
+A note claims, "Fraction C contains phosphate, so it must be a nucleic acid." Work alone for
 3 minutes. Classify each fraction as protein, carbohydrate, lipid, or nucleic acid. Identify the
 fraction that forms the bilayer and correct the note with two clues from the table. Compare for
 2 minutes, then revise or defend your correction alone for 1 minute. Keep your first answer
@@ -277,7 +277,7 @@ pass signals. This project puts barrier integrity first.
 
 | Culture | Observation |
 | --- | --- |
-| A | Fluorescent tracer leaks between adjacent cells in an epithelial sheet in 4 of 5 trials; cells stay attached |
+| A | Fluorescent tracer leaks between adjacent cells in an epithelial sheet in 4 of 5 repeated observations; cells stay attached |
 | B | Gentle stretch separates 4 of 10 contacts; tracer stays on its original side |
 | C | Brief pulse in one cardiac-like cell produces a 1 mV response in its neighbor, compared with 18 mV in the control; cells stay attached and the barrier does not leak |
 

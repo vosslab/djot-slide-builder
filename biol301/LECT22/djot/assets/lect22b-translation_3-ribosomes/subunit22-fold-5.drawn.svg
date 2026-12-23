@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="60 40 400 370">
+  <title>Small-subunit assembly model</title>
+  <desc>A pale outline with a distinctive head encloses a compact 16S rRNA strand and the same eight representative proteins. This schematic shows components in an assembled small subunit.</desc>
+  <rect x="0" y="0" width="520" height="460" fill="#ffffff"/>
+  <path d="M145 122 C126 101 141 70 175 51 C202 36 228 50 246 68 C270 44 305 40 331 57 C359 75 365 99 356 120 C383 126 419 131 433 151 C447 172 430 192 407 200 C392 205 378 207 363 214 C362 236 375 253 392 271 C414 296 404 331 381 349 C363 363 340 364 321 379 C304 395 286 407 264 401 C244 395 228 375 207 364 C184 353 162 360 142 343 C117 322 121 292 138 267 C154 244 160 227 149 207 C137 186 119 171 123 150 C126 136 134 127 145 122 Z" fill="#fbf8fc" stroke="#b79bc5" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M208 92 C220 90 232 100 244 112 C270 110 304 118 329 137 C350 162 326 181 306 171 C284 160 267 174 282 195 C298 218 344 220 354 246 C366 277 341 302 313 286 C289 273 270 288 283 307 C297 330 267 354 234 342 C203 331 194 305 212 281 C228 259 219 238 195 226 C170 213 165 181 175 175 C180 153 184 141 198 143 C191 132 177 117 165 105" fill="none" stroke="#c85b31" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#8653a2" stroke="#392447" stroke-width="3">
+    <circle cx="198" cy="143" r="12"/>
+    <circle cx="244" cy="112" r="12"/>
+    <circle cx="329" cy="137" r="12"/>
+    <circle cx="306" cy="171" r="12"/>
+    <circle cx="354" cy="246" r="12"/>
+    <circle cx="313" cy="286" r="12"/>
+    <circle cx="234" cy="342" r="12"/>
+    <circle cx="195" cy="226" r="12"/>
+  </g>
+</svg>

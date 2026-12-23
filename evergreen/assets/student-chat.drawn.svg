@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Student conversation</title>
+  <desc id="desc">Three students take turns in a friendly conversation shown as overlapping speech bubbles.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#183d48" flood-opacity=".15"/></filter>
+  </defs>
+  <g filter="url(#shadow)" stroke="#315d66" stroke-width="7" stroke-linejoin="round">
+    <path d="M118 136Q118 102 154 102H788Q824 102 824 138V360Q824 396 788 396H342L257 467V396H154Q118 396 118 360Z" fill="#e7f3ef"/>
+    <path d="M652 326Q652 292 688 292H1416Q1452 292 1452 328V548Q1452 584 1416 584H1314V659L1226 584H688Q652 584 652 548Z" fill="#fff4dc"/>
+    <path d="M275 538Q275 504 311 504H855Q891 504 891 540V723Q891 757 855 757H526L456 815V757H311Q275 757 275 723Z" fill="#e8edf7"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="17">
+    <path d="M184 180H692M184 237H644M184 294H542" stroke="#168b86"/>
+    <path d="M719 374H1378M719 432H1311M719 490H1258" stroke="#d68a2d"/>
+    <path d="M341 584H811M341 641H751" stroke="#6277a6"/>
+  </g>
+  <g transform="translate(1220 662)">
+    <circle cx="0" cy="0" r="32" fill="#f3c978" stroke="#315d66" stroke-width="6"/>
+    <path d="M-52 108Q-48 40 0 40Q48 40 52 108Z" fill="#168b86" stroke="#315d66" stroke-width="6"/>
+    <path d="M-14 -5Q0 8 14 -5" fill="none" stroke="#315d66" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1390 662)">
+    <circle cx="0" cy="0" r="32" fill="#e9bd91" stroke="#315d66" stroke-width="6"/>
+    <path d="M-52 108Q-48 40 0 40Q48 40 52 108Z" fill="#d98172" stroke="#315d66" stroke-width="6"/>
+    <path d="M-14 -5Q0 8 14 -5" fill="none" stroke="#315d66" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1040 694)">
+    <circle cx="0" cy="0" r="30" fill="#e9c58c" stroke="#315d66" stroke-width="6"/>
+    <path d="M-48 100Q-44 38 0 38Q44 38 48 100Z" fill="#7285b0" stroke="#315d66" stroke-width="6"/>
+    <path d="M-13 -4Q0 8 13 -4" fill="none" stroke="#315d66" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

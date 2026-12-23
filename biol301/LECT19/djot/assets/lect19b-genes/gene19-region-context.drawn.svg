@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<title>Zoom from chromosome to gene region</title>
+<desc>Original schematic showing a highlighted chromosome region, a DNA segment containing a gene, and an enlarged gene with two exons separated by an intron. Lengths are not to scale.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#16324f">
+  <text x="70" y="62" font-size="34" font-weight="700">Chromosome</text>
+  <text x="438" y="62" font-size="34" font-weight="700">DNA region</text>
+  <text x="438" y="385" font-size="34" font-weight="700">Gene structure</text>
+  <rect x="78" y="95" width="180" height="205" rx="85" fill="#e8f1fa" stroke="#16324f" stroke-width="5"/>
+  <path d="M140 125 C110 155 110 240 145 272 M195 125 C225 155 225 240 190 272 M145 125 C175 155 175 240 140 272 M190 125 C160 155 160 240 195 272" fill="none" stroke="#16324f" stroke-width="15" stroke-linecap="round"/>
+  <rect x="165" y="183" width="38" height="36" rx="7" fill="#BF0041" stroke="#fff" stroke-width="3"/>
+  <text x="168" y="332" font-size="30">highlighted region</text>
+  <path d="M280 198 H400" fill="none" stroke="#2a9d8f" stroke-width="7" stroke-linecap="round"/><path d="M382 184 L402 198 L382 212" fill="none" stroke="#2a9d8f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M445 163 H1090" fill="none" stroke="#16324f" stroke-width="13" stroke-linecap="round"/>
+  <rect x="600" y="115" width="305" height="98" rx="14" fill="#f8e6ef" stroke="#BF0041" stroke-width="5"/>
+  <text x="752" y="174" text-anchor="middle" font-size="31" font-weight="700">gene region</text>
+  <text x="440" y="245" font-size="30">DNA</text><text x="915" y="245" font-size="30">surrounding DNA</text>
+  <path d="M750 225 V325 H600 V355 M750 325 H1015 V355" fill="none" stroke="#2a9d8f" stroke-width="5" stroke-dasharray="10 9"/>
+  <path d="M245 195 C330 195 350 150 430 150" fill="none" stroke="#BF0041" stroke-width="4" stroke-dasharray="9 8"/>
+  <path d="M170 500 H1040" fill="none" stroke="#16324f" stroke-width="11" stroke-linecap="round"/>
+  <rect x="245" y="445" width="210" height="110" rx="14" fill="#d9edf2" stroke="#2a9d8f" stroke-width="5"/>
+  <rect x="570" y="445" width="260" height="110" rx="14" fill="#f8e6ef" stroke="#BF0041" stroke-width="5"/>
+  <rect x="925" y="445" width="180" height="110" rx="14" fill="#d9edf2" stroke="#2a9d8f" stroke-width="5"/>
+  <text x="350" y="510" text-anchor="middle" font-size="30" font-weight="700">exon 1</text>
+  <text x="700" y="510" text-anchor="middle" font-size="30" font-weight="700">intron</text>
+  <text x="1015" y="510" text-anchor="middle" font-size="30" font-weight="700">exon 2</text>
+  <text x="600" y="610" text-anchor="middle" font-size="30">One gene can include exons and introns.</text>
+</g></svg>

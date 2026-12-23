@@ -29,27 +29,25 @@
   for 90 seconds, then mark one revision. Adjacent "Feedback: Direction and Rate" explains
   the three Delta G results and that activation energy still affects rate.
 - Evidence and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect10b-energy.pdf` and
-  the old-view sheets confirm original sequence, diagrams, labels, and credits. The source
-  deck's 31 figure placements and five
-  question/reveal pairs remain ordered. The current Djot has 30 descriptive image references;
-  that count includes revised ATP/reaction artwork and is not a before/after count of the archived
-  deck's figure descriptions. The two original residue drawings,
+  the old-view sheets confirm the original sequence, diagrams, labels, and credits. The source
+  deck's 31 figure placements and five question/reveal pairs remain ordered. The current Djot has
+  30 descriptive image references; that count includes revised ATP/reaction artwork and is not a
+  before/after count of the archived deck's figure descriptions. The two residue drawings,
   `assets/lect10b-energy/polymer-join.drawn.svg` and
   `assets/lect10b-energy/polymer-split.drawn.svg`, are original lecture artwork, not sourced
-  figures. Labels on the energy diagrams and ATP-coupling figures
-  were restored as editable text beside retained art. Two single-figure SVGs restore labels
-  from PDF pages 37-38, `assets/lect10b-energy/free_energy_system.svg` and
-  `assets/lect10b-energy/energy_change_examples.svg`. ATP hydrolysis now uses the labeled
-  OpenStax Biology 2e Figure 6.13 image from the archived section 6.4 DOCX media; its bytes
-  match the local figure index SHA-256
+  figures. The free-energy-system and energy-examples figures are active original course diagrams
+  at `assets/lect10b-energy/free-energy-system.drawn.svg` and
+  `assets/lect10b-energy/free-energy-examples.drawn.svg`; they replace older Pearson figures whose
+  SVG source files remain inactive in the assets folder. The adapted glutamine-coupling and
+  transport/mechanical-work figures are also replaced by active original course diagrams,
+  `atp_coupling.drawn.svg` and `cellular_work.drawn.svg`; the older Pearson SVGs are inactive.
+  ATP hydrolysis uses the labeled OpenStax Biology 2e Figure 6.13 image from the archived section
+  6.4 DOCX media; its bytes match the local figure index SHA-256
   `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`.
-  The adapted Pearson glutamine-coupling figure and transport/mechanical work figure are
-  single-figure SVG crops from source PDF pages 59 and 61, with their labels and visible
-  copyright retained. Native slide text preserves the +3.4, -7.3, and -3.9 kcal/mol accounting
-  and connects it to the glutamine example. The hydrolysis explanation clarifies that net
-  reaction energy, not bond cleavage alone, accounts for release. Slides 59-60 retain the
-  polymer question and answer; slide 66 and the chapter sequence remain in place. The cover maps
-  to OpenStax Chapter 6.
+  Native slide text preserves the +3.4, -7.3, and -3.9 kcal/mol accounting and connects it to
+  the glutamine example. The hydrolysis explanation clarifies that net reaction energy, not bond
+  cleavage alone, accounts for release. Slides 59-60 retain the polymer question and answer; slide
+  66 and the chapter sequence remain in place. The cover maps to OpenStax Chapter 6.
 - Thermodynamics - Slides 33-34 state the Gibbs relationship at fixed temperature and pressure,
   identify enthalpy as &#8710;H, and retain T in Kelvin. Slide 37 distinguishes a closed system's
   minimum G at equilibrium from a reaction's &#8710;G = 0; its prediction notes that forward and
@@ -57,22 +55,12 @@
 - Transfer - [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md) contain the 10B case and key.
 
-### Reaction-coordinate diagrams (slides 41 and 47)
+### Active figure provenance by source slide
 
-- Replaced `assets/lect10b-energy/image_017.jpg` with
-  `assets/lect10b-energy/exergonic.drawn.svg` and
-  `assets/lect10b-energy/image_019.jpg` with
-  `assets/lect10b-energy/endergonic.drawn.svg`; the original image files remain in
-  place. Both new figures are original SVG drawings made for these slides. OpenStax
-  *Biology 2e*, Section 6.2, Figure 6.9 informed the background reaction-coordinate
-  concept only; the figures are not copied from it. Reaction progress is shown on the
-  horizontal axis, not time. No numerical values or reaction mechanism are implied.
-- The matched plots use the same axes, path style, text size, and scale. Each labels
-  free energy (G), reaction progress, reactants, products, the activation-energy rise
-  from reactants to the peak, and the endpoint free-energy change with its sign. The
-  exergonic products finish below reactants (&#8710;G < 0); endergonic products finish
-  above reactants (&#8710;G > 0). The plots use line shape, arrows, words, and signs so
-  color is not needed to interpret them. Their captions ask students to distinguish
-  net direction from the activation barrier; speaker notes give the axis and answer
-  key for both.
+Current Djot uses 30 placements across 28 unique assets. Source slide groups are 4-11, 15, 18, 22-23, 27-29, 38-43, 47-48, 53-55, 59-61, 63, and 65-66. The figures in these groups are original course diagrams by Neil R. Voss, except for the identified textbook image below. The original diagrams are not copied OpenStax figures; the OpenStax sections are conceptual reading sources. Course-drawn topics include energy definition and pathways, metabolism, polymer dehydration/hydrolysis, diver/bear/sled/coaster examples, entropy and living order, free-energy examples, reaction-coordinate plots, respiration/photosynthesis, water reservoirs, ATP structure and coupling, cellular work, and energy cycles. Repeated uses of an asset share one provenance record. The original polymer drawings remain course artwork.
 
+- Source slide 65: `openstax-atp-figure-6-13.jpg`, the OpenStax Biology 2e Figure 6.13 image, extracted from the local section 6.4 DOCX. SHA-256 `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c` matches `_temp/biol301_refresh/book-contact/figure_index.tsv`. Direct source: [OpenStax Biology 2e, section 6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate). The source index reports no separate art credit in the supplied caption. It is an exact-byte textbook image; no image alteration is recorded beyond placement scaling. The credit identifies OpenStax and CC BY-NC-SA 4.0, including NonCommercial, and access at openstax.org.
+- Original course illustrations were informed by assigned OpenStax sections [6.1](https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism), [6.2](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy), [6.3](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics), and [6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate). Those links support concepts and do not imply the drawings reproduce OpenStax artwork.
+- Two reaction-coordinate SVGs on source slides 41 and 47 are original course drawings. OpenStax Biology 2e section 6.2, Figure 6.9 informed the reaction-coordinate concept only; neither SVG copies that figure. Reaction progress is the horizontal axis, not time; no numerical values or reaction mechanism are implied. Matching plots use shared axes and labels, and distinguish activation energy from signed endpoint free-energy change.
+
+Historical Pearson crops and labels removed from a replacement are not active art and are not assigned the replacement's source or rights. No separate credit or license is inferred for original course diagrams.

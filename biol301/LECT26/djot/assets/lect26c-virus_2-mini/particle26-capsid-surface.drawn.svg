@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470">
+<title>Icosahedral capsid surface pattern</title>
+<desc>Three schematic views show a smooth outline, triangular facets, and repeated surface units on a rounded capsid.</desc>
+<g stroke="#24578F" stroke-width="4" stroke-linejoin="round">
+<circle cx="150" cy="235" r="112" fill="#B8DCFF" fill-opacity=".35"/>
+<path d="M66 167L150 123 234 167 262 235 234 303 150 347 66 303 38 235Z" fill="#8EBBE8" fill-opacity=".58" stroke-width="2.5"/><path d="M66 167L150 235 234 167M38 235L150 235 262 235M66 303L150 235 234 303M150 123V235M150 235V347" fill="none" stroke-width="2.5"/>
+<circle cx="410" cy="235" r="112" fill="#D5EAFF" fill-opacity=".22"/>
+<path d="M410 123L494 167 522 235 494 303 410 347 326 303 298 235 326 167Z" fill="#B8DCFF" fill-opacity=".52" stroke-width="2.5"/><path d="M410 123L410 235 494 167M494 167L410 235 522 235M522 235L410 235 494 303M494 303L410 235 410 347M410 347L410 235 326 303M326 303L410 235 298 235M298 235L410 235 326 167M326 167L410 235 410 123" fill="none" stroke-width="2.5"/>
+<circle cx="670" cy="235" r="112" fill="#D5EAFF" fill-opacity=".22"/>
+<g fill="#8EBBE8" stroke-width="2"><circle cx="670" cy="142" r="18"/><circle cx="718" cy="158" r="18"/><circle cx="750" cy="202" r="18"/><circle cx="750" cy="252" r="18"/><circle cx="718" cy="297" r="18"/><circle cx="670" cy="328" r="18"/><circle cx="622" cy="297" r="18"/><circle cx="590" cy="252" r="18"/><circle cx="590" cy="202" r="18"/><circle cx="622" cy="158" r="18"/><circle cx="670" cy="190" r="18"/><circle cx="705" cy="215" r="18"/><circle cx="688" cy="260" r="18"/><circle cx="650" cy="275" r="18"/><circle cx="635" cy="220" r="18"/></g>
+</g>
+</svg>

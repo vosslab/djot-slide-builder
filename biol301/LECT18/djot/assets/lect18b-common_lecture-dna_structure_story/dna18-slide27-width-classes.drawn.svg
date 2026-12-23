@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="879" height="414" viewBox="0 42 900 390"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#17212B}.h{font-size:20px;font-weight:700}.l{font-size:16px;font-weight:700}.s{font-size:15px;fill:#506273}</style><text x="28" y="112" class="l">PURINE + PURINE</text><text x="28" y="237" class="l">PYRIMIDINE + PYRIMIDINE</text><text x="28" y="362" class="l">PURINE + PYRIMIDINE</text>
+<g stroke="#17324D" stroke-width="3">
+
+<path d="M480 95l20-20h40l20 20-20 20h-40zM540 95l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M600 95l20-20h40l20 20-20 20h-40zM660 95l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" />
+
+<path d="M560 220l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M640 220l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" />
+
+<path d="M520 345l20-20h40l20 20-20 20h-40zM580 345l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M640 345l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" /></g>
+<g stroke="#246A96" stroke-width="2" stroke-dasharray="6 5"><line x1="520" y1="62" x2="520" y2="125" /><line x1="760" y1="62" x2="760" y2="125" /><line x1="520" y1="187" x2="520" y2="250" /><line x1="760" y1="187" x2="760" y2="250" /><line x1="520" y1="312" x2="520" y2="375" /><line x1="760" y1="312" x2="760" y2="375" /></g>
+<text x="805" y="101" class="l">too wide</text><text x="805" y="226" class="l">too narrow</text><text x="805" y="351" class="l">uniform</text><text x="640" y="405" text-anchor="middle" class="s">blue guides = width of the mixed pair</text></svg>

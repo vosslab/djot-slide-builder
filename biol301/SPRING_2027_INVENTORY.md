@@ -5,8 +5,8 @@ course view needs no server or network connection. The inventory maps each dated
 Djot source, OpenStax Biology 2e section IDs, slide count, and separate student practice task. The
 practice task is distinct from on-slide exercises. For packet page numbers and OpenStax section
 links, see the [Spring 2027 reading map](practice/SPRING_2027_READING_MAP.md). The
-[teaching guide](SPRING_2027_TEACHING_GUIDE.md) lists the compact `LIVE` route, teaching minutes,
-classroom prompts, and split points.
+[teaching guide](SPRING_2027_TEACHING_GUIDE.md) lists teaching minutes, classroom prompts, and
+source-slide cues and split points.
 
 ## Course orientation
 
@@ -23,19 +23,21 @@ lists Social Justice Day on Mar 11; its class status is unconfirmed. No cancella
 so Mar 11 teaching remains scheduled. LECT26 has no official final-exam slot yet. Finals week
 begins Tue May 4.
 
-The academic decks contain 3,623 slides, including six hidden slides. All 26 announcement decks,
-including Jan 19, are drafts with prompts for date-specific details. Use the editable LIVE decks
-for academic instruction; flat lecture PDFs show answers.
+The academic source decks contain 3,623 slides, including six hidden slides. All 26 announcement
+decks, including Jan 19, contain date-specific prompts. Use the editable
+`LECTNN` source ODPs for academic instruction; their PDF exports show answers.
+For the committee's broader Campbell-to-OpenStax crosswalk, see the
+[general biology chapter mapping](GENERAL_BIOLOGY_CHAPTER_MAPPING.md).
 
-For local figure review, `../output/biol301_spring_2027_figures.tsv` lists each placement's source
-and live slide numbers, label, local OpenStax figure matches, file digests, and verification notes.
+For local figure review, `../output/biol301_spring_2027_figures.tsv` lists each placement's source,
+label, local OpenStax figure matches, file digests, and verification notes.
 A digest match can help identify a local OpenStax figure but does not clear reuse rights. The
 one-page `../output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf` covers the cancer sequence.
 
-Keep the full 17B deck local. Source slides 37-45 contain historical personal reports; the LIVE
-deck and student practice omit them.
+17B source slides 37-46 use fictional examples in place of the personal material in the earlier
+version. Student practice uses separate genome-size comparisons.
 
-The course view has 25 optional compact selections, numbered 02-26. Visible BPQ credits appear 31
+The course calendar covers 25 academic dates, numbered 02-26. Visible BPQ credits appear 33
 times across 28 academic decks. BPQ identifies questions adapted from Neil R. Voss's *Biology
 Problems*, licensed CC BY 4.0. These credits are separate from artwork credits and do not clear
 figure or image rights. The separate instructor practice set has 63 prompts, including 22 BPQ
@@ -145,11 +147,13 @@ exclude symlinks, hidden files, and metadata.
 The Spring 2024 folders document historical topics and formats, not the Spring 2027 sequence or
 permission to reuse. In the lecture table, OpenStax Biology 2e numbers are section IDs matched by
 content, not legacy Spring lecture filenames. The local book copy and both local lecture-slide
-sets are licensed CC BY-NC-SA 4.0. The attribution document covers only the `Biology 2e Lecture
-Slides` set; it does not establish contributors for the second set. Preserve source captions and
-figure provenance, and check figure-specific terms: credits do not show that third-party material
-is covered by the book license. Reused OpenStax material requires its attribution, access-line, and
-share-alike terms. OpenStax and Rice names and marks are excluded from the book license.
+sets are licensed CC BY-NC-SA 4.0. OpenStax material assigned in this course is for noncommercial
+use and requires the applicable attribution, access-line, and share-alike terms. External materials
+may have individual terms recorded in lecture notes. The attribution document covers only the
+`Biology 2e Lecture Slides` set; it does not establish contributors for the second set. Preserve
+source captions and figure provenance, and check figure-specific terms: credits do not show that
+third-party material is covered by the book license. OpenStax and Rice names and marks are excluded
+from the book license.
 
 No reuse license is verified here for the Campbell files or 2024 lecture archive. The repository's
 [classroom fair-use guidance](../docs/CLASSROOM_SLIDE_FAIR_USE.md) explains the rationale for local,
@@ -160,7 +164,7 @@ rights evidence with selected material.
 The three linked course libraries are untouched external references. They informed some instructor
 questions but are not assigned reading. `old/cell_biology` has 53 Markdown files,
 `old/molecular_biology` has 71, and `old/molecular_genetics` has 48. Their 172 files are separate
-from the 63 academic decks and 26 announcement drafts; their targets are outside this course
+from the 63 academic decks and 26 announcement decks; their targets are outside this course
 archive.
 
 ## Writing assignment series

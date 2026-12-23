@@ -1,6 +1,7 @@
 # SVG diagram components
 
-Slides and native ODP text must remain editable. A figure may be a single image object. For a
+In ODP, keep authored slide text editable above transparent objects and slide objects movable;
+labels integral to a figure can remain in its image. A figure may be a single image object. For a
 labeled diagram, use a self-contained SVG with original artwork and vector leaders or arrows.
 Labels may be SVG text, vector paths, or part of the image, as appropriate. Compose one artwork
 image with its associated labels; labels may extend beyond the image rectangle. Size the SVG

@@ -8,126 +8,193 @@ the final practice versions, define current scope and task wording.
 
 ## [lect18a-2027_biol301_announcements.djot](lect18a-2027_biol301_announcements.djot)
 
-This file is an announcements template. Agenda, observance, weather, icebreaker, next-class,
+This is an announcements template. Agenda, observance, weather, icebreaker, next-class,
 course-content, and announcement slides still contain `REPLACEME` instructions. It supplies no
 settled OpenStax reading or content activity; do not treat template prompts as course facts.
 
 ## [lect18b-common_lecture-dna_structure_story.djot](lect18b-common_lecture-dna_structure_story.djot)
 
-Slide 2 cites OpenStax *Biology 2e* sections 14.1, *Historical Basis of Modern Understanding*,
-and 14.2, *DNA Structure and Sequencing*. Use 14.1 for Chargaff's equalities and the historical
-evidence sequence; use 14.2 for complementary purine-pyrimidine pairing, constant helix width,
-and structure. These readings support the stated concepts, not every disputed detail of the
-historical narrative.
+Slide 2 cites OpenStax *Biology 2e* section 14.1, [*Historical Basis of Modern Understanding*](https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding),
+and section 14.2, [*DNA Structure and Sequencing*](https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing). Section 14.1 supports Chargaff's equalities and the
+historical evidence sequence; section 14.2 supports complementary purine-pyrimidine pairing,
+constant helix width, and DNA structure. OpenStax is CC BY-NC-SA 4.0; the NonCommercial condition
+applies to the cited OpenStax material, not to original course artwork. These readings support
+the stated concepts, not every disputed detail of the historical narrative.
 
-The in-slide Chargaff calculation asks for an individual written commitment (60 seconds), partner
-comparison (45 seconds), and revision (30 seconds), followed by a worked reveal. The final
-standalone practice supersedes the draft: given G = 22%, calculate A, T, and C with arithmetic;
-work alone 2 minutes, compare 2 minutes, revise 1 minute. Feedback checks A + T + G + C = 100%,
-A = T, and G = C; the key gives 28%, 28%, 22%, and 22%. The adapted task form comes from the
-Biology Problems project `problems/molecular_biology-problems/chargaff_dna_percent.py` and is
-credited to Neil R. Voss, *Biology Problems*, CC BY 4.0. No new borrowed figure was added; retained
-art and its existing credits remain in `assets/lect18b-common_lecture-dna_structure_story/`.
+The Chargaff calculation on slide 9 asks for an individual written commitment (60 seconds),
+partner comparison (45 seconds), and revision (30 seconds), followed by a worked reveal. The
+standalone practice asks students to calculate A, T, and C from G = 22% with arithmetic: work
+alone 2 minutes, compare 2 minutes, revise 1 minute. Feedback checks A + T + G + C = 100%, A = T,
+and G = C; the key gives 28%, 28%, 22%, and 22%. This adapted task comes from Biology Problems,
+`problems/molecular_biology-problems/chargaff_dna_percent.py`, by Neil R. Voss, CC BY 4.0. The
+lecture's historical values are from Chargaff et al. (1951), "The Composition of the
+Desoxyribonucleic Acid of Salmon Sperm," *JBC* 192:223-230,
+[doi:10.1016/S0021-9258(18)55924-X](https://doi.org/10.1016/S0021-9258(18)55924-X).
+The historical record also draws on Watson and Crick (1953), [doi:10.1038/171737a0](https://doi.org/10.1038/171737a0),
+Franklin and Gosling (1953), [doi:10.1038/171740a0](https://doi.org/10.1038/171740a0),
+Donohue (1956), [doi:10.1073/pnas.42.2.60](https://doi.org/10.1073/pnas.42.2.60), and
+Nature's 2023 [historical review](https://www.nature.com/articles/d41586-023-01313-5).
+
+### Course-authored DNA structure diagrams
+
+Original, transparent course diagrams are by Neil Voss. They use original shapes and labels,
+not traced or copied third-party figures. The `dna_structure.py` recipe in
+`~/nsh/svg-creative-tools/illustrations/biol301/` is the source for the grouped structure
+schematics. Their molecular-site boxes and ring silhouettes are explanatory schematics, not
+complete atom-by-atom structural formulas. The base diagrams do not claim atom-level hydrogen-
+bond geometry. Slides 4-5, 15, 27-28, 30-31, 34-37, 44, 55, and 70 use original evidence-path,
+X-ray method/clue, pair-width, tautomer, base-pair, complementary-strand, model, or dramatization
+figures. Slide 5's X-shaped pattern is a conceptual illustration, not Photo 51; slide 53 reuses
+the exact credited Photo 51 image documented above. Slide 55 reuses the course-authored
+A-T/G-C donor-and-acceptor diagram from `dna18-slide30-watson-crick-pairs.drawn.svg`; slide 63
+uses a native evidence table, not an added figure. Slide 70 uses no film still, actor likeness,
+or poster art. OpenStax and the historical papers are scientific concept references only for
+these original drawings.
+
+Slide 45 uses the actual-atom rendering source
+`assets/lect18b-common_lecture-dna_structure_story/dna18-1bna-atoms.animated.webp`. The Djot's
+`.animated.gif` reference is a virtual export path: the builder creates and embeds a GIF in
+`Pictures/` from the WebP source. The animation uses the 486 deposited ATOM records for chains A
+and B from PDB 1BNA; non-polymer records such as waters are excluded. The original coordinates
+are rigidly rotated around their longitudinal axis. No atom, bond, or residue geometry was
+invented. Chain A is sky blue and chain B teal; the source is 600 x 640 px, 60 frames at 200 ms
+per frame, with transparency. The structure data are CC0. Cite [RCSB PDB 1BNA](https://www.rcsb.org/structure/1BNA)
+and Drew et al. (1981), "Structure of a B-DNA dodecamer: conformation and dynamics," *PNAS*
+78:2179-2183, [doi:10.1073/pnas.78.4.2179](https://doi.org/10.1073/pnas.78.4.2179). This
+replaces the schematic-ladder animation; the rendered atom structure is not a schematic.
+
+### Historical and licensed images
+
+| Slide | Image and source | License and treatment |
+| --- | --- | --- |
+| 12 | Rosalind Franklin, source image credited to Cold Spring Harbor Laboratory (CSHL), [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg). | CC BY-SA 4.0; used without further crop, annotation, or tonal change. |
+| 12 | Maurice Wilkins with a molecular model, King's College London archive, digitized by [Wellcome Collection](https://wellcomecollection.org/works/anxechp8). | CC BY-NC 4.0; the NonCommercial term is stated in the visible slide credit. |
+| 17 | Franklin portrait from the CSHL image above. | CC BY-SA 4.0; visible credit names CSHL and the license. |
+| 18 | Photo 51, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. The crop is from the Wellcome IIIF digitization of the glass plate, catalogued as work s2juwd5r. See [Wellcome record](https://wellcomecollection.org/works/s2juwd5r), [download page](https://wellcomecollection.org/works/s2juwd5r/download), and [King's College London history](https://www.kcl.ac.uk/the-story-behind-photograph-51). | CC BY-NC 4.0. The square crop removes most surrounding plate and scan background; orientation and grayscale tones are retained, and exposure content is unchanged. Visible credit identifies Franklin and Gosling, King's College London Archives / Wellcome, and CC BY-NC 4.0. |
+| 53 | Reuses the exact Photo 51 image from slide 18, made by Rosalind Franklin and Raymond Gosling at King's College London in May 1952. | Same Wellcome IIIF crop and CC BY-NC 4.0 credit as slide 18; the caption identifies the exposure as B-form DNA. |
+| 23 | James D. Watson, National Cancer Institute / NIH, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg); Francis Crick, original photograph Marc Lieberman, cropped derivative by JB Hoang Tam, [Wikimedia file page](https://commons.wikimedia.org/wiki/File:Francis_Crick_crop_(cropped).jpg). | Watson is a U.S. federal-government work in the public domain in the United States, not CC0. Crick is CC BY 2.5. Both are later-life portraits, not period photographs; the on-slide credits name their respective sources and terms. |
+
+Franklin and Gosling's X-ray findings appeared alongside the Watson-Crick model in *Nature* in
+1953. Photo 51 supports a helix; other measurements and collaborators' evidence constrain
+strand number and dimensions. Franklin's contributions received uneven recognition;
+documented exchanges do not settle permission or consent. Do not repeat claims that her work
+was uncredited for decades, first made known by the 1968 memoir, or shared without her knowledge.
+The chronology separates Photo 51 exposure (May 2) from development (May 6); exact archival
+handoff and submission dates remain unverified. The historical summaries distinguish measured
+evidence from later model interpretation. Slide 48 states Franklin was not a 1962 Nobel laureate.
 
 Slides 26 and 32-34 connect pairing specificity to the X-ray width constraint and Chargaff's
-equalities. The original `image_018.jpg` was checked visually: its upper pair is A (left) with T
-(right) and shows two dotted hydrogen bonds; its lower pair is G (left) with C (right) and shows
-three. The displayed counts are for each standard pair in complete double-stranded DNA.
-
-Keep the revised Franklin discussion specific: Photo 51 supports a helix; other measurements and
-collaborators' evidence constrain strand number and dimensions. Franklin and Gosling's X-ray
-findings appeared alongside the Watson-Crick model in Nature in 1953. Her contributions received
-uneven recognition; documented exchanges do not settle permission or consent. Do not repeat the
-older claims that her work was uncredited for decades, first made known by the 1968 memoir, or
-shared without her knowledge. The revised chronology separates Photo 51 exposure (May 2) from
-development (May 6); its exact archival handoff and submission dates remain unverified.
+equalities. The retained pair comparison shows A (left) with T (right) and two dotted hydrogen
+bonds, then G (left) with C (right) and three. These counts are for each standard pair in
+complete double-stranded DNA. Slides 37-38 retain the complementary-sequence problem and reveal
+in their established order.
 
 ## [lect18c-dna_replication.djot](lect18c-dna_replication.djot)
 
-Slide 2 cites sections 14.3-14.6: *Basics of DNA Replication*, *DNA Replication in Prokaryotes*,
-*DNA Replication in Eukaryotes*, and *DNA Repair*. They support replication models, fork mechanics,
-bacterial and eukaryotic examples, telomere replication, proofreading, and DNA repair. Section
-14.6 is also named in feedback and figure citations.
+Slide 2 cites OpenStax *Biology 2e* sections 14.3-14.6: [*Basics of DNA Replication*](https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication),
+[*DNA Replication in Prokaryotes*](https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes),
+[*DNA Replication in Eukaryotes*](https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes), and [*DNA Repair*](https://openstax.org/books/biology-2e/pages/14-6-dna-repair). They support replication models,
+fork mechanics, bacterial and eukaryotic examples, telomere replication, proofreading, and DNA
+repair. OpenStax is CC BY-NC-SA 4.0; the NonCommercial term applies to that source. Slide 2 and
+figure citations preserve the course reading coverage.
 
-The in-class strand-direction task gives 2 minutes to draw and label, 2 minutes to compare, and
-then asks for revision; adjacent feedback traces 5' to 3' polymerase extension. Final practice
-uses a bacterial four-protein fork-triage case: match helicase, single-strand binding protein,
-primase, and ligase to observations; work 3 minutes alone, compare 3 minutes, revise/defend
-2 minutes. Feedback separates opening the duplex, stabilizing open strands, starting synthesis,
-and joining fragments. It adapts `problems/matching_sets/molecular_biology/dna_replication_enzymes-biol_301.yml`
-from the Biology Problems project and is credited to Neil R. Voss, *Biology Problems*, CC BY 4.0;
-the student task also credits OpenStax *Biology 2e*, CC BY-NC-SA 4.0.
+The strand-direction activity on slides 37-38 gives 2 minutes to draw and label, 2 minutes to
+compare, then asks students to revise; feedback traces 5' to 3' polymerase extension. Standalone
+practice uses a bacterial four-protein fork-triage case: match helicase, single-strand binding
+protein, primase, and ligase to observations; work 3 minutes alone, compare 3 minutes, revise
+and defend for 2 minutes. Feedback distinguishes opening the duplex, stabilizing open strands,
+starting synthesis, and joining fragments. It adapts
+`problems/matching_sets/molecular_biology/dna_replication_enzymes-biol_301.yml` from Biology
+Problems and is credited to Neil R. Voss, *Biology Problems*, CC BY 4.0. The student task also
+credits OpenStax *Biology 2e*, CC BY-NC-SA 4.0.
 
-Slides 37-38 pair the original vector schematics `assets/lect18c-dna_replication/fork-prompt.drawn.svg`
-and `assets/lect18c-dna_replication/fork-check.drawn.svg`: the prompt leaves new strands blank,
-and the check shows their directions and ends. OpenStax *Biology 2e* Section 14.4, *DNA Replication
-in Prokaryotes*, supplies the conceptual source for antiparallel template reading and synthesis,
-continuous leading-strand synthesis, and lagging-strand Okazaki fragments; neither schematic
-reproduces OpenStax artwork.
+### Course-authored replication diagrams by recipe
 
-Recovered figures are live assets under `assets/lect18c-dna_replication/`, including
-`lect18c-page-07.svg` through `lect18c-page-24.svg` and later page-specific SVGs. Their source
-locators are the same-numbered pages in the archived Spring 2024 lecture PDF
-`../../old/Current-Unit_3-Spring_2024/lect18c-dna_replication.pdf`. Campbell figures
-retain printed Pearson credits where present; a figure match or accompanying OpenStax text credit
-does not grant figure reuse rights. The original artwork retained from archived PDF pages 65, 67,
-and 68 has no identified creator or printed art credit; its current citations identify the 2024
-lecture page as provenance and leave the art source/license unresolved. The corrected page-specific
-attributions on these figures separate OpenStax text credit from artwork provenance.
+The original course SVGs are authored by Neil Voss with Codex assistance. OpenStax figures are
+not embedded in these diagrams; cited sections supply concepts and carry the CC BY-NC-SA 4.0
+NonCommercial condition.
 
-Slides 79-80 restore Campbell figures 16.19-2 and 16.19-3 from archived Spring 2024 Lecture 18C
-PDF pages 76-77. Each SVG is cropped to the diagram and retains the original strand-end and enzyme
-labels; the existing Campbell/Pearson art credit remains on both slides.
+- `replication_models.py`: slides 8-10 show starting strands, separated templates, and daughter
+  duplexes; slide 12 compares conservative, semiconservative, and dispersive models across two
+  rounds; slide 83 summarizes the branching products. Original strands use blue/teal and new DNA
+  orange. The schematics do not encode measured length or DNA fraction.
+- `nucleotide_addition.py`: slides 31-34 show incoming T paired to template A, the dTTP
+  identification prompt and reveal, and incorporation with pyrophosphate release. Slide 34 leaves
+  a free 3' OH at the growing end. Structural groups and contacts are schematic; no atom-level
+  geometry or distances are implied.
+- `replication_fork.py`: slide 25's fork-protein diagram; slides 37-53's fork prediction,
+  answer, leading/lagging strand and Okazaki-fragment sequence; slides 58-61's review; and slides
+  65-66's replisome and trombone-loop figures. The slide 37 prompt leaves new strands blank; slide
+  38 checks their direction and ends. At a rightward fork, the upper template is read 3' to 5'
+  and the leading strand grows rightward; the lower template supports leftward Okazaki fragments.
+  The looped replisome is a teaching model, not a claim that every organism uses the same protein
+  arrangement.
+- `dna_repair.py`: slides 68, 70-75, and 77-80. The repair-strand diagrams distinguish a
+  terminal mismatch during copying (slides 72-73) from an internal mismatch repaired after
+  copying (slides 68 and 71). Nucleotide excision repair removes a short region from one damaged
+  strand, fills the gap using the intact strand, and seals the nick. Slide 75 uses the Goodsell
+  molecular rendering `assets/lect18c-dna_replication/repair18-75-goodsell.png` of PDB 1KLN, a mutant *E. coli* Klenow-fragment
+  structure bound to duplex DNA. Structural data are CC0 1.0; cite [RCSB PDB 1KLN](https://www.rcsb.org/structure/1KLN)
+  and Beese, Derbyshire, and Steitz (1993), *Science* 260:352-355,
+  [doi:10.1126/science.8469987](https://doi.org/10.1126/science.8469987). The visible credit also
+  names RCSB and Goodsell-Oxillustrate. This is a molecular rendering, not a general polymerase-
+  domain map. The existing slide 70 polymerase-domain image is separate from the repair recipe.
 
 ## [lect18d-telomeres_packaging.djot](lect18d-telomeres_packaging.djot)
 
-Slide 2 cites OpenStax sections 14.2, *DNA Structure and Sequencing* (subsection *DNA Packaging in
-Cells*), 14.3, *DNA Replication*, and 14.5, *DNA Replication in Eukaryotes*. Section 14.2 supports
-compaction and packaging levels; sections 14.3 and 14.5 support replication and telomere
-replication. The claim that the same post-replication chromosome contains no more DNA at the later
-observation depends on the task's stated timing and no-synthesis condition.
+Slide 2 cites OpenStax *Biology 2e* section 14.2, [*DNA Structure and Sequencing*](https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing) (including *DNA Packaging
+in Cells*), section 14.3, [*Basics of DNA Replication*](https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication), and section 14.5, [*DNA Replication in Eukaryotes*](https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes). Section 14.2
+supports compaction and packaging levels; sections 14.3 and 14.5 support replication and
+telomere replication. OpenStax is CC BY-NC-SA 4.0, and the NonCommercial condition applies to
+that source. The claim that a chromosome contains no more DNA at the later observation depends
+on the prompt's timing and no-synthesis condition.
 
-Slides 6-7 deliberately hold the explanation until after students inspect the full-screen
-chromosome-end diagram: slide 6 asks where the gap remains, and slide 7 reuses that figure for the
-gap interpretation and feedback.
+Slides 6-7 ask students to inspect the full-screen chromosome-end diagram before the explanation:
+slide 6 asks where the gap remains, and slide 7 reuses the figure for the gap interpretation
+and feedback. The telomere sequence presents repeat DNA as a buffer against gene loss, then
+explains that unmaintained shortening can eventually expose chromosome ends to damage,
+instability, or cell-cycle arrest. Germline, early-development, cancer, and aging claims are
+qualified rather than presented as universal outcomes or a simple aging clock. Slide 11
+presents a cross-sectional lymphocyte telomere-length trend and prompts discussion of the
+population pattern and individual variation.
 
-The opening telomere sequence describes repeat DNA as a buffer against gene loss, then explains
-that unmaintained shortening can eventually expose chromosome ends to damage, instability, or
-cell-cycle arrest. Germline, early-development, cancer, and aging claims are qualified rather than
-presented as universal outcomes or a simple aging clock. Slide 4 keeps the age cartoon but states
-that telomere length varies among people of the same age, with notes prompting discussion of the
-population trend and individual overlap.
-
-The in-slide "Same DNA, Tighter Packaging?" prompt gives 90 seconds for an individual claim and
-reason, then 90 seconds to compare/revise before feedback. Final practice asks for a corrected
+The "Same DNA, Tighter Packaging?" prompt gives 90 seconds for an individual claim and reason,
+then 90 seconds to compare and revise before feedback. Standalone practice asks for a corrected
 2-3 sentence caption using the timing evidence: 2 minutes alone, 3 minutes with a partner, then
-1 minute to revise. No close BPQ match is listed for telomeres or chromatin packaging; no project
-path or BPQ credit applies.
+1 minute to revise. No close BPQ match is listed for telomeres or chromatin packaging.
 
-Slide 10 restores the 1 micrometer scale bar with a crop of only the chromosome micrograph and
-scale bar from archived Spring 2024 Lecture 18D PDF page 8,
-`../../old/Current-Unit_3-Spring_2024/lect18d-telomeres_packaging.pdf`. The original image remains
-unchanged; the printed 2011 Pearson Education credit is recorded on the slide. Students describe
-where the bright signals sit relative to the chromosome bodies before feedback identifies the end pattern
-with telomere locations. The still image shows location, not shortening over time.
+### Course-authored DNA-end and packaging diagrams by recipe
 
-Slides 20-22 retain the original packaging illustrations and group their 2-, 10-, 30-, 300-,
-700-, and 1,400-nm labels by scale and structure. They identify this hierarchy as the classic
-textbook model. The qualification is based on OpenStax 14.2, *DNA Structure and Sequencing*,
-subsection *DNA Packaging in Cells* (senior contributing authors Mary Ann Clark, Jung Choi, and
-Matthew Douglas; 2018), and ChromEMT, which found disordered 5- to 24-nm chromatin chains in the
-cells examined, including mitotic chromosomes: Ou et al., "ChromEMT: Visualizing 3D chromatin
-structure and compaction in interphase and mitotic cells," *Science* (2017),
-https://pubmed.ncbi.nlm.nih.gov/28751582/. The same model framing was added to the adjacent
-loop-domain description, the structure-order question, feedback, and summary; its answer order
-and the existing ChatGPT attribution remain. The original 2024 PDF and current contact sheets
-were checked for slides 20-22; the embedded Pearson and Wiley credits remain in the images.
+`dna_ends.py` in `~/nsh/svg-creative-tools/illustrations/biol301/` is the reusable source recipe
+for DNA-end diagrams. Original drawings by Neil Voss show strand polarity and terminal
+structures; schematic lengths and spacing are not quantitative. In the active Djot, slides 6-9
+and 13 address the terminal primer, end gap, later replication rounds, telomere buffer, and
+telomerase extension. Slides 31-34 use the separate `nucleotide_questions.py` recipe for the
+strand-direction and nucleotide question/reveal sequence. Figure titles, prompts, and captions
+remain native Djot.
 
-Recovered live artwork includes
-`assets/lect18d-telomeres_packaging/telomere-end-replication.svg`,
-`assets/lect18d-telomeres_packaging/telomere-shortening-rounds.svg`,
-and `assets/lect18d-telomeres_packaging/chromatin-and-chromosome.svg`,
-from archived lecture PDF pages 5, 6, and 24. The first two source pages show no art credit; none
-was inferred. The page-24 recovery retains `Copyright (c) 2006 Pearson Prentice Hall, Inc.`.
-Other embedded Pearson art and credits remain in place. Credits and archival matching do not
-establish broader reuse permission.
+Original course diagrams elsewhere in 18D include topology (slide 4), critical shortening
+(slide 12), cell-lineage trajectories (slide 14), cancer (slide 15), territory/loop organization
+(slide 19), classic packaging and scaffold models (slides 20-22, 26-28), and a schematic
+karyotype (slide 29). Their scientific concepts are checked against the cited OpenStax sections;
+that source's NonCommercial term does not apply to original figures. Slides 20-22 identify the
+classic textbook packaging sequence as a model. The qualification uses OpenStax section 14.2
+and ChromEMT: Ou et al., "ChromEMT: Visualizing 3D chromatin structure and compaction in
+interphase and mitotic cells," *Science* (2017), [PMID 28751582](https://pubmed.ncbi.nlm.nih.gov/28751582/).
+
+Third-party figures in the active deck:
+
+- Slide 10: telomere FISH image by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). Used unaltered for noncommercial teaching. The image shows bright signals at chromosome ends and has no scale bar.
+- Slide 11: Aubert et al. (2012), Figure 2A,
+  [doi:10.1371/journal.pgen.1002696.g002](https://doi.org/10.1371/journal.pgen.1002696.g002),
+  CC BY 4.0. The crop retains measured points, percentile curves, age and telomere-length axes,
+  and n=835. Its cross-sectional age association does not establish a person's age or a
+  within-person rate.
+- Slide 18: David S. Goodsell, [PDB-101 Molecule of the Month: Nucleosome](https://pdb101.rcsb.org/motm/7),
+  CC BY 4.0, DOI [10.2210/rcsb_pdb/mom_2000_7](https://doi.org/10.2210/rcsb_pdb/mom_2000_7);
+  the image illustrates PDB 1AOI.
+
+Slide 29's original karyotype schematic shows 22 autosome pairs and XY and is not diagnostic
+banding. Slide 28 distinguishes DNA amount doubling in S phase from later chromosome
+condensation. Slides 31-34 support the nucleotide addition question sequence, with questions
+and feedback kept in Djot.

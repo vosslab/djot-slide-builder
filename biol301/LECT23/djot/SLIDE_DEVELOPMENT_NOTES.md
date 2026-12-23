@@ -4,8 +4,16 @@
 
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
 (2018), CC BY-NC-SA 4.0. The cited passages support cancer cell-cycle and gene-regulation
-context, not every classification, spread, treatment, or figure claim below. The license does
-not cover retained Pearson artwork.
+context, not every classification, spread, treatment, or figure claim below. The OpenStax license applies only to the material identified with it; it does not grant rights to other artwork.
+
+## Active artwork credit inventory
+
+Slide numbers below follow the current Djot slide order. Concept and data sources are listed separately from artwork sources. Course diagrams with no documented individual creator or license are identified as original course artwork without an invented byline or license grant.
+
+- **23B:** Original BIOL 301 course diagrams are on slides 8, 12, 18, 20, 23, 25, and 26 (second placement); slides 18, 20, and 23 reuse course drawings recorded in the refresh notes. Slide 8's six-capability diagram summarizes the original 2000 framework of Hanahan and Weinberg; the article is its concept source, not copied artwork. Slide 26's telomere micrograph is by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/); it is used unaltered for noncommercial teaching. The telomerase mechanism diagram on slide 26 is original course artwork; OpenStax §14.5 is concept context under CC BY-NC-SA 4.0 (NonCommercial), not its artwork source.
+- **23C:** Original course diagrams: slides 5-7, 9-16, 18-22, and 25-26. Slide 8 uses OpenStax, *Biology 2e*, §42.2, Figure 42.9, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (NonCommercial); the printed source credit names NCI and scale-bar data from Matt Russell. Slide 17 uses Mikael Haggstrom's invasive squamous-cell carcinoma micrograph, [direct source page](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), CC0 1.0; it is copied unchanged. The cited NCI pages on cancer, checkpoint inhibitors, and angiogenesis support concepts, not diagram artwork.
+- **23D:** Original course diagrams and charts: slides 10-21, 24-32, 34-35, 38-39, 41-43, 48-59, 61-65, and 68. Chart values are data, not reused artwork; source publications and their rights are recorded with each chart. Slides 23 (two placements) use normal breast histology by Mikael Haggstrom incorporating de Bel et al., [Commons source](https://commons.wikimedia.org/wiki/File:Normal_breast_histology.png), CC BY 4.0, resized; and Haggstrom's basal-like breast cancer micrograph, [Commons source](https://commons.wikimedia.org/wiki/File:Histopathology_of_basal-like_breast_cancer.jpg), CC0 1.0, resized. Slide 33 uses Wellcome Collection M0011465, [direct Commons source](https://commons.wikimedia.org/wiki/File:Blood_smear_showing_acute_lymphatic_leukaemia._Wellcome_M0011465.jpg), CC BY 4.0, resized and JPEG-compressed. Slide 65 uses the NIAID colorized HPV micrograph, [direct Commons source](https://commons.wikimedia.org/wiki/File:Colorized_electron_micrograph_of_HPV_virus_particles_(teal).jpg), CC BY 2.0, unchanged. Slide 67 uses the NIH HeLa-I micrograph, [direct Commons source](https://commons.wikimedia.org/wiki/File:HeLa-I.jpg), US government work/public domain in the United States, unchanged. Slide 69 uses the circa-1945 Henrietta Lacks portrait from Oregon State University, [direct Commons source](https://commons.wikimedia.org/wiki/File:Henrietta_Lacks.jpg), CC BY-SA 2.0, unchanged.
+- **23E:** Original course diagrams on slides 6-9, 12, 14-15, 19-22, 24-27, 30-42, and 45-48, plus slide 51; repeated placements are the same course assets. External URLs in this deck support factual claims and are not artwork sources. Current evidence does not establish individual creator attribution or a license for these diagrams; no personal byline or license grant is asserted.
 
 ## [lect23b-cancer_1_defined_review.djot](lect23b-cancer_1_defined_review.djot)
 
@@ -24,24 +32,19 @@ The opening slide keeps 2019-2021 mortality evidence and adds 2024 final CDC dat
 Slides 8-11 present the six hallmarks as the historical 2000 model, not a checklist for every
 cancer. Slides 14-15 add a fictional clue-matching case for immune evasion, metabolic rewiring,
 and phenotypic plasticity, then connect those clues to Hanahan's 2026 nine-hallmark framework.
-The lecture credits Hanahan (2026) directly; its retained slide 8 illustration has unconfirmed
-provenance and is not attributed to that paper. The case tests interpretation of supplied clues,
-not diagnosis or a required sequence of cancer traits.
+The lecture credits Hanahan (2026) directly. Slide 8 uses an original BIOL 301 diagram of the
+six hallmarks described by Hanahan and Weinberg (2000); that article is the framework source, not
+the artwork source. The case tests interpretation of supplied clues, not diagnosis or a required
+sequence of cancer traits.
 
-Four figures were recovered from original Spring 2024 PDF pages 12, 13, 15, and 17: oncogene
-activation routes, Ras pathway, p53 pathway, and mutation effects on cell division. Their SVGs
-retain the source labels and visible credit, "Copyright (c) 2008 Pearson Education, Inc.,
-publishing as Pearson Benjamin Cummings." The old visible Fig. 18-20 identifier was removed;
-source identity is recorded by the page and figure description. The other retained illustrations
-remain in source order. In the current deck these figures appear on slides 18, 20, 23, and 25;
-slide 25 is the mutation-effects illustration. Pearson credit is provenance, not an open license.
+The active course diagrams on slides 12, 18, 20, 23, and 25 are original course artwork; slides 18, 20, and 23 reuse course diagrams, and slide 25 uses the refreshed gene-effects diagram. Their visible credit and license status are recorded in the active-artwork inventory below. The old Pearson figures described in earlier archival notes are not active placements for these slides.
 
 ## [lect23c-cancer_2_spread.djot](lect23c-cancer_2_spread.djot)
 
 Sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," give partial
 context for cell-cycle control and tumor development; they do not comprehensively teach
-metastasis. The deck's retained and recovered four-stage figure supplies the invasion, transport,
-and possible distant-establishment sequence. In "Read the Route," students order three
+metastasis. The original course diagram on slide 22 shows invasion, transport, and possible
+distant establishment. In "Read the Route," students order three
 observations and explain why cells in blood alone do not establish successful metastasis: 60
 seconds to commit an order and reason, then 60 seconds to compare with a partner or revise solo.
 Feedback gives C -> A -> B (local invasion, transport, established distant growth). No BPQ match
@@ -53,33 +56,15 @@ inhibitory signal: PD-L1/PD-1 can reduce a response even when recognition occurs
 the ambiguous cluster of yellow cells with the scanning electron micrograph in [OpenStax,
 *Biology 2e*](https://openstax.org/details/books/biology-2e), section 42.2, figure 42.9
 ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The original figure
-credits "(credit: modification of work by NCI; scale-bar data from Matt Russell)." The old
-`image_005.jpg` remains on disk. The new SEM
+credits "(credit: modification of work by NCI; scale-bar data from Matt Russell)." The SEM
 supports a scale question and is identified only as a T lymphocyte; surface texture does not
 identify an antigen target or a T-cell subtype. The spoken debrief estimates roughly six 1 &micro;m
 bars, or about 6 &micro;m, across the cell. Slide 8 retains the NCI "What Is Cancer?" link and
 identifies MHC class I as the display protein without requiring students to memorize its name.
-Slide 9 credits NCI's "Immune Checkpoint Inhibitors." Slide 14 is the malignant-tumor/diffusion
+Slide 9 cites NCI's "Immune Checkpoint Inhibitors." Slide 14 is the malignant-tumor/diffusion
 example; its approximate 1 million cells or 1-2 mm scale is qualified as context-dependent.
 
-The complete metastasis figure was recovered from original Spring 2024 PDF physical slide 22
-(Figure 12.20). It retains four numbered captions and labels for tumor, glandular tissue, blood
-vessel, lymph vessel, cancer cell, and metastatic tumor; the old visible Fig. 12-20 identifier
-was removed. The figure visibly credits "Copyright (c) 2008 Pearson Education, Inc., publishing
-as Pearson Benjamin Cummings." Other imported figures stay in their original assets and order;
-no new source credit was inferred for them. Pearson credit does not grant open reuse rights.
-Slide 7 now guides the reader from the body inset to the colon-wall cutaway and its epithelial
-lining. Slide 18 compares the small localized mass and nearby signaling molecules with new vessel
-branches growing toward and into the tumor, naming angiogenesis and the growth support it can
-provide; it also states that vessel growth alone does not establish metastasis. The existing
-source images and credits remain unchanged.
-
-Archive comparison identifies the body/colon image on slide 7 as Figure 18-22a (Spring 2024 PDF
-physical slide 6); the other repeated "Figure 18.22" speaker notes were attached to unrelated
-images and have been replaced with visual cues. The Spring 2024 PDF's Figure 18-22b/c/d images
-remain the polyp, adenoma, and carcinoma stages. Slide 20 uses the Wiley epithelial carcinogenesis
-figure, whose visible 2010 Wiley credit remains in the image; the mismatched NCI angiogenesis note
-(including its literal `<number>` placeholder) was not evidence of that figure's source.
+Current slides 7, 18, 20, 22, and 25 use original course diagrams. The current source does not establish an individual artist credit or license grant for these images. The diagrams preserve the colon-wall context, polyp and adenoma stages, invasion, and angiogenesis. Slide 18 states that vessel growth can support tumor growth but does not establish metastasis.
 
 ## [lect23d-cancer_3_types.djot](lect23d-cancer_3_types.djot)
 
@@ -91,67 +76,38 @@ based on tissue or cell of origin; an organ name does not classify every tumor t
 practice 23D key leaves melanoma underdetermined from the supplied clues. No BPQ material was
 added.
 
-The original vector chart `assets/lect23d-cancer_3_types/cancer-estimates-2020.drawn.svg` presents
-American Cancer Society, *Cancer Facts & Figures 2020* estimates for female breast, male breast,
-and prostate cancer. Case and death counts use separate bar scales and are comparable only within
-their respective panels. Existing image files and visible credits remain in place. The funding/
-death graphic `image_016.png` is undated and unidentified: its "Death Rates" label has no
-denominator, population, or time span, and the funding scope is undefined. Its source and meaning
-remain unresolved; it cannot support a validated funding-per-death ranking or a 2020 date. No
-credit or provenance was inferred for this graphic.
+Slides 10-12, 13-21, 25, and 38 use original course charts based on cited source values; the source publications are data sources, not figure-art credits. Slide 26 uses an original evidence-check diagram. The charts state their source, units, population, and period where supported; data sources and limits are linked from each slide.
 
-Slides 11-18 now ask readers to interpret the retained incidence, mortality, stage-survival,
-survival-trend, projected-death, historical-rate, and smoking-attributed-death figures. Slides 11
-and 12 retain the 2015-2019 period, but their raster tables have no visible source credit or
-population definition; those omissions remain unresolved and are not filled by inference. Slide
-13's stage estimates are group-level five-year relative survival values, not individual
-predictions. Slide 14 qualifies a rise in measured survival: treatment advances could contribute,
-but the trend does not isolate causes, and lead-time bias can change measured survival time
-without delaying death (National Cancer Institute, "What Screening Statistics Mean," https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean).
-Slide 15's avoided-death totals compare actual counts with projected counts under held-constant
-death rates (American Cancer Society, *Cancer Statistics 2011*, Fig. 7,
-https://doi.org/10.3322/caac.20121). Slides 16 and 17 emphasize age-adjusted historical rates and
-their timing; the figures note coding changes affect some site series. Slide 18 distinguishes
-annual deaths estimated attributable to smoking from other deaths, in thousands, for 2000-2004.
-The figure images and their printed credits are retained.
+Slide 10 replaces two miniature plots with an editable table based on the American Cancer Society estimates: female breast, female group, 126.0 age-adjusted incidence events per 100,000 (2013-2017) and 281,550 projected invasive cases in 2021; lung and bronchus, both sexes, 58.4 and 235,760; prostate, male group, 104.6 and 248,530. The rates are U.S. historical, age-adjusted rates; the case counts are projections rounded to the nearest 10. A rate alone cannot yield a count without the relevant population size and age distribution. The sex groups differ across sites, and the rate and count periods are not the same.
 
-Slides 29 and 30 retain their original historical tobacco graphs. Slide 29 now asks students to
-compare the male lung-cancer mortality peak with the cigarette-consumption peak while noting
-their unlike units; its notes identify the mortality series as age-adjusted. Slide 30's source
-JPEG had been shown twice at full width after its original crops were lost. The new
-`assets/lect23d-cancer_3_types/tobacco-relative-risk.svg` uses that JPEG once to restore the
-original crop of all three relative-risk bar panels and their y-axis, plus the separate bottom
-crop containing the intact `© 2012 Pearson Education, Inc.` credit. Its notes guide students to
-read only the shown data and the reversed age order in the middle panel. The credit is retained
-as source attribution, not as an open reuse license.
+Slide 11 replaces two miniature plots with an editable table from the same source: female breast, female group, 20.1 age-adjusted deaths per 100,000 (2014-2018) and 43,600 projected deaths in 2021; lung and bronchus, both sexes, 38.5 and 131,880; prostate, male group, 19.0 and 34,130. Counts are projections rounded to the nearest 10. These population measures describe patterns in their stated groups and periods; they do not determine an individual's prognosis. Source citation: Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-33. January 2021 print issue. doi:10.3322/caac.21654.
+
+Slides 41-43 cover inherited susceptibility. Slide 41 gives the NCI estimate that about 5-10% of cancers may be caused by inherited harmful genetic changes and uses an anonymized pedigree course drawing. Slide 42 shows the percentage of sampled cases carrying rare germline truncation variants among 114 cancer-susceptibility genes in 12 TCGA groups: ovarian 19%, stomach 11%, breast 9%, prostate 8%, lung squamous cell carcinoma 8%, low-grade glioma 8%, head and neck 8%, uterine corpus endometrial carcinoma 7%, lung adenocarcinoma 7%, kidney clear cell carcinoma 5%, glioblastoma 4%, and acute myeloid leukemia 4%. These are not individual risks, population incidence, or proof of causation. Sources: Lu et al., *Nature Communications* 6, 10086 (2015), Fig. 1c ([article](https://doi.org/10.1038/ncomms10086)); [MDedge report of the study](https://www.mdedge.com/hematologytimes/article/187385/leukemia-myelodysplasia-transplantation/study-reveals-germline); and [MedlinePlus Genetics, APC](https://medlineplus.gov/genetics/gene/apc/). Slide 43 uses a course schematic to show that inherited susceptibility is not certainty. The NCI estimate and TCGA percentages answer different questions.
+
+Slide 52 presents an editable comparison table for benzene, aflatoxin B1, and acrylamide, with human evidence linked to [NCI benzene](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/benzene), [NCI aflatoxins](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/aflatoxins), and [NCI acrylamide](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/acrylamide-fact-sheet). It makes no dose or laboratory claim.
+
+Slide 13 presents group-level five-year relative survival, not an individual prediction. Slide 14 notes that measured survival can rise without delaying death and links to NCI, "What Screening Statistics Mean" (https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean). Slide 15 cites the ACS avoided-deaths estimate (https://doi.org/10.3322/caac.20121), a comparison with projected counts under held-constant death rates, not a count of individually prevented deaths. Slides 16 and 17 show age-adjusted historical rates and note that coding changes affect some site series. Slide 18 distinguishes annual smoking-attributable estimates from all deaths.
+
+Slides 29 and 30 use original course diagrams. Slide 29 compares cigarette consumption with age-adjusted male and female lung-cancer death rates; the unlike units support a timing comparison, not a direct numerical comparison. Slide 30 shows qualitative relative-risk directions only; numeric estimates and their source are not asserted.
 
 ## [lect23e-cancer_4_treatment.djot](lect23e-cancer_4_treatment.djot)
 
 OpenStax sections 10.4 and 16.7 give cell-cycle, tumor-suppressor, and altered-gene-expression
 context; they do not comprehensively cover treatment modalities, selectivity, or clinical
-outcomes. In the live route, LIVE 31 shows target recognition and a separate PD-1 inhibitory
-contact. LIVE 32 shows an antibody blocking the inhibitory contact; LIVE 33 introduces a CAR
-that changes target recognition; LIVE 34-35 compare the two. Treat the labels as optional; focus
-on what changes. Keep possible effects on healthy cells with the same marker in view. LIVE 38-39
-use fictional infection and lysis counts; students write one supported and one unsupported
-conclusion in 2 minutes, compare for 2 minutes, and revise for 1 minute. These observations do
+outcomes. Slides 25-27 distinguish target recognition, a separate PD-1 inhibitory contact, and
+CAR-mediated surface-target recognition. Treat the labels as optional; focus on what changes.
+Keep possible effects on healthy cells with the same marker in view. Slides 43-44 use fictional
+infection and lysis counts; students write one supported and one unsupported conclusion in 2
+minutes, compare for 2 minutes, and revise for 1 minute. These observations do
 not establish a mechanism or real treatment behavior. No BPQ material was used. The standalone
 transfer is 23E, "Compare treatment selectivity," in the linked Unit 3 practice; it compares
 fictional affected-cell fractions across tumor/healthy populations and dividing/resting states,
 then asks students to distinguish checkpoint blockade from CAR recognition.
 
-No additional archival figure was newly borrowed or reconstructed. Original assets and visible
-credits remain, with the noted teaching-placement change for `image_016.png`. The new diagrams on
-slides 25-27 are original course teaching materials, separate from the retained archival items.
-The lymphoma cartoon is a joke, not a clinical case report; adjacent text qualifies treatment
-effects as variable. Archive figures and historical examples keep their own credit and rights;
-the new diagrams do not change those rights.
-Slide 18 had an inherited categorization error: `image_010.png` depicted marrow transplantation as
-a local tumor treatment. The original PNG remains in the asset folder but is no longer used for
-instruction. Its replacement is native editable text separating local action (surgery and
-external-beam radiation), systemic action (some therapies that travel through blood), and the
-distinct restoration role of blood stem cell transplantation. The slide retains primary and
-metastatic disease context; notes retain other approaches. NCI distinguishes local surgery and
+The active diagrams on slides 6-9, 12, 14-15, 19-22, 24-27, 30-42, and 45-48, plus slide 51, are original course artwork. External links support factual claims and do not identify the diagram artist or set a license. The current record does not establish personal attribution or a license grant for these diagrams. The lymphoma cartoon is a joke, not a clinical case report; adjacent text qualifies treatment effects as variable.
+Treatment notes distinguish local action (surgery and external-beam radiation), systemic action
+(some therapies that travel through blood), and the distinct restoration role of blood stem cell
+transplantation. NCI distinguishes local surgery and
 external-beam radiation from systemic therapies that travel through blood; its stem-cell transplant
 overview describes restoring blood-cell production. Sources: [NCI, surgery](https://www.cancer.gov/about-cancer/treatment/types/surgery),
 [NCI, radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy),
@@ -160,34 +116,24 @@ and [NCI, stem cell transplant](https://www.cancer.gov/about-cancer/treatment/ty
 
 Evidence notes now distinguish the archived 2015-2020 PubMed count (792,367 records; about 361/day across 2,192 days) from a live count; the line chart asks students to describe the pattern without claiming a cause. RPCB planned 193 experiments from 53 papers and completed 50 experiments from 23 papers; its positive-effect summaries use effects and criteria as units, not papers ([project](https://www.cos.io/rpcb), [replication results](https://doi.org/10.7554/eLife.71601)). Screening examples, diagnostic evaluation, and marker tests are distinguished. CT dose figures are typical estimates with variation ([RadiologyInfo](https://www.radiologyinfo.org/en/info/safety-xray)); the PSA and CA 27.29 slides identify limits on interpreting markers. Radiation side effects are tied to treated area, transplant is described as restoring blood-cell production, and the treatment section title now covers established and emerging approaches.
 
-The two retained RPCB archive graphics on slide 9 each have their own top panel; the open-data
-question sits below them, since availability of shared data does not establish whether an
-experiment replicated. The slide notes keep the study's limited sample in view. Slide 15 labels
-the retained PSA ranges as historical: group ranges do not diagnose an individual or define
-biological rules.
+Slide 9 places the RPCB open-data question below two original course graphics; shared data do not
+establish whether an experiment replicated. Slide 15 labels PSA ranges as historical: group
+ranges do not diagnose an individual or define biological rules.
 
 Slides 24-29 compare treatment approaches and distinguish immune recognition from inhibition.
-Slide 25 uses the original `pd1-engaged.drawn.svg` close-up again in slide 26's comparison. The
-archived immune-cycle `image_016.png` remains in the asset folder but is no longer used at that
-teaching placement. Slide 26's `pd1-signals.drawn.svg` shows blockade reducing an inhibitory
-signal while recognition stays the same; slide 27's `car-recognition.drawn.svg` shows a CAR
-changing surface-target recognition. Slides 28-29 apply that distinction and keep risks and
-variable responses in view. These course SVGs are images in the editable ODP, not ODP shape-level
-artwork, and remain separate from retained archival items.
-The lecture directly credits NCI's online immune-checkpoint and CAR T-cell sources. Slide 32
-covers targeted therapies. The mutation-count illustration and driver/passenger question are on
-slide 33; counts alone do not identify which changes contribute to growth ([NCI, drivers and
-passengers](https://www.cancer.gov/ccg/blog/2019/from-variants-to-functions-new-strategies-for-the-interpretation-of-cancer-genomes)).
+Slides 25-27 use original course diagrams to show contact, checkpoint blockade, and CAR-mediated
+recognition; the cited NCI pages support the treatment context. The activity and feedback keep
+risks and variable responses in view. Slide 32 covers targeted therapies. Slide 33 asks which
+cells changed in gene therapy; its linked NCI source discusses drivers and passengers
+([NCI](https://www.cancer.gov/ccg/blog/2019/from-variants-to-functions-new-strategies-for-the-interpretation-of-cancer-genomes)).
 Slides 42-44 distinguish tumor-targeting viruses from a fictional selectivity observation; slide
 46 distinguishes an immune-cell vector used for CAR T-cell therapy from a virus acting directly
 on a tumor. The activity uses invented counts, not patient data, and supports no mechanism or
 real-treatment prediction. The original lymphoma cartoon is a joke, not a clinical case report.
 
-Slides 51-54 retain the original six-hallmark framing and colored subheads; slide 51's archival
-image is distinct from the course diagrams on slides 25-27. The traits are possibilities, not
-properties of every cancer. The few-millimeter diffusion observation remains in slide 54 speaker
-notes as an approximate constraint, not a universal cutoff. Retained archive items keep their
-existing credits and unresolved rights; no current license is inferred for them. Slides 55-56
+Slides 51-54 present the original six-hallmark framing with original course diagrams; the traits
+are possibilities, not properties of every cancer. The few-millimeter diffusion observation
+remains in slide 54 speaker notes as an approximate constraint, not a universal cutoff. Slides 55-56
 summarize the comparison between the classical six and newer capabilities, and the recognition
 versus inhibition distinction. The instructor guide is
 `output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf`.

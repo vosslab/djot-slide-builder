@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="961.905" height="466.526" viewBox="86.484 88.618 961.905 466.526">
+<title>Electronegativity trend</title><desc>Schematic ranking: fluorine is high; francium is low. No numerical scale shown.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
+
+<path d="M160 480 L1000 165" stroke="#4f8299" stroke-width="13" stroke-linecap="round" /><path d="M160 480 L1000 165" stroke="#ffffff" stroke-width="3" stroke-dasharray="16 18" />
+<circle cx="160" cy="480" r="26" fill="#d5b86b" class="atom" /><circle cx="1000" cy="165" r="26" fill="#86b9dc" class="atom" />
+<text class="label" x="95" y="545">lower</text><text class="label" x="940" y="120">higher</text><text class="head" x="105" y="430">Fr</text><text class="head" x="1020" y="210">F</text>
+<text class="label" x="360" y="380">increases across this schematic</text></svg>

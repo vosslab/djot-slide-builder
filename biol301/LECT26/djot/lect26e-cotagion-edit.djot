@@ -1,5 +1,3 @@
-color-theme: genetics
-
 === layout: title-slide
 
 # Lecture 26E
@@ -11,6 +9,8 @@ color-theme: genetics
 ## Dr. Neil Voss
 
 ## April 29, 2027
+
+
 
 === layout: bookend
 
@@ -25,6 +25,8 @@ color-theme: genetics
 @citation
 
 OpenStax, _Biology 2e_, sections 21.1-21.3 for context.
+
+
 
 === layout: one-panel
 
@@ -46,6 +48,8 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 Frame this deck as a historical media-literacy case. Do not present its dated estimates, disease claims, or treatment coverage as current guidance. Keep the class focus on source type, date, evidence, and uncertainty.
 
+
+
 === layout: one-panel
 
 # *Definitions*
@@ -60,11 +64,13 @@ Headline: 40 cases. What else do you need to call it an outbreak?
 
 @citation
 
-[CDC, Principles of Epidemiology, Lesson 1, Section 11](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html)
+CDC, Principles of Epidemiology, Lesson 1, Section 11.
 
 @speaker-notes
 
 Expected response: compare 40 cases with the expected level for the relevant population, place, and time; the count alone is not enough.
+
+
 
 === layout: one-panel
 
@@ -80,11 +86,13 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @citation
 
-[WHO, naming the disease and virus (February 11, 2020)](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/naming-the-coronavirus-disease-%28covid-2019%29-and-the-virus-that-causes-it); [Coronavirus Study Group, DOI](https://doi.org/10.1101/2020.02.07.937862)
+WHO (February 11, 2020); Coronavirus Study Group (2020).
 
 === layout: section
 
 # Why did WHO describe COVID-19 as a pandemic in March 2020?
+
+
 
 === layout: one-panel
 
@@ -92,7 +100,9 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @body
 
-![Poster for the 2011 film Contagion, with an ensemble cast above the tagline Nothing Spreads Like Fear](assets/lect26e-cotagion-edit/image_001.png)
+![Original illustration of a film reel and strip, representing a cinema object](assets/lect26e-media26-first/media26-contagion-film-object.svg)
+
+
 
 === layout: one-panel
 
@@ -107,15 +117,19 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @citation
 
-[WHO, March 11, 2020 briefing](https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020); [WHO SAGO origins assessment (2025)](https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19).
+WHO (March 11, 2020); WHO SAGO origins assessment (2025).
 
 @speaker-notes
 
 Keep the film's invented MEV-1 origin separate from scientific uncertainty about SARS-CoV-2 origins. Do not present the fictional plot as a confirmed zoonotic route.
 
+
+
 === layout: section
 
 # Zoonosis
+
+
 
 === layout: one-panel
 
@@ -126,13 +140,7 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 - "If you cut down trees, it changes the behavior of bats. The bats interact with swine, \[which are\] being raised for consumption, and humans then interact with infected swine as part of food preparations.&#8221;
 - Rebecca Katz, director of the Center for Global Health Science and Security at Georgetown University
 
-=== layout: one-panel
 
-# *Zoonosis*
-
-@body
-
-![Zoonosis pathway](assets/lect26e-cotagion-edit/zoonosis-figure-plain.svg)
 
 === layout: one-panel
 
@@ -140,7 +148,9 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @body
 
-![Zoonosis pathway with reservoir hosts label](assets/lect26e-cotagion-edit/zoonosis-figure-reservoir.svg)
+![Original conceptual sequence with bat, pig, and person symbols](assets/lect26e-media26-first/media26-zoonosis-plain.svg)
+
+
 
 === layout: one-panel
 
@@ -148,7 +158,9 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @body
 
-![Zoonosis pathway with amplifier hosts label](assets/lect26e-cotagion-edit/zoonosis-figure-amplifier.svg)
+![Original conceptual sequence highlighting the bat symbol](assets/lect26e-media26-first/media26-zoonosis-reservoir.svg)
+
+
 
 === layout: one-panel
 
@@ -156,7 +168,19 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @body
 
-![Zoonosis pathway with humans label](assets/lect26e-cotagion-edit/zoonosis-figure-humans.svg)
+![Original conceptual sequence highlighting the pig symbol](assets/lect26e-media26-first/media26-zoonosis-amplifier.svg)
+
+
+
+=== layout: one-panel
+
+# *Zoonosis*
+
+@body
+
+![Original conceptual sequence highlighting the person symbol](assets/lect26e-media26-first/media26-zoonosis-humans.svg)
+
+
 
 === layout: two-panels
 
@@ -172,6 +196,8 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 - SARS-CoV-2 was first reported in China.
 - Its exact pathway remains unresolved; evidence favors zoonotic spillover.
 - Case-fatality estimates depend on time, population, and case definition.
+
+
 
 === layout: one-panel
 
@@ -190,11 +216,13 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @citation
 
-[China CDC Weekly (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/); [NEJM (2020)](https://www.nejm.org/doi/10.1056/NEJMe2002387). Different populations and case definitions; these are not direct comparisons.
+China CDC Weekly (2020); NEJM (2020). Estimates vary by setting.
 
 @speaker-notes
 
 These historical values come from different sources, dates, populations, and case definitions; they are not directly comparable, are not infection-fatality rates, and are not fixed viral properties. For SARS-CoV-2, 2.3% is 1,023 deaths among 44,672 confirmed cases reported by China CDC Weekly through February 11, 2020. This is an early reported-case estimate, not a timeless rate. The US seasonal-flu example is the historical ~0.1% case-fatality estimate discussed by NEJM in 2020; it replaces the original 0.1-0.2% range. Ebola's 50% is WHO's average case-fatality rate across outbreaks; ~40% is the approximate ratio in the 2014-16 West Africa outbreak (>28,600 cases and 11,325 deaths). The earlier source labels the event 2013-16; WHO's situation page labels it 2014-16: https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-west-africa. Sources retained from the original comparison: SARS-CoV-1, Venkatesh and Memish (2004) and Munster et al. (2020); MERS-CoV, Munster et al. (2020); US seasonal flu, CDC (publication date unspecified in the original); Ebola, WHO (2020) and Shultz et al. (2016); SARS-CoV-2, China CDC Weekly (2020), https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/; the WHO-China Joint Mission report (published February 28, 2020), https://www.who.int/publications/i/item/report-of-the-who-china-joint-mission-on-coronavirus-disease-2019-%28Covid-19%29, and WHO, "COVID-19: A call to address non-communicable diseases" (2020), https://www.who.int/china/news/feature-stories/detail/covid-19-a-call-to-address-non-communicable-diseases, retained as historical context, not as sources for the 2.3% count; US flu, NEJM (2020), https://www.nejm.org/doi/10.1056/NEJMe2002387; fictional MEV-1, *Contagion* (2011). WHO's 2025 origin assessment says evidence favors zoonotic spillover while the exact pathway remains unresolved: https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19. The film route and mortality figure are fictional, not outbreak estimates.
+
+
 
 === layout: two-panels
 
@@ -219,6 +247,8 @@ Label one item as fiction, report, estimate, or opinion.
 
 Students should point to a particular item in the preceding comparison or table. Ask them to separate a movie premise from the historical research claims and from an evaluative judgment. Do not invite a present-day medical conclusion.
 
+
+
 === layout: one-panel
 
 # Feedback: Match The Claim To Its Source
@@ -237,6 +267,8 @@ Students should point to a particular item in the preceding comparison or table.
 
 The MEV-1 route and values belong to the fictional film, not an outbreak report. WHO's Ebola figures are a historical report from the 2014-16 West Africa outbreak: 11,325 deaths among more than 28,600 cases. Counts depend on the population and case definition. China CDC Weekly reported 1,023 deaths among 44,672 confirmed cases through February 11, 2020; 2.3% is an early reported-case estimate, not an infection-fatality rate or a fixed viral property. These figures come from different sources, dates, populations, and case definitions, so they are not directly comparable. A date and source identify what was reported; they do not by themselves establish that a claim is correct or current. Ask which evidence phrase changed after discussion.
 
+
+
 === layout: one-panel
 
 # *SARS-CoV-2*
@@ -252,6 +284,8 @@ The MEV-1 route and values belong to the fictional film, not an outbreak report.
 
 This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-CoV-2 in the same species as SARS-CoV. WHO's 2025 SAGO assessment says the evidence favors animal spillover, but the precise route remains uncertain: https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19. Do not present a definitive route of emergence.
 
+
+
 === layout: two-panels
 
 @left
@@ -262,6 +296,12 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 @right
 
 ![Diagram traces virus and disease names across the CSG, ICTV, and WHO, including MERS, SARS, and COVID-19](assets/lect26e-cotagion-edit/image_003.png)
+
+@citation
+
+Coronaviridae Study Group (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); unchanged.
+
+
 
 === layout: two-panels
 
@@ -274,9 +314,17 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 ![Branching coronavirus tree compares virus relationships with a list of species names](assets/lect26e-cotagion-edit/image_004.png)
 
+@citation
+
+Coronaviridae Study Group (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); unchanged.
+
+
+
 === layout: section
 
 # Movie Clip: Contagion (2011) - Fomites
+
+
 
 === layout: one-panel
 
@@ -290,7 +338,7 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 @citation
 
-[CDC, "Similarities and Differences between Flu and COVID-19"](https://www.cdc.gov/flu/about/flu-vs-covid19.html).
+CDC, Similarities and Differences between Flu and COVID-19.
 
 === layout: one-panel
 
@@ -300,6 +348,8 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 - Respiratory particles are the primary route of COVID-19 transmission.
 - Fomites help us analyze the film, but they are not the primary route of COVID-19 transmission.
+
+
 
 === layout: two-panels
 
@@ -311,7 +361,9 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 @right
 
-![Poster for the 2011 film Contagion, with an ensemble cast above the tagline Nothing Spreads Like Fear](assets/lect26e-cotagion-edit/image_001.png)
+![Original illustration of a film reel and strip, representing a cinema object](assets/lect26e-media26-first/media26-contagion-film-object.svg)
+
+
 
 === layout: two-panels
 
@@ -323,7 +375,9 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 @right
 
-![Poster for the 1995 film Outbreak, with three cast portraits and the title against a red background](assets/lect26e-cotagion-edit/image_005.png)
+![Original illustration of a protective suit displayed in a sealed room](assets/lect26e-media26-first/media26-outbreak-safety-object.svg)
+
+
 
 === layout: one-panel
 
@@ -334,17 +388,25 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 - Yeah, that was dumb. He exposed that man to everything on his suit.
 - &#8220;Truly, this guy should know better,&#8221; Amman says.
 
+
+
 === layout: section
 
 # Movie Clip: Outbreak (1995) - Hazmat suit public
+
+
 
 === layout: section
 
 # R~0~ factor
 
+
+
 === layout: section
 
 # Movie Clip: Contagion (2011) - R-naught
+
+
 
 === layout: one-panel
 
@@ -354,6 +416,8 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 - R~0~ is the model-based average number of secondary infections from one infection in a susceptible population under stated conditions.
 - It is not a fixed viral property or a measure of severity. Its value does not apply unchanged across settings.
+
+
 
 === layout: stacked-panels
 
@@ -368,50 +432,79 @@ This 2020 paper compares SARS-CoV-2 with SARS-CoV and MERS-CoV and places SARS-C
 
 - [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number)
 
+
+
 === layout: one-panel
 
 
 @body
 
-![Two fictional transmission trees compare Ebola and SARS, with one blue starting figure and red descendants](assets/lect26e-cotagion-edit/image_006.png)
+![Illustrative branching from one starting case](assets/lect26e-cotagion-edit/curve26-transmission-tree.svg)
+
+Illustrative branching only; not observed disease transmission counts.
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Historical graph shows symptom-free infection proportions declining over 28 days, with percentile and mean curves](assets/lect26e-cotagion-edit/image_007.png)
+![Schematic symptom-onset timeline, not source data](assets/lect26e-cotagion-edit/curve26-symptom-timeline.svg)
 
-=== layout: two-panels
+Conceptual time-course only; these curves are not fitted data.
+
+Schematic only; no observed proportions are plotted.
+
+
+
+=== layout: one-panel
 
 # COVID-19 R~0~
 
-@left
+@body
 
-- An early 2020 WHO-China report estimated R~0~ at 2-2.5 under its model and conditions.
-- R~t~ changes over time and with conditions. Neither number measures severity.
+- *R~0~*: average secondary infections in a fully susceptible population under stated model conditions.
+- *R~t~*: average secondary infections under conditions at a particular time. Below 1, transmission declines on average.
+- *Severity* asks how ill infected people become. It is separate from transmission.
+- Historical WHO-China example (2020): estimated R~0~ was 2-2.5; about 80% of laboratory-confirmed cases had mild to moderate disease.
 
-@right
+@citation
 
-![Historical table lists diseases, transmission categories, and estimated basic reproduction numbers](assets/lect26e-cotagion-edit/image_008.png)
+WHO-China Joint Mission (2020), report, p. 12.
+
+
+
+=== layout: one-panel
+
+@body
+
+![Historical 2020 infographic projections for three exposure scenarios at days 5 and 30](assets/lect26e-cotagion-edit/curve26-exposure-projections.svg)
+
+The 2020 illustration assumes five-day generations. Day-5 values (2.5, 1.25, 0.625) are average new infections, not cumulative totals. Summing 1 + r + ... + r^6^ gives about 406, 15, and 2.57 by day 30. These are historical model outputs, not measurements or forecasts; fractional values are averages, not literal people.
+
+@citation
+
+Abedi, Global News (March 20, 2020); graphic by Signer and Warshaw.
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Historical infographic contrasts projected case counts after five and thirty days under two exposure scenarios](assets/lect26e-cotagion-edit/image_009.png)
+![Two illustrative transmission branching patterns, not disease-specific](assets/lect26e-cotagion-edit/curve26-transmission-contrast.svg)
 
-=== layout: one-panel
+Conceptual branching patterns only; these are not observed counts.
 
 
-@body
-
-![Cartoon transmission trees compare Ebola and SARS, with a blue starting figure and increasing red branches](assets/lect26e-cotagion-edit/image_010.png)
 
 === layout: section
 
 # Incubation Period
+
+
 
 === layout: one-panel
 
@@ -429,11 +522,13 @@ A shorter serial interval is consistent with some transmission before symptoms. 
 
 @citation
 
-[Nishiura et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/32145466/); [CDC MMWR (2020), Singapore early cases](https://www.cdc.gov/mmwr/volumes/69/wr/mm6914e1.htm).
+Nishiura et al. (2020); CDC MMWR, Singapore early cases (2020).
 
 @speaker-notes
 
 In the 2020 Singapore investigation, 6.4% of 157 local cases were attributed to presymptomatic transmission. This is a finding from that investigation, not a general estimate for all settings.
+
+
 
 === layout: stacked-panels
 
@@ -447,6 +542,8 @@ In the 2020 Singapore investigation, 6.4% of 157 local cases were attributed to 
 @bottom
 
 - [CDC QuickLearn: Exposure](https://www.cdc.gov/training/QuickLearns/exposure/2.html)
+
+
 
 === layout: one-panel
 
@@ -465,6 +562,8 @@ In the 2020 Singapore investigation, 6.4% of 157 local cases were attributed to 
 
 Researchers estimated the early 2020 incubation period from 181 confirmed cases with identifiable exposure and symptom-onset windows. These are historical estimates, not current isolation or monitoring guidance.
 
+
+
 === layout: two-panels
 
 @left
@@ -474,11 +573,21 @@ Researchers estimated the early 2020 incubation period from 181 confirmed cases 
 
 @right
 
-![Early 2020 graph shows the estimated proportion of symptomatic infections yet to develop symptoms over 28 days](assets/lect26e-cotagion-edit/image_011.png)
+![Early COVID-19 incubation summary markers from an 181-case study](assets/lect26e-cotagion-edit/curve26-incubation-summary.svg)
+
+Markers show two early 2020 summary estimates; no individual data or fitted distribution is plotted.
+
+@citation
+
+[Lauer et al. (2020)](https://doi.org/10.7326/M20-0504)
+
+
 
 === layout: section
 
 # Flatten the Curve
+
+
 
 === layout: one-panel
 
@@ -486,7 +595,15 @@ Researchers estimated the early 2020 incubation period from 181 confirmed cases 
 
 @body
 
-![Flatten the curve diagram contrasts a tall red surge without protective measures with a lower blue curve beneath capacity](assets/lect26e-cotagion-edit/image_012.png)
+![Schematic higher early peak and broader lower peak against illustrative capacity](assets/lect26e-cotagion-edit/curve26-flatten-curve.svg)
+
+Conceptual comparison with an illustrative capacity line; vertical scale is schematic.
+
+@citation
+
+Original schematic; no empirical series or forecast.
+
+
 
 === layout: one-panel
 
@@ -496,56 +613,103 @@ Researchers estimated the early 2020 incubation period from 181 confirmed cases 
 
 - [https\://www.washingtonpost.com/graphics/2020/world/corona-simulator/](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/)
 
+
+
 === layout: two-plus-one-panels
 
 # *Comparison of the Results*
 
 @top-left
 
-![Four historical scenario plots show progressively lower and broader peaks from free-for-all to extensive distancing](assets/lect26e-cotagion-edit/image_013.png)
+![Four schematic trajectories with shared capacity reference](assets/lect26e-cotagion-edit/curve26-four-scenarios.svg)
+
+
 
 @bottom-left
 
-![Comparison plot uses a shared healthcare capacity line to show fewer cases during a flatter projected surge](assets/lect26e-cotagion-edit/image_014.png)
+![Schematic scenario comparison with shared capacity reference](assets/lect26e-cotagion-edit/curve26-scenario-comparison.svg)
+
+
 
 @right
 
 - The dashed horizontal line shows the same health-care capacity in each graph.
 
-=== layout: one-panel
+@citation
+
+Original schematics; conceptual scenarios, not forecasts.
 
 
-@body
-
-![Flatten the curve cartoon pairs a tall teal curve with a capacity line and a panel comparing illness to a cold or flu](assets/lect26e-cotagion-edit/image_015.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Flatten the curve cartoon contrasts a broad amber curve below capacity with a lighter higher curve](assets/lect26e-cotagion-edit/image_016.png)
 
 === layout: one-panel
 
 
 @body
 
-![Historical infographic projects one person's contacts growing to 406 people after thirty days](assets/lect26e-cotagion-edit/image_017.png)
+![Schematic epidemic curve and illustrative capacity reference](assets/lect26e-cotagion-edit/curve26-response-high.svg)
+
+High-peak concept, not an empirical case series.
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Historical infographic projects fifteen people after thirty days in a fifty percent lower exposure scenario](assets/lect26e-cotagion-edit/image_018.png)
+![Schematic broad lower peak below illustrative capacity](assets/lect26e-cotagion-edit/curve26-response-sustained.svg)
+
+Sustained-response concept, not measured case data.
+
+
 
 === layout: one-panel
 
+@body
+
+![Historical reference scenario endpoint of about 406 cumulative infections at day 30](assets/lect26e-cotagion-edit/curve26-growth-scenario.svg)
+
+With r = 2.5 and six five-day rounds, 1 + r + ... + r^6^ ~ 406 cumulative infections, including the starting case. This is a rough 2020 model illustration, not measured data or a forecast.
+
+@citation
+
+Abedi, Global News (March 20, 2020); graphic by Signer and Warshaw.
+
+
+
+=== layout: one-panel
 
 @body
 
-![Historical infographic projects two and a half people after thirty days in a seventy five percent lower exposure scenario](assets/lect26e-cotagion-edit/image_019.png)
+![Historical projection endpoint after 50% lower exposure: about 15 cumulative infections at day 30](assets/lect26e-cotagion-edit/curve26-exposure-50.svg)
+
+With r = 1.25 and six five-day rounds, 1 + r + ... + r^6^ ~ 15 cumulative infections, including the starting case. The day-5 value 1.25 is average new infections, not a literal fraction of a person. Historical 2020 model illustration, not measured data or a forecast.
+
+@citation
+
+Abedi, Global News (March 20, 2020); graphic by Signer and Warshaw.
+
+
+
+=== layout: two-panels
+
+@left
+
+- 75% lower exposure scenario: r = 0.625.
+- Across six five-day rounds, 1 + r + ... + r^6^ ~ 2.57 cumulative infections, including the starting case.
+- The source graphic reports about 2.5; 2.57 is the geometric sum.
+- Day-5 value 0.625 is average new infections, not a literal fraction of a person.
+- Historical 2020 model illustration, not measured data or a forecast.
+
+@right
+
+![Historical projection endpoint after 75% lower exposure: about 2.57 cumulative infections at day 30](assets/lect26e-cotagion-edit/curve26-exposure-75.svg)
+
+@citation
+
+Abedi, Global News (March 20, 2020); graphic by Signer and Warshaw.
+
+
 
 === layout: one-panel
 
@@ -561,38 +725,70 @@ Researchers estimated the early 2020 incubation period from 181 confirmed cases 
 
 Cuomo said New York was seeking more ventilators and had been outbid by China, South Korea, and Italy. Keep every quantity on this slide framed as a March 2020 projection and comparison with then-reported capacity.
 
+
+
 === layout: section
 
 # Cannot Give Up
 
-=== layout: one-panel
 
-
-@body
-
-![Historical stop the spread cartoon shows a high orange case curve above capacity and a panel labeled no collective response](assets/lect26e-cotagion-edit/image_020.png)
-
-=== layout: one-panel
-
-
-@body
-
-![Historical stop the spread cartoon shows a low green curve and a panel labeled strong collective response](assets/lect26e-cotagion-edit/image_021.png)
 
 === layout: one-panel
 
 
 @body
 
-![Historical stop the spread cartoon shows a brief rise, long low curve, and panel depicting a short term response](assets/lect26e-cotagion-edit/image_022.png)
+![Schematic high peak above illustrative capacity reference](assets/lect26e-cotagion-edit/curve26-response-unchecked.svg)
+
+No-response concept; not surveillance data or a forecast.
+
+@citation
+
+Original schematic; no empirical series or forecast.
+
+
+
+=== layout: one-panel
+
+
+@body
+
+![Schematic sustained-response trajectory below illustrative capacity](assets/lect26e-cotagion-edit/curve26-response-sustained-alt.svg)
+
+Schematic response concept; not measured case data.
+
+@citation
+
+Original schematic; no empirical series or forecast.
+
+
+
+=== layout: one-panel
+
+
+@body
+
+![Schematic short-term reduction followed by rebound above illustrative capacity](assets/lect26e-cotagion-edit/curve26-response-short-term.svg)
+
+Short-term response and rebound concept; not surveillance data or a forecast.
+
+@citation
+
+Original schematic; no empirical series or forecast.
+
+
 
 === layout: section
 
 # Film Literacy: Containment And Risk
 
+
+
 === layout: section
 
 # Movie Clip: Outbreak (1995) - BSL labs
+
+
 
 === layout: one-panel
 
@@ -609,20 +805,34 @@ Cuomo said New York was seeking more ventilators and had been outbid by China, S
 
 Keep the discussion at the level of interpreting a fictional scene. Do not turn the film into a checklist, lab procedure, or claim that a containment label determines host specificity.
 
+
+
 === layout: section
 
 # Movie Clip: Outbreak (1995) - suit tear
 
+
+
 === layout: section
 
 # Movie Clip: Contagion (2011) - BSL4 suits
+
+
 
 === layout: one-panel
 
 
 @body
 
-![Flatten the curve diagram appears above a comic panel with one person speaking beside a faded figure](assets/lect26e-cotagion-edit/image_023.png)
+![Schematic rebound scenario; no comic or film image reproduced](assets/lect26e-cotagion-edit/curve26-response-rebound.svg)
+
+Original schematic; no comic or film image is reproduced.
+
+@citation
+
+Original schematic; no comic or film image reproduced.
+
+
 
 === layout: one-panel
 
@@ -638,6 +848,8 @@ Keep the discussion at the level of interpreting a fictional scene. Do not turn 
 
 Ask students to name what the fictional characters assert, then identify what evidence would be needed to test a real scientific claim. Keep this conceptual; do not discuss cell choices, methods, or live-agent work.
 
+
+
 === layout: one-panel
 
 # 11. In The Film, What Change Does Dr. Hextall Claim For R~0~?
@@ -646,6 +858,8 @@ Ask students to name what the fictional characters assert, then identify what ev
 
 - The fictional character says MEV-1's R~0~ rises from 2 to at least 4.
 - This is film dialogue, not a SARS-CoV-2 estimate.
+
+
 
 === layout: one-panel
 
@@ -657,9 +871,13 @@ Ask students to name what the fictional characters assert, then identify what ev
 - The characters say one attempt failed, then discuss an attenuated-virus approach.
 - This is fiction, not evidence about a real vaccine or a development method.
 
+
+
 === layout: section
 
 # Movie Clip: Contagion (2011) - Vaccine
+
+
 
 === layout: one-panel
 
@@ -673,139 +891,196 @@ Ask students to name what the fictional characters assert, then identify what ev
 
 Preserve the film-criticism question: what does the scene ask viewers to believe, and what evidence would support that belief? Avoid interpreting the scene as a laboratory or vaccine-development guide.
 
+
+
 === layout: two-panels
 
-# 14. Did Forsythia Prove To Treat The Film's Virus? Explain.
+# 14. What Does The Film's Forsythia Story Ask Viewers To Believe?
 
 @left
 
-- No, forsythia was not an effective treatment.
-- There was no scientific evidence that this ever worked.
-- The \[blogger\] faked his symptoms and was using this as a scheme to make money.
+- The film presents a plant product as a successful treatment for fictional MEV-1.
+- The story is fiction; it does not establish a real treatment effect.
+- Identify the source, evidence, and uncertainty behind the claim.
 
 @right
 
-![Yellow forsythia flowers fill a garden photograph accompanying a fictional film discussion](assets/lect26e-cotagion-edit/image_024.png)
+![Original vector drawing of a flowering branch and a magnifying glass](assets/lect26e-cotagion-edit/news26-botanical.drawn.svg)
+
+@citation
+
+*Contagion* (2011), fictional scene.
+
+
 
 === layout: section
 
 # Chloroquine
 
+
+
 === layout: two-panels
 
-# Hydroxychloroquine: Historical Headlines
+# Hydroxychloroquine: 2020 Headlines
 
 @left
 
-- 2020 headlines described the drug as having "tremendous promise."
-- "I think it's going to be great," he said. "We're quickly studying this drug."
-  - The drug also has other medical uses. This historical slide is not treatment advice.
+- Early 2020 coverage used optimistic language before strong evidence was available.
+- Compare the headline with the date, study design, and later correction.
+- This is historical source analysis, not treatment guidance.
 
 @right
 
-![Historical news image shows a medicine box and blister packs arranged on a pale surface](assets/lect26e-cotagion-edit/image_025.png)
+![Original vector drawing of an editorial page beside an unmarked tablet](assets/lect26e-cotagion-edit/news26-headline.drawn.svg)
+
+@citation
+
+White House, Trump remarks (March 19, 2020).
 
 === layout: one-panel
 
-# *Untested Drug*
+# Early Evidence In 2020
 
 @body
 
-- An early study from France, reported the previous week, suggested chloroquine might help. It included few patients and was not a randomized controlled trial.
-- Another small trial from China, published on Tuesday, found no effect of the drug.
-- Larger trials, including one in New York and a multinational WHO program, were just starting.
+- Early reports described small studies with different methods and results.
+- A short news summary can omit sample size, comparison groups, and uncertainty.
+- Ask what the study supports and what it cannot establish.
+- This is a historical case, not current medical advice.
+
+@citation
+
+[Gautret et al. (2020)](https://doi.org/10.1016/j.ijantimicag.2020.105949).
+
+
 
 === layout: two-panels
 
-# *States Say Some Doctors Stockpile Trial Coronavirus Drugs, for Themselves*
+# Reported Stockpiling: A 2020 News Story
 
 @left
 
-- A March 2020 report said some doctors were [prescribing trial drugs for themselves]{underline=true}. States issued dispensing restrictions or guidance.
-- Amid shortages, India placed hydroxychloroquine on Schedule H1, which barred over-the-counter sales. [New York Times report (2020)](https://www.nytimes.com/2020/03/24/business/doctors-buying-coronavirus-drugs.html)
+- A March 2020 report described doctors obtaining drugs under study for personal use.
+- The article also covered shortages and dispensing restrictions.
+- Check who was interviewed, what was documented, and what the report left uncertain.
 
 @right
 
-![Historical news photograph shows several masked people gathered across a pharmacy counter](assets/lect26e-cotagion-edit/image_026.png)
+![Original vector drawing of two separated medicine shelves and an editorial alert symbol](assets/lect26e-cotagion-edit/news26-shortage.drawn.svg)
+
+@citation
+
+New York Times report (March 24, 2020).
 
 === layout: two-panels
 
-# *Aquarium cleaner treatment?*
+# When Similar Names Mislead
 
 @left
 
-- A couple reportedly drank aquarium cleaner containing [chloroquine phosphate]{color=red}, mistaking it for the antiviral. The husband died, and the wife was critically ill.
-- The aquarium chemical is a different, poisonous form, despite the shared ingredient name. [Washington Post report (2020)](https://www.washingtonpost.com/nation/2020/03/24/coronavirus-chloroquine-poisoning-death/)
+- A 2020 news report described a fatal poisoning after a person confused an aquarium product with a medicine.
+- Similar names do not make products interchangeable.
+- Treat the report as a warning about misinformation, not as medical guidance.
 
 @right
 
-![Two aquarium product bottles display fish illustrations and prominent green lettering](assets/lect26e-cotagion-edit/image_027.png)
+![Original vector drawing contrasts two unmarked containers with a caution symbol](assets/lect26e-cotagion-edit/news26-label-confusion.drawn.svg)
+
+@citation
+
+Washington Post report (March 24, 2020).
 
 === layout: two-panels
 
-# *Other Online Hoaxes*
+# Online Claims Need Checking
 
 @left
 
-- Dangerous hoaxes promoted bleach, chlorine on the skin, and colloidal silver. Ineffective claims promoted salt-water gargling, garlic, and hot baths.
-- A Florida official also recommended [hair dryers]{color=purple}, then apologized. [WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+- In 2020, online posts circulated unsupported prevention and treatment claims.
+- Before sharing a claim, check its source, evidence, date, and correction.
+- Do not treat a viral post as evidence of effectiveness.
 
 @right
 
-![Online product image shows a silver colored bottle beside its box, both covered with promotional wording](assets/lect26e-cotagion-edit/image_028.png)
+![Original vector drawing of a phone surrounded by claim bubbles and a warning mark](assets/lect26e-cotagion-edit/news26-online-claims.drawn.svg)
+
+@citation
+
+WHO, historical myth-busting page.
 
 === layout: two-panels
 
-# WHO Checks a COVID-19 Claim
+# WHO Checks A 2020 Claim
 
 @left
 
-- The historical WHO page addressed more than a dozen myths about preventing, treating, or curing COVID-19.
-- [Historical WHO myth-busting page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters)
+- WHO's historical page answered claims about preventing, treating, or curing COVID-19.
+- Compare the claim with the correction and the evidence it cites.
 
 @right
 
-![Historical WHO myth graphic asks whether garlic can prevent infection and shows two illustrated garlic bulbs](assets/lect26e-cotagion-edit/image_029.png)
+![Original vector drawing of a botanical sprig and a verification magnifier](assets/lect26e-cotagion-edit/news26-myth-check.drawn.svg)
+
+@citation
+
+WHO, historical myth-busting page.
 
 === layout: one-panel
 
-# Historical Correction: Headlines Are Not Evidence
+# A Headline Is Not A Finding
 
 @body
 
-- These are 2020 claims, not current treatment guidance.
-- In June 2020, FDA revoked the COVID-19 emergency use authorization for hydroxychloroquine/chloroquine.
-- WHO found no benefit from hydroxychloroquine for people being treated for COVID-19.
-- A headline or film scene cannot show that a treatment works.
+- These headlines and corrections belong to 2020; they are not current treatment guidance.
+- In June 2020, FDA revoked its emergency use authorization for hydroxychloroquine and chloroquine.
+- WHO later reported no mortality benefit from hydroxychloroquine in hospitalized COVID-19 patients.
+- Compare the original claim, the study evidence, and the correction.
+
+@citation
+
+FDA (2020); WHO Solidarity (2020).
 
 @speaker-notes
 
 Keep this as historical source evaluation. Do not recommend a treatment or offer medical advice. The FDA action and WHO finding correct the old headline without turning this lecture into a treatment guide.
 
-=== layout: one-panel
 
-# *Historical 2020 Headline: Censured Indian Plant Gets USFDA Nod to Supply Trump-Touted Drug*
-
-@body
-
-- FDA lifted import restrictions to increase supplies of the malaria drug; three plants received exemptions.
-- The agency had cited &#8216;[systematic data manipulation]{color=#BF0041}&#8217; at one plant, among other manufacturing violations.
-- Before advancing, name one fact the headline leaves out.
-- [Bloomberg report (2020)](https://www.bloomberg.com/news/articles/2020-03-23/fda-lifts-import-curbs-on-maker-of-unproven-virus-drug-in-india)
 
 === layout: one-panel
 
-# *Historical 2020 Headline: Global Rush for Coronavirus Drug Sees India Stop Exports*
+# Headline: Import Restrictions Lifted
 
 @body
 
-- India [stopped exporting]{color=red} hydroxychloroquine after FDA lifted import restrictions.
-- The 2020 headline described the drug as a potential coronavirus treatment and reported India prioritizing domestic supplies.
-- [Financial Times report (2020)](https://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b)
+- This March 2020 report described FDA import exemptions for three plants.
+- It also reported prior manufacturing violations at one plant.
+- Compare the headline's emphasis with the details and date in the report.
+
+@citation
+
+Bloomberg report (March 23, 2020).
+
+=== layout: one-panel
+
+# Headline: India Restricts Exports
+
+@body
+
+- This March 2020 report described an export restriction on hydroxychloroquine.
+- Its headline called the drug a potential coronavirus treatment; that wording was not proof of benefit.
+- Separate the policy report from the treatment claim.
+
+@citation
+
+[Financial Times report (March 2020)](https://www.ft.com/content/dc8386ba-6eae-11ea-89df-41bea055720b).
+
+
 
 === layout: section
 
 # From Historical Headlines To Film Interpretation
+
+
 
 === layout: one-panel
 
@@ -815,40 +1090,37 @@ Keep this as historical source evaluation. Do not recommend a treatment or offer
 
 - The film's fictional virus causes cold symptoms, cough, high fever, and seizures. This is not a clinical description of COVID-19.
 
-=== layout: one-panel
 
-# Archived Student Perspective A
-
-@body
-
-- Archived student opinion A (excerpt): "I think that the way the CDC and WHO worked to find a vaccine was accurate."
-- Which evidence from the film and historical sources supports or challenges this opinion?
-
-@speaker-notes
-
-- Response A (archived opinion): I think that the way the CDC and WHO worked to find a vaccine was accurate. However, a vaccine would never be able to be available to the public that fast without having to do multiple clinical trials first.
-- Also, as we can see today nobody is looting stores, at least not yet.
-- The way that the disease spread so fast and how people were slow to react I believe is realistic.
-- I think that basing who gets the vaccine first based on birth dates would not go over well in this society. People would lie or give their vaccine up to a family member.
 
 === layout: one-panel
 
-# Archived Student Perspective B
+# Perspective: Film And Evidence
 
 @body
 
-- Archived student opinion B (excerpt): "The representation of how society would react was perfect."
-- Which evidence from the film and historical sources supports or challenges this opinion?
+- A viewer argues that the film's public-health response feels realistic.
+- Which dated sources support that judgment, and which details remain fictional?
+- Give one piece of evidence and one limit.
 
-@speaker-notes
 
-- Response B (archived opinion): I felt it was fairly realistic overall. The incidence and spread seems to be the same as it is in today's situation with COVID-19.
-- But the making of a vaccine and how it's going to be distributed was far from realistic. No doctor is going to inject their own self as a test subject or be able to go through the process without regulations and test groups.
-- The representation of how society would react was perfect.
+
+=== layout: one-panel
+
+# Perspective: What Feels Realistic?
+
+@body
+
+- A viewer calls the film's social response realistic.
+- Which parts are supported by a dated report, and which are a dramatic choice?
+- Explain why an opinion alone cannot settle the question.
+
+
 
 === layout: section
 
 # Sources
+
+
 
 === layout: one-panel
 
@@ -873,6 +1145,8 @@ Soumya Karlamangla, LA Times: ["How the makers of 'Contagion' saw an outbreak li
 Krystie Lee Yandoli, BuzzFeed News: ["A Scientific Adviser on 'Contagion'"](https://www.buzzfeednews.com/article/krystieyandoli/contagion-movie-coronavirus)
 Vulture: ["The Ending of Steven Soderbergh's Contagion, Revisited"](https://www.vulture.com/2020/01/contagion-movie-ending-coronavirus-and-pandemic-panic.html)
 
+
+
 === layout: one-panel
 
 # *Online Sources*
@@ -892,6 +1166,8 @@ Complete citations, in slide order:
 [Report of the WHO-China Joint Mission on Coronavirus Disease 2019 (COVID-19)](https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf)
 [CDC Information Page](https://www.cdc.gov/coronavirus/2019-nCoV/index.html)
 
+
+
 === layout: one-panel
 
 # *Science Publications*
@@ -909,33 +1185,53 @@ Complete citations, in slide order:
 [The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases: Estimation and Application](http://dx.doi.org/10.7326/M20-0504)
 [Severe acute respiratory syndrome-related coronavirus: The species and its viruses &#8211; a statement of the Coronavirus Study Group](https://doi.org/10.1101/2020.02.07.937862)
 
-=== layout: two-panels
 
-# *Literature*
-
-@left
-
-- &#8220;The Coming Plague\: Newly Emerging Diseases in a World Out of Balance&#8221; by Laurie Garrett
-
-@right
-
-![Book cover for The Coming Plague shows a magnified orange virus image beneath the title](assets/lect26e-cotagion-edit/image_030.png)
 
 === layout: two-panels
 
-# *Literature*
+# Reading: Reporting And Outbreaks
 
 @left
 
-- &#8220;Spillover\: Animal Infections and the Next Human Pandemic&#8221; by David Quammen
+*Laurie Garrett. _The Coming Plague: Newly Emerging Diseases in a World Out of Balance._*
+
+Farrar, Straus and Giroux, 1994.
 
 @right
 
-![Book cover for Spillover shows a close view of an open mouthed primate against a dark blue background](assets/lect26e-cotagion-edit/image_031.jpg)
+![Original vector drawing of field notes, a magnifier, and ecological markers](assets/lect26e-cotagion-edit/news26-field-notes.drawn.svg)
+
+@citation
+
+[Wellcome Collection catalog (1994)](https://wellcomecollection.org/works/cfekjp35).
+
+
+
+=== layout: two-panels
+
+# Reading: Ecology And Spillover
+
+@left
+
+*David Quammen. _Spillover: Animal Infections and the Next Human Pandemic._*
+
+W. W. Norton, 2012.
+
+@right
+
+![Original vector drawing of a wildlife and habitat network](assets/lect26e-cotagion-edit/news26-ecology-network.drawn.svg)
+
+@citation
+
+[Google Books catalog (2012)](https://books.google.com/books/about/Spillover.html?id=RMmxxYUBQhgC).
+
+
 
 === layout: section
 
 # Summary
+
+
 
 === layout: one-panel
 
@@ -946,6 +1242,8 @@ Complete citations, in slide order:
 - Films mix biology with fictional events. Historical claims need their dates and sources.
 - Opinions can suggest questions, but are not evidence by themselves.
 
+
+
 === layout: bookend
 
 # Key Takeaways
@@ -955,6 +1253,8 @@ Complete citations, in slide order:
 - Films can adapt biology into fiction.
 - Source type and date set limits on what a claim supports.
 - Separate evidence, uncertainty, and opinion when judging realism.
+
+
 
 === layout: theend
 

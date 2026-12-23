@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="969.009" height="390.849" viewBox="72.714 94.415 969.009 390.849">
+<title>Neutral sodium and chlorine atoms before electron transfer</title>
+<desc>Original schematic. Sodium has one outer-shell electron and chlorine has seven. A red arrow traces sodium's outer electron toward chlorine. Not to scale.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f}.title{font-size:34px;font-weight:700}.label{font-size:28px;font-weight:600}.small{font-size:22px}.atom{stroke:#263746;stroke-width:4}.shell{fill:none;stroke:#647887;stroke-width:4}.electron{fill:#4b95c8;stroke:#17344b;stroke-width:3}.move{fill:#d53d3d;stroke:#7e1919;stroke-width:3}.arrow{fill:none;stroke:#c63535;stroke-width:6;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="13" refY="8" orient="auto"><path d="M1 1 L14 8 L1 15" fill="none" stroke="#c63535" stroke-width="3" /></marker></defs>
+<circle class="shell" cx="275" cy="280" r="135" /><circle class="atom" cx="275" cy="280" r="72" fill="#e9b43e" /><text x="275" y="292" text-anchor="middle" class="title">Na</text>
+<circle class="shell" cx="825" cy="280" r="135" /><circle class="atom" cx="825" cy="280" r="72" fill="#a9c9d8" /><text x="825" y="292" text-anchor="middle" class="title">Cl</text>
+<circle class="move" cx="410" cy="280" r="12" /><circle class="electron" cx="825" cy="145" r="12" /><circle class="electron" cx="920" cy="185" r="12" /><circle class="electron" cx="960" cy="280" r="12" /><circle class="electron" cx="920" cy="375" r="12" /><circle class="electron" cx="825" cy="415" r="12" /><circle class="electron" cx="730" cy="375" r="12" /><circle class="electron" cx="690" cy="280" r="12" />
+<path class="arrow" d="M420 225 C520 130 605 130 690 225" /><text x="550" y="120" text-anchor="middle" class="small">one outer electron moves</text>
+<text x="275" y="475" text-anchor="middle" class="label">Sodium: 1 outer-shell electron</text><text x="825" y="475" text-anchor="middle" class="label">Chlorine: 7 outer-shell electrons</text>
+</svg>

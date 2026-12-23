@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1038" height="595" viewBox="60 80 1038 595" role="img" aria-labelledby="title desc">
+<title id="title">One-base deletion shifts downstream codons</title><desc id="desc">A one-base deletion changes the reading frame and changes downstream codons in this example.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42657B"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
+
+<text x="70" y="169" font-size="22" font-weight="700">Reference</text>
+<text x="70" y="217" font-size="19" font-weight="600">Coding DNA</text>
+<rect x="240" y="184" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="215" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">ATG</text>
+<rect x="413" y="184" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="215" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AAG</text>
+<rect x="586" y="184" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="215" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">TTT</text>
+<rect x="759" y="184" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="215" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">GGC</text>
+<rect x="932" y="184" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="1009" y="215" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">TAA</text>
+<text x="70" y="291" font-size="19" font-weight="600">mRNA</text>
+<rect x="240" y="258" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="289" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AUG</text>
+<rect x="413" y="258" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="289" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AAG</text>
+<rect x="586" y="258" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="289" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">UUU</text>
+<rect x="759" y="258" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="289" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">GGC</text>
+<rect x="932" y="258" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="1009" y="289" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">UAA</text>
+<text x="70" y="361" font-size="19" font-weight="600">Protein</text>
+<rect x="240" y="329" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="361" text-anchor="middle" font-size="23" font-weight="700">Met</text>
+<rect x="413" y="329" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="361" text-anchor="middle" font-size="23" font-weight="700">Lys</text>
+<rect x="586" y="329" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="361" text-anchor="middle" font-size="23" font-weight="700">Phe</text>
+<rect x="759" y="329" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="361" text-anchor="middle" font-size="23" font-weight="700">Gly</text>
+<text x="70" y="459" font-size="22" font-weight="700">After deletion</text>
+<text x="70" y="507" font-size="19" font-weight="600">Coding DNA</text>
+<rect x="240" y="474" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">ATG</text>
+<rect x="413" y="474" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AAG</text>
+<rect x="586" y="474" width="155" height="45" rx="8" fill="#F9E9BA" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">TTG</text>
+<rect x="759" y="474" width="155" height="45" rx="8" fill="#F9E9BA" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">GCT</text>
+<text x="70" y="581" font-size="19" font-weight="600">mRNA</text>
+<rect x="240" y="548" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="579" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AUG</text>
+<rect x="413" y="548" width="155" height="45" rx="8" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="579" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">AAG</text>
+<rect x="586" y="548" width="155" height="45" rx="8" fill="#F9E9BA" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="579" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">UUG</text>
+<rect x="759" y="548" width="155" height="45" rx="8" fill="#F9E9BA" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="579" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="25" font-weight="700">GCU</text>
+<text x="70" y="651" font-size="19" font-weight="600">Protein</text>
+<rect x="240" y="619" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="317" y="651" text-anchor="middle" font-size="23" font-weight="700">Met</text>
+<rect x="413" y="619" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="490" y="651" text-anchor="middle" font-size="23" font-weight="700">Lys</text>
+<rect x="586" y="619" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="663" y="651" text-anchor="middle" font-size="23" font-weight="700">Leu</text>
+<rect x="759" y="619" width="155" height="48" rx="8" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
+<text x="836" y="651" text-anchor="middle" font-size="23" font-weight="700">Ala</text>
+
+</g>
+</svg>

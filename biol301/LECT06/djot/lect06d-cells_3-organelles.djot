@@ -1,5 +1,6 @@
 color-theme: genetics
 
+
 === layout: title-slide
 
 # Lecture 06D
@@ -16,6 +17,7 @@ color-theme: genetics
 
 Prepare slides.
 
+
 === layout: bookend
 
 # Learning Objectives
@@ -31,9 +33,11 @@ Prepare slides.
 
 OpenStax, _Biology 2e_, sections 4.3 and 4.4.
 
+
 === layout: section
 
 # A Cell Is a Set of Working Compartments
+
 
 === layout: one-panel
 
@@ -44,6 +48,7 @@ OpenStax, _Biology 2e_, sections 4.3 and 4.4.
 - Eukaryotic cells are divided into different compartments.
 - These membrane-bound compartments are called organelles.
 - Each organelle carries out a specialized job that supports the cell.
+
 
 === layout: one-panel
 
@@ -60,6 +65,7 @@ OpenStax, _Biology 2e_, sections 4.3 and 4.4.
 
 Keep the focus on physical structure and role. If students choose the same organelle, invite a contrast in cell type or function.
 
+
 === layout: one-panel
 
 # *Shared Organelle Slides*
@@ -69,13 +75,14 @@ Keep the focus on physical structure and role. If students choose the same organ
 - Use the shared class organelle presentation:
 - [https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing](https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing)
 
+
 === layout: two-panels
 
 # *Animal Cell: Find the Compartments*
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
 
 @right
 
@@ -84,7 +91,8 @@ Keep the focus on physical structure and role. If students choose the same organ
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course SVG illustration.
+
 
 === layout: two-panels
 
@@ -109,13 +117,14 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - Chloroplast
 - Peroxisome
 
+
 === layout: two-panels
 
 # *Plant Cell: Same Plan, Extra Features*
 
 @left
 
-![Labeled plant cell](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
+![Labeled plant cell](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
 
 @right
 
@@ -124,11 +133,13 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course SVG illustration.
+
 
 === layout: section
 
 # Cytosol
+
 
 === layout: one-panel
 
@@ -142,6 +153,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
   - Cytoplasm is the cell contents between the plasma membrane and the nuclear envelope.
   - Cytoplasm includes the cytosol and non-nuclear organelles.
 
+
 === layout: one-panel
 
 # *Cytosol vs. Cytoplasm*
@@ -154,21 +166,21 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 | Cytosol | Fluid surrounding organelles; part of the cytoplasm |
 | Cytoplasm | Cell contents between the plasma membrane and nuclear envelope; includes cytosol and non-nuclear organelles |
 
-=== layout: two-panels
 
-# *Cells are VERY crowded*
+=== layout: big-image
 
-@left
+@image
 
-![Dense colored clusters of molecules and organelles fill nearly every space between broad membrane structures.](assets/lect06d-cells_3-organelles/image_003.jpg)
+![A crowded cytosol around rough ER and a membrane-bound vesicle, with separate ER and vesicle lumens](assets/lect06d-cells_3-organelles/crowded-cytosol.drawn.svg)
 
-![Curving blue membranes cross a crowded field of small pink and pale particles.](assets/lect06d-cells_3-organelles/image_004.jpg)
+@caption
 
-![Layered membrane bands run through dense clusters of small colored structures and vesicles.](assets/lect06d-cells_3-organelles/image_005.jpg)
+Where is the cytosol in this view, and how is it different from the cytoplasm?
 
-@right
+@speaker-notes
 
-- Artwork by David S. Goodsell
+The spaces among the proteins and ribosomes are cytosol. Cytoplasm includes this fluid and the non-nuclear organelles within the cell. The ER and vesicle have distinct membrane-enclosed lumens. The schematic is not to scale; the molecular forms and spacing are simplified.
+
 
 === layout: one-panel
 
@@ -180,13 +192,14 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - The *nuclear envelope* encloses the nucleus, separating it from the cytoplasm
 - The nuclear membrane is a double membrane; each membrane consists of a lipid bilayer
 
+
 === layout: two-panels
 
 # *The Nuclear Envelope Has Gates and Support*
 
 @left
 
-![Nuclear envelope, pore complex, and nuclear lamina](assets/lect06d-cells_3-organelles/image_006.jpg)
+![Nuclear envelope, pore complex, and nuclear lamina](assets/lect06d-cells_3-organelles/openstax-figure-4-11-nucleus.jpg)
 
 @right
 
@@ -195,7 +208,12 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - Transport: nuclear pore and pore complex
 - Outside connection: rough ER and ribosomes
 - Shape support: nuclear lamina
-- Scale shown: 1 um, 0.25 um
+- Diagram features are schematic and not to scale.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 4.11. CC BY-NC-SA 4.0. Access for free at [openstax.org](https://openstax.org).
+
 
 === layout: one-panel
 
@@ -203,11 +221,13 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![A labeled nucleus with a nucleolus, chromatin, and envelope, alongside enlarged views of the nuclear boundary.](assets/lect06d-cells_3-organelles/image_007.jpg)
+![A labeled nucleus with a nucleolus, chromatin, and envelope, alongside enlarged views of the nuclear boundary.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
+
 
 === layout: section
 
 # Nucleolus
+
 
 === layout: two-panels
 
@@ -215,11 +235,12 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![Nucleolus](assets/lect06d-cells_3-organelles/image_008.png)
+![Nucleolus](assets/lect06d-cells_3-organelles/nucleolus-rRNA.drawn.svg)
 
 @right
 
 - The *nucleolus* is located within the nucleus and is the site of ribosomal RNA (rRNA) synthesis
+
 
 === layout: two-panels
 
@@ -227,7 +248,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![Nucleus and nuclear-envelope overview](assets/lect06d-cells_3-organelles/image_009.jpg)
+![Nucleus and nuclear-envelope overview](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
 
 @right
 
@@ -239,11 +260,13 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-The inherited figure carries its Pearson Prentice Hall copyright credit inside the image.
+This is an original course schematic. Use the next slides to identify the pore complex and the nuclear lamina. Diagram proportions are illustrative, not to scale.
+
 
 === layout: section
 
 # Nuclear Pore
+
 
 === layout: two-panels
 
@@ -253,10 +276,12 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
 
 - Which face points toward the cytoplasm? What do the fibrils and basket tell you?
 - Trace a processed mRNA out of the nucleus through the central pore.
+- The diagram is schematic; its sizes and distances are not to scale.
 
 @right
 
-![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/image_010.png)
+![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
+
 
 === layout: two-panels
 
@@ -267,10 +292,12 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
 - Cytoplasmic fibrils and ring face the cytoplasm; the nuclear ring and basket face the nucleoplasm.
 - A processed mRNA passes from the basket side through the central pore toward the cytoplasmic fibrils.
 - Pores selectively regulate entry to and exit from the nucleus.
+- The outer nuclear membrane is continuous with the rough ER.
 
 @right
 
-![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/image_010.png)
+![A central channel spans the double membrane, with orange fibers above and a blue ring and basket below.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
+
 
 === layout: two-panels
 
@@ -278,11 +305,12 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
 
 @left
 
-![Cutaway pore complex shows a central passage through paired membrane layers, with projecting fibers and a basket below.](assets/lect06d-cells_3-organelles/image_011.png)
+![Cutaway pore complex shows a central passage through paired membrane layers, with projecting fibers and a basket below.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
 
 @right
 
 - The pore complex forms a selective passage through the nuclear envelope.
+
 
 === layout: one-panel
 
@@ -290,11 +318,13 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
 
 @body
 
-![A yellow nucleus sits behind a circular enlargement of the pore, with numbered structures around the central passage.](assets/lect06d-cells_3-organelles/image_012.png)
+![A yellow nucleus sits behind a circular enlargement of the pore, with numbered structures around the central passage.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
+
 
 === layout: section
 
 # Nuclear Lamina
+
 
 === layout: two-panels
 
@@ -306,11 +336,13 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
 
 @right
 
-![A cutaway spherical nucleus reveals a green mesh lining its inner surface and small openings through the boundary.](assets/lect06d-cells_3-organelles/image_013.png)
+![A cutaway spherical nucleus reveals a green mesh lining its inner surface and small openings through the boundary.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
+
 
 === layout: section
 
 # Ribosomes
+
 
 === layout: one-panel
 
@@ -324,17 +356,19 @@ The inherited figure carries its Pearson Prentice Hall copyright credit inside t
   - On the outside of the endoplasmic reticulum or the nuclear envelope (bound ribosomes)
 - Consists of two subunits, the large and small
 
+
 === layout: one-panel
 
 # *Ribosome Locations and ER Traffic*
 
 @body
 
-![Ribosomes in the cytosol and on endoplasmic reticulum](assets/lect06d-cells_3-organelles/recovered-ribosome-er.svg)
+![Free cytosolic ribosomes and ribosomes bound to rough ER, with a transport vesicle](assets/lect06d-cells_3-organelles/ribosome-locations.drawn.svg)
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course SVG illustration.
+
 
 === layout: one-panel
 
@@ -342,7 +376,12 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![Two curved rows of dark particles appear in a grainy micrograph, with particles clustered along thin strands.](assets/lect06d-cells_3-organelles/image_015.png)
+![Polyribosomes on RNA strands in a TEM; 50 nm scale bar retained.](assets/lect06d-cells_3-organelles/ccorg30-polysomes.png)
+
+@citation
+
+R. El Fatimy et al., PLOS Genet. (2016), Fig. 3B, CC BY. https://doi.org/10.1371/journal.pgen.1006192.g003
+
 
 === layout: two-panels
 
@@ -354,7 +393,12 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-![A compact molecular model forms an irregular rounded mass of interlocking purple, tan, and blue components.](assets/lect06d-cells_3-organelles/image_016.gif)
+![RCSB PDB 1FFK rendering of the 50S large subunit: RNA orange, resolved proteins blue.](assets/lect06d-cells_3-organelles/large-subunit-50s.webp)
+
+@citation
+
+Ban et al., _Science_ (2000), PDB 1FFK; wwPDB CC0 1.0. https://www.rcsb.org/structure/1FFK
+
 
 === layout: two-panels
 
@@ -362,7 +406,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![Ribosome translating mRNA](assets/lect06d-cells_3-organelles/openstax-figure-4-13.jpg)
+![OpenStax ribosome translating mRNA](assets/lect06d-cells_3-organelles/openstax-figure-4-13.jpg)
 
 @right
 
@@ -370,7 +414,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, Fig. 4.13. CC BY-NC-SA 4.0. Access for free at [openstax.org](https://openstax.org).
 
 === layout: two-panels
 
@@ -378,7 +422,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Illustration and micrographs contrast membrane sheets covered with dark dots against smoother, undotted tubules.](assets/lect06d-cells_3-organelles/image_017.jpg)
+![Course schematic contrasts rough ER with attached ribosomes and smooth ER without them.](assets/lect06d-cells_3-organelles/rough-smooth-er.drawn.svg)
 
 @right
 
@@ -390,9 +434,11 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
+
 === layout: section
 
 # The Endo-membrane System
+
 
 === layout: two-panels
 
@@ -406,7 +452,12 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @right
 
-![Vesicles move among the ER, Golgi, lysosomes, and cell surface in a diagram with arrows showing inward and outward traffic.](assets/lect06d-cells_3-organelles/image_018.jpg)
+![Endomembrane-system diagram showing ER and Golgi traffic, vesicles, and the plasma membrane.](assets/lect06d-cells_3-organelles/openstax-figure-4-18-endomembrane.png)
+
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Figure 4.18; modified from Magnus Manske.
+
 
 === layout: two-panels
 
@@ -414,12 +465,13 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @left
 
-![ER pathway before Golgi](assets/lect06d-cells_3-organelles/image_019.jpg)
+![ER pathway before Golgi](assets/lect06d-cells_3-organelles/er-stage1.drawn.svg)
 
 @right
 
 - The rough and smooth ER connect with the nuclear envelope.
 - Vesicles move ER cargo toward the Golgi.
+
 
 === layout: two-panels
 
@@ -427,12 +479,13 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @left
 
-![ER and Golgi pathway](assets/lect06d-cells_3-organelles/image_020.jpg)
+![ER and Golgi pathway](assets/lect06d-cells_3-organelles/golgi-stage2.drawn.svg)
 
 @right
 
 - Cargo enters the Golgi at the *_cis_* face.
 - It moves through the flattened cisternae toward the *_trans_* face.
+
 
 === layout: two-panels
 
@@ -440,12 +493,13 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @left
 
-![Cargo leaving the Golgi](assets/lect06d-cells_3-organelles/image_021.jpg)
+![Cargo leaving the Golgi](assets/lect06d-cells_3-organelles/er-golgi-flow.drawn.svg)
 
 @right
 
 - The Golgi sorts and packages cargo.
 - Vesicles carry products toward their destinations, including the plasma membrane.
+
 
 === layout: one-panel
 
@@ -456,6 +510,7 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 - In bulk transport, vesicles carry material into or out of the cell.
   - In [*endocytosis*]{color=red underline=true}, vesicles bring extracellular molecules and particles into the cell.
   - In [*exocytosis*]{color=#000080 underline=true}, vesicles fuse with the plasma membrane and release secretory products or waste.
+
 
 === layout: one-panel
 
@@ -472,9 +527,11 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 - Vacuoles
 - Plasma membrane
 
+
 === layout: section
 
 # The Rough and Smooth Endoplasmic Reticulums
+
 
 === layout: one-panel
 
@@ -488,17 +545,22 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
   - *Smooth ER*
   - *Rough ER*
 
+
 === layout: two-panels
 
 # *How can you tell the rough ER from the smooth ER?*
 
 @left
 
-![Parallel wavy membrane sheets fill the micrograph, with many small dark dots lining their edges.](assets/lect06d-cells_3-organelles/image_022.jpg)
+![RER with Golgi stacks labelled g in a TEM; 1 micrometer scale bar retained.](assets/lect06d-cells_3-organelles/ccorg43-rer.png)
 
 @right
 
-![The micrograph shows a loose network of rounded and branching membrane tubules, with few visible dots.](assets/lect06d-cells_3-organelles/image_023.jpg)
+![Smooth ER tubules, with no ribosome dots visible, in an electron micrograph with a 2 micrometer scale bar](assets/lect06d-cells_3-organelles/ccorg43-ser.png)
+
+@citation
+
+Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.pone.0200405 (CC BY; 1 &micro;m and 2 &micro;m scale bars retained).
 
 === layout: two-panels
 
@@ -506,12 +568,18 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
 
 @left
 
-![Rough and smooth ER diagram and micrograph](assets/lect06d-cells_3-organelles/recovered-rough-smooth-er.svg)
+![Rough and smooth ER comparison with labeled electron micrographs](assets/lect06d-cells_3-organelles/rough-smooth-er-evidence.svg)
 
 @right
 
 - The ER is continuous with the nuclear envelope.
 - Rough ER has bound ribosomes; smooth ER does not.
+- In the TEM panels, the RER micrograph includes Golgi stacks labelled g; the SER micrograph shows tubules.
+
+@citation
+
+Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.pone.0200405 (CC BY; 1 &micro;m and 2 &micro;m scale bars retained).
+
 
 === layout: two-panels
 
@@ -532,21 +600,23 @@ Compare rough and smooth ER, then trace vesicles toward the Golgi.
   - The ER packages cargo in transport vesicles.
   - Membrane factory for the cell
 
+
 === layout: one-panel
 
 # *Rough and Smooth ER*
 
 @body
 
-![Rough and smooth ER diagram and micrograph](assets/lect06d-cells_3-organelles/recovered-rough-smooth-er.svg)
+![Rough and smooth ER comparison with labeled electron micrographs](assets/lect06d-cells_3-organelles/rough-smooth-er-evidence.svg)
 
 @citation
 
-Copyright 2011 Pearson Education, Inc.
+Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.pone.0200405 (CC BY; 1 &micro;m and 2 &micro;m scale bars retained).
 
 === layout: section
 
 # The Golgi Complex
+
 
 === layout: one-panel
 
@@ -554,7 +624,12 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-![A cell overview points to a Golgi stack, alongside a micrograph of layered, curved membrane sacs.](assets/lect06d-cells_3-organelles/image_026.jpg)
+![Golgi stacks labelled g in an electron micrograph, with a one micrometer scale bar](assets/lect06d-cells_3-organelles/ccorg48-golgi.png)
+
+@citation
+
+Ke Li et al., PLOS ONE (2018), Fig. 5A, https://doi.org/10.1371/journal.pone.0200405.g005 (CC BY; 1 &micro;m scale bar retained).
+
 
 === layout: one-panel
 
@@ -569,13 +644,14 @@ Copyright 2011 Pearson Education, Inc.
   - Manufactures certain macromolecules
   - Sorts and packages materials into transport vesicles
 
+
 === layout: two-panels
 
 # *Cargo Moves Through the Golgi*
 
 @left
 
-![A cell inset points from ER to a Golgi stack, where round vesicles cluster around the flattened sacs.](assets/lect06d-cells_3-organelles/image_027.jpg)
+![Cargo route from rough ER through the Golgi to a secretory vesicle.](assets/lect06d-cells_3-organelles/er-golgi-flow.drawn.svg)
 
 @right
 
@@ -583,13 +659,14 @@ Copyright 2011 Pearson Education, Inc.
 - Golgi cisternae modify and sort the cargo.
 - New vesicles leave the Golgi complex for different destinations.
 
+
 === layout: two-panels
 
 # *Golgi Cisternae and Cargo*
 
 @left
 
-![Red cargo enters the center of a teal Golgi model, with round vesicles around it and a micrograph of stacked sacs.](assets/lect06d-cells_3-organelles/image_028.jpg)
+![Golgi apparatus micrograph with cisternae and a 100 nm scale bar.](assets/lect06d-cells_3-organelles/openstax-figure-4-20-golgi.jpg)
 
 @right
 
@@ -603,9 +680,15 @@ Copyright 2011 Pearson Education, Inc.
 
 - *Cisternae*
 
+@citation
+
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Figure 4.20; modified from Louisa Howard.
+
+
 === layout: section
 
 # Lysosomes
+
 
 === layout: one-panel
 
@@ -616,6 +699,7 @@ Copyright 2011 Pearson Education, Inc.
 A salivary gland cell secretes a protein enzyme. Draw its route from translation to release; label ribosome, organelles, vesicles, and membrane event.
 
 Draw for 60 seconds; compare for 60 seconds. Check your route; mark one reason for any change.
+
 
 === layout: one-panel
 
@@ -629,6 +713,7 @@ Rough ER (bound ribosome) -> transport vesicle -> Golgi *_cis_* face -> *_trans_
 
 Ask students to compare their first route with the sequence above and state which evidence changed or confirmed their answer. Common error: sending the protein from the Golgi to the nucleus; the nucleus is not its destination.
 
+
 === layout: one-panel
 
 # *Lysosomes\: Digestive Compartments*
@@ -638,17 +723,20 @@ Ask students to compare their first route with the sequence above and state whic
 - A *lysosome* is a membrane-bound sac of hydrolytic enzymes.
 - Its enzymes hydrolyze proteins, fats, polysaccharides, and nucleic acids.
 
+
 === layout: one-panel
 
-# *Lysosome Digestion by Phagocytosis*
+# Phagocytosis: Uptake and Lysosomal Digestion
 
 @body
 
-![Lysosome digestion during phagocytosis](assets/lect06d-cells_3-organelles/recovered-phagocytosis.svg)
+![Phagocytosis schematic with a micrograph of pigment uptake in a human trabecular meshwork cell](assets/lect06d-cells_3-organelles/phagocytosis-evidence.svg)
+
+Pigment uptake is an example of phagocytosis; this is not a bacterial example.
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+K. M. Porter et al., PLOS ONE (2012), Fig. 1C, CC BY. https://doi.org/10.1371/journal.pone.0034792.g001
 
 === layout: one-panel
 
@@ -656,11 +744,11 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![Lysosome digestion during autophagy](assets/lect06d-cells_3-organelles/recovered-autophagy.svg)
+![Autophagy schematic with an autophagosome micrograph](assets/lect06d-cells_3-organelles/autophagy-evidence.svg)
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Ke Li et al., PLOS ONE (2018), Fig. 4D, https://doi.org/10.1371/journal.pone.0200405.g004 (CC BY; 1 &micro;m scale bar retained).
 
 === layout: two-panels
 
@@ -678,9 +766,11 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 - Extracellular (outside the cell)
 
+
 === layout: section
 
 # Vacuoles
+
 
 === layout: one-panel
 
@@ -693,22 +783,25 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
   - [Contractile vacuoles]{underline=true}, found in many freshwater protists, pump excess water out of cells
   - [Central vacuoles]{underline=true}, found in many mature plant cells, hold organic compounds and water
 
+
 === layout: two-panels
 
 # *Plant Cell Central Vacuole*
 
 @left
 
-![Plant cell and central vacuole](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
+![Plant cell and central vacuole](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
 
 @right
 
 - The central vacuole occupies much of a mature plant cell.
 - The surrounding cytosol, cell wall, nucleus, and chloroplasts help orient its position.
 
+
 === layout: section
 
 # Energetic organelles
+
 
 === layout: one-panel
 
@@ -720,6 +813,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - [Chloroplasts]{color=red} in plants and algae carry out photosynthesis.
 - [Peroxisomes]{color=red} are oxidative organelles.
 
+
 === layout: one-panel
 
 # *Mitochondria and Chloroplasts*
@@ -729,6 +823,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - Mitochondria and chloroplasts are outside the endomembrane system.
 - Both have a double membrane, their own DNA, and proteins made by free ribosomes.
 
+
 === layout: one-panel
 
 # *Mitochondrial Donation: The Question*
@@ -736,6 +831,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 @body
 
 - "Three-parent baby" is media shorthand. Who contributes which DNA?
+
 
 === layout: one-panel
 
@@ -746,6 +842,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - In mitochondrial donation, the intended parents' nuclear DNA combines with mitochondrial DNA from a donor egg.
 - The child inherits the donor's mitochondrial DNA. That contribution alone does not establish parenthood.
 
+
 === layout: one-panel
 
 # *Endosymbiont Theory*
@@ -755,6 +852,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 - An ancestor of eukaryotic cells engulfed a non-photosynthetic prokaryote.
 - The endosymbiont and host became one organism with a mitochondrion.
 - Later, some lineages may have engulfed a photosynthetic prokaryote, the ancestor of chloroplasts.
+
 
 === layout: one-panel
 
@@ -767,7 +865,8 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
-Have students sketch before showing the next slide. The expected order is an aerobic, non-photosynthetic prokaryote becoming a mitochondrial ancestor, followed later in some lineages by a photosynthetic prokaryote becoming a chloroplast ancestor. Accept sketches that show the host retaining each engulfed cell. The local evidence supports the sequence, not an exact date.
+Have students sketch before showing the next slide. The expected order is an aerobic, non-photosynthetic prokaryote becoming a mitochondrial ancestor, followed later in some lineages by a photosynthetic prokaryote becoming a chloroplast ancestor. Accept sketches that show the host retaining each engulfed cell. The diagrams are schematic. Evidence supports the sequence, not an exact date.
+
 
 === layout: one-panel
 
@@ -775,15 +874,20 @@ Have students sketch before showing the next slide. The expected order is an aer
 
 @body
 
-![Endosymbiont theory diagram](assets/lect06d-cells_3-organelles/recovered-endosymbiont.svg)
+![Endosymbiont theory diagram](assets/lect06d-cells_3-organelles/endosymbiosis-sequence.drawn.svg)
+
+- Mitochondrial endosymbiosis came first; only some descendant lineages acquired chloroplasts.
+- The sequence is supported by evidence, but the events and proportions are simplified and not to scale.
 
 @citation
 
-Copyright 2011 Pearson Education, Inc.
+Original course SVG illustration.
+
 
 === layout: section
 
 # Mitochondria
+
 
 === layout: one-panel
 
@@ -791,11 +895,11 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-![Mitochondrion diagram and electron micrograph](assets/lect06d-cells_3-organelles/recovered-mitochondrion.svg)
+![Mitochondrion structure diagram with an electron micrograph](assets/lect06d-cells_3-organelles/mitochondrion-structure-evidence.svg)
 
 @citation
 
-Copyright 2011 Pearson Education, Inc.
+OpenStax Fig. 4.14; M. Britton; M. Russell (scale bar). CC BY-NC-SA 4.0. Access for free at [openstax.org](https://openstax.org).
 
 === layout: one-panel
 
@@ -804,6 +908,7 @@ Copyright 2011 Pearson Education, Inc.
 @body
 
 - During aerobic cellular respiration, mitochondria use oxygen and release carbon dioxide as ATP is generated.
+
 
 === layout: one-panel
 
@@ -814,9 +919,11 @@ Copyright 2011 Pearson Education, Inc.
 - Aerobic respiration yields roughly 30 ATP per glucose in an animal cell.
 - The yield varies with the shuttle used to transfer electrons from cytosolic NADH and the costs of transport across mitochondrial membranes.
 
+
 === layout: section
 
 # Chloroplasts
+
 
 === layout: one-panel
 
@@ -828,7 +935,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, Fig. 4.17. CC BY-NC-SA 4.0. Access for free at [openstax.org](https://openstax.org).
 
 === layout: one-panel
 
@@ -836,7 +943,8 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![Labeled chloroplast](assets/lect06d-cells_3-organelles/recovered-chloroplast.svg)
+![Chloroplast cutaway labels circular DNA in the stroma and thylakoid stacks](assets/lect06d-cells_3-organelles/chloroplast-dna-thylakoids.drawn.svg)
+
 
 === layout: two-panels
 
@@ -844,7 +952,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Labeled chloroplast](assets/lect06d-cells_3-organelles/recovered-chloroplast.svg)
+![Chloroplast cutaway labels circular DNA in the stroma and thylakoid stacks](assets/lect06d-cells_3-organelles/chloroplast-dna-thylakoids.drawn.svg)
 
 @right
 
@@ -853,11 +961,13 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Give students 30 seconds to point and explain, then take one response. The DNA is the organelle's own genome; the thylakoid membranes host light-harvesting reactions. One stores genetic information, while the other provides a membrane surface for energy conversion. They are distinct features within the same organelle. The reused source figure has no printed credit, so do not assign one.
+Give students 30 seconds to point and explain, then take one response. The DNA is the organelle's own genome; the thylakoid membranes host light-harvesting reactions. One stores genetic information, while the other provides a membrane surface for energy conversion. They are distinct features within the same organelle. This course-created schematic carries no third-party figure credit.
+
 
 === layout: section
 
 # Peroxisomes
+
 
 === layout: one-panel
 
@@ -875,21 +985,24 @@ Unlike mitochondria, peroxisomes do not have their own genome. Sources: OpenStax
 section 4.3; "Peroxisome biogenesis, membrane contact sites, and quality control," _EMBO Reports_
 (2019), https://pubmed.ncbi.nlm.nih.gov/30530632/.
 
+
 === layout: one-panel
 
 # *Energetic Organelles in a Plant Cell*
 
 @body
 
-![Chloroplast, peroxisome, and mitochondrion in a plant cell](assets/lect06d-cells_3-organelles/recovered-peroxisome-context.svg)
+![Plant-cell diagram locating chloroplasts and peroxisomes beside the mitochondrion](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
 
 @citation
 
-Copyright 2011 Pearson Education, Inc.
+Original course SVG illustration.
+
 
 === layout: section
 
 # Organelles: Check Your Model
+
 
 === layout: multiple-choice
 
@@ -906,6 +1019,7 @@ Large numbers of ribosomes are present in cells that specialize in producing whi
 
 [Answer\: C]{color=red}
 
+
 === layout: multiple-choice
 
 @question
@@ -920,6 +1034,7 @@ Which of the following is NOT true? Both chloroplasts and mitochondria \_\_\_\_\
 @answer
 
 [Answer\: C]{color=red}
+
 
 === layout: multiple-choice
 
@@ -936,6 +1051,7 @@ In a plant cell, DNA may be found \_\_\_\_\_.
 
 [Answer\: C]{color=red}
 
+
 === layout: multiple-choice
 
 @question
@@ -951,6 +1067,7 @@ Which organelle makes ATP using a cyanide-sensitive pathway?
 
 [Answer\: A]{color=red}
 
+
 === layout: one-panel
 
 # *Are Apple Seeds Poisonous?*
@@ -959,6 +1076,7 @@ Which organelle makes ATP using a cyanide-sensitive pathway?
 
 - Apple seeds contain [*amygdalin*]{color=red}, which can release [*cyanide*]{color=#611729} during digestion.
 - Cyanide can interfere with cellular respiration and ATP production, as in the previous question.
+
 
 === layout: multiple-choice
 
@@ -975,6 +1093,7 @@ What does a nuclear pore complex do?
 
 [Answer\: A]{color=red}
 
+
 === layout: multiple-choice
 
 @question
@@ -989,6 +1108,7 @@ Which transcript exits through nuclear pores?
 @answer
 
 [Answer\: C]{color=red}
+
 
 === layout: multiple-choice
 
@@ -1009,6 +1129,7 @@ A membrane protein enters the Golgi from the ER. Which route shows Golgi polarit
 
 Proteins and lipids are modified and sorted as they move through the Golgi. Its distinct *_cis_* receiving and *_trans_* shipping faces give this traffic a direction.
 
+
 === layout: multiple-choice
 
 @question
@@ -1024,13 +1145,14 @@ What is the most likely pathway taken by a newly synthesized protein that will b
 
 [Answer\: C]{color=red}
 
+
 === layout: two-panels
 
 # *Where Does the Golgi Fit?*
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
 
 @right
 
@@ -1038,11 +1160,12 @@ What is the most likely pathway taken by a newly synthesized protein that will b
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course SVG illustration.
 
 @speaker-notes
 
 Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins and lipids from the ER would not be properly sorted and packaged into vesicles for delivery to their destinations, including secretion at the plasma membrane. The map is the already-linked animal-cell diagram from slide 92.
+
 
 === layout: two-panels
 
@@ -1050,12 +1173,13 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
 
 @right
 
 - Use the labels to locate the nucleus, endomembrane system, ribosomes, and energetic organelles.
 - Cell shape and movement involve the cytoskeleton and surface structures.
+
 
 === layout: two-panels
 
@@ -1063,13 +1187,14 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 
 @left
 
-![Labeled plant cell](assets/lect06d-cells_3-organelles/recovered-plant-cell.svg)
+![Labeled plant cell](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
 
 @right
 
 - Find the central vacuole, chloroplasts, and cell wall.
 - Plasmodesmata connect neighboring plant cells.
 - Locate the *Golgi apparatus*, *peroxisome*, *plasma membrane*, and *mitochondrion*; each is also found in animal cells.
+
 
 === layout: one-panel
 
@@ -1082,6 +1207,7 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 - Ribosomes: translate RNA into protein; free or bound to rough ER.
 - Rough ER: makes and begins processing secreted and membrane proteins.
 - Smooth ER: makes lipids, detoxifies compounds, handles carbohydrates, stores calcium.
+
 
 === layout: one-panel
 
@@ -1096,13 +1222,14 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 - Chloroplasts: photosynthesis in plants and algae.
 - Peroxisomes: oxidative reactions, including hydrogen peroxide breakdown.
 
+
 === layout: two-panels
 
 # *Mitochondrion and Lysosome*
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/recovered-animal-cell.svg)
+![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
 
 @right
 
@@ -1110,11 +1237,12 @@ Allow 30 seconds to locate the Golgi and commit to an effect. Feedback: proteins
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course SVG illustration.
 
 @speaker-notes
 
 Give pairs 45 seconds to locate both organelles and explain the comparison. The mitochondrion has outer and inner membranes; its inner membrane supports ATP-producing respiration. The lysosome has one enclosing membrane that keeps its digestive enzymes in an acidic compartment, apart from the cytoplasm. This contrast shows how membrane boundaries support different compartment jobs.
+
 
 === layout: one-panel
 
@@ -1126,9 +1254,11 @@ Give pairs 45 seconds to locate both organelles and explain the comparison. The 
 - [https\://www.khanacademy.org/v/endoplasmic-reticulum-and-golgi-bodies](https://www.khanacademy.org/v/endoplasmic-reticulum-and-golgi-bodies)
 - [https\://www.khanacademy.org/v/organelle-overview](https://www.khanacademy.org/v/organelle-overview)
 
+
 === layout: section
 
 # Summary
+
 
 === layout: bookend
 
@@ -1140,6 +1270,7 @@ Give pairs 45 seconds to locate both organelles and explain the comparison. The 
 - Structure helps identify function: rough ER has ribosomes; smooth ER does not.
 - Protein cargo can travel through the rough ER, Golgi, and vesicles to a destination.
 - Mitochondria, chloroplasts, and peroxisomes have distinct roles and structures.
+
 
 === layout: theend
 

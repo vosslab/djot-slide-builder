@@ -12,11 +12,10 @@
 - Teaching rationale - Barkley and Major (2018), *Interactive Lecturing*, section "Asking
   Students Questions." Students commit, explain to a peer, and revise. That sequence grounds
   the 45-second commitment, 60-second comparison, and 30-second revision.
-- Compact route - At source slide 24, reused the existing citric acid cycle overview to show
-  malate oxidation, NAD^+^ reduction, and oxaloacetate regeneration together. The prompt asks
-  students to trace the last step and count NADH per turn; the speaker note keys one NADH at
-  this step and three for the full turn. The existing later figure placement remains. No new
-  asset or attribution was added; the figure's provenance remains unverified.
+- Compact route - At source slide 24, the original course cycle overview shows malate oxidation,
+  NAD^+^ reduction, and oxaloacetate regeneration together. The prompt asks students to trace
+  the last step and count NADH per turn; the speaker note keys one NADH at this step and three
+  for the full turn. The later cycle figure placement remains separate.
 - Cycle-step bridge - Source slide 23 names step 7's hydration: water adds to fumarate to form
   malate, before step 8 oxidizes malate to oxaloacetate. The archived slide PDF jumps from step 6
   to step 8 (pp. 17-19); OpenStax Section 7.3 confirms the hydration step.
@@ -36,16 +35,13 @@
   representative standard values from BioNumbers Table 2.2 at pH 7 and 30 C. The net NADH-to-
   oxygen difference is +1.138 V, not a claim that each intermediate makes a monotonic ladder.
 - Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect12b-respiration.pdf`
-  pages 4, 10, 12-19, 23-24, 31, and 45 support recovered
-  pyruvate oxidation, cycle, electron-transport, and whole-respiration figures. The page-4
-  pyruvate figure repeats at its original later placement. Legacy Campbell/Pearson identifiers
-  9-10, 9-11, 9-12-1 through 9-12-8, 9-16, 9-17, and 9-UN6 were removed from visible text.
-  Visible Pearson credits remain. The original 51-slide sequence and three hidden glycolysis
-  practice slides remain, including their hidden state. The original final multiple-choice
-  question and reveal remain. At source slide 37 (live slide 11), replaced the electron-transport
-  overview with unchanged OpenStax Figure 7.14 (1800 x 1325), a clearer labeled diagram of the
-  electron transport chain and intermembrane space. The legacy Pearson free-energy profile
-  remains unchanged on source slide 53.
+  was used to check the inherited sequence and historical image positions. The current
+  pyruvate-processing and citric-acid-cycle placements are rebuilt with the named `tca_refresh`
+  assets listed below; the archive crops are not the active figures. The cycle refresh evidence
+  and reaction-by-reaction corrections are recorded in `_temp/biol301_refresh/public/full/12Btca/notes.md`.
+  The deck retains its source slots, hidden glycolysis activity, prompts, and reveal. OpenStax
+  Figure 7.14 remains at source slide 37. The free-energy profile was replaced by
+  `assets/lect12b-respiration/drawn/free-energy-staircase.drawn.svg`.
   `assets/lect12b-respiration/openstax-7-4-oxidative-phosphorylation.png`. Its source is
   `biol301/old/OpenStax/biology-2e/7-4-oxidative-phosphorylation.docx`, member
   `word/media/rId46.so` (SHA-256
@@ -53,6 +49,35 @@
   `biol301/old/OpenStax/Biology-2e_-_WEB.pdf`, page 222 (printed page 202), identifies it as
   Figure 7.14 and credits Rao, Ryan, Fletcher, and Tag of Texas A&M University; page 4 gives
   the CC BY-NC-SA 4.0 attribution terms.
+- Current Djot source references include the 11 active glycolysis cards under
+  `assets/lect12b-respiration/original/`, pyruvate and cycle refresh diagrams under
+  `assets/lect12b-respiration/tca_refresh/`, OpenStax Figure 7.14, electron transport and
+  chemiosmosis diagrams under `drawn/`, and the ATP synthase structure under `original/`.
+  The `12Btca` refresh inventory maps slide placements and files; the formerly recovered
+  Pearson cycle and pyruvate figures are not the current active references.
+- ATP synthase structure - The molecular view uses Goodsell `oxillustrate-rs` with bovine
+  mitochondrial ATP synthase PDB 6ZPO, biological assembly 1. Source: [RCSB PDB 6ZPO](https://www.rcsb.org/structure/6ZPO).
+  Rendered from the PDB-ID route with scene `assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.json`;
+  output is `assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.webp`. The adjacent
+  original schematic labels F0 in the membrane and the F1 catalytic head on the matrix side.
+### Active artwork credits
+
+- Current Djot source slide 37 uses `assets/lect12b-respiration/openstax-7-4-oxidative-phosphorylation.png`,
+  unchanged OpenStax *Biology 2e* Figure 7.14, credited to Rao, Ryan, Fletcher, and Tag
+  (Texas A&M University), CC BY-NC-SA 4.0 including NonCommercial. Source:
+  [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
+- Current Djot source slides 9-15, 17-22, 24-26, and 28-30 use course diagrams including
+  `assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg`,
+  `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-1.drawn.svg` through
+  `step-6.drawn.svg`, and `step-8.drawn.svg`. `_temp/biol301_refresh/public/full/12Btca/notes.md`
+  maps these current placements and records the new SVGs; the old Pearson crops are not active
+  references. No art source, byline, or license is asserted for these replacement diagrams.
+- Other current course diagrams appear at source slides 38-39, 43, 47-49, and 52-53; the 11
+  glycolysis cards at slides 2-4 use course SMILES and Ferrum-generated coordinates. OpenStax
+  section 7.4 is a scientific reference, not an art source. The source slide 49 molecular model
+  uses Goodsell `oxillustrate-rs` with bovine mitochondrial ATP synthase PDB 6ZPO, biological
+  assembly 1: [RCSB PDB 6ZPO](https://www.rcsb.org/structure/6ZPO).
+
 - Transfer - "12B - When electron flow and ATP separate" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its individual, comparison, and revision
@@ -87,22 +112,19 @@
 - Slide 9 replaces an inherited scheme that grouped vinegar's oxygen-dependent acetic-acid step
   with anaerobic fermentation and omitted the historical industrial context for solvent products.
   Its editable comparison uses independent examples drawn from [OpenStax, _Microbiology_ 8.4](https://openstax.org/books/microbiology/pages/8-4-fermentation) and distinguishes vinegar's oxygen requirement using [Harvard's vinegar overview](https://nutritionsource.hsph.harvard.edu/food-features/vinegar/).
-- Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect12c-fermentation.pdf`
-  supports the 43 original slides, which remain in order, and 17 retained image assets
-  remain. PDF page 14 shows glucose-to-lactate and glucose-to-CO2 free-energy values.
-  Both the imported PNG and the recovered, masked
-  `assets/lect12c-fermentation/inefficient-metabolism.svg` rendered as a black bar in the
-  actual exported PDF. Replaced that image slot with a native editable table of the rounded
-  teaching values, their carbon endpoints, a comparison question, and speaker notes; the
-  original image assets remain. Recovered Pearson figures
-  from pages 4, 26, 30, and 36 as `assets/lect12c-fermentation/figure-9-19.svg`,
-  `assets/lect12c-fermentation/alcohol-fermentation.svg`,
-  `assets/lect12c-fermentation/lactic-fermentation.svg`, and
-  `assets/lect12c-fermentation/metabolic-pathways.svg`. Their visible Pearson credit is
-  `Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.` Figure
-  IDs were removed. Corrected page 26 to the alcohol-fermentation sequence and page 30 to the
-  lactic-acid sequence. No OpenStax figure or BPQ question was added. Running examples are
-  qualified as observations rather than proof of a group-wide genetic advantage.
+- Figures and decisions - The Spring 2024 PDF was consulted for inherited teaching order and
+  examples. Its recovered Pearson figures are not named in the active artwork inventory below;
+  the current Djot instead references the listed course diagrams, two unchanged Wikimedia
+  photographs, and OpenStax Figure 7.16. The earlier PDF page/crop descriptions do not describe
+  current artwork. Running examples remain qualified as observations rather than proof of a
+  group-wide genetic advantage.
+### Active artwork credits
+
+- Course-original fermentation and metabolism diagrams appear at current Djot slides 5-6, 27, 30-31, 34, 37, and 43-46. The current Djot references `metabolism-overview.svg`, `yeast-fermentation.svg`, `pyruvate-pathway-branches.svg`, `alcohol-reaction-scheme.svg`, `alcohol-fermentation-balance.svg`, `lactate-reaction-scheme.svg`, `hypothetical-bus-fermentation.svg`, `central-metabolism-map.svg`, `nutrient-entry-points.svg`, `pathway-network-overview.svg`, and `respiration-pathway-zoom.svg`; these are course artwork, with no personal byline asserted. Their diagrams replace the former course schematics and do not copy KEGG pathway artwork.
+- Current Djot slide 16: Eliud Kipchoge photograph by Desitlicheresguruweil, used unchanged, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg), CC BY-SA 4.0.
+- Current Djot slide 21: Mamdouh Elssbiay ("Big Ramy") photograph by Hany Pink, used unchanged, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Big_Ramy2.png), CC BY 3.0; the source video is linked in the slide.
+- Current Djot slide 35: OpenStax *Biology 2e* Figure 7.16, Rao, Ryan, Tag, and Fletcher (Texas A&M University), CC BY-NC-SA 4.0 including NonCommercial. It is the unchanged chapter image; direct source: [OpenStax section 7.5](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen).
+
 - Transfer - "12C - What fails when fermentation is blocked?" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its individual, comparison, and revision

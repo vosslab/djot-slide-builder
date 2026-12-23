@@ -100,7 +100,7 @@ Ask: Does insulin move a cell, or signal it? Answer: insulin is a protein hormon
 
 @image
 
-![A crowded poster showing protein structures and their PDB identifiers, including membrane proteins, enzymes, antibodies, and structural proteins](assets/lect04e-protein/image_003.png)
+![A PDB poster crop shows protein structures grouped by roles including digestion, blood transport, immune defense, and membrane transport](assets/lect04e-protein/pdb04a-protein-diversity.png)
 
 @caption
 
@@ -108,13 +108,13 @@ Ask: Does insulin move a cell, or signal it? Answer: insulin is a protein hormon
 
 @citation
 
-RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
+David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
 
 === layout: big-image
 
 @image
 
-![A second section of the Protein Data Bank poster with examples of protein machines, ribosomes, collagen, and chaperonins](assets/lect04e-protein/image_004.png)
+![A PDB poster crop shows large protein assemblies and molecular machines, including protein-synthesis complexes](assets/lect04e-protein/pdb04b-protein-assemblies.png)
 
 @caption
 
@@ -122,13 +122,13 @@ Protein assemblies range from individual enzymes to large molecular machines.
 
 @citation
 
-RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
+David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
 
 === layout: big-image
 
 @image
 
-![A molecular view of actin, myosin, microtubules, and collagen compared with the relative length of several protein assemblies](assets/lect04e-protein/image_005.png)
+![A PDB poster crop compares elongated protein assemblies, including a microtubule, actin, and collagen](assets/lect04e-protein/pdb04c-protein-shapes-sizes.png)
 
 @caption
 
@@ -136,17 +136,17 @@ Protein shapes and sizes vary widely; collagen and microtubules form long assemb
 
 @citation
 
-RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
+David S. Goodsell and RCSB PDB, "Molecular Machinery" poster. CC BY 3.0.
 
 === layout: big-image
 
 @image
 
-![Sucrase binds sucrose, uses water to break the sugar bond, and releases glucose and fructose](assets/lect04e-protein/image_006.jpg)
+![Sucrase binds sucrose, uses water to break the glycosidic bond, and releases glucose and fructose](assets/lect04e-protein/sucrase-hydrolysis.svg)
 
 @caption
 
-*Sucrase is a protein enzyme.* It speeds up a chemical reaction by binding its substrate, sucrose. Hydrolysis uses H~2~O and releases glucose and fructose.
+*Sucrase is a protein enzyme.* It catalyzes hydrolysis of sucrose's glycosidic bond, using water to release glucose and fructose.
 
 === layout: one-panel
 
@@ -154,7 +154,13 @@ RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
 
 @body
 
-![An animated molecular protein motor moving along a cytoskeletal track](assets/lect04e-protein/image_007.gif)
+![Two successive schematic kinesin poses show one head stepping along a microtubule while cargo is carried](assets/lect04e-protein/motor-walking.svg)
+
+ATP-powered cycles change which motor head is attached as cargo moves along the microtubule.
+
+@speaker-notes
+
+This original schematic uses two successive poses to show a step; it is not a molecular-scale recording or a claim about exact kinesin geometry.
 
 === layout: section
 
@@ -179,22 +185,30 @@ RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
 
 @image
 
-![A generalized amino acid with a central alpha carbon bonded to an amino group, a carboxyl group, hydrogen, and a variable R side chain](assets/lect04e-protein/image_008.jpg)
+![OpenStax diagram of a generalized amino acid, with the alpha carbon bonded to an amino group, carboxyl group, hydrogen, and R group](assets/lect04e-protein/openstax-fig-3-22-general-amino-acid.png)
 
 @caption
 
 *Alpha-amino acid:* the central alpha carbon is bonded to an amino group, a carboxyl group, and H; the R group varies.
+
+@citation
+
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: big-image
 
 
 @image
 
-![An amino acid with the central alpha carbon highlighted in magenta, attached to the amino group, carboxyl group, hydrogen, and R side chain](assets/lect04e-protein/image_009.jpg)
+![OpenStax generalized amino-acid diagram with the alpha carbon highlighted](assets/lect04e-protein/alpha-carbon-focus.drawn.svg)
 
 @caption
 
 *Alpha carbon:* the central carbon atom bonded to the amino group, carboxyl group, hydrogen, and R group.
+
+@citation
+
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -211,39 +225,51 @@ RCSB Protein Data Bank, "Molecular Machinery" (original course asset).
 
 @image
 
-![Structures of nine nonpolar amino acids with their side chains highlighted: glycine, alanine, valine, leucine, isoleucine, methionine, phenylalanine, tryptophan, and proline](assets/lect04e-protein/image_010.jpg)
+![OpenStax amino-acid structures cropped to show nonpolar side chains](assets/lect04e-protein/amino-nonpolar-crops.image.svg)
 
 @caption
 
 *Nonpolar amino acids:* these side chains are generally hydrophobic.
 
+@citation
+
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Structures of six polar amino acids with their side chains highlighted: serine, threonine, cysteine, tyrosine, asparagine, and glutamine](assets/lect04e-protein/image_011.jpg)
+![OpenStax amino-acid structures cropped to show polar side chains](assets/lect04e-protein/amino-polar-crops.image.svg)
 
 @caption
 
 *Polar amino acids:* these side chains are generally hydrophilic.
 
+@citation
+
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Structures of five charged amino acids: aspartate and glutamate are acidic and negatively charged; lysine, arginine, and histidine are basic and positively charged](assets/lect04e-protein/image_012.jpg)
+![OpenStax amino-acid structures cropped to show the charged side chains](assets/lect04e-protein/amino-charged-crops.image.svg)
 
 @caption
 
 *Charged amino acids:* side chains are hydrophilic. Aspartate and glutamate are acidic; lysine, arginine, and histidine are basic.
 
-=== layout: big-image
+@citation
 
-@image
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
-![A pirate-themed classroom meme asks for a favorite amino acid and answers "arg-inine"](assets/lect04e-protein/image_013.png)
+=== layout: one-panel
 
-@caption
+# Amino Acid Wordplay
+
+@body
+
+A pirate's favorite amino acid? *Arg-inine.*
 
 Arginine is one of the five amino acids with a charged side chain.
 
@@ -262,17 +288,21 @@ Arginine is one of the five amino acids with a charged side chain.
 
 @image
 
-![Two amino acids join when a hydroxyl group and a hydrogen atom are removed to form water, creating a peptide bond](assets/lect04e-protein/image_014.jpg)
+![OpenStax diagram showing two amino acids joining to form a peptide bond and water](assets/lect04e-protein/openstax-fig-3-24-peptide-bond.jpg)
 
 @caption
 
 *Peptide bond formation:* removal of a hydroxyl and hydrogen forms H~2~O.
 
+@citation
+
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Three amino acids joined in a peptide chain, with side chains above the backbone and the amino end at left and carboxyl end at right](assets/lect04e-protein/image_015.jpg)
+![Three residues joined by two peptide bonds, with their side chains and chain direction shown](assets/lect04e-protein/three-residue-chain.svg)
 
 @caption
 
@@ -284,7 +314,7 @@ Peptide bonds join amino acids along the backbone; R groups extend from the alph
 
 @body
 
-![A dehydration synthesis reaction joins amino acids by a peptide bond and releases water](assets/lect04e-protein/image_016.png)
+![Peptide bond formation joins a carbonyl carbon to an amino nitrogen and releases water](assets/lect04e-protein/dehydration-peptide.svg)
 
 === layout: section
 
@@ -299,15 +329,20 @@ Peptide bonds join amino acids along the backbone; R groups extend from the alph
 - The specific activities of proteins result from their intricate three-dimensional architecture
 - A functional protein consists of one or more polypeptides precisely twisted, folded, and coiled into a unique shape
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Trypsin Models
 
-![Three views of the same protein: a ribbon model, a space-filling model, and a wireframe model with a target molecule bound in a groove](assets/lect04e-protein/image_017.jpg)
+@body
 
-@caption
+![Three views of bovine trypsin from PDB 3PTB: ribbon, space-filling surface, and wireframe with benzamidine bound at the active site in pink](assets/lect04e-protein/trypsin-models.image.svg)
 
-Different models emphasize folding, molecular surface, or atom connectivity.
+
+Ribbon, space-filling, and wireframe models emphasize fold, molecular surface, and atom connectivity; benzamidine occupies the active site.
+
+@citation
+
+RCSB Protein Data Bank, 3PTB (trypsin-benzamidine complex); rendered with Mol*.
 
 === layout: one-panel
 
@@ -341,7 +376,7 @@ Different models emphasize folding, molecular surface, or atom connectivity.
 
 @image
 
-![Color-coded symbols representing the twenty amino acids, grouped by different side-chain shapes](assets/lect04e-protein/image_018.png)
+![Color-coded symbols representing the twenty amino acids, grouped by different side-chain shapes](assets/lect04e-protein/amino-acid-symbol-key.svg)
 
 @caption
 
@@ -351,7 +386,7 @@ Different models emphasize folding, molecular surface, or atom connectivity.
 
 @image
 
-![A long chain of color-coded amino-acid symbols connected in sequence](assets/lect04e-protein/image_019.png)
+![A long chain of color-coded amino-acid symbols connected in sequence](assets/lect04e-protein/sequence-primary.svg)
 
 @caption
 
@@ -361,21 +396,26 @@ Different models emphasize folding, molecular surface, or atom connectivity.
 
 @image
 
-![A short amino-acid sequence shown as a peptide backbone above a chain of residue abbreviations, numbered from the amino end](assets/lect04e-protein/image_020.jpg)
+![Five-residue fragment GPSQP drawn as a peptide backbone, with the N terminus at left and the C terminus at right](assets/lect04e-protein/sequence-backbone-example.svg)
 
 @caption
 
-Primary structure records the residue sequence from the N-terminus toward the C-terminus.
+Course example fragment GPSQP: read the sequence from the N-terminus to the C-terminus.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Human Transthyretin Sequence
 
-![The full amino-acid sequence of a transthyretin polypeptide, drawn as a long winding chain from the amino end to the carboxyl end](assets/lect04e-protein/image_021.jpg)
+@body
 
-@caption
+![Human transthyretin precursor sequence in one-letter code, with residue positions and the signal peptide marked](assets/lect04e-protein/transthyretin-sequence.svg)
 
-*Primary structure of transthyretin:* each labeled circle is one residue. The chain's N-terminal amino group begins at the upper left; the C-terminal carboxyl group is at the lower right.
+
+*Primary structure of human transthyretin precursor:* this 147-residue sequence is shown from N to C. Residues 1-20 form the signal peptide; mature transthyretin is residues 21-147 (127 residues).
+
+@citation
+
+UniProtKB reviewed entry P02766, human transthyretin (CC BY 4.0). https://www.uniprot.org/uniprotkb/P02766
 
 === layout: one-panel
 
@@ -407,7 +447,7 @@ Primary structure records the residue sequence from the N-terminus toward the C-
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @speaker-notes
 
@@ -419,33 +459,30 @@ This unchanged image is OpenStax Biology 2e Figure 3.28. Secondary structure is 
 
 @left
 
-![A colorful flexible tangle toy used to model a coiled alpha helix](assets/lect04e-protein/tangle-toy-photo.jpg)
+![A flexible multicolored coil model for a single coiled chain](assets/lect04e-protein/tangle-toy-model.svg)
+
+A coil model makes a single chain's helical shape tangible; it does not show atoms or bonds.
 
 @right
 
-![Original instructional diagrams of beta-sheet and alpha-helix backbone hydrogen bonds](assets/lect04e-protein/original-figure-slide-39.svg)
+![A comparison of alpha-helix and beta-sheet backbone patterns](assets/lect04e-protein/secondary-structure-pair.svg)
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+In both forms, hydrogen bonds connect backbone C=O and N-H groups; R groups point outward.
 
 @speaker-notes
 
-Use the toy to make the chain's coil tangible, then trace hydrogen bonds between backbone groups in the beta sheet and alpha helix. Keep the old figure labels visible as students compare the two folds.
+Use the physical coil model to make a single chain's helix shape tangible. Then compare the schematic helix and sheet; trace one backbone hydrogen bond and point out that R groups are not part of that bond.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Secondary Structure Practice
 
-![Five labeled protein models A through E, including alpha helices and beta-sheet arrangements](assets/lect04e-protein/recovered-models-slide-40.png)
+@body
 
-@caption
+![Five schematic protein models A through E: A, B, and E show alpha helices; C and D show beta sheets](assets/lect04e-protein/secondary-structure-models.svg)
+
 
 In pairs, identify which models contain an alpha helix, a beta sheet, or both (90 seconds). Compare one choice and point to the visible backbone pattern that supports it (60 seconds).
-
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
@@ -484,7 +521,7 @@ Model A contains alpha helices; B is an alpha helix; C and D are beta-sheet arra
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -501,33 +538,26 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 | Van der Waals | Forces act between atoms in close contact |
 | Disulfide bridge | Covalent link between two cysteine side chains |
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Hydrophobic Core
 
-![A chain folding so hydrophobic regions cluster in a compact core](assets/lect04e-protein/recovered-hydrophobic-core-slide-46.png)
+@body
 
-@caption
+![A chain folding so hydrophobic regions cluster in a compact core](assets/lect04e-protein/hydrophobic-core-folding.svg)
 
-*Hydrophobic core:* nonpolar side chains cluster inside a water-soluble protein, away from the surrounding water.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+*Hydrophobic core:* nonpolar side chains cluster inside a water-soluble protein, away from surrounding water. The sequence and environment also shape the fold.
 
 === layout: big-image
 
 @image
 
-![Two views of a folded protein and its cross-section: hydrophobic side chains are yellow, charged side chains blue, and other side chains white](assets/lect04e-protein/original-figure-slide-47.svg)
+![Two views of a folded protein and its cross-section: hydrophobic side chains are yellow, charged side chains blue, and other side chains white](assets/lect04e-protein/protein-core-views.svg)
 
 @caption
 
 The cross-section shows the hydrophobic core and charged side chains near the protein surface.
-
-@citation
-
-H. Freeman and Company, Biochemistry: A Short Course, First Edition (2010).
 
 === layout: one-panel
 
@@ -555,7 +585,7 @@ H. Freeman and Company, Biochemistry: A Short Course, First Edition (2010).
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -622,19 +652,22 @@ After responses, ask students to identify the cue in each observation: sequence,
 
 Ask what makes both examples quaternary: more than one polypeptide contributes to one protein. Emphasize that HbS still forms alpha-two/beta-two hemoglobin tetramers.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Quaternary Structure Examples
 
-![Hemoglobin, a four-subunit globular protein, and collagen, a three-chain fibrous protein](assets/lect04e-protein/original-figure-slide-52.svg)
+@body
 
-@caption
+![Hemoglobin, a four-subunit globular protein, and collagen, a three-chain fibrous protein](assets/lect04e-protein/quaternary-examples.image.svg)
 
-Hemoglobin contains four polypeptides; collagen's three chains wind together like a rope.
+
+A quaternary structure contains multiple polypeptide chains. Hemoglobin has four; collagen's three chains wind together like a rope.
 
 @citation
 
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Structures from RCSB Protein Data Bank entries 2HHB and 1BKV (CC0 1.0); rendered with Goodsell Oxillustrate.
+
+
 
 === layout: one-panel
 
@@ -667,7 +700,7 @@ In a protein with roughly 600 amino acids, the change begins at one position.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -684,29 +717,21 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![A folded normal protein](assets/lect04e-protein/original-figure-slide-55.svg)
+![A folded normal protein](assets/lect04e-protein/native-protein.svg)
 
 @caption
 
 A native protein's specific folded shape depends on interactions among its amino-acid side chains.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
-
 === layout: two-panels
 
 @left
 
-![A folded protein changing to an unfolded denatured protein](assets/lect04e-protein/original-figure-slide-56.svg)
+![A folded protein changing to an unfolded denatured protein](assets/lect04e-protein/denaturation.svg)
 
 @right
 
 *Denaturation* disrupts interactions that maintain the native shape; the unfolded protein loses its biological activity.
-
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
 
@@ -715,15 +740,11 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![A folded protein becoming denatured and returning to a folded state](assets/lect04e-protein/original-figure-slide-57.svg)
+![A folded protein becoming denatured and returning to a folded state](assets/lect04e-protein/renaturation.svg)
 
 @right
 
 Some proteins refold when normal conditions return; others remain denatured.
-
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -740,49 +761,37 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @image
 
-![An unfolded polypeptide enters the chaperonin cylinder](assets/lect04e-protein/original-figure-slide-59.png)
+![An unfolded polypeptide enters the chaperonin cylinder](assets/lect04e-protein/chaperonin-entry.svg)
 
 @caption
 
 Stage 1: an unfolded polypeptide enters the chaperonin chamber.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
-
 === layout: big-image
 
 @image
 
-![An unfolded polypeptide enters the chamber and the cap closes over it](assets/lect04e-protein/original-figure-slide-60.png)
+![An unfolded polypeptide enters the chamber and the cap closes over it](assets/lect04e-protein/chaperonin-closed.svg)
 
 @caption
 
 Stage 2: the cap closes, isolating the polypeptide while it folds.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
-
 === layout: big-image
 
 @image
 
-![An unfolded chain enters, folds in the chamber, and is released after the cap opens](assets/lect04e-protein/original-figure-slide-61.png)
+![An unfolded chain enters, folds in the chamber, and is released after the cap opens](assets/lect04e-protein/chaperonin-release.svg)
 
 @caption
 
 Stage 3: the cap opens and releases the folded protein.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
-
 === layout: big-image
 
 @image
 
-![A labeled chaperonin complex identifying the hollow cylinder and cap](assets/lect04e-protein/original-figure-slide-62.png)
+![A labeled chaperonin complex identifying the hollow cylinder and cap](assets/lect04e-protein/groes_1aon.webp)
 
 @caption
 
@@ -790,13 +799,15 @@ The hollow chamber encloses a polypeptide during folding; a cap closes the chamb
 
 @citation
 
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+RCSB PDB 1AON, assembly 1 (CC0 1.0); Goodsell Oxillustrate. GroES is teal.
+
+
 
 === layout: multiple-choice
 
 @question
 
-![Bowl of ceviche with lime wedges and tortilla chips](assets/lect04e-protein/ceviche.png)
+![Ceviche marinated in citrus juice until the fish becomes opaque and firm](assets/lect04e-protein/cc04-69-ceviche.jpg)
 
 *Ceviche* is marinated in citrus juice until the fish becomes opaque and firm. Why does its appearance and texture change?
 
@@ -808,6 +819,10 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 @answer
 
 [Answer\: A]{color=red}
+
+@citation
+
+Ceviche by Tomasz D. Dunn (tomaszd), CC BY 2.0; cropped.
 
 === layout: one-panel
 
@@ -824,21 +839,17 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @image
 
-![An X-ray crystallography workflow showing the X-ray source, protein crystal, detector, and diffraction pattern](assets/lect04e-protein/original-figure-slide-65.svg)
+![A schematic X-ray crystallography workflow from X-ray source through protein crystal to detector](assets/lect04e-protein/xray-workflow.svg)
 
 @caption
 
 X-rays scatter from the protein crystal; a detector records a pattern used to infer the protein's structure.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
-
 === layout: big-image
 
 @image
 
-![A transmission electron microscope used to image very small structures](assets/lect04e-protein/tem-instrument-photo.jpg)
+![A transmission electron microscope used to image very small structures](assets/lect04e-protein/cc04-72-tem-microscope.jpg)
 
 @caption
 
@@ -846,13 +857,13 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @citation
 
-Original course slide image.
+Transmission electron microscope by Johannes Schneider, CC BY-SA 4.0; cropped.
 
 === layout: big-image
 
 @image
 
-![Repeating particle views in a TEM micrograph, with a scale bar](assets/lect04e-protein/tem-particles-2024.png)
+![Negative-stain TEM of hSVCT1 particles in different orientations, with source annotations and a 100 nm scale bar](assets/lect04e-protein/cc04-73-tem-protein-orientations.png)
 
 @caption
 
@@ -860,11 +871,11 @@ Which particle views repeat, and what can one projection not establish?
 
 @citation
 
-Original course slide image (2024).
+Boggavarapu et al., PLOS ONE 8(10): e76427 (2013), Fig. 3A (CC BY 4.0); cropped..g003
 
 @speaker-notes
 
-Ask students to identify repeating particle views in different orientations. Expected answer: the repeats show similar particles from different angles; one 2D projection cannot establish the complete 3D structure. Do not infer a specific protein identity. Spring 2024, slide 67. Artist and reuse terms unverified.
+Ask students to identify repeating particle views in different orientations. The source identifies the particles as hSVCT1; circles distinguish source-labeled monomers and dimers, and arrows mark aggregates. Expected answer: different projections sample different orientations; one 2D projection cannot establish the full 3D structure.
 
 === layout: section
 

@@ -44,7 +44,11 @@ OpenStax, _Biology 2e_, section 5.1.
 
 @body
 
-![Cell membrane cutaway shows a phospholipid bilayer with cholesterol, embedded proteins, and outward-facing carbohydrates](assets/lect09b-membranes_1/image_001.jpg)
+![OpenStax membrane diagram labels the phospholipid bilayer, cholesterol, integral and peripheral proteins, glycolipids, and glycoproteins](assets/lect09b-membranes_1/ch05_fig5_2_rId23.jpg)
+
+@citation
+
+Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -62,7 +66,11 @@ OpenStax, _Biology 2e_, section 5.1.
 
 @left
 
-![Phospholipid bilayer](assets/lect09b-membranes_1/image_002.jpg)
+![OpenStax diagram of lipid-bilayer and single-layer lipid spheres and a bilayer sheet](assets/lect09b-membranes_1/openstax_fig5_4.jpg)
+
+@citation
+
+Mariana Ruiz Villareal; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
@@ -116,7 +124,11 @@ Ask one pair why the heads and tails face different directions. Emphasize that t
 
 @top
 
-![Two cells with different membrane markers fuse, and the markers mix across the hybrid cell surface](assets/lect09b-membranes_1/image_003.jpg)
+![Course schematic shows differently labeled cells fusing, then both membrane markers spread across the hybrid cell after one hour](assets/lect09b-membranes_1/course_marker_mixing.svg)
+
+@citation
+
+Original BIOL 301 course artwork.
 
 @bottom
 
@@ -126,15 +138,11 @@ Frye and Edidin labeled proteins on mouse and human cells with different markers
 
 @image
 
-![Labeled plasma membrane showing an integral protein spanning the phospholipid bilayer](assets/lect09b-membranes_1/ch05_fig5_2_rId23.jpg)
+![Original schematic shows a transmembrane protein with a hydrophobic segment in the bilayer and hydrophilic regions exposed to water](assets/lect09b-membranes_1/integral-protein.drawn.svg)
 
 @caption
 
 Trace the labeled integral protein across the bilayer. Its hydrophobic region contacts the bilayer's hydrophobic interior; its hydrophilic regions extend into the water on both sides.
-
-@citation
-
-Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -142,7 +150,7 @@ Rao, Ryan, Fletcher, Hawkins, and Tag (Texas A&M University); OpenStax, Biology 
 
 @left
 
-![A frozen membrane splits through its interior, exposing two rough fracture faces with embedded particles](assets/lect09b-membranes_1/image_005.jpg)
+![A frozen membrane splits through its interior, exposing two rough fracture faces with embedded particles](assets/lect09b-membranes_1/freeze-fracture.drawn.svg)
 
 @right
 
@@ -154,18 +162,18 @@ In freeze fracture, a frozen membrane splits through its hydrophobic interior. P
 
 @left
 
-![Arrows show phospholipids moving sideways within a leaflet and rarely flipping between bilayer layers](assets/lect09b-membranes_1/image_006.jpg)
+![Arrows show phospholipids moving sideways within a leaflet and rarely flipping between bilayer layers](assets/lect09b-membranes_1/phospholipid-motions.drawn.svg)
 
 @right
 
-In this example, a phospholipid moves sideways within one layer about 10^7^ times per second. Moving between layers is much rarer: about once a month.
+In this example, a phospholipid moves sideways within one layer about 10^7^ times per second. Moving between layers is much rarer: about once a month. The polar heads face water; hydrophobic tails meet in the bilayer core.
 
 === layout: one-panel
 
 
 @body
 
-![Paired bilayers compare rapid lateral phospholipid movement with much slower movement between layers](assets/lect09b-membranes_1/image_007.jpg)
+![Paired bilayers compare rapid lateral phospholipid movement with much slower movement between layers](assets/lect09b-membranes_1/movement-rates.drawn.svg)
 
 === layout: two-panels
 
@@ -173,7 +181,7 @@ In this example, a phospholipid moves sideways within one layer about 10^7^ time
 
 @left
 
-![A scramblase protein spans the membrane as phospholipid heads move between its two layers](assets/lect09b-membranes_1/image_008.png)
+![A scramblase protein spans the membrane as phospholipid heads move between its two layers](assets/lect09b-membranes_1/scramblase.drawn.svg)
 
 @right
 
@@ -200,7 +208,7 @@ Expected sketch: the kinked unsaturated tail leaves more space, reducing tight p
 
 @body
 
-![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/image_009.png)
+![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/tail-packing.drawn.svg)
 
 @speaker-notes
 
@@ -211,21 +219,24 @@ Ask students to compare the two tails. Which one leaves more room for neighborin
 
 @body
 
-![Cholesterol molecules sit among phospholipid tails, with membrane fluidity effects that vary by temperature](assets/lect09b-membranes_1/image_010.png)
+![Cholesterol molecules sit among phospholipid tails, with membrane fluidity effects that vary by temperature](assets/lect09b-membranes_1/cholesterol-fluidity.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Cross-section of a phospholipid bilayer shows gray heads facing water and yellow tails packed inward](assets/lect09b-membranes_1/image_011.jpg)
+![Amber polar heads face aqueous solution on both sides of a phospholipid bilayer; brown nonpolar tails meet in the hydrophobic center](assets/lect09b-membranes_1/bilayer-cross-section.drawn.svg)
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Cholesterol molecules fit between phospholipid tails, with hydrophilic heads facing water on each side](assets/lect09b-membranes_1/cholesterol-position.drawn.svg)
 
-![Cholesterol molecules fit between phospholipid tails, with hydrophilic heads facing water on each side](assets/lect09b-membranes_1/image_012.png)
+@caption
+
+The small polar hydroxyl group sits near phospholipid heads; the rigid rings fit among fatty-acid tails.
 
 === layout: section
 
@@ -272,11 +283,11 @@ Ask students to compare the two tails. Which one leaves more room for neighborin
 
 @left
 
-![A folded protein made of several alpha helices crosses the phospholipid bilayer](assets/lect09b-membranes_1/image_013.jpg)
+![A folded protein made of several alpha helices crosses the phospholipid bilayer](assets/lect09b-membranes_1/multipass-protein.drawn.svg)
 
 @right
 
-The alpha helix crosses the membrane. Its N-terminus faces outside the cell, and its C-terminus faces the cytoplasm.
+The protein contains several transmembrane alpha helices. Its loops extend to both sides of the membrane.
 
 === layout: two-panels
 
@@ -284,7 +295,7 @@ The alpha helix crosses the membrane. Its N-terminus faces outside the cell, and
 
 @left
 
-![Membrane proteins connect with outward carbohydrates, extracellular fibers, and cytoskeletal strands below](assets/lect09b-membranes_1/image_014.jpg)
+![Membrane proteins connect with outward carbohydrates, extracellular fibers, and cytoskeletal strands below](assets/lect09b-membranes_1/surface-connections.drawn.svg)
 
 @right
 
@@ -314,7 +325,7 @@ Ask students to sketch the three contacts shown by the diagram. Integral protein
 
 @body
 
-![Diagram compares membrane proteins that span once or repeatedly and proteins attached by lipid anchors or interactions](assets/lect09b-membranes_1/image_015.png)
+![Diagram compares membrane proteins that span once or repeatedly and proteins attached by lipid anchors or interactions](assets/lect09b-membranes_1/protein-contact-types.drawn.svg)
 
 === layout: multiple-choice
 
@@ -347,7 +358,7 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @left
 
-![Integral membrane protein examples](assets/lect09b-membranes_1/image_016.png)
+![Integral membrane protein examples](assets/lect09b-membranes_1/integral-protein-choice.drawn.svg)
 
 @right
 
@@ -364,7 +375,7 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @left
 
-![A single alpha helix crosses the bilayer from the extracellular side to the cytoplasmic side](assets/lect09b-membranes_1/image_017.jpg)
+![A single alpha helix crosses the bilayer from the extracellular side to the cytoplasmic side](assets/lect09b-membranes_1/single-helix.drawn.svg)
 
 @right
 
@@ -372,11 +383,13 @@ The transmembrane alpha helix extends from an N-terminus outside the cell to a C
 
 === layout: one-panel
 
-# *Membrane Spanning &#945;-Helices*
+# *Multiple alpha helices span a membrane*
 
 @body
 
-![Several alpha helices cross the membrane and loop above and below the phospholipid bilayer](assets/lect09b-membranes_1/image_018.jpg)
+![Several alpha helices cross the membrane and loop above and below the phospholipid bilayer](assets/lect09b-membranes_1/multi-helix.drawn.svg)
+
+One polypeptide, several membrane crossings. Loops alternate between extracellular and cytoplasmic sides.
 
 === layout: two-panels
 
@@ -384,11 +397,16 @@ The transmembrane alpha helix extends from an N-terminus outside the cell to a C
 
 @left
 
-![A folded beta-barrel protein sits across the membrane, with loops extending above and below](assets/lect09b-membranes_1/image_019.jpg)
+![Side-view schematic shows beta strands forming a barrel across the membrane](assets/lect09b-membranes_1/beta-barrel-side.drawn.svg)
 
 @right
 
-![Ribbon model of a beta-barrel pore forms a ring around a central opening](assets/lect09b-membranes_1/image_020.jpg)
+![Goodsell-rendered end-on view of PDB 1PRN chain A shows the open central pore surrounded by beta-barrel structure](assets/lect09b-membranes_1/porin-endon.image.svg)
+
+
+@citation
+
+PDB 1PRN, chain A; rendered with Goodsell oxillustrate. Structure data: CC0 1.0. [RCSB PDB 1PRN](https://www.rcsb.org/structure/1PRN).
 
 === layout: one-panel
 
@@ -402,7 +420,7 @@ Membrane proteins transport substances, catalyze reactions, relay signals, and h
 
 @image
 
-![Three membrane-protein diagrams show solute transport, an enzyme-catalyzed reaction, and ligand-triggered signal transduction](assets/lect09b-membranes_1/image_021.jpg)
+![Three membrane-protein diagrams show solute transport, an enzyme-catalyzed reaction, and ligand-triggered signal transduction](assets/lect09b-membranes_1/three-protein-functions.drawn.svg)
 
 @caption
 
@@ -414,29 +432,41 @@ From left to right: transport (solutes pass through a channel, or a protein uses
 
 
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Cell Signaling*
 
-@body
+@left
 
-![A dense signaling network links membrane receptors to intracellular proteins and downstream responses](assets/lect09b-membranes_1/image_022.png)
+Ligand binding activates a membrane receptor, which relays the signal through intracellular steps to a response.
 
-=== layout: one-panel
+@right
+
+![A dense signaling network links membrane receptors to intracellular proteins and downstream responses](assets/lect09b-membranes_1/signaling-relay.drawn.svg)
+
+=== layout: two-panels
 
 # *Voltage-Gated Channel*
 
-@body
+@left
 
-![Voltage-gated sodium and potassium channels are shown in membrane-spanning states with labeled gates](assets/lect09b-membranes_1/image_023.png)
+A change in membrane voltage changes channel-gate state; here the sodium channel is open and conducting while the potassium gate is closed.
 
-=== layout: one-panel
+@right
+
+![Voltage-gated sodium and potassium channels are shown in membrane-spanning states with labeled gates](assets/lect09b-membranes_1/voltage-gated-channels.drawn.svg)
+
+=== layout: two-panels
 
 # *Ligand-Gated Channel*
 
-@body
+@left
 
-![Acetylcholine binds a membrane channel, which changes from closed to open as sodium ions pass](assets/lect09b-membranes_1/image_024.png)
+Acetylcholine opens the selective channel; Na^+^ moves through it down its electrochemical gradient.
+
+@right
+
+![Acetylcholine binds a membrane channel, which changes from closed to open as sodium ions pass](assets/lect09b-membranes_1/ligand-gated-channel.drawn.svg)
 
 === layout: one-panel
 
@@ -471,7 +501,7 @@ From left to right: transport (solutes pass through a channel, or a protein uses
 
 @image
 
-![Three diagrams show cell recognition by a carbohydrate, joining between neighboring cells, and membrane attachment to extracellular matrix and cytoskeleton fibers](assets/lect09b-membranes_1/image_025.jpg)
+![Three diagrams show cell recognition by a carbohydrate, joining between neighboring cells, and membrane attachment to extracellular matrix and cytoskeleton fibers](assets/lect09b-membranes_1/recognition-joining-attachment.drawn.svg)
 
 @caption
 
@@ -489,7 +519,7 @@ From left to right: cell-cell recognition (a green carbohydrate on one cell bind
 
 @body
 
-![Four red blood cell diagrams show A and B surface antigens alongside matching plasma antibodies](assets/lect09b-membranes_1/image_026.png)
+![Four red blood cell diagrams show A and B surface antigens alongside matching plasma antibodies](assets/lect09b-membranes_1/abo-antigens.drawn.svg)
 
 === layout: two-panels
 
@@ -497,7 +527,7 @@ From left to right: cell-cell recognition (a green carbohydrate on one cell bind
 
 @left
 
-![Four blood type panels compare A and B antigens on red cells and antibodies in plasma](assets/lect09b-membranes_1/image_027.jpg)
+![Four blood type panels compare A and B antigens on red cells and antibodies in plasma](assets/lect09b-membranes_1/abo-patterns.drawn.svg)
 
 @right
 
@@ -509,7 +539,7 @@ The universal donor and receiver labels refer only to ABO antigens on packed red
 
 @left
 
-![Two panels show HIV contacting cell-surface receptors and viral contents moving into the cell](assets/lect09b-membranes_1/image_028.jpg)
+![Two panels show HIV contacting cell-surface receptors and viral contents moving into the cell](assets/lect09b-membranes_1/hiv-entry.drawn.svg)
 
 @right
 
@@ -532,7 +562,7 @@ The figure shows HIV entry involving CD4 and CCR5. Lack of CCR5 can reduce susce
 
 @top-left
 
-![He Jiankui sits for an interview in a laboratory setting, wearing a pale blue shirt](assets/lect09b-membranes_1/image_029.png)
+![Original three-part illustration separates He Jiankui's 2018 claim, the unproven protection, and the ethical and legal outcome](assets/lect09b-membranes_1/he-jiankui-case.drawn.svg)
 
 @top-right
 

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="45 90 810 430">
+  <rect width="900" height="680" rx="28" fill="#f7f8fb" />
+  <g fill="#fff" stroke="#c8d2dd" stroke-width="3">
+    <rect x="85" y="128" width="300" height="390" rx="20" /><rect x="515" y="128" width="300" height="390" rx="20" />
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="235" y="192" fill="#0b7285" font-size="26" font-weight="700">documented record</text>
+    <text x="665" y="192" fill="#c14953" font-size="26" font-weight="700">dramatic account</text>
+    <text x="235" y="435" fill="#344657" font-size="20">papers · data · dates</text>
+    <text x="665" y="435" fill="#344657" font-size="20">compressed scenes</text>
+    <text x="235" y="472" fill="#617282" font-size="17">compare evidence</text>
+    <text x="665" y="472" fill="#617282" font-size="17">notice interpretation</text>
+  </g>
+  <path d="M450 235 V410" stroke="#8093a2" stroke-width="5" stroke-dasharray="12 12" />
+  <path d="M427 250 L450 225 L473 250 M427 395 L450 420 L473 395" fill="none" stroke="#8093a2" stroke-width="5" />
+  <path d="M170 315 C198 270 272 270 300 315 S355 360 355 315" fill="none" stroke="#0b7285" stroke-width="10" stroke-linecap="round" />
+  <path d="M170 315 C198 360 272 360 300 315 S355 270 355 315" fill="none" stroke="#d45d4c" stroke-width="10" stroke-linecap="round" />
+  <path d="M545 315 C573 270 647 270 675 315 S730 360 730 315" fill="none" stroke="#0b7285" stroke-width="10" stroke-linecap="round" />
+  <path d="M545 315 C573 360 647 360 675 315 S730 270 730 315" fill="none" stroke="#d45d4c" stroke-width="10" stroke-linecap="round" />
+  </svg>

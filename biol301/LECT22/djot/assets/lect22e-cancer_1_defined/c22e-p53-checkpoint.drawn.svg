@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="700" viewBox="28.33 149.39 1194.71 527.74" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified p53 cell-cycle checkpoint</title>
+  <desc id="desc">DNA damage stabilizes active p53, which promotes p21 expression. p21 inhibits cyclin-CDK activity, leaving Rb able to restrain E2F and pause entry into S phase. Repair can permit cycling to resume; persistent damage can lead to apoptosis.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#35566F" /></marker><marker id="bar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M8 0V10" fill="none" stroke="#9C4F52" stroke-width="3" /></marker></defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#17324A" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="45" y="124" width="195" height="82" rx="16" fill="#F7D9D2" stroke="#294A62" stroke-width="3" /><text x="142" y="158" text-anchor="middle" font-size="21" font-weight="700" stroke="none">DNA damage</text><text x="142" y="184" text-anchor="middle" font-size="17" stroke="none">stress signal</text>
+    <path d="M246 165H330" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <rect x="342" y="124" width="190" height="82" rx="16" fill="#FFF2D8" stroke="#294A62" stroke-width="3" /><text x="437" y="158" text-anchor="middle" font-size="22" font-weight="700" stroke="none">active p53</text><text x="437" y="184" text-anchor="middle" font-size="17" stroke="none">transcription factor</text>
+    <path d="M538 165H622" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <rect x="634" y="124" width="190" height="82" rx="16" fill="#EAF2F5" stroke="#294A62" stroke-width="3" /><text x="729" y="158" text-anchor="middle" font-size="22" font-weight="700" stroke="none">p21 increases</text><text x="729" y="184" text-anchor="middle" font-size="17" stroke="none">gene expression</text>
+    <path d="M830 165H914" fill="none" stroke="#9C4F52" stroke-width="4" marker-end="url(#bar)" />
+    <rect x="925" y="124" width="210" height="82" rx="16" fill="#E8F0E4" stroke="#294A62" stroke-width="3" /><text x="1030" y="158" text-anchor="middle" font-size="21" font-weight="700" stroke="none">cyclin-CDK</text><text x="1030" y="184" text-anchor="middle" font-size="17" stroke="none">activity reduced</text>
+    <path d="M1030 216V272" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <rect x="854" y="282" width="352" height="101" rx="16" fill="#EDF3F5" stroke="#294A62" stroke-width="3" /><text x="1030" y="320" text-anchor="middle" font-size="22" font-weight="700" stroke="none">Rb restrains E2F</text><text x="1030" y="352" text-anchor="middle" font-size="18" stroke="none">S-phase genes stay less active</text>
+    <path d="M844 332H710" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <rect x="420" y="282" width="276" height="101" rx="16" fill="#DCEBE7" stroke="#294A62" stroke-width="3" /><text x="558" y="322" text-anchor="middle" font-size="24" font-weight="700" stroke="none">G1/S pause</text><text x="558" y="352" text-anchor="middle" font-size="18" stroke="none">cell does not enter S phase</text>
+    <path d="M554 394V449" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <path d="M554 449C470 476 370 490 298 518" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <path d="M554 449C640 476 739 490 818 518" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <rect x="91" y="528" width="390" height="90" rx="16" fill="#E8F0E4" stroke="#294A62" stroke-width="3" /><text x="286" y="564" text-anchor="middle" font-size="21" font-weight="700" stroke="none">Damage repaired</text><text x="286" y="591" text-anchor="middle" font-size="18" stroke="none">cell-cycle progression may resume</text>
+    <rect x="683" y="528" width="405" height="90" rx="16" fill="#F7D9D2" stroke="#294A62" stroke-width="3" /><text x="885" y="564" text-anchor="middle" font-size="21" font-weight="700" stroke="none">Damage persists</text><text x="885" y="591" text-anchor="middle" font-size="18" stroke="none">p53 can help trigger apoptosis</text>
+    </g>
+</svg>

@@ -50,15 +50,24 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @right
 
-![Membrane cutaway labels the plasma membrane, bilayer, channels, cholesterol, and carbohydrates on the outer face](assets/lect09c-membranes_2/image_001.png)
+![Membrane cutaway labels the plasma membrane, bilayer, channels, cholesterol, and carbohydrates on the outer face](assets/lect09c-membranes_2/refreshed/openstax-5-2-membrane-structure.jpg)
 
-=== layout: one-panel
+@citation
+
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+=== layout: two-panels
 
 # *Random movements*
 
-@body
+@left
 
-![Labelled phospholipid movement: rapid lateral movement and slower flip-flop between bilayer leaflets.](assets/lect09c-membranes_2/refreshed/legacy-phospholipid-movement.svg)
+Hydrophilic heads face water; hydrophobic tails meet in the bilayer core.
+
+@right
+
+![Labelled phospholipid movement: rapid lateral movement and slower flip-flop between bilayer leaflets.](assets/lect09c-membranes_2/refreshed/phospholipid-movement.drawn.svg)
+
 
 === layout: one-panel
 
@@ -70,7 +79,7 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus Manske. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -88,7 +97,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus
 
 @body
 
-![A phospholipid bilayer separates molecule groups labeled by polarity and charge, with arrows showing paths across](assets/lect09c-membranes_2/image_004.png)
+![A phospholipid bilayer separates molecule groups labeled by polarity and charge, with arrows showing paths across](assets/lect09c-membranes_2/refreshed/openstax-5-8-diffusion.jpg)
+
+@citation
+
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -114,7 +127,7 @@ Expected: molecules still move randomly in both directions, but net movement is 
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Mariana Ruiz Villareal. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -122,7 +135,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @left
 
-![Three beakers show dye particles spreading across a semipermeable membrane from uneven distribution toward equilibrium](assets/lect09c-membranes_2/image_006.jpg)
+![Three beakers show dye particles spreading across a semipermeable membrane from uneven distribution toward equilibrium](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
+
+@citation
+
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @right
 
@@ -149,12 +166,16 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 Ask what changes at equal concentrations. Net diffusion stops, but molecules continue moving randomly in both directions.
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Two solutes diffuse independently across a permeable barrier until each reaches equilibrium.](assets/lect09c-membranes_2/refreshed/two-solute-diffusion.drawn.svg)
 
-![Two solutes diffuse independently across a permeable barrier until each reaches equilibrium.](assets/lect09c-membranes_2/refreshed/legacy-two-solute-diffusion.svg)
+@caption
+
+Each solute crosses according to its own concentration gradient.
+
 
 @speaker-notes
 
@@ -202,7 +223,7 @@ Expected: water moves toward the higher solute concentration. The cell gains wat
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -210,11 +231,16 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![A four-part membrane channel forms a pore as water molecules pass between the two cell sides](assets/lect09c-membranes_2/image_009.png)
+![A four-part membrane channel forms a pore as water molecules pass between the two cell sides](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
 
 @right
 
-![Molecular surface view shows water molecules moving through a narrow aquaporin channel](assets/lect09c-membranes_2/image_010.gif)
+![Molecular surface view shows water molecules moving through a narrow aquaporin channel](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
+
+@speaker-notes
+
+Water molecules pass through the narrow, selective aquaporin channel.
+
 
 === layout: section
 
@@ -234,15 +260,16 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/openstax-5-12-animal-tonicity.png)
+![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
 
 @right
 
-![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/openstax-5-13-plant-tonicity.jpg)
+![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
 
-@citation
+@speaker-notes
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. Ruiz Villareal. Access for free at openstax.org.
+Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
+
 
 === layout: one-panel
 
@@ -250,30 +277,26 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @body
 
-![Three panels compare normal red blood cells in isotonic solution with swelling and shrinking in other solutions](assets/lect09c-membranes_2/image_012.jpg)
+![Three panels compare normal red blood cells in isotonic solution with swelling and shrinking in other solutions](assets/lect09c-membranes_2/refreshed/openstax-5-12-animal-tonicity.png)
 
-=== layout: two-panels
+@citation
+
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+=== layout: one-panel
 
 # *Jennifer Strange*
 
-@left
+@body
 
 - Jennifer Strange, a 28-year-old mother of three, died of acute water intoxication on January 12, 2007.
 - She had drunk nearly 2 gallons (7.6 liters) of water while trying to win a Nintendo Wii.
 
-@right
-
-![Jennifer Strange smiles in a photograph while wearing a dark jacket](assets/lect09c-membranes_2/image_013.png)
-
-=== layout: two-panels
+=== layout: one-panel
 
 # *Hold Your Wee for a Wii*
 
-@left
-
-![A white Nintendo Wii console stands beside its handheld remote and controller attachment](assets/lect09c-membranes_2/image_014.png)
-
-@right
+@body
 
 - KDND radio held an on-air contest called "_Hold Your Wee for a Wii_."
   - Contestants were asked to drink as much water as they could without urinating.
@@ -293,7 +316,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @right
 
-![A suited man tips an oversized water jug toward his mouth in a thirst-themed meme](assets/lect09c-membranes_2/image_015.png)
+![Water moves from the surrounding solution across the membrane into a swollen cell.](assets/lect09c-membranes_2/refreshed/osmosis-water-in-swollen-cell.drawn.svg)
 
 === layout: two-panels
 
@@ -301,7 +324,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @left
 
-![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
+![Cell and surrounding solution](assets/lect09c-membranes_2/refreshed/water-balance-problem.drawn.svg)
 
 @right
 
@@ -312,13 +335,15 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 => appear
 [Water enters the cell. The solution is hypotonic.]{color=red}
+
+
 === layout: two-panels
 
 # *Which way will water move?*
 
 @left
 
-![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
+![Cell and surrounding solution](assets/lect09c-membranes_2/refreshed/water-balance-problem.drawn.svg)
 
 @right
 
@@ -329,13 +354,15 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 => appear
 [Water leaves the cell. The solution is hypertonic.]{color=red}
+
+
 === layout: two-panels
 
 # *Which way will water move?*
 
 @left
 
-![Cell and surrounding solution](assets/lect09c-membranes_2/image_016.jpg)
+![Cell and surrounding solution](assets/lect09c-membranes_2/refreshed/water-balance-problem.drawn.svg)
 
 @right
 
@@ -346,6 +373,8 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
 
 => appear
 [Water leaves the cell. The solution is hypertonic.]{color=red}
+
+
 === layout: stacked-panels
 
 
@@ -355,7 +384,7 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Image: NIH; scale-bar data: Matt Russell. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @bottom
 
@@ -452,15 +481,16 @@ Beaker adapted from [Servier Medical Art](https://smart.servier.com/) via Bioico
 
 @left
 
-![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/openstax-5-12-animal-tonicity.png)
+![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
 
 @right
 
-![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/openstax-5-13-plant-tonicity.jpg)
+![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
 
-@citation
+@speaker-notes
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. Ruiz Villareal. Access for free at openstax.org.
+Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
+
 
 === layout: section
 
@@ -484,21 +514,19 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Tag, Rao, Hawkins, Fletcher; M. R
 
 @body
 
-![Three panels show a carrier binding solute, changing shape, and releasing it on the opposite side](assets/lect09c-membranes_2/image_018.jpg)
+![A carrier binds solute, changes shape, and releases it across the membrane.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
+
 
 === layout: two-panels
 
 @left
 
-![A channel protein transports solute through a pore in the membrane.](assets/lect09c-membranes_2/refreshed/openstax-5-9-channel.jpg)
+![A channel protein transports solute through a pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
 
 @right
 
-![A carrier protein binds and transports solute through a shape change.](assets/lect09c-membranes_2/refreshed/openstax-5-10-carrier.jpg)
+![A carrier protein binds and transports solute through a shape change.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Texas A&M). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -534,11 +562,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Passive transport moves substances down gradients; active transport uses energy to move substances against gradients.](assets/lect09c-membranes_2/refreshed/openstax-5-20-active-transport.png)
+![Passive transport moves substances down gradients; active transport uses energy to move substances against gradients.](assets/lect09c-membranes_2/refreshed/active-transport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Texas A&M). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -564,7 +589,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 1.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-01.svg)
+![Sodium-potassium pump cycle, step 1.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
+
 
 === layout: one-panel
 
@@ -572,7 +598,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 2.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-02.svg)
+![Sodium-potassium pump cycle, step 2.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
+
 
 === layout: one-panel
 
@@ -580,7 +607,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 3.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-03.svg)
+![Sodium-potassium pump cycle, step 3.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
+
 
 === layout: one-panel
 
@@ -588,7 +616,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 4.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-04.svg)
+![Sodium-potassium pump cycle, step 4.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
+
 
 === layout: one-panel
 
@@ -596,7 +625,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 5.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-05.svg)
+![Sodium-potassium pump cycle, step 5.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
+
 
 === layout: one-panel
 
@@ -604,7 +634,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![Sodium-potassium pump cycle, step 6.](assets/lect09c-membranes_2/refreshed/legacy-pump-step-06.svg)
+![Sodium-potassium pump cycle, step 6.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
+
 
 === layout: one-panel
 
@@ -616,7 +647,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Lupask/Wikimedia Commons. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -637,7 +668,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Lupask
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Texas A&M). Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -663,11 +694,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Ryan, Tag, and Fletcher (Tex
 
 @body
 
-![A proton pump uses ATP to move H+ across a membrane; a cotransporter uses the resulting gradient.](assets/lect09c-membranes_2/refreshed/openstax-5-17-cotransport.png)
+![A proton pump uses ATP to move H+ across a membrane; a cotransporter uses the resulting gradient.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -675,11 +703,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). A
 
 @body
 
-![A proton pump moves H+ from the cytoplasm to the extracellular fluid.](assets/lect09c-membranes_2/refreshed/openstax-5-17-cotransport.png)
+![A proton pump moves H+ from the cytoplasm to the extracellular fluid.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -712,21 +737,15 @@ Ask students to choose a side and commit before they discuss. The pump moves H^+
 
 @body
 
-![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/openstax-5-17-cotransport.png)
+![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). Access for free at openstax.org.
 
 === layout: one-panel
 
 @body
 
-![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/openstax-5-17-cotransport.png)
+![A proton gradient drives sucrose uptake through an H+/sucrose cotransporter.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Art: Rao, Tag, and Ryan (Texas A&M). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -798,15 +817,12 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 @top-right
 
-![A phagocytic cell engulfs a particle into a vesicle.](assets/lect09c-membranes_2/refreshed/openstax-5-21-phagocytosis.png)
+![A phagocytic cell engulfs a particle into a vesicle.](assets/lect09c-membranes_2/refreshed/phagocytosis.drawn.svg)
 
 @bottom-right
 
-![Exocytosis releases vesicle contents outside the cell.](assets/lect09c-membranes_2/refreshed/openstax-5-24-exocytosis.png)
+![Exocytosis releases vesicle contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Both figures: modification of work by Mariana Ruiz Villareal. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -833,11 +849,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Both figures: modification of work by 
 
 @body
 
-![Vesicles fuse with the plasma membrane and release their contents outside the cell.](assets/lect09c-membranes_2/refreshed/openstax-5-24-exocytosis.png)
+![Vesicles fuse with the plasma membrane and release their contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Mariana Ruiz Villareal. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -866,11 +879,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @body
 
-![Phagocytosis brings an extracellular particle into the cell inside a vesicle.](assets/lect09c-membranes_2/refreshed/openstax-5-21-phagocytosis.png)
+![Phagocytosis brings an extracellular particle into the cell inside a vesicle.](assets/lect09c-membranes_2/refreshed/phagocytosis.drawn.svg)
 
-@citation
-
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Mariana Ruiz Villareal. Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -890,7 +900,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Marian
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Mariana Ruiz Villareal. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: section
 
@@ -920,7 +930,7 @@ An oligosaccharide covalently linked to a lipid in the lumen (inside) of the rou
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Credit: modification of work by Magnus Manske. Access for free at openstax.org.
+OpenStax Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 === layout: one-panel
 

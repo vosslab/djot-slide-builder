@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1025.0" height="328.0" viewBox="157.0 120.0 1025.0 328.0" role="img" aria-labelledby="title desc">
+<title id="title">Beta-galactosidase splits lactose</title>
+<desc id="desc">Lactose is a linked pair of galactose and glucose units. Beta-galactosidase breaks the link.</desc>
+<defs><marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#21845b"/></marker></defs>
+<g font-family="sans-serif" fill="#17324d" text-anchor="middle">
+
+<text x="250" y="160" font-size="22" font-weight="700">lactose</text>
+<path d="M170 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#dcebf5" stroke="#3c78a8" stroke-width="5"/><path d="M370 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#fbf0cf" stroke="#d59620" stroke-width="5"/>
+<text x="285" y="307" font-size="18" font-weight="700">galactose</text><text x="485" y="307" font-size="18" font-weight="700">glucose</text><line x1="364" y1="300" x2="372" y2="300" stroke="#17324d" stroke-width="6"/><text x="365" y="420" font-size="16">glycosidic link</text>
+<line x1="590" y1="300" x2="730" y2="300" stroke="#21845b" stroke-width="6" marker-end="url(#arrow)"/><rect x="610" y="205" width="145" height="54" rx="15" fill="#d9efdc" stroke="#21845b" stroke-width="3"/><text x="682" y="239" font-size="18" font-weight="700">&#946;-galactosidase</text>
+<path d="M760 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#dcebf5" stroke="#3c78a8" stroke-width="5"/><path d="M960 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#fbf0cf" stroke="#d59620" stroke-width="5"/>
+<text x="857.5" y="307" font-size="18" font-weight="700">galactose</text><text x="1057.5" y="307" font-size="18" font-weight="700">glucose</text>
+
+</g></svg>

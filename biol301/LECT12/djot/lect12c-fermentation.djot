@@ -43,14 +43,16 @@ OpenStax, _Biology 2e_, section 7.5.
 
 @body
 
-![Pyruvate as a metabolic juncture](assets/lect12c-fermentation/figure-9-19.svg)
+![Glycolysis and fermentation return NAD+ to the pathway](assets/lect12c-fermentation/metabolism-overview.svg)
+
+Glycolysis makes 2 net ATP and 2 NADH per glucose. Fermentation oxidizes NADH to NAD+ as it reduces an organic molecule, regenerating NAD+ for glycolysis.
 
 === layout: one-panel
 
 
 @body
 
-![A diagram shows sugar and yeast with oxygen removed, producing carbon dioxide and alcohol.](assets/lect12c-fermentation/image_002.png)
+![Yeast uses sugar without oxygen and releases carbon dioxide and ethanol](assets/lect12c-fermentation/yeast-fermentation.svg)
 
 === layout: section
 
@@ -143,7 +145,9 @@ Glycolysis produces pyruvate and NADH. In fermentation, an organic molecule acce
 
 @body
 
-![A course listing screenshot shows a fermentation course description, class details, and enrollment information.](assets/lect12c-fermentation/image_004.png)
+- *Study:* fermentation biochemistry and its uses in foods, beverages, research, and medicine.
+- *Make:* homemade ferments as an example of modern production.
+- *Share:* the ferments, alongside discussion of fermentation's cultural history.
 
 === layout: section
 
@@ -198,7 +202,11 @@ Compare magnitudes: complete oxidation releases about 14 times more free energy 
 
 @right
 
-![Eliud Kipchoge](assets/lect12c-fermentation/image_006.png)
+![Eliud Kipchoge running at the 2018 London Marathon](assets/lect12c-fermentation/kipchoge-berlin-cc-by-sa.jpg)
+
+@citation
+
+Photo by [Desitlicheresguruweil](https://commons.wikimedia.org/wiki/User:Desitlicheresguruweil), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 === layout: one-panel
 
@@ -275,7 +283,11 @@ In 2016, Nike announced the under-two-hour attempt with Eliud Kipchoge, Zersenay
 
 @right
 
-![Mamdouh "Big Ramy" Elssbiay](assets/lect12c-fermentation/image_007.png)
+![Mamdouh Elssbiay at an interview before the 2020 Mr. Olympia](assets/lect12c-fermentation/big-ramy-cc-by.png)
+
+@citation
+
+Photo by Hany Pink ([source video](https://www.youtube.com/watch?v=qXT1P2MVehs)), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Big_Ramy2.png), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 === layout: one-panel
 
@@ -343,7 +355,7 @@ Have students check their first response and revise it. In lactic acid fermentat
 
 @body
 
-![Pyruvate branches to acetaldehyde, lactate, or acetyl CoA, with carbon dioxide release and NADH or NAD plus changes marked.](assets/lect12c-fermentation/image_008.jpg)
+![Pyruvate branches to acetaldehyde, lactate, or acetyl-CoA, with their distinct outcomes](assets/lect12c-fermentation/pyruvate-pathway-branches.svg)
 
 === layout: section
 
@@ -363,13 +375,13 @@ Have students check their first response and revise it. In lactic acid fermentat
 
 @body
 
-![A reaction diagram converts pyruvate to acetaldehyde and then ethanol, releasing carbon dioxide and showing NADH and NAD plus exchange.](assets/lect12c-fermentation/image_009.jpg)
+![Alcohol fermentation has two reactions: CO2 release, then NADH oxidation as ethanol forms](assets/lect12c-fermentation/alcohol-reaction-scheme.svg)
 
 === layout: two-panels
 
 @left
 
-![Alcohol fermentation](assets/lect12c-fermentation/alcohol-fermentation.svg)
+![Glycolysis and alcohol fermentation balance ATP, ethanol, carbon dioxide, and NAD+](assets/lect12c-fermentation/alcohol-fermentation-balance.svg)
 
 @right
 
@@ -397,19 +409,27 @@ Have students check their first response and revise it. In lactic acid fermentat
 
 @body
 
-![A reaction diagram converts pyruvate to L-lactate as NADH and H ions become NAD plus.](assets/lect12c-fermentation/image_011.jpg)
+![Pyruvate accepts electrons from NADH and becomes lactate](assets/lect12c-fermentation/lactate-reaction-scheme.svg)
 
 === layout: two-panels
 
 @left
 
-![Lactic acid fermentation](assets/lect12c-fermentation/lactic-fermentation.svg)
+![OpenStax diagram of glycolysis and lactic acid fermentation](assets/lect12c-fermentation/openstax-7-5-lactic-fermentation.png)
 
 @right
 
 - Glycolysis makes 2 net ATP per glucose and reduces 2 NAD^+^ to 2 NADH.
 - Glycolysis produces 2 pyruvate; fermentation converts them to 2 lactate and restores 2 NAD^+^.
 - Fermentation releases no CO~2~ and adds no ATP.
+
+@citation
+
+OpenStax, _Biology 2e_. Rao et al., Texas A&M. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+@speaker-notes
+
+Full figure credit: OpenStax, _Biology 2e_, section 7.5, Figure 7.16; Rao, Ryan, Tag, and Fletcher, Texas A&M University. Licensed CC BY-NC-SA 4.0.
 
 === layout: section
 
@@ -419,11 +439,11 @@ Have students check their first response and revise it. In lactic acid fermentat
 
 @image
 
-![A cartoon shows a blue party bus with passengers, music notes, and a figure leaning out beside a small food and drink symbol.](assets/lect12c-fermentation/image_013.png)
+![An original bus illustration cues the hypothetical fermentation question](assets/lect12c-fermentation/hypothetical-bus-fermentation.svg)
 
 @caption
 
-Imagine sprinting to catch a bus. This is a hypothetical fermentation scenario, not a claim about what real muscles do.
+Imagine sprinting to catch a bus: which pathway regenerates NAD^+^? This is a hypothetical fermentation scenario, not a claim about real muscles.
 
 === layout: multiple-choice
 
@@ -495,7 +515,9 @@ Fermentation reactions
 
 @left
 
-![Metabolic pathways](assets/lect12c-fermentation/metabolic-pathways.svg)
+![Sugars, amino acids, glycerol, and fatty acids feed into shared central metabolism](assets/lect12c-fermentation/central-metabolism-map.svg)
+
+Different nutrients feed shared pathways and support ATP production.
 
 @right
 
@@ -513,7 +535,9 @@ Carbohydrates break down to sugars that enter glycolysis. Fat breakdown yields g
 
 @left
 
-![Proteins, carbohydrates and fats feed into different points in central metabolism.](assets/lect12c-fermentation/image_015.jpg)
+![Carbohydrates, fats, and proteins enter central metabolism at different points](assets/lect12c-fermentation/nutrient-entry-points.svg)
+
+Digestion yields carbon skeletons that join shared pathways.
 
 @right
 
@@ -531,27 +555,23 @@ During intense exercise, which nutrient supplies glucose for rapid glycolysis?
 
 === layout: one-panel
 
-# *Complete Set of Metabolic Pathways &#8211; All Organisms*
+# *A Map of Interconnected Metabolic Pathways*
 
 @body
 
-![A dense multicolored map lays out metabolic pathways across a large network of connected reactions.](assets/lect12c-fermentation/image_016.png)
+![A representative network links central catabolic and biosynthetic pathways](assets/lect12c-fermentation/pathway-network-overview.svg)
 
-@citation
-
-https://www.genome.jp/kegg/pathway/map/map01100.html
+Shared intermediates link catabolism to biosynthesis.
 
 === layout: one-panel
 
-# *Complete Set of Metabolic Pathways &#8211;&#160;Cellular Respiration*
+# *Cellular Respiration Pathway*
 
 @body
 
-![Cellular respiration region of the pathway map](assets/lect12c-fermentation/image_017.png)
+![A focused pathway from glucose through cellular respiration to ATP synthesis](assets/lect12c-fermentation/respiration-pathway-zoom.svg)
 
-@citation
-
-https://www.genome.jp/kegg/pathway/map/map01100.html
+Oxygen is the final electron acceptor; water forms.
 
 === layout: one-panel
 

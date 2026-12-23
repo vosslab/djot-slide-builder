@@ -40,20 +40,28 @@ OpenStax, _Biology 2e_, section 4.1.
 
 @body
 
-![Biological sizes visible to the unaided eye](assets/lect06c-cells_2-microscopy/recovered-unaided-scale.svg)
+![OpenStax logarithmic size scale from atoms and proteins through cells, eggs, and an adult, with the naked-eye, light-microscope, and electron-microscope ranges](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
+
+@citation
+
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 # From Cells to Molecules
 
 @left
 
-![Scale of cells and biological structures](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
+![OpenStax logarithmic size scale from atoms and proteins through cells, eggs, and an adult, with microscope ranges](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
 
 @right
 
 - *The scale runs from centimeters through fractions of a nanometer.*
 - *Most plant and animal cells span about 10-100 &micro;m; many bacteria are about 1-10 &micro;m.*
 - *The diagram compares the size ranges of light, super-resolution, and electron microscopy.*
+
+@citation
+
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -64,13 +72,17 @@ The recovered diagram keeps the original 2024 figure's labels and scale marks to
 
 @left
 
-![Scale of biological structures](assets/lect06c-cells_2-microscopy/image_003.png)
+![OpenStax logarithmic size scale from atoms and proteins through cells, eggs, and an adult, with microscope ranges](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
 
 @right
 
 - *The Scale of Biological Structures*
 
-- [John Innes Centre scale diagram](http://www.jic.ac.uk/microscopy/images/scale.gif)
+OpenStax's scale marks biological structures from 0.1 nm through 1 m and shows the ranges of electron microscopy, light microscopy, and unaided vision.
+
+@citation
+
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 
 === layout: one-panel
@@ -90,7 +102,7 @@ The recovered diagram keeps the original 2024 figure's labels and scale marks to
 
 @left
 
-![Scale of cells and microscopy ranges](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
+![OpenStax logarithmic size scale with the light-microscope range and biological structures from atoms to adult humans](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
 
 @right
 
@@ -104,7 +116,7 @@ Have students write and commit individually before discussion. Invite them to co
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -118,7 +130,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-![Scale of cells and microscopy ranges](assets/lect06c-cells_2-microscopy/recovered-cell-size-scale.svg)
+![OpenStax logarithmic size scale with the light-microscope range and biological structures from atoms to adult humans](assets/lect06c-cells_2-microscopy/openstax-figure-4-6-biological-scale.png)
+
+@citation
+
+OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -139,7 +155,11 @@ Accept a reasoned distinction between the size of one object and the distance ne
 
 @right
 
-![Photograph of a compound light microscope with binocular eyepieces, stage, and multiple objective lenses.](assets/lect06c-cells_2-microscopy/image_004.png)
+![Compound light microscope with binocular eyepieces, stage, and multiple objective lenses.](assets/lect06c-cells_2-microscopy/openstax-figure-4-2-compound-light-microscope.jpg)
+
+@citation
+
+OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public domain.
 
 === layout: one-panel
 
@@ -156,33 +176,38 @@ Accept a reasoned distinction between the size of one object and the distance ne
 
 @body
 
-![Four labeled light microscopy views: unstained and stained brightfield, phase-contrast, and differential-interference-contrast (Nomarski). The 50 micrometer scale bar is at left.](assets/lect06c-cells_2-microscopy/method-comparison-scale.jpg)
+![Matched rows of brightfield, differential interference contrast, and confocal views of pollen and spores, with original 10 micrometer scale bars](assets/lect06c-cells_2-microscopy/method-brightfield-dic-confocal-2025.jpg)
 
-The four methods show different contrast in cells; the bar represents 50 &micro;m in the specimen.
-
-=== layout: two-panels
-
-# Brightfield: Stain Changes Contrast
-
-@left
-
-- Upper: brightfield, unstained.
-- Lower: brightfield, stained.
-- Scale bar: 50 &micro;m.
-
-What changes after staining?
-
-@right
-
-![Upper unstained and lower stained brightfield cell views; the 50 micrometer scale bar is between them](assets/lect06c-cells_2-microscopy/method-brightfield-stack-scale.jpg)
+Compare the image appearance within each specimen row. The 10 &micro;m bars are part of the source figure.
 
 @citation
 
-Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Jaramillo, Punyasena et al., 2025, fig. 1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://doi.org/10.1002/ppp3.70073).
+
+=== layout: two-panels
+
+# Brightfield: Comparing Stained Cells
+
+@left
+
+- Left: Gram-positive *Staphylococcus aureus* cocci.
+- Right: Gram-stained Gram-negative *Haemophilus aegyptius* rods.
+
+What differences do you observe between the stained preparations?
+
+@right
+
+![Gram-positive Staphylococcus aureus photomicrograph at 320x magnification](assets/lect06c-cells_2-microscopy/method-openstax-grampositive-stain.jpg)
+
+![Gram-stained Haemophilus aegyptius micrograph from the CDC](assets/lect06c-cells_2-microscopy/method-cdc-gramnegative-stain.jpg)
+
+@citation
+
+Richard Facklam via OpenStax Microbiology, CC BY 4.0, [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg). CDC / Dr. W. A. Clark, CC0 1.0, [source](https://commons.wikimedia.org/wiki/File:18441_lores.jpg).
 
 @speaker-notes
 
-Staining raises contrast so boundaries and cell contents, including the nucleus, are easier to distinguish. The dye does not increase the microscope's resolving power.
+Staining increases contrast so cell shapes and arrangements are easier to distinguish. These images show different organisms and are not a matched before/after pair. Staining does not increase the microscope's resolving power.
 
 === layout: two-panels
 
@@ -190,22 +215,24 @@ Staining raises contrast so boundaries and cell contents, including the nucleus,
 
 @left
 
-- Upper: phase-contrast.
-- Lower: Nomarski differential interference contrast (DIC).
+- Left: phase-contrast image of SF9 cells.
+- Right: DIC views from the matched-method pollen and spore figure.
 
-What differs in the appearance of cell edges between the two views?
+How do the edges and internal details appear in these different specimens?
 
 @right
 
-![Upper phase-contrast and lower differential-interference-contrast (Nomarski) views of cells](assets/lect06c-cells_2-microscopy/method-phase-dic-stack.jpg)
+![Phase-contrast image of SF9 cells](assets/lect06c-cells_2-microscopy/method-phase-contrast-sf9.jpg)
+
+![Differential-interference-contrast views across source-figure rows, each with a 10 micrometer scale bar](assets/lect06c-cells_2-microscopy/method-brightfield-dic-confocal-2025.jpg)
 
 @citation
 
-Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Phase: G Lens Microscopist (Lara Rudman), CC BY 4.0. DIC: Jaramillo et al., 2025, fig. 1, CC BY 4.0.
 
 @speaker-notes
 
-The lower Nomarski DIC view has directional, shadow-like edge contrast. This visual relief is an optical effect; it does not mean the specimen is shown as a true 3D surface.
+The DIC views have directional, shadow-like edge contrast. This visual relief is an optical effect; it does not mean the specimen is shown as a true 3D surface. The phase-contrast photo shows a separate cell sample.
 
 === layout: two-panels
 
@@ -215,17 +242,17 @@ The lower Nomarski DIC view has directional, shadow-like edge contrast. This vis
 
 - Fluorescent labels make selected structures stand out against a dark background.
 - The displayed colors distinguish labeled signals; they are not the cell's natural colors.
-- Scale bar: 50 &micro;m.
+- The source does not provide a scale bar.
 
 What information would you need to name the green structures?
 
 @right
 
-![Fluorescence micrograph with distinct colored signals and a 50 micrometer scale bar](assets/lect06c-cells_2-microscopy/method-fluorescence-scale.jpg)
+![Wide-field fluorescence micrograph of human osteosarcoma cells with colored signals; no scale bar is supplied](assets/lect06c-cells_2-microscopy/method-widefield-fluorescence.jpg)
 
 @citation
 
-Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Paul Appleton, University of Dundee, CC BY 4.0, [Wellcome Collection source](https://wellcomecollection.org/works/adgqaeve).
 
 @speaker-notes
 
@@ -250,42 +277,56 @@ Different fluorescent labels can make selected structures distinguishable in the
 
 @right
 
-![Confocal microscopy results in a thick specimen: the upper optical section is sharper, the lower is blurrier, and the scale bar represents 50 micrometers.](assets/lect06c-cells_2-microscopy/confocal-pair-scale.jpg)
+![Concept model showing how rejecting out-of-focus light sharpens one optical section](assets/lect06c-cells_2-microscopy/confocal-result-model.drawn.svg)
 
-- *Results:* The upper image is sharper; the lower image is blurrier. Scale bar: 50 &micro;m.
+![Confocal fluorescent-protein micrograph of E. coli; no scale bar is supplied](assets/lect06c-cells_2-microscopy/method-confocal-ecoli.jpg)
 
 @citation
 
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Confocal: Fernan Federici and Jim Haseloff, CC BY 4.0. Model: original BIOL 301 schematic.
+
+@speaker-notes
+
+The model illustrates rejection of out-of-focus light; the *E. coli* micrograph is an example, not a scale or sharp/blurred comparison.
 
 === layout: two-panels
 
-# *Confocal Light Microscope*
+# Confocal Microscope: One Optical Section at a Time
 
 @left
 
-![Optical diagram traces light through a pinhole and lenses, showing rays from above and below best focus.](assets/lect06c-cells_2-microscopy/image_010.png)
+![Original confocal optical-sectioning model showing the pinhole rejecting out-of-focus light](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
+
+A schematic optical model shows fluorescence from the selected focal plane passing through the pinhole while out-of-focus light is blocked; it is not an observed micrograph.
 
 @right
 
-![Photograph of a box-shaped confocal microscope labeled Clarity LFC.](assets/lect06c-cells_2-microscopy/image_011.png)
+![Confocal microscope and workstation identified in the source as a Zeiss LSM 5 PASCAL](assets/lect06c-cells_2-microscopy/method-confocal-equipment.jpg)
+
+@citation
+
+Equipment photograph: Mark, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [source](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg). The source image is unaltered.
 
 === layout: two-panels
 # Super-Resolution: Which View Shows More Detail?
 
 @left
 
-![Paired green fluorescence micrographs with the 1 micrometer scale bar and 2011 Pearson credit; the lower image resolves separated green dots that appear diffuse in the upper image.](assets/lect06c-cells_2-microscopy/superresolution-scaled-pair.svg)
+![Conceptual pair of overlapping blurred signals and separated fluorescent points; the model has no scale](assets/lect06c-cells_2-microscopy/superresolution-model.drawn.svg)
 
 @right
 
-![Schematic pairs a yellow fluorescence image with layered illumination patterns and a super-resolution imaging setup.](assets/lect06c-cells_2-microscopy/image_013.png)
+![Original generic schematic of patterned illumination, a fluorescent sample, and signal detection](assets/lect06c-cells_2-microscopy/superresolution-system.drawn.svg)
 
-![Photograph of a white microscope with a tall black imaging unit mounted above its stage.](assets/lect06c-cells_2-microscopy/image_014.png)
+![Gated-STED fluorescence image of a human kidney cell; the source reports an image width of 33 micrometers but no scale bar](assets/lect06c-cells_2-microscopy/method-sted-kidney-cell.jpg)
 
 @speaker-notes
 
-Which view resolves more detail? The lower image shows separated green dots where the upper image has diffuse spots. The scale bar represents 1 &micro;m.
+The first image is a conceptual model; the STED photo is a separate experimental example. The model has no scale. The STED source reports image width 33 &micro;m, not a scale bar.
+
+@citation
+
+STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar.
 
 === layout: two-panels
 
@@ -302,7 +343,7 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 @right
 
-![Toy microscope question](assets/lect06c-cells_2-microscopy/image_015.png)
+![Original schematic illustration of a toy microscope](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
 
 => appear
 [Answer\: B]{color=red}
@@ -334,7 +375,7 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 @right
 
-![Photograph of a tall beige transmission electron microscope column on a laboratory desk.](assets/lect06c-cells_2-microscopy/image_016.jpg)
+![Original schematic of an electron microscope column and control console, without a specific make or model](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
 
 === layout: one-panel
 # Label the Electron Microscope
@@ -342,11 +383,17 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 
 @body
 
-![Transmission electron microscope with labeled components](assets/lect06c-cells_2-microscopy/recovered-electron-microscope-labels.svg)
+![Unlabeled TEM column and optical path with six blank leader lines for a labeling activity](assets/lect06c-cells_2-microscopy/tem-labeling-prompt.drawn.svg)
+
+Name each part in the electron path.
+
+=> appear
+
+Electron source, condenser lens, thin specimen, objective lens, projector lens, detector.
 
 @speaker-notes
 
-The composite restores the five component labels and arrows from page 23 of the 2024 PDF.
+Pause for students to identify the components along the electron path. Reveal the component names after they have labeled the blank leader lines.
 
 === layout: one-panel
 
@@ -354,7 +401,7 @@ The composite restores the five component labels and arrows from page 23 of the 
 
 @body
 
-![A transmission electron microscope diagram appears beside a researcher at a large instrument in a laboratory.](assets/lect06c-cells_2-microscopy/image_017.jpg)
+![Original schematic of an electron microscope installation with a researcher shown for scale](assets/lect06c-cells_2-microscopy/tem-facility.drawn.svg)
 
 === layout: two-over-one-panels
 
@@ -362,11 +409,11 @@ The composite restores the five component labels and arrows from page 23 of the 
 
 @top-left
 
-![Tall modular electron microscope enclosure shown as a gray and black equipment tower.](assets/lect06c-cells_2-microscopy/image_018.png)
+![Original schematic of a modular, enclosed cryo-electron microscope](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
 
 @top-right
 
-![A person stands beside the open equipment bay of a large electron microscope.](assets/lect06c-cells_2-microscopy/image_019.png)
+![Original schematic view into an electron microscope service bay](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
 
 @bottom
 
@@ -377,38 +424,57 @@ The composite restores the five component labels and arrows from page 23 of the 
 
 @top-left
 
-![Tall modular electron microscope enclosure shown as a gray and black equipment tower.](assets/lect06c-cells_2-microscopy/image_018.png)
+![Original schematic of a modular, enclosed cryo-electron microscope](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
 
 @top-right
 
-![A person stands beside the open equipment bay of a large electron microscope.](assets/lect06c-cells_2-microscopy/image_019.png)
+![Original schematic view into an electron microscope service bay](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
 
 @bottom-left
 
-![Bright graphic reads 5 million dollars in large blue and red text over a patterned green background.](assets/lect06c-cells_2-microscopy/image_020.png)
+Reported prices: USD 5 million (CU Boulder) and USD 6.91 million (Purdue), both from 2019; institution-specific, not a current quote.
 
 @bottom-right
 
 FEI Titan Krios. Instrument information: [New York Structural Biology Center](https://semc.nysbc.org/instrumentation/).
 
+@citation
+
+[CU Boulder 2019 report](https://www.colorado.edu/today/2019/06/20/5-million-titan-krios-microscope-will-advance-biomedical-life-science-research); [Purdue 2019 request](https://www.purdue.edu/bot/meetings/past-meetings/2019/02.%20apr/fic/purchase%20electron%20microscope.pdf); [NYSBC instrument info](https://semc.nysbc.org/instrumentation/).
+
 === layout: one-panel
 
 
 @body
 
-![Three-column line diagram compares light, transmission electron, and scanning electron microscope paths through lenses and specimen.](assets/lect06c-cells_2-microscopy/image_021.png)
+- Light: illumination passes through a specimen to lenses.
+- TEM: electrons pass through a thin specimen.
+- SEM: a focused beam scans a surface.
 
-=== layout: one-panel
+![Three schematic imaging paths: light microscope, transmission electron microscope, and scanning electron microscope](assets/lect06c-cells_2-microscopy/em-paths.drawn.svg)
+
+=== layout: two-panels
 # Comparing Surface and Internal Views
 
+@left
 
-@body
+*Surface (SEM)*
 
-![SEM surface and TEM section views of cilia](assets/lect06c-cells_2-microscopy/recovered-sem-tem-comparison.svg)
+![SEM surface view of cilia with the original 5 micrometer scale bar](assets/lect06c-cells_2-microscopy/serial-cilia-sem.jpg)
+
+@right
+
+*Section (TEM)*
+
+![TEM sections of primary cilia, with original source labels and arrows; no scale bar is visible](assets/lect06c-cells_2-microscopy/serial-cilia-tem-research-figure.png)
 
 @speaker-notes
 
-The recovered composite keeps the original SEM and TEM labels, cilium views, and scale bars together. Ask students to connect the image type to surface versus internal structure.
+These are separate specimens. Ask students to connect SEM with surface structure and TEM with internal section detail. The SEM has a 5 &micro;m bar; the TEM figure has no visible scale bar.
+
+@citation
+
+SEM: CNX/OpenStax Microbiology, CC BY 4.0. TEM: Haycraft et al., 2005, _PLoS Genetics_, CC BY 4.0.
 
 === layout: two-panels
 
@@ -416,7 +482,7 @@ The recovered composite keeps the original SEM and TEM labels, cilium views, and
 
 @left
 
-![Two grayscale views show dots throughout a dark oval on the left and a rounded, textured shape with shadows on the right.](assets/lect06c-cells_2-microscopy/image_023.png)
+![A: TEM micrograph and cell diagram of intestinal microvilli, with a 100 nm scale bar. B: colorized SEM micrograph of bacteria on a cell surface with a 1 micrometer scale bar.](assets/lect06c-cells_2-microscopy/openstax-sem-tem-interpretation.jpg)
 
 @right
 
@@ -427,30 +493,42 @@ Which image shows a scanning electron micrograph (SEM)?
 
 => appear
 
-*Answer\: B.* The right image shows surface texture; the left image is a thin section.
+*Answer\: B.* The SEM shows surface texture. The TEM shows internal detail in a thin section.
+
+@citation
+
+OpenStax, _Biology 2e_, figs. 4.3b/4.10, CC BY-NC-SA 4.0; SEM: NIAID/NIH; TEM: Howard and Connolly.
 
 === layout: one-panel
 
-# A Fruit Fly Brain in Serial Sections
+# A Fruit Fly's Nervous System
 
 @body
 
-![A small fruit fly appears on a numbered measuring scale under magnification.](assets/lect06c-cells_2-microscopy/image_024.png)
+![Photograph of two fruit flies identified by the source as Drosophila melanogaster; no calibrated scale is shown](assets/lect06c-cells_2-microscopy/serial-fruitfly-scale.jpg)
+
+@citation
+
+Darren J. Obbard, *Drosophila melanogaster*, CC BY-NC 4.0, [source](https://obbard.bio.ed.ac.uk/photo_gallery/Drosophila_melanogaster.html).
 
 === layout: two-panels
 
-# *Massive Serial Section*
+# *A Larval Nerve Cord in Serial Sections*
 
 @left
 
-- 100 x 80 x 23 micrometers in size
-- 459 sections
-- 77,000 images
-- 184 hours
+- Larval abdominal nerve-cord volume
+- 77,000 image tiles
+- 462 sections
+- 91 x 73 x 21 µm
 
 @right
 
-![A rectangular stack of many thin specimen sections illustrates serial imaging.](assets/lect06c-cells_2-microscopy/image_025.png)
+![Original schematic shows aligned sections assembled into a depth stack; section spacing is exaggerated and not to scale](assets/lect06c-cells_2-microscopy/serial-section-stack-concept.png)
+
+@citation
+
+Schneider-Mizell et al., 2016, *eLife* 5:e12059, CC BY 4.0, [doi:10.7554/eLife.12059](https://doi.org/10.7554/eLife.12059).
 
 === layout: one-panel
 # Following Tissue Structure
@@ -458,7 +536,13 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @body
 
-![Annotated grayscale tissue section shows colored overlays tracing structures across a dense field of cells.](assets/lect06c-cells_2-microscopy/image_026.png)
+![TEM montage of a first-instar Drosophila brain section with source labels and overlays; 4 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-a.png)
+
+The source figure identifies cortex and neuropile; its bar represents 4 &micro;m.
+
+@citation
+
+Cardona et al. (2010), fig. 2A, *PLOS Biology* 8(10):e1000502, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), [source](https://doi.org/10.1371/journal.pbio.1000502.g002). Cropped from panel A.
 
 === layout: one-panel
 
@@ -466,7 +550,13 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @body
 
-![Grayscale tissue micrograph uses arrows to mark nuclei, a mitochondrion, nerves, glia, and a lineage bundle.](assets/lect06c-cells_2-microscopy/image_027.png)
+![Higher-magnification TEM detail from the same larval-brain figure, with source annotations; 0.5 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-b.png)
+
+Panel B shows an axon fascicle and glial processes; the printed bar represents 0.5 &micro;m.
+
+@citation
+
+Cardona et al. (2010), fig. 2B, *PLOS Biology* 8(10):e1000502, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), [source](https://doi.org/10.1371/journal.pbio.1000502.g002). Cropped from panel B.
 
 === layout: two-panels
 
@@ -474,11 +564,15 @@ Which image shows a scanning electron micrograph (SEM)?
 
 @left
 
-![A three-dimensional block is formed from many stacked grayscale tissue sections.](assets/lect06c-cells_2-microscopy/image_028.png)
+![Three-dimensional adult female fruit-fly brain volume reconstructed from serial-section electron microscopy, with colored circuit traces](assets/lect06c-cells_2-microscopy/serial-flyem-brain.jpg)
 
 @right
 
-- [http\://www.janelia.org/team-project/fly-em](http://www.janelia.org/team-project/fly-em)
+- Serial sections can be assembled to inspect a 3D tissue volume.
+
+@citation
+
+Z. Zheng et al., 2018, "Complete Fly Brain Image," Janelia, CC BY-NC 4.0, [source](https://www.janelia.org/node/49327).
 
 === layout: multiple-choice
 
@@ -546,7 +640,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @right
 
-![Cutaway diagram of a rod-shaped bacterium labels its cell envelope, internal contents, chromosome region, surface projections, and flagellum.](assets/lect06c-cells_2-microscopy/image_029.png)
+![Original labeled schematic of a rod-shaped bacterium, including cell envelope, nucleoid, ribosomes, fimbriae, and flagellum](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 === layout: two-panels
 
@@ -554,7 +648,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @left
 
-![Cutaway diagram of a rod-shaped bacterium labels its cell envelope, internal contents, chromosome region, surface projections, and flagellum.](assets/lect06c-cells_2-microscopy/image_029.png)
+![Original focused schematic of a typical bacterial cell envelope and DNA-containing nucleoid without a nuclear envelope](assets/lect06c-cells_2-microscopy/bacterial-envelope-focus.drawn.svg)
 
 @right
 
@@ -568,20 +662,25 @@ The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry
 
 === layout: two-panels
 
-# *Prokaryotic Cell: Diagram And TEM*
+# *Prokaryotic Cell: Diagram and SEM*
 
 @left
 
-![Prokaryotic bacterium diagram and micrograph](assets/lect06c-cells_2-microscopy/recovered-prokaryotic-cell.svg)
+![Original unlabelled bacterial cell cross-section model showing DNA and ribosomes within the cell boundary](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
+![SEM image of *Escherichia coli* with the source 10 micrometer scale bar intact](assets/lect06c-cells_2-microscopy/ecoli-sem.jpg)
 
 @right
 
-- The diagram labels the cell envelope, nucleoid, ribosomes, fimbriae, flagella, and bacterial chromosome.
-- The TEM is a thin section of *Bacillus coagulans*; its scale bar is 0.5 &micro;m.
+- The diagram is a simplified model, not a micrograph.
+- The SEM shows *Escherichia coli* surface morphology; retain its 10 &micro;m scale bar.
+
+@citation
+
+SEM: David Gregory and Debbie Marshall, Wellcome, CC BY 4.0. Schematic: BIOL 301 course artwork.
 
 @speaker-notes
 
-The recovered composite restores the 2024 figure's labels and leaders. Not every bacterium has a capsule, fimbriae, or flagella.
+The model and SEM are separate examples; the SEM does not identify internal structures. Not every bacterium has a capsule, fimbriae, or flagella.
 
 Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 08B: a thylakoid is an internal membrane, not a chloroplast, which is a eukaryotic organelle.
 
@@ -606,7 +705,7 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 
 
 @left
 
-![Colorful cutaway illustration of a eukaryotic cell labels its nucleus, membrane, and multiple organelles.](assets/lect06c-cells_2-microscopy/image_031.jpg)
+![Original schematic of an animal eukaryotic cell, with the plasma membrane, nucleus, and organelles labeled](assets/lect06c-cells_2-microscopy/eukaryotic-cell-model.drawn.svg)
 
 @right
 
@@ -629,7 +728,7 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 
 
 @body
 
-![Labeled membrane diagram shows a phospholipid bilayer with embedded proteins, surface molecules, and cholesterol.](assets/lect06c-cells_2-microscopy/image_032.jpg)
+![Original membrane cross-section model showing the phospholipid bilayer and associated proteins](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
 === layout: two-panels
 
@@ -637,27 +736,40 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 
 
 @left
 
-![Labeled plasma membrane structure and TEM](assets/lect06c-cells_2-microscopy/recovered-plasma-membrane.svg)
+![Freeze-fracture TEM of yeast plasma-membrane ridges with a justified 1 micrometre scale bar](assets/lect06c-cells_2-microscopy/emlab-membrane-tem.image.svg)
 
 @right
 
-- The labeled diagram connects a 0.1 &micro;m TEM view with a magnified bilayer model.
-- Hydrophilic regions face water; hydrophobic tails occupy the bilayer interior.
-- Proteins and carbohydrate side chains are associated with the bilayer.
+![Original labeled phospholipid bilayer model with hydrophilic heads, hydrophobic tails, proteins, and carbohydrate side chains](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
+
+- Freeze-fracture TEM reveals ridges on the yeast plasma-membrane surface.
+- The model shows a bilayer in section. Compare its labeled layers with the TEM surface view.
+
+@citation
+
+TEM: Kevin Mackenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0; added 1 &micro;m bar from stated 14 &micro;m image width.
+
+@speaker-notes
+
+The source is a freeze-fracture and etching TEM of yeast plasma membrane, not a thin section. Its catalogue specifies a 14 &micro;m image width; the added 1 &micro;m scale bar is 1/14 of the full image width. Pair its membrane ridges with the original BIOL 301 bilayer model. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
 
 === layout: big-image
 
 @image
 
-![Scale-bar lengths for the six colorized micrographs: human uterus animal cells (10 &micro;m), budding yeast (5 &micro;m), a single yeast cell (1 &micro;m), duckweed plant cells (5 &micro;m), Chlamydomonas SEM (8 &micro;m), and Chlamydomonas TEM (1 &micro;m). The single yeast cell spans 84 equal units while its 1 &micro;m scale bar spans 19 of those units. Labels identify cell features.](assets/lect06c-cells_2-microscopy/recovered-eukaryotic-cells.svg)
+![Calibrated microscopy examples: yeast with numbered 11 micrometre ruler intervals, animal rat neurons, Arabidopsis leaf cells, and Chlamydomonas](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
 
 @caption
 
-*Comparing Eukaryotic Cells.* Find the animal, fungal, plant and unicellular examples. Use the 1 &micro;m bar on the single yeast cell. About how wide is it?
+*Compare eukaryotic cells.* Identify the animal, fungal, plant and protist examples. Use the yeast image's calibrated ruler to estimate the width of one cell; state how the ruler supports your answer.
+
+@citation
+
+Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4.0.
 
 @speaker-notes
 
-The recovered composite preserves all 28 labels and scale bars from the 2024 PDF alongside their original micrographs. For the single yeast cell at top right, divide its width by the scale-bar length. The ratio 84/19 gives about 4.4 bar lengths, or 4.4 &micro;m. As a plant-image follow-up, ask students to identify the chloroplasts.
+Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; the source says 0.038 &micro;m per full-resolution pixel and numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The yeast, animal, and plant examples have different fields of view, so compare cell roles and evidence, not apparent image sizes. The yeast cell near the upper-left quadrant of the yeast micrograph is about 72 pixels wide at the 1280-pixel rendition; the numbered ruler interval is about 178 pixels and represents 11 &micro;m. 72/178 &times; 11 gives about 4.5 &micro;m. The original source calibration is 0.038 &micro;m per pixel at 2222-pixel width. The original micrographs are unchanged; only a comparison layout was composed.
 
 === layout: multiple-choice
 

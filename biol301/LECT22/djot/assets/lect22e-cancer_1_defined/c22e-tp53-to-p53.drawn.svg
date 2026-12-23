@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="620" viewBox="37.12 207.75 975.75 188.44" role="img" aria-labelledby="title desc">
+  <title id="title">From TP53 gene to p53 protein</title>
+  <desc id="desc">A schematic shows the TP53 gene being transcribed and translated to produce p53 protein, which can bind regulatory DNA and affect target-gene expression.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#35566F" /></marker></defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#17324A">
+    <rect x="54" y="180" width="210" height="155" rx="18" fill="#EAF2F5" stroke="#294A62" stroke-width="3" />
+    <text x="159" y="218" text-anchor="middle" font-size="27" font-weight="700">TP53</text>
+    <path d="M90 264c25-34 42 34 67 0s42 34 67 0M90 284c25 34 42-34 67 0s42-34 67 0" fill="none" stroke="#517B9A" stroke-width="5" />
+    <text x="159" y="321" text-anchor="middle" font-size="18">DNA gene</text>
+    <path d="M275 257H386" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <text x="330" y="231" text-anchor="middle" font-size="18">expression</text>
+    <rect x="402" y="180" width="210" height="155" rx="18" fill="#FFF2D8" stroke="#294A62" stroke-width="3" />
+    <text x="507" y="218" text-anchor="middle" font-size="26" font-weight="700">p53 protein</text>
+    <path d="M456 272c-13-20 0-44 18-39 13 4 7 23 19 26 11-31 45-21 40 3-2 9-12 17-21 25 17 18-7 35-25 21-12 11-33-2-31-17Z" fill="#B85359" stroke="#7F3940" stroke-width="3" />
+    <text x="507" y="321" text-anchor="middle" font-size="18">transcription factor</text>
+    <path d="M623 257H734" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)" />
+    <text x="678" y="231" text-anchor="middle" font-size="18">binds</text>
+    <rect x="750" y="180" width="246" height="155" rx="18" fill="#E8F0E4" stroke="#294A62" stroke-width="3" />
+    <path d="M785 258c19-28 32 28 51 0s32 28 51 0" fill="none" stroke="#517B9A" stroke-width="5" />
+    <path d="M785 276c19 28 32-28 51 0s32-28 51 0" fill="none" stroke="#517B9A" stroke-width="5" />
+    <path d="M878 258c20-16 37-17 54-3 18 14 30 8 42 2" fill="none" stroke="#B85359" stroke-width="6" />
+    <text x="873" y="218" text-anchor="middle" font-size="20" font-weight="700">regulatory DNA</text>
+    <text x="873" y="321" text-anchor="middle" font-size="18">target-gene expression</text>
+    </g>
+</svg>

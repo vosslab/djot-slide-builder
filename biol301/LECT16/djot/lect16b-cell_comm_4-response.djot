@@ -37,7 +37,11 @@ OpenStax, _Biology 2e_, section 9.3.
 
 @left
 
-![Possible cell responses to signaling](assets/lect16b-cell_comm_4-response/image_001.jpg)
+![Possible cell responses to signaling](assets/lect16b-cell_comm_4-response/response-outcomes.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
@@ -46,7 +50,7 @@ OpenStax, _Biology 2e_, section 9.3.
 - Keep your first answer so you can see whether pathway evidence changes your prediction.
 
 @speaker-notes
-Give students 20 seconds to write independently. Invite two different factors. Clarify that this image previews several response types; programmed cell death is developed in the companion Cell Death deck.
+Give students 20 seconds to write independently. Invite two different factors. Clarify that this image previews several response types; programmed cell death is developed in the companion Cell Death deck. Signal identity and cell context together help determine which response follows.
 
 === layout: one-panel
 
@@ -65,97 +69,137 @@ Give students 20 seconds to write independently. Invite two different factors. C
 
 @image
 
-![Signal reception, transduction, and nuclear response](assets/lect16b-cell_comm_4-response/response-figure-overview.svg)
+![Signal reception, transduction, and nuclear response](assets/lect16b-cell_comm_4-response/response-figure-overview.drawn.svg)
 
 @caption
 
-One pathway can activate a transcription factor and change gene expression.
+Reversible enzyme changes can alter protein activity without first changing gene expression.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Signal reception and cytoplasmic transduction](assets/lect16b-cell_comm_4-response/response-figure-reception.svg)
+![Signal reception and cytoplasmic transduction](assets/lect16b-cell_comm_4-response/response-figure-reception.drawn.svg)
 
 @caption
 
 Reception activates a relay cascade that carries the signal toward the nucleus.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Nuclear response to signal transduction](assets/lect16b-cell_comm_4-response/response-figure-nuclear.svg)
+![Nuclear response to signal transduction](assets/lect16b-cell_comm_4-response/response-figure-nuclear.drawn.svg)
 
 @caption
 
 An activated transcription factor can regulate a gene and its mRNA production.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Signal reception, transduction, and nuclear response](assets/lect16b-cell_comm_4-response/response-figure-overview.svg)
+![Cytoplasmic enzyme response to signaling](assets/lect16b-cell_comm_4-response/response-cytoplasmic.svg)
 
 @caption
 
 One pathway can activate a transcription factor and change gene expression.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Epinephrine reception and glycogen breakdown](assets/lect16b-cell_comm_4-response/response-figure-epinephrine-response.svg)
+![Epinephrine reception and glycogen breakdown](assets/lect16b-cell_comm_4-response/response-figure-epinephrine-response.drawn.svg)
 
 @caption
 
 One epinephrine-bound receptor can trigger breakdown of glycogen into many glucose 1-phosphate molecules.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Epinephrine signaling through cAMP](assets/lect16b-cell_comm_4-response/response-figure-camp-transduction.svg)
+![Epinephrine signaling through cAMP](assets/lect16b-cell_comm_4-response/response-figure-camp-transduction.drawn.svg)
 
 @caption
 
 Activated G proteins and adenylyl cyclase lead to many cAMP molecules and activate protein kinase A.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Epinephrine cascade activates glycogen phosphorylase](assets/lect16b-cell_comm_4-response/response-figure-cascade.svg)
+![Epinephrine cascade activates glycogen phosphorylase](assets/lect16b-cell_comm_4-response/response-figure-cascade.drawn.svg)
 
 @caption
 
 Successive kinase activation amplifies the signal and produces many active glycogen phosphorylase molecules.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Yeast cell-shape comparison: wild type, no Fus3, and no formin](assets/lect16b-cell_comm_4-response/yeast-actin-shape-comparison.svg)
+![Yeast cell-shape comparison: wild type, no Fus3, and no formin](assets/lect16b-cell_comm_4-response/yeast-actin-shape-comparison.drawn.svg)
 
 @caption
 
-Left to right: wild type with shmoos, no Fus3, no formin. What links signaling to actin-driven cell-shape change?
+Schematic: wild type forms a shmoo; loss of Fus3 or formin disrupts polarized growth. What links the signal to cell shape?
+
+@citation
+
+Matheos et al., J Cell Biol 165 (2004), DOI: 10.1083/jcb.200309089.
 
 @speaker-notes
 
-The cropped micrographs compare wild-type yeast with shmoos, a Fus3 mutant, and a formin mutant. Use them as evidence that surface signaling can change cell shape: the relay activates Fus3, which activates formin and actin-microfilament growth. Keep this conceptual; do not add experimental procedures. The source images and &#169; 2011 Pearson credit are retained in the figure component.
+This original schematic summarizes the role of Fus3 and formin in polarized yeast mating growth; it is not microscopy data. Use it to connect a surface signal to actin-driven shape change. The concept is supported by Matheos et al. (2004).
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Fine-Tuning the Response*
 
-@body
+@left
 
 - Multistep pathways have two benefits:
   - Amplifying the signal (and thus the response)
   - Contributing to the specificity of the response
 
-![Three enzymes convert a starting molecule through intermediates into a final product](assets/lect16b-cell_comm_4-response/image_009.png)
+@right
+
+![Three enzymes convert a starting molecule through intermediates into a final product](assets/lect16b-cell_comm_4-response/response-enzyme-sequence.svg)
+
+Each enzyme catalyzes one step; intermediates connect the reactions.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -272,27 +316,41 @@ Ask students to revise one sentence using the pathway difference as evidence. Th
 
 @image
 
-![Single and branched signaling pathways](assets/lect16b-cell_comm_4-response/response-figure-branching.svg)
+![Single and branched signaling pathways](assets/lect16b-cell_comm_4-response/response-figure-branching.drawn.svg)
 
 @caption
 
 One pathway can yield one response or branch to distinct responses.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![Pathway cross-talk and receptor-specific responses](assets/lect16b-cell_comm_4-response/response-figure-crosstalk.svg)
+![Pathway cross-talk and receptor-specific responses](assets/lect16b-cell_comm_4-response/response-figure-crosstalk.drawn.svg)
 
 @caption
 
 Pathway interactions and receptor differences can change cellular responses.
 
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: one-panel
 
 @body
 
-![Different ways cell signals can be integrated](assets/lect16b-cell_comm_4-response/image_012.jpg)
+![Different ways cell signals can be integrated](assets/lect16b-cell_comm_4-response/response-signal-integration.svg)
+
+One receptor can branch to two outputs, different receptors can converge on a shared target, and pathways can change one another's output through cross-talk.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: two-panels
 
@@ -305,13 +363,19 @@ Pathway interactions and receptor differences can change cellular responses.
 
 @right
 
-![Three blue relay proteins are held together along one pink scaffold protein](assets/lect16b-cell_comm_4-response/image_013.png)
+![Three blue relay proteins are held together along one pink scaffold protein](assets/lect16b-cell_comm_4-response/response-scaffold-simple.svg)
+
+Proximity can organize a pathway's relay proteins.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Scaffolding proteins group signaling proteins](assets/lect16b-cell_comm_4-response/response-figure-scaffold.svg)
+![Scaffolding proteins group signaling proteins](assets/lect16b-cell_comm_4-response/response-figure-scaffold.drawn.svg)
 
 @caption
 
@@ -323,7 +387,11 @@ A scaffold can bring pathway proteins together near an activated receptor.
 
 @left
 
-![An orange molecule approaches a membrane protein, followed by intracellular shapes and an endpoint; three boxes are blank](assets/lect16b-cell_comm_4-response/image_015.jpg)
+![An orange molecule approaches a membrane protein, followed by intracellular shapes and an endpoint; three boxes are blank](assets/lect16b-cell_comm_4-response/response-stages-labeling.svg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
@@ -338,11 +406,15 @@ Give students 45 seconds to label the three boxes and point to all four features
 
 @image
 
-![Reception, transduction, and response overview](assets/lect16b-cell_comm_4-response/response-stages-overview.svg)
+![Reception, transduction, and response overview](assets/lect16b-cell_comm_4-response/response-stages-overview.drawn.svg)
 
 @caption
 
 The ligand binds its receptor at the membrane. Relay proteins carry the message to the target that produces the response.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: title-only
 

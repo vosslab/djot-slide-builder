@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-labelledby="title description">
+  <title id="title">Proteoglycan aggregate</title>
+  <desc id="description">Several core proteins attach to a long hyaluronan backbone. Each core protein carries multiple branched carbohydrate chains.</desc>
+  <defs>
+    <style>
+      .label { font-family: "Atkinson Hyperlegible Next", sans-serif; font-size: 30px; font-weight: 500; fill: #172a3a; }
+      .leader { fill: none; stroke: #53616b; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .sugar-chain { fill: none; stroke: #bd7930; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .sugar { fill: #e4a24b; stroke: #172a3a; stroke-width: 2.5; }
+      .core { fill: none; stroke: #4a8c67; stroke-width: 10; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <g id="aggregate">
+    <path id="hyaluronan-backbone" d="M270 320 H810" fill="none" stroke="#755da5" stroke-width="20" stroke-linecap="round"/>
+
+    <g id="core-proteins" class="core">
+      <path d="M350 320 V190"/>
+      <path d="M450 320 V455"/>
+      <path d="M550 320 V190"/>
+      <path d="M650 320 V455"/>
+      <path d="M750 320 V190"/>
+    </g>
+
+    <g id="carbohydrate-chains" class="sugar-chain">
+      <!-- Each connected bead chain branches from a core protein. -->
+      <path d="M350 292 C330 278 314 266 300 248"/>
+      <path d="M350 250 C370 236 387 224 400 206"/>
+      <path d="M350 210 C330 198 316 186 305 170"/>
+
+      <path d="M450 352 C430 365 415 378 405 398"/>
+      <path d="M450 395 C470 408 484 421 495 440"/>
+      <path d="M450 435 C430 447 418 458 410 475"/>
+
+      <path d="M550 292 C530 278 514 266 500 248"/>
+      <path d="M550 250 C570 236 587 224 600 206"/>
+      <path d="M550 210 C530 198 516 186 505 170"/>
+
+      <path d="M650 352 C630 365 615 378 605 398"/>
+      <path d="M650 395 C670 408 684 421 695 440"/>
+      <path d="M650 435 C630 447 618 458 610 475"/>
+
+      <path d="M750 292 C730 278 714 266 700 248"/>
+      <path d="M750 250 C770 236 787 224 800 206"/>
+      <path d="M750 210 C730 198 716 186 705 170"/>
+    </g>
+    <g id="sugar-units" class="sugar">
+      <circle cx="332" cy="276" r="10"/><circle cx="316" cy="262" r="10"/><circle cx="300" cy="248" r="10"/>
+      <circle cx="367" cy="238" r="10"/><circle cx="384" cy="222" r="10"/><circle cx="400" cy="206" r="10"/>
+      <circle cx="332" cy="198" r="10"/><circle cx="317" cy="184" r="10"/><circle cx="305" cy="170" r="10"/>
+
+      <circle cx="433" cy="365" r="10"/><circle cx="418" cy="380" r="10"/><circle cx="405" cy="398" r="10"/>
+      <circle cx="467" cy="408" r="10"/><circle cx="482" cy="423" r="10"/><circle cx="495" cy="440" r="10"/>
+      <circle cx="433" cy="445" r="10"/><circle cx="420" cy="459" r="10"/><circle cx="410" cy="475" r="10"/>
+
+      <circle cx="532" cy="276" r="10"/><circle cx="516" cy="262" r="10"/><circle cx="500" cy="248" r="10"/>
+      <circle cx="567" cy="238" r="10"/><circle cx="584" cy="222" r="10"/><circle cx="600" cy="206" r="10"/>
+      <circle cx="532" cy="198" r="10"/><circle cx="517" cy="184" r="10"/><circle cx="505" cy="170" r="10"/>
+
+      <circle cx="633" cy="365" r="10"/><circle cx="618" cy="380" r="10"/><circle cx="605" cy="398" r="10"/>
+      <circle cx="667" cy="408" r="10"/><circle cx="682" cy="423" r="10"/><circle cx="695" cy="440" r="10"/>
+      <circle cx="633" cy="445" r="10"/><circle cx="620" cy="459" r="10"/><circle cx="610" cy="475" r="10"/>
+
+      <circle cx="732" cy="276" r="10"/><circle cx="716" cy="262" r="10"/><circle cx="700" cy="248" r="10"/>
+      <circle cx="767" cy="238" r="10"/><circle cx="784" cy="222" r="10"/><circle cx="800" cy="206" r="10"/>
+      <circle cx="732" cy="198" r="10"/><circle cx="717" cy="184" r="10"/><circle cx="705" cy="170" r="10"/>
+    </g>
+  </g>
+
+  <g id="structural-labels" class="label">
+    <text x="54" y="112">Hyaluronan backbone</text>
+    <text x="770" y="112">Carbohydrate chains</text>
+    <text x="430" y="574">Core proteins</text>
+  </g>
+  <g id="label-leaders" class="leader">
+    <path d="M290 120 L310 140 L310 304"/>
+    <circle cx="310" cy="304" r="4" fill="#53616b"/>
+    <path d="M822 122 L820 150 L800 189"/>
+    <circle cx="800" cy="189" r="4" fill="#53616b"/>
+    <path d="M620 558 L620 530 L650 465"/>
+    <circle cx="650" cy="465" r="4" fill="#53616b"/>
+  </g>
+</svg>

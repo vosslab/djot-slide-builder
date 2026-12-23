@@ -27,7 +27,7 @@ By the end of this lecture, you should be able to:
 
 @citation
 
-OpenStax, _Biology 2e_, section 2.3.
+OpenStax, _Biology 2e_, section 2.3 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -61,14 +61,14 @@ OpenStax, _Biology 2e_, section 2.3.
 
 @left
 
-![A central magenta atom sits among white atoms in a three-dimensional ball-and-stick model.](assets/lect03c-ch04-carbon/image_001.png)
-![A magenta center is surrounded by white atoms in a compact molecular model.](assets/lect03c-ch04-carbon/image_002.png)
-![White atoms extend from a magenta central atom in a three-dimensional model.](assets/lect03c-ch04-carbon/image_003.png)
+![Methane, CH4, is drawn as a central carbon bonded to four hydrogen atoms.](assets/lect03c-ch04-carbon/carbon-model-01.drawn.svg)
+![Ethane, C2H6, has a carbon-carbon single bond; each carbon also bonds to three hydrogens.](assets/lect03c-ch04-carbon/carbon-model-02.drawn.svg)
+![Ethene, C2H4, has a carbon-carbon double bond and two hydrogens bonded to each carbon.](assets/lect03c-ch04-carbon/carbon-model-03.drawn.svg)
 
 @right
 
-![Two white atoms connect through a magenta center in a bent molecular model.](assets/lect03c-ch04-carbon/image_004.png)
-![A magenta center and white atoms form another spatial molecular arrangement.](assets/lect03c-ch04-carbon/image_005.png)
+![Methanol, CH4O, has a carbon bonded to three hydrogens and one oxygen.](assets/lect03c-ch04-carbon/carbon-model-04.drawn.svg)
+![Formaldehyde, CH2O, has a carbon double-bonded to oxygen and single-bonded to two hydrogens.](assets/lect03c-ch04-carbon/carbon-model-05.drawn.svg)
 
 === layout: multiple-choice
 
@@ -90,7 +90,7 @@ Compare the five carbon models. Write one numeral for the number of covalent bon
 
 @image
 
-![A central dark atom connects to red, blue, and white atoms in a ball-and-stick model.](assets/lect03c-ch04-carbon/image_006.png)
+![Urea, CH4N2O, is shown as a skeletal formula.](assets/lect03c-ch04-carbon/urea.drawn.svg)
 
 @caption
 
@@ -112,7 +112,9 @@ Carbon can form four covalent bonds to other atoms or groups, supporting a wide 
 
 @body
 
-![A pie chart shows drawing a perfect hexagon as the largest slice among organic chemistry topics.](assets/lect03c-ch04-carbon/image_007.png)
+Organic chemistry, according to this entirely unserious survey:
+
+![Original cartoon pie chart gives "draw a perfect hexagon" the largest slice of organic chemistry.](assets/lect03c-ch04-carbon/organic-chemistry-pie.drawn.svg)
 
 === layout: one-panel
 
@@ -120,7 +122,10 @@ Carbon can form four covalent bonds to other atoms or groups, supporting a wide 
 
 @body
 
-![A pie chart gives the largest share to a category labeled MAGIC among reaction steps.](assets/lect03c-ch04-carbon/image_008.png)
+A cartoon explanation, not a reaction mechanism:
+
+![Original cartoon pie chart assigns most of the explanation for organic chemistry reactions to "MAGIC."](assets/lect03c-ch04-carbon/reaction-magic-pie.drawn.svg)
+
 
 === layout: one-panel
 
@@ -136,21 +141,31 @@ Carbon can form four covalent bonds to other atoms or groups, supporting a wide 
 
 @image
 
-![A table compares methane, ethane, and ethene using formulas, structural drawings, and molecular models.](assets/lect03c-ch04-carbon/image_009.jpg)
+![OpenStax Figure 2.22 compares methane, ethane, and ethene by formula, structure, and molecular model.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-22.jpg)
 
 @caption
 
 Methane (CH~4~), ethane (C~2~H~6~), and ethene (C~2~H~4~) show how carbon count and bond order affect structure.
 
-=== layout: big-image
+@citation
 
-@image
+OpenStax, _Biology 2e_, Figure 2.22 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-![Electron shell diagrams compare the outer electrons of hydrogen, oxygen, nitrogen, and carbon.](assets/lect03c-ch04-carbon/image_010.jpg)
+=== layout: one-panel
 
-@caption
+# Covalent Bonds In Common Elements
 
-Four common elements in organic molecules are shown with their valences: hydrogen 1, oxygen 2, nitrogen 3, and carbon 4.
+@body
+
+{table-style=comparison}
+| Element | Valence electrons | Typical covalent bonds |
+| --- | --- | --- |
+| Hydrogen | 1 | 1 |
+| Oxygen | 6 | 2 |
+| Nitrogen | 5 | 3 |
+| Carbon | 4 | 4 |
+
+The four common elements in organic molecules are shown with their valences: hydrogen 1, oxygen 2, nitrogen 3, and carbon 4.
 
 === layout: two-panels
 
@@ -163,18 +178,18 @@ Four common elements in organic molecules are shown with their valences: hydroge
 
 @right
 
-![Structural formulas show carbon dioxide and urea with carbon bonded to different elements.](assets/lect03c-ch04-carbon/image_011.jpg)
+![Carbon dioxide is drawn as O=C=O; each oxygen is double-bonded to carbon.](assets/lect03c-ch04-carbon/carbon-dioxide.drawn.svg)
 
 === layout: big-image
 
 
 @image
 
-![Urea is shown as a ball-and-stick model and a structural formula with oxygen, nitrogen, and hydrogen.](assets/lect03c-ch04-carbon/image_012.jpg)
+![Urea has a carbonyl carbon bonded to two amino nitrogens.](assets/lect03c-ch04-carbon/urea.drawn.svg)
 
 @caption
 
-Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hydrogen.
+Urea, CO(NH~2~)~2~, has a carbonyl carbon bonded directly to one oxygen and two nitrogen atoms. Each nitrogen is bonded to two hydrogens.
 
 === layout: one-panel
 
@@ -207,7 +222,7 @@ Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hyd
 
 @body
 
-![Eight Fischer projections compare the hydroxyl arrangements of named D-form six-carbon sugars.](assets/lect03c-ch04-carbon/image_013.png)
+![Eight D-aldohexose Fischer projections show the OH orientation at stereocenters C2 through C5.](assets/lect03c-ch04-carbon/d-aldohexoses.drawn.svg)
 
 === layout: one-panel
 
@@ -215,7 +230,7 @@ Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hyd
 
 @body
 
-![Eight Fischer projections compare named D and L forms of six-carbon ketose sugars.](assets/lect03c-ch04-carbon/image_014.png)
+![Eight D and L ketohexose Fischer projections show the OH orientation at stereocenters C3 through C5.](assets/lect03c-ch04-carbon/ketohexoses.drawn.svg)
 
 === layout: one-panel
 
@@ -223,17 +238,21 @@ Urea, CO(NH~2~)~2~, contains carbon bonded to oxygen and nitrogen as well as hyd
 
 @body
 
-![Eight ring diagrams show six-carbon sugar forms with varied hydroxyl orientations and labels.](assets/lect03c-ch04-carbon/image_015.png)
+![Ferrum drawings compare alpha-D-glucopyranose and beta-D-glucopyranose.](assets/lect03c-ch04-carbon/glucose-anomers-vector.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![Structural formulas vary carbon chain length, branching, ring shape, and double-bond placement.](assets/lect03c-ch04-carbon/image_016.jpg)
+![OpenStax Figure 2.23 compares cyclopentane, cyclohexane, benzene, and pyridine ring skeletons.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-23.png)
 
 @caption
 
-Carbon skeletons vary in length, branching, double-bond position, and ring structure.
+Carbon skeletons vary in length, branching, and ring structure. OpenStax illustrates cyclopentane, cyclohexane, benzene, and pyridine.
+
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.23 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -249,11 +268,15 @@ Carbon skeletons vary in length, branching, double-bond position, and ring struc
 
 @image
 
-![A micrograph of adipose tissue points to a diagram of a fat molecule with three long tails.](assets/lect03c-ch04-carbon/image_017.jpg)
+![Hematoxylin and eosin micrograph of adipose tissue showing large adipocytes with peripheral nuclei.](assets/lect03c-ch04-carbon/tejido-adiposo-ganimedes.jpg)
 
 @caption
 
-Adipose tissue stores fat droplets; the diagram shows one fat molecule with three hydrocarbon-rich tails. Scale bar: 10 &#956;m.
+Adipose tissue stores lipid in adipocytes. This H&E micrograph shows adipocytes at 400x.
+
+@citation
+
+Ganimedes, "Tejido adiposo," Wikimedia Commons (CC BY-SA 3.0; resized); 400x H&E.
 
 === layout: one-panel
 
@@ -274,7 +297,7 @@ Adipose tissue stores fat droplets; the diagram shows one fat molecule with thre
 
 @image
 
-![Two structural formulas show a straight five-carbon chain and a branched five-carbon skeleton.](assets/lect03c-ch04-carbon/image_018.jpg)
+![Pentane and 2-methylbutane are structural isomers with formula C~5~H~12~.](assets/lect03c-ch04-carbon/structural-isomers-c5-vector.drawn.svg)
 
 @caption
 
@@ -284,21 +307,25 @@ Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect 
 
 @image
 
-![Two alkene diagrams place blue X groups on same-side and opposite-side positions around a double bond.](assets/lect03c-ch04-carbon/image_019.jpg)
+![Cis-2-butene and trans-2-butene place their methyl groups on the same side or opposite sides of the double bond.](assets/lect03c-ch04-carbon/cis-trans-butene-vector.drawn.svg)
 
 @caption
 
-Cis-trans isomers have the same covalent partners but differ in the groups' positions around a double bond. The double bond prevents free rotation. The X groups are on the same side in cis and opposite sides in trans.
+A double bond restricts rotation. In 2-butene, the methyl groups lie on the same side in cis and opposite sides in trans.
 
 === layout: big-image
 
 @image
 
-![A pair of hands and two tetrahedral models illustrate opposite spatial arrangements.](assets/lect03c-ch04-carbon/image_020.jpg)
+![OpenStax Figure 2.26 compares L-alanine and D-alanine as non-superimposable mirror images.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-26.jpg)
 
 @caption
 
 L-alanine and D-alanine are non-superimposable mirror images with formula C~3~H~7~NO~2~.
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao, Hawkins, Fletcher & Ryan. Access: openstax.org.
 
 === layout: one-panel
 
@@ -314,11 +341,11 @@ L-alanine and D-alanine are non-superimposable mirror images with formula C~3~H~
 
 @image
 
-![Ibuprofen and albuterol enantiomer models](assets/lect03c-ch04-carbon/enantiomer-models.svg)
+![RDKit structures show S- and R-ibuprofen in the top row and R- and S-albuterol in the bottom row. The left column is S-ibuprofen and R-albuterol.](assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg)
 
 @caption
 
-Look down the left column. Does it contain the same R/S label twice? Could shape alone tell you which form has a stronger effect?
+Compare the left and right mirror-image structures in each row. Look down the left column: which R/S labels appear? Could shape alone tell you which form has a stronger effect?
 
 @speaker-notes
 
@@ -394,7 +421,11 @@ The carbon skeleton sets a molecular framework; attached groups help determine p
 
 @right
 
-![Two lions flank diagrams of estradiol and testosterone, whose steroid rings have different attached groups.](assets/lect03c-ch04-carbon/image_022.jpg)
+![PubChem structures of estradiol and testosterone show their related steroid frameworks and different functional groups.](assets/lect03c-ch04-carbon/steroid-hormones-vector.drawn.svg)
+
+@citation
+
+PubChem CID 5757 (estradiol) and CID 6013 (testosterone); rendered with RDKit.
 
 === layout: section
 
@@ -419,71 +450,99 @@ The carbon skeleton sets a molecular framework; attached groups help determine p
 
 @image
 
-![An -OH group appears in a water model and an ethanol structural formula.](assets/lect03c-ch04-carbon/image_023.jpg)
+![OpenStax Figure 2.27: hydroxyl functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-hydroxyl.png)
 
 @caption
 
 The hydroxyl group (-OH) is polar and can form hydrogen bonds with water. Ethanol is an alcohol.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![A carbonyl group appears in ball-and-stick, ketone, and aldehyde structural examples.](assets/lect03c-ch04-carbon/image_024.jpg)
+![OpenStax Figure 2.27: carbonyl functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-carbonyl.png)
 
 @caption
 
 A carbonyl group (>C=O) occurs in ketones and aldehydes. Sugars with these groups are called ketoses and aldoses, respectively.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![A carboxyl group in acetic acid is shown donating H+ to form a negatively charged carboxylate.](assets/lect03c-ch04-carbon/image_025.jpg)
+![OpenStax Figure 2.27: carboxyl functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-carboxyl.png)
 
 @caption
 
 The carboxyl group (-COOH) can donate H+ and become a negatively charged carboxylate group (-COO-). Acetic acid gives vinegar its sour taste.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![An amino group in glycine is shown accepting H+ to form a positively charged group.](assets/lect03c-ch04-carbon/image_026.jpg)
+![OpenStax Figure 2.27: amino functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-amino.png)
 
 @caption
 
 The amino group (-NH~2~) can accept H+ to form -NH~3~+. Glycine also contains a carboxyl group.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![A sulfhydryl group appears in a sulfur model and in the side chain of cysteine.](assets/lect03c-ch04-carbon/image_027.jpg)
+![OpenStax Figure 2.27: sulfhydryl functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-sulfhydryl.png)
 
 @caption
 
 The sulfhydryl group (-SH), also called a thiol, can form cross-links between cysteine residues. These links help stabilize protein structure.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![A phosphate group appears in a model and attached to a short carbon chain.](assets/lect03c-ch04-carbon/image_028.jpg)
+![OpenStax Figure 2.27: phosphate functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-phosphate.png)
 
 @caption
 
 An attached phosphate group contributes negative charge and participates in cellular energy-transfer reactions.
 
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
 === layout: big-image
 
 @image
 
-![A methyl group appears in a model and attached to a larger ring structure.](assets/lect03c-ch04-carbon/image_029.jpg)
+![OpenStax Figure 2.27: methyl functional group and its structure or properties.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-27-methyl.png)
 
 @caption
 
 The methyl group (-CH~3~) is nonpolar and can affect gene expression when added to DNA.
+
+@citation
+
+OpenStax, _Biology 2e_, Figure 2.27, adapted crop (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: multiple-choice
 
@@ -546,7 +605,7 @@ On paper, record one letter and one reason in 30 seconds, then compare with a ne
 
 @left
 
-![An ATP diagram shows adenosine connected to three linked phosphate groups.](assets/lect03c-ch04-carbon/image_030.jpg)
+![Original schematic shows adenosine connected to alpha, beta, and gamma phosphate groups.](assets/lect03c-ch04-carbon/atp-structure.drawn.svg)
 
 @right
 
@@ -560,16 +619,20 @@ On paper, record one letter and one reason in 30 seconds, then compare with a ne
 
 @left
 
-![A reaction diagram shows ATP and water producing ADP, inorganic phosphate, and released energy.](assets/lect03c-ch04-carbon/image_031.jpg)
+![ATP plus water forms ADP and inorganic phosphate; ATP is shown with three phosphate groups and ADP with two.](assets/lect03c-ch04-carbon/atp-hydrolysis.drawn.svg)
+
+ATP + H~2~O &#8594; ADP + P~i~
 
 @right
 
 Read the reaction from left to right:
 
-- Reactants: ATP and water.
-- Products: ADP and inorganic phosphate (P~i~).
-- ATP has three phosphates; ADP has two. The released phosphate can attach to another molecule.
-- The cell can couple energy released by the reaction to cellular work.
+- ATP and water react to form ADP and inorganic phosphate (P~i~).
+- Cells can couple energy released during hydrolysis to cellular work.
+
+@speaker-notes
+
+ATP hydrolysis produces ADP and inorganic phosphate. Cells can couple energy released during the reaction to cellular work.
 
 === layout: two-panels
 
@@ -577,11 +640,11 @@ Read the reaction from left to right:
 
 @left
 
-![A structural formula shows colored regions around a central carbon, with H and R groups also labeled.](assets/lect03c-ch04-carbon/image_032.jpg)
+![General amino acid formula H2N-CH(R)-COOH, with the amino group in salmon and carboxyl group in yellow.](assets/lect03c-ch04-carbon/amino-acid-groups.drawn.svg)
 
 @right
 
-The general structure of an amino acid is shown. On paper, name the salmon and yellow groups in that order; commit in 20 seconds before the reveal.
+The amino and carboxyl groups are highlighted by color. On paper, name the salmon and yellow groups in that order; commit in 20 seconds before the reveal.
 
 => appear
 [Answer\: amino and carboxyl]{color=red}

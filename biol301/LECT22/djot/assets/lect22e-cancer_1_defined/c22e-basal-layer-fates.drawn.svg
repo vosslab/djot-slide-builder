@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative basal-layer cell fates</title>
+  <desc id="desc">A basal cell divides into one daughter that remains able to divide and another that moves upward and differentiates. The drawing is schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#35566F"/></marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#17324A">
+    <text x="550" y="48" text-anchor="middle" font-size="30" font-weight="700">Basal-layer renewal</text>
+    <text x="550" y="82" text-anchor="middle" font-size="19" fill="#526575">Illustrative model · daughter fates are simplified</text>
+    <rect x="70" y="415" width="960" height="74" rx="8" fill="#F2C38B"/>
+    <text x="550" y="461" text-anchor="middle" font-size="23" font-weight="600">supporting tissue</text>
+    <rect x="70" y="365" width="960" height="42" rx="7" fill="#E99B43"/>
+    <text x="84" y="392" font-size="18" font-weight="700">basal layer</text>
+    <g stroke="#294A62" stroke-width="3">
+      <rect x="185" y="352" width="94" height="67" rx="15" fill="#FFF2D8"/><ellipse cx="232" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+      <rect x="479" y="352" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+      <rect x="821" y="352" width="94" height="67" rx="15" fill="#FFF2D8"/><ellipse cx="868" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+      <rect x="479" y="232" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="264" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+      <rect x="479" y="112" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="144" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+    </g>
+    <path d="M526 345V310" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M526 226V190" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="610" y="273" font-size="22" font-weight="600">daughter moves upward</text>
+    <text x="610" y="305" font-size="20">differentiates</text>
+    <path d="M469 345C421 315 342 269 270 226" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <rect x="170" y="176" width="94" height="67" rx="15" fill="#FFF2D8" stroke="#294A62" stroke-width="3"/>
+    <ellipse cx="217" cy="208" rx="15" ry="20" fill="#597A9A"/>
+    <text x="121" y="139" font-size="22" font-weight="600">daughter stays in pool</text>
+    <text x="145" y="273" font-size="20">can divide again</text>
+    <text x="550" y="525" text-anchor="middle" font-size="20" fill="#526575">A balanced tissue renews cells while keeping the dividing pool controlled.</text>
+  </g>
+</svg>

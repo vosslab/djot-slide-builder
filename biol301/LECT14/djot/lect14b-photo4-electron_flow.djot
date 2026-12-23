@@ -48,6 +48,10 @@ OpenStax, _Biology 2e_, section 8.2.
 
 Electrons from water replace those leaving P680; water splitting releases O~2~ and H^+^ into the lumen.
 
+@speaker-notes
+
+The flow diagram is schematic and not to scale.
+
 === layout: one-panel
 
 @body
@@ -66,6 +70,10 @@ Electrons from water replace those leaving P680; water splitting releases O~2~ a
 
 Electrons pass from PS II through Pq and cytochrome complex to Pc; transfer energy supports the H^+^ gradient.
 
+@speaker-notes
+
+The flow diagram is schematic and not to scale.
+
 === layout: one-panel
 
 @body
@@ -83,13 +91,17 @@ Electrons pass from PS II through Pq and cytochrome complex to Pc; transfer ener
 
 Light excites P700 in PS I; electrons arriving through Pc replace those transferred to its primary acceptor.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *NADPH is NADH with a P*
 
-@body
+@left
 
-![Structural formulas of NAD and NADP highlight the extra phosphate group in NADP.](assets/lect14b-photo4-electron_flow/image_004.png)
+NADP+ has an extra phosphate on its adenosine-side ribose; this drawing shows that fragment, not the full cofactor.
+
+@right
+
+![RDKit drawing of the adenosine ribose fragment with the additional phosphate found in NADP.](assets/lect14b-photo4-electron_flow/nadp-adenosine-fragment.drawn.svg)
 
 === layout: one-panel
 
@@ -111,22 +123,29 @@ Light excites P700 in PS I; electrons arriving through Pc replace those transfer
 
 Light excites electrons in PS II and again in PS I; on the stromal side, Fd carries them to NADP^+^ reductase, which forms NADPH.
 
-=== layout: one-panel
+@speaker-notes
 
-
-@body
-
-![Electrons gain energy at PS II and PS I, then lose it through carriers toward NADPH.](assets/lect14b-photo4-electron_flow/image_006.jpg)
+The flow diagram is schematic and not to scale.
 
 === layout: big-image
 
 @image
 
-![A bucket relay climbs two platforms, with a sunburst marking the second lift and dashed circles at transfer points.](assets/lect14b-photo4-electron_flow/image_007.jpg)
+![A qualitative energy profile shows electron free energy rising at PS II and PS I, then falling during carrier transfer toward NADPH.](assets/lect14b-photo4-electron_flow/electron-energy-stairs.drawn.svg)
 
 @caption
 
-Each light input raises electron energy; transfer between photosystems releases energy, while electrons reaching NADP^+^ make NADPH.
+Linear flow takes two light inputs; carriers then transfer electrons as free energy falls. The profile has no measured redox scale or numerical energy values.
+
+=== layout: big-image
+
+@image
+
+![An original staircase analogy shows two light inputs lifting an electron marker and carrier steps taking it downhill.](assets/lect14b-photo4-electron_flow/electron-energy-lift.drawn.svg)
+
+@caption
+
+Light lifts electrons at each photosystem; carriers let them step down toward NADPH. Stair heights are an analogy, not measured energy values.
 
 === layout: one-panel
 
@@ -200,6 +219,10 @@ Keep the comparison focused: fermentation recycles NAD^+^ so glycolysis can cont
 @caption
 
 Cyclic flow returns electrons from Fd through Pq, the cytochrome complex, and Pc to PS I. Transfer through the cytochrome complex moves H^+^ into the lumen, building the gradient that drives ATP synthase.
+
+@speaker-notes
+
+The flow diagram is schematic and not to scale.
 
 === layout: multiple-choice
 

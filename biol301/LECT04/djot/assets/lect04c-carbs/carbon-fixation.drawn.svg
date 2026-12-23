@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1159" height="352" viewBox="23 68 1159 352">
+<title>Carbon fixation routes</title><desc>Photosynthetic organisms on land and in water use carbon dioxide to make organic molecules.</desc>
+<style>text{font-family:Atkinson Hyperlegible Next,sans-serif;fill:#17324D}.label{font-size:34px;font-weight:700}.body{font-size:26px}.arrow{stroke:#2F6B59;stroke-width:8;fill:none}</style>
+<rect x="35" y="140" width="250" height="160" rx="20" fill="#E8F2F6" stroke="#34708A" stroke-width="4"/>
+<text class="label" x="160" y="205" text-anchor="middle">Atmospheric</text><text class="label" x="160" y="250" text-anchor="middle">CO2</text>
+<path class="arrow" d="M310 220 H420 M408 205 L425 220 L408 235"/>
+<rect x="445" y="140" width="300" height="160" rx="20" fill="#F3F1DB" stroke="#778A44" stroke-width="4"/>
+<text class="label" x="595" y="200" text-anchor="middle">Photosynthesis</text><text class="body" x="595" y="245" text-anchor="middle">carbon enters organic molecules</text>
+<path class="arrow" d="M770 205 H875 M770 265 H875 M860 190 L878 205 L860 220 M860 250 L878 265 L860 280"/>
+<rect x="900" y="80" width="270" height="100" rx="20" fill="#E8F2E5" stroke="#4F8759" stroke-width="4"/>
+<text class="label" x="1035" y="142" text-anchor="middle">Land plants</text>
+<rect x="900" y="225" width="270" height="100" rx="20" fill="#E6F1F8" stroke="#34708A" stroke-width="4"/>
+<text class="label" x="1035" y="287" text-anchor="middle">Phytoplankton</text>
+<text class="body" x="600" y="405" text-anchor="middle">Both terrestrial and marine producers fix carbon.</text></svg>

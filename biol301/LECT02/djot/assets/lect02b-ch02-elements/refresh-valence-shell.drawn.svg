@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="752.789" height="583.229" viewBox="208.369 38.367 752.789 583.229">
+<title>Valence shell and electrons</title><desc>A carbon atom with two inner-shell electrons and four valence electrons in the outer shell.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
+
+<circle cx="500" cy="330" r="72" fill="#e2d4aa" stroke="#34495a" stroke-width="4" /><text class="head" x="477" y="343">C</text>
+<circle cx="500" cy="330" r="160" fill="none" stroke="#8ba3b3" stroke-width="4" />
+<circle cx="500" cy="330" r="265" fill="none" stroke="#45849a" stroke-width="6" />
+<g fill="#243f54" stroke="#ffffff" stroke-width="2"><circle cx="500" cy="170" r="16" /><circle cx="500" cy="490" r="16" /><circle cx="500" cy="65" r="18" /><circle cx="765" cy="330" r="18" /><circle cx="500" cy="595" r="18" /><circle cx="235" cy="330" r="18" /></g>
+<path d="M520 135 L760 110" class="thin" /><text class="label" x="780" y="118">valence shell</text><path d="M520 270 L790 250" class="thin" /><text class="label" x="810" y="260">inner shell</text></svg>

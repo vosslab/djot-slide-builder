@@ -97,7 +97,10 @@ Recall Chapter 6: which part of the pathway responds first to isoleucine? Isoleu
 
 @body
 
-![An operon with a promoter, operator, and three coordinated genes](assets/lect24b-prok_gene_expression/operon-overview.svg)
+![An operon with a promoter, operator, and three coordinated genes](assets/lect24b-prok_gene_expression/regul24-operon-overview.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 
 === layout: one-panel
@@ -105,7 +108,11 @@ Recall Chapter 6: which part of the pathway responds first to isoleucine? Isoleu
 
 @body
 
-![Tryptophan feeds back to inhibit the first enzyme and can also reduce expression of the genes for pathway enzymes](assets/lect24b-prok_gene_expression/trp-enzyme-feedback.svg)
+![OpenStax diagram of feedback inhibition in the isoleucine pathway](assets/lect24b-prok_gene_expression/feedback-inhibition-openstax-6-21.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -206,7 +213,10 @@ Ask students to compare the high and low outputs before naming the mechanism. A 
 
 @body
 
-![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/trp-operon-active.svg)
+![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/regul24-trp-active.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: section
 
@@ -217,20 +227,31 @@ Ask students to compare the high and low outputs before naming the mechanism. A 
 
 @body
 
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/trp-operon-repressed-overview.svg)
+![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
 
 @body
 
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/trp-operon-repressed.svg)
+![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: two-panels
 
+# *_trp_* operon components
+
 @left
 
-![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/image_004.jpg)
+![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/regul24-trp-prediction.drawn.svg)
+
+
+Binding states and transcription output are left unspecified for the question.
 
 @right
 
@@ -249,9 +270,14 @@ Ask students to compare the high and low outputs before naming the mechanism. A 
 Transcription begins when polymerase binds the promoter while the repressor is inactive. Leaving without initiating does not start transcription. Tryptophan activates the repressor so it can bind the operator and block transcription.
 === layout: two-panels
 
+# *_trp_* operon components
+
 @left
 
-![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/image_004.jpg)
+![A trp operon diagram shows promoter, operator, and structural genes with a repressor and polymerase nearby](assets/lect24b-prok_gene_expression/regul24-trp-prediction.drawn.svg)
+
+
+Binding states and transcription output are left unspecified for the question.
 
 @right
 
@@ -312,10 +338,14 @@ Without the repressor, there is no protein to shut transcription off. Without tr
 
 === layout: one-panel
 
+# Lactose breakdown
 
 @body
 
-![A lactose structure is split by beta-galactosidase into separate galactose and glucose rings](assets/lect24b-prok_gene_expression/image_008.jpg)
+![A lactose structure is split by beta-galactosidase into separate galactose and glucose rings](assets/lect24b-prok_gene_expression/regul24-lactose-cleavage.drawn.svg)
+
+
+Beta-galactosidase breaks the link between galactose and glucose.
 
 === layout: two-panels
 
@@ -347,14 +377,21 @@ Keep the repressor and activator effects distinct. Allolactose removes the repre
 
 @body
 
-![Lactose absent; active repressor blocks lac operon transcription](assets/lect24b-prok_gene_expression/lac-operon-repressed.svg)
+![Lactose absent; active repressor blocks lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
 
 @body
 
-![A molecular rendering shows lac repressor alpha helices contacting operator DNA beside an arginine and base close-up](assets/lect24b-prok_gene_expression/image_011.jpg)
+![Crystal-structure view of lac repressor bound to DNA](assets/lect24b-prok_gene_expression/regul24-lac-repressor-pdb.png)
+
+@citation
+
+Rich0, lac repressor bound to DNA (CC BY-SA 3.0). Wikimedia Commons.
 
 === layout: section
 
@@ -365,13 +402,19 @@ Keep the repressor and activator effects distinct. Allolactose removes the repre
 
 @body
 
-![Lactose present; the lac repressor is inactive](assets/lect24b-prok_gene_expression/lac-operon-induced.svg)
+![Lactose present; the lac repressor is inactive](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: two-panels
 
 @left
 
-![A diagram shows a repressor at the operator while RNA polymerase sits away from the DNA](assets/lect24b-prok_gene_expression/image_009.jpg)
+![The lac repressor bound to the operator blocks transcription in this model state](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 @right
 
@@ -425,13 +468,19 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 @body
 
-![CAP activates lac operon transcription](assets/lect24b-prok_gene_expression/lac-operon-activated.svg)
+![CAP activates lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
 @body
 
-![Lactose present and glucose present](assets/lect24b-prok_gene_expression/lac-operon-low-activation.svg)
+![Lactose present and glucose present](assets/lect24b-prok_gene_expression/regul24-lac-basal.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 
 === layout: one-panel
@@ -439,7 +488,10 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 @body
 
-![Lactose present; the lac operon genes are transcribed](assets/lect24b-prok_gene_expression/lac-operon-induced-summary.svg)
+![Lactose present; the lac operon genes are transcribed](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
@@ -454,16 +506,23 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 === layout: one-panel
 
+# Regulatory cues across four lac conditions
 
 @body
 
-![A four-row lac operon diagram compares gene expression under different glucose and lactose levels](assets/lect24b-prok_gene_expression/image_015.png)
+![Four glucose and lactose conditions with repressor and CAP-cAMP binding cues; transcription output is left for students to infer](assets/lect24b-prok_gene_expression/regul24-lac-cues.drawn.svg)
+
+
+Allolactose changes repressor binding; glucose availability changes CAP-cAMP binding. Predict the resulting transcription level.
 
 === layout: two-panels
 
 @left
 
-![Two lac operon diagrams contrast bound and unbound regulatory proteins and RNA polymerase positions](assets/lect24b-prok_gene_expression/image_016.jpg)
+![The four glucose and lactose regulatory-cue states provide evidence for predicting transcription strength](assets/lect24b-prok_gene_expression/regul24-lac-cues.drawn.svg)
+
+
+Allolactose changes repressor binding; glucose availability changes CAP-cAMP binding. Predict the resulting transcription level.
 
 @right
 
@@ -486,7 +545,11 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 @left
 
-![A molecular structure diagram shows X-gal with a sugar ring linked to a halogen-substituted indole](assets/lect24b-prok_gene_expression/image_017.png)
+![A molecular structure diagram shows X-gal with a sugar ring linked to a halogen-substituted indole](assets/lect24b-prok_gene_expression/regul24-xgal-structure.svg)
+
+@citation
+
+NEUROtiker, X-Gal structural formula (public domain). Wikimedia Commons.
 
 @right
 
@@ -496,17 +559,25 @@ What would occur if the repressor of an inducible operon were mutated so that it
 
 === layout: one-panel
 
+# A color change reports &beta;-galactosidase activity
 
 @body
 
-![A reaction diagram links beta-galactosidase cleavage of X-gal with formation of a blue indigo-like product](assets/lect24b-prok_gene_expression/image_018.jpg)
+![A reaction overview shows beta-galactosidase activity leading to an insoluble blue product](assets/lect24b-prok_gene_expression/regul24-xgal-reaction.drawn.svg)
+
+
+Beta-galactosidase cleaves X-Gal; the reaction ultimately produces an insoluble blue compound.
 
 === layout: one-panel
 
 
 @body
 
-![A petri dish image shows scattered blue and pale colonies across a bacterial growth plate](assets/lect24b-prok_gene_expression/image_019.png)
+![Photograph of a plate with blue and white bacterial colonies](assets/lect24b-prok_gene_expression/regul24-ecoli-colonies.jpg)
+
+@citation
+
+Stefan Walkowski (Navaho), Blue-white test (CC BY-SA 4.0). Wikimedia Commons.
 
 === layout: multiple-choice
 
@@ -536,20 +607,29 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 @body
 
-![Tryptophan biosynthesis and operon regulation](assets/lect24b-prok_gene_expression/trp-enzyme-feedback-summary.svg)
+![Tryptophan activates the trp repressor, which binds the operator and blocks transcription](assets/lect24b-prok_gene_expression/regul24-trp-corepressor.drawn.svg)
+
+
+Tryptophan changes repressor shape and operator binding.
 
 === layout: one-panel
 
 @body
 
-![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/trp-operon-active-summary.svg)
+![Tryptophan operon active when tryptophan is absent](assets/lect24b-prok_gene_expression/regul24-trp-active.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 
 === layout: one-panel
 
 @body
 
-![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/trp-operon-repressed-repeat.svg)
+![Tryptophan present and the trp operon repressed](assets/lect24b-prok_gene_expression/regul24-trp-repressed.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: section
 
@@ -559,26 +639,38 @@ Each of a group of bacterial cells has a mutation in its lac operon.
 
 @body
 
-![Lactose absent; active repressor blocks transcription](assets/lect24b-prok_gene_expression/lac-operon-repressed-summary.svg)
+![Lactose absent; active repressor blocks transcription](assets/lect24b-prok_gene_expression/regul24-lac-off.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
 @body
 
-![Lactose present; lac operon transcription proceeds](assets/lect24b-prok_gene_expression/lac-induction-summary.svg)
+![Lactose present; lac operon transcription proceeds](assets/lect24b-prok_gene_expression/regul24-lac-on.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: one-panel
 
 @body
 
-![CAP and cyclic AMP increase lac operon transcription](assets/lect24b-prok_gene_expression/lac-activation-positive.svg)
+![CAP and cyclic AMP increase lac operon transcription](assets/lect24b-prok_gene_expression/regul24-lac-cap-strong.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 
 === layout: one-panel
 
 @body
 
-![Lactose present and glucose present](assets/lect24b-prok_gene_expression/lac-operon-low-activation-repeat.svg)
+![Lactose present and glucose present](assets/lect24b-prok_gene_expression/regul24-lac-basal.drawn.svg)
+
+
+Arrows show transcription direction; bars show relative output.
 
 === layout: section
 

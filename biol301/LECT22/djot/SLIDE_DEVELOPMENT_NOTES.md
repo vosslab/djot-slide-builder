@@ -3,10 +3,67 @@
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
-(2018), CC BY-NC-SA 4.0. OpenStax supports the concepts named below; it does not license the
-retained Pearson figures.
+(2018), CC BY-NC-SA 4.0. OpenStax supports the concepts named below; its license does not extend to other artwork.
+
+## Active artwork credits by source slide
+
+Slide numbers follow the current Djot files. Entries group artwork that shares one source. Original course diagrams are credited as course artwork; a named creator is given only where the source record names one. OpenStax readings are conceptual support unless a figure is explicitly identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
+
+| Deck / source slide | Active artwork, source, and license | Changes and shared use |
+| --- | --- | --- |
+| 22B 4, 9 | PDB 1FKA, Schluenzen et al. (2000), and PDB 1FFK, Ban et al. (2000); [RCSB 1FKA](https://www.rcsb.org/structure/1FKA), [RCSB 1FFK](https://www.rcsb.org/structure/1FFK). Deposited coordinate data are CC0 1.0. The local Goodsell Oxillustrate renders use Goodsell's illustration software under CC BY 4.0. | The slides show course renders, not published figure artwork. The notes distinguish the CC0 coordinate data from the CC BY 4.0 rendering software/artwork. |
+| 22B 6 | Original BIOL 301 coordinate projections of the 70S structure PDB 4V42, Yusupov et al. (2001), [RCSB](https://www.rcsb.org/structure/4V42); coordinates CC0 1.0. | Simulated X-ray-coordinate views are labeled as such, not electron micrographs. The 1960 historical claim is cited to Huxley and Zubay; Moore (2007) provides historical context. |
+| 22B 7 | Existing BIOL 301 schematic of approximate 50S and 30S plaster-model shapes; historical context: Moore (2007), [review](https://doi.org/10.1128/ecosalplus.2.5.1). | The mid-1970s date replaces the unsupported 1972 date. The schematic is not a photograph or a measured atomic structure. |
+| 22B 8 | Original BIOL 301 conceptual 30S outline; published pair-distance values from Engelman, Moore, and Schoenborn (1975), with later location-mapping context from Langer, Engelman, and Moore (1978). | Generic diagram markers do not identify the proteins in the cited measurements. Published center-to-center values are kept separate from the not-to-scale schematic. |
+| 22B 11 | Original BIOL 301 crystal-lattice schematic. | Unit-cell perspective and spacing are illustrative, not measured. |
+| 22B 12-13 | Salt photo: Stanislav.nevyhosteny, [Commons record](https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystals.jpg), CC BY-SA 4.0. Sugar-cube photo: Dietmar Rabich, [Commons record](https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3586.jpg), CC BY-SA 4.0. Rock-sugar photo: Fran&#231;ois Nguyen, [Commons record](https://commons.wikimedia.org/wiki/File:Single_crystal_rock_sugar.jpg), CC BY 2.0. | The salt lattice and sucrose structure are course diagrams. The sucrose drawing is the maintained Ferrum-rendered BIOL 301 asset; no external artwork creator or license is recorded. |
+| 22B 14-18 | Original BIOL 301 schematic progression from a molecular unit to oligomer-like assemblies and crystal repeats. | Generic protein-shaped units are conceptual, not a named protein or measured structural data. Internal interfaces and crystal contacts are distinct; crystal packing alone does not establish biological oligomerization. |
+| 22B 19 | Protein crystals: CSIRO, 2003, [Commons record](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1427_Protein_Crystals.jpg), CC BY 3.0. DNase I crystals: Alex McPherson / NIH, [Commons record](https://commons.wikimedia.org/wiki/File:DNase1.jpg), public domain. | Course slide use; crop or other image changes are not documented. |
+| 22B 21-32 | Hanging-drop, PEG, and crystallization diagrams are original BIOL 301 art by Neil Voss. Evidence: McPherson and Gavira (2014), [IUCr article](https://journals.iucr.org/f/issues/2014/01/00/en5545/); Muschol and Rosenberger (1997), [Biophysical Journal](https://doi.org/10.1016/S0006-3495(97)78785-2). No third-party figure is copied. | Newly drawn course diagrams; no external image license applies. The MiraLAX bottle is unbranded illustrative course art, not a product image or endorsement. |
+| 22B 34 | Original BIOL 301 conceptual illustration. | Replaces a portrait with unverified reuse terms; original creator is not recorded. |
+| 22B 35-40 | Great Salt Lake: NASA ISS040-E-043230 (2014), via [USGS](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain. Dead Sea four-image group: UN-derived map (public domain), Eric Gaba / NordNordWest relief map (CC BY-SA 3.0), Juandev shore image (CC BY-SA 3.0), Jan Helebrant shore-crystal image (CC0 1.0); [individual source records](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), [relief](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), [shore](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), [crystals](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_(52794304148).jpg). Yellowstone spring: Supercarwaar, [Commons](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0. Yellowstone aerial: Jim Peaco / NPS, [Commons](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain. Vent: W. R. Normark and Dudley Foster / USGS, [Commons](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain. Chernobyl: Jesse Allen / NASA Earth Observatory, [Commons](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain. D. radiodurans culture micrograph: Michael Daly laboratory / USU / DOE, [Commons](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain. | 22B 36-40 reuse the documented 08B field assets: the Great Salt Lake image was resized; the Dead Sea and Yellowstone, vent, and radiation-context files were reused unchanged. The 08B source records give the individual creators, licenses, and source URLs. Vent is habitat context, not a Thermus image; Chernobyl is satellite context, not the source of the micrograph. |
+| 22B 42-52 | Original BIOL 301 diagrams on 42-45, 47, 50-52. Slide 46 diffraction photo: Del45, [Commons record](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png), public-domain dedication. Slide 49 density image: Bassophile, [Commons record](https://commons.wikimedia.org/wiki/File:Example_of_electron_density_map.png), CC BY 2.5 (also offered under CC BY-SA 3.0 and GFDL 1.2+). | Original diagrams replace legacy course art. Slides 46 and 49 use their sourced images unchanged. Slide 49 retains its 1-sigma contour, 2.7 A resolution, and residue context. Slides 50-51 are conceptual comparisons, not measured data. |
+| 22B 53 | John Kendrew with myoglobin model: MRC Laboratory of Molecular Biology, photographer and capture date not stated; [Commons record](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5. | Used as the source photograph; no image edit recorded. Commons upload date is not the capture date. |
+| 22B 54-55 | Goodsell / RCSB PDB 101, [myoglobin](https://pdb101.rcsb.org/motm/001), coordinates [PDB 1MBN](https://www.rcsb.org/structure/1MBN) and [PDB 1PMB](https://www.rcsb.org/structure/1PMB); [hemoglobin](https://pdb101.rcsb.org/motm/41), coordinates [PDB 2DHB](https://www.rcsb.org/structure/2DHB). Goodsell illustrations CC BY 4.0. | Myoglobin JPEG converted to WebP without crop. Hemoglobin GIF first frame converted to WebP; source GIF retained. The Goodsell artwork is CC BY 4.0; PDB coordinates are CC0 1.0. These are later coordinate-based models, not Kendrew's original physical model. |
+| 22B 56-60 | Original course diagrams based on Kendrew et al. (1960), [DOI](https://doi.org/10.1038/185422a0); slide 56 also follows the [1968 Richards box public-domain photo record](https://commons.wikimedia.org/wiki/File:Original_Richards_box_photo.jpg). | Independently drawn diagrams, not reproductions of the historical data plates. The Richards box photo download returned HTTP 429; no photo is placed. |
+| 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81454-3), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
+| 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 A model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
+| 22B 78-82, 86, 88, 91, 93 | Original BIOL 301 schematics; slides 78-82 preserve the five-part course learning sequence. Slide 90 is an editable table, not artwork. | Course diagrams are schematic and not-to-scale where the notes say so. No external figure is copied. |
+| 22C image placements 5, 7-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 48-52, 54, 58-59 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is background text only. | No OpenStax figure is used; no external image license applies to these diagrams. Repeated source art remains grouped by placement in the Djot map. |
+| 22C 38; shared with 20C 9 | Xu Yi, Eric J. Vajaria, Yong Chen, Daniel J. Dickinson, and David W. Taylor (2019), Fig. 3A, [article](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0. | Cropped panel A from the published composite to remove panel B and its plot; yellow cluster circles and 200 nm bar retained. Both course placements share the same crop. It is a micrograph; individual mRNA strands are not resolved. |
+| 22D 7, 9, 15-17, 22-29, 34-36 | Original BIOL 301 sequence, cell, chair-analogy, and gene-expression diagrams. | Course-authored artwork; no third-party image license applies. The observed sequences do not measure protein function. |
+| 22D 8 | OpenStax, Biology 2e, ch. 14, artwork by Rao, Tag, Ryan, and Fletcher, [chapter](https://openstax.org/books/biology-2e/pages/14-5-dna-mutations), CC BY-NC-SA 4.0 (NC applies); plus David Goodsell rendering from RCSB PDB 2HHB, [PDB](https://www.rcsb.org/structure/2HHB) and [PDB 101 hemoglobin](https://pdb101.rcsb.org/motm/41); Goodsell artwork CC BY 4.0 and PDB coordinate data CC0 1.0. | The OpenStax figure is reused unchanged. The Goodsell PDB render is existing course artwork; any render/export changes are not recorded. PDB coordinates and OpenStax figure artwork are separate sources. |
+| 22D 10 | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
+| 22E 8, 11 | Slide 8 chart: Neil Voss. Slide 11 chart: original course illustration, artist not recorded. Values from CDC NCHS NVSR 72(13), Table B, [source](https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-13.pdf); rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Original charts keep counts separate from age-adjusted rates; exact values, units, and years are retained. |
+| 22E 12 | Original BIOL 301 course diagram summarizing the six hallmarks described by Hanahan and Weinberg (2000), [article](https://pubmed.ncbi.nlm.nih.gov/10647931/). The article is the framework source, not the artwork. | Plain-language capability cards; original course artwork, not a reused figure. |
+| 22E 16 | Douglas Hanahan, Cell (2026), Fig. 1, [article](https://doi.org/10.1016/j.cell.2025.12.049), CC BY 4.0. | Source figure and labels retained unchanged. This license has no NC term. |
+| 22E 18 | Mikael Haggstrom, [histology image record](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), CC0 1.0. | Original 737 x 565 image used unchanged; creator and license are visible on slide. |
+| 22E 19, 21-22, 25-26, 33, 35, 39-40, 45 | Original BIOL 301 course diagrams. Source concepts are checked against OpenStax Biology 2e sections 10.4, 14.5, and 16.7 (CC BY-NC-SA 4.0, NC applies to source text) and Hanahan (2026) where noted; these are not copied figures. | Course artwork is original; OpenStax and Hanahan are concept sources, not image creators. Slides 39-40 and 45 are separate active figures, not Pearson art. |
+| 22E 46 | Telomere FISH photo by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). | Photo used unaltered for noncommercial teaching. Adjacent telomerase mechanism is original course art by Neil Voss, concept checked against OpenStax section 14.5 (CC BY-NC-SA 4.0, NC applies to source text). |
+
+Current source-slide gaps: slide 34 has no named artist; slides 12-13 and 19 lack documented photo edit history; and slides 4 and 9 lack a full render/edit history. Replacements on 22B slides 6-8 and 11-18 now distinguish historical evidence, PDB coordinates, and course schematics. No retained Pearson attribution is supported by the current source record.
 
 ## [lect22b-translation_3-ribosomes.djot](lect22b-translation_3-ribosomes.djot)
+
+Slides 6-8 replace unattributed archival images. Slide 6 summarizes the 1960 negative-stain
+observation from Huxley and Zubay; the new artwork is a separate computation from the later 5.5 A
+PDB 4V42 X-ray coordinates. Slide 7 follows Moore's history of James Lake's mid-1970s coarse
+models; the course schematic represents approximate subunit shapes. Slide 8 cites the published
+30S pairwise distance examples. Its generic diagram is conceptual and does not encode named
+proteins or their measured positions.
+
+Slides 11-13 use original course lattice diagrams alongside credited salt and sugar photographs.
+The crystal unit-cell perspective is illustrative. The sucrose structure is a course drawing, not
+a third-party figure; the Commons photos retain their named creators and license links on slide.
+
+Slides 14-18 are original course schematics. They show countable generic units, then repeat those
+units across crystal cells. Their geometry is conceptual, not protein structure data. The distinct
+interface and crystal-contact marks do not establish natural oligomerization.
+
+For slides 4 and 9, and later coordinate-based PDB placements, the RCSB deposited coordinates are
+CC0 1.0 and the Goodsell Oxillustrate rendering software/artwork is CC BY 4.0. These are separate
+sources: cite the structure entry and preserve the rendering credit when documenting or reusing the
+render. Slides 66-69 and 77, 83-84 use the entries and render details recorded in the artwork table.
 
 Section 15.5, "Ribosomes and Protein Synthesis," supports the small subunit's mRNA-binding role,
 the large subunit's peptide-bond role, and the cited 30S/50S and 40S/60S examples. It supports
@@ -17,17 +74,13 @@ minute revision. Adjacent feedback resolves the match; it does not preview the s
 22C. No BPQ material was used. The standalone transfer item is 22B, "Route a secreted protein," in
 the linked Unit 3 practice.
 
-Recovery locators: the small-subunit outline and assembly use original Spring 2024 PDF pages
-70-73; the large-subunit model uses page 76; the coupled transcription-translation figure uses
-page 84. The reconstructed figures retain diagram labels and visible Pearson credit where it
-appears in the source; the page 84 crop excludes its obsolete figure number. The 1972 model and
-2009 speaker portraits remain in their source order. Source credit is not a blanket reuse
-license.
+The active five-scene small-subunit diagrams on 22B slides 78-82 are new course schematics.
+Original Spring 2024 PDF pages 71-75 are source context, not reused figure artwork. Source credit
+does not establish reuse rights for inherited images.
 
-Slide 42's electromagnetic spectrum diagram is retained from Spring 2024 PDF page 40. Its
-original SVG has black text that disappears against the black background in the exported slide,
-so the deck uses a white-backed PNG rasterized from that SVG; the original SVG remains intact.
-This legacy source provenance does not establish blanket reuse rights.
+The active electromagnetic spectrum art on 22B slide 42 is a refreshed original course schematic;
+it replaces the legacy figure. Slides 42-52 use the active sources and changes recorded in the
+artwork table above. Slides 50-51 are conceptual, not measured data.
 
 Slides 78-82 replace the five broken small-subunit assembly figures with a new five-scene
 schematic progression. Scenes 1-5 use `fold-1.drawn.svg` through `fold-5.drawn.svg`, based on
@@ -63,14 +116,13 @@ Other costs and organismal variation are excluded. BPQ material appears only in 
 22C transfer task, not as the stop-codon prompt: `~/nsh/PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`.
 The practice task credits Neil R. Voss, *Biology Problems* (CC BY 4.0).
 
-Recovered figure locators in the original Spring 2024 PDF are pages 4-6, 18, 23, 25, 27, 29,
-34, 36, 42-43, 45, 53, and 54. In particular, the failed-release prompt uses the stop-state
-figure on page 42 (Figure 17.20-1); page 43 shows release/hydrolysis and page 45 the later
-subunit-disassembly state (Figure 17.20-3). Recovered artwork retains source labels and visible
-Pearson credit. The page 42-43 figures do not state publisher or year; Pearson attribution is
-inferred from page 45 in the same figure series, so no year is assigned. The energy equation's
-linked sources support energy-equivalent accounting and the bacterial RF3 cycle, not a universal
-cost for every organism.
+The old Spring 2024 PDF pages 4-6, 18, 23, 25, 27, 29, 34, 36, 42-43, 45, 53, and 54 are
+source context; the current 22C map uses original course diagrams. The failed-release prompt is
+sequenced from the stop-state on page 42, followed by release/hydrolysis on page 43 and later
+subunit disassembly on page 45. Those source images are not placed in the current map. Pages 42-43
+do not state publisher or year, so no attribution or reuse license is assigned here. The energy
+equation's linked sources support energy-equivalent accounting and the bacterial RF3 cycle, not a
+universal cost for every organism.
 
 ## [lect22d-translation_5-mutations.djot](lect22d-translation_5-mutations.djot)
 
@@ -85,12 +137,10 @@ function. The in-deck retrieval question adapts the translation-accuracy BPQ at
 its visible credit is "Adapted from Neil R. Voss, Biology Problems (CC BY 4.0)." The standalone
 22D coding-sequence task is in the linked practice.
 
-The sickle-cell sequence figure was recovered from original Spring 2024 PDF page 5; the silent,
-missense, and nonsense sequence diagrams were checked against pages 12-14; insertion and deletion
-outcomes against pages 21-23. The recovered page 5 figure keeps the wild-type and sickle-cell
-sequences and visible credit, "Copyright 2008 Pearson Education, Inc., publishing as Pearson
-Benjamin Cummings." Other retained sequence images stay in source order. Pearson credit does not
-establish open reuse rights.
+Legacy sequence examples were checked against Spring 2024 PDF pages 5, 12-14, and 21-23.
+Current 22D sequence and mutation diagrams are original course art. No legacy Pearson figure is
+placed in the current 22D map; current external figures and licenses are listed in the active
+artwork table above.
 
 Five new original course drawings replace the toy-model images in slides 22-26. Their sequence
 panels key the chair, broken leg, stool, and fanciful rubber duck analogy to the observed reference
@@ -104,11 +154,11 @@ or to any other source material.
 
 OpenStax sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," give
 cell-cycle and gene-regulation context. They do not establish that one mutation, pathway, or
-fixed mutation count defines every cancer. In the live route, LIVE 60 compares cell counts;
-LIVE 61-63 group the six classical hallmarks in pairs; LIVE 64-65 introduce the broader
-nine-capability framework. LIVE 76-77 return to evidence: cell B keeps dividing after a stop
-signal, and later cells retain damage. Students identify the failed response and cite both
-observations; the example names no mutation or individual outcome. The standalone transfer is
+fixed mutation count defines every cancer. Slides 8-10 compare leading causes of death across
+2019-2021; slides 12-15 group the six classical hallmarks in pairs, and slides 16-17 introduce
+the broader nine-capability framework. Slides 43-44 return to evidence: cell B keeps dividing
+after a stop signal, and later cells retain damage. Students identify the failed response and
+cite both observations; the example names no mutation or individual outcome. The standalone transfer is
 22E, "Track a checkpoint response," in the linked practice. No BPQ material was used.
 
 The opening cancer slide distinguishes SEER's 39.2% lifetime diagnosis estimate (2021-2023) from
@@ -143,18 +193,11 @@ attributed to OpenStax.
 
 Slides 29, 31-32, and 45 separate cancer-contributing gene classes from a complete cause, distinguish
 protein amount from per-molecule activity, and preserve the different outcomes of relocation,
-amplification, and control-region versus coding-region mutations. Slide 45 labels the 2026 framework
-source separately from the historical figure source (Spring 2024 course PDF, p. 39; Pearson credit)
-and asks how telomere maintenance can support replicative immortality; speaker notes give the answer
-without implying telomerase alone causes cancer.
-
-Four label-rich figures were reconstructed from original Spring 2024 PDF pages 29, 31, 36, and
-39. The crops retain embedded diagrams, labels, leaders, and visible credit, "Copyright (c) 2006
-Pearson Education, Inc., publishing as Pearson Benjamin Cummings." The page 29 crop omits the
-old visible figure identifier; the mapped source figure identifiers are 18-20 (page 29), the
-mutation-effects panel (page 39), and Figure 24-1 (page 21). Other original figure credits remain
-with their assets. Pearson artwork remains subject to its own rights; OpenStax licensing does
-not cover it.
+amplification, and control-region versus coding-region mutations. Slide 45 asks how telomere
+maintenance can support replicative immortality; speaker notes answer without implying telomerase
+alone causes cancer. The active diagrams are original course art. Legacy Pearson figures from the
+Spring 2024 source are not placed in the current 22E map. OpenStax licenses source text, not these
+original diagrams.
 
 The 2019-2020 leading-cause chart on slide 11 is an age-adjusted rate figure from CDC NCHS Data
 Brief 427, Figure 4. The caption pairs it with the U.S. cancer death counts (599,601 in 2019 and

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="542" viewBox="59 89 1162 542"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#243244}.small{font-size:23px}.label{font-size:27px;font-weight:700}.outcome{font-size:30px;font-weight:700}.muted{fill:#556476}</style>
+<rect x="70" y="100" width="1140" height="520" rx="30" fill="#f8fafc" stroke="#d2dce4" stroke-width="2"/>
+<text class="label" x="245" y="178" text-anchor="middle">DNA tracer: 32P</text><text class="label" x="1030" y="178" text-anchor="middle">Protein tracer: 35S</text>
+<rect x="145" y="340" width="210" height="130" rx="46" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M193 387c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(275 282) scale(0.5)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
+<path d="M275 325v76m-12-10l12 18 12-18" fill="none" stroke="#378363" stroke-width="6"/>
+<circle cx="275" cy="384" r="29" fill="#378363"/><text x="275" y="391" text-anchor="middle" font-size="20" font-weight="700" fill="#fff"><tspan baseline-shift="super" font-size="70%">32</tspan>P</text>
+<text class="small" x="250" y="535" text-anchor="middle">DNA label with cell</text>
+<rect x="815" y="340" width="210" height="130" rx="46" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M863 387c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(920 282) scale(0.5)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
+<circle cx="920" cy="203" r="28" fill="#e2aa28"/><text x="920" y="210" text-anchor="middle" font-size="19" font-weight="700" fill="#fff"><tspan baseline-shift="super" font-size="70%">35</tspan>S</text>
+<path d="M920 231v30" stroke="#e2aa28" stroke-width="5" stroke-dasharray="8 8"/>
+<text class="small" x="920" y="535" text-anchor="middle">Protein label stays with phage coat</text>
+</svg>

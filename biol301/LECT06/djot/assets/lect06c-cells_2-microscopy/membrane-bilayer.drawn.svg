@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic plasma membrane bilayer</title>
+  <desc id="desc">An original cross-section schematic labels phospholipid heads and tails, an integral protein, a peripheral protein, and carbohydrate side chains. It is not a TEM.</desc>
+  <defs><style>.label{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:28px;font-weight:700;fill:#173044}.small{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:21px;fill:#405a69}.leader{fill:none;stroke:#173044;stroke-width:4;stroke-linecap:round}.head{fill:#65c1c9;stroke:#167784;stroke-width:3}.tail{stroke:#e3a73c;stroke-width:8;stroke-linecap:round}.protein{fill:#6f75b7;stroke:#3f477f;stroke-width:6}.carb{fill:#66b65c;stroke:#2f7538;stroke-width:3}</style></defs>
+  
+  <rect x="0" y="0" width="1200" height="700" fill="#ffffff"/>
+  <g id="outside"><rect x="55" y="122" width="1090" height="100" rx="22" fill="#e7f6fc"/><text x="85" y="180" class="label">Outside of cell</text></g>
+  <g id="bilayer" transform="translate(0,0)">
+    <rect x="55" y="222" width="1090" height="250" fill="#fff6df"/>
+    <g id="upper-phospholipids">
+      <circle cx="135" cy="248" r="22" class="head"/><circle cx="220" cy="248" r="22" class="head"/><circle cx="305" cy="248" r="22" class="head"/><circle cx="390" cy="248" r="22" class="head"/><circle cx="475" cy="248" r="22" class="head"/><circle cx="560" cy="248" r="22" class="head"/><circle cx="645" cy="248" r="22" class="head"/><circle cx="730" cy="248" r="22" class="head"/><circle cx="815" cy="248" r="22" class="head"/><circle cx="900" cy="248" r="22" class="head"/><circle cx="985" cy="248" r="22" class="head"/><circle cx="1070" cy="248" r="22" class="head"/>
+      <path d="M127 270v68m17-68v68M212 270v68m17-68v68M297 270v68m17-68v68M382 270v68m17-68v68M467 270v68m17-68v68M552 270v68m17-68v68M637 270v68m17-68v68M722 270v68m17-68v68M807 270v68m17-68v68M892 270v68m17-68v68M977 270v68m17-68v68M1062 270v68m17-68v68" class="tail"/>
+    </g>
+    <g id="lower-phospholipids">
+      <circle cx="135" cy="446" r="22" class="head"/><circle cx="220" cy="446" r="22" class="head"/><circle cx="305" cy="446" r="22" class="head"/><circle cx="390" cy="446" r="22" class="head"/><circle cx="475" cy="446" r="22" class="head"/><circle cx="560" cy="446" r="22" class="head"/><circle cx="645" cy="446" r="22" class="head"/><circle cx="730" cy="446" r="22" class="head"/><circle cx="815" cy="446" r="22" class="head"/><circle cx="900" cy="446" r="22" class="head"/><circle cx="985" cy="446" r="22" class="head"/><circle cx="1070" cy="446" r="22" class="head"/>
+      <path d="M127 424v-68m17 68v-68M212 424v-68m17 68v-68M297 424v-68m17 68v-68M382 424v-68m17 68v-68M467 424v-68m17 68v-68M552 424v-68m17 68v-68M637 424v-68m17 68v-68M722 424v-68m17 68v-68M807 424v-68m17 68v-68M892 424v-68m17 68v-68M977 424v-68m17 68v-68M1062 424v-68m17 68v-68" class="tail"/>
+    </g>
+    <rect id="integral-protein" x="520" y="228" width="105" height="238" rx="45" class="protein"/><path d="M561 260h23v170h-23z" fill="#c9d8ed"/>
+    <ellipse id="peripheral-protein" cx="840" cy="420" rx="60" ry="25" class="protein"/>
+    <g id="carbohydrate-chain"><path d="M940 226v-50l28-25 28 25 28-25" fill="none" stroke="#2f7538" stroke-width="7" stroke-linejoin="round"/><circle cx="940" cy="226" r="10" class="carb"/><circle cx="940" cy="176" r="10" class="carb"/><circle cx="968" cy="151" r="10" class="carb"/><circle cx="996" cy="176" r="10" class="carb"/><circle cx="1024" cy="151" r="10" class="carb"/></g>
+  </g>
+  <g id="inside"><rect x="55" y="472" width="1090" height="72" rx="22" fill="#f2eefb"/><text x="85" y="518" class="label">Inside of cell (cytosol)</text></g>
+  <g id="annotations"><path d="M307 248L307 150H490" class="leader"/><text x="505" y="159" class="label">Hydrophilic heads</text><path d="M432 345H285" class="leader"/><text x="72" y="353" class="label">Hydrophobic tails</text><path d="M570 360L700 540" class="leader"/><text x="625" y="578" class="label">Integral protein</text><path d="M840 420L900 540" class="leader"/><text x="848" y="618" class="label">Peripheral protein</text><path d="M996 150L1050 110" class="leader"/><text x="780" y="110" class="label">Carbohydrate side chain</text></g>
+</svg>

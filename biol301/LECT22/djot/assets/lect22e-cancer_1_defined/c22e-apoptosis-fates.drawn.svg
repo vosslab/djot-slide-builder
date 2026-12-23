@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="600" viewBox="0 0 1080 600" role="img" aria-labelledby="title desc">
+  <title id="title">Two possible fates of a damaged cell</title>
+  <desc id="desc">A schematic compares a damaged cell that undergoes apoptosis and is cleared with a damaged cell that survives and produces descendants.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#35566F"/></marker></defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#17324A">
+    <text x="540" y="45" text-anchor="middle" font-size="29" font-weight="700">Damaged-cell fates · schematic</text>
+    <rect x="390" y="76" width="300" height="62" rx="18" fill="#FFF2D8" stroke="#294A62" stroke-width="3"/>
+    <circle cx="460" cy="107" r="19" fill="#B85359"/><text x="500" y="115" font-size="22" font-weight="600">DNA damage</text>
+    <path d="M480 140C390 176 284 190 260 245" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M600 140C690 176 796 190 820 245" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="260" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="#176B65">apoptosis proceeds</text>
+    <text x="820" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="#A34B54">apoptosis avoided</text>
+    <circle cx="260" cy="285" r="47" fill="#F7D9D2" stroke="#294A62" stroke-width="3"/>
+    <path d="M232 279c-7-13 4-25 17-20l8 8 10-7c12-8 23 3 19 15l-9 13 2 12-15 5-10-7-13 2-10-9Z" fill="#B85359" stroke="#7F3940" stroke-width="2"/>
+    <circle cx="244" cy="284" r="4" fill="#F7D9D2"/><circle cx="270" cy="296" r="4" fill="#F7D9D2"/>
+    <path d="M192 276l-18-12m24 49-16 13m73-80 5-18m31 61 19 4" stroke="#B85359" stroke-width="5" stroke-linecap="round"/>
+    <path d="M320 285H425" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <circle cx="475" cy="285" r="32" fill="#D9E9E6" stroke="#294A62" stroke-width="3"/>
+    <path d="M459 285h32m-16-16v32" stroke="#176B65" stroke-width="4"/>
+    <text x="260" y="364" text-anchor="middle" font-size="20" font-weight="600">cell dismantled</text>
+    <text x="475" y="337" text-anchor="middle" font-size="18">cleared</text>
+    <circle cx="820" cy="285" r="47" fill="#F7D9D2" stroke="#294A62" stroke-width="3"/>
+    <ellipse cx="820" cy="285" rx="18" ry="25" fill="#B85359"/>
+    <path d="M870 285H925" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
+    <circle cx="970" cy="263" r="29" fill="#F7D9D2" stroke="#294A62" stroke-width="3"/><ellipse cx="970" cy="263" rx="11" ry="16" fill="#B85359"/>
+    <circle cx="970" cy="319" r="29" fill="#F7D9D2" stroke="#294A62" stroke-width="3"/><ellipse cx="970" cy="319" rx="11" ry="16" fill="#B85359"/>
+    <text x="820" y="364" text-anchor="middle" font-size="20" font-weight="600">survives and divides</text>
+    <rect x="100" y="422" width="880" height="106" rx="16" fill="#EDF3F5" stroke="#B6C7D0" stroke-width="2"/>
+    <text x="540" y="462" text-anchor="middle" font-size="22" font-weight="700">Cell number can rise when fewer cells die</text>
+    <text x="540" y="495" text-anchor="middle" font-size="19">even if the division rate stays the same.</text>
+  </g>
+</svg>

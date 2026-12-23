@@ -8,14 +8,14 @@ The deck's cover crosswalk lists OpenStax *Biology 2e* sections 14.3-14.5 and 15
 
 "Infer the Block from Rescue" gives 2 minutes for an individual response and 2 minutes for partner comparison or solo revision, followed immediately by feedback. It adapts the ordered-pathway rescue pattern in `problems/molecular_biology-problems/beadle_tatum-metabolic_pathway.py` from the Biology Problems project. The slide credits Neil R. Voss, Biology Problems (CC BY 4.0). The matching practice transfer is [19B - Trace a pigment pathway block](../../practice/UNIT_3_STUDENT.md#19b---trace-a-pigment-pathway-block); its teaching key is [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#19b---trace-a-pigment-pathway-block).
 
-Recovered components from the Spring 2024 source PDF
-(`../../old/Current-Unit_3-Spring_2024/lect19b-genes.pdf`) restore artwork and positioned labels at
-source pages 4, 7-16, 30, 36, and 43-44. Each component stays in its original sequence; the source
-page 30 had no visible credit, so none was added. The bacterial transcription, bacterial
-transcription/translation, and eukaryotic transcription figures come from source pages 40-42 and
-retain their visible 2008 Pearson credit. The PDF does not establish a reuse license for the
-archival or Pearson artwork; classroom use and local handling follow
-[CLASSROOM_SLIDE_FAIR_USE.md](../../../docs/CLASSROOM_SLIDE_FAIR_USE.md).
+The active figures on source slides 6-22, 29, 32-33, 35-36, 38, 41-42, 45-49, and 51 are
+original course diagrams replacing the recovered raster figures. They cover the flower cross,
+pathway overview and rescue sequence, gene organization, central-dogma examples, and prokaryotic
+and eukaryotic expression. They are not OpenStax or Pearson figures; no external figure is copied
+or embedded, and no third-party license is claimed. Retained archival image files are not active
+placements. The old Pearson credits were removed only where the corresponding figures were
+replaced. The rescue table, teaching sequence, OpenStax reading citation, and Biology Problems
+attribution remain as described above.
 
 ## [lect19c-rna_transcription.djot](lect19c-rna_transcription.djot)
 
@@ -25,12 +25,36 @@ OpenStax *Biology 2e* sections 15.2, "Prokaryotic Transcription," and 15.3, "Euk
 
 Slide 27 keeps the three stages of transcription and adds a brief diagram prediction before the following orientation figure: students sketch the start point and transcription arrow, then compare with the diagram. The expected reasoning is that the promoter is upstream, the lower template strand is read 3' to 5' toward the right, and RNA is synthesized 5' to 3' in that direction.
 
-Single-figure components were recovered from the Spring 2024 source PDF
-(`../../old/Current-Unit_3-Spring_2024/lect19c-rna_transcription.pdf`), pages 25-27, 31, 44, and 47,
-corresponding to Campbell figures 17.7-2, 17.7-3, 17.7-4, the 17.7a build, 17.8, and a later 17.7a
-build. Each visible figure retains its Pearson credit. The recovered figures are legacy course
-artwork, not OpenStax figures; the source PDF supplies no reuse license. Other original raster
-figures remain in their source positions. Keep classroom copies local under the course's
-[fair-use guidance](../../../docs/CLASSROOM_SLIDE_FAIR_USE.md).
+The active figures on source slides 4-22, 28-33, 35-48, 51, and 53-55 are original BIOL 301
+concept diagrams, not copied or adapted OpenStax or Pearson figures. The local recipes in
+`~/nsh/svg-creative-tools/illustrations/biol301/` generate the promoter-map, transcription
+initiation and stage, RNA-product, and RNA-release diagrams used in this deck. OpenStax
+*Biology 2e* sections 15.2 and 15.3 support the scientific concepts. The on-slide OpenStax
+citations identify the reading and its CC BY-NC-SA 4.0 terms; that license, including its
+noncommercial condition, applies to OpenStax material and does not license the separately made
+course diagrams.
 
-The source PDF page 24 (figure 17.7-1) has the promoter, transcription unit, polymerase, start point, and strand-direction labels but only the initial DNA state. The imported slide 28 image retained the DNA and polymerase artwork while omitting those labels. To repair it, `figure_promoter.svg` uses the matching top state and labels from the existing `figure_initiation.svg` component recovered from page 25 (figure 17.7-2); it is a viewBox crop of that component, not a new extraction from page 24 or a new figure. A white mask removes the page-25 initiation marker and transition arrow below the crop; visible credit remains on slide 28. The crop was checked against page 24 for matching label and strand orientation. The viewBoxes for `figure_initiation.svg` and `figure_elongation.svg` were tightened to their complete artwork to reduce empty margins; the termination component already uses its available height, so its viewBox is unchanged.
+The rendered structures on slides 23, 47, and 55 use RCSB PDB entries
+[7MKO](https://www.rcsb.org/structure/7MKO), [6CA0](https://www.rcsb.org/structure/6CA0), and
+[5FLM](https://www.rcsb.org/structure/5FLM). Deposited coordinates are CC0 1.0 under the
+[wwPDB usage policy](https://www.rcsb.org/pages/usage-policy). Goodsell Oxillustrate rendered
+them; the renderer is licensed CC BY 4.0
+([project](https://github.com/vosslab/goodsell-oxillustrate-rs)). These are rendered views of
+coordinate data, not textbook figures. Visible slide credits identify the PDB entries and
+Goodsell Oxillustrate.
+
+Slides 57-60 have separate figure sources. On slide 57, the death-cap photograph is Eli
+Madmartigan's [Wikimedia Commons image](https://commons.wikimedia.org/wiki/File:Amanita_phalloides_95057837.jpg),
+CC0 1.0, resized and re-encoded with location metadata removed. The alpha-amanitin chemical
+structure was generated from [PubChem CID 9543442](https://pubchem.ncbi.nlm.nih.gov/compound/9543442);
+PubChem's published reuse guidance permits its compound-structure images. Slides 58 and 59 use
+locally rendered views of PDB [1K83](https://www.rcsb.org/structure/1K83), the yeast Pol II-
+alpha-amanitin complex. Slide 60 uses a locally rendered view of bacterial RNAP-rifampicin PDB
+[1I6V](https://www.rcsb.org/structure/1I6V), and its rifampicin chemical structure was generated
+from [PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/compound/135398735). Both deposited
+coordinate sets are CC0 1.0 under the wwPDB policy; PubChem's guidance permits reuse of its
+compound-structure images. The PDB and PubChem records are the data sources for these local
+figures, not credits to an outside renderer. The PDB article references remain on slides 58-59.
+These are simplified structure views and do not show detailed binding chemistry. The OpenStax
+CC BY-NC-SA 4.0 notice identifies the cited reading; it is not the license for these separate
+figures. No figure creator names are asserted beyond the source credits shown on the slides.

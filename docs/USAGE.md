@@ -5,7 +5,7 @@ entry point is `deck_tools.py`; selected utilities run as `slide_lib` modules.
 
 ## Quick start
 
-Build one lecture deck as editable ODP:
+Build one lecture deck as ODP:
 
 ```bash
 source source_me.sh && python3 deck_tools.py build \
@@ -74,9 +74,11 @@ structures to WebP, chemical-structure SVGs from Ferrum Chemical Forge including
 Haworth projections, protein rotations from Protein Structure Animator, and biological diagrams
 from SVG Creative Tools, including membranes and cells. Install or set up a tool only when you
 want to create that kind of figure; existing figures can be used as assets without their authoring
-tools. Figures do not have to be editable; the ODP presentation is the editable deliverable. The
-slide build still requires its normal dependencies, including `rsvg-convert` from librsvg for
-large SVG components. See [Biochemistry image tools](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) for
+tools. Use figures in their tools' natural output. In ODP, keep authored slide text editable above
+transparent objects and slide objects movable; labels integral to a figure can remain in its image.
+PDF is for viewing. The slide build still requires its normal dependencies, including `rsvg-convert`
+from librsvg for large SVG components. See
+[Biochemistry image tools](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) for
 tool details and available links.
 
 For SVG Creative Tools, see its [genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md)

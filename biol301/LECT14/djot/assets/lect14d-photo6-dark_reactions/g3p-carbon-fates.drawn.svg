@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13 16 887 518" role="img" aria-labelledby="title desc" width="887" height="518">
+  <title id="title">Carbon fates of net G3P</title>
+  <desc id="desc">Net G3P from the Calvin cycle can contribute carbon to transport sugar, starch storage, cellulose, and other cell molecules.</desc>
+  <rect x="310" y="78" width="280" height="90" rx="16" fill="#e1f2f1" stroke="#13847e" stroke-width="4" />
+  <text x="450" y="116" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="28" font-weight="700">NET G3P</text>
+  <text x="450" y="146" text-anchor="middle" fill="#486173" font-family="Arial,sans-serif" font-size="20">3-carbon sugar phosphate</text>
+  <path d="M450 169v46M450 215H120v42M450 215H340v42M450 215H560v42M450 215h330v42" fill="none" stroke="#246b8a" stroke-width="5" />
+  <g fill="#fff" stroke="#246b8a" stroke-width="5"><path d="m108 244 12 18 12-18" /><path d="m328 244 12 18 12-18" /><path d="m548 244 12 18 12-18" /><path d="m768 244 12 18 12-18" /></g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="25" y="275" width="190" height="190" rx="16" fill="#eef5f8" stroke="#9bb3c2" stroke-width="3" /><text x="120" y="324" fill="#15354b" font-size="24" font-weight="700">SUCROSE</text><text x="120" y="360" fill="#486173" font-size="19">transport sugar</text><path d="M78 405h84" stroke="#13847e" stroke-width="8" /><text x="120" y="442" fill="#486173" font-size="18">moves carbon</text>
+    <rect x="245" y="275" width="190" height="190" rx="16" fill="#eef5f8" stroke="#9bb3c2" stroke-width="3" /><text x="340" y="324" fill="#15354b" font-size="24" font-weight="700">STARCH</text><text x="340" y="360" fill="#486173" font-size="19">stored carbohydrate</text><g fill="#d67a24"><circle cx="290" cy="408" r="10" /><circle cx="315" cy="408" r="10" /><circle cx="340" cy="408" r="10" /><circle cx="365" cy="408" r="10" /><circle cx="390" cy="408" r="10" /></g>
+    <rect x="465" y="275" width="190" height="190" rx="16" fill="#eef5f8" stroke="#9bb3c2" stroke-width="3" /><text x="560" y="324" fill="#15354b" font-size="24" font-weight="700">CELLULOSE</text><text x="560" y="360" fill="#486173" font-size="19">cell wall material</text><path d="M505 400h110M505 418h110M505 436h110" stroke="#13847e" stroke-width="5" />
+    <rect x="685" y="275" width="190" height="190" rx="16" fill="#eef5f8" stroke="#9bb3c2" stroke-width="3" /><text x="780" y="324" fill="#15354b" font-size="22" font-weight="700">OTHER MOLECULES</text><text x="780" y="365" fill="#486173" font-size="18">carbon skeletons</text><text x="780" y="397" fill="#486173" font-size="18">for amino acids,</text><text x="780" y="425" fill="#486173" font-size="18">lipids and nucleotides</text>
+  </g>
+  </svg>

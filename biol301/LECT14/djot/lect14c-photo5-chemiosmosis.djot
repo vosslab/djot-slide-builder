@@ -54,19 +54,15 @@ OpenStax, _Biology 2e_, section 8.2.
 
 In both organelles, protons return through ATP synthase, down their electrochemical gradient.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Proton Gradients Drive ATP Synthesis In Both Organelles
 
-![Mitochondrion and chloroplast chemiosmosis comparison](assets/lect14c-photo5-chemiosmosis/fig-10-16-chemiosmosis.image.svg)
+@body
 
-@caption
+![Comparison of proton gradients and ATP synthase in mitochondria and chloroplasts](assets/lect14c-photo5-chemiosmosis/chemiosmosis-organelles.drawn.svg)
 
 In both organelles, protons return through ATP synthase to the low-proton compartment, where ATP is made.
-
-@citation
-
-Original classroom figure; copyright (C) 2008 Pearson Education, Inc.
 
 === layout: one-panel
 
@@ -110,17 +106,20 @@ Feedback: ATP synthase spans the membrane. ATP is made on the side where protons
 
 @left
 
-- Electron transport builds the thylakoid proton gradient; ATP synthase provides the return route.
-- Proton flow through ATP synthase drives phosphorylation of ADP + P~i~ to ATP.
-- Plastoquinone (Q) and plastocyanin (Pc) carry electrons between complexes; cytochrome b~6~f helps move protons into the lumen.
+- Water oxidation and cytochrome b~6~f build the lumen proton gradient; ATP synthase returns protons to the stroma and drives ATP formation.
+- Plastoquinone (Q) and plastocyanin (Pc) carry electrons between complexes.
 
 @right
 
-![Electron transport, proton movement, and ATP synthase in the thylakoid membrane](assets/lect14c-photo5-chemiosmosis/image_002.jpg)
+![Original thylakoid diagram traces electron transfer, proton accumulation, and ATP synthase return flow](assets/lect14c-photo5-chemiosmosis/thylakoid-transport.drawn.svg)
 
 @citation
 
-_Biochemistry: A Short Course_, First Edition (2010). Copyright (C) W. H. Freeman and Company.
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Membrane layout, protein positions, and sizes are schematic.
 
 === layout: two-panels
 
@@ -151,15 +150,21 @@ PSII replaces lost electrons by splitting water; the released O~2~ leaves and pr
 
 @left
 
-![Chloroplast structure and thylakoid membrane](assets/lect14c-photo5-chemiosmosis/image_004.jpg)
+![OpenStax chloroplast structure labels the thylakoid, grana, stroma, and lumen](assets/lect14c-photo5-chemiosmosis/openstax-figure-8-6.png)
 
 @right
 
-![Chloroplast electron transport chain and membrane organization](assets/lect14c-photo5-chemiosmosis/image_005.jpg)
+![Thylakoid cross-section showing photosystems and electron carriers in the membrane and ATP synthase spanning it](assets/lect14c-photo5-chemiosmosis/thylakoid-membrane-detail.drawn.svg)
+
+Electron carriers sit in the membrane; ATP synthase spans it and provides the proton return path.
 
 @citation
 
-_Biochemistry: A Short Course_, First Edition (2010). Copyright (C) W. H. Freeman and Company.
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0): lumen within stroma. Original BIOL 301 artwork: low-proton stroma beside high-proton lumen.
+
+@speaker-notes
+
+Protein shapes and positions in this cross-section are schematic.
 
 === layout: two-panels
 
@@ -167,16 +172,17 @@ _Biochemistry: A Short Course_, First Edition (2010). Copyright (C) W. H. Freema
 
 @left
 
-![Photosystem and ATP synthase locations in stacked grana and unstacked stroma lamellae](assets/lect14c-photo5-chemiosmosis/image_006.jpg)
+![Original schematic shows photosystem II enriched in grana and photosystem I, cytochrome b6f, and ATP synthase across thylakoid regions](assets/lect14c-photo5-chemiosmosis/membrane-organization.drawn.svg)
 
 @right
 
 - Stacked thylakoid regions are *grana*; unstacked membranes connect them as *stroma lamellae*.
-- Photosystems, cytochrome b~6~f, and ATP synthase are membrane proteins involved in the light reactions.
+- Photosystem II is enriched in grana; photosystem I and ATP synthase are enriched in unstacked regions and margins.
+- Cytochrome b~6~f occurs in both regions; positions in the diagram are schematic.
 
-@citation
+@speaker-notes
 
-Copyright (C) John Wiley & Sons, Inc. All rights reserved.
+Enrichment is schematic; positions and counts are not quantitative.
 
 === layout: multiple-choice
 

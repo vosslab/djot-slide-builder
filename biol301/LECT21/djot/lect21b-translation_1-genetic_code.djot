@@ -35,13 +35,13 @@ OpenStax, _Biology 2e_, section 15.1.
 
 @body
 
-![Transcription stages and transcription bubble](assets/lect21b-translation_1-genetic_code/transcription-stages.svg)
+![RNA polymerase opens a local transcription bubble and synthesizes RNA from the DNA template strand.](assets/lect21b-translation_1-genetic_code/code21-transcription-stages.png)
 
 Trace RNA polymerase through initiation, elongation, and termination. In the enlarged bubble, compare the template strand with the growing RNA.
 
 @citation
 
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription.
 
 === layout: section
 
@@ -51,17 +51,25 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![Gene expression in a bacterial cell](assets/lect21b-translation_1-genetic_code/bacterial-gene-expression.svg)
+![Bacterial transcription and translation can be coupled in the cytoplasm; a ribosome translates emerging mRNA.](assets/lect21b-translation_1-genetic_code/code21-bacterial-expression.drawn.svg)
 
 In bacteria, transcription and translation can occur in the same cellular space.
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: one-panel
 
 @body
 
-![Gene expression in a eukaryotic cell](assets/lect21b-translation_1-genetic_code/eukaryotic-gene-expression.svg)
+![Eukaryotic transcription and RNA processing occur in the nucleus; processed mRNA is translated in the cytosol.](assets/lect21b-translation_1-genetic_code/code21-eukaryotic-expression.drawn.svg)
 
 The nuclear envelope separates transcription and RNA processing from translation in the cytosol.
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: section
 
@@ -75,13 +83,13 @@ The nuclear envelope separates transcription and RNA processing from translation
 
 @body
 
-![Pre-mRNA processing](assets/lect21b-translation_1-genetic_code/pre-mrna-processing.svg)
+![Eukaryotic pre-mRNA is processed to remove introns and join exons; the cap and poly-A tail remain.](assets/lect21b-translation_1-genetic_code/code21-pre-mrna-processing.png)
 
 Exons are joined after introns are removed; the mature mRNA retains its 5&prime; cap and poly-A tail.
 
 @citation
 
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription; Rao et al., Texas A&M.
 
 === layout: section
 
@@ -113,7 +121,11 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-![A gray figure leans on a large red question mark, signaling an open question about the genetic code.](assets/lect21b-translation_1-genetic_code/image_005.png)
+![Four RNA bases are shown above three open positions, inviting a prediction of the codon length.](assets/lect21b-translation_1-genetic_code/code21-genetic-code-question.drawn.svg)
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: two-panels
 
@@ -128,11 +140,11 @@ Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-![A glutamate-bound tRNA cloverleaf carries Glu at its 3&prime; acceptor end; its anticodon 3&prime;-CUC-5&prime; pairs with mRNA codon 5&prime;-GAG-3&prime;.](assets/lect21b-translation_1-genetic_code/codon-glu.drawn.svg)
+![A glutamate-bound tRNA carries Glu at its 3&prime; acceptor end; anticodon 3&prime;-CUC-5&prime; pairs antiparallel with mRNA codon 5&prime;-GAG-3&prime;.](assets/lect21b-translation_1-genetic_code/code21-codon-glu.drawn.svg)
 
 @citation
 
-Original BIOL 301 diagram.
+Original BIOL 301 diagram, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 @speaker-notes
 
@@ -152,11 +164,11 @@ As a separate example, a coding DNA triplet, 5&prime;-AGT-3&prime;, corresponds 
 
 @right
 
-![A leucine-bound tRNA cloverleaf carries Leu at its 3&prime; acceptor end; its anticodon 3&prime;-GAG-5&prime; pairs with mRNA codon 5&prime;-CUC-3&prime;.](assets/lect21b-translation_1-genetic_code/codon-leu.drawn.svg)
+![A leucine-bound tRNA carries Leu at its 3&prime; acceptor end; anticodon 3&prime;-GAG-5&prime; pairs antiparallel with mRNA codon 5&prime;-CUC-3&prime;.](assets/lect21b-translation_1-genetic_code/code21-codon-leu.drawn.svg)
 
 @citation
 
-Original BIOL 301 diagram.
+Original BIOL 301 diagram, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 @speaker-notes
 
@@ -166,9 +178,15 @@ Here, the mRNA codon (5&prime;-CUC-3&prime;) specifies leucine. The tRNA anticod
 
 @body
 
-![Gene expression from DNA through mRNA to protein](assets/lect21b-translation_1-genetic_code/dna-to-protein-gene-expression.svg)
+![Transcription produces mRNA from DNA; ribosomes then translate its codons into an amino-acid chain.](assets/lect21b-translation_1-genetic_code/code21-gene-expression.drawn.svg)
 
 Follow the template strand into mRNA, then match each mRNA codon with the amino acid it specifies.
+
+Codon order sets the amino-acid sequence; a stop codon ends translation.
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: two-panels
 
@@ -183,7 +201,11 @@ Follow the template strand into mRNA, then match each mRNA codon with the amino 
 
 @right
 
-![Two ribosome diagrams show tRNA matching mRNA codons as amino acids extend a chain.](assets/lect21b-translation_1-genetic_code/image_009.png)
+![A ribosome reads mRNA 5&prime; to 3&prime;; tRNAs pair anticodons with codons as the amino-acid chain grows.](assets/lect21b-translation_1-genetic_code/code21-ribosome-translation.drawn.svg)
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: section
 
@@ -226,7 +248,17 @@ What does it mean when we say the genetic code is redundant?
 
 @body
 
-![A table lists amino acids beside differing counts of codons, illustrating code redundancy.](assets/lect21b-translation_1-genetic_code/image_010.jpg)
+{table-style=standard}
+| Amino acid | Example codons | Number of codons |
+| --- | --- | --- |
+| Leucine (Leu) | UUA, UUG, CUU, CUC, CUA, CUG | 6 |
+| Serine (Ser) | UCU, UCC, UCA, UCG, AGU, AGC | 6 |
+| Alanine (Ala) | GCU, GCC, GCA, GCG | 4 |
+| Methionine (Met) | AUG | 1 |
+
+@citation
+
+NCBI Genetic Code Table 1: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
 
 === layout: one-panel
 
@@ -245,9 +277,13 @@ What does it mean when we say the genetic code is redundant?
 
 @body
 
-![Genetic code codon chart](assets/lect21b-translation_1-genetic_code/genetic-code-codon-chart.svg)
+![Standard genetic code chart organized by first, second, and third mRNA bases.](assets/lect21b-translation_1-genetic_code/code21-codon-chart.png)
 
 Find a codon's first, second, and third mRNA bases in order.
+
+@citation
+
+OpenStax, Biology 2e, CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code; modified from NIH.
 
 === layout: one-panel
 
@@ -292,14 +328,24 @@ Have students point to the first AUG before grouping the bases. Let everyone rec
 
 @body
 
-![Three color-coded reading frames group the same RNA letters into different triplets.](assets/lect21b-translation_1-genetic_code/image_012.jpg)
+![The same RNA sequence is grouped in three possible reading frames, producing different codons.](assets/lect21b-translation_1-genetic_code/code21-reading-frames.drawn.svg)
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: one-panel
 
 
 @body
 
-![Three aligned reading frames show how shifting triplet boundaries changes codon groupings.](assets/lect21b-translation_1-genetic_code/image_013.jpg)
+![AUG sets the reading frame; translation then proceeds in non-overlapping triplets to a stop codon.](assets/lect21b-translation_1-genetic_code/code21-start-sets-frame.drawn.svg)
+
+Translation begins at AUG and advances in non-overlapping triplets until a stop codon.
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: one-panel
 
@@ -307,15 +353,25 @@ Have students point to the first AUG before grouping the bases. Let everyone rec
 
 @body
 
-![Insertion and deletion rows compare altered triplet groupings, with a later pair restoring the frame.](assets/lect21b-translation_1-genetic_code/image_014.jpg)
+![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
+
+A one-base insertion shifts the downstream reading frame, changing later codons and possibly moving or eliminating the original stop.
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: one-panel
 
-# *Reading Frame*
+# *A second one-base change can restore the downstream frame*
 
 @body
 
-![Four RNA rows show successive insertions changing codon boundaries, then restoring a functional reading frame.](assets/lect21b-translation_1-genetic_code/image_015.png)
+![A later one-base deletion restores the downstream triplet frame after an earlier insertion.](assets/lect21b-translation_1-genetic_code/code21-compensating-frameshift.drawn.svg)
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: multiple-choice
 
@@ -365,31 +421,43 @@ What follows from a nearly universal code?
 
 @image
 
-![Tobacco plant expressing a firefly gene](assets/lect21b-translation_1-genetic_code/image_016.jpg)
+![Tobacco plant expressing a firefly gene](assets/lect21b-translation_1-genetic_code/code21-36-tobacco.drawn.svg)
 
 @caption
 
-(a) Tobacco plant expressing a firefly gene.
+(a) Tobacco plant expressing firefly luciferase.
+
+@citation
+
+Ow et al., Science 234 (1986), 856-859; doi:10.1126/science.234.4778.856.
 
 === layout: big-image
 
 @image
 
-![Pig expressing a jellyfish gene](assets/lect21b-translation_1-genetic_code/image_017.jpg)
+![Pig expressing a jellyfish gene](assets/lect21b-translation_1-genetic_code/code21-37-pig.drawn.svg)
 
 @caption
 
 (b) Pig expressing a jellyfish gene.
 
+@citation
+
+Kawarasaki et al., J Biomed Opt 14 (2009); doi:10.1117/1.3241985.
+
 === layout: big-image
 
 @image
 
-![Green fluorescent protein](assets/lect21b-translation_1-genetic_code/image_018.png)
+![Green fluorescent protein](assets/lect21b-translation_1-genetic_code/code21-38-gfp.webp)
 
 @caption
 
 Green fluorescent protein (GFP), recognized with the 2008 Nobel Prize in Chemistry.
+
+@citation
+
+PDB 1GFL (CC0 1.0); Yang et al., Nature Biotechnology (1996).
 
 === layout: two-panels
 
@@ -397,7 +465,7 @@ Green fluorescent protein (GFP), recognized with the 2008 Nobel Prize in Chemist
 
 @left
 
-![Six brightly colored fish appear in a grid, contrasting fluorescent colors against dark backgrounds.](assets/lect21b-translation_1-genetic_code/image_019.png)
+![Six brightly colored fish appear in a grid, contrasting fluorescent colors against dark backgrounds.](assets/lect21b-translation_1-genetic_code/code21-39-glofish.drawn.svg)
 
 @right
 
@@ -405,6 +473,10 @@ Green fluorescent protein (GFP), recognized with the 2008 Nobel Prize in Chemist
 - Their fluorescent color comes from an [inherited fluorescent protein gene]{color=red} passed from generation to generation.
 - Scientists hoped this naturally derived trait would help detect contaminated waterways.
 - Obviously, the company avoids the term GMO. [GloFish website](https://www.glofish.com/)
+
+@citation
+
+Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
 
 === layout: one-panel
 
@@ -431,14 +503,36 @@ The earlier "Commit: Translate From The Start" task and feedback show how to sta
 
 @body
 
-![A table compares codon assignments in the standard and mitochondrial genetic codes.](assets/lect21b-translation_1-genetic_code/image_020.jpg)
+{table-style=standard}
+| mRNA codon | Standard code | Vertebrate mitochondrial code |
+| --- | --- | --- |
+| UGA | Stop | Tryptophan (Trp) |
+| UGG | Tryptophan (Trp) | Tryptophan (Trp) |
+| AUA | Isoleucine (Ile) | Methionine (Met) |
+| AUG | Methionine (Met) | Methionine (Met) |
+
+@citation
+
+NCBI Genetic Code Table 2: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
 
 === layout: one-panel
 
 
 @body
 
-![A table compares variant codon assignments across groups of organisms.](assets/lect21b-translation_1-genetic_code/image_021.jpg)
+{table-style=standard}
+| Code | Codon | Standard meaning | Variant meaning |
+| --- | --- | --- | --- |
+| Vertebrate mitochondrial | UGA | Stop | Tryptophan (Trp) |
+| Invertebrate mitochondrial | AGA | Arginine (Arg) | Serine (Ser) |
+| Yeast mitochondrial | CUN | Leucine (Leu) | Threonine (Thr) |
+| Ciliate nuclear (table 6) | UAA, UAG | Stop | Glutamine (Gln) |
+
+In the ciliate code, reassignment varies by taxon.
+
+@citation
+
+NCBI Genetic Code Tables 2, 5, 3, and 6: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
 
 === layout: section
 

@@ -22,8 +22,12 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - For energy imagery, I like the snap and recoil, and would add an energy burst. I like tracking
   energy flow, including transfer and heat, with lightning bolts for arcs (December 22, 2026).
 
-- Only the ODP files need to be editable. For chemical structures and figure SVGs, use the tool's
-  natural output. Don't spend extra effort adding or removing editability (December 22, 2026).
+- Djot is the editable source. In ODP, keep authored slide text editable above transparent
+  objects, and keep slide objects movable. Use the natural output from figure tools; labels
+  integral to a figure can remain in its image. PDF is for viewing (December 23, 2026).
+- I am keeping one authoritative set of slides for BIOL 301. Use images I own or Creative Commons
+  images such as OpenStax; noncommercial use is fine for my nonmonetized YouTube channel, but note
+  when an image has a noncommercial license (December 23, 2026).
 - Aim to keep generated PDFs under 1 MiB; files with animations may be larger (December 22, 2026).
 - Retain original SVGs; use a size cutoff to convert large SVGs to WebP for exports (December 22,
   2026).
@@ -213,7 +217,7 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   dark, medium, and light to white at least 2:1, aiming near `21**(1/4)` (2.14:1).
 - Use my November 10 `section_headers.odp` / `section_headers.pdf` as the appearance reference.
   Their colors are guesses; use the measured course colors.
-- Keep slide text editable. Decorative shapes are an implementation choice; my LibreOffice
+- Keep slide text editable in Djot. Decorative shapes are an implementation choice; my LibreOffice
   shapes demonstrate the appearance I want using the tool available to me.
 - Sections use dark color, white text, and a rounded frame. Subsections use an extra-light center band,
   medium top/bottom, and black text. Subsubsections use a dark center panel, light edges, and
@@ -290,8 +294,9 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   with "Dr. Neil Voss" and the lecture date.
 - Verify known chapter numbers against the relevant BPW course index, rather than deriving them
   from lecture numbers. For genetics, use the [BPW Genetics index](https://biologyproblems.org/genetics/).
-- I must be able to select and copy the slide 1 text in the PDF. Keep title metadata as real text.
-  Use a pale, desaturated course-color fill behind the text. If filling it prevents copying, use an unfilled rectangle with a thicker, course-colored outline instead.
+- Keep slide 1 text editable above transparent objects in ODP, and title metadata as real text.
+  Use a pale, desaturated course-color fill behind the text. If filling it prevents editing in
+  ODP, use an unfilled rectangle with a thicker, course-colored outline instead.
 - Include parenthesized chi-squared in the chi-square title, authored as `(&chi;^2^)` for editable
   native superscript text.
 - Enforce the universal Djot slide 1 format with pytest across courses and lectures.

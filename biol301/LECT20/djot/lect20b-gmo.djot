@@ -1,5 +1,7 @@
 color-theme: genetics
 
+
+
 === layout: title-slide
 
 # Lecture 20B
@@ -42,7 +44,7 @@ OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 @right
 
-![DNA double helix beside scissors and separated fragments, suggesting genetic material can be cut and altered.](assets/lect20b-gmo/image_001.png)
+![Diagram of a DNA double helix with a small highlighted segment, illustrating change to genetic material.](assets/lect20b-gmo/crop20a-dna-and-change.svg)
 
 === layout: two-panels
 
@@ -56,7 +58,7 @@ OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 @right
 
-![CRISPR-Cas9 diagram shows guide RNA pairing with a DNA strand inside the Cas9 protein.](assets/lect20b-gmo/image_002.png)
+![Three conceptual cards for gene insertion, genetic editing, and gene silencing.](assets/lect20b-gmo/crop20a-methods-overview.svg)
 
 === layout: two-panels
 
@@ -64,13 +66,13 @@ OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 @left
 
-![Dark infographic ranks five crops with large percentages and small crop silhouettes.](assets/lect20b-gmo/image_003.png)
+![Five non-ranked icons representing possible crop-trait goals.](assets/lect20b-gmo/crop20a-trait-goals.svg)
 
 - Ranking and percentages lack a verified year or source. Do not use as current data.
 
 @right
 
-- A trait might aim to increase yield or improve quality.
+- These are different goals, not a ranking. A trait might aim to increase yield or improve quality.
 - Other goals include resistance to pests or disease, improved nutrition, or less insecticide use against target pests.
 
 @speaker-notes
@@ -90,7 +92,10 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![Hands hold yellow grain above bowls of yellow and white rice.](assets/lect20b-gmo/image_004.png)
+![Golden Rice grains beside white rice in an IRRI screenhouse.](assets/lect20b-gmo/edu20-07-golden-rice.webp)
+
+@citation
+Photo: IRRI, CC BY 2.0; resized.
 
 === layout: two-panels
 
@@ -98,7 +103,9 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @left
 
-![A multicolored DNA strand curves into a large question mark on a white background.](assets/lect20b-gmo/image_005.png)
+For each claim, ask what evidence supports it.
+
+![A question mark and magnifying glass suggest checking claims against evidence.](assets/lect20b-gmo/crop20a-questions-and-evidence.svg)
 
 @right
 
@@ -117,7 +124,7 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![A corn cob separates green YES and red NO symbols above the letters GMO.](assets/lect20b-gmo/image_006.png)
+![A playful corn character faces GMO or Not prompts.](assets/lect20b-gmo/crop20a-gmo-game.svg)
 
 === layout: two-panels
 
@@ -185,7 +192,10 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @body
 
-![Labeled examples of genetically modified crops](assets/lect20b-gmo/gmo-crops-labeled.svg)
+![Blooming canola field in East Central Saskatchewan; crop photograph, not a market survey.](assets/lect20b-gmo/edu20-13-canola-field.webp)
+
+@citation
+Photo: Nas2, CC0 1.0; resized.
 
 === layout: one-panel
 
@@ -193,7 +203,9 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @body
 
-![Diagram links pancreatic tissue, mammalian proinsulin, recombinant DNA, and transformed bacteria.](assets/lect20b-gmo/image_008.jpg)
+This illustration presents insulin as a treatment; production appears on the next slide.
+
+![A conceptual illustration connects a human hormone with a medicine vial.](assets/lect20b-gmo/crop20a-insulin-medicine.svg)
 
 === layout: one-panel
 
@@ -201,9 +213,12 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @body
 
-![Illustration shows insulin production associated with a fermentation tank and a bacterium.](assets/lect20b-gmo/image_009.png)
+![A schematic fermentation vessel sits beside an illustrated bacterium.](assets/lect20b-gmo/crop20a-insulin-production.svg)
 
-![Box of recombinant human insulin with a vial and dosage information.](assets/lect20b-gmo/image_010.png)
+![Human insulin structure from PDB 3I40, chains A and B; rendered from coordinates.](assets/lect20b-gmo/fold20b-15-human-insulin.webp)
+
+@citation
+Structure: Timofeev & Chuprov-Netochin (2010), RCSB PDB 3I40; coordinates CC0 1.0.
 
 === layout: one-panel
 
@@ -211,7 +226,10 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @body
 
-![Aquarium kit packaging features brightly colored GloFish among plants and gravel.](assets/lect20b-gmo/image_011.png)
+![Colorful fluorescent GloFish in an aquarium display.](assets/lect20b-gmo/edu20-16-glofish.webp)
+
+@citation
+Photo: Aliva Sahoo, CC BY-SA 4.0; resized.
 
 === layout: section
 
@@ -228,7 +246,7 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![Food collage includes papaya, eggs, cooking oil, milk, corn, zucchini, and other produce.](assets/lect20b-gmo/image_012.png)
+![A small gallery of crop illustrations accompanies possible trait-dependent benefits.](assets/lect20b-gmo/crop20a-benefits-trait.svg)
 
 === layout: one-panel
 
@@ -249,7 +267,7 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @left
 
-![Hands compare white rice grains with golden yellow rice grains.](assets/lect20b-gmo/image_013.png)
+![Illustrated golden rice grains and a central grain motif.](assets/lect20b-gmo/crop20a-golden-rice-spotlight.svg)
 
 @right
 
@@ -268,7 +286,7 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![Parallel rows of green crops extend across a cultivated field.](assets/lect20b-gmo/image_014.png)
+![Illustrated crop rows with variable weeds show a management context.](assets/lect20b-gmo/crop20a-weed-management.svg)
 
 === layout: two-panels
 
@@ -276,7 +294,7 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @left
 
-![Cluster of green papayas includes one cut fruit with orange flesh and dark seeds.](assets/lect20b-gmo/image_015.png)
+![Papaya cutaway beside a virus symbol, illustrating a crop-disease example.](assets/lect20b-gmo/crop20a-papaya-resistance.svg)
 
 @right
 
@@ -296,7 +314,10 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![A man stands among tropical plants holding two large green papayas.](assets/lect20b-gmo/image_016.png)
+![Hawaiian papaya fruit; cultivar not verified as Rainbow.](assets/lect20b-gmo/edu20-23-hawaii-papaya-fruit.webp)
+
+@citation
+Photo: Forest & Kim Starr, CC BY 3.0 US; resized.
 
 === layout: two-panels
 
@@ -311,7 +332,10 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![A researcher looks across rows of plants inside a greenhouse.](assets/lect20b-gmo/image_017.png)
+![Honey bee gathering nectar; an example of a species considered when evaluating crop-management effects.](assets/lect20b-gmo/edu20-24-honey-bee.webp)
+
+@citation
+Photo: Kapteinkos, CC BY-SA 4.0; resized.
 
 === layout: two-panels
 
@@ -326,18 +350,20 @@ The image's ranking and percentages lack a verified year or source. Do not use t
 
 @right
 
-![Illustration contrasts corn plants damaged by caterpillars with plants beside dead pests.](assets/lect20b-gmo/image_018.png)
+![Conceptual illustration contrasts caterpillar-damaged and protected corn plants.](assets/lect20b-gmo/crop20b-25-bt-pest.svg)
 
 === layout: big-image
 
 @image
 
-![Historical U.S. corn graph: insecticide use in kg/ha on the left axis generally falls from 1995 to 2010 as Bt-corn planted area on the right axis generally rises from 1996 to 2013.](assets/lect20b-gmo/image_019.png)
+![Historical U.S. corn chart: approximate insecticide-use observations and Bt-corn planted-area estimates across overlapping years from 1995 to 2013.](assets/lect20b-gmo/data20-verified-s26.svg)
 
 @caption
 
 Read both axes. How did insecticide use change as Bt corn spread? What can these trends tell us on their own?
 
+@citation
+Data: Grullon, Science 341 (2013), 730-731; approximate redraw.
 @speaker-notes
 
 Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show the percent of U.S. corn area planted in Bt corn on the right. The two series move in opposite directions over years that overlap but do not match exactly. Their axes use different units and scales. This historical association alone does not show that Bt adoption caused insecticide use to change.
@@ -355,7 +381,7 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @right
 
-![Side-by-side field photos show contrasting weed cover between crop rows.](assets/lect20b-gmo/image_020.png)
+![Conceptual field illustration shows crop rows and weeds.](assets/lect20b-gmo/crop20b-27-field-weeds.svg)
 
 === layout: two-plus-one-panels
 
@@ -363,7 +389,8 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @top-left
 
-![Structural formula of glyphosate with labeled atoms and bonds.](assets/lect20b-gmo/image_021.png)
+![Condensed structural formula of glyphosate: HOOC-CH&#x2082;-NH-CH&#x2082;-P(=O)(OH)&#x2082;.](assets/lect20b-gmo/crop20b-28-glyphosate-structure.svg)
+
 
 @bottom-left
 
@@ -373,18 +400,18 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @right
 
-![Pathway diagram marks glyphosate inhibition in the shikimate pathway beside a corn plant.](assets/lect20b-gmo/image_022.png)
+![Simplified diagram shows glyphosate inhibiting EPSPS in the shikimate pathway.](assets/lect20b-gmo/crop20b-28-shikimate.svg)
 
 === layout: stacked-panels
 
 
 @top
 
-![Five crop seed packets carry Roundup Ready branding for corn, soybeans, alfalfa, canola, and cotton.](assets/lect20b-gmo/image_023.png)
+- Roundup Ready: corn, soybeans, alfalfa, canola, cotton
 
 @bottom
 
-![Roundup Ready Soybeans logo appears in orange, green, and black.](assets/lect20b-gmo/image_024.png)
+- Roundup Ready Soybeans
 
 === layout: two-panels
 
@@ -398,7 +425,11 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @right
 
-![Two field plots show different patterns of crop growth and weed cover.](assets/lect20b-gmo/image_025.png)
+![Corn showing drought effects in Texas; this photo is not a genotype comparison.](assets/lect20b-gmo/edu20-30-drought-corn.webp)
+
+
+@citation
+USDA photo by Bob Nichols; public domain; resized.
 
 === layout: two-panels
 
@@ -412,7 +443,7 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @right
 
-![Paired diagrams compare open and closed stomata, with guard cell shapes and water movement arrows.](assets/lect20b-gmo/image_026.png)
+![Schematic compares an open and a narrowed pore between plant guard cells.](assets/lect20b-gmo/crop20b-31-stomata.svg)
 
 === layout: two-panels
 
@@ -420,7 +451,8 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @left
 
-![Root diagrams compare non-native and native plants, with deeper and denser roots among native examples.](assets/lect20b-gmo/image_027.png)
+![Schematic shows two plant root systems extending through soil.](assets/lect20b-gmo/crop20b-32-roots.svg)
+
 
 @right
 
@@ -433,12 +465,16 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @left
 
-![Ribbon model shows a compact folded protein structure in several colors.](assets/lect20b-gmo/image_028.png)
+![Wheat small heat-shock protein 16.9B, PDB 1GME biological assembly 2; 12 subunits.](assets/lect20b-gmo/fold20b-33-wheat-hsp16.9.webp)
+
 
 @right
 
 - Plants produce protective molecules, including heat shock proteins, antioxidants, and LEA proteins.
 - These molecules help protect cells during water stress.
+
+@citation
+Structure: Van Montfort et al. (2001), RCSB PDB 1GME; coordinates CC0 1.0.
 
 === layout: section
 
@@ -482,7 +518,8 @@ Blue diamonds show insecticide use (kg/ha) on the left axis. Green squares show 
 
 @right
 
-![A large black X overlays a checkbox beside bold lettering on a white background.](assets/lect20b-gmo/image_029.png)
+![Illustration uses a magnifier and a marked evidence sheet as review symbols.](assets/lect20b-gmo/crop20b-37-evidence.svg)
+
 
 @speaker-notes
 
@@ -519,7 +556,7 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @right
 
-![Green poster states that no substantiated health risk difference was found for marketed GE crops and conventional counterparts.](assets/lect20b-gmo/image_030.png)
+![Illustration pairs a food plate with a review magnifier and check mark.](assets/lect20b-gmo/crop20b-39-health-review.svg)
 
 === layout: two-panels
 
@@ -532,7 +569,7 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @right
 
-![Illustration places a scientist beside a DNA strand and small biological icons.](assets/lect20b-gmo/image_031.png)
+![Illustration places a scientist beside a DNA double helix.](assets/lect20b-gmo/crop20b-40-cancer-evidence.svg)
 
 === layout: two-panels
 
@@ -540,7 +577,8 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @left
 
-![Meme contrasts two white rats, with captions identifying one as a lab rat.](assets/lect20b-gmo/image_032.png)
+![Original illustration depicts a research rat beside a study record.](assets/lect20b-gmo/crop20b-41-study-context.svg)
+
 
 @right
 
@@ -555,7 +593,8 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @left
 
-![Wooden judge's gavel and sound block sit against a plain white background.](assets/lect20b-gmo/image_033.png)
+![Illustration separates a hazard symbol from an exposure-assessment magnifier.](assets/lect20b-gmo/crop20b-42-hazard-exposure.svg)
+
 
 @right
 
@@ -574,7 +613,7 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @right
 
-![Diagram depicts a plant cell, chromosome, and DNA strand with a gene section marked.](assets/lect20b-gmo/image_034.png)
+![Schematic shows DNA, chromosome, and cell levels with a gene region marked.](assets/lect20b-gmo/crop20b-43-genome-levels.svg)
 
 === layout: one-panel
 
@@ -595,7 +634,7 @@ Have students compare crop systems in the same place and period, measuring insec
 
 @right
 
-![Collage shows assorted meat cuts, poultry, fish, sausages, and prepared meat products.](assets/lect20b-gmo/image_035.png)
+![Original food illustrations show meat, poultry, fish, and prepared products.](assets/lect20b-gmo/crop20c-45.svg)
 
 === layout: one-plus-two-panels
 
@@ -604,23 +643,21 @@ Have students compare crop systems in the same place and period, measuring insec
 @left
 
 - *Turkeys (top):* Selection for larger breasts changed body shape. Natural mating can be difficult, but it remains possible.
-- *Broiler chickens (bottom):* All three birds are 56 days old; the years identify different breeding lines.
+- *Broiler chickens (bottom):* Compare the 56-day row; each row holds age constant, and the years identify breeding lines.
 
 @top-right
 
-![Three turkey illustrations compare body size across years from 1929 to 2007.](assets/lect20b-gmo/image_036.png)
+![Original turkey silhouettes compare selected body size across 1929, 1960, and 2007.](assets/lect20b-gmo/crop20c-46.svg)
 
 @bottom-right
 
-![Three broiler chickens from breeding lines dated 1957, 1978, and 2005 are each 56 days old.](assets/lect20b-gmo/image_037.png)
+![Study figure compares same-age broilers from 1957, 1978, and 2005 breeding lines at 0, 28, and 56 days.](assets/lect20b-gmo/edu20-46-broiler-study.webp)
 
 @citation
-
-Chicken photo adapted from [Zuidhof et al. (2014)](https://doi.org/10.3382/ps.2014-04291) &#183; [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)
-
+Zuidhof et al., Poultry Science 93 (2014), Fig. 1, CC BY-NC 3.0; resized.
 @speaker-notes
 
-Ask what the chicken comparison holds constant: age (all are 56 days old). The size difference shows change among selectively bred lines. Size alone cannot tell us whether an organism was genetically engineered.
+Ask students to compare the bottom row (56 days): within each row, age is held constant, and the columns identify the 1957, 1978, and 2005 breeding lines. The size difference among birds in the 56-day row shows change among selectively bred lines. Size alone cannot tell us whether an organism was genetically engineered.
 
 === layout: two-panels
 
@@ -634,7 +671,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @right
 
-![Infographic contrasts Atlantic and Chinook salmon with a larger imagined AquAdvantage fish.](assets/lect20b-gmo/image_038.png)
+![Original salmon diagrams identify Atlantic salmon, Chinook donor, and AquAdvantage construct.](assets/lect20b-gmo/crop20c-47.svg)
 
 === layout: two-panels
 
@@ -649,7 +686,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @right
 
-![Canadian flag waves against a bright sky.](assets/lect20b-gmo/image_039.png)
+![Original diagram shows the growth-hormone construct and microinjection into a fertilized Atlantic salmon egg.](assets/lect20b-gmo/crop20c-48.svg)
 
 === layout: two-panels
 
@@ -663,7 +700,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @right
 
-![Environmental impact poster links reduced tillage and fuel use with fewer greenhouse gas emissions.](assets/lect20b-gmo/image_040.png)
+![Original timeline marks FDA approval in 2015 and harvests reported in 2021 in Indiana and Canada.](assets/lect20b-gmo/crop20c-49.svg)
 
 === layout: two-panels
 
@@ -673,11 +710,11 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 - Environmental effects vary by GMO.
 - Some GMOs can reduce environmental impacts.
-- The context and management practices matter.
+- Environmental impacts depend on trait, setting, and management.
 
 @right
 
-![Nutrition Facts label is annotated with colored arrows pointing to serving size, limits, and nutrients.](assets/lect20b-gmo/image_041.png)
+![Original conceptual diagram groups environmental effects by fuel and tillage, inputs and yield, habitat and diversity.](assets/lect20b-gmo/crop20c-50.svg)
 
 === layout: two-panels
 
@@ -688,10 +725,11 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 - Many have nutritional content comparable to non-GM foods.
 - Some are designed to improve nutrition, such as Golden Rice.
 - Genetic engineering does not inherently reduce nutritional value.
+- Nutritional effects depend on the particular crop and trait.
 
 @right
 
-![A person wearing a backpack sprayer stands in a bright green crop field.](assets/lect20b-gmo/image_042.png)
+![Original comparison distinguishes general food composition from a targeted nutritional trait.](assets/lect20b-gmo/crop20c-51.svg)
 
 === layout: two-panels
 
@@ -699,7 +737,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @left
 
-![Soil biodiversity infographic shows plants, roots, wildlife, vehicles, and buildings across five labeled pressures.](assets/lect20b-gmo/image_043.png)
+![Original diagram contrasts Bt target insect effects with herbicide resistance and integrated management.](assets/lect20b-gmo/crop20c-52.svg)
 
 @right
 
@@ -707,6 +745,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 - Bt crops can reduce insecticide use against target pests (Shelton et al., 2002).
 - Herbicide use also varies; repeated use can select for resistant weeds.
 - Integrated pest management (IPM) is essential for sustainable agriculture.
+- Insecticides and herbicides are different measures.
 
 === layout: two-panels
 
@@ -721,7 +760,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @right
 
-![A bee gathers pollen from the yellow center of a pale flower.](assets/lect20b-gmo/image_044.png)
+![Original diagram distinguishes crop diversity from soil biodiversity.](assets/lect20b-gmo/crop20c-53.svg)
 
 === layout: two-panels
 
@@ -735,7 +774,7 @@ Ask what the chicken comparison holds constant: age (all are 56 days old). The s
 
 @right
 
-![Round allergy alert badge displays a red medical symbol on a white background.](assets/lect20b-gmo/image_045.png)
+![Original pollinator diagram shows a bee with habitat, pesticide, disease, and climate influences.](assets/lect20b-gmo/crop20c-54.svg)
 
 === layout: one-panel
 
@@ -771,7 +810,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Supermarket produce display holds rows of fresh vegetables and fruit.](assets/lect20b-gmo/image_047.png)
+![Original food and protein diagram emphasizes product-specific allergenicity assessment.](assets/lect20b-gmo/crop20c-56.svg)
 
 === layout: two-panels
 
@@ -785,7 +824,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Watermelon infographic contrasts an irregular seeded fruit labeled wild with a striped modern fruit.](assets/lect20b-gmo/image_048.png)
+![Original diagram groups common GE crops and other food supply categories.](assets/lect20b-gmo/crop20c-57.svg)
 
 === layout: two-panels
 
@@ -799,7 +838,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Cartoon scientist stands among laboratory glassware and plants.](assets/lect20b-gmo/image_049.png)
+![Original watermelon diagram illustrates seed selection and chromosome manipulation.](assets/lect20b-gmo/crop20c-58.svg)
 
 === layout: section
 
@@ -817,7 +856,10 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Pie chart shows cereal crops as the largest category among listed mutant plant varieties.](assets/lect20b-gmo/image_050.png)
+![FAO/IAEA mutant-variety database record counts by crop-use subgroup, including records without an assigned subgroup; snapshot 23 Dec 2026.](assets/lect20b-gmo/data20-verified-s60.svg)
+
+@citation
+Data: FAO/IAEA Mutant Variety Database, snapshot 2026-12-23; original SVG redraw.
 
 === layout: two-panels
 
@@ -826,12 +868,15 @@ The former photo was illustrative: it did not document either study and showed a
 @left
 
 - Mutational breeding began in the early 1900s.
-- More than 3,200 plant varieties have been developed (FAO/IAEA Mutant Variety Database).
+- The FAO/IAEA database listed 3,684 entries marked as mutant varieties on 23 December 2026.
 - The selected traits include yield, disease resistance, and quality.
 
 @right
 
-![Circular infographic groups mutant varieties by crop type and world region.](assets/lect20b-gmo/image_051.png)
+![FAO/IAEA mutant-variety database record counts by region and selected crop names; snapshot 23 Dec 2026.](assets/lect20b-gmo/data20-verified-s61.svg)
+
+@citation
+Data: FAO/IAEA Mutant Variety Database, snapshot 2026-12-23; original SVG redraw.
 
 === layout: one-panel
 
@@ -839,7 +884,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @body
 
-![Bowl of pink grapefruit includes a cut half with vivid red flesh.](assets/lect20b-gmo/image_052.png)
+![Whole and split pink grapefruit showing red-pink flesh.](assets/lect20b-gmo/crop20d-grapefruit.jpg)
+
+@citation
+
+[Evan-Amos](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/); resized.
 
 === layout: two-panels
 
@@ -852,7 +901,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Vintage-style poster presents whole and halved pink grapefruit as a source of vitamin C.](assets/lect20b-gmo/image_053.png)
+![A schematic comparison shows an earlier grapefruit form and a Ruby Red branch sport.](assets/lect20b-gmo/crop20d-bud-sport.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -860,7 +913,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Illustration includes a gamma ray symbol, plant cuttings, leaf pieces, greenhouse plants, and flowering crops.](assets/lect20b-gmo/image_054.png)
+![Diagram shows budwood irradiation, growing and screening variants, and selecting one.](assets/lect20b-gmo/crop20d-radiation-selection.svg)
 
 @right
 
@@ -868,12 +921,20 @@ The former photo was illustrative: it did not document either study and showed a
 - Star Ruby arose after irradiation; Rio Red is a separate bud sport.
 - The selected traits include deeper red color and seedlessness.
 
+@citation
+
+Original course illustration (2026).
+
 === layout: one-panel
 
 
 @body
 
-![Market display holds assorted vegetables, fruit, tomatoes, carrots, and potatoes.](assets/lect20b-gmo/image_055.png)
+![Produce display at Caribbean Park Market, Victoria, Australia.](assets/lect20b-gmo/crop20d-market.jpg)
+
+@citation
+
+[Matthew Paul Argall](https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_market.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); resized.
 
 === layout: two-panels
 
@@ -887,7 +948,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Plantlets grow in glass vessels beside a caption defining plant mutation breeding.](assets/lect20b-gmo/image_056.png)
+![Original schematic shows variation, trait measurement, and selection for testing.](assets/lect20b-gmo/crop20d-mutant-screen.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -895,13 +960,17 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Bag of Calrose rice stands upright against a white background.](assets/lect20b-gmo/image_057.png)
+![Cooked rice in a bowl; source describes Botan brand Calrose rice.](assets/lect20b-gmo/crop20d-calrose.jpg)
 
 @right
 
 - Mutations occur randomly, so the process is less precise.
 - It can produce unwanted traits.
 - Researchers must screen many plants.
+
+@citation
+
+[Mx. Granger](https://commons.wikimedia.org/wiki/File:Botan_Calrose_rice_1.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); resized.
 
 === layout: two-panels
 
@@ -916,7 +985,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Watermelon slices with visible dark seeds sit on a striped plate.](assets/lect20b-gmo/image_058.png)
+![Sliced watermelon with visible seeds on a retail display.](assets/lect20b-gmo/crop20d-watermelon-seeded.jpg)
+
+@citation
+
+[Nesnad](https://commons.wikimedia.org/wiki/File:Slices_of_watermelon_in_Tokyo_area_-_Sep_1_2019.jpeg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); resized.
 
 === layout: section
 
@@ -934,14 +1007,23 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Social media screenshot juxtaposes watermelon images with seeds and seedless interiors.](assets/lect20b-gmo/image_059.png)
+![Schematic cut fruit compares seeded diploid and seedless triploid watermelon.](assets/lect20b-gmo/crop20d-seeded-seedless.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: one-panel
 
+# Chromosome Sets in Watermelon
 
 @body
 
-![Diagram compares diploid and tetraploid plants and the chromosome counts of their reproductive cells.](assets/lect20b-gmo/image_060.png)
+![Diagram compares diploid and tetraploid parent sets and n and 2n gametes.](assets/lect20b-gmo/crop20d-ploidy.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -954,7 +1036,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Mesh bags of small oranges sit around a package labeled Cuties.](assets/lect20b-gmo/image_061.png)
+![Schematic shows colchicine disrupting chromosome separation and possible chromosome doubling.](assets/lect20b-gmo/crop20d-colchicine.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -967,7 +1053,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Whole blood orange and cut wedges reveal deep red flesh inside orange-colored rinds.](assets/lect20b-gmo/image_062.png)
+![Schematic shows an odd chromosome set complicating meiosis and seed development.](assets/lect20b-gmo/crop20d-odd-ploidy.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -981,7 +1071,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Nine illustrated apple varieties are arranged in a three-by-three grid.](assets/lect20b-gmo/image_063.png)
+![Peeled clementine showing the small citrus fruit.](assets/lect20b-gmo/crop20d-clementine.jpg)
+
+@citation
+
+[Muffet](https://commons.wikimedia.org/wiki/File:Clementinee.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); resized.
 
 === layout: two-panels
 
@@ -995,7 +1089,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Two apple charts compare eating, baking, and cooking marks across varieties and flavor scales.](assets/lect20b-gmo/image_064.png)
+![Whole and sliced blood orange showing red flesh.](assets/lect20b-gmo/crop20d-blood-orange.jpg)
+
+@citation
+
+[Fumikas Sagisavas](https://commons.wikimedia.org/wiki/File:Blood_orange_whole_and_sliced.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); resized.
 
 === layout: one-panel
 
@@ -1022,14 +1120,22 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Researcher in a University of Minnesota cap examines a red apple on a tree.](assets/lect20b-gmo/image_065.png)
+![Many apple varieties displayed in a Stockholm market in 2024.](assets/lect20b-gmo/crop20d-apples.jpg)
+
+@citation
+
+[Frankie Fouganthin](https://commons.wikimedia.org/wiki/File:Apple_varieties.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); resized.
 
 === layout: one-panel
 
 
 @body
 
-![Apple ancestry chart connects named varieties with colored lines and relationship symbols.](assets/lect20b-gmo/image_066.png)
+![Original chart summarizes nine named apple cultivar origins and parentage.](assets/lect20b-gmo/crop20d-apple-lineage.svg)
+
+@citation
+
+Original course illustration (2026).
 
 === layout: two-panels
 
@@ -1037,7 +1143,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Yellow poster pairs large NO GMOs text with a breakfast slogan.](assets/lect20b-gmo/image_067.png)
+![Apple orchard near Idstein, Germany.](assets/lect20b-gmo/crop20d-apple-orchard.jpg)
 
 @right
 
@@ -1046,12 +1152,20 @@ The former photo was illustrative: it did not document either study and showed a
 - Breeders focus on cold hardiness and disease resistance.
 - Notable varieties include Honeycrisp, Zestar!, SweeTango, and SnowSweet.
 
+@citation
+
+[Gerda Arendt](https://commons.wikimedia.org/wiki/File:Apple_orchard_overlooking_Idstein.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); resized.
+
 === layout: one-panel
 
 
 @body
 
-![Crowd holds signs at a GMO protest, including a large Say No to GMO sign.](assets/lect20b-gmo/image_068.png)
+![A costumed protester dressed as GMO corn at the 2013 March Against Monsanto in New Orleans.](assets/lect20b-gmo/field20-080.jpg)
+
+@citation
+
+Photo: Infrogmation of New Orleans / Wikimedia Commons / CC BY 2.0; resized.
 
 === layout: section
 
@@ -1061,7 +1175,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Green stamped graphic reads Made with Non-GMO Ingredients.](assets/lect20b-gmo/image_069.png)
+![Vegetable display in a Madrid supermarket.](assets/lect20b-gmo/field20-082.jpg)
+
+@citation
+
+Photo: Tiia Monto / Wikimedia Commons / CC BY-SA 3.0; resized.
 
 @right
 
@@ -1079,7 +1197,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Editorial cartoon shows a large suited figure with smaller people and buildings below.](assets/lect20b-gmo/image_070.png)
+![People with signs at the 2015 March Against Monsanto in Dublin.](assets/lect20b-gmo/field20-083.jpg)
+
+@citation
+
+Photo: William Murphy / Wikimedia Commons / CC BY-SA 2.0; resized.
 
 === layout: two-panels
 
@@ -1093,7 +1215,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Black-and-white illustration shows a farmer beside a field and a Farm for Sale sign.](assets/lect20b-gmo/image_071.png)
+![Community supported agriculture members hand-weeding a beet field near Rostock, Germany.](assets/lect20b-gmo/field20-084.jpg)
+
+@citation
+
+Photo: Smaack / Wikimedia Commons / CC BY-SA 4.0; resized.
 
 === layout: two-panels
 
@@ -1101,7 +1227,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Farmer works a row of crops with a long-handled hoe.](assets/lect20b-gmo/image_072.png)
+![Farmers at a village field in India.](assets/lect20b-gmo/field20-085.jpg)
+
+@citation
+
+Photo: Devmani Tripathi / Wikimedia Commons / CC BY 4.0; resized.
 
 @right
 
@@ -1121,7 +1251,7 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Illustration turns a tomato cross-section into a skull beneath a Monsanto wordmark.](assets/lect20b-gmo/image_073.png)
+![Original schematic: seed, sprout, and a reviewed document as a conceptual prompt about seed rights.](assets/lect20b-gmo/field20-086.drawn.svg)
 
 === layout: two-panels
 
@@ -1135,7 +1265,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Illustrated farm map shows separate fields, crops, animals, waterways, and wooded areas.](assets/lect20b-gmo/image_074.png)
+![Farmers harvesting paddy near Vellore, Tamil Nadu, India (2006).](assets/lect20b-gmo/field20-087.jpg)
+
+@citation
+
+Photo: Arul Prasad / Wikimedia Commons / CC BY 2.0; resized.
 
 === layout: two-panels
 
@@ -1150,7 +1284,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Infographic compares carbon emission reductions with cars, power plants, and homes.](assets/lect20b-gmo/image_075.png)
+![A protester holding a handmade sign at the 2013 March Against Monsanto in San Francisco.](assets/lect20b-gmo/field20-088.jpg)
+
+@citation
+
+Photo: Donna Cleveland / Wikimedia Commons / CC BY 2.0; resized.
 
 === layout: two-panels
 
@@ -1158,7 +1296,13 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Cartoon depicts a central middle ground between pro-GMO and no-GMO cliffs.](assets/lect20b-gmo/image_076.png)
+![Meta-analysis yield ratio: organic 0.75 of conventional (95% CI 0.71 to 0.79), 66 studies, 62 sites, 316 comparisons.](assets/lect20b-gmo/field20-089.drawn.svg)
+
+*Organic mean yield ratio = 0.75 (95% CI 0.71-0.79); 66 studies, 62 sites, 316 crop comparisons.*
+
+@citation
+
+Data: Seufert et al., Nature 485 (2012), 229-232; redrawn.
 
 @right
 
@@ -1172,7 +1316,9 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Intellectual property poster centers a locked keyhole inside a light bulb and surrounding icons.](assets/lect20b-gmo/image_077.png)
+![Original crop-field schematic showing crop growth, field soil, and shared environmental inputs.](assets/lect20b-gmo/field20-090.drawn.svg)
+
+*Schematic illustration only; it does not show an organic-versus-GMO field study.*
 
 @right
 
@@ -1186,7 +1332,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @left
 
-![Farmer guides a pair of oxen pulling a plow through a green field.](assets/lect20b-gmo/image_078.png)
+![A farmer plows a potato field with oxen in Boquete, Panama.](assets/lect20b-gmo/field20-091.jpg)
+
+@citation
+
+Photo: FranHogan / Wikimedia Commons / CC BY-SA 4.0; resized.
 
 @right
 
@@ -1210,7 +1360,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Three-circle Venn diagram shows FDA, EPA, and USDA with a small shared center.](assets/lect20b-gmo/image_079.png)
+![Multiple vegetable and herb seed varieties displayed in trays.](assets/lect20b-gmo/field20-093.jpg)
+
+@citation
+
+Photo: Rickproser / Wikimedia Commons / CC BY-SA 3.0; resized.
 
 === layout: two-panels
 
@@ -1224,7 +1378,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Laboratory worker in gloves handles sample containers on a bench.](assets/lect20b-gmo/image_080.png)
+![Seed library cabinet with seed envelopes in individual slots.](assets/lect20b-gmo/field20-094.jpg)
+
+@citation
+
+Photo: Karen and Brad Emerson / Wikimedia Commons / CC BY 2.0; resized.
 
 === layout: two-panels
 
@@ -1238,7 +1396,11 @@ The former photo was illustrative: it did not document either study and showed a
 
 @right
 
-![Two-column diagram contrasts Agrobacterium and particle gun approaches to plant genetic modification.](assets/lect20b-gmo/image_081.png)
+![Women harvesting rice paddy in Tamil Nadu, India (2009).](assets/lect20b-gmo/field20-095.jpg)
+
+@citation
+
+Photo: McKay Savage / Wikimedia Commons / CC BY 2.0; resized.
 
 === layout: one-panel
 
@@ -1317,10 +1479,15 @@ Which government agencies oversee GMO regulation in the United States? More than
 - Agencies assess safety.
 - Regulation uses a coordinated framework.
 - FDA, EPA, and USDA oversee different parts of the process.
+- Washington voters defeated labeling initiative I-522 in 2013 (48.91% voted yes).
+
+@citation
+
+Washington State 2013 I-522 certified result: 857,511 Yes, 895,557 No; 48.91% / 51.09%.
 
 @right
 
-![Pie chart titled I-522 labeling of genetically engineered foods shows support and opposition categories.](assets/lect20b-gmo/image_082.png)
+![Official 2013 Washington I-522 vote totals: 857,511 yes (48.91%) and 895,557 no (51.09%); total 1,753,068.](assets/lect20b-gmo/farm20-i522-2013.svg)
 
 === layout: two-panels
 
@@ -1328,13 +1495,17 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @left
 
-![Horizontal stacked bars compare support and opposition across food labeling statements.](assets/lect20b-gmo/image_083.png)
+![FDA chemist prepares rice-based samples for arsenic analysis; this illustrates food testing, not a genetic-engineering assessment.](assets/lect20b-gmo/farm20-fda-rice-lab.jpg)
 
 @right
 
 - Safety assessments
 - Tests for allergenicity
 - Studies of environmental effects
+
+@citation
+
+FDA photo by Michael J. Ermarth; public domain; rice arsenic analysis, not GMO assessment.
 
 === layout: two-panels
 
@@ -1348,7 +1519,11 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Potted plants sit beneath bright grow lights inside an enclosed research chamber.](assets/lect20b-gmo/image_084.png)
+![Butterhead lettuce grows in a greenhouse where oxygen and nutrients are regulated; this is an example of controlled crop conditions, not a genetically engineered crop.](assets/lect20b-gmo/farm20-controlled-lettuce.jpg)
+
+@citation
+
+USDA/FPAC; public domain; hydroponic lettuce, not a GMO example.
 
 === layout: two-panels
 
@@ -1362,7 +1537,11 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @right
 
-![Dark indoor growing facility contains rows of plants beneath circular green lights.](assets/lect20b-gmo/image_085.png)
+![Nutrition and ingredients label on a food package, used as an example of the information a label can carry; it is not a U.S. bioengineered disclosure.](assets/lect20b-gmo/farm20-food-label.jpg)
+
+@citation
+
+Malcomburetta, [Food label from The Co-operative Food Sausages](https://commons.wikimedia.org/wiki/File:Food_label_from_the_Co-operative_Food_Sausages.jpg), CC0 1.0.
 
 === layout: two-panels
 
@@ -1370,7 +1549,9 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @left
 
-![Scale illustration balances groups of positive and negative symbols above a Pros and Cons banner.](assets/lect20b-gmo/image_086.jpg)
+![Original January 2015 Food Demand Survey values: support was 82.28% for labels on foods produced with genetic engineering and 80.44% for labels on foods containing DNA.](assets/lect20b-gmo/farm20-label-poll-2015.svg)
+
+Question: "Do you support or oppose the following government policies?"
 
 @right
 
@@ -1380,7 +1561,7 @@ Which government agencies oversee GMO regulation in the United States? More than
 
 @citation
 
-Oklahoma State University, Food Demand Survey, January 2015.
+Data: Lusk, FooDS January 2015; support for labels: genetic engineering 82.28%, DNA 80.44%.
 
 @speaker-notes
 
@@ -1402,7 +1583,7 @@ These are preferences about mandatory labels, not measures of respondents' biolo
 
 @right
 
-![Rows of potted plants grow beneath overhead lights inside a research enclosure.](assets/lect20b-gmo/image_087.png)
+![Pennsylvania crop field, showing an agricultural setting without identifying a genetically engineered crop.](assets/lect20b-gmo/farm20-field-pennsylvania.jpg)
 
 === layout: two-panels
 
@@ -1416,7 +1597,10 @@ These are preferences about mandatory labels, not measures of respondents' biolo
 
 @right
 
-![Futuristic indoor farm shows illuminated plant beds, equipment, and a circular overhead structure.](assets/lect20b-gmo/image_088.png)
+![General crop-field photograph; it does not identify a genetically engineered crop or demonstrate a future technology.](assets/lect20b-gmo/farm20-field-pennsylvania.jpg)
+
+@citation
+Photo: Rivadavia.vila, CC0 1.0; resized.
 
 === layout: section
 
@@ -1434,17 +1618,21 @@ These are preferences about mandatory labels, not measures of respondents' biolo
 
 @right
 
-![Balance scale holds positive symbols on one side and negative symbols on the other.](assets/lect20b-gmo/image_089.png)
+![Farm field of wheat grass, a real-world agricultural setting for weighing evidence and sustainability choices.](assets/lect20b-gmo/farm20-field-unsplash.jpg)
+
+@citation
+
+[Farm Field (Unsplash)](https://commons.wikimedia.org/wiki/File:Farm_Field_(Unsplash).jpg), CC0 1.0.
 
 === layout: multiple-choice
 
 @question
 
-Question
+Which conclusion follows from a GMO or bioengineered-food label by itself?
 
-- A. one
-- B. two
-- C. three
+- A. The label identifies information required by the applicable labeling rule.
+- B. The product has proven health benefits.
+- C. The product has proven environmental benefits.
 
 @answer
 
@@ -1463,4 +1651,3 @@ Question
 === layout: theend
 
 # THE END
-

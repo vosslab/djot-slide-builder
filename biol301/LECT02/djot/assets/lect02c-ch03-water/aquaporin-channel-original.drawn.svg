@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="691.875" height="481.847" viewBox="104.062 22.490 691.875 481.847">
+<title>Water passes through an aquaporin channel</title>
+<desc>Original schematic shows a protein channel crossing a phospholipid membrane and water molecules moving through its pore.</desc>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#267d9d" /></marker></defs>
+<rect width="900" height="560" fill="none" />
+<g font-family="sans-serif" fill="#172b45">
+ <text x="450" y="55" text-anchor="middle" font-size="32" font-weight="700">Aquaporin</text>
+ <text x="450" y="105" text-anchor="middle" font-size="24">outside the cell</text><text x="450" y="495" text-anchor="middle" font-size="24">inside the cell</text>
+ <rect x="115" y="190" width="670" height="46" rx="16" fill="#d8ecf4" stroke="#3982a0" stroke-width="3" /><rect x="115" y="320" width="670" height="46" rx="16" fill="#d8ecf4" stroke="#3982a0" stroke-width="3" />
+ <path d="M365 160C310 195 325 242 350 278C325 320 310 365 365 398L535 398C590 365 575 320 550 278C575 242 590 195 535 160Z" fill="#a9c6d3" stroke="#315a70" stroke-width="5" />
+ <path d="M450 360V190" fill="none" stroke="#267d9d" stroke-width="6" marker-end="url(#arr)" />
+ <g fill="#e6f6fb" stroke="#267d9d" stroke-width="3"><circle cx="450" cy="335" r="20" /><circle cx="450" cy="280" r="20" /><circle cx="450" cy="225" r="20" /></g>
+ <g fill="#172b45" font-size="17" font-weight="700" text-anchor="middle"><text x="450" y="341">H&#8322;O</text><text x="450" y="286">H&#8322;O</text><text x="450" y="231">H&#8322;O</text></g>
+ <text x="450" y="445" text-anchor="middle" font-size="20">Water-selective pore</text>
+</g></svg>

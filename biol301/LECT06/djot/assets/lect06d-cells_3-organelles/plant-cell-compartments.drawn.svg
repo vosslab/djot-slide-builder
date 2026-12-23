@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="547" viewBox="15 70 985 547" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic plant cell with labeled compartments</title>
+  <desc id="desc">An original simplified plant-cell model identifies the cell wall, plasma membrane, central vacuole, nucleus, rough and smooth ER, Golgi apparatus, mitochondria, chloroplasts, plasmodesmata, and peroxisome.</desc>
+  <defs><style>.o{stroke:#243746;stroke-width:5;stroke-linejoin:round}.l{fill:none;stroke:#243746;stroke-width:3}.t{font:600 23px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#182a36}.s{font:18px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#38505f}.er{fill:none;stroke:#4f83cc;stroke-width:15;stroke-linecap:round}.rib{fill:#293b68;stroke:#eef4ff;stroke-width:2}</style></defs>
+  <g id="plant-cell">
+    <path id="cell-wall" class="o" fill="#b97743" d="M202 149h557l48 55v349l-54 51H229l-49-51V201Z" />
+    <path id="plasma-membrane" class="o" fill="#f9d98f" d="M229 177h507l42 43v315l-42 40H250l-22-37V212Z" />
+    <path id="central-vacuole" class="o" fill="#b8dfed" d="M382 290c83-59 241-42 296 38 48 70 13 172-76 196-99 26-234-3-268-93-21-55-1-109 48-141Z" />
+    <path id="nucleus" class="o" fill="#b9a8e6" d="M290 219c27-58 126-72 170-11 39 53 5 137-65 148-84 12-142-68-105-137Z" /><ellipse id="nucleolus" class="o" fill="#6e4aa5" cx="398" cy="287" rx="28" ry="21" />
+    <path id="rough-er" class="er" d="M292 346c-38 2-46 31-9 40 37 9 43 31 2 43m168-89c53-10 72 23 33 40-34 15-18 39 20 38" /><g id="ribosomes"><circle class="rib" cx="292" cy="336" r="7" /><circle class="rib" cx="317" cy="347" r="7" /><circle class="rib" cx="286" cy="388" r="7" /><circle class="rib" cx="344" cy="409" r="7" /><circle class="rib" cx="459" cy="332" r="7" /></g>
+    <path id="smooth-er" fill="none" stroke="#4ab4af" stroke-width="14" stroke-linecap="round" d="M544 230c-31 17-12 40 22 27 34-13 54 13 28 37-26 24 1 43 29 18M580 208c-27-17-48-6-49 15" />
+    <g id="chloroplasts" fill="#76bd64" class="o"><ellipse cx="302" cy="492" rx="47" ry="27" /><ellipse cx="659" cy="447" rx="47" ry="27" /><ellipse cx="664" cy="285" rx="44" ry="25" /></g><g id="thylakoids" fill="none" stroke="#245f4d" stroke-width="5"><path d="M269 486h65m-65 13h65M626 441h65m-65 13h65M635 279h58m-58 12h58" /></g>
+    <g id="mitochondrion"><path class="o" fill="#e77d55" d="M289 435c-18-25 12-51 51-42 42 10 42 48 8 63-28 12-47 0-59-21Z" /><path fill="none" stroke="#ffe2aa" stroke-width="6" d="M301 420c13 18 21-17 34 1m-26 17c12-16 24 12 34-3" /></g>
+    <g id="golgi"><path class="o" fill="#61b9a7" d="M654 352c26-25 69-23 87-8-28 10-67 11-87 8Zm-7 23c29-21 78-20 98-1-36 12-77 10-98 1Zm6 22c26-19 70-18 88-2-31 12-68 10-88 2Z" /></g>
+    <circle id="peroxisome" class="o" fill="#8ecf94" cx="247" cy="355" r="18" />
+    <g id="plasmodesmata" fill="#f8e6b9" stroke="#6f432c" stroke-width="3"><circle cx="203" cy="295" r="8" /><circle cx="203" cy="330" r="8" /><circle cx="203" cy="365" r="8" /><circle cx="203" cy="400" r="8" /></g>
+  </g>
+  <g id="labels"><path class="l" d="M80 151 202 151" /><text class="t" x="25" y="145">Cell wall</text><path class="l" d="M78 185 229 185" /><text class="t" x="25" y="208">Plasma membrane</text>
+    <path class="l" d="M798 111 492 291" /><text class="t" x="805" y="105">Nucleus</text><path class="l" d="M798 142 425 287" /><text class="t" x="805" y="165">Nucleolus</text>
+    <path class="l" d="M94 289 285 347" /><text class="t" x="25" y="283">Rough ER +</text><text class="t" x="25" y="311">ribosomes</text><path class="l" d="M802 220 604 252" /><text class="t" x="808" y="224">Smooth ER</text>
+    <path class="l" d="M824 333 676 353" /><text class="t" x="830" y="338">Central vacuole</text><path class="l" d="M817 402 740 378" /><text class="t" x="823" y="408">Golgi apparatus</text>
+    <path class="l" d="M809 461 702 450" /><text class="t" x="815" y="466">Chloroplast</text><path class="l" d="M95 454 291 420" /><text class="t" x="25" y="460">Mitochondrion</text>
+    <path class="l" d="M96 540 200 399" /><text class="t" x="25" y="546">Plasmodesmata</text><path class="l" d="M85 358 231 355" /><text class="t" x="25" y="351">Peroxisome</text>
+  </g>
+</svg>

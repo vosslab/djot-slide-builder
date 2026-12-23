@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="562" viewBox="52 48 980 562" role="img" aria-labelledby="title desc">
+  <title id="title">Nuclear envelope and nuclear pore complex</title>
+  <desc id="desc">Schematic cross-section labels the outer and inner nuclear membranes, pore complex, cytoplasmic fibrils, nuclear basket, lamina, and rough ER.</desc>
+  <defs><style>.label{font:700 27px sans-serif;fill:#17324d}.small{font:500 23px sans-serif;fill:#17324d}.leader{fill:none;stroke:#17324d;stroke-width:3}.mem{fill:none;stroke:#d8aa55;stroke-width:18;stroke-linecap:round}</style></defs>
+  <text class="label" x="72" y="87">Cytoplasm</text>
+  <text class="label" x="290" y="585">Nucleoplasm</text>
+  <path class="mem" d="M82 268C185 249 282 282 382 266M578 266C654 280 701 263 760 269" />
+  <path class="mem" d="M82 357C185 338 282 371 382 355M578 355C654 369 701 352 760 358" />
+  <path d="M85 290C184 272 282 304 382 288M578 288C654 302 701 285 760 291M85 379C184 361 282 393 382 377M578 377C654 391 701 374 760 380" fill="none" stroke="#9ac3c8" stroke-width="5" />
+  <rect x="384" y="244" width="194" height="152" rx="52" fill="#94d0d0" stroke="#28799a" stroke-width="8" />
+  <rect x="425" y="252" width="112" height="136" rx="38" fill="#f7fbfc" stroke="#28799a" stroke-width="5" />
+  <ellipse cx="480" cy="257" rx="86" ry="27" fill="#6c6792" stroke="#4f4b78" stroke-width="6" />
+  <ellipse cx="480" cy="385" rx="86" ry="27" fill="#6c6792" stroke="#4f4b78" stroke-width="6" />
+  <path d="M450 244C432 207 412 194 394 171M470 241C456 203 451 183 449 156M491 241C491 201 501 180 517 151M511 244C532 208 550 193 569 177" fill="none" stroke="#d28b47" stroke-width="9" stroke-linecap="round" />
+  <path d="M446 397C437 430 419 449 400 465M465 410C461 443 453 466 440 485M493 410C499 444 510 466 528 486M514 397C528 430 546 448 568 461" fill="none" stroke="#6c6792" stroke-width="9" stroke-linecap="round" />
+  <path d="M126 431C176 394 203 458 252 420S328 447 366 418M123 469C174 432 207 493 258 458S328 482 369 453" fill="none" stroke="#596b93" stroke-width="7" />
+  <path d="M760 269C814 249 839 286 884 268S950 250 1005 271M760 291C814 271 839 308 884 290S950 272 1005 293" class="mem" />
+  <path d="M760 358C814 338 839 375 884 357S950 339 1005 360M760 380C814 360 839 397 884 379S950 361 1005 382" fill="none" stroke="#9ac3c8" stroke-width="5" />
+  <path d="M628 169L554 227" class="leader" /><text class="label" x="638" y="159">Nuclear pore complex</text>
+  <path d="M639 210L547 203" class="leader" /><text class="small" x="650" y="218">Cytoplasmic fibrils</text>
+  <path d="M645 438L555 461" class="leader" /><text class="label" x="657" y="448">Nuclear basket</text>
+  <path d="M157 204L181 262" class="leader" /><text class="small" x="70" y="190">Outer membrane</text>
+  <path d="M180 414L199 375" class="leader" /><text class="small" x="70" y="438">Inner membrane</text>
+  <path d="M191 514L236 473" class="leader" /><text class="label" x="72" y="540">Nuclear lamina</text>
+  <path d="M844 452L839 387" class="leader" /><text class="label" x="802" y="484">Rough ER</text>
+</svg>

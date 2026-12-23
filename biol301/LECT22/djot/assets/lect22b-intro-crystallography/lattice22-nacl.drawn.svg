@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 585" role="img" aria-labelledby="title desc">
+<title id="title">Alternating sodium and chloride ions in the rock-salt lattice</title>
+<desc id="desc">A perspective three-by-three-by-three cuboidal array shows alternating smaller blue sodium ions and larger orange chloride ions. A square face view shows a two-dimensional checkerboard of alternating charges. Each nearest neighbor is the opposite ion.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#142235"><rect x="25" y="25" width="680" height="565" rx="20" fill="#f5f9fa" stroke="#c7d6dd" stroke-width="2"/>
+<text x="365" y="68" text-anchor="middle" font-size="26" font-weight="700">Rock-salt structure in 3D</text><g id="wireframe" fill="none" stroke="#a8b8c1" stroke-width="1.7"><path d="M155 460 L355 460"/>
+<path d="M203 430 L403 430"/>
+<path d="M251 400 L451 400"/>
+<path d="M155 350 L355 350"/>
+<path d="M203 320 L403 320"/>
+<path d="M251 290 L451 290"/>
+<path d="M155 240 L355 240"/>
+<path d="M203 210 L403 210"/>
+<path d="M251 180 L451 180"/>
+<path d="M155 460 L155 240"/>
+<path d="M203 430 L203 210"/>
+<path d="M251 400 L251 180"/>
+<path d="M255 460 L255 240"/>
+<path d="M303 430 L303 210"/>
+<path d="M351 400 L351 180"/>
+<path d="M355 460 L355 240"/>
+<path d="M403 430 L403 210"/>
+<path d="M451 400 L451 180"/>
+<path d="M155 460 L251 400"/>
+<path d="M155 350 L251 290"/>
+<path d="M155 240 L251 180"/>
+<path d="M255 460 L351 400"/>
+<path d="M255 350 L351 290"/>
+<path d="M255 240 L351 180"/>
+<path d="M355 460 L451 400"/>
+<path d="M355 350 L451 290"/>
+<path d="M355 240 L451 180"/></g><g id="ion-lattice"><circle cx="451" cy="180" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="451" cy="290" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="403" cy="210" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="351" cy="180" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="451" cy="400" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="403" cy="320" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="355" cy="240" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="351" cy="290" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="303" cy="210" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="251" cy="180" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="403" cy="430" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="355" cy="350" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="351" cy="400" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="303" cy="320" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="255" cy="240" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="251" cy="290" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="203" cy="210" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="355" cy="460" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="303" cy="430" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="255" cy="350" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="251" cy="400" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="203" cy="320" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="155" cy="240" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/>
+<circle cx="255" cy="460" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="203" cy="430" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="155" cy="350" r="15" fill="#1769aa" stroke="#fff" stroke-width="3"/>
+<circle cx="155" cy="460" r="22" fill="#db5a27" stroke="#fff" stroke-width="3"/><text x="155" y="465" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Cl&#8315;</text></g>
+
+<g id="face-view"><rect x="740" y="25" width="335" height="565" rx="20" fill="#f5f9fa" stroke="#c7d6dd" stroke-width="2"/><text x="907" y="68" text-anchor="middle" font-size="26" font-weight="700">One lattice face</text><circle cx="795" cy="140" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="795" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="860" cy="140" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="860" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="925" cy="140" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="925" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="990" cy="140" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="990" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="795" cy="205" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="795" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="860" cy="205" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="860" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="925" cy="205" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="925" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="990" cy="205" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="990" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="795" cy="270" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="795" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="860" cy="270" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="860" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="925" cy="270" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="925" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="990" cy="270" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="990" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="795" cy="335" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="795" y="341" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="860" cy="335" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="860" y="341" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="925" cy="335" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="925" y="341" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="990" cy="335" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="990" y="341" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="795" cy="400" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="795" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="860" cy="400" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="860" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="925" cy="400" r="26" fill="#db5a27" stroke="#fff" stroke-width="4"/><text x="925" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl&#8315;</text>
+<circle cx="990" cy="400" r="21" fill="#1769aa" stroke="#fff" stroke-width="4"/><text x="990" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Na&#8314;</text>
+<circle cx="785" cy="520" r="13" fill="#1769aa"/><text x="810" y="527" font-size="18">Na&#8314;  smaller</text><circle cx="925" cy="520" r="17" fill="#db5a27"/><text x="950" y="527" font-size="18">Cl&#8315;  larger</text></g></g></svg>

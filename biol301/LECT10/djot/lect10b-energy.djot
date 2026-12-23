@@ -26,7 +26,7 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, sections 6.1-6.4.
+OpenStax, _Biology 2e_, sections 6.1-6.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -41,7 +41,7 @@ The activation-energy and allosteric-regulation objectives are for next period: 
 
 @left
 
-![Orange circle crossed by a large yellow lightning bolt with a dark offset shadow](assets/lect10b-energy/image_001.png)
+![A schematic shows potential energy changing to motion and heat](assets/lect10b-energy/energy-definition.drawn.svg)
 
 @right
 
@@ -60,7 +60,7 @@ The activation-energy and allosteric-regulation objectives are for next period: 
 
 @right
 
-![Four colored blocks are connected from left to right by arrows, with a label above each step](assets/lect10b-energy/image_002.jpg)
+![Four substrates A through D connect in sequence, with one enzyme at each reaction](assets/lect10b-energy/pathway.drawn.svg)
 
 @speaker-notes
 
@@ -85,31 +85,23 @@ Trace A through D. At each arrow, name the reaction and the enzyme that catalyze
 
 @right
 
-![A dense metabolic pathway map has a boxed glucose breakdown sequence at upper right](assets/lect10b-energy/image_003.png)
+![A schematic follows glucose through glycolysis and oxidation to carbon dioxide and water, capturing energy in ATP](assets/lect10b-energy/glucose-pathway.drawn.svg)
 
 === layout: one-panel
 
-# *Complete Set of Metabolic Pathways &#8211; All Organisms*
+# *Metabolic Pathways Across Organisms*
 
 @body
 
-![A multicolored metabolic pathway chart fills the page with many connected reaction steps](assets/lect10b-energy/image_004.png)
-
-@citation
-
-[_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+![A schematic network connects sugars, amino acids, lipids, nucleotides, breakdown and biosynthesis](assets/lect10b-energy/metabolic-network.drawn.svg)
 
 === layout: one-panel
 
-# *Complete Set of Metabolic Pathways &#8211; Human Only*
+# *Metabolic Pathways in Human Cells*
 
 @body
 
-![A green metabolic pathway chart shows many connected reaction steps across the page](assets/lect10b-energy/image_005.png)
-
-@citation
-
-[_http\://www.genome.jp/kegg/pathway/map/map01100.html_](http://www.genome.jp/kegg/pathway/map/map01100.html)
+![A schematic human cell links food fuels to ATP and cell products, with heat and waste released](assets/lect10b-energy/human-metabolism.drawn.svg)
 
 === layout: two-panels
 
@@ -182,7 +174,7 @@ Ask students to trace H to the three-residue polymer and OH to monomer 4. Distin
 
 @left
 
-![A diver stands on a high platform as others climb from the water and one dives](assets/lect10b-energy/image_008.jpg)
+![A diver moves from a high platform toward the water, converting potential energy to motion](assets/lect10b-energy/diver-energy.drawn.svg)
 
 @right
 
@@ -224,7 +216,7 @@ Which of the following is an example of potential rather than kinetic energy?
 
 @left
 
-![Two bear photos contrast sitting in shallow water with splashing forward, with red heat arrows above](assets/lect10b-energy/image_009.jpg)
+![Schematic resting and moving bears release heat; motion also appears in the moving bear](assets/lect10b-energy/bear_energy.drawn.svg)
 
 @right
 
@@ -265,7 +257,9 @@ Follow panels (a) and (b) from chemical energy to products and released heat. En
 
 @body
 
-![A child on a sled is shown at three positions along a rising track, with blank energy labels](assets/lect10b-energy/image_010.png)
+![A sled appears at three positions on an uphill track beside blank energy-response spaces](assets/lect10b-energy/sled-stages.drawn.svg)
+
+At each position, predict which energy form is greater.
 
 === layout: one-panel
 
@@ -273,7 +267,7 @@ Follow panels (a) and (b) from chemical energy to products and released heat. En
 
 @body
 
-![A roller coaster track descends through a loop and rises again, with four numbered positions and blank labels](assets/lect10b-energy/image_011.png)
+![A roller coaster path has four positions paired with qualitative potential and kinetic energy bars whose total stays constant](assets/lect10b-energy/coaster-energy.drawn.svg)
 
 === layout: multiple-choice
 
@@ -306,21 +300,29 @@ For living organisms, which of the following is an important consequence of the 
 
 @body
 
-![Two particle boxes and two brick piles show scattered and arranged patterns beside a time arrow](assets/lect10b-energy/image_012.png)
+![Particles spread from a concentrated arrangement to a more dispersed arrangement](assets/lect10b-energy/entropy-particles.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![A close view of a green aloe rosette shows pointed leaves curling around its center](assets/lect10b-energy/image_013.jpg)
+![A schematic cell uses incoming matter and energy to maintain local structure while releasing heat and waste](assets/lect10b-energy/living-order.drawn.svg)
 
-=== layout: one-panel
+@speaker-notes
+
+Living systems maintain local order using incoming matter and energy while releasing heat and waste.
+
+=== layout: big-image
 
 
-@body
+@image
 
-![A spiny red and white sphere appears beside a green layered rosette with a central opening](assets/lect10b-energy/image_014.jpg)
+![A schematic cell maintains local order while heat and waste enter more dispersed surroundings](assets/lect10b-energy/entropy-system.drawn.svg)
+
+@caption
+
+A cell can maintain local order while total entropy across the cell and surroundings increases.
 
 === layout: multiple-choice
 
@@ -420,7 +422,7 @@ No. Forward and reverse reactions can both continue at equal rates. There is no 
 
 @left
 
-![Labeled free-energy changes during a spontaneous process](assets/lect10b-energy/free_energy_system.svg)
+![A spontaneous change moves from higher to lower free energy with negative Delta G](assets/lect10b-energy/free-energy-system.drawn.svg)
 
 @right
 
@@ -430,15 +432,12 @@ Spontaneous change lowers free energy (&#8710;G < 0), increases stability, and m
 
 @left
 
-![Three labeled examples of spontaneous energy change](assets/lect10b-energy/energy_change_examples.svg)
+![Three schematic changes show a diver descending, particles diffusing and products forming](assets/lect10b-energy/free-energy-examples.drawn.svg)
 
 @right
 
 The arrows show three changes toward lower free energy: gravitational motion as the diver descends, diffusion as particles spread out, and a chemical reaction as reactants become products.
 
-@citation
-
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -470,7 +469,7 @@ The vertical axis is free energy (G); the horizontal axis is reaction progress, 
 
 @body
 
-![A cellular respiration diagram traces glucose through glycolysis, the Krebs cycle, and electron transport](assets/lect10b-energy/image_018.png)
+![A schematic follows glucose and oxygen through respiration to carbon dioxide, water, ATP and heat](assets/lect10b-energy/respiration-overview.drawn.svg)
 
 === layout: two-panels
 
@@ -478,7 +477,7 @@ The vertical axis is free energy (G); the horizontal axis is reaction progress, 
 
 @left
 
-![A cellular respiration diagram traces glucose through glycolysis, the Krebs cycle, and electron transport](assets/lect10b-energy/image_018.png)
+![A schematic follows glucose and oxygen through respiration to carbon dioxide, water, ATP and heat](assets/lect10b-energy/respiration-overview.drawn.svg)
 
 @right
 
@@ -568,7 +567,7 @@ The vertical axis is free energy (G); the horizontal axis is reaction progress, 
 
 @left
 
-![A chloroplast diagram links sunlight, water, and carbon dioxide to the light reactions and Calvin cycle](assets/lect10b-energy/image_020.png)
+![A schematic links light reactions to carbon fixation as light energy supports sugar production](assets/lect10b-energy/photosynthesis-overview.drawn.svg)
 
 @right
 
@@ -631,7 +630,7 @@ Which of the following types of reactions would decrease the entropy within a ce
 
 @left
 
-![Water flows between two reservoirs through a turbine beside a lit bulb, then appears level with the bulb off](assets/lect10b-energy/image_021.jpg)
+![A finite water-level difference turns a turbine until the two reservoirs reach equilibrium](assets/lect10b-energy/reservoir_closed.drawn.svg)
 
 @right
 
@@ -642,7 +641,7 @@ In an isolated system, water flows downhill and can turn the turbine while free 
 
 @left
 
-![Water from a tap flows into a reservoir and turns a turbine beside a lit bulb](assets/lect10b-energy/image_022.jpg)
+![Incoming water maintains flow through a turbine connected to a generator](assets/lect10b-energy/reservoir_open.drawn.svg)
 
 @right
 
@@ -652,7 +651,7 @@ In this open hydroelectric system, incoming water maintains the flow through the
 
 @left
 
-![Water from a tap passes through three stepped turbines, with a lit bulb above the flow](assets/lect10b-energy/image_023.jpg)
+![Incoming water flows through three turbines, with energy released at each drop](assets/lect10b-energy/reservoir_multistep.drawn.svg)
 
 @right
 
@@ -688,7 +687,7 @@ Incoming water drives flow through three successive turbines. Each step releases
 
 @left
 
-![A chemical structure diagram shows three linked phosphate groups, a five-sided ring, and a two-ring group](assets/lect10b-energy/image_024.png)
+![ATP parts include adenine, ribose and alpha, beta and terminal gamma phosphate groups](assets/lect10b-energy/atp_structure.drawn.svg)
 
 @right
 
@@ -704,7 +703,7 @@ Incoming water drives flow through three successive turbines. Each step releases
 
 @left
 
-![A chemical structure diagram shows three linked phosphate groups, a five-sided ring, and a two-ring group](assets/lect10b-energy/image_024.png)
+![ATP parts include adenine, ribose and alpha, beta and terminal gamma phosphate groups](assets/lect10b-energy/atp_structure.drawn.svg)
 
 @right
 
@@ -745,15 +744,12 @@ Point to ATP's terminal gamma phosphate. Hydrolysis uses water and produces ADP 
 
 @image
 
-![Glutamine synthesis coupled to ATP hydrolysis, with the reaction steps and net free-energy change labeled](assets/lect10b-energy/atp_coupled_glutamine.svg)
+![ATP transfers a phosphate to glutamate; ammonia displaces phosphate to form glutamine, with free-energy changes shown](assets/lect10b-energy/atp_coupling.drawn.svg)
 
 @caption
 
 Glutamate and ammonia form glutamine; ATP transfers its terminal phosphate, and the combined reaction has a negative net &#8710;G.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
@@ -781,15 +777,12 @@ Add the free-energy changes shown. Ask students to identify the ATP-dependent ph
 
 @image
 
-![Labeled examples of ATP-powered solute transport and vesicle movement by a motor protein](assets/lect10b-energy/cellular_work_examples.svg)
+![ATP-powered examples show solute transport by a pump and vesicle movement by a motor protein](assets/lect10b-energy/cellular_work.drawn.svg)
 
 @caption
 
 ATP phosphorylation supports transport-protein movement of a solute; ATP binding and hydrolysis power motor-protein movement along a cytoskeletal track.
 
-@citation
-
-Copyright 2006 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @speaker-notes
 
@@ -799,7 +792,7 @@ Point to the transport protein and solute above, then the vesicle, motor protein
 
 @left
 
-![Curved arrows connect an incoming yellow zigzag to a yellow burst and blue oval, then an outgoing zigzag](assets/lect10b-energy/image_029.jpg)
+![A schematic cycle links catabolism, ATP formation, cellular work and heat release](assets/lect10b-energy/energy_cycle.drawn.svg)
 
 @right
 

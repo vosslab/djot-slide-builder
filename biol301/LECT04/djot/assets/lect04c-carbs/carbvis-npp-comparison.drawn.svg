@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Annual net primary production on land and in the ocean</title>
+  <desc id="desc">A shared zero-to-sixty scale compares 56.4 billion metric tons of carbon per year on land with 48.5 billion metric tons in the ocean.</desc>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #17324D; }
+    .unit { font-size: 28px; font-weight: 600; }
+    .category { font-size: 38px; font-weight: 700; }
+    .value { font-size: 43px; font-weight: 700; }
+    .tick { font-size: 25px; fill: #4D6578; }
+  </style>
+  <text class="unit" x="310" y="74">billion metric tons of carbon per year</text>
+
+  <g stroke="#B8C6CE" stroke-width="2">
+    <path d="M310 115V485 M530 115V485 M750 115V485 M970 115V485" stroke-dasharray="5 9"/>
+  </g>
+  <path d="M310 112V486" stroke="#536C7A" stroke-width="3"/>
+
+  <text class="category" x="54" y="235">Land</text>
+  <text class="category" x="54" y="415">Ocean</text>
+
+  <rect x="310" y="164" width="620.4" height="92" rx="14" fill="#2D8063"/>
+  <rect x="310" y="344" width="533.5" height="92" rx="14" fill="#3977A8"/>
+
+  <text class="value" x="951" y="226">56.4</text>
+  <text class="value" x="864" y="406">48.5</text>
+
+  <path d="M310 486H970" stroke="#536C7A" stroke-width="3"/>
+  <g stroke="#536C7A" stroke-width="3">
+    <path d="M310 480V495 M530 480V495 M750 480V495 M970 480V495"/>
+  </g>
+  <g class="tick" text-anchor="middle">
+    <text x="310" y="532">0</text>
+    <text x="530" y="532">20</text>
+    <text x="750" y="532">40</text>
+    <text x="970" y="532">60</text>
+  </g>
+</svg>

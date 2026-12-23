@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic of a rod-shaped bacterium</title>
+  <desc id="desc">An original simplified bacterium diagram labels capsule, cell wall, plasma membrane, nucleoid, ribosomes, fimbriae, and flagellum. It is not a micrograph.</desc>
+  <defs>
+    <style>
+      .outline{stroke:#16324f;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}.leader{fill:none;stroke:#16324f;stroke-width:4;stroke-linecap:round}.label{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:29px;fill:#162b3d;font-weight:700}.small{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:22px;fill:#3c5368}.dot{fill:#7147a8;stroke:#4d2f78;stroke-width:2}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16324f"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="700" fill="#ffffff"/>
+  <g id="cell" transform="translate(90,125)">
+    <path id="flagellum" d="M492 315 C650 385 565 470 700 495 C810 515 760 590 900 560" class="leader" stroke="#ed9b33" stroke-width="14"/>
+    <path d="M484 320 C640 392 555 480 695 505 C805 525 755 600 905 570" class="leader" stroke="#16324f" stroke-width="3"/>
+    <g id="fimbriae" stroke="#ed9b33" stroke-width="8" stroke-linecap="round">
+      <path d="M95 116l-45-38M72 154l-55-20M64 196l-55 5M72 238l-50 25M100 278l-40 44M150 304l-18 58M216 315l2 60M285 310l24 55M350 290l48 40M400 255l55 22M420 205l60-2M407 155l55-27M367 120l41-47M310 99l18-56M244 92l-2-57M177 98l-25-54M125 118l-40-45"/>
+    </g>
+    <rect id="capsule" x="70" y="100" width="365" height="220" rx="110" fill="#f6c85f" class="outline"/>
+    <rect id="cell-wall" x="88" y="118" width="329" height="184" rx="92" fill="#f8dec0" stroke="#bf6b2f" stroke-width="9"/>
+    <rect id="plasma-membrane" x="107" y="137" width="291" height="146" rx="73" fill="#c9e7e3" stroke="#167a8a" stroke-width="9"/>
+    <path id="nucleoid" d="M178 185c23-36 76-45 116-21 30 18 25 45 8 63-14 16-2 29-22 40-25 14-57 2-75-15-23-22-49-25-47-49 1-9 10-12 20-18z" fill="#b99be6" stroke="#6b4aa1" stroke-width="7"/>
+    <path d="M186 204c27-21 52 16 79-3 24-17-8-32 18-40M174 234c20-18 43 19 72-2 27-20-9-27 20-49M205 259c9-24 41 5 65-11" fill="none" stroke="#6b4aa1" stroke-width="5" stroke-linecap="round"/>
+    <g id="ribosomes"><circle cx="142" cy="180" r="7" class="dot"/><circle cx="158" cy="251" r="7" class="dot"/><circle cx="190" cy="155" r="7" class="dot"/><circle cx="220" cy="275" r="7" class="dot"/><circle cx="275" cy="154" r="7" class="dot"/><circle cx="324" cy="185" r="7" class="dot"/><circle cx="349" cy="249" r="7" class="dot"/><circle cx="310" cy="270" r="7" class="dot"/><circle cx="135" cy="226" r="7" class="dot"/></g>
+  </g>
+  <g id="callouts">
+    <path d="M500 262L685 160H795" class="leader"/><text x="812" y="169" class="label">Capsule</text>
+    <path d="M480 285L685 218H795" class="leader"/><text x="812" y="227" class="label">Cell wall</text>
+    <path d="M465 314L685 276H795" class="leader"/><text x="812" y="285" class="label">Plasma membrane</text>
+    <path d="M355 342L670 340H795" class="leader"/><text x="812" y="349" class="label">Nucleoid (DNA region)</text>
+    <path d="M257 310L650 405H795" class="leader"/><text x="812" y="414" class="label">Ribosomes</text>
+    <path d="M150 275L650 470H795" class="leader"/><text x="812" y="479" class="label">Fimbriae</text>
+    <path d="M582 462L670 535H795" class="leader"/><text x="812" y="544" class="label">Flagellum</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img"><title>Hydrolysis splits a four-unit chain into three and one</title><desc>Schematic count model: water supplies H and OH to the two ends exposed when a four-unit chain separates into three-unit and one-unit fragments. The original outer end groups remain.</desc><style>
+  .unit { fill: #dcecf5; stroke: #3977a8; stroke-width: 4; }
+  .bond { stroke: #17324d; stroke-width: 5; stroke-linecap: round; }
+  .unit-label { fill: #17324d; font: 600 28px "Atkinson Hyperlegible Next", sans-serif; text-anchor: middle; }
+  .chem { fill: #17324d; font: 600 34px "Atkinson Hyperlegible Next", sans-serif; }
+  .water-part { fill: #c85f4a; font: 700 32px "Atkinson Hyperlegible Next", sans-serif; }
+  .row-label { fill: #5d7183; font: 600 24px "Atkinson Hyperlegible Next", sans-serif; }
+  .arrow { fill: none; stroke: #17324d; stroke-width: 5; marker-end: url(#arrow); }
+</style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#17324d"/></marker></defs><text class="row-label" x="130" y="145">BEFORE</text><text class="row-label" x="594" y="190">O bridge</text><path class="bond" d="M428 250 H447"/><path class="bond" d="M523 250 H542"/><path class="bond" d="M598 250 H610"/><path d="M598 250 H610" stroke="#c85f4a" stroke-width="8" stroke-dasharray="5 5"/><path class="bond" d="M633 250 H627"/><text class="chem" x="610" y="262">O</text><circle class="unit" cx="390" cy="250" r="38"/><text class="unit-label" x="390" y="260">1</text><circle class="unit" cx="485" cy="250" r="38"/><text class="unit-label" x="485" y="260">2</text><circle class="unit" cx="580" cy="250" r="38"/><text class="unit-label" x="580" y="260">3</text><circle class="unit" cx="675" cy="250" r="38"/><text class="unit-label" x="675" y="260">4</text>
+<text class="chem" x="245" y="262">HO-</text>
+<text class="chem" x="725" y="262">-OH</text>
+<text class="chem" x="885" y="262">+</text>
+<text class="water-part" x="945" y="262">H2O</text>
+<path class="arrow" d="M720 350 C720 420 720 420 720 465"/>
+<text class="row-label" x="130" y="505">AFTER</text><path class="bond" d="M238 590 H257"/><path class="bond" d="M333 590 H352"/><circle class="unit" cx="200" cy="590" r="38"/><text class="unit-label" x="200" y="600">1</text><circle class="unit" cx="295" cy="590" r="38"/><text class="unit-label" x="295" y="600">2</text><circle class="unit" cx="390" cy="590" r="38"/><text class="unit-label" x="390" y="600">3</text>
+<text class="chem" x="55" y="602">HO-</text>
+<text class="chem" x="435" y="602">-OH</text>
+<text class="chem" x="610" y="602">+</text>
+<text class="water-part" x="665" y="602">H-</text><circle class="unit" cx="805" cy="590" r="38"/><text class="unit-label" x="805" y="600">4</text>
+<text class="chem" x="855" y="602">-OH</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="421" viewBox="77 108 775 421" role="img" aria-labelledby="title desc">
+<title id="title">Schematic cargo movement through the Golgi</title>
+<desc id="desc">A cargo dot enters the cis face, moves through flattened Golgi cisternae, and reaches the trans face. No destination is shown.</desc>
+<defs><style>.t{font:700 32px 'Atkinson Hyperlegible Next',sans-serif;fill:#17324d}.s{font:500 25px 'Atkinson Hyperlegible Next',sans-serif;fill:#17324d}</style><marker id="tip" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#d24b43"/></marker></defs>
+<path d="M225 174 C320 126 545 126 642 174" fill="none" stroke="#149081" stroke-width="24" stroke-linecap="round"/>
+<path d="M200 242 C318 193 548 193 665 242" fill="none" stroke="#149081" stroke-width="24" stroke-linecap="round"/>
+<path d="M190 310 C314 262 550 262 675 310" fill="none" stroke="#149081" stroke-width="24" stroke-linecap="round"/>
+<path d="M200 378 C319 330 547 330 665 378" fill="none" stroke="#149081" stroke-width="24" stroke-linecap="round"/>
+<path d="M225 446 C320 398 545 398 642 446" fill="none" stroke="#149081" stroke-width="24" stroke-linecap="round"/>
+<path d="M95 310 H780" stroke="#d24b43" stroke-width="8" fill="none" marker-end="url(#tip)"/>
+<circle cx="245" cy="310" r="17" fill="#d24b43"/><circle cx="430" cy="310" r="17" fill="#d24b43"/><circle cx="625" cy="310" r="17" fill="#d24b43"/>
+<text x="112" y="510" class="t">cis face</text><text x="686" y="510" class="t">trans face</text>
+</svg>

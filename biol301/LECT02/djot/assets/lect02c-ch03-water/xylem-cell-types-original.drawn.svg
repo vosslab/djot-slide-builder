@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="628.948" height="400.247" viewBox="135.691 78.826 628.948 400.247">
+<title>Two water-conducting cell types</title>
+<desc>Original schematic compares a narrow tracheid with a wider vessel element. Both conduct water through xylem; the drawing is not to scale.</desc>
+<rect width="900" height="560" fill="none" />
+<g font-family="sans-serif" fill="#172b45" stroke="#315a70">
+ <text x="245" y="105" text-anchor="middle" font-size="27" font-weight="700" stroke="none">Tracheid</text>
+ <path d="M170 150L310 150L335 410L240 470L145 410Z" fill="#e8f3f6" stroke-width="5" />
+ <path d="M181 168L298 168L320 396L240 445L160 396Z" fill="none" stroke-width="3" />
+ <g fill="#5598b1" stroke="none"><circle cx="206" cy="222" r="6" /><circle cx="277" cy="270" r="6" /><circle cx="207" cy="326" r="6" /><circle cx="269" cy="382" r="6" /></g>
+ <text x="655" y="105" text-anchor="middle" font-size="27" font-weight="700" stroke="none">Vessel elements</text>
+ <rect x="560" y="150" width="190" height="130" rx="18" fill="#e8f3f6" stroke-width="5" /><rect x="560" y="290" width="190" height="130" rx="18" fill="#e8f3f6" stroke-width="5" />
+ <path d="M655 400V170" fill="none" stroke="#267d9d" stroke-width="6" /><path d="M640 190L655 160L670 190" fill="#267d9d" stroke="none" />
+ <g fill="#5598b1" stroke="none"><circle cx="592" cy="220" r="6" /><circle cx="720" cy="250" r="6" /><circle cx="592" cy="350" r="6" /><circle cx="720" cy="380" r="6" /></g>
+ </g></svg>

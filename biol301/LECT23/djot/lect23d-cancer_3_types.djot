@@ -11,7 +11,6 @@ color-theme: genetics
 ## Dr. Neil Voss
 
 ## April 20, 2027
-
 === layout: bookend
 
 # Learning Objectives
@@ -25,7 +24,6 @@ color-theme: genetics
 @citation
 
 OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
-
 === layout: one-panel
 
 # *Cancer Outline*
@@ -38,74 +36,53 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 - What types of cancer are there?
 - What causes cancer?
 - How do you treat cancer?
-
 === layout: section
 
 # What are some types of cancer that you can name?
-
-=== layout: two-panels
-
-# *Historical Cancer Types Snapshot*
-
-@left
-
-Examples named on the original slide include:
-
-Breast, lung, prostate, skin cancer (melanoma), and leukemia.
-
-@right
-
-- Lymphoma
-- Colon
-
 === layout: section
 
 # Incidence of Cancer
+=== layout: one-panel
 
-=== layout: two-panels
+# Types of Cancers
 
-# *Types of Cancers*
+@body
 
-@left
+{table-style=standard}
+| Class | Begins in |
+| --- | --- |
+| Carcinoma | Epithelial cells: linings and glands |
+| Sarcoma | Connective or supporting tissue: bone and muscle |
+| Leukemia | Blood-forming tissue |
+| Lymphoma | Lymphocytes or lymphatic tissue |
 
-- Broad cancer classes are named for the tissue or cell where they begin.
-  - Carcinomas begin in lining cells (epithelial cells).
-  - Sarcomas begin in connective or other supporting tissues.
-  - Leukemias begin in blood-forming tissues.
-  - Lymphomas begin in lymphocytes, a kind of white blood cell.
+A cancer's *site* tells where it is found; its *cell or tissue of origin* identifies its class.
 
-@right
+For example, a lung tumor can have different origins. The organ name alone does not classify it.
 
-![Table grouping epithelial, connective, lymphoid, neural, and mixed origins with tissue types and example malignant tumors](assets/lect23d-cancer_3_types/image_001.png)
+@citation
 
+OpenStax, _Biology 2e_, sections 10.4 and 16.7.
 === layout: two-panels
 
 # Classify by Tissue of Origin
 
 @left
 
-{table-style=standard}
-| Report | Origin clue |
-| --- | --- |
-| A | Breast duct lining |
-| B | Connective tissue |
-| C | Blood-forming cells in bone marrow |
-| D | Lymphocytes |
-| E | Lung only |
-| F | Skin only |
+- A. Malignant cells line a breast duct.
+- B. Tumor cells formed bone matrix in bone.
+- C. Abnormal blood-forming cells multiply in marrow.
+- D. A clone of B lymphocytes grows in a lymph node.
 
 @right
 
-Which reports support a class? Where is more evidence needed?
+- E. Tumor cells form glands in colon lining.
+- F. Malignant cells arise in a bronchial epithelial lining.
+- G. A malignant tumor begins in fibrous connective tissue.
 
-1. Solo, 2 min: Choose a class or name the missing evidence.
-2. Partners, 2 min: Compare and explain your choices.
-3. Revise, 1 min: Keep your first answer; revise one with a reason.
+Choose a class for each. Solo, 2 min: classify. Partners, 2 min: compare tissue evidence. Revise one answer with a reason, 1 min.
 
-@speaker-notes
-
-After the existing tissue-type overview, have students commit individually before discussing. Emphasize that the labels describe broad origins. They are not a clinical diagnosis. The two site-only reports cannot be classified from the organ name because the tissue or cell of origin is not given.
-
+Which words identify cell or tissue origin? Which only name a place?
 === layout: one-panel
 
 # Classification Feedback
@@ -113,226 +90,206 @@ After the existing tissue-type overview, have students commit individually befor
 @body
 
 {table-style=standard}
-| Origin clue | Broad class |
-| --- | --- |
-| Cells lining a breast duct (epithelial tissue) | Carcinoma |
-| Connective or supporting tissue | Sarcoma |
-| Blood-forming cells in bone marrow | Leukemia |
-| Lymphocytes, a kind of white blood cell | Lymphoma |
-| Lung or skin named, but no tissue or cell of origin given | Not enough evidence |
+| Clue | Class | Tissue evidence |
+| --- | --- | --- |
+| A, E, F | *Carcinoma* | Duct and bronchial linings are epithelium; colon glands are epithelial (adenocarcinoma). |
+| B, G | *Sarcoma* | Bone-forming tumor (osteosarcoma); fibrous connective tissue. |
+| C | *Leukemia* | Blood-forming cells in marrow. |
+| D | *Lymphoma* | B lymphocytes growing in lymphatic tissue. |
 
-Revise any answer based on an organ name alone. Broad classes follow the tissue or cell where the cancer begins.
-
-@speaker-notes
-
-Ask pairs to name the clue that changed or strengthened their classification. Keep this at the level of broad tissue origin, not individual diagnosis. Check that students can distinguish an organ location from evidence about the cells where a cancer began.
-
+The organ or body location alone is not enough; the origin clue supports the class.
 === layout: one-panel
 
+# Counts and Rates Answer Different Questions
 
 @body
 
-![Paired horizontal bars compare annual new cancer cases and deaths in thousands across tissue groups in a historical chart.](assets/lect23d-cancer_3_types/cancer-origin-chart.svg)
+*Count*: estimated number of diagnoses or deaths in a population and period.
+
+*Rate*: events relative to a population denominator. Age-adjusted rates help compare populations with different age structures.
+
+*Incidence* counts new diagnoses; *mortality* counts deaths.
+
+The next two tables compare historical U.S. rates with projected 2021 case and death counts. They use different years and units; each table gives its dates and denominator.
+=== layout: one-panel
+
+# Incidence: Rate and Estimated Case Count
+
+@body
+
+{table-style=comparison column-widths="1.7,1.2,1.45,1.55"}
+| Cancer site | Sex group | Age-adjusted rate | Projected cases |
+| --- | --- | --- | --- |
+| Female breast | Female | 126.0 | 281,550 |
+| Lung and bronchus | Both sexes | 58.4 | 235,760 |
+| Prostate | Male | 104.6 | 248,530 |
+
+U.S. rate per 100,000 people in the stated sex group, 2013-2017. Projected U.S. invasive cases in 2021, rounded to the nearest 10.
+
+Why does a rate not determine the projected case count by itself?
 
 @citation
 
-Source: Molecular Biology of the Cell, 4th Edition.
-
-=== layout: big-image
-
-@image
-
-![Table lists cancer sites with 2015-2019 incidence rates per 100,000 and case counts](assets/lect23d-cancer_3_types/image_003.png)
-
-@caption
-
-Incidence counts new cases. A rate per 100,000 and a total case count measure different things. Which site has the higher rate? Does that alone tell you which has more cases?
+Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-33. doi:10.3322/caac.21654.
 
 @speaker-notes
 
-Incidence is the number of new cases in a population during a specified period. A rate expresses that occurrence per 100,000 people. A case count is the total number of new cases. For 2015-2019, female breast is 128.1 per 100,000 with 1,269,223 cases. Lung/bronchus is 56.3 per 100,000 with 1,116,081 cases. A rate alone cannot determine a total count because the population size represented is needed. Here the table supplies counts separately. Keep the historical period and original values visible. The retained image has no source credit or population definition, so the exact population represented by the rates is uncertain. Do not infer a more specific source or denominator.
+The article appeared in the January 2021 print issue. Compare the denominators before interpreting the values: a rate describes events relative to the stated sex-group population, while the projected count depends on the number and age distribution of people in that population. The female breast and male prostate rates are sex-specific; the lung and bronchus rate covers both sexes. The age-adjusted historical rates and projected 2021 counts have different time references, and their values are not interchangeable.
+=== layout: one-panel
 
-=== layout: big-image
+# Mortality: Rate and Estimated Death Count
 
-@image
+@body
 
-![Table lists cancer sites with 2015-2019 death rates per 100,000 and case counts](assets/lect23d-cancer_3_types/image_004.png)
+{table-style=comparison column-widths="1.7,1.2,1.45,1.55"}
+| Cancer site | Sex group | Age-adjusted rate | Projected deaths |
+| --- | --- | --- | --- |
+| Female breast | Female | 20.1 | 43,600 |
+| Lung and bronchus | Both sexes | 38.5 | 131,880 |
+| Prostate | Male | 19.0 | 34,130 |
 
-@caption
+U.S. rate per 100,000 people in the stated sex group, 2014-2018. Projected U.S. deaths in 2021, rounded to the nearest 10.
 
-Mortality rates, 2015-19. Which is higher, lung/bronchus or female breast, and what is its value in deaths per 100,000?
-
-@speaker-notes
-
-Key (mortality): Lung/bronchus is 36.7 and female breast is 19.9 deaths per 100,000 for the displayed period, 2015-2019. The table also gives counts, which are not rates. The retained image has no source credit or population definition; preserve that uncertainty.
-
-=== layout: big-image
-
-@image
-
-![Dense table lists five-year relative survival percentages by cancer site, stage, and distance of spread](assets/lect23d-cancer_3_types/image_005.png)
-
-@caption
-
-Five-year relative survival for cases diagnosed 2003-09. For breast cancer, compare local (99%) with distant (24%).
+What can these population measures tell us about one person's prognosis?
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2014_, citing SEER cases diagnosed 2003-2009 and followed through 2010.
+Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-33. doi:10.3322/caac.21654.
 
 @speaker-notes
 
-Key (stage): The breast row is 99% local and 24% distant. These are group-level five-year relative survival estimates by stage at diagnosis, not predictions for an individual. Local means confined to the organ of origin; distant means spread to remote sites.
-
+The article appeared in the January 2021 print issue. The rates and projected counts describe population patterns, not an individual's outcome or prognosis. These sites use different stated sex groups, and counts depend on population size and age distribution. Mortality means deaths; incidence means new diagnoses. Age-adjusted historical death rates (2014-2018) and projected 2021 deaths describe different time windows. Do not infer that the largest population count predicts an individual patient's course.
 === layout: two-panels
 
-# *Survival Trends Need Context*
+# Survival differs with stage at diagnosis
 
 @left
 
-![Compact table of five-year relative survival rates across cancer sites and three diagnosis periods](assets/lect23d-cancer_3_types/image_006.png)
+![Historical five-year relative survival for US lung and bronchus cancer, all stages and selected stages at diagnosis](assets/lect23d-cancer_3_types/counts23-03-lung-survival.svg)
 
 @right
 
-- All sites rise from 49% (1975-77) to 68% (2003-09).
-- Treatment advances could contribute; this trend alone cannot isolate causes.
-- Earlier diagnosis can raise measured survival time without delaying death (lead-time bias).
+Localized means found only where the cancer began; distant means it has spread to remote sites.
+
+Evidence check: How does the distant-stage estimate compare with the localized estimate? Give one reason the all-stage value falls between them.
+
+*Reasoning:* The values are group estimates. The all-stage result combines people diagnosed at different extents of disease; it is not an individual prediction.
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2014_. Lead-time bias: National Cancer Institute.
+Siegel et al., _CA Cancer J Clin._ 2021;71:7-33. doi:10.3322/caac.21654.
 
 @speaker-notes
 
-Key (trend): The all-sites five-year relative survival estimate rises 19 percentage points across the displayed diagnosis periods. Survival trends alone do not establish why; treatment advances could contribute, while lead-time bias can increase measured survival from diagnosis without changing time of death. This figure does not isolate either effect.
-American Cancer Society, _Cancer Facts & Figures 2014_; National Cancer Institute, "What Screening Statistics Mean," https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean (lead-time bias).
+Relative survival compares observed survival with expected survival in a similar general population.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+@body
 
-![Paired line charts plot actual and projected cancer deaths in blue and red for men and women](assets/lect23d-cancer_3_types/image_007.jpg)
+![Five-year relative survival by stage](assets/lect23d-cancer_3_types/plots23-13-stage-survival.svg)
 
-@caption
-
-Blue shows actual deaths; red shows projected deaths at 1990/1991 rates. What gap appears by 2007?
+Which cancer shows the largest local-to-distant gap?
 
 @citation
 
-American Cancer Society, _Cancer Statistics 2011_, Figure 7, https://doi.org/10.3322/caac.20121.
+NCI SEER Cancer Statistics Review (2013), stage table.
 
-@speaker-notes
+=== layout: one-panel
 
-Key (projection): The figure labels 649,300 fewer deaths for men from 1991-2007 and 248,600 for women from 1992-2007, relative to the rate-held-constant projection. Those totals compare actual counts with a counterfactual projection; they are not observed individual outcomes.
+@body
 
-=== layout: big-image
+![Five-year relative survival by diagnosis period](assets/lect23d-cancer_3_types/plots23-14-survival-periods.svg)
 
-@image
-
-![Line graph compares female cancer death rates by site across years from 1930 to 2010](assets/lect23d-cancer_3_types/image_008.png)
-
-@caption
-
-Female cancer death rates, 1930-2010. When does lung/bronchus pass breast?
+Which lines rise most? Does this comparison identify why?
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2014_.
+American Cancer Society, Cancer Facts & Figures 2014.
 
-@speaker-notes
+=== layout: one-panel
 
-Key (female trend): The age-adjusted lung/bronchus death rate passes breast around 1987-88, peaks near 2000, and declines slightly by 2010. These are rates per 100,000 females. The figure notes that coding changes affect some site rates. Source: historical US mortality data from NCHS.
+@body
 
-=== layout: big-image
+![Estimated cancer deaths avoided](assets/lect23d-cancer_3_types/plots23-15-avoided-deaths.svg)
 
-@image
-
-![Line graph compares male cancer death rates by site across years from 1930 to 2010](assets/lect23d-cancer_3_types/image_009.png)
-
-@caption
-
-Male cancer death rates, 1930-2010. When does the lung/bronchus rate peak?
+Compare the labeled estimates with the counterfactual described in the axis note.
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2014_.
+American Cancer Society, Cancer Statistics 2011, Fig. 7.
 
-@speaker-notes
+=== layout: one-panel
 
-Key (male trend): The age-adjusted lung/bronchus death rate rises steeply after the 1940s, peaks near 1990 at about 90 per 100,000 males, then falls to about 60 by 2010. The figure notes that coding changes affect some site rates. Source: historical US mortality data from NCHS.
+@body
 
-=== layout: big-image
+![Female cancer mortality trends](assets/lect23d-cancer_3_types/plots23-16-female-mortality.svg)
 
-@image
-
-![Paired bar charts compare annual smoking-attributable and other cancer deaths by site for women and men](assets/lect23d-cancer_3_types/image_010.png)
-
-@caption
-
-Bars show annual deaths in thousands. Which site has the largest smoking-attributable segment?
+When did the lung and uterus lines cross? What changed after the lung peak?
 
 @citation
 
-CDC, _MMWR_ 57(45), 1226-1228 (2008). American Cancer Society, _Cancer Facts & Figures 2014_.
+American Cancer Society, Cancer Facts & Figures 2014, trend figure.
 
-@speaker-notes
+=== layout: one-panel
 
-Key (attribution): Bars count annual deaths in thousands for the 2000-2004 US estimate. Black is the estimated smoking-attributable portion; blue is deaths attributed to other causes. Lung cancer has the largest smoking-attributable segment in each sex panel. The chart separates attributable deaths from total deaths; it does not say every death in a listed site is attributable to smoking.
-CDC, "Smoking-attributable mortality, years of potential life lost, and productivity losses - United States, 2000-2004," _MMWR_ 57(45) (2008): 1226-1228; American Cancer Society, _Cancer Facts & Figures 2014_.
+@body
 
-=== layout: big-image
+![Male cancer mortality trends](assets/lect23d-cancer_3_types/plots23-17-male-mortality.svg)
 
-@image
-
-![Original ACS table: probability of developing invasive cancers over selected age intervals, US, 2004-2006](assets/lect23d-cancer_3_types/image_011.png)
-
-@caption
-
-All sites, males: 37.84% at ages 70 and older; 44.05% birth to death. How do the estimates differ, and what condition does the footnote give?
+Compare the lung and prostate peaks. Which later direction do they share?
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2010_.
+American Cancer Society, Cancer Facts & Figures 2014, trend figure.
 
-@speaker-notes
+=== layout: one-panel
 
-The 70-and-older estimate is 6.21 percentage points below the lifetime estimate. Each selected-age-interval estimate is conditional on being free of cancer at the beginning of that interval. Birth-to-death is the lifetime estimate. The interval values describe different groups and must not be added. These are historical population estimates, not an individual's prediction or annual rates. Source: https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2010/probability-of-developing-invasive-cancers-over-selected-age-intervals-by-sex-2004-2006.pdf
+@body
 
-=== layout: big-image
+![Annual smoking-attributable cancer deaths by site and sex](assets/lect23d-cancer_3_types/plots23-18-smoking-deaths.svg)
 
-@image
-
-![Original ACS table of lifetime cancer probability estimates for women, 2005-2007](assets/lect23d-cancer_3_types/image_012.jpg)
-
-@caption
-
-Women, lifetime estimates: all sites 1 in 3; breast 1 in 8. Does 1 in 3 mean one year, and is the breast estimate for all cancers?
+Which site contributes the largest smoking-attributable count for each sex?
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2011_.
+CDC, MMWR 57(45) (2008), Table 1.
 
-@speaker-notes
+=== layout: one-panel
 
-Answer: No. "1 in 3" is a rounded lifetime estimate for all sites, not a one-year rate. Breast, 1 in 8, is a site-specific lifetime estimate. The 2005-2007 All sites estimate was 37.76%, which is consistent with the rounded 1 in 3 label, not an exact fraction. Historical population estimate, not an individual's prediction. Source: https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2011/cancer-facts-and-figures-2011.pdf#page=16
+@body
 
-=== layout: big-image
+![Probability by age interval](assets/lect23d-cancer_3_types/plots23-19-age-interval-risk.svg)
 
-@image
-
-![Original ACS table of lifetime cancer probability estimates for men, 2005-2007](assets/lect23d-cancer_3_types/image_013.jpg)
-
-@caption
-
-Men, lifetime estimates: all sites 1 in 2; prostate 1 in 6; lung and bronchus 1 in 13. Is 1 in 2 exact, and why not add the site entries?
+For all sites, which age interval has the largest conditional probability?
 
 @citation
 
-American Cancer Society, _Cancer Facts & Figures 2011_.
+NCI DevCan 6.4.1 (2009); American Cancer Society, 2010.
 
-@speaker-notes
+=== layout: one-panel
 
-Answer: No. "1 in 2" is a rounded lifetime estimate for all sites. The 2005-2007 estimate was 44.29%, which is consistent with that rounded label, not exactly 50%. Site-specific risks can overlap for a person over a lifetime, so the prostate and lung entries cannot be added to reproduce the separately calculated All sites estimate. These are historical population estimates, not an individual's prediction or annual rates. Source: https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2011/cancer-facts-and-figures-2011.pdf#page=16
+@body
+
+![Lifetime cancer probability estimates for women](assets/lect23d-cancer_3_types/plots23-20-lifetime-risk-women.svg)
+
+Which two sites have the closest displayed lifetime probabilities?
+
+@citation
+
+NCI DevCan 6.5.0 (2010); American Cancer Society, 2011.
+
+=== layout: one-panel
+
+@body
+
+![Lifetime cancer probability estimates for men](assets/lect23d-cancer_3_types/plots23-21-lifetime-risk-men.svg)
+
+Compare the all-sites and prostate estimates. What does each denominator mean?
+
+@citation
+
+NCI DevCan 6.5.0 (2010); American Cancer Society, 2011.
 
 === layout: section
 
@@ -344,7 +301,9 @@ Answer: No. "1 in 2" is a rounded lifetime estimate for all sites. The 2005-2007
 
 @left
 
-![Blue-tinted breast image shows branching ducts and several rounded tissue structures](assets/lect23d-cancer_3_types/image_014.jpg)
+![Normal breast tissue, H&E stained, with ducts and lobules visible](assets/lect23d-cancer_3_types/site23-breast-normal.jpg)
+
+![Basal-like breast cancer tissue, H&E stained](assets/lect23d-cancer_3_types/site23-breast-cancer.jpg)
 
 @right
 
@@ -352,6 +311,9 @@ Answer: No. "1 in 2" is a rounded lifetime estimate for all sites. The 2005-2007
 - 2020 US estimates for females\: 276,480 new cases, 42,170 deaths
 - 2020 US estimates for males\: 2,620 new cases, 520 deaths
 
+@citation
+
+Breast micrographs: Haggstrom; de Bel et al. (CC BY 4.0), and Haggstrom (CC0); resized.
 === layout: two-panels
 
 # *Prostate Cancer*
@@ -365,21 +327,26 @@ Answer: No. "1 in 2" is a rounded lifetime estimate for all sites. The 2005-2007
 
 @right
 
-![Illustration labels the bladder, urethra, prostate, seminal vesicle, lymph nodes, and a tumor](assets/lect23d-cancer_3_types/image_015.png)
+![Schematic pelvic anatomy labels bladder, prostate, urethra, seminal vesicle, and lymph nodes](assets/lect23d-cancer_3_types/site23-prostate-anatomy.svg)
 
+Simplified pelvic anatomy; relationships are schematic.
+
+@citation
+
+Original anatomy schematic, 2026.
 === layout: big-image
 
 @image
 
-![2020 estimated US cancer cases and deaths for female breast, male breast, and prostate cancer](assets/lect23d-cancer_3_types/cancer-estimates-2020.drawn.svg)
+![Side-by-side bars compare estimated US breast and prostate cancer cases and deaths in 2020](assets/lect23d-cancer_3_types/site23-estimates-2020.svg)
 
 @caption
 
-Case and death counts use separate scales; compare values within each panel.
+Bars share a count scale. Compare estimated new cases with deaths across the three sites.
 
 @citation
 
-American Cancer Society, Cancer Facts & Figures 2020.
+American Cancer Society, _Cancer Facts & Figures 2020_, Table 1; estimates for 2020.
 
 === layout: two-panels
 
@@ -389,18 +356,19 @@ American Cancer Society, Cancer Facts & Figures 2020.
 
 - In the NLST high-risk cohort, low-dose CT screening was associated with about 20% lower relative lung-cancer mortality than chest X-rays.
 - Before comparing funding per death, what must this chart define?
+- A comparison needs a shared population, denominator, and time window.
 
 @right
 
-![Two pie charts compare federal funding allocations with death-rate categories across cancer sites](assets/lect23d-cancer_3_types/image_016.png)
+![An evidence-check diagram asks what the funding measure and death rate denominator represent](assets/lect23d-cancer_3_types/site23-funding-evidence.svg)
 
 @citation
 
-National Cancer Institute, National Lung Screening Trial (NLST).
+Original diagram, 2026. NLST finding: National Cancer Institute.
 
 @speaker-notes
 
-NLST finding: the National Lung Screening Trial reported about a 20% reduction in relative lung-cancer mortality for high-risk participants screened with low-dose CT versus chest X-rays. This claim is specific to that trial population and comparison; it is not advice about screening.
+NLST finding: In the high-risk study population, low-dose CT screening was associated with about 20% lower relative lung-cancer mortality than chest X-rays. This describes that study population and comparison; it is not screening advice.
 
 Ask students what they would need before comparing funding per death. Feedback: the figure calls its values "Death Rates" but supplies no denominator, so students cannot tell whether they are rates or counts. It does not establish the population or time span, or what costs and funding sources the allocation figures include. These gaps prevent a supported dollars-per-death comparison. Do not identify the image as a 2020 chart.
 
@@ -410,7 +378,7 @@ Ask students what they would need before comparing funding per death. Feedback: 
 
 @left
 
-![Side-by-side lung specimens show a dark mottled pair beside a lighter pink pair](assets/lect23d-cancer_3_types/image_017.png)
+![Schematic lungs show the trachea and branching bronchi](assets/lect23d-cancer_3_types/site23-lung-schematic.svg)
 
 @right
 
@@ -419,6 +387,9 @@ Ask students what they would need before comparing funding per death. Feedback: 
 - Evidence for low-dose CT screening exists for some high-risk groups.
 - Symptoms\: cough, pneumonia, voice changes
 
+@citation
+
+Original lung anatomy schematic, 2026.
 === layout: two-panels
 
 # *Smoking and Cancer*
@@ -432,17 +403,24 @@ Ask students what they would need before comparing funding per death. Feedback: 
 
 @right
 
-![Body diagram uses callouts to mark multiple cancer sites associated with smoking](assets/lect23d-cancer_3_types/image_018.png)
+![Schematic organ icons mark selected smoking-associated sites: mouth and throat, lung, esophagus, pancreas, and bladder](assets/lect23d-cancer_3_types/site23-smoking-sites.svg)
 
+@citation
+
+CDC, Tobacco and Cancer: https://www.cdc.gov/cancer/risk-factors/tobacco.html
 === layout: big-image
 
 @image
 
-![US graph compares per-capita cigarette consumption with male and female lung cancer death rates from 1900 to 2006, using separate vertical scales.](assets/lect23d-cancer_3_types/image_019.jpg)
+![Three historical lines compare per-capita cigarette consumption and age-adjusted male and female lung-cancer death rates, 1900-2006](assets/lect23d-cancer_3_types/site23-tobacco-history.svg)
 
 @caption
 
 Per-capita cigarette consumption peaked before the male lung-cancer death rate. Compare the peaks: what does their timing show, given the different units?
+
+@citation
+
+Historical data: ACS, _Cancer Facts & Figures 2014_; point positions digitized approximately.
 
 @speaker-notes
 
@@ -452,15 +430,19 @@ The lung-cancer mortality series is age-adjusted to the 2000 US standard populat
 
 @image
 
-![Relative-risk bars rise from left to right in the first two panels and fall in the third. Starting ages are ordered from older to younger after Never.](assets/lect23d-cancer_3_types/tobacco-relative-risk.svg)
+![Directional diagrams show relative-risk trends by cigarettes per day, age at start, and years after quitting](assets/lect23d-cancer_3_types/site23-tobacco-risk-directions.svg)
 
 @caption
 
-Which way does each set of bars run? How does the order of ages affect how you read the middle panel?
+What direction does each trend show? How does ordering the starting ages from older to younger affect the middle panel?
+
+@citation
+
+Underlying source values and full citation unavailable; directional trends only.
 
 @speaker-notes
 
-Read only the displayed relative-risk bars. From left to right, the panels show cigarettes per day (0, 1-14, 15-24, 25+), age started smoking (Never, 25+, 20-24, 15-19, <15), and years after quitting (0, 1-4, 5-9, 10-19, 20+). Risk is higher at greater cigarette consumption, lower for older starting ages, and lower with more years after quitting.
+Read only the displayed trend directions. The panels show cigarettes per day (0, 1-14, 15-24, 25+), age started smoking (Never, 25+, 20-24, 15-19, <15), and years after quitting (0, 1-4, 5-9, 10-19, 20+). The graphic omits numeric risk estimates because the source values could not be verified.
 
 === layout: two-panels
 
@@ -468,7 +450,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Illustration highlights a path through the large intestine and shows a separate interior view](assets/lect23d-cancer_3_types/image_021.png)
+![Schematic large intestine with an enlarged view of a polyp](assets/lect23d-cancer_3_types/site23-colorectal-anatomy.svg)
 
 @right
 
@@ -477,6 +459,9 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 - Screening\: colonoscopy
 - Symptoms\: rectal bleeding, bloody stool
 
+@citation
+
+Original schematic, 2026; anatomy simplified.
 === layout: two-panels
 
 # *Skin Cancer*
@@ -490,15 +475,18 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Three close-up skin images show distinct raised, irregular, and darkly pigmented growths](assets/lect23d-cancer_3_types/image_022.jpg)
+![Schematic tissue sections distinguish basal cell carcinoma, squamous cell carcinoma, and melanoma](assets/lect23d-cancer_3_types/site23-skin-types.svg)
 
+@citation
+
+Original schematic, 2026; not for lesion identification.
 === layout: two-panels
 
 # *Leukemia*
 
 @left
 
-![Microscope image shows several large purple-blue cells among smaller reddish blood cells](assets/lect23d-cancer_3_types/image_023.jpg)
+![Peripheral blood smear shows acute lymphatic leukemia, stained with Jenner stain](assets/lect23d-cancer_3_types/site23-leukemia-smear.jpg)
 
 @right
 
@@ -508,6 +496,9 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 - Diagnosis\: blood test, bone marrow biopsy
 - Treatment\: chemotherapy, bone marrow transplant
 
+@citation
+
+Wellcome Collection, M0011465, CC BY 4.0; resized/JPEG-compressed.
 === layout: two-panels
 
 # *Lymphoma*
@@ -523,8 +514,11 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Torso diagram shows green lymph vessels and node groups, with the spleen highlighted](assets/lect23d-cancer_3_types/image_024.png)
+![Schematic lymphatic vessels and lymph nodes with the spleen highlighted](assets/lect23d-cancer_3_types/site23-lymphatic-system.svg)
 
+@citation
+
+Original schematic, 2026.
 === layout: two-panels
 
 # *Brain Cancer*
@@ -537,8 +531,11 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Body diagram marks a liver growth and arrows from lung and breast areas toward the brain](assets/lect23d-cancer_3_types/image_025.png)
+![Schematic shows cancer cells moving from a primary tissue to a distant tissue](assets/lect23d-cancer_3_types/site23-metastasis.svg)
 
+@citation
+
+Original schematic, 2026; pathway conceptual.
 === layout: one-panel
 
 # *Cancer Outline*
@@ -572,14 +569,18 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Ranked horizontal bars show tobacco smoking longest and physical inactivity shortest among listed risk factors](assets/lect23d-cancer_3_types/image_026.png)
+![Bars compare the ACS 2020 estimates for smoking, combined lifestyle factors, and potentially avoidable cancer cases](assets/lect23d-cancer_3_types/site23-risk-factors.svg)
+
+@citation
+
+American Cancer Society, _Cancer Facts & Figures 2020_, p. 3; US 2020 estimates.
 
 === layout: one-panel
 
 
 @body
 
-![Diagram links radiation, chemicals, infectious agents, and heredity to DNA mutations and genetic instability](assets/lect23d-cancer_3_types/image_027.png)
+![Original diagram links radiation, chemicals, infectious agents, and heredity to possible DNA changes.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-01-causes.svg)
 
 === layout: section
 
@@ -591,13 +592,17 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-- Study of families at high risk for cancer
-- About 5-10% of cancers are linked to inherited susceptibility variants.
-- Susceptibility linked to tumor suppressor genes
+- Families with unusually frequent cancers can help reveal inherited susceptibility.
+- About 5-10% of cancers may be caused by inherited genetic changes.
+- Inherited susceptibility raises risk; it does not make cancer inevitable.
 
 @right
 
-![Family pedigree uses square and circle symbols, with several branches annotated with cancer histories](assets/lect23d-cancer_3_types/image_028.png)
+![An anonymized pedigree reproduces family relationships and reported cancer histories.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-02-pedigree.svg)
+
+@citation
+
+[NCI, Genetic Testing Fact Sheet](https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet).
 
 === layout: two-panels
 
@@ -605,12 +610,22 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-- Inherited variants can increase susceptibility; they do not make cancer inevitable.
-- APC variants can increase colorectal cancer risk.
+- Some APC variants can increase colorectal cancer risk.
+- Each % is the share of sampled cases in that cancer group with at least one rare inherited protein-truncating variant in one of 114 cancer susceptibility genes.
+- Compare the cancer groups: which percentages are highest and lowest?
+- Does a percentage give one person's cancer risk?
 
 @right
 
-![Horizontal bars compare inherited mutation percentages across tumor types, led by ovarian tumors](assets/lect23d-cancer_3_types/image_029.png)
+![Percentage of studied cases in each cancer group carrying at least one rare inherited protein-truncating variant among 114 cancer susceptibility genes; lung groups are squamous cell carcinoma and adenocarcinoma.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-03-inherited-percent.svg)
+
+@citation
+
+Lu et al., _Nature Communications_ 6, 10086 (2015), Fig. 1c: [Lu et al. (2015), Fig. 1c](https://doi.org/10.1038/ncomms10086). APC: [MedlinePlus Genetics, APC](https://medlineplus.gov/genetics/gene/apc/).
+
+@speaker-notes
+
+Each bar is the percentage of sampled cases within that cancer group that carried at least one rare inherited protein-truncating variant among 114 cancer susceptibility genes. These results describe the studied cases; they are not individual cancer risks, population incidence, or proof that a detected variant caused a person's cancer. Worked comparison: ovarian cancer has the highest displayed value (19%); glioblastoma and AML share the lowest (4% each). The lung squamous cell carcinoma group is 8%; the lung adenocarcinoma group is 7%. The NCI's 5-10% estimate on the previous slide concerns cancers attributed to inherited genetic changes, a different quantity and question.
 
 === layout: two-panels
 
@@ -618,14 +633,18 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Rows of human figures compare proportions labeled for mutated BRCA1, mutated BRCA2, and normal BRCA](assets/lect23d-cancer_3_types/image_030.png)
+![Schematic allele pairs show inherited susceptibility is not certainty.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-04-brca-context.svg)
 
 @right
 
 - Mutations linked to breast, ovarian cancers
 - Increased risk, not a guarantee
-- BRCA1, BRCA2\: found in half of inherited breast cancers
+- BRCA1 and BRCA2 account for about 20-25% of hereditary breast cancers.
 - Importance of genetic testing
+
+@citation
+
+NCI, BRCA gene changes and cancer risk.
 
 === layout: two-panels
 
@@ -633,11 +652,11 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Chromosome diagram marks the BRCA1 gene region on one chromosome pair and a star on one copy](assets/lect23d-cancer_3_types/image_031.png)
+![Schematic homolog pair marks BRCA1 at chromosome 17q21.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-05-brca1-locus.svg)
 
 @right
 
-![Chromosome diagram marks the BRCA2 gene region on one chromosome pair and a star on one copy](assets/lect23d-cancer_3_types/image_032.png)
+![Schematic homolog pair marks BRCA2 at chromosome 13q12.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-06-brca2-locus.svg)
 
 === layout: two-panels
 
@@ -652,14 +671,16 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Four rows pair eye photographs with green text panels and arrows pointing to visible features](assets/lect23d-cancer_3_types/image_033.png)
+![Schematic eye indicates localized retinal cell growth; not patient image or diagnosis.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-07-retina.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Flow diagram shows an inherited gene variant, cell divisions, and a later change in a retinal cell](assets/lect23d-cancer_3_types/image_034.jpg)
+![Schematic shows inherited RB1 variant and a possible second change in a retinal cell.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-08-rb-two-hit.svg)
+
+A second change in one retinal cell can remove its remaining working copy.
 
 === layout: section
 
@@ -671,7 +692,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Three photographs show a person smoking, a hazy city skyline, and floating debris on water](assets/lect23d-cancer_3_types/image_035.jpg)
+![Original diagram links environmental exposure with acquired somatic changes.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-09-environment.svg)
 
 @right
 
@@ -692,7 +713,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @right
 
-![Diagram shows several sources converging on DNA damage, followed by repair and cell-response branches](assets/lect23d-cancer_3_types/image_036.png)
+![Schematic shows base alteration, missing base, crosslink, and strand break.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-10-dna-damage.svg)
 
 === layout: two-panels
 
@@ -700,7 +721,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Illustration surrounds a cigarette with arrows to assorted labeled household and industrial chemicals](assets/lect23d-cancer_3_types/image_037.png)
+![Original diagram connects tobacco smoke to chemicals named in the adjacent text.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-11-tobacco.svg)
 
 @right
 
@@ -714,7 +735,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Schematic shows colored tubes and paired dish shapes connected by arrows, with brief callouts](assets/lect23d-cancer_3_types/image_038.png)
+![Ames-test schematic compares revertant colonies on medium without histidine.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-12-ames.svg)
 
 @right
 
@@ -722,20 +743,28 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 - Bacteria-based test
 - Detects potential mutagens
 - Quick, inexpensive screening method
+- More colonies can indicate mutations restored growth.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Environmental Carcinogens*
 
-@left
+@body
 
-![Vertical bars compare mutagenic potency for several named chemicals on two increasing axes](assets/lect23d-cancer_3_types/image_039.png)
+{table-style=comparison}
+| Substance | Exposure | Human evidence |
+| --- | --- | --- |
+| Benzene | Industrial solvent | Associated with leukemia |
+| Aflatoxin B1 | Toxin from mold-contaminated food | Strong evidence links exposure to liver cancer |
+| Acrylamide | Forms in some high-heat cooked foods | No consistent link between dietary exposure and cancer in people |
 
-@right
+How can a mutation contribute to cancer without making cancer inevitable?
 
-- Benzene\: industrial solvent
-- Aflatoxin B1\: mold-produced toxin
-- Acrylamide\: food processing byproduct
+A mutagen can cause mutations; a carcinogen can contribute to cancer. A mutation alone does not mean cancer will develop.
+
+@citation
+
+[NCI: Benzene](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/benzene); [NCI: Aflatoxins](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/aflatoxins); [NCI: Acrylamide](https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/acrylamide-fact-sheet).
 
 === layout: two-panels
 
@@ -743,20 +772,21 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Person carries a long spray apparatus through a flooded green field](assets/lect23d-cancer_3_types/image_040.jpg)
+![Illustrative workplace scene; no particular exposure or population is asserted.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-14-workplace.svg)
 
 @right
 
 - Some workplace exposures are associated with increased cancer risk.
 - Health effects depend on the specific pollutant, exposure, and population.
+- The diagram is illustrative; it does not assert a particular exposure or population.
 
 === layout: one-panel
 
-# *Abestos in a Sandbox?*
+# *Asbestos in a Sandbox?*
 
 @body
 
-![Archival-looking photograph shows two children seated outdoors beside a shallow basin](assets/lect23d-cancer_3_types/image_041.png)
+![Schematic sandbox scene; no asbestos contamination is asserted.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-15-sandbox.svg)
 
 === layout: two-panels
 
@@ -766,14 +796,17 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 - X-rays are ionizing radiation.
 - UVB is non-ionizing, but it can damage DNA.
-- Phone and power-line RF is non-ionizing; avoid making a blanket claim about cancer risk.
-- UV exposure can damage skin-cell DNA.
+- Cell phones use radiofrequency fields; power lines produce extremely low-frequency fields. Both are non-ionizing.
 
 @right
 
-![Bright sunlight breaks through clouds above a broad patch of blue sky](assets/lect23d-cancer_3_types/image_042.png)
+![Original diagram links sunlight with UVB exposure.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-16a-uv.svg)
 
-![Photograph shows a person with visibly reddened skin and sunglasses resting on their head](assets/lect23d-cancer_3_types/image_043.png)
+![Schematic skin layers and cells; not a patient image.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-16b-skin.svg)
+
+@citation
+
+[NCI: Electromagnetic Fields and Cancer](https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/electromagnetic-fields-fact-sheet).
 
 === layout: one-panel
 
@@ -781,7 +814,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @body
 
-![Electromagnetic spectrum diagram separates non-ionizing and ionizing bands and shows source icons](assets/lect23d-cancer_3_types/image_044.png)
+![Spectrum diagram distinguishes ionizing and non-ionizing bands and UV DNA damage.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-17-spectrum.svg)
 
 === layout: two-panels
 
@@ -789,7 +822,7 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![Black-and-white portrait of a woman in a dark jacket against a plain background](assets/lect23d-cancer_3_types/image_045.png)
+![Models show reactive-ion DNA damage and UV-associated pyrimidine dimers.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-18-radiation-dna.svg)
 
 @right
 
@@ -803,23 +836,21 @@ Read only the displayed relative-risk bars. From left to right, the panels show 
 
 @left
 
-![House cross-section shows red arrows entering from soil and bedrock and moving through the building](assets/lect23d-cancer_3_types/image_046.png)
+![House cutaway shows possible radon entry from soil and rock.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-19a-radon-home.svg)
 
 @top-right
 
-![Close-up photograph of a warning sign with large lettering about radon gas](assets/lect23d-cancer_3_types/image_047.png)
+![Illustrative radon test sign; not a measured site result.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-19b-radon-sign.svg)
 
 @bottom-right
 
-- Colorless, odorless gas
-- Released by water, soil, rocks
-- Geographic variations in exposure
+Radon is colorless and odorless; it can be released by water, soil, or rock and enter buildings from below. Exposure varies by location. The sign is illustrative, not a measured site result.
 
 === layout: big-image
 
 @image
 
-![Graphic uses banana quantities, food, trucks, and a cargo stack to compare radiation scales](assets/lect23d-cancer_3_types/image_048.png)
+![Chart preserves banana comparisons and values while showing the analogy limit.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-20-radiation-analogy.svg)
 
 @caption
 
@@ -827,7 +858,7 @@ The banana is a scale analogy. Why does the last comparison fail? Your body regu
 
 @citation
 
-Interpretation sources: US EPA, "Natural Radioactivity in Food"; IAEA, TECDOC-1788, p. 29. Illustration source not identified.
+Interpretation: US EPA, "Natural Radioactivity in Food"; IAEA TECDOC-1788, p. 29.
 
 @speaker-notes
 
@@ -843,29 +874,35 @@ Interpretation references:
 
 === layout: one-panel
 
-# [*Viruses can Trigger Some Cancers*]{color=#C0504D}
+# *Rous's 1911 Evidence*
 
 @body
 
-- In 1911, Peyton Rous first demonstrated that [cancer can be caused by a virus]{underline=true}
-- Studied chickens with sarcomas (connective tissue)
-    - Ground tumor tissue, and passed it through a filter
-    - Extract caused cancer when injected into healthy animals
-- Since then dozens of viruses that cause cancer have been identified...
+- Peyton Rous studied sarcomas in chickens.
+- Filtered tumor material still transmitted tumor-forming activity to other chickens.
+- This evidence showed that an infectious agent could cause some cancers.
 
-=== layout: one-panel
+![Original schematic summarizes Rous's historical observation: chicken sarcoma, filtered material, and a tumor in another chicken.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-rous-history.drawn.svg)
+
+The schematic shows the historical inference, not a laboratory protocol.
+
+@citation
+
+Rous, "A Sarcoma of the Fowl," _J. Exp. Med._ 13 (1911), 397-411.
+
+=== layout: two-panels
 
 # *Viruses and Cancer*
 
-@body
+@left
 
-![Spherical molecular surface rendering is densely covered with green and red protein regions](assets/lect23d-cancer_3_types/image_049.png)
+- Some viruses are associated with specific cancers.
+- Associations vary by virus; infection does not mean cancer will develop, and most infections do not lead to cancer.
+- These are examples, not a complete list.
 
-![Spherical molecular surface rendering is densely covered with green and red protein regions](assets/lect23d-cancer_3_types/image_049.png)
+@right
 
-![Spherical molecular surface rendering is densely covered with green and red protein regions](assets/lect23d-cancer_3_types/image_049.png)
-
-![Spherical molecular surface rendering is densely covered with green and red protein regions](assets/lect23d-cancer_3_types/image_049.png)
+![Original diagram maps selected oncogenic viruses to cancer groups.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-virus-map.drawn.svg)
 
 === layout: one-panel
 
@@ -873,9 +910,11 @@ Interpretation references:
 
 @body
 
-- Viral DNA can alter how infected cells regulate growth.
-- A retrovirus may add an oncogene.
-- Viral DNA insertion may disrupt a tumor-suppressor gene or alter a proto-oncogene.
+- Viral genes can alter infected-cell growth regulation.
+- Viral DNA can disrupt a tumor-suppressor gene or change proto-oncogene regulation.
+- Some retroviruses carry oncogenes.
+
+Keep these as broad mechanisms; infection alone does not establish a cancer diagnosis.
 
 === layout: two-panels
 
@@ -883,47 +922,58 @@ Interpretation references:
 
 @left
 
-- Hepatitis B, C\: liver cancers
-- HTLV-1\: adult T-cell leukemia
-- HPV\: uterine, cervical cancers
-  - [Vaccines]{underline=true} against these viruses (hepatitis B and HPV) can greatly reduce the incidence of these cancers
+{table-style=standard}
+| Virus | Cancer association |
+| --- | --- |
+| HPV | Cervical and some other anogenital and oropharyngeal cancers |
+| Hepatitis B | Liver cancer |
+| Hepatitis C | Liver cancer |
+| HTLV-1 | Adult T-cell leukemia/lymphoma |
 
 @right
 
-![Table lists viruses, viral families, and estimates of worldwide infection counts or prevalence](assets/lect23d-cancer_3_types/image_050.png)
+Vaccines against HPV and hepatitis B can prevent infections that cause some cancers. The vaccine link is virus-specific.
 
 === layout: two-panels
 
-# *Human papillomavirus (HPV)*
+# *Human Papillomavirus (HPV)*
 
 @left
 
-![Spherical molecular surface rendering is densely covered with green and red protein regions](assets/lect23d-cancer_3_types/image_049.png)
+![Colorized electron micrograph shows HPV virus particles purified from cell culture.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-hpv-micrograph.jpg)
 
 @right
 
-- Many HPV types exist; high-risk types such as HPV 16 and 18 can cause cancer.
-- Other HPV types cause most genital warts.
-- HPV can cause cervical precancerous changes.
-- Vaccines reduce infection with cancer-associated HPV types.
+- Many HPV types exist.
+- Some high-risk types can cause cervical, other anogenital, and oropharyngeal cancers.
+- Other types cause most genital warts.
+- HPV vaccines reduce infection with cancer-associated types.
+
+@citation
+
+NIAID, colorized HPV electron micrograph, CC BY 2.0; unchanged.
 
 === layout: section
 
-# The Story of HeLa cells
+# The story of HeLa cells
 
 === layout: two-panels
 
-# *HeLa cells*
+# *HeLa Cells*
 
 @left
 
-- HeLa was an early immortal human cell line and is widely used in research.
-- Derived from Henrietta Lacks' cervical cancer cells, collected in 1951 without her knowledge or consent.
-- HeLa cells are durable and prolific; contamination of other cell lines became a research concern.
+- HeLa was an early immortal human cell line, derived from Henrietta Lacks' cervical cancer cells in 1951.
+- The cells were collected during treatment without her knowledge or consent.
+- HeLa cells grew robustly and were widely used; they also contaminated other cell cultures.
 
 @right
 
-![Fluorescence micrograph shows blue oval nuclei among branching green and orange cell structures](assets/lect23d-cancer_3_types/image_051.png)
+![NIH fluorescence micrograph of cultured HeLa cells; Golgi apparatus orange, microtubules green, DNA cyan.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-hela-micrograph.jpg)
+
+@citation
+
+NIH, HeLa-I fluorescence micrograph; U.S. government work, public domain.
 
 === layout: two-panels
 
@@ -934,15 +984,15 @@ Interpretation references:
 - Polio vaccine development
 - Cancer and AIDS research
 - Gene mapping and drug development
-- HeLa cells have contributed to research across many fields.
+- HeLa cells contributed to research in many fields.
 
 @right
 
-![Lab worker reaches into a glass-fronted incubator holding several stacked culture dishes](assets/lect23d-cancer_3_types/image_052.png)
+![Original icon figure connects cell culture, shared research, and the ethics questions that remain.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-hela-ethics.drawn.svg)
 
 === layout: two-panels
 
-# *Cause of Ms. Lacks cancer*
+# *Henrietta Lacks*
 
 @left
 
@@ -953,7 +1003,11 @@ Interpretation references:
 
 @right
 
-![Black-and-white archival portrait of a woman standing with one hand on her hip](assets/lect23d-cancer_3_types/image_053.png)
+![Portrait of Henrietta Lacks, circa 1945, from Oregon State University.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/ethics23-lacks-portrait.jpg)
+
+@citation
+
+Oregon State University, portrait of Henrietta Lacks, circa 1945, CC BY-SA 2.0; unchanged.
 
 === layout: two-panels
 
@@ -961,14 +1015,18 @@ Interpretation references:
 
 @left
 
-- Family unaware of cell removal
-- Blood samples requested in the 1970s
-- Confusion over consent and living cells
-- How can her cells still be alive 70 years after her death?
+- Family members were unaware that cells had been removed.
+- Blood samples were requested from family members in the 1970s.
+- The requests caused confusion about the collection and the cells' continuing use.
+- How can a cell line remain alive decades after its donor's death?
 
 @right
 
-![Book cover pairs a seated portrait with a red-orange background and large title lettering](assets/lect23d-cancer_3_types/image_054.png)
+The Immortal Life of Henrietta Lacks, Rebecca Skloot (2010), is one source for the family's experience. The book's cover is not reproduced here.
+
+@citation
+
+Skloot, _The Immortal Life of Henrietta Lacks_ (2010).
 
 === layout: two-panels
 
@@ -976,13 +1034,22 @@ Interpretation references:
 
 @left
 
-- Consent and oversight depend on identifiability and the proposed use of samples.
+- Consent and oversight depend on identifiability and proposed use.
 - Research practices and rules have changed since the HeLa collection.
 - Tissue use raises continuing questions about consent, privacy, and family interests.
 
 @right
 
-![Photograph of a printed medical consent form with headings, fields, and signature lines](assets/lect23d-cancer_3_types/image_055.png)
+{table-style=standard}
+| Question | Why it matters |
+| --- | --- |
+| Who can identify the donor? | Privacy and oversight |
+| What use was explained? | Consent and expectations |
+| Who may be affected? | Family interests and trust |
+
+@speaker-notes
+
+Teacher reference: U.S. Department of Health and Human Services, Office for Human Research Protections, Coded Private Information or Biospecimens Used in Research: https://www.hhs.gov/ohrp/coded-private-information-or-biospecimens-used-research.html
 
 === layout: section
 
@@ -994,14 +1061,13 @@ Interpretation references:
 
 @left
 
-- Some exposures can cause oxidative damage to DNA.
-- Antioxidant supplements are not established as general cancer prevention.
-- Diet patterns and specific foods can be associated with cancer risk.
-- Avoid treating one food or supplement as a cancer-prevention guarantee.
+- Some exposures can damage DNA.
+- Evidence about diet and cancer depends on the specific exposure and pattern.
+- An association alone does not show that one food caused an individual's cancer.
 
 @right
 
-![Illustration arranges labeled vegetables, nuts, greens, and berries around a central heading](assets/lect23d-cancer_3_types/image_056.png)
+Risk evidence should be stated for the named exposure, population, and outcome.
 
 === layout: two-panels
 
@@ -1011,11 +1077,11 @@ Interpretation references:
 
 - Higher body fat is associated with risk for several cancers.
 - Processed meat consumption is associated with colorectal cancer risk.
-- Diet-related risk depends on the food, pattern, and evidence considered.
+- Antioxidant supplements are not established as general cancer prevention.
 
 @right
 
-![Cartoon hot dog is paired with a large nitrate-free badge and a smaller just-kidding badge](assets/lect23d-cancer_3_types/image_057.png)
+Keep the scale of the claim matched to the evidence. Do not treat one food or supplement as a guarantee.
 
 === layout: section
 
@@ -1031,34 +1097,32 @@ Interpretation references:
 | Cancer type | Cell or tissue of origin |
 | --- | --- |
 | Carcinoma | Epithelial tissue |
-| Sarcoma | Connective tissue |
+| Sarcoma | Connective or supporting tissue |
 | Leukemia | Blood-forming tissue |
 | Lymphoma | Lymphocytes (a kind of white blood cell) |
 
 Does a lung tumor's location tell you which cells it came from?
 
-@speaker-notes
-
-Answer: No. A lung tumor's location alone does not tell you which cells it came from. Cancer types include breast, prostate, lung, colorectal, skin, leukemia, lymphoma, and brain cancers. Cancer types differ in risk factors and symptoms.
-
 === layout: one-panel
 
-# *Summary\: Cancer Causes and Prevention*
+# *Summary: Cancer Causes and Prevention*
 
 @body
 
-- Causes include inherited changes (BRCA1, BRCA2, RB), environmental carcinogens, radiation, diet, and viruses (HPV, hepatitis B and C).
-- Risk reduction depends on cancer type and exposure. Vaccination can prevent some virus-associated cancers.
+- Causes include inherited changes, environmental carcinogens, radiation, diet, and viruses such as HPV and hepatitis B/C.
+- Risk reduction depends on cancer type and exposure.
+- Vaccination can prevent some virus-associated cancers.
 - Antioxidant supplements are not established as general cancer prevention.
 
 === layout: one-panel
 
-# *Summary\: Ethical Considerations and Ongoing Research*
+# *Summary: Ethical Considerations and Ongoing Research*
 
 @body
 
-- HeLa cells: Henrietta Lacks' story and cell-line contamination.
-- Consent requirements depend on how researchers use the sample and whether they can identify the donor. Cancer research carries responsibilities.
+- HeLa cells enabled research while carrying a history of collection without Henrietta Lacks' knowledge or consent.
+- Research practice should account for consent, privacy, and family interests.
+- Cell-line identity and contamination remain important research concerns.
 
 @speaker-notes
 
@@ -1070,10 +1134,10 @@ For teacher reference: https://www.hhs.gov/ohrp/coded-private-information-or-bio
 
 @body
 
-- Cancer names may describe tissue class, location, or both. Carcinomas arise in epithelium; sarcomas in connective tissue.
-- Leukemias arise in blood-forming tissue; lymphomas in lymphocytes, a kind of white blood cell.
-- Incidence counts new cases. A rate per 100,000 needs population size to give a case count.
-- Check the period and population when reading historical incidence.
+- Broad cancer classes describe tissue or cell of origin; location alone may not identify that origin.
+- Some viruses contribute to cancer; vaccination can prevent some virus-associated cancers.
+- Cancer-risk statements should name the exposure and avoid turning association into individual prediction.
+- Henrietta Lacks' story connects research contribution with consent, privacy, and family interests.
 
 === layout: theend
 

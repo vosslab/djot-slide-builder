@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="538" viewBox="72 33 1086 538">
+<title>Common hydrogen-bond patterns</title><desc>Examples of donor hydrogen attached to oxygen or nitrogen attracted to another oxygen or nitrogen.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
+
+<text class="head" x="80" y="70">Hydrogen-bearing group</text><text class="head" x="760" y="70">Electronegative partner</text>
+<g><text class="label" x="100" y="170">O&#8212;H</text><line x1="220" y1="160" x2="720" y2="160" stroke="#35759a" stroke-width="6" stroke-dasharray="12 13" /><text class="label" x="770" y="170">O</text></g>
+<g><text class="label" x="100" y="300">N&#8212;H</text><line x1="220" y1="290" x2="720" y2="290" stroke="#35759a" stroke-width="6" stroke-dasharray="12 13" /><text class="label" x="770" y="300">N</text></g>
+<g><text class="label" x="100" y="430">O&#8212;H</text><line x1="220" y1="420" x2="720" y2="420" stroke="#35759a" stroke-width="6" stroke-dasharray="12 13" /><text class="label" x="770" y="430">N</text></g>
+<g><text class="label" x="100" y="560">N&#8212;H</text><line x1="220" y1="550" x2="720" y2="550" stroke="#35759a" stroke-width="6" stroke-dasharray="12 13" /><text class="label" x="770" y="560">O</text></g>
+</svg>

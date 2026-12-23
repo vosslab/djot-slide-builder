@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1083.000" height="515.992" viewBox="7.000 99.008 1083.000 515.992">
+<title>Nuclides by proton and neutron number</title><desc>Schematic isotope map; sample stable and radioactive nuclides, not a complete chart.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
+
+<path d="M150 525 V115 M150 525 H1080" class="thin" />
+<text class="label" x="35" y="320" transform="rotate(-90 35 320)">neutrons</text><text class="label" x="520" y="600">protons</text>
+<g class="small"><text x="330" y="548">2</text><text x="730" y="548">6</text><text x="930" y="548">8</text><text x="115" y="535">0</text><text x="115" y="385">4</text><text x="115" y="235">8</text><text x="105" y="125">11</text></g>
+<g fill="#92c7a0" stroke="#2e6d42" stroke-width="3"><circle cx="330" cy="489" r="17" /><circle cx="330" cy="453" r="17" /><circle cx="730" cy="309" r="17" /><circle cx="730" cy="273" r="17" /><circle cx="930" cy="237" r="17" /><circle cx="930" cy="201" r="17" /><circle cx="930" cy="165" r="17" /></g>
+<g fill="#e6a182" stroke="#8e402a" stroke-width="3"><circle cx="330" cy="417" r="17" /><circle cx="730" cy="237" r="17" /><circle cx="930" cy="273" r="17" /><circle cx="930" cy="129" r="17" /></g>
+<text class="small" x="355" y="485">&#179;He</text><text class="small" x="355" y="450">&#8308;He</text><text class="small" x="355" y="414">&#8309;He</text><text class="small" x="755" y="305">&#185;&#178;C</text><text class="small" x="755" y="270">&#185;&#179;C</text><text class="small" x="755" y="235">&#185;&#8308;C</text><text class="small" x="955" y="235">&#185;&#8310;O</text><text class="small" x="955" y="200">&#185;&#8311;O</text><text class="small" x="955" y="165">&#185;&#8312;O</text><text class="small" x="955" y="275">&#185;&#8309;O</text><text class="small" x="955" y="130">&#185;&#8313;O</text>
+<circle cx="185" cy="590" r="11" fill="#92c7a0" /><text class="small" x="210" y="598">stable</text><circle cx="350" cy="590" r="11" fill="#e6a182" /><text class="small" x="375" y="598">radioactive</text></svg>

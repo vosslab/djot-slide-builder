@@ -127,7 +127,7 @@ cell makes no DNA between the two observations.
 
 - At time A, the chromosome is loosely packed as chromatin.
 - At time B, the chromosome is tightly condensed for mitosis.
-- A draft caption reads, "The chromosome contains more DNA at time B because it looks thicker."
+- A caption claims, "The chromosome contains more DNA at time B because it looks thicker."
 
 ### Your task
 

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1057" height="406" viewBox="34 90 1057 406" role="img" aria-labelledby="title desc">
+  <title id="title">Mitochondrial and chloroplast endosymbiosis</title>
+  <desc id="desc">An ancestral host acquires an aerobic bacterium, then some descendants acquire a photosynthetic bacterium; both become internal organelles.</desc>
+  <defs><style>.label{font:700 26px sans-serif;fill:#17324d}.small{font:500 23px sans-serif;fill:#17324d}.host{fill:#d8e9e8;stroke:#397d80;stroke-width:9}.mito{fill:#db9852;stroke:#a76435;stroke-width:4}.chl{fill:#7aaa63;stroke:#4e7849;stroke-width:4}.bact{fill:#80639a;stroke:#5e4777;stroke-width:4}.arrow{fill:none;stroke:#d24b43;stroke-width:10;marker-end:url(#tip)}</style><marker id="tip" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#d24b43" /></marker></defs>
+  <circle class="host" cx="165" cy="286" r="108" />
+  <ellipse class="bact" cx="246" cy="286" rx="34" ry="21" transform="rotate(-24 246 286)" />
+  <path d="M218 259C237 246 251 253 259 267M218 313C237 326 251 319 259 305" fill="none" stroke="#397d80" stroke-width="8" stroke-linecap="round" />
+  <text class="small" x="78" y="168">Aerobic bacterium</text>
+  <path d="M186 177L230 251" fill="none" stroke="#17324d" stroke-width="3" />
+  <text class="label" x="67" y="435">Ancestral host</text>
+  <path class="arrow" d="M310 286H402" />
+  <circle class="host" cx="520" cy="286" r="108" />
+  <ellipse class="mito" cx="520" cy="286" rx="45" ry="27" transform="rotate(-24 520 286)" />
+  <text class="label" x="460" y="435">Mitochondrion</text>
+  <ellipse class="chl" cx="706" cy="192" rx="34" ry="22" transform="rotate(22 706 192)" />
+  <path d="M687 162C697 154 713 154 725 166M688 222C699 231 713 229 725 217" fill="none" stroke="#397d80" stroke-width="8" stroke-linecap="round" />
+  <text class="small" x="596" y="126">Photosynthetic bacterium</text>
+  <path d="M671 142L696 166" fill="none" stroke="#17324d" stroke-width="3" />
+  <path class="arrow" d="M742 286H838" />
+  <circle class="host" cx="960" cy="286" r="108" />
+  <ellipse class="mito" cx="929" cy="278" rx="39" ry="24" transform="rotate(-24 929 278)" />
+  <ellipse class="chl" cx="997" cy="299" rx="34" ry="22" transform="rotate(20 997 299)" />
+  <text class="label" x="871" y="435">Mitochondrion</text>
+  <text class="label" x="899" y="471">Chloroplast</text>
+</svg>

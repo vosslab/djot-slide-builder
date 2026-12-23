@@ -1,5 +1,3 @@
-color-theme: genetics
-
 === layout: title-slide
 
 # Lecture 23E
@@ -12,6 +10,9 @@ color-theme: genetics
 
 ## April 20, 2027
 
+@citation
+
+OpenStax, Biology 2e, Chapters 10 and 16 (CC BY-NC-SA 4.0).
 === layout: bookend
 
 # Learning Objectives
@@ -25,12 +26,15 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
+OpenStax, Biology 2e, sections 10.4 and 16.7 (CC BY-NC-SA 4.0).
 
 === layout: section
 
 # From Cell-Cycle Control to Treatment Selectivity
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: one-panel
 
 # *Cancer Outline*
@@ -44,10 +48,16 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 - What causes cancer?
 - How do you treat cancer?
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: section
 
 # Cancer Research
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: two-over-one-panels
 
 # *Publications*
@@ -60,7 +70,7 @@ Six years, 2,192 days. About 361 per day.
 
 @top-right
 
-![Cancer Research cover with a colorful fluorescence image radiating from a bright central cell](assets/lect23e-cancer_4_treatment/image_001.png)
+![Original cell illustration cues cancer research and cellular evidence.](assets/lect23e-cancer_4_treatment/care23-pubs-cell-research.drawn.svg)
 
 @bottom
 
@@ -68,7 +78,7 @@ Six years, 2,192 days. About 361 per day.
 
 @citation
 
-Archived search count; PubMed results can change.
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 
 @speaker-notes
 
@@ -80,15 +90,15 @@ It is hard to keep up with this volume.
 
 @body
 
-![Line chart shows cancer publication counts rising overall from 2000 to 2021, with a small dip around 2015 to 2017](assets/lect23e-cancer_4_treatment/image_002.png)
+![Annual PubMed records returned by cancer MeSH search, 2000-2021; records per year.](assets/lect23e-cancer_4_treatment/care23-pubmed-annual-counts.drawn.svg)
 
 @citation
 
-BIOL 301 archive, 2024. Database and search terms for this chart are unknown.
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 
 @speaker-notes
 
-Ask: What trend do you see? Can this graph explain why? The archived series rises overall, with a slight dip around 2015-17. The cause is unknown. A separate PubMed search for 2015-20 returned 792,367 cancer records: [PubMed cancer search by publication date](https://pubmed.ncbi.nlm.nih.gov/?term=cancer%5BMeSH+Terms%5D+AND+2015%3A2020%5Bpdat%5D)
+Ask: What trend do you see? Can this graph explain why? These are counts returned by annual PubMed searches using the cancer MeSH term. The cause of any change is not established by the counts. A separate range search for 2015-2020 returned 792,367 records in the archived query.
 
 To reproduce a count, what details would a reader need? (Database, search terms, and dates.)
 
@@ -98,7 +108,7 @@ To reproduce a count, what details would a reader need? (Database, search terms,
 
 @left
 
-![A ring of dark gray and blue circles surrounds an empty white center](assets/lect23e-cancer_4_treatment/image_003.png)
+![A ring marks 53 selected papers; the center reports 193 planned experiments.](assets/lect23e-cancer_4_treatment/care23-rpcb-sample.drawn.svg)
 
 @right
 
@@ -120,11 +130,11 @@ The Reproducibility Project: Cancer Biology (RPCB) source link from the original
 
 @top-left
 
-![Statistics panel lists open data, reagent sharing, protocol descriptions, and author responses across six measures](assets/lect23e-cancer_4_treatment/image_004.png)
+![Two percent open-data availability; sharing is distinct from replication outcome.](assets/lect23e-cancer_4_treatment/care23-rpcb-open-data.drawn.svg)
 
 @top-right
 
-![A statistics panel shows 67 percent of modifications required and 41 percent were completely implemented](assets/lect23e-cancer_4_treatment/image_005.png)
+![Modification requirements and implementation reported by the RPCB.](assets/lect23e-cancer_4_treatment/care23-rpcb-modifications.drawn.svg)
 
 @bottom
 
@@ -155,12 +165,15 @@ Key: No. Open-data availability describes whether data were shared, not whether 
 
 @citation
 
-[Reproducibility Project: Cancer Biology](https://www.cos.io/rpcb); [replication results](https://doi.org/10.7554/eLife.71601)
+[Reproducibility Project: Cancer Biology](https://www.cos.io/rpcb)
 
 === layout: section
 
 # Cancer Screening
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: two-panels
 
 # *Cancer Screening*
@@ -176,11 +189,11 @@ Treatment varies by cancer and stage.
 
 @right
 
-![A circular chart names cancer types around silhouettes of two people](assets/lect23e-cancer_4_treatment/image_006.png)
+![Flow from screening to follow-up evaluation after an abnormal result.](assets/lect23e-cancer_4_treatment/care23-screening-follow-up.drawn.svg)
 
 @citation
 
-[NCI: screening test](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/screening-test); [NCI: cancer diagnosis](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis)
+[NCI: screening test](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/screening-test)
 
 @speaker-notes
 
@@ -200,7 +213,7 @@ Symptoms may prompt evaluation; screening is for people without symptoms in some
 
 @citation
 
-[NCI: screening test](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/screening-test)
+[NCI: cancer diagnosis](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis)
 
 === layout: two-panels
 
@@ -208,7 +221,7 @@ Symptoms may prompt evaluation; screening is for people without symptoms in some
 
 @left
 
-![A person lies inside a CT scanner beside a control console](assets/lect23e-cancer_4_treatment/image_007.png)
+![Original CT scanner schematic showing the gantry and patient table.](assets/lect23e-cancer_4_treatment/care23-ct-scanner.drawn.svg)
 
 @right
 
@@ -216,7 +229,7 @@ Typical doses (mSv): chest CT 6.1, chest X-ray 0.1, round-trip US coast-to-coast
 
 @citation
 
-[RadiologyInfo: radiation dose in X-ray and CT exams](https://www.radiologyinfo.org/en/info/safety-xray)
+[RadiologyInfo: CT](https://www.radiologyinfo.org/en/info/safety-xray)
 
 @speaker-notes
 
@@ -228,11 +241,11 @@ With these examples, the dose ratio is 61. Actual dose varies by person, region 
 
 @left
 
-![An infographic shows a body outline, prostate, kidneys, bladder, and a low-to-raised PSA scale](assets/lect23e-cancer_4_treatment/image_008.png)
+![Schematic location of prostate tissue that can release PSA.](assets/lect23e-cancer_4_treatment/care23-psa-source.drawn.svg)
 
 @right
 
-![A table groups historical PSA ranges by age and three population categories](assets/lect23e-cancer_4_treatment/image_009.png)
+![Conceptual historical group ranges without numerical cutoffs.](assets/lect23e-cancer_4_treatment/care23-psa-historical-groups.drawn.svg)
 
 @citation
 
@@ -254,12 +267,15 @@ Both normal prostate cells and prostate cancer cells produce PSA. The legacy tab
 
 @citation
 
-[ASCO guideline update](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478102/); [ASCO follow-up](https://pubmed.ncbi.nlm.nih.gov/23129741/)
+[ASCO guideline update](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478102/)
 
 === layout: section
 
 # Cancer Treatment
 
+@citation
+
+[NCI: cancer treatment](https://www.cancer.gov/about-cancer/treatment/types)
 === layout: one-panel
 
 # *Approaches to Cancer Treatment*
@@ -275,7 +291,7 @@ Both normal prostate cells and prostate cancer cells produce PSA. The legacy tab
 
 @citation
 
-Source: National Cancer Institute (NCI), [surgery](https://www.cancer.gov/about-cancer/treatment/types/surgery), [radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy), [systemic therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/systemic-therapy), and [stem cell transplant](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant).
+[NCI: cancer treatment](https://www.cancer.gov/about-cancer/treatment/types)
 
 @speaker-notes
 
@@ -296,8 +312,11 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @right
 
-![Syringes, tablets, and medicine bottles rest on a chemotherapy caution sign](assets/lect23e-cancer_4_treatment/image_011.png)
+![Original illustrations of oral and infused chemotherapy delivery forms.](assets/lect23e-cancer_4_treatment/care23-chemo-routes.drawn.svg)
 
+@citation
+
+[NCI: chemotherapy](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
 === layout: two-panels
 
 # *Chemotherapy*
@@ -310,8 +329,11 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @right
 
-![A chemotherapy infusion bag hangs in front of a seated patient](assets/lect23e-cancer_4_treatment/image_012.png)
+![Systemic exposure can reach tumor and healthy tissues.](assets/lect23e-cancer_4_treatment/care23-systemic-chemotherapy.drawn.svg)
 
+@citation
+
+[NCI: chemotherapy](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
 === layout: two-panels
 
 # *Radiation Therapy*
@@ -324,7 +346,7 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @right
 
-![A person lies beneath a large radiation therapy machine](assets/lect23e-cancer_4_treatment/image_013.png)
+![Radiation field aimed at a target with nearby tissue in the path.](assets/lect23e-cancer_4_treatment/care23-radiation-field.drawn.svg)
 
 @citation
 
@@ -336,7 +358,7 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @left
 
-![A diagram places a recipient and healthy donor beside matching pink blood-cell clusters](assets/lect23e-cancer_4_treatment/image_014.png)
+![Donor blood-forming cells are infused and can restore production in the recipient.](assets/lect23e-cancer_4_treatment/care23-stem-cell-transplant.drawn.svg)
 
 @right
 
@@ -351,6 +373,9 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 # Cancer Treatments: Established and Emerging Approaches
 
+@citation
+
+[NCI: cancer treatment](https://www.cancer.gov/about-cancer/treatment/types)
 === layout: two-panels
 
 # *How Do These Treatments Differ?*
@@ -364,11 +389,11 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @right
 
-![Blue immune cells surround a translucent human figure in a medical illustration](assets/lect23e-cancer_4_treatment/image_015.png)
+![Blue immune cells surround a translucent human figure in a medical illustration](assets/lect23e-cancer_4_treatment/immun23-treatment-map.drawn.svg)
 
 @citation
 
-[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy); [NCI: gene therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene-therapy)
+[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy)
 
 === layout: two-panels
 
@@ -382,11 +407,11 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @right
 
-![Tumor and T cells make contact: a displayed fragment meets the T-cell receptor, while tumor-cell PD-L1 binds T-cell PD-1 and can reduce T-cell activity](assets/lect23e-cancer_4_treatment/pd1-engaged.drawn.svg)
+![Tumor and T cells make contact: a displayed fragment meets the T-cell receptor, while tumor-cell PD-L1 binds T-cell PD-1 and can reduce T-cell activity](assets/lect23e-cancer_4_treatment/immun23-contacts.drawn.svg)
 
 @citation
 
-[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy); [NCI: immune system modulators](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/immune-system-modulators)
+[NCI: immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy)
 
 @speaker-notes
 
@@ -396,7 +421,8 @@ Optional detail: the T-cell receptor recognizes a tumor-derived protein fragment
 
 Optional reference. Treatment vaccines aim to help the immune system recognize or respond to cancer. They differ from vaccines that prevent some infections or infection-related cancers. Interferons can affect immune responses and are another approach, not a synonym for checkpoint blockade.
 
-The archived cycle image remains at assets/lect23e-cancer_4_treatment/image_016.png. It showed antigen presentation, immune-cell recruitment, and cancer-cell recognition around a tumor. This diagram focuses on the cell contacts.
+An older archived cycle illustration explored antigen presentation, immune-cell recruitment, and cancer-cell recognition around a tumor. It remains in the legacy asset folder but is not used here; this diagram focuses on cell contacts.
+
 
 === layout: one-panel
 
@@ -404,11 +430,11 @@ The archived cycle image remains at assets/lect23e-cancer_4_treatment/image_016.
 
 @body
 
-![Two panels show a T cell recognizing the same displayed tumor target in both cases; in the first, PD-1 on the T cell binds PD-L1 on the tumor cell and sends an inhibitory signal, while in the second a blocking antibody binds PD-1, reducing that signal so T-cell activity may recover](assets/lect23e-cancer_4_treatment/pd1-signals.drawn.svg)
+![Two panels show a T cell recognizing the same displayed tumor target in both cases; in the first, PD-1 on the T cell binds PD-L1 on the tumor cell and sends an inhibitory signal, while in the second a blocking antibody binds PD-1, reducing that signal so T-cell activity may recover](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
 
 @citation
 
-[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
+[NCI: checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
 
 @speaker-notes
 
@@ -417,6 +443,7 @@ Ask students to follow the same target in both panels. The T cell recognizes it 
 Optional reference. PD-1 is a receptor on the T cell. PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues.
 
 If asked: If the tumor cell stops displaying the fragment this T cell recognizes, would blocking PD-1 restore that recognition? In this model, no: removing the inhibitory signal cannot supply the missing target.
+
 
 === layout: two-panels
 
@@ -430,7 +457,7 @@ If asked: If the tumor cell stops displaying the fragment this T cell recognizes
 
 @right
 
-![A T cell with a chimeric antigen receptor binds directly to a surface marker on a target cell, showing that the receptor can recognize a surface target](assets/lect23e-cancer_4_treatment/car-recognition.drawn.svg)
+![A T cell with a chimeric antigen receptor binds directly to a surface marker on a target cell, showing that the receptor can recognize a surface target](assets/lect23e-cancer_4_treatment/immun23-car.drawn.svg)
 
 @citation
 
@@ -439,6 +466,7 @@ If asked: If the tumor cell stops displaying the fragment this T cell recognizes
 @speaker-notes
 
 CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a marker on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a marker shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some leukemias and lymphomas.
+
 
 === layout: one-panel
 
@@ -455,7 +483,7 @@ For each, say what changes. In B, predict an effect on healthy cells. What remai
 
 @citation
 
-[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors); [NCI: CAR T-cell therapy](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+[NCI: checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
 
 === layout: one-panel
 
@@ -469,11 +497,12 @@ For each, say what changes. In B, predict an effect on healthy cells. What remai
 
 @citation
 
-[NCI: immune checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors); [NCI: CAR T-cell therapy](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+[NCI: checkpoint inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
 
 @speaker-notes
 
 The first case changes the strength of a restraining signal while the T cell keeps recognizing the same target. The second adds a receptor that can recognize a surface marker. A healthy cell with that marker may also be attacked. Responses vary in both cases.
+
 
 === layout: two-panels
 
@@ -481,12 +510,16 @@ The first case changes the strength of a restraining signal while the T cell kee
 
 @left
 
-![Illustration contrasts a dense blood-vessel network around a tumor with vessels shown as destroyed](assets/lect23e-cancer_4_treatment/image_018.png)
+![Illustration contrasts a dense blood-vessel network around a tumor with vessels shown as destroyed](assets/lect23e-cancer_4_treatment/immun23-angiogenesis.drawn.svg)
 
 @right
 
 - Anti-angiogenic drugs interfere with blood-vessel growth in some cancers.
 - Limiting blood supply may slow tumor growth; it does not guarantee that a tumor will shrink.
+
+@citation
+
+[NCI: angiogenesis inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/angiogenesis-inhibitors-fact-sheet)
 
 === layout: two-panels
 
@@ -494,13 +527,17 @@ The first case changes the strength of a restraining signal while the T cell kee
 
 @left
 
-![A box and vial of Avastin bevacizumab are shown side by side](assets/lect23e-cancer_4_treatment/image_019.png)
+![A box and vial of Avastin bevacizumab are shown side by side](assets/lect23e-cancer_4_treatment/immun23-bevacizumab.drawn.svg)
 
 @right
 
 - Bevacizumab (Avastin) is used for certain cancers.
 - Benefits and risks vary by cancer and treatment context.
 - Other anti-angiogenic drugs have been evaluated.
+
+@citation
+
+[NCI: bevacizumab](https://www.cancer.gov/about-cancer/treatment/drugs/bevacizumab)
 
 === layout: two-panels
 
@@ -514,11 +551,16 @@ The first case changes the strength of a restraining signal while the T cell kee
 
 @right
 
-![A labeled cancer cell diagram shows molecular targets at its surface and inside the cell](assets/lect23e-cancer_4_treatment/image_020.png)
+![A labeled cancer cell diagram shows molecular targets at its surface and inside the cell](assets/lect23e-cancer_4_treatment/immun23-targeted.drawn.svg)
+
+@citation
+
+[NCI: targeted therapy](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies)
 
 @speaker-notes
 
 OpenStax gives an example of some breast cancers with excess EGFR, a receptor that can activate growth-related signals. A drug that blocks EGFR can target this change. EGFR is a receptor tyrosine kinase. Some targeted drugs are tyrosine kinase inhibitors, and others are monoclonal antibodies. These names are optional. A target can also be present in healthy cells, and resistance or side effects can occur.
+
 
 === layout: two-panels
 
@@ -532,15 +574,16 @@ OpenStax gives an example of some breast cancers with excess EGFR, a receptor th
 
 @right
 
-![A conceptual diagram centers edited T cells, a human outline, and cancer cells linked by arrows](assets/lect23e-cancer_4_treatment/image_021.png)
+![A conceptual diagram centers edited T cells, a human outline, and cancer cells linked by arrows](assets/lect23e-cancer_4_treatment/immun23-gene-therapy.drawn.svg)
 
 @citation
 
-[NCI: drivers and passengers](https://www.cancer.gov/ccg/blog/2019/from-variants-to-functions-new-strategies-for-the-interpretation-of-cancer-genomes)
+[NCI: cancer gene therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene-therapy)
 
 @speaker-notes
 
 The illustration concerns a change in immune cells. It cannot tell us which mutations drive a tumor. No. Counts tell us how many changes are present. Identifying a driver requires evidence that the change contributes to growth.
+
 
 === layout: two-panels
 
@@ -554,7 +597,11 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @right
 
-![Two red-and-green expression heatmaps compare samples across three labeled time points, with dendrograms above](assets/lect23e-cancer_4_treatment/image_022.png)
+![Two red-and-green expression heatmaps compare samples across three labeled time points, with dendrograms above](assets/lect23e-cancer_4_treatment/immun23-expression.drawn.svg)
+
+@citation
+
+[NCI: precision medicine](https://www.cancer.gov/about-cancer/treatment/types/precision-medicine)
 
 === layout: two-panels
 
@@ -567,7 +614,11 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @right
 
-![A genomic health specimen collection and transportation kit is shown in its box](assets/lect23e-cancer_4_treatment/image_023.png)
+![A genomic health specimen collection and transportation kit is shown in its box](assets/lect23e-cancer_4_treatment/immun23-assay.drawn.svg)
+
+@citation
+
+[NCI: breast cancer tests](https://www.cancer.gov/types/breast/breast-cancer-tests-pdq)
 
 === layout: two-panels
 
@@ -575,13 +626,17 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @left
 
-- The Cancer Genome Atlas characterized more than 20,000 primary and matched normal samples across 33 cancer types.
+- The Cancer Genome Atlas (TCGA, 2006-2017) characterized more than 20,000 primary and matched normal samples across 33 cancer types.
 - Gene-expression patterns can help guide treatment choices.
 - DNA sequencing can help identify disease predisposition.
 
 @right
 
-![A systems diagram links multiple tumor types to a sample network and layered omics data](assets/lect23e-cancer_4_treatment/image_024.png)
+![A systems diagram links multiple tumor types to a sample network and layered omics data](assets/lect23e-cancer_4_treatment/immun23-systems.drawn.svg)
+
+@citation
+
+[NCI: Cancer Genome Atlas](https://www.cancer.gov/research/areas/genomics/tcga)
 
 === layout: two-panels
 
@@ -595,7 +650,11 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @right
 
-![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/image_025.png)
+![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/immun23-history.drawn.svg)
+
+@citation
+
+[New York Times historical report (2011)](https://www.nytimes.com/2011/09/13/health/13gene.html)
 
 === layout: two-panels
 
@@ -603,12 +662,16 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @left
 
-- Later press accounts described more treatment for Jobs' pancreatic neuroendocrine tumor.
+- 2011 press accounts described more treatment for Jobs' pancreatic neuroendocrine tumor.
 - This case cannot show that treatment extended his life or that a delay caused his death.
 
 @right
 
-![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/image_025.png)
+![Black-and-white portrait of Steve Jobs wearing glasses and resting his chin on one hand](assets/lect23e-cancer_4_treatment/immun23-history.drawn.svg)
+
+@citation
+
+[New York Times historical report (2011)](https://www.nytimes.com/2011/09/13/health/13gene.html)
 
 === layout: two-panels
 
@@ -616,12 +679,16 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @left
 
-![A handheld device emits a red point of light against a person's hand](assets/lect23e-cancer_4_treatment/image_026.png)
+![A handheld device emits a red point of light against a person's hand](assets/lect23e-cancer_4_treatment/immun23-phototherapy.drawn.svg)
 
 @right
 
 - Magnetic approaches have been investigated for targeting treatment.
 - Photodynamic therapy uses a light-activated drug for some accessible tumors; light penetrates tissue only a limited distance (about 1 cm).
+
+@citation
+
+[NCI: photodynamic therapy](https://www.cancer.gov/about-cancer/treatment/types/photodynamic-therapy)
 
 === layout: two-panels
 
@@ -635,7 +702,11 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @right
 
-![A circular diagram groups tumor-associated metabolic traits around a central mitochondrion](assets/lect23e-cancer_4_treatment/image_027.png)
+![A circular diagram groups tumor-associated metabolic traits around a central mitochondrion](assets/lect23e-cancer_4_treatment/immun23-metabolism.drawn.svg)
+
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 
 === layout: two-over-one-panels
 
@@ -647,15 +718,20 @@ The illustration concerns a change in immune cells. It cannot tell us which muta
 
 @top-right
 
-![Two panels compare tumor-cell diagrams without and with prior reovirus exposure](assets/lect23e-cancer_4_treatment/image_028.png)
+![Two panels compare tumor-cell diagrams without and with prior reovirus exposure](assets/lect23e-cancer_4_treatment/immun23-viral-comparison.drawn.svg)
 
 @bottom
 
 - [http\://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html](http://www.nytimes.com/2012/03/20/health/research/viruses-are-recruited-and-flipped-as-cancer-killers.html)
 
+@citation
+
+[NCI: oncolytic viruses](https://www.cancer.gov/news-events/cancer-currents-blog/2018/oncolytic-viruses-to-treat-cancer)
+
 @speaker-notes
 
 Some viruses can infect or damage tumor cells, but selectivity is not guaranteed. A 1951 case report described temporary leukemia remission after chickenpox; the leukemia later returned. One case cannot establish treatment efficacy. Later studies explored modified herpes viruses as cancer treatments. Results depend on the virus and tumor. The linked New York Times article covers this history and later research.
+
 
 === layout: two-panels
 
@@ -670,7 +746,11 @@ Some viruses can infect or damage tumor cells, but selectivity is not guaranteed
 
 @right
 
-![A textured spherical viral particle appears in partial cutaway with a dense multicolored interior](assets/lect23e-cancer_4_treatment/image_029.png)
+![A textured spherical viral particle appears in partial cutaway with a dense multicolored interior](assets/lect23e-cancer_4_treatment/immun23-virus-particle.drawn.svg)
+
+@citation
+
+[NCI: oncolytic viruses](https://www.cancer.gov/news-events/cancer-currents-blog/2018/oncolytic-viruses-to-treat-cancer)
 
 === layout: two-panels
 
@@ -693,9 +773,14 @@ Fictional counts after the same exposure. Lysis means a cell bursts.
 - Compare with a partner for 2 minutes.
 - Revise or defend your answer for 1 minute.
 
+@citation
+
+Fictional classroom data created for reasoning practice.
+
 @speaker-notes
 
 Give students 2 minutes to commit before they speak with a partner. Ask them to distinguish infection from lysis and to use the comparison rather than repeat a treatment claim. Equal groups of 10 cells received the same test exposure. The counts are invented for reasoning practice, not patient data. The example makes no claim about actual viruses or treatment outcomes.
+
 
 === layout: one-panel
 
@@ -707,9 +792,14 @@ Give students 2 minutes to commit before they speak with a partner. Ask them to 
 - Not established: Why the groups differed, why some infected cells lysed, or how a real treatment would behave.
 - Infection and lysis are separate observations.
 
+@citation
+
+Fictional classroom data created for reasoning practice.
+
 @speaker-notes
 
 Invite a pair to read its original conclusion and revision. Emphasize the boundary between describing this small fictional observation and inferring a mechanism. Keep the discussion at the level of cell behavior; do not extend the example to patient care.
+
 
 === layout: two-panels
 
@@ -717,7 +807,7 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @left
 
-![A two-person cartoon shows a seated patient and a standing clinician in conversation](assets/lect23e-cancer_4_treatment/image_030.png)
+![A two-person cartoon shows a seated patient and a standing clinician in conversation](assets/lect23e-cancer_4_treatment/immun23-selectivity-talk.drawn.svg)
 
 @right
 
@@ -725,6 +815,10 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 - Effects on tumor and healthy cells vary; the cartoon jokes about treatment selectivity.
 
 - [_http\://xkcd.com/938/_](http://xkcd.com/938/)
+
+@citation
+
+[xkcd 938](https://xkcd.com/938/); [NCI: oncolytic viruses](https://www.cancer.gov/news-events/cancer-currents-blog/2018/oncolytic-viruses-to-treat-cancer)
 
 === layout: two-panels
 
@@ -738,11 +832,11 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @right
 
-![A horizontal infographic shows viral DNA, T cells, and leukemia cells across four illustrated stages](assets/lect23e-cancer_4_treatment/image_031.png)
+![A horizontal infographic shows viral DNA, T cells, and leukemia cells across four illustrated stages](assets/lect23e-cancer_4_treatment/immun23-vector-therapy.drawn.svg)
 
 @citation
 
-[New York Times historical report](http://www.nytimes.com/2011/09/13/health/13gene.html)
+[New York Times historical report (2011)](http://www.nytimes.com/2011/09/13/health/13gene.html)
 
 === layout: two-panels
 
@@ -756,7 +850,11 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @right
 
-![Four panels contrast infected tumor-cell clusters with surrounding normal cells across a sequence of diagrams](assets/lect23e-cancer_4_treatment/image_032.png)
+![Four panels contrast infected tumor-cell clusters with surrounding normal cells across a sequence of diagrams](assets/lect23e-cancer_4_treatment/immun23-viral-approaches.drawn.svg)
+
+@citation
+
+[FDA: T-VEC approval](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-first-oncolytic-virus-therapy-melanoma)
 
 === layout: two-panels
 
@@ -771,12 +869,19 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @right
 
-![Side-by-side diagrams compare drug and toxin effects on cancer and noncancer cells, with nanodevices in one panel](assets/lect23e-cancer_4_treatment/image_033.png)
+![Side-by-side diagrams compare drug and toxin effects on cancer and noncancer cells, with nanodevices in one panel](assets/lect23e-cancer_4_treatment/immun23-nanoparticle.drawn.svg)
+
+@citation
+
+[NCI: nanotechnology](https://dctd.cancer.gov/research/research-areas/nanotech/cancer-nano/treatment)
 
 === layout: section
 
 # Summary
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: one-panel
 
 # *Cancer Outline*
@@ -790,13 +895,20 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 - What causes cancer?
 - How do you treat cancer?
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: one-panel
 
 # *The Original Six Hallmarks of Cancer*
 
 @body
 
-![Six colored arrows point toward a central tumor-cell cluster, each paired with a labeled growth or survival trait](assets/lect23e-cancer_4_treatment/image_034.jpg)
+![Six colored arrows point toward a central tumor-cell cluster, each paired with a labeled growth or survival trait](assets/lect23e-cancer_4_treatment/immun23-hallmarks.drawn.svg)
+
+@citation
+
+[Hanahan and Weinberg (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/)
 
 === layout: one-panel
 
@@ -811,7 +923,7 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 @citation
 
-[Hanahan and Weinberg, 2000](https://pubmed.ncbi.nlm.nih.gov/10647931/); [NCI: cancer biology](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+[Hanahan and Weinberg (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/)
 
 === layout: one-panel
 
@@ -824,6 +936,9 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 - [Limitless replicative potential]{color=#FF4000}
   - Telomeres shorten in many normal somatic cells; some cancers use telomerase or other mechanisms to maintain them.
 
+@citation
+
+[Hanahan and Weinberg (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/)
 === layout: one-panel
 
 # *Six Hallmarks: Blood Supply and Spread*
@@ -838,9 +953,14 @@ Invite a pair to read its original conclusion and revision. Emphasize the bounda
 
 Does invasion alone prove distant spread?
 
+@citation
+
+[Hanahan and Weinberg (2000)](https://pubmed.ncbi.nlm.nih.gov/10647931/)
+
 @speaker-notes
 
 Answer: No. In the classical model, a few millimeters is an approximate scale at which diffusion alone may limit growth, not a universal cutoff. Solid tumors can recruit new vessels. Reduced adhesion may help cells invade nearby tissue, but local invasion does not mean distant metastasis will occur.
+
 
 === layout: one-panel
 
@@ -855,7 +975,7 @@ Answer: No. In the classical model, a few millimeters is an approximate scale at
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Hanahan (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 
 === layout: bookend
 
@@ -867,6 +987,13 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. [Hanaha
 - Treatments can affect fast-growing cells, block growth signals, or change T-cell recognition.
 - Healthy cells can share targets. Responses vary; observations leave some uncertainty about selectivity.
 
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).
 === layout: theend
 
 # THE END
+
+@citation
+
+OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0).

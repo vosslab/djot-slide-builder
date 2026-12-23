@@ -1,0 +1,176 @@
+{
+  "width": 1600,
+  "height": 1200,
+  "orientation": [
+    18,
+    24,
+    0
+  ],
+  "framing": {
+    "margin": 90
+  },
+  "fog": {
+    "front": 1,
+    "back": 1
+  },
+  "outlines": {
+    "kernel": 3
+  },
+  "shadows": {
+    "brightness_floor": 0.55
+  },
+  "atom_rules": [
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "A",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.46,
+        0.64,
+        0.78
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "B",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.46,
+        0.64,
+        0.78
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "C",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.46,
+        0.64,
+        0.78
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "D",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.46,
+        0.64,
+        0.78
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "E",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.46,
+        0.64,
+        0.78
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "F",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.55,
+        0.48,
+        0.76
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "G",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.9,
+        0.68,
+        0.28
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "H",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.2,
+        0.68,
+        0.65
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "I",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.9,
+        0.68,
+        0.28
+      ]
+    },
+    {
+      "selector": {
+        "kind": "polymer",
+        "chain": {
+          "id": "J",
+          "namespace": "label"
+        }
+      },
+      "color": [
+        0.2,
+        0.68,
+        0.65
+      ]
+    },
+    {
+      "selector": {
+        "kind": "water"
+      },
+      "omit": true
+    },
+    {
+      "selector": {
+        "kind": "hetero"
+      },
+      "omit": true
+    }
+  ]
+}

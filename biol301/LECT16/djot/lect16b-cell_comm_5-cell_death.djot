@@ -42,7 +42,7 @@ OpenStax, _Biology 2e_, section 9.3. See also 10.4.
 
 @right
 
-![A cell-like sphere with a dense red center is surrounded by scattered fragments against black](assets/lect16b-cell_comm_5-cell_death/image_001.png)
+![A cell can die through turnover, regulated removal, or injury, with effects on surrounding tissue](assets/lect16b-cell_comm_5-cell_death/cell-death-overview.drawn.svg)
 
 === layout: one-panel
 
@@ -63,7 +63,7 @@ In the historical type I/type II scheme, apoptosis was type I and autophagy-asso
 
 @citation
 
-Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+[Galluzzi et al. (2018), Cell Death & Differentiation 25:486-541](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/).
 
 === layout: one-panel
 
@@ -79,29 +79,29 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @image
 
-![Autophagy recycles cellular material](assets/lect16b-cell_comm_5-cell_death/image_002.png)
+![A phagophore encloses cargo, forms an autophagosome, and fuses with a lysosome](assets/lect16b-cell_comm_5-cell_death/autophagy-cycle.drawn.svg)
 
 @caption
 
-Autophagy recycles cytoplasmic contents and can support cell survival.
+Autophagosomes deliver cytoplasmic cargo to lysosomes for breakdown and recycling.
 
 @citation
 
-Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+[Galluzzi et al. (2018), Cell Death & Differentiation 25:486-541](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/).
 
 === layout: big-image
 
 @image
 
-![Autophagy encloses intracellular cargo and recycles it through lysosomes](assets/lect16b-cell_comm_5-cell_death/autophagy-evidence.drawn.svg)
+![A baseline, autophagy-gene perturbation, and restoration test flux and cell death](assets/lect16b-cell_comm_5-cell_death/autophagy-dependence.drawn.svg)
 
 @caption
 
-Autophagy encloses cytoplasmic cargo for lysosomal recycling.
+Evidence for dependence combines flux, perturbation, and restoration.
 
 @citation
 
-Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+[Galluzzi et al. (2018), Cell Death & Differentiation 25:486-541](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/).
 
 @speaker-notes
 
@@ -113,7 +113,7 @@ Keep three claims separate. Seeing vacuoles does not establish ongoing autophagy
 
 @left
 
-![A swelling cell ruptures and releases contents, while a phagocyte approaches the debris](assets/lect16b-cell_comm_5-cell_death/image_003.png)
+![A cell swells, loses membrane integrity, and releases contents that can prompt a local response](assets/lect16b-cell_comm_5-cell_death/necrosis-morphology.drawn.svg)
 
 @right
 
@@ -123,14 +123,21 @@ Keep three claims separate. Seeing vacuoles does not establish ongoing autophagy
 
 @citation
 
-Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/
+[Galluzzi et al. (2018), Cell Death & Differentiation 25:486-541](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/).
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Transmission electron micrographs show apoptotic, necrotic, and oncotic cells and ultrastructural details](assets/lect16b-cell_comm_5-cell_death/tem-cell-death-comparison.png)
 
-![Electron micrographs and a feature table compare normal cells with apoptosis, autophagy, and necrosis](assets/lect16b-cell_comm_5-cell_death/image_004.png)
+@caption
+
+Cell-Death Morphology in TEM: Apoptosis (A,D), necrosis (B,E), and oncosis (C,F); scale bars are printed in each panel.
+
+@citation
+
+[Balvan et al., PLOS ONE (2015), CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
 
 === layout: section
 
@@ -142,7 +149,7 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @left
 
-![A cell progresses through chromatin condensation, membrane blebbing, nuclear collapse, and fragment formation](assets/lect16b-cell_comm_5-cell_death/image_005.png)
+![Four stages show chromatin condensation, membrane blebbing, nuclear breakdown, and membrane-bound fragments](assets/lect16b-cell_comm_5-cell_death/apoptosis-stages.drawn.svg)
 
 @right
 
@@ -154,21 +161,21 @@ Galluzzi et al. (2018), _Cell Death & Differentiation_, 25, 486-541. https://pmc
 
 @image
 
-![Apoptotic cell and apoptotic bodies](assets/lect16b-cell_comm_5-cell_death/image_006.jpg)
+![TEM of an apoptotic cell with fragmented nucleus marked by a red arrow](assets/lect16b-cell_comm_5-cell_death/tem-apoptosis-overview.png)
 
 @caption
 
-Original figure scale: 2 micrometres.
+TEM, 2,800x; scale bar 5 &micro;m. [Balvan et al. (2015), PLOS ONE, CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
 
 === layout: big-image
 
 @image
 
-![Apoptotic cell and apoptotic bodies](assets/lect16b-cell_comm_5-cell_death/image_007.jpg)
+![TEM detail of condensed chromatin in an apoptotic nucleus, marked by a blue arrow](assets/lect16b-cell_comm_5-cell_death/tem-apoptosis-chromatin.png)
 
 @caption
 
-Original figure scale: 2 micrometres.
+TEM detail, 5,600x; scale bar 1 &micro;m. [Balvan et al. (2015), PLOS ONE, CC BY 4.0](https://doi.org/10.1371/journal.pone.0121674).
 
 === layout: one-panel
 
@@ -184,7 +191,7 @@ Original figure scale: 2 micrometres.
 
 @image
 
-![Ced pathway without a death signal](assets/lect16b-cell_comm_5-cell_death/ced-no-death-signal.svg)
+![Without a death signal, active Ced-9 inhibits Ced-4 and keeps Ced-3 inactive](assets/lect16b-cell_comm_5-cell_death/ced-no-death-signal.drawn.svg)
 
 @caption
 
@@ -194,7 +201,7 @@ No death signal: active Ced-9 inhibits Ced-4; Ced-4 and Ced-3 remain inactive.
 
 @image
 
-![Ced pathway with a death signal](assets/lect16b-cell_comm_5-cell_death/ced-death-signal.svg)
+![A death signal releases Ced-4, activates Ced-3, and starts downstream apoptosis](assets/lect16b-cell_comm_5-cell_death/ced-death-signal.drawn.svg)
 
 @caption
 
@@ -225,11 +232,15 @@ A death signal activates the Ced pathway and its downstream proteases and nuclea
 
 @image
 
-![Apoptosis during digit development](assets/lect16b-cell_comm_5-cell_death/interdigital-apoptosis.svg)
+![OpenStax mouse embryo foot histology and a schematic model of interdigital apoptosis and digit separation](assets/lect16b-cell_comm_5-cell_death/interdigital-evidence-model.svg)
 
 @caption
 
-Interdigital tissue, cells undergoing apoptosis, and separated digits; scale bar, 1 millimetre.
+Mouse-embryo foot histology (500 &micro;m bar) shows one stage; adjacent labeled stages are a schematic interpretation, not observed images.
+
+@citation
+
+[Michal Manas, OpenStax Biology Fig. 9.15 (CC BY-NC-SA 4.0)](https://openstax.org/books/biology/pages/9-3-response-to-the-signal).
 
 === layout: one-panel
 
@@ -243,8 +254,8 @@ Interdigital tissue, cells undergoing apoptosis, and separated digits; scale bar
 
 @body
 
-- *Observe:* Tissue between developing digits, apoptotic cells, then separated digits.
-- *Commit - 2 min:* Claim how apoptosis helps digit development. Cite one observation and one conclusion these images cannot establish.
+- *Observe:* The micrograph shows tissue between developing toes. The adjacent model proposes how apoptosis can remove that tissue.
+- *Commit - 2 min:* State what the micrograph directly shows and what the model suggests. Name one claim neither image establishes.
 - *Compare and revise - 3 min:* Explain your evidence. Revise your claim or defend it in a second sentence. Write first.
 
 @speaker-notes
@@ -257,10 +268,10 @@ Give students time to write before they pair up. Listen for claims that the imag
 
 @body
 
-- *Claim:* Apoptosis removes cells between developing digits, helping them separate.
-- *Evidence:* The sequence shows tissue between digits, apoptotic cells, then a gap.
-- *Limit:* These images do not identify the signal or pathway that starts cell death.
-- *Revise:* Keep the supported role; do not name an unseen trigger.
+- *Claim:* Apoptosis can remove tissue between developing digits, helping them separate.
+- *Evidence:* The micrograph shows tissue joining developing toes; the model illustrates proposed tissue removal.
+- *Limit:* The micrograph is one stage, and the model is not evidence. Neither identifies the initiating signal.
+- *Revise:* Separate the observed webbing from the model's explanation.
 
 @speaker-notes
 
@@ -343,7 +354,11 @@ Which description best fits a signal transduction pathway?
 
 @body
 
-![A membrane protein is followed by numbered red markers beside branching blue proteins and arrows leading to a yellow box](assets/lect16b-cell_comm_5-cell_death/image_011.jpg)
+![Ligand binding activates a receptor and a branching kinase cascade that amplifies a cellular response](assets/lect16b-cell_comm_5-cell_death/signal-cascade.drawn.svg)
+
+@speaker-notes
+
+Sequential kinase activation can amplify a signal.
 
 === layout: multiple-choice
 

@@ -19,11 +19,21 @@
 - Also retained the modeling-clay question and reveal, with 30 seconds individual commitment and
   45 seconds for partner explanation. Barkley and Major (2018), Chapter 2, "The Interactive
   Lecturing Model," "Asking Students Questions," informs the commit, compare, revise sequence.
-- Import evidence. 2024 PDF pages 6-8 and 14-21 and the mapped oldview sheet. The original
-  `image_001.jpg` through `image_007.png`, `image_009.png` through `image_011.png` remain in order.
-  `image_008.png` remains preserved. Source slide 18's Fig. 6-8 equal-volume diagram retains its
-  Pearson Education 2008 credit and now has native labels. The corrected 30 um and 10 um cube
-  calculations give equal volume and threefold total surface area for the smaller cubes.
+- Import evidence. The 2024 PDF and mapped oldview sheet confirmed the cell-size sequence and
+  source slide 18's Fig. 6-8 comparison. The active equal-volume diagram is course-created and uses
+  corrected 30 um and 10 um cubes with equal volume and threefold total surface area for the smaller
+  cubes. The 2024 figure ID is historical, not an OpenStax figure reference.
+- New course-created art by source slide: 6, `organization-from-molecules-to-organism.drawn.svg`; 8,
+  `mitosis-and-meiosis-outcomes.drawn.svg`; 10, `dna-can-be-folded-or-extended-as-a-double-helix.drawn.svg`
+  and `schematic-human-chromosome-pairs.drawn.svg`; 12,
+  `bacterial-cell-composition-and-source-value-check.drawn.svg`; 13,
+  `mitochondrial-metabolism-overview.drawn.svg`; 18,
+  `cell-size-and-surface-area-to-volume-ratio.drawn.svg`; 21,
+  `equal-volume-cells-and-total-surface-area.drawn.svg`; 22,
+  `cube-surface-area-and-volume-comparison.drawn.svg`; 24,
+  `modeling-clay-shapes-for-surface-area-comparison.drawn.svg`. These are course schematics, not
+  OpenStax figures. OpenStax chapters 4, 10, 11, and 13 are text references only; their CC BY-NC-SA
+  4.0 NonCommercial term is stated on the relevant slides.
 - Prompt diagram. Source slide 18 in the 2024 PDF / oldview and the adjacent slide 23 comparison
   provide the equal-volume cube context. Slide 22 uses the original drawn asset
   `assets/lect06b-cells_1-intro/cube-comparison.drawn.svg`: three-face isometric cubes share a fixed
@@ -31,9 +41,15 @@
   5 x 5 x 5 formation. The native big-image caption asks students to identify which pair has equal
   volume, then predict which has more exposed area and explain why in 20 seconds. It does not
   identify the equal-volume pair or give away the area comparison. A 500 px render was inspected
-  against white. The prior imported `image_010.jpg` remains unchanged on disk.
-- OpenStax text citations retain the book credit and access phrase. No OpenStax figure was added.
-  The legacy Fig. 6-8 ID is a source reference, not an OpenStax figure number.
+  against white.
+- Source slide 12 is an original course drawing of cell composition. Its visible data citation is
+  _Essential Cell Biology_, 2nd ed., Fig. 2-26, Garland Science (2004): 70% water and 30% dry
+  mass, with ions and small molecules 4%, phospholipids 2%, DNA 1%, RNA 6%, proteins 15%, and
+  polysaccharides 2%, all as percentages of total cell mass. The 2.0 mg sample-of-bacteria prompt asks for dry mass; the answer is 0.60 mg. The
+  bracket links the dry portion to the six listed components, whose percentages are of total cell
+  mass. The cited figure artwork is not embedded and no reuse license is claimed.
+  OpenStax text citations retain the book credit and access phrase. The legacy Fig. 6-8 ID is a
+  source reference, not an OpenStax figure number.
 
 ## [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
@@ -49,43 +65,62 @@
   eukaryotic cells. Barkley and Major (2018),
   "Asking Students Questions" and Chapter 5, "Bookends, Interleaves, and Overlays," inform this
   prompt and the retrieval bookends. No close BPQ match was found in the match index.
-- Import evidence. The 2024 PDF and oldview pages 4-5, 12-14, 23, 28, 43, 49, and 50. Recovered
-  labels, scale bars, and mappings in `recovered-unaided-scale.svg`,
-  `recovered-cell-size-scale.svg`, `recovered-electron-microscope-labels.svg`,
-  `recovered-sem-tem-comparison.svg`, `recovered-prokaryotic-cell.svg`,
-  `recovered-plasma-membrane.svg`, and `recovered-eukaryotic-cells.svg`. The three microscopy
-  examples from source pages 12-14 now pair native explanations and student interpretation cues
-  with bounded crops in `method-brightfield-stack-scale.jpg`, `method-phase-dic-stack.jpg`, and
-  `method-fluorescence-scale.jpg`. Page 12's upper unstained and lower stained brightfield views
-  retain the 50 um bar; page 13's upper phase-contrast and lower Nomarski DIC views have no
-  printed scale bar; page 14's fluorescence view retains its 50 um bar and clarifies that color
-  represents labeled signals, not natural color. Each slide retains the printed Pearson credit.
-  The earlier microscopy method composites retain their source labels and 50 um bars where
-  present. The bacterial, membrane, and eukaryotic composites retain their original 0.5 um, 0.1 um, and
-  contextual scale bars. Recovered SVG previews were inspected on white backgrounds.
-- Original image assets remain unchanged. JIC, New York Structural Biology Center, and Janelia
-  references remain as source links. No new blanket rights claim is made for inherited art.
-- Label repair evidence: pages 11 and 16 of `lect06c-cells_2-microscopy.pdf` in the archived
-  Spring 2024 unit deck. Page 11 shows the light methods in a 2x2 grid with their labels and a
-  50 um scale bar. Page 16 places the confocal technique and pinhole explanation on the left and
-  sharper upper and blurrier lower results on the right. Both bars mark specimen distance, not
-  magnification. New bounded crops `method-comparison-scale.jpg` (page 11) and `confocal-pair-scale.jpg`
-  (page 16) restore the bars and enlarge the micrographs. Page 11 gives no separate figure credit;
-  provenance beyond the archived PDF remains unverified, so no credit is guessed. The separate
-  page 16 figure credit is retained as `Copyright 2008 Pearson Education, Inc., publishing as
-  Pearson Benjamin Cummings.`
-
-- Super-resolution repair: page 18 of the archived Spring 2024 unit deck places a 1 um scale bar
-  and 2011 Pearson credit beside the stacked green micrographs. `superresolution-scaled-pair.svg`
-  restores that bounded component; the prior four-panel slide's schematic and microscope photo
-  remain on the right in their original order.
-- Prokaryotic-cell correction: removed absolute claims that these cells have no internal
-  compartments or membrane-bound organelles. The slides now identify the missing nucleus,
-  mitochondria, and ER found in typical eukaryotic cells, while noting less overall
-  compartmentalization and specialized internal membranes in some bacteria. The cutaway prompt
-  directs students to DNA in the nucleoid; speaker notes preview the cyanobacterial thylakoid
-  membranes revisited in 08B and distinguish them from chloroplasts. Concept review:
-  ["Structure, biogenesis, and evolution of thylakoid membranes"](https://pmc.ncbi.nlm.nih.gov/articles/PMC11448915/).
+- Active OpenStax figure uses: Figure 4.6 on slides 5, 6, 7, 9, and 10 is unchanged and carries
+  CC BY-NC-SA 4.0, including NC. Figure 4.2(a) on slide 12 uses the unchanged microscope image;
+  its microscope photograph is credited to GcG and public domain. The Section 4.1 and Figure 4.2
+  source is [OpenStax](https://openstax.org/books/biology-2e/pages/4-1-studying-cells); individual
+  photo record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Optical_microscope_nikon_alphaphot.jpg).
+  Slide 32 uses OpenStax Figures 4.10 and 4.3(b), CC BY-NC-SA 4.0 including NC; Louisa Howard and
+  Katherine Connolly are credited for the TEM photo and NIAID/NIH for the SEM photo. Source:
+  [section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells) and
+  [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Original 100 nm
+  and 1 um bars remain in those textbook panels.
+- New external microscopy figures include: slide 14, Jaramillo and Punyasena et al. (2025), fig. 1,
+  [paper](https://doi.org/10.1002/ppp3.70073), CC BY 4.0, matched BF/DIC/confocal rows and 10 um
+  bars retained; slide 15, Richard Facklam via OpenStax Microbiology, [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg),
+  CC BY 4.0, and CDC / W. A. Clark, [source](https://commons.wikimedia.org/wiki/File:18441_lores.jpg),
+  CC0 1.0; slide 16, G Lens Microscopist (Lara Rudman), [source](https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg),
+  CC BY 4.0, paired with DIC rows from Jaramillo et al.; slide 17, Paul Appleton / University of
+  Dundee, [Wellcome source](https://wellcomecollection.org/works/adgqaeve), CC BY 4.0; slide 19,
+  Fernan Federici and Jim Haseloff, [Wellcome source](https://wellcomecollection.org/works/vw2vgdnp),
+  CC BY 4.0; slide 20, Mark's Zeiss LSM 5 PASCAL photo,
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg), CC BY-SA 2.0;
+  slide 21, Alison Dun / ESRIC STED image, [Wellcome source](https://wellcomecollection.org/works/m6u3z66x),
+  CC BY 4.0, source width 33 um and no scale bar. Each slide credit includes the source and license;
+  NonCommercial applies to any CC BY-NC item listed elsewhere in this note.
+- Further external evidence figures: slide 31, CNX/OpenStax Microbiology cilia SEM,
+  [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_17_02_Cilia.jpg), CC BY 4.0, with
+  the 5 um bar; and Haycraft et al. (2005), _PLoS Genetics_, [article](https://doi.org/10.1371/journal.pgen.0010053),
+  CC BY 4.0, TEM panels A-C with no visible scale bar. Slide 33, Darren J. Obbard,
+  _Drosophila melanogaster_, [source](https://obbard.bio.ed.ac.uk/photo_gallery/Drosophila_melanogaster.html),
+  CC BY-NC 4.0; NC applies, and this rendition has no calibrated scale. Slides 35-36, Cardona et al.
+  (2010), fig. 2A/B, [figure](https://doi.org/10.1371/journal.pbio.1000502.g002), CC BY 2.5; panels
+  were cropped and keep 4 um and 0.5 um bars. Slide 37, Z. Zheng et al. (2018), Janelia,
+  [source](https://www.janelia.org/node/49327), CC BY-NC 4.0; NC applies. Slide 46, David Gregory
+  and Debbie Marshall, _E. coli_ SEM, [Wellcome source](https://wellcomecollection.org/works/mp4spdb8),
+  CC BY 4.0, 10 um bar retained. Slide 52 uses Kevin Mackenzie's yeast plasma-membrane TEM,
+  [Wellcome source](https://wellcomecollection.org/works/rz9fhb2m), CC BY 4.0; composed with a
+  1 um bar calculated from the catalogued 14 um image width. Slide 53 combines Bob Blaylock,
+  _Saccharomyces cerevisiae_, [Wikimedia source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg),
+  CC BY-SA 3.0; Anne Weston, rat neurons, [Wellcome source](https://wellcomecollection.org/works/d7xdqtxv),
+  CC BY-NC 4.0; Fernan Federici, _Arabidopsis_, [Wellcome source](https://wellcomecollection.org/works/gwmfux6b),
+  CC BY 4.0; and Poiriera et al., _Chlamydomonas priscuii_,
+  [paper](https://doi.org/10.1080/15592324.2023.2184588), CC BY 4.0. Existing source images are
+  composed without changing their pixels; the yeast source ruler, labels, and 10 um bar are retained.
+- Course-created schematics by source slide: 19 `confocal-result-model.drawn.svg`; 20
+  `confocal-pinhole.drawn.svg`; 21 `superresolution-model.drawn.svg` and
+  `superresolution-system.drawn.svg`; 22 `toy-microscope.drawn.svg`; 25
+  `tem-instrument.drawn.svg`; 26 `tem-labeling-prompt.drawn.svg`; 27 `tem-facility.drawn.svg`;
+  28-29 `cryo-enclosure.drawn.svg` and `cryo-service-bay.drawn.svg`; 30 `em-paths.drawn.svg`;
+  34 `serial-section-stack-concept.png`; 44 `bacterial-anatomy.drawn.svg`; 45
+  `bacterial-envelope-focus.drawn.svg`; 46 `bacterial-cross-section.drawn.svg`; 49
+  `eukaryotic-cell-model.drawn.svg`; and 51-52 `membrane-bilayer.drawn.svg`. These are teaching
+  models, not OpenStax art. Slides 44-45, 49, and 51 have no external image source.
+- Source slide 34 presents published larval abdominal nerve-cord data: 77,000 image tiles, 462
+  sections, and 91 x 73 x 21 um. The slide cites Schneider-Mizell et al. (2016), _eLife_
+  5:e12059, CC BY 4.0, https://doi.org/10.7554/eLife.12059. Its stack image is a conceptual
+  schematic with exaggerated spacing, not the exact dataset shape or section spacing. These data
+  are distinct from the adult-brain volume on slide 37.
 
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
 
@@ -100,30 +135,52 @@
   cargo task is in the course transfer materials. Barkley and Major (2018), "Asking Students
   Questions" and "Engaging Lecture Tip 11: Bookends, Interleaves, and Overlays," informs the
   activity sequence. The BPQ match index had no close organelle match. None was adapted.
-- Import evidence. Matched 2024 PDF pages by figure and title, including pages 6-7, 25, 42,
-  50-51, 61, 63, 69, 72, and 97. Recovered animal and plant cells, ribosome/ER, lysosome,
-  endosymbiont, mitochondrion, chloroplast, and the page 72 organelle micrograph with original
-  credits and scale. Original Pearson and David S. Goodsell credits remain. OpenStax Figures 4.13
-  and 4.17 are locally verified section art with required OpenStax credits. The recovered
-  chloroplast source page had no printed credit, so none is assigned.
+- Course-created models by source slide: 7 `animal-cell-compartments.drawn.svg`; 9 and 61
+  `plant-cell-compartments.drawn.svg`; 13 `crowded-cytosol.drawn.svg`; 16, 19, and 24
+  `nucleus-overview.drawn.svg`; 18 `nucleolus-rRNA.drawn.svg`; 21-23 and 26
+  `nuclear-envelope.drawn.svg`; 29 `ribosome-locations.drawn.svg`; 33
+  `rough-smooth-er.drawn.svg`; 36 `er-stage1.drawn.svg`; 37 `golgi-stage2.drawn.svg`; 38 and 50
+  `er-golgi-flow.drawn.svg`; 69 `endosymbiosis-sequence.drawn.svg`; 76-77
+  `chloroplast-dna-thylakoids.drawn.svg`. These are course models, not OpenStax art. The figure
+  credits below identify the separate OpenStax and research images.
+- Source slide 13 uses an original crowded-cell cross-section schematic. Its varied protein
+  glyphs, ribosomes, rough ER bilayer, and separate vesicle lumen show molecular crowding and
+  compartment boundaries; molecular shapes and spacing are not to scale. Students identify the
+  cytosol and distinguish it from the cytoplasm in the native big-image caption. Feedback in
+  speaker notes identifies cytosol as fluid around the structures and cytoplasm as that fluid plus
+  non-nuclear organelles.
+- The archived 2024 PDF informed sequence and label checks. Current active figure placements use
+  course-created diagrams, cited OpenStax figures, and separately credited research micrographs.
+  OpenStax *Biology 2e* Figures 4.11, 4.13, 4.14, 4.17, 4.18, and 4.20 are used under CC BY-NC-SA
+  4.0, including NC. Direct section sources: [4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells),
+  [4.4](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins),
+  and [4.5](https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton). Captions identify
+  Matthew Britton / Matt Russell (scale-bar data) for Fig. 4.14, Magnus Manske for Fig. 4.18, and
+  Louisa Howard for Fig. 4.20. The supplied captions for 4.11, 4.13, and 4.17 give no individual
+  creator.
+- Research-image credits in the active deck: Rachid El Fatimy et al. (2016), PLOS Genetics Fig. 3B,
+  [figure](https://doi.org/10.1371/journal.pgen.1006192.g003), CC BY 4.0, with 50 nm bar; Ke Li et
+  al. (2018), PLOS ONE Figs. 3A, 5A, and 4D,
+  [article](https://doi.org/10.1371/journal.pone.0200405), CC BY 4.0, cropped panels retaining 1 um
+  or 2 um bars; Kristine M. Porter et al. (2012), PLOS ONE Fig. 1C,
+  [figure](https://doi.org/10.1371/journal.pone.0034792.g001), CC BY 4.0, 1 um bar retained; Ban et
+  al. (2000), RCSB PDB 1FFK [record](https://www.rcsb.org/structure/1FFK), CC0 1.0, rendered model.
+  The slide explicitly distinguishes pigment uptake from bacterial engulfment. The deposited
+  ribosome model is partial, as described in the slide notes.
 - Peroxisome slide correction: OpenStax, _Biology 2e_, section 4.3, supports the concise account
   of peroxisomes as single-membrane compartments and their role in fatty-acid oxidation and
   hydrogen peroxide breakdown. The organelle contact statement is supported by "Peroxisome
   biogenesis, membrane contact sites, and quality control," _EMBO Reports_ (2019),
-  https://pubmed.ncbi.nlm.nih.gov/30530632/. The 2024 archival deck, page 85, identifies the
-  Golgi apparatus, peroxisome, plasma membrane, and mitochondrion on the plant-cell slide; the
-  recovered figure remains in place while the dangling labels are restored as one instruction.
+  https://pubmed.ncbi.nlm.nih.gov/30530632/. The plant-cell model identifies the Golgi apparatus,
+  peroxisome, plasma membrane, and mitochondrion; dangling labels are restored as one instruction.
 - Evidence-led edits remove the unsupported apple-seed fatal-dose count and qualify mitochondrial
   donation language. Poison Control and HFEA pages support those edits. The duplicate endocytosis
   lead now describes vesicle bulk transport. Three repeated placements and their examples remain.
   Sources. [Poison Control, "An apple a day keeps the doctor away, but what about the seeds?"](https://www.poison.org/articles/an-apple-a-day-keeps-the-doctor-away-but-what-about-the-seeds)
   and [HFEA, "Mitochondrial donation treatment"](https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/).
   The ATP-yield estimate also follows the [NCBI Bookshelf account](https://www.ncbi.nlm.nih.gov/sites/books/NBK26894/).
-  No reuse license is asserted for inherited classroom figures.
-- Retrieval restorations. Slide 68 uses the 2024 archive PDF p. 60's two successive endosymbioses
-  for a sketch-before-reveal prompt; the evidence does not support an exact date. Slide 77 reuses
-  the already-linked chloroplast diagram on slide 76, matched to archive pp. 69 and 76, to contrast
-  its DNA with thylakoid function; that figure has no printed credit. Slides 91 and 96 reuse the
-  already-linked animal-cell map and retain its printed Pearson credit; archive pp. 83 and 87 show
-  labeled animal-cell maps. Speaker notes provide feedback for the Golgi-disruption inference and
-  the final mitochondrion/lysosome membrane-to-function comparison.
+- Retrieval restorations. Slide 68 uses the course-created endosymbiosis sequence for a
+  sketch-before-reveal prompt; the evidence does not support an exact date. Slides 76-77 use the
+  course-created chloroplast DNA/thylakoid schematic for the distinction between genome and
+  membrane function. Slides 91 and 96 use the active course-created animal-cell map. Speaker notes
+  provide feedback for the Golgi-disruption inference and final mitochondrion/lysosome comparison.

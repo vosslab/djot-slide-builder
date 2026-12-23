@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="441" viewBox="81 30 938 441">
+<title>Cis and trans fatty acid geometry</title><desc>Both fatty acids contain a carbon-carbon double bond. In the cis form, the chain substituents extend from the same side of the double bond and create a bend. In the trans form, the substituents extend from opposite sides and the chain remains straighter.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#213547}.h{font-size:34px;font-weight:700}.s{font-size:24px}.bond{fill:none;stroke:#26394B;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.db{fill:none;stroke:#168A8A;stroke-width:5}</style>
+<text class="h" x="275" y="65" text-anchor="middle">cis</text><text class="h" x="825" y="65" text-anchor="middle">trans</text>
+<path class="bond" d="M95 220 L175 140 L255 140 M255 140 L355 140 M355 140 L435 220 L505 220"/><path class="db" d="M255 132 L355 132 M255 148 L355 148"/>
+<path class="bond" d="M595 220 L675 140 L755 140 M755 140 L855 140 M855 140 L935 60 L1005 60"/><path class="db" d="M755 132 L855 132 M755 148 L855 148"/>
+<text class="s" x="275" y="300" text-anchor="middle">chain groups on same side</text><text class="s" x="275" y="340" text-anchor="middle">bend at the C=C bond</text>
+<text class="s" x="825" y="300" text-anchor="middle">chain groups on opposite sides</text><text class="s" x="825" y="340" text-anchor="middle">straighter through the C=C bond</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="707" height="421" viewBox="64 101 707 421" role="img" aria-labelledby="title desc">
+<title id="title">Schematic first stage: cargo leaves rough ER</title>
+<desc id="desc">One cargo molecule in rough ER buds into a transport vesicle that moves toward Golgi. Later stages are not shown.</desc>
+<defs><style>.t{font:700 30px 'Atkinson Hyperlegible Next',sans-serif;fill:#17324d}.s{font:500 23px 'Atkinson Hyperlegible Next',sans-serif;fill:#17324d}.m{fill:none;stroke:#28799a;stroke-width:20;stroke-linecap:round}.a{fill:none;stroke:#d24b43;stroke-width:9;stroke-linecap:round}</style><marker id="tip" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#d24b43"/></marker></defs>
+<path d="M92 166 C210 104 366 124 405 196 S359 307 408 367 S519 422 540 356" class="m"/><path d="M92 230 C204 170 310 186 347 242 S324 322 375 372" class="m"/>
+<g fill="#59396e"><circle cx="159" cy="147" r="11"/><circle cx="205" cy="133" r="11"/><circle cx="254" cy="135" r="11"/><circle cx="301" cy="151" r="11"/><circle cx="337" cy="190" r="11"/></g>
+<circle cx="610" cy="275" r="58" fill="#d5eff3" stroke="#28799a" stroke-width="8"/><circle cx="610" cy="275" r="17" fill="#d24b43"/>
+<path d="M490 300 C525 290 542 282 562 277" class="a" marker-end="url(#tip)"/>
+<text x="135" y="470" class="t">Rough ER</text><text x="135" y="503" class="s">bound ribosomes</text>
+<text x="618" y="406" class="t">Transport</text><text x="640" y="439" class="t">vesicle</text>
+</svg>

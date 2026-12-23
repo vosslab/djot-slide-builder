@@ -60,21 +60,18 @@ Ask students what the pathway diagram predicts before introducing the historical
 
 @right
 
-![A flower-cross Punnett square shows B and b alleles and four offspring genotypes, including one white-flowered plant](assets/lect19b-genes/image_001.png)
+![Punnett square for a Bb flower-color cross with BB, Bb, Bb, and bb offspring](assets/lect19b-genes/gene19-punnett-cross.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![Three enzyme-catalyzed steps in a metabolic pathway](assets/lect19b-genes/archive-04.svg)
+![A precursor is converted through two intermediates to a product by three enzymes](assets/lect19b-genes/gene19-pathway-overview.drawn.svg)
 
 @caption
 
 A metabolic pathway converts a starting molecule through intermediates to a product; each step is catalyzed by an enzyme.
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: two-panels
 
@@ -82,7 +79,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @left
 
-![A colored DNA double helix has one bracketed section labeled as a gene](assets/lect19b-genes/image_003.png)
+![A bracket marks one gene region within a DNA double helix](assets/lect19b-genes/gene19-gene-region.drawn.svg)
 
 @right
 
@@ -102,7 +99,7 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @right
 
-![A sketch shows green spores, an X-ray symbol, and three culture tubes with different growth amounts](assets/lect19b-genes/image_004.png)
+![Schematic X-ray screen for Neurospora nutritional mutants](assets/lect19b-genes/gene19-mutant-screen.drawn.svg)
 
 @speaker-notes
 
@@ -112,29 +109,23 @@ The original slide describes X-ray treatment, failure to grow without arginine, 
 
 @image
 
-![X-ray treatment and wild-type and mutant growth comparison](assets/lect19b-genes/archive-07.svg)
+![Schematic comparison of wild-type and nutritional-mutant growth on minimal medium](assets/lect19b-genes/gene19-xray-growth.drawn.svg)
 
 @caption
 
 After X-ray treatment, wild type grows on minimal medium while the arginine-deficient mutant does not.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 === layout: big-image
 
 @image
 
-![Neurospora minimal-medium control row](assets/lect19b-genes/archive-08.svg)
+![Neurospora minimal-medium control table: wild type grows; all three mutant classes do not](assets/lect19b-genes/gene19-control.drawn.svg)
 
 @caption
 
 On minimal medium, wild type grows; Class I, II, and III mutants do not.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -144,15 +135,12 @@ Use this first reveal to establish the control: all mutant classes fail to grow 
 
 @image
 
-![Neurospora table with ornithine result row revealed](assets/lect19b-genes/archive-09.svg)
+![Rescue table adds ornithine, which rescues Class I only](assets/lect19b-genes/gene19-ornithine.drawn.svg)
 
 @caption
 
 Ornithine rescues Class I mutants, but not Class II or III mutants.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -162,15 +150,12 @@ The control row remains visible: wild type grows and all mutant classes fail to 
 
 @image
 
-![Neurospora table with citrulline result row revealed](assets/lect19b-genes/archive-10.svg)
+![Rescue table adds citrulline, which rescues Classes I and II](assets/lect19b-genes/gene19-citrulline.drawn.svg)
 
 @caption
 
 Citrulline also rescues Class II mutants; Class III mutants still do not grow.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -180,15 +165,12 @@ The control and ornithine rows remain visible. The added citrulline row shows th
 
 @image
 
-![Neurospora table with arginine result row revealed](assets/lect19b-genes/archive-11.svg)
+![Rescue table adds arginine, which rescues all three mutant classes](assets/lect19b-genes/gene19-arginine.drawn.svg)
 
 @caption
 
 Arginine rescues all three mutant classes.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -198,15 +180,12 @@ The control, ornithine, and citrulline rows remain visible. All three mutant cla
 
 @image
 
-![Complete Neurospora rescue-results table](assets/lect19b-genes/archive-12.svg)
+![Complete Neurospora rescue table: ornithine rescues I, citrulline I and II, arginine all](assets/lect19b-genes/gene19-rescue-complete.drawn.svg)
 
 @caption
 
 Successive supplements rescue progressively more mutant classes: ornithine rescues I, citrulline I and II, and arginine all.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -216,15 +195,12 @@ Across the complete table, wild type grows with or without supplements. Class I 
 
 @image
 
-![Pathway and wild-type gene-enzyme assignments](assets/lect19b-genes/archive-13.svg)
+![Wild-type precursor-to-arginine pathway and gene-enzyme assignments](assets/lect19b-genes/gene19-wild-type.drawn.svg)
 
 @caption
 
 Wild type uses genes A, B, and C for the successive enzyme steps from precursor to arginine.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -234,15 +210,12 @@ This first conclusion stage shows the wild-type gene-enzyme assignments and the 
 
 @image
 
-![Conclusion table with Class I mutant column revealed](assets/lect19b-genes/archive-14.svg)
+![Pathway inference reveals the Class I block before ornithine](assets/lect19b-genes/gene19-class-I.drawn.svg)
 
 @caption
 
 Class I has a defective enzyme A and is blocked before ornithine.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -252,15 +225,12 @@ The wild-type gene-enzyme assignments remain visible. The new Class I column lin
 
 @image
 
-![Conclusion table with Class I and II mutant columns revealed](assets/lect19b-genes/archive-15.svg)
+![Pathway inference reveals Class I and II blocks before ornithine and citrulline](assets/lect19b-genes/gene19-class-II.drawn.svg)
 
 @caption
 
 Class II has a defective enzyme B and is blocked between ornithine and citrulline.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -270,15 +240,12 @@ The wild-type and Class I evidence remains visible. The new Class II column link
 
 @image
 
-![Conclusion table with all three mutant columns revealed](assets/lect19b-genes/archive-16.svg)
+![Pathway inference reveals all three mutant blocks in order](assets/lect19b-genes/gene19-class-III.drawn.svg)
 
 @caption
 
 Class III has a defective enzyme C and is blocked between citrulline and arginine.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 @speaker-notes
 
@@ -288,7 +255,7 @@ The complete table shows the wild-type assignments and all three mutant-class in
 
 @question
 
-![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C connected by enzyme A and enzyme B](assets/lect19b-genes/gene19-two-step-question.drawn.svg)
 
 According to Beadle and Tatum's hypothesis, how many genes are needed for the pathway shown above?
 
@@ -305,7 +272,7 @@ According to Beadle and Tatum's hypothesis, how many genes are needed for the pa
 
 @question
 
-![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C connected by enzyme A and enzyme B](assets/lect19b-genes/gene19-two-step-question.drawn.svg)
 
 Molecule C is the only molecule required for growth.
 
@@ -324,7 +291,7 @@ Molecule C is the only molecule required for growth.
 
 @question
 
-![Molecules A, B, and C are connected by two rightward arrows labeled enzyme A and enzyme B](assets/lect19b-genes/image_008.png)
+![Molecules A, B, and C connected by enzyme A and enzyme B](assets/lect19b-genes/gene19-two-step-question.drawn.svg)
 
 Molecule C is the only molecule required for growth.
 
@@ -432,49 +399,50 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 
 === layout: one-panel
 
-# *What is typical gene size?*
+# *What is a gene region?*
 
 @body
 
-![A cell and nucleus point to a chromosome, then a DNA helix with one segment bracketed as a gene](assets/lect19b-genes/image_009.png)
+![Three-level schematic zooms from a chromosome to a DNA region and then to a gene with exons and an intron](assets/lect19b-genes/gene19-region-context.drawn.svg)
 
-![A chromosome uncoils into DNA, with a short section of the helix bracketed as a gene](assets/lect19b-genes/image_010.png)
+@speaker-notes
 
-![A DNA strand shows a gene containing exons and an intron, alongside a chromosome](assets/lect19b-genes/image_011.png)
-
-![A cell, chromosome, and DNA drawing zooms in to mark a short region as a gene](assets/lect19b-genes/image_012.png)
-
-![A chromosome connects to a DNA helix divided into two separately bracketed gene regions](assets/lect19b-genes/image_013.png)
+Follow the highlighted region from chromosome to DNA, then inspect the gene. The gene includes exons and an intron. The sizes are schematic, not to scale.
 
 === layout: one-panel
 
 
-# *How many nucleotides are in a typical gene?*
+# *How long is a typical coding region?*
 
 @body
 
-- A. 20 base pairs
-- B. 200 base pairs
-- C. 2,000 base pairs
-- D. 20,000 base pairs
-- E. 200,000 base pairs
-- F. 2,000,000 base pairs
+What is the approximate mean length of the protein-coding region per human protein-coding gene? Exclude introns.
+
+- A. 20 bp
+- B. 200 bp
+- C. 2,000 bp
+- D. 20,000 bp
+- E. 200,000 bp
+- F. 2,000,000 bp
 
 => appear
 - [Answer\: C]{color=red}
 
 === layout: one-panel
 
-# *Estimate Size of Gene*
+# *Estimate coding-region size*
 
 @body
 
-- 3,000,000,000 base pairs in human genome
-- times 1.2%
-  - 1.1 &#8211; 1.4% protein coding
-- 36,000,000 genetic base pairs
-- divided by 20,000; the number of genes
-- [&#8594; about 1,800 protein-coding bp per gene]{color=red} (rough coding-sequence estimate; not mean RNA transcript length)
+- Human genome: about 3,000,000,000 bp
+- About 1.2% is protein-coding sequence (roughly 1.1&#8211;1.4%).
+- 3,000,000,000 bp &#215; 1.2% = 36,000,000 protein-coding bp
+- Divide by about 20,000 protein-coding genes.
+- [&#8594; about 1,800 protein-coding bp per gene]{color=red} (rough mean coding-region estimate; introns are excluded)
+
+@speaker-notes
+
+The 1.2% is the approximate share of the human genome that is protein-coding sequence. Dividing that total by the number of protein-coding genes gives a rough mean coding-region length; it does not estimate full gene length including introns.
 
 === layout: two-panels
 
@@ -488,23 +456,19 @@ Which of the following [*contradicts*]{color=#BF0041} the one-gene, one-enzyme h
 
 @right
 
-![Gene-size comparison](assets/lect19b-genes/image_014.png)
+![Shared-scale examples compare a tRNA gene, coding-length estimate, and dystrophin gene](assets/lect19b-genes/gene19-size-comparison.drawn.svg)
 
-=== layout: stacked-panels
+=== layout: one-panel
 
-# *What is typical gene size?*
+# *How do neighboring genes differ?*
 
-@top
+@body
 
-![Diagram of gene organization 1](assets/lect19b-genes/image_009.png)
-![Diagram of gene organization 2](assets/lect19b-genes/image_010.png)
-![Diagram of gene organization 3](assets/lect19b-genes/image_011.png)
-![Diagram of gene organization 4](assets/lect19b-genes/image_012.png)
-![Diagram of gene organization 5](assets/lect19b-genes/image_013.png)
+![Neighboring genes differ in length and exon-intron structure, and can be transcribed in opposite directions](assets/lect19b-genes/gene19-organization-context.drawn.svg)
 
-@bottom
+@speaker-notes
 
-These diagrams show gene locations and organization; they do not compare gene lengths at a shared scale.
+Adjacent genes may point in opposite transcription directions. These schematic gene models vary in length and exon-intron structure; their displayed lengths are not a shared-scale comparison.
 
 === layout: section
 
@@ -514,7 +478,7 @@ These diagrams show gene locations and organization; they do not compare gene le
 
 @image
 
-![DNA to RNA to protein](assets/lect19b-genes/archive-30.svg)
+![DNA to RNA to protein with transcription and translation](assets/lect19b-genes/gene19-central-dogma.drawn.svg)
 
 @caption
 
@@ -526,7 +490,7 @@ The central dogma describes information flow from DNA through RNA to protein.
 
 @body
 
-![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_016.png)
+![DNA to RNA to protein and a labeled reverse-transcription arrow](assets/lect19b-genes/gene19-central-dogma-reverse.drawn.svg)
 
 === layout: multiple-choice
 
@@ -549,7 +513,7 @@ In the process of transcription, \_\_\_\_\_.
 
 @left
 
-![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_017.png)
+![Course roadmap from DNA replication to transcription and RNA processing to translation](assets/lect19b-genes/gene19-course-roadmap.drawn.svg)
 
 @right
 
@@ -582,15 +546,12 @@ In the process of transcription, \_\_\_\_\_.
 
 @image
 
-![Central dogma flow diagrams](assets/lect19b-genes/archive-36.svg)
+![Central dogma information-flow diagram, with DNA replication and reverse transcription](assets/lect19b-genes/gene19-central-dogma-flow.drawn.svg)
 
 @caption
 
 A primary transcript is the initial RNA copy of a gene; both diagrams show information flow from DNA to RNA to protein.
 
-@citation
-
-Copyright 2011 Pearson Education, Inc.
 
 === layout: two-panels
 
@@ -606,7 +567,7 @@ Copyright 2011 Pearson Education, Inc.
 
 @right
 
-![A central dogma diagram shows blue arrows from DNA to RNA to protein and a red arrow from RNA to DNA](assets/lect19b-genes/image_017.png)
+![DNA is transcribed to mRNA, which is translated at a ribosome into a polypeptide](assets/lect19b-genes/gene19-rna-intermediate.drawn.svg)
 
 === layout: section
 
@@ -621,49 +582,47 @@ Copyright 2011 Pearson Education, Inc.
 
 @body
 
-![Bacterial transcription](assets/lect19b-genes/transcription-figure-40.svg)
+![Bacterial transcription occurs in the cytoplasm](assets/lect19b-genes/gene19-prok-transcription.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Bacterial transcription and translation](assets/lect19b-genes/transcription-figure-41.svg)
+![A ribosome begins translating nascent mRNA during bacterial transcription](assets/lect19b-genes/gene19-prok-coupled.drawn.svg)
+
+@speaker-notes
+
+In bacteria, translation can begin before transcription finishes.
 
 === layout: one-panel
 
 
 @body
 
-![Eukaryotic transcription](assets/lect19b-genes/transcription-figure-42.svg)
+![Eukaryotic transcription takes place in the nucleus and translation in the cytoplasm](assets/lect19b-genes/gene19-euk-transcription.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![Eukaryotic cell transcription and RNA processing](assets/lect19b-genes/archive-43.svg)
+![Primary RNA is processed into mature mRNA inside the eukaryotic nucleus](assets/lect19b-genes/gene19-euk-processing.drawn.svg)
 
 @caption
 
 In eukaryotes, transcription and RNA processing produce mRNA inside the nucleus.
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: big-image
 
 @image
 
-![Eukaryotic transcription, RNA processing, and translation](assets/lect19b-genes/archive-44.svg)
+![Processed mRNA exits the nucleus and is translated in the cytoplasm](assets/lect19b-genes/gene19-euk-translation.drawn.svg)
 
 @caption
 
 After RNA processing, mRNA exits the nucleus and is translated by a ribosome into a polypeptide.
 
-@citation
-
-Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 === layout: one-panel
 
@@ -680,7 +639,11 @@ Copyright 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
 
 @body
 
-![Prokaryote and eukaryote diagrams compare DNA, RNA, ribosomes, and nascent proteins, with nuclear processing and transport shown in the eukaryote](assets/lect19b-genes/image_024.jpg)
+![Comparison of coupled prokaryotic expression and compartmentalized eukaryotic expression](assets/lect19b-genes/gene19-prok-euk-compare.drawn.svg)
+
+@speaker-notes
+
+Eukaryotes export processed mRNA from the nucleus before translation.
 
 === layout: section
 

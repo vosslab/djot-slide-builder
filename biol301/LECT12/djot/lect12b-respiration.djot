@@ -58,42 +58,42 @@ hidden: true
 
 @top-left
 
-![A - Three carbons with a carboxylate at the top, phosphate on the middle oxygen, and CH2OH at the bottom.](assets/lect12b-respiration/image_001.png)
+![A - Three carbons with a carboxylate at the top, phosphate on the middle oxygen, and CH2OH at the bottom.](assets/lect12b-respiration/original/glycolysis-a.svg)
 
-![B - Six-membered sugar ring with a CH2O-phosphate branch and hydroxyls on the ring.](assets/lect12b-respiration/image_006.png)
+![B - Six-membered sugar ring with a CH2O-phosphate branch and hydroxyls on the ring.](assets/lect12b-respiration/original/glycolysis-b.svg)
 
 
 @top-center
 
-![C - Three carbons with a carboxylate, phosphate on the middle oxygen, and a double bond to CH2.](assets/lect12b-respiration/image_005.png)
+![C - Three carbons with a carboxylate, phosphate on the middle oxygen, and a double bond to CH2.](assets/lect12b-respiration/original/glycolysis-c.svg)
 
-![D - Six-membered sugar ring with a CH2OH branch and hydroxyls on the ring.](assets/lect12b-respiration/image_004.png)
+![D - Six-membered sugar ring with a CH2OH branch and hydroxyls on the ring.](assets/lect12b-respiration/original/glycolysis-d.svg)
 
 
 @top-right
 
-![E - Three carbons with an aldehyde at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/image_011.png)
+![E - Three carbons with an aldehyde at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/original/glycolysis-e.svg)
 
-![F - Three carbons with a carboxylate, a middle carbonyl, and a CH3 end.](assets/lect12b-respiration/image_010.png)
+![F - Three carbons with a carboxylate, a middle carbonyl, and a CH3 end.](assets/lect12b-respiration/original/glycolysis-f.svg)
 
 
 @bottom-left
 
-![G - Three carbons with an acyl phosphate at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/image_008.png)
+![G - Three carbons with an acyl phosphate at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/original/glycolysis-g.svg)
 
-![H - Three carbons with a carboxylate at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/image_007.png)
+![H - Three carbons with a carboxylate at the top, a middle hydroxyl, and a CH2O-phosphate end.](assets/lect12b-respiration/original/glycolysis-h.svg)
 
 
 @bottom-center
 
-![J - Five-membered sugar ring with a CH2O-phosphate branch on one side and CH2OH on the other.](assets/lect12b-respiration/image_002.png)
+![J - Five-membered sugar ring with a CH2O-phosphate branch on one side and CH2OH on the other.](assets/lect12b-respiration/original/glycolysis-j.svg)
 
-![K - Five-membered sugar ring with a CH2O-phosphate branch on each side.](assets/lect12b-respiration/image_003.png)
+![K - Five-membered sugar ring with a CH2O-phosphate branch on each side.](assets/lect12b-respiration/original/glycolysis-k.svg)
 
 
 @bottom-right
 
-![L - Three carbons with a middle carbonyl, a CH2O-phosphate end, and a CH2OH end.](assets/lect12b-respiration/image_009.png)
+![L - Three carbons with a middle carbonyl, a CH2O-phosphate end, and a CH2OH end.](assets/lect12b-respiration/original/glycolysis-l.svg)
 
 === layout: section
 
@@ -107,7 +107,9 @@ hidden: true
 
 @body
 
-![Pyruvate oxidation](assets/lect12b-respiration/respiration-pyruvate-oxidation.svg)
+![Per pyruvate, a three-carbon molecule loses one carbon as carbon dioxide; the two-carbon acetyl group attaches to coenzyme A as NAD+ is reduced to NADH.](assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg)
+
+One carbon leaves as CO~2~; the two-carbon acetyl group joins CoA as NAD^+^ is reduced.
 
 === layout: two-panels
 
@@ -115,12 +117,17 @@ hidden: true
 
 @left
 
-![A reaction sequence shows pyruvate losing carbon dioxide, then being oxidized and joined to coenzyme A to form acetyl CoA.](assets/lect12b-respiration/image_013.jpg)
+![Per pyruvate: pyruvate + CoA-SH + NAD+ yields acetyl-CoA + CO2 + NADH + H+. The diagram shows the three-carbon substrate losing one carbon and retaining the two-carbon acetyl group.](assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg)
 
 @right
 
-- *requires 3 enzymes and 5 coenzymes*
+- *Requires 3 enzymes and 5 coenzymes.*
 - These enzymes and coenzymes work together in one complex.
+- Per glucose, the reaction runs twice.
+
+@speaker-notes
+
+The decarboxylation releases one CO2 per pyruvate; oxidation transfers electrons to NAD+; CoA attaches to the two-carbon acetyl group. With two pyruvates per glucose, the net glucose-level products are 2 acetyl-CoA, 2 CO2, and 2 NADH.
 
 === layout: section
 
@@ -130,33 +137,40 @@ hidden: true
 
 @left
 
-![A circular pathway shows an acetyl unit joining a four-carbon acceptor, releasing two carbon dioxide molecules, and producing GTP or ATP and high-transfer-potential electrons.](assets/lect12b-respiration/image_014.jpg)
+![Eight connected citric acid cycle steps trace acetyl-CoA entry, carbon dioxide release, carrier reductions, and oxaloacetate regeneration.](assets/lect12b-respiration/tca_refresh/cycle-overview.drawn.svg)
 
 @right
 
 - For each acetyl-CoA, the cycle releases 2 CO~2~.
 - It produces 1 ATP or GTP, 3 NADH, and 1 FADH~2~.
 
-=== layout: one-panel
+@citation
 
-
-@body
-
-![Acetyl CoA enters a circular pathway that releases two carbon dioxide molecules and yields GTP and eight electrons.](assets/lect12b-respiration/image_015.jpg)
+OpenStax, _Biology 2e_, section 7.3, "Oxidation of Pyruvate and the Citric Acid Cycle." CC BY-NC-SA 4.0.
 
 === layout: one-panel
 
-
 @body
 
-![A citric acid cycle diagram traces carbon counts and shows NADH, FADH2, GTP, and carbon dioxide outputs.](assets/lect12b-respiration/image_016.jpg)
+![Carbon accounting shows a 2-carbon acetyl group joining 4-carbon oxaloacetate, with two carbon dioxide released and a 4-carbon acceptor regenerated. Incoming acetyl carbons are not necessarily released as carbon dioxide in that same turn.](assets/lect12b-respiration/tca_refresh/carbon-fate.drawn.svg)
+
+Two CO~2~ leave during the turn as the 4-carbon acceptor is regenerated. The incoming acetyl carbons are not necessarily the carbon atoms released in that turn.
 
 === layout: one-panel
 
+@body
+
+![Connected cycle wheel marks the three NADH-forming steps, the FADH2-forming step, the GTP-forming step, and the two carbon dioxide-releasing steps.](assets/lect12b-respiration/tca_refresh/cycle-overview.drawn.svg)
+
+Per acetyl-CoA, the cycle yields 2 CO~2~, 3 NADH, 1 FADH~2~, and 1 ATP or GTP.
+
+=== layout: one-panel
 
 @body
 
-![Citric acid cycle overview](assets/lect12b-respiration/respiration-cycle-overview.svg)
+![Citric acid cycle overview with all eight intermediates and carrier gains labeled at their specific reaction steps.](assets/lect12b-respiration/tca_refresh/cycle-overview.drawn.svg)
+
+Per acetyl-CoA, the cycle yields 2 CO~2~, 3 NADH, 1 FADH~2~, and 1 ATP or GTP.
 
 === layout: one-panel
 
@@ -172,37 +186,37 @@ hidden: true
 
 @body
 
-![Citric acid cycle step 1](assets/lect12b-respiration/respiration-step-1.svg)
+![Citric acid cycle step 1; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-1.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 2](assets/lect12b-respiration/respiration-step-2.svg)
+![Citric acid cycle step 2; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-2.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 3](assets/lect12b-respiration/respiration-step-3.svg)
+![Citric acid cycle step 3; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-3.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 4](assets/lect12b-respiration/respiration-step-4.svg)
+![Citric acid cycle step 4; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-4.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 5](assets/lect12b-respiration/respiration-step-5.svg)
+![Citric acid cycle step 5; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-5.drawn.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 6](assets/lect12b-respiration/respiration-step-6.svg)
+![Citric acid cycle step 6; connected pathway context highlights the step and the reaction card shows the before and after carbon skeleton, carbon count, and carrier or other products.](assets/lect12b-respiration/tca_refresh/step-6.drawn.svg)
 
 === layout: section
 
@@ -216,28 +230,29 @@ hidden: true
 
 @image
 
-![The citric acid cycle diagram shows malate oxidized to oxaloacetate as NAD+ becomes NADH, alongside the cycle's other NADH, FADH2, GTP, and CO2 outputs.](assets/lect12b-respiration/image_025.jpg)
+![The final citric acid cycle reaction oxidizes four-carbon malate to regenerate four-carbon oxaloacetate, reducing NAD+ to NADH. The cycle wheel marks NADH production in steps 3, 4, and 8.](assets/lect12b-respiration/tca_refresh/step-8.drawn.svg)
 
 @caption
 
-Malate is oxidized to oxaloacetate as NAD^+^ becomes NADH. Trace this step. Count all the NADH made in one turn.
+At steps 3, 4, and 8, NAD^+^ accepts electrons. How many NADH form per turn? Name the other reduced carrier and its step.
 
 @speaker-notes
 
-Malate is oxidized to oxaloacetate, and NAD^+^ accepts the electrons to become NADH. Oxaloacetate is regenerated so it can combine with another acetyl-CoA and begin another turn. This step makes one NADH; all eight steps of one turn make three NADH.
+Three NADH form, in steps 3, 4, and 8. FADH~2~ forms in step 6. Step 8 regenerates oxaloacetate for another turn.
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle step 8](assets/lect12b-respiration/respiration-cycle-complete.svg)
+![Step 8: four-carbon malate is oxidized to four-carbon oxaloacetate; NAD+ is reduced to NADH and the cycle acceptor is regenerated.](assets/lect12b-respiration/tca_refresh/step-8.drawn.svg)
 
 === layout: one-panel
 
-
 @body
 
-![A circular citric acid cycle diagram labels intermediates and marks where NADH, FADH2, GTP, and carbon dioxide are produced.](assets/lect12b-respiration/image_025.jpg)
+![Complete citric acid cycle overview connects all eight intermediates and labels the two carbon dioxide, three NADH, one FADH2, and one ATP or GTP produced per acetyl-CoA.](assets/lect12b-respiration/tca_refresh/cycle-overview.drawn.svg)
+
+Per acetyl-CoA, the cycle yields 2 CO~2~, 3 NADH, 1 FADH~2~, and 1 ATP or GTP.
 
 === layout: section
 
@@ -247,28 +262,30 @@ Malate is oxidized to oxaloacetate, and NAD^+^ accepts the electrons to become N
 
 @image
 
-![Glucose is converted to pyruvate, with an energy-burst symbol beside the reaction.](assets/lect12b-respiration/image_026.jpg)
+![A student retrieval diagram shows one six-carbon glucose splitting into three-carbon pyruvate products with the product count blank, and asks for net ATP and NADH yields without revealing them.](assets/lect12b-respiration/tca_refresh/glycolysis-retrieval.drawn.svg)
 
 @caption
 
-The drawing shows one pyruvate as a sample. How many 3-carbon pyruvates form per 6-carbon glucose? Fill the star with net ATP and the box with NADH.
+Predict the pyruvate count and glycolysis yields per glucose. Write your carbon-count reasoning before checking the next slide.
 
 @speaker-notes
 
-One 6-carbon glucose splits into two 3-carbon pyruvate molecules. Per glucose, glycolysis yields 2 net ATP and 2 NADH. The image's pyruvate drawing represents one of the two products; count the carbon halves to infer both. Net ATP subtracts the 2 ATP invested from the 4 ATP made.
+Two three-carbon pyruvate form per six-carbon glucose. Glycolysis yields two net ATP and two NADH per glucose. This prompt leaves each answer blank so students can commit before feedback.
 
 === layout: one-panel
 
 
 @body
 
-![Pyruvate oxidation](assets/lect12b-respiration/respiration-pyruvate-oxidation.svg)
+![Pyruvate oxidation](assets/lect12b-respiration/original/pyruvate-oxidation-original.svg)
 
 === layout: one-panel
 
 @body
 
-![Citric acid cycle input and output](assets/lect12b-respiration/respiration-citric-cycle-yield.svg)
+![A student retrieval prompt shows 6-carbon entry, two carbon dioxide leaving, and regeneration of the 4-carbon acceptor. It asks students to predict the cycle's reduced carriers and ATP or GTP before revealing the yield.](assets/lect12b-respiration/tca_refresh/turn-retrieval.drawn.svg)
+
+Predict the reduced carrier and ATP/GTP yields per turn, then identify which reaction steps produce them.
 
 === layout: one-panel
 
@@ -349,7 +366,7 @@ Trace electrons from food-derived NADH and FADH2 to oxygen, then follow H^+^ int
 
 @image
 
-![Proton-motive force across the inner mitochondrial membrane: proton pumping creates a chemical gradient and an electrical gradient, and protons return through ATP synthase to drive ATP synthesis.](assets/lect12b-respiration/image_029.jpg)
+![The inner mitochondrial membrane separates the intermembrane space from the mitochondrial matrix. ATP synthase spans the membrane.](assets/lect12b-respiration/drawn/proton-gradient.drawn.svg)
 
 @caption
 
@@ -363,7 +380,7 @@ The matrix is more alkaline and electrically negative than the intermembrane spa
 
 @image
 
-![Electron transport chain complexes I through IV in the inner mitochondrial membrane, with electron and proton movements and blank "What goes in" and "What comes out" rows.](assets/lect12b-respiration/image_030.png)
+![NADH enters the chain at Complex I; FADH2 enters at Complex II. Both feed electrons to Q, then Complex III, cytochrome c, and Complex IV, where oxygen forms water. Complexes I, III, and IV pump protons. Blank input and output lines remain for students.](assets/lect12b-respiration/drawn/electron-transport.drawn.svg)
 
 @caption
 
@@ -413,7 +430,7 @@ For the electron transport chain specifically, NADH donates electrons at Complex
 
 @body
 
-![Electrons from food descend an energy staircase through the electron transport chain, supporting ATP synthesis before low-energy electrons form water.](assets/lect12b-respiration/image_031.png)
+![A qualitative energy descent for electron transfer: NADH enters at Complex I; FADH2 enters at Complex II; both routes join at coenzyme Q and continue through Complex III, cytochrome c, and Complex IV to oxygen.](assets/lect12b-respiration/drawn/redox-route.drawn.svg)
 
 === layout: one-panel
 
@@ -447,7 +464,7 @@ For the electron transport chain specifically, NADH donates electrons at Complex
 
 @left
 
-![A membrane diagram shows a proton leak returning H ions across the inner mitochondrial membrane without passing through ATP synthase.](assets/lect12b-respiration/image_032.jpg)
+![Two proton return routes cross the inner mitochondrial membrane: ATP synthase and a leak pathway that bypasses the enzyme.](assets/lect12b-respiration/drawn/proton-leak.drawn.svg)
 
 @right
 
@@ -469,7 +486,7 @@ Students have already seen that electron transport pumps H^+^ and that ATP synth
 
 @left
 
-![A membrane protein uses the proton gradient to drive ATP production as protons return across the membrane.](assets/lect12b-respiration/image_033.jpg)
+![Electron transport pumps protons across the inner mitochondrial membrane; protons returning through ATP synthase drive ATP formation.](assets/lect12b-respiration/drawn/gradient-coupling.drawn.svg)
 
 @right
 
@@ -479,7 +496,7 @@ Students have already seen that electron transport pumps H^+^ and that ATP synth
 
 @speaker-notes
 
-The leak bypasses ATP synthase; it does not directly block the electron transport chain. Distinguish the immediate loss of the gradient from the resulting relief of backpressure on proton pumping. Do not promise a fixed oxygen-consumption change: report the expected tendency under these conditions, then anchor the inference in measured electron flow and ATP output. The figure is the original ATP synthase diagram; the extracted word fragments were duplicate labels already printed in the image and have been replaced by a readable causal explanation.
+The leak bypasses ATP synthase; it does not directly block the electron transport chain. Distinguish the immediate loss of the gradient from the resulting relief of backpressure on proton pumping. Do not promise a fixed oxygen-consumption change: report the expected tendency under these conditions, then anchor the inference in measured electron flow and ATP output. The figure separates electron-driven proton pumping from ATP synthase and shows proton return through ATP synthase as the step coupled to ATP production.
 
 === layout: two-panels
 
@@ -487,11 +504,15 @@ The leak bypasses ATP synthase; it does not directly block the electron transpor
 
 @left
 
-![ATP synthase spans a membrane, with a proton-driven rotor below a globular head that converts ADP and phosphate to ATP.](assets/lect12b-respiration/image_034.png)
+![ATP synthase spans the inner mitochondrial membrane. F0 forms the proton-driven membrane rotor, and the matrix-facing F1 catalytic head synthesizes ATP.](assets/lect12b-respiration/drawn/atp-synthase-parts.drawn.svg)
 
 @right
 
-![A molecular model shows ATP synthase with a membrane-embedded F0 region and a larger F1 head above the membrane.](assets/lect12b-respiration/image_035.jpg)
+![A Goodsell-rendered model of bovine mitochondrial F0F1 ATP synthase from PDB 6ZPO assembly 1.](assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.webp)
+
+@citation
+
+Goodsell, D. S. _oxillustrate-rs_. RCSB PDB 6ZPO, bovine mitochondrial ATP synthase, assembly 1. https://www.rcsb.org/structure/6ZPO.
 
 === layout: one-panel
 
@@ -518,14 +539,14 @@ The leak bypasses ATP synthase; it does not directly block the electron transpor
 
 @body
 
-![Cellular respiration overview](assets/lect12b-respiration/respiration-summary.svg)
+![Cellular respiration overview: glycolysis and pyruvate oxidation feed the citric acid cycle; reduced electron carriers deliver electrons to oxygen; the proton gradient powers ATP synthase.](assets/lect12b-respiration/drawn/respiration-overview.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![A free-energy graph steps downward from glucose to oxaloacetate, marking ATP and electron carriers across glycolysis and pyruvate processing with the citric acid cycle.](assets/lect12b-respiration/image_037.png)
+![A qualitative free-energy staircase shows staged energy release across glycolysis, pyruvate oxidation, the citric acid cycle, and electron transport, with energy captured in ATP and reduced electron carriers.](assets/lect12b-respiration/drawn/free-energy-staircase.drawn.svg)
 
 === layout: multiple-choice
 

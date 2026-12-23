@@ -104,7 +104,7 @@ opposite-corner symmetry, and light/dark accents in the selected course hue. `se
 and `subsubsection` use the course's framed, banded, and inset transitions. Use `question-ask`
 sparingly for one question to ponder in a pale hexagon with dark corners. Icebreakers use `prompt`
 with required examples inside a pale rounded card. These decorations remain
-native master shapes in the current exporter. Keep slide text editable in ODP and selectable in
+native master shapes in the current exporter. Keep Djot editable and slide text selectable in
 PDF; choose the simplest decoration implementation that reproduces the reference appearance.
 The `reference` layout supplies its gray outline and later-study footer, described in
 [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md#keep-explanations-visible).
@@ -136,7 +136,8 @@ do not treat generic advice to shorten text or split slides as conversion permis
 
 ## Editable artifacts and review
 
-Keep titles, body text, tables, links, definitions, and reference text native and selectable.
+Keep titles, body text, tables, links, definitions, and reference text editable in Djot and
+editable in ODP.
 Place decorative frames behind text with no fill where needed so borders do not obstruct copying.
 Equations remain editable in Djot; their MathJax SVG output is an established exception to native
 text inside the presentation. Use the figure-plus-labels pipeline for actual figures, keeping

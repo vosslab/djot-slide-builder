@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="814" height="360" viewBox="102 137 814 360" role="img" aria-labelledby="desc">
+  <title id="desc">Schematic comparison of a flexible red blood cell and a sickle-shaped cell</title>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C" stroke-linejoin="round">
+    <path d="M120 275 C120 185 235 130 340 160 C430 185 465 245 440 290 C415 340 315 375 220 350 C155 334 120 310 120 275Z" fill="#E8A5A3" stroke="#8F4F59" stroke-width="9"/>
+    <ellipse cx="290" cy="265" rx="84" ry="37" fill="#F5D9D4" stroke="#BC7878" stroke-width="6"/>
+    <path d="M620 350 C570 300 590 215 665 175 C740 135 830 160 875 205 C810 195 760 220 747 266 C734 313 786 350 840 350 C785 390 690 400 620 350Z" fill="#D98683" stroke="#8F4F59" stroke-width="9"/>
+    <path d="M673 320 C666 284 684 250 713 235" fill="none" stroke="#F5D9D4" stroke-width="8"/>
+    <text x="290" y="455" text-anchor="middle" font-size="30" font-weight="700">Flexible, disc-shaped cell</text>
+    <text x="745" y="455" text-anchor="middle" font-size="30" font-weight="700">Sickled cell</text>
+  </g>
+</svg>

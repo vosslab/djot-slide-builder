@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="303" viewBox="34 11 932 303">
+<title>Gene expression from DNA to protein</title><desc>Original schematic of transcription from DNA to mRNA followed by translation from mRNA to a polypeptide.</desc><style>
+text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18324b}
+.title{font-size:27px;font-weight:700}.label{font-size:20px}.small{font-size:16px}
+.bold{font-weight:700}.rna{fill:#e7f3f4;stroke:#087f73;stroke-width:5}
+.blue{fill:#dce8f6;stroke:#285d9b;stroke-width:3}.gold{fill:#fff0c2;stroke:#a86d11;stroke-width:3}
+.line{fill:none;stroke:#18324b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.arrow{fill:none;stroke:#d34c3e;stroke-width:5;marker-end:url(#arrow)}
+.bond{stroke:#55a8a1;stroke-width:3}.box{fill:#f6f8fa;stroke:#9aabba;stroke-width:2}
+</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d34c3e" /></marker></defs><g><rect x="45" y="105" width="250" height="115" rx="10" fill="#e8eff7" stroke="#285d9b" stroke-width="2" /><text x="170" y="145" class="title" text-anchor="middle">DNA</text><text x="170" y="183" class="small" text-anchor="middle">gene sequence</text><text x="170" y="205" class="small" text-anchor="middle">template read 3&#8242; &#8594; 5&#8242;</text><path d="M305 162H380" class="arrow" /><text x="342" y="140" class="small" text-anchor="middle">transcription</text><rect x="395" y="105" width="225" height="115" rx="10" fill="#e5f3f1" stroke="#087f73" stroke-width="2" /><text x="507" y="145" class="title" text-anchor="middle">mRNA</text><text x="507" y="183" class="small" text-anchor="middle">codons read 5&#8242; &#8594; 3&#8242;</text><path d="M630 162H705" class="arrow" /><text x="667" y="140" class="small" text-anchor="middle">translation</text><rect x="720" y="105" width="235" height="115" rx="10" fill="#fff0c2" stroke="#a86d11" stroke-width="2" /><text x="837" y="145" class="title" text-anchor="middle">polypeptide</text><text x="837" y="183" class="small" text-anchor="middle">amino-acid sequence</text></g></svg>

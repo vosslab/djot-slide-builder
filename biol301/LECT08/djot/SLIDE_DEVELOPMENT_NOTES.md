@@ -30,38 +30,13 @@
   review supports combined lactose-to-lactic-acid action by the named species, not that either
   species alone performs the full conversion. Barkley and Major (2018), Chapter 20,
   "Applying Information," informs the use of a new case.
-- Source deck and oldviews. The 79-page 2024 PDF, including physical pages 3, 5-6, 11-15, 20-22,
-  25-26, 31-34, 40-44, 54-57, 61-65, 71, 74, and 79. Legacy IDs retained for source tracking are
-  Figures 27.1, 27-7b, 27-8, 27-12, 27-17, and Table 27.1. These are not OpenStax figure IDs.
-  Existing figure assets and embedded credits remain. The single composed flagellum recovery
-  from physical slide 46 keeps its labels, 1 um scale, micrograph, and Pearson credit. The
-  chromosome/plasmid figure recovered from physical slide 64 / PDF page 64 keeps the 1 um scale
-  and printed Pearson Benjamin Cummings 2008 credit. No blanket reuse claim is made.
-- Visual source check and scale-bar recovery: the archived 2024 PDF, physical pages 11, 48, and 49,
-  confirms that the imported micrographs had lost their scale bars. Cropped only the figure
-  components from page 11 (crop x=50, y=7, width=315, height=221 at the 415 x 260 page basis),
-  page 48 (x=108, y=13, width=200, height=207), and page 49 (x=99, y=13, width=218, height=207).
-  Visual inspection confirms the three shape panels and their 1, 2, and 5 um bars; the aerobic
-  prokaryote's respiratory-membrane pointer and 0.2 um bar; and the photosynthetic prokaryote's
-  thylakoid-membrane pointers and 1 um bar. Native text retains panel labels and descriptions,
-  bar values, and the clue to compare each cell with its own scale bar. The recovered figures show
-  the same 2008 Pearson copyright credit carried by the prior image assets; it is also retained as
-  a visible native citation. The files are stored as
-  `assets/lect08b-chap_27-microbiol/shape-scale.jpg`,
-  `assets/lect08b-chap_27-microbiol/respiratory-scale.jpg`, and
-  `assets/lect08b-chap_27-microbiol/thylakoid-scale.jpg`. Scale-bar values are references, not measured organism or membrane
-  dimensions. This is a conceptual morphology comparison.
-- Fimbriae scale-bar recovery for one-based slide positions 43-44: cropped the figure areas from
-  the archived 2024 PDF's physical pages 41 and 42, leaving out page 41's bottom paragraph. The
-  first crop retains the fimbriae label and 200 nm bar; the second retains its fimbriae label,
-  1 um bar, and printed 2011 Pearson Education credit. The first page crop has no visible credit
-  in the retained figure area, so none was added. Slide 43 keeps the attachment concept: fimbriae
-  help some prokaryotes attach to substrates or other cells. Slide 44 asks students to convert
-  1 um to nanometers and consider why screen width alone does not give real size; speaker notes
-  give 1,000 nm and five times the preceding 200 nm bar. The files are
-  `assets/lect08b-chap_27-microbiol/fimbriae-scale-200nm.png` and
-  `assets/lect08b-chap_27-microbiol/fimbriae-scale-1um.png`.
-- The Great Salt Lake image remains. Replaced the unsupported 32% salinity claim with reported
+- Source comparison. The archived 2024 PDF and oldview sheets were used to map lecture content and
+  legacy figure IDs only. Those identifiers are source references, not current OpenStax figure
+  numbers. Current figure placements and citations are listed below.
+- The scale bars and figure credits described by the archive were checked against source pages for
+  context. Current active figures are listed in the figure-credit map below; archived Pearson crops
+  are not described as current placements.
+- Replaced the unsupported 32% salinity claim with reported
   historical means of about 25% in north Gunnison Bay and about 12% in south Gilbert Bay. Source.
   [Utah Geological Survey, "Salt Crust at Great Salt Lake"](https://geology.utah.gov/map-pub/survey-notes/salt-crust-great-salt-lake/).
   The [Great Salt Lake Ecosystem Program](https://wildlife.utah.gov/gslep/about) attributes pink
@@ -77,12 +52,39 @@
   influenza value of eight counts RNA segments. Mitochondria and chloroplasts are identified as
   eukaryotic organelles with genomes, not prokaryotes. The old figure identifiers are not shown
   as live textbook references.
-- A source chart on "Combine Energy, Electron, and Carbon Sources" remains with uncertain exact
-  provenance and license. Wikipedia's "Microbial metabolism" is a terminology reference only.
-  No reuse claim is made. The related single-figure recovery and preview preserve its original
-  visible credit. Legacy embedded
-  table/figure labels remain inside original artwork where they cannot be separated without
-  changing the image.
+- The source chart on "Combine Energy, Electron, and Carbon Sources" was replaced by the
+  course-created `teaching-metabolic-source-axes.svg` on source slide 60. The legacy chart is not
+  embedded; its exact source/license remain unverified and no reuse claim is made. Wikipedia's
+  "Microbial metabolism" is a terminology reference only. Source figures that cannot be separated
+  still retain their printed marks.
+## Current figure credit map
+
+External figures, grouped by source slide (direct source, license, and changes):
+
+- 6: OpenStax, _Microbiology_, Fig. 1.13, [section 1.3](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms), CC BY 4.0; unchanged.
+- 8: OpenStax, _Biology 2e_, Fig. 4.6, [section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged.
+- 9: David Gregory and Debbie Marshall, _E. coli_ SEM, [Wellcome Collection](https://wellcomecollection.org/works/mp4spdb8), CC BY 4.0; unchanged, 10 um bar retained.
+- 13: OpenStax, _Microbiology_, Fig. 3.13, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged, 0.2 um bar retained.
+- 15: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged; a diagram, not microscopy evidence.
+- 21-22: NASA ISS040-E-043230 via USGS, [source](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain; resized and repeated as one habitat example.
+- 23: UN cartography, [map](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), public domain; Eric Gaba / NordNordWest, [terrain map](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), CC BY-SA 3.0; Juandev, [shore photo](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), CC BY-SA 3.0; Jan Helebrant, [salt-crystal photo](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_%2852794304148%29.jpg), CC0 1.0. Files are unchanged; the terrain map has no city labels.
+- 24: Supercarwaar, Yellowstone spring, [source](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0; unchanged.
+- 25: Jim Peaco / NPS, Grand Prismatic aerial, [source](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain; original file unchanged.
+- 26: W. R. Normark and Dudley Foster / USGS, hydrothermal vent, [source](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain; unchanged, habitat context only.
+- 27: Jesse Allen / NASA Earth Observatory, Chernobyl satellite view, [source](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain; and Michael Daly laboratory / USU / DOE, _Deinococcus radiodurans_ TEM, [source](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg), public domain; both unchanged.
+- 34: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
+- 35: CDC / Dr. W. A. Clark, _Haemophilus aegyptius_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:18441_lores.jpg), CC0 1.0; unchanged, no scale stated.
+- 42: OpenStax, _Microbiology_, Fig. 3.29, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; unchanged. Embedded photo credit: ASM MicrobeLibrary.org / Hughes; original 10 um bar retained.
+- 43: Xu et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
+- 45: OpenStax, _Microbiology_, Fig. 3.30, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY 4.0; modified from American Society for Microbiology; unchanged, no scale bar.
+- 46: Andre et al. (2016), Fig. 3A, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0152053.g003), CC BY 4.0; cropped panel; _Lactococcus lactis_ label and 500 nm bar retained.
+- 52: Fujitani et al. (2015), Fig. 6D, [_Frontiers in Microbiology_ figure](https://doi.org/10.3389/fmicb.2015.01159), CC BY 4.0; cropped panel; _Nitrosomonas mobilis_ and 0.5 um bar retained. Caption says layered cytoplasmic membranes, not respiratory membranes.
+- 53: OpenStax, _Concepts of Biology_, Fig. 5.17, [section 5.3](https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle), CC BY-NC-SA 4.0; NC applies; unchanged, 200 nm bar and labels retained.
+
+New BIOL 301 course art by source slide: 12 `microform-12-coccus-bacillus-inside-out.drawn.svg`; 14 `teaching-bacterial-shapes-native.svg`; 16 `microform-16-shape-continuum.drawn.svg`; 17 `microform-17-arrangements-examples.drawn.svg`; 28 `microform-28-environmental-stresses.drawn.svg`; 31 `refresh-peptidoglycan-lattice.svg`; 33 `refresh-gram-positive-cross-section.svg`; 36 `refresh-wall-comparison-native.svg`; 37 `teaching-gram-positive-envelope-native.svg`; 38 `teaching-gram-negative-envelope.svg`; 39 `microform-39-paired-forms-examples.drawn.svg`; 44 `teaching-fimbriae-1um.svg`; 48 `teaching-flagellum-motor.svg`; 56 `teaching-carbon-exchange-native.svg`; 60 `teaching-metabolic-source-axes.svg`; 67 `teaching-nucleoid-loops.svg`; 68 `teaching-chromosome-plasmids.svg`; 69 `teaching-genome-length.svg`; 70-74 `diversity08-community.svg`, `diversity08-evidence.svg`, `diversity08-marker.svg`, `diversity08-grouping.svg`, and `diversity08-abundance.svg`; 75 `teaching-discovery.svg`. These are conceptual course models, not OpenStax figures or microscopy evidence; no external image license is claimed. OpenStax sections and Table 22.1 are text/data sources under CC BY-NC-SA 4.0, including NC, credited on the relevant slides.
+
+The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-74 are superseded: those legacy images are not linked by the Djot source. The 1 um pilus image was replaced by the slide 46 CC BY 4.0 TEM with its actual 500 nm bar. The 2024 archive is historical source evidence only; current image licenses are stated in the figure map above.
+
 - Source challenges use the named local passages and review. The [Sfakianakis and Tzia (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/)
   review explicitly supports the paired yogurt-culture claim. Source A (OpenStax 22.5) names yogurt
   production but not a species or species metabolism. The deck keeps old Google Slides links as

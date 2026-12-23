@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Cis and trans 2-butene</title>
+<desc id="desc">Both structures have the formula C4H8 and the same connectivity. In cis-2-butene, both methyl groups are on the same side of the double bond. In trans-2-butene, they are on opposite sides.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#23364d}.label{font-size:36px;font-weight:700}.formula{font-size:30px;font-weight:700}.atom{font-size:30px;font-weight:700}.bond{stroke:#23364d;stroke-width:6;stroke-linecap:round}</style>
+<text x="300" y="72" text-anchor="middle" class="label">cis-2-butene</text>
+<text x="900" y="72" text-anchor="middle" class="label">trans-2-butene</text>
+<text x="300" y="118" text-anchor="middle" class="formula">C&#8324;H&#8328;</text>
+<text x="900" y="118" text-anchor="middle" class="formula">C&#8324;H&#8328;</text>
+<!-- Cis: both methyl groups are above the double bond. -->
+<line x1="250" y1="310" x2="350" y2="310" class="bond"/>
+<line x1="250" y1="330" x2="350" y2="330" class="bond"/>
+<line x1="250" y1="310" x2="190" y2="206" class="bond"/>
+<line x1="250" y1="310" x2="190" y2="414" class="bond"/>
+<line x1="350" y1="310" x2="410" y2="206" class="bond"/>
+<line x1="350" y1="310" x2="410" y2="414" class="bond"/>
+<text x="176" y="192" text-anchor="middle" class="atom">CH&#8323;</text>
+<text x="176" y="450" text-anchor="middle" class="atom">H</text>
+<text x="424" y="192" text-anchor="middle" class="atom">CH&#8323;</text>
+<text x="424" y="450" text-anchor="middle" class="atom">H</text>
+<!-- Trans: the methyl groups are on opposite sides of the double bond. -->
+<line x1="850" y1="310" x2="950" y2="310" class="bond"/>
+<line x1="850" y1="330" x2="950" y2="330" class="bond"/>
+<line x1="850" y1="310" x2="790" y2="206" class="bond"/>
+<line x1="850" y1="310" x2="790" y2="414" class="bond"/>
+<line x1="950" y1="310" x2="1010" y2="206" class="bond"/>
+<line x1="950" y1="310" x2="1010" y2="414" class="bond"/>
+<text x="776" y="192" text-anchor="middle" class="atom">CH&#8323;</text>
+<text x="776" y="450" text-anchor="middle" class="atom">H</text>
+<text x="1024" y="192" text-anchor="middle" class="atom">H</text>
+<text x="1024" y="450" text-anchor="middle" class="atom">CH&#8323;</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+ <rect width="1200" height="560" rx="18" fill="#fff"/><g font-family="Arial,sans-serif" fill="#183c4b">
+  <text x="600" y="52" text-anchor="middle" font-size="34" font-weight="bold"></text>
+  <rect x="45" y="105" width="505" height="365" rx="16" fill="#f8eeee" stroke="#b45e54" stroke-width="4"/>
+  <rect x="650" y="105" width="505" height="365" rx="16" fill="#edf5f6" stroke="#23728a" stroke-width="4"/>
+  <text x="295" y="150" text-anchor="middle" font-size="28" font-weight="bold">Direct route</text>
+  <text x="900" y="150" text-anchor="middle" font-size="28" font-weight="bold">Coupled route</text>
+  <text x="295" y="220" text-anchor="middle" font-size="27">GAP + P&#7522;</text><path d="M130 250H460" stroke="#b45e54" stroke-width="7" marker-end="url(#arrow)"/>
+  <text x="295" y="305" text-anchor="middle" font-size="26">Acyl phosphate</text><text x="295" y="380" text-anchor="middle" font-size="24">Unfavorable bond formation</text>
+  <text x="930" y="220" text-anchor="middle" font-size="27">GAP oxidation; NAD&#8314; &#8594; NADH</text><path d="M700 220V380" stroke="#23728a" stroke-width="6" marker-end="url(#arrow)"/>
+  <text x="930" y="310" text-anchor="middle" font-size="26">Thioester intermediate</text><text x="930" y="405" text-anchor="middle" font-size="26">P&#7522; addition &#8594; 1,3-BPG</text>
+  <text x="600" y="520" text-anchor="middle" font-size="22"></text>
+ </g><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#23728a"/></marker></defs></svg>

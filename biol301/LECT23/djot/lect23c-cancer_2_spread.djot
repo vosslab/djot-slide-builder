@@ -55,24 +55,32 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
   - Incidence increases with age
 - Some cancers involve activated oncogenes and changes that disable tumor-suppressor genes
 
-@citation
-
-[National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
-
 @right
 
-![A cell-cycle wheel sits beside a traffic light, with proto-oncogene and tumor-suppressor labels](assets/lect23c-cancer_2_spread/image_001.png)
+![Diagram of cell-cycle phases and growth-control checkpoints](assets/lect23c-cancer_2_spread/spread23-cell-cycle-gates.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
 
 @left
 
-![A line graph stays low at younger ages, then climbs sharply at older ages](assets/lect23c-cancer_2_spread/image_002.png)
+![Qualitative curve showing cancer incidence rising with age; no numeric data](assets/lect23c-cancer_2_spread/spread23-age-pattern.svg)
 
 @right
 
-![A sequence shows mutation accumulation alongside epithelial cell proliferation, ending in a mass extending below the lining](assets/lect23c-cancer_2_spread/image_003.jpg)
+![Schematic of mutation accumulation and an expanding epithelial cell population](assets/lect23c-cancer_2_spread/spread23-epithelial-progression.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
+
+@speaker-notes
+
+The age curve is conceptual and shows a rising pattern without numeric data. The progression diagram is a schematic: several changes can accumulate, and routes differ among cancers.
 
 === layout: two-panels
 
@@ -84,11 +92,15 @@ OpenStax, _Biology 2e_, sections 10.4 and 16.7 for context.
 
 @right
 
-![Body inset locating the colon, with an enlarged view of normal colon epithelial cells](assets/lect23c-cancer_2_spread/image_004.jpg)
+![Colon location beside a cutaway of epithelial lining and deeper tissue](assets/lect23c-cancer_2_spread/spread23-colon-wall.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
-The body inset locates the colon; the enlargement shows its normal epithelial lining. This is the archived Figure 18-22a image, not the complete multistep model.
+This course schematic locates the colon and shows a simplified normal epithelial lining. It is not a histology micrograph or a carcinogenesis series.
 
 === layout: two-panels
 
@@ -108,9 +120,11 @@ The body inset locates the colon; the enlargement shows its normal epithelial li
 
 @citation
 
-OpenStax, _Biology 2e_ 42.9 (CC BY-NC-SA 4.0). Adapted from [NCI](https://www.cancer.gov/about-cancer/understanding/what-is-cancer); scale: Matt Russell. Access for free at openstax.org.
+OpenStax, _Biology 2e_, Fig. 42.9; modified by NCI; scale bar: Matt Russell.
 
 @speaker-notes
+
+Full figure reference: OpenStax, _Biology 2e_, section 42.2, Figure 42.9 (CC BY-NC-SA 4.0; modification of work by NCI; scale-bar data from Matt Russell).
 
 Debrief: about six 1 &micro;m bars fit across the cell, so it is roughly 6 &micro;m wide. Its surface texture alone cannot reveal what target the T cell recognizes. Some fragments differ from normal ones, and some are shared; not all cancer cells display unique foreign markers. The receptor recognizes a fragment together with its display protein, MHC class I; students do not need to memorize that name.
 
@@ -124,15 +138,15 @@ Source: [National Cancer Institute, What Is Cancer?](https://www.cancer.gov/abou
 
 - A T cell can recognize a tumor cell and still have its response weakened
 - A signal from the tumor cell can reduce the T cell's response
-- The photo shows contact. Can it show whether the T cell's response was weakened?
+- The diagram shows contact. Can it show whether the T cell's response was weakened?
 
 @right
 
-![An orange rounded cell contacts a larger purple cell with a textured surface](assets/lect23c-cancer_2_spread/image_006.png)
+![Schematic T cell and tumor cell contact with recognition and inhibitory signals](assets/lect23c-cancer_2_spread/spread23-tcell-contact.svg)
 
 @citation
 
-[National Cancer Institute, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors)
+[NCI, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors).
 
 @speaker-notes
 
@@ -146,12 +160,15 @@ The cell-cycle checkpoint from Lecture 22E regulates cell division. An immune ch
 
 @right
 
-![An arrow leads to a small pink cell cluster within the upper layer of a tissue cross-section](assets/lect23c-cancer_2_spread/image_007.jpg)
+![Schematic localized polyp above an intact tissue boundary](assets/lect23c-cancer_2_spread/spread23-polyp-stage.svg)
 
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
-# *Cancer Cell Evolution*
 
 @left
 
@@ -161,7 +178,11 @@ The cell-cycle checkpoint from Lecture 22E regulates cell division. An immune ch
 
 @right
 
-![Two schematic panels trace a primary tumor into diverging cell groups and later growths, with colored cell mixtures](assets/lect23c-cancer_2_spread/image_008.png)
+![Schematic tumor with changing proportions of two cell subpopulations](assets/lect23c-cancer_2_spread/spread23-tumor-subpopulations.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
@@ -176,7 +197,11 @@ The cell-cycle checkpoint from Lecture 22E regulates cell division. An immune ch
 
 @right
 
-![Normal cells stop dividing while cells with damaged DNA continue dividing into a mass](assets/lect23c-cancer_2_spread/image_009.png)
+![Schematic contrast between damage response and continued division](assets/lect23c-cancer_2_spread/spread23-damaged-growth.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
@@ -190,8 +215,12 @@ Contrast the normal-cell sequence, where division eventually stops, with the dam
 
 @right
 
-![An arrow points to a small raised pink cluster in a layered tissue cross-section](assets/lect23c-cancer_2_spread/image_010.jpg)
+![Schematic larger benign adenoma above an intact tissue boundary](assets/lect23c-cancer_2_spread/spread23-adenoma-stage.svg)
 
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
@@ -205,11 +234,11 @@ Contrast the normal-cell sequence, where division eventually stops, with the dam
 
 @right
 
-![A dense orange cell mass pushes through a yellow basement membrane among surrounding normal cells](assets/lect23c-cancer_2_spread/image_011.png)
+![Schematic cancer cells crossing a basement-membrane boundary](assets/lect23c-cancer_2_spread/spread23-invasive-boundary.svg)
 
 @citation
 
-[National Cancer Institute, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis); [Hanahan (2026)](https://doi.org/10.1016/j.cell.2025.12.049)
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
@@ -217,7 +246,6 @@ About 1 million cells or 1-2 mm is a traditional rough example, not a universal 
 
 === layout: two-panels
 
-# *Types of Tumors*
 
 @left
 
@@ -229,11 +257,11 @@ About 1 million cells or 1-2 mm is a traditional rough example, not a universal 
 
 @right
 
-![Diagram comparing labeled cytoplasm, nucleus, nucleolus, and chromatin in benign and malignant cells](assets/lect23c-cancer_2_spread/image_012.png)
+![Benign and malignant cell appearance examples; invasion remains the distinction](assets/lect23c-cancer_2_spread/spread23-cell-morphology.svg)
 
 @citation
 
-[National Cancer Institute, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
@@ -244,7 +272,11 @@ The benign cells look more uniform. Malignant cells differ in appearance, but ap
 
 @body
 
-![Two cross-sections compare a round, contained cell cluster with an irregular cluster extending into surrounding tissue](assets/lect23c-cancer_2_spread/image_013.png)
+![Paired tissue sections compare a contained growth and invasive growth](assets/lect23c-cancer_2_spread/spread23-contained-invading.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
@@ -255,7 +287,15 @@ The benign cells look more uniform. Malignant cells differ in appearance, but ap
 
 @right
 
-![An arrow points to a larger pink cell mass protruding through layered tissue](assets/lect23c-cancer_2_spread/image_014.jpg)
+![H&E histology shows invasive dermal nests of squamous-cell carcinoma with keratinization](assets/lect23c-cancer_2_spread/spread23-histopathology-invasive-scc.jpg)
+
+@citation
+
+[Mikael Häggström, invasive squamous-cell carcinoma histology](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), CC0 1.0.
+
+@speaker-notes
+
+This real H&E micrograph is an invasive squamous-cell carcinoma example. It demonstrates malignant invasion; it is not the same tissue or sequence as the simplified colon-growth diagrams on the preceding slides.
 
 === layout: two-panels
 
@@ -271,11 +311,14 @@ The benign cells look more uniform. Malignant cells differ in appearance, but ap
 
 @right
 
-![Paired diagrams show new red vessel branches growing from beneath a cell mass into it](assets/lect23c-cancer_2_spread/image_015.png)
+![New blood-vessel branches extending toward a tumor mass](assets/lect23c-cancer_2_spread/spread23-vessel-sprouts.svg)
+
+@citation
+
+[NCI, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis).
 
 === layout: two-panels
 
-# *Cancer Progression\: Angiogenesis*
 
 @left
 
@@ -286,11 +329,11 @@ The benign cells look more uniform. Malignant cells differ in appearance, but ap
 
 @right
 
-![VEGF stimulation of vessel growth around a tumor, with tumor growth and cells entering a vessel](assets/lect23c-cancer_2_spread/image_016.png)
+![Vessel growth supplies a tumor with oxygen and nutrients](assets/lect23c-cancer_2_spread/spread23-angiogenesis-growth.svg)
 
 @citation
 
-[National Cancer Institute, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis); [What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+[NCI, Angiogenesis](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiogenesis).
 
 @speaker-notes
 
@@ -302,7 +345,11 @@ The illustration links VEGF-stimulated vessel growth with tumor enlargement and 
 
 @body
 
-![Wiley diagram of epithelial cancer progression from an altered cell through hyperplasia, dysplasia, in situ cancer, and metastasis](assets/lect23c-cancer_2_spread/image_017.png)
+![Five linked stages from an altered epithelial cell to invasion](assets/lect23c-cancer_2_spread/spread23-annotated-sequence.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
@@ -310,7 +357,6 @@ Follow the labeled epithelial progression from a genetically altered cell throug
 
 === layout: two-panels
 
-# *Cancer Progression\: Metastasis*
 
 @left
 
@@ -319,7 +365,11 @@ Follow the labeled epithelial progression from a genetically altered cell throug
 
 @right
 
-![A vessel cross-section contains red blood cells and tumor cells, with labeled tumor clusters near the vessel](assets/lect23c-cancer_2_spread/image_018.png)
+![Tumor cells among red blood cells inside a vessel](assets/lect23c-cancer_2_spread/spread23-circulation.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
@@ -337,7 +387,11 @@ A primary tumor forms where the cancer began. Then some cancer cells invade near
 
 @right
 
-![Three linked diagrams show tumor cells entering a vessel, leaving it, and forming clusters in surrounding tissue](assets/lect23c-cancer_2_spread/image_019.png)
+![Tumor cells enter circulation, travel, and leave to establish a distant growth](assets/lect23c-cancer_2_spread/spread23-three-step-route.svg)
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: two-panels
 
@@ -381,11 +435,10 @@ Use C -> A -> B to distinguish local invasion, transport, and growth at a distan
 
 === layout: two-panels
 
-# *Metastasis*
 
 @left
 
-![Metastasis figure](assets/lect23c-cancer_2_spread/metastasis-figure.svg)
+![Four annotated steps from a primary tumor to a secondary growth](assets/lect23c-cancer_2_spread/spread23-annotated-metastasis-route.svg)
 
 @right
 
@@ -396,11 +449,11 @@ Use C -> A -> B to distinguish local invasion, transport, and growth at a distan
 
 @citation
 
-Copyright (c) 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 @speaker-notes
 
-Figure 12.20 The growth and metastasis of a malignant breast tumor
+This original course schematic links primary growth, local invasion, transport through blood or lymph, and possible distant establishment. It is a conceptual route, not patient evidence.
 
 === layout: two-panels
 
@@ -408,15 +461,19 @@ Figure 12.20 The growth and metastasis of a malignant breast tumor
 
 @left
 
-![A cutaway diagram traces cells from a primary tumor through a blood vessel to a distant cluster](assets/lect23c-cancer_2_spread/image_021.jpg)
+![Tumor cell in a narrow capillary and possible influence of blood flow on destination](assets/lect23c-cancer_2_spread/spread23-capillary-destination.svg)
 
 @right
 
 - Relatively Few Cancer Cells Survive the Voyage Through the Bloodstream
 - Hostile bloodstream environment
-- Survival rate <0.1% to secondary site
-- Metastasis locations influenced by blood flow patterns
-  - Narrow capillaries of the lungs
+- Only a small fraction establish a secondary tumor
+- Blood-flow routes and tissue conditions influence where secondary tumors form
+- A cell lodged in a small vessel does not by itself establish a metastasis
+
+@citation
+
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
 === layout: section
 

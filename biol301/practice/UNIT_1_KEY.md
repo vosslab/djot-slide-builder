@@ -216,7 +216,7 @@ Classify C as nucleic acid from phosphate alone.
 
 Ask what features besides phosphate support C's classification. Its fatty-acid
 tails and behavior in water support phospholipid; D has bases on a repeating sugar-phosphate
-backbone. Ask which clue misled the draft and which two clues correct it.
+backbone. Ask which clue in the note misled the reader and which two clues correct it.
 
 Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -337,7 +337,7 @@ each model. The simplified setup does not explain every detail of ciliary beatin
 
 | Culture | Likely affected function and evidence |
 | --- | --- |
-| A | Sealing: tracer leaks between adjacent cells in 4 of 5 trials, though they stay attached. |
+| A | Sealing: tracer leaks between adjacent cells in 4 of 5 repeated observations, though they stay attached. |
 | B | Anchoring: 4 of 10 contacts separate under stretch without leakage. |
 | C | Gap-junction communication: neighbor's response is 1 mV instead of the control's 18 mV, while attachment and barrier remain. |
 

@@ -3,8 +3,9 @@
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 These notes describe the current Djot and practice files. The 2024 source PDFs and ODPs inform
-historical figure and sequence provenance; they are not current scientific sources. Existing
-third-party artwork reuse rights were not independently re-audited unless stated below.
+historical figure and sequence provenance; they are not current scientific sources. Active figure
+credits for Lectures 26B-26E are reconciled below. Prior artwork not placed in the current Djot is
+not covered by these records.
 
 ## [lect26a-2027_biol301_announcements.djot](lect26a-2027_biol301_announcements.djot)
 
@@ -38,11 +39,10 @@ choice with a feature, with example feedback in speaker notes. This clarificatio
 cell, metabolism, and reproduction concepts in the existing OpenStax 21.1-21.2 context and
 adds no infection, entry, or experimental procedure detail.
 
-The diagrams on slides 27 and 30 are traceable to the original 2024 ODP: slide 27's
-`image_010.png` matches ODP slide 21 (SHA256 prefix `acd80455d3a042c3`), and slide 30's
-`image_012.png` matches ODP slide 24 (prefix `d3afcea9b5270d93`). The corresponding PDF pages
-21 and 24 show no independent figure credit. The original artists remain unverified; the short
-slide citations identify the classroom source and page without asserting a license.
+The active slide 27 figure is OpenStax Figure 21.3, reused unchanged under CC BY-NC-SA 4.0;
+slide 30 uses a current course schematic. The active image-credit map below records their sources
+and the separate credits printed on the OpenStax figures. The earlier ODP/PDF images are not
+active placements.
 
 Two offline paper-or-typed-note tasks are followed immediately by feedback. "What Does the Evidence
 Establish?" takes 2 minutes individually, 2 minutes with a partner, and 1 minute to revise or defend
@@ -58,23 +58,17 @@ The checked BPQ project root is `~/nsh/PROBLEMS/biology-problems/`; no BPQ sourc
 no Biology Problems credit is due for this deck. This differs from the Unit 3 practice set's
 unrelated, credited earlier items.
 
-The inherited deck artwork is primarily from its 2024 source. Components recovered from its PDF
-are documented in the source notes: `shapes-45.svg`, `shapes-48.svg`, `shapes-49.svg`,
-`shapes-50.svg`, `shapes-56.svg`, and `compare-01.svg` through `compare-03.svg`; their visible
-credits were preserved where present, with none inferred for uncredited pages. The historical TMV
-filter/procedure image remains archived but is omitted from teaching; the non-procedural particle
-illustration remains. OpenStax *Biology 2e*, Section 21.2, Fig. 21.9, "Virus Attachment to a Host
-Cell," appears on slides 63 and 67. Both placements use the same unmodified grayscale transmission
-electron micrograph from `word/media/rId50.so` in the local OpenStax
-`21-2-virus-infections-and-hosts.docx`; slide 67 reuses the existing `openstax-21-9.jpg` asset. The
-source caption reads "modification of work by Dr. Graham Beards; scale-bar data from Matt Russell."
-The [original photograph](https://commons.wikimedia.org/wiki/File:Phage.jpg) is by Dr. Graham
-Beards under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); the scale-bar data are
-by Matt Russell. OpenStax *Biology 2e* is licensed CC BY-NC-SA 4.0. The
-visible citations identify the micrograph, scale data, and book separately; no OpenStax book
-license is applied to other figures. The removed Pearson figure remains archived. Other inherited
-third-party artwork rights were not independently audited; the existing "Discoveries in Plant
-Biology, 1998" credit remains.
+The current 26B source replaces the legacy TMV filter/procedure image and other unverified
+figures with course schematics, editable tables, and the credited OpenStax images listed in the
+active image-credit map below. The inherited "Discoveries in Plant Biology, 1998" text is a
+historical bibliographic credit, not an image credit. Slides 63 and 67 use OpenStax *Biology 2e*,
+Section 21.2, Figure 21.9, "Virus Attachment to a Host Cell": the same unmodified grayscale
+transmission electron micrograph, extracted from `word/media/rId50.so` in the local OpenStax
+`21-2-virus-infections-and-hosts.docx`. The source caption credits Dr. Graham Beards and Matt
+Russell for scale-bar data. The [original photograph](https://commons.wikimedia.org/wiki/File:Phage.jpg)
+is by Dr. Graham Beards under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/);
+OpenStax *Biology 2e* is licensed CC BY-NC-SA 4.0. These separate credits apply to the placed
+micrograph, scale data, and textbook figure; they do not extend to unrelated artwork.
 
 ## [lect26c-virus_2-mini.djot](lect26c-virus_2-mini.djot)
 
@@ -84,13 +78,15 @@ Infections," is cited for vaccine/treatment context; this lecture does not exten
 medical advice. These passages do not validate the deck's historical examples or independently
 establish the HIV, influenza, or plant-virus claims and images.
 
-The two structure panels were restored from the matching 2024 PDF pages 4 (adenovirus) and 23
-(influenza), using figure-only crops that retain all model labels, the diameter labels, the 50 nm
-micrograph scale bars, and the panel captions. The adenovirus model labels DNA, capsomere, and
-glycoprotein; its labeled diameter is 70-90 nm. The influenza model labels membranous envelope,
-RNA, capsid, and glycoproteins; its labeled diameter is 80-200 nm. Each 50 nm bar belongs to the
-separate micrograph and serves as its scale reference; it is distinct from the labeled virus
-diameter. The native Pearson copyright credit is retained on each slide.
+The current adenovirus panel on slide 6 uses the unchanged OpenStax Figure 21.6 image; its
+figure caption gives a 90-100 nm diameter and credits Dr. Richard Feldmann/NCI and Dr. G. William
+Gary, Jr./CDC, with scale-bar data by Matt Russell. The model image and its paired micrograph
+retain their distinct meanings: the 50 nm bar is a micrograph scale reference, not the stated
+particle diameter. The former Pearson adenovirus and influenza panels are retired and are not
+image sources for the active slides. The deck's capsid geometry sequence uses newly authored
+mathematical diagrams; see the active image-credit map below. Slide 9's 31,815 particle images and
+3.6 &#197; resolution come from Liu et al. (2010); the adjacent adenovirus capsid illustration remains
+separate artwork by David S. Goodsell, credited on the slide.
 
 "What Does This Capsid Tell Us?" asks for a paper response: 45 seconds to commit, 60 seconds for
 partner discussion, and 30 seconds to revise or defend. Adjacent feedback limits the inference to
@@ -100,27 +96,18 @@ activity in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) takes 3 minute
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) distinguishes receptor-linked specificity, envelope fusion,
 assembly, and budding, and includes likely-error feedback.
 
-The existing, unverified T=4 model (`image_014.jpg`) is repeated on the task's left panel so it stays
-visible while students respond. The source does not identify an attribution for this model; none was
-inferred or added.
+The T=4 model used by the morphology prompt and feedback is the current original geometry diagram, `particle26-capsid-T4.drawn.svg`, also used in the preceding T=4 explanation. It is a mathematical schematic informed by RCSB PDB-101's capsid geometry discussion.
 
 No close LECT26 virus/pathogen match appears in the reviewed BPQ map. No Biology Problems item or
 project source path was used, so no BPQ credit applies.
 
-The recovered HIV surface-glycoprotein figure joins two components from the matching 2024 PDF
-page 59; its printed "Liu, Nature, 2008" credit remains visible. Other recovered figures come
-from mapped pages of the original ODP: pages 53-55 (prevalence maps and the 2019 Our World in Data
-map), 57-60 (HIV figures), 62-65 (capsid figures), and 68 (plant-virus montage). The four HIV
-burden graphics now form a historical chart-reading sequence: the 1990-2008 chart foregrounds
-axis and measure distinctions, the two undated adult-prevalence maps prompt cautious legend
-reading without a time comparison, and the 2019 Our World in Data map names its 15-49 age range.
-UNAIDS's 2009 update verifies the chart's 2008 global estimates, not the legacy chart's authorship.
-Visible source credits remain, including the map's IHME/Our World in Data CC BY footer, Pearson
-on the p.58 figure, "Pornillos, Nature, 2011" on the stereo image, and Pearson within the p.68
-montage. The 2019 slide adds concise Our World in Data, IHME Global Burden of Disease 2019, and
-CC BY attribution. No OpenStax figure was used. These credits document visible provenance; no
-broader reuse license was inferred for the inherited figures, and their rights were not
-independently re-audited.
+The earlier PDF/ODP HIV surface-glycoprotein figure, undated prevalence maps, Pearson figures,
+and plant-virus montage are not active image placements. The active 26C image-credit map below
+identifies the surviving Our World in Data/IHME 2019 prevalence map (CC BY 4.0), the unchanged
+CC BY research figures, the credited OpenStax figures, and original course diagrams. UNAIDS's
+2009 update supports the dated historical estimates in the original chart-reading sequence; it
+does not verify legacy chart authorship. The active OWID map specifies ages 15-49 and 2019, and
+its slide prompts distinguish prevalence from counts and avoid time-series or causal inferences.
 
 ## [lect26d-pathogens.djot](lect26d-pathogens.djot)
 
@@ -144,11 +131,11 @@ conceptual classification.
 No pathogens BPQ match was found for LECT26D in the checked map. No BPQ item or source path from
 `~/nsh/PROBLEMS/biology-problems/` was used; no Biology Problems attribution applies.
 
-The recovered prion-conversion component is a manually bounded SVG crop from the original 2024
-PDF page 18; the visible Pearson 2008 credit is retained and shown on the slide. The Kuru map and
-red Papua New Guinea circle are a crop from original PDF page 20; no separate map credit was
-visible, and none was invented. The original 18 media assets remain. Other third-party artwork
-licenses were not independently audited.
+The active prion-conversion schematic on slide 24 is an original course diagram informed by
+OpenStax §21.4; the former Pearson figure is retired. Slide 26 uses the Natural Earth 1:50m
+public-domain country data map with an approximate Eastern Highlands marker, not the former
+uncredited course map. The active image-credit map below records these sources and their limits;
+inactive historical assets are not treated as current placements.
 
 ## [lect26e-cotagion-edit.djot](lect26e-cotagion-edit.djot)
 
@@ -185,9 +172,60 @@ cannot establish.
 No close BPQ match was found or adapted for this film/media-literacy topic. No Biology Problems
 source from `~/nsh/PROBLEMS/biology-problems/` was used and no BPQ credit applies.
 
-The original film, fomite, R~0~, incubation, biosafety, and historical-media sequence is retained
-from the 2024 PDF/ODP. Four added SVG figure compositions integrate the existing `image_002.png`
-with its reservoir/amplifier/human labels; they add no external image. No separate figure credit
-was visible on that original slide. This provenance note does not establish a license for the
-inherited image or other third-party assets; their rights were not independently re-audited.
+The active 26E source replaces the legacy film, fomite, curve, table, and media images with
+original course drawings, diagrams, and an editable table. Slides 20-21 retain their credited
+Coronaviridae Study Group figures under CC BY 4.0. Slides 50-51 now use original geometric
+projection diagrams built from the stated five-day generation model; they are not the historical
+infographic artwork. Historical values and assumptions remain attributed to the Global News
+report and Signer/Warshaw in the active image-credit map, with the model-output and arithmetic
+caveats preserved.
 
+## Active image credits
+
+This map follows the present Djot placements. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial condition; adaptations must follow ShareAlike. A concept citation for an original schematic does not license or identify external artwork.
+
+### Lecture 26B
+
+- **Slides 17, 20, 27, 53, and 54** use OpenStax Figures 21.2, 21.1, 21.3, 21.3, and 21.7 from [section 21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification) or the [chapter introduction](https://openstax.org/books/biology-2e/pages/21-introduction). Component credits are recorded beside each figure in the current slide source and include USDA ARS; U.S. DOE; J. P. Nataro and S. Sears/CDC; Matt Russell (scale-bar data); Dr. Fred Murphy; Sylvia Whitfield; Liza Gross; Linda Stannard/NASA. Figures are reused without image edits. OpenStax license: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), including NC.
+- **Slides 13, 18, 25-26, and 29-36** use course schematics: `history-26b-antibiotics-not-virus.svg`, `history-26b-filter-evidence.svg`, `history-26b-definition-concept.svg`, `history-26b-scale-ranges.svg`, `history-26b-virus-particle.svg`, `history-26b-virus-dependence.svg`, `history-26b-infected-cell-concept.svg`, and `history-26b-generic-bricks.svg`. These are original generic classroom diagrams, with no external art or third-party license claimed. The current source does not establish an individual creator; no personal byline is assigned. Slides 15, 40, 43-45 use editable tables rather than image artwork. Slide 26's genome/particle ranges cite external research for values; that data citation is not an image credit.
+- **Slide 60** pairs the Ebola electron micrograph by BernbaumJG, [Commons source](https://commons.wikimedia.org/wiki/File:Ebola_Virus_-_Electron_Micrograph.tiff), CC BY 4.0, with the outbreak map by Rnmgln, [Commons source](https://commons.wikimedia.org/wiki/File:Maladie_%C3%A0_virus_Ebola_(variant_Makona)_dans_le_monde_de_d%C3%A9cembre_2013_%C3%A0_avril_2016.jpg), CC BY-SA 4.0. The local micrograph is a 1280 px JPEG thumbnail; the map depicts December 2013-April 2016. The former unverified skin photo is not placed.
+- **Slide 78** uses the unchanged PLOS Figure 2 from Cresawn, Pope, Jacobs-Sera, et al., "Comparative Genomics of Cluster O Mycobacteriophages" (2015), [article](https://doi.org/10.1371/journal.pone.0118725), [figure](https://doi.org/10.1371/journal.pone.0118725.g002). CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/). Figure includes the source's micrographs, scale bar, and gel labels. The course corn-dog mnemonic is separate original art and is not part of the PLOS figure.
+- **Slides 79-97** use course cycle diagrams `tracks26-lytic-stage-1.svg` through `tracks26-lytic-stage-5.svg`, `tracks26-cycle-summary.svg`, and `tracks26-cycle-comparison.svg`. They do not reproduce OpenStax figure art; no individual creator is established in the current source. OpenStax Figure 21.10 and section 21.2 are conceptual sources only. Slide 93's editable comparison is not a reused image; the legacy table's publication source was not identified.
+
+### Lecture 26C
+
+- **Slide 6** - OpenStax Figure 21.6, [section 21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification); figure credit: modified from work by Dr. Richard Feldmann/NCI and micrograph by Dr. G. William Gary, Jr./CDC; scale-bar data by Matt Russell. WebP-to-JPEG encoding only, no crop or redraw. CC BY-NC-SA 4.0, including NC.
+- **Slides 8-9** - David S. Goodsell, adenovirus full capsid and cutaway, [RCSB PDB-101 article](https://pdb101.rcsb.org/motm/132), [full capsid image](https://cdn.rcsb.org/pdb101/motm/132/132-Adenovirus_adenovirus.jpg), [cutaway image](https://cdn.rcsb.org/pdb101/motm/132/132-Adenovirus_adenovirus_clip.jpg). CC BY 4.0; both source JPEGs are unchanged.
+- **Slides 10-12 and 19** - original simplified course SVG schematics; no external image pixels. **Slides 13-17** are original mathematical geometry redraws, not PDB image crops. **Slides 22-38 and 42-49** use original `concept26-*` schematics and the sourced figures below; their creator is not identified in current handoff, so no byline is added.
+- **Slides 24-29** - external survey figures: OpenStax Figure 21.7(a) poliovirus crop (printed credit Murphy and Whitfield); CDC PHIL 2290 West Nile TEM by Cynthia Goldsmith; CDC PHIL 11702 influenza TEM by F. A. Murphy paired with OpenStax Figure 21.5(c), credited Dan Higgins/CDC; CDC PHIL 8429 measles TEM by Cynthia Goldsmith; CDC PHIL 1137 Sin Nombre hantavirus TEM by Cynthia Goldsmith and Luanne Elliott. CDC PHIL source pages: [2290](https://wwwn.cdc.gov/phil/Details.aspx?pid=2290), [11702](https://wwwn.cdc.gov/phil/Details.aspx?pid=11702), [8429](https://wwwn.cdc.gov/phil/Details.aspx?pid=8429), [1137](https://wwwn.cdc.gov/phil/Details.aspx?pid=1137); CDC images are public domain. The OpenStax figure is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), including NC; its panel is cropped, while the CDC micrographs are placed unchanged.
+- **Slide 39** - Mimivirus micrograph by Eric Ghigo and Jean-Luc Ansaldi, [PLOS figure source](https://doi.org/10.1371/image.ppat.v04.i06.g001), [source page](https://journals.plos.org/plospathogens/article?id=10.1371/image.ppat.v04.i06), CC BY. Downloaded larger PNG, no visual alteration.
+- **Slide 40** - original Mamavirus/Sputnik schematic; no external source or license. Relative size is illustrative, not measured.
+- **Slide 41** - Aherfi et al. (2018), Pandoravirus Figure 1, [figure](https://www.frontiersin.org/files/Articles/341089/xml-images/fmicb-09-01486-g001.webp), [article](https://doi.org/10.3389/fmicb.2018.01486), CC BY. Original web image downloaded without visual alteration.
+- **Slides 54 and 56** - original course plots. Slide 54's illustrative, unscaled curve is informed by NIH HIV-stage facts, not copied art. Slide 56 plots selected central estimates from UNAIDS, *AIDS Epidemic Update 2009*, [p. 11](https://www.unaids.org/sites/default/files/media_asset/jc1700_epi_update_2009_en_0.pdf#page=11). These are statistical evidence, not image-source credits. The two plotted indicators, dates, values, and publication vintage are documented in the accompanying source record; they are not presented as current estimates. **Slides 57-59** reuse the Our World in Data / IHME GBD 2019 HIV prevalence map, [chart](https://ourworldindata.org/grapher/share-of-the-population-infected-with-hiv?tab=map&time=2019), [file record](https://commons.wikimedia.org/wiki/File:Share_of_the_population_infected_with_hiv,_World,_2019.svg), CC BY 4.0, unchanged; the map specifies 2019 and ages 15-49.
+- **Slide 61** - OpenStax Figure 21.4, [section 21.1](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification#figure-21-4), figure credit: modified from NIAID/NIH. CC BY-NC-SA 4.0, including NC; extracted unchanged.
+- **Slide 62** - OpenStax Figure 21.16, [section 21.3](https://openstax.org/books/biology-2e/pages/21-3-prevention-and-treatment-of-viral-infections#figure-21-16), credit NIAID/NIH. CC BY-NC-SA 4.0, including NC; OpenStax CDN WebP, otherwise unaltered.
+- **Slide 64** - HIV TEM by NIAID, [Commons source](https://commons.wikimedia.org/wiki/File:HIV_Virus_-_22112.jpg), [original Flickr post](https://www.flickr.com/photos/54591706@N02/54101491912/), CC BY 2.0; unchanged, source colorization retained.
+- **Slide 66-69** - original geometric figures by Neil Voss (2026), CC BY 4.0; [license](https://creativecommons.org/licenses/by/4.0/). These are not-to-scale schematics, not microscopy or atomic models.
+- **Slide 72** - crop of the USDA Forest Service / North Carolina State University orchid-leaf panel from OpenStax Figure 21.1b, [chapter source](https://openstax.org/books/biology-2e/pages/21-introduction#figure-21-1). CC BY-NC-SA 4.0, including NC; plant panel cropped, not retouched or labeled.
+
+Statistical values and disease-history citations elsewhere in 26C support claims or plots; they do not identify figure creators. New course diagrams cite OpenStax for concepts only where indicated. No creator name is inferred from a concept source or from a prior course slide.
+
+### Lecture 26D
+
+- **Slides 11-15, 17, 21-22, and 24** - course-original SVGs: Eiffel Tower and tapeworm drawings; their paired illustration; cellular/acellular and viroid schematics; amoeba; mosquito drawings; discussion icon; and prion-conversion schematic. The current slide credits identify these as original figures created for BIOL301 (2026). Where OpenStax §21.4 is cited, it supports concepts only; it does not identify or license the original art.
+- **Slide 16** - CDC *Candida albicans* micrograph, [source record](https://commons.wikimedia.org/wiki/File:Candida_albicans_1964.jpg), CC0 1.0; unchanged.
+- **Slide 18** - CDC PHIL #8698 *Giardia lamblia* SEM, [source record](https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg), U.S. federal public domain; unchanged.
+- **Slide 19** - *Trypanosoma brucei* bloodstream-form micrograph by Torsten Ochsenreiter, [source record](https://commons.wikimedia.org/wiki/File:Tb_brucei.jpg), public domain as released by creator; unchanged.
+- **Slide 20** - CDC PHIL #5856 *Plasmodium falciparum* blood-film micrograph, [source record](https://commons.wikimedia.org/wiki/File:Plasmodium.jpg), U.S. federal public domain; unchanged. The WHO malaria estimates cited on this slide are data, not image provenance.
+- **Slide 23** (repeated on 25) - OpenStax Figure 21.17, [section 21.4](https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids), figure credit Dr. Al Jenny/USDA APHIS and scale-bar data Matt Russell. CC BY-NC-SA 4.0, including NC; extracted and used unchanged.
+- **Slide 26** - Natural Earth 1:50m map data, [terms](https://www.naturalearthdata.com/about/terms-of-use/), public domain. The locator was drawn from country polygons; its broad ring marks an approximate Eastern Highlands area, not an exact site or boundary. No original artwork byline is assigned.
+
+The historical Geisel booklet is a bibliography/discussion reference, not an image source: no booklet illustration or page is reproduced in 26D.
+
+### Lecture 26E
+
+- **Slides 20-21** - figures from the Coronaviridae Study Group (2020), [article](https://doi.org/10.1038/s41564-020-0695-z), CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/); both are retained unchanged.
+- **Slides 7, 11-14, 25-26, 33-62, and 63-92** - original vector course art, credited in the source notes to ChatGPT/OpenAI. These figures contain no third-party artwork and have no third-party license or NonCommercial restriction. They replace film, poster, product, and unverified inherited figures. Scenario charts are explicitly schematic where labeled; they are not observations, forecasts, or fitted data.
+- **Slide 35 and slides 36, 49-51** - the comparison is now editable text/table or newly drawn diagrams. R0 values and Signer-Warshaw scenario values are retained as historical data/model outputs, but the earlier external source images are not reproduced. Signer and art director Gary Warshaw are named as creators of the historical infographic in the source record; the Global News article does not state a reuse license for that graphic. This credit identifies data provenance, not permission to reuse the art.
+
+The historical projection values are attributed to the named reporting/source record in the lecture; that identifies data provenance, not permission to reuse the source graphic.

@@ -52,7 +52,7 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @right
 
-![Phosphate addition and removal in a protein cascade](assets/lect15d-cell_comm_3-transduction/image_001.png)
+![Kinase adds a phosphate to a protein using ATP, and a phosphatase removes it](assets/lect15d-cell_comm_3-transduction/phosphorylation-cycle.drawn.svg)
 
 === layout: two-panels
 
@@ -60,7 +60,7 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @left
 
-![Kinase transfers a phosphate from ATP to a protein](assets/lect15d-cell_comm_3-transduction/image_002.png)
+![ATP transfers its terminal phosphate to a protein through kinase action](assets/lect15d-cell_comm_3-transduction/kinase-transfer.drawn.svg)
 
 @right
 
@@ -80,13 +80,13 @@ OpenStax, _Biology 2e_, section 9.2.
 
 @right
 
-![Free-energy changes during protein phosphorylation and dephosphorylation](assets/lect15d-cell_comm_3-transduction/image_003.jpg)
+![Relative free-energy levels of unphosphorylated and phosphorylated protein](assets/lect15d-cell_comm_3-transduction/phosphorylation-energy.drawn.svg)
 
 === layout: big-image
 
 @image
 
-![Signaling molecule, receptor, activated relay, and inactive and active protein kinase 1](assets/lect15d-cell_comm_3-transduction/receptor-kinase1-stage.svg)
+![Signal-bound membrane receptor activates a relay and protein kinase 1](assets/lect15d-cell_comm_3-transduction/receptor-kinase1.drawn.svg)
 
 @caption
 
@@ -100,7 +100,7 @@ Trace the arrows from the bound signaling molecule through the receptor and acti
 
 @image
 
-![Inactive and active protein kinases 1, 2, and 3; ATP, ADP, phosphate, and phosphatase in a phosphorylation cascade](assets/lect15d-cell_comm_3-transduction/kinase-cascade-stage.svg)
+![Active kinases relay and amplify a signal; phosphatases reverse phosphorylation](assets/lect15d-cell_comm_3-transduction/kinase-cascade.drawn.svg)
 
 @caption
 
@@ -114,7 +114,7 @@ Point out ATP-to-ADP conversion and phosphate marks beside the active kinases as
 
 @image
 
-![Active protein kinase 3 phosphorylates an inactive target protein; active target leads to a cellular response](assets/lect15d-cell_comm_3-transduction/kinase-response-stage.svg)
+![Active kinase 3 phosphorylates a target protein, leading to a cellular response](assets/lect15d-cell_comm_3-transduction/kinase-response.drawn.svg)
 
 @caption
 
@@ -198,7 +198,11 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 
 @right
 
-![Chemical structure of cyclic AMP](assets/lect15d-cell_comm_3-transduction/image_007.png)
+![RDKit-rendered cyclic adenosine monophosphate with phosphate bridge at ribose 3-prime and 5-prime positions](assets/lect15d-cell_comm_3-transduction/camp-structure.drawn.svg)
+
+@citation
+
+[PubChem CID 6076: 3&prime;,5&prime;-cyclic AMP](https://pubchem.ncbi.nlm.nih.gov/compound/6076)
 
 === layout: two-panels
 
@@ -206,7 +210,7 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 
 @left
 
-![ATP is converted to cAMP; phosphodiesterase converts cAMP to AMP](assets/lect15d-cell_comm_3-transduction/image_008.jpg)
+![Adenylyl cyclase forms cAMP from ATP; phosphodiesterase hydrolyzes cAMP to AMP](assets/lect15d-cell_comm_3-transduction/camp-turnover.drawn.svg)
 
 @right
 
@@ -218,7 +222,7 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 
 @image
 
-![First messenger, G protein-coupled receptor, G protein, adenylyl cyclase, cAMP second messenger, protein kinase A, and cellular responses](assets/lect15d-cell_comm_3-transduction/camp-pathway-stage.svg)
+![Epinephrine signals through beta-2 adrenergic receptor, Gs, adenylyl cyclase, cAMP, PKA, and target proteins](assets/lect15d-cell_comm_3-transduction/camp-pathway.drawn.svg)
 
 @caption
 
@@ -240,7 +244,7 @@ Trace the first messenger to the G protein-coupled receptor, then the GTP-bound 
 
 @right
 
-![Molecular view of adrenergic receptor signaling through a G protein to adenylyl cyclase](assets/lect15d-cell_comm_3-transduction/image_010.png)
+![Original schematic of beta-2 adrenergic receptor and Gs activation of adenylyl cyclase](assets/lect15d-cell_comm_3-transduction/beta2-receptor-signaling.image.svg)
 
 === layout: one-panel
 
@@ -278,7 +282,7 @@ This slide uses common teaching examples and does not present the old table as a
 
 @caption
 
-*Restoring low cytosolic calcium:* ATP-powered pumps export Ca^2+^ across the plasma membrane or return it to the ER. Mitochondrial uptake is driven by the inner membrane potential. These routes help keep resting cytosolic Ca^2+^ low, so a rise can serve as a signal.
+ATP-powered pumps export Ca^2+^ or return it to the ER; mitochondrial uptake follows the inner membrane potential. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
 
 @citation
 
@@ -306,7 +310,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![IP3 is formed and diffuses toward its still-closed calcium channel in the endoplasmic reticulum](assets/lect15d-cell_comm_3-transduction/ip3-channel-closed-archival.svg)
+![IP3 diffuses in the cytosol toward a still-closed calcium channel in the endoplasmic reticulum](assets/lect15d-cell_comm_3-transduction/ip3-channel-closed.drawn.svg)
 
 @caption
 
@@ -316,7 +320,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![IP3 binds and opens the ER calcium channel, allowing calcium to enter the cytosol](assets/lect15d-cell_comm_3-transduction/calcium-release-archival.svg)
+![IP3 binds and opens the ER calcium channel, releasing calcium into the cytosol](assets/lect15d-cell_comm_3-transduction/ip3-calcium-release.drawn.svg)
 
 @caption
 
@@ -326,7 +330,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![Calcium and DAG activate proteins that can produce cellular responses](assets/lect15d-cell_comm_3-transduction/calcium-responses-archival.svg)
+![Calcium and DAG activate distinct target proteins and cell-specific responses](assets/lect15d-cell_comm_3-transduction/calcium-dag-responses.drawn.svg)
 
 @caption
 

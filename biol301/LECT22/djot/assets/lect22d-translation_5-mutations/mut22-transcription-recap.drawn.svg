@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="85 114 920 410" role="img" aria-labelledby="desc">
+  <title id="desc">RNA polymerase transcribes a DNA template into RNA</title>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C" stroke-linecap="round">
+    <path d="M100 180H990 M100 255H990" stroke="#42657B" stroke-width="10"/>
+    <path d="M100 218H990" stroke="#A7BAC4" stroke-width="3" stroke-dasharray="12 9"/>
+    <rect x="165" y="145" width="120" height="145" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
+    <text x="225" y="220" text-anchor="middle" font-size="25" font-weight="700">Promoter</text>
+    <path d="M395 140 C455 115 560 125 605 170 C640 205 620 280 575 307 C525 337 415 315 390 274 C365 233 360 165 395 140Z" fill="#E8EDF0" stroke="#617985" stroke-width="4"/>
+    <text x="490" y="225" text-anchor="middle" font-size="25" font-weight="700">RNA polymerase</text>
+    <path d="M468 310 C500 360 585 374 660 370 C740 366 815 392 900 378" fill="none" stroke="#A84B4B" stroke-width="9"/>
+    <path d="M820 378H970" stroke="#A84B4B" stroke-width="5"/>
+    <path d="M953 366L978 378L953 390Z" fill="#A84B4B"/>
+  </g>
+</svg>

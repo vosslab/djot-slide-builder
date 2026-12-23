@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Water entering a swollen cell by osmosis</title>
+  <desc>Water molecules move from the surrounding solution across the cell membrane into a swollen cell.</desc>
+  <defs>
+    <marker id="water-arrow" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="20" refY="10" orient="auto">
+      <path d="M0 0 L24 10 L0 20 Z" fill="#167b9b"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" fill="none"/>
+  <path d="M292 88 C385 36 537 50 610 126 C695 214 699 334 622 408 C548 479 405 483 308 425 C220 372 190 242 227 157 C242 126 264 104 292 88Z"
+        fill="#d6e5f5" stroke="#1c4470" stroke-width="14"/>
+  <path d="M303 101 C392 54 528 66 598 137 C671 212 677 326 609 392 C540 459 411 461 319 410 C239 366 211 247 245 165 C258 136 278 115 303 101Z"
+        fill="#b8d7ef" stroke="#8cb5e2" stroke-width="5"/>
+  <ellipse cx="452" cy="259" rx="62" ry="49" fill="#8cb5e2" stroke="#1c4470" stroke-width="5"/>
+  <path d="M120 148 C167 150 203 162 254 187" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M105 265 C155 265 193 265 248 265" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M132 378 C177 367 209 350 258 324" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M782 145 C731 153 699 168 654 191" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M794 265 C742 265 703 265 658 265" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M773 378 C726 368 696 351 650 326" fill="none" stroke="#167b9b" stroke-width="12" stroke-linecap="round" marker-end="url(#water-arrow)"/>
+  <path d="M78 95 C78 78 94 62 102 44 C110 62 126 78 126 95 A24 24 0 0 1 78 95Z" fill="#8cb5e2"/>
+  <path d="M802 423 C802 406 818 390 826 372 C834 390 850 406 850 423 A24 24 0 0 1 802 423Z" fill="#8cb5e2"/>
+  <path d="M76 434 C76 421 88 408 95 394 C102 408 114 421 114 434 A19 19 0 0 1 76 434Z" fill="#b8d7ef"/>
+  <path d="M794 93 C794 80 806 67 813 53 C820 67 832 80 832 93 A19 19 0 0 1 794 93Z" fill="#b8d7ef"/>
+</svg>

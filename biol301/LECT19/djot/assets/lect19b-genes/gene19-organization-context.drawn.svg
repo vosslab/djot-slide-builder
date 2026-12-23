@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<title>Neighboring genes vary in organization</title>
+<desc>Three schematic neighboring genes have different lengths and exon-intron structures. The middle gene is transcribed in the opposite direction from the flanking genes; lengths are not to scale.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#16324f">
+  <text x="70" y="55" font-size="32" font-weight="700">Neighboring regions on DNA</text>
+  <path d="M80 105 H1120" stroke="#16324f" stroke-width="12" stroke-linecap="round"/>
+  <rect x="115" y="82" width="220" height="46" rx="9" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/>
+  <rect x="445" y="82" width="310" height="46" rx="9" fill="#f8e6ef" stroke="#BF0041" stroke-width="4"/>
+  <rect x="865" y="82" width="220" height="46" rx="9" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/>
+  <text x="225" y="165" text-anchor="middle" font-size="32" font-weight="700">Gene A</text>
+  <text x="600" y="165" text-anchor="middle" font-size="32" font-weight="700">Gene B</text>
+  <text x="975" y="165" text-anchor="middle" font-size="32" font-weight="700">Gene C</text>
+  <path d="M145 195 H300" stroke="#2a9d8f" stroke-width="7" stroke-linecap="round"/><path d="M284 181 L304 195 L284 209" fill="none" stroke="#2a9d8f" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M705 230 H490" stroke="#BF0041" stroke-width="7" stroke-linecap="round"/><path d="M506 216 L486 230 L506 244" fill="none" stroke="#BF0041" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M900 195 H1055" stroke="#2a9d8f" stroke-width="7" stroke-linecap="round"/><path d="M1039 181 L1059 195 L1039 209" fill="none" stroke="#2a9d8f" stroke-width="7" stroke-linejoin="round"/>
+  <text x="70" y="335" font-size="30" font-weight="700">Different exon-intron structures</text>
+  <text x="80" y="405" font-size="30" font-weight="700">Gene A</text>
+  <path d="M220 395 H485" stroke="#16324f" stroke-width="9" stroke-linecap="round"/><rect x="225" y="365" width="90" height="60" rx="8" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/><rect x="390" y="365" width="90" height="60" rx="8" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/>
+  <text x="80" y="500" font-size="30" font-weight="700">Gene B</text>
+  <path d="M220 490 H760" stroke="#16324f" stroke-width="9" stroke-linecap="round"/><rect x="230" y="460" width="100" height="60" rx="8" fill="#f8e6ef" stroke="#BF0041" stroke-width="4"/><rect x="455" y="460" width="115" height="60" rx="8" fill="#f8e6ef" stroke="#BF0041" stroke-width="4"/><rect x="680" y="460" width="70" height="60" rx="8" fill="#f8e6ef" stroke="#BF0041" stroke-width="4"/>
+  <text x="80" y="595" font-size="30" font-weight="700">Gene C</text>
+  <path d="M220 585 H1080" stroke="#16324f" stroke-width="9" stroke-linecap="round"/><rect x="230" y="555" width="175" height="60" rx="8" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/><rect x="625" y="555" width="180" height="60" rx="8" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/><rect x="970" y="555" width="100" height="60" rx="8" fill="#d9edf2" stroke="#2a9d8f" stroke-width="4"/>
+  <text x="820" y="330" text-anchor="middle" font-size="26" font-weight="700">Blocks: exons</text>
+  <text x="820" y="360" text-anchor="middle" font-size="26">Lines: introns</text>
+</g></svg>

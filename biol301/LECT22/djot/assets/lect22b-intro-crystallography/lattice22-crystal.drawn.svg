@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 575" role="img" aria-labelledby="title desc">
+<title id="title">A unit cell repeats to form a three-dimensional crystal lattice</title>
+<desc id="desc">Three panels show an asymmetric unit, one unit cell with repeated lattice points, and a larger cuboidal crystal made from unit cells repeated in three directions. The perspective is schematic and not to scale.</desc>
+<defs>
+  <g id="point"><circle r="7" fill="#147d91" stroke="#ffffff" stroke-width="2"/></g>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#536477"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#142235">
+  <g id="asymmetric-unit">
+    <rect x="30" y="65" width="250" height="435" rx="20" fill="#f5f9fa" stroke="#c7d6dd" stroke-width="2"/>
+    <text x="155" y="105" text-anchor="middle" font-size="25" font-weight="700">Asymmetric unit</text>
+    <g transform="translate(155 260)">
+      <path d="M-50 0 H50 M0 -50 V50" stroke="#536477" stroke-width="5" stroke-linecap="round"/>
+      <circle r="19" fill="#147d91" stroke="#ffffff" stroke-width="3"/>
+      <circle cx="-50" cy="0" r="9" fill="#147d91"/>
+      <circle cx="50" cy="0" r="9" fill="#147d91"/>
+      <circle cx="0" cy="-50" r="9" fill="#147d91"/>
+      <circle cx="0" cy="50" r="9" fill="#147d91"/>
+    </g>
+    <text x="155" y="385" text-anchor="middle" font-size="18">Smallest unique portion</text>
+    <text x="155" y="411" text-anchor="middle" font-size="18">of the crystal structure;</text>
+    <text x="155" y="437" text-anchor="middle" font-size="18">symmetry generates the</text>
+    <text x="155" y="463" text-anchor="middle" font-size="18">full structure</text>
+  </g>
+  <path d="M295 280 H335" stroke="#536477" stroke-width="3" marker-end="url(#arrow)"/>
+  <g id="unit-cell">
+    <rect x="350" y="65" width="320" height="435" rx="20" fill="#f5f9fa" stroke="#c7d6dd" stroke-width="2"/>
+    <text x="510" y="105" text-anchor="middle" font-size="25" font-weight="700">Unit cell</text>
+    <g id="cell-box" fill="none" stroke="#62798a" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M405 320 L545 320 L600 270 L460 270 Z"/>
+      <path d="M405 320 L405 195 L460 145 L460 270 M405 195 L545 195 L600 145 L460 145 M545 195 L545 320 M545 195 L600 145 M545 320 L600 270 L600 145"/>
+    </g>
+    <g id="unit-cell-points">
+      <use href="#point" x="405" y="320"/><use href="#point" x="545" y="320"/><use href="#point" x="600" y="270"/><use href="#point" x="460" y="270"/>
+      <use href="#point" x="405" y="195"/><use href="#point" x="545" y="195"/><use href="#point" x="600" y="145"/><use href="#point" x="460" y="145"/>
+    </g>
+    <path d="M405 342 H545" stroke="#147d91" stroke-width="3" marker-end="url(#arrow)"/><text x="475" y="369" text-anchor="middle" font-size="18">a</text>
+    <path d="M560 315 L607 272" stroke="#c45b2a" stroke-width="3" marker-end="url(#arrow)"/><text x="613" y="302" font-size="18">b</text>
+    <path d="M390 315 V196" stroke="#7056a8" stroke-width="3" marker-end="url(#arrow)"/><text x="375" y="253" text-anchor="end" font-size="18">c</text>
+    
+    
+  </g>
+  <path d="M685 280 H725" stroke="#536477" stroke-width="3" marker-end="url(#arrow)"/>
+  <g id="crystal">
+    <rect x="740" y="65" width="430" height="435" rx="20" fill="#f5f9fa" stroke="#c7d6dd" stroke-width="2"/>
+    <text x="955" y="105" text-anchor="middle" font-size="25" font-weight="700">Entire crystal</text>
+    <g id="crystal-box" transform="translate(0 24)" fill="none" stroke="#758b99" stroke-width="2" stroke-linejoin="round">
+      <path d="M800 345 L1000 345 L1075 280 L875 280 Z M800 345 L800 165 L875 100 L875 280 M800 165 L1000 165 L1075 100 L875 100 M1000 165 L1000 345 M1000 165 L1075 100 M1000 345 L1075 280 L1075 100"/>
+    </g>
+    <g id="crystal-lattice-points" transform="translate(0 24)">
+      <use href="#point" x="800" y="345"/><use href="#point" x="867" y="345"/><use href="#point" x="933" y="345"/><use href="#point" x="1000" y="345"/>
+      <use href="#point" x="800" y="285"/><use href="#point" x="867" y="285"/><use href="#point" x="933" y="285"/><use href="#point" x="1000" y="285"/>
+      <use href="#point" x="800" y="225"/><use href="#point" x="867" y="225"/><use href="#point" x="933" y="225"/><use href="#point" x="1000" y="225"/>
+      <use href="#point" x="800" y="165"/><use href="#point" x="867" y="165"/><use href="#point" x="933" y="165"/><use href="#point" x="1000" y="165"/>
+      <use href="#point" x="825" y="323"/><use href="#point" x="892" y="323"/><use href="#point" x="958" y="323"/><use href="#point" x="1025" y="323"/>
+      <use href="#point" x="850" y="302"/><use href="#point" x="917" y="302"/><use href="#point" x="983" y="302"/><use href="#point" x="1050" y="302"/>
+      <use href="#point" x="850" y="122"/><use href="#point" x="917" y="122"/><use href="#point" x="983" y="122"/><use href="#point" x="1050" y="122"/>
+      <use href="#point" x="825" y="143"/><use href="#point" x="892" y="143"/><use href="#point" x="958" y="143"/><use href="#point" x="1025" y="143"/>
+      <use href="#point" x="875" y="280"/><use href="#point" x="942" y="280"/><use href="#point" x="1009" y="280"/><use href="#point" x="1075" y="280"/>
+      <use href="#point" x="875" y="220"/><use href="#point" x="942" y="220"/><use href="#point" x="1009" y="220"/><use href="#point" x="1075" y="220"/>
+      <use href="#point" x="875" y="160"/><use href="#point" x="942" y="160"/><use href="#point" x="1009" y="160"/><use href="#point" x="1075" y="160"/>
+      <use href="#point" x="875" y="100"/><use href="#point" x="942" y="100"/><use href="#point" x="1009" y="100"/><use href="#point" x="1075" y="100"/>
+    </g>
+    <rect x="855" y="180" width="133" height="120" transform="translate(0 24)" fill="#f2a65a" fill-opacity="0.12" stroke="#c45b2a" stroke-width="3" stroke-dasharray="8 6"/>
+    
+    
+  </g>
+  
+</g>
+</svg>

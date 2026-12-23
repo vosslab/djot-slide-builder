@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="666.588" height="427.083" viewBox="116.707 80.216 666.588 427.083">
+<title>Water and a phospholipid bilayer</title>
+<desc>Original schematic shows hydrophilic phospholipid heads facing water and hydrophobic tails packed away from water in the membrane interior.</desc>
+<rect width="900" height="560" fill="none" />
+<g font-family="sans-serif" fill="#172b45">
+ <text x="450" y="105" text-anchor="middle" font-size="25">Water</text><text x="450" y="500" text-anchor="middle" font-size="25">Water</text>
+ <rect x="125" y="170" width="650" height="215" rx="25" fill="#f6edc7" stroke="#a88b37" stroke-width="3" />
+ <g stroke="#247a62" stroke-width="7" stroke-linecap="round">
+  <path d="M190 205L190 275M220 205L220 275M285 205L285 275M315 205L315 275M380 205L380 275M410 205L410 275M475 205L475 275M505 205L505 275M570 205L570 275M600 205L600 275M665 205L665 275M695 205L695 275" />
+  <path d="M190 350L190 280M220 350L220 280M285 350L285 280M315 350L315 280M380 350L380 280M410 350L410 280M475 350L475 280M505 350L505 280M570 350L570 280M600 350L600 280M665 350L665 280M695 350L695 280" />
+ </g>
+ <g fill="#e687b8" stroke="#9f3b74" stroke-width="3">
+  <circle cx="190" cy="190" r="17" /><circle cx="220" cy="190" r="17" /><circle cx="285" cy="190" r="17" /><circle cx="315" cy="190" r="17" /><circle cx="380" cy="190" r="17" /><circle cx="410" cy="190" r="17" /><circle cx="475" cy="190" r="17" /><circle cx="505" cy="190" r="17" /><circle cx="570" cy="190" r="17" /><circle cx="600" cy="190" r="17" /><circle cx="665" cy="190" r="17" /><circle cx="695" cy="190" r="17" />
+  <circle cx="190" cy="365" r="17" /><circle cx="220" cy="365" r="17" /><circle cx="285" cy="365" r="17" /><circle cx="315" cy="365" r="17" /><circle cx="380" cy="365" r="17" /><circle cx="410" cy="365" r="17" /><circle cx="475" cy="365" r="17" /><circle cx="505" cy="365" r="17" /><circle cx="570" cy="365" r="17" /><circle cx="600" cy="365" r="17" /><circle cx="665" cy="365" r="17" /><circle cx="695" cy="365" r="17" />
+ </g>
+ <text x="450" y="280" text-anchor="middle" font-size="22">Hydrophobic tails face inward</text>
+ <text x="450" y="140" text-anchor="middle" font-size="19">Hydrophilic heads face water</text>
+ <text x="450" y="440" text-anchor="middle" font-size="19">Hydrophilic heads face water</text>
+</g></svg>

@@ -41,9 +41,8 @@ electrons do not come from hydrogen atoms as donors. The panels are schematic an
 about detailed stoichiometry. Section 8.2 of local OpenStax *Biology 2e* supports water as the
 electron source, the PS II-to-PS I carrier sequence, proton movement by the cytochrome complex,
 PS I re-excitation, and NADP+ reduction. Pages 4, 6, 8, 11, and 17 of the original Spring 2024
-PDF were checked for figure positions and teaching order. The replaced archive images remain on
-disk with their printed Pearson credits; the new diagrams do not reuse their artwork. Original
-images outside these five placements, including image_004 and image_006-007, remain in order.
+PDF were checked for figure positions and teaching order. The replaced archive images are not active Djot references. Original images outside these five
+placements, including image_004 and image_006-007, remain in order.
 No OpenStax figure was borrowed. The P700 and PSII multiple-choice items were shortened while
 preserving answer letters and concepts. Source PDF pages 3-18 support the retained sequence.
 
@@ -58,12 +57,10 @@ its worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) a
 [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). The nearby BPQ is respiration-focused and
 unsuitable.
 
-Original images 001-006 remain in order. New `fig-10-16-chemiosmosis.image.svg` recovers the
-instructor figure from 2024 PDF page 5 and retains its printed 2008 Pearson credit. OpenStax
-Fig. 8.17 replaces source Fig. 10-17 at its original position. Its slide credit names A. Rao,
-K. Ryan, and S. Fletcher, and OpenStax *Biology 2e*, CC BY-NC-SA 4.0. Native numbered text
-restores the legacy three-step explanation because Fig. 8.17 has no numbered markers. Source
-pages 5-9 support the table and retained figures.
+Current Djot source slide 6 uses `assets/lect14c-photo5-chemiosmosis/fig-10-16-chemiosmosis.image.svg`;
+source slide 10 uses `openstax-figure-8-17.jpg`, the unchanged OpenStax Figure 8.17 with its
+slide credit (Rao, Ryan, and Fletcher; CC BY-NC-SA 4.0). The native numbered explanation is
+separate from the image. The historical PDF was used to check sequence and context.
 
 ## [lect14d-photo6-dark_reactions.djot](lect14d-photo6-dark_reactions.djot)
 
@@ -95,18 +92,16 @@ The source diagram labels its exported compound generically as sugar; adjacent n
 specifies one net G3P as product after three turns.
 
 Slide 26 reuses `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`, retaining the
-four numbered electron-flow facts. Slides 27 and 28 replace their image_015.jpg references with
-matched original vector loop diagrams: a blank five-label diagram for student annotation, then
-its labeled carbon-balance answer. The original image_015.jpg remains on disk. Slide 27 asks
+four numbered electron-flow facts. Current Djot slides 27 and 28 use matched course vector loop diagrams: a blank five-label
+annotation prompt, then its labeled carbon-balance answer. Slide 27 asks
 students to draw the loop and label 3 RuBP (5 C each), 3 CO2, and 6 G3P (3 C each) after fixation
 and reduction, with one G3P exported and five retained. Allow 60 seconds to write, 45 to compare,
 and 30 to revise. Slide 28 gives feedback: one G3P (3 C) leaves; five G3P (15 C) rebuild three
-RuBP (15 C), using 3 ATP. Slide 29 retains the existing full-map `calvin_cycle_carbon_balance.svg`,
-recovered from source PDF page 27. Its redundant caption is replaced by a transfer question about
-reduction. Speaker notes explain that six three-carbon 3-PGA become six three-carbon G3P using
-ATP and NADPH, and preserve the 18-C total before branching. The printed Pearson credit remains
-and its old textbook ID is removed. All legacy raster image files and original slide dates stay
-in place.
+RuBP (15 C), using 3 ATP. Later in the deck, current Djot source slide 29 uses
+`assets/lect14d-photo6-dark_reactions/calvin-net-output.png`; the current Djot image list does
+not include the historical `calvin_cycle_carbon_balance.svg`. Speaker notes retain the 18-C
+accounting before branching. Historical Pearson footer and textbook-ID details refer to archived
+artwork and are not assigned to the current slide asset.
 
 The separate "14D - Balance a Calvin-cycle carbon budget" practice case gives the one-batch
 carbon and energy values, then asks students to scale the carbon ledger to four batches and
@@ -115,6 +110,46 @@ Students determine how many complete batches the supply supports: three, with 7 
 left. Allow 3 minutes for the ledger and budget check, 2 for comparison, and 1 for revision or
 defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
 [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
+
+## Active artwork credits
+
+### LECT14B and LECT14C
+
+- LECT14B source slides 5, 7, 9, 12, and 20 use original BIOL 301 electron-flow schematics; slides 10, 13, and 14 use original course diagrams. These drawings replace legacy figures and do not copy their artwork. OpenStax section 8.2 is a concept source only: [OpenStax Biology 2e, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). No OpenStax figure is borrowed in 14B.
+- LECT14C source slides 6, 9, 11, and 12 use original course diagrams. Slide 10 uses unchanged OpenStax Figure 8.17, credited to Rao, Ryan, and Fletcher, Texas A&M University, CC BY-NC-SA 4.0 including NonCommercial; direct source: [OpenStax section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). The separate OpenStax Figure 8.6 placement is also unchanged and credited CC BY-NC-SA 4.0; direct source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis). Course art on the comparison slide was composed with the OpenStax structure image; it adds proton-location color blocks and explanatory text without altering the source image.
+
+### LECT14D
+
+- Current Djot course diagrams: slides 12, 14-15 use `calvin-fixation.drawn.svg`,
+  `calvin-reduction.drawn.svg`, and `calvin-regeneration.drawn.svg`; slides 26-28 use
+  `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`,
+  `carbon-loop-question.drawn.svg`, and `carbon-loop-answer.drawn.svg`. The inventory marks
+  these SVG placements as new drawings, which is the evidence for classifying them as course
+  diagrams. The historical full-cycle map and old image-015 credit statements are not active
+  placements and are omitted here.
+- The former OpenStax Figure 8.19 crop claims do not match current Djot references and are
+  retired from this credit record. Current source slide 25 uses
+  `assets/lect14d-photo6-dark_reactions/openstax-8-7-photosynthesis.jpg`, unchanged OpenStax
+  Figure 8.7 (SHA-256 matched in the refresh inventory), CC BY-NC-SA 4.0 including
+  NonCommercial. Source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- Unchanged OpenStax images: Figures 8.6 and 8.21 appear together at source slide 20 (Figure 8.21 credit: Rao, Ryan, and Tag, Texas A&M); Figure 8.7 appears at source slide 25. Each is CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). Figure 8.6 has no creator credit printed in the supplied image.
+- Spinach RuBisCO at source slide 11 uses RCSB PDB 1RCX, Taylor and Andersson (1997), rendered with Goodsell OXillustrate; [RCSB PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb). This is a rendered structure view, not source figure artwork.
+
+### LECT14E
+
+- Current Djot slides 7-8 use `assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg`;
+  slide 13 uses `c4-cam-when-where.drawn.svg`. These are current source references, with no
+  personal byline asserted; OpenStax sections 8.2-8.3 are process sources, not copied artwork.
+  Sources: [section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
+  and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- Current Djot source slides 12 and 14 use unchanged OpenStax Figure 8.20,
+  `openstax-8-20-cam-cacti.jpg`, photograph by Piotr Wojtkowski; slide 18 uses unchanged Figure
+  8.7, `openstax-8-7-photosynthesis.jpg`; slide 20 uses unchanged Figure 8.21,
+  `openstax-8-21-cell-energy-flow.png`. They are CC BY-NC-SA 4.0 including NonCommercial.
+  Source: [OpenStax section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- Current Djot slide 9 uses `zea-leaf-bundle-sheath-400x-bcc.jpg`, the unchanged "Bundle Sheaths
+  in Zea Leaf" micrograph by Berkshire Community College Bioscience Image Library, CC0;
+  [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_(36808119403).jpg).
 
 ## [lect14e-photo7-c3_c4_plants.djot](lect14e-photo7-c3_c4_plants.djot)
 
@@ -129,16 +164,13 @@ Prediction" feedback preserves conditional reasoning about water and temperature
 implying a universal C3/C4 yield ranking. Barkley and Major's question sequence grounds
 individual commitment, discussion, and revision.
 
-Original assets and placements remain in order, including repeated `image_001.png` and
-`image_003_recovered.png`. Recovered `image_004_recovered.svg`, `image_005_recovered.svg`, and
-`image_007_recovered.svg` restore diagrams from source PDF pages 11, 14, and 16. Their archive
-IDs are 10.21, 10.22a, and 10.23c. Figure 10.23c's Campbell references and ID were removed from
-live art. Labels 7-11 and artwork remain. No blanket rights claim is made. Pages 2-6, 8-11, and
-13-17 support the retained sequence and repairs. The source figure carries no verified reuse
-terms in the local record. No blanket rights claim is made.
-
-Slide 19's comparison is restored as a native two-column table from source PDF page 15. The
-imported `image_006.jpg` contained only blank colored boxes and is retained unused; its footer
-reads "© 2014 Pearson Education, Inc." The visible slide credit preserves that year. The table
-retains the source's locations, reactants and products, including ATP/NADPH transfer to the Calvin
-cycle and return of ADP, phosphate, and NADP^+^ to the light reactions.
+Current Djot artwork references are `c4-spatial-capture.drawn.svg` on source slides 7-8,
+`zea-leaf-bundle-sheath-400x-bcc.jpg` on slide 9,
+`openstax-8-20-cam-cacti.jpg` on slides 12 and 14,
+`c4-cam-when-where.drawn.svg` on slide 13,
+`openstax-8-7-photosynthesis.jpg` on slide 18, and
+`openstax-8-21-cell-energy-flow.png` on slide 20. These are the active filenames; the older
+`image_001.png` / `image_00*_recovered.*` archive references do not describe current Djot.
+The source review used PDF pages 2-6, 8-11, and 13-17 to check sequence and comparisons.
+Slide 19's comparison is native Djot text/table content; the former `image_006.jpg` and its
+Pearson footer are not current slide artwork.

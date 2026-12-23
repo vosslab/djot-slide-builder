@@ -34,11 +34,15 @@ OpenStax, _Biology 2e_, section 8.1.
 
 @image
 
-![Collage of photoautotrophs including forest trees, kelp, a protist, cyanobacteria, and purple sulfur bacteria](assets/lect13b-photo1-intro/image_001.jpg)
+![OpenStax photoautotroph collage: fern, algal bloom, unicellular algae, hydrothermal vent community, and bacteria](assets/lect13b-photo1-intro/fig-8-2.jpg)
 
 @caption
 
-Photoautotrophs: (a) plants; (b) multicellular alga; (c) unicellular protist (10 &#181;m); (d) cyanobacteria (40 &#181;m); (e) purple sulfur bacteria (1.5 &#181;m).
+(a) Fern; (b) algal bloom; (c) unicellular algae; (d) hydrothermal vent community; (e) bacteria. Credits: (a) Steve Hillebrand/USFWS; (b) 'eutrophication&hypoxia'/Flickr; (c) NASA; (d) University of Washington/NOAA; (e) Mark Amend/UAF/NOAA.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 8.2 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -55,45 +59,61 @@ Photoautotrophs: (a) plants; (b) multicellular alga; (c) unicellular protist (10
 
 @image
 
-![Leaf diagram links mesophyll cells to a chloroplast, with a magnified cross section marking a stomatal opening](assets/lect13b-photo1-intro/image_002.jpg)
+![Original leaf cross section labels epidermis, palisade and spongy mesophyll, vein, and stoma; arrows show CO&#x2082; entry and O&#x2082; exit](assets/lect13b-photo1-intro/leaf-cutaway.drawn.svg)
 
 @caption
 
-Leaf cross section: mesophyll and vein; mesophyll cells contain chloroplasts. Stomata exchange CO~2~ and O~2~. Scale bar: 5 &#181;m.
+Leaf cutaway (schematic): palisade and spongy mesophyll sit between the epidermal layers; gases pass through a stoma.
+
+@citation
+
+Original course schematic by Codex.
 
 === layout: big-image
 
 @image
 
-![Microscope view of polygonal plant cells packed with round green chloroplasts](assets/lect13b-photo1-intro/image_003.jpg)
+![Light micrograph of Elodea leaf cells with many green chloroplasts](assets/lect13b-photo1-intro/elodea-micro.jpg)
 
 @caption
 
-Plant cells with visible chloroplasts. Original source label: "wikipedia"; page, author, and license unknown.
+Light micrograph of Elodea canadensis leaf cells. Can you spot chloroplasts inside the leaf cells?
+
+@citation
+
+Juan Carlos Fonseca Mata, _Chloroplasts - Microscopic view of Elodea canadensis_ (CC BY-SA 4.0).
 
 @speaker-notes
 
-The source slide names only "wikipedia". The image is retained; its original author and reuse license remain unverified.
+The chloroplasts are directly visible inside the leaf cells. Source: https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg
 
 === layout: big-image
 
 @image
 
-![Cutaway plant cell labels a large central vacuole, nucleus, chloroplasts, mitochondrion, and cell wall](assets/lect13b-photo1-intro/image_004.jpg)
+![OpenStax plant cell diagram labels cell wall, central vacuole, nucleus, chloroplasts, and other organelles](assets/lect13b-photo1-intro/fig-4-8-plant.png)
 
 @caption
 
-Plant cell structures: nucleus; rough and smooth endoplasmic reticulum; ribosomes; Golgi apparatus; central vacuole; cytoskeleton; mitochondrion; peroxisome; chloroplast; plasma membrane; cell wall; plasmodesmata.
+Find the chloroplasts, then connect their location to the leaf and chloroplast views.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 4.8b (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Leaf cross section traces a marked region to mesophyll cells and a magnified chloroplast](assets/lect13b-photo1-intro/image_005.jpg)
+![Schematic zoom from leaf cross section to a mesophyll cell and chloroplast, where thylakoid stacks are shown](assets/lect13b-photo1-intro/leaf-to-chloroplast.drawn.svg)
 
 @caption
 
-Leaf and chloroplast: the cross section locates chloroplasts in mesophyll cells. Stomata provide paths for CO~2~ entry and O~2~ exit. Scale bar: 20 &#181;m.
+Leaf cross section -> mesophyll cell -> chloroplast. This is a location schematic; sizes are not to scale.
+
+@citation
+
+Original course schematic by Codex.
 
 === layout: one-panel
 
@@ -101,35 +121,57 @@ Leaf and chloroplast: the cross section locates chloroplasts in mesophyll cells.
 
 @body
 
-![Labeled chloroplast cutaway shows its double membrane, stroma, DNA, and stacks of thylakoid discs](assets/lect13b-photo1-intro/image_006.png)
+![OpenStax labeled chloroplast cutaway shows envelope membranes, stroma, thylakoids, grana, and lumen](assets/lect13b-photo1-intro/openstax-8-6-chloroplast.png)
 
-=== layout: one-panel
+@citation
 
-
-@body
-
-![Chloroplast diagram shows stacked thylakoids connected by lamellae within the stroma and envelope membranes](assets/lect13b-photo1-intro/image_007.jpg)
-
-=== layout: one-panel
-
-
-@body
-
-![Electron micrograph shows repeated parallel stacks of thylakoid membranes with a 500 nanometer scale bar](assets/lect13b-photo1-intro/image_008.jpg)
+OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
 @image
 
-![Chloroplast drawing above an electron micrograph; both show stacks of thylakoids](assets/lect13b-photo1-intro/image_009.jpg)
+![Original diagram shows thylakoids stacked as grana and joined by stroma lamellae inside a chloroplast](assets/lect13b-photo1-intro/granum-detail.drawn.svg)
 
 @caption
 
-Find a stack of thylakoids (a granum) in both views. Where is the surrounding stroma?
+Can you trace a path from one thylakoid stack to another?
+
+@citation
+
+Original course schematic by Codex.
+
+=== layout: big-image
+
+@image
+
+![Transmission electron micrograph of an Anemone leaf chloroplast shows grana and thylakoid membranes, with a 500 nm scale bar](assets/lect13b-photo1-intro/chloroplast-tem.png)
+
+@caption
+
+Find a granum and use the 500 nm scale bar to judge its size.
+
+@citation
+
+and3k & caper437, _Anemone chloroplast TEM_ (CC BY-SA 3.0).
+
+=== layout: big-image
+
+@image
+
+![OpenStax chloroplast model beside a real Anemone leaf chloroplast micrograph](assets/lect13b-photo1-intro/chloroplast-model-and-tem.png)
+
+@caption
+
+Compare the labeled model with the TEM: can you find a granum and the surrounding stroma? The scale bar is 500 nm.
+
+@citation
+
+OpenStax Fig. 8.6 (CC BY-NC-SA 4.0); TEM: and3k & caper437 (CC BY-SA 3.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Structures named on the labeled original: outer membrane, intermembrane space, inner membrane, stroma, thylakoid, thylakoid space, and granum. The labeled original identifies a 1 &#181;m scale bar; that label is not visible in this imported drawing and micrograph.
+The replacement is a micrograph; it keeps the scale bar and shows real chloroplast ultrastructure.
 
 === layout: section
 
@@ -196,25 +238,43 @@ Carbon in CO~2~ gains electrons as it becomes part of sugar; water loses electro
 
 @image
 
-![Chloroplast cutaway labels envelope membranes, thylakoid membrane, stroma, thylakoid lumen, and connecting lamellae](assets/lect13b-photo1-intro/image_012.jpg)
+![Chloroplast cutaway labels the outer and inner membranes, intermembrane space, stroma, thylakoid stacks, and thylakoid lumen](assets/lect13b-photo1-intro/openstax-8-6-chloroplast.png)
 
 @caption
 
-Light reactions in thylakoids split H~2~O, release O~2~, reduce NADP^+^ to NADPH, and generate ATP from ADP by photophosphorylation.
+Light reactions in thylakoids split H~2~O, release O~2~, reduce NADP^+^ to NADPH, and generate ATP from ADP by photophosphorylation. Stroma lamellae connect thylakoid stacks.
 
-=== layout: one-panel
+@citation
 
+OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-@body
+=== layout: big-image
 
-![Energy diagram shows light lifting electrons in photosystems II and I, with arrows for proton gradient, ATP, and reducing power](assets/lect13b-photo1-intro/image_013.jpg)
+@image
 
-=== layout: one-panel
+![Original photosystem energy diagram traces electrons from water through PSII and PSI to NADP&#x207A;; light excites electrons twice](assets/lect13b-photo1-intro/photosystem-energy.drawn.svg)
 
+@caption
 
-@body
+Water supplies electrons at PSII; light raises electron energy at PSII and PSI; NADP&#x207A; gains electrons to form NADPH.
 
-![Membrane diagram traces light excitation, water splitting, electron transfer, and proton movement through ATP synthase](assets/lect13b-photo1-intro/image_014.jpg)
+@citation
+
+Rao, Ryan, Fletcher et al., Texas A&M; OpenStax (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+=== layout: big-image
+
+@image
+
+![Original thylakoid membrane diagram traces light, water oxidation, electron flow, proton pumping, ATP synthesis, and NADPH formation](assets/lect13b-photo1-intro/light-reactions-membrane.drawn.svg)
+
+@caption
+
+Electrons flow from PSII through cytochrome b&#x2086;f to PSI and NADP&#x207A; reductase. Proton return through ATP synthase drives ADP + P&#x1D62; -> ATP.
+
+@citation
+
+Rao, Ryan, Tag, Fletcher & Hawkins, Texas A&M; OpenStax (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -229,11 +289,15 @@ Light reactions in thylakoids split H~2~O, release O~2~, reduce NADP^+^ to NADPH
 
 @image
 
-![Chloroplast cutaway labels envelope membranes, thylakoid membrane, stroma, thylakoid lumen, and connecting lamellae](assets/lect13b-photo1-intro/image_012.jpg)
+![Chloroplast cutaway labels the outer and inner membranes, intermembrane space, stroma, thylakoid stacks, and thylakoid lumen](assets/lect13b-photo1-intro/openstax-8-6-chloroplast.png)
 
 @caption
 
-The chloroplast diagram locates carbon fixation in the stroma.
+The chloroplast diagram locates carbon fixation in the stroma; stroma lamellae connect thylakoid stacks.
+
+@citation
+
+OpenStax, _Biology 2e_, Fig. 8.6 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -259,12 +323,19 @@ Which outputs carry energy forward?
 
 Students first locate the inputs in the thylakoid membrane; this view then adds O~2~ release and the ATP and NADPH products. Invite students to distinguish matter output from energy carriers.
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Polarized light micrograph of an Elodea canadensis leaf tip; leaf vein and chloroplast-filled cells are visible](assets/lect13b-photo1-intro/leaf-micro.jpg)
 
-![Close view of a green leaf blade and stem covered with rounded water droplets](assets/lect13b-photo1-intro/image_017.jpg)
+@caption
+
+Focus-stacked polarized light micrograph of an Elodea canadensis leaf tip at 100x. What structures stand out?
+
+@citation
+
+KarlGaff, _Canadian Pond Weed Leaf Tip_ (CC BY 4.0).
 
 === layout: big-image
 

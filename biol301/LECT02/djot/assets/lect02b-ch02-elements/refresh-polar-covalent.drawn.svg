@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="50 40 1100 520">
+<title>Nonpolar and polar covalent bonds</title><desc>H-H shares evenly; H-Cl shares unevenly toward chlorine.</desc>
+<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2"/></marker></defs>
+
+<text class="head" x="100" y="75">Nonpolar covalent</text><text class="head" x="665" y="75">Polar covalent</text>
+<rect x="60" y="110" width="500" height="440" rx="22" fill="#f1f5f8"/><rect x="620" y="110" width="520" height="440" rx="22" fill="#f1f5f8"/>
+<circle cx="180" cy="310" r="60" fill="#eff4f8" class="atom"/><circle cx="430" cy="310" r="60" fill="#eff4f8" class="atom"/><line x1="240" y1="310" x2="370" y2="310" class="bond"/><circle cx="288" cy="290" r="8" fill="#203b52"/><circle cx="322" cy="330" r="8" fill="#203b52"/><text class="head" x="170" y="450">H&#8212;H</text><text class="label" x="130" y="500">equal sharing</text>
+<circle cx="760" cy="310" r="60" fill="#eff4f8" class="atom"/><circle cx="1000" cy="310" r="75" fill="#b7d5e6" class="atom"/><line x1="820" y1="310" x2="925" y2="310" class="bond"/><circle cx="890" cy="290" r="8" fill="#203b52"/><circle cx="920" cy="330" r="8" fill="#203b52"/><text class="head" x="740" y="450">H&#8212;Cl</text><text class="label" x="700" y="500">shared pair pulled toward Cl</text><text class="label" x="745" y="210">&#948;+</text><text class="label" x="1000" y="205">&#948;&#8722;</text></svg>

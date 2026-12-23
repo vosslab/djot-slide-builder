@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 40 1200 500">
+  <rect width="1200" height="680" rx="28" fill="#f7f9fc" />
+  <path d="M110 155 C170 70 245 70 305 155 S440 240 500 155 S635 70 695 155" fill="none" stroke="#087e8b" stroke-width="13" stroke-linecap="round" />
+  <path d="M110 155 C170 240 245 240 305 155 S440 70 500 155 S635 240 695 155" fill="none" stroke="#d45d4c" stroke-width="13" stroke-linecap="round" />
+  <g stroke="#8b99a8" stroke-width="5">
+    <path d="M138 118 L138 192 M193 93 L193 217 M250 105 L250 205 M306 155 L306 155 M363 205 L363 105 M420 217 L420 93 M477 192 L477 118 M535 118 L535 192 M592 93 L592 217 M649 105 L649 205" />
+  </g>
+  <g fill="#203344" font-family="Arial, sans-serif" text-anchor="middle">
+    </g>
+  <g fill="#ffffff" stroke="#bed0dc" stroke-width="3">
+    <rect x="70" y="390" width="285" height="150" rx="20" />
+    <rect x="458" y="390" width="285" height="150" rx="20" />
+    <rect x="846" y="390" width="285" height="150" rx="20" />
+  </g>
+  <g fill="#087e8b" font-family="Arial, sans-serif" text-anchor="middle" font-size="25" font-weight="700">
+    <text x="212" y="455">composition</text><text x="600" y="455">diffraction</text><text x="988" y="455">model</text>
+  </g>
+  <g fill="#4b5968" font-family="Arial, sans-serif" text-anchor="middle" font-size="18">
+    <text x="212" y="493">base proportions</text><text x="600" y="493">helix pattern</text><text x="988" y="493">testable structure</text>
+  </g>
+  <g stroke="#60788b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M372 465 H432 M420 450 L435 465 L420 480" /><path d="M760 465 H820 M808 450 L823 465 L808 480" />
+  </g>
+  </svg>

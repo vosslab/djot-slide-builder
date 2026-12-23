@@ -26,7 +26,7 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, sections 16.4 and 43.6-43.7; 27.2 (axis vocabulary context).
+OpenStax, Biology 2e (CC BY-NC-SA 4.0); sections 16.4, 43.6-43.7, and 27.2.
 
 === layout: section
 
@@ -47,11 +47,11 @@ OpenStax, _Biology 2e_, sections 16.4 and 43.6-43.7; 27.2 (axis vocabulary conte
 
 @right
 
-![A curled embryo with a prominent head and developing eye is visible within surrounding tissue](assets/lect25c-develop_biology/openstax-43-29.jpg)
+![A human embryo is curled within surrounding tissue, with a prominent head and developing eye](assets/lect25c-develop_biology/develop25-openstax-43-29.jpg)
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Photo adapted from Ed Uthman (CC BY 2.0).
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; Ed Uthman (CC BY 2.0).
 
 === layout: section
 
@@ -63,15 +63,17 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Photo
 
 @left
 
-![Frog eggs and a newly hatched tadpole illustrate early stages of development](assets/lect25c-develop_biology/image_002.jpg)
+![OpenStax diagrams show a fertilized egg dividing through cleavage to form a blastula](assets/lect25c-develop_biology/develop25-openstax-43-24.png)
 
 @right
 
-- *(a) Fertilized eggs of a frog*
+- Cleavage increases cell number as the zygote divides.
+- The blastula is a hollow ball of cells.
+- Development also involves differentiation and morphogenesis.
 
-- *(b) Newly hatched tadpole*
+@citation
 
-- The zygote develops into an adult through cell division, differentiation, and morphogenesis.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: multiple-choice
 
@@ -96,11 +98,15 @@ A cell is considered to be differentiated when it \_\_\_\_\_.
 
 - Cells differentiate as they become specialized for particular functions.
 - Different cell types regulate different genes, producing different patterns of gene expression.
-- Materials in the egg can help set up gene regulation that continues as cells divide.
+- The germ layers formed during gastrulation give rise to distinct cell types.
 
 @right
 
-![A blastocyst and pluripotent stem cells are linked to neural, muscle, and blood cell types](assets/lect25c-develop_biology/image_003.png)
+![OpenStax diagram links the three embryonic germ layers to specialized cell types](assets/lect25c-develop_biology/develop25-openstax-43-26.jpg)
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; credit: NIH, NCBI.
 
 === layout: two-panels
 
@@ -114,7 +120,11 @@ A cell is considered to be differentiated when it \_\_\_\_\_.
 
 @right
 
-![Unevenly distributed egg contents pass into different cells as a zygote divides into a two-cell embryo](assets/lect25c-develop_biology/image_004.png)
+![Unevenly distributed egg contents pass into different blastomeres during the first cleavage](assets/lect25c-develop_biology/develop25-egg-cleavage.svg)
+
+@citation
+
+Original diagram; course concept; OpenStax 43.6, CC BY-NC-SA 4.0.
 
 === layout: two-panels
 
@@ -122,20 +132,21 @@ A cell is considered to be differentiated when it \_\_\_\_\_.
 
 @left
 
-![Cytoplasmic determinants in the egg](assets/lect25c-develop_biology/figure-page-09.svg)
+![Unequal maternal molecules are partitioned into daughter cells and can contribute to different gene expression](assets/lect25c-develop_biology/develop25-egg-determinants.svg)
 
 @right
 
-- (a) The unfertilized egg contains two kinds of cytoplasmic determinants. The figure shows nuclei in the egg, zygote, and both embryo cells.
-- After sperm and egg unite, mitosis produces two embryo cells with different determinants.
+- This diagram shows two kinds of cytoplasmic determinants.
+- After fertilization, cleavage can distribute them unevenly between daughter cells.
+- Unequal inheritance can contribute to different gene-expression programs.
 
 @citation
 
-Art: Pearson, 2008.
+Original course artwork.
 
 @speaker-notes
 
-Use the colored shapes to trace how unevenly distributed egg contents enter different cells after division. Ask students to identify the nucleus and compare which determinant each embryo cell receives. Keep this maternal-determinant explanation tied to the existing course figure; the OpenStax passages used for this refresh do not detail this mechanism.
+Use the colored shapes to trace how unevenly distributed egg contents enter different cells after division. Ask students to identify the nucleus and compare which determinant each embryo cell receives. This course example shows how uneven egg contents may be inherited. The OpenStax passages used for this refresh do not detail maternal determinants. Its conceptual model comes from the prior course figure credited Pearson (2008); the artwork here is newly drawn.
 
 === layout: multiple-choice
 
@@ -158,12 +169,16 @@ Where do cytoplasmic determinants come from?
 
 @left
 
-![A dividing cell partitions asymmetric RNA granules and proteins into daughter cells with distinct contents](assets/lect25c-develop_biology/image_006.png)
+![Localized messenger RNAs are translated near one side of a cell, concentrating their protein products there](assets/lect25c-develop_biology/develop25-mrna-polarity.svg)
 
 @right
 
 - Some mRNAs are translated at particular locations in the cytoplasm.
 - Translating selected mRNAs in different regions can give a cell structural and functional polarity.
+
+@citation
+
+Original diagram; course concept; source context in notes.
 
 === layout: two-panels
 
@@ -177,7 +192,11 @@ Where do cytoplasmic determinants come from?
 
 @right
 
-![A secreting cell releases signals that bind receptors on a nearby responding cell](assets/lect25c-develop_biology/image_007.png)
+![A signaling cell releases molecules that bind receptors on a neighboring responding cell](assets/lect25c-develop_biology/develop25-induction.svg)
+
+@citation
+
+Original diagram; OpenStax Biology 2e CC BY-NC-SA 4.0; access at openstax.org.
 
 === layout: two-panels
 
@@ -185,21 +204,21 @@ Where do cytoplasmic determinants come from?
 
 @left
 
-![Induction by nearby cells](assets/lect25c-develop_biology/figure-page-13.svg)
+![An inducer binds a receptor and a signal relay connects it to transcription changes in the target-cell nucleus](assets/lect25c-develop_biology/develop25-induction-cascade.svg)
 
 @right
 
-- Panel (b) shows induction by nearby cells in an early, 32-cell embryo.
+- A nearby embryonic cell sends an inducer to a target cell.
 - A signal molecule (inducer) binds to a receptor on a target cell.
 - A signal-transduction pathway carries the information toward the nucleus, where transcription can change.
 
 @citation
 
-Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Pearson, 2008.
+Original course artwork; OpenStax Biology 2e CC BY-NC-SA 4.0.
 
 @speaker-notes
 
-Trace the signal from the nearby cell to the target-cell nucleus. In this simplified diagram, an inducer binds its receptor and a signal-transduction pathway carries information toward the nucleus, where transcription can change. Section 43.7 supports signaling cascades in differentiation, and section 16.4 supports transcriptional regulation. The diagram does not identify a specific pathway.
+Trace the signal from the nearby cell to the target-cell nucleus. In this simplified diagram, an inducer binds its receptor and a signal-transduction pathway carries information toward the nucleus, where transcription can change. Section 43.7 supports signaling cascades in differentiation, and section 16.4 supports transcriptional regulation. The diagram does not identify a specific pathway. Its conceptual model comes from the prior course figure credited Pearson (2008); the artwork here is newly drawn.
 
 === layout: two-panels
 
@@ -207,13 +226,20 @@ Trace the signal from the nearby cell to the target-cell nucleus. In this simpli
 
 @left
 
-- *Determination* commits a cell to a fate.
-- Determination comes before differentiation.
-- Differentiated cells produce tissue-specific proteins.
+- Application: A committed cell has not yet developed specialized structures or functions. Which stage is it in?
 
 @right
 
-![A table contrasts determination as commitment with differentiation as functional specialization](assets/lect25c-develop_biology/image_009.png)
+{table-style=standard}
+| Term | Developmental change |
+| --- | --- |
+| Determination | Commitment to a developmental fate |
+| Differentiation | Specialized structures and functions through gene expression |
+| Usual sequence | Determination precedes differentiation |
+
+@citation
+
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -231,7 +257,7 @@ Trace the signal from the nearby cell to the target-cell nucleus. In this simpli
 
 @left
 
-![Embryonic precursor with inactive genes](assets/lect25c-develop_biology/figure-page-16.svg)
+![In a precursor cell, the myoD and muscle-specific genes are present but transcriptionally inactive](assets/lect25c-develop_biology/develop25-myod-off.svg)
 
 @right
 
@@ -242,7 +268,11 @@ Trace the signal from the nearby cell to the target-cell nucleus. In this simpli
 
 @citation
 
-Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course artwork; see notes.
+
+@speaker-notes
+
+This first stage of the course MyoD model is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
 
 === layout: two-panels
 
@@ -250,7 +280,7 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @left
 
-![MyoD activation in a precursor cell](assets/lect25c-develop_biology/figure-page-17.svg)
+![Transcription and translation produce MyoD while other muscle genes remain off](assets/lect25c-develop_biology/develop25-myod-commitment.svg)
 
 @right
 
@@ -262,7 +292,11 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @citation
 
-Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cummings.
+Original course artwork; see notes.
+
+@speaker-notes
+
+This commitment stage of the course MyoD model is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
 
 === layout: two-panels
 
@@ -270,7 +304,7 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @left
 
-![MyoD activation and muscle differentiation](assets/lect25c-develop_biology/figure-page-18.svg)
+![MyoD activates muscle gene expression, contributing to muscle protein production and cell-cycle exit](assets/lect25c-develop_biology/develop25-myod-program.svg)
 
 @right
 
@@ -280,11 +314,11 @@ Copyright &#169; 2008 Pearson Education, Inc., publishing as Pearson Benjamin Cu
 
 @citation
 
-Text: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Art: Pearson, 2008.
+Original course artwork; see notes.
 
 @speaker-notes
 
-Follow the sequence across the figure: an early regulator is expressed, its protein activates other genes, and tissue-specific proteins accumulate. OpenStax section 16.4 covers transcription-factor regulation; section 43.7 covers differentiation through specific gene expression and signaling. This is a simplified example, not a complete account of muscle development.
+Follow the sequence across the figure: an early regulator is expressed, its protein activates other genes, and tissue-specific proteins accumulate. OpenStax section 16.4 covers transcription-factor regulation; section 43.7 covers differentiation through specific gene expression and signaling. This is a simplified example, not a complete account of muscle development. The sequence is based on the prior course figure sequence credited Pearson (2008); the artwork here is newly drawn.
 
 === layout: one-panel
 
@@ -334,19 +368,19 @@ Accept either initial answer when students distinguish observed lineage from com
 - *Pattern formation* organizes tissues in space.
 - Body axes and neighboring cells provide positional cues.
 - For example, cells near the head (anterior) and tail (posterior) can receive different signals, express different genes, and form different structures.
-- This image shows developmental time, not an axis.
+- This image identifies body axes on a bilateral vertebrate embryo.
 
 @right
 
-![A developmental sequence proceeds from zygote through cleavage and blastula to gastrulation](assets/lect25c-develop_biology/image_013.png)
+![A bilateral fish shows anterior, posterior, dorsal, ventral, left-right, and proximal-distal axes](assets/lect25c-develop_biology/develop25-openstax-43-30.jpg)
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access at openstax.org; NOAA.
 
 @speaker-notes
 
-Point across the illustration to trace developmental time: zygote, cleavage, blastula, then gastrulation. The left-to-right sequence does not map head-to-tail position in an embryo. For a spatial example, compare cells near the anterior (head) and posterior (tail) ends of a bilateral embryo. They may receive different signals from nearby cells, activate different genes, and form different structures. Section 43.7 covers axes, signaling, and differentiation; section 16.4 covers transcriptional regulation; section 27.2 supplies the anterior/posterior terms. This legacy stage diagram does not show those axes or a specific signaling gradient.
+Trace the anterior-posterior, dorsal-ventral, left-right, and proximal-distal axes. The figure locates these axes on a bilateral vertebrate. Ask students how cells in different regions might receive distinct signals, express different genes, and form different structures. Section 43.7 covers axes, signaling, and differentiation; section 16.4 covers transcriptional regulation; section 27.2 supplies the anterior/posterior terms.
 
 === layout: two-panels
 
@@ -359,7 +393,11 @@ Point across the illustration to trace developmental time: zygote, cleavage, bla
 
 @right
 
-![A developmental biology textbook cover shows red and green stained early embryo cells](assets/lect25c-develop_biology/image_014.png)
+![Neighboring signaling cells provide cues to neural progenitors, which adopt different gene-expression patterns](assets/lect25c-develop_biology/develop25-neural-pattern.svg)
+
+@citation
+
+Original diagram; concepts from OpenStax, Biology 2e, section 43.7 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 

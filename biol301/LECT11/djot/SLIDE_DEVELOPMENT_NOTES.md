@@ -33,18 +33,7 @@
   original five goal statements on distinguishing pathway and energy terms, thermodynamics,
   free energy and cellular work, ATP, activation energy, and allostery. Slide 2 has focused
   enzyme objectives. Slide 3 is the brief Chapter 6 bridge after Lecture 10B.
-- Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect11b-enzymes.pdf`
-  pages 29 and 31 support recovered activation-energy diagrams.
-  page 44 supports paired temperature and pH graphs. Printed Pearson credits remain. Four
-  progressive enzyme-cycle stages from pages 39-42 retain their order and legacy BIOL 301
-  source credit. No publisher or license is inferred. The recovered
-  `assets/lect11b-enzymes/sucrase-figure.svg` restores the missing label from page 24.
-  `assets/lect11b-enzymes/feedback-inhibition-openstax-6-21.jpg`, OpenStax Figure 6.21,
-  "Feedback Inhibition," replaces an
-  incomplete placement. Its embedded Rao, Ryan, Tag, Hawkins, and Fletcher credit is retained,
-  with standard OpenStax CC BY-NC-SA 4.0 attribution on the slide. Legacy source IDs 8.12,
-  8-15, and 8.16-4 are documented in the source record, not live slide text. Original 93-slide
-  order and 55 figure placements remain.
+- Figure provenance - source PDF pages 29, 31, and 44 support the recovered activation-energy and temperature/pH figures. The four progressive cycle stages on source slides 40-43 are original course drawings retained as separate editable placements; no publisher or license is inferred. Current course-authored SVGs replace the earlier legacy raster placements. Source slide 87 retains OpenStax Biology 2e Figure 6.21, "Feedback Inhibition," with printed credit to Rao, Ryan, Tag, and Hawkins, Department of Biology, Texas A&M University, and CC BY-NC-SA 4.0 including NonCommercial. Direct source: [OpenStax Biology 2e, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes). Legacy source IDs belong to the historical source record, not current live figure credits. Current authored sequence has 94 layout blocks.
 - Transfer - the 11B case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 
@@ -65,10 +54,10 @@
   equation and hydrogen-destination prompt, a native NAD/FAD/NADP carrier table, the three
   structural-comparison images, and a FAD electron-pair question. The corrected equation avoids
   `FAD+`: FAD accepts two protons and two electrons to form FADH2. The answer notes give carrier
-  proton accounting and reoxidation. Files `image_014.png` through `image_020.png` remain on disk;
-  the first four are no longer placed, and `image_018.png` through `image_020.png` remain in the
-  comparison slide. The replacement equations and prompts are course-authored; no source credit
-  is inferred for the retained comparison images.
+  proton accounting and reoxidation. The former `image_014.png` through `image_020.png` files are
+  inactive. The comparison slide now uses original course molecule drawings (`mol11-*.drawn.svg`),
+  which are first-party vector redraws rather than retained raster crops. Their chemical inputs
+  and drawing checks are documented in the linked molecule notes below.
 - Teaching rationale - Barkley and Major (2018), *Interactive Lecturing*, section "Asking
   Students Questions." Individual calculation, comparison, and revision structure the
   3-minute individual, 3-minute pair, and 2-minute revision sequence.
@@ -83,26 +72,16 @@
   first-half accounting before the on-click reveal, then check that steps 1 and 3 spend 2 ATP,
   all six carbons are in two GAP, and no payoff ATP has yet been made. The slide's ledger is
   deliberately simplified to carbon and ATP/ADP accounting; it does not balance protons.
-- Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect11c-glycolysis.pdf`
-  supports the original 86-slide sequence and question/reveal order, which remain.
-  Labeled figures were recovered from the assigned 2024 PDF pages 4, 7, 8, 28, 43, 44, 47,
-  49, 52, 54, 60, 68, 70, and 75, preserving Pearson credits. Page 44's art is credited on
-  slide to *Biochemistry: A Short Course*, First Edition, copyright 2010 W.H. Freeman and
-  Company. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named
-  as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
-- Step 9 figure - replaced only the missing-label `image_045.jpg` placement on source slide 80
-  with `assets/lect11c-glycolysis/enolase_highlights.drawn.svg`, an exact byte copy of the
-  course's Ferrum static still in `prototype/assets/biochem_reaction_motion/`. The still labels
-  2-phosphoglycerate, phosphoenolpyruvate, enolase, and water, with a reaction arrow and the
-  phosphate retained on PEP. The archived 2024 slide PDF, page 72 (Pearson Fig. 9-9-8), supports
-  the step-9 sequence and two-molecule-per-glucose stoichiometry; no Pearson image was copied
-  into the new figure, and the legacy `image_045.jpg` remains on disk. No license is inferred
-  for the new course-authored static figure. The caption asks students to trace phosphate and
-  identify what leaves and whether ATP is made. Answer for delivery: water leaves each
-  2-phosphoglycerate while phosphate remains on PEP; per glucose, 2 PEP and 2 H2O form. ATP is
-  made at step 10 when pyruvate kinase transfers phosphate from PEP to ADP. This is energetic
-  bookkeeping, not an organic reaction mechanism; the slide remains static and has no dependency
-  on `_temp/` or the prototype animation. Adjacent source slide 81 is unchanged.
+- Figures and decisions - the local 2024 PDF supports the original sequence and question/reveal order. Recovered legacy figures remain only where named below; replaced Pearson figures are not the provenance of current art. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
+- Step 9 figure - source slide 80 uses `enolase_highlights.drawn.svg`, a course-original Ferrum static still, labeling 2-phosphoglycerate, phosphoenolpyruvate, enolase, water, and the reaction arrow. The source PDF page 72 supports the step-9 sequence and two-molecule-per-glucose stoichiometry. No Pearson image pixels are in the new figure and no external art license is claimed. Water leaves each 2-phosphoglycerate while phosphate remains on PEP; per glucose, 2 PEP and 2 H2O form. ATP is made at step 10 when pyruvate kinase transfers phosphate from PEP to ADP. This is energetic bookkeeping, not an organic reaction mechanism.
+
+### Active figure provenance by source slide
+
+- OpenStax source images: source slides 4-5, 7-10, 22-23, 26-28, 30-34, 43, 45-46, 49-50, 52-53, 55-58, 60-61, 63-64, 66, 68-69, 71, 73-75, 77-79, and 82 use repeated, focused, or summary views of OpenStax Chapter 7 artwork. Identified figure sources include Figure 7.19 (respiration-stage overview; caption says modification of work by Mikael Häggström), Figure 7.2 (redox continuum; Ryan, Rao, and Fletcher, Texas A&M), Figure 7.7 (glycolysis summary; Rao and Ryan, Texas A&M), and Figures 7.8-7.9 (step pathway figures; no separate art credit in indexed captions). The direct source for glycolysis figures is [OpenStax Biology 2e, section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis); for Figure 7.2 it is [section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems), and for Figure 7.19 it is [section 7.6](https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways). SHA-256 values for extracted 7.2, 7.7, 7.8, and 7.9 match `_temp/biol301_refresh/book-contact/figure_index.tsv`. Figure IDs and credits are not applied to nearby course diagrams. The extracted source media are textbook art with CC BY-NC-SA 4.0 attribution, including NonCommercial and OpenStax access attribution. Focus wrappers add step-specific focus rings; they do not replace the underlying OpenStax figure artwork. Other placements reuse the media without a documented figure edit.
+- New course diagrams: `redox-leo.drawn.svg`, `sodium-chlorine-transfer.drawn.svg`, `isomerase-industry.drawn.svg`, `gap-energy-profile.drawn.svg`, and `thioester-coupling.drawn.svg` are original course drawings. They explain the redox mnemonic, ionic transfer, industry process, free-energy profile, and coupling, respectively; no third-party artwork is embedded. No license is claimed for a source concept alone.
+- Molecule figures on slides 36 and 95-97: first-party vector renderings, not published figure art. Quiz intermediates were rendered from exact SMILES chemistry inputs in Ferrum and saved as CDML; stereobonds were added from SMILES stereochemistry. The structures preserve near-neutral carboxylates/phosphate oxyanions, the 1,3-bisphosphoglycerate acyl phosphate, and matching alpha anomers. Nicotine, NAD+/NADH, and FAD/FADH2 use RDKit renderings; only the redox-active cofactor ring is shown for NAD and FAD, with R indicating the attached ribose/ribityl remainder. No PubChem image pixels were copied. PubChem CIDs are structure references; source-specific terms for cached records were not verified, so these redraws are not described as CC licensed. Exact direct links and each CID are in `assets/lect11c-glycolysis/mol11-notes.md` and `mol11-redox-notes.md`.
+- Figure 7.7 summary and focus views, Figures 7.8-7.9 step panels, respiration-stage view, redox-continuum and NAD redox views, and electron-transport view remain OpenStax-derived raster/vector wrapper media with corresponding slide citations. The nine embedded-image SVG wrappers retain source media and transparent canvas; steps 1-8 and 10 carry OpenStax attribution. Step 9 remains the course drawing. The native hydrolysis-energy table is credited to _Biochemistry: A Short Course_, First Edition (2010), W.H. Freeman and Company.
+
 - Transfer - the 11C case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 

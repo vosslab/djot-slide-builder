@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative untreated HIV disease course</title>
+<desc id="desc">A conceptual, unscaled graph shows relative CD4 T-cell count falling over time, with a steep early decrease, partial recovery, then a gradual decline. Relative HIV in blood rises rapidly, falls, then increases again. Individual courses vary.</desc>
+<rect x="124" y="80" width="970" height="472" fill="#fff" opacity=".88"/>
+<rect x="125" y="80" width="214" height="471" fill="#e8f1f8"/><rect x="339" y="80" width="595" height="471" fill="#f3f5f5"/><rect x="934" y="80" width="160" height="471" fill="#fae9e8"/>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" fill="#263746" text-anchor="middle"><text x="232" y="115">Early infection</text><text x="636" y="115">Chronic infection</text><text x="1014" y="115">AIDS</text></g>
+<g stroke="#52616b" stroke-width="3" fill="none"><path d="M125 551H1094"/><path d="M125 551V80" marker-end="url(#arrow)"/><path d="M1094 551h22"/></g>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#52616b"/></marker></defs>
+<g stroke="#c4ccd1" stroke-width="1.5" stroke-dasharray="5 8"><path d="M339 124V551"/><path d="M934 124V551"/></g>
+<path d="M135 232 C190 240 235 355 285 365 S334 320 370 308 C500 290 615 323 720 355 S875 401 930 420 S1030 478 1080 512" fill="none" stroke="#1769aa" stroke-width="8" stroke-linecap="round"/>
+<path d="M135 495 C185 470 230 225 285 155 S345 240 370 282 C490 322 610 328 720 303 S865 246 930 226 S1025 170 1080 140" fill="none" stroke="#c54440" stroke-width="8" stroke-linecap="round"/>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" fill="#263746"><text transform="translate(48 330) rotate(-90)" text-anchor="middle">Relative level (illustrative)</text><text x="596" y="608" text-anchor="middle">Time after infection (not to scale)</text></g>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="600"><path d="M715 166h52" stroke="#c54440" stroke-width="8"/><text x="780" y="175" fill="#9e322e">HIV in blood</text><path d="M715 210h52" stroke="#1769aa" stroke-width="8"/><text x="780" y="219" fill="#145b91">CD4 T cells</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+ <rect width="1000" height="560" fill="#fff"/><g font-family="Arial,sans-serif" fill="#183c4b">
+  <text x="500" y="48" text-anchor="middle" font-size="34" font-weight="bold"></text>
+  <path d="M120 455V100M120 455H920" fill="none" stroke="#183c4b" stroke-width="5"/>
+  <text x="42" y="270" transform="rotate(-90 42 270)" text-anchor="middle" font-size="26">Free energy</text><text x="520" y="520" text-anchor="middle" font-size="26">Reaction progress</text>
+  <path d="M145 370 C220 370 230 165 315 165 S400 360 490 360 S590 190 675 190 S760 400 900 400" fill="none" stroke="#d77a25" stroke-width="9"/>
+  <path d="M145 370H900" stroke="#7aaab5" stroke-width="3" stroke-dasharray="9 8"/>
+  <text x="160" y="410" font-size="24">Reactants</text><text x="850" y="445" font-size="24">Products</text>
+  <text x="315" y="135" text-anchor="middle" font-size="24">activation</text><text x="675" y="160" text-anchor="middle" font-size="24">activation</text>
+  <path d="M920 370V400M910 370H930M910 400H930" stroke="#23728a" stroke-width="5"/><text x="890" y="388" text-anchor="end" font-size="22">&#916;G &lt; 0</text>
+ </g></svg>

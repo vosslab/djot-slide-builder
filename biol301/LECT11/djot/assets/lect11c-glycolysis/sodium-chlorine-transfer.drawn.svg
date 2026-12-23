@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+ <rect width="1000" height="430" rx="20" fill="#fff"/>
+ <text x="250" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" fill="#183c4b">Before transfer</text>
+ <text x="750" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" fill="#183c4b">After transfer</text>
+ <circle cx="250" cy="220" r="100" fill="#dcebf0" stroke="#23728a" stroke-width="8"/><text x="250" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" fill="#183c4b">Na</text>
+ <circle cx="250" cy="220" r="133" fill="none" stroke="#9bb9c2" stroke-width="3" stroke-dasharray="7 8"/><circle cx="250" cy="87" r="13" fill="#e8a52d"/>
+ <circle cx="750" cy="220" r="100" fill="#dcebf0" stroke="#23728a" stroke-width="8"/><text x="750" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" fill="#183c4b">Cl</text>
+ <circle cx="750" cy="220" r="133" fill="none" stroke="#9bb9c2" stroke-width="3" stroke-dasharray="7 8"/><g fill="#e8a52d"><circle cx="750" cy="87" r="13"/><circle cx="844" cy="126" r="13"/><circle cx="883" cy="220" r="13"/><circle cx="844" cy="314" r="13"/><circle cx="750" cy="353" r="13"/><circle cx="656" cy="314" r="13"/><circle cx="617" cy="220" r="13"/><circle cx="656" cy="126" r="13"/></g>
+ <path d="M393 170Q500 70 607 170" fill="none" stroke="#dc7226" stroke-width="8" marker-end="url(#a)"/><text x="500" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" fill="#8d4b18">e&#8315; transfer</text>
+ <text x="250" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="33" fill="#183c4b">Na &#8594; Na&#8314; + e&#8315;</text><text x="750" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="33" fill="#183c4b">Cl + e&#8315; &#8594; Cl&#8315;</text>
+ <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#dc7226"/></marker></defs>
+</svg>

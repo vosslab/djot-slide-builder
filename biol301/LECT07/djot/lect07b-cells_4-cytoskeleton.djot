@@ -24,7 +24,7 @@ color-theme: genetics
 
 @citation
 
-OpenStax, _Biology 2e_, section 4.5.
+OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -33,7 +33,11 @@ OpenStax, _Biology 2e_, section 4.5.
 === layout: one-panel
 @body
 
-![Confocal cell image with dense red-orange and green filament networks surrounding a blue central nucleus](assets/lect07b-cells_4-cytoskeleton/image_001.jpg)
+![HeLa epithelial cells with green actin, red vimentin intermediate filaments, and blue DNA](assets/lect07b-cells_4-cytoskeleton/ccmic-actin-vimentin-hela.jpg)
+
+@citation
+
+Gerry Shaw, courtesy of EnCor Biotechnology Inc. via Wikimedia Commons; CC BY-SA 3.0.
 
 === layout: one-panel
 
@@ -47,25 +51,33 @@ OpenStax, _Biology 2e_, section 4.5.
 
 @image
 
-![Fluorescence micrograph of a spread cell with red and blue fibers, two bright green oval regions, and three white callout blanks](assets/lect07b-cells_4-cytoskeleton/image_002.jpg)
+![Bovine endothelial cells with blue nuclei, green microtubules, and red actin](assets/lect07b-cells_4-cytoskeleton/ccmic-callout-bovine-endothelial.jpg)
+
+@citation
+
+ImageJ example image via Wikimedia Commons; U.S. federal public domain.
 
 @caption
 
-Which blank marks the nucleus? Which two trace different filament networks? Write one label for each blank before checking the key.
+Point to a blue nucleus and trace the red and green filament networks. Which network do you predict is actin, and which is microtubules? Commit before checking the key.
 
 === layout: two-panels
 
-# Check the Callouts
+# Check the Filament Key
 
 @left
 
-![Fluorescence micrograph of a spread cell with red and blue fibers, two bright green oval regions, and three white callout blanks](assets/lect07b-cells_4-cytoskeleton/image_002.jpg)
+![Bovine endothelial cells with blue nuclei, green microtubules, and red actin](assets/lect07b-cells_4-cytoskeleton/ccmic-callout-bovine-endothelial.jpg)
+
+@citation
+
+ImageJ example image via Wikimedia Commons; U.S. federal public domain.
 
 @right
 
-- Upper-left blank: microtubules (red).
-- Lower-left blank: nucleus (green).
-- Lower-right blank: microfilaments (blue).
+- Green fibers: microtubules.
+- Blue structures: nuclei.
+- Red fibers: microfilaments (actin).
 
 === layout: one-panel
 
@@ -83,7 +95,7 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 === layout: one-panel
 @body
 
-![Diagram compares an actin monomer, paired alpha and beta tubulin subunits, and assembled filament structures](assets/lect07b-cells_4-cytoskeleton/image_003.png)
+![Course schematic compares the structures and approximate diameters of actin filaments, intermediate filaments, and microtubules](assets/lect07b-cells_4-cytoskeleton/cytoskeleton.drawn.svg)
 
 === layout: one-panel
 
@@ -102,7 +114,14 @@ Which blank marks the nucleus? Which two trace different filament networks? Writ
 === layout: one-panel
 @body
 
-![Microtubule properties table beside a fluorescent cell image and diagrams of a hollow tube and tubulin lattice](assets/lect07b-cells_4-cytoskeleton/image_004.jpg)
+{table-style=comparison}
+| Microtubule feature | Description |
+| --- | --- |
+| Wall | Hollow tube with 13 protofilaments; about 15 nm lumen |
+| Typical diameter | About 25 nm |
+| Subunits | Alpha- and beta-tubulin dimers |
+| Cell roles | Cell shape and movement; organelle transport; chromosome movement during division |
+| Growth | Tubulin subunits can be added or removed |
 
 === layout: one-panel
 
@@ -146,7 +165,9 @@ Treat this as a structural puzzle, not a claim that every in-vitro microtubule h
 
 @body
 
-![Diagram shows a gamma-tubulin ring complex at one end of a microtubule, with tubulin subunits extending outward](assets/lect07b-cells_4-cytoskeleton/image_005.jpg)
+![Course schematic shows a gamma-tubulin ring complex nucleating a microtubule](assets/lect07b-cells_4-cytoskeleton/microtubule_nucleation.drawn.svg)
+
+A typical microtubule wall has 13 protofilaments; gamma-tubulin ring complexes help nucleate the minus-end base.
 
 === layout: section
 
@@ -156,7 +177,11 @@ Treat this as a structural puzzle, not a claim that every in-vitro microtubule h
 
 @image
 
-![Green fluorescent fibers form an extensive crisscrossing network across the outline of a single cell](assets/lect07b-cells_4-cytoskeleton/image_006.jpg)
+![Bovine endothelial cells show red actin filaments and green microtubules around blue nuclei](assets/lect07b-cells_4-cytoskeleton/ccmic-callout-bovine-endothelial.jpg)
+
+@citation
+
+ImageJ example image via Wikimedia Commons; U.S. federal public domain.
 
 @caption
 
@@ -165,7 +190,14 @@ Epithelial cell
 === layout: one-panel
 @body
 
-![Microfilament properties table beside a red cell image and diagrams of twisted actin strands and a bead chain](assets/lect07b-cells_4-cytoskeleton/image_007.jpg)
+{table-style=comparison}
+| Actin feature | Description |
+| --- | --- |
+| Filament | Two intertwined strands of actin subunits |
+| Typical diameter | About 7 nm |
+| Cortex | Helps the cell resist tension and maintain shape |
+| Specialized roles | Cell-shape change; muscle contraction; cytoplasmic streaming; cell motility; cell division |
+| Interactions | Supports microvilli; interacts with myosin in muscle and transport |
 
 === layout: one-panel
 
@@ -190,19 +222,19 @@ Epithelial cell
 
 @body
 
-![Molecular model shows one blue actin subunit above a long filament of alternating blue and purple subunits](assets/lect07b-cells_4-cytoskeleton/image_008.png)
+![Course schematic shows the two-strand actin filament and its plus and minus ends](assets/lect07b-cells_4-cytoskeleton/actin_polarity.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Sequential drawings show actin filaments branching from an existing filament at about 70 degrees, alongside electron micrographs](assets/lect07b-cells_4-cytoskeleton/image_009.jpg)
+![Course schematic shows an Arp2/3-associated actin branch emerging at about 70 degrees](assets/lect07b-cells_4-cytoskeleton/branching.drawn.svg)
 
 === layout: one-panel
 @body
 
-![Sarcomere diagram shows thick and thin filaments between Z discs and arrows indicating inward movement during contraction](assets/lect07b-cells_4-cytoskeleton/image_010.jpg)
+![Course schematic shows thin actin and thick myosin sliding between Z discs during sarcomere shortening](assets/lect07b-cells_4-cytoskeleton/sarcomere_sliding.drawn.svg)
 
 === layout: one-panel
 
@@ -218,14 +250,14 @@ Epithelial cell
 
 @body
 
-![Four-step diagram traces calcium exposure of actin sites, myosin crossbridge formation, power stroke, and ATP-driven reset](assets/lect07b-cells_4-cytoskeleton/image_011.jpg)
+![Course schematic traces calcium-regulated myosin binding, the power stroke, and ATP-driven reset](assets/lect07b-cells_4-cytoskeleton/crossbridge_cycle.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Diagram shows myosin moving a vesicle along a microfilament and kinesin moving one along a microtubule](assets/lect07b-cells_4-cytoskeleton/image_012.jpg)
+![Course schematic compares myosin and kinesin carrying vesicles along polarized cytoskeletal tracks](assets/lect07b-cells_4-cytoskeleton/motor_tracks.drawn.svg)
 
 === layout: one-panel
 
@@ -233,7 +265,11 @@ Epithelial cell
 
 @body
 
-![Electron micrograph shows dense fingerlike microvilli projecting from a cell surface beneath a fuzzy glycocalyx](assets/lect07b-cells_4-cytoskeleton/image_013.png)
+![TEM shows a densely packed brush border of human jejunum microvilli](assets/lect07b-cells_4-cytoskeleton/ccmic-microvilli-jejunum-tem.jpg)
+
+@citation
+
+Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, via Wikimedia Commons; public domain.
 
 === layout: two-panels
 
@@ -241,7 +277,11 @@ Epithelial cell
 
 @left
 
-![Electron micrograph shows dense fingerlike microvilli projecting from a cell surface beneath a fuzzy glycocalyx](assets/lect07b-cells_4-cytoskeleton/image_013.png)
+![TEM shows a densely packed brush border of human jejunum microvilli](assets/lect07b-cells_4-cytoskeleton/ccmic-microvilli-jejunum-tem.jpg)
+
+@citation
+
+Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, via Wikimedia Commons; public domain.
 
 @right
 
@@ -253,16 +293,24 @@ Expected response: each projection adds membrane along its sides, so many projec
 
 === layout: one-panel
 
+# Actin Bundles Support Microvilli
+
 @body
 
-![Side-by-side micrograph and labeled diagram show microvilli with bundled actin filaments anchored at the base](assets/lect07b-cells_4-cytoskeleton/image_014.png)
+![Course schematic shows actin-supported microvilli adding membrane area along a cell surface](assets/lect07b-cells_4-cytoskeleton/microvilli.drawn.svg)
 
 === layout: one-panel
 
 
 @body
 
-![Intermediate filament properties table beside a fluorescent cell image and diagrams of a coiled fiber cable](assets/lect07b-cells_4-cytoskeleton/image_015.jpg)
+{table-style=comparison}
+| Intermediate filament feature | Description |
+| --- | --- |
+| Diameter | About 8-12 nm |
+| Subunits | Keratins, vimentin, lamins, and other fibrous proteins |
+| Assembly | Coiled subunits form thicker, rope-like fibers |
+| Cell roles | Durable shape support; anchors the nucleus and some organelles; lamins form the nuclear lamina |
 
 === layout: section
 
@@ -271,7 +319,7 @@ Expected response: each projection adds membrane along its sides, so many projec
 === layout: one-panel
 @body
 
-![Diagram traces eight tetramers twisted into a ropelike intermediate filament and shows its 10 nm width](assets/lect07b-cells_4-cytoskeleton/image_016.jpg)
+![Course schematic shows alpha-helical intermediate-filament subunits assembling into a rope-like fiber](assets/lect07b-cells_4-cytoskeleton/if_assembly.drawn.svg)
 
 === layout: one-panel
 
@@ -286,14 +334,18 @@ Expected response: each projection adds membrane along its sides, so many projec
 
 @body
 
-![Electron micrograph shows a loose mesh of thin fibers crossing at varied angles](assets/lect07b-cells_4-cytoskeleton/image_017.jpg)
+![Fluorescence image shows a vimentin intermediate-filament network in a COS-7 cell; colors encode depth](assets/lect07b-cells_4-cytoskeleton/ccmic-if-vimentin-hhmi.jpg)
+
+@citation
+
+Andy Moore, HHMI Janelia, Vimentin Dreamcatcher; CC BY-NC 4.0.
 
 === layout: one-panel
 
 
 @body
 
-![Diagram shows alpha-helical monomers pairing into coiled-coil dimers, then staggered tetramers and packed fibers](assets/lect07b-cells_4-cytoskeleton/image_018.jpg)
+![Course schematic shows parallel intermediate-filament dimers assembling into staggered tetramers and packed fibers](assets/lect07b-cells_4-cytoskeleton/if_tetramer.drawn.svg)
 
 === layout: one-panel
 
@@ -349,11 +401,16 @@ Spherocytosis is associated with a defective cytoskeletal protein in red blood c
 
 @left
 
-![Comparison table pairs actin double helices, coiled intermediate fibers, and hollow microtubules with their subunits](assets/lect07b-cells_4-cytoskeleton/image_019.png)
+{table-style=standard}
+| Fiber | Build and role |
+| --- | --- |
+| Actin | Two strands; 7 nm; resists tension |
+| IF | Rope; 8-12 nm; durable support; anchors organelles |
+| Microtubule | 25 nm tube; resists compression; guides cargo and chromosomes |
 
 @right
 
-![White toy skeleton figure stands upright with black eyes and a skull-like face](assets/lect07b-cells_4-cytoskeleton/image_020.png)
+![Course schematic shows fibers supporting cell shape and positioning organelles](assets/lect07b-cells_4-cytoskeleton/cytoskeletal_support.drawn.svg)
 
 === layout: bookend
 

@@ -56,7 +56,11 @@ The human body contains 10-100 trillion cells. Cells are highly organized and dy
 
 @body
 
-![Diagram traces organization from atoms and a DNA molecule through cells and tissues to organs, organ systems, and a human.](assets/lect06b-cells_1-intro/image_001.jpg)
+![Diagram traces organization from atoms and a DNA molecule through cells and tissues to organs, organ systems, and a human.](assets/lect06b-cells_1-intro/organization-from-molecules-to-organism.drawn.svg)
+
+@citation
+
+OpenStax, _Biology 2e_, chapter 4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -72,7 +76,13 @@ All cells arise from pre-existing cells through cell division.
 
 @body
 
-![Side-by-side diagrams show mitosis producing two daughter cells and meiosis producing four.](assets/lect06b-cells_1-intro/image_002.jpg)
+![Side-by-side diagrams show mitosis producing two daughter cells and meiosis producing four.](assets/lect06b-cells_1-intro/mitosis-and-meiosis-outcomes.drawn.svg)
+
+One DNA replication; one division in mitosis, two in meiosis.
+
+@citation
+
+OpenStax, _Biology 2e_, chapters 10-11 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -88,11 +98,19 @@ Cells contain hereditary material (DNA), which is passed to daughter cells durin
 
 @left
 
-![Two molecular models show DNA as a compact folded form and an extended double helix.](assets/lect06b-cells_1-intro/image_003.jpg)
+![Two molecular models show DNA as a compact folded form and an extended double helix.](assets/lect06b-cells_1-intro/dna-can-be-folded-or-extended-as-a-double-helix.drawn.svg)
 
 @right
 
-![Paired chromosome banding patterns are numbered 1 through 22, with sex chromosomes shown below.](assets/lect06b-cells_1-intro/image_004.jpg)
+![Schematic paired chromosomes are numbered 1 through 22, with an illustrative sex-chromosome pair below.](assets/lect06b-cells_1-intro/schematic-human-chromosome-pairs.drawn.svg)
+
+@citation
+
+OpenStax, _Biology 2e_, chapter 13 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Banding is illustrative; this is not a patient karyotype.
 
 === layout: one-panel
 
@@ -104,11 +122,23 @@ The chemical composition of all cells is quite similar.
 
 === layout: one-panel
 
-# Shared Chemical Composition
+# Bacterial Cell Composition
 
 @body
 
-![A bacterial cell composition chart separates water from chemicals and breaks chemicals into ions, small molecules, and macromolecules.](assets/lect06b-cells_1-intro/image_005.jpg)
+All percentages refer to total cell mass.
+
+![Bacterial cell mass: 70% water and 30% dry mass. The dry-mass components of total cell mass are ions and small molecules 4%, phospholipids 2%, DNA 1%, RNA 6%, proteins 15%, and polysaccharides 2%.](assets/lect06b-cells_1-intro/bacterial-cell-composition-and-source-value-check.drawn.svg)
+
+A 2.0 mg sample of bacteria is 70% water. What is its dry mass?
+
+@citation
+
+Numerical values: _Essential Cell Biology_, 2nd ed., Figure 2-26, Garland Science (2004).
+
+@speaker-notes
+
+The dry mass is 0.60 mg: 30% of 2.0 mg. The six listed non-water components total 30% of whole-cell mass, not 30% of dry mass; water is also a chemical.
 
 === layout: two-panels
 
@@ -120,7 +150,15 @@ The chemical composition of all cells is quite similar.
 
 @right
 
-![Illustration shows a mitochondrion with labeled molecular pathways and metabolic signals.](assets/lect06b-cells_1-intro/image_006.jpg)
+![HIF-1 activates PDK, which inhibits PDH and limits pyruvate oxidation in mitochondria.](assets/lect06b-cells_1-intro/mitochondrial-metabolism-overview.drawn.svg)
+
+@citation
+
+OpenStax, _Biology 2e_, §4.3 (CC BY-NC-SA 4.0); HIF-1/PDK/PDH mechanism: [Kim et al. (2006)](https://doi.org/10.1016/j.cmet.2006.02.002).
+
+@speaker-notes
+
+HIF-1 activates PDK; PDK inhibits PDH and limits mitochondrial pyruvate oxidation.
 
 === layout: one-panel
 
@@ -175,7 +213,9 @@ Source for sperm measurements: ICRP Publication 89, paragraph 358. https://psec.
 
 @left
 
-![Small and large cells are compared by size, with the smaller cell labeled as having more surface area per volume.](assets/lect06b-cells_1-intro/image_007.png)
+![Two similar cells illustrate higher surface-area-to-volume ratio in the smaller cell.](assets/lect06b-cells_1-intro/cell-size-and-surface-area-to-volume-ratio.drawn.svg)
+
+For similar shapes, surface area per volume decreases as size increases.
 
 @right
 
@@ -239,7 +279,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![One large cube is compared with 27 small cubes; equal volume is shown with greater combined surface area for small cubes.](assets/lect06b-cells_1-intro/image_009.png)
+![One 30 micrometer cube and 27 10 micrometer cubes have equal volume; the smaller cubes have three times the total surface area.](assets/lect06b-cells_1-intro/equal-volume-cells-and-total-surface-area.drawn.svg)
 
 @right
 
@@ -255,11 +295,15 @@ If each length scales by n, surface area scales by n^2^ and volume by n^3^.
 
 @image
 
-![A one-unit cube, one five-unit cube, and 125 separate unit cubes in a five by five by five formation, drawn at the same unit scale.](assets/lect06b-cells_1-intro/cube-comparison.drawn.svg)
+![A one-unit cube, one five-unit cube, and 125 unit cubes arranged five by five by five are drawn at the same scale.](assets/lect06b-cells_1-intro/cube-surface-area-and-volume-comparison.drawn.svg)
 
 @caption
 
 In C, fluid reaches all six faces of each small cube. In 20 seconds, find the equal-volume pair. Which exposes more area to fluid, and why?
+
+@speaker-notes
+
+Answer: B and C each have a volume of 125 units^3^. C exposes more total surface area: 750 vs. 150 units^2^ for B.
 
 === layout: one-panel
 
@@ -294,7 +338,7 @@ Which change would *decrease* surface area relative to volume? Choose and record
 
 @right
 
-![Modeling clay question](assets/lect06b-cells_1-intro/image_011.png)
+![Four clay shapes: pinched folds, a flattened disk, a sphere, and a long form.](assets/lect06b-cells_1-intro/modeling-clay-shapes-for-surface-area-comparison.drawn.svg)
 
 @speaker-notes
 

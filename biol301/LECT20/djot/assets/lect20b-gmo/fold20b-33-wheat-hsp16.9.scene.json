@@ -1,0 +1,13 @@
+{
+  "width": 1200,
+  "height": 900,
+  "background": null,
+  "shadows": {"brightness_floor": 0.48},
+  "outlines": {"kernel": 3},
+  "atom_rules": [
+    {"selector": {"chain": {"id": "A"}}, "color": [0.92, 0.58, 0.31]},
+    {"selector": {"chain": {"id": "C"}}, "color": [0.92, 0.58, 0.31]},
+    {"selector": {"chain": {"id": "B"}}, "color": [0.28, 0.55, 0.78]},
+    {"selector": {"chain": {"id": "D"}}, "color": [0.28, 0.55, 0.78]}
+  ]
+}

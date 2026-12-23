@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="324" viewBox="48 7 870 324">
+<title>tRNA folding</title><desc>Schematic progression from one RNA strand through paired stem-loop regions to a flattened cloverleaf model.</desc><style>
+text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18324b}
+.title{font-size:27px;font-weight:700}.label{font-size:20px}.small{font-size:16px}
+.bold{font-weight:700}.rna{fill:#e7f3f4;stroke:#087f73;stroke-width:5}
+.blue{fill:#dce8f6;stroke:#285d9b;stroke-width:3}.gold{fill:#fff0c2;stroke:#a86d11;stroke-width:3}
+.line{fill:none;stroke:#18324b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.arrow{fill:none;stroke:#d34c3e;stroke-width:5;marker-end:url(#arrow)}
+.bond{stroke:#55a8a1;stroke-width:3}.box{fill:#f6f8fa;stroke:#9aabba;stroke-width:2}
+</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d34c3e"/></marker></defs><g><text x="160" y="95" class="bold" text-anchor="middle">single strand</text><path d="M60 150 C90 105 120 195 150 150 S210 105 240 150 S300 195 330 150" class="line"/><text x="490" y="95" class="bold" text-anchor="middle">paired stems and loops</text><path d="M410 150V120Q410 95 435 95H455Q480 95 480 120V180Q480 205 505 205H525Q550 205 550 180V120Q550 95 575 95H595Q620 95 620 120V150" class="line"/><path d="M435 120H455M575 120H595" class="bond"/><path d="M350 150H385" class="arrow"/><path d="M640 150H675" class="arrow"/><text x="830" y="95" class="bold" text-anchor="middle">cloverleaf model</text><path d="M830 210V140M830 210Q775 190 760 215Q740 250 790 260Q810 265 830 240Q850 265 870 260Q920 250 900 215Q885 190 830 210M830 140Q795 120 810 100Q830 80 850 100Q865 120 830 140M830 140V210M830 240V285" class="line"/><path d="M818 145H842M818 158H842M818 171H842M818 184H842" class="bond"/></g></svg>

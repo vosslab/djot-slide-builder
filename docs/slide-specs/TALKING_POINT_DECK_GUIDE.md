@@ -85,7 +85,7 @@ read what each map measures before comparing the patterns. See
   differences. Prefer purposeful photos and figures over decoration. Apply
   [COLOR_GUIDE.md](COLOR_GUIDE.md) and [VOICE_GUIDE.md](VOICE_GUIDE.md) together.
 - Keep the master small with cohesive Djot includes. Keep slide text, tables, and captions editable
-  in ODP and selectable in PDF. Keep an instructor topic guide with final PDF page ranges and links
+  in Djot and editable in ODP. Keep an instructor topic guide with final PDF page ranges and links
   to original evidence. Mark optional case extensions clearly and keep them with their parent topic.
 
 ## Check the finished deck

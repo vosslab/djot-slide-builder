@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
+  <rect width="900" height="680" rx="28" fill="#f8fafc"/>
+  <path d="M280 110 C415 150 485 200 620 245 S755 335 620 380 S485 470 280 525" fill="none" stroke="#0b7285" stroke-width="13" stroke-linecap="round"/>
+  <path d="M620 110 C485 150 415 200 280 245 S145 335 280 380 S415 470 620 525" fill="none" stroke="#c14953" stroke-width="13" stroke-linecap="round"/>
+  <g stroke="#8195a5" stroke-width="5">
+    <path d="M325 128 L575 128 M385 164 L515 164 M455 203 L445 203 M555 228 L345 228 M620 276 L280 276 M642 328 L258 328 M555 380 L345 380 M455 418 L445 418 M385 456 L515 456 M325 492 L575 492"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#243646">
+    <text x="450" y="590" font-size="24" font-weight="700">a model must satisfy several constraints</text>
+    <text x="450" y="628" font-size="17" fill="#607282">composition · chemical fit · X-ray dimensions</text>
+  </g>
+  <text x="450" y="70" fill="#607282" font-family="Arial, sans-serif" text-anchor="middle" font-size="17">Original double-helix schematic</text>
+</svg>

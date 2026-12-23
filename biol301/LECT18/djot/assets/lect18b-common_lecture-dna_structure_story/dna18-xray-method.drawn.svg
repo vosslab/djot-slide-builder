@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="40 90 1120 410">
+  <rect width="1200" height="680" rx="28" fill="#f7f9fc" />
+  <g fill="#fff" stroke="#c4d0da" stroke-width="3">
+    <rect x="70" y="145" width="270" height="360" rx="18" /><rect x="465" y="145" width="270" height="360" rx="18" /><rect x="860" y="145" width="270" height="360" rx="18" />
+  </g>
+  <g fill="#0b7285" font-family="Arial, sans-serif" text-anchor="middle" font-size="25" font-weight="700">
+    <text x="205" y="205">ordered fiber</text><text x="600" y="205">X-ray beam</text><text x="995" y="205">diffraction record</text>
+  </g>
+  <path d="M130 285 C175 230 235 230 280 285 S340 340 315 395 S215 450 160 395 S120 340 130 285" fill="none" stroke="#0b7285" stroke-width="8" />
+  <path d="M130 285 C175 340 235 340 280 285 S340 230 315 175" fill="none" stroke="#c14953" stroke-width="8" />
+  <path d="M375 322 H445 M428 304 L446 322 L428 340 M770 322 H840 M823 304 L841 322 L823 340" stroke="#6f8495" stroke-width="4" fill="none" stroke-linejoin="round" />
+  <path d="M515 323 H690" stroke="#e0a42e" stroke-width="8" stroke-dasharray="18 12" />
+  <circle cx="600" cy="323" r="72" fill="#eaf2f7" stroke="#8ca2b2" stroke-width="3" />
+  <circle cx="600" cy="323" r="8" fill="#344657" />
+  <g stroke="#d45d4c" stroke-width="5"><path d="M548 271 L652 375 M652 271 L548 375" /></g>
+  <g fill="#344657" font-family="Arial, sans-serif" text-anchor="middle" font-size="20">
+    <text x="205" y="455">molecules aligned</text><text x="600" y="455">scattered rays</text><text x="995" y="455">pattern constrains shape</text>
+  </g>
+  </svg>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<title>Relative free energy of electrons during linear flow</title>
+<desc>Light raises electron free energy at photosystem II and photosystem I. Electron transfer between and after the photosystems releases energy. No measured scale is shown.</desc>
+<rect width="1200" height="640" fill="#ffffff" />
+<path d="M105 545V105M105 545H1140" fill="none" stroke="#17324a" stroke-width="4" />
+<path d="M105 110l-10 18h20z" fill="#17324a" />
+<text x="48" y="335" transform="rotate(-90 48 335)" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17324a">relative electron free energy</text>
+<text x="600" y="602" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#17324a">electron route</text>
+<path d="M150 478H255L300 180H370L430 400H565L620 205H690L755 385H850L930 460H1080" fill="none" stroke="#b74432" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<g fill="#e5f1f7" stroke="#245f86" stroke-width="4"><rect x="130" y="455" width="110" height="52" rx="12" /><rect x="280" y="145" width="112" height="64" rx="12" /><rect x="420" y="372" width="140" height="56" rx="12" /><rect x="600" y="170" width="120" height="64" rx="12" /><rect x="905" y="435" width="155" height="56" rx="12" /></g>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#17324a" text-anchor="middle"><text x="185" y="488">H2O</text><text x="336" y="184">PS II</text><text x="490" y="407">carriers</text><text x="660" y="209">PS I</text><text x="982" y="470">NADPH</text></g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#bd7900"><text x="300" y="110">light raises energy</text><text x="606" y="130">light raises energy</text></g>
+<path d="M335 125V145M660 145V170" stroke="#bd7900" stroke-width="6" />
+<g font-family="Arial,sans-serif" font-size="18" fill="#17324a"><text x="451" y="345">energy released</text><text x="772" y="330">energy released</text><text x="330" y="530">water supplies electrons</text><text x="940" y="525">electrons reduce NADP+</text></g>
+</svg>
