@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Name shared lipid properties and major types.
-- Connect fatty acid structure to packing and fat consistency.
-- Explain phospholipid bilayers and identify a steroid's main parts.
+- Explain how fatty acid shape affects packing and firmness.
+- Explain how a phospholipid bilayer forms. Identify the main parts of a steroid.
 
 @citation
 
@@ -32,7 +32,7 @@ OpenStax, _Biology 2e_, section 3.3.
 
 @speaker-notes
 
-11:00 Thursday return after What Lines Up? in 04C. Keep a cellulose fiber from the morning on the board. Straight cellulose chains line up and contact one another. Now test whether a change in shape ALSO matters for packing fatty acid tails. The forces differ: hydrogen bonds help stabilize cellulose fibers; close contact lets hydrocarbon tails make more van der Waals contacts.
+Start here at 11:00 Thursday, after What Lines Up? in 04C. Leave the cellulose fiber on the board. Straight cellulose chains line up close enough to form hydrogen bonds. Does shape ALSO affect how fatty acid tails pack? Close packing gives the hydrocarbon tails more van der Waals contacts.
 
 === layout: one-panel
 
@@ -43,11 +43,11 @@ OpenStax, _Biology 2e_, section 3.3.
 
 - *Saturated fatty acids* have zero C=C double bonds.
 - *Unsaturated fatty acids* have at least one C=C double bond.
-- At a cis bond, the chain segments leave on the same side. At a trans bond, they leave on opposite sides.
+- At a cis double bond, both chain segments extend on the same side. At a trans double bond, they extend on opposite sides.
 
 @speaker-notes
 
-Have students distinguish the defining chemical feature (carbon-carbon double bonds) from the visible bend. A cis double bond causes a bend; a trans double bond does not create the same kink.
+Ask what makes a tail unsaturated. Count C=C bonds first. Then look at the shape. A cis double bond puts a kink in the chain. A trans tail stays straighter.
 
 === layout: one-panel
 
@@ -57,9 +57,9 @@ Have students distinguish the defining chemical feature (carbon-carbon double bo
 
 ![Three 18-carbon fatty acids. At the top is straight saturated stearic acid. In the middle is a bent cis-unsaturated chain. At the bottom is a straighter trans-unsaturated chain.](assets/lect04d-lipid/openstax-3-16.jpg)
 
-Use the same chain length and temperature. Group the tails by packing: easier or harder. Mark the shape that made you decide.
+Keep chain length and temperature the same. Which tails pack more easily? Which pack less easily? Mark the feature that helped you decide.
 
-Write or type (45 s). Compare with a partner or check your claim solo (45 s).
+Write or type your groups (45 s). Compare with a partner or check your groups on your own (45 s).
 
 @citation
 
@@ -67,7 +67,7 @@ OpenStax, Biology 2e, Figure 3.16 (CC BY-NC-SA 4.0). Access for free at openstax
 
 @speaker-notes
 
-Read the shape descriptions aloud or refer students to them. Ask for a group and one feature to support it. Students may put cis and trans together because both contain C=C. Ask them to compare the shapes they can see. Pause here in the recording. Give about 20 seconds after the next slide for a written revision.
+Read the shape descriptions aloud or point students to them. Ask which tails they grouped and what they saw in the shapes. If someone groups cis and trans because both have C=C, ask which chain bends more. Pause here in the recording. Give students about 20 seconds after the next slide to write a revision.
 
 === layout: one-panel
 
@@ -77,11 +77,11 @@ Read the shape descriptions aloud or refer students to them. Ask for a group and
 
 - The cis C=C bends the chain. Neighboring chains have less close contact.
 - Saturated and trans-unsaturated tails are straighter. Both can pack more closely than the cis tail shown.
-- Closer packing tends to favor firmness at the same temperature. A mixture's melting range depends on its composition.
+- At the same temperature, closer packing tends to make a fat firmer. What is in the mixture affects its melting range.
 
 @speaker-notes
 
-Return to one student who grouped the tails by bond count. Saturated means zero C=C; both cis and trans tails are unsaturated. Each double bond constrains rotation, but a cis and a trans bond produce different shapes. These are structural predictions. We have no melting measurements here, and we do not need to rank saturated versus trans exactly.
+Return to a student who grouped the tails by bond count. Saturated means zero C=C bonds. Both cis and trans tails are unsaturated. A double bond restricts rotation, and cis and trans bonds hold the chains in different shapes. Use those shapes to predict relative packing. Leave the exact ranking of saturated and trans tails open. There are no melting measurements here.
 
 === layout: two-plus-one-panels
 
@@ -89,7 +89,7 @@ Return to one student who grouped the tails by bond count. Saturated means zero 
 
 @top-left
 
-![Original course icon of a block of butter as a solid fat](assets/lect04d-lipid/butter-course-icon.drawn.svg)
+![Block of butter, a solid fat.](assets/lect04d-lipid/butter-course-icon.drawn.svg)
 
 @bottom-left
 
@@ -98,7 +98,7 @@ Return to one student who grouped the tails by bond count. Saturated means zero 
 
 @right
 
-![Original course icon of vegetable oil as a liquid fat](assets/lect04d-lipid/oil-course-icon.drawn.svg)
+![Vegetable oil, a liquid fat.](assets/lect04d-lipid/oil-course-icon.drawn.svg)
 
 @citation
 
@@ -130,7 +130,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @top
 
-- *Fats* are built from two kinds of smaller molecules: glycerol and fatty acids.
+- *Fats* are made from glycerol and fatty acids.
 - Glycerol is a three-carbon alcohol with a hydroxyl group on each carbon.
 - A *fatty acid* has a carboxyl group attached to a long carbon skeleton.
 
@@ -147,7 +147,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @top
 
-- Three fatty acids link to one glycerol through three ester bonds. This is a *triacylglycerol*, or triglyceride.
+- Three ester bonds join three fatty acids to one glycerol. The product is a *triacylglycerol*, or triglyceride.
 - Follow the three links. In this model, each bond formed releases one water molecule.
 
 @bottom
@@ -166,7 +166,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @caption
 
-*Trace the Same Head and Tails.* Trace the polar head and two hydrophobic tails across all three views. In phosphatidylcholine, *R* is choline. A *cis* double bond bends the unsaturated tail.
+Find the polar head and both hydrophobic tails in each view. In phosphatidylcholine, *R* is choline. A *cis* double bond bends one tail.
 
 @citation
 
@@ -174,7 +174,7 @@ OpenStax, Biology 2e, Figure 3.19 (CC BY-NC-SA 4.0). Access for free at openstax
 
 @speaker-notes
 
-Point out the same two-tail shape in all three views. The generalized diagram uses R for the group attached to phosphate; for the class phosphatidylcholine example, identify choline there. Trace phosphate, glycerol, both fatty-acid tails, and the bend at the cis double bond.
+Start with the formula. R stands for the group attached to phosphate. In phosphatidylcholine, that group is choline. Then find phosphate, glycerol, and both tails in the three views. Point to the bend at the cis double bond.
 
 === layout: two-panels
 
@@ -196,9 +196,9 @@ Point out the same two-tail shape in all three views. The generalized diagram us
 
 @body
 
-![Course-original phospholipid bilayer with heads facing water and tails facing inward](assets/lect04d-lipid/bilayer-clear.drawn.svg)
+![Phospholipid bilayer with heads facing water and tails pointing inward.](assets/lect04d-lipid/bilayer-clear.drawn.svg)
 
-Check your sketch. Put labels for water on both sides and trace a path across the hydrophobic middle.
+Check your sketch. Label the water on both sides. Trace a path across the hydrophobic middle.
 
 === layout: one-panel
 
@@ -206,7 +206,7 @@ Check your sketch. Put labels for water on both sides and trace a path across th
 
 @body
 
-![Animated course diagram shows bilayer heads facing water and tails flexing toward the interior](assets/lect04d-lipid/bilayer-motion-course.webp)
+![Bilayer animation with heads facing water and tails flexing inside the membrane.](assets/lect04d-lipid/bilayer-motion-course.webp)
 
 === layout: section
 
@@ -238,25 +238,25 @@ Check your sketch. Put labels for water on both sides and trace a path across th
 
 @speaker-notes
 
-Keep the seven structures in place until students write their choices. For class, let them pick one lipid and one sugar and point to a feature (30 s). The full seven-card classification is a study task; give 90 seconds, then compare or check alone before the adjacent key. Ask why A and C depict the same sugar in different views.
+Keep all seven structures on screen while students write. In class, give 30 seconds to pick one lipid and one sugar and point to a feature of each. For the study task, give 90 seconds to sort all seven. Have students compare or check alone before showing the key. Ask how we can tell A and C are two views of the same sugar.
 
 @top
 
-![A, beta-D-glucose in chair projection](assets/lect04d-lipid/quiz-A-glucose.drawn.svg)
+![A. Six-membered ring in a chair shape, with one ring oxygen and several OH groups](assets/lect04d-lipid/quiz-A-glucose.drawn.svg)
 
-![B, cholesterol with four fused rings and a hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
+![B. Four fused rings with an OH group and a branched hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
 
-![C, beta-D-glucose in Haworth projection](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
+![C. Six-membered ring drawn flat, with one ring oxygen and several OH groups](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
 
-![D, D-glucose in Fischer projection](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
+![D. Open chain drawn vertically, with an aldehyde at one end and OH groups along the chain](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
 
 @bottom
 
-![E, triacylglycerol with three fatty-acid chains esterified to glycerol](assets/lect04d-lipid/quiz-E-triacylglycerol.drawn.svg)
+![E. Three long hydrocarbon chains attached to a three-carbon backbone through ester bonds](assets/lect04d-lipid/quiz-E-triacylglycerol.drawn.svg)
 
-![F, long polyunsaturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-F-fatty-acid.drawn.svg)
+![F. Long chain with several double bonds and a carboxyl group at one end](assets/lect04d-lipid/quiz-F-fatty-acid.drawn.svg)
 
-![G, four-carbon saturated fatty acid with a terminal carboxyl group](assets/lect04d-lipid/quiz-G-butyrate.drawn.svg)
+![G. Four-carbon chain with a carboxyl group at one end and no C=C bonds](assets/lect04d-lipid/quiz-G-butyrate.drawn.svg)
 
 @citation
 
@@ -290,7 +290,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @speaker-notes
 
-Sugar A and C show beta-D-glucose in different projections. D is the open-chain form of D-glucose. B has the fused-ring steroid core. E shows three ester-linked tails. F and G have one carboxyl group at the end of a hydrocarbon chain. G is the short-chain fatty acid butyrate in this set. Keep the classifications tied to structure rather than an oxygen-count rule.
+A and C are two views of beta-D-glucose. D shows open-chain D-glucose. Look for the fused rings in B and three ester-linked tails in E. Both F and G have a carboxyl group at the end of a hydrocarbon chain. G is the short-chain fatty acid butyrate. If someone counted oxygens, ask them to use the whole structure to check their answer.
 
 === layout: section
 
@@ -298,7 +298,7 @@ Sugar A and C show beta-D-glucose in different projections. D is the open-chain 
 
 @speaker-notes
 
-In class, jump to Key Takeaways at this point. Use this block for full structures, hydrogenation, dietary fatty acids, and the cold-water fish transfer. Compare the static bilayer views with Dynamic Lipid Bilayer. Practice 6 holds chain length and temperature fixed and asks for a limited prediction about spreads.
+In class, jump to Key Takeaways. Use these slides to review lipid structures, hydrogenation, dietary fatty acids, and the cold-water fish question. Compare the bilayer diagrams with Dynamic Lipid Bilayer. In Practice 6, keep chain length and temperature fixed when predicting how the tails in the spreads pack.
 
 === layout: multiple-choice
 
@@ -340,12 +340,12 @@ What do a triacylglycerol, cholesterol, and a glycerol-based phospholipid have i
 
 @left
 
-![Original course drawings compare butter and a generic vegetable-oil spread](assets/lect04d-lipid/butter-margarine-comparison.drawn.svg)
+![Butter beside a vegetable-oil spread.](assets/lect04d-lipid/butter-margarine-comparison.drawn.svg)
 
 @right
 
 - What is the difference between butter and margarine?
-- Write one possible molecular difference (30 seconds), then compare with a partner (1 minute). Commit before discussion so you can see whether the explanation changes your prediction.
+- Write one possible molecular difference on your own (30 seconds). Compare with a partner (1 minute). Check whether the discussion changes your prediction.
 
 === layout: two-panels
 
@@ -361,7 +361,7 @@ What do a triacylglycerol, cholesterol, and a glycerol-based phospholipid have i
 
 ![A cis fatty acid has both carbon-chain segments on the same side of its double bond and bends; a trans fatty acid has them on opposite sides and stays straighter. Both have a carbon-carbon double bond.](assets/lect04d-lipid/cis-trans-fatty-acids.drawn.svg)
 
-Both forms have a carbon-carbon double bond; the geometry differs.
+Both tails have a carbon-carbon double bond. Look at where the chains extend from the bond.
 
 @citation
 
@@ -393,7 +393,7 @@ WHO, [Trans Fat Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/tra
 @body
 
 - The omega carbon is at the end farthest from the fatty acid's carboxyl group.
-- In an omega-3 fatty acid, the first double bond is between the third and fourth carbons counted from the omega end.
+- Count from the omega end. In an omega-3 fatty acid, the first double bond lies between carbons 3 and 4.
 
 === layout: one-panel
 
@@ -418,7 +418,7 @@ What structural difference could change how these fatty acids pack?
 
 @speaker-notes
 
-Distinguish ALA from the other omega-3 examples. The omega label refers to bond position. It does not assign dietary essentiality to every fatty acid in the family.
+Point out ALA among the omega-3 examples. We need ALA in our diet. The omega-3 label tells us where the first double bond is. Use that label to locate the bond in the other examples too. The label alone cannot tell us which fatty acids we must get from food.
 
 === layout: one-panel
 
@@ -442,7 +442,7 @@ In the cold-water fish membrane model, which change counters tight packing?
 
 @answer
 
-[Answer: A. Cis bends interfere with close packing. This is a membrane prediction; it takes measurements to compare real fish species.]{color=red}
+[Answer: A. Cis bends make it harder for the tails to pack tightly. That's our prediction from the model. To compare real fish species, we would need measurements.]{color=red}
 
 === layout: one-panel
 
@@ -458,7 +458,7 @@ In the cold-water fish membrane model, which change counters tight packing?
 
 @left
 
-- In water, phospholipids can assemble into a bilayer. Two layers put tails inside and heads in contact with water on both sides.
+- In water, phospholipids can assemble into a bilayer. The tails point inward. The heads face water on both sides.
 - This arrangement is found in cell membranes, where phospholipids are the major component.
 
 @right
@@ -473,7 +473,7 @@ In the cold-water fish membrane model, which change counters tight packing?
 
 @caption
 
-*Why Two Layers?* *Bilayer Orientation:* Hydrophilic heads meet water on both faces; hydrophobic fatty-acid tails point inward, away from water.
+*Why Two Layers?* The hydrophilic heads meet water on both sides. The hydrophobic tails point inward, away from water.
 
 @citation
 
@@ -481,7 +481,7 @@ OpenStax, Biology 2e, Figure 3.20 (CC BY-NC-SA 4.0). Access for free at openstax
 
 @speaker-notes
 
-Trace from the aqueous solution on either side toward the center: heads meet water, tails turn inward. Ask students to connect this arrangement to the hydrophilic head and hydrophobic tails from the preceding phospholipid views.
+Start in the water on either side and trace toward the middle. Which part of the phospholipid do we meet first? Ask why the hydrophilic heads face water and the hydrophobic tails point inward.
 
 === layout: one-panel
 
@@ -528,11 +528,11 @@ The steroid nucleus has three six-membered rings and one five-membered ring.
 
 @top-right
 
-![Original course drawing of a generic topical hydrocortisone cream tube](assets/lect04d-lipid/hydrocortisone-course-icon.drawn.svg)
+![Tube of topical hydrocortisone cream.](assets/lect04d-lipid/hydrocortisone-course-icon.drawn.svg)
 
 @bottom-right
 
-![Original course silhouette cues muscle growth from anabolic steroids](assets/lect04d-lipid/anabolic-steroid-course-icon.drawn.svg)
+![Silhouette with developed muscles.](assets/lect04d-lipid/anabolic-steroid-course-icon.drawn.svg)
 
 === layout: reference
 
@@ -549,9 +549,9 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 @body
 
 - Fats store energy. Their three long tails are attached to glycerol.
-- Saturated chains pack closely, while cis double bonds bend chains and disrupt packing.
-- A bilayer keeps hydrophilic heads at the water and tails inside. We will use that cross-section to predict membrane permeability in 09B.
-- Steroids have four fused carbon rings; cholesterol is one example.
+- Saturated chains pack closely. Cis double bonds bend chains and get in the way of close packing.
+- In a bilayer, hydrophilic heads face water and the tails point inward. In 09B, we'll use that cross-section to predict what can cross a membrane.
+- Steroids have four fused carbon rings. Cholesterol is one example.
 
 === layout: theend
 

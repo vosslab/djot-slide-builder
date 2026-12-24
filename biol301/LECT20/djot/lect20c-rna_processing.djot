@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-Start with a *CALCA* pre-mRNA model with exons 1 through 6 in order. A *junction* is where retained exons meet.
+This *CALCA* pre-mRNA model has exons 1 through 6 in order. A *junction* is where retained exons meet.
 
 {table-style=standard}
 | Cells | Reported junctions in a major message |
@@ -35,7 +35,7 @@ Start with a *CALCA* pre-mRNA model with exons 1 through 6 in order. A *junction
 
 @speaker-notes
 
-At 11:00 bring back the question from 20B: can a cell make a different product without changing the DNA? Pause before revealing. Read a junction from both sides aloud, for example "one joins two". Students can draw boxes or enter numbers in a line. In this evidence model both messages are being compared against the same numbered precursor.
+At 11:00, bring back the question from 20B. Can a cell make a different product from the same DNA? Pause before the reveal. Read both numbers in a junction aloud, as in "one joins two". Students can draw boxes or type the numbers in a line. Compare both messages with the same numbered pre-mRNA.
 
 === layout: one-panel
 
@@ -45,12 +45,12 @@ At 11:00 bring back the question from 20B: can a cell make a different product w
 
 - Thyroid C cells: 5&prime; (1-2-3-4) 3&prime;
 - Neurons: 5&prime; (1-2-3-5-6) 3&prime;
-- The 3-5 junction shows that the neuronal message skips exon 4.
+- The 3-5 junction shows that neurons skipped exon 4 during splicing.
 - The thyroid message ends at exon 4. The neuronal message ends at exon 6.
 
 @speaker-notes
 
-Use the 3-5 junction as evidence for skipping rather than treating the absence of an exon at the end as the same event. The two products differ in both splice choice and where the RNA is cut and polyadenylated. A reported RNA junction establishes a feature of a message, not the amount or activity of a protein. Return to the source after students have the processing model.
+Point to the 3-5 junction. It shows that exon 4 was skipped. The end of each transcript tells us where the RNA was cut and given a poly(A) tail. These choices differ between the two messages. The junction tells us what the RNA looks like. Protein amount and activity need separate measurements. Return to the source after students have seen the processing model.
 
 === layout: bookend
 
@@ -73,7 +73,7 @@ OpenStax, _Biology 2e_, section 15.4.
 
 @body
 
-![Bacterial coupling of transcription and translation contrasted with nuclear RNA processing and cytoplasmic translation in a eukaryotic cell.](assets/lect20c-rna_processing/proc20-11-compartments.svg)
+![In the bacterium, translation starts during transcription. In the eukaryotic cell, RNA processing is in the nucleus and translation is in the cytoplasm.](assets/lect20c-rna_processing/proc20-11-compartments.svg)
 
 - Eukaryotic pre-mRNA is processed in the nucleus before export.
 
@@ -93,7 +93,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 - *Top: pre-mRNA before end modifications*
 - *Bottom: mRNA after end modifications*
-- The 5' end (left) has a cap; the 3' end (right) has a poly-A tail.
+- The 5' end (left) has a cap. The 3' end (right) has a poly-A tail.
 - The yellow marks are schematic. The next model shows exon joining.
 
 @citation
@@ -109,17 +109,17 @@ Diagram: Neil R. Voss, CC BY 4.0.
 - The 5&prime; cap helps protect the RNA and helps start translation.
 - The 3&prime; poly(A) tail helps protect the RNA and supports translation.
 - The cap forms early. Splicing and 3&prime; end processing can overlap.
-- The new 3&prime; end is cut first. Adenines are then added to that end.
+- Cleavage creates a new 3&prime; end. Then the cell adds adenine nucleotides to it.
 
 @speaker-notes
 
-Explain that the poly(A) tail is added to RNA; it is not simply a stretch of adenines copied from the gene. Reconnect to 19C: cleavage, addition of the tail, and polymerase release are distinct. Processing factors and the resulting RNA-protein complexes help prepare messages for export and use.
+The cell adds the poly(A) tail after cleavage. The tail's adenines aren't copied from the gene. Recall the three separate events from 19C. The RNA is cut, the tail is added, and the polymerase is released. Processing factors and the RNA-protein complexes they help form prepare the message for export and use.
 
 === layout: big-image
 
 @image
 
-![Eukaryotic pre-mRNA with a 5' cap, UTRs, exons, introns, and poly-A tail is processed by removing introns and joining exons into mature mRNA, which retains the cap, UTRs, and tail.](assets/lect20c-rna_processing/openstax-15-11.png)
+![The capped, tailed pre-mRNA shows UTRs, exons, and introns. Splicing removes the introns and joins the exons. The mature mRNA keeps its cap, UTRs, and tail.](assets/lect20c-rna_processing/openstax-15-11.png)
 
 @caption
 
@@ -160,7 +160,7 @@ Accept either UTR. The coding region is bounded by start and stop. The stop adds
 ![Spliceosome stage 1](assets/lect20c-rna_processing/proc20-36-splice-stage-1.svg)
 
 - *Pre-mRNA, 5' to 3': Exon 1 - Intron - Exon 2.*
-- *snRNA* and protein together form an *snRNP*; other proteins also join the spliceosome.
+- *snRNA* and proteins form an *snRNP*. Other proteins also join the spliceosome.
 
 @citation
 
@@ -168,7 +168,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-Trace the pre-mRNA from left to right to show transcript order. Then identify the RNA and protein components before discussing how they assemble.
+Trace the pre-mRNA left to right to show its order. Point out the RNAs and proteins before showing how they assemble.
 
 === layout: one-panel
 
@@ -179,7 +179,7 @@ Trace the pre-mRNA from left to right to show transcript order. Then identify th
 
 ![Spliceosome stage 2](assets/lect20c-rna_processing/proc20-37-splice-stage-2.svg)
 
-- *From 5' to 3', the spliceosome assembles around the intron between Exon 1 and Exon 2.*
+- *Read the transcript from 5' to 3'. The spliceosome assembles around the intron between Exon 1 and Exon 2.*
 - RNA and protein position the splice sites. The intron forms a loop.
 
 @citation
@@ -188,7 +188,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-Use the assembled complex and curved RNA segment to orient the labels. The intron loops through the spliceosome, while both exons remain part of the transcript.
+Point to the spliceosome and trace the curved RNA. The intron loops through the complex. Both exons are still part of the transcript.
 
 === layout: one-panel
 
@@ -229,12 +229,12 @@ Haselbach et al. (2018), PDB 6FF7; structure data CC0; rendered view by Neil R. 
 @left
 
 - Different cell types in one animal can splice the same pre-mRNA in different ways.
-  - Cells can choose different splice sites in one gene, but each splice junction must be precise.
+  - Cells can choose different splice sites in one gene. Each splice junction must be precise.
 - One DNA sequence can produce proteins with distinct, overlapping functions.
 
 @right
 
-![One pre-mRNA can yield two isoforms with different retained internal exons in the same transcript order.](assets/lect20c-rna_processing/proc20-45-alternative-splicing.svg)
+![One pre-mRNA yields two isoforms. They keep different internal exons in the same transcript order.](assets/lect20c-rna_processing/proc20-45-alternative-splicing.svg)
 
 @citation
 
@@ -259,7 +259,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask recording viewers to pause. Collect each student's first choice before pairs talk. Keep the answer hidden. Ask partners to explain which rule they used, then let students revise in a different color or add a short second note.
+Ask viewers to pause. Collect each student's first choice before pairs talk. Keep the answer hidden. Ask partners which rule they used. Have them mark a revision in a different color or add a short second note.
 
 === layout: one-panel
 
@@ -268,7 +268,7 @@ Ask recording viewers to pause. Collect each student's first choice before pairs
 @body
 
 - *D is impossible:* Exon 2 cannot come before Exon 1 in this transcript.
-- *A, B, and C fit this model:* each keeps the retained internal exons in order. B and C omit one exon, and both terminal exons stay in every product.
+- *A, B, and C fit this model.* They keep the retained internal exons in order. B and C each omit one exon. Both terminal exons stay in every product.
 - The order rule allows these patterns in the model. Protein function takes separate evidence.
 - Name the impossible order and state the rule (1 min).
 
@@ -286,7 +286,7 @@ Reveal the answer after students have chosen, compared, and revised. Emphasize t
 
 *Which Splice Site?*
 
-Cell type and protein levels influence splice-site choice; one gene can yield many proteins.
+Cell type and protein levels affect which splice sites the cell uses. One gene can yield many proteins.
 
 @citation
 
@@ -294,7 +294,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-Alternative splicing can let one gene encode multiple proteins, expanding the range available to an organism. In a given cell or tissue, splice-site choice is regulated and often involves several additional proteins.
+Alternative splicing can give an organism several proteins from one gene. Cells and tissues regulate which splice sites they use. That choice often involves several additional proteins.
 
 === layout: one-panel
 
@@ -302,7 +302,7 @@ Alternative splicing can let one gene encode multiple proteins, expanding the ra
 
 @body
 
-- In spinal muscular atrophy, most mRNAs from *SMN2* skip exon 7 and produce a shortened, unstable SMN&Delta;7 protein.
+- In spinal muscular atrophy, most mRNAs from *SMN2* lack exon 7. They code for a shorter, unstable SMN&Delta;7 protein.
 - Some *SMN2* mRNAs retain exon 7 and produce full-length SMN protein.
 - The splice pattern changes the message. Protein measurements show that the shortened product is unstable.
 
@@ -313,7 +313,7 @@ https://doi.org/10.1101/gad.1884910
 
 @speaker-notes
 
-Ask which claim comes from inspecting RNA (exon 7 inclusion or skipping) and which requires evidence about protein (stability). The result compares messages from the same gene. The shortened form is more common among SMN2 transcripts, but some transcripts produce full-length SMN.
+Ask what we learn from each measurement. The RNA shows whether exon 7 was included. The protein measurements show how stable the product is. Both messages come from *SMN2*. Most lack exon 7. Some retain it and code for full-length SMN.
 
 === layout: one-panel
 
@@ -331,7 +331,7 @@ Zhou, Baraniak, and Lou (2007) reports the two transcript structures. https://pm
 
 @speaker-notes
 
-Have students mark a shared feature, a splice choice, and an end-processing choice in their first drawing. Connect back to 20B: the comparison across broiler lines has a breeding history. The comparison here follows processing of the same gene's RNA. Do not conflate a transcript's abundance or structure with a protein measurement.
+Have students mark a shared feature, a splice choice, and a 3&prime; end choice in their first drawing. Think back to the broiler lines in 20B. They had different breeding histories. Here both RNAs come from the same gene. To compare proteins, we'd need more than the amount or structure of the RNA.
 
 === layout: one-panel
 
@@ -383,7 +383,7 @@ Trepte (micrograph), Opabinia regalis (annotations), CC BY-SA 3.0; Wikimedia Com
 
 ![Schematic interpretation of growing nascent pre-rRNA branches along an rRNA gene.](assets/lect20c-rna_processing/txem20-rdna-interpretation.svg)
 
-The blue DNA runs from shorter to longer pink RNA branches in the direction of transcription.
+Follow the blue DNA from the shortest pink RNA branches to the longest. That's the direction of transcription.
 
 @citation
 
@@ -468,7 +468,7 @@ Selected estimates reported by Pertea and Salzberg, Genome Biology 11:206 (2010)
 
 @speaker-notes
 
-Vogel dismissed the 6.7 million calculation as disturbingly high and considered a separate estimate of 60,000 more reliable. The table retains the rejected calculation to illustrate how assumptions affect estimates, not as Vogel's preferred estimate or a current count. See https://doi.org/10.1002/bies.201900066. Pertea and Salzberg discuss protein-coding genes and exclude noncoding RNA genes. The table selects estimates rather than showing all reported studies.
+Vogel thought 6.7 million was far too high. He considered a separate estimate of 60,000 more reliable. The rejected figure shows how much the assumptions can change an estimate. See https://doi.org/10.1002/bies.201900066. Pertea and Salzberg count protein-coding genes. They leave out noncoding RNA genes. The table gives selected historical estimates.
 
 === layout: big-image
 
@@ -478,7 +478,7 @@ Vogel dismissed the 6.7 million calculation as disturbingly high and considered 
 
 @caption
 
-In this model, each exon maps to a protein domain. The example is simplified; exon boundaries do not always match domain boundaries.
+In this model, each exon maps to a protein domain. In real genes, exon and domain boundaries may differ.
 
 @citation
 
@@ -486,7 +486,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-This diagram is a simplified model, not a general rule. Some exons include untranslated regions (UTRs), so they are not translated. RNA processing removes introns and retains selected exons in their original order. Exon shuffling is an evolutionary possibility, not a routine rearrangement during splicing.
+This diagram simplifies the link between exons and protein domains. Some exons include untranslated regions (UTRs). Ribosomes leave those regions unread during translation. Splicing removes introns and keeps selected exons in their original order. Exon shuffling can occur over evolutionary time.
 
 === layout: one-panel
 
@@ -495,11 +495,11 @@ This diagram is a simplified model, not a general rule. Some exons include untra
 @body
 
 - Toy model: each exon is independently kept or skipped. Keep at least one.
-- How many ordered combinations are possible with 2, 3, or 4 exons? How many with N exons?
+- Keep the retained exons in transcript order. How many combinations are possible with 2, 3, or 4 exons? How many with N exons?
 
 => appear
-- The totals are 3, 7, and 15. Each exon has two choices, so the general count is 2^N^ - 1 after subtracting the empty choice.
-- This model counts orders, with no guarantee that the cell makes or translates them.
+- The totals are 3, 7, and 15. Each exon has two choices. Subtract the empty choice to get 2^N^ - 1.
+- The model counts possible exon combinations. We need separate evidence to tell which messages the cell makes or translates.
 
 @speaker-notes
 
@@ -511,7 +511,8 @@ In this counting exercise all exons are optional. Contrast that with the separat
 
 @body
 
-- A typical eukaryotic mRNA has a 5' cap, joined exons, and a 3' poly(A) tail. Splicing can overlap with transcription and 3' end processing.
+- A typical eukaryotic mRNA has a 5' cap, joined exons, and a 3' poly(A) tail.
+- Splicing can overlap with transcription and 3' end processing.
 - Spliceosomes use RNA and proteins to recognize splice sites and remove introns.
 - Alternative splicing produces different mRNAs by retaining different exons in their original order.
 

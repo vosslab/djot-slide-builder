@@ -33,7 +33,7 @@ color-theme: genetics
 
 @right
 
-![Fictional daily high temperatures of 92 or 94 degrees Fahrenheit shown as bars starting at 90.](assets/wr_viz/temperature.drawn.svg)
+![Fictional daily highs of 92 or 94 degrees Fahrenheit. The bars start at 90 degrees.](assets/wr_viz/temperature.drawn.svg)
 
 @citation
 
@@ -41,9 +41,9 @@ Original illustrative chart; fictional values.
 
 @speaker-notes
 
-Give students time to read the numbers from the bars. Read them aloud if needed:
-Wednesday is 92 degrees and Thursday is 94 degrees. Then ask whether this display
-shows a baseline of 90 degrees.
+Give students time to read the numbers from the bars. Read them aloud if needed.
+Wednesday is 92 degrees and Thursday is 94 degrees. Then ask if they can see
+the baseline at 90 degrees.
 
 === layout: subsection
 
@@ -85,8 +85,8 @@ Fictional values for practice.
 
 @speaker-notes
 
-Ask which visual encoding the weather chart used. The bars begin at 90 rather than zero, so their lengths exaggerate the difference. A line plot makes the two-degree change visible
-without claiming that 94 is twice 92.
+Ask what the bar lengths show. The bars start at 90 degrees. Their lengths make 94 look twice
+as high as 92. A line plot shows the two-degree change by position on the axis.
 
 @citation
 
@@ -168,9 +168,10 @@ the authors' interpretation.
 
 @caption
 
-Panel A shows group means and standard errors. Panels B-E have means and standard errors
-within 0.5 units of Panel A, yet the dots reveal overlap, an outlier, possible bimodality,
-and unequal sample sizes. In E, the left group has ten dots and the right group has four.
+Panel A shows group means and standard errors. In B-E, both measures are within 0.5 units
+of the corresponding values in A. The dots reveal overlap, an outlier, possible bimodality,
+and unequal sample sizes.
+In E, the left group has ten dots and the right group has four.
 
 @citation
 
@@ -205,7 +206,10 @@ A standard error (SE) or confidence interval can summarize uncertainty in an est
 
 @speaker-notes
 
-Ask students to find the actual definition in a legend and state the sample size. If the caption says confidence interval, record the level and how it was constructed when that is available. Overlap of unlabeled bars alone cannot settle whether a difference is statistically meaningful.
+Have students look in the figure legend. What do the error bars show? What's the sample size?
+For a confidence interval, record the level if given. If the legend explains how the authors
+calculated the interval, write that down too.
+Overlap of unlabeled bars alone cannot tell you if a difference is statistically meaningful.
 
 === layout: two-panels
 
@@ -236,7 +240,8 @@ or letters. Advance to the next slide for the intended meaning.
 
 @left
 
-In this fictional example, the marks above the bars are capital Ts. Look at the little strokes on the ends of the letters.
+In this fictional example, the marks above the bars are capital Ts. Look at the little strokes
+on the ends of the letters.
 
 How much variation do the Ts show? The chart doesn't tell us.
 
@@ -314,7 +319,7 @@ make a prettier dot plot. Science has enough imaginary data already.
 
 @body
 
-1. *Original display.* Give the source and figure number or identify the practice example.
+1. *Original display.* Give the source and figure number or name the practice example you used.
 2. *Redesign.* Show your figure with labeled units, sample sizes when known, and a caption.
 3. *One paragraph.* Say what was hard to see in the original, what you changed, and what the data show.
 

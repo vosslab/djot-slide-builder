@@ -43,7 +43,7 @@ color-theme: genetics
 
 @speaker-notes
 
-Ask for opposite predictions about enzyme activity when a kinase adds phosphate in the two contexts. The plot shows a qualitative energy comparison for a model protein and supplies no activity or free-energy values. Recall energy coupling in Lecture 10B. The effect of a phosphate depends on the protein and site. Glycogen synthase example: https://www.ncbi.nlm.nih.gov/books/NBK534820/.
+Ask what happens to enzyme activity when a kinase adds phosphate in each example. Why do the predictions go in opposite directions? The plot compares relative free energies for a model protein. It gives no numerical free energies or activity measurements. Recall energy coupling in Lecture 10B. The effect depends on the protein and where the phosphate goes. Glycogen synthase example: https://www.ncbi.nlm.nih.gov/books/NBK534820/.
 
 === layout: two-panels
 
@@ -51,7 +51,7 @@ Ask for opposite predictions about enzyme activity when a kinase adds phosphate 
 
 @left
 
-![ATP transfers its terminal phosphate to a protein through kinase action](assets/lect15d-cell_comm_3-transduction/kinase-transfer.drawn.svg)
+![A kinase transfers ATP's terminal phosphate to a protein](assets/lect15d-cell_comm_3-transduction/kinase-transfer.drawn.svg)
 
 @right
 
@@ -71,13 +71,13 @@ The outside ligand acts at the receptor. An intracellular relay activates kinase
 
 @speaker-notes
 
-Trace the arrows from the bound signaling molecule through the receptor and activated relay to kinase 1. The labels distinguish the inactive kinase from the active form; this stage shows a change in activity, before the phosphorylation cascade on the next slide.
+Trace the arrows from the bound ligand to the receptor, the activated relay, and kinase 1. Point to the inactive and active forms of kinase 1. On the next slide, follow the phosphorylation cascade.
 
 === layout: big-image
 
 @image
 
-![Active kinases relay and amplify a signal; phosphatases reverse phosphorylation](assets/lect15d-cell_comm_3-transduction/kinase-cascade.drawn.svg)
+![Active kinases relay and amplify a signal. Phosphatases remove phosphate groups.](assets/lect15d-cell_comm_3-transduction/kinase-cascade.drawn.svg)
 
 @caption
 
@@ -85,7 +85,7 @@ Trace the arrows from the bound signaling molecule through the receptor and acti
 
 @speaker-notes
 
-Point out ATP-to-ADP conversion and phosphate marks beside the active kinases as evidence of phosphate transfer. The dotted reverse routes pass through phosphatases, which remove phosphate. Emphasize that one activated kinase can act on many downstream targets, while phosphorylation may activate or inhibit a particular target.
+Point to ATP becoming ADP and to the phosphate marks beside the active kinases. Follow the dotted arrows back through the phosphatases, which remove phosphate. One active kinase can act on many targets. Adding phosphate can activate or inhibit a target.
 
 === layout: big-image
 
@@ -99,7 +99,7 @@ Point out ATP-to-ADP conversion and phosphate marks beside the active kinases as
 
 @speaker-notes
 
-Follow the active kinase 3 arrow to ATP/ADP and the phosphate mark on the target. In this depicted example the target becomes active and leads to the response box; explain that the effect of phosphorylation depends on the target protein.
+Follow the arrow from active kinase 3. Point to ATP becoming ADP and to the phosphate on the target protein. In this example, phosphorylation activates the target and the cell responds. Remind students that the effect depends on the target protein.
 
 === layout: one-panel
 
@@ -140,7 +140,7 @@ Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC
 
 @speaker-notes
 
-Allow 1 minute for each student to record all four roles and a one-sentence causal link. Give pairs 1 minute to compare and revise in another color. Then solicit the likely confusion between epinephrine and cAMP. The next slide supplies feedback. Adapted from the BPQ second-messenger item: the bank marks cAMP as a second messenger and epinephrine as a first messenger.
+Give students 1 minute to record all four roles and write one sentence linking receptor activation to cAMP production. Give pairs 1 minute to compare and revise in another color. Ask how they told epinephrine and cAMP apart, then reveal the feedback. The BPQ item identifies cAMP as a second messenger and epinephrine as a first messenger.
 
 === layout: two-panels
 
@@ -170,11 +170,11 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 
 @caption
 
-*cAMP route:* this pathway uses cAMP as a second messenger to activate PKA after GPCR and G-protein signaling.
+In this GPCR pathway, cAMP is the second messenger that activates PKA.
 
 @speaker-notes
 
-Trace the first messenger to the G protein-coupled receptor, then the GTP-bound G protein to adenylyl cyclase. ATP is converted to cAMP, labeled as the second messenger; cAMP activates protein kinase A, whose downstream targets support cellular responses.
+Trace the first messenger to its G protein-coupled receptor. The GTP-bound G protein activates adenylyl cyclase, which makes cAMP from ATP. cAMP activates protein kinase A. Its target proteins help produce the cell's response.
 
 === layout: two-panels
 
@@ -182,7 +182,7 @@ Trace the first messenger to the G protein-coupled receptor, then the GTP-bound 
 
 @left
 
-![Adenylyl cyclase forms cAMP from ATP; phosphodiesterase hydrolyzes cAMP to AMP](assets/lect15d-cell_comm_3-transduction/camp-turnover.drawn.svg)
+![Adenylyl cyclase makes cAMP from ATP. Phosphodiesterase hydrolyzes cAMP to AMP.](assets/lect15d-cell_comm_3-transduction/camp-turnover.drawn.svg)
 
 @right
 
@@ -196,9 +196,9 @@ Trace the first messenger to the G protein-coupled receptor, then the GTP-bound 
 
 @body
 
-- Cytosolic Ca^2+^ is usually kept low by pumps and storage in compartments such as the endoplasmic reticulum.
+- Pumps help keep cytosolic Ca^2+^ low. Cells store Ca^2+^ in compartments such as the endoplasmic reticulum.
 - A signal can open calcium channels, raising cytosolic Ca^2+^.
-- The response depends on the cell: increased Ca^2+^ can support insulin release in pancreatic beta cells or contraction in muscle.
+- A rise in Ca^2+^ can help pancreatic beta cells release insulin or muscle cells contract.
 
 === layout: big-image
 
@@ -249,7 +249,7 @@ A ligand activates its receptor. PLC still makes IP~3~ and DAG. In this model, t
 
 @speaker-notes
 
-Keep the IP3 path visible through the preceding figure. At advance, wait for students to distinguish loss of the calcium rise from failure to make IP3. This is a paper model with an assigned interruption.
+Keep the previous figure available so students can trace IP3. Before advancing, ask whether the model still makes IP3 and whether cytosolic calcium still rises. The interruption in this paper model is given in the question.
 
 === layout: one-panel
 
@@ -279,11 +279,11 @@ A calcium rise can activate response proteins. The membrane product DAG can also
 
 @image
 
-![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect15d-cell_comm_3-transduction/calcium-reset.drawn.svg)
+![ATP-powered pumps export calcium or return it to the ER. The inner membrane potential drives calcium uptake into mitochondria.](assets/lect15d-cell_comm_3-transduction/calcium-reset.drawn.svg)
 
 @caption
 
-ATP-powered pumps export Ca^2+^ or return it to the ER; mitochondrial uptake follows the inner membrane potential. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
+ATP-powered pumps export Ca^2+^ or return it to the ER. The inner membrane potential drives Ca^2+^ uptake by mitochondria. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
 
 @citation
 
@@ -291,7 +291,7 @@ ATP-powered pumps export Ca^2+^ or return it to the ER; mitochondrial uptake fol
 
 @speaker-notes
 
-Ask students to compare the reset routes: plasma membrane export and ER uptake use ATP directly, while mitochondrial uptake is driven by the inner membrane potential. The low resting cytosolic Ca^2+^ concentration preserves a strong signal when calcium channels open.
+Ask which routes use ATP directly. Pumps at the plasma membrane and ER do. The inner membrane potential drives uptake by mitochondria. With little Ca^2+^ in the cytosol at rest, opening calcium channels can produce a strong signal.
 
 === layout: one-panel
 
@@ -339,7 +339,7 @@ Point to the ATP use in the calcium reset drawing. Ligand release or receptor in
 
 @right
 
-![RDKit-rendered cyclic adenosine monophosphate with phosphate bridge at ribose 3-prime and 5-prime positions](assets/lect15d-cell_comm_3-transduction/camp-structure.drawn.svg)
+![In cyclic adenosine monophosphate, a phosphate bridges the 3-prime and 5-prime positions of ribose](assets/lect15d-cell_comm_3-transduction/camp-structure.drawn.svg)
 
 @citation
 
@@ -371,7 +371,7 @@ Point to the ATP use in the calcium reset drawing. Ligand release or receptor in
 | Glucagon | glucagon receptor | rises | PKA |
 | Odorants | typical olfactory receptor route | rises | cAMP-gated ion channels |
 
-The ligand alone does not identify every intracellular step. Receptor subtype and cell context shape the route and target proteins.
+The route and target proteins depend on the ligand, the receptor subtype, and the cell.
 
 @speaker-notes
 
@@ -396,7 +396,7 @@ Which signal appears twice with different receptor routes? Name each route, then
 
 @speaker-notes
 
-Use this retrieval check to compare the routes. Vasopressin can signal by two routes: V2 signals through Gs and raises cAMP, while V1a uses PLC and IP~3~/Ca^2+^. This summarizes the canonical mammalian sweet-taste pathway; it does not describe every taste receptor or organism. The olfactory row shows a typical cAMP route, but not every odorant receptor uses it. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
+Ask students to compare the two vasopressin routes. V2 signals through Gs and raises cAMP. V1a signals through PLC and IP~3~/Ca^2+^. The taste row shows the canonical mammalian sweet-taste pathway. The odorant row shows a typical cAMP route, which some odorant receptors do not use. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
 === layout: theend
 

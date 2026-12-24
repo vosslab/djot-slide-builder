@@ -19,9 +19,9 @@ color-theme: genetics
 @body
 
 - Describe the evidence that DNA is the genetic material.
-- Explain Chargaff's rules and their structural implications.
-- Summarize how X-ray diffraction contributed to the DNA model.
-- Define complementary base pairing and its role in structure.
+- Explain Chargaff's rules and what they tell us about DNA structure.
+- Explain what X-ray diffraction tells us about DNA's shape and size.
+- Define complementary base pairing. Explain how it shapes the double helix.
 
 @citation
 
@@ -33,7 +33,7 @@ OpenStax, _Biology 2e_, sections 14.1 and 14.2.
 
 @left
 
-Experiments in Lecture 17 pointed to DNA as hereditary material. How could its shape help it carry and copy information?
+The experiments in Lecture 17 pointed to DNA as genetic material. How could DNA's shape help it carry and copy information?
 
 Two ideas to test:
 
@@ -44,11 +44,11 @@ Write one prediction each model makes about base counts.
 
 @right
 
-![Original evidence-to-model illustration: base composition and X-ray diffraction constrain a testable DNA structure](assets/lect18b-common_lecture-dna_structure_story/dna18-evidence-path.drawn.svg)
+![A diagram links base counts and X-ray diffraction to a model of DNA structure.](assets/lect18b-common_lecture-dna_structure_story/dna18-evidence-path.drawn.svg)
 
 @speaker-notes
 
-Avery, MacLeod, and McCarty studied transformation. Hershey and Chase followed phage DNA and protein. Today we need different evidence: base counts, diffraction, and chemistry. Give students 45 seconds to mark the predicted pairs. Keep both models on paper until the width test. These are competing pairing rules inside a provisional two-strand model.
+Avery, MacLeod, and McCarty studied transformation. Hershey and Chase followed phage DNA and protein. To work out DNA's shape, we'll use base counts, diffraction, and chemistry. Give students 45 seconds to mark the predicted pairs. Keep both models on paper until the width test. For now, both models assume two strands. They differ in how the bases pair.
 
 === layout: section
 
@@ -69,7 +69,7 @@ Percent of total bases in three double-stranded DNA samples.
 | Maize | 26.8 | 22.8 | 23.2 | 27.2 |
 | Octopus | 33.2 | 17.6 | 17.6 | 31.6 |
 
-Which percentages change across sources? Which pairs stay close within each source? Write both observations.
+Which base percentages change across samples? Which pairs have close percentages within each sample? Write both observations.
 
 @citation
 
@@ -87,18 +87,18 @@ Give 45 seconds alone and 30 seconds to compare. Ask one pair to point to the la
 
 - Within each sample, A is close to T and G is close to C.
 - Sources can have different overall base composition.
-- Model B predicts both equalities, since every A brings one T and every G brings one C.
+- Model B predicts both equalities. Every A pairs with one T, and every G pairs with one C.
 - Model A can fit those counts by chance. It gives no reason for both equalities.
 
 @speaker-notes
 
-Some students will say all bases should be 25%. Ask them to compare the two pairs within the octopus row and then compare the octopus and maize rows. The ideal pairing rule gives exact equalities for a complete standard duplex. Measurements have error.
+Some students will say all bases should be 25%. Ask them to compare the two pairs in the octopus row. Then compare the octopus and maize rows. In a complete duplex with standard pairing, the counts match exactly. Real measurements can differ a little.
 
 === layout: multiple-choice
 
 @question
 
-A double-stranded DNA sample is 32% adenine (A). Which set of percentages for the other bases follows Chargaff's rules? Choose one answer and show your arithmetic on paper. Then compare your reasoning with a partner.
+A double-stranded DNA sample is 32% adenine (A). What percentages of T, G, and C follow Chargaff's rules? Choose one answer. Show your arithmetic on paper. Then compare your reasoning with a partner.
 
 - A. T = 32%, G = 18%, C = 18%
 - B. T = 18%, G = 32%, C = 18%
@@ -115,7 +115,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to calculate and write the four percentages. Then have them compare with a partner for 45 seconds and revise for 30 seconds. Ask which equality constrains each pair. After revealing the answer, ask why the remaining 36% is split equally between G and C.
+Give students 60 seconds to calculate and write the four percentages. Give them 45 seconds to compare with a partner and 30 seconds to revise. Ask which rule they used for each pair. After the reveal, ask why G and C each get half of the remaining 36%.
 
 === layout: one-panel
 
@@ -123,7 +123,7 @@ Give students 60 seconds to calculate and write the four percentages. Then have 
 
 @speaker-notes
 
-Use this adjacent feedback slide to make the calculation visible in the handout. Emphasize that Chargaff's pair equalities, not an equal four-way split, determine the answer. Invite students to correct their written reasoning.
+The handout shows the calculation here. A and T match each other. G and C match each other. The four percentages need not match. Ask students to correct their written reasoning.
 
 @body
 
@@ -145,7 +145,7 @@ Use this adjacent feedback slide to make the calculation visible in the handout.
 
 *Rosalind Franklin and Raymond Gosling*
 
-They varied the humidity around DNA fibers and recorded distinct X-ray diffraction patterns. Their work linked water content to DNA structure.
+They changed the humidity around DNA fibers. The X-ray diffraction pattern changed with it. That linked water content to DNA structure.
 
 @right
 
@@ -165,7 +165,7 @@ Franklin and Gosling, [Acta Crystallographica (1953)](https://doi.org/10.1107/S0
 
 Rosalind Franklin and Raymond Gosling held the DNA fibers in the moist B form. Their 62-hour exposure produced Photo 51.
 
-What pattern do you see? Sketch the strongest feature before opening the explanation.
+What pattern do you see? Sketch the feature that stands out before we look at the explanation.
 
 @right
 
@@ -185,9 +185,9 @@ After 30 seconds, have students compare sketches with a neighbor, then invite ob
 
 @left
 
-Aligned DNA fibers scatter X-rays. The X-shaped arrangement of spots supports a helix.
+Aligned DNA fibers scatter X-rays. The X-shaped pattern of spots is evidence for a helix.
 
-The diffraction measurements constrain its dimensions. Use an approximately 2 nm width as our next test.
+The diffraction measurements tell us about the helix's size. Use a width of about 2 nm for our next test.
 
 How many strands? Which way do they run? Those questions need more evidence.
 
@@ -201,7 +201,7 @@ Franklin and Gosling, [Nature (1953)](https://doi.org/10.1038/171740a0). Origina
 
 @speaker-notes
 
-Point to the repeating shape and the gaps between spots. The drawing explains the method. Photo 51 is a diffraction record, and the helix is the structural inference. The X does not identify A, T, G, or C or read the direction of a backbone.
+Point to the repeated shape and the gaps between spots. Use the drawing to show how the pattern forms. Photo 51 records diffraction. A helix explains the X. We need other evidence to identify the base pairs and tell which way the backbones run.
 
 === layout: section
 
@@ -218,11 +218,11 @@ A and G are wide (two rings). C and T are narrow (one ring).
 - *Model A:* A-A, T-T, G-G, C-C
 - *Model B:* A-T, G-C
 
-Draw the ring counts for each pair. Cross out the model that changes width from one pair to the next. Give one specific comparison.
+Draw the rings for each pair. Cross out the model with pairs of different widths. Name two pairs that show the difference.
 
 @speaker-notes
 
-Give 45 seconds to draw and 45 seconds to compare. In the solo version compare the widest and narrowest pair in each model. Ask which width test would also be passed by A-C and G-T. That is where the chemical evidence earns its place.
+Give 45 seconds to draw and 45 seconds to compare. Working alone? Compare the widest and narrowest pairs in each model. Would A-C and G-T also pass the width test? Use that question to bring in the chemical evidence.
 
 === layout: two-panels
 
@@ -252,7 +252,7 @@ Give 45 seconds to draw and 45 seconds to compare. In the solo version compare t
 
 A-T has two hydrogen bonds. G-C has three.
 
-Widths narrow the possibilities. Hydrogen-bond donors and acceptors have to line up, too.
+Width tells us which sizes fit. Hydrogen-bond donors and acceptors have to line up, too.
 
 Jerry Donohue urged Watson to test the common chemical forms of the bases.
 
@@ -262,7 +262,7 @@ Watson and Crick, [Nature (1953)](https://doi.org/10.1038/171737a0). Original co
 
 @speaker-notes
 
-Give students 20 seconds to count the dotted contacts. Donohue's advice concerned the predominant keto forms of guanine and thymine. Cross out like-with-like for varying width. A-C and G-T show why width alone would still leave pairing unspecified.
+Give students 20 seconds to count the dotted contacts. Donohue's advice concerned the predominant keto forms of guanine and thymine. Cross out like-with-like since those pairs vary in width. A-C and G-T show why we need more than width to choose the right pairs.
 
 === layout: one-panel
 
@@ -272,7 +272,7 @@ Give students 20 seconds to count the dotted contacts. Donohue's advice concerne
 
 - An early Watson-Crick model put phosphates inside and bases outside.
 - Pauling and Corey proposed three strands, also with phosphates inside.
-- A crowded core of negatively charged phosphates is chemically unfavorable. Franklin's analysis of water in DNA also favored exterior phosphates.
+- Crowding negatively charged phosphates together is chemically unfavorable. Franklin's measurements of water in DNA also favored phosphates on the outside.
 - The 1953 Watson-Crick model put two sugar-phosphate backbones outside and paired bases inside.
 
 @citation
@@ -281,7 +281,7 @@ Give students 20 seconds to count the dotted contacts. Donohue's advice concerne
 
 @speaker-notes
 
-Compare independent constraints. A helical diffraction signal cannot choose between every helical proposal. Evidence about hydration, chemistry, and dimensions constrains configurations that a helix alone leaves open.
+Compare the separate lines of evidence. More than one model can fit the diffraction evidence for a helix. Can the model also account for the water in DNA, the chemistry of the bases and backbone, and the measured dimensions?
 
 === layout: section
 
@@ -318,9 +318,9 @@ How was the structure of DNA determined?
 @body
 
 - The model places paired bases between two sugar-phosphate backbones.
-- It connects chemical pairing with dimensions constrained by X-ray diffraction.
-- Read the model as a proposal that had to fit independent evidence.
-- The helix drawing is schematic; its spacing and dimensions are not measured.
+- The base pairs fit the dimensions inferred from X-ray diffraction.
+- The model had to fit several independent lines of evidence.
+- This sketch shows the shape. Its spacing and dimensions aren't measurements.
 
 ![Original double-helix schematic showing how composition, chemistry, and X-ray dimensions constrain a model](assets/lect18b-common_lecture-dna_structure_story/strand18-s44-b-dna-model.svg)
 
@@ -334,13 +334,13 @@ Watson and Crick (1953).
 
 @left
 
-- In 2004, Watson donated a double-helix model to Chicago's Museum of Science and Industry, which he visited growing up.
-- This rotation shows a separate 12-bp B-DNA structure, PDB 1BNA, not the museum model or the 1953 model.
-- Trace one strand; locate the wide and narrow grooves.
+- In 2004, Watson donated a double-helix model to Chicago's Museum of Science and Industry. He visited the museum growing up.
+- This animation shows a separate 12-bp B-DNA structure, PDB 1BNA. The museum model and the 1953 model are different.
+- Trace one strand. Find the wide and narrow grooves.
 
 @right
 
-![Goodsell atom rendering of the two strands of the B-DNA dodecamer in PDB entry 1BNA, rotating to show its grooves](assets/lect18b-common_lecture-dna_structure_story/dna18-1bna-atoms.animated.gif)
+![A Goodsell rendering turns to show the two DNA strands and their grooves in PDB structure 1BNA.](assets/lect18b-common_lecture-dna_structure_story/dna18-1bna-atoms.animated.gif)
 
 @citation
 
@@ -371,7 +371,7 @@ Three papers in Nature, April 25, 1953:
 
 @speaker-notes
 
-Watson and Crick acknowledged that unpublished results stimulated their thinking, without identifying Photo 51. The exchanges establish routes by which evidence reached Cambridge. Leave the question of permission open. For after-class reading, use the three contemporary papers and the historical analysis.
+Watson and Crick acknowledged that unpublished results helped them. They did not name Photo 51. These exchanges show how evidence reached Cambridge. Leave the question of permission open. For after-class reading, use the three 1953 papers and the historical analysis.
 
 === layout: section
 
@@ -383,7 +383,7 @@ Watson and Crick acknowledged that unpublished results stimulated their thinking
 
 @body
 
-![A three-pair antiparallel DNA duplex shows complementary A:T and G:C pairs and two versus three dotted contacts](assets/lect18b-common_lecture-dna_structure_story/strand18-s36-antiparallel.svg)
+![The two strands run in opposite directions. Dots mark two hydrogen bonds in A:T pairs and three in G:C pairs.](assets/lect18b-common_lecture-dna_structure_story/strand18-s36-antiparallel.svg)
 
 === layout: multiple-choice
 
@@ -391,7 +391,7 @@ Watson and Crick acknowledged that unpublished results stimulated their thinking
 
 Match A with T and G with C. Read the aligned complement from left to right.
 
-- 1. Which one of the following sequences is the aligned complementary sequence to `ATGC`?
+- 1. Which sequence lines up as the complement of `ATGC`?
   - A. `CGTA`
   - B. `CGAT`
   - C. `GCTA`
@@ -424,7 +424,7 @@ The DNA strands run in opposite directions. Which sequence, written 5&prime; to 
 
 @question
 
-4. Which one of the following sequences is complementary to the sequence
+4. Which sequence is complementary to
 
 - *3&prime;-`CAA,AGG`-5&prime;?*
 - Hint\: pay attention to the 5&prime; and 3&prime; directions!
@@ -444,7 +444,7 @@ The DNA strands run in opposite directions. Which sequence, written 5&prime; to 
 
 @body
 
-Choose one pair of complementary strands from the last problem. Draw both aligned and label all four ends. Put a 5&prime; to 3&prime; arrow on each strand.
+Choose one pair of complementary strands from the last problem. Draw them lined up. Label all four ends. Add a 5&prime; to 3&prime; arrow to each strand.
 
 We will use those opposite arrows when we ask how a cell copies DNA.
 
@@ -494,17 +494,17 @@ hidden: true
 
 @body
 
-What did each observation constrain?
+What does each observation tell us about DNA's structure?
 
 - Near equality of A with T and G with C in each sample.
-- The X of diffraction spots from B-form DNA.
+- The X-shaped diffraction pattern from B-form DNA.
 - A width of about 2 nm and bases of two sizes.
 
 Use a separate reason for each. Practice on Unit 3, page 39.
 
 @speaker-notes
 
-Check: composition supports complementary pairing, the X supports a helix, and the geometry supports mixed-size pairs. Strand direction comes from how the chains fit the proposed structure.
+Check the reasoning. Base counts support complementary pairs. The X supports a helix. The width fits pairs with one large and one small base. Strand direction comes from how the chains fit the proposed structure.
 
 === layout: bookend
 
@@ -513,8 +513,8 @@ Check: composition supports complementary pairing, the X supports a helix, and t
 @body
 
 - DNA composition varies among species. Chargaff found A = T and G = C.
-- Franklin and Gosling's diffraction evidence supported a helix. Other measurements and chemistry constrained the model.
-- Complementary purine-pyrimidine pairs preserve width; the strands run in opposite directions.
+- Franklin and Gosling's diffraction evidence supported a helix. The model also had to fit other measurements and the chemistry of DNA.
+- Complementary purine-pyrimidine pairs keep the width even. The strands run in opposite directions.
 - Models draw on many researchers' evidence. Credit and recognition matter.
 
 === layout: theend

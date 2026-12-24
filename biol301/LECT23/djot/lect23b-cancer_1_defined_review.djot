@@ -20,7 +20,7 @@ color-theme: genetics
 
 - Use observed cell behavior to distinguish uncontrolled growth from a normal increase in cell number.
 - Connect examples of cancer capabilities to signals, division, and cell death.
-- Use the hallmark framework to connect a functional clue to a capability and consider what enabled it.
+- Use a clue about cell behavior to identify a hallmark capability. Consider what could have helped that capability arise.
 
 @speaker-notes
 
@@ -39,7 +39,7 @@ Fictional teaching case, observation 1. In a colon-lining model, both dishes sta
 
 @speaker-notes
 
-Accept writing or typing. Ask students to keep the original answer. If they already recognize the numbers, use that time to write what the counts can establish and what stronger evidence they would seek.
+Accept writing or typing. Ask students to keep their first answer. If they remember the numbers, ask them to write what the counts show and what stronger evidence they'd look for.
 
 === layout: one-panel
 
@@ -49,7 +49,7 @@ Accept writing or typing. Ask students to keep the original answer. If they alre
 
 - Dish A ended at 100 and Dish B at 106. B lost fewer cells.
 - The earlier stop-signal check also showed B's cells dividing after DNA damage.
-- Continued growth outside normal controls supports the definition of cancer. For a solid growth, seeing its cells cross into nearby tissue would support a claim of malignancy.
+- Cancer involves continued growth outside normal controls. If cells from a solid growth invade nearby tissue, that supports a claim of malignancy.
 
 Revise one word in your first claim. What can we actually say about Dish B?
 
@@ -63,7 +63,7 @@ Ask why an unusual cell shape or a brief rise in cell number would be weaker evi
 
 @body
 
-Fictional teaching case, observation 1 continued. Separate follow-up observations of the same lineage:
+Fictional teaching case, observation 1 continued. We made three separate observations of the same lineage.
 
 1. For the same number of cells, a larger share of glucose carbon goes into new cell material.
 2. A T cell recognizes a marker, but another signal weakens its response.
@@ -85,7 +85,7 @@ Ask students to underline the behavior in each clue. The three terms describe di
 2. *Immune evasion:* The T cell's response is weakened after recognition.
 3. *Plasticity:* Tracked cells switch state. Changing gene expression can help explain a shift in state.
 
-These observations help us describe what cells can do. Next, where did their descendants go?
+Now we know what these cells can do. Where did their descendants go?
 
 @citation
 
@@ -93,7 +93,7 @@ These observations help us describe what cells can do. Next, where did their des
 
 @speaker-notes
 
-Ask which clue bears most directly on T-cell activity and which one requires tracking cell identity over time. Genome instability can give a lineage more variants, but the state change alone cannot tell us whether DNA changed.
+Ask which clue shows a weaker T-cell response. Which one needed us to track the same cells over time? Genome instability can give a lineage more variants. We'd need more evidence to tell whether DNA changed when the cells switched states.
 
 === layout: bookend
 
@@ -137,11 +137,11 @@ Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/bio
 
 @body
 
-![DNA damage can activate p53, pause cell-cycle progression, and lead to repair or cell death depending on context](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-p53-checkpoint.drawn.svg)
+![DNA damage can activate p53. Cells may pause the cell cycle and repair the damage, or they may die.](repo:biol301/LECT23/djot/assets/lect23b-cancer_1_defined_review/rv23-p53-checkpoint.drawn.svg)
 
 @speaker-notes
 
-This simplified G1/S checkpoint pathway shows possible p53 responses; cell outcomes depend on context.
+This model shows possible responses at the G1/S checkpoint. What happens depends on the cell and the damage.
 
 @citation
 
@@ -158,7 +158,7 @@ Concept context: [OpenStax, _Biology 2e_, §10.4](https://openstax.org/books/bio
 
 @speaker-notes
 
-Hyperactive Ras can keep the relay active after the cue. This simplified pathway shows signal flow, not one specific cancer case.
+Hyperactive Ras can keep the relay active after the cue. This diagram shows how the signal travels in a simplified model.
 
 @citation
 
@@ -172,7 +172,7 @@ Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/bio
 
 - [Telomeres]{underline=true} are DNA at chromosome ends.
 - In many dividing cells, telomeres shorten over time and limit division.
-- Some cancers maintain telomeres with [telomerase]{underline=true} or other mechanisms, supporting continued division.
+- Some cancer cells maintain telomeres with [telomerase]{underline=true} or other mechanisms. That helps the cells keep dividing.
 
 @top-right
 

@@ -30,7 +30,7 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 
 # From DNA Change to Protein Outcome
 
-## A changed sequence does not, by itself, tell us exactly what a protein can do.
+## How could we test what the changed protein can do?
 
 === layout: section
 
@@ -47,9 +47,9 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 @body
 
 - A *mutation* changes genetic material in a cell or virus.
-- A *point mutation* changes one base pair in a gene.
+- A *point mutation* changes a single base pair in DNA.
 - A nucleotide change can alter the protein sequence.
-- A missense change replaces a residue; nonsense creates a stop.
+- A missense change replaces an amino acid. A nonsense change creates a stop codon.
 - A frameshift changes downstream codon grouping.
 
 === layout: one-panel
@@ -67,11 +67,13 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 | C: substitution | Met-Gly-Ser-Stop |
 | D: 1-base insertion after codon 2 | First 2 match; downstream differs |
 
-Classify A-D. How could you test B's function? Write 2 min; compare or check alone 3; revise 1.
+Classify A-D. How could you test B's function?
+
+Write (2 min). Compare with a partner or check alone (3 min). Revise (1 min).
 
 @speaker-notes
 
-Students classify from observed outcomes, not assumed disease effects. A is unchanged, B replaces one residue, C ends earlier, and D has a downstream sequence difference after an insertion. Ask for a functional assay with the reference protein as comparator. Hold feedback until revision.
+Have students use the sequences to classify each case. A is unchanged. B replaces one residue. C ends early. In D, one base was inserted and the sequence changed downstream. Ask students how they would test B's activity against the reference protein. Hold feedback until they revise.
 
 === layout: one-panel
 
@@ -79,16 +81,16 @@ Students classify from observed outcomes, not assumed disease effects. A is unch
 
 @body
 
-- A: Same sequence (silent); expression or function may still differ.
+- A: Same sequence (silent). Expression or function may still differ.
 - B: Thr replaces Ser (missense).
 - C: Translation ends early (nonsense).
 - D: The insertion shifts the downstream frame.
 
-Sequence alone does not measure function. To test B, compare its activity with the reference under the same conditions.
+Sequence alone does not measure function. Test B and the reference under the same conditions. Compare their activity.
 
 @speaker-notes
 
-Ask what the table directly shows before discussing what might follow. Correct any claim that every amino-acid change destroys function or that an unchanged amino-acid sequence proves no possible effect.
+Ask what the table shows. Could B still function? Could A change gene expression or protein abundance even with the same sequence? Have students name evidence they would need.
 
 === layout: two-panels
 
@@ -96,13 +98,13 @@ Ask what the table directly shows before discussing what might follow. Correct a
 
 @left
 
-![Aligned template DNA, coding DNA, mRNA, and beta-globin residue rows compare wild type with the Glu6Val substitution](assets/lect22d-translation_5-mutations/mut22-hemoglobin-substitution.drawn.svg)
+![Rows for template DNA, coding DNA, mRNA, and amino acids compare wild-type beta-globin with the Glu6Val substitution.](assets/lect22d-translation_5-mutations/mut22-hemoglobin-substitution.drawn.svg)
 
 @right
 
-- Wild type: template 3'-CTT-5', mRNA 5'-GAA-3', Glu
-- Mutant: template 3'-CAT-5', mRNA 5'-GUA-3', Val
-- The amino-acid substitution is Glu -> Val; the corresponding coding strand is shown 5' to 3'.
+- Wild type: template 3'-CTC-5', mRNA 5'-GAG-3', Glu
+- Sickle-cell variant: template 3'-CAC-5', mRNA 5'-GUG-3', Val
+- The substitution replaces Glu with Val.
 
 @citation
 
@@ -110,9 +112,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
-The labeled figure compares the beta-globin template, mRNA, and amino-acid sequences.
-
-Read each row from 5' to 3' or 3' to 5' as labeled. The shown template codon changes from CTT to CAT; the mRNA codon changes from GAA to GUA, so glutamic acid is replaced by valine.
+Read the template DNA from 3' to 5'. Read the coding DNA and mRNA from 5' to 3'. The template triplet changes from CTC to CAC. The mRNA codon changes from GAG to GUG. The new codon specifies valine in place of glutamic acid.
 
 === layout: two-panels
 
@@ -142,7 +142,8 @@ Left: [OpenStax, _Biology 2e_, Figure 3.26](https://openstax.org/books/biology-2
 
 @right
 
-- A single amino acid change changes the shape of an important protein and is the cause of sickle cell anemia
+- A single amino-acid change in beta-globin causes sickle cell anemia.
+- The altered hemoglobin can form fibers that distort red blood cells.
 
 @speaker-notes
 
@@ -191,7 +192,7 @@ Use the rows to distinguish the codon change from the translation result. These 
 
 @speaker-notes
 
-Check how many nucleotides are added or removed. A change not divisible by three shifts downstream codons; a multiple of three changes sequence length without shifting the remaining frame. These sequence changes alone do not establish protein function.
+Count how many bases the mutation adds or removes. If the number isn't divisible by three, the reading frame shifts. A multiple of three changes the length and preserves the downstream frame. Use a separate test to find out whether protein function changes.
 
 === layout: multiple-choice
 
@@ -232,8 +233,8 @@ These labels describe sequence changes. They do not, by themselves, measure prot
 
 @right
 
-- Wild-type: DNA template strand, mRNA, and protein
-- A template-strand base changes from G to A; the corresponding mRNA base changes from C to U
+- Wild type: coding DNA, mRNA, and protein
+- Coding DNA changes from GGC to GGT. The mRNA codon changes from GGC to GGU.
 - The translated amino-acid sequence remains Met-Lys-Phe-Gly
 - A stop codon still marks the end of translation
 
@@ -245,7 +246,7 @@ OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 Types of point mutations diagram
 
-The source diagram labels this a silent mutation because the altered codon still specifies the same amino acid. This is a statement about the sequence shown, not a universal claim about every possible effect on gene expression or protein abundance.
+Both codons specify glycine, so the substitution is silent in this example. Gene expression or protein abundance could still change. In the template strand, G changes to A.
 
 === layout: two-panels
 
@@ -260,7 +261,7 @@ The source diagram labels this a silent mutation because the altered codon still
 - Wild-type protein sequence: Met-Lys-Phe-Gly
 - One DNA base substitution changes the mRNA codon
 - The observed protein sequence becomes Met-Lys-Phe-Ser
-- This is a missense mutation: one amino acid is replaced by another
+- This missense mutation replaces Gly with Ser.
 
 @citation
 
@@ -270,7 +271,7 @@ OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 Types of point mutations diagram
 
-Point to the same-position amino-acid boxes in the two rows. A missense label describes the sequence difference; the figure alone does not measure protein function.
+Point to Gly and Ser at the same position. That's the difference the word missense describes. The figure gives us the sequences. We'd need a functional test to compare the proteins.
 
 === layout: two-panels
 
@@ -296,7 +297,7 @@ OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
 
 Types of point mutations diagram
 
-Stop codons terminate translation. A shortened sequence often disrupts protein function, but this diagram establishes the sequence outcome rather than directly measuring function.
+Stop codons end translation. A shorter sequence often disrupts protein function. Here we can see the shorter sequence. We'd need an experiment to tell how well the protein works.
 
 === layout: multiple-choice
 
@@ -323,9 +324,9 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @body
 
-- An *insertion* adds nucleotide pairs; a *deletion* removes them.
+- An *insertion* adds base pairs. A *deletion* removes them.
 - If the number added or removed is not divisible by three, the [_reading frame_]{underline=true} shifts downstream.
-- A change of three or a multiple of three changes sequence length without shifting the remaining frame.
+- A change of three or a multiple of three changes sequence length. It does not shift the remaining frame.
 - A sequence change alone does not show whether protein function changes.
 
 === layout: big-image
@@ -336,11 +337,11 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @caption
 
-Reference sequence: Met-Gly-Ser-Trp. What does the chair model help you compare, and what does it leave unknown about a real protein?
+The reference sequence is Met-Gly-Ser-Trp. What can you compare with the chair model? What would you still need to find out about the real protein?
 
 @speaker-notes
 
-The left side gives the reference amino-acid sequence; the right side is an imaginary chair model. Ask what the analogy helps students compare and what it cannot establish about a real protein's structure or function.
+The sequence is on the left. The imaginary chair is on the right. Ask what the analogy helps students compare. What would they still need to measure about the protein's structure or function?
 
 === layout: big-image
 
@@ -350,7 +351,7 @@ The left side gives the reference amino-acid sequence; the right side is an imag
 
 @caption
 
-Case A: Met-Gly-Ser-Trp is unchanged. What does the matching chair model show, and what remains unknown about expression or function?
+Case A keeps Met-Gly-Ser-Trp. What does the matching chair show? What do we still need to know about expression or function?
 
 @speaker-notes
 
@@ -364,11 +365,11 @@ The left sequence for case A matches the reference. Compare it with the right ch
 
 @caption
 
-Case B: Thr replaces Ser in Met-Gly-Ser-Trp. What does the broken chair leg suggest as an analogy, and what evidence about function is missing?
+In case B, Thr replaces Ser in Met-Gly-Ser-Trp. What does the broken chair leg suggest? What evidence would show whether the protein still works?
 
 @speaker-notes
 
-The left sequence shows Thr replacing Ser; the right toy model has a broken leg. The drawing supplies no protein-function measurement and is not a prediction about every missense change.
+Thr replaces Ser in the sequence. The model has a broken leg. Ask how they would test the protein itself. A missense change can have different effects depending on the protein and the residue.
 
 === layout: big-image
 
@@ -378,11 +379,11 @@ The left sequence shows Thr replacing Ser; the right toy model has a broken leg.
 
 @caption
 
-Case C: Met-Gly-Ser is followed by stop. What ends early, and does the shorter stool model show whether the product functions?
+Case C stops after Met-Gly-Ser. What ends early? Can the shorter stool tell us how well the protein works?
 
 @speaker-notes
 
-The left sequence ends at the stop after Met-Gly-Ser; the right stool is a toy analogy. It does not show whether a real protein retains any function.
+The sequence stops after Met-Gly-Ser. The toy stool stands for a shorter protein. Ask what they would measure to find out whether the protein still works.
 
 === layout: big-image
 
@@ -392,11 +393,11 @@ The left sequence ends at the stop after Met-Gly-Ser; the right stool is a toy a
 
 @caption
 
-Case D: the first two residues remain, while downstream sequence differs. Which part is retained? Does the fanciful rubber duck follow from the sequence change?
+In case D, the first two residues stay the same. The sequence changes after that. Which part stays the same in the model? Does the sequence change tell us to expect a rubber duck?
 
 @speaker-notes
 
-The left sequence for case D retains its first two residues and differs downstream. The right rubber duck is intentionally fanciful, not a prediction of a new protein or function; no other residues are specified.
+Case D keeps its first two residues and changes the sequence after them. The diagram leaves those later residues unspecified. The rubber duck is a joke. Ask what evidence would tell us about the new protein's shape or function.
 
 === layout: two-panels
 
@@ -408,10 +409,9 @@ The left sequence for case D retains its first two residues and differs downstre
 
 @right
 
-- Wild-type template strand: 3' to 5'; wild-type mRNA: 5' to 3'
-- The inserted template-strand A corresponds to an extra U in the mRNA
-- The reading frame shifts, and the example reaches a stop after Met
-- The source diagram labels this an immediate nonsense outcome
+- Read mRNA from 5' to 3'. Its DNA template runs from 3' to 5'.
+- The extra U in mRNA corresponds to an extra A in the template.
+- The insertion shifts the reading frame. UAA now stops translation after Met.
 
 @citation
 
@@ -431,10 +431,10 @@ Types of point mutations diagram
 
 @right
 
-- One template-strand A and the corresponding mRNA U are missing
+- The diagram shows a missing T in coding DNA and a missing U in mRNA.
+- The corresponding template base is A.
 - The reading frame changes after the deletion
-- The source diagram shows Leu and Ala downstream where the wild-type sequence has Phe and Gly
-- This is a frameshift with extensive missense changes in the example
+- In the new frame, Leu and Ala replace Phe and Gly.
 
 @citation
 
@@ -454,10 +454,10 @@ Types of point mutations diagram
 
 @right
 
-- One three-base template-strand codon is removed; the matching mRNA codon is also absent
-- The source diagram labels the missing codons TTC and AAG
-- The frame stays aligned, but one amino acid is missing from the protein sequence
-- This differs from a one-base deletion, which shifts the downstream frame
+- AAG is missing from both the coding DNA and the mRNA.
+- The missing template triplet is TTC.
+- The protein is one amino acid shorter. The downstream frame stays the same.
+- A one-base deletion shifts the downstream frame.
 
 @citation
 
@@ -510,9 +510,9 @@ Types of point mutations diagram
 
 @right
 
-- What does the pale-blue promoter do, and what is gray RNA polymerase doing now?
+- What does the pale-blue promoter do? What is gray RNA polymerase doing now?
 - Which DNA segment is the transcription unit?
-- Which way are the template strand and new RNA read or built?
+- Which way does RNA polymerase read the template? Which way does it build RNA?
 
 @citation
 
@@ -520,13 +520,13 @@ OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
 
 @speaker-notes
 
-The pale-blue promoter recruits the transcription machinery. Gray RNA polymerase opens the DNA and synthesizes RNA from the template strand. The transcription unit is the downstream DNA segment copied into RNA. RNA polymerase reads the template 3' to 5' and builds the RNA 5' to 3'. The promoter and transcription unit are distinct.
+The pale-blue promoter recruits the transcription machinery. Gray RNA polymerase opens the DNA and copies the template strand into RNA. The transcription unit is the DNA that RNA polymerase copies downstream of the promoter. It reads the template from 3' to 5'. It builds the RNA from 5' to 3'.
 
 === layout: two-panels
 
 @left
 
-![Pre-mRNA processing removes an intron, joins exons, and adds a 5-prime cap and poly-A tail](assets/lect22d-translation_5-mutations/mut22-mrna-processing-recap.drawn.svg)
+![Splicing removes an intron and joins the exons. The mature mRNA has a 5-prime cap and a 3-prime poly-A tail.](assets/lect22d-translation_5-mutations/mut22-mrna-processing-recap.drawn.svg)
 
 @right
 
@@ -539,7 +539,7 @@ OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
 
 @speaker-notes
 
-The exon and intron labels distinguish transcribed regions that remain in mature mRNA from introns removed during processing. The mature mRNA has a 5' cap and a 3' poly-A tail; these modifications support stability and use in translation.
+In this diagram, splicing removes introns and joins the exons. The mature mRNA has a 5' cap and a 3' poly-A tail. Both modifications help stabilize the mRNA and support translation.
 
 === layout: two-panels
 
@@ -559,7 +559,9 @@ OpenStax Biology 2e, 15.1 (CC BY-NC-SA 4.0); original recap diagram.
 
 @speaker-notes
 
-The red strand is mRNA, and its three-base units are codons. A tRNA anticodon pairs with a complementary mRNA codon; each tRNA carries an amino acid. Codons are read along mRNA 5' to 3', and the peptide grows from its amino (N) end toward its carboxyl (C) end. The A site receives an aminoacyl-tRNA, the P site holds the tRNA carrying the growing chain, and the E site is where an uncharged tRNA exits.
+The red strand is mRNA. Its three-base units are codons. A tRNA anticodon pairs with a complementary codon. The ribosome reads the mRNA from 5' to 3'. The peptide grows from its amino (N) end toward its carboxyl (C) end.
+
+During elongation, the A site receives a charged tRNA. The P site holds the tRNA carrying the growing chain. An empty tRNA leaves through the E site.
 
 === layout: multiple-choice
 
@@ -580,16 +582,16 @@ Which characteristic of the genetic code lowers the likelihood of mutation leadi
 
 @question
 
-A frameshift mutation
+Which change defines a frameshift mutation?
 
 - A)	replaces one amino acid with another.
 - B)	removes part of the protein.
-- C)	introduces a section of amino acids not normally found.
+- C)	changes how downstream bases are grouped into codons.
 - D)	joins two different proteins.
 
 @answer
 
-[Answer\: C]{color=red}
+[Answer\: C. The new codons can specify different amino acids or an early stop.]{color=red}
 
 === layout: multiple-choice
 
@@ -612,9 +614,9 @@ A point mutation that changes a codon specifying an amino acid into a stop codon
 
 @body
 
-- A mutation changes DNA; its translation outcome depends on codons and reading frame.
+- A DNA mutation can change the codons or the reading frame.
 - Substitutions can leave a sequence unchanged, replace an amino acid, or create an early stop.
-- One-base insertions or deletions can shift the frame; three-base insertions or deletions change sequence length without shifting it.
+- One-base insertions or deletions in the coding sequence shift the frame. Three-base insertions or deletions change the length and preserve the downstream frame.
 - Sequence changes and changes in protein function are distinct claims.
 
 === layout: theend

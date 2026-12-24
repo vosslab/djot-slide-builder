@@ -39,17 +39,17 @@ In Lecture 09C, a channel let ions move down their electrochemical gradient. Her
 
 @speaker-notes
 
-Use this as a quick orienter, not a graded check before naming the mechanisms. Leave their drawings open while the cases build. Some ligands, such as aldosterone, can themselves cross, which we will show next.
+Use these ungraded drawings before naming the mechanisms. Ask students to keep the drawings open as we work through the examples. Next we'll see how aldosterone crosses the membrane.
 
 === layout: big-image
 
 @image
 
-![Three stages of cell signaling](assets/lect15c-cell_comm_2-reception/stages-reception-response.drawn.svg)
+![A ligand binds at the cell surface, intracellular molecules relay the signal, and the target cell responds](assets/lect15c-cell_comm_2-reception/stages-reception-response.drawn.svg)
 
 @caption
 
-*Three signaling stages:* a signal binds a cell-surface receptor during *reception*, passes through intracellular relays during *transduction*, and activates a target-cell process during *response*.
+During *reception*, a ligand binds its receptor at the cell surface. During *transduction*, molecules relay the signal inside the cell. The *response* is the change in the target cell.
 
 === layout: two-panels
 
@@ -67,7 +67,7 @@ Use this as a quick orienter, not a graded check before naming the mechanisms. L
 
 @speaker-notes
 
-Use the original figure to trace the movement of the steroid and then the receptor complex in this example. Aldosterone is the named example in the next two panels. Receptors can already be nuclear in other examples. Some lipophilic signals use other modes of action.
+Trace the steroid across the membrane and the steroid-receptor complex into the nucleus. The next two panels show aldosterone. In other cases, the receptor may already be in the nucleus, and some lipophilic signals act in other ways.
 
 === layout: big-image
 
@@ -107,7 +107,7 @@ Here the ligand binds outside. Follow it on the drawing, then point to the part 
 
 @caption
 
-The membrane protein changes state. The bound ligand remains outside while the inner face can change its interaction with a relay.
+The bound ligand stays outside. When the receptor changes state, it can interact differently with a relay inside the cell.
 
 === layout: section
 
@@ -131,7 +131,7 @@ The membrane protein changes state. The bound ligand remains outside while the i
 
 @caption
 
-*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6):* agonist occupied, nucleotide-free Gs. The crystallization construct includes a lysozyme fusion and bound antibody fragment. Colors distinguish protein components; this is the whole complex, not an isolated receptor chain.
+*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6).* The receptor holds the agonist. Gs has no nucleotide bound. The crystallization construct includes a lysozyme fusion and a bound antibody fragment. The colors distinguish the proteins in the full complex.
 
 @citation
 
@@ -139,7 +139,7 @@ BIOL 301 rendering with [Goodsell Oxillustrate](https://github.com/vosslab/goods
 
 @speaker-notes
 
-The biological assembly includes the agonist, Gs, receptor, lysozyme fusion and a bound antibody fragment. Gs is nucleotide-free in this captured state, which is between GDP release and GTP binding in the working model. Structure source: Rasmussen et al. (2011), https://doi.org/10.1038/nature10361. Colors distinguish components in the full assembly.
+Point to the agonist in the receptor and use the colors to pick out Gs, the receptor, the lysozyme fusion, and the bound antibody fragment. The structure captures Gs without a nucleotide. In the working model, that state falls between GDP release and GTP binding. Structure source: Rasmussen et al. (2011), https://doi.org/10.1038/nature10361.
 
 === layout: big-image
 
@@ -153,7 +153,7 @@ Ligand binding lets the receptor promote GDP release. GTP binds the G protein, w
 
 @speaker-notes
 
-Follow the arrows across the four panels. The receptor is the switch for GDP-GTP exchange; the G protein is the next relay. The G protein's GTP hydrolysis provides a way to end the active interval.
+Follow the arrows across the four panels. The receptor helps the G protein exchange GDP for GTP. The G protein relays the signal, then ends its active state by hydrolyzing GTP.
 
 === layout: section
 
@@ -272,7 +272,7 @@ Stop here for the Thursday break after students record both their initial and re
 
 @speaker-notes
 
-Resume at 11:00 on this reveal. Re-read the three clues first. Ask why a voltage change by itself would be a poor test for an LGIC. The next case shows how a GPCR can cause ion movement later. Receptor dimerization can be another early RTK readout in this model.
+Resume at 11:00 on this reveal. Re-read the three clues first. Ask whether a voltage change alone would tell us the ligand bound an ion channel. In the next case, a GPCR leads to ion movement later. In this RTK model, students could also look for receptor dimerization.
 
 === layout: one-panel
 
@@ -280,23 +280,23 @@ Resume at 11:00 on this reveal. Re-read the three clues first. Ask why a voltage
 
 @body
 
-An odorant stays outside an olfactory neuron and binds its GPCR. An enzyme inside the cell makes cAMP. The neuron has a cAMP-gated channel.
+An odorant binds a GPCR on an olfactory neuron and stays outside. An enzyme inside that neuron makes cAMP. The neuron also has a cAMP-gated ion channel.
 
 If you measured G-protein activity, cAMP and ion flow, what would change first? Which molecule binds the channel?
 
 @speaker-notes
 
-Give 30 seconds for an individual sketch or list, with a minute to check predictions against the two following artwork slides. This is a simplified, typical mammalian olfactory neuron. Separate the GPCR first event from an ion channel farther along.
+Give students 30 seconds to sketch or list the steps on their own. Give them a minute to check their predictions against the next two drawings. This is a simplified model of a typical mammalian olfactory neuron. Ask what happens at the GPCR and when the ion channel opens.
 
 === layout: big-image
 
 @image
 
-![Olfactory pathway](assets/lect15c-cell_comm_2-reception/olfactory-pathway.drawn.svg)
+![Olfactory neurons in the nasal cavity carry signals toward the olfactory bulb](assets/lect15c-cell_comm_2-reception/olfactory-pathway.drawn.svg)
 
 @caption
 
-*Olfactory pathway:* odorant receptors in the nasal cavity connect sensory input to signals that reach the brain.
+Olfactory neurons in the nasal cavity detect odorants and send signals toward the brain.
 
 @citation
 
@@ -304,13 +304,13 @@ Original vector illustration by the slide author.
 
 @speaker-notes
 
-Walk from the first action at an olfactory receptor on the cilia to signaling toward the olfactory bulb. Let students keep their notes for the cellular relay on the next slide.
+Start at the odorant receptor on the cilia and trace the signal toward the olfactory bulb. Have students keep their notes open for the next slide, which shows the steps inside the neuron.
 
 === layout: big-image
 
 @image
 
-![Olfactory signal-transduction cascade](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.drawn.svg)
+![An odorant activates a receptor, and a G protein and cAMP relay the signal to an ion channel in the same neuron](assets/lect15c-cell_comm_2-reception/olfactory-signal-cascade.drawn.svg)
 
 @caption
 
@@ -322,7 +322,7 @@ Original pathway illustration by the slide author.
 
 @speaker-notes
 
-Point from the odorant at the receptor to the G protein, adenylate cyclase, cAMP, and the gated ion channel. This is one example of a GPCR pathway; the pathway's later steps make the smell information available to sensory neurons.
+Trace the signal from the odorant and its receptor to the G protein, adenylyl cyclase, cAMP, and the ion channel. This GPCR pathway lets the olfactory neuron respond to the odorant. When ions enter, that same neuron depolarizes.
 
 === layout: one-panel
 
@@ -497,7 +497,7 @@ Original BIOL 301 illustration from a PubChem record using RDKit. [FDA, steroid 
 
 @speaker-notes
 
-Keep this as an optional example of receptor binding compared with an organism-level effect. A meaningful potency comparison needs a defined outcome and comparable conditions. See Wilson et al. for receptor binding, https://pubmed.ncbi.nlm.nih.gov/12441365/.
+Use this optional example to compare receptor binding with an effect on the animal. To compare potency, ask what outcome you'd measure and which conditions you'd keep the same. See Wilson et al. for receptor binding, https://pubmed.ncbi.nlm.nih.gov/12441365/.
 
 === layout: two-panels
 
@@ -505,15 +505,15 @@ Keep this as an optional example of receptor binding compared with an organism-l
 
 @left
 
-![A muscle fiber schematic illustrates protein synthesis as a measurable downstream outcome](assets/lect15c-cell_comm_2-reception/muscle-fiber-schematic.drawn.svg)
+![A muscle fiber diagram shows protein synthesis as a response you can measure](assets/lect15c-cell_comm_2-reception/muscle-fiber-schematic.drawn.svg)
 
 - Mamdouh &#8220;Big Ramy&#8221; Elssbiay &#8211;&#160;Mr. Olympia 2020 and 2021
 
 @right
 
-- Fast glycolytic fibers generate short bursts of force and fatigue quickly; they are typically thicker, with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
+- Fast glycolytic fibers generate short bursts of force and fatigue quickly. They are typically thicker, with fewer mitochondria, larger glycogen reserves, and less developed blood supply.
 - Slow oxidative and fast oxidative-glycolytic fibers are also present.
-- Androgen-receptor signaling can alter gene expression; how could that affect muscle-cell protein synthesis?
+- Androgen-receptor signaling can change gene expression. How could that affect protein synthesis in muscle?
 
 @citation
 
@@ -521,7 +521,7 @@ Keep this as an optional example of receptor binding compared with an organism-l
 
 @speaker-notes
 
-Connect androgen-receptor signaling to a measurable muscle outcome. The schematic uses protein synthesis as an example. It depicts a generic fiber. Fast oxidative-glycolytic fibers also exist.
+Use protein synthesis as an example of an outcome you could measure after androgen-receptor signaling. The drawing shows a generic muscle fiber. Remind students that fast oxidative-glycolytic fibers also exist.
 
 === layout: two-panels
 
@@ -680,7 +680,7 @@ BIOL 301 structure drawings and OpenAI-generated odor clues.
 
 @right
 
-![An original schematic shows an odor cartridge array that releases scents in timed sequence](assets/lect15c-cell_comm_2-reception/smell-o-vision-machine.drawn.svg)
+![A row of odor cartridges releases scents in a timed sequence](assets/lect15c-cell_comm_2-reception/smell-o-vision-machine.drawn.svg)
 
 === layout: two-panels
 

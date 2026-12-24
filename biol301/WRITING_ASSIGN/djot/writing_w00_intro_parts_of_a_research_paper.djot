@@ -14,7 +14,7 @@ color-theme: genetics
 @body
 
 - Find the main sections of a research paper.
-- Use the byline and author notes to find who contributed and whom to contact.
+- Find who contributed to a paper and whom to contact. Use the byline and author notes.
 - Use each section to answer a different question.
 - Trace a claim back to its figure and methods.
 
@@ -47,7 +47,9 @@ table. If students name the title or author list, keep those on the board. We'll
 
 @speaker-notes
 
-The four sections after the abstract are often called IMRaD. Open a sample PDF and locate each section. Some journals combine Results and Discussion, place Methods near the end, or put details in the supplement.
+Open a sample PDF. Point out Introduction, Methods, Results, and Discussion. That's IMRaD.
+Some journals combine Results and Discussion. Methods can come near the end, and some details
+may be in the supplement.
 
 === layout: subsection
 
@@ -67,8 +69,8 @@ A title can be short. It can even be accurate. This one manages only one of thos
 
 @speaker-notes
 
-Give students 30 seconds, then compare. Feedback: the title does not name the cells, the
-condition, or what was measured. Ask students to suggest one detail that would help.
+Give students 30 seconds, then compare. The title leaves out the cell type, the condition,
+and what the study measured. Ask students to suggest one detail that would help.
 
 === layout: one-panel
 
@@ -82,9 +84,9 @@ Who led the work? Write a guess and where you would check it.
 
 @speaker-notes
 
-Give students 30 seconds, then share. Feedback: first authors often lead in biology and
-senior authors often appear last, but order alone does not prove each contribution. Check
-the author contributions or notes. Conventions vary.
+Give students 30 seconds, then share. In biology, the first author often leads the work.
+The senior author often comes last. Conventions vary. Check the author contributions or
+notes to see who did what.
 
 === layout: one-panel
 
@@ -98,7 +100,7 @@ N.R. Voss^a, 1^, C.K. Yoshioka^a, 1^, M. Radermacher^b^, C.S. Potter^a^, B. Carr
 
 ^a^ Scripps Research Institute, La Jolla; ^b^ University of Vermont
 
-Who else has a 1? What might it mean? Think first; then compare.
+Who else has a 1? What might it mean? Think first, then compare.
 
 @citation
 
@@ -106,8 +108,8 @@ Who else has a 1? What might it mean? Think first; then compare.
 
 @speaker-notes
 
-Give students a moment to suggest what the 1 means before showing the footnote. Ask who is at
-Vermont and who gets the email: Radermacher and Carragher, respectively.
+Give students a moment to guess what the 1 means before showing the footnote. Who's at
+Vermont? Radermacher. Who gets the email? Carragher.
 
 === include: originals/dog_picker_author_note.djot
 
@@ -142,8 +144,8 @@ What result must the writer add? Write a sentence with a blank for the actual fi
 
 @speaker-notes
 
-Give students 30 seconds, then compare. Feedback: name the measured trait and how the groups
-differed. We have no data here, so do not invent a direction or magnitude.
+Give students 30 seconds, then compare. A result needs the measured trait and how the groups
+differed. Leave the direction and size of the difference blank until you have data.
 
 === layout: one-panel
 
@@ -191,8 +193,8 @@ The instrument remembers. That does not mean the reader can.
 
 @speaker-notes
 
-Give students 30 seconds. Feedback: identify the instrument and its relevant settings, along
-with what was measured. Which details matter depends on the experiment.
+Give students 30 seconds. Ask for the instrument, the settings that matter, and what the study
+measured. Which settings matter depends on the experiment.
 
 === layout: one-panel
 
@@ -206,8 +208,8 @@ Name two details a reader needs to follow the analysis.
 
 @speaker-notes
 
-Give students 30 seconds. Feedback: name the software and version and describe the analysis
-steps. A program name alone does not tell the reader what was done.
+Give students 30 seconds. Ask for the software name and version. What steps did the authors
+take in that program?
 
 === layout: subsection
 
@@ -274,9 +276,9 @@ Where would you look to see the original measurements? Write your route.
 
 @speaker-notes
 
-Give students 30 seconds, then compare. Feedback: follow the in-text citation to the reference
-list, open the cited primary paper, and inspect its results, figure, and legend. A citation
-is a trail, not a guarantee that the claim says what the data say.
+Give students 30 seconds, then compare. Follow the in-text citation to the reference list.
+Open the primary paper and read its results, figure, and legend. The citation tells you where
+to look. Check the measurements to see if they support the claim.
 
 === layout: section
 
@@ -302,8 +304,8 @@ Open [Huang et al., Figure 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC10859913
 
 @speaker-notes
 
-Give pairs time to open the article and figure. Feedback: compare 3.3 and 16.7 mM glucose
-at day 10. The Results describes onset at 8-10 days; the Methods subsection is the static
+Give pairs time to open the article and figure. Compare 3.3 and 16.7 mM glucose at day 10.
+Point out the reported onset at 8-10 days in Results. In Methods, find the static
 glucose-stimulated insulin secretion assay. An organoid models aspects of a tissue. The full
 figure includes other batches and donors.
 

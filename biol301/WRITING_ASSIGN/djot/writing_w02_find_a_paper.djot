@@ -13,8 +13,8 @@ color-theme: genetics
 
 @speaker-notes
 
-Ask everyone to write down the parts they remember. Have students compare with a partner before
-showing the list.
+Ask students to write down the parts they remember. Let them compare with a partner before you
+show the list.
 
 === layout: two-panels
 
@@ -52,7 +52,7 @@ Ask where students would look to find what the authors did and what they found.
 
 - Use PubMed Central for free full text and PubMed to broaden your search.
 - Use an article header to match authors to their labs and read an author note.
-- Check that a paper reports original research and fits W2.
+- Check that a paper reports original research and fits W2. Run Paper snapshot on the paper you choose.
 - Download and submit one complete PDF for approval.
 
 === include: originals/w2_paper_search_steps.djot
@@ -76,8 +76,8 @@ Both are free to search.
 
 @speaker-notes
 
-Both sites are free to search. Ask which one you would start with if you need a free article
-for W2. PubMed Central also includes reviews, so check the paper before you choose it.
+Where would you start if you need a free article for W2? Remind students that PubMed Central
+also has reviews. Check the paper before choosing it.
 
 @citation
 
@@ -95,9 +95,8 @@ for W2. PubMed Central also includes reviews, so check the paper before you choo
 
 @speaker-notes
 
-Do the same search live in both databases. Add gastric to narrow it to studies about the
-stomach. Show students the difference between landing on the full article in PMC and opening
-the record in PubMed. In the PubMed record, follow the "Free in PMC" link when it appears.
+Run the same search live in both databases. Add gastric to look for studies about the stomach.
+Open the full article in PMC and the record in PubMed. Follow "Free in PMC" when you see it.
 
 @citation
 
@@ -113,13 +112,12 @@ the record in PubMed. In the PubMed record, follow the "Free in PMC" link when i
 - Use a publication-date filter to focus on papers within the last 10 years.
 - Use *Free full text* to find papers with a free copy.
 - Try a title search, such as `organoids[ti] AND stomach[ti]`.
-- If you find a good review, check its references for original studies.
+- Find a good review? Check its references for original studies.
 
 @speaker-notes
 
-In the example, [ti] limits each word to the title and AND requires both. If a narrow search
-misses relevant papers, remove a tag or a term. Check the paper itself even if a filter
-suggests it fits.
+In the example, [ti] searches only the title. AND requires both words. If the search misses
+papers on your topic, remove a tag or a term. Open each candidate to check that it fits W2.
 
 @citation
 
@@ -222,13 +220,13 @@ Who gets the email? Which letter points to that author's lab?
 
 @speaker-notes
 
-Let students answer first. Vargas is corresponding author; a points to the Biocomputing Unit
-in Madrid. Ask who else shares a and where Jonic's c points. Order alone does not identify
-correspondence.
+Let students answer first. Vargas is the corresponding author. The a points to the
+Biocomputing Unit in Madrid. Who else shares a? Where does Jonic's c point? Look for the
+corresponding-author note to find out whom to email.
 
 === layout: one-panel
 
-# The Corresponding Author Moved
+# Where Is the Corresponding Author?
 
 @body
 
@@ -246,8 +244,8 @@ Who gets the email? What do the first two names share besides a?
 
 @speaker-notes
 
-Compare with Vargas. Carragher is last and is the corresponding author. Have students find
-both 1s and predict their meaning before the next slide.
+Vargas was first in the other paper. Here Carragher is last and gets the email. Have students
+find both 1s and guess what they mean before the next slide.
 
 === include: originals/dog_picker_author_note.djot
 
@@ -273,7 +271,7 @@ The authors grew organoids from human stomach cells and measured how much insuli
 
 _Towards a better understanding of diabetes mellitus using organoid models_
 
-The authors describe organoid models across several studies and discuss what each model can tell us.
+The authors describe organoid models from several studies. They discuss what each model can tell us.
 
 @citation
 
@@ -347,8 +345,7 @@ Find the Methods behind Figure 2. Then check what you saved.
 
 - It reads like a textbook. The experiments come from several other papers.
 - A systematic review can have Methods for finding and selecting studies.
-- Look for a *review* label in the title or abstract. Use the references to find a primary
-  study for W2.
+- Look for *review* in the title or abstract. Use the references to find a primary study for W2.
 
 @citation
 
@@ -376,29 +373,32 @@ Nice figures help. So do fewer equations, unless you really love math like Dr. V
 
 @speaker-notes
 
-Reviews often read like textbooks. That's part of the appeal! The point of this assignment
-is to learn how to read the harder research articles.
+Reviews often read like textbooks. That's part of the appeal! In W2, you'll practice reading
+the harder research articles.
 
 === include: originals/w2_paper_search_steps.djot
 
 === layout: one-panel
 
-# Try Paper Snapshot
+# Run Paper Snapshot on Your W2 Paper
 
 @body
 
 This year I'll run your W2 papers through my research-paper analyzer,
-[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). You can try it too.
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/).
 
-- Choose the same PDF and select *Analyze PDF*.
-- Compare its article type and a section or figure clue with the paper itself.
+Run Paper snapshot on the paper you choose for W2.
+
+- Choose that paper's PDF and select *Analyze PDF*.
+- Check the analyzer's article type against the paper. Check one section or figure clue too.
 - Find a mismatch? Show your partner the evidence in the paper.
 
 @speaker-notes
 
-Give students a moment to compare the output with the PDF, then discuss with a partner.
-The analyzer can miss or misidentify information; use the paper as evidence. Students
-can practice with the Huang PDF if they are still searching.
+Give students a moment to compare the output with the PDF. Have them discuss what they found
+with a partner. The analyzer can miss things or get them wrong. Use the paper as evidence.
+Students who are still searching can practice with the Huang PDF. Have everyone run Paper
+snapshot on the paper they choose for W2.
 
 === layout: one-panel
 
@@ -417,6 +417,7 @@ Open one paper from your search. Show your partner the evidence.
 | Complete PDF | Open the PDF and find its Methods and Results. |
 
 Passes all four? Keep the paper for approval. If a check fails, try another paper.
+Run Paper snapshot on the paper you choose.
 
 @speaker-notes
 
@@ -463,7 +464,8 @@ hidden: true
 
 @body
 
-Choose a citation table and identify the last rank with at least that many citations.
+Rank the papers from most to fewest citations. Find the last paper whose citation count is at
+least as high as its rank. That rank is the h-index.
 
 === layout: one-panel
 hidden: true
@@ -498,7 +500,7 @@ Use the current report checklist to find one item about a figure and one about R
 - Start in PubMed Central with a topic about cells or molecules.
 - Use PubMed to look for more candidates.
 - Open the full article and check the date, methods, and original data.
-- I'll run your paper through Paper snapshot this year. If you try it, compare its clues with the paper itself.
+- Run Paper snapshot on the paper you choose. Compare its clues with the paper. I'll run it too.
 - Choose one paper and email its complete PDF for approval.
 
 === layout: theend

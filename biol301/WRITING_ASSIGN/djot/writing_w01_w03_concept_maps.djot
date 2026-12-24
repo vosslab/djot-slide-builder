@@ -27,10 +27,10 @@ color-theme: genetics
 
 @body
 
-- For *W1*, choose one of the two abstracts supplied for W1.
+- For *W1*, choose one of the two supplied abstracts.
 - For *W3*, use the abstract from your approved paper.
 
-Make a concept map of ONLY the abstract. Use the paper for assistance.
+Map ONLY the abstract. Use the full paper if you need help.
 
 === include: originals/concept_map_requirements.djot
 
@@ -53,7 +53,7 @@ Plants have roots.
 
 @speaker-notes
 
-Give students time to trace the arrow before reading it aloud. Ask them to follow another branch.
+Give students time to trace the arrow, then read it aloud. Ask them to follow another branch.
 
 === layout: one-panel
 
@@ -61,9 +61,9 @@ Give students time to trace the arrow before reading it aloud. Ask them to follo
 
 @body
 
-![Bird has feathers; feathers provide insulation, but the second link has no arrowhead.](assets/wr_maps/direction_bird_question.drawn.svg)
+![An arrow reads "Bird has feathers." A link reads "Feathers provide insulation" and lacks an arrowhead.](assets/wr_maps/direction_bird_question.drawn.svg)
 
-On your own, find the link with words but no arrowhead. Which way should it point?
+Find the link with words but no arrowhead. Which way should it point? Work on your own.
 
 === layout: one-panel
 
@@ -71,7 +71,7 @@ On your own, find the link with words but no arrowhead. Which way should it poin
 
 @body
 
-![Bird has feathers; feathers provide insulation, with the arrow pointing toward insulation.](assets/wr_maps/direction_bird_answer.drawn.svg)
+![An arrow reads "Bird has feathers." The next arrow reads "Feathers provide insulation" and points toward insulation.](assets/wr_maps/direction_bird_answer.drawn.svg)
 
 Feathers provide insulation. The arrow points from feathers toward insulation.
 
@@ -87,7 +87,7 @@ On your own, revise your arrow and read the link aloud.
 
 @body
 
-![Heart and blood are joined by an unlabeled arrow; blood carries oxygen.](assets/wr_maps/verb_heart_question.drawn.svg)
+![An unlabeled arrow points from heart to blood. The next arrow reads "Blood carries oxygen."](assets/wr_maps/verb_heart_question.drawn.svg)
 
 On your own, add a verb connecting heart to blood. Read the whole link aloud.
 
@@ -97,7 +97,7 @@ On your own, add a verb connecting heart to blood. Read the whole link aloud.
 
 @body
 
-![Heart pumps blood; blood carries oxygen.](assets/wr_maps/verb_heart_answer.drawn.svg)
+![Heart pumps blood. Blood carries oxygen.](assets/wr_maps/verb_heart_answer.drawn.svg)
 
 The heart pumps blood. The verb tells us what the arrow means.
 
@@ -109,7 +109,7 @@ On your own, revise your verb and read the link aloud.
 
 @body
 
-![Stomach and acid are joined by an unlabeled line without an arrowhead; acid aids digestion.](assets/wr_maps/both_stomach_question.drawn.svg)
+![A plain line with no label or arrowhead joins stomach and acid. The next arrow reads "Acid aids digestion."](assets/wr_maps/both_stomach_question.drawn.svg)
 
 On your own, repair the link between stomach and acid. What two things must you add?
 
@@ -119,7 +119,7 @@ On your own, repair the link between stomach and acid. What two things must you 
 
 @body
 
-![Stomach secretes acid; acid aids digestion.](assets/wr_maps/both_stomach_answer.drawn.svg)
+![Stomach secretes acid. Acid aids digestion.](assets/wr_maps/both_stomach_answer.drawn.svg)
 
 The stomach secretes acid. Add *secretes* and point the arrow toward acid.
 
@@ -148,12 +148,12 @@ Plants have roots. Roots absorb water.
 
 @body
 
-![Map of pituitary, kidney, and water balance; ADH is part of a linking phrase between pituitary and kidney.](assets/wr_maps/hidden_concept.drawn.svg)
+![Map of pituitary, kidney, and water balance. The arrow from pituitary to kidney has ADH in its label.](assets/wr_maps/hidden_concept.drawn.svg)
 
 Which concept is hidden in a linking phrase? How could you give it its own bubble?
 
 => appear
-ADH. Split the link: pituitary releases ADH; ADH acts on the kidney.
+Give ADH its own bubble. The pituitary releases ADH. ADH acts on the kidney.
 
 @speaker-notes
 
@@ -201,9 +201,9 @@ Huang et al. (2023). https://doi.org/10.1038/s41556-023-01130-y
 
 @speaker-notes
 
-This sentence paraphrases the W1 abstract choice. Have students point to the words in the
-abstract before they say what belongs in a bubble. Try one arrow from GINS organoids to insulin and label it "release." Ask what did the secreting.
-Glucose was the stimulus.
+This sentence paraphrases one of the W1 abstracts. Ask students to point to the words before
+they name a bubble. Draw an arrow from GINS organoids to insulin and label it "release."
+What released the insulin? What triggered the release? Glucose was the stimulus.
 
 === layout: two-panels
 
@@ -261,7 +261,7 @@ through reproduction. Individual organisms can be alive without reproducing.
 Gao and colleagues used genetic mapping and transgenic plants to study tomato flavor.
 They found that TomLoxC contributes to apocarotenoid production, which contributes to flavor.
 
-Circle three concepts you could put in bubbles. Which words tell you how they're connected?
+Circle three concepts you could put in bubbles. Which words connect them?
 
 @citation
 
@@ -278,7 +278,7 @@ have a place elsewhere on a larger map. Start with the finding here.
 
 @image
 
-![Three bubbles read TomLoxC contributes to apocarotenoid production, which contributes to tomato flavor.](assets/wr_maps/research_tomato.drawn.svg)
+![TomLoxC contributes to apocarotenoid production. Apocarotenoid production contributes to tomato flavor.](assets/wr_maps/research_tomato.drawn.svg)
 
 @caption
 
@@ -310,20 +310,20 @@ BIOL 301 course map, made with [Concept Map Maker](https://vosslab.github.io/con
 
 @speaker-notes
 
-Point out that this is a worked example of the whole abstract, not a student's submission.
-Find TomLoxC in the highlighted branch; students can zoom in on the tomato handout offline, or
-follow the enlarged branch on the next slide. Share the complete `output/concept_maps/` folder as
-"Worked concept maps," or share `output/concept_maps/pdf/w1_2020_1.pdf` on its own.
+This is a worked example of the whole abstract. Point to TomLoxC in blue. Students can zoom
+in on the tomato handout offline or follow the branch on the next slide. Share the complete
+`output/concept_maps/` folder as "Worked concept maps," or share `output/concept_maps/pdf/w1_2020_1.pdf`
+on its own.
 
 === layout: big-image
 
 @image
 
-![TomLoxC was studied with quantitative trait locus mapping; TomLoxC was also studied in transgenic plants; TomLoxC plays a role in apocarotenoid production; apocarotenoid production contributes to tomato flavor.](assets/wr_maps/tomato-branch.drawn.svg)
+![TomLoxC was studied with quantitative trait locus mapping. TomLoxC was also studied in transgenic plants. TomLoxC plays a role in apocarotenoid production. Apocarotenoid production contributes to tomato flavor.](assets/wr_maps/tomato-branch.drawn.svg)
 
 @caption
 
-On your own, point out one method link and one finding link. Then compare with a partner and recheck your choices.
+On your own, find one method link and one finding link. Compare with a partner. Then recheck your choices.
 
 @citation
 
@@ -348,8 +348,8 @@ Choose a link from your abstract. Which words support it? Sketch it or try [Conc
 
 @speaker-notes
 
-W1 uses an abstract from the supplied choices; W3 uses the approved paper's abstract. Map only
-that abstract, with at least 30 bubbles and ten definitions in a separate list. The tool is optional.
+For W1, use one of the supplied abstracts. For W3, use the approved paper's abstract. Map only
+that abstract. Use at least 30 bubbles and list ten definitions separately. The tool is optional.
 
 === layout: one-panel
 
@@ -381,7 +381,7 @@ together increased prediction accuracy.
 
 @body
 
-![Two branches labeled can be predicted by go from clinical AD risk to separate bubbles for amyloid beta misfolding and GFAP.](assets/wr_maps/research_blood.drawn.svg)
+![Clinical AD risk has two arrows labeled "can be predicted by." One points to amyloid beta misfolding. The other points to GFAP.](assets/wr_maps/research_blood.drawn.svg)
 
 The authors use *predict*. What would they have to show to use *cause*?
 
@@ -407,8 +407,8 @@ from their own approved paper.
 
 @body
 
-Pick ten technical words, abbreviations, or short phrases from the abstract that another BIOL 301
-student would probably need to look up.
+Pick ten technical words, abbreviations, or short phrases from the abstract. Choose terms another
+BIOL 301 student would probably need to look up.
 
 Define each in your own words.
 

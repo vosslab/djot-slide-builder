@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Compare three replication models using Meselson-Stahl's evidence.
-- Explain how each parental strand guides a complementary new strand.
-- Trace fork synthesis using strand polarity and polymerase direction.
+- Compare three replication models using evidence from Meselson and Stahl.
+- Explain how each parental strand serves as a template for a new strand.
+- Use the 5&prime; and 3&prime; ends to trace how new strands grow at a fork.
 - Describe replication proteins, proofreading, and repair.
 
 @citation
@@ -39,7 +39,7 @@ OpenStax, _Biology 2e_, sections 14.3-14.6.
 
 Write the complementary base opposite any three bases. Each strand can supply the information for the other one.
 
-After a cell copies DNA, do the original strands stay together, split apart, or mix with new DNA within strands?
+What happens to the old DNA during copying? Do the old strands stay together or separate? Could old and new DNA be mixed within each strand?
 
 @right
 
@@ -47,7 +47,7 @@ After a cell copies DNA, do the original strands stay together, split apart, or 
 
 @speaker-notes
 
-The two strands carry complementary information; they are not identical strings. Reuse the 18B polarity drawing. Keep all three models open until the bands appear.
+The two strands carry complementary sequences. One strand's sequence lets you work out the other's. Reuse the 18B polarity drawing. Keep all three models open until the bands appear.
 
 === layout: big-image
 
@@ -57,7 +57,7 @@ The two strands carry complementary information; they are not identical strings.
 
 @caption
 
-*Three Ways to Inherit the Old DNA.* Compare the DNA strand patterns after one and two replication rounds.
+*Three Ways to Inherit the Old DNA.* Compare where the old DNA ends up after one round and after two rounds.
 
 @citation
 
@@ -71,7 +71,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 Meselson and Stahl followed old DNA in *E. coli*. The old DNA was labeled with heavy nitrogen. New DNA used light nitrogen.
 
-A heavy-heavy duplex and a light-light duplex form bands at different positions. A hybrid is intermediate.
+DNA with two heavy strands bands at a different position from DNA with two light strands. A duplex with one heavy and one light strand bands in between.
 
 @citation
 
@@ -79,7 +79,7 @@ A heavy-heavy duplex and a light-light duplex form bands at different positions.
 
 @speaker-notes
 
-This is density separation of DNA molecules, not a readout of DNA length. We need just the conceptual label switch and density measurements. No protocol is needed.
+The band position tells us the DNA's density. Focus on the switch from heavy to light nitrogen and where each band ends up.
 
 === layout: big-image
 
@@ -89,7 +89,7 @@ This is density separation of DNA molecules, not a readout of DNA length. We nee
 
 @caption
 
-*Read the Three Predictions.* Compare how many DNA density bands each model predicts and where they appear after each round.
+*Read the Three Predictions.* How many bands does each model predict after each round? Where should the bands appear?
 
 @citation
 
@@ -107,7 +107,7 @@ Original course schematic. See [OpenStax, _Biology 2e_, section 14.3](https://op
 - Round 1: one intermediate band.
 - Round 2: light and intermediate bands.
 
-Which model is first ruled out in each round? Support both choices with predicted bands.
+Which model does each round rule out? Compare the bands it predicts with the bands shown here.
 
 @right
 
@@ -141,7 +141,7 @@ Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: wri
 
 @speaker-notes
 
-The band positions summarize the paper's data near rounds one and two. Point out that the intermediate band keeps the same position. The duplexes show one example molecule from each round-two band under the semiconservative model. Trace the heavy strand into the hybrid. One light strand in the all-light duplex was already present before round two.
+The bands summarize measurements near rounds one and two. Point out that the intermediate band stays in the same position. Under the semiconservative model, each drawing shows a molecule from one of the round-two bands. Trace the heavy strand into the hybrid. One strand of the all-light duplex was already there before round two.
 
 === layout: subsection
 
@@ -153,7 +153,7 @@ The band positions summarize the paper's data near rounds one and two. Point out
 
 @left
 
-![Bacterial origins of replication](assets/lect18c-dna_replication/origin-bacterial.drawn.svg)
+![Two forks move away from one origin on a circular bacterial chromosome.](assets/lect18c-dna_replication/origin-bacterial.drawn.svg)
 
 @right
 
@@ -165,17 +165,17 @@ Original course schematics. Concepts: OpenStax, _Biology 2e_, sections 14.4 and 
 
 @speaker-notes
 
-Compare a typical single-origin bacterial chromosome with multiple origins on a eukaryotic chromosome. Helicase opens a region at the start. At either end of the bubble, a fork moves away from the origin.
+Compare one origin on a typical bacterial chromosome with several origins on a eukaryotic chromosome. Helicase opens the DNA. A fork at each end of the bubble moves away from the origin.
 
 === layout: big-image
 
 @image
 
-![Primase and DNA polymerase extend a new strand](assets/lect18c-dna_replication/primer-extension.drawn.svg)
+![Primase makes an RNA primer. DNA polymerase adds DNA at the primer's 3-prime end.](assets/lect18c-dna_replication/primer-extension.drawn.svg)
 
 @caption
 
-*A Primer Gives Polymerase a 3&prime; End.* Primase makes an RNA primer that DNA polymerase can extend from its 3-prime end.
+*A Primer Gives Polymerase a 3&prime; End.* Primase makes an RNA primer. DNA polymerase extends the primer's 3-prime end.
 
 @citation
 
@@ -213,7 +213,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @image
 
-![Thymine is incorporated opposite adenine; one phosphate remains in the DNA backbone, pyrophosphate leaves, and the strand ends in a free three-prime hydroxyl.](assets/lect18c-dna_replication/add18-34.svg)
+![Thymine pairs with adenine. One phosphate joins the DNA backbone, and pyrophosphate leaves. The extended strand has a free 3-prime hydroxyl.](assets/lect18c-dna_replication/add18-34.svg)
 
 @caption
 
@@ -229,8 +229,8 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @body
 
-- The antiparallel structure of the double helix (two strands oriented in opposite directions) affects replication
-- DNA polymerases add nucleotides [*only to the free 3&prime;-end of a growing strand*]{underline=true}; therefore, a new DNA strand can elongate only in the 5&prime; to 3&prime; direction
+- The two DNA strands run in opposite directions. This antiparallel structure affects replication.
+- DNA polymerases add nucleotides [*only to the free 3&prime;-end of a growing strand*]{underline=true}. So a new strand grows only 5&prime; to 3&prime;.
 
 === layout: two-panels
 
@@ -253,7 +253,7 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @speaker-notes
 
-Stop here for the Thursday break. Save the answer and the flipped-fork transfer for after the break. The rule is extend the new strand only at its 3' end. Give students the full two minutes alone and two to compare and mark edits.
+Stop here for the Thursday break. Save the answer and the leftward fork for after the break. The new strand grows only at its 3' end. Give students the full two minutes alone and two minutes to compare and mark edits.
 
 === layout: two-panels
 
@@ -278,7 +278,7 @@ Original course diagram. Concept: OpenStax, _Biology 2e_, section 14.4.
 
 @speaker-notes
 
-On return, let students recover their own drawing for 30 seconds before pointing at the slide. The comparison follows the drawing prompt. Both polymerases travel along their own template 3' to 5'.
+After the break, give students 30 seconds to find their drawings before pointing at the slide. Then compare the drawings with the answer. Both polymerases travel along their templates 3' to 5'.
 
 === layout: one-panel
 
@@ -328,7 +328,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Compare the narrow bracket at 7.7 seconds with the wider bracket at 10.4 seconds. Extra twist builds ahead of helicase, then topoisomerase relieves it. This model shows one bacterial fork with drawn parental DNA and two proteins from separate structures. The timing, scale, and change in turn spacing are illustrative.
+Compare the narrow bracket at 7.7 seconds with the wider one at 10.4 seconds. Extra twist builds ahead of helicase. Then topoisomerase relieves it. The animation shows one bacterial fork. It combines drawn parental DNA with two proteins from separate structures. The timing, scale, and change in turn spacing illustrate the idea.
 
 === layout: big-image
 
@@ -366,7 +366,7 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Replace an Internal Primer With DNA.* DNA polymerase I replaces an RNA primer with DNA, extending from the neighboring fragment's 3-prime end.
+*Replace an Internal Primer With DNA.* DNA polymerase I extends the neighboring fragment's 3-prime end. It replaces the RNA primer with DNA.
 
 @citation
 
@@ -399,7 +399,7 @@ In a bacterial cell, match each observation to one failed job.
 - C. The exposed strands lack RNA primers.
 - D. DNA replaced the primers, but nicks remain.
 
-Choose from primase, DNA ligase, helicase, and single-strand binding proteins. Write four matches and one reason. Use each option once.
+Your options are primase, DNA ligase, helicase, and single-strand binding proteins. Use each option once. Write four matches and give a reason for one.
 
 @citation
 
@@ -407,7 +407,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give 60 seconds alone and 45 seconds to compare or justify a second match solo. Focus on C versus D: one lacks a starting end; the other has finished DNA pieces with a nick.
+Give 60 seconds alone and 45 seconds to compare. Working alone? Use those 45 seconds to explain a second match. Compare C with D. C lacks a starting end. In D, the DNA pieces are already there. What still needs sealing?
 
 === layout: one-panel
 
@@ -444,7 +444,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 A recently added base does not pair correctly.
 
-Many DNA polymerases can remove that nucleotide from the 3&prime; end. DNA synthesis then resumes from the corrected end.
+Many DNA polymerases can remove that nucleotide from the 3&prime; end. The polymerase then resumes copying from the corrected end.
 
 Point to where the enzyme stops extending and starts removing.
 
@@ -474,7 +474,7 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
 @speaker-notes
 
-In E. coli, MutS recognizes and binds the mismatch, MutL coordinates repair proteins, and MutH cuts the unmethylated new strand at a nearby hemimethylated GATC site. The figure shows the eukaryotic counterpart: MSH complexes detect the mismatch, MLH1-PMS2 coordinates repair, excision removes the new-strand segment, a DNA polymerase fills the gap, and ligase seals the nick.
+In _E. coli_, MutS recognizes and binds the mismatch. MutL coordinates repair proteins. MutH cuts the unmethylated new strand at a nearby hemimethylated GATC site. The figure shows the eukaryotic version. MSH complexes detect the mismatch. MLH1-PMS2 coordinates repair. Excision removes a segment of the new strand. DNA polymerase fills the gap. Ligase seals the nick.
 
 === layout: two-panels
 
@@ -482,8 +482,8 @@ In E. coli, MutS recognizes and binds the mismatch, MutL coordinates repair prot
 
 @left
 
-- Damage sources: UV light, chemicals (including cigarette smoke), and radiation such as X-rays.
-- Recognition: enzymes detect damage; a nuclease excises the damaged DNA segment.
+- UV light, chemicals in cigarette smoke, and X-rays can damage DNA.
+- Recognition and removal: enzymes detect the damage. A nuclease cuts out the damaged segment.
 - Resynthesis: DNA polymerase fills the gap.
 - Ligation: DNA ligase seals the nick.
 
@@ -505,7 +505,7 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 - *Internal mismatch left after copying:* mismatch repair.
 - *DNA damage such as a UV-linked dimer:* nucleotide excision repair.
 
-A gap needs an extendable 3&prime; end and a template. At the very end of a linear chromosome, which one can be missing?
+To fill a gap, DNA polymerase needs a 3&prime; end it can extend and a template. Which one can be missing at the end of a linear chromosome?
 
 @citation
 
@@ -570,11 +570,11 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
 @left
 
-- Nucleotide excision repair: after the damaged segment is removed, DNA polymerase fills the gap using the intact strand as its template.
+- DNA polymerase fills the gap after excision. It uses the intact strand as a template.
 
 @right
 
-![DNA polymerase fills an excision gap from the free three-prime end at the left, reading the intact template and extending five-prime to three-prime.](assets/lect18c-dna_replication/repairstrand18-79-ner-synthesis.svg)
+![DNA polymerase starts at the free 3-prime end on the left. It reads the intact template and grows the repaired strand 5-prime to 3-prime.](assets/lect18c-dna_replication/repairstrand18-79-ner-synthesis.svg)
 
 @citation
 
@@ -603,8 +603,9 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 @body
 
 - Semiconservative replication gives each daughter molecule one parental and one new strand.
-- Polymerase extends 5&prime; to 3&prime;, producing continuous leading and discontinuous lagging strands.
-- Primase starts synthesis; polymerases extend; ligase joins fragments. Proofreading, mismatch repair, and nucleotide excision repair address different errors.
+- DNA polymerase extends strands 5&prime; to 3&prime;. At each fork, the leading strand grows continuously. The lagging strand grows in fragments.
+- Primase supplies primers. DNA polymerase extends them, and ligase joins fragments.
+- Proofreading, mismatch repair, and nucleotide excision repair address different errors.
 
 === layout: theend
 

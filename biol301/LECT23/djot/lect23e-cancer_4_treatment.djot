@@ -21,7 +21,7 @@ color-theme: genetics
 - Explain how changes in cell-cycle control can contribute to cancer.
 - Compare treatment approaches by the cellular process or target they address.
 - Distinguish what a T cell recognizes from signals that can weaken its response.
-- Interpret a simple cell-response observation and state what it does and does not show about selectivity.
+- Compare how tumor and healthy cells respond. Explain what the counts tell us about selectivity and what questions remain.
 
 @citation
 
@@ -45,7 +45,7 @@ Write the change in each treated group (30 s). Compare or reread the controls (3
 
 @speaker-notes
 
-Recap the colon lineage, now growing in the liver in the case. Treatment X is deliberately unspecified; these counts establish selectivity in a model, not a mechanism. Let students record a first claim.
+Recall that the colon lineage is now growing in the liver. We leave Treatment X unnamed. Compare how the two cell groups responded in this model and ask what else we'd need to explain how it worked. Give students time to write their first claim.
 
 === layout: one-panel
 
@@ -61,7 +61,7 @@ Keep one line in your case notes: *4. The counts show a difference in selectivit
 
 @speaker-notes
 
-Have students revise 'only tumor cells were affected'. Separate readouts of division and death would help. With final totals alone, say 70 or 20 fewer cells, not that 70 or 20 cells necessarily died.
+Have students revise 'only tumor cells were affected'. We can say there were 70 or 20 fewer cells. To tell whether cells divided less or more cells died, we'd need to measure those processes separately.
 
 === layout: two-panels
 
@@ -75,7 +75,7 @@ Find two healthy tissues in the diagram that a circulating drug can reach.
 
 @right
 
-![Blood circulation links to tumor, gut lining, hair follicle, and blood-forming cells](assets/lect23e-cancer_4_treatment/care23-systemic-chemotherapy-circulation.drawn.svg)
+![Blood vessels reach the tumor, gut lining, hair follicle, and blood-forming cells.](assets/lect23e-cancer_4_treatment/care23-systemic-chemotherapy-circulation.drawn.svg)
 
 @citation
 
@@ -83,7 +83,7 @@ Find two healthy tissues in the diagram that a circulating drug can reach.
 
 @speaker-notes
 
-Ask for gut lining, hair follicles, or blood-forming cells. Local treatment acts in a defined region. Drug exposure and cellular response are separate and can differ between tissue types.
+Ask for gut lining, hair follicles, or blood-forming cells. Local treatment acts in one region. Ask which tissues a drug reaches and how their cells respond. Both can vary by tissue.
 
 === layout: two-panels
 
@@ -105,7 +105,7 @@ Compare this with the circulation diagram. Where would you look for a change in 
 
 @speaker-notes
 
-Read the answer from the visual: nearby cells in the radiation field versus potentially multiple exposed tissues in systemic treatment. Spend 45 seconds.
+Give students 45 seconds. Have them point to nearby healthy cells inside the radiation field. A circulating drug can reach healthy cells in several tissues.
 
 === layout: section
 
@@ -117,7 +117,7 @@ Read the answer from the visual: nearby cells in the radiation field versus pote
 
 @body
 
-![Two panels show a T cell recognizing the same displayed tumor target in both cases; in the first, PD-1 on the T cell binds PD-L1 on the tumor cell and sends an inhibitory signal, while in the second a blocking antibody binds PD-1, reducing that signal so T-cell activity may recover](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
+![In both panels, the T cell recognizes the same target on the tumor cell. First, PD-1 on the T cell binds PD-L1 on the tumor cell and sends a signal that restrains the T cell. Then an antibody binds PD-1 and reduces that signal. T-cell activity may recover.](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
 
 @citation
 
@@ -125,11 +125,11 @@ Read the answer from the visual: nearby cells in the radiation field versus pote
 
 @speaker-notes
 
-Recall the weak response from observation 1. Ask students to follow the same target in both panels. The T cell recognizes it in each. Which second contact changed? An antibody is a protein that binds a particular target. Here, a blocking antibody binds the receptor involved in the restraining contact, reducing that signal. Target recognition stays the same. T-cell activity may recover, but a response is not guaranteed. Removing a normal restraint can also inflame healthy tissue.
+Recall the weak response from observation 1. Ask students to point to the target the T cell recognizes in both panels. Which second contact changed? An antibody is a protein that binds a particular target. Here the antibody binds the receptor that sends the restraining signal. The signal weakens. The T cell still recognizes the same target. T-cell activity may recover. Removing a normal restraint can also inflame healthy tissue.
 
 Optional reference. PD-1 is a receptor on the T cell. PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues.
 
-If asked: If the tumor cell stops displaying the fragment this T cell recognizes, would blocking PD-1 restore that recognition? In this model, no: removing the inhibitory signal cannot supply the missing target.
+If students ask about a tumor cell that stops displaying the fragment, ask whether blocking PD-1 brings the fragment back. The T cell still needs that target to recognize the tumor cell in this model.
 
 === layout: one-panel
 
@@ -154,7 +154,7 @@ For each, say what changes. In B, predict an effect on healthy cells. What remai
 
 @body
 
-- *A:* The antibody blocks a restraining signal; the T cell's target stays the same.
+- *A:* The antibody blocks a restraining signal. The T cell still recognizes the same target.
 - *B:* The new receptor lets the T cell recognize a surface marker.
 - Healthy cells with that marker may also be attacked. Neither approach guarantees a response.
 
@@ -164,7 +164,7 @@ For each, say what changes. In B, predict an effect on healthy cells. What remai
 
 @speaker-notes
 
-The first case changes the strength of a restraining signal while the T cell keeps recognizing the same target. The second adds a receptor that can recognize a surface marker. A healthy cell with that marker may also be attacked. Responses vary in both cases.
+In A, the restraining signal weakens. The T cell keeps recognizing the same target. In B, the new receptor lets the T cell recognize a surface marker. The T cell may also attack healthy cells that carry that marker. Responses vary in both cases.
 
 === layout: one-panel
 
@@ -178,7 +178,7 @@ One comparison sorts cells by the state they are in. How could that help you rea
 
 @speaker-notes
 
-Move straight into the timed exercise. The results belong to a separate fictional model, not Therapy X or any clinical study. Comparing two states is appropriate; the comparison alone cannot establish why they differ.
+Move straight into the timed exercise. These are fictional results from a separate classroom model. Comparing the two cell states can show whether the results differ. To explain why, we'd need more evidence.
 
 === layout: two-panels
 
@@ -207,7 +207,7 @@ Fictional classroom data created for reasoning practice.
 
 @speaker-notes
 
-Give students 2 minutes to commit before they speak with a partner. Ask them to distinguish infection from lysis and to use the comparison rather than repeat a treatment claim. Equal groups of 10 cells received the same test exposure. The counts are invented for reasoning practice, not patient data. The example makes no claim about actual viruses or treatment outcomes.
+Give students 2 minutes to write before they speak with a partner. Have them compare the infection counts and the lysis counts separately. Both groups had 10 cells and the same test exposure. These invented counts let us practice interpreting two observations from the same model. We'd need real data to say how an actual virus or treatment would behave.
 
 === layout: one-panel
 
@@ -225,7 +225,7 @@ Fictional classroom data created for reasoning practice.
 
 @speaker-notes
 
-Invite a pair to read its original conclusion and revision. Emphasize the boundary between describing this small fictional observation and inferring a mechanism. Keep the discussion at the level of cell behavior; do not extend the example to patient care.
+Invite a pair to read its first conclusion and its revision. Ask what happened to the cells in this small fictional sample. What new evidence would they need to explain why it happened? Keep the discussion on cell behavior in the model.
 
 === layout: bookend
 
@@ -247,7 +247,7 @@ Ask students to look at their four notes. Each note should name one observation 
 
 @body
 
-Compare local and systemic action, then look at how a measurement changes when you change the starting point or the population being counted.
+Compare local and systemic action. Look at what happens to a measurement when you change the start date or the people you count.
 
 @speaker-notes
 
@@ -272,9 +272,9 @@ In class, close on Key Takeaways. These next pages are for independent reading a
 
 @speaker-notes
 
-Recall the cell-cycle model from 22E. How could the same division outcome follow from too strong a growth signal or an ineffective checkpoint? Either change can allow division to continue when it should stop. Now compare which cellular processes the approaches on screen address.
+Recall the cell-cycle model from 22E. What happens if the growth signal is too strong? What if the checkpoint fails? In either case, cells can keep dividing when they should stop. Now compare the processes these treatments affect.
 
-Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, photodynamic therapy, and oncolytic viruses. Their targets and evidence vary; this slide does not compare outcomes or recommend treatment.
+Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, photodynamic therapy, and oncolytic viruses. They can have different targets and levels of evidence. Use these examples to compare what each approach targets.
 
 === layout: two-panels
 
@@ -284,11 +284,11 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 - A T cell can be given a new receptor that recognizes a marker on a cell's surface.
 - The new receptor can help the T cell respond to cells with that marker.
-- Some healthy cells share the marker, and responses vary.
+- The T cell may also attack healthy cells with the same marker. Responses vary.
 
 @right
 
-![A T cell with a chimeric antigen receptor binds directly to a surface marker on a target cell, showing that the receptor can recognize a surface target](assets/lect23e-cancer_4_treatment/immun23-car.drawn.svg)
+![A chimeric antigen receptor on a T cell binds directly to a surface marker on a target cell.](assets/lect23e-cancer_4_treatment/immun23-car.drawn.svg)
 
 @citation
 
@@ -296,7 +296,7 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @speaker-notes
 
-CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cell surface. In this simplified model, the receptor binds a marker on the outside of a cell directly, so it changes what the T cell recognizes. That may help trigger T-cell action, but a marker shared by healthy cells can also matter, and response varies. CAR T-cell therapy has been used for some leukemias and lymphomas.
+CAR means chimeric antigen receptor. The new receptor sits on the T-cell surface. In this model, it binds directly to a marker on another cell. That changes what the T cell recognizes and can trigger a response. The T cell may also attack healthy cells with the same marker. Responses vary. CAR T-cell therapy has been used for some leukemias and lymphomas.
 
 === layout: two-panels
 
@@ -310,7 +310,7 @@ CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cel
 
 @right
 
-![A model shows receptor and internal cellular targets for different treatment approaches](assets/lect23e-cancer_4_treatment/immun23-targeted.drawn.svg)
+![The diagram shows a receptor on the cell surface and treatment targets inside the cell.](assets/lect23e-cancer_4_treatment/immun23-targeted.drawn.svg)
 
 @citation
 
@@ -333,7 +333,7 @@ CAR means chimeric antigen receptor. It is a new receptor displayed on the T-cel
 
 @speaker-notes
 
-Treat the examples as conceptual distinctions in cell biology. The infection and lysis exercise uses fictional counts and addresses what can be inferred separately from each outcome.
+Use the examples to compare what happens to cells. In the fictional exercise, we counted infection and lysis separately. Ask what we can learn from each count.
 
 === layout: two-panels
 
@@ -359,8 +359,8 @@ Treat the examples as conceptual distinctions in cell biology. The infection and
 @body
 
 - Screening can change when disease is detected. Diagnostic work investigates whether disease is present.
-- An earlier starting point can lengthen measured survival from diagnosis even when the date of death stays the same.
-- A population comparison of mortality can test for a benefit when groups and follow-up are comparable.
+- When diagnosis happens earlier, measured survival can look longer even if the date of death stays the same.
+- To test whether early detection saves lives, compare cancer mortality in similar groups with comparable follow-up.
 
 @citation
 
@@ -372,7 +372,7 @@ Treat the examples as conceptual distinctions in cell biology. The infection and
 
 @body
 
-The Reproducibility Project: Cancer Biology repeated selected experiments reported in 2010-2012 publications and compared the resulting evidence with the originals.
+The Reproducibility Project: Cancer Biology chose experiments from papers published in 2010-2012. The team repeated those experiments and compared the results with the originals.
 
 - Decide what it would mean to repeat the direction of an effect.
 - Consider what additional information you need to compare the size and uncertainty of the two estimates.
@@ -383,7 +383,7 @@ The Reproducibility Project: Cancer Biology repeated selected experiments report
 
 @speaker-notes
 
-Start with measures, groups, and controls. The scope is the selected experiments, not every cancer result.
+Start with measures, groups, and controls. Keep conclusions tied to the experiments the team repeated.
 
 === layout: theend
 

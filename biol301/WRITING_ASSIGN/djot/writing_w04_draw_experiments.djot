@@ -16,7 +16,7 @@ color-theme: genetics
 - Work backward from a figure or table to the experiment that produced it.
 - Draw and label the steps in an experiment.
 - State the hypothesis tested in each experiment.
-- Write a title in your own words that tells readers what the figure shows.
+- Title a figure or table in your own words. Say what it shows.
 
 === layout: section
 
@@ -35,14 +35,14 @@ color-theme: genetics
 - Draw two labeled cartoons showing what the researchers did.
 - Annotate the matching figures or tables with clarifying labels.
 - Write your own descriptive title for every cartoon and selected figure or table.
-- Above each figure or table, write out the hypothesis the experiment tested. For a descriptive study, write the specific question the researchers addressed.
+- Write the hypothesis above each figure or table. For a descriptive study, write the specific question the researchers addressed.
 
 You will use this work to complete the W5 worksheet.
 
 @speaker-notes
 
-The authors may use the same method in several experiments. For each cartoon, check that
-the steps and comparison match the figure you chose.
+The authors may use the same method in several experiments. Check that each cartoon's steps
+and comparison match the figure or table you chose.
 
 === include: originals/w4_work_through_one_figure.djot
 
@@ -104,8 +104,9 @@ Sketch what produces one point on the graph.
 
 @speaker-notes
 
-Let students underline the material, action, and measurement before showing the answer. This is a fictional example. Keep the question on the graph's actual readout. For a multipanel figure, label which
-panels belong to one experiment before annotating the data.
+Have students underline the material, action, and measurement before showing the answer. The
+example is fictional. Ask what the graph measures. If a figure has several panels, label the
+panels for one experiment before annotating the data.
 
 @citation
 
@@ -131,7 +132,7 @@ Illustrative example; no student report is quoted.
 - Prepare a set of known concentrations.
 - Measure each standard at 595 nm.
 - Plot absorbance against concentration.
-- Use the usable part of the curve to estimate an unknown.
+- Use the curve within its usable range to estimate an unknown concentration.
 
 @citation
 
@@ -175,14 +176,14 @@ Within the usable range, higher BSA concentrations gave higher absorbance readin
 
 *Prediction.* BSA standards with higher concentrations will produce higher absorbance readings.
 
-For a figure that compares treatments, write the hypothesis it tests. For a calibration curve or
-descriptive figure, write the specific question it answers.
+For a figure or table that compares treatments, write the hypothesis it tests. For a calibration
+curve or descriptive result, write the specific question it answers.
 
 @speaker-notes
 
-Ask students to point out the measurement, range, and expected direction in the prediction. Then
-have them read the text around a figure or table in their own paper and write out the hypothesis
-the experiment tested. For descriptive work, have them state what the researchers set out to find out.
+Ask students to find the measurement, range, and expected direction in the prediction. Have them
+read the text around a figure or table in their own paper. What hypothesis did the experiment
+test? For descriptive work, have them write the question the researchers set out to answer.
 
 === layout: section
 
@@ -224,15 +225,15 @@ Can someone follow how the experiment produced the figure?
 
 === layout: two-panels
 
-# Use Two Separate Figures
+# Choose Two Separate Experiments
 
 @left
 
-[*First figure*]{underline=true}
+[*First figure or table*]{underline=true}
 
-Work backward from a result to the experiment that produced it. Mark the inputs, steps, and measurement.
+Work backward from a result to the experiment. Mark the inputs, steps, and measurement.
 
-[*Second figure*]{underline=true}
+[*Second figure or table*]{underline=true}
 
 Pick a different experiment. A repeated method can still support a distinct comparison or question.
 
@@ -248,9 +249,9 @@ Pick a different experiment. A repeated method can still support a distinct comp
 
 @speaker-notes
 
-Give students time to identify two figures from their own paper. A second cartoon must be a
-separate experiment, not the same picture with different colors. Ask what evidence connects
-each cartoon to its figure.
+Give students time to pick two figures or tables from their paper. The second cartoon needs
+its own experiment. Changing the colors won't do it. What connects each cartoon to its figure
+or table?
 
 === layout: one-panel
 
@@ -258,10 +259,9 @@ each cartoon to its figure.
 
 @body
 
-Open one figure or table from your approved paper. Sketch the experiment. Which details would
-you look up in Methods so a classmate could follow the steps and understand the measurement?
-Circle one field-specific word. Find it in the caption or Methods and write a plain-language
-label beside it before you draw.
+Open one figure or table from your approved paper. Circle one technical term. Look it up in the
+caption or Methods and write a plain-language label beside it. Then sketch the experiment.
+Which details from Methods would help a classmate follow the steps and understand the measurement?
 
 @speaker-notes
 
@@ -279,7 +279,7 @@ analysis. If a detail is missing, write the question beside the sketch.
 
 @image
 
-![Two schematic views show one leaf at a first and a later observation, without a time interval or measurements.](assets/wr_drawings/leaf_diagnose.drawn.svg)
+![Two drawings show the same leaf at different times. The drawing gives no elapsed time or measurements.](assets/wr_drawings/leaf_diagnose.drawn.svg)
 
 @caption
 
@@ -287,9 +287,9 @@ What can you tell from this drawing? What crucial information is missing?
 
 @speaker-notes
 
-Give students a minute to write an individual diagnosis. Ask them to compare answers with a
-partner and propose exactly where to add a label. The drawing does not say how much time elapsed
-or what was measured. It is a fictional classroom example, not a student's work.
+Give students one minute to write what's missing on their own. Have them compare with a
+partner. Where would they add a label? Ask for the time between observations and what was
+measured. This is a fictional classroom example.
 
 === layout: one-panel
 
@@ -312,22 +312,22 @@ Do not assume that leaf size in the schematic represents measured scale.
 
 @image
 
-![The same schematic leaf is labeled day 0, 4 centimeters and day 14, 7 centimeters; blade length is measured from base to tip.](assets/wr_drawings/leaf_revealed.drawn.svg)
+![Day 0 shows a leaf 4 centimeters long. Day 14 shows the same leaf at 7 centimeters. Measure blade length from base to tip.](assets/wr_drawings/leaf_revealed.drawn.svg)
 
 @caption
 
-One possible repair: compare it with yours. Which added labels make the observation reproducible?
+Compare this repair with yours. Which labels would help someone repeat the observation?
 
 @speaker-notes
 
-The values and timing are fictional. The two lengths describe this illustrative leaf, not a
-population or a cause of growth. Have students revise their own labels if needed.
+The values and timing are fictional. The two lengths describe one leaf. Ask what else we'd
+need to explain why it grew or say how other leaves grow. Let students revise their labels.
 
 === layout: big-image
 
 @image
 
-![Two fictional field notes: A says birds visited a tree; B records three visits in the first ten minutes and seven in the next ten minutes.](assets/wr_drawings/visits_contrast.drawn.svg)
+![Two fictional field notes. Note A says birds visited a tree. Note B records three visits in the first ten minutes and seven in the next ten minutes.](assets/wr_drawings/visits_contrast.drawn.svg)
 
 @caption
 
@@ -335,9 +335,9 @@ Which note lets a reader compare the observations? What can it not tell you?
 
 @speaker-notes
 
-Students choose A or B independently, then explain to a partner. B identifies a count and time
-windows; neither note establishes why visits changed. These counts are invented for practice.
-Ask students to add a measurement and units to one of their own cartoons.
+Have students choose A or B on their own, then explain their choice to a partner. B gives the
+number of visits in each time window. We still can't tell why the number changed. These counts
+are made up for practice. Ask students to add a measurement and units to one of their cartoons.
 
 === layout: section
 
@@ -364,9 +364,9 @@ Open the file you're about to send. Is it upright? Can you read your smallest la
 @body
 
 - Two experiments, two labeled cartoons. Can a classmate follow both?
-- Did you annotate each figure or table? Give each one and each cartoon a title in your own words.
-- What hypothesis did that experiment test? Write it above the figure. For descriptive work, give the question.
-- Save your cartoons and figures. You'll need them again in W5.
+- Annotate each figure or table. Title each one and each cartoon in your own words.
+- Above each figure or table, write the hypothesis it tests. For descriptive work, give the specific question.
+- Save your cartoons and the figures or tables. You'll need them again in W5.
 
 === layout: theend
 

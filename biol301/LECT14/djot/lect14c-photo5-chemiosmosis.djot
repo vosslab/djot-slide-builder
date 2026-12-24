@@ -32,7 +32,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-An organelle sketch puts ATP on the high-H^+^ side and sends H^+^ through ATP synthase from low to high.
+An organelle sketch shows H^+^ flowing from low to high through ATP synthase. It puts ATP on the high-H^+^ side.
 
 {table-style=comparison}
 | Organelle | Membrane | High-H^+^ side | Other side |
@@ -40,11 +40,11 @@ An organelle sketch puts ATP on the high-H^+^ side and sends H^+^ through ATP sy
 | Mitochondrion | Inner membrane | Intermembrane space | Matrix |
 | Chloroplast | Thylakoid membrane | Lumen | Stroma |
 
-Correct both arrows. Use this form: high-H^+^ side &#8594; membrane &#8594; side where ATP forms.
+Correct the proton arrow in each organelle. Show the membrane H^+^ crosses and the side where ATP forms.
 
 @speaker-notes
 
-Give 45 seconds to draw or type both routes and mark where ATP forms. Allow 60 seconds for partners to compare or for a solo check, then 30 seconds to revise. The rule is downhill along the electrochemical gradient. The table names the high-concentration side in these organelles under ATP-making conditions.
+Give 45 seconds to draw or type both routes and mark where ATP forms. Give partners 60 seconds to compare or check on their own. Allow 30 seconds to revise. H^+^ flows down its electrochemical gradient. The table shows where H^+^ concentration is higher while these organelles make ATP.
 
 === layout: two-panels
 
@@ -68,7 +68,7 @@ ADP + P~i~ &#8594; ATP in the stroma.
 
 @speaker-notes
 
-Feedback: ATP synthase spans the membrane. ATP is made on the side where protons exit the enzyme. The claim reverses proton flow in both organelles: protons move from the intermembrane space to the matrix and from the thylakoid lumen to the stroma. The gradient stores potential energy, and ATP synthase uses that energy to phosphorylate ADP.
+ATP synthase spans the membrane. It makes ATP on the side where protons exit. The sketch reverses proton flow in both organelles. Follow protons from the intermembrane space into the matrix. In chloroplasts, follow them from the thylakoid lumen into the stroma. The gradient stores potential energy. ATP synthase uses that energy to phosphorylate ADP.
 
 === layout: one-panel
 
@@ -78,7 +78,7 @@ Feedback: ATP synthase spans the membrane. ATP is made on the side where protons
 
 ![In both organelles, protons build up above the membrane and move down through ATP synthase. ATP forms below in the matrix or stroma](assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg)
 
-High H^+^ is above each membrane. Follow the downward arrow through ATP synthase to the compartment where ATP forms.
+H^+^ concentration is higher above each membrane. Follow the downward arrow through ATP synthase. Where does ATP form?
 
 @citation
 
@@ -86,7 +86,7 @@ Original BIOL 301 course diagram.
 
 @speaker-notes
 
-Recall the same orientation from 12B. Both diagrams are membrane cross sections. In a human muscle mitochondrion oxygen accepts electrons, forming water. In the chloroplast diagram, the light-driven system gets electrons by oxidizing water. The same use of a proton gradient works with very different electron pathways.
+Recall the same orientation from 12B. Both diagrams are membrane cross sections. In a human muscle mitochondrion, oxygen accepts electrons and forms water. In the chloroplast, the light-driven system gets electrons from water oxidation. The electron pathways differ. ATP synthase uses a proton gradient in both organelles.
 
 === layout: one-panel
 
@@ -94,7 +94,7 @@ Recall the same orientation from 12B. Both diagrams are membrane cross sections.
 
 @body
 
-A lit thylakoid has a route that lets H^+^ leak from the lumen into the stroma. Electron flow continues, but the gradient gets smaller.
+A thylakoid in the light has a leak. H^+^ leaks from the lumen into the stroma. Electrons keep flowing as the gradient gets smaller.
 
 Predict ATP output compared with an intact thylakoid. Give the two steps from the leak to your answer (30 seconds).
 
@@ -103,7 +103,7 @@ ATP output drops. The leak bypasses ATP synthase and weakens the gradient that d
 
 @speaker-notes
 
-Ask one student to name the first changing quantity. ATP output falls under these conditions. It need not immediately reach zero if a gradient remains. Keep the example about this modeled bypass, with no claim about a universal change in electron flow. Ask where the remaining ATP can be used.
+Ask a student which quantity changes first. ATP output falls. If a gradient remains, ATP production can continue. Electron flow continues in this model. Ask where the remaining ATP can be used.
 
 === layout: section
 
@@ -111,7 +111,7 @@ Ask one student to name the first changing quantity. ATP output falls under thes
 
 @speaker-notes
 
-The full light-reaction and membrane drawings are available for study. After the leak transfer, go to Key Takeaways and ask where the Calvin cycle can use the ATP.
+Use the full light-reaction and membrane drawings for study. In class, go to Key Takeaways after the proton leak question. Ask where the Calvin cycle can use the ATP.
 
 === layout: big-image
 
@@ -129,7 +129,7 @@ Original BIOL 301 course schematic.
 
 @speaker-notes
 
-Match the lumen and stroma to the comparison slide. Ask students to point out the two routes that raise lumen H^+^, then follow the dashed return arrow and point to the stroma-facing ATP synthase head. NADPH also forms in the stroma. The solid arrows show electrons passing through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc) between the photosystems. Membrane layout, protein positions, and sizes are schematic.
+Match the lumen and stroma to the comparison slide. Have students find both routes that add H^+^ to the lumen. Then follow the dashed arrow to the stroma-facing head of ATP synthase. NADPH also forms in the stroma. Follow the solid arrows between the photosystems. Electrons pass through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc). Membrane layout, protein positions, and sizes are schematic.
 
 === layout: two-panels
 
@@ -139,10 +139,10 @@ Match the lumen and stroma to the comparison slide. Ask students to point out th
 
 In this view the lumen lies below PSII and PSI.
 
-- *PSII:* water supplies electrons and releases O~2~ and H^+^.
-- *Electron transport:* H^+^ moves from stroma into lumen.
-- *PSI:* light boosts electrons for NADPH production.
-- *ATP synthase:* H^+^ returns to stroma, driving ATP synthesis.
+- *PSII* splits water. That supplies electrons and releases O~2~ and H^+^.
+- *Electron transport* moves H^+^ from stroma into lumen.
+- Light raises electron energy at *PSI*. Those electrons go on to help make NADPH.
+- H^+^ returns to the stroma through *ATP synthase*. The enzyme makes ATP.
 
 @right
 
@@ -154,7 +154,7 @@ Rao, Ryan, and Fletcher, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.or
 
 @speaker-notes
 
-Point to the enclosed space between the two membrane cross sections. The previous schematic showed a single membrane wall with the lumen above it. Figure 8.17 shows both walls, with electron transport in the upper one and ATP synthase in the lower one. Follow the arrow from lumen to stroma in both views. PSII replaces lost electrons by splitting water. The released O~2~ leaves and protons contribute to the lumen gradient. Electrons pass through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc) toward PSI. At PSI, light re-energizes electrons. Ferredoxin (Fd) carries them to NADP^+^ reductase, which uses stroma protons to reduce NADP^+^ to NADPH.
+Point to the enclosed space between the two membrane walls. The previous schematic showed one wall with the lumen above it. Figure 8.17 shows electron transport in the upper wall and ATP synthase in the lower one. Follow the arrow from lumen to stroma in both views. PSII splits water to replace lost electrons. O~2~ leaves. The released protons help build the gradient. Electrons pass through plastoquinone (PQ), cytochrome b~6~f, and plastocyanin (Pc) toward PSI. At PSI, light raises electron energy again. Ferredoxin (Fd) carries the electrons to NADP^+^ reductase. The enzyme uses a proton from the stroma to reduce NADP^+^ to NADPH.
 
 === layout: two-panels
 
@@ -168,7 +168,7 @@ Point to the enclosed space between the two membrane cross sections. The previou
 
 ![Thylakoid cross-section showing photosystems and electron carriers in the membrane and ATP synthase spanning it](assets/lect14c-photo5-chemiosmosis/thylakoid-membrane-detail.drawn.svg)
 
-Electron carriers sit in the membrane; ATP synthase spans it and provides the proton return path.
+This view shows carriers in the membrane. ATP synthase spans the membrane. Protons return to the stroma through it.
 
 @citation
 
@@ -188,13 +188,13 @@ Protein shapes and positions in this cross-section are schematic.
 
 @right
 
-- Stacked thylakoid regions are *grana*; unstacked membranes connect them as *stroma lamellae*.
-- Photosystem II is enriched in grana; photosystem I and ATP synthase are enriched in unstacked regions and margins.
-- Cytochrome b~6~f occurs in both regions; positions in the diagram are schematic.
+- Stacked thylakoid regions are *grana*. Unstacked membranes called *stroma lamellae* connect them.
+- Photosystem II is more concentrated in grana. Photosystem I and ATP synthase are more concentrated in unstacked regions and margins.
+- Cytochrome b~6~f occurs in both regions. The diagram shows approximate positions.
 
 @speaker-notes
 
-Enrichment is schematic; positions and counts are not quantitative.
+The diagram shows which proteins are more common in each region. The positions and counts are illustrative.
 
 === layout: multiple-choice
 
@@ -218,9 +218,9 @@ What are the final products of linear photophosphorylation?
 
 @body
 
-- Follow the membrane: it separates the high-proton and low-proton compartments.
-- ATP appears on the low-proton side where protons exit ATP synthase.
-- Light-powered electron flow makes the thylakoid gradient; chemiosmosis turns it into ATP.
+- The membrane separates compartments with different H^+^ concentrations.
+- ATP synthase makes ATP on the low-H^+^ side, where protons exit.
+- Light-driven electron flow helps build the thylakoid gradient. In chemiosmosis, ATP synthase uses proton flow to make ATP.
 
 === layout: theend
 

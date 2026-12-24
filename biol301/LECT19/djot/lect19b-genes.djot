@@ -44,7 +44,7 @@ OpenStax, _Biology 2e_, sections 14.3-14.5 and 15.1-15.5.
 
 @speaker-notes
 
-Start with the result: the same mutant can fail to grow in one condition and grow in another. Ask what the restored growth could tell us about the missing step. Read wild type as the comparison strain.
+The same mutant may grow with one supplement and fail with another. What does restored growth tell us about the missing step? Use wild type as the comparison strain.
 
 === layout: one-panel
 
@@ -70,7 +70,7 @@ Simplified growth patterns from Srb and Horowitz (1944). https://authors.library
 
 @speaker-notes
 
-Rows are deliberately out of pathway order. Pause before revealing. Ask for a line of evidence: Class II can use citrulline and cannot use ornithine. Class I or arginine alone would leave the order of the two intermediates unresolved. Give one minute for comparing and ask students to mark a revision next to their first answer.
+The table lists the supplements out of pathway order. Pause before the reveal. Ask which rows show that citrulline rescues Class II and ornithine fails to rescue it. Class I's pattern alone leaves the order open. The arginine row alone does too. Give students one minute to compare. Have them mark any revision next to their first answer.
 
 === layout: one-panel
 
@@ -86,7 +86,7 @@ Rows are deliberately out of pathway order. Pause before revealing. Ask for a li
 
 @speaker-notes
 
-Trace Class II from ornithine and stop at the blocked arrow. Start again at citrulline and reach arginine. The arrows mark intervals between measured landmarks. More than one step can lie in each interval. This inference locates a block in the model, but the growth rows alone do not identify the gene or its product.
+Trace Class II from ornithine. Stop at the blocked arrow. Start again at citrulline and follow the arrow to arginine. Each arrow spans an interval between molecules we tested. There may be several steps in one interval. Growth tells us where the pathway stops in this model. We'd need other evidence to identify the gene or its product.
 
 === layout: big-image
 
@@ -96,12 +96,12 @@ Trace Class II from ornithine and stop at the blocked arrow. Start again at citr
 
 @caption
 
-Class III is blocked between citrulline and arginine. The figure models one enzyme per arrow; an interval can contain several steps.
+Class III is blocked between citrulline and arginine. The figure shows one enzyme per arrow. Each interval may contain several steps.
 
 
 @speaker-notes
 
-The complete table shows the wild-type assignments and all three mutant-class inferences: Class I is blocked before ornithine, Class II between ornithine and citrulline, and Class III between citrulline and arginine.
+Use wild type for comparison. Class I is blocked before ornithine. Class II is blocked between ornithine and citrulline. Class III is blocked between citrulline and arginine.
 
 === layout: one-panel
 
@@ -125,7 +125,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Tell viewers to pause. Ask each student to circle the first rescuing molecule and draw the blocked arrow. Ask partners to explain why growth with C alone would tell us less than growth with B. Listen for students who place the defect where the end product is made; show how B rules that out.
+Have viewers pause. Ask students to circle the first molecule that rescues growth and draw the blocked arrow. Ask partners why growth with B tells us more than growth with C alone. If someone places the block at B -> C, ask how the mutant could grow with B.
 
 === layout: one-panel
 
@@ -133,9 +133,9 @@ Tell viewers to pause. Ask each student to circle the first rescuing molecule an
 
 @body
 
-- Mutant X is blocked at A -> B. B and C bypass the block; A cannot.
+- Mutant X is blocked at A -> B. B and C bypass the block. A cannot.
 - Rescue with B shows conversion B -> C still works.
-- This identifies a functional block; it does not prove a gene encodes that enzyme.
+- Growth locates the functional block. We need other evidence to identify the gene and what it encodes.
 
 === layout: two-panels
 
@@ -154,7 +154,7 @@ Tell viewers to pause. Ask each student to circle the first rescuing molecule an
 
 @speaker-notes
 
-One sentence each. The human example brings us back to what a mutation changes in metabolism: in alkaptonuria, impaired breakdown lets homogentisic acid accumulate. Connect the historic experiments without treating the simplified arrows as a complete enzyme map.
+Give each example one sentence. In alkaptonuria, the breakdown of homogentisic acid is impaired. That lets it build up. Connect the historical experiments. Remind students that each arrow may cover more than one enzyme step.
 
 === layout: one-panel
 
@@ -190,7 +190,7 @@ Which example shows that one gene can yield more than one polypeptide?
 
 @body
 
-*Answer: D.* Alternative splicing can produce different mRNAs from one antibody heavy-chain gene, specifying different forms of its polypeptide. A, B, and C describe a defect or variant, but do not show one gene yielding multiple polypeptides.
+*Answer: D.* Alternative splicing can give one antibody heavy-chain gene different mRNAs. Those mRNAs specify different forms of the heavy chain. A, B, and C each describe a defect or variant. We need an example of one gene yielding multiple polypeptides.
 
 === layout: one-panel
 
@@ -202,7 +202,7 @@ Which example shows that one gene can yield more than one polypeptide?
 
 @speaker-notes
 
-Follow the highlighted region from chromosome to DNA, then inspect the gene. The gene includes exons and an intron. The sizes are schematic, not to scale.
+Follow the highlighted region from the chromosome to the DNA. Point out the exons and the intron. The drawing is not to scale.
 
 === layout: one-panel
 
@@ -214,7 +214,7 @@ Follow the highlighted region from chromosome to DNA, then inspect the gene. The
 
 @speaker-notes
 
-Adjacent genes may point in opposite transcription directions. These schematic gene models vary in length and exon-intron structure; their displayed lengths are not a shared-scale comparison.
+Adjacent genes can be transcribed in opposite directions. Compare their lengths and exon-intron patterns. The two gene models use different scales.
 
 === layout: section
 
@@ -249,7 +249,7 @@ Adjacent genes may point in opposite transcription directions. These schematic g
 
 @speaker-notes
 
-Ask students to trace the enzyme behind a pathway step back to RNA and DNA. Then ask how the same trace changes for a gene whose product works as RNA. Do not teach the details of the genetic code here.
+Trace an enzyme in the pathway back to its RNA and DNA. Where would we stop if the product worked as RNA? Save the genetic code for later.
 
 === layout: one-panel
 
@@ -264,7 +264,7 @@ Ask students to trace the enzyme behind a pathway step back to RNA and DNA. Then
 
 @speaker-notes
 
-Take a quick private answer, written or typed. Advance to the cell comparison. If students say eukaryotes are slower, ask which physical compartment the new RNA is in. We are comparing typical bacterial expression and eukaryotic nuclear genes.
+Take a quick private answer on paper or typed. Then show the cell comparison. If students say eukaryotes are slower, ask where the new RNA is. Compare a typical bacterium with a gene in a eukaryotic nucleus.
 
 === layout: one-panel
 
@@ -300,7 +300,7 @@ Skip this section in class and in the recording. Resume at Key Takeaways. The an
 
 @caption
 
-A metabolic pathway converts a starting molecule through intermediates to a product; each step is catalyzed by an enzyme.
+A metabolic pathway takes a starting molecule through intermediates to a product. An enzyme catalyzes each step.
 
 === layout: big-image
 
@@ -310,12 +310,12 @@ A metabolic pathway converts a starting molecule through intermediates to a prod
 
 @caption
 
-Successive supplements rescue progressively more mutant classes: ornithine rescues I, citrulline I and II, and arginine all.
+Ornithine rescues Class I. Citrulline rescues Classes I and II. Arginine rescues all three.
 
 
 @speaker-notes
 
-Across the complete table, wild type grows with or without supplements. Class I grows with ornithine, citrulline, or arginine; Class II grows only with citrulline or arginine; Class III requires arginine. Summarize the ordered rescue pattern so students can infer the precursor-to-product order before seeing the pathway model.
+Wild type grows with or without supplements. Class I grows with ornithine, citrulline, or arginine. Class II grows only with citrulline or arginine. Class III needs arginine. Read those results in order. Have students use them to put the molecules in order before they see the pathway model.
 
 === layout: multiple-choice
 
@@ -342,7 +342,7 @@ According to Beadle and Tatum's hypothesis, how many genes are needed for the pa
 
 Molecule C is the only molecule required for growth.
 
-- Strains mutant for the [gene-encoding enzyme A]{color=red} would be able to grow on medium supplemented with \_\_\_\_\_.
+- Strains mutant for the [gene that encodes enzyme A]{color=red} would grow on medium supplemented with \_\_\_\_\_.
   - A) nutrient A only
   - B) nutrient B only
   - C) nutrient C only
@@ -361,7 +361,7 @@ Molecule C is the only molecule required for growth.
 
 Molecule C is the only molecule required for growth.
 
-- Strains mutant for the [gene-encoding enzyme B]{color=blue} would be able to grow on medium supplemented with \_\_\_\_\_.
+- Strains mutant for the [gene that encodes enzyme B]{color=blue} would grow on medium supplemented with \_\_\_\_\_.
   - A) nutrient A only
   - B) nutrient B only
   - C) nutrient C only
@@ -421,7 +421,7 @@ What is the approximate mean length of the protein-coding region per human prote
 
 @speaker-notes
 
-The 1.2% is the approximate share of the human genome that is protein-coding sequence. Dividing that total by the number of protein-coding genes gives a rough mean coding-region length; it does not estimate full gene length including introns.
+About 1.2% of the human genome is protein-coding sequence. Divide the number of coding bases by the number of protein-coding genes. That gives a rough mean for the coding region alone. Leave introns out.
 
 === layout: two-panels
 
@@ -453,7 +453,7 @@ The 1.2% is the approximate share of the human genome that is protein-coding seq
 
 @caption
 
-A primary transcript is the initial RNA copy of a gene; both diagrams show information flow from DNA to RNA to protein.
+A primary transcript is the first RNA copy of a gene. Both diagrams trace information from DNA to RNA to protein.
 
 === layout: big-image
 
@@ -473,7 +473,7 @@ In eukaryotes, transcription and RNA processing produce mRNA inside the nucleus.
 
 @caption
 
-After RNA processing, mRNA exits the nucleus and is translated by a ribosome into a polypeptide.
+After processing, mRNA leaves the nucleus. A ribosome translates it into a polypeptide.
 
 === layout: bookend
 

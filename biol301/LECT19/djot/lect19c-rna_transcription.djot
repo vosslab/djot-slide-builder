@@ -34,13 +34,13 @@ OpenStax, _Biology 2e_, sections 15.2 and 15.3.
 @body
 
 - The two DNA strands run in opposite directions.
-- RNA polymerase reads DNA 3&prime; to 5&prime; in its direction of travel.
+- RNA polymerase reads the DNA template 3&prime; to 5&prime;.
 - New RNA grows at its 3&prime; end.
 - DNA A pairs with RNA U. DNA T pairs with RNA A. G pairs with C.
 
 @speaker-notes
 
-Hold both hands with fingertips pointing in opposite directions, or trace two arrows on the slide. Recall the growing 3-prime end from replication. Here, one strand is read for the transcription unit. Before calculating the RNA, ask which direction the polymerase can read each strand.
+Point your hands in opposite directions, or trace two arrows on the slide. Remember the growing 3-prime end from replication. RNA polymerase reads one strand per transcription unit. Before students write the RNA, ask which way the polymerase could read each strand.
 
 === layout: one-panel
 
@@ -62,7 +62,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask viewers to pause. Ask students to mark the direction they read the template and write the RNA before talking. Listen for reasoning about strand direction, not just a correct sequence. After the comparison, ask what they revised and why.
+Ask viewers to pause. Have students mark the direction they read the template. Ask them to write the RNA before they talk. Listen for why they chose that strand. After they compare, ask what they revised and why.
 
 === layout: one-panel
 
@@ -70,7 +70,7 @@ Ask viewers to pause. Ask students to mark the direction they read the template 
 
 @body
 
-- The bottom strand is the template; it runs 3&prime; to 5&prime; as polymerase moves right.
+- The bottom strand is the template. It runs 3&prime; to 5&prime; as polymerase moves right.
 - Pair T G A C antiparallel to make RNA 5&prime;-A C U G-3&prime;.
 - The coding strand matches RNA 5&prime; to 3&prime;, except DNA has T where RNA has U.
 
@@ -89,7 +89,7 @@ Mark the template and write the RNA 5&prime; to 3&prime; (1 min).
 
 @speaker-notes
 
-Ask for paper or typed answers. Pause the recording here. Students can underline the strand and mark a left arrow, or write "top/bottom, polymerase goes left" before writing the RNA. Do not turn the page until they have an initial sequence.
+Take written or typed answers. Pause here in the recording. Students can underline the strand and draw a left arrow. They can also write "top" or "bottom" and note that polymerase goes left. Wait for an initial RNA sequence before advancing.
 
 === layout: one-panel
 
@@ -103,7 +103,7 @@ Ask for paper or typed answers. Pause the recording here. Students can underline
 
 @speaker-notes
 
-If a student writes A C U G, their RNA still comes from the first, rightward case. If a student finds the top strand and writes bases from left to right, have them start at the right edge and number the copied bases in time order.
+If someone writes A C U G, that's the RNA from the first, rightward case. If they choose the top strand and read it left to right, have them start at the right edge. Ask them to number the bases as polymerase would copy them.
 
 === layout: one-panel
 
@@ -128,11 +128,11 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
   - Initiation
   - Elongation
   - Termination
-- Sketch a horizontal DNA segment with the promoter at the left. The lower template strand runs 3&prime; (left) to 5&prime; (right). Mark the transcription start relative to the promoter and add an arrow for RNA polymerase's direction. Commit your prediction before advancing.
+- Draw a horizontal DNA segment. Put the promoter on the left. The lower template strand runs 3&prime; (left) to 5&prime; (right). Mark where transcription starts relative to the promoter. Draw an arrow showing where RNA polymerase moves. Record your prediction before advancing.
 
 @speaker-notes
 
-Expected sketch: mark the start point just to the right of the promoter, then draw the RNA polymerase arrow to the right. The lower DNA strand is the template; RNA polymerase reads it 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
+Mark the start just to the right of the promoter. Draw the RNA polymerase arrow to the right. Polymerase reads the lower DNA strand 3&prime; to 5&prime;. It makes RNA 5&prime; to 3&prime;.
 
 === layout: big-image
 
@@ -247,7 +247,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @speaker-notes
 
-Ask for a quick written or typed response, then advance. Use a living-cell context: existing mature mRNAs do not all disappear when transcription stops.
+Ask for a quick written or typed answer. Then advance. In a living cell, some mature mRNAs are still there when transcription stops.
 
 === layout: one-panel
 
@@ -255,7 +255,7 @@ Ask for a quick written or typed response, then advance. Use a living-cell conte
 
 @body
 
-- The direct loss is new transcription by Pol II.
+- Pol II stops making new RNA first.
 - Ribosomes can still translate existing mRNA for a time.
 - A death-cap compound, alpha-amanitin, inhibits RNA polymerase II.
 
@@ -265,7 +265,7 @@ Bushnell, Cramer, and Kornberg (2002). https://doi.org/10.1073/pnas.251664698
 
 @speaker-notes
 
-Keep the example about target and timing. To teach the study readings, note that bacteria and eukaryotes carry out the same core stages with different initiation and termination machinery.
+Ask what alpha-amanitin targets and what stops first. Bacteria and eukaryotes have the same core stages of transcription. They use different machinery to start and stop.
 
 === layout: section
 
@@ -343,7 +343,7 @@ Which is an intermediate, rather than a final product, of gene expression?
 
 @left
 
-- For some genes, including ribosomal RNA (rRNA) and transfer RNA (tRNA) genes, RNA is the final product of gene expression.
+- Some genes have RNA as their final product. Examples include ribosomal RNA (rRNA) and transfer RNA (tRNA) genes.
 - [Messenger RNA (mRNA) carries]{color=red} genetic information from a gene to the ribosome.
 
 @right
@@ -361,7 +361,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @body
 
-![A diagram groups noncoding RNAs by role: rRNA and tRNA in translation, snRNA in RNA processing, and miRNA and some lncRNAs in regulation](assets/lect19c-rna_transcription/tx19-noncoding-rna.svg)
+![Noncoding RNAs by role. Translation: rRNA and tRNA. RNA processing: snRNA. Regulation: miRNA and some lncRNAs.](assets/lect19c-rna_transcription/tx19-noncoding-rna.svg)
 
 @citation
 
@@ -382,15 +382,15 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @speaker-notes
 
-In mammals, RNA polymerase I makes 45S pre-rRNA, which is processed into 28S, 18S, and 5.8S rRNAs. RNA polymerase II also makes most snRNAs and microRNAs, and is the most studied polymerase. In the nucleus, RNA polymerase III makes precursors for tRNAs, 5S rRNA, and some other small RNAs. Plants also have RNA polymerases IV and V, which make RNAs involved in RNA-interference pathways. Mitochondria and chloroplasts have other RNA polymerases; RNA-dependent RNA polymerases also participate in RNA interference.
+In mammals, RNA polymerase I makes the precursor that gives rise to 45S pre-rRNA. Cells process 45S pre-rRNA into 28S, 18S, and 5.8S rRNAs. RNA polymerase II is the most studied. It also makes most snRNAs and microRNAs. In the nucleus, RNA polymerase III makes precursors for tRNAs, 5S rRNA, and some other small RNAs. Plants also have RNA polymerases IV and V. They make RNAs involved in RNA interference. Mitochondria and chloroplasts use other RNA polymerases. RNA-dependent RNA polymerases also take part in RNA interference.
 
 === layout: two-panels
 
 
 @left
 
-- In bacteria, clusters of related genes called [*operons*]{color=red} are transcribed together into one mRNA with multiple open reading frames (ORFs). This is a polycistronic mRNA.
-  - One bacterial mRNA can encode several proteins, often with related functions, such as enzymes for successive steps in a metabolic pathway.
+- In bacteria, RNA polymerase transcribes the related genes in an [*operon*]{color=red} into one mRNA. This polycistronic mRNA has multiple open reading frames (ORFs).
+  - One mRNA can encode several proteins. They often work together. For example, they may catalyze successive steps in a pathway.
 
 @right
 
@@ -427,7 +427,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 - The bacterial consensus motifs shown are -35 *TTGACA* and -10 *TATAAT*.
 - Bacterial promoters can differ from these consensus motifs and still be recognized by sigma.
-- A closer match often supports stronger expression; a more distant match tends to support weaker expression.
+- A closer match often supports stronger expression. A more distant match tends to support weaker expression.
 
 @citation
 
@@ -472,7 +472,7 @@ BIOL 301 course render (Goodsell Oxillustrate). [PDB 7MKO coordinates](https://w
 
 @left
 
-- In *E. coli*, RNA polymerase transcribes about 42 nucleotides per second, while translation proceeds at about 14 amino acids per second.
+- In *E. coli*, RNA polymerase adds about 42 nucleotides per second. A ribosome adds about 14 amino acids per second.
 - DNA replication in *E. coli* proceeds at about 1,000 base pairs per second.
 - Three RNA bases encode one amino acid. How do these rates fit together?
 
@@ -490,7 +490,7 @@ BIOL 301 course render (Goodsell Oxillustrate). [PDB 5FLM coordinates](https://w
 
 Rate data: Proshkin et al. 2010, *PNAS*: https://pmc.ncbi.nlm.nih.gov/articles/pmid/20413502/; *E. coli* DNA replication rate: https://pmc.ncbi.nlm.nih.gov/articles/PMC544003/.
 
-Proshkin et al. report transcription at about 42 nucleotides per second and translation at about 14 amino acids per second in *E. coli*. Since each codon has three RNA bases, these rates correspond to about 14 codons translated per second. The figure shows mammalian RNA polymerase II; the rates are bacterial.
+Proshkin et al. report about 42 nucleotides per second for transcription in *E. coli*. They report about 14 amino acids per second for translation. At three bases per codon, both rates come to about 14 codons per second. The rates are for bacteria. The figure shows mammalian RNA polymerase II.
 
 === layout: one-plus-two-panels
 # Death Caps and Transcription
@@ -514,7 +514,7 @@ Proshkin et al. report transcription at about 42 nucleotides per second and tran
 
 @speaker-notes
 
-Use this ecological example to connect a natural product to the concept of selective polymerase inhibition.
+Connect the mushroom to its toxin. Ask which RNA polymerase alpha-amanitin inhibits.
 
 === layout: one-panel
 
@@ -569,7 +569,7 @@ BIOL 301 drawing from [PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/c
 
 @body
 
-- Check strand direction before pairing bases: the template runs 3&prime; to 5&prime;, and RNA is made 5&prime; to 3&prime;.
+- Check strand direction first. Polymerase reads the template 3&prime; to 5&prime;. It makes RNA 5&prime; to 3&prime;.
 - RNA is complementary to the template and matches the coding strand, except RNA has U where DNA has T.
 - Promoters, polymerases, and termination mechanisms vary, but RNA synthesis follows the same polarity rule.
 

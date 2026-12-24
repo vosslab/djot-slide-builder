@@ -26,7 +26,7 @@ An uncharged solute can pass through this membrane. The two compartments have eq
 | Start | 8 units/L | 2 units/L |
 | Later | 5 units/L | 5 units/L |
 
-Draw or describe the *net* motion at each time. At 5 and 5, can a single molecule still cross?
+Draw or describe the *net* movement at each time. Can one molecule still cross when both sides are at 5 units/L?
 
 @speaker-notes
 
@@ -43,7 +43,7 @@ These are model values for two equal volumes at the same temperature. Allow 30 s
 
 @speaker-notes
 
-Point out that equal opposing rates describe the overall movement. For each permeating uncharged solute, assess its own concentration difference.
+At equilibrium, molecules cross in both directions at the same rate. Look at each uncharged solute's own concentration difference if it can cross the membrane.
 
 === layout: stacked-panels
 
@@ -65,7 +65,7 @@ Which way does water move across the cell membrane? What would happen if water s
 
 @speaker-notes
 
-Use the bright vacuoles as landmarks. The still photo identifies the structures. Their filling and emptying are contextual observations, not motion visible in the image. Give 30 seconds to record an arrow or type a direction and prediction. Ask for the path across the cell membrane before discussing the outlet. Pause here in the recording.
+Point out the two bright vacuoles in the still photo. Tell students that these vacuoles fill and empty. Give 30 seconds to draw an arrow or type the direction and a prediction. Ask first how the water crosses the cell membrane, then how it leaves through the vacuoles. Pause here in the recording.
 
 === layout: one-panel
 
@@ -81,7 +81,7 @@ Use the bright vacuoles as landmarks. The still photo identifies the structures.
 
 @speaker-notes
 
-Ask students to draw the two arrows separately. Hold temperature and other conditions fixed. The simple water-direction rule applies here because the relevant solutes are effectively trapped and the pressure difference does not cancel the osmotic effect. The aquaporin diagram shows what can speed movement along the water path.
+Ask students to draw the entry and exit arrows separately. Hold temperature and other conditions fixed. Treat the relevant solutes as trapped. In this example the pressure difference is too small to stop osmosis. Use the next diagram to show how aquaporins can speed up water movement.
 
 === layout: bookend
 
@@ -104,11 +104,11 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @left
 
-![A four-part membrane channel forms a pore as water molecules pass between the two cell sides](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
+![Water molecules pass through an aquaporin pore from one side of the membrane to the other.](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
 
 @right
 
-![Molecular surface view shows water molecules moving through a narrow aquaporin channel](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
+![Close-up of water molecules in single file within a narrow aquaporin pore.](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
 
 @speaker-notes
 
@@ -137,7 +137,7 @@ Water molecules pass through the narrow, selective aquaporin channel.
 
 @speaker-notes
 
-Water moves toward the higher effective solute concentration. Plant-cell water balance changes vacuole size and turgor.
+In these examples, water moves toward the higher effective solute concentration. In plant cells, water gain or loss changes vacuole size and turgor pressure.
 
 
 === layout: two-panels
@@ -146,19 +146,19 @@ Water moves toward the higher effective solute concentration. Plant-cell water b
 
 @left
 
-![A channel protein transports solute through a pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
+![Solute passes through a channel's open pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
 
 *Channel.* A solute passes through a pore.
 
 @right
 
-![A carrier protein binds and transports solute through a shape change.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
+![A carrier binds solute on one side, changes shape, and releases it on the other side.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
 
 *Carrier.* The protein binds the solute and changes shape.
 
 @speaker-notes
 
-Both routes can allow a solute to move downhill without an energy input from the cell. That's facilitated diffusion. A carrier can also couple uphill movement to another energy source. Ask which picture shows a continuous pore.
+A solute can move downhill through either protein without an energy input from the cell. That's facilitated diffusion. A carrier can also use another energy source to move a solute uphill. Which picture shows a pore all the way across?
 
 === layout: one-panel
 
@@ -175,12 +175,12 @@ Both routes can allow a solute to move downhill without an energy input from the
 
 @body
 
-![Sodium-potassium pump cycle, step 1.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
+![Step 1. Three sodium ions bind to the pump on the cytoplasmic side.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
 
 
 @speaker-notes
 
-Advance these six steps by hand. Keep inside and outside fixed on the screen. Ask which ions will be released on each side. In each cycle, one ATP powers three Na^+^ out and two K^+^ in. Ask for the protein that uses the ATP.
+Advance the six steps by hand. Keep inside and outside in the same places on screen. Ask which ions leave the pump on each side. In each cycle, the pump uses one ATP to move three Na^+^ out and two K^+^ in. Ask which protein uses the ATP.
 
 === layout: one-panel
 
@@ -188,7 +188,7 @@ Advance these six steps by hand. Keep inside and outside fixed on the screen. As
 
 @body
 
-![Sodium-potassium pump cycle, step 2.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
+![Step 2. The pump receives a phosphate from ATP and releases three sodium ions outside.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
 
 
 === layout: one-panel
@@ -197,7 +197,7 @@ Advance these six steps by hand. Keep inside and outside fixed on the screen. As
 
 @body
 
-![Sodium-potassium pump cycle, step 3.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
+![Step 3. Two potassium ions bind to the outward-facing pump.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
 
 
 === layout: one-panel
@@ -206,7 +206,7 @@ Advance these six steps by hand. Keep inside and outside fixed on the screen. As
 
 @body
 
-![Sodium-potassium pump cycle, step 4.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
+![Step 4. The pump loses its phosphate and starts to open inward.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
 
 
 === layout: one-panel
@@ -215,7 +215,7 @@ Advance these six steps by hand. Keep inside and outside fixed on the screen. As
 
 @body
 
-![Sodium-potassium pump cycle, step 5.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
+![Step 5. The pump moves the two bound potassium ions toward the cytoplasm.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
 
 
 === layout: one-panel
@@ -224,7 +224,7 @@ Advance these six steps by hand. Keep inside and outside fixed on the screen. As
 
 @body
 
-![Sodium-potassium pump cycle, step 6.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
+![Step 6. The pump releases the two potassium ions into the cytoplasm.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
 
 
 @speaker-notes
@@ -250,11 +250,11 @@ The two combine to make its *electrochemical gradient*.
 
 @left
 
-A plant cell uses ATP to pump H^+^ out. The H^+^ driving gradient now points in. Sucrose is more concentrated inside. A cotransporter brings both in.
+A pump uses ATP to move H^+^ out of a plant cell. The H^+^ gradient favors movement back in. Sucrose is more concentrated inside. A cotransporter brings both H^+^ and sucrose in.
 
 @right
 
-Draw and label both arrows. Mark down or against each gradient; name the driving force (45 s). Compare or self-check (60 s), then revise or defend (15 s).
+Draw and label both arrows. Mark which solute moves down its gradient and which goes against it. What drives the movement (45 s)? Compare or self-check (60 s), then revise or defend (15 s).
 
 @citation
 
@@ -275,7 +275,7 @@ Give 45 seconds before discussion, 60 to compare, and 15 to revise or defend. Pa
 
 @speaker-notes
 
-Orient outside left, plant cell right. Point to the ATP-powered proton pump first. In the model, the outside H^+^ concentration is higher, and the voltage also favors inward H^+^ movement. Higher H^+^ concentration outside means lower pH there. Point to the separate cotransporter only after students draw their own arrows.
+Outside is on the left. The plant cell is on the right. Point to the proton pump first. H^+^ concentration is higher outside, where the pH is lower. The voltage also favors H^+^ moving in. Wait until students draw their arrows to point out the separate cotransporter.
 
 === layout: one-panel
 
@@ -286,14 +286,14 @@ Orient outside left, plant cell right. Point to the ATP-powered proton pump firs
 {table-style=standard}
 | Protein | What moves? |
 | --- | --- |
-| Pump | ATP moves H^+^ out of the cell. |
-| Cotransporter | H^+^ moves downhill; sucrose moves uphill into the cell. |
+| Pump | The pump uses ATP to move H^+^ out of the cell. |
+| Cotransporter | H^+^ moves downhill. Sucrose moves uphill into the cell. |
 
 ATP supplies energy to the pump. The inward H^+^ gradient drives the cotransporter.
 
 @speaker-notes
 
-The pump uses ATP directly (primary active transport) to move H^+^ out. H^+^ then moves down its gradient through the cotransporter and drives sucrose against its gradient (secondary active transport). If the H^+^ gradient dissipates, sucrose uptake cannot continue uphill. The cotransporter does not hydrolyze ATP directly; it depends on the gradient maintained by the pump. Ask students to revise any answer that calls the cotransporter an ATPase.
+The pump uses ATP directly to move H^+^ out (primary active transport). H^+^ flows back down its gradient through the cotransporter. That flow drives sucrose uphill (secondary active transport). Uphill sucrose uptake stops if the H^+^ gradient disappears. The cotransporter relies on the gradient the pump maintains. It doesn't hydrolyze ATP. Ask students to revise any answer that calls the cotransporter an ATPase.
 
 === layout: one-plus-two-panels
 
@@ -301,7 +301,6 @@ The pump uses ATP directly (primary active transport) to move H^+^ out. H^+^ the
 
 @left
 
-- Cells move substances into or out of the cell in different ways.
 - In [*endocytosis*]{color=red underline=true}, the plasma membrane forms a vesicle around material outside the cell and brings it in.
 - In [*exocytosis*]{color=#000080 underline=true}, a vesicle fuses with the plasma membrane and releases its contents outside.
 
@@ -340,7 +339,7 @@ Mark the high-H^+^ side and the H^+^ return path. If the driving gradient disapp
 
 @speaker-notes
 
-Give 30 seconds to draw or describe the path, then show the takeaways. The outside is high H^+^. H^+^ returns inward through the cotransporter. As the gradient collapses, it can no longer drive sucrose uphill by this route. In 12B and 14C, carry two labels forward: the side where H^+^ accumulates and the return path. The output changes from uphill sucrose transport to ATP production.
+Give 30 seconds to draw or describe the path, then show the takeaways. H^+^ is more concentrated outside and returns through the cotransporter. If the gradient collapses, H^+^ can no longer drive sucrose uphill by this route. In 12B and 14C, track the side where H^+^ builds up and the path back. There, the return flow drives ATP production instead of sucrose uptake.
 
 === layout: reference
 
@@ -377,7 +376,7 @@ Rao, Ryan, Fletcher, Hawkins, and Tag; [OpenStax](https://openstax.org/books/bio
 
 @left
 
-Hydrophilic heads face water; hydrophobic tails meet in the bilayer core.
+Hydrophilic heads face water. Hydrophobic tails meet in the bilayer core.
 
 @right
 
@@ -412,7 +411,7 @@ After [Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Scheme_si
 
 @left
 
-![Two beakers show dye particles spreading across a semipermeable membrane from uneven distribution toward equilibrium](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
+![Water levels start even on both sides of a semipermeable membrane. The level rises on the side with more solute.](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
 
 @citation
 
@@ -587,7 +586,7 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
 
 @speaker-notes
 
-Osmolarity is the number of osmoles per liter of solution. Osmolality is the number of osmoles per kilogram of solvent. These definitions follow NLM MeSH, "Osmolar Concentration." The 1&#160;M NaCl value is an ideal estimate because NaCl does not behave as a perfectly ideal solution at this concentration.
+Osmolarity is osmoles per liter of solution. Osmolality is osmoles per kilogram of solvent. These definitions follow NLM MeSH, "Osmolar Concentration." The value for 1&#160;M NaCl is an estimate. A solution this concentrated does not behave ideally.
 
 === layout: two-panels
 
@@ -633,7 +632,7 @@ Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/C
 - Channel proteins form pathways for particular molecules or ions.
 - Channel proteins include:
   - aquaporins, which help water cross the membrane
-  - *ion channels*, which open or close in response to a stimulus (*gated channels*)
+  - *ion channels*. Some open or close in response to a stimulus (*gated channels*).
 
 === layout: one-panel
 
@@ -646,7 +645,7 @@ Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/C
 
 === layout: one-panel
 
-# *Which of the following distinguishes carrier proteins from channel proteins?*
+# *How Do Carriers Differ from Channels?*
 
 @body
 
@@ -702,7 +701,7 @@ Rao, Ryan, Tag, and Fletcher; [OpenStax](https://openstax.org/books/biology-2e/p
 
 @speaker-notes
 
-Ask students to choose a side and commit before they discuss. The pump moves H^+^ from the cytoplasm to the extracellular fluid. That raises the H^+^ concentration outside, so the extracellular fluid has the lower pH.
+Ask students to pick a side before they discuss. The pump moves H^+^ from the cytoplasm into the extracellular fluid. More H^+^ outside means lower pH there.
 
 === layout: one-panel
 
@@ -738,7 +737,7 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 @body
 
-- In *exocytosis*, a transport vesicle moves to the membrane, fuses with it, and releases its contents outside the cell.
+- In *exocytosis*, a transport vesicle moves to the membrane and fuses with it. The vesicle releases its contents outside the cell.
 - Many secretory cells use exocytosis to release their products.
 
 === layout: one-panel
@@ -805,7 +804,7 @@ After [Magnus Manske](https://commons.wikimedia.org/wiki/File:Nucleus_ER_golgi.j
 
 @body
 
-- Which of the following molecules will diffuse most quickly across a lipid bilayer membrane?
+- Which of these diffuses fastest through the lipid bilayer?
   - A. H~2~O
   - B. O~2~
   - C. H~2~PO~4~^&#8211;^
@@ -816,7 +815,7 @@ After [Magnus Manske](https://commons.wikimedia.org/wiki/File:Nucleus_ER_golgi.j
 
 @question
 
-Which molecule will diffuse most quickly through the lipid bilayer?
+Which of these diffuses fastest through the lipid bilayer?
 
 - A. H~2~O &#8211; polar; oxygen attracts electrons more strongly than hydrogen
 - [B. O]{color=#B47804}[~2~]{color=#B47804} [&#8211; non-polar, atoms share electrons equally]{color=#B47804}
@@ -870,13 +869,13 @@ Both phagocytosis and pinocytosis require energy. In class, explain that phagocy
 @body
 
 - At equilibrium, molecules still cross in both directions.
-- Osmosis changes water balance. Noncrossing solutes help determine tonicity.
+- Osmosis changes water balance. Solutes that can't cross help determine tonicity.
 - In the plant model, H^+^ builds up outside. Its return drives uphill sucrose entry. If the driving gradient collapses, uphill entry by this route stops.
 - Channels and carriers move solutes. Vesicles carry bulk material.
 
 @speaker-notes
 
-End live instruction here. Keep the two compartments, H^+^ return arrow, and output for Unit 2. The root nitrate BPQ is a separate seven-minute practice task. Its voltage and concentration clues belong to that model.
+End the live lesson here. In Unit 2, return to the two compartments, the H^+^ return arrow, and what that flow drives. The root nitrate BPQ is a separate seven-minute practice task with its own voltage and concentration clues.
 
 === layout: theend
 

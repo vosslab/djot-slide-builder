@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Explain how enzymes lower activation energy without changing a reaction's free-energy change.
+- Explain how enzymes lower activation energy while the reaction's free-energy change stays the same.
 - Identify the substrate-binding active site and describe its role in catalysis.
 - Predict how temperature and pH can change enzyme activity.
 - Explain how allosteric regulators can increase or decrease enzyme activity.
-- Interpret inhibitor-rate data and distinguish an inhibition pattern from direct evidence about binding location.
+- Interpret inhibitor-rate data. Explain what separate evidence could show where an inhibitor binds.
 
 @citation
 
@@ -41,7 +41,7 @@ Cooler body regions develop darker coat color.
 @right
 
 - Why are the cooler regions darker? Write a possible enzyme explanation.
-- Think 1 minute; compare or revise solo for 1 minute.
+- Think for 1 minute. Compare or revise solo for 1 minute.
 
 @citation
 
@@ -49,7 +49,7 @@ AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wiki
 
 @speaker-notes
 
-Accept a prediction first. Ask what evidence would connect temperature, enzyme activity, and pigment rather than treating the photograph alone as proof.
+Take a prediction first. Ask what evidence would link temperature, enzyme activity, and pigment. The photo alone cannot establish that link.
 
 === layout: one-panel
 hidden: true
@@ -83,7 +83,7 @@ Part 2: Enzymes
 
 @right
 
-Model assay: same enzyme, pH, and temperature; fixed X when present. Rate: µmol product/min.
+Model assay: same enzyme, pH, and temperature. When X is present, its concentration is fixed. Rate: µmol product/min.
 
 {table-style=standard}
 | Substrate concentration | No X | With X |
@@ -100,7 +100,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask for a written claim before discussion. Interpret the supplied pattern; do not infer a binding site from rate data alone.
+Take a written claim before discussion. Ask what the rates show. What other evidence could locate the binding site?
 
 === layout: big-image
 
@@ -110,11 +110,11 @@ Ask for a written claim before discussion. Interpret the supplied pattern; do no
 
 @caption
 
-*Feedback:* X halves the low-substrate rate (60 to 30), but not the high-substrate rate (90). This pattern is consistent with competitive inhibition.
+*Feedback:* X halves the low-substrate rate (60 to 30). The high-substrate rate stays at 90. This pattern is consistent with competitive inhibition.
 
 @speaker-notes
 
-Ask students to revise their claim, separating what the rate data show from the binding-site evidence still needed.
+Ask students to revise their claim. What do the rates show? What evidence would locate X?
 
 === layout: one-panel
 
@@ -127,7 +127,7 @@ Ask students to revise their claim, separating what the rate data show from the 
 
 @speaker-notes
 
-The table does not locate X. A binding or structural assay comparing X with substrate at the active site could test the model; agreement with the rate pattern alone is not proof.
+The table does not locate X. A binding or structural assay could test whether X and the substrate occupy the same site.
 
 === layout: section
 
@@ -149,7 +149,7 @@ Maltase breaks maltose into glucose. Which molecule is the substrate?
 
 @speaker-notes
 
-Maltose is the substrate. Maltase is the enzyme; glucose is the product.
+Maltose is the substrate, maltase is the enzyme, and glucose is the product.
 
 === layout: section
 
@@ -198,7 +198,7 @@ Where does maltose bind? What products leave? What can the enzyme do next?
 
 @speaker-notes
 
-Maltose binds at maltase's active site and is hydrolyzed into glucose products. The maltase is released unchanged and can bind another maltose molecule.
+Maltose binds at maltase's active site. Maltase hydrolyzes it to two glucose molecules. The products leave. Maltase can bind another maltose molecule.
 
 === layout: one-panel
 hidden: true
@@ -216,7 +216,7 @@ hidden: true
 
 @speaker-notes
 
-A reagent can be a reactant, catalyst, or solvent. A reactant is consumed; a catalyst is regenerated overall. A transition state is not a stable intermediate. Here, maltase releases the products formed from its substrate.
+A reagent can be a reactant, catalyst, or solvent. The reaction consumes a reactant and regenerates a catalyst. A transition state is not a stable intermediate. Here, maltase releases the products made from maltose.
 
 === layout: one-panel
 hidden: true
@@ -245,7 +245,7 @@ Binding alone does not mean a reaction occurs. Cofactors can be inorganic ions o
 
 @caption
 
-Sucrase catalyzes sucrose hydrolysis, producing glucose and fructose. The adjacent cycle shows the enzyme reused after product release.
+Sucrase hydrolyzes sucrose to glucose and fructose. The cycle shows sucrase ready to act again after the products leave.
 
 
 === layout: section
@@ -285,7 +285,7 @@ Complete glucose oxidation has standard &#8710;G&#176;&#8242; = -686 kcal/mol gl
 
 @speaker-notes
 
-The given negative &#8710;G means oxidation releases free energy overall. It does not remove the activation barrier: without ignition or an enzyme, few molecules reach the transition state at a given moment, so oxidation is very slow.
+The negative &#8710;G means glucose oxidation releases free energy. It still has a high activation barrier. Without ignition or an enzyme, few molecules reach the transition state at any moment, so oxidation is slow.
 
 === layout: one-panel
 
@@ -293,9 +293,9 @@ The given negative &#8710;G means oxidation releases free energy overall. It doe
 
 @body
 
-- Activation barrier: the free-energy rise from reactants to the transition state, the pathway's highest point.
+- Activation barrier: the free-energy rise from reactants to the transition state. The transition state is the pathway's highest point.
 - Net free-energy change (&#8710;G): the difference between product and reactant free energies.
-- The barrier describes the peak above the reactants; &#8710;G describes the difference between the endpoints. An enzyme lowers the barrier, not the net change.
+- The barrier describes the peak above the reactants. &#8710;G describes the difference between the endpoints. An enzyme lowers the barrier, not the net change.
 
 === layout: one-panel
 
@@ -358,7 +358,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 => appear
 
-- [Answer\: C]{color=red}. Both reactions begin and end at the same free-energy levels, so their free-energy change is the same. Enzymes lower activation energy but do not change this difference.
+- [Answer\: C]{color=red}. Both reactions have the same starting and ending free energies. Their free-energy change is the same. The enzyme lowers only the activation barrier.
 
 === layout: one-panel
 
@@ -368,7 +368,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 ![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/product-formation.drawn.svg)
 
-The curves are conceptual: enzyme speeds product formation, while both reactions approach a similar plateau.
+In this model, the enzyme speeds product formation. Both curves approach a similar plateau.
 
 === layout: two-over-one-panels
 
@@ -384,8 +384,8 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @bottom
 
-- An enzyme *does not change equilibrium*; equilibrium depends on the free-energy difference between reactants and products.
-- Enzymes facilitate transition-state formation; virtually every cellular reaction is catalyzed.
+- An enzyme *does not change equilibrium*. Equilibrium depends on the difference in free energy between reactants and products.
+- Enzymes help reactants reach the transition state. Enzymes catalyze nearly every cellular reaction.
 
 === layout: big-image
 
@@ -395,7 +395,7 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @caption
 
-*Substrate binding:* The substrate binds at the enzyme's active site, forming an enzyme-substrate complex. The right-hand view shows the substrate in the active site.
+*Substrate binding:* A substrate binds at the active site to form an enzyme-substrate complex. The right panel shows the bound substrate.
 
 === layout: two-panels
 
@@ -458,9 +458,9 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @body
 
-- Enzymes are sensitive to changes in pH, which can affect their activity and stability
-- Each enzyme has an optimum pH at which it functions best
-- pH changes can alter the ionization state of amino acid residues, affecting the enzyme's active site and binding properties
+- pH changes can affect enzyme activity and stability.
+- Each enzyme works best at its optimum pH.
+- pH changes can alter the ionization state of amino acid residues. This can affect the active site and binding.
 
 === layout: one-panel
 
@@ -478,7 +478,7 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @caption
 
-*pH:* Each enzyme has an optimum. Many work best at pH 6-8; pepsin peaks near pH 2, while some intestinal enzymes peak near pH 8.
+*pH:* Each enzyme has an optimum. Many work best at pH 6-8. Pepsin peaks near pH 2. Some intestinal enzymes peak near pH 8.
 
 === layout: one-panel
 
@@ -512,7 +512,7 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 @right
 
-- As temperature increases, collisions between substrates and active sites occur more frequently
+- Warming increases how often substrates collide with active sites.
 - Thermal agitation can denature the protein
 - Each enzyme has an optimal temperature
 
@@ -530,7 +530,7 @@ The curves are conceptual: enzyme speeds product formation, while both reactions
 
 ![One unfolded protein remains inactive while another can refold and restore its active site](assets/lect11b-enzymes/protein-refolding.drawn.svg)
 
-Heat unfolds proteins; recovery varies. Some proteins refold, while cooked egg albumen remains denatured.
+Heat can unfold proteins. Some proteins refold. Cooked egg albumen stays denatured.
 
 === layout: section
 
@@ -563,7 +563,7 @@ AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wiki
 
 @speaker-notes
 
-Return to the opening predictions. Point coloration is a form of partial albinism. An assay would link activity to temperature; the coat alone does not establish the mechanism. The graph illustrates an enzyme response, not measured cat tyrosinase data.
+Return to the opening predictions. Point coloration is a form of partial albinism. The graph is an illustration. Ask how an assay could test the effect of temperature on tyrosinase activity.
 
 === layout: section
 
@@ -644,7 +644,7 @@ Example Supplement Facts values per tablet; 150 servings per container. The sour
 
 @top-left
 
-- Enzyme inhibitors are molecules that interact with enzymes to slow down the reaction rate of the enzymes they affect
+- Enzyme inhibitors interact with enzymes and slow their reaction rates.
 
 @top-right
 
@@ -660,10 +660,10 @@ Example Supplement Facts values per tablet; 150 servings per container. The sour
 
 @body
 
-- [*Competitive inhibitors*]{underline=true} bind to the active site of an enzyme, competing with the substrate
-- [*Non-competitive inhibitors*]{underline=true} bind to another part of an enzyme, causing the enzyme to change shape and making the active site less effective
+- [*Competitive inhibitors*]{underline=true} compete with the substrate for the active site in this model.
+- The [*non-competitive inhibitor*]{underline=true} in this model binds at a separate site. It changes the enzyme's shape and reduces activity.
 
-- Binding away from the active site is one clue; it does not by itself establish a strict kinetic definition of noncompetitive inhibition.
+- The binding site alone cannot establish the kinetic pattern of noncompetitive inhibition.
 
 Which inhibitor competes with substrate at the active site?
 
@@ -688,7 +688,7 @@ Panels show (a) normal binding, (b) competitive inhibition at the active site, a
 
 @speaker-notes
 
-Use the figure's labels as schematic categories. Binding at another site can be allosteric, but that alone does not establish strict noncompetitive inhibition. Allostery describes regulation through a separate site; pure noncompetitive inhibition is a specific kinetic pattern, not a synonym for any away-site binding.
+Use the labels for these models. Allostery describes regulation through a separate site. Pure noncompetitive inhibition describes a specific pattern of reaction rates. The binding site alone cannot establish that pattern.
 
 === layout: two-panels
 
@@ -697,7 +697,7 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 @left
 
 - Chemical chaos would result if a cell&#8217;s metabolic pathways were not tightly regulated
-- A cell does this by switching on or off the genes that encode specific enzymes or by regulating the activity of enzymes
+- A cell can switch enzyme genes on or off. It can also change the activity of enzymes it already has.
 
 @right
 
@@ -719,8 +719,8 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 
 @left
 
-- *Allosteric regulation* may either inhibit or stimulate an enzyme&#8217;s activity
-- Allosteric regulation occurs when a regulatory molecule binds to a protein at one site and affects the protein&#8217;s function at another site
+- *Allosteric regulation* may inhibit or stimulate an enzyme&#8217;s activity.
+- A regulatory molecule binds at one site on a protein and affects its function at another site.
 
 @right
 
@@ -745,7 +745,7 @@ Use the figure's labels as schematic categories. Binding at another site can be 
 
 @caption
 
-In this four-subunit enzyme, an activator stabilizes the active form; an inhibitor stabilizes the inactive form. Regulatory and active sites are distinct.
+In this four-subunit enzyme, an activator stabilizes the active form. An inhibitor stabilizes the inactive form. Regulatory and active sites are distinct.
 
 Which ligand stabilizes the active form? Which stabilizes the inactive form?
 
@@ -760,7 +760,7 @@ Which ligand stabilizes the active form? Which stabilizes the inactive form?
 @body
 
 - In *feedback inhibition*, the end product of a metabolic pathway shuts down the pathway
-- Feedback inhibition prevents a cell from wasting chemical resources by synthesizing more product than is needed
+- The cell saves chemical resources by making only as much product as it needs.
 
 === layout: one-panel
 
@@ -793,7 +793,7 @@ Response reduces the original deviation and returns the condition toward its reg
 
 - Enzyme 1 can bind D. As D accumulates, enzyme 1 becomes inactive.
 
-- Inhibiting enzyme 1 reduces production of B. Existing B and C continue through the pathway, so production of C and D also falls.
+- Inhibiting enzyme 1 reduces production of B. Existing B and C continue through the pathway. As they run low, production of C and D also falls.
 
 === layout: one-panel
 
@@ -829,7 +829,7 @@ Dashed red loops mark end-product inhibition of earlier pathway enzymes.
 
 @speaker-notes
 
-Show the next isoleucine figure, then jump to Key Takeaways. The Study Route gathers the chemical-reaction review, cooperativity extensions, and extra summary figures for later.
+Show the next isoleucine figure. Then jump to Key Takeaways. The Study Route has chemical reactions, cooperativity, and extra summary figures for later.
 
 === layout: big-image
 
@@ -861,7 +861,7 @@ These figures and examples support independent review. Continue to Key Takeaways
 
 @caption
 
-*Chemical reaction:* A chemical reaction rearranges the constituent atoms of a substance to create different substances.
+*Chemical reaction:* A reaction rearranges atoms to create different substances.
 
 === layout: section
 
@@ -922,7 +922,7 @@ Does converting one C~4~H~10~ isomer into the other require a reaction?
 
 @caption
 
-*Chemical reaction:* Chemical reactions involve forming and breaking bonds, rearranging atoms to create different substances. Isomerizations are chemical reactions.
+*Chemical reaction:* Bonds break or form as atoms rearrange into different substances. Isomerizations are chemical reactions.
 
 === layout: big-image
 
@@ -968,7 +968,7 @@ hidden: true
 
 @caption
 
-*Allosteric cooperativity:* Substrate binding at one active site can favor conformational changes that increase binding at other subunits.
+*Allosteric cooperativity:* Substrate binding at one active site can change the enzyme's shape. This can make it easier for substrates to bind at other subunits.
 
 Use the curves: how does substrate binding change as concentration rises?
 
@@ -980,7 +980,7 @@ Use the curves: how does substrate binding change as concentration rises?
 
 @caption
 
-*Cooperativity:* Substrate binding shifts the enzyme toward its active form, making binding at other subunits more favorable.
+*Cooperativity:* Substrate binding favors the active form. Substrates bind more easily at the other subunits.
 
 === layout: one-panel
 
@@ -1080,7 +1080,7 @@ One enzyme catalyzes two reactions. Which is most likely?
 - Identify the active site and explain how substrate binding supports catalysis.
 - Predict how temperature and pH affect enzyme activity.
 - Explain how allosteric regulators can inhibit or stimulate an enzyme.
-- Interpret inhibitor-rate data: high substrate may overcome a competitive-effect pattern, but rates alone do not show where an inhibitor binds.
+- Interpret inhibitor-rate data. A high substrate concentration can reduce a competitive inhibitor's effect. Rates alone do not show where an inhibitor binds.
 
 === layout: theend
 

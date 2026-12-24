@@ -44,7 +44,7 @@ Write each final count and what changed (45 s). Compare or check your arithmetic
 
 @speaker-notes
 
-Start from the previous mutation lesson: we had a sequence change and still needed a functional readout. Today our readouts start with cell behavior. Ask for two counts and the process responsible.
+In the mutation lesson, we saw a sequence change. We still needed to see whether it changed what cells did. Today we start with cell behavior. Ask for the two final counts and which process changed.
 
 === layout: one-panel
 
@@ -61,7 +61,7 @@ Keep one line in your case notes: *1. Net growth rose because fewer cells died.*
 
 @speaker-notes
 
-A common first response is 'B sped up division.' Have students point to 8 in both rows and revise that claim. A snapshot can neither establish the underlying molecular cause nor show persistent loss of control.
+A common first response is 'B sped up division.' Have students point to 8 in both rows and revise that claim. The counts cover one interval. We still need evidence for the molecular cause and whether growth stays outside normal controls.
 
 === layout: one-panel
 
@@ -115,7 +115,7 @@ Ask for the recorded decrease in apoptosis and a repeated observation. A single 
 @left
 
 - A *proto-oncogene* normally helps cells respond to a growth cue.
-- Extra protein or greater activity per molecule can increase the growth signal. An altered gene that promotes excess growth can act as an *oncogene*.
+- More protein can strengthen the signal. So can greater activity per protein molecule. An altered gene that promotes excess growth can act as an *oncogene*.
 - Same amount of protein, stronger signal. Which change fits?
 
 @right
@@ -128,7 +128,7 @@ Original course schematic based on OpenStax 16.7.
 
 @speaker-notes
 
-Ask for 20 seconds of written reasoning. Higher activity per molecule fits; a larger protein amount was ruled out. Hyperactive Ras is an example, not a measured molecular cause for the fictional dishes.
+Ask for 20 seconds of written reasoning. Higher activity per molecule fits because the amount of protein stayed the same. Hyperactive Ras is an example. We would need molecular evidence to make that claim about the dishes.
 
 === layout: two-panels
 
@@ -170,7 +170,7 @@ Write a claim with two observations (2 min). Compare or reread the evidence (2 m
 
 @speaker-notes
 
-Leave the table open for the full five minutes. Students can write or type. Point out that these are new observations in the same fictional model, separate from the first count interval. Use the next slide to check what failed and how more damaged cells could accumulate.
+Leave the table open for the full five minutes. Students can write or type. The first count covered an earlier interval. This time we look at how cells in the same model respond to a stop signal. Use the next slide to check what failed and how more damaged cells could accumulate.
 
 === layout: one-panel
 
@@ -186,7 +186,7 @@ This observation fits *evading growth suppressors*. You would need molecular evi
 
 @speaker-notes
 
-Check that students cite both observations. The first table showed reduced death. This second observation separately tests the stop response; don't collapse the two experiments into one count.
+Check that students cite both findings. The first table showed reduced cell death. The second table tests the response to a stop signal in a separate experiment.
 
 === layout: two-panels
 
@@ -217,7 +217,7 @@ Check that students cite both observations. The first table showed reduced death
 
 @speaker-notes
 
-The 2000 model described the first six items. The later framework groups nine capabilities. Variation among cells, such as that supplied by genome instability, can help some capabilities arise. A single capability or the entire list serves a different purpose from the definition of cancer.
+The 2000 model described the first six items. The later framework groups nine capabilities. Genome instability can increase variation among cells, which can help some capabilities arise. Use the list to describe what cancer cells can do. To define cancer, come back to growth outside normal controls.
 
 === layout: one-panel
 
@@ -225,13 +225,13 @@ The 2000 model described the first six items. The later framework groups nine ca
 
 @body
 
-- Observation 1: Fewer cells died in Dish B, and its descendants later kept dividing after a stop signal.
+- Observation 1: Fewer cells died in Dish B. In a later test, descendants of the survivors kept dividing after a stop signal.
 - Find one claim your evidence supports. Under it, write what you would want to see before calling a solid growth malignant.
 - Bring that second line to Lecture 23.
 
 @speaker-notes
 
-Give 30 seconds to write. A repeat of continued growth supports persistence, and a tissue view showing cells crossing a boundary supports invasion. Hold the case's tissue findings for 23C.
+Give 30 seconds to write. If cells keep growing in a repeat experiment, that supports a claim of persistent growth. If cells from a solid growth cross a tissue boundary, that supports a claim of invasion. Save the tissue findings for 23C.
 
 === layout: bookend
 
@@ -305,9 +305,9 @@ This complete wheel is a reference for the nine capabilities. Ask students to co
 
 - Rework metabolism so glucose carbon can supply materials for cell growth.
 - Weaken immune responses that can kill cancer cells.
-- Switch cell states by changing which genes are expressed, and how much.
+- Switch cell states by changing which genes are expressed or how much they are expressed.
 
-*Five enabling characteristics* help these capabilities arise; genome instability, for example, creates variation on which selection can act.
+*Five enabling characteristics* help these capabilities arise. For example, genome instability creates variation that selection can act on.
 
 @citation
 
@@ -342,7 +342,7 @@ Original course figure; OpenStax, _Biology 2e_, section 16.7.
 
 @speaker-notes
 
-These useful labels focus on a gene's function; regulatory pathways can overlap.
+These labels describe what a gene does. The pathways can overlap.
 
 === layout: one-plus-two-panels
 
@@ -350,8 +350,8 @@ These useful labels focus on a gene's function; regulatory pathways can overlap.
 
 @left
 
-- [Telomeres]{underline=true} are DNA sequences at chromosome ends. They often shorten as cells divide, which can contribute to replicative limits.
-- [Telomerase]{underline=true} can maintain telomeres in some cells; this can support the capability of replicative immortality, but its activity alone does not make a cell cancerous.
+- [Telomeres]{underline=true} are DNA sequences at chromosome ends. They often shorten as cells divide. This can help explain why cells stop dividing.
+- [Telomerase]{underline=true} can maintain telomeres in some cells. This can support replicative immortality. A cell can have telomerase activity without being cancerous.
 
 @top-right
 
@@ -391,12 +391,12 @@ Give the question before the chart if revisiting it in class. The 2020 and 2019 
 
 @left
 
-![U.S. cancer death counts rose while age-adjusted rates fell in 2019-2020](assets/lect22e-cancer_1_defined/c22e-rate-vs-count.drawn.svg)
+![U.S. cancer deaths rose from 2019 to 2020. The age-adjusted cancer death rate fell.](assets/lect22e-cancer_1_defined/c22e-rate-vs-count.drawn.svg)
 
 @right
 
 - The age-adjusted rate fell from 146.2 to 144.1 per 100,000.
-- A count gives the total deaths. A rate gives a common population scale, with age adjustment weighting the populations to a common age distribution.
+- A count gives the total deaths. Here the rate is deaths per 100,000. Age adjustment uses the same age distribution for both years.
 - Counts and rates can therefore move in different directions.
 
 @citation

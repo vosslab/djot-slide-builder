@@ -16,7 +16,7 @@ color-theme: genetics
 
 @image
 
-![OpenStax mouse embryo foot histology and a schematic model of interdigital apoptosis and digit separation](assets/lect16b-cell_comm_5-cell_death/interdigital-evidence-model.svg)
+![A mouse embryo foot micrograph shows tissue between developing toes. A model shows digit separation after apoptosis.](assets/lect16b-cell_comm_5-cell_death/interdigital-evidence-model.svg)
 
 @caption
 
@@ -39,7 +39,7 @@ The micrograph shows one stage of the mouse foot. The model shows how tissue bet
 
 @speaker-notes
 
-If students need the illustration while writing, use the previous page as the pause frame and read the prompt aloud or paste it in chat. The illustrated progression is a model. Offer a text alternative: the micrograph shows a tissue bridge between developing toes at one time, and the schematic proposes loss of that bridge. Ask what they still need to observe to support death rather than cell relocation.
+If students need the illustration while they write, pause on the previous slide and read the prompt aloud or paste it in chat. Give them a text description if needed. The micrograph shows a bridge of tissue between developing toes at one time. The model shows how that bridge could disappear. Ask how they would tell whether the cells died or moved away.
 
 === layout: one-panel
 
@@ -54,7 +54,7 @@ If students need the illustration while writing, use the previous page as the pa
 
 @speaker-notes
 
-Ask what could distinguish disappearance by death from cells moving away. Seeing cells die in place would help. Morphology is supporting evidence. To identify the cause, compare samples with and without a candidate signal and look for a change in a downstream readout. For published evidence of characteristic cellular changes and DNA fragmentation, see https://pubmed.ncbi.nlm.nih.gov/7604973/. In Lecture 22E ask whether a cell count by itself can separate increased division from decreased death.
+Ask how students could tell whether the cells died or moved away. Look for changes characteristic of apoptosis in cells that stay in place. To test what starts cell death, compare samples with and without a candidate signal and look for a change in a later step. For published evidence of characteristic cellular changes and DNA fragmentation, see https://pubmed.ncbi.nlm.nih.gov/7604973/. In Lecture 22E, ask whether a cell count alone can distinguish more cell division from less cell death.
 
 === layout: bookend
 
@@ -100,7 +100,7 @@ Ask what could distinguish disappearance by death from cells moving away. Seeing
 
 @body
 
-- Apoptosis can remove damaged cells before they keep dividing.
+- Apoptosis can remove damaged cells before they divide again.
 - Cancer cells can accumulate when damaged cells survive and continue dividing.
 - To interpret a cell count, ask how many cells were made and how many were lost.
 
@@ -117,8 +117,8 @@ Ask what could distinguish disappearance by death from cells moving away. Seeing
 {table-style=comparison}
 | Term | What it describes |
 | --- | --- |
-| [Apoptosis]{color=purple} | Regulated cell death with characteristic changes; signals activate organized dismantling. |
-| [Autophagy]{color=red} | Recycling of cytoplasmic contents that can support survival; autophagy alone is not proof of cell death. |
+| [Apoptosis]{color=purple} | Regulated cell death with characteristic changes. Signals start the organized dismantling of the cell. |
+| [Autophagy]{color=red} | Recycling of cytoplasmic contents that can support survival. Autophagy alone does not show that a cell has died. |
 | [Necrosis]{color=green} | A pattern of cell death that can follow accidental injury or regulated death. |
 
 @speaker-notes
@@ -144,7 +144,7 @@ Practice p. 35 gives you the comparisons to interpret.
 
 @speaker-notes
 
-The number of vesicles is a snapshot influenced by formation and clearance. In the practice case, death falls with disruption and rises again with restoration. Keep the technical point conceptual.
+The vesicle count depends on how fast the cell makes and clears vesicles. In the practice case, fewer cells die when autophagy is disrupted, and more die again when it is restored. Keep the explanation at the level of these comparisons.
 
 === layout: section
 
@@ -168,11 +168,11 @@ Autophagosomes deliver cytoplasmic cargo to lysosomes for breakdown and recyclin
 
 @image
 
-![A baseline, autophagy-gene perturbation, and restoration test flux and cell death](assets/lect16b-cell_comm_5-cell_death/autophagy-dependence.drawn.svg)
+![Three panels compare autophagy and cell death at baseline, after reducing a required autophagy gene, and after restoring the component](assets/lect16b-cell_comm_5-cell_death/autophagy-dependence.drawn.svg)
 
 @caption
 
-Evidence for dependence combines flux, perturbation, and restoration.
+Measure autophagy flux and cell death. Then disrupt and restore autophagy to see whether cell death depends on it.
 
 @citation
 
@@ -180,7 +180,7 @@ Evidence for dependence combines flux, perturbation, and restoration.
 
 @speaker-notes
 
-Keep three claims separate. Seeing vacuoles does not establish ongoing autophagy flux. If cell death changes when autophagy machinery is reduced, that is evidence about dependence; a restoration comparison can strengthen that interpretation. Neither vacuoles nor one perturbation alone proves the full mechanism.
+Seeing vacuoles alone leaves open whether cargo is still being broken down in lysosomes. If cell death changes when you disrupt autophagy, restore it and check whether cell death returns to its earlier level. That comparison tests whether death depends on autophagy. Seeing vacuoles or disrupting autophagy once leaves the full mechanism open.
 
 === layout: two-panels
 
@@ -208,7 +208,7 @@ Keep three claims separate. Seeing vacuoles does not establish ongoing autophagy
 
 @caption
 
-Cell-Death Morphology in TEM: Apoptosis (A,D), necrosis (B,E), and oncosis (C,F); scale bars are printed in each panel.
+TEM images show apoptosis (A, D), necrosis (B, E), and oncosis (C, F). Each panel has a scale bar.
 
 @citation
 
@@ -248,13 +248,13 @@ TEM, 5,600x, 1 &micro;m scale bar. The blue arrow marks condensed chromatin.
 
 @body
 
-The soil worm _C. elegans_ has a set of cells that regularly die as it develops. Its pathway helped researchers understand how a death signal can release a brake on cell death.
+In the soil worm _C. elegans_, certain cells regularly die during development. Studying those cells helped researchers see how a signal can lift the block on cell death.
 
 On the next two drawings, follow CED-9, CED-4 and the caspase CED-3.
 
 @speaker-notes
 
-Use the pair as a general-biology example of regulation by release of inhibition. Keep the detailed worm proteins in the study appendix if the 13-minute meeting segment is tight.
+Use the two drawings to show how removing an inhibitor can let a pathway run. If time is tight in the 13-minute class segment, leave the worm protein details for the study appendix.
 
 === layout: big-image
 
@@ -264,13 +264,13 @@ Use the pair as a general-biology example of regulation by release of inhibition
 
 @caption
 
-No death signal: active Ced-9 inhibits Ced-4; Ced-4 and Ced-3 remain inactive.
+Without a death signal, active Ced-9 inhibits Ced-4. Ced-4 and Ced-3 stay inactive.
 
 === layout: big-image
 
 @image
 
-![A death signal releases Ced-4, activates Ced-3, and starts downstream apoptosis](assets/lect16b-cell_comm_5-cell_death/ced-death-signal.drawn.svg)
+![A death signal inactivates Ced-9, freeing Ced-4 to activate Ced-3 and start apoptosis](assets/lect16b-cell_comm_5-cell_death/ced-death-signal.drawn.svg)
 
 @caption
 
@@ -280,11 +280,11 @@ A death signal activates the Ced pathway and its downstream proteases and nuclea
 
 @question
 
-One of the important outcomes of apoptosis is protection of neighboring cells. Which of the following is responsible?
+During apoptosis, what helps protect neighboring cells?
 
 - A. cell shrinkage and blebbing (bulging)
 - B. destruction of the cell&#8217;s DNA
-- C. formation of numerous vesicles to be digested
+- C. packaging cell contents into membrane-bound fragments for digestion
 - D. action of tyrosine kinases
 - E. activation of specific proteins
 
@@ -339,7 +339,7 @@ Sequential kinase activation can amplify a signal.
 
 @question
 
-In the context of cell communication, what is the main function of a primary messenger ligand?
+What does a first messenger do in cell signaling?
 
 - a) Synthesis of second messengers
 - b) Activation of receptor proteins
@@ -354,7 +354,7 @@ In the context of cell communication, what is the main function of a primary mes
 
 @question
 
-What is the primary function of a kinase enzyme in signal transduction pathways?
+What does a protein kinase do in a signaling pathway?
 
 - a) Phosphorylation of target proteins
 - b) Hydrolyzing ATP into ADP
@@ -384,7 +384,7 @@ A beta-adrenergic GPCR activates Gs, which stimulates adenylyl cyclase. Which se
 
 @question
 
-Which type of cell signaling involves the release of signaling molecules, known as hormones, into the bloodstream to reach target cells located at a far away distance from the signaling cell?
+Hormones travel through the bloodstream to distant target cells. What type of signaling is this?
 
 - A) Paracrine signaling
 - B) Autocrine signaling

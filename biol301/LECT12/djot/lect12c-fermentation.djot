@@ -42,7 +42,7 @@ OpenStax, _Biology 2e_, section 7.5.
 
 @speaker-notes
 
-Take an example of a food from the room, then focus on bread or a fermenting drink. Alcohol fermentation makes ethanol and carbon dioxide. Carbon dioxide by itself cannot distinguish alcoholic fermentation from aerobic respiration. Do not infer what percentage of a dough's carbon dioxide comes from each pathway. Say that the question is how yeast can keep making ATP from sugar in the model where respiration cannot run.
+Ask for a food example. Then focus on bread or a fermenting drink. Alcohol fermentation makes ethanol and carbon dioxide. Aerobic respiration can also make carbon dioxide. Bubbles alone cannot tell us how much came from each pathway. In our model, yeast cannot respire. How can it keep making ATP from sugar?
 
 === layout: one-panel
 
@@ -50,7 +50,7 @@ Take an example of a food from the room, then focus on bread or a fermenting dri
 
 @body
 
-Buchner found ethanol and CO~2~ when a yeast extract acted on sugar. The extract still fermented when intact living yeast had been ruled out.
+Buchner mixed yeast extract with sugar and found ethanol and CO~2~. The extract fermented even without intact living yeast.
 
 What could the extract contain that carried out those reactions?
 
@@ -60,7 +60,7 @@ What could the extract contain that carried out those reactions?
 
 @speaker-notes
 
-Ask for a claim and one observation before naming enzymes. Both products matched ordinary yeast fermentation. Buchner and others tested whether residual living yeast could account for the observation. The result supports reactions carried out by cellular components, including enzymes, outside an intact cell. It does not show that enzymes work without substrates and cofactors. Ask students what they could infer if all the evidence were bubbles.
+Ask for a claim and one observation before naming enzymes. Both products matched ordinary yeast fermentation. Buchner and others checked whether any living yeast remained. The result supports the idea that enzymes can carry out reactions outside an intact cell. They still need substrates and any required cofactors. What could students infer from bubbles alone?
 
 === layout: section
 
@@ -74,11 +74,11 @@ Ask for a claim and one observation before naming enzymes. Both products matched
 
 - Glycolysis turns one 6-carbon glucose into two 3-carbon pyruvates.
 - NAD^+^ accepts electrons and becomes NADH.
-- If the respiratory chain cannot regenerate NAD^+^, an organic molecule can accept electrons from NADH during *fermentation*.
+- If the respiratory chain cannot restore NAD^+^, *fermentation* can. An organic molecule accepts electrons from NADH, restoring NAD^+^.
 
 @speaker-notes
 
-Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis can operate in the absence of oxygen as long as it can recycle NAD^+^. The respiratory chain and fermentation differ in where the electrons go. Remind students of the ATP investment/payoff from Lecture 11C.
+Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis can run without oxygen if NAD^+^ is recycled. Ask where the respiratory chain and fermentation each send the electrons. Recall the ATP investment and payoff from 11C.
 
 === layout: one-panel
 
@@ -88,13 +88,13 @@ Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis
 
 Start with glucose (6 C) &#8594; 2 pyruvate (3 C each) &#8594; 2 lactate (3 C each).
 
-- *1 min:* Sketch the arrows or write the two steps. Mark which step makes ATP and the direction of NAD^+^ &#8644; NADH in each step.
+- *1 min:* Sketch the arrows or write the two steps. Mark which step makes ATP. Mark the direction of NAD^+^ &#8644; NADH in each step.
 - *1 min:* Compare with a partner or trace the electron donor and acceptor yourself.
 - *1 min:* Revise one arrow or justify your first choice.
 
 @speaker-notes
 
-Pause during class or in a recording. Collect a labeled arrow or one student's explanation of the NADH-to-NAD^+^ return. If students say lactate formation makes ATP, ask which step can transfer a phosphate to ADP.
+Pause in class or in the recording. Collect a labeled arrow or ask a student how NADH becomes NAD^+^ again. If students say lactate formation makes ATP, ask which step transfers a phosphate to ADP.
 
 === layout: one-panel
 
@@ -112,7 +112,7 @@ With no route for NAD^+^ to return, glycolysis slows as NAD^+^ runs low.
 
 @speaker-notes
 
-Students verify both carrier arrows and mark an adjustment if needed. Glycolysis makes ATP by substrate-level phosphorylation, the direct transfer of a phosphate from a substrate to ADP. Lactate formation regenerates NAD^+^. No CO~2~ is released in the homolactic pathway shown. Treat lactate as chemical fuel that can still be oxidized under other conditions, not merely a discard product.
+Have students check both carrier arrows and fix them if needed. Glycolysis makes ATP by substrate-level phosphorylation. A substrate transfers a phosphate directly to ADP. Lactate formation regenerates NAD^+^. The homolactic pathway shown releases no CO~2~. Lactate can still be oxidized as fuel under other conditions.
 
 === layout: two-panels
 
@@ -125,12 +125,12 @@ Students verify both carrier arrows and mark an adjustment if needed. Glycolysis
 @right
 
 - Pyruvate (3 C) gives off CO~2~ (1 C), leaving acetaldehyde (2 C).
-- Acetaldehyde accepts electrons from NADH, forming ethanol and returning NAD^+^.
+- Acetaldehyde accepts electrons from NADH and becomes ethanol. This restores NAD^+^.
 - Per glucose: 2 ethanol + 2 CO~2~. Glycolysis supplies the 2 net ATP.
 
 @speaker-notes
 
-Ask students to name the carbon and electron destinations separately. The first step releases CO~2~. Alcohol dehydrogenase acts in the second step and restores NAD^+^. Return to the dough and to Buchner's two product observations. Does measuring CO~2~ prove that the second step works? No; discuss what ethanol or NAD^+^ would tell us, then assign related practice page 23. The study figure shows both branch points together.
+Ask where the carbon goes. Then ask where the electrons go. The first step releases CO~2~. In step two, alcohol dehydrogenase restores NAD^+^. Return to the dough and Buchner's two products. CO~2~ alone cannot show that the second step works. What would ethanol or NAD^+^ tell us? Assign the related practice on page 23. The study figure shows both branches.
 
 === layout: two-panels
 
@@ -152,7 +152,7 @@ Rao, Ryan, Tag, and Fletcher (Texas A&M). [OpenStax 7.5](https://openstax.org/bo
 
 @speaker-notes
 
-Connect the lactate pathway to intense muscle work without inferring a lack of oxygen throughout the tissue. Lactate can be reused as a fuel, e.g. oxidized by other tissues. In the classroom model without respiration, glycolytic ATP is the ATP supply. Live muscle is more complex and uses multiple pathways at once.
+Connect the lactate pathway to intense muscle work. Lactate production alone tells us little about oxygen throughout the tissue. Other tissues can oxidize lactate for fuel. In our model without respiration, glycolysis supplies the ATP. Live muscle uses several pathways at once.
 
 === layout: section
 
@@ -173,7 +173,7 @@ Connect the lactate pathway to intense muscle work without inferring a lack of o
 
 @speaker-notes
 
-Ask which route still uses a gradient. In the model the nitrate route has an electron transport chain with a terminal acceptor other than O~2~. The fermentation reactions shown add no ATP. Avoid extending that yield to every pathway called fermentation. The answer to what keeps glycolysis running is a way to reoxidize NADH. Compare a rough animal-cell aerobic yield of about 30 ATP per glucose, which depends on the conditions and accounting.
+Ask which route still uses a gradient. The nitrate route has an electron transport chain with nitrate as its terminal acceptor. The fermentation reactions shown add no ATP. That yield is for these examples. Reoxidizing NADH keeps glycolysis running. For comparison, an animal cell can make roughly 30 ATP per glucose by aerobic respiration. The estimate depends on conditions and how we count.
 
 === layout: one-panel
 
@@ -189,7 +189,7 @@ You would make ethanol and CO~2~. Glycolysis still makes 2 net ATP per glucose i
 
 @speaker-notes
 
-Keep the original playful bus scenario. Give students a short prediction before advancing. The original choice E was the joke about intoxication. Products alone establish neither dose nor a clinical effect.
+Give students a moment to predict before advancing. Recall the original joke about intoxication in choice E. Knowing which products form cannot tell us the dose or the clinical effect.
 
 === layout: section
 
@@ -225,7 +225,7 @@ The alcohol branch makes acetaldehyde from pyruvate before the electron transfer
 
 - Sugars and glycerol can join glycolysis.
 - Fatty acids can yield acetyl-CoA.
-- Amino acid carbon skeletons can enter at pyruvate, acetyl-CoA, or cycle intermediates. Their breakdown can release ammonia.
+- Amino acid breakdown can release ammonia. The remaining carbon skeletons can enter at pyruvate, acetyl-CoA, or cycle intermediates.
 - What happens to NAD^+^ when ethanol formation is blocked? Try practice page 23.
 
 @speaker-notes
@@ -241,7 +241,7 @@ This is a reference for the shared pathways from 10B. OpenStax 7.6 provides opti
 - Glycolysis makes ATP and needs NAD^+^ to accept electrons.
 - Fermentation transfers electrons from NADH to an organic molecule and returns NAD^+^.
 - From one glucose, the alcohol branch makes two ethanol and two CO~2~. The lactate branch makes two lactate.
-- Aerobic and anaerobic respiration use electron transport chains. The fermentation branches shown rely on glycolysis for ATP.
+- Both types of respiration use electron transport chains. The fermentation branches shown rely on glycolysis for ATP.
 
 === layout: theend
 

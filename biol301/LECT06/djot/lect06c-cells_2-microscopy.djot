@@ -67,17 +67,17 @@ OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0): https://openstax.org/books/b
 
 @body
 
-*Teaching model:* A particle is 300 nm across; two features on it are 100 nm apart.
+*Teaching model:* A particle is 300 nm across. Two features on it are 100 nm apart.
 
 - A: live-cell light image; resolution limit 200 nm.
 - B: the same A image enlarged on screen; resolution limit 200 nm.
 - C: electron image of a comparable fixed specimen; resolution limit 10 nm.
 
-Which record separates the two features? Which could follow movement in a series of frames? Write a choice and a reason for each: 45 seconds. Compare or self-check for 60 seconds; revise for 30 seconds.
+Which record separates the two features? Which could follow movement in a series of frames? Take 45 seconds to write a choice and a reason for each. Compare or check your work alone for 60 seconds. Take 30 seconds to revise.
 
 @speaker-notes
 
-Ask which distance must be resolved: the 100 nm separation, not the 300 nm width. A and B are the same optical record. Detection of a particle and resolution of two features are separate claims.
+Ask which distance matters when you try to see two separate features. Use the 100 nm between them. The 300 nm width tells you how big the particle is. B is an enlargement of A. Seeing the particle still leaves open whether you can tell its two features apart.
 
 === layout: one-panel
 
@@ -92,7 +92,7 @@ Ask which distance must be resolved: the 100 nm separation, not the 300 nm width
 
 @speaker-notes
 
-Invite a revision based on the actual spacing and record conditions. The listed resolution values describe the teaching model, not guaranteed performance of every instrument.
+Ask students to revise using the distance between the features and how each image was made. The resolution values are for this model. Actual instrument performance can vary.
 
 === layout: big-image
 
@@ -102,7 +102,7 @@ Invite a revision based on the actual spacing and record conditions. The listed 
 
 @caption
 
-*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m and write your ruler reasoning (45 s). Compare or self-check (30 s).
+*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m. Take 45 seconds to choose and explain how you used the ruler. Compare or self-check (30 s).
 
 @citation
 
@@ -110,7 +110,7 @@ Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4
 
 @speaker-notes
 
-In the left panel, point below the lower end of the long tick labeled 6, slightly to its right. Use the widest horizontal part of that round, dark-rimmed cell. Read the two ruler counts aloud and take an estimate before advancing. The panels have different fields of view, so use each panel's calibration when comparing sizes.
+In the left panel, point just below and to the right of the long tick labeled 6. Use the widest horizontal part of the round, dark-rimmed cell. Read both ruler counts aloud. Ask for an estimate before moving on. The panels show different fields of view. Use each panel's own calibration when comparing sizes.
 
 Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The comparison layout preserves the source micrographs.
 
@@ -139,7 +139,7 @@ Ask students to revise their estimate using the ruler. One small space is about 
 @left
 
 - Scientists use microscopes to see cells too small to see with the naked eye.
-- In a *light microscope (LM)*, visible light passes through a specimen and glass lenses that magnify the image.
+- In a *light microscope (LM)*, visible light passes through the specimen. Glass lenses magnify the image.
 
 @right
 
@@ -160,8 +160,8 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 @body
 
 - LMs can magnify an image to about 1,000 times the specimen's actual size.
-- Various techniques enhance contrast and enable cell components to be [*stained*]{underline=true} or [*labeled*]{underline=true}
-- Many organelle details are too small for an ordinary LM to resolve; contrast methods can make larger components easier to see.
+- Scientists can make cell components easier to see by using [*stains*]{underline=true} or [*labels*]{underline=true} to increase contrast.
+- Better contrast can make larger components easier to see. Many organelle details are too small for an ordinary LM to resolve.
 
 === layout: one-panel
 # Light Microscopy Methods
@@ -170,7 +170,7 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 ![Matched rows of brightfield, differential interference contrast, and confocal views of pollen and spores, with original 10 micrometer scale bars](assets/lect06c-cells_2-microscopy/method-brightfield-dic-confocal-2025.jpg)
 
-Compare the image appearance within each specimen row. The 10 &micro;m bars are part of the source figure.
+Compare the images across each row for the same specimen. The 10 &micro;m bars are part of the source figure.
 
 @citation
 
@@ -226,7 +226,7 @@ Phase: Rudman; DIC: Jaramillo et al. CC BY 4.0.
 
 Phase: G Lens Microscopist (Lara Rudman), CC BY 4.0: https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg. DIC: Jaramillo et al., 2025, CC BY 4.0: https://doi.org/10.1002/ppp3.70073.
 
-The DIC views have directional, shadow-like edge contrast. This visual relief is an optical effect; it does not mean the specimen is shown as a true 3D surface. The phase-contrast photo shows a separate cell sample.
+The DIC images make the edges look shadowed on one side. That 3D appearance comes from the optics. The phase-contrast photo shows a separate cell sample.
 
 === layout: two-panels
 
@@ -250,7 +250,7 @@ Paul Appleton, University of Dundee, CC BY 4.0, [Wellcome Collection source](htt
 
 @speaker-notes
 
-Different fluorescent labels can make selected structures distinguishable in the same cell. The colors are assigned to signals and are not natural tissue colors; identify the labeled targets only when a key is provided.
+Different labels let you tell selected structures apart in the same cell. The colors mark fluorescence signals. The tissue has its own natural colors. Use a key to identify which structures the labels mark.
 
 === layout: one-panel
 # Confocal Microscopy
@@ -293,7 +293,7 @@ The model illustrates rejection of out-of-focus light; the *E. coli* micrograph 
 
 ![Original confocal optical-sectioning model showing the pinhole rejecting out-of-focus light](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
 
-A schematic optical model shows fluorescence from the selected focal plane passing through the pinhole while out-of-focus light is blocked; it is not an observed micrograph.
+The pinhole lets fluorescence from the selected focal plane pass through. It blocks out-of-focus light. The diagram is a schematic.
 
 @right
 
@@ -330,7 +330,7 @@ STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar
 
 @left
 
-A toy microscope magnifies nearly as much as a more costly college microscope. What is the main reason for the price difference?
+A toy microscope gives nearly the same magnification as a college microscope. Why does the college microscope cost more?
 
 - A) The toy microscope has less precise focus control.
 - B) It magnifies well but has low resolution and poor image quality.
@@ -367,7 +367,7 @@ A toy microscope magnifies nearly as much as a more costly college microscope. W
 - Capable of looking at very small things
 - A typical light microscope resolves details about 200 nm apart.
 - Electron microscopes use electrons with much shorter wavelengths than visible light.
-- Some electron microscopes resolve sub-nanometer details; the practical limit depends on the instrument and specimen.
+- Some electron microscopes resolve sub-nanometer details. The practical limit depends on the instrument and specimen.
 
 @right
 
@@ -428,7 +428,7 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @bottom-left
 
-Reported prices: USD 5 million (CU Boulder) and USD 6.91 million (Purdue), both from 2019; institution-specific, not a current quote.
+In 2019, CU Boulder reported a price of USD 5 million. Purdue's request that year listed USD 6.91 million. Each figure applies to that institution at the time.
 
 @bottom-right
 
@@ -479,7 +479,7 @@ Haycraft et al. (2005), Fig. 1A-C, public domain; cropped. https://doi.org/10.13
 
 @speaker-notes
 
-Compare a surface view with a section, not an identical cell in two modes. Ask which features are directly visible and which names rely on source labels or a model. Do not infer a scale for the TEM panels.
+Use the two specimens to compare a surface view and a section. Ask what the students can see directly. Which features need a source label or model to identify them? Leave the TEM panels unscaled.
 
 === layout: two-panels
 
@@ -587,7 +587,7 @@ Z. Zheng et al., 2018, "Complete Fly Brain Image," Janelia, CC BY-NC 4.0, [sourc
 
 @question
 
-Why can a modern transmission electron microscope (TEM) resolve images to sub-nanometer detail, while the best super-resolution light microscopes resolve tens of nanometers?
+A modern transmission electron microscope (TEM) can resolve sub-nanometer details. The best super-resolution light microscopes resolve details tens of nanometers apart. Why can a TEM resolve finer details?
 
 - A) The focal length of the electron microscope is significantly longer.
 - B) Contrast is enhanced by staining with atoms of heavy metal.
@@ -680,8 +680,8 @@ The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry
 
 @right
 
-- The diagram is a simplified model, not a micrograph.
-- The SEM shows *Escherichia coli* surface morphology; retain its 10 &micro;m scale bar.
+- The diagram is a simplified model.
+- The SEM shows the surface of *Escherichia coli*. Its scale bar is 10 &micro;m.
 
 @citation
 
@@ -691,9 +691,9 @@ SEM: Gregory and Marshall, CC BY 4.0; model: BIOL 301.
 
 SEM: David Gregory and Debbie Marshall, Wellcome, CC BY 4.0: https://wellcomecollection.org/works/mp4spdb8. Schematic: BIOL 301 course artwork.
 
-The model and SEM are separate examples; the SEM does not identify internal structures. Not every bacterium has a capsule, fimbriae, or flagella.
+The model and SEM show separate examples. Use the SEM to examine the surface. Capsules, fimbriae, and flagella vary among bacteria.
 
-Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit this at 08B: a thylakoid is an internal membrane, not a chloroplast, which is a eukaryotic organelle.
+Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the distinction in 08B. A thylakoid is an internal membrane. A chloroplast is a eukaryotic organelle.
 
 === layout: section
 

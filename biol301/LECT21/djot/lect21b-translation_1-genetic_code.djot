@@ -201,7 +201,7 @@ If someone finds CC A as the first triplet, ask which AUG set the reading frame.
 
 ![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
 
-A one-base insertion shifts the downstream reading frame, changing later codons and possibly moving or eliminating the original stop.
+A one-base insertion shifts the downstream reading frame. It changes later codons and can move or eliminate the original stop.
 
 @citation
 
@@ -351,7 +351,7 @@ In which case does GAG specify glutamate? Which amino acid does the other mRNA c
 
 => appear
 
-Look up the mRNA in each case. In case 1 GAG is the codon and specifies Glu. In case 2 CUC is the codon and specifies Leu.
+Look up the mRNA codon in each case. In case 1 GAG specifies Glu. In case 2 CUC specifies Leu.
 
 === layout: one-panel
 

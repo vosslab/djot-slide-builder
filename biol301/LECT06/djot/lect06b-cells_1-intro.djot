@@ -90,7 +90,7 @@ OpenStax, _Biology 2e_, chapters 10-11 (CC BY-NC-SA 4.0). Access for free at ope
 
 @body
 
-Cells contain hereditary material (DNA), which is passed to daughter cells during cell division.
+Cells contain hereditary material (DNA). They pass it to daughter cells during cell division.
 
 === layout: two-panels
 
@@ -128,7 +128,7 @@ The chemical composition of all cells is quite similar.
 
 All percentages refer to total cell mass.
 
-![Bacterial cell mass: 70% water and 30% dry mass. The dry-mass components of total cell mass are ions and small molecules 4%, phospholipids 2%, DNA 1%, RNA 6%, proteins 15%, and polysaccharides 2%.](assets/lect06b-cells_1-intro/bacterial-cell-composition-and-source-value-check.drawn.svg)
+![Bacterial cells are 70% water and 30% dry mass. As percentages of total cell mass, ions and small molecules make up 4%, phospholipids 2%, DNA 1%, RNA 6%, proteins 15%, and polysaccharides 2%.](assets/lect06b-cells_1-intro/bacterial-cell-composition-and-source-value-check.drawn.svg)
 
 A 2.0 mg sample of bacteria is 70% water. What is its dry mass?
 
@@ -138,7 +138,7 @@ Numerical values: _Essential Cell Biology_, 2nd ed., Figure 2-26, Garland Scienc
 
 @speaker-notes
 
-The dry mass is 0.60 mg: 30% of 2.0 mg. The six listed non-water components total 30% of whole-cell mass, not 30% of dry mass; water is also a chemical.
+The dry mass is 0.60 mg (30% of 2.0 mg). Add the six components other than water. Together they make up 30% of the whole cell mass and all of the dry mass. Water is a chemical too.
 
 === layout: two-panels
 
@@ -200,7 +200,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Ask: Which rows measure length? Which measure width? A diameter and a cell's full length answer different questions; do not treat this short list as a definitive ranking.
+Ask which rows give a length and which give a width. A diameter and a cell's full length answer different questions. Use these examples to compare dimensions. A ranking would need more data.
 Source for sperm measurements: ICRP Publication 89, paragraph 358. https://psec.uchicago.edu/Simulation/icrpp89.pdf#page=169
 
 === layout: section
@@ -221,13 +221,13 @@ Each group contains 27,000 &micro;m^3^.
 
 @right
 
-One cube has sides of 30 &micro;m. The other group has 27 separate cubes, each with sides of 10 &micro;m. All faces contact fluid.
+Fluid touches every face of every cube.
 
-Which group exposes more total area? Calculate or sketch for 45 seconds, then compare or self-check for 45 seconds.
+Which group exposes more total area? Take 45 seconds to calculate or sketch. Then take 45 seconds to compare or check your work on your own.
 
 @speaker-notes
 
-Commit before revealing the next slide. Each group has 27,000 &micro;m^3^ volume; compare all exposed faces, not just the outer faces of the assembled array. This geometric model does not measure exchange rate: membrane properties, gradients, and other factors also matter.
+Have students choose a group before showing the next slide. Each group has a volume of 27,000 &micro;m^3^. Count every face of each separate cube, including faces that would touch another cube in an assembled array. The model gives the exposed area. Exchange rate also depends on membrane properties, gradients, and other factors.
 
 === layout: two-panels
 
@@ -259,7 +259,7 @@ For similar shapes, surface area per volume decreases as size increases.
 
 @right
 
-- The logistics of carrying out cellular metabolism set limits on the size of cells.
+- The demands of cellular metabolism limit cell size.
 - The plasma membrane is the exchange surface between a cell and its environment.
 - Surface-area-to-volume ratio = surface area / volume.
 - Area divided by volume has inverse-length units: &#181;m^2^ / &#181;m^3^ = &#181;m^-1^.
@@ -270,7 +270,7 @@ For similar shapes, surface area per volume decreases as size increases.
 
 @left
 
-Which cell has the greatest SA:V? Choose (60 s); compare or check your ratios alone (60 s), then revise.
+Which cell has the greatest SA:V? Take 60 seconds to choose. Take another 60 seconds to compare answers or check your ratios on your own. Then revise.
 
 - A) Cell 1: smallest volume.
 - B) Cell 2: most surface area per volume.
@@ -295,7 +295,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @speaker-notes
 
-Have each student record an answer and calculate the three ratios from the table before discussion. Then compare reasoning in pairs or check ratios individually for 60 seconds, and revise. Cell 2 has the greatest area per unit volume; the ratio supports exchange but does not directly measure a waste-removal rate.
+Before discussion, have each student record an answer and calculate all three ratios. Give them 60 seconds to compare reasoning in pairs or check their ratios alone. Then have them revise. Cell 2 has the most area per unit volume. That helps explain exchange. The ratio gives no direct measure of how fast the cell removes waste.
 === layout: one-panel
 
 # Working Out the Surface-Area-to-Volume Ratios
@@ -317,7 +317,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @image
 
-![A one-unit cube, one five-unit cube, and 125 unit cubes arranged five by five by five are drawn at the same scale.](assets/lect06b-cells_1-intro/cube-surface-area-and-volume-comparison.drawn.svg)
+![The drawing uses the same scale for a one-unit cube, a five-unit cube, and 125 unit cubes in a five-by-five-by-five array.](assets/lect06b-cells_1-intro/cube-surface-area-and-volume-comparison.drawn.svg)
 
 @caption
 
@@ -343,7 +343,7 @@ Answer: B and C each have a volume of 125 units^3^. C exposes more total surface
 
 Side length is in units; area, volume, and ratio are totals for each shape.
 
-Compare the 5-unit cube with the 125 one-unit cubes: both contain 125 units^3^, but dividing the cube exposes five times as much total surface area (750 vs. 150 units^2^). SA:V is total surface area divided by total volume; for multiple cubes, add the area of every cube.
+Compare the 5-unit cube with the 125 one-unit cubes. Both have a total volume of 125 units^3^. Dividing the large cube exposes five times the area (750 vs. 150 units^2^). Add the areas of all the small cubes. To get SA:V, divide total area by total volume.
 
 === layout: two-panels
 
@@ -351,7 +351,7 @@ Compare the 5-unit cube with the 125 one-unit cubes: both contain 125 units^3^, 
 
 @left
 
-Which change would *decrease* surface area relative to volume? Record one answer (30 seconds); compare or check your reasoning alone (45 seconds), then revise.
+Which change would *decrease* surface area relative to volume? Take 30 seconds to record one answer. Take 45 seconds to compare or check your reasoning on your own. Then revise.
 
 - A) Pinch the edges into small folds.
 - B) Flatten it into a pancake.
@@ -364,7 +364,7 @@ Which change would *decrease* surface area relative to volume? Record one answer
 
 @speaker-notes
 
-Have students record their choice individually. Then ask them to explain it to a partner or check their own reasoning for 45 seconds, and revise if needed. At fixed volume, a sphere has the least surface area.
+Have students record their own choice. Give them 45 seconds to explain it to a partner or check their reasoning alone. Have them revise if needed. At fixed volume, a sphere has the least surface area.
 
 === layout: one-panel
 
@@ -410,7 +410,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Cell theory describes cells as life's basic units and explains how cells arise from earlier cells. Diameter and length describe different dimensions. Surface area is the membrane interface; volume is the material and activity a cell supports. Cell 2 has the greater SA:V: 37.1 &#181;m^2^ / 12.2 &#181;m^3^ = 3.04 &#181;m^-1^, compared with 40.6 &#181;m^2^ / 17.6 &#181;m^3^ = 2.31 &#181;m^-1^ for Cell 3. SA:V has inverse-length units and decreases as a cell grows in similar proportions. A greater SA:V can support exchange, but membrane properties and gradients also affect transport.
+Cells are the basic units of life. New cells arise from earlier cells. Diameter and length measure different dimensions. Surface area tells us how much membrane is available for exchange. Volume tells us how much space the cell has for its contents and activities. Cell 2 has the greater SA:V (37.1 &#181;m^2^ / 12.2 &#181;m^3^ = 3.04 &#181;m^-1^). For Cell 3, that ratio is 40.6 &#181;m^2^ / 17.6 &#181;m^3^ = 2.31 &#181;m^-1^. SA:V has inverse-length units. It decreases as a cell grows without changing its proportions. A greater SA:V can support exchange. Membrane properties and gradients also affect transport.
 
 === layout: bookend
 

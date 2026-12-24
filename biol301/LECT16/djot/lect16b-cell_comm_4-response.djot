@@ -31,7 +31,7 @@ Where do the cells first differ? Circle a readout and write one reason. *30 sec 
 
 @speaker-notes
 
-These are invented classroom data. Explain baseline as the level before the pulse. The question is about the earliest step in the chain with a measured difference. Read the table aloud by row if needed. Pause here in the recording, then reveal the next slide.
+These are model data. Define baseline as the level before the pulse. Ask which step in the pathway first shows a difference in the table. Read each row aloud if needed. Pause here in the recording, then reveal the next slide.
 
 === layout: one-panel
 
@@ -49,7 +49,7 @@ These are invented classroom data. Explain baseline as the level before the puls
 
 @speaker-notes
 
-Ask what time pattern would fit lingering receptor activity. It would have to persist longer in B. Equal times to baseline alone do not rule out an earlier receptor difference, but the table provides no evidence for late receptor activity. Slower cAMP removal or continued production downstream could fit the given readouts. Later changes in enzyme activity can require reversing phosphorylation.
+Ask what we'd see if Cell B's receptor stayed active longer. It would take longer to return to baseline. The two receptors reach baseline at the same time, so the table gives no evidence that B's receptor stays active longer. Their activity could still differ earlier. Cell B could break down cAMP more slowly or keep making it for longer. Later changes in enzyme activity can require removing phosphates.
 
 === layout: bookend
 
@@ -81,11 +81,11 @@ Original BIOL 301 course illustration.
 @right
 
 - In the three boxes, write *reception*, *transduction*, and *response*.
-- Then point to the four features: signaling molecule, receptor, relay molecules, and activation of cellular response.
+- Point to the signaling molecule, the receptor, the relay molecules, and the cellular response.
 - Work solo for 45 seconds. Use 15 seconds to check one link with a partner or revise it solo.
 
 @speaker-notes
-Give students 45 seconds to label the three boxes and point to all four features independently. For the final 15 seconds, have them check one link with a partner or revise it solo. Reception belongs at ligand binding to the receptor at the membrane; transduction covers the intracellular relay molecules; response is the activation of cellular response at the endpoint. Then reveal the next overview slide, which labels the diagram.
+Give students 45 seconds to label the three boxes and point to all four features on their own. Give them 15 seconds to check one link with a partner or revise it solo. Label ligand binding at the membrane as reception and the intracellular relay as transduction. Label the endpoint as the cellular response. Then show the labeled diagram on the next slide.
 
 === layout: big-image
 
@@ -109,7 +109,7 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Activated G proteins and adenylyl cyclase lead to many cAMP molecules and activate protein kinase A.
+Activated G proteins turn on adenylyl cyclase. The cyclase makes many cAMP molecules. cAMP activates protein kinase A.
 
 @citation
 
@@ -142,7 +142,7 @@ Pick a step where one active molecule acts on many targets. Name the products or
 *30 sec to write. 45 sec to compare or check your example.*
 
 @speaker-notes
-Ask students to name a mechanism, not just repeat the large final number. Have pairs point to the first step where one active molecule affects multiple targets. The next slide gives feedback before the review questions.
+Ask students how the pathway reaches that large final number. Have pairs point to the first step where one active molecule affects multiple targets. Reveal the feedback before the review questions.
 
 === layout: one-panel
 
@@ -156,7 +156,7 @@ Ask students to name a mechanism, not just repeat the large final number. Have p
 
 @speaker-notes
 
-Ask students to revise their example by identifying the enzyme and what it acts on. The total gain depends on the activity and lifetime of the steps. It is not a fixed yield per bound ligand.
+Ask students to revise their example by naming the enzyme and what it acts on. How much the signal grows per bound ligand depends on the activity and duration of each step.
 
 === layout: one-panel
 
@@ -175,7 +175,7 @@ The same ligand binds both cells. Their pathways activate different targets.
 What would you measure first in each cell? *Write for 30 sec. Compare or check for 45 sec.*
 
 @speaker-notes
-Treat this as a model application, not a claim that every cell has these exact pathways. Accept distinct outcomes only when students connect them to the different proteins or pathway targets. Invite a student to connect the explanation to the opening prediction.
+Use the two model cells as examples. Accept an outcome only if the student connects it to the protein or pathway target in that cell. Invite a student to connect the answer to the opening prediction.
 
 === layout: one-panel
 
@@ -190,7 +190,7 @@ The cells can read the same signal and produce different responses.
 
 @speaker-notes
 
-Have students point out which measure is earlier than new protein production. Gene transcription can start soon after activation; the contrast is about a direct change to an existing protein versus changing its expression, not a fixed time cutoff.
+Ask what you can measure before the cell makes new protein. Transcription can start soon after activation. Compare a direct change to a protein already in the cell with a change in gene expression. The timing depends on the response.
 
 === layout: one-panel
 
@@ -204,7 +204,7 @@ Name one intracellular step that could separate factor exposure from the shape c
 
 @speaker-notes
 
-Brief return to yeast as a further example of dependence on intracellular machinery. The following drawing illustrates the published result and does not show receptor occupancy or a microscope measurement.
+Return to yeast and ask what has to happen inside the cell for it to change shape. The next schematic illustrates the published result. It leaves out measurements of receptor occupancy and cell shape.
 
 === layout: big-image
 
@@ -222,7 +222,7 @@ Original BIOL 301 model. Evidence: [Matheos et al. (2004)](https://doi.org/10.10
 
 @speaker-notes
 
-This original schematic summarizes the role of Fus3 and formin in polarized yeast mating growth; it is not microscopy data. Use it to connect a surface signal to actin-driven shape change. The concept is supported by Matheos et al. (2004).
+Use the schematic to connect the signal at the surface to actin-driven growth toward a partner. This drawing summarizes the Fus3 and formin findings from Matheos et al. (2004).
 
 === layout: section
 
@@ -240,7 +240,7 @@ Skip in class. Use these diagrams and check questions for the full pathway conte
 
 @caption
 
-Receptor activation can reach the nucleus through intracellular relays.
+Intracellular relays can carry a signal from an activated receptor to the nucleus.
 
 @citation
 
@@ -302,7 +302,7 @@ Original BIOL 301 course illustration.
 
 ![Three enzymes convert a starting molecule through intermediates into a final product](assets/lect16b-cell_comm_4-response/response-enzyme-sequence.svg)
 
-Each enzyme catalyzes one step; intermediates connect the reactions.
+Each enzyme catalyzes one step. The products of early steps become substrates for the next enzymes.
 
 @citation
 
@@ -312,7 +312,7 @@ Original BIOL 301 course illustration.
 
 @question
 
-In the activating kinase cascade shown in class, what does phosphorylation do to each relay kinase before it acts on the next one?
+Think of the activating kinase cascade from class. What does phosphorylation do to each relay kinase before it acts on the next one?
 
 - A. make functional ATP
 - B. change it from inactive to active
@@ -374,9 +374,9 @@ Original BIOL 301 course illustration.
 
 @body
 
-![Different ways cell signals can be integrated](assets/lect16b-cell_comm_4-response/response-signal-integration.svg)
+![Signals can branch to different targets, converge on a shared target, or change the output of another pathway](assets/lect16b-cell_comm_4-response/response-signal-integration.svg)
 
-One receptor can branch to two outputs, different receptors can converge on a shared target, and pathways can change one another's output through cross-talk.
+A signal from one receptor can branch to two outputs. Signals from different receptors can converge on a shared target. Pathways can also change one another's output through cross-talk.
 
 @citation
 
@@ -395,7 +395,7 @@ Original BIOL 301 course illustration.
 
 ![Three blue relay proteins are held together along one pink scaffold protein](assets/lect16b-cell_comm_4-response/response-scaffold-simple.svg)
 
-Proximity can organize a pathway's relay proteins.
+The scaffold holds relay proteins from one pathway close together.
 
 @citation
 

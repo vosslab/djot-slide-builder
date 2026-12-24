@@ -38,7 +38,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @speaker-notes
 
-This is a conditional demand, not a universal fixed shortfall. Recall the two light inputs from 13D. Tell students the 9 ATP and 6 NADPH values are demand, then ask whether a second route could adjust supply.
+The Calvin cycle needs 9 ATP and 6 NADPH per net G3P. In this example, linear flow leaves an ATP shortfall. Recall the two light inputs from 13D. Ask how a second route might change what the chloroplast makes.
 
 === layout: two-panels
 
@@ -62,7 +62,7 @@ Original BIOL 301 course diagrams.
 
 @speaker-notes
 
-Trace water, PS II, carrier relay, PS I, then ferredoxin and NADP+ reductase. Both routes transfer electrons through the cytochrome complex, which contributes to the proton gradient. Point to the return path in cyclic flow and let students decide which outputs each route can sustain.
+Start at water and trace electrons from PS II through the carriers to PS I. From there, follow ferredoxin to NADP+ reductase. Both routes send electrons through the cytochrome complex and help build the proton gradient. Point to the cyclic return path. Let students decide which outputs each route can sustain.
 
 === layout: one-panel
 
@@ -70,9 +70,9 @@ Trace water, PS II, carrier relay, PS I, then ferredoxin and NADP+ reductase. Bo
 
 @body
 
-Electrons excited at PS I pass through cytochromes, helping build a proton gradient. Then they return to PS I. Which output can this route sustain by itself?
+Electrons excited at PS I pass through the cytochrome complex. That helps build a proton gradient. The electrons return to PS I. Which output can this route sustain by itself?
 
-Record a choice and reason for 45 seconds. Commit first. Compare with a partner or check the two routes for 60 seconds; revise or defend your choice for 30 seconds.
+Record a choice and reason for 45 seconds. Commit first. Compare with a partner or check the two routes for 60 seconds. Revise or defend your choice for 30 seconds.
 
 - A) ATP, NADPH, and O~2~
 - B) ATP only
@@ -89,22 +89,22 @@ Have students record a choice and one reason individually for 45 seconds, then c
 
 @body
 
-- Electron transfer through cytochromes builds a proton gradient that can drive ATP synthesis.
-- The loop earns extra ATP. O~2~ requires water oxidation at PS II. NADPH requires electrons to go to NADP^+^.
+- Electron transfer through the cytochrome complex builds a proton gradient. ATP synthase uses that gradient to make ATP.
+- The loop helps make extra ATP. O~2~ requires water oxidation at PS II. NADPH requires electrons to go to NADP^+^.
 
 @speaker-notes
 
-After students commit and discuss, reveal B. Ask how electron transfer through cytochromes can support ATP synthesis. Students should connect that transfer to the proton gradient. This route bypasses water splitting at PS II, so it releases no O~2~. Electrons return to PS I instead of reducing NADP^+^ to NADPH. Lecture 14C develops how the proton gradient drives ATP synthesis.
+Reveal B after students commit and discuss. Ask how electron transfer through the cytochrome complex helps make ATP. Listen for the proton gradient. This route skips water splitting at PS II, so it releases no O~2~. The electrons return to PS I, so the route makes no NADPH. In 14C, trace how ATP synthase uses the gradient.
 
 === layout: big-image
 
 @image
 
-![A qualitative energy profile shows electron free energy rising at PS II and PS I, then falling during carrier transfer toward NADPH.](assets/lect14b-photo4-electron_flow/electron-energy-stairs.drawn.svg)
+![Energy profile shows two rises in electron free energy, one at PS II and one at PS I. Energy drops during electron transfer between the photosystems and on the way to NADPH.](assets/lect14b-photo4-electron_flow/electron-energy-stairs.drawn.svg)
 
 @caption
 
-Linear flow takes two light inputs; carriers then transfer electrons as free energy falls. The profile has no measured redox scale or numerical energy values.
+Light raises electron free energy at PS II and again at PS I. Free energy falls as carriers move electrons between the photosystems and onward to NADP^+^. The profile shows changes in direction only, without measured redox or energy values.
 
 === layout: section
 
@@ -122,7 +122,7 @@ The individual route panels and recall questions are here for study. In the live
 
 @caption
 
-Electrons from water replace those leaving P680; water splitting releases O~2~ and H^+^ into the lumen.
+Electrons from water replace those leaving P680. Water splitting releases O~2~ and H^+^ into the lumen.
 
 @speaker-notes
 
@@ -136,7 +136,7 @@ The flow diagram is schematic and not to scale.
 
 @caption
 
-Electrons pass from PS II through Pq and cytochrome complex to Pc; transfer energy supports the H^+^ gradient.
+Electrons pass from PS II to plastoquinone (Pq), through the cytochrome complex, and on to plastocyanin (Pc). That transfer helps build the H^+^ gradient.
 
 @speaker-notes
 
@@ -150,7 +150,7 @@ The flow diagram is schematic and not to scale.
 
 @caption
 
-Light excites P700 in PS I; electrons arriving through Pc replace those transferred to its primary acceptor.
+Light excites P700 in PS I. Electrons arriving from Pc replace those P700 sends to the primary acceptor.
 
 === layout: two-panels
 
@@ -172,7 +172,7 @@ NADP^+^ and NADPH have an extra phosphate on the adenosine-side ribose. This dra
 
 @caption
 
-Light excites electrons in PS II and again in PS I; on the stromal side, Fd carries them to NADP^+^ reductase, which forms NADPH.
+Light excites electrons in PS II and again in PS I. On the stromal side, ferredoxin (Fd) carries electrons to NADP^+^ reductase. The enzyme makes NADPH.
 
 @speaker-notes
 
@@ -186,7 +186,7 @@ The flow diagram is schematic and not to scale.
 
 @caption
 
-Cyclic flow returns electrons from Fd through Pq, the cytochrome complex, and Pc to PS I. Transfer through the cytochrome complex moves H^+^ into the lumen, building the gradient that drives ATP synthase.
+Cyclic flow returns electrons from Fd through Pq, the cytochrome complex, and Pc to PS I. Transfer through the cytochrome complex moves H^+^ into the lumen. ATP synthase uses the H^+^ gradient to make ATP.
 
 @speaker-notes
 
@@ -244,7 +244,7 @@ Why is PSI's reaction-center pigment called P700?
 
 @question
 
-Which statement describes the functioning of photosystem II?
+How does photosystem II replace the electrons lost by P680?
 
 - A) Light excites electrons in PS II.
 - B) Excitation passes to P700 chlorophyll.
@@ -284,7 +284,7 @@ Which output best indicates active PSII?
 | Linear | Water &#8594; NADP^+^ | O~2~, NADPH, ATP |
 | Cyclic | PS I &#8594; carriers &#8594; PS I | ATP |
 
-Both routes help build the gradient. Where will the protons go through ATP synthase?
+Both routes help build the gradient. Which way do protons move through ATP synthase?
 
 === layout: theend
 

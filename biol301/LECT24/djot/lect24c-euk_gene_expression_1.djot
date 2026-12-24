@@ -53,7 +53,7 @@ Ask for a claim before showing the table. Cell types can differ in RNA abundance
 
 @body
 
-Top encoded proteins; values are % of each sample's mRNA. The columns come from separate studies.
+Each row names the proteins encoded by the mRNAs at that rank. Each percentage is that mRNA's share of all mRNA in its sample. The columns come from separate studies.
 
 | Rank | Pancreas | Liver | Embryonic stem cells |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Berg et al., _Biochemistry_, Table 33.1: pancreas, Velculescu et al. (1995); liv
 
 @speaker-notes
 
-The pancreas and liver columns are tissue samples; the third is embryonic stem cells. These are separate studies, not a controlled cross-sample comparison or evidence that samples came from one person or are replicates.
+The pancreas and liver columns come from tissue samples. The third column comes from embryonic stem cells. The studies sampled them separately. Treat each column as a result from its own study. We lack a controlled comparison and cannot assume the samples are replicates or came from one person.
 
 === layout: one-panel
 
@@ -135,7 +135,7 @@ A simplified model compares the same gene in two cells:
 
 @speaker-notes
 
-These are constructed model conditions, not measurements of a named gene. Both cells have the same gene. More access is consistent with greater transcription, but the comparison alone does not prove access caused the RNA difference. Regulatory proteins can also differ.
+The conditions are hypothetical. Both cells have the same gene. More access fits the higher transcription in the model. This comparison leaves the cause of the RNA difference open. Regulatory proteins can also differ.
 
 === layout: one-panel
 
@@ -218,7 +218,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-In histone acetylation, acetyl groups are attached to positively charged lysine side chains in histone protein tails. This can loosen chromatin and promote transcription initiation.
+Histone acetylation adds acetyl groups to positively charged lysine side chains in histone tails. This can loosen chromatin and promote transcription initiation.
 
 @right
 
@@ -413,7 +413,7 @@ What differs between nerve and pancreatic cells in one person?
 
 @speaker-notes
 
-Nerve and pancreatic cells in the same person generally share the same genes and promoter sequences, but differ in which regulatory proteins they express. Those proteins can bind control elements and help produce cell-specific gene expression.
+Nerve and pancreatic cells in one person generally share their genes and promoter sequences. They express different sets of regulatory proteins. Those proteins can bind control elements and help determine which genes each cell expresses.
 
 === layout: one-panel
 @body
@@ -452,7 +452,7 @@ Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @caption
 
-Across the five rows, compare the shared promoter and gene regions with the enhancer control elements that vary.
+Compare the five rows. Which parts of the drawing stay the same? Which enhancer control elements change?
 
 @citation
 
@@ -460,7 +460,7 @@ Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problem
 
 @speaker-notes
 
-Each row shows the same promoter and gene region. The enhancer elements vary: genes 1 and 4 share orange, blue, and green, while gene 2 has black, blue, and green; genes 3 and 5 show other color sets. Use the repeated structure to distinguish what stays constant from what differs.
+The promoter and gene region look the same in every row. Genes 1 and 4 share orange, blue, and green. Gene 1 also has black. Gene 2 has black, blue, and green. Genes 3 and 5 show other color sets. Ask students what stays the same and what changes across rows.
 
 === layout: one-panel
 
@@ -468,9 +468,9 @@ Each row shows the same promoter and gene region. The enhancer elements vary: ge
 
 @body
 
-- Each colored block in a gene's enhancer stands for a distal control element that can bind a matching activator.
-- For this puzzle only, a gene turns on when every colored element shown has a matching activator available in that cell.
-- Ignore chromatin state, repressors, and other regulatory steps so we can compare the effect of changing activator availability.
+- Each colored block in a gene's enhancer represents a distal control element. That control element can bind a matching activator.
+- In this puzzle, a gene turns on when the cell has a matching activator for every colored control element.
+- Ignore chromatin state, repressors, and other regulatory steps. Compare what happens when the available activators change.
 
 @citation
 
@@ -478,7 +478,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-OpenStax section 16.4 supports the enhancer, activator, and promoter interaction model. Remind students that the puzzle's rule - every enhancer element must match an available activator - is an assumption for this exercise, not a universal rule for real enhancers. The colors are abstract; they do not represent specific molecules or experiments.
+OpenStax section 16.4 explains how enhancers, activators, and promoters interact. In this exercise, every enhancer control element must match an available activator. Real enhancers can work differently. The colors are placeholders in the puzzle. They stand for no specific molecules or experiments.
 
 === layout: two-panels
 
@@ -491,7 +491,7 @@ OpenStax section 16.4 supports the enhancer, activator, and promoter interaction
 @right
 
 - K black, O orange, B blue, G green, R red, P purple.
-- Available: KOBG. Match every enhancer; ignore other regulation.
+- Available: KOBG. Match every enhancer control element. Ignore other regulation.
 - Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
 - List genes on and one off. Solo/pair/revise: 90/60/30 s.
 
@@ -519,7 +519,7 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 @right
 
 - K black, O orange, B blue, G green, R red, P purple.
-- Available: KRBP. Match every enhancer; ignore other regulation.
+- Available: KRBP. Match every enhancer control element. Ignore other regulation.
 - Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
 - List genes on. Solo/pair/revise: 60/60/30 s.
 
@@ -560,7 +560,7 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @speaker-notes
 
-Chromatin modifications can change DNA accessibility and affect transcription. Transcription copies DNA into pre-mRNA. RNA processing adds a 5' cap and a poly(A) tail and removes introns by splicing, producing mature mRNA. The arrows show a schematic sequence; regulation and molecular activities can overlap rather than follow one universal timing.
+Chromatin modifications can change DNA accessibility and affect transcription. Transcription uses DNA as a template to make pre-mRNA. RNA processing adds a 5' cap and a poly(A) tail. Splicing removes introns. These steps produce mature mRNA. The arrows show one possible sequence. Regulation and molecular activities can overlap.
 
 === layout: one-panel
 
@@ -656,7 +656,7 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @speaker-notes
 
-A processed mRNA can be degraded without translation, or it can be translated before it is eventually degraded. Translation makes a protein that may be processed and later degraded. The arrows show possible outcomes, not a strict timeline; translation, mRNA turnover, and protein processing can overlap.
+A processed mRNA can be degraded without translation. Or it can be translated before it is eventually degraded. Translation makes a protein that may be processed and later degraded. The arrows show possible outcomes, not a strict timeline. Translation, mRNA turnover, and protein processing can overlap.
 
 === layout: big-image
 
@@ -673,7 +673,7 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @speaker-notes
 
-One example is chromatin accessibility: a gene can be more or less accessible to transcription machinery in the two cells, changing how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages. It does not mean every gene is controlled at every stage or that the steps always happen in a fixed sequence.
+One example is chromatin accessibility. A gene can be more or less accessible to transcription machinery in the two cells. That can change how much pre-mRNA is made despite the same DNA sequence. Differences in transcription factors, RNA processing, mRNA stability, translation, or protein processing and degradation can also change the final protein output. The flow summarizes possible regulatory stages. It does not mean every gene is controlled at every stage or that the steps always happen in a fixed sequence.
 
 === layout: section
 
@@ -693,7 +693,7 @@ One example is chromatin accessibility: a gene can be more or less accessible to
 
 @speaker-notes
 
-The figures are the within-sample percentages from the opening table, not a comparison of the same transcript between samples. Different transcription regulators or chromatin accessibility could contribute. RNA processing can also change mature RNA patterns; neither value establishes mechanism or protein amount. Return to the original table if useful.
+Each percentage gives one transcript's share of its own sample's mRNA. The numbers are for different transcripts. Different transcription regulators or differences in DNA access could contribute. RNA processing can also change which mature RNAs are present. Neither value establishes a mechanism or tells us how much protein the cell made. Return to the opening table if useful.
 
 === layout: one-panel
 
@@ -1069,7 +1069,7 @@ Artwork: OpenAI Codex for BIOL 301. Exercise data: Neil R. Voss, Biology Problem
 
 @speaker-notes
 
-Genes 1 and 4 share orange, blue, and green in that order; gene 1 also has black. Gene 2 has black, blue, and green; gene 3 has red, black, purple, and blue; and gene 5 has purple, blue, and red. Recall how the earlier activator-matching task used these element sets; this study-route figure is a reference, and the next slide begins the summary.
+Genes 1 and 4 share orange, blue, and green in that order. Gene 1 also has black. Gene 2 has black, blue, and green. Gene 3 has red, black, purple, and blue. Gene 5 has purple, blue, and red. Use this study figure to recall how we matched activators to each set. The summary starts on the next slide.
 
 === layout: section
 

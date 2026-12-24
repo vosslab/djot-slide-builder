@@ -36,11 +36,11 @@ OpenStax, _Biology 2e_, section 15.5.
 
 @body
 
-As you follow the figures, track three things: the mRNA, the tRNAs, and the growing polypeptide.
+Track the mRNA, the tRNAs, and the growing polypeptide in each figure.
 
 @speaker-notes
 
-Use the original translation outline next as the route through this deck. Preview the recurring question: what enters the ribosome, what moves, and what leaves?
+Use the translation outline to preview the deck. What enters the ribosome? What moves? What leaves?
 
 === layout: two-panels
 
@@ -69,7 +69,7 @@ Use the original translation outline next as the route through this deck. Previe
 
 @caption
 
-The ribosome has large and small subunits, three tRNA sites, and an exit tunnel for the growing polypeptide.
+The ribosome has large and small subunits and three tRNA sites. The growing polypeptide passes through an exit tunnel.
 
 @citation
 
@@ -79,11 +79,11 @@ Original BIOL 301 course artwork.
 
 @image
 
-![E holds empty tRNA, P holds tRNA carrying a chain through the tunnel, and A holds tRNA carrying one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
+![E holds an empty tRNA. The chain on the P-site tRNA extends through the tunnel. The A-site tRNA carries one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
 
 @caption
 
-The A site accepts charged tRNA, the P site holds the growing chain, and the E site releases empty tRNA.
+The A site accepts a charged tRNA. The P site holds the tRNA with the growing chain. An empty tRNA leaves through the E site.
 
 @citation
 
@@ -93,11 +93,11 @@ Original BIOL 301 course artwork.
 
 @image
 
-![In a general translation example, empty tRNA exits E, P holds the growing chain, and A is open.](assets/lect22c-ribosome-refresh/tr22_overview_translocation.drawn.svg)
+![An empty tRNA leaves E. The tRNA in P holds the growing chain. A is open.](assets/lect22c-ribosome-refresh/tr22_overview_translocation.drawn.svg)
 
 @caption
 
-Codon pairing brings the next amino acid to the chain; the empty tRNA exits after translocation.
+A charged tRNA pairs with the next codon and brings in an amino acid. The empty tRNA leaves after translocation.
 
 @citation
 
@@ -166,7 +166,8 @@ The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 @body
 
 - The small subunit binds mRNA and initiator tRNA carrying the first amino acid.
-- Eukaryotic 40S generally scans to an AUG start codon. In many bacteria, Shine-Dalgarno pairing positions the 30S subunit.
+- Eukaryotic 40S generally scans to an AUG start codon.
+- In many bacteria, Shine-Dalgarno pairing positions the 30S subunit.
 - Initiation factors help the large subunit join and complete the complex.
 
 === layout: one-panel
@@ -175,7 +176,9 @@ The ribosome reads the mRNA as tRNAs deliver amino acids to the growing chain.
 
 @body
 
-- mRNA (processed in eukaryotes), with a start codon and, in many bacteria, a Shine-Dalgarno sequence
+- mRNA with a start codon
+  - In eukaryotes, the mRNA has already been processed.
+  - In many bacteria, the mRNA has a Shine-Dalgarno sequence.
 - Initiator tRNA: charged with fMet in bacteria or Met in the eukaryotic cytosol
 - Small subunit: 30S in bacteria; 40S in eukaryotes
 - Large subunit: 50S in bacteria; 60S in eukaryotes
@@ -210,9 +213,9 @@ The Shine-Dalgarno sequence helps position the bacterial ribosome at the start c
 
 @body
 
-![Three panels show a small subunit carrying methionine-bearing initiator tRNA scanning mRNA, recognizing AUG through tRNA pairing, and joining the large subunit.](assets/lect22c-ribosome-refresh/tr22_initiation_steps.drawn.svg)
+![A small subunit carrying an initiator tRNA with methionine scans the mRNA. The initiator tRNA pairs with AUG. The large subunit then joins.](assets/lect22c-ribosome-refresh/tr22_initiation_steps.drawn.svg)
 
-Eukaryotic example: a small subunit carrying initiator tRNA scans the mRNA, recognizes AUG, and joins the large subunit. The initiator tRNA occupies the P site; the A site remains open.
+In this eukaryotic example, the small subunit and initiator tRNA scan the mRNA. The initiator tRNA pairs with AUG, and the large subunit joins. The initiator tRNA occupies the P site. The A site stays open.
 
 @citation
 
@@ -226,7 +229,7 @@ Original BIOL 301 course artwork.
 
 @caption
 
-Initiator tRNA pairs with the start codon; the large subunit joins to complete the initiation complex.
+The initiator tRNA pairs with the start codon. The large subunit joins to complete the initiation complex.
 
 @citation
 
@@ -253,15 +256,16 @@ Original BIOL 301 course artwork.
 
 @body
 
-- During the elongation stage, amino acids are added one by one to the preceding amino acid
-- Each addition involves proteins called elongation factors and occurs in three steps\: codon recognition, peptide bond formation, and translocation
+- During elongation, the ribosome adds amino acids one at a time.
+- Elongation factors help the ribosome carry out each cycle.
+- Each cycle has three steps\: codon recognition, peptide bond formation, and translocation.
 
 === layout: two-panels
 
 
 @left
 
-- *Ribosomes*  What is represented at each of the lettered sites and what occurs at each of these during translation?
+- *Ribosomes*  What does each letter stand for? What happens at each site during translation?
 
 @right
 
@@ -333,11 +337,11 @@ Original BIOL 301 course artwork.
 
 @image
 
-![One-codon movement moves AUG and its empty tRNA to E, UUC and its Met-Phe-bearing tRNA to P, and the next codon to A.](assets/lect22c-ribosome-refresh/tr22_translocation.drawn.svg)
+![The ribosome moves one codon. AUG and its empty tRNA shift to E. UUC and its tRNA carrying Met-Phe shift to P. The next codon enters A.](assets/lect22c-ribosome-refresh/tr22_translocation.drawn.svg)
 
 @caption
 
-Translocation advances the ribosome as tRNAs shift through the E, P, and A sites.
+The ribosome advances by one codon. The tRNAs shift from A to P and from P to E.
 
 @citation
 
@@ -351,7 +355,7 @@ Original BIOL 301 course artwork.
 
 @image
 
-![The empty tRNA has left. The tRNA carrying Met-Phe stays paired with UUC in P, and the next codon is exposed at A.](assets/lect22c-ribosome-refresh/tr22_next_ready.drawn.svg)
+![The empty tRNA has left. The tRNA carrying Met-Phe stays paired with UUC in P. The next codon is exposed at A.](assets/lect22c-ribosome-refresh/tr22_next_ready.drawn.svg)
 
 @caption
 
@@ -366,7 +370,7 @@ Original BIOL 301 course artwork.
 
 @body
 
-![E holds empty tRNA, P holds tRNA carrying a chain through the tunnel, and A holds tRNA carrying one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
+![E holds an empty tRNA. The chain on the P-site tRNA extends through the tunnel. The A-site tRNA carries one amino acid.](assets/lect22c-ribosome-refresh/tr22_site_roles.drawn.svg)
 
 @citation
 
@@ -396,9 +400,9 @@ Original BIOL 301 course artwork.
 
 @body
 
-![Electron micrograph shows several polysome-containing clusters; individual mRNA strands are not resolved](assets/lect22c-translation_4-stages/poly22-yi-fig3a.jpg)
+![An electron micrograph shows several clusters containing polysomes. Individual mRNA strands are too fine to see.](assets/lect22c-translation_4-stages/poly22-yi-fig3a.jpg)
 
-Several polysome-containing clusters are visible; individual mRNA strands are not resolved.
+You can see clusters of polysomes. Individual mRNA strands are too fine to see in this image.
 
 @citation
 
@@ -412,7 +416,7 @@ Xu Yi et al., JBC 294 (2019), CC BY 4.0.
 
 @caption
 
-Multiple ribosomes translate a transcript while it is being synthesized.
+Several ribosomes translate the mRNA while RNA polymerase is still making it.
 
 @citation
 
@@ -432,11 +436,11 @@ Original BIOL 301 course artwork.
 - Probability of an error-free chain of *n* residues: (1 - *p*)^n^.
 - Compare a 200-residue chain with a 600-residue chain.
 
-Calculate or estimate both probabilities. Write which is more likely to be error-free and why; compare with a partner or check your calculation alone.
+Calculate or estimate both probabilities. Which chain is more likely to be error-free? Write your answer and why. Compare with a partner or check your calculation alone.
 
 @speaker-notes
 
-Allow individual calculation, then partner comparison or a solo check before the next slide. The rate is an illustrative assumption, not a measured biological error rate; independence and a constant probability are assumptions. Probability is not speed.
+Give students time to calculate on their own. Have them compare with a partner or check alone before showing the next slide. We picked this error probability for the example. The model assumes the same probability at each position and independent errors. We are calculating the chance of an error-free chain.
 
 === layout: one-panel
 
@@ -447,11 +451,12 @@ Allow individual calculation, then partner comparison or a solo check before the
 - Each residue has a 0.998 chance of being correct in this model.
 - 200 residues: 0.998^200^ ~ 0.670.
 - 600 residues: 0.998^600^ ~ 0.301.
-- A longer chain offers more chances for a mistake. Errors can arise during tRNA charging or codon recognition.
+- A longer chain offers more chances for a mistake.
+- Errors can arise during tRNA charging or codon recognition.
 
 @speaker-notes
 
-Ask students to explain the decrease using the independent-outcome model. The model does not distinguish errors from tRNA charging and codon recognition, and it does not measure synthesis rate.
+Ask students to explain why the probability drops as the chain gets longer. Remind them that the model assumes independent errors. Both tRNA charging and codon recognition can cause errors. The model treats them together and gives no estimate of synthesis speed.
 
 === layout: two-panels
 
@@ -487,7 +492,7 @@ Ask students to explain the decrease using the independent-outcome model. The mo
 
 @caption
 
-The stop codon reaches the A site; no tRNA matches it.
+The stop codon reaches the A site. In standard termination, a release factor recognizes it.
 
 @citation
 
@@ -513,7 +518,11 @@ Original BIOL 301 course artwork.
 
 @speaker-notes
 
-Use the stop-codon figure as the prediction state after the preceding description of water-mediated release. On paper or in a typed note, ask students to predict what remains attached when release-factor binding occurs but cleavage fails. Give 1 minute to write an individual prediction, 1 minute to compare with a partner or check alone, and 1 minute to revise. The initial commitment lets students test their model against the mechanism. Keep the feedback hidden until students have committed. The original BIOL 301 course diagram shows the mechanism. OpenStax section 15.5 is a background source. Background source: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Show the stop-codon figure after explaining how water releases the polypeptide. Ask what stays attached if the release factor binds and cleavage fails.
+
+Give students 1 minute to write or type a prediction on their own. Give 1 minute to compare with a partner or check alone. Then give 1 minute to revise. Hold the feedback until they have committed to an answer. Have them check their prediction against the mechanism in the original BIOL 301 diagram.
+
+Background source: OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: one-panel
 
@@ -523,7 +532,8 @@ Use the stop-codon figure as the prediction state after the preceding descriptio
 
 - If cleavage fails, the polypeptide stays attached to the P-site tRNA.
 - A release factor occupies the A site because a stop codon has no matching tRNA.
-- Normally, release-factor-triggered hydrolysis frees the polypeptide from the P-site tRNA; then the translation components dissociate.
+- Normally, release-factor-triggered hydrolysis frees the polypeptide from the P-site tRNA.
+- The translation components then dissociate.
 
 @citation
 
@@ -531,7 +541,7 @@ OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at opensta
 
 @speaker-notes
 
-Connect each clause to the original termination sequence: stop codon in A, hydrolysis and release, then disassembly. Invite students to revise their initial sentence before advancing.
+Point out the stop codon in A. Then show hydrolysis and release, followed by disassembly. Ask students to revise their first sentence before moving on.
 
 === layout: section
 
@@ -545,7 +555,7 @@ Connect each clause to the original termination sequence: stop codon in A, hydro
 
 @caption
 
-Water-mediated hydrolysis releases the polypeptide from the P-site tRNA.
+Water breaks the bond to the P-site tRNA and frees the polypeptide.
 
 @citation
 
@@ -558,13 +568,13 @@ Original BIOL 301 course artwork.
 
 ![A release factor occupies the A site while the polypeptide remains attached to the P-site tRNA](assets/lect22c-translation_4-stages/tr22-release-factor-bound.svg)
 
-Revisit this state before hydrolysis: the stop codon is in the A site, the release factor is bound, and the polypeptide is still attached to the P-site tRNA.
+Revisit this state before hydrolysis. The stop codon is in the A site, and the release factor is bound. The polypeptide is still attached to the P-site tRNA.
 
 === layout: big-image
 
 @image
 
-![Hydrolysis releases the polypeptide, then the ribosomal subunits, release factor, and mRNA separate](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
+![Hydrolysis releases the polypeptide. The ribosomal subunits, release factor, and mRNA then separate.](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
 
 @caption
 
@@ -580,13 +590,15 @@ Original BIOL 301 course artwork.
 
 @body
 
-![Hydrolysis releases the polypeptide, then the ribosomal subunits, release factor, and mRNA separate](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
+![Hydrolysis releases the polypeptide. The ribosomal subunits, release factor, and mRNA then separate.](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
 
 Which components can be reused for another round of translation? Name each component and say what must happen before it can be reused.
 
 @speaker-notes
 
-Ask students to retrieve the reusable components: the mRNA can be translated again, ribosomal subunits can assemble on an mRNA, and the release factor can participate in another termination event. The released polypeptide is the product, not a translation component for another round. Reuse requires the components to separate and become available; initiation factors and energy are needed to begin the next cycle.
+Ask students which parts the cell can use again. A ribosome can translate the same mRNA again. Free subunits can assemble on another mRNA. The release factor can help end another round. The released polypeptide is the product of this round.
+
+The components must separate before the cell can reuse them. The next round needs initiation factors and energy.
 
 === layout: two-panels
 
@@ -619,7 +631,7 @@ Ask students to retrieve the reusable components: the mRNA can be translated aga
 
 @body
 
-Use this illustrative, simplified bacterial model:
+Use this simplified bacterial model.
 
 - 100 amino-acid activations cost 2 ATP equivalents each.
 - Count each GTP as 1 ATP equivalent.
@@ -627,13 +639,17 @@ Use this illustrative, simplified bacterial model:
 - 99 charged-tRNA deliveries and 99 translocations each cost 1 GTP.
 - One modeled termination-factor cycle costs 1 GTP.
 
-The first tRNA enters during initiation; count 99 later deliveries.
+The first tRNA enters during initiation. Count 99 later deliveries.
 
-Work alone or typed for 2 minutes, compare or check alone for 2 minutes, then revise for 1 minute.
+Write or type your calculation on your own (2 min). Compare with a partner or check alone (2 min). Revise (1 min).
 
 @speaker-notes
 
-Solution for this illustrative model: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents. The 100 activation costs include charging the first tRNA used in initiation, so elongation has 99 charged-tRNA deliveries. Peptide-bond formation adds 0 ATP equivalents; it draws on the high-energy bond in charged tRNA. This is a simplified bacterial model with one modeled termination-factor cycle.
+In this simplified model, (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equivalents.
+
+The 100 activations include charging the initiator tRNA. That tRNA enters during initiation, so only 99 charged tRNAs arrive during elongation.
+
+Peptide-bond formation uses energy stored in the bond to the P-site tRNA. It adds 0 ATP equivalents. The last 1 is the GTP cost of one modeled RF3 cycle to recycle a release factor.
 
 === layout: one-panel
 
@@ -653,13 +669,19 @@ Solution for this illustrative model: (100 x 2) + 1 + 99 + 99 + 1 = 400 ATP equi
 
 @citation
 
-Simplified accounting; [energy equivalents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8575175/) * [bacterial RF3 cycle](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890906/).
+Simplified accounting. [Energy equivalents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8575175/). [Bacterial RF3 cycle](https://elifesciences.org/articles/34252).
 
 @speaker-notes
 
-Resume after the Thursday break at the preceding calculation prompt, and give it five minutes before showing this answer.
+After the Thursday break, return to the calculation prompt. Give students five minutes before showing the answer.
 
-This illustrative, simplified model counts 100 amino-acid activations at two ATP equivalents each (ATP is converted to AMP), then 1 GTP for initiation, 99 for charged-tRNA delivery, none added at peptide-bond formation, 99 for translocation, and one modeled bacterial RF3 GTPase cycle during factor recycling. The average is 4 ATP equivalents per residue. The GTP cycle is distinct from peptide release: hydrolysis of the peptidyl-tRNA bond frees the polypeptide and is not the reaction charged as that GTP cost. The example excludes other costs and variation among organisms.
+In this model, charging a tRNA converts ATP to AMP. We count that as 2 ATP equivalents per activation. The 100 activations include charging the initiator tRNA.
+
+Initiation costs 1 GTP. The 99 later deliveries cost 99 GTP, and the 99 translocations cost another 99 GTP. Forming peptide bonds adds no ATP or GTP cost.
+
+Water breaks the bond between the polypeptide and the tRNA. The final GTP charge in our model is for one bacterial RF3 cycle to recycle a release factor.
+
+The total is 400 ATP equivalents, or 4 per residue. This example leaves out other costs, which can vary across organisms. [An example of bacterial translation cost accounting](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890906/).
 
 === layout: section
 
@@ -687,7 +709,7 @@ Original BIOL 301 course artwork.
 
 @caption
 
-The ribosome reads mRNA codons as charged tRNAs add amino acids to the growing polypeptide.
+The ribosome reads mRNA codons. Charged tRNAs bring the amino acids for the growing polypeptide.
 
 @citation
 
@@ -706,7 +728,7 @@ Original BIOL 301 course artwork.
 
 @speaker-notes
 
-Instructor key: An aminoacyl-tRNA synthetase attaches the correct amino acid to its matching tRNA. It binds a specific amino acid and ATP. First, the enzyme activates the amino acid, forming aminoacyl-AMP and pyrophosphate (PPi). Then the tRNA's 3&#8242; end attacks the aminoacyl-AMP intermediate, producing aminoacyl-tRNA and AMP. The amino acid joins the tRNA, not the AMP. The synthetase recognizes features of the correct tRNA, often including its anticodon and acceptor stem.
+An aminoacyl-tRNA synthetase attaches the correct amino acid to its matching tRNA. It binds a specific amino acid and ATP. The enzyme activates the amino acid and makes aminoacyl-AMP and pyrophosphate (PPi). The tRNA's 3&#8242; end reacts with aminoacyl-AMP. The amino acid transfers to the tRNA, and AMP is released. The synthetase recognizes features of the right tRNA. These often include its anticodon and acceptor stem.
 
 === layout: one-panel
 
@@ -723,6 +745,7 @@ Instructor key: An aminoacyl-tRNA synthetase attaches the correct amino acid to 
 
 => appear
 - [Answer\: B, C, and D]{color=red}
+- For a protein-coding gene, mRNA is an intermediate. The ribosome reads it to make the polypeptide. rRNA and tRNA do their jobs as RNA.
 
 === layout: two-panels
 
@@ -741,7 +764,7 @@ Sort each item as R, T, or L:
 @right
 
 - 6 anticodon
-- 7 initiation factors
+- 7 initiation factors that position the first tRNA
 - 8 terminator
 - 9 ribosome
 - 10 Okazaki fragments
@@ -769,7 +792,7 @@ Sort each item as R, T, or L:
 | Item | Class |
 | --- | --- |
 | 6 anticodon | L |
-| 7 initiation factors | L |
+| 7 initiation factors that position the first tRNA | L |
 | 8 terminator | T |
 | 9 ribosome | L |
 | 10 Okazaki fragments | R |
@@ -857,11 +880,11 @@ Sort each item as T, P, or L:
 {table-style=standard}
 | Stage | Key event |
 | --- | --- |
-| Initiation | Start codon and first tRNA assemble with the ribosome. |
+| Initiation | The first tRNA pairs with the start codon in the ribosome. |
 | Elongation | tRNAs move A -> P -> E as the chain grows. |
-| Termination | A stop codon recruits a release factor; the polypeptide is freed. |
+| Termination | A release factor recognizes a stop codon. The polypeptide is freed. |
 
-GTP powers tRNA delivery and translocation; peptide bonds use energy stored in charged tRNA.
+GTP powers tRNA delivery and translocation. Peptide-bond formation uses energy stored in the bond to the P-site tRNA.
 
 === layout: bookend
 

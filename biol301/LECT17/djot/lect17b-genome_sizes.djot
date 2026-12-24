@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Distinguish chromosome number, DNA amount, and protein-coding gene count.
-- Use organism data to test whether a larger genome necessarily has more genes.
+- Use the genome data to test this claim: More DNA means more genes.
 - Explain why genome size and gene count alone do not rank biological complexity.
 
 @citation
@@ -47,12 +47,12 @@ I want a number for the first claim and a result for the second. Take one quick 
 
 - Genome: the complete set of DNA, including genes and noncoding regions.
 - Chromosome number: how many chromosomes are in the specified set.
-- Genome size: how much DNA there is in one complete set. Mbp means million base pairs.
-- Protein-coding gene count: how many DNA regions are identified as genes that encode proteins.
+- Genome size: the amount of DNA in one complete set. Mbp means million base pairs.
+- Protein-coding gene count: how many genes encode proteins in the reference annotation.
 
 @speaker-notes
 
-For chromosome counts, say which cell or set. Many human body cells have 46 chromosomes in two sets. When we compare haploid nuclear DNA amounts, we count roughly one set. An assembly is a reconstructed reference sequence. A gene annotation identifies features on that sequence.
+For chromosome counts, name the cell type or set. Many human body cells have 46 chromosomes in two sets. A haploid count of nuclear DNA measures one set. An assembly is a reconstructed reference sequence. Gene annotation identifies features on that sequence.
 
 === layout: section
 
@@ -80,7 +80,7 @@ Ensembl Fungi release 63 and NCBI RefSeq releases 101 and 110. Assembly details 
 
 @speaker-notes
 
-45 seconds alone, 60 with a partner, 20 to revise. Paper or typed note works. If working alone, try a second pair and mark what changed in your reasoning. For the recording, pause here. I want two rows and both columns. Ask what added DNA could look like before saying repeats. Yeast fits the proposed trend, so it is useful as a comparison rather than a counterexample.
+45 seconds alone, 60 with a partner, 20 to revise. Paper or typed note works. If working alone, try a second pair and mark what changed in your reasoning. For the recording, pause here. I want two rows and both columns. Ask what could add bases before bringing up repeats. Yeast has less DNA and fewer listed genes than the other examples. That fits the claim.
 
 === layout: two-panels
 
@@ -92,9 +92,9 @@ Ensembl Fungi release 63 and NCBI RefSeq releases 101 and 110. Assembly details 
 
 @right
 
-- Human has more DNA than corn (3,100 vs. 2,100 Mbp) and fewer listed genes (19,853 vs. 37,380).
+- The human assembly is larger than the corn assembly (3,100 vs. 2,100 Mbp). It has fewer listed genes (19,853 vs. 37,380).
 - Human and rice also break the rule.
-- Corn tops these three NCBI gene-count reports. What's in the DNA column that the gene column leaves out?
+- Of these three NCBI reports, corn lists the most protein-coding genes. What can add DNA without adding a protein-coding gene?
 
 @citation
 
@@ -124,7 +124,7 @@ Study: [Schartl et al. (2024), _Nature_](https://www.nature.com/articles/s41586-
 
 @speaker-notes
 
-Look at that fish. Give students a few seconds to point to the length column. Repeated DNA can add lots of bases without adding a protein-coding gene. Repeats alone do not explain every row in the table. This is a genome-size estimate from a study, alongside the rounded human assembly length as a scale comparison.
+Look at that fish. Give students a few seconds to point to the length column. Repeated DNA can add lots of bases without adding a protein-coding gene. Repeats alone do not explain every row. We compared the study's estimate with the rounded human assembly length to show the scale.
 
 === layout: one-panel
 
@@ -133,8 +133,8 @@ Look at that fish. Give students a few seconds to point to the length column. Re
 @body
 
 - Noncoding DNA includes repeats, regulatory sequences, introns, and genes for RNAs.
-- Each cell type can use a different set of genes. Muscle and nerve cells make different sets of proteins.
-- A count of bases or genes gives us no scale for ranking complexity.
+- Cell types can use different sets of genes. Muscle and nerve cells make different sets of proteins.
+- Neither DNA amount nor gene count ranks organismal complexity.
 
 @speaker-notes
 
@@ -150,7 +150,7 @@ Base count, gene count, and expressed products answer three different questions.
 
 @body
 
-![Typical human cells show 46 chromosomes in 23 pairs and typical house mouse cells show 40 in 20 pairs. The rods encode counts only.](assets/lect17b-genome_sizes/17B-slide-18.drawn.svg)
+![The rods show typical chromosome counts: 46 in 23 pairs for humans and 40 in 20 pairs for house mice. Rods show counts only.](assets/lect17b-genome_sizes/17B-slide-18.drawn.svg)
 
 @citation
 
@@ -166,7 +166,7 @@ What can you count here? Each rod is just one chromosome. The lengths and shapes
 
 @left
 
-![An ancestral chromosome pair fuses end to end; one of two centromeres is inactivated in human chromosome 2.](assets/lect17b-genome_sizes/17B-slide-16.svg)
+![Two ancestral chromosomes fuse end to end. One of the two centromeres is inactive in human chromosome 2.](assets/lect17b-genome_sizes/17B-slide-16.svg)
 
 @right
 
@@ -180,7 +180,7 @@ What can you count here? Each rod is just one chromosome. The lengths and shapes
 
 @speaker-notes
 
-Ask where students would normally look for a telomere. The internal, head-to-head repeats are evidence for fusion. The genome did not have to lose two whole chromosomes' worth of DNA for the diploid count to drop by two. A fusion may still change sequence at the join.
+Ask where students would normally look for a telomere. The internal, head-to-head repeats are evidence for fusion. Joining two chromosomes in each set lowers the diploid count by two. There's no need to lose two whole chromosomes' worth of DNA. A fusion may still change the sequence at the join.
 
 === layout: section
 
@@ -198,7 +198,7 @@ Ask where students would normally look for a telomere. The internal, head-to-hea
 
 @speaker-notes
 
-Give 20 seconds to write, or pause the recording. The numbers stipulate which invented genes match. The sequences X and Y are independent of sets A and B. Ask someone to read the bottom number of each fraction first.
+Give 20 seconds to write, or pause the recording. In this example, genes with the same number match. The sequences X and Y are separate from gene sets A and B. Ask someone to read the bottom number of each fraction first.
 
 === layout: one-panel
 
@@ -212,11 +212,11 @@ Give 20 seconds to write, or pause the recording. The numbers stipulate which in
 | Alignment of X and Y | 7 matching positions | All 8 aligned positions | 7/8 |
 
 - If we count every distinct gene ID across both sets, the gene denominator becomes 5.
-- For measured genomes, ask which gene set, what qualifies as a match, or which bases were aligned.
+- For real genomes, ask which genes were counted and what counts as a match. For a DNA alignment, ask which bases were aligned.
 
 @speaker-notes
 
-What happened to the genes when we changed the denominator to five? Nothing. We changed the question. The numbers stipulate matches in the model. Actual gene matches need biological evidence. These two fractions are independent and neither describes any real species pair.
+What happened to the genes when we changed the denominator to five? Nothing. We changed the question. Here the numbers tell us which genes match. For real genes, we'd need biological evidence. The two fractions come from separate, made-up examples.
 
 === layout: two-panels
 
@@ -229,7 +229,7 @@ What happened to the genes when we changed the denominator to five? Nothing. We 
 @right
 
 - The report calls A/G at marker M-01 in a fictional sample.
-- The same calls go into a new ancestry reference panel. The estimate changes. What stayed the same?
+- The ancestry estimate changes when we switch reference panels. What stayed the same?
 - A health interpretation needs supporting evidence. Who can see or share the genetic data?
 
 @speaker-notes
@@ -264,7 +264,7 @@ Hear one pair and both measures. Hold the second question for Griffith. Point st
 - Corn, B73 RefGen\_v4. [RefSeq release 101 (2017)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Zea_mays/101/).
 - Human, GRCh38.p14 Primary Assembly. [RefSeq release 110 (2022)](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Homo_sapiens/110/).
 
-The DNA column rounds the named reference sequence lengths, which can include gaps. The gene column counts features listed as protein-coding in these reports. Assembly choices, evidence, and annotation methods differ. These are reference snapshots from different years.
+The DNA column gives rounded lengths for these assemblies. Those lengths can include gaps. The gene column counts features listed as protein-coding. The reports differ in year, assembly, evidence, and annotation method.
 
 === layout: reference
 
@@ -272,9 +272,9 @@ The DNA column rounds the named reference sequence lengths, which can include ga
 
 @body
 
-The first completely sequenced genome from a free-living organism was published in 1995. It was _Haemophilus influenzae_, a bacterium with about 1.83 Mbp of DNA. The Human Genome Project (1990-2003) announced a nearly complete human reference in 2003. Subsequent projects resolved gaps and improved the representation of human variation.
+The first completely sequenced genome from a free-living organism was published in 1995. It came from _Haemophilus influenzae_, a bacterium with about 1.83 Mbp of DNA. The Human Genome Project (1990-2003) announced a nearly complete reference in 2003. Later projects filled gaps and better represented human variation.
 
-The lecture uses a named human assembly and annotation so someone else can find the same count. The human primary assembly lists 19,853 protein-coding genes in release 110. The full assembly release lists 20,024 because it covers more assembly units. Both counts have a defined scope.
+Use the assembly name and the annotation release to find the same count. In release 110, the human primary assembly lists 19,853 protein-coding genes. The full release lists 20,024 because it covers more assembly units.
 
 [Fleischmann et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7542800/) and [NHGRI, Human Genome Project](https://www.genome.gov/human-genome-project).
 
@@ -308,9 +308,9 @@ A widely used estimate puts the protein-coding sequence at roughly 1.5% of human
 
 @body
 
-Compare the yeast, soybean, and Norway spruce numbers printed on practice page 37. The data come from older studies that used different gene prediction and filtering rules. Norway spruce's 28,354 counts well-supported loci. Soybean's 46,430 counts predicted protein-coding loci. Compare the reported values and state what each count measures when you defend your answer.
+Compare the yeast, soybean, and Norway spruce numbers on practice page 37. These older studies used different rules to predict and filter genes. The spruce study counted 28,354 well-supported loci. The soybean study counted 46,430 predicted protein-coding loci. Say what each count measures when you defend your answer.
 
-Use the in-class assembly snapshots when reviewing _Test the Claim: More DNA, More Genes?_. The different yeast values illustrate what can change when the date and annotation definition change.
+Use the in-class reports when reviewing _Test the Claim: More DNA, More Genes?_. Compare the yeast values to see how counts can change with the date and the annotation rules.
 
 === layout: bookend
 

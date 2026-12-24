@@ -21,7 +21,7 @@ color-theme: genetics
 By the end of this lecture, you should be able to:
 
 - Name the four major classes of biological macromolecules and explain why lipids are generally not polymers.
-- Describe how dehydration synthesis and hydrolysis move water as chains are joined or split.
+- Track water when dehydration synthesis joins a chain or hydrolysis splits it.
 - Predict fragment sizes and new end groups after a polymer bond is hydrolyzed.
 
 @citation
@@ -48,7 +48,7 @@ One water molecule goes into the reaction. Where do its H and OH go?
 
 @speaker-notes
 
-Write the chain and the number of water molecules on the board. Let students propose a clue before giving the vocabulary. Keep the original food setting: salivary amylase catalyzes cuts at internal starch linkages. The letter chain is a model of one such cut. Set this claim aside through the four-class map, then return to it at the model.
+Write the chain and one water molecule on the board. Ask where H and OH might go before naming the reaction. Salivary amylase cuts bonds within starch chains. The letters let us trace one cut. Leave the question open while we look at the four classes, then come back to it.
 
 === layout: one-panel
 
@@ -68,7 +68,7 @@ Write the chain and the number of water molecules on the board. Let students pro
 
 @speaker-notes
 
-Ask which class the glucose-letter chain belongs to and what the repeated glucose units have in common with the units in protein or DNA. Use the lipid question to expose the exception.
+Which class does our glucose chain belong to? What does that chain have in common with a protein or a strand of DNA? Ask the lipid question next to see where the pattern breaks.
 
 === layout: two-panels
 
@@ -78,17 +78,17 @@ Ask which class the glucose-letter chain belongs to and what the repeated glucos
 
 - *Monomer*: a small molecular building block.
 - *Polymer*: a larger molecule made of many similar building blocks joined by covalent bonds.
-- Linked units remain in the chain; their arrangement helps determine its properties.
+- The monomers stay in the chain. How they are arranged helps determine the polymer's properties.
 
 @right
 
 ![Similar monomers link into a polymer chain.](assets/lect04b-polymers/monomers-to-polymer.drawn.svg)
 
-Three similar small units are shown beside a longer chain of linked units.
+Three separate units beside a chain of linked units.
 
 @speaker-notes
 
-The circles are a simple counting model. The units in real polymers have different structures and may not be identical.
+Use the circles to count units. Real monomers have more detailed shapes, and units in the same polymer can differ.
 
 === layout: multiple-choice
 
@@ -115,7 +115,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @body
 
-Many lipids are assembled from components such as glycerol and fatty acids, but they are not long chains of repeating monomers. Proteins, some carbohydrates, and nucleic acids form polymers.
+Proteins, some carbohydrates, and nucleic acids form chains of repeating monomers. Lipids are generally the exception. A fat, for example, has three fatty acids attached to one glycerol.
 
 === layout: section
 
@@ -127,7 +127,7 @@ Many lipids are assembled from components such as glycerol and fatty acids, but 
 
 @left
 
-A three-unit chain joins with one monomer to form a four-unit chain; H and OH leave as water.
+A three-unit chain takes on one monomer. The new chain has four units. H and OH leave as water.
 
 @right
 
@@ -139,7 +139,7 @@ A three-unit chain joins with one monomer to form a four-unit chain; H and OH le
 
 @left
 
-Water supplies H and OH as a four-unit chain splits into three-unit and one-unit fragments.
+A four-unit chain splits into a three-unit piece and a single unit. Water supplies H and OH at the new ends.
 
 @right
 
@@ -156,12 +156,12 @@ Salivary amylase cuts this starch model between glucose units C and D:
 HO-A-B-C | D-E-H + H-OH
 
 1. *45 s.* Box both fragments. Write H and OH at the new ends. A typed answer works too.
-2. *60 s.* Compare with a partner or explain to yourself where the water parts go.
-3. *30 s.* Check five units and both water parts. Mark one revision or keep your first answer.
+2. *60 s.* Compare with a partner or check on your own. Where do H and OH go?
+3. *30 s.* Count all five units and find H and OH. Mark one change or keep your first answer.
 
 @speaker-notes
 
-Do not show the next slide yet. The letters stand for glucose units in one short starch-chain fragment; this is a counting model, not a drawing of glucose structure. Ask students to record their first products before talking. Listen for lost units and for both water parts being put on one fragment.
+Hold the answer slide. Each letter stands for one glucose unit in this short piece of starch. Use the model to count glucose units and track H and OH. Have everyone write or type their first answer before comparing. Check whether all five letters are still there and whether H and OH go to different fragments.
 
 === layout: one-panel
 
@@ -175,11 +175,11 @@ after:  HO-A-B-C-H + HO-D-E-H
 
 - The cut leaves fragments of three and two glucose units.
 - H caps C. OH caps D. Each part of water goes to an exposed end.
-- Check: 3 + 2 = 5 units. Hydrolysis splits the bond; no glucose unit disappears.
+- Check the total. There are still 3 + 2 = 5 glucose units after the bond breaks.
 
 @speaker-notes
 
-If students have the right fragment sizes but no H/OH, keep the unit-count work and ask where the new ends came from. If a unit disappears, count A through E before and after. If both water parts go on one fragment, trace the two ends exposed by the cut.
+If the counts are right, ask what water adds to the new ends. If a letter went missing, count A through E before and after the cut. If H and OH both land on one piece, point to the two ends that the cut opened up.
 
 === layout: one-panel
 
@@ -187,13 +187,13 @@ If students have the right fragment sizes but no H/OH, keep the unit-count work 
 
 @body
 
-Sketch or describe two glucose units joining. Which bond appears? Which two groups leave together?
+Sketch or describe two glucose units joining. Where does the new bond form? Which two groups leave together?
 
 Check your prediction on the maltose slide.
 
 @speaker-notes
 
-Enzymes speed reactions, including polymer joining and splitting. Dehydration synthesis joins building blocks and releases water; hydrolysis adds water and splits a bond. Monomers, bonds, and enzymes differ among molecule classes.
+Enzymes can speed up both kinds of reaction. To join these units by dehydration synthesis, take away water. To split the bond by hydrolysis, add water. The building blocks, bonds, and enzymes vary by class.
 
 === layout: one-panel
 
@@ -203,8 +203,8 @@ Enzymes speed reactions, including polymer joining and splitting. Dehydration sy
 
 ![Two glucose molecules join to form maltose as water is released.](assets/lect04b-polymers/openstax-maltose-dehydration.jpg)
 
-- Each ring is one glucose unit. The new covalent bond links the two sugars; H and OH leave as water.
-- This carbohydrate example shows dehydration synthesis joining two monomers into a disaccharide.
+- Each ring is one glucose unit. Find the new covalent bond between the sugars. H and OH leave as water.
+- Dehydration synthesis makes a disaccharide from two glucose units.
 
 @citation
 
@@ -218,8 +218,8 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 ![Water splits maltose into two glucose molecules.](assets/lect04b-polymers/openstax-maltose-hydrolysis.jpg)
 
-- Find H on one new end and OH on the other. The same water accounting works for the five-unit starch model.
-- Maltose is a disaccharide made from two glucose monomers. Some carbohydrates are single sugars; others are polymers.
+- Find H on one new end and OH on the other. Look for the same pattern in our five-unit starch model.
+- Maltose is a disaccharide made from two glucose monomers. Carbohydrates also include single sugars and longer polymers.
 
 @citation
 
@@ -253,7 +253,7 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Carbohydrates, proteins, and nucleic acids include polymers; lipids generally do not.
+- Carbohydrates, proteins, and nucleic acids include polymers. Lipids are generally the exception.
 - Dehydration synthesis joins units and releases water. Hydrolysis splits a bond and adds H and OH at the new ends.
 - Count units on both sides of a cut. Account for both parts of water.
 - Next, compare two chains made from the same glucose units.

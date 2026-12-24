@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Classify carbohydrates by building blocks and structure.
-- Connect glycosidic linkages and branching to polysaccharide roles.
+- Explain how glycosidic linkages and branching affect what a polysaccharide does.
 - Predict a polysaccharide's role from its structure.
 
 @citation
@@ -42,7 +42,7 @@ OpenStax, _Biology 2e_, sections 3.1 and 3.2.
 
 @right
 
-![Parallel beta-linked cellulose chains align and form a cellulose microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
+![Beta-linked cellulose chains lie side by side in a microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
 
 *Cellulose microfibril.* Long strands support a plant cell wall.
 
@@ -52,7 +52,7 @@ Original course diagrams.
 
 @speaker-notes
 
-Give 30 seconds to name one difference in the models. Ask how a plant can make both out of glucose. Take a compact granule versus aligned strands answer, but wait for students to locate the molecular difference at carbon 1. Carry this evidence record to the potato problem and to the break.
+Give students 30 seconds to spot one difference. The starch forms a compact granule. The cellulose strands line up. How can a plant make both from glucose? Give students time to find the difference at carbon 1. Come back to the granule and the strands in the potato problem and just before the break.
 
 === layout: one-panel
 
@@ -63,11 +63,11 @@ Give 30 seconds to name one difference in the models. Ask how a plant can make b
 - A *monosaccharide* is one sugar unit. Glucose is one example.
 - A *disaccharide* has two sugar units joined by a *glycosidic linkage*.
 - A *polysaccharide* is a chain of many sugar units. Starch and cellulose both use glucose.
-- Count blocks to identify the class. Follow the linkages to explain the shape.
+- Count the sugar units. Then follow the linkages to see why the chains have different shapes.
 
 @speaker-notes
 
-Recall H and OH from 04B. A glycosidic linkage is the covalent bond that connects the two sugars. Ask how two glucose polymers can differ if we hold the building block fixed.
+Where did H and OH go in 04B? A glycosidic linkage is the covalent bond between two sugars. If both chains use glucose, what else could give them different shapes?
 
 === layout: one-panel
 
@@ -91,7 +91,7 @@ Many simple carbohydrates have a carbon-to-hydrogen-to-oxygen ratio of 1\:2\:1. 
 
 @body
 
-Plants make the glucose in both structures using photosynthesis. Find the carbon source in the preceding table and write its formula (20 s).
+Plants use photosynthesis to make the glucose in both structures. Which molecule in the table supplies the carbon? Write its formula (20 s).
 
 === layout: one-panel
 
@@ -100,11 +100,11 @@ Plants make the glucose in both structures using photosynthesis. Find the carbon
 
 @body
 
-Net photosynthesis summary:
+Net reaction for photosynthesis
 
 6 CO~2~ + 6 H~2~O -> C~6~H~12~O~6~ + 6 O~2~
 
-CO~2~ supplies the carbon. Photosynthesis uses light energy to build sugars from fixed carbon. The equation summarizes the overall inputs and outputs.
+CO~2~ supplies the carbon. Plants use light energy to fix carbon and build sugars.
 
 === layout: two-panels
 
@@ -112,12 +112,12 @@ CO~2~ supplies the carbon. Photosynthesis uses light energy to build sugars from
 
 @left
 
-![Land and ocean net primary production are compared on a shared scale in billions of metric tons of carbon per year.](assets/lect04c-carbs/carbvis-npp-comparison.drawn.svg)
+![Bars compare land and ocean net primary production on the same scale, in billions of metric tons of carbon per year.](assets/lect04c-carbs/carbvis-npp-comparison.drawn.svg)
 
 @right
 
-- Net primary production (NPP) is photosynthetic carbon production minus the carbon producers use in respiration.
-- Field et al. estimated nearly equal annual NPP on land and in the ocean: 56.4 and 48.5 billion metric tons of carbon, respectively.
+- Net primary production (NPP) is the carbon producers fix by photosynthesis minus the carbon they release through respiration.
+- Field et al. estimated 56.4 billion metric tons of carbon per year on land and 48.5 billion in the ocean. Both make large contributions.
 
 @citation
 
@@ -125,7 +125,7 @@ Field et al., _Science_ 281, 237-240 (1998), Table 1; annual NPP estimates.
 
 @speaker-notes
 
-The values are annual global NPP estimates from Field et al. (1998), not gross carbon fixation or CO2 emissions. Their estimates use satellite/model data averaged over 1982-1990 for land and 1978-1983 for ocean. NPP is the difference between autotrophic photosynthesis and respiration.
+Each bar shows an estimate of annual global NPP from Field et al. (1998). The estimates use satellite data and models, averaged over 1982-1990 for land and 1978-1983 for the ocean. We are counting carbon left after producers respire. Gross fixation counts carbon before that subtraction. CO~2~ emissions are a different measure.
 
 === layout: section
 
@@ -135,7 +135,7 @@ The values are annual global NPP estimates from Field et al. (1998), not gross c
 
 @image
 
-![Ferrum Haworth projections show alpha-D-glucose with C1 OH down and beta-D-glucose with C1 OH up.](assets/lect04c-carbs/glucose-anomers-repaired.drawn.svg)
+![Haworth projections of alpha-D-glucose, with the C1 OH down, and beta-D-glucose, with the C1 OH up.](assets/lect04c-carbs/glucose-anomers-repaired.drawn.svg)
 
 @caption
 
@@ -151,10 +151,10 @@ Original course figure; structures rendered with Ferrum Chemical Forge.
 
 @body
 
-![OpenStax shows the actual maltose structure, with two glucose units joined through an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
+![Maltose structure with two glucose units joined by an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
 
 - Trace from carbon 1 of the first glucose, through oxygen, to carbon 4 of the second.
-- The first glucose supplies an &alpha; carbon 1. Read the linkage as &alpha;(1&ndash;4).
+- Carbon 1 on the first glucose is in the &alpha; configuration. Read the linkage as &alpha;(1&ndash;4).
 
 @citation
 
@@ -183,7 +183,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 - Amylose in starch, with &alpha;(1&ndash;4) linkages, tends to coil.
 - Cellulose (beta configuration) forms straight, unbranched chains
-  - Some hydroxyl groups on the monomers of cellulose can hydrogen bond with hydroxyls of parallel cellulose molecules
+  - Hydroxyl groups on neighboring cellulose chains can form hydrogen bonds.
 
 @right
 
@@ -201,7 +201,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @caption
 
-*Why Cellulose Makes Fibers.* Straight cellulose chains align. Hydrogen bonds between chains help hold the microfibril together. Point to a covalent linkage along one chain, then an attraction between chains.
+*Why Cellulose Makes Fibers.* Straight cellulose chains line up. Hydrogen bonds help hold them together. Point to a covalent linkage along a chain, then a hydrogen bond between chains.
 
 @citation
 
@@ -213,11 +213,11 @@ Original course diagram.
 
 @left
 
-![A rumen and cellulose-digesting microbes are shown as a schematic.](assets/lect04c-carbs/rumen-microbes.drawn.svg)
+![A cow's rumen with cellulose-digesting microbes.](assets/lect04c-carbs/rumen-microbes.drawn.svg)
 
 @right
 
-- Human amylase hydrolyzes internal &alpha;(1&ndash;4) bonds in starch. Cellulose remains dietary fiber because humans lack cellulase.
+- Human amylase breaks &alpha;(1&ndash;4) bonds within starch chains. We lack cellulase, so cellulose stays in our diet as fiber.
 - Microbes in a cow's rumen make enzymes that can hydrolyze cellulose.
 
 @citation
@@ -237,7 +237,7 @@ Original course diagram.
 
 @right
 
-![Course diagram contrasts branched storage polymers with straight, parallel cellulose chains.](assets/lect04c-carbs/polysaccharide-architectures.drawn.svg)
+![Coiled amylose, branched amylopectin and glycogen, and straight cellulose chains lined up side by side.](assets/lect04c-carbs/polysaccharide-architectures.drawn.svg)
 
 @citation
 
@@ -249,7 +249,7 @@ Original course diagram.
 
 @body
 
-![A compact glycogen reserve sits in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
+![Compact glycogen reserves in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
 
 Glycogen is a compact glucose reserve in liver and muscle cells.
 
@@ -274,7 +274,7 @@ Choices: glycogen, cellulose, amylopectin, amylose.
 | Potato starch | |
 | Muscle fuel reserve | |
 
-Give one structural clue for each match. Use a clue to explain how plant wall fibers support a load. Write or type alone for 60 seconds. Compare for 90 seconds or check each clue yourself. Keep your first answers.
+Write or type your matches and one structural clue for each (60 s). How does the structure of cellulose help a plant wall bear a load? Compare with a partner or check the clues yourself (90 s). Keep your first answers.
 
 @citation
 
@@ -282,7 +282,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask for the written choices before pair talk. Listen for students who use only the organism label or confuse alpha and beta. Ask pairs to name the linkage or branching evidence behind each match.
+Have students write their matches before comparing. If an answer names only the organism, ask what the chain looks like. Check for confusion about alpha and beta. Ask pairs which linkage or branching pattern supports each match.
 
 === layout: one-panel
 
@@ -296,11 +296,11 @@ Ask for the written choices before pair talk. Listen for students who use only t
 | Cellulose | Plant wall | Beta (1-4) chains form fibers |
 | Amylose | Potato starch | Mostly unbranched alpha (1-4) |
 | Amylopectin | Potato starch | Alpha (1-4) with alpha (1-6) branches |
-| Glycogen | Muscle and liver | Same links, more branches and ends |
+| Glycogen | Muscle and liver | Same linkages as amylopectin, with more branches and ends |
 
 @speaker-notes
 
-Potato starch contains both amylose and amylopectin. Cellulose chains hydrogen-bond side by side to form fibers. Plants store glucose as starch; animals store it as glycogen in liver and muscle. Glycogen has more branches than amylopectin. Invite a student to explain why beta-linked cellulose fits the wall, using chain alignment. Branches give glycogen more chain ends where enzymes can mobilize stored glucose. Give 30 seconds for a final written or typed revision.
+Potato starch has both amylose and amylopectin. Ask how beta linkages help cellulose chains line up in a plant wall. Hydrogen bonds between neighboring chains help hold the fiber together. Plants store glucose as starch. Animals store glucose as glycogen in liver and muscle. Glycogen has more branches than amylopectin, so enzymes can break it down at more chain ends. Give students 30 seconds to write or type a final revision.
 
 === layout: one-panel
 
@@ -322,7 +322,7 @@ Original course diagram.
 
 @speaker-notes
 
-The sugar structures and additional plant and animal examples are visible for study. In class, jump to Key Takeaways, then stop at What Lines Up? The reading is OpenStax Biology 2e sections 3.1 and 3.2; Practice 5 covers the plant wall, potato, and muscle cases.
+Leave the sugar structures and extra plant and animal examples in the study deck. In class, jump to Key Takeaways, then stop at What Lines Up? For review, read OpenStax Biology 2e sections 3.1 and 3.2. Practice 5 returns to plant walls, potatoes, and muscle.
 
 === layout: one-panel
 
@@ -365,7 +365,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![Glucose is shown in its open-chain and ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
+![Open-chain glucose beside its ring forms.](assets/lect04c-carbs/openstax-3.6.jpg)
 
 - Many sugars are drawn as linear chains, but in water they often form rings.
 
@@ -379,9 +379,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![OpenStax shows glucose and fructose joining to form sucrose through a glycosidic bond.](assets/lect04c-carbs/openstax-3.7.jpg)
+![Glucose and fructose join through a glycosidic bond to make sucrose.](assets/lect04c-carbs/openstax-3.7.jpg)
 
-- A dehydration reaction forms the bond; hydrolysis uses water to break it.
+- Dehydration forms the bond. Hydrolysis uses water to break it.
 
 @citation
 
@@ -458,7 +458,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![OpenStax compares unbranched amylose, branched amylopectin, and more highly branched glycogen.](assets/lect04c-carbs/openstax-3.9.png)
+![Unbranched amylose, branched amylopectin, and glycogen with more frequent branches.](assets/lect04c-carbs/openstax-3.9.png)
 
 @citation
 
@@ -470,7 +470,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![OpenStax contrasts alpha(1-4) maltose with beta(1-4) lactose.](assets/lect04c-carbs/openstax-3.8-linkages.jpg)
+![Maltose has an alpha(1-4) linkage. Lactose has a beta(1-4) linkage.](assets/lect04c-carbs/openstax-3.8-linkages.jpg)
 
 @citation
 
@@ -486,7 +486,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @right
 
-Long, unbranched cellulose chains align side by side. Hydrogen bonds between chains help hold them together as microfibrils in plant cell walls.
+Long, unbranched cellulose chains line up. Hydrogen bonds help hold them together in the microfibrils of plant cell walls.
 
 @citation
 
@@ -506,7 +506,7 @@ Figure 3.10 by K. Ryan, A. Rao and A. Hawkins, Department of Biology, Texas A&M 
 
 @right
 
-![A honeybee illustrates an arthropod with a chitin-containing exoskeleton.](assets/lect04c-carbs/openstax-3.11.jpg)
+![A honeybee, an arthropod with chitin in its exoskeleton.](assets/lect04c-carbs/openstax-3.11.jpg)
 
 @citation
 
@@ -518,7 +518,9 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); photo credit: Louise Docker. Access fo
 
 @body
 
-Carbohydrates include simple sugars and polymers of sugars. Glycosidic linkages join monosaccharides. In polysaccharides, the glucose linkage pattern and branching help explain function: starch and glycogen store glucose, while cellulose forms strong plant cell walls. Chitin provides structural support in arthropods and fungi.
+Carbohydrates include simple sugars and sugar polymers. Glycosidic linkages join monosaccharides. In glucose polymers, the type of linkage and how often the chains branch help explain their jobs.
+
+Starch and glycogen store glucose. Cellulose strengthens plant cell walls. Chitin supports arthropod exoskeletons and fungal cell walls.
 
 === layout: reference
 
@@ -550,7 +552,7 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @speaker-notes
 
-Thursday stopping point. Ask students to finish the sentence: The key difference was ___. Accept linkage and explain how it changes alignment, with between-chain hydrogen bonds helping stabilize the fiber. Save that shape-and-packing comparison for the opening of 04D. At 11:00 return to 04D's first case, Which Tails Pack Closely?
+Stop here on Thursday. Ask students to complete "The key difference was ___." Take "the linkage" and ask what it does to the shape of the chain. In cellulose, straight chains line up and form hydrogen bonds with their neighbors. At 11:00, open 04D at Which Tails Pack Closely? and compare the shapes again.
 
 === layout: theend
 

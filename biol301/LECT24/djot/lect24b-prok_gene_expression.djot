@@ -45,7 +45,7 @@ An abstract operon has these relative transcription outputs:
 
 @speaker-notes
 
-Treat "relative output" as a model measure, not the name of an assay. Ask students to use both conditions as evidence. The pattern fits claim B, but these data do not show direct binding; the molecule's role is an interpretation.
+"Relative output" is a measure in this model. The model leaves the assay unspecified. Ask students to use both conditions as evidence. The pattern fits claim B. P's role is an interpretation because the data leave direct binding untested.
 
 === layout: one-panel
 
@@ -53,13 +53,13 @@ Treat "relative output" as a model measure, not the name of an assay. Ask studen
 
 @body
 
-- Pattern B fits: transcription is higher without P and lower when P is present, so P is associated with turning the operon down.
+- Pattern B fits: transcription is higher without P and lower with P. P is associated with turning the operon down.
 - This is the pattern of a repressible operon, like *_trp_* when tryptophan acts as a corepressor.
 - The outputs alone do not establish direct binding or a mechanism.
 
 @speaker-notes
 
-Ask students to compare the high and low outputs before naming the mechanism. A molecule that changes transcription is not always an inducer: an inducer and a corepressor have opposite effects on repressor activity.
+Ask students to compare the high and low outputs before naming a mechanism. An inducer inactivates a repressor. A corepressor activates it.
 
 === layout: section
 
@@ -88,7 +88,7 @@ Ask students to compare the high and low outputs before naming the mechanism. A 
 
 @speaker-notes
 
-More lactose-use proteins may be made when lactose is available. Later, connect this prediction to allolactose relieving the lac repressor; glucose also affects transcription through CAP-cAMP.
+Cells may make more lactose-use proteins when lactose is available. Return to this prediction when allolactose inactivates the Lac repressor. Glucose also affects transcription through CAP-cAMP.
 
 === layout: section
 
@@ -167,12 +167,12 @@ One promoter initiates transcription of three genes into a single mRNA.
 
 @left
 
-![Top: tryptophan acts as a corepressor, activating the trp repressor, which binds the operator and blocks transcription. Bottom: without tryptophan, the inactive repressor is off the operator and RNA polymerase can transcribe trpE, trpD, trpC, trpB, and trpA. Both diagrams label the promoter, operator, polymerase, repressor, and genes.](assets/lect24b-prok_gene_expression/openstax-16-4.jpg)
+![Both panels label the promoter, operator, polymerase, repressor, and genes. In the top panel, tryptophan acts as a corepressor. It activates the Trp repressor, which binds the operator and blocks transcription. In the bottom panel, tryptophan is absent and the repressor is inactive. The operator is clear, so RNA polymerase can transcribe trpE, trpD, trpC, trpB, and trpA.](assets/lect24b-prok_gene_expression/openstax-16-4.jpg)
 
 @right
 
-- With tryptophan present, it acts as a corepressor: it activates the repressor, which binds the operator and blocks transcription.
-- Without tryptophan, the inactive repressor is off the operator; RNA polymerase can transcribe *_trpE, trpD, trpC, trpB,_* and *_trpA_* from the promoter.
+- Tryptophan acts as a corepressor. It activates the repressor, which binds the operator and blocks transcription.
+- Without tryptophan, the inactive repressor is off the operator. RNA polymerase can transcribe *_trpE, trpD, trpC, trpB,_* and *_trpA_* from the promoter.
 
 @citation
 
@@ -330,13 +330,14 @@ Beta-galactosidase breaks the link between galactose and glucose.
 
 @left
 
-![Four lac operon conditions from top to bottom: with lactose absent, the repressor binds the operator and blocks transcription; with lactose-derived allolactose, the repressor is off the operator and RNA polymerase can transcribe lacZ, lacY, and lacA; with low glucose, CAP-cAMP supports transcription when the operator is open; with low glucose but no lactose, CAP-cAMP is present while the repressor still blocks transcription. The diagrams label the promoter, operator, RNA polymerase, genes, CAP-cAMP, and repressor states.](assets/lect24b-prok_gene_expression/openstax-16-6.png)
+![Four panels label the promoter, operator, RNA polymerase, lacZ, lacY, and lacA. In the top panel, lactose is absent. The active repressor binds the operator and blocks transcription. In the second panel, allolactose from lactose inactivates the repressor. With the operator clear, RNA polymerase can transcribe the genes. In the third panel, glucose is low, so cAMP activates CAP. CAP-cAMP helps RNA polymerase bind when the operator is clear. In the fourth panel, glucose is low and lactose is absent. CAP-cAMP is present, but the active repressor still blocks the operator.](assets/lect24b-prok_gene_expression/openstax-16-6.png)
 
 @right
 
-- Top: without lactose, the active repressor binds the operator and blocks transcription.
-- Second: allolactose from lactose inactivates the repressor, freeing the operator so RNA polymerase can transcribe *_lacZ, lacY,_* and *_lacA_*.
-- Third and fourth: low glucose activates CAP-cAMP, which supports transcription only when the operator is open; in the fourth panel, the repressor still blocks transcription without lactose.
+- In the top panel, lactose is absent. The active repressor binds the operator and blocks transcription.
+- In the second panel, allolactose from lactose inactivates the repressor. With the operator clear, RNA polymerase can transcribe *_lacZ, lacY,_* and *_lacA_*.
+- In the third panel, glucose is low, so cAMP activates CAP. CAP-cAMP helps RNA polymerase bind when the operator is clear.
+- In the fourth panel, glucose is low and lactose is absent. CAP-cAMP is present, but the repressor still blocks transcription.
 
 @citation
 
@@ -344,7 +345,7 @@ Beta-galactosidase breaks the link between galactose and glucose.
 
 @speaker-notes
 
-Keep the repressor and activator effects distinct. Allolactose removes the repressor block; CAP-cAMP helps RNA polymerase bind and supports stronger transcription when glucose is scarce. Do not describe inducer binding as full activation by itself.
+Point to the operator in the third and fourth panels. Allolactose frees the operator. When glucose is low, cAMP activates CAP. With the operator clear, CAP-cAMP helps RNA polymerase bind and increases transcription. Full activation needs both the inducer and CAP-cAMP.
 
 
 === layout: section
@@ -541,7 +542,7 @@ Stefan Walkowski (Navaho), [Blue-white test](https://commons.wikimedia.org/wiki/
 
 @speaker-notes
 
-Return to the opening output table. The table named transcription output; the plate reports enzyme activity. Do not equate either measurement with direct evidence of binding. The photograph alone does not specify the genotype of a colony.
+Return to the opening table. It measured transcription output. The plate reports enzyme activity. Neither shows binding directly. The photograph alone leaves each colony's genotype unknown.
 
 === layout: multiple-choice
 
@@ -701,7 +702,7 @@ NEUROtiker, [X-Gal structural formula](https://commons.wikimedia.org/wiki/File:X
 ![A reaction overview shows beta-galactosidase activity leading to an insoluble blue product](assets/lect24b-prok_gene_expression/regul24-xgal-reaction.drawn.svg)
 
 
-Beta-galactosidase cleaves X-Gal; the reaction ultimately produces an insoluble blue compound.
+Beta-galactosidase cleaves X-Gal. The reaction ultimately produces an insoluble blue compound.
 
 === layout: section
 

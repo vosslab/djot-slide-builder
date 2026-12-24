@@ -32,7 +32,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-Suppose water supplies the oxygen atoms in O~2~. Which group should show enrichment? What if CO~2~ supplies them? Check both predictions against these tracer outcomes.
+Suppose water supplies the oxygen atoms in O~2~. Which group should show enrichment? What if CO~2~ supplies them? Check both predictions against the tracer results.
 
 {table-style=standard}
 | Group | Water | Carbon dioxide | Oxygen-18 enrichment in released O~2~? |
@@ -48,7 +48,7 @@ Teaching summary of tracer outcomes. [Ruben, Randall, Kamen, and Hyde (1941)](ht
 
 @speaker-notes
 
-Prompt each student to identify the source molecule and the evidence. Ask partners whether the claim distinguishes oxygen gas from carbon dioxide. Enrichment means above natural oxygen-18 abundance. The rows summarize the tracer result rather than reproducing a full set of measurements.
+Ask each student to name the source molecule and point to the evidence. Have partners check that the claim distinguishes oxygen gas from carbon dioxide. Enrichment means more oxygen-18 than the natural abundance. The rows summarize the tracer results.
 
 === layout: one-panel
 
@@ -56,19 +56,19 @@ Prompt each student to identify the source molecule and the evidence. Ask partne
 
 @body
 
-- Released O~2~ was enriched in oxygen-18 when water was the labeled source. Water supplies the oxygen atoms in the released gas.
+- Released O~2~ showed oxygen-18 enrichment when the water was labeled. Water supplies the oxygen atoms in the released gas.
 - The label traces oxygen atoms. The photosystem model also traces replacement electrons from water to PS II.
-- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It summarizes bookkeeping, not a one-step reaction.
+- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It sums up the steps of water oxidation.
 
 @speaker-notes
 
-If students attribute the gas oxygen to carbon dioxide, ask which treatment put the label into the gas. The isotope labels oxygen atoms, not electrons. Water also supplies replacement electrons to PS II. The equation balances atoms and charge; it summarizes bookkeeping, not a one-step reaction.
+If students choose carbon dioxide, ask which treatment put the label into the gas. The isotope tracks oxygen atoms. Use the model to trace the replacement electrons from water to PS II. The equation balances atoms and charge across the steps of water oxidation.
 
 === layout: multiple-choice
 
 @question
 
-Chlorophyll *a* is the main photosynthetic pigment. Chlorophyll *b* and carotenoids broaden the wavelengths used; carotenoids absorb excess light and can help protect chlorophyll from damage.
+Chlorophyll *a* is the main photosynthetic pigment. Chlorophyll *b* and carotenoids help capture more wavelengths. Carotenoids can absorb excess light and help protect chlorophyll from damage.
 
 What reaches the reaction center from antenna pigments?
 
@@ -82,7 +82,7 @@ What reaches the reaction center from antenna pigments?
 
 @speaker-notes
 
-Return to the color observation after the isotope reveal. Ask students to choose before advancing to the answer. Energy transfers among antenna pigments to the reaction center. There, that energy excites an electron, which leaves chlorophyll for the primary electron acceptor. In PS I, an electron arrives from PS II through carriers; that electron flow is distinct from energy transfer among antenna pigments.
+Return to the color observation after the isotope reveal. Ask students to choose before you show the answer. Antenna pigments pass energy to the reaction center. The energy excites an electron there. That electron moves from chlorophyll to the primary electron acceptor. Trace the other route too. Carriers bring electrons from PS II to PS I.
 
 === layout: big-image
 
@@ -92,7 +92,7 @@ Return to the color observation after the isotope reveal. Ask students to choose
 
 @caption
 
-Energy moves among pigments to the reaction center; an excited electron moves to the primary acceptor.
+Energy moves among pigments to the reaction center. An excited electron moves to the primary acceptor.
 
 @citation
 
@@ -124,7 +124,7 @@ Many pigment molecules increase the chance of capturing incoming light energy. A
 
 @speaker-notes
 
-Dish area is an analogy for capture area, not pigment chemistry. Source record: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg
+Use the dish to show how a larger area collects more of the incoming signal. The analogy applies to capture area. Source record: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg
 
 === layout: big-image
 
@@ -134,7 +134,7 @@ Dish area is an analogy for capture area, not pigment chemistry. Source record: 
 
 @caption
 
-Antenna pigments pass energy to P680. The excited electron then leaves PS II for the primary electron acceptor.
+Antenna pigments pass energy to P680. P680 transfers an excited electron to the primary electron acceptor.
 
 @citation
 
@@ -142,9 +142,7 @@ Original course diagram; simplified protein context, not to scale.
 
 @speaker-notes
 
-Trace energy from antenna pigments to P680, then follow the excited electron to the primary acceptor. The simplified drawing is not to scale.
-
-Protein context is schematic; pigment count and positions are illustrative.
+Trace energy from antenna pigments to P680. Then follow the excited electron to the primary acceptor. The drawing is schematic. Pigment counts and positions are illustrative.
 
 === layout: one-panel
 
@@ -159,7 +157,7 @@ Protein context is schematic; pigment count and positions are illustrative.
 
 @speaker-notes
 
-Other pigments absorb different wavelengths. The reaction center is a protein complex; after energy reaches it, an excited electron passes to the primary acceptor. The adjacent diagram shows the same sequence.
+Other pigments absorb different wavelengths. The reaction center is a protein complex. Energy reaching it excites an electron. The electron passes to the primary acceptor. Find that sequence in the adjacent diagram.
 
 === layout: two-over-one-panels
 
@@ -185,7 +183,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @speaker-notes
 
-Trace the electron chain and distinguish electron transfer from proton movement. ATP synthase later uses the lumen-to-stroma gradient. Water oxidation and cytochrome b6f add protons to the lumen as electrons move toward NADP+ reductase.
+Trace electrons and protons separately. Electrons move toward NADP+ reductase. Water oxidation and cytochrome b6f add protons to the lumen. ATP synthase uses the gradient as protons flow from lumen to stroma.
 
 === layout: one-panel
 
@@ -207,13 +205,13 @@ Without light at PS I, linear flow cannot keep supplying electrons to NADP^+^ to
 
 @speaker-notes
 
-Ask students to mark both light inputs and use a different arrow style for electrons. Give 45 seconds to trace and commit. Without PSI excitation the usual linear reduction of NADP+ cannot be sustained. The water-derived electrons replace electrons lost by P680. Oxygen, ATP, and NADPH are distinct outputs, and next class asks how changing the electron route changes those outputs.
+Ask students to mark both light inputs and use a different arrow for electrons. Give them 45 seconds to trace and commit. Without light at PS I, linear flow can't keep reducing NADP+. Electrons from water replace those lost by P680. Next class, ask what happens to each output when we change the electron route. Track oxygen, ATP, and NADPH separately.
 
 === layout: multiple-choice
 
 @question
 
-Crop biomass: about what % of seasonal sunlight?
+About what percentage of sunlight energy reaching a crop ends up stored in biomass over a growing season?
 
 - A. 50%
 - B. 35%
@@ -228,11 +226,11 @@ Crop biomass: about what % of seasonal sunlight?
 
 @body
 
-D (1%) is the closest choice for typical season-long conversion of incoming sunlight to crop biomass. Actual values vary with crop, location, and conditions and are often a few percent or less. This is a biomass-energy conversion estimate, not the share of photons absorbed by a leaf. Too little light limits photosynthesis; too much light can slow photosynthesis and damage photosynthetic machinery.
+D (1%) is the closest choice. This estimate of photosynthetic energy conversion efficiency compares energy stored in crop biomass with incoming sunlight energy over a growing season. Values are often a few percent or less. They vary with crop, location, and conditions. Leaf absorption measures how many photons a leaf captures. Too little light limits photosynthesis. Too much light can slow photosynthesis and damage photosynthetic machinery.
 
 @speaker-notes
 
-The drop in photosynthesis is photoinhibition; damage from reactive oxygen compounds is oxidative damage.
+The drop in photosynthesis under excess light is photoinhibition. Damage from reactive oxygen compounds is oxidative damage.
 
 @citation
 
@@ -256,8 +254,8 @@ Use the following models to study examples of excitation, fluorescence, and the 
 
 @right
 
-- The porphyrin ring absorbs light and has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. Hydrogen atoms are omitted.
-- This is chlorophyll *a*: the boxed CH~3~ replaces CHO in chlorophyll *b*. What does the ring's "head" resemble in animals?
+- The porphyrin ring absorbs light. It has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. The drawing omits hydrogen atoms.
+- This is chlorophyll *a*. Chlorophyll *b* has CHO where *a* has the boxed CH~3~. What does the ring's "head" resemble in animals?
 
 @citation
 
@@ -294,9 +292,9 @@ Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at
 
 @right
 
-- (a) A photon raises an electron in an isolated chlorophyll molecule from the ground state to an excited state. Some energy leaves as heat.
-- (b) As the electron returns to the ground state, the molecule emits a lower-energy photon: fluorescence.
-- The vertical axis shows electron energy; the electron is part of the chlorophyll molecule.
+- (a) An isolated chlorophyll molecule absorbs a photon. An electron moves from the ground state to an excited state. Some energy leaves as heat.
+- (b) The electron returns to the ground state. Chlorophyll emits a lower-energy photon. This is fluorescence.
+- The vertical axis shows the energy of an electron in chlorophyll.
 
 === layout: one-panel
 
@@ -306,7 +304,7 @@ Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at
 
 ![Original schematic shows blue light exciting a pigment and lower-energy green fluorescence leaving it](assets/lect13d-photo3-light_reactions/blue-green-fluorescence.drawn.svg)
 
-Specific wavelengths vary among pigments; the color example illustrates the energy change.
+The colors illustrate the energy change. The wavelengths vary among pigments.
 
 === layout: one-panel
 
@@ -318,7 +316,7 @@ Specific wavelengths vary among pigments; the color example illustrates the ener
 
 @speaker-notes
 
-Both electrons belong to the pigment molecule; light changes their energy state.
+Both drawings show an electron in the pigment molecule. Absorbing light raises its energy.
 
 === layout: two-over-one-panels
 
@@ -358,7 +356,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Use the image to point from antenna pigments to the reaction center. Energy moves among antenna pigments; electron transfer occurs at the reaction center.
+Follow energy from the antenna pigments to the reaction center. There, the reaction center transfers an electron to the primary acceptor.
 
 === layout: two-panels
 
@@ -370,9 +368,9 @@ Use the image to point from antenna pigments to the reaction center. Energy move
 
 @right
 
-- Light excites P680 after antenna pigments transfer energy to the reaction center.
+- Energy from the antenna pigments excites P680 in the reaction center.
 - P680 transfers an excited electron to the primary acceptor.
-- The electron's energy is now carried away from PS II; water supplies replacement electrons to P680.
+- The excited electron carries energy from P680. Water supplies replacement electrons to P680.
 
 @citation
 
@@ -392,7 +390,7 @@ Point to P680 and the primary electron acceptor. Ask students to trace the excit
 
 ![Energy moves among antenna pigments toward P680, then an electron leaves for an acceptor](assets/lect13d-photo3-light_reactions/antenna-energy-transfer.drawn.svg)
 
-Excitation energy moves downhill among pigments; pigment electrons do not travel between them.
+Excitation energy moves downhill among pigments. Each electron stays with its pigment until transfer at the reaction center.
 
 === layout: bookend
 

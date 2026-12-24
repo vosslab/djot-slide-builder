@@ -32,7 +32,7 @@ color-theme: genetics
 
 @speaker-notes
 
-This SEM shows budding, not mating. Use the photo to introduce the organism. The next three original drawings model mating, where two compatible haploids can form one diploid. The budding and shmoo shapes represent different cellular behaviors. Some laboratory strains cannot switch mating type. Switching is not needed to reason through the depicted encounter.
+Use the SEM to introduce the yeast. The cells in the photo are budding. In the next three drawings, two compatible haploids grow shmoos and can fuse to form one diploid. Some lab strains cannot switch mating type. The two cells in the drawings already have compatible mating types.
 
 === layout: bookend
 
@@ -82,7 +82,7 @@ Each cell grows toward its partner. At contact, there are still two separate cel
 
 @speaker-notes
 
-A change in direction and cell shape is a response. Ask students to point to evidence of contact and separate boundaries. Receptor distribution is omitted from this stage.
+The cells respond by changing shape and growing toward each other. Ask students to point to where they touch and trace their separate boundaries. The drawing leaves out where the receptors are.
 
 === layout: big-image
 
@@ -115,7 +115,7 @@ Two haploid yeast cells sit in the same &alpha;-factor solution. Cell A has the 
 
 @speaker-notes
 
-Have students write or type before comparing. When solo, underline the evidence for each step and circle the missing observation. Use the next slide to separate a prediction about response from an observation of response.
+Have students write or type before they compare. If they're working alone, have them underline the evidence for each step and circle the missing observation. On the next slide, ask what they predicted and what they would still need to observe.
 
 === layout: one-panel
 
@@ -152,13 +152,13 @@ OpenStax, _Biology 2e_, Fig. 9.2 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 @speaker-notes
 
-Ask someone to trace one route with a finger and name a likely exposed cell. Follow with the course synapse diagram to locate the short chemical leg of a signal that travels farther as an electrical impulse.
+Ask someone to trace one route with a finger and name a cell the signal could reach. On the next slide, point out where the electrical impulse travels and where a neurotransmitter crosses the short gap.
 
 === layout: big-image
 
 @image
 
-![Synaptic signaling](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
+![An electrical impulse travels along a neuron, then a neurotransmitter crosses the synapse to a target cell](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
 
 @citation
 
@@ -166,7 +166,7 @@ Original BIOL 301 course illustration.
 
 @caption
 
-An electrical signal triggers neurotransmitter release across the synapse to a target cell.
+An electrical impulse triggers neurotransmitter release. The neurotransmitter crosses the synapse to a target cell.
 
 === layout: one-panel
 
@@ -175,7 +175,7 @@ An electrical signal triggers neurotransmitter release across the synapse to a t
 @body
 
 - At a synapse, an impulse triggers transmitter release across a short gap.
-- A membrane receptor passes information inside by changing its own state or a relay.
+- A membrane receptor passes the signal inside by changing its own state or the state of an intracellular relay.
 - Some ligands, such as steroid hormones, diffuse into cells to reach an internal receptor.
 
 Next, we will look for the first change inside the target cell.
@@ -204,7 +204,7 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Gap junctions connect animal cells; plasmodesmata connect plant cells. Surface molecules support cell-cell recognition.
+Gap junctions connect animal cells. Plasmodesmata connect plant cells. Cells can also recognize one another by their surface molecules.
 
 === layout: big-image
 
@@ -232,7 +232,7 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Hormone travels through blood to distant target cells that bind it.
+A hormone travels through the blood to distant cells with receptors that bind it.
 
 === layout: big-image
 
@@ -256,7 +256,7 @@ OpenStax, _Biology 2e_, Fig. 9.4 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 @caption
 
-An extracellular ligand activates a cell-surface receptor. G protein, cAMP and protein kinase relay the message inside.
+A ligand binds and activates a receptor at the cell surface. A G protein, cAMP, and a protein kinase relay the signal inside.
 
 @citation
 
@@ -276,9 +276,9 @@ The concept references are OpenStax Biology 2e, Figures 9.6 and 9.12. Show that 
 
 @right
 
-- Starving cells release A-signal, which helps assess whether the local population is large enough to develop.
+- Starving cells release A-signal. It helps the cells sense whether enough of them are nearby to develop together.
 - Later, cell-surface C-signal helps coordinate movement and aggregation.
-- Aggregates form fruiting bodies; some cells become stress-resistant spores.
+- Aggregates form fruiting bodies. Some cells become stress-resistant spores.
 
 @citation
 

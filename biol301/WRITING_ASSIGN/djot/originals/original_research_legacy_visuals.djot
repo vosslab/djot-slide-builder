@@ -16,7 +16,7 @@ Use the live [PubMed search](https://pubmed.ncbi.nlm.nih.gov/) for the demonstra
 
 @body
 
-Select a clearly labeled chart and ask which boundary represents the average high.
+Choose a labeled chart. Which boundary shows the average high?
 
 === layout: one-panel
 @replaceme
@@ -25,4 +25,5 @@ Select a clearly labeled chart and ask which boundary represents the average hig
 
 @body
 
-Choose a citation table and identify the last rank with at least that many citations.
+Rank the papers from most to fewest citations. Find the last paper whose citation count is at
+least as high as its rank. That rank is the h-index.

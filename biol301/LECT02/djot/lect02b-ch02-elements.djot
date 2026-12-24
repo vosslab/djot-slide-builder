@@ -18,14 +18,14 @@ color-theme: genetics
 
 @body
 
-I have two ice cubes the same size. One is ordinary H~2~O ice. The other is D~2~O ice, made with a heavier form of hydrogen. Both go into the same glass of ordinary liquid water.
+I have two ice cubes of the same size. One is ordinary H~2~O ice. The other is D~2~O ice, made with a heavier form of hydrogen. Both go into the same glass of ordinary liquid water.
 
 - Do both float, both sink, or does one float and one sink?
 - Write or type a prediction for each cube and one reason. Keep your first answer.
 
 @speaker-notes
 
-Pause here for 35 seconds of silent commitment. Invite 45 seconds to compare predictions with a partner or write a second possible explanation solo. Offer 15 seconds to mark any revision. Collect the two predictions, including which cube is which if outcomes differ. Recording cue: ask viewers to pause and resume when they have a prediction. Hold the answer until the model. A substance can be heavier per molecule and still float if its solid is less dense than the surrounding liquid.
+Give students 35 seconds to write or type their own predictions. Give them 45 seconds to compare with a partner or write a second possible explanation on their own. Allow 15 seconds to mark any changes. Ask what happens to each cube. In the recording, ask viewers to pause and make a prediction. Wait until the model to show the answer. A solid can have heavier molecules than the liquid and still float if it is less dense.
 
 === layout: bookend
 
@@ -63,12 +63,12 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @left
 
-![Original helium element tile labels its atomic number, symbol, name, average atomic mass, and a helium-5 nucleus with two protons and three neutrons; Average atomic mass on the tile differs from one isotope's mass number.](assets/lect02b-ch02-elements/element-tile-isotope.drawn.svg)
+![The helium tile shows its atomic number, symbol, name, and average atomic mass. The helium-5 nucleus beside it has two protons and three neutrons. Its mass number differs from helium's average atomic mass.](assets/lect02b-ch02-elements/element-tile-isotope.drawn.svg)
 
 @right
 
 - The large number at top is the *atomic number* (2 for helium).
-- *He* is the element symbol; *helium* is the element name.
+- *He* is the symbol for helium.
 - *4.003* is helium's average atomic mass.
 - A leading superscript gives an isotope's mass number, such as helium-5: ^5^He.
 
@@ -89,7 +89,7 @@ The *mass number* is protons plus neutrons. The periodic table reports an averag
 
 @speaker-notes
 
-Ask why the neutron count cannot determine an atom's electrical charge. An isolated neutral deuterium atom has one electron. A deuterium nucleus in the isotope image omits electrons. The equally charged nuclei in the figure differ in mass and one has a different nuclear stability.
+Ask why counting neutrons cannot tell you an atom's charge. A neutral deuterium atom has one electron. The image shows only the nuclei. The nuclei all have the same charge, but they differ in mass. One is radioactive.
 
 === layout: two-panels
 
@@ -97,7 +97,7 @@ Ask why the neutron count cannot determine an atom's electrical charge. An isola
 
 @left
 
-![Protium, deuterium, and tritium nuclei each have one proton and respectively zero, one, or two neutrons. Tritium is radioactive.](assets/lect02b-ch02-elements/hydrogen-isotopes.drawn.svg)
+![Protium, deuterium, and tritium nuclei each have one proton. Protium has no neutrons, deuterium has one, and tritium has two. Tritium is radioactive.](assets/lect02b-ch02-elements/hydrogen-isotopes.drawn.svg)
 
 @right
 
@@ -107,7 +107,7 @@ Ask why the neutron count cannot determine an atom's electrical charge. An isola
 
 @speaker-notes
 
-Ask students to point to the count that stays the same and the count that changes. A nucleus drawing omits electrons. An ion needs the electron count before its charge can be assigned from the nuclear diagram.
+Ask students which count stays the same and which changes. The drawings show only the nuclei. To find the charge on an ion, you also need to count its electrons.
 
 === layout: two-panels
 
@@ -120,12 +120,12 @@ Ask students to point to the count that stays the same and the count that change
 @right
 
 - Replace both ordinary hydrogen atoms with deuterium and the molecule gains two neutrons.
-- Both molecules are neutral. The drawings show nuclear counts and leave the electrons out.
+- Both molecules are neutral. The drawings show only the protons and neutrons in the nuclei.
 - Look back at your prediction. What does the extra mass tell you about two cubes of equal volume?
 
 @speaker-notes
 
-D is an isotope symbol for hydrogen. The diagrams show the two end members. HDO also exists, and ordinary water is an isotopic mixture dominated by H2O with two protium atoms. Use same-volume mass as the density comparison, then ask what still needs comparing: the density of the liquid.
+D stands for deuterium. The drawings show water molecules with either two protium atoms or two deuterium atoms. HDO also exists. Ordinary water is an isotopic mixture, mostly H2O with two protium atoms. Compare the mass of the equal-sized cubes. Then ask how dense each cube is compared with the liquid.
 
 === layout: two-panels
 
@@ -144,7 +144,7 @@ D is an isotope symbol for hydrogen. The diagrams show the two end members. HDO 
 - Bottom: deuterated D~2~O ice
 
 
-Density is mass divided by volume. Ordinary ice is less dense than the surrounding liquid. The deuterated cube has more mass for the same volume and is denser than the liquid, so it sinks.
+Density is mass divided by volume. Ordinary ice floats because it is less dense than the liquid. The deuterated cube has more mass for the same volume. It sinks because it is denser than the liquid.
 
 @citation
 
@@ -152,7 +152,7 @@ Original BIOL 301 artwork. Additional observation: [Mike Walker / USGS, Heavy Ic
 
 @speaker-notes
 
-Ask students to annotate their first prediction with the deciding comparison: each solid versus the same liquid. The model shows a moment before appreciable melting and mixing. Cube position and edited labels identify the samples. The USGS photo is an additional archived observation and the UW-Madison demonstration independently reports the outcome. We will return to why ordinary ice is less dense than its own liquid in 02C.
+Ask students to add a reason to each prediction. Have them compare each cube's density with the liquid's. The model shows what happens before much ice melts or mixes with the water. Use the positions and labels to identify the cubes. The USGS photo shows another example, and the UW-Madison demonstration reports the same result. In 02C, we'll ask why ordinary ice is less dense than ordinary liquid water.
 
 === layout: one-panel
 
@@ -161,8 +161,8 @@ Ask students to annotate their first prediction with the deciding comparison: ea
 @body
 
 - A living tree incorporates carbon, including radioactive ^14^C.
-- After death, the sample stops replenishing ^14^C. The ^14^C already present decays.
-- The half-life is about 5,730 years. Comparing remaining ^14^C with stable carbon helps estimate when the wood died.
+- The tree stops taking up ^14^C when it dies. The ^14^C already in the wood decays.
+- The half-life is about 5,730 years. Compare the remaining ^14^C with stable carbon to estimate when the tree died.
 
 @citation
 
@@ -170,7 +170,7 @@ Ask students to annotate their first prediction with the deciding comparison: ea
 
 @speaker-notes
 
-Ask what would remain after one half-life in a sample that no longer exchanges carbon: half its starting carbon-14. Actual dating also uses calibration. Other isotope systems can date rocks. An isotope that is heavier can be stable, as deuterium is.
+Imagine the sample has stopped exchanging carbon. Ask how much carbon-14 remains after one half-life. Half the starting amount remains. Actual dating also uses calibration. Other isotope systems can date rocks. Recall that deuterium is heavier than protium and is stable.
 
 === layout: two-panels
 
@@ -183,8 +183,8 @@ Ask what would remain after one half-life in a sample that no longer exchanges c
 @right
 
 - This PET/CT scan shows the distribution of a tracer carrying radioactive fluorine-18.
-- A PET scanner detects signals from positron decay. The scan shown comes from a healthy research participant.
-- Gadolinium-based contrast belongs to some MRI scans. It changes the magnetic resonance signal.
+- A PET scanner detects signals produced when positrons meet electrons. This scan comes from a healthy research participant.
+- Some MRI scans use a gadolinium-based contrast agent. It changes the magnetic resonance signal.
 
 @citation
 
@@ -214,7 +214,7 @@ The tracer is [18F]FDG, a glucose analogue. A PET system detects paired photons 
 
 @speaker-notes
 
-Point to the first and second shells in carbon. These models simplify electron distribution. The numbers of bonds are common neutral-atom patterns, with exceptions when comparing charged groups or different bonding arrangements.
+Point to the first and second shells in carbon. These models simplify where electrons can be found. The bond counts are common for neutral atoms. Charged groups and other bonding arrangements can have different counts.
 
 === layout: two-panels
 
@@ -290,7 +290,7 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 @right
 
-![Original schematic shows electronegativity increasing toward fluorine; Trend illustration; not a complete periodic table or scale](assets/lect02b-ch02-elements/refresh-electronegativity.drawn.svg)
+![The simplified periodic table shows electronegativity increasing toward fluorine. It shows the trend without a numerical scale.](assets/lect02b-ch02-elements/refresh-electronegativity.drawn.svg)
 
 === layout: two-panels
 
@@ -302,9 +302,9 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 @right
 
-- In a *non-polar covalent bond*, the atoms share the electron equally
-- In a [*polar covalent bond*]{color=green}, one atom is more electronegative, and the atoms do NOT share the electron equally
-  - Unequal sharing of electrons causes a partial positive or negative charge for each atom or molecule
+- In a *non-polar covalent bond*, the atoms share electrons equally.
+- In a [*polar covalent bond*]{color=green}, the more electronegative atom pulls harder. The atoms do NOT share electrons equally.
+  - One atom becomes partially negative. The other becomes partially positive.
 
 === layout: two-panels
 
@@ -345,7 +345,7 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 - Sodium loses one electron and becomes Na^+^, a positively charged *cation*.
 - Chlorine gains that electron and becomes Cl^-^, a negatively charged *anion*.
-- The opposite charges attract; the ionic bond is the attraction between the ions.
+- An *ionic bond* is the attraction between ions with opposite charges.
 
 === layout: two-panels
 
@@ -355,7 +355,7 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 ![Sodium chloride crystal photograph](assets/lect02b-ch02-elements/cc-photo-02b-slide73-salt-crystal.jpg)
 
-![Original repeating sodium-chloride ion lattice model; alternating Na&#x207A; and Cl&#x207B; sites form a three-dimensional crystal, not separate NaCl molecules; The repeating crystal is an extended ionic lattice, not separate NaCl molecules.](assets/lect02b-ch02-elements/nacl-lattice.drawn.svg)
+![Original repeating sodium-chloride lattice model. Alternating Na&#x207A; and Cl&#x207B; sites form a three-dimensional crystal, not separate NaCl molecules.](assets/lect02b-ch02-elements/nacl-lattice.drawn.svg)
 
 @citation
 
@@ -378,11 +378,11 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 - The solid O-H line links O to H within one molecule.
 - The dotted O-H...O connection crosses between molecules.
-- H covalently bonded to O or N can participate in a weaker hydrogen bond with an electronegative atom.
+- H in an O-H or N-H bond can form a weaker hydrogen bond with another electronegative atom.
 
 @speaker-notes
 
-Point to the two endpoints on each connection. In this model, the O-H donor is the water at the left and the acceptor is the oxygen at the right. Hydrogen bonds can also form within a large molecule. The water example is between two molecules.
+Point to the atoms at each end of each line. The O-H group on the left is the hydrogen-bond donor. The oxygen on the right is the acceptor. This hydrogen bond joins two water molecules. A hydrogen bond can also form within a large molecule.
 
 === layout: two-panels
 
@@ -394,7 +394,7 @@ Point to the two endpoints on each connection. In this model, the O-H donor is t
 
 @right
 
-- Electrons move. Brief uneven electron distributions can induce uneven charge in a nearby particle.
+- Electrons move. A temporary shift in one particle's electrons can shift electrons in a nearby particle.
 - Those short-range van der Waals attractions add up across many tiny contacts under a gecko's toes.
 
 @citation
@@ -403,7 +403,7 @@ Point to the two endpoints on each connection. In this model, the O-H donor is t
 
 @speaker-notes
 
-Ask whether the gecko needs to make new covalent bonds to the glass. Bring the class back to the particle endpoints in the next BPQ prompt. The close-up shows contact and toe pads. It does not directly measure the forces.
+Ask whether the gecko needs to make new covalent bonds to the glass. In the next BPQ, ask students to point to the particles involved in each attraction. The close-up shows where the toe pads touch the glass. It does not directly measure the forces.
 
 === layout: one-panel
 
@@ -416,7 +416,7 @@ Ask whether the gecko needs to make new covalent bonds to the glass. Bring the c
 - C. Na^+^ attracted to Cl^-^ in a salt crystal
 - D. O-H...O between two water molecules
 
-Name each attraction and mark its two endpoints (90 s). Compare (60 s), then revise or defend one answer (30 s).
+Name each attraction and mark the two particles involved (90 s). Compare (60 s), then revise or defend one answer (30 s).
 
 @citation
 
@@ -453,7 +453,7 @@ Write or type the four labels before discussion. If working solo, test each answ
 
 - Water has two O-H bonds and two lone pairs on oxygen.
 - The bent shape keeps the two O-H bond dipoles from canceling.
-- Compare with a straight molecule such as O=C=O, where its bond dipoles cancel.
+- Compare with a straight molecule such as O=C=O, whose bond dipoles cancel.
 
 @speaker-notes
 
@@ -490,7 +490,7 @@ Reactants: 2 H~2~ + O~2~ -> products: 2 H~2~O.
 Count the H and O atoms on each side.
 
 => appear
-Four H atoms and two O atoms appear on each side; their bonds change, but the atoms are not created or lost.
+Each side has four H atoms and two O atoms. The bonds change and the atom counts stay the same.
 
 @speaker-notes
 
@@ -502,7 +502,7 @@ Give students 20 seconds to count the labeled H and O atoms on each side before 
 
 @body
 
-Our two cubes differed in mass for the same volume. In 02C, we will use water's structure to explain why ordinary ice floats, why sweat cools, and which way water faces around a dissolved ion.
+Our two cubes differed in mass for the same volume. In 02C, we will use water's structure to explain why ordinary ice floats and why sweat cools. We will also see which way water faces around a dissolved ion.
 
 @speaker-notes
 
@@ -519,7 +519,7 @@ Jump to Key Takeaways near the end of this deck if time allows. The study route 
 @body
 
 - Review element identity and mass with the atom and table slides. Try the silicon question before its reveal.
-- Review each shared pair from separate hydrogen atoms to H~2~. Work the iron, polarity, and elemental composition checks before showing their answers.
+- Follow the shared pair from separate hydrogen atoms to H~2~. Work the iron, polarity, and elemental composition checks before showing their answers.
 - OpenStax 2.1 gives the assigned reading. Practice page 1 gives a fresh four-attraction example.
 
 === layout: four-panels
@@ -628,7 +628,7 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 @left
 
-![Original helium diagrams compare a diffuse electron cloud with a simple electron-shell model; both nuclei contain two protons and two neutrons; Each model: neutral helium, two protons, two neutrons, two electrons.](assets/lect02b-ch02-elements/helium-cloud-shell.drawn.svg)
+![Electron cloud and shell models of neutral helium. Both have two protons, two neutrons, and two electrons.](assets/lect02b-ch02-elements/helium-cloud-shell.drawn.svg)
 
 @right
 
@@ -645,7 +645,7 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 - Neutrons and protons form the atomic *nucleus*
   - Electrons form a cloud around the nucleus
 - Neutron mass and proton mass _are almost identical_ and are measured in *daltons*
-- The mass of an electron is about *1/2000th* (1 to 1836 to be exact) that of a neutron or proton.
+- An electron has about *1/2000* the mass of a neutron or proton. It has about 1/1836 the mass of a proton.
 
 @right
 
@@ -687,26 +687,26 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 @top-right
 
-![Original schematic battery pack cutaway distinguishes cell modules, bus bars, and external circuit terminals; Electrons travel through the external circuit; ions move within each cell.](assets/lect02b-ch02-elements/battery-pack-cutaway.drawn.svg)
+![The battery pack cutaway shows cell modules, bus bars, and external circuit terminals. Electrons travel through the external circuit. Ions move within each cell.](assets/lect02b-ch02-elements/battery-pack-cutaway.drawn.svg)
 
 @bottom
 
-- Suppose 3.4 x 10^24^ electrons pass through a lead while charging the Audi pack. What mass do they have?
+- Suppose 3.4 x 10^24^ electrons pass through a lead while the Audi battery charges. What is their total mass?
 
 === layout: two-panels
 
-# Helium Nuclei By Particle Counts
+# Electron Mass and Mass Number
 
 @left
 
 - For 3.4 x 10^24^ electrons: 3.4 x 10^24^ x 9.11 x 10^-25^ mg/electron = 3.1 mg.
-- _(About the weight of a small grain of sand.)_
+- _(About the mass of a small grain of sand.)_
 - The car does not gain 3.1 mg. Electrons enter one terminal and leave the other. Ions move inside the battery.
 - Electron mass is negligible for atoms, but electrons drive chemical reactions.
 
 @right
 
-![Original nucleus-count diagram compares hydrogen-1, helium-4, and carbon-12 by proton and neutron number; Not to scale. Mass number = protons + neutrons.](assets/lect02b-ch02-elements/nucleus-counts.drawn.svg)
+![The diagram compares proton and neutron counts in hydrogen-1, helium-4, and carbon-12. Mass number equals protons plus neutrons. The drawing is not to scale.](assets/lect02b-ch02-elements/nucleus-counts.drawn.svg)
 
 === layout: one-panel
 
@@ -785,7 +785,7 @@ Some MRI exams use a gadolinium-based contrast agent to change how tissue appear
 # What Could A Tracer Tell Us?
 @body
 
-![Original lab workflow schematic follows a radiolabeled DNA sample through pipetting, separation, scintillation counting, and count output; The counter reports radiation from labeled material; a count signal is a measurement.](assets/lect02b-ch02-elements/tracer-lab-workflow.drawn.svg)
+![Diagram of pipetting, separating, and measuring a radiolabeled DNA sample. A scintillation counter measures radiation from the label and reports a count.](assets/lect02b-ch02-elements/tracer-lab-workflow.drawn.svg)
 
 Prediction: If newly made DNA carries a radioactive label, what could that label tell us about DNA synthesis?
 
@@ -974,7 +974,7 @@ Why does O~2~ use two lines between O atoms while H~2~ uses one?
 
 @speaker-notes
 
-Read across the first two rows. Hydrogen shares one electron pair, shown as one line in H-H; oxygen shares two pairs, shown as two lines in O=O. Each hydrogen fills its first shell with one shared pair, while each oxygen shares two pairs as part of completing its outer shell. The lower water and methane rows repeat the same representations for molecules with three and five atoms. The rightmost space-filling models show the relative occupied volume of each molecule.
+Read across the first two rows. One line in H-H shows one shared electron pair. Two lines in O=O show two shared pairs. Each hydrogen fills its first shell with one shared pair. Each oxygen shares two pairs to fill its outer shell. The lower rows use the same models for water and methane, with three and five atoms. The space-filling models on the right show how much space the molecules take up relative to each other.
 
 === layout: two-panels
 
@@ -1023,7 +1023,7 @@ Rao, Fletcher, Ryan, Tag, Hawkins (Texas A&M). [OpenStax, Biology 2e](https://op
 @right
 
 - The solid O-H and N-H lines are covalent bonds within their molecules.
-- The dotted line is a hydrogen bond between molecules: a partially positive H is attracted to a partially negative N or O.
+- The dotted line is a hydrogen bond between molecules. A partially positive H can attract a partially negative N or O.
 - In this example, water's O-H group points toward the nitrogen atom in ammonia.
 
 === layout: one-panel

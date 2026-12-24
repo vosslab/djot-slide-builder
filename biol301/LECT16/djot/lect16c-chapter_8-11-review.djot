@@ -17,7 +17,7 @@
 @body
 
 - Explain how free energy and ATP help cells do work.
-- Trace energy transfer from glucose; explain how fermentation lets glycolysis continue without oxygen.
+- Trace energy transfer from glucose and explain how fermentation lets glycolysis continue without oxygen.
 - Compare the locations and energy carriers of the light reactions and Calvin cycle.
 - Trace cell signaling and distinguish apoptosis from other cell death.
 - Use case evidence to connect energy transfer, pathways, and cell signaling.
@@ -48,7 +48,7 @@ Messengers in D adapted from [Neil R. Voss, Biology Problems](https://biologypro
 
 @speaker-notes
 
-Collect A, B and D judgments by hands, chat, or a quick paper tally after 4 minutes of writing and 3 minutes of comparing. Use the errors to choose which mechanism to spend the most time sketching. C checks that students can affirm an accurate carrier link. Pause here in the recording.
+After 4 minutes of writing and 3 minutes of comparing, tally answers to A, B, and D by hands, chat, or paper. Spend the most time sketching the mechanism students missed most often. For C, check that students can explain how the light reactions supply the Calvin cycle. Pause here in the recording.
 
 === layout: one-panel
 
@@ -63,7 +63,7 @@ Collect A, B and D judgments by hands, chat, or a quick paper tally after 4 minu
 
 @speaker-notes
 
-Ask for a link and an observation in the response with the most errors. B does not predict a particular change in the rate of oxygen consumption. The key distinction is that a gradient and ATP synthesis can decline while the respiratory chain still transfers electrons. In D use the specified PKA-dependent response, since cAMP can have other targets.
+For the item students missed most, ask them to explain one cause and effect and name one observation that would test it. In B, the proton gradient can weaken and ATP output can fall even while the respiratory chain transfers electrons. The setup leaves the exact change in oxygen use open. In D, focus on the response that needs PKA. cAMP can also act on other targets.
 
 === layout: one-panel
 
@@ -71,7 +71,7 @@ Ask for a link and an observation in the response with the most errors. B does n
 
 @body
 
-Revise one explanation, then spend the rest of 2 min starting one drawing.
+Use 2 min to revise one explanation and start one drawing.
 
 - A. Label &#916;_G_ and the activation barrier on an energy profile.
 - B. Draw two paths for H^+^ across the inner mitochondrial membrane.
@@ -80,7 +80,7 @@ Revise one explanation, then spend the rest of 2 min starting one drawing.
 
 @speaker-notes
 
-Ask students to keep the revised explanation and drawing for the practice packet. Spend the remaining diagnostic time on the worked explanation with the lowest starting accuracy. Use the first live review slide of that section as the visual anchor.
+Ask students to keep their revised explanation and drawing for the practice packet. Use the remaining diagnostic time to work through the explanation the fewest students got right at first. Start with that section's first live review slide.
 
 === layout: one-panel
 
@@ -88,15 +88,15 @@ Ask students to keep the revised explanation and drawing for the practice packet
 
 @body
 
-- A catalyst can change *rate* while leaving reaction endpoints fixed.
+- A catalyst can change the reaction *rate*. The starting and ending free energies stay the same.
 - A membrane can keep a gradient or let it dissipate.
 - A response can stop when a relay fails, even if the receptor receives a signal.
 
-Ask which observation would distinguish the explanations.
+Which observation would help you tell the explanations apart?
 
 @speaker-notes
 
-Use this 20-second handoff from the diagnostic to the study figures or to close class. The table and feedback precede this bridge so that the claims here do not cue the initial responses.
+Use this 20-second slide to move from the diagnostic into the study figures or to close class. Wait until students have answered and seen the feedback before showing these statements.
 
 === layout: section
 
@@ -174,7 +174,7 @@ Spontaneity depends on conditions, including temperature and concentrations. A s
 
 @speaker-notes
 
-Dehydration synthesis and hydrolysis are common ways to build and break down polymers; they do not define every step in a pathway. Classify the pathway by its net free-energy change under the stated conditions.
+Cells often use dehydration synthesis to build polymers and hydrolysis to break them down. Individual steps can involve other reactions. Classify the whole pathway by its net free-energy change under the stated conditions.
 
 === layout: one-panel
 
@@ -236,7 +236,7 @@ OpenStax, _Biology 2e_, Fig. 6.21, Rao, Ryan, Tag, Hawkins and Fletcher, Texas A
 
 @body
 
-![Mitochondrial membrane complexes pass electrons to oxygen, pump protons, and power ATP synthase](assets/lect16c-chapter_8-11-review/re16-slide051-refresh.png)
+![The electron transport chain passes electrons to oxygen. Its complexes pump protons to build the gradient that drives ATP synthase.](assets/lect16c-chapter_8-11-review/re16-slide051-refresh.png)
 
 
 @citation
@@ -397,7 +397,7 @@ OpenStax, _Biology 2e_, Fig. 8.7, Rao, Ryan, Fletcher, Hawkins and Tag, Texas A&
 
 @body
 
-![Light-driven electron flow splits water, moves protons across a membrane, and supports NADPH and ATP formation](assets/lect16c-chapter_8-11-review/re16-slide073-proton-electron-flow.svg)
+![Water splitting supplies electrons to photosystem II. Light-driven electron flow helps build a proton gradient for ATP synthesis and supplies electrons to make NADPH.](assets/lect16c-chapter_8-11-review/re16-slide073-proton-electron-flow.svg)
 
 Schematic; not to scale.
 
@@ -480,7 +480,7 @@ Original BIOL 301 course illustration.
 
 ![Carbon moves from mesophyll cells to bundle sheath cells before the Calvin cycle produces sugar](assets/lect16c-chapter_8-11-review/re16-slide097-refresh.svg)
 
-C4 concentrates CO2 near the Calvin cycle; the steps occur in different cells.
+C4 plants move carbon between cells. This concentrates CO2 near the Calvin cycle.
 
 
 @citation
@@ -577,7 +577,7 @@ Original BIOL 301 course illustration.
 
 @body
 
-![ATP-powered pumps export calcium or return it to the ER, while mitochondrial uptake is driven by inner membrane potential](assets/lect16c-chapter_8-11-review/re16-slide121-refresh.svg)
+![ATP-powered pumps export calcium or return it to the ER. The inner membrane potential drives calcium uptake into mitochondria.](assets/lect16c-chapter_8-11-review/re16-slide121-refresh.svg)
 
 @citation
 
@@ -585,7 +585,7 @@ Original BIOL 301 course illustration.
 
 @speaker-notes
 
-Ask which routes use ATP directly and which depend on voltage. Plasma-membrane pumps export Ca^2+^, and ER pumps return it to the ER; both use ATP. Mitochondrial uptake depends on the inner-membrane potential. These routes keep resting cytosolic Ca^2+^ low so a rise can act as a signal.
+Ask which routes use ATP directly and which depend on voltage. Plasma-membrane pumps move Ca^2+^ out of the cell. ER pumps move it back into the ER. Both use ATP. Mitochondria take up Ca^2+^ using the inner membrane potential. These routes keep cytosolic Ca^2+^ low at rest so a rise can act as a signal.
 
 === layout: one-panel
 # Calcium Signaling
@@ -601,14 +601,14 @@ Original BIOL 301 course illustration.
 
 @speaker-notes
 
-Ask where Ca^2+^ moves when the channel opens and what restores its resting distribution. It enters the cytosol; pumps lower cytosolic Ca^2+^ again.
+Ask where Ca^2+^ goes when the channel opens and how the cell returns to its resting level. Ca^2+^ moves into the cytosol. Pumps lower the cytosolic Ca^2+^ again.
 
 === layout: one-panel
 # How Cells Combine Signals
 
 @body
 
-![Three panels show one receptor branching to pathways, two receptors converging, and pathways influencing each other](assets/lect16c-chapter_8-11-review/re16-slide125-refresh.svg)
+![A signal from one receptor branches, signals from two receptors converge, and one pathway changes the output of another](assets/lect16c-chapter_8-11-review/re16-slide125-refresh.svg)
 
 
 @citation
@@ -627,7 +627,7 @@ Point out the three panels: signal divergence, signal convergence, and pathway c
 
 ![Scaffold protein assembles a signaling pathway](assets/lect16c-chapter_8-11-review/re16-slide126-refresh.svg)
 
-Scaffold organization can improve relay specificity by positioning components from the same pathway.
+A scaffold can make signaling more specific by holding proteins from the same pathway together.
 
 
 

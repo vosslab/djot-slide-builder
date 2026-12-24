@@ -53,7 +53,7 @@ Pause before advancing. A student might choose 'liver' because the growth is the
 | Leukemia | Blood-forming tissue |
 | Lymphoma | Lymphocytes, often in lymphatic tissue |
 
-A cancer's *site* tells where it is found; its *cell or tissue of origin* identifies its class.
+A cancer's *site* tells us where we find it. Its *cell or tissue of origin* tells us its class.
 
 For example, a lung tumor can have different origins. The organ name alone does not classify it.
 
@@ -78,7 +78,7 @@ For example, a lung tumor can have different origins. The organ name alone does 
 - F. Malignant cells arise in a bronchial epithelial lining.
 - G. A malignant tumor begins in fibrous connective tissue.
 
-Choose a class for each. Solo, 2 min: classify. Compare with a partner or reread the clues, 2 min. Revise one answer with a reason, 1 min.
+Choose a class for each on your own (2 min). Compare with a partner or reread the clues (2 min). Revise one answer and give a reason (1 min).
 
 Which words identify cell or tissue origin? Which only name a place?
 
@@ -121,7 +121,7 @@ Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-
 
 @speaker-notes
 
-Have students mark their choices on paper or in writing. The female breast and male prostate rates use their stated sex groups, and the lung and bronchus rate uses both sexes. Projected U.S. invasive cases for 2021 are rounded to the nearest 10. Population size and age structure affect these counts.
+Have students mark the table or write the answers down. Read the denominators from the sex column. The breast rate uses females, the prostate rate uses males, and the lung and bronchus rate uses both. The 2021 projections count invasive cases and round to the nearest 10. Population size and age structure affect those counts.
 
 === layout: one-panel
 
@@ -135,7 +135,7 @@ Have students mark their choices on paper or in writing. The female breast and m
 
 @speaker-notes
 
-Projected counts answer the question about total diagnoses. Verify students have not read the years, population groups, or units as interchangeable.
+Use projected counts to estimate total diagnoses. Ask students to read back the year, population group, and unit for each measure.
 
 === layout: bookend
 
@@ -166,9 +166,9 @@ In class, close on Key Takeaways. These next pages are for independent reading a
 
 *Count*: estimated number of diagnoses or deaths in a population and period.
 
-*Rate*: events relative to a population denominator. Age-adjusted rates help compare populations with different age structures.
+*Rate*: events per 100,000 people in these tables. Age-adjusted rates help compare populations with different age structures.
 
-*Incidence* counts new diagnoses; *mortality* counts deaths.
+*Incidence* measures new diagnoses. *Mortality* measures deaths.
 
 The next two tables compare historical U.S. rates with projected 2021 case and death counts. They use different years and units; each table gives its dates and denominator.
 
@@ -195,7 +195,7 @@ Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-
 
 @speaker-notes
 
-The article appeared in the January 2021 print issue. The rates and projected counts describe population patterns, not an individual's outcome or prognosis. These sites use different stated sex groups, and counts depend on population size and age distribution. Mortality means deaths; incidence means new diagnoses. Age-adjusted historical death rates (2014-2018) and projected 2021 deaths describe different time windows. Do not infer that the largest population count predicts an individual patient's course.
+The article appeared in the January 2021 print issue. The age-adjusted death rates cover 2014-2018. The projected death counts are for 2021. Check the sex group for each site. Counts depend on population size and age distribution. Mortality measures deaths and incidence measures new diagnoses. To estimate one person's prognosis, we'd need evidence beyond these population figures.
 
 === layout: two-panels
 
@@ -207,11 +207,11 @@ The article appeared in the January 2021 print issue. The rates and projected co
 
 @right
 
-Localized means found only where the cancer began; distant means it has spread to remote sites.
+Localized cancer is found only where it began. At the distant stage, cancer has spread to another part of the body.
 
 Evidence check: How does the distant-stage estimate compare with the localized estimate? Give one reason the all-stage value falls between them.
 
-*Reasoning:* The values are group estimates. The all-stage result combines people diagnosed at different extents of disease; it is not an individual prediction.
+*Reasoning:* The all-stage estimate combines people diagnosed at different stages. An individual prediction would require more information.
 
 @citation
 
@@ -252,7 +252,7 @@ Relative survival compares observed survival with expected survival in a similar
 
 @speaker-notes
 
-Relate exposures to the mutation unit and inherited variation to time: germline variants begin before the tumor lineage exists. Avoid inferring this case's original cause from its site or the dish observations.
+Connect DNA damage from exposures to the mutation unit. Inherited variants are already present before a tumor lineage starts. Ask what other evidence we'd need to explain how this tumor developed. We only know its site and what its cells did in the dishes.
 
 === layout: two-panels
 
@@ -261,13 +261,13 @@ Relate exposures to the mutation unit and inherited variation to time: germline 
 @left
 
 - Some APC variants can increase colorectal cancer risk.
-- Each % is the share of sampled cases in that cancer group with at least one rare inherited protein-truncating variant in one of 114 cancer susceptibility genes.
-- Compare the cancer groups: which percentages are highest and lowest?
+- Each bar shows the percentage of sampled cases with at least one rare inherited protein-truncating variant. The graph counts variants in a set of 114 cancer susceptibility genes.
+- Which cancer groups have the highest and lowest percentages?
 - Does a percentage give one person's cancer risk?
 
 @right
 
-![Percentage of studied cases in each cancer group carrying at least one rare inherited protein-truncating variant among 114 cancer susceptibility genes; lung groups are squamous cell carcinoma and adenocarcinoma.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-03-inherited-percent.svg)
+![One bar per cancer group shows the percentage of sampled cases with at least one rare inherited protein-truncating variant. Only variants in the set of 114 cancer susceptibility genes count. The two lung groups are squamous cell carcinoma and adenocarcinoma.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-03-inherited-percent.svg)
 
 @citation
 
@@ -275,7 +275,7 @@ Lu et al., _Nature Communications_ 6, 10086 (2015), Fig. 1c: [Lu et al. (2015), 
 
 @speaker-notes
 
-Each bar is the share of that sampled cancer group with at least one qualifying inherited variant. Ovarian cancer has the highest displayed value (19%). Glioblastoma and acute myeloid leukemia share the lowest (4% each). These data describe sampled cases. Estimating risk would require data on the wider population, including people without cancer.
+The denominator for each bar is the number of sampled cases with that cancer type. The numerator counts people in that group who carried at least one qualifying variant. A protein-truncating variant is predicted to cut the protein short. Ovarian cancer has the highest value shown (19%). Glioblastoma and acute myeloid leukemia share the lowest (4% each). To estimate cancer risk, we'd need data from the wider population, including people without cancer.
 
 === layout: one-panel
 
@@ -292,7 +292,7 @@ Each bar is the share of that sampled cancer group with at least one qualifying 
 
 How can a mutation contribute to cancer without making cancer inevitable?
 
-A mutagen can cause mutations; a carcinogen can contribute to cancer. A mutation alone does not mean cancer will develop.
+A mutagen can cause mutations. A carcinogen can contribute to cancer. A cell can acquire a mutation without developing into a cancer.
 
 @citation
 
@@ -314,7 +314,7 @@ ACS, _Cancer Facts & Figures 2014_; historical points digitized approximately.
 
 @speaker-notes
 
-Compare timing. The series have different units and age-adjustment applies to rates, not consumption. The historical plot does not give an individual's outcome or establish a causal relationship on its own.
+Compare when the two curves peak. Cigarette consumption and cancer deaths use different units. Only the death rate is age-adjusted. To test for cause or predict an individual's outcome, we'd need more evidence than the timing of these curves.
 
 === layout: one-panel
 
@@ -322,7 +322,7 @@ Compare timing. The series have different units and age-adjustment applies to ra
 
 @body
 
-In 1911, Peyton Rous found that material from a chicken sarcoma could transmit tumor-forming activity even after it was separated from intact cells.
+In 1911, Peyton Rous found that material from a chicken sarcoma could still cause tumors after intact cells were removed.
 
 The result supported a transmissible agent. Later work identified a virus. The experiment changed the kinds of explanations scientists considered for some cancers.
 
@@ -371,13 +371,13 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 === layout: two-panels
 
-# A Cell Line Outlived Its Donor
+# HeLa Outlived Henrietta Lacks
 
 @left
 
 - In 1951, cells from Henrietta Lacks' cervical cancer became the HeLa cell line.
-- The cells could keep dividing over many generations and became widely used in research.
-- Parts labeled with fluorescence are DNA (cyan), microtubules (green), and the Golgi (orange).
+- The cells kept dividing in culture for many generations. Researchers began using them widely.
+- Fluorescent labels show DNA (cyan), microtubules (green), and the Golgi (orange).
 
 @right
 
@@ -393,7 +393,7 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @left
 
-In 1951, Henrietta Lacks' cervical cancer cells were collected without her knowledge or consent. The HeLa cell line later became widely used in research.
+In 1951, cells from Henrietta Lacks' cervical cancer were taken for research without her knowledge or consent. The HeLa cell line later became widely used in research.
 
 What information should be shared with people whose cells are used in research? What could affect their families?
 
