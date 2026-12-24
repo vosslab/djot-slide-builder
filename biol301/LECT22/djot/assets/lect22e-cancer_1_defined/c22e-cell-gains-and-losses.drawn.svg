@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="556" height="458" viewBox="2 0 556 458" role="img" aria-labelledby="title description">
+  <title id="title">Cell gains and losses in two dishes</title>
+  <desc id="description">Fictional observation over one interval. Each dish starts with 100 cells. Each icon represents one cell gained by division or lost by apoptosis. In Dish A, eight additions pair with eight losses, giving a net change of zero. In Dish B, two losses pair with two of the eight additions, leaving a net gain of six. The pairs match counts for arithmetic.</desc>
+  <defs>
+    <g id="added-cell">
+      <path d="M-18-3C-17-14-8-19 2-18C13-18 20-10 19 0C18 11 10 17-1 18C-12 18-20 8-18-3Z"
+            fill="#CCFFF5" stroke="#004D3E" stroke-width="2.5"/>
+      <ellipse cx="2" cy="-1" rx="6" ry="5" fill="#00775F"/>
+    </g>
+    <g id="lost-cell">
+      <path d="M-18-3C-17-14-8-19 2-18C13-18 20-10 19 0C18 11 10 17-1 18C-12 18-20 8-18-3Z"
+            fill="#FFFFFF" stroke="#666666" stroke-width="2.5"/>
+      <path d="M-7-7L7 7M7-7L-7 7" fill="none" stroke="#660000" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <text x="12" y="28" font-size="25" font-weight="700">Fictional case &#183; One interval</text>
+    <text x="12" y="57" font-size="23">1 icon = 1 cell gained or lost</text>
+
+    <g id="dish-a">
+      <text x="12" y="105" font-size="31" font-weight="700">Dish A</text>
+      <text x="536" y="105" font-size="25" font-weight="700" text-anchor="end">Net change: 0 cells</text>
+      <g font-size="23">
+        <text x="12" y="151" font-weight="700">Added</text>
+        <text x="12" y="176">by division</text>
+        <text x="12" y="215" font-weight="700">Lost</text>
+        <text x="12" y="240">by apoptosis</text>
+      </g>
+      <path d="M177 174v28 m48-28v28 m48-28v28 m48-28v28 m48-28v28 m48-28v28 m48-28v28 m48-28v28"
+            fill="none" stroke="#999999" stroke-width="2.5"/>
+      <g id="dish-a-added" transform="translate(0 156)">
+        <use xlink:href="#added-cell" x="177"/>
+        <use xlink:href="#added-cell" x="225"/>
+        <use xlink:href="#added-cell" x="273"/>
+        <use xlink:href="#added-cell" x="321"/>
+        <use xlink:href="#added-cell" x="369"/>
+        <use xlink:href="#added-cell" x="417"/>
+        <use xlink:href="#added-cell" x="465"/>
+        <use xlink:href="#added-cell" x="513"/>
+      </g>
+      <g id="dish-a-lost" transform="translate(0 220)">
+        <use xlink:href="#lost-cell" x="177"/>
+        <use xlink:href="#lost-cell" x="225"/>
+        <use xlink:href="#lost-cell" x="273"/>
+        <use xlink:href="#lost-cell" x="321"/>
+        <use xlink:href="#lost-cell" x="369"/>
+        <use xlink:href="#lost-cell" x="417"/>
+        <use xlink:href="#lost-cell" x="465"/>
+        <use xlink:href="#lost-cell" x="513"/>
+      </g>
+    </g>
+
+    <path d="M12 265H548" stroke="#CCCCCC" stroke-width="2"/>
+
+    <g id="dish-b">
+      <text x="12" y="309" font-size="31" font-weight="700">Dish B</text>
+      <g font-size="23">
+        <text x="12" y="355" font-weight="700">Added</text>
+        <text x="12" y="380">by division</text>
+        <text x="12" y="419" font-weight="700">Lost</text>
+        <text x="12" y="444">by apoptosis</text>
+      </g>
+      <path d="M177 378v28 m48-28v28" fill="none" stroke="#999999" stroke-width="2.5"/>
+      <rect x="249" y="330" width="288" height="116" rx="14" fill="#CCFFF5"/>
+      <g id="dish-b-added" transform="translate(0 360)">
+        <use xlink:href="#added-cell" x="177"/>
+        <use xlink:href="#added-cell" x="225"/>
+        <use xlink:href="#added-cell" x="273"/>
+        <use xlink:href="#added-cell" x="321"/>
+        <use xlink:href="#added-cell" x="369"/>
+        <use xlink:href="#added-cell" x="417"/>
+        <use xlink:href="#added-cell" x="465"/>
+        <use xlink:href="#added-cell" x="513"/>
+      </g>
+      <g id="dish-b-lost" transform="translate(0 424)">
+        <use xlink:href="#lost-cell" x="177"/>
+        <use xlink:href="#lost-cell" x="225"/>
+      </g>
+      <path d="M256 389v9H530v-9" fill="none" stroke="#004D3E" stroke-width="2.5"/>
+      <text x="393" y="432" font-size="27" font-weight="700" text-anchor="middle" fill="#004D3E">Net gain: 6 cells</text>
+    </g>
+  </g>
+</svg>

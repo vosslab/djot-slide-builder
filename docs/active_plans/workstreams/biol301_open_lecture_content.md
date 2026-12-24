@@ -24,12 +24,12 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,520 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,356 physical slides and 1,502 image placements. The 26 logistics decks account for
+snapshot has 3,356 physical slides and 1,510 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The academic and writing masters contain 1,372 image placements, including 1,353 visible and
-19 hidden, across 1,158 distinct digests and 1,243 evidence components, with 74 composite digests.
-The academic masters account for 1,340 placements, including 1,321 visible and 19 hidden. The
+The academic and writing masters contain 1,380 image placements, including 1,361 visible and
+19 hidden, across 1,166 distinct digests and 1,251 evidence components, with 74 composite digests.
+The academic masters account for 1,348 placements, including 1,329 visible and 19 hidden. The
 writing masters add 32 visible placements. The reconciliation found
 no missing, unmatched, stale, or unresolved placements. The
 [artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records component evidence.

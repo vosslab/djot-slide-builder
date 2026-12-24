@@ -32,11 +32,15 @@ Draw or describe the *net* movement at each time. Can one molecule still cross w
 
 These are model values for two equal volumes at the same temperature. Allow 30 seconds to write. In a recording, pause before the next slide. Ask a student to describe a single crossing at equilibrium.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # Crossings Continue at Equilibrium
 
-@body
+@top
+
+![Equal volumes initially contain eight solute particles on the left and two on the right. The rightward crossing arrow is wider. Later, five particles occupy each side and the opposing arrows have equal widths.](assets/lect09c-membranes_2/equilibrium-crossings.drawn.svg)
+
+@bottom
 
 - *Start.* More crossings to the right than to the left.
 - *Later.* Equal crossing rates in both directions. Net movement is zero.
@@ -67,11 +71,15 @@ Which way does water move across the cell membrane? What would happen if water s
 
 Point out the two bright vacuoles in the still photo. Tell students that these vacuoles fill and empty. Give 30 seconds to draw an arrow or type the direction and a prediction. Ask first how the water crosses the cell membrane, then how it leaves through the vacuoles. Pause here in the recording.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Water Enters. The Vacuoles Empty.
 
-@body
+@left
+
+![Water enters a ciliated Paramecium across its surface. Two contractile vacuoles have radiating canals. A separate arrow starts inside the upper vacuole and points out through its pore.](assets/lect09c-membranes_2/paramecium-water-routes.drawn.svg)
+
+@right
 
 - *Osmosis* is net movement of water across a selectively permeable membrane.
 - In this model, water enters from the more dilute pond water.
@@ -411,11 +419,11 @@ After [Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Scheme_si
 
 @left
 
-![Water levels start even on both sides of a semipermeable membrane. The level rises on the side with more solute.](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
+![The chambers start at equal water levels. Net water flow crosses the membrane toward the right. Later the right level has risen as much as the left has fallen. Both views show three trapped solute particles on the left and nine on the right.](assets/lect09c-membranes_2/osmosis-water-levels.drawn.svg)
 
 @citation
 
-[OpenStax](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
+Original BIOL 301 course diagram.
 
 @right
 
@@ -476,11 +484,11 @@ Ask students to trace each solute separately. Which way is its net movement befo
 
 @body
 
-![Osmosis: water movement across a selectively permeable membrane.](assets/lect09c-membranes_2/refreshed/openstax-5-11-osmosis.jpg)
+![The chambers start at equal water levels. Net water flow crosses the membrane toward the right. Later the right level has risen as much as the left has fallen. Both views show three trapped solute particles on the left and nine on the right.](assets/lect09c-membranes_2/osmosis-water-levels.drawn.svg)
 
 @citation
 
-[OpenStax](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
+Original BIOL 301 course diagram.
 
 === layout: one-panel
 

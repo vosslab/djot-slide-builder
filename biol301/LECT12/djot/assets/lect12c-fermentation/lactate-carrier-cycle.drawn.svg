@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="522" height="487" viewBox="-5 -5 522 487" role="img" aria-labelledby="title description">
+  <title id="title">Carbon reaches lactate while electron carriers return to glycolysis</title>
+  <desc id="description">The six carbons of one glucose pass through two three-carbon pyruvates to two three-carbon lactates. Glycolysis supplies two net ATP and two NADH. Pyruvate reduction takes those electrons and returns two NAD+ to glycolysis.</desc>
+  <metadata>Original BIOL 301 course diagram. Circles count carbons. Carrier arrows summarize electron transfer per glucose.</metadata>
+  <defs>
+    <g id="carbon" fill="#CEEBFD" stroke="#076DAD" stroke-width="2">
+      <circle r="11"/>
+      <text y="5" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="bold"
+            text-anchor="middle" fill="#043E62" stroke="none">C</text>
+    </g>
+    <g id="three-carbons">
+      <use xlink:href="#carbon" x="-25"/>
+      <use xlink:href="#carbon"/>
+      <use xlink:href="#carbon" x="25"/>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next" font-weight="bold">
+    <g id="carbon-counts" fill="#043E62" font-size="31" text-anchor="middle">
+      <text x="105" y="27">1 glucose</text>
+      <use xlink:href="#three-carbons" x="67.5" y="49"/>
+      <use xlink:href="#three-carbons" x="142.5" y="49"/>
+      <text x="105" y="224">2 pyruvate</text>
+      <use xlink:href="#three-carbons" x="59" y="246"/>
+      <use xlink:href="#three-carbons" x="151" y="246"/>
+      <text x="105" y="438">2 lactate</text>
+      <use xlink:href="#three-carbons" x="59" y="460"/>
+      <use xlink:href="#three-carbons" x="151" y="460"/>
+    </g>
+    <g id="reaction-stages" font-size="32">
+      <rect x="3" y="105" width="506" height="51" rx="10" fill="#EEEEEE" stroke="#666666" stroke-width="2"/>
+      <rect x="3" y="315" width="506" height="51" rx="10" fill="#EEEEEE" stroke="#666666" stroke-width="2"/>
+      <g fill="#333333">
+        <text x="15" y="141">Glycolysis</text>
+        <text x="15" y="351">Pyruvate reduction</text>
+      </g>
+      <g text-anchor="end" fill="#662500">
+        <text x="497" y="141">2 net ATP</text>
+        <text x="497" y="351">0 ATP</text>
+      </g>
+    </g>
+    <g id="carbon-flow" fill="none" stroke="#043E62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M105 68 V99 M98 91 L105 100 L112 91"/>
+      <path d="M105 157 V192 M98 184 L105 193 L112 184"/>
+      <path d="M105 265 V309 M98 301 L105 310 L112 301"/>
+      <path d="M105 367 V405 M98 397 L105 406 L112 397"/>
+    </g>
+    <g id="carrier-cycle" fill="none" stroke="#00775F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M300 157 V210 M300 256 V307 M292 298 L300 308 L308 298"/>
+      <path d="M444 314 V256 M444 210 V163 M436 173 L444 162 L452 173"/>
+    </g>
+    <g id="carrier-forms" fill="#004D3E" font-size="30" text-anchor="middle">
+      <text x="300" y="244">2 NADH</text>
+      <text x="444" y="244">2 NAD<tspan dy="-10" font-size="21">+</tspan></text>
+    </g>
+  </g>
+</svg>

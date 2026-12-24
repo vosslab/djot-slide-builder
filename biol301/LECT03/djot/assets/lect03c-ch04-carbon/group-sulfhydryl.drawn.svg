@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="27 12 684 358" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="684" height="358">
+  <title id="title">Two cysteine thiols form a disulfide cross-link</title>
+  <desc id="description">Blue curves represent stretches of protein backbone. Each cysteine side chain extends through a CH&#8322; group to sulfur. Before oxidation each sulfur bears a hydrogen. After oxidation a solid S&#8211;S bond joins the two side chains.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="separate-side-chains">
+    <path d="M66 37q22 -12 43 -5t42 2t44 -2t41 6" fill="none" stroke="#C0D5E2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M93 275q22 -12 43 -5t42 2t44 -2t41 6" fill="none" stroke="#C0D5E2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="151" cy="34" r="4" fill="#333333"/>
+    <circle cx="178" cy="272" r="4" fill="#333333"/>
+    <path d="M151 40 V61" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="140" y="88" text-anchor="start" fill="#333333" font-size="32" font-weight="600">CH&#8322;</text>
+    <path d="M151 97 V113" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="151" y="146" text-anchor="middle" fill="#935D00" font-size="36" font-weight="600">S</text>
+    <path d="M171 134 195 147" fill="none" stroke="#935D00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="215" y="167" text-anchor="middle" fill="#935D00" font-size="32" font-weight="600">H</text>
+    <path d="M178 267 V245" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="167" y="233" text-anchor="start" fill="#333333" font-size="32" font-weight="600">CH&#8322;</text>
+    <path d="M178 205 V190" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="178" y="183" text-anchor="middle" fill="#935D00" font-size="36" font-weight="600">S</text>
+    <path d="M158 170 136 160" fill="none" stroke="#935D00" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="117" y="164" text-anchor="middle" fill="#935D00" font-size="32" font-weight="600">H</text>
+    <text x="158" y="322" text-anchor="middle" fill="#333333" font-size="27" font-weight="650">Two cysteine thiols</text>
+  </g>
+  <g id="oxidation">
+    <text x="366" y="133" text-anchor="middle" fill="#666666" font-size="22" font-weight="550">oxidation</text>
+    <path d="M323 155H409m-10 -6 10 6 -10 6" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="linked-side-chains">
+    <path d="M445 37q22 -12 43 -5t42 2t44 -2t41 6" fill="none" stroke="#C0D5E2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M524 275q22 -12 43 -5t42 2t44 -2t41 6" fill="none" stroke="#C0D5E2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="530" cy="34" r="4" fill="#333333"/>
+    <circle cx="609" cy="272" r="4" fill="#333333"/>
+    <path d="M530 40 V61" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="519" y="88" text-anchor="start" fill="#333333" font-size="32" font-weight="600">CH&#8322;</text>
+    <path d="M530 97 V113" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="530" y="146" text-anchor="middle" fill="#935D00" font-size="36" font-weight="600">S</text>
+    <path d="M548 142 591 163" fill="none" stroke="#935D00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="609" y="183" text-anchor="middle" fill="#935D00" font-size="36" font-weight="600">S</text>
+    <path d="M609 190 V205" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="598" y="233" text-anchor="start" fill="#333333" font-size="32" font-weight="600">CH&#8322;</text>
+    <path d="M609 245 V267" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="563" y="322" text-anchor="middle" fill="#333333" font-size="27" font-weight="650">Disulfide cross-link</text>
+  </g>
+  <g id="backbone-key">
+    <path d="M234 350q10 -5 20 0t20 0" fill="none" stroke="#C0D5E2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="290" y="357" text-anchor="start" fill="#666666" font-size="20" font-weight="500">protein backbone</text>
+  </g>
+</svg>

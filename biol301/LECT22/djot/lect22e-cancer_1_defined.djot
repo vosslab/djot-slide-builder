@@ -46,11 +46,15 @@ Write each final count and what changed (45 s). Compare or check your arithmetic
 
 In the mutation lesson, we saw a sequence change. We still needed to see whether it changed what cells did. Today we start with cell behavior. Ask for the two final counts and which process changed.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # The Difference Was Cell Loss
 
-@body
+@left
+
+![Fictional case over one interval. Dish A adds eight cells by division and loses eight to apoptosis, for zero net change. Dish B adds eight and loses two, leaving six unmatched additions.](assets/lect22e-cancer_1_defined/c22e-cell-gains-and-losses.drawn.svg)
+
+@right
 
 - Dish A: 100 + 8 - 8 = *100 cells*.
 - Dish B: 100 + 8 - 2 = *106 cells*.

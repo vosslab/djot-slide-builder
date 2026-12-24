@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 28 607 305" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="607" height="305">
+  <title id="title">Carbonyl position in two three-carbon sugars</title>
+  <desc id="description">Open-chain glyceraldehyde has a terminal carbonyl carbon bonded to hydrogen. In dihydroxyacetone, the carbonyl carbon bonds to two carbon atoms. Each aldehyde or ketone double bond is drawn with two parallel lines.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="aldose">
+    <text x="102" y="66" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H</text>
+    <path d="M122 52 H158" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="183" y="66" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">C</text>
+    <path d="M205 47 H255 M205 57 H255" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="282" y="66" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M183 78 V111" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="170" y="151" text-anchor="start" fill="#333333" font-size="39" font-weight="600">CHOH</text>
+    <path d="M183 164 V197" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="170" y="238" text-anchor="start" fill="#333333" font-size="39" font-weight="600">CH&#8322;OH</text>
+    <text x="188" y="287" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Glyceraldehyde</text>
+    <text x="188" y="319" text-anchor="middle" fill="#B74300" font-size="22" font-weight="500">Aldose &#183; end carbonyl</text>
+  </g>
+  <g id="ketose">
+    <text x="501" y="66" text-anchor="start" fill="#333333" font-size="39" font-weight="600">CH&#8322;OH</text>
+    <path d="M514 76 V111" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="514" y="151" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">C</text>
+    <path d="M536 132 H586 M536 142 H586" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="611" y="151" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M514 163 V197" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="501" y="238" text-anchor="start" fill="#333333" font-size="39" font-weight="600">CH&#8322;OH</text>
+    <text x="553" y="287" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Dihydroxyacetone</text>
+    <text x="553" y="319" text-anchor="middle" fill="#B74300" font-size="22" font-weight="500">Ketose &#183; inner carbonyl</text>
+  </g>
+</svg>

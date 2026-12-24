@@ -64,11 +64,11 @@ superposition. The enantiomer drug models and their original evidence remain a c
 measured activity. The steroid comparison uses the existing models to inspect a hydroxyl group
 and a ketone. It does not assign a biological effect to those groups alone.
 
-All seven OpenStax Figure 2.27 crops appear under Carbon and Functional Groups for Review, with
-individual headings identified by hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate,
-and methyl. The assets share the stem `openstax-2.3-fig-2-27-` and were individually cropped
-from the publisher example figure. Each retains its adapted-crop notice, access wording, and
-CC BY-NC-SA 4.0. `_temp/recording/0203/evidence.tsv` lists the original placements. The source
+An earlier version of Carbon and Functional Groups for Review used seven individual crops of
+OpenStax Figure 2.27: hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl.
+The assets share the stem `openstax-2.3-fig-2-27-`. Each former placement credited OpenStax,
+*Biology 2e*, Figure 2.27, as an adapted crop under CC BY-NC-SA 4.0 and included "Access for
+free at openstax.org." `_temp/recording/0203/evidence.tsv` lists the original placements. The source
 section is [OpenStax Biology 2e 2.3](https://openstax.org/books/biology-2e/pages/2-3-carbon).
 OpenStax 2.3 is the assigned section. Campbell Biology, 12th ed., Concepts 4.2 and 4.3 served
 as a coverage benchmark. The redesign moves the organic chemistry jokes and examples to the
@@ -78,3 +78,17 @@ The ATP pair reuses the original diagrams. Hydrolysis gives ADP and inorganic ph
 A native speaking cue distinguishes that outcome from transfer to a target molecule and
 from the net free-energy change of the reaction. Class time and the Practice 3 cue appear
 in the Day 03 handoff.
+
+### Original functional-group reference drawings
+
+The seven current review slides use original BIOL 301 line drawings in
+`assets/lect03c-ch04-carbon/group-*.drawn.svg`. The drawings use standard chemical
+notation. The `openstax-2.3-fig-2-27-*.png` crops described in the earlier pass are
+retained as historical assets. The current drawings were composed independently.
+
+The hydroxyl, carbonyl, and carboxyl examples show an ethanol-water hydrogen bond,
+two open-chain trioses, and proton loss from acetic acid. Acetate is shown in one
+resonance form. The amino example holds the carboxylate constant as glycinate accepts
+a proton. The sulfhydryl diagram follows the two cysteine sulfurs into a disulfide.
+The phosphate diagram follows transfer from ATP to glycerol, and the methyl diagram
+compares cytosine and 5-methylcytosine attached to DNA sugar.

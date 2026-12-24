@@ -99,11 +99,11 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 === layout: one-panel
 @body
 
-![Glycolysis uses two ATP and yields four ATP and two NADH per glucose](assets/lect11c-glycolysis/openstax-figure7-7-glycolysis-summary.png)
+![After a two-ATP investment and the carbon split, one six-carbon glucose has become two three-carbon GAP molecules. The branches together make four ATP, two NADH, and two pyruvate. Net ATP gain is two.](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
 
 @citation
 
-A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: section
 
@@ -285,11 +285,15 @@ Write all five totals (3 min). Compare with a partner, or check each total solo 
 
 Ask every student to write the five totals before pairing. Listen for students who add ATP used to ATP formed. Ask them why the ATP investment is subtracted. This activity takes 8 minutes.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # Glycolysis ATP Balance: Feedback
 
-@body
+@top
+
+![One glucose contains six carbons. After a single investment of two ATP, two three-carbon GAP molecules each yield two ATP and one three-carbon pyruvate.](assets/lect11c-glycolysis/carbon-split-atp.drawn.svg)
+
+@bottom
 
 {table-style=standard}
 | For 3 glucose | ATP used | ATP formed | Net ATP | NADH formed | Pyruvate formed |
@@ -458,11 +462,11 @@ Reveal: Na loses an electron and becomes Na^+^. Cl gains it and becomes Cl^-^.
 
 @body
 
-![Carbon oxidation and reduction are traced across increasingly oxidized forms from methane to carbon dioxide](assets/lect11c-glycolysis/openstax-figure7-2-redox.png)
+![Carbon oxidation numbers rise from −4 in methane to −2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C–H bonds and carbon dioxide has two C=O bonds.](assets/lect11c-glycolysis/carbon-oxidation.drawn.svg)
 
 @citation
 
-K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 
@@ -501,11 +505,11 @@ K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4
 
 @body
 
-![Carbon oxidation and reduction are traced across increasingly oxidized forms from methane to carbon dioxide](assets/lect11c-glycolysis/openstax-figure7-2-redox.png)
+![Carbon oxidation numbers rise from −4 in methane to −2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C–H bonds and carbon dioxide has two C=O bonds.](assets/lect11c-glycolysis/carbon-oxidation.drawn.svg)
 
 @citation
 
-K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 
@@ -520,11 +524,11 @@ K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4
 
 @body
 
-![Carbon oxidation and reduction are traced across increasingly oxidized forms from methane to carbon dioxide](assets/lect11c-glycolysis/openstax-figure7-2-redox.png)
+![Carbon oxidation numbers rise from −4 in methane to −2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C–H bonds and carbon dioxide has two C=O bonds.](assets/lect11c-glycolysis/carbon-oxidation.drawn.svg)
 
 @citation
 
-K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 
@@ -542,11 +546,11 @@ K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4
 
 @body
 
-![Carbon oxidation and reduction are traced across increasingly oxidized forms from methane to carbon dioxide](assets/lect11c-glycolysis/openstax-figure7-2-redox.png)
+![Carbon oxidation numbers rise from −4 in methane to −2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C–H bonds and carbon dioxide has two C=O bonds.](assets/lect11c-glycolysis/carbon-oxidation.drawn.svg)
 
 @citation
 
-K. Ryan, A. Rao, and S. Fletcher, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 
@@ -644,11 +648,11 @@ Name the molecule passed from each stage to the next.
 === layout: one-panel
 @body
 
-![Glycolysis uses two ATP and yields four ATP and two NADH per glucose](assets/lect11c-glycolysis/openstax-figure7-7-glycolysis-summary.png)
+![After a two-ATP investment and the carbon split, one six-carbon glucose has become two three-carbon GAP molecules. The branches together make four ATP, two NADH, and two pyruvate. Net ATP gain is two.](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
 
 @citation
 
-A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 hidden: true
@@ -673,11 +677,11 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 === layout: one-panel
 @body
 
-![Per glucose, glycolysis uses two ATP, forms four ATP and two NADH, and ends with two pyruvate](assets/lect11c-glycolysis/openstax-figure7-7-glycolysis-summary.png)
+![After a two-ATP investment and the carbon split, one six-carbon glucose has become two three-carbon GAP molecules. The branches together make four ATP, two NADH, and two pyruvate. Net ATP gain is two.](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
 
 @citation
 
-A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: one-panel
 @body
@@ -959,11 +963,11 @@ During glycolysis, for each mole of glucose oxidized to pyruvate
 
 @body
 
-![Glycolysis has a two-ATP investment, a four-ATP payoff, and a net gain of two ATP](assets/lect11c-glycolysis/openstax-figure7-7-glycolysis-summary.png)
+![After a two-ATP investment and the carbon split, one six-carbon glucose has become two three-carbon GAP molecules. The branches together make four ATP, two NADH, and two pyruvate. Net ATP gain is two.](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
 
 @citation
 
-A. Rao and K. Ryan, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 === layout: section
 

@@ -27,20 +27,25 @@ In this model, two cells receive the same brief epinephrine pulse. The table sho
 | Cytosolic cAMP | 20 sec | 90 sec |
 | Glycogen breakdown rate | 30 sec | 100 sec |
 
-Where do the cells first differ? Circle a readout and write one reason. *30 sec alone, 30 sec to compare or check.*
+Which step in the pathway is the first to show different return times? Circle a readout and write one
+reason. *30 sec alone, 30 sec to compare or check.*
 
 @speaker-notes
 
 These data are made up for class. Define baseline as the level before the pulse. Ask which step in the pathway first shows a difference in the table. Read each row aloud if needed. Pause here in the recording, then reveal the next slide.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Termination Requires Reversal or Removal
 
-@body
+@left
+
+![Fictional epinephrine pulse model. Seconds from pulse end to baseline for Cells A and B are 10 and 10 for active surface receptor, 20 and 90 for cytosolic cAMP, and 30 and 100 for glycogen breakdown rate.](assets/lect16b-cell_comm_4-response/response-time-to-baseline.drawn.svg)
+
+@right
 
 - Both active receptors return to baseline at 10 sec. Cell B keeps cAMP elevated for longer.
-- The earliest difference measured is downstream of the receptor. We would test cAMP production and breakdown to learn why.
+- cAMP is the first readout in the pathway with different return times. We would test cAMP production and breakdown to learn why.
 - Phosphodiesterases break down cAMP. Phosphatases remove phosphate from targets.
 
 @citation

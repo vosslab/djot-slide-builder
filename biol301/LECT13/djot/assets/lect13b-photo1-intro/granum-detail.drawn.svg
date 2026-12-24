@@ -1,8 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1054" height="507" viewBox="92 79 1054 507" role="img">
- <title>Chloroplast thylakoid arrangement</title><desc>Original schematic shows thylakoid discs stacked in a granum, joined by stroma lamellae inside the chloroplast stroma and envelope.</desc><ellipse cx="625" cy="335" rx="505" ry="235" fill="#d8eeaf" stroke="#396e4a" stroke-width="12"/><ellipse cx="625" cy="335" rx="477" ry="205" fill="#eef7d8" stroke="#79a65e" stroke-width="5"/>
- <g fill="#53a663" stroke="#236b43" stroke-width="5"><ellipse cx="430" cy="235" rx="125" ry="38"/><ellipse cx="430" cy="285" rx="125" ry="38"/><ellipse cx="430" cy="335" rx="125" ry="38"/><ellipse cx="430" cy="385" rx="125" ry="38"/><ellipse cx="430" cy="435" rx="125" ry="38"/></g>
- <path d="M530 235 C660 205 740 215 825 250 M530 285 C665 270 740 275 825 290 M530 335 H825 M530 385 C665 402 740 395 825 380 M530 435 C660 465 740 450 825 420" fill="none" stroke="#31875a" stroke-width="17"/>
- <g fill="#53a663" stroke="#236b43" stroke-width="5"><ellipse cx="880" cy="265" rx="92" ry="33"/><ellipse cx="880" cy="310" rx="92" ry="33"/><ellipse cx="880" cy="355" rx="92" ry="33"/><ellipse cx="880" cy="400" rx="92" ry="33"/></g>
- <g font-family="Arial,sans-serif" font-size="29" font-weight="600" fill="#203b32"><text x="100" y="110">inner and outer envelope</text><text x="185" y="565">stroma</text><text x="352" y="175">granum</text><text x="345" y="510">thylakoid discs</text><text x="820" y="500">stroma lamella</text><text x="895" y="210">thylakoid lumen</text></g>
- <path d="M310 120 L240 185 M430 515 L430 455 M870 475 L750 425 M1010 220 L915 282" fill="none" stroke="#203b32" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1070" height="515" viewBox="0 13 1070 515" role="img" aria-labelledby="title desc">
+  <title id="title">A stroma lamella connects two grana</title>
+  <desc id="desc">Inside a double envelope, a flattened membrane sheet bridges two
+    stacks of thylakoids. The front of the right stack is cut away. Each disc
+    has a pale lumen enclosed by green membrane. Stroma surrounds the stacks.</desc>
+  <defs>
+    <g id="intact-disc" stroke="#285c43" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-111 0 C-111 28 111 28 111 0 V15 C111 44 -111 44 -111 15 Z" fill="#519767"/>
+      <ellipse cx="0" cy="0" rx="111" ry="21" fill="#9cca84"/>
+    </g>
+    <g id="sectioned-disc" stroke-linejoin="round">
+      <!-- The rear half of the disc remains. The open face shows the interior. -->
+      <path d="M-104 0 C-104 -28 104 -28 104 0 Q0 5 -104 0 Z"
+            fill="#9cca84" stroke="#285c43" stroke-width="3.5"/>
+      <path d="M-104 0 Q0 5 104 0 V24 Q0 29 -104 24 Z"
+            fill="#519767" stroke="#285c43" stroke-width="3.5"/>
+      <path d="M-98 5 Q0 10 98 5 V19 Q0 24 -98 19 Z" fill="#ffe7a1"/>
+    </g>
+  </defs>
+  <g id="envelope">
+    <ellipse cx="535" cy="277" rx="525" ry="240" fill="#d9ebbf" stroke="#345e43" stroke-width="6"/>
+    <ellipse cx="535" cy="277" rx="508" ry="224" fill="#f2f6df" stroke="#5b8259" stroke-width="4"/>
+  </g>
+  <g id="grana-and-bridge">
+    <path id="stroma-lamella" d="M383 236 C477 225 535 263 604 259
+      C645 257 682 241 719 242 L720 259 C676 261 644 277 604 278
+      C535 281 474 247 384 254 Z" fill="#79b67b" stroke="#285c43" stroke-width="3.5"/>
+    <g id="left-granum">
+      <use xlink:href="#intact-disc" x="307" y="315"/>
+      <use xlink:href="#intact-disc" x="307" y="287"/>
+      <use xlink:href="#intact-disc" x="307" y="259"/>
+      <use xlink:href="#intact-disc" x="307" y="231"/>
+      <use xlink:href="#intact-disc" x="307" y="203"/>
+    </g>
+    <g id="right-granum-cutaway">
+      <use xlink:href="#sectioned-disc" x="769" y="310"/>
+      <use xlink:href="#sectioned-disc" x="769" y="277"/>
+      <use xlink:href="#sectioned-disc" x="769" y="244"/>
+      <use xlink:href="#sectioned-disc" x="769" y="211"/>
+    </g>
+  </g>
+  <g id="leaders" fill="none" stroke="#233d34" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 53 L191 84 L208 89 M191 84 L215 103"/>
+    <path d="M186 182 H173 V350 H186"/>
+    <path d="M305 392 L305 350"/>
+    <path d="M531 176 L542 260"/>
+    <path d="M805 170 L797 225"/>
+  </g>
+  <g fill="#233d34">
+    <circle cx="208" cy="89" r="4"/><circle cx="215" cy="103" r="4"/>
+    <circle cx="542" cy="260" r="4"/><circle cx="797" cy="225" r="4"/>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="31" font-weight="600" fill="#203c32">
+    <text x="15" y="45">Chloroplast envelope</text>
+    <text x="42" y="274">Granum</text>
+    <text x="306" y="430" text-anchor="middle">Thylakoid disc</text>
+    <text x="523" y="162" text-anchor="middle">Stroma lamella</text>
+    <text x="786" y="159" text-anchor="middle">Thylakoid lumen</text>
+    <text x="571" y="401" text-anchor="middle">Stroma</text>
+  </g>
 </svg>

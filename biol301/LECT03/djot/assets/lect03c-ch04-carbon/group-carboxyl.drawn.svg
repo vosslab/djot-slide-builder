@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="19 21 717 235" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="717" height="235">
+  <title id="title">Acetic acid and its conjugate base, acetate</title>
+  <desc id="description">Acetic acid and acetate have the same two-carbon skeleton. The acid has an O&#8211;H bond. Removal of that proton yields acetate, shown as one resonance form with a minus sign on oxygen.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="acid">
+    <text x="62" y="156" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H&#8323;C</text>
+    <path d="M105 142 H149" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="174" y="156" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">C</text>
+    <path d="M169 117 V72 M179 117 V72" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="174" y="59" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M197 142 H239" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="265" y="156" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M286 142 H307" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="330" y="156" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">H</text>
+    <text x="178" y="215" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Acetic acid</text>
+    <text x="178" y="243" text-anchor="middle" fill="#B74300" font-size="22" font-weight="500">carboxyl group</text>
+  </g>
+  <g id="proton-loss">
+    <text x="406" y="111" text-anchor="middle" fill="#666666" font-size="22" font-weight="550">loses H&#8314;</text>
+    <path d="M368 143H443m-10 -6 10 6 -10 6" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="conjugate-base">
+    <text x="496" y="156" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H&#8323;C</text>
+    <path d="M540 142 H576" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="601" y="156" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">C</text>
+    <path d="M596 117 V72 M606 117 V72" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="601" y="59" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M625 142 H670" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="705" y="156" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O&#8315;</text>
+    <text x="607" y="215" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Acetate</text>
+    <text x="607" y="243" text-anchor="middle" fill="#B74300" font-size="22" font-weight="500">carboxylate group</text>
+  </g>
+</svg>

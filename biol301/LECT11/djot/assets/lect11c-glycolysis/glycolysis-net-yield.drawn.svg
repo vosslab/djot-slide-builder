@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1082" height="516" viewBox="18 0 1082 516" role="img" aria-labelledby="title description">
+  <title id="title">The net yield of glycolysis per glucose</title>
+  <desc id="description">Six circles represent the carbons of one glucose. Glycolysis uses two ATP before the carbon skeleton splits. The two resulting three-carbon glyceraldehyde 3-phosphate (GAP) molecules follow the same payoff reactions. Each yields one NADH, two ATP, and one three-carbon pyruvate. Four ATP formed minus two used gives two net ATP. The other net products shown are two NADH and two pyruvate.</desc>
+  <metadata>Original BIOL 301 pathway diagram. Carbon circles track atom counts through multiple reactions. Side arrows indicate ATP input and NADH and ATP output.</metadata>
+  <defs>
+    <g id="carbon">
+      <circle r="15" fill="#CEEBFD" stroke="#076DAD" stroke-width="2.5"/>
+      <text y="7" text-anchor="middle" font-family="Atkinson Hyperlegible Next"
+            font-size="20" font-weight="bold" fill="#043E62">C</text>
+    </g>
+    <g id="three-carbons">
+      <use xlink:href="#carbon" x="-34"/>
+      <use xlink:href="#carbon"/>
+      <use xlink:href="#carbon" x="34"/>
+    </g>
+    <g id="payoff-branch">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+        <path d="M0 25 V229 M-8 219 L0 229 L8 219" stroke="#043E62"/>
+        <path d="M1 66 Q2 85 26 85 H48 M39 78 L48 85 L39 92" stroke="#00775F"/>
+        <path d="M1 137 Q2 156 26 156 H48 M39 149 L48 156 L39 163" stroke="#A3470A"/>
+      </g>
+      <use xlink:href="#three-carbons"/>
+      <use xlink:href="#three-carbons" y="255"/>
+      <g font-family="Atkinson Hyperlegible Next" font-weight="bold" font-size="33">
+        <text x="64" y="11" fill="#043E62">1 GAP</text>
+        <text x="64" y="96" fill="#004D3E">1 NADH</text>
+        <text x="64" y="167" fill="#662500">2 ATP</text>
+        <text x="64" y="266" fill="#043E62">1 pyruvate</text>
+      </g>
+    </g>
+  </defs>
+  <g id="investment">
+    <text x="278" y="43" text-anchor="middle" font-family="Atkinson Hyperlegible Next"
+          font-size="38" font-weight="bold" fill="#043E62">1 glucose</text>
+    <use xlink:href="#three-carbons" x="227" y="74"/>
+    <use xlink:href="#three-carbons" x="329" y="74"/>
+    <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M278 99 V126 Q278 142 261 142 H117 Q96 142 96 163 V180
+               M88 171 L96 181 L104 171" stroke="#043E62"/>
+      <path d="M278 126 Q278 142 295 142 H437 Q458 142 458 163 V180
+               M450 171 L458 181 L466 171" stroke="#043E62"/>
+      <path d="M200 113 H267 M259 106 L268 113 L259 120" stroke="#A3470A"/>
+    </g>
+    <text x="190" y="123" text-anchor="end" font-family="Atkinson Hyperlegible Next"
+          font-size="31" font-weight="bold" fill="#662500">2 ATP used</text>
+  </g>
+  <g id="payoff">
+    <use xlink:href="#payoff-branch" x="96" y="204"/>
+    <use xlink:href="#payoff-branch" x="458" y="204"/>
+  </g>
+  <g id="net-yield" font-family="Atkinson Hyperlegible Next" fill="#232B32">
+    <rect x="713" y="10" width="378" height="496" rx="16" fill="#F4F6F7"/>
+    <text x="745" y="64" font-size="29" font-weight="bold">Glycolysis per glucose</text>
+    <g font-size="34" fill="#662500">
+      <text x="781" y="133">4 ATP formed</text>
+      <text x="747" y="187">&#8722;</text>
+      <text x="781" y="187">2 ATP used</text>
+      <path d="M745 211 H1058" fill="none" stroke="#A3470A" stroke-width="3"/>
+      <text x="781" y="266" font-weight="bold" font-size="44">2 net ATP</text>
+    </g>
+    <g font-size="42" font-weight="bold">
+      <text x="781" y="376" fill="#004D3E">2 NADH</text>
+      <text x="781" y="469" fill="#043E62">2 pyruvate</text>
+    </g>
+  </g>
+</svg>

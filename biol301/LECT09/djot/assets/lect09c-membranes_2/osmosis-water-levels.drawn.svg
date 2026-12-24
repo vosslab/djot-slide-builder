@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="798" height="322" viewBox="1 0 798 322"
+     role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">Osmosis in a divided container</title>
+  <desc id="desc">The water levels start equal. A membrane lets water through and traps solute.
+    Net water flow is toward the right, which contains nine solute particles compared with three
+    on the left. Later, the left level has fallen by the same distance the right level has risen.
+    Each side still contains its original number of particles.</desc>
+  <metadata>Original BIOL 301 course diagram. Equal chamber cross sections and constant depth.
+    The two states illustrate a change in volume and preserve solute counts.</metadata>
+  <g id="states" font-size="33" font-weight="700" text-anchor="middle" fill="#333333">
+    <text x="194" y="30">Start</text>
+    <text x="606" y="30">Later</text>
+  </g>
+  <g id="water-volumes" fill="#CEEBFD">
+    <rect id="start-water" x="14" y="112" width="360" height="150"/>
+    <rect id="later-left-water" x="426" y="150" width="180" height="112"/>
+    <rect id="later-right-water" x="606" y="74" width="180" height="188"/>
+  </g>
+  <g id="water-surfaces" fill="none" stroke="#1975A8" stroke-width="4">
+    <path d="M14 112 H374 M426 150 H606 M606 74 H786"/>
+  </g>
+  <g id="container-walls" fill="none" stroke="#043E62" stroke-width="5"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 52 V262 H374 V52 M426 52 V262 H786 V52"/>
+  </g>
+  <g id="membranes" fill="none" stroke="#043E62" stroke-width="5" stroke-dasharray="9 5">
+    <path d="M194 52 V262 M606 52 V262"/>
+    <path d="M307 284 V314"/>
+  </g>
+  <g id="particles" fill="#FFAE80" stroke="#662500" stroke-width="2.8">
+    <g id="start-left">
+      <circle cx="56" cy="192" r="9"/><circle cx="147" cy="211" r="9"/>
+      <circle cx="87" cy="239" r="9"/>
+    </g>
+    <g id="start-right">
+      <circle cx="227" cy="133" r="9"/><circle cx="282" cy="140" r="9"/>
+      <circle cx="347" cy="135" r="9"/><circle cx="258" cy="181" r="9"/>
+      <circle cx="321" cy="173" r="9"/><circle cx="219" cy="211" r="9"/>
+      <circle cx="287" cy="210" r="9"/><circle cx="349" cy="225" r="9"/>
+      <circle cx="251" cy="239" r="9"/>
+    </g>
+    <g id="later-left">
+      <circle cx="468" cy="180" r="9"/><circle cx="554" cy="206" r="9"/>
+      <circle cx="490" cy="237" r="9"/>
+    </g>
+    <g id="later-right">
+      <circle cx="653" cy="99" r="9"/><circle cx="740" cy="108" r="9"/>
+      <circle cx="690" cy="132" r="9"/><circle cx="637" cy="161" r="9"/>
+      <circle cx="754" cy="156" r="9"/><circle cx="697" cy="185" r="9"/>
+      <circle cx="646" cy="212" r="9"/><circle cx="759" cy="216" r="9"/>
+      <circle cx="704" cy="241" r="9"/>
+    </g>
+    <circle id="solute-key" cx="25" cy="300" r="9"/>
+  </g>
+  <g id="initial-water-flow" fill="#003366">
+    <text x="28" y="143" font-size="23" font-weight="700">Net water flow</text>
+    <path d="M64 154 H216 V146 L238 159 L216 172 V164 H64 Z"/>
+  </g>
+  <g id="key-labels" fill="#333333" font-size="27">
+    <text x="47" y="310">Trapped solute</text>
+    <text x="326" y="310">Membrane lets water through</text>
+  </g>
+</svg>

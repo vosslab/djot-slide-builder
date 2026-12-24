@@ -31,6 +31,10 @@
   *D. radiodurans* micrograph, and repair the 05C sugar comparison and 21C tRNA diagrams.
 - Revise 23E matched treatment contrasts to distinguish the observed differences from evidence of
   treatment causation.
+- Add 20 original BIOL 301 diagrams and revise two chloroplast drawings across 11 decks. Replace
+  21 noncommercial image placements, illustrate eight additional slides, and update three placements
+  with the revised drawings. In one comparison, students distinguish skipping an internal exon
+  from changing where the transcript ends.
 
 - Add component-level `biol301/artwork_evidence.tsv` records connecting reused figures to original
   artwork, public-domain status, and Creative Commons license evidence.

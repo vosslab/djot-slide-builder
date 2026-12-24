@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 14 686 313" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="686" height="313">
+  <title id="title">Transfer of phosphate from ATP to glycerol</title>
+  <desc id="description">The three-carbon skeleton of glycerol is conserved. ATP becomes ADP as the terminal hydroxyl oxygen of glycerol forms a bond to phosphorus. In the phosphate monoester shown, two nonbridging oxygens carry negative formal charges.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="substrate">
+    <text x="90" y="48" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;OH</text>
+    <path d="M102 59 V83" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="90" y="119" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CHOH</text>
+    <path d="M102 131 V159" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="90" y="197" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;</text>
+    <path d="M156 185 H181" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="212" y="197" text-anchor="middle" fill="#B74300" font-size="35" font-weight="600">OH</text>
+    <text x="123" y="312" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Glycerol</text>
+  </g>
+  <g id="transfer">
+    <text x="300" y="126" text-anchor="middle" fill="#460A5C" font-size="22" font-weight="600">ATP &#8594; ADP</text>
+    <path d="M260 150H339m-10 -6 10 6 -10 6" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="phosphorylated-product">
+    <text x="437" y="48" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;OH</text>
+    <path d="M449 59 V83" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="437" y="119" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CHOH</text>
+    <path d="M449 131 V159" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="437" y="197" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;</text>
+    <path d="M501 185 H528" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="551" y="197" text-anchor="middle" fill="#B74300" font-size="35" font-weight="600">O</text>
+    <path d="M571 185 H594" fill="none" stroke="#460A5C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="617" y="199" text-anchor="middle" fill="#460A5C" font-size="41" font-weight="600">P</text>
+    <path d="M612 162 V123 M622 162 V123" fill="none" stroke="#460A5C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="617" y="111" text-anchor="middle" fill="#460A5C" font-size="35" font-weight="600">O</text>
+    <path d="M642 185 H686" fill="none" stroke="#460A5C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="718" y="197" text-anchor="middle" fill="#460A5C" font-size="35" font-weight="600">O&#8315;</text>
+    <path d="M617 209 V228" fill="none" stroke="#460A5C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="625" y="263" text-anchor="middle" fill="#460A5C" font-size="35" font-weight="600">O&#8315;</text>
+    <text x="467" y="312" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Glycerol 3-phosphate</text>
+  </g>
+</svg>

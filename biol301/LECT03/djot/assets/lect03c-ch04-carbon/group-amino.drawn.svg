@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11 15 748 249" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="748" height="249">
+  <title id="title">Amino-group protonation in glycine</title>
+  <desc id="description">At left the nitrogen in glycinate has two hydrogen atoms and a lone pair. Accepting a proton gives a positively charged nitrogen with three hydrogens. The carboxylate at the other end stays negatively charged, producing zwitterionic glycine.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="glycinate">
+    <text x="33" y="130" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">H</text>
+    <path d="M56 116 H84" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="108" y="130" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">N</text>
+    <path d="M108 91 V64" fill="none" stroke="#076DAD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="108" y="53" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">H</text>
+    <circle cx="103" cy="144" r="2.9" fill="#076DAD"/>
+    <circle cx="113" cy="144" r="2.9" fill="#076DAD"/>
+    <path d="M133 116 H153" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="163" y="130" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;COO&#8315;</text>
+    <text x="166" y="218" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Glycinate</text>
+    <text x="166" y="249" text-anchor="middle" fill="#076DAD" font-size="21" font-weight="500">unprotonated amino group</text>
+  </g>
+  <g id="proton-gain">
+    <text x="383" y="85" text-anchor="middle" fill="#666666" font-size="22" font-weight="550">gains H&#8314;</text>
+    <path d="M345 116H420m-10 -6 10 6 -10 6" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="zwitterion">
+    <text x="472" y="130" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">H</text>
+    <path d="M495 116 H516" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="542" y="130" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">N</text>
+    <text x="564" y="105" text-anchor="middle" fill="#076DAD" font-size="25" font-weight="650">+</text>
+    <path d="M542 91 V64" fill="none" stroke="#076DAD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="542" y="53" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">H</text>
+    <path d="M542 138 V158" fill="none" stroke="#076DAD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="542" y="192" text-anchor="middle" fill="#076DAD" font-size="41" font-weight="600">H</text>
+    <path d="M571 116 H594" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="603" y="130" text-anchor="start" fill="#333333" font-size="35" font-weight="600">CH&#8322;COO&#8315;</text>
+    <text x="598" y="218" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Glycine zwitterion</text>
+    <text x="598" y="249" text-anchor="middle" fill="#076DAD" font-size="21" font-weight="500">protonated amino group</text>
+  </g>
+</svg>

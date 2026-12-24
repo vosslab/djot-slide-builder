@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="489" viewBox="10 1 1064 489"
+     role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+  <title id="title">Carbon oxidation numbers in five one-carbon molecules</title>
+  <desc id="desc">Add bond contributions at carbon. Each C-H bond counts as minus one,
+    each single C-O bond as plus one, and each C=O double bond as plus two. O-H bonds
+    do not touch carbon. Methane has four C-H bonds (minus four). Methanol has three
+    C-H and one C-O (minus two). Formaldehyde has two C-H and one C=O (zero).
+    Formic acid has one C-H, one C-O and one C=O (plus two). Carbon dioxide has
+    two C=O bonds (plus four). The compounds are ranked by carbon oxidation number.</desc>
+
+  <g id="bond-key">
+    <text x="20" y="32" font-size="29" font-weight="700">Count the bonds at carbon</text>
+    <g font-size="25" font-weight="600">
+      <text x="20" y="79" fill="#076DAD">C&#8211;H = &#8722;1</text>
+      <text x="247" y="79" fill="#B74300">C&#8211;O = +1</text>
+      <text x="483" y="79" fill="#B74300">C=O = +2</text>
+      <text x="716" y="79">O&#8211;H is outside the count</text>
+    </g>
+    <path d="M20 105H1060" stroke="#CCCCCC" stroke-width="2"/>
+  </g>
+
+  <g id="molecules" text-anchor="middle">
+    <!-- Coordinates are structural formulas. Each atom symbol has its own bond clearance. -->
+    <g id="methane" transform="translate(108 234)">
+      <text x="0" y="-92" font-size="26" font-weight="700">Methane</text>
+      <path d="M-37 0H-17 M17 0H37 M0 -36V-19 M0 19V36"
+            fill="none" stroke="#076DAD" stroke-width="4"/>
+      <g font-size="31" fill="#076DAD">
+        <text x="-53" y="10">H</text><text x="53" y="10">H</text>
+        <text x="0" y="-42">H</text><text x="0" y="64">H</text>
+      </g>
+      <text x="0" y="12" font-size="36" font-weight="700">C</text>
+      <text x="0" y="106" font-size="23" fill="#076DAD">4(&#8722;1)</text>
+    </g>
+    <g id="methanol" transform="translate(324 234)">
+      <text x="0" y="-92" font-size="26" font-weight="700">Methanol</text>
+      <path d="M-37 0H-17 M0 -36V-19 M0 19V36" fill="none" stroke="#076DAD" stroke-width="4"/>
+      <path d="M17 0H37" stroke="#B74300" stroke-width="4"/>
+      <path d="M64 -10L77 -25" stroke="#666666" stroke-width="3"/>
+      <g font-size="31" fill="#076DAD">
+        <text x="-53" y="10">H</text><text x="0" y="-42">H</text><text x="0" y="64">H</text>
+      </g>
+      <text x="0" y="12" font-size="36" font-weight="700">C</text>
+      <text x="53" y="10" font-size="31" fill="#B74300">O</text>
+      <text x="87" y="-29" font-size="31" fill="#666666">H</text>
+      <text x="0" y="106" font-size="23"><tspan fill="#076DAD">3(&#8722;1)</tspan> + <tspan fill="#B74300">1</tspan></text>
+    </g>
+    <g id="formaldehyde" transform="translate(540 234)">
+      <text x="0" y="-92" font-size="26" font-weight="700">Formaldehyde</text>
+      <path d="M-15 9L-35 21 M15 9L35 21" fill="none" stroke="#076DAD" stroke-width="4"/>
+      <path d="M-5 -18V-39 M5 -18V-39" fill="none" stroke="#B74300" stroke-width="4"/>
+      <text x="0" y="-44" font-size="31" fill="#B74300">O</text>
+      <text x="0" y="12" font-size="36" font-weight="700">C</text>
+      <g font-size="31" fill="#076DAD"><text x="-50" y="39">H</text><text x="50" y="39">H</text></g>
+      <text x="0" y="106" font-size="23"><tspan fill="#076DAD">2(&#8722;1)</tspan> + <tspan fill="#B74300">2</tspan></text>
+    </g>
+    <g id="formic-acid" transform="translate(756 234)">
+      <text x="0" y="-92" font-size="26" font-weight="700">Formic acid</text>
+      <path d="M-15 9L-35 21" stroke="#076DAD" stroke-width="4"/>
+      <path d="M15 9L35 21 M-5 -18V-39 M5 -18V-39" fill="none" stroke="#B74300" stroke-width="4"/>
+      <path d="M64 20L80 11" stroke="#666666" stroke-width="3"/>
+      <text x="0" y="-44" font-size="31" fill="#B74300">O</text>
+      <text x="0" y="12" font-size="36" font-weight="700">C</text>
+      <text x="-50" y="39" font-size="31" fill="#076DAD">H</text>
+      <text x="50" y="39" font-size="31" fill="#B74300">O</text>
+      <text x="96" y="12" font-size="31" fill="#666666">H</text>
+      <text x="0" y="106" font-size="23"><tspan fill="#076DAD">&#8722;1</tspan> + <tspan fill="#B74300">1</tspan> + <tspan fill="#B74300">2</tspan></text>
+    </g>
+    <g id="carbon-dioxide" transform="translate(972 234)">
+      <text x="0" y="-92" font-size="26" font-weight="700">Carbon dioxide</text>
+      <path d="M-43 -5H-17 M-43 5H-17 M17 -5H43 M17 5H43" fill="none" stroke="#B74300" stroke-width="4"/>
+      <g font-size="31" fill="#B74300"><text x="-60" y="10">O</text><text x="60" y="10">O</text></g>
+      <text x="0" y="12" font-size="36" font-weight="700">C</text>
+      <text x="0" y="106" font-size="23" fill="#B74300">2(+2)</text>
+    </g>
+  </g>
+
+  <g id="oxidation-number-scale">
+    <g font-size="41" font-weight="700" text-anchor="middle">
+      <text x="108" y="394">&#8722;4</text><text x="324" y="394">&#8722;2</text>
+      <text x="540" y="394">0</text><text x="756" y="394">+2</text><text x="972" y="394">+4</text>
+    </g>
+    <path d="M108 413H972 M108 402V413 M324 402V413 M540 402V413 M756 402V413 M972 402V413"
+          stroke="#666666" stroke-width="2.5" fill="none"/>
+    <text x="540" y="455" font-size="26" font-weight="700" text-anchor="middle">Carbon oxidation number</text>
+    <g font-size="23" font-weight="600">
+      <text x="71" y="478">More reduced</text>
+      <text x="1009" y="478" text-anchor="end">More oxidized</text>
+    </g>
+    <g stroke="#333333" stroke-width="3" fill="none" stroke-linejoin="round">
+      <path d="M57 470H24L34 462 M24 470L34 478"/>
+      <path d="M1023 470H1056L1046 462 M1056 470L1046 478"/>
+    </g>
+  </g>
+</svg>

@@ -15,6 +15,9 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   and stroma. Figure 8.6 remains the full transparent 544 x 364 image. A white compositing
   comparison to the current OpenStax PDF found identical pixels, including every label.
   [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- **13B, slide 19.** The revised course drawing `granum-detail.drawn.svg` uses an intact granum
+  beside a sectioned granum. The cut face exposes each lumen. A single stroma lamella between
+  the stacks gives students a connection to trace.
 - **13B, Who Captures Light? through Photosynthetic Bacteria.** Three separately attributed
   pictures replace Figure 8.2 at its original photoautotroph placement. For each, Wikimedia
   served an aspect-preserving 1280 px width JPEG rendition. The course copied the rendition
@@ -234,8 +237,8 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
 ### Active artwork credits
 
 - 13B OpenStax images: Figure 8.2 (source slide 4), Figure 4.8b (slide 8), and Figure 8.6 (slides 10 and repeated placements 13 and 22) are credited OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Figure 8.2 retains its source panel credits: Steve Hillebrand/USFWS; "eutrophication&hypoxia"/Flickr; NASA; University of Washington/NOAA; Mark Amend/UAF/NOAA. These extracted images are unchanged. Figure 8.6 was extracted from the local figure source and is unmodified. Other external 13B images used unchanged: Juan Carlos Fonseca Mata, Elodea chloroplast micrograph, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg), CC BY-SA 4.0 (slide 7); and3k and caper437, Anemone chloroplast TEM, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png), CC BY-SA 3.0 (slides 12-13); KarlGaff, Canadian Pond Weed Leaf Tip, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg), CC BY 4.0 (slide 27). The slide 13 composite pairs unchanged source images; the composite layout is course artwork.
-- 13B course drawings: current Djot slides 6, 9, and 11 use `leaf-cutaway.drawn.svg`,
-  `leaf-to-chloroplast.drawn.svg`, and `granum-detail.drawn.svg`; slides 25-26 and 28-29 use
+- In the earlier 13B deck, slides 6, 9, and 11 used `leaf-cutaway.drawn.svg`,
+  `leaf-to-chloroplast.drawn.svg`, and `granum-detail.drawn.svg`. Slides 25-26 and 28-29 used
   `photosynthesis-stage-1.drawn.svg` through `photosynthesis-stage-4.drawn.svg`. The inventory
   lists these as new drawings, which is the evidence for treating these placements as course
   diagrams; OpenStax section 8.1 informed facts only.

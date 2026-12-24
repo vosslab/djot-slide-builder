@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="700" height="230" viewBox="0 120 700 230" role="img" aria-labelledby="title description">
+  <title id="title">Two states of a leaf pore</title>
+  <desc id="description">Two leaf surface views. At left the paired guard cells bow outward around a dark opening. At right the two cells meet along their inner walls.</desc>
+  <metadata>Original BIOL 301 course illustration, December 2026. Schematic surface views, not to scale. Anatomical reference: Campbell Biology, 12th edition, concept 36.4.</metadata>
+  <defs>
+    <clipPath id="field">
+      <ellipse rx="157" ry="112"/>
+    </clipPath>
+    <g id="epidermis" clip-path="url(#field)">
+      <ellipse rx="158" ry="113" fill="#E6FFCC"/>
+      <!-- Shared sinuous walls separate the surrounding pavement cells. -->
+      <path d="M-164 -54 C-148 -65 -142 -39 -127 -42 S-117 -66 -103 -65
+               S-82 -36 -68 -44 Q-50 -53 -21 -51
+               M-105 -65 C-116 -80 -91 -86 -96 -99 S-110 -111 -103 -124
+               M-9 -117 C-21 -103 8 -98 -6 -84 S-18 -69 -4 -52
+               M4 -54 C32 -65 28 -48 46 -57 S51 -77 67 -72 S76 -47 92 -48
+               S104 -72 120 -66 S137 -44 161 -50
+               M68 -72 C61 -89 85 -87 84 -103 S76 -112 79 -120
+               M-161 32 C-144 19 -133 47 -119 45 S-110 20 -96 27
+               S-91 43 -74 36 Q-62 28 -30 42
+               M-119 45 C-110 61 -135 65 -126 78 S-110 85 -117 103
+               M31 24 C53 28 56 14 67 23 S71 31 79 34 S100 8 115 18
+               S113 43 130 45 S145 28 164 33
+               M114 17 C117 0 92 -1 98 -16 S117 -20 116 -38 Q115 -50 123 -65
+               M-9 58 C-28 65 -35 52 -47 60 S-45 85 -60 88 S-86 70 -95 83
+               S-89 106 -108 119
+               M-1 58 C11 67 -10 76 2 88 S25 88 29 102 L25 120
+               M29 102 C47 94 52 115 64 99 S62 82 78 78
+               S102 96 115 82 S120 61 131 45"
+            fill="none" stroke="#3B7600" stroke-opacity=".38" stroke-width="3.2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="chloroplast">
+      <ellipse rx="7.2" ry="4.8" fill="#3B7600" stroke="#264D00" stroke-width="1.5"/>
+      <path d="M-3 -1 Q0 -3 3 -1" fill="none" stroke="#BFFF80" stroke-width="1.4"
+            stroke-linecap="round"/>
+    </g>
+    <g id="open-cell">
+      <path d="M0 -78 C-17 -82 -43 -69 -59 -43 C-82 -5 -72 43 -45 66
+               C-29 80 -10 85 0 77 C3 72 -1 63 -10 52
+               C-33 26 -36 -18 -12 -50 C-3 -61 3 -72 0 -78 Z"
+            fill="#BFFF80" stroke="#264D00" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-29 -54 C-45 -46 -57 -24 -56 -1 C-57 17 -49 39 -37 48
+               C-30 54 -25 48 -29 37 C-44 7 -43 -18 -27 -43 Q-21 -54 -29 -54Z"
+            fill="#E6FFCC"/>
+      <path d="M-4 -66 C-8 -55 -19 -46 -24 -31 C-34 -6 -31 23 -20 39 Q-11 54 -5 62"
+            fill="none" stroke="#3B7600" stroke-width="5.5" stroke-linecap="round"/>
+      <use xlink:href="#chloroplast" transform="translate(-19 -65) rotate(-32)"/>
+      <use xlink:href="#chloroplast" transform="translate(-52 -38) rotate(-56)"/>
+      <use xlink:href="#chloroplast" transform="translate(-63 3) rotate(82)"/>
+      <use xlink:href="#chloroplast" transform="translate(-49 47) rotate(51)"/>
+      <use xlink:href="#chloroplast" transform="translate(-19 68) rotate(31)"/>
+    </g>
+    <g id="closed-cell">
+      <path d="M0 -78 C-13 -82 -33 -62 -41 -37 C-52 -4 -45 40 -30 62
+               C-20 77 -8 83 0 77 C5 66 2 42 1 23 C-1 0 -1 -15 1 -38
+               C2 -56 4 -72 0 -78 Z"
+            fill="#BFFF80" stroke="#264D00" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-22 -48 C-34 -31 -38 0 -32 26 C-29 39 -23 50 -18 49
+               C-11 47 -17 33 -19 22 C-23 2 -21 -19 -16 -40 Q-14 -53 -22 -48Z"
+            fill="#E6FFCC"/>
+      <use xlink:href="#chloroplast" transform="translate(-12 -64) rotate(-45)"/>
+      <use xlink:href="#chloroplast" transform="translate(-35 -32) rotate(-68)"/>
+      <use xlink:href="#chloroplast" transform="translate(-38 10) rotate(83)"/>
+      <use xlink:href="#chloroplast" transform="translate(-29 44) rotate(66)"/>
+      <use xlink:href="#chloroplast" transform="translate(-11 65) rotate(40)"/>
+    </g>
+  </defs>
+  <g id="open-stoma" transform="translate(166 235)">
+    <use xlink:href="#epidermis"/>
+    <path d="M0 -79 C-46 -50 -45 47 0 78 C46 47 45 -50 0 -79 Z" fill="#004D3E"/>
+    <use xlink:href="#open-cell"/>
+    <use xlink:href="#open-cell" transform="rotate(180)"/>
+  </g>
+  <g id="closed-stoma" transform="translate(534 235)">
+    <use xlink:href="#epidermis"/>
+    <use xlink:href="#closed-cell"/>
+    <use xlink:href="#closed-cell" transform="rotate(180)"/>
+    <path d="M0 -72 C1 -54 -1 -34 0 -17 S1 20 0 38 Q-1 59 0 72"
+          fill="none" stroke="#264D00" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

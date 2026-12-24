@@ -26,31 +26,39 @@ color-theme: genetics
 
 OpenStax, _Biology 2e_, section 8.3 for context.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # A Hot Afternoon With The Stomata Closed
 
-@body
+@left
 
 Two leaves receive the same bright light. One closes its stomata to save water.
 
 Which leaf will have less CO~2~ near Rubisco if carbon fixation continues? Write your prediction and one reason (30 seconds).
 
+@right
+
+![Two leaf surfaces. The paired guard cells on the left bow apart around a pore. On the right they meet along their inner walls.](assets/lect14e-photo7-c3_c4_plants/stomatal-prediction.drawn.svg)
+
 @speaker-notes
 
 Listen for two different gases. Closing the pores slows water vapor leaving and CO2 entering. If Rubisco keeps fixing carbon, CO2 inside the leaf can fall relative to O2. Ask how the leaf might go longer before reopening its stomata.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # A Leaf Trades CO~2~ For Water
 
-@body
+@left
 
 - Open stomata admit CO~2~. Water vapor also escapes.
 - Closed stomata slow water loss and limit CO~2~ entry.
 - When CO~2~ falls relative to O~2~, Rubisco is more likely to add O~2~ to RuBP.
 
 How could a leaf keep CO~2~ available to Rubisco?
+
+@right
+
+![An open pore between two bowed guard cells admits carbon dioxide and lets water vapor escape. When the guard cells meet, the closed pore restricts exchange.](assets/lect14e-photo7-c3_c4_plants/stomatal-exchange.drawn.svg)
 
 @speaker-notes
 

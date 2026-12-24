@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="502" viewBox="0 2 560 502"
+     role="img" aria-labelledby="title description">
+  <title id="title">Time to baseline after an epinephrine pulse</title>
+  <desc id="description">Fictional teaching model. Time is measured from the end of the pulse to return to the pre-pulse baseline. For Cell A and Cell B, respectively, active surface receptors return at 10 and 10 seconds, cytosolic cAMP at 20 and 90 seconds, and glycogen breakdown rate at 30 and 100 seconds.</desc>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <text x="12" y="31" font-size="25" font-weight="700">Time to baseline &#183; Fictional model</text>
+
+    <rect x="2" y="171" width="556" height="120" rx="12" fill="#EEEEEE"/>
+    <g stroke="#999999" stroke-width="1.5" stroke-dasharray="3 5" fill="none">
+      <path d="M40 92v68 m0 55v68 m0 58v78"/>
+      <path d="M159.25 92v68 m0 55v68 m0 58v78"/>
+      <path d="M278.5 92v68 m0 55v68 m0 58v78"/>
+      <path d="M397.75 92v68 m0 55v68 m0 58v78"/>
+      <path d="M517 92v68 m0 55v68 m0 58v78"/>
+    </g>
+
+    <g font-size="28" font-weight="700">
+      <text x="12" y="78">Active surface receptor</text>
+      <text x="12" y="201">Cytosolic cAMP</text>
+      <text x="12" y="328">Glycogen breakdown rate</text>
+    </g>
+
+    <g id="cell-a-times" fill="#003366" font-size="25" font-weight="700">
+      <circle cx="87.7" cy="110" r="8.5"/>
+      <text x="103" y="118">A 10</text>
+      <circle cx="135.4" cy="233" r="8.5"/>
+      <text x="120" y="241" text-anchor="end">A 20</text>
+      <circle cx="183.1" cy="359" r="8.5"/>
+      <text x="199" y="367">A 30</text>
+    </g>
+    <g id="cell-b-times" fill="#935D00" font-size="25" font-weight="700">
+      <path d="M87.7 131l10 10-10 10-10-10Z"/>
+      <text x="103" y="149">B 10</text>
+      <path d="M469.3 254l10 10-10 10-10-10Z"/>
+      <text x="453" y="272" text-anchor="end">B 90</text>
+      <path d="M517 380l10 10-10 10-10-10Z"/>
+      <text x="501" y="398" text-anchor="end">B 100</text>
+    </g>
+
+    <path d="M40 429v-10H517v10 M159.25 419v10 M278.5 419v10 M397.75 419v10"
+          fill="none" stroke="#333333" stroke-width="2"/>
+    <g font-size="24" text-anchor="middle">
+      <text x="40" y="455">0</text>
+      <text x="159.25" y="455">25</text>
+      <text x="278.5" y="455">50</text>
+      <text x="397.75" y="455">75</text>
+      <text x="517" y="455">100</text>
+    </g>
+    <text x="278.5" y="492" font-size="27" font-weight="700" text-anchor="middle">Seconds after the pulse ended</text>
+  </g>
+</svg>

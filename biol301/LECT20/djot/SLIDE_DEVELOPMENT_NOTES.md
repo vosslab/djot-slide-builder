@@ -129,6 +129,18 @@ gives the circle/square key. The speaker notes describe the axes and line positi
 
 ## [lect20c-rna_processing.djot](lect20c-rna_processing.djot)
 
+**Neurons Join Exon 3 to Exon 5** uses [an original CALCA diagram](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
+created with ChatGPT (OpenAI) from the junctions in the preceding activity. The diagram aligns the
+two mature messages at exon 1. The tails mark their different ends, and a leader points to the
+neuronal 3–5 junction. The source supplies the exon identities and tissue forms.
+[Zhou, Baraniak, and Lou (2007), Figure 1 and introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
+
+**Which Exon Was Skipped?** uses [an original five-exon teaching model](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
+created with ChatGPT (OpenAI). Both messages retain the same two terminal exons, so each internal
+omission has a diagnostic junction. Students can point to 2–4 in the left message and 1–3 in the
+right. Both SVGs were drawn from numbered relationships. The former OpenStax Figure 16.11 JPEG
+remains in the deck's assets with its provenance below.
+
 OpenStax *Biology 2e* section 15.4, "RNA Processing in Eukaryotes," supports 5' capping, 3' poly-A addition, intron removal, exon joining, and the RNA/protein composition of spliceosomes. The lecture does not use the reading to claim every alternatively spliced product is functional.
 
 The active end-modification diagram is the original course schematic `proc20-15-end-modifications.svg`,
@@ -157,12 +169,12 @@ CC BY 4.0 schematics on slides 4, 8-9, 11, 15, 18-19, 21, 23, 26-27, 29, 33-34, 
 the course schematic and cropped Yi et al. micrograph are separate components with separate
 credits; the crop retains the scale bar. Slide 34's PDB rendering is separate from the schematic.
 
-Slides 17 and 50 are actual OpenStax *Biology 2e* figures: Figure 15.11 by A. Rao, K. Ryan,
-S. Fletcher, and A. Tag, Texas A&M University ([section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes));
-Figure 16.11 ([section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation)).
-Both are CC BY-NC-SA 4.0; the NC term is shown in the visible credit. Figure 16.11 illustrates
+Source slide 17 uses OpenStax *Biology 2e* Figure 15.11 by A. Rao, K. Ryan,
+S. Fletcher, and A. Tag, Texas A&M University. [Section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes).
+Source slide 50 formerly used OpenStax Figure 16.11. [Section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation).
+Both are CC BY-NC-SA 4.0. Figure 15.11 retains its visible credit. The former Figure 16.11 illustrates
 exon omission while retained exons stay ordered; it does not establish that every product is
-functional. On 2026-12-23 the active 16.11 JPEG was compared byte for byte with the original
+functional. On 2026-12-23 the then-active 16.11 JPEG was compared byte for byte with the original
 image linked by the OpenStax section page (`/apps/archive/20260604.144757/resources/` followed
 by `becb64c82af9cdb46aaf0879035b9c038425e930`): both have SHA-256
 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`; no image change was made.
@@ -188,7 +200,7 @@ Pearson table on slide 59 is retyped and attributed to the cited source; its pix
 
 The capping and 3' end-processing slides distinguish early 5' capping from later, overlapping splicing and 3' end processing; cleavage, poly(A) addition, and transcription termination are separate events. This timing reflects evidence that splicing can occur co-transcriptionally and that cleavage/polyadenylation and splicing are coupled in multiple orders, rather than a universal sequence in which all capping and tailing precede splicing: [PMC2241648](https://pmc.ncbi.nlm.nih.gov/articles/PMC2241648/), [PMC7614299](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614299/).
 
-The historical human gene-count slide uses a native table of selected estimates reported by Pertea and Salzberg (2010), including 6,700,000 in 1964; the former chart gave 670,000 and spaced dates evenly despite uneven intervals. The historical estimates changed, not the genes themselves. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. The #50 alternative-splicing example replaces a diagram that said introns are always discarded with OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. Visible credit: "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplements the lecture's core OpenStax section 15.4 mapping.
+The historical human gene-count slide uses a native table of selected estimates reported by Pertea and Salzberg (2010), including 6,700,000 in 1964; the former chart gave 670,000 and spaced dates evenly despite uneven intervals. The historical estimates changed, not the genes themselves. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. Before the five-exon model, source slide 50 used OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. The former visible credit read "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplemented the lecture's core OpenStax section 15.4 mapping.
 
 
 ## April 8 course-design pass
@@ -212,8 +224,8 @@ The 20B entry describes the course-design pass before the December 23 plot repla
   introduction and Figure 1 in [Zhou, Baraniak, and Lou (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
   The earlier course schematic gives a four-exon precursor and fewer retained blocks for these
   named products. Its bytes remain archived. The cited native table replaces its active use.
-  The Neil R. Voss credit remains visible on every reused affected course schematic. Both actual
-  OpenStax figures retain their visible terms and access sentence. The Yi micrograph interpretation
+  The Neil R. Voss credit remains visible on every reused affected course schematic. At that stage
+  both OpenStax figures displayed their terms and access sentence. The Yi micrograph interpretation
   and its cropped source photo remain separately credited in Study Reference; the 1X8W
   structure-data credit also remains. No image bytes or rights classifications changed.
 

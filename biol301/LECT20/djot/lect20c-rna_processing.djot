@@ -43,10 +43,14 @@ At 11:00, bring back the question from 20B. Can a cell make a different product 
 
 @body
 
-- Thyroid C cells: 5&prime; (1-2-3-4) 3&prime;
-- Neurons: 5&prime; (1-2-3-5-6) 3&prime;
+![The six-exon CALCA pre-mRNA yields two messages. From 5′ to 3′, thyroid C cells join exons 1-2-3-4 and add a poly(A) tail. Neurons join exons 1-2-3-5-6 and add a poly(A) tail.](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
+
 - The 3-5 junction shows that neurons skipped exon 4 during splicing.
 - The thyroid message ends at exon 4. The neuronal message ends at exon 6.
+
+@citation
+
+Course diagram created with ChatGPT (OpenAI). Transcript structures from [Zhou, Baraniak, and Lou (2007), Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
 
 @speaker-notes
 
@@ -339,16 +343,16 @@ Have students mark a shared feature, a splice choice, and a 3&prime; end choice 
 
 @body
 
-![OpenStax diagram of alternative splicing: a pre-mRNA with exons 1, 2, 3, and 4 produces messages with exons 1-2-3 and 1-3-4.](assets/lect20c-rna_processing/openstax-16-11.jpg)
+![One pre-mRNA has exons 1-2-3-4-5. From 5′ to 3′, the left mRNA contains exons 1-2-4-5 and the right mRNA contains exons 1-3-4-5.](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
 
 - For each message, name the skipped exon. What stays the same? Write or type your answer before advancing (1 min).
 
 => appear
-- The left message skips exon 4; the right skips exon 2. In both messages, retained exons stay in transcript order.
+- On the left, 2 joins 4, skipping exon 3. On the right, 1 joins 3, skipping exon 2. In both messages, retained exons stay in transcript order.
 
 @citation
 
-[OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation), CC BY-NC-SA 4.0. Access for free at openstax.org.
+Course diagram created with ChatGPT (OpenAI).
 
 === layout: section
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="996" height="236" viewBox="-7 -2 996 236" role="img" aria-labelledby="title description">
+  <title id="title">Glycolysis counts the investment once and the payoff twice</title>
+  <desc id="description">Six circles represent the six carbons of one glucose. Two ATP are spent before the pathway divides. Each resulting three-carbon GAP yields two ATP as its three carbons pass to pyruvate.</desc>
+  <metadata>Original BIOL 301 course diagram. Circles count carbon atoms. Arrows summarize pathway steps.</metadata>
+  <defs>
+    <g id="carbon" fill="#CEEBFD" stroke="#076DAD" stroke-width="3">
+      <circle r="13"/>
+      <text y="6" font-family="Atkinson Hyperlegible Next" font-size="18" font-weight="bold"
+            text-anchor="middle" fill="#043E62" stroke="none">C</text>
+    </g>
+    <g id="triose">
+      <use xlink:href="#carbon" x="-30"/>
+      <use xlink:href="#carbon"/>
+      <use xlink:href="#carbon" x="30"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#043E62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="carbon-paths">
+    <path d="M191 109 H365 Q382 109 396 89 L412 66 Q423 50 443 50 H459"/>
+    <path d="M365 109 Q382 109 396 129 L412 152 Q423 168 443 168 H459"/>
+    <path d="M451 42 L460 50 L451 58 M451 160 L460 168 L451 176"/>
+    <path d="M584 50 H813 L803 42 M813 50 L803 58 M584 168 H813 L803 160 M813 168 L803 176"/>
+  </g>
+  <g id="carbon-counts">
+    <use xlink:href="#triose" x="48" y="109"/>
+    <use xlink:href="#triose" x="138" y="109"/>
+    <use xlink:href="#triose" x="524" y="50"/>
+    <use xlink:href="#triose" x="524" y="168"/>
+    <use xlink:href="#triose" x="910" y="50"/>
+    <use xlink:href="#triose" x="910" y="168"/>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next" font-size="34" font-weight="bold" text-anchor="middle">
+    <g id="carbon-names" fill="#043E62">
+      <text x="89" y="160">1 glucose</text>
+      <text x="524" y="100">GAP</text>
+      <text x="524" y="218">GAP</text>
+      <text x="910" y="100">Pyruvate</text>
+      <text x="910" y="218">Pyruvate</text>
+    </g>
+    <g id="atp-accounting" fill="#662500">
+      <text x="277" y="88">2 ATP spent</text>
+      <text x="699" y="33">2 ATP formed</text>
+      <text x="699" y="151">2 ATP formed</text>
+    </g>
+  </g>
+</svg>

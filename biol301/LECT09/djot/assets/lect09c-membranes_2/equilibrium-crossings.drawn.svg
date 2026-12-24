@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="329" viewBox="0 0 1000 329"
+     role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">Solute crossings in equal volumes, at the start and at equilibrium</title>
+  <desc id="desc">Each container is divided in half by a permeable membrane. At the start, eight solute particles are on the left and two on the right. The rightward crossing arrow is wider than the leftward arrow. Later, there are five particles on each side. Both arrows have the same width, so crossings continue at equal rates.</desc>
+  <metadata>Original BIOL 301 course diagram. The particle counts illustrate the equal-volume model in Lecture 09C.</metadata>
+  <g id="chambers" fill="#CEEBFD" fill-opacity=".48" stroke="#043E62" stroke-width="3.5">
+    <rect x="5" y="51" width="462" height="175" rx="13"/>
+    <rect x="533" y="51" width="462" height="175" rx="13"/>
+  </g>
+  <g id="permeable-membranes" stroke="#043E62" stroke-width="5" stroke-dasharray="11 7">
+    <path d="M236 51 V226 M764 51 V226"/>
+  </g>
+  <g id="concentration-labels" fill="#043E62" font-size="31" text-anchor="middle">
+    <text x="121" y="265">8 units/L</text>
+    <text x="352" y="265">2 units/L</text>
+    <text x="649" y="265">5 units/L</text>
+    <text x="880" y="265">5 units/L</text>
+  </g>
+  <g id="states" fill="#333333" font-weight="700" font-size="36" text-anchor="middle">
+    <text x="236" y="34">Start</text>
+    <text x="764" y="34">At equilibrium</text>
+  </g>
+  <g id="solute-particles" fill="#FFAE80" stroke="#662500" stroke-width="3">
+    <g id="start-left">
+      <circle cx="49" cy="90" r="11"/><circle cx="112" cy="77" r="11"/>
+      <circle cx="176" cy="84" r="11"/><circle cx="80" cy="132" r="11"/>
+      <circle cx="127" cy="150" r="11"/><circle cx="46" cy="179" r="11"/>
+      <circle cx="102" cy="202" r="11"/><circle cx="181" cy="197" r="11"/>
+    </g>
+    <g id="start-right">
+      <circle cx="369" cy="85" r="11"/><circle cx="413" cy="178" r="11"/>
+    </g>
+    <g id="equilibrium-left">
+      <circle cx="580" cy="90" r="11"/><circle cx="684" cy="79" r="11"/>
+      <circle cx="630" cy="138" r="11"/><circle cx="574" cy="190" r="11"/>
+      <circle cx="689" cy="198" r="11"/>
+    </g>
+    <g id="equilibrium-right">
+      <circle cx="842" cy="82" r="11"/><circle cx="937" cy="96" r="11"/>
+      <circle cx="899" cy="145" r="11"/><circle cx="839" cy="198" r="11"/>
+      <circle cx="958" cy="190" r="11"/>
+    </g>
+  </g>
+  <g id="opposing-crossings" fill="#003366">
+    <g id="start-crossings">
+      <path d="M160 112 H286 V103 L313 122 L286 141 V132 H160 Z"/>
+      <path d="M313 159 H176 V153 L160 161.5 L176 170 V164 H313 Z"/>
+    </g>
+    <g id="equilibrium-crossings">
+      <path d="M688 116 H820 V109 L841 122 L820 135 V128 H688 Z"/>
+      <path d="M841 155.5 H709 V148.5 L688 161.5 L709 174.5 V167.5 H841 Z"/>
+    </g>
+  </g>
+  <text x="500" y="319" font-size="30" text-anchor="middle" fill="#333333">Arrow width shows the crossing rate in each direction.</text>
+</svg>

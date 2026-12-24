@@ -178,6 +178,11 @@ after a stop signal, and later cells retain damage. Students identify the failed
 cite both observations; the example names no mutation or individual outcome. The standalone transfer is
 22E, "Track a checkpoint response," in the linked practice. No BPQ material was used.
 
+The original BIOL 301 pictogram `assets/lect22e-cancer_1_defined/c22e-cell-gains-and-losses.drawn.svg`
+appears on *The Difference Was Cell Loss*. Each icon counts one cell added or lost during the
+fictional interval in *When Should a Cell Divide?*. The paired icons balance additions against
+losses, leaving six unmatched additions in Dish B. Pairing represents arithmetic.
+
 In the study section, *Six Capabilities in the 2000 Model* precedes *The Nine Capabilities* and
 *How New Capabilities Arise*. *How an Oncogene Can Arise* and *Telomeres* connect the framework to
 course mechanisms. *Historical Transfer: Death Counts and Rates* and *Feedback: Count Up, Rate

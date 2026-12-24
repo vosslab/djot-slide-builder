@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 3 636 215" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="636" height="215">
+  <title id="title">Ethanol hydrogen-bonds with water</title>
+  <desc id="description">A solid O&#8211;H bond joins ethanol&#8217;s oxygen to hydrogen. A dotted line runs from that hydrogen to the oxygen of a bent water molecule.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="ethanol">
+    <text x="90" y="151" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H&#8323;C</text>
+    <path d="M135 137 185 137" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="232" y="151" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">CH&#8322;</text>
+    <path d="M273 125 301 90" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="315" y="82" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M342 69 380 69" fill="none" stroke="#B74300" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="407" y="82" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">H</text>
+    <text x="170" y="207" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Ethanol</text>
+  </g>
+  <g id="hydrogen-bond">
+    <path d="M432 69 H550" fill="none" stroke="#076DAD" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 13"/>
+    <path d="M490 87 V117" fill="none" stroke="#076DAD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="490" y="148" text-anchor="middle" fill="#076DAD" font-size="22" font-weight="550">hydrogen bond</text>
+  </g>
+  <g id="water">
+    <text x="581" y="82" text-anchor="middle" fill="#B74300" font-size="41" font-weight="600">O</text>
+    <path d="M605 61 636 39" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="661" y="41" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H</text>
+    <path d="M586 94 593 122" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="598" y="158" text-anchor="middle" fill="#333333" font-size="41" font-weight="600">H</text>
+    <text x="630" y="207" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Water</text>
+  </g>
+</svg>

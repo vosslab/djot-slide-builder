@@ -47,13 +47,13 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 The goal is one authoritative set of openly usable lecture slides. The current scope is 63
-academic and ten writing masters. The 73 masters contain 1,372 image placements, including 1,353
-visible and 19 hidden. The academic decks account for 1,340 placements, including 1,321 visible
+academic and ten writing masters. The 73 masters contain 1,380 image placements, including 1,361
+visible and 19 hidden. The academic decks account for 1,348 placements, including 1,329 visible
 and 19 hidden. The writing decks add 32 visible placements. These counts include repeats. The
-placements use 1,158 distinct asset digests and 1,243 evidence components, with 74 composite
+placements use 1,166 distinct asset digests and 1,251 evidence components, with 74 composite
 digests. The latest reconciliation found no missing, unmatched, stale, or unresolved placements.
 The 99-source lint snapshot, including the 26 logistics decks, reported 3,356 physical slides and
-1,502 image placements.
+1,510 image placements.
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master

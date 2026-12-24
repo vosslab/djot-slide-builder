@@ -62,6 +62,13 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   a maize leaf cross section at 400x by Berkshire Community College Bioscience Image Library,
   CC0 1.0. Students locate the bundle sheath in the image and infer the C4 carbon pathway
   with the separate schematic. [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_%2836808119403%29.jpg).
+- **14E, A Hot Afternoon With The Stomata Closed and A Leaf Trades CO₂ For Water.**
+  `stomatal-prediction.drawn.svg` and `stomatal-exchange.drawn.svg` are original BIOL 301
+  vector drawings authored with Codex in December 2026. Both give surface views of the same
+  pair of guard cells with two different apertures. The prediction shows the anatomy alone.
+  The feedback traces the gases through the open pore. Arrow lengths are qualitative.
+  Campbell *Biology*, 12th ed., concept 36.4, describes the joined tips and the way turgid
+  guard cells bow outward. All contours and annotations were drawn for these slides.
 
 ## Earlier Refresh Record
 

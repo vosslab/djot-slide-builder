@@ -198,6 +198,8 @@ pressure in the bottom row. The endpoint labels agree.
   `er-golgi-flow.drawn.svg`; 69 `endosymbiosis-sequence.drawn.svg`; 76-77
   `chloroplast-dna-thylakoids.drawn.svg`. These are course models, not OpenStax art. The figure
   credits below identify the separate OpenStax and research images.
+- The revised course drawing `chloroplast-dna-thylakoids.drawn.svg` shows a DNA loop
+  in the stroma beside two thylakoid stacks. Both features lie inside the double envelope.
 - Source slide 13 uses an original crowded-cell cross-section schematic. Its varied protein
   glyphs, ribosomes, rough ER bilayer, and separate vesicle lumen show molecular crowding and
   compartment boundaries; molecular shapes and spacing are not to scale. Students identify the

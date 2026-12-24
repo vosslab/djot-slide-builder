@@ -139,10 +139,13 @@ continues to apply where the figures are used in the new sequence.
   yeast. The slide does not reproduce the lecture's artwork or wording.
 - The lactate model retains 1 minute each for commitment, comparison and revision.
   The illustrative model and course figure in "Where Do The Bubbles Come From?"
-  mark carbon separately from NADH donation. OpenStax Figure 7.16 is unchanged
-  and appears under "Lactate During Muscle Work," with its full creator list and
-  linked CC BY-NC-SA 4.0 and free access attribution. The two old athletics
-  photo placements are inactive.
+  mark carbon separately from NADH donation. “Lactate During Muscle Work” uses
+  [an original BIOL 301 diagram](assets/lect12c-fermentation/lactate-carrier-cycle.drawn.svg)
+  drawn from the “Check the Balance” table. Its carbon counts match the 11C feedback diagram.
+  A separate pair of arrows shows where NADH delivers electrons and where regenerated
+  NAD+ returns. The drawing uses no external artwork. The previous OpenStax Figure 7.16
+  is retained in assets with its provenance below. The two old athletics photo placements
+  are inactive.
 
 ### Pre-redesign reference and provenance
 
@@ -181,7 +184,7 @@ Older slide numbers below refer to the pre-redesign source.
   photographs, and OpenStax Figure 7.16. The earlier PDF page/crop descriptions do not describe
   current artwork. Running examples remain qualified as observations rather than proof of a
   group-wide genetic advantage.
-### Active artwork credits
+### Pre-redesign artwork credits
 
 - Course-original fermentation and metabolism diagrams appear at current Djot slides 5-6, 27, 30-31, 34, 37, and 43-46. The current Djot references `metabolism-overview.svg`, `yeast-fermentation.svg`, `pyruvate-pathway-branches.svg`, `alcohol-reaction-scheme.svg`, `alcohol-fermentation-balance.svg`, `lactate-reaction-scheme.svg`, `hypothetical-bus-fermentation.svg`, `central-metabolism-map.svg`, `nutrient-entry-points.svg`, `pathway-network-overview.svg`, and `respiration-pathway-zoom.svg`; these are course artwork, with no personal byline asserted. Their diagrams replace the former course schematics and do not copy KEGG pathway artwork.
 - Current Djot slide 16: Eliud Kipchoge photograph by Desitlicheresguruweil, used unchanged, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg), CC BY-SA 4.0.

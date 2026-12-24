@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 14 657 341" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif" width="657" height="341">
+  <title id="title">Methylation at carbon 5 of cytosine in DNA</title>
+  <desc id="description">Both cytosine rings remain attached to a DNA sugar. At the upper-left ring carbon, an explicitly shown hydrogen is replaced by a methyl group. Its carbon attaches to the ring and bears three hydrogens.</desc>
+  <metadata>Original BIOL 301 course drawing. Structural formulas are schematic.</metadata>
+  <g id="cytosine">
+    <g transform="translate(170 92)">
+    <path d="M0 0 39 22 M53 50 V92 L16 114 M-16 114 -54 92 V31 L0 0" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1 11 30 28 M-45 86 V37" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="54" y="43" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">N</text>
+    <text x="0" y="136" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">N</text>
+    <path d="M0 0 V-34" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="-11" y="-45" text-anchor="start" fill="#333333" font-size="33" font-weight="600">NH&#8322;</text>
+    <path d="M53 87 94 111 M49 96 90 120" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="114" y="137" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">O</text>
+    <path d="M0 145 V173" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="0" y="201" text-anchor="middle" fill="#666666" font-size="21" font-weight="550">DNA sugar</text>
+    <path d="M-54 31 -88 11" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="-100" y="14" text-anchor="end" fill="#333333" font-size="34" font-weight="600">H</text>
+    </g>
+  </g>
+  <g id="methylcytosine">
+    <g transform="translate(560 92)">
+    <path d="M0 0 39 22 M53 50 V92 L16 114 M-16 114 -54 92 V31 L0 0" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1 11 30 28 M-45 86 V37" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="54" y="43" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">N</text>
+    <text x="0" y="136" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">N</text>
+    <path d="M0 0 V-34" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="-11" y="-45" text-anchor="start" fill="#333333" font-size="33" font-weight="600">NH&#8322;</text>
+    <path d="M53 87 94 111 M49 96 90 120" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="114" y="137" text-anchor="middle" fill="#333333" font-size="33" font-weight="600">O</text>
+    <path d="M0 145 V173" fill="none" stroke="#333333" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="0" y="201" text-anchor="middle" fill="#666666" font-size="21" font-weight="550">DNA sugar</text>
+    <path d="M-54 31 -88 11" fill="none" stroke="#00775F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="-100" y="14" text-anchor="end" fill="#00775F" font-size="34" font-weight="600">H&#8323;C</text>
+    </g>
+  </g>
+  <g id="methylation">
+    <text x="346" y="148" text-anchor="middle" fill="#666666" font-size="22" font-weight="550">methylation</text>
+    <path d="M308 171H385m-10 -6 10 6 -10 6" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="base-names">
+    <text x="164" y="340" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">Cytosine</text>
+    <text x="571" y="340" text-anchor="middle" fill="#333333" font-size="28" font-weight="650">5-Methylcytosine</text>
+  </g>
+</svg>

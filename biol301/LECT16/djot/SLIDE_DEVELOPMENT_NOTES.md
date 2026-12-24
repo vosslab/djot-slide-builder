@@ -18,6 +18,11 @@ Signal in 60 Seconds" asks students to place three stage labels and identify fou
 response features. Allow 45 seconds alone and 15 seconds for a partner check or revision before
 the labeled answer.
 
+The original BIOL 301 dot plot `assets/lect16b-cell_comm_4-response/response-time-to-baseline.drawn.svg`
+appears on *Termination Requires Reversal or Removal*. It plots the six fictional times from the
+preceding *Which Cell Responds Longer?* table, using one linear axis that starts when the pulse
+ends. The marks show when each readout returns to baseline.
+
 
 ## [lect16b-cell_comm_5-cell_death.djot](lect16b-cell_comm_5-cell_death.djot)
 
@@ -115,11 +120,22 @@ note cue to identify them.
   The electron transfer claim now requires a gradient prediction, and the messenger claim asks
   what happens when the measured response needs an inactive kinase. The reference section
   retains selected energy, pathway and update examples with exact figure credits from the
-  current OpenStax captions. Active figures 6.21, 7.2, 7.7, 7.14, 8.6, 8.7, 8.14, 8.16, 8.17 and
+  current OpenStax captions. Active figures 6.21, 7.14, 8.6, 8.7, 8.14, 8.16, 8.17 and
   8.19 carry linked CC BY-NC-SA 4.0 and access text. Figure 8.14's alt text now describes the
   pigment structures and absorption curves. The former 7.7-7.9 composite and uncited NAD redox
   screenshot are retired from this review. The diagnostic claims and timing data use editable
   Djot tables. The PLOS panel A appears in 16B5 only. Assets from the earlier review are
   retained locally. The assembled figure placements, including image captions and answer
   visibility, remain for joint ODP/PDF review.
+- **16C, Carbon Oxidation and Glycolysis.** Source slides 19 and 20 use original BIOL 301
+  drawings shared with [Lecture 11C](../../LECT11/djot/SLIDE_DEVELOPMENT_NOTES.md).
+  [Carbon oxidation](assets/lect16c-chapter_8-11-review/carbon-oxidation.drawn.svg) shows the
+  five molecular structures and their carbon oxidation numbers. The slide asks students to
+  compare the endpoints using a bond they can see. [Glycolysis net yield](assets/lect16c-chapter_8-11-review/glycolysis-net-yield.drawn.svg)
+  shows the split and the per-glucose accounting for ATP, NADH, and pyruvate. Historical raster
+  credits are Ryan, Rao, and Fletcher, Texas A&M, for `re16-slide036-refresh.png`
+  ([OpenStax Figure 7.2](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems))
+  and Rao and Ryan, Texas A&M, for `re16-slide043-refresh.png`
+  ([OpenStax Figure 7.7](https://openstax.org/books/biology-2e/pages/7-2-glycolysis)). Both
+  raster figures carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 

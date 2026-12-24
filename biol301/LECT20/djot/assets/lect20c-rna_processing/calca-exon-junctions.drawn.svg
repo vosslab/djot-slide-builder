@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-labelledby="title description">
+  <title id="title">Two major CALCA messages</title>
+  <desc id="description">Numbered boxes show exons in the six-exon CALCA pre-mRNA model. Both mature RNAs begin with exons 1, 2 and 3. In thyroid C cells, exon 4 follows exon 3 and is followed by the poly(A) tail. In neurons, exon 5 follows exon 3, and exon 6 is followed by the tail. All rows run from 5&#8242; at left to 3&#8242; at right.</desc>
+  <metadata>Original BIOL 301 course schematic created with ChatGPT (OpenAI). Exon identities and tissue forms follow Zhou, Baraniak and Lou (2007), Figure 1 and introduction, https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/. Exon and intron widths are schematic.</metadata>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <g id="precursor">
+      <text x="4" y="32" font-size="32" font-weight="700" font-style="italic">CALCA</text>
+      <text x="4" y="66" font-size="28">pre-mRNA</text>
+      <path d="M315 43 H945" fill="none" stroke="#666666" stroke-width="5"/>
+      <g stroke="#333333" stroke-width="2.5">
+        <g fill="#CCE6FF">
+          <rect x="315" y="14" width="80" height="58"/>
+          <rect x="425" y="14" width="80" height="58"/>
+          <rect x="535" y="14" width="80" height="58"/>
+        </g>
+        <rect x="645" y="14" width="80" height="58" fill="#FFD080"/>
+        <g fill="#BFE3DC">
+          <rect x="755" y="14" width="80" height="58"/>
+          <rect x="865" y="14" width="80" height="58"/>
+        </g>
+      </g>
+      <g text-anchor="middle" font-size="38" font-weight="700">
+        <text x="355" y="56">1</text><text x="465" y="56">2</text><text x="575" y="56">3</text>
+        <text x="685" y="56">4</text><text x="795" y="56">5</text><text x="905" y="56">6</text>
+      </g>
+      <g font-size="31"><text x="269" y="53">5&#8242;</text><text x="964" y="53">3&#8242;</text></g>
+    </g>
+    <g id="thyroid-message">
+      <text x="4" y="133" font-size="32" font-weight="700">Thyroid C cells</text>
+      <text x="4" y="167" font-size="28">calcitonin mRNA</text>
+      <g stroke="#333333" stroke-width="2.5">
+        <rect x="315" y="115" width="240" height="58" fill="#CCE6FF"/>
+        <path d="M395 115 V173 M475 115 V173" fill="none"/>
+        <rect x="555" y="115" width="80" height="58" fill="#FFD080"/>
+      </g>
+      <g text-anchor="middle" font-size="38" font-weight="700">
+        <text x="355" y="157">1</text><text x="435" y="157">2</text>
+        <text x="515" y="157">3</text><text x="595" y="157">4</text>
+      </g>
+      <text x="269" y="154" font-size="31">5&#8242;</text>
+      <path d="M636 144 H656" stroke="#333333" stroke-width="3"/>
+      <text x="663" y="154" font-size="29">poly(A)</text>
+      <text x="769" y="154" font-size="31">3&#8242;</text>
+    </g>
+    <g id="neuronal-message">
+      <text x="4" y="234" font-size="32" font-weight="700">Neurons</text>
+      <text x="4" y="268" font-size="28">CGRP mRNA</text>
+      <g stroke="#333333" stroke-width="2.5">
+        <rect x="315" y="216" width="240" height="58" fill="#CCE6FF"/>
+        <path d="M395 216 V274 M475 216 V274" fill="none"/>
+        <rect x="555" y="216" width="160" height="58" fill="#BFE3DC"/>
+        <path d="M635 216 V274" fill="none"/>
+      </g>
+      <g text-anchor="middle" font-size="38" font-weight="700">
+        <text x="355" y="258">1</text><text x="435" y="258">2</text><text x="515" y="258">3</text>
+        <text x="595" y="258">5</text><text x="675" y="258">6</text>
+      </g>
+      <text x="269" y="255" font-size="31">5&#8242;</text>
+      <path d="M716 245 H736" stroke="#333333" stroke-width="3"/>
+      <text x="743" y="255" font-size="29">poly(A)</text>
+      <text x="849" y="255" font-size="31">3&#8242;</text>
+      <path d="M555 275 V298 H572" fill="none" stroke="#004D3E" stroke-width="3.5"/>
+      <text x="581" y="307" fill="#004D3E" font-size="27" font-weight="700">3&#8211;5 junction</text>
+    </g>
+  </g>
+</svg>
