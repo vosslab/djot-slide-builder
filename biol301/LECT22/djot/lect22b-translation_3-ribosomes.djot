@@ -40,13 +40,16 @@ OpenStax, _Biology 2e_, section 15.5.
 
 In 06D, a digestive enzyme entered the ER. It then traveled through the Golgi for secretion.
 
-Two models: A. Translation begins on a free ribosome. B. Translation begins on a permanently ER-bound ribosome.
+Compare two models.
 
-Write or type a choice and reason (1 min). Compare or check alone (1 min); revise (1 min).
+- A. Translation begins on a free ribosome.
+- B. Translation begins on a permanently ER-bound ribosome.
+
+Write or type your choice and reason (1 min). Compare or check alone (1 min). Revise (1 min).
 
 @speaker-notes
 
-Both models place the finished cargo on the ER-to-Golgi route. Ask what observation could distinguish where translation starts. Do not reveal the route until students commit.
+Both models send the finished enzyme through the ER and Golgi. Ask what students could measure to find out where translation starts. Wait for students to choose before showing the answer.
 
 === layout: one-panel
 
@@ -55,8 +58,8 @@ Both models place the finished cargo on the ER-to-Golgi route. Ask what observat
 @body
 
 - Translation begins on a free ribosome in the cytosol.
-- An emerging ER signal sequence directs the ribosome and nascent chain to the ER membrane.
-- Translation continues as the chain enters the ER; ribosomes are not permanently assigned to one destination.
+- The ER signal sequence emerges from the ribosome. It directs the ribosome and growing chain to the ER membrane.
+- The chain enters the ER as translation continues. Ribosomes can work in the cytosol or at the ER.
 
 @citation
 
@@ -64,7 +67,7 @@ OpenStax, _Biology 2e_, sections 4.3 and 15.5.
 
 @speaker-notes
 
-This is a eukaryotic secretory-cargo example. A signal recognition particle binds the emerging signal. It helps target the translating complex to the ER. Following the same nascent chain's location over time could distinguish the two models. The models alone are not a measurement. Connect to 06D's ER, vesicle, Golgi and secretion route.
+This example follows a protein a eukaryotic cell secretes. A signal recognition particle (SRP) binds the emerging signal and guides the complex to the ER. Tracking the same growing chain over time could distinguish the models. Each model makes a prediction about where we'd find the chain at first. Connect back to 06D. The protein goes from the ER via a vesicle to the Golgi, then out of the cell.
 
 === layout: one-panel
 
@@ -72,11 +75,12 @@ This is a eukaryotic secretory-cargo example. A signal recognition particle bind
 
 @body
 
-Walter and Blobel compared translating complexes in a cell-free system:
+Walter and Blobel compared translating complexes in a cell-free system.
 
 - Complexes making secretory prolactin bound ER-derived membrane vesicles.
-- Complexes making cytoplasmic globin did not bind in this comparison.
-- Removing SRP abolished binding; adding SRP restored it.
+- Complexes making cytoplasmic globin did not bind under these conditions.
+- A salt wash removed proteins from the vesicles and stopped selective binding.
+- Adding back SRP restored selective binding.
 
 What does this result support? What does it not show about a ribosome's permanent identity?
 
@@ -88,7 +92,7 @@ Write or type (30 sec), then compare or check alone (30 sec).
 
 @speaker-notes
 
-Give 30 seconds to write or type and 30 seconds to compare or check alone. Feedback: binding depends on the nascent cargo and SRP in this system. This comparison alone does not follow a single ribosome over time or prove a permanently dedicated ribosome type. Return to the route above.
+Give students 30 seconds to write or type. Give another 30 seconds to compare with a partner or check alone. In this system, binding depended on the protein being made and on SRP. The experiment compared groups of ribosomes. It did not track individual ribosomes or establish whether any stay at the ER permanently. Return to the secreted enzyme's route.
 
 === layout: one-panel
 
@@ -97,7 +101,7 @@ Give 30 seconds to write or type and 30 seconds to compare or check alone. Feedb
 @body
 
 - In this comparison, SRP was needed for selective membrane binding.
-- The result does not follow one ribosome over time or establish permanent ribosome types.
+- The study compared groups of ribosomes. It did not show where a single ribosome works over time.
 
 
 === layout: one-panel
@@ -116,9 +120,9 @@ Give 30 seconds to write or type and 30 seconds to compare or check alone. Feedb
 
 @body
 
-- The ribosome's small and large subunits were solved individually using X-ray crystallography.
-- X-ray crystallography combines *protein crystallography* and *X-ray diffraction*.
-- An ordered crystal lets many aligned copies contribute to a measurable diffraction pattern.
+- Researchers used X-ray crystallography to solve the two subunit structures separately.
+- In *protein crystallography*, researchers use *X-ray diffraction* to study protein structure.
+- Copies lined up in a crystal produce a diffraction pattern we can measure.
 
 
 === layout: one-panel
@@ -133,7 +137,7 @@ The unit cell repeats in three dimensions.
 
 @speaker-notes
 
-Perspective is schematic; spacing and crystal contents are illustrative, not measured.
+The drawing shows how a unit cell repeats. Its spacing and contents are illustrative.
 
 
 === layout: one-panel
@@ -142,7 +146,7 @@ Perspective is schematic; spacing and crystal contents are illustrative, not mea
 
 @body
 
-![Electron-density contours at 1 sigma around highlighted protein residues; structure solved to 2.7 angstrom resolution](assets/lect22b-diff22/diff22-electron-density.png)
+![Electron-density contours at 1 sigma surround highlighted protein residues. The structure was solved at 2.7 angstrom resolution.](assets/lect22b-diff22/diff22-electron-density.png)
 
 @citation
 
@@ -150,13 +154,13 @@ Bassophile, "Example of electron density map" (CC BY 2.5).
 
 @speaker-notes
 
-Historically, researchers used an inverse Fourier transform of diffraction data to produce an electron-density map. The map estimates density from diffraction data and phase information. It does not directly give every atom's position. Resolution limits how much detail the map can show.
+Researchers used an inverse Fourier transform to calculate the electron-density map. The calculation uses diffraction data and phase information. The map estimates how electrons are distributed. Resolution limits how well researchers can place individual atoms.
 
 === layout: big-image
 
 @image
 
-![Original conceptual density estimate in A and the same contour with a fitted illustrative atomic model in B](assets/lect22b-diff22/diff22-map-fit.svg)
+![Panel A shows a schematic density estimate. Panel B adds a fitted atomic model to the same mesh.](assets/lect22b-diff22/diff22-map-fit.svg)
 
 @caption
 
@@ -168,7 +172,7 @@ Original BIOL 301 teaching illustration.
 
 @speaker-notes
 
-Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh and overlays an atomic model fitted to it. A fit helps interpret the density but does not uniquely prove every detail of the model.
+Panel A shows an electron-density estimate as a mesh. Panel B adds an atomic model fitted to the same mesh. A good fit helps us interpret the map. More than one model can fit some parts of the density.
 
 === layout: two-panels
 
@@ -180,13 +184,13 @@ Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh an
 
 @right
 
-- X-ray diffraction produced density maps, not a ready-made atomic structure.
-- Kendrew's group used a large physical model to interpret the evidence.
-- The first protein structure, myoglobin, was reported in 1960.
+- Kendrew's group used X-ray diffraction data to calculate electron-density maps.
+- The team used a large physical model to interpret the maps.
+- Myoglobin was the first protein resolved in atomic detail. The team reported that structure in 1960.
 
 @citation
 
-[MRC Laboratory of Molecular Biology photo](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5; photographer and date unlisted. Kendrew et al. (1960).
+[MRC Laboratory of Molecular Biology photo](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5. Photographer and date unlisted. [Kendrew et al. (1960)](https://doi.org/10.1038/185422a0).
 
 === layout: two-panels
 
@@ -207,7 +211,7 @@ Panel A shows an electron-density estimate as a mesh. Panel B keeps that mesh an
 
 @speaker-notes
 
-These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0022-2836%2860%2980003-4) studied bacteria. The figure is period evidence of what negative-stain microscopy showed for rat liver ribosomes. Find the furrow and the scale bar. Which features can you infer from these images? Return to the question when we compare the density maps.
+[Huxley and Zubay (1960)](https://doi.org/10.1016/S0022-2836%2860%2980003-4) studied bacteria. This later figure shows what negative-stain microscopy revealed about rat liver ribosomes. Find the furrow and the scale bar. Which features can you infer from these images? Ask again when we compare the density maps.
 
 
 === layout: two-panels
@@ -216,7 +220,7 @@ These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0
 
 @left
 
-![Smoothed coordinate-based rendering of the small blue and large gold E. coli subunits separated for display](assets/lect22b-historical-structures/22b-7k00-coarse-separated.webp)
+![The small blue and large gold E. coli subunits are shown apart in a smoothed rendering from modern coordinates.](assets/lect22b-historical-structures/22b-7k00-coarse-separated.webp)
 
 @right
 
@@ -230,7 +234,7 @@ These are separate studies. [Huxley and Zubay (1960)](https://doi.org/10.1016/S0
 
 @speaker-notes
 
-Ask students which features they could match from a side view and a front view. The illustration uses a modern atomic model of the same organism, with detail removed to make the overall shapes easier to compare. It does not reproduce the exact contours of Lake's plaster models.
+Ask students which features they could match in front and side views. This picture uses a modern atomic model of the same organism. Smoothing makes the overall shapes easier to compare. Lake's plaster models had their own contours.
 
 
 === layout: two-panels
@@ -239,7 +243,7 @@ Ask students which features they could match from a side view and a front view. 
 
 @left
 
-![Smoothed coordinate-based rendering of the assembled E. coli ribosome with the small blue subunit above the large gold subunit](assets/lect22b-historical-structures/22b-7k00-coarse-assembled.webp)
+![Smoothed rendering of the assembled E. coli ribosome. The small blue subunit sits above the large gold subunit.](assets/lect22b-historical-structures/22b-7k00-coarse-assembled.webp)
 
 @right
 
@@ -271,7 +275,9 @@ Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.o
 
 @speaker-notes
 
-The first published crystals used bacterial large subunits. The plot uses later public data from archaeal large subunits, which are also 50S. The crystal is a schematic, not a historical photograph. The plotted reciprocal-space plane uses the later 1FFK observed amplitudes. Symmetry-related positions were duplicated to complete the display; these are not separate independent measurements. This is a constructed plot, not a detector image. Brighter and larger dots encode stronger measured amplitudes. Ask how these reflections can be connected to an electron-density map.
+The first published crystals contained bacterial large subunits. The crystal drawing is a schematic. The plot uses later public 1FFK data from archaeal large subunits, which are also 50S.
+
+The plot shows observed amplitudes in one reciprocal-space plane. Brighter, larger dots indicate stronger amplitudes. Some dots repeat measurements at related positions to show the symmetry. This is a plot of the data, separate from the original detector images. How can researchers use these reflections to make an electron-density map?
 
 
 === layout: two-panels
@@ -280,7 +286,7 @@ The first published crystals used bacterial large subunits. The plot uses later 
 
 @left
 
-![Surface of the H. marismortui 50S electron density map from later 1FFK X-ray data filtered to 9 A](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
+![Electron-density surface of the H. marismortui 50S subunit. Later 1FFK X-ray data are filtered to 9 A for this view.](assets/lect22b-historical-structures/22b-1ffk-density-9a.webp)
 
 @right
 
@@ -293,7 +299,7 @@ The first published crystals used bacterial large subunits. The plot uses later 
 
 @speaker-notes
 
-The 1998 researchers used an EM reconstruction to help find the position of the particle and get the first phases. The slide render uses later X-ray validation coefficients to show what filtering to 9 A does to the detail. Ask students to pick a landmark they can track on the next slide.
+In 1998 the team used an electron microscopy reconstruction. It helped them locate the particle and estimate the first phases. This view uses later X-ray validation coefficients filtered to 9 A. Pick a landmark students can find again on the next slide.
 
 
 === layout: two-panels
@@ -302,7 +308,7 @@ The 1998 researchers used an EM reconstruction to help find the position of the 
 
 @left
 
-![The same H. marismortui 50S X-ray electron-density map rendered at a 5 A cutoff with matching view and scale](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
+![The H. marismortui 50S electron-density map at a 5 A cutoff. The view and scale match the preceding 9 A image.](assets/lect22b-historical-structures/22b-1ffk-density-5a.webp)
 
 @right
 
@@ -315,7 +321,9 @@ The 1998 researchers used an EM reconstruction to help find the position of the 
 
 @speaker-notes
 
-Compare the same region at 9 and 5 A. The smaller number corresponds to finer detail. The 1999 team fitted previously solved protein and RNA structures. The next slide shows the later 2.4 A coordinate model of this archaeal subunit, from which the validation coefficients used in this teaching comparison were derived with the experimental data.
+Compare the same region at 9 and 5 A. The smaller number means finer detail. In 1999 the team fitted previously solved protein and RNA structures to their map.
+
+The next slide shows the later 2.4 A coordinate model of the archaeal subunit. This teaching comparison uses 1FFK validation coefficients derived from both the coordinate model and the experimental X-ray data.
 
 
 === layout: two-panels
@@ -383,7 +391,7 @@ Nobel Prize, 2009.
 @right
 
 - Binds mRNA and helps match its codons to tRNAs.
-- In bacteria the small subunit is 30S; in eukaryotes it is 40S.
+- The small subunit is 30S in bacteria and 40S in the eukaryotic cytosol.
 
 @citation
 
@@ -397,7 +405,7 @@ Nobel Prize, 2009.
 
 - Catalyzes peptide bonds between amino acids.
 - Ribosomal RNA forms the catalytic center for peptide-bond formation.
-- Bacterial large subunit: 50S; eukaryotic large subunit: 60S.
+- The large subunit is 50S in bacteria and 60S in the eukaryotic cytosol.
 
 @right
 
@@ -419,7 +427,7 @@ Course render using Goodsell Oxillustrate; [PDB 1FFK](https://www.rcsb.org/struc
 
 ![Schematic large-subunit outlines above small-subunit outlines for Bacteria, Archaea, and Eukaryota](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-domain-subunits.drawn.svg)
 
-Schematic outlines, not to scale. The upper row shows large subunits; the lower row shows small subunits.
+Large subunits above, small subunits below. Outlines are schematic and sizes are not to scale.
 
 @citation
 
@@ -451,7 +459,7 @@ Course renders: [1FJG](https://www.rcsb.org/structure/1FJG) and [1FFK](https://w
 
 @speaker-notes
 
-Leave this slide visible throughout the five minutes. The images are from different organisms and are not a matched-scale pair. For the solo check, use the earlier labels and roles in the slides or notes; revisit the response on the reasoning check. Do not disclose the correction until then.
+Leave this slide up for all five minutes. The images use different scales and show subunits from different organisms. For a solo check, have students look back at the earlier labels and roles. Wait for the reasoning check to show the correction.
 
 === layout: one-panel
 
@@ -459,10 +467,10 @@ Leave this slide visible throughout the five minutes. The images are from differ
 
 @body
 
-- The bacterial 30S small subunit binds mRNA. The archaeal 50S large subunit's rRNA catalyzes peptide-bond formation.
-- These views are from different organisms, not a matched ribosome. They are not to scale, so their displayed sizes cannot be compared.
-- The models show structure; shape alone does not establish function. The roles come from other evidence.
-- S values describe sedimentation, not size arithmetic: 30S + 50S is not 80S.
+- The bacterial 30S small subunit binds mRNA. In the archaeal 50S large subunit, rRNA catalyzes peptide-bond formation.
+- The images show subunits from different organisms. You'd need a common scale to compare their sizes.
+- The models show shape. Other evidence tells us what the subunits do.
+- S values describe sedimentation. A bacterial ribosome with 30S and 50S subunits is 70S.
 - OpenStax Biology 2e section 15.5 describes these roles and examples.
 
 @citation
@@ -471,7 +479,7 @@ OpenStax Biology 2e, section 15.5 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
-Have students compare the feedback with their first marks. Reinforce the structure-function match without sequencing initiation, elongation, or termination; those stages are covered in the next deck.
+Have students compare the feedback with their first answers. Match each subunit to its role. Save initiation, elongation, and termination for 22C.
 
 === layout: two-panels
 
@@ -491,7 +499,7 @@ Have students compare the feedback with their first marks. Reinforce the structu
 
 @speaker-notes
 
-Counts are examples, not universal values. S values are sedimentation coefficients and do not add arithmetically.
+Protein counts vary by organism. S values are sedimentation coefficients. These coefficients do not add.
 
 @citation
 
@@ -516,7 +524,7 @@ OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 @body
 
 - Ribosomes have small and large subunits made of rRNA and proteins.
-- The small subunit binds mRNA; the large subunit catalyzes peptide bonds.
+- The small subunit binds mRNA. The large subunit catalyzes peptide-bond formation.
 - Crystallography revealed ribosome structure, which differs among organisms.
 - Bacteria can transcribe and translate together. In eukaryotes, the nuclear envelope separates the processes.
 - Review OpenStax Biology 2e, section 15.5.
@@ -535,7 +543,7 @@ OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 
 # Study Reference: Stop Live Here
 
-## End 22B after Key Takeaways. The following slides are optional reference; continue live with Lecture 22C.
+## End 22B after Key Takeaways. The rest of 22B is optional reference. Continue live with Lecture 22C.
 
 === layout: two-panels
 
@@ -621,11 +629,11 @@ Sugar cubes: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:W%C3%BCrfe
 
 @left
 
-- Examples of prokaryotes adapted to extreme conditions
-  - Halophiles tolerate high salt; thermophiles tolerate high temperatures
+- Prokaryotes adapted to extreme conditions
+  - Halophiles tolerate high salt. Thermophiles tolerate high temperatures.
   - _Deinococcus radiodurans_ tolerates high ionizing radiation
-- The ribosome structure was solved from extremophiles
-- Adaptations from extreme environments can make some enzymes more stable
+- Researchers solved early ribosome structures with extremophile subunits.
+- These adaptations can stabilize some enzymes.
 
 @right
 
@@ -683,7 +691,7 @@ Sources and license terms: notes.md, slide 36.
 
 @speaker-notes
 
-The photo provides habitat context; species identification requires separate evidence.
+The photo shows the habitat. We'd need other evidence to identify microbes at this spring.
 
 === layout: one-panel
 
@@ -705,7 +713,7 @@ Jim Peaco / NPS (public domain).
 
 _Thermus thermophilus_ has been found at a deep-sea vent in the Guaymas Basin.
 
-This photo shows a vent on the East Pacific Rise; identifying microbes at this site requires separate evidence.
+This photo shows a different vent, on the East Pacific Rise. We'd need a separate study to identify microbes there.
 
 @right
 
@@ -717,7 +725,7 @@ W. R. Normark and Dudley Foster / USGS (public domain).
 
 @speaker-notes
 
-[Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123) identified a strain of _Thermus thermophilus_ from a Guaymas Basin vent sample. [Black smoker at 21 degrees north, East Pacific Rise](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), W. R. Normark and Dudley Foster, USGS, 1981, U.S. public domain. The classroom image is a 1280 px rendition. The Commons history records an enhanced version; the exact downloaded version is unconfirmed.
+[Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123) identified a strain of _Thermus thermophilus_ from a Guaymas Basin vent sample. [Black smoker at 21 degrees north, East Pacific Rise](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), W. R. Normark and Dudley Foster, USGS, 1981, U.S. public domain. The classroom image is a 1280 px rendition. The Commons history lists an enhanced version. The exact version downloaded is unconfirmed.
 
 === layout: image-comparison
 
@@ -733,7 +741,7 @@ W. R. Normark and Dudley Foster / USGS (public domain).
 
 @bottom-left
 
-Chernobyl, 2009: site context, not the source of the micrograph.
+Satellite image of Chernobyl, 2009. The micrograph comes from a separate study.
 
 @bottom-right
 
@@ -745,7 +753,7 @@ _D. radiodurans_ tolerates high ionizing radiation and repairs severe DNA damage
 
 @speaker-notes
 
-Identifying microbes at the Chernobyl site would require separate evidence. Radiation resistance follows [OpenStax, _Biology 2e_ §22.1](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity) (CC BY-NC-SA 4.0). Floc'h et al. show live cells with membranes stained with Nile Red; asterisks mark paired cells at different stages of division. Phase numbers overlaid in the published figure are omitted from the extracted image.
+We'd need separate evidence to identify microbes at Chernobyl. For radiation resistance, see [OpenStax, _Biology 2e_ §22.1](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity) (CC BY-NC-SA 4.0). Floc'h et al. stained the membranes of live cells with Nile Red. Asterisks mark pairs of cells at different stages of division. The original figure labels the phases with numbers.
 
 === layout: section
 
@@ -765,12 +773,12 @@ No image on this section divider.
 
 @right
 
-- Wavelength of X-rays used in crystallography: 1&#197; - 3&#197;
-- most commonly 1.54 &#197; (Cu)
+- Crystallography often uses X-ray wavelengths near 1&#197; - 3&#197;.
+- A copper X-ray source gives a common wavelength of 1.54 &#197;.
 
 @citation
 
-Original BIOL 301 illustration; values from lecture source.
+Original BIOL 301 illustration. Values from lecture source. [IUCr on X-ray wavelengths](https://onlinelibrary.wiley.com/iucr/itc/Fa/ch6o1v0001/sec6o1o3o2/).
 
 === layout: one-panel
 
@@ -808,15 +816,19 @@ Original BIOL 301 teaching illustration.
 
 - *Need a brighter light bulb?*
 
-- You can select any wavelength that you want
+- Users can choose from a range of X-ray wavelengths.
 
-- Argonne National Lab in Chicago is the brightest source in the world
+- Argonne calls its upgraded Advanced Photon Source the world's brightest synchrotron X-ray source.
 
 - As electrons change direction, they emit X-rays.
 
 @citation
 
 Original BIOL 301 teaching illustration.
+
+@speaker-notes
+
+The wavelengths available depend on the beamline. Argonne lists 5 to 20 keV at 23-ID-B, a beamline used for crystallography. [Argonne's 2026 upgrade announcement](https://www.aps.anl.gov/APS-News/2026-02-05/argonne-celebrates-successful-completion-of-the-advanced-photon-source-upgrade). [Beamline 23-ID-B](https://www.aps.anl.gov/Beamlines/Beamline-Directory/91).
 
 === layout: one-panel
 
@@ -864,7 +876,7 @@ Original BIOL 301 schematic; conceptual comparison.
 
 @speaker-notes
 
-The 1.0 angstrom panel (top left) resolves the finest detail; 3.0 angstroms (bottom right) resolves the least. A smaller angstrom value means finer detail can be distinguished.
+Look at the top left first. At 1.0 angstrom, you can see the finest detail. The bottom right shows the least detail at 3.0 angstroms. A smaller resolution value means finer detail.
 
 === layout: one-panel
 
@@ -886,7 +898,7 @@ Original BIOL 301 teaching illustration; simplified schematic.
 
 ![Goodsell space-filling views compare pig and whale myoglobin](assets/lect22b-translation_3-ribosomes/hist22-myoglobin.webp)
 
-These are later coordinate-based views of one folded chain and its heme region, not Kendrew's original model.
+The views show the folded chain and heme region. They come from later sets of atomic coordinates. Recall the photo of Kendrew's original model.
 
 @citation
 
@@ -900,7 +912,7 @@ These are later coordinate-based views of one folded chain and its heme region, 
 
 ![Goodsell molecular model of horse hemoglobin, PDB 2DHB](assets/lect22b-translation_3-ribosomes/hist22-hemoglobin.webp)
 
-The later model shows four globin chains arranged around four heme groups. Perutz's early maps were lower resolution; the 2.8 A structure shown here followed in 1970.
+The model shows four globin chains and four heme groups. Perutz's earlier maps had less detail. This 2.8 A structure came later, in 1970.
 
 @citation
 
@@ -916,9 +928,9 @@ The later model shows four globin chains arranged around four heme groups. Perut
 
 @right
 
-- Built by Frederic Richards in 1968.
+- Frederic Richards built the box in 1968.
 - The mirror superimposed contour sheets on the model below.
-- Agreement helped the builder judge whether the model followed the measured density.
+- The builder could see how well the model fit the density map.
 
 @citation
 
@@ -934,7 +946,7 @@ The later model shows four globin chains arranged around four heme groups. Perut
 
 @right
 
-Each line joins positions assigned the same density value. Neighboring sections show how the pattern changes in three dimensions. The drawing is schematic, not a historical data plate.
+Each line connects positions with the same estimated density. Compare nearby sections to see how the pattern changes with depth. This drawing is a teaching schematic.
 
 @citation
 
@@ -948,7 +960,7 @@ Each line joins positions assigned the same density value. Neighboring sections 
 
 ![Several contour planes are compared with one rod-supported model](assets/lect22b-translation_3-ribosomes/hist22-model-multiview.svg)
 
-A proposed shape must remain consistent across sections; a good fit in one view alone is not enough.
+The shape must fit the contours across several sections. A fit in one view leaves the others untested.
 
 @citation
 
@@ -962,7 +974,7 @@ A proposed shape must remain consistent across sections; a good fit in one view 
 
 ![A wire-supported model is aligned with several electron-density contour planes](assets/lect22b-translation_3-ribosomes/hist22-model-alignment.svg)
 
-Rods and supports made the large model viewable from different directions. The contour planes constrained its placement.
+Rods and supports let the builders view the model from different directions. The contour sheets helped them decide where its parts fit.
 
 @citation
 
@@ -976,7 +988,7 @@ Rods and supports made the large model viewable from different directions. The c
 
 ![A backbone trace lies within nested electron-density contours](assets/lect22b-translation_3-ribosomes/hist22-density-fit.svg)
 
-The map is an estimate from diffraction data. The atomic trace is an interpretation fitted to that evidence, not a direct photograph of atoms.
+The map estimates electron density from diffraction data. The trace shows where the atoms might be based on how the model fits the density.
 
 @citation
 
@@ -988,12 +1000,12 @@ The map is an estimate from diffraction data. The atomic trace is an interpretat
 
 @left
 
-![Conceptual 30S outline with generic markers and pairwise links; not to scale](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/em22-neutron-distance-triangulation.svg)
+![Schematic 30S outline with markers linked in pairs. The distances are not to scale.](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/em22-neutron-distance-triangulation.svg)
 
 @right
 
-- Deuterated protein pairs gave neutron-scattering distance estimates.
-- Combining pairwise distances constrained relative locations; it did not reveal atomic coordinates.
+- Neutron scattering from pairs of deuterated proteins gave distance estimates.
+- The distances narrowed down relative protein positions. They did not locate individual atoms.
 - Reported *E. coli* 30S separations: S2-S5, 105 &#197;; S3-S7, 115 &#197;; S5-S8, 35 &#197;.
 
 @citation
@@ -1020,7 +1032,7 @@ The map is an estimate from diffraction data. The atomic trace is an interpretat
 
 @speaker-notes
 
-Have students look at the middle row and find the cleft labeled c. The panel shows representative views of different particles from the same sample. The views and sketches are from a separate study using eukaryotic cytoplasmic 80S ribosomes. Lake studied bacterial 70S ribosomes. The original figure reports a print magnification of 300,000 times, which does not apply to the projected image.
+Find the cleft labeled c in the middle row. The pictures show different particles from one sample. These views and sketches come from a study of eukaryotic cytoplasmic 80S ribosomes. Lake's study used bacterial 70S ribosomes. The original figure had a print magnification of 300,000 times. Projection changes that magnification.
 
 
 === layout: two-panels
@@ -1049,7 +1061,7 @@ PDB 1FKA; Schluenzen et al. (2000), 3.3 A; data CC0; Goodsell Oxillustrate rende
 
 @right
 
-Carter and colleagues reported this structure. Wimberly is a coauthor; 1FJG is not the 1FKA study.
+Carter and colleagues, including Wimberly, reported 1FJG. Schluenzen and colleagues reported 1FKA.
 
 @citation
 
@@ -1061,7 +1073,7 @@ PDB 1FJG; Carter et al. (2000), 3.0 A; CC0.
 
 @body
 
-Harry Noller contributed to research on ribosome structure and function, including the 2001 70S structure.
+Harry Noller studied ribosome structure and function. He coauthored the report on the 70S structure in 2001.
 
 @citation
 
@@ -1086,7 +1098,7 @@ NIGMS, 2009.
 
 @body
 
-Peter Moore's work included neutron-scattering studies that helped locate ribosomal proteins.
+Peter Moore used neutron scattering to help locate ribosomal proteins.
 
 @citation
 
@@ -1098,7 +1110,7 @@ NIGMS, 2009.
 
 @body
 
-Harry Noller received the Gairdner International Award in 2007 and the Breakthrough Prize in Life Sciences in 2017 for ribosome research.
+Harry Noller received the 2007 Gairdner International Award for his ribosome research. He received the Breakthrough Prize in Life Sciences in 2017.
 
 @citation
 
@@ -1110,7 +1122,7 @@ Gairdner (2007); Breakthrough (2017).
 
 @left
 
-![70S ribosome with mRNA and A-, P-, and E-site tRNAs; this model shows no nascent polypeptide](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
+![70S ribosome with mRNA and tRNAs in the A, P, and E sites. The model has no growing polypeptide.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
 
 @right
 
@@ -1134,7 +1146,7 @@ Gairdner (2007); Breakthrough (2017).
 @right
 
 - E. coli 30S model: one 16S rRNA, 1,542 nucleotides, and 21 proteins.
-- Orange line = rRNA; purple dots = proteins. Eight dots are illustrative, not a protein count.
+- The orange line is rRNA. The eight purple dots show examples of proteins.
 
 @citation
 
@@ -1163,8 +1175,8 @@ Gairdner (2007); Breakthrough (2017).
 
 @right
 
-- The 16S rRNA remains 1,542 nucleotides; folding changes its shape and compactness.
-- Eight purple dots represent proteins; they do not show protein count or binding sites.
+- Folding changes how much space the 16S rRNA takes up. It still has 1,542 nucleotides.
+- The eight dots stand for proteins. Use the key for the actual count. The dots do not mark binding sites.
 
 === layout: two-panels
 
@@ -1176,7 +1188,7 @@ Gairdner (2007); Breakthrough (2017).
 
 @right
 
-- A classmate counts eight purple dots and says this subunit has eight proteins. Use the key to evaluate that claim.
+- A classmate counts eight purple dots and says the subunit has eight proteins. Does the key support that claim?
 
 === layout: two-panels
 
@@ -1201,7 +1213,7 @@ Gairdner (2007); Breakthrough (2017).
 
 @left
 
-![70S ribosome with mRNA and A-, P-, and E-site tRNAs; this model shows no nascent polypeptide](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
+![70S ribosome with mRNA and tRNAs in the A, P, and E sites. The model has no growing polypeptide.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/22b69-yusupov-4v42-front.webp)
 
 @right
 
@@ -1225,7 +1237,7 @@ Gairdner (2007); Breakthrough (2017).
 | E. coli | 22 in archival table | 16S, 1,542 nt |
 | Human | 32 in archival table | 18S, 1,870 nt |
 
-The archival table's reason for listing 22 E. coli proteins is not established here. Counts vary by organism and counting convention.
+Counts vary by organism and by which proteins you include. The basis for the archival count of 22 E. coli proteins is unclear.
 
 @citation
 
@@ -1243,7 +1255,7 @@ Arnold & Reilly (1999); Nakao et al. (2004), Ribosomal Protein Database.
 | Small subunit | E. coli: 21 proteins; 16S rRNA | About 33 proteins in this schematic; 18S rRNA |
 | rRNA length | 16S, about 1,540 nt | 18S, about 1,870 nt |
 
-Eukaryotic protein counts vary. The adjacent archival table reports 22 proteins for E. coli; the supplied sources do not establish its counting basis.
+Eukaryotic protein counts vary. The archival table reports 22 proteins for E. coli. The sources leave the basis for that count unclear.
 
 @citation
 
@@ -1251,7 +1263,7 @@ PMC11163846; PMC3585428; OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
-A common E. coli core model includes 21 proteins and one 16S rRNA (1,542 nt). Preserve the archival table's separate report of 22 proteins without guessing why its count differs.
+The common E. coli core model has 21 proteins and one 16S rRNA (1,542 nt). Point out the archival table's count of 22 proteins. The sources leave the difference unexplained.
 
 === layout: section
 
@@ -1297,7 +1309,7 @@ Nine tetramers make the 36-subunit assembly.
 
 @speaker-notes
 
-A crystal repeat is a packing description; it does not establish a natural oligomer.
+A crystal repeat shows how the subunits pack in the crystal. We'd need other evidence to show how they assemble in a cell.
 
 
 === layout: big-image
@@ -1312,7 +1324,7 @@ A crystal repeat is a packing description; it does not establish a natural oligo
 
 @speaker-notes
 
-Six unit cells are shown; each contains 36 schematic subunits. Dashed lines indicate crystal contacts between repeats.
+The drawing shows six unit cells. Each holds 36 schematic subunits. Dashed lines show contacts between neighboring repeats.
 
 
 === layout: big-image
@@ -1327,7 +1339,7 @@ Six unit cells are shown; each contains 36 schematic subunits. Dashed lines indi
 
 @speaker-notes
 
-Each outlined unit represents the same 36-subunit repeat; shifted rows show a different hypothetical crystal packing. Amber dashed marks indicate contacts between repeats, not evidence of biological oligomerization.
+Each outline marks the same repeat of 36 subunits. The shifted rows show another possible way to pack them in a crystal. Amber dashes show contacts between repeats. We'd need other evidence for a biological assembly.
 
 
 === layout: one-panel
@@ -1360,7 +1372,7 @@ Each outlined unit represents the same 36-subunit repeat; shifted rows show a di
 
 @speaker-notes
 
-This is an optional study question. The same protein symbol appears in both arrangements. Ask students to explain the arrangement, not just count molecules. The two-dimensional schematic is conceptual.
+This is an optional study question. The drawing uses the same protein symbol in both arrangements. Ask students how the molecules are arranged in each panel. The drawing simplifies the arrangement to two dimensions.
 
 === layout: two-panels
 
@@ -1382,7 +1394,7 @@ This is an optional study question. The same protein symbol appears in both arra
 
 @speaker-notes
 
-The same protein symbols repeat regularly in one panel and irregularly in the other. The repeated arrangement strengthens scattering at particular angles; actual diffraction quality also depends on crystal order and the experiment. A crystal contact need not be a biological interaction.
+One panel shows the molecules lined up in a regular pattern. The other shows an irregular clump. The regular pattern strengthens scattering at particular angles. The quality of the pattern also depends on how well ordered the crystal is and how the experiment is run. A contact in a crystal may only occur in the crystal.
 
 === layout: two-panels
 
@@ -1390,7 +1402,7 @@ The same protein symbols repeat regularly in one panel and irregularly in the ot
 
 @left
 
-![Separate clear solution and cloudy suspension, both with protein symbols; diffuse patches represent dispersed particles](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.drawn.svg)
+![A clear solution and a cloudy suspension both contain protein symbols. Diffuse patches stand for dispersed particles.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-clear-cloudy.drawn.svg)
 
 @right
 
@@ -1400,7 +1412,7 @@ The same protein symbols repeat regularly in one panel and irregularly in the ot
 
 @speaker-notes
 
-Clear does not mean protein is absent; cloudy does not establish an ordered crystal. The two samples are separate comparisons. Matching symbols represent protein in each, and diffuse patches suggest dispersed particles; neither the symbols nor the patches are drawn to scale.
+These are two different samples. A clear sample can contain dissolved protein. A cloudy sample can contain particles without a crystal lattice. Matching symbols show protein in both samples. The diffuse patches show dispersed particles. The sizes in the drawing are schematic.
 
 === layout: two-panels
 
@@ -1408,7 +1420,7 @@ Clear does not mean protein is absent; cloudy does not establish an ordered crys
 
 @left
 
-![Schematic compares a more dilute solution with a smaller volume of more concentrated solution as water leaves](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
+![A dilute solution loses water. The same amount of protein remains in a smaller volume.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/xtal22-concentration.svg)
 
 @right
 
@@ -1422,7 +1434,7 @@ Clear does not mean protein is absent; cloudy does not establish an ordered crys
 
 @speaker-notes
 
-The drawing is a conceptual volume comparison, not a procedure. It assumes no protein is lost. Evaporation is water movement into vapor; do not equate it with osmosis.
+The drawing compares volumes and assumes the same amount of protein in both. Here the water leaves as vapor by evaporation. During osmosis, water moves across a membrane.
 
 === layout: two-panels
 
@@ -1444,7 +1456,7 @@ The drawing is a conceptual volume comparison, not a procedure. It assumes no pr
 
 @speaker-notes
 
-The row is a simplified view of repetition, not a complete three-dimensional lattice. Small circles are schematic contact markers, not required components of every protein contact.
+The row shows one direction of a three-dimensional lattice. The small circles mark contacts in the drawing. Their shapes are schematic.
 
 === layout: two-panels
 
@@ -1457,8 +1469,8 @@ The row is a simplified view of repetition, not a complete three-dimensional lat
 @right
 
 - Find the repeated spots in this lysozyme diffraction image.
-- Ordered packing produces a pattern that can be used to infer electron density.
-- The spots support a model; they do not photograph individual atoms.
+- Ordered packing produces a pattern researchers can use to estimate electron density.
+- The density map helps researchers determine where atoms are likely to be.
 
 @citation
 
@@ -1466,7 +1478,7 @@ Del45, [Lysozym diffraction](https://commons.wikimedia.org/wiki/File:Lysozym_dif
 
 @speaker-notes
 
-Connect the spots back to the opening prediction. Diffraction measurements provide intensities; additional phase information is needed to calculate an electron-density map.
+Connect the spots back to the opening prediction. Diffraction measurements give us intensities. We also need phase information to calculate an electron-density map.
 
 === layout: theend
 

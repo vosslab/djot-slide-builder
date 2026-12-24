@@ -37,7 +37,7 @@ bases, ribose and deoxyribose, nucleotide uses, 5'-to-3' phosphodiester linkage,
 and DNA/RNA distinctions. This deck covers nucleotide structure and information roles. It does
 not teach the later replication and gene-expression mechanisms in detail.
 
-"Audit Four Nucleotide Labels" gives 60 seconds for individual matching, an explanation of one
+"Name Each Base or Structure" gives 60 seconds for individual matching, an explanation of one
 match on one's own or with a partner, and 30 seconds for revision before adjacent feedback. The
 nucleotide-component clue uses `problems/multiple_choice_statements/biochemistry/nucleotide_components.yml`. The vocabulary
 is supported by `problems/matching_sets/biochemistry/macromolecules-biol301.yml`. The in-class
@@ -142,9 +142,9 @@ nucleotide-labeling prompt, original multiple-choice questions and answer letter
 classification, and summary.
 
 "Which of These Structures Are Lipids?" gives 60 seconds for individual A-G classification,
-90 seconds for partner comparison and revision, then feedback. "Four Evidence Cards, One Claim
-to Repair" is a complementary BPQ adaptation: students classify from whole-structure evidence,
-identify the flawed claim, compare, and revise. Its source is
+90 seconds for partner comparison and revision, then feedback.
+"Four Structures. Is C a Nucleic Acid?" is a complementary BPQ adaptation. Students classify
+from whole-structure evidence, identify the flawed claim, compare, and revise. Its source is
 `problems/matching_sets/biochemistry/macromolecules-biol301.yml`. The credit is visible on the
 slide. The new Summary reviews family structure/function, common linkages, DNA/RNA roles, and
 classification from multiple clues.

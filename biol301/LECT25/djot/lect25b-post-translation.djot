@@ -82,7 +82,7 @@ In 06D, we followed the enzyme from the rough ER to the Golgi. It then entered a
 
 @left
 
-![Enteropeptidase removes the N-terminal activation peptide from trypsinogen, allowing its active site to stabilize.](assets/lect25b-post-translation/mod25-trypsinogen-cleavage.drawn.svg)
+![Enteropeptidase removes the N-terminal activation peptide from trypsinogen. This allows the active site to stabilize.](assets/lect25b-post-translation/mod25-trypsinogen-cleavage.drawn.svg)
 
 ![Proinsulin loses the connecting C-peptide. Disulfide bonds hold the mature insulin A and B chains together.](assets/lect25b-post-translation/mod25-proinsulin-cleavage.drawn.svg)
 
@@ -97,7 +97,7 @@ Original BIOL 301 diagrams. Nemoda and Sahin-Toth (2005); Asadi et al. (2015).
 
 @speaker-notes
 
-Trypsinogen is secreted from the pancreas and activated in the small intestine. This is a different example from the salivary enzyme, and illustrates one possible separation of transport from activity. Proinsulin is processed in the secretory pathway before mature insulin is released. Ask students to point to each removed segment. Both examples separate where the protein goes from what processing does to it.
+The pancreas secretes trypsinogen. It becomes active in the small intestine. Compare this with the salivary enzyme. Trypsinogen shows how an enzyme can reach its destination before it becomes active. The cell processes proinsulin in the secretory pathway before releasing mature insulin. Ask students to point to each removed segment. For each protein, ask where it goes and what processing does to it.
 
 === layout: two-panels
 
@@ -151,7 +151,7 @@ Ask students to trace the phosphate from ATP to the protein, then out as inorgan
 
 Ubiquitin can tag a protein for degradation.
 
-Assume this target is made at the same rate as before and usually goes to the proteasome with this tag. What happens to its amount if the cell cannot attach the tag?
+The target usually goes to the proteasome with this tag. Assume the cell keeps making it at the same rate. What happens to its amount if the cell cannot attach the tag?
 
 Write a prediction and a reason (30 seconds).
 
@@ -171,7 +171,7 @@ Give students time to predict before moving on. Point at the first ubiquitin on 
 
 @image
 
-![A 19S cap recognizes the ubiquitin tag, releases it, and uses ATP to unfold and thread the target into the 20S core. The core cuts the target into short peptides.](assets/lect25b-post-translation/mod25-proteasome-degradation.drawn.svg)
+![A 19S cap recognizes and releases the ubiquitin tag. The cap uses ATP to unfold the target and thread it into the 20S core. The core cuts the target into short peptides.](assets/lect25b-post-translation/mod25-proteasome-degradation.drawn.svg)
 
 @caption
 
@@ -207,7 +207,7 @@ Which changed? Write two explanations for the difference (30 seconds).
 
 @speaker-notes
 
-A higher ubiquitin-tagged fraction would be consistent with faster degradation, though by itself it does not distinguish increased tagging from stalled breakdown. The practice task makes students use this limit. Handoff: even equal amounts of a regulator can have different activity. Next we ask what else can lead two cells with the same DNA to different outcomes.
+A larger share of tagged Q could fit faster degradation. It could also reflect tagged protein piling up while breakdown stalls. Ask what measurement could distinguish faster tagging from stalled breakdown. Even equal amounts of a regulator can have different activity. Next we ask what else can lead two cells with the same DNA to different outcomes.
 
 === layout: bookend
 
@@ -310,7 +310,7 @@ Rendered from RCSB PDB 1ATP coordinate data (CC0 1.0). View reoriented.
 
 @top-right
 
-![In a Lys48 linkage, the C terminus of one ubiquitin is linked through an amide bond to the Lys48 side chain of another ubiquitin.](assets/lect25b-post-translation/mod25-ubiquitin-linkage.drawn.svg)
+![An amide bond links the C terminus of one ubiquitin to the Lys48 side chain of another.](assets/lect25b-post-translation/mod25-ubiquitin-linkage.drawn.svg)
 
 @bottom-left
 

@@ -59,7 +59,7 @@ An abstract operon has these relative transcription outputs:
 
 @speaker-notes
 
-Ask students to compare the high and low outputs before naming a mechanism. An inducer inactivates a repressor. A corepressor activates it.
+Ask students to compare the high and low outputs before naming a mechanism. Allolactose inactivates the Lac repressor. Tryptophan activates the Trp repressor.
 
 === layout: section
 
@@ -334,10 +334,10 @@ Beta-galactosidase breaks the link between galactose and glucose.
 
 @right
 
-- In the top panel, lactose is absent. The active repressor binds the operator and blocks transcription.
-- In the second panel, allolactose from lactose inactivates the repressor. With the operator clear, RNA polymerase can transcribe *_lacZ, lacY,_* and *_lacA_*.
-- In the third panel, glucose is low, so cAMP activates CAP. CAP-cAMP helps RNA polymerase bind when the operator is clear.
-- In the fourth panel, glucose is low and lactose is absent. CAP-cAMP is present, but the repressor still blocks transcription.
+- Top: Without lactose, the active repressor binds the operator and blocks transcription.
+- Second: Allolactose from lactose inactivates the repressor, freeing the operator. RNA polymerase can transcribe *_lacZ, lacY,_* and *_lacA_*.
+- Third: At low glucose, cAMP activates CAP. CAP-cAMP helps RNA polymerase bind if the operator is clear.
+- Fourth: With low glucose and no lactose, CAP-cAMP is present. The repressor still blocks transcription.
 
 @citation
 
@@ -542,7 +542,7 @@ Stefan Walkowski (Navaho), [Blue-white test](https://commons.wikimedia.org/wiki/
 
 @speaker-notes
 
-Return to the opening table. It measured transcription output. The plate reports enzyme activity. Neither shows binding directly. The photograph alone leaves each colony's genotype unknown.
+Return to the opening table. It gave transcription outputs. The plate reports enzyme activity. Neither shows binding directly. The photograph alone leaves each colony's genotype unknown.
 
 === layout: multiple-choice
 

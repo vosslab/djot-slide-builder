@@ -166,6 +166,39 @@ figures by date, population, and case definition. The standalone 26E activity in
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) identifies each card's supported claim and what it
 cannot establish.
 
+### COVID-19 age-group graph activity
+
+Slides 11–12, `Did Every Age Group Look the Same?` and `The Bars Rise Most at Older Ages`,
+follow `From Evidence To Interpretation` and precede `The Course In One Question`. The
+3.5-minute activity returns to the 2.3% overall figure among the 44,672 confirmed cases in
+mainland China through February 11, 2020. Students follow China's first bar in each age group
+from left to right and compare heights. Each bar uses confirmed cases in its own group. China's
+first bars rise most between ages 70–79 and 80+, from about 8% to 15%. Figure 2 starts at age 20.
+The source omits the two youngest groups because few deaths were reported. Country reporting
+cutoffs vary. The task stays with the early China report.
+[China CDC Weekly, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/#Table1).
+
+Manfred S. Green, Victoria Peer, Naama Schwartz, and Dorit Nitzan (2020), _The confounded crude
+case-fatality rates (CFR) for COVID-19 hide more than they reveal—a comparison of age-specific and
+age-adjusted CFRs between seven countries_, PLOS ONE 15(10), e0241031.
+[Article DOI](https://doi.org/10.1371/journal.pone.0241031).
+[Figure 2 DOI](https://doi.org/10.1371/journal.pone.0241031.g002).
+
+Both slides use the full publisher PNG, with its axes and table intact. The authors' graph
+summarizes published case and death counts. The XML caption and figure record carry no
+third-party credit or separate rights terms. The article copyright notice applies CC BY 4.0.
+Two editable arrows on the feedback slide point to China's 70–79 and 80+ bars. They are separate
+slide objects.
+[Local PNG](assets/lect26e-cotagion-edit/green-2020-covid-age-case-fatality-fig2.png)
+· [Publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0241031.g002&size=large)
+· [Article XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7577450/fullTextXML)
+· [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The caption identifies the age groups and the quantity encoded by bar heights, following Mimi
+Zeiger's _Essentials of Writing Biomedical Research Papers_ (2000), chapter 8, “Bar Graphs” and
+“Experimental Details.” The feedback puts the comparison alongside the same chart, following Edward
+Tufte's _Beautiful Evidence_ (2006), chapter 5, “Comparisons” and “Integration of Evidence.”
+
 No close BPQ match was found or adapted for this film/media-literacy topic. No Biology Problems
 source from `~/nsh/PROBLEMS/biology-problems/` was used and no BPQ credit applies.
 
@@ -222,6 +255,7 @@ The historical Geisel booklet is a bibliography/discussion reference, not an ima
 
 ### Lecture 26E
 
+- **Slides 11–12** - Green et al. (2020), PLOS ONE Figure 2, CC BY 4.0. Full, unchanged PNG with separate editable arrows on slide 12. See [figure source and placements](#covid-19-age-group-graph-activity).
 - **Slides 20-21** - figures from the Coronaviridae Study Group (2020), [article](https://doi.org/10.1038/s41564-020-0695-z), CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/); both are retained unchanged.
 - **Slides 7, 11-14, 25-26, 33-62, and 63-92** - original vector course art, credited in the source notes to ChatGPT/OpenAI. These figures contain no third-party artwork and have no third-party license or NonCommercial restriction. They replace film, poster, product, and unverified inherited figures. Scenario charts are explicitly schematic where labeled; they are not observations, forecasts, or fitted data.
 - **Slide 35 and slides 36, 49-51** - the comparison is now editable text/table or newly drawn diagrams. R0 values and Signer-Warshaw scenario values are retained as historical data/model outputs, but the earlier external source images are not reproduced. Signer and art director Gary Warshaw are named as creators of the historical infographic in the source record; the Global News article does not state a reuse license for that graphic. This credit identifies data provenance, not permission to reuse the art.

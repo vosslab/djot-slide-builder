@@ -58,10 +58,10 @@ can have Methods, so students identify the work performed rather than rely on th
 The [National Library of Medicine](https://support.nlm.nih.gov/knowledgebase/article/KA-03247/enus)
 explains the PubMed and PMC distinction.
 
-For Spring 2027 W2, the instructor runs submitted papers through
-[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Students can also try it
-and compare its clues with the paper; it is not an additional requirement. Students still email
-one PDF for instructor approval.
+For Spring 2027 W2, students must run their chosen paper through
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They compare its article
+type and one section or figure clue with the paper. Students email one PDF for instructor approval.
+The instructor also runs submitted papers through Paper snapshot.
 
 ## Concept-map artwork
 

@@ -23,7 +23,7 @@ lists Social Justice Day on Mar 11; its class status is unconfirmed. No cancella
 so Mar 11 teaching remains scheduled. LECT26 has no official final-exam slot yet. Finals week
 begins Tue May 4.
 
-The 63 academic Djot masters contain 2,517 physical slides: 2,495 visible and 22 hidden.
+The 63 academic Djot masters contain 2,518 physical slides: 2,496 visible and 22 hidden.
 The table counts physical slides, including hidden and study slides. The teaching guide identifies
 the live route and sections saved for study; these totals are not a live teaching schedule. The 26
 separate introductory and announcement decks are course logistics, not academic decks. Their
@@ -37,10 +37,10 @@ Campbell-to-OpenStax crosswalk, see the
 The goal is one authoritative set of openly usable lecture slides. The current scope is 63
 academic and ten writing masters; 26 introductory and announcement decks are separate logistics.
 The ten writing masters contain 320 physical slides, 306 visible. Across the academic and
-writing masters, the native parser finds 1,347 image placements, including 1,328 visible and
-19 hidden. The academic decks account for 1,315 placements (1,296 visible, 19 hidden); the
-writing decks add 32 visible placements. These include repeats and correspond to 1,145 distinct
-asset digests and 1,229 evidence components, including 73 composite digests. The latest reconciliation found no missing, unmatched, stale, or unresolved
+writing masters, the native parser finds 1,348 image placements, including 1,329 visible and
+19 hidden. The academic decks account for 1,316 placements (1,297 visible, 19 hidden); the
+writing decks add 32 visible placements. These include repeats and correspond to 1,146 distinct
+asset digests and 1,231 evidence components, including 74 composite digests. The latest reconciliation found no missing, unmatched, stale, or unresolved
 placements. Counts are a source snapshot and can change with edits. The 99-source lint snapshot,
 including the 26 logistics decks, reported 3,331 physical slides and 1,477 image placements.
 
@@ -58,10 +58,10 @@ recording or uploading. There is no blanket license for all figures and no guara
 clearance. BPQ question credits do not clear artwork rights.
 
 The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) identifies seven
-adopted fixed-structure views across six decks and the separate 18C replication-fork process
-activity. At 11:00 on Apr 1, resume with feedback on the morning drawing prediction. Within the
-existing time, students predict the effect of constrained DNA twist on slide 20, compare the
-7.7- and 10.4-second bracket positions on slide 21, and use slide 22 for feedback. It uses drawn
+adopted fixed-structure views across six decks and two 18C loops on initiation and fork movement.
+Use slide 12 to check how helicase loads. At 11:00 on Apr 1, resume with feedback on the morning drawing prediction. Within the
+existing time, students predict the effect of constrained DNA twist on slide 21, compare the
+8.3- and 11-second bracket positions on slide 22, and use slide 23 for feedback. It uses drawn
 DNA and separate structural views of DnaB (4ESV) and gyrase core (6RKS). The earlier 18B view is
 distinct, making nine packaged GIFs across eight source decks. The private calendar links to each
 paused view beside its deck. For an offline copy, unzip `output/biol301_molecules.zip` and open
@@ -147,7 +147,7 @@ Use the [student practice pages](practice/UNIT_3_STUDENT.md) in class and retain
 | [Mar 30](LECT17/djot/SLIDE_DEVELOPMENT_NOTES.md) | [17B](LECT17/djot/lect17b-genome_sizes.djot) Genome Sizes | 17.2-17.3 (context); 17.5 (protein sets) | 25 | 37. Compare DNA amounts and gene counts across organisms |
 | [Mar 30](LECT17/djot/SLIDE_DEVELOPMENT_NOTES.md) | [17C](LECT17/djot/lect17c-dna_major_experiments.djot) History of DNA | 14.1 | 31 | 38. Compare inheritance of a color change and limits of the evidence |
 | [Apr 1](LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) | [18B](LECT18/djot/lect18b-common_lecture-dna_structure_story.djot) DNA Structure Story | 14.1-14.2 | 35 | 39. Calculate base percentages from base-pairing rules (BPQ) |
-| [Apr 1](LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) | [18C](LECT18/djot/lect18c-dna_replication.djot) DNA Replication | 14.3-14.6 | 40 | 40. Match replication-fork defects to proteins (BPQ) |
+| [Apr 1](LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) | [18C](LECT18/djot/lect18c-dna_replication.djot) DNA Replication | 14.3-14.6 | 41 | 40. Match replication-fork defects to proteins (BPQ) |
 | [Apr 1](LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) | [18D](LECT18/djot/lect18d-telomeres_packaging.djot) Telomeres and DNA Packaging | 14.2 (DNA Packaging in Cells); 14.3, 14.5 | 26 | 41. Explain why DNA packaging does not increase DNA amount |
 | [Apr 6](LECT19/djot/SLIDE_DEVELOPMENT_NOTES.md) | [19B](LECT19/djot/lect19b-genes.djot) Genes, Part 1 | 14.3-14.5 (replication context); 15.1-15.5 | 36 | 42. Infer a blocked metabolic step from growth and rescue patterns (BPQ) |
 | [Apr 6](LECT19/djot/SLIDE_DEVELOPMENT_NOTES.md) | [19C](LECT19/djot/lect19c-rna_transcription.djot) RNA Transcription, Part 1 | 15.2-15.3 | 39 | 43. Identify the transcription template and build the RNA (BPQ) |
@@ -217,9 +217,12 @@ archive.
 The separate [writing assignment development notes](WRITING_ASSIGN/djot/SLIDE_DEVELOPMENT_NOTES.md)
 cover ten direct-teaching Djot masters and five archived decks in `originals/`. The ten masters
 contain 317 physical slides, including 14 hidden (303 visible). This series is separate from the
-academic lecture sequence. For Spring 2027 W2, the instructor will run submitted papers through
-[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/); students may try it and check
-its results against their paper. This adds no submission requirement.
+academic lecture sequence.
+
+For Spring 2027 W2, students must run their chosen paper through
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They check the results
+against the paper and email one PDF for approval. The instructor also checks submitted papers
+with Paper snapshot.
 
 The offline course view and generated files are under `../output/`. The HTML view is an instructor
 navigation aid. Check sources and rights before reusing or distributing archived material.

@@ -4,6 +4,25 @@
 
 ## [lect11b-enzymes.djot](lect11b-enzymes.djot)
 
+- Cupincin graph exercise. After the temperature and denaturation setup, “Did They Measure
+  Cupincin's Activity at the Curve's Peak?” and “The 60 °C Dot Is Highest” come immediately
+  before “Effects on Enzymes.” At pH 4, the highest measured activity in Fig. 5B is the dot at
+  60 °C. The smooth curve peaks between the 50 and 60 °C dots. One editable arrow on the
+  feedback slide points toward the 60 °C dot. The 60/60/60-second sequence adapts Barkley
+  and Major (2018), *Interactive Lecturing*, ALT 19, “Think-Pair-Share.”
+- Figure source. Roopesh Sreedhar and Purnima Kaul Tiku (2016),
+  [“Cupincin: A Unique Protease Purified from Rice (Oryza sativa L.) Bran Is a New Member of the Cupin Superfamily”](https://doi.org/10.1371/journal.pone.0152819),
+  *PLOS ONE* 11(4), e0152819, [Fig. 5](https://doi.org/10.1371/journal.pone.0152819.g005).
+  Both panels show the authors' assays, as identified in the legend. The
+  [publisher copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152819)
+  links to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  `assets/lect11b-enzymes/sreedhar-2016-cupincin-activity-fig5.png` is the full, unchanged
+  [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0152819.g005&size=large).
+- Standalone follow-up. [READ_A_FIGURE.md](../../practice/READ_A_FIGURE.md) uses Fig. 5A,
+  the pH series measured at 60 °C. Students use the highest dot and a lower dot on either side
+  to test the claim that acid always improves cupincin activity. The task gives 2 minutes for
+  a private response, 1 minute to check with a partner or solo, and 1 minute to revise. It
+  includes a text version of the figure and an instructor key.
 - Reading - OpenStax *Biology 2e*, Section 6.5, "Enzymes." Clark, Choi, and Douglas (2018,
   local 2026 edition). The section supports activation-energy reduction without changing
   reaction free energy, environmental effects, allostery, feedback, and inhibitor distinctions.

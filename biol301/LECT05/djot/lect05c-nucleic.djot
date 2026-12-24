@@ -43,7 +43,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @bottom-left
 
-Both contain phosphate. A label calls both nucleic acids.
+Both samples contain phosphate. The label on each says "nucleic acid."
 
 @bottom-right
 
@@ -55,7 +55,7 @@ Original course artwork.
 
 @speaker-notes
 
-Allow 30 seconds for an initial guess. Do not settle the claim yet: the left picture was seen in the lipid lecture. Look for tails versus a base and sugar. We will return to the label after examining nucleotide parts and again with four classes in 05D.
+Give students 30 seconds to make a guess. Ask where we've seen the molecule on the left. Look for two fatty-acid tails in one sample and a base and sugar in the other. Come back to the labels after we look at nucleotide parts. We'll use the clues again with all four classes in 05D.
 
 === layout: section
 
@@ -67,7 +67,7 @@ Allow 30 seconds for an initial guess. Do not settle the claim yet: the left pic
 
 @body
 
-- Nucleic acids are *polynucleotides*, polymers built from nucleotide monomers.
+- Nucleic acids are *polynucleotides*. Their monomers are nucleotides.
 - Each nucleotide has a nitrogenous base, pentose sugar, and one or more phosphate groups.
 - A base and sugar without phosphate form a *nucleoside*.
 
@@ -98,7 +98,7 @@ Allow 30 seconds for an initial guess. Do not settle the claim yet: the left pic
 
 === layout: one-panel
 
-# Audit Four Nucleotide Labels
+# Name Each Base or Structure
 
 @body
 
@@ -121,7 +121,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Take the first responses before inviting pairs to discuss. Listen for ring-count reasoning on the bases and whether students use phosphate to distinguish the final two clues.
+Have students write their answers before they compare. Ask how many rings they count in each base. Which of the last two clues includes phosphate?
 
 === layout: one-panel
 
@@ -134,9 +134,9 @@ Take the first responses before inviting pairs to discuss. Listen for ring-count
 - *Base + sugar -> nucleoside.*
 - *Base + sugar + phosphate -> nucleotide.* Nucleotides may have multiple phosphates.
 
-Common error: calling a base + sugar a nucleotide. Add phosphate to make it one.
+Base and sugar give you a nucleoside. Add phosphate to make a nucleotide.
 
-Return to the opening label: phosphate occurs in both pictures. The nucleotide has a base and sugar; the phospholipid has glycerol and two fatty-acid tails. Phosphate alone does not identify a nucleic acid.
+Look again at the opening pictures. Both have phosphate. Find a base and sugar on the nucleotide. Find glycerol and two fatty-acid tails on the phospholipid. Use those parts to check the labels.
 
 === layout: two-panels
 
@@ -175,7 +175,7 @@ How does RNA differ from DNA?
 
 @left
 
-![RDKit molecular structures of adenine, guanine, cytosine, thymine, and uracil](assets/lect05c-nucleic/five-bases-rdkit-repaired.drawn.svg)
+![Structures of adenine, guanine, cytosine, thymine, and uracil.](assets/lect05c-nucleic/five-bases-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -193,7 +193,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @left
 
-![RDKit molecular structures of adenine and guanine, the two purine bases](assets/lect05c-nucleic/purines-rdkit-repaired.drawn.svg)
+![Adenine and guanine each have two fused rings.](assets/lect05c-nucleic/purines-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -209,7 +209,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @left
 
-![RDKit molecular structures of cytosine, thymine, and uracil, the three pyrimidine bases](assets/lect05c-nucleic/pyrimidines-rdkit-repaired.drawn.svg)
+![Cytosine, thymine, and uracil each have one ring.](assets/lect05c-nucleic/pyrimidines-rdkit-repaired.drawn.svg)
 
 @right
 
@@ -229,8 +229,8 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @right
 
-- DNA's sugar is 2-deoxyribose. It has H where ribose has OH at carbon 2'.
-- RNA's sugar is ribose. Its 2' carbon carries that extra oxygen in the OH group.
+- DNA uses 2-deoxyribose. It has H at carbon 2'.
+- RNA uses ribose. It has OH at carbon 2', so it has one more oxygen.
 - The drawings show free sugars. In a nucleoside, a base is bonded to carbon 1'.
 
 === layout: two-panels
@@ -243,14 +243,14 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @right
 
-Compare 10 free ribose molecules with 10 free deoxyribose molecules. Which set has more oxygen atoms, and by how many?
+Compare 10 free ribose molecules with 10 free deoxyribose molecules. Which set has more oxygen atoms? How many more?
 
 1. Pause for 20 seconds. Write your answer and name the group that accounts for the difference.
 2. Check your reasoning on your own or with a partner. Revise if needed, then check the next slide.
 
 @speaker-notes
 
-The sugars switched sides. Wait for everyone to write before asking partners to compare. Give pairs 20 seconds to agree on the group that explains the difference. Pause here in the recording.
+The sugars switched sides. Have everyone write an answer first. Give partners 20 seconds to agree on which group makes the difference. Pause here in the recording.
 
 === layout: two-panels
 
@@ -262,7 +262,7 @@ The sugars switched sides. Wait for everyone to write before asking partners to 
 
 @right
 
-*Ten ribose molecules have 10 more oxygen atoms.*
+*The 10 ribose molecules have 10 more oxygen atoms than the 10 deoxyribose molecules.*
 
 Each ribose has an OH at carbon 2', where deoxyribose has H. That is one extra oxygen per ribose.
 
@@ -283,7 +283,9 @@ Each ribose has an OH at carbon 2', where deoxyribose has H. That is one extra o
 
 @speaker-notes
 
-Base, nucleoside, or nucleotide? Ask what changes across each row: the base stays the same while the sugar determines the nucleoside and nucleotide names, and the chain identifies RNA or DNA. These nucleotide names use the monophosphate convention: base + sugar + one phosphate group. Adenine and guanine are purines; cytosine, thymine, and uracil are pyrimidines. For thymine, deoxythymidine and deoxythymidylate are optional synonyms for thymidine and thymidylate.
+Ask what changes as we read across a row. The base stays the same. The sugar changes the nucleoside and nucleotide names. The last column tells us which chain uses the nucleotide. Here each nucleotide name refers to the monophosphate, with one phosphate group.
+
+Adenine and guanine are purines. Cytosine, thymine, and uracil are pyrimidines. You may also see thymidine called deoxythymidine and thymidylate called deoxythymidylate.
 
 === layout: one-plus-two-panels
 
@@ -310,9 +312,9 @@ ATP: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Ask students to identify ATP in the bottom structure by its two fused adenine rings, five-carbon ribose sugar, and three phosphate groups. Trace the phosphate chain to ribose's 5' carbon.
+Ask how we know the bottom structure is ATP. Find adenine's two fused rings, the five carbons in ribose, and the three phosphate groups. Trace the phosphates back to carbon 5' of ribose.
 
-Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and hydroxymethyl on 5-hydroxymethylcytosine.
+Compare what is attached at carbon 5. Find the methyl group on 5-methylcytosine and the hydroxymethyl group on 5-hydroxymethylcytosine.
 
 === layout: section
 
@@ -328,8 +330,8 @@ Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and 
 
 @right
 
-- Pause for 20 seconds. Trace the backbone to the free OH. Write or type which end it is, 3' or 5'. Check the next slide.
-- The chain has a sugar-phosphate backbone with bases attached; each nucleotide includes a sugar, base, and phosphate group.
+- Find the free OH at the end of the backbone. Take 20 seconds to write or type which end it is, 3' or 5'. Check the next slide.
+- Sugar and phosphate form the backbone. Each nucleotide includes a sugar, a base, and phosphate. The base attaches to the sugar.
 
 === layout: big-image
 
@@ -339,7 +341,7 @@ Ask students to compare the two C5 substituents: methyl on 5-methylcytosine and 
 
 @caption
 
-In the previous strand, the free hydroxyl marks the 3' end, and the phosphate marks the 5' end. In this nucleotide, the base binds at 1' and the phosphate at 5'.
+In the previous strand, the free OH marks the 3' end. The phosphate marks the 5' end. In this nucleotide, the base attaches at 1' and the phosphate at 5'.
 
 @citation
 
@@ -347,7 +349,7 @@ OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Base + sugar = nucleoside. As a chain grows, an incoming nucleotide's 5' phosphate links to the previous nucleotide's 3' hydroxyl. The reaction releases two joined phosphate groups as pyrophosphate, not water.
+A base and sugar make a nucleoside. As the chain grows, the 5' phosphate of the incoming nucleotide joins the 3' OH of the chain. Two linked phosphate groups leave as pyrophosphate. Compare that product with the water released in the earlier examples.
 
 
 === layout: one-panel
@@ -379,7 +381,7 @@ In each link, phosphate connects the 3' oxygen of one sugar to the 5' oxygen of 
 
 @right
 
-- Blue and gold mark the strands. In motion, a pink band follows paired bases.
+- Blue and gold mark the two strands. A pink highlight moves from one base pair to the next.
 - Where do the two strands meet?
 
 => appear
@@ -393,7 +395,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Pause for students to locate where the strands meet: complementary bases pair inside the helix. Pink highlights successive pairs as a reading aid; the DNA does not move. The first PDF frame has no pink highlight.
+Pause and ask where the two strands meet. Complementary bases pair inside the helix. The DNA stays still while pink highlights one pair at a time. The first PDF frame has no pink highlight.
 
 === layout: one-panel
 
@@ -413,11 +415,11 @@ Pause for students to locate where the strands meet: complementary bases pair in
 
 One DNA strand reads *5'-A T G C-3'*. In DNA, A pairs with T and G pairs with C.
 
-Pause for 30 seconds. Write or type the complementary strand below it, including both end labels. Explain why you placed the ends there, then check the next slide.
+Take 30 seconds to write or type the complementary strand below it. Label both ends. Explain where the labels go, then check the next slide.
 
 @speaker-notes
 
-In class, give 30 seconds to compare and revise with a partner. Pause before the next slide for recording. Listen for a correct sequence written in the wrong orientation. The base pairs determine the partner sequence. Antiparallel orientation determines where its ends go.
+In class, give partners 30 seconds to compare and revise. Pause the recording before the answer slide. If the bases are right, check which end is 5'. Base pairing gives the letters. The opposite strand directions tell us where the ends go.
 
 === layout: one-panel
 
@@ -466,7 +468,7 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 @right
 
 - *DNA:* the strands run in opposite 5' to 3' directions. Hydrogen bonds join complementary bases.
-- *Transfer RNA:* hydrogen bonds join paired regions, while the sugar-phosphate backbone remains visible.
+- *Transfer RNA:* hydrogen bonds join complementary regions of the same strand. Follow the sugar-phosphate backbone around the fold.
 
 === layout: one-panel
 
@@ -478,8 +480,8 @@ Each base pairs with its complement. The strands run in opposite directions, so 
   - *Deoxyribonucleic acid (DNA)*
   - *Ribonucleic acid (RNA)*
 - DNA contains the directions for making a copy of itself.
-- DNA directs the synthesis of messenger RNA (mRNA). Through mRNA, DNA directs protein synthesis.
-- This flow of information is called *gene expression*.
+- DNA provides a template for making messenger RNA (mRNA). The mRNA then guides protein synthesis.
+- This is *gene expression* for a protein-coding gene.
 
 === layout: one-panel
 
@@ -489,7 +491,7 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 
 ![Central dogma diagram showing DNA replication, transcription, and translation](assets/lect05c-nucleic/central-dogma.drawn.svg)
 
-DNA is copied, then its information is read as RNA and protein.
+DNA can be copied. Cells also use its information to make RNA and, for protein-coding genes, protein.
 
 === layout: two-panels
 
@@ -516,7 +518,7 @@ DNA is copied, then its information is read as RNA and protein.
 @right
 
 - *1. Transcription* makes mRNA in the nucleus.
-- *2. Movement* carries mRNA into the *cytoplasm*.
+- *2. Movement.* The mRNA travels into the *cytoplasm*.
 - Nuclear DNA stays in the nucleus as the message travels.
 
 === layout: two-panels
@@ -531,7 +533,7 @@ DNA is copied, then its information is read as RNA and protein.
 
 - In this eukaryotic cell, nuclear DNA stays in the nucleus.
 - *1. Transcription* makes mRNA in the nucleus.
-- *2. Movement* carries the mRNA to a ribosome in the cytoplasm.
+- *2. Movement.* The mRNA travels to a ribosome in the cytoplasm.
 - *3. Protein synthesis* joins amino acids to make a polypeptide.
 
 === layout: reference
@@ -541,7 +543,7 @@ DNA is copied, then its information is read as RNA and protein.
 @body
 
 - Each protein-coding gene in DNA directs the synthesis of a messenger RNA (mRNA).
-- mRNA guides the cell's protein-synthesizing machinery to make a polypeptide.
+- A ribosome uses the mRNA instructions to build a polypeptide.
 - Information flows as *DNA -> RNA -> protein*.
 
 === layout: section
@@ -560,7 +562,7 @@ DNA is copied, then its information is read as RNA and protein.
 | Sugar and base | Deoxyribose; thymine (T) | Ribose; uracil (U) |
 | Pairing and structure | Complementary pairs form a double helix | Paired regions fold into structures |
 
-Both are nucleotide polymers with sugar-phosphate backbones joined by phosphodiester linkages.
+Both DNA and RNA are nucleotide polymers. Phosphodiester linkages form the sugar-phosphate backbone of each strand.
 
 === layout: bookend
 
@@ -569,9 +571,9 @@ Both are nucleotide polymers with sugar-phosphate backbones joined by phosphodie
 @body
 
 - DNA and RNA are nucleotide polymers. Each nucleotide contains a base, a pentose sugar, and one or more phosphate groups.
-- A nucleoside is base + sugar; a nucleotide adds phosphate.
+- A nucleoside is base + sugar. A nucleotide adds phosphate.
 - Nucleotides connect through phosphodiester linkages to form a sugar-phosphate backbone with 5' and 3' ends.
-- DNA uses deoxyribose and T; RNA uses ribose and U. DNA stores information and directs RNA synthesis.
+- DNA uses deoxyribose and T. RNA uses ribose and U. DNA stores information and provides a template for RNA synthesis.
 
 === layout: reference
 

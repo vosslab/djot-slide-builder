@@ -30,7 +30,7 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 
 # From DNA Change to Protein Outcome
 
-## How could we test what the changed protein can do?
+## How can we test whether a sequence change affects protein function?
 
 === layout: section
 
@@ -67,9 +67,7 @@ OpenStax, _Biology 2e_, section 14.6. See also 15.1.
 | C: substitution | Met-Gly-Ser-Stop |
 | D: 1-base insertion after codon 2 | First 2 match; downstream differs |
 
-Classify A-D. How could you test B's function?
-
-Write (2 min). Compare with a partner or check alone (3 min). Revise (1 min).
+Classify A-D. How could you test B's function? Write (2 min), compare with a partner or check alone (3 min), then revise (1 min).
 
 @speaker-notes
 
@@ -104,7 +102,7 @@ Ask what the table shows. Could B still function? Could A change gene expression
 
 - Wild type: template 3'-CTC-5', mRNA 5'-GAG-3', Glu
 - Sickle-cell variant: template 3'-CAC-5', mRNA 5'-GUG-3', Val
-- The substitution replaces Glu with Val.
+- The substitution replaces Glu with Val. Read the coding DNA strand from 5' to 3'.
 
 @citation
 
@@ -185,7 +183,7 @@ Use the rows to distinguish the codon change from the translation result. These 
 
 @body
 
-- Point mutations within a gene can be divided into two general categories
+- A point mutation changes one base pair. It can take either of these forms.
   - 1. Base-pair substitutions
   - 2. Base-pair insertions or deletions
 - [What evidence would help predict an indel's effect?]{color=red}
@@ -355,7 +353,7 @@ Case A keeps Met-Gly-Ser-Trp. What does the matching chair show? What do we stil
 
 @speaker-notes
 
-The left sequence for case A matches the reference. Compare it with the right chair model. The unchanged model is an analogy and does not establish unchanged expression or function.
+The sequence on the left matches the reference. So does the chair model on the right. We'd still need to test whether expression or function changed.
 
 === layout: big-image
 

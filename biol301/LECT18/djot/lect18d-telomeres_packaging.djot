@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain why the ends of linear chromosomes shorten during replication and how telomerase helps maintain them.
+- Explain why linear chromosome ends can shorten during replication. Explain how telomerase helps maintain them.
 - Compare DNA packaging in a circular bacterial chromosome and a linear eukaryotic chromosome.
-- Sequence the classic eukaryotic DNA packaging model and explain how compaction changes access without changing DNA amount.
+- Put the steps of the classic eukaryotic DNA packaging model in order. Explain how compaction changes access to the same DNA.
 
 @citation
 
@@ -51,7 +51,7 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 Imagine the terminal RNA primer is gone.
 
 1. Mark the gap it leaves.
-2. Look for a neighboring 3&prime; end that DNA polymerase could extend.
+2. Look for a neighboring 3&prime; end that DNA polymerase can extend.
 3. Compare the terminal gap with a gap between two fragments.
 
 @speaker-notes
@@ -68,11 +68,11 @@ Give 45 seconds to mark the gap and 30 seconds to compare or trace the ends solo
 
 @right
 
-The gap is at the new strand's 5' end. Unlike an internal gap, it has no upstream 3' OH for DNA polymerase to extend. The gap cannot be filled. Repeated rounds leave chromosome ends shorter.
+The gap is at the new strand's 5' end. An internal gap has an upstream 3' OH. The terminal gap has none, so DNA polymerase cannot fill it. Repeated rounds can leave chromosome ends shorter.
 
 @speaker-notes
 
-Before the reveal, have students point to the strand polarities and predict which end cannot be extended after primer removal. After the reveal, connect the missing upstream 3' OH to the terminal gap.
+Before the reveal, have students point to the 5' and 3' ends. Ask which end DNA polymerase cannot extend after the primer is removed. After the reveal, point out where an internal gap would have the 3' OH that the terminal gap lacks.
 
 === layout: two-panels
 
@@ -82,12 +82,12 @@ Before the reveal, have students point to the strand polarities and predict whic
 
 - Telomeres are DNA repeats at the ends of linear chromosomes.
 - They buffer nearby genes against loss.
-- Without replenishment, repeats shorten with division. Very short ends can lose protection.
+- Without replenishment, the repeats can shorten as cells divide. Very short ends can lose protection.
 - Telomere length alone cannot tell us a person's age.
 
 @right
 
-![Telomeric repeats extend beyond a nearby gene at both ends of a linear chromosome; spacing is schematic.](assets/lect18d-telomeres_packaging/telomere18-09-gene-buffer.svg)
+![A linear chromosome has one labeled gene and repeats at both ends. The spacing is schematic.](assets/lect18d-telomeres_packaging/telomere18-09-gene-buffer.svg)
 
 @speaker-notes
 
@@ -101,12 +101,12 @@ Point to the terminal repeat regions and nearby gene. Ask how the repeats buffer
 
 @caption
 
-*Where Are the Telomere Signals?* Point to where the bright signals cluster on the blue chromosomes. Use the image to describe location.
+*Where Are the Telomere Signals?* Point to the bright signals on the blue chromosomes. Describe where they cluster.
 
 
 @speaker-notes
 
-Invite students to locate the bright signals before naming them. Feedback: the signals appear at or near chromosome ends, where telomeres are located. Use this unaltered image for location only. It has no scale bar and no time series. Brightness does not establish telomere length or shortening.
+Ask students to find the bright signals before naming them. The signals appear at or near the chromosome ends, where we expect telomeres. Use the unaltered image to locate them. It has no scale bar and no time series. Brightness alone can't tell us how long the telomeres are or whether they are shortening.
 
 @citation
 
@@ -119,7 +119,7 @@ Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://ww
 @left
 
 - Telomerase carries an RNA template and adds repeats to the chromosome's 3&prime; end.
-- Extending this strand provides template for more DNA on the opposite strand.
+- The extended strand supplies a template for more DNA on the opposite strand.
 - Telomerase is often active in germ cells and embryos.
 
 @right
@@ -137,12 +137,54 @@ Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://ww
 @left
 
 - Critically short telomeres can lose protection or trigger cell-cycle arrest.
-- Many cancers maintain telomeres, often through telomerase. Maintenance lets a lineage keep dividing.
+- Many cancers maintain their telomeres, often using telomerase. That helps the cells keep dividing.
 - Would maintaining chromosome ends let a lineage divide longer? Which cell-cycle checks still matter?
 
 @right
 
 ![A qualitative plot contrasts telomere shortening in many somatic cells with possible telomere maintenance in cancer cells.](assets/lect18d-telomeres_packaging/chrom18-telomeres-cancer.drawn.svg)
+
+=== layout: big-image
+
+@image
+
+![Scatterplot of unitless relative telomere length (RTL) against age in years for 45 African grey parrots. Filled circles and a solid fit mark birds housed alone. Open circles and a dashed fit mark birds housed in pairs.](assets/lect18d-telomeres_packaging/aydinonat-2014-parrot-telomeres-fig1.png)
+
+@caption
+
+*Does an Older Parrot Always Have Shorter Telomeres?* One dot per bird. Filled = housed alone. Open = housed in pairs. Sketch two filled dots that test "always" (1 min). Compare or recheck, then revise.
+
+@citation
+
+Aydinonat et al. (2014), [PLOS ONE, Fig. 1](https://doi.org/10.1371/journal.pone.0093839.g001). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Read the axes aloud. Age is in years and RTL means relative telomere length. The study compares 45 captive African grey parrots, each measured once. The solid curve summarizes the filled dots (birds housed alone). The faint dashed curve summarizes the open dots (birds housed in pairs). The dagger marks birds that died during the study. For an oral reading, give filled-dot positions at about 6 years (RTL 1.0), 10 (0.5), 17 (1.0), and 25 (0.45). Allow 1 min to sketch two dots or describe their positions in words. Give 1 min to compare with a partner or recheck solo. Ask students to say which dot represents the older bird and which sits higher.
+
+=== layout: big-image
+
+@image
+
+![Scatterplot of relative telomere length against age. Both group fits decline with age. Two outlined filled dots mark birds at about 10 and 17 years. The older bird's dot sits higher.](assets/lect18d-telomeres_packaging/aydinonat-2014-parrot-telomeres-fig1.png)
+
+{color=red}
+outline: 28.0 71.4 4.2 5.2
+
+{color=red}
+outline: 39.5 29.3 4.2 5.3
+
+@caption
+
+*An Older Bird Can Have Longer Telomeres* The dot near age 17 is farther right and higher than the dot near age 10. Both curves slope down across birds, even with exceptions like this pair.
+
+@citation
+
+Aydinonat et al. (2014), [PLOS ONE, Fig. 1](https://doi.org/10.1371/journal.pone.0093839.g001). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use the final minute to compare the boxed dots and have students revise. The dot near 17 years is at RTL 1.0. The dot near 10 years is at RTL 0.5. Accept any filled pair with the older bird's dot higher. If someone reads a curve as one bird's history, point to the two dots and ask how many birds they represent. Measuring shortening within one bird would take repeated measurements. The study tracked survival after sampling, and each bird contributes a single telomere measurement to this plot. The dashed curve sits above the solid one where the groups overlap in age. Housing history was observed, so describe the difference as an association in this sample.
 
 === layout: section
 
@@ -169,7 +211,7 @@ OpenStax, _Biology 2e_, section 14.2.
 
 @left
 
-- [*Chromatin*]{color=red} is DNA and protein in the eukaryotic nucleus.
+- [*Chromatin*]{color=red} is the DNA and the proteins it is packaged with in a eukaryotic nucleus.
 - A [*nucleosome*]{color=red} has one DNA double helix wrapped around eight [*histones*]{color=red}.
 - Nucleosomes help chromatin fold into fibers.
 - About how many turns does DNA make around the histone core?
@@ -188,7 +230,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Pause for students to trace the gold and orange strands. The two visible arcs belong to the same DNA double helix, which makes about 1.65 turns around the histone core. The camera tips; the structure does not wrap or move.
+Pause for students to trace the gold and orange strands. Both arcs belong to the same DNA double helix. It makes about 1.65 turns around the histone core. The camera tips around the fixed structure.
 
 === layout: one-panel
 
@@ -204,7 +246,7 @@ Pause for students to trace the gold and orange strands. The two visible arcs be
 
 @body
 
-A eukaryotic cell has copied a chromosome. Before mitosis, it condenses. No DNA synthesis occurs between these observations.
+A eukaryotic cell has copied a chromosome. The chromosome condenses before mitosis. No DNA synthesis occurs between these observations.
 
 - Write yes or no: did DNA amount increase during condensation? Give one reason. Keep your first answer. (90 seconds)
 - Compare or check the timing on your own. Revise if needed. (90 seconds)
@@ -219,13 +261,13 @@ Have each student write a yes/no answer and a reason before discussion. Wait to 
 
 @body
 
-- DNA amount did not increase: the chromosome was already copied, with no DNA synthesis between observations.
+- The chromosome was already copied. DNA amount stayed the same because no DNA synthesis took place between observations.
 - The classic model packs the same DNA into nucleosomes, fibers, and looped domains.
 - Compaction can change DNA access. It does not add DNA.
 
 @speaker-notes
 
-Ask students to revise their reason using the timing evidence. DNA amount can double earlier, during S phase. This prompt compares two later observations of the already copied chromosome.
+Ask students to use the timing to revise their reason. DNA amount can double earlier, during S phase. We compared two points after the chromosome was already copied.
 
 === layout: one-panel
 
@@ -235,13 +277,13 @@ Ask students to revise their reason using the timing evidence. DNA amount can do
 
 A cell can copy DNA during S phase. The amount of DNA increases.
 
-After replication, chromosomes can condense for mitosis. With no new synthesis, the amount of DNA stays the same.
+After replication, chromosomes can condense for mitosis. The DNA amount stays the same if the cell makes no more DNA.
 
-Packing also changes which stretches of DNA proteins can reach. Keep accessibility separate from both DNA amount and chromosome thickness.
+Packing can change which stretches of DNA proteins can reach. Track DNA access separately from DNA amount and chromosome thickness.
 
 @speaker-notes
 
-Ask students which stage supplies the timing evidence. Use the same chromosome comparison to preview 24C: a change in packaging can change access at a region even at fixed DNA amount.
+Which stage tells us when the amount of DNA increased? Use the same chromosome comparison to preview 24C. Packing can change access to one region even when DNA amount stays fixed.
 
 === layout: subsection
 
@@ -253,13 +295,13 @@ Ask students which stage supplies the timing evidence. Use the same chromosome c
 
 @left
 
-![Measured lymphocyte telomere lengths and modeled percentile curves by age; telomere length is in kilobases, age is in years, and n equals 835 healthy individuals.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-panel.svg)
+![A plot shows lymphocyte telomere lengths in kilobases against age in years for 835 healthy individuals. Curves show estimated percentiles.](assets/lect18d-telomeres_packaging/chrom18-lymphocyte-panel.svg)
 
 @right
 
 - Horizontal axis: age (years)
 - Vertical axis: telomere length (kb)
-- Each point is a cross-sectional measurement.
+- Each point shows one person's telomere measurement at one age.
 
 Compare people of similar age before comparing age groups.
 
@@ -283,7 +325,7 @@ Compare people of similar age before comparing age groups.
 - *700 nm:* one condensed chromatid
 - *1,400 nm:* two sister chromatids at metaphase
 
-ChromEMT found irregular 5-24 nm chains even in the mitotic cells studied.
+ChromEMT showed irregular chains 5-24 nm wide in the cells studied, even during mitosis.
 
 @citation
 
@@ -310,7 +352,7 @@ Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
   - Chromatid
   - Chromosome
 
-This classic textbook model is not a universal, directly observed pathway.
+The classic model shows proposed levels. Cells can pack chromatin in other ways.
 
 === layout: one-panel
 # Order the Structures by Scale
@@ -343,9 +385,9 @@ This classic textbook model is not a universal, directly observed pathway.
 
 @body
 
-- Telomeres buffer genes at linear chromosome ends; telomerase can extend them.
+- Telomeres buffer genes at linear chromosome ends. Telomerase can extend the repeats.
 - Telomerase is often active in germ cells and can be active in cancer cells.
-- Histones and nucleosomes compact DNA. Higher-order organization is dynamic, not a universal 30-nm-to-loop ladder.
+- DNA wraps around histones to form nucleosomes. Beyond nucleosomes, chromatin packing can vary.
 
 === layout: theend
 

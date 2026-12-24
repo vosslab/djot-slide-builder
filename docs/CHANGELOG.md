@@ -2,6 +2,16 @@
 
 ### Additions and New Features
 
+- Add 12 BIOL 301 Thursday figure-reading exercises using research graphs tied to the day's lecture.
+- Record the instructor's graphical literacy preference and document a worked figure-reading
+  activity in the [slide pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#read-a-research-graph).
+- Show origin opening and helicase loading in BIOL 301 Lecture 18C. Refresh the later
+  fork loop and the one-turn comparison while keeping the practice edition separate.
+
+- Require BIOL 301 students to run their chosen W2 paper through Paper snapshot. The instructor
+  checks the submitted paper with the same tool.
+- Review all 99 BIOL 301 Djot masters and revise slide text for shorter sentences and a direct
+  teaching voice.
 - Integrate a portable concept-map gallery into `concept-maps`, with CSV copies, verified
   article links, definitions, and clear course and archive text.
 - Move 24 worked BIOL 301 W1 abstract maps and their glossaries into the Djot writing materials. Document Concept Map Maker import and rendering steps, and expand the tomato example's method and finding branches.
@@ -81,6 +91,11 @@
 
 ### Fixes and Maintenance
 
+- Correct the 12B electron-transfer diagrams. Show Complexes I and II feeding coenzyme Q separately,
+  with electrons from succinate passing through bound FAD in Complex II.
+- Clarify the 16B autophagy restoration check and the 16C C4 and CAM photosynthesis tradeoffs.
+- Align the E, P, and A labels in the 22D ribosome recap and give the amino-acid-bearing A-site tRNA
+  the UCU anticodon.
 - Replace 06D and 08B links to historical shared class slides with peer checks, preserving
   instructor links.
 - Clear obsolete scratch renders, builds, and caches while retaining unique archived sources

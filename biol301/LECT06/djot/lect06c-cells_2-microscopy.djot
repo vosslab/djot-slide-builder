@@ -102,7 +102,7 @@ Ask students to revise using the distance between the features and how each imag
 
 @caption
 
-*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m. Take 45 seconds to choose and explain how you used the ruler. Compare or self-check (30 s).
+*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m. Take 45 seconds to write your choice and how you used the ruler. Compare or self-check (30 s).
 
 @citation
 
@@ -250,7 +250,7 @@ Paul Appleton, University of Dundee, CC BY 4.0, [Wellcome Collection source](htt
 
 @speaker-notes
 
-Different labels let you tell selected structures apart in the same cell. The colors mark fluorescence signals. The tissue has its own natural colors. Use a key to identify which structures the labels mark.
+Different labels let you tell selected structures apart in the same cell. The colors mark fluorescence signals. Use a key to identify the labeled structures.
 
 === layout: one-panel
 # Confocal Microscopy
@@ -291,7 +291,7 @@ The model illustrates rejection of out-of-focus light; the *E. coli* micrograph 
 
 @left
 
-![Original confocal optical-sectioning model showing the pinhole rejecting out-of-focus light](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
+![Confocal diagram showing a pinhole that blocks out-of-focus light.](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
 
 The pinhole lets fluorescence from the selected focal plane pass through. It blocks out-of-focus light. The diagram is a schematic.
 
@@ -303,6 +303,50 @@ The pinhole lets fluorescence from the selected focal plane pass through. It blo
 
 Equipment photograph: Mark, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [source](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg). The source image is unaltered.
 
+=== layout: big-image
+
+@image
+
+![Panel A shows six confocal slices of fluorescent M6 nuclei at different pressures. The scale bar is 5 micrometers. In B, circles for M6 and diamonds for NIH3T3 plot mean nuclear volume in cubic micrometers against external osmotic pressure in megapascals. Dashed lines are model fits.](assets/lect06c-cells_2-microscopy/khavari-ehrlicher-2019-nuclear-volume-fig1.png)
+
+@caption
+
+Find the first and last M6 circles in B. *Which slices in A share their pressures?* Mark both matches (45 s).
+
+@citation
+
+Khavari and Ehrlicher (2019), [PLOS ONE, Fig. 1](https://doi.org/10.1371/journal.pone.0221753.g001). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 25 seconds to connect the confocal pinhole to the slices of fluorescent M6 nuclei in A. The researchers applied different osmotic pressures outside cultured cells. In B, read the axes aloud and identify the M6 circles. The slices are labeled with the same pressure unit as the graph's horizontal axis. Give students 45 seconds to mark or write the two matches. Give 55 seconds to compare with a partner or recheck solo. Ask students to point to the pressure that supports each match.
+
+For students working without the plot, give the pressure labels from A in reading order: 0.764, 0.920, 1.057, 1.756, 3.030, and 4.977 MPa. The first and last M6 circles in B are at about 0.76 and 4.98 MPa. Ask students to match them by the shared pressure.
+
+=== layout: big-image
+
+@image
+
+![The leftmost M6 circle at about 0.8 megapascals matches the pressure on the upper-left confocal slice. The rightmost M6 circle at about 5 megapascals matches the lower-right slice. The M6 circles sit lower on the nuclear volume axis at higher pressures. Each circle shows the average of volumes estimated from confocal stacks.](assets/lect06c-cells_2-microscopy/khavari-ehrlicher-2019-nuclear-volume-fig1.png)
+
+{color=black}
+arrow: 73 11 67.5 15.8
+
+{color=black}
+arrow: 98 55 94.3 66
+
+@caption
+
+First circle, top-left slice. Last circle, bottom-right slice. Stacks give nuclear volume estimates. The mean falls as pressure rises.
+
+@citation
+
+Khavari and Ehrlicher (2019), [PLOS ONE, Fig. 1](https://doi.org/10.1371/journal.pone.0221753.g001). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Take 45 seconds to point from the upper-left slice to the leftmost M6 circle, then from the lower-right slice to the rightmost M6 circle. Each match uses a shared pressure. The circles summarize groups of cells at those pressures. A single slice near the edge of a large nucleus can look small. A stack samples each nucleus at multiple depths for a volume estimate. Give students 20 seconds to revise their matches or add what a stack measures. Take 20 seconds for transfer. Ask students to trace the NIH3T3 diamonds and describe how average nuclear volume changes with pressure in that cell line.
+
 === layout: two-panels
 # Super-Resolution: Which View Shows More Detail?
 
@@ -312,7 +356,7 @@ Equipment photograph: Mark, [CC BY-SA 2.0](https://creativecommons.org/licenses/
 
 @right
 
-![Original generic schematic of patterned illumination, a fluorescent sample, and signal detection](assets/lect06c-cells_2-microscopy/superresolution-system.drawn.svg)
+![Schematic of patterned light illuminating a fluorescent sample and a detector collecting the signal.](assets/lect06c-cells_2-microscopy/superresolution-system.drawn.svg)
 
 ![Gated-STED fluorescence image of a human kidney cell; the source reports an image width of 33 micrometers but no scale bar](assets/lect06c-cells_2-microscopy/method-sted-kidney-cell.jpg)
 
@@ -330,7 +374,7 @@ STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar
 
 @left
 
-A toy microscope gives nearly the same magnification as a college microscope. Why does the college microscope cost more?
+A toy microscope gives nearly the same magnification as a college microscope. What's the main reason the college microscope costs more?
 
 - A) The toy microscope has less precise focus control.
 - B) It magnifies well but has low resolution and poor image quality.
@@ -339,7 +383,7 @@ A toy microscope gives nearly the same magnification as a college microscope. Wh
 
 @right
 
-![Original schematic illustration of a toy microscope](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
+![Drawing of a toy light microscope.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
 
 => appear
 [Answer\: B]{color=red}
@@ -364,14 +408,13 @@ A toy microscope gives nearly the same magnification as a college microscope. Wh
 
 @left
 
-- Capable of looking at very small things
 - A typical light microscope resolves details about 200 nm apart.
 - Electron microscopes use electrons with much shorter wavelengths than visible light.
 - Some electron microscopes resolve sub-nanometer details. The practical limit depends on the instrument and specimen.
 
 @right
 
-![Original schematic of an electron microscope column and control console, without a specific make or model](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
+![Diagram of an electron microscope column beside its control console.](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
 
 === layout: one-panel
 # Label the Electron Microscope
@@ -397,7 +440,7 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @body
 
-![Original schematic of an electron microscope installation with a researcher shown for scale](assets/lect06c-cells_2-microscopy/tem-facility.drawn.svg)
+![Diagram of an electron microscope installation with a researcher standing beside it for scale.](assets/lect06c-cells_2-microscopy/tem-facility.drawn.svg)
 
 === layout: two-over-one-panels
 
@@ -405,11 +448,11 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @top-left
 
-![Original schematic of a modular, enclosed cryo-electron microscope](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
+![Diagram of the joined modules that enclose a cryo-electron microscope.](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
 
 @top-right
 
-![Original schematic view into an electron microscope service bay](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
+![Diagram looking into the service bay of an electron microscope.](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
 
 @bottom
 
@@ -420,11 +463,11 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @top-left
 
-![Original schematic of a modular, enclosed cryo-electron microscope](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
+![Diagram of the joined modules that enclose a cryo-electron microscope.](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
 
 @top-right
 
-![Original schematic view into an electron microscope service bay](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
+![Diagram looking into the service bay of an electron microscope.](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
 
 @bottom-left
 
@@ -533,7 +576,7 @@ Darren J. Obbard, *Drosophila melanogaster*, CC BY-NC 4.0, [source](https://obba
 
 @right
 
-![Original schematic shows aligned sections assembled into a depth stack; section spacing is exaggerated and not to scale](assets/lect06c-cells_2-microscopy/serial-section-stack-concept.png)
+![Aligned tissue sections stack into a 3D volume. The gaps between sections are exaggerated.](assets/lect06c-cells_2-microscopy/serial-section-stack-concept.png)
 
 @citation
 
@@ -649,7 +692,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @right
 
-![Original labeled schematic of a rod-shaped bacterium, including cell envelope, nucleoid, ribosomes, fimbriae, and flagellum](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
+![Diagram of a rod-shaped bacterium with a labeled cell envelope, nucleoid, ribosomes, fimbriae, and flagellum.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 === layout: two-panels
 
@@ -657,7 +700,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @left
 
-![Original focused schematic of a typical bacterial cell envelope and DNA-containing nucleoid without a nuclear envelope](assets/lect06c-cells_2-microscopy/bacterial-envelope-focus.drawn.svg)
+![Diagram of a typical bacterial envelope with DNA in the nucleoid. The DNA has no nuclear envelope around it.](assets/lect06c-cells_2-microscopy/bacterial-envelope-focus.drawn.svg)
 
 @right
 
@@ -675,7 +718,7 @@ The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry
 
 @left
 
-![Original unlabelled bacterial cell cross-section model showing DNA and ribosomes within the cell boundary](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
+![Unlabeled cross-section diagram of a bacterium with DNA and ribosomes inside its cell boundary.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
 ![SEM image of *Escherichia coli* with the source 10 micrometer scale bar intact](assets/lect06c-cells_2-microscopy/ecoli-sem.jpg)
 
 @right
@@ -691,7 +734,7 @@ SEM: Gregory and Marshall, CC BY 4.0; model: BIOL 301.
 
 SEM: David Gregory and Debbie Marshall, Wellcome, CC BY 4.0: https://wellcomecollection.org/works/mp4spdb8. Schematic: BIOL 301 course artwork.
 
-The model and SEM show separate examples. Use the SEM to examine the surface. Capsules, fimbriae, and flagella vary among bacteria.
+The model and SEM show separate examples. Use the model to look at internal structures and the SEM to look at the surface. A bacterium may lack a capsule, fimbriae, or flagella.
 
 Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the distinction in 08B. A thylakoid is an internal membrane. A chloroplast is a eukaryotic organelle.
 
@@ -716,7 +759,7 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the dist
 
 @left
 
-![Original schematic of an animal eukaryotic cell, with the plasma membrane, nucleus, and organelles labeled](assets/lect06c-cells_2-microscopy/eukaryotic-cell-model.drawn.svg)
+![Animal cell diagram with labels for the plasma membrane, nucleus, and organelles.](assets/lect06c-cells_2-microscopy/eukaryotic-cell-model.drawn.svg)
 
 @right
 
@@ -739,7 +782,7 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the dist
 
 @body
 
-![Original membrane cross-section model showing the phospholipid bilayer and associated proteins](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
+![Cross-section diagram of the phospholipid bilayer and its associated proteins.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
 === layout: two-panels
 
@@ -747,11 +790,11 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the dist
 
 @left
 
-![Freeze-fracture TEM of yeast plasma-membrane ridges with a justified 1 micrometre scale bar](assets/lect06c-cells_2-microscopy/emlab-membrane-tem.image.svg)
+![Freeze-fracture TEM of ridges on a yeast plasma membrane. The scale bar is 1 micrometer.](assets/lect06c-cells_2-microscopy/emlab-membrane-tem.image.svg)
 
 @right
 
-![Original labeled phospholipid bilayer model with hydrophilic heads, hydrophobic tails, proteins, and carbohydrate side chains](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
+![Bilayer diagram with labels for the hydrophilic heads, hydrophobic tails, proteins, and carbohydrate side chains.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
 - Freeze-fracture TEM reveals ridges on the yeast plasma-membrane surface.
 - The model shows a bilayer in section. Compare its labeled layers with the TEM surface view.

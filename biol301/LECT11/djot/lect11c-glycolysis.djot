@@ -77,7 +77,7 @@ hidden: true
 
 @body
 
-![The stages of cellular respiration show carbon flow through glycolysis, pyruvate oxidation, and the citric acid cycle. NADH and FADH2 carry electrons to oxidative phosphorylation.](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
+![Carbohydrates, glycerol, and some amino acids feed into glycolysis. Some amino acids also enter at pyruvate oxidation or the citric acid cycle. Fatty acids feed into the cycle. Oxidative phosphorylation follows.](assets/lect11c-glycolysis/openstax-cellular-respiration-stages.png)
 
 @citation
 
@@ -148,7 +148,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 - NAD^+^ is a coenzyme that accepts electrons from organic compounds.
 - NAD^+^ acts as an oxidizing agent in respiration because it accepts electrons.
-- NADH carries those high-energy electrons to the electron transport chain. Their transfer releases energy that helps power ATP synthesis.
+- NADH carries those high-energy electrons to the electron transport chain. Their transfer releases energy that helps power ATP synthesis. NADH is an electron carrier, not ATP.
 
 === layout: section
 
@@ -252,7 +252,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is one of our protein examples in the BIOL 301 semester-long sequencing project.
+GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is a protein example in the BIOL 301 semester-long sequencing project.
 
 === layout: one-panel
 
@@ -826,7 +826,7 @@ hidden: true
 
 ![The coupled route uses GAP oxidation and a thioester intermediate to enable 1,3-bisphosphoglycerate formation](assets/lect11c-glycolysis/thioester-coupling.drawn.svg)
 
-GAP oxidation forms a thioester intermediate. This intermediate helps drive formation of the high-energy phosphate product, 1,3-bisphosphoglycerate.
+GAP oxidation supplies energy to form 1,3-bisphosphoglycerate, a high-energy phosphate product. A thioester intermediate couples the two reactions.
 
 === layout: section
 
@@ -857,7 +857,7 @@ Give students one minute to write a comparison. Have them compare with a partner
 
 ![Step 7 transfers phosphate from 1,3-bisphosphoglycerate to ADP, forming ATP](assets/lect11c-glycolysis/openstax-stage07-focus.image.svg)
 
-1,3-BPG hydrolysis releases more free energy than ATP hydrolysis. 1,3-BPG transfers a phosphate to ADP to make ATP.
+Under standard conditions, 1,3-BPG hydrolysis releases more free energy than ATP hydrolysis. 1,3-BPG transfers a phosphate to ADP to make ATP.
 
 @citation
 
@@ -895,7 +895,7 @@ Step 9: Enolase. Two 2-phosphoglycerate molecules enter per glucose. Follow the 
 
 @body
 
-- In step 9, enolase removes water from 2-phosphoglycerate. The phosphate stays attached to PEP.
+- In step 9, enolase removes water from 2-phosphoglycerate to make PEP. The phosphate stays attached to PEP.
 - Step 9 makes no ATP. In step 10, pyruvate kinase transfers PEP's phosphate to ADP to make ATP.
 - Phosphofructokinase at step 3 is the main rate-limiting control point, not enolase at step 9.
 
@@ -928,7 +928,7 @@ Give students one minute to write. Have them compare with a partner before revea
 
 ![Step 10 transfers phosphate from PEP to ADP to form ATP and pyruvate](assets/lect11c-glycolysis/openstax-stage10-focus.image.svg)
 
-PEP hydrolysis releases more free energy than ATP hydrolysis. PEP transfers a phosphate to ADP to make ATP.
+Under standard conditions, PEP hydrolysis releases more free energy than ATP hydrolysis. PEP transfers a phosphate to ADP to make ATP.
 
 @citation
 

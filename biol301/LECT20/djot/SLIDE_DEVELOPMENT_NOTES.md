@@ -88,6 +88,32 @@ The grapefruit example separates Ruby Red's spontaneous bud sport from chemical 
 title, "What Does Fruit Color Tell Us?", introduces the visual example; it makes no count claim
 about grapefruit varieties.
 
+### Thursday graph activity
+
+"Did the Gap in Earworm Damage Grow or Shrink?" and "The Damage Gap Narrowed" follow
+"Two Lines, One Association" on the live April 8 route, before "GMOs and Pesticide Use."
+The preceding USDA graph compares insecticide use. The new activity compares earworm damage
+across 50 Maryland sweet corn plantings with paired Bt and matched non-Bt plots and no insecticide.
+In panel A, students trace the black lines and compare how far apart they are at the two ends.
+Give 90 seconds to write which line accounts for the change, 60 seconds to compare or recheck
+solo, and 60 seconds for feedback and revision. The rising Bt line closes some of the gap with
+the nearly flat non-Bt line. Bt ears still show a lower share of earworm damage on the 2016 fit.
+Harvest weight and the cause of the narrowing require other evidence.
+
+Galen P. Dively, P. Dilip Venugopal, and Chad Finkenbinder (2016), “Field-Evolved
+Resistance in Corn Earworm to Cry Proteins Expressed by Transgenic Sweet Corn,” *PLOS ONE*
+11(12), e0169115. [Article DOI 10.1371/journal.pone.0169115](https://doi.org/10.1371/journal.pone.0169115).
+[Figure 2 and legend](https://doi.org/10.1371/journal.pone.0169115.g002).
+The [article copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169115#abstract0)
+links [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure 2 contains the
+authors' field measurements and fitted trends and carries no separate credit or exception.
+The [2017 correction](https://doi.org/10.1371/journal.pone.0183637) swaps two transformation
+labels in supplementary Table 2 and leaves Figure 2 in place. The local
+`assets/lect20b-gmo/dively-2016-sweet-corn-earworm-fig2.png` is the complete, byte-identical
+[publisher PNG](https://journals.plos.org/plosone/article/figure/image?download&size=large&id=10.1371/journal.pone.0169115.g002).
+Both slides use all four panels at their original proportions. The prompt names panel A and
+gives the circle/square key. The speaker notes describe the axes and line positions for access.
+
 ## [lect20c-rna_processing.djot](lect20c-rna_processing.djot)
 
 OpenStax *Biology 2e* section 15.4, "RNA Processing in Eukaryotes," supports 5' capping, 3' poly-A addition, intron removal, exon joining, and the RNA/protein composition of spliceosomes. The lecture does not use the reading to claim every alternatively spliced product is functional.

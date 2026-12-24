@@ -8,8 +8,16 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
-- This year I will run W2 papers through my research-paper analyzer,
-  [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/) (December 23, 2026).
+- For W2, students must run their chosen paper through my research-paper analyzer,
+  [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). I'll run it too
+  (December 23, 2026).
+- Use my preference for short sentences (December 23, 2026).
+- I'd love to do more to promote graphical literacy (graphicacy) in my courses. Start with BIOL 301.
+  On each teaching Thursday, have students interpret a real graph from a paper that connects to
+  that day's lecture (December 23, 2026).
+- I want more figure reading. Keep the focus on what students can see in the graph, with formal
+  statistics secondary. For ideas, use my local `~/MARKDOWN_BOOKS/science_communication/` and
+  `~/MARKDOWN_BOOKS/information_design/` collections (December 23, 2026).
 - I want coherent general-biology coverage and learning objectives, but am not beholden to
   particular content. OpenStax Biology 2e and Campbell 12e are benchmarks, not authorities
   (December 23, 2026).

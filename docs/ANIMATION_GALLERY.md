@@ -20,11 +20,12 @@ See the [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md) for classroom
 | [21C](../biol301/LECT21/djot/lect21c-translation_2-trna.djot) | [1EHZ](../biol301/LECT21/djot/assets/lect21c-translation_2-trna/1ehz-two-sites.animated.webp) | Locate the anticodon and CCA end of yeast phenylalanine tRNA. The neighboring example uses alanine tRNA. |
 | [25B](../biol301/LECT25/djot/lect25b-post-translation.djot) | [1UBQ](../biol301/LECT25/djot/assets/lect25b-post-translation/1ubq-tail.animated.webp) | Follow the sequence trace toward the tail, then read the adjacent linkage diagram. |
 
-The [18C replication-fork animation](../biol301/LECT18/djot/assets/lect18c-dna_replication/replication-fork.animated.webp)
-is a separate schematic process illustration. After drawing feedback, students predict the effect
-of constrained DNA twist on slide 20, watch the 14-second loop on slide 21 and compare the one-turn
-bracket at 7.7 and 10.4 seconds, then use slide 22 for feedback. Its DNA is drawn. Separate views
-of DnaB helicase (4ESV) and the DNA gyrase binding and cleavage core (6RKS) appear in the scene.
+In 18C, [origin opening](../biol301/LECT18/djot/assets/lect18c-dna_replication/replication-origin.animated.webp)
+on slide 12 shows how two helicases load onto opposite strands. After drawing feedback,
+students predict what happens to twist on slide 21. In the
+[fork animation](../biol301/LECT18/djot/assets/lect18c-dna_replication/replication-fork.animated.webp)
+on slide 22, compare the bracket at 8.3 and 11 seconds. Use slide 23 for feedback.
+Both clips combine drawn DNA with DnaB helicase (4ESV). The fork adds a gyrase core (6RKS).
 See the [18C source deck](../biol301/LECT18/djot/lect18c-dna_replication.djot) and its
 [development notes](../biol301/LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) for placement and sources.
 
@@ -48,7 +49,7 @@ To rebuild the player, process activity, and still sheet, install ReportLab and 
 [make_molecules.py](../biol301/practice/make_molecules.py) recipe. It always builds the still
 sheet and requires original PNG frames for the selected stills, plus `animation.mp4` and
 `poster.webp` for all 12 fixed views. Build the upstream quaternary and showcase outputs first.
-The matching 18C fork animation, poster, and two stills are kept in
+The earlier practice edition of the fork animation, poster, and two stills are kept in
 `biol301/practice/replication_fork/`. The newer upstream fork has different timing and labels.
 
 ```bash

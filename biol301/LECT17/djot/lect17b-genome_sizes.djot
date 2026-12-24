@@ -48,7 +48,7 @@ I want a number for the first claim and a result for the second. Take one quick 
 - Genome: the complete set of DNA, including genes and noncoding regions.
 - Chromosome number: how many chromosomes are in the specified set.
 - Genome size: the amount of DNA in one complete set. Mbp means million base pairs.
-- Protein-coding gene count: how many genes encode proteins in the reference annotation.
+- Protein-coding gene count: how many genes the reference annotation lists as encoding proteins.
 
 @speaker-notes
 
@@ -150,7 +150,7 @@ Base count, gene count, and expressed products answer three different questions.
 
 @body
 
-![The rods show typical chromosome counts: 46 in 23 pairs for humans and 40 in 20 pairs for house mice. Rods show counts only.](assets/lect17b-genome_sizes/17B-slide-18.drawn.svg)
+![Typical chromosome counts are 46 in 23 pairs for humans and 40 in 20 pairs for house mice. The rods show counts only.](assets/lect17b-genome_sizes/17B-slide-18.drawn.svg)
 
 @citation
 

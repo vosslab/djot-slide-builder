@@ -4,6 +4,28 @@
 
 ## [lect08b-chap_27-microbiol.djot](lect08b-chap_27-microbiol.djot)
 
+- Lake Averno graph exercise. “Do Bacteria and Archaea Peak at the Same Depth?” and “Both
+  Groups Peak at the Bottom Sample” follow “Why Is the Water Pink?” in the Environment section.
+  Students use Fig. 4a to trace the longest upper bar (teal, bacteria) and the longest lower bar
+  (orange, archaea) to the depth axis. Both are at 34 m, just above the 35 m tick. The 24 m
+  archaeal bar is a smaller local high. The comparison covers the sampled depths in one lake on
+  one date. An editable arrow on the feedback slide points toward the longest upper bar, and
+  the notes direct the instructor to the lower bar in the same pair and include a comparison
+  within the 24 m pair during feedback. The 75/75/60-second sequence adapts Barkley and Major
+  (2018), *Interactive Lecturing*, ALT 19, “Think-Pair-Share.”
+- Figure source. Franco Tassi, Stefano Fazi, Simona Rossetti, Paolo Pratesi, Marco Ceccotti,
+  Jacopo Cabassi, Francesco Capecchiacci, Stefania Venturi, and Orlando Vaselli (2018),
+  [“The biogeochemical vertical structure renders a meromictic volcanic lake a trap for geogenic CO₂ (Lake Averno, Italy)”](https://doi.org/10.1371/journal.pone.0193914),
+  *PLOS ONE* 13(3), e0193914, [Fig. 4](https://doi.org/10.1371/journal.pone.0193914.g004).
+  The figure and legend document the authors' measurements. The
+  [publisher copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193914)
+  links to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  `assets/lect08b-chap_27-microbiol/tassi-2018-lake-averno-fig4.png` is the full, unchanged
+  [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0193914.g004&size=large).
+- Standalone follow-up. Show Fig. 4a and point out the pairs at 24 m and 28 m. Describe their bar
+  lengths aloud or in text if needed. Give students 2 minutes alone to write or type whether
+  both groups change in the same direction between these samples. Then give 1 minute to check
+  and revise. Both bars are shorter at 28 m, indicating lower concentrations for both groups.
 - Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018),
   section 22.1, "Prokaryotic Diversity," for habitat and diversity framing. Section 22.2,
   "Structure of Prokaryotes: Bacteria and Archaea," supports shape and cell walls. Section 22.3,

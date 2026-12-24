@@ -211,7 +211,7 @@ Ask students to mark both light inputs and use a different arrow for electrons. 
 
 @question
 
-About what percentage of sunlight energy reaching a crop ends up stored in biomass over a growing season?
+A crop receives sunlight over a growing season. About what percentage of that energy ends up stored in crop biomass?
 
 - A. 50%
 - B. 35%
@@ -226,7 +226,7 @@ About what percentage of sunlight energy reaching a crop ends up stored in bioma
 
 @body
 
-D (1%) is the closest choice. This estimate of photosynthetic energy conversion efficiency compares energy stored in crop biomass with incoming sunlight energy over a growing season. Values are often a few percent or less. They vary with crop, location, and conditions. Leaf absorption measures how many photons a leaf captures. Too little light limits photosynthesis. Too much light can slow photosynthesis and damage photosynthetic machinery.
+D (1%) is the closest choice. To estimate photosynthetic energy conversion efficiency, compare the energy stored in crop biomass with the sunlight energy reaching the crop. Over a growing season, values are often a few percent or less. They vary with crop, location, and conditions. Leaf photon absorption measures the share of arriving photons the leaf captures. Too little light limits photosynthesis. Too much light can slow photosynthesis and damage photosynthetic machinery.
 
 @speaker-notes
 
@@ -236,13 +236,51 @@ The drop in photosynthesis under excess light is photoinhibition. Damage from re
 
 (Ort et al., 2015).
 
+=== layout: big-image
+
+@image
+
+![Net CO2 uptake versus light intensity in four amaranths. Filled circles mark A. hybridus. At light intensities of 0, 500, 1000, and 1500 micromoles of photons per square meter per second, those circles give about minus 2, 19, 24, and 27 micromoles of CO2 per square meter per second, respectively.](assets/lect13d-photo3-light_reactions/osei-kwarteng-2022-amaranth-light-response-fig2.png)
+
+@caption
+
+*When Does More Light Help Most?* Trace the filled circles. Where does net CO~2~ uptake rise fastest? Sketch or describe the change (90 s).
+
+@citation
+
+Osei-Kwarteng et al. (2022), [PLOS ONE, Fig. 2](https://doi.org/10.1371/journal.pone.0270674.g002). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Point to PPFD on the horizontal axis. It measures how much light reaches the leaf. P~N~ on the vertical axis marks net CO~2~ uptake. At zero light, find the lowest symbol. The black circle peeks out below the open triangle. Near 500 and farther right, find the black rounded tops above the open triangles. Give 90 seconds to sketch the shape or describe the two regions in words. Give 60 seconds to compare or recheck solo and revise before the reveal. Have students point to the marks that support their reading.
+
+For students working without the plot, read four filled-circle points at equal light intervals. At 0, 500, 1000, and 1500 micromoles of photons per square meter per second, mean net uptake is about minus 2, 19, 24, and 27 micromoles of CO~2~ per square meter per second, respectively. Ask where the same increase in light gives the most extra uptake.
+
+=== layout: big-image
+
+@image
+
+![Filled circles for A. hybridus climb sharply from zero light to about 500 on the horizontal axis and rise more gently toward 1500.](assets/lect13d-photo3-light_reactions/osei-kwarteng-2022-amaranth-light-response-fig2.png)
+
+@caption
+
+*More Light Helps Most at Low Light.* The filled circles climb steeply on the left and rise more gently on the right. Added light gives an already well-lit leaf a smaller boost in net CO~2~ uptake.
+
+@citation
+
+Osei-Kwarteng et al. (2022), [PLOS ONE, Fig. 2](https://doi.org/10.1371/journal.pone.0270674.g002). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 60 seconds for feedback, revision, and transfer. If students point to the highest dot, trace how the steep rise on the left bends into a gentler rise. The circles still climb at the bright end. Below zero in darkness means the leaf releases CO~2~ overall, consistent with respiration. These are leaf measurements in a chamber. Explaining what makes the rise slow would take more evidence. Ask students to revise their sketch or wording to show the change. Then trace the open circles for _A. dubius_. Ask where that species gains the most from added light.
+
 === layout: section
 
 # Study Pigments, Fluorescence, And Photosystems
 
 @speaker-notes
 
-Use the following models to study examples of excitation, fluorescence, and the reaction center. In the live block, continue to Key Takeaways after the crop-biomass feedback.
+Use the following models to study examples of excitation, fluorescence, and the reaction center. In the live block, continue to Key Takeaways after More Light Helps Most at Low Light.
 
 === layout: two-panels
 
@@ -390,7 +428,7 @@ Point to P680 and the primary electron acceptor. Ask students to trace the excit
 
 ![Energy moves among antenna pigments toward P680, then an electron leaves for an acceptor](assets/lect13d-photo3-light_reactions/antenna-energy-transfer.drawn.svg)
 
-Excitation energy moves downhill among pigments. Each electron stays with its pigment until transfer at the reaction center.
+Excitation energy moves downhill among pigments. Electrons stay with the antenna pigments. At the reaction center, an excited electron moves to the acceptor.
 
 === layout: bookend
 

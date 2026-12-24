@@ -137,6 +137,25 @@ partner, or check their own written evidence. The question sequence follows Bark
   materials. [3SN6 assembly](https://www.rcsb.org/structure/3SN6),
   [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs),
   [original structure paper](https://doi.org/10.1038/nature10361).
+- **15C, Does the Odorant Alone Trigger a Response? and The Receptor Lets These Cells Respond.**
+  The Thursday graph exercise follows the olfactory cascade and precedes *Order These GPCR Steps*.
+  Students trace both lines in the top-middle plot for 90 seconds and write how the responses
+  change. They compare or recheck for 60 seconds and revise. On each slide, one editable transparent
+  outline surrounds the 1A1 label to locate the correct panel. The printed mock label is in the
+  top-left plot. In the top-middle plot, the mock line runs close to the horizontal axis. Feedback
+  and transfer take 60 seconds. The reporter's rising light output supports a receptor-dependent
+  response in cultured cells. Perceived odor strength and neuronal ion flow would need separate
+  measurements.
+  Naoko Saito, Emi Yamano, Akira Ishii, Masaaki Tanaka, Junji Nakamura, and Yasuyoshi Watanabe
+  (2018), "Involvement of the olfactory system in the induction of anti-fatigue effects by
+  odorants," *PLOS ONE* 13(3), e0195263. The complete 1,951 x 1,387 PNG is unchanged in
+  `assets/lect15c-cell_comm_2-reception/saito-2018-odor-receptor-response-fig3.png`.
+  Figure 3 reports the authors' measurements and carries the article's CC BY 4.0 terms. The figure
+  and legend have no separate credit or restriction.
+  [Article DOI 10.1371/journal.pone.0195263 and copyright statement](https://doi.org/10.1371/journal.pone.0195263),
+  [Figure 3 legend](https://doi.org/10.1371/journal.pone.0195263.g003),
+  [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0195263.g003&size=large),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **15D, Where Does the Calcium Signal Stop?** The hypothetical state of the ER channel tests
   which effects can disappear after PLC has already made IP3 and DAG. The earlier exact
   textbook Figure 9.13 stays in the live sequence, credited with its NonCommercial and

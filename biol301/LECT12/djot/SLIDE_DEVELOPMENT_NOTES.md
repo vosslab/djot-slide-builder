@@ -6,7 +6,12 @@
 
 ### December 2026 fresh course pass
 
-- "Which Sample Still Uses Oxygen?" and the timed BPQ-adapted prompt use authored
+- The course drawings `electron-transport.drawn.svg` and `redox-route.drawn.svg`
+  show Complexes I and II feeding coenzyme Q independently. The membrane map
+  shows proton pumping at Complexes I, III and IV. The free-energy diagram
+  shows the overall descent from each donor to oxygen. Its point heights are
+  schematic. The adjacent table gives representative reduction potentials.
+- "Which Sample Uses More Oxygen Than the Control?" and the timed BPQ-adapted prompt use authored
   relative model values for matched preparations. Oxygen use is a proxy for
   electron flow to oxygen in this model. The 45/60/30-second commitment,
   comparison and revision are unchanged. The new feedback names both model

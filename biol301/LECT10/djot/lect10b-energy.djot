@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Classify catabolic and anabolic, kinetic and potential, and exergonic and endergonic examples.
+- Tell catabolic from anabolic, kinetic from potential, and exergonic from endergonic in examples.
 - State the two thermodynamic laws and apply them to living organisms.
-- Use &#916;G to predict net direction. Explain why it cannot give reaction rate.
+- Use &#916;G to predict net direction. Explain why &#916;G can't give you the rate.
 - Calculate net &#916;G for ATP-coupled reactions and explain how coupling powers cellular work.
 
 @citation
@@ -43,7 +43,7 @@ Which feature is the same in both paths? Which path has the smaller barrier? Wri
 
 @speaker-notes
 
-Ask students to mark the start-to-end vertical change and the start-to-peak rise separately. Read out the axis and path comparisons for learners using the text description. Pause before advancing. The horizontal axis is reaction progress.
+Ask students to mark two changes in height. First, go from the start to the end. Then go from the start to the peak. Read the axes aloud and describe the two paths. The horizontal axis shows reaction progress. Pause before advancing.
 
 === layout: one-panel
 
@@ -51,14 +51,14 @@ Ask students to mark the start-to-end vertical change and the start-to-peak rise
 
 @body
 
-- A drop in *free energy* (_G_) sets the limit on useful work at fixed temperature and pressure.
+- At fixed temperature and pressure, the drop in *free energy* (_G_) limits how much work is available apart from expansion.
 - Both paths have the same negative &#916;G (products minus reactants). The forward reaction is favored.
 - Path B has a lower *activation barrier*. A catalyst can provide such a path.
 - To measure speed, track how much product forms in a given time.
 
 @speaker-notes
 
-Ask for a revision to any answer that used peak height as the net change. A lower barrier can speed a reaction with other factors matched. The two paths are a conceptual diagram with identical endpoints, not the measured sucrose profiles.
+If students used the peak height as the net change, ask them to try again. A lower barrier can speed up a reaction when other conditions are the same. These two paths share endpoints in a model. The curves aren't measurements of sucrose hydrolysis.
 
 === layout: one-panel
 
@@ -71,7 +71,7 @@ Sucrose + water &#8594; glucose + fructose.
 - In water at 25 &deg;C, the estimated half-life without a catalyst is *440 years*.
 - Yeast invertase catalyzes the same hydrolysis.
 
-Which feature of the profiles helps explain why yeast can use sucrose on its own timescale?
+Which part of the energy profiles explains how yeast can break down sucrose so much faster?
 
 @citation
 
@@ -79,7 +79,7 @@ Which feature of the profiles helps explain why yeast can use sucrose on its own
 
 @speaker-notes
 
-The half-life was extrapolated from rates measured at higher temperatures (near-neutral solution). Give students a few seconds to choose endpoints or peak before asking for a reason. Invertase lowers the barrier. The measured or estimated rate is separate from the reaction's free-energy change. A half-life describes a population of molecules, not a clock on an individual bond.
+The authors estimated the half-life from rates measured at higher temperatures in a near-neutral solution. Give students a few seconds to choose the endpoints or the peak, then ask why. Invertase lowers the barrier. We need rate data to know how fast the reaction goes. A half-life is the time for half the starting sucrose to react, not a clock on an individual bond.
 
 === layout: section
 
@@ -91,17 +91,17 @@ The half-life was extrapolated from rates measured at higher temperatures (near-
 
 @left
 
-![A ball falls from a high starting point, compresses at the floor, and rebounds to a lower point. Two energy arcs extend from the compressed ball.](assets/lect10b-energy/energy-recoil.drawn.svg)
+![A ball drops, squashes against the floor, and bounces back to a lower height. Two arcs show energy leaving at impact.](assets/lect10b-energy/energy-recoil.drawn.svg)
 
 @right
 
 - *Potential energy* depends on position or arrangement.
 - *Kinetic energy* comes from motion.
-- A ball falls and rebounds to a lower height. Count the ball, floor, Earth, and nearby air. Where did some mechanical energy go?
+- A ball falls and rebounds to a lower height. Where did some of the mechanical energy go? Include the ball, floor, Earth, and nearby air.
 
 @speaker-notes
 
-Ask what changes during the fall, contact, and rebound. The ball-Earth configuration stores gravitational potential energy. Falling transfers this to motion. Deformation stores elastic potential energy briefly and helps the ball recoil. The arcs depict energy transfer. The ball and floor warm slightly, sound can leave the pictured boundary, and the ball transfers some energy to air as it moves. Count those transfers when checking total energy.
+Ask what changes as the ball falls, hits the floor, and bounces. The falling ball gains kinetic energy. The ball-Earth system loses gravitational potential energy. As the ball compresses against the floor, it briefly stores elastic potential energy before it rebounds. The arcs show energy transfer. The ball and floor warm a little. Sound can carry energy beyond the boundary. The ball also transfers energy to the air. Count all of these when checking the total.
 
 === layout: one-panel
 
@@ -115,7 +115,7 @@ Ask what changes during the fall, contact, and rebound. The ball-Earth configura
 
 @speaker-notes
 
-At fixed conditions, a system at equilibrium has no net driving force, although forward and reverse reactions still occur at equal rates. For the second law, draw a boundary around the cell and include the surroundings in the total. Thermal energy is associated with random molecular motion. Heat is energy transferred because of a temperature difference. Keep that distinction when following the energy arrows.
+At equilibrium under fixed conditions, there's no net driving force. Forward and reverse reactions still go at equal rates. For the second law, draw a boundary around the cell. Include the surroundings when you count the total entropy change. Thermal energy is tied to random molecular motion. Heat is energy that moves because of a temperature difference. Keep that distinction as you follow the arrows.
 
 === layout: two-panels
 
@@ -123,13 +123,13 @@ At fixed conditions, a system at equilibrium has no net driving force, although 
 
 @left
 
-![Resting and moving bears both transfer heat to the surroundings. Movement is conspicuous in the second panel.](assets/lect10b-energy/bear_energy.drawn.svg)
+![The resting bear and the running bear both transfer heat to their surroundings.](assets/lect10b-energy/bear_energy.drawn.svg)
 
 @right
 
 - Food molecules carry chemical potential energy.
 - Some energy supports work such as muscle contraction. Energy also disperses as heat.
-- CO~2~ and H~2~O are matter leaving metabolic pathways. Follow carbon separately from energy.
+- Metabolic pathways release CO~2~ and H~2~O. Follow the carbon atoms separately from the energy.
 
 @speaker-notes
 
@@ -148,11 +148,11 @@ Use the bear and its surroundings as the second-law example. Resting tissue stil
 - *Metabolism* includes all the chemical reactions in a cell.
 - *Catabolic* pathways break molecules down. Glucose oxidation releases free energy overall.
 - *Anabolic* pathways build molecules. Building protein needs an energy input overall.
-- A *pathway* runs through linked reactions.
+- A *pathway* is a series of linked reactions.
 
 @speaker-notes
 
-Use sucrose hydrolysis as a breakdown step. Return to polymer joining or removal from Unit 1: water leaves in the dehydration example and enters in hydrolysis. Breaking a bond costs energy, forming a bond releases energy, and the net reaction determines the overall free-energy change. Glucose oxidation and protein construction illustrate directions at pathway scale; avoid claiming that every building or breakdown step has the same sign.
+Use sucrose hydrolysis as an example of breakdown. Recall the polymer examples from Unit 1. Dehydration releases water. Hydrolysis uses it. Breaking a bond takes energy. Forming a bond releases energy. Look at the whole reaction for its free-energy change. Glucose oxidation and protein synthesis illustrate the overall direction of each pathway. An individual step can have a different sign.
 
 === layout: section
 
@@ -200,7 +200,7 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC 
 
 @speaker-notes
 
-Preserve the initial response when students revise. Collect one statement about rate before the reveal. Ask what units would be appropriate for a rate measurement.
+Ask students to keep their first answer visible when they revise. Take one answer about rate before showing the feedback. What units would we use to measure a rate?
 
 === layout: one-panel
 
@@ -211,11 +211,11 @@ Preserve the initial response when students revise. Collect one statement about 
 - *Glucose oxidation:* &#8722;686 kcal/mol, exergonic.
 - *Glutamine synthesis alone:* +3.4 kcal/mol, endergonic.
 - *Coupled synthesis:* +3.4 + (&#8722;7.3) = &#8722;3.9 kcal/mol, exergonic.
-- A reaction's barrier can make even a favorable reaction slow.
+- Even a favorable reaction can be slow if it has a high barrier.
 
 @speaker-notes
 
-Have students check the direction and revise the rate statement. Under these standard biochemical conditions, every number refers to a mole of the stated reaction. ATP hydrolysis contributes -7.3 kcal/mol. Actual free-energy changes depend on conditions. The arithmetic tells us the coupled direction. Ask how the reactions are linked.
+Have students check the direction and revise their statement about rate. Each value is per mole of the stated reaction under standard biochemical conditions. ATP hydrolysis contributes -7.3 kcal/mol. The free-energy change depends on conditions. Adding the two values gives us the direction of the coupled reaction. How are the reactions linked?
 
 === layout: two-panels
 
@@ -239,7 +239,7 @@ Which polymer can use this building block?
 
 @speaker-notes
 
-Let students identify RNA from the ribose, base and phosphates. During RNA synthesis the nucleotide joins the chain with loss of pyrophosphate. That reaction differs from ATP hydrolysis to ADP and inorganic phosphate. Hydrolysis releases free energy over the entire reaction because its products have lower free energy than the reactants under these conditions. Cleavage of a bond itself requires energy.
+Let students identify RNA from the ribose, base, and phosphates. When the nucleotide joins an RNA chain, pyrophosphate leaves. Here, ATP hydrolysis produces ADP and inorganic phosphate. Breaking the bond takes energy. The whole reaction releases free energy because the products have lower free energy than the reactants under these conditions.
 
 === layout: one-panel
 
@@ -253,7 +253,7 @@ Which intermediate links ATP use to glutamine synthesis?
 
 @speaker-notes
 
-Trace glutamate, the transferred terminal phosphate, and the phosphorylated glutamate. The phosphorylated intermediate enables glutamine formation when ammonia displaces phosphate. Add the two net reactions on the board and cancel the shared species as appropriate. Chemicals releasing energy in the same tube do not automatically couple to a reaction. A shared intermediate or a molecular mechanism physically links them.
+Trace glutamate as it receives ATP's last phosphate. Ammonia displaces that phosphate from the intermediate to form glutamine. Add the two net reactions on the board and cancel the shared species. Putting two reactions in one tube doesn't couple them. A shared intermediate or another molecular mechanism links them.
 
 === layout: two-panels
 
@@ -265,13 +265,13 @@ Trace glutamate, the transferred terminal phosphate, and the phosphorylated glut
 
 @right
 
-Recall the sodium-potassium pump from 09C. In a teaching model, moving the ions uphill costs +5.0 kcal/mol per cycle. ATP hydrolysis gives &#8722;7.3 kcal/mol under the same conditions.
+Recall the sodium-potassium pump from 09C. In this model, moving the ions uphill costs +5.0 kcal per mole of pump cycles. Under the same conditions, ATP hydrolysis has a &#916;G of &#8722;7.3 kcal/mol.
 
 For one ATP per cycle, write the net &#916;G. Where does ATP act?
 
 @speaker-notes
 
-Give 60 seconds for a written or typed calculation and a marked arrow, then take one explanation. The numbers model a chosen set of conditions, with one mole of ATP hydrolyzed per mole of pump cycles. This is not a measured value for the human sodium-potassium pump.
+Give 60 seconds to write or type the calculation and mark the arrow. Ask one student to explain their answer. In this model the pump hydrolyzes one mole of ATP per mole of cycles. These are teaching values for one set of conditions. They don't come from measurements of a human pump.
 
 === layout: one-panel
 
@@ -279,13 +279,13 @@ Give 60 seconds for a written or typed calculation and a marked arrow, then take
 
 @body
 
-- Net &#916;G = +5.0 + (&#8722;7.3) = *&#8722;2.3 kcal/mol* per cycle.
-- ATP transfers phosphate to the pump. Shape changes move the ions, and the pump resets.
+- Net &#916;G = +5.0 + (&#8722;7.3) = *&#8722;2.3 kcal* per mole of pump cycles.
+- The pump takes a phosphate from ATP. The pump changes shape to move the ions, then resets.
 - A separate ATPase could split ATP nearby. What would drive this pump's shape changes then?
 
 @speaker-notes
 
-The net is favorable in the model. Phosphate transfer and the linked protein cycle let the energy drive transport. If the pump cannot participate in that coupling, a separate ATPase can still hydrolyze ATP without accomplishing transport. Distinguish transport work (pump), mechanical work (motor protein), and chemical work (glutamine synthesis).
+The net change is favorable in this model. The pump takes a phosphate from ATP and changes shape to move the ions. If an ATPase hydrolyzes ATP nearby, that reaction alone can't move ions through the pump. Compare the transport work of the pump, the mechanical work of a motor protein, and the chemical work of making glutamine.
 
 === layout: two-panels
 
@@ -293,7 +293,7 @@ The net is favorable in the model. Phosphate transfer and the linked protein cyc
 
 @left
 
-![Catabolism supplies energy to remake ATP. ATP use supplies work and energy dissipates as heat.](assets/lect10b-energy/energy_cycle.drawn.svg)
+![Food breakdown supplies energy to remake ATP. ATP use drives cellular work, and energy disperses as heat.](assets/lect10b-energy/energy_cycle.drawn.svg)
 
 @right
 
@@ -303,7 +303,7 @@ The net is favorable in the model. Phosphate transfer and the linked protein cyc
 
 @speaker-notes
 
-Practice page 19 returns to glutamine. For the exit, ask students to name one kind of work, what energy transfer enables it, and where heat fits. Carry the yeast invertase example into OpenStax section 6.5 in Lecture 11B. Glucose oxidation pays for work today; later decks will track how much carbon and how many electrons move independently of the energy transfer.
+Practice page 19 returns to glutamine. Before students leave, ask them to name one kind of work, what energy transfer makes it possible, and where heat goes. Return to yeast invertase in Lecture 11B with OpenStax section 6.5. Today glucose oxidation supplies energy for work. Later we'll count the carbon atoms and electrons that move and track the energy separately.
 
 === layout: section
 

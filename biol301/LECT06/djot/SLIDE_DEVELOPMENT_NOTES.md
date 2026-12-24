@@ -137,6 +137,33 @@
   schematic with exaggerated spacing, not the exact dataset shape or section spacing. These data
   are distinct from the adult-brain volume on slide 37.
 
+### Reading nuclear volumes from confocal stacks
+
+Between “Confocal Microscope: One Optical Section at a Time” and “Super-Resolution: Which View
+Shows More Detail?”, students match the two outer M6 circles in B to the upper-left and
+lower-right slices in A by pressure. The 3½-minute private write (45 s), partner or solo check,
+and revision adapt the Think-Pair-Share sequence in Barkley and Major (2018), *Interactive
+Lecturing*, ALT 19.
+
+Adele Khavari and Allen Joseph Ehrlicher (2019), “Nuclei deformation reveals pressure
+distributions in 3D cell clusters,” *PLOS ONE* 14(9), e0221753, DOI 10.1371/journal.pone.0221753,
+Figure 1. Both slides use the complete, unchanged publisher PNG. The article copyright links
+CC BY 4.0, and Crossref records the same license. The figure legend contains no separate credit
+or exclusion, and the Methods describe the authors’ images and measurements.
+[Article](https://doi.org/10.1371/journal.pone.0221753) ·
+[Figure and legend](https://doi.org/10.1371/journal.pone.0221753.g001) ·
+[Original PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0221753.g001&size=large) ·
+[Crossref](https://api.crossref.org/works/10.1371/journal.pone.0221753) ·
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The figure legend identifies the nuclei in A as M6. Arrows on the feedback slide identify the
+outer M6 circles in B, which show a lower mean nuclear volume at the higher pressure. The
+matches are by pressure. Each point summarizes a group of cells, and the stacks sample nuclei
+across multiple depths to estimate volume. One small section may pass near the edge of a large
+nucleus. The legend and Methods describe different fluorescence labels for the calibration, so
+the slides say “fluorescent.” Panel A and its legend also disagree by 0.003 MPa on the middle
+pressure in the bottom row. The endpoint labels agree.
+
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), sections 4.2, "Prokaryotic

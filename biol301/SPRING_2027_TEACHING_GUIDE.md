@@ -16,10 +16,19 @@ written or typed answer, then let students compare reasons or check solo and mar
 change. Pause on the prompt when recording and show the feedback after the pause. If time runs
 short, drop a supporting example and keep the decision and feedback together.
 
-For Spring 2027 W2, I will run the submitted paper through
-[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Students can try it too;
-there is no additional submission requirement. Compare its article type and a section or figure
-clue with the paper; the checker can be wrong. For W1 and W3, use the
+On each teaching Thursday, use one graph from a paper that connects to the day's biology. Point
+out the axes and which marks to follow. Give students time to write or sketch what they see, then
+compare with a partner or check solo and revise with the graph in view. Read the pattern by eye.
+Use 3 to 4 min within the listed block. The question-only student PDF follows the Thursday
+sequence. [Thursday figures PDF](../output/pdf/biol301_thursday_figures.pdf) The optional rice
+enzyme exercise includes a key. [practice/READ_A_FIGURE.md](practice/READ_A_FIGURE.md)
+
+For Spring 2027 W2, students must run their chosen paper through
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Have them check its article
+type and one section or figure clue against the paper. The analyzer can be wrong. Students email
+one PDF for approval. I'll run the submitted papers through Paper snapshot too.
+
+For W1 and W3, use the
 [worked-example index](WRITING_ASSIGN/djot/concept_maps/README.md) to trace an arrow back to
 its abstract and matching definitions. The tomato overview and five-node branch in the W1/W3
 deck make the full map and one readable path available for discussion. Portable handouts are
@@ -56,10 +65,12 @@ OpenStax Biology 2e sections and the page lookup.
   60 s to compare and 30 s to revise. At `Feedback: Identify The Particles First`, ask which two
   particles the dotted line joins. Use one isotope application and the gecko. Jump past
   `Study Route: Atoms, Bonds, And Tracers`.
-- **9:30 continued | 02C, 20 min | 02C p. 2.** Use the strider, a plant, and sweating to connect
-  water's attractions to surface behavior and heat. Use `Why Ice Floats` and
-  `Same Glass, Two Density Comparisons` to revisit the first answers. **Stop at `If Pond Ice
-  Sank`.** Leave the open ice lattice on the board for 11:00.
+- **9:30 continued | 02C, 20 min | 02C p. 2.** Use the strider or the plant and a quick sweating
+  example to connect water's attractions to surface behavior and heat. Use `Why Ice Floats` and
+  `Same Glass, Two Density Comparisons` to revisit the first answers. Give the lake temperature
+  graph 3.5 min. Trace the 3 m and 35 m lines. They spread under ice and come together around
+  ice-out. The deeper water stays liquid under the ice. **Stop at `If Pond Ice Sank`.** Leave the
+  open ice lattice on the board for 11:00.
 - **11:00 | 02C, 45 min.** Resume at `Which End Of Water Faces Each Ion?` (30/30/15 s). Check
   O toward the cation, H toward the anion, then use polarity to explain what dissolves. Hold at
   `Why Does Lower pH Mean More H+?` (90/90/30 s). Reveal `Feedback: Compare The Exponents`.
@@ -90,10 +101,12 @@ OpenStax Biology 2e sections and the page lookup.
   count A through E, with H on C and OH on D. Reverse the split and check it against the maltose
   structures. Carry the glucose link to 04C.
 - **9:30 continued | 04C, 48 min | 04C p. 5.** Start with a starch granule and a cellulose fiber.
-  Use the glucose ring and maltose linkage, then draw a coil, a branch and a fiber. Stop at
+  Keep the glucose ring and maltose setup brief, then draw a coil, a branch and a fiber. Stop at
   `Think: Which Polysaccharide Fits?` (BPQ, 60/90/30 s). Check both potato starch answers
   (amylose and amylopectin), the wall fiber (cellulose), and animal storage (glycogen). Ask which
-  bonds run along a chain and which contacts help hold chains together. Jump past
+  bonds run along a chain and which contacts help hold chains together. Give the potato blood
+  glucose graph 3.5 min. Compare the gap between the square and triangle at 30 and 90 min. The
+  highly cooked potato gives a larger rise at 30 min. Both averages are near baseline at 90 min. Jump past
   `Sugar Structures for Review`, show the takeaways, and **stop at `What Lines Up?`**.
 - **11:00 | 04D, 20 min | 04D p. 6.** Resume at `Which Tails Pack Closely?`, with cellulose still
   on the board. At `Find the Tail That Bends` (45/45 s), check which shapes let tails pack closely.
@@ -111,13 +124,13 @@ OpenStax Biology 2e sections and the page lookup.
 ### 05 - Tue Feb 2
 
 - **05C, 28 min | 05C p. 8.** At `Two Samples, One Shared Clue`, take a phosphate prediction and
-  hold it through `Audit Four Nucleotide Labels` (BPQ). At `Feedback: Identify The Parts In Each
+  hold it through `Name Each Base or Structure` (BPQ). At `Feedback: Identify The Parts In Each
   Clue`, check the four labels, then return to the opening: locate sugar and base on one side,
   glycerol and tails on the other.
   At `Predict A Partner Strand`, give 1 min to write both ends and bases. On `Feedback: Read Both
   Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Ask where the two DNA strands meet
   before following the pink paired-base highlights. Use one DNA-to-RNA-to-protein map.
-- **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (BPQ, 90 s solo, 2 min
+- **05D, 17 min | 05D p. 9.** Hold `Four Structures. Is C a Nucleic Acid?` (BPQ, 90 s solo, 2 min
   compare, 30 s revise). On `Feedback: Use the Whole Structure`, check A protein, B carbohydrate,
   C phospholipid and D nucleic acid. If phosphate seems decisive, ask what else appears on C and
   D. Give 1 min to the overview, 3 min to the tracer and a bond/fat example, 4 min to the two
@@ -137,10 +150,13 @@ OpenStax Biology 2e sections and the page lookup.
   Claims` distinguishes enlargement from resolution and a fixed specimen from live observation.
   Point to the dark-rimmed yeast cell below ruler mark 6. Give 45 s to estimate from the ruler,
   then 30 s to compare. At `Check the Yeast Measurement`, use 6 of 10 spaces across an
-  11-micrometre interval to get about 7 micrometres. Show one matched light-microscopy
-  comparison, one fluorescence example, one optical section, the surface and section views of
-  cilia, and one serial tissue comparison. Use one prokaryote/eukaryote comparison and one membrane
-  image. Leave equipment, extra modality images, and the full stack for study. **Stop at `THE END`.**
+  11-micrometre interval to get about 7 micrometres. Keep the light-microscopy comparison and
+  fluorescence example brief. After the confocal optical section, give the nuclear volume graph
+  3.5 min. Match the first and last M6 circles to slices with the same pressures. A stack gives a
+  volume estimate. The higher-pressure circle sits lower on the volume axis. Compare surface and
+  section views of cilia and one serial tissue example. Use one prokaryote/eukaryote comparison
+  and one membrane image. Leave equipment, extra modality images, and the full stack for study.
+  **Stop at `THE END`.**
 - **11:00 | 06D, 45 min | 06D p. 12.** Resume with `A Cell Is a Set of Working Compartments`.
   At `Two Protein Destinations`, give 60 s to trace each cargo, 60 s to compare, then use
   `Feedback: Follow the Cargo`. Give the organelle task 3 min to prepare, use `Organelle Presentation: Peer Check`,
@@ -168,10 +184,12 @@ OpenStax Biology 2e sections and the page lookup.
 
 ### 08 - Thu Feb 11
 
-- **9:30 | 08B, 70 min | 08B p. 16.** Open on `A Motile Bacterium`. Use one shape/scale example
-  and `Why Is the Water Pink?`. Color and shape leave species identity open. Do `An Envelope
-  Clue` before the Gram comparison and reveal. At `Use Structure to Classify a Bacterium`
-  (BPQ, 60 s solo, 90 s compare), identify fimbriae for attachment, sex pilus for DNA transfer,
+- **9:30 | 08B, 70 min | 08B p. 16.** Open on `A Motile Bacterium`. Use one brief shape/scale
+  example and `Why Is the Water Pink?`. Color and shape leave species identity open. Give the
+  Lake Averno graph 3.5 min. Trace the longest upper bar for bacteria and longest lower bar for
+  archaea in panel (a). Both line up with the 34 m sample. Do `An Envelope Clue` before the Gram
+  comparison and reveal. At `Use Structure to Classify a Bacterium` (BPQ, 60 s solo, 90 s compare),
+  identify fimbriae for attachment, sex pilus for DNA transfer,
   and flagellum for movement. Ask what establishes each function, then what evidence would tell
   us the cell's carbon source. **Stop after `Internal Organization`.**
 - **11:00 | 08B, 45 min.** Jump to `Return to the Carbon Question`. Have students name the
@@ -210,11 +228,13 @@ OpenStax Biology 2e sections and the page lookup.
 
 ### 11 - Thu Feb 25
 
-- **9:30 | 11B, 70 min | 11B p. 20.** Get an early reason for `Where is the cat dark and light?`.
+- **9:30 | 11B, 70 min | 11B p. 20.** Get one quick reason for `Where is the cat dark and light?`.
   At `Diagnose The Inhibitor` (BPQ, 1 min solo and 1 min comparison), have students cite the two
   substrate concentrations. The model fits competition. `What Would Locate X?` asks for separate
   binding evidence. Use the active-site cycle and barrier diagram to distinguish rate from free
-  energy. Return to the cat after temperature and pH. Label the example curve as an illustration.
+  energy. After denaturation, give cupincin's temperature graph 3 min. Ask whether the curve peaks
+  at a measured dot. The 60 &deg;C dot is the highest measured point. The curve peaks to its left.
+  Return to the cat and label its example curve as an illustration.
   Teach cofactor, allostery and the branched pathway through `Feedback Inhibition In A Pathway`
   and its isoleucine figure, then jump over `Study Route: Enzyme Extensions` to `Key Takeaways`.
   **Stop at `THE END`.**
@@ -229,7 +249,7 @@ OpenStax Biology 2e sections and the page lookup.
 
 ### 12 - Tue Mar 9
 
-- **12B, 22 min | 12B p. 22.** Open with `Which Sample Still Uses Oxygen?` and hold the diagnosis.
+- **12B, 22 min | 12B p. 22.** Open with `Which Sample Uses More Oxygen Than the Control?` and hold the diagnosis.
   Use `What is the score?` to count carbon, electron carriers and direct ATP/GTP. Redraw 09C's
   downhill H+ arrow with mitochondrial labels. At `A Proton Leak Separates Electron Flow From ATP`
   (BPQ, 45/60/30 s), make three predictions and pick X or Y. Reveal the two return routes at
@@ -263,8 +283,10 @@ OpenStax Biology 2e sections and the page lookup.
   Give 2 min to mark the competing isotope predictions and 2 min to compare the evidence before
   `Isotope Evidence: Feedback`. Released O2 follows the water label. Use the antenna comparison
   and the two photosystems to distinguish transfer of excitation energy from transfer of electrons.
-  Trace oxygen, ATP and NADPH separately. Use the crop-energy estimate to distinguish seasonal
-  biomass from photon absorption. Skip `Study Pigments, Fluorescence, And Photosystems` live.
+  Trace oxygen, ATP and NADPH separately. Use a quick crop-energy estimate to distinguish seasonal
+  biomass from photon absorption. Give the amaranth graph 3.5 min. Sketch the filled circles' steep
+  rise at low light and gentler rise at high light. Added light gives a smaller boost to net CO2
+  uptake on the right. Skip `Study Pigments, Fluorescence, And Photosystems` live.
   Return to the 13B whole-process figure after this reveal or assign it for later.
 
 ### 14 - Tue Mar 16
@@ -297,9 +319,11 @@ OpenStax Biology 2e sections and the page lookup.
   First Move`** (BPQ, 90 s solo, 60 s compare) after students mark their three answers. Keep the
   feedback closed across the break.
 - **11:00 | 15C, 18 min.** Resume at `What Changed First?`. Revise A to GPCR (more GTP-bound
-  G protein), B to RTK (receptor phosphorylation), and C to the channels' ion flux in this
-  prompt. Use the olfactory case to show an ion channel that opens later in a GPCR pathway.
-  Keep the GPCR ordering prompt and keys. Skip `Study Figures and Practice for Reception`.
+  G protein), B to RTK (receptor phosphorylation), and C to the channels' ion flux. Keep the
+  olfactory anatomy brief and trace cAMP to the channel. Give the odorant graph 3.5 min. Trace both
+  lines in the top-middle panel. The 1A1 line rises with dose as the mock line stays near baseline.
+  The light reports a cell signal. Keep the GPCR ordering prompt and keys. Skip
+  `Study Figures and Practice for Reception`.
 - **11:00 continued | 15D, 27 min | 15D p. 33.** Compare phosphorylation states and sketch a kinase
   relay. Hold `Sort the Signal Pathway Roles` (BPQ, 60/60 s), then use `Feedback: Follow the Signal
   Inward`. At `Where Does the Calcium Signal Stop?` (60/45 s), have students mark where the ER
@@ -352,22 +376,25 @@ OpenStax Biology 2e sections and the page lookup.
   give 90/60/30 s at `Which Model Survives Each Round?`. At
   `Feedback: One Old Strand in Each First Copy`, the one intermediate band rules out
   conservative copying in round one. Intermediate and light bands rule out the dispersive
-  prediction in round two. Use origin, primer and dTTP to build the fork. **Stop on
+  prediction in round two. Ask how a ring gets onto DNA. Check sketches with the origin loop.
+  Use primer and dTTP to build the fork. **Stop on
   `Predict the New-Strand Directions`** after 2 min solo and 2 min compare/revise.
   Keep the drawing and leave the answer closed.
 - **11:00 | 18C, 21 min.** Resume at `Return: Fix the Growing-End Arrows`. Ask students to mark
   the growing 3' end before `What If the Fork Moves Left?`. The other strand leads. Ask what
   happens to twist ahead of the fork when DNA cannot turn freely. Play the animation and compare
-  the bracket at 7.7 and 10.4 seconds; then use the next slide to explain how topoisomerase
+  the bracket at 8.3 and 11 seconds; then use the next slide to explain how topoisomerase
   relieves the added twist. At `Which
   Fork Job Failed?` (BPQ), keep priming, extending and joining as distinct jobs. Compare a mismatch
   at the growing end, one left inside the copy, and a damaged region. Skip `Study the Fork and Repair`.
 - **11:00 continued | 18D, 24 min | 18D p. 41.** At `What Does Polymerase Need at the End?`, mark
   the gap after the final primer and ask where an extendable 3' end would come from. Show how
-  telomerase extends a template and what the FISH image locates. Compare the same DNA before and
-  after packing. Before the nucleosome view tips, ask students to trace DNA around the histone
-  core; the two visible arcs are part of the same double helix. Skip `Study the Models and Data`. Keep accessibility for 24C and telomere
-  maintenance for 22E.
+  telomerase extends a template and what the FISH image locates. After `Telomeres and Cancer`, give
+  the parrot graph 3 min. Sketch two filled dots where the older bird has longer telomeres. The dot
+  near age 17 is higher than the dot near age 10 even though both fitted curves slope down. Use a
+  quick before/after packing comparison on the same DNA. Before the nucleosome view tips, ask
+  students to trace DNA around the histone core. Both arcs are part of the same double helix. Skip
+  `Study the Models and Data`. Keep accessibility for 24C and telomere maintenance for 22E.
 
 ### 19 - Tue Apr 6
 
@@ -388,8 +415,10 @@ OpenStax Biology 2e sections and the page lookup.
 - **9:30 | 20B, 70 min | 20B p. 44.** At `Commit to a Conclusion` (2 min write, 2 min compare),
   ask for one supported statement and one missing comparison. On `Feedback: Keep the Claim Within
   the Evidence`, distinguish the prior-year comparison from a matched comparator. Have students
-  compare Bt and non-Bt corn within each year before `Two Lines, One Association`, then use the
-  two scales of cotton evidence. At `Selective Breeding in Poultry` and its feedback, separate the
+  compare Bt and non-Bt corn within each year before `Two Lines, One Association`. Give the earworm
+  damage graph 3.5 min. Trace the two black fits in panel A. The Bt line rises toward the nearly
+  flat non-Bt line, narrowing the gap in the share of ears damaged. Give the two scales of cotton
+  evidence one quick comparison. At `Selective Breeding in Poultry` and its feedback, separate the
   observed line differences from breeding history. Keep the GMO origin game and `Who Carries the
   Risk?` (2/2/1 min) before the guarantee feedback. Leave the cultivar and labeling history in `Study Reference`. **Stop at
   `Stop and Carry One Question Forward`.**
@@ -454,8 +483,11 @@ OpenStax Biology 2e sections and the page lookup.
   `When Should a Cell Divide?`. Compare division and loss before `The Difference Was Cell Loss`.
   At `Cell-Division Control: Read the Evidence`, use the full 2/2/1 min before `Feedback: Follow
   the Lost Signal`. The observations support a failed stop response, leaving the molecular cause
-  open. End with `The Cell Count Went Up. Show Me Why.` and carry the claim to 23B. Leave
-  `Study Pages: From Signals to Capabilities` for later.
+  open. Keep the cancer capabilities list brief. Give the cell growth graph 3 min 25 s. In panel C,
+  sketch the control diamonds nearly leveling off from day 10 to day 13 and the active Ras squares
+  still rising. The counts show net growth. Ask what would distinguish more divisions from fewer
+  deaths. End with `The Cell Count Went Up. Show Me Why.` and carry the claim to 23B. Leave `Study Pages:
+  From Signals to Capabilities` for later.
 
 ### 23 - Tue Apr 20
 
@@ -489,9 +521,11 @@ OpenStax Biology 2e sections and the page lookup.
   would still need binding evidence. Skip `Study Reference: The Color Readout`. **Stop at `THE END`**
   after `Key Takeaways`.
 - **11:00 | 24C, 45 min | 24C p. 57.** Resume at the 24C title, then `Same DNA, Different Cells?`
-  and `Different Cells, Different RNA`. Read the figures as percentages of RNA in separately
-  sampled material. Compare access and pre-mRNA in the constructed example, then set up the full
-  matching rule. Keep **6 min for each BPQ enhancer cycle**, including its own reveal and debrief.
+  and `Different Cells, Different RNA`. Briefly read the figures as percentages of RNA in separate
+  samples. Give the tomato RNA graph 3.5 min. Compare the left and middle bars in leaves and stem
+  hairs. The left DXS1 bar is taller in leaves, and the middle DXS2 bar is taller in stem hairs.
+  Compare access and pre-mRNA in the constructed example, then set up the full matching rule.
+  Keep **6 min for each BPQ enhancer cycle**, including its own reveal and debrief.
   `Cell 1: Which genes turn on? Check all that apply.` (90/60/30 s) gives 1, 2, 4.
   `Cell 2: Which genes turn on? Check all that apply.` (60/60/30 s) gives 3, 5. For a partial match,
   ask learners to name one required activator that's missing. Use one processing/fate comparison,
@@ -533,9 +567,13 @@ OpenStax Biology 2e sections and the page lookup.
   `Commit To A Classification`, `Compare, Then Revise` and `Feedback: Follow The Structure`
   together. Ask students to cite which features support cell, particle, viroid or prion and mark
   any unreported feature as unknown. Keep the parasite pun, then connect prions to protein form.
-- **11:00 continued | 26E, 25 min | 26E p. 63.** Use the film as one of four records in
-  `Activity: What Does Each Source Let Us Say?` and collect a claim and a limit before the reveal.
+- **11:00 continued | 26E, 25 min | 26E p. 63.** Keep the source introductions brief. Use the film
+  as one of four records in `Activity: What Does Each Source Let Us Say?` and collect a claim and a
+  limit before the reveal.
   At `A Claim Travels Further Than Its Evidence`, have students restore the date, population and
-  denominator before `Feedback: Keep The Denominator`. Finish at `The Course In One Question`.
+  denominator before `Feedback: Keep The Denominator`. After `From Evidence To Interpretation`,
+  give the COVID-19 age graph 3.5 min. Sketch the first bar in each age group and mark the biggest
+  jump. In those early confirmed cases in China, the share who died rises most between ages 70-79
+  and 80+. Finish at `The Course In One Question`.
   Ask for one claim students can defend from a picture, model or record and one observation
   they'd still need. Keep the source comparison in the historical context given on the slides.

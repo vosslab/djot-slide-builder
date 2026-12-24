@@ -131,7 +131,7 @@ The bound ligand stays outside. When the receptor changes state, it can interact
 
 @caption
 
-*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6).* The receptor holds the agonist. Gs has no nucleotide bound. The crystallization construct includes a lysozyme fusion and a bound antibody fragment. The colors distinguish the proteins in the full complex.
+*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6).* The receptor holds an agonist. Gs has no bound nucleotide. Colors distinguish the proteins in the full complex, including the lysozyme fusion and bound antibody fragment used for crystallization.
 
 @citation
 
@@ -296,7 +296,7 @@ Give students 30 seconds to sketch or list the steps on their own. Give them a m
 
 @caption
 
-Olfactory neurons in the nasal cavity detect odorants and send signals toward the brain.
+Receptors on olfactory neurons in the nasal cavity detect odorants. The neurons send signals toward the brain.
 
 @citation
 
@@ -323,6 +323,46 @@ Original pathway illustration by the slide author.
 @speaker-notes
 
 Trace the signal from the odorant and its receptor to the G protein, adenylyl cyclase, cAMP, and the ion channel. This GPCR pathway lets the olfactory neuron respond to the odorant. When ions enter, that same neuron depolarizes.
+
+=== layout: big-image
+
+@image
+
+![Six plots of odorant concentration versus reporter light. The top-middle l-carvone plot uses 1A1 for cells with OR1A1. Mock is the group without that receptor. Its line is gray, as labeled in the top-left plot.](assets/lect15c-cell_comm_2-reception/saito-2018-odor-receptor-response-fig3.png)
+
+outline: 46.5 15.7 5.8 4.4
+
+@caption
+
+*Does the Odorant Alone Trigger a Response?* Trace both lines in the top-middle plot for _l_-carvone, a spearmint odorant. 1A1 cells have the receptor. Mock cells lack it. *Write how their reporter light changes* (90 s). Compare with a partner or recheck, then revise.
+
+@citation
+
+Saito et al. (2018), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.0195263.g003). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+The previous slide showed cAMP relaying the odor signal inside a neuron. In this experiment a cAMP-responsive reporter gives off light in cultured cells. Say that _l_-carvone starts with a lowercase L. Point to the outlined 1A1 label in the top-middle plot and to the printed mock label in the plot at its left. In the top-middle plot, mock is the line close to the horizontal axis. Both groups receive the same doses along that axis. Give 90 seconds for a solo written or typed comparison. Allow 60 seconds to compare or recheck solo and revise. Ask students to point to the part of each line that supports their answer.
+
+=== layout: big-image
+
+@image
+
+![Both top-middle curves start near the no-odor level on the left. As l-carvone concentration increases, the 1A1 line climbs and the mock line stays close to the horizontal axis.](assets/lect15c-cell_comm_2-reception/saito-2018-odor-receptor-response-fig3.png)
+
+outline: 46.5 15.7 5.8 4.4
+
+@caption
+
+*The Receptor Lets These Cells Respond.* As the odorant dose rises, the 1A1 line climbs. The mock line stays near its no-odor level. The glow tracks a signal in cells. A smell test would tell us how strong people find the odor.
+
+@citation
+
+Saito et al. (2018), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.0195263.g003). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 60 seconds for feedback, revision, and transfer. Start at zero odorant, where both lines are near the no-odor level. Trace each line to the right. If students think mock received no odorant, point up from the same 30 &micro;M tick to a dot on each line. Mock cells received the odorant and lacked OR1A1. Ask students to revise their comparisons so the measured signal is clear. Have them name the messenger the reporter responds to (cAMP). In the top-right plot, test whether the OR5P3 curve also pulls away from the mock line as the same odorant dose increases. The graph shows the two responses in cultured cells. A test of human perception would ask participants how strong the odor seems.
 
 === layout: one-panel
 

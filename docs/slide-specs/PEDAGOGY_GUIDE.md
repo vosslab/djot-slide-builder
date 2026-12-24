@@ -225,6 +225,42 @@ the paragraph crowds the figure or competes with listening. Six tiny unrelated i
 visible figure beneath dense text, or screenshots with unreadable labels are warning signs,
 not reasons to delete source content automatically.
 
+### Read a research graph
+
+Use a graph from a paper for each BIOL 301 teaching Thursday. Connect it to that day's lecture
+and focus on what students can read from the figure. See [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md).
+
+When planning an activity, ask two questions. What biology concept will students explore? Which
+visible part of the graph will help them explain it? Choose a comparison students can point to.
+Give enough context to read it. Keep the axis labels, units, relevant marks, and any legend
+details needed for the question. For a short activity, use a question students can answer by
+inspection. Cite the original panel and check its reuse terms. See
+[IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md).
+
+In 11B, students use a rice enzyme to explore how temperature affects activity. Show panel B
+and ask, "Which tested temperature gave the highest activity? Point to the dot you used."
+Students write or type a short answer. They compare with a partner or check on their own, then
+revise with the graph still visible. Keep temperature in &deg;C and relative activity in percent
+visible. The highest measured dot is at 60 &deg;C. The smooth curve crests between two tested
+temperatures, 50 and 60 &deg;C. The exact optimum is still uncertain.
+[Sreedhar and Kaul Tiku (2016), Figure 5](https://doi.org/10.1371/journal.pone.0152819.g005)
+[lect11b-enzymes.djot](../../biol301/LECT11/djot/lect11b-enzymes.djot)
+
+#### Design suggestions from the reading
+
+- Make marks and labels legible at projection size, and keep the caption details that explain
+  the evidence. When a figure is dense, direct attention to one part at a time. See Zeiger
+  (2000), *Essentials of Writing Biomedical Research Papers*, ch. 8, "Graphs," "Readability,"
+  and "Figure Legends," and Alley (2003), *The Craft of Scientific Presentations*, ch. 4, Fig. 4-15.
+- Put the cue close to the evidence it refers to. When students need to compare panels, prefer
+  comparable axes and consistent marks so differences in the data stand out. See Tufte (2006),
+  *Beautiful Evidence*, ch. 5, principles 1 and 4, and Tufte (1990), *Envisioning Information*,
+  ch. 4, "Small Multiples."
+- Give students time to look before interpreting. Ask what they see that supports their answer,
+  then let them revisit it after comparison. See Ritchhart, Church, and Morrison (2011), *Making
+  Thinking Visible*, ch. 4, "See-Think-Wonder," and Barkley and Major (2018), *Interactive
+  Lecturing*, ch. 2, "Asking Students Questions."
+
 ### Show mechanisms and alternate views
 
 For a mechanism, make the starting point, direction, intermediate steps, and outcome clear.

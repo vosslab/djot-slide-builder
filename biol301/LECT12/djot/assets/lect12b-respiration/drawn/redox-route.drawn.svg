@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560"><desc>Qualitative electron-transfer energy descent: NADH enters at I; FADH2 enters at II; both reach Q, III, cytochrome c and IV, where oxygen is reduced to water.</desc><defs><marker id="dark" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#1e293b"/></marker><marker id="teal" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#176b68"/></marker><marker id="orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#d97745"/></marker></defs><rect x="55" y="45" width="890" height="445" rx="20" fill="white" stroke="#176b68" stroke-width="3"/><line x1="150" y1="420" x2="890" y2="420" stroke="#1e293b" stroke-width="3" marker-end="url(#dark)"/><line x1="150" y1="420" x2="150" y2="85" stroke="#1e293b" stroke-width="3" marker-end="url(#dark)"/><text x="90" y="260" text-anchor="middle" font-size="19" font-family="Arial" fill="#1e293b">free energy</text><path d="M200 135L335 195L465 245L595 295L725 345L845 385" fill="none" stroke="#176b68" stroke-width="6" marker-end="url(#teal)"/><circle cx="200" cy="135" r="8" fill="#176b68"/><text x="215" y="115" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">NADH enters I</text><circle cx="335" cy="195" r="8" fill="#176b68"/><text x="335" y="227" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">FMN / Fe&#8211;S</text><circle cx="465" cy="245" r="8" fill="#176b68"/><text x="465" y="221" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">Q</text><circle cx="595" cy="295" r="8" fill="#176b68"/><text x="595" y="327" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">Complex III</text><circle cx="725" cy="345" r="8" fill="#176b68"/><text x="725" y="321" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">cytochrome c</text><circle cx="845" cy="385" r="8" fill="#176b68"/><text x="830" y="350" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#1e293b">Complex IV</text><path d="M205 170C260 275 360 285 450 255" fill="none" stroke="#d97745" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#orange)"/><text x="315" y="325" text-anchor="middle" font-size="16" font-weight="700" font-family="Arial" fill="#b4532a">FADH&#8322; enters II, then Q</text><text x="520" y="465" text-anchor="middle" font-size="20" font-weight="600" font-family="Arial" fill="#1e293b">Electron transfer toward oxygen</text><text x="850" y="378" text-anchor="middle" font-size="14" font-family="Arial" fill="#1e293b">O&#8322; &#8594; H&#8322;O</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <title>Qualitative free-energy profile of electron transport</title>
+  <desc>Electrons transferred from NADH at Complex I or from succinate via bound FAD at Complex II lose free energy overall. The two routes meet at coenzyme Q, then pass through Complex III, cytochrome c, and Complex IV. Oxygen is reduced to water at Complex IV.</desc>
+  <defs>
+    <marker id="dark" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="14" refY="6" orient="auto">
+      <path d="M0 0L15 6L0 12Z" fill="#1e293b"/>
+    </marker>
+    <marker id="teal" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="13" refX="15" refY="6.5" orient="auto">
+      <path d="M0 0L16 6.5L0 13Z" fill="#176b68"/>
+    </marker>
+    <marker id="orange" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="13" refY="6" orient="auto">
+      <path d="M0 0L14 6L0 12Z" fill="#d97745"/>
+    </marker>
+  </defs>
+
+  <rect x="55" y="45" width="890" height="445" rx="20" fill="white" stroke="#176b68" stroke-width="3"/>
+  <g stroke="#1e293b" stroke-width="3" marker-end="url(#dark)">
+    <line x1="150" y1="420" x2="912" y2="420"/>
+    <line x1="150" y1="420" x2="150" y2="88"/>
+  </g>
+
+  <path d="M220 126L350 173L485 250L592 289L694 326L792 358L891 390" fill="none" stroke="#176b68" stroke-width="5" stroke-linejoin="round" marker-end="url(#teal)"/>
+  <g fill="#176b68">
+    <circle cx="220" cy="126" r="7"/>
+    <circle cx="350" cy="173" r="7"/>
+    <circle cx="485" cy="250" r="7"/>
+    <circle cx="592" cy="289" r="7"/>
+    <circle cx="694" cy="326" r="7"/>
+    <circle cx="792" cy="358" r="7"/>
+  </g>
+
+  <path d="M220 201L355 222L477 248" fill="none" stroke="#d97745" stroke-width="4" stroke-dasharray="9 6" stroke-linejoin="round" marker-end="url(#orange)"/>
+  <g fill="#d97745">
+    <circle cx="220" cy="201" r="6"/>
+    <circle cx="355" cy="222" r="6"/>
+  </g>
+
+  <g font-family="Arial" fill="#1e293b" text-anchor="middle">
+    <text x="99" y="254" font-size="20" transform="rotate(-90 99 254)">Free energy (qualitative)</text>
+    <text x="531" y="462" font-size="20" font-weight="600">Electron transfer toward oxygen</text>
+    <g font-size="18" font-weight="700">
+      <text x="229" y="103">NADH enters I</text>
+      <text x="356" y="150">FMN / Fe&#8211;S</text>
+      <text x="485" y="226">Q</text>
+      <text x="608" y="264">Complex III</text>
+      <text x="712" y="302">Cytochrome c</text>
+      <text x="809" y="335">Complex IV</text>
+      <text x="884" y="365">O&#8322; &#8594; H&#8322;O</text>
+    </g>
+    <g font-size="18" font-weight="700" fill="#b4532a">
+      <text x="222" y="235">Succinate</text>
+      <text x="355" y="256">Complex II<tspan x="355" y="278">(bound FAD)</tspan></text>
+    </g>
+  </g>
+</svg>

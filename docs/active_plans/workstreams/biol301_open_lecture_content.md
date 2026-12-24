@@ -60,8 +60,10 @@ kept assignment requirements, and added question and feedback sequences. The
 maps to abstracts and matching definitions. The W1/W3 deck pairs the tomato overview with a
 readable five-node branch. Portable handouts can be rebuilt with
 `./deck_tools.py concept-maps --format both` and opened at `output/concept_maps/index.html`.
-For Spring 2027 the instructor plans to check submitted W2 papers with Paper snapshot; student
-use is optional. The check adds no submission requirement.
+
+For Spring 2027 W2, students must run their chosen paper through
+[Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They email one PDF for
+approval. The instructor also checks submitted papers with Paper snapshot.
 
 ## Review before release
 

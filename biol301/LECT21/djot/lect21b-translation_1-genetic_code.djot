@@ -41,7 +41,7 @@ Could that result come from the message as written? Start by checking where the 
 
 @speaker-notes
 
-Use this as a classroom case, not a reported experiment. Give students 30 seconds to mark where they would start. Tell them to keep this prediction until after the lookup, and leave the measured outcome unexplained.
+This is a fictional classroom case. Give students 30 seconds to mark where they'd start. Have them keep that prediction until they've used the code chart. Save the explanation for later.
 
 === layout: two-panels
 
@@ -53,8 +53,8 @@ Use this as a classroom case, not a reported experiment. Give students 30 second
 
 @right
 
-- RNA polymerase reads DNA template 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
-- In a eukaryotic cell, cap, tail, and splicing shape the mature message.
+- RNA polymerase reads the DNA template 3&prime; to 5&prime;. It makes RNA 5&prime; to 3&prime;.
+- In eukaryotes, capping, splicing, and adding a tail help make the mature message.
 - The ribosome reads mRNA 5&prime; to 3&prime; in triplets.
 
 @citation
@@ -63,7 +63,7 @@ Original BIOL 301 artwork, [CC BY-SA 4.0](https://creativecommons.org/licenses/b
 
 @speaker-notes
 
-Recall the 19C template arrow and 20C exon junctions. The mRNA on the previous slide is already processed. Direct attention to the change from a nucleic-acid sequence to a polypeptide.
+Recall the template arrow in 19C and the exon junctions in 20C. The mRNA on the last slide is already processed. Now follow the sequence from RNA bases to amino acids in a polypeptide.
 
 === layout: section
 
@@ -100,7 +100,7 @@ Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by
 
 @speaker-notes
 
-Compare one base (4), two (16), three (64). Real initiation is context dependent. Other starts occur in some systems. These classroom messages specify a simple first-AUG rule.
+One base gives 4 possibilities. Two give 16. Three give 64. For our classroom messages, start at the first AUG. In cells, where translation starts depends on context. Some systems use other starts.
 
 === layout: four-panels
 
@@ -152,7 +152,7 @@ Read mRNA 5&prime; to 3&prime;. Pick the first-base block, third-base row, and s
 
 @speaker-notes
 
-The row label lists base 1 and base 3. Column headings are for base 2. Follow first position to the block, then cross the third-base row and second-base column. Demonstrate with UGG (Trp). AUG gives Met and is the usual start codon. UAA, UAG, and UGA are stops. Different code tables exist for organisms and organelles.
+The row label shows bases 1 and 3. The column label shows base 2. Use base 1 to pick a block. Find the row for base 3 and the column for base 2. Try UGG together to find tryptophan (Trp). AUG gives Met and is the usual start. UAA, UAG, and UGA are stops in this code. Some organisms and organelles use different code tables.
 
 === layout: one-panel
 
@@ -172,7 +172,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-After everyone has written the sequence and marked the start, return to the unmarked reference chart while they translate. When recording, pause on this prompt before returning to the chart. Keep the expected peptide and the measured product out of this prompt.
+Wait until everyone has written the sequence and marked the start. Then show the unmarked code chart while they translate. Pause here in the recording before you return to the chart. Save both peptides for the feedback slide.
 
 === layout: one-panel
 
@@ -187,7 +187,7 @@ After everyone has written the sequence and marked the start, return to the unma
 
 @speaker-notes
 
-If someone finds CC A as the first triplet, ask which AUG set the reading frame. Save the Met-Phe case for 21C. A code table predicts the specified amino acid, while tRNA cargo can explain a different product.
+If someone starts with CCA, ask where AUG sets the frame. Save the Met-Phe case for 21C. The chart tells us the amino acid the codon specifies. The amino acid that the tRNA carries can explain the different product.
 
 === layout: subsection
 
@@ -201,7 +201,7 @@ If someone finds CC A as the first triplet, ask which AUG set the reading frame.
 
 ![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
 
-A one-base insertion shifts the downstream reading frame. It changes later codons and can move or eliminate the original stop.
+A one-base insertion shifts the downstream reading frame. That changes later codons. In the new frame, the ribosome may meet a stop somewhere else or find none.
 
 @citation
 
@@ -294,7 +294,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Compare the predictions from the preceding slide: the pink residues 65-67 are inside the barrel. The first PDF frame shows the opaque exterior; the text reveal gives students the answer. This is the Q80R GFP construct, not a model of light emission or chromophore chemistry. The camera and visibility change while coordinates remain fixed. Shared code helps explain the cross-species example; successful expression also needs other conditions.
+Check the predictions from the last slide. The pink residues 65-67 are inside the barrel. The first PDF frame shows the opaque outside. Reveal the text for the answer. This is the Q80R GFP construct. Use it to show where the segment sits. Save light emission and chromophore chemistry for a different model. The camera and visibility change while the coordinates stay fixed. The shared code explains how the fish can interpret the codons. It still has to express the gene.
 
 === layout: two-panels
 
@@ -307,7 +307,7 @@ Compare the predictions from the preceding slide: the pink residues 65-67 are in
 @right
 
 - GloFish are born beautiful!
-- Their fluorescent color comes from an [inherited fluorescent protein gene]{color=red} passed from generation to generation.
+- Their fluorescent color comes from an [inherited fluorescent protein gene]{color=red}.
 - Codon meanings are shared widely. The host still has to make the RNA and translate it.
 - Which observation supports the inference that the fish made the fluorescent protein?
 
@@ -369,7 +369,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Pause for independent study before moving to the feedback. The same sample appeared in the pre-revision classroom prompt and remains as a separate worked transfer.
+Give students time to work alone before showing the feedback. This example uses the same rule as the earlier exercise, now with a different message.
 
 === layout: one-panel
 
@@ -407,7 +407,7 @@ Figure credit: Rao, Ryan, Fletcher, and Tag, Texas A&M, in OpenStax, Biology 2e.
 
 - A codon is a three-base mRNA word.
 - Start and stop codons set the translated region.
-- Several codons can specify the same amino acid (redundancy); each codon has one meaning (unambiguous).
+- Several codons can specify the same amino acid (redundancy). In a given code, each codon has one meaning (unambiguous).
 - Nearly all species use the same codon meanings, with a few exceptions.
 - Reading-frame changes alter the downstream protein message.
 

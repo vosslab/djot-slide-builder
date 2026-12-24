@@ -37,11 +37,11 @@ OpenStax, _Biology 2e_, sections 7.1, 7.3-7.4, and 7.7.
 
 === layout: one-panel
 
-# *Which Sample Still Uses Oxygen?*
+# *Which Sample Uses More Oxygen Than the Control?*
 
 @body
 
-Teaching model. Each value is a percent of the control. Fuel, O~2~ and ADP are available to all three samples.
+Teaching model. Equal amounts of mitochondria, equal run times. Fuel, O~2~, and ADP available. Values are % of control.
 
 {table-style=standard}
 | Sample | O~2~ use | H^+^ gradient | ATP output |
@@ -50,11 +50,11 @@ Teaching model. Each value is a percent of the control. Fuel, O~2~ and ADP are a
 | X | 115 | 25 | 20 |
 | Y | 5 | 20 | 15 |
 
-Possible faults: blocked electron transfer to O~2~ or an H^+^ bypass around ATP synthase. O~2~ use tracks electron flow to oxygen. Which faulty sample uses O~2~ at least as fast as the control? Write or type the sample and its O~2~-use value (30 s).
+A fault blocks electron flow to O~2~ or lets H^+^ bypass ATP synthase. Which sample used more O~2~ than the control? Write or type its ID and O~2~ use (30 s).
 
 @speaker-notes
 
-Collect X and 115. Ask how a chain can still use oxygen rapidly when ATP output is low. Hold the explanation until the later reveal. These model values are percentages of the matched control for each measurement. Compare samples within each column.
+Collect X and 115. O~2~ use tracks electron flow to oxygen. Ask how a chain can still use oxygen rapidly when ATP output is low. Hold the explanation until the later reveal. These model values are percentages of the matched control for each measurement. Compare samples within each column.
 
 === layout: section
 
@@ -146,7 +146,7 @@ Rao, Ryan, Fletcher, and Tag (Texas A&M). [OpenStax 7.4](https://openstax.org/bo
 
 @speaker-notes
 
-Trace electrons from NADH to Complex I and from succinate through bound FAD in Complex II. Both routes pass through coenzyme Q, Complex III, cytochrome c, and Complex IV. Oxygen accepts electrons and protons to form water. Complexes I, III, and IV pump protons into the intermembrane space. Complex II transfers electrons without pumping. Oxidative phosphorylation couples electron transport to ATP synthesis through the gradient. ATP synthase makes the ATP. Oxidizing NADH frees NAD^+^ for reuse. Shuttles move reducing equivalents from cytosolic NADH into mitochondria. This makes the ATP yield vary. ATP demand changes how much ADP is available and can change respiration rate. Connect this regulation to 11B and assigned section 7.7.
+Trace electrons from NADH to Complex I and from succinate through bound FAD in Complex II. Both routes pass through coenzyme Q, Complex III, cytochrome c, and Complex IV. Oxygen accepts electrons and protons to form water. Complexes I, III, and IV pump protons into the intermembrane space. Complex II transfers electrons without pumping. Oxidative phosphorylation couples electron transport to ATP synthesis through the gradient. ATP synthase makes the ATP. Oxidizing NADH frees NAD^+^ for reuse. Shuttles move reducing equivalents from cytosolic NADH into mitochondria. The ATP yield depends on which shuttle is used. ATP demand changes how much ADP is available and can change respiration rate. Connect this regulation to 11B and assigned section 7.7.
 
 === layout: one-panel
 
@@ -409,7 +409,7 @@ Two three-carbon pyruvate form per six-carbon glucose. Glycolysis yields two net
 
 @body
 
-![The cycle starts with 6-carbon citrate, releases two CO2, and regenerates the 4-carbon acceptor. Fill in the reduced carriers and ATP or GTP yields.](assets/lect12b-respiration/tca_refresh/turn-retrieval.drawn.svg)
+![The acetyl group joins the 4-carbon acceptor, giving 6 carbons. Two CO2 leave and the 4-carbon acceptor is regenerated. Predict the reduced carriers and ATP or GTP yields.](assets/lect12b-respiration/tca_refresh/turn-retrieval.drawn.svg)
 
 Predict the reduced carrier and ATP/GTP yields per turn, then identify which reaction steps produce them.
 
@@ -425,7 +425,7 @@ Read and complete the blank "What goes in" and "What comes out" rows aloud for e
 
 @speaker-notes
 
-NADH donates electrons at Complex I and leaves as NAD^+^. In Complex II, succinate reduces bound FAD to FADH~2~. The cofactor passes those electrons along and stays bound. Oxygen is the terminal electron acceptor. It is reduced to water at Complex IV. Complexes I, III, and IV pump protons from the matrix into the intermembrane space. ATP synthase is a separate complex. It uses the downhill return of protons to make ATP.
+NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes succinate to fumarate. The electrons reduce bound FAD to FADH~2~. The cofactor passes those electrons along and stays bound. Oxygen is the terminal electron acceptor. It is reduced to water at Complex IV. Complexes I, III, and IV pump protons from the matrix into the intermembrane space. ATP synthase is a separate complex. It uses the downhill return of protons to make ATP.
 
 === layout: one-panel
 

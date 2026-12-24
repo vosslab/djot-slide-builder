@@ -45,7 +45,7 @@ OpenStax, _Biology 2e_, sections 8.1-8.2.
 
 @right
 
-- Compare the two blue peaks. Then compare the red absorption peak with the leaf's highest-response band. Which difference is smaller?
+- Compare the two blue peaks. Compare the red absorption peak with the leaf's highest-response band. Which gap is smaller?
 - Which range fixed more CO~2~ per absorbed photon?
 - Write both claims (90 seconds). Compare with a partner or check your calculation (45 seconds).
 
@@ -63,10 +63,10 @@ The PSII absorption and leaf action measurements come from different experiments
 
 @body
 
-- The two blue peaks are about 13 nm apart. PSII reaction-center chlorophyll *a* peaks at 437 nm. Leaf action peaks near 450 nm. The red absorption peak at 672 nm is at least 47 nm from the 600-625 nm leaf action band.
+- The blue PSII absorption peak is at 437 nm. The blue leaf action peak is near 450 nm. They're about 13 nm apart. The red absorption peak at 672 nm is at least 47 nm from the 600-625 nm leaf action band.
 - The leaf fixed more CO~2~ per absorbed photon at 600-625 nm. It took about 10 photons per CO~2~ there and about 12 at 450 nm.
 - Absorption measures light captured. This action spectrum measures photosynthetic yield per absorbed photon.
-- These peaks leave a question open. How much photosynthesis occurs at 550 nm?
+- How much photosynthesis occurs at 550 nm? Can we tell from the peaks?
 
 @citation
 
@@ -165,7 +165,7 @@ Both examples start with the same number of photons. The leaf absorbs more red l
 
 @speaker-notes
 
-Red is the expected answer when the incoming light is weak. Keep three measures separate. How much light does the leaf absorb? How much carbon does it fix per photon? How much mass does it gain over time?
+In this model, expect red under weak light. Keep three measures separate. How much light does the leaf absorb? How much carbon does it fix per photon? How much mass does it gain over time?
 
 === layout: one-panel
 
@@ -266,7 +266,7 @@ For the live block, advance from the leaf-color feedback to Key Takeaways, then 
 
 @body
 
-A snapshot shows wavelength. A signal at one point over time shows period and frequency.
+A snapshot shows how the wave varies in space. Use it to measure wavelength. A signal at one point over time shows period and frequency.
 
 ![Position and time views distinguish wavelength, amplitude, period, and frequency](assets/lect13c-photo2-light/wave-properties.drawn.svg)
 
@@ -373,7 +373,7 @@ Which choice falls in that highest-response band? Choose and explain (30 seconds
 
 - *D. 625 nm* lies in the reported 600-625 nm band.
 - The blue peak is near 450 nm. The source does not give a full curve here.
-- We'd need whole-plant growth measurements to compare grow lights across conditions.
+- Leaf quantum yield measures photosynthesis per absorbed photon. We'd need growth data to compare grow lights across conditions.
 
 @citation
 

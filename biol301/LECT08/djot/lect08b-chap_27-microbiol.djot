@@ -207,7 +207,7 @@ Original teaching illustration.
 
 @left
 
-- Three common bacterial shapes:
+- Three common bacterial shapes
   - *spherical* (cocci)
   - *rod-shaped* (bacilli)
     - Rod-shaped cells can be oval, tapered, or curved.
@@ -355,6 +355,47 @@ Write or type one claim and one limit (1 min). Compare or reconsider (1 min), th
 @speaker-notes
 
 Pigments in the community could explain the pink color. The photo can't tell us which species are there or how much color each contributes. Treat the examples of pigment sources as background. Ask students to revise their claim.
+
+=== layout: big-image
+
+@image
+
+![Panel a shows cell concentrations at eight depths in Lake Averno. Depth increases downward. In each pair, the upper teal bar shows bacteria and the lower orange bar shows archaea. The bars reach about 47 and 4 million cells per mL at 24 m and about 59 and 16 at 34 m. At the other depths, bacteria range from about 3 to 7.5 million cells per mL and archaea from near zero to about 1.4 million.](assets/lect08b-chap_27-microbiol/tassi-2018-lake-averno-fig4.png)
+
+@caption
+
+*Do Bacteria and Archaea Peak at the Same Depth?* In (a), trace the longest upper and lower bars to the depth axis. Write each depth (75 s).
+
+@citation
+
+Tassi et al. (2018), [PLOS ONE, Fig. 4](https://doi.org/10.1371/journal.pone.0193914.g004). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Switch from the Great Salt Lake photo to Lake Averno in Italy, where researchers counted bacteria and archaea at different depths. Use the left plot, panel (a). Read the depth axis aloud from top to bottom, starting at the surface. Each sample has an upper teal bar for bacteria and a lower orange bar for archaea. The length shows millions of cells per mL. Trace a pair from the shared edge of its bars back to the depth axis. Read the text description if needed.
+
+Give students 75 seconds to answer privately. Give them 75 seconds to compare with a partner or recheck solo, then revise. Have them point to the two bars they chose.
+
+=== layout: big-image
+
+@image
+
+![In panel a, an arrow points toward the longest upper teal bar for bacteria. The longest lower orange bar for archaea is part of the same bottom pair at 34 m, just above the 35 m tick.](assets/lect08b-chap_27-microbiol/tassi-2018-lake-averno-fig4.png)
+
+{color=red}
+arrow: 42 72 48.2 85.1
+
+@caption
+
+*Both Groups Peak at the Bottom Sample.* In Lake Averno, both longest bars are at 34 m. The longer upper bar shows more bacteria per mL there.
+
+@citation
+
+Tassi et al. (2018), [PLOS ONE, Fig. 4](https://doi.org/10.1371/journal.pone.0193914.g004). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 60 seconds for feedback and revision. Follow the arrow to the longest upper bar, then point to the longest lower bar in that same pair. Trace the pair back to the depth axis. It is the 34 m sample, just above the 35 m tick. If students choose the shorter orange bar near 24 m, ask them to compare the lower bar in each of those two pairs. Ask students to revise their answer using the paired bars. This comparison describes the sampled depths in this lake on one date. Within the same minute, ask whether bacteria or archaea are more concentrated at 24 m. Read the two bar lengths aloud as needed.
 
 
 === layout: two-over-one-panels
@@ -700,7 +741,7 @@ The schematic shows forms in the examples. Cell shape alone does not establish p
 
 @caption
 
-Fimbriae are short attachment structures. _Porphyromonas gingivalis_ fimbriae; source bar is *200 nm*.
+These short filaments help _Porphyromonas gingivalis_ attach. The original scale bar is *200 nm*.
 
 @citation
 
@@ -708,7 +749,7 @@ Nagano et al. (2017), PLOS ONE (CC BY 4.0); cropped. https://doi.org/10.1371/jou
 
 @speaker-notes
 
-The thin filaments are shown on a PGN_1808-overexpressing mutant; arrows identify them and the scale bar is 200 nm.
+The arrows point to thin filaments on a mutant that overexpresses PGN_1808. The scale bar is 200 nm.
 
 
 
@@ -716,15 +757,15 @@ The thin filaments are shown on a PGN_1808-overexpressing mutant; arrows identif
 
 @image
 
-![Owned schematic of fimbriae with a 1 micrometre reference; not microscopy evidence](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-fimbriae-1um.svg)
+![Drawing of fimbriae with a 1 micrometre reference bar.](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-fimbriae-1um.svg)
 
 @caption
 
-This schematic uses a *1 &#181;m* reference. How many nanometers is that? Compare it with the previous TEM's *200 nm* bar. Can screen width alone tell you an object's real size?
+The reference bar in this drawing is *1 &#181;m*. How many nanometers is that? Compare it with the *200 nm* bar in the previous micrograph. Can you tell an object's real size from its width on screen alone?
 
 @speaker-notes
 
-1 &#181;m is 1,000 nm, five times 200 nm. Screen width alone does not give real size; use the scale bar as a reference.
+1 &#181;m is 1,000 nm, five times 200 nm. Use the scale bar to estimate real size. Screen width alone isn't enough.
 
 
 
@@ -744,7 +785,7 @@ Castelain et al. (2016), PLOS ONE (CC BY 4.0); cropped. https://doi.org/10.1371/
 
 @speaker-notes
 
-This strain overexpresses the pil operon; the original scale bar is 500 nm.
+This strain overexpresses the pil operon. The original scale bar is 500 nm.
 
 
 === layout: one-panel
@@ -760,11 +801,11 @@ This strain overexpresses the pil operon; the original scale bar is 500 nm.
 
 @image
 
-![Owned schematic labels flagellar filament, hook, basal body, and motor](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-flagellum-motor.svg)
+![Labeled drawing of the flagellar filament, hook, basal body, and motor.](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-flagellum-motor.svg)
 
 @caption
 
-The filament connects to a hook and then to a basal motor that crosses the cell envelope.
+The hook connects the filament to the motor that spans the cell envelope.
 
 
 
@@ -789,7 +830,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to write individually, then 90 seconds to compare with a partner. Ask them to revise one match and point to the evidence for each choice. Keep the answer for the next slide. These structures are clues for classification, not a complete description of every bacterial cell.
+Give students 60 seconds to write on their own, then 90 seconds to compare with a partner. Ask them to revise one match and point to the evidence for each choice. Save the answer for the next slide. The structures give clues for classification. A bacterium may lack one or more of them.
 
 
 
@@ -833,7 +874,7 @@ Ask students to revise their matches in a different color or add a brief correct
 
 @right
 
-- *(a) Nitrosomonas mobilis:* layered cytoplasmic membranes; source scale bar is *0.5 &#181;m*. This image is not itself a labeled respiration diagram.
+- *(a) Nitrosomonas mobilis:* layered cytoplasmic membranes. The original scale bar is *0.5 &#181;m*. The image shows the layers without identifying where respiration occurs.
 
 @citation
 
@@ -874,13 +915,13 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
 
 The motile bacterium uses light for energy and organic compounds as its carbon source.
 
-Choose one for each: light or chemicals for energy? CO~2~ or organic compounds for carbon?
+Does it get energy from light or chemicals? Does it get carbon from CO~2~ or organic compounds?
 
 Write or type both choices (1 min). Compare or reconsider (1 min), then revise.
 
 @speaker-notes
 
-The resource-use facts come from a separate evidence card. They are not deductions from the flagellum. Students can choose from the evidence before the names are introduced. Ask whether light as energy implies carbon dioxide as carbon; it does not.
+The evidence card tells us where the cell gets its energy and carbon. The flagellum tells us neither. Let students choose from the evidence before naming the nutritional modes. Does using light for energy tell us the cell uses CO~2~ for carbon? No.
 
 
 
@@ -927,7 +968,7 @@ The microbial world is not simply harmful or helpful: roles depend on organism a
 
 ![Carbon exchange between a photosynthetic autotroph and a heterotroph](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-carbon-exchange-native.svg)
 
-Energy flows through the system; carbon cycles between forms.
+Energy flows through the system. Carbon cycles between forms.
 
 
 
@@ -1000,7 +1041,7 @@ OpenStax, [_Biology 2e_ §8.2](https://openstax.org/books/biology-2e/pages/8-2-t
 
 @speaker-notes
 
-Give students 30 seconds to name each nutritional mode and underline the energy and carbon clues, then 30 seconds to compare or revise. The cyanobacterium is a photoautotroph. _E. coli_ is a chemoheterotroph in this example. Ask which example uses one resource for three jobs. Glucose contributes carbon to biomass, and its oxidation supplies electrons and usable energy.
+Give students 30 seconds to name each nutritional mode and underline the energy and carbon clues. Give them 30 seconds to compare or revise. The cyanobacterium is a photoautotroph. In this example, _E. coli_ is a chemoheterotroph. Which uses the same source for all three? _E. coli_ uses carbon from glucose to build biomass. When the cell oxidizes glucose, it gets electrons and usable energy.
 
 
 
@@ -1055,7 +1096,7 @@ Where do heterotrophs obtain carbon?
 - *Cucumber mosaic virus* (FNY isolate) has about 8,600 nucleotides across three RNA segments.
 - *Bacteriophage T4* has about 169,000 base pairs in one double-stranded DNA molecule.
 
-Each segment is a piece of a viral genome. For a segmented virus, add the lengths of the segments to get the total.
+A segmented viral genome comes in separate pieces. Add their lengths to get the total genome length.
 
 @citation
 
@@ -1104,7 +1145,7 @@ The figures describe one bacterial strain's reference chromosome and one human m
 
 @caption
 
-This schematic models a chromosome and smaller plasmids. It is not a micrograph.
+The drawing shows a bacterial chromosome and smaller plasmids.
 
 @citation
 
@@ -1115,10 +1156,10 @@ Original teaching schematic.
 
 @left
 
-- This schematic compares _E. coli_ cell length with the contour length of its circular genome.
+- Compare an _E. coli_ cell with the length of its circular genome.
   - A cell is about 1-2 micrometers long.
-  - The genome has about 4.6 million base pairs and a contour length of about 1.6 mm, roughly 1,000 times the cell's length.
-- DNA is folded inside the cell; the drawing compares lengths, not a physical spreading or microscopy result.
+  - The genome has about 4.6 million base pairs. Its contour length is about 1.6 mm, roughly 1,000 times the cell's length.
+- The DNA is folded inside the cell. The drawing compares modeled lengths.
 
 @right
 
@@ -1140,7 +1181,7 @@ Original teaching schematic.
 
 @right
 
-A single habitat can contain many kinds of prokaryotes. These symbols are illustrative, not sampled organisms.
+A single habitat can contain many kinds of prokaryotes. The symbols represent different kinds of organisms in this model.
 
 @citation
 
@@ -1169,7 +1210,7 @@ Original teaching schematic by Neil R. Voss.
 
 @speaker-notes
 
-The colored marks are abstract patterns, not sequences or assay results. Similarity can support comparison. It does not by itself establish identity or species.
+Use the colored marks to compare patterns across the two communities. They are illustrations of patterns, not sequences or assay results. Similarity alone can't tell you which species are present.
 
 
 === layout: two-panels
@@ -1182,7 +1223,7 @@ The colored marks are abstract patterns, not sequences or assay results. Similar
 
 @right
 
-The 16S rRNA gene is broadly shared among bacteria and archaea. Conserved regions support comparisons; variable regions help distinguish related organisms.
+The 16S rRNA gene is broadly shared among bacteria and archaea. Use conserved regions to make comparisons. Variable regions help distinguish related organisms.
 
 @citation
 
@@ -1190,7 +1231,7 @@ Original teaching schematic; OpenStax, Biology 2e, sections 22.1-22.3 (CC BY-NC-
 
 @speaker-notes
 
-The bar is a conceptual model, not a sequence, assay design, or map of exact region lengths. The 16S rRNA marker makes comparisons possible across many prokaryotes while variable regions carry differences useful for distinguishing groups.
+The bar shows conserved and variable regions in a model. It gives no sequence, assay design, or exact region lengths. Many prokaryotes share this marker. Differences in the variable regions can help tell groups apart.
 
 
 === layout: two-panels
@@ -1232,7 +1273,7 @@ Illustrative teaching data; original schematic by Neil R. Voss.
 
 @speaker-notes
 
-The bars are invented classroom data and describe relative shares, not cell counts or measurements. In X, A is the largest share; in Y, B is the largest. Relative abundance does not alone reveal total community size or organism identity.
+The bars show made-up shares for class. A has the largest share in X. B has the largest share in Y. Shares alone can't tell us which organisms are there or how many cells each community contains.
 
 
 === layout: two-panels
@@ -1299,7 +1340,7 @@ Keep this feedback next to the list prompt. Use the same comparison criteria in 
 | A: OpenStax | Bacteria are used to make yogurt. |
 | B: Review | Two named species work together to turn milk lactose into lactic acid. |
 
-Which source supports a species-level metabolism claim? Explain the limit of the other source (2 min). Record your choice. Compare for 2 min, then revise if needed. Post to the class wall or keep your work on paper.
+Which source tells us what named bacteria do with lactose? Write your choice and say what the other source leaves out (2 min). Compare for 2 min, then revise if needed. Post to the class wall or keep your work on paper.
 
 @citation
 
@@ -1307,7 +1348,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0); Sfakianakis and Tzia (2014).
 
 @speaker-notes
 
-Source B supports the species-level metabolism claim. It names both bacteria and describes their combined conversion of lactose to lactic acid; it does not show either species acts alone. Source A supports only the general claim that bacteria are used to make yogurt. It names no species or metabolism. If the class wall is unavailable, students can work on paper. No online search is needed. Full reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), available at openstax.org; Sfakianakis and Tzia (2014), https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
+Source B names both bacteria and says they turn lactose into lactic acid together. It doesn't show either species does this alone. Source A only says that yogurt production uses bacteria. It names no species and gives no metabolic details. If the class wall is unavailable, use paper. No online search is needed. Full reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), available at openstax.org; Sfakianakis and Tzia (2014), https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
 
 
 
@@ -1369,7 +1410,7 @@ Choose one feature and classify an example from the lecture, aloud or in writing
 
 @speaker-notes
 
-Feedback cue: name the example and the feature used to classify it, then point to the supporting observation or function from lecture. Accept any accurate example discussed in class.
+Name the example and the feature used to classify it. Ask what observation or function from the lecture supports that choice. Accept any accurate example discussed in class.
 
 
 
@@ -1391,7 +1432,7 @@ Feedback cue: name the example and the feature used to classify it, then point t
 
 - Bacteria and archaea are widespread and diverse in shape, habitat, and metabolism.
 - Gram staining reveals differences in bacterial cell walls.
-- Cell structures protect, attach, transfer DNA, or move.
+- Cell structures help bacteria stay protected, attach to surfaces, transfer DNA, or move.
 - Several features are needed to classify bacteria.
 
 

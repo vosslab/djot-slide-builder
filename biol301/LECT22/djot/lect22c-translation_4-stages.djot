@@ -341,7 +341,7 @@ Original BIOL 301 course artwork.
 
 @caption
 
-The ribosome advances by one codon. The tRNAs shift from A to P and from P to E.
+During translocation, the ribosome advances by one codon. The tRNAs shift from A to P and from P to E.
 
 @citation
 
@@ -440,7 +440,7 @@ Calculate or estimate both probabilities. Which chain is more likely to be error
 
 @speaker-notes
 
-Give students time to calculate on their own. Have them compare with a partner or check alone before showing the next slide. We picked this error probability for the example. The model assumes the same probability at each position and independent errors. We are calculating the chance of an error-free chain.
+Give students time to calculate on their own. Have them compare with a partner or check alone before showing the next slide. The error probability is illustrative. The model assumes the same probability at each position and independent errors. We are calculating the chance of an error-free chain.
 
 === layout: one-panel
 
@@ -492,7 +492,7 @@ Ask students to explain why the probability drops as the chain gets longer. Remi
 
 @caption
 
-The stop codon reaches the A site. In standard termination, a release factor recognizes it.
+The stop codon reaches the A site. No ordinary tRNA matches it.
 
 @citation
 

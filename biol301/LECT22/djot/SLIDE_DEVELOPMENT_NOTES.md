@@ -223,6 +223,39 @@ fell from 146.2 to 144.1 deaths per 100,000 standard population. The speaker not
 age adjustment applies a common age distribution, while the total count can rise as a population
 grows or ages; these measures have different denominators.
 
+### Cell growth graph exercise
+
+"When Do the Counts Pull Apart?" and its feedback follow "What Can Cancer Cells Do?" and
+precede "The Cell Count Went Up. Show Me Why." Students sketch two lines in panel C after
+day 3. The open diamonds mark the control. The filled squares mark one group with the added
+active H-Ras variant. Both groups come from Barrett's esophageal lining cells with reduced p53.
+The lines are clearly separated by day 6. The control count changes little from day 10 to day
+13 while the filled squares keep rising. The x-axis places observation days at equal distances
+despite unequal intervals, so the task uses direction and named days. A changing count shows
+net growth. Independent observations of division and death would distinguish their effects.
+
+Xi Zhang, Chunhua Yu, Kathleen Wilson, Hui Ying Zhang, Shelby D. Melton, Xiaofang Huo,
+David H. Wang, Robert M. Genta, Stuart J. Spechler, and Rhonda F. Souza (2010).
+*Malignant Transformation of Non-Neoplastic Barrett's Epithelial Cells through Well-Defined
+Genetic Manipulations*. *PLOS ONE* 5(9), e13093.
+[Article](https://doi.org/10.1371/journal.pone.0013093).
+[Figure 3 and legend](https://doi.org/10.1371/journal.pone.0013093.g003).
+
+PLOS describes the article as released under a Creative Commons public-domain declaration.
+Crossref identifies the license as CC0 1.0. Figure 3 contains the authors' measurements and
+carries no separate credit. Both slides use the complete 2872 by 2048 publisher PNG at
+`assets/lect22e-cancer_1_defined/zhang-2010-cell-growth-fig3.png`. The feedback slide puts an
+editable outline around the panel C label and credits that addition below the image.
+[Crossref license record](https://api.crossref.org/works/10.1371/journal.pone.0013093).
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+[Complete source PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0013093.g003&size=large).
+
+The 3 min 25 s orientation, individual sketch, partner or solo check, revision, and transfer
+adapt Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Questions."
+Marker shapes and a named panel keep attention on the relevant comparison within the full
+figure, following Zeiger, *Essentials of Writing Biomedical Research Papers* (2000),
+chapter 8, and Alley, *The Craft of Scientific Presentations* (2003), chapter 4.
+
 ## Practice and source notes
 
 Standalone student prompts and worked feedback are in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md)

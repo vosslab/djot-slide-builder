@@ -53,7 +53,7 @@ Ask for a claim before showing the table. Cell types can differ in RNA abundance
 
 @body
 
-Each row names the proteins encoded by the mRNAs at that rank. Each percentage is that mRNA's share of all mRNA in its sample. The columns come from separate studies.
+Top mRNAs (% of sample mRNA) are labeled by the proteins they encode. Columns come from separate studies.
 
 | Rank | Pancreas | Liver | Embryonic stem cells |
 | --- | --- | --- | --- |
@@ -68,6 +68,42 @@ Berg et al., _Biochemistry_, Table 33.1: pancreas, Velculescu et al. (1995); liv
 @speaker-notes
 
 The pancreas and liver columns come from tissue samples. The third column comes from embryonic stem cells. The studies sampled them separately. Treat each column as a result from its own study. We lack a controlled comparison and cannot assume the samples are replicates or came from one person.
+
+=== layout: big-image
+
+@image
+
+![Grouped bars show relative DXS1, DXS2, and DXS3 mRNA, in left-to-right order within each tomato sample. The samples are leaves, roots, intact stems, stems with hairs removed, and isolated stem hairs. Capped lines show standard errors.](assets/lect24c-euk_gene_expression_1/hofberger-2015-tomato-dxs-expression-fig7.png)
+
+@caption
+
+*Where Does the Taller Bar Switch?* In tomato leaves and stem hairs (trichomes), compare DXS1 (left bar) with DXS2 (middle bar). Write which is taller in each sample (60 s). Compare or recheck, then revise.
+
+@citation
+
+Hofberger et al. (2015), [PLOS ONE, Fig. 7](https://doi.org/10.1371/journal.pone.0128808.g007). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Take 30 s to orient. Locate leaves on the far left and trichomes on the far right. Trichomes are hairs isolated from the tomato stem. The same gene occupies the same bar position in every group. Point to the bar tops for the measured mRNA levels. The authors used RT-qPCR with RCE1 as the reference gene. For an oral reading, give approximate bar heights for DXS1 then DXS2 in leaves (0.64 and 0.11) and stem hairs (0.30 and 1.68). Give 60 s to write which bar is taller in each sample. Give 60 s to compare with a partner or recheck solo, then revise.
+
+=== layout: big-image
+
+@image
+
+![The same grouped bars. In leaves the left DXS1 bar is taller than the middle DXS2 bar. In isolated stem hairs the middle DXS2 bar is taller.](assets/lect24c-euk_gene_expression_1/hofberger-2015-tomato-dxs-expression-fig7.png)
+
+@caption
+
+*Same Genes, Different Expression* DXS1 has the taller bar in leaves. DXS2 has the taller bar in stem hairs. Which gene has more mRNA depends on the tissue sample.
+
+@citation
+
+Hofberger et al. (2015), [PLOS ONE, Fig. 7](https://doi.org/10.1371/journal.pone.0128808.g007). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 60 s for feedback and revision (3 min 30 s total). Point to the two bar tops in leaves, then to their counterparts in stem hairs. Ask students to revise their answers if they followed the same taller bar in both groups. If someone points to a capped line, name it as standard error and point to the bar top for the mean mRNA level. These are mRNA measurements from bulk samples. Protein output and the regulatory mechanism need their own evidence. Connect the switch to differential gene expression on the next slide.
 
 === layout: one-panel
 
@@ -135,7 +171,7 @@ A simplified model compares the same gene in two cells:
 
 @speaker-notes
 
-The conditions are hypothetical. Both cells have the same gene. More access fits the higher transcription in the model. This comparison leaves the cause of the RNA difference open. Regulatory proteins can also differ.
+The conditions are hypothetical. Both cells have the same gene. Easier DNA access could help explain the higher pre-mRNA level. This comparison leaves the cause of the RNA difference open. Regulatory proteins can also differ.
 
 === layout: one-panel
 

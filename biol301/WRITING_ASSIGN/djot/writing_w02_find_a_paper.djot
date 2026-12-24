@@ -117,7 +117,8 @@ Open the full article in PMC and the record in PubMed. Follow "Free in PMC" when
 @speaker-notes
 
 In the example, [ti] searches only the title. AND requires both words. If the search misses
-papers on your topic, remove a tag or a term. Open each candidate to check that it fits W2.
+papers on your topic, remove a tag or a term. Even if a filter suggests a paper fits W2, open
+the paper and check it.
 
 @citation
 
@@ -226,7 +227,7 @@ corresponding-author note to find out whom to email.
 
 === layout: one-panel
 
-# Where Is the Corresponding Author?
+# Corresponding Author in the Byline
 
 @body
 
@@ -387,7 +388,7 @@ the harder research articles.
 This year I'll run your W2 papers through my research-paper analyzer,
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/).
 
-Run Paper snapshot on the paper you choose for W2.
+For W2, you must run Paper snapshot on the paper you choose.
 
 - Choose that paper's PDF and select *Analyze PDF*.
 - Check the analyzer's article type against the paper. Check one section or figure clue too.
@@ -464,8 +465,8 @@ hidden: true
 
 @body
 
-Rank the papers from most to fewest citations. Find the last paper whose citation count is at
-least as high as its rank. That rank is the h-index.
+Choose a citation table. Rank the papers from most to fewest citations. Find the last paper
+whose citation count is at least as high as its rank. That rank is the h-index.
 
 === layout: one-panel
 hidden: true

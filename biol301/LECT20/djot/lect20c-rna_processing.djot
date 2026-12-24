@@ -50,7 +50,7 @@ At 11:00, bring back the question from 20B. Can a cell make a different product 
 
 @speaker-notes
 
-Point to the 3-5 junction. It shows that exon 4 was skipped. The end of each transcript tells us where the RNA was cut and given a poly(A) tail. These choices differ between the two messages. The junction tells us what the RNA looks like. Protein amount and activity need separate measurements. Return to the source after students have seen the processing model.
+Point to the 3-5 junction in the neuronal message. It shows that splicing skipped exon 4. The thyroid message is cut and given a poly(A) tail at exon 4. Exons 5 and 6 lie downstream of that cut, so their absence comes from where the message ends. RNA junctions tell us which exons are joined. Protein amount and activity need separate measurements. Return to the source after students have seen the processing model.
 
 === layout: bookend
 
@@ -119,7 +119,7 @@ The cell adds the poly(A) tail after cleavage. The tail's adenines aren't copied
 
 @image
 
-![The capped, tailed pre-mRNA shows UTRs, exons, and introns. Splicing removes the introns and joins the exons. The mature mRNA keeps its cap, UTRs, and tail.](assets/lect20c-rna_processing/openstax-15-11.png)
+![The pre-mRNA shows a 5' cap, UTRs, exons, introns, and a poly-A tail. Splicing removes the introns and joins the exons. The mature mRNA keeps the cap, UTRs, and tail.](assets/lect20c-rna_processing/openstax-15-11.png)
 
 @caption
 
@@ -234,7 +234,7 @@ Haselbach et al. (2018), PDB 6FF7; structure data CC0; rendered view by Neil R. 
 
 @right
 
-![One pre-mRNA yields two isoforms. They keep different internal exons in the same transcript order.](assets/lect20c-rna_processing/proc20-45-alternative-splicing.svg)
+![The same pre-mRNA sequence can yield two isoforms that retain different internal exons in the original order.](assets/lect20c-rna_processing/proc20-45-alternative-splicing.svg)
 
 @citation
 
@@ -486,7 +486,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-This diagram simplifies the link between exons and protein domains. Some exons include untranslated regions (UTRs). Ribosomes leave those regions unread during translation. Splicing removes introns and keeps selected exons in their original order. Exon shuffling can occur over evolutionary time.
+This diagram simplifies the link between exons and protein domains. Some exons include untranslated regions (UTRs). Those regions are part of the mRNA and lie outside the coding sequence. Splicing removes introns and keeps selected exons in their original order. Exon shuffling can occur over evolutionary time.
 
 === layout: one-panel
 
@@ -511,8 +511,7 @@ In this counting exercise all exons are optional. Contrast that with the separat
 
 @body
 
-- A typical eukaryotic mRNA has a 5' cap, joined exons, and a 3' poly(A) tail.
-- Splicing can overlap with transcription and 3' end processing.
+- A typical eukaryotic mRNA has a 5' cap, joined exons, and a 3' poly(A) tail. Splicing can overlap with transcription and 3' end processing.
 - Spliceosomes use RNA and proteins to recognize splice sites and remove introns.
 - Alternative splicing produces different mRNAs by retaining different exons in their original order.
 

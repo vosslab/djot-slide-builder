@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560"><desc>NADH enters at complex I and FADH2 at complex II. Both feed Q, then III, cytochrome c, and IV; oxygen forms water. I, III, and IV pump protons.</desc><defs><marker id="dark" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#1e293b"/></marker><marker id="teal" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#176b68"/></marker><marker id="orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#d97745"/></marker></defs><rect x="35" y="45" width="930" height="120" rx="18" fill="#eaf6f4" stroke="#176b68" stroke-width="3"/><text x="500" y="92" text-anchor="middle" font-size="25" font-weight="700" font-family="Arial" fill="#1e293b">INTERMEMBRANE SPACE</text><text x="500" y="135" text-anchor="middle" font-size="20" font-family="Arial" fill="#176b68">H&#8314; accumulates here</text><rect x="35" y="205" width="930" height="115" fill="#d8c69b" stroke="#8d7855" stroke-width="3"/><rect x="35" y="340" width="930" height="130" rx="18" fill="#f3f6f8" stroke="#176b68" stroke-width="3"/><text x="500" y="430" text-anchor="middle" font-size="24" font-weight="700" font-family="Arial" fill="#1e293b">MITOCHONDRIAL MATRIX</text><rect x="135" y="190" width="100" height="145" rx="18" fill="#b9dce5" stroke="#176b68" stroke-width="3"/><text x="185" y="274" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial" fill="#1e293b">I</text><rect x="285" y="190" width="100" height="145" rx="18" fill="#d9e5ef" stroke="#176b68" stroke-width="3"/><text x="335" y="274" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial" fill="#1e293b">II</text><rect x="530" y="190" width="100" height="145" rx="18" fill="#cbe6d9" stroke="#176b68" stroke-width="3"/><text x="580" y="274" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial" fill="#1e293b">III</text><rect x="730" y="190" width="100" height="145" rx="18" fill="#f4c95d" stroke="#176b68" stroke-width="3"/><text x="780" y="274" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial" fill="#1e293b">IV</text><rect x="430" y="236" width="65" height="52" rx="26" fill="white" stroke="#176b68" stroke-width="3"/><text x="462" y="269" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial" fill="#1e293b">Q</text><rect x="640" y="236" width="72" height="52" rx="26" fill="white" stroke="#176b68" stroke-width="3"/><text x="676" y="269" text-anchor="middle" font-size="17" font-weight="700" font-family="Arial" fill="#1e293b">cyt c</text><path d="M235 260H430 M385 300L430 278 M495 260H530 M630 260H640 M712 260H730 M830 260H875" fill="none" stroke="#d97745" stroke-width="5" marker-end="url(#orange)"/><text x="100" y="378" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial" fill="#b4532a">NADH</text><line x1="150" y1="360" x2="175" y2="338" stroke="#d97745" stroke-width="4" marker-end="url(#orange)"/><text x="300" y="378" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial" fill="#b4532a">FADH&#8322;</text><line x1="325" y1="360" x2="330" y2="338" stroke="#d97745" stroke-width="4" marker-end="url(#orange)"/><line x1="185" y1="190" x2="185" y2="145" stroke="#176b68" stroke-width="5" marker-end="url(#teal)"/><line x1="580" y1="190" x2="580" y2="145" stroke="#176b68" stroke-width="5" marker-end="url(#teal)"/><line x1="780" y1="190" x2="780" y2="145" stroke="#176b68" stroke-width="5" marker-end="url(#teal)"/><text x="880" y="230" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial" fill="#b4532a">O&#8322;</text><text x="890" y="300" text-anchor="middle" font-size="18" font-family="Arial" fill="#1e293b">H&#8322;O</text><rect x="70" y="485" width="400" height="52" rx="8" fill="white" stroke="#8293a3" stroke-width="2"/><text x="270" y="518" text-anchor="middle" font-size="16" font-family="Arial" fill="#1e293b">What goes in: ____________________</text><rect x="530" y="485" width="400" height="52" rx="8" fill="white" stroke="#8293a3" stroke-width="2"/><text x="730" y="518" text-anchor="middle" font-size="16" font-family="Arial" fill="#1e293b">What comes out: __________________</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <title>Mitochondrial electron transport</title>
+  <desc>NADH donates electrons at Complex I. Succinate donates electrons via bound FAD at Complex II. Both routes feed Q, then Complex III, cytochrome c, and Complex IV, where oxygen is reduced to water. Complexes I, III, and IV pump protons from the matrix into the intermembrane space.</desc>
+  <defs>
+    <marker id="teal" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="14" refY="6.5" orient="auto">
+      <path d="M0 0L15 6.5L0 13Z" fill="#176b68"/>
+    </marker>
+    <marker id="orange" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto">
+      <path d="M0 0L12 5.5L0 11Z" fill="#a44b26"/>
+    </marker>
+  </defs>
+
+  <g font-family="Arial" fill="#1e293b" text-anchor="middle">
+    <rect x="35" y="45" width="930" height="120" rx="18" fill="#eaf6f4" stroke="#176b68" stroke-width="3"/>
+    <text x="500" y="86" font-size="25" font-weight="700">INTERMEMBRANE SPACE</text>
+    <text x="500" y="118" font-size="20" fill="#176b68">H&#8314; accumulates here</text>
+    <rect x="35" y="205" width="930" height="115" fill="#d8c69b" stroke="#8d7855" stroke-width="3"/>
+    <rect x="35" y="340" width="930" height="130" rx="18" fill="#f3f6f8" stroke="#176b68" stroke-width="3"/>
+    <text x="615" y="423" font-size="24" font-weight="700">MITOCHONDRIAL MATRIX</text>
+
+    <g stroke="#176b68" stroke-width="3">
+      <rect x="135" y="188" width="100" height="148" rx="18" fill="#b9dce5"/>
+      <rect x="285" y="273" width="100" height="81" rx="18" fill="#d9e5ef"/>
+      <rect x="548" y="188" width="90" height="148" rx="18" fill="#cbe6d9"/>
+      <rect x="752" y="188" width="92" height="148" rx="18" fill="#f4c95d"/>
+      <rect x="438" y="224" width="62" height="61" rx="26" fill="white"/>
+      <rect x="662" y="176" width="66" height="40" rx="20" fill="white"/>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="185" y="275">I</text>
+      <text x="335" y="323">II</text>
+      <text x="593" y="275">III</text>
+      <text x="798" y="275">IV</text>
+    </g>
+    <text x="469" y="262" font-size="20" font-weight="700">Q</text>
+    <text x="695" y="202" font-size="18" font-weight="700">cyt c</text>
+
+    <g fill="none" stroke="#a44b26" stroke-width="4" marker-end="url(#orange)">
+      <path d="M236 242H438"/>
+      <path d="M386 300L441 275"/>
+      <path d="M501 242H546"/>
+      <path d="M636 196H660"/>
+      <path d="M730 196H753"/>
+      <path d="M846 249H865"/>
+      <path d="M185 376V339"/>
+      <path d="M335 376V357"/>
+    </g>
+    <g fill="none" stroke="#176b68" stroke-width="5" marker-end="url(#teal)">
+      <path d="M185 187V144"/>
+      <path d="M593 187V144"/>
+      <path d="M798 187V144"/>
+    </g>
+    <g font-size="18" font-weight="700" fill="#b4532a">
+      <text x="185" y="402">NADH</text>
+      <text x="335" y="402">Succinate<tspan x="335" y="424">(via bound FAD)</tspan></text>
+    </g>
+    <text x="913" y="255" font-size="18" font-weight="700">O&#8322; &#8594; H&#8322;O</text>
+
+    <g fill="white" stroke="#8293a3" stroke-width="2">
+      <rect x="70" y="485" width="400" height="52" rx="8"/>
+      <rect x="530" y="485" width="400" height="52" rx="8"/>
+    </g>
+    <g font-size="16">
+      <text x="270" y="518">What goes in: ____________________</text>
+      <text x="730" y="518">What comes out: __________________</text>
+    </g>
+  </g>
+</svg>

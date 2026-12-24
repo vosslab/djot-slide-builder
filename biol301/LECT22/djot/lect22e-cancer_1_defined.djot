@@ -61,7 +61,7 @@ Keep one line in your case notes: *1. Net growth rose because fewer cells died.*
 
 @speaker-notes
 
-A common first response is 'B sped up division.' Have students point to 8 in both rows and revise that claim. The counts cover one interval. We still need evidence for the molecular cause and whether growth stays outside normal controls.
+A common first response is 'B sped up division.' Have students point to 8 in both rows and revise that claim. The counts cover one interval. We'd need more evidence to find the molecular cause or see whether the change persists.
 
 === layout: one-panel
 
@@ -218,6 +218,44 @@ Check that students cite both findings. The first table showed reduced cell deat
 @speaker-notes
 
 The 2000 model described the first six items. The later framework groups nine capabilities. Genome instability can increase variation among cells, which can help some capabilities arise. Use the list to describe what cancer cells can do. To define cancer, come back to growth outside normal controls.
+
+=== layout: big-image
+
+@image
+
+![Three panels show results from Barrett's esophageal lining cells with reduced p53. Panel C, lower right, plots cell numbers in thousands. At days 3, 6, 8, 10 and 13, the open diamonds (control) are about 300, 340, 520, 580 and 620. The filled squares (a group with added active Ras) are about 500, 900, 1300, 2100 and 2400. Triangles mark a second group with added active Ras.](assets/lect22e-cancer_1_defined/zhang-2010-cell-growth-fig3.png)
+
+@caption
+
+*When Do the Counts Pull Apart?* In panel C, follow the open diamonds (control) and filled squares (added active Ras) after day 3. Which line nearly levels off? *Sketch both (60 s).*
+
+@citation
+
+Zhang et al. (2010), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.0013093.g003). [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+@speaker-notes
+
+Take 30 s to orient. Point to C at the lower right. The authors counted Barrett's epithelial cells from the esophageal lining. Both groups had reduced p53. The control has no added active H-Ras variant. Show where to find each marker and read the units on both axes. Students can use the values in the figure description. Give 60 s to sketch the two lines or describe their shapes. Allow 45 s to compare with a partner or recheck solo and locate the nearly flat segment. Give 20 s to revise.
+
+=== layout: big-image
+
+@image
+
+![Zhang and colleagues' three-panel figure. Panel C plots cell numbers in thousands over days in Barrett's esophageal lining cells with reduced p53. The control diamonds change little from day 10 to day 13. The filled squares, one group with added active Ras, rise between those days. An outline marks the panel C label.](assets/lect22e-cancer_1_defined/zhang-2010-cell-growth-fig3.png)
+
+outline: 46 51.7 4.1 4.1
+
+@caption
+
+The *open diamonds* nearly level off from day 10 to day 13. The *filled squares* keep rising. More divisions, fewer deaths, or both could explain the gain in cell number.
+
+@citation
+
+Zhang et al. (2010), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.0013093.g003). [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Panel C outline added.
+
+@speaker-notes
+
+Take 50 s for feedback and transfer (3 min 25 s total). Point out the widening gap by day 6, then trace the last two marks on each line. Ask students to check their sketches. Division can continue when a count holds steady if deaths balance the cells added by division. Cell counts show net growth. Ask what separate observations helped explain the count in Dish B. The earlier table gave cells added by division and cells lost to apoptosis. That same distinction guides us here.
 
 === layout: one-panel
 

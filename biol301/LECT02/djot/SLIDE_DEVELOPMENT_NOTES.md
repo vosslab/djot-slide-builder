@@ -117,6 +117,26 @@ ratio. Record the prompt and answer on different pages.
 
 ### Ice, solution, and buffer evidence
 
+- **Thursday lake graph**. Samuel E. Tuttle, Steven R. Roof, Michael J. Retelle, Alan Werner,
+  Grant E. Gunn, and Erin L. Bunting (2022), “Evaluation of Satellite-Derived Estimates of
+  Lake Ice Cover Timing on Linnévatnet, Kapp Linné, Svalbard Using In-Situ Data,”
+  *Remote Sensing* 14(6), 1311, [doi:10.3390/rs14061311](https://doi.org/10.3390/rs14061311).
+  Both slides immediately before “If Pond Ice Sank” use the complete, unchanged
+  [publisher Figure 3 PNG](https://mdpi-res.com/remotesensing/remotesensing-14-01311/article_deploy/html/images/remotesensing-14-01311-g003.png).
+  The [publisher rights statement](https://www.mdpi.com/2072-4292/14/6/1311#:~:text=Licensee%20MDPI)
+  and [Crossref metadata for the version of record](https://api.crossref.org/works/10.3390/rs14061311)
+  identify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure 3 plots the
+  team's mooring G measurements and carries no separate credit or restriction.
+  Figure 1 has a separate map credit.
+  In the large figure, students trace the 3 and 35 m temperatures across the FUE and BUE
+  arrows, from full surface ice cover to the last ice clearing. They mark a month when the lines
+  are far apart and one when they are close again (40 s), compare or recheck solo (60 s), and
+  revise (20 s).
+  Two editable feedback arrows cue March and the second September tick. In March, at
+  3 m the water was near 0 &#176;C and at 35 m it was about 1.3 &#176;C, evidence of liquid
+  water below ice. By the second September tick the lines are close together. The figure
+  records a year at one mooring. Section 3.1 reports that winter temperature differences vary
+  across years. The pond prompt applies the separate density and insulation explanation.
 - **Tasman Glacier Lake**. [Pseudopanax, 5 January 2016][tasman], released worldwide into the
   public domain, original JPEG 4,896 x 2,880. SHA-256
   `269d6bab44b53a3dc2c47409ec4517ae077218a6e4ee127fe2600879510f50b6`.

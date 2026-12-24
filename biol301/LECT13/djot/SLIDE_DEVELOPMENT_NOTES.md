@@ -33,6 +33,11 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   with photoautotrophs. The revision keeps the organism comparison and distinguishes
   vent microbes that get energy by oxidizing inorganic chemicals. The two examples use CO&#x2082;
   as a carbon source. [NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+- **13B, Photosystem Energy.** `photosystem-energy.drawn.svg` is a course schematic of electron
+  energy changes adapted from Rao, Ryan, and Fletcher, Texas A&M University, in [OpenStax,
+  *Biology 2e*, section 8.2, Figure 8.17](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at
+  openstax.org.
 - **13B, Light Reactions After The Isotope Evidence.** Slide 22 and 14C slide 8 share the original
   BIOL 301 vector `refresh/thylakoid-light-reactions.drawn.svg`, authored with Codex. Its lumen is
   above the membrane, and the aqueous stroma is below it. The solid electron route connects
@@ -95,6 +100,25 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
   photosystem images explain how water also supplies electrons for linear flow.
   [Ruben, Randall, Kamen, and Hyde (1941)](https://doi.org/10.1021/ja01848a512).
+- **13D, When Does More Light Help Most? and More Light Helps Most at Low Light.** The Thursday
+  graph exercise follows the crop-biomass feedback and precedes the study divider. Students
+  trace *A. hybridus* in 90 seconds and sketch or describe where its net CO&#x2082; uptake rises
+  sharply and where the rise eases. They compare or recheck for 60 seconds and then revise.
+  Location cues pick out partly overlapping filled circles without overlays. Feedback and transfer
+  take 60 seconds and use the gentler rise to explain the smaller benefit of added light at higher
+  intensities. The measurements describe leaf gas exchange in a chamber. Explaining the slowdown
+  needs more evidence.
+  Mildred Osei-Kwarteng, Emmanuel Ayipio, Dany Moualeu-Ngangue, Gerhard Buck-Sorlin, and
+  Hartmut Stützel (2022), "Interspecific variation in leaf traits, photosynthetic light response,
+  and whole-plant productivity in amaranths (Amaranthus spp. L.)," *PLOS ONE* 17(6), e0270674.
+  The complete 1,371 x 1,343 PNG is unchanged in
+  `assets/lect13d-photo3-light_reactions/osei-kwarteng-2022-amaranth-light-response-fig2.png`.
+  Figure 2 reports the authors' measurements and carries the article's CC BY 4.0 terms. The figure
+  and legend have no separate credit or restriction.
+  [Article DOI 10.1371/journal.pone.0270674 and copyright statement](https://doi.org/10.1371/journal.pone.0270674),
+  [Figure 2 legend](https://doi.org/10.1371/journal.pone.0270674.g002),
+  [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0270674.g002&size=large),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Earlier Refresh Record
 

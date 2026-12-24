@@ -176,42 +176,33 @@ NonCommercial condition.
   supplied PNG's authorship. The supplied raster remains stored and held until its renderer scene
   or original production evidence confirms authorship and the source coordinates.
 
-### Replication fork motion on 18C
+### Initiation and fork motion on 18C
 
-Current slide 21, "One Fork, Different Jobs," uses the Voss Lab Protein Structure Animator
-preview [replication-fork.animated.webp](assets/lect18c-dna_replication/replication-fork.animated.webp).
-This is the byte-for-byte December 23, 2026 copy of the upstream
-`protein-structure-animator/docs/screenshots/replication_fork_demo.webp` (896 × 448, 136 frames,
-14 seconds, 5,819,614 bytes). Its SHA-256 is
-`897f59a1eb1295d8210b987e26da81e24361260eef4ad8d4e060df7ad6615c55`. The virtual
-`.animated.gif` reference embeds a GIF fallback for Impress. The documentation preview fits the
-decoded GIF budget. The full 1280 × 640 WebP samples 280 PNGs, coalesced into 271 encoded frames;
-it exceeds the palette budget. Visible credit identifies Voss Lab, CC BY 4.0, the GIF conversion,
-and both CC0 PDB entries.
+The two Voss Lab Protein Structure Animator previews use drawn parental DNA and Rust
+`illustrate` projections. The virtual GIF references embed the WebP loops as GIFs
+for Impress. The captions explain the process in the static PDF.
 
-Upstream `builders/build_replication_fork.py` combines drawn DNA with enlarged alpha-carbon
-spheres from the Rust `protein_svg` exporter. The December 23, 18:58 renderer executable SHA-256
-for this snapshot is `50020f97c47c14b294ed494f888a45e387c041204682a3b9e311ce87b43e9ae8`.
-The 19:05 rerender changed the renderer fingerprint, but reproduced the full WebP and MP4 byte
-for byte; the 896 × 448 preview hash above remains unchanged.
-`examples/replication_fork/README.md` documents the build and selections. The two fixed
-protein shapes come from separate experiments and organisms. DnaB is from assembly 1 of
-*Geobacillus stearothermophilus* [4ESV](https://www.rcsb.org/structure/4ESV). Gyrase is the
-DNA binding and cleavage core from assembly 1 of *E. coli*
-[6RKS](https://www.rcsb.org/structure/6RKS). Deposited DNA and ligands are omitted. Both drawn
-strands are parental. The bracket exaggerates turn spacing, and timing, scale, and motion are
-illustrative. The animation depicts one fork opening and gyrase relieving twist. The animator's
-separate twelve-structure showcase presents views of fixed structures.
+- Slide 11 asks how a ring could encircle a strand without a free end. Have students
+  sketch, compare and revise after slide 12. Immediate visual feedback follows the
+  prediction approach in James Lang, *Small Teaching* (2021), "Predicting",
+  "Provide Fast Feedback".
+- Slide 12 uses [the origin loop](assets/lect18c-dna_replication/replication-origin.animated.webp).
+  The 18-second E. coli schematic distinguishes DnaA opening the origin from DnaC
+  loading DnaB. The ring drawings give way to two views of a related bacterial DnaB.
+  See the animator's `examples/replication_origin/README.md` for the simplifications.
+- After the break, slide 21 asks what happens to twist if the ends cannot rotate.
+  Give 30 seconds to think and compare. Slide 22 uses the revised
+  [fork loop](assets/lect18c-dna_replication/replication-fork.animated.webp).
+  Compare the one-turn bracket at 8.3 and 11 seconds. Slide 23 gives feedback.
+  See the animator's `examples/replication_fork/README.md` for the cutaway and timing.
 
-Slide 20 gives the flipped-fork answer before asking students to predict what happens to twist
-ahead if the DNA ends cannot turn. Give 30 seconds to think and compare. On slide 21, students
-compare the narrow bracket at 7.7 seconds with the wider bracket at 10.4 seconds after
-topoisomerase relieves twist. The original Neil Voss course diagram on slide 22 also shows
-single-strand binding proteins and primase. Its caption gives explicit feedback for the static
-PDF. Slide 13 corrects punctuation in the nucleotide identification prompt.
+Both loops use [4ESV](https://www.rcsb.org/structure/4ESV), assembly 1 of
+*Geobacillus stearothermophilus* DnaB. The second adds the *E. coli* gyrase core
+from [6RKS](https://www.rcsb.org/structure/6RKS). Scale and timing are illustrative.
+The two files come from `docs/screenshots/replication_{origin,fork}_demo.webp`
+in the animator checkout. Credits identify Voss Lab, CC BY 4.0 and CC0 structural data.
 
-
-The matching December 23 reviewed edition is preserved for student comparison in
+The earlier December 23 reviewed edition is preserved for student comparison in
 `biol301/practice/replication_fork/`. Its unmodified `animation.mp4` and `poster.webp` come from
 `~/nsh/protein-structure-animator/output/fork_review/before_markup/`; `frame_154.png` and
 `frame_208.png` come from that directory's `frames/` subdirectory. Their respective SHA-256
@@ -219,7 +210,7 @@ hashes are `ff9b918a01ca4412f7863f64e8fb83903759cbd84b7b29ff1721ea860233d3e0`,
 `74251688d0768fc0b9cb3b43ceb14eafffeda8702143dc490c706ceeed08b721`,
 `7cb93bbcce74ab7f470e67106c7281837376110b5f22eb3b4b09ca44c2607431`, and
 `4c41893308942a9e8a4ff687fc4329aff0cfb5f8739dc087fe744544c8434cc3`. The frames correspond
-to the 7.7- and 10.4-second comparison above. Keep these files together: newer animator builds
+to the 7.7- and 10.4-second comparison in the practice activity. Keep these files together: newer animator builds
 use different timing, so their media and timestamps are not interchangeable with this edition.
 Retain the original Voss Lab, CC BY 4.0 and CC0 PDB credits and the illustrative limits above.
 
@@ -265,6 +256,30 @@ The "Same DNA, Tighter Packaging?" prompt gives 90 seconds for an individual cla
 then 90 seconds to compare and revise before feedback. Standalone practice asks for a corrected
 2-3 sentence caption using the timing evidence: 2 minutes alone, 3 minutes with a partner, then
 1 minute to revise. No close BPQ match is listed for telomeres or chromatin packaging.
+
+### Thursday graph activity
+
+"Does an Older Parrot Always Have Shorter Telomeres?" and "An Older Bird Can Have Longer
+Telomeres" follow "Telomeres and Cancer," before "Packaging of DNA" on the live April 1 route.
+Students sketch two filled dots where the older bird's dot sits higher. Give 1 minute for the
+sketch or a written description, 1 minute to compare or recheck solo, and 1 minute to check the
+feedback and revise. Two slide-authored red outlines on the feedback slide frame about 0.5 RTL at
+age 10 and 1.0 RTL near age 17. The pair illustrates individual variation within the downward
+group trends. Within-bird change requires measurements over time. Housing history was observed,
+so the separation between the fitted curves supports an association within the sample.
+
+Denise Aydinonat, Dustin J. Penn, Steve Smith, Yoshan Moodley, Franz Hoelzl, Felix Knauer, and
+Franz Schwarzenberger (2014), “Social Isolation Shortens Telomeres in African Grey Parrots
+(*Psittacus erithacus erithacus*),” *PLOS ONE* 9(4), e93839.
+[Article DOI 10.1371/journal.pone.0093839](https://doi.org/10.1371/journal.pone.0093839).
+[Figure 1 and legend](https://doi.org/10.1371/journal.pone.0093839.g001).
+The [article copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0093839#abstract0)
+links [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure 1 plots the authors'
+study data and carries no separate credit or exception. The local
+`assets/lect18d-telomeres_packaging/aydinonat-2014-parrot-telomeres-fig1.png` is the complete,
+byte-identical [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0093839.g001&size=large).
+Both slides use the full figure at its original proportions. The caption identifies the dot
+symbols. The speaker notes give the curve key because the dashed curve is faint.
 
 ### Course-authored DNA-end and packaging diagrams by recipe
 

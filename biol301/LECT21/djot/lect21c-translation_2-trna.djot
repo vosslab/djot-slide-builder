@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Explain how tRNA structure lets it act as an adaptor in translation.
+- Explain how tRNA's structure lets it act as an adaptor in translation.
 - Explain how aminoacyl-tRNA synthetases attach amino acids to tRNAs.
 - Distinguish amino-acid attachment from codon-anticodon pairing.
 
@@ -38,7 +38,7 @@ At CUA, the ribosome meets a tRNA. Look for two parts of that molecule that matt
 
 @speaker-notes
 
-Carry forward the assigned frame. The observed peptide is a hypothetical teaching example. Ask students to consider what the tRNA can match and what it can bring before diagnosing this case.
+Use the same reading frame as in 21B. The measured peptide is part of our fictional example. Before we solve the case, ask what the tRNA pairs with and what it can carry.
 
 === layout: one-panel
 
@@ -48,7 +48,7 @@ Carry forward the assigned frame. The observed peptide is a hypothetical teachin
 
 ![Charged tRNAs pair with mRNA codons and deliver amino acids to a growing polypeptide.](assets/lect21c-translation_2-trna/tr21-translation-overview.drawn.svg)
 
-Charged tRNAs pair with codons; linked amino acids form a polypeptide.
+Charged tRNAs pair with codons. Their amino acids link to form a polypeptide.
 
 @citation
 Course diagram.
@@ -63,7 +63,7 @@ Course diagram.
 
 @left
 
-![One solid RNA backbone runs from the upper-right 5-prime end to the upper-left 3-prime end. The upper-left extension shows A, C, C from left to right. Dotted lines join opposite bases in stems. The bottom loop shows C, G, G from left to right.](assets/lect21c-translation_2-trna/tr21-cloverleaf-sites.drawn.svg)
+![Follow the solid RNA backbone from 5-prime at upper right to 3-prime at upper left. The upper-left tail reads A, C, C from left to right. Dots show base pairs in the stems. The bottom loop reads C, G, G from left to right.](assets/lect21c-translation_2-trna/tr21-cloverleaf-sites.drawn.svg)
 
 @right
 
@@ -79,7 +79,7 @@ BIOL 301 course diagram.
 
 @speaker-notes
 
-Give 45 seconds to jot down both answers, then 30 seconds to compare and revise. Students working solo can point to the path or describe the two locations in words. In the recording, pause before revealing the next slide. If students read the tail from left to right, ask them to start at 5-prime and follow the solid line around the loops.
+Give students 45 seconds to jot down both answers. Give them 30 seconds to compare and revise. Working solo, they can point to the path or describe the two locations. Pause before the reveal in the recording. If students read the tail left to right, ask them to start at 5-prime and follow the solid line around the loops.
 
 === layout: two-panels
 
@@ -101,7 +101,7 @@ BIOL 301 course diagram.
 
 @speaker-notes
 
-Trace from the upper-right 5-prime end around the loops to the upper-left 3-prime end. Trace across a dotted link to show base pairing, then resume following the strand. The amino acid attaches to the terminal adenosine's ribose. CGG is displayed 3-prime to 5-prime so it can face mRNA written 5-prime to 3-prime. This schematic shows selected bases. The next views show the 3D fold and then return to this anticodon in the alanine example.
+Trace from the upper-right 5-prime end around the loops to the upper-left 3-prime end. Cross a dotted link to show a base pair. Then follow the strand again. The amino acid attaches to the ribose of the last adenosine. CGG runs 3-prime to 5-prime here so it can face mRNA written 5-prime to 3-prime. The drawing shows selected bases. Next we'll see the 3D fold. Then we'll return to this anticodon in the alanine example.
 
 === layout: two-panels
 
@@ -109,11 +109,11 @@ Trace from the upper-right 5-prime end around the loops to the upper-left 3-prim
 
 @left
 
-This 3D model shows yeast phenylalanine tRNA; the nearby example uses alanine tRNA.
+This 3D model shows yeast phenylalanine tRNA. The cloverleaf example uses alanine tRNA.
 
 Find the pink anticodon and gold CCA attachment end. Where are they in the L?
 
-The view turns; the RNA stays fixed.
+The camera moves around the fixed RNA structure.
 
 => appear
 
@@ -129,7 +129,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Have students locate both colors before checking that the anticodon and CCA end lie at opposite tips of the L. The terminal A of CCA is the amino-acid attachment site. This structure is yeast phenylalanine tRNA and retains deposited nucleotide modifications; the surrounding cloverleaf and codon examples use alanine tRNA, so their anticodon sequence should not be assigned to this model. The first frame already shows the two sites. Camera motion changes the view of fixed coordinates, not RNA folding.
+Have students locate both colors. Then check that the anticodon and CCA end are at opposite tips of the L. The amino acid attaches at the last A of CCA. This structure shows yeast phenylalanine tRNA. It includes the nucleotide modifications in the deposited structure. The cloverleaf and codon examples use alanine tRNA, so their anticodon belongs to a different tRNA. The first frame shows both sites. The camera moves around the fixed RNA structure.
 
 === layout: two-panels
 
@@ -187,7 +187,7 @@ PP~i~ is pyrophosphate. Aminoacyl-tRNA is the charged tRNA.
 
 @speaker-notes
 
-The aminoacyl-tRNA synthetase catalyzes both reactions. In the first, the enzyme uses ATP to form the activated intermediate aminoacyl-AMP and releases pyrophosphate. In the second, that intermediate donates its amino acid to the terminal A of the tRNA's 3-prime CCA tail and releases AMP. Read each plus sign to name both products of its reaction. Pyrophosphate can then be hydrolyzed, which helps drive charging forward. Lecture 22 will pick up the energy accounting.
+The aminoacyl-tRNA synthetase catalyzes both reactions. First, it uses ATP to form the activated intermediate aminoacyl-AMP. This step releases pyrophosphate. Next, the enzyme transfers the amino acid from aminoacyl-AMP to the last A of the tRNA's 3-prime CCA tail. This step releases AMP. Read each plus sign and name both products. Hydrolysis of pyrophosphate helps drive charging forward. We'll count the energy cost in Lecture 22.
 
 === layout: one-panel
 
@@ -227,7 +227,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Leave the pairing outcome and name of the failed check for the next slide. Ask students to make two separate claims, one from the aligned bases and one from the cargo. Pause here in the recording.
+Save the pairing result and failed check for the next slide. Ask what the aligned bases show. Then ask what the attached amino acid shows. Pause here in the recording.
 
 === layout: one-panel
 
@@ -236,7 +236,7 @@ Leave the pairing outcome and name of the failed check for the next slide. Ask s
 @body
 
 - *Pairing works.* 5&prime;-CUA-3&prime; pairs with 3&prime;-GAU-5&prime;.
-- *Charging failed.* The attached amino acid is phenylalanine. CUA specifies leucine in the standard code.
+- *Charging was incorrect.* The attached amino acid is phenylalanine. CUA specifies leucine in the standard code.
 - The accepted tRNA supplies its attached phenylalanine. This accounts for *Met-Phe*.
 
 @citation
@@ -245,7 +245,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask what the data establish: a mismatch between specified and attached cargo. They do not distinguish misrecognition from failed editing, or establish how often the error occurs. Keep the conditional acceptance stated in the prompt.
+Ask what the data show. The amino acid on the tRNA differs from the one CUA specifies. The ribosome accepts this tRNA in our example. We'd need other evidence to tell whether recognition or editing failed, or how often this happens.
 
 === layout: subsection
 
@@ -259,11 +259,11 @@ Ask what the data establish: a mismatch between specified and attached cargo. Th
 
 The codon and anticodon run in opposite directions.
 
-The *5&prime; base of the anticodon* pairs with the *third base of the codon*. This wobble position is at the codon's 3&prime; end.
+The *first anticodon base* (its 5&prime; end) pairs with the *third codon base* (its 3&prime; end). This is the wobble pair.
 
 @speaker-notes
 
-Refer back to the matched CGG and GCC in the alanine example. Point to the 5-prime end of the anticodon and the 3-prime end of the mRNA to locate this pair. Have students use the inosine pairing rules on the next slide to write the codons themselves.
+Return to CGG and GCC in the alanine example. Point to the 5-prime end of the anticodon and the 3-prime end of the codon. That's the wobble pair. On the next slide, have students use the inosine rules to write the codons themselves.
 
 === layout: two-panels
 
@@ -285,7 +285,7 @@ Original BIOL 301 diagram.
 
 @speaker-notes
 
-Give 45 seconds to write. Listen for anticodon 'third base' meaning the rightmost base in the written layout, which is the first position when read 5' to 3'. Point to the ends instead of relying on left and right.
+Give students 45 seconds to write. They may call the rightmost anticodon base the third base. Point to the ends. Here the rightmost base is the first when you read 5' to 3'.
 
 === layout: two-panels
 
@@ -361,7 +361,7 @@ RCSB PDB 1GAX and 1ASY (CC0 1.0); rendered with Goodsell Oxillustrate.
 
 @body
 
-- The anticodon identifies an mRNA codon; it does not prove which amino acid is attached.
+- The anticodon lets a tRNA pair with one or more codons. Charging determines which amino acid it carries.
 - Synthetase recognition and ribosome pairing are separate steps in accurate translation.
 
 === layout: theend

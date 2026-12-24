@@ -83,7 +83,7 @@ Part 2: Enzymes
 
 @right
 
-Model assay: same enzyme, pH, and temperature. When X is present, its concentration is fixed. Rate: µmol product/min.
+Model assay. Same enzyme, pH, and temperature. X at one concentration. Rates in µmol product/min.
 
 {table-style=standard}
 | Substrate concentration | No X | With X |
@@ -106,7 +106,7 @@ Take a written claim before discussion. Ask what the rates show. What other evid
 
 @image
 
-![A pink molecule occupies the enzyme active-site pocket](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
+![In this model, blue inhibitor X occupies the enzyme's active site. A yellow substrate approaches.](assets/lect11b-enzymes/competitive-inhibitor.drawn.svg)
 
 @caption
 
@@ -198,7 +198,7 @@ Where does maltose bind? What products leave? What can the enzyme do next?
 
 @speaker-notes
 
-Maltose binds at maltase's active site. Maltase hydrolyzes it to two glucose molecules. The products leave. Maltase can bind another maltose molecule.
+Maltose binds at maltase's active site. Maltase hydrolyzes it to two glucose molecules. The products leave. Maltase is unchanged and can bind another maltose molecule.
 
 === layout: one-panel
 hidden: true
@@ -358,7 +358,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 => appear
 
-- [Answer\: C]{color=red}. Both reactions have the same starting and ending free energies. Their free-energy change is the same. The enzyme lowers only the activation barrier.
+- [Answer\: C]{color=red}. Both reactions have the same starting and ending free energies. Their free-energy change is the same. The enzyme lowers the activation barrier.
 
 === layout: one-panel
 
@@ -532,6 +532,47 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 Heat can unfold proteins. Some proteins refold. Cooked egg albumen stays denatured.
 
+=== layout: big-image
+
+@image
+
+![Cupincin activity in panel A by pH and panel B by temperature. In B, the dots at 30, 40, 50, 60, and 70 degrees Celsius are at about 52%, 61%, 89%, 99%, and 58% relative activity. The smooth curve crests between the third and fourth dots.](assets/lect11b-enzymes/sreedhar-2016-cupincin-activity-fig5.png)
+
+@caption
+
+*Did They Measure Cupincin's Activity at the Curve's Peak?* In B, each dot marks a tested temperature. Write or type your answer and one clue (60 s).
+
+@citation
+
+Sreedhar & Kaul Tiku (2016), [PLOS ONE, Fig. 5](https://doi.org/10.1371/journal.pone.0152819.g005). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Cupincin is an enzyme from rice bran that cuts proteins. In panel B, on the right, the researchers tested its activity at different temperatures while holding pH at 4. Read the axes aloud and explain that the dots show the average activity at each tested temperature. Read the text description if needed.
+
+Give students 60 seconds to answer privately. Give them 60 seconds to compare their evidence with a partner or recheck solo, then revise. Ask them to find the closest dots to the top of the curve.
+
+=== layout: big-image
+
+@image
+
+![In panel B, the arrow points toward the highest dot at 60 degrees Celsius. The curve reaches its peak just to the left of the arrowed dot, with no dot at the peak.](assets/lect11b-enzymes/sreedhar-2016-cupincin-activity-fig5.png)
+
+{color=red}
+arrow: 82.8 28 85.9 14.5
+
+@caption
+
+*The 60 °C Dot Is Highest.* Cupincin was most active at 60 °C among the tested temperatures. The curve peaks to the left of that dot, where there's no measurement.
+
+@citation
+
+Sreedhar & Kaul Tiku (2016), [PLOS ONE, Fig. 5](https://doi.org/10.1371/journal.pone.0152819.g005). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+@speaker-notes
+
+Use 60 seconds for feedback and revision. Follow the arrow to the 60 °C dot and then point to the smooth line's peak to its left, between the 50 and 60 °C dots. Have students revise their answer to distinguish what the researchers measured from the line between measurements. The assay shows how well cupincin cut denatured hemoglobin at pH 4. Point out the 70 °C dot to show the drop at the highest tested temperature, then move to the cat case.
+
 === layout: section
 
 # Effects on Enzymes
@@ -563,7 +604,7 @@ AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wiki
 
 @speaker-notes
 
-Return to the opening predictions. Point coloration is a form of partial albinism. The graph is an illustration. Ask how an assay could test the effect of temperature on tyrosinase activity.
+Return to the opening predictions. Point coloration is a form of partial albinism. The graph illustrates a generic response, and the coat photo alone cannot establish the mechanism. Ask how an assay could test the effect of temperature on tyrosinase activity.
 
 === layout: section
 
@@ -612,7 +653,7 @@ Return to the opening predictions. Point coloration is a form of partial albinis
 
 @speaker-notes
 
-Full forms and source details: B1, thiamine pyrophosphate (TPP), thiamine triphosphate (ThTP), and adenosine thiamine triphosphate (AThTP); B2, flavin adenine dinucleotide (FAD) and flavin mononucleotide (FMN); B3, nicotinamide adenine dinucleotide (NAD) and nicotinamide adenine dinucleotide phosphate (NADP); B5, coenzyme A (CoA); B6, pyridoxal phosphate (PLP) and pyridoxamine phosphate (PMP); B9, tetrahydrofolate (THF); B12, methyl-, cyano-, and hydroxocobalamin, including methylcobalamin (MeB12) and adenosylcobalamin (adoB12). The listed functions are aldehyde transfer, electron transport, acyl transfer, amine transfer, CO2 transfer, carbon transfer, and methyl transfer/cyanide removal, respectively.
+Coenzyme names for reference. B1: thiamine pyrophosphate (TPP), thiamine triphosphate (ThTP), and adenosine thiamine triphosphate (AThTP). B2: flavin adenine dinucleotide (FAD) and flavin mononucleotide (FMN). B3: nicotinamide adenine dinucleotide (NAD) and nicotinamide adenine dinucleotide phosphate (NADP). B5: coenzyme A (CoA). B6: pyridoxal phosphate (PLP) and pyridoxamine phosphate (PMP). B9: tetrahydrofolate (THF). B12: methyl-, cyano-, and hydroxocobalamin, including methylcobalamin (MeB12) and adenosylcobalamin (adoB12). Use the table to match each vitamin to its role.
 
 === layout: one-panel
 hidden: true
@@ -636,7 +677,7 @@ hidden: true
 
 @speaker-notes
 
-Example Supplement Facts values per tablet; 150 servings per container. The source lists vitamin C as ascorbic acid; thiamin as thiamin mononitrate; niacin as niacinamide; vitamin B-6 as pyridoxine hydrochloride; vitamin B-12 as cyanocobalamin; biotin as d-biotin; and pantothenic acid as d-calcium pantothenate. Amounts and Daily Values are reproduced in the table.
+The amounts and Daily Values come from the label. Values are per tablet. The container has 150 servings. The label lists vitamin C (ascorbic acid), thiamin (thiamin mononitrate), niacin (niacinamide), vitamin B-6 (pyridoxine hydrochloride), vitamin B-12 (cyanocobalamin), biotin (d-biotin), and pantothenic acid (d-calcium pantothenate).
 
 === layout: two-over-one-panels
 

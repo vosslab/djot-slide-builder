@@ -207,7 +207,7 @@ The article appeared in the January 2021 print issue. The age-adjusted death rat
 
 @right
 
-Localized cancer is found only where it began. At the distant stage, cancer has spread to another part of the body.
+Localized cancer is found only where it began. At the distant stage, cancer has spread to a distant part of the body.
 
 Evidence check: How does the distant-stage estimate compare with the localized estimate? Give one reason the all-stage value falls between them.
 
@@ -252,22 +252,22 @@ Relative survival compares observed survival with expected survival in a similar
 
 @speaker-notes
 
-Connect DNA damage from exposures to the mutation unit. Inherited variants are already present before a tumor lineage starts. Ask what other evidence we'd need to explain how this tumor developed. We only know its site and what its cells did in the dishes.
+Connect DNA damage from exposures to the mutation unit. Inherited variants are already present before a tumor lineage starts. Our case began in the colon epithelium and spread to the liver. We've also seen what its cells did in the dishes. The cause is still unknown. Ask what evidence would help us identify it.
 
 === layout: two-panels
 
-# Inherited Variants in Sampled Cases
+# Germline Variants in Sampled Cases
 
 @left
 
 - Some APC variants can increase colorectal cancer risk.
-- Each bar shows the percentage of sampled cases with at least one rare inherited protein-truncating variant. The graph counts variants in a set of 114 cancer susceptibility genes.
+- Each bar shows the % of sampled people with that cancer type who had at least one rare germline protein-truncating variant in one of 114 cancer susceptibility genes.
 - Which cancer groups have the highest and lowest percentages?
 - Does a percentage give one person's cancer risk?
 
 @right
 
-![One bar per cancer group shows the percentage of sampled cases with at least one rare inherited protein-truncating variant. Only variants in the set of 114 cancer susceptibility genes count. The two lung groups are squamous cell carcinoma and adenocarcinoma.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-03-inherited-percent.svg)
+![One bar per cancer group shows the percentage of sampled cases with at least one rare germline protein-truncating variant. Only variants in the set of 114 cancer susceptibility genes count. The two lung groups are squamous cell carcinoma and adenocarcinoma.](repo:biol301/LECT23/djot/assets/lect23d-cancer_3_types/risk23-03-inherited-percent.svg)
 
 @citation
 
@@ -292,7 +292,7 @@ The denominator for each bar is the number of sampled cases with that cancer typ
 
 How can a mutation contribute to cancer without making cancer inevitable?
 
-A mutagen can cause mutations. A carcinogen can contribute to cancer. A cell can acquire a mutation without developing into a cancer.
+A mutagen can cause mutations. A carcinogen can contribute to cancer. A mutation alone does not mean cancer will develop.
 
 @citation
 
@@ -376,7 +376,7 @@ The result supported a transmissible agent. Later work identified a virus. The e
 @left
 
 - In 1951, cells from Henrietta Lacks' cervical cancer became the HeLa cell line.
-- The cells kept dividing in culture for many generations. Researchers began using them widely.
+- HeLa cells can keep dividing for many generations in culture. Researchers began using them widely.
 - Fluorescent labels show DNA (cyan), microtubules (green), and the Golgi (orange).
 
 @right

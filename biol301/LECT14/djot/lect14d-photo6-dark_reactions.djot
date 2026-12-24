@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Locate the Calvin cycle in the chloroplast and name its carbon input and net sugar output.
+- Locate the Calvin cycle in the chloroplast. Name its carbon input and net sugar output.
 - Explain how carbon fixation, reduction, and RuBP regeneration connect.
 - Track carbon and energy use for the net production of one G3P.
 
@@ -36,11 +36,11 @@ OpenStax, _Biology 2e_, section 8.3.
 - ATP supplies energy. NADPH supplies reducing power.
 - The cycle makes glyceraldehyde-3-phosphate (G3P).
 
-How much carbon can leave while enough stays to start again?
+How much carbon can leave the cycle? How much must stay so the cycle can start again?
 
 @speaker-notes
 
-Bring the ATP and NADPH supply from 14B-C into the stroma. The three phases are fixation, reduction, and regeneration. The cycle does not capture light directly, and depends on ATP and NADPH from the light reactions in this model.
+Follow ATP and NADPH from the light reactions in 14B-C into the stroma. The Calvin cycle needs both carriers and runs without direct light input. It proceeds through fixation, reduction, and regeneration.
 
 === layout: two-panels
 
@@ -55,7 +55,7 @@ Bring the ATP and NADPH supply from 14B-C into the stroma. The three phases are 
 - *RuBisCO* adds one CO~2~ to one five-carbon RuBP.
 - The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
 - Across three turns, 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
-- Carbon is conserved: 3 + 15 = 6 x 3.
+- The carbon count stays the same. 3 + 15 = 6 x 3.
 
 === layout: two-panels
 
@@ -79,7 +79,7 @@ Write for 60 s. Compare or check the totals for 45 s. Revise for 30 s.
 
 @speaker-notes
 
-Ask each student to record a first answer before pair talk. Give 60 seconds to track the carbon, 45 seconds to compare with a partner, and 30 seconds to revise in a second color. Advance to the feedback slide after revisions. The first answer lets students compare their carbon totals rather than copy a partner.
+Have students record their own carbon count in 60 seconds. Give partners 45 seconds to compare totals. Then give students 30 seconds to revise in a second color. Show the feedback slide after they revise.
 
 === layout: two-panels
 
@@ -92,8 +92,8 @@ Ask each student to record a first answer before pair talk. Give 60 seconds to t
 @right
 
 - Across three turns, 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
-- One G3P (3 C) leaves as the net product; five G3P (15 C) stay.
-- The retained G3P rebuilds 3 RuBP (15 C), using 3 ATP. If all six leave, the next CO~2~ has no acceptor.
+- One G3P (3 C) leaves as the net product. Five G3P (15 C) stay.
+- The cycle uses the five G3P and 3 ATP to rebuild 3 RuBP (15 C). If all six leave, the next CO~2~ has no acceptor.
 
 @speaker-notes
 
@@ -129,7 +129,7 @@ Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules
 
 @speaker-notes
 
-Using ATP and NADPH changes the energy state and oxidation state. Count ATP, NADPH, and carbon separately so students do not treat phosphate transfer or reduction as a carbon input.
+ATP supplies energy for phosphate transfer. NADPH supplies electrons for reduction. Count ATP, NADPH, and carbon separately. CO~2~ supplies the carbon.
 
 === layout: one-panel
 
@@ -145,13 +145,13 @@ Using ATP and NADPH changes the energy state and oxidation state. Count ATP, NAD
 
 @speaker-notes
 
-For live lecture, go to Key Takeaways after discussing the fate of exported G3P. The following study models unpack fixation, reduction, and regeneration. In reduction, NADPH supplies electrons as carbon in 3-PGA becomes more reduced in G3P.
+In class, go to Key Takeaways after discussing where exported G3P goes. The following models show fixation, reduction, and regeneration. In reduction, NADPH supplies electrons. The carbon in G3P is more reduced than in 3-PGA.
 
 === layout: multiple-choice
 
 @question
 
-3) What are the products of the light reactions that are subsequently used by the Calvin cycle?
+3) Which products of the light reactions does the Calvin cycle use?
 
 - A) oxygen and carbon dioxide
 - B) carbon dioxide and RuBP
@@ -212,7 +212,7 @@ Full credit: Spinach RuBisCO structure: Taylor and Andersson (1997), RCSB PDB 1R
 @right
 
 - The five G3P that stay in the cycle contain 15 carbon atoms.
-- They are rearranged into three five-carbon RuBP molecules: 5 x 3 C = 3 x 5 C.
+- The cycle rearranges them into three five-carbon RuBP molecules. 5 x 3 C = 3 x 5 C.
 - Regenerating RuBP uses 3 ATP.
 - The cycle needs RuBP to accept the next CO~2~ input.
 
@@ -234,7 +234,7 @@ In one hour the Calvin cycle uses 30,000 ATP and 20,000 NADPH. Which route suppl
 
 @speaker-notes
 
-Cyclic electron flow through photosystem I returns electrons to the electron transport chain. It builds a proton gradient that makes ATP without reducing NADP^+^ to NADPH. Linear electron flow supplies both ATP and NADPH.
+Cyclic flow sends electrons from photosystem I back through the electron transport chain. This builds the proton gradient. ATP synthase uses that gradient to make ATP. Those electrons return to photosystem I, so cyclic flow makes no NADPH. Linear flow helps make ATP and also sends electrons to NADP^+^ to make NADPH.
 
 === layout: one-plus-two-panels
 # *Where Are ATP Synthase Complexes Located In A Plant Cell?*
@@ -295,7 +295,7 @@ Which statement best describes the relationship between photosynthesis and respi
 @right
 
 - *Light reactions* split water, release oxygen and produce ATP and NADPH.
-- In the stroma, fixing 3 CO~2~ yields one net G3P after three turns of the cycle.
+- In the stroma, the cycle fixes 3 CO~2~ in three turns. It yields one net G3P.
 - ADP and NADP^+^ return to the light reactions.
 
 @citation
@@ -314,11 +314,11 @@ Full credit: Rao, Ryan, Fletcher, Hawkins, Tag (Texas A&M). OpenStax Biology 2e 
 
 @caption
 
-Trace H~2~O to NADPH; mark the ATP-driving gradient.
+Trace electrons from H~2~O to NADPH. Mark the proton gradient that drives ATP synthesis.
 
 @speaker-notes
 
-1. Water oxidation replaces electrons lost by PSII; light excites them.
+1. Water oxidation replaces electrons lost by PSII. Light excites them.
 2. Electron transport builds the H^+^ gradient that drives ATP synthase.
 3. Light re-excites electrons at PSI.
 4. Ferredoxin carries electrons to NADP^+^ reductase, which makes NADPH.
@@ -341,7 +341,7 @@ Crop of Fig. 8.19: Rao, Ryan, Tag, Fletcher & Hawkins; OpenStax, Biology 2e (CC 
 
 Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
 
-During reduction, six three-carbon 3-PGA molecules become six three-carbon G3P molecules, using ATP and NADPH. The carbon total is 18 before reduction and remains 18 after it. Across three turns, 3 CO~2~ (3 C) plus 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product; five (15 C) remain to regenerate three five-carbon RuBP molecules. Regeneration uses 3 ATP, and the RuBP can accept the next batch of CO~2~.
+The cycle uses ATP and NADPH to turn six 3-PGA molecules into six G3P molecules. Each has three carbons. The carbon count stays at 18 through reduction. Across three turns, 3 CO~2~ (3 C) and 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product. Five (15 C) stay to rebuild three five-carbon RuBP molecules. Regeneration uses 3 ATP. RuBP can now accept the next batch of CO~2~.
 
 === layout: bookend
 
@@ -350,8 +350,8 @@ During reduction, six three-carbon 3-PGA molecules become six three-carbon G3P m
 @body
 
 - Three turns fix 3 CO~2~ and yield one net G3P.
-- Six G3P form; one leaves and five are retained to regenerate three RuBP.
-- The cycle uses 9 ATP and 6 NADPH per net G3P; regeneration accounts for 3 ATP.
+- Six G3P form. One leaves. The other five regenerate three RuBP.
+- The cycle uses 9 ATP and 6 NADPH per net G3P. Regeneration uses 3 of those ATP.
 
 === layout: theend
 

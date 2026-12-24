@@ -82,6 +82,28 @@ Slides 49, 64, and 68 use the active course diagrams `splice24-nuclear-stages.sv
 
 Slides 43-44 repeat the course enhancer-matching diagram; slides 46-47 reuse it for the related student task. The pattern data come from the cited Biology Problems exercise under CC BY 4.0; the diagram geometry and labels were authored by OpenAI Codex for BIOL 301, with no additional license grant asserted. Slide 60 uses the course diagram `splice24-splice-comparisons.svg` to compare exon skipping and intron retention. OpenStax section 16.5 supports the concept, but is not the artwork source.
 
+### Tomato mRNA graph exercise
+
+"Where Does the Taller Bar Switch?" and "Same Genes, Different Expression" follow "Different
+Cells, Different RNA" and precede "Differential Gene Expression." Students compare the left
+DXS1 and middle DXS2 bar tops in leaves and isolated stem hairs. DXS1 is taller in leaves, and
+DXS2 is taller in the hairs. The switch links the figure to differential expression of the same
+genes across tissues. The authors measured bulk tomato samples with RT-qPCR, normalized to RCE1
+mRNA, and show standard errors. The measurements leave individual-cell expression, protein
+amount, and the regulatory mechanism open. Allow 30 seconds to orient, 60 seconds to write,
+60 seconds to compare or recheck solo, and 60 seconds for feedback and revision.
+
+Source: Johannes A. Hofberger, Aldana M. Ramirez, Erik van den Bergh, Xinguang Zhu,
+Harro J. Bouwmeester, Robert C. Schuurink, and M. Eric Schranz (2015), *Large-Scale Evolutionary
+Analysis of Genes and Supergene Clusters from Terpenoid Modular Pathways Provides Insights into
+Metabolic Diversification in Flowering Plants*, *PLOS ONE*,
+[DOI 10.1371/journal.pone.0128808](https://doi.org/10.1371/journal.pone.0128808).
+[Figure 7](https://doi.org/10.1371/journal.pone.0128808.g007) presents the authors' own tomato
+measurements and has no separate credit or rights notice. The article's copyright statement
+links to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both slides use the
+[complete 1429 × 769 publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0128808.g007&size=large)
+unchanged at `assets/lect24c-euk_gene_expression_1/hofberger-2015-tomato-dxs-expression-fig7.png`.
+
 ## Teaching sources and scope
 
 The question-discussion-revision sequence follows the individual response, peer explanation, and
